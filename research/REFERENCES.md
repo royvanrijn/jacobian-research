@@ -10,7 +10,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 
 ## Classical background and novelty limits
 
-252 scoped comparisons name 603 DAG nodes, including 186 of 5322 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+252 scoped comparisons name 603 DAG nodes, including 186 of 5327 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -271,6 +271,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 
 - unmapped external URL: plurality-stability/THREE_CELL_EXACT_ALIGNED_HESSIAN.md :: https://arxiv.org/html/2608.00333v1#A1
 - unmapped external URL: plurality-stability/THREE_CELL_NEAR_ONE_EFFECTIVE_LOCALIZATION.md :: https://arxiv.org/html/1901.03934
+- unmapped external URL: plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md :: https://arxiv.org/abs/1911.10292
 
 | Cited resource | Kind | Evidence status | Retained primary source | Uses / mapped inputs |
 |---|---|---|---|---|

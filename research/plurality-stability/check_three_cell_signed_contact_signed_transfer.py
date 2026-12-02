@@ -13,10 +13,14 @@ from pathlib import Path
 from flint import arb, arb_mat, ctx
 import numpy as np
 
+from check_three_cell_signed_contact_band import build_band, simplex_values
+import check_three_cell_signed_contact_band_frontier as frontier
+from check_three_cell_signed_contact_parametric_cone import derivative_bound
+from check_three_cell_signed_contact_reuse import HeadBound
 from check_three_cell_signed_contact_coupled import (
     ANCHORS, DEGREE, HERMITE_DEGREES, PAIRS, PRECISION, RHO, UNIT,
     ConicRows, affine_matrix_apply, arbq, box_of, build_whitening,
-    checked_whitening, constant, dot, dual_affine, frontier_map, head_rows,
+    checked_whitening, constant, dot, dual_affine, exact_endpoint, frontier_map, head_rows,
     kernel_rows, numeric_ray, panel_data, path_id, residual_rows,
     simplex_numbers, simplex_stability, spectrum_rows,
 )
@@ -332,6 +336,7 @@ def signed_spectrum_rows(problem, absolute, head, flows):
     cross = flows.sum(axis=(0,1))
     si = {a:k+1 for k,a in enumerate(RATES)}
     stability,ref_slope = simplex_numbers()
+    problem.signed_energy_equality = len(problem.equalities)+1
     problem.eq(norm-(constant(2)-cross[0]*2),
                energy-(constant(stability)-cross[si[r]])*2,
                square-absolute_square-constant(simplex_stability(r*r)+arb(1)/3)+cross[si[r*r]]*2,
@@ -368,6 +373,7 @@ def model(box, data, whiten, local, reference, signed=True, caps=None, winner=Fa
     m,d,z = problem.new(n,3),problem.new(n,3,5),problem.new(n,3,3)
     charge,pair_charge = problem.new(n,3),problem.new(3,n,3)
     x,spectrum = problem.new(9),problem.new(DEGREE+4)
+    problem.absolute_spectrum = tuple(spectrum)
     head,bounds = head_rows(problem,x,box)
     if caps is not None:
         for i,j in product(range(3),range(5)):
@@ -403,6 +409,205 @@ def dual_bound(problem, ray):
                        for i,d in enumerate(defect))).upper()/UNIT
 
 
+def band_dual_bound(problem, box, ray, band):
+    # Both energy equalities have the same residual S_q(A)-S_q(T)
+    # on an ordinary partition, using the signed Parseval identity.
+    end = len(problem.equalities)
+    equality = ray[problem.contact_equality]+ray[problem.signed_energy_equality]
+    slope = ray[end+problem.contact_slope]
+    floor = ray[end+problem.first_weight_floor]
+    return (dual_bound(problem,ray)+band.charge(box,(equality,slope,floor))).upper()
+
+
+def parametric_model(box, data, whiten, local, reference, caps, center, degree):
+    problem = model(box,data,whiten,local,reference,caps=caps)
+    old = problem.absolute_spectrum
+    frozen_energy = dot((RHO**m for m in range(1,DEGREE+1)),old[:DEGREE])+old[-3]
+    target = constant(simplex_numbers()[0]-arb(1)/3)
+
+    # Replace the signed equality by its exact relation to the free absolute
+    # energy at RHO. The spatial and signed projection constraints stay frozen.
+    problem.equalities[problem.signed_energy_equality] -= frozen_energy-target
+    problem.equalities[problem.contact_equality] = constant(0)
+    problem.inequalities[problem.contact_slope] = constant(0)
+    problem.inequalities[problem.first_weight_floor] = constant(0)
+
+    fine = tuple(problem.new(degree-DEGREE+1))
+    weights = (*old[:DEGREE],*fine[:-1])
+    tail = fine[-1]
+    problem.spectrum_indices = tuple(next(iter(w.coefficients)) for w in (*weights,tail))
+    problem.eq(old[-4]-sum(fine))
+    problem.positive(*fine)
+    beyond = range(DEGREE+1,degree+1)
+    for coarse,coefficients,ceiling in (
+        (old[-3],(RHO**m for m in beyond),RHO**(degree+1)),
+        (old[-2],(RHO**(2*m) for m in beyond),RHO**(2*(degree+1))),
+        (old[-1],(m*RHO**m for m in beyond),(degree+1)*RHO**(degree+1)),
+    ):
+        residual = coarse-dot(coefficients,fine[:-1])
+        problem.positive(residual,tail*ceiling-residual)
+
+    stability,slope,_ = simplex_values(center)
+    modes = range(1,degree+1)
+    value = dot((center**m for m in modes),weights)
+    scaled = dot((m*center**m for m in modes),weights)
+    target = constant(stability-arb(1)/3)
+    start = len(problem.inequalities)
+    problem.target_rows = range(start,start+4)
+    problem.positive(target-value,value+tail*center**(degree+1)-target,
+                     constant(arbq(center)*slope)-scaled,
+                     weights[0]-constant(2*(stability-arb(1)/3)/arbq(center)-slope))
+    return problem
+
+
+def parametric_bound(problem, box, interval, degree, ray):
+    offset,defect = dual_affine(problem,ray)
+    unsigned,signed = set(problem.spectrum_indices),set(problem.signed_spectrum)
+    offset += sum((2 if i in signed else 1)*x.abs_upper()
+                  for i,x in enumerate(defect) if i not in unsigned)
+    offset += (arb(2)/3)*max(defect[i].upper() for i in unsigned)
+    left,right = interval
+    if left!=right:
+        end = len(problem.equalities)
+        weights = tuple(ray[end+i] for i in problem.target_rows)
+        offset += arbq((right-left)/2)*derivative_bound(box,interval,degree,weights)
+    return (offset/UNIT).upper()
+
+
+def second_derivative_bound(box, interval, degree, weights):
+    rate = arbq(interval[0]).union(arbq(interval[1]))
+    stability,first,second = simplex_values(rate)
+    u,v = 1-rate**2,1-(rate/2)**2
+    a,b = (-rate).acos(),(rate/2).acos()
+    third = 3/(2*arb.pi()**2)*(
+        3*rate/u**2+a*(1+3*rate**2/u)/(u*u.sqrt())
+        -3*rate/(16*v**2)+b*(1+3*rate**2/(4*v))/(8*v*v.sqrt()))
+    floor_second = 2*second/rate-4*first/rate**2+4*(stability-arb(1)/3)/rate**3-third
+    a,b,s,f = map(arbq,weights)
+    offset = (a-b)*second+s*(2*second+rate*third)-f*floor_second
+    coefficients = [((b-a)*m-s*m*m)*(m-1)*rate**(m-2) for m in range(1,degree+1)]
+    coefficients.append(b*(degree+1)*degree*rate**(degree-1))
+    candidates = []
+    for sign in (-1,1):
+        upper = [exact_endpoint((sign*x).upper()) for x in coefficients]
+        remaining = max(upper[2:])
+        head = HeadBound(Fraction(0),(Fraction(0),)*9,
+                         upper[0]-remaining,upper[1]-remaining).upper(box)
+        candidates.append((sign*offset+arbq(Fraction(2,3)*remaining+head)).upper())
+    return max(candidates)
+
+
+def interpolation_bound(box, interval, degree, left, right):
+    low,low_weights = left
+    high,high_weights = right
+    width = interval[1]-interval[0]
+    change = tuple(arbq(a-b) for a,b in zip(low_weights,high_weights,strict=True))
+    slope = derivative_bound(box,interval,degree,change)
+    curvature = max(second_derivative_bound(box,interval,degree,w)
+                    for w in (low_weights,high_weights))
+    return (max(low,high)+arbq(width/4)*slope+arbq(width**2/8)*curvature).upper()
+
+
+def check_chain(witness, box, interval, degree, setup):
+    endpoints = witness["chain"]
+    rates = tuple(Fraction(node["rate"]) for node in endpoints)
+    if (len(rates)<2 or not 0<rates[0]<=interval[0]<=interval[1]<=rates[-1]<1
+            or any(a>=b for a,b in zip(rates,rates[1:]))):
+        raise ValueError("The ray chain must cover the entire claimed interval")
+    scaled = []
+    for rate,node in zip(rates,endpoints,strict=True):
+        problem = parametric_model(box,*setup,rate,degree)
+        ray = node["ray"]
+        value = parametric_bound(problem,box,(rate,rate),degree,ray)
+        weights = tuple(ray[len(problem.equalities)+i] for i in problem.target_rows)
+        if value>=0 or weights[2]<=0:
+            raise ValueError("An endpoint needs a strict margin and a positive slope multiplier")
+        normalizer = weights[2]
+        scaled.append(((value*arbq(Fraction(UNIT,normalizer))).upper(),
+                       tuple(Fraction(y,normalizer) for y in weights)))
+    upper = max(interpolation_bound(box,(a,b),degree,u,v)
+                for a,b,u,v in zip(rates,rates[1:],scaled,scaled[1:]))
+    return upper,(str(rates[0]),str(rates[-1]))
+
+
+def original_frontier(path, interval):
+    record = read_record(path)
+    parent = tuple(map(Fraction,record["interval"]))
+    if not parent[0]<=interval[0]<=interval[1]<=parent[1]:
+        raise ValueError("The signed interval must be contained in the original-root band")
+    if record["root"]!=frontier.point.encode(ROOT):
+        raise ValueError("Unexpected original moment root")
+    degree = record["degree"]
+    base = frontier.spectral.contact_rows(*parent,degree)
+    upper = frontier.spectral.contact_rows(*parent,degree,tuple(map(Fraction,record["upper_anchors"])))
+    bank = frontier.read_bank(record["supports"],base,upper)
+    spatial = (frontier.SpatialBand(record["spatial_sha256"],parent)
+               if "spatial_sha256" in record else None)
+    summary,unresolved = frontier.replay(record["tree"],-base[3][1],bank,spatial,True)
+    if summary!=record["summary"]:
+        raise ValueError("Stored counts disagree with the original-root band")
+    return summary,frontier_map({"frontier":unresolved})
+
+
+def prepare(archive, workers, generation=False):
+    with ctx.workprec(96):
+        caps,_ = coordinate_bounds(grid_for_spec(archive["cap_grid"]),archive["cap_prices"])
+    data = panel_data(BINS)
+    whitening = build_whitening(data.grams) if generation else archive["whitening"]
+    whiten = checked_whitening(whitening,data.grams)
+    local,reference = fits(data,workers)
+    return caps,data,whitening,whiten,local,reference
+
+
+def execute_parametric(record, parent, workers, generation):
+    expected = {"point_sha256":sha256(RECEIPT.read_bytes()).hexdigest(),
+                "parent_band_sha256":sha256(parent.read_bytes()).hexdigest()}
+    if not generation and any(record[key]!=value for key,value in expected.items()):
+        raise ValueError("The band witness requires its pinned parent and signed point archive")
+    interval = tuple(map(Fraction,record["interval"]))
+    degree = record["degree"]
+    if not 0<interval[0]<=interval[1]<1 or type(degree) is not int or degree<DEGREE:
+        raise ValueError("Invalid signed correlation band or spectral cutoff")
+    summary,front = original_frontier(parent,interval)
+    witnesses = record["witnesses"]
+    paths = [w["path"] for w in witnesses]
+    if not paths or len(paths)!=len(set(paths)) or any(k not in front for k in paths):
+        raise ValueError("Expected distinct original-band unresolved leaves")
+    archive = read_record(RECEIPT)
+    caps,data,_,whiten,local,reference = prepare(archive,workers)
+    center = sum(interval)/2
+    accepted,intervals = [],{}
+    setup = (data,whiten,local,reference,caps)
+    for witness in witnesses:
+        path = witness["path"]
+        box = path_box(path)
+        if "chain" in witness:
+            value,certified = check_chain(witness,box,interval,degree,setup)
+            if value<0:
+                accepted.append(dict(witness,upper_margin=value.str(18)))
+                intervals[path] = certified
+                continue
+        else:
+            problem = parametric_model(box,*setup,center,degree)
+            ray = numeric_ray(problem) if generation else witness["ray"]
+            if ray is not None:
+                value = parametric_bound(problem,box,interval,degree,ray)
+                if value<0:
+                    accepted.append(dict(witness,ray=ray,upper_margin=value.str(18)))
+                    continue
+        if not generation:
+            raise ValueError("A signed band witness has no directed separation")
+    wedges = sum(front[w["path"]]["d3_representative"] for w in accepted)
+    excluded = [[w["path"],w["upper_margin"]] for w in accepted]
+    cover = {"interval":record["interval"],"attempted":len(witnesses),"excluded":excluded,
+             "original_unresolved":summary["ordinary_unresolved"],
+             "remaining_ordinary":summary["ordinary_unresolved"]-len(accepted),
+             "remaining_d3_representatives":summary["ordinary_d3_representatives"]-wedges}
+    if intervals:
+        cover["certified_chain_intervals"] = intervals
+    return dict(record,**expected,witnesses=accepted),cover
+
+
 def path_box(path):
     if (not isinstance(path,str) or len(path)%2
             or any(a not in "012345678" or b not in "01" for a,b
@@ -414,16 +619,13 @@ def path_box(path):
     return box
 
 
-def execute(record, workers, generation):
+def execute(record, workers, generation, band=None):
     if (record.get("correlation")!=str(RHO) or type(record.get("winner")) is not bool
             or not record.get("witnesses")):
         raise ValueError("Expected a nonempty three-quarter signed witness set")
-    with ctx.workprec(96):
-        caps,_ = coordinate_bounds(grid_for_spec(record["cap_grid"]),record["cap_prices"])
-    grid = panel_data(BINS)
-    whitening = build_whitening(grid.grams) if generation else record["whitening"]
-    whiten = checked_whitening(whitening,grid.grams)
-    local,reference = fits(grid,workers)
+    if band is not None and record["winner"]:
+        raise ValueError("The frozen-rate winner rows require point replay")
+    caps,grid,whitening,whiten,local,reference = prepare(record,workers,generation)
     received,results = set(),[]
     for proof in record["witnesses"]:
         path = proof["path"]
@@ -435,7 +637,8 @@ def execute(record, workers, generation):
         ray = numeric_ray(instance) if generation else proof["ray"]
         if ray is None:
             continue
-        bound = dual_bound(instance,ray)
+        bound = (dual_bound(instance,ray) if band is None
+                 else band_dual_bound(instance,box,ray,band))
         if bound<0:
             results.append(dict(path=path,ray=ray,upper_margin=bound.str(18)))
         elif not generation:
@@ -469,26 +672,47 @@ def main():
     parser.add_argument("--verify",type=Path,nargs="?",const=RECEIPT)
     parser.add_argument("--generate",type=Path)
     parser.add_argument("--paths",type=Path)
+    parser.add_argument("--frontier",type=Path,default=frontier.RECEIPT)
+    parser.add_argument("--degree",type=int,default=48)
+    parser.add_argument("--band",type=Fraction,nargs=2,help="target correlation interval")
     parser.add_argument("--workers",type=int,default=1)
     parser.add_argument("--winner",action="store_true",help="include exact zero-slack winner rows")
     args = parser.parse_args()
     if (args.generate is None)==(args.verify is None) or args.workers<1:
         parser.error("Choose either --generate or --verify, with a positive worker count")
-    if args.generate and (args.paths is None or args.resume is None):
-        parser.error("--generate requires --paths and --resume")
     generation = args.generate is not None
-    record = (generation_input(args.resume,args.paths,args.winner)
-              if generation else read_record(args.verify))
-    if args.resume and not generation:
-        if record["parent_sha256"]!=sha256(args.resume.read_bytes()).hexdigest():
-            raise ValueError("The signed witness belongs to a different frontier")
+    if generation and args.paths is None:
+        parser.error("--generate requires --paths")
+    if generation and not args.band and args.resume is None:
+        parser.error("Point generation requires --resume")
+    if generation and args.band and (args.resume is not None or args.winner):
+        parser.error("Band generation uses original-root paths and no frozen winner rows")
+    if generation and args.band:
+        record = {"interval":list(map(str,args.band)),"degree":args.degree,
+                  "witnesses":[{"path":path} for path in read_record(args.paths)]}
+    elif generation:
+        record = generation_input(args.resume,args.paths,args.winner)
+    else:
+        record = read_record(args.verify)
     with ctx.workprec(PRECISION):
-        result = execute(record,args.workers,generation)
+        if "interval" in record:
+            if not generation and (args.band or args.resume is not None):
+                parser.error("Parametric verification uses the interval in its receipt")
+            result,summary = execute_parametric(record,args.frontier,args.workers,generation)
+        else:
+            if args.resume and not generation:
+                if record["parent_sha256"]!=sha256(args.resume.read_bytes()).hexdigest():
+                    raise ValueError("The signed witness belongs to a different frontier")
+            band = build_band(*args.band) if args.band else None
+            result = execute(record,args.workers,generation,band)
+            summary = {"attempted":len(record["witnesses"]),
+                       "excluded":[[r["path"],r["upper_margin"]] for r in result["witnesses"]]}
+            if args.band:
+                summary["band"] = list(map(str,args.band))
     if generation:
         raw = (json.dumps(result,separators=(",",":"))+"\n").encode()
         args.generate.write_bytes(lzma.compress(raw,preset=9) if args.generate.suffix==".xz" else raw)
-    print(json.dumps({"attempted":len(record["witnesses"]),
-                      "excluded":[[r["path"],r["upper_margin"]] for r in result["witnesses"]]}))
+    print(json.dumps(summary))
 
 
 if __name__=="__main__":

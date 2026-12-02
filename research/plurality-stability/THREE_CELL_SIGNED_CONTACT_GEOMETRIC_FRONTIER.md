@@ -1704,3 +1704,145 @@ root and the recorded paths, recomputes all moment
 enclosures, and does not invoke a conic solver.
 [Signed cone checker](check_three_cell_signed_contact_signed_transfer.py) ·
 [Four-witness receipt](three_cell_signed_contact_signed_transfer_verification.json.xz)
+
+## Signed spatial certificates over a correlation interval
+
+Two directed replays use the same frozen kernel at \(q=3/4\)
+and the same 48 local regression tables. The contact correlation
+\(r\) varies independently.
+
+The four point witnesses above use no winner rows. Their two
+frozen contact energy equalities, one absolute and one signed,
+have the same residual \(S_q(A)-S_q(T)\) for any balanced
+ordinary \(A\), by signed Parseval. Their sum of dual multipliers
+can therefore enter the directed Taylor charge already used
+for the absolute contact, together with the frozen slope and
+first-weight floor multipliers. This replays all four old boxes
+throughout \([749999/10^6,750001/10^6]\), with worst upper
+margin below \(-8.14\cdot10^{-9}\).
+
+For a fresh cone, write \(a_m=W_m(A)\) and
+\(B_q=\sum_{m\ge1}q^m a_m\). The frozen signed equality
+becomes the exact identity
+\[
+  \sum_{m\ge1}q^m W_m(1_A-1_T)
+     =B_q+S_q(T)+\tfrac13-2\sum_i\langle 1_{A_i},T_q1_{T_i}\rangle.
+\]
+Use the original twelve explicit degrees in the spatial block.
+A common 48-degree absolute spectrum and nonnegative tail mass
+now link the frozen \(q,q^2\) aggregates and the frozen \(q\)
+slope to the actual right-contact constraints at \(r\).
+The three residual frozen aggregates each lie between zero
+and their tail mass times the largest corresponding coefficient
+beyond degree 48. Monotonicity there follows from \(q=3/4\).
+The only variable-rate rows are the lower and upper contact
+energy bounds, the slope constraint, and the first-weight floor.
+For each ray the interval correction bounds the derivative of
+the **combined** four rows on the actual moment box. The fixed
+local regression, including its signed degreewise couplings,
+is replayed unchanged. This generalizes the
+[variable-rate absolute cone](#fresh-spatial-cones-with-a-variable-contact-correlation).
+
+The retained receipt first reconstructs and replays the
+whole original-root \([749/1000,751/1000]\) tree. On the nested
+band \([749999/10^6,750001/10^6]\) it excludes three entire
+unresolved parent leaves using the fresh signed cones.
+Their depths are 16, 18 and 18, and their combined ambient
+fraction is \(3/131072\). All three intersect the representative
+wedge. The directed upper margins are below
+\(-2.14\cdot10^{-8}\), \(-7.73\cdot10^{-8}\), and
+\(-1.16\cdot10^{-8}\), respectively. This leaves 19,224
+unresolved leaves, including 2,333 wedge representatives.
+
+A matched unsigned numerical model returned nearly feasible
+conic points on two of these three leaves at the band center.
+The third also had an unsigned directed exclusion on this nested
+band. A fourth selected parent leaf retained feasible numerical
+points in the signed relaxation at the center and both endpoints
+of the larger band. At the center its residual was about
+\(6.15\cdot10^{-12}\), with first and second weights \(0.272790\)
+and \(0.206143\), panel impurity \(0.346319\), and signed
+mismatch \(0.313340\). These occupancy checks concern the conic
+relaxation. The interval charge absorbs all three directed
+margins over the wider \([0.749,0.751]\) band.
+
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python \
+      research/plurality-stability/check_three_cell_signed_contact_signed_transfer.py \
+      --verify research/plurality-stability/three_cell_signed_contact_signed_transfer_band_verification.json.xz \
+      --workers 8
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python \
+      research/plurality-stability/check_three_cell_signed_contact_signed_transfer.py \
+      --verify --band 749999/1000000 750001/1000000 --workers 8
+
+[Signed band receipt](three_cell_signed_contact_signed_transfer_band_verification.json.xz)
+
+### Correlation subdivision with interpolated conic rays
+
+A directed interpolation test reduces the interval charge.
+Let \(\mathscr F(r,x)\) be the conic row vector of the fresh
+model at \(r\) on fixed candidate coordinates \(x\).
+On one segment \([l,u]\), normalize the two valid endpoint
+rays \(y_l,y_u\) by their positive slope multipliers.
+For \(r=(1-t)l+tu\) set \(y=(1-t)y_l+ty_u\).
+The interpolated ray lies in the same dual cone.
+The difference from the convex combination of the endpoint
+pairings is
+\[
+  y\cdot[\mathscr F(r,x)-(1-t)\mathscr F(l,x)-t\mathscr F(u,x)]
+   +t(1-t)(y_l-y_u)\cdot[\mathscr F(u,x)-\mathscr F(l,x)] .
+\]
+Only the four target-rate rows contribute.
+With \(\Delta=u-l\), the absolute error is bounded by
+\(\Delta^2/8\) times the larger endpoint-direction curvature
+bound, plus \(\Delta/4\) times the derivative bound for the
+difference direction. The code differentiates the explicit
+simplex values and Hermite factors through these two orders.
+The absolute spectrum has mass \(2/3\), and the first two
+weights use the exact same joint coordinate support throughout
+the segment. Each affine endpoint bound holds for every
+candidate \(x\) in the box regardless of its contact rate.
+At an actual contact the interpolated pairing is nonnegative,
+so a strictly negative upper bound excludes the segment.
+
+The replay checks contiguous chains of rational endpoint rays
+on three original-root leaves. Their scopes and weakest
+directed normalized upper margins are as follows.
+
+| Leaf depth | Correlation interval excluded | Upper margin below |
+| --- | --- | --- |
+| 18 | \([0.749,0.751]\) | \(-3.33\cdot10^{-7}\) |
+| 18 | \([0.7491,0.751]\) | \(-4.02\cdot10^{-8}\) |
+| 16 | \([0.749,0.7509]\) | \(-4.15\cdot10^{-7}\) |
+
+The full original band uniformly loses one leaf, leaving 19,226
+unresolved and 2,335 wedge representatives.
+On the common interval \([0.7491,0.7509]\) it loses all three,
+leaving 19,224 unresolved and 2,333 wedge representatives.
+The full-band chain uses four endpoints \(0.749,0.7492,0.7502,0.751\).
+The two endpoint pilots outside the second and third certified
+intervals were solver-unresolved. This is a uniform improvement
+in the original-root frontier, with the remaining leaves still open.
+
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python \
+      research/plurality-stability/check_three_cell_signed_contact_signed_transfer.py \
+      --verify research/plurality-stability/three_cell_signed_contact_signed_transfer_interpolation_verification.json.xz \
+      --workers 8
+
+[Exact endpoint-ray chains](three_cell_signed_contact_signed_transfer_interpolation_verification.json.xz)
+
+The same panel grid can transport an actual-correlation winner
+inequality at a frozen kernel. For each label pair \(j,k\), let
+\(b_{Ci}=\int_{C\cap A_i}(T_r-T_q)(1_{A_j}-1_{A_k})\,d\gamma\)
+and \(m_{Ci}=\gamma(C\cap A_i)\).
+These are the corrections to the corresponding frozen score
+differences. Because the assigned panels are disjoint, applying
+Cauchy–Schwarz on each gives the joint budget
+\[
+  \sum_{C,i:m_{Ci}>0}\frac{b_{Ci}^2}{m_{Ci}}
+    \le \sum_{m\ge1}(r^m-q^m)^2 W_m(1_{A_j}-1_{A_k})
+    \le \frac23\sup_{m\ge1}(r^m-q^m)^2 .
+\]
+An empty assigned panel has zero correction. The first
+inequality allows the budget to retain the same label-pair
+spectrum as the frozen cone. This is a necessary constraint for
+a model with winner rows. The receipts above omit those rows.

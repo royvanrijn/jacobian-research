@@ -208,6 +208,223 @@ which proves (QJ1).
 [Calibration criterion](https://arxiv.org/pdf/1905.00623)
 [One-dimensional rearrangement, through the Riesz inequality](https://arxiv.org/pdf/math/0506336)
 
+## Polynomial coercivity by neighboring fibers
+
+For every ordinary \(B=Y\) off the centered disk \(B_R\), \(R\ge1\),
+the same mismatch area \(m\) satisfies
+\[
+                         \mathcal J(B)\ \ge\ \frac{m^2}{8\,000\,000 R^3}.
+                                                               \tag{QJ6}
+\]
+The three slacks from (J10)–(J13) can pay for one another along a
+pair of neighboring fibers. This allows unrestricted measurable
+threshold increments.
+
+### The interval chain
+
+Put \(\Psi(v)=|v|\min(|v|,1)\). Cover \([-R,R]\) by \(N=\lceil
+8R\rceil\) consecutive intervals \(I_1,\ldots,I_N\) of length
+\(\ell=1/4\) starting at \(-R\), and set \(I_0=[-R-\ell,-R]\).
+Denote the union of ordered pairs \((s,t)\in I_j\times I_{j-1}\)
+by \(\mathcal E\). These satisfy \(0\le s-t\le1/2\).
+For a nonnegative function \(f\) supported in \([-R,R]\), let
+\(d_f(s,t)=(f(s)-f(t))_+\) and \(E_f=\int_{\mathcal E}\Psi(d_f)\).
+Independent uniform points in a chain of intervals give
+\(f(s_j)\le\sum_{k\le j}d_f(s_k,s_{k-1})\), since \(f\) is
+zero on \(I_0\). Squaring before integrating, Cauchy–Schwarz
+gives
+\[
+ \int f^2 \le \frac{N(N+1)}{2\ell}
+               \int_{\mathcal E} d_f^2 \le 180R^2 \int_{\mathcal E}d_f^2 .
+\]
+This also proves the pinned \(L^2\) estimate for signed functions
+by applying it to their absolute values.
+
+To keep the linear part of \(\Psi\), use \(v\le\sqrt{\Psi(v)}+\Psi(v)\)
+for \(v\ge0\). Let \(J_f=\int f\). Averaging the same chain before
+squaring gives each edge \(k\) weight \(N-k+1\). If its \(\Psi\)
+integral is \(E_k\), its contribution to \(J_f\) is at most
+\((N-k+1)(\sqrt{E_k}+E_k/\ell)\). Consequently
+\[
+ J_f\le \sqrt{285R^3 E_f}+36R E_f,
+ \qquad
+ J_f^2\le861R^3 E_f\quad\text{if }0\le f\le4R.                 \tag{QJ7}
+\]
+Indeed \(\sum_{k=1}^N k^2\le285R^3\), \(N/\ell\le36R\) and
+\(J_f\le8R^2\). For \(J_f>0\), use
+\(\sqrt{285R^3E_f}\le J_f/2+285R^3E_f/(2J_f)\).
+These are one-dimensional finite-horizon Dirichlet estimates.
+[Foss, Theorem 5.2](https://arxiv.org/abs/1911.10292)
+
+### The third label pays for large width increments
+
+Write \(q_s=m_s/2\) and use the score coordinate
+\(g=-s-x/\sqrt3\) on the half-plane \(x>0\). At \(s\) it
+ranges over \(g<U_s=-s\), and the centered third indicator
+is \(1_{\{g>D_s\}}\), where \(D_s=U_s-q_s/\sqrt3\).
+The reference threshold is \(\min(0,U_s)\). For \(t\le s\)
+set
+\[
+ d=|D_s-\min(D_t,U_s)|,\qquad
+ f(s)=|D_s-\min(0,U_s)|=\frac{|m_s-m_Y(s)|}{2\sqrt3}.
+\]
+Clipping both \(D_t\) and \(\min(0,U_t)\) at \(U_s\) is a
+contraction, with the latter becoming \(\min(0,U_s)\). Thus
+\[
+ (f(s)-f(t))_+\le d,\qquad |q_s-q_t|\le\sqrt3(d+s-t).
+                                                               \tag{QJ8}
+\]
+The second inequality uses
+\(0\le D_t-\min(D_t,U_s)\le s-t\).
+
+The two thresholds \(D_s,\min(D_t,U_s)\) enclose an interval
+of length \(d\) in the common score-coordinate domain.
+On this interval one fiber has third indicator one and the
+other zero. Of pairs in the interval with score separation
+at most \(1/2\), retain the orientation for which the fiber
+with indicator one has the lower score. This triangle or
+truncated triangle has area at least
+\((d/2)\min(d,1/2)\). The pointwise scalar calibration slack
+is two on these pairs. The Jacobian \(dx\,dy=3\,dg\,dg'\),
+and the physical pair displacement has squared norm at most
+\(13/4\) since
+\(|x-y|\le\sqrt3(|s-t|+|g-g'|)\).
+The kernel in (J10) is at least \(2k\) there, where
+\(k=e^{-13/8}/(2\pi)>1/32\). Denote by \(W(s,t)\) the
+contribution of this orientation of the fiber pair to
+the scalar calibration. Then
+\[
+ W(s,t)\ge 6k d\min(d,1/2),\qquad
+ \Psi((f(s)-f(t))_+)\le(3k)^{-1}W(s,t).                     \tag{QJ9}
+\]
+The clipping matters on the positive ray. For \(0<t<s\),
+if \(q_s=0\) and \(0<q_t\le\sqrt3(s-t)\), then there are no
+inversions between these two fibers. Every point of label
+\(M\) on \(t\) has score at least \(U_s\). In this example
+\(f(s)<f(t)\) and the two-sided width difference is nonzero.
+The left-pinned chain requires only the increasing part.
+
+### The sorting and centering slacks
+
+For an ordered neighboring pair \((s,t)\), let \(S_A,S_B\)
+be the two (J12) slacks integrated in the normal
+displacement and multiplied by \(\phi(s-t)\).
+Let \(C\) be the (J13) slack times \(\phi(s-t)\).
+For these three quantities we use only one order,
+accounting for the factor \(1/2\) in the ordinary cut
+by symmetry. The scalar term \(W\) already uses one
+order in (J10). In particular
+\[
+             \int_{\mathcal E}(S_A+S_B+C+W)\le\mathcal J(B).
+                                                               \tag{QJ10}
+\]
+
+Put \(u=|c_s-c_t|\), \(v=|q_s-q_t|\). The centering
+slack before multiplication by \(\phi(s-t)\) is
+\(\int_{-u}^u(u-|z|)2\phi(v+z)\,dz\).
+For \(v\le2\), symmetrize in \(z\) and use
+\(\phi(v+z)+\phi(v-z)\ge2\phi(\sqrt{v^2+z^2})\).
+Restrict to \(0\le z\le\min(u,1)\).
+This gives \(C\ge\phi(1/2)\phi(\sqrt5)\Psi(u)\ge\Psi(u)/90\).
+For \(v>2\), (QJ8)–(QJ9) give
+\(W\ge3k(1/\sqrt3-1/4)v\ge v/34\).
+This pays for \(\Psi(u)\) if \(u\le2v\).
+If \(u>2v>4\), restrict the centering integral to
+\(|v+z|\le1/2\), where \(u-|z|\ge3u/8\).
+This gives \(C\ge (3/4)\phi(1/2)^2 u\).
+Combining the cases yields
+\[
+                              \Psi(u)\le90(C+W).             \tag{QJ11}
+\]
+Under a uniform increment bound \(|a_s-a_t|,|b_s-b_t|\le L\)
+on the edge, strong convexity also directly gives
+\(C\ge2\phi(s-t)\phi(L)u^2\).
+
+For label \(A\), put \(d_A=|\delta_A(s)-\delta_A(t)|\),
+\(\alpha=|a_s-a_t|\), and take \(h_0=a_t-a_s\).
+At that shift the reference halflines agree, so the triangle
+inequality gives the lower bound \(d_A\) on the changed
+fibers' disagreement. At other shifts, compare the two
+fibers after subtracting their respective mass-matching
+halflines. The reverse triangle inequality gives
+disagreement at least \(d_A-|h-h_0|\). Subtracting the
+lower bound in (J12) shows
+\[
+          \operatorname{Slack}_A(s,t,h)\ge d_A-2|h-h_0|.
+\]
+Integrating over \(|h-h_0|\le\min(d_A,1)/4\) yields
+\[
+ S_A\ge\tfrac14\phi(s-t)\phi(\alpha+1/4)\Psi(d_A).
+\]
+In particular \(S_A\ge\Psi(d_A)/400\) when \(\alpha\le2\).
+
+For \(\alpha>2\), the two centering and width slacks
+control \(\alpha\), since \(\alpha\le u+v\).
+If \(v<3/2\), then \(u\ge\alpha/4\) and \(u\ge1/2\).
+Use the symmetrized centering estimate with \(\sqrt{13}/2\)
+in place of \(\sqrt5\), which gives \(C\ge\alpha/300\).
+If \(v\ge3/2\) and \(\alpha\le2v\), then
+\(d\ge(1/\sqrt3-1/3)v\) by (QJ8) and
+\(\min(d,1/2)\ge9/25\). This gives \(W\ge v/62\ge\alpha/124\).
+If \(\alpha>2v\), then (QJ11) controls \(u\ge\alpha/2>1\).
+Thus \(\alpha\le300(C+W)\).
+For \(d_A\le3\alpha\) this pays for \(\Psi(d_A)\).
+For \(d_A>3\alpha>6\), use \(|h|\le1/4\) in the
+sorting bound, giving slack at least \(d_A/4\) and
+\(S_A\ge d_A/100\). The right halfline has the same proof.
+In summary
+\[
+       \Psi(d_i)\le400 S_i+900(C+W),\qquad i=A,B.            \tag{QJ12}
+\]
+This step pays for large threshold shifts directly in
+the joint energy. An assumption on their frequency or
+an averaged increment bound is unnecessary.
+
+### Combining the estimates
+
+Use (QJ7) for \(\delta_A,\delta_B,|c|,f\), each bounded by
+\(4R\) from compact support. Write
+\(J_S=\int_{\mathcal E}(S_A+S_B)\) and
+\(J_{CW}=\int_{\mathcal E}(C+W)\).
+The mismatch bound in the fixed-exterior comparison gives
+\(m\le J_{\delta_A}+J_{\delta_B}+2J_{|c|}+2\sqrt3 J_f\).
+The two sorting energies sum to at most
+\(400J_S+1800J_{CW}\). The other two energies are at most
+\(90J_{CW}\) and \(11J_{CW}\).
+Therefore
+\[
+ m\le \sqrt{861R^3}\left(\sqrt{800J_S}
+               +(60+2\sqrt{90}+2\sqrt{33})\sqrt{J_{CW}}\right).
+\]
+Cauchy–Schwarz and (QJ10), using
+\(861(800+91^2)<8\,000\,000\), prove (QJ6).
+
+The same edge energy also controls central area more strongly.
+For \(1\le M\le R\), only \(10M\) endpoint cells can intersect
+\([-M,M]\). In the \(L^1\) chain, the weight of an edge is at
+most \(10M\), so the sum of squared weights is at most
+\(900 M^2 R\). The linear term has coefficient \(40M\) and
+\(\int_{-M}^M f\le8MR\). The same Young inequality now gives
+\((\int_{-M}^M f)^2\le1540 M^2R E_f\).
+Apply this estimate to each of the four fiber functions.
+The sum of their contributions on \([-M,M]\) bounds the
+label discrepancy inside \(B_M\); hence
+\[
+           |\{B\ne Y\}\cap B_M|^2
+                      \le14\,000\,000\,M^2R\,\mathcal J(B).
+                                                               \tag{QJ13}
+\]
+
+The exponent three is sharp for a bound in terms of the
+**total** changed area. For fixed small \(t>0\) use the
+cutoff translation in (J4). Its defect is supported in
+\(B_{3R}\) and its relative cut is \(O(t^2/R)\).
+In \(B_{R/2}\) it is the literal translation of the tripod.
+A vector transverse to one open ray changes a strip of
+width proportional to \(t\) and length proportional to \(R\)
+there, so \(m\) is at least a constant times \(tR\).
+[Cutoff translation estimate (J4)](EUCLIDEAN_THREE_CELL_JUNCTION.md#a-fractional-obstruction-to-convex-total-variation-calibration)
+
 ## Pinning a noise-scale model without enumeration
 
 Let \(u\) be an ordinary Euclidean unit-kernel profile
@@ -237,12 +454,97 @@ test when a tripod exterior can be checked with that
 accuracy. The small prefactor \(\kappa_R\) is a cost of
 this particular exterior pinning argument.
 
-For example, at \(R=5\), a width-20 annulus leaves a Gaussian
-tail charge below \(5\cdot10^{-85}\). Ambient annular mismatch
-at most \(4\cdot10^{-79}\) and cut gain at most \(10^{-78}\)
-then suffice to make the interior mismatch at most \(1/2000\).
-The annular mismatch budget shows where this particular route
-to a fitted rank-two chart is costly.
+A relative bound uses both defect sets in the exterior error.
+Write \(m_{\rm in}=|\{u\ne Y\}\cap B_R|\) and let the width-\(L\)
+annulus have mismatch area \(A_{\rm ann}\).
+The exterior error in (QJ2) pairs only the changed interior with
+the discrepant exterior. Its absolute value is at most
+\(4b\,m_{\rm in}\), with \(b=A_{\rm ann}/(2\pi)+e^{-L^2/2}\).
+Here the tail bound applies at each changed interior point.
+Write \(\kappa=\max(\kappa_R,1/(8\,000\,000R^3))\).
+For \(B=u\) inside \(B_R\) and \(Y\) outside it, the two
+comparisons give
+\[
+ \kappa\,m_{\rm in}^2\le\mathcal J(B)\le\varepsilon+4b\,m_{\rm in},
+ \qquad
+ m_{\rm in}\le \frac{2b+\sqrt{4b^2+\kappa\varepsilon}}{\kappa}.
+                                                               \tag{QJ14}
+\]
+In particular the response to annular mismatch is linear.
+Using \(m_{\rm in}\le\sqrt{\mathcal J(B)/\kappa}\) in the upper
+bound and applying (QJ13) yields, for \(1\le M\le R\),
+\[
+   |\{u\ne Y\}\cap B_M|
+   \le \sqrt{14\,000\,000}\,M\sqrt R\,
+                     \left(\sqrt\varepsilon+\frac{4b}{\sqrt\kappa}\right).
+\]
+The annular term in a fixed central window thus grows at most
+quadratically in the comparison radius when using (QJ6).
+
+For example take \(R=5\), \(L=9\).
+Annular mismatch at most \(4\cdot10^{-13}\) and cut gain at most
+\(10^{-16}\) imply \(m_{\rm in}\le1/2000\).
+Indeed \(\kappa\ge10^{-9}\) and
+\(\varepsilon+4b/2000<\kappa/2000^2\).
+This replaces the exponentially small annular budget of the
+distant-strip estimate. With larger windows, a mesoscopic
+model test must still supply accuracy at the radius it returns.
+For a fixed central radius, it suffices along a sequence
+\(R\to\infty\) that \(R\varepsilon\) and \(R^2 A_{\rm ann}\)
+tend to zero, with width \(L\ge\sqrt{6\log R}\).
+Using (QJ16) for exact Gaussian maximizers, the gain condition
+follows from \(R^5e(1+M)\to0\), where \(M\) here denotes the
+bounded physical location of the window. Qualitative model
+convergence leaves the needed annular accuracy at the returned
+radius unevaluated.
+
+### Gaussian compact replacements with polynomial radius cost
+
+Let \(A\) be an actual balanced planar Gaussian maximizer
+with coarse label distance at most \(10^{-8}\) from a
+simplex. Rescale at \(x_0\in B_M\) by \(e\) and let
+\(\delta=e(1+M)\), \(R\ge1\). If \(\delta R^2\le10^{-12}\),
+its Euclidean cut gain under any ordinary replacement in
+\(B_R\) is at most
+\[
+                      6\cdot10^{12}R^2 e+140R^4\delta.
+                                                               \tag{QJ16}
+\]
+To see this use the two separated volume corrections from
+the pairwise argument. Their supports can be chosen disjoint
+from the changed ball of physical radius \(Re\le10^{-12}\).
+The mass error in the label plane is at most
+\(9R^2 e^2\phi_a(x_0)\), since the ratio of the Gaussian
+marginal to \(\phi_a(x_0)\) on that ball is at most
+\(\exp(e^2M^2/(8a^2)+eMR)<2\).
+The parameter norm is at most \(4\cdot10^5\) times the
+mass error, inside the stated small parameter box.
+Apply the derivative bound for these remote flows to the
+partition after the replacement. Its widened noise is at
+most \(4e+R^2e^2\) by the two-marginal estimate and the
+global Gaussian density bound. Thus the cut derivative
+bound \(10^6e\) in each flow direction still holds.
+The repair cost divided by \(e^2\phi_a(x_0)\) is at most
+\(6\cdot10^{12}R^2 e\).
+
+In the rescaled uncorrected comparison the midpoint density
+ratio has error at most
+\(\delta(2|q|+|q|^2)\exp(2\delta |q|)\) for midpoint
+coordinate \(q\), as in the radius-\(1/8\) calculation.
+If a pair meets \(B_R\) and its displacement has norm \(t\),
+then \(|q|\le R+t/2\). The error is at most
+\(R^2\delta (3+2t+t^2/4)\exp(.02+.01t)\).
+Its expected factor multiplying \(R^2\delta\) is below 20
+for a standard planar Gaussian displacement. For example
+use \(2t\le1+t^2\) in the polynomial and exponent and
+integrate the zero and second moments of the resulting
+Gaussian. Integrating over the two orders and the ball
+area gives the second term in (QJ16). The corrected
+competitor is balanced, which proves the gain bound.
+The radius-five pinning example has \(\varepsilon\le10^{-16}\)
+whenever \(\delta\le6\cdot10^{-31}\). It still requires the
+annular mismatch assumption.
+[Remote Gaussian volume corrections](THREE_CELL_NEAR_ONE_QUANTITATIVE_TRANSVERSALITY.md#explicit-transfer-to-bounded-gaussian-noise-windows)
 
 ## A quantitative rank-two check for a fitted tripod
 
@@ -287,6 +589,54 @@ maximizers, the conditional mean and variance errors
 from (MR1) must fit inside the same score and gradient
 tolerances.
 [Approximate minimality for Gaussian maximizers](THREE_CELL_NEAR_ONE_MULTISCALE_RIGIDITY.md#transfer-to-actual-gaussian-maximizers)
+
+## Direct transversality at a fitted halfplane
+
+Suppose adjusted scores in noise coordinates differ at a
+point by at most \(10^{-4}\) per label from the scores of a
+Euclidean binary halfplane, and the contrast gradient differs
+by at most \(10^{-2}\) in norm. The model scores are
+\(\Phi(t),1-\Phi(t),0\), where \(t\) is signed distance to the
+line. The spectator cannot be a winner since the maximum model
+score is at least \(1/2\). If the two present labels tie, then
+\(|\Phi(t)-1/2|\le10^{-4}\), which gives \(|t|<1/1000\) by
+integrating \(\phi\). Their adjusted difference has gradient
+norm at least \(2\phi(1/1000)-10^{-2}>3/4\) and their score
+gap over the spectator exceeds \(49/100\).
+The same score and gradient estimates from a radius-five
+mismatch bound in the tripod test apply to this binary template.
+A constant template with the same score accuracy has a
+unique winner. These tests give the needed transversality
+directly wherever there is an appropriate fitted model.
+For a fitted tripod at its triple tie, the singular-value
+estimate gives each pair gradient a lower bound of \(1/3\).
+For actual Gaussian scores the transfer to these fitted
+tests is explicit. At \(x_0\in B_M\) rescale around \(x_0\)
+by the noise length \(e\). At the resulting origin the
+conditional kernel has center \(-e x_0/2\) and standard
+deviation \(a=\sqrt{(1+r)/2}\). Its center has derivative
+\(rI\) with respect to the rescaled input. For \(r\ge3/4\)
+one has \(1-a\le e^2/7\). The unit-direction derivatives
+of the density \(G_a\) satisfy
+\[
+ \|\partial_v G_a\|_1<1,\quad
+ \|\partial_v\partial_w G_a\|_1<3,\quad
+ \|\partial_a G_a\|_1<5,\quad
+ \|\partial_a\partial_v G_a\|_1<8 .
+\]
+Indeed the respective bounds from the Gaussian derivative
+formulas are \(\sqrt{2/\pi}/a\), \(2/a^2\), \(4/a\),
+and \(7\sqrt{2/\pi}/a^2\).
+Consequently the score and scaled-gradient differences
+from convolution at unit variance and zero translation
+are at most \(eM/2+5e^2/7\) and
+\(3eM/2+(8/7+1/2)e^2\), respectively.
+If \(e(1+M)\le10^{-6}\), the centered prices have magnitude
+at most \(10^{-5}\), and the area fit within the radius-five
+noise window is at most \(1/2000\), these additional
+errors fit inside the stated score and contrast tolerances.
+This applies at a halfplane tie or a tripod triple tie,
+with poses chosen in each window.
 
 ## Explicit radii from local transversality
 
@@ -400,6 +750,20 @@ at least \(c_0/2\) and the error at most
 \(c_0\kappa_R m^2/4\). Apply (QJ1) and return to
 physical coordinates. This quantifies (P9) for its
 bounded-support class.
+
+Using (QJ6) in the same comparison gives a polynomial noise
+condition. If
+\[
+                    e^2\le\frac{1}{30\,000\,000\,000 R^6},
+                                                               \tag{QJ15}
+\]
+then the lower bound in (QJ3) holds with
+\(1/(8\,000\,000 R^3)\) in place of \(\kappa_R\).
+Indeed \(2800 e^2 R^3\le1/2\) and
+\(22424c_0\cdot8\,000\,000<30\,000\,000\,000\).
+For \(R=5\), \(\rho\ge1-10^{-15}\) suffices for a
+defect supported inside the centered radius-\(5e\) ball.
+For \(R=1\), the criterion in (QJ3) remains stronger.
 
 ## Explicit core coercivity and the quadratic cutoff term
 
@@ -592,14 +956,13 @@ also exceeds \(1/256\). This proves (QJ5).
 At \(R=500\) the coefficient \(15/R^2\) of the
 quadratic annular cutoff is \(0.00006\). Thus the
 leading annular penalty is smaller than the explicit
-exterior and core coercivity constants. The
-bounded-chart relative errors and the model
-approximation still need a quantitative budget for
-actual maximizing partitions. The conditional cutoff
-in (QJ3) instead applies to a whole defect supported
-on a fixed noise-scale ball. Its dominant small
-factor is the Gaussian weight \(\exp(-6R^2)\) in
-the pinned fiber comparison.
+exterior and core coercivity constants.
+[The full relative error budget](THREE_CELL_NEAR_ONE_RELATIVE_ERROR_BUDGET.md)
+makes the comparison effective under explicit chart and
+confinement hypotheses. Matching arbitrary maximizers to
+those hypotheses remains open. The conditional cutoffs
+(QJ3) and (QJ15) apply to whole defects supported on a
+fixed noise-scale ball.
 
 [The directed scalar checker](check_three_cell_quantitative_junction.py)
 verifies the numerical margins and the stated choices of constants.
