@@ -8,7 +8,7 @@ aligned windows, and proves a weaker uniform collision bound.
 ## The collision criterion
 
 **Theorem (Two-family constant–derivative lift).**
-Let \(p\) be prime, \(J(n)=v_p(n!)\), and \(N=p^r u\) with \(p\nmid u\).
+Let \(p\) be prime, \(J(n)=v_p(n!)\), and \(N=p^r u\).
 Take a window \([A,N)\) with \(A=N-W>0\), \(W\le p^r\), and write
 \(D=J_p(W-1)=J(N-1)-J(A)\). Assume \(D\le r\) and \(0\le s<r\).
 For an index offset \(j\) define
@@ -108,7 +108,8 @@ If (1) holds for all \(r\ge r_0\), and the smaller sizes below \(r_0\)
 have compatible covers of width at most \(41j\), the construction
 closes every jump by strong induction on size. Its width is less than
 \(41r\). The [all-boundary induction and compactness argument](ERDOS_404_FACTORIAL_SUMS.md#uniform-lifting-obligation)
-then gives \(f(1,41)=\infty\) and the infinite sequence.
+then gives \(f(1,41)=\infty\) and the infinite sequence. The classification
+of other starting points and primes remains a separate question.
 
 ## Exact Fourier formulation
 
@@ -268,12 +269,12 @@ valuation \(v_j\) by \(p^{v_j}\) times its least positive unit lift
 modulo \(p^B\), where \(B\ge1\). This preserves the offset valuations,
 the first \(B\) unit digits, and the constant and derivative recurrence
 congruences modulo \(p^{v_{j+1}+B}\) and \(p^{v_j+B}\), respectively.
-There are at most \(p\) terms at each valuation up to \(D\). Every
-new constant sum lies between zero and
-\(p^{D+B}p^2/(p-1)\). In any prescribed lower class the upper
-constant support therefore has size at most
-\(1+p^{B-s}p^2/(p-1)\), regardless of the exact derivative class.
-If \(B\le r-2\), this is less than \(p^{r-s}/2\) for \(p=41\) and
-\(r>s\). Such truncated data force the surrogate ratio above the
+There are at most 18 terms in one family at each valuation up to
+\(D\). Every new constant sum is less than
+\(18p^{D+B+1}/(p-1)\). In any prescribed lower class the upper constant
+support therefore has size at most \(1+18p^{B-s+1}/(p-1)\), irrespective
+of the exact derivative class. Even with \(B=r-1\), this bound is
+\(1+0.45p^{r-s}<p^{r-s}/2\) for \(p=41\) and \(r>s\).
+Such truncated data force the surrogate ratio above the
 threshold in (1). An argument based only on these growing but
 truncated unit congruences cannot establish (1) for the true factorials.

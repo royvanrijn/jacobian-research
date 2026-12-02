@@ -50448,6 +50448,12 @@
           "source": "factorial/ERDOS_404_FACTORIAL_SUMS.md"
         },
         {
+          "node": "GAP-FACT-ERDOS404-CONSTANT-DERIVATIVE-EXPONENTIAL-COLLISIONS",
+          "kind": "mathematical",
+          "source": "factorial/ERDOS_404_CONSTANT_DERIVATIVE_LIFT.md",
+          "question": "Find a cutoff r0 such that the aligned constant–derivative construction (or its wide variant) has R_1^(-1)+R_2^(-1)>41^(r-6) for every r>=r0, and cover the finitely many remaining smaller jumps with local widths at most 41j. The proved uniform 2^(-c r/log r) decay leaves a logarithmic loss in the exponent."
+        },
+        {
           "node": "GAP-SFC-HOMOGENEOUS-TRINOMIAL-HARMLESS-GCD",
           "kind": "mathematical",
           "source": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_SHORT_SPANS.md",
@@ -50719,7 +50725,8 @@
         "GAP-BPT-BAD-PRIME-LIFT-NONLIFTING",
         "GAP-FACTORIAL-MULTIVARIATE-UNRESTRICTED-POSITIVE-CONTACT-NONLIFTING",
         "GAP-SFC-PRIMITIVE-MARKED-COMPOSITION-CONTACT",
-        "GOAL-SFC-POLYNOMIAL-MONOMIAL-LINEAR-WINDOWS"
+        "GOAL-SFC-POLYNOMIAL-MONOMIAL-LINEAR-WINDOWS",
+        "GAP-FACT-ERDOS404-CONSTANT-DERIVATIVE-EXPONENTIAL-COLLISIONS"
       ],
       "scope_note": " The dense univariate quadratic sharp-window problem is proved by the complete divided-power argument. Its earlier partial resonance frontier and exact equivalence also yield all remaining rational pair coprimality; full binary quadratic SFC and SFC(2) remain open. The new no-carry ordinary Newton-polygon/factor-degree proof removes the height guard and strengthens a necessary dense resonance criterion. Hurwitz integrality is not asserted, and the no-height packet alone supplies no universal Dense seed. Quadraticmomentnativepolygons now transfer atalloddprimeunitconstants, withfull equalityforpdividingmomentindex and a precise genericinitialblock. Bounded degree capacities give additional necessary resonance constraints; that native-polygon packet alone supplies no full quadratic Strong Factorial seed. The existing dense quadratic/residual-coprimality equivalence extends to restricted four-term binary and five-term ternary classes by a reversible linear-adjunction proof. All four restricted members are now proved via the complete Dense theorem; full binary/SFC2/SFC3 goals are not equivalent. The dense univariate quadratic support-three Strong Factorial window is proved by an independent divided-power Hensel factorization and different argument. Existing written equivalences propagate exactly the restricted assertions; full inhomogeneous binary quadratic, SFC(2) and SFC(3) goals remain open. Every nonzero one-variable polynomial of degree at most2 satisfies the actual-support Strong Factorial window. Independently proved sparse strata extend the existing Dense equivalence to this all-support assertion. Full binary quadratic SFC, SFC2 and SFC3 are not concluded. Additional exact binary quadratic sectors: even four-term phases on b=2a,b=2c,a=c; and every nonzero g(x+y) with deg g<=2, with actual support windows. These do not prove the full binary quadratic or SFC2/SFC3 goals. Symmetric bilinear four-support and full symmetric six-support binary quadratics have all-field Strong Factorial windows, with exact four-window transport to the five-term affine-face sector. General binary quadratic SFC/SFC2/SFC3 remain OPEN; no-cross symmetric five-support is a separate OPEN target. Local quadratic face-forcing branches v2z=-1 and>=1 are excluded. Exact exceptional quadratic-family pair-coprimeness is equivalent to the still-OPEN universalT3 gate; it conditionally suffices for the existing symmetric b0 five-window. Necessary prefix starts below46 are excluded without claiming universal closure. Full binary/SFC2/SFC3 remain OPEN. Exact q1/q2 exceptional pairs are coprime; actual symmetric five-moment prefix extends through2641. The remaining q>=5 pair criterion is a new OPEN member equivalent to oldR using proved finite context, retaining oldR/U and b0 only as conditional targets. No infinite/fullbinary/SFC2/SFC3 assertion is proved."
     },
@@ -304871,7 +304878,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "Uniform lifting obligation and A local covering criterion at every carry boundary"
           }
         ],
@@ -304891,7 +304898,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "Uniform lifting obligation; Small completed special case"
           }
         ],
@@ -304911,7 +304918,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "Uniform lifting obligation; Small completed special case"
           }
         ],
@@ -305089,7 +305096,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "Small completed special case"
           }
         ]
@@ -306101,7 +306108,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "A local covering criterion at every carry boundary"
           },
           {
@@ -306124,7 +306131,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "Proposition (Arbitrarily large finite factorial-sum excess)."
           }
         ]
@@ -306142,7 +306149,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "Proposition (Finite root bound for each fixed pattern)."
           }
         ]
@@ -306160,7 +306167,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "Proposition (Finite root bound for each fixed pattern)."
           }
         ]
@@ -306178,7 +306185,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "Theorem (Hausdorff dimension of constructed cancelling starts)."
           }
         ]
@@ -306196,7 +306203,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "Theorem (Hausdorff dimension of constructed cancelling starts)."
           }
         ]
@@ -306214,7 +306221,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "A periodic alphabet criterion"
           }
         ],
@@ -306235,7 +306242,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "The two block choices"
           },
           {
@@ -306266,7 +306273,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "Theorem (Dyadic cancellation dimension and excess density)."
           }
         ],
@@ -306287,7 +306294,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "Theorem (Dyadic cancellation dimension and excess density)."
           }
         ],
@@ -306308,7 +306315,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "Proposition (Dyadic tails miss a residue modulo sixteen)."
           }
         ]
@@ -306326,7 +306333,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "Proposition (Minimum lookback for full residue coverage)."
           }
         ]
@@ -306344,7 +306351,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "Proposition (Full coverage below the first size-nine jump)."
           },
           {
@@ -306373,17 +306380,17 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "Opening question of Erdős and Graham, uniform lifting obligation and finite-excess proposition"
           },
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "Prime 41 and equal low residues"
           },
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "Theorem (Dyadic cancellation dimension and excess density)."
           }
         ],
@@ -306631,7 +306638,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "Proposition (Size of corrections at large jumps)."
           }
         ]
@@ -313937,7 +313944,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "Prime 41 and equal low residues"
           },
           {
@@ -313963,7 +313970,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "Prime 41 and equal low residues"
           },
           {
@@ -313989,7 +313996,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "Corollary (Six digits inside the first size-eight jump)."
           }
         ],
@@ -314010,7 +314017,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "Theorem (Uniform eight-digit lift at prime 41)."
           },
           {
@@ -314041,7 +314048,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "Theorem (Uniform eight-digit lift at prime 41)."
           }
         ],
@@ -314062,7 +314069,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "Theorem (Uniform nine-digit lift at prime 41)."
           },
           {
@@ -314093,7 +314100,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "Theorem (Uniform nine-digit lift at prime 41)."
           }
         ],
@@ -314114,7 +314121,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "Disjoint families at the first size-nine boundary"
           },
           {
@@ -314155,8 +314162,128 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "A two-family Fourier criterion"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-CONSTANT-DERIVATIVE-LIFT",
+        "title": "Uniform lifting from two constant–derivative collision ratios",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "For 0<=s<r, D=J_p(W-1)<=r and a reserved cover modulo p^(D+s), split the unused terms into two disjoint families. Compare joint collisions at (X mod p^(D+r),Y mod p^D) and (X mod p^(D+s),Y mod p^D). For ratios R_i, the condition R_1^(-1)+R_2^(-1)>p^(r-s) suffices for a full local lift, uniformly in N/p^r. In particular R_i<2/p^(r-s) in both families suffices.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_CONSTANT_DERIVATIVE_LIFT.md",
+            "sha256": "c306c6a876e4ca5c7460c95d7d1001743bca4593feb9487775de52dba191ca2b",
+            "locator": "Theorem (Two-family constant–derivative lift)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-CONSTANT-DERIVATIVE-ENTROPY",
+        "title": "Aligned prime-41 windows with a joint entropy surplus",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "Assume all smaller internal size-j jumps have a cover of width at most 41j. With s=6, the admissible aligned construction has W=40r-O(log r), D+6<=r, an independent lower cover, and two disjoint families of at least (53165/3280)r-O(log r) terms each. The full joint modulus has at most 3r log_2(41) binary digits and the asymptotic surplus exceeds 0.13618r bits per family before alignment losses.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_CONSTANT_DERIVATIVE_LIFT.md",
+            "sha256": "c306c6a876e4ca5c7460c95d7d1001743bca4593feb9487775de52dba191ca2b",
+            "locator": "Proposition (Aligned prime-41 entropy surplus)."
+          },
+          {
+            "path": "factorial/verify_erdos404_collision_window.py",
+            "sha256": "cdd1c4d410719846fa3b9e16fdec7a322ec26988a5c268fad0a42f691e36e797",
+            "locator": "build_window and exact entropy comparison"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-CONSTANT-DERIVATIVE-SUBEXP-COLLISION",
+        "title": "Relative collision decay from a terminal factorial lattice",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "Under the smaller-window hypothesis and the implemented split, both genuine constant–derivative ratios obey R<=2^(-c r/log r) for some c>0 at all sufficiently large r. A terminal width V of order r/log r has m injective late free terms and gives R<=41^(2J(V-1)+6) 2^(-m), after cancellation of the earlier collision law. The proof leaves the exponential target open.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_CONSTANT_DERIVATIVE_LIFT.md",
+            "sha256": "c306c6a876e4ca5c7460c95d7d1001743bca4593feb9487775de52dba191ca2b",
+            "locator": "Proposition (Subexponential relative collision bound)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "CERT-FACT-ERDOS404-CONSTANT-DERIVATIVE-CALIBRATION",
+        "title": "Exact ordinary dual-layer counts and full-ratio failure on narrow windows",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_computation",
+        "scope": "The fixed 17- and 18-offset families cover the cyclic ordinary joint quotient modulo 41^2 with squared counts 10517350 and 41507536. For the implemented narrow windows with D+6<=r the full diagonal and the lower layerwise bounds imply 41^(r-6) R>=2 separately in both families at r=10 through 19. At r=20 the narrow test is inconclusive, as are the wide tests at r=10,15,19,20. These are tests of the specified sufficient inequality.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_CONSTANT_DERIVATIVE_LIFT.md",
+            "sha256": "c306c6a876e4ca5c7460c95d7d1001743bca4593feb9487775de52dba191ca2b",
+            "locator": "Exact calibration of the proposed split"
+          },
+          {
+            "path": "factorial/verify_erdos404_collision_window.py",
+            "sha256": "cdd1c4d410719846fa3b9e16fdec7a322ec26988a5c268fad0a42f691e36e797",
+            "locator": "verify_local_alphabets and diagonal_bound"
+          },
+          {
+            "path": "factorial/verify_erdos404_prime41_size8.py",
+            "sha256": "2a271326be422a43d122053cd93fc41f083826386f700dc0985cf7f123080a09",
+            "locator": "Shared prime and reserved offsets"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-CONSTANT-DERIVATIVE-TRUNCATION-OBSTRUCTION",
+        "title": "Truncated unit congruences cannot force the collision criterion",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "Keep all derivative weights exact while retaining B unit digits and the valuation offsets of the constants. Least positive unit representatives preserve the recurrence congruences at those precisions, yet with at most 18 terms per valuation every lower fibre has at most 1+18*41^(B-s+1)/40 upper constants. This forces violation of the two-family threshold in the surrogate even at B=r-1, with no conclusion about the original weights.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_CONSTANT_DERIVATIVE_LIFT.md",
+            "sha256": "c306c6a876e4ca5c7460c95d7d1001743bca4593feb9487775de52dba191ca2b",
+            "locator": "Truncating the normalized constants loses the needed information"
           }
         ],
         "independent_replay": false,
@@ -314176,7 +314303,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "Proposition (Localization of sparse factorial switches)."
           }
         ],
@@ -314197,7 +314324,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "Proposition (Distinct upper residues from short factorial windows)."
           }
         ],
@@ -314218,7 +314345,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "A long finite dyadic carry"
           },
           {
@@ -314246,21 +314373,52 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "Theorem (Uniform nine-digit lift at prime 41)."
           },
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "Affine reduction for growing windows"
           },
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
             "locator": "A two-family Fourier criterion"
+          },
+          {
+            "path": "factorial/ERDOS_404_CONSTANT_DERIVATIVE_LIFT.md",
+            "sha256": "c306c6a876e4ca5c7460c95d7d1001743bca4593feb9487775de52dba191ca2b",
+            "locator": "Theorem (Two-family constant–derivative lift)."
           }
         ],
-        "next_action": "Prove a growing-precision upper overlap bound for two disjoint families or for one attainable suffix and the actual incoming carry. Under sparse smaller-jump windows, a short terminal family supplies exponentially many shifts in each low fibre. The needed distribution of the earlier family remains open. The first size-ten boundary lacks one digit."
+        "next_action": "Prove upper overlap in a common low fibre. The constant–derivative formulation gives an exact Fourier inequality and variable-width entropy surplus. The short-terminal argument gives subexponential relative decay and the required exponential scale remains open."
+      },
+      {
+        "id": "GAP-FACT-ERDOS404-CONSTANT-DERIVATIVE-EXPONENTIAL-COLLISIONS",
+        "title": "Exponential collision estimate for the prime-41 carry induction",
+        "kind": "gap",
+        "status": "open",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "evidence_type": "mathematical_obligation",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "scope": "Find a cutoff r0 such that the aligned constant–derivative construction (or its wide variant) has R_1^(-1)+R_2^(-1)>41^(r-6) for every r>=r0, and cover the finitely many remaining smaller jumps with local widths at most 41j. The proved uniform 2^(-c r/log r) decay leaves a logarithmic loss in the exponent.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_CONSTANT_DERIVATIVE_LIFT.md",
+            "sha256": "c306c6a876e4ca5c7460c95d7d1001743bca4593feb9487775de52dba191ca2b",
+            "locator": "Exact Fourier formulation"
+          },
+          {
+            "path": "factorial/ERDOS_404_CONSTANT_DERIVATIVE_LIFT.md",
+            "sha256": "c306c6a876e4ca5c7460c95d7d1001743bca4593feb9487775de52dba191ca2b",
+            "locator": "Proposition (Subexponential relative collision bound)."
+          }
+        ],
+        "next_action": "Bound the summed high-character Fourier mass relative to the low-character mass with the exact valuation offsets. The ordinary dual-layer contraction and short terminal injection do not yet control the needed exponential scale."
       },
       {
         "id": "ARITH-ABC-FREY-FULL-RESIDUAL-IMAGE-ODD-GE5",
@@ -510884,7 +511042,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+          "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
           "locator": "Uniform lifting obligation; Small completed special case"
         },
         "dependency_coverage": "partial"
@@ -510899,7 +511057,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+          "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
           "locator": "Opening scope and compactness; choose p=5"
         }
       },
@@ -510913,7 +511071,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+          "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
           "locator": "Proposition (Full coverage below the first size-nine jump)."
         }
       },
@@ -510927,7 +511085,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+          "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
           "locator": "Proposition (Finite root bound for each fixed pattern)."
         },
         "dependency_coverage": "partial"
@@ -510943,7 +511101,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+          "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
           "locator": "Theorem (Hausdorff dimension of constructed cancelling starts)."
         },
         "dependency_coverage": "partial"
@@ -510958,7 +511116,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+          "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
           "locator": "A periodic alphabet criterion"
         }
       },
@@ -510973,7 +511131,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+          "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
           "locator": "Theorem (Dyadic cancellation dimension and excess density)."
         }
       },
@@ -510988,7 +511146,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+          "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
           "locator": "Theorem (Dyadic cancellation dimension and excess density)."
         }
       },
@@ -517784,7 +517942,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+          "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
           "locator": "Prime 41 and equal low residues"
         }
       },
@@ -517798,7 +517956,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+          "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
           "locator": "Corollary (Six digits inside the first size-eight jump)."
         },
         "dependency_coverage": "complete"
@@ -517813,7 +517971,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+          "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
           "locator": "Theorem (Uniform eight-digit lift at prime 41)."
         },
         "dependency_coverage": "complete"
@@ -517828,7 +517986,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+          "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
           "locator": "Theorem (Uniform nine-digit lift at prime 41)."
         },
         "dependency_coverage": "complete"
@@ -517844,9 +518002,25 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+          "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
           "locator": "Local boundary induction and the cancellation target"
         }
+      },
+      {
+        "id": "ERDOS404-CONSTANT-DERIVATIVE-COLLISIONS-TO-UNBOUNDED-JUMPS",
+        "premises": [
+          "FACT-ERDOS404-CONSTANT-DERIVATIVE-LIFT",
+          "FACT-ERDOS404-CONSTANT-DERIVATIVE-ENTROPY",
+          "GAP-FACT-ERDOS404-CONSTANT-DERIVATIVE-EXPONENTIAL-COLLISIONS"
+        ],
+        "conclusion": "GAP-FACT-ERDOS404-PRIME41-UNBOUNDED-JUMPS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/ERDOS_404_CONSTANT_DERIVATIVE_LIFT.md",
+          "sha256": "c306c6a876e4ca5c7460c95d7d1001743bca4593feb9487775de52dba191ca2b",
+          "locator": "Aligned windows and the entropy budget, strong induction on size"
+        },
+        "dependency_coverage": "complete"
       },
       {
         "id": "FREY-TRACE-IMAGE-TO-JOINT-DIVISION-FIELD",
@@ -614018,7 +614192,8 @@
           "title": "Optimal inverse Littlewood–Offord theorems",
           "citation": "Hoi Nguyen and Van Vu, arXiv:1004.3967v2, Theorem 3.2.",
           "urls": [
-            "https://arxiv.org/pdf/1004.3967v2#page=10"
+            "https://arxiv.org/pdf/1004.3967v2#page=10",
+            "https://arxiv.org/pdf/1004.3967v2#page=7"
           ],
           "local_sources": [
             {
@@ -614038,6 +614213,14 @@
                 "EXT-ABC-NGUYEN-VU-LONG-SUMSET-INVERSE",
                 "ARITH-ABC-COMPLETE-LETTER-POLYNOMIALLY-LONG-SUMSET-INVERSE-SAVING"
               ]
+            },
+            {
+              "path": "factorial/ERDOS_404_CONSTANT_DERIVATIVE_LIFT.md",
+              "locator": "Theorems 2.1 and 2.4 and their polynomial concentration and torsion-free hypotheses",
+              "nodes": [
+                "GAP-FACT-ERDOS404-CONSTANT-DERIVATIVE-EXPONENTIAL-COLLISIONS"
+              ],
+              "role": "context"
             }
           ],
           "title_status": "source_title",
@@ -630362,6 +630545,14 @@
               "locator": "Variable-width switches and the cancellation target",
               "nodes": [
                 "GAP-FACT-ERDOS404-PRIME41-UNBOUNDED-JUMPS"
+              ],
+              "role": "context"
+            },
+            {
+              "path": "factorial/ERDOS_404_CONSTANT_DERIVATIVE_LIFT.md",
+              "locator": "Lemma 3.1 and Proposition 3.2 and their fixed-buffer scope",
+              "nodes": [
+                "GAP-FACT-ERDOS404-CONSTANT-DERIVATIVE-EXPONENTIAL-COLLISIONS"
               ],
               "role": "context"
             }
@@ -845059,7 +845250,7 @@
         },
         {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "afbbf8334ecb8685cd891e4c0911cc8213b197fcf11c9944e1351ae0f84aebf7",
+          "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
           "role": "proof",
           "claims": [
             "FACT-ERDOS404-THREE-ADIC-CLASS-SIX",
@@ -845180,7 +845371,7 @@
             {
               "locator": "Proposition (Exact dyadic excess at start 34).",
               "kind": "proposition",
-              "line": 962,
+              "line": 966,
               "title": "Proposition (Exact dyadic excess at start 34).",
               "nodes": [
                 "FACT-ERDOS404-DYADIC-EXACT-EXCESS-THROUGH-EIGHTY"
@@ -845190,7 +845381,7 @@
             {
               "locator": "Theorem (Dyadic cancellation dimension and excess density).",
               "kind": "theorem",
-              "line": 1011,
+              "line": 1015,
               "title": "Theorem (Dyadic cancellation dimension and excess density).",
               "nodes": [
                 "FACT-ERDOS404-DYADIC-DIMENSION-AND-EXCESS-DENSITY",
@@ -845250,6 +845441,68 @@
             }
           ],
           "explanation": "The fixed-pattern analytic obstruction and large-dimensional p-adic starts complement the exact factorial blocks. Positive-integer membership and uniform lifting remain open. The prime-41 affine reservoirs cross all jumps through size nine and reach precision 335566482753809 inside the first size-ten jump. A separate two-family test at 41^9 and a growing-window Fourier criterion constrain the remaining overlap question. Sparse switch localization and exact short-window residue counts constrain the cancellation-only lifting route. The dyadic carry calculation gives an exact first failure at all forty even starts through 80. Periodically varying residue alphabets give improved dimension bounds at two and 41 and quantitative lower bounds for the density of positive starts admitting finite-precision cancellation."
+        },
+        {
+          "path": "factorial/ERDOS_404_CONSTANT_DERIVATIVE_LIFT.md",
+          "sha256": "c306c6a876e4ca5c7460c95d7d1001743bca4593feb9487775de52dba191ca2b",
+          "role": "proof",
+          "claims": [
+            "FACT-ERDOS404-CONSTANT-DERIVATIVE-LIFT",
+            "FACT-ERDOS404-CONSTANT-DERIVATIVE-ENTROPY",
+            "FACT-ERDOS404-CONSTANT-DERIVATIVE-SUBEXP-COLLISION",
+            "CERT-FACT-ERDOS404-CONSTANT-DERIVATIVE-CALIBRATION",
+            "FACT-ERDOS404-CONSTANT-DERIVATIVE-TRUNCATION-OBSTRUCTION"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-FACT-ERDOS404-CONSTANT-DERIVATIVE-EXPONENTIAL-COLLISIONS"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem (Two-family constant–derivative lift).",
+              "kind": "theorem",
+              "line": 9,
+              "title": "Theorem (Two-family constant–derivative lift).",
+              "nodes": [
+                "FACT-ERDOS404-CONSTANT-DERIVATIVE-LIFT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Aligned prime-41 entropy surplus).",
+              "kind": "proposition",
+              "line": 55,
+              "title": "Proposition (Aligned prime-41 entropy surplus).",
+              "nodes": [
+                "FACT-ERDOS404-CONSTANT-DERIVATIVE-ENTROPY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Subexponential relative collision bound).",
+              "kind": "proposition",
+              "line": 173,
+              "title": "Proposition (Subexponential relative collision bound).",
+              "nodes": [
+                "FACT-ERDOS404-CONSTANT-DERIVATIVE-SUBEXP-COLLISION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Parameter-independent collision criterion, aligned-window budget, exact Fourier reduction and a conditional uniform short-tail estimate. The full growing-jump collision estimate remains open."
+        },
+        {
+          "path": "factorial/verify_erdos404_collision_window.py",
+          "sha256": "cdd1c4d410719846fa3b9e16fdec7a322ec26988a5c268fad0a42f691e36e797",
+          "role": "evidence",
+          "claims": [
+            "FACT-ERDOS404-CONSTANT-DERIVATIVE-ENTROPY",
+            "CERT-FACT-ERDOS404-CONSTANT-DERIVATIVE-CALIBRATION"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Implements the aligned cuts and balanced families and replays the exact ordinary-layer and full-ratio calibration."
         },
         {
           "path": "factorial/verify_erdos404_prime41_size9.cpp",
