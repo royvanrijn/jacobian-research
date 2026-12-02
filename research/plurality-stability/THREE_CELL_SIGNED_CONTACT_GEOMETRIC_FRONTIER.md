@@ -1301,6 +1301,92 @@ exclude the stated box without any inherited pointwise exclusions.
 [Parametric cone checker](check_three_cell_signed_contact_parametric_cone.py) ·
 [Two-band receipt](three_cell_signed_contact_parametric_cone_verification.json.xz)
 
+## Complete moment-root frontier on a correlation band
+
+The interval verifier starts from the original nine-coordinate moment
+root in the linear centroid gauge. Each internal node bisects one
+coordinate at its exact rational midpoint. Replay reconstructs both
+children and checks a uniform proof or an unresolved status at every
+leaf. The point search supplies split directions during generation.
+Its exclusions and its symmetry discards are absent from interval
+replay. A final merge of unresolved siblings preserves both the
+unresolved volume and the representative-wedge volume.
+
+For \(r\in[l,u]\), the directed centroid test uses the first-weight
+floor \(C(u)\), where \(C(r)=2(S_r(T)-1/3)/r-S'_r(T)\). This replaces
+the point floor \(2473/10000\). The centroid support, covariance and
+projected second-moment tests use their rate-independent inequalities.
+The spatial leaves replay the shared-spectrum witnesses directly on
+the reconstructed boxes at the specified interval. Neither the priced
+point exclusions nor the point local-regret radius enters this cover.
+
+The optional spectral bank writes the uniform contact and anchor
+constraints as \(Aw\le b\), with nonnegative weights of total mass
+\(2/3\). For a low-degree direction \(v\) and a nonnegative rational
+multiplier \(\lambda\), the necessary lower bound is
+\[
+ v\cdot w\ge \frac23\min_j(v+A^{\mathsf T}\lambda)_j-\lambda\cdot b.
+\]
+The verifier compares this with the exact maximum of the same low
+weight functional on the moment box. A bank with extra upper
+anchors applies to rightmost contacts whose stability at those
+anchors is bounded by the simplex. The retained experiment supplies
+six upper anchors, from \(19/25\) to \(49/50\), and obtains zero
+conditional-only prunes.
+
+On \([749/1000,751/1000]\) the complete tree has 113,183 leaves.
+
+| Leaf status | Count |
+| --- | ---: |
+| Uniform centroid exclusion | 44,821 |
+| Uniform quadratic exclusion | 26,283 |
+| Uniform projected exclusion | 22,529 |
+| Uniform spatial exclusion | 323 |
+| Unresolved | 19,227 |
+
+The excluded fraction of the full ambient root is
+\(261798947/268435456\), about 97.53%. Of the remaining boxes,
+2,336 intersect the simultaneous \(D_3\) representative wedge.
+The complete root counts include the boxes outside that wedge.
+The unresolved status leaves open whether a box contains moments
+of a right-contact maximizer.
+
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python \
+      research/plurality-stability/check_three_cell_signed_contact_band_frontier.py \
+      --verify --materialize /tmp/contact-band-frontier.json.xz
+
+Generation uses the projected `--split-guide /tmp/contact-resume.json`,
+`--interval 749/1000 751/1000`, `--spatial`, `--extra-depth 1` and
+`--refine-before 23`, with the upper-anchor list in the receipt.
+The verifier uses the retained tree and spatial witness bank. The
+optional materialization reconstructs the exact unresolved boxes.
+[Full-root band checker](check_three_cell_signed_contact_band_frontier.py) ·
+[Full-root band receipt](three_cell_signed_contact_band_frontier_verification.json.xz)
+
+### Higher-band full-root tests
+
+The same full-root replay covers \([849/1000,851/1000]\)
+and \([1799/2000,1801/2000]\), using the high-band spatial ray
+bank and no extra subdivisions. Each band has 77,960
+uniform exclusions and 20,253 unresolved leaves, including
+2,516 that intersect the \(D_3\) representative wedge.
+The uniform exclusions cover \(71848495/134217728\) of
+the original moment root. The 154 directly rechecked
+spatial leaves contribute \(287/2097152\) of that root.
+The previously certified fresh-cone box near each band
+center remains unresolved in these tree replays.
+
+The conditional upper anchors are
+\(0.86,0.88,0.95,0.98\) for the lower band and
+\(0.91,0.93,0.95,0.98\) for the higher one.
+They give zero conditional-only exclusions in either
+tree. Generation uses the original split guide with
+`--spatial high --extra-depth 0` and the recorded anchors.
+Replay accepts either of the following files as the
+argument to `--verify`.
+[Band near 0.85](three_cell_signed_contact_band_frontier_85_verification.json.xz) ·
+[Band near 0.90](three_cell_signed_contact_band_frontier_90_verification.json.xz)
+
 ## Directed reference regression on one bounded panel
 
 The rectangle \([0,\Phi^{-1}(3/4)]^2\) of the \(4\times4\)
@@ -1417,9 +1503,8 @@ configuration at precision 144 with a wider tail cutoff.
       research/plurality-stability/check_three_cell_signed_contact_transfer_grid.py \
       --workers 8 --mixed --compare-order 48
 
-These are directed input enclosures for the signed
-model. Directed outer matrix roots, conic assembly and
-signed witness replay remain.
+These are the directed input enclosures used by the
+[signed cone replay at three quarters](#directed-signed-transfer-exclusions-at-three-quarters).
 [Grid checker](check_three_cell_signed_contact_transfer_grid.py) ·
 [Input regression replay](three_cell_signed_contact_transfer_grid_verification.json)
 
@@ -1542,3 +1627,80 @@ angular tests with the existing local features. Those
 covariances and this angular row were outside the
 two-kernel pilot.
 [Rotation and reflection bounds (AC9)](THREE_CELL_CONTACT_CORRELATION_ANCHORS.md#simultaneous-rotation-and-reflection-cuts)
+
+## Directed signed-transfer exclusions at three quarters
+
+The signed-transfer cone excludes four depth-20 moment boxes
+at \(r_0=3/4\). These boxes are leaves of the grouped point
+frontier. The replay uses the 48 directed reference tables
+and the twelve explicit Hermite degrees. It uses no winner
+or price-product rows. Its only head caps are the previously
+proved scalar moment support bounds, recomputed from the
+exact quota trials in the receipt.
+
+For a source panel \(D\), center the five Hermites and
+the first fifteen smoothed target-panel indicators in the
+conditional Gaussian measure. Normalize the Hermites and
+then the Mehler residuals after projection onto the Hermites.
+The two blocks are orthonormal and orthogonal to each other.
+If \(F\) is the seven-component signed reference vector,
+subtract its mean and its projection onto both blocks.
+Write \(C_{\rm res}\) for the residual covariance and use
+a lower triangular factor \(L\) of
+\(C_{\rm res}+2^{-32}I\). The covariance of the residual
+after multiplication by \(L^{-1}\) is bounded above by
+\(I\). Each factor is enclosed by directed Cholesky
+recursion. A fixed dyadic triangular preconditioner first
+normalizes the exact matrix. Positive pivots of the
+preconditioned matrix certify the resulting factor.
+
+Let \(p=\gamma(D)\), \(m=\gamma(D\cap A_i)\), and let
+\(h,k,\eta\) be the unnormalized integrals of these three
+blocks over \(D\cap A_i\). Their combined conditional Gram
+is bounded above by the identity. Applying its projection
+bound to \(1_{A_i}-m/p\) in \(D\) gives the shared constraint
+\[
+  \|h\|^2+\|k\|^2+\|\eta\|^2\le m(p-m).
+\]
+The regression therefore expresses the signed score flows
+and the Mehler target flows using the same slice mass and
+moments. Centering fixes the third label's kernel residual
+from the other two. The exact sum of the target probabilities
+fixes the final target flow. All three labels retain their
+own pointwise kernel-range inequalities. Target totals are
+linked by self-adjointness to the panel integrals of the
+candidate scores. The signed norm, energy, anchor and slope
+constraints, the degreewise Cauchy bounds, and the shifted
+residual charges then follow from the
+[signed transfer identities](#signed-transfer-in-the-coupled-cone-model).
+
+For the dual replay, a candidate realizes the ordinary
+auxiliaries in \([-1,1]\). The signed spectral entries
+are bounded by \(2\) by Parseval. The omitted scaled-slope
+entry obeys the smaller bound
+\(2\cdot13(3/4)^{13}<1\), since \(m(3/4)^m\) decreases
+for \(m\ge13\). The signed squared-score charges are
+bounded by \(2(3/4)^6\). The pair charges are bounded by
+\((8/3)(3/4)^6\), using the squared norm \(2/3\) of the
+difference between any two balanced indicator functions.
+Both charge bounds are below one. The verifier checks each
+integer dual multiplier in its exact cone and adds the
+directed absolute coefficient error times the corresponding
+variable bound. An upper bound below zero excludes the box.
+
+The four upper bounds are below
+\(-8.50\times10^{-8}\), \(-1.83\times10^{-7}\),
+\(-9.54\times10^{-8}\), and \(-4.07\times10^{-8}\),
+respectively. For three of these boxes, the numerical
+control with the signed rows omitted returned a feasible
+point. The four signed exclusions apply at \(3/4\).
+
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python \
+      research/plurality-stability/check_three_cell_signed_contact_signed_transfer.py \
+      --verify --workers 8
+
+Replay reconstructs the four rational boxes from the fixed
+root and the recorded paths, recomputes all moment
+enclosures, and does not invoke a conic solver.
+[Signed cone checker](check_three_cell_signed_contact_signed_transfer.py) ·
+[Four-witness receipt](three_cell_signed_contact_signed_transfer_verification.json.xz)

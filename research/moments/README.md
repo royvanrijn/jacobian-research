@@ -225,6 +225,9 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Noise-length localization of near-one triple score ties | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE.md) |
 | Nonvanishing pair gradients at winning Euclidean ties | Internal result | proved | [Source](../plurality-stability/EUCLIDEAN_THREE_CELL_JUNCTION.md) |
 | Uniform noise-rescaled nonvanishing at near-one winning pairs | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE.md) |
+| Circular recoloring gives explicit pairwise transversality at the noise scale | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_TRANSVERSALITY.md) |
+| Rank-one triple score ties and cusp junctions can minimize on fixed local windows | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md) |
+| A fitted regular tripod gives a quantitative rank-two score chart | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md) |
 | Strict Euclidean junction comparison for restricted finite transfers | Internal result | proved | [Source](../plurality-stability/EUCLIDEAN_THREE_CELL_JUNCTION.md) |
 | Fractional counterexample for the convex TV extension of Gaussian junction cut | Internal result | proved | [Source](../plurality-stability/EUCLIDEAN_THREE_CELL_JUNCTION.md) |
 | Three concurrent affine asymptotes for Euclidean minimizing junctions | Internal result | proved | [Source](../plurality-stability/EUCLIDEAN_THREE_CELL_JUNCTION.md) |
@@ -242,6 +245,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Strict Euclidean Gaussian cut comparison for arbitrary finite-area tripod defects | Internal result | proved | [Source](../plurality-stability/EUCLIDEAN_THREE_CELL_JUNCTION.md) |
 | The unique near-one triple junction and the classified noise-length limits | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE.md) |
 | Strict Gaussian comparison on every fixed noise-scale support ball | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE.md) |
+| Pinned Euclidean tripod defects satisfy explicit quadratic coercivity | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md) |
 | The complete two-row moment sector has a strict gap at every positive correlation | Internal result | proved | [Source](../plurality-stability/SIMPLEX_INTERFACE_SYMMETRY.md) |
 | The four-cell sign sector has a strict gap at every positive correlation | Internal result | proved | [Source](../plurality-stability/SIMPLEX_INTERFACE_SYMMETRY.md) |
 | The full four-cell interface problem is exactly one constrained scalar standard inequality | Internal result | proved | [Source](../plurality-stability/SIMPLEX_INTERFACE_SYMMETRY.md) |
@@ -277,6 +281,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | The standard gap requires both spectral separation and the correct mass weight | Internal result | proved | [Source](../plurality-stability/SIMPLEX_INTERFACE_SYMMETRY.md) |
 | All-cell Gaussian identities link the standard and rotation-hook kernels | Internal result | proved | [Source](../plurality-stability/SIMPLEX_INTERFACE_SYMMETRY.md) |
 | Exact balanced three-cell simplex optimality near correlation one | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_EXACT.md) |
+| The near-one core and exterior energies have explicit coercivity constants | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md) |
 | A terminating multiscale construction gives an effective near-one three-cell threshold in principle | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_MULTISCALE_RIGIDITY.md) |
 | Balanced low-influence three-candidate plurality is stablest near correlation one | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_EXACT.md) |
 | Both endpoints of a strict three-cell failure interval have nonsimplex ties | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_EXACT.md) |
@@ -565,11 +570,13 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Exact quadratic reuse of spatial rays excludes 264 additional right-contact boxes | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Frozen-rate cone rays exclude 77 right-contact boxes on a correlation band | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Frozen spatial rays become reusable spectral inequalities across correlations | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
+| A complete original-root subdivision has uniform exclusions on a correlation band | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Fresh frozen-kernel cones exclude a surviving box at two higher correlation bands | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Signed transfer spectra and residuals share the same spatial assignment | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Local label PSD and shared two-kernel projection give joint spatial constraints | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Directed enclosure of the signed reference regression on one bounded panel | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Directed signed reference regressions cover all quantile panels and labels | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
+| Directed signed-transfer cones exclude four grouped frontier boxes | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | A directed normal-strip price bound on the signed-regret scale | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Circular purity exclusion at right contacts through three quarters | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_TEST.md) |
 | Score reversal at four fifths for the fixed signed multiplier 1/3 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_TEST.md) |
