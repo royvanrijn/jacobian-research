@@ -550,6 +550,8 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Centroid-conditioned Gaussian moments refine the signed-contact cover | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | One shared Hermite residual energy for stationary winner inequalities | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Mehler linkage couples stationary residuals across assignment panels | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
+| Local quadratic moments constrain the Mehler kernel and assignment jointly | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
+| A directed spatial cone cover removes 1376 representative right-contact boxes | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | A directed normal-strip price bound on the signed-regret scale | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Circular purity exclusion at right contacts through three quarters | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_TEST.md) |
 | Score reversal at four fifths for the fixed signed multiplier 1/3 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_TEST.md) |

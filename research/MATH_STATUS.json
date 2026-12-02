@@ -12109,7 +12109,7 @@
           "state": "proved",
           "canonical_source": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GLOBAL_SOLVER.md",
           "checker": "plurality-stability/check_three_cell_signed_contact_global.py",
-          "artifact_hash": "sha256:86e7e2f9131e52a5902ffc18a1efb830e5a325e020a02d2caffebf31bce728c4",
+          "artifact_hash": "sha256:9c2e51f3612aea3f913c4c7e2de5d6145e041aeadf5610889b7d97bc61594799",
           "evidence": [
             "plurality-stability/three_cell_signed_contact_global_verification.json",
             "plurality-stability/three_cell_signed_contact_assignment.py",
@@ -12164,7 +12164,7 @@
           "state": "proved",
           "canonical_source": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GLOBAL_SOLVER.md",
           "checker": "plurality-stability/check_three_cell_signed_contact_global.py",
-          "artifact_hash": "sha256:86e7e2f9131e52a5902ffc18a1efb830e5a325e020a02d2caffebf31bce728c4",
+          "artifact_hash": "sha256:9c2e51f3612aea3f913c4c7e2de5d6145e041aeadf5610889b7d97bc61594799",
           "evidence": [
             "plurality-stability/three_cell_signed_contact_adaptive_verification.json",
             "plurality-stability/three_cell_signed_contact_search.py",
@@ -12302,6 +12302,66 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Finite-panel relaxation proved from exact identities. Full and ablated conic runs, slack checks and approximate dual probes are floating-point screening only."
+        },
+        {
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "id": "PIS-THREE-CELL-SIGNED-CONTACT-LOCAL-MEHLER-REGRESSION",
+          "title": "Local quadratic moments constrain the Mehler kernel and assignment jointly",
+          "scope": "For every complete rectangular Gaussian grid, local Hermite regression gives a shared perspective bound coupling the assigned kernel integrals to the five conditional Hermite deviations. Exact source, label, and target conservation hold. At r=3/4 the floating 4x4 local model flags 1494 of the 5643 original representative boxes, including 1307 numerical survivors of the earlier 4x4 model.",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "plurality-stability/three_cell_signed_contact_coupled.py",
+            "plurality-stability/three_cell_signed_contact_panel_kernel.py",
+            "plurality-stability/three_cell_signed_contact_coupled_experiment.json"
+          ],
+          "proof_type": "Written analytic necessary conditions with a separate floating-point experiment",
+          "verification_note": "Matched flow-only comparisons and covariance checks are numerical. Directed evidence is registered separately."
+        },
+        {
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "id": "PIS-THREE-CELL-SIGNED-CONTACT-SPATIAL-DIRECTED-PARTIAL-COVER",
+          "title": "A directed spatial cone cover removes 1376 representative right-contact boxes",
+          "scope": "At r=3/4, dyadic conic dual witnesses and directed Gaussian panel enclosures exclude 1376 of the 5643 projected D3 representative moment boxes for ordinary balanced planar right contacts. Local quadratic Mehler linkage contributes 1084 exclusions beyond the two nonlocal batches. The exact additional excluded ambient fraction is 1943/2097152. The remaining 4267 representative boxes have ambient fraction 1613/524288. The point certificate is incomplete.",
+          "checker": "plurality-stability/check_three_cell_signed_contact_coupled.py",
+          "artifact_hash": "sha256:f5346901ae0c80fc26ec9105c5d78b419ddcbb085064b39ebed9776c15c6a8d0",
+          "evidence": [
+            "plurality-stability/three_cell_signed_contact_directed_kernel.py",
+            "plurality-stability/three_cell_signed_contact_coupled_verification.json.xz",
+            "plurality-stability/three_cell_signed_contact_projection_verification.json",
+            "plurality-stability/check_three_cell_signed_contact_global.py",
+            "plurality-stability/three_cell_signed_contact_panel_kernel.py"
+          ],
+          "proof_type": "Written analytic reduction and directed replay of integer cone certificates",
+          "verification_note": "Complete parent-cover replay and directed check of 1376 distinct exclusions. The eight original coarse targets also passed a separate internal replay. The retained artifact includes shared dyadic whitening matrices.",
+          "replay_commands": [
+            ".venv/bin/python research/plurality-stability/check_three_cell_signed_contact_projection.py --verify research/plurality-stability/three_cell_signed_contact_projection_verification.json --materialize /tmp/contact-resume.json --d3",
+            "OPENBLAS_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_signed_contact_coupled.py --resume /tmp/contact-resume.json --verify --workers 8"
+          ],
+          "bounds": [
+            {
+              "quantity": "Unresolved representative ambient fraction of the signed-contact moment box",
+              "sense": "upper",
+              "expression": "1613/524288",
+              "domain": "D3 representative right-contact frontier measured in the original nine-coordinate box",
+              "parameters": {
+                "rho": "3/4"
+              },
+              "units": "fraction"
+            }
+          ]
         },
         {
           "id": "PIS-THREE-CELL-SIGNED-NORMAL-STRIP-SUPPORT-BOUND",
@@ -346954,7 +347014,7 @@
         "id": "GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY",
         "kind": "gap",
         "title": "Signed finite Hermite comparison for distant three-cell right contacts",
-        "scope": "Cover ordinary balanced planar right-contact candidates away from the simplex orbit. The signed degree-two test at rho=3/4 has a directed local gap, and an actual right contact through 3/4 must have E and M greater than 61/200. Exact transport moment constraints are available. The far degree-two or multi-cutoff comparison remains unresolved. Exact disagreement and shared lower and upper anchor budgets reduce the scalar spectrum constraints to a common integer-interpolated mean window. Actual spatial realizability and global exclusion remain open. At 3/4 a directed executable moment cover excludes 68 boxes and retains 888 unresolved frontier boxes in its first recorded run. The signed local argument now applies on the explicit aligned-regret radius 2^-362. The adaptive search and cached support replay certify four shallow priced exclusions with exact ambient volume 1/16. The retained root cover has 665 excluded and 799 unresolved boxes. The improved explicit local radius is 1/6400000000 in aligned first-moment regret. A factored centroid and conditional covariance replay now excludes 1040558279/1073741824 of the original ambient moment box and retains a nonempty frontier. Linked score integration and normal-strip bounds control the kernel correction at the signed-regret scale for small head perturbations. Sharp projected moment bounds now raise the exact ambient exclusion to 523891775/536870912; the D3 representative frontier has 5643 boxes. An open set in that frontier is realizable by balanced partitions, so the remaining exclusion needs contact-specific information. Shifted shared winner-energy, pair residual, and joint transport tests were implemented and screened on all 5643 symmetry-reduced boxes at r=3/4. The range scan and targeted refinement produce zero positive stationarity margins; the certified frontier is unchanged. Degreewise Hermite coupling is implemented and adds no LP exclusion. The spatial Mehler SOCP at 6x6 flags 1061 boxes numerically, 942 of which pass the no-link control. Directed spatial certificates and closure of the frontier remain open.",
+        "scope": "Cover ordinary balanced planar right-contact candidates away from the simplex orbit. The signed degree-two test at rho=3/4 has a directed local gap, and an actual right contact through 3/4 must have E and M greater than 61/200. Exact transport moment constraints are available. The far degree-two or multi-cutoff comparison remains unresolved. Exact disagreement and shared lower and upper anchor budgets reduce the scalar spectrum constraints to a common integer-interpolated mean window. Actual spatial realizability and global exclusion remain open. At 3/4 a directed executable moment cover excludes 68 boxes and retains 888 unresolved frontier boxes in its first recorded run. The signed local argument now applies on the explicit aligned-regret radius 2^-362. The adaptive search and cached support replay certify four shallow priced exclusions with exact ambient volume 1/16. The retained root cover has 665 excluded and 799 unresolved boxes. The improved explicit local radius is 1/6400000000 in aligned first-moment regret. A factored centroid and conditional covariance replay now excludes 1040558279/1073741824 of the original ambient moment box and retains a nonempty frontier. Linked score integration and normal-strip bounds control the kernel correction at the signed-regret scale for small head perturbations. Sharp projected moment bounds now raise the exact ambient exclusion to 523891775/536870912; the D3 representative frontier has 5643 boxes. An open set in that frontier is realizable by balanced partitions, so the remaining exclusion needs contact-specific information. Shifted shared winner-energy, pair residual, and joint transport tests were implemented and screened on all 5643 symmetry-reduced boxes at r=3/4. The range scan and targeted refinement produce zero positive stationarity margins; the certified frontier is unchanged. Degreewise Hermite coupling is implemented and adds no LP exclusion. The spatial Mehler SOCP at 6x6 flags 1061 boxes numerically, 942 of which pass the no-link control. Directed spatial certificates and closure of the frontier remain open. Local quadratic Mehler regression raises the numerical 4x4 flags to 1494. Directed spatial cone replay excludes 1376 of the 5643 representative boxes, with a retained 4267-box frontier at r=3/4.",
         "status": "open",
         "topic": "moments",
         "origin": "internal",
@@ -347004,7 +347064,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-            "sha256": "9c45cf5fbdf9f494cbca7ad6413c47423caab8ca3ba14aebddeb05a125d2276e",
+            "sha256": "7fb77bd31c6581f6dec130041ca42cb9cd3b80311073a4e607c943614d18b532",
             "locator": "Factored geometric subdivision and regret-scale pricing"
           },
           {
@@ -347014,7 +347074,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-            "sha256": "9c45cf5fbdf9f494cbca7ad6413c47423caab8ca3ba14aebddeb05a125d2276e",
+            "sha256": "7fb77bd31c6581f6dec130041ca42cb9cd3b80311073a4e607c943614d18b532",
             "locator": "Centroid-conditioned projected second moments; Joint quadratic support and symmetry; Projected replay and remaining obstruction"
           },
           {
@@ -347024,13 +347084,23 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-            "sha256": "9c45cf5fbdf9f494cbca7ad6413c47423caab8ca3ba14aebddeb05a125d2276e",
+            "sha256": "7fb77bd31c6581f6dec130041ca42cb9cd3b80311073a4e607c943614d18b532",
             "locator": "A shared residual budget for stationary winners; Numerical test on the representative frontier"
           },
           {
             "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-            "sha256": "9c45cf5fbdf9f494cbca7ad6413c47423caab8ca3ba14aebddeb05a125d2276e",
+            "sha256": "7fb77bd31c6581f6dec130041ca42cb9cd3b80311073a4e607c943614d18b532",
             "locator": "Degreewise coupling and spatially coupled residuals; Mehler linkage and Gram bounds"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
+            "sha256": "7fb77bd31c6581f6dec130041ca42cb9cd3b80311073a4e607c943614d18b532",
+            "locator": "Local quadratic Mehler coupling; Directed spatial exclusions; Retained cone replay"
+          },
+          {
+            "path": "plurality-stability/three_cell_signed_contact_coupled_verification.json.xz",
+            "sha256": "c9a4b1f88ef38e975fa097db9c94c05730bdd055779de75280229e391c6271af",
+            "locator": "Compressed exact witnesses and shared whitening matrices"
           }
         ],
         "next_action": "Use the factored surviving slices for targeted priced optimization. The shape constraints and regret-scale support estimates still need a signed lower bound on every survivor at the target."
@@ -556581,7 +556651,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "9c45cf5fbdf9f494cbca7ad6413c47423caab8ca3ba14aebddeb05a125d2276e",
+          "sha256": "7fb77bd31c6581f6dec130041ca42cb9cd3b80311073a4e607c943614d18b532",
           "locator": "Directed centroid and covariance conditions; Factored subdivision and replay"
         }
       },
@@ -556597,7 +556667,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "9c45cf5fbdf9f494cbca7ad6413c47423caab8ca3ba14aebddeb05a125d2276e",
+          "sha256": "7fb77bd31c6581f6dec130041ca42cb9cd3b80311073a4e607c943614d18b532",
           "locator": "Priced support at the regret scale"
         }
       },
@@ -556661,7 +556731,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "9c45cf5fbdf9f494cbca7ad6413c47423caab8ca3ba14aebddeb05a125d2276e",
+          "sha256": "7fb77bd31c6581f6dec130041ca42cb9cd3b80311073a4e607c943614d18b532",
           "locator": "Centroid-conditioned projected second moments; Joint quadratic support and symmetry; Projected replay and remaining obstruction"
         }
       },
@@ -556678,7 +556748,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "9c45cf5fbdf9f494cbca7ad6413c47423caab8ca3ba14aebddeb05a125d2276e",
+          "sha256": "7fb77bd31c6581f6dec130041ca42cb9cd3b80311073a4e607c943614d18b532",
           "locator": "A shared residual budget for stationary winners; Numerical test on the representative frontier"
         }
       },
@@ -556693,8 +556763,38 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "9c45cf5fbdf9f494cbca7ad6413c47423caab8ca3ba14aebddeb05a125d2276e",
+          "sha256": "7fb77bd31c6581f6dec130041ca42cb9cd3b80311073a4e607c943614d18b532",
           "locator": "Degreewise coupling and spatially coupled residuals; Mehler linkage and Gram bounds"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-SIGNED-CONTACT-LOCAL-MEHLER-REGRESSION",
+        "premises": [
+          "PIS-THREE-CELL-SIGNED-CONTACT-SPATIAL-RESIDUAL-SOCP"
+        ],
+        "conclusion": "PIS-THREE-CELL-SIGNED-CONTACT-LOCAL-MEHLER-REGRESSION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
+          "sha256": "7fb77bd31c6581f6dec130041ca42cb9cd3b80311073a4e607c943614d18b532",
+          "locator": "Local quadratic Mehler coupling"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-SIGNED-CONTACT-SPATIAL-DIRECTED-PARTIAL-COVER",
+        "premises": [
+          "PIS-THREE-CELL-SIGNED-CONTACT-SPATIAL-RESIDUAL-SOCP",
+          "PIS-THREE-CELL-SIGNED-CONTACT-PROJECTED-PARTIAL-COVER",
+          "PIS-THREE-CELL-SIGNED-CONTACT-LOCAL-MEHLER-REGRESSION"
+        ],
+        "conclusion": "PIS-THREE-CELL-SIGNED-CONTACT-SPATIAL-DIRECTED-PARTIAL-COVER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
+          "sha256": "7fb77bd31c6581f6dec130041ca42cb9cd3b80311073a4e607c943614d18b532",
+          "locator": "Directed spatial exclusions; Retained cone replay"
         }
       }
     ],
@@ -893524,7 +893624,7 @@
         },
         {
           "path": "plurality-stability/check_three_cell_signed_contact_global.py",
-          "sha256": "86e7e2f9131e52a5902ffc18a1efb830e5a325e020a02d2caffebf31bce728c4",
+          "sha256": "9c2e51f3612aea3f913c4c7e2de5d6145e041aeadf5610889b7d97bc61594799",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-SIGNED-CONTACT-DIRECTED-PARTIAL-MOMENT-COVER",
@@ -893913,14 +894013,16 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "9c45cf5fbdf9f494cbca7ad6413c47423caab8ca3ba14aebddeb05a125d2276e",
+          "sha256": "7fb77bd31c6581f6dec130041ca42cb9cd3b80311073a4e607c943614d18b532",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-SIGNED-CONTACT-GEOMETRIC-PARTIAL-COVER",
             "PIS-THREE-CELL-SIGNED-NORMAL-STRIP-SUPPORT-BOUND",
             "PIS-THREE-CELL-SIGNED-CONTACT-PROJECTED-PARTIAL-COVER",
             "PIS-THREE-CELL-SIGNED-CONTACT-SHARED-WINNER-RESIDUAL",
-            "PIS-THREE-CELL-SIGNED-CONTACT-SPATIAL-RESIDUAL-SOCP"
+            "PIS-THREE-CELL-SIGNED-CONTACT-SPATIAL-RESIDUAL-SOCP",
+            "PIS-THREE-CELL-SIGNED-CONTACT-LOCAL-MEHLER-REGRESSION",
+            "PIS-THREE-CELL-SIGNED-CONTACT-SPATIAL-DIRECTED-PARTIAL-COVER"
           ],
           "dependencies": [
             "PIS-THREE-CELL-SIGNED-CONTACT-ADAPTIVE-PARTIAL-COVER",
@@ -893967,6 +894069,18 @@
               "locator": "Degreewise coupling and spatially coupled residuals; Mehler linkage and Gram bounds",
               "nodes": [
                 "PIS-THREE-CELL-SIGNED-CONTACT-SPATIAL-RESIDUAL-SOCP"
+              ]
+            },
+            {
+              "locator": "Local quadratic Mehler coupling",
+              "nodes": [
+                "PIS-THREE-CELL-SIGNED-CONTACT-LOCAL-MEHLER-REGRESSION"
+              ]
+            },
+            {
+              "locator": "Directed spatial exclusions; Retained cone replay",
+              "nodes": [
+                "PIS-THREE-CELL-SIGNED-CONTACT-SPATIAL-DIRECTED-PARTIAL-COVER"
               ]
             }
           ],
@@ -894219,10 +894333,11 @@
         },
         {
           "path": "plurality-stability/three_cell_signed_contact_coupled.py",
-          "sha256": "81a72c56eec8027ae16c1f24e6b74e49b81f3be6557e53fc0393530714e59a0b",
+          "sha256": "1a1639b885cb024d89bddb835137d47cbb438cdbde8103cf9c887b1d2ff68226",
           "role": "evidence",
           "claims": [
-            "PIS-THREE-CELL-SIGNED-CONTACT-SPATIAL-RESIDUAL-SOCP"
+            "PIS-THREE-CELL-SIGNED-CONTACT-SPATIAL-RESIDUAL-SOCP",
+            "PIS-THREE-CELL-SIGNED-CONTACT-LOCAL-MEHLER-REGRESSION"
           ],
           "dependencies": [
             "PIS-THREE-CELL-SIGNED-CONTACT-SHARED-WINNER-RESIDUAL",
@@ -894236,10 +894351,11 @@
         },
         {
           "path": "plurality-stability/three_cell_signed_contact_panel_kernel.py",
-          "sha256": "ea83589889d0da711e7f81d532e0e6cafde65ac69a67b54d3ac9d9d2e45884ef",
+          "sha256": "38b6d640bc628f811135cff32190fd7dd67314cdd8437d89071a713a7a19a491",
           "role": "evidence",
           "claims": [
-            "PIS-THREE-CELL-SIGNED-CONTACT-SPATIAL-RESIDUAL-SOCP"
+            "PIS-THREE-CELL-SIGNED-CONTACT-SPATIAL-RESIDUAL-SOCP",
+            "PIS-THREE-CELL-SIGNED-CONTACT-LOCAL-MEHLER-REGRESSION"
           ],
           "dependencies": [
             "PIS-THREE-CELL-SIGNED-CONTACT-SHARED-WINNER-RESIDUAL",
@@ -894253,10 +894369,11 @@
         },
         {
           "path": "plurality-stability/three_cell_signed_contact_coupled_experiment.json",
-          "sha256": "62ac688dec218c0173b68f5a755e7bda4da46f49a96438a04e9f2e31843b3381",
+          "sha256": "2d9ef2ec8d4aba34bea4d27d124ee97a652d1d517abea630baafab6c15545e5a",
           "role": "evidence",
           "claims": [
-            "PIS-THREE-CELL-SIGNED-CONTACT-SPATIAL-RESIDUAL-SOCP"
+            "PIS-THREE-CELL-SIGNED-CONTACT-SPATIAL-RESIDUAL-SOCP",
+            "PIS-THREE-CELL-SIGNED-CONTACT-LOCAL-MEHLER-REGRESSION"
           ],
           "dependencies": [
             "PIS-THREE-CELL-SIGNED-CONTACT-SHARED-WINNER-RESIDUAL",
@@ -894267,6 +894384,60 @@
           ],
           "statements": [],
           "explanation": "Spatially linked numerical conic prototype, Gaussian panel tables, or experiment record."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_signed_contact_coupled.py",
+          "sha256": "f5346901ae0c80fc26ec9105c5d78b419ddcbb085064b39ebed9776c15c6a8d0",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-SPATIAL-DIRECTED-PARTIAL-COVER"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-SPATIAL-RESIDUAL-SOCP",
+            "PIS-THREE-CELL-SIGNED-CONTACT-PROJECTED-PARTIAL-COVER",
+            "PIS-THREE-CELL-SIGNED-CONTACT-LOCAL-MEHLER-REGRESSION"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY"
+          ],
+          "statements": [],
+          "explanation": "Directed Gaussian panel replay, interval coefficients, or checked integer spatial cone witnesses."
+        },
+        {
+          "path": "plurality-stability/three_cell_signed_contact_directed_kernel.py",
+          "sha256": "a28c3314bec607cf07f979db0fdb6db759542f1cfff5b956ac2f520a42e4e5e3",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-SPATIAL-DIRECTED-PARTIAL-COVER"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-SPATIAL-RESIDUAL-SOCP",
+            "PIS-THREE-CELL-SIGNED-CONTACT-PROJECTED-PARTIAL-COVER",
+            "PIS-THREE-CELL-SIGNED-CONTACT-LOCAL-MEHLER-REGRESSION"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY"
+          ],
+          "statements": [],
+          "explanation": "Directed Gaussian panel replay, interval coefficients, or checked integer spatial cone witnesses."
+        },
+        {
+          "path": "plurality-stability/three_cell_signed_contact_coupled_verification.json.xz",
+          "sha256": "c9a4b1f88ef38e975fa097db9c94c05730bdd055779de75280229e391c6271af",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-SPATIAL-DIRECTED-PARTIAL-COVER"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-SPATIAL-RESIDUAL-SOCP",
+            "PIS-THREE-CELL-SIGNED-CONTACT-PROJECTED-PARTIAL-COVER",
+            "PIS-THREE-CELL-SIGNED-CONTACT-LOCAL-MEHLER-REGRESSION"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY"
+          ],
+          "statements": [],
+          "explanation": "Directed Gaussian panel replay, interval coefficients, or checked integer spatial cone witnesses."
         }
       ]
     },

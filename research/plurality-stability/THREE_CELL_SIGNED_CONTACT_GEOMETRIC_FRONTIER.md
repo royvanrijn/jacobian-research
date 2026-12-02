@@ -730,3 +730,158 @@ and 31 with all three restrictions. Of the 31, 22 are solved
 as feasible by the no-link control. The selected paths and
 largest numerical margins are retained with the run summaries.
 [Experiment record](three_cell_signed_contact_coupled_experiment.json)
+
+## Local quadratic Mehler coupling
+
+Fix a source panel \(D\) of mass \(p\) and a target panel \(C\).
+Write \(k_C=T_r1_C\), \(h=H-\mathbb E_DH\), and
+\[
+ k_C=\mu+a^{\mathsf T}h+\varepsilon,\qquad
+ \Sigma=\mathbb E_D[hh^{\mathsf T}],\qquad
+ \sigma^2=\mathbb E_D[\varepsilon^2].
+\]
+The regression coefficients solve
+\(\Sigma a=\mathbb E_D[h k_C]\). The residual is orthogonal to
+both \(h\) and constants. For \(B=D\cap A_j\), let
+\(m=\gamma(B)\), \(d=\int_B h\,d\gamma\), and
+\(u=\int_B k_C\,d\gamma\).
+In conditional \(L^2(D)\), the centered indicator
+\(1_B-m/p\) has squared norm \(m(p-m)/p^2\).
+Its projection onto \(h\) has squared norm
+\(d^{\mathsf T}\Sigma^{-1}d/p^2\). Testing the orthogonal
+remainder against \(\varepsilon\) proves
+\[
+ |u-\mu m-a^{\mathsf T}d|^2
+ \le \sigma^2\bigl[m(p-m)-d^{\mathsf T}\Sigma^{-1}d\bigr].
+\]
+The covariance is positive definite since a nonconstant
+quadratic polynomial cannot be constant on the interior of a
+rectangle of positive Gaussian mass.
+
+For each source panel and label, use standardized reconstruction
+errors with a shared upper bound on their absolute values. One
+cone shares the remaining variance between that bound and the
+five Hermite deviations. This implements all the scalar
+inequalities. The directed model divides by an upper bound on
+the regression standard deviation, preserving validity and
+avoiding ill-conditioned cones in the raw kernel coordinates.
+It uses exact Arb regression enclosures. The centered errors
+sum to zero over labels, and their standard-deviation weighted
+sum over targets is zero. In terms of the kernel flows these
+are
+\[
+ \sum_j u_{CDj}=p_D\mu_{CD},\qquad
+ \sum_C u_{CDj}=m_{Dj}.
+\]
+The sum over sources is the same Mehler-integrated score used
+by the previous linked model.
+
+At \(r=3/4\), the reductions of the Gaussian-mass-weighted
+aggregate kernel variance are 99.33458%, 99.39488%, 99.41429%
+and 99.42294% on the \(4\times4\), \(6\times6\), \(8\times8\)
+and \(10\times10\) grids. These figures average over the
+source and target panels.
+
+The \(4\times4\) local scan flags 1,494 of 5,643 boxes
+numerically. It solves 3,924 as feasible and leaves 225 solver
+outcomes unresolved. Among the flags, 1,307 previously solved
+as feasible at \(4\times4\), and 379 solved as feasible on
+both earlier grids. With the same conservation equations and
+only kernel ranges as a control, the matched samples show nine
+regression-only flags at \(4\times4\) and 17 at \(6\times6\).
+The \(4\times4\) simplex control passes. The \(6\times6\) local
+simplex solve remains numerically unresolved under the tighter
+solver criteria.
+
+## Directed spatial exclusions
+
+The directed model is a necessary feasibility system for a
+balanced right contact. The winner slack is fixed at zero.
+The retained rays use the weaker system obtained by omitting
+the winner and price rows, so the exclusions follow from
+spatial consistency, Parseval and the right-contact spectrum.
+
+The rectangular grid uses exact Gaussian quantile levels.
+The one-dimensional bivariate quadrant formula follows by
+integrating \(\partial_r\phi_r(x,y)=\partial_x\partial_y\phi_r(x,y)\).
+Arb and Acb enclose the resulting finite correlation integral.
+Differences of quadrant values give the pair masses, and
+independence of the two coordinates gives their rectangle
+products. Local Hermite cross moments use integration by parts.
+The local kernel products use finite Acb quadrature and enclose
+each remaining standard normal tail by its mass. This bound
+applies because each smoothed indicator is between zero and one.
+
+For every fixed dyadic whitening map \(W\) and its Gram matrix
+\(G\), the checker encloses \(WGW^{\mathsf T}\) and verifies
+an upper spectral bound \(\alpha I\) by row sums. It then
+charges \(\alpha\) times the original budget in the cone.
+This argument gives a rigorous bound on the whitened inner
+products without relying on floating eigenvectors.
+
+The program coefficients are enclosed independently of the
+solver. If \(Ax+s=b\), with \(s\) in the product cone, then
+\(b^{\mathsf T}y=x^{\mathsf T}A^{\mathsf T}y+s^{\mathsf T}y\)
+for a dual-cone vector \(y\). Orthant signs and Lorentz
+inequalities for the stored integer witnesses are checked in
+exact arithmetic. An outward bound
+\[
+ b^{\mathsf T}y+\sum_k |(A^{\mathsf T}y)_k|<0
+\]
+is impossible for an actual candidate with all its coordinates
+in \([-1,1]\).
+
+For those coordinate bounds, choose perspective charges as the
+actual integrals of the squared residual and squared label
+contrasts. Both totals are at most \(r^6\cdot2/3<1\). Absolute
+and contrast residual integrals are at most one by
+Cauchy--Schwarz. Every local Hermite deviation is at most one
+by Cauchy--Schwarz and the unit global Hermite norm. The
+normalized local reconstruction errors and their shared bound
+are at most \(\sqrt{m(p-m)}\le p/2\). The masses and spectral
+weights are at most one by balance and Parseval. The omitted
+slope is nonnegative and at most \(rS'_r(T)<1\).
+The original nine moment coordinates lie in their prescribed
+root box inside \([-1,1]^9\). This verifies the correction for
+the affine defect without an exact dual equality.
+
+### Retained cone replay
+
+The directed overlay excludes 1,376 distinct boxes from the
+5,643-box representative frontier. It includes all eight
+original coarse targets. The two nonlocal batches contribute
+292 exclusions in union. The local batches certify 323 of
+386 selected targets and another 763 of 835 targets. Two of
+those local exclusions were already in the nonlocal union,
+so local regression contributes 1,084 additional exclusions.
+
+The certified ambient volume removed by this overlay is
+\(1943/2097152\) of the original root. The representative
+frontier now has 4,267 boxes and ambient volume \(1613/524288\).
+The weakest directed upper margin in the retained replay is
+below \(-5.88\cdot10^{-10}\) in its normalized ray units.
+
+The existing projected proof materializes the exact parent
+input. Then the directed verifier reads the compressed
+integer rays and shared dyadic whitening matrices. Replay
+does not invoke Clarabel.
+
+    .venv/bin/python research/plurality-stability/check_three_cell_signed_contact_projection.py \
+      --verify research/plurality-stability/three_cell_signed_contact_projection_verification.json \
+      --materialize /tmp/contact-resume.json --d3
+
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python \
+      research/plurality-stability/check_three_cell_signed_contact_coupled.py \
+      --resume /tmp/contact-resume.json --verify --workers 8 \
+      --materialize /tmp/contact-spatial-resume.json
+
+The materialized spatial receipt can be passed to the existing
+signed-contact solver's resume input. Use `--generate` and
+the optional Clarabel dependency to propose new integer rays.
+The full local numerical scan uses `--kernel local` in the
+coupled conic program, and the matched control uses
+`--kernel flow`. The point right-contact cover and the
+correlation gap remain open.
+[Directed verifier](check_three_cell_signed_contact_coupled.py) ·
+[Directed panel tables](three_cell_signed_contact_directed_kernel.py) ·
+[Directed cone receipt](three_cell_signed_contact_coupled_verification.json.xz)

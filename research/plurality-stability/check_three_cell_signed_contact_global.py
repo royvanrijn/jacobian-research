@@ -765,6 +765,8 @@ def run(settings, minimum, previous=None, seeds=(), shard=None):
         "simplex_stability": stability.str(19), "simplex_scaled_slope": slope.str(19),
         "prunes": accepted,
         "frontier": [{"path": path, "box": encode(box)} for path, box in unresolved],
+        **({"coupled_models": previous["coupled_models"]}
+           if previous is not None and "coupled_models" in previous else {}),
     }
 
 
@@ -880,6 +882,17 @@ def replay(record):
                 raise ValueError(f"Incorrect frontier box {path}")
             return
         reason = entry["reason"]
+        if entry.get("geometry") == "coupled-spatial":
+            from check_three_cell_signed_contact_coupled import verify_exclusion
+
+            proof = entry["witness"]
+            models = record.get("coupled_models", [])
+            index = proof["model"]
+            if chart or reason!="coupled-spatial" or type(index) is not int or not 0<=index<len(models):
+                raise ValueError(f"Invalid spatial proof at {path}")
+            if not verify_exclusion(box,**models[index],ray=proof["ray"])<0:
+                raise ValueError(f"Failed directed spatial replay at {path}")
+            return
         if "geometry" in entry:
             valid = geometry_reason(box, chart, entry["geometry"], witness=entry.get("witness"),
                                     d3=record["settings"].get("d3") is True) == reason

@@ -160,3 +160,45 @@ def rectangular_grid(bins, rho=0.75):
     return RectangularGrid(float(rho), edges, rectangles, mass, means, covariance,
                            feature_lo, feature_hi, lower, upper, mean,
                            np.maximum(0., second-mean*mean))
+
+@dataclass(frozen=True)
+class KernelRegression:
+    """Conditional regression coefficients and residual SD, indexed [target, source]."""
+
+    coefficients: np.ndarray
+    residual_sd: np.ndarray
+    explained_fraction: float
+
+
+def local_kernel_regression(grid):
+    """Regress each conditional kernel probability onto the five local Hermites."""
+    edges, rho = grid.edges, grid.rho
+    bins = len(edges)-1
+    sigma = sqrt((1-rho)*(1+rho))
+    intervals = tuple(zip(edges[:-1], edges[1:], strict=True))
+    masses = np.diff(ndtr(edges))
+    integrals = np.empty((3, bins, bins))
+    for target, (a, b) in enumerate(intervals):
+        for source, (c, d) in enumerate(intervals):
+            def density(x):
+                return _interval_probability(x, a, b, rho, sigma)*_pdf(x)
+
+            integrals[0, target, source] = quad(density, c, d, epsabs=2e-13)[0]
+            integrals[1, target, source] = quad(lambda x: x*density(x),
+                                               c, d, epsabs=2e-13)[0]
+            integrals[2, target, source] = quad(lambda x: (x*x-1)*density(x)/sqrt(2),
+                                               c, d, epsabs=2e-13)[0]
+    integrals /= masses
+    cross = np.stack([np.kron(integrals[a], integrals[b])
+                      for a,b in HERMITE_INDICES[1:]], axis=-1)
+    cross -= grid.kernel_mean[..., None]*grid.features[None, :, 1:]
+    covariance = grid.feature_covariance[:, 1:, 1:]
+    coeff = np.linalg.solve(covariance, cross.transpose(1, 2, 0)).transpose(2, 0, 1)
+    explained = np.einsum("cdi,cdi->cd", coeff, cross)
+    remainder = grid.kernel_variance-explained
+    if np.min(remainder) < -5e-11:
+        raise ValueError("Numerical local kernel variance lost positivity")
+    remainder = np.maximum(0., remainder)
+    variance = (grid.kernel_variance*grid.mass).sum()
+    return KernelRegression(coeff, np.sqrt(remainder),
+                            1-(remainder*grid.mass).sum()/variance if variance else 0.)

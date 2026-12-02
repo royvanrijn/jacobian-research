@@ -468,5 +468,143 @@
         58.00781213978637
       ]
     }
-  ]
+  ],
+  "local_regression": {
+    "scope": "Floating-point screening on the original 5643-box input.",
+    "explained_aggregate_variance": {
+      "4": 0.993345792866,
+      "6": 0.993948835274,
+      "8": 0.9941429,
+      "10": 0.9942294
+    },
+    "sources": {
+      "three_cell_signed_contact_coupled.py": "1a1639b885cb024d89bddb835137d47cbb438cdbde8103cf9c887b1d2ff68226",
+      "three_cell_signed_contact_panel_kernel.py": "38b6d640bc628f811135cff32190fd7dd67314cdd8437d89071a713a7a19a491"
+    },
+    "old_four_survivor_to_local_four_base": 1307,
+    "old_six_survivor_to_local_four_base": 379,
+    "both_legacy_survivor_to_local_four_base": 379,
+    "matched_flow_survivor_to_local_base": {
+      "four-32": 9,
+      "six-48": 17
+    },
+    "runs": {
+      "local-four-full": {
+        "scope": "floating-point screening only",
+        "input_sha256": "a34c711f7dfb5518e0219bdecf0eb510e9aa82ce3ae9d28ac594287f74859595",
+        "total": 5643,
+        "tested": 5643,
+        "counts": {
+          "base": 1494,
+          "survives": 3924,
+          "unresolved": 225
+        },
+        "bins": 4,
+        "degree": 12,
+        "probe": false,
+        "kernel": "local",
+        "kernel_slack": false,
+        "margin_range": [
+          -9.152750910215388e-10,
+          -1.0815102108073944e-12
+        ],
+        "explained_kernel_variance": 0.9933457928663102
+      },
+      "local-four-32": {
+        "scope": "floating-point screening only",
+        "input_sha256": "a34c711f7dfb5518e0219bdecf0eb510e9aa82ce3ae9d28ac594287f74859595",
+        "total": 5643,
+        "tested": 32,
+        "counts": {
+          "base": 10,
+          "survives": 19,
+          "unresolved": 3
+        },
+        "bins": 4,
+        "degree": 12,
+        "probe": true,
+        "kernel": "local",
+        "kernel_slack": false,
+        "margin_range": [
+          -2.1266879676573381e-10,
+          -1.0896850935198095e-12
+        ],
+        "explained_kernel_variance": 0.9933457928663102,
+        "probe_status": "survives",
+        "baseline_kernel": "full",
+        "baseline": {
+          "survives": 32
+        },
+        "linked_only": 10
+      },
+      "local-six-48": {
+        "scope": "floating-point screening only",
+        "input_sha256": "a34c711f7dfb5518e0219bdecf0eb510e9aa82ce3ae9d28ac594287f74859595",
+        "total": 5643,
+        "tested": 48,
+        "counts": {
+          "base": 28,
+          "survives": 15,
+          "unresolved": 5
+        },
+        "bins": 6,
+        "degree": 12,
+        "probe": true,
+        "kernel": "local",
+        "kernel_slack": false,
+        "margin_range": [
+          -5.362124817127187e-09,
+          -7.507439829888399e-11
+        ],
+        "explained_kernel_variance": 0.9939488352743707,
+        "probe_status": "survives",
+        "baseline_kernel": "full",
+        "baseline": {
+          "survives": 48
+        },
+        "linked_only": 28
+      },
+      "flow-four-32": {
+        "scope": "floating-point screening only",
+        "input_sha256": "a34c711f7dfb5518e0219bdecf0eb510e9aa82ce3ae9d28ac594287f74859595",
+        "total": 5643,
+        "tested": 32,
+        "counts": {
+          "survives": 31,
+          "unresolved": 1
+        },
+        "bins": 4,
+        "degree": 12,
+        "probe": true,
+        "kernel": "flow",
+        "kernel_slack": false,
+        "margin_range": [
+          -1.2603504137651364e-09,
+          -8.751879890225265e-12
+        ],
+        "probe_status": "survives"
+      },
+      "flow-six-48": {
+        "scope": "floating-point screening only",
+        "input_sha256": "a34c711f7dfb5518e0219bdecf0eb510e9aa82ce3ae9d28ac594287f74859595",
+        "total": 5643,
+        "tested": 48,
+        "counts": {
+          "survives": 34,
+          "unresolved": 12,
+          "base": 2
+        },
+        "bins": 6,
+        "degree": 12,
+        "probe": true,
+        "kernel": "flow",
+        "kernel_slack": false,
+        "margin_range": [
+          -7.186949335195848e-09,
+          -2.0871822296258987e-10
+        ],
+        "probe_status": "survives"
+      }
+    }
+  }
 }

@@ -11,7 +11,7 @@ import clarabel
 import numpy as np
 from scipy import sparse
 
-from three_cell_signed_contact_panel_kernel import rectangular_grid
+from three_cell_signed_contact_panel_kernel import local_kernel_regression, rectangular_grid
 from three_cell_signed_contact_residual_search import (
     ANCHOR_RATES, PRICE_HIGH, PRICE_LOW, RHO, axis_map, read_inputs, simplex_stability,
 )
@@ -42,6 +42,7 @@ class Problem:
 
     def __init__(self):
         self.equalities, self.inequalities, self.socs = [], [], []
+        self.extension = None
 
     def eq(self, *rows):
         self.equalities.extend(rows)
@@ -66,8 +67,43 @@ class Problem:
             cones.append(clarabel.NonnegativeConeT(len(self.inequalities)))
         cones.extend(clarabel.SecondOrderConeT(len(parts)) for parts in self.socs)
         system = sparse.csc_matrix(-rows[:, :n])
+        rhs = rows[:, -1].copy()
+        if self.extension is not None:
+            extra, extra_rhs, extra_cones = self.extension
+            system = sparse.hstack((system, sparse.csc_matrix((len(rows), extra.shape[1]-n))))
+            system = sparse.vstack((system, extra), format="csc")
+            rhs = np.r_[rhs, extra_rhs]
+            objective = np.r_[objective, np.zeros(extra.shape[1]-n)]
+            cones.extend(extra_cones)
+            n = extra.shape[1]
         return clarabel.DefaultSolver(sparse.csc_matrix((n, n)), objective, system,
-                                     rows[:, -1].copy(), cones, settings).solve()
+                                     rhs, cones, settings).solve()
+
+
+class SparseAffineRows:
+    """Additional Clarabel rows on the dense head and sparse kernel variables."""
+
+    def __init__(self, base_dimension, extra_dimension):
+        self.base_dimension = base_dimension
+        self.dimension = base_dimension+extra_dimension
+        self.i, self.j, self.a, self.b = [], [], [], []
+
+    def add(self, affine, terms=()):
+        i = len(self.b)
+        self.b.append(affine[-1])
+        where = np.flatnonzero(affine[:self.base_dimension])
+        self.i.extend([i]*len(where))
+        self.j.extend(where)
+        self.a.extend(-affine[where])
+        for column, value in terms:
+            if value:
+                self.i.append(i)
+                self.j.append(self.base_dimension+column)
+                self.a.append(-value)
+
+    def matrix(self):
+        return sparse.csc_matrix((self.a, (self.i, self.j)),
+                                 shape=(len(self.b), self.dimension))
 
 
 def price_products(problem, w, mass, beta, panel_mass, one):
@@ -104,7 +140,7 @@ class CoupledModel:
 
         k1 = np.diag(p)-j@j.T
         self.panel_root = inverse_root(k1)
-        if self.kernel in ("full", "gram"):
+        if self.kernel in ("full", "gram", "local", "flow"):
             kr = residual_gram(self.grid, RHO)
             k2 = residual_gram(rectangular_grid(bins, RHO**2), RHO**2)
             self.weighted_root = inverse_root(kr)
@@ -118,11 +154,17 @@ class CoupledModel:
                                                 + b/(2*np.sqrt(1-RHO**2/4)))
         self.setup_variables()
         self.make_settings()
+        if self.kernel == "local":
+            self.regression = local_kernel_regression(self.grid)
+        if self.kernel in ("local", "flow"):
+            self.local_extension = self.local_mehler_rows()
 
     def setup_variables(self):
         n = self.n
         sizes = [(n,3), (n,3,5), (n,3), (n,3,3), (n,3), (3,n,3),
                  (n,3,3), (3,), (9,), (self.degree+4,), (1,)]
+        if self.kernel == "local":
+            sizes.append((n,3))
         dim = sum(int(np.prod(shape)) for shape in sizes)
         unit = np.eye(dim+1)
         self.one = unit[-1]
@@ -133,7 +175,9 @@ class CoupledModel:
             variables.append(unit[offset:offset+count].reshape((*shape, dim+1)))
             offset += count
         (self.m, self.d, self.dev, self.z, self.charge, self.pair_charge,
-         self.w, self.beta, self.x, self.spectrum, tau) = variables
+         self.w, self.beta, self.x, self.spectrum, tau) = variables[:11]
+        if self.kernel == "local":
+            self.regression_dev = variables[-1]
         self.tau = tau[0]
         self.head = np.einsum("ijk,kd->ijd", self.head_map, self.x)
         self.objective = self.tau[:-1].copy()
@@ -218,16 +262,72 @@ class CoupledModel:
         head_score = np.einsum("ck,jkd->cjd", self.theta, self.head)+self.prob[:,None,None]*one/3
         full = aggregate+head_score
         slack = self.tau if self.kernel_slack else np.zeros_like(one)
-        if self.kernel in ("full", "range"):
+        if self.kernel in ("full", "range", "local", "flow"):
             lo = affine_sum(self.grid.kernel_lo, self.m)
             hi = affine_sum(self.grid.kernel_hi, self.m)
             padding = self.prob[:,None,None]*slack
             problem.positive(*(full-lo+padding).reshape(-1, len(one)),
                              *(hi-full+padding).reshape(-1, len(one)))
-        if self.kernel in ("full", "gram"):
+        if self.kernel in ("full", "gram", "local", "flow"):
             problem.energy(affine_sum(self.joint_root, np.concatenate((v, aggregate))),
                            residual_mass+slack, one)
             problem.energy(affine_sum(self.weighted_root, aggregate), overlap+slack, one)
+
+    def local_mehler_rows(self):
+        """Sparse standardized kernel contributions with both conservation laws."""
+        n = self.n
+        one = self.one
+        equalities = SparseAffineRows(len(one)-1, 2*n*n)
+        inequalities = SparseAffineRows(len(one)-1, 2*n*n)
+        mean = self.grid.kernel_mean
+        local = self.kernel == "local"
+        if local:
+            coeff = self.regression.coefficients
+            # The positive floor only enlarges the model if numerical SD is tiny.
+            sd = np.maximum(1e-14, self.regression.residual_sd)
+        else:
+            coeff = np.zeros((n, n, 5))
+            sd = np.ones((n, n))
+        low, high = self.grid.kernel_lo, self.grid.kernel_hi
+        pad = self.tau if self.kernel_slack else np.zeros_like(one)
+        full = (self.z.sum(axis=1)+np.einsum("ck,jkd->cjd", self.theta, self.head)
+                +self.prob[:,None,None]*one/3)
+
+        def terms(c, d, j, scale):
+            k = 2*(c*n+d)
+            if j < 2:
+                return ((k+j, scale),)
+            # The third residual is minus the other two. Thus the label
+            # sum of u on each source-target pair is exactly p_D times mean.
+            return ((k,-scale), (k+1,-scale))
+
+        for c,d,j in product(range(n), range(n), range(3)):
+            mass = self.m[d,j]
+            if local:
+                error = self.regression_dev[d,j]+self.prob[d]*pad
+                inequalities.add(error, terms(c,d,j,1.))
+                inequalities.add(error, terms(c,d,j,-1.))
+            prediction = mean[c,d]*mass+coeff[c,d]@self.d[d,j]
+            inequalities.add(prediction-low[c,d]*mass+self.prob[d]*pad, terms(c,d,j,sd[c,d]))
+            inequalities.add(high[c,d]*mass-prediction+self.prob[d]*pad, terms(c,d,j,-sd[c,d]))
+
+        for d,j in product(range(n), range(2)):
+            prediction = (mean[:,d].sum()-1)*self.m[d,j]+coeff[:,d].sum(axis=0)@self.d[d,j]
+            equalities.add(prediction,
+                           (term for c in range(n) for term in terms(c,d,j,sd[c,d])))
+        # The final target equation follows from the source totals, and the
+        # third label follows from the first two and the exact label sums.
+        for c,j in product(range(n-1), range(2)):
+            prediction = (mean[c]@self.m[:,j]
+                          +np.einsum("dk,dkf->f", coeff[c], self.d[:,j])-full[c,j])
+            equalities.add(prediction,
+                           (term for d in range(n) for term in terms(c,d,j,sd[c,d])))
+
+        matrix = sparse.vstack((equalities.matrix(), inequalities.matrix()), format="csc")
+        rhs = np.r_[equalities.b, inequalities.b]
+        cones = [clarabel.ZeroConeT(len(equalities.b)),
+                 clarabel.NonnegativeConeT(len(inequalities.b))]
+        return matrix, rhs, cones
 
     def winner_rows(self, problem, box, lo, hi):
         one = self.one
@@ -279,7 +379,14 @@ class CoupledModel:
             p = self.prob[c]
             m = self.m[c,i]
             d = self.whiten_panel[c]@self.d[c,i]
-            problem.soc(p*one, 2*m-p*one, *(2*d))
+            if self.kernel == "local":
+                deviation = self.regression_dev[c,i]
+                problem.positive(deviation)
+                problem.soc(p*one, 2*m-p*one, *(2*d), 2*deviation)
+            else:
+                problem.soc(p*one, 2*m-p*one, *(2*d))
+        if self.kernel in ("local", "flow"):
+            problem.extension = self.local_extension
         residual_mass, residual_overlap, residual_energy = self.spectrum_rows(problem, box, lo, hi)
         aggregate = self.residual_rows(problem, residual_overlap, residual_energy)
         if self.kernel != "none":
@@ -308,7 +415,7 @@ def solve_box(task):
     return out, baseline
 
 
-def select_entries(entries, count, probe, digest):
+def select_entries(entries, count, probe, digest, probe_status=None):
     if probe:
         prior = json.loads(probe.read_text())
         key = "resume_sha256" if "rankings" in prior else "input_sha256"
@@ -316,10 +423,16 @@ def select_entries(entries, count, probe, digest):
             raise ValueError("The LP probe belongs to another frontier")
         if "rankings" in prior:
             ranked = prior["rankings"]
-            chosen = [row for row in ranked if row["numerical_result"] in ("base", "unresolved")]
-            chosen.extend(row for row in ranked if row["numerical_result"] == "survives")
+            if probe_status:
+                chosen = [row for row in ranked if row["numerical_result"] == probe_status]
+            else:
+                chosen = [row for row in ranked if row["numerical_result"] in ("base", "unresolved")]
+                chosen.extend(row for row in ranked if row["numerical_result"] == "survives")
         else:
-            chosen = [row for row in prior["boxes"] if row["coupled"][0] in ("base", "winner", "kernel-gap")]
+            statuses = (probe_status,) if probe_status else ("base", "winner", "kernel-gap")
+            chosen = [row for row in prior["boxes"] if row["coupled"][0] in statuses]
+        if probe_status and count is not None and count<len(chosen):
+            chosen = [chosen[j] for j in np.linspace(0, len(chosen)-1, count, dtype=int)]
         order = {tuple(map(tuple, entry["path"])): j for j, entry in enumerate(entries)}
         return [order[tuple(map(tuple, row["path"]))] for row in chosen[:count]]
     if count is None or count>=len(entries):
@@ -335,8 +448,11 @@ def main():
     parser.add_argument("--workers", type=int, default=4)
     parser.add_argument("--sample", type=int, help="number of evenly spaced boxes or ranked LP cases")
     parser.add_argument("--probe", type=Path, help="prior LP rankings or conic exclusions to retest")
-    parser.add_argument("--kernel", choices=("full", "range", "gram", "none"), default="full")
-    parser.add_argument("--compare", action="store_true", help="also solve without the kernel linkage")
+    parser.add_argument("--probe-status", choices=("base", "survives", "unresolved"),
+                        help="sample boxes of this prior solver status")
+    parser.add_argument("--kernel", choices=("full", "range", "gram", "local", "flow", "none"), default="full")
+    parser.add_argument("--compare", action="store_true", help="also solve with the baseline kernel")
+    parser.add_argument("--baseline-kernel", choices=("full", "range", "gram", "flow", "none"), default="none")
     parser.add_argument("--kernel-slack", action="store_true",
                         help="minimize the slack needed to fit the kernel rows, with winners omitted")
     parser.add_argument("--output", type=Path)
@@ -347,10 +463,12 @@ def main():
         parser.error("--kernel-slack requires linkage and a single conic model")
     receipt, digest, caps, boxes = read_inputs(args.resume)
     entries = receipt["frontier"]
-    ids = select_entries(entries, args.sample, args.probe, digest)
+    if args.probe_status and not args.probe:
+        parser.error("--probe-status requires --probe")
+    ids = select_entries(entries, args.sample, args.probe, digest, args.probe_status)
     global MODEL, BASELINE
     MODEL = CoupledModel(args.bins, args.degree, args.kernel, kernel_slack=args.kernel_slack)
-    BASELINE = CoupledModel(args.bins, args.degree, False) if args.compare else None
+    BASELINE = CoupledModel(args.bins, args.degree, args.baseline_kernel) if args.compare else None
     tasks = [(boxes[j], caps) for j in ids]
     if args.workers==1:
         out = list(map(solve_box, tasks))
@@ -364,7 +482,12 @@ def main():
                "bins": args.bins, "degree": args.degree, "probe": args.probe is not None,
                "kernel": args.kernel, "kernel_slack": args.kernel_slack,
                "margin_range": [min(margins), max(margins)] if margins else None}
+    if MODEL.kernel == "local":
+        summary["explained_kernel_variance"] = MODEL.regression.explained_fraction
+    if args.probe_status:
+        summary["probe_status"] = args.probe_status
     if args.compare:
+        summary["baseline_kernel"] = args.baseline_kernel
         summary["baseline"] = dict(Counter(base[0] for _, base in out))
         summary["linked_only"] = sum(base[0]=="survives" and row[0] in ("base", "winner")
                                      for row, base in out)
