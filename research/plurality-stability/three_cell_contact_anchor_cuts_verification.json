@@ -1,0 +1,51 @@
+{
+  "status": "pass",
+  "precision_bits": 128,
+  "exact_envelope_examples": {
+    "lower_anchor": "69/100",
+    "illustrative_upper_anchor": "7/8",
+    "lower_anchor_requires_mean_above": "4",
+    "upper_anchor_requires_mean_below": "7/2",
+    "separate_anchors_feasible": true,
+    "joint_anchors_feasible": false,
+    "parseval_cut_strictly_improves_slope_cut": true
+  },
+  "directed_geometry_example": {
+    "rho": "3/4",
+    "lower_anchor": "69/100",
+    "scaled_normal_center": "32/25",
+    "scaled_tangential_center": "1",
+    "scaled_half_width": "1/1000000",
+    "cdf_integration_panels": 8192,
+    "score_ratio": "[0.8805 +/- 4.81e-5]",
+    "elasticity": "[1.5319 +/- 4.23e-5]",
+    "continuous_jensen_gap": "[0.0004 +/- 3.57e-5]",
+    "integer_degree_one_gap": "[-0.0004 +/- 2.13e-5]"
+  },
+  "directed_multiple_anchor_geometry": {
+    "rho": "3/4",
+    "scaled_normal_center": "48/25",
+    "scaled_tangential_center": "-49/200",
+    "scaled_half_width": "1/1000000",
+    "cdf_integration_panels": 8192,
+    "elasticity": "[1.0037 +/- 2.03e-5]",
+    "large_anchor": "69/100",
+    "large_anchor_gap": "[0.0002 +/- 5.51e-5]",
+    "interior_anchor": "2/5",
+    "interior_anchor_gap": "[-0.0004 +/- 4.67e-5]",
+    "zero_anchor_limit_gap": "[0.0220 +/- 5.12e-5]"
+  },
+  "unit_anchor_example": {
+    "rho": "3/4",
+    "anchor": "1",
+    "eta": "1/3",
+    "lambda": "9/2000",
+    "minimum_mismatch": "1/20",
+    "lambda_admissible_lower_enclosure": "[0.004703399665281968007990070733374097384 +/- 6.01e-40]",
+    "last_positive_degree": 26
+  },
+  "source_sha256": {
+    "check_three_cell_contact_anchor_cuts.py": "8b67550c5986fb76e650d19c5d1c4fb7f6d4546febda089aa19ff1862cbc5e1a",
+    "three_cell_contact_anchor_cuts.py": "c4d2205bbcfb2c5a67c92917253f7e14215e24114ba7a4b0b3f09be4bcc3930c"
+  }
+}

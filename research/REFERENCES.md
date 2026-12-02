@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2069 cited resources; 627 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2070 cited resources; 627 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-252 scoped comparisons name 603 DAG nodes, including 186 of 5239 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+252 scoped comparisons name 603 DAG nodes, including 186 of 5263 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -1504,6 +1504,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [On the Complexity of the Orbit Problem](https://people.mpi-sws.org/~joel/publications/orbit_journal_14.pdf) | paper | source_read | [foundations/extended-geometry/sources/chonev-ouaknine-worrell-orbit-2016.pdf](foundations/extended-geometry/sources/chonev-ouaknine-worrell-orbit-2016.pdf) :: Theorem2.2 p3, Sections3-4 pp5-9, 40-page author manuscript | 2 uses; EXT-CHONEV-OUAKNINE-WORRELL-ONE-DIMENSION-ORBIT, HOPF-ELEMENTARY-RATIONAL-POINT-ORBIT-DECISION, HOPF-ELEMENTARY-RECIPROCAL-EXPONENT-DECISION, HOPF-FIXED-FIBRE-NUMBER-FIELD-DECIDABILITY, HOPF-FIXED-FIBRE-RATIONAL-ORBIT-REDUCTION |
 | [On the component group of the algebraic monodromy group of a K3 surface](https://arxiv.org/abs/2304.07585) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-NEWTON-TENSOR-ADJOINT-LABEL-FIELD |
 | [On the Congruence of Modular Forms](https://page-one.springer.com/pdf/preview/10.1007/BFb0072985) | paper | source_read | [arithmetic/sources/sturm-congruence-1987-theorem-preview.pdf](arithmetic/sources/sturm-congruence-1987-theorem-preview.pdf) :: Theorem 1, printed p.276: equality modulo a prime follows when the difference has order greater than k times the group index divided by 12.; Applied modulo every rational prime to integer coefficient forms, this proves equality from coefficients through floor(k times index divided by 12). | 6 uses; EXT-D11-ETA11-AND-STURM, EXT-D8-ETA32-AND-STURM |
+| [On the connectedness of a minimizing cluster’s boundary](https://arxiv.org/html/2512.15403v2) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; GAP-PIS-THREE-CELL-SCORE-DEGREE-AND-JUNCTION-ORIENTATION |
 | [On the correlations of directions in the Euclidean plane](https://arxiv.org/abs/math/0404112) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-REFLECTED-PRIME-DETERMINANT-T-FRAME-AVERAGING |
 | [On the cubic Weyl sum](https://arxiv.org/pdf/2101.08058) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-MORDELL-SELMER-LARGE-SUPPORT-HEIGHT-PAUCITY, EXT-ARITH-CLASSICAL-CUBIC-WEYL-AND-ERDOS-TURAN |
 | [On the Davenport-Heilbronn theorems and second order terms](https://www.math.toronto.edu/~ila/BST.pdf) | paper | source_read | [arithmetic/sources/bst-2013-davenport-heilbronn.pdf](arithmetic/sources/bst-2013-davenport-heilbronn.pdf) :: Theorem8 p444, Lemmas19/22 pp453/456 and Remark4 eq58 p480 | 3 uses; ARITH-ABC-COHERENT-EDGE-UNIFORM-PRESCRIBED-DIVISOR, ARITH-ABC-QUADRATIC-THREE-HIGHER-ODD-MIXED-CLASS-PRODUCT, ARITH-RANK-FIVE-HASSE-DISCRIMINANT-DENSITY, EXT-CUBIC-FIELD-ACCEPTABLE-LOCAL-SPECIFICATIONS, EXT-ERDOS365-QUADRATIC-THREE-TORSION-MEAN |

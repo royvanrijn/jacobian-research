@@ -535,7 +535,18 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Exactly balanced obstruction to the first-tilt quartic test at correlation 3/4 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md) |
 | Five-tilt simplex comparison for restricted circular masses at correlation 3/4 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md) |
 | Strict simplex comparison near constant circular masses at correlation 3/4 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md) |
-| Explicit exclusion of nearly pure radial mass profiles at correlation 3/4 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md) |
+| Radial purity and low-Hermite feasibility cuts for three cells at correlation 3/4 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md) |
+| Finite signed Hermite criterion for right contacts | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_TEST.md) |
+| Integer lower-anchor inequalities for the transfer at a simplex contact | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONTACT_CORRELATION_ANCHORS.md) |
+| Exact mixed correlation-anchor feasibility window for abstract modal data | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONTACT_CORRELATION_ANCHORS.md) |
+| Actual balanced transfers separate integer and interior-anchor score cuts | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONTACT_CORRELATION_ANCHORS.md) |
+| Finite signed Hermite comparison for left contacts using an upper anchor | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONTACT_CORRELATION_ANCHORS.md) |
+| Directed degree-two signed simplex comparison near three quarters | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_TEST.md) |
+| Circular purity exclusion at right contacts through three quarters | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_TEST.md) |
+| Score reversal at four fifths for the fixed signed multiplier 1/3 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_TEST.md) |
+| Finite Hermite stationarity and stability constraints from Gaussian-preserving transports | Internal result | proved | [Source](../plurality-stability/GAUSSIAN_MEASURE_PRESERVING_HERMITE_VARIATIONS.md) |
+| Finite orthogonal stabilizer in the active dimension of a Gaussian noise maximizer | Internal result | proved | [Source](../plurality-stability/GAUSSIAN_MEASURE_PRESERVING_HERMITE_VARIATIONS.md) |
+| Smoothed angular energy floor at planar Gaussian noise maximizers | Internal result | proved | [Source](../plurality-stability/GAUSSIAN_MEASURE_PRESERVING_HERMITE_VARIATIONS.md) |
 | Balanced low-influence three-candidate Plurality Is Stablest through 69/100 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONDITIONAL_CENTRAL_SHIFT_BOOTSTRAP.md) |
 | Dimension reduction and simultaneous domination for finite Gaussian noise profiles | Internal result | proved | [Source](../plurality-stability/GAUSSIAN_NOISE_PROFILE_DIMENSION_REDUCTION.md) |
 | Exact reduction for continuum Gaussian noise objectives of finite negative index | Internal result | proved | [Source](../plurality-stability/GAUSSIAN_NOISE_PROFILE_DIMENSION_REDUCTION.md) |
@@ -894,6 +905,13 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | A hypothetical simplex tie lies on a planar two-scale coexistence threshold | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TWO_SCALE_TILT.md) |
 | A low-correlation penalty forces first-order shape motion at a tied maximum | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TWO_SCALE_TILT.md) |
 | Vanishing balanced mixed variation determines the dilation through a two-dimensional resolvent | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MIXED_DILATION_RESOLVENT.md) |
+| A stationary winner comparison and energy telescope for rescaled Gaussian windows | Internal result | proved | [Source](../plurality-stability/GAUSSIAN_RESCALED_WINDOW_ENERGY.md) |
+| Strict shape cost for a nontrivial rescaled window of a nonsimplex maximizer | Internal result | proved | [Source](../plurality-stability/GAUSSIAN_RESCALED_WINDOW_ENERGY.md) |
+| The exact shape, correlation and mass budget along widening windows at a simplex tie | Internal result | proved | [Source](../plurality-stability/GAUSSIAN_RESCALED_WINDOW_ENERGY.md) |
+| Scalar rescaled windows cannot both stay balanced near unit variance at a nonsimplex maximizer | Internal result | proved | [Source](../plurality-stability/GAUSSIAN_RESCALED_WINDOW_ENERGY.md) |
+| A quadratic shifted-correlation window gain with a small-flux balanced version | Internal result | proved | [Source](../plurality-stability/GAUSSIAN_RESCALED_WINDOW_ENERGY.md) |
+| The information lost by Gaussian averaging of shrinking windows | Internal result | proved | [Source](../plurality-stability/GAUSSIAN_RESCALED_WINDOW_ENERGY.md) |
+| A covariance rank criterion for simultaneously balanced anisotropic windows | Internal result | proved | [Source](../plurality-stability/GAUSSIAN_RESCALED_WINDOW_ENERGY.md) |
 | Translation-orthogonal dilation and mass coupling bound the curvature at a tangential tie | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MIXED_DILATION_RESOLVENT.md) |
 | An abstract stable mixed-dilation model permits vanishing balanced response | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MIXED_DILATION_RESOLVENT.md) |
 | A radial rank-one Gaussian objective has a distant global tie despite strict simplex local growth | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_RANK_ONE_COEXISTENCE.md) |
@@ -973,6 +991,12 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Equal-posterior observations force at least five directed reflection types | Internal result | proved | [Source](../plurality-stability/THREE_CELL_REFLECTION_DIRECTED_TYPES.md) |
 | Every posterior null direction forces five ordered slice relations | Internal result | proved | [Source](../plurality-stability/THREE_CELL_REFLECTION_DIRECTED_TYPES.md) |
 | Compact simplex discrepancies have degree one and an unbounded preimage of a regular bounded-component score | Internal result | proved | [Source](../plurality-stability/THREE_CELL_REFLECTION_DIRECTED_TYPES.md) |
+| Transfer of translated mass degree through an exterior spectator omission | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SCORE_DEGREE_AND_JUNCTION_ORIENTATION.md) |
+| A common-support continuum forces a one-dimensional stationary exterior chart | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SCORE_DEGREE_AND_JUNCTION_ORIENTATION.md) |
+| A signed degree count for genuine score junctions including cusps | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SCORE_DEGREE_AND_JUNCTION_ORIENTATION.md) |
+| Strict priced stability of relabelings confined to shrinking junction disks | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SCORE_DEGREE_AND_JUNCTION_ORIENTATION.md) |
+| A negative score index requires reversal of the tilted centroid triangle | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SCORE_DEGREE_AND_JUNCTION_ORIENTATION.md) |
+| Degree-one balanced translations allow a reversed narrow Gaussian score | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SCORE_DEGREE_AND_JUNCTION_ORIENTATION.md) |
 | Bounded scaled adaptive energy gives Gaussian label compactness near correlation one | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADAPTIVE_SURFACE_HIGH_CORRELATION_LIMIT.md) |
 | The adaptive high-correlation lower limit has the sharp Gaussian perimeter coefficient | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADAPTIVE_SURFACE_HIGH_CORRELATION_LIMIT.md) |
 | The adaptive minimum has a sharp high-correlation value and simplex label convergence | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADAPTIVE_SURFACE_HIGH_CORRELATION_LIMIT.md) |
@@ -1068,7 +1092,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Purity exclusions for the exact aligned radial objective through 17/20 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXACT_ALIGNED_HESSIAN.md) |
 | Unrestricted balanced three-cell Gaussian simplex comparison through 1731/2500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGHER_ORDER_CONDITIONAL_SHIFT.md) |
 
-**Computed obligations:** 47 unresolved; 32 resolved within their exact scope.
+**Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 
 **Assessment update needed:** GAP-PIS-FULL-RANK-STATIONARY-STABILITY now has a resolved graph state. Read the computed states below when the authored assessment still uses open-problem wording.
 

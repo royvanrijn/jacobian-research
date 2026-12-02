@@ -1,0 +1,20 @@
+{
+  "status": "pass",
+  "rho": "3/4",
+  "arb_precision_bits": 128,
+  "simplex": "[0.6709860833013609648452507926158908541 +/- 5.64e-38]",
+  "simplex_lower": "4193663/6250000",
+  "radial_second_bound": "[0.2163686390217106030277802612968298475 +/- 4.08e-38]",
+  "radial_fourth_bound": "[0.1528884462826722916015870723734339299 +/- 4.44e-38]",
+  "original_cut_stability_upper": "12877/19200",
+  "new_integer_cut_stability_upper": "4121703857/6144000000",
+  "impurity_cutoff": "73/500",
+  "impurity_cut_stability_upper": "2060618281/3072000000",
+  "odd_first_ratio_cap": "73/100",
+  "mixing_cutoff": "11/50",
+  "mixing_cut_first_weight_cap": "[0.1580846629871418216531980799679853098 +/- 3.15e-38]",
+  "mixing_cut_stability_upper": "[0.67058388488951617489330797332733057893 +/- 1.59e-39]",
+  "source_sha256": {
+    "check_three_cell_radial_purity_cut.py": "8c4b5147db2da99eb1a6cea8f381a09d840bae218fd06cbce5b1dbc9675a413a"
+  }
+}

@@ -275,58 +275,152 @@ implies small \(\|z\|_H^2\).
 
 ## A strict comparison near pure radial profiles
 
-The opposite limit, where each radius gives its mass to a single
-label, also has a strict gap at \(3/4\). For a balanced pure radial
-partition the second Hermite weight is
-\(\sum_i(\int (1-t){\bf1}_{B_i}(t)\,d\nu)^2\); rotation invariance
-leaves only the normalized radial polynomial \(1-t\) in
-degree two, and all odd degrees vanish. Put \(a=\log(3/2)\),
-\(b=\log 3\). The squared sum is at most
+Let \(f_i\) be the three indicators of an ordinary balanced planar
+partition or of its independently centered arcs. Their circular masses
+sum to one at each radius and are \(1/3\) in Gaussian measure. In
+particular \(\sum_i\|f_i\|_2^2=1\) even if the arcs overlap.
+The radial projection \(f_i\mapsto p_i(t)\) commutes with the noise
+operator by rotation invariance. The angular residual therefore
+contributes a separate quadratic form with squared norm
 \[
-      (2a/3)^2+(b/3-2a/3)^2+(b/3)^2<11/50.                    \tag{JR10}
+  M=1-\int\sum_i p_i^2\,d\nu .
 \]
-To see this, test its coefficient vector against any unit direction
-in label space and sort the direction's three entries. The linear
-objective is a sum of the decreasing score \(1-t\) over the
-first cell and over the union of the first two cells, with
-nonnegative coefficients, plus the total score times the least
-entry. The best ordered sets of masses \(1/3\) and \(2/3\) are
-\([0,a]\) and \([0,b]\). The resulting vector has the three
-coordinates in (JR10) before squaring, up to permutation.
-The strict numerical bound follows from
-\(405/1000<a<406/1000\) and \(1098/1000<b<1099/1000\),
-for example using the positive power series for
-\(\log x=2\sum_{l\ge0}((x-1)/(x+1))^{2l+1}/(2l+1)\)
-with a geometric bound on the tail after eight terms.
+Write \(R_2,R_4\) for the radial Hermite weights of degrees two and
+four, \(W_1\) for the full first weight, \(H_2\) for the nonradial
+second weight, and \(O\) for the total odd weight. Odd radial
+weights vanish, so \(O\) is part of \(M\).
 
-By the Hermite expansion the pure partition's stability is at most
+The normalized radial polynomials of degrees two and four are
+\(1-t\) and \(1-2t+t^2/2\), as follows from
+\(\int t^j\,d\nu=j!\) and orthogonality to the lower degrees.
+For either centered score \(g(t)\), sort a unit label direction
+and test it against \((\int g p_i\,d\nu)_i\). By summation by parts
+this is a nonnegative linear combination of the integrals of \(g\)
+against \(p_1\) and \(p_1+p_2\), plus an integral against the
+constant one. The first two integrals are at most the integrals
+on the top score sets of masses \(1/3\) and \(2/3\). This applies
+to fractional masses because both functions take values in
+\([0,1]\) and have those exact Gaussian means. If the two top score
+integrals are \(A_{1/3},A_{2/3}\), the weight is at most
 \[
- \frac13+\frac23\rho^4+(\rho^2-\rho^4)\frac{11}{50}.
+   A_{1/3}^2+(A_{2/3}-A_{1/3})^2+A_{2/3}^2.                    \tag{JR10}
 \]
-The simplex has first-degree weight \(9/(8\pi)\), by integrating
-the centroid over each sector, hence stability at least
-\(1/3+9\rho/(8\pi)\). At \(3/4\) the difference between
-these bounds is greater than \(3/1000\), using \(\pi<22/7\).
+For \(g=1-t\), the two integrals are \(2\log(3/2)/3\) and
+\(\log(3)/3\). For \(g=1-2t+t^2/2\), its top score set of mass
+\(q=1/3\) or \(2/3\) is \([0,l]\cup[4-l,\infty)\), where
+\(u=e^{-l}=\big(1-q+\sqrt{(1-q)^2+4e^{-4}}\big)/2\).
+A primitive of \(g(t)e^{-t}\) is \(F(t)=t(t-2)e^{-t}/2\), so
+\(A_q=F(4-l)-F(l)\). Directed evaluation gives
+\[
+     R_2<\bar R_2=216369/10^6,\qquad
+     R_4<\bar R_4=152889/10^6 .
+\]
 
-For a general profile set \(e_{\rm pure}=\int(1-\max_i p_i)d\nu\).
-At each radius choose a largest label. The resulting pure profile
-has label mass vector at total variation distance at most
-\(e_{\rm pure}\) from ordinary balance. Reassign labels on a set
-of radii of \(\nu\)-mass at most \(e_{\rm pure}\) to restore balance
-exactly. The ordinary partition can disagree with the repaired
-pure radial partition on a set of Gaussian mass at most
-\(2e_{\rm pure}\). Stability changes by at most \(4e_{\rm pure}\)
-by the union bound on the two Gaussian draws. Thus the simplex
-strictly beats every balanced planar partition with
-\(e_{\rm pure}\le1/1600\).
+First use \(R_2<11/50\) and the upper spectral factor \(\rho^4\)
+on the remaining radial terms. The two coarse bounds are
+\[
+ \begin{split}
+ S_\rho&\le B_4+(\rho-\rho^4)M,\\
+ S_\rho&\le B_4+(\rho^2-\rho^4)M+(\rho-\rho^2)W_1,\\
+ B_4&=\tfrac13+\tfrac23\rho^4+(\rho^2-\rho^4)\tfrac{11}{50}.
+ \end{split}                                                     \tag{JR12}
+\]
+At \(3/4\), either \(M\le1/6\) in the first bound or
+\(126M+96W_1\le37\) in the second gives
+\(S_{3/4}\le 12877/19200 < S_{3/4}(T)\).
+The strict inequality follows from the closed form (D0). The
+checker certifies \(S_{3/4}(T)>4193663/6250000\).
+[Exact simplex value](THREE_CELL_DEFICIT_AND_PERIMETER.md#exact-correlation-derivative-for-the-three-cell-simplex)
 
-For the independent centered-arc envelope itself the same argument
-changes the sum of the three indicator \(L^1\) distances by at most
-\(4e_{\rm pure}\), since centered arcs of different widths are
-nested at each radius. Each set's stability changes by at most
-twice its \(L^1\) distance, by positivity and preservation of
-constants of the noise operator. Thus the aligned envelope is
-also strictly subcritical for \(e_{\rm pure}\le1/3000\).
+For a stronger bound let
+\(B_6=\tfrac13+\tfrac23\rho^6+(\rho^2-\rho^6)\bar R_2
++(\rho^4-\rho^6)\bar R_4\). The radial tail starts in degree
+six. The even angular tail above \(H_2\) starts in degree four,
+and the odd tail above \(W_1\) starts in degree three. Hence
+\[
+ S_\rho\le B_6+(\rho^4-\rho^6)M
+     +(\rho^3-\rho^4)O+(\rho-\rho^3)W_1+(\rho^2-\rho^4)H_2 .
+                                                                  \tag{JR13}
+\]
+Either radial cap in \(B_6\) can be replaced by its available
+moment enclosure. Using \(H_2\le M-O\) yields the upper bound
+\(B_6+(\rho^2-\rho^6)M-(\rho^2-\rho^3)O+(\rho-\rho^3)W_1\).
+At \(3/4\) this gives the sufficient exclusion cut
+\(1575M+1344W_1-576O\le469\), since \(B_6+469/4096<S_{3/4}(T)\).
+Dropping the nonnegative improvement \(576(O-W_1)\) gives the
+simpler cut \(1575M+768W_1\le469\).
+
+Two bounds require only one scalar moment:
+
+- Put \(e(t)=1-\max_i p_i(t)\) and \(E=\int e\,d\nu\).
+  The remaining two masses have squared sum at least \(e(t)^2/2\),
+  so \(M\le2E-3E^2/2\) by Jensen. In particular \(E\le4/45\)
+  implies \(M\le1/6\), as in (JR12).
+  To sharpen this, let \(m_i=\gamma_2(\{f_i=1\}\setminus
+  \{-x:f_i(x)=1\})\), the mass unpaired with its antipode.
+  Then \(\sum_i m_i=2O\), \(m_i\le O\), and \(O\le E\).
+  For an ordinary partition \(m_i\le O\) follows by pairing
+  the two orientations of each antipodal label disagreement,
+  and \(O\le E\) follows by comparing each label to the largest
+  circular mass at that radius. For centered arcs, the
+  unpaired circular masses are \(\min(p_i,1-p_i)\).
+  Their sum is twice \(\min(e(t),1/2)\), and each is at most
+  half that sum. Thus \(O=\int\min(e(t),1/2)\,d\nu\) for arcs.
+  The first moment of a label equals the first moment of its
+  unpaired set because the paired part is centrally symmetric.
+  In any direction, the halfspace of mass \(m_i\) maximizes
+  the first moment by one-dimensional rearrangement. Thus
+  \(W_1\le\sum_i I(m_i)^2\) for
+  \(I(u)=\phi(\Phi^{-1}(u))\).
+  The square \(I(u)^2\) vanishes at zero and is convex on
+  \([0,\Phi(-1)]\) since its second derivative is
+  \(2((\Phi^{-1}(u))^2-1)\). For \(O\le E\le E_0=73/500\)
+  this gives \(W_1\le2I(O)^2\le
+  (2I(E_0)^2/E_0)O<(73/100)O\) for \(O>0\);
+  \(W_1=0\) when \(O=0\).
+  The checker uses \(E_0<\Phi(-21/20)\) and
+  \(2\phi(21/20)^2/E_0<73/100\).
+  Substitution in the parity cut bounds its left side by
+  \[
+     1575(2E_0-3E_0^2/2)+(1344\cdot73/100-576)E_0
+         =46868847/100000<469 .
+  \]
+  Thus \(E\le73/500\) gives a strict comparison.
+
+- For \(M\) alone, put \(m(t)=1-\sum_i p_i^2\).
+  At fixed circular masses the centered arcs maximize the
+  first moment of each label in magnitude, by maximizing
+  its projection onto any unit direction. For these arcs
+  the first weight is
+  \(2\sum_i(\int\sqrt t\,\sin(\pi p_i)d\nu)^2/\pi^2\).
+  The inequality \(\sin(\pi u)\le4u(1-u)\) on \([0,1]\)
+  follows on \([0,1/2]\) by observing that the second
+  derivative of \(4u(1-u)-\sin(\pi u)\) has just one
+  change from negative to positive. Its first derivative
+  starts positive and ends at zero, and its values at
+  both endpoints are zero. Reflect to cover the other half.
+  Also \(p_i(1-p_i)\le m/2\) for every \(i\) by the
+  pair-product formula for \(m\), and their sum is \(m\).
+  Consequently
+  \(\|\sin(\pi p)/\pi\|_2\le (2\sqrt2/\pi)m\).
+  Minkowski and \(0\le m\le2/3\) give
+  \[
+    W_1\le \frac{16}{\pi^2}\left(\int\sqrt t\,m\,d\nu\right)^2
+    \le \frac{64}{9\pi^2}\Gamma\!\left(\tfrac32,
+                            \log\!\frac{2}{3M}\right)^2.
+  \]
+  The second inequality fills the highest score tail of
+  \(\sqrt t\) up to mass \(3M/2\). At \(M=0\) use the
+  limiting zero bound. The right side increases with \(M\).
+  At \(M=11/50\) the directed upper bound on \(W_1\) is
+  \(0.158085\), which gives \(1575M+768W_1<469\).
+  Hence \(M\le11/50\) also gives a strict comparison.
+
+The resulting exclusions hold for ordinary partitions and for the
+exact independent aligned-arc objective. At \(M=0\), (JR12) also
+gives a pure radial stability gap greater than \(3/1000\).
+[Directed checker and feasibility cut](check_three_cell_radial_purity_cut.py)
+[Verification receipt](three_cell_radial_purity_cut_verification.json)
 
 ## Exact finite joint feasibility
 
@@ -469,6 +563,42 @@ projection of \(\alpha\phi v-\xi/J_0\) onto
 \(\Delta_3-p_*\) where \(J_0>0\). Where \(J_0=0\) the
 minimization is linear. Therefore even the amplitude screening
 step can enforce the actual balance and clipping simultaneously.
+
+### Applying the radial purity cut
+
+Append \(M\) and \(E\) as linear moment coordinates of the profile
+law. In the remaining branch use \(M\ge11/50\) and
+\(E\ge73/500\). The support dual (JR7) enforces either lower
+constraint by adding \(+\lambda\Gamma_j(t,p)\) under the pointwise
+maximum and \(-\lambda\) times the cutoff outside, for
+\(\lambda\ge0\). Split the triangle on the largest-label lines
+if using \(E\). In an amplitude slice \(p=p_*+A v\phi+z_{\rm res}\)
+the cut applies to the actual profile, including the residual.
+
+For a tighter cut, append the following scalar or vector moments
+for the centered arcs:
+\[
+ \begin{gathered}
+ O=\int \min(e(t),1/2)\,d\nu,\qquad
+ b_i=\int \sqrt t\,\sin(\pi p_i)\,d\nu,\qquad
+ c_i=\int t\sin(2\pi p_i)\,d\nu,\\
+ d_{2i}=\int(1-t)p_i\,d\nu,\qquad
+ d_{4i}=\int(1-2t+t^2/2)p_i\,d\nu .
+ \end{gathered}
+\]
+They give \(W_1=2\sum_i b_i^2/\pi^2\),
+\(H_2=\sum_i c_i^2/(4\pi^2)\), and \(R_j=\sum_i d_{ji}^2\).
+Here the normalized second angular polynomials are
+\(t\cos(2\theta)\) and \(t\sin(2\theta)\).
+Use upper enclosures for the squared norms in a moment box.
+The executable cut exposes \(\texttt{exclude_aligned_profile}\)
+to prune the box, and \(\texttt{contender_mixing_floor}\) to
+invert its affine upper bounds in \(M\) into a valid linear
+lower constraint for (JR7). Directions and bounds on \(O\)
+are handled by interval evaluation of its signed coefficients.
+The necessary comparison with (JR13) is a quadratic superlevel
+test on the original moment coordinates. The box-derived linear
+constraint is the part entered into the support dual.
 
 ## Relative radial truncation error at three quarters
 

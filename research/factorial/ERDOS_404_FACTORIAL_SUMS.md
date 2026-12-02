@@ -634,8 +634,76 @@ The all-boundary induction now reaches \(N=p^9-p\) at precision
 \(J(p^9-p)=\sum_{i=1}^{8}p^i-8=8\,184\,548\,359\,840\).
 At \(N=p^9\), use the same local cover with \(u\equiv0\pmod{p}\)
 to add eight digits, reaching \(J(p^9)-1\). Selecting residue
-\(-1\) and putting back \(1!\) proves the stated bound. One further
-digit is needed at \(p^9\).
+\(-1\) and putting back \(1!\) proves the stated bound.
+
+**Theorem (Uniform nine-digit lift at prime 41).**
+Let \(p=41\) and \(p^9\mid N\) with \(N\ge p^9\). The subset sums of
+\(i!/(N-3p)!\), for \(N-3p\le i<N\), cover every residue modulo
+\(p^{11}\). In particular all size-nine jumps lift and
+\[
+                         f(1,41)\ge335\,566\,482\,753\,809.
+\]
+
+Keep the same three layers and the same reserved offsets as in the
+eight-digit theorem. The two anchor layers and the final \(p\)-term
+layer cover modulo \(p^8\). For a mask with \(P_I(0)\equiv0\pmod{p^8}\)
+and a boundary \(N=p^9u\), the upper three digits are
+\[
+                        P_I(0)/p^8+puP'_I(0)\pmod{p^3}.
+\]
+The low eight digits are zero. The first of the three upper digits is
+independent of \(u\), so there are still only \(p^2\) boundary classes.
+The [certificate](erdos404_prime41_size9_witnesses.txt.xz) retains
+\(550\,455\) distinct 82-bit masks, one per line in sorted hexadecimal.
+The search used the same four groups and matching by complementary low
+residues as in the eight-digit test. The
+[verifier](verify_erdos404_prime41_size9.cpp) reconstructs the affine
+values from direct evaluation at \(0\) and \(p^9\), checks the reserved
+anchors and the masks, and finds all \(p^5=115\,856\,201\) pairs of
+boundary class and upper residue. From the repository root, using
+GCC 13.3.0 and `xz`, replay with
+
+~~~sh
+g++ -std=c++20 -O3 -Wall -Wextra research/factorial/verify_erdos404_prime41_size9.cpp \
+  -o /tmp/verify_erdos404_prime41_size9
+set -o pipefail
+xz -dc research/factorial/erdos404_prime41_size9_witnesses.txt.xz \
+  | /tmp/verify_erdos404_prime41_size9
+~~~
+
+Together the block covers cross every boundary through \(p^{10}-p\).
+The same nine-digit lift applies at \(p^{10}\), giving precision
+\(J(p^{10}-p)+9=\sum_{i=1}^{9}p^i=J(p^{10})-1\). This proves the
+lower bound by choosing \(-1\) and adding \(1!\). The first size-ten
+jump still requires one more digit.
+
+### Disjoint families at the first size-nine boundary
+
+At \(N=p^9\), set \(A'=N-6p\) and \(A=N-3p\). In units of \(A'!\),
+reserve the same six offsets in each of the five layers before \(N-p\).
+These settle the first five digits, and the final layer settles six
+further digits using the sixth-power certificate. The old size-eight
+masks lie entirely in \([A,N-p)\). Their sums in units of \(A'!\)
+are divisible by \(p^{11}\) since \(v_p(A!/A'!)=3\) and the old
+masks preserve eight digits at \(N\). Their upper residues form a set
+\(S\subseteq\mathbb Z/p^3\mathbb Z\) with \(12\,212\) elements.
+
+The [second family](erdos404_prime41_size9_complement.txt) uses only
+unreserved terms in \([A',A)\). All 54 masks have sums divisible by
+\(p^{11}\) in units of \(A'!\). The
+[verifier](verify_erdos404_prime41_size9_complement.py) computes the
+upper shift set \(B\) and verifies that the union of the translates
+\(S+b\) over \(b\in B\) is the entire group of \(68\,921\) residues.
+Each mask is hexadecimal with the low bit at \(A'\). The search
+matched eight lists in stages, conditioning their sums on divisibility
+by \(p^{11}\), and retained shifts that removed an uncovered residue.
+Once the lower digits are set, choosing one subset in each disjoint
+family realizes the desired upper residue. This proof uses only the
+size-eight masks and the small second family at \(p^9\). Replay with
+
+~~~sh
+python3 research/factorial/verify_erdos404_prime41_size9_complement.py
+~~~
 
 ## Variable-width switches and the cancellation target
 
@@ -768,6 +836,26 @@ fibre has at least \(2^{\max(0,M)}\) upper residues. This gives many
 choices when \(\sum_{j=2}^{s-1}K_j/p^j\) stays bounded away from one.
 The bound does not locate those residues in the upper group.
 
+At prime 41, the same argument gives a larger disjoint second family
+under the inductive width envelope \(K_j\le41j\) for internal smaller
+jumps. Use the six reserved offsets of the eight-digit theorem in each
+untouched layer, leaving 35 free terms per layer. Keep the final layer
+available to correct six further digits. Since
+\(\sum_{j\ge2}41j/41^j=81/1600\), there are at least
+\[
+ R=35\left(\frac{1519W}{1600\cdot41}-1\right)
+\]
+free terms. For every choice of those terms, correct any prescribed
+residue modulo \(41^{D+6}\) using the reserved terms. Distinct free
+choices yield distinct upper residues by the short-window collision
+description, because they differ outside the final pair. Taking \(W\)
+to be the largest power of 41 below \((\log 41)r/(2\log r)\) gives
+\(41^{\Omega(r/\log r)}\) shifts in each prescribed low residue class.
+Consequently an earlier disjoint family that misses fewer upper
+residues than this would suffice by addition of the two families. The
+width envelope and the bound on the earlier family's misses would both
+have to persist for the unbounded induction.
+
 ### A sufficient estimate at the target
 
 For any \(2\le A<N\), put \(L=J_p(A)\), \(D=T-L\) and \(Q=p^r\).
@@ -798,6 +886,48 @@ each switch. The missing step is a lower bound for the overlap in a
 common fibre at growing \(r\). A large fibre selected by averaging
 or coverage of the lower digits alone does not give that bound.
 
+### A two-family Fourier criterion
+
+Let \(L\) be the lower modulus and \(M\) the upper modulus of a local
+block, so the weights are in \(\mathbb Z/(LM)\mathbb Z\). Suppose an
+anchor covers modulo \(L\), and two disjoint families of terms \(R=A,B\)
+are available outside it. Let \(\mu_R\) be the law of the sum of
+independent fair subset choices in \(R\). For \(0\le b<L\), put
+\(w_{R,b}=\Pr(X_R\equiv b\bmod L)\) and let \(\nu_{R,b}\) be the
+conditional law of \((X_R-b)/L\) in \(\mathbb Z/M\mathbb Z\) when
+\(w_{R,b}>0\). For \(0\le t<M\), define
+\[
+ E_R(t)=\frac{\sum_{j=0}^{L-1}|\widehat\mu_R(t+jM)|^2}
+              {\sum_{j=0}^{L-1}|\widehat\mu_R(jM)|^2}.
+\]
+Expanding the numerator by the lower residue \(b\) and using
+orthogonality in \(j\) gives
+\[
+ E_R(t)=\frac{\sum_b w_{R,b}^2 |\widehat\nu_{R,b}(t)|^2}
+              {\sum_b w_{R,b}^2}.
+\]
+Indeed the \(b\)-summand of \(\widehat\mu_R(t+jM)\) is
+\(w_{R,b}e^{2\pi i(t+jM)b/(LM)}\widehat\nu_{R,b}(t)\).
+
+If \(\sum_{t=1}^{M-1}\sqrt{E_A(t)E_B(t)}<1\), there are lower residues
+\(a,b\) for which the conditional upper supports add to all of
+\(\mathbb Z/M\mathbb Z\). To see this, independently sample lower
+residues with probabilities proportional to their squared masses.
+Cauchy–Schwarz bounds the expected sum of the absolute nonprincipal
+Fourier products by the displayed sum. For one pair of lower residues
+that sum of products is therefore less than one, and Fourier inversion
+gives positive mass at every upper target in their convolution. The
+anchor absorbs the fixed lower offset \(a+b\). A carry from \(a+b\) into
+the upper quotient only translates the upper support.
+
+The input quantities use unconditioned Bernoulli products. For weights
+\(g_i\) of family \(R\),
+\(|\widehat\mu_R(u)|^2=\prod_{i\in R}\cos^2(\pi u g_i/(LM))\).
+The estimate can exploit different large frequencies in the two
+families. The first size-nine complement test checks the overlap
+directly. A uniform bound on the products at growing precision remains
+open.
+
 ### Affine reduction for growing windows
 
 Let \(v_p(N)=r\), \(A=N-W>0\), and
@@ -820,8 +950,10 @@ be in the affine image
  \left\{\frac{P_I(0)-b}{p^{D+s}}+u p^{r-D-s} P_I'(0)
                           \pmod{p^{r-s}}: I\right\}.
 \]
-The size-eight certificate uses \(D=2,s=6,b=0\) and proves full
-coverage of this image. At a growing jump, this reformulation removes
+The size-eight and size-nine certificates use \(D=2,s=6,b=0\) and
+prove full coverage of this image. In general only \(u\bmod p^D\)
+matters, and the lowest \(r-D-s\) digits of the upper value depend
+only on the constant. At a growing jump, this reformulation removes
 the higher Taylor coefficients for linear lookback with \(D\le r-s\).
 The unresolved step is to force the needed upper value using the
 actual attainable constants and slopes at unbounded precision.
