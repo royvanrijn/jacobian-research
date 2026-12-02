@@ -27,3 +27,12 @@ CPU control with the original middle menu: 0..257 and individual parameters
 u=73, 1158 holes; u=66048, 1154 holes.
 Original-menu CPU exception transcript SHA-256: 80b72865a0d89266cf8e5d19a84a62e32e3a79d811ac7a906cc75b8f18d8b242
 Augmented-menu CPU exception transcript SHA-256: 9fe60c40f62c9dac4b803dfb360f12886c610ee7f8a55717558cd18ff06c9266
+
+Complete augmented GPU replay (retained host and kernel)
+Checked 66049 parameters in 1188.249s
+288136807515649/288136807515649 parameter-target pairs covered
+Augmented point dump SHA-256: aa40d5f03855520135d55d53449abf172e3f63316da17d6906c6393c30642c35
+Augmented replay log SHA-256: 9184c0aa6e1df84a38e87350569ad33ef92682025ea61f3da0491e6b7730358c
+Independent direct-product audit log SHA-256: acf994a694e28d29a5b11fc555c266b584ac2c8d06f2468315e608bbd23adc23
+Exact twenty hole coordinates and partners TSV SHA-256: c4b5172038df9088ad345eb6e3dfb380449dee36b43424200d77670a037d3ca0
+The independent audit rebuilt the complete augmented point dump.

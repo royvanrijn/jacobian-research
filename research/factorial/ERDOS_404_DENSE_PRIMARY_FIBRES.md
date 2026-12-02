@@ -1128,6 +1128,10 @@ coarse statistics.
 
 ## Target-conditioned complementary Fourier mixing
 
+The [virtual phase-energy bounds](ERDOS_404_VIRTUAL_PHASE_ENERGY.md)
+control absolute primitive mass in finite factorial shells and give
+a valuation limit on small integer relations.
+
 **Proposition (Complementary high frequencies at a prescribed coarse target).**
 Let \(Q=PM\), with \(P=p^n\) and \(M=p^h\).
 In reservoir \(i\), choose a coarse label by a law
@@ -2304,6 +2308,33 @@ for u in 1655 7029 7637 10281 14268 18535 19879 19996 20430 29672 29862 30247 35
     .scratch/p257_width771_interval_masks.txt \
     .scratch/p257_width771_middle_augmented.txt "$u" "$((u+1))" || exit 1
 done
+~~~
+
+The independently checked
+[exact coordinates and repairs](erdos404_prime257_width771_depth12_holes.tsv)
+give each original omitted pair \((u,z+p q)\), where
+\(z+p q\) is the high residue after subtracting the
+chosen lower representative and dividing by \(p^{10}\).
+The [independent product replay](verify_erdos404_prime257_width771_depth12_repairs.py)
+recomputes the factorial coefficients and slot exclusions, then
+finds the unique omitted target in its projected row and checks
+the listed new middle shift and early partner. It verifies all
+2,008,871 early masks and the original and additional middle masks,
+then reconstructs the exact augmented affine point dump.
+The retained GPU checker replayed that augmented input over
+all 66,049 parameters and found zero holes among
+288,136,807,515,649 parameter–target pairs.
+
+~~~sh
+src=research/factorial
+.scratch/verify_erdos404_prime257_width771_depth12 \
+  .scratch/p257_width771_interval_masks.txt .scratch/p257_width771_middle_augmented.txt \
+  --dump > .scratch/p257_width771_augmented_points.bin
+python3 "$src/verify_erdos404_prime257_width771_depth12_repairs.py" \
+  .scratch/p257_width771_interval_masks.txt --points .scratch/p257_width771_augmented_points.bin
+python3 "$src/verify_erdos404_prime257_width771_depth12_gpu.py" \
+  .scratch/p257_width771_augmented_points.bin 0 66049 \
+  --nvrtc "$nvrtc_library" --architecture sm_120
 ~~~
 
 ## What the local recurrence must control
