@@ -255,7 +255,7 @@ class AssignmentGrid:
         self.tail_slope = 4 / ((1 - self.r**2) * (2 * arb.pi() * arb(1).exp()).sqrt())
         self.boxes, self.weights, self.features, self.mean_features, self.winner_tails = self._evaluate_cells()
 
-    def _label_features(self, sector, h, scores, slopes, anchors):
+    def _label_features(self, sector, h, scores, slopes, anchors, signed_floors):
         zero = arb(0)
         rows = []
         for label in range(3):
@@ -266,14 +266,16 @@ class AssignmentGrid:
             else:
                 loss = scores[sector] - scores[label]
                 slope = slopes[sector] - slopes[label]
-                row.extend((arb(1), clip_nonnegative(loss - slope / 3, 1 + self.tail_slope / 3),
-                            clip_nonnegative(loss, arb(1)), slope))
+                signed = clip_nonnegative(loss - slope / 3, 1 + self.tail_slope / 3)
+                # The wider-strip proof gives Kgap >= min(t,1)/41.
+                signed = interval(max(signed.lower(), signed_floors[label]), signed.upper())
+                row.extend((arb(1), signed, clip_nonnegative(loss, arb(1)), slope))
                 row.extend(clip_nonnegative(score[sector] - score[label], arb(1)) for score in anchors)
             rows.append(tuple(row))
         return tuple(rows)
 
     def _evaluate_cells(self):
-        _, normals = simplex_normals()
+        axes, normals = simplex_normals()
         boxes, weights, feature_rows, mean_rows, winner_tails = [], [], [], [], []
         radial_edges = [
             as_ball(self.cutoff * index / self.radial_panels)
@@ -303,9 +305,14 @@ class AssignmentGrid:
                     args = x, y, mean_h[0], mean_h[1], normals
                     scores, slopes, mean_scores, mean_slopes = simplex_scores(*args, self.r, with_slope=True)
                     anchor_pairs = [simplex_scores(*args, anchor) for anchor in self.anchors]
-                    rows = self._label_features(sector, h, scores, slopes, [row[0] for row in anchor_pairs])
+                    sx, sy = axes[sector]
+                    floors = [min(arb(1), max(arb(0),
+                              (((sx-lx)*x + (sy-ly)*y) / arb(3).sqrt()).lower())) / 41
+                              for lx, ly in axes]
+                    rows = self._label_features(sector, h, scores, slopes,
+                                                [row[0] for row in anchor_pairs], floors)
                     averages = self._label_features(
-                        sector, mean_h, mean_scores, mean_slopes, [row[2] for row in anchor_pairs]
+                        sector, mean_h, mean_scores, mean_slopes, [row[2] for row in anchor_pairs], floors
                     )
                     t = right**2
                     diag = (scale * t).exp() / (1 - a**2)

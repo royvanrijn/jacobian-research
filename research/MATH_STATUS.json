@@ -12109,7 +12109,7 @@
           "state": "proved",
           "canonical_source": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GLOBAL_SOLVER.md",
           "checker": "plurality-stability/check_three_cell_signed_contact_global.py",
-          "artifact_hash": "sha256:21f98aa55f4dbbcb83f092661f912ee6dee496383fa878ba9e1b730ec0ca4da3",
+          "artifact_hash": "sha256:6369050384db62a991eafa018f72b432a95b131badaf8ece06af51ac278c0466",
           "evidence": [
             "plurality-stability/three_cell_signed_contact_global_verification.json",
             "plurality-stability/three_cell_signed_contact_assignment.py",
@@ -12125,6 +12125,62 @@
           "verification_note": "Internal replay verifies the subdivision and each excluded leaf with Arb. The retained search is explicitly incomplete.",
           "replay_commands": [
             ".venv/bin/python research/plurality-stability/check_three_cell_signed_contact_global.py --verify research/plurality-stability/three_cell_signed_contact_global_verification.json"
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-SIGNED-CONTACT-NORMALIZED-LOCAL-AT-THREE-QUARTERS",
+          "title": "A practical explicit local cutoff and regret coordinates for the signed three-cell test",
+          "scope": "At r=3/4 the signed degree-two test is strictly positive for ordinary balanced planar partitions with 0<L_K<=1/1600000000 in nearest-centroid alignment. In particular R1<=1/6400000000 excludes nonsimplex right contacts locally. The normalized first-moment anisotropy and quadratic transfer head are bounded.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_SIGNED_CONTACT_NORMALIZED_LOCAL.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written analytic proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof improving the planar projection and using the directed SC4 row intervals.",
+          "bounds": [
+            {
+              "quantity": "Certified aligned first-moment regret radius for the signed comparison",
+              "sense": "lower",
+              "expression": "1/6400000000",
+              "domain": "Ordinary balanced planar three-cell partitions in nearest-centroid alignment",
+              "parameters": {
+                "rho": "3/4",
+                "eta": "1/3"
+              },
+              "units": "dimensionless"
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-SIGNED-CONTACT-ADAPTIVE-PARTIAL-COVER",
+          "title": "Adaptive signed-contact cover with four certified depth-six exclusions",
+          "scope": "For ordinary balanced planar nonsimplex right contacts at r=3/4, the directed adaptive continuation excludes 665 boxes and retains 799 frontier boxes. Four depth-six priced exclusions cover 1/16 of the original ambient box, and an inherited witness pass certifies 593 fine boxes without new LP. The exact excluded ambient fraction is 2635239/8388608. No global exclusion is established.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GLOBAL_SOLVER.md",
+          "checker": "plurality-stability/check_three_cell_signed_contact_global.py",
+          "artifact_hash": "sha256:6369050384db62a991eafa018f72b432a95b131badaf8ece06af51ac278c0466",
+          "evidence": [
+            "plurality-stability/three_cell_signed_contact_adaptive_verification.json",
+            "plurality-stability/three_cell_signed_contact_search.py",
+            "plurality-stability/three_cell_signed_contact_assignment.py",
+            "plurality-stability/three_cell_signed_contact_cuts.py",
+            "plurality-stability/three_cell_signed_contact_stationarity.py"
+          ],
+          "proof_type": "Written analytic proof and directed interval replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal replay of the full merged root cover with two search processes and an unrestricted Arb support cache.",
+          "replay_commands": [
+            ".venv/bin/python research/plurality-stability/check_three_cell_signed_contact_global.py --verify research/plurality-stability/three_cell_signed_contact_adaptive_verification.json"
           ]
         },
         {
@@ -345988,7 +346044,7 @@
         "id": "GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY",
         "kind": "gap",
         "title": "Signed finite Hermite comparison for distant three-cell right contacts",
-        "scope": "Cover ordinary balanced planar right-contact candidates away from the simplex orbit. The signed degree-two test at rho=3/4 has a directed local gap, and an actual right contact through 3/4 must have E and M greater than 61/200. Exact transport moment constraints are available. The far degree-two or multi-cutoff comparison remains unresolved. Exact disagreement and shared lower and upper anchor budgets reduce the scalar spectrum constraints to a common integer-interpolated mean window. Actual spatial realizability and global exclusion remain open. At 3/4 a directed executable moment cover excludes 68 boxes and retains 888 unresolved frontier boxes in its first recorded run. The signed local argument now applies on the explicit aligned-regret radius 2^-362.",
+        "scope": "Cover ordinary balanced planar right-contact candidates away from the simplex orbit. The signed degree-two test at rho=3/4 has a directed local gap, and an actual right contact through 3/4 must have E and M greater than 61/200. Exact transport moment constraints are available. The far degree-two or multi-cutoff comparison remains unresolved. Exact disagreement and shared lower and upper anchor budgets reduce the scalar spectrum constraints to a common integer-interpolated mean window. Actual spatial realizability and global exclusion remain open. At 3/4 a directed executable moment cover excludes 68 boxes and retains 888 unresolved frontier boxes in its first recorded run. The signed local argument now applies on the explicit aligned-regret radius 2^-362. The adaptive search and cached support replay certify four shallow priced exclusions with exact ambient volume 1/16. The retained root cover has 665 excluded and 799 unresolved boxes. The improved explicit local radius is 1/6400000000 in aligned first-moment regret.",
         "status": "open",
         "topic": "moments",
         "origin": "internal",
@@ -346018,16 +346074,26 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GLOBAL_SOLVER.md",
-            "sha256": "c256a7a8b6246ca24a29d34fc9a658c72218d370e0eab566d0bc3dbcbc1dd4c2",
+            "sha256": "70c73d9a3fcffdbf2f300f981cf8de421066efdbf6e92312985d6c63766821f6",
             "locator": "Directed exclusions and Reproduction and remaining coverage"
           },
           {
             "path": "plurality-stability/three_cell_signed_contact_global_verification.json",
             "sha256": "0804f3b6e7e8f872511eb227c2d5823e49e05feda861c4b095f70b310f735fd3",
             "locator": "Complete replay input with 68 excluded leaves and 888 frontier boxes"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_NORMALIZED_LOCAL.md",
+            "sha256": "3214012a1da2928d4122ffda1bba882b60e70018cc2a27ff249230aa2f2a140b",
+            "locator": "A sharper local cutoff and normalized coordinates"
+          },
+          {
+            "path": "plurality-stability/three_cell_signed_contact_adaptive_verification.json",
+            "sha256": "9b170371c97f3af33611a72b481203105a78edbce9789f0396cf64dfd0e2f9a9",
+            "locator": "Retained adaptive continuation with full root coverage"
           }
         ],
-        "next_action": "Continue the directed assignment search on the unresolved frontier with adaptive Gaussian integration and stronger retained Hermite tails. Certify the remainder at the target, then make the certificate uniform in correlation for any interval claim."
+        "next_action": "Continue the directed search from the adaptive frontier and tighten the support integration on small-regret shells. Seek an empty replayed frontier at the fixed correlation before certifying parameter intervals."
       },
       {
         "id": "SRC-PIS-GAUSSIAN-GAUSSIAN-PRESERVING-TRANSPORT-KERNEL",
@@ -555303,7 +555369,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GLOBAL_SOLVER.md",
-          "sha256": "c256a7a8b6246ca24a29d34fc9a658c72218d370e0eab566d0bc3dbcbc1dd4c2",
+          "sha256": "70c73d9a3fcffdbf2f300f981cf8de421066efdbf6e92312985d6c63766821f6",
           "locator": "The moment domain through Reproduction and remaining coverage"
         }
       },
@@ -555453,6 +555519,38 @@
           "locator": "The shared near-flat region"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-SIGNED-CONTACT-NORMALIZED-LOCAL-AT-THREE-QUARTERS",
+        "premises": [
+          "PIS-THREE-CELL-SIGNED-HERMITE-EXPLICIT-LOCAL-RADIUS-AT-THREE-QUARTERS",
+          "PIS-THREE-CELL-SIGNED-HERMITE-LOCAL-AT-THREE-QUARTERS",
+          "PIS-THREE-CELL-SIMPLEX-SCORE-CORRELATION-RATE"
+        ],
+        "conclusion": "PIS-THREE-CELL-SIGNED-CONTACT-NORMALIZED-LOCAL-AT-THREE-QUARTERS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_NORMALIZED_LOCAL.md",
+          "sha256": "3214012a1da2928d4122ffda1bba882b60e70018cc2a27ff249230aa2f2a140b",
+          "locator": "A sharper local cutoff through the normalized sector"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-SIGNED-CONTACT-ADAPTIVE-PARTIAL-COVER",
+        "premises": [
+          "PIS-THREE-CELL-SIGNED-CONTACT-DIRECTED-PARTIAL-MOMENT-COVER",
+          "PIS-THREE-CELL-SIGNED-CONTACT-NORMALIZED-LOCAL-AT-THREE-QUARTERS",
+          "PIS-SIMPLEX-CONTACT-CONDITIONAL-MIXED-ANCHOR-MEAN-WINDOW"
+        ],
+        "conclusion": "PIS-THREE-CELL-SIGNED-CONTACT-ADAPTIVE-PARTIAL-COVER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GLOBAL_SOLVER.md",
+          "sha256": "70c73d9a3fcffdbf2f300f981cf8de421066efdbf6e92312985d6c63766821f6",
+          "locator": "Shallow pricing and the regret chart; Retained adaptive run"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -891823,10 +891921,11 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GLOBAL_SOLVER.md",
-          "sha256": "c256a7a8b6246ca24a29d34fc9a658c72218d370e0eab566d0bc3dbcbc1dd4c2",
+          "sha256": "70c73d9a3fcffdbf2f300f981cf8de421066efdbf6e92312985d6c63766821f6",
           "role": "proof",
           "claims": [
-            "PIS-THREE-CELL-SIGNED-CONTACT-DIRECTED-PARTIAL-MOMENT-COVER"
+            "PIS-THREE-CELL-SIGNED-CONTACT-DIRECTED-PARTIAL-MOMENT-COVER",
+            "PIS-THREE-CELL-SIGNED-CONTACT-ADAPTIVE-PARTIAL-COVER"
           ],
           "dependencies": [
             "PIS-THREE-CELL-SIGNED-HERMITE-EXPLICIT-LOCAL-RADIUS-AT-THREE-QUARTERS",
@@ -891837,7 +891936,9 @@
             "PIS-GAUSSIAN-MAXIMIZER-STREAM-HERMITE-CONSTRAINTS",
             "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1731-2500",
             "PIS-THREE-CELL-BALANCED-MAXIMIZER-QUOTA-ENDPOINT-PRICE-BOUNDS",
-            "PIS-MAXIMIZER-ASSIGNMENT-AND-INTERFACE-CONTROL"
+            "PIS-MAXIMIZER-ASSIGNMENT-AND-INTERFACE-CONTROL",
+            "PIS-THREE-CELL-SIGNED-CONTACT-DIRECTED-PARTIAL-MOMENT-COVER",
+            "PIS-THREE-CELL-SIGNED-CONTACT-NORMALIZED-LOCAL-AT-THREE-QUARTERS"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY",
@@ -891849,16 +891950,23 @@
               "nodes": [
                 "PIS-THREE-CELL-SIGNED-CONTACT-DIRECTED-PARTIAL-MOMENT-COVER"
               ]
+            },
+            {
+              "locator": "Shallow pricing and the regret chart; Retained adaptive run",
+              "nodes": [
+                "PIS-THREE-CELL-SIGNED-CONTACT-ADAPTIVE-PARTIAL-COVER"
+              ]
             }
           ],
           "explanation": "Proof of the finite-moment numerical verifier and scope of its retained search."
         },
         {
           "path": "plurality-stability/check_three_cell_signed_contact_global.py",
-          "sha256": "21f98aa55f4dbbcb83f092661f912ee6dee496383fa878ba9e1b730ec0ca4da3",
+          "sha256": "6369050384db62a991eafa018f72b432a95b131badaf8ece06af51ac278c0466",
           "role": "evidence",
           "claims": [
-            "PIS-THREE-CELL-SIGNED-CONTACT-DIRECTED-PARTIAL-MOMENT-COVER"
+            "PIS-THREE-CELL-SIGNED-CONTACT-DIRECTED-PARTIAL-MOMENT-COVER",
+            "PIS-THREE-CELL-SIGNED-CONTACT-ADAPTIVE-PARTIAL-COVER"
           ],
           "dependencies": [
             "PIS-THREE-CELL-SIGNED-HERMITE-EXPLICIT-LOCAL-RADIUS-AT-THREE-QUARTERS",
@@ -891869,7 +891977,9 @@
             "PIS-GAUSSIAN-MAXIMIZER-STREAM-HERMITE-CONSTRAINTS",
             "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1731-2500",
             "PIS-THREE-CELL-BALANCED-MAXIMIZER-QUOTA-ENDPOINT-PRICE-BOUNDS",
-            "PIS-MAXIMIZER-ASSIGNMENT-AND-INTERFACE-CONTROL"
+            "PIS-MAXIMIZER-ASSIGNMENT-AND-INTERFACE-CONTROL",
+            "PIS-THREE-CELL-SIGNED-CONTACT-DIRECTED-PARTIAL-MOMENT-COVER",
+            "PIS-THREE-CELL-SIGNED-CONTACT-NORMALIZED-LOCAL-AT-THREE-QUARTERS"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY"
@@ -891903,10 +892013,11 @@
         },
         {
           "path": "plurality-stability/three_cell_signed_contact_assignment.py",
-          "sha256": "9a7306de6f4192812e26c3cc5c3b5dd0c2b990171848ed2bff13242753bdcf80",
+          "sha256": "585d5bf6b27f23b0643a6a2f6e4442d547005a9c584cd6933d01a45429715da8",
           "role": "evidence",
           "claims": [
-            "PIS-THREE-CELL-SIGNED-CONTACT-DIRECTED-PARTIAL-MOMENT-COVER"
+            "PIS-THREE-CELL-SIGNED-CONTACT-DIRECTED-PARTIAL-MOMENT-COVER",
+            "PIS-THREE-CELL-SIGNED-CONTACT-ADAPTIVE-PARTIAL-COVER"
           ],
           "dependencies": [
             "PIS-THREE-CELL-SIGNED-HERMITE-EXPLICIT-LOCAL-RADIUS-AT-THREE-QUARTERS",
@@ -891917,7 +892028,9 @@
             "PIS-GAUSSIAN-MAXIMIZER-STREAM-HERMITE-CONSTRAINTS",
             "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1731-2500",
             "PIS-THREE-CELL-BALANCED-MAXIMIZER-QUOTA-ENDPOINT-PRICE-BOUNDS",
-            "PIS-MAXIMIZER-ASSIGNMENT-AND-INTERFACE-CONTROL"
+            "PIS-MAXIMIZER-ASSIGNMENT-AND-INTERFACE-CONTROL",
+            "PIS-THREE-CELL-SIGNED-CONTACT-DIRECTED-PARTIAL-MOMENT-COVER",
+            "PIS-THREE-CELL-SIGNED-CONTACT-NORMALIZED-LOCAL-AT-THREE-QUARTERS"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY"
@@ -892170,6 +892283,68 @@
           "gaps": [],
           "statements": [],
           "explanation": "Exact rational grouped Cayley radial projection and limiting Hermite anchor checks."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_NORMALIZED_LOCAL.md",
+          "sha256": "3214012a1da2928d4122ffda1bba882b60e70018cc2a27ff249230aa2f2a140b",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-NORMALIZED-LOCAL-AT-THREE-QUARTERS"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-HERMITE-EXPLICIT-LOCAL-RADIUS-AT-THREE-QUARTERS",
+            "PIS-THREE-CELL-SIGNED-HERMITE-LOCAL-AT-THREE-QUARTERS",
+            "PIS-THREE-CELL-SIMPLEX-SCORE-CORRELATION-RATE"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY",
+            "GAP-PIS-NONSIMPLEX-TIED-MAXIMIZER"
+          ],
+          "statements": [
+            {
+              "locator": "A sharper local cutoff through the normalized sector",
+              "nodes": [
+                "PIS-THREE-CELL-SIGNED-CONTACT-NORMALIZED-LOCAL-AT-THREE-QUARTERS"
+              ]
+            }
+          ],
+          "explanation": "Sharper signed local comparison and normalized moment bounds."
+        },
+        {
+          "path": "plurality-stability/three_cell_signed_contact_search.py",
+          "sha256": "5c56085bc1413da9baffb2cc0bc465d0ed9d63fe709cde6b5ff80979a36192a9",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-ADAPTIVE-PARTIAL-COVER"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-DIRECTED-PARTIAL-MOMENT-COVER",
+            "PIS-THREE-CELL-SIGNED-CONTACT-NORMALIZED-LOCAL-AT-THREE-QUARTERS",
+            "PIS-SIMPLEX-CONTACT-CONDITIONAL-MIXED-ANCHOR-MEAN-WINDOW"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY"
+          ],
+          "statements": [],
+          "explanation": "Adaptive search proposal or directed continuation receipt."
+        },
+        {
+          "path": "plurality-stability/three_cell_signed_contact_adaptive_verification.json",
+          "sha256": "9b170371c97f3af33611a72b481203105a78edbce9789f0396cf64dfd0e2f9a9",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-ADAPTIVE-PARTIAL-COVER"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-DIRECTED-PARTIAL-MOMENT-COVER",
+            "PIS-THREE-CELL-SIGNED-CONTACT-NORMALIZED-LOCAL-AT-THREE-QUARTERS",
+            "PIS-SIMPLEX-CONTACT-CONDITIONAL-MIXED-ANCHOR-MEAN-WINDOW"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY"
+          ],
+          "statements": [],
+          "explanation": "Adaptive search proposal or directed continuation receipt."
         }
       ]
     },

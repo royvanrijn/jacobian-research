@@ -129,3 +129,84 @@ or all-candidate exclusion follows from this partial run.
 [Directed priced assignment](three_cell_signed_contact_assignment.py) ·
 [Exact spectral cuts](three_cell_signed_contact_cuts.py) ·
 [Transport enclosures](three_cell_signed_contact_stationarity.py)
+
+## Shallow pricing and the regret chart
+
+The adaptive search schedules the shallowest open depths, including
+children added after a resumed search starts. It attempts infeasibility
+pricing before signed-objective pricing. A finite proposal budget applies
+to the search, with a separate pass over old leaves using inherited
+witnesses. The original run above used the driver at commit
+1d647e463. Its receipt remains replayable with the current driver.
+
+For a zero-objective witness at fixed correlation, the weighted feature
+direction \(c=\sum_j\lambda_j a_j\) is independent of the moment box.
+An Arb enclosure for the unrestricted balanced support of \(c\), with
+its trial label prices, can therefore be used on any box in the same
+coordinate system. Every application recomputes the right-hand-side
+charge. It combines the multipliers before enclosing the shared
+\(W_1(e),W_2(e)\), so a cancellation between two rows can reduce that
+charge. The verifier uses the same fixed-direction support for repeated
+witnesses and recomputes each leaf's charge.
+
+The branch heuristic compares inherited lower bounds on both children
+of several candidate axes and checks the cheap first-moment and
+positive-semidefinite exclusions. It prefers a split with more excluded
+children, then the better lower child bound. Sampled LP and heuristic
+values only select trial multipliers and subdivisions. The guarded
+polar support and exact split tree determine what is excluded.
+For a large grid, the proposer can generate aggregate constraints
+from trial label assignments in place of solving the full panel LP at
+every call. Each proposed witness still goes through Arb. The resumed
+frontier can be divided into disjoint root subtrees handled by separate
+processes. Replay checks their merged root cover.
+
+With the optional regret coordinates write
+\[
+ a=\kappa-u+h,\qquad d=\kappa-u-h,\qquad
+ \kappa=\sqrt{3/(8\pi)},\qquad R_1=3\kappa u ,
+\]
+where \(a=B_{00}\), \(d=B_{11}\), and \(b=B_{01}\). Thus the first
+subdivision variable is a multiple of \(R_1\). The first-moment maximum
+gives \(b^2+h^2\le2\kappa u-u^2\) and \(W_1(e)\le2R_1\).
+The normalized transport bound gives a quadratic transfer norm at
+most \((8/\sqrt3)\sqrt{R_1}\) for each label and hence
+\(W_2(e)\le64R_1\). These inequalities keep the moment enclosures
+shrinking towards the reference head in small-regret boxes. The
+local cutoff is now \(R_1\le 1/6400000000\) at \(r=3/4\).
+The wider-strip lower bound for the signed pair gap is also used
+on every polar panel.
+[Normalized sector and local proof](THREE_CELL_SIGNED_CONTACT_NORMALIZED_LOCAL.md) ·
+[Dual proposer](three_cell_signed_contact_search.py)
+
+## Retained adaptive run
+
+The continuation makes 96 new priced attempts, at depths six through
+eight. It excludes four depth-six boxes, which account for exactly
+\(1/16\) of the original ambient box. Two use fresh priced
+witnesses and two use their cached support bounds. The inherited
+witness pass excludes another 593 fine boxes without a fresh LP.
+The merged receipt excludes 665 boxes in total and leaves 799
+unresolved boxes. Its exact excluded ambient volume fraction is
+\(2635239/8388608\), about 31.41 percent, compared with about
+25.14 percent in the original run.
+
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_signed_contact_global.py \
+      --resume research/plurality-stability/three_cell_signed_contact_global_verification.json \
+      --budget 512 --dual 96 --dual-depth 6 --axis-probes 4 --cut-limit 48 --workers 2 \
+      --output /tmp/signed-contact-adaptive.json
+
+    .venv/bin/python research/plurality-stability/check_three_cell_signed_contact_global.py \
+      --verify research/plurality-stability/three_cell_signed_contact_adaptive_verification.json
+
+Use the regret flag on a fresh search to exercise the regret chart.
+The retained adaptive run uses the original linear-coordinate
+root so that its volume fraction is directly comparable. The
+remaining boxes survive their necessary tests within this budget.
+In particular, shallow attempts on most boxes provide no positive
+directed margin. Close to the simplex the scaled moment enclosures
+reduce the range to search, while the polar support error still has
+to resolve a signed objective on the scale of \(R_1\).
+The receipt supplies a partial right-contact exclusion at the single
+correlation \(3/4\).
+[Adaptive replay input](three_cell_signed_contact_adaptive_verification.json)

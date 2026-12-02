@@ -7724,6 +7724,34 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Internal replay verifies the subdivision and each excluded leaf with Arb. The retained search is explicitly incomplete.
 
+### PIS-THREE-CELL-SIGNED-CONTACT-NORMALIZED-LOCAL-AT-THREE-QUARTERS
+
+[A practical explicit local cutoff and regret coordinates for the signed three-cell test](plurality-stability/THREE_CELL_SIGNED_CONTACT_NORMALIZED_LOCAL.md)
+
+**Exact scope:** At r=3/4 the signed degree-two test is strictly positive for ordinary balanced planar partitions with 0<L_K<=1/1600000000 in nearest-centroid alignment. In particular R1<=1/6400000000 excludes nonsimplex right contacts locally. The normalized first-moment anisotropy and quadratic transfer head are bounded.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof improving the planar projection and using the directed SC4 row intervals.
+
+### PIS-THREE-CELL-SIGNED-CONTACT-ADAPTIVE-PARTIAL-COVER
+
+[Adaptive signed-contact cover with four certified depth-six exclusions](plurality-stability/THREE_CELL_SIGNED_CONTACT_GLOBAL_SOLVER.md)
+
+**Exact scope:** For ordinary balanced planar nonsimplex right contacts at r=3/4, the directed adaptive continuation excludes 665 boxes and retains 799 frontier boxes. Four depth-six priced exclusions cover 1/16 of the original ambient box, and an inherited witness pass certifies 593 fine boxes without new LP. The exact excluded ambient fraction is 2635239/8388608. No global exclusion is established.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal replay of the full merged root cover with two search processes and an unrestricted Arb support cache.
+
 ### PIS-THREE-CELL-RIGHT-CONTACT-PURITY-FLOOR-THROUGH-THREE-QUARTERS
 
 [Circular purity exclusion at right contacts through three quarters](plurality-stability/THREE_CELL_SIGNED_CONTACT_TEST.md)
@@ -18143,7 +18171,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 - **GAP-PIS-LARGE-ALPHABET-FULL-NEGATIVE-VOTING** (mathematical; proved / discharged): For every k>=ceil(exp(3000)), d>=k-1 and -1/(k-1)<=rho<0, the central regular simplex uniquely minimizes actual same-partition Gaussian noise stability among all measurable fractional k-label assignments with free masses, up to orthogonal maps, labels and null sets.
 - **GAP-PIS-FOUR-FIVE-CELL-FINITE-REFLECTION-COMPARISON** (mathematical; open): Establish FR4 on a compact positive band reaching a remaining four- or five-cell global comparison, or prove an independent bound placing all true maximizers below the spanning-tree reflection threshold. FR2–FR3 reduce the former question to a finite balanced moment body. The copy and cross-interface tests supply necessary constraints, and the strict stationary radial example rules out an argument using only first variation and fixed-orbit flips. Raw FR4 is verified on [2^-8771,2^-8770] for four cells. The anisotropic tetrahedral cone defeats the padded comparison at degrees 1 through 3 on [1/2,1), even with the first-moment guard.
 - **GAP-PIS-THREE-CELL-JOINT-RADIAL-COVER-AT-THREE-QUARTERS** (mathematical; open): Cover all balanced measurable radial profiles outside the proved constant-profile region and the purity cuts E<=73/500 or M<=11/50 at correlation 3/4. The first-tilt quartic and CC5 test fails on an exact feasible profile. The exact aligned objective and coupled multipliers retain both Taylor remainders and yield finite upper programs. Uniform negativity on all the remaining profiles is unresolved.
-- **GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY** (mathematical; open): Cover ordinary balanced planar right-contact candidates away from the simplex orbit. The signed degree-two test at rho=3/4 has a directed local gap, and an actual right contact through 3/4 must have E and M greater than 61/200. Exact transport moment constraints are available. The far degree-two or multi-cutoff comparison remains unresolved. Exact disagreement and shared lower and upper anchor budgets reduce the scalar spectrum constraints to a common integer-interpolated mean window. Actual spatial realizability and global exclusion remain open. At 3/4 a directed executable moment cover excludes 68 boxes and retains 888 unresolved frontier boxes in its first recorded run. The signed local argument now applies on the explicit aligned-regret radius 2^-362.
+- **GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY** (mathematical; open): Cover ordinary balanced planar right-contact candidates away from the simplex orbit. The signed degree-two test at rho=3/4 has a directed local gap, and an actual right contact through 3/4 must have E and M greater than 61/200. Exact transport moment constraints are available. The far degree-two or multi-cutoff comparison remains unresolved. Exact disagreement and shared lower and upper anchor budgets reduce the scalar spectrum constraints to a common integer-interpolated mean window. Actual spatial realizability and global exclusion remain open. At 3/4 a directed executable moment cover excludes 68 boxes and retains 888 unresolved frontier boxes in its first recorded run. The signed local argument now applies on the explicit aligned-regret radius 2^-362. The adaptive search and cached support replay certify four shallow priced exclusions with exact ambient volume 1/16. The retained root cover has 665 excluded and 799 unresolved boxes. The improved explicit local radius is 1/6400000000 in aligned first-moment regret.
 - **GAP-PIS-THREE-CELL-EXACT-ALIGNED-COVER-THROUGH-17-20** (mathematical; open): For every 69/100<=rho<=17/20, certify the simplex value as the maximum of the exact independently centered-arc objective over all ordinary balanced measurable three-label radial profiles. Strict comparison is known near constant masses and in the explicit purity regions. Cover profiles outside those classes, or give an exact witness that exceeds the simplex value.
 
 Tracked obligations from the catalogue:

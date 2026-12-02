@@ -544,6 +544,8 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Directed degree-two signed simplex comparison near three quarters | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_TEST.md) |
 | An explicit signed degree-two local radius at three quarters | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_LOCAL_RADIUS.md) |
 | A directed partial nine-dimensional signed-contact cover at three quarters | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GLOBAL_SOLVER.md) |
+| A practical explicit local cutoff and regret coordinates for the signed three-cell test | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_NORMALIZED_LOCAL.md) |
+| Adaptive signed-contact cover with four certified depth-six exclusions | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GLOBAL_SOLVER.md) |
 | Circular purity exclusion at right contacts through three quarters | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_TEST.md) |
 | Score reversal at four fifths for the fixed signed multiplier 1/3 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_TEST.md) |
 | Finite Hermite stationarity and stability constraints from Gaussian-preserving transports | Internal result | proved | [Source](../plurality-stability/GAUSSIAN_MEASURE_PRESERVING_HERMITE_VARIATIONS.md) |
