@@ -121,3 +121,71 @@ For unequal exponents with the ordinary factorial functional, the
 uses \(H\circ a^{-1}\) with a generally nontrivial primitive \(H\).
 The inverse rigidity theorem alone does not give the sharp support-size
 window at every start for that wider family.
+
+## Descent of the marked composition
+
+Let \(K\) have characteristic zero and let \(a,H\in K[z]\) satisfy
+the normalization \(a(0)=H(0)=0\), \(a'(0)=H'(0)=1\). Assume each
+root of \(H'\) is a zero of \(a\), as in the aligned polynomial
+[monomial–linear frame](SFC_POINTED_PENCIL_AND_CAUSTIC_DESCENT.md#1-the-actual-positive-exponent-frame).
+Then every polynomial \(b\) with \(b'(0)\ne0\) satisfies
+\[
+ K(H,b(a))=K(H,a).
+\]
+
+Take polynomial Lüroth generators \(g,h\) for \(K(H,b(a))\) and
+\(K(H,a)\), respectively, using the single-pole argument in the
+[caustic proof](SFC_POINTED_PENCIL_AND_CAUSTIC_DESCENT.md#3-a-proved-nonlinear-certificate-for-genuine-pullback-descent).
+Write \(g=U(h),\ a=V(h),\ H=H_0(g)\) and \(b(a)=F(g)\) with
+polynomial outer functions, since a finite pole of an outer function
+would lift to a finite pole of the composition. We have
+\(K(U(w),V(w))=K(w)\) because \(K(g,a)=K(H,a)\).
+If \(\deg U>1\), choose a critical point \(\beta\) of \(U\) in
+\(\overline K\) and a preimage \(\alpha\) under \(h\). Then
+\(H'(\alpha)=0\), so \(V(\beta)=a(\alpha)=0\).
+In the local variable \(w-\beta\), the series \(u=U(w)-U(\beta)\)
+has order \(e\ge2\). The identity
+\(b(V(w))-b(0)=F(U(\beta)+u)-F(U(\beta))\) and formal inversion at
+zero give \(V(w)\in\overline K[[u]]\). Thus every nonzero rational
+expression in \(U,V\) over \(\overline K\) has order divisible by \(e\).
+This contradicts \(w-\beta\in\overline K(U,V)\), of order one.
+Therefore \(U\) is affine and the two fields coincide.
+
+In particular the marked germ \(b(a(H^{-1}(u)))\) is rational precisely
+when \(a\in K[H]\). A rational function of \(H\) that is polynomial
+in \(z\) has no finite pole in the \(H\) coordinate, by surjectivity
+over the algebraic closure. In a primitive aligned frame with
+\(\deg H>1\), replacing \(a\) by a normalized truncation \(b(a)\)
+therefore leaves a genuinely multivalued germ on the \(H\) plane.
+The derivative assumption matters even for ordinary frames. For
+\(c=(1,1,1/2), r=(1,2,1)\), writing \(w=z-1\) gives
+\(a=(w^5-w^3)/2\) and \(H=(1-w^2)/2\). Here \(a\notin K[H]\),
+whereas \(a^2\in K[H]\).
+
+When descent does hold, write \(b(a)=F(H)\) and assume \(b(0)=0\),
+\(b'(0)=1\), \(\deg b\le n\). The germ \(F\) is a normalized
+polynomial self-map and is nonidentity because \(\deg a>\deg H\)
+in the ordinary frame. Write \(\mathrm{CV}_{\ne0}(g)\) for the
+distinct nonzero critical values of a polynomial \(g\). By surjectivity
+of \(H\) and the chain rule,
+\[
+ \mathrm{CV}_{\ne0}(F)\subseteq \mathrm{CV}_{\ne0}(b\circ a)
+ \subseteq \mathrm{CV}_{\ne0}(b)\cup
+   \bigl(b(\mathrm{CV}_{\ne0}(a))\setminus\{0\}\bigr).
+\]
+Under Barez's perturbation in Lemmas 2.1 and 3.1 the origin is fixed
+and repelling, so the basins of the split attracting fixed points
+cannot contain the critical value zero. Thus in the descended case
+\[
+ \operatorname{ord}_0(H-b(a))=\operatorname{ord}_0(u-F(u))
+ \le n+\#\mathrm{CV}_{\ne0}(a)\le n+s.
+\]
+The last inequality follows from \(a'=H'D\), with \(\deg D=s\)
+and the roots of \(H'\) mapping to zero. The same coefficient-field
+embedding gives this bound in characteristic zero. Taking the degree-\(n\)
+truncation of \(H\circ a^{-1}\), a zero block of \(s\) moments starting
+at \(n\) would give contact at least \(n+s+1\) by the
+[moment coefficient formula](SFC_MONOMIAL_LINEAR_CONTACT_BOUND.md#1-setup-and-exact-identities).
+For a primitive frame with \(\deg H>1\), pursuing the pencil route
+requires branch control on the normalization of the
+[pointed caustic](SFC_POINTED_PENCIL_AND_CAUSTIC_DESCENT.md#6-two-precise-closing-targets-and-what-is-actually-missing).

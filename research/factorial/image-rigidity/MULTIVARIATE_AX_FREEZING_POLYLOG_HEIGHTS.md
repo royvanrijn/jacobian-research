@@ -21,8 +21,10 @@ bound \(D\) on the gaps of types with positive slope. With
 \[
        M_H=1+\max_i(a_i+s_i H),
 \]
-there is an effective estimate \(C_{k,D}(\log(2+H+M_H))^{\kappa_{k,D}}\),
-uniform over the core, the affine forms and the orientations.
+there is an effective estimate
+\(C_k(1+D)^{a_k}(\log(2+H+M_H))^{b_k}\)
+with constants depending only on \(k\), uniform over the core, the
+affine forms and the orientations.
 Here the degree cutoff used in the estimate is absolute and
 computable. Neither the cutoff nor the point-counting
 constants are numerically evaluated.
@@ -173,9 +175,9 @@ Thus all ordinary collisions in \(0\le T\le H\) lie in
 the box \(0\le r_i\le 12M_H\), even when the fixed-height
 types have gaps larger than \(D\).
 
-For each such box the collision set is restricted
-sub-Pfaffian of format and degree bounded solely in
-\(k,D,J\). To see this without normalizing by a height-
+For each such box the collision set is restricted sub-Pfaffian
+with format bounded solely in \(k,J\) and degree \(O_{k,J}(1+D)\).
+To see this without normalizing by a height-
 dependent analytic expression, take auxiliary bounded
 coordinates \(x_{j,h,i}\) with
 \[
@@ -195,16 +197,21 @@ to a unit cube changes the coefficients of the chain
 equations but preserves the number and degrees of those
 equations. Projecting out the \(x\) and returning to the
 original rational coordinates use a bounded number of
-projections and linear equations. Hence neither the
-height bound nor the sizes of the affine forms and
-core coefficients enter the format or degree.
+projections and linear equations. There are \(O(kJ^2)\)
+auxiliary logarithm coordinates across all orders. Only the
+degrees of the finite products \(P_{j,h,i}\) grow with \(D\).
+Neither the height bound nor the sizes of the affine forms
+and core coefficients enter the format or degree.
 
 Theorem 2 of
 [Binyamini, Novikov and Zak, Wilkie's conjecture for Pfaffian structures](https://doi.org/10.4007/annals.2024.199.2.5)
 covers the rational points of height at most
-\(\max(2,H,12M_H)\) in this set by at most
-\(C_{k,D}(\log(2+H+M_H))^{\kappa_{k,D}}\)
-connected regular blocks. Each block is contained in a
+\(\max(2,H,12M_H)\) in this set by connected regular blocks.
+Section 3 converts the description to the paper's sharp filtration
+with format \(O_k(1)\) and degree \((1+D)^{O_k(1)}\), since \(J\)
+is absolute. At fixed format and point degree, Theorem 2 bounds
+the block count polynomially in that degree and the logarithm of
+the height. Each block is contained in a
 regular semialgebraic manifold of the same dimension. The
 block is locally open there by equality of the dimensions.
 Let \(S\) denote the semialgebraic closure of a block. At
@@ -222,14 +229,24 @@ The format and degree bounds for the closures in Theorem 2,
 and the fixed-depth formula and component bounds in equation
 (13) and Proposition 6 of the same paper, give a polynomial
 in \(\log(2+H+M_H)\) bound on the number of these components.
-Multiplying by the block count preserves a polylogarithmic
-estimate. This step allows closures with regions on which
+Multiplying by the block count yields the stated bound with
+polynomial dependence on \(D\). This step allows closures with regions on which
 \(T\) is locally constant and others on which it varies.
 
 Taking a finite union over \(N<J\) proves the claimed
 all-degree count. The localization applies to ordinary
 integer witnesses. It leaves open whether there can be
 infinitely many exceptional heights in a given template.
+
+Binyamini–Jones–Schmidt–Thomas, Theorem 1.1, bounds the
+transcendental part by a polynomial in the degree times
+the height to any fixed positive power. Their Theorem 4.4
+provides a compatible block cover for the restricted description
+above. The algebraic blocks can contain integer witnesses at
+constant height, so the transcendental-part count alone does
+not count all heights. The sharper polylogarithmic estimate uses
+the block count of Binyamini–Novikov–Zak.
+[Accepted manuscript, Theorems 1.1 and 4.4](https://wrap.warwick.ac.uk/id/eprint/194198/1/WRAP-Effective-Pila-Wilkie-theorem-pfaffian-functions-2025.pdf)
 
 ## Independent height coordinates
 
@@ -254,7 +271,7 @@ multiplicities support a physical consecutive collision.
 **Corollary.** For any such slicing direction \(\ell\), the number
 of exceptional grid points in \(\prod_{j=1}^b E_j\) is at most
 \[
-            C_{k,D} \bigl(\log(2+H+L)\bigr)^{\kappa_{k,D}}
+            C_k(1+D)^{a_k}\bigl(\log(2+H+L)\bigr)^{b_k}
                              \prod_{j\ne\ell}|E_j| .           \tag{1}
 \]
 Here \(D\) need only bound the gaps of the types with positive
@@ -282,8 +299,10 @@ positive integer multiplicities. Gaps in \(\{1,\ldots,D\}\) and
 both orientations can even be allowed to vary with the tuple:
 take the union of the at most \((2D)^k\) exceptional sets.
 Each height coordinate in this grid varies independently. The estimate allows sparse exceptional
-tuples and its format bound depends on the number of types and
-the gap bound.
+tuples. After the union over gaps and orientations, the exceptional
+fraction is \(O_k((1+D)^{a_k+k}\log^{b_k}(2+H)/(1+H))\).
+In particular, density one still holds for a bound \(D=H^{o(1)}\)
+that grows with the box.
 
 
 The restriction on gaps in this example can be relaxed. If one

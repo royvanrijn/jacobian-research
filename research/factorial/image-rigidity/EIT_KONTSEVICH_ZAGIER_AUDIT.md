@@ -290,7 +290,27 @@ The published imports used in this argument were matched to the exact applicatio
 
 The high-degree affine-coordinate case above supplies an exact compact-line presentation and detects a nonzero value by its mass at zero. The unrestricted coupled-simplex presentation and visibility questions remain open. IV's arithmetic realization and saturation chain, elementary-presentation comparison and numerical specialization remain separate obligations. Its Gamma-packet functional kernel has a direct proof over the actual Gamma constant field.
 
-For the odd-degree family in VI, the needed input from V is its linear single-chain theorem under the strict interior extremum hypothesis. An audit can focus on V's weighted-phase geometry and irreducibility, strict-extremum detector, and ordinary-point linear specialization. Those inputs would give VI's stated all-dimensional odd-degree family at every nonzero algebraic scale, with arbitrary complex terms below the next-to-top degree. The elliptic quartic family has a separate continued-density detector and separate characteristic-five and finite-coprimality arguments. [Pinned EIT V](https://github.com/long-mathematics/exponential-integral-theorem/blob/92db79eedeb064694ff20e9201d73fc2bc0857f4/papers/05-polynomial-flags/polynomial-flag-exponential-periods.tex), [pinned EIT VI](sources/long-eit-vi-current.tex).
+Paper V now has a [versioned deposit](sources/long-le-blanc-2612.00057v1.pdf).
+Theorem 1.5 applies to a compact polynomial two-chain over the real
+algebraic numbers, a coprime weighted phase with distinct Morse critical
+values, and actual detection by an interior saddle, continued density,
+or strict extremum of a positive domain relative to its specified faces.
+The numerical comparison is linear modulo the span of fixed-face values
+and \(1\), at nonzero algebraic parameters. A nonzero specialized
+Laurent remainder gives absolute transcendence. Theorem 1.7 also
+requires separated ordered critical-value differences and adjoint
+boundary exclusion for algebraic independence over the face field.
+The strict-extremum application is below, and the elliptic
+application uses the separate continued-density detector.
+
+These inputs concern a fixed polynomial phase on a fixed compact chain.
+In the flat radial problem the chain is the actual simplex pushforward,
+and the period controls the leading normalized limit. In the fixed-terminal
+binomial problem the original integrals use a noncompact contour and
+order-dependent logarithmic phases. Applying the period comparison there
+would require an exact comparison on the original cycle and a bound
+that controls the adjacent orders. Neither follows from linear or
+algebraic independence of values at a nonzero exponential parameter.
 
 Ordinary univariate binomial SFC is complete at every starting order by the [all-order theorem](ORDINARY_BINOMIAL_RESIDUAL_REGION.md). Factorial in dimension at least three and unrestricted Strong Factorial remain open.
 
@@ -318,19 +338,60 @@ associated period could still be nonzero.
 
 ## Elliptic continued-density comparison and period consequence
 
-For the phase \(q=Y^2-X^3+3X\) on the fixed triangle
-\(T=\operatorname{conv}\{(-1/2,-1),(1/2,0),(-1/2,1)\}\), audit the
-\((S^*)\) branch of EIT V's linear single-chain comparison.
-In V, `lem:elliptic-continuation` continues the actual coarea density
-germ from near \(0\), through the meeting of the boundary endpoints at
-\(11/8\), to the node at \(2\). Check the orientation, logarithmic
-coefficient and resulting nonzero Gelfand–Leray monodromy variation.
-Trace the weighted-phase and Morse hypotheses, the irreducible
-interior module, the fixed boundary span containing \(1\), and the
-ordinary-point specialization used in `thm:linear`. The target is
-linear comparison at each nonzero algebraic scale on this triangle.
-The saddle is outside the triangle, so the odd-family strict-extremum
-argument is inapplicable. [Pinned EIT V, the elliptic triangle and the continuation alternative](https://github.com/long-mathematics/exponential-integral-theorem/blob/92db79eedeb064694ff20e9201d73fc2bc0857f4/papers/05-polynomial-flags/polynomial-flag-exponential-periods.tex)
+For \(q=Y^2-X^3+3X\) on
+\(T=\operatorname{conv}\{(-1/2,-1),(1/2,0),(-1/2,1)\}\), the
+weights are of coprime type \((3,2)\) and the two Morse critical values
+are \(\pm2\). The triangle is a polynomial image of the square with
+rational coefficients by affine interpolation from its vertical edge
+to its opposite vertex. The saddle at \((1,0)\) lies outside the
+triangle. Paper V, Lemma 14.1, supplies actual detection via
+the continued density \((S^*)\).
+
+For small positive \(t\), slicing the triangle at fixed \(Y=y\)
+in the coarea formula for \(q\) gives the density
+\[
+ \rho(t)=\int_{-a(t)}^{a(t)}
+ \frac{dy}{3(1-r_2(t-y^2)^2)}.
+\]
+Here \(r_2\) is the inverse of \(-X^3+3X\) on \((-1,1)\),
+\(a(t)=1/2-c(t)\), and \(c(t)\) inverts the phase on a slanted
+edge, \(-X^3+X^2+2X+1/4\). The edge polynomial is increasing
+on \([-1/5,1]\), with \(c(0)\in(-1/5,0)\) and \(c(2)\in(4/5,1)\).
+The substitution \(y=a(t)s\) gives a signed analytic continuation
+through \(a(11/8)=0\), as \(r_2\) stays regular for \(0<t<2\)
+with \(|y|\le |a(t)|\). Near \(2\) the orientation reverses.
+Write \(\epsilon=2-t,\ v=1-X,\ u=v\sqrt{3-v}\), with inverse
+\(v=V(u)\). On the local fibre \(u^2-y^2=\epsilon\), the coordinate
+\(w=u+y\) gives the differential
+\(V'((w+\epsilon/w)/2)\,dw/(2w)\). For fixed sufficiently small
+\(b>0\), the reversed inner path from \(y=b\) to \(y=-b\) has
+endpoints \(w_+=\sqrt{b^2+\epsilon}+b\) and \(w_-=\epsilon/w_+\).
+A loop around zero gives winding zero for \(w_+\) and winding one
+for \(w_-\). In the local annulus the variation is one core cycle,
+whose integral tends to \(\pi i/\sqrt{3}\ne0\) on a fixed small
+circle. The outer path and its endpoints are regular at \(t=2\).
+This checks the required nonzero vanishing-period variation.
+
+The rank-two interior module is irreducible by Paper V,
+Propositions 6.1 and 6.4, or by the separable argument below.
+Lemma 10.1 excludes a relation between the constant-amplitude
+integral and the fixed boundary span. Indeed, inverse Laplace
+transform of a relation would give \(P(-\partial_t)\rho\) algebraic
+near the starting density germ for some nonzero polynomial \(P\).
+Finite algebraic monodromy around \(2\) would force
+\(P(-\partial_t)\) to kill the core period. That period is a
+nonzero constant times the integral of
+\(dx/\sqrt{(x-x_1)(x-x_2)(x_3-x)}\) from \(x_2\) to \(x_3\),
+where \(x_1<x_2<x_3\) are the roots of \(x^3-3x+t\) for
+\(-2<t<2\). As \(t\) tends to \(-2\) from above, \(x_1,x_2\)
+coalesce. With \(s=x-x_2\), the integrand is bounded below by
+a positive constant times \(1/s\) for \(x_2-x_1\le s\le b\)
+and fixed small \(b\). The integral diverges, inconsistent with a
+constant coefficient differential equation. Proposition 3.1 and
+the system with only a possible pole at zero then give linear
+independence of the two basis periods \(1,X\) modulo the specialized
+fixed-face span at every nonzero algebraic scale.
+[Paper V, §§10–11 and Lemma 14.1](https://hexagonmath.org/pdf/2612.00057v1)
 
 To obtain the all-scale period consequence, use VI's
 `prop:recurrence`, which identifies \(W_k(t)=4^k(a_k(3t),b_k(3t))\)
@@ -345,3 +406,105 @@ for its stated family, at every nonzero algebraic scale once both
 premises are established. The algebraic gcd problem is independent of
 the comparison. A finite SFC window requires separate estimates.
 [Pinned EIT VI](sources/long-eit-vi-current.tex)
+
+## Separable phases and the strict-extremum application
+
+Let \(p\in(\mathbb R\cap\overline{\mathbb Q})[X]\) have degree \(d\ge3\),
+with simple critical points and distinct critical values, and put
+\(q=p(X)+\beta Y^2\) for nonzero real algebraic \(\beta\).
+The twisted polynomial module is irreducible in every such degree.
+This separable proof extends the irreducibility part of Paper V
+beyond coprime weights for this phase.
+
+Over \(\mathbb C(z)\), the quotient by the images of
+\(\partial_X+zp'(X)\) and \(\partial_Y+2z\beta Y\) is the
+tensor product of the two one-variable quotients, by separation
+of variables. Their bases are \(1,\ldots,X^{d-2}\) in successive
+monomial degrees and \(1\) in \(Y\), by leading-term reduction.
+The \(Y\)-connection contributes the scalar \(-1/(2z)\), since
+\([\beta Y^2]=-1/(2z)\). Adding a scalar to a connection preserves
+its submodules. It is enough to prove irreducibility for \(p\).
+
+Write \(x_i(t)\) for the \(d\) branches solving \(p(x)=t\).
+Their monodromy is transitive because the unramified covering
+has connected source. The loops at the distinct simple critical
+values generate it by transpositions. The graph of these
+transpositions is connected by transitivity, so they generate
+the full symmetric group. The trace-zero permutation
+representation \(V=\{(\delta_i):\sum\delta_i=0\}\) is irreducible.
+For example, applying a transposition minus identity to a
+nonzero vector with unequal entries produces a nonzero multiple
+of a difference of two coordinate vectors, whose orbit spans \(V\).
+
+For \(\delta\in V\) use the transform
+\[
+ \Pi_\delta(z^j r)=(-\partial_t)^j
+        \sum_i\delta_i\frac{r(x_i(t))}{p'(x_i(t))}.
+\]
+The chain rule intertwines \(z\) with \(-\partial_t\) and
+\(\partial_z+p\) with multiplication by \(t\), and kills the
+image of \(\partial_X+zp'\). For the last identity use
+\(\partial_t r(x_i)=r'(x_i)/p'(x_i)\). To test a polynomial in
+\(z\) representing a class, successively remove its low
+\(z\)-coefficients by subtracting twisted derivatives of their
+polynomial primitives in \(X\). This leaves \(z^N s(X)\).
+If every transform vanishes, each branch difference in the sum
+before applying \((-\partial_t)^N\) is polynomial of degree
+less than \(N\), hence has trivial monodromy. The differences
+\((g-1)\delta\) span \(V\), so all ratios
+\(s(x_i)/p'(x_i)\) coincide. Their average \(R(t)\) is polynomial:
+Lagrange interpolation expresses their sum as a constant times
+the leading coefficient of the degree-\(<d\) remainder of
+\(s(X)\) modulo \(p(X)-t\). Hence \(s=p'R(p)\).
+The operator \(\partial_t+z\) is invertible on bounded-degree
+polynomials in \(t\) over \(\mathbb C(z)\), by the finite
+geometric sum in \(\partial_t/z\). Substituting \(t=p(X)\)
+shows that \(s\) is twisted exact.
+
+If a nonzero class satisfies an operator of order \(r\), clear
+denominators to take \(\sum_{\ell=0}^r P_\ell(z)(\partial_z+p)^\ell\),
+and clear the denominators of the twisted primitive of the resulting
+exact representative by multiplying the operator on the left.
+Using a polynomial representative of the class is harmless since
+multiplying a class by a rational scalar conjugates its annihilator.
+For \(M=\max_\ell\deg P_\ell\), the transformed operator has
+leading coefficient \((-1)^M\sum_\ell [z^M]P_\ell\,t^\ell\),
+a nonzero polynomial of degree at most \(r\).
+The transforms send \(V\) nontrivially and equivariantly into
+its space of solutions, hence injectively. The leading
+coefficient must vanish at every simple critical value, since
+continuation at an ordinary point has trivial monodromy and the
+corresponding transposition acts nontrivially on \(V\). Thus
+\(r\ge d-1\), the rank of the module. A proper submodule would
+give an annihilator of smaller order for any of its nonzero elements.
+
+In the strict-extremum case, Paper V's Lemma 3.2 and Proposition 3.1
+now apply with this irreducibility argument. Stokes reduction
+for this basis and the one-variable face bases uses only powers
+of \(z^{-1}\), by polynomial leading-term reduction, so the system
+is ordinary at every \(\xi\ne0\). The actual integrals are E-functions
+by the polynomial parametrizations of the compact chain and faces
+in Theorem 2.1. In the detection step a positive-area sublevel set
+at a strict minimum dominates the genuine boundary periods on
+the negative real ray. Passing from the genuine boundary span
+to the span adjoining \(1\) preserves the injection because the
+interior module is irreducible of rank at least two.
+Beukers' linear lifting theorem gives the same independence
+modulo the boundary-value span at every nonzero algebraic \(\xi\).
+[Paper V, Theorem 2.1, Proposition 3.1, Lemma 3.2 and Lemma 5.1](https://hexagonmath.org/pdf/2612.00057v1)
+[Beukers, Theorem 3.2](https://annals.math.princeton.edu/2006/163-1/p08)
+
+For Paper VI's strict-extremum family take \(p(X)=X^d-dX\) for
+any integer \(d\ge\max(3,n-1)\). Its critical points are the
+\((d-1)\)st roots of unity and their critical values are
+\(-(d-1)X\), so the hypotheses hold for both parities. On
+\(T=\{0\le X\le2,\ |Y|\le1-X/2\}\) the minimum is uniquely
+at \((1,0)\), off the specified faces. The marker \(X^{n-3}\)
+is in the basis. Thus the period is nonzero at every nonzero
+algebraic scale. The displayed radial limit of Paper VI's
+odd-family theorem follows with its original change of variables
+for either parity. Its limit at scale zero is the simplex volume.
+Paper VI's Lemma 9.1 then gives eventual nonvanishing at arbitrary
+complex scales and arbitrary complex lower layers: the moments are
+polynomials over \(\overline{\mathbb Q}\) in those parameters.
+[Paper VI, Theorem 2.1, the odd-family theorem, and Lemma 9.1](sources/long-eit-vi-current.tex)

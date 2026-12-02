@@ -1082,7 +1082,9 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | Consecutive collisions with paired Pólya frequency deconvolution | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_POLYA_FREQUENCY_DECONVOLUTION.md) |
 | Signed deconvolution quotient characterizes the upper Gamma log-ratio law | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_POLYA_FREQUENCY_DECONVOLUTION.md) |
 
-**Computed obligations:** 78 unresolved; 39 resolved within their exact scope.
+**Computed obligations:** 77 unresolved; 41 resolved within their exact scope.
+
+**Assessment update needed:** GAP-FACTORIAL-EIT-V-STRICT-EXTREMUM-COMPARISON, GAP-FACTORIAL-EIT-V-ELLIPTIC-CONTINUED-DENSITY-COMPARISON now has a resolved graph state. Read the computed states below when the authored assessment still uses open-problem wording.
 
 
 Scope limits:
@@ -1253,8 +1255,8 @@ Tracked obligations (computed states):
 - **mathematical / open:** [For every nonzero f in C[x,y] with s nonzero monomials and every n>=1, at least one L(f^n),...,L(f^(n+s-1)) is nonzero. Arbitrary degrees and supports; this is the standard dimension-two conjecture, not the two-monomial family.](image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md) — GOAL-FACTORIAL-SFC-TWO-VARIABLES
 - **mathematical / open:** [For every nonzero f in C[x,y] of total degree at most two, with its actual number s of nonzero monomials, and every n>=1, at least one moment from n through n+s-1 is nonzero. Constant and linear terms are included; homogeneous quadratic closure alone does not prove this.](image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md) — GOAL-FACTORIAL-SFC-BINARY-QUADRATICS
 - **mathematical / open:** [Does the optional stronger monic ordinary Anti-coefficient property H hold with all its stated quantifiers? Universal quadratic forcing is already proved independently; no converse to H is asserted.](image-rigidity/QUADRATIC_HALF_VALUATION_MONIC_ANTI_GATE_CONDITIONAL_CLOSURE.md) — HAG-OPEN-UNIVERSAL-MONIC-ORDINARY-ANTI-COEFFICIENT-BOUND
-- **verification / open:** [Verify EIT V’s strict-extremum comparison on the specific EIT VI odd family.](image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md) — GAP-FACTORIAL-EIT-V-STRICT-EXTREMUM-COMPARISON
-- **verification / open:** [Audit EIT V’s continued-density variation and linear comparison at nonzero algebraic scales for the fixed EIT VI elliptic triangle.](image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md) — GAP-FACTORIAL-EIT-V-ELLIPTIC-CONTINUED-DENSITY-COMPARISON
+- **verification / proved (discharged):** Authored question: [Verify EIT V’s strict-extremum comparison on the specific EIT VI odd family.](image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md) — GAP-FACTORIAL-EIT-V-STRICT-EXTREMUM-COMPARISON
+- **verification / proved (discharged):** Authored question: [Audit EIT V’s continued-density variation and linear comparison at nonzero algebraic scales for the fixed EIT VI elliptic triangle.](image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md) — GAP-FACTORIAL-EIT-V-ELLIPTIC-CONTINUED-DENSITY-COMPARISON
 - **mathematical / open:** [Prove all-index coprimality of the EIT VI elliptic recurrence in Q[t] or exhibit a common-root counterexample.](image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md) — GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIMALITY
 - **mathematical / open:** [Deduce elliptic period nonvanishing at every nonzero algebraic scale once both the algebraic coprimality and continued-density comparison are established.](image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md) — GAP-FACTORIAL-EIT-VI-ELLIPTIC-ALL-SCALE-PERIOD
 - **mathematical / open:** [Find a carry invariant for distinct factorial subset sums containing 1! that supports every precision, including unbounded jumps in factorial valuations. Full residue coverage is proved through precision 488272.](ERDOS_404_FACTORIAL_SUMS.md) — GAP-FACT-ERDOS404-UNIFORM-FIVE-ADIC-CARRY-INVARIANT
@@ -1269,5 +1271,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [At prime 41, prove that the anchored target lifts through all jumps of size at least eight, including unbounded sizes. The existing covers handle all smaller jumps and the first six digits at 41^8. Only a common compatible prefix carry and suffix residue are needed.](ERDOS_404_FACTORIAL_SUMS.md) — GAP-FACT-ERDOS404-PRIME41-UNBOUNDED-JUMPS
 - **mathematical / open:** [Can the full two-remainder gcd be proved nonvanishing at all nonnegative heights for every integer support, leaving direct finite height elimination without an analytic cutoff?](image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_SHORT_SPANS.md) — GAP-SFC-HOMOGENEOUS-TRINOMIAL-HARMLESS-GCD
 - **mathematical / open:** [Can a genuine characteristic-zero common factor of two multivariate binomial moments force a multiplication-compatible modular evaluation identity and a useful auxiliary rank defect? Plain multiplication and two local zeros do not suffice.](image-rigidity/STEPANOV_AUXILIARY_DETERMINANTS_SFC2.md) — GAP-FACTORIAL-MULTIVARIATE-MOMENT-AMPLIFICATION-TRANSFER
+- **mathematical / open:** [Can the marked normalization of the pointed caustic yield the sharp support-size contact bound for primitive aligned polynomial pairs?](image-rigidity/SFC_POINTED_PENCIL_AND_CAUSTIC_DESCENT.md) — GAP-SFC-PRIMITIVE-MARKED-COMPOSITION-CONTACT
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

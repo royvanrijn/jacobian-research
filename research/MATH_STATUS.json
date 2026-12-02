@@ -46721,7 +46721,7 @@
           "id": "FACTORIAL-MULTIVARIATE-AX-FREEZING-POLYLOG-HEIGHTS",
           "title": "Polylogarithmically many exceptional affine heights with arbitrary independent counts",
           "state": "proved",
-          "scope": "For any finite ordinary affine row-height template and any fixed core, assume a moving unequal row is present. For all integer multiplicities simultaneously and across all adjacent orders, the number of exceptional heights through H is polylogarithmic in H. The effective format bound uses the number of row types and moving gaps only, with logarithmic dependence on the largest smaller exponent. The proof uses no divisor-rank hypothesis.",
+          "scope": "For k affine ordinary row types with a present moving unequal row and any fixed core, let D bound the moving gaps and M_H be one plus the largest smaller exponent through H. Simultaneously over integer multiplicities and adjacent orders, at most C_k(1+D)^{a_k} log^{b_k}(2+H+M_H) integer heights through H are exceptional. Effective constants depend only on k, with no divisor-rank hypothesis.",
           "canonical_source": "factorial/image-rigidity/MULTIVARIATE_AX_FREEZING_POLYLOG_HEIGHTS.md",
           "checker": null,
           "artifact_hash": null,
@@ -46737,7 +46737,7 @@
           "id": "FACTORIAL-MULTIVARIATE-INDEPENDENT-HEIGHT-POLYLOG-SLICE-COUNT",
           "title": "Uniform all-order density one for independent ordinary row heights",
           "state": "proved",
-          "scope": "Slicing along any active affine direction bounds exceptional tuples by the number of slices times a power of the logarithm of the height. In a k-dimensional independent lower-height box through H with bounded gaps, O(H^(k-1) polylog H) tuples can fail for some positive multiplicities. One gap can be unrestricted, giving O(H^(k-1/2) polylog H) with k at least two. Counts and orientations can vary arbitrarily.",
+          "scope": "Slicing along any active affine direction bounds the number of exceptional tuples by the number of slices times C_k(1+D)^{a_k} log^{b_k}(2+H+L), with D bounding only the gaps in the slicing direction and L bounding one plus the smaller heights. In an independent k-dimensional height box the exceptional fraction still tends to zero uniformly over all positive multiplicities, orientations and gaps at most D=H^{o(1)}. With k>=2 and all other gaps bounded, one gap can be unrestricted with O(H^(k-1/2) polylog H) exceptional tuples.",
           "canonical_source": "factorial/image-rigidity/MULTIVARIATE_AX_FREEZING_POLYLOG_HEIGHTS.md",
           "checker": null,
           "artifact_hash": null,
@@ -49561,6 +49561,12 @@
           "kind": "mathematical",
           "source": "factorial/image-rigidity/STEPANOV_AUXILIARY_DETERMINANTS_SFC2.md",
           "question": "Can a genuine characteristic-zero common factor of two multivariate binomial moments force a multiplication-compatible modular evaluation identity and a useful auxiliary rank defect? Plain multiplication and two local zeros do not suffice."
+        },
+        {
+          "question": "Can the marked normalization of the pointed caustic yield the sharp support-size contact bound for primitive aligned polynomial pairs?",
+          "source": "factorial/image-rigidity/SFC_POINTED_PENCIL_AND_CAUSTIC_DESCENT.md",
+          "kind": "mathematical",
+          "node": "GAP-SFC-PRIMITIVE-MARKED-COMPOSITION-CONTACT"
         }
       ],
       "scope_notes": [
@@ -49814,7 +49820,8 @@
         "GAP-BPC-STRICT-CAUCHY-ENERGY-IMPLIES-SIMPLE",
         "GAP-BPT-BAD-LIFT-PRIMITIVE-DISCRIMINANT-LOW-ORDER",
         "GAP-BPT-BAD-PRIME-LIFT-NONLIFTING",
-        "GAP-FACTORIAL-MULTIVARIATE-UNRESTRICTED-POSITIVE-CONTACT-NONLIFTING"
+        "GAP-FACTORIAL-MULTIVARIATE-UNRESTRICTED-POSITIVE-CONTACT-NONLIFTING",
+        "GAP-SFC-PRIMITIVE-MARKED-COMPOSITION-CONTACT"
       ],
       "scope_note": " The dense univariate quadratic sharp-window problem is proved by the complete divided-power argument. Its earlier partial resonance frontier and exact equivalence also yield all remaining rational pair coprimality; full binary quadratic SFC and SFC(2) remain open. The new no-carry ordinary Newton-polygon/factor-degree proof removes the height guard and strengthens a necessary dense resonance criterion. Hurwitz integrality is not asserted, and the no-height packet alone supplies no universal Dense seed. Quadraticmomentnativepolygons now transfer atalloddprimeunitconstants, withfull equalityforpdividingmomentindex and a precise genericinitialblock. Bounded degree capacities give additional necessary resonance constraints; that native-polygon packet alone supplies no full quadratic Strong Factorial seed. The existing dense quadratic/residual-coprimality equivalence extends to restricted four-term binary and five-term ternary classes by a reversible linear-adjunction proof. All four restricted members are now proved via the complete Dense theorem; full binary/SFC2/SFC3 goals are not equivalent. The dense univariate quadratic support-three Strong Factorial window is proved by an independent divided-power Hensel factorization and different argument. Existing written equivalences propagate exactly the restricted assertions; full inhomogeneous binary quadratic, SFC(2) and SFC(3) goals remain open. Every nonzero one-variable polynomial of degree at most2 satisfies the actual-support Strong Factorial window. Independently proved sparse strata extend the existing Dense equivalence to this all-support assertion. Full binary quadratic SFC, SFC2 and SFC3 are not concluded. Additional exact binary quadratic sectors: even four-term phases on b=2a,b=2c,a=c; and every nonzero g(x+y) with deg g<=2, with actual support windows. These do not prove the full binary quadratic or SFC2/SFC3 goals. Symmetric bilinear four-support and full symmetric six-support binary quadratics have all-field Strong Factorial windows, with exact four-window transport to the five-term affine-face sector. General binary quadratic SFC/SFC2/SFC3 remain OPEN; no-cross symmetric five-support is a separate OPEN target. Local quadratic face-forcing branches v2z=-1 and>=1 are excluded. Exact exceptional quadratic-family pair-coprimeness is equivalent to the still-OPEN universalT3 gate; it conditionally suffices for the existing symmetric b0 five-window. Necessary prefix starts below46 are excluded without claiming universal closure. Full binary/SFC2/SFC3 remain OPEN. Exact q1/q2 exceptional pairs are coprime; actual symmetric five-moment prefix extends through2641. The remaining q>=5 pair criterion is a new OPEN member equivalent to oldR using proved finite context, retaining oldR/U and b0 only as conditional targets. No infinite/fullbinary/SFC2/SFC3 assertion is proved."
     },
@@ -140649,7 +140656,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Written EIT/KZ scope audit and elementary bridge arguments"
           }
         ],
@@ -140690,7 +140697,7 @@
           },
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Internal reproduction: exact EXT-EIT-II-LINEAR-KZ"
           }
         ],
@@ -140716,7 +140723,7 @@
           },
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Internal reproduction: exact EXT-EIT-III-POLYNOMIAL-KZ"
           }
         ],
@@ -140742,7 +140749,7 @@
           },
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Internal reproduction: exact EXT-EIT-III-FUNCTIONAL-LINEARITY"
           }
         ],
@@ -140765,7 +140772,7 @@
           },
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Internal reproduction: exact EXT-EIT-III-POLYNOMIAL-VALUE-TRANSFER"
           }
         ],
@@ -140788,7 +140795,7 @@
           },
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Paper IV's remaining proof interfaces"
           }
         ],
@@ -140826,7 +140833,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Proposition: injectivity needs a nonzero formal class"
           }
         ],
@@ -140844,7 +140851,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Proposition: direct ordinary factorial moments reduce to boundary values"
           }
         ],
@@ -140862,7 +140869,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Proposition: polynomial amplitudes can give zero compact periods"
           }
         ],
@@ -140880,7 +140887,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Proposition: even a strictly positive amplitude can cancel"
           },
           {
@@ -140903,7 +140910,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Obligation: represent the actual angular period"
           }
         ],
@@ -140921,7 +140928,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Obligation: prove formal visibility and justify the FC/SFC bridge"
           }
         ],
@@ -140939,7 +140946,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Obligation: prove formal visibility and justify the FC/SFC bridge"
           }
         ],
@@ -140957,7 +140964,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Obligation: prove formal visibility and justify the FC/SFC bridge"
           }
         ],
@@ -141499,7 +141506,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Theorem: exact polynomial moment package used by II–III"
           },
           {
@@ -141588,7 +141595,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Theorem: internally reproduced compact linear KZ statement"
           },
           {
@@ -141612,7 +141619,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Theorem: internally reproduced compact linear KZ statement; common-cover proof"
           },
           {
@@ -146576,7 +146583,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Obligation: compare categorical and elementary presentations"
           },
           {
@@ -146599,7 +146606,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Obligation: justify numerical specialization for a proposed IV application"
           },
           {
@@ -146609,7 +146616,7 @@
           },
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Exact Gamma fiber kernel at z=1, over its actual constant field"
           }
         ],
@@ -146627,7 +146634,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Theorem: complete Gamma-packet functional kernel over actual constants"
           },
           {
@@ -186911,7 +186918,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Paper IV's remaining proof interfaces, integrable Picard–Vessiot input"
           },
           {
@@ -186936,7 +186943,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Paper IV's remaining proof interfaces, absolute rapid-decay pairing"
           },
           {
@@ -186966,7 +186973,7 @@
           },
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Paper IV's remaining proof interfaces, distinction between absolute and directional relative rapid-decay"
           }
         ],
@@ -186989,7 +186996,7 @@
           },
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Paper IV's remaining proof interfaces, first independent algebraic comparison step"
           }
         ],
@@ -187030,7 +187037,7 @@
           },
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Paper IV's remaining proof interfaces, second independent algebraic comparison step"
           }
         ],
@@ -187066,7 +187073,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Theorem: complete Gamma-packet functional kernel over actual constants, residue grouping and Laurent model"
           },
           {
@@ -187089,7 +187096,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Theorem: complete Gamma-packet functional kernel over actual constants, exact fiber at z=1"
           }
         ],
@@ -187107,7 +187114,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Obligation: represent the actual angular period, absolute cohomological comparison of the simplex chain"
           }
         ],
@@ -187127,7 +187134,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Obligation: represent the actual angular period, compact semialgebraic simplex and its algebraic face divisor"
           }
         ],
@@ -187145,7 +187152,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Obligation: represent the actual angular period, entire parameter function and F_Q(0)"
           }
         ],
@@ -296165,7 +296172,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "High-degree phases in one affine angular coordinate"
           }
         ],
@@ -296182,7 +296189,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "High-degree phases in one affine angular coordinate"
           }
         ],
@@ -296192,15 +296199,20 @@
       },
       {
         "id": "GAP-FACTORIAL-EIT-V-STRICT-EXTREMUM-COMPARISON",
-        "title": "Audit the EIT V strict-extremum comparison for the EIT VI odd family",
+        "title": "Strict-extremum comparison for the Paper VI odd family",
         "kind": "gap",
         "status": "open",
-        "scope": "Check the strict real-extremum branch of EIT V thm:linear and its geometric, irreducibility and ordinary-point inputs for the odd-degree family in EIT VI thm:odd-family. The radial limit is separately available. The elliptic continued-density case has its own verification inputs.",
+        "scope": "Verify the Paper V linear comparison for the strict interior minimum of q=X^d-dX+Y^2 on Paper VI's stated triangle, d odd and d>=max(3,n−1). In particular the marker X^(n−3) gives a transcendental period at every nonzero algebraic scale.",
         "sources": [
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
-            "locator": "Retained conclusion and next useful audit"
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
+            "locator": "Separable phases and the strict-extremum application"
+          },
+          {
+            "path": "factorial/image-rigidity/sources/long-le-blanc-2612.00057v1.pdf",
+            "sha256": "236a5bf358f393c4495312910c14c56e1df12e0af03d74024263850d3231966b",
+            "locator": "Theorem 1.5, (E), and Lemma 3.2"
           }
         ],
         "dependency_coverage": "partial",
@@ -296211,7 +296223,7 @@
       },
       {
         "id": "GAP-FACTORIAL-EIT-V-ELLIPTIC-CONTINUED-DENSITY-COMPARISON",
-        "title": "Audit EIT V’s continued-density comparison for the EIT VI elliptic triangle",
+        "title": "Continued-density comparison for the Paper VI elliptic triangle",
         "kind": "gap",
         "status": "open",
         "gap_kind": "verification",
@@ -296224,16 +296236,15 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Elliptic continued-density comparison and period consequence"
           },
           {
-            "path": "factorial/image-rigidity/sources/long-eit-vi-current.tex",
-            "sha256": "d038dc4dcb464c18a8df93457b862b6edbeb0583445cde0d2473ff51179bc87b",
-            "locator": "eq:scalar-input and eq:elliptic-remainder"
+            "path": "factorial/image-rigidity/sources/long-le-blanc-2612.00057v1.pdf",
+            "sha256": "236a5bf358f393c4495312910c14c56e1df12e0af03d74024263850d3231966b",
+            "locator": "Theorem 1.5, Proposition 3.1, Lemma 10.1 and §14.3, Lemma 14.1"
           }
-        ],
-        "next_action": "Check continuation of the actual coarea density through the boundary value 11/8 to the node at 2, the nonzero logarithmic variation, and the irreducibility, boundary and ordinary-point specialization used in the linear theorem."
+        ]
       },
       {
         "id": "GAP-FACTORIAL-EIT-VI-ELLIPTIC-ALL-SCALE-PERIOD",
@@ -296250,7 +296261,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Elliptic continued-density comparison and period consequence"
           },
           {
@@ -296259,7 +296270,7 @@
             "locator": "eq:elliptic-remainder, prop:recurrence and thm:elliptic-family"
           }
         ],
-        "next_action": "Establish the all-index recurrence coprimality and verify EIT V’s continued-density linear comparison on this triangle."
+        "next_action": "Prove the all-index recurrence coprimality. The continued-density comparison already gives transcendence whenever the specialized remainder vector is nonzero."
       },
       {
         "id": "GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIMALITY",
@@ -296276,7 +296287,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-            "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
             "locator": "Open elliptic recurrence coprimality target in EIT VI"
           },
           {
@@ -343319,7 +343330,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
-            "sha256": "a1a3314d5d43fefdaadac5a3afca499c2131d81ef5157b10397e63235e291e0d",
+            "sha256": "e07b7b8238ddf73e5e469c142057037072f7f9b298dc528f1debe5a5296c0c77",
             "locator": "Two-factor rigidity"
           },
           {
@@ -343342,7 +343353,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
-            "sha256": "a1a3314d5d43fefdaadac5a3afca499c2131d81ef5157b10397e63235e291e0d",
+            "sha256": "e07b7b8238ddf73e5e469c142057037072f7f9b298dc528f1debe5a5296c0c77",
             "locator": "Finite flat composition map and sharp contact"
           },
           {
@@ -343365,7 +343376,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
-            "sha256": "a1a3314d5d43fefdaadac5a3afca499c2131d81ef5157b10397e63235e291e0d",
+            "sha256": "e07b7b8238ddf73e5e469c142057037072f7f9b298dc528f1debe5a5296c0c77",
             "locator": "Finite flat composition map and sharp contact"
           },
           {
@@ -343388,7 +343399,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
-            "sha256": "a1a3314d5d43fefdaadac5a3afca499c2131d81ef5157b10397e63235e291e0d",
+            "sha256": "e07b7b8238ddf73e5e469c142057037072f7f9b298dc528f1debe5a5296c0c77",
             "locator": "Length-two multidegree closures, Furter's published theorem and proof locator"
           }
         ],
@@ -343407,7 +343418,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
-            "sha256": "a1a3314d5d43fefdaadac5a3afca499c2131d81ef5157b10397e63235e291e0d",
+            "sha256": "e07b7b8238ddf73e5e469c142057037072f7f9b298dc528f1debe5a5296c0c77",
             "locator": "Length-two multidegree closures"
           },
           {
@@ -343430,7 +343441,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
-            "sha256": "a1a3314d5d43fefdaadac5a3afca499c2131d81ef5157b10397e63235e291e0d",
+            "sha256": "e07b7b8238ddf73e5e469c142057037072f7f9b298dc528f1debe5a5296c0c77",
             "locator": "Factorial windows and simplex Taylor coefficients"
           },
           {
@@ -343453,7 +343464,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
-            "sha256": "a1a3314d5d43fefdaadac5a3afca499c2131d81ef5157b10397e63235e291e0d",
+            "sha256": "e07b7b8238ddf73e5e469c142057037072f7f9b298dc528f1debe5a5296c0c77",
             "locator": "Factorial windows and simplex Taylor coefficients"
           }
         ]
@@ -343471,7 +343482,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
-            "sha256": "a1a3314d5d43fefdaadac5a3afca499c2131d81ef5157b10397e63235e291e0d",
+            "sha256": "e07b7b8238ddf73e5e469c142057037072f7f9b298dc528f1debe5a5296c0c77",
             "locator": "Two-factor rigidity, all-index R(3) complete intersection"
           }
         ]
@@ -343651,7 +343662,7 @@
           },
           {
             "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
-            "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+            "sha256": "608003f361b8e75ec91b9f2f447f3fe811bd0f72d09c6f0d6595552fb2fa5e36",
             "locator": "Transfer from algebraic to complex parameters"
           }
         ],
@@ -343675,7 +343686,7 @@
           },
           {
             "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
-            "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+            "sha256": "608003f361b8e75ec91b9f2f447f3fe811bd0f72d09c6f0d6595552fb2fa5e36",
             "locator": "Radial correction and the remaining elliptic questions"
           }
         ],
@@ -343699,7 +343710,7 @@
           },
           {
             "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
-            "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+            "sha256": "608003f361b8e75ec91b9f2f447f3fe811bd0f72d09c6f0d6595552fb2fa5e36",
             "locator": "Coupled cube periods and their factorial moments"
           }
         ]
@@ -343722,7 +343733,7 @@
           },
           {
             "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
-            "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+            "sha256": "608003f361b8e75ec91b9f2f447f3fe811bd0f72d09c6f0d6595552fb2fa5e36",
             "locator": "Coupled cube periods and their factorial moments"
           }
         ]
@@ -343740,7 +343751,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
-            "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+            "sha256": "608003f361b8e75ec91b9f2f447f3fe811bd0f72d09c6f0d6595552fb2fa5e36",
             "locator": "Single-simplex periods and their factorial moments, Salikhov equation (1) and Theorem 1"
           }
         ],
@@ -343764,7 +343775,7 @@
           },
           {
             "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
-            "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+            "sha256": "608003f361b8e75ec91b9f2f447f3fe811bd0f72d09c6f0d6595552fb2fa5e36",
             "locator": "Single-simplex periods and their factorial moments"
           }
         ]
@@ -343787,7 +343798,7 @@
           },
           {
             "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
-            "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+            "sha256": "608003f361b8e75ec91b9f2f447f3fe811bd0f72d09c6f0d6595552fb2fa5e36",
             "locator": "Single-simplex periods and their factorial moments"
           }
         ]
@@ -343810,7 +343821,7 @@
           },
           {
             "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
-            "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+            "sha256": "608003f361b8e75ec91b9f2f447f3fe811bd0f72d09c6f0d6595552fb2fa5e36",
             "locator": "Single-simplex periods and their factorial moments, dependence on scale"
           }
         ],
@@ -343829,7 +343840,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
-            "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+            "sha256": "608003f361b8e75ec91b9f2f447f3fe811bd0f72d09c6f0d6595552fb2fa5e36",
             "locator": "Transfer from algebraic to complex parameters, high-degree affine-coordinate Gamma family"
           }
         ]
@@ -343847,7 +343858,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
-            "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+            "sha256": "608003f361b8e75ec91b9f2f447f3fe811bd0f72d09c6f0d6595552fb2fa5e36",
             "locator": "Transfer from algebraic to complex parameters, squarefree block Gamma family"
           }
         ]
@@ -344660,6 +344671,124 @@
             "path": "factorial/image-rigidity/MULTIVARIATE_POLYA_FREQUENCY_DECONVOLUTION.md",
             "sha256": "9b5533c65bba09c49a15a333d6848e414157a333b036621dcb51397767a06375",
             "locator": "The exact Gamma links; Schoenberg equations (2)–(3) and their cited primary proof"
+          }
+        ]
+      },
+      {
+        "id": "FACTORIAL-MARKED-COMPOSITION-FIELD-PRESERVATION",
+        "title": "Truncation preserves the field of an aligned marked composition",
+        "scope": "Over every characteristic-zero K, let a,H be polynomials normalized at zero with every root of H' a root of a. For any b in K[z] with b'(0) nonzero, K(H,b(a))=K(H,a). In particular the normalized marked germ b(a(H^(-1)(u))) is rational exactly when a belongs to K[H].",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
+            "sha256": "e07b7b8238ddf73e5e469c142057037072f7f9b298dc528f1debe5a5296c0c77",
+            "locator": "Descent of the marked composition"
+          },
+          {
+            "path": "factorial/image-rigidity/SFC_POINTED_PENCIL_AND_CAUSTIC_DESCENT.md",
+            "sha256": "081d8d21cd67ded8188ffd0f6246727895da3715ef07b17f29537df7be57ea24",
+            "locator": "Section 3, polynomial Luroth generator by the single-pole argument"
+          }
+        ]
+      },
+      {
+        "id": "FACTORIAL-MARKED-COMPOSITION-DESCENDED-CONTACT",
+        "title": "Sharp marked contact when the branch descends to a polynomial",
+        "scope": "For an aligned ordinary monomial-linear polynomial frame with s active terms over any characteristic-zero field, assume a belongs to K[H]. For every normalized polynomial b of degree at most n, ord_0(H-b(a)) <= n plus the number of distinct nonzero complex critical values of a, at most n+s. Hence all positive s-term moment windows are nonzero somewhere in this descended frame.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "GAP-SFC-PRIMITIVE-MARKED-COMPOSITION-CONTACT",
+        "title": "Sharp contact for primitive aligned marked compositions",
+        "scope": "For characteristic-zero normalized polynomial pairs a,H with H' dividing gcd(a,a'), deg a>deg H>=2 and K(a,H)=K(z), prove ord_0(H-b(a))<=n+deg a-deg H for all n>=1 and deg b<=n. This is the primitive polynomial target for the all-start monomial-linear support-size window.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/SFC_POINTED_PENCIL_AND_CAUSTIC_DESCENT.md",
+            "sha256": "081d8d21cd67ded8188ffd0f6246727895da3715ef07b17f29537df7be57ea24",
+            "locator": "Section 6, Target A"
+          },
+          {
+            "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
+            "sha256": "e07b7b8238ddf73e5e469c142057037072f7f9b298dc528f1debe5a5296c0c77",
+            "locator": "Descent of the marked composition"
+          }
+        ],
+        "endpoint_role": "alternative_method",
+        "gap_kind": "mathematical",
+        "next_action": "Seek a contact estimate on the marked normalization of the moving caustic that uses concurrence of the fixed critical-value lines. A normalized truncation preserves the marked function field, so the primitive branch remains multivalued."
+      },
+      {
+        "id": "FACT-EIT-SEPARABLE-STRICT-EXTREMUM-COMPARISON",
+        "title": "Linear comparison for separable strict-extremum exponential periods",
+        "scope": "For q=p(X)+beta Y^2 with p real algebraic of degree d>=3, simple critical points and distinct critical values, and beta nonzero real algebraic, let a compact real-algebraic polynomial two-chain represent positive area on a domain and have a strict q-extremum relative to its specified faces. The basis periods of 1,X,...,X^(d-2) at any nonzero algebraic scale are linearly independent modulo the algebraic span of the fixed-face values and 1, for either parity of d.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
+            "locator": "Separable phases and the strict-extremum application"
+          },
+          {
+            "path": "factorial/image-rigidity/sources/long-le-blanc-2612.00057v1.pdf",
+            "sha256": "236a5bf358f393c4495312910c14c56e1df12e0af03d74024263850d3231966b",
+            "locator": "Theorem 2.1, Proposition 3.1, Lemma 3.2 and Lemma 5.1"
+          }
+        ]
+      },
+      {
+        "id": "FACT-EIT-SEPARABLE-TWISTED-IRREDUCIBILITY",
+        "title": "Irreducibility for separable twisted polynomial modules",
+        "scope": "For p in C[X] of degree d>=3 with simple critical points and distinct critical values and beta nonzero, the twisted module of q=p(X)+beta Y^2 over C(z) is irreducible of rank d-1.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
+            "locator": "Separable phases and the strict-extremum application"
+          }
+        ]
+      },
+      {
+        "id": "FACT-EIT-VI-ALL-PARITY-STRICT-EXTREMUM-MOMENTS",
+        "title": "Eventual factorial nonvanishing for both parities in the strict-extremum family",
+        "scope": "Let n>=3, d>=max(3,n−1) and D>=d+1 be integers, S=sum x_i, sigma=x_3+...+x_n. For any complex xi and any complex polynomial R of degree <=D−2, f=S^D+D*xi*(2^d*sigma^d*S^(D−1−d)−2*d*sigma*S^(D−2)+(x_2−x_1)^2*S^(D−3))+R has nonzero ordinary factorial moments at all sufficiently large orders, with a threshold depending on f.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
+            "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
+            "locator": "Separable phases and the strict-extremum application"
+          },
+          {
+            "path": "factorial/image-rigidity/sources/long-le-blanc-2612.00058v2.pdf",
+            "sha256": "57cc0537f8213d9c1d0c9dc8e43a2eeb1c9b21d70dda274399c86b5f2076fb0b",
+            "locator": "Theorem 2.1 (radial limit), odd-family theorem (change of variables), and Lemma 9.1"
           }
         ]
       }
@@ -362239,7 +362368,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-          "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+          "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
           "locator": "Proposition: injectivity needs a nonzero formal class"
         },
         "dependency_coverage": "complete"
@@ -362253,7 +362382,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-          "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+          "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
           "locator": "Proposition: direct ordinary factorial moments reduce to boundary values"
         },
         "dependency_coverage": "complete"
@@ -362270,7 +362399,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-          "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+          "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
           "locator": "Theorem: internally reproduced tensor-generated polynomial KZ statement"
         },
         "dependency_coverage": "partial"
@@ -362593,7 +362722,7 @@
         "status": "unverified",
         "proof": {
           "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-          "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+          "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
           "locator": "Source identity and review boundary; Retained conclusion and next useful audit"
         },
         "dependency_coverage": "partial",
@@ -362608,7 +362737,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-          "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+          "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
           "locator": "Theorem: exact polynomial moment package used by II–III"
         },
         "dependency_coverage": "partial"
@@ -362625,7 +362754,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-          "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+          "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
           "locator": "Theorem: internally reproduced compact linear KZ statement; numerical transfer"
         },
         "dependency_coverage": "partial"
@@ -362639,7 +362768,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-          "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+          "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
           "locator": "Theorem: internally reproduced compact linear KZ statement; edge-by-edge algebraic cover realization"
         },
         "dependency_coverage": "partial"
@@ -362656,7 +362785,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-          "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+          "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
           "locator": "Theorem: internally reproduced compact linear KZ statement"
         },
         "dependency_coverage": "partial"
@@ -362672,7 +362801,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-          "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+          "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
           "locator": "Lemma: the exponential-base functional relation ideal is affine-linear"
         },
         "dependency_coverage": "partial"
@@ -362689,7 +362818,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-          "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+          "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
           "locator": "Theorem: internally reproduced tensor-generated polynomial KZ statement; exact fixed-degree lift"
         },
         "dependency_coverage": "partial"
@@ -392612,7 +392741,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-          "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+          "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
           "locator": "Theorem: complete Gamma-packet functional kernel over actual constants, Laurent model and specialization at z=1"
         },
         "dependency_coverage": "partial"
@@ -392627,7 +392756,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-          "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+          "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
           "locator": "Obligation: represent the actual angular period, CHH Proposition 11.1 and Theorem 12.4 applied to the standard simplex"
         },
         "dependency_coverage": "partial"
@@ -392641,7 +392770,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-          "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+          "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
           "locator": "Obligation: represent the actual angular period, uniform convergence and F_Q(0)=1/d!"
         },
         "dependency_coverage": "partial"
@@ -497409,7 +497538,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-          "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+          "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
           "locator": "High-degree phases in one affine angular coordinate, polynomial-chain transfer"
         },
         "dependency_coverage": "complete"
@@ -497424,7 +497553,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-          "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+          "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
           "locator": "High-degree phases in one affine angular coordinate, radial limit, specialization and powers"
         },
         "dependency_coverage": "complete"
@@ -504545,7 +504674,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_AX_FREEZING_POLYLOG_HEIGHTS.md",
-          "sha256": "825a8c799f265494b9754688e46aa2b4df58b58121873965d3c7a4585d19dc63",
+          "sha256": "cbef27b39c81ad9bfb1d1120b9a2888c81b0e8a24c130aa93141c84d0de9ccca",
           "locator": "Freezing the multiplicities on an algebraic arc, and uniform point counting"
         },
         "dependency_coverage": "partial"
@@ -504559,7 +504688,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_AX_FREEZING_POLYLOG_HEIGHTS.md",
-          "sha256": "825a8c799f265494b9754688e46aa2b4df58b58121873965d3c7a4585d19dc63",
+          "sha256": "cbef27b39c81ad9bfb1d1120b9a2888c81b0e8a24c130aa93141c84d0de9ccca",
           "locator": "Independent height coordinates"
         },
         "dependency_coverage": "partial"
@@ -510188,7 +510317,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-          "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+          "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
           "locator": "Elliptic continued-density comparison and period consequence; specialized Stokes remainder"
         },
         "dependency_coverage": "partial"
@@ -551631,7 +551760,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
-          "sha256": "a1a3314d5d43fefdaadac5a3afca499c2131d81ef5157b10397e63235e291e0d",
+          "sha256": "e07b7b8238ddf73e5e469c142057037072f7f9b298dc528f1debe5a5296c0c77",
           "locator": "Two-factor rigidity"
         }
       },
@@ -551645,7 +551774,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
-          "sha256": "a1a3314d5d43fefdaadac5a3afca499c2131d81ef5157b10397e63235e291e0d",
+          "sha256": "e07b7b8238ddf73e5e469c142057037072f7f9b298dc528f1debe5a5296c0c77",
           "locator": "Proof of the finite flat composition map"
         }
       },
@@ -551660,7 +551789,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
-          "sha256": "a1a3314d5d43fefdaadac5a3afca499c2131d81ef5157b10397e63235e291e0d",
+          "sha256": "e07b7b8238ddf73e5e469c142057037072f7f9b298dc528f1debe5a5296c0c77",
           "locator": "Fiber with last coordinate one and all earlier coordinates zero"
         }
       },
@@ -551675,7 +551804,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
-          "sha256": "a1a3314d5d43fefdaadac5a3afca499c2131d81ef5157b10397e63235e291e0d",
+          "sha256": "e07b7b8238ddf73e5e469c142057037072f7f9b298dc528f1debe5a5296c0c77",
           "locator": "Length-two multidegree closures"
         }
       },
@@ -551690,7 +551819,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
-          "sha256": "a1a3314d5d43fefdaadac5a3afca499c2131d81ef5157b10397e63235e291e0d",
+          "sha256": "e07b7b8238ddf73e5e469c142057037072f7f9b298dc528f1debe5a5296c0c77",
           "locator": "Edo–van den Essen bridge and critical-value refinement"
         }
       },
@@ -551704,7 +551833,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
-          "sha256": "a1a3314d5d43fefdaadac5a3afca499c2131d81ef5157b10397e63235e291e0d",
+          "sha256": "e07b7b8238ddf73e5e469c142057037072f7f9b298dc528f1debe5a5296c0c77",
           "locator": "Homogeneity and the exact Dirichlet moment normalization"
         }
       },
@@ -551718,7 +551847,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
-          "sha256": "a1a3314d5d43fefdaadac5a3afca499c2131d81ef5157b10397e63235e291e0d",
+          "sha256": "e07b7b8238ddf73e5e469c142057037072f7f9b298dc528f1debe5a5296c0c77",
           "locator": "Two-factor rigidity, coefficient weights and Hilbert series"
         }
       },
@@ -551747,7 +551876,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
-          "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+          "sha256": "608003f361b8e75ec91b9f2f447f3fe811bd0f72d09c6f0d6595552fb2fa5e36",
           "locator": "Coupled cube periods and their factorial moments, pole separation, shifts and specialization"
         }
       },
@@ -551763,7 +551892,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
-          "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+          "sha256": "608003f361b8e75ec91b9f2f447f3fe811bd0f72d09c6f0d6595552fb2fa5e36",
           "locator": "Coupled cube periods and their factorial moments, normalized phase and specialization"
         }
       },
@@ -551777,7 +551906,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
-          "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+          "sha256": "608003f361b8e75ec91b9f2f447f3fe811bd0f72d09c6f0d6595552fb2fa5e36",
           "locator": "Single-simplex periods and their factorial moments, parameter cancellation"
         }
       },
@@ -551793,7 +551922,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
-          "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+          "sha256": "608003f361b8e75ec91b9f2f447f3fe811bd0f72d09c6f0d6595552fb2fa5e36",
           "locator": "Single-simplex periods and their factorial moments, radial specialization"
         }
       },
@@ -551808,7 +551937,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
-          "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+          "sha256": "608003f361b8e75ec91b9f2f447f3fe811bd0f72d09c6f0d6595552fb2fa5e36",
           "locator": "Transfer from algebraic to complex parameters, first application"
         }
       },
@@ -551823,7 +551952,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
-          "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+          "sha256": "608003f361b8e75ec91b9f2f447f3fe811bd0f72d09c6f0d6595552fb2fa5e36",
           "locator": "Transfer from algebraic to complex parameters, second application"
         }
       },
@@ -552413,6 +552542,81 @@
           "path": "factorial/image-rigidity/MULTIVARIATE_POLYA_FREQUENCY_DECONVOLUTION.md",
           "sha256": "9b5533c65bba09c49a15a333d6848e414157a333b036621dcb51397767a06375",
           "locator": "What survives after canceling the Gamma factors"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "CRITICAL-VALUES-TO-DESCENDED-MARKED-CONTACT",
+        "premises": [
+          "FACT-RIGIDITY-CRITICAL-VALUES-LEM-BASINS",
+          "FACT-RIGIDITY-CRITICAL-VALUES-LEM-CONTACT",
+          "FACTORIAL-MARKED-COMPOSITION-FIELD-PRESERVATION"
+        ],
+        "conclusion": "FACTORIAL-MARKED-COMPOSITION-DESCENDED-CONTACT",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
+          "sha256": "e07b7b8238ddf73e5e469c142057037072f7f9b298dc528f1debe5a5296c0c77",
+          "locator": "Descent of the marked composition"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "BEUKERS-TO-SEPARABLE-STRICT-EXTREMUM-COMPARISON",
+        "premises": [
+          "EXT-EIT-BEUKERS-POLYNOMIAL-LIFTING",
+          "FACT-EIT-SEPARABLE-TWISTED-IRREDUCIBILITY"
+        ],
+        "conclusion": "FACT-EIT-SEPARABLE-STRICT-EXTREMUM-COMPARISON",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
+          "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
+          "locator": "Separable phases and the strict-extremum application"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "SEPARABLE-COMPARISON-TO-EIT-VI-ODD-PERIOD",
+        "premises": [
+          "FACT-EIT-SEPARABLE-STRICT-EXTREMUM-COMPARISON"
+        ],
+        "conclusion": "GAP-FACTORIAL-EIT-V-STRICT-EXTREMUM-COMPARISON",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
+          "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
+          "locator": "Separable phases and the strict-extremum application"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "BEUKERS-TO-EIT-V-ELLIPTIC-LINEAR-COMPARISON",
+        "premises": [
+          "EXT-EIT-BEUKERS-POLYNOMIAL-LIFTING",
+          "FACT-EIT-SEPARABLE-TWISTED-IRREDUCIBILITY"
+        ],
+        "conclusion": "GAP-FACTORIAL-EIT-V-ELLIPTIC-CONTINUED-DENSITY-COMPARISON",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
+          "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
+          "locator": "Elliptic continued-density comparison and period consequence"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "SEPARABLE-PERIOD-AND-SPECIALIZATION-TO-ALL-PARITY-FACTORIAL-NONVANISHING",
+        "premises": [
+          "FACT-EIT-SEPARABLE-STRICT-EXTREMUM-COMPARISON",
+          "EXT-EIT-VI-EVENTUAL-SPECIALIZATION"
+        ],
+        "conclusion": "FACT-EIT-VI-ALL-PARITY-STRICT-EXTREMUM-MOMENTS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
+          "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
+          "locator": "Separable phases and the strict-extremum application"
         },
         "dependency_coverage": "partial"
       }
@@ -554725,7 +554929,7 @@
             "status": "proved",
             "proof": {
               "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-              "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+              "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
               "locator": "Proposition: injectivity needs a nonzero formal class; Obligation: represent the actual angular period"
             },
             "dependency_coverage": "partial"
@@ -554741,7 +554945,7 @@
             "status": "proved",
             "proof": {
               "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-              "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+              "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
               "locator": "Obligation: represent the actual angular period, a zero formal class has zero period"
             },
             "dependency_coverage": "partial"
@@ -570447,7 +570651,8 @@
             "https://arxiv.org/html/math/0405549",
             "https://doi.org/10.4007/annals.2006.163.369",
             "https://arxiv.org/html/math/0405549v1",
-            "https://annals.math.princeton.edu/articles/PMSC2000/11j81"
+            "https://annals.math.princeton.edu/articles/PMSC2000/11j81",
+            "https://annals.math.princeton.edu/2006/163-1/p08"
           ],
           "local_sources": [
             {
@@ -570544,6 +570749,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "FACT-EIT-VI-CUBE-LINEAR-RELATIONS"
+              ]
+            },
+            {
+              "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
+              "locator": "Theorem 3.2 at ordinary nonzero algebraic points",
+              "role": "mathematical_input",
+              "nodes": [
+                "FACT-EIT-SEPARABLE-STRICT-EXTREMUM-COMPARISON",
+                "GAP-FACTORIAL-EIT-V-ELLIPTIC-CONTINUED-DENSITY-COMPARISON"
               ]
             }
           ],
@@ -574051,6 +574265,14 @@
               "nodes": [
                 "FACT-PRODUCT-TIMES-LINEAR-SIMPLEX-TAYLOR-WINDOWS"
               ]
+            },
+            {
+              "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
+              "locator": "Lemmas 2.1 and 3.1, nonzero critical values on a descended marked branch",
+              "role": "mathematical_input",
+              "nodes": [
+                "FACTORIAL-MARKED-COMPOSITION-DESCENDED-CONTACT"
+              ]
             }
           ],
           "verification": "source_read",
@@ -574159,13 +574381,23 @@
         },
         {
           "title": "Relative Exponential Periods on Polynomial Chains: Algebraic Independence over Fixed Boundary Fields",
-          "citation": "C. D. Long and A.-A. Le Blanc, Relative Exponential Periods on Polynomial Chains: Algebraic Independence over Fixed Boundary Fields, Paper V, September 2026, two-level revision October 2026, working manuscript. Repository source",
-          "identifiers": {},
+          "citation": "C. D. Long and A.-A. Le Blanc, Paper V, Hexagon 2612.00057v1, deposited 1 December 2026; earlier repository edition also cited.",
+          "identifiers": {
+            "hexagon": "2612.00057v1"
+          },
           "urls": [
+            "https://hexagonmath.org/2612.00057v1",
+            "https://hexagonmath.org/pdf/2612.00057v1",
             "https://github.com/long-mathematics/exponential-integral-theorem/blob/92db79eedeb064694ff20e9201d73fc2bc0857f4/papers/05-polynomial-flags/polynomial-flag-exponential-periods.tex",
             "https://github.com/long-mathematics/exponential-integral-theorem/blob/main/papers/05-polynomial-flags/polynomial-flag-exponential-periods.tex"
           ],
-          "local_sources": [],
+          "local_sources": [
+            {
+              "path": "factorial/image-rigidity/sources/long-le-blanc-2612.00057v1.pdf",
+              "sha256": "236a5bf358f393c4495312910c14c56e1df12e0af03d74024263850d3231966b",
+              "locator": "Theorem 2.1, Proposition 3.1, Lemma 3.2 and Lemma 5.1"
+            }
+          ],
           "uses": [
             {
               "path": "factorial/image-rigidity/sources/long-eit-vi-current.tex",
@@ -574187,19 +574419,19 @@
             },
             {
               "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-              "locator": "Retained conclusion and next useful audit; strict-extremum branch of thm:linear",
-              "role": "application_unverified",
+              "locator": "Theorem 2.1, Proposition 3.1, Lemma 3.2 and Lemma 5.1, Stokes and the strict-extremum application with separate irreducibility",
+              "role": "mathematical_input",
               "nodes": [
+                "FACT-EIT-SEPARABLE-STRICT-EXTREMUM-COMPARISON",
                 "GAP-FACTORIAL-EIT-V-STRICT-EXTREMUM-COMPARISON"
               ]
             },
             {
               "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-              "locator": "Elliptic continued-density comparison and period consequence; thm:linear and lem:elliptic-continuation",
-              "role": "application_unverified",
+              "locator": "Theorem 1.5, Proposition 3.1 and Lemma 14.1, actual continued density and linear specialization",
+              "role": "mathematical_input",
               "nodes": [
-                "GAP-FACTORIAL-EIT-V-ELLIPTIC-CONTINUED-DENSITY-COMPARISON",
-                "GAP-FACTORIAL-EIT-VI-ELLIPTIC-ALL-SCALE-PERIOD"
+                "GAP-FACTORIAL-EIT-V-ELLIPTIC-CONTINUED-DENSITY-COMPARISON"
               ]
             }
           ],
@@ -574210,7 +574442,7 @@
           ],
           "id": "EXT-PAPER-RELATIVE-EXPONENTIAL-PERIODS-ON-POLYNOMIAL-CHAINS-ALGEBRAIC-INDEPENDENCE-OVER-FIXED-BOUNDARY-FIELDS",
           "title_status": "source_title",
-          "verification_basis": "Read the elliptic continuation and linear theorem statements and their local scope. The strict-extremum and elliptic comparison applications await their separate audits."
+          "verification_basis": "Versioned primary PDF inspected. Checked the linear comparison interfaces for the specified strict-extremum and elliptic triangle applications. The conditions of the stronger comparison were read; no general boundary disjointness application is asserted."
         },
         {
           "title": "Retained source: saff-varga-1976-sharpness",
@@ -623914,10 +624146,11 @@
             {
               "path": "factorial/image-rigidity/MULTIVARIATE_AX_FREEZING_POLYLOG_HEIGHTS.md",
               "nodes": [
-                "FACTORIAL-MULTIVARIATE-AX-FREEZING-POLYLOG-HEIGHTS"
+                "FACTORIAL-MULTIVARIATE-AX-FREEZING-POLYLOG-HEIGHTS",
+                "FACTORIAL-MULTIVARIATE-INDEPENDENT-HEIGHT-POLYLOG-SLICE-COUNT"
               ],
               "role": "mathematical_input",
-              "locator": "Theorem 2, (13), Proposition 6, and Section 3, uniform blocks and their locally constant height values"
+              "locator": "Theorem 2, (13), Proposition 6, and Section 3, uniform blocks and their locally constant height values; degree dependence gives a gap-polynomial bound"
             }
           ]
         },
@@ -644910,6 +645143,35 @@
               ]
             }
           ]
+        },
+        {
+          "id": "EXT-PAPER-BINYAMINI-JONES-SCHMIDT-THOMAS-PFAFFIAN-COUNTING",
+          "title": "An effective Pila–Wilkie theorem for sets definable using Pfaffian functions, with some diophantine applications",
+          "citation": "Gal Binyamini, Gareth O. Jones, Harry Schmidt and Margaret E. M. Thomas, JEMS, online 15 April 2026.",
+          "identifiers": {
+            "doi": "10.4171/JEMS/1761",
+            "arxiv": "2301.09883"
+          },
+          "urls": [
+            "https://doi.org/10.4171/JEMS/1761",
+            "https://wrap.warwick.ac.uk/id/eprint/194198/1/WRAP-Effective-Pila-Wilkie-theorem-pfaffian-functions-2025.pdf"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "factorial/image-rigidity/MULTIVARIATE_AX_FREEZING_POLYLOG_HEIGHTS.md",
+              "locator": "Theorems 1.1 and 4.4, comparison with the stronger polylogarithmic block count",
+              "role": "context",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-AX-FREEZING-POLYLOG-HEIGHTS",
+                "FACTORIAL-MULTIVARIATE-INDEPENDENT-HEIGHT-POLYLOG-SLICE-COUNT"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read the accepted manuscript statements for the transcendental-part bound and the restricted sub-Pfaffian block theorem. The proved polylogarithmic estimate uses the separately cited Annals theorem."
         }
       ],
       "internal_citations": [
@@ -708664,7 +708926,7 @@
         },
         {
           "path": "factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md",
-          "sha256": "e860c60c913b006099044df0868b3c51890ab8fda177d14b7cf4dd98eff784e1",
+          "sha256": "17ef43121b65084f9cbea9313570d3a70f2c0589b1b1dd649a1f06d870a78d01",
           "role": "proof",
           "claims": [
             "SRC-EIT-KZ-SCOPE-AUDIT",
@@ -708695,7 +708957,12 @@
             "FACT-EIT-SIMPLEX-ABSOLUTE-COHOMOLOGICAL-REPRESENTATION",
             "FACT-EIT-SIMPLEX-GENERIC-FUNCTIONAL-NONVANISHING",
             "FACTORIAL-EIT-II-INTEGER-DIRICHLET-AFFINE-PHASE",
-            "FACTORIAL-EIT-II-HIGH-DEGREE-FLAT-GAMMA"
+            "FACTORIAL-EIT-II-HIGH-DEGREE-FLAT-GAMMA",
+            "FACT-EIT-SEPARABLE-TWISTED-IRREDUCIBILITY",
+            "FACT-EIT-SEPARABLE-STRICT-EXTREMUM-COMPARISON",
+            "GAP-FACTORIAL-EIT-V-STRICT-EXTREMUM-COMPARISON",
+            "GAP-FACTORIAL-EIT-V-ELLIPTIC-CONTINUED-DENSITY-COMPARISON",
+            "FACT-EIT-VI-ALL-PARITY-STRICT-EXTREMUM-MOMENTS"
           ],
           "dependencies": [
             "EXT-EIT-II-LINEAR-KZ",
@@ -713577,7 +713844,7 @@
         },
         {
           "path": "factorial/image-rigidity/MULTIVARIATE_AX_FREEZING_POLYLOG_HEIGHTS.md",
-          "sha256": "825a8c799f265494b9754688e46aa2b4df58b58121873965d3c7a4585d19dc63",
+          "sha256": "cbef27b39c81ad9bfb1d1120b9a2888c81b0e8a24c130aa93141c84d0de9ccca",
           "role": "proof",
           "claims": [
             "FACTORIAL-MULTIVARIATE-AX-FREEZING-POLYLOG-HEIGHTS",
@@ -731602,7 +731869,9 @@
             "FACTORIAL-POINTED-CAUSTIC-COMPOSITION-DETECTOR"
           ],
           "dependencies": [],
-          "gaps": [],
+          "gaps": [
+            "GAP-SFC-PRIMITIVE-MARKED-COMPOSITION-CONTACT"
+          ],
           "explanation": "Section-specific written arguments for the stated claims.",
           "statements": [
             {
@@ -886690,12 +886959,16 @@
             "JAC-LENGTH-TWO-POLYDEGREE-CLOSURE",
             "FACT-PRODUCT-TIMES-LINEAR-SFC",
             "FACT-PRODUCT-TIMES-LINEAR-SIMPLEX-TAYLOR-WINDOWS",
-            "FACT-FURTER-R3-ALL-INVERSE-COMPLETE-INTERSECTIONS"
+            "FACT-FURTER-R3-ALL-INVERSE-COMPLETE-INTERSECTIONS",
+            "FACTORIAL-MARKED-COMPOSITION-FIELD-PRESERVATION",
+            "FACTORIAL-MARKED-COMPOSITION-DESCENDED-CONTACT"
           ],
           "dependencies": [],
-          "gaps": [],
+          "gaps": [
+            "GAP-SFC-PRIMITIVE-MARKED-COMPOSITION-CONTACT"
+          ],
           "statements": [],
-          "sha256": "a1a3314d5d43fefdaadac5a3afca499c2131d81ef5157b10397e63235e291e0d",
+          "sha256": "e07b7b8238ddf73e5e469c142057037072f7f9b298dc528f1debe5a5296c0c77",
           "role": "proof",
           "explanation": "Written comparison with the previously retained critical-value proof, the finite flat map, the length-two closure and the factorial and simplex applications."
         },
@@ -886733,7 +887006,7 @@
           "dependencies": [],
           "gaps": [],
           "statements": [],
-          "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+          "sha256": "608003f361b8e75ec91b9f2f447f3fe811bd0f72d09c6f0d6595552fb2fa5e36",
           "role": "proof",
           "explanation": "Checked deposited Paper VI v2 results, exact application of Beukers and Salikhov, and specialization upgrades of two retained Gamma families."
         },
@@ -887444,6 +887717,22 @@
           "gaps": [],
           "statements": [],
           "explanation": "Exact coefficient identities, explicit terminal-three and terminal-four contacts and PF test inequalities."
+        },
+        {
+          "path": "factorial/image-rigidity/sources/long-le-blanc-2612.00057v1.pdf",
+          "sha256": "236a5bf358f393c4495312910c14c56e1df12e0af03d74024263850d3231966b",
+          "role": "imported-source",
+          "claims": [
+            "FACT-EIT-SEPARABLE-STRICT-EXTREMUM-COMPARISON",
+            "GAP-FACTORIAL-EIT-V-STRICT-EXTREMUM-COMPARISON",
+            "GAP-FACTORIAL-EIT-V-ELLIPTIC-CONTINUED-DENSITY-COMPARISON"
+          ],
+          "dependencies": [
+            "EXT-EIT-BEUKERS-POLYNOMIAL-LIFTING"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Versioned Hexagon Paper V PDF, used for the compact-chain Stokes systems and the strict-extremum and elliptic linear comparison."
         }
       ]
     },
