@@ -50837,7 +50837,7 @@
           "source": "factorial/image-rigidity/SFC_TRIANGLE_OVERLAP_MOMENTS.md"
         },
         {
-          "question": "Do there exist a prime p and an infinite increasing sequence a_1<a_2<... of positive indices whose partial factorial sums have p-adic valuations tending to infinity? Equivalently, does f(a,p)=infinity hold for some positive a and prime p by compactness? The recorded p=5 and a=1 route is sufficient. The existence of many cancelling starts in Z_p, with a Hausdorff dimension lower bound, gives no individual positive-integer start. At prime 41, f(1,41)>=564087257509154651, one digit short of crossing the first size-twelve jump.",
+          "question": "Do there exist a prime p and an infinite increasing sequence a_1<a_2<... of positive indices whose partial factorial sums have p-adic valuations tending to infinity? Equivalently, does f(a,p)=infinity hold for some positive a and prime p by compactness? The recorded p=5 and a=1 route is sufficient. The existence of many cancelling starts in Z_p, with a Hausdorff dimension lower bound, gives no individual positive-integer start. At prime 41, f(1,41)>=1128174515018309303, one digit short of crossing the second size-twelve jump.",
           "source": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
           "kind": "mathematical",
           "node": "GAP-FACT-ERDOS404-ANY-PRIME-INFINITE-SEQUENCE"
@@ -50857,7 +50857,7 @@
         {
           "node": "GAP-FACT-ERDOS404-PRIME41-UNBOUNDED-JUMPS",
           "kind": "mathematical",
-          "question": "At prime 41, prove that the anchored target lifts through all jumps of size at least twelve. Every smaller jump is covered, and eleven digits lift at every boundary divisible by 41^11. A single compatible prefix carry and suffix residue suffice at each larger jump.",
+          "question": "At prime 41, lift the anchored target through all remaining jumps of size at least twelve. Every smaller jump is covered, as is the first size-twelve boundary at 41^12. Eleven digits lift at every boundary divisible by 41^11. A single compatible prefix carry and suffix residue suffice at each larger jump.",
           "source": "factorial/ERDOS_404_FACTORIAL_SUMS.md"
         },
         {
@@ -305306,7 +305306,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Uniform lifting obligation and A local covering criterion at every carry boundary"
           }
         ],
@@ -305326,7 +305326,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Uniform lifting obligation; Small completed special case"
           }
         ],
@@ -305346,7 +305346,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Uniform lifting obligation; Small completed special case"
           }
         ],
@@ -305524,7 +305524,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Small completed special case"
           }
         ]
@@ -306536,7 +306536,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "A local covering criterion at every carry boundary"
           },
           {
@@ -306559,7 +306559,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Proposition (Arbitrarily large finite factorial-sum excess)."
           }
         ]
@@ -306577,7 +306577,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Proposition (Finite root bound for each fixed pattern)."
           }
         ]
@@ -306595,7 +306595,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Proposition (Finite root bound for each fixed pattern)."
           }
         ]
@@ -306613,7 +306613,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Theorem (Hausdorff dimension of constructed cancelling starts)."
           }
         ]
@@ -306631,7 +306631,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Theorem (Hausdorff dimension of constructed cancelling starts)."
           }
         ]
@@ -306649,7 +306649,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "A periodic alphabet criterion"
           }
         ],
@@ -306670,7 +306670,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "The two block choices"
           },
           {
@@ -306701,7 +306701,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Theorem (Dyadic cancellation dimension and excess density)."
           }
         ],
@@ -306722,7 +306722,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Theorem (Dyadic cancellation dimension and excess density)."
           }
         ],
@@ -306743,7 +306743,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Proposition (Dyadic tails miss a residue modulo sixteen)."
           }
         ]
@@ -306761,7 +306761,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Proposition (Minimum lookback for full residue coverage)."
           }
         ]
@@ -306779,7 +306779,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Proposition (Full coverage below the first size-nine jump)."
           },
           {
@@ -306804,21 +306804,21 @@
         "topic": "factorial",
         "origin": "internal",
         "dependency_coverage": "partial",
-        "scope": "Do there exist a prime p and an infinite increasing sequence a_1<a_2<... of positive indices whose partial factorial sums have p-adic valuations tending to infinity? Equivalently, does f(a,p)=infinity hold for some positive a and prime p by compactness? The recorded p=5 and a=1 route is sufficient. The existence of many cancelling starts in Z_p, with a Hausdorff dimension lower bound, gives no individual positive-integer start. At prime 41, f(1,41)>=564087257509154651, one digit short of crossing the first size-twelve jump.",
+        "scope": "Do there exist a prime p and an infinite increasing sequence a_1<a_2<... of positive indices whose partial factorial sums have p-adic valuations tending to infinity? Equivalently, does f(a,p)=infinity hold for some positive a and prime p by compactness? The recorded p=5 and a=1 route is sufficient. The existence of many cancelling starts in Z_p, with a Hausdorff dimension lower bound, gives no individual positive-integer start. At prime 41, f(1,41)>=1128174515018309303, one digit short of crossing the second size-twelve jump.",
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Opening question of Erdős and Graham, uniform lifting obligation and finite-excess proposition"
           },
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Prime 41 and equal low residues"
           },
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Theorem (Dyadic cancellation dimension and excess density)."
           }
         ],
@@ -307066,7 +307066,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Proposition (Size of corrections at large jumps)."
           }
         ]
@@ -314372,7 +314372,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Prime 41 and equal low residues"
           },
           {
@@ -314398,7 +314398,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Prime 41 and equal low residues"
           },
           {
@@ -314424,7 +314424,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Corollary (Six digits inside the first size-eight jump)."
           }
         ],
@@ -314445,7 +314445,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Theorem (Uniform eight-digit lift at prime 41)."
           },
           {
@@ -314476,7 +314476,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Theorem (Uniform eight-digit lift at prime 41)."
           }
         ],
@@ -314497,7 +314497,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Theorem (Uniform nine-digit lift at prime 41)."
           },
           {
@@ -314528,7 +314528,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Theorem (Uniform nine-digit lift at prime 41)."
           }
         ],
@@ -314549,7 +314549,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Disjoint families at the first size-nine boundary"
           },
           {
@@ -314590,7 +314590,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "A two-family Fourier criterion"
           }
         ],
@@ -314757,7 +314757,7 @@
           },
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Theorem (Uniform nine-digit lift at prime 41)."
           }
         ],
@@ -314783,7 +314783,7 @@
           },
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Proposition (Distinct upper residues from short factorial windows)."
           }
         ],
@@ -314846,7 +314846,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "b51e292632ee90f45884b0a5014cef97b32e0fded854224f4555fa80ab0c27d4",
+            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
             "locator": "Theorem (One-digit induction with disjoint reservoirs)."
           }
         ],
@@ -314867,7 +314867,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "b51e292632ee90f45884b0a5014cef97b32e0fded854224f4555fa80ab0c27d4",
+            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
             "locator": "Proposition (Affine one-digit certificate)."
           },
           {
@@ -314893,7 +314893,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "b51e292632ee90f45884b0a5014cef97b32e0fded854224f4555fa80ab0c27d4",
+            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
             "locator": "Proposition (Minimum support and promotion depth under a terminal reserve)."
           }
         ],
@@ -314914,7 +314914,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "b51e292632ee90f45884b0a5014cef97b32e0fded854224f4555fa80ab0c27d4",
+            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
             "locator": "Proposition (Width-growth lower bound for whole-terminal reservation)."
           }
         ],
@@ -314935,7 +314935,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "b51e292632ee90f45884b0a5014cef97b32e0fded854224f4555fa80ab0c27d4",
+            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
             "locator": "Theorem (Depth ten at the first prime-41 boundary)."
           },
           {
@@ -314971,7 +314971,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "b51e292632ee90f45884b0a5014cef97b32e0fded854224f4555fa80ab0c27d4",
+            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
             "locator": "Theorem (Uniform ten-digit lift at prime 41)."
           },
           {
@@ -315007,12 +315007,12 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "b51e292632ee90f45884b0a5014cef97b32e0fded854224f4555fa80ab0c27d4",
+            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
             "locator": "Theorem (Uniform ten-digit lift at prime 41)."
           },
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Theorem (Uniform nine-digit lift at prime 41)."
           }
         ],
@@ -315033,7 +315033,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "b51e292632ee90f45884b0a5014cef97b32e0fded854224f4555fa80ab0c27d4",
+            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
             "locator": "Proposition (Sumset extension across one prime digit)."
           }
         ],
@@ -315054,7 +315054,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "b51e292632ee90f45884b0a5014cef97b32e0fded854224f4555fa80ab0c27d4",
+            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
             "locator": "Proposition (Quadratic reduction in the 533-term window)."
           }
         ],
@@ -315075,7 +315075,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "b51e292632ee90f45884b0a5014cef97b32e0fded854224f4555fa80ab0c27d4",
+            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
             "locator": "Theorem (Uniform eleven-digit lift at prime 41)."
           },
           {
@@ -315111,7 +315111,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "b51e292632ee90f45884b0a5014cef97b32e0fded854224f4555fa80ab0c27d4",
+            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
             "locator": "Theorem (Disjoint quadratic switch at size eleven)."
           },
           {
@@ -315157,13 +315157,117 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "b51e292632ee90f45884b0a5014cef97b32e0fded854224f4555fa80ab0c27d4",
+            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
             "locator": "Theorem (Uniform eleven-digit lift at prime 41)."
           },
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Theorem (Uniform nine-digit lift at prime 41)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "CERT-FACT-ERDOS404-PRIME41-FIRST-SIZE-TWELVE",
+        "title": "Exact lift at the first prime-41 size-twelve boundary",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_computation",
+        "scope": "At the literal boundary N=41^12 in the 533-term window, 37 new outer masks preserve the first 18 normalized digits and combine with the two previously retained families to cover all 4750104241 upper residues. The checker verifies the disjoint masks and all twelve ordinary anchor alphabets at this boundary. It makes no uniform size-twelve claim.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
+            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "locator": "Theorem (Depth twelve at the first prime-41 boundary)."
+          },
+          {
+            "path": "factorial/verify_erdos404_prime41_size12_first_boundary.cpp",
+            "sha256": "9c3937bcb9d9c8b4e8a8e3cba492d2ea5d10f290e96574a05128a5a9ba78ad8c",
+            "locator": "Literal radix-41^18 recurrence and bucketed cyclic coverage"
+          },
+          {
+            "path": "factorial/erdos404_prime41_size12_first_boundary.txt",
+            "sha256": "03688a836167176847e472abdd5a418219c74639194729dd7b1993d888ba26bb",
+            "locator": "37 sorted outer masks including the empty mask"
+          },
+          {
+            "path": "factorial/erdos404_prime41_size9_witnesses.txt.xz",
+            "sha256": "b66408f388f36248dbebbc23d015c3b1437eb886309cad72ecfeefe39d68b30b",
+            "locator": "Retained late 82-bit masks"
+          },
+          {
+            "path": "factorial/erdos404_prime41_size11_witnesses.txt",
+            "sha256": "45c1860a3b76cbf68be288315476dece02c3e6a1d0b3b2d5d7fdef4222cc4fd3",
+            "locator": "Retained middle masks"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-PRIME41-CROSS-FIRST-SIZE-TWELVE",
+        "title": "First size-twelve crossing and prime-41 precision 1128174515018309303",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "The last 533 factorials before N=41^12 give full coverage modulo 41^24 in units of (N-533)!. The uniform lifts through size eleven suffice before N and strictly between N and 2N. The eleven-digit terminal lift at 2N gives f(1,41)>=1128174515018309303.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
+            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "locator": "Theorem (Depth twelve at the first prime-41 boundary)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-WHOLE-PREFIX-PROMOTION-BOUND",
+        "title": "Unbounded valuation promotions are needed even with the whole prefix",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "For a disjoint tree of signed factorial sums below N, let K bound the strict increase over the minimum child valuation at any merge. For a finite root valuation V and T=J_p(N-1), V-T<=K log_2(p/(1-2^(-1/K))). Therefore reaching T+r-1 at fixed p requires K>=(1-o(1))r/log_2(r), even with no reserved terminal terms.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
+            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "locator": "Proposition (Promotion bound using the whole factorial prefix)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-NEWTON-BOUNDARY-CLASSES",
+        "title": "Exact uniform boundary-class tests at arbitrary polynomial degree",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "For degree less than W, Newton coefficients on N=p^r*u with p^r dividing N have exact equality mod p^L precisely at diagonal constraints max(0,L-rk-J_p(k)). For exact valuation r use increasing unit samples and replace J_p(k) by m+J_p(m), m=floor(k/(p-1)). This gives the exact sample cutoff, function quotient size and period-only lattice index on all boundaries. A positive density of suitably early free degrees gives Omega(W^2/r) base-p log-size of the integer-span image at L comparable to W, so the binary entropy count alone does not ensure a universal repeat in exponential windows.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
+            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "locator": "Proposition (Newton tests for uniform factorial boundary classes)."
           }
         ],
         "independent_replay": false,
@@ -315214,7 +315318,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Proposition (Localization of sparse factorial switches)."
           }
         ],
@@ -315235,7 +315339,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Proposition (Distinct upper residues from short factorial windows)."
           }
         ],
@@ -315256,7 +315360,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "A long finite dyadic carry"
           },
           {
@@ -315280,21 +315384,21 @@
         "topic": "factorial",
         "origin": "internal",
         "dependency_coverage": "partial",
-        "scope": "At prime 41, prove that the anchored target lifts through all jumps of size at least twelve. Every smaller jump is covered, and eleven digits lift at every boundary divisible by 41^11. A single compatible prefix carry and suffix residue suffice at each larger jump.",
+        "scope": "At prime 41, lift the anchored target through all remaining jumps of size at least twelve. Every smaller jump is covered, as is the first size-twelve boundary at 41^12. Eleven digits lift at every boundary divisible by 41^11. A single compatible prefix carry and suffix residue suffice at each larger jump.",
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Theorem (Uniform nine-digit lift at prime 41)."
           },
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "Affine reduction for growing windows"
           },
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+            "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
             "locator": "A two-family Fourier criterion"
           },
           {
@@ -315309,21 +315413,31 @@
           },
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "b51e292632ee90f45884b0a5014cef97b32e0fded854224f4555fa80ab0c27d4",
+            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
             "locator": "Theorem (Uniform ten-digit lift at prime 41)."
           },
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "b51e292632ee90f45884b0a5014cef97b32e0fded854224f4555fa80ab0c27d4",
+            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
             "locator": "Theorem (One-digit induction with disjoint reservoirs)."
           },
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "b51e292632ee90f45884b0a5014cef97b32e0fded854224f4555fa80ab0c27d4",
+            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
             "locator": "Theorem (Uniform eleven-digit lift at prime 41)."
+          },
+          {
+            "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
+            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "locator": "Theorem (Depth twelve at the first prime-41 boundary)."
+          },
+          {
+            "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
+            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "locator": "Proposition (Newton tests for uniform factorial boundary classes)."
           }
         ],
-        "next_action": "Use the one-digit induction or extend an old disjoint support by a new family with compatible lower targets. Uniform exposed high switches and target-specific carries remain open beyond size eleven."
+        "next_action": "Find boundary-adaptive upper starting residues or a uniform hole bound for the actual factorial windows. Exact Newton tests handle arbitrary polynomial degree, and the whole-prefix promotion bound excludes bounded-gain local merge constructions."
       },
       {
         "id": "GAP-FACT-ERDOS404-CONSTANT-DERIVATIVE-EXPONENTIAL-COLLISIONS",
@@ -315397,21 +315511,31 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "b51e292632ee90f45884b0a5014cef97b32e0fded854224f4555fa80ab0c27d4",
+            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
             "locator": "Theorem (One-digit induction with disjoint reservoirs)."
           },
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "b51e292632ee90f45884b0a5014cef97b32e0fded854224f4555fa80ab0c27d4",
+            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
             "locator": "Proposition (Minimum support and promotion depth under a terminal reserve)."
           },
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "b51e292632ee90f45884b0a5014cef97b32e0fded854224f4555fa80ab0c27d4",
+            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
             "locator": "Proposition (Width-growth lower bound for whole-terminal reservation)."
+          },
+          {
+            "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
+            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "locator": "Proposition (Promotion bound using the whole factorial prefix)."
+          },
+          {
+            "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
+            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "locator": "Proposition (Newton tests for uniform factorial boundary classes)."
           }
         ],
-        "next_action": "Construct long same-lower rearrangements across exposed layers or strengthen the induction to reserve the actual support instead of the whole previous terminal interval."
+        "next_action": "Find boundary-dependent switch families or uniform sparsity of projected holes using actual factorial weights. Bounded promotions fail with the whole prefix, and integer-span quotient counts do not guarantee uniform equal-low pairs in exponential windows."
       },
       {
         "id": "ARITH-ABC-FREY-FULL-RESIDUAL-IMAGE-ODD-GE5",
@@ -512126,7 +512250,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+          "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
           "locator": "Uniform lifting obligation; Small completed special case"
         },
         "dependency_coverage": "partial"
@@ -512141,7 +512265,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+          "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
           "locator": "Opening scope and compactness; choose p=5"
         }
       },
@@ -512155,7 +512279,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+          "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
           "locator": "Proposition (Full coverage below the first size-nine jump)."
         }
       },
@@ -512169,7 +512293,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+          "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
           "locator": "Proposition (Finite root bound for each fixed pattern)."
         },
         "dependency_coverage": "partial"
@@ -512185,7 +512309,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+          "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
           "locator": "Theorem (Hausdorff dimension of constructed cancelling starts)."
         },
         "dependency_coverage": "partial"
@@ -512200,7 +512324,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+          "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
           "locator": "A periodic alphabet criterion"
         }
       },
@@ -512215,7 +512339,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+          "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
           "locator": "Theorem (Dyadic cancellation dimension and excess density)."
         }
       },
@@ -512230,7 +512354,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+          "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
           "locator": "Theorem (Dyadic cancellation dimension and excess density)."
         }
       },
@@ -519026,7 +519150,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+          "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
           "locator": "Prime 41 and equal low residues"
         }
       },
@@ -519040,7 +519164,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+          "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
           "locator": "Corollary (Six digits inside the first size-eight jump)."
         },
         "dependency_coverage": "complete"
@@ -519055,7 +519179,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+          "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
           "locator": "Theorem (Uniform eight-digit lift at prime 41)."
         },
         "dependency_coverage": "complete"
@@ -519070,7 +519194,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+          "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
           "locator": "Theorem (Uniform nine-digit lift at prime 41)."
         },
         "dependency_coverage": "complete"
@@ -519086,7 +519210,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+          "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
           "locator": "Local boundary induction and the cancellation target"
         }
       },
@@ -519100,7 +519224,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-          "sha256": "b51e292632ee90f45884b0a5014cef97b32e0fded854224f4555fa80ab0c27d4",
+          "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
           "locator": "Theorem (Uniform ten-digit lift at prime 41)."
         },
         "dependency_coverage": "complete"
@@ -519115,8 +519239,23 @@
         "status": "proved",
         "proof": {
           "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-          "sha256": "b51e292632ee90f45884b0a5014cef97b32e0fded854224f4555fa80ab0c27d4",
+          "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
           "locator": "Theorem (Uniform eleven-digit lift at prime 41)."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "ERDOS404-PRIME41-FIRST-SIZE-TWELVE-TO-BOUNDED-PRECISION",
+        "premises": [
+          "FACT-ERDOS404-PRIME41-THROUGH-SIZE-ELEVEN",
+          "CERT-FACT-ERDOS404-PRIME41-FIRST-SIZE-TWELVE"
+        ],
+        "conclusion": "FACT-ERDOS404-PRIME41-CROSS-FIRST-SIZE-TWELVE",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
+          "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+          "locator": "Theorem (Depth twelve at the first prime-41 boundary)."
         },
         "dependency_coverage": "complete"
       },
@@ -519163,7 +519302,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-          "sha256": "b51e292632ee90f45884b0a5014cef97b32e0fded854224f4555fa80ab0c27d4",
+          "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
           "locator": "Theorem (One-digit induction with disjoint reservoirs)."
         },
         "dependency_coverage": "complete"
@@ -649402,6 +649541,30 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-FACT-LAGARIAS-YANGJIT-P-ORDERINGS-2310.12949",
+          "title": "The factorial function and generalizations, extended",
+          "citation": "Jeffrey C. Lagarias and Wijit Yangjit, Journal of Number Theory 259 (2024), 131–170, arXiv:2310.12949v2.",
+          "identifiers": {},
+          "urls": [
+            "https://arxiv.org/pdf/2310.12949"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
+              "locator": "Proposition (Newton tests for uniform factorial boundary classes).",
+              "nodes": [
+                "FACT-ERDOS404-NEWTON-BOUNDARY-CLASSES"
+              ],
+              "role": "context"
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Checked Definition 3.2 and the specialization to prime p. The two boundary domains and congruence lattices are computed directly in the factorial note."
         }
       ],
       "internal_citations": [
@@ -846812,7 +846975,7 @@
         },
         {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "6569d077fcbb9dd7be364ddfb2a61ddbcdd78169f2e060c2b5ff20c295b96077",
+          "sha256": "a0004f2e2ccee305182eb2400be8e8cd6299aacd45ea29c961b6f138f1b9210a",
           "role": "proof",
           "claims": [
             "FACT-ERDOS404-THREE-ADIC-CLASS-SIX",
@@ -847002,11 +847165,11 @@
               "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "The fixed-pattern analytic obstruction and large-dimensional p-adic starts complement the exact factorial blocks. Positive-integer membership and uniform lifting remain open. The linked prime-41 reservoirs cross all jumps through size eleven and reach precision 564087257509154651 inside the first size-twelve jump. A separate two-family test at 41^9 and a growing-window Fourier criterion constrain the remaining overlap question. Sparse switch localization and exact short-window residue counts constrain the cancellation-only lifting route. The dyadic carry calculation gives an exact first failure at all forty even starts through 80. Periodically varying residue alphabets give improved dimension bounds at two and 41 and quantitative lower bounds for the density of positive starts admitting finite-precision cancellation."
+          "explanation": "The fixed-pattern analytic obstruction and large-dimensional p-adic starts complement the exact factorial blocks. Positive-integer membership and uniform lifting remain open. The linked prime-41 reservoirs cross all jumps through size eleven, cross the first size-twelve jump and reach precision 1128174515018309303 inside the second size-twelve jump. A separate two-family test at 41^9 and a growing-window Fourier criterion constrain the remaining overlap question. Sparse switch localization and exact short-window residue counts constrain the cancellation-only lifting route. The dyadic carry calculation gives an exact first failure at all forty even starts through 80. Periodically varying residue alphabets give improved dimension bounds at two and 41 and quantitative lower bounds for the density of positive starts admitting finite-precision cancellation."
         },
         {
           "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-          "sha256": "b51e292632ee90f45884b0a5014cef97b32e0fded854224f4555fa80ab0c27d4",
+          "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
           "role": "proof",
           "claims": [
             "FACT-ERDOS404-ONE-DIGIT-INDUCTION",
@@ -847020,7 +847183,11 @@
             "FACT-ERDOS404-SIZE-ELEVEN-QUADRATIC-REDUCTION",
             "CERT-FACT-ERDOS404-PRIME41-SIZE-ELEVEN-AFFINE",
             "CERT-FACT-ERDOS404-PRIME41-SIZE-ELEVEN-QUADRATIC-SWITCH",
-            "FACT-ERDOS404-PRIME41-THROUGH-SIZE-ELEVEN"
+            "FACT-ERDOS404-PRIME41-THROUGH-SIZE-ELEVEN",
+            "CERT-FACT-ERDOS404-PRIME41-FIRST-SIZE-TWELVE",
+            "FACT-ERDOS404-PRIME41-CROSS-FIRST-SIZE-TWELVE",
+            "FACT-ERDOS404-WHOLE-PREFIX-PROMOTION-BOUND",
+            "FACT-ERDOS404-NEWTON-BOUNDARY-CLASSES"
           ],
           "dependencies": [],
           "gaps": [
@@ -847110,9 +847277,20 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Theorem (Depth twelve at the first prime-41 boundary).",
+              "kind": "theorem",
+              "line": 417,
+              "title": "Theorem (Depth twelve at the first prime-41 boundary).",
+              "nodes": [
+                "CERT-FACT-ERDOS404-PRIME41-FIRST-SIZE-TWELVE",
+                "FACT-ERDOS404-PRIME41-CROSS-FIRST-SIZE-TWELVE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Proposition (Minimum support and promotion depth under a terminal reserve).",
               "kind": "proposition",
-              "line": 417,
+              "line": 462,
               "title": "Proposition (Minimum support and promotion depth under a terminal reserve).",
               "nodes": [
                 "FACT-ERDOS404-ONE-DIGIT-SWITCH-PROMOTIONS"
@@ -847122,15 +847300,35 @@
             {
               "locator": "Proposition (Width-growth lower bound for whole-terminal reservation).",
               "kind": "proposition",
-              "line": 458,
+              "line": 503,
               "title": "Proposition (Width-growth lower bound for whole-terminal reservation).",
               "nodes": [
                 "FACT-ERDOS404-ONE-DIGIT-WIDTH-LOWER-BOUND"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Promotion bound using the whole factorial prefix).",
+              "kind": "proposition",
+              "line": 538,
+              "title": "Proposition (Promotion bound using the whole factorial prefix).",
+              "nodes": [
+                "FACT-ERDOS404-WHOLE-PREFIX-PROMOTION-BOUND"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Newton tests for uniform factorial boundary classes).",
+              "kind": "proposition",
+              "line": 565,
+              "title": "Proposition (Newton tests for uniform factorial boundary classes).",
+              "nodes": [
+                "FACT-ERDOS404-NEWTON-BOUNDARY-CLASSES"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "One-digit induction, exact size-ten and size-eleven certificates including a disjoint quadratic switch, and restrictions on same-lower switches with a whole-terminal reserve."
+          "explanation": "One-digit induction, exact uniform lifts through size eleven and across the first size-twelve boundary, quadratic extensions, whole-prefix promotion bounds, and exact Newton boundary-class tests."
         },
         {
           "path": "factorial/verify_erdos404_prime41_size10_first_boundary.py",
@@ -847200,12 +847398,37 @@
           "role": "evidence",
           "claims": [
             "CERT-FACT-ERDOS404-PRIME41-SIZE-ELEVEN-AFFINE",
-            "CERT-FACT-ERDOS404-PRIME41-SIZE-ELEVEN-QUADRATIC-SWITCH"
+            "CERT-FACT-ERDOS404-PRIME41-SIZE-ELEVEN-QUADRATIC-SWITCH",
+            "CERT-FACT-ERDOS404-PRIME41-FIRST-SIZE-TWELVE"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
           "explanation": "The 7269 exact prefix masks for the uniform size-eleven certificates."
+        },
+        {
+          "path": "factorial/erdos404_prime41_size12_first_boundary.txt",
+          "sha256": "03688a836167176847e472abdd5a418219c74639194729dd7b1993d888ba26bb",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-PRIME41-FIRST-SIZE-TWELVE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "The 37 retained outer masks for the first size-twelve boundary."
+        },
+        {
+          "path": "factorial/verify_erdos404_prime41_size12_first_boundary.cpp",
+          "sha256": "9c3937bcb9d9c8b4e8a8e3cba492d2ea5d10f290e96574a05128a5a9ba78ad8c",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-PRIME41-FIRST-SIZE-TWELVE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Literal modular factorial products and exact bucketed sumset coverage at N=41^12."
         },
         {
           "path": "factorial/erdos404_prime41_size11_quadratic_switch.txt",
@@ -847373,7 +847596,8 @@
             "CERT-FACT-ERDOS404-PRIME41-AFFINE-SIZE-NINE",
             "CERT-FACT-ERDOS404-PRIME41-SIZE-TEN-COMPLEMENT",
             "CERT-FACT-ERDOS404-PRIME41-SIZE-ELEVEN-AFFINE",
-            "CERT-FACT-ERDOS404-PRIME41-SIZE-ELEVEN-QUADRATIC-SWITCH"
+            "CERT-FACT-ERDOS404-PRIME41-SIZE-ELEVEN-QUADRATIC-SWITCH",
+            "CERT-FACT-ERDOS404-PRIME41-FIRST-SIZE-TWELVE"
           ],
           "dependencies": [],
           "gaps": [],

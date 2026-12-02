@@ -413,6 +413,51 @@ Together with all smaller covers, it reaches precision
 \(J(p^{12})-1=\sum_{j=1}^{11}p^j\). Taking the residue \(-1\) and
 including \(1!\) gives the stated bound.
 
+### The first size-twelve boundary
+
+**Theorem (Depth twelve at the first prime-41 boundary).**
+At \(N=p^{12}\), the window of 533 factorials gives full coverage
+modulo \(p^{24}\) in units of \((N-533)!\). Consequently
+\[
+                         f(1,41)\ge1\,128\,174\,515\,018\,309\,303.
+\]
+
+Reserve the six ordinary anchors in each of the first twelve
+layers and the whole final layer. They cover modulo \(p^{18}\).
+Use the 7,269 enlarged masks and the 550,455 nine-digit masks
+on the same late sites as at depth eleven. Their exact sums
+in the 533-term units still preserve 18 lower digits.
+The [new outer family](erdos404_prime41_size12_first_boundary.txt)
+uses different sites, in the first five layers away from the
+ordinary anchors. It consists of 36 masks and the empty mask.
+At this boundary the sums of all 37 masks vanish modulo
+\(p^{18}\). With the old mask families, they cover every residue
+of the six-digit upper group modulo \(p^6\).
+
+The [verifier](verify_erdos404_prime41_size12_first_boundary.cpp)
+recomputes the actual weights at \(p^{12}\) and checks the anchors,
+the three disjoint mask supports and the upper sumset. The search
+used nested lists with scalar weights at this boundary. Replay
+from the repository root using GCC 13.3.0 and `xz` 5.4.5.
+
+~~~sh
+g++ -std=c++20 -O3 -march=native -fopenmp -Wall -Wextra \
+  research/factorial/verify_erdos404_prime41_size12_first_boundary.cpp \
+  -o /tmp/verify_erdos404_size12_first_boundary
+set -o pipefail
+xz -dc research/factorial/erdos404_prime41_size9_witnesses.txt.xz \
+  | OMP_NUM_THREADS=7 /tmp/verify_erdos404_size12_first_boundary \
+      research/factorial/erdos404_prime41_size12_first_boundary.txt \
+      research/factorial/erdos404_prime41_size11_witnesses.txt
+~~~
+
+The uniform covers through size eleven suffice before \(p^{12}\)
+and strictly between \(p^{12}\) and \(2p^{12}\). At the latter
+boundary the eleven-digit cover reaches precision
+\(J(2p^{12})-1=2\sum_{j=0}^{11}p^j-1\). Choosing residue \(-1\)
+and including \(1!\) proves the bound. A uniform depth-twelve
+cover at every multiple of \(p^{12}\) remains open.
+
 ## Restrictions on switch constructions
 
 **Proposition (Minimum support and promotion depth under a terminal reserve).**
@@ -490,3 +535,113 @@ For \(x_r=\log W_r\) this implies
 a whole-terminal reservation with polynomially growing windows
 cannot supply the required same-lower switches for the strong
 induction.
+
+**Proposition (Promotion bound using the whole factorial prefix).**
+Let \(T=J(N-1)\). In a tree of disjoint signed factorial sums using
+indices below \(N\), suppose every strict promotion raises the
+minimum child valuation by at most \(K>0\). If the root has finite
+valuation \(V\), then
+\[
+                  V-T\le K\log_2\frac{p}{1-2^{-1/K}}.           \tag{9}
+\]
+Consequently, a tree reaching \(T+r-1\) requires a promotion of
+size at least \((1-o(1))r/\log_2 r\) at fixed \(p\).
+
+Assign mass \(2^{v/K}\) to a node of finite valuation \(v\).
+Drop zero children when bounding a nonzero parent. In a strict
+promotion at least two children attain the minimum valuation.
+Each of them has at least half the parent's mass. When there
+is no promotion, a minimum child already supplies the parent's
+mass. Thus root mass is bounded by the total mass of the leaves
+used to bound it. At most \(p\) positive factorial indices have
+any single valuation, since their indices lie between successive
+multiples of \(p\). Hence the total leaf mass is bounded by
+\(p,2^{T/K}\sum_{j\ge0}2^{-j/K}\), which gives (9). For the
+asymptotic conclusion, if \(K\ge r\) it holds directly. Otherwise
+\(\log_2(p/(1-2^{-1/K}))\le\log_2 r+O_p(1)\). This argument
+allows all prefix sites, including the previous terminal window.
+
+## Exact boundary congruences at arbitrary degree
+
+**Proposition (Newton tests for uniform factorial boundary classes).**
+Fix \(p,r,L\) with \(r,L\ge1\), and let \(P\) have integer
+coefficients and degree less than \(W\). Use either all boundaries
+divisible by \(p^r\) or those of exact valuation \(r\). In the first
+case take \(u_k=k\), and in the second take \(u_k\) to be the
+increasing sequence of positive integers prime to \(p\), starting
+with \(u_0=1\). Put \(G_k(X)=\prod_{i<k}(X-p^r u_i)\) and write
+\(P=\sum_{k<W}c_kG_k\) in this monic integral basis. The congruence
+\(P(N)\equiv0\bmod p^L\) at every boundary of the chosen type is
+equivalent to
+\[
+       c_k\equiv0\pmod{p^{(L-e_k)_+}},\qquad
+       e_k=\begin{cases}
+          rk+J_p(k),&\text{all boundaries},\\
+          rk+m+J_p(m),\quad m=\lfloor k/(p-1)\rfloor,&\text{exact valuation}.
+       \end{cases}                                             \tag{10}
+\]
+It suffices to evaluate at the first \(\#\{k<W:e_k<L\}\) sample
+points. At \(p=41\) this is three samples for \((r,L)=(11,23)\)
+and two for \((12,24)\). Equality of two masks is tested by applying (10) to their
+difference. To check a proposed boundary period \(p^b\) for a
+normalized mask difference above low cutoff \(L\), test
+\(P(X+p^{r+b})-P(X)\) at the desired full or projected precision.
+For exact valuations take \(b\ge1\) so the period preserves units.
+
+These are explicit [\(p\)-ordering](https://arxiv.org/pdf/2310.12949)
+computations. In the first case \(G_k(p^r u)=p^{rk}k!\binom{u}{k}\),
+with equality of the valuations at \(u=k\). In the second case the
+units run periodically through all \((p-1)p^{j-1}\) invertible
+classes modulo \(p^j\). At \(u_k\) exactly \(\lfloor k/((p-1)p^{j-1})\rfloor\)
+earlier samples agree modulo \(p^j\), and every unit class has at
+least that many. Summing over \(j\ge1\) gives \(m+J_p(m)\). Thus
+\(G_k\) has minimum valuation \(e_k\) on the chosen domain, attained
+at the \(k\)-th sample. The coefficient test follows by induction
+at the successive sample points: later basis terms vanish there,
+and the earlier terms have passed the test. Conversely (10) makes
+each summand vanish throughout the domain. Samples below \(W\)
+can be shifted to positive boundaries by a multiple of \(p^{L+r}\),
+which preserves their evaluations and the domain.
+
+For all boundaries, the period condition alone at precision \(Q\)
+has exact lattice index
+\(p^{\sum_{k=1}^{W-1}(Q-b-rk-J_p(k))_+}\).
+Indeed write \(d_k=p^{rk}k!c_k\). By Vandermonde's identity the
+coefficient of \(\binom{u}{t}\) in the shift difference is
+\(\sum_{j\ge1}\binom{p^b}{j}d_{t+j}\). Its first coefficient as
+a linear form in the \(c_k\) is \(p^{b+r(t+1)}(t+1)!\).
+Every other coefficient is divisible by this one in \(\mathbb Z_p\),
+since \(v_p(\binom{p^b}{j})\ge b-v_p(j)\) and \(r(j-1)\ge v_p(j)\).
+Dividing row by row gives an upper triangular change of variables
+with diagonal one. Thus the period-only constraints have the
+stated index. This index does not count the additional restrictions
+from imposing a common lower class at the same time.
+
+The quotient of the integer polynomial lattice by equality at
+all boundaries has order \(p^{\sum_{k<W}(L-e_k)_+}\). Normalized
+factorial weights have degrees \(0,\ldots,W-1\) and are monic, so
+they give another integral basis of the same lattice. If available
+sites are a subset \(I\), the image of their integer span has order
+at least \(p^{\sum_{k\in I}(L-e_k)_+}\). To see this, vary the
+coefficient of each degree \(k\in I\) through one interval of length
+\(p^{(L-e_k)_+}\). At the greatest degree where two choices differ,
+their Newton coefficient difference survives (10).
+
+In particular when \(L\asymp W\), \(W/r\to\infty\), and a positive
+fraction of the first \(\lfloor L/(2(r+C_p))\rfloor\) degrees is
+available for a fixed sufficiently large \(C_p\), the image has
+base-\(p\) logarithm \(\Omega(W^2/r)\). This follows because each
+of those degrees has \(e_k\le L/2\). For the exponential window
+schedule this is larger than the \(O(W)\) bits available to subset
+masks. Counting therefore does not guarantee a repeat of the
+entire boundary function, even with exact valuation samples and
+Newton coordinates. This is a limitation of that counting argument.
+Pointwise equal-low masks may still be plentiful.
+
+The earlier depth cover alone also gives no small-hole projection.
+For example, the section \(\{0,\ldots,q-1\}\subset\mathbb Z/(pq)\)
+projects onto all of \(\mathbb Z/q\), and its holes project onto
+all of \(\mathbb Z/q\) as well. The size-eleven certificate used
+extra information about where holes lie. An unbounded version
+needs a uniform statement about the actual carry supports or
+an invariant for just the carry required by the anchored target.
