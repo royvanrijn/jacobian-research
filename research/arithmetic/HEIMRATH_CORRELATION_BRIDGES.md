@@ -1,7 +1,9 @@
 # Logarithmic-shift pairs for genera of binary quadratic forms
 
-The fixed-discriminant pair asymptotic below uses the existing zero-free
-and weighted-dilation imports ZF and G. It removes the discriminant,
+The fixed-discriminant pair asymptotic below uses the weighted-dilation
+input G. A [second-prime-pool proof](QUADRATIC_PAIR_SECOND_PRIME_POOL.md#5-logarithmic-shifts-for-fixed-genera)
+replaces the fixed zero-free half-plane ZF in the original proof.
+The result removes the discriminant,
 conductor and class-number restrictions from the genus-level pair
 application, and permits two different genera. The arithmetic model
 calculation and its local-to-global input are unconditional.
@@ -32,7 +34,7 @@ The conductors of both \(\chi_i\) divide \(m\). All constants below
 may depend on the fixed genera and on \(B\).
 
 **Theorem GenusLogarithmicPairs.** Under the
-[scoped ZF and G inputs](PRIMITIVE_NORM_BINARY_IMPORTED_INPUTS.md),
+[scoped G input](PRIMITIVE_NORM_BINARY_IMPORTED_INPUTS.md#g-weighted-dilation-root-moment-transference),
 for every fixed \(A>0\), uniformly for \(1\le |h|\le(\log X)^A\),
 \[
  \sum_{X<n\le 2X} f_1(n)f_2(n+h)
@@ -344,11 +346,11 @@ remaining dyads replaces their logarithms by \(\log X\) at cost
 
 | Existing result | What it supplies for Heimrath's hypotheses |
 |---|---|
-| [CK fixed and logarithmic shifts](CONNORS_KEATING_INDICATOR_CORRELATIONS.md#7-logarithmically-growing-shifts-and-the-second-moment) | For \(d=-4\), \(T_h=K^2S_{\{0,h\}}\) and the uniform dyadic and cumulative error is \(O_A(XT_hL^{-1-1/16384})\) under ZF and G. Since \(T_h\ll\log\log(3+|h|)\), and the one-point density has a logarithmic remainder, this is the additive normalization in \(U(2)\). Translating \((h_1,h_2)\) to \((0,h_2-h_1)\) costs \(O(|h_1|)\) in the count. |
-| [Smilansky's fixed-shift applications](QUADRATIC_CHARACTER_INDICATOR_PAIRS.md#7-smilanskys-five-ordinary-quadratic-form-indicators) | Ordinary values of \(x^2+dy^2\) for \(d=1,2,3,4,7\), hence discriminants \(-4,-8,-12,-16,-28\), with explicit finite-place constants under ZF and G. The existing theorem is fixed-shift. Its multiplicative-mask theorem does not automatically identify the genus of every discriminant. |
-| [CK Poisson variance](CONNORS_KEATING_INDICATOR_CORRELATIONS.md#73-the-mean-second-factorial-moment-and-variance) | Mean \(\tau\), second factorial moment \(\tau^2\), variance \(\tau\), using \(H=\lfloor\tau\sqrt L/K\rfloor\), both dyadic and cumulative. Smilansky's Theorem 1 averages the local series, while the actual pair estimate uses ZF and G. |
+| [CK fixed and logarithmic shifts](CONNORS_KEATING_INDICATOR_CORRELATIONS.md#7-logarithmically-growing-shifts-and-the-second-moment) | For \(d=-4\), \(T_h=K^2S_{\{0,h\}}\) and the uniform dyadic and cumulative error is \(O_A(XT_hL^{-1-1/16384})\) under G. Since \(T_h\ll\log\log(3+|h|)\), and the one-point density has a logarithmic remainder, this is the additive normalization in \(U(2)\). Translating \((h_1,h_2)\) to \((0,h_2-h_1)\) costs \(O(|h_1|)\) in the count. |
+| [Smilansky's fixed-shift applications](QUADRATIC_CHARACTER_INDICATOR_PAIRS.md#7-smilanskys-five-ordinary-quadratic-form-indicators) | Ordinary values of \(x^2+dy^2\) for \(d=1,2,3,4,7\), hence discriminants \(-4,-8,-12,-16,-28\), with explicit finite-place constants under G. The fixed-shift multiplicative-mask theorem uses an explicit indicator for each form. |
+| [CK Poisson variance](CONNORS_KEATING_INDICATOR_CORRELATIONS.md#73-the-mean-second-factorial-moment-and-variance) | Mean \(\tau\), second factorial moment \(\tau^2\), variance \(\tau\), using \(H=\lfloor\tau\sqrt L/K\rfloor\), both dyadic and cumulative. Smilansky's Theorem 1 averages the local series, and the actual pair estimate uses G. |
 | [CK centered triples](AVERAGED_GAUSSIAN_NORM_TRIPLES.md) | The actual averaged centered remainder remains the extra arithmetic input. Graph bounds for two endpoints have no assertion covering a third actual factor. |
-| [CK fixed patterns](CONNORS_KEATING_INDICATOR_CORRELATIONS.md#8-fixed-consecutive-gaps-and-patterns-with-two-ones) | Two prescribed ones and a fixed set of zeros, with constant \(T_h\) under ZF and G. A Selberg triple upper bound makes every excluded position lower order at a fixed shift. It gives no triple asymptotic. |
+| [CK fixed patterns](CONNORS_KEATING_INDICATOR_CORRELATIONS.md#8-fixed-consecutive-gaps-and-patterns-with-two-ones) | Two prescribed ones and a fixed set of zeros, with constant \(T_h\) under G. A Selberg triple upper bound makes every excluded position lower order at a fixed shift. |
 
 For the Gaussian field, Smilansky's \(W_2(h)\) is the dyadic
 Haar density, equal to one fourth of \(W_2(h)\) in (CK.1).
@@ -359,7 +361,7 @@ coefficient \(K^2\) in CK's raw count normalization. See
 [Smilansky, (1.2) and Theorem 1](https://arxiv.org/pdf/1208.2419v2)
 and [Freiberg–Kurlberg–Rosenzweig, §2.1 and (2.1)–(2.2)](https://arxiv.org/pdf/1701.01157v1).
 
-ZF here is the fixed all-conductor, all-height Dirichlet zero-free
+In the original proof, ZF is the fixed all-conductor, all-height Dirichlet zero-free
 half-plane from the 30 September 2026 preprint, Part I, Theorem 3.1,
 restricted to \(\Re s>11/12\). It enters the high Mellin-frequency
 smooth-prime bound, where \(P=\exp(O(L^{1/4}))\) and
@@ -369,12 +371,11 @@ The precise remaining classical estimate is
 [(C.2)](SPARSE_ARITHMETIC_MODEL_COMPARISON.md#53-open-high-frequency-obligation).
 It is the route tracked by
 `GAP-SPARSE-FIXED-SHIFT-CLASSICAL-HIGH-ENERGY`.
-For the logarithmic-shift pair proof, a sufficient ZF replacement
-is (C.2) on the actual Gaussian residue pieces and retained Mellin
-parameters with the enlarged \(q\le L^{A+B_0}\) budgets above.
-This would fill the high-frequency step of that proof while retaining
-G. An averaged second factorial moment could instead use weaker
-signed control and does not entail this frequency estimate.
+The [second-pool proof](QUADRATIC_PAIR_SECOND_PRIME_POOL.md#5-logarithmic-shifts-for-fixed-genera)
+uses the restricted coefficients and the uniform \(q\le L^{A+B_0}\)
+budgets above. It removes the restriction on the physical line
+using the uniform positive sieve. The original estimate (C.2)
+for unrestricted coefficients remains open.
 The imported G is Definitions 3.1–3.3, Lemmas 3.4 and 3.6,
 Theorem 3.5 and Corollary 3.11 in the 24 September 2026
 weighted-dilation preprint. The root moment requires a verified
@@ -388,8 +389,8 @@ prime-square sieve and finite model evaluation above do not use
 either recent import. See
 [the existing source validation](PRIMITIVE_NORM_BINARY_IMPORTED_INPUTS.md)
 for the exact editions, proof dependencies and assurance recorded
-there. The quantitative pair theorem is a written implication
-using those imports. It does not remove either dependency.
+there. The quantitative pair theorem follows with G by the
+second-pool proof.
 
 ## Fixed patterns and limits of transfer
 
@@ -398,7 +399,7 @@ fixed-triple upper sieve give the following fixed-pattern consequence.
 Let \(u<v\) and a finite set \(Z\) of additional positions be fixed,
 and assume \(S_{\{u,v\}}>0\). The number of \(1\le n\le X\) with
 \(f(n+u)=f(n+v)=1\) and \(f(n+z)=0\) for every \(z\in Z\)
-is asymptotic to \(b(d)^2S_{\{u,v\}}X/\log X\) under ZF and G.
+is asymptotic to \(b(d)^2S_{\{u,v\}}X/\log X\) under G.
 Subtract the union of the triple events. Their fixed
 determinants cost only constants in the prime-square upper sieve,
 and each count is \(O(X/L^{3/2})\) by imposing the three
@@ -417,7 +418,7 @@ conclusions transfer to individual classes by the
 
 Let \(s_1<s_2<\cdots\) be the values of one genus or one class
 of discriminant \(d\), normalized by its counting constant \(b(d)\).
-Under ZF and G, for every fixed \(\tau>0\) put
+Under G, for every fixed \(\tau>0\) put
 \(H=\lfloor\tau\sqrt{\log X}/b(d)\rfloor\) and
 \[
  F_X(\tau)=\frac{\#\{j:s_j\le X,\ s_{j+1}-s_j\le H\}}

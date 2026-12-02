@@ -8,8 +8,8 @@ Each numerical value is counted once. Sections 1--6 treat fixed shifts.
 Section 7 proves uniformity and the moment limits. Section 8 treats
 fixed consecutive gaps and binary patterns with two prescribed ones.
 The [second-prime-pool proof](QUADRATIC_PAIR_SECOND_PRIME_POOL.md)
-gives an alternative route to the fixed-shift theorem using G and
-classical Dirichlet estimates.
+gives an alternative route to the fixed and logarithmic shift
+theorems using G and classical Dirichlet estimates.
 
 ## 1. Statement and imported inputs
 
@@ -454,8 +454,10 @@ theorems is inferred from that application review.
 
 ## 7. Logarithmically growing shifts and the second moment
 
-The same ZF and G inputs give the following uniform form of the
-Connors--Keating asymptotic. Use \(T_h=C(h)\) from (CK.1), and let
+The [uniform second-pool proof](QUADRATIC_PAIR_SECOND_PRIME_POOL.md#5-logarithmic-shifts-for-fixed-genera)
+gives the following form of the Connors--Keating asymptotic under G.
+The original ZF argument and uniform parameter bounds are recorded
+below. Use \(T_h=C(h)\) from (CK.1), and let
 \[
  C_h(X)=\sum_{X<n\le 2X}b(n)b(n+h),\qquad
  L=\log X,\qquad \delta=\frac1{16384}.
@@ -647,7 +649,7 @@ Using \(J(h)\ll T_h\) proves (CK.17).
 
 ### 7.3. The mean, second factorial moment and variance
 
-**Corollary CKPoissonVariance.** Under ZF and G, for every fixed
+**Corollary CKPoissonVariance.** Under G, for every fixed
 \(\lambda>0\), let \(H=\lfloor\lambda\sqrt L/K\rfloor\) and
 let \(t\) be uniform on \([X,2X]\cap\mathbb Z\). Then
 \(Z_X(t)=\sum_{j=1}^H b(t+j)\) satisfies
@@ -707,7 +709,7 @@ Gorodetsky--Rodgers [Conjecture 1, \(k=2\)](https://arxiv.org/abs/1810.06002v4).
 
 ## 8. Fixed consecutive gaps and patterns with two ones
 
-**Corollary CKFixedPatterns.** Assume ZF and G. Let \(u<v\) be
+**Corollary CKFixedPatterns.** Assume G. Let \(u<v\) be
 fixed integers and let \(\mathcal Z\) be a fixed finite subset of
 \(\mathbb Z\setminus\{u,v\}\). Then
 \[

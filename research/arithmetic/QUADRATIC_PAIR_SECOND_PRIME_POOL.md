@@ -295,10 +295,72 @@ physical-scale error of Section 2. The existing quadratic model
 evaluation and local constants apply directly.
 
 The retained dependency is G with its exact hypotheses and
-existing assurance. This proof covers fixed nonzero shifts.
-The original (C.2), the general arithmetic-model theorem,
+existing assurance. The original (C.2), the general arithmetic-model theorem,
 the reflected target-conductor problem, and higher correlations
 remain separate. The analytic input is the second-pool large-values
 method from [Soundararajan, Section 4](https://arxiv.org/pdf/1606.08021#page=13)
 with the new centered fixed-shift model. Section 1 identifies
 where an inverse-energy estimate would enter a direct proof.
+
+## 5. Logarithmic shifts for fixed genera
+
+The same substitution proves (CK.17) and equation (1) of
+[GenusLogarithmicPairs](HEIMRATH_CORRELATION_BRIDGES.md#statement)
+using G and classical Dirichlet estimates. Both dyadic and cumulative
+counts retain their stated errors, uniformly for
+\(1\le |h|\le L^A\) for each fixed \(A>0\). The genus result applies
+to two arbitrary fixed genera, including mixed fields and nonmaximal
+orders. The Gaussian proof retains modulus \(4\) and its sharper
+relative exponent \(1/16384\).
+
+For genus indicators take \(L_0=m\) from GenusLogarithmicPairs. Write
+\(n=av\) as in Section 2 and replace the record factor \(f(a)\) in
+the density there by the actual local mask \(P_{i,y}(av)\). This
+mask is periodic in the rough unit \(v\bmod m\) for fixed \(a\).
+The re-centering proof tests the same restricted rough series
+against the product of this mask and the periodic test in (C3).
+It therefore uses the same two branches. The Mellin derivative
+cost and the quantitative bound on test periods are unchanged
+up to fixed powers of \(L\). The pointwise density comparison
+in Section 2 holds with the mask on both sides.
+
+A second-pool prime \(\ell\equiv1\bmod m\) leaves \(a\) fixed
+and preserves \(P_{i,y}(av)\) and \(\chi_i(v)\). At a bad
+prime it is a local square unit and at every other prime in the
+record it is a unit. Also \(\chi_i(\ell)=1\), so multiplication
+by \(\ell\) preserves the actual rough indicator \(g_i\).
+Thus in the extraction \(n=\ell u\), the entire mask can be
+absorbed in the short cofactor in Section 3, with no change to
+the Taylor separation. Multiplication by original bank primes
+preserves \(I_{\mathcal Q}\), so the bounded restricted endpoints
+and their models retain exact bank invariance at the frozen scale.
+
+In the uniform comparison of CK §7.1 and the genus proof, G uses
+the single displacement exponent \(C_2=A\). The lifted arcs number
+\(O(L^{A+2B_0})\), have denominators \(q\le L^{A+B_0}\), and use
+height \(T_0=XL^{B_0+B_1}\) and the original cofactor length.
+Sections 2–3 give arbitrary logarithmic precision for any such
+fixed budgets. Their major-arc insertion and low-frequency
+centering therefore work uniformly for all shifts in the stated
+range. The cutoff and density depths can be chosen in the same
+order as in CK §7.1.
+
+The omission estimate uses the original uniform sieve scale
+\(XJ(h)/L\) in CK or \(XJ_{12}(h)/L\) for genera. All second-pool
+primes exceed \(|h|\), are split for both slots, and are outside
+the bad and bank primes. Adding one forbidden root per pool prime
+on the omitted slot consequently multiplies the upper-sieve main
+bound by \(\rho\), with the same uniform CRT error. The model
+comparison costs an additional relative \(O(\rho L^{-1/10})\)
+on retained records. Since \(1/(10\varphi(L_0)) >
+1/(8192\varphi(L_0))\), both costs are absorbed in the original
+comparison error. The original unconditioned local model
+evaluation, collision factors and dyadic summation apply as
+written.
+
+This only substitutes the logarithmic-shift pair input in later
+proofs. In particular it supplies the first two window moments.
+The signed Gaussian third-factorial estimate remains open and
+its existing auxiliary comparisons also use ZF at subexponential
+conductors. Reflected comparisons still have target-sized
+conductors.

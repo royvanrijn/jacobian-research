@@ -60157,7 +60157,7 @@
           "id": "ARITH-CONNORS-KEATING-LOGARITHMIC-SHIFTS",
           "title": "Uniform sums-of-two-squares pair asymptotics for logarithmic shifts",
           "state": "proved",
-          "scope": "Assuming the scoped ZF and G inputs, for every fixed A>0 and integers 1<=|h|<=(log X)^A, the ordinary sums-of-two-squares pair count on X<n<=2X is T_h X/log X with relative error O_A((log X)^(-1/16384)). T_h is the Connors-Keating coefficient. The cumulative estimate up to X has the same uniform error.",
+          "scope": "Assuming the scoped G input, for every fixed A>0 and integers 1<=|h|<=(log X)^A, the ordinary sums-of-two-squares pair count on X<n<=2X is T_h X/log X with relative error O_A((log X)^(-1/16384)). T_h is the Connors-Keating coefficient. The cumulative estimate up to X has the same uniform error.",
           "canonical_source": "arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md",
           "checker": null,
           "artifact_hash": null,
@@ -60165,7 +60165,8 @@
             "arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md",
             "../results/pointwise-binary-splitting-semigroups/graph.tex",
             "../results/pointwise-binary-splitting-semigroups/fixed-shift-comparison.tex",
-            "../results/pointwise-binary-splitting-semigroups/assembly.tex"
+            "../results/pointwise-binary-splitting-semigroups/assembly.tex",
+            "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md"
           ],
           "proof_type": "written",
           "independent_replay": false,
@@ -60174,13 +60175,13 @@
           "review_status": "internal_only",
           "verification_note": "Internal written deduction under the existing analytic inputs, with uniform denominator, sieve factor and model-tail bounds.",
           "dependency_coverage": "partial",
-          "graph_scope_note": "Assuming the scoped ZF and G inputs, for every fixed A>0 and integers 1<=|h|<=(log X)^A, the ordinary sums-of-two-squares pair count on X<n<=2X is T_h X/log X with relative error O_A((log X)^(-1/16384)). T_h is the Connors-Keating coefficient. The cumulative estimate up to X has the same uniform error."
+          "graph_scope_note": "Assuming the scoped G input, for every fixed A>0 and integers 1<=|h|<=(log X)^A, the ordinary sums-of-two-squares pair count on X<n<=2X is T_h X/log X with relative error O_A((log X)^(-1/16384)). T_h is the Connors-Keating coefficient. The cumulative estimate up to X has the same uniform error."
         },
         {
           "id": "ARITH-CONNORS-KEATING-POISSON-VARIANCE",
           "title": "Poisson variance of sums of two squares at the mean-spacing scale",
           "state": "proved",
-          "scope": "Assuming the scoped ZF and G inputs, for fixed lambda>0 and integer window length H with HK/sqrt(log X) tending to lambda, the ordinary sums-of-two-squares count has mean tending to lambda, second factorial moment tending to lambda^2 and variance tending to lambda, for a uniform initial integer in [X,2X] or [1,X]. This gives the k=2 raw moment in Gorodetsky-Rodgers Conjecture 1.",
+          "scope": "Assuming the scoped G input, for fixed lambda>0 and integer window length H with HK/sqrt(log X) tending to lambda, the ordinary sums-of-two-squares count has mean tending to lambda, second factorial moment tending to lambda^2 and variance tending to lambda, for a uniform initial integer in [X,2X] or [1,X]. This gives the k=2 raw moment in Gorodetsky-Rodgers Conjecture 1.",
           "canonical_source": "arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md",
           "checker": null,
           "artifact_hash": null,
@@ -60195,7 +60196,7 @@
           "review_status": "internal_only",
           "verification_note": "Internal written deduction using Landau's theorem, Smilansky's Theorem 1 and finite-window endpoint bounds.",
           "dependency_coverage": "partial",
-          "graph_scope_note": "Assuming the scoped ZF and G inputs, for fixed lambda>0 and integer window length H with HK/sqrt(log X) tending to lambda, the ordinary sums-of-two-squares count has mean tending to lambda, second factorial moment tending to lambda^2 and variance tending to lambda, for a uniform initial integer in [X,2X] or [1,X]. This gives the k=2 raw moment in Gorodetsky-Rodgers Conjecture 1."
+          "graph_scope_note": "Assuming the scoped G input, for fixed lambda>0 and integer window length H with HK/sqrt(log X) tending to lambda, the ordinary sums-of-two-squares count has mean tending to lambda, second factorial moment tending to lambda^2 and variance tending to lambda, for a uniform initial integer in [X,2X] or [1,X]. This gives the k=2 raw moment in Gorodetsky-Rodgers Conjecture 1."
         },
         {
           "id": "ARITH-CONNORS-KEATING-AVERAGED-TRIPLE-REDUCTION",
@@ -60225,7 +60226,7 @@
           "id": "ARITH-CONNORS-KEATING-FIXED-PATTERNS",
           "title": "Fixed consecutive gaps and binary patterns with two prescribed ones for sums of two squares",
           "state": "proved",
-          "scope": "Under the scoped ZF and G inputs, for fixed integer offsets u<v and a finite disjoint zero set Z, the binary pattern with ones at u and v and zeros on Z has count asymptotic to T_(v-u) X/log X. Its deficit from the pair count is O_(u,v,Z)(X/(log X)^(3/2)). In particular each fixed consecutive gap h>=1 has count asymptotic to T_h X/log X with positive leading coefficient.",
+          "scope": "Under the scoped G input, for fixed integer offsets u<v and a finite disjoint zero set Z, the binary pattern with ones at u and v and zeros on Z has count asymptotic to T_(v-u) X/log X. Its deficit from the pair count is O_(u,v,Z)(X/(log X)^(3/2)). In particular each fixed consecutive gap h>=1 has count asymptotic to T_h X/log X with positive leading coefficient.",
           "canonical_source": "arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md",
           "checker": null,
           "artifact_hash": null,
@@ -60240,7 +60241,7 @@
           "review_status": "internal_only",
           "verification_note": "Written deduction from the fixed-shift pair theorem and the classical triple upper bound. The determinant hypotheses of Nowak's theorem and the signed offset and interval endpoints were checked.",
           "dependency_coverage": "partial",
-          "graph_scope_note": "Under the scoped ZF and G inputs, for fixed integer offsets u<v and a finite disjoint zero set Z, the binary pattern with ones at u and v and zeros on Z has count asymptotic to T_(v-u) X/log X. Its deficit from the pair count is O_(u,v,Z)(X/(log X)^(3/2)). In particular each fixed consecutive gap h>=1 has count asymptotic to T_h X/log X with positive leading coefficient."
+          "graph_scope_note": "Under the scoped G input, for fixed integer offsets u<v and a finite disjoint zero set Z, the binary pattern with ones at u and v and zeros on Z has count asymptotic to T_(v-u) X/log X. Its deficit from the pair count is O_(u,v,Z)(X/(log X)^(3/2)). In particular each fixed consecutive gap h>=1 has count asymptotic to T_h X/log X with positive leading coefficient."
         },
         {
           "id": "ARITH-REFLECTED-PRIME-GAUSSIAN-NORM-ALMOST-ALL",
@@ -61465,7 +61466,7 @@
           "id": "ARITH-CK-THREE-NORMS-IN-SHORT-WINDOWS",
           "title": "Positive-proportion three-norm windows from pair moments",
           "state": "proved",
-          "scope": "For dyadic starts and windows of length floor(lambda sqrt(log X)/K), a positive lower proportion contain at least three sums of two squares for each fixed lambda>(3+sqrt(3))/6, under the same scoped ZF and G inputs as the CK second factorial moment. For lambda>2 the first moment and unconditional upper sieve suffice. The signed centered triple asymptotic remains open.",
+          "scope": "For dyadic starts and windows of length floor(lambda sqrt(log X)/K), a positive lower proportion contain at least three sums of two squares for each fixed lambda>(3+sqrt(3))/6, under the same G input as the CK second factorial moment. For lambda>2 the first moment and unconditional upper sieve suffice. The signed centered triple asymptotic remains open.",
           "canonical_source": "arithmetic/SHIFTED_PRODUCT_AND_CORRELATION_TRANSFER_AUDIT.md",
           "checker": null,
           "artifact_hash": null,
@@ -61479,7 +61480,7 @@
           "review_status": "internal_only",
           "verification_note": "The main threshold uses the conditional pair theorem. The lambda>2 deduction is independently proved in the same source without the pair theorem.",
           "dependency_coverage": "partial",
-          "graph_scope_note": "For dyadic starts and windows of length floor(lambda sqrt(log X)/K), a positive lower proportion contain at least three sums of two squares for each fixed lambda>(3+sqrt(3))/6, under the same scoped ZF and G inputs as the CK second factorial moment. For lambda>2 the first moment and unconditional upper sieve suffice. The signed centered triple asymptotic remains open.",
+          "graph_scope_note": "For dyadic starts and windows of length floor(lambda sqrt(log X)/K), a positive lower proportion contain at least three sums of two squares for each fixed lambda>(3+sqrt(3))/6, under the same G input as the CK second factorial moment. For lambda>2 the first moment and unconditional upper sieve suffice. The signed centered triple asymptotic remains open.",
           "bounds": [
             {
               "quantity": "dyadic probability of at least three Gaussian norms",
@@ -98803,31 +98804,32 @@
         },
         {
           "id": "ARITH-HEIMRATH-GENUS-LOGARITHMIC-PAIRS",
-          "title": "Logarithmic-shift pair asymptotic for arbitrary fixed genera under ZF and G",
+          "title": "Logarithmic-shift pair asymptotic for arbitrary fixed genera under G",
           "state": "proved",
-          "scope": "For two fixed genera of arbitrary negative discriminants, including different fields and nonmaximal orders, the unweighted pair count is b(d1)b(d2) X/log X times the normalized mixed singular series, with additive O(X J_12(h)/(log X)^(1+1/(8192 phi(m)))) uniformly in 1<=|h|<=(log X)^A for fixed A, both dyadically and cumulatively. Here m is the fixed modulus 8 times the product of odd bad primes. The proof uses the pinned ZF and G imports.",
+          "scope": "For two fixed genera of arbitrary negative discriminants, including different fields and nonmaximal orders, the unweighted pair count is b(d1)b(d2) X/log X times the normalized mixed singular series, with additive O(X J_12(h)/(log X)^(1+1/(8192 phi(m)))) uniformly in 1<=|h|<=(log X)^A for fixed A, both dyadically and cumulatively. Here m is the fixed modulus 8 times the product of odd bad primes. The second-pool route uses the pinned G input and classical estimates.",
           "canonical_source": "arithmetic/HEIMRATH_CORRELATION_BRIDGES.md",
           "checker": null,
           "artifact_hash": null,
           "evidence": [
             "arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md",
             "arithmetic/QUADRATIC_CHARACTER_INDICATOR_PAIRS.md",
-            "arithmetic/PRIMITIVE_NORM_BINARY_IMPORTED_INPUTS.md"
+            "arithmetic/PRIMITIVE_NORM_BINARY_IMPORTED_INPUTS.md",
+            "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md"
           ],
           "proof_type": "written",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Internally checked application of the retained ZF and G preprints. The explicit dependency on those imports is unchanged. No independent proof of their infinite estimates was undertaken in this campaign.",
+          "verification_note": "Internal written deductions. The second-pool pair proof uses the pinned G input and classical estimates.",
           "dependency_coverage": "partial",
-          "graph_scope_note": "For two fixed genera of arbitrary negative discriminants, including different fields and nonmaximal orders, the unweighted pair count is b(d1)b(d2) X/log X times the normalized mixed singular series, with additive O(X J_12(h)/(log X)^(1+1/(8192 phi(m)))) uniformly in 1<=|h|<=(log X)^A for fixed A, both dyadically and cumulatively. Here m is the fixed modulus 8 times the product of odd bad primes. The proof uses the pinned ZF and G imports."
+          "graph_scope_note": "For two fixed genera of arbitrary negative discriminants, including different fields and nonmaximal orders, the unweighted pair count is b(d1)b(d2) X/log X times the normalized mixed singular series, with additive O(X J_12(h)/(log X)^(1+1/(8192 phi(m)))) uniformly in 1<=|h|<=(log X)^A for fixed A, both dyadically and cumulatively. Here m is the fixed modulus 8 times the product of odd bad primes. The second-pool route uses the pinned G input and classical estimates."
         },
         {
           "id": "ARITH-HEIMRATH-GENUS-AND-CLASS-POISSON-VARIANCE",
-          "title": "Poisson variance at the mean spacing for every fixed genus and class under ZF and G",
+          "title": "Poisson variance at the mean spacing for every fixed genus and class under G",
           "state": "proved",
-          "scope": "At y N_R(X)/X -> tau>0 with uniformly chosen integer starts up to X, the first two genus and class factorial moments tend to tau and tau^2, so the variance tends to tau. The proof inherits ZF and G through the genus pair asymptotic.",
+          "scope": "At y N_R(X)/X -> tau>0 with uniformly chosen integer starts up to X, the first two genus and class factorial moments tend to tau and tau^2, so the variance tends to tau. The proof inherits G through the genus pair asymptotic.",
           "canonical_source": "arithmetic/HEIMRATH_CORRELATION_BRIDGES.md",
           "checker": null,
           "artifact_hash": null,
@@ -98840,9 +98842,9 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Internally checked application of the retained ZF and G preprints. The explicit dependency on those imports is unchanged. No independent proof of their infinite estimates was undertaken in this campaign.",
+          "verification_note": "Internal written deductions. The second-pool pair proof uses the pinned G input and classical estimates.",
           "dependency_coverage": "partial",
-          "graph_scope_note": "At y N_R(X)/X -> tau>0 with uniformly chosen integer starts up to X, the first two genus and class factorial moments tend to tau and tau^2, so the variance tends to tau. The proof inherits ZF and G through the genus pair asymptotic."
+          "graph_scope_note": "At y N_R(X)/X -> tau>0 with uniformly chosen integer starts up to X, the first two genus and class factorial moments tend to tau and tau^2, so the variance tends to tau. The proof inherits G through the genus pair asymptotic."
         },
         {
           "id": "ARITH-HEIMRATH-POINTWISE-CLASS-CORRELATION-TRANSFER",
@@ -98866,9 +98868,9 @@
         },
         {
           "id": "ARITH-HEIMRATH-FIXED-TWO-POSITIVE-PATTERNS",
-          "title": "Two-positive fixed patterns for arbitrary fixed genera and classes under ZF and G",
+          "title": "Two-positive fixed patterns for arbitrary fixed genera and classes under G",
           "state": "proved",
-          "scope": "With two fixed distinct prescribed positive positions and a finite disjoint set of fixed zero positions, the unweighted pattern count has leading b(d)^2 S_R({u,v}) X/log X when S_R>0. A zero local pair factor precludes the pattern. Applies to every fixed negative discriminant, genus and its classes, and gives fixed consecutive gaps. Uses the pair inputs ZF and G.",
+          "scope": "With two fixed distinct prescribed positive positions and a finite disjoint set of fixed zero positions, the unweighted pattern count has leading b(d)^2 S_R({u,v}) X/log X when S_R>0. A zero local pair factor precludes the pattern. Applies to every fixed negative discriminant, genus and its classes, and gives fixed consecutive gaps. Uses the pair theorem under G.",
           "canonical_source": "arithmetic/HEIMRATH_CORRELATION_BRIDGES.md",
           "checker": null,
           "artifact_hash": null,
@@ -98881,9 +98883,9 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Internally checked application of the retained ZF and G preprints. The explicit dependency on those imports is unchanged. No independent proof of their infinite estimates was undertaken in this campaign.",
+          "verification_note": "Internal written deductions. The second-pool pair proof uses the pinned G input and classical estimates.",
           "dependency_coverage": "partial",
-          "graph_scope_note": "With two fixed distinct prescribed positive positions and a finite disjoint set of fixed zero positions, the unweighted pattern count has leading b(d)^2 S_R({u,v}) X/log X when S_R>0. A zero local pair factor precludes the pattern. Applies to every fixed negative discriminant, genus and its classes, and gives fixed consecutive gaps. Uses the pair inputs ZF and G."
+          "graph_scope_note": "With two fixed distinct prescribed positive positions and a finite disjoint set of fixed zero positions, the unweighted pattern count has leading b(d)^2 S_R({u,v}) X/log X when S_R>0. A zero local pair factor precludes the pattern. Applies to every fixed negative discriminant, genus and its classes, and gives fixed consecutive gaps. Uses the pair theorem under G."
         },
         {
           "id": "ARITH-HEIMRATH-GROWING-WINDOW-AVERAGES",
@@ -99092,9 +99094,9 @@
         },
         {
           "id": "ARITH-HEIMRATH-MIXED-FIELD-COVARIANCE",
-          "title": "Exact limiting covariance of mixed quadratic-form counts under ZF and G",
+          "title": "Exact limiting covariance of mixed quadratic-form counts under G",
           "state": "proved",
-          "scope": "On the common sqrt(log x) scale, arbitrary fixed genera or classes and any two bounded half-open intervals I,J have covariance tending to b_ij*|I intersect J|. The constant b_ij is the unconditional shared-value intensity, zero for two different fields. The distinct-shift contribution uses the fixed-genus logarithmic-shift pair theorem under the existing ZF and G imports.",
+          "scope": "On the common sqrt(log x) scale, arbitrary fixed genera or classes and any two bounded half-open intervals I,J have covariance tending to b_ij*|I intersect J|. The constant b_ij is the unconditional shared-value intensity, zero for two different fields. The distinct-shift contribution uses the fixed-genus logarithmic-shift pair theorem under G and classical estimates.",
           "canonical_source": "arithmetic/HEIMRATH_MIXED_FIELDS.md",
           "checker": null,
           "artifact_hash": null,
@@ -99109,7 +99111,7 @@
           "review_status": "internal_only",
           "verification_note": "Internal written proof and scoped primary-source checks.",
           "dependency_coverage": "partial",
-          "graph_scope_note": "On the common sqrt(log x) scale, arbitrary fixed genera or classes and any two bounded half-open intervals I,J have covariance tending to b_ij*|I intersect J|. The constant b_ij is the unconditional shared-value intensity, zero for two different fields. The distinct-shift contribution uses the fixed-genus logarithmic-shift pair theorem under the existing ZF and G imports."
+          "graph_scope_note": "On the common sqrt(log x) scale, arbitrary fixed genera or classes and any two bounded half-open intervals I,J have covariance tending to b_ij*|I intersect J|. The constant b_ij is the unconditional shared-value intensity, zero for two different fields. The distinct-shift contribution uses the fixed-genus logarithmic-shift pair theorem under G and classical estimates."
         },
         {
           "id": "ARITH-HEIMRATH-MIXED-FIELD-POISSON-CRITERIA",
@@ -99196,9 +99198,9 @@
         },
         {
           "id": "ARITH-HEIMRATH-INVERSE-GAP-MOMENT-ASYMPTOTICS",
-          "title": "Critical and larger inverse-gap moments under ZF and G",
+          "title": "Critical and larger inverse-gap moments under G",
           "state": "proved",
-          "scope": "For any fixed genus or class with reciprocal density s_X, E G_X^(-1)=log s_X+O_d(1). For fixed sigma>1 the scaled inverse moment rho^(sigma-1) E G_X^(-sigma) tends to the explicit series sum_h S_R(h)/h^sigma. A converging subsequential gap law yields the finite-part constant in (7). All leading assertions depend on the pair imports ZF and G.",
+          "scope": "For any fixed genus or class with reciprocal density s_X, E G_X^(-1)=log s_X+O_d(1). For fixed sigma>1 the scaled inverse moment rho^(sigma-1) E G_X^(-sigma) tends to the explicit series sum_h S_R(h)/h^sigma. A converging subsequential gap law yields the finite-part constant in (7). All leading assertions depend on the pair theorem under G.",
           "canonical_source": "arithmetic/HEIMRATH_INVERSE_GAP_MOMENTS.md",
           "checker": null,
           "artifact_hash": null,
@@ -99213,7 +99215,7 @@
           "review_status": "internal_only",
           "verification_note": "Internal written proof and scoped primary-source checks.",
           "dependency_coverage": "partial",
-          "graph_scope_note": "For any fixed genus or class with reciprocal density s_X, E G_X^(-1)=log s_X+O_d(1). For fixed sigma>1 the scaled inverse moment rho^(sigma-1) E G_X^(-sigma) tends to the explicit series sum_h S_R(h)/h^sigma. A converging subsequential gap law yields the finite-part constant in (7). All leading assertions depend on the pair imports ZF and G."
+          "graph_scope_note": "For any fixed genus or class with reciprocal density s_X, E G_X^(-1)=log s_X+O_d(1). For fixed sigma>1 the scaled inverse moment rho^(sigma-1) E G_X^(-sigma) tends to the explicit series sum_h S_R(h)/h^sigma. A converging subsequential gap law yields the finite-part constant in (7). All leading assertions depend on the pair theorem under G."
         },
         {
           "id": "ARITH-HEIMRATH-FOLLOWING-NEIGHBOR-MOMENT-TRANSFER",
@@ -99746,7 +99748,7 @@
         {
           "node": "GAP-SPARSE-FIXED-SHIFT-CLASSICAL-HIGH-ENERGY",
           "kind": "mathematical",
-          "question": "Prove C.2 for the original unrestricted actual centered-model coefficients on Z<|t|<=T0=x*polylog(x), uniformly over residue pieces and retained Mellin translations after the fixed logarithmic partition costs. A second-prime-pool aggregate route now suffices for fixed-shift quadratic indicators under G and classical estimates. The unrestricted coefficient estimate, general fixed-shift replacement, and target-sized reflected conductors remain separate.",
+          "question": "Prove C.2 for the original unrestricted actual centered-model coefficients on Z<|t|<=T0=x*polylog(x), uniformly over residue pieces and retained Mellin translations after the fixed logarithmic partition costs. A second-prime-pool aggregate route now suffices for fixed quadratic genera at logarithmic shifts under G and classical estimates. The unrestricted coefficient estimate, general fixed-shift replacement, and target-sized reflected conductors remain separate.",
           "source": "arithmetic/SPARSE_ARITHMETIC_MODEL_COMPARISON.md"
         },
         {
@@ -191086,7 +191088,7 @@
         "sources": [
           {
             "path": "arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md",
-            "sha256": "076dceb94d6dc0e4ae58dbf51341a36838d9d1eb68236c2d77f340b1b61a526e",
+            "sha256": "4e09341d0660bc168202a27e9c922836f4a69eaeaf8e7793015ad4c75d4fdf99",
             "locator": "Sections 2 and 5, CK.4-CK.7 and CK.14-CK.16"
           }
         ],
@@ -192107,7 +192109,7 @@
         "sources": [
           {
             "path": "arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md",
-            "sha256": "076dceb94d6dc0e4ae58dbf51341a36838d9d1eb68236c2d77f340b1b61a526e",
+            "sha256": "4e09341d0660bc168202a27e9c922836f4a69eaeaf8e7793015ad4c75d4fdf99",
             "locator": "Sections2-4; explicit independent C1-C4 checks for fixed shifts"
           }
         ],
@@ -193733,7 +193735,7 @@
         "sources": [
           {
             "path": "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md",
-            "sha256": "25ae2455b00d8514d50a6b95913f8419de0a2905c030efb8753dfea335fcef99",
+            "sha256": "c52d5c09f8c9e424f316c683a3944835b25c8a88892d31ab055a082fb323b3cd",
             "locator": "Sections 2–3: modified rough density and full-height bound"
           }
         ]
@@ -193751,7 +193753,7 @@
         "sources": [
           {
             "path": "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md",
-            "sha256": "25ae2455b00d8514d50a6b95913f8419de0a2905c030efb8753dfea335fcef99",
+            "sha256": "c52d5c09f8c9e424f316c683a3944835b25c8a88892d31ab055a082fb323b3cd",
             "locator": "Sections 2–4: positive omission bound, graph insertion and original-model comparison"
           }
         ]
@@ -193759,7 +193761,7 @@
       {
         "id": "GAP-SPARSE-FIXED-SHIFT-CLASSICAL-HIGH-ENERGY",
         "title": "Open full-height weighted prime/cofactor energy for a classical fixed-shift replacement",
-        "scope": "Prove C.2 for the original unrestricted actual centered-model coefficients on Z<|t|<=T0=x*polylog(x), uniformly over residue pieces and retained Mellin translations after the fixed logarithmic partition costs. A second-prime-pool aggregate route now suffices for fixed-shift quadratic indicators under G and classical estimates. The unrestricted coefficient estimate, general fixed-shift replacement, and target-sized reflected conductors remain separate.",
+        "scope": "Prove C.2 for the original unrestricted actual centered-model coefficients on Z<|t|<=T0=x*polylog(x), uniformly over residue pieces and retained Mellin translations after the fixed logarithmic partition costs. A second-prime-pool aggregate route now suffices for fixed quadratic genera at logarithmic shifts under G and classical estimates. The unrestricted coefficient estimate, general fixed-shift replacement, and target-sized reflected conductors remain separate.",
         "kind": "gap",
         "gap_kind": "mathematical",
         "status": "open",
@@ -193779,7 +193781,7 @@
           },
           {
             "path": "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md",
-            "sha256": "25ae2455b00d8514d50a6b95913f8419de0a2905c030efb8753dfea335fcef99",
+            "sha256": "c52d5c09f8c9e424f316c683a3944835b25c8a88892d31ab055a082fb323b3cd",
             "locator": "Sections 1 and 4: signed cofactor correlations and aggregate alternative"
           }
         ],
@@ -340721,7 +340723,7 @@
       {
         "id": "GAP-HEIMRATH-U2-ALL-GENERA",
         "title": "Uniform pair asymptotic for every fixed genus",
-        "scope": "For each fixed negative discriminant and genus, U(2) is absolute o(1) for rho_2(h;x)/rho^2-S_R(h), uniformly in distinct shifts in (0,C0 sqrt(log x)] for each fixed C0. The available proof uses ZF and G.",
+        "scope": "For each fixed negative discriminant and genus, U(2) is absolute o(1) for rho_2(h;x)/rho^2-S_R(h), uniformly in distinct shifts in (0,C0 sqrt(log x)] for each fixed C0. The available proof uses G and classical estimates.",
         "kind": "goal",
         "status": "proved",
         "topic": "arithmetic",
@@ -340730,7 +340732,7 @@
         "sources": [
           {
             "path": "arithmetic/HEIMRATH_CORRELATION_BRIDGES.md",
-            "sha256": "a12a3f6ba3371d5354bd1be27abcd32e38c29e2d9e52c44eafe0a80b2713e2ff",
+            "sha256": "751c364f9a720af08148406c82242577c98a788c93a1a7379295e6b50cf27bf3",
             "locator": "Theorem GenusLogarithmicPairs and (7), density normalization for U(2)"
           }
         ]
@@ -340775,7 +340777,7 @@
       {
         "id": "ARITH-HEIMRATH-GAUSSIAN-U2",
         "title": "Gaussian instance of Heimrath’s U(2)",
-        "scope": "For d=-4 the existing fixed/logarithmic Gaussian pair asymptotic implies U(2) in Heimrath’s additive density normalization, using the existing ZF and G route and the Gaussian one-point remainder.",
+        "scope": "For d=-4 the existing fixed/logarithmic Gaussian pair asymptotic implies U(2) in Heimrath’s additive density normalization, using the second-pool route under G and the Gaussian one-point remainder.",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -340784,7 +340786,7 @@
         "sources": [
           {
             "path": "arithmetic/HEIMRATH_CORRELATION_BRIDGES.md",
-            "sha256": "a12a3f6ba3371d5354bd1be27abcd32e38c29e2d9e52c44eafe0a80b2713e2ff",
+            "sha256": "751c364f9a720af08148406c82242577c98a788c93a1a7379295e6b50cf27bf3",
             "locator": "Existing correlations and precise scope, CK row and normalization below the table"
           }
         ]
@@ -340892,7 +340894,7 @@
         "sources": [
           {
             "path": "arithmetic/HEIMRATH_CORRELATION_BRIDGES.md",
-            "sha256": "a12a3f6ba3371d5354bd1be27abcd32e38c29e2d9e52c44eafe0a80b2713e2ff",
+            "sha256": "751c364f9a720af08148406c82242577c98a788c93a1a7379295e6b50cf27bf3",
             "locator": "Local membership and its rough component, rational vector and finitely modified local lattices"
           }
         ]
@@ -340936,7 +340938,7 @@
       },
       {
         "id": "ARITH-HEIMRATH-SMALL-SPACING-COUNTS",
-        "title": "First-order small-spacing bound under ZF and G",
+        "title": "First-order small-spacing bound under G",
         "scope": "For any fixed genus or class and tau>0, empirical normalized next-gap probability up to tau lies in [tau-C_d tau^2,tau] in liminf/limsup. The pair theorem and prime-square triple upper bound yield the genus inequality; Bernays gives the deletion bound for classes.",
         "kind": "claim",
         "status": "proved",
@@ -340946,7 +340948,7 @@
         "sources": [
           {
             "path": "arithmetic/HEIMRATH_CORRELATION_BRIDGES.md",
-            "sha256": "a12a3f6ba3371d5354bd1be27abcd32e38c29e2d9e52c44eafe0a80b2713e2ff",
+            "sha256": "751c364f9a720af08148406c82242577c98a788c93a1a7379295e6b50cf27bf3",
             "locator": "A small-window bound for nearest-neighbour gaps, equation (8)"
           }
         ]
@@ -341070,7 +341072,7 @@
       },
       {
         "id": "ARITH-HEIMRATH-CLASS-LOGARITHMIC-PAIRS",
-        "title": "Logarithmic-shift pair asymptotic for two individual classes under ZF and G",
+        "title": "Logarithmic-shift pair asymptotic for two individual classes under G",
         "scope": "The genus pair formula (1), including the explicit uniform additive error, holds with either or both genus indicators replaced by individual classes, for arbitrary fixed negative discriminants including different fields. In particular every class satisfies its U(2) with the genus series under these inputs.",
         "kind": "claim",
         "status": "proved",
@@ -341080,7 +341082,7 @@
         "sources": [
           {
             "path": "arithmetic/HEIMRATH_CORRELATION_BRIDGES.md",
-            "sha256": "a12a3f6ba3371d5354bd1be27abcd32e38c29e2d9e52c44eafe0a80b2713e2ff",
+            "sha256": "751c364f9a720af08148406c82242577c98a788c93a1a7379295e6b50cf27bf3",
             "locator": "Statement, mixed class comparison immediately after equation (1)"
           }
         ]
@@ -341097,7 +341099,7 @@
         "sources": [
           {
             "path": "arithmetic/HEIMRATH_CORRELATION_BRIDGES.md",
-            "sha256": "a12a3f6ba3371d5354bd1be27abcd32e38c29e2d9e52c44eafe0a80b2713e2ff",
+            "sha256": "751c364f9a720af08148406c82242577c98a788c93a1a7379295e6b50cf27bf3",
             "locator": "Positive occupancy at each fixed order; Kimmel–Kuperberg §2.4, (23), (24), (27), and (8)–(9)"
           }
         ],
@@ -341388,7 +341390,7 @@
       },
       {
         "id": "ARITH-HEIMRATH-ANCHORED-FIRST-MOMENT",
-        "title": "Represented-start first moment at every fixed length under ZF and G",
+        "title": "Represented-start first moment at every fixed length under G",
         "scope": "For every fixed genus or class, the expected number of further values in a window of fixed mean-spacing length lambda to the right of a uniformly chosen represented value tends to lambda.",
         "kind": "claim",
         "status": "proved",
@@ -341422,7 +341424,7 @@
       },
       {
         "id": "ARITH-HEIMRATH-FOLLOWING-NEIGHBOR-LIMITING-TAIL",
-        "title": "Quadratic decay of limiting following-neighbor tails under ZF and G",
+        "title": "Quadratic decay of limiting following-neighbor tails under G",
         "scope": "For any fixed genus or class and r>=1, at every fixed t>=4r the limsup represented-start probability that the normalized rth following-neighbor distance exceeds t is at most 16r/t^2. The statement gives the corresponding bound for subsequential laws.",
         "kind": "claim",
         "status": "proved",
@@ -392846,7 +392848,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md",
-          "sha256": "076dceb94d6dc0e4ae58dbf51341a36838d9d1eb68236c2d77f340b1b61a526e",
+          "sha256": "4e09341d0660bc168202a27e9c922836f4a69eaeaf8e7793015ad4c75d4fdf99",
           "locator": "Section4 C1-C4 application to fixed shifts; Section5 independent arithmetic model evaluation"
         },
         "dependency_coverage": "partial",
@@ -392866,10 +392868,30 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md",
-          "sha256": "076dceb94d6dc0e4ae58dbf51341a36838d9d1eb68236c2d77f340b1b61a526e",
+          "sha256": "4e09341d0660bc168202a27e9c922836f4a69eaeaf8e7793015ad4c75d4fdf99",
           "locator": "Sections 7.1-7.2 and the cumulative dyadic argument in Section 7.3"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "CONNORS-KEATING-SECOND-POOL-LOGARITHMIC-SHIFTS",
+        "premises": [
+          "ARITH-QUADRATIC-PAIR-SECOND-POOL-ENERGY",
+          "ARITH-SPARSE-CLASSICAL-MODERATE-HEIGHT-PRIME-ESTIMATE",
+          "ARITH-MS-FLAGSHIP-PROP-GR-ARITHMETIC-REDUCTION",
+          "EXT-HEIMRATH-GRAPH-LOGARITHMIC-DISPLACEMENT",
+          "EXT-SPARSE-ADDITIVE-MELLIN-PLANCHEREL",
+          "EXT-SPLITTING-RICHERT-FUNDAMENTAL-LEMMA",
+          "ARITH-CONNORS-KEATING-LOCAL-MODEL"
+        ],
+        "conclusion": "ARITH-CONNORS-KEATING-LOGARITHMIC-SHIFTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md",
+          "sha256": "c52d5c09f8c9e424f316c683a3944835b25c8a88892d31ab055a082fb323b3cd",
+          "locator": "Section 5, uniform Gaussian specialization with modulus 4; CK Sections 7.1 and 7.2"
+        }
       },
       {
         "id": "CONNORS-KEATING-LOGARITHMIC-SHIFTS-TO-POISSON-VARIANCE",
@@ -392881,7 +392903,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md",
-          "sha256": "076dceb94d6dc0e4ae58dbf51341a36838d9d1eb68236c2d77f340b1b61a526e",
+          "sha256": "4e09341d0660bc168202a27e9c922836f4a69eaeaf8e7793015ad4c75d4fdf99",
           "locator": "Section 7.3: Landau mean, pair expansion with endpoint error, and Smilansky averaging"
         },
         "dependency_coverage": "partial"
@@ -392896,7 +392918,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md",
-          "sha256": "076dceb94d6dc0e4ae58dbf51341a36838d9d1eb68236c2d77f340b1b61a526e",
+          "sha256": "4e09341d0660bc168202a27e9c922836f4a69eaeaf8e7793015ad4c75d4fdf99",
           "locator": "Section 8, union bound by triples, translation, and the consecutive-gap specialization"
         },
         "dependency_coverage": "partial"
@@ -393858,7 +393880,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md",
-          "sha256": "076dceb94d6dc0e4ae58dbf51341a36838d9d1eb68236c2d77f340b1b61a526e",
+          "sha256": "4e09341d0660bc168202a27e9c922836f4a69eaeaf8e7793015ad4c75d4fdf99",
           "locator": "Sections2-4; independent one-variable model and prime-square upper envelope"
         }
       },
@@ -547736,7 +547758,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/HEIMRATH_CORRELATION_BRIDGES.md",
-          "sha256": "a12a3f6ba3371d5354bd1be27abcd32e38c29e2d9e52c44eafe0a80b2713e2ff",
+          "sha256": "751c364f9a720af08148406c82242577c98a788c93a1a7379295e6b50cf27bf3",
           "locator": "Existing correlations and precise scope, Gaussian normalization"
         },
         "dependency_coverage": "partial"
@@ -547759,10 +547781,34 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/HEIMRATH_CORRELATION_BRIDGES.md",
-          "sha256": "a12a3f6ba3371d5354bd1be27abcd32e38c29e2d9e52c44eafe0a80b2713e2ff",
+          "sha256": "751c364f9a720af08148406c82242577c98a788c93a1a7379295e6b50cf27bf3",
           "locator": "Theorem GenusLogarithmicPairs, (2)–(7), rough two-branch comparison, common class and finite model."
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "HEIMRATH-SECOND-POOL-GENUS-LOGARITHMIC-PAIRS",
+        "premises": [
+          "ARITH-QUADRATIC-PAIR-SECOND-POOL-ENERGY",
+          "ARITH-SPARSE-CLASSICAL-MODERATE-HEIGHT-PRIME-ESTIMATE",
+          "ARITH-MS-FLAGSHIP-PROP-GR-ARITHMETIC-REDUCTION",
+          "EXT-HEIMRATH-GRAPH-LOGARITHMIC-DISPLACEMENT",
+          "EXT-SPARSE-ADDITIVE-MELLIN-PLANCHEREL",
+          "EXT-SPLITTING-RICHERT-FUNDAMENTAL-LEMMA",
+          "ARITH-HEIMRATH-INTEGRAL-GENUS-LOCAL-GLOBAL",
+          "EXT-HEIMRATH-LOCAL-DENSITIES",
+          "EXT-BERNAYS-CLASS-GENUS-COUNTS",
+          "ARITH-QUADRATIC-CHARACTER-INDICATOR-MODEL-PRODUCT",
+          "EXT-HL-SIEGEL-WALFISZ"
+        ],
+        "conclusion": "ARITH-HEIMRATH-GENUS-LOGARITHMIC-PAIRS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md",
+          "sha256": "c52d5c09f8c9e424f316c683a3944835b25c8a88892d31ab055a082fb323b3cd",
+          "locator": "Section 5, retained bad-place masks and uniform genus comparison; genus equations (1)–(7)"
+        }
       },
       {
         "id": "DERIVE-HEIMRATH-U2-FROM-GENUS-PAIRS",
@@ -547773,7 +547819,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/HEIMRATH_CORRELATION_BRIDGES.md",
-          "sha256": "a12a3f6ba3371d5354bd1be27abcd32e38c29e2d9e52c44eafe0a80b2713e2ff",
+          "sha256": "751c364f9a720af08148406c82242577c98a788c93a1a7379295e6b50cf27bf3",
           "locator": "Theorem GenusLogarithmicPairs, translation and one-point normalization"
         },
         "dependency_coverage": "partial"
@@ -547790,7 +547836,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/HEIMRATH_CORRELATION_BRIDGES.md",
-          "sha256": "a12a3f6ba3371d5354bd1be27abcd32e38c29e2d9e52c44eafe0a80b2713e2ff",
+          "sha256": "751c364f9a720af08148406c82242577c98a788c93a1a7379295e6b50cf27bf3",
           "locator": "Statement after Theorem GenusLogarithmicPairs, Theorem 7.3, §8 and moment transfer"
         },
         "dependency_coverage": "partial"
@@ -547822,7 +547868,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/HEIMRATH_CORRELATION_BRIDGES.md",
-          "sha256": "a12a3f6ba3371d5354bd1be27abcd32e38c29e2d9e52c44eafe0a80b2713e2ff",
+          "sha256": "751c364f9a720af08148406c82242577c98a788c93a1a7379295e6b50cf27bf3",
           "locator": "Fixed patterns and limits of transfer, plus the pointwise class transfer consequences"
         },
         "dependency_coverage": "partial"
@@ -547839,7 +547885,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/HEIMRATH_CORRELATION_BRIDGES.md",
-          "sha256": "a12a3f6ba3371d5354bd1be27abcd32e38c29e2d9e52c44eafe0a80b2713e2ff",
+          "sha256": "751c364f9a720af08148406c82242577c98a788c93a1a7379295e6b50cf27bf3",
           "locator": "A small-window bound for nearest-neighbour gaps, equation (8)"
         },
         "dependency_coverage": "partial"
@@ -548006,7 +548052,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/HEIMRATH_CORRELATION_BRIDGES.md",
-          "sha256": "a12a3f6ba3371d5354bd1be27abcd32e38c29e2d9e52c44eafe0a80b2713e2ff",
+          "sha256": "751c364f9a720af08148406c82242577c98a788c93a1a7379295e6b50cf27bf3",
           "locator": "Statement, mixed class error O(XL^(-5/4) polyloglog X), translation and dyadic subtraction"
         },
         "dependency_coverage": "partial"
@@ -548023,7 +548069,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/HEIMRATH_CORRELATION_BRIDGES.md",
-          "sha256": "a12a3f6ba3371d5354bd1be27abcd32e38c29e2d9e52c44eafe0a80b2713e2ff",
+          "sha256": "751c364f9a720af08148406c82242577c98a788c93a1a7379295e6b50cf27bf3",
           "locator": "Positive occupancy at each fixed order, cluster padding and second-moment bound for sifted candidates"
         },
         "dependency_coverage": "partial"
@@ -548915,7 +548961,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md",
-          "sha256": "25ae2455b00d8514d50a6b95913f8419de0a2905c030efb8753dfea335fcef99",
+          "sha256": "c52d5c09f8c9e424f316c683a3944835b25c8a88892d31ab055a082fb323b3cd",
           "locator": "Sections 2–3: adjusted Hankel density, exact divisor weights, exceptional heights and short cofactor mean value"
         }
       },
@@ -548934,7 +548980,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md",
-          "sha256": "25ae2455b00d8514d50a6b95913f8419de0a2905c030efb8753dfea335fcef99",
+          "sha256": "c52d5c09f8c9e424f316c683a3944835b25c8a88892d31ab055a082fb323b3cd",
           "locator": "Sections 2–4: positive omission, modified centering and insertion into the fixed-shift graph argument"
         }
       },
@@ -548949,7 +548995,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md",
-          "sha256": "25ae2455b00d8514d50a6b95913f8419de0a2905c030efb8753dfea335fcef99",
+          "sha256": "c52d5c09f8c9e424f316c683a3944835b25c8a88892d31ab055a082fb323b3cd",
           "locator": "Section 4 with the original quadratic model evaluation in QP.10–QP.11"
         }
       },
@@ -548964,7 +549010,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md",
-          "sha256": "25ae2455b00d8514d50a6b95913f8419de0a2905c030efb8753dfea335fcef99",
+          "sha256": "c52d5c09f8c9e424f316c683a3944835b25c8a88892d31ab055a082fb323b3cd",
           "locator": "Section 4 with the original sums-of-two-squares model evaluation"
         }
       },
@@ -548980,7 +549026,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md",
-          "sha256": "25ae2455b00d8514d50a6b95913f8419de0a2905c030efb8753dfea335fcef99",
+          "sha256": "c52d5c09f8c9e424f316c683a3944835b25c8a88892d31ab055a082fb323b3cd",
           "locator": "Sections 2 and 4 with the mixed model evaluation in section 9 of the quadratic-indicator proof"
         }
       }
@@ -649262,7 +649308,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md",
-              "sha256": "25ae2455b00d8514d50a6b95913f8419de0a2905c030efb8753dfea335fcef99",
+              "sha256": "c52d5c09f8c9e424f316c683a3944835b25c8a88892d31ab055a082fb323b3cd",
               "locator": "Sections 2–4: matched hypotheses, bounds and proof"
             }
           ]
@@ -669782,7 +669828,7 @@
         },
         {
           "path": "arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md",
-          "sha256": "076dceb94d6dc0e4ae58dbf51341a36838d9d1eb68236c2d77f340b1b61a526e",
+          "sha256": "4e09341d0660bc168202a27e9c922836f4a69eaeaf8e7793015ad4c75d4fdf99",
           "claims": [
             "ARITH-CONNORS-KEATING-LOCAL-MODEL",
             "ARITH-CONNORS-KEATING-FIXED-SHIFT",
@@ -669813,7 +669859,7 @@
             {
               "locator": "Theorem CKLogarithmicShifts.** For every fixed \\(A>0\\), uniformly",
               "kind": "theorem",
-              "line": 461,
+              "line": 465,
               "title": "Theorem CKLogarithmicShifts",
               "nodes": [
                 "ARITH-CONNORS-KEATING-LOGARITHMIC-SHIFTS"
@@ -669821,9 +669867,9 @@
               "mapping_kind": "exact-statement"
             },
             {
-              "locator": "Corollary CKPoissonVariance.** Under ZF and G, for every fixed",
+              "locator": "Corollary CKPoissonVariance.** Under G, for every fixed",
               "kind": "corollary",
-              "line": 647,
+              "line": 651,
               "title": "Corollary CKPoissonVariance",
               "nodes": [
                 "ARITH-CONNORS-KEATING-POISSON-VARIANCE"
@@ -669831,9 +669877,9 @@
               "mapping_kind": "exact-statement"
             },
             {
-              "locator": "Corollary CKFixedPatterns.** Assume ZF and G. Let \\(u<v\\) be",
+              "locator": "Corollary CKFixedPatterns.** Assume G. Let \\(u<v\\) be",
               "kind": "corollary",
-              "line": 707,
+              "line": 711,
               "title": "Corollary CKFixedPatterns",
               "nodes": [
                 "ARITH-CONNORS-KEATING-FIXED-PATTERNS"
@@ -880928,7 +880974,7 @@
           ],
           "role": "proof",
           "explanation": "Exact inherited comparison inputs, mixed-genus pair adaptation, fixed patterns, spacing bound and audit of prior correlation regimes.",
-          "sha256": "a12a3f6ba3371d5354bd1be27abcd32e38c29e2d9e52c44eafe0a80b2713e2ff"
+          "sha256": "751c364f9a720af08148406c82242577c98a788c93a1a7379295e6b50cf27bf3"
         },
         {
           "path": "arithmetic/HEIMRATH_CLASS_CORRELATIONS.md",
@@ -881974,23 +882020,26 @@
         },
         {
           "path": "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md",
-          "sha256": "25ae2455b00d8514d50a6b95913f8419de0a2905c030efb8753dfea335fcef99",
+          "sha256": "c52d5c09f8c9e424f316c683a3944835b25c8a88892d31ab055a082fb323b3cd",
           "claims": [
             "ARITH-QUADRATIC-PAIR-SECOND-POOL-ENERGY",
-            "ARITH-QUADRATIC-PAIR-SECOND-POOL-COMPARISON"
+            "ARITH-QUADRATIC-PAIR-SECOND-POOL-COMPARISON",
+            "ARITH-CONNORS-KEATING-LOGARITHMIC-SHIFTS",
+            "ARITH-HEIMRATH-GENUS-LOGARITHMIC-PAIRS"
           ],
           "dependencies": [
             "EXT-QUADRATIC-PAIR-KHALE-ZERO-FREE-REGION",
             "EXT-QUADRATIC-PAIR-SOUNDARARAJAN-RESTRICTED-MEAN",
             "EXT-CLASSICAL-DIRICHLET-REGION-SIEGEL-LOCAL-FORMULAS",
-            "HYP-BINARY-WEIGHTED-DILATION-ROOT-MOMENT"
+            "HYP-BINARY-WEIGHTED-DILATION-ROOT-MOMENT",
+            "EXT-HEIMRATH-GRAPH-LOGARITHMIC-DISPLACEMENT"
           ],
           "gaps": [
             "GAP-SPARSE-FIXED-SHIFT-CLASSICAL-HIGH-ENERGY"
           ],
           "statements": [],
           "role": "proof",
-          "explanation": "Written fixed-shift quadratic aggregate proof and exact reciprocal-energy comparison."
+          "explanation": "Written second-pool comparison for fixed shifts and logarithmic shifts of fixed genera, including the exact reciprocal-energy comparison and the open original estimate."
         },
         {
           "path": "arithmetic/sources/khale-dirichlet-zero-free-2210.06457v1.pdf",

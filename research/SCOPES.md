@@ -47620,7 +47620,7 @@ Tracked obligations from the catalogue:
 
 [Uniform sums-of-two-squares pair asymptotics for logarithmic shifts](arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md)
 
-**Exact scope:** Assuming the scoped ZF and G inputs, for every fixed A>0 and integers 1<=|h|<=(log X)^A, the ordinary sums-of-two-squares pair count on X<n<=2X is T_h X/log X with relative error O_A((log X)^(-1/16384)). T_h is the Connors-Keating coefficient. The cumulative estimate up to X has the same uniform error.
+**Exact scope:** Assuming the scoped G input, for every fixed A>0 and integers 1<=|h|<=(log X)^A, the ordinary sums-of-two-squares pair count on X<n<=2X is T_h X/log X with relative error O_A((log X)^(-1/16384)). T_h is the Connors-Keating coefficient. The cumulative estimate up to X has the same uniform error.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -47634,7 +47634,7 @@ Tracked obligations from the catalogue:
 
 [Poisson variance of sums of two squares at the mean-spacing scale](arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md)
 
-**Exact scope:** Assuming the scoped ZF and G inputs, for fixed lambda>0 and integer window length H with HK/sqrt(log X) tending to lambda, the ordinary sums-of-two-squares count has mean tending to lambda, second factorial moment tending to lambda^2 and variance tending to lambda, for a uniform initial integer in [X,2X] or [1,X]. This gives the k=2 raw moment in Gorodetsky-Rodgers Conjecture 1.
+**Exact scope:** Assuming the scoped G input, for fixed lambda>0 and integer window length H with HK/sqrt(log X) tending to lambda, the ordinary sums-of-two-squares count has mean tending to lambda, second factorial moment tending to lambda^2 and variance tending to lambda, for a uniform initial integer in [X,2X] or [1,X]. This gives the k=2 raw moment in Gorodetsky-Rodgers Conjecture 1.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -47662,7 +47662,7 @@ Tracked obligations from the catalogue:
 
 [Fixed consecutive gaps and binary patterns with two prescribed ones for sums of two squares](arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md)
 
-**Exact scope:** Under the scoped ZF and G inputs, for fixed integer offsets u<v and a finite disjoint zero set Z, the binary pattern with ones at u and v and zeros on Z has count asymptotic to T_(v-u) X/log X. Its deficit from the pair count is O_(u,v,Z)(X/(log X)^(3/2)). In particular each fixed consecutive gap h>=1 has count asymptotic to T_h X/log X with positive leading coefficient.
+**Exact scope:** Under the scoped G input, for fixed integer offsets u<v and a finite disjoint zero set Z, the binary pattern with ones at u and v and zeros on Z has count asymptotic to T_(v-u) X/log X. Its deficit from the pair count is O_(u,v,Z)(X/(log X)^(3/2)). In particular each fixed consecutive gap h>=1 has count asymptotic to T_h X/log X with positive leading coefficient.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -48362,7 +48362,7 @@ Tracked obligations from the catalogue:
 
 [Positive-proportion three-norm windows from pair moments](arithmetic/SHIFTED_PRODUCT_AND_CORRELATION_TRANSFER_AUDIT.md)
 
-**Exact scope:** For dyadic starts and windows of length floor(lambda sqrt(log X)/K), a positive lower proportion contain at least three sums of two squares for each fixed lambda>(3+sqrt(3))/6, under the same scoped ZF and G inputs as the CK second factorial moment. For lambda>2 the first moment and unconditional upper sieve suffice. The signed centered triple asymptotic remains open.
+**Exact scope:** For dyadic starts and windows of length floor(lambda sqrt(log X)/K), a positive lower proportion contain at least three sums of two squares for each fixed lambda>(3+sqrt(3))/6, under the same G input as the CK second factorial moment. For lambda>2 the first moment and unconditional upper sieve suffice. The signed centered triple asymptotic remains open.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -75054,9 +75054,9 @@ Tracked obligations from the catalogue:
 
 ### ARITH-HEIMRATH-GENUS-LOGARITHMIC-PAIRS
 
-[Logarithmic-shift pair asymptotic for arbitrary fixed genera under ZF and G](arithmetic/HEIMRATH_CORRELATION_BRIDGES.md)
+[Logarithmic-shift pair asymptotic for arbitrary fixed genera under G](arithmetic/HEIMRATH_CORRELATION_BRIDGES.md)
 
-**Exact scope:** For two fixed genera of arbitrary negative discriminants, including different fields and nonmaximal orders, the unweighted pair count is b(d1)b(d2) X/log X times the normalized mixed singular series, with additive O(X J_12(h)/(log X)^(1+1/(8192 phi(m)))) uniformly in 1<=|h|<=(log X)^A for fixed A, both dyadically and cumulatively. Here m is the fixed modulus 8 times the product of odd bad primes. The proof uses the pinned ZF and G imports.
+**Exact scope:** For two fixed genera of arbitrary negative discriminants, including different fields and nonmaximal orders, the unweighted pair count is b(d1)b(d2) X/log X times the normalized mixed singular series, with additive O(X J_12(h)/(log X)^(1+1/(8192 phi(m)))) uniformly in 1<=|h|<=(log X)^A for fixed A, both dyadically and cumulatively. Here m is the fixed modulus 8 times the product of odd bad primes. The second-pool route uses the pinned G input and classical estimates.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -75064,13 +75064,13 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internally checked application of the retained ZF and G preprints. The explicit dependency on those imports is unchanged. No independent proof of their infinite estimates was undertaken in this campaign.
+**Verification limits:** Internal written deductions. The second-pool pair proof uses the pinned G input and classical estimates.
 
 ### ARITH-HEIMRATH-GENUS-AND-CLASS-POISSON-VARIANCE
 
-[Poisson variance at the mean spacing for every fixed genus and class under ZF and G](arithmetic/HEIMRATH_CORRELATION_BRIDGES.md)
+[Poisson variance at the mean spacing for every fixed genus and class under G](arithmetic/HEIMRATH_CORRELATION_BRIDGES.md)
 
-**Exact scope:** At y N_R(X)/X -> tau>0 with uniformly chosen integer starts up to X, the first two genus and class factorial moments tend to tau and tau^2, so the variance tends to tau. The proof inherits ZF and G through the genus pair asymptotic.
+**Exact scope:** At y N_R(X)/X -> tau>0 with uniformly chosen integer starts up to X, the first two genus and class factorial moments tend to tau and tau^2, so the variance tends to tau. The proof inherits G through the genus pair asymptotic.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -75078,7 +75078,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internally checked application of the retained ZF and G preprints. The explicit dependency on those imports is unchanged. No independent proof of their infinite estimates was undertaken in this campaign.
+**Verification limits:** Internal written deductions. The second-pool pair proof uses the pinned G input and classical estimates.
 
 ### ARITH-HEIMRATH-POINTWISE-CLASS-CORRELATION-TRANSFER
 
@@ -75096,9 +75096,9 @@ Tracked obligations from the catalogue:
 
 ### ARITH-HEIMRATH-FIXED-TWO-POSITIVE-PATTERNS
 
-[Two-positive fixed patterns for arbitrary fixed genera and classes under ZF and G](arithmetic/HEIMRATH_CORRELATION_BRIDGES.md)
+[Two-positive fixed patterns for arbitrary fixed genera and classes under G](arithmetic/HEIMRATH_CORRELATION_BRIDGES.md)
 
-**Exact scope:** With two fixed distinct prescribed positive positions and a finite disjoint set of fixed zero positions, the unweighted pattern count has leading b(d)^2 S_R({u,v}) X/log X when S_R>0. A zero local pair factor precludes the pattern. Applies to every fixed negative discriminant, genus and its classes, and gives fixed consecutive gaps. Uses the pair inputs ZF and G.
+**Exact scope:** With two fixed distinct prescribed positive positions and a finite disjoint set of fixed zero positions, the unweighted pattern count has leading b(d)^2 S_R({u,v}) X/log X when S_R>0. A zero local pair factor precludes the pattern. Applies to every fixed negative discriminant, genus and its classes, and gives fixed consecutive gaps. Uses the pair theorem under G.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -75106,7 +75106,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internally checked application of the retained ZF and G preprints. The explicit dependency on those imports is unchanged. No independent proof of their infinite estimates was undertaken in this campaign.
+**Verification limits:** Internal written deductions. The second-pool pair proof uses the pinned G input and classical estimates.
 
 ### ARITH-HEIMRATH-GROWING-WINDOW-AVERAGES
 
@@ -75236,9 +75236,9 @@ Tracked obligations from the catalogue:
 
 ### ARITH-HEIMRATH-MIXED-FIELD-COVARIANCE
 
-[Exact limiting covariance of mixed quadratic-form counts under ZF and G](arithmetic/HEIMRATH_MIXED_FIELDS.md)
+[Exact limiting covariance of mixed quadratic-form counts under G](arithmetic/HEIMRATH_MIXED_FIELDS.md)
 
-**Exact scope:** On the common sqrt(log x) scale, arbitrary fixed genera or classes and any two bounded half-open intervals I,J have covariance tending to b_ij*|I intersect J|. The constant b_ij is the unconditional shared-value intensity, zero for two different fields. The distinct-shift contribution uses the fixed-genus logarithmic-shift pair theorem under the existing ZF and G imports.
+**Exact scope:** On the common sqrt(log x) scale, arbitrary fixed genera or classes and any two bounded half-open intervals I,J have covariance tending to b_ij*|I intersect J|. The constant b_ij is the unconditional shared-value intensity, zero for two different fields. The distinct-shift contribution uses the fixed-genus logarithmic-shift pair theorem under G and classical estimates.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -75306,9 +75306,9 @@ Tracked obligations from the catalogue:
 
 ### ARITH-HEIMRATH-INVERSE-GAP-MOMENT-ASYMPTOTICS
 
-[Critical and larger inverse-gap moments under ZF and G](arithmetic/HEIMRATH_INVERSE_GAP_MOMENTS.md)
+[Critical and larger inverse-gap moments under G](arithmetic/HEIMRATH_INVERSE_GAP_MOMENTS.md)
 
-**Exact scope:** For any fixed genus or class with reciprocal density s_X, E G_X^(-1)=log s_X+O_d(1). For fixed sigma>1 the scaled inverse moment rho^(sigma-1) E G_X^(-sigma) tends to the explicit series sum_h S_R(h)/h^sigma. A converging subsequential gap law yields the finite-part constant in (7). All leading assertions depend on the pair imports ZF and G.
+**Exact scope:** For any fixed genus or class with reciprocal density s_X, E G_X^(-1)=log s_X+O_d(1). For fixed sigma>1 the scaled inverse moment rho^(sigma-1) E G_X^(-sigma) tends to the explicit series sum_h S_R(h)/h^sigma. A converging subsequential gap law yields the finite-part constant in (7). All leading assertions depend on the pair theorem under G.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -77545,7 +77545,7 @@ Tracked obligations from the catalogue:
 | ARITH-ASYM-UNIFORM-DIVISIBILITY | claim | proved / partial | For allowed b in C12 and c in A3, the count with b dividing m and c dividing l equals F_B(b) G_C(c) times N S_(Bb,Cc;ub,vc)(N)/(ubvc), plus O(N^(1-eta)) after the stated family-power reduction. A forbidden divisor makes the count zero. The estimate is uniform when B,C,u,v,b,c are each at most the specified N^(theta/10), or under a sufficiently small total-product bound. Powers are allowed; finite differences give exact prescribed valuations when every tested product stays in range. Summing N^epsilon_family events consumes that much of the error saving. | [arithmetic/ASYMMETRIC_UNIFORM_COEFFICIENTS.md](arithmetic/ASYMMETRIC_UNIFORM_COEFFICIENTS.md): Divisibility events, equation (6), exact prefactor and finite-difference consequences |
 | ARITH-MIXED-FIELD-GENUS-INVARIANCE | claim | proved / partial | Replacing either fixed form by one in its own genus leaves the mixed numerical-value count unchanged up to relative O(W1 Phi_B1+W2 Phi_B2) on sufficiently large common admissible targets. No genus identification across different discriminants. If both doubled groups are trivial, equality holds at every target. | [arithmetic/PRIMITIVE_NORM_DIFFERENT_FIELDS_CLASS_ERROR.md](arithmetic/PRIMITIVE_NORM_DIFFERENT_FIELDS_CLASS_ERROR.md): MixedFieldGenusInvariance, D.20 |
 | ARITH-COUPLED-MIXED-TWO-LARGE-PRIME-BOUND | claim | proved / partial | At z=N^(1/2-epsilon) and every sufficiently large target N=2 modulo 12, the sifted pairs having a component outside C12 number at most C0*epsilon^(5/4)*N J_12(N)/(log N)^(3/2). C0 is independent of 0<epsilon<1/100 and the onset may depend on epsilon. The same scale is comparable to R_0 V_N(z); square prime pairs and all target valuations are allowed. | [arithmetic/COUPLED_GAUSSIAN_EISENSTEIN_SIEVE.md](arithmetic/COUPLED_GAUSSIAN_EISENSTEIN_SIEVE.md): Theorem CoupledTwoLargePrimes, Sections 3–4 and equations (27)–(39) |
-| ARITH-HEIMRATH-GAUSSIAN-U2 | claim | proved / partial | For d=-4 the existing fixed/logarithmic Gaussian pair asymptotic implies U(2) in Heimrath’s additive density normalization, using the existing ZF and G route and the Gaussian one-point remainder. | [arithmetic/HEIMRATH_CORRELATION_BRIDGES.md](arithmetic/HEIMRATH_CORRELATION_BRIDGES.md): Existing correlations and precise scope, CK row and normalization below the table |
+| ARITH-HEIMRATH-GAUSSIAN-U2 | claim | proved / partial | For d=-4 the existing fixed/logarithmic Gaussian pair asymptotic implies U(2) in Heimrath’s additive density normalization, using the second-pool route under G and the Gaussian one-point remainder. | [arithmetic/HEIMRATH_CORRELATION_BRIDGES.md](arithmetic/HEIMRATH_CORRELATION_BRIDGES.md): Existing correlations and precise scope, CK row and normalization below the table |
 | ARITH-HEIMRATH-CLASS-LOGARITHMIC-PAIRS | claim | proved / partial | The genus pair formula (1), including the explicit uniform additive error, holds with either or both genus indicators replaced by individual classes, for arbitrary fixed negative discriminants including different fields. In particular every class satisfies its U(2) with the genus series under these inputs. | [arithmetic/HEIMRATH_CORRELATION_BRIDGES.md](arithmetic/HEIMRATH_CORRELATION_BRIDGES.md): Statement, mixed class comparison immediately after equation (1) |
 | ARITH-HEIMRATH-SMALL-SPACING-COUNTS | claim | proved / partial | For any fixed genus or class and tau>0, empirical normalized next-gap probability up to tau lies in [tau-C_d tau^2,tau] in liminf/limsup. The pair theorem and prime-square triple upper bound yield the genus inequality; Bernays gives the deletion bound for classes. | [arithmetic/HEIMRATH_CORRELATION_BRIDGES.md](arithmetic/HEIMRATH_CORRELATION_BRIDGES.md): A small-window bound for nearest-neighbour gaps, equation (8) |
 | ARITH-MS-FLAGSHIP-THM-C12 | claim | proved / partial | Explicit C12+C12 unrestricted ordered numerical-pair asymptotic A12J12(N)N/log(N)^(3/2), positive target factor and logarithmic remainder on N=2 mod12; other classes vanish. | [../results/pointwise-binary-splitting-semigroups/theorems.tex](../results/pointwise-binary-splitting-semigroups/theorems.tex): thm:c12 |
@@ -78071,7 +78071,7 @@ Tracked obligations from the catalogue:
 - **ARITH-ERDOS675-SUMS-TWO-SQUARES-TRANSLATION** (mathematical; open): For every N, there exists t>=1 preserving membership and nonmembership in E for 1<=a<=N. Existential prime partitions, positive local densities and Pell examples leave this fixed-set target open. Every return satisfies the stretched-exponential lower bound. A two-squareclass Pell curve with a square at one of offsets 1,4,9 cannot uniformly certify the initial block through 9 when it has an integer seed preserving those positives.
 - **HYP-ERDOS675-PRESCRIBED-NORM-TUPLES** (mathematical; open): OPEN: for A_N=E intersect[1,N], M_N=4*lcm(1,...,N)^2 and Q_N(U)=product_(a in A_N)(1+(M_N/a)U), prove for every N that some positive integer u has Q_N(u) in E. Pairwise coprimality makes this equivalent to all prescribed positive positions in that progression being represented. It is not implied by local admissibility.
 - **GAP-ERDOS675-HR-NUMERICAL-CHOICE** (verification; open): The exact numerical R_r formula quoted in the retained Price proof is attributed there to Halberstam-Richert1974 Theorem10.11, printedpp310-311. The original book pages were not inspected in this audit. This is a source-verification limitation, not a required premise of the independently reconstructed qualitative theorem.
-- **GAP-SPARSE-FIXED-SHIFT-CLASSICAL-HIGH-ENERGY** (mathematical; open): Prove C.2 for the original unrestricted actual centered-model coefficients on Z<|t|<=T0=x*polylog(x), uniformly over residue pieces and retained Mellin translations after the fixed logarithmic partition costs. A second-prime-pool aggregate route now suffices for fixed-shift quadratic indicators under G and classical estimates. The unrestricted coefficient estimate, general fixed-shift replacement, and target-sized reflected conductors remain separate.
+- **GAP-SPARSE-FIXED-SHIFT-CLASSICAL-HIGH-ENERGY** (mathematical; open): Prove C.2 for the original unrestricted actual centered-model coefficients on Z<|t|<=T0=x*polylog(x), uniformly over residue pieces and retained Mellin translations after the fixed logarithmic partition costs. A second-prime-pool aggregate route now suffices for fixed quadratic genera at logarithmic shifts under G and classical estimates. The unrestricted coefficient estimate, general fixed-shift replacement, and target-sized reflected conductors remain separate.
 - **GAP-ARITH-CK-AVERAGED-CENTERED-TRIPLES** (mathematical; open): With xi_X=b-D_X from CK.7 at the fixed outer scale and H=floor(lambda sqrt(log X)/K), prove sum_{1<=u<v<H}(H-v) sum_{X<n<=2X} xi_X(n)xi_X(n+u)xi_X(n+v)=o_lambda(X). Under the pair inputs this is equivalent to the third factorial limit. Equivalently prove the restricted integral criterion (7). The clean local anchor weights cancel by (13), while the grouped quadratic statistic with actual centered endpoint values still requires joint cancellation. The bounded Palm discrepancy (14) has its record-measurable part controlled by (15), and the iterated second-order estimate in (22) suffices for the triple. On the split progression the model and mixed terms have relative estimates (23)-(24), and (25) handles logarithmic moduli. The pointwise two-actual comparison for subexponential moduli remains open. The averaged absolute estimate (27) holds over product moduli at divisibility at a tested endpoint. Affine edge weights admit pathwise CRT replacement, but growing-order congruence collisions obstruct a uniform independent product bound. The raw exclusive laws and masks separate after fixing shared labels and averaging the union. The affine signed root bound holds for bounded total external labels and low external rank, while the untruncated many-bank operator fails by (37). The affine comparison for small external moduli with bounded labels follows by (38)-(40), including coarse interval cancellation of the multiplicative-dilation statistic. Absolute Fourier summation still loses after clipping by (41). The sector (42) has signed cancellation with bounded anchor entropy and crossing rank. The signed clipped many-bank comparison and fine-scale four-centered variance saving remain open.
 - **GAP-ARITH-PRIME-DISCRIMINANT-GAP-TIGHTNESS** (mathematical; open): For each fixed class 3 or 7 mod 8, fix any one theta with 0<theta<2/19 and epsilon>0. For p uniformly sampled from the primes up to X in that class, prove that the probability of an eligible gap in (X^theta,C_epsilon X^(3+epsilon)] tends to zero, where C_epsilon is supplied by the uniform polynomial bound. For every such fixed choice this condition is equivalent to full total variation convergence.
 - **GAP-ARITH-EISENSTEIN-ROUGH-PAIR-MODULUS-POINTWISE** (mathematical; open): For all sufficiently large N=2 mod 6, establish a positive value-normalized rough signed certificate R_N-2L_N+2V_N. The signed complementary rule has positive limiting margin at eta=1/5 and theta=0.592 or 3/5, requiring opposite one-sided estimates for the two pair bands. The square-root rule has positive limiting margin at eta=0.220, with a stronger rough-shell lower-count requirement. Both require uniform control of errors within the corresponding shape margin.
@@ -78239,7 +78239,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-POLYNOMIAL-TWO-CYCLE-PAIR-PURE-NORMALIZATION** (verification; open): Audit Y1-Y5:unequal four-core completeness; all support mismatches includingO/B inverse exchange; periodic word rigidity; role reattachments; distance complements; canonical normalization; pure braid bookkeeping; aligned pure lift anchors; literal centralizer conversion; exact sizes and3+1 primary input. Current audit/replay is internal only.
 - **VERIFY-ARITH-POLYNOMIAL-TWO-HEAVY-FIRST-DEFICIT** (verification; open): Audit Z1-Z5:hub cut-side invariance and gathering, outside creation, exclusive-buffer deletion, both leaf transfer colors, three-edge/capacity graph proof, cycle-role selection, Lj+1 pure component rotation, primary labeled poles/zeros/nonresonance and collision removal, cabling residual centralizer, phase correction, pure-marking stabilizers and exact factorial counts. Current audit/replay is internal only.
 - **GAP-HEIMRATH-U-ALL-ORDERS** (mathematical; open): For every fixed negative discriminant, its genus R, each fixed k>=3 and C0>0, max |rho_k/rho^k-S_R| over distinct shifts in (0,C0 sqrt(log x)] tends to zero.
-- **GAP-HEIMRATH-U2-ALL-GENERA** (mathematical; proved / discharged): For each fixed negative discriminant and genus, U(2) is absolute o(1) for rho_2(h;x)/rho^2-S_R(h), uniformly in distinct shifts in (0,C0 sqrt(log x)] for each fixed C0. The available proof uses ZF and G.
+- **GAP-HEIMRATH-U2-ALL-GENERA** (mathematical; proved / discharged): For each fixed negative discriminant and genus, U(2) is absolute o(1) for rho_2(h;x)/rho^2-S_R(h), uniformly in distinct shifts in (0,C0 sqrt(log x)] for each fixed C0. The available proof uses G and classical estimates.
 - **GAP-HEIMRATH-AVERAGED-ALL-ORDERS** (mathematical; open): For every fixed d, genus, positive window length and fixed k>=2, the single span-weighted average in (7) tends to zero; only net signed cancellation is required.
 - **GAP-HEIMRATH-GAUSSIAN-THIRD-FACTORIAL** (mathematical; open): For each fixed tau>0 the average third falling factorial at the Gaussian mean spacing tends to tau^3. The existing all-centered triangular sum is sufficient and necessary with the lower moments already proved along the ZF and G route.
 - **GAP-HEIMRATH-GAUSSIAN-AVERAGED-ALL-ORDERS** (mathematical; open): For d=-4 and every fixed tau>0 and order k>=3 the signed mean-spacing window average of actual minus local k-point terms in (7) is o(1). Orders one and two are handled by the existing CK route.
@@ -78310,7 +78310,7 @@ Tracked obligations from the catalogue:
 - **GAP-ZETA-SIXTH-MOMENT-AVERAGED-REMAINDER — mathematical; open.** [Prove the actual AFE-weighted signed averaged d3 remainder SM.15 with its full residue main, including all bank profiles and dyadic scales. Existing arbitrary fixed-log graph bounds, density-only rare-bank errors and a power-prime reparameterization do not establish it.](arithmetic/SIXTH_ZETA_MOMENT_AVERAGED_DIVISOR_REMAINDER.md)
 - **ARITH-SQUARED-HECKE-FIXED-SHIFT — mathematical; open.** [Prove the prescribed-shift-one squared-Delta asymptotic. The constant, unconditional signed-divisor truncation and exact large-divisor remainder reduction are written; the combined signed remainder remains open. The weighted marked comparison only handles bounded invariant self-case factors under G and ideal inputs. Full unbounded arithmetic tails and automorphic frequency control are separate obligations.](arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md)
 - **ARITH-ERDOS675-SUMS-TWO-SQUARES-TRANSLATION — mathematical; open.** [For every N, there exists t>=1 preserving membership and nonmembership in E for 1<=a<=N. Existential prime partitions, positive local densities and Pell examples leave this fixed-set target open. Every return satisfies the stretched-exponential lower bound. A two-squareclass Pell curve with a square at one of offsets 1,4,9 cannot uniformly certify the initial block through 9 when it has an integer seed preserving those positives.](arithmetic/ERDOS_675_TRANSLATION_PATTERNS.md)
-- **GAP-SPARSE-FIXED-SHIFT-CLASSICAL-HIGH-ENERGY — mathematical; open.** [Prove C.2 for the original unrestricted actual centered-model coefficients on Z<\|t\|<=T0=x*polylog(x), uniformly over residue pieces and retained Mellin translations after the fixed logarithmic partition costs. A second-prime-pool aggregate route now suffices for fixed-shift quadratic indicators under G and classical estimates. The unrestricted coefficient estimate, general fixed-shift replacement, and target-sized reflected conductors remain separate.](arithmetic/SPARSE_ARITHMETIC_MODEL_COMPARISON.md)
+- **GAP-SPARSE-FIXED-SHIFT-CLASSICAL-HIGH-ENERGY — mathematical; open.** [Prove C.2 for the original unrestricted actual centered-model coefficients on Z<\|t\|<=T0=x*polylog(x), uniformly over residue pieces and retained Mellin translations after the fixed logarithmic partition costs. A second-prime-pool aggregate route now suffices for fixed quadratic genera at logarithmic shifts under G and classical estimates. The unrestricted coefficient estimate, general fixed-shift replacement, and target-sized reflected conductors remain separate.](arithmetic/SPARSE_ARITHMETIC_MODEL_COMPARISON.md)
 - **GAP-ARITH-CK-AVERAGED-CENTERED-TRIPLES — mathematical; open.** [With xi_X=b-D_X from CK.7 at the fixed outer scale and H=floor(lambda sqrt(log X)/K), prove sum_{1<=u<v<H}(H-v) sum_{X<n<=2X} xi_X(n)xi_X(n+u)xi_X(n+v)=o_lambda(X). Under the pair inputs this is equivalent to the third factorial limit. Equivalently prove the restricted integral criterion (7). The clean local anchor weights cancel by (13), while the grouped quadratic statistic with actual centered endpoint values still requires joint cancellation. The bounded Palm discrepancy (14) has its record-measurable part controlled by (15), and the iterated second-order estimate in (22) suffices for the triple. On the split progression the model and mixed terms have relative estimates (23)-(24), and (25) handles logarithmic moduli. The pointwise two-actual comparison for subexponential moduli remains open. The averaged absolute estimate (27) holds over product moduli at divisibility at a tested endpoint. Affine edge weights admit pathwise CRT replacement, but growing-order congruence collisions obstruct a uniform independent product bound. The raw exclusive laws and masks separate after fixing shared labels and averaging the union. The affine signed root bound holds for bounded total external labels and low external rank, while the untruncated many-bank operator fails by (37). The affine comparison for small external moduli with bounded labels follows by (38)-(40), including coarse interval cancellation of the multiplicative-dilation statistic. Absolute Fourier summation still loses after clipping by (41). The sector (42) has signed cancellation with bounded anchor entropy and crossing rank. The signed clipped many-bank comparison and fine-scale four-centered variance saving remain open.](arithmetic/AVERAGED_GAUSSIAN_NORM_TRIPLES.md)
 - **GAP-ARITH-EISENSTEIN-ROUGH-PAIR-MODULUS-POINTWISE — mathematical; open.** [For all sufficiently large N=2 mod 6, establish a positive value-normalized rough signed certificate R_N-2L_N+2V_N. The signed complementary rule has positive limiting margin at eta=1/5 and theta=0.592 or 3/5, requiring opposite one-sided estimates for the two pair bands. The square-root rule has positive limiting margin at eta=0.220, with a stronger rough-shell lower-count requirement. Both require uniform control of errors within the corresponding shape margin.](arithmetic/EISENSTEIN_DIVISOR_MODULUS.md)
 - **GAP-ARITH-EISENSTEIN-ROUGH-PROPER-DIVISOR-POINTWISE — mathematical; open.** [At eta=1/5 and N=2 mod 6, establish for all sufficiently large N a positive value-normalized margin R_N minus the proper-divisor incidence count in (5), via a rough-shell lower bound and one-sided distribution for the mark in its small-prime and switched cofactor ranges. The full-factor comparison proves a positive margin off O_A(X/log^A X) exceptions. The raw lattice composite share exceeds one half there, so the pointwise route requires normalization.](arithmetic/EISENSTEIN_ROUGH_FACTOR_DISTRIBUTION.md)
