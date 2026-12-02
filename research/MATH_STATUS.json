@@ -12261,6 +12261,27 @@
           ]
         },
         {
+          "id": "PIS-THREE-CELL-SIGNED-CONTACT-SHARED-WINNER-RESIDUAL",
+          "title": "One shared Hermite residual energy for stationary winner inequalities",
+          "scope": "For an ordinary balanced planar partition obeying the winner equations, every shifted absolute and transfer score head obeys a squared cone-distance bound governed by its common residual spectrum. Pair contrasts share the corresponding Parseval budgets. At r=3/4 the proved anchor at r^2=9/16 constrains the score residual, and the absolute and transfer spectra also share the exact slope identity. Floating-point screening on 5643 representative boxes found no stationarity exclusion.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "plurality-stability/three_cell_signed_contact_residual_search.py",
+            "plurality-stability/three_cell_signed_contact_stationary_numeric.py",
+            "plurality-stability/three_cell_signed_contact_residual_experiment.json"
+          ],
+          "proof_type": "Written analytic proof with a separate floating-point experiment",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The analytic winner-energy inequalities have a written proof. The two full-frontier scans and targeted higher-resolution follow-up are numerical and supply no certified exclusion."
+        },
+        {
           "id": "PIS-THREE-CELL-SIGNED-NORMAL-STRIP-SUPPORT-BOUND",
           "title": "A directed normal-strip price bound on the signed-regret scale",
           "scope": "For the planar signed contact support at r=3/4, a positive weighted score floor on each reference sector bounds its small competitor switching charge quadratically in the residual competitor advantage. Directed shared-feature cancellation, switch-plane bounds and selective panel refinement give a replayable lower bound. The numerical probe illustrates regret-scale evaluation and supplies no positivity certificate.",
@@ -346632,7 +346653,7 @@
         "id": "GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY",
         "kind": "gap",
         "title": "Signed finite Hermite comparison for distant three-cell right contacts",
-        "scope": "Cover ordinary balanced planar right-contact candidates away from the simplex orbit. The signed degree-two test at rho=3/4 has a directed local gap, and an actual right contact through 3/4 must have E and M greater than 61/200. Exact transport moment constraints are available. The far degree-two or multi-cutoff comparison remains unresolved. Exact disagreement and shared lower and upper anchor budgets reduce the scalar spectrum constraints to a common integer-interpolated mean window. Actual spatial realizability and global exclusion remain open. At 3/4 a directed executable moment cover excludes 68 boxes and retains 888 unresolved frontier boxes in its first recorded run. The signed local argument now applies on the explicit aligned-regret radius 2^-362. The adaptive search and cached support replay certify four shallow priced exclusions with exact ambient volume 1/16. The retained root cover has 665 excluded and 799 unresolved boxes. The improved explicit local radius is 1/6400000000 in aligned first-moment regret. A factored centroid and conditional covariance replay now excludes 1040558279/1073741824 of the original ambient moment box and retains a nonempty frontier. Linked score integration and normal-strip bounds control the kernel correction at the signed-regret scale for small head perturbations. Sharp projected moment bounds now raise the exact ambient exclusion to 523891775/536870912; the D3 representative frontier has 5643 boxes. An open set in that frontier is realizable by balanced partitions, so the remaining exclusion needs contact-specific information.",
+        "scope": "Cover ordinary balanced planar right-contact candidates away from the simplex orbit. The signed degree-two test at rho=3/4 has a directed local gap, and an actual right contact through 3/4 must have E and M greater than 61/200. Exact transport moment constraints are available. The far degree-two or multi-cutoff comparison remains unresolved. Exact disagreement and shared lower and upper anchor budgets reduce the scalar spectrum constraints to a common integer-interpolated mean window. Actual spatial realizability and global exclusion remain open. At 3/4 a directed executable moment cover excludes 68 boxes and retains 888 unresolved frontier boxes in its first recorded run. The signed local argument now applies on the explicit aligned-regret radius 2^-362. The adaptive search and cached support replay certify four shallow priced exclusions with exact ambient volume 1/16. The retained root cover has 665 excluded and 799 unresolved boxes. The improved explicit local radius is 1/6400000000 in aligned first-moment regret. A factored centroid and conditional covariance replay now excludes 1040558279/1073741824 of the original ambient moment box and retains a nonempty frontier. Linked score integration and normal-strip bounds control the kernel correction at the signed-regret scale for small head perturbations. Sharp projected moment bounds now raise the exact ambient exclusion to 523891775/536870912; the D3 representative frontier has 5643 boxes. An open set in that frontier is realizable by balanced partitions, so the remaining exclusion needs contact-specific information. Shifted shared winner-energy, pair residual, and joint transport tests were implemented and screened on all 5643 symmetry-reduced boxes at r=3/4. The range scan and targeted refinement produce zero positive stationarity margins; the certified frontier is unchanged.",
         "status": "open",
         "topic": "moments",
         "origin": "internal",
@@ -346682,7 +346703,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-            "sha256": "944a059fdef82ace1518b2b057ac418888ebf956e6dd6b589a7ef1714b4340b9",
+            "sha256": "098a07aa58035ecec84589ed6d1a855dc2e990b38c5458270368baf72b85269d",
             "locator": "Factored geometric subdivision and regret-scale pricing"
           },
           {
@@ -346692,13 +346713,18 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-            "sha256": "944a059fdef82ace1518b2b057ac418888ebf956e6dd6b589a7ef1714b4340b9",
+            "sha256": "098a07aa58035ecec84589ed6d1a855dc2e990b38c5458270368baf72b85269d",
             "locator": "Centroid-conditioned projected second moments; Joint quadratic support and symmetry; Projected replay and remaining obstruction"
           },
           {
             "path": "plurality-stability/three_cell_signed_contact_projection_verification.json",
             "sha256": "de9c4a06651b71fd20e01e5962b7093a9b4259c4061c750f7225fc41d2fbaeb4",
             "locator": "Checked projected moment masks on the depth-eleven geometric cover"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
+            "sha256": "098a07aa58035ecec84589ed6d1a855dc2e990b38c5458270368baf72b85269d",
+            "locator": "A shared residual budget for stationary winners; Numerical test on the representative frontier"
           }
         ],
         "next_action": "Use the factored surviving slices for targeted priced optimization. The shape constraints and regret-scale support estimates still need a signed lower bound on every survivor at the target."
@@ -556219,7 +556245,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "944a059fdef82ace1518b2b057ac418888ebf956e6dd6b589a7ef1714b4340b9",
+          "sha256": "098a07aa58035ecec84589ed6d1a855dc2e990b38c5458270368baf72b85269d",
           "locator": "Directed centroid and covariance conditions; Factored subdivision and replay"
         }
       },
@@ -556235,7 +556261,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "944a059fdef82ace1518b2b057ac418888ebf956e6dd6b589a7ef1714b4340b9",
+          "sha256": "098a07aa58035ecec84589ed6d1a855dc2e990b38c5458270368baf72b85269d",
           "locator": "Priced support at the regret scale"
         }
       },
@@ -556299,8 +556325,25 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "944a059fdef82ace1518b2b057ac418888ebf956e6dd6b589a7ef1714b4340b9",
+          "sha256": "098a07aa58035ecec84589ed6d1a855dc2e990b38c5458270368baf72b85269d",
           "locator": "Centroid-conditioned projected second moments; Joint quadratic support and symmetry; Projected replay and remaining obstruction"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-SIGNED-CONTACT-SHARED-WINNER-RESIDUAL",
+        "premises": [
+          "PIS-THREE-CELL-SIGNED-CONTACT-PROJECTED-PARTIAL-COVER",
+          "PIS-THREE-CELL-BALANCED-MAXIMIZER-QUOTA-ENDPOINT-PRICE-BOUNDS",
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1731-2500",
+          "PIS-GAUSSIAN-MAXIMIZER-STREAM-HERMITE-CONSTRAINTS"
+        ],
+        "conclusion": "PIS-THREE-CELL-SIGNED-CONTACT-SHARED-WINNER-RESIDUAL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
+          "sha256": "098a07aa58035ecec84589ed6d1a855dc2e990b38c5458270368baf72b85269d",
+          "locator": "A shared residual budget for stationary winners; Numerical test on the representative frontier"
         }
       }
     ],
@@ -893339,19 +893382,24 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "944a059fdef82ace1518b2b057ac418888ebf956e6dd6b589a7ef1714b4340b9",
+          "sha256": "098a07aa58035ecec84589ed6d1a855dc2e990b38c5458270368baf72b85269d",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-SIGNED-CONTACT-GEOMETRIC-PARTIAL-COVER",
             "PIS-THREE-CELL-SIGNED-NORMAL-STRIP-SUPPORT-BOUND",
-            "PIS-THREE-CELL-SIGNED-CONTACT-PROJECTED-PARTIAL-COVER"
+            "PIS-THREE-CELL-SIGNED-CONTACT-PROJECTED-PARTIAL-COVER",
+            "PIS-THREE-CELL-SIGNED-CONTACT-SHARED-WINNER-RESIDUAL"
           ],
           "dependencies": [
             "PIS-THREE-CELL-SIGNED-CONTACT-ADAPTIVE-PARTIAL-COVER",
             "PIS-THREE-CELL-RIGHT-CONTACT-PURITY-FLOOR-THROUGH-THREE-QUARTERS",
             "PIS-EQUAL-GAUSSIAN-PARTITION-STABILITY",
             "PIS-THREE-CELL-SIGNED-CONTACT-NORMALIZED-LOCAL-AT-THREE-QUARTERS",
-            "PIS-THREE-CELL-SIMPLEX-SCORE-CORRELATION-RATE"
+            "PIS-THREE-CELL-SIMPLEX-SCORE-CORRELATION-RATE",
+            "PIS-THREE-CELL-SIGNED-CONTACT-PROJECTED-PARTIAL-COVER",
+            "PIS-THREE-CELL-BALANCED-MAXIMIZER-QUOTA-ENDPOINT-PRICE-BOUNDS",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1731-2500",
+            "PIS-GAUSSIAN-MAXIMIZER-STREAM-HERMITE-CONSTRAINTS"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY",
@@ -893374,6 +893422,12 @@
               "locator": "Centroid-conditioned projected second moments; Joint quadratic support and symmetry; Projected replay and remaining obstruction",
               "nodes": [
                 "PIS-THREE-CELL-SIGNED-CONTACT-PROJECTED-PARTIAL-COVER"
+              ]
+            },
+            {
+              "locator": "A shared residual budget for stationary winners; Numerical test on the representative frontier",
+              "nodes": [
+                "PIS-THREE-CELL-SIGNED-CONTACT-SHARED-WINNER-RESIDUAL"
               ]
             }
           ],
@@ -893565,6 +893619,63 @@
           ],
           "statements": [],
           "explanation": "Directed projected moment refinement and distinct representative-wedge accounting."
+        },
+        {
+          "path": "plurality-stability/three_cell_signed_contact_residual_search.py",
+          "sha256": "93bcbed1f084ca879ff1891d39d26ab8ae7861314a14841028aa708b0ec97429",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-SHARED-WINNER-RESIDUAL"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-PROJECTED-PARTIAL-COVER",
+            "PIS-THREE-CELL-BALANCED-MAXIMIZER-QUOTA-ENDPOINT-PRICE-BOUNDS",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1731-2500",
+            "PIS-GAUSSIAN-MAXIMIZER-STREAM-HERMITE-CONSTRAINTS"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY"
+          ],
+          "statements": [],
+          "explanation": "Floating-point stationary-winner and residual-energy experiment with no certified exclusions."
+        },
+        {
+          "path": "plurality-stability/three_cell_signed_contact_stationary_numeric.py",
+          "sha256": "7eae0ae42cebd0f68c5c91fdc35dba1c492502333ecbee523d281699dc9d621c",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-SHARED-WINNER-RESIDUAL"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-PROJECTED-PARTIAL-COVER",
+            "PIS-THREE-CELL-BALANCED-MAXIMIZER-QUOTA-ENDPOINT-PRICE-BOUNDS",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1731-2500",
+            "PIS-GAUSSIAN-MAXIMIZER-STREAM-HERMITE-CONSTRAINTS"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY"
+          ],
+          "statements": [],
+          "explanation": "Floating-point stationary-winner and residual-energy experiment with no certified exclusions."
+        },
+        {
+          "path": "plurality-stability/three_cell_signed_contact_residual_experiment.json",
+          "sha256": "44b014d05908b21a3174288873b059323b1a0c2b608edda3853c73f33a8f45f9",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-SHARED-WINNER-RESIDUAL"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-PROJECTED-PARTIAL-COVER",
+            "PIS-THREE-CELL-BALANCED-MAXIMIZER-QUOTA-ENDPOINT-PRICE-BOUNDS",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1731-2500",
+            "PIS-GAUSSIAN-MAXIMIZER-STREAM-HERMITE-CONSTRAINTS"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY"
+          ],
+          "statements": [],
+          "explanation": "Floating-point stationary-winner and residual-energy experiment with no certified exclusions."
         }
       ]
     },

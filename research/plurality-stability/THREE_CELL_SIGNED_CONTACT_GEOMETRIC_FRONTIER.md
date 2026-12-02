@@ -356,3 +356,139 @@ limit to 48 to repeat the constraint-generation probe. The generation
 and replay used Python 3.12.3, python-flint 0.9.0, NumPy 1.26.4,
 and SciPy 1.14.1. The proof of each retained exclusion uses
 directed arithmetic and does not depend on floating optimization.
+
+## A shared residual budget for stationary winners
+
+Let \(f=1_A\), \(t=1_T\) and \(P=\Pi_{\le2}\). For either
+\(u=f\) or \(u=f-t\), put \(F=(I-P)u\), \(R=T_r F\), and
+\[
+ H=T_r f-R-\beta .
+\]
+Thus \(H=T_r P f-\beta\) in the absolute formulation, and
+\(H=T_r t+T_rP(f-t)-\beta\) in the transfer formulation. The
+prices \(\beta\) are the centered stationary prices. Write \(K_i\)
+for the cone of score vectors whose \(i\)-th coordinate is largest.
+For the actual label \(i\) at \(x\), stationarity gives
+\(H(x)+R(x)\in K_i\). Consequently for every real \(\lambda\),
+\[
+ \int\operatorname{dist}^2\bigl(H(x)+\lambda F(x),K_{A(x)}\bigr)\,d\gamma(x)
+ \le \|R-\lambda F\|_2^2
+ =E-2\lambda B+\lambda^2 M,                                  \tag{RW}
+\]
+where \(M=\|F\|_2^2\), \(B=\langle F,R\rangle\), and
+\(E=\|R\|_2^2\). On a proposed label \(i\), the value of \(F\) is
+\(\mathbf e_i-Pf\) or \(\mathbf e_i-t-P(f-t)\). The left side is
+therefore linear in the assignment at a fixed head and prices.
+If the two competitor gaps are \(a\ge b\), its pointwise cost is
+\[
+ \begin{cases}
+ 0,&a\le0,\\
+ a^2/2,&a>0,\ b\le a/2,\\
+ 2(a^2+b^2-ab)/3,&a>0,\ b>a/2.
+ \end{cases}
+\]
+Indeed the smallest correction in the single-active case splits the
+gap equally between the candidate and the larger competitor. In
+the two-active case the corrected scores are all their original
+mean. The cone distance is nondecreasing in each gap because
+increasing either gap shrinks the feasible correction set.
+
+All shifts share \(M,B,E\). In particular \(\lambda=r^3/2\) gives
+\(\|R-\lambda F\|_2^2\le r^6 M/4\) by the tail spectrum, and
+\(E\) itself is the residual energy at \(r^2\). At \(r=3/4\),
+\(r^2=9/16\) is in the proved simplex interval. The absolute and
+transfer bounds are respectively
+\[
+ E_f\le S_{r^2}(T)-1/3-r^2W_1(f)-r^4W_2(f),\qquad
+ E_{f-t}\le 2L_{r^2}-r^2W_1(f-t)-r^4W_2(f-t).
+\]
+The transfer inequality follows from
+\(S_a(f-t)=S_a(A)-S_a(T)+2L_a\) at \(a=r^2\).
+The same identity, its correlation derivative, and the known
+degree-one and degree-two reference coefficients link the
+absolute and transfer energies in the linear program. The
+tails after the explicit spectral degrees each retain their
+total mass, energy at \(r\), energy at \(r^2\), and scaled slope.
+Their coefficients obey the corresponding scalar kernel bounds
+for every omitted degree.
+
+There are separate rank-one constraints for the same winner
+condition. For labels \(i,j\), charge the squared positive
+unpriced gap on \(A_i\) and the squared positive reverse gap on
+\(A_j\), after the shift and with the estimated prices.
+This is at most \(\|(R_i-R_j)-\lambda(F_i-F_j)\|_2^2\).
+The spectral cap is
+\[
+ \max\{\lambda^2,(r^3-\lambda)^2\}\|F_i-F_j\|_2^2 .
+\]
+For \(u=f\), the unprojected contrast has squared norm \(2/3\).
+For \(u=f-t\), that norm is the integral of the squared difference
+between the assigned and reference label contrasts, an exact
+linear assignment feature. Subtract the retained contrast norm
+using its quadratic tangents. The price-free versions of these
+bounds move the price vector or contrast to the residual.
+Orthogonality to constants adds only its squared norm to the
+energy budget. The main test includes both formulations, the
+two contrast shifts \(0,r^3/2\), and the previous transport
+identities with a shared tail Schur bound. None of these rows
+requires connected cells or a differentiable interface.
+
+[Stationary winner prices](THREE_CELL_SIGNED_CONTACT_GLOBAL_SOLVER.md#the-moment-domain) ·
+[Transport identities](GAUSSIAN_MEASURE_PRESERVING_HERMITE_VARIATIONS.md) ·
+[Assignment LP](three_cell_signed_contact_residual_search.py) ·
+[Transport and pair rows](three_cell_signed_contact_stationary_numeric.py)
+
+
+### Numerical test on the representative frontier
+
+The scan uses the retained 5,643-box symmetry-reduced input.
+Every solve permits a common signed slack in the winner rows,
+so a strictly positive minimum is a candidate stationarity
+exclusion. An infeasible base model is recorded separately.
+The mean model evaluates the integrated features at the
+midpoints of their panel-average enclosures. The range model
+allows the features to vary over the whole panel and uses their
+lower and upper ranges. Both are floating-point models and
+normalize away the disk tail of mass \(e^{-32}\).
+
+| Numerical model | Boxes tested | Base infeasible | Winner or transport exclusions | Survive | Unresolved LP |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| \(12\times12\) means | 5,643 | 5,593 | 0 | 31 | 19 |
+| \(12\times12\) ranges, two price subdivisions | 5,643 | 6 | 0 | 5,632 | 5 |
+| \(20\times20\) targeted range replay, three price subdivisions | 35 | 6 | 0 | 29 | 0 |
+
+The targeted run retests the six base failures, the five unresolved
+range cases, and the 24 solved range cases closest to a positive
+margin. The largest solved range margin was about \(-2.05\cdot
+10^{-5}\) in both runs. The large change in base infeasibility
+between the mean and range models makes the mean counts unsuitable
+as evidence of exclusion. The simplex sanity check returned a
+nonpositive margin with each set of stationarity rows. HiGHS
+presolve was disabled after the default settings reported that
+known feasible control as infeasible.
+
+    .venv/bin/python research/plurality-stability/check_three_cell_signed_contact_projection.py \
+      --verify research/plurality-stability/three_cell_signed_contact_projection_verification.json \
+      --materialize /tmp/contact-resume.json --d3
+
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python \
+      research/plurality-stability/three_cell_signed_contact_residual_search.py \
+      --resume /tmp/contact-resume.json --mode range --price-splits 2 --workers 8 \
+      --output /tmp/contact-residual-ranges.json
+
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python \
+      research/plurality-stability/three_cell_signed_contact_residual_search.py \
+      --resume /tmp/contact-resume.json --mode range --radial 20 --angular 20 \
+      --price-splits 3 --workers 8 --probe /tmp/contact-residual-ranges.json
+
+Use the default mean model and six workers for the first row.
+The experiment used Python 3.12.3, python-flint 0.9.0,
+NumPy 1.26.4 and SciPy 1.14.1. No positive stationarity margin
+justified converting this experiment into a directed certificate.
+The shared scalar spectra still allow independent minimizing
+residual corrections on different panels and labels. A coupled
+panel model would retain the vectors \(\int_{P\cap A_i} R\) and
+use the single energy bound on the sum of their squared norms
+divided by their label masses, along with orthogonality to the
+entire retained Hermite head.
+[Numerical run record](three_cell_signed_contact_residual_experiment.json)

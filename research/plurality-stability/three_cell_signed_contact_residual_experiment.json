@@ -1,0 +1,117 @@
+{
+  "scope": "Floating-point screening of actual-winner residual energy and Hermite transport at r=3/4.",
+  "versions": {
+    "python": "3.12.3",
+    "python-flint": "0.9.0",
+    "numpy": "1.26.4",
+    "scipy": "1.14.1"
+  },
+  "sources": {
+    "three_cell_signed_contact_residual_search.py": "93bcbed1f084ca879ff1891d39d26ab8ae7861314a14841028aa708b0ec97429",
+    "three_cell_signed_contact_stationary_numeric.py": "7eae0ae42cebd0f68c5c91fdc35dba1c492502333ecbee523d281699dc9d621c",
+    "three_cell_signed_contact_projection_verification.json": "de9c4a06651b71fd20e01e5962b7093a9b4259c4061c750f7225fc41d2fbaeb4"
+  },
+  "stationarity_exclusions": 0,
+  "certified_frontier": 5643,
+  "runs": {
+    "panel_means": {
+      "scope": "floating-point screening only",
+      "total": 5643,
+      "tested": 5643,
+      "counts": {
+        "base": 5593,
+        "survives": 31,
+        "unresolved": 19
+      },
+      "solves": 5643,
+      "winner_margin_range": [
+        -0.0014877356716585055,
+        -0.0001413839072547788
+      ],
+      "transport_max": {
+        "transport-trace": -3.6473412044651994,
+        "transport-directional": -2.036708020413209,
+        "transport-first": -0.26475521654414375,
+        "transport-coupled": -2.63124802426307,
+        "transport-angular-mp6": -8.632980067640599
+      },
+      "resume_sha256": "a34c711f7dfb5518e0219bdecf0eb510e9aa82ce3ae9d28ac594287f74859595",
+      "mode": "mean",
+      "grid": [
+        12,
+        12,
+        8
+      ],
+      "degree": 12,
+      "price_splits": 1,
+      "winner": "shifted",
+      "pair_budget": true
+    },
+    "panel_ranges": {
+      "scope": "floating-point screening only",
+      "total": 5643,
+      "tested": 5643,
+      "counts": {
+        "survives": 5632,
+        "unresolved": 5,
+        "base": 6
+      },
+      "solves": 11279,
+      "winner_margin_range": [
+        -0.014144165278210205,
+        -2.0527060789751662e-05
+      ],
+      "transport_max": {
+        "transport-trace": -3.6473412044651994,
+        "transport-directional": -2.036708020413209,
+        "transport-first": -0.26475521654414375,
+        "transport-coupled": -2.63124802426307,
+        "transport-angular-mp6": -8.632980067640599
+      },
+      "resume_sha256": "a34c711f7dfb5518e0219bdecf0eb510e9aa82ce3ae9d28ac594287f74859595",
+      "mode": "range",
+      "grid": [
+        12,
+        12,
+        8
+      ],
+      "degree": 12,
+      "price_splits": 2,
+      "winner": "shifted",
+      "pair_budget": true
+    },
+    "targeted_panel_ranges": {
+      "scope": "floating-point screening only",
+      "total": 5643,
+      "tested": 35,
+      "counts": {
+        "survives": 29,
+        "base": 6
+      },
+      "solves": 64,
+      "winner_margin_range": [
+        -0.005304575693482138,
+        -2.0527060789751662e-05
+      ],
+      "transport_max": {
+        "transport-trace": -3.8139808977618204,
+        "transport-directional": -2.036708020413209,
+        "transport-first": -0.2771400205793902,
+        "transport-coupled": -2.7227098598436292,
+        "transport-angular-mp6": -10.102392695890018
+      },
+      "resume_sha256": "a34c711f7dfb5518e0219bdecf0eb510e9aa82ce3ae9d28ac594287f74859595",
+      "mode": "range",
+      "grid": [
+        20,
+        20,
+        8
+      ],
+      "degree": 12,
+      "price_splits": 3,
+      "winner": "shifted",
+      "pair_budget": true,
+      "probe": true
+    }
+  }
+}
