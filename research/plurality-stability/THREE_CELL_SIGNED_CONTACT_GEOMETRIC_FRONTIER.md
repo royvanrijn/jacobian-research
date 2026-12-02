@@ -1078,7 +1078,7 @@ order-32 dual rays have approximate margins between
 Some of these six flags become solver-unresolved at other
 quadrature orders. Exact-simplex and small box controls
 were feasible on both the \(4\times4\) and \(6\times6\)
-grids. The directed frontier has 4,003 boxes. Using the
+grids. The screen starts with 4,003 directed survivors. Using the
 signed rays in a proof requires enclosures of the
 reference-score regressions and their residual covariance.
 
@@ -1090,3 +1090,183 @@ reference-score regressions and their residual covariance.
 
 [Signed conic model](three_cell_signed_contact_transfer.py) and
 [matched floating-point results](three_cell_signed_contact_coupled_experiment.json).
+
+## Shared-spectrum bounds from the spatial rays
+
+Each archived spatial cone ray yields a necessary inequality for the
+Hermite spectrum of any balanced planar partition. The calculation uses
+the spatial operator at \(r_0=3/4\) and the two proved anchor comparisons.
+It applies to a partition with a hypothetical contact at any correlation.
+
+In the cone pairing, keep the three contact rows on the left. With
+multipliers \(e,s,f\), their sum is
+\[
+ e(S_{r_0}(A)-S_{r_0}(T))
+ +s r_0(S'_{r_0}(T)-S'_{r_0}(A))
+ +f(W_1(A)-2473/10000).
+\]
+The remaining rows after stripping the box inequalities give a
+nonnegative pairing. The directed dual defect bounds the full pairing
+from above. Keep its nine linear head terms and its coefficients on
+the twelve retained Hermite weights and four spectral tail coordinates.
+The head coefficients use exact dyadic midpoints with their interval
+errors added to the constant. Because the spectral coordinates are
+nonnegative, their directed upper defect coefficients can be moved to
+the left. Bound the other defect terms by their absolute upper bounds
+using the unit bounds of the spatial model. In particular its frozen
+slope coordinate has the unconditional bound \(27/32\).
+
+The resulting inequality has the form
+\[
+  \sum_{m\ge1}a_m W_m(A)\le b+c\cdot x.
+\]
+Here \(x\) is the aligned head and \(a_m\) equals
+\((e-ms)r_0^m+f\mathbf 1_{m=1}\) minus the spectral defect.
+Through degree twelve the latter is the corresponding weight
+coefficient. Beyond degree twelve it is a linear combination of
+\(1,r_0^m,r_0^{2m},mr_0^m\), obtained by substituting the exact four
+tail sums. This representation allows a ray to be applied to a
+different moment box. A spatial ray remains valid for this purpose
+even when its frozen-rate exclusion fails.
+
+For a candidate right contact at \(r\), use the same nonnegative
+weights in all spatial inequalities, the two anchor inequalities,
+the stability equality at \(r\), and the one-sided slope inequality at
+\(r\). Parseval fixes the total weight at \(2/3\). Keep degrees through
+32 and use one tail-mass variable, with lower coefficients on the tail
+in every upper inequality. Each exponential and \(mr_0^m\) decreases
+beyond the retained degrees, yielding the tail lower bounds used in
+the replay.
+
+For nonnegative multipliers \(\lambda_i\) on upper inequalities
+\(a_i\cdot w\le b_i+c_i\cdot x\), infeasibility follows from
+\[
+ \frac23\min_j\sum_i\lambda_i a_{ij}
+ > \sum_i\lambda_i b_i+\max_{x\in B}\sum_i\lambda_i c_i\cdot x.
+\]
+The head maximum uses the combined linear functional on the box
+\(B\). The verifier can first bound each correlation constraint on
+the interval. It also checks the two stability rows and the slope row
+together. If \(\alpha\) is the signed equality multiplier and
+\(\beta\) the nonnegative slope multiplier, their common scalar
+contribution on degree \(m\) is
+\[
+ \frac23(\alpha+\beta m)r^m
+ -\alpha(S_r(T)-1/3)-\beta r S'_r(T).
+\]
+An Arb enclosure of its derivative on the band gives a uniform
+lower bound from the midpoint value. This preserves cancellation
+between the stability and slope terms. The omitted degrees use the
+lower bound \(\min(0,\alpha)r_{\max}^{33}\) before multiplication by
+\(2/3\), since the slope multiplier is nonnegative. The search uses
+floating-point linear programming to propose multipliers. Directed
+Gaussian enclosures and dyadic multipliers suffice for replay.
+
+For a rightmost contact, every correlation beyond the contact
+gives another upper bound by the simplex on the candidate's
+stability. Generation can add such a comparison with
+`--upper-anchor`. Each optional anchor is recorded exactly in the
+receipt and must exceed the right endpoint of the band and be
+less than one. The receipts below use only the proved anchors.
+
+The retained receipts certify the following boxes from the projected
+frontier before the spatial cone overlay. The 323 boxes in the
+narrower band include all 77 from the frozen-kernel band replay.
+
+| Correlation interval | Boxes excluded throughout the interval |
+| --- | ---: |
+| \([37/50,19/25]\) | 171 |
+| \([749/1000,751/1000]\) | 323 |
+| \([79/100,91/100]\) | 154 |
+
+Among the 4,003 boxes left after the grouped point replay, two are
+excluded throughout \([749999/1000000,750001/1000000]\). Each claim
+concerns only the listed boxes, including at the band endpoints. The
+other boxes and the point-only cover retain their earlier scope.
+
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python \
+      research/plurality-stability/check_three_cell_signed_contact_spectral_export.py \
+      --resume /tmp/contact-resume.json \
+      --verify research/plurality-stability/three_cell_signed_contact_spectral_export_band_verification.json \
+      --workers 4
+
+Replay the narrower or higher band using its receipt with the same resume file.
+For the two remaining boxes, use `/tmp/contact-spatial-reuse-resume.json`
+and the grouped-frontier receipt. The resume files identify the
+coordinate boxes. The shared-spectrum verifier checks their exclusion
+at the stated correlations directly.
+
+The higher band uses the common paths from trial bands around
+\(4/5\), \(17/20\), and \(9/10\). Among 175 common paths, 152 had a
+trial witness that already verified on the full band. Reoptimizing
+the common spectrum dual gave two more uniform witnesses. All 154
+separations replay directly over the full interval and use the
+original proved anchors.
+[Spectral export checker](check_three_cell_signed_contact_spectral_export.py) ·
+[Band receipt](three_cell_signed_contact_spectral_export_band_verification.json) ·
+[Narrower band receipt](three_cell_signed_contact_spectral_export_narrow_verification.json) ·
+[Higher band receipt](three_cell_signed_contact_spectral_export_high_verification.json) ·
+[Grouped-frontier receipt](three_cell_signed_contact_spectral_export_reuse_verification.json)
+
+## Directed reference regression on one bounded panel
+
+The rectangle \([0,\Phi^{-1}(3/4)]^2\) of the \(4\times4\)
+quantile grid admits a directed signed-input check at
+\(r_0=3/4\). It encloses the conditional means and covariance
+of seven reference features for the first label, together
+with their cross covariance against the five local Hermites
+and the first fifteen raw Mehler panel probabilities.
+The reference features are the sector indicator, its OU
+scores at \(1/2,9/16,1731/2500,3/4\), the derivative of
+the frozen score multiplied by \(3/4\), and the frozen
+score of the next label.
+
+For thresholds \(u,v\) in the two inward normals of the
+sector, its OU score is the bivariate Gaussian cdf at
+correlation \(1/2\). The correlation derivative of a
+bivariate Gaussian density \(\phi_t(u,v)\) equals
+\(\partial_u\partial_v\phi_t(u,v)\), as follows from its
+Fourier transform. Integrating over the lower quadrant
+gives the cdf as \(\Phi(u)\Phi(v)+\int_0^{1/2}\phi_t(u,v)\,dt\).
+The scaled score slope follows by differentiating the
+thresholds and using the Gaussian conditional cdf for
+each coordinate partial.
+[Plackett's reduction formula](https://doi.org/10.1093/biomet/41.3-4.351)
+
+An \(n\)-point Gauss--Legendre rule on \([-1,1]\) is exact
+through degree \(2n-1\). If the integrand is analytic and
+bounded by \(M\) on the disk of radius 2, the Taylor tail
+after degree \(2n-1\) is at most \(2M\,2^{-2n}\) on the
+interval. The integral and the quadrature each have total
+mass two. The error is at most \(8M\,2^{-2n}\) in one
+variable and \(32M\,2^{-2n}\) for the tensor rule with
+the same bound on the product of disks. For the cdf
+integral use \(t=(z+1)/4\), so \(|t|\le3/4\) and
+\(|1-t^2|\ge7/16\) on that disk. The outer analytic
+bounds use the estimate
+\(\lvert\Phi(a+ib)\rvert\le1+|b|\exp(b^2/2)/\sqrt{2\pi}\),
+by integrating the density vertically from the real axis.
+The real-coordinate quadratic is nonnegative in the
+cdf integral at real \(t\), which bounds its analytic
+continuation in the thresholds using their imaginary parts.
+For products involving the sector indicator, split the
+rectangle at \(x=\Phi^{-1}(3/4)/\sqrt3\). Integrate to
+\(y=\sqrt3x\) on the first strip and to the panel top on
+the second. The reference-square maps and Jacobians
+are polynomial on these two patches.
+
+The checker subtracts the conditional means and solves
+the five-Hermite normal equations in Arb. The largest
+entrywise radius is below \(5.32\times10^{-16}\) for the
+residual covariance after this regression. All entries
+overlap a second directed configuration at 128 bits and
+orders 37 and 41.
+
+    .venv/bin/python research/plurality-stability/check_three_cell_signed_contact_transfer_panel.py \
+      --precision 112 --order 34 --score-order 38
+
+The check covers the stated panel and the Hermite regression.
+A directed signed SOCP still needs enclosures on unbounded
+panels, normalized Mehler mixed regression, and assembly
+with shared covariance.
+[Directed panel checker](check_three_cell_signed_contact_transfer_panel.py)

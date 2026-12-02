@@ -316,3 +316,209 @@ the directed checker verifies this bound for
 positive multiplier is then degree \(26\). A strict
 comparison on this stratum is still required.
 [Signed contact test](THREE_CELL_SIGNED_CONTACT_TEST.md)
+
+## The rightmost boundary includes equality failures
+
+Let \(V(s)=\max_A S_s(A)\) over ordinary balanced planar
+three-cell partitions. By dimension reduction it suffices to
+study this value and its maximizers in the plane. Suppose there
+is a correlation with a nonsimplex maximizer, including a tie
+at which \(V(s)=S_s(T)\). The set \(\mathcal E\) of all such
+correlations is confined to a compact interior band by the
+certified initial interval and the exact near-one theorem.
+It is closed there. Indeed, maximizing compactness gives a
+strongly convergent subsequence of nonsimplex maximizers along
+any convergent sequence \(s_n\in\mathcal E\). The limit also
+maximizes at the limiting correlation. If it were a simplex,
+uniform local strict comparison on the band would exclude the
+nearby nonsimplex maximizers.
+
+Consequently \(r_*=\max\mathcal E\) exists. For every \(s>r_*\)
+the simplex is uniquely optimal. Continuity of \(V-S_s(T)\)
+therefore gives \(V(r_*)=S_{r_*}(T)\). This continuity follows
+from the uniform operator-norm continuity of \(T_s\) on
+compact interior bands and the fixed indicator norm. Every
+nonsimplex maximizer \(A\) at \(r_*\) obeys
+\[
+             D_{r_*}(A)=0,\qquad D'_{r_*}(A)\ge0.               \tag{AC6}
+\]
+If one such derivative is strictly positive, the same fixed
+partition beats the simplex at every sufficiently close
+correlation below \(r_*\). If strict failures do not accumulate
+from below, every tied derivative is zero. Using only the set
+of strict value failures can therefore miss the equality
+endpoint required for uniqueness.
+In particular every (s>r_*) is a strict upper anchor for
+each fixed nonsimplex maximizer at (r_*). A proposed
+correlation band ([l,u]) can use any fixed (sin(u,1))
+as an upper anchor in a certificate about this rightmost
+contact. No separately established simplex interval at (s)
+is needed for that conditional use.
+[Maximizer compactness and contact slopes](GAUSSIAN_FIRST_CONTACT_SLOPE.md#the-first-appearance-of-a-nonsimplex-maximizer) ·
+[Uniform measurable local comparison](GAUSSIAN_SIMPLEX_DIMENSION_FREE_LOCAL_GROWTH.md) ·
+[Exact near-one optimality](THREE_CELL_NEAR_ONE_EXACT.md)
+
+## Simultaneous rotation and reflection cuts
+
+Let \(a<r\) be a simplex-unique anchor and \(A\) a nonsimplex
+right-contact maximizer. Fix \(k\ge1\), put \(t=a/r\) and
+\(\xi=t^{k+1}-t^k<0\), and define the operator
+\[
+       K=T_a-(t^k-k\xi)T_r-\xi r\partial_rT_r.
+\]
+Let \(T^\epsilon\) be a reference simplex with chirality
+\(\epsilon\in\{+,-\}\), where the negative reference reverses
+the cyclic order of the labels. Write \(T^\epsilon_\theta\)
+for its common rotation through \(\theta\), identifying
+partitions with their label indicators. The slack in (AC1) is
+\[
+ H^\epsilon(\theta)=c-\langle 1_A-v,K(1_{T^\epsilon_\theta}-v)\rangle,
+ \qquad
+ c=S_a(T)-\tfrac13-(t^k-k\xi)(S_r(T)-\tfrac13)-\xi rS'_r(T),
+ \qquad v=(1/3,1/3,1/3).
+\]
+At every angle \(H^\epsilon(\theta)>0\). Its mean is \(c\):
+the average of the rotated reference is \(v\) at every
+positive radius. More precisely, the three rotations through
+successive multiples of \(2\pi/3\) sum pointwise to the
+all-ones label vector. Hence
+\[
+     \sum_{j=0}^2 H^\epsilon(\theta+2\pi j/3)=3c.                \tag{AC7}
+\]
+For every real trigonometric test \(G\), averaging the product
+and its three rotated copies shows that
+\[
+ \int H^\epsilon G\,\frac{d\theta}{2\pi}
+ \le c\int\max_{j=0,1,2}G(\theta+2\pi j/3)\,\frac{d\theta}{2\pi}.
+                                                               \tag{AC8}
+\]
+The lower bound uses the minimum. The proof weights the
+three values of \(G\) by nonnegative numbers of sum \(3c\)
+at each angle. In particular \(\widehat H^\epsilon_m=0\) for
+nonzero multiples of three. For every other nonzero integer
+\(m\), take a cosine of frequency \(|m|\) with the phase that
+extracts \(|\widehat H^\epsilon_m|\). The three cosines occur
+at phases separated by \(2\pi/3\); their maximum has average
+\[
+                   \frac3{2\pi}\int_{-\pi/3}^{\pi/3}\cos u\,du
+                          =\frac{3\sqrt3}{2\pi}.
+\]
+Thus \(|\widehat H^\epsilon_m|<(3\sqrt3/(2\pi))c\). The strict
+sign uses \(H^\epsilon>0\) and the cosine values being unequal
+outside a null set. The constant is sharp under nonnegativity
+and (AC7) alone, by assigning the full weight in each
+three-angle orbit to the maximizing cosine.
+
+The actual anchor operator gives a stronger bound coupling
+both chiralities. Its Hermite multiplier in degree \(n\) is
+\[
+        r^n\big[t^n-t^k-\xi(n-k)\big]\ge0.
+\]
+The inequality follows from the integer convex chord, with
+zeros exactly in degrees \(k,k+1\). Hence \(K\) is positive
+semidefinite, bounded, and commutes with rotations. Write
+\(\Pi_m^{\rm ang}=(2\pi)^{-1}\int e^{-im\theta}\mathcal R_\theta
+\,d\theta\) for the rotation Fourier projection, where
+\((\mathcal R_\theta f)(x)=f(R_{-\theta}x)\). Set
+\[
+      \tau_m=\|K^{1/2}\Pi_m^{\rm ang}(1_{T^+}-v)\|_2^2 .
+\]
+This is the same for either chirality, by the explicit
+phases below. The centered value of \(K\) on the simplex
+is \(c=\sum_{m\ne0}\tau_m\). At the right contact the
+difference between that value and the centered value on
+\(A\) is \(D_a(A)-\xi rD'_r(A)>0\), using (AC6) for the
+rightmost boundary or the same slope inequality at any
+right contact.
+
+At a fixed \(m\) with \(\tau_m>0\), the two chiral
+reference projections after \(K^{1/2}\) are orthogonal
+in the complex Gaussian Hilbert space. Their label vectors
+are proportional to \((e^{im\phi_j})_j\) and
+\((e^{-im\phi_j})_j\) for \(\phi_j=2\pi j/3\), and
+\(\sum_j e^{2im\phi_j}=0\) since \(3\nmid m\). Projections
+with distinct \(m\) are also orthogonal. Bessel's
+inequality with normalized reference projections gives
+\[
+ \sum_{\epsilon\in\{+,-\}}\ \sum_{\substack{m\ne0\\\tau_m>0}}
+          \frac{|\widehat H^\epsilon_m|^2}{\tau_m}
+       \ \le\ \langle 1_A-v,K(1_A-v)\rangle
+       \ =\ c-D_a(A)+\xi rD'_r(A)
+       \ <\ c .                                                \tag{AC9}
+\]
+The Fourier coefficient equals the negative Gaussian
+bilinear pairing of \(1_A-v\) with
+\(K\Pi_m^{\rm ang}(1_{T^\epsilon}-v)\). Its modulus is the
+modulus of the Hilbert space pairing with the complex
+conjugate of that vector. Conjugation permutes the
+orthogonal family and does not change the estimate.
+Terms with \(\tau_m=0\) give zero coefficients. Since
+\(\tau_{-m}=\tau_m\) and \(H^\epsilon\) is real, (AC9)
+implies \(|\widehat H^\epsilon_m|<\sqrt{c\tau_m/2}\le c/2\).
+Every finite partial sum in (AC9) supplies a necessary
+constraint. This bound uses the actual Gaussian
+anchor energies beyond the three-angle identity.
+
+The moments are linear in the same assignment used by
+the spatial feasibility problem. In polar coordinates
+\(x=(R,\alpha)\) with \(R>0\), define
+\(b_m=\sin(\pi m/3)/(\pi m)\) for \(m\ne0\). The reference
+projection is \(b_m e^{im(\epsilon\phi_j-\alpha)}\) in
+label \(j\), by integrating the indicator of an interval
+of length \(2\pi/3\). For \(0<s<1\) its image under
+\(T_s\) is that expression multiplied by
+\[
+ B_m(s;R)=\frac{1}{1-s^2}\int_0^\infty
+ e^{-s^2(R^2+u^2)/(2(1-s^2))}
+ I_{|m|}\!\left(\frac{sRu}{1-s^2}\right)u e^{-u^2/2}\,du,
+\]
+where \(I_j\) is the modified Bessel function given by the
+\(j\)-th Fourier coefficient of \(e^{z\cos\alpha}\).
+Thus the coefficients in (AC9) use the explicit radial
+factor
+\(B_m(a;R)-(t^k-k\xi)B_m(r;R)-\xi r\partial_rB_m(r;R)\).
+Differentiation is valid by Gaussian decay on each compact
+interior correlation band. For instance at
+\(r=3/4,\ a=69/100,\ k=1\), the exact operator is
+\[
+       K=T_{69/100}-\frac{621}{625}T_{3/4}
+                       +\frac{69}{1250}\partial_rT_{3/4}.
+\]
+It annihilates degrees one and two. This particular cut
+therefore requires additional angular moments of the
+profile and cannot be evaluated from the centroid and
+quadratic coordinates alone. The simultaneous rotation
+constraints do not yet exclude a distant feasible
+maximizer.
+[Unique anchor through \(69/100\)](THREE_CELL_CONDITIONAL_CENTRAL_SHIFT_BOOTSTRAP.md) ·
+[Spatial assignment coordinates](THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md)
+
+## Discrete consequence of excluding rightmost contacts
+
+Suppose no contact from (AC6) can occur. Then at each fixed
+\(0<r<1\) the simplex is the unique balanced Gaussian
+maximizer in every \(d\ge2\), by existence and dimension
+reduction. Given \(\varepsilon>0\), Isaksson--Mossel,
+Theorem 7.1, supplies \(D\) and \(\tau>0\) such that any
+balanced rule \(f:[3]^n\to\Delta_3\) with all coordinate
+degree-\(D\) influences at most \(\tau\) has an ordinary
+Gaussian realization in dimension \(2n\) with the same
+masses and stability at least \(S_r(f)-\varepsilon\).
+Consequently
+\[
+ S_r(f)\le S_r(T)+\varepsilon
+    =\lim_{m\to\infty}S_r(\operatorname{Plur}_{3,m})+\varepsilon .
+\]
+The two inputs are Theorem 7.1 and Lemma 7.3 of the same
+paper. A bound on the ordinary influences implies the
+degree-\(D\) bound. Plurality with uniform tie breaking is
+balanced by label symmetry. Its influences tend to zero
+because a ballot can change its outcome only when two
+counts of the other voters are within a fixed integer
+distance. That event tends to zero by the Gaussian limit
+of every pair count difference. Tie breaking has no effect
+on the limiting stability for the same reason. The discrete
+claim concerns agreement after each vote is independently
+retained with probability \(r\) and otherwise independently
+resampled uniformly.
+[Isaksson--Mossel, Theorem 7.1 and Lemma 7.3](https://arxiv.org/pdf/0903.3362)
