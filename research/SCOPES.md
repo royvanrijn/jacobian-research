@@ -24537,7 +24537,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Factorial moment functionals, composition rigidity and Strong Factorial families. Coefficient-uniform windows are proved for all quadratic phases in every dimension. Ordinary two-monomial coprimality in arbitrary dimension first remains at terminal fifteen. The initial homogeneous bivariate trinomial window has a finite global degree reduction and is the immediate completion priority. The arbitrary-dimensional two-monomial residual still contains infinitely many exponent profiles.
 
-**Computed obligation progress:** 2 falsified; 77 open; 37 proved / discharged.
+**Computed obligation progress:** 2 falsified; 78 open; 37 proved / discharged.
 
 **Authored scope assessment:** The initial homogeneous bivariate trinomial window at orders 1, 2, 3 has a proved finite global reduction: every possible failure has degree below a computable absolute bound. The bound has not been numerically evaluated and the complete residual has not been checked. Prioritize finishing this theorem by exact residual exclusion or a uniform resultant/remainder inequality; practical cost is unknown. This does not settle arbitrary starting windows.
 
@@ -37929,6 +37929,72 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written proof and internal mathematical audit.
 
+### FACTORIAL-MULTIVARIATE-DIFFUSE-SUBRESULTANT-HEIGHT
+
+[Subresultant prime-height and factorial character tests at diffuse contacts](factorial/image-rigidity/MULTIVARIATE_DIFFUSE_SYLVESTER_PRIME_HEIGHT.md)
+
+**Exact scope:** Fix an ordinary core, adjacent orders n,N with N=n+1, an integer signed tail gap, and a positive physical Gaussian contact. If an ordinary collision sequence approaches it with diffuseness tending to zero and the first-subresultant monomial ratios satisfy the fixed-unit or specified outside-prime-height hypothesis, then (q^2)^d and (qv)^d are rational for some 1<=d<=E(n-1)N, where E is given by the two row counts and quadratic clock weights. A finite exact partition test strengthens this obstruction using strict factorial log differences. It gives uniform nonlifting within the specified arithmetic class at every rejected contact.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Exact written arithmetic, determinant support, and row integral arguments. The uniform tolerance is existential.
+
+### FACTORIAL-MULTIVARIATE-GENERIC-DIFFUSE-CHARACTER-NONLIFTING
+
+[Generic wide-core Gaussian nonlifting under prime-height control](factorial/image-rigidity/MULTIVARIATE_DIFFUSE_SYLVESTER_PRIME_HEIGHT.md)
+
+**Exact scope:** Fix n>=4,N=n+1 and the integer signed tail gap. Vary at least n+N+3 ordinary core bases independently with prescribed nonzero integer gaps and positive multiplicities, optionally with a fixed core part. Outside a proper rational algebraic subset, at each positive physical contact sufficiently diffuse ordinary tails cannot collide under the fixed-prime or stated prime-height hypothesis. In the height version only the selected first-subresultant minor needs the hypothesis. Unrestricted escaping prime height is outside the result.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+### FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-TROPICAL-MINORS
+
+[Adaptive tropical Sylvester minors at terminal fifteen](factorial/image-rigidity/MULTIVARIATE_TROPICAL_SYLVESTER_TERMINAL_FIFTEEN.md)
+
+**Exact scope:** At a prime a unique minimum term of a 28-by-28 terminal-fifteen Sylvester minor certifies ordinary coprimality. Two shared Newton slopes, or one shared slope with at least three supported indices in both faces, force all such minors to tie. On 324 frozen ordinary profiles near 27 numerically selected Gaussian near misses, 20,662 prime/profile tests give 4,723 Newton-width, 4,718 tropical, and 20,395 first-residual certificates with even-degree allocations. Tropical gains at 25 prime/profile tests over widths and at four over the first-residual test. Each method certifies all 324 profiles over the tested prime supports. One infinite terminal-fifteen progression has a fixed unique minor at p=2 where both Newton and first-residual tests admit degree two.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact replay of the finite comparison and witness assignments. Target selection is numerical and supplies no certified Gaussian contact.
+
+### FACTORIAL-MULTIVARIATE-PF-TWO-DECONVOLUTION-COLLISIONS
+
+[Consecutive collisions with paired Pólya frequency deconvolution](factorial/image-rigidity/MULTIVARIATE_POLYA_FREQUENCY_DECONVOLUTION.md)
+
+**Exact scope:** For every terminal N>=4 a positive exchangeable joint moment law admits a physical nonreal common root of orders N-1,N even though both log-ratio densities are PF infinity, both links have finite exponential deconvolutions and the complementary quotient is strictly increasing. For every N>=3 there are also bounded positive joint laws with both PF links, the same upper law as an ordinary mirrored Gamma profile, and the same signed canceled quotient, that have consecutive physical collisions. Two retained positive Gamma-convolution examples violate a necessary fourth-log-difference PF inequality.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact replay of the linked identities and explicit contacts in the stated finite checks. The all-terminal constructions are written proofs.
+
+### FACTORIAL-MULTIVARIATE-PF-SIGNED-GAMMA-STRUCTURE
+
+[Signed deconvolution quotient characterizes the upper Gamma log-ratio law](factorial/image-rigidity/MULTIVARIATE_POLYA_FREQUENCY_DECONVOLUTION.md)
+
+**Exact scope:** For two finite Euler links of PF log-ratio laws on the stated moment strips, if the canceled numerator factors have positive slope and denominator factors have negative slope, the upper law is a translate of a finite independent sum of signed log-Gamma variables with unit log powers. The signed quotient alone does not determine the common factors of the two links or imply consecutive coprimality.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -39911,6 +39977,7 @@ Tracked obligations from the catalogue:
 - **GAP-BPC-STRICT-CAUCHY-ENERGY-IMPLIES-SIMPLE** (mathematical; falsified): False principle: every general real-node compression (B.5) with selected largest node, J negative definite and JK+KtJ=11t+D for strictly positive diagonal D has simple spectrum. The explicit degree5 real-node example in B.5 refutes this, even with all four nonzero compressed eigenvalues off the real axis.
 - **GAP-BPT-BAD-LIFT-PRIMITIVE-DISCRIMINANT-LOW-ORDER** (mathematical; falsified): False proof bound: for all m>=1 and odd primes p>m, the primitive integer discriminant of F_(mp-1) reduced modulo p has order less than p-1 at every noncentral factor of D_m modulo p. At m5,p7 the noncentral factor q=u4+2u2-2 has order49, exceeding6. This does not refute the squarefreeness conclusion of a possible stronger lift theorem.
 - **GAP-BPT-BAD-PRIME-LIFT-NONLIFTING** (mathematical; open): For every m>=1 and odd prime p>m with p dividing R_m, exclude or realize an actual degree2p Hensel factor C_eta=Q^2 in F_(mp-1)(u,A), D_(mp)(u)=0!=D_m(u), over the tame coefficient field K=L(D_m(u)) after an unramified extension containing all residual labels. The square-cluster reduction proves that these perfect squares, with Q irreducible degreep, are exactly the remaining repeated-root obstruction. Integral repeats and simple residual clusters are already excluded. Residual repetition and primitive discriminant order alone do not decide it.
+- **GAP-FACTORIAL-MULTIVARIATE-UNRESTRICTED-POSITIVE-CONTACT-NONLIFTING** (mathematical; open): For each fixed ordinary core, adjacent residual pair and fixed signed tail gap, prove uniform exclusion of all sufficiently diffuse ordinary collision tails near every positive physical Gaussian contact, with no restriction on prime support, height, row counts, gaps, or heights beyond diffuseness.
 
 Tracked obligations from the catalogue:
 

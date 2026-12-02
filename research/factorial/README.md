@@ -1076,8 +1076,13 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | Bad-prime bilinear lifts reduce exactly to actual perfect-square clusters | Internal result | proved | [Source](image-rigidity/BILINEAR_PRIME_TERMINAL_THREE_WINDOWS.md) |
 | Exact all-gap total-nonnegativity order of the fixed-shape auxiliary triangle | Internal result | proved | [Source](image-rigidity/FIXED_SHAPE_AUXILIARY_TOTAL_POSITIVITY.md) |
 | A positive rotated quotient can lose Hurwitz total nonnegativity | Internal result | proved | [Source](image-rigidity/FIXED_SHAPE_AUXILIARY_TOTAL_POSITIVITY.md) |
+| Subresultant prime-height and factorial character tests at diffuse contacts | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_DIFFUSE_SYLVESTER_PRIME_HEIGHT.md) |
+| Generic wide-core Gaussian nonlifting under prime-height control | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_DIFFUSE_SYLVESTER_PRIME_HEIGHT.md) |
+| Adaptive tropical Sylvester minors at terminal fifteen | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_TROPICAL_SYLVESTER_TERMINAL_FIFTEEN.md) |
+| Consecutive collisions with paired Pólya frequency deconvolution | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_POLYA_FREQUENCY_DECONVOLUTION.md) |
+| Signed deconvolution quotient characterizes the upper Gamma log-ratio law | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_POLYA_FREQUENCY_DECONVOLUTION.md) |
 
-**Computed obligations:** 77 unresolved; 39 resolved within their exact scope.
+**Computed obligations:** 78 unresolved; 39 resolved within their exact scope.
 
 
 Scope limits:

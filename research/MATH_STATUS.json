@@ -49183,6 +49183,97 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written proof and internal mathematical audit."
+        },
+        {
+          "id": "FACTORIAL-MULTIVARIATE-DIFFUSE-SUBRESULTANT-HEIGHT",
+          "title": "Subresultant prime-height and factorial character tests at diffuse contacts",
+          "scope": "Fix an ordinary core, adjacent orders n,N with N=n+1, an integer signed tail gap, and a positive physical Gaussian contact. If an ordinary collision sequence approaches it with diffuseness tending to zero and the first-subresultant monomial ratios satisfy the fixed-unit or specified outside-prime-height hypothesis, then (q^2)^d and (qv)^d are rational for some 1<=d<=E(n-1)N, where E is given by the two row counts and quadratic clock weights. A finite exact partition test strengthens this obstruction using strict factorial log differences. It gives uniform nonlifting within the specified arithmetic class at every rejected contact.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/MULTIVARIATE_DIFFUSE_SYLVESTER_PRIME_HEIGHT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof with the unit equation theorem",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Exact written arithmetic, determinant support, and row integral arguments. The uniform tolerance is existential."
+        },
+        {
+          "id": "FACTORIAL-MULTIVARIATE-GENERIC-DIFFUSE-CHARACTER-NONLIFTING",
+          "title": "Generic wide-core Gaussian nonlifting under prime-height control",
+          "scope": "Fix n>=4,N=n+1 and the integer signed tail gap. Vary at least n+N+3 ordinary core bases independently with prescribed nonzero integer gaps and positive multiplicities, optionally with a fixed core part. Outside a proper rational algebraic subset, at each positive physical contact sufficiently diffuse ordinary tails cannot collide under the fixed-prime or stated prime-height hypothesis. In the height version only the selected first-subresultant minor needs the hypothesis. Unrestricted escaping prime height is outside the result.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/MULTIVARIATE_DIFFUSE_SYLVESTER_PRIME_HEIGHT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof with Hilbert–Burch and coefficient rank charts",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only"
+        },
+        {
+          "id": "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-TROPICAL-MINORS",
+          "title": "Adaptive tropical Sylvester minors at terminal fifteen",
+          "scope": "At a prime a unique minimum term of a 28-by-28 terminal-fifteen Sylvester minor certifies ordinary coprimality. Two shared Newton slopes, or one shared slope with at least three supported indices in both faces, force all such minors to tie. On 324 frozen ordinary profiles near 27 numerically selected Gaussian near misses, 20,662 prime/profile tests give 4,723 Newton-width, 4,718 tropical, and 20,395 first-residual certificates with even-degree allocations. Tropical gains at 25 prime/profile tests over widths and at four over the first-residual test. Each method certifies all 324 profiles over the tested prime supports. One infinite terminal-fifteen progression has a fixed unique minor at p=2 where both Newton and first-residual tests admit degree two.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/MULTIVARIATE_TROPICAL_SYLVESTER_TERMINAL_FIFTEEN.md",
+          "checker": "factorial/image-rigidity/verify_multivariate_tropical_sylvester.py",
+          "artifact_hash": "sha256:0f944192ff1109c8210ac9b993a452d93cfe4bcf376646545ffd519da6d50e44",
+          "evidence": [
+            "factorial/image-rigidity/multivariate_tropical_sylvester_verification.json"
+          ],
+          "proof_type": "written proof and finite exact comparison",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "python3 research/factorial/image-rigidity/verify_multivariate_tropical_sylvester.py"
+          ],
+          "verification_note": "Internal exact replay of the finite comparison and witness assignments. Target selection is numerical and supplies no certified Gaussian contact."
+        },
+        {
+          "id": "FACTORIAL-MULTIVARIATE-PF-TWO-DECONVOLUTION-COLLISIONS",
+          "title": "Consecutive collisions with paired Pólya frequency deconvolution",
+          "scope": "For every terminal N>=4 a positive exchangeable joint moment law admits a physical nonreal common root of orders N-1,N even though both log-ratio densities are PF infinity, both links have finite exponential deconvolutions and the complementary quotient is strictly increasing. For every N>=3 there are also bounded positive joint laws with both PF links, the same upper law as an ordinary mirrored Gamma profile, and the same signed canceled quotient, that have consecutive physical collisions. Two retained positive Gamma-convolution examples violate a necessary fourth-log-difference PF inequality.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/MULTIVARIATE_POLYA_FREQUENCY_DECONVOLUTION.md",
+          "checker": "factorial/image-rigidity/verify_multivariate_polya_frequency_deconvolution.py",
+          "artifact_hash": "sha256:2518da653ed82a0bcb90ceae279c1e3c81584e88665b6a0d9d9f8e4ddb480ad1",
+          "evidence": [],
+          "proof_type": "written proof and exact algebraic replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            ".venv/bin/python research/factorial/image-rigidity/verify_multivariate_polya_frequency_deconvolution.py"
+          ],
+          "verification_note": "Internal exact replay of the linked identities and explicit contacts in the stated finite checks. The all-terminal constructions are written proofs."
+        },
+        {
+          "id": "FACTORIAL-MULTIVARIATE-PF-SIGNED-GAMMA-STRUCTURE",
+          "title": "Signed deconvolution quotient characterizes the upper Gamma log-ratio law",
+          "scope": "For two finite Euler links of PF log-ratio laws on the stated moment strips, if the canceled numerator factors have positive slope and denominator factors have negative slope, the upper law is a translate of a finite independent sum of signed log-Gamma variables with unit log powers. The signed quotient alone does not determine the common factors of the two links or imply consecutive coprimality.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/MULTIVARIATE_POLYA_FREQUENCY_DECONVOLUTION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof using the Schoenberg canonical product",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only"
         }
       ],
       "open_questions": [
@@ -49722,7 +49813,8 @@
         "GAP-FACTORIAL-BILINEAR-DOUBLED-PRIME-FOURTH-ROOT-AXIS",
         "GAP-BPC-STRICT-CAUCHY-ENERGY-IMPLIES-SIMPLE",
         "GAP-BPT-BAD-LIFT-PRIMITIVE-DISCRIMINANT-LOW-ORDER",
-        "GAP-BPT-BAD-PRIME-LIFT-NONLIFTING"
+        "GAP-BPT-BAD-PRIME-LIFT-NONLIFTING",
+        "GAP-FACTORIAL-MULTIVARIATE-UNRESTRICTED-POSITIVE-CONTACT-NONLIFTING"
       ],
       "scope_note": " The dense univariate quadratic sharp-window problem is proved by the complete divided-power argument. Its earlier partial resonance frontier and exact equivalence also yield all remaining rational pair coprimality; full binary quadratic SFC and SFC(2) remain open. The new no-carry ordinary Newton-polygon/factor-degree proof removes the height guard and strengthens a necessary dense resonance criterion. Hurwitz integrality is not asserted, and the no-height packet alone supplies no universal Dense seed. Quadraticmomentnativepolygons now transfer atalloddprimeunitconstants, withfull equalityforpdividingmomentindex and a precise genericinitialblock. Bounded degree capacities give additional necessary resonance constraints; that native-polygon packet alone supplies no full quadratic Strong Factorial seed. The existing dense quadratic/residual-coprimality equivalence extends to restricted four-term binary and five-term ternary classes by a reversible linear-adjunction proof. All four restricted members are now proved via the complete Dense theorem; full binary/SFC2/SFC3 goals are not equivalent. The dense univariate quadratic support-three Strong Factorial window is proved by an independent divided-power Hensel factorization and different argument. Existing written equivalences propagate exactly the restricted assertions; full inhomogeneous binary quadratic, SFC(2) and SFC(3) goals remain open. Every nonzero one-variable polynomial of degree at most2 satisfies the actual-support Strong Factorial window. Independently proved sparse strata extend the existing Dense equivalence to this all-support assertion. Full binary quadratic SFC, SFC2 and SFC3 are not concluded. Additional exact binary quadratic sectors: even four-term phases on b=2a,b=2c,a=c; and every nonzero g(x+y) with deg g<=2, with actual support windows. These do not prove the full binary quadratic or SFC2/SFC3 goals. Symmetric bilinear four-support and full symmetric six-support binary quadratics have all-field Strong Factorial windows, with exact four-window transport to the five-term affine-face sector. General binary quadratic SFC/SFC2/SFC3 remain OPEN; no-cross symmetric five-support is a separate OPEN target. Local quadratic face-forcing branches v2z=-1 and>=1 are excluded. Exact exceptional quadratic-family pair-coprimeness is equivalent to the still-OPEN universalT3 gate; it conditionally suffices for the existing symmetric b0 five-window. Necessary prefix starts below46 are excluded without claiming universal closure. Full binary/SFC2/SFC3 remain OPEN. Exact q1/q2 exceptional pairs are coprime; actual symmetric five-moment prefix extends through2641. The remaining q>=5 pair criterion is a new OPEN member equivalent to oldR using proved finite context, retaining oldR/U and b0 only as conditional targets. No infinite/fullbinary/SFC2/SFC3 assertion is proved."
     },
@@ -344533,6 +344625,43 @@
             "locator": "Pinned imported directed checker"
           }
         ]
+      },
+      {
+        "id": "GAP-FACTORIAL-MULTIVARIATE-UNRESTRICTED-POSITIVE-CONTACT-NONLIFTING",
+        "topic": "factorial",
+        "kind": "gap",
+        "title": "Unrestricted ordinary nonlifting at fixed-core positive Gaussian contacts",
+        "scope": "For each fixed ordinary core, adjacent residual pair and fixed signed tail gap, prove uniform exclusion of all sufficiently diffuse ordinary collision tails near every positive physical Gaussian contact, with no restriction on prime support, height, row counts, gaps, or heights beyond diffuseness.",
+        "status": "open",
+        "origin": "internal",
+        "gap_kind": "mathematical",
+        "dependency_coverage": "partial",
+        "endpoint_role": "alternative_method",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/MULTIVARIATE_DIFFUSE_SYLVESTER_PRIME_HEIGHT.md",
+            "sha256": "a96266c9de3d762567bf54a59782c31f3a7519ab9f00530b0dd296174f9a65ec",
+            "locator": "Unrestricted positive-contact boundary"
+          }
+        ],
+        "next_action": "Find a moving arithmetic invariant that constrains the first-subresultant ratios when a positive fraction of their logarithmic height escapes every fixed finite prime set. Finite-precision local approximation and arbitrarily small real root residuals can occur together."
+      },
+      {
+        "id": "EXT-SFC-SCHOENBERG-POLYA-FREQUENCY-CHARACTERIZATION",
+        "topic": "factorial",
+        "kind": "source",
+        "title": "Schoenberg reciprocal transform characterization of Pólya frequency densities",
+        "scope": "A probability density on the real line is PF infinity exactly when its bilateral Laplace transform on a real strip about zero is the reciprocal of an entire Schoenberg product with a nonnegative Gaussian parameter, a real shift, square-summable real inverse rates, and the nondegeneracy condition of Schoenberg equations (2)–(3). The moment-transform sign reverses the rates.",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/MULTIVARIATE_POLYA_FREQUENCY_DECONVOLUTION.md",
+            "sha256": "9b5533c65bba09c49a15a333d6848e414157a333b036621dcb51397767a06375",
+            "locator": "The exact Gamma links; Schoenberg equations (2)–(3) and their cited primary proof"
+          }
+        ]
       }
     ],
     "implications": [
@@ -552210,6 +552339,82 @@
           "sha256": "8b86d9862d44c45526b8fc1099a730605f899380b6a1e952df9267df8d1536bd",
           "locator": "The directed higher-order CC9–CC10 extension and transfer by dimension reduction"
         }
+      },
+      {
+        "id": "DERIVE-FACTORIAL-MULTIVARIATE-DIFFUSE-SUBRESULTANT-HEIGHT",
+        "premises": [
+          "FACTORIAL-MULTIVARIATE-DIFFUSE-CLOCK-PRIME-HEIGHT",
+          "FACTORIAL-MULTIVARIATE-DIFFUSE-PHYSICAL-EXCEPTION-POINTS"
+        ],
+        "conclusion": "FACTORIAL-MULTIVARIATE-DIFFUSE-SUBRESULTANT-HEIGHT",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_DIFFUSE_SYLVESTER_PRIME_HEIGHT.md",
+          "sha256": "a96266c9de3d762567bf54a59782c31f3a7519ab9f00530b0dd296174f9a65ec",
+          "locator": "A bounded radical criterion and a factorial character test; Clock weights of the minors; Strict factorial characters"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-MULTIVARIATE-GENERIC-DIFFUSE-CHARACTER-NONLIFTING",
+        "premises": [
+          "FACTORIAL-MULTIVARIATE-DIFFUSE-SUBRESULTANT-HEIGHT",
+          "FACTORIAL-MULTIVARIATE-GENERIC-TRANSVERSE-QUADRATIC-DIFFUSE-CONTACTS"
+        ],
+        "conclusion": "FACTORIAL-MULTIVARIATE-GENERIC-DIFFUSE-CHARACTER-NONLIFTING",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_DIFFUSE_SYLVESTER_PRIME_HEIGHT.md",
+          "sha256": "a96266c9de3d762567bf54a59782c31f3a7519ab9f00530b0dd296174f9a65ec",
+          "locator": "One minor excludes generic wide cores in the stated height class"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-TROPICAL-MINORS",
+        "premises": [
+          "FACTORIAL-MULTIVARIATE-DIFFUSE-PHYSICAL-EXCEPTION-POINTS"
+        ],
+        "conclusion": "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-TROPICAL-MINORS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_TROPICAL_SYLVESTER_TERMINAL_FIFTEEN.md",
+          "sha256": "82575e4ca96efbbe73a8e1936f2ce164730c12e2a5c0094a323fe7ecbfd63463",
+          "locator": "Two obstructions to a unique minimum; Exact selection of candidate primes and comparison tests; Gaussian near-miss experiment; An infinite progression where the minor beats the first residues"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-MULTIVARIATE-PF-TWO-DECONVOLUTION-COLLISIONS",
+        "premises": [
+          "EXT-SFC-SCHOENBERG-POLYA-FREQUENCY-CHARACTERIZATION",
+          "FACTORIAL-MULTIVARIATE-MIRRORED-UNIT-GAP-ALL-ORDER",
+          "FACTORIAL-MULTIVARIATE-MATCHED-BETA-POLE-PHYSICAL-COLLISIONS",
+          "GAMMA-CONVOLUTION-APPELL-OBSTRUCTION",
+          "FACTORIAL-MULTIVARIATE-HCM-DENSITY-COMPARISON-OBSTRUCTIONS"
+        ],
+        "conclusion": "FACTORIAL-MULTIVARIATE-PF-TWO-DECONVOLUTION-COLLISIONS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_POLYA_FREQUENCY_DECONVOLUTION.md",
+          "sha256": "9b5533c65bba09c49a15a333d6848e414157a333b036621dcb51397767a06375",
+          "locator": "A collision with both finite exponential links; A collision with the ordinary upper law and signed quotient; Tests against the retained Gamma counterexamples"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-MULTIVARIATE-PF-SIGNED-GAMMA-STRUCTURE",
+        "premises": [
+          "EXT-SFC-SCHOENBERG-POLYA-FREQUENCY-CHARACTERIZATION"
+        ],
+        "conclusion": "FACTORIAL-MULTIVARIATE-PF-SIGNED-GAMMA-STRUCTURE",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_POLYA_FREQUENCY_DECONVOLUTION.md",
+          "sha256": "9b5533c65bba09c49a15a333d6848e414157a333b036621dcb51397767a06375",
+          "locator": "What survives after canceling the Gamma factors"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -613992,6 +614197,15 @@
               "nodes": [
                 "FACTORIAL-MULTIVARIATE-MULTIPLICITY-ANTICHAIN-BOUND"
               ]
+            },
+            {
+              "path": "factorial/image-rigidity/MULTIVARIATE_DIFFUSE_SYLVESTER_PRIME_HEIGHT.md",
+              "locator": "Theorems 1.1 and 2.1, applied to the first-subresultant monomial supports",
+              "role": "mathematical_input",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-DIFFUSE-SUBRESULTANT-HEIGHT",
+                "FACTORIAL-MULTIVARIATE-GENERIC-DIFFUSE-CHARACTER-NONLIFTING"
+              ]
             }
           ]
         },
@@ -622859,6 +623073,14 @@
               "role": "context",
               "nodes": [
                 "FACTORIAL-BINARY-PRIME-POWER-AXIS-ACTUAL-SUPPORT-WINDOWS"
+              ]
+            },
+            {
+              "path": "factorial/image-rigidity/MULTIVARIATE_DIFFUSE_SYLVESTER_PRIME_HEIGHT.md",
+              "locator": "Corollary 2.6 and Section 3, comparison with Newton polygon exclusion",
+              "role": "context",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-DIFFUSE-SUBRESULTANT-HEIGHT"
               ]
             }
           ],
@@ -642452,6 +642674,25 @@
                 "PIS-THREE-CELL-RIGHT-CONTACT-SPECTATOR-SOURCE-DISORDER"
               ],
               "role": "context"
+            },
+            {
+              "path": "factorial/image-rigidity/MULTIVARIATE_POLYA_FREQUENCY_DECONVOLUTION.md",
+              "locator": "Equations (2)–(3), reciprocal bilateral Laplace characterization",
+              "role": "mathematical_input",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-PF-TWO-DECONVOLUTION-COLLISIONS",
+                "FACTORIAL-MULTIVARIATE-PF-SIGNED-GAMMA-STRUCTURE"
+              ]
+            },
+            {
+              "path": "factorial/image-rigidity/MULTIVARIATE_POLYA_FREQUENCY_DECONVOLUTION.md",
+              "locator": "Equations (2)–(3), reciprocal bilateral Laplace characterization",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-SFC-SCHOENBERG-POLYA-FREQUENCY-CHARACTERIZATION",
+                "FACTORIAL-MULTIVARIATE-PF-TWO-DECONVOLUTION-COLLISIONS",
+                "FACTORIAL-MULTIVARIATE-PF-SIGNED-GAMMA-STRUCTURE"
+              ]
             }
           ]
         },
@@ -644478,6 +644719,197 @@
           ],
           "verification": "source_read",
           "verification_basis": "Actual stated primary v3 Corollary2.4, following reduction paragraph and Proposition2.8 inspected. No whole-paper replay or genus-three theorem imported."
+        },
+        {
+          "id": "REF-SFC-CORVAJA-ZANNIER-2005-S-UNITS",
+          "title": "S-unit points on analytic hypersurfaces",
+          "citation": "Pietro Corvaja and Umberto Zannier, Annales scientifiques de l’École Normale Supérieure 38 (2005), 76–92.",
+          "identifiers": {
+            "doi": "10.1016/j.ansens.2004.09.003"
+          },
+          "urls": [
+            "https://numdam.org/item/10.1016/j.ansens.2004.09.003.pdf"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the theorem and its fixed-place and height assumptions.",
+          "uses": [
+            {
+              "path": "factorial/image-rigidity/MULTIVARIATE_DIFFUSE_SYLVESTER_PRIME_HEIGHT.md",
+              "locator": "Theorem 3, fixed finite set of places and height versus local magnitude",
+              "role": "context",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-DIFFUSE-SUBRESULTANT-HEIGHT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-SFC-EISENBUD-1974-FREE-RESOLUTIONS",
+          "title": "Some results on free resolutions",
+          "citation": "David Eisenbud, Proceedings of the International Congress of Mathematicians, Vancouver, 1974, vol. 1.",
+          "identifiers": {},
+          "urls": [
+            "https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1974.1/ICM1974.1.ocr.pdf#page=361"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the grade-two exactness statement and applied it to the rectangular first-subresultant map.",
+          "uses": [
+            {
+              "path": "factorial/image-rigidity/MULTIVARIATE_DIFFUSE_SYLVESTER_PRIME_HEIGHT.md",
+              "locator": "Hilbert–Burch theorem, p. 305, grade-two maximal-minor converse",
+              "role": "mathematical_input",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-GENERIC-DIFFUSE-CHARACTER-NONLIFTING"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-SFC-DEVELIN-SANTOS-STURMFELS-TROPICAL-RANK",
+          "title": "On the rank of a tropical matrix",
+          "citation": "Mike Develin, Francisco Santos, and Bernd Sturmfels, Combinatorial and Computational Geometry (2005).",
+          "identifiers": {
+            "arxiv": "math/0312114"
+          },
+          "urls": [
+            "https://arxiv.org/abs/math/0312114"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the definition of tropical nonsingularity and the associated minor rank.",
+          "uses": [
+            {
+              "path": "factorial/image-rigidity/MULTIVARIATE_TROPICAL_SYLVESTER_TERMINAL_FIFTEEN.md",
+              "locator": "Definition 1.3, the unique determinant permutation criterion",
+              "role": "mathematical_input",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-TROPICAL-MINORS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-SFC-HONG-SENDRA-TROPICAL-COMMON-ROOTS",
+          "title": "Number of common roots and resultant of two tropical univariate polynomials",
+          "citation": "Hoon Hong and J. Rafael Sendra, Journal of Algebra (2018).",
+          "identifiers": {
+            "arxiv": "1608.02394",
+            "doi": "10.1016/j.jalgebra.2018.06.027"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1608.02394"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the stated simple-root theorem and the multiple-root tropical rank example.",
+          "uses": [
+            {
+              "path": "factorial/image-rigidity/MULTIVARIATE_TROPICAL_SYLVESTER_TERMINAL_FIFTEEN.md",
+              "locator": "ArXiv v2 Section 4(2), Sylvester rank and multiple tropical roots",
+              "role": "context",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-TROPICAL-MINORS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-SFC-SCHOENBERG-POLYA-FREQUENCY-I",
+          "title": "On Pólya frequency functions. I. The totally positive functions and their Laplace transforms",
+          "citation": "I. J. Schoenberg, Journal d’Analyse Mathématique 1 (1951), 331–374.",
+          "identifiers": {
+            "doi": "10.1007/BF02790092"
+          },
+          "urls": [
+            "https://link.springer.com/article/10.1007/BF02790092"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "The characterization supplies the canonical entire product and its converse.",
+          "uses": [
+            {
+              "path": "factorial/image-rigidity/MULTIVARIATE_POLYA_FREQUENCY_DECONVOLUTION.md",
+              "locator": "Reciprocal bilateral Laplace transform theorem",
+              "role": "mathematical_input",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-PF-TWO-DECONVOLUTION-COLLISIONS",
+                "FACTORIAL-MULTIVARIATE-PF-SIGNED-GAMMA-STRUCTURE"
+              ]
+            },
+            {
+              "path": "factorial/image-rigidity/MULTIVARIATE_POLYA_FREQUENCY_DECONVOLUTION.md",
+              "locator": "Reciprocal bilateral Laplace transform theorem",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-SFC-SCHOENBERG-POLYA-FREQUENCY-CHARACTERIZATION",
+                "FACTORIAL-MULTIVARIATE-PF-TWO-DECONVOLUTION-COLLISIONS",
+                "FACTORIAL-MULTIVARIATE-PF-SIGNED-GAMMA-STRUCTURE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-SFC-DLMF-GAMMA-PRODUCT",
+          "title": "DLMF, Gamma Function, Infinite Products",
+          "citation": "NIST Digital Library of Mathematical Functions, §5.8(ii).",
+          "identifiers": {},
+          "urls": [
+            "https://dlmf.nist.gov/5.8.E2"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Checked the entire reciprocal representation and real affine factors.",
+          "uses": [
+            {
+              "path": "factorial/image-rigidity/MULTIVARIATE_POLYA_FREQUENCY_DECONVOLUTION.md",
+              "locator": "Equation 5.8.2, reciprocal Gamma canonical product",
+              "role": "mathematical_input",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-PF-TWO-DECONVOLUTION-COLLISIONS",
+                "FACTORIAL-MULTIVARIATE-PF-SIGNED-GAMMA-STRUCTURE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-SFC-GROECHENIG-INFINITE-TP-2026",
+          "title": "Infinite totally positive matrices: some open problems",
+          "citation": "Karlheinz Gröchenig, Acta Scientiarum Mathematicarum, 17 August 2026.",
+          "identifiers": {
+            "doi": "10.1007/s44146-026-00264-3"
+          },
+          "urls": [
+            "https://link.springer.com/article/10.1007/s44146-026-00264-3"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the variation-diminishing and real zero-density scope of the version of record.",
+          "uses": [
+            {
+              "path": "factorial/image-rigidity/MULTIVARIATE_POLYA_FREQUENCY_DECONVOLUTION.md",
+              "locator": "Theorem 4.9, Corollary 4.10 and Theorem 4.11, sign variations and real zero density",
+              "role": "context",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-PF-TWO-DECONVOLUTION-COLLISIONS"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -886917,6 +887349,101 @@
           ],
           "statements": [],
           "explanation": "Higher-order directed correlation cover and its transfer to balanced Gaussian partitions."
+        },
+        {
+          "path": "factorial/image-rigidity/MULTIVARIATE_DIFFUSE_SYLVESTER_PRIME_HEIGHT.md",
+          "sha256": "a96266c9de3d762567bf54a59782c31f3a7519ab9f00530b0dd296174f9a65ec",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-DIFFUSE-SUBRESULTANT-HEIGHT",
+            "FACTORIAL-MULTIVARIATE-GENERIC-DIFFUSE-CHARACTER-NONLIFTING"
+          ],
+          "dependencies": [
+            "FACTORIAL-MULTIVARIATE-DIFFUSE-CLOCK-PRIME-HEIGHT",
+            "FACTORIAL-MULTIVARIATE-DIFFUSE-PHYSICAL-EXCEPTION-POINTS",
+            "FACTORIAL-MULTIVARIATE-GENERIC-TRANSVERSE-QUADRATIC-DIFFUSE-CONTACTS"
+          ],
+          "gaps": [
+            "GAP-FACTORIAL-MULTIVARIATE-UNRESTRICTED-POSITIVE-CONTACT-NONLIFTING"
+          ],
+          "statements": [],
+          "explanation": "Subresultant weight lattice, strict factorial characters and generic positive-contact exclusion under prime-height control."
+        },
+        {
+          "path": "factorial/image-rigidity/MULTIVARIATE_TROPICAL_SYLVESTER_TERMINAL_FIFTEEN.md",
+          "sha256": "82575e4ca96efbbe73a8e1936f2ce164730c12e2a5c0094a323fe7ecbfd63463",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-TROPICAL-MINORS"
+          ],
+          "dependencies": [
+            "FACTORIAL-MULTIVARIATE-DIFFUSE-PHYSICAL-EXCEPTION-POINTS"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Claim.** At \\(p=2\\), throughout this progression the Newton and",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-TROPICAL-MINORS"
+              ]
+            }
+          ],
+          "explanation": "Tropical matching criterion and Puiseux obstructions, with the frozen terminal-fifteen experiment."
+        },
+        {
+          "path": "factorial/image-rigidity/verify_multivariate_tropical_sylvester.py",
+          "sha256": "0f944192ff1109c8210ac9b993a452d93cfe4bcf376646545ffd519da6d50e44",
+          "role": "evidence",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-TROPICAL-MINORS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact Legendre, Newton, residual and assignment comparison for the frozen inputs."
+        },
+        {
+          "path": "factorial/image-rigidity/multivariate_tropical_sylvester_verification.json",
+          "sha256": "2a8a4bf6fe91b26d8bfd118438fbb26de90e5bb657fe4a916785a1bc193adbf3",
+          "role": "evidence",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-TROPICAL-MINORS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Frozen near misses, exact ordinary profiles, results and tropical gain witnesses."
+        },
+        {
+          "path": "factorial/image-rigidity/MULTIVARIATE_POLYA_FREQUENCY_DECONVOLUTION.md",
+          "sha256": "9b5533c65bba09c49a15a333d6848e414157a333b036621dcb51397767a06375",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-PF-TWO-DECONVOLUTION-COLLISIONS",
+            "FACTORIAL-MULTIVARIATE-PF-SIGNED-GAMMA-STRUCTURE"
+          ],
+          "dependencies": [
+            "EXT-SFC-SCHOENBERG-POLYA-FREQUENCY-CHARACTERIZATION",
+            "FACTORIAL-MULTIVARIATE-MIRRORED-UNIT-GAP-ALL-ORDER",
+            "FACTORIAL-MULTIVARIATE-MATCHED-BETA-POLE-PHYSICAL-COLLISIONS",
+            "GAMMA-CONVOLUTION-APPELL-OBSTRUCTION",
+            "FACTORIAL-MULTIVARIATE-HCM-DENSITY-COMPARISON-OBSTRUCTIONS"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact integer-row links, paired PF counterexamples, signed quotient structure and Gamma obstructions."
+        },
+        {
+          "path": "factorial/image-rigidity/verify_multivariate_polya_frequency_deconvolution.py",
+          "sha256": "2518da653ed82a0bcb90ceae279c1e3c81584e88665b6a0d9d9f8e4ddb480ad1",
+          "role": "evidence",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-PF-TWO-DECONVOLUTION-COLLISIONS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact coefficient identities, explicit terminal-three and terminal-four contacts and PF test inequalities."
         }
       ]
     },

@@ -1,0 +1,1799 @@
+{
+  "ranked_cores_by_band": [
+    639,
+    638,
+    627,
+    543
+  ],
+  "targets": [
+    {
+      "core": [
+        [
+          7,
+          8
+        ]
+      ],
+      "tau_micro": 31250,
+      "lambda_micro": 28125,
+      "h": -1,
+      "approximate_reference_distance": 0.0065424135
+    },
+    {
+      "core": [
+        [
+          6,
+          7
+        ]
+      ],
+      "tau_micro": 31250,
+      "lambda_micro": 28125,
+      "h": -1,
+      "approximate_reference_distance": 0.0069377379
+    },
+    {
+      "core": [
+        [
+          5,
+          6
+        ]
+      ],
+      "tau_micro": 31250,
+      "lambda_micro": 28125,
+      "h": -1,
+      "approximate_reference_distance": 0.0074444134
+    },
+    {
+      "core": [
+        [
+          4,
+          5
+        ]
+      ],
+      "tau_micro": 31250,
+      "lambda_micro": 28125,
+      "h": -1,
+      "approximate_reference_distance": 0.0081238916
+    },
+    {
+      "core": [
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          7
+        ]
+      ],
+      "tau_micro": 31250,
+      "lambda_micro": 0,
+      "h": 0,
+      "approximate_reference_distance": 0.008678254
+    },
+    {
+      "core": [
+        [
+          6,
+          7
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "tau_micro": 31250,
+      "lambda_micro": 28125,
+      "h": -2,
+      "approximate_reference_distance": 0.0086850765
+    },
+    {
+      "core": [
+        [
+          7,
+          8
+        ]
+      ],
+      "tau_micro": 125000,
+      "lambda_micro": 90621,
+      "h": -1,
+      "approximate_reference_distance": 0.0081512821
+    },
+    {
+      "core": [
+        [
+          6,
+          7
+        ]
+      ],
+      "tau_micro": 125000,
+      "lambda_micro": 112500,
+      "h": -1,
+      "approximate_reference_distance": 0.0084572832
+    },
+    {
+      "core": [
+        [
+          5,
+          6
+        ]
+      ],
+      "tau_micro": 125000,
+      "lambda_micro": 112500,
+      "h": -1,
+      "approximate_reference_distance": 0.0088562111
+    },
+    {
+      "core": [
+        [
+          4,
+          5
+        ]
+      ],
+      "tau_micro": 125000,
+      "lambda_micro": 112500,
+      "h": -1,
+      "approximate_reference_distance": 0.0094016962
+    },
+    {
+      "core": [
+        [
+          6,
+          7
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "tau_micro": 125000,
+      "lambda_micro": 30050,
+      "h": -2,
+      "approximate_reference_distance": 0.0099269192
+    },
+    {
+      "core": [
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          7
+        ]
+      ],
+      "tau_micro": 125000,
+      "lambda_micro": 0,
+      "h": 0,
+      "approximate_reference_distance": 0.0099669535
+    },
+    {
+      "core": [
+        [
+          7,
+          8
+        ]
+      ],
+      "tau_micro": 500000,
+      "lambda_micro": -47776,
+      "h": -1,
+      "approximate_reference_distance": 0.0125725934
+    },
+    {
+      "core": [
+        [
+          6,
+          7
+        ]
+      ],
+      "tau_micro": 500000,
+      "lambda_micro": -43904,
+      "h": -1,
+      "approximate_reference_distance": 0.0127634845
+    },
+    {
+      "core": [
+        [
+          5,
+          6
+        ]
+      ],
+      "tau_micro": 500000,
+      "lambda_micro": -35262,
+      "h": -1,
+      "approximate_reference_distance": 0.0130174634
+    },
+    {
+      "core": [
+        [
+          4,
+          5
+        ]
+      ],
+      "tau_micro": 500000,
+      "lambda_micro": -16896,
+      "h": -1,
+      "approximate_reference_distance": 0.0133721813
+    },
+    {
+      "core": [
+        [
+          6,
+          7
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "tau_micro": 500000,
+      "lambda_micro": -122497,
+      "h": -2,
+      "approximate_reference_distance": 0.0136984102
+    },
+    {
+      "core": [
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          7
+        ]
+      ],
+      "tau_micro": 500000,
+      "lambda_micro": 0,
+      "h": 0,
+      "approximate_reference_distance": 0.0137530283
+    },
+    {
+      "core": [
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "tau_micro": 2000000,
+      "lambda_micro": 0,
+      "h": 0,
+      "approximate_reference_distance": 0.0149599701
+    },
+    {
+      "core": [
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "tau_micro": 4000000,
+      "lambda_micro": 0,
+      "h": 0,
+      "approximate_reference_distance": 0.0149600224
+    },
+    {
+      "core": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "tau_micro": 6000000,
+      "lambda_micro": 0,
+      "h": 0,
+      "approximate_reference_distance": 0.0149605768
+    },
+    {
+      "core": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "tau_micro": 4233333,
+      "lambda_micro": -793985,
+      "h": -4,
+      "approximate_reference_distance": 0.0149609416
+    },
+    {
+      "core": [
+        [
+          0,
+          2
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "tau_micro": 4857143,
+      "lambda_micro": -2288538,
+      "h": 4,
+      "approximate_reference_distance": 0.0149625843
+    },
+    {
+      "core": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "tau_micro": 4714286,
+      "lambda_micro": 1036802,
+      "h": 1,
+      "approximate_reference_distance": 0.0149626764
+    },
+    {
+      "core": [
+        [
+          2,
+          5
+        ],
+        [
+          7,
+          3
+        ]
+      ],
+      "tau_micro": 125000,
+      "lambda_micro": -76972,
+      "h": 1,
+      "approximate_reference_distance": 0.0201508253
+    },
+    {
+      "core": [
+        [
+          2,
+          5
+        ],
+        [
+          7,
+          3
+        ]
+      ],
+      "tau_micro": 500000,
+      "lambda_micro": -71741,
+      "h": 1,
+      "approximate_reference_distance": 0.0192231792
+    },
+    {
+      "core": [
+        [
+          2,
+          5
+        ],
+        [
+          7,
+          3
+        ]
+      ],
+      "tau_micro": 2000000,
+      "lambda_micro": -63997,
+      "h": 1,
+      "approximate_reference_distance": 0.01665605
+    }
+  ],
+  "orders": [
+    14,
+    15
+  ],
+  "prime_tests": {
+    "newton": 4723,
+    "newton_beyond_tropical": 30,
+    "residual": 20395,
+    "tested": 20662,
+    "tropical": 4718,
+    "tropical_beyond_newton": 25,
+    "tropical_beyond_residual": 4
+  },
+  "profile_tests": {
+    "newton": 324,
+    "residual": 324,
+    "tested": 324,
+    "tropical": 324
+  },
+  "diffuse_subset_prime_tests": {
+    "newton": 4304,
+    "newton_beyond_tropical": 23,
+    "residual": 19167,
+    "tested": 19418,
+    "tropical": 4298,
+    "tropical_beyond_newton": 17,
+    "tropical_beyond_residual": 4
+  },
+  "diffuse_subset_profile_tests": {
+    "newton": 289,
+    "residual": 289,
+    "tested": 289,
+    "tropical": 289
+  },
+  "distinct_first_success_primes": {
+    "newton": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      1279
+    ],
+    "residual": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "tropical": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19
+    ]
+  },
+  "tail_heights": [
+    3,
+    656641
+  ],
+  "max_tau_error": "84285707/51000000",
+  "max_lambda_error": "47642281/25500000",
+  "tropical_success_beyond_newton": {
+    "1/16/0/0/2": {
+      "newton_widths_by_denominator": [
+        [
+          1,
+          2
+        ]
+      ],
+      "residual_widths_by_denominator": [
+        [
+          1,
+          2
+        ]
+      ],
+      "deleted_row": 0,
+      "deleted_column": 25,
+      "matching_columns": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        21,
+        22,
+        23,
+        24,
+        28,
+        0,
+        1,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        27,
+        26
+      ],
+      "minimum_weight": -3093
+    },
+    "1/256/1/-1/3": {
+      "newton_widths_by_denominator": [
+        [
+          1,
+          2
+        ]
+      ],
+      "residual_widths_by_denominator": [
+        [
+          1,
+          0
+        ]
+      ],
+      "deleted_row": 0,
+      "deleted_column": 22,
+      "matching_columns": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        20,
+        21,
+        24,
+        23,
+        26,
+        25,
+        28,
+        0,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        27
+      ],
+      "minimum_weight": -14645
+    },
+    "1/1024/-1/1/2": {
+      "newton_widths_by_denominator": [
+        [
+          2,
+          2
+        ]
+      ],
+      "residual_widths_by_denominator": [
+        [
+          2,
+          2
+        ]
+      ],
+      "deleted_row": 0,
+      "deleted_column": 8,
+      "matching_columns": [
+        4,
+        5,
+        6,
+        7,
+        10,
+        9,
+        12,
+        11,
+        14,
+        23,
+        24,
+        25,
+        26,
+        27,
+        0,
+        1,
+        2,
+        3,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        28
+      ],
+      "minimum_weight": 10288
+    },
+    "7/64/0/0/2": {
+      "newton_widths_by_denominator": [
+        [
+          1,
+          2
+        ]
+      ],
+      "residual_widths_by_denominator": [
+        [
+          1,
+          2
+        ]
+      ],
+      "deleted_row": 0,
+      "deleted_column": 25,
+      "matching_columns": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        21,
+        22,
+        23,
+        24,
+        28,
+        0,
+        1,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        27,
+        26
+      ],
+      "minimum_weight": -8545
+    },
+    "16/1024/0/0/2": {
+      "newton_widths_by_denominator": [
+        [
+          1,
+          2
+        ]
+      ],
+      "residual_widths_by_denominator": [
+        [
+          1,
+          2
+        ]
+      ],
+      "deleted_row": 0,
+      "deleted_column": 23,
+      "matching_columns": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        28,
+        0,
+        1,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        25,
+        24,
+        27,
+        26
+      ],
+      "minimum_weight": -146620
+    },
+    "18/16/0/0/2": {
+      "newton_widths_by_denominator": [
+        [
+          1,
+          3
+        ]
+      ],
+      "residual_widths_by_denominator": [
+        [
+          1,
+          1
+        ]
+      ],
+      "deleted_row": 0,
+      "deleted_column": 15,
+      "matching_columns": [
+        2,
+        7,
+        8,
+        9,
+        10,
+        11,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        27,
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        12,
+        13,
+        14,
+        23,
+        24,
+        25,
+        26,
+        28
+      ],
+      "minimum_weight": -1704
+    },
+    "18/16/0/0/11": {
+      "newton_widths_by_denominator": [
+        [
+          1,
+          2
+        ]
+      ],
+      "residual_widths_by_denominator": [
+        [
+          1,
+          0
+        ]
+      ],
+      "deleted_row": 0,
+      "deleted_column": 10,
+      "matching_columns": [
+        7,
+        8,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "minimum_weight": -225
+    },
+    "18/16/-1/1/2": {
+      "newton_widths_by_denominator": [
+        [
+          1,
+          3
+        ]
+      ],
+      "residual_widths_by_denominator": [
+        [
+          1,
+          1
+        ]
+      ],
+      "deleted_row": 0,
+      "deleted_column": 4,
+      "matching_columns": [
+        12,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        20,
+        21,
+        22,
+        23,
+        27,
+        28,
+        0,
+        1,
+        2,
+        3,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        24,
+        25,
+        26
+      ],
+      "minimum_weight": -396
+    },
+    "18/16/1/-1/2": {
+      "newton_widths_by_denominator": [
+        [
+          1,
+          3
+        ]
+      ],
+      "residual_widths_by_denominator": [
+        [
+          1,
+          1
+        ]
+      ],
+      "deleted_row": 0,
+      "deleted_column": 14,
+      "matching_columns": [
+        1,
+        2,
+        6,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        0,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        26,
+        27,
+        28
+      ],
+      "minimum_weight": -1676
+    },
+    "18/64/0/0/2": {
+      "newton_widths_by_denominator": [
+        [
+          1,
+          3
+        ]
+      ],
+      "residual_widths_by_denominator": [
+        [
+          1,
+          1
+        ]
+      ],
+      "deleted_row": 0,
+      "deleted_column": 15,
+      "matching_columns": [
+        2,
+        7,
+        8,
+        9,
+        10,
+        11,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        27,
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        12,
+        13,
+        14,
+        23,
+        24,
+        25,
+        26,
+        28
+      ],
+      "minimum_weight": -9848
+    },
+    "18/64/-1/1/2": {
+      "newton_widths_by_denominator": [
+        [
+          1,
+          3
+        ]
+      ],
+      "residual_widths_by_denominator": [
+        [
+          1,
+          1
+        ]
+      ],
+      "deleted_row": 0,
+      "deleted_column": 4,
+      "matching_columns": [
+        12,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        20,
+        21,
+        22,
+        23,
+        27,
+        28,
+        0,
+        1,
+        2,
+        3,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        24,
+        25,
+        26
+      ],
+      "minimum_weight": -1356
+    },
+    "18/64/1/-1/2": {
+      "newton_widths_by_denominator": [
+        [
+          1,
+          3
+        ]
+      ],
+      "residual_widths_by_denominator": [
+        [
+          1,
+          1
+        ]
+      ],
+      "deleted_row": 0,
+      "deleted_column": 14,
+      "matching_columns": [
+        1,
+        2,
+        6,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        0,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        26,
+        27,
+        28
+      ],
+      "minimum_weight": -5644
+    },
+    "18/256/0/0/2": {
+      "newton_widths_by_denominator": [
+        [
+          1,
+          3
+        ]
+      ],
+      "residual_widths_by_denominator": [
+        [
+          1,
+          1
+        ]
+      ],
+      "deleted_row": 0,
+      "deleted_column": 15,
+      "matching_columns": [
+        2,
+        7,
+        8,
+        9,
+        10,
+        11,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        27,
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        12,
+        13,
+        14,
+        23,
+        24,
+        25,
+        26,
+        28
+      ],
+      "minimum_weight": -52024
+    },
+    "18/256/-1/1/2": {
+      "newton_widths_by_denominator": [
+        [
+          1,
+          3
+        ]
+      ],
+      "residual_widths_by_denominator": [
+        [
+          1,
+          1
+        ]
+      ],
+      "deleted_row": 0,
+      "deleted_column": 4,
+      "matching_columns": [
+        12,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        20,
+        21,
+        22,
+        23,
+        27,
+        28,
+        0,
+        1,
+        2,
+        3,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        24,
+        25,
+        26
+      ],
+      "minimum_weight": -5196
+    },
+    "18/256/1/-1/2": {
+      "newton_widths_by_denominator": [
+        [
+          1,
+          3
+        ]
+      ],
+      "residual_widths_by_denominator": [
+        [
+          1,
+          1
+        ]
+      ],
+      "deleted_row": 0,
+      "deleted_column": 14,
+      "matching_columns": [
+        1,
+        2,
+        6,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        0,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        26,
+        27,
+        28
+      ],
+      "minimum_weight": -22348
+    },
+    "18/1024/0/0/2": {
+      "newton_widths_by_denominator": [
+        [
+          1,
+          3
+        ]
+      ],
+      "residual_widths_by_denominator": [
+        [
+          1,
+          1
+        ]
+      ],
+      "deleted_row": 0,
+      "deleted_column": 15,
+      "matching_columns": [
+        2,
+        7,
+        8,
+        9,
+        10,
+        11,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        27,
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        12,
+        13,
+        14,
+        23,
+        24,
+        25,
+        26,
+        28
+      ],
+      "minimum_weight": -259128
+    },
+    "18/1024/-1/1/2": {
+      "newton_widths_by_denominator": [
+        [
+          1,
+          3
+        ]
+      ],
+      "residual_widths_by_denominator": [
+        [
+          1,
+          1
+        ]
+      ],
+      "deleted_row": 0,
+      "deleted_column": 4,
+      "matching_columns": [
+        12,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        20,
+        21,
+        22,
+        23,
+        27,
+        28,
+        0,
+        1,
+        2,
+        3,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        24,
+        25,
+        26
+      ],
+      "minimum_weight": -20556
+    },
+    "18/1024/1/-1/2": {
+      "newton_widths_by_denominator": [
+        [
+          1,
+          3
+        ]
+      ],
+      "residual_widths_by_denominator": [
+        [
+          1,
+          1
+        ]
+      ],
+      "deleted_row": 0,
+      "deleted_column": 14,
+      "matching_columns": [
+        1,
+        2,
+        6,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        0,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        26,
+        27,
+        28
+      ],
+      "minimum_weight": -89164
+    },
+    "19/64/-1/1/3": {
+      "newton_widths_by_denominator": [
+        [
+          1,
+          2
+        ]
+      ],
+      "residual_widths_by_denominator": [
+        [
+          1,
+          1
+        ]
+      ],
+      "deleted_row": 0,
+      "deleted_column": 22,
+      "matching_columns": [
+        1,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        23,
+        24,
+        28,
+        0,
+        2,
+        3,
+        4,
+        5,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        25,
+        26,
+        27
+      ],
+      "minimum_weight": -4452
+    },
+    "19/64/1/-1/3": {
+      "newton_widths_by_denominator": [
+        [
+          1,
+          2
+        ]
+      ],
+      "residual_widths_by_denominator": [
+        [
+          1,
+          1
+        ]
+      ],
+      "deleted_row": 0,
+      "deleted_column": 13,
+      "matching_columns": [
+        1,
+        5,
+        6,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        28,
+        0,
+        2,
+        3,
+        4,
+        8,
+        7,
+        10,
+        9,
+        12,
+        11,
+        24,
+        25,
+        26,
+        27
+      ],
+      "minimum_weight": -1060
+    },
+    "19/1024/0/0/3": {
+      "newton_widths_by_denominator": [
+        [
+          1,
+          11
+        ]
+      ],
+      "residual_widths_by_denominator": [
+        [
+          1,
+          0
+        ]
+      ],
+      "deleted_row": 0,
+      "deleted_column": 1,
+      "matching_columns": [
+        15,
+        2,
+        3,
+        18,
+        5,
+        6,
+        21,
+        8,
+        9,
+        24,
+        11,
+        12,
+        27,
+        28,
+        0,
+        14,
+        4,
+        16,
+        17,
+        7,
+        19,
+        20,
+        10,
+        22,
+        23,
+        13,
+        25,
+        26
+      ],
+      "minimum_weight": -13338
+    },
+    "21/16/1/-1/5": {
+      "newton_widths_by_denominator": [
+        [
+          1,
+          4
+        ]
+      ],
+      "residual_widths_by_denominator": [
+        [
+          1,
+          0
+        ]
+      ],
+      "deleted_row": 0,
+      "deleted_column": 16,
+      "matching_columns": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        17,
+        18,
+        19,
+        25,
+        26,
+        27,
+        28,
+        0,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "minimum_weight": -519
+    },
+    "21/256/1/-1/5": {
+      "newton_widths_by_denominator": [
+        [
+          1,
+          4
+        ]
+      ],
+      "residual_widths_by_denominator": [
+        [
+          1,
+          0
+        ]
+      ],
+      "deleted_row": 0,
+      "deleted_column": 7,
+      "matching_columns": [
+        1,
+        6,
+        12,
+        8,
+        9,
+        10,
+        11,
+        17,
+        18,
+        19,
+        22,
+        23,
+        24,
+        28,
+        0,
+        2,
+        3,
+        4,
+        5,
+        16,
+        13,
+        14,
+        15,
+        20,
+        21,
+        25,
+        26,
+        27
+      ],
+      "minimum_weight": -8840
+    },
+    "23/64/-1/1/5": {
+      "newton_widths_by_denominator": [
+        [
+          1,
+          5
+        ]
+      ],
+      "residual_widths_by_denominator": [
+        [
+          1,
+          0
+        ]
+      ],
+      "deleted_row": 0,
+      "deleted_column": 23,
+      "matching_columns": [
+        1,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        24,
+        25,
+        26,
+        27,
+        28,
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "minimum_weight": -1890
+    },
+    "24/256/0/0/7": {
+      "newton_widths_by_denominator": [
+        [
+          1,
+          2
+        ]
+      ],
+      "residual_widths_by_denominator": [
+        [
+          1,
+          1
+        ]
+      ],
+      "deleted_row": 0,
+      "deleted_column": 19,
+      "matching_columns": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        0,
+        1,
+        4,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        28
+      ],
+      "minimum_weight": -6180
+    }
+  },
+  "progression": {
+    "start": 1024,
+    "period": 76,
+    "largest_ramp_valuation_at_start": 8,
+    "common_slope": "1/2",
+    "leading_assignment_weight": 10,
+    "deleted_row": 0,
+    "deleted_column": 8,
+    "matching_columns": [
+      4,
+      5,
+      6,
+      7,
+      10,
+      9,
+      12,
+      11,
+      14,
+      23,
+      24,
+      25,
+      26,
+      27,
+      0,
+      1,
+      2,
+      3,
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      28
+    ],
+    "minimum_weight": 10288
+  },
+  "sparse_face_control": {
+    "rows": [
+      [
+        5,
+        9
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        9,
+        1
+      ]
+    ],
+    "prime": 19,
+    "newton_widths_by_denominator": [
+      [
+        1,
+        5
+      ]
+    ],
+    "residual_widths_by_denominator": [
+      [
+        1,
+        0
+      ]
+    ],
+    "coefficient_valuations": [
+      [
+        0,
+        0,
+        1,
+        1,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        1,
+        2,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        1,
+        -1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "deleted_row": 0,
+    "deleted_column": 7,
+    "matching_columns": [
+      1,
+      6,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      0,
+      2,
+      3,
+      4,
+      5,
+      8,
+      9,
+      10,
+      11,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "minimum_weight": -21
+  }
+}
