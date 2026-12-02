@@ -663,10 +663,18 @@ def run(settings, minimum, previous=None, seeds=(), shard=None):
         head = get_head(box)
         reason = "priced-coordinate" if head is None else box_reason(box, head, regret_coordinates=chart)
         geometry_mode = None
+        if reason is None and settings.get("d3"):
+            reason = geometry_reason(box, chart, "d3", d3=True)
+            if reason is not None:
+                geometry_mode = "d3"
         if reason is None and settings.get("geometry"):
             reason = geometry_reason(box, chart, "direct")
             if reason is not None:
                 geometry_mode = "direct"
+            elif not chart:
+                reason = geometry_reason(box, chart, "projected-sharp")
+                if reason is not None:
+                    geometry_mode = "projected-sharp"
         witness = None
         rows = None
         if reason is None and (bank.entries or counts["dual_attempted"] < settings["dual"]):
@@ -747,7 +755,8 @@ def run(settings, minimum, previous=None, seeds=(), shard=None):
     return {
         "correlation": str(RHO), "anchors": list(map(str, ANCHORS)),
         "status": "excluded" if not unresolved else "incomplete",
-        "scope": "right contacts at the target, with the stated mismatch cutoff",
+        "scope": ("right contacts at the target, with the stated mismatch cutoff"
+                  + (", restricted to simultaneous D3 representatives" if settings.get("d3") else "")),
         "min_mismatch": str(minimum), "settings": settings,
         "parameters": REGRET_PARAMETERS if chart else PARAMETERS, "root": encode(root), "counts": dict(counts),
         "coordinate_bounds": [[str(lo), str(hi)] for lo, hi in moment_bounds],
@@ -790,8 +799,24 @@ def parallel_resume(settings, minimum, previous, seeds, workers):
     return result
 
 
-def geometry_reason(box, chart, mode):
+def geometry_reason(box, chart, mode, *, witness=None, d3=False):
     from three_cell_signed_contact_geometry import centroid_reason, quadratic_geometry_reason
+
+    if mode in ("d3", "projected-sharp", "projected-joint"):
+        from check_three_cell_signed_contact_projection import (
+            deserialize_proof, joint_cut, joint_excludes, outside_wedge, sharp_reason,
+        )
+        if chart:
+            raise ValueError("Projected proof uses the original centroid coordinates")
+        if mode == "d3":
+            if not d3:
+                raise ValueError("D3 prune outside a representative cover")
+            return "centroid-d3-wedge" if outside_wedge(box) else None
+        if mode == "projected-sharp":
+            return "projected-centroid-second-moment" if sharp_reason(box) is not None else None
+        direction, scores = deserialize_proof(witness)
+        return ("projected-quadratic-support"
+                if joint_excludes(box, joint_cut(direction, scores)) else None)
 
     if mode not in ("centroid", "quadratic", "direct"):
         raise ValueError(f"Unknown projected proof mode {mode!r}")
@@ -854,11 +879,15 @@ def replay(record):
             if entry["box"] != encode(box):
                 raise ValueError(f"Incorrect frontier box {path}")
             return
-        head = prepare_head(box, moment_bounds, base_grid.reference_moments, chart)
         reason = entry["reason"]
         if "geometry" in entry:
-            valid = geometry_reason(box, chart, entry["geometry"]) == reason
-        elif reason == "priced-coordinate":
+            valid = geometry_reason(box, chart, entry["geometry"], witness=entry.get("witness"),
+                                    d3=record["settings"].get("d3") is True) == reason
+            if not valid:
+                raise ValueError(f"Failed directed replay at {path}")
+            return
+        head = prepare_head(box, moment_bounds, base_grid.reference_moments, chart)
+        if reason == "priced-coordinate":
             valid = head is None
         elif head is None:
             valid = False
@@ -975,6 +1004,8 @@ def main():
         settings = dict(settings, focus=[], **{key: previous["settings"][key]
                                                 for key in ("radial", "angular", "cutoff")})
         settings["regret_coordinates"] = previous["settings"].get("regret_coordinates", False)
+        if previous["settings"].get("d3") is True:
+            settings["d3"] = True
         if args.proof_grid is None:
             settings["proof_grid"] = previous["settings"].get("proof_grid")
         settings["budget"] = previous["counts"]["visited"] + args.budget

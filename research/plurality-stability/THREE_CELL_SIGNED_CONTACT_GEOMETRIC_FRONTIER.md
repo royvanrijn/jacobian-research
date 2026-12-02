@@ -174,3 +174,185 @@ and these integration bounds concern the fixed correlation \(3/4\).
 [Wider-strip score floor](THREE_CELL_SIGNED_CONTACT_NORMALIZED_LOCAL.md#a-sharper-local-cutoff) ·
 [Directed assignment evaluator](three_cell_signed_contact_assignment.py) ·
 [Resumable driver](check_three_cell_signed_contact_global.py)
+
+## Centroid-conditioned projected second moments
+
+Let \(f_i(z)=\mathbb P(X\in A_i\mid e\cdot X=z)\) for a unit vector
+\(e\), where \(X\sim\gamma_2\). For any one label, write its projected
+mass, first moment and raw second moment as \(p,m,v\). Here
+\(0\le f_i\le1\) and \(\sum_i f_i=1\). If \([a,b]\) has the prescribed
+mass and first moment, its raw second moment
+\[
+ V_p(m)=p+a\phi(a)-b\phi(b)
+\]
+is the minimum. The integral of
+\((z-a)(z-b)(f_i-1_{[a,b]})\) is nonnegative pointwise.
+Its mass and first-moment terms integrate to zero, leaving the
+difference in second moments. To see existence, set
+\(a=\Phi^{-1}(u)\), \(b=\Phi^{-1}(u+p)\) for \(0<u<1-p\).
+The interval centroid \(\phi(a)-\phi(b)\) has derivative \(b-a>0\)
+and reaches the two tail centroids in the limits. Those are the
+extreme first moments by the corresponding linear threshold
+inequality. Applying the same argument to the complement gives the
+sharp upper bound \(1-V_{1-p}(-m)\).
+
+For replay it is enough to use supporting affine functions
+of \(|m|\). For any \(a,b\) with \(a\le b\) and \(a+b\ge0\), the
+inequality and its reflection give
+\[
+ v\ge (a+b)|m|-abp
+       +(1+ab)(\Phi(b)-\Phi(a))-b\phi(a)+a\phi(b).
+\]
+The right side comes from integrating the negative part of the
+quadratic on \([a,b]\). This enclosure is valid for any chosen width
+even if the numerical mass search stops before reaching \(p\).
+The checker uses dyadic slopes and widths and rounds the intercepts
+down. It evaluates the upper hull at a rounded-down lower bound on
+\(|m|\). The complement construction then yields an upper bound
+on \(v\). The tables for masses \(1/3,2/3\) are reused for every
+label in fourteen directions.
+
+The exact sum of the three raw second moments in every direction
+is 1. This gives another rejection after intersecting the scalar
+bounds with the projected quadratic box. A further pass works on
+the centered second-moment matrices
+\[
+ H_i=\begin{pmatrix}\sqrt2\,q_{i,xx}&q_{i,xy}\\
+                        q_{i,xy}&\sqrt2\,q_{i,yy}\end{pmatrix}.
+\]
+It scales their entries by \(3\cdot 2^{42}\) and encloses them
+outwards by integers. A projection along \((a,b)/\sqrt{a^2+b^2}\)
+then has integer coefficients \(a^2,2ab,b^2\). Bounds on one coordinate
+follow by subtracting the extrema of the other terms and rounding
+the inferred interval outwards. Two sweeps propagate these
+inequalities and \(\sum_i H_i=0\) in the same box. A contradiction
+excludes the entire box.
+[Directed bounds](three_cell_signed_contact_projection.py)
+
+## Joint quadratic support and symmetry
+
+For rational scores \(P_i(z)=\lambda_i z^2+\mu_i z+\beta_i\), the
+pointwise winner inequality gives
+\[
+ \sum_i(\lambda_i v_i+\mu_i m_i+\beta_i/3)
+ \le \mathbb E\max_i P_i(Z),\qquad Z\sim\gamma_1.
+\]
+The weighted sum is affine in the nine box coordinates. The
+verifier encloses pairwise crossings of the quadratics with Arb,
+merges overlapping brackets, and picks the exact winner at a
+rational point of each intervening interval. The winner stays
+constant there. Integration uses the three Gaussian interval
+moments with primitives \(\Phi(z),-\phi(z),\Phi(z)-z\phi(z)\).
+Within each root bracket, take the largest lower score bound and
+the largest upper score bound. The resulting range encloses the
+winning value and is multiplied by the bracket mass. Equal polynomials and zero-width brackets give
+the same integral regardless of the choice of tied label.
+
+Numerical balance prices propose coefficients only. Each exclusion
+must compare a directed lower bound on the affine left side with a
+directed upper bound on the envelope. The tested order-two bank uses
+eight directions and primitive slopes in \([-2,2]^4\) with the third
+polynomial zero. After sharp projected propagation it supplies no
+additional single-cut exclusions on the retained cover.
+[Gaussian quadratic envelope](three_cell_signed_contact_envelope.py)
+
+A simultaneous orthogonal symmetry \(Q\) of the simplex and label
+permutation with \(Qu_i=u_{\pi(i)}\) transforms \(B\) to \(QBQ^{\mathsf T}\)
+and \(H_i\) to \(QH_iQ^{\mathsf T}\) in label \(\pi(i)\). The trace
+and the right-contact hypotheses are invariant. The traceless
+centroid coordinates \(((a-d)/2,b)\) are rotated by twice the
+rotation angle of \(Q\), or reflected. Every orbit therefore has a
+representative in
+\[
+ a\ge d,\qquad b\ge0,\qquad 2b\le\sqrt3(a-d).
+\]
+For a rectangular centroid box, put \(x=a_{\max}-d_{\min}\).
+The intersection with this wedge is empty exactly if \(x<0\),
+\(b_{\max}<0\), or \(b_{\min}>0\) and \(4b_{\min}^2>3x^2\).
+The last comparison is applied after the first two. The closed
+boundary is retained. The wedge is optional when materializing
+a resume receipt. Wedge discards account for equivalent
+representatives and are tracked separately from infeasibility.
+
+## Projected replay and remaining obstruction
+
+The projected cuts remove 16,749 of the 68,456 surviving boxes,
+followed by 2,505 more from propagation. The additional excluded
+fraction of the original ambient box is \(7225271/1073741824\).
+The total excluded fraction is \(523891775/536870912\), about 97.58%,
+with 49,202 boxes left. The optional wedge leaves 5,643 representatives,
+with ambient volume \(8395/2097152\) of the original root.
+
+    .venv/bin/python research/plurality-stability/check_three_cell_signed_contact_projection.py \
+      --verify research/plurality-stability/three_cell_signed_contact_projection_verification.json
+
+Use `--materialize /tmp/contact-resume.json --d3` on that command to
+write a resume input restricted to the wedge. The replayer checks
+the entire earlier cover and the new proof masks. The compact
+receipt stores the exact inherited hash, mask indices and
+any rational quadratic support witnesses.
+[Verifier](check_three_cell_signed_contact_projection.py) ·
+[Projected receipt](three_cell_signed_contact_projection_verification.json)
+
+Pure moment feasibility cannot remove every remaining box. Let
+\(T_i\) denote the three regular sectors, and use \(T_i\) outside
+the disk of radius \(R=3/4\) and \(ST_i\) inside, where
+\[
+ S=\frac1{41}\begin{pmatrix}40&9\\9&-40\end{pmatrix}.
+\]
+This is an ordinary partition balanced at each radius. Set
+\[
+ \alpha=\operatorname{erf}(R/\sqrt2)-\sqrt{2/\pi} R e^{-R^2/2},
+ \qquad
+ \beta=1-(1+R^2/2)e^{-R^2/2}.
+\]
+Integrating the first and second radial moment densities over the
+disk gives the fractions \(\alpha\) and \(\beta\), respectively.
+The centroid matrix is \(\sqrt{3/(8\pi)}((1-\alpha)I+\alpha S)\).
+The centered second-moment matrices are
+\((1-\beta)H_i(T)+\beta S H_i(T)S\). Centering by the overall
+Gaussian identity gives this formula because every radius has equal
+label masses, and the degree-two trace of each label is zero.
+The receipt checks strict membership in the wedge and in the
+interior of a surviving box, with aligned first-moment regret
+about \(0.0340\), above the local cutoff.
+
+In fact the box contains an open set of realizable moment vectors.
+Mix this assignment with a small constant uniform assignment.
+The moments remain strictly in the box, and the label weights
+are uniformly interior. On a bounded open square, the Gram matrix
+of the Hermites of degree at most two is positive definite, since
+a nonzero quadratic polynomial cannot vanish on that square.
+Perturb the first two label weights by independent linear
+combinations of these Hermites supported on the square, with
+opposite total change to the third. The Gram matrix realizes all
+sufficiently small prescribed moment changes preserving masses
+and the linear alignment constraints. Strict positive definiteness
+of \(B\) persists. Finite purification realizes each tuple by an
+ordinary partition. Hence even exact feasibility cuts on the
+first two degrees leave part of the frontier. The displayed
+partition itself is strictly suboptimal by equal-width radial
+untwisting. The needed exclusion must distinguish such feasible
+moment profiles using contact, stationarity or stability.
+[Finite purification](THREE_CELL_HERMITE_SEPARATION.md) ·
+[Radial untwisting](THREE_CELL_RADIAL_UNTWISTING.md)
+
+
+The resumed priced tests on the wedge visited 24 boxes with the
+constraint-generation proposer on a \(16\times12\) grid, and 12
+boxes with the direct proposer on a \(24\times16\) grid. The cutoff
+was 8, with selective depth 2 and panel budget 24 in both runs.
+Neither yielded an additional exclusion. The direct proposer now
+honors the documented zero cut-limit setting. The search remains
+incomplete at \(3/4\), and the certified global interval is unchanged.
+
+    .venv/bin/python research/plurality-stability/check_three_cell_signed_contact_global.py \
+      --resume /tmp/contact-resume.json --budget 12 --dual 12 \
+      --proof-grid 24 16 8 --support-refinement 2 24 --cut-limit 0 \
+      --reuse 8 --no-sweep --axis-probes 0 --workers 3 --geometry
+
+Change the trial budgets to 24, proof grid to 16 12 8, and cut
+limit to 48 to repeat the constraint-generation probe. The generation
+and replay used Python 3.12.3, python-flint 0.9.0, NumPy 1.26.4,
+and SciPy 1.14.1. The proof of each retained exclusion uses
+directed arithmetic and does not depend on floating optimization.

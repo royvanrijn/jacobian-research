@@ -205,7 +205,7 @@ class DualProposer:
             floors = self._floors(direction, prices, allowed)
         else:
             floors = self.means, self.means
-        if cut_limit is not None:
+        if cut_limit:
             if seed is None:
                 seed = [0] * len(rows), [0, 0, 0]
             return self._cut_proposal(matrix, bounds, objective, allowed, floors, shared, seed, cut_limit)

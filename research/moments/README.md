@@ -547,6 +547,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | A practical explicit local cutoff and regret coordinates for the signed three-cell test | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_NORMALIZED_LOCAL.md) |
 | Adaptive signed-contact cover with four certified depth-six exclusions | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GLOBAL_SOLVER.md) |
 | A factored geometric replay covers 96.91 percent of the signed-contact ambient box | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
+| Centroid-conditioned Gaussian moments refine the signed-contact cover | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | A directed normal-strip price bound on the signed-regret scale | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Circular purity exclusion at right contacts through three quarters | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_TEST.md) |
 | Score reversal at four fifths for the fixed signed multiplier 1/3 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_TEST.md) |

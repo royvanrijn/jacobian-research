@@ -12109,7 +12109,7 @@
           "state": "proved",
           "canonical_source": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GLOBAL_SOLVER.md",
           "checker": "plurality-stability/check_three_cell_signed_contact_global.py",
-          "artifact_hash": "sha256:2ab4c27ace8424fd21564ca08872ce9c614a19a7f5c219988067a4de422e4906",
+          "artifact_hash": "sha256:86e7e2f9131e52a5902ffc18a1efb830e5a325e020a02d2caffebf31bce728c4",
           "evidence": [
             "plurality-stability/three_cell_signed_contact_global_verification.json",
             "plurality-stability/three_cell_signed_contact_assignment.py",
@@ -12164,7 +12164,7 @@
           "state": "proved",
           "canonical_source": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GLOBAL_SOLVER.md",
           "checker": "plurality-stability/check_three_cell_signed_contact_global.py",
-          "artifact_hash": "sha256:2ab4c27ace8424fd21564ca08872ce9c614a19a7f5c219988067a4de422e4906",
+          "artifact_hash": "sha256:86e7e2f9131e52a5902ffc18a1efb830e5a325e020a02d2caffebf31bce728c4",
           "evidence": [
             "plurality-stability/three_cell_signed_contact_adaptive_verification.json",
             "plurality-stability/three_cell_signed_contact_search.py",
@@ -12213,6 +12213,45 @@
               "quantity": "Certified excluded fraction of the signed-contact ambient moment box",
               "sense": "lower",
               "expression": "1040558279/1073741824",
+              "domain": "Original nine-coordinate centroid-gauged right-contact search box",
+              "parameters": {
+                "rho": "3/4"
+              },
+              "units": "fraction"
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-SIGNED-CONTACT-PROJECTED-PARTIAL-COVER",
+          "title": "Centroid-conditioned Gaussian moments refine the signed-contact cover",
+          "scope": "At r=3/4, directed sharp projected moment inequalities and cross-direction propagation exclude 19254 of the 68456 boxes in the factored parent cover. The total excluded fraction of the original ambient box is 523891775/536870912 and 49202 boxes remain. A simultaneous D3 restriction leaves 5643 representative boxes. An open set of surviving first and second moment vectors has ordinary balanced partition realizers; feasibility of those moments alone cannot close the cover.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
+          "checker": "plurality-stability/check_three_cell_signed_contact_projection.py",
+          "artifact_hash": "sha256:f180389e078eea7e319a1036fda12c4e2e749817e3ecad4197b16d894c658c71",
+          "evidence": [
+            "plurality-stability/three_cell_signed_contact_projection_verification.json",
+            "plurality-stability/three_cell_signed_contact_projection.py",
+            "plurality-stability/three_cell_signed_contact_envelope.py",
+            "plurality-stability/check_three_cell_signed_contact_centroid.py",
+            "plurality-stability/three_cell_signed_contact_geometric_verification.json",
+            "plurality-stability/check_three_cell_signed_contact_global.py"
+          ],
+          "proof_type": "Written analytic proof and directed interval replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal replay of all parent proofs and projected masks, with an explicit balanced realization in the interior of a surviving box. Wedge discards are separate from geometric infeasibility.",
+          "replay_commands": [
+            ".venv/bin/python research/plurality-stability/check_three_cell_signed_contact_projection.py --verify research/plurality-stability/three_cell_signed_contact_projection_verification.json"
+          ],
+          "bounds": [
+            {
+              "quantity": "Certified excluded fraction of the signed-contact ambient moment box",
+              "sense": "lower",
+              "expression": "523891775/536870912",
               "domain": "Original nine-coordinate centroid-gauged right-contact search box",
               "parameters": {
                 "rho": "3/4"
@@ -346358,7 +346397,7 @@
         "id": "GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY",
         "kind": "gap",
         "title": "Signed finite Hermite comparison for distant three-cell right contacts",
-        "scope": "Cover ordinary balanced planar right-contact candidates away from the simplex orbit. The signed degree-two test at rho=3/4 has a directed local gap, and an actual right contact through 3/4 must have E and M greater than 61/200. Exact transport moment constraints are available. The far degree-two or multi-cutoff comparison remains unresolved. Exact disagreement and shared lower and upper anchor budgets reduce the scalar spectrum constraints to a common integer-interpolated mean window. Actual spatial realizability and global exclusion remain open. At 3/4 a directed executable moment cover excludes 68 boxes and retains 888 unresolved frontier boxes in its first recorded run. The signed local argument now applies on the explicit aligned-regret radius 2^-362. The adaptive search and cached support replay certify four shallow priced exclusions with exact ambient volume 1/16. The retained root cover has 665 excluded and 799 unresolved boxes. The improved explicit local radius is 1/6400000000 in aligned first-moment regret. A factored centroid and conditional covariance replay now excludes 1040558279/1073741824 of the original ambient moment box and retains a nonempty frontier. Linked score integration and normal-strip bounds control the kernel correction at the signed-regret scale for small head perturbations.",
+        "scope": "Cover ordinary balanced planar right-contact candidates away from the simplex orbit. The signed degree-two test at rho=3/4 has a directed local gap, and an actual right contact through 3/4 must have E and M greater than 61/200. Exact transport moment constraints are available. The far degree-two or multi-cutoff comparison remains unresolved. Exact disagreement and shared lower and upper anchor budgets reduce the scalar spectrum constraints to a common integer-interpolated mean window. Actual spatial realizability and global exclusion remain open. At 3/4 a directed executable moment cover excludes 68 boxes and retains 888 unresolved frontier boxes in its first recorded run. The signed local argument now applies on the explicit aligned-regret radius 2^-362. The adaptive search and cached support replay certify four shallow priced exclusions with exact ambient volume 1/16. The retained root cover has 665 excluded and 799 unresolved boxes. The improved explicit local radius is 1/6400000000 in aligned first-moment regret. A factored centroid and conditional covariance replay now excludes 1040558279/1073741824 of the original ambient moment box and retains a nonempty frontier. Linked score integration and normal-strip bounds control the kernel correction at the signed-regret scale for small head perturbations. Sharp projected moment bounds now raise the exact ambient exclusion to 523891775/536870912; the D3 representative frontier has 5643 boxes. An open set in that frontier is realizable by balanced partitions, so the remaining exclusion needs contact-specific information.",
         "status": "open",
         "topic": "moments",
         "origin": "internal",
@@ -346408,13 +346447,23 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-            "sha256": "5bd46a328d1d63bb0e1715f76bc1e63772d8f674db6baba0c91c2d0fe713fbc2",
+            "sha256": "944a059fdef82ace1518b2b057ac418888ebf956e6dd6b589a7ef1714b4340b9",
             "locator": "Factored geometric subdivision and regret-scale pricing"
           },
           {
             "path": "plurality-stability/three_cell_signed_contact_geometric_verification.json",
             "sha256": "175a4a9cc606b37319e21b7538f46ebb663b4b31dcbbea36e2f3cd067c539f2b",
             "locator": "Retained factored geometric cover at depth eleven"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
+            "sha256": "944a059fdef82ace1518b2b057ac418888ebf956e6dd6b589a7ef1714b4340b9",
+            "locator": "Centroid-conditioned projected second moments; Joint quadratic support and symmetry; Projected replay and remaining obstruction"
+          },
+          {
+            "path": "plurality-stability/three_cell_signed_contact_projection_verification.json",
+            "sha256": "de9c4a06651b71fd20e01e5962b7093a9b4259c4061c750f7225fc41d2fbaeb4",
+            "locator": "Checked projected moment masks on the depth-eleven geometric cover"
           }
         ],
         "next_action": "Use the factored surviving slices for targeted priced optimization. The shape constraints and regret-scale support estimates still need a signed lower bound on every survivor at the target."
@@ -555904,7 +555953,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "5bd46a328d1d63bb0e1715f76bc1e63772d8f674db6baba0c91c2d0fe713fbc2",
+          "sha256": "944a059fdef82ace1518b2b057ac418888ebf956e6dd6b589a7ef1714b4340b9",
           "locator": "Directed centroid and covariance conditions; Factored subdivision and replay"
         }
       },
@@ -555920,7 +555969,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "5bd46a328d1d63bb0e1715f76bc1e63772d8f674db6baba0c91c2d0fe713fbc2",
+          "sha256": "944a059fdef82ace1518b2b057ac418888ebf956e6dd6b589a7ef1714b4340b9",
           "locator": "Priced support at the regret scale"
         }
       },
@@ -555972,6 +556021,21 @@
           "locator": "Assign to the nearest axis; The mixed-axis replay has only a short degree interval; Replay and cost"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-SIGNED-CONTACT-PROJECTED-PARTIAL-COVER",
+        "premises": [
+          "PIS-THREE-CELL-SIGNED-CONTACT-GEOMETRIC-PARTIAL-COVER",
+          "PIS-THREE-CELL-SIGNED-CONTACT-NORMALIZED-LOCAL-AT-THREE-QUARTERS"
+        ],
+        "conclusion": "PIS-THREE-CELL-SIGNED-CONTACT-PROJECTED-PARTIAL-COVER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
+          "sha256": "944a059fdef82ace1518b2b057ac418888ebf956e6dd6b589a7ef1714b4340b9",
+          "locator": "Centroid-conditioned projected second moments; Joint quadratic support and symmetry; Projected replay and remaining obstruction"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -892455,7 +892519,7 @@
         },
         {
           "path": "plurality-stability/check_three_cell_signed_contact_global.py",
-          "sha256": "2ab4c27ace8424fd21564ca08872ce9c614a19a7f5c219988067a4de422e4906",
+          "sha256": "86e7e2f9131e52a5902ffc18a1efb830e5a325e020a02d2caffebf31bce728c4",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-SIGNED-CONTACT-DIRECTED-PARTIAL-MOMENT-COVER",
@@ -892808,7 +892872,7 @@
         },
         {
           "path": "plurality-stability/three_cell_signed_contact_search.py",
-          "sha256": "5c56085bc1413da9baffb2cc0bc465d0ed9d63fe709cde6b5ff80979a36192a9",
+          "sha256": "523dfc861b837a1563896e493293712fc7ae4b0f3d49a1cc423548d82637b83b",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-SIGNED-CONTACT-ADAPTIVE-PARTIAL-COVER"
@@ -892844,11 +892908,12 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "5bd46a328d1d63bb0e1715f76bc1e63772d8f674db6baba0c91c2d0fe713fbc2",
+          "sha256": "944a059fdef82ace1518b2b057ac418888ebf956e6dd6b589a7ef1714b4340b9",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-SIGNED-CONTACT-GEOMETRIC-PARTIAL-COVER",
-            "PIS-THREE-CELL-SIGNED-NORMAL-STRIP-SUPPORT-BOUND"
+            "PIS-THREE-CELL-SIGNED-NORMAL-STRIP-SUPPORT-BOUND",
+            "PIS-THREE-CELL-SIGNED-CONTACT-PROJECTED-PARTIAL-COVER"
           ],
           "dependencies": [
             "PIS-THREE-CELL-SIGNED-CONTACT-ADAPTIVE-PARTIAL-COVER",
@@ -892872,6 +892937,12 @@
               "locator": "Priced support at the regret scale",
               "nodes": [
                 "PIS-THREE-CELL-SIGNED-NORMAL-STRIP-SUPPORT-BOUND"
+              ]
+            },
+            {
+              "locator": "Centroid-conditioned projected second moments; Joint quadratic support and symmetry; Projected replay and remaining obstruction",
+              "nodes": [
+                "PIS-THREE-CELL-SIGNED-CONTACT-PROJECTED-PARTIAL-COVER"
               ]
             }
           ],
@@ -892995,6 +893066,74 @@
           "gaps": [],
           "statements": [],
           "explanation": "Exact residual generator and verification with a large-cap plan mode."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_signed_contact_projection.py",
+          "sha256": "f180389e078eea7e319a1036fda12c4e2e749817e3ecad4197b16d894c658c71",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-PROJECTED-PARTIAL-COVER"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-GEOMETRIC-PARTIAL-COVER",
+            "PIS-THREE-CELL-SIGNED-CONTACT-NORMALIZED-LOCAL-AT-THREE-QUARTERS"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY"
+          ],
+          "statements": [],
+          "explanation": "Directed projected moment refinement and distinct representative-wedge accounting."
+        },
+        {
+          "path": "plurality-stability/three_cell_signed_contact_projection_verification.json",
+          "sha256": "de9c4a06651b71fd20e01e5962b7093a9b4259c4061c750f7225fc41d2fbaeb4",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-PROJECTED-PARTIAL-COVER"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-GEOMETRIC-PARTIAL-COVER",
+            "PIS-THREE-CELL-SIGNED-CONTACT-NORMALIZED-LOCAL-AT-THREE-QUARTERS"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY"
+          ],
+          "statements": [],
+          "explanation": "Directed projected moment refinement and distinct representative-wedge accounting."
+        },
+        {
+          "path": "plurality-stability/three_cell_signed_contact_projection.py",
+          "sha256": "91755566ef2dbda9b8a675710e8a0483e9d005ec69402d0f59dbdf101c71f8af",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-PROJECTED-PARTIAL-COVER"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-GEOMETRIC-PARTIAL-COVER",
+            "PIS-THREE-CELL-SIGNED-CONTACT-NORMALIZED-LOCAL-AT-THREE-QUARTERS"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY"
+          ],
+          "statements": [],
+          "explanation": "Directed projected moment refinement and distinct representative-wedge accounting."
+        },
+        {
+          "path": "plurality-stability/three_cell_signed_contact_envelope.py",
+          "sha256": "b25269a03b78388c23d8d84d13d4ddb6882c57d2a80d29ad6f13b6ab5a4326c2",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-PROJECTED-PARTIAL-COVER"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-GEOMETRIC-PARTIAL-COVER",
+            "PIS-THREE-CELL-SIGNED-CONTACT-NORMALIZED-LOCAL-AT-THREE-QUARTERS"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY"
+          ],
+          "statements": [],
+          "explanation": "Directed projected moment refinement and distinct representative-wedge accounting."
         }
       ]
     },
