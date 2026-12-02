@@ -37995,6 +37995,98 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
+### FACTORIAL-MULTIVARIATE-DIFFUSE-SUBRESULTANT-HEIGHT-ESCAPE
+
+[Prime-height escape and transverse jets in diffuse subresultants](factorial/image-rigidity/MULTIVARIATE_DIFFUSE_SUBRESULTANT_ESCAPE_HEIGHT.md)
+
+**Exact scope:** Near a fixed positive physical Gaussian contact, an ordinary collision sequence either has constant monomial ratios in minimal vanishing blocks, or an extracted shortest rational relation of t>=3 terms has outside-prime charge at least (1-epsilon) times its logarithmic projective height plus L_t log(1/eta)-O(1) for every fixed prime set. L_t=(t-2)gamma at approach rate eta^gamma, improved to t-2+max(0,t-4) at a simple transverse pair and t-2+max(0,t-3) on the signed bias boundary. For T terms the earlier height hypothesis can use any pairwise outside fraction alpha<1/binom(T,2).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Minimal actual rational dependence avoids an independence assumption on the limiting algebraic term values. The contact exclusion inferred from a height hypothesis is qualitative.
+
+### FACTORIAL-MULTIVARIATE-DIFFUSE-SUBRESULTANT-MOVING-PRIME-DEPTH
+
+[Moving-prime subresultant depth budgets for strict factorial characters](factorial/image-rigidity/MULTIVARIATE_DIFFUSE_SUBRESULTANT_ESCAPE_HEIGHT.md)
+
+**Exact scope:** For each proper nonzero partial sum of an exact vanishing relation, all moving prime depths charged by the outside terms are bounded by the gcd-normalized partial numerator. Combining binomial minimum faces that give a common strict even log-difference character of order r>=4 forces sum_p depth_p log p+(r-2)log(1/eta)<=Q log D+O(1), with D its reduced denominator and Q a common integer from the finite face menus. No fixed support of the contributing primes is required.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+### FACTORIAL-MULTIVARIATE-VALUED-ROOT-PAIR-LIFT-TEST
+
+[Complete two-root valuation lifts for two univariate polynomials](factorial/image-rigidity/MULTIVARIATE_VALUED_ROOT_PAIRS.md)
+
+**Exact scope:** For two prescribed finite rational coefficient arrays of degrees at least two, decide whether lifts have two distinct common roots over the algebraic closure of Q_p or over the complex Puiseux field. With one shared Newton slope the exact rank-two minimum-pair test takes a finite menu of residue orders, wild cyclotomic depths, and affine breakpoints. In ordinary factorial moments absence of any such lift at a prime certifies consecutive coprimality.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+### FACTORIAL-MULTIVARIATE-VALUED-ROOT-PAIR-TERMINAL-FIFTEEN
+
+[Valued root-pair certificates at terminal fifteen](factorial/image-rigidity/MULTIVARIATE_VALUED_ROOT_PAIRS.md)
+
+**Exact scope:** On the frozen 324 ordinary profiles and 20,662 prime/profile tests the mixed-characteristic menu adds 32 certificates beyond Newton widths, with five beyond Newton, first residues and all tropical Sylvester minors simultaneously. Three decisions differ from the complex Puiseux menu. On the exact infinite core-(2,5),(7,3) progression, p=2 excludes every two-root lift while all three earlier tests are inconclusive.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact replay of all frozen comparisons, controls, and the affine progression certificates.
+
+### FACTORIAL-MULTIVARIATE-ORDINARY-EULER-BLOCK-RECONSTRUCTION
+
+[Finite reconstruction of literal ordinary Euler blocks](factorial/image-rigidity/MULTIVARIATE_ORDINARY_EULER_BLOCK_RECONSTRUCTION.md)
+
+**Exact scope:** At a fixed terminal N>=2 the canceled Euler quotient of an ordinary pair determines both signed gap multisets and the exact size of the common affine block in each orientation. A finite enumeration tests literal ordinary realizability of both proposed symbols. When every length-N interval contains an integer prime to each present gap (including all gaps at most N and prime-power gaps), the quotient alone recovers the unequal exponent rows.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+### FACTORIAL-MULTIVARIATE-ORDINARY-MOMENT-LAW-NONUNIQUENESS
+
+[Ordinary profiles with prescribed matching moment laws at finitely many orders](factorial/image-rigidity/MULTIVARIATE_ORDINARY_EULER_BLOCK_RECONSTRUCTION.md)
+
+**Exact scope:** For every terminal N>=2 there are distinct fully shared ordinary increasing profiles with identical upper log-ratio law and canceled quotient but different lower moments. More generally, for any finite set of positive orders and another prescribed order, two ordinary profiles with the same gap and smaller-exponent multisets can match all normalized log-ratio laws at the selected orders while differing at every positive index of the other moment polynomial. The ambiguity with identical gap multisets persists with arbitrarily diffuse tails of vanishing added curvature.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal standard-library replay verifies the 30-row terminal-fifteen comparison and the cofactor example preserving orders three and four while changing order two.
+
+### FACTORIAL-MULTIVARIATE-TWO-COUNT-GROUP-RATIONAL-BIAS-NONLIFTING
+
+[Uniform rational-bias nonlifting for two independent affine count groups](factorial/image-rigidity/MULTIVARIATE_TWO_COUNT_GROUP_RATIONAL_BIAS.md)
+
+**Exact scope:** Fix an ordinary core, adjacent orders and a common affine integer height template with two separately balanced count groups, independent strength/bias directions and full joint rank of the normalized ramp divisors. At each positive physical contact with rational signed bias, a computable contact neighborhood and cutoff exclude all sufficiently high ordinary profiles of the template uniformly over both integer counts. The theorem includes vanishing limiting share of one group, permits multiple contacting roots and imposes no prime-height condition.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact rank controls for the displayed template through lower order n=26. The written divisor argument proves the rank in all orders. The finite-jet procedure gives a computable cutoff. No numerical cutoff was evaluated.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

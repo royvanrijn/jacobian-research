@@ -1081,6 +1081,13 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | Adaptive tropical Sylvester minors at terminal fifteen | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_TROPICAL_SYLVESTER_TERMINAL_FIFTEEN.md) |
 | Consecutive collisions with paired Pólya frequency deconvolution | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_POLYA_FREQUENCY_DECONVOLUTION.md) |
 | Signed deconvolution quotient characterizes the upper Gamma log-ratio law | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_POLYA_FREQUENCY_DECONVOLUTION.md) |
+| Prime-height escape and transverse jets in diffuse subresultants | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_DIFFUSE_SUBRESULTANT_ESCAPE_HEIGHT.md) |
+| Moving-prime subresultant depth budgets for strict factorial characters | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_DIFFUSE_SUBRESULTANT_ESCAPE_HEIGHT.md) |
+| Complete two-root valuation lifts for two univariate polynomials | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_VALUED_ROOT_PAIRS.md) |
+| Valued root-pair certificates at terminal fifteen | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_VALUED_ROOT_PAIRS.md) |
+| Finite reconstruction of literal ordinary Euler blocks | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_ORDINARY_EULER_BLOCK_RECONSTRUCTION.md) |
+| Ordinary profiles with prescribed matching moment laws at finitely many orders | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_ORDINARY_EULER_BLOCK_RECONSTRUCTION.md) |
+| Uniform rational-bias nonlifting for two independent affine count groups | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_TWO_COUNT_GROUP_RATIONAL_BIAS.md) |
 
 **Computed obligations:** 78 unresolved; 41 resolved within their exact scope.
 

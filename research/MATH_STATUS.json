@@ -49274,6 +49274,131 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only"
+        },
+        {
+          "id": "FACTORIAL-MULTIVARIATE-DIFFUSE-SUBRESULTANT-HEIGHT-ESCAPE",
+          "title": "Prime-height escape and transverse jets in diffuse subresultants",
+          "scope": "Near a fixed positive physical Gaussian contact, an ordinary collision sequence either has constant monomial ratios in minimal vanishing blocks, or an extracted shortest rational relation of t>=3 terms has outside-prime charge at least (1-epsilon) times its logarithmic projective height plus L_t log(1/eta)-O(1) for every fixed prime set. L_t=(t-2)gamma at approach rate eta^gamma, improved to t-2+max(0,t-4) at a simple transverse pair and t-2+max(0,t-3) on the signed bias boundary. For T terms the earlier height hypothesis can use any pairwise outside fraction alpha<1/binom(T,2).",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/MULTIVARIATE_DIFFUSE_SUBRESULTANT_ESCAPE_HEIGHT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof with the projective Subspace Theorem",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Minimal actual rational dependence avoids an independence assumption on the limiting algebraic term values. The contact exclusion inferred from a height hypothesis is qualitative."
+        },
+        {
+          "id": "FACTORIAL-MULTIVARIATE-DIFFUSE-SUBRESULTANT-MOVING-PRIME-DEPTH",
+          "title": "Moving-prime subresultant depth budgets for strict factorial characters",
+          "scope": "For each proper nonzero partial sum of an exact vanishing relation, all moving prime depths charged by the outside terms are bounded by the gcd-normalized partial numerator. Combining binomial minimum faces that give a common strict even log-difference character of order r>=4 forces sum_p depth_p log p+(r-2)log(1/eta)<=Q log D+O(1), with D its reduced denominator and Q a common integer from the finite face menus. No fixed support of the contributing primes is required.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/MULTIVARIATE_DIFFUSE_SUBRESULTANT_ESCAPE_HEIGHT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written exact divisibility and factorial derivative bounds",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only"
+        },
+        {
+          "id": "FACTORIAL-MULTIVARIATE-VALUED-ROOT-PAIR-LIFT-TEST",
+          "title": "Complete two-root valuation lifts for two univariate polynomials",
+          "scope": "For two prescribed finite rational coefficient arrays of degrees at least two, decide whether lifts have two distinct common roots over the algebraic closure of Q_p or over the complex Puiseux field. With one shared Newton slope the exact rank-two minimum-pair test takes a finite menu of residue orders, wild cyclotomic depths, and affine breakpoints. In ordinary factorial moments absence of any such lift at a prime certifies consecutive coprimality.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/MULTIVARIATE_VALUED_ROOT_PAIRS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof by integral column bases and wild root-of-unity distances",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only"
+        },
+        {
+          "id": "FACTORIAL-MULTIVARIATE-VALUED-ROOT-PAIR-TERMINAL-FIFTEEN",
+          "title": "Valued root-pair certificates at terminal fifteen",
+          "scope": "On the frozen 324 ordinary profiles and 20,662 prime/profile tests the mixed-characteristic menu adds 32 certificates beyond Newton widths, with five beyond Newton, first residues and all tropical Sylvester minors simultaneously. Three decisions differ from the complex Puiseux menu. On the exact infinite core-(2,5),(7,3) progression, p=2 excludes every two-root lift while all three earlier tests are inconclusive.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/MULTIVARIATE_VALUED_ROOT_PAIRS.md",
+          "checker": "factorial/image-rigidity/verify_multivariate_valued_root_pairs.py",
+          "artifact_hash": "sha256:25ff75b31de9545aec86958d035a53d1d96f40633c7f7be66ca63b71240d01a0",
+          "evidence": [
+            "factorial/image-rigidity/multivariate_valued_root_pairs_verification.json",
+            "factorial/image-rigidity/multivariate_tropical_sylvester_verification.json"
+          ],
+          "proof_type": "written proof and finite exact comparison",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "python3 research/factorial/image-rigidity/verify_multivariate_valued_root_pairs.py"
+          ],
+          "verification_note": "Internal exact replay of all frozen comparisons, controls, and the affine progression certificates."
+        },
+        {
+          "id": "FACTORIAL-MULTIVARIATE-ORDINARY-EULER-BLOCK-RECONSTRUCTION",
+          "title": "Finite reconstruction of literal ordinary Euler blocks",
+          "scope": "At a fixed terminal N>=2 the canceled Euler quotient of an ordinary pair determines both signed gap multisets and the exact size of the common affine block in each orientation. A finite enumeration tests literal ordinary realizability of both proposed symbols. When every length-N interval contains an integer prime to each present gap (including all gaps at most N and prime-power gaps), the quotient alone recovers the unequal exponent rows.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/MULTIVARIATE_ORDINARY_EULER_BLOCK_RECONSTRUCTION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof by residual rate multisets and finite enumeration",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only"
+        },
+        {
+          "id": "FACTORIAL-MULTIVARIATE-ORDINARY-MOMENT-LAW-NONUNIQUENESS",
+          "title": "Ordinary profiles with prescribed matching moment laws at finitely many orders",
+          "scope": "For every terminal N>=2 there are distinct fully shared ordinary increasing profiles with identical upper log-ratio law and canceled quotient but different lower moments. More generally, for any finite set of positive orders and another prescribed order, two ordinary profiles with the same gap and smaller-exponent multisets can match all normalized log-ratio laws at the selected orders while differing at every positive index of the other moment polynomial. The ambiguity with identical gap multisets persists with arbitrarily diffuse tails of vanishing added curvature.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/MULTIVARIATE_ORDINARY_EULER_BLOCK_RECONSTRUCTION.md",
+          "checker": "factorial/image-rigidity/verify_multivariate_ordinary_euler_block_reconstruction.py",
+          "artifact_hash": "sha256:2c9a9d8503f3f4eb1aff96f970189a852a962bf37b5715a531fb74cffced738f",
+          "evidence": [],
+          "proof_type": "written proof and two exact rational controls",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "python3 research/factorial/image-rigidity/verify_multivariate_ordinary_euler_block_reconstruction.py"
+          ],
+          "verification_note": "Internal standard-library replay verifies the 30-row terminal-fifteen comparison and the cofactor example preserving orders three and four while changing order two."
+        },
+        {
+          "id": "FACTORIAL-MULTIVARIATE-TWO-COUNT-GROUP-RATIONAL-BIAS-NONLIFTING",
+          "title": "Uniform rational-bias nonlifting for two independent affine count groups",
+          "scope": "Fix an ordinary core, adjacent orders and a common affine integer height template with two separately balanced count groups, independent strength/bias directions and full joint rank of the normalized ramp divisors. At each positive physical contact with rational signed bias, a computable contact neighborhood and cutoff exclude all sufficiently high ordinary profiles of the template uniformly over both integer counts. The theorem includes vanishing limiting share of one group, permits multiple contacting roots and imposes no prime-height condition.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/MULTIVARIATE_TWO_COUNT_GROUP_RATIONAL_BIAS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof with one-parameter preparation, integer auxiliary polynomial and differential Ax theorem",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal exact rank controls for the displayed template through lower order n=26. The written divisor argument proves the rank in all orders. The finite-jet procedure gives a computable cutoff. No numerical cutoff was evaluated."
         }
       ],
       "open_questions": [
@@ -344706,9 +344831,14 @@
             "path": "factorial/image-rigidity/MULTIVARIATE_DIFFUSE_SYLVESTER_PRIME_HEIGHT.md",
             "sha256": "a96266c9de3d762567bf54a59782c31f3a7519ab9f00530b0dd296174f9a65ec",
             "locator": "Unrestricted positive-contact boundary"
+          },
+          {
+            "path": "factorial/image-rigidity/MULTIVARIATE_DIFFUSE_SUBRESULTANT_ESCAPE_HEIGHT.md",
+            "sha256": "35d7ca590ab626f4835ec7653f3cd7c69b6294be82f7955726f001b8eea67cb6",
+            "locator": "A necessary escape inequality; Combining binomial faces into a strict factorial character"
           }
         ],
-        "next_action": "Find a moving arithmetic invariant that constrains the first-subresultant ratios when a positive fraction of their logarithmic height escapes every fixed finite prime set. Finite-precision local approximation and arbitrarily small real root residuals can occur together."
+        "next_action": "Obtain a lower bound for moving binomial-face depths or an upper bound for primitive support-subtuple heights near a positive contact. The outside-prime inequality and mixed-characteristic root-pair feasibility test give separate necessary conditions without fixing the contributing primes."
       },
       {
         "id": "EXT-SFC-SCHOENBERG-POLYA-FREQUENCY-CHARACTERIZATION",
@@ -552926,6 +553056,110 @@
           "locator": "Fixed-degree strict-extremum families"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-MULTIVARIATE-DIFFUSE-SUBRESULTANT-HEIGHT-ESCAPE",
+        "premises": [
+          "FACTORIAL-MULTIVARIATE-DIFFUSE-SUBRESULTANT-HEIGHT",
+          "FACTORIAL-MULTIVARIATE-DIFFUSE-PHYSICAL-EXCEPTION-POINTS",
+          "FACTORIAL-MULTIVARIATE-POSITIVE-DIFFUSE-EXCEPTION-SIGNED-JETS"
+        ],
+        "conclusion": "FACTORIAL-MULTIVARIATE-DIFFUSE-SUBRESULTANT-HEIGHT-ESCAPE",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_DIFFUSE_SUBRESULTANT_ESCAPE_HEIGHT.md",
+          "sha256": "35d7ca590ab626f4835ec7653f3cd7c69b6294be82f7955726f001b8eea67cb6",
+          "locator": "A necessary escape inequality; The projective outside-prime charge; Second-order real forms at a transverse pair; A polynomial-size threshold for the previous height hypothesis"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-MULTIVARIATE-DIFFUSE-SUBRESULTANT-MOVING-PRIME-DEPTH",
+        "premises": [
+          "FACTORIAL-MULTIVARIATE-DIFFUSE-SUBRESULTANT-HEIGHT"
+        ],
+        "conclusion": "FACTORIAL-MULTIVARIATE-DIFFUSE-SUBRESULTANT-MOVING-PRIME-DEPTH",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_DIFFUSE_SUBRESULTANT_ESCAPE_HEIGHT.md",
+          "sha256": "35d7ca590ab626f4835ec7653f3cd7c69b6294be82f7955726f001b8eea67cb6",
+          "locator": "A separate test with freely moving marked primes; Combining binomial faces into a strict factorial character"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-MULTIVARIATE-VALUED-ROOT-PAIR-LIFT-TEST",
+        "premises": [
+          "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-TROPICAL-MINORS"
+        ],
+        "conclusion": "FACTORIAL-MULTIVARIATE-VALUED-ROOT-PAIR-LIFT-TEST",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_VALUED_ROOT_PAIRS.md",
+          "sha256": "2688b24fc09fcdd6d7537caa4535e59cb3e36a4b33e57f6574e3416b237a8dd6",
+          "locator": "The two evaluation equations; The complete finite menu at p"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-MULTIVARIATE-VALUED-ROOT-PAIR-TERMINAL-FIFTEEN",
+        "premises": [
+          "FACTORIAL-MULTIVARIATE-VALUED-ROOT-PAIR-LIFT-TEST",
+          "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-TROPICAL-MINORS"
+        ],
+        "conclusion": "FACTORIAL-MULTIVARIATE-VALUED-ROOT-PAIR-TERMINAL-FIFTEEN",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_VALUED_ROOT_PAIRS.md",
+          "sha256": "2688b24fc09fcdd6d7537caa4535e59cb3e36a4b33e57f6574e3416b237a8dd6",
+          "locator": "Terminal-fifteen comparison; An infinite progression where all three earlier tests are inconclusive"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-MULTIVARIATE-ORDINARY-EULER-BLOCK-RECONSTRUCTION",
+        "premises": [
+          "FACTORIAL-MULTIVARIATE-PF-SIGNED-GAMMA-STRUCTURE",
+          "FACT-MULTIVARIATE-LINKED-GAMMA-ANGLE-COMPACTIFICATION"
+        ],
+        "conclusion": "FACTORIAL-MULTIVARIATE-ORDINARY-EULER-BLOCK-RECONSTRUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_ORDINARY_EULER_BLOCK_RECONSTRUCTION.md",
+          "sha256": "f88ea8948b28a10a8e485eb2e445f6911cb26c1c3f02e6522bada066f66cc518",
+          "locator": "Rate blocks for literal integer rows"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-MULTIVARIATE-ORDINARY-MOMENT-LAW-NONUNIQUENESS",
+        "premises": [
+          "FACTORIAL-MULTIVARIATE-ORDINARY-EULER-BLOCK-RECONSTRUCTION"
+        ],
+        "conclusion": "FACTORIAL-MULTIVARIATE-ORDINARY-MOMENT-LAW-NONUNIQUENESS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_ORDINARY_EULER_BLOCK_RECONSTRUCTION.md",
+          "sha256": "f88ea8948b28a10a8e485eb2e445f6911cb26c1c3f02e6522bada066f66cc518",
+          "locator": "Different ordinary common blocks with exactly the same upper law; Matching any finite set of orders; The ambiguity persists with arbitrarily diffuse tails"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-MULTIVARIATE-TWO-COUNT-GROUP-RATIONAL-BIAS-NONLIFTING",
+        "premises": [
+          "FACTORIAL-MULTIVARIATE-DIFFUSE-PHYSICAL-EXCEPTION-POINTS",
+          "FACTORIAL-MULTIVARIATE-OPPOSED-EFFECTIVE-RATIONAL-CONTACTS",
+          "FACTORIAL-MULTIVARIATE-OPPOSED-DIFFUSE-PUISEUX-HEIGHT-BRANCHES"
+        ],
+        "conclusion": "FACTORIAL-MULTIVARIATE-TWO-COUNT-GROUP-RATIONAL-BIAS-NONLIFTING",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_TWO_COUNT_GROUP_RATIONAL_BIAS.md",
+          "sha256": "33804b2e501501eeee8df3d89968216e32fdbcbf386db685452cfa91311c9e7b",
+          "locator": "The exact coefficient coordinates; A polynomial constraint on the integer count branches; Excluding all branches with a positive count fraction; Computing a neighborhood and height cutoff; A template with opposite signed bias directions"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -615511,6 +615745,14 @@
                 "EXT-ARITH-PROJECTIVE-DIMENSION-ONE-SUBSPACE-THEOREM",
                 "ARITH-ABC-SPLIT-QUARTIC-FIXED-ORDER-ROOT-EXCESS"
               ]
+            },
+            {
+              "path": "factorial/image-rigidity/MULTIVARIATE_DIFFUSE_SUBRESULTANT_ESCAPE_HEIGHT.md",
+              "locator": "Equation (1.1), projective Subspace Theorem for finite fixed places and independent algebraic linear forms",
+              "role": "mathematical_input",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-DIFFUSE-SUBRESULTANT-HEIGHT-ESCAPE"
+              ]
             }
           ]
         },
@@ -624431,6 +624673,14 @@
               ],
               "role": "mathematical_input",
               "locator": "(SD), to constrain the codimension on each listed height curve"
+            },
+            {
+              "path": "factorial/image-rigidity/MULTIVARIATE_TWO_COUNT_GROUP_RATIONAL_BIAS.md",
+              "locator": "Condition (SP), p. 252, germ transcendence degree, then disjoint divisor logarithms and count relations",
+              "role": "mathematical_input",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-TWO-COUNT-GROUP-RATIONAL-BIAS-NONLIFTING"
+              ]
             }
           ]
         },
@@ -625701,6 +625951,14 @@
               "locator": "Gauss multiplication formula attested at line 64",
               "role": "application_unverified",
               "nodes": []
+            },
+            {
+              "path": "factorial/image-rigidity/MULTIVARIATE_ORDINARY_EULER_BLOCK_RECONSTRUCTION.md",
+              "locator": "Equation 5.5.6, unit-rate Gamma decomposition with all slope-dependent constants retained",
+              "role": "mathematical_input",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-ORDINARY-MOMENT-LAW-NONUNIQUENESS"
+              ]
             }
           ],
           "verification": "citation_only",
@@ -645538,6 +645796,56 @@
           "resource_type": "paper",
           "title_status": "source_title",
           "verification_basis": "Read the accepted manuscript statements for the transcendental-part bound and the restricted sub-Pfaffian block theorem. The proved polylogarithmic estimate uses the separately cited Annals theorem."
+        },
+        {
+          "id": "REF-SFC-SPEYER-TROPICAL-LINEAR-SPACES",
+          "title": "Tropical Linear Spaces",
+          "citation": "David E. Speyer, SIAM Journal on Discrete Mathematics 22 (2008), 1527–1558.",
+          "identifiers": {
+            "arxiv": "math/0410455"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/math/0410455"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the initial-matroid criterion and the tropicalization statement. The rank-two integral column argument supplies the local lift directly.",
+          "uses": [
+            {
+              "path": "factorial/image-rigidity/MULTIVARIATE_VALUED_ROOT_PAIRS.md",
+              "locator": "ArXiv v1 Propositions 2.3 and 4.2, loop-free initial matroids and valued linear spaces",
+              "role": "context",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-VALUED-ROOT-PAIR-LIFT-TEST"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-SFC-KOWALSKI-NOTE-AX",
+          "title": "A note on a theorem of Ax",
+          "citation": "Piotr Kowalski, author version of A note on a theorem of Ax.",
+          "identifiers": {},
+          "urls": [
+            "https://www.math.uni.wroc.pl/~pkowa/mojeprace/ax0.pdf"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the statement of the one-derivation result and its characteristic-zero hypotheses.",
+          "uses": [
+            {
+              "path": "factorial/image-rigidity/MULTIVARIATE_TWO_COUNT_GROUP_RATIONAL_BIAS.md",
+              "locator": "Theorem 1.1, the one-derivation formulation of Ax's theorem",
+              "role": "context",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-TWO-COUNT-GROUP-RATIONAL-BIAS-NONLIFTING"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -888162,6 +888470,125 @@
           "gaps": [],
           "statements": [],
           "explanation": "Exact modular certificate of all 101 bounded polynomial gcds, using the retained written recurrence."
+        },
+        {
+          "path": "factorial/image-rigidity/MULTIVARIATE_DIFFUSE_SUBRESULTANT_ESCAPE_HEIGHT.md",
+          "sha256": "35d7ca590ab626f4835ec7653f3cd7c69b6294be82f7955726f001b8eea67cb6",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-DIFFUSE-SUBRESULTANT-HEIGHT-ESCAPE",
+            "FACTORIAL-MULTIVARIATE-DIFFUSE-SUBRESULTANT-MOVING-PRIME-DEPTH"
+          ],
+          "dependencies": [
+            "FACTORIAL-MULTIVARIATE-DIFFUSE-SUBRESULTANT-HEIGHT",
+            "FACTORIAL-MULTIVARIATE-DIFFUSE-PHYSICAL-EXCEPTION-POINTS",
+            "FACTORIAL-MULTIVARIATE-POSITIVE-DIFFUSE-EXCEPTION-SIGNED-JETS"
+          ],
+          "gaps": [
+            "GAP-FACTORIAL-MULTIVARIATE-UNRESTRICTED-POSITIVE-CONTACT-NONLIFTING"
+          ],
+          "statements": [],
+          "explanation": "Shortest additive dependences, transverse real forms, and moving-prime divisibility budgets."
+        },
+        {
+          "path": "factorial/image-rigidity/MULTIVARIATE_VALUED_ROOT_PAIRS.md",
+          "sha256": "2688b24fc09fcdd6d7537caa4535e59cb3e36a4b33e57f6574e3416b237a8dd6",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-VALUED-ROOT-PAIR-LIFT-TEST",
+            "FACTORIAL-MULTIVARIATE-VALUED-ROOT-PAIR-TERMINAL-FIFTEEN"
+          ],
+          "dependencies": [
+            "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-TROPICAL-MINORS"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Claim.** At \\(p=2\\) the mixed-characteristic lift test excludes",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-VALUED-ROOT-PAIR-LIFT-TEST",
+                "FACTORIAL-MULTIVARIATE-VALUED-ROOT-PAIR-TERMINAL-FIFTEEN"
+              ]
+            }
+          ],
+          "explanation": "Complete mixed-characteristic and Puiseux two-root lift decision, with terminal-fifteen applications."
+        },
+        {
+          "path": "factorial/image-rigidity/verify_multivariate_valued_root_pairs.py",
+          "sha256": "25ff75b31de9545aec86958d035a53d1d96f40633c7f7be66ca63b71240d01a0",
+          "role": "evidence",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-VALUED-ROOT-PAIR-TERMINAL-FIFTEEN"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact residue-order and cyclotomic-depth menu, comparison replays and infinite progression coefficient certificates."
+        },
+        {
+          "path": "factorial/image-rigidity/multivariate_valued_root_pairs_verification.json",
+          "sha256": "7e8cc82379dc6424959a88cce6ece7384189b3dec67c49968c41d4214a8e7f5c",
+          "role": "evidence",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-VALUED-ROOT-PAIR-TERMINAL-FIFTEEN"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact frozen comparison and infinite progression evidence."
+        },
+        {
+          "path": "factorial/image-rigidity/MULTIVARIATE_ORDINARY_EULER_BLOCK_RECONSTRUCTION.md",
+          "sha256": "f88ea8948b28a10a8e485eb2e445f6911cb26c1c3f02e6522bada066f66cc518",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-ORDINARY-EULER-BLOCK-RECONSTRUCTION",
+            "FACTORIAL-MULTIVARIATE-ORDINARY-MOMENT-LAW-NONUNIQUENESS"
+          ],
+          "dependencies": [
+            "FACTORIAL-MULTIVARIATE-PF-SIGNED-GAMMA-STRUCTURE",
+            "FACT-MULTIVARIATE-LINKED-GAMMA-ANGLE-COMPACTIFICATION"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Literal reconstruction, nonunique ordinary upper links and cofactor trades across finitely many orders."
+        },
+        {
+          "path": "factorial/image-rigidity/verify_multivariate_ordinary_euler_block_reconstruction.py",
+          "sha256": "2c9a9d8503f3f4eb1aff96f970189a852a962bf37b5715a531fb74cffced738f",
+          "role": "evidence",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-ORDINARY-MOMENT-LAW-NONUNIQUENESS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact terminal-fifteen common-block trade and finite-order cofactor control."
+        },
+        {
+          "path": "factorial/image-rigidity/MULTIVARIATE_TWO_COUNT_GROUP_RATIONAL_BIAS.md",
+          "sha256": "33804b2e501501eeee8df3d89968216e32fdbcbf386db685452cfa91311c9e7b",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-TWO-COUNT-GROUP-RATIONAL-BIAS-NONLIFTING"
+          ],
+          "dependencies": [
+            "FACTORIAL-MULTIVARIATE-DIFFUSE-PHYSICAL-EXCEPTION-POINTS",
+            "FACTORIAL-MULTIVARIATE-OPPOSED-EFFECTIVE-RATIONAL-CONTACTS",
+            "FACTORIAL-MULTIVARIATE-OPPOSED-DIFFUSE-PUISEUX-HEIGHT-BRANCHES",
+            "FACTORIAL-MULTIVARIATE-DIFFUSE-CLOCK-PRIME-HEIGHT",
+            "FACTORIAL-MULTIVARIATE-MULTIPLICITY-AX-CODIMENSION"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem.** Assume the divisor rank condition below. At every",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-TWO-COUNT-GROUP-RATIONAL-BIAS-NONLIFTING"
+              ]
+            }
+          ],
+          "explanation": "Two balanced affine count groups, rational-bias auxiliary polynomial and differential rank exclusion."
         }
       ]
     },

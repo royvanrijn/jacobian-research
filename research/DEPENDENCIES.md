@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 16367 claim/source nodes, 13278 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 664; proved: 15629.
+The graph contains 16374 claim/source nodes, 13285 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 664; proved: 15636.
 
 The complete endpoint inventory contains 734 records. Curated topic obligation lists omit 99 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -5036,6 +5036,13 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | [FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-TROPICAL-MINORS](factorial/image-rigidity/MULTIVARIATE_TROPICAL_SYLVESTER_TERMINAL_FIFTEEN.md) | proved | partial | none in declared routes |
 | [FACTORIAL-MULTIVARIATE-PF-TWO-DECONVOLUTION-COLLISIONS](factorial/image-rigidity/MULTIVARIATE_POLYA_FREQUENCY_DECONVOLUTION.md) | proved | partial | none in declared routes |
 | [FACTORIAL-MULTIVARIATE-PF-SIGNED-GAMMA-STRUCTURE](factorial/image-rigidity/MULTIVARIATE_POLYA_FREQUENCY_DECONVOLUTION.md) | proved | partial | none in declared routes |
+| [FACTORIAL-MULTIVARIATE-DIFFUSE-SUBRESULTANT-HEIGHT-ESCAPE](factorial/image-rigidity/MULTIVARIATE_DIFFUSE_SUBRESULTANT_ESCAPE_HEIGHT.md) | proved | partial | none in declared routes |
+| [FACTORIAL-MULTIVARIATE-DIFFUSE-SUBRESULTANT-MOVING-PRIME-DEPTH](factorial/image-rigidity/MULTIVARIATE_DIFFUSE_SUBRESULTANT_ESCAPE_HEIGHT.md) | proved | partial | none in declared routes |
+| [FACTORIAL-MULTIVARIATE-VALUED-ROOT-PAIR-LIFT-TEST](factorial/image-rigidity/MULTIVARIATE_VALUED_ROOT_PAIRS.md) | proved | partial | none in declared routes |
+| [FACTORIAL-MULTIVARIATE-VALUED-ROOT-PAIR-TERMINAL-FIFTEEN](factorial/image-rigidity/MULTIVARIATE_VALUED_ROOT_PAIRS.md) | proved | partial | none in declared routes |
+| [FACTORIAL-MULTIVARIATE-ORDINARY-EULER-BLOCK-RECONSTRUCTION](factorial/image-rigidity/MULTIVARIATE_ORDINARY_EULER_BLOCK_RECONSTRUCTION.md) | proved | partial | none in declared routes |
+| [FACTORIAL-MULTIVARIATE-ORDINARY-MOMENT-LAW-NONUNIQUENESS](factorial/image-rigidity/MULTIVARIATE_ORDINARY_EULER_BLOCK_RECONSTRUCTION.md) | proved | partial | none in declared routes |
+| [FACTORIAL-MULTIVARIATE-TWO-COUNT-GROUP-RATIONAL-BIAS-NONLIFTING](factorial/image-rigidity/MULTIVARIATE_TWO_COUNT_GROUP_RATIONAL_BIAS.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -5643,7 +5650,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 85 routes (3366 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 85 routes (3373 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
