@@ -2203,6 +2203,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | An explicit coefficient family has simple Jacobians and only elementary rational three-torsion | Internal result | proved | [Source](GENUS_THREE_CUBIC_GLOBAL_INTERSECTION.md) |
 | Fixed-shift Hardy–Littlewood arithmetic models | Internal result | proved | [Source](FIXED_SHIFT_MULTIPLICATIVE_MODELS.md) |
 | Fixed Gaussian pair with dense multiplicative restrictions | Internal result | proved | [Source](FIXED_SHIFT_MULTIPLICATIVE_MODELS.md) |
+| Gaussian fixed-shift truncation near the square-root cutoff | Internal result | proved | [Source](GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md) |
+| Conditional natural-scale lower bound for the consecutive Gaussian triple | Internal result | proved | [Source](GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md) |
 
 **Computed obligations:** 238 unresolved; 39 resolved within their exact scope.
 

@@ -99521,6 +99521,46 @@
           "verification_note": "Internal written proof and scoped source application review. The Gaussian pair comparison uses the displayed ZF and G inputs. External review and formal verification remain pending.",
           "dependency_coverage": "partial",
           "graph_scope_note": "Under the scoped ZF and G inputs, the Gaussian pair comparison localizes to each fixed progression of the start. With two Gaussian slots and any fixed number of dense multiplicative indicators whose first-prime exclusions are finite, for pairwise distinct fixed shifts the actual tuple has the (2) coefficient on X/log X with additive little-o error."
+        },
+        {
+          "id": "ARITH-HL-GAUSSIAN-NEAR-SQUARE-ROOT-TAIL",
+          "title": "Gaussian fixed-shift truncation near the square-root cutoff",
+          "state": "proved",
+          "scope": "For fixed distinct Gaussian shifts on X<n<=2X and X^(2/5)<=z<=sqrt(3X), replace any slots by the dyadic norm test and even inert valuations up to z. The false-positive count is O_h(X log(9X/z^2)^(3/2)/log(X)^((k+3)/2)+X^(5/8)). At z=sqrt(X)/log(X)^B it is little-o of the natural k-tuple scale.",
+          "canonical_source": "arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internally reviewed written argument and scoped classical sieve applications.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For fixed distinct Gaussian shifts on X<n<=2X and X^(2/5)<=z<=sqrt(3X), replace any slots by the dyadic norm test and even inert valuations up to z. The false-positive count is O_h(X log(9X/z^2)^(3/2)/log(X)^((k+3)/2)+X^(5/8)). At z=sqrt(X)/log(X)^B it is little-o of the natural k-tuple scale."
+        },
+        {
+          "id": "ARITH-HL-GAUSSIAN-TRIPLE-CONDITIONAL-LOWER",
+          "title": "Conditional natural-scale lower bound for the consecutive Gaussian triple",
+          "state": "proved",
+          "scope": "For some sufficiently small fixed delta>0, take D=X^(1/2-delta) and z=X^(1/2-2delta). If the progression pair mass A_1 is asymptotic to X/(8log X) and its signed half-dimensional lower-sieve discrepancy (2) is o(X/log(X)^(3/2)), then the (0,1,2) actual triple count is at least c_delta X/log(X)^(3/2) on X<n<=2X. The pair mass follows under the existing ZF/G inputs; the discrepancy and the full leading coefficient remain open here.",
+          "canonical_source": "arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internally reviewed written argument and scoped classical sieve applications.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For some sufficiently small fixed delta>0, take D=X^(1/2-delta) and z=X^(1/2-2delta). If the progression pair mass A_1 is asymptotic to X/(8log X) and its signed half-dimensional lower-sieve discrepancy (2) is o(X/log(X)^(3/2)), then the (0,1,2) actual triple count is at least c_delta X/log(X)^(3/2) on X<n<=2X. The pair mass follows under the existing ZF/G inputs; the discrepancy and the full leading coefficient remain open here."
         }
       ],
       "open_questions": [
@@ -190869,10 +190909,15 @@
             "path": "arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md",
             "sha256": "5af72654f4bd4d0d6f66848154bf4f8d92160deef416b17bbecf9dbfdea0099b",
             "locator": "Fixed Gaussian triples and a periodic comparison; three-sparse-slot benchmarks"
+          },
+          {
+            "path": "arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md",
+            "sha256": "b9a88ef65882e3b0cbb3a6e0b10f90aa66587ceb112237563ad5874173ececd9",
+            "locator": "Large inert primes and the lower-bound comparison"
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "For the fixed Gaussian triple (0,1,2), bound the centered cubic for the periodic comparison, or obtain a fixed-shift sparse comparison that controls the third slot."
+        "next_action": "For the fixed Gaussian triple (0,1,2), the signed inert-progression remainder (2) would give natural-scale lower counts. To obtain the coefficient, bound the periodic-model cubic or evaluate the near-square-root truncated count."
       },
       {
         "id": "EXT-PRIME-GREEN-TAO-LOW-COMPLEXITY",
@@ -342891,6 +342936,43 @@
             "locator": "Transfer from algebraic to complex parameters, squarefree block Gamma family"
           }
         ]
+      },
+      {
+        "id": "GAP-HL-GAUSSIAN-PAIR-INERT-SIEVE-REMAINDER",
+        "title": "Signed inert-progression remainder for the Gaussian pair",
+        "scope": "For the pair b(n)b(n+1) with n divisible by 8 on X<n<=2X, prove (2) for some sufficiently small fixed delta in the range of the lower-bound corollary. Here D=X^(1/2-delta), z=X^(1/2-2delta), and progressions are n=-2 mod d with squarefree inert d. Only the signed lower-sieve weighted error is required.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md",
+            "sha256": "b9a88ef65882e3b0cbb3a6e0b10f90aa66587ceb112237563ad5874173ececd9",
+            "locator": "Corollary (conditional lower bound below level one-half), (2) and the square-root gain"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "next_action": "Control the lower-sieve weighted progression error of the shifted Gaussian pair."
+      },
+      {
+        "id": "GOAL-HL-GAUSSIAN-TRIPLE-NATURAL-SCALE-LOWER",
+        "title": "Natural-scale lower bound for consecutive Gaussian triples",
+        "scope": "Prove the lower bound c X/log(X)^(3/2) on every sufficiently large dyadic interval for (0,1,2). This goal asks for order of magnitude; the exact Hardy-Littlewood coefficient is a separate target.",
+        "kind": "goal",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md",
+            "sha256": "b9a88ef65882e3b0cbb3a6e0b10f90aa66587ceb112237563ad5874173ececd9",
+            "locator": "Corollary (conditional lower bound below level one-half), (2) and the square-root gain"
+          }
+        ],
+        "gap_kind": "mathematical"
       }
     ],
     "implications": [
@@ -549928,6 +550010,54 @@
           "sha256": "57cc0537f8213d9c1d0c9dc8e43a2eeb1c9b21d70dda274399c86b5f2076fb0b",
           "locator": "Last paragraph of Corollary 8.7, homogeneous radial integration"
         }
+      },
+      {
+        "id": "ARITH-HL-GAUSSIAN-NEAR-SQUARE-ROOT-TAIL-PROOF",
+        "conclusion": "ARITH-HL-GAUSSIAN-NEAR-SQUARE-ROOT-TAIL",
+        "premises": [
+          "EXT-SPLITTING-RICHERT-FUNDAMENTAL-LEMMA"
+        ],
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md",
+          "sha256": "b9a88ef65882e3b0cbb3a6e0b10f90aa66587ceb112237563ad5874173ececd9",
+          "locator": "Theorem (Gaussian cutoff tail), (1) and the upper sieve in the larger prime"
+        },
+        "dependency_coverage": "partial",
+        "assessment": "Internally reviewed written argument and scoped classical sieve applications."
+      },
+      {
+        "id": "ARITH-HL-GAUSSIAN-TRIPLE-CONDITIONAL-LOWER-PROOF",
+        "conclusion": "ARITH-HL-GAUSSIAN-TRIPLE-CONDITIONAL-LOWER",
+        "premises": [
+          "ARITH-HL-GAUSSIAN-NEAR-SQUARE-ROOT-TAIL",
+          "EXT-FBS-IWANIEC-HALF-DIMENSIONAL-SIEVE"
+        ],
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md",
+          "sha256": "b9a88ef65882e3b0cbb3a6e0b10f90aa66587ceb112237563ad5874173ececd9",
+          "locator": "Corollary (conditional lower bound below level one-half), (2) and the square-root gain"
+        },
+        "dependency_coverage": "partial",
+        "assessment": "Internally reviewed written argument and scoped classical sieve applications."
+      },
+      {
+        "id": "GOAL-HL-GAUSSIAN-TRIPLE-NATURAL-SCALE-LOWER-FROM-PAIR-SIEVE",
+        "conclusion": "GOAL-HL-GAUSSIAN-TRIPLE-NATURAL-SCALE-LOWER",
+        "premises": [
+          "ARITH-HL-GAUSSIAN-TRIPLE-CONDITIONAL-LOWER",
+          "ARITH-HL-GAUSSIAN-PAIR-DENSE-SLOTS",
+          "GAP-HL-GAUSSIAN-PAIR-INERT-SIEVE-REMAINDER"
+        ],
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md",
+          "sha256": "b9a88ef65882e3b0cbb3a6e0b10f90aa66587ceb112237563ad5874173ececd9",
+          "locator": "Corollary (conditional lower bound below level one-half), (2) and the square-root gain"
+        },
+        "dependency_coverage": "partial",
+        "assessment": "Internally reviewed written argument and scoped classical sieve applications."
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -583560,6 +583690,15 @@
               "locator": "Theorem 1, condition (Omega 2) and the residue-class remainder",
               "role": "context",
               "nodes": []
+            },
+            {
+              "path": "arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md",
+              "locator": "Theorem 1, (3.5)–(3.6), Lemma 7 near the lower threshold, and Lemma 17",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-FBS-IWANIEC-HALF-DIMENSIONAL-SIEVE",
+                "ARITH-HL-GAUSSIAN-TRIPLE-CONDITIONAL-LOWER"
+              ]
             }
           ],
           "verification": "source_read",
@@ -588908,6 +589047,14 @@
               "nodes": [
                 "ARITH-HL-FIXED-GAUSSIAN-CUBIC-REDUCTION"
               ]
+            },
+            {
+              "path": "arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md",
+              "locator": "Conjecture 1.1 and §2.1, the (0,1,2) predicted coefficient",
+              "role": "context",
+              "nodes": [
+                "GAP-HL-DEPENDENT-SPARSE-CORRELATIONS"
+              ]
             }
           ],
           "resource_type": "paper",
@@ -590487,6 +590634,15 @@
               "nodes": [
                 "ARITH-HL-FIXED-SHIFT-MODEL",
                 "EXT-SPLITTING-RICHERT-FUNDAMENTAL-LEMMA"
+              ]
+            },
+            {
+              "path": "arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md",
+              "locator": "Theorem 11.7 for the dimension-bounded sieve in the larger prime",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-SPLITTING-RICHERT-FUNDAMENTAL-LEMMA",
+                "ARITH-HL-GAUSSIAN-NEAR-SQUARE-ROOT-TAIL"
               ]
             }
           ],
@@ -641756,6 +641912,54 @@
           "title_status": "source_title",
           "citation_aliases": [],
           "verification_basis": "Primary equation (1) and Theorem 1, t=1 case; matched all admissibility conditions in Paper VI."
+        },
+        {
+          "id": "REF-HL-COCHRANE-DRESSLER-1987",
+          "title": "Consecutive triples of sums of two squares",
+          "citation": "Todd Cochrane and Robert E. Dressler, Archiv der Mathematik 49 (1987), 301–304.",
+          "identifiers": {},
+          "urls": [
+            "https://www.math.ksu.edu/~cochrane/research/sumsquare.pdf"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md",
+              "locator": "Theorem, pp. 301–302, upper bound at (0,1,2)",
+              "role": "context",
+              "nodes": [
+                "ARITH-HL-GAUSSIAN-NEAR-SQUARE-ROOT-TAIL"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Theorem, pp. 301–302, upper bound at (0,1,2)"
+        },
+        {
+          "id": "REF-HL-KURLBERG-LESTER-ROSENZWEIG-2023",
+          "title": "Superscars for arithmetic point scatters II",
+          "citation": "Pär Kurlberg, Stephen Lester and Lior Rosenzweig, Forum of Mathematics, Sigma 11 (2023), doi:10.1017/fms.2023.33.",
+          "identifiers": {},
+          "urls": [
+            "https://arxiv.org/abs/1910.04262"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md",
+              "locator": "Lemma 2.4 and §2.3, parity and large inert-prime tail in an almost-prime problem",
+              "role": "context",
+              "nodes": [
+                "ARITH-HL-GAUSSIAN-NEAR-SQUARE-ROOT-TAIL"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Lemma 2.4 and §2.3, parity and large inert-prime tail in an almost-prime problem"
         }
       ],
       "internal_citations": [
@@ -883369,6 +883573,48 @@
           "sha256": "57cc0537f8213d9c1d0c9dc8e43a2eeb1c9b21d70dda274399c86b5f2076fb0b",
           "role": "imported-source",
           "explanation": "Exact Hexagon 2612.00058v2 PDF, with the earlier TeX separately retained."
+        },
+        {
+          "path": "arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md",
+          "sha256": "b9a88ef65882e3b0cbb3a6e0b10f90aa66587ceb112237563ad5874173ececd9",
+          "claims": [
+            "ARITH-HL-GAUSSIAN-NEAR-SQUARE-ROOT-TAIL",
+            "ARITH-HL-GAUSSIAN-TRIPLE-CONDITIONAL-LOWER"
+          ],
+          "dependencies": [
+            "EXT-SPLITTING-RICHERT-FUNDAMENTAL-LEMMA",
+            "EXT-FBS-IWANIEC-HALF-DIMENSIONAL-SIEVE",
+            "ARITH-HL-GAUSSIAN-PAIR-DENSE-SLOTS"
+          ],
+          "gaps": [
+            "GAP-HL-GAUSSIAN-PAIR-INERT-SIEVE-REMAINDER",
+            "GOAL-HL-GAUSSIAN-TRIPLE-NATURAL-SCALE-LOWER",
+            "GAP-HL-DEPENDENT-SPARSE-CORRELATIONS"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem (Gaussian cutoff tail).** Fix \\(k\\ge1\\) and pairwise distinct",
+              "kind": "theorem",
+              "line": 36,
+              "title": "Theorem (Gaussian cutoff tail).** Fix \\(k\\ge1\\) and pairwise distinct",
+              "nodes": [
+                "ARITH-HL-GAUSSIAN-NEAR-SQUARE-ROOT-TAIL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (conditional lower bound below level one-half).",
+              "kind": "corollary",
+              "line": 136,
+              "title": "Corollary (conditional lower bound below level one-half).",
+              "nodes": [
+                "ARITH-HL-GAUSSIAN-TRIPLE-CONDITIONAL-LOWER"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "Gaussian parity and quantitative cutoff tail, with a signed pair-distribution criterion for the consecutive triple lower bound."
         }
       ]
     },
