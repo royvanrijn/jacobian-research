@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 16449 claim/source nodes, 13338 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 670; proved: 15705.
+The graph contains 16452 claim/source nodes, 13341 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 670; proved: 15708.
 
 The complete endpoint inventory contains 740 records. Curated topic obligation lists omit 101 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -5096,6 +5096,9 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | [FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SEPARATED-SINGLETON-REMAINDER-SIGN](factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_BOUNDED_TRANSLATIONS.md) | proved | partial | none in declared routes |
 | [FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-REFLECTION-SIGN](factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_REFLECTION_SIGN.md) | proved | partial | none in declared routes |
 | [FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-SHARED-NEAR-FLAT](factorial/image-rigidity/MULTIVARIATE_TERMINAL_FIFTEEN_HIGH_CURVATURE.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-ABSOLUTE-ANGULAR-DIAMETER](factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_EXPLICIT_INTERIOR.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-EXPLICIT-INTERIOR-CUTOFF](factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_EXPLICIT_INTERIOR.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-EXECUTABLE-FINITE-RESIDUAL](factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_FINITE_CERTIFICATE.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -5170,7 +5173,7 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | GAP-FACTORIAL-EIT-VI-ELLIPTIC-ALL-SCALE-PERIOD | mathematical | open | partial | For the fixed triangle and phase of EIT VI thm:elliptic-family, J_k(ξ)=∫_T ((1−2X−2Y)/4)^k exp(ξq) dX dY is transcendental and hence nonzero for every k≥0 and every nonzero algebraic ξ. This removes the exceptional scales for the corresponding block-radial factorial limit. | GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIMALITY (open) |
 | GAP-POSITIVE-GAMMA-TERMINAL-FIVE | mathematical | proved / discharged | partial | For every positive real Gamma shape beta and integers a>=0,d>=1, each nonzero complex binomial X^a(A+B X^d) has a nonzero power moment at order four or five under the Gamma(beta) functional. This follows from the independent-Gamma two-monomial angular theorem by taking one row (a,a+d) of shape beta. The finite-Gamma-convolution counterexample concerns a different class. | none in declared routes |
 | GOAL-FACTORIAL-SFC-TWO-VARIABLES | goal | open | partial | For every nonzero f in C[x,y] with s nonzero monomials and every n>=1, at least one L(f^n),...,L(f^(n+s-1)) is nonzero. Arbitrary degrees and supports; this is the standard dimension-two conjecture, not the two-monomial family. | FACTORIAL-GENERAL-SFC (open) |
-| GAP-SFC-HOMOGENEOUS-TRINOMIAL-INITIAL-AXIS | mathematical | open | partial | Rule out simultaneous ordinary factorial zeros at orders 1, 2 and 3 for all homogeneous bivariate trinomial supports in the residual below the computable absolute degree bound. The unrestricted initial homogeneous trinomial statement reduces to this finite residual. | GAP-SFC-HOMOGENEOUS-TRINOMIAL-NORMALIZED-GAP-STEPS (open); GAP-SFC-HOMOGENEOUS-TRINOMIAL-FACTORED-GAP-INCREMENTS (open); GAP-SFC-HOMOGENEOUS-TRINOMIAL-REAL-SPACING-ONE (open); GAP-SFC-HOMOGENEOUS-TRINOMIAL-LAGUERRE-RESULTANT-COEFFICIENTS (open) |
+| GAP-SFC-HOMOGENEOUS-TRINOMIAL-INITIAL-AXIS | mathematical | open | partial | Rule out simultaneous ordinary factorial zeros at orders 1, 2 and 3 on the exact finite residual of homogeneous bivariate trinomials with smaller exponent below 2 times 10^30 in every column and shifted angular diameter less than 44. The proposed full residual is executable and unrun. | GAP-SFC-HOMOGENEOUS-TRINOMIAL-NORMALIZED-GAP-STEPS (open); GAP-SFC-HOMOGENEOUS-TRINOMIAL-FACTORED-GAP-INCREMENTS (open); GAP-SFC-HOMOGENEOUS-TRINOMIAL-REAL-SPACING-ONE (open); GAP-SFC-HOMOGENEOUS-TRINOMIAL-LAGUERRE-RESULTANT-COEFFICIENTS (open) |
 | GAP-FACT-ERDOS404-ANY-PRIME-INFINITE-SEQUENCE | mathematical | open | partial | Do there exist a prime p and an infinite increasing sequence a_1<a_2<... of positive indices whose partial factorial sums have p-adic valuations tending to infinity? Equivalently, does f(a,p)=infinity hold for some positive a and prime p by compactness? The recorded p=5 and a=1 route is sufficient. The existence of many cancelling starts in Z_p, with a Hausdorff dimension lower bound, gives no individual positive-integer start. At prime 41, f(1,41)>=335566482753809, one digit short of crossing the first size-ten jump. | GAP-FACT-ERDOS404-F-ONE-FIVE-INFINITE (open); GAP-FACT-ERDOS404-CONSTANT-DERIVATIVE-EXPONENTIAL-COLLISIONS (open); GAP-FACT-ERDOS404-SCALAR-COMPLEMENTARY-HIGH-FREQUENCIES (open) |
 | GOAL-FACTORIAL-SFC-BINARY-QUADRATICS | goal | open | partial | For every nonzero f in C[x,y] of total degree at most two, with its actual number s of nonzero monomials, and every n>=1, at least one moment from n through n+s-1 is nonzero. Constant and linear terms are included; homogeneous quadratic closure alone does not prove this. | FACTORIAL-GENERAL-SFC (open) |
 | GOAL-SFC-POLYNOMIAL-MONOMIAL-LINEAR-WINDOWS | goal | open | partial | Every ordinary nonzero monomial-linear frame over a characteristic-zero field with nonnegative exponents and polynomial primitive H has a nonzero factorial moment in every window of length equal to its actual support. | GAP-SFC-PRIMITIVE-MARKED-COMPOSITION-CONTACT (open) |
@@ -5706,7 +5709,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 85 routes (3411 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 85 routes (3414 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

@@ -132,7 +132,9 @@ by binary search.
 ## Exact replay
 
 The [checker](verify_sfc_axis_integral_resultant_sieve.py) clears the
-decoupled row denominators, calculates \(P\) using the binary
+decoupled row denominators after stripping the
+[common minimum-offset coefficient](SFC_HOMOGENEOUS_TRINOMIAL_FINITE_CERTIFICATE.md#assign-to-the-nearest-axis).
+It calculates the resulting integer polynomial using the binary
 [linear remainder](SFC_HOMOGENEOUS_TRINOMIAL_SHORT_SPANS.md#both-cubic-remainders-and-the-exact-common-zero-test), and isolates its integer roots. For degrees in
 the consecutive range and the additional integer roots, it rejects
 coinciding columns. It certifies nonzero ordinary resultant by a

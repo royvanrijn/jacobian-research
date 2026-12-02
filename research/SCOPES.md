@@ -38730,7 +38730,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal replay enumerated 1,300 side assignments up to reflection and permutation and checked 4,798,409 ordinary instances with exact arithmetic.
+**Verification limits:** Internal replay with the normalized integer resultant enumerated 1,300 side assignments and checked 4,798,409 ordinary instances. The common minimum-offset factor shortens each cleared row.
 
 ### FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SEPARATED-SINGLETON-REMAINDER-SIGN
 
@@ -38769,6 +38769,48 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal standard-library replay verifies 3,595 exact projected cells on 26 degree and ray combinations and the ordered Hermite anchor signs.
+
+### FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-ABSOLUTE-ANGULAR-DIAMETER
+
+[Absolute angular diameter for any initial homogeneous trinomial failure](factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_EXPLICIT_INTERIOR.md)
+
+**Exact scope:** An ordinary homogeneous bivariate trinomial whose first three factorial moments have a common nonzero coefficient direction must have shifted angular diameter less than 44, independent of total degree and translation. In the case where one pair is close, cancellation of the squared close gap in a divided-difference chart allows a uniform bound on the deleted mixed moments.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact symbolic replay checks the divided cubic remainder identity and strict rational constant comparisons.
+
+### FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-EXPLICIT-INTERIOR-CUTOFF
+
+[Explicit interior cutoff for the initial homogeneous bivariate trinomial window](factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_EXPLICIT_INTERIOR.md)
+
+**Exact scope:** If one exponent pair of a homogeneous ordinary bivariate trinomial has both entries at least 2 times 10^30, the moments at orders 1, 2 and 3 cannot all vanish over any characteristic-zero field. Every possible failure has all three smaller exponents strictly below that threshold. The proof uses a uniformly conditioned Gaussian comparison on the absolute angular cluster.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact symbolic and rational replay checks the determinant, harmonic margin constants and fixed error comparison; the complete finite residual remains open.
+
+### FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-EXECUTABLE-FINITE-RESIDUAL
+
+[Executable finite residual for the initial homogeneous bivariate trinomial theorem](factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_FINITE_CERTIFICATE.md)
+
+**Exact scope:** Using the explicit interior cutoff and absolute angular diameter, a solution or counterexample is decidable by integer-root computations for same-axis profiles and ordinary resultant evaluations for mixed-axis profiles, which need only degrees in 2M+O(sqrt(M)) at exact maximal offset M. Stripping the common minimum-axis factor limits each same-axis polynomial to degree 18(M-minimum offset). The full proposed schedule at the proved cap contains more than 9 times 10^74 mixed-axis tests; the requested universal theorem is undecided.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal checks exercised plan mode at the proved full cap and exact enumeration and modular or integer Sylvester testing at small offsets. A cap-40 benchmark checked 1,096,451 mixed-axis cases. The full prescribed replay has not run.
 
 ### Supporting statements and targets
 
@@ -40769,7 +40811,7 @@ Tracked obligations from the catalogue:
 - **GAP-SFC-MARKED-DELETED-FACE-WINDOWS** (mathematical; open): On three-term bivariate supports with a unique minimum in an exponent row, obtain nonvanishing marks in the unresolved ranges of the fractional and integer reductions. In particular cover odd starts with a varying unmarked row and even starts below the digit-width separation. Prove that actual baseline candidates never collide, uniformly in the starting order and exponent profile, or find a counterexample. The arbitrary-support determinant handles a face with variation in only the marked row, up to finitely many missed starts per face width profile.
 - **GAP-SFC-ODD-QUADRATIC-GAUSSIAN-WINDOW** (mathematical; open): For every odd start outside the established prefix and prime-local families, prove that the three order-dependent quadratic Gaussian moment forms have no nonzero common projective coefficient direction, or exhibit an actual common root. Such a root would be an obstruction to this translation proof, with a separate physical lifting problem.
 - **GAP-SFC-HOMOGENEOUS-TRINOMIAL-SHIFTED-AXIS-TERMINAL** (mathematical; open): For every higher start n>=3 and homogeneous bivariate trinomial axis profile, establish a nonzero rational decoupled resultant at n,n+1,n+2, or find an identically vanishing profile. Established cases include a unique maximum on the two-column side, a sufficiently separated unique maximum, and the specified residue and gap conditions at even starts.
-- **GAP-SFC-HOMOGENEOUS-TRINOMIAL-INITIAL-AXIS** (mathematical; open): Rule out simultaneous ordinary factorial zeros at orders 1, 2 and 3 for all homogeneous bivariate trinomial supports in the residual below the computable absolute degree bound. The unrestricted initial homogeneous trinomial statement reduces to this finite residual.
+- **GAP-SFC-HOMOGENEOUS-TRINOMIAL-INITIAL-AXIS** (mathematical; open): Rule out simultaneous ordinary factorial zeros at orders 1, 2 and 3 on the exact finite residual of homogeneous bivariate trinomials with smaller exponent below 2 times 10^30 in every column and shifted angular diameter less than 44. The proposed full residual is executable and unrun.
 - **GAP-SFC-HOMOGENEOUS-TRINOMIAL-REMAINDER-SIGN** (mathematical; open): Prove R(L,H;a,d)<0 in the chart eliminating column 2 for every real L,H>=0 and integer d>=2, 0<a<d. The all-height test covers d<=80 and the leading height part gives a fixed-support interior sign threshold. Coefficientwise nonpositivity is a sufficient route.
 - **GAP-SFC-HOMOGENEOUS-TRINOMIAL-FACTORED-GAP-INCREMENTS** (mathematical; open): For integer 0<a<d, with P=S/K defined by (5), prove coefficientwise P_(a,d+1)>=432 L^4 H^4 P_(a,d) everywhere and P_(a+1,d+1)>=(432/2^epsilon) L^(4-epsilon) H^2 P_(a,d) on d-a=1, where S=-R and epsilon is the indicator of even a.
 - **GAP-SFC-HOMOGENEOUS-TRINOMIAL-NORMALIZED-GAP-STEPS** (mathematical; open): For every nonnegative integer pair A,B, prove coefficientwise nonnegativity in the reciprocal heights of Q_(A+1,B)-Q_(A,B) and Q_(A,B+1)-Q_(A,B), with Q the normalization of -R by the height reversal and 432^d.

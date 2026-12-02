@@ -50400,7 +50400,7 @@
           "state": "proved",
           "canonical_source": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_INTEGRAL_AXIS_SIEVE.md",
           "checker": "factorial/image-rigidity/verify_sfc_axis_integral_resultant_sieve.py",
-          "artifact_hash": "sha256:dbb87de02074bd8354857e9ef0813ea5a27e68a57bab98ea448587dd54ac1293",
+          "artifact_hash": "sha256:a0c05a3ae26983147c2ba749ab745767e63303826e9a6855d171005c19c32917",
           "evidence": [],
           "proof_type": "written integral cutoff and exact finite profile and degree verification",
           "dependency_coverage": "partial",
@@ -50411,7 +50411,7 @@
           "replay_commands": [
             ".venv/bin/python research/factorial/image-rigidity/verify_sfc_axis_integral_resultant_sieve.py --max-offset 12"
           ],
-          "verification_note": "Internal replay enumerated 1,300 side assignments up to reflection and permutation and checked 4,798,409 ordinary instances with exact arithmetic."
+          "verification_note": "Internal replay with the normalized integer resultant enumerated 1,300 side assignments and checked 4,798,409 ordinary instances. The common minimum-offset factor shortens each cleared row."
         },
         {
           "id": "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SEPARATED-SINGLETON-REMAINDER-SIGN",
@@ -50464,6 +50464,66 @@
             "python3 research/factorial/image-rigidity/verify_multivariate_terminal_fifteen_near_flat.py"
           ],
           "verification_note": "Internal standard-library replay verifies 3,595 exact projected cells on 26 degree and ray combinations and the ordered Hermite anchor signs."
+        },
+        {
+          "id": "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-ABSOLUTE-ANGULAR-DIAMETER",
+          "title": "Absolute angular diameter for any initial homogeneous trinomial failure",
+          "scope": "An ordinary homogeneous bivariate trinomial whose first three factorial moments have a common nonzero coefficient direction must have shifted angular diameter less than 44, independent of total degree and translation. In the case where one pair is close, cancellation of the squared close gap in a divided-difference chart allows a uniform bound on the deleted mixed moments.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_EXPLICIT_INTERIOR.md",
+          "checker": "factorial/image-rigidity/verify_sfc_trinomial_explicit_interior.py",
+          "artifact_hash": "sha256:23562e4a956adb2a9d1253535dea52f4bde75189536c2e4d6193b1a00c0d3a1b",
+          "evidence": [],
+          "proof_type": "written exact Beta moment comparisons and divided-difference error bounds",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            ".venv/bin/python research/factorial/image-rigidity/verify_sfc_trinomial_explicit_interior.py"
+          ],
+          "verification_note": "Internal exact symbolic replay checks the divided cubic remainder identity and strict rational constant comparisons."
+        },
+        {
+          "id": "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-EXPLICIT-INTERIOR-CUTOFF",
+          "title": "Explicit interior cutoff for the initial homogeneous bivariate trinomial window",
+          "scope": "If one exponent pair of a homogeneous ordinary bivariate trinomial has both entries at least 2 times 10^30, the moments at orders 1, 2 and 3 cannot all vanish over any characteristic-zero field. Every possible failure has all three smaller exponents strictly below that threshold. The proof uses a uniformly conditioned Gaussian comparison on the absolute angular cluster.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_EXPLICIT_INTERIOR.md",
+          "checker": "factorial/image-rigidity/verify_sfc_trinomial_explicit_interior.py",
+          "artifact_hash": "sha256:23562e4a956adb2a9d1253535dea52f4bde75189536c2e4d6193b1a00c0d3a1b",
+          "evidence": [],
+          "proof_type": "written Gaussian harmonic lower bound and explicit analytic Beta kernel approximation",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            ".venv/bin/python research/factorial/image-rigidity/verify_sfc_trinomial_explicit_interior.py"
+          ],
+          "verification_note": "Internal exact symbolic and rational replay checks the determinant, harmonic margin constants and fixed error comparison; the complete finite residual remains open."
+        },
+        {
+          "id": "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-EXECUTABLE-FINITE-RESIDUAL",
+          "title": "Executable finite residual for the initial homogeneous bivariate trinomial theorem",
+          "scope": "Using the explicit interior cutoff and absolute angular diameter, a solution or counterexample is decidable by integer-root computations for same-axis profiles and ordinary resultant evaluations for mixed-axis profiles, which need only degrees in 2M+O(sqrt(M)) at exact maximal offset M. Stripping the common minimum-axis factor limits each same-axis polynomial to degree 18(M-minimum offset). The full proposed schedule at the proved cap contains more than 9 times 10^74 mixed-axis tests; the requested universal theorem is undecided.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_FINITE_CERTIFICATE.md",
+          "checker": "factorial/image-rigidity/verify_sfc_homogeneous_trinomial_residual.py",
+          "artifact_hash": "sha256:45657b08e308adcdbe28af7c8392d1ba5eedff7a504aa28a51942115c079b353",
+          "evidence": [],
+          "proof_type": "written proof of complete coverage and exact integer finite-search implementation",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            ".venv/bin/python research/factorial/image-rigidity/verify_sfc_homogeneous_trinomial_residual.py --max-axis-offset 1999999999999999999999999999999 --plan-only"
+          ],
+          "verification_note": "Internal checks exercised plan mode at the proved full cap and exact enumeration and modular or integer Sylvester testing at small offsets. A cap-40 benchmark checked 1,096,451 mixed-axis cases. The full prescribed replay has not run."
         }
       ],
       "open_questions": [
@@ -319413,7 +319473,7 @@
       {
         "id": "GAP-SFC-HOMOGENEOUS-TRINOMIAL-INITIAL-AXIS",
         "title": "Close the bounded-degree initial homogeneous trinomial residual",
-        "scope": "Rule out simultaneous ordinary factorial zeros at orders 1, 2 and 3 for all homogeneous bivariate trinomial supports in the residual below the computable absolute degree bound. The unrestricted initial homogeneous trinomial statement reduces to this finite residual.",
+        "scope": "Rule out simultaneous ordinary factorial zeros at orders 1, 2 and 3 on the exact finite residual of homogeneous bivariate trinomials with smaller exponent below 2 times 10^30 in every column and shifted angular diameter less than 44. The proposed full residual is executable and unrun.",
         "kind": "gap",
         "status": "open",
         "topic": "factorial",
@@ -319435,11 +319495,21 @@
           },
           {
             "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_INTEGRAL_AXIS_SIEVE.md",
-            "sha256": "ca8fd0d90274ca94fb4b1a99c47d9a5fc8a66bb76f4ff365e86fe23e23267c04",
+            "sha256": "ce18e3252c686acf4854b09b542cc296354506f19d207d858b5fdc9ad1c55541",
             "locator": "Uniform comparison with the mixed-side moments; Exact replay"
+          },
+          {
+            "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_EXPLICIT_INTERIOR.md",
+            "sha256": "a05696b07869f60c4c7a03438d668e09f53322de87eb46e216dbd82329b43740",
+            "locator": "A fixed angular diameter suffices; A uniformly conditioned Gaussian comparison; Explicit beta kernel error"
+          },
+          {
+            "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_FINITE_CERTIFICATE.md",
+            "sha256": "a73fdccc5d81ef2ef3b72b12c4ade6bb9314a530dda9f4a4f0c3a40c2767e6c3",
+            "locator": "Assignable axis profiles and the exact unified replay with cost bounds"
           }
         ],
-        "next_action": "The integral axis sieve covers every degree when all smaller exponents are at most twelve. Evaluate or replace the absolute interior cutoff, or use the signed remainder on the remaining close-cluster supports.",
+        "next_action": "Replace the current residual scheduling by proofs that eliminate entire close-cluster families, or reduce the unconditional interior cutoff enough to run the exhaustive checker. Tight per-profile timings cannot compensate for over 9 times 10^74 scheduled mixed-axis evaluations.",
         "context_references": [
           {
             "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_SHORT_SPANS.md",
@@ -555726,7 +555796,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_INTEGRAL_AXIS_SIEVE.md",
-          "sha256": "ca8fd0d90274ca94fb4b1a99c47d9a5fc8a66bb76f4ff365e86fe23e23267c04",
+          "sha256": "ce18e3252c686acf4854b09b542cc296354506f19d207d858b5fdc9ad1c55541",
           "locator": "An integer polynomial with degree at most 18M; Uniform comparison with the mixed-side moments"
         },
         "dependency_coverage": "partial"
@@ -555740,7 +555810,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_INTEGRAL_AXIS_SIEVE.md",
-          "sha256": "ca8fd0d90274ca94fb4b1a99c47d9a5fc8a66bb76f4ff365e86fe23e23267c04",
+          "sha256": "ce18e3252c686acf4854b09b542cc296354506f19d207d858b5fdc9ad1c55541",
           "locator": "Exact replay"
         },
         "dependency_coverage": "partial"
@@ -555853,6 +555923,55 @@
           "sha256": "5bd46a328d1d63bb0e1715f76bc1e63772d8f674db6baba0c91c2d0fe713fbc2",
           "locator": "Priced support at the regret scale"
         }
+      },
+      {
+        "id": "DERIVE-FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-ABSOLUTE-ANGULAR-DIAMETER",
+        "premises": [
+          "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-ANGULAR-SIGN",
+          "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SEPARATED-SINGLETON-REMAINDER-SIGN"
+        ],
+        "conclusion": "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-ABSOLUTE-ANGULAR-DIAMETER",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_EXPLICIT_INTERIOR.md",
+          "sha256": "a05696b07869f60c4c7a03438d668e09f53322de87eb46e216dbd82329b43740",
+          "locator": "Section 1, A fixed angular diameter suffices"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-EXPLICIT-INTERIOR-CUTOFF",
+        "premises": [
+          "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-ABSOLUTE-ANGULAR-DIAMETER",
+          "FACTORIAL-SFC-UNIFORM-HOMOGENEOUS-TRINOMIAL-INITIAL-CORNER",
+          "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-AXIS-DEGREE-SIEVE"
+        ],
+        "conclusion": "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-EXPLICIT-INTERIOR-CUTOFF",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_EXPLICIT_INTERIOR.md",
+          "sha256": "a05696b07869f60c4c7a03438d668e09f53322de87eb46e216dbd82329b43740",
+          "locator": "Sections 2–3, A uniformly conditioned Gaussian comparison and Explicit beta kernel error"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-EXECUTABLE-FINITE-RESIDUAL",
+        "premises": [
+          "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-EXPLICIT-INTERIOR-CUTOFF",
+          "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-INTEGRAL-AXIS-SIEVE",
+          "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-AXIS-OFFSETS-THROUGH-TWELVE",
+          "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SEPARATED-SINGLETON",
+          "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SHORT-SPANS"
+        ],
+        "conclusion": "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-EXECUTABLE-FINITE-RESIDUAL",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_FINITE_CERTIFICATE.md",
+          "sha256": "a73fdccc5d81ef2ef3b72b12c4ade6bb9314a530dda9f4a4f0c3a40c2767e6c3",
+          "locator": "Assign to the nearest axis; The mixed-axis replay has only a short degree interval; Replay and cost"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -892606,7 +892725,7 @@
         },
         {
           "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_INTEGRAL_AXIS_SIEVE.md",
-          "sha256": "ca8fd0d90274ca94fb4b1a99c47d9a5fc8a66bb76f4ff365e86fe23e23267c04",
+          "sha256": "ce18e3252c686acf4854b09b542cc296354506f19d207d858b5fdc9ad1c55541",
           "role": "proof",
           "claims": [
             "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-INTEGRAL-AXIS-SIEVE",
@@ -892623,7 +892742,7 @@
         },
         {
           "path": "factorial/image-rigidity/verify_sfc_axis_integral_resultant_sieve.py",
-          "sha256": "dbb87de02074bd8354857e9ef0813ea5a27e68a57bab98ea448587dd54ac1293",
+          "sha256": "a0c05a3ae26983147c2ba749ab745767e63303826e9a6855d171005c19c32917",
           "role": "evidence",
           "claims": [
             "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-AXIS-OFFSETS-THROUGH-TWELVE"
@@ -892811,6 +892930,71 @@
           ],
           "statements": [],
           "explanation": "Directed geometric replay input or component."
+        },
+        {
+          "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_EXPLICIT_INTERIOR.md",
+          "sha256": "a05696b07869f60c4c7a03438d668e09f53322de87eb46e216dbd82329b43740",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-ABSOLUTE-ANGULAR-DIAMETER",
+            "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-EXPLICIT-INTERIOR-CUTOFF"
+          ],
+          "dependencies": [
+            "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-ANGULAR-SIGN",
+            "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SEPARATED-SINGLETON-REMAINDER-SIGN",
+            "FACTORIAL-SFC-UNIFORM-HOMOGENEOUS-TRINOMIAL-INITIAL-CORNER",
+            "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-AXIS-DEGREE-SIEVE"
+          ],
+          "gaps": [
+            "GAP-SFC-HOMOGENEOUS-TRINOMIAL-INITIAL-AXIS"
+          ],
+          "statements": [],
+          "explanation": "Height-independent angular diameter bound and numerical interior cutoff by a uniformly conditioned exact Gaussian limit."
+        },
+        {
+          "path": "factorial/image-rigidity/verify_sfc_trinomial_explicit_interior.py",
+          "sha256": "23562e4a956adb2a9d1253535dea52f4bde75189536c2e4d6193b1a00c0d3a1b",
+          "role": "evidence",
+          "claims": [
+            "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-ABSOLUTE-ANGULAR-DIAMETER",
+            "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-EXPLICIT-INTERIOR-CUTOFF"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact symbolic identities and rational inequalities for the cutoff proof."
+        },
+        {
+          "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_FINITE_CERTIFICATE.md",
+          "sha256": "a73fdccc5d81ef2ef3b72b12c4ade6bb9314a530dda9f4a4f0c3a40c2767e6c3",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-EXECUTABLE-FINITE-RESIDUAL"
+          ],
+          "dependencies": [
+            "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-EXPLICIT-INTERIOR-CUTOFF",
+            "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-INTEGRAL-AXIS-SIEVE",
+            "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-AXIS-OFFSETS-THROUGH-TWELVE",
+            "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SEPARATED-SINGLETON",
+            "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SHORT-SPANS"
+          ],
+          "gaps": [
+            "GAP-SFC-HOMOGENEOUS-TRINOMIAL-INITIAL-AXIS"
+          ],
+          "statements": [],
+          "explanation": "Canonical nearest-axis scheduling, exact finite coverage and explicit cost bounds at the proved cap."
+        },
+        {
+          "path": "factorial/image-rigidity/verify_sfc_homogeneous_trinomial_residual.py",
+          "sha256": "45657b08e308adcdbe28af7c8392d1ba5eedff7a504aa28a51942115c079b353",
+          "role": "evidence",
+          "claims": [
+            "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-EXECUTABLE-FINITE-RESIDUAL"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact residual generator and verification with a large-cap plan mode."
         }
       ]
     },

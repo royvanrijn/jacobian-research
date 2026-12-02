@@ -40,21 +40,25 @@ def cutoff(max_offset):
 
 
 def polynomial_rows(offsets, opposite_third):
-    """Clear the decoupled row denominators by (m D) falling m M."""
+    """Strip the common minimum-offset coefficient and clear denominators."""
     degree = fmpz_poly([0, 1])
-    maximum = max(offsets)
+    minimum, maximum = min(offsets), max(offsets)
     rows = []
     for order in (1, 2, 3):
-        length = order * maximum
+        start = order * minimum
+        length = order * (maximum - minimum)
         suffix = [fmpz_poly([1])]
         for offset in range(length - 1, -1, -1):
-            suffix.append(suffix[-1] * (order * degree - offset))
+            suffix.append(suffix[-1] * (order * degree - start - offset))
+        factorial_ratios = [1]
+        for offset in range(start + 1, start + length + 1):
+            factorial_ratios.append(factorial_ratios[-1] * offset)
         row = {}
         for powers, multinomial in MOMENT_TERMS[order]:
             if opposite_third and 0 < powers[2] < order:
                 continue
-            offset = sum(u * k for u, k in zip(offsets, powers))
-            row[powers] = suffix[length - offset] * (multinomial * factorial(offset))
+            offset = sum(u * k for u, k in zip(offsets, powers)) - start
+            row[powers] = suffix[length - offset] * (multinomial * factorial_ratios[offset])
         rows.append(row)
     return rows
 
@@ -78,7 +82,8 @@ def decoupled_integer_roots(offsets, opposite_third):
     c = quadratic[2]
     first = rows[0][(1, 0, 0)]
     result, remainder = divmod(norm(quadratic, cubic), c**2 * first**6)
-    if remainder or not result or result.degree() > RESULTANT_DEGREE_PER_OFFSET * max(offsets):
+    maximum_degree = RESULTANT_DEGREE_PER_OFFSET * (max(offsets) - min(offsets))
+    if remainder or not result or result.degree() > maximum_degree:
         raise ArithmeticError("Incorrect cleared decoupled resultant.")
     return {int(root) for root, _ in result.roots() if root >= max(offsets)}
 

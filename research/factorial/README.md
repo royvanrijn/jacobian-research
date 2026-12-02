@@ -1108,6 +1108,9 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | Original trinomial remainder sign with one separated singleton | Internal result | proved | [Source](image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_BOUNDED_TRANSLATIONS.md) |
 | Strict signed remainder for reflection-symmetric homogeneous trinomials | Internal result | proved | [Source](image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_REFLECTION_SIGN.md) |
 | Terminal-fifteen angular separation in the shared near-flat region | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_TERMINAL_FIFTEEN_HIGH_CURVATURE.md) |
+| Absolute angular diameter for any initial homogeneous trinomial failure | Internal result | proved | [Source](image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_EXPLICIT_INTERIOR.md) |
+| Explicit interior cutoff for the initial homogeneous bivariate trinomial window | Internal result | proved | [Source](image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_EXPLICIT_INTERIOR.md) |
+| Executable finite residual for the initial homogeneous bivariate trinomial theorem | Internal result | proved | [Source](image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_FINITE_CERTIFICATE.md) |
 
 **Computed obligations:** 81 unresolved; 41 resolved within their exact scope.
 
