@@ -20900,6 +20900,214 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written proof and internal mathematical review."
+        },
+        {
+          "id": "PIS-THREE-CELL-EXACT-ALIGNED-LOCAL-THROUGH-17-20",
+          "title": "Local and explicit mass-box comparisons for the exact aligned radial objective through 17/20",
+          "scope": "Uniformly for 69/100<=rho<=17/20, the exact independently centered-arc objective is strictly below the simplex value at every nonconstant ordinary balanced radial profile in a sufficiently small ordinary radial L2 neighborhood of constant masses, or with |p_i(t)-1/3|<=21/100 almost everywhere. The larger box with deviations at most 149/500 is covered on [69/100,751/1000]. The L2 neighborhood size is qualitative. The exact centered Hessian and its separate finite-width upper operator are certified by directed interval arithmetic.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_EXACT_ALIGNED_HESSIAN.md",
+          "checker": "plurality-stability/check_three_cell_exact_aligned_hessian.py",
+          "artifact_hash": "sha256:055ab2e85eef751bb4272c5ece05ff034385161f69420e035845e687785cffe2",
+          "evidence": [
+            "plurality-stability/three_cell_exact_aligned_hessian_verification.json"
+          ],
+          "proof_type": "analytic reduction and directed interval certificate",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal Arb replay covers 26 Hessian slabs and 63 finite-width slabs, including a directed bound for the omitted spectral series.",
+          "replay_commands": [
+            ".venv/bin/python research/plurality-stability/check_three_cell_exact_aligned_hessian.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Centered aligned radial operator norm",
+              "sense": "upper",
+              "expression": "21/25",
+              "domain": "Ordinary mean-zero radial directions, exact aligned-arc Hessian",
+              "parameters": {
+                "rho": "[69/100,3/4]"
+              },
+              "units": "dimensionless"
+            },
+            {
+              "quantity": "Centered aligned radial operator norm",
+              "sense": "upper",
+              "expression": "93/100",
+              "domain": "Ordinary mean-zero radial directions, exact aligned-arc Hessian",
+              "parameters": {
+                "rho": "[3/4,17/20]"
+              },
+              "units": "dimensionless"
+            },
+            {
+              "quantity": "Centered aligned radial operator norm",
+              "sense": "upper",
+              "expression": "999/1000",
+              "domain": "Ordinary mean-zero radial directions, finite-width Taylor bound for |p_i(t)-1/3|<=21/100",
+              "parameters": {
+                "rho": "[69/100,17/20]"
+              },
+              "units": "dimensionless"
+            },
+            {
+              "quantity": "Centered aligned radial operator norm",
+              "sense": "upper",
+              "expression": "997/1000",
+              "domain": "Ordinary mean-zero radial directions, finite-width Taylor bound for |p_i(t)-1/3|<=149/500",
+              "parameters": {
+                "rho": "[69/100,751/1000]"
+              },
+              "units": "dimensionless"
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-ALIGNED-PURITY-CUTS-THROUGH-17-20",
+          "title": "Purity exclusions for the exact aligned radial objective through 17/20",
+          "scope": "For ordinary balanced measurable radial profiles, let M=1-integral sum_i p_i^2 dnu and E=integral (1-max_i p_i) dnu. The exact independently centered-arc objective is strictly below the simplex value for M<=11/50 or E<=73/500 on 69/100<=rho<=3/4, and for M<=3/20 or E<=9/100 on 3/4<=rho<=17/20. The radial second, fourth and sixth Hermite caps and the angular parity estimates give the entire slab comparisons.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_EXACT_ALIGNED_HESSIAN.md",
+          "checker": "plurality-stability/check_three_cell_radial_purity_extension.py",
+          "artifact_hash": "sha256:6eb721dfc63ee72208e430b12fdc32c70057ef49bea1f3e6273042d0fca3648a",
+          "evidence": [
+            "plurality-stability/three_cell_radial_purity_extension_verification.json"
+          ],
+          "proof_type": "analytic reduction and directed interval certificate",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal Arb replay checks sorted radial moments and strict simplex comparison over 3,200 rational correlation slabs.",
+          "replay_commands": [
+            ".venv/bin/python research/plurality-stability/check_three_cell_radial_purity_extension.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Strict purity exclusion cap for M",
+              "sense": "criterion",
+              "expression": "11/50",
+              "domain": "Ordinary balanced measurable three-label profiles in the exact independently aligned-arc objective",
+              "parameters": {
+                "rho": "[69/100,3/4]"
+              },
+              "units": "dimensionless"
+            },
+            {
+              "quantity": "Strict purity exclusion cap for E",
+              "sense": "criterion",
+              "expression": "73/500",
+              "domain": "Ordinary balanced measurable three-label profiles in the exact independently aligned-arc objective",
+              "parameters": {
+                "rho": "[69/100,3/4]"
+              },
+              "units": "dimensionless"
+            },
+            {
+              "quantity": "Strict purity exclusion cap for M",
+              "sense": "criterion",
+              "expression": "3/20",
+              "domain": "Ordinary balanced measurable three-label profiles in the exact independently aligned-arc objective",
+              "parameters": {
+                "rho": "[3/4,17/20]"
+              },
+              "units": "dimensionless"
+            },
+            {
+              "quantity": "Strict purity exclusion cap for E",
+              "sense": "criterion",
+              "expression": "9/100",
+              "domain": "Ordinary balanced measurable three-label profiles in the exact independently aligned-arc objective",
+              "parameters": {
+                "rho": "[3/4,17/20]"
+              },
+              "units": "dimensionless"
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1731-2500",
+          "title": "Unrestricted balanced three-cell Gaussian simplex comparison through 1731/2500",
+          "scope": "The exact independently centered-arc objective is maximized only by the constant circular mass profile for 69/100<=rho<=1731/2500. The regular simplex uniquely maximizes stability for 0<rho<=1731/2500 among ordinary balanced Gaussian three-cell partitions in every d>=2, up to rotation, relabelling and null sets.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_HIGHER_ORDER_CONDITIONAL_SHIFT.md",
+          "checker": "plurality-stability/check_three_cell_higher_order_conditional_shift.py",
+          "artifact_hash": "sha256:a90eaba0486c0e34aa7f529c1e1231167a63bf0b48c54952b771d4a162704490",
+          "evidence": [
+            "plurality-stability/three_cell_higher_order_conditional_shift_verification.json"
+          ],
+          "proof_type": "analytic reduction and directed interval certificate",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal directed Arb computation on 116 adjoining rational slabs, with the full finite centered operator and positive feature tail included. Slab coverage and strict gain steps were checked on the retained receipt.",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_higher_order_conditional_shift.py --workers 12"
+          ],
+          "bounds": [
+            {
+              "quantity": "Global balanced three-cell Gaussian simplex positive-correlation cutoff",
+              "sense": "lower",
+              "expression": "1731/2500",
+              "domain": "Every balanced ordinary measurable Gaussian three-cell partition in d>=2",
+              "parameters": {
+                "k": 3
+              },
+              "units": "correlation"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "plurality-stability/check_three_cell_weighted_conditional_central_shift.py",
+              "sha256": "e629bf027c6f8a9bdce9f11242adfdeafc77fd817236b455b1fb696512cc0103"
+            },
+            {
+              "path": "plurality-stability/check_three_cell_conditional_central_shift_bootstrap.py",
+              "sha256": "753d566a4b4f6aebddc0d9468503d13ac81aaf8f25eefb4445b726d3486f4c64"
+            },
+            {
+              "path": "plurality-stability/check_three_cell_central_shift_bootstrap.py",
+              "sha256": "a8897d34bed361e1359afd67a312d471a097ac3fae68d9573b04125d5d27f948"
+            },
+            {
+              "path": "plurality-stability/check_three_cell_signed_shift_bootstrap.py",
+              "sha256": "f59374e630f9f9dd71e0c33acb3e71f2eeb5e7bfa5fbf9e876d8ea1533b6bb1d"
+            },
+            {
+              "path": "plurality-stability/check_q_directmean_bootstrap_spent.py",
+              "sha256": "415e71aa6b3e57d7f6c66ea0ba9b8939edbce262543360c92a6b93042d2f14ee"
+            },
+            {
+              "path": "plurality-stability/check_three_cell_sharp_undamped_extension.py",
+              "sha256": "c47d99d50e6ea35f258afeb57450641443043f858913b92321f3eb54fdf50951"
+            },
+            {
+              "path": "plurality-stability/check_three_cell_sharp_variance_bootstrap_anchor.py",
+              "sha256": "23004ab21292037b3c251daa460af7d34c23e4aa233f4e0ee6f54adb15665d3e"
+            },
+            {
+              "path": "plurality-stability/sharper_hermite_radial_quadrature.py",
+              "sha256": "a204e1df228038d40476f5160e20b6dfa255cb390747603fac8a677b54daab6b"
+            },
+            {
+              "path": "plurality-stability/check_three_cell_global_scalar_through_half.py",
+              "sha256": "827b923ff66c2e976527b6489db79d3a1008db87d9ed8e4832f0595671e9f4cb"
+            },
+            {
+              "path": "plurality-stability/check_three_cell_sharp_positive_arc_envelope.py",
+              "sha256": "b7b6ade8ffab6192084713fc564bdba91f44ab65004ab71833da917646cfac72"
+            },
+            {
+              "path": "plurality-stability/check_three_cell_shifted_reference_central_shift.py",
+              "sha256": "5f5ef032f37f3422e1d942822421c1f3c242a20bb9b1037ae1a8a3be32cd48b5"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -20986,6 +21194,12 @@
           "kind": "mathematical",
           "source": "plurality-stability/FINITE_REFLECTION_TEST_FOR_MAXIMIZERS.md",
           "question": "Can the finite reflection certificate FR4 or a direct global inequality force small spanning-tree defects for four- and five-cell maximizers in the unresolved positive range?"
+        },
+        {
+          "node": "GAP-PIS-THREE-CELL-EXACT-ALIGNED-COVER-THROUGH-17-20",
+          "kind": "mathematical",
+          "source": "plurality-stability/THREE_CELL_EXACT_ALIGNED_HESSIAN.md",
+          "question": "Can the exact aligned radial objective be certified on every remaining balanced profile through 3/4 and then 17/20?"
         }
       ],
       "scope_notes": [
@@ -21090,7 +21304,8 @@
         "A connected transposition-reflection graph forces a regular simplex at any balanced global maximizer. Two reflection components impose parallel halfspace fibers. In active dimension three nonsimplex actual maximizers have a positive spanning-tree reflection defect on compact positive correlation bands.",
         "Positive global maximality gives a uniform Gaussian perimeter and an O(N^-1/2) Hermite tail for actual maximizers on compact bands. In four and five cells this yields the finite reflection certificate FR4, whose global comparison is open. Transverse second variation excludes bipartite interface adjacency.",
         "The original four-cell FR4 test passes analytically on [2^-8771,2^-8770]. A degree-one moment comparison with the explicit local radius proves 0<rho<=2^-1655 for four cells. A conical witness defeats the padded degree-one through degree-three test on [1/2,1); an unresolved-band strict comparison remains open.",
-        "The balanced three-candidate result reaches the optimum of the folded MAX-2-LIN(3) verifier, giving an approximation hardness factor about 0.79642 with the imported Unique Games theorem."
+        "The balanced three-candidate result reaches the optimum of the folded MAX-2-LIN(3) verifier, giving an approximation hardness factor about 0.79642 with the imported Unique Games theorem.",
+        "For the exact independently aligned-arc objective, local mass-distance and explicit pointwise comparisons hold uniformly on [69/100,17/20], along with two explicit purity cuts on successive bands. The remaining finite-amplitude radial profiles require a separate cover."
       ],
       "gap_ids": [
         "MOMENTS-SAFETY-PURITY",
@@ -21170,7 +21385,8 @@
         "GAP-PIS-THREE-CELL-GLOBAL-PROFILE-CONSECUTIVE-ARC-REDUCTION",
         "GAP-PIS-LARGE-ALPHABET-FULL-NEGATIVE-VOTING",
         "GAP-PIS-FOUR-FIVE-CELL-FINITE-REFLECTION-COMPARISON",
-        "GAP-PIS-THREE-CELL-JOINT-RADIAL-COVER-AT-THREE-QUARTERS"
+        "GAP-PIS-THREE-CELL-JOINT-RADIAL-COVER-AT-THREE-QUARTERS",
+        "GAP-PIS-THREE-CELL-EXACT-ALIGNED-COVER-THROUGH-17-20"
       ],
       "scope_note": " Any specified compact semisimple G/Q and positive-dimensional Qtorus S; full H normalizingS. Marker t^dimS is least unsafe, not all larger markers classified. Native all-char0 pair versus formally-real individual factors; no arbitrary old-phase descent or worldwide-priority assertion. Actual compactQ G/H with positive-dimensionalh and xQ in hperp Lie-free. One-point zero-submersion versus globalregularzero distinct; no generalleast=e, allH classification or complex-priority claim. NativeQ/allchar0 pair and formallyreal factors separately scoped. Actual E=Qsqrt(-d),positive rationalq and chosenrationalP; no allAIform classification. Purea>=3 families have leastunsafe2 and exacteveryorder ranges. Nativeallchar0 versusformalreal factors; complexunit/geometricstrength already has known-pair antecedents.Principal-face route has no CDKW or normal-delta premise. Exact input existence iff nonideal is distinct from product-failure classification. Only stated actual rational models and their scalar extensions are covered.Exact ALG cell/action input and native moment access are assumptions for finite reconstruction; additional positive-strata hypotheses gate finite amplification. No automatic computation or nonsymmetric-measure coefficient claim. UnsafeIFFell>=2;EVERYorderseedIFF2..a,modifiedIFF2..a+1 for a>=D,notasharpgeneralDpuritycutoff. Nativeallchar0pair versusformallyrealindividualMathieufactors; honestnonsphericitybounds. ScalarcoefficientsinKonly,notO(X). EventualsafetyIFFsupport<=1;initialcancellationspreventaneveryordernonmonomialclassification. Existingall-nconstructionandsourcepinsunchanged.Promises and finite Hopf/matrix input format are explicit. Raw original PS remains guarded source/resource evidence outside document-inventory suffixes, with no coverage entry. No first-DH-algorithm or converse classification is claimed. Specificone-variableGaussian+CTansatzwithrealamplifier; noarbitrarycomplexf, fullGaussianMathieuclassificationorJacobianresolution. DLMFcontextonly,allneededidentitieslocallyderived.The sharp boundary requires at least one Laurent variable. Formal-real positivity concerns the separate Gaussian factor only. Structured Gaussian classification keeps fixed degree in EACH constrained circular pair and the full rotational weights; no arbitrary ternary/higher or r=0 arbitrary-field classification.Affine criterion allows Laurent rank zero and variance cancellation. The degree boundary requires positive Laurent rank; degree-bounded phase classes are not algebras, and no rank-zero all-field arbitrary-degree boundary or minimal ordinary total degree is asserted. DG8 gives the optimal first-moment norm-and-closure coefficient near balanced circular profiles and repairs one explicit profile at3/5, but certifies failure of its separated upper-bound criterion at7/10. The all-positive-correlation target remains open; DG10 now gives the direct lower interval through11/25. DG9 retains the exact arc interaction with a globally valid mass-dependent secant penalty. It proves the explicit restricted profile comparison at9/10, but its sufficient all-profile criterion fails at99/100 for the different bounded six-exponential profile. The all-positive-correlation target remains open. DG10 proves every balanced competitor for0<rho<=11/25 by a complete directed isolated-eigenvalue certificate; the intermediate gap before the separate qualitative near-one interval remains unresolved. The adopted ST1-ST6 proof gives a qualitatively longer direct interval strictly beyond the first scalar obstruction rho_s in(11/25,1/2); no new numerical cutoff or all-rho closure is asserted. FA1-FA7 and DG17 now give the explicit all-partition direct cutoff221/500=.442 by finite-amplitude radial/angular domination. This is global in partition distance and uses no continuation. The all-positive-correlation target remains open. GAC7 now improves the all-amplitude angular bound by preserving common moments across radii; its sharp three-type boundary loss is invisible to pairwise optimization. GAC13 gives a global finite-angular-order error uniform over all profiles on compact correlation ranges, but the coupled radial sign remains open. TME1-TME11 sharpen the first/second-harmonic tradeoff to its optimal constant, add a global shared second-mode loss, and certify the explicit radial family at3/5 for all centered unit label directions and|epsilon|<=1/40. TME6 excludes exact shared first moments as a repair for the DG39 witness. These statements do not close all positive correlations. DG20 now adopts the stronger current unrestricted all-mass scalar interval through53/100 from GH1-GH10. Earlier221/500 and finite-amplitude endpoints retain their original scopes; no all-rho closure is inferred."
     },
@@ -330610,7 +330826,7 @@
         "id": "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
         "kind": "goal",
         "title": "Balanced three-cell Standard Simplex Conjecture at every positive correlation",
-        "scope": "Prove global Gaussian simplex optimality and equality rigidity for balanced measurable three-cell partitions in every d>=2 at every 0<rho<1, then obtain the balanced low-influence three-candidate plurality corollary. The explicit lower interval reaches 69/100, and the exact near-one result gives a qualitative interval adjacent to one. Closing the remaining intermediate range requires excluding a nonsimplex maximizer tied at a transition correlation. The unrestricted optimal value equals the supremum over balanced conical partitions across finite dimensions. Every adjacent conical plateau has the simplex value. Plateaus in arbitrarily large dimensions would force the unrestricted simplex value. This remains open at general correlations. Axial conical optimizers are excluded and the radial spectator class has an exact asymptotic value loss. Neither result gives a plateau for unrestricted conical values. Near-maximizers are compact modulo embeddings in arbitrary ambient dimensions. Unrestricted conical optima have the same first-order loss as radial spectator optima. Any sequence approaching a nonsimplex planar maximizer pays its strictly positive radial dilation coefficient at order 1/n, without assumptions on angular slice masses. This yields the asymptotic rate for a suboptimal simplex. The dimension-independent global comparison remains open. Measurable local growth is uniform over all ambient dimensions on compact interior bands. Combined with first-order conical comparison it gives the exact scaled delay of a possible conical transition behind a planar one. A planar nonsimplex tie is still possible under these restrictions. The ordinary centroid condition together with every sharp two-time posterior perimeter inequality still permits an incompatible adaptive rule beating simplex agreement. A valid argument must retain the common endpoint restriction or use actual score geometry. The triangle-only agreement relaxation is false as a global proof route. The fractional obstruction is outside the class of ordinary partitions. Even imposing PSD and every four-point three-label convex-hull test leaves a strict relaxed objective gap above the simplex near one. The three-ribbon witness is fractional and fails finite label consistency at level five before rotation averaging. Bare unanchored label-pair positivity strictly overestimates the simplex at every positive correlation. This is a relaxation obstruction even in the plane, not a new ordinary correlation interval. The posterior lift can tie an actual maximizer at one nontrivial scale only when the input is a simplex. Establishing such a step at general correlations requires new global control on actual maximizers. Nontrivial balanced complementary patches of actual co-maximizers in distinct planes are strictly suboptimal. At a right contact, generic appropriately labeled simplex orientations give the same strictness for cuts in the common plane. These restrictions concern recombination and leave the existence of nonsimplex ties open. Stationary winner tails cannot have persistent fixed-period oscillations; their score derivatives are logarithmically integrable in fixed strips. A distant pocket requires exterior interaction near its contracted center. If no centered circle contains all three strict winners, a noncollinear triple forces an exact circular wall and a radial moat, and collinear cusps match the circle to low order. Reflected affine wedges are strictly optimized at the simplex, and a reflected maximizing graph with an affine asymptote of slope at most one is simplicial. Global maximizers have no bounded whole labels by translation degree. Connected strict winners therefore give one proper tripod. The unrestricted regularity and rigidity of its ends and the possibility of disconnected winners remain open. The full discrete outward limit of every balanced three-cell maximizing partition is now ordinary and its scaled essential-interface distances converge to a closed null set. In the connected proper-tripod branch local C1 sheet convergence to a regular limit rules out coalescing layers. Arbitrary limiting-interface regularity, possible winding or curvature, and disconnected maximizing partitions remain unresolved. The constrained adaptive calibration holds near the simplex orbit. A fixed maximizing shape has an exact quadratic adaptive correlation response and, if nonsimplex, has isolated normal saturation and a balanced radial shape probe. These constraints leave strict adaptive comparison between different tied shapes unresolved. At correlation 3/4, the joint radial comparison is certified for circular masses within 11/40 of 1/3 and in an ordinary radial L2 neighborhood of the constant profile. The first-tilt quartic envelope has an exact feasible obstruction, and the complete joint radial cover remains open.",
+        "scope": "Prove global Gaussian simplex optimality and equality rigidity for balanced measurable three-cell partitions in every d>=2 at every 0<rho<1, then obtain the balanced low-influence three-candidate plurality corollary. The explicit lower interval reaches 1731/2500, and the exact near-one result gives a qualitative interval adjacent to one. Closing the remaining intermediate range requires excluding a nonsimplex maximizer tied at a transition correlation. The unrestricted optimal value equals the supremum over balanced conical partitions across finite dimensions. Every adjacent conical plateau has the simplex value. Plateaus in arbitrarily large dimensions would force the unrestricted simplex value. This remains open at general correlations. Axial conical optimizers are excluded and the radial spectator class has an exact asymptotic value loss. Neither result gives a plateau for unrestricted conical values. Near-maximizers are compact modulo embeddings in arbitrary ambient dimensions. Unrestricted conical optima have the same first-order loss as radial spectator optima. Any sequence approaching a nonsimplex planar maximizer pays its strictly positive radial dilation coefficient at order 1/n, without assumptions on angular slice masses. This yields the asymptotic rate for a suboptimal simplex. The dimension-independent global comparison remains open. Measurable local growth is uniform over all ambient dimensions on compact interior bands. Combined with first-order conical comparison it gives the exact scaled delay of a possible conical transition behind a planar one. A planar nonsimplex tie is still possible under these restrictions. The ordinary centroid condition together with every sharp two-time posterior perimeter inequality still permits an incompatible adaptive rule beating simplex agreement. A valid argument must retain the common endpoint restriction or use actual score geometry. The triangle-only agreement relaxation is false as a global proof route. The fractional obstruction is outside the class of ordinary partitions. Even imposing PSD and every four-point three-label convex-hull test leaves a strict relaxed objective gap above the simplex near one. The three-ribbon witness is fractional and fails finite label consistency at level five before rotation averaging. Bare unanchored label-pair positivity strictly overestimates the simplex at every positive correlation. This is a relaxation obstruction even in the plane, not a new ordinary correlation interval. The posterior lift can tie an actual maximizer at one nontrivial scale only when the input is a simplex. Establishing such a step at general correlations requires new global control on actual maximizers. Nontrivial balanced complementary patches of actual co-maximizers in distinct planes are strictly suboptimal. At a right contact, generic appropriately labeled simplex orientations give the same strictness for cuts in the common plane. These restrictions concern recombination and leave the existence of nonsimplex ties open. Stationary winner tails cannot have persistent fixed-period oscillations; their score derivatives are logarithmically integrable in fixed strips. A distant pocket requires exterior interaction near its contracted center. If no centered circle contains all three strict winners, a noncollinear triple forces an exact circular wall and a radial moat, and collinear cusps match the circle to low order. Reflected affine wedges are strictly optimized at the simplex, and a reflected maximizing graph with an affine asymptote of slope at most one is simplicial. Global maximizers have no bounded whole labels by translation degree. Connected strict winners therefore give one proper tripod. The unrestricted regularity and rigidity of its ends and the possibility of disconnected winners remain open. The full discrete outward limit of every balanced three-cell maximizing partition is now ordinary and its scaled essential-interface distances converge to a closed null set. In the connected proper-tripod branch local C1 sheet convergence to a regular limit rules out coalescing layers. Arbitrary limiting-interface regularity, possible winding or curvature, and disconnected maximizing partitions remain unresolved. The constrained adaptive calibration holds near the simplex orbit. A fixed maximizing shape has an exact quadratic adaptive correlation response and, if nonsimplex, has isolated normal saturation and a balanced radial shape probe. These constraints leave strict adaptive comparison between different tied shapes unresolved. At correlation 3/4, the joint radial comparison is certified for circular masses within 11/40 of 1/3 and in an ordinary radial L2 neighborhood of the constant profile. The first-tilt quartic envelope has an exact feasible obstruction, and the complete joint radial cover remains open.",
         "status": "open",
         "topic": "moments",
         "origin": "internal",
@@ -344107,6 +344323,11 @@
             "path": "plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md",
             "sha256": "aba080eefb8eaa6a6c059a32ead67770c4b964a5fae0b62084b01ee6738d5018",
             "locator": "A strict comparison near pure radial profiles, JR10"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_EXACT_ALIGNED_HESSIAN.md",
+            "sha256": "ddb8a1172416273941966db1ee2bd071e28d25c80bc5df95575892d055948849",
+            "locator": "Exact Hessian and purity exclusions on correlation slabs containing 3/4"
           }
         ],
         "next_action": "Enclose the globally feasible adverse amplitudes by the projected-residual dual, then certify the exact aligned or the stronger Taylor upper envelope on the remaining directional and moment bins. Include a rigorous bound on the radial approximation and the outer trial cover."
@@ -344169,6 +344390,147 @@
             "path": "arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md",
             "sha256": "06a694685d35506ae1001ebf933dd6ebb8a9900b9ac836cafe339f6396fe4e8f",
             "locator": "HG23e and remaining obligations"
+          }
+        ]
+      },
+      {
+        "id": "SRC-PIS-THREE-CELL-EXACT-ALIGNED-LOCAL-THROUGH-17-20",
+        "kind": "source",
+        "origin": "internal",
+        "topic": "moments",
+        "title": "Directed replay for local and explicit mass-box comparisons for the exact aligned radial objective through 17/20",
+        "scope": "Internal Arb replay covers 26 Hessian slabs and 63 finite-width slabs, including a directed bound for the omitted spectral series.",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/check_three_cell_exact_aligned_hessian.py",
+            "sha256": "055ab2e85eef751bb4272c5ece05ff034385161f69420e035845e687785cffe2",
+            "locator": "Default rational correlation-slab certificate"
+          },
+          {
+            "path": "plurality-stability/three_cell_exact_aligned_hessian_verification.json",
+            "sha256": "dd763bc688458ddca1b33a2b2b2502d61a26d0fe1541418c07887d619e7abd72",
+            "locator": "Default internal replay"
+          }
+        ]
+      },
+      {
+        "id": "SRC-PIS-THREE-CELL-ALIGNED-PURITY-CUTS-THROUGH-17-20",
+        "kind": "source",
+        "origin": "internal",
+        "topic": "moments",
+        "title": "Directed replay for purity exclusions for the exact aligned radial objective through 17/20",
+        "scope": "Internal Arb replay checks sorted radial moments and strict simplex comparison over 3,200 rational correlation slabs.",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/check_three_cell_radial_purity_extension.py",
+            "sha256": "6eb721dfc63ee72208e430b12fdc32c70057ef49bea1f3e6273042d0fca3648a",
+            "locator": "Default rational correlation-slab certificate"
+          },
+          {
+            "path": "plurality-stability/three_cell_radial_purity_extension_verification.json",
+            "sha256": "f195470acaad36b93650347bcf5cdebd00b625a481fa44932d82d1fa429a95a3",
+            "locator": "Default internal replay"
+          }
+        ]
+      },
+      {
+        "id": "GAP-PIS-THREE-CELL-EXACT-ALIGNED-COVER-THROUGH-17-20",
+        "kind": "gap",
+        "title": "Unrestricted exact aligned radial comparison through 17/20",
+        "scope": "For every 69/100<=rho<=17/20, certify the simplex value as the maximum of the exact independently centered-arc objective over all ordinary balanced measurable three-label radial profiles. Strict comparison is known near constant masses and in the explicit purity regions. Cover profiles outside those classes, or give an exact witness that exceeds the simplex value.",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_EXACT_ALIGNED_HESSIAN.md",
+            "sha256": "ddb8a1172416273941966db1ee2bd071e28d25c80bc5df95575892d055948849",
+            "locator": "Certified local, pointwise and purity regions; unrestricted comparison remains open"
+          }
+        ],
+        "next_action": "Retain ordinary balance and radial amplitude when certifying the support problems for the remaining exact Fourier moments."
+      },
+      {
+        "id": "SRC-PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1731-2500",
+        "kind": "source",
+        "origin": "internal",
+        "topic": "moments",
+        "title": "Directed replay for unrestricted balanced three-cell gaussian simplex comparison through 1731/2500",
+        "scope": "Internal directed Arb computation on 116 adjoining rational slabs, with the full finite centered operator and positive feature tail included. Slab coverage and strict gain steps were checked on the retained receipt.",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/check_three_cell_higher_order_conditional_shift.py",
+            "sha256": "a90eaba0486c0e34aa7f529c1e1231167a63bf0b48c54952b771d4a162704490",
+            "locator": "Default rational correlation-slab certificate"
+          },
+          {
+            "path": "plurality-stability/three_cell_higher_order_conditional_shift_verification.json",
+            "sha256": "016ab68fe677050afb5678161cc518d18a11eb42166c42dc99636e5ac1de981d",
+            "locator": "Default internal replay"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_weighted_conditional_central_shift.py",
+            "sha256": "e629bf027c6f8a9bdce9f11242adfdeafc77fd817236b455b1fb696512cc0103",
+            "locator": "Pinned imported directed checker"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_conditional_central_shift_bootstrap.py",
+            "sha256": "753d566a4b4f6aebddc0d9468503d13ac81aaf8f25eefb4445b726d3486f4c64",
+            "locator": "Pinned imported directed checker"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_central_shift_bootstrap.py",
+            "sha256": "a8897d34bed361e1359afd67a312d471a097ac3fae68d9573b04125d5d27f948",
+            "locator": "Pinned imported directed checker"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_signed_shift_bootstrap.py",
+            "sha256": "f59374e630f9f9dd71e0c33acb3e71f2eeb5e7bfa5fbf9e876d8ea1533b6bb1d",
+            "locator": "Pinned imported directed checker"
+          },
+          {
+            "path": "plurality-stability/check_q_directmean_bootstrap_spent.py",
+            "sha256": "415e71aa6b3e57d7f6c66ea0ba9b8939edbce262543360c92a6b93042d2f14ee",
+            "locator": "Pinned imported directed checker"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_sharp_undamped_extension.py",
+            "sha256": "c47d99d50e6ea35f258afeb57450641443043f858913b92321f3eb54fdf50951",
+            "locator": "Pinned imported directed checker"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_sharp_variance_bootstrap_anchor.py",
+            "sha256": "23004ab21292037b3c251daa460af7d34c23e4aa233f4e0ee6f54adb15665d3e",
+            "locator": "Pinned imported directed checker"
+          },
+          {
+            "path": "plurality-stability/sharper_hermite_radial_quadrature.py",
+            "sha256": "a204e1df228038d40476f5160e20b6dfa255cb390747603fac8a677b54daab6b",
+            "locator": "Pinned imported directed checker"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_global_scalar_through_half.py",
+            "sha256": "827b923ff66c2e976527b6489db79d3a1008db87d9ed8e4832f0595671e9f4cb",
+            "locator": "Pinned imported directed checker"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_sharp_positive_arc_envelope.py",
+            "sha256": "b7b6ade8ffab6192084713fc564bdba91f44ab65004ab71833da917646cfac72",
+            "locator": "Pinned imported directed checker"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_shifted_reference_central_shift.py",
+            "sha256": "5f5ef032f37f3422e1d942822421c1f3c242a20bb9b1037ae1a8a3be32cd48b5",
+            "locator": "Pinned imported directed checker"
           }
         ]
       }
@@ -551799,6 +552161,54 @@
           "path": "arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md",
           "sha256": "06a694685d35506ae1001ebf933dd6ebb8a9900b9ac836cafe339f6396fe4e8f",
           "locator": "Proposition HG23e, equations8-9 and all-coefficient equivalence"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-EXACT-ALIGNED-LOCAL-THROUGH-17-20",
+        "premises": [
+          "SRC-PIS-THREE-CELL-EXACT-ALIGNED-LOCAL-THROUGH-17-20",
+          "PIS-THREE-CELL-EXACT-ALIGNED-FINITE-RADIAL-HIERARCHY",
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-29-50"
+        ],
+        "conclusion": "PIS-THREE-CELL-EXACT-ALIGNED-LOCAL-THROUGH-17-20",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_EXACT_ALIGNED_HESSIAN.md",
+          "sha256": "ddb8a1172416273941966db1ee2bd071e28d25c80bc5df95575892d055948849",
+          "locator": "EA1–EA4, explicit mass-box comparison, directed spectral bound and weak-limit argument"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-ALIGNED-PURITY-CUTS-THROUGH-17-20",
+        "premises": [
+          "SRC-PIS-THREE-CELL-ALIGNED-PURITY-CUTS-THROUGH-17-20",
+          "PIS-HEILMAN-THREE-CELL-EXACT-NOISE-VALUE"
+        ],
+        "conclusion": "PIS-THREE-CELL-ALIGNED-PURITY-CUTS-THROUGH-17-20",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_EXACT_ALIGNED_HESSIAN.md",
+          "sha256": "ddb8a1172416273941966db1ee2bd071e28d25c80bc5df95575892d055948849",
+          "locator": "Explicit exclusion near pure radial profiles, EA5 and its first-moment bounds"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1731-2500",
+        "premises": [
+          "SRC-PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1731-2500",
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-69-100",
+          "PIS-THREE-CELL-CIRCULAR-BALANCE-RIGIDITY",
+          "EXT-PIS-HEILMAN-TARTER-MAXIMIZER-DIMENSION-REDUCTION"
+        ],
+        "conclusion": "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1731-2500",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_HIGHER_ORDER_CONDITIONAL_SHIFT.md",
+          "sha256": "8b86d9862d44c45526b8fc1099a730605f899380b6a1e952df9267df8d1536bd",
+          "locator": "The directed higher-order CC9–CC10 extension and transfer by dimension reduction"
         }
       }
     ],
@@ -886388,6 +886798,125 @@
           ],
           "statements": [],
           "explanation": "Inspected primary Bruin-Nasserden v3 for the genus-two full-level finite-field obstruction and lower-genus cubic discriminant interpretation; context only."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_exact_aligned_hessian.py",
+          "sha256": "055ab2e85eef751bb4272c5ece05ff034385161f69420e035845e687785cffe2",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-EXACT-ALIGNED-LOCAL-THROUGH-17-20",
+            "SRC-PIS-THREE-CELL-EXACT-ALIGNED-LOCAL-THROUGH-17-20"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Internal Arb replay covers 26 Hessian slabs and 63 finite-width slabs, including a directed bound for the omitted spectral series."
+        },
+        {
+          "path": "plurality-stability/three_cell_exact_aligned_hessian_verification.json",
+          "sha256": "dd763bc688458ddca1b33a2b2b2502d61a26d0fe1541418c07887d619e7abd72",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-EXACT-ALIGNED-LOCAL-THROUGH-17-20",
+            "SRC-PIS-THREE-CELL-EXACT-ALIGNED-LOCAL-THROUGH-17-20"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Internal Arb replay covers 26 Hessian slabs and 63 finite-width slabs, including a directed bound for the omitted spectral series."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_radial_purity_extension.py",
+          "sha256": "6eb721dfc63ee72208e430b12fdc32c70057ef49bea1f3e6273042d0fca3648a",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-ALIGNED-PURITY-CUTS-THROUGH-17-20",
+            "SRC-PIS-THREE-CELL-ALIGNED-PURITY-CUTS-THROUGH-17-20"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Internal Arb replay checks sorted radial moments and strict simplex comparison over 3,200 rational correlation slabs."
+        },
+        {
+          "path": "plurality-stability/three_cell_radial_purity_extension_verification.json",
+          "sha256": "f195470acaad36b93650347bcf5cdebd00b625a481fa44932d82d1fa429a95a3",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-ALIGNED-PURITY-CUTS-THROUGH-17-20",
+            "SRC-PIS-THREE-CELL-ALIGNED-PURITY-CUTS-THROUGH-17-20"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Internal Arb replay checks sorted radial moments and strict simplex comparison over 3,200 rational correlation slabs."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_EXACT_ALIGNED_HESSIAN.md",
+          "sha256": "ddb8a1172416273941966db1ee2bd071e28d25c80bc5df95575892d055948849",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-EXACT-ALIGNED-LOCAL-THROUGH-17-20",
+            "PIS-THREE-CELL-ALIGNED-PURITY-CUTS-THROUGH-17-20"
+          ],
+          "dependencies": [
+            "SRC-PIS-THREE-CELL-EXACT-ALIGNED-LOCAL-THROUGH-17-20",
+            "PIS-THREE-CELL-EXACT-ALIGNED-FINITE-RADIAL-HIERARCHY",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-29-50",
+            "SRC-PIS-THREE-CELL-ALIGNED-PURITY-CUTS-THROUGH-17-20",
+            "PIS-HEILMAN-THREE-CELL-EXACT-NOISE-VALUE"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-JOINT-RADIAL-COVER-AT-THREE-QUARTERS",
+            "GAP-PIS-THREE-CELL-EXACT-ALIGNED-COVER-THROUGH-17-20"
+          ],
+          "statements": [],
+          "explanation": "Exact quadratic coefficient, pointwise Taylor mass box, weak-limit neighborhood and radial Hermite purity cuts with directed interval verification."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_higher_order_conditional_shift.py",
+          "sha256": "a90eaba0486c0e34aa7f529c1e1231167a63bf0b48c54952b771d4a162704490",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1731-2500",
+            "SRC-PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1731-2500"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Internal directed Arb computation on 116 adjoining rational slabs, with the full finite centered operator and positive feature tail included. Slab coverage and strict gain steps were checked on the retained receipt."
+        },
+        {
+          "path": "plurality-stability/three_cell_higher_order_conditional_shift_verification.json",
+          "sha256": "016ab68fe677050afb5678161cc518d18a11eb42166c42dc99636e5ac1de981d",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1731-2500",
+            "SRC-PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1731-2500"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Internal directed Arb computation on 116 adjoining rational slabs, with the full finite centered operator and positive feature tail included. Slab coverage and strict gain steps were checked on the retained receipt."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_HIGHER_ORDER_CONDITIONAL_SHIFT.md",
+          "sha256": "8b86d9862d44c45526b8fc1099a730605f899380b6a1e952df9267df8d1536bd",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1731-2500"
+          ],
+          "dependencies": [
+            "SRC-PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1731-2500",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-69-100",
+            "PIS-THREE-CELL-CIRCULAR-BALANCE-RIGIDITY",
+            "EXT-PIS-HEILMAN-TARTER-MAXIMIZER-DIMENSION-REDUCTION"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [],
+          "explanation": "Higher-order directed correlation cover and its transfer to balanced Gaussian partitions."
         }
       ]
     },

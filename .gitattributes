@@ -31,6 +31,7 @@
 /research/factorial/image-rigidity/verify_cusp_global_complement.py -text -eol whitespace=cr-at-eol
 /research/factorial/image-rigidity/verify_large_thermal_quartic_fold_matching.py -text -eol whitespace=cr-at-eol
 /research/factorial/image-rigidity/verify_quartic_cusp_unfolding.py -text -eol whitespace=cr-at-eol
+/research/plurality-stability/check_three_cell_shifted_reference_central_shift.py -text -eol whitespace=cr-at-eol
 /research/foundations/extended-geometry/verify_cm_newton_mu_cyclic_path.py -text -eol whitespace=cr-at-eol
 /research/foundations/extended-geometry/verify_cm_newton_split_rm_example.py -text -eol whitespace=cr-at-eol
 /research/foundations/extended-geometry/verify_cm_newton_vertex_census.py -text -eol whitespace=cr-at-eol

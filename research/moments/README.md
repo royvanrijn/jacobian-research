@@ -1064,8 +1064,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Exact pure access curves bound the regular connected outward interface by three proper strands | Internal result | proved | [Source](../plurality-stability/THREE_CELL_OUTWARD_LIMIT_TOPOLOGY.md) |
 | Local C1 sheet convergence excludes collapsed outward layers of connected maximizers | Internal result | proved | [Source](../plurality-stability/THREE_CELL_OUTWARD_LIMIT_TOPOLOGY.md) |
 | A radial obtuse outward limit with C1 sheet convergence forces a connected maximizer to be simplicial | Internal result | proved | [Source](../plurality-stability/THREE_CELL_OUTWARD_LIMIT_TOPOLOGY.md) |
+| Local and explicit mass-box comparisons for the exact aligned radial objective through 17/20 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXACT_ALIGNED_HESSIAN.md) |
+| Purity exclusions for the exact aligned radial objective through 17/20 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXACT_ALIGNED_HESSIAN.md) |
+| Unrestricted balanced three-cell Gaussian simplex comparison through 1731/2500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGHER_ORDER_CONDITIONAL_SHIFT.md) |
 
-**Computed obligations:** 46 unresolved; 32 resolved within their exact scope.
+**Computed obligations:** 47 unresolved; 32 resolved within their exact scope.
 
 **Assessment update needed:** GAP-PIS-FULL-RANK-STATIONARY-STABILITY now has a resolved graph state. Read the computed states below when the authored assessment still uses open-problem wording.
 
@@ -1174,6 +1177,7 @@ Scope limits:
 - Positive global maximality gives a uniform Gaussian perimeter and an O(N^-1/2) Hermite tail for actual maximizers on compact bands. In four and five cells this yields the finite reflection certificate FR4, whose global comparison is open. Transverse second variation excludes bipartite interface adjacency.
 - The original four-cell FR4 test passes analytically on [2^-8771,2^-8770]. A degree-one moment comparison with the explicit local radius proves 0<rho<=2^-1655 for four cells. A conical witness defeats the padded degree-one through degree-three test on [1/2,1); an unresolved-band strict comparison remains open.
 - The balanced three-candidate result reaches the optimum of the folded MAX-2-LIN(3) verifier, giving an approximation hardness factor about 0.79642 with the imported Unique Games theorem.
+- For the exact independently aligned-arc objective, local mass-distance and explicit pointwise comparisons hold uniformly on [69/100,17/20], along with two explicit purity cuts on successive bands. The remaining finite-amplitude radial profiles require a separate cover.
 
 Tracked obligations (computed states):
 
@@ -1191,5 +1195,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [For every k>=2, d>=k-1 and every 0<rho<1 prove that the balanced regular-simplex Gaussian partition globally maximizes noise stability, with equality rigidity. The fixed-k small-correlation interval is now proved internally under the accepted first-moment input. The full correlation range remains open here. At a finite first continuation endpoint, rule out a nonsimplex tied global maximizer and improving maximizers approaching the simplex orbit. Local stability does not exclude the first mechanism, and the pointwise perimeter limit does not by itself control moving maximizers. The continuation obstruction is now sharpened: at a finite first endpoint there is a nonsimplex tied global maximizer or an additional nonrotational interface zero mode. Under B10, the uniform nearby comparison B11 already handles all measurable changes.](../plurality-stability/SMALL_POSITIVE_CORRELATION_INTERVAL.md) — GAP-PIS-ALL-CELL-POSITIVE-CORRELATION
 - **mathematical / open:** [For every fixed k>=2 and every 0<rho<1, establish or refute nonnegativity of the full Gaussian simplex interface form on balanced L2 facet speeds with exactly the geometric rotational kernel. The assertion is proved with dimension-independent gaps for k=3,4,5 at every positive correlation, and is vacuous in the active k=2 space. The four- and five-cell proofs use reflection-chamber comparisons and initial spectral certificates. For k>=6 S83 proves the full form on the explicit initial interval rho<=1/(6*sqrt(3)*k*(k-1)); the standard sector is also proved near one at every fixed k, with the remaining higher-cell blocks still to be controlled. A positive spectral answer still does not rule out a nonsimplex tied global maximizer.](../plurality-stability/POSITIVE_CORRELATION_CONTINUATION.md) — GAP-PIS-ALL-CELL-POSITIVE-CORRELATION-INTERFACE-KERNEL
 - **mathematical / open:** [Can the finite reflection certificate FR4 or a direct global inequality force small spanning-tree defects for four- and five-cell maximizers in the unresolved positive range?](../plurality-stability/FINITE_REFLECTION_TEST_FOR_MAXIMIZERS.md) — GAP-PIS-FOUR-FIVE-CELL-FINITE-REFLECTION-COMPARISON
+- **mathematical / open:** [Can the exact aligned radial objective be certified on every remaining balanced profile through 3/4 and then 17/20?](../plurality-stability/THREE_CELL_EXACT_ALIGNED_HESSIAN.md) — GAP-PIS-THREE-CELL-EXACT-ALIGNED-COVER-THROUGH-17-20
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

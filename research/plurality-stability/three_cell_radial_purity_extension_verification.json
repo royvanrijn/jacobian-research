@@ -1,0 +1,41 @@
+{
+  "status": "pass",
+  "python": "3.12.3",
+  "python_flint": "0.9.0",
+  "precision_bits": 128,
+  "slab_width": "1/20000",
+  "radial_caps": [
+    "216369/1000000",
+    "152889/1000000",
+    "24773/200000"
+  ],
+  "bands": [
+    {
+      "correlation": [
+        "69/100",
+        "3/4"
+      ],
+      "slabs": 1200,
+      "first_omitted_radial_degree": 6,
+      "mixing_cap": "11/50",
+      "mixing_cut_gap_lower": "[0.00031574497427748207201887964809875360644 +/- 1.07e-43]",
+      "impurity_cap": "73/500",
+      "impurity_cut_gap_lower": "[0.00011451452749435257325892820227715791827 +/- 4.90e-42]"
+    },
+    {
+      "correlation": [
+        "3/4",
+        "17/20"
+      ],
+      "slabs": 2000,
+      "first_omitted_radial_degree": 8,
+      "mixing_cap": "3/20",
+      "mixing_cut_gap_lower": "[0.0021546613553010810117012702064765105732 +/- 4.30e-41]",
+      "impurity_cap": "9/100",
+      "impurity_cut_gap_lower": "[0.0025545710532241640725692965039501923727 +/- 5.93e-42]"
+    }
+  ],
+  "source_sha256": {
+    "check_three_cell_radial_purity_extension.py": "6eb721dfc63ee72208e430b12fdc32c70057ef49bea1f3e6273042d0fca3648a"
+  }
+}
