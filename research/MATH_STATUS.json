@@ -315363,7 +315363,7 @@
           },
           {
             "path": "factorial/verify_erdos404_prime41_size12_first_boundary.cpp",
-            "sha256": "8f5033d337802e2aa80eeacec4a6ba7c694c064ac7af2cf39da4d1f384743473",
+            "sha256": "b3acf008df9dc2a4706fbbace11d47cb9164a13118178872f753afe16206d8b3",
             "locator": "Literal radix-41^18 recurrence and bucketed cyclic coverage"
           },
           {
@@ -315380,6 +315380,11 @@
             "path": "factorial/erdos404_prime41_size11_witnesses.txt",
             "sha256": "45c1860a3b76cbf68be288315476dece02c3e6a1d0b3b2d5d7fdef4222cc4fd3",
             "locator": "Retained middle masks"
+          },
+          {
+            "path": "factorial/erdos404_prime41_size12_weights.hpp",
+            "sha256": "1394013becda4a6cbd967253e046e60e7a5e58f2fbee85fc41dda067d51b25dd",
+            "locator": "Literal factorial weights and ordinary anchor replay"
           }
         ],
         "independent_replay": false,
@@ -315462,7 +315467,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
-            "sha256": "420c0118202044f6056ecc334d8c99f242db42523e418b40bcad4a37421468e3",
+            "sha256": "569692305843e5de523622a8ed8118d916dfc0d5c5126f6d1f69c9160eeaba44",
             "locator": "Proposition (Projected-hole recurrence for disjoint reservoirs)."
           }
         ],
@@ -315483,13 +315488,97 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
-            "sha256": "420c0118202044f6056ecc334d8c99f242db42523e418b40bcad4a37421468e3",
+            "sha256": "569692305843e5de523622a8ed8118d916dfc0d5c5126f6d1f69c9160eeaba44",
             "locator": "Proposition (Shallow anchors with reusable primary masks)."
           },
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
             "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
             "locator": "Theorem (Uniform eleven-digit lift at prime 41)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-PRIMITIVE-COLLISION-UNDERFILLED-FIBRES",
+        "title": "Primitive collision bounds for newly underfilled factorial fibres",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "Each new projected hole outside the absent projection charges the square of a minimal coarse mass to the primitive Fourier shell. Normalized conditional digit imbalances and integer-balanced count profiles give tests on a chosen projected fibre. The global bound also allows coarse variance and selection of the lower class by collision-weighted averaging. These inequalities leave the factorial estimate open.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
+            "sha256": "569692305843e5de523622a8ed8118d916dfc0d5c5126f6d1f69c9160eeaba44",
+            "locator": "Proposition (A primitive collision bound for newly underfilled fibres)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-AFFINE-TOP-COLLISION-AVERAGING",
+        "title": "Exact affine boundary means and refinement of primitive collision terms",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "When D<=r, averaging the fine-minus-coarse collision shell over a boundary class u mod p^j cancels pairs whose derivative difference is nonzero modulo p^(D-j). Deviations from the full mean split into sibling imbalances of boundary roots. The last t boundary digits can change the fine residues only through the first p(t+1) sites, by the factorial product derivative. No uniform bound on the imbalances is asserted.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
+            "sha256": "569692305843e5de523622a8ed8118d916dfc0d5c5126f6d1f69c9160eeaba44",
+            "locator": "Proposition (Affine boundary averaging of the primitive collision term)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-FRESH-PREFIX-INDEPENDENT-CORRECTION-OBSTRUCTION",
+        "title": "Short new prefixes have no independent factorial correction",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "At the same boundary, m fresh prefix sites have distinct shallow residues if 2W^(m-1)<p^(J(W-1)+6) and the anchor precision is at most r. For monotone linear widths, at most O(log R) steps in [R,2R] can have an independent common-lower-class correction on fresh sites alone. A union over compatible old lower classes is still possible.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
+            "sha256": "569692305843e5de523622a8ed8118d916dfc0d5c5126f6d1f69c9160eeaba44",
+            "locator": "Proposition (Short fresh prefixes cannot supply an independent correction)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-LAST-DIGIT-EDIT-DIAMETER",
+        "title": "Different final lifts require long factorial mask edits",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "For a boundary divisible by p^r, two masks in a W-term window, W>=2, agreeing through T+r-1 but differing at T+r have difference support diameter greater than ((r-1)log p-log 3)/log W. A complete coarse fibre requires at least p components in the graph allowing shorter interval edits.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
+            "sha256": "569692305843e5de523622a8ed8118d916dfc0d5c5126f6d1f69c9160eeaba44",
+            "locator": "Proposition (Changing the last digit requires a long interval of edits)."
           }
         ],
         "independent_replay": false,
@@ -315509,7 +315598,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
-            "sha256": "420c0118202044f6056ecc334d8c99f242db42523e418b40bcad4a37421468e3",
+            "sha256": "569692305843e5de523622a8ed8118d916dfc0d5c5126f6d1f69c9160eeaba44",
             "locator": "Proposition (Short terminal menus with growing projected support)."
           }
         ],
@@ -315530,7 +315619,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
-            "sha256": "420c0118202044f6056ecc334d8c99f242db42523e418b40bcad4a37421468e3",
+            "sha256": "569692305843e5de523622a8ed8118d916dfc0d5c5126f6d1f69c9160eeaba44",
             "locator": "Proposition (Exact fixed palettes for one and two projected digits)."
           },
           {
@@ -315566,7 +315655,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
-            "sha256": "420c0118202044f6056ecc334d8c99f242db42523e418b40bcad4a37421468e3",
+            "sha256": "569692305843e5de523622a8ed8118d916dfc0d5c5126f6d1f69c9160eeaba44",
             "locator": "Proposition (A 142-option fixed terminal menu)."
           },
           {
@@ -315598,17 +315687,17 @@
         "origin": "internal",
         "dependency_coverage": "complete",
         "evidence_type": "exact_computation",
-        "scope": "At N=41^12 in the existing 533-term window, 160000 distinct middle residues combined with the old late menu leave 45 holes, separated modulo 41^2 by a single disjoint outer shift. At 170000 middle residues there are 19 projected holes, below the 37 outer projected shifts. This calibration adds no valuation precision.",
+        "scope": "At N=41^12 in the existing 533-term window, 160000 distinct middle residues combined with the old late menu leave 45 holes, separated modulo 41^2 by a single disjoint outer shift. At 170000 middle residues there are 19 projected holes, below the 37 outer projected shifts. This calibration adds no valuation precision. The primary already covers every coarse class modulo 41^5 at 7269 middle residues, while all 115856201 coarse fibres are underfilled. At 140000 middle residues there are 432 underfilled coarse fibres, each missing exactly one lift. At 160000, the normalized imbalance sum exceeds 3621 in every class modulo 41^2 under the distinct-residue pair law. Integer granularity separately makes the global variance bound vacuous for the uniform mask-pair law.",
         "sources": [
           {
             "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
-            "sha256": "420c0118202044f6056ecc334d8c99f242db42523e418b40bcad4a37421468e3",
+            "sha256": "569692305843e5de523622a8ed8118d916dfc0d5c5126f6d1f69c9160eeaba44",
             "locator": "Proposition (Projected repair in the first size-twelve window)."
           },
           {
             "path": "factorial/verify_erdos404_prime41_size12_first_boundary.cpp",
-            "sha256": "8f5033d337802e2aa80eeacec4a6ba7c694c064ac7af2cf39da4d1f384743473",
-            "locator": "Exact projected-calibration replay"
+            "sha256": "b3acf008df9dc2a4706fbbace11d47cb9164a13118178872f753afe16206d8b3",
+            "locator": "Exact projected-calibration and coarse-fibre replay"
           },
           {
             "path": "factorial/generate_erdos404_prime41_size12_middle.cpp",
@@ -315629,6 +315718,57 @@
             "path": "factorial/erdos404_prime41_size11_witnesses.txt",
             "sha256": "45c1860a3b76cbf68be288315476dece02c3e6a1d0b3b2d5d7fdef4222cc4fd3",
             "locator": "Retained middle masks"
+          },
+          {
+            "path": "factorial/erdos404_prime41_size12_weights.hpp",
+            "sha256": "1394013becda4a6cbd967253e046e60e7a5e58f2fbee85fc41dda067d51b25dd",
+            "locator": "Literal factorial weights and ordinary anchor replay"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "CERT-FACT-ERDOS404-DEPTH-TWELVE-PERMANENT-57-SITES",
+        "title": "Exact depth-twelve lift with the permanent 57-site terminal allocation",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_computation",
+        "scope": "At N=41^12 in the 533-term window, primary masks on 363 sites avoiding the permanent 57-site palette and all anchors cover exactly the required 2825761 residues in the zero class modulo 41^20. The 1681 projected terminal shifts translate that complete fibre to every class above the 18-digit anchor cutoff. The replay is for this literal boundary.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
+            "sha256": "569692305843e5de523622a8ed8118d916dfc0d5c5126f6d1f69c9160eeaba44",
+            "locator": "Proposition (A complete projected fibre with the permanent 57-site allocation)."
+          },
+          {
+            "path": "factorial/verify_erdos404_prime41_size12_permanent_fibre.cpp",
+            "sha256": "116b9a3ee6ef3267e048ef26fb6ee6e7e6e8b50173acfbf727e1c0542bd2d3d3",
+            "locator": "Independent radix-p^8 witness and palette replay"
+          },
+          {
+            "path": "factorial/generate_erdos404_prime41_size12_permanent_fibre.cpp",
+            "sha256": "96fead2dc5e9e6c67a8ca71d95f45e6c74c3233c44a7cb5b20c39ab48b4589df",
+            "locator": "Five seeds generating one packed mask for every residue in the zero fibre"
+          },
+          {
+            "path": "factorial/erdos404_prime41_size12_weights.hpp",
+            "sha256": "1394013becda4a6cbd967253e046e60e7a5e58f2fbee85fc41dda067d51b25dd",
+            "locator": "Literal radix-p^18 generator weights and anchor recurrence"
+          },
+          {
+            "path": "factorial/erdos404_reusable_palettes.txt",
+            "sha256": "d995fe54bf1e92f2cc83d9daf18d8818986d1a8f8b5d3f1b2b6d429f9c7fd715",
+            "locator": "Permanent two-digit palette"
+          },
+          {
+            "path": "factorial/verify_erdos404_prime41_packets.cpp",
+            "sha256": "a98063a6cccfd942e695d0795f94af35a862fe47d77fe23208b9a6c0dabd8e7c",
+            "locator": "Single final block covers modulo 41^6"
           }
         ],
         "independent_replay": false,
@@ -315799,16 +315939,16 @@
           },
           {
             "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
-            "sha256": "420c0118202044f6056ecc334d8c99f242db42523e418b40bcad4a37421468e3",
+            "sha256": "569692305843e5de523622a8ed8118d916dfc0d5c5126f6d1f69c9160eeaba44",
             "locator": "Proposition (Projected-hole recurrence for disjoint reservoirs)."
           },
           {
             "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
-            "sha256": "420c0118202044f6056ecc334d8c99f242db42523e418b40bcad4a37421468e3",
+            "sha256": "569692305843e5de523622a8ed8118d916dfc0d5c5126f6d1f69c9160eeaba44",
             "locator": "Proposition (Shallow anchors with reusable primary masks)."
           }
         ],
-        "next_action": "Control the newly incomplete fibres of reusable primary masks at the actual boundary precision. Disjoint fixed or growing terminal menus supply exact correction thresholds. Other routes remain the boundary-adaptive one-digit switches and scalar Fourier bounds."
+        "next_action": "Control primitive collision energy or the geometry of the newly underfilled fibres of the reusable primary at actual boundary precision. Coarse coverage alone leaves the new projected deficit uncontrolled. Boundary-adaptive one-digit switches and scalar Fourier bounds remain alternative routes."
       },
       {
         "id": "GAP-FACT-ERDOS404-CONSTANT-DERIVATIVE-EXPONENTIAL-COLLISIONS",
@@ -315923,31 +316063,51 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
-            "sha256": "420c0118202044f6056ecc334d8c99f242db42523e418b40bcad4a37421468e3",
+            "sha256": "569692305843e5de523622a8ed8118d916dfc0d5c5126f6d1f69c9160eeaba44",
             "locator": "Proposition (Projected-hole recurrence for disjoint reservoirs)."
           },
           {
             "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
-            "sha256": "420c0118202044f6056ecc334d8c99f242db42523e418b40bcad4a37421468e3",
+            "sha256": "569692305843e5de523622a8ed8118d916dfc0d5c5126f6d1f69c9160eeaba44",
             "locator": "Proposition (Shallow anchors with reusable primary masks)."
           },
           {
             "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
-            "sha256": "420c0118202044f6056ecc334d8c99f242db42523e418b40bcad4a37421468e3",
+            "sha256": "569692305843e5de523622a8ed8118d916dfc0d5c5126f6d1f69c9160eeaba44",
             "locator": "Proposition (Short terminal menus with growing projected support)."
           },
           {
             "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
-            "sha256": "420c0118202044f6056ecc334d8c99f242db42523e418b40bcad4a37421468e3",
+            "sha256": "569692305843e5de523622a8ed8118d916dfc0d5c5126f6d1f69c9160eeaba44",
             "locator": "Proposition (Exact fixed palettes for one and two projected digits)."
           },
           {
             "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
-            "sha256": "420c0118202044f6056ecc334d8c99f242db42523e418b40bcad4a37421468e3",
+            "sha256": "569692305843e5de523622a8ed8118d916dfc0d5c5126f6d1f69c9160eeaba44",
             "locator": "Proposition (Projected repair in the first size-twelve window)."
+          },
+          {
+            "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
+            "sha256": "569692305843e5de523622a8ed8118d916dfc0d5c5126f6d1f69c9160eeaba44",
+            "locator": "Proposition (A primitive collision bound for newly underfilled fibres)."
+          },
+          {
+            "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
+            "sha256": "569692305843e5de523622a8ed8118d916dfc0d5c5126f6d1f69c9160eeaba44",
+            "locator": "Proposition (Affine boundary averaging of the primitive collision term)."
+          },
+          {
+            "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
+            "sha256": "569692305843e5de523622a8ed8118d916dfc0d5c5126f6d1f69c9160eeaba44",
+            "locator": "Proposition (Short fresh prefixes cannot supply an independent correction)."
+          },
+          {
+            "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
+            "sha256": "569692305843e5de523622a8ed8118d916dfc0d5c5126f6d1f69c9160eeaba44",
+            "locator": "Proposition (Changing the last digit requires a long interval of edits)."
           }
         ],
-        "next_action": "Bound the projections of the present but underfilled coarse fibres at the new precision using actual factorial weights. For h=2 the fixed 57-site menu needs one complete projected fibre. The first depth-twelve calibration uses a different, disjoint outer allocation."
+        "next_action": "At the actual factorial boundaries, bound the primitive collision shell against the minimal coarse masses or the averaged coarse variance. Affine boundary averaging gives an exact diagonal term and sibling imbalances. A fixed lower-class update using only fresh prefix sites is impossible at most depths. The first depth-twelve primary already has complete coarse support, yet its new projected deficit saturates both low projections. A separate allocation verifies a complete projected fibre with the permanent 57 sites at that boundary."
       },
       {
         "id": "ARITH-ABC-FREY-FULL-RESIDUAL-IMAGE-ODD-GE5",
@@ -519763,7 +519923,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
-          "sha256": "420c0118202044f6056ecc334d8c99f242db42523e418b40bcad4a37421468e3",
+          "sha256": "569692305843e5de523622a8ed8118d916dfc0d5c5126f6d1f69c9160eeaba44",
           "locator": "Proposition (Shallow anchors with reusable primary masks)."
         },
         "dependency_coverage": "complete"
@@ -847905,7 +848065,7 @@
         },
         {
           "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
-          "sha256": "420c0118202044f6056ecc334d8c99f242db42523e418b40bcad4a37421468e3",
+          "sha256": "569692305843e5de523622a8ed8118d916dfc0d5c5126f6d1f69c9160eeaba44",
           "role": "proof",
           "claims": [
             "FACT-ERDOS404-PROJECTED-HOLE-RECURRENCE",
@@ -847913,7 +848073,12 @@
             "FACT-ERDOS404-SHORT-PROJECTED-CORRECTION-MENUS",
             "CERT-FACT-ERDOS404-REUSABLE-FIXED-PALETTES",
             "CERT-FACT-ERDOS404-REUSABLE-142-TERMINAL-MASKS",
-            "CERT-FACT-ERDOS404-DEPTH-TWELVE-PROJECTED-CALIBRATION"
+            "CERT-FACT-ERDOS404-DEPTH-TWELVE-PROJECTED-CALIBRATION",
+            "FACT-ERDOS404-PRIMITIVE-COLLISION-UNDERFILLED-FIBRES",
+            "FACT-ERDOS404-AFFINE-TOP-COLLISION-AVERAGING",
+            "FACT-ERDOS404-FRESH-PREFIX-INDEPENDENT-CORRECTION-OBSTRUCTION",
+            "FACT-ERDOS404-LAST-DIGIT-EDIT-DIAMETER",
+            "CERT-FACT-ERDOS404-DEPTH-TWELVE-PERMANENT-57-SITES"
           ],
           "dependencies": [],
           "gaps": [
@@ -847941,9 +848106,49 @@
               "mapping_kind": "exact-statement"
             },
             {
-              "locator": "Proposition (Short terminal menus with growing projected support).",
+              "locator": "Proposition (A primitive collision bound for newly underfilled fibres).",
               "kind": "proposition",
               "line": 182,
+              "title": "Proposition (A primitive collision bound for newly underfilled fibres).",
+              "nodes": [
+                "FACT-ERDOS404-PRIMITIVE-COLLISION-UNDERFILLED-FIBRES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Affine boundary averaging of the primitive collision term).",
+              "kind": "proposition",
+              "line": 278,
+              "title": "Proposition (Affine boundary averaging of the primitive collision term).",
+              "nodes": [
+                "FACT-ERDOS404-AFFINE-TOP-COLLISION-AVERAGING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Short fresh prefixes cannot supply an independent correction).",
+              "kind": "proposition",
+              "line": 351,
+              "title": "Proposition (Short fresh prefixes cannot supply an independent correction).",
+              "nodes": [
+                "FACT-ERDOS404-FRESH-PREFIX-INDEPENDENT-CORRECTION-OBSTRUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Changing the last digit requires a long interval of edits).",
+              "kind": "proposition",
+              "line": 396,
+              "title": "Proposition (Changing the last digit requires a long interval of edits).",
+              "nodes": [
+                "FACT-ERDOS404-LAST-DIGIT-EDIT-DIAMETER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Short terminal menus with growing projected support).",
+              "kind": "proposition",
+              "line": 428,
               "title": "Proposition (Short terminal menus with growing projected support).",
               "nodes": [
                 "FACT-ERDOS404-SHORT-PROJECTED-CORRECTION-MENUS"
@@ -847953,7 +848158,7 @@
             {
               "locator": "Proposition (Exact fixed palettes for one and two projected digits).",
               "kind": "proposition",
-              "line": 220,
+              "line": 466,
               "title": "Proposition (Exact fixed palettes for one and two projected digits).",
               "nodes": [
                 "CERT-FACT-ERDOS404-REUSABLE-FIXED-PALETTES"
@@ -847963,7 +848168,7 @@
             {
               "locator": "Proposition (A 142-option fixed terminal menu).",
               "kind": "proposition",
-              "line": 257,
+              "line": 503,
               "title": "Proposition (A 142-option fixed terminal menu).",
               "nodes": [
                 "CERT-FACT-ERDOS404-REUSABLE-142-TERMINAL-MASKS"
@@ -847973,15 +848178,25 @@
             {
               "locator": "Proposition (Projected repair in the first size-twelve window).",
               "kind": "proposition",
-              "line": 277,
+              "line": 523,
               "title": "Proposition (Projected repair in the first size-twelve window).",
               "nodes": [
                 "CERT-FACT-ERDOS404-DEPTH-TWELVE-PROJECTED-CALIBRATION"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A complete projected fibre with the permanent 57-site allocation).",
+              "kind": "proposition",
+              "line": 645,
+              "title": "Proposition (A complete projected fibre with the permanent 57-site allocation).",
+              "nodes": [
+                "CERT-FACT-ERDOS404-DEPTH-TWELVE-PERMANENT-57-SITES"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "Projected-hole recursion and refinement, reusable shallow anchors, terminal correction menus and an exact asymmetric first depth-twelve calibration."
+          "explanation": "Projected-hole recursion, primitive collision bounds, short-edit obstructions, reusable shallow anchors, terminal correction menus and an exact depth-twelve fibre calibration."
         },
         {
           "path": "factorial/verify_erdos404_prime41_size10_first_boundary.py",
@@ -848075,7 +848290,7 @@
         },
         {
           "path": "factorial/verify_erdos404_prime41_size12_first_boundary.cpp",
-          "sha256": "8f5033d337802e2aa80eeacec4a6ba7c694c064ac7af2cf39da4d1f384743473",
+          "sha256": "b3acf008df9dc2a4706fbbace11d47cb9164a13118178872f753afe16206d8b3",
           "role": "evidence",
           "claims": [
             "CERT-FACT-ERDOS404-PRIME41-FIRST-SIZE-TWELVE",
@@ -848084,7 +848299,31 @@
           "dependencies": [],
           "gaps": [],
           "statements": [],
-          "explanation": "Literal modular factorial products and exact bucketed sumset coverage at N=41^12."
+          "explanation": "Literal modular factorial products, exact bucketed coverage, projected missing-lift profiles and normalized imbalance at N=41^12."
+        },
+        {
+          "path": "factorial/generate_erdos404_prime41_size12_permanent_fibre.cpp",
+          "sha256": "96fead2dc5e9e6c67a8ca71d95f45e6c74c3233c44a7cb5b20c39ab48b4589df",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-DEPTH-TWELVE-PERMANENT-57-SITES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Five-seed nested matching on the 363 sites outside the fixed palette and anchors."
+        },
+        {
+          "path": "factorial/verify_erdos404_prime41_size12_permanent_fibre.cpp",
+          "sha256": "116b9a3ee6ef3267e048ef26fb6ee6e7e6e8b50173acfbf727e1c0542bd2d3d3",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-DEPTH-TWELVE-PERMANENT-57-SITES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Independent exact replay of all distinct streamed masks, ordinary anchors and fixed palette."
         },
         {
           "path": "factorial/generate_erdos404_prime41_size12_middle.cpp",
@@ -848115,7 +848354,8 @@
           "sha256": "d995fe54bf1e92f2cc83d9daf18d8818986d1a8f8b5d3f1b2b6d429f9c7fd715",
           "role": "evidence",
           "claims": [
-            "CERT-FACT-ERDOS404-REUSABLE-FIXED-PALETTES"
+            "CERT-FACT-ERDOS404-REUSABLE-FIXED-PALETTES",
+            "CERT-FACT-ERDOS404-DEPTH-TWELVE-PERMANENT-57-SITES"
           ],
           "dependencies": [],
           "gaps": [],
@@ -855944,7 +856184,8 @@
           "role": "evidence",
           "claims": [
             "CERT-FACT-ERDOS404-PRIME41-UNIFORM-JUMPS-THROUGH-SEVEN",
-            "FACT-ERDOS404-PRIME41-COVERAGE-BELOW-FIRST-SIZE-EIGHT"
+            "FACT-ERDOS404-PRIME41-COVERAGE-BELOW-FIRST-SIZE-EIGHT",
+            "CERT-FACT-ERDOS404-DEPTH-TWELVE-PERMANENT-57-SITES"
           ],
           "dependencies": [],
           "gaps": [],

@@ -178,6 +178,252 @@ The anchors and (1) then give the full local lift. The boundary
 induction and compactness give \(f(1,41)=\infty\). The implication
 requires a bound on the actual primary holes at the new precision.
 
+## Bounds for underfilled fibres
+
+**Proposition (A primitive collision bound for newly underfilled fibres).**
+Let \(G'=\mathbb Z/p^{m+1}\mathbb Z\) and let \(\rho:G'\to G=\mathbb
+Z/p^m\mathbb Z\) forget the final digit. Give the primary menu a
+probability law \(\mu\) with positive mass on every supported residue
+and put \(\alpha=\rho_*\mu\). Write \(E=\pi(\{x:\alpha(x)=0\})\) for
+the projected absent coarse residues. Define
+\[
+ D_{\rm top}=p\sum_{y\in G'}\mu(y)^2-\sum_{x\in G}\alpha(x)^2
+           =p^{-m}\sum_{p\nmid \xi}|\widehat\mu(\xi)|^2,
+ \qquad \widehat\mu(\xi)=\sum_y\mu(y)e^{2\pi i\xi y/p^{m+1}}.
+\]
+For each projected class \(q\notin E\), put
+\(\beta_q=\min_{\pi(x)=q}\alpha(x)\). Then
+\[
+       \sum_{q\in\pi(U)\setminus E}\beta_q^2\le(p-1)D_{\rm top}.       \tag{3}
+\]
+In particular, if \(\beta_q\ge\lambda/p^m\) off \(E\), there are at
+most \((p-1)p^{2m}D_{\rm top}/\lambda^2\) new projected holes outside
+\(E\). Without a pointwise lower mass hypothesis, put
+\(A_{\rm coarse}=\sum_x(\alpha(x)-p^{-m})^2\). Then
+\[
+ |E\cup\pi(U)|\le
+ p^{2m}\left(\sqrt{A_{\rm coarse}}+
+                  \sqrt{(p-1)D_{\rm top}}\right)^2 .              \tag{4}
+\]
+
+The row contribution
+\(d_x=p\sum_{\rho(y)=x}\mu(y)^2-\alpha(x)^2\)
+is always nonnegative. At a present but underfilled coarse residue,
+at most \(p-1\) entries of that row have positive mass. Cauchy–Schwarz
+gives \(d_x\ge\alpha(x)^2/(p-1)\). Choosing one witness row from
+each new projected hole gives (3). For (4), choose a witness row
+for every class of \(E\cup\pi(U)\), allowing an absent row with
+\(\alpha(x)=d_x=0\). For each witness,
+\(p^{-m}\le|\alpha(x)-p^{-m}|+\sqrt{(p-1)d_x}\). The triangle
+inequality in the Euclidean norm gives (4). In Parseval, frequencies
+divisible by \(p\) are exactly those that factor through \(\rho\).
+Their squared coefficients give the coarse collision term.
+
+For representation counts, write \(n_{x,j}\) for the multiplicity
+of lift \(j\) of \(x\), \(n_x=\sum_jn_{x,j}\), and for \(n_x>0\)
+define the normalized imbalance
+\[
+ B(x)=p\sum_j(n_{x,j}/n_x)^2-1 .
+\]
+Under the mask-count law this is \(d_x/\alpha(x)^2\). It is also
+the sum of the squares of the \(p-1\) nontrivial Fourier
+coefficients of the conditional digit law, by Parseval on
+\(\mathbb F_p\). Any underfilled row has \(B(x)\ge1/(p-1)\).
+Choosing one row per projecting class gives
+\[
+ |\pi(U)|\le(p-1)\sum_{q\in Q}
+        \max_{\pi(x)=q,\ n_x>0} B(x),
+\]
+with empty maxima set to zero. This also bounds the count using
+the sum of \(B(x)\) over all present rows in place of the sum
+of maxima. To certify one complete projected fibre, choose
+\(q\notin E\) and require \(\max_{\pi(x)=q} B(x)<1/(p-1)\).
+The same threshold on the sum inside that fibre suffices,
+and is stronger than the maximum condition.
+
+An integer version subtracts the contribution of the most
+balanced count profile. Let
+\(F_k(n)=k a^2+b(2a+1)\), where \(n=ka+b\) with \(0\le b<k\).
+This is the minimum square sum of \(k\) nonnegative integer
+counts of total \(n\), attained by counts differing by at most
+one. Rows with \(n_x<p\) are incomplete. For \(n_x\ge p\), put
+\[
+ R_x=\sum_j n_{x,j}^2-F_p(n_x),\qquad
+ \delta_x=F_{p-1}(n_x)-F_p(n_x)>0.
+\]
+If a lift is missing, \(R_x\ge\delta_x\), since the counts fit
+in at most \(p-1\) bins. The strict gap follows because every
+minimizer for \(p\) bins is positive when \(n_x\ge p\).
+Thus one may replace the normalized imbalance test by
+\(R_x/\delta_x<1\) on every row in the chosen projected fibre,
+provided they all have \(n_x\ge p\).
+
+The bound can use a lower class selected by averaging. Let \(C_k\)
+be the two-mask collision probability of the unconditioned primary
+law modulo \(p^{L+k}\) in the window units, where \(L\) is the
+anchor cutoff. For a common lower class \(b\) of probability
+\(w_b>0\), condition on that class and apply (4) to the resulting
+upper law. Averaging over \(b\) with weights \(w_b^2/C_0\) gives
+\[
+ \overline{A}_{\rm coarse}=C_m/C_0-p^{-m},\qquad
+ \overline{D}_{\rm top}=(pC_{m+1}-C_m)/C_0.
+\]
+The averages follow by grouping collisions by their lower class.
+Cauchy–Schwarz in the cross term of (4) shows there is a lower
+class whose projected hole count obeys (4) with these averaged
+quantities. At an actual boundary this is sufficient when the
+right side is strictly smaller than the disjoint correction
+support. The factorial estimate is on the difference of adjacent
+collision probabilities, with the old coarse spread kept explicit.
+
+**Proposition (Affine boundary averaging of the primitive collision term).**
+Let \(N=p^r u\) and use a window with \(D\le r\).
+Every mask sum in window units at precision \(p^{r+D}\) has the
+form \(a+p^ru b\), where \(a,b\) are its integer constant and
+linear Taylor coefficients at zero. Fix a distribution on masks
+independently of \(u\). This may be a law conditioned on a fixed
+lower class when \(L\le r\), since that class is independent of
+\(u\). Put \(M=p^{r+D}\), let \(A,B\) be the constant and linear
+coefficient differences of two independent draws, and write
+\(C_M(u)\) and \(C_{M/p}(u)\) for the corresponding collision
+probabilities at the actual boundary.
+
+For \(0\le j\le D\), average over \(u\bmod p^D\) in the class
+\(u_0\bmod p^j\). With \(A_0=A+p^r u_0 B\), the exact average is
+\[
+ \overline{pC_M-C_{M/p}}
+  =p\Pr(A_0\equiv0\pmod M,\ B\equiv0\pmod{p^{D-j}})
+   -\Pr(A_0\equiv0\pmod{M/p},\ B\equiv0\pmod{p^{D-j}}).
+                                                                    \tag{5}
+\]
+Indeed write \(u=u_0+p^j v\). If \(v_p(B)<D-j\), the difference
+\(A_0+p^{r+j}v B\) is uniform on a coset of a nonzero subgroup
+of \(\mathbb Z/M\mathbb Z\). This subgroup contains the subgroup
+of order \(p\), so either both collisions are infeasible or the
+coarse collision is exactly \(p\) times as probable as the fine
+one. These pairs cancel in (5). For \(B\equiv0\pmod{p^{D-j}}\)
+the difference is fixed and its contribution is as displayed.
+The expansion is exact because \(2r\ge r+D\).
+For a fixed lower-class law the left side is precisely the
+average of \(D_{\rm top}\) at upper precision \(r+D-L\), when
+\(0\le L<r+D\).
+
+The maximum of the nonnegative collision term on a class of
+\(p^{D-j}\) boundary parameters is at most \(p^{D-j}\) times (5).
+This can lose the entire factor. When \(D-j=1\), consider one
+coarse row with equally likely top digit lines \(z=v b\), one
+for each \(b\in\mathbb F_p\). At \(v=0\) the row has one
+supported digit. At every other parameter it has all \(p\) digits
+and zero primitive collision term. A uniform estimate from
+averaging therefore needs a sufficiently small mean or a
+separate bound on exceptional boundary classes.
+
+The boundary dependence also has an exact expansion by levels.
+For \(1\le k\le D\), let \(w_k(z)\) be the probability of pairs with
+\(v_p(B)=D-k\), \(p^{r+D-k}\mid A\), and
+\[
+ z=-\frac{A/p^{r+D-k}}{B/p^{D-k}}\pmod{p^k}.
+\]
+Such a pair contributes a fine collision in the single class
+\(z\bmod p^k\), and a coarse collision in its parent class modulo
+\(p^{k-1}\). Consequently the deviation of
+\(pC_M(u)-C_{M/p}(u)\) from the full mean is
+\[
+  \sum_{k=1}^D\left(
+       p w_k(u\bmod p^k)-\sum_{z\equiv u\bmod p^{k-1}}w_k(z)
+                \right).                                           \tag{6}
+\]
+A uniform bound is the mean plus the sum of the maximal sibling
+imbalances at each level.
+
+The factorial recurrence limits which sites affect those
+imbalances at each refinement. For the site of offset \(i\),
+write \(P_i(X)=\prod_{j=1}^i(X-W+j)\). The derivative \(P'_i(0)\)
+is a sum of products with one factor removed. At least
+\(\lfloor i/p\rfloor-1\) of the remaining factors are multiples
+of \(p\) in every term. Thus \(P'_i(0)\equiv0\pmod{p^t}\) for
+\(i\ge p(t+1)\). Varying the last \(t\) boundary digits
+\(u=u_0+p^{D-t}v\) therefore changes the mask values modulo
+\(p^{r+D}\) only through their first \(p(t+1)\) sites. The
+remaining sites affect the baseline residue at \(u_0\) and
+their counts enter (6). The derivative observation does not
+give a bound on the distribution of those baseline residues.
+
+**Proposition (Short fresh prefixes cannot supply an independent correction).**
+Suppose the window grows from width \(W-m\) to \(W\) at a
+boundary divisible by \(p^r\). Let \(L=J(W-1)+6\le r\),
+\(1\le m<W-1\), and suppose \(2W^{m-1}<p^L\). The subset
+sums on the \(m\) newly exposed earlier sites are all distinct
+modulo \(p^L\) in the new window units. An independent menu
+restricted to those sites and using a common lower class
+therefore has at most one option.
+
+At zero the weights on these sites are the signed products
+\((-1)^j(W-1)\cdots(W-j)\) for \(0\le j<m\), with the empty
+product equal to one. In increasing order their magnitudes
+grow by factors at least \(W-m+1>2\). A nonzero difference
+of two masks has a largest summand that dominates all earlier
+ones. Its absolute value is less than \(2W^{m-1}\), so the
+difference is nonzero modulo \(p^L\). Since \(p^r\mid N\) and
+\(r\ge L\), specialization at zero preserves those residues.
+This proof even allows the full freshly exposed prefix, before
+removing any newly reserved anchor sites.
+
+For any monotone \(W_r=\Theta(r)\) schedule with \(L\le r\),
+only \(O(\log R)\) depths in \([R,2R]\) can offer a nontrivial
+independent menu on fresh sites alone. A violation of
+\(2W^{m-1}<p^L\) requires \(m=\Omega(R/\log R)\) because
+\(L=\Theta(R)\), and the cumulative increase in widths is \(O(R)\).
+At the other depths, including those with no width increase,
+translation by a singleton cannot shrink the projected hole
+count. This limits an induction that keeps the old lower class
+fixed and tries to resolve each new lift through a fresh prefix.
+
+Fresh prefixes can still combine with different old lower
+classes. If the normalization change is \(g=p^\Delta v\)
+with \(v\) a unit, fix a new lower class \(\ell\bmod p^L\).
+Each prefix sum \(t\equiv\ell\pmod{p^\Delta}\) selects the old
+class \(a_t=v^{-1}((\ell-t)/p^\Delta)\bmod p^{L-\Delta}\).
+Use an integer representative for \(a_t\). Writing an old
+mask as \(a_t+p^{L-\Delta}x\), this prefix contributes
+the translate \((t+g a_t-\ell)/p^L+v x\).
+The new upper support is the union of these translates over
+the prefix choices, with the old upper supports evaluated at
+the new precision. Its projected missing set is bounded by the
+intersection of the shifted projected hole sets from the selected
+old classes. This permits growth even when no two fresh prefix
+sums share a lower class.
+
+**Proposition (Changing the last digit requires a long interval of edits).**
+Suppose \(p^r\mid N\) and two masks in a window of width \(W\ge2\)
+agree modulo \(p^{T+r-1}\) but differ modulo \(p^{T+r}\), where
+\(T=J(N-1)\). The difference between the largest and smallest
+indices on which they differ satisfies
+\[
+ d>\frac{(r-1)\log p-\log 3}{\log W}.
+\]
+Normalize their difference by the earliest changed factorial
+\((N-w)!\) to obtain the value of an integer polynomial \(Q\).
+Its terms are rising factorial products of lengths at most
+\(d\), with coefficients in \(\{-1,0,1\}\). The coarse
+congruence implies \(Q(N)\equiv0\pmod{p^{r-1}}\), since
+\(J(N-w)\le T\), and hence \(p^{r-1}\mid Q(0)\).
+
+The magnitudes at zero grow by factors at least two until
+the final pair, whose magnitudes coincide. Every other
+largest term dominates the sum of its predecessors. The
+final pair may cancel at zero, and if earlier terms remain
+the same dominance applies to them. Thus the only nonempty
+signed mask difference with \(Q(0)=0\) combines precisely
+the two final factorials with the same sign. That difference
+has magnitude \(N(N-2)!\) and is already zero modulo
+\(p^{T+r}\), since \(v_p(N-1)=0\). Otherwise
+\(0<|Q(0)|<3W^d\) by the same geometric bound. This proves
+the stated lower bound. In particular, if edges in a coarse
+fibre join masks differing within shorter intervals, the
+top digit is constant on each connected component. A complete
+coarse fibre requires at least \(p\) such components.
+
 ## Deterministic short correction reservoirs
 
 **Proposition (Short terminal menus with growing projected support).**
@@ -297,16 +543,24 @@ or old late site is used in the enlarged middle masks. The
 retained old and new primary masks can be combined with the early
 menu because all three sets of sites are disjoint.
 
-| Middle masks | Full holes | Holes projected modulo \(p^2\) |
-|---:|---:|---:|
-| 7,269 | 2,045,853,257 | 1,681 |
-| 50,000 | 14,460,763 | 1,681 |
-| 100,000 | 44,268 | 1,681 |
-| 140,000 | 432 | 377 |
-| 150,000 | 126 | 122 |
-| 160,000 | 45 | 45 |
-| 170,000 | 19 | 19 |
-| 180,000 | 8 | 8 |
+The primary reaches every residue modulo \(p^5\) at every tested
+pool size. Thus \(E=\varnothing\), and its entire projected hole
+set comes from \(U\). At the baseline all \(p^5\) coarse fibres
+are underfilled. The checker reads the 41 lifts of each coarse
+residue and counts the fibres with at least one but fewer than
+41 hits. From 140,000 middle residues onward, every underfilled
+fibre is missing exactly one lift.
+
+| Middle masks | Full holes | Underfilled fibres | Projected modulo \(p\) | Projected modulo \(p^2\) |
+|---:|---:|---:|---:|---:|
+| 7,269 | 2,045,853,257 | 115,856,201 | 41 | 1,681 |
+| 50,000 | 14,460,763 | 13,614,328 | 41 | 1,681 |
+| 100,000 | 44,268 | 44,260 | 41 | 1,681 |
+| 140,000 | 432 | 432 | 41 | 377 |
+| 150,000 | 126 | 126 | 39 | 122 |
+| 160,000 | 45 | 45 | 26 | 45 |
+| 170,000 | 19 | 19 | 16 | 19 |
+| 180,000 | 8 | 8 | 7 | 8 |
 
 The early menu has 37 distinct projected shifts modulo \(p^2\).
 The table counts distinct middle residues with one eligible mask
@@ -317,6 +571,37 @@ in the upper group. At 170,000 inequality (1) suffices by
 cardinality alone. The low projection remains saturated across
 the first three allocations even as the full hole count drops
 from over two billion to 44,268.
+
+For the law uniform on pairs of distinct middle and late
+residues at the 160,000 stage, the exact replay certifies
+\(\sum_{\pi(x)=q} B(x)>3621\) in **every** class \(q\) modulo
+\(p^2\), including the 1,636 complete projected fibres. Each
+class contains \(p^3=68{,}921\) coarse rows, so every class also
+has a row with \(B(x)>3621/68{,}921>1/40\). Both conditional
+imbalance tests therefore fail for these weights, despite
+the complete fibres. The checker uses exact integer counts
+and rounds each normalized term down to a multiple of
+\(2^{-32}\) before summing.
+
+The collision bound (4) cannot certify this repair with uniform
+sampling of mask pairs. At the 160,000 stage give each of the
+\(K=160000\cdot550455\) pairs equal probability, keeping all
+late masks when sampling. Put \(n=p^5\), \(M=pn\), and
+\(t=K\bmod M\). The right side in (4) is at least
+\[
+ n^2(A_{\rm coarse}+D_{\rm top})
+  = n^2p\sum_{y\in G'}(\mu(y)-1/M)^2
+ \ \ge\ \frac{n\,t(M-t)}{K^2}>83{,}679.
+\]
+For the last inequality, multiply each \(\mu(y)\) by \(K\).
+The integer squared deviations from \(K/M\) are minimized
+when the counts differ by at most one, with \(t\) counts rounded
+up. Any two counts differing by at least two can be brought
+closer and would strictly reduce the squared deviation. Thus
+even the best integer count profile at this sample size misses
+the threshold \(p^2=1{,}681\). This obstruction is for (4) with
+uniform mask pairs. It leaves bounds based on the actual
+low-multiplicity tail or a different law available.
 
 The fixed terminal palettes above compete with the late menu
 in this example. Filtering the old nine-digit mask file to
@@ -354,4 +639,53 @@ xz -dc research/factorial/erdos404_prime41_size9_witnesses.txt.xz \
       research/factorial/erdos404_prime41_size12_first_boundary.txt \
       research/factorial/erdos404_prime41_size11_witnesses.txt \
       .scratch/size12_middle_enlarged.txt
+~~~
+
+## The permanent 57-site allocation at depth twelve
+
+**Proposition (A complete projected fibre with the permanent 57-site allocation).**
+At \(N=p^{12}\), in the 533-term window, primary masks avoiding
+all 57 permanent palette sites achieve every residue
+\(p^{20}z\bmod p^{24}\), \(0\le z<p^4\), in units of
+\((N-533)!\). Thus the primary contains the complete zero
+fibre for reduction modulo \(p^2\) in the upper group.
+It preserves the 18 anchor digits. Each of the 1,681 fixed
+terminal options translates this fibre into a distinct
+projected class. The ordinary anchors and the final 41-term
+anchor layer then give full coverage modulo \(p^{24}\).
+
+The primary uses the 363 sites that remain after removing the
+12 six-site ordinary anchor sets, the final 41-term layer,
+and the 57 palette sites. The [mask generator](generate_erdos404_prime41_size12_permanent_fibre.cpp)
+orders the free sites within each ordinary layer using the seed.
+It enumerates the masks of short consecutive ranges and joins
+disjoint child ranges at increasing low precisions. The final
+join retains only masks that vanish modulo \(p^{20}\). The
+five seeds supply 2,754,429, 69,805, 1,497, 29 and 1 new upper
+residues, respectively. After reconstruction it emits one
+46-byte packed mask per residue. Bit indices refer to the free
+sites in increasing order and the unused high bits are zero.
+An independent arithmetic path in the
+[exact replay](verify_erdos404_prime41_size12_permanent_fibre.cpp)
+recomputes the actual residues from the masks, validates the
+ordinary anchors and fixed palette, and checks all \(p^4\)
+representatives of the complete fibre. The final anchor
+uses the [existing six-digit cover](verify_erdos404_prime41_packets.cpp),
+whose final-block weights transfer modulo \(p^6\) since
+\(p^6\mid N\). This verifies the actual boundary \(N=p^{12}\).
+The one-witness-per-residue law has \(B(x)=0\) on this fibre.
+
+Replay using GCC 13.3.0. The witnesses are streamed directly
+to the checker.
+
+~~~sh
+mkdir -p .scratch
+g++ -std=c++20 -O3 -march=native -Wall -Wextra \
+  research/factorial/generate_erdos404_prime41_size12_permanent_fibre.cpp -o .scratch/generate_size12_fibre
+g++ -std=c++20 -O3 -march=native -Wall -Wextra \
+  research/factorial/verify_erdos404_prime41_size12_permanent_fibre.cpp -o .scratch/verify_size12_fibre
+set -o pipefail
+.scratch/generate_size12_fibre research/factorial/erdos404_reusable_palettes.txt \
+  40412002 40412003 40412004 40412005 40412006 \
+  | .scratch/verify_size12_fibre research/factorial/erdos404_reusable_palettes.txt
 ~~~

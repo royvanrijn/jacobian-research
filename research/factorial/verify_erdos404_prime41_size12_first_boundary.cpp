@@ -1,3 +1,5 @@
+#include "erdos404_prime41_size12_weights.hpp"
+
 #include <algorithm>
 #include <array>
 #include <bit>
@@ -9,92 +11,6 @@
 #include <string>
 #include <utility>
 #include <vector>
-
-using Wide = unsigned __int128;
-using Word = std::uint64_t;
-constexpr unsigned p = 41;
-constexpr unsigned width = 13 * p;
-constexpr unsigned prefix = 5 * p;
-constexpr unsigned lower = p * p;
-constexpr unsigned upper = p * p * p * p;
-constexpr Word upper_order = Word(lower) * upper;
-constexpr unsigned word_count = (upper + 63) / 64;
-constexpr unsigned cyclic_word_count = 2 * word_count + 1;
-constexpr Word final_word_mask = (Word(1) << (upper % 64)) - 1;
-constexpr std::array<unsigned, 6> anchor_offsets{0, 2, 3, 4, 5, 10};
-constexpr auto powers = [] {
-    std::array<Wide, 19> values{1};
-    for (unsigned j = 1; j < values.size(); ++j) {
-        values[j] = p * values[j - 1];
-    }
-    return values;
-}();
-constexpr Wide low_cutoff = powers[18];
-
-// Store residues modulo p^24 in two parts with radix p^18.
-struct Residue {
-    Wide low = 0;
-    Word high = 0;
-
-    Residue operator+(const Residue& other) const {
-        const Wide sum = low + other.low;
-        const bool carry = sum >= low_cutoff;
-        const Word digit = high + other.high + carry;
-        return {sum - low_cutoff * carry, digit - upper_order * (digit >= upper_order)};
-    }
-};
-
-Residue multiply(Residue residue, Wide factor) {
-    Residue result;
-    while (factor != 0) {
-        if ((factor & 1) != 0) {
-            result = result + residue;
-        }
-        factor >>= 1;
-        residue = residue + residue;
-    }
-    return result;
-}
-
-using Weights = std::array<Residue, width>;
-
-Weights factorial_weights() {
-    const Wide boundary = powers[12];
-    Weights result{};
-    result[0].low = 1;
-    for (unsigned j = 1; j < width; ++j) {
-        result[j] = multiply(result[j - 1], boundary - width + j);
-    }
-    return result;
-}
-
-void verify_ordinary_anchors(const Weights& weights) {
-    constexpr Word full = (Word(1) << p) - 1;
-    for (unsigned layer = 0; layer < 12; ++layer) {
-        Word support = 1;
-        for (unsigned offset : anchor_offsets) {
-            const Wide weight = weights[layer * p + offset].low;
-            if (weight % powers[layer] != 0) {
-                throw std::runtime_error("unexpected ordinary anchor valuation");
-            }
-            const unsigned digit = weight / powers[layer] % p;
-            support |= ((support << digit) | (support >> (p - digit))) & full;
-        }
-        if (support != full) {
-            throw std::runtime_error("incomplete ordinary anchor cover");
-        }
-    }
-}
-
-unsigned hex_digit(char input) {
-    if ('0' <= input && input <= '9') {
-        return input - '0';
-    }
-    if ('a' <= input && input <= 'f') {
-        return 10 + input - 'a';
-    }
-    throw std::runtime_error("invalid hexadecimal mask");
-}
 
 std::vector<Word> read_values(std::istream& input, const Weights& weights,
                               unsigned offset, unsigned span, unsigned count) {
@@ -250,16 +166,87 @@ Word count_holes(const OldSupport& old, const std::vector<Word>& outer) {
     return holes;
 }
 
-std::array<unsigned char, lower> projected_holes(const OldSupport& old) {
-    std::array<unsigned char, lower> result{};
+struct FibreProfile {
+    Word absent;
+    Word underfilled;
+    std::array<unsigned char, lower> projection;
+};
+
+FibreProfile coarse_fibres(const OldSupport& old) {
+    constexpr unsigned coarse_size = upper / p;
+    constexpr unsigned coarse_words = (coarse_size + 63) / 64;
+    constexpr Word last_mask = (Word(1) << (coarse_size % 64)) - 1;
+    std::array<unsigned char, lower> projected{};
+    Word absent = 0;
+    Word underfilled = 0;
+#ifdef _OPENMP
+    #pragma omp parallel for reduction(+:absent,underfilled)
+#endif
+    for (unsigned residue = 0; residue < lower; ++residue) {
+        const Word* words = old.bits.data() + std::size_t(residue) * cyclic_word_count;
+        std::array<Word, coarse_words> present{};
+        std::array<Word, coarse_words> full;
+        full.fill(~Word(0));
+        // The 41 lifts of a coarse bucket are 41 consecutive slices.
+        for (unsigned digit = 0; digit < p; ++digit) {
+            const unsigned start = digit * coarse_size;
+            const Word* slice = words + start / 64;
+            const unsigned phase = start % 64;
+            for (unsigned j = 0; j < coarse_words; ++j) {
+                const Word bits = phase == 0 ? slice[j]
+                    : (slice[j] >> phase) | (slice[j + 1] << (64 - phase));
+                present[j] |= bits;
+                full[j] &= bits;
+            }
+        }
+        for (unsigned j = 0; j < coarse_words; ++j) {
+            const Word valid = j + 1 == coarse_words ? last_mask : ~Word(0);
+            const Word incomplete = present[j] & ~full[j] & valid;
+            absent += std::popcount(~present[j] & valid);
+            underfilled += std::popcount(incomplete);
+            projected[residue] |= incomplete != 0;
+        }
+    }
+    return {absent, underfilled, projected};
+}
+
+constexpr Word imbalance_scale = Word(1) << 32;
+
+Word minimum_imbalance_floor(const Buckets& later, const Buckets& middle) {
+    std::array<Word, lower> imbalance{};
 #ifdef _OPENMP
     #pragma omp parallel for
 #endif
     for (unsigned residue = 0; residue < lower; ++residue) {
-        const Word* words = old.bits.data() + std::size_t(residue) * cyclic_word_count;
-        result[residue] = !complete(words, word_count, true);
+        std::vector<std::uint32_t> counts(upper);
+        for (unsigned a = 0; a < lower; ++a) {
+            const bool carry = residue < a;
+            const auto& complement = later[residue + carry * lower - a];
+            for (unsigned x : middle[a]) {
+                for (unsigned y : complement) {
+                    const unsigned sum = x + y + carry;
+                    ++counts[sum - upper * (sum >= upper)];
+                }
+            }
+        }
+        constexpr unsigned coarse_size = upper / p;
+        Word total = 0;
+        for (unsigned x = 0; x < coarse_size; ++x) {
+            Word count = 0;
+            Word squares = 0;
+            for (unsigned digit = 0; digit < p; ++digit) {
+                const Word hits = counts[x + digit * coarse_size];
+                count += hits;
+                squares += hits * hits;
+            }
+            if (count != 0) {
+                const Word square_count = count * count;
+                total += Wide(imbalance_scale) * (p * squares - square_count) / square_count;
+            }
+        }
+        imbalance[residue] = total;
     }
-    return result;
+    return *std::min_element(imbalance.begin(), imbalance.end());
 }
 
 Word calibration_order(Word value) {
@@ -295,31 +282,40 @@ void verify_projected_calibration(const std::vector<Word>& outer,
         throw std::runtime_error("missing projected corrections");
     }
 
-    struct Stage { unsigned size; Word holes; unsigned projected; };
+    struct Stage { unsigned size; Word holes; Word underfilled; unsigned mod_p; unsigned mod_p2; };
     constexpr std::array<Stage, 8> stages{{
-        {7'269, 2'045'853'257, 1'681}, {50'000, 14'460'763, 1'681},
-        {100'000, 44'268, 1'681}, {140'000, 432, 377}, {150'000, 126, 122},
-        {160'000, 45, 45}, {170'000, 19, 19}, {180'000, 8, 8},
+        {7'269, 2'045'853'257, 115'856'201, 41, 1'681},
+        {50'000, 14'460'763, 13'614'328, 41, 1'681},
+        {100'000, 44'268, 44'260, 41, 1'681}, {140'000, 432, 432, 41, 377},
+        {150'000, 126, 126, 39, 122}, {160'000, 45, 45, 26, 45},
+        {170'000, 19, 19, 16, 19}, {180'000, 8, 8, 7, 8},
     }};
     if (middle.size() != stages.front().size || enlarged.size() < stages.back().size) {
         throw std::runtime_error("incorrect middle pool size");
     }
     auto old = build_old_support(later, make_buckets(middle));
     unsigned processed = 0;
-    for (const auto& [size, expected_holes, expected_projected] : stages) {
+    for (const auto& [size, expected_holes, expected_underfilled, expected_mod_p, expected_mod_p2] : stages) {
         const unsigned end = size - middle.size();
         if (end != processed) {
             const std::vector<Word> tranche(additions.begin() + processed, additions.begin() + end);
             extend_old_support(old, later, make_buckets(tranche));
             processed = end;
         }
-        const auto projection = projected_holes(old);
+        const auto [absent, underfilled, projection] = coarse_fibres(old);
+        std::array<bool, p> mod_p{};
+        for (unsigned r = 0; r < lower; ++r) {
+            mod_p[r % p] |= projection[r] != 0;
+        }
+        const unsigned mod_p_size = std::count(mod_p.begin(), mod_p.end(), true);
         const unsigned projected_size = std::count(projection.begin(), projection.end(), 1);
-        if (old.holes != expected_holes || projected_size != expected_projected) {
+        if (absent != 0 || old.holes != expected_holes || underfilled != expected_underfilled ||
+            mod_p_size != expected_mod_p || projected_size != expected_mod_p2) {
             throw std::runtime_error("unexpected hole profile at middle size " + std::to_string(size));
         }
         std::cout << "Middle " << size << ", holes " << old.holes
-                  << ", projected modulo 41^2 " << projected_size << '\n';
+                  << ", underfilled coarse fibres " << underfilled
+                  << ", projected modulo 41: " << mod_p_size << ", modulo 41^2: " << projected_size << '\n';
         if (size == 160'000) {
             for (unsigned r = 0; r < lower; ++r) {
                 if (projection[r] && projection[(r + binary_shift % lower) % lower]) {
@@ -330,6 +326,13 @@ void verify_projected_calibration(const std::vector<Word>& outer,
                 throw std::runtime_error("exact binary coverage failed");
             }
             std::cout << "Verified the binary repair using shift " << binary_shift << '\n';
+            auto chosen = middle;
+            chosen.insert(chosen.end(), additions.begin(), additions.begin() + end);
+            const Word smallest = minimum_imbalance_floor(later, make_buckets(chosen));
+            if (smallest <= 3'621 * imbalance_scale) {
+                throw std::runtime_error("unexpected minimum conditional imbalance");
+            }
+            std::cout << "All mod-41^2 fibres have a normalized imbalance sum above 3621.\n";
         }
         if (size == 170'000) {
             if (projected_outer_size <= projected_size) {
@@ -347,11 +350,11 @@ int main(int argc, char** argv) {
         if (argc != 3 && !calibrated) {
             throw std::runtime_error("pass outer and middle mask files, optionally with --projected-calibration first and an enlarged middle mask file last, and pipe the size-nine masks into stdin");
         }
+        const Weights weights = factorial_weights();
+        verify_ordinary_anchors(weights);
         const int offset = calibrated ? 1 : 0;
         std::ifstream outer_file(argv[1 + offset]);
         std::ifstream middle_file(argv[2 + offset]);
-        const Weights weights = factorial_weights();
-        verify_ordinary_anchors(weights);
         const auto outer = read_values(outer_file, weights, 0, prefix, 37);
         const auto middle = read_values(middle_file, weights, prefix, prefix, 7'269);
         const auto later = make_buckets(read_values(std::cin, weights, 2 * prefix, 2 * p, 550'455));
