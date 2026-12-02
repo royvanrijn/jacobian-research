@@ -58754,7 +58754,7 @@
           "id": "ARITH-CONNORS-KEATING-FIXED-SHIFT",
           "title": "Connors-Keating fixed-shift sums-of-two-squares indicator asymptotic",
           "state": "proved",
-          "scope": "For each fixed nonzero integer h, the unweighted sum of b(n)b(n+h) up to x is asymptotic to C(h)x/log x, C(h)=W2(h)/2 times product over p=3mod4 dividing h of (1-p^(-v_p(h)-1))/(1-p^-1). Includes smooth test functions with an additive o(x/log x) error. Uses the same explicitly imported ZF and G theorems as the pointwise binary theory. No growing-shift uniformity or higher correlation is asserted.",
+          "scope": "For each fixed nonzero integer h, the unweighted sum of b(n)b(n+h) up to x is asymptotic to C(h)x/log x, C(h)=W2(h)/2 times product over p=3mod4 dividing h of (1-p^(-v_p(h)-1))/(1-p^-1). Includes smooth test functions with an additive o(x/log x) error. A second-prime-pool proof uses G and classical Dirichlet estimates. No growing-shift uniformity or higher correlation is asserted.",
           "canonical_source": "arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md",
           "checker": "arithmetic/verify_connors_keating_local.py",
           "artifact_hash": "sha256:012dde56dfb943286aa19a9cf6fce11d5f926993abeff529a5d8b8e9a452110e",
@@ -58763,16 +58763,17 @@
             "arithmetic/verify_connors_keating_local.py",
             "arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md",
             "arithmetic/PRIMITIVE_NORM_BINARY_IMPORTED_INPUTS.md",
-            "arithmetic/sources/walsh-2610.40439v2.pdf"
+            "arithmetic/sources/walsh-2610.40439v2.pdf",
+            "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md"
           ],
           "proof_type": "written",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Internal written application proof and separate analytic/arithmetic review. The existing precise 2026 zero-free and graph imports remain indispensable and visible; this task does not independently revalidate their proofs. Exact finite local checks do not prove the global asymptotic. No external human review, formal verification, numerical onset or priority claim.",
+          "verification_note": "The second-prime-pool proof uses G and classical Dirichlet estimates for fixed shifts. The earlier ZF/G proof remains available. Internal written proof and scoped source inspection. Finite checks retain their local arithmetic scope.",
           "dependency_coverage": "partial",
-          "graph_scope_note": "For each fixed nonzero integer h, the unweighted sum of b(n)b(n+h) up to x is asymptotic to C(h)x/log x, C(h)=W2(h)/2 times product over p=3mod4 dividing h of (1-p^(-v_p(h)-1))/(1-p^-1). Includes smooth test functions with an additive o(x/log x) error. Uses the same explicitly imported ZF and G theorems as the pointwise binary theory. No growing-shift uniformity or higher correlation is asserted."
+          "graph_scope_note": "For each fixed nonzero integer h, the unweighted sum of b(n)b(n+h) up to x is asymptotic to C(h)x/log x, C(h)=W2(h)/2 times product over p=3mod4 dividing h of (1-p^(-v_p(h)-1))/(1-p^-1). Includes smooth test functions with an additive o(x/log x) error. A second-prime-pool proof uses G and classical Dirichlet estimates. No growing-shift uniformity or higher correlation is asserted."
         },
         {
           "id": "ARITH-CONNORS-KEATING-LOGARITHMIC-SHIFTS",
@@ -59086,7 +59087,7 @@
           "id": "ARITH-QUADRATIC-CHARACTER-INDICATOR-PAIRS",
           "title": "One fixed-shift pair theorem for quadratic-character Euler indicators",
           "state": "proved",
-          "scope": "Under the exact scoped ZF and G inputs, for every fixed primitive nonprincipal real quadratic character chi, finite bad-prime set B containing the conductor primes, binary valuation masks a_p with a_p(0)=1, and fixed nonzero h, the associated Euler indicator has sum_{n<=X} f(n)f(n+h)=C_f(h)X/log X+o(X/log X). C_f(h)=4L(1,chi)/pi times the coupled bad-prime Haar factor W_B(h), times product_B (1-chi(p)/p)/(1-1/p), times the inert shift-divisor corrections. The smooth-weight analogue holds; W_B(h)=0 implies identically zero count. No varying-conductor/mask/shift uniformity or arbitrary principal-form support is asserted.",
+          "scope": "Under the exact scoped G input and classical Dirichlet estimates, for every fixed primitive nonprincipal real quadratic character chi, finite bad-prime set B containing the conductor primes, binary valuation masks a_p with a_p(0)=1, and fixed nonzero h, the associated Euler indicator has sum_{n<=X} f(n)f(n+h)=C_f(h)X/log X+o(X/log X). C_f(h)=4L(1,chi)/pi times the coupled bad-prime Haar factor W_B(h), times product_B (1-chi(p)/p)/(1-1/p), times the inert shift-divisor corrections. The smooth-weight analogue holds; W_B(h)=0 implies identically zero count. No varying-conductor/mask/shift uniformity or arbitrary principal-form support is asserted.",
           "canonical_source": "arithmetic/QUADRATIC_CHARACTER_INDICATOR_PAIRS.md",
           "checker": "arithmetic/verify_quadratic_indicator_pairs.py",
           "artifact_hash": "sha256:ab4f8ad1bbb2a1da870406206e412f1189c13180037e5cc9487b312ef8f1cd68",
@@ -59094,16 +59095,17 @@
             "arithmetic/QUADRATIC_CHARACTER_INDICATOR_PAIRS.md",
             "arithmetic/verify_quadratic_indicator_pairs.py",
             "arithmetic/SPARSE_ARITHMETIC_MODEL_COMPARISON.md",
-            "arithmetic/sources/smilansky-1208.2419v2.pdf"
+            "arithmetic/sources/smilansky-1208.2419v2.pdf",
+            "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md"
           ],
           "proof_type": "written",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Internal written application review, exact local checks and scoped primary-source inspection. ZF and G remain explicit imported analytic inputs; this extension does not independently revalidate their complete preprints. Finite checks certify only their stated domains. No independent whole-proof replay, formal verification, external human review, numerical onset, growing-shift uniformity or priority claim is asserted.",
+          "verification_note": "The second-prime-pool proof uses G and classical Dirichlet estimates for fixed shifts. The earlier ZF/G proof remains available. Internal written proof and scoped source inspection. Finite checks retain their local arithmetic scope.",
           "dependency_coverage": "partial",
-          "graph_scope_note": "Under the exact scoped ZF and G inputs, for every fixed primitive nonprincipal real quadratic character chi, finite bad-prime set B containing the conductor primes, binary valuation masks a_p with a_p(0)=1, and fixed nonzero h, the associated Euler indicator has sum_{n<=X} f(n)f(n+h)=C_f(h)X/log X+o(X/log X). C_f(h)=4L(1,chi)/pi times the coupled bad-prime Haar factor W_B(h), times product_B (1-chi(p)/p)/(1-1/p), times the inert shift-divisor corrections. The smooth-weight analogue holds; W_B(h)=0 implies identically zero count. No varying-conductor/mask/shift uniformity or arbitrary principal-form support is asserted.",
+          "graph_scope_note": "Under the exact scoped G input and classical Dirichlet estimates, for every fixed primitive nonprincipal real quadratic character chi, finite bad-prime set B containing the conductor primes, binary valuation masks a_p with a_p(0)=1, and fixed nonzero h, the associated Euler indicator has sum_{n<=X} f(n)f(n+h)=C_f(h)X/log X+o(X/log X). C_f(h)=4L(1,chi)/pi times the coupled bad-prime Haar factor W_B(h), times product_B (1-chi(p)/p)/(1-1/p), times the inert shift-divisor corrections. The smooth-weight analogue holds; W_B(h)=0 implies identically zero count. No varying-conductor/mask/shift uniformity or arbitrary principal-form support is asserted.",
           "sources": [
             {
               "path": "../results/pointwise-binary-splitting-semigroups/quadratic-pairs.tex",
@@ -59116,23 +59118,24 @@
           "id": "ARITH-MIXED-SQUARE-HEXAGONAL-PAIRS",
           "title": "Mixed fixed-shift correlations of square and hexagonal quadratic form values",
           "state": "proved",
-          "scope": "For each fixed nonzero integer h, under the existing ZF/G inputs, the ordinary mixed indicator count sum_{1<=n<=X} b_1(n)b_3(n+h) is C_(1,3)(h) X/log X + O_h(X/(log X)^(1+1/32768)), where b_d indicates values of x^2+d*y^2. The coefficient is positive with explicit signed local recurrences at 2 and 3 and shift-divisor factors only at primes 11 mod 12. At h=1 it is (3^(1/4)/(4 sqrt(2))) product_{p=5,7 mod 12}(1-p^(-2))^(-1/2).",
+          "scope": "For each fixed nonzero integer h, under G and classical Dirichlet estimates, the ordinary mixed indicator count sum_{1<=n<=X} b_1(n)b_3(n+h) is C_(1,3)(h) X/log X + O_h(X/(log X)^(1+1/32768)), where b_d indicates values of x^2+d*y^2. The coefficient is positive with explicit signed local recurrences at 2 and 3 and shift-divisor factors only at primes 11 mod 12. At h=1 it is (3^(1/4)/(4 sqrt(2))) product_{p=5,7 mod 12}(1-p^(-2))^(-1/2).",
           "canonical_source": "arithmetic/QUADRATIC_CHARACTER_INDICATOR_PAIRS.md",
           "checker": null,
           "artifact_hash": null,
           "evidence": [
             "arithmetic/QUADRATIC_CHARACTER_INDICATOR_PAIRS.md",
             "arithmetic/SPARSE_ARITHMETIC_MODEL_COMPARISON.md",
-            "arithmetic/sources/smilansky-1208.2419v2.pdf"
+            "arithmetic/sources/smilansky-1208.2419v2.pdf",
+            "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md"
           ],
           "proof_type": "written",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Internal application proof under the existing ZF and G inputs. The two model branches, mixed sieve envelope and normalization were checked. Finite local residue checks are arithmetic controls and do not establish the analytic comparison.",
+          "verification_note": "The second-prime-pool proof uses G and classical Dirichlet estimates for fixed shifts. The earlier ZF/G proof remains available. Internal written proof and scoped source inspection. Finite checks retain their local arithmetic scope.",
           "dependency_coverage": "partial",
-          "graph_scope_note": "For each fixed nonzero integer h, under the existing ZF/G inputs, the ordinary mixed indicator count sum_{1<=n<=X} b_1(n)b_3(n+h) is C_(1,3)(h) X/log X + O_h(X/(log X)^(1+1/32768)), where b_d indicates values of x^2+d*y^2. The coefficient is positive with explicit signed local recurrences at 2 and 3 and shift-divisor factors only at primes 11 mod 12. At h=1 it is (3^(1/4)/(4 sqrt(2))) product_{p=5,7 mod 12}(1-p^(-2))^(-1/2)."
+          "graph_scope_note": "For each fixed nonzero integer h, under G and classical Dirichlet estimates, the ordinary mixed indicator count sum_{1<=n<=X} b_1(n)b_3(n+h) is C_(1,3)(h) X/log X + O_h(X/(log X)^(1+1/32768)), where b_d indicates values of x^2+d*y^2. The coefficient is positive with explicit signed local recurrences at 2 and 3 and shift-divisor factors only at primes 11 mod 12. At h=1 it is (3^(1/4)/(4 sqrt(2))) product_{p=5,7 mod 12}(1-p^(-2))^(-1/2)."
         },
         {
           "id": "ARITH-SHARED-SUMMAND-C12-POSITIVE-PROPORTION",
@@ -97682,7 +97685,7 @@
         {
           "node": "GAP-SPARSE-FIXED-SHIFT-CLASSICAL-HIGH-ENERGY",
           "kind": "mathematical",
-          "question": "Prove the actual full-height weighted prime/cofactor energy C.2, or an adequate classical aggregate replacement, beyondZ=exp((logx)^1/16) throughT0=x*polylogx; the existing moderate-height lemma does not remove ZF.",
+          "question": "Prove C.2 for the original unrestricted actual centered-model coefficients on Z<|t|<=T0=x*polylog(x), uniformly over residue pieces and retained Mellin translations after the fixed logarithmic partition costs. A second-prime-pool aggregate route now suffices for fixed-shift quadratic indicators under G and classical estimates. The unrestricted coefficient estimate, general fixed-shift replacement, and target-sized reflected conductors remain separate.",
           "source": "arithmetic/SPARSE_ARITHMETIC_MODEL_COMPARISON.md"
         },
         {
@@ -188998,7 +189001,7 @@
         "sources": [
           {
             "path": "arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md",
-            "sha256": "f5957df7d1d567641b4f605a843c20f0829a98a75441960b5ee8947ca1c3137b",
+            "sha256": "076dceb94d6dc0e4ae58dbf51341a36838d9d1eb68236c2d77f340b1b61a526e",
             "locator": "Sections 2 and 5, CK.4-CK.7 and CK.14-CK.16"
           }
         ],
@@ -190019,7 +190022,7 @@
         "sources": [
           {
             "path": "arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md",
-            "sha256": "f5957df7d1d567641b4f605a843c20f0829a98a75441960b5ee8947ca1c3137b",
+            "sha256": "076dceb94d6dc0e4ae58dbf51341a36838d9d1eb68236c2d77f340b1b61a526e",
             "locator": "Sections2-4; explicit independent C1-C4 checks for fixed shifts"
           }
         ],
@@ -190066,7 +190069,7 @@
           },
           {
             "path": "arithmetic/QUADRATIC_CHARACTER_INDICATOR_PAIRS.md",
-            "sha256": "2c0834cdc66eff00537d5b7f9ef3872f97e9a34c4e26df7fff9b8e09365a88f6",
+            "sha256": "2d2c399959f7b886fadb73b90fb97ba4e49976d02ade7e815bfee4a7a9244183",
             "locator": "Sections3-4; two-branch rough means and positive prime-square record envelope"
           }
         ],
@@ -190089,7 +190092,7 @@
           },
           {
             "path": "arithmetic/QUADRATIC_CHARACTER_INDICATOR_PAIRS.md",
-            "sha256": "2c0834cdc66eff00537d5b7f9ef3872f97e9a34c4e26df7fff9b8e09365a88f6",
+            "sha256": "2d2c399959f7b886fadb73b90fb97ba4e49976d02ade7e815bfee4a7a9244183",
             "locator": "Sections1-2 and5; coupled bad-prime factor and leading normalization"
           }
         ],
@@ -190164,7 +190167,7 @@
         "sources": [
           {
             "path": "arithmetic/QUADRATIC_CHARACTER_INDICATOR_PAIRS.md",
-            "sha256": "2c0834cdc66eff00537d5b7f9ef3872f97e9a34c4e26df7fff9b8e09365a88f6",
+            "sha256": "2d2c399959f7b886fadb73b90fb97ba4e49976d02ade7e815bfee4a7a9244183",
             "locator": "Corollary SmilanskyFiveForms; Sections7-8"
           },
           {
@@ -190206,7 +190209,7 @@
         "sources": [
           {
             "path": "arithmetic/QUADRATIC_CHARACTER_INDICATOR_PAIRS.md",
-            "sha256": "2c0834cdc66eff00537d5b7f9ef3872f97e9a34c4e26df7fff9b8e09365a88f6",
+            "sha256": "2d2c399959f7b886fadb73b90fb97ba4e49976d02ade7e815bfee4a7a9244183",
             "locator": "Section7: exact criteria, dyadic and odd-prime density recurrences, primitive L-values and five-form table"
           },
           {
@@ -191585,7 +191588,7 @@
         "sources": [
           {
             "path": "arithmetic/SPARSE_ARITHMETIC_MODEL_COMPARISON.md",
-            "sha256": "db7746f43cef7f6a50ae495009d143a8f9b3bd41da76ee94a6c54f09c878a53f",
+            "sha256": "ee4f009bc36c9262e914883ecd0cfd3cf42e607de32eac05c50f3ea1fe193b7e",
             "locator": "Section5.2 ClassicalModerateHeightPrimeEstimate C.1 and complete buffered contour proof"
           },
           {
@@ -191597,9 +191600,81 @@
         "assessment": "Root and two internal auditors checked the written partial proof against the actual primary source. No full classical replacement, external human review or formal verification is claimed."
       },
       {
+        "id": "EXT-QUADRATIC-PAIR-KHALE-ZERO-FREE-REGION",
+        "title": "Classical hybrid Vinogradov–Korobov region for Dirichlet characters",
+        "scope": "Khale Theorem 1.1, equation (1.2), applies to all Dirichlet characters modulo q>=3 at |t|>=10. Its denominator is 10.5 log q + 61.5(log |t|)^(2/3)(log log |t|)^(1/3).",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/khale-dirichlet-zero-free-2210.06457v1.pdf",
+            "sha256": "e232e295f93e4b3be4e33d4a0043145645832316fd765fde89eadfc7b735c136",
+            "locator": "Theorem 1.1, equation (1.2), preprint p.1"
+          }
+        ]
+      },
+      {
+        "id": "EXT-QUADRATIC-PAIR-SOUNDARARAJAN-RESTRICTED-MEAN",
+        "title": "Restricted mean square on a measurable set of Dirichlet frequencies",
+        "scope": "Soundararajan Lemma 2.6 bounds the integral on measurable E subset [-T,T] of |sum_(n<=N) a_n n^(it)|^2 by O((N+|E| sqrt(T) log(T)) sum |a_n|^2). A common frequency translation can be absorbed in the coefficients.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/soundararajan-1606.08021v1.pdf",
+            "sha256": "a0816f66e816cda53afd12f6673209860c2a2bbaa7ad32d06e2e83ca772f79c5",
+            "locator": "Lemma 2.6, printed 1119–10; proof pp.10–11"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-QUADRATIC-PAIR-SECOND-POOL-ENERGY",
+        "title": "Full-height prime/cofactor energy for second-pool quadratic centered coefficients",
+        "scope": "For fixed quadratic Euler indicator data and the common split class 1 mod L0, condition on having a divisor in the second prime pool from exp(L^(4/5)) to exp(L^(9/10)). Use the adjusted Hankel model with factor 1-A(s), A(s) the finite pool Euler product. The original dyadic small-prime/residue/Mellin decomposition satisfies C.2 to any prescribed logarithmic precision for these restricted centered coefficients.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "evidence_type": "own_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md",
+            "sha256": "25ae2455b00d8514d50a6b95913f8419de0a2905c030efb8753dfea335fcef99",
+            "locator": "Sections 2–3: modified rough density and full-height bound"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-QUADRATIC-PAIR-SECOND-POOL-COMPARISON",
+        "title": "Fixed-shift quadratic indicator comparison with a second prime pool",
+        "scope": "For each fixed nonzero shift and the two endpoints of the quadratic-indicator self-pair or mixed square–hexagonal pair, the original models give the same O(x log(x)^(-1-1/(8192 phi(L0)))) bulk comparison error under G and classical estimates. Recenter on integers with a second-pool divisor, then use an upper sieve to remove the restriction on the physical line. The original C.2 and generic comparison do not follow from this estimate.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "evidence_type": "own_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md",
+            "sha256": "25ae2455b00d8514d50a6b95913f8419de0a2905c030efb8753dfea335fcef99",
+            "locator": "Sections 2–4: positive omission bound, graph insertion and original-model comparison"
+          }
+        ]
+      },
+      {
         "id": "GAP-SPARSE-FIXED-SHIFT-CLASSICAL-HIGH-ENERGY",
         "title": "Open full-height weighted prime/cofactor energy for a classical fixed-shift replacement",
-        "scope": "OPEN: replace the recent zero-free input for actual fixed-shift centered-model coefficients by a classical proof of C.2, weighted prime/cofactor energy onZ<|t|<=T0=x*polylogx, uniform in actual residue pieces and retained Mellin translations after logarithmic partition costs, or an adequate aggregate alternative. Moderate-height C.1 and smallq do not settle this range. Soundararajan Section4 second-pool/large-values method is a candidate; its poolQ>y does not preserve the current centered density model. No replacement theorem is proved, and this gap is not an admissibility premise of any currently proved theorem. Reflected target-sized conductors remain a separate issue.",
+        "scope": "Prove C.2 for the original unrestricted actual centered-model coefficients on Z<|t|<=T0=x*polylog(x), uniformly over residue pieces and retained Mellin translations after the fixed logarithmic partition costs. A second-prime-pool aggregate route now suffices for fixed-shift quadratic indicators under G and classical estimates. The unrestricted coefficient estimate, general fixed-shift replacement, and target-sized reflected conductors remain separate.",
         "kind": "gap",
         "gap_kind": "mathematical",
         "status": "open",
@@ -191609,16 +191684,22 @@
         "sources": [
           {
             "path": "arithmetic/SPARSE_ARITHMETIC_MODEL_COMPARISON.md",
-            "sha256": "db7746f43cef7f6a50ae495009d143a8f9b3bd41da76ee94a6c54f09c878a53f",
+            "sha256": "ee4f009bc36c9262e914883ecd0cfd3cf42e607de32eac05c50f3ea1fe193b7e",
             "locator": "Section5.3 open C.2 and second-pool candidate boundary"
           },
           {
             "path": "../results/pointwise-binary-splitting-semigroups/fixed-shift-comparison.tex",
             "sha256": "12d62481f310ed4f519bbf2af524888719e3d8037b7efa72966476488f697ca2",
             "locator": "sec:fixed-classical-boundary; unresolvedZ<|t|<=T0"
+          },
+          {
+            "path": "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md",
+            "sha256": "25ae2455b00d8514d50a6b95913f8419de0a2905c030efb8753dfea335fcef99",
+            "locator": "Sections 1 and 4: signed cofactor correlations and aggregate alternative"
           }
         ],
-        "assessment": "Explicit unproved optional-route obligation. Existing fixed-shift, Connors-Keating, Smilansky, reflected and general comparison claims retain their existing ZF/G routes and assurance levels."
+        "assessment": "The direct coefficient estimate is open. The restricted estimate and its physical-scale application have internal written arguments with separate assurance. No currently stated theorem assumes the open estimate.",
+        "endpoint_role": "alternative_method"
       },
       {
         "id": "ARITH-MS-FLAGSHIP-PROP-GR-ARITHMETIC-REDUCTION",
@@ -388907,7 +388988,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md",
-          "sha256": "f5957df7d1d567641b4f605a843c20f0829a98a75441960b5ee8947ca1c3137b",
+          "sha256": "076dceb94d6dc0e4ae58dbf51341a36838d9d1eb68236c2d77f340b1b61a526e",
           "locator": "Section4 C1-C4 application to fixed shifts; Section5 independent arithmetic model evaluation"
         },
         "dependency_coverage": "partial",
@@ -388926,7 +389007,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md",
-          "sha256": "f5957df7d1d567641b4f605a843c20f0829a98a75441960b5ee8947ca1c3137b",
+          "sha256": "076dceb94d6dc0e4ae58dbf51341a36838d9d1eb68236c2d77f340b1b61a526e",
           "locator": "Sections 7.1-7.2 and the cumulative dyadic argument in Section 7.3"
         },
         "dependency_coverage": "partial"
@@ -388941,7 +389022,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md",
-          "sha256": "f5957df7d1d567641b4f605a843c20f0829a98a75441960b5ee8947ca1c3137b",
+          "sha256": "076dceb94d6dc0e4ae58dbf51341a36838d9d1eb68236c2d77f340b1b61a526e",
           "locator": "Section 7.3: Landau mean, pair expansion with endpoint error, and Smilansky averaging"
         },
         "dependency_coverage": "partial"
@@ -388956,7 +389037,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md",
-          "sha256": "f5957df7d1d567641b4f605a843c20f0829a98a75441960b5ee8947ca1c3137b",
+          "sha256": "076dceb94d6dc0e4ae58dbf51341a36838d9d1eb68236c2d77f340b1b61a526e",
           "locator": "Section 8, union bound by triples, translation, and the consecutive-gap specialization"
         },
         "dependency_coverage": "partial"
@@ -389918,7 +389999,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md",
-          "sha256": "f5957df7d1d567641b4f605a843c20f0829a98a75441960b5ee8947ca1c3137b",
+          "sha256": "076dceb94d6dc0e4ae58dbf51341a36838d9d1eb68236c2d77f340b1b61a526e",
           "locator": "Sections2-4; independent one-variable model and prime-square upper envelope"
         }
       },
@@ -389983,7 +390064,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/QUADRATIC_CHARACTER_INDICATOR_PAIRS.md",
-          "sha256": "2c0834cdc66eff00537d5b7f9ef3872f97e9a34c4e26df7fff9b8e09365a88f6",
+          "sha256": "2d2c399959f7b886fadb73b90fb97ba4e49976d02ade7e815bfee4a7a9244183",
           "locator": "Section 9, mixed exact-record upper sieve, square-prefix model, and signed finite-place recurrences"
         },
         "dependency_coverage": "partial"
@@ -390769,7 +390850,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SPARSE_ARITHMETIC_MODEL_COMPARISON.md",
-          "sha256": "db7746f43cef7f6a50ae495009d143a8f9b3bd41da76ee94a6c54f09c878a53f",
+          "sha256": "ee4f009bc36c9262e914883ecd0cfd3cf42e607de32eac05c50f3ea1fe193b7e",
           "locator": "ClassicalModerateHeightPrimeEstimate C.1; all-character ineffective separation, buffered smooth Mellin contour, prime-power removal"
         }
       },
@@ -542643,6 +542724,87 @@
           "locator": "The fresh radical at near saturation"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "QUADRATIC-PAIR-SECOND-POOL-ENERGY",
+        "premises": [
+          "EXT-QUADRATIC-PAIR-KHALE-ZERO-FREE-REGION",
+          "EXT-QUADRATIC-PAIR-SOUNDARARAJAN-RESTRICTED-MEAN",
+          "EXT-CLASSICAL-DIRICHLET-REGION-SIEGEL-LOCAL-FORMULAS"
+        ],
+        "conclusion": "ARITH-QUADRATIC-PAIR-SECOND-POOL-ENERGY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md",
+          "sha256": "25ae2455b00d8514d50a6b95913f8419de0a2905c030efb8753dfea335fcef99",
+          "locator": "Sections 2–3: adjusted Hankel density, exact divisor weights, exceptional heights and short cofactor mean value"
+        }
+      },
+      {
+        "id": "QUADRATIC-PAIR-SECOND-POOL-COMPARISON",
+        "premises": [
+          "ARITH-QUADRATIC-PAIR-SECOND-POOL-ENERGY",
+          "ARITH-SPARSE-CLASSICAL-MODERATE-HEIGHT-PRIME-ESTIMATE",
+          "ARITH-MS-FLAGSHIP-PROP-GR-ARITHMETIC-REDUCTION",
+          "ARITH-SPARSE-COMMON-PRIME-CLASS-FRAME",
+          "EXT-SPARSE-ADDITIVE-MELLIN-PLANCHEREL",
+          "EXT-SPLITTING-RICHERT-FUNDAMENTAL-LEMMA"
+        ],
+        "conclusion": "ARITH-QUADRATIC-PAIR-SECOND-POOL-COMPARISON",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md",
+          "sha256": "25ae2455b00d8514d50a6b95913f8419de0a2905c030efb8753dfea335fcef99",
+          "locator": "Sections 2–4: positive omission, modified centering and insertion into the fixed-shift graph argument"
+        }
+      },
+      {
+        "id": "QUADRATIC-INDICATORS-SECOND-POOL-APPLICATION",
+        "premises": [
+          "ARITH-QUADRATIC-PAIR-SECOND-POOL-COMPARISON",
+          "ARITH-QUADRATIC-CHARACTER-INDICATOR-MODEL-PRODUCT"
+        ],
+        "conclusion": "ARITH-QUADRATIC-CHARACTER-INDICATOR-PAIRS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md",
+          "sha256": "25ae2455b00d8514d50a6b95913f8419de0a2905c030efb8753dfea335fcef99",
+          "locator": "Section 4 with the original quadratic model evaluation in QP.10–QP.11"
+        }
+      },
+      {
+        "id": "CONNORS-KEATING-SECOND-POOL-APPLICATION",
+        "premises": [
+          "ARITH-QUADRATIC-PAIR-SECOND-POOL-COMPARISON",
+          "ARITH-CONNORS-KEATING-LOCAL-MODEL"
+        ],
+        "conclusion": "ARITH-CONNORS-KEATING-FIXED-SHIFT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md",
+          "sha256": "25ae2455b00d8514d50a6b95913f8419de0a2905c030efb8753dfea335fcef99",
+          "locator": "Section 4 with the original sums-of-two-squares model evaluation"
+        }
+      },
+      {
+        "id": "MIXED-SQUARE-HEXAGONAL-SECOND-POOL-APPLICATION",
+        "premises": [
+          "ARITH-QUADRATIC-PAIR-SECOND-POOL-COMPARISON",
+          "EXT-SMILANSKY-FIVE-REPRESENTATION-CRITERIA",
+          "ARITH-QUADRATIC-CHARACTER-INDICATOR-MODEL-PRODUCT"
+        ],
+        "conclusion": "ARITH-MIXED-SQUARE-HEXAGONAL-PAIRS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md",
+          "sha256": "25ae2455b00d8514d50a6b95913f8419de0a2905c030efb8753dfea335fcef99",
+          "locator": "Sections 2 and 4 with the mixed model evaluation in section 9 of the quadratic-indicator proof"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -574716,9 +574878,16 @@
           "citation": "Tanmay Khale, An explicit Vinogradov-Korobov zero-free region for Dirichlet L-functions,2024, Theorem1.1, DOI10.1093/qmath/haae010; author preprint arXiv2210.06457v1.",
           "urls": [
             "https://doi.org/10.1093/qmath/haae010",
-            "https://arxiv.org/abs/2210.06457v1"
+            "https://arxiv.org/abs/2210.06457v1",
+            "https://arxiv.org/pdf/2210.06457#page=1"
           ],
-          "local_sources": [],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/khale-dirichlet-zero-free-2210.06457v1.pdf",
+              "sha256": "e232e295f93e4b3be4e33d4a0043145645832316fd765fde89eadfc7b735c136",
+              "locator": "Theorem 1.1, equation (1.2), preprint p.1"
+            }
+          ],
           "uses": [
             {
               "path": "arithmetic/PRESCRIBED_PRIME_POWER_WINDOW_VARIANCE.md",
@@ -574727,6 +574896,15 @@
               "nodes": [
                 "EXT-FBS-DIRICHLET-ZERO-INPUTS",
                 "ARITH-FBS-POWER-CHARACTER-ESTIMATES"
+              ]
+            },
+            {
+              "path": "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md",
+              "locator": "Section 3, high-height estimate for the second prime pool",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-QUADRATIC-PAIR-KHALE-ZERO-FREE-REGION",
+                "ARITH-QUADRATIC-PAIR-SECOND-POOL-ENERGY"
               ]
             }
           ],
@@ -582595,7 +582773,9 @@
           "urls": [
             "https://arxiv.org/abs/1606.08021v1",
             "https://arxiv.org/pdf/1606.08021v1",
-            "https://doi.org/10.48550/arXiv.1606.08021"
+            "https://doi.org/10.48550/arXiv.1606.08021",
+            "https://arxiv.org/pdf/1606.08021#page=10",
+            "https://arxiv.org/pdf/1606.08021#page=13"
           ],
           "local_sources": [
             {
@@ -582626,6 +582806,16 @@
               "role": "context",
               "nodes": [
                 "GAP-SPARSE-FIXED-SHIFT-CLASSICAL-HIGH-ENERGY"
+              ]
+            },
+            {
+              "path": "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md",
+              "locator": "Sections 2–3, Lemma 2.6 and Section 4 second prime pool",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-QUADRATIC-PAIR-SOUNDARARAJAN-RESTRICTED-MEAN",
+                "ARITH-QUADRATIC-PAIR-SECOND-POOL-ENERGY",
+                "ARITH-QUADRATIC-PAIR-SECOND-POOL-COMPARISON"
               ]
             }
           ],
@@ -633021,6 +633211,118 @@
           "resource_type": "paper",
           "title_status": "source_title",
           "verification_basis": "The local restriction axioms and comparison hypotheses were inspected. The equal-orbit obstructions hold for every spectral point and use no existence assertion."
+        },
+        {
+          "id": "REF-QUADRATIC-PAIR-AXIOM-RECIPROCAL",
+          "title": "Axiom LeanEval Chowla reciprocal Type II and Kummer lemmas",
+          "citation": "AxiomMath/LeanEval-solutions, commit 0d9be0a3aaad5d3c5479e7ea883224f9e040e07c",
+          "urls": [
+            "https://github.com/AxiomMath/LeanEval-solutions/blob/0d9be0a3aaad5d3c5479e7ea883224f9e040e07c/stacks/LeanEval/Chowla/ChowlaDraft/ReciprocalTypeII.lean#L22-L38",
+            "https://github.com/AxiomMath/LeanEval-solutions/blob/0d9be0a3aaad5d3c5479e7ea883224f9e040e07c/stacks/LeanEval/Chowla/ChowlaDraft/ReciprocalEnergyMonic.lean#L38-L92",
+            "https://github.com/AxiomMath/LeanEval-solutions/blob/0d9be0a3aaad5d3c5479e7ea883224f9e040e07c/stacks/LeanEval/Chowla/ChowlaDraft/KummerTwistCharacterSum.lean#L94-L100"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md",
+              "locator": "Section 1: finite quotient, reciprocal collision energy and conditional Kummer cancellation",
+              "role": "context",
+              "nodes": [
+                "GAP-SPARSE-FIXED-SHIFT-CLASSICAL-HIGH-ENERGY"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "software",
+          "verification_basis": "Exact source statement inspected for the reciprocal-energy comparison. The source supplies no premise to the second-pool proof."
+        },
+        {
+          "id": "REF-QUADRATIC-PAIR-BAGSHAW-SHPARLINSKI",
+          "title": "Energy bounds, bilinear sums and their applications in function fields",
+          "citation": "Christian Bagshaw and Igor E. Shparlinski, arXiv:2112.02257v1, Theorem 2.2",
+          "urls": [
+            "https://arxiv.org/pdf/2112.02257#page=4"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md",
+              "locator": "Section 1: finite degree-ball collision estimate",
+              "role": "context",
+              "nodes": [
+                "GAP-SPARSE-FIXED-SHIFT-CLASSICAL-HIGH-ENERGY"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Exact source statement inspected for the reciprocal-energy comparison. The source supplies no premise to the second-pool proof."
+        },
+        {
+          "id": "REF-QUADRATIC-PAIR-BOURGAIN-GARAEV",
+          "title": "Kloosterman sums in residue rings",
+          "citation": "Jean Bourgain and Moubariz Z. Garaev, arXiv:1309.1124v1, Theorem 2",
+          "urls": [
+            "https://arxiv.org/pdf/1309.1124#page=2"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md",
+              "locator": "Section 1: prime inverse-sum congruences",
+              "role": "context",
+              "nodes": [
+                "GAP-SPARSE-FIXED-SHIFT-CLASSICAL-HIGH-ENERGY"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Exact source statement inspected for the reciprocal-energy comparison. The source supplies no premise to the second-pool proof."
+        },
+        {
+          "id": "REF-QUADRATIC-PAIR-SAWIN-SHUSTERMAN",
+          "title": "On the Chowla and twin primes conjectures over F_q[T]",
+          "citation": "Will Sawin and Mark Shusterman, arXiv:1808.04001v2, Appendix A.2, Proposition A.4",
+          "urls": [
+            "https://arxiv.org/pdf/1808.04001#page=39"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md",
+              "locator": "Section 1: finite Kloosterman completion",
+              "role": "context",
+              "nodes": [
+                "GAP-SPARSE-FIXED-SHIFT-CLASSICAL-HIGH-ENERGY"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Exact source statement inspected for the reciprocal-energy comparison. The source supplies no premise to the second-pool proof."
+        },
+        {
+          "id": "REF-QUADRATIC-PAIR-PETROW-YOUNG",
+          "title": "The Weyl bound for Dirichlet L-functions of cube-free conductor",
+          "citation": "Ian Petrow and Matthew P. Young, Annals of Mathematics 192 (2020), Corollary 1.3",
+          "urls": [
+            "https://annals.math.princeton.edu/wp-content/uploads/annals-v192-n2-p03-s.pdf#page=3"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md",
+              "locator": "Section 1: central-line L-value bound and distinction from translated prime estimates",
+              "role": "context",
+              "nodes": [
+                "GAP-SPARSE-FIXED-SHIFT-CLASSICAL-HIGH-ENERGY"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Exact source statement inspected for the reciprocal-energy comparison. The source supplies no premise to the second-pool proof."
         }
       ],
       "internal_citations": [
@@ -641584,6 +641886,39 @@
           "novelty_limit": "Circular rearrangement, the first-mode split and the source radial operators are established inputs; the local refinement is an explicit lower bound for their moment-closure deficit. No priority, full-rho theorem or refutation of the source theorem is claimed.",
           "remaining_obligation": "Prove a sufficiently strong comparison uniform over all circular profiles above21/50, possibly using more angular information than the displayed Gamma lower bound.",
           "inspection_scope": "Primary Friedberg-Luttinger theorem and the exact positive arc/kernel statements inspected; new algebraic proof and interval run internally checked only."
+        },
+        {
+          "id": "ANTECEDENT-QUADRATIC-PAIR-SECOND-POOL",
+          "title": "The second-pool mean-square method of Soundararajan",
+          "relation": "classical_method",
+          "nodes": [
+            "ARITH-QUADRATIC-PAIR-SECOND-POOL-ENERGY",
+            "ARITH-QUADRATIC-PAIR-SECOND-POOL-COMPARISON",
+            "GAP-SPARSE-FIXED-SHIFT-CLASSICAL-HIGH-ENERGY"
+          ],
+          "application": "Extract a long split-prime factor on rare small-prime heights, using Khale's classical region for the split-prime sum.",
+          "novelty_limit": "The two-pool large-value split and restricted mean value are classical. The adjusted rough density and physical omission argument are specific to these quadratic pairs.",
+          "remaining_obligation": "The original unrestricted C.2 and a general fixed-shift or reflected comparison.",
+          "inspection_scope": "Exact restricted mean-square statement and derivation, Soundararajan's Section 4 and Khale's Theorem 1.1 were inspected.",
+          "references": [
+            {
+              "paper_id": "EXT-PAPER-SOUNDARARAJAN-LIOUVILLE-2016",
+              "locator": "Lemma 2.6 and Section 4",
+              "statement": "Restricted mean square and the second-pool argument for the Liouville coefficients."
+            },
+            {
+              "paper_id": "EXT-FBS-KHALE-2024",
+              "locator": "Theorem 1.1, equation (1.2)",
+              "statement": "All-character hybrid Vinogradov–Korobov region at nonzero height."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md",
+              "sha256": "25ae2455b00d8514d50a6b95913f8419de0a2905c030efb8753dfea335fcef99",
+              "locator": "Sections 2–4: matched hypotheses, bounds and proof"
+            }
+          ]
         }
       ]
     },
@@ -662100,7 +662435,7 @@
         },
         {
           "path": "arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md",
-          "sha256": "f5957df7d1d567641b4f605a843c20f0829a98a75441960b5ee8947ca1c3137b",
+          "sha256": "076dceb94d6dc0e4ae58dbf51341a36838d9d1eb68236c2d77f340b1b61a526e",
           "claims": [
             "ARITH-CONNORS-KEATING-LOCAL-MODEL",
             "ARITH-CONNORS-KEATING-FIXED-SHIFT",
@@ -674554,7 +674889,7 @@
         },
         {
           "path": "arithmetic/QUADRATIC_CHARACTER_INDICATOR_PAIRS.md",
-          "sha256": "2c0834cdc66eff00537d5b7f9ef3872f97e9a34c4e26df7fff9b8e09365a88f6",
+          "sha256": "2d2c399959f7b886fadb73b90fb97ba4e49976d02ade7e815bfee4a7a9244183",
           "claims": [
             "ARITH-QUADRATIC-CHARACTER-INDICATOR-CONDITIONS",
             "ARITH-QUADRATIC-CHARACTER-INDICATOR-PAIRS",
@@ -676369,7 +676704,7 @@
         },
         {
           "path": "arithmetic/SPARSE_ARITHMETIC_MODEL_COMPARISON.md",
-          "sha256": "db7746f43cef7f6a50ae495009d143a8f9b3bd41da76ee94a6c54f09c878a53f",
+          "sha256": "ee4f009bc36c9262e914883ecd0cfd3cf42e607de32eac05c50f3ea1fe193b7e",
           "claims": [
             "ARITH-SPARSE-ARITHMETIC-MODEL-COMPARISON",
             "ARITH-SPARSE-CLASSICAL-MODERATE-HEIGHT-PRIME-ESTIMATE"
@@ -872053,6 +872388,38 @@
           "gaps": [],
           "statements": [],
           "explanation": "Author manuscript quoting the exact p-adic Roth theorem applied to the odd torsion translates."
+        },
+        {
+          "path": "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md",
+          "sha256": "25ae2455b00d8514d50a6b95913f8419de0a2905c030efb8753dfea335fcef99",
+          "claims": [
+            "ARITH-QUADRATIC-PAIR-SECOND-POOL-ENERGY",
+            "ARITH-QUADRATIC-PAIR-SECOND-POOL-COMPARISON"
+          ],
+          "dependencies": [
+            "EXT-QUADRATIC-PAIR-KHALE-ZERO-FREE-REGION",
+            "EXT-QUADRATIC-PAIR-SOUNDARARAJAN-RESTRICTED-MEAN",
+            "EXT-CLASSICAL-DIRICHLET-REGION-SIEGEL-LOCAL-FORMULAS",
+            "HYP-BINARY-WEIGHTED-DILATION-ROOT-MOMENT"
+          ],
+          "gaps": [
+            "GAP-SPARSE-FIXED-SHIFT-CLASSICAL-HIGH-ENERGY"
+          ],
+          "statements": [],
+          "role": "proof",
+          "explanation": "Written fixed-shift quadratic aggregate proof and exact reciprocal-energy comparison."
+        },
+        {
+          "path": "arithmetic/sources/khale-dirichlet-zero-free-2210.06457v1.pdf",
+          "sha256": "e232e295f93e4b3be4e33d4a0043145645832316fd765fde89eadfc7b735c136",
+          "claims": [],
+          "dependencies": [
+            "EXT-QUADRATIC-PAIR-KHALE-ZERO-FREE-REGION"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "reference",
+          "explanation": "Author preprint arXiv:2210.06457v1, Theorem 1.1 and equation (1.2)."
         }
       ]
     },

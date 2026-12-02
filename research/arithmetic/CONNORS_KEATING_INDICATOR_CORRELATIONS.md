@@ -7,6 +7,9 @@ of the [pointwise binary theory](PRIMITIVE_NORM_BINARY_CORRELATION.md).
 Each numerical value is counted once. Sections 1--6 treat fixed shifts.
 Section 7 proves uniformity and the moment limits. Section 8 treats
 fixed consecutive gaps and binary patterns with two prescribed ones.
+The [second-prime-pool proof](QUADRATIC_PAIR_SECOND_PRIME_POOL.md)
+gives an alternative route to the fixed-shift theorem using G and
+classical Dirichlet estimates.
 
 ## 1. Statement and imported inputs
 

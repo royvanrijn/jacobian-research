@@ -332,10 +332,15 @@ completed application of his theorem or a new imported hypothesis.
 
 A new classical large-values/weighted-energy argument would need to
 establish this missing step and preserve the actual record coefficients
-and parameter order. The existing fixed-shift, Connors–Keating and
-Smilansky entries consequently retain ZF and G. No reflected dependency
-has been removed, and a fixed-shift success would still leave the
-growing-target conductor issue there.
+and parameter order for the original coefficients. The
+[second-prime-pool proof](QUADRATIC_PAIR_SECOND_PRIME_POOL.md) gives
+an aggregate alternative for fixed-shift quadratic indicators. It
+centers the densities on integers with a divisor in the second pool
+and uses the upper sieve to remove the omitted pairs at the physical
+correlation scale. This supplies a route for Connors–Keating and
+Smilansky using G and classical Dirichlet estimates. Uniform (C.2)
+for the original coefficients and the general and reflected
+applications still need separate estimates.
 
 The written theorem and application checks have internal mathematical
 review. This does not assert external human review, formal verification,

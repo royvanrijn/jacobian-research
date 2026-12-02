@@ -17,6 +17,9 @@ This note completes the arithmetic model checks and local constants
 for the stated quadratic-indicator family within that framework.
 The existing ZF/G inputs remain part of its proof. Section 9 gives
 the mixed fixed-shift correlation between the square and hexagonal forms.
+The [second-prime-pool proof](QUADRATIC_PAIR_SECOND_PRIME_POOL.md)
+gives both fixed-shift results using G and classical Dirichlet
+estimates.
 
 ## 1. The indicator and its coupled bad-prime factor
 
