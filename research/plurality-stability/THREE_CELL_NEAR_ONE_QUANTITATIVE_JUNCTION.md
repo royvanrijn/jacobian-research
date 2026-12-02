@@ -546,6 +546,10 @@ whenever \(\delta\le6\cdot10^{-31}\). It still requires the
 annular mismatch assumption.
 [Remote Gaussian volume corrections](THREE_CELL_NEAR_ONE_QUANTITATIVE_TRANSVERSALITY.md#explicit-transfer-to-bounded-gaussian-noise-windows)
 
+[Changed-area and volume-neutral comparisons](THREE_CELL_NEAR_ONE_VOLUME_NEUTRAL_JUNCTION.md)
+give linear gain bounds in the actual mismatch area. They also give
+a nondegenerate triple tie under a compatible fitted model.
+
 ## A quantitative rank-two check for a fitted tripod
 
 For the unweighted Euclidean scores at the vertex of a
