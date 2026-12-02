@@ -1597,6 +1597,62 @@ for case in 257-two-sparse 257-two-anchor 257-affine-5-sample; do
 done
 ~~~
 
+**Proposition (Exact frequency-by-frequency lifting beyond the moment test).**
+The
+[certified cyclic transform](erdos404_certified_cyclic_fourier.py)
+bounds every \(E_i(t)\) by exact integer arithmetic.
+For odd \(M\), let \(c_v=\exp(2\pi i v^2 2^{-1}/M)\),
+where \(2^{-1}\) is taken modulo \(M\).
+Then
+\[
+  \widehat H(t)=c_t\sum_d H(d)c_d\overline{c_{t-d}} .
+\]
+This follows from \(t^2+d^2-(t-d)^2=2td\).
+The convolution is cyclic and its real and imaginary
+parts can be computed by three signed integer
+convolutions. To pack a signed convolution, add
+constants to make both arrays nonnegative and
+subtract the resulting constant correction.
+
+The routine encloses \(\pi\) using Machin's identity
+and alternating rational series. It approximates the
+primitive root using rational Taylor polynomials and
+checks the error before rounding to the \(2^{-80}\)
+grid. Its complex error on that grid is at most
+\(3/2^{80}\). Successive powers are rounded to the
+same grid. For at most \(2^{20}\) steps, their
+errors are at most \(8M/2^{80}\): the error at
+each step increases by a factor at most
+\(1+3/2^{80}\) and an additive error at most
+\(4/2^{80}\). Rounding the chirp to the coarser
+grid of denominator \(L=2^{36}\) gives error at
+most \(2/L\). Replacing all three chirp factors in
+the formula has absolute error at most
+\((7/L)\sum_d H(d)\), since \((1+2/L)^3-1<7/L\).
+After dividing by the total mass, adding \(7/L\)
+to the computed real part bounds the nonnegative
+\(E_i(t)\) above.
+
+At each conjugate frequency pair the checker tries
+the smoothing subsets with the largest usable mixer
+count and rounds the square-root bound upwards by
+integer comparison. The exact frequency-adaptive
+bounds at 101 are below 0.003079344 and 0.005712837.
+At 257, a two-layer truncated split with only 20
+sites per reservoir has shell-adaptive moment bound
+above 1.55, and the sum of its individual maximum
+fibre sizes is 332. The certified direct bound is
+less than 0.088792196. The exact frequency test
+therefore proves coverage for this allocation at
+the checked precision \(p^4\), including the anchor
+cut. These are bounds on the same squared-mass
+mask laws as in the other calibrations.
+
+~~~sh
+python3 research/factorial/verify_erdos404_complementary_fourier.py \
+  257-two-20 --certify-frequency --require
+~~~
+
 ## Resource bounds and other calibrations
 
 **Proposition (Nominal reservation allowances for many reservoirs).**

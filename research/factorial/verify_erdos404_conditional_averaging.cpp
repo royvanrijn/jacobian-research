@@ -180,6 +180,7 @@ int main(int argc, char** argv) {
         {"41-three-fine",    41,  3, 3, 2, 5, 0, 2, std::vector<unsigned>(4, 26)},
         {"257-two",          257, 2, 9, 1, 3, 0, 1, std::vector<unsigned>(10, 21)},
         {"257-two-sparse",   257, 2, 9, 1, 4, 1, 1, std::vector<unsigned>(10, 23)},
+        {"257-two-20",       257, 2, 9, 1, 4, 1, 1, std::vector<unsigned>(10, 20)},
         {"257-two-anchor",   257, 2, 9, 1, 4, 1, 1, std::vector<unsigned>(10, 30)},
         {"257-two-coarse",   257, 2, 9, 1, 4, 1, 2, std::vector<unsigned>(10, 30)},
         {"257-two-sixteen",  257, 2, 9, 1, 4, 1, 1, std::vector<unsigned>(16, 30)},

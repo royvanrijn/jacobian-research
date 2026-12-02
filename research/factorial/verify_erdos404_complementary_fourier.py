@@ -8,6 +8,7 @@ from math import isqrt, prod
 import subprocess
 from tempfile import TemporaryFile
 
+from erdos404_certified_cyclic_fourier import direct_bound
 from verify_erdos404_conditional_averaging import cyclic
 
 
@@ -157,7 +158,7 @@ def read_vector(stream, expected):
     return row
 
 
-def check_stream(stream, max_mixers, diagnostic, want_calibration):
+def check_stream(stream, max_mixers, diagnostic, want_calibration, certify_frequency):
     name, prime, coarse, high, groups, parameters = stream.readline().split()
     prime, coarse, high, groups, parameters = map(int, (prime, coarse, high, groups, parameters))
     masses, histograms = [], []
@@ -178,6 +179,7 @@ def check_stream(stream, max_mixers, diagnostic, want_calibration):
         largest_power = max(largest_power, young_power)
     worst_whole, worst_shell, worst_energy = (Fraction(-1), ()), (Fraction(-1), ()), Fraction(0)
     worst_young = Fraction(0)
+    worst_direct = Fraction(0)
     passed = True
     print(f"{name}: P={coarse}, M={high}, {parameters} parameters, {len(candidates)} smoothing subsets",
           flush=True)
@@ -197,6 +199,10 @@ def check_stream(stream, max_mixers, diagnostic, want_calibration):
                                                2 * groups), GRID)
             worst_young = max(worst_young, young_bound)
             bounds.append(young_bound)
+        if certify_frequency:
+            direct = direct_bound(laws, candidates, GRID)
+            worst_direct = max(worst_direct, direct)
+            bounds.append(direct)
         passed &= min(bounds) < 1
         if diagnostic and u == 0:
             print(f"  exploratory frequency-adaptive sum: {exploratory_adaptive(laws, candidates):.9f}",
@@ -210,6 +216,8 @@ def check_stream(stream, max_mixers, diagnostic, want_calibration):
             raise ValueError(f"{name} did not reproduce the quoted whole-group bound")
     if young is not None:
         print(f"  worst all-reservoir Young bound {float(worst_young):.12f}")
+    if certify_frequency:
+        print(f"  worst certified frequency-adaptive bound {float(worst_direct):.12f}")
     print(f"  exact criterion {'passes' if passed else 'inconclusive'}", flush=True)
     return passed
 
@@ -222,6 +230,8 @@ def main():
     parser.add_argument("--two-layers", default=".scratch/verify_erdos404_candidate_prime_two_layers")
     parser.add_argument("--mixers", type=int, choices=range(2, 9), default=8)
     parser.add_argument("--parameter", type=int, default=1)
+    parser.add_argument("--certify-frequency", action="store_true",
+                        help="also bound individual frequencies with exact chirp convolution")
     parser.add_argument("--diagnostic", action="store_true", help="include an exploratory FFT sum")
     parser.add_argument("--require", action="store_true", help="reject an inconclusive bound")
     args = parser.parse_args()
@@ -229,7 +239,8 @@ def main():
         depth = args.case[-1]
         with subprocess.Popen([args.two_layers, f"--fourier-257-{depth}"],
                               stdout=subprocess.PIPE, text=True) as process:
-            passed = check_stream(process.stdout, args.mixers, args.diagnostic, False)
+            passed = check_stream(process.stdout, args.mixers, args.diagnostic,
+                                  False, args.certify_frequency)
             if process.wait():
                 raise RuntimeError("affine histogram extraction failed")
     else:
@@ -242,7 +253,7 @@ def main():
             with subprocess.Popen([args.histograms], stdin=raw, stdout=subprocess.PIPE,
                                   text=True) as process:
                 passed = check_stream(process.stdout, args.mixers, args.diagnostic,
-                                      args.mixers >= 3)
+                                      args.mixers >= 3, args.certify_frequency)
                 if process.wait():
                     raise RuntimeError("histogram extraction failed")
     if args.require and not passed:
