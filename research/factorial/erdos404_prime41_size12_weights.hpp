@@ -1,8 +1,13 @@
 #pragma once
 
+#include <algorithm>
 #include <array>
+#include <bit>
 #include <cstdint>
+#include <fstream>
 #include <stdexcept>
+#include <string>
+#include <vector>
 
 using Wide = unsigned __int128;
 using Word = std::uint64_t;
@@ -88,4 +93,41 @@ inline unsigned hex_digit(char input) {
         return 10 + input - 'a';
     }
     throw std::runtime_error("invalid hexadecimal mask");
+}
+
+inline std::vector<unsigned> affine_primary_sites(unsigned terms) {
+    std::array<bool, width> reserved{};
+    std::ifstream palette("research/factorial/erdos404_reusable_palettes.txt");
+    for (unsigned row = 0; row < p + lower; ++row) {
+        std::string hex;
+        if (!(palette >> hex) || hex.size() != 21) {
+            throw std::runtime_error("invalid palette input");
+        }
+        if (row < p) {
+            continue;
+        }
+        for (unsigned i = 0; i < hex.size(); ++i) {
+            unsigned bits = hex_digit(hex[hex.size() - 1 - i]);
+            while (bits) {
+                const unsigned offset = 4*i + std::countr_zero(bits);
+                if (offset >= 2*p) {
+                    throw std::runtime_error("palette enters final block");
+                }
+                reserved[terms - 3*p + offset] = true;
+                bits &= bits-1;
+            }
+        }
+    }
+
+    std::vector<unsigned> sites;
+    for (unsigned j = 0; j < terms-p; ++j) {
+        const auto anchor = std::find(anchor_offsets.begin(), anchor_offsets.end(), j%p);
+        if (!reserved[j] && anchor == anchor_offsets.end()) {
+            sites.push_back(j);
+        }
+    }
+    if (sites.size() != (p-anchor_offsets.size())*(terms/p-1)-57) {
+        throw std::runtime_error("unexpected free-site count");
+    }
+    return sites;
 }

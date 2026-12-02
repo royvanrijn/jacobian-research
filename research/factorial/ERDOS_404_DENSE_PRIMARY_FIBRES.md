@@ -372,6 +372,104 @@ precision. Inequality (2) still needs exponential decay in
 fixes the unit modulus and does not give a growing-conductor
 bound for these additive products.
 
+**Proposition (Truncated recurrences do not control the final conductor shells).**
+Put \(F=D+r\), \(h=\lceil\log_p(16W)\rceil\), and \(J=F-h\),
+and assume \(1<W<p^r\) and \(J\ge D+8\). Write \(e_j=v_p(w_j)\)
+for the valuation of the normalized factorial at site \(j\).
+Replace \(w_j\) by its least signed representative
+\(\widetilde w_j\) modulo \(p^{c_j}\), where
+\[
+                         c_j=\max(J,e_j+r-1).
+\]
+This preserves all weights modulo \(p^J\) and their first
+\(r-1\) unit digits. If \(m_j=N-W+j+1\), the difference
+\(\widetilde w_{j+1}-m_j\widetilde w_j\) vanishes modulo
+\(p^{c_{j+1}}\). Indeed \(v_p(m_j)=e_{j+1}-e_j\), so
+\(c_j+v_p(m_j)\ge c_{j+1}\) and the true recurrence
+transfers at that precision.
+
+Use the same binary choices and random partition on both
+sets of weights. The corresponding \(X=D_A+D_B\) and
+\(Y=D_A-D_B\) agree modulo \(p^J\). Conditioning on \(X,Y\)
+both zero modulo \(K\) consequently gives the same
+normalization and the same phase of \(X/K\) at every
+character of order dividing \(p^{J-(D+8)}\). Thus every
+normalized coefficient \(H(t)/H(0)\) up to this conductor
+is preserved for every split law.
+
+There are at most \(p\) sites of any valuation and at most
+35 primary sites, after the anchors. Summing
+\(|\widetilde w_j|<p^{c_j}/2\) gives the height bounds
+\[
+  \sum_{\text{all }j}|\widetilde w_j|
+             <\left(\frac1{32}+\frac{p}{2(p-1)}\right)Q
+             =\frac{87}{160}Q,\qquad
+  \sum_{\text{primary }j}|\widetilde w_j|<\frac{15}{32}Q.
+\]
+Here \(Wp^J\le Q/16\) and
+\(\sum_{e=0}^Dp^{e+r-1}<Q/(p-1)\).
+All subset sums of the signed weights lie in an interval
+whose length is at most their total absolute height, so
+even with all sites their support misses some class modulo \(Q\).
+For the primary alone let \(U\) denote its height and set
+\(B_0=1+\lfloor U/K\rfloor\). For any split and pair of
+lower classes the conditional sum is supported on at most
+\(B_0\) residues of the upper group. Because \(M\ge p\),
+\(B_0/M<15/32+1/M<1/2\). Parseval bounds the sum of the
+squared Fourier coefficients of each such convolution
+below by \(M/B_0>2\). Averaging over the squared class
+weights and the permitted splits gives
+\(\sum_t H(t)/H(0)>2\). The sufficient averaged spectral
+test also fails for these representatives.
+
+When \(D\le r\) and \(J\ge r\), the same example can
+preserve the affine dependence simultaneously at all
+boundaries. Write the actual weights as
+\(a_j+p^r u b_j\bmod Q\). At one chosen \(u_0\) take the
+signed representatives just described. Choose
+\(b'_j\equiv b_j\bmod p^{c_j-r}\) and put
+\(a'_j=\widetilde w_j(p^ru_0)-p^r u_0 b'_j\).
+Then \(a'_j\equiv a_j\bmod p^{c_j}\), and the primed
+affine weights agree with the actual weights modulo
+\(p^{c_j}\) at every \(u\). For \(d_j=-W+j+1\), the
+coefficient recurrences \(a_{j+1}=d_j a_j\) and
+\(b_{j+1}=a_j+d_j b_j\) transfer to the primed coefficients
+modulo \(p^{c_{j+1}}\) and \(p^{c_{j+1}-r}\), respectively.
+This follows from \(c_j+v_p(d_j)\ge c_{j+1}\) and
+\(v_p(d_j)<r\). The height obstruction holds at \(u_0\).
+For linear windows the displayed hypotheses hold eventually
+when \(D\le r\). This shows that the preserved low shell
+data, even with the mixed-precision affine recurrence,
+do not force the lifting inequality. The missing
+conductors occupy the final \(O(\log r)\) shells.
+
+The [exact replay](verify_erdos404_last_conductors.py)
+checks these congruences at depths \(12,20,40,80,160,320\).
+At \(N=p^{12}\) and \(W=451\) it also checks a legal
+primary mask with residue \(2{,}013{,}758\,p^{18}\) outside
+the entire signed representative interval modulo \(p^{22}\).
+The replay uses a single packed mask for that comparison.
+
+**Proposition (Parameter precision is local to the valuation layer).**
+At actual boundaries \(p^ru,p^rv\) with \(u\equiv v\bmod p^t\),
+let \(m_j=\max_{1\le i\le j}v_p(W-i)\) for \(j>0\). Ratios
+of the factor products give
+\[
+ \frac{F_j(p^ru)}{F_j(p^rv)}\equiv1\pmod{p^{r+t-m_j}} .
+\]
+Each individual ratio has this property because its
+denominator has valuation at most \(m_j<r\).
+In a Fourier phase of absolute conductor \(p^k\), the
+weight at valuation \(e_j\) therefore needs only
+\(\max(0,k-e_j-r+m_j)\) digits of \(u\). At full conductor
+the sites with \(D-e_j=O(1)\) need only \(O(\log r)\)
+parameter digits in a linear window. In a layer of
+valuation \(e\) with \(e+r+t\ge k\), the relative weights
+from its first site agree modulo \(p^{k-e}\), because
+all within-layer factors are units. Changing the boundary
+therefore rescales the frequency by one common unit
+for that layer. The unit may change across layers.
+
 **Proposition (Layerwise collision attribution and nonmonotone relative energy).**
 At any two fixed precisions, adding a block of independent
 choices multiplies the fine-to-coarse collision ratio by
@@ -596,7 +694,270 @@ for guard in 8 9; do
 done
 ~~~
 
+### Narrow windows and exact missing outputs
+
+**Proposition (A common guard confines boundary dependence to one digit).**
+Let \(r\ge9\), \(1\le D\le r\), and \(N=p^r(v+p^s t)\)
+with \(0\le s\le D-1\) and \(0\le v<p^s\).
+In one catalogue require the mask values at \(p^r v\) to share
+a class modulo \(p^{D+8}\), and their derivatives at zero to
+share a class modulo \(p^{D-1-s}\). After removing the common
+lower contribution, the evaluated upper values are
+\[
+       A+p^{r-9}tB\pmod{p^{r-8}}.                                \tag{3}
+\]
+All quadratic terms vanish modulo \(p^{D+r}\)
+since \(2r\ge D+r\). The difference from the base evaluation
+is \(p^{r+s}tP'_I(0)\). Subtracting a common derivative residue
+makes this a multiple of \(p^{r+D-1}\), which affects only
+the final digit after division by \(p^{D+8}\). The two class
+representatives can be any residues, since they contribute
+a common translate. Taking \(s=0\) treats all boundaries with
+41 parameter classes. Fixing a progression of \(s\) digits
+removes \(s\) derivative digits from the join.
+
+Write \(A=x+p^{r-9}y\). Each \(x\) is fixed across the
+progression and requires the same finite-field test on
+\((y,B)\in\mathbb F_p^2\). An individual catalogue fills its
+upper fibre at parameter \(t\) exactly when every row \(x\)
+attains all \(p\) values of \(y+tB\). Alternative catalogues
+may use different lower classes or overlapping sites. Take
+the union of the parameter sets they certify. Pooling
+normalized points in one catalogue requires common lower
+classes in the same normalization.
+
+**Proposition (Incidence and blocking bounds for a row).**
+Let a row contain \(n>0\) distinct pairs, and let \(n_b\) count
+the pairs with slope \(b\). Write \(c(t,z)\) for the number
+of pairs giving output \(z\) at parameter \(t\). The total
+incidence count is \(pn\). An ordered pair of distinct points
+with different slopes agrees at exactly one parameter, and
+one with equal slopes never agrees. Hence
+\[
+   \sum_{t,z}c(t,z)^2=pn+n^2-\sum_b n_b^2,\qquad
+   \sum_{t,z}\big(c(t,z)-n/p\big)^2=pn-\sum_b n_b^2.
+\]
+If \(h_x\) counts the missing pairs \((t,z)\) in this row and
+\(\sigma=\#\{b:n_b>0\}\), then
+\[
+ \max(0,p-1+\sigma-n)\ \le h_x\ \le
+ \min\!\left(p^2,\left\lfloor
+       \frac{p^2(pn-\sum_b n_b^2)}{n^2}\right\rfloor\right).
+\]
+The upper bound follows by charging \((n/p)^2\) per missing
+pair. For the lower bound add one point on each missing
+line \(y+tb=z\), and one in each missing column \(b=\text{constant}\).
+The result meets every line in the affine plane, so it has at
+least \(2p-1\) points by the plane case of the
+[Brouwer–Schrijver theorem](https://ir.cwi.nl/pub/9858).
+Its size is at most \(n+h_x+p-\sigma\).
+In particular a row containing exactly \(p\) points can only
+be complete when the points share one slope. At any depth,
+one complete catalogue has at least \(p^{r-8}\) distinct
+pairs, with additional pairs required in rows that use
+multiple slopes.
+
+**Proposition (Measured narrow-window affine searches).**
+At depth twelve, write \(W=mp<p^2\). The normalized weights
+have ordinary layers of valuations \(0,\ldots,D\), where
+\(D=m-1\). There are \(35D-57\) free sites after removing
+six anchors from each of the first \(D\) layers, the entire
+final layer and the fixed palette. These anchor and palette
+proofs transfer to this layout. Within each 41-site layer the
+ordinary residues modulo \(p\) use the same offsets. At the
+start of the last \(3p\) sites the normalization multiplier
+has valuation \(D-2\). Relative to it, the three terminal
+layers have the same polynomial weights as in the original
+palette proof, because their factorial indices are unchanged.
+
+The nominal surplus for the full joint target at \(s=0\) is
+\(35D-57-(2D+12)\log_2 p\). It compares the count of candidate
+masks with the joint modulus, before loss from requiring
+particular cuts at intermediate nodes.
+
+| \(W\) | \(D\) | Free sites | Constant guard | Derivative guard | Nominal surplus (bits) |
+|---:|---:|---:|---:|---:|---:|
+| 246 | 5 | 118 | 13 | 4 | 0.1 |
+| 287 | 6 | 153 | 14 | 5 | 24.4 |
+| 328 | 7 | 188 | 15 | 6 | 48.7 |
+| 451 | 10 | 293 | 18 | 9 | 121.6 |
+
+The derivative guard uses \(D-1\) digits and the slope uses
+one. Counting the derivative modulus through the guard alone
+would add \(\log_2 p\) to each surplus. That smaller modulus
+is appropriate for a fixed evaluated target.
+
+The [join planner](plan_erdos404_prime41_affine_catalogue.cpp)
+compares contiguous trees with separate constant and derivative
+cuts. It estimates the gain from shared lower cuts and the
+loss from additional root digits after removing the valuation
+offsets and their one-digit relation. The
+[generalized generator](generate_erdos404_prime41_size12_affine_catalogue.cpp)
+logs the observed matches and retained list sizes. The
+[witness replay](verify_erdos404_prime41_size12_affine_catalogue.py)
+constructs the factorial products at the base independently
+and checks every output against the packed mask.
+At width 328 and cap \(2^{24}\), the planner estimated
+5.10 zero-class matches and the replay retained five.
+One internal join had 134,217,728 matches and was capped
+at 16,777,216. The final right child was retained in full
+with 2,431,024 entries.
+
+| Plan | \(W\) | \(s\), base \(v\) | Cap per internal list | Retained root children | Distinct points |
+|:---|---:|:---:|---:|:---|---:|
+| w246 | 246 | 0, 0 | \(2^{24}\) | 1, 10 | 1 |
+| w287 | 287 | 0, 0 | \(2^{25}\) | 33,554,432, 33,554,432 | 2 |
+| w287-large | 287 | 0, 0 | \(2^{27}\) | 134,217,728, 99,611,987 | 36 |
+| w287-progress | 287 | 1, 1 | \(2^{25}\) | 33,554,432, 33,554,432 | 142 |
+| w328 | 328 | 0, 0 | \(2^{24}\) | 16,777,216, 2,431,024 | 5 |
+| w328-large | 328 | 0, 0 | \(2^{26}\) | 12,399,794, 36,388,275 | 59 |
+| w328-progress | 328 | 1, 1 | \(2^{24}\) | 16,777,216, 2,430,068 | 224 |
+| W451, guard 9 | 451 | 0, 0 | \(2^{23}\) | 8,388,608, 8,388,608 | 7 |
+
+The width-246 planner found no tree with a nonnegative estimate
+at this cap. The retained w246 input is a baseline that
+emits the empty mask. At the other widths, larger caps and
+progression guards increase output, but the measured zero-class
+runs have one distinct row per point. Each point certifies
+41 triples \((x,t,z)\) out of \(p^5=115{,}856{,}201\)
+and neither a complete row nor a complete parameter.
+
+Nonzero classes give a second way to reuse these lists.
+In w328 at cap \(2^{24}\), the constant class
+\(1254958767016066903639139\bmod p^{15}\) with derivative class
+zero has 18 distinct points. For w287 with the progression
+guard \(p^4\), weakening the right child's derivative cut to
+\(p^3\) permits the two nonzero choices \(p^6\bmod p^{14}\)
+and \(p^3\bmod p^4\). That run yields two points in distinct
+rows.
+
+The [row checker](check_erdos404_affine_rows.py) computes
+41 bitsets per occupied row and exports exact targets
+\((x,t,z)\) starting with the rows with fewest holes. A targeted
+join includes \(x\) in the root constant key, adding three
+digits only at that root. It tests \(z=y+tB\bmod p\) before
+reconstructing a witness. In w287 on \(u=1+pt\) the target
+\((931,1,6)\) yields the unique pair \((y,B)=(14,33)\) in
+that row of the cap-\(2^{23}\) run. A 328-term target on the
+two nonzero lower classes \(5054221827282025682144\bmod p^{15}\)
+and \(3012261226\bmod p^6\) gives two pairs in row \(40562\):
+\((14,9)\) and \((37,9)\). These certify two outputs for
+every parameter in the row. The enlarged samples certify
+no additional complete parameter classes.
+
+The join method follows [Wagner's list tree](https://people.eecs.berkeley.edu/~daw/papers/genbday.html).
+Its random-list complexity model does not give a lower bound
+on the number of matches among these deterministic factorial
+masks. The disparity between nominal surplus and measured
+root counts comes after enforcing internal joins and retaining
+bounded lists. It gives no bound on the unsearched masks
+in the same widths.
+
+Replay using GCC 13.3.0. The narrow inputs and options are in
+[the test plans](erdos404_prime41_size12_narrow_affine_plans.txt).
+The packed mask lengths depend on width. For example, to replay
+the progression result in the 328-term window and produce
+its first 20 missing triples, run:
+
+~~~sh
+mkdir -p .scratch
+g++ -std=c++20 -O3 -march=native -Wall -Wextra \
+  research/factorial/generate_erdos404_prime41_size12_affine_catalogue.cpp \
+  -o .scratch/generate_narrow_affine
+awk '$1=="plan" {take=($2=="w328-progress"); next} take && NF==6' \
+  research/factorial/erdos404_prime41_size12_narrow_affine_plans.txt > .scratch/narrow.plan
+.scratch/generate_narrow_affine .scratch/narrow.plan 24 40412802 .scratch/narrow.masks \
+  --width 328 --parameter-digits 1 --parameter-origin 1 > .scratch/narrow.pairs
+python3 research/factorial/verify_erdos404_prime41_size12_affine_catalogue.py \
+  .scratch/narrow.pairs .scratch/narrow.masks 5 --width 328 --parameter-digits 1 --parameter-origin 1
+python3 research/factorial/check_erdos404_affine_rows.py --self-test --catalogue .scratch/narrow.pairs \
+  --targets .scratch/narrow_targets.csv --limit 20
+~~~
+
 ## Uniform secondary switches
+
+**Proposition (Fixed top-digit switches in the 287- and 328-term windows).**
+For every positive \(N=p^{12}u\), two fixed masks on the
+287-term primary sites give difference \(24p^{17}\bmod p^{18}\).
+Two fixed masks on the 328-term primary sites give difference
+\(23p^{18}\bmod p^{19}\). These are uniform switches of
+valuation \(J_p(N-1)+11\) in factorial units. Removing the
+common intersection of each pair leaves footprints of 81
+and 104 sites, respectively.
+
+The [exact replay](verify_erdos404_prime41_size12_narrow_switch.py)
+evaluates each signed difference at \(0\) and \(p^{12}\).
+The result is the same at both evaluations, and the difference
+as a function of \(u\) is affine at these precisions. The
+328-term pair comes from the targeted row above. The
+287-term pair comes from a wider collection in the weak
+guard \(p^2\) for the derivative. The cap-\(2^{27}\) join
+retained 21,698,316 and 111,761,982 entries in the two
+root lists and emitted 512,157 masks. Among these masks,
+the pair agrees modulo
+\(p^{17}\) in the constant and modulo \(p^6\) in the
+derivative. Matching the derivative after collecting points
+at a weak guard can recover such pairs. At general \(D\le r\),
+this test uses equality modulo \(p^{D+r-1}\) and \(p^D\)
+in the constant and derivative, respectively, and inequality
+in the final constant digit.
+
+**Proposition (A top-digit switch removes adjacent-hole pairs).**
+Suppose one fixed lower-class primary catalogue is disjoint
+from a binary switch whose difference in the upper group is
+\(p^{r-9}\delta\) with \(\delta\ne0\bmod p\). For any
+parameter, write \(H_x\subseteq\mathbb F_p\) for the missing
+digits of row \(x\) of the primary catalogue. The sum of
+the catalogue with the two switch options covers the entire
+upper group exactly when
+\[
+                         H_x\cap(H_x+\delta)=\varnothing
+              \quad\text{for every }x .
+\]
+After removing the common shift of the switch, the row
+support is its original support united with its translate
+by \(\delta\), so the missing set is the stated intersection.
+It can be empty even when a row misses up to 20 digits,
+since a set with no consecutive positions around the
+41-cycle has size at most 20. Thus a primary complemented
+by this switch still needs at least 21 outputs per row.
+The criterion requires disjoint sites. The existing late
+451-term catalogue overlaps the new terminal switches.
+
+**Proposition (An adaptive top-digit switch in the 287-term window).**
+For every positive \(N=p^{12}u\), two masks from a fixed
+five-mask repertoire on the 287-term primary sites agree
+modulo \(p^{17}\) and differ modulo \(p^{18}\). The pair and
+its common residue may depend on \(u\). In factorial units
+the difference has valuation \(J_p(N-1)+11\), since the
+valuation span of the window is six.
+
+The [five-mask replay](verify_erdos404_prime41_size12_narrow_switch.py)
+evaluates the coefficient of \(u\) by differencing direct
+factorial evaluations at \(0\) and \(p^{12}\). These coefficients
+are multiples of \(p^{16}\) for all five masks, and the affine
+evaluation is exact modulo \(p^{18}\). The first two masks
+have difference \(p^{17}(2-11u)\bmod p^{18}\), giving the
+switch except at \(u\equiv30\bmod p\). Write \(u=30+pt\) in
+that progression. The last three masks agree through the
+17-digit cutoff and have final digits
+\[
+                5+9t,\qquad 12+15t,\qquad 40+11t\pmod p.
+\]
+The pairwise crossing parameters are \(33,3,7\), so at
+least two values differ at every \(t\). This includes
+boundaries divisible by higher powers of \(p\) in the
+first branch. The replay checks every class modulo \(p^2\)
+and all five masks avoid the anchors and permanent palette.
+
+Subtracting the common intersection of masks in each branch
+preserves the differences. The resulting two- and three-mask
+branches use 83 and 105 sites, respectively, and their union
+uses 137. This produces a switch for the final digit, whose
+placement must still be made disjoint from a sufficiently
+dense primary catalogue for a lift. The existing late
+catalogue occupies the same primary sites in this terminal
+window.
 
 **Proposition (A quadratic test for a uniform binary switch).**
 In the 738-term window let \(N=p^{12}u\). Write the signed

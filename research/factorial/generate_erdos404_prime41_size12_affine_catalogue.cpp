@@ -12,14 +12,11 @@
 #include <vector>
 
 namespace {
-constexpr unsigned catalogue_width = 11 * p;
-constexpr unsigned count_free = 35*(catalogue_width/p-1)-57;
-constexpr unsigned constant_cut = catalogue_width/p + 7;
 constexpr Word index_bits = 28;
 constexpr Word index_mask = (Word(1) << index_bits) - 1;
 constexpr Word high_flag = Word(1) << 63;
 constexpr auto powp = [] {
-    std::array<Wide, 21> values{1};
+    std::array<Wide, 24> values{1};
     for (unsigned j = 1; j < values.size(); ++j) values[j] = p * values[j-1];
     return values;
 }();
@@ -56,12 +53,31 @@ struct Plan {
     int left, right;
 };
 
+struct Catalogue {
+    unsigned terms = 11*p;
+    Wide constant_class = 0;
+    Wide derivative_class = 0;
+    Wide origin = 0;
+    unsigned parameter_digits = 0;
+    int row = -1;
+    int parameter = -1;
+    unsigned digit = 0;
+
+    unsigned depth() const { return terms/p - 1; }
+    unsigned count() const { return 35*depth() - 57; }
+    unsigned a_cut() const { return depth() + 8; }
+    unsigned b_cut() const { return depth() - std::min(depth(), 4+parameter_digits); }
+    unsigned slope_guard() const { return depth()-1-parameter_digits; }
+    unsigned slope_scale() const { return 4+parameter_digits-std::min(depth(), 4+parameter_digits); }
+};
+
 // Require children to precede a parent and to partition its interval.
-void verify_plan(const std::vector<Plan>& plan) {
+void verify_plan(const std::vector<Plan>& plan, const Catalogue& catalogue) {
     if (plan.empty()) throw std::runtime_error("empty join plan");
     for (unsigned i = 0; i < plan.size(); ++i) {
         const auto& node = plan[i];
-        if (node.first >= node.last || node.last > count_free || node.a > constant_cut || node.b > 9) {
+        if (node.first >= node.last || node.last > catalogue.count() ||
+            node.a > catalogue.a_cut() || node.b >= catalogue.depth()) {
             throw std::runtime_error("invalid join plan range or cut");
         }
         if (node.left == -1 && node.right == -1) {
@@ -79,8 +95,12 @@ void verify_plan(const std::vector<Plan>& plan) {
         }
     }
     const auto& root = plan.back();
-    if (root.first != 0 || root.last != count_free || root.a != constant_cut ||
-        root.b < 6 || root.left < 0) throw std::runtime_error("invalid root cuts");
+    if (root.first != 0 || root.last != catalogue.count() || root.a != catalogue.a_cut() ||
+        root.b < catalogue.b_cut() || root.left < 0) throw std::runtime_error("invalid root cuts");
+    if (catalogue.constant_class >= powp[root.a] || catalogue.derivative_class >= powp[root.b])
+        throw std::runtime_error("lower class must be a canonical residue");
+    if (catalogue.parameter >= 0 && root.b < catalogue.slope_guard())
+        throw std::runtime_error("targeting an output requires the final-digit derivative guard");
 }
 
 struct Node {
@@ -90,33 +110,8 @@ struct Node {
     std::unique_ptr<Node> left, right;
 };
 
-std::vector<unsigned> free_offsets() {
-    std::array<bool, width> reserved{};
-    for (unsigned i = 0; i < catalogue_width-p; ++i) {
-        reserved[i] = std::find(anchor_offsets.begin(), anchor_offsets.end(), i%p) != anchor_offsets.end();
-    }
-    std::ifstream palette("research/factorial/erdos404_reusable_palettes.txt");
-    for (unsigned row = 0; row < p+lower; ++row) {
-        std::string hex;
-        if (!(palette >> hex) || hex.size() != 21) throw std::runtime_error("bad palette");
-        if (row < p) continue;
-        for (unsigned j = 0; j < 21; ++j) {
-            unsigned bits = hex_digit(hex[20-j]);
-            while (bits) {
-                unsigned k = 4*j + std::countr_zero(bits);
-                if (k >= 2*p) throw std::runtime_error("palette enters final block");
-                reserved[catalogue_width-3*p+k] = true;
-                bits &= bits-1;
-            }
-        }
-    }
-    std::vector<unsigned> out;
-    for (unsigned i = 0; i < catalogue_width-p; ++i) if (!reserved[i]) out.push_back(i);
-    if (out.size() != count_free) throw std::runtime_error("wrong number of sites");
-    return out;
-}
-
-std::array<Dual,width> weights_at_zero() {
+std::array<Dual,width> weights_at_base(const Catalogue& catalogue) {
+    const unsigned catalogue_width=catalogue.terms;
     std::array<Dual,width> output{};
     output[0] = Dual::pack({1,0},0);
     for (unsigned i = 1; i < catalogue_width; ++i) {
@@ -127,6 +122,15 @@ std::array<Dual,width> weights_at_zero() {
         auto b = (powp[12] + a_mod_b - previous.derivative()*k % powp[12]) % powp[12];
         a = Dual::pack(a,0).negative().constant();
         output[i] = Dual::pack(a,b);
+    }
+    // At N=p^12(origin+p^s t) the affine part is exact in these windows.
+    // The base shift is a multiple of p^12, so the low valuation bounds used
+    // when building a join key still hold.
+    const Wide base=powp[catalogue.depth()];
+    for (unsigned i=0;i<catalogue_width;++i) {
+        const Wide shift=powp[12]*(catalogue.origin*(output[i].derivative()%base)%base);
+        const Residue constant_shift{shift%low_cutoff,Word(shift/low_cutoff)};
+        output[i]=Dual::pack(output[i].constant()+constant_shift,output[i].derivative());
     }
     return output;
 }
@@ -170,7 +174,8 @@ struct Join {
     std::vector<Group> groups;
     Word total=0;
 
-    Join(const Node& l,const Node& r,const Plan& out,const std::vector<unsigned>& free)
+    Join(const Node& l,const Node& r,const Plan& out,const std::vector<unsigned>& free,
+         Wide target_a=0,Wide target_b=0)
         :left(l),right(r) {
         const auto order=[&](const Plan& node) {
             const unsigned v=free[node.first]/p;
@@ -179,17 +184,23 @@ struct Join {
         auto [la,lb]=order(l.spec);
         auto [ra,rb]=order(r.spec);
         auto a0=std::min({la,ra,out.a}), b0=std::min({lb,rb,out.b});
-        if (out.a - a0 > 11 || out.b - b0 > 11)
+        if (out.a - a0 + out.b - b0 > 18)
             throw std::runtime_error("join key exceeds supported digits");
-        Word ma=powp[out.a-a0], mb=powp[out.b-b0];
+        if (target_a%powp[a0] || target_b%powp[b0]) return;
+        const Wide ma=powp[out.a-a0], mb=powp[out.b-b0];
+        target_a/=powp[a0];
+        target_b/=powp[b0];
         auto build=[&](const Node& n,bool invert) {
             std::vector<Wide> array;
             array.reserve(n.values.size());
             for (unsigned i=0;i<n.values.size();++i) {
                 const auto& value=n.values[i];
-                Word a=a_mod(value,out.a)/powp[a0];
-                Word b=(value.derivative()%powp[out.b])/powp[b0];
-                if (invert) { if (a) a=ma-a; if (b) b=mb-b; }
+                Wide a=a_mod(value,out.a)/powp[a0];
+                Wide b=(value.derivative()%powp[out.b])/powp[b0];
+                if (invert) {
+                    a=(a<=target_a ? target_a : target_a+ma)-a;
+                    b=(b<=target_b ? target_b : target_b+mb)-b;
+                }
                 array.push_back(((Wide(a)*mb+b)<<index_bits)|i);
             }
             std::sort(array.begin(),array.end());
@@ -268,7 +279,7 @@ std::unique_ptr<Node> make_node(unsigned id,const std::vector<Plan>& plan,const 
     return node;
 }
 
-using Mask = std::array<unsigned char,(count_free+7)/8>;
+using Mask = std::vector<unsigned char>;
 
 void trace(const Node& node,unsigned index,const std::array<Dual,width>& weights,
            const std::vector<unsigned>& shuffled,const std::array<unsigned,width>& labels,
@@ -288,24 +299,67 @@ void trace(const Node& node,unsigned index,const std::array<Dual,width>& weights
         trace(*node.right,code>>32,weights,shuffled,labels,mask,value);
     }
 }
+
+Wide decimal(const std::string& value) {
+    Wide result=0;
+    for (const char digit : value) {
+        if (digit<'0' || digit>'9' || result>(~Wide(0)-(digit-'0'))/10)
+            throw std::runtime_error("invalid unsigned decimal argument");
+        result=10*result+(digit-'0');
+    }
+    if (value.empty()) throw std::runtime_error("missing decimal argument");
+    return result;
+}
+
+unsigned bounded(const std::string& value, unsigned limit) {
+    const auto number=decimal(value);
+    if (number>=limit) throw std::runtime_error("argument is out of range");
+    return number;
+}
 }
 
 int main(int argc,char** argv) {
     try {
-        if (argc<4 || argc>5) throw std::runtime_error("pass plan file, cap exponent, seed, optional mask file");
+        if (argc<4) throw std::runtime_error("pass plan file, cap exponent, seed, optional mask file and options");
+        Catalogue catalogue;
+        std::string mask_path;
+        int arg=4;
+        if (arg<argc && std::string(argv[arg]).find("--")!=0) mask_path=argv[arg++];
+        const auto next=[&]() {
+            if (arg==argc) throw std::runtime_error("missing option value");
+            return std::string(argv[arg++]);
+        };
+        while (arg<argc) {
+            const auto option=next();
+            if (option=="--width") catalogue.terms=bounded(next(),width+1);
+            else if (option=="--constant-class") catalogue.constant_class=decimal(next());
+            else if (option=="--derivative-class") catalogue.derivative_class=decimal(next());
+            else if (option=="--parameter-origin") catalogue.origin=decimal(next());
+            else if (option=="--parameter-digits") catalogue.parameter_digits=bounded(next(),11);
+            else if (option=="--target-row") catalogue.row=bounded(next(),powp[3]);
+            else if (option=="--target-output") {
+                catalogue.parameter=bounded(next(),p);
+                catalogue.digit=bounded(next(),p);
+            } else throw std::runtime_error("unknown option: "+option);
+        }
+        if (catalogue.terms%p || catalogue.terms<6*p || catalogue.terms>11*p)
+            throw std::runtime_error("width must be 41 times an integer from 6 to 11");
+        if (catalogue.parameter_digits>=catalogue.depth() || catalogue.origin>=powp[catalogue.parameter_digits])
+            throw std::runtime_error("parameter origin must belong to the specified progression period");
+        if (catalogue.parameter>=0 && catalogue.row<0)
+            throw std::runtime_error("target an output in a specified row");
         std::ifstream in(argv[1]);
         std::vector<Plan> plan;
         Plan n;
         while (in>>n.first>>n.last>>n.a>>n.b>>n.left>>n.right) plan.push_back(n);
         if (!in.eof()) throw std::runtime_error("bad plan");
-        verify_plan(plan);
-        unsigned capbits=std::stoul(argv[2]);
-        if (capbits>=index_bits) throw std::runtime_error("cap too high");
+        verify_plan(plan,catalogue);
+        unsigned capbits=bounded(argv[2],index_bits);
         unsigned cap=1U<<capbits;
-        auto sites=free_offsets();
+        auto sites=affine_primary_sites(catalogue.terms);
         std::array<unsigned,width> labels{};
         for (unsigned j=0;j<sites.size();++j) labels[sites[j]]=j;
-        auto weights=weights_at_zero();
+        auto weights=weights_at_base(catalogue);
         std::mt19937_64 rng(std::stoull(argv[3]));
         for (auto lo=sites.begin();lo!=sites.end();) {
             auto hi=lo+1;
@@ -313,26 +367,32 @@ int main(int argc,char** argv) {
             std::shuffle(lo,hi,rng);
             lo=hi;
         }
-        const auto root=plan.back();
+        auto root=plan.back();
         auto left=make_node(root.left,plan,weights,sites,cap,rng);
         auto right=make_node(root.right,plan,weights,sites,cap,rng);
-        Join join(*left,*right,root,sites);
+        const Wide target_a=catalogue.constant_class+
+            (catalogue.row<0 ? 0 : Wide(catalogue.row)*powp[root.a]);
+        if (catalogue.row>=0) root.a+=3;
+        Join join(*left,*right,root,sites,target_a,catalogue.derivative_class);
         std::cerr << "root " << join.total << " matches\n";
         std::ofstream masks;
-        if (argc==5) {
-            masks.open(argv[4],std::ios::binary);
+        if (!mask_path.empty()) {
+            masks.open(mask_path,std::ios::binary);
             if (!masks) throw std::runtime_error("cannot open mask file");
         }
         std::ios::sync_with_stdio(false);
         join.choose(join.total,rng,[&](unsigned i,unsigned j) {
             const auto pair=left->values[i]+right->values[j];
-            if (!valid(pair,root)) throw std::runtime_error("invalid root match");
-            const auto a=pair.constant();
-            const Word high_divisor=powp[constant_cut-18];
-            if (a.low!=0 || a.high%high_divisor!=0 || root.a!=constant_cut)
-                throw std::runtime_error("incorrect root constant");
-            if (argc==5) {
-                Mask mask{};
+            if (a_mod(pair,root.a)!=target_a ||
+                pair.derivative()%powp[root.b]!=catalogue.derivative_class)
+                throw std::runtime_error("invalid root match");
+            const unsigned x=(a_mod(pair,catalogue.depth()+12)-catalogue.constant_class)/powp[catalogue.a_cut()];
+            const Wide derivative=pair.derivative()%powp[catalogue.depth()]-catalogue.derivative_class;
+            const unsigned y=(derivative/powp[catalogue.b_cut()]*powp[catalogue.slope_scale()])%upper;
+            if (catalogue.parameter>=0 && (x/powp[3]+catalogue.parameter*(y/powp[3]))%p!=catalogue.digit)
+                return;
+            if (!mask_path.empty()) {
+                Mask mask((catalogue.count()+7)/8);
                 Dual reconstructed;
                 trace(*left,i,weights,sites,labels,mask,reconstructed);
                 trace(*right,j,weights,sites,labels,mask,reconstructed);
@@ -340,11 +400,10 @@ int main(int argc,char** argv) {
                     throw std::runtime_error("joint mask reconstruction mismatch");
                 masks.write(reinterpret_cast<const char*>(mask.data()),mask.size());
             }
-            unsigned x=a.high/high_divisor%upper, y=(pair.derivative()/powp[constant_cut-12])%upper;
             std::cout.write(reinterpret_cast<const char*>(&x),sizeof(x));
             std::cout.write(reinterpret_cast<const char*>(&y),sizeof(y));
         });
-        if (!std::cout || (argc==5 && !masks)) throw std::runtime_error("failed to write catalogue");
+        if (!std::cout || (!mask_path.empty() && !masks)) throw std::runtime_error("failed to write catalogue");
     } catch (const std::exception& e) {
         std::cerr << e.what() << '\n';
         return 1;
