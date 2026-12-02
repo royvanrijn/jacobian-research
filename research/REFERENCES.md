@@ -4,7 +4,7 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2066 cited resources; 627 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2067 cited resources; 627 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
@@ -319,6 +319,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [A generalization of a third irreducibility theorem of I. Schur](https://www.impan.pl/shop/publication/transaction/download/product/83056) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; EXT-ALLEN-FILASETA-EVEN-HERMITE-IRREDUCIBILITY, FACTORIAL-MULTIVARIATE-FIXED-TERMINAL-HERMITE-SEPARATION, FACTORIAL-MULTIVARIATE-FIXED-TERMINAL-SMALL-CURVATURE |
 | [A generalization of an irreducibility theorem of I. Schur](https://people.math.sc.edu/filaseta/papers/schurpaper.pdf) | paper | source_read | [factorial/image-rigidity/sources/filaseta-schur-generalization-author.pdf](factorial/image-rigidity/sources/filaseta-schur-generalization-author.pdf) :: Theorem 1; supplied deduction through PDF page 7 | 1 uses; EXT-SCHUR-TRUNCATED-EXPONENTIAL-IRREDUCIBILITY, FACTORIAL-INDEPENDENT-AFFINE-POWERS-STRONG-FACTORIAL, IAP-PAIRWISE-TRUNCATED-EXPONENTIAL-COPRIMALITY |
 | [A generalization of the Subspace Theorem with polynomials of higher degree](https://arxiv.org/pdf/math/0408381) | paper | source_read | [arithmetic/sources/evertse-ferretti-projective-subspace-0408381v1.pdf](arithmetic/sources/evertse-ferretti-projective-subspace-0408381v1.pdf) :: Equation (1.1) for n=1 and §1.4, normalized absolute values and logarithmic height | 6 uses; ARITH-ABC-SPLIT-QUARTIC-FIXED-ORDER-ROOT-EXCESS, EXT-ARITH-PROJECTIVE-DIMENSION-ONE-SUBSPACE-THEOREM, FACTORIAL-MULTIVARIATE-EVALUATED-FACTOR-NORM-HEIGHT, FACTORIAL-MULTIVARIATE-FIXED-FIELD-TRACE-ORBIT-HEIGHT, FACTORIAL-MULTIVARIATE-MOVING-PRIME-TRACE-PROJECTION, FACTORIAL-MULTIVARIATE-TRACE-HERMITE-JET-HEIGHT, FACTORIAL-MULTIVARIATE-TRANSVERSE-QUADRATIC-DIRECTIONAL-HEIGHT |
+| [A Generalized Birthday Problem](https://people.eecs.berkeley.edu/~daw/papers/genbday.html) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CERT-FACT-ERDOS404-PRIME41-AFFINE-SIZE-EIGHT |
 | [A geometric approach to large class groups: a survey](https://arxiv.org/pdf/1803.05800) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-PRIME-PROGRESSION-COHERENT-NORMS-AND-INDEPENDENT-CLASSES |
 | [A Goldbach theorem for the Liouville function: Two commuting symmetries and a descent](https://ggeta.com/papers/liouville-goldbach-gpt6-astra.pdf) | preprint | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [A heuristic for ray class groups of quadratic number fields](https://arxiv.org/html/2509.20185v1#S2.SS1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-ORDINARY-ARAKELOV-RAY-NORM-ABSOLUTE-RESIDUE-LIST-HALF-PRICE |

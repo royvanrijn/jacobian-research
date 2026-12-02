@@ -577,8 +577,65 @@ have the same weights modulo \(41^6\) as the certified block before
 \(41^6\). The earlier factorials already cover all residues modulo
 \(41^{J(N-41)}\). Adding the final block therefore gives full coverage
 modulo \(41^{199623130726}\), so \(f(1,41)\ge199623130726\).
-This uses the existing sixth-power certificate. The last two digits of
-the first size-eight jump and the uniform extension remain open.
+This uses the existing sixth-power certificate.
+
+**Theorem (Uniform eight-digit lift at prime 41).**
+Let \(p=41\) and \(p^8\mid N\) with \(N\ge p^8\). The subset sums of
+the weights \(i!/(N-3p)!\), for \(N-3p\le i<N\), cover every residue
+modulo \(p^{10}\). In particular all size-eight jumps lift, and
+\(f(1,41)\ge8\,184\,548\,359\,848\).
+
+Set \(A=N-3p\), \(C=N-p\). The multiples \(N-2p,N-p\) each have
+valuation one, so \(J(C)-J(A)=2\) and \(J(C)=J(N-1)\). For a set \(I\)
+of offsets in \([0,2p)\), define its normalized sum as the value at
+\(N\) of the integer polynomial
+\[
+       P_I(X)=\sum_{j\in I}\prod_{i=1}^{j}(X-3p+i).
+\]
+Reserve the six offsets \(0,2,3,4,5,10\) in each of the first two
+\(p\)-term layers, relative to its start. The verifier checks that the
+reserved subsets in layer \(\ell\in\{0,1\}\) cover all residues modulo
+\(p\) after division by \(p^\ell\). These checks at \(X=0\) transfer
+to \(N\) because each polynomial is integral and \(p^8\mid N\).
+Choose among the reserved terms to set the first two digits. The
+last layer \([C,N)\), whose weights normalized by \(C!\) are covered by
+the sixth-power certificate, can then set the next six digits. Its
+contribution in units of \(A!\) is scaled by \(p^2\) times a unit.
+
+For the remaining two digits, the retained masks specify \(13\,426\)
+subsets \(I\) of the unreserved terms in \([A,C)\). Every mask has
+\(P_I(0)\equiv0\pmod{p^8}\). At \(N=p^8 u\), reduction modulo
+\(p^{10}\) leaves only the constant and linear terms, so its upper
+residue after division by \(p^8\) is
+\[
+                        P_I(0)/p^8+uP_I'(0)\pmod{p^2}.
+\]
+The [verifier](verify_erdos404_prime41_size8.py) groups the intercepts
+by slope and checks that these lines cover every upper residue for
+each of the \(p^2\) values of \(u\bmod p^2\), including the multiples
+of \(p\). This step preserves the first eight digits. The three groups
+of choices are disjoint, which proves the local claim.
+
+The [certificate](erdos404_prime41_size8_witnesses.txt) lists one
+82-bit mask per line in sorted hexadecimal, with the low bit at
+offset zero. The search used four groups of unreserved terms, listing
+each group's subset sums. It matched two pair sums with opposite
+residues modulo \(p^3\), then joined the pairs modulo \(p^8\) and kept
+masks that supplied new points \((u,P_I(p^8u)/p^8\bmod p^2)\).
+This adapts [Wagner's list-merging algorithm](https://people.eecs.berkeley.edu/~daw/papers/genbday.html).
+Replay checks the masks directly and uses no distribution assumption
+on the lists. From the repository root run
+
+~~~sh
+python3 research/factorial/verify_erdos404_prime41_size8.py
+~~~
+
+The all-boundary induction now reaches \(N=p^9-p\) at precision
+\(J(p^9-p)=\sum_{i=1}^{8}p^i-8=8\,184\,548\,359\,840\).
+At \(N=p^9\), use the same local cover with \(u\equiv0\pmod{p}\)
+to add eight digits, reaching \(J(p^9)-1\). Selecting residue
+\(-1\) and putting back \(1!\) proves the stated bound. One further
+digit is needed at \(p^9\).
 
 ## Variable-width switches and the cancellation target
 
@@ -740,6 +797,34 @@ Fourier transform is a phase times the product of the switch factors
 each switch. The missing step is a lower bound for the overlap in a
 common fibre at growing \(r\). A large fibre selected by averaging
 or coverage of the lower digits alone does not give that bound.
+
+### Affine reduction for growing windows
+
+Let \(v_p(N)=r\), \(A=N-W>0\), and
+\(D=J_p(N-1)-J_p(A)=J_p(W-1)\) with \(W\le p^r\).
+Suppose \(D\le r\) and choose \(s\ge0\) with \(D+s\le r\).
+For a subset of offsets \(I\subseteq[0,W)\) use the normalized
+polynomial \(P_I(X)=\sum_{j\in I}\prod_{i=1}^j(X-W+i)\). The
+target modulus after division by \(A!\) is \(p^{D+r}\). Since
+\(p^{2r}\) divides \(N^2\), the weights depend at this precision
+only on their constants and first derivatives at zero.
+
+Suppose one set of indices covers modulo \(p^{D+s}\), and a disjoint
+family of alternatives \(I\) satisfies
+\(P_I(0)\equiv b\pmod{p^{D+s}}\) with common representative \(b\).
+These alternatives all preserve the same low residue at \(N=p^r u\).
+To correct a fixed target, choose the first set to match its low
+residue after subtracting \(b\). The required upper residue must then
+be in the affine image
+\[
+ \left\{\frac{P_I(0)-b}{p^{D+s}}+u p^{r-D-s} P_I'(0)
+                          \pmod{p^{r-s}}: I\right\}.
+\]
+The size-eight certificate uses \(D=2,s=6,b=0\) and proves full
+coverage of this image. At a growing jump, this reformulation removes
+the higher Taylor coefficients for linear lookback with \(D\le r-s\).
+The unresolved step is to force the needed upper value using the
+actual attainable constants and slopes at unbounded precision.
 
 ## A long finite dyadic carry
 
