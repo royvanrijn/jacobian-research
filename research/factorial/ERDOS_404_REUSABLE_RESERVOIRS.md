@@ -689,3 +689,7 @@ set -o pipefail
   40412002 40412003 40412004 40412005 40412006 \
   | .scratch/verify_size12_fibre research/factorial/erdos404_reusable_palettes.txt
 ~~~
+
+The [dense-fibre construction](ERDOS_404_DENSE_PRIMARY_FIBRES.md)
+gives a separate disjoint two-family calibration and permanent
+lifts on two depth-twelve boundary progressions.
