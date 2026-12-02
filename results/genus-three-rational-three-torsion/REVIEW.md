@@ -69,7 +69,7 @@ The preceding `01_pdf_only_review.md` was written before opening manuscript sour
 | `verify_construction.py` | `dd3d7081ef67dd6a096c21ba6e5b8bc98b9909a72f2ee57ce1b0863ad538f9e6` |
 | `verify_arithmetic.py` | `915477535f6920aee9c19d16badbd75311a492936e5361722f14934a43ceaef3` |
 
-The current metadata records a pending Hexagon submission, contributor-reported under-review status and reserved identifier `hexagon:2611.01278v1`; it does not record a published deposit. No `published/` directory exists in this paper directory. This audit establishes neither submission nor publication independently. No paper source, PDF, bundle, canonical note, status DAG, navigation or existing verification file was edited.
+At the time of this audit, the metadata recorded a contributor-reported pending Hexagon submission under `hexagon:2611.01278v1`. See the [deposited edition](published/) for the subsequently verified public record. No paper source, PDF, bundle, canonical note, status DAG, navigation or existing verification file was edited.
 
 ## Verdict and revision requests
 

@@ -6,7 +6,7 @@
   },
   "summary": "For each fixed number of cells, proves a Gaussian noise stability deficit bounded below by a constant times correlation times squared label distance to the simplex orbit, on a dimension-independent qualitative interval.",
   "published": false,
-  "status": "submission-pending",
+  "status": "ready-for-review",
   "source": "main.tex",
   "pdf": "plurality-small-positive-correlations.pdf",
   "source_archive": "source.zip",
@@ -35,12 +35,17 @@
   "formal_verification": false,
   "external_review": false,
   "submitted": true,
-  "hexagon_metadata": "hexagon-metadata.json",
   "submission": {
     "venue": "Hexagon",
-    "reserved_identifier": "hexagon:2611.01281v1",
-    "status": "under-review",
-    "updated_on": "2026-11-28",
-    "status_source": "Contributor-reported Hexagon dashboard"
-  }
+    "identifier": "hexagon:2611.01281v1",
+    "status": "published",
+    "url": "https://hexagonmath.org/2611.01281v1",
+    "publication_date": "2026-11-29",
+    "public_record_verified": true,
+    "verified_on": "2026-12-02"
+  },
+  "hexagon_submission_snapshot": "hexagon-metadata.json",
+  "hexagon": "https://hexagonmath.org/2611.01281v1",
+  "published_edition": "published/",
+  "publication_record_checked": "2026-12-02"
 }

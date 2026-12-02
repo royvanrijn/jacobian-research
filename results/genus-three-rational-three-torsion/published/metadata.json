@@ -1,0 +1,35 @@
+{
+  "title": "A genus-three hyperelliptic curve with rational Jacobian three-torsion of rank three",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "An explicit genus-three curve has full rational Mordell–Weil group [3,6,12] of order 216 and exactly eight rational points; prime-to-three isogenies transfer Selmer and Sha groups on every quadratic twist.",
+  "status": "published-preprint",
+  "publication_date": "2026-11-29",
+  "hexagon": "https://hexagonmath.org/2611.01278v1",
+  "license": "CC-BY-4.0",
+  "pdf": "paper.pdf",
+  "source": "source.zip",
+  "source_bundle": "source.zip",
+  "source_member_sha256": {
+    "main.tex": "36176318b10ac2ab88bba0ff7f62fd52ea1f90604c7ac1b05c4ecd8a21a112a0"
+  },
+  "verification": {
+    "scope": "The public PDF and all public source members match Hexagon's SHA-256 records. The public LaTeX matches the current repository sources byte for byte. The Hexagon PDF is a separate build.",
+    "limits": "The deposit checks establish file identity. External specialist review, independent replay and formal verification remain open.",
+    "evidence": [
+      "../verification.json"
+    ]
+  },
+  "publication_record_checked": "2026-12-02",
+  "current_edition": "../",
+  "abstract": "We exhibit a hyperelliptic curve of genus three over the rationals whose Jacobian has rational three-torsion isomorphic to \\((\\Z/3\\Z)^3\\). This supplies the genus-three example asked for by Levin, Yan and Wiljanen. The curve is a double cover of a rational conic with two commuting sign involutions. Three explicit maps of degree eight to elliptic curves with rational points of order three produce independent torsion classes; the Weil pairing gives the matching upper bound. Pullback and pushforward give dual isogenies of degree \\(2^9\\). Consequently, for every quadratic twist and every \\(n\\geq1\\), its \\(3^n\\)-Selmer group and \\(3^n\\)-torsion in the Tate--Shafarevich group identify with those of the product of the three elliptic twists, without a finiteness assumption. We also determine all eight rational points and the full Mordell--Weil group, which is finite with invariant factors \\([3,6,12]\\).",
+  "abstract_format": "latex",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "original_upload": "uploaded-source.zip"
+}

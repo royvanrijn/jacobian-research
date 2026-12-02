@@ -82,14 +82,6 @@
   "external_human_review": {
     "performed": false
   },
-  "submission": {
-    "submitted": true,
-    "venue": "Hexagon",
-    "reserved_identifier": "hexagon:2611.01281v1",
-    "status": "under-review",
-    "updated_on": "2026-11-28",
-    "status_source": "Contributor-reported Hexagon dashboard"
-  },
   "remaining_obligations": [
     "Obtain external specialist review of the complete written proof."
   ],

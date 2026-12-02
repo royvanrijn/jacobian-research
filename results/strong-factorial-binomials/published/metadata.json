@@ -1,0 +1,44 @@
+{
+  "title": "The Strong Factorial Conjecture for Univariate Binomials",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "Consecutive factorial moments of a univariate binomial cannot both vanish over any characteristic-zero field.",
+  "status": "published-preprint",
+  "publication_date": "2026-11-29",
+  "hexagon": "https://hexagonmath.org/2611.01063v1",
+  "license": "CC-BY-4.0",
+  "pdf": "paper.pdf",
+  "source": "source.zip",
+  "source_bundle": "source.zip",
+  "source_member_sha256": {
+    "main.tex": "d6fa9541a9bb0a52060c4ffb1ef49b7932312130fe7768f3f6bee01aab190f21",
+    "arithmetic.tex": "a232a3401fb75441eca0cbf2cc4e36104122d2dc837cf4b3c691c5797917431b",
+    "constant-support.tex": "c94f2e3ec94afbb5d333a48d49edc1d20d032f4881ea6bcde00bcf73c2d9981d",
+    "initial-terminals.tex": "155da91cf7e8f16ffd4b0251a070432f995aa9ecba920a2fd1755674cf7eb6f0",
+    "pade.tex": "47302813c0be7330c0dea2aaa3cdedf4583caadbff76ac800f88d50ea0fad93e",
+    "positive-boundary.tex": "61a2352171b63bef599dc69565aabd9e10805adfbd5ee5c5f53ba38417fc8945",
+    "reduction-proofs.tex": "ac0d9fdd14696b251df6adf1920bad05b268ec58a63078d039efedd054e49ed0",
+    "reductions.tex": "a112a92cbbe3f2cf6dcc96a2349faff9010c14f4af16d05a582bc1b7dc2e056e",
+    "references.tex": "44a45cdfc26d19e03cd79e3d579fd1b1c56767be3f12f57d189b0b3fc67b7e48",
+    "tail-finite.tex": "6546041bd365ffe174fa66833b5eec81e816ea31bf1562ebfe30f9b3790b176b",
+    "tail-large.tex": "ebef8776c83bdf8d0db63b17b30e982701dfd6d2f45c71fee4da7fedacb6d216"
+  },
+  "verification": {
+    "scope": "The public PDF and all public source members match Hexagon's SHA-256 records. The public LaTeX matches the current repository sources byte for byte. The Hexagon PDF is a separate build.",
+    "limits": "The deposit checks establish file identity. External specialist review, independent replay and formal verification remain open.",
+    "evidence": [
+      "../verification.json"
+    ]
+  },
+  "publication_record_checked": "2026-12-02",
+  "current_edition": "../",
+  "abstract": "We prove that two consecutive positive factorial moments of a nonzero\nunivariate binomial cannot both vanish over a field of characteristic\nzero. Equivalently, the two corresponding rational moment polynomials\nare coprime for every support and every consecutive pair of orders.\nA Pad\\'e resultant bounds the orders at which a common factor can occur.\nAt the remaining orders, prime divisors of short factorial products\nand the widths of shared Newton polygon edges exclude possible factor\ndegrees. An exact finite certificate completes this range.",
+  "abstract_format": "latex",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  }
+}

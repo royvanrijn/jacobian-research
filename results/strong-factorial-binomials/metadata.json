@@ -5,7 +5,7 @@
     "orcid": "0009-0000-2808-0645"
   },
   "summary": "Consecutive factorial moments of a univariate binomial cannot both vanish over any characteristic-zero field.",
-  "status": "submission-pending",
+  "status": "ready-for-review",
   "published": false,
   "catalogued_on": "2026-11-25",
   "source": "main.tex",
@@ -26,11 +26,18 @@
   ],
   "submission": {
     "venue": "Hexagon",
-    "reserved_identifier": "hexagon:2611.01063v2",
-    "status": "under-review",
-    "updated_on": "2026-11-28",
-    "previous_reserved_identifier": "hexagon:2611.01063v1",
-    "revision_note": "The author confirmed the revised submission. The tracked PDF and source archive are the November 25 local edition. The exact v2 upload remains unverified."
+    "identifier": "hexagon:2611.01063v1",
+    "status": "published",
+    "url": "https://hexagonmath.org/2611.01063v1",
+    "publication_date": "2026-11-29",
+    "public_record_verified": true,
+    "verified_on": "2026-12-02",
+    "internal_version_id": "2611.01063v2",
+    "identifier_note": "The public citation is v1. The dashboard reservation, API versionId and compiled PDF filename use v2. All eleven released TeX files match the local edition."
   },
-  "source_bundle": "strong-factorial-binomials-hexagon-source.zip"
+  "source_bundle": "strong-factorial-binomials-hexagon-source.zip",
+  "submitted": true,
+  "hexagon": "https://hexagonmath.org/2611.01063v1",
+  "published_edition": "published/",
+  "publication_record_checked": "2026-12-02"
 }

@@ -1,8 +1,11 @@
 # The Strong Factorial Conjecture for Univariate Binomials
 
-**Hexagon submission under review.** Reserved `hexagon:2611.01063v2`.
-Updated November 28, 2026. The author confirmed the revised submission.
-The files below document the November 25 local edition.
+**Published preprint · [Hexagon v1](https://hexagonmath.org/2611.01063v1) · 29 November 2026 · [Deposited files](published/)**
+
+Cite the public identifier `hexagon:2611.01063v1`. Hexagon uses
+`2611.01063v2` in its API version field and compiled PDF filename.
+All eleven released TeX files match the November 25 local edition.
+The local review PDF and the Hexagon PDF are separate builds.
 
 [PDF](strong-factorial-binomials.pdf) · [LaTeX source](main.tex) ·
 [Local Hexagon source ZIP](strong-factorial-binomials-hexagon-source.zip) ·

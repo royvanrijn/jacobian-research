@@ -1,6 +1,6 @@
 # Asymptotically Optimal Partitions for Agreement of Many Gaussian Samples
 
-**Hexagon submission compiling.** Reserved `hexagon:2611.01282v1`. Updated November 28, 2026.
+**Published preprint · [Hexagon v1](https://hexagonmath.org/2611.01282v1) · 29 November 2026 · [Deposited files](published/)**
 
 Roy van Rijn
 

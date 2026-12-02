@@ -1,0 +1,31 @@
+{
+  "record": "https://hexagonmath.org/2611.01281v1",
+  "retrieved": "2026-12-02",
+  "pdf_download": "https://hexagonmath.org/pdf/2611.01281v1",
+  "source_download": "https://hexagonmath.org/src/2611.01281v1",
+  "metadata_download": "https://hexagonmath.org/api/v1/works/2611.01281v1",
+  "source_tree": "https://hexagonmath.org/api/v1/works/2611.01281v1/source",
+  "source_bundle_note": "Hexagon generates the public source ZIP separately from the original upload. Its TeX members match the compilation inputs recorded by Hexagon and the current repository sources byte for byte. The original upload ZIP is preserved and matches Hexagon's recorded SHA-256.",
+  "files": [
+    {
+      "file": "paper.pdf",
+      "md5": "e67e970dc2a819d62da08d21994cd0ca",
+      "sha256": "c8a5b2aec1308c0d3a1978ef4bff375d4f79098d167a86b721acfcb8b48cb459"
+    },
+    {
+      "file": "source.zip",
+      "md5": "39a5b532adc1a5601b7d4a9bbe98af3c",
+      "sha256": "3875546a6d5d06c3b522096ae51309cbcf1f6ebaa027ecd6b626c71d84b97c99"
+    },
+    {
+      "file": "hexagon-metadata.json",
+      "md5": "848ac3c46a101c9012fff4a6cd7a7915",
+      "sha256": "80e17eaf91fbe9e0cc4f7335ce790d7dbfcceb11d4f107463e50dc32781fcdae"
+    },
+    {
+      "file": "uploaded-source.zip",
+      "md5": "b1e4c42b8e2a8df7cdc74cd88775d9f9",
+      "sha256": "cbbc3257d85d737b8f9131112863807a3d38e2f2a5ea28154be7410a8a7aac17"
+    }
+  ]
+}

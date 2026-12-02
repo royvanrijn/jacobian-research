@@ -6,7 +6,7 @@
   },
   "summary": "For fixed k>=3 and positive equicorrelation, proves the Gaussian many-observation agreement supremum is twice the mass-1/k halfspace probability asymptotically, uniformly in dimension. Gives the simplex exponent gap and exactly balanced discrete witnesses.",
   "published": false,
-  "status": "submission-pending",
+  "status": "ready-for-review",
   "source": "main.tex",
   "pdf": "gaussian-many-sample-agreement.pdf",
   "source_archive": "source.zip",
@@ -37,9 +37,14 @@
   "submitted": true,
   "submission": {
     "venue": "Hexagon",
-    "reserved_identifier": "hexagon:2611.01282v1",
-    "status": "compiling",
-    "updated_on": "2026-11-28",
-    "status_source": "Contributor-reported Hexagon dashboard"
-  }
+    "identifier": "hexagon:2611.01282v1",
+    "status": "published",
+    "url": "https://hexagonmath.org/2611.01282v1",
+    "publication_date": "2026-11-29",
+    "public_record_verified": true,
+    "verified_on": "2026-12-02"
+  },
+  "hexagon": "https://hexagonmath.org/2611.01282v1",
+  "published_edition": "published/",
+  "publication_record_checked": "2026-12-02"
 }

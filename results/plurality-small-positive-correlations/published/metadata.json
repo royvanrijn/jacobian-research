@@ -1,0 +1,35 @@
+{
+  "title": "Quantitative Gaussian Simplex Stability at Small Positive Correlations",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "For each fixed number of cells, proves a Gaussian noise stability deficit bounded below by a constant times correlation times squared label distance to the simplex orbit, on a dimension-independent qualitative interval.",
+  "status": "published-preprint",
+  "publication_date": "2026-11-29",
+  "hexagon": "https://hexagonmath.org/2611.01281v1",
+  "license": "CC-BY-4.0",
+  "pdf": "paper.pdf",
+  "source": "source.zip",
+  "source_bundle": "source.zip",
+  "source_member_sha256": {
+    "main.tex": "ad54c0f043b3fdfd361b736c8c3608562a1f3ba7e10e02c4faaa38b09776ce9e"
+  },
+  "verification": {
+    "scope": "The public PDF and all public source members match Hexagon's SHA-256 records. The public LaTeX matches the current repository sources byte for byte. The Hexagon PDF is a separate build.",
+    "limits": "The deposit checks establish file identity. External specialist review, independent replay and formal verification remain open.",
+    "evidence": [
+      "../verification.json"
+    ]
+  },
+  "publication_record_checked": "2026-12-02",
+  "current_edition": "../",
+  "abstract": "For each fixed number of cells $k\\ge2$, we prove that the partition\ndefined by a centered regular simplex maximizes Gaussian noise stability\namong equal-measure measurable $k$-cell partitions at sufficiently small\npositive correlations $\\rho$ in dimensions $d\\ge k-1$. The noise stability\ndeficit is bounded below by a positive constant times $\\rho$ times the\nsquare of the summed Gaussian symmetric differences from the closest\nsimplex partition. The constant and the correlation threshold are\nindependent of the ambient dimension.\nZhang's first-moment theorem localizes near maximizers. To prove the\npositive-correlation bound, we normalize arbitrary label changes by their\nexact loss against the simplex's Ornstein--Uhlenbeck scores. A Gaussian\ncovariance estimate on the facets bounds the limiting first-moment\ninteraction, and a Hermite expansion controls all remaining directions\nuniformly in the dimension.",
+  "abstract_format": "latex",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "original_upload": "uploaded-source.zip"
+}

@@ -1,6 +1,6 @@
 # Quantitative Gaussian Simplex Stability at Small Positive Correlations
 
-**Hexagon submission under review.** Reserved `hexagon:2611.01281v1`. Updated November 28, 2026.
+**Published preprint · [Hexagon v1](https://hexagonmath.org/2611.01281v1) · 29 November 2026 · [Deposited files](published/)**
 
 Roy van Rijn · revised 28 November 2026
 
@@ -19,7 +19,7 @@ identifies the simplex orbit.
 [Read the paper](plurality-small-positive-correlations.pdf) ·
 [LaTeX source](main.tex) · [Source archive](source.zip) ·
 [Metadata](metadata.json) · [Verification and reader record](verification.json) ·
-[Checksums](SHA256SUMS.txt) · [Hexagon submission fields](#hexagon-submission)
+[Checksums](SHA256SUMS.txt) · [Original submission fields](#original-hexagon-submission-fields)
 
 ## Proof
 
@@ -68,11 +68,12 @@ layout inspection and the contributor-reported review of commit
 Specialist mathematical review, independent mathematical replay, formal
 verification remain outstanding.
 
-## Hexagon submission
+## Original Hexagon submission fields
 
 The local [source.zip](source.zip) contains `main.tex` with its bibliography
-and reproduces the nine-page review PDF. The prepared form values below
-are also available as [Hexagon metadata](hexagon-metadata.json).
+and reproduces the nine-page review PDF. The form values prepared before release are available in the
+[submission snapshot](hexagon-metadata.json). The [public record](published/hexagon-metadata.json)
+contains the released metadata.
 [Hexagon deposit guidance](https://hexagonmath.org/about)
 
 | Field | Value |

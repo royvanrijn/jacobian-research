@@ -63,14 +63,6 @@
   "external_human_review": {
     "performed": false
   },
-  "submission": {
-    "submitted": true,
-    "venue": "Hexagon",
-    "reserved_identifier": "hexagon:2611.01282v1",
-    "status": "compiling",
-    "updated_on": "2026-11-28",
-    "status_source": "Contributor-reported Hexagon dashboard"
-  },
   "isolated_pdf_only_reading": {
     "performed": true,
     "reviewer": "OpenAI Codex reader in a fresh context",

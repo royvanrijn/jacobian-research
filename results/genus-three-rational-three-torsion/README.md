@@ -1,6 +1,6 @@
 # A genus-three hyperelliptic curve with rational Jacobian three-torsion of rank three
 
-**Hexagon submission under review.** Reserved `hexagon:2611.01278v1`. Updated November 28, 2026.
+**Published preprint · [Hexagon v1](https://hexagonmath.org/2611.01278v1) · 29 November 2026 · [Deposited files](published/)**
 
 This standalone paper extracts the genus-three existence result from
 [HG1 and HG5](../../research/arithmetic/GENUS_THREE_THREE_MARKED_ELLIPTIC_QUOTIENTS.md).
@@ -46,7 +46,7 @@ sha256sum -c SHA256SUMS.txt
 ```
 
 The source and checker ZIP preserves the bundled preparation records.
-The submission status and updated checksums are recorded beside the ZIP.
+The current publication metadata and checksums are recorded beside the ZIP.
 
 The source requires standard AMS, Geometry, Microtype, Xcolor and Hyperref
 packages. The exact checker was run with SageMath 10.9. It has no

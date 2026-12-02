@@ -1,0 +1,35 @@
+{
+  "title": "Asymptotically Optimal Partitions for Agreement of Many Gaussian Samples",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "For fixed k>=3 and positive equicorrelation, proves the Gaussian many-observation agreement supremum is twice the mass-1/k halfspace probability asymptotically, uniformly in dimension. Gives the simplex exponent gap and exactly balanced discrete witnesses.",
+  "status": "published-preprint",
+  "publication_date": "2026-11-29",
+  "hexagon": "https://hexagonmath.org/2611.01282v1",
+  "license": "CC-BY-4.0",
+  "pdf": "paper.pdf",
+  "source": "source.zip",
+  "source_bundle": "source.zip",
+  "source_member_sha256": {
+    "main.tex": "6efcfbc4ec6c8b322de7d53383ebba09aed59acea1925a3fb9397fd8514a9c3f"
+  },
+  "verification": {
+    "scope": "The public PDF and all public source members match Hexagon's SHA-256 records. The public LaTeX matches the current repository sources byte for byte. The Hexagon PDF is a separate build.",
+    "limits": "The deposit checks establish file identity. External specialist review, independent replay and formal verification remain open.",
+    "evidence": [
+      "../verification.json"
+    ]
+  },
+  "publication_record_checked": "2026-12-02",
+  "current_edition": "../",
+  "abstract": "We study the probability that $m$ equicorrelated Gaussian observations\nall fall in the same cell of a partition into $k$ equal-measure sets.\nFor fixed $k\\ge3$ and correlation $0<\\rho<1$, the largest agreement\nprobability is asymptotic to $2H_m$ as $m\\to\\infty$, uniformly in the\nambient dimension. Here $H_m$ is the probability that all observations\nfall in a single halfspace of mass $1/k$, and\n$H_m=m^{-(1-\\rho)/\\rho+o(1)}$. Dividing one coordinate into $k$ equal-mass\nintervals attains this bound asymptotically. The regular simplex has\nagreement exponent $2(k-1)/k$ times the halfspace exponent. This gives\na counterexample to the many-observation simplex proposal of\nIsaksson and Mossel and yields exactly balanced low-influence voting\nrules with greater unanimous agreement than plurality for sufficiently\nmany correlated tallies.",
+  "abstract_format": "latex",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "original_upload": "uploaded-source.zip"
+}
