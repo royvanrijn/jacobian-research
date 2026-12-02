@@ -41,6 +41,11 @@ normalizations of the same central values. At sufficiently large
 depth, (CO14) recovers \(H/\gcd(H,i_5^2)\) from the lcm of
 two exact-conductor denominators. For prime discriminant, (CO13a)
 gives an effective depth for the coefficient prime \(2\).
+A varying-field construction (CO13b) also gives an effective
+comparison at the coefficient prime \(3\), with an admissible
+field of discriminant \(O_\epsilon(R^{2+\epsilon})\).
+The level bounds (CO13c)–(CO13e) limit the direct extension of
+single-graph spectral positivity to fixed-field odd torsion translates.
 
 ## An effective surjective CM orbit
 
@@ -761,6 +766,238 @@ the field discriminant. Equation (CO13a) uses the different
 finite target of oriented \(r\)-edges in the Frey class set
 and the trace of the two ring classes attached to the
 endpoints. [Jetchev–Kane, Theorem 6.1](https://arxiv.org/abs/0908.3905).
+
+## Bounded conductor at coefficient prime 3
+
+For the fixed-level Frey class set \(X\) of size \(s\), and every
+\(\epsilon>0\), there is an imaginary quadratic field \(K\) with the
+splitting signs of (CO2) and with \(3\nmid h_K\) and
+\(|d_K|\ll_\epsilon R^{2+\epsilon}\). There is an inert good prime
+\(q\equiv1\bmod3\) with \(q\ll\log(3R)\). For every \(n\ge3\) with
+\(q^{(n-2)/2}>4(n-1)s\), one has
+\[
+ e_3^{\rm prim}=v_3(i_5),\qquad
+ v_3(d_{\rm prim})=\max\{0,v_3(H)-2v_3(i_5)\}.
+ \tag{CO13b}
+\]
+One can take \(q^n\ll R^2(\log(3R))^5\), and then
+\(|\operatorname{disc}(\mathcal A_n)|\ll_\epsilon R^{6+\epsilon}\).
+This is a varying-field result at one coefficient prime.
+
+Choose the least prime \(q\equiv1\bmod3\) with \(q\nmid R\).
+The Chebyshev bound in the fixed progression \(1\bmod3\) gives the
+bound on \(q\). Let \(P\) be the product of the odd primes at which
+we prescribe the local type of \(K\), including \(q\). At the primes
+dividing \(5Dq\) prescribe inertness and at those dividing \(m\)
+prescribe splitting. In particular \(2\) must split. Put
+\[
+ \rho(P)=\prod_{p\mid P}\frac{p}{2(p+1)}.
+\]
+Write \(N_2(T)\) for the number of these fields with \(|d_K|<T\).
+Writing \(d_K=-d\), they correspond to positive squarefree
+\(d\equiv7\bmod8\) in the prescribed Legendre classes modulo \(P\).
+There are \(\prod_{p\mid P}(p-1)/2\) allowed classes modulo \(8P\),
+stable under multiplication by squares of units. Sieve for
+squarefreeness by \(\mu^2(d)=\sum_{b^2\mid d}\mu(b)\).
+Only \(b\) prime to \(8P\) contribute. Counting each residue
+class for \(d/b^2\), and completing the main coefficient using
+\(\sum_{b>\sqrt T}b^{-2}\ll T^{-1/2}\), gives
+\[
+ N_2(T)=\frac{\rho(P)}{\pi^2}T+O(P\sqrt T).
+\]
+Here the factor \(1/\pi^2\) is
+\((8\zeta(2)(1-2^{-2}))^{-1}\), and at each
+odd \(p\mid P\) the factor is
+\(\frac{p-1}{2p}(1-p^{-2})^{-1}=\frac{p}{2(p+1)}\).
+
+Write \(N_3(T)\) for the number of isomorphism classes of cubic
+fields with discriminant one of these \(d_K\). Require a cubic
+field unramified at \(2\). At each odd prime a totally ramified
+cubic algebra has discriminant exponent at least two; a partially
+ramified algebra is a product of the ground field and a tame
+ramified quadratic extension and has exponent one. Thus excluding
+total ramification gives an odd squarefree discriminant. For a
+negative cubic discriminant this is fundamental and equals the
+quadratic resolvent discriminant. At every prescribed place use
+only unramified cubic algebras. The quadratic resolvent there is
+split for cubic types \((111)\) and \((3)\), and inert for type
+\((21)\), by the sign of the permutation of the three embeddings.
+This applies at \(2\) as well.
+
+Use Bhargava–Taniguchi–Thorne, Theorem 1.3, equations (3)–(7)
+and Table 1, with the baseline restriction to algebras that are
+not totally ramified at all places. The baseline negative cubic
+main coefficient is \(3/(2\pi^2)\). At a prescribed \(p\), either
+specified set of types has \(C_p=p^2/(2(p^2+p+1))\).
+The baseline local factor is \(p(p+1)/(p^2+p+1)\), so the ratio
+is \(p/(2(p+1))\). At \(p=2\) this gives \(1/3\), accounting
+for the split, unramified quadratic condition. The secondary
+local factors are positive and decrease under restriction. The
+error factor \(E_p\) is \(p^{2/3}\) for the union of prescribed
+splitting types, and one at unprescribed places. It follows that
+\[
+ N_3(T)=\frac{\rho(P)}{2\pi^2}T
+       +O_\eta\!\left(T^{5/6}+P^{2/3}T^{2/3+\eta}\right)
+ \qquad(\eta>0).
+\]
+The Hasse correspondence used in their equation (3) counts the
+cubic fields of discriminant \(d_K\) by
+\((|\mathrm{Cl}(K)[3]|-1)/2\). Thus each field with
+\(3\mid h_K\) contributes at least one cubic field, and at least
+\(N_2(T)-N_3(T)\) quadratic fields have \(3\nmid h_K\).
+
+Since \(\rho(P)^{-1}\ll_\delta P^\delta\) for all \(\delta>0\),
+choosing \(T=C_\epsilon P^{2+\epsilon}\) makes \(N_2(T)-N_3(T)>0\).
+Indeed the quadratic counting error relative to \(T\rho(P)\)
+is \(O_\delta(P^{1+\delta}T^{-1/2})\), the cubic error is
+\(O_\delta(P^\delta T^{-1/6}
+ +P^{2/3+\delta}T^{-1/3+\eta})\), and one first takes
+\(\eta,\delta\) small in terms of \(\epsilon\), then \(C_\epsilon\)
+large. As \(P\le qR\), reducing the exponent slack absorbs the
+logarithm in \(q\). This gives the stated discriminant bound.
+[Bhargava–Taniguchi–Thorne, arXiv:2107.12819v2](sources/bhargava-taniguchi-thorne-2107.12819v2.pdf).
+
+For the resulting \(K,q\), the ring class order
+\(h_K(q+1)q^{n-1}\) is prime to \(3\). The field has only units
+\(\pm1\), since it splits at \(11\). The inert sphere has every
+initial direction, so the final-edge bound in (CO13a), with \(X\)
+in place of \(Y\), supplies every sibling difference in (CO4)
+at the stated depths. Fourier inversion of (CO5) and
+\(3\nmid |G_n|\) give \(e_3^{\rm prim}\le v_3(i_5)\).
+Every primitive character kills the constant subtracted from
+the eigenvector, giving \(e_3^{\rm prim}\ge v_3(i_5)\).
+Now (CO3) gives (CO13b). As in (CO2), one may take
+\(n=2+\lceil\log_q(C s^2\log^2(2+s))\rceil\) with absolute
+\(C\), so \(q^n\ll q^3s^2\log^2(2+s)\). The ring class
+discriminant is \(q^{2n}d_K\).
+
+## The level cost of marking odd torsion translates away from \(q\)
+
+Fix \(K,q\) as in (CO13). Suppose an integral \(\mathcal O_K\)-ideal
+\(\mathfrak a\) prime to \(q\) represents a nontrivial element of
+odd order \(r\) in \(G_n\). The ideal power is \((\alpha)=\mathfrak a^r\)
+with \(\alpha\in\mathcal A_{n,q}^\times\). A rational \(\alpha\)
+would make \(\mathfrak a\) conjugation-invariant by unique ideal
+factorization, so that \(\mathfrak a^2\) would be a rational ideal
+prime to \(q\) and the ring class would be trivial. Therefore
+\(\alpha\) is nonrational. Its coefficient of an integral basis
+element \(\omega\) of \(K\), where \(1,\omega\) is an integral
+basis, is a nonzero multiple of \(q^n\). This gives
+\[
+ (N\mathfrak a)^{r/2}=|\alpha|
+ \ \ge\ \frac{|\alpha-\bar\alpha|}{2}
+ \ \ge\ \frac{q^n\sqrt{|d_K|}}{2}.
+ \tag{CO13c}
+\]
+Here \(|\cdot|\) is the complex absolute value.
+
+Consider the refinement that uses one common compact open
+subgroup to mark right translations by away-from-\(q\) ideal
+representatives of every element of a cyclic subgroup of order
+\(\ell\). Choose representatives supported away from \(q\), the
+ramified primes of \(K\), and the discriminant and level of the
+quaternionic order. Such representatives can be obtained by weak
+approximation, requiring the principal multiplier to be scalar
+modulo \(q^n\). Remove rational ideal factors. At a split prime
+\(p\), the translations in local apartment coordinates have
+signed displacements \(v_{p,j}\), the differences of the two
+prime-ideal valuations. The common stabilizer must stabilize
+the two extreme vertices and hence their connecting path of
+length \(\delta_p=\max_j v_{p,j}-\min_j v_{p,j}\).
+The corresponding level gain is at least \(p^{\delta_p}\)
+in index. In the fixed-level Frey class set the stabilizers
+are central, so the number of refined classes is at least
+\[
+                     s_Y\ge s L,\qquad
+                 L=\prod_p p^{\delta_p}.
+\]
+Indeed each fibre of the forgetful map has cardinality equal to
+the compact-open index, since the base class stabilizer acts
+trivially on its cosets. The local index for \(\delta_p>0\)
+is \((p+1)p^{\delta_p-1}\), from counting paths with the base
+vertex at its specified position, and is one at \(\delta_p=0\).
+[Voight, Lemma 23.5.15](sources/voight-quaternion-algebras-author.pdf).
+
+A nontrivial difference of two of these \(\ell\) classes has a
+primitive integral representative of norm
+\(\prod_p p^{|v_{p,j}-v_{p,k}|}\). By (CO13c) its log norm is
+at least \(\frac{2}{\ell}\log(q^n\sqrt{|d_K|}/2)\).
+For \(\ell\) real numbers in an interval of length \(\delta\),
+the sum of the \(\binom{\ell}{2}\) distances is at most
+\(\lfloor\ell^2/4\rfloor\delta\). This follows by maximizing a
+convex function over the interval in each variable and then
+counting cross-pairs at the two endpoints. Sum the pair bounds
+with weights \(\log p\). Since \(\ell\) is odd, this gives
+\[
+                  L\ \ge\
+          \left(q^n\sqrt{|d_K|}/2\right)^{4/(\ell+1)} .
+ \tag{CO13d}
+\]
+In particular the sufficient condition
+\(q^{(n-2)/2}>4(n-1)s_Y\) for the single-graph spectral
+argument of (CO13a) fails on such a refinement for
+\(\ell=3,5,7\). The argument concerns a common stabilizer
+built from these away-from-\(q\) representatives.
+
+For fixed \(K,q,r\) with \(q\nmid r\), Ridout's \(q\)-adic Roth
+theorem improves (CO13c) asymptotically to
+\[
+                  N\mathfrak a\gg_{K,q,r,\epsilon}q^{(1-\epsilon)n}.
+ \tag{CO13e}
+\]
+To see this, choose a fixed integral ideal \(\mathfrak c\)
+prime to \(q\) for each possible image of the ring class in
+\(\mathrm{Cl}(K)[r]\), and write
+\(\mathfrak a=(\beta)\mathfrak c\),
+\(\mathfrak c^r=(\delta)\).
+Since \(\delta\beta^r\in\mathcal A_{n,q}^\times\),
+Hensel's lemma applied at the \(q\)-adic unit
+\(z=\beta/\bar\beta\) gives
+\[
+ \zeta^r=\bar\delta/\delta,\qquad
+ |z-\zeta|_q\le q^{-n},\qquad \zeta\in K_q.
+\]
+The derivative is a unit. The norm
+\(\zeta\bar\zeta\) is an \(r\)-th root of unity congruent to
+one modulo \(q\), hence equals one.
+
+This root \(\zeta\) cannot be in \(K\). Otherwise Hilbert 90
+gives \(\zeta=\gamma/\bar\gamma\) with \(\gamma\in K^\times\),
+which can be made a unit at \(q\) by multiplying by a rational
+power of \(q\). Then \(\delta\gamma^r\) is rational, and as in
+(CO13c) the ideal \((\gamma)\mathfrak c\) represents the
+trivial ring class. But
+\((\beta/\gamma)/\overline{(\beta/\gamma)}\equiv1\bmod q^n\)
+says that \(\beta/\gamma\) is scalar modulo \(q^n\),
+since \(\omega-\bar\omega\) is a \(q\)-unit. Thus
+\(\mathfrak a\) represents that same trivial class.
+
+Write \(\beta=(x+y\omega)/C\) with fixed \(C\) clearing the
+denominators of \(\mathfrak c^{-1}\).
+Then the heights of \(x/y\) and \(y/x\) when defined are
+\(O_{K,\mathfrak c}(\sqrt{N\mathfrak a})\), by the norm
+formula in the imaginary quadratic field. For \(n\) large
+enough in each of the finitely many root branches the
+Möbius relation between \(z\) and \(x/y\) gives
+\[
+ \left|x/y-\frac{\omega-\zeta\bar\omega}{\zeta-1}\right|_q
+ \ll_{K,q,r}q^{-n}.
+\]
+Here \(y\ne0\) since \(z=1\) would otherwise, and
+\(\zeta\ne1\). The displayed limiting number is fixed by
+\(q\)-adic conjugation because \(\zeta\bar\zeta=1\).
+It is algebraic irrational in \(\mathbb Q_q\), since
+rationality would imply \(\zeta\in K\). Ridout's theorem
+bounds the left side below by a positive constant times
+the height of \(x/y\) to the power \(-2-\eta\) for each
+\(\eta>0\). There are finitely many \(\mathfrak c,\zeta\)
+for fixed \(K,q,r\); this yields (CO13e) after shrinking
+\(\eta\). The bound is ineffective. It shows that the
+stated sufficient spectral inequality fails at all
+sufficiently large depths even for one nontrivial marked
+odd torsion translation of fixed order.
+[Ridout, The p-adic generalization of the Thue–Siegel–Roth theorem](https://doi.org/10.1112/S0025579300001339) ·
+[Bugeaud–Kekeç, Theorem 1.3, precise height formulation](sources/bugeaud-kekec-mahler-p-adic.pdf).
 
 ## An exact comparison using two auxiliary primes
 

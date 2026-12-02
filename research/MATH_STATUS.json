@@ -98358,7 +98358,7 @@
         "The shared sparse arithmetic comparison is proved from C1 boundedness, C2 one common invariant prime class, C3 recordwise one-variable means and C4 a positive sparse-scale upper envelope. It derives reflected-grid and separate fixed-shift energy using exactly the existing ZF/G inputs and elementary Walsh conversion; no application asymptotic or energy conclusion is a hypothesis.",
         "Every fixed nonempty prime coset now has an unfiltered self-sum asymptotic. All negative/complex branches are retained for centering; generated residue group H and prime density rho remain distinct. The order-four class3 modulo10 has Gamma5/2 when5 divides the even target and15/8 otherwise. Arbitrary mixed/disjoint prime pairs, whole-value state filters and uniform intermediate growing shifts remain outside the theorem.",
         "One quadratic-character Euler-indicator theorem now covers the fixed-shift ordinary pair conjectures for x^2+d y^2,d=1,2,3,4,7 under the same explicit ZF/G imports, including d=2,h=1 coefficient1/sqrt2. The coupled bad-prime Haar factor and finite valuation masks prevent unsupported principal-form generalization; the d=3 inert2 and d=4,7 order restrictions are explicit. This is one coherent extension with no additional analytic hypothesis. Internal written application review, exact local checks and scoped primary-source inspection. ZF and G remain explicit imported analytic inputs; this extension does not independently revalidate their complete preprints. Finite checks certify only their stated domains. No independent whole-proof replay, formal verification, external human review, numerical onset, growing-shift uniformity or priority claim is asserted.",
-        "The prescribed squared-Delta shift-one asymptotic remains open. The doubly truncated pair has error O(X^(4/5+epsilon)), the two mixed divisor tails are O(X^(14/15+epsilon)) at cutoff X^(2/15), and the signed double-large term is O(X). A saving to o(X) for that last term would yield the stated positive constant. The weighted marked route also needs weighted tails, a bank envelope and a frequency estimate.",
+        "The full squared-Delta shift-one asymptotic remains open. The hyperbolic truncation de<=X^(1+kappa) has a power-saving error for every fixed 0<kappa<1/20. The combined residual in (H.15i) also requires both divisors to exceed a logarithmically reduced square-root cutoff. A fixed-box Gaussian argument bounds the full pair below by X(log X)^(-2) exp(B sqrt(log log X)) for each fixed B. The weighted marked route has separate bank, tail and frequency obligations.",
         "Erdos675 now distinguishes a reviewed prior positive-density prime-partition construction from the OPEN fixed sums-of-two-squares translation question. A polynomial-norm reduction and an infinite initial-eight-bit Pell family are elementary partial results; local positivity does not prove all-N recurrence.",
         "Erdős #675: integral points on every fixed curve of the position-nine Pell norm surface are finite. For any fixed algebraic parameter variety, at most O(sqrt(A) log(2A)) offsets through A admit a function-field Gaussian norm identity. No fixed finite collection of such families supplies all positive positions. The arbitrary-prefix translation problem remains open.",
         "Erdos675 is deferred as a separate stretch goal for later research. Its notes, exact checks and partial results are retained outside the current norm-counting and binary-correlation papers; no paper result depends on this programme.",
@@ -190314,7 +190314,7 @@
       {
         "id": "ARITH-SQUARED-HECKE-FIXED-SHIFT",
         "title": "Prescribed shift one for squared Delta Hecke eigenvalues",
-        "scope": "Prove sum_{n<=X}|lambda_Delta(n)|^2|lambda_Delta(n+1)|^2=C_Delta,Delta(1)X+o(X), with the explicit positive constant in the canonical note. The full sum is O(X). At Z=X^(2/15) the mixed divisor terms have power savings; the signed double-large term remains open. The weighted marked route has separate bank, tail and frequency obligations.",
+        "scope": "Prove sum_{n<=X}|lambda_Delta(n)|^2|lambda_Delta(n+1)|^2=C_Delta,Delta(1)X+o(X). The full linear upper bound and the fixed-box Gaussian lower bound are unconditional. The signed residual in (H.15i) has both divisors above a logarithmically reduced square-root cutoff and product exceeding X^(1+kappa), 0<kappa<1/20.",
         "kind": "goal",
         "status": "open",
         "topic": "arithmetic",
@@ -190323,8 +190323,8 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
-            "locator": "Opening mathematical status, (H.15), and (H.15b)"
+            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+            "locator": "Opening mathematical status, (G1), and (H.15i)"
           }
         ],
         "assessment": "Internal written mathematical and source review with exact finite checks only in their stated domains. The full prescribed-shift asymptotic and the signed large-divisor remainder remain open. The truncated theorem is a consequence of established Hecke/Deligne/Miller input; no historical novelty is claimed. The marked graph comparison retains scoped G and ideal inputs and bounded invariant factors. No independent whole-proof replay, external human review, formal verification, numerical onset or complete frequency estimate is asserted."
@@ -190341,7 +190341,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
+            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
             "locator": "Proposition HeckePairConstant and Section3; exact local means, convergence, positivity and finite-prime model"
           }
         ],
@@ -190359,7 +190359,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
+            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
             "locator": "Theorem HeckeTruncatedPairs and Section4; CRT expansion, double Dirichlet correction and bounded partial sums"
           }
         ],
@@ -190377,7 +190377,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
+            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
             "locator": "Proposition HeckeLargeDivisorReduction; exact expansion H.15 and truncated-pair theorem"
           }
         ],
@@ -190386,7 +190386,7 @@
       {
         "id": "HYP-HECKE-LARGE-DIVISOR-PAIR-REMAINDER",
         "title": "Unestimated signed large-divisor pair remainder",
-        "scope": "For f=g=Delta and Z=X^(2/15), prove sum_{n<=X}r_f,Z(n)r_g,Z(n+1)=o(X). The signed bilinear divisor variables d,e>Z satisfy ell*e-k*d=1 with k*d<=X. The full linear upper bound and the mixed-tail estimates give O(X) for this signed sum; an o(X) saving remains open.",
+        "scope": "For f=g=Delta, fixed 0<kappa<1/20 and Z=sqrt(X)/(log(2X))^L for fixed sufficiently large L, prove o(X) for the signed divisor pairs d,e>Z with de>X^(1+kappa). Equivalently use k*d=n, ell*e=n+1 with k*ell<=2X^(1-kappa) and the two divisor cutoffs. The absolute Cauchy–Schwarz bound from individual tail second moments cannot prove this saving.",
         "kind": "claim",
         "status": "open",
         "topic": "arithmetic",
@@ -190395,12 +190395,12 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
-            "locator": "Equation (H.15), its bilinear and trace forms, and the bound (H.15b)"
+            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+            "locator": "Equation (H.15i), and the dilated coefficient and square-Mobius descriptions after (H.15)"
           }
         ],
         "assessment": "Internal written mathematical and source review with exact finite checks only in their stated domains. The full prescribed-shift asymptotic and the signed large-divisor remainder remain open. The truncated theorem is a consequence of established Hecke/Deligne/Miller input; no historical novelty is claimed. The marked graph comparison retains scoped G and ideal inputs and bounded invariant factors. No independent whole-proof replay, external human review, formal verification, numerical onset or complete frequency estimate is asserted.",
-        "next_action": "Obtain cancellation uniformly in the coupled dilations after truncating the square-Mobius factors, or control the coupled Hecke trace weighted by W_X,Z(m)."
+        "next_action": "Establish a fixed-shift bilinear symmetric-square estimate in the product tail. After restricting both square-Mobius factors, control the summed dilations on ell*t^2*v-k*s^2*u=1 under the exact cutoffs in (H.15i), including the small complementary-divisor sector."
       },
       {
         "id": "ARITH-HECKE-PRIME-INVARIANCE-OBSTRUCTION",
@@ -190414,7 +190414,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
+            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
             "locator": "Proposition HeckePrimeInvarianceObstruction; Section6 exact n=1 argument and Hecke recurrence"
           },
           {
@@ -190473,7 +190473,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
+            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
             "locator": "Sections6-7 remaining analytic obligations, explicit AUT contour calculation and height/conductor limitation"
           },
           {
@@ -190514,7 +190514,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
+            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
             "locator": "Section7 explicit analytic interface AUT, equationH.17 and imprimitive convention in Section6"
           }
         ],
@@ -190532,7 +190532,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
+            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
             "locator": "Section7 equationsH.17-H.18, contour proof and exact-record multiplier margin"
           }
         ],
@@ -313487,27 +313487,27 @@
           },
           {
             "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-            "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
+            "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
             "locator": "Primitive toric denominator, (CO3) and (CO5), and the exact comparison (CO14)"
           },
           {
             "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-            "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
+            "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
             "locator": "The local factor at the auxiliary prime, (CO6)–(CO7)"
           },
           {
             "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-            "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
+            "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
             "locator": "A smaller discriminant with the same splitting conditions, (CO10)"
           },
           {
             "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-            "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
+            "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
             "locator": "Global central values and the Néron period, (CO11)–(CO12)"
           },
           {
             "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-            "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
+            "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
             "locator": "An exact comparison using two auxiliary primes, (CO14)"
           },
           {
@@ -314492,7 +314492,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-            "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
+            "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
             "locator": "An effective surjective CM orbit, (CO2), and the terminal-edge estimate in Characters of exact conductor"
           },
           {
@@ -314538,7 +314538,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-            "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
+            "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
             "locator": "Inversion and the scalar denominators, (CO1) and (CO3)"
           },
           {
@@ -314564,7 +314564,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-            "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
+            "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
             "locator": "Characters of exact conductor, (CO4)–(CO5)"
           },
           {
@@ -314590,7 +314590,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-            "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
+            "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
             "locator": "The local factor at the auxiliary prime, (CO6)–(CO7)"
           },
           {
@@ -314745,7 +314745,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-            "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
+            "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
             "locator": "Removing the conductor power from the denominator loss, (CO8)"
           }
         ],
@@ -314766,7 +314766,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-            "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
+            "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
             "locator": "A smaller discriminant with the same splitting conditions, (CO9)–(CO10)"
           },
           {
@@ -314792,7 +314792,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-            "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
+            "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
             "locator": "Global central values and the Néron period, (CO11)–(CO12)"
           },
           {
@@ -314906,7 +314906,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-            "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
+            "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
             "locator": "Removing the odd class-number loss by simultaneous CM surjectivity, (CO13)"
           },
           {
@@ -314932,7 +314932,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-            "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
+            "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
             "locator": "The coefficient prime 2 for a prime discriminant; equation (CO13a)"
           },
           {
@@ -314968,7 +314968,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-            "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
+            "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
             "locator": "An exact comparison using two auxiliary primes, (CO14)"
           },
           {
@@ -337577,7 +337577,7 @@
           },
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
+            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
             "locator": "Section 2, finite order via Gelbart–Jacquet Theorem 9.3 and Lagarias Theorem 2.1(6)"
           }
         ],
@@ -337596,7 +337596,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
+            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
             "locator": "Section 2, equation (H.5)"
           }
         ],
@@ -337615,7 +337615,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
+            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
             "locator": "Theorem HeckeOneTruncatedEndpoint and (H.15a)"
           }
         ],
@@ -337634,7 +337634,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
+            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
             "locator": "A linear upper bound for the full coefficients, (H.15b)"
           }
         ],
@@ -337653,7 +337653,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-            "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
+            "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
             "locator": "What unmarked Hecke power traces can determine"
           }
         ],
@@ -337734,6 +337734,334 @@
           }
         ],
         "assessment": "Internal application and proof audit. No independent review or formal verification is asserted."
+      },
+      {
+        "id": "EXT-HECKE-PASCADI-TRILINEAR-KLOOSTERMAN-FRACTIONS",
+        "title": "Trilinear Kloosterman-fraction bound with a free amplifier",
+        "kind": "claim",
+        "status": "proved",
+        "scope": "The dyadic bound of Pascadi arXiv:2611.34917v1 equation (4.11) applies with arbitrary complex coefficients, multiplier ±1 and L>=1; the shifted Hecke application uses theta=7/64 and handles either orientation by Poisson summation in the shorter modulus.",
+        "topic": "arithmetic",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/pascadi-kloosterman-fractions-2611.34917v1.pdf",
+            "sha256": "70c3a6d3f6d15cf5decd1b2c45af426e6ed93c88e69844c2c360d599094e85b8",
+            "locator": "Theorem 4.7 and its equation (4.11), pp. 41–42; dyadic M,N,A, arbitrary complex weights, L>=1 and multiplier ±1"
+          }
+        ],
+        "assessment": "Internal source application and written proof scope. Repository navigation replay is deferred."
+      },
+      {
+        "id": "EXT-HECKE-GALLAGHER-HYBRID-LARGE-SIEVE",
+        "title": "Gallagher hybrid large sieve for primitive Dirichlet characters",
+        "kind": "claim",
+        "status": "proved",
+        "scope": "For primitive characters with dyadic conductor R and height interval of length O(V), the family squared norm of a Dirichlet polynomial of length N is O((R^2 V+N) sum |u_n|^2), for R,V>=1. The source also gives the customary primitive-character normalization.",
+        "topic": "arithmetic",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/conrey-kwan-lin-turnage-butterbaugh-2607.00282v1.pdf",
+            "sha256": "f39921db3546b0ae143642c909f68cd494d7ae2ee71ee73791b6566d67b99975",
+            "locator": "Lemma 3.2 and equation (3.2), Gallagher hybrid large sieve for primitive characters"
+          }
+        ],
+        "assessment": "Internal source application and written proof scope. Repository navigation replay is deferred."
+      },
+      {
+        "id": "EXT-HECKE-JIANG-LU-RANKIN-SELBERG-PROGRESSION",
+        "title": "Individual progression errors for holomorphic Hecke squares",
+        "kind": "claim",
+        "status": "proved",
+        "scope": "For a fixed holomorphic full-level form and a reduced class, Jiang–Lü Proposition 4.2 with d=1 gives the local principal main term and error O(X^(3/5+epsilon)) uniformly over q<X^(2/5-epsilon). This supplies an alternate intermediate one-endpoint estimate.",
+        "topic": "arithmetic",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/jiang-lu-correlations-2204.08215v1.pdf",
+            "sha256": "4cc2a945bca509eb21bc8fc2413f987100da504daa614876a88fece6595a7ab7",
+            "locator": "Proposition 4.2, PDF p. 11, auxiliary squarefree dilation d=1 and unit class; all q<X^(2/5-epsilon)"
+          }
+        ],
+        "assessment": "Internal source application and written proof scope. Repository navigation replay is deferred."
+      },
+      {
+        "id": "EXT-HECKE-KLURMAN-MANGEREL-JOINT-NORMAL-LAW",
+        "title": "Joint Gaussian law for unsigned Fourier coefficients at fixed shifts",
+        "kind": "claim",
+        "status": "proved",
+        "scope": "Klurman–Mangerel Propositions 1.15 and 3.1 give joint normal law conditional on simultaneous nonvanishing at admissible fixed shifts, for primitive non-CM holomorphic forms of common weight, squarefree level and trivial nebentypus satisfying assumption (A). The application uses two copies of Delta at shifts 0,1.",
+        "topic": "arithmetic",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/klurman-mangerel-monotone-chains-2009.03225v1.pdf",
+            "sha256": "f2e20f21aab443bbbc1fcb841bff0600d25b73b307bc985fba80555e83b1a084",
+            "locator": "Definition 1.5, assumption (A), and Propositions 1.15 and 3.1, fixed shifts and unsigned coefficients"
+          }
+        ],
+        "assessment": "Internal source application and written proof scope. Repository navigation replay is deferred."
+      },
+      {
+        "id": "ARITH-HECKE-AVERAGED-PROGRESSION-ERROR",
+        "title": "Averaged progression errors for holomorphic Hecke squares",
+        "kind": "claim",
+        "status": "open",
+        "scope": "For fixed full-level holomorphic forms and Z<=sqrt(X), the sum over q<=Z weighted by |c_f(q)| of absolute reduced-class errors for a_g is O_epsilon(X^epsilon(sqrt(X) Z+X^(3/5)Z^(3/5))). For either fixed residue ±1, at Z=sqrt(X)/(log(2X))^L with L sufficiently large the aggregate error is O_A(X/(log(2X))^A).",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "evidence_type": "written_proof",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+            "locator": "Proposition HeckeAveragedProgressions, (AP1)–(AP5), including the logarithmic cutoff"
+          }
+        ],
+        "assessment": "Internal source application and written proof scope. Repository navigation replay is deferred."
+      },
+      {
+        "id": "ARITH-HECKE-SQUARE-ROOT-ONE-ENDPOINT",
+        "title": "One-endpoint and mixed shifted sums near the square-root cutoff",
+        "kind": "claim",
+        "status": "open",
+        "scope": "For fixed full-level holomorphic forms, at Z=X^(1/3) the one-truncated pair is C_f,g(1) X+O(X^(5/6+epsilon)), and both mixed tails obey the same error. At Z=sqrt(X)/(log(2X))^L they have O_A(X/(log(2X))^A) errors for sufficiently large L.",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "evidence_type": "written_proof",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+            "locator": "Averaged progression errors reach the square-root cutoff; consequences of (AP1) and the near-root logarithmic estimate"
+          }
+        ],
+        "assessment": "Internal source application and written proof scope. Repository navigation replay is deferred."
+      },
+      {
+        "id": "ARITH-HECKE-HYPERBOLIC-TRUNCATION",
+        "title": "Hyperbolic truncation of the squared-Hecke shift-one pair",
+        "kind": "claim",
+        "status": "open",
+        "scope": "For fixed full-level holomorphic forms and every fixed 0<kappa<1/20 the sum of c_f(d)c_g(e) over n<=X, d|n, e|n+1 and de<=X^(1+kappa) has main term C_f,g(1)X with power-saving error. The full asymptotic is equivalent to an o(X) bound for the complementary full product tail.",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "evidence_type": "written_proof",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+            "locator": "Theorem HeckeHyperbolicTruncation (H.15c), product boxes and the two small-divisor corners"
+          }
+        ],
+        "assessment": "Internal source application and written proof scope. Repository navigation replay is deferred."
+      },
+      {
+        "id": "ARITH-HECKE-NEAR-SQUARE-ROOT-PRODUCT-SECTOR",
+        "title": "Power savings for near-square-root divisor boxes past DE=X",
+        "kind": "claim",
+        "status": "open",
+        "scope": "For fixed 0<kappa<1/20 and sufficiently small fixed delta>0, the contribution to the signed double-large term from d,e>X^(1/2-delta), de<=X^(1+kappa) is O(X^(1-xi)) for some xi>0. The bounds also allow further shortening either divisor interval.",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "evidence_type": "written_proof",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+            "locator": "Equations (H.15d)–(H.15h), zero frequency, sharp gates and Pascadi exponents"
+          }
+        ],
+        "assessment": "Internal source application and written proof scope. Repository navigation replay is deferred."
+      },
+      {
+        "id": "ARITH-HECKE-NEAR-SQUARE-ROOT-PRODUCT-REDUCTION",
+        "title": "Exact Hecke-pair reduction above square-root and product cutoffs",
+        "kind": "claim",
+        "status": "open",
+        "scope": "For fixed full-level forms, every fixed 0<kappa<1/20 and every A>0, at Z=sqrt(X)/(log(2X))^L with sufficiently large L the full pair equals C_f,g(1)X plus the signed contribution of d,e>Z and de>X^(1+kappa), with error O_A(X/(log(2X))^A).",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "evidence_type": "written_proof",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+            "locator": "Equation (H.15i), combining the near-root mixed estimates and product sector"
+          }
+        ],
+        "assessment": "Internal source application and written proof scope. Repository navigation replay is deferred."
+      },
+      {
+        "id": "ARITH-HECKE-REMAINDER-SECOND-MOMENT",
+        "title": "Second moment of an individual signed Hecke divisor remainder",
+        "kind": "claim",
+        "status": "open",
+        "scope": "For every fixed 0<delta<1, Z=X^delta, the dyadic sum of |r_f,Z(n)|^2 is at least a constant times X log X. A matching upper bound holds for Z<=sqrt(X)/log^2(2X), hence exact order for 0<delta<1/2 and for logarithmically reduced square-root cutoffs with log exponent at least 2.",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "evidence_type": "written_proof",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+            "locator": "Proposition HeckeRemainderSecondMoment, the prime times small integer sector and squared lcm identity"
+          }
+        ],
+        "assessment": "Internal source application and written proof scope. Repository navigation replay is deferred."
+      },
+      {
+        "id": "ARITH-HECKE-DELTA-FULL-PAIR-GAUSSIAN-LOWER",
+        "title": "An unconditional lower bound for the full Delta pair",
+        "kind": "claim",
+        "status": "open",
+        "scope": "For every fixed B>0 the full Delta shift-one squared pair sum is at least a positive B-dependent constant times X (log X)^(-2) exp(B sqrt(log log X)). The application uses a fixed joint Gaussian box and the explicit Delta prime-power nonvanishing implication.",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "evidence_type": "written_proof",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+            "locator": "Proposition DeltaPairGaussianLowerBound and (G1)"
+          }
+        ],
+        "assessment": "Internal source application and written proof scope. Repository navigation replay is deferred."
+      },
+      {
+        "id": "EXT-ABC-BTT-FUNDAMENTAL-CUBIC-SPLITTING-COUNTS",
+        "title": "Uniform cubic counting with fundamental discriminants and prescribed unramified types",
+        "kind": "claim",
+        "status": "proved",
+        "scope": "Bhargava–Taniguchi–Thorne count negative fundamental cubic discriminants with finitely prescribed unramified splitting types. The relative local factors for even or odd Frobenius are both p/(2(p+1)), and the error for prescribed radical P is O_epsilon(P^(2/3)T^(2/3+epsilon)) after retaining the bounded T^(5/6) secondary term.",
+        "topic": "arithmetic",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/bhargava-taniguchi-thorne-2107.12819v2.pdf",
+            "sha256": "7d1bb7f36065bbe0d5dc19a307ca430b694f86144e27319f2f5f61c619f61e01",
+            "locator": "Theorem 1.3, equations (3)–(7), Table 1, and Section 5.2 on the everywhere non-totally-ramified baseline"
+          }
+        ],
+        "assessment": "Internal source application and written proof scope. Repository navigation replay is deferred."
+      },
+      {
+        "id": "EXT-ABC-RIDOUT-PADIC-RATIONAL-APPROXIMATION",
+        "title": "Ridout’s p-adic rational approximation bound",
+        "kind": "claim",
+        "status": "proved",
+        "scope": "For a fixed algebraic irrational in Q_q and each epsilon>0, the q-adic distance from any rational number of height H is at least c H^(-2-epsilon), with an ineffective positive constant depending on q, epsilon and the irrational.",
+        "topic": "arithmetic",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/bugeaud-kekec-mahler-p-adic.pdf",
+            "sha256": "1d4cd9f3d4fb8f362896b979387cabe2e37aef96f7616eac5a8a3252935795a8",
+            "locator": "Theorem 1.3, exact p-adic height form of Ridout’s theorem for an algebraic irrational"
+          }
+        ],
+        "assessment": "Internal source application and written proof scope. Repository navigation replay is deferred."
+      },
+      {
+        "id": "ARITH-ABC-FREY-INERT-TERMINAL-EDGE-COVERING",
+        "title": "Effective inert CM terminal-edge covering for the fixed-level Frey class set",
+        "kind": "claim",
+        "status": "proved",
+        "scope": "For an admissible K and a good inert prime q>=5, every prescribed oriented terminal edge in the Frey class set of size s occurs at step n-1 of the q-sphere starting at the CM root whenever n>=3 and q^((n-2)/2)>4(n-1)s. Only the good-prime Brandt spectrum and the full local inert sphere are required.",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "evidence_type": "written_proof",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
+            "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
+            "locator": "The full inert sphere in (CO2) and the explicit final-edge argument preceding (CO13a), applied on X"
+          }
+        ],
+        "assessment": "Internal source application and written proof scope. Repository navigation replay is deferred."
+      },
+      {
+        "id": "ARITH-ABC-FREY-TORIC-COEFFICIENT-THREE-EFFECTIVE",
+        "title": "Effective Frey toric denominator detection at coefficient prime 3",
+        "kind": "claim",
+        "status": "open",
+        "scope": "For fixed-level Frey radical R and every epsilon>0, one can choose an admissible imaginary quadratic K with 3 coprime to h_K and |d_K|<<_epsilon R^(2+epsilon), and an inert good q=1 modulo 3 with q<<log(3R). For n>=3 and q^((n-2)/2)>4(n-1)s, e_3^prim=v_3(i_5) and v_3(d_prim)=max(0,v_3(H)-2v_3(i_5)). One can take q^n<<R² log(3R)^5. The field is allowed to vary.",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "evidence_type": "written_proof",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
+            "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
+            "locator": "Bounded conductor at coefficient prime 3, (CO13b)"
+          }
+        ],
+        "assessment": "Internal source application and written proof scope. Repository navigation replay is deferred."
+      },
+      {
+        "id": "ARITH-ABC-FREY-ODD-TORSION-MARKING-LEVEL-LOWER-BOUND",
+        "title": "Elementary level cost of marking odd torsion translates away from the tower prime",
+        "kind": "claim",
+        "status": "proved",
+        "scope": "In a fixed q-inert ring-class tower, a nontrivial odd order r class at depth n represented by an integral prime-to-q ideal a satisfies (N a)^(r/2)>=q^n sqrt(|d_K|)/2. A common Eichler refinement marking every translate in a cyclic order-ell subgroup through away-from-q representatives at split good primes has index at least (q^n sqrt(|d_K|)/2)^(4/(ell+1)); the (CO13a) positivity test then fails for ell=3,5,7.",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "evidence_type": "written_proof",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
+            "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
+            "locator": "The level cost of marking odd torsion translates away from q, (CO13c)–(CO13d)"
+          },
+          {
+            "path": "arithmetic/sources/voight-quaternion-algebras-author.pdf",
+            "sha256": "a9316b834dbd500c52cd3a981c3205c9f4145b217042b213d23f696aee84b0f0",
+            "locator": "Lemma 23.5.15, split local Eichler path stabilizers and indices"
+          }
+        ],
+        "assessment": "Internal source application and written proof scope. Repository navigation replay is deferred."
+      },
+      {
+        "id": "ARITH-ABC-FREY-ODD-TORSION-MARKING-RIDOUT-BOUND",
+        "title": "Asymptotic obstruction to single-graph mixing by marking fixed odd torsion",
+        "kind": "claim",
+        "status": "open",
+        "scope": "Fix K, inert tower prime q and odd order r prime to q. For each epsilon>0 an integral prime-to-q ideal representing a nontrivial order-r class at depth n has norm >>_{K,q,r,epsilon} q^((1-epsilon)n). For an away-from-q refinement through good split representatives the (CO13a) sufficient spectral inequality fails at all sufficiently large n even for one nontrivial translate. The bound is ineffective and the scope is that particular level refinement.",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "evidence_type": "written_proof",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
+            "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
+            "locator": "Equation (CO13e), Hensel extraction, Hilbert 90, norm-height conversion and Ridout"
+          }
+        ],
+        "assessment": "Internal source application and written proof scope. Repository navigation replay is deferred."
       }
     ],
     "implications": [
@@ -389520,7 +389848,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-          "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
+          "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
           "locator": "Proof of Proposition HeckePairConstant: Hecke local series, normalized Euler product and positivity"
         }
       },
@@ -389536,7 +389864,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-          "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
+          "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
           "locator": "Theorem HeckeTruncatedPairs, (H.11)–(H.14), including the rectangular cutoff"
         }
       },
@@ -389551,14 +389879,14 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-          "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
+          "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
           "locator": "Proposition HeckeLargeDivisorReduction, exact expansion at Z=X^(2/15)"
         }
       },
       {
         "id": "HECKE-FULL-PAIR-IF-SIGNED-REMAINDER",
         "premises": [
-          "ARITH-HECKE-LARGE-DIVISOR-REDUCTION",
+          "ARITH-HECKE-NEAR-SQUARE-ROOT-PRODUCT-REDUCTION",
           "HYP-HECKE-LARGE-DIVISOR-PAIR-REMAINDER"
         ],
         "conclusion": "ARITH-SQUARED-HECKE-FIXED-SHIFT",
@@ -389566,8 +389894,8 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-          "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
-          "locator": "Proposition HeckeLargeDivisorReduction, the direction from the unestimated signed remainder to the full target; no graph-only route"
+          "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+          "locator": "Equation (H.15i), restricted residual equivalence"
         }
       },
       {
@@ -389580,7 +389908,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-          "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
+          "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
           "locator": "Proof of Proposition HeckePrimeInvarianceObstruction: integer-square parity at n=1 and the prime-power recurrence"
         }
       },
@@ -513120,7 +513448,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-          "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
+          "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
           "locator": "An effective surjective CM orbit, (CO2)"
         }
       },
@@ -513134,7 +513462,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-          "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
+          "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
           "locator": "Inversion and the scalar denominators, (CO1) and (CO3)"
         }
       },
@@ -513150,7 +513478,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-          "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
+          "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
           "locator": "Characters of exact conductor, (CO4)–(CO5)"
         }
       },
@@ -513164,7 +513492,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-          "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
+          "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
           "locator": "The local factor at the auxiliary prime, (CO6)–(CO7)"
         }
       },
@@ -513504,7 +513832,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-          "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
+          "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
           "locator": "Removing the conductor power from the denominator loss, (CO8)"
         }
       },
@@ -513519,7 +513847,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-          "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
+          "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
           "locator": "A smaller discriminant with the same splitting conditions, (CO9)–(CO10)"
         }
       },
@@ -513535,7 +513863,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-          "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
+          "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
           "locator": "Global central values and the Néron period, (CO11)–(CO12)"
         }
       },
@@ -513705,7 +514033,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-          "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
+          "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
           "locator": "Removing the odd class-number loss by simultaneous CM surjectivity, (CO13)"
         }
       },
@@ -513720,7 +514048,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-          "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
+          "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
           "locator": "The coefficient prime 2 for a prime discriminant"
         }
       },
@@ -513736,7 +514064,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-          "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
+          "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
           "locator": "An exact comparison using two auxiliary primes, (CO14)"
         }
       },
@@ -541659,7 +541987,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-          "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
+          "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
           "locator": "Section 2, degree-three estimate, square-Mobius convolution and partial summation in (H.5)"
         }
       },
@@ -541675,7 +542003,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-          "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
+          "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
           "locator": "Section 5, rectangular CRT mean and complementary-divisor summation by additive characters"
         }
       },
@@ -541691,7 +542019,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-          "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
+          "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
           "locator": "Equation (H.15b), corrected Henriot upper sieve and harmonic prime masses"
         }
       },
@@ -541723,6 +542051,150 @@
           "path": "arithmetic/GENUS_THREE_THREE_MARKED_ELLIPTIC_QUOTIENTS.md",
           "sha256": "5bf3a15ff9c008133d485cca975fab7e3fc4355e73b82110bbbc95cb1faa33ba",
           "locator": "Application to HG1: good reduction and Frobenius polynomial at 17, with P(1)=3456 and P(-1)=6912"
+        }
+      },
+      {
+        "id": "HECKE-AVERAGED-PROGRESSIONS-HYBRID",
+        "conclusion": "ARITH-HECKE-AVERAGED-PROGRESSION-ERROR",
+        "premises": [
+          "EXT-HECKE-GALLAGHER-HYBRID-LARGE-SIEVE",
+          "EXT-HECKE-LEVEL-ONE-SYMMETRIC-SQUARE-FUNCTIONAL-EQUATION",
+          "EXT-HECKE-CLASSICAL-IDENTITIES-AND-BOUNDS",
+          "EXT-PAIR-PRIMITIVE-HENRIOT-UPPER"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+          "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+          "locator": "Equations (AP2)–(AP5), primitive conductors, hybrid square means and logarithmic weight truncation"
+        }
+      },
+      {
+        "id": "HECKE-AVERAGED-PROGRESSIONS-TO-MIXED",
+        "conclusion": "ARITH-HECKE-SQUARE-ROOT-ONE-ENDPOINT",
+        "premises": [
+          "ARITH-HECKE-AVERAGED-PROGRESSION-ERROR",
+          "ARITH-HECKE-TRUNCATED-PAIR",
+          "ARITH-HECKE-SYMMETRIC-SQUARE-UNTWISTED-SUM"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+          "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+          "locator": "Section 5, use the unit residues for the truncated endpoint, rectangular constant and (H.11)"
+        }
+      },
+      {
+        "id": "HECKE-PRODUCT-SECTOR-PASCADI",
+        "conclusion": "ARITH-HECKE-NEAR-SQUARE-ROOT-PRODUCT-SECTOR",
+        "premises": [
+          "EXT-HECKE-PASCADI-TRILINEAR-KLOOSTERMAN-FRACTIONS",
+          "ARITH-HECKE-SYMMETRIC-SQUARE-UNTWISTED-SUM",
+          "ARITH-HECKE-TRUNCATED-PAIR"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+          "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+          "locator": "Poisson and the coprime Euler correction followed by Pascadi (4.11), with the near-root aspect ratio"
+        }
+      },
+      {
+        "id": "HECKE-FULL-HYPERBOLA-THROUGH-PASCADI",
+        "conclusion": "ARITH-HECKE-HYPERBOLIC-TRUNCATION",
+        "premises": [
+          "ARITH-HECKE-NEAR-SQUARE-ROOT-PRODUCT-SECTOR",
+          "ARITH-HECKE-SQUARE-ROOT-ONE-ENDPOINT",
+          "ARITH-HECKE-AVERAGED-PROGRESSION-ERROR",
+          "ARITH-HECKE-SYMMETRIC-SQUARE-UNTWISTED-SUM"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+          "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+          "locator": "Product sector, mixed estimates and the Mellin-hybrid small-divisor corners"
+        }
+      },
+      {
+        "id": "HECKE-COMBINED-NEAR-SQUARE-ROOT-REDUCTION",
+        "conclusion": "ARITH-HECKE-NEAR-SQUARE-ROOT-PRODUCT-REDUCTION",
+        "premises": [
+          "ARITH-HECKE-SQUARE-ROOT-ONE-ENDPOINT",
+          "ARITH-HECKE-NEAR-SQUARE-ROOT-PRODUCT-SECTOR"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+          "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+          "locator": "Equation (H.15i), shrinking the surviving region after the sharp product gate"
+        }
+      },
+      {
+        "id": "HECKE-INDIVIDUAL-TAIL-L2",
+        "conclusion": "ARITH-HECKE-REMAINDER-SECOND-MOMENT",
+        "premises": [
+          "EXT-HECKE-CLASSICAL-IDENTITIES-AND-BOUNDS",
+          "ARITH-HECKE-SYMMETRIC-SQUARE-UNTWISTED-SUM",
+          "EXT-HECKE-MANGEREL-PRIME-MASS",
+          "EXT-PAIR-PRIMITIVE-HENRIOT-UPPER"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+          "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+          "locator": "Section 5, (L2) and the matching upper bound by the shifted local Euler factors"
+        }
+      },
+      {
+        "id": "HECKE-DELTA-FULL-PAIR-FIXED-GAUSSIAN-BOX",
+        "conclusion": "ARITH-HECKE-DELTA-FULL-PAIR-GAUSSIAN-LOWER",
+        "premises": [
+          "EXT-HECKE-CLASSICAL-IDENTITIES-AND-BOUNDS",
+          "EXT-HECKE-KLURMAN-MANGEREL-JOINT-NORMAL-LAW"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+          "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+          "locator": "Equation (G1); admissibility, assumption (A), and a fixed box in the joint unsigned normal law"
+        }
+      },
+      {
+        "id": "FREY-PRIME-THREE-BTT-AND-SPHERE",
+        "conclusion": "ARITH-ABC-FREY-TORIC-COEFFICIENT-THREE-EFFECTIVE",
+        "premises": [
+          "EXT-ABC-BTT-FUNDAMENTAL-CUBIC-SPLITTING-COUNTS",
+          "ARITH-ABC-FREY-INERT-TERMINAL-EDGE-COVERING",
+          "ARITH-ABC-FREY-PRIMITIVE-TORIC-DENOMINATOR"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
+          "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
+          "locator": "Equation (CO13b), cubic counting, terminal-edge covering as in (CO13a), and primitive Fourier inversion"
+        }
+      },
+      {
+        "id": "FREY-ODD-TORSION-RIDOUT-LEVEL-BARRIER",
+        "conclusion": "ARITH-ABC-FREY-ODD-TORSION-MARKING-RIDOUT-BOUND",
+        "premises": [
+          "EXT-ABC-RIDOUT-PADIC-RATIONAL-APPROXIMATION",
+          "ARITH-ABC-FREY-ODD-TORSION-MARKING-LEVEL-LOWER-BOUND"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
+          "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
+          "locator": "Equation (CO13e), p-adic root extraction and the level cost for primitive good split representatives"
         }
       }
     ],
@@ -601096,7 +601568,13 @@
             "https://arxiv.org/pdf/2107.12819",
             "https://arxiv.org/pdf/2107.12819v2"
           ],
-          "local_sources": [],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/bhargava-taniguchi-thorne-2107.12819v2.pdf",
+              "sha256": "7d1bb7f36065bbe0d5dc19a307ca430b694f86144e27319f2f5f61c619f61e01",
+              "locator": "Theorem 1.3, equations (3)–(7), Table 1, and Section 5.2 on the everywhere non-totally-ramified baseline"
+            }
+          ],
           "identifiers": {},
           "resource_type": "paper",
           "uses": [
@@ -601124,6 +601602,15 @@
               "nodes": [
                 "EXT-ABC-DAVENPORT-HEILBRONN-POSITIVE-FUNDAMENTAL-CUBIC-FIELDS",
                 "ARITH-ABC-DEGREE-36-AND-54-CUBIC-FIELD-COUNT-PRIME-PATH-BOUNDS"
+              ]
+            },
+            {
+              "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
+              "locator": "Equation (CO13b), cubic fields with prescribed signs and no total local ramification",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ABC-BTT-FUNDAMENTAL-CUBIC-SPLITTING-COUNTS",
+                "ARITH-ABC-FREY-TORIC-COEFFICIENT-THREE-EFFECTIVE"
               ]
             }
           ],
@@ -631725,6 +632212,242 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read Theorem 2.1(6) and the associated completed-function growth argument; applied to the cuspidal Gelbart–Jacquet lift."
+        },
+        {
+          "id": "EXT-HECKE-PASCADI-TRILINEAR-KLOOSTERMAN-FRACTIONS",
+          "title": "Sums of Kloosterman fractions and applications",
+          "citation": "A. Pascadi, arXiv:2611.34917v1, 25 November 2026.",
+          "identifiers": {
+            "arxiv": "2611.34917v1"
+          },
+          "urls": [
+            "https://arxiv.org/abs/2611.34917v1"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/pascadi-kloosterman-fractions-2611.34917v1.pdf",
+              "sha256": "70c3a6d3f6d15cf5decd1b2c45af426e6ed93c88e69844c2c360d599094e85b8",
+              "locator": "Theorem 4.7 and its equation (4.11), pp. 41–42; dyadic M,N,A, arbitrary complex weights, L>=1 and multiplier ±1"
+            }
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+              "locator": "Equation (H.15g) and its exponent budget (H.15h)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-PASCADI-TRILINEAR-KLOOSTERMAN-FRACTIONS",
+                "ARITH-HECKE-NEAR-SQUARE-ROOT-PRODUCT-SECTOR",
+                "ARITH-HECKE-HYPERBOLIC-TRUNCATION"
+              ]
+            }
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Inspected the dyadic statement, displayed equation (4.11) and the application normalization; the spectral proof is an imported preprint result."
+        },
+        {
+          "id": "EXT-HECKE-GALLAGHER-HYBRID-LARGE-SIEVE",
+          "title": "Critical Zeros and Unconditional Mean Value Theorems for twisted PGL(2) and PGL(3) L-functions",
+          "citation": "J. B. Conrey, C.-H. Kwan, Y. Lin and C. L. Turnage-Butterbaugh, arXiv:2607.00282v1.",
+          "identifiers": {
+            "arxiv": "2607.00282v1"
+          },
+          "urls": [
+            "https://arxiv.org/abs/2607.00282v1",
+            "https://doi.org/10.1007/BF01403187"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/conrey-kwan-lin-turnage-butterbaugh-2607.00282v1.pdf",
+              "sha256": "f39921db3546b0ae143642c909f68cd494d7ae2ee71ee73791b6566d67b99975",
+              "locator": "Lemma 3.2 and equation (3.2), Gallagher hybrid large sieve for primitive characters"
+            }
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+              "locator": "Equation (AP3) and the two small-divisor corners",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-GALLAGHER-HYBRID-LARGE-SIEVE",
+                "ARITH-HECKE-AVERAGED-PROGRESSION-ERROR",
+                "ARITH-HECKE-HYPERBOLIC-TRUNCATION"
+              ]
+            }
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Exact hybrid statement inspected in Lemma 3.2 and equation (3.2). The written application additionally gives its elementary reduction to the multiplicative large sieve."
+        },
+        {
+          "id": "EXT-HECKE-JIANG-LU-RANKIN-SELBERG-PROGRESSION",
+          "title": "Correlations of multiplicative functions with automorphic L-functions",
+          "citation": "Y. Jiang and G. Lü, arXiv:2204.08215v1, Proposition 4.2.",
+          "identifiers": {
+            "arxiv": "2204.08215v1"
+          },
+          "urls": [
+            "https://arxiv.org/abs/2204.08215v1"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/jiang-lu-correlations-2204.08215v1.pdf",
+              "sha256": "4cc2a945bca509eb21bc8fc2413f987100da504daa614876a88fece6595a7ab7",
+              "locator": "Proposition 4.2, PDF p. 11, auxiliary squarefree dilation d=1 and unit class; all q<X^(2/5-epsilon)"
+            }
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+              "locator": "Alternative one-endpoint estimate after (AP5)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-JIANG-LU-RANKIN-SELBERG-PROGRESSION"
+              ]
+            }
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Inspected Proposition 4.2 with d=1 and checked the local principal factor against (H.1)."
+        },
+        {
+          "id": "EXT-HECKE-KLURMAN-MANGEREL-JOINT-NORMAL-LAW",
+          "title": "Monotone chains of Fourier coefficients of Hecke cusp forms",
+          "citation": "O. Klurman and A. P. Mangerel, arXiv:2009.03225v1, Propositions 1.15 and 3.1.",
+          "identifiers": {
+            "arxiv": "2009.03225v1"
+          },
+          "urls": [
+            "https://arxiv.org/abs/2009.03225v1"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/klurman-mangerel-monotone-chains-2009.03225v1.pdf",
+              "sha256": "f2e20f21aab443bbbc1fcb841bff0600d25b73b307bc985fba80555e83b1a084",
+              "locator": "Definition 1.5, assumption (A), and Propositions 1.15 and 3.1, fixed shifts and unsigned coefficients"
+            }
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+              "locator": "Equation (G1), unsigned joint Gaussian law at (0,1)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KLURMAN-MANGEREL-JOINT-NORMAL-LAW",
+                "ARITH-HECKE-DELTA-FULL-PAIR-GAUSSIAN-LOWER"
+              ]
+            }
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Inspected the two primary statements and assumption (A), which is proved for Delta at the application."
+        },
+        {
+          "id": "REF-HECKE-HARCOS-UNIFORM-APPROXIMATE-FUNCTIONAL-EQUATION",
+          "title": "Uniform approximate functional equation for principal L-functions",
+          "citation": "G. Harcos, arXiv:math/0111312v3, proof of Theorem 1.",
+          "identifiers": {
+            "arxiv": "math/0111312v3"
+          },
+          "urls": [
+            "https://arxiv.org/abs/math/0111312v3"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+              "locator": "Equation (AP3), Gaussian Mellin construction",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-AVERAGED-PROGRESSION-ERROR"
+              ]
+            }
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "The Mellin argument at the required σ-range is supplied in the canonical proof; this reference gives the standard central-line construction."
+        },
+        {
+          "id": "REF-ABC-RIDOUT-PADIC-THUE-SIEGEL-ROTH-1958",
+          "title": "The p-adic generalization of the Thue–Siegel–Roth theorem",
+          "citation": "D. Ridout, Mathematika 5 (1958), 40–48.",
+          "identifiers": {
+            "doi": "10.1112/S0025579300001339"
+          },
+          "urls": [
+            "https://doi.org/10.1112/S0025579300001339"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
+              "locator": "Equation (CO13e), ineffective rational approximation bound",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ABC-RIDOUT-PADIC-RATIONAL-APPROXIMATION",
+                "ARITH-ABC-FREY-ODD-TORSION-MARKING-RIDOUT-BOUND"
+              ]
+            }
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "The precise application uses the theorem stated in the retained Bugeaud–Kekeç formulation."
+        },
+        {
+          "id": "REF-ABC-BUGEAUD-KEKEC-RIDOUT-HEIGHT-FORM",
+          "title": "On Mahler’s classification of p-adic numbers",
+          "citation": "Y. Bugeaud and G. Kekeç, Theorem 1.3.",
+          "identifiers": {},
+          "urls": [
+            "https://doi.org/10.1017/S0004972718000515"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/bugeaud-kekec-mahler-p-adic.pdf",
+              "sha256": "1d4cd9f3d4fb8f362896b979387cabe2e37aef96f7616eac5a8a3252935795a8",
+              "locator": "Theorem 1.3, exact p-adic height form of Ridout’s theorem for an algebraic irrational"
+            }
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
+              "locator": "Equation (CO13e), rational height and one q-adic error",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ABC-RIDOUT-PADIC-RATIONAL-APPROXIMATION",
+                "ARITH-ABC-FREY-ODD-TORSION-MARKING-RIDOUT-BOUND"
+              ]
+            }
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Read Theorem 1.3, including the irrationality and height hypotheses."
+        },
+        {
+          "id": "REF-HECKE-PAL-PAL-AVERAGED-GL3-SHIFTS",
+          "title": "On shifted convolution sums of GL(3)-Fourier coefficients with an average over shifts",
+          "citation": "R. Pal and S. Pal, arXiv:2510.15799v1, Theorem 1 and Remark 1.",
+          "identifiers": {
+            "arxiv": "2510.15799v1"
+          },
+          "urls": [
+            "https://arxiv.org/abs/2510.15799v1"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+              "locator": "After (H.15i), the average-over-shifts comparison",
+              "role": "context",
+              "nodes": [
+                "HYP-HECKE-LARGE-DIVISOR-PAIR-REMAINDER"
+              ]
+            }
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Read Theorem 1 and Remark 1; the power saving is for an average with N^(1/6+epsilon)<=H<=N^(1/2-epsilon)."
         }
       ],
       "internal_citations": [
@@ -675140,7 +675863,7 @@
         },
         {
           "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-          "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
+          "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
           "role": "proof",
           "claims": [
             "ARITH-SQUARED-HECKE-FIXED-SHIFT",
@@ -675151,7 +675874,14 @@
             "ARITH-HECKE-ROUGH-MEANS-UNDER-AUT",
             "ARITH-HECKE-SYMMETRIC-SQUARE-UNTWISTED-SUM",
             "ARITH-HECKE-ONE-TRUNCATED-ENDPOINT",
-            "ARITH-HECKE-FULL-PAIR-LINEAR-UPPER-BOUND"
+            "ARITH-HECKE-FULL-PAIR-LINEAR-UPPER-BOUND",
+            "ARITH-HECKE-AVERAGED-PROGRESSION-ERROR",
+            "ARITH-HECKE-SQUARE-ROOT-ONE-ENDPOINT",
+            "ARITH-HECKE-HYPERBOLIC-TRUNCATION",
+            "ARITH-HECKE-NEAR-SQUARE-ROOT-PRODUCT-SECTOR",
+            "ARITH-HECKE-NEAR-SQUARE-ROOT-PRODUCT-REDUCTION",
+            "ARITH-HECKE-REMAINDER-SECOND-MOMENT",
+            "ARITH-HECKE-DELTA-FULL-PAIR-GAUSSIAN-LOWER"
           ],
           "dependencies": [
             "EXT-HECKE-CLASSICAL-IDENTITIES-AND-BOUNDS",
@@ -675161,7 +675891,11 @@
             "EXT-HECKE-FRIEDLANDER-IWANIEC-DEGREE-THREE",
             "EXT-HECKE-LEVEL-ONE-SYMMETRIC-SQUARE-FUNCTIONAL-EQUATION",
             "EXT-PAIR-PRIMITIVE-HENRIOT-UPPER",
-            "EXT-HECKE-MANGEREL-PRIME-MASS"
+            "EXT-HECKE-MANGEREL-PRIME-MASS",
+            "EXT-HECKE-PASCADI-TRILINEAR-KLOOSTERMAN-FRACTIONS",
+            "EXT-HECKE-GALLAGHER-HYBRID-LARGE-SIEVE",
+            "EXT-HECKE-JIANG-LU-RANKIN-SELBERG-PROGRESSION",
+            "EXT-HECKE-KLURMAN-MANGEREL-JOINT-NORMAL-LAW"
           ],
           "gaps": [
             "HYP-HECKE-LARGE-DIVISOR-PAIR-REMAINDER",
@@ -675215,9 +675949,49 @@
                 "ARITH-HECKE-LARGE-DIVISOR-REDUCTION"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition DeltaPairGaussianLowerBound.** For every fixed \\(B>0\\),",
+              "kind": "proposition",
+              "line": 468,
+              "title": "Proposition DeltaPairGaussianLowerBound.** For every fixed \\(B>0\\),",
+              "nodes": [
+                "ARITH-HECKE-DELTA-FULL-PAIR-GAUSSIAN-LOWER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition HeckeAveragedProgressions.** Define \\(E_g(X;q,b)=\\sum_{n\\le X,\\ n\\equiv b\\bmod q}a_g(n)-\\kappa_g(q)X\\)",
+              "kind": "proposition",
+              "line": 529,
+              "title": "Proposition HeckeAveragedProgressions.** Define \\(E_g(X;q,b)=\\sum_{n\\le X,\\ n\\equiv b\\bmod q}a_g(n)-\\kappa_g(q)X\\)",
+              "nodes": [
+                "ARITH-HECKE-AVERAGED-PROGRESSION-ERROR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition HeckeRemainderSecondMoment.** For every fixed \\(0<\\delta<1\\), put \\(Z=X^\\delta\\).",
+              "kind": "proposition",
+              "line": 1099,
+              "title": "Proposition HeckeRemainderSecondMoment.** For every fixed \\(0<\\delta<1\\), put \\(Z=X^\\delta\\).",
+              "nodes": [
+                "ARITH-HECKE-REMAINDER-SECOND-MOMENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem HeckeHyperbolicTruncation.** Fix the same level-one forms",
+              "kind": "theorem",
+              "line": 791,
+              "title": "Theorem HeckeHyperbolicTruncation.** Fix the same level-one forms",
+              "nodes": [
+                "ARITH-HECKE-HYPERBOLIC-TRUNCATION"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "Level-one local identities, exact main constant, enhanced truncated estimates, full linear upper bound, and the remaining coupled double-large divisor estimate."
+          "explanation": "Level-one local identities, exact main constant, near-square-root mixed estimates, hyperbolic truncation, bounds for the full pair and the remaining coupled product tail."
         },
         {
           "path": "arithmetic/SQUAREFREE_TWIN_CORRELATION_NEAR_ZERO.md",
@@ -840483,7 +841257,7 @@
         },
         {
           "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-          "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
+          "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
           "claims": [
             "ARITH-ABC-FREY-SURJECTIVE-RING-CLASS-ORBIT",
             "ARITH-ABC-FREY-TORIC-SCALAR-DENOMINATOR",
@@ -840495,18 +841269,24 @@
             "ARITH-ABC-FREY-TORIC-ODD-PRIMARY-SATURATION",
             "ARITH-ABC-FREY-TORIC-DYADIC-SATURATION",
             "ARITH-ABC-FREY-TORIC-EXACT-TWO-ORBIT-DENOMINATOR",
-            "ARITH-FREY-UNMARKED-POWER-TRACE-DENOMINATOR-OBSTRUCTION"
+            "ARITH-FREY-UNMARKED-POWER-TRACE-DENOMINATOR-OBSTRUCTION",
+            "ARITH-ABC-FREY-INERT-TERMINAL-EDGE-COVERING",
+            "ARITH-ABC-FREY-TORIC-COEFFICIENT-THREE-EFFECTIVE",
+            "ARITH-ABC-FREY-ODD-TORSION-MARKING-LEVEL-LOWER-BOUND",
+            "ARITH-ABC-FREY-ODD-TORSION-MARKING-RIDOUT-BOUND"
           ],
           "dependencies": [
             "ARITH-ABC-FREY-FIXED-LEVEL-UNIT-MONODROMY",
-            "ARITH-ABC-FREY-TORIC-PROJECTOR-EXACT"
+            "ARITH-ABC-FREY-TORIC-PROJECTOR-EXACT",
+            "EXT-ABC-BTT-FUNDAMENTAL-CUBIC-SPLITTING-COUNTS",
+            "EXT-ABC-RIDOUT-PADIC-RATIONAL-APPROXIMATION"
           ],
           "gaps": [
             "GAP-ARITH-ABC-FREY-FIXED-LEVEL-UNWEIGHTED-NORM"
           ],
           "statements": [],
           "role": "proof",
-          "explanation": "Uniform surjective CM orbit by fixed-level Brandt mixing, exact inversion and all-prime scalar denominator formula, including primitive characters. The unregularized exact-conductor spherical local integral is explicit. Depth-independent Fourier loss, its Burgess improvement, and the exact global period normalization are proved. Simultaneous CM surjectivity and the ramified local edge give exact denominator recovery up to the bounded component correction at arbitrary depth. The dyadic comparison has an explicit depth by mixing on the edge class set; the unmarked trace obstruction concerns abstract integral multigraphs."
+          "explanation": "Uniform surjective CM orbit by fixed-level Brandt mixing, exact inversion and all-prime scalar denominator formula, including primitive characters. The unregularized exact-conductor spherical local integral is explicit. Depth-independent Fourier loss, its Burgess improvement, and the exact global period normalization are proved. Simultaneous CM surjectivity and the ramified local edge give exact denominator recovery up to the bounded component correction at arbitrary depth. The dyadic comparison has an explicit depth by mixing on the edge class set; the unmarked trace obstruction concerns abstract integral multigraphs. A varying-field coefficient-prime 3 result and elementary and p-adic barriers for one fixed-field level refinement are proved."
         },
         {
           "path": "arithmetic/sources/chida-hsieh-anticyclotomic-special-values.pdf",
@@ -870467,7 +871247,7 @@
         },
         {
           "path": "arithmetic/RAMANUJAN_PETERSSON_DEPENDENCY_AUDIT.md",
-          "sha256": "ae1b392bc8f1ff5c4bfc22d919d7565252eb6f4a256541381192bdcb7ec0cb0c",
+          "sha256": "f2a1571a5048d92742072af9668e9217effd5d00eaf1a03c9016221db3f8c82b",
           "role": "reference",
           "claims": [],
           "dependencies": [
@@ -870480,7 +871260,15 @@
             "ARITH-PAIR-PRIMITIVE-QUATERNARY-LOCAL-GLOBAL",
             "ARITH-PAIR-PRIMITIVE-UNIFORM-COEFFICIENT",
             "ARITH-FROBENIUS-TOWER-PRIMARY-INVARIANT-FACTORS",
-            "ARITH-GENUS-THREE-HG1-LOCAL-THREE-TORSION-TOWER-AT-17"
+            "ARITH-GENUS-THREE-HG1-LOCAL-THREE-TORSION-TOWER-AT-17",
+            "ARITH-HECKE-SQUARE-ROOT-ONE-ENDPOINT",
+            "ARITH-HECKE-HYPERBOLIC-TRUNCATION",
+            "ARITH-HECKE-NEAR-SQUARE-ROOT-PRODUCT-SECTOR",
+            "ARITH-HECKE-NEAR-SQUARE-ROOT-PRODUCT-REDUCTION",
+            "ARITH-HECKE-REMAINDER-SECOND-MOMENT",
+            "ARITH-ABC-FREY-TORIC-COEFFICIENT-THREE-EFFECTIVE",
+            "ARITH-ABC-FREY-ODD-TORSION-MARKING-LEVEL-LOWER-BOUND",
+            "ARITH-ABC-FREY-ODD-TORSION-MARKING-RIDOUT-BOUND"
           ],
           "gaps": [
             "ARITH-SQUARED-HECKE-FIXED-SHIFT",
@@ -870491,6 +871279,78 @@
           ],
           "statements": [],
           "explanation": "Source-level comparison of Axiom’s pinned classical theorem, the actual arithmetic proof dependencies, and ranked remaining obligations."
+        },
+        {
+          "path": "arithmetic/sources/pascadi-kloosterman-fractions-2611.34917v1.pdf",
+          "sha256": "70c3a6d3f6d15cf5decd1b2c45af426e6ed93c88e69844c2c360d599094e85b8",
+          "role": "reference",
+          "claims": [],
+          "dependencies": [
+            "EXT-HECKE-PASCADI-TRILINEAR-KLOOSTERMAN-FRACTIONS"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact preprint edition for the trilinear inverse-phase estimate in the hyperbolic truncation."
+        },
+        {
+          "path": "arithmetic/sources/conrey-kwan-lin-turnage-butterbaugh-2607.00282v1.pdf",
+          "sha256": "f39921db3546b0ae143642c909f68cd494d7ae2ee71ee73791b6566d67b99975",
+          "role": "reference",
+          "claims": [],
+          "dependencies": [
+            "EXT-HECKE-GALLAGHER-HYBRID-LARGE-SIEVE"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Retained author preprint stating the exact Gallagher hybrid large sieve used in (AP3)."
+        },
+        {
+          "path": "arithmetic/sources/jiang-lu-correlations-2204.08215v1.pdf",
+          "sha256": "4cc2a945bca509eb21bc8fc2413f987100da504daa614876a88fece6595a7ab7",
+          "role": "reference",
+          "claims": [],
+          "dependencies": [
+            "EXT-HECKE-JIANG-LU-RANKIN-SELBERG-PROGRESSION"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Primary Proposition 4.2 for the alternate individual progression argument."
+        },
+        {
+          "path": "arithmetic/sources/klurman-mangerel-monotone-chains-2009.03225v1.pdf",
+          "sha256": "f2e20f21aab443bbbc1fcb841bff0600d25b73b307bc985fba80555e83b1a084",
+          "role": "reference",
+          "claims": [],
+          "dependencies": [
+            "EXT-HECKE-KLURMAN-MANGEREL-JOINT-NORMAL-LAW"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Primary joint unsigned Gaussian law and simultaneous support result for fixed shifts."
+        },
+        {
+          "path": "arithmetic/sources/bhargava-taniguchi-thorne-2107.12819v2.pdf",
+          "sha256": "7d1bb7f36065bbe0d5dc19a307ca430b694f86144e27319f2f5f61c619f61e01",
+          "role": "reference",
+          "claims": [],
+          "dependencies": [
+            "EXT-ABC-BTT-FUNDAMENTAL-CUBIC-SPLITTING-COUNTS"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact local specification formula and uniform error for the coefficient-prime 3 field choice."
+        },
+        {
+          "path": "arithmetic/sources/bugeaud-kekec-mahler-p-adic.pdf",
+          "sha256": "1d4cd9f3d4fb8f362896b979387cabe2e37aef96f7616eac5a8a3252935795a8",
+          "role": "reference",
+          "claims": [],
+          "dependencies": [
+            "EXT-ABC-RIDOUT-PADIC-RATIONAL-APPROXIMATION"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Author manuscript quoting the exact p-adic Roth theorem applied to the odd torsion translates."
         }
       ]
     },
