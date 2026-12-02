@@ -4,7 +4,9 @@
 #include <bit>
 #include <iomanip>
 #include <iostream>
+#include <numeric>
 #include <stdexcept>
+#include <string_view>
 #include <vector>
 
 namespace {
@@ -188,11 +190,228 @@ void check(unsigned p, unsigned depth, unsigned families, unsigned quota) {
     }
 }
 
+void check_anchor_good_classes() {
+    constexpr unsigned p = 101, depth = 5, families = 4, quota = 39, start = 32;
+    using Wide = unsigned __int128;
+    const Moduli moduli{p, depth};
+    auto join = moduli;
+    join.coarse = power(p, 3);
+    join.high = join.full / join.coarse;
+    join.point_bits = std::bit_width(join.high * p - 1);
+    const unsigned coarse_quotient = moduli.coarse / join.coarse;
+    const unsigned high = moduli.high;
+    const auto weights = weights_at_zero(moduli);
+    std::vector<Word> constants;
+    for (const auto& weight : weights) constants.push_back(weight.constant % join.coarse);
+    const unsigned prefix = erdos404::first_complete(constants, join.coarse);
+    if (prefix > start || start + families * quota > weights.size()) {
+        throw std::runtime_error("anchor and reservoir sites are not disjoint");
+    }
+    std::cout << "p=" << p << ", depth " << depth << ", anchor prefix " << prefix
+              << " covers p^3; " << families << " reservoirs of " << quota
+              << " sites start at offset " << start << '\n';
+
+    std::vector<unsigned> coarse_increments(p);
+    for (unsigned i = 0; i < families; ++i) {
+        const auto left = enumerate(weights, start + i, families, quota / 2, join, false);
+        const auto right = enumerate(weights, start + i + families * (quota / 2), families,
+                                     quota - quota / 2, join, true);
+        auto packed = zero_points(left, right, join);
+        const Word total = packed.size();
+        if (!total) throw std::runtime_error("empty anchored reservoir");
+        const auto points = count_points(packed, p);
+
+        // The p^5*u term does not affect the p^4 coarse label.
+        std::vector<Word> coarse(coarse_quotient);
+        for (const auto& point : points) coarse[point.constant % coarse_quotient] += point.multiplicity;
+        Word squared = 0;
+        for (const Word count : coarse) squared += count * count;
+        std::vector<Word> convolved(coarse_quotient);
+        for (unsigned x = 0; x < coarse_quotient; ++x) {
+            for (unsigned y = 0; y < coarse_quotient; ++y) {
+                convolved[(x + y) % coarse_quotient] += coarse[x] * coarse[y];
+            }
+        }
+        Wide fourth = 0;
+        for (const Word count : convolved) fourth += Wide(count) * count;
+        const Wide total2 = Wide(total) * total, total4 = total2 * total2;
+        const Wide e2_numerator = coarse_quotient * Wide(squared) - total2;
+        const Wide e4_numerator = coarse_quotient * fourth - total4;
+        if (e2_numerator * 100 >= total2 || e4_numerator * 1000000 >= total4) {
+            throw std::runtime_error("coarse Fourier moment bound exceeds the certified threshold");
+        }
+
+        unsigned minimum = high, min_good = coarse_quotient;
+        double maximum_collision = 0;
+        std::vector<Word> collisions(coarse_quotient);
+        std::vector<unsigned> support(coarse_quotient);
+        std::vector<unsigned> counts(coarse_quotient * high);
+        for (unsigned u = 0; u < p; ++u) {
+            std::fill(counts.begin(), counts.end(), 0);
+            std::fill(collisions.begin(), collisions.end(), 0);
+            std::fill(support.begin(), support.end(), 0);
+            for (const auto [value, derivative, multiplicity] : points) {
+                const unsigned lower = value % coarse_quotient;
+                const unsigned upper = value / coarse_quotient;
+                const unsigned shifted = (upper + Word(p) * u * derivative) % high;
+                auto& n = counts[lower * high + shifted];
+                support[lower] += n == 0;
+                collisions[lower] += Word(multiplicity) * (2 * Word(n) + multiplicity);
+                n += multiplicity;
+            }
+            unsigned good = 0;
+            for (unsigned b = 0; b < coarse_quotient; ++b) {
+                // Kneser's bound for a proper sum is M + (families-2)M/p.
+                if (coarse[b]) {
+                    // The reciprocal of the conditional collision bounds the support.
+                    good += high * Word(p + families - 2) * collisions[b]
+                            < Word(families * p) * coarse[b] * coarse[b];
+                    maximum_collision = std::max(maximum_collision,
+                        double(high) * collisions[b] / coarse[b] / coarse[b]);
+                }
+            }
+            if (!good) throw std::runtime_error("empty reservoir of good coarse classes");
+            min_good = std::min(min_good, good);
+            minimum = std::min(minimum, *std::min_element(support.begin(), support.end()));
+            coarse_increments[u] += good - 1;
+        }
+        std::cout << "  " << total << " masks, min high support " << minimum
+                  << ", min good coarse classes " << min_good << ", max p^2 c_b="
+                  << std::setprecision(9) << maximum_collision
+                  << ", coarse e2=" << double(e2_numerator) / double(total2)
+                  << ", coarse e4=" << double(e4_numerator) / double(total4) << '\n';
+    }
+    if (*std::min_element(coarse_increments.begin(), coarse_increments.end()) < coarse_quotient - 1) {
+        throw std::runtime_error("good classes do not cover the coarse quotient");
+    }
+}
+
+void check_anchor_surplus_257(unsigned depth, unsigned anchor_exponent,
+                              unsigned coarse_exponent, unsigned start, unsigned quota) {
+    constexpr unsigned p = 257, families = 10;
+    using Wide = unsigned __int128;
+    const Moduli moduli{p, depth};
+    auto join = moduli;
+    join.coarse = power(p, anchor_exponent);
+    join.high = join.full / join.coarse;
+    join.point_bits = std::bit_width(join.high * p - 1);
+    const unsigned q = power(p, coarse_exponent - anchor_exponent);
+    const unsigned high = power(p, depth + 1 - coarse_exponent);
+    const unsigned rows_per_coarse_class = high / p;
+    const unsigned rows = q * rows_per_coarse_class;
+    const auto weights = weights_at_zero(moduli);
+    std::vector<Word> constants;
+    for (const auto& weight : weights) constants.push_back(weight.constant % join.coarse);
+    const unsigned prefix = erdos404::first_complete(constants, join.coarse);
+    if (prefix > start || start + families * quota > weights.size()) {
+        throw std::runtime_error("anchor and reservoir sites are not disjoint");
+    }
+    std::cout << "p=" << p << ", depth " << depth << ", anchor prefix " << prefix
+              << " covers p^" << anchor_exponent << ", coarse p^" << coarse_exponent
+              << "; " << families << " reservoirs of " << quota
+              << " sites start at offset " << start << '\n';
+
+    std::vector<unsigned> inverse(p);
+    inverse[1] = 1;
+    for (unsigned a = 2; a < p; ++a) inverse[a] = p - (p / a) * inverse[p % a] % p;
+    const auto row_index = [=](unsigned value) {
+        return (value % q) * rows_per_coarse_class + (value / q) % rows_per_coarse_class;
+    };
+    for (unsigned i = 0; i < families; ++i) {
+        const auto left = enumerate(weights, start + i, families, quota / 2, join, false);
+        const auto right = enumerate(weights, start + i + families * (quota / 2), families,
+                                     quota - quota / 2, join, true);
+        auto packed = zero_points(left, right, join);
+        const Word total = packed.size();
+        if (!total) throw std::runtime_error("empty anchored reservoir");
+        const auto points = count_points(packed, p);
+
+        std::vector<Word> coarse(q);
+        std::vector<unsigned> offsets(rows + 1);
+        for (const auto& point : points) {
+            coarse[point.constant % q] += point.multiplicity;
+            ++offsets[row_index(point.constant) + 1];
+        }
+        std::partial_sum(offsets.begin(), offsets.end(), offsets.begin());
+        auto cursor = offsets;
+        std::vector<Point> by_row(points.size());
+        for (const auto& point : points) by_row[cursor[row_index(point.constant)]++] = point;
+
+        Word squared = 0;
+        Wide fourth = 0;
+        for (const Word count : coarse) {
+            const Word count2 = count * count;
+            squared += count2;
+            fourth += Wide(count2) * count2;
+        }
+        const Wide squared2 = Wide(squared) * squared;
+        const Wide e2_numerator = q * fourth - squared2;
+        if (e2_numerator * 4 >= squared2) {
+            throw std::runtime_error("squared-mass coarse Fourier excess exceeds 1/4");
+        }
+
+        std::vector<Word> global_collisions(p), collisions(p);
+        std::vector<unsigned> good(p);
+        for (unsigned b = 0; b < q; ++b) {
+            Word diagonal = 0;
+            std::fill(collisions.begin(), collisions.end(), 0);
+            const unsigned last_row = (b + 1) * rows_per_coarse_class;
+            for (unsigned row = b * rows_per_coarse_class; row < last_row; ++row) {
+                const unsigned last = offsets[row + 1];
+                for (unsigned j = offsets[row]; j < last; ++j) {
+                    const auto [v1, d1, n1] = by_row[j];
+                    diagonal += n1 * Word(n1);
+                    const unsigned y1 = v1 / rows;
+                    for (unsigned k = j + 1; k < last; ++k) {
+                        const auto [v2, d2, n2] = by_row[k];
+                        // Distinct affine points of unequal slopes meet at exactly one u.
+                        if (d1 == d2) continue;
+                        const unsigned y2 = v2 / rows;
+                        const unsigned u = (p + y2 - y1) * inverse[(p + d1 - d2) % p] % p;
+                        collisions[u] += 2 * Word(n1) * n2;
+                    }
+                }
+            }
+            for (unsigned u = 0; u < p; ++u) {
+                const Word count = collisions[u] + diagonal;
+                global_collisions[u] += count;
+                good[u] += count * high * (p + families - 2)
+                           < Word(families * p) * coarse[b] * coarse[b];
+            }
+        }
+        const Word maximum = *std::max_element(global_collisions.begin(), global_collisions.end());
+        if (Wide(high) * maximum * 2 >= 19 * Wide(squared)) {
+            throw std::runtime_error("relative high collision exceeds 19/2");
+        }
+        std::cout << "  " << total << " masks, min individually good classes "
+                  << *std::min_element(good.begin(), good.end()) << '/' << q
+                  << ", max M*R=" << std::setprecision(9) << double(high) * maximum / squared
+                  << ", squared-mass coarse e2=" << double(e2_numerator) / double(squared2) << '\n';
+    }
+
+    // Each squared-mass support score exceeds 2/19, and each nontrivial
+    // Fourier l2 norm is less than 1/2. Compare the resulting surplus with Kneser's bound.
+    constexpr Word scale = Word{1} << families;
+    static_assert(2 * families * p * (scale - 2) > 19 * (p + families - 2) * (scale + 1));
+}
+
 } // namespace
 
-int main() {
+int main(int argc, char** argv) {
+    if (argc == 2 && std::string_view(argv[1]) == "--anchor-good") {
+        check_anchor_good_classes();
+        return 0;
+    }
+    if (argc == 2 && std::string_view(argv[1]) == "--anchor-surplus") {
+        check_anchor_surplus_257(4, 2, 3, 29, 37);
+        check_anchor_surplus_257(5, 3, 4, 37, 45);
+        check_anchor_surplus_257(5, 3, 5, 37, 45);
+        return 0;
+    }
+    if (argc != 1) throw std::runtime_error("usage: checker [--anchor-good|--anchor-surplus]");
     check(101, 4, 4, 32);
     check(257, 4, 10, 37);
     check(101, 5, 4, 39);
     check(257, 5, 10, 45);
+    return 0;
 }

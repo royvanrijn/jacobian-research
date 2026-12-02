@@ -7,9 +7,11 @@ reduces the remaining asymptotic problem to compatible
 coarse coverage and high-digit completion.
 
 At prime 257 a [single ordinary layer](#one-layer-tests-at-other-primes)
-now gives uniform depth eight. The
-[many-reservoir tests](#many-high-digit-reservoirs) use
-the additional site capacity at 101 and 257.
+gives uniform depth eight at 257, and a disjoint early menu
+in a second layer extends the uniform lifts through depth ten.
+The [conditional-averaging tests](#conditional-averaging-at-the-required-coarse-target)
+use the additional capacity at 101 and 257 and separate coarse
+flattening from high-digit collisions.
 
 The [permanent allocation](ERDOS_404_REUSABLE_RESERVOIRS.md#the-permanent-57-site-allocation-at-depth-twelve)
 gives a complete primary fibre at \(N=41^{12}\). To use this
@@ -791,6 +793,338 @@ valuation ideals. The outstanding uniform step is to bound
 these collision excesses on an actual common disjoint
 allocation at growing precision.
 
+## Conditional averaging at the required coarse target
+
+**Proposition (Target-conditioned collision criterion).**
+Let \(m\ge2\) disjoint reservoirs have mask laws modulo
+\(Q=PM\), where \(P=p^n\) and \(M=p^h\), \(h\ge1\).
+Write \(w_i(b)\) for the probability of label \(b\bmod P\),
+\(c_i(b)\) for the conditional fine collision probability,
+and \(d_i(b)=Mc_i(b)-1\ge0\) on the nonempty labels.
+Define \(\lambda_i(b)=w_i(b)^2/C_i(n)\), where
+\(C_i(n)=\sum_b w_i(b)^2\); set \(\lambda_i d_i=0\) on
+empty labels. All convolutions below are modulo \(P\).
+Put
+\[
+ W=\mathop{*}_i\lambda_i,\qquad
+ L_i=\mathop{*}_{j\ne i}\lambda_j,\qquad
+ D_i=(\lambda_i d_i)*L_i.
+\]
+Full coverage follows if \(W(x)>0\) and
+\[
+                  \sum_i\frac{W(x)}{W(x)+D_i(x)}
+                     >1+\frac{m-2}{p}
+                               \quad\text{for every }x .
+\]
+Indeed, choose the coarse labels by the indicated product
+law and condition on their sum being \(x\).
+The conditional mean of \(d_i\) is \(D_i(x)/W(x)\).
+The support size divided by \(M\) is at least
+\(1/(1+d_i)\) by Cauchy–Schwarz. This function is convex,
+so Jensen bounds the expected sum of normalized support
+sizes below by the score in the criterion. Some tuple
+therefore passes the sharp density test. Its coarse carry
+translates the fine target. Choosing one mask from each
+disjoint reservoir realizes it.
+
+For exact arithmetic let \(n_i(b,z)\) be the number of
+masks with coarse label \(b\) and fine residue \(z\).
+Replace \(\lambda_i\) with \(A_i(b)=(\sum_z n_i(b,z))^2\)
+and \(\lambda_i d_i\) with
+\(B_i(b)=M\sum_z n_i(b,z)^2-A_i(b)\). Every convolution
+acquires the same factor \(\prod_i\sum_b A_i(b)\);
+the score is unchanged.
+
+Disjoint anchors can enter as one additional coarse
+probability law \(\sigma\), by convolving \(W\) and all the
+\(L_i,D_i\) with it. No support term is added to the fine
+score. Choose one anchor witness for its selected coarse
+label. Its fine contribution again translates the target.
+When anchors cover modulo \(p^a\), a uniform law over one
+witness per anchor label has zero Fourier coefficients on
+all nonprincipal characters of order dividing \(p^a\).
+Alternatively, fix a class modulo \(p^a\) in each
+reservoir and normalize that class. After the anchor
+choice, apply the proposition on the coarse group of
+order \(p^{n-a}\), with \(M\) unchanged. All label and
+fine energies must come from those same normalized
+classes. This option also works when some reservoirs
+are supported in a proper ideal before normalization.
+
+**Proposition (Leave-one-out and final-shell bounds for conditional averaging).**
+Write \(n=\log_p P\), \(F=\log_p Q\), and
+\(\delta_i=\sum_b\lambda_i(b)d_i(b)=M C_i(F)/C_i(n)-1\).
+If \(L_i\) has relative error at most \(\epsilon_i<1\)
+from the uniform law, then
+\(D_i(x)/W(x)\le(1+\epsilon_i)\delta_i/(1-\epsilon_i)\).
+In fact one can use
+\(\kappa_i=\max L_i/\min L_i\) in place of
+\((1+\epsilon_i)/(1-\epsilon_i)\).
+The numerator is at most \(\delta_i\max L_i\), and the
+denominator is at least \(\min L_i\). Thus it is enough
+that \(\sum_i(1+\kappa_i\delta_i)^{-1}>1+(m-2)/p\).
+
+There is also a Fourier test which can use cancellation
+between the coarse law and its fine collision excess.
+Use the Fourier convention
+\(\widehat v(t)=\sum_x v(x)e^{2\pi itx/|G|}\) on a
+cyclic group \(G\). Set
+\[
+\begin{split}
+ E&=\sum_{t\ne0}\prod_j|\widehat\lambda_j(t)|,\\
+ T_i&=\sum_{t\ne0}
+       |\widehat{\lambda_i d_i}(t)-\delta_i\widehat\lambda_i(t)|
+              \prod_{j\ne i}|\widehat\lambda_j(t)|.
+\end{split}
+\]
+If anchors are included as a coarse law, multiply each
+summand by \(|\widehat\sigma(t)|\).
+Inversion gives \(PW(x)\ge1-E\) and
+\(P|D_i(x)-\delta_i W(x)|\le T_i\).
+If \(E<1\), the criterion follows whenever
+\[
+                   \sum_i\frac{1}{1+\delta_i+T_i/(1-E)}
+                          >1+\frac{m-2}{p}.
+\]
+This test can succeed with a large leave-one-out error when
+the uncontracted frequencies carry little centered collision
+excess.
+
+The symbols in this test admit an exact split at the last
+\(h\) conductors. Let \(q_i\) be the original mask law on
+\(\mathbb Z/Q\mathbb Z\), with \(\widehat w_i(t)=\widehat q_i(Mt)\).
+Then
+\[
+\begin{split}
+ PC_i(n)\widehat\lambda_i(t)
+     &=\sum_{s\in\mathbb Z/P\mathbb Z}
+          \widehat w_i(s)\widehat w_i(t-s),\\
+ PC_i(n)\widehat{\lambda_i d_i}(t)
+     &=\sum_{\substack{s\in\mathbb Z/Q\mathbb Z\\M\nmid s}}
+          \widehat q_i(s)\widehat q_i(Mt-s).
+\end{split}
+\]
+The transforms of \(w_i^2\) and \(q_i^2\) are the
+corresponding Fourier convolutions divided by group order.
+Pushing \(M q_i^2\) down to the coarse group evaluates its
+transform at \(Mt\) and cancels the factor \(M\) in the
+full group order. Subtracting the \(w_i^2\) transform
+removes exactly the indices divisible by \(M\). In the
+last sum the two frequencies always have the same order,
+greater than \(P\). The formula therefore separates
+fine-conductor autocorrelations from the coarse term.
+For independent fair mask bits the terms are computed
+from the actual weights by
+\(\widehat q_i(s)=\prod_j[(1+e^{2\pi isF_j(N)/Q})/2]\).
+If \(t\) has order \(p^\ell\), every site of valuation
+at least \(\ell\) contributes the factor
+\(\cos^2(\pi sF_j(N)/Q)\) to the fine autocorrelation:
+its two phases at \(s\) and \(Mt-s\) are negatives
+of one another. Only the sites at lower valuations
+have an additional \(t\)-dependence in the product.
+The exact weight recurrence still governs every factor
+at the finer order of \(s\).
+
+At a coarse character \(t\) of order \(p^k\), at least
+one of \(s,t-s\) has order at least \(p^k\). Splitting
+the first sum accordingly and applying Cauchy–Schwarz gives
+\[
+ |\widehat\lambda_i(t)|
+ \le \min\!\left(1,\,
+       2\sqrt{1-\frac{p^{k-1}C_i(k-1)}{P C_i(n)}}\right).
+\]
+Here the Fourier energy up to order \(p^{k-1}\) equals
+\(p^{k-1}C_i(k-1)\) by Parseval. The entire nonprincipal
+second moment of \(\widehat\lambda_i\) is
+\[
+               P\frac{\sum_b w_i(b)^4}{C_i(n)^2}-1 .
+\]
+Thus one may combine the shell bound with
+Cauchy–Schwarz on two factors in a leave-one-out product.
+With at least four factors one can also use Hölder and
+\(\sum_{t\ne0}|\widehat\lambda_i(t)|^4\).
+The latter plus one equals
+\(P\sum_x(\lambda_i*\lambda_i)(x)^2\), another exact
+cyclic collision test.
+
+A valuation restriction matters for this argument. In a
+fixed normalized anchor class modulo \(p^a\), if all sites
+of reservoir \(j\) have valuation at least \(e_j>a\),
+its centered coarse law is supported on multiples of
+\(p^{e_j-a}\). Its Fourier amplitudes are one on the
+annihilator of that ideal. If this holds for every
+reservoir remaining after deleting \(i\), that leave-one-out
+law cannot be strictly positive on the whole coarse
+quotient (unless the quotient is trivial). In a construction
+using fixed anchor classes, at least two reservoirs must
+escape a common proper-ideal constraint so that any one
+may be deleted. In a construction including the actual
+anchor law, its vanishing Fourier coefficients must be
+included before testing for this obstruction. These shell
+identities do not yet bound the two terms uniformly for
+factorial windows at growing precision.
+
+**Proposition (Sublinear number of individually boundary-independent coarse weights).**
+Fix \(p\) and a window width \(W\ge2\) with
+\(D=J_p(W-1)\le r\). At coarse cutoff \(p^{D+r-h}\),
+the number of sites \(j\) for which \(F_j(p^r u)\) is
+independent of \(u\) is
+\[
+                         O_p\bigl(\sqrt{W\log W}+h\bigr).
+\]
+Here \(h\ge0\), \(D+r-h\ge0\), and independence
+includes the class \(u=0\). The same bound holds after
+multiplying every site by an arbitrary common
+boundary-dependent unit. In particular, if
+\(W=\Theta(r)\) and \(h=O(\log r)\), these sites alone
+have too few masks to fill a coarse quotient with
+\(\Omega(r)\) digits.
+
+Taylor gives independence exactly when
+\(v_p(F'_j(0))\ge D-h\), since \(2r\ge D+r-h\).
+Put \(e_j=v_p(F_j(0))\) and
+\[
+ H_j=\sum_{t=W-j}^{W-1}1/t,\qquad
+                  F'_j(0)=-F_j(0)H_j.
+\]
+For an individually independent site with
+\(e_j\le D-h-L\), this means \(v_p(H_j)\ge L\).
+For two such sites \(j<k\),
+\(v_p(H_k-H_j)\ge L\). The difference is a positive
+sum of \(k-j\) reciprocals. Over the product of its
+denominators it has a positive integer numerator
+at most \(W^{k-j}\), so
+\(v_p(H_k-H_j)\le(k-j)\log_p W\).
+The spacing estimate also applies after a common unit
+renormalization. Write \(n=D+r-h\). If sites \(j,k\)
+are independent after multiplying by \(U(u)\), their
+ratios \(F_j(p^r)/F_j(0)\) and \(F_k(p^r)/F_k(0)\)
+are both congruent to \(U(0)/U(1)\) after losing,
+respectively, \(e_j,e_k\) digits from precision \(n\).
+Taylor after division expresses those ratios as
+\(1-p^r H_j\) and \(1-p^r H_k\) at the reduced
+precisions. For the two early sites this forces
+\(v_p(H_k-H_j)\ge n-\max(e_j,e_k)-r\ge L\).
+For \(u=0\) one can use any positive boundary
+which specializes to zero modulo \(p^n\).
+Thus there are at most \(1+W\log_p W/L\) such sites.
+For every remaining site with \(e_j>D-h-L\),
+\[
+             J_p(W-j-1)=D-e_j<h+L .
+\]
+The lower bound \(J_p(s)\ge \lfloor s/p\rfloor\)
+puts them in the last \(O_p(h+L+1)\) positions.
+Take \(L=\lceil\sqrt{W\log_p W}\rceil\).
+The resulting mask count is \(2^{o(r)}\) under the
+stated asymptotic assumptions. Aggregate cancellations
+between masks can still remove boundary dependence, and
+the Fourier criteria can use actual boundary weights.
+
+**Proposition (Joint choice of anchor classes by averaged Fourier errors).**
+Suppose disjoint anchors cover modulo \(p^a\), \(a\le n\).
+Independently choose an anchor class \(z_i\bmod p^a\)
+for each reservoir from a law \(\eta_i\) supported on
+nonempty classes. Write \(\lambda_{i|z_i}\) for the
+normalized restriction of \(\lambda_i\) to \(z_i\),
+centered on the quotient of order \(q=p^{n-a}\).
+Write
+\[
+ \delta_i^*=\mathbb E_{z_i}\mathbb E_{\lambda_{i|z_i}} d_i,\qquad
+ \mathcal E_I=\sum_{t\ne0}\prod_{j\in I}
+        \left(\mathbb E_{z_j}|\widehat\lambda_{j|z_j}(t)|^2\right)^{1/2}.
+\]
+For \(I=\{1,\ldots,m\}\) put \(T=1+(m-2)/p\).
+One compatible tuple of anchor classes works for all
+coarse targets if
+\[
+       \sum_i\frac{(1-\mathcal E_{I\setminus\{i\}})_+}{1+\delta_i^*}
+                                > T(1+\mathcal E_I).
+\]
+To see this, fix a tuple of anchor classes and put
+\(u_i=\mathbb E_{\lambda_{i|z_i}}(1+d_i)^{-1}\).
+Let \(e_J=\sum_{t\ne0}\prod_{j\in J}
+|\widehat\lambda_{j|z_j}(t)|\).
+For a given coarse target, the weighted surplus of
+\(\sum_i(1+d_i)^{-1}\) over \(T\), summed over the
+compatible label tuples, is at least
+\[
+             q^{-1}\left(\sum_i u_i(1-e_{I\setminus\{i\}})_+
+                                      -T(1+e_I)\right).
+\]
+Each positive term uses the lower bound on the
+leave-one-out convolution from inversion and its
+nonnegativity. The negative term uses the upper bound
+on the full convolution. The displayed lower bound is
+the same at every coarse target in the normalized
+quotient. The class \(z_i\) is independent of the
+other terms in \(e_{I\setminus\{i\}}\).
+Jensen gives \(\mathbb E u_i\ge(1+\delta_i^*)^{-1}\),
+and independence followed by Cauchy–Schwarz gives
+\(\mathbb E e_J\le\mathcal E_J\). The expected bracket
+is positive under the stated condition. Some anchor tuple
+therefore supplies positive surplus at every target.
+For each target that surplus implies the existence of
+a label tuple passing the sharp density test. The anchor
+witness handles the lower digits and translates the target
+in the normalized quotient.
+
+Taking \(\eta_i(z)\) proportional to
+\(a_i(z)=\sum_{b\equiv z\bmod p^a}w_i(b)^2\) gives
+\(\delta_i^*=\delta_i\) exactly. Taking it proportional to
+\(a_i(z)^2\) instead removes conditional denominators
+from the second moments. In that case the numerator of
+the moment at \(t\) is
+\[
+ \sum_z\left|
+    \sum_{b\equiv z\bmod p^a}w_i(b)^2
+            e^{2\pi it(b-z)/(p^a q)}
+       \right|^2
+\]
+and the denominator is \(\sum_z a_i(z)^2\).
+This is a four-mask test: each pair agrees modulo \(P\),
+both pairs share an anchor class, and the Fourier phase
+compares their centered coarse labels. The energy
+\(\delta_i^*\) under this choice is also a four-mask
+statistic: impose the same anchor and pairwise coarse
+matches, then test one pair for an additional full match,
+multiply the resulting ratio by \(M\), and subtract one.
+The choice of \(\eta_i\) fixes both statistics. A uniform
+bound for either choice on the actual factorial windows
+remains open. [Howe, Huffman, Kohlmeyer and Kruer, Theorem 1.1](https://hexagonmath.org/pdf/2611.00310v1)
+controls the distribution of individual factorial units on
+translated intervals for fixed moduli. The needed estimates
+concern mask sums at growing moduli, on one common allocation.
+
+The weighted-surplus proof also works with the original
+coarse mask laws \(\mu_{i|z_i}\) in place of
+\(\lambda_{i|z_i}\). For a class with at most \(q_i\)
+possible coarse labels, Cauchy–Schwarz gives
+\[
+ \mathbb E_{\mu_{i|z_i}}\frac1{1+d_i}
+ \ \ge\
+ \frac{(\sum_b\mu_{i|z_i}(b)^{3/2})^2}{M C_i(F\mid z_i)}
+ \ \ge\ \frac{1}{q_i M C_i(F\mid z_i)} .
+\]
+Here \(C_i(F\mid z_i)\) is the full collision of two
+masks conditioned to lie in the same indicated anchor
+class. The first inequality applies Cauchy–Schwarz
+to the terms with factors
+\(\sqrt{\mu_{i|z_i}(b)/(Mc_i(b))}\) and
+\(\sqrt{M\mu_{i|z_i}(b)^2 c_i(b)}\).
+The second uses \(\sum_b\mu_{i|z_i}(b)^{3/2}\ge q_i^{-1/2}\).
+If the smallest site valuation \(e_i\) exceeds \(a\),
+one may use \(q_i=q/p^{\min(e_i,n)-a}\).
+With fixed classes, use this lower bound directly in
+the surplus inequality. With anchor weights proportional
+to the squared original class probabilities, reciprocal
+Jensen gives the averaged lower bound
+\(C_i(a)/(q_i M C_i(F))\).
+The mean squared Fourier coefficient in that case is
+the transform of the difference of two original masks,
+divided by \(p^a\) and conditioned on an anchor match.
+This gives a second choice of compatible collision and
+coarse statistics.
+
 **Proposition (Nominal reservation allowances for many reservoirs).**
 Take an aligned width above \((p-1)^2(r-O(1))/p\)
 and at most \((p-1)r\), so \(D\le r\). Reserving \(k\)
@@ -947,14 +1281,171 @@ g++ -std=c++20 -O3 -march=native -Wall -Wextra \
 .scratch/verify_erdos404_candidate_prime_two_layers
 ~~~
 
+**Proposition (Exact conditional-averaging calibrations).**
+The
+[mask counts checker](verify_erdos404_conditional_averaging.cpp)
+uses the actual factors \(N-W+j\). In one layer at depth
+three the weights are \(\prod_{k=1}^j(k-p)\bmod p^3\).
+It assigns alternate free slots to the specified reservoirs
+after excluding the ordinary anchors. A shortened reservoir
+drops its own final slot. In wider windows the numbered
+slots are spread across the available layers by
+\(s\mapsto\lfloor s(\#\text{free}-1)/(\#\text{slots}-1)\rfloor\).
+The checker enumerates binary masks in Gray order. For the
+zero anchor class it first enumerates masks on sites with
+unit weights and then adds the divisible weights by exact
+cyclic convolution on the normalized quotient.
+
+The [integer convolution replay](verify_erdos404_conditional_averaging.py)
+builds prefix and suffix products of the \(A_i\). It packs
+coefficients in a power-of-two base larger than the total
+linear convolution mass, multiplies the integers, and
+folds the coefficients cyclically. It compares all
+scores to the sharp threshold by cross-multiplication.
+The decimals below are displays of the exact results.
+
+| Prime | Layers | Sites per reservoir | Coarse order | High order | Minimum score | Maximum leave-one-out relative error |
+|---:|---:|:---|---:|---:|---:|---:|
+| 101 | 1 | \(4\times19\) | \(p\) | \(p^2\) | 1.37512924 | \(3.45421\times10^{-7}\) |
+| 101 | 1 | \(18,18,19,19\) | \(p\) | \(p^2\) | 1.09900745 | \(4.20614\times10^{-7}\) |
+| 257 | 1 | \(10\times21\) | \(p\) | \(p^2\) | 1.09639653 | \(3.27633\times10^{-39}\) |
+| 257 | 1 | \(20,9\times21\) | \(p\) | \(p^2\) | 1.04341341 | \(3.30316\times10^{-39}\) |
+| 101 | 2 | \(4\times26\) | \(p^2\) | \(p^2\) | 1.60175234 | \(2.17098\times10^{-4}\) |
+| 41 | 3 | \(4\times23\) | \(p^2\) | \(p^2\) | 3.07688907 | \(1.25714\times10^{-3}\) |
+| 41 | 3 | \(4\times26\) | \(p^2\) | \(p^3\) | 1.49451252 | \(1.34141\times10^{-4}\) |
+| 257 | 2 | \(10\times21\) | \(p\) | \(p^2\) | 1.28706062 | \(1.40094\times10^{-14}\) |
+| 257 | 2 | \(10\times23\), anchor cut \(p\) | \(p\) | \(p^2\) | 0.02025612 | \(1.77627\times10^{-23}\) |
+| 257 | 2 | \(10\times30\), anchor cut \(p\) | \(p\) | \(p^2\) | 2.03959440 | \(7.07023\times10^{-38}\) |
+| 257 | 2 | \(10\times30\), anchor cut \(p\) | \(p^2\) | \(p\) | 2.07179842 | \(1.92358\times10^{-30}\) |
+| 257 | 2 | \(16\times30\), anchor cut \(p\) | \(p\) | \(p^2\) | 3.20757672 | \(3.31802\times10^{-65}\) |
+
+The shortened allocations have largest \(M R_i\) equal
+to approximately \(4.74798\) and \(16.99397\), above
+their respective symmetric thresholds. The averaged
+scores still pass at every target. With 23 sites per
+reservoir at 257, the coarse law is extremely flat and
+the fine score fails at all 257 targets. The sum of the
+ten individual maximum fibre sizes is 1,582, so even
+the direct density criterion cannot certify this split.
+The 30-site allocations pass with the leave-one-out
+relaxation. The sixteen-reservoir run uses 480 of the
+496 nonanchor sites and passes the higher threshold
+of \(271/257\). The two-layer row for 101 uses \(N=101^3\).
+The three-layer rows use \(N=2\cdot41^3\).
+The two-layer rows for 257 apply uniformly to boundaries
+divisible by \(257^9\) at the displayed truncated
+precisions. Their checks use at most absolute precision
+\(257^4\), including the anchor cut.
+
+Use GCC 13.3.0 and Python 3.12.3 from the repository root.
+
+~~~sh
+g++ -std=c++20 -O3 -Wall -Wextra \
+  research/factorial/verify_erdos404_conditional_averaging.cpp \
+  -o .scratch/verify_erdos404_conditional_averaging
+python3 research/factorial/verify_erdos404_conditional_averaging.py \
+  .scratch/verify_erdos404_conditional_averaging all
+~~~
+
+**Proposition (Uniform two-layer calibration with a partial coarse prefix at 101).**
+At \(p=101\) and every \(N=p^5u\), the 202-term window
+covers modulo \(p^6\) using a 24-site prefix and four
+39-site reservoirs. The prefix covers only the anchor
+cut \(p^3\). Offsets 24 through 31 are unused. The
+reservoirs start at offset 32 and use interleaved sites.
+The zero anchor class in each contains respectively
+534,225, 565,335, 535,621 and 538,114 masks. The lower
+guard is independent of \(u\). Modulo \(p^6\) the
+evaluation is exactly affine in \(u\bmod p\).
+
+Within those anchor classes, for all \(p\) coarse labels
+in the normalized quotient of order \(p\) and all \(p\)
+boundary classes, the minimum high support sizes are
+3,983, 4,108, 3,904 and 3,965. Their sum 15,960 exceeds
+the sharp density threshold 10,504. Each coarse label
+in each reservoir also passes \(p^2 c_b<404/103\).
+The checker additionally computes the coarse spectra of
+the original mask laws in the anchor classes. Their
+nonprincipal second moments are all below \(1/100\),
+and their nonprincipal fourth moments are all below
+\(10^{-6}\). Thus this experiment has simultaneous
+coarse and high coverage using the same fixed anchor
+classes, with no reservoir assigned the whole coarse
+target. The spectra here are for the unweighted coarse
+laws; the exact squared-mass averaging results are in
+the preceding table.
+
+~~~sh
+g++ -std=c++20 -O3 -march=native -Wall -Wextra \
+  research/factorial/verify_erdos404_candidate_prime_two_layers.cpp \
+  -o .scratch/verify_erdos404_candidate_prime_two_layers
+.scratch/verify_erdos404_candidate_prime_two_layers --anchor-good
+~~~
+
+**Proposition (Uniform target averaging above partial anchors at 257).**
+In the \(2p\)-term window at \(p=257\), ten disjoint
+reservoirs with fixed zero anchor classes cover above
+a partial anchor prefix at every boundary of depth four
+or five. The case \(r=4\) uses the first 20 sites for
+anchors covering modulo \(p^2\) and ten interleaved
+37-site reservoirs starting at offset 29. The case
+\(r=5\) uses the first 29 sites for anchors covering
+modulo \(p^3\) and ten 45-site reservoirs starting at
+offset 37. The normalized full precision is \(p^{r+1}\).
+There is no full coarse prefix.
+
+The exact replay uses meet-in-the-middle to enumerate
+the zero anchor class. Evaluation is affine in
+\(u=N/p^r\bmod p\) at full precision. In a row
+of fixed constant residue through precision \(p^r\),
+each point contributes a line \(y+uB\) for the final
+digit. Identical lines of combined multiplicity \(n\)
+contribute \(n^2\) to the collision total at every \(u\).
+Distinct parallel lines never meet. Two lines of
+different slopes meet at exactly one \(u\), adding twice
+the product of their multiplicities to that collision
+count. This calculates every fine collision exactly
+while keeping all coarse masses fixed.
+
+For each reservoir the replay verifies \(M R_i<19/2\)
+and a nonprincipal squared Fourier norm less than \(1/4\)
+for its squared-mass coarse law in the selected anchor
+class. The weighted-surplus proof therefore uses
+\(u_i>2/19\). By Hölder the full and leave-one-out
+Fourier scores are less than \(2^{-10}\) and \(2^{-9}\),
+respectively. The exact inequality
+\[
+           \frac{20}{19}(1-2^{-9})
+                  > \frac{265}{257}(1+2^{-10})
+\]
+gives full coverage simultaneously in every boundary
+class and at every coarse target.
+
+| Depth | Anchor cut | Absolute coarse cut | Largest \(M R_i\) | Largest squared coarse Fourier norm | Minimum individually good coarse labels |
+|---:|:---:|:---:|---:|---:|---:|
+| 4 | \(p^2\) | \(p^3\) | 9.34464685 | 0.001143887 | 256/257 |
+| 5 | \(p^3\) | \(p^4\) | 9.29928951 | 0.000557115 | 257/257 |
+| 5 | \(p^3\) | \(p^5\) | 9.00708453 | 0.128515129 | 38,674/66,049 |
+
+The good label diagnostic uses the symmetric individual
+cut \(M c_b<2570/265\). In the last row, the worst
+counts over the parameter in the ten reservoirs range
+from 38,674 to 40,671 out of 66,049 labels. The
+averaged inequality succeeds with substantial sets
+of labels outside the individual cut.
+
+~~~sh
+.scratch/verify_erdos404_candidate_prime_two_layers --anchor-surplus
+~~~
+
 **Proposition (Uniform six-digit one-layer lifts at 101 and 257).**
 For \(p=101,257\) the last \(p\) factorials before each
 positive boundary divisible by \(p^6\) cover modulo \(p^6\)
 in units of \((N-p)!\). The
 [large-prime checker](verify_erdos404_large_prime_blocks.cpp)
-works with the actual coefficients \(j!\) modulo the
-tested power, which transfer to the boundary by evaluation
-at \(N=0\). Reducing this cover gives the tests at jumps
+uses the actual negative-specialized coefficients
+\(\prod_{k=1}^j(k-p)\) modulo the tested power, which
+transfer to boundaries divisible by that power. Reducing this cover gives the tests at jumps
 of sizes one through five as well. At the first jump
 \(N=p\), the checker independently verifies the residues
 using offsets 2 through 11, so the global prefix induction
@@ -1043,6 +1534,69 @@ The terminal layer stays disjoint from any earlier prefix at
 a carry restart. The finite induction through the first
 size-nine boundary uses the initial ordinary cover with
 offsets 0 and 1 excluded, verified in the six-digit checker.
+
+**Theorem (Uniform ten-digit lifts in two factorial layers at 257).**
+For \(p=257\), \(r\in\{9,10\}\) and every positive
+\(N\) divisible by \(p^r\), the 514-term window supplies
+all residues modulo \(p^{r+1}\) in units of \((N-514)!\).
+Write \(F_j(X)=\prod_{k=1}^j(X-514+k)\).
+The first layer has nine disjoint ordinary anchors
+covering modulo \(p\). The normalization multiplier into
+the last layer is \(F_p(N)\), with \(v_p(F_p(N))=1\)
+since its factors contain exactly one multiple of \(p\),
+namely \(N-p\). The last 257 sites use the eight-digit
+one-layer cover. After the anchors, any target modulo
+\(p^9\) can be reached by that suffix, because
+\(F_p(N)/p\) is a unit.
+
+An early menu on the first 224 nonanchor sites of the
+first layer contains a mask with normalized value
+\(p^9 z\bmod p^{r+1}\) for each \(0\le z<p^{r-8}\).
+It avoids the anchors and the entire suffix.
+For each mask polynomial \(P_I(X)=\sum_{j\in I}F_j(X)\),
+the [direct arithmetic checker](verify_erdos404_prime257_width514_catalogue.py)
+evaluates both \(P_I(0)\) and \(P_I(p^r)\), using
+integer factorial quotients and direct products,
+respectively. Both values equal the specified residue.
+Since \(2r\ge r+1\), the Taylor expansion is affine at
+this precision and the equality at \(p^r\) means
+\(p\mid P_I'(0)\). Hence the early shifts work at
+every \(p^r u\), including multiples of higher powers.
+
+The [catalogue generator](generate_erdos404_prime257_width514_catalogue.cpp)
+uses sixteen 14-site lists with nested constant guards.
+It finds all 257 depth-nine shifts after 1,920 root
+matches. At depth ten it uses 14 complementary internal
+classes modulo \(p^6\), selected from the same cached
+parent lists. After 823,803 root matches it has all
+66,049 high shifts. The masks in
+[depth nine](erdos404_prime257_width514_depth9_masks.txt.xz)
+and [depth ten](erdos404_prime257_width514_depth10_masks.txt.xz)
+are alternative menus on the same early sites. The
+depth-ten generation took about 52 seconds and
+4.8 GiB with GCC 13.3.0. The direct checker needs
+only the retained masks.
+
+~~~sh
+python3 research/factorial/verify_erdos404_prime257_width514_catalogue.py
+g++ -std=c++20 -O3 -march=native -Wall -Wextra \
+  research/factorial/generate_erdos404_prime257_width514_catalogue.cpp \
+  -o .scratch/generate_erdos404_prime257_width514_catalogue
+.scratch/generate_erdos404_prime257_width514_catalogue 9 7000000 1 > .scratch/p257-width514-r9.txt
+.scratch/generate_erdos404_prime257_width514_catalogue 10 17000000 20 > .scratch/p257-width514-r10.txt
+~~~
+
+For actual jumps up to eight, use the one-layer covers.
+The two-layer covers handle every jump of size nine or
+ten. At the first jump of size eleven, \(N=p^{11}\),
+the same depth-ten cover gives precision \(J_p(N)-1\).
+The prefix induction starts with the verified residues
+before \(N=p\) using only indices at least two. After
+selecting the residue \(-1\) and adding \(1!\), it gives
+\[
+  f(1,257)\ge J_{257}(257^{11})-1
+          =1{,}261{,}898{,}404{,}749{,}972{,}064{,}253{,}706.
+\]
 
 ## What the local recurrence must control
 
@@ -2161,3 +2715,60 @@ pass classes \(0,1,240,3482,68920\) at all parameters.
 The old late archive with the original middle pool
 misses 2,267,163,908 pairs at \(q=0\) in the depth-thirteen
 test. The certified projected fibres use the regenerated masks.
+
+**Proposition (Six complete projected fibres at prime-41 depth thirteen).**
+With the same 261,719 middle masks and 27,826,922 late
+masks, the 41 classes \(q=1+1681j\bmod p^3\)
+also pass exactly at every boundary parameter. The checker
+examines 4,332,482,906 admissible affine sums and verifies
+194,754,273,881 parameter–residue pairs for these classes.
+Use the reproduction command above with
+`--require-fibres $(seq 1 1681 67241)` in place of
+its existing class list. This adds a second complete
+fibre modulo \(p^2\) before any early correction.
+
+In the first six layers of the 574-term window the old
+early switch and a new signed switch are sign-compatible:
+no site has opposite signs across the two switches.
+They both avoid all reserved anchors. Use the union of
+their negative sites as a reference mask. From that
+reference one can execute either switch to form a
+three-mask catalogue in a common class modulo \(p^{19}\)
+at every boundary. The [packed second switch](erdos404_prime41_size13_compatible_switch.txt)
+and [direct checker](verify_erdos404_prime41_size13_early_menus.py)
+give the projected shifts in 328-term upper units,
+\[
+                     0,\qquad 120,\qquad 1298+369u\bmod 1681.
+\]
+The two signed switches together use 161 sites.
+The checker evaluates at \(0\) and \(p^{13}\) modulo
+\(p^{21}\). The affine evaluation then follows from
+\(2\cdot13\ge21\), and the normalization is a fixed
+unit modulo \(p^2\) after removing its factor \(p^6\).
+The three choices are alternatives, each disjoint from
+the late primary families. Adding the palette to
+the two complete primary fibres in classes \(0,1\)
+gives six complete projected fibres. Their low digits
+are \(0,1,38,39,27,28\) for every \(u\), so all six
+are distinct.
+
+The same checker replays a separate
+[collection of alternative switches](erdos404_prime41_size13_early_alternatives.txt.xz).
+Each pair maintains its own common lower class.
+The 1,194 distinct affine switches give at least 606
+distinct nonzero projected increments up to sign for
+every \(u\bmod p^2\), including the constant increment
+746 up to sign. If a primary projected support has hole
+set \(H\), an increment \(\delta\) repairs it when
+\(\delta\notin H-H\). A set of at most 35 holes has at most
+\(\binom{35}{2}=595\) nonzero differences up to sign.
+Thus at any boundary some checked switch would repair
+such a primary. This conclusion is invariant under the
+translation from the chosen switch's reference mask.
+Only that one binary palette is used. A primary with
+at most 35 projected holes has yet to be constructed.
+
+~~~sh
+python3 -O research/factorial/verify_erdos404_prime41_size13_early_menus.py \
+  --alternatives research/factorial/erdos404_prime41_size13_early_alternatives.txt.xz
+~~~
