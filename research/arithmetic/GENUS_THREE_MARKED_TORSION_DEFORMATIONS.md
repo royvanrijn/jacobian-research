@@ -46,6 +46,14 @@ and independence conditions.
 local solvability at 5, 13 and 17, uniformly on an explicit subfamily
 with modulus \(5^{46}\cdot13\cdot17\). An actual global rational marked
 solution of those equations remains open.
+The [HG23 global obstructions](GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md)
+determine exact torsion \(C_3^2\) over \(\mathbb Q\) and \(C_3^3\)
+over \(\mathbb Q(\sqrt{-3})\) for the fixed simple HG21 comparison
+curve, and exclude all its quadratic twists as maximal-rank solutions.
+They exclude lines and conics through the seed with all three marks
+fixed, prove that maximal rational three-rank requires bad curve
+reduction at 2, and give a separate four-equation third-norm problem.
+The global rational maximal-rank construction remains open.
 The separate [HG13–HG14 construction](GENUS_THREE_RANK_ZERO_THREE_SHA.md)
 now gives rank-zero genus-three Jacobians with arbitrarily large
 elementary three-Sha. It uses a different HLP elliptic family; the

@@ -97567,7 +97567,7 @@
           "sources": [
             {
               "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-              "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
+              "sha256": "473059b4d6b768a016efedbf6aaea2585d124344b10526afb7166e3b6aa55e6b",
               "locator": "Proposition HG7"
             }
           ]
@@ -97648,7 +97648,7 @@
           "sources": [
             {
               "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-              "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
+              "sha256": "473059b4d6b768a016efedbf6aaea2585d124344b10526afb7166e3b6aa55e6b",
               "locator": "Theorem HG8: explicit covers, dual isogenies and MCT16 consequence"
             }
           ]
@@ -97871,7 +97871,7 @@
           "sources": [
             {
               "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-              "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
+              "sha256": "473059b4d6b768a016efedbf6aaea2585d124344b10526afb7166e3b6aa55e6b",
               "locator": "Proposition HG9"
             }
           ],
@@ -97900,7 +97900,7 @@
           "sources": [
             {
               "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-              "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
+              "sha256": "473059b4d6b768a016efedbf6aaea2585d124344b10526afb7166e3b6aa55e6b",
               "locator": "Proposition HG10"
             }
           ]
@@ -98078,7 +98078,7 @@
           "sources": [
             {
               "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-              "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
+              "sha256": "473059b4d6b768a016efedbf6aaea2585d124344b10526afb7166e3b6aa55e6b",
               "locator": "Theorem HG11"
             }
           ]
@@ -98105,7 +98105,7 @@
           "sources": [
             {
               "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-              "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
+              "sha256": "473059b4d6b768a016efedbf6aaea2585d124344b10526afb7166e3b6aa55e6b",
               "locator": "Proposition HG12"
             }
           ]
@@ -99750,7 +99750,7 @@
           "scope": "HG21b defines an explicit monic octic CRT family f=H+5^13*13*17*sum(z_j*x^j), where every rational z_j has denominator coprime to5*13*17. EVERY member is smooth genus3 with geometrically simple Jacobian and full rational torsion C3^r for some0<=r<=3; r is NOT determined. The local group at5 is exactly C3^3. Good13/17 orders2943,6912 give fullorderbound27 and a complete71-order root-ratio certificate proves absolute simplicity at13. The HG18 three-row problem in this region is24 explicit polynomial equations in32 rational variables plus stated integrality, nondegeneracy and independence conditions. HG21 alone gives no global marked point. HG22 separately establishes independent marked local solvability at5,13,17, uniformly on its refined5^46 subfamily; global marked rational nonemptiness remains open.",
           "canonical_source": "arithmetic/GENUS_THREE_CUBIC_GLOBAL_INTERSECTION.md",
           "checker": "arithmetic/verify_genus_three_cubic_global_intersection.py",
-          "artifact_hash": "sha256:a31734f182ff80184954771915f1d81d983763428600553c98dd88b1547788d4",
+          "artifact_hash": "sha256:c2e4f248955bed30a5c80214cb5cd8d359c3cf2b2f211a75edcdaa7315de2f62",
           "evidence": [
             "arithmetic/verify_genus_three_cubic_global_intersection.py",
             "arithmetic/GENUS_THREE_CUBIC_GLOBAL_INTERSECTION_REVIEW.md"
@@ -99758,7 +99758,7 @@
           "sources": [
             {
               "path": "arithmetic/GENUS_THREE_CUBIC_GLOBAL_INTERSECTION.md",
-              "sha256": "588d6079086bef9038b0679185bf6e9facab7279f9378fc243fb6ca581357530",
+              "sha256": "9e20217bdf7ed3b1cd325a199cd63542a47b5f6b042fb2cf624315de557ca3cd",
               "locator": "Proposition HG21b and explicit equations8-9"
             }
           ],
@@ -99903,6 +99903,114 @@
           "verification_note": "Internal written reduction using Iwaniec's exact asymptotic sieve statement and proof range.",
           "dependency_coverage": "partial",
           "graph_scope_note": "Assume A_1(X) is asymptotic to X/(8log X) and for each sufficiently small fixed epsilon>0 the sum of absolute Gaussian pair remainders (3) over inert-supported moduli up to X^(1-epsilon) is little-o of X/log(X)^(3/2), including prime powers. Then the actual count on X<n<=2X has the Freiberg–Kurlberg–Rosenzweig coefficient K/4 times prod_(p inert)(1-2/(p(p-1))). The distribution estimate remains open here."
+        },
+        {
+          "id": "ARITH-GENUS-THREE-NODE-QUADRATIC-TORSION-AND-TWISTS",
+          "title": "Exact quadratic-field torsion and all quadratic twists of the simple HG21 comparison curve",
+          "state": "proved",
+          "scope": "HG23a-b: for the fixed HG21 circle-node curve with m=55/343, the geometrically simple Jacobian has exact full torsion C3^2 overQ, C3^3 overK=Q(sqrt(-3)), and C3 on its -3 twist overQ. An explicit Cardano norm gives the K-rational third class; conjugation on the exact K-torsion basis is diag(1,1,-1). Direct disjoint-divisor Weil evaluations prove the basis isotropic. Every other rational quadratic twist has no rational three-torsion; every quadratic field other thanK preserves exactly the original two three-directions. The point atT=1 is nonzero and three-divisible, proving positive rational Mordell-Weil rank, not its exact value. This excludes every quadratic twist of this fixed curve from the maximal rational-three-rank target, not the entire circle family or arbitrary simple Jacobians.",
+          "canonical_source": "arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md",
+          "checker": "arithmetic/verify_genus_three_global_marked_obstructions.py",
+          "artifact_hash": "sha256:d2005bd58b94d4dabe017bc74341111a34e2abe4986a1a87b1e4f66069d05d43",
+          "evidence": [
+            "arithmetic/verify_genus_three_global_marked_obstructions.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "graph_scope_note": "HG23a-b: for the fixed HG21 circle-node curve with m=55/343, the geometrically simple Jacobian has exact full torsion C3^2 overQ, C3^3 overK=Q(sqrt(-3)), and C3 on its -3 twist overQ. An explicit Cardano norm gives the K-rational third class; conjugation on the exact K-torsion basis is diag(1,1,-1). Direct disjoint-divisor Weil evaluations prove the basis isotropic. Every other rational quadratic twist has no rational three-torsion; every quadratic field other thanK preserves exactly the original two three-directions. The point atT=1 is nonzero and three-divisible, proving positive rational Mordell-Weil rank, not its exact value. This excludes every quadratic twist of this fixed curve from the maximal rational-three-rank target, not the entire circle family or arbitrary simple Jacobians.",
+          "sources": [
+            {
+              "path": "arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md",
+              "sha256": "06a694685d35506ae1001ebf933dd6ebb8a9900b9ac836cafe339f6396fe4e8f",
+              "locator": "HG23a-b: Cardano norm, number-field reduction gcd27, exact divisor classes, direct Weil pairings and character-filtration proof"
+            }
+          ],
+          "verification_note": "SageMath10.9 canonical-checkout internal exact replay passed, together with the refactored HG21 checker and unchanged HG22 checker. The checker derives the Cardano identity, exact K-divisor spans and conjugation, number-field reduction bounds, direct Weil evaluations, complete tangent-direction minor obstruction and coefficient reduction. HG23b's filtration argument and HG23d's general finite-field/good-reduction theorem are written proofs; their computational ingredients and genus-one control are checked. No independent external replay, external review, formal verification, historical priority or global simple exactC3^3 existence is claimed."
+        },
+        {
+          "id": "ARITH-GENUS-THREE-FIXED-MARK-CONIC-OBSTRUCTION",
+          "title": "No lines or conics through the original fixed-mark Hermite seed",
+          "state": "proved",
+          "scope": "HG23c: in the eighteen affine r_i,k_i coordinates of the HG18 Hermite matching surface with ell_1=(x+1)^2,ell_2=x^2,ell_3=(x-2)^2 fixed, no affine line or geometrically integral plane conic overQbar passes through the original seed and lies locally in the surface. The rank16 tangent matrix has two-dimensional kernel; third-jet compatibility has augmented3x3 minors with exact Bezout gcd1 in the finite tangent chart and inconsistent ranks2,3 at infinity. This is a degree-at-most-two obstruction in this precise embedding, not an obstruction to higher-degree rational curves, varying ell_i, points elsewhere or formal arcs.",
+          "canonical_source": "arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md",
+          "checker": "arithmetic/verify_genus_three_global_marked_obstructions.py",
+          "artifact_hash": "sha256:d2005bd58b94d4dabe017bc74341111a34e2abe4986a1a87b1e4f66069d05d43",
+          "evidence": [
+            "arithmetic/verify_genus_three_global_marked_obstructions.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "graph_scope_note": "HG23c: in the eighteen affine r_i,k_i coordinates of the HG18 Hermite matching surface with ell_1=(x+1)^2,ell_2=x^2,ell_3=(x-2)^2 fixed, no affine line or geometrically integral plane conic overQbar passes through the original seed and lies locally in the surface. The rank16 tangent matrix has two-dimensional kernel; third-jet compatibility has augmented3x3 minors with exact Bezout gcd1 in the finite tangent chart and inconsistent ranks2,3 at infinity. This is a degree-at-most-two obstruction in this precise embedding, not an obstruction to higher-degree rational curves, varying ell_i, points elsewhere or formal arcs.",
+          "sources": [
+            {
+              "path": "arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md",
+              "sha256": "06a694685d35506ae1001ebf933dd6ebb8a9900b9ac836cafe339f6396fe4e8f",
+              "locator": "Proposition HG23c and exact tangent/minor derivation"
+            }
+          ],
+          "verification_note": "SageMath10.9 canonical-checkout internal exact replay passed, together with the refactored HG21 checker and unchanged HG22 checker. The checker derives the Cardano identity, exact K-divisor spans and conjugation, number-field reduction bounds, direct Weil evaluations, complete tangent-direction minor obstruction and coefficient reduction. HG23b's filtration argument and HG23d's general finite-field/good-reduction theorem are written proofs; their computational ingredients and genus-one control are checked. No independent external replay, external review, formal verification, historical priority or global simple exactC3^3 existence is claimed."
+        },
+        {
+          "id": "ARITH-HYPERELLIPTIC-MAXIMAL-THREE-TORSION-BAD-TWO",
+          "title": "Maximal rational three-rank forces bad curve reduction at two",
+          "state": "proved",
+          "scope": "HG23d: for every smooth hyperelliptic curve C/F2 of genus g>=2, dim_F3 Jac(C)(F2)[3]<g. Frobenius multiplier-1 and a maximal fixed isotropic space would force full three-torsion overF4, equality in the abelian Weil bound, and #C(F4)=5+4g>10, contradicting the degree-two map. Therefore a hyperelliptic curve overQ2 with g independent rational three-classes cannot have good curve reduction. No bad-Jacobian-reduction conclusion is made; compact-type bad curve reduction remains possible. Genus one is an explicit exception.",
+          "canonical_source": "arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md",
+          "checker": "arithmetic/verify_genus_three_global_marked_obstructions.py",
+          "artifact_hash": "sha256:d2005bd58b94d4dabe017bc74341111a34e2abe4986a1a87b1e4f66069d05d43",
+          "evidence": [
+            "arithmetic/verify_genus_three_global_marked_obstructions.py"
+          ],
+          "proof_type": "written_proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "graph_scope_note": "HG23d: for every smooth hyperelliptic curve C/F2 of genus g>=2, dim_F3 Jac(C)(F2)[3]<g. Frobenius multiplier-1 and a maximal fixed isotropic space would force full three-torsion overF4, equality in the abelian Weil bound, and #C(F4)=5+4g>10, contradicting the degree-two map. Therefore a hyperelliptic curve overQ2 with g independent rational three-classes cannot have good curve reduction. No bad-Jacobian-reduction conclusion is made; compact-type bad curve reduction remains possible. Genus one is an explicit exception.",
+          "sources": [
+            {
+              "path": "arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md",
+              "sha256": "06a694685d35506ae1001ebf933dd6ebb8a9900b9ac836cafe339f6396fe4e8f",
+              "locator": "Proposition HG23d: pairing, Weil equality, degree-two point bound and specialization of the hyperelliptic pencil"
+            }
+          ],
+          "verification_note": "SageMath10.9 canonical-checkout internal exact replay passed, together with the refactored HG21 checker and unchanged HG22 checker. The checker derives the Cardano identity, exact K-divisor spans and conjugation, number-field reduction bounds, direct Weil evaluations, complete tangent-direction minor obstruction and coefficient reduction. HG23b's filtration argument and HG23d's general finite-field/good-reduction theorem are written proofs; their computational ingredients and genus-one control are checked. No independent external replay, external review, formal verification, historical priority or global simple exactC3^3 existence is claimed."
+        },
+        {
+          "id": "ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-REDUCTION",
+          "title": "A third cubic norm reduces to four explicit rational equations",
+          "state": "proved",
+          "scope": "HG23e: the two-parameter HG11 extension f_(a,v) has two exact common-ell=t cubic norms. On v!=+/-1,w!=0, a monic third cubic with constant -w^2 and quartic norm factor with constant w^3 exists in the stated normalized form iff the four explicit rational equations9 in a,v,D,E,w hold, after the displayed exact elimination of A,B,L. All ten coefficients are accounted for. The two original rows give positive controls. No dimension or genus is asserted for the residual locus; independence, smoothness, geometric simplicity, full torsion bounds and any HG21 congruences remain separate obligations. No new independent global solution is supplied.",
+          "canonical_source": "arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md",
+          "checker": "arithmetic/verify_genus_three_global_marked_obstructions.py",
+          "artifact_hash": "sha256:d2005bd58b94d4dabe017bc74341111a34e2abe4986a1a87b1e4f66069d05d43",
+          "evidence": [
+            "arithmetic/verify_genus_three_global_marked_obstructions.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "graph_scope_note": "HG23e: the two-parameter HG11 extension f_(a,v) has two exact common-ell=t cubic norms. On v!=+/-1,w!=0, a monic third cubic with constant -w^2 and quartic norm factor with constant w^3 exists in the stated normalized form iff the four explicit rational equations9 in a,v,D,E,w hold, after the displayed exact elimination of A,B,L. All ten coefficients are accounted for. The two original rows give positive controls. No dimension or genus is asserted for the residual locus; independence, smoothness, geometric simplicity, full torsion bounds and any HG21 congruences remain separate obligations. No new independent global solution is supplied.",
+          "sources": [
+            {
+              "path": "arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md",
+              "sha256": "06a694685d35506ae1001ebf933dd6ebb8a9900b9ac836cafe339f6396fe4e8f",
+              "locator": "Proposition HG23e, equations8-9 and all-coefficient equivalence"
+            }
+          ],
+          "verification_note": "SageMath10.9 canonical-checkout internal exact replay passed, together with the refactored HG21 checker and unchanged HG22 checker. The checker derives the Cardano identity, exact K-divisor spans and conjugation, number-field reduction bounds, direct Weil evaluations, complete tangent-direction minor obstruction and coefficient reduction. HG23b's filtration argument and HG23d's general finite-field/good-reduction theorem are written proofs; their computational ingredients and genus-one control are checked. No independent external replay, external review, formal verification, historical priority or global simple exactC3^3 existence is claimed."
         }
       ],
       "open_questions": [
@@ -101377,7 +101485,9 @@
         "GAP-ARITH-GENUS-THREE-CRT-MARKED-INTERSECTION",
         "VERIFY-ARITH-GENUS-THREE-CUBIC-GLOBAL-INTERSECTION",
         "GAP-ARITH-GENUS-THREE-HG21-MARKED-LOCAL-SOLVABILITY",
-        "VERIFY-ARITH-GENUS-THREE-HG21-LOCAL-MARKED-CERTIFICATES"
+        "VERIFY-ARITH-GENUS-THREE-HG21-LOCAL-MARKED-CERTIFICATES",
+        "VERIFY-ARITH-GENUS-THREE-HG23-GLOBAL-OBSTRUCTIONS",
+        "GAP-ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-RATIONAL-POINT"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -323503,11 +323613,16 @@
         "sources": [
           {
             "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-            "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
+            "sha256": "473059b4d6b768a016efedbf6aaea2585d124344b10526afb7166e3b6aa55e6b",
             "locator": "Open construction targets after HG7"
+          },
+          {
+            "path": "arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md",
+            "sha256": "06a694685d35506ae1001ebf933dd6ebb8a9900b9ac836cafe339f6396fe4e8f",
+            "locator": "HG23: exact restricted obstructions; no global independent marked point"
           }
         ],
-        "next_action": "HG21 fixes geometric simplicity and full rational torsion upper certificates. HG22 supplies independent isotropic marked local solutions at5,13,17, uniformly on an explicit5^46 subfamily. Find a GLOBAL rational point on the24 HG18/HG21 polynomial equations in32variables with the stated integrality and independence conditions. Other local places and actual rational nonemptiness remain separate. This is one route, not a necessity theorem for every simple exact[3,3,3] example."
+        "next_action": "HG21 fixes geometric simplicity and full rational torsion upper certificates. HG22 supplies independent isotropic marked local solutions at5,13,17, uniformly on an explicit5^46 subfamily. Find a GLOBAL rational point on the24 HG18/HG21 polynomial equations in32variables with the stated integrality and independence conditions. Other local places and actual rational nonemptiness remain separate. This is one route, not a necessity theorem for every simple exact[3,3,3] example. HG23 excludes every quadratic twist of the fixed simple node curve and lines/conics through the original fixed-ell seed. Leave these restricted routes; varying marks, higher-degree curves and the explicit four-equation two-norm extension remain possible. Any global maximal-rank example must have bad curve reduction at2; no conclusion about its Jacobian's reduction follows."
       },
       {
         "id": "GAP-ARITH-GENUS-THREE-INFINITE-MAXIMAL-THREE-TORSION-FAMILY",
@@ -323524,7 +323639,7 @@
         "sources": [
           {
             "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-            "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
+            "sha256": "473059b4d6b768a016efedbf6aaea2585d124344b10526afb7166e3b6aa55e6b",
             "locator": "Open construction targets after HG7"
           }
         ],
@@ -323545,7 +323660,7 @@
         "sources": [
           {
             "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-            "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
+            "sha256": "473059b4d6b768a016efedbf6aaea2585d124344b10526afb7166e3b6aa55e6b",
             "locator": "Open construction targets after HG7"
           }
         ],
@@ -323566,7 +323681,7 @@
         "sources": [
           {
             "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-            "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
+            "sha256": "473059b4d6b768a016efedbf6aaea2585d124344b10526afb7166e3b6aa55e6b",
             "locator": "Open construction targets after HG7"
           }
         ],
@@ -341522,7 +341637,7 @@
         "sources": [
           {
             "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-            "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
+            "sha256": "473059b4d6b768a016efedbf6aaea2585d124344b10526afb7166e3b6aa55e6b",
             "locator": "HG11: five-integral parameter restriction after the theorem"
           },
           {
@@ -342679,12 +342794,12 @@
         "sources": [
           {
             "path": "arithmetic/GENUS_THREE_CUBIC_GLOBAL_INTERSECTION.md",
-            "sha256": "588d6079086bef9038b0679185bf6e9facab7279f9378fc243fb6ca581357530",
+            "sha256": "9e20217bdf7ed3b1cd325a199cd63542a47b5f6b042fb2cf624315de557ca3cd",
             "locator": "Proposition HG21a and visible-section divisor equations3-4"
           },
           {
             "path": "arithmetic/verify_genus_three_cubic_global_intersection.py",
-            "sha256": "a31734f182ff80184954771915f1d81d983763428600553c98dd88b1547788d4",
+            "sha256": "c2e4f248955bed30a5c80214cb5cd8d359c3cf2b2f211a75edcdaa7315de2f62",
             "locator": "circle_obstruction and templates"
           }
         ]
@@ -342719,17 +342834,22 @@
         "evidence_type": "open_obligation",
         "dependency_coverage": "partial",
         "scope": "Find rational coefficients in HG21 equations8-9 with z_j denominators coprime5*13*17, c_i nonzero and HG18 coprimality, whose three marked order3classes have27distinct combinations. The GLOBAL rational-point problem remains open. HG22 now proves marked local solvability at5,13,17 and gives a uniform local statement on a nonempty refined5^46 subfamily.",
-        "next_action": "Use HG22 independent isotropic local rows and refined congruences to seek an actual rational point or a rational/positive-rank genus-one subcurve on the24 cleared equations in32variables. Check other local places as needed and compute genus before extending a one-dimensional search. Three prescribed local solutions supply no local-to-global theorem.",
+        "next_action": "Use HG22 independent isotropic local rows and refined congruences to seek an actual rational point or a rational/positive-rank genus-one subcurve on the24 cleared equations in32variables. Check other local places as needed and compute genus before extending a one-dimensional search. Three prescribed local solutions supply no local-to-global theorem. HG23 excludes every quadratic twist of the fixed simple node curve and lines/conics through the original fixed-ell seed. Leave these restricted routes; varying marks, higher-degree curves and the explicit four-equation two-norm extension remain possible. Any global maximal-rank example must have bad curve reduction at2; no conclusion about its Jacobian's reduction follows.",
         "sources": [
           {
             "path": "arithmetic/GENUS_THREE_CUBIC_GLOBAL_INTERSECTION.md",
-            "sha256": "588d6079086bef9038b0679185bf6e9facab7279f9378fc243fb6ca581357530",
+            "sha256": "9e20217bdf7ed3b1cd325a199cd63542a47b5f6b042fb2cf624315de557ca3cd",
             "locator": "Remaining explicit marked intersection problem / evidence scope"
           },
           {
             "path": "arithmetic/GENUS_THREE_HG21_LOCAL_MARKED_SOLVABILITY.md",
             "sha256": "89eda8bf0f3447ab85ed2438ee8d92fac0970747d456caaffb7d3dedd39984e8",
             "locator": "Theorem HG22 resolves the prescribed marked local milestone only"
+          },
+          {
+            "path": "arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md",
+            "sha256": "06a694685d35506ae1001ebf933dd6ebb8a9900b9ac836cafe339f6396fe4e8f",
+            "locator": "HG23: exact restricted obstructions; no global independent marked point"
           }
         ]
       },
@@ -342749,7 +342869,7 @@
         "sources": [
           {
             "path": "arithmetic/GENUS_THREE_CUBIC_GLOBAL_INTERSECTION.md",
-            "sha256": "588d6079086bef9038b0679185bf6e9facab7279f9378fc243fb6ca581357530",
+            "sha256": "9e20217bdf7ed3b1cd325a199cd63542a47b5f6b042fb2cf624315de557ca3cd",
             "locator": "Remaining explicit marked intersection problem / evidence scope"
           }
         ]
@@ -342767,7 +342887,7 @@
         "sources": [
           {
             "path": "arithmetic/verify_genus_three_cubic_global_intersection.py",
-            "sha256": "a31734f182ff80184954771915f1d81d983763428600553c98dd88b1547788d4",
+            "sha256": "c2e4f248955bed30a5c80214cb5cd8d359c3cf2b2f211a75edcdaa7315de2f62",
             "locator": "circle_obstruction and templates"
           }
         ]
@@ -343922,6 +344042,67 @@
           }
         ],
         "next_action": "Enclose the globally feasible adverse amplitudes by the projected-residual dual, then certify the exact aligned or the stronger Taylor upper envelope on the remaining directional and moment bins. Include a rigorous bound on the radial approximation and the outer trial cover."
+      },
+      {
+        "id": "EXT-ARITH-MILNE-WEIL-ABELIAN-FROBENIUS-BOUNDS",
+        "title": "Weil eigenvalue absolute values and the abelian Frobenius product formula",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "scope": "For a g-dimensional abelian variety overFq the Frobenius polynomial has2g roots of complex absolute value sqrt(q), and #A(F_(q^n))=product(1-alpha_i^n). In particular #A(F4)<=3^(2g), with equality only if every F4-Frobenius root is-2.",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/sources/milne-abelian-varieties-v2-2008.pdf",
+            "sha256": "f5ca4e63e5092a4b102daad1470e4cbed5fe8f82115e3a28c8881e3f67f6aaef",
+            "locator": "II Theorem1.1(a-b) and supplied proof via Lemmas1.2-1.3, printed75-78/PDF81-84"
+          }
+        ],
+        "assessment": "Actual theorem and supplied proof inspected internally in author-hosted v2.0 notes; standard Weil theorem, no external human review or formalization asserted."
+      },
+      {
+        "id": "VERIFY-ARITH-GENUS-THREE-HG23-GLOBAL-OBSTRUCTIONS",
+        "title": "Externally review HG23 arithmetic, twist exclusion and restricted global obstructions",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "origin": "internal",
+        "evidence_type": "open_obligation",
+        "dependency_coverage": "partial",
+        "scope": "Externally audit the Cardano divisor and all full torsion descents overQ,K, positive-rank inference, direct disjoint-divisor Weil evaluations, two-step Galois filtration and all quadratic characters, all Qbar tangent directions and conic parametrization, the good-curve-reduction-at2 proof including specialization in characteristic2, and the exact four-equation chart equivalence. Internal exact checks pass; no global maximal-rank rational curve is constructed.",
+        "next_action": "Obtain independent external replay and mathematical review of precisely the HG23 statements; preserve current internal-only assurance.",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md",
+            "sha256": "06a694685d35506ae1001ebf933dd6ebb8a9900b9ac836cafe339f6396fe4e8f",
+            "locator": "HG23a-e and assurance scope"
+          }
+        ]
+      },
+      {
+        "id": "GAP-ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-RATIONAL-POINT",
+        "title": "Find an independent rational third class in the four-equation norm chart",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "origin": "internal",
+        "evidence_type": "open_obligation",
+        "dependency_coverage": "partial",
+        "scope": "Find a rational solution of HG23e equations9, on v!=+/-1,w!=0, giving a smooth genus-three curve, three independent marked order3classes, geometric simplicity and exact full torsion C3^3. Duplicate rows, sign variants and dependent third norms do not suffice. The residual locus has no established dimension, genus or rational nonemptiness. This optional route is separate from the HG21 coefficient congruences.",
+        "next_action": "Separate known-row components, determine viable residual components and their dimensions/genus, then prove rational nonemptiness or a scoped obstruction. Verify all global class and simplicity/torsion conditions on any solution.",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md",
+            "sha256": "06a694685d35506ae1001ebf933dd6ebb8a9900b9ac836cafe339f6396fe4e8f",
+            "locator": "HG23e and remaining obligations"
+          }
+        ]
       }
     ],
     "implications": [
@@ -528959,7 +529140,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-          "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
+          "sha256": "473059b4d6b768a016efedbf6aaea2585d124344b10526afb7166e3b6aa55e6b",
           "locator": "HG7: three independent norm identities, coefficient Jacobian and moving-involution matrices"
         }
       },
@@ -529066,7 +529247,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-          "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
+          "sha256": "473059b4d6b768a016efedbf6aaea2585d124344b10526afb7166e3b6aa55e6b",
           "locator": "HG8: smoothness for all rational R!=0, degree-two push–pull, all-local Kummer transfer and MCT16"
         }
       },
@@ -529879,7 +530060,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-          "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
+          "sha256": "473059b4d6b768a016efedbf6aaea2585d124344b10526afb7166e3b6aa55e6b",
           "locator": "HG9: pro-two Tate image and fixed nonzero mod-two vector"
         }
       },
@@ -529893,7 +530074,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-          "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
+          "sha256": "473059b4d6b768a016efedbf6aaea2585d124344b10526afb7166e3b6aa55e6b",
           "locator": "HG10: equation (11), normalization and complete rational/conic classification"
         }
       },
@@ -530564,7 +530745,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-          "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
+          "sha256": "473059b4d6b768a016efedbf6aaea2585d124344b10526afb7166e3b6aa55e6b",
           "locator": "HG11: two norm identities, congruence reductions, absolute simplicity and nonconstant invariant"
         }
       },
@@ -530578,7 +530759,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-          "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
+          "sha256": "473059b4d6b768a016efedbf6aaea2585d124344b10526afb7166e3b6aa55e6b",
           "locator": "HG12: integral norm, exact resultants, simultaneous Hensel neighbourhood and all-prime valuation proof"
         }
       },
@@ -549684,7 +549865,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-          "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
+          "sha256": "473059b4d6b768a016efedbf6aaea2585d124344b10526afb7166e3b6aa55e6b",
           "locator": "HG11: exact factorization at the only smooth mod5 residue and prime-to5 torsion injection"
         }
       },
@@ -550575,7 +550756,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_THREE_CUBIC_GLOBAL_INTERSECTION.md",
-          "sha256": "588d6079086bef9038b0679185bf6e9facab7279f9378fc243fb6ca581357530",
+          "sha256": "9e20217bdf7ed3b1cd325a199cd63542a47b5f6b042fb2cf624315de557ca3cd",
           "locator": "HG21b coefficient congruences, Hensel factorization and good-reduction certificates"
         }
       },
@@ -550589,7 +550770,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_THREE_CUBIC_GLOBAL_INTERSECTION.md",
-          "sha256": "588d6079086bef9038b0679185bf6e9facab7279f9378fc243fb6ca581357530",
+          "sha256": "9e20217bdf7ed3b1cd325a199cd63542a47b5f6b042fb2cf624315de557ca3cd",
           "locator": "HG21a exact elliptic gate and visible-section divisors"
         }
       },
@@ -550605,7 +550786,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_THREE_CUBIC_GLOBAL_INTERSECTION.md",
-          "sha256": "588d6079086bef9038b0679185bf6e9facab7279f9378fc243fb6ca581357530",
+          "sha256": "9e20217bdf7ed3b1cd325a199cd63542a47b5f6b042fb2cf624315de557ca3cd",
           "locator": "Equations8-9 plus independence and HG21b imply the complete construction target"
         }
       },
@@ -551478,6 +551659,63 @@
           "path": "plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md",
           "sha256": "aba080eefb8eaa6a6c059a32ead67770c4b964a5fae0b62084b01ee6738d5018",
           "locator": "A strict comparison near pure radial profiles, JR10"
+        }
+      },
+      {
+        "id": "ARITH-GENUS-THREE-NODE-QUADRATIC-TORSION-AND-TWISTS-PROOF",
+        "premises": [
+          "ARITH-GENUS-THREE-SIMPLE-CRT-ELEMENTARY-THREE-TORSION-FAMILY"
+        ],
+        "conclusion": "ARITH-GENUS-THREE-NODE-QUADRATIC-TORSION-AND-TWISTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md",
+          "sha256": "06a694685d35506ae1001ebf933dd6ebb8a9900b9ac836cafe339f6396fe4e8f",
+          "locator": "HG23a-b: Cardano norm, number-field reduction gcd27, exact divisor classes, direct Weil pairings and character-filtration proof"
+        }
+      },
+      {
+        "id": "ARITH-GENUS-THREE-FIXED-MARK-CONIC-OBSTRUCTION-PROOF",
+        "premises": [
+          "ARITH-GENUS-THREE-CUBIC-MARKED-NORM-ETALE-CHART"
+        ],
+        "conclusion": "ARITH-GENUS-THREE-FIXED-MARK-CONIC-OBSTRUCTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md",
+          "sha256": "06a694685d35506ae1001ebf933dd6ebb8a9900b9ac836cafe339f6396fe4e8f",
+          "locator": "Proposition HG23c and exact tangent/minor derivation"
+        }
+      },
+      {
+        "id": "ARITH-HYPERELLIPTIC-MAXIMAL-THREE-TORSION-BAD-TWO-PROOF",
+        "premises": [
+          "ARITH-FROBENIUS-TOWER-PRIMARY-INVARIANT-FACTORS",
+          "EXT-ARITH-MILNE-WEIL-ABELIAN-FROBENIUS-BOUNDS"
+        ],
+        "conclusion": "ARITH-HYPERELLIPTIC-MAXIMAL-THREE-TORSION-BAD-TWO",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md",
+          "sha256": "06a694685d35506ae1001ebf933dd6ebb8a9900b9ac836cafe339f6396fe4e8f",
+          "locator": "Proposition HG23d: pairing, Weil equality, degree-two point bound and specialization of the hyperelliptic pencil"
+        }
+      },
+      {
+        "id": "ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-REDUCTION-PROOF",
+        "premises": [
+          "ARITH-GENUS-THREE-TWO-NORM-SIMPLE-WEIERSTRASS-FAMILY"
+        ],
+        "conclusion": "ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-REDUCTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md",
+          "sha256": "06a694685d35506ae1001ebf933dd6ebb8a9900b9ac836cafe339f6396fe4e8f",
+          "locator": "Proposition HG23e, equations8-9 and all-coefficient equivalence"
         }
       }
     ],
@@ -607817,6 +608055,15 @@
                 "ARITH-GENUS-THREE-SIMPLE-EXACT-SIX-SIX-TORSION",
                 "ARITH-GENUS-THREE-INFINITE-SIMPLE-EXACT-SIX-SIX-FAMILY"
               ]
+            },
+            {
+              "path": "arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md",
+              "locator": "HG23d: II Theorem1.1(a-b) and proof, printed75-78, abelian point product and complex root absolute values",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HYPERELLIPTIC-MAXIMAL-THREE-TORSION-BAD-TWO",
+                "EXT-ARITH-MILNE-WEIL-ABELIAN-FROBENIUS-BOUNDS"
+              ]
             }
           ],
           "resource_type": "book",
@@ -633442,6 +633689,15 @@
               "nodes": [
                 "ARITH-GENUS-THREE-CIRCLE-MESTRE-INFINITY-OBSTRUCTION"
               ]
+            },
+            {
+              "path": "arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md",
+              "locator": "HG23a,e: reuse of HG21 Mestre inputs and HG11 marked cubic norms; no new general discriminant construction",
+              "role": "context",
+              "nodes": [
+                "ARITH-GENUS-THREE-NODE-QUADRATIC-TORSION-AND-TWISTS",
+                "ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-REDUCTION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -636095,6 +636351,14 @@
               "nodes": [
                 "EXT-ARITH-MULLER-REITSMA-GOOD-REDUCTION-TORSION-BOUND",
                 "ARITH-GENUS-THREE-SPLIT-SEMISTABLE-LOCAL-THREE-TORSION"
+              ]
+            },
+            {
+              "path": "arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md",
+              "locator": "HG23a: good-reduction full torsion bounds; simple exactC3^3 target remains open here",
+              "role": "context",
+              "nodes": [
+                "ARITH-GENUS-THREE-NODE-QUADRATIC-TORSION-AND-TWISTS"
               ]
             }
           ],
@@ -643617,6 +643881,38 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-ARITH-BRUIN-NASSERDEN-BURKHARDT-1705.09006V3",
+          "title": "Arithmetic aspects of the Burkhardt quartic threefold",
+          "citation": "Nils Bruin and Brett Nasserden, arXiv:1705.09006v3, 29May2018, Corollary2.4 and Proposition2.8.",
+          "identifiers": {
+            "arxiv": "1705.09006v3"
+          },
+          "resource_type": "paper",
+          "urls": [
+            "https://arxiv.org/pdf/1705.09006v3"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/bruin-nasserden-burkhardt-1705.09006v3.pdf",
+              "sha256": "e4d84263b04294adea81aecce0232e359c4a0ed03855c00e57315c5a4224bc3a",
+              "locator": "Corollary2.4 and following paragraph, printed3/PDF3; Proposition2.8, printed4-5"
+            }
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md",
+              "locator": "Literature: genus-two stronger full-level reduction obstruction and cubic discriminant analogue; not a genus-three imported theorem",
+              "role": "context",
+              "nodes": [
+                "ARITH-GENUS-THREE-NODE-QUADRATIC-TORSION-AND-TWISTS",
+                "ARITH-HYPERELLIPTIC-MAXIMAL-THREE-TORSION-BAD-TWO"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Actual stated primary v3 Corollary2.4, following reduction paragraph and Proposition2.8 inspected. No whole-paper replay or genus-three theorem imported."
         }
       ],
       "internal_citations": [
@@ -652270,7 +652566,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/GENUS_THREE_CUBIC_GLOBAL_INTERSECTION.md",
-              "sha256": "588d6079086bef9038b0679185bf6e9facab7279f9378fc243fb6ca581357530",
+              "sha256": "9e20217bdf7ed3b1cd325a199cd63542a47b5f6b042fb2cf624315de557ca3cd",
               "locator": "HG21a-HG21b written proofs and exact remaining equations"
             }
           ]
@@ -652331,6 +652627,35 @@
               "path": "arithmetic/GENUS_THREE_HG21_LOCAL_MARKED_SOLVABILITY.md",
               "sha256": "89eda8bf0f3447ab85ed2438ee8d92fac0970747d456caaffb7d3dedd39984e8",
               "locator": "Theorem HG22 and complete local proof"
+            }
+          ]
+        },
+        {
+          "id": "ANTECEDENT-ARITH-HG23-GLOBAL-MARKED-OBSTRUCTIONS",
+          "title": "HG23 exact fixed-curve arithmetic and scoped construction obstructions",
+          "relation": "classical_method",
+          "nodes": [
+            "ARITH-GENUS-THREE-NODE-QUADRATIC-TORSION-AND-TWISTS",
+            "ARITH-GENUS-THREE-FIXED-MARK-CONIC-OBSTRUCTION",
+            "ARITH-HYPERELLIPTIC-MAXIMAL-THREE-TORSION-BAD-TWO",
+            "ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-REDUCTION"
+          ],
+          "application": "Cardano supplies a quadratic norm class; existing visible rational classes, exact pairings and reduction bounds determine full torsion and exclude all quadratic twists. Exact tangent jets exclude conics in one chart. Weil equality gives a bad-curve-reduction-at2 constraint.",
+          "novelty_limit": "Known norm/discriminant, pairing, good-reduction and Weil methods are not claimed new. No global simple maximal-rank construction or historical-priority assertion. The genus-two Burkhardt theorem is contextual, not a genus-three input.",
+          "remaining_obligation": "Global rational maximal-rank existence, actual independent rational solutions of the residual equations and external review remain open.",
+          "inspection_scope": "Actual Bruin-Nasserden v3 statements and Milne v2.0 IITheorem1.1 with supplied proof inspected; LYW/Muller-Reitsma comparisons reuse the previously inspected primary scope.",
+          "references": [
+            {
+              "paper_id": "REF-ARITH-BRUIN-NASSERDEN-BURKHARDT-1705.09006V3",
+              "locator": "Corollary2.4 and following paragraph; Proposition2.8",
+              "statement": "Genus-two full-level examples have curve reduction obstructions at2,7,13; lower-genus cubic discriminant mechanism. No genus-three module theorem."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md",
+              "sha256": "06a694685d35506ae1001ebf933dd6ebb8a9900b9ac836cafe339f6396fe4e8f",
+              "locator": "HG23a-e and literature scope"
             }
           ]
         }
@@ -864224,7 +864549,7 @@
         },
         {
           "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-          "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
+          "sha256": "473059b4d6b768a016efedbf6aaea2585d124344b10526afb7166e3b6aa55e6b",
           "role": "proof",
           "claims": [
             "ARITH-GENUS-THREE-MARKED-NORM-SMOOTH-DEFORMATIONS",
@@ -864251,7 +864576,11 @@
             "ARITH-GENUS-THREE-SPLIT-SEMISTABLE-LOCAL-THREE-TORSION",
             "ARITH-GENUS-THREE-SIMPLE-CRT-ELEMENTARY-THREE-TORSION-FAMILY",
             "ARITH-GENUS-THREE-CIRCLE-MESTRE-INFINITY-OBSTRUCTION",
-            "ARITH-GENUS-THREE-HG21-INDEPENDENT-MARKED-LOCAL-SOLVABILITY"
+            "ARITH-GENUS-THREE-HG21-INDEPENDENT-MARKED-LOCAL-SOLVABILITY",
+            "ARITH-GENUS-THREE-NODE-QUADRATIC-TORSION-AND-TWISTS",
+            "ARITH-GENUS-THREE-FIXED-MARK-CONIC-OBSTRUCTION",
+            "ARITH-HYPERELLIPTIC-MAXIMAL-THREE-TORSION-BAD-TWO",
+            "ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-REDUCTION"
           ],
           "gaps": [
             "GAP-ARITH-GENUS-THREE-SIMPLE-EXACT-THREE-TORSION",
@@ -864264,7 +864593,7 @@
             {
               "locator": "Proposition HG7.** At the three displayed rows, the coefficient",
               "kind": "proposition",
-              "line": 147,
+              "line": 155,
               "title": "Proposition HG7.** At the three displayed rows, the coefficient",
               "nodes": [
                 "ARITH-GENUS-THREE-MARKED-NORM-SMOOTH-DEFORMATIONS"
@@ -864274,7 +864603,7 @@
             {
               "locator": "Theorem HG8.** For every \\(R\\in\\mathbb Q^\\times\\), let",
               "kind": "theorem",
-              "line": 256,
+              "line": 264,
               "title": "Theorem HG8.** For every \\(R\\in\\mathbb Q^\\times\\), let",
               "nodes": [
                 "ARITH-GENUS-THREE-MORDELL-COVER-UNBOUNDED-THREE-SHA"
@@ -864284,7 +864613,7 @@
             {
               "locator": "Proposition HG9.** Let \\(A/\\mathbb Q\\) be isogenous over",
               "kind": "proposition",
-              "line": 343,
+              "line": 351,
               "title": "Proposition HG9.** Let \\(A/\\mathbb Q\\) be isogenous over",
               "nodes": [
                 "ARITH-GENUS-THREE-HLP-ISOGENY-ODD-TORSION-OBSTRUCTION"
@@ -864294,7 +864623,7 @@
             {
               "locator": "Proposition HG10.** The normalization of (11) is the elliptic",
               "kind": "proposition",
-              "line": 405,
+              "line": 413,
               "title": "Proposition HG10.** The normalization of (11) is the elliptic",
               "nodes": [
                 "ARITH-GENUS-THREE-HLP-REPEATED-FACTOR-CLASSIFICATION"
@@ -864304,7 +864633,7 @@
             {
               "locator": "Theorem HG11.** For every integer \\(a\\equiv-9\\pmod{185}\\),",
               "kind": "theorem",
-              "line": 512,
+              "line": 520,
               "title": "Theorem HG11.** For every integer \\(a\\equiv-9\\pmod{185}\\),",
               "nodes": [
                 "ARITH-GENUS-THREE-TWO-NORM-SIMPLE-WEIERSTRASS-FAMILY"
@@ -864314,7 +864643,7 @@
             {
               "locator": "Proposition HG12.** Put",
               "kind": "proposition",
-              "line": 623,
+              "line": 631,
               "title": "Proposition HG12.** Put",
               "nodes": [
                 "ARITH-GENUS-THREE-TWO-NORM-SIMULTANEOUS-VIRTUALITY"
@@ -884799,7 +885128,7 @@
         },
         {
           "path": "arithmetic/GENUS_THREE_CUBIC_GLOBAL_INTERSECTION.md",
-          "sha256": "588d6079086bef9038b0679185bf6e9facab7279f9378fc243fb6ca581357530",
+          "sha256": "9e20217bdf7ed3b1cd325a199cd63542a47b5f6b042fb2cf624315de557ca3cd",
           "role": "proof",
           "claims": [
             "ARITH-GENUS-THREE-SIMPLE-CRT-ELEMENTARY-THREE-TORSION-FAMILY",
@@ -884810,7 +885139,11 @@
             "ARITH-GENUS-THREE-SPLIT-SEMISTABLE-LOCAL-THREE-TORSION",
             "EXT-ARITH-MULLER-REITSMA-GOOD-REDUCTION-TORSION-BOUND",
             "EXT-ARITH-HOWE-ZHU-FROBENIUS-POWER-SIMPLICITY",
-            "ARITH-GENUS-THREE-HG21-INDEPENDENT-MARKED-LOCAL-SOLVABILITY"
+            "ARITH-GENUS-THREE-HG21-INDEPENDENT-MARKED-LOCAL-SOLVABILITY",
+            "ARITH-GENUS-THREE-NODE-QUADRATIC-TORSION-AND-TWISTS",
+            "ARITH-GENUS-THREE-FIXED-MARK-CONIC-OBSTRUCTION",
+            "ARITH-HYPERELLIPTIC-MAXIMAL-THREE-TORSION-BAD-TWO",
+            "ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-REDUCTION"
           ],
           "gaps": [
             "GAP-ARITH-GENUS-THREE-CRT-MARKED-INTERSECTION",
@@ -884830,7 +885163,7 @@
             {
               "locator": "Proposition HG21b.** Every curve \\(C_z:y^2=f_z(x)\\) is smooth of",
               "kind": "proposition",
-              "line": 140,
+              "line": 149,
               "title": "Proposition HG21b.** Every curve \\(C_z:y^2=f_z(x)\\) is smooth of",
               "nodes": [
                 "ARITH-GENUS-THREE-SIMPLE-CRT-ELEMENTARY-THREE-TORSION-FAMILY"
@@ -884842,7 +885175,7 @@
         },
         {
           "path": "arithmetic/verify_genus_three_cubic_global_intersection.py",
-          "sha256": "a31734f182ff80184954771915f1d81d983763428600553c98dd88b1547788d4",
+          "sha256": "c2e4f248955bed30a5c80214cb5cd8d359c3cf2b2f211a75edcdaa7315de2f62",
           "role": "evidence",
           "claims": [
             "ARITH-GENUS-THREE-SIMPLE-CRT-ELEMENTARY-THREE-TORSION-FAMILY",
@@ -885750,6 +886083,123 @@
           "gaps": [],
           "statements": [],
           "explanation": "Retained primary text. Theorems 1 and 4 and Proposition 2.1 were inspected for convexity, compactness and measurable selection."
+        },
+        {
+          "path": "arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md",
+          "sha256": "06a694685d35506ae1001ebf933dd6ebb8a9900b9ac836cafe339f6396fe4e8f",
+          "role": "proof",
+          "claims": [
+            "ARITH-GENUS-THREE-NODE-QUADRATIC-TORSION-AND-TWISTS",
+            "ARITH-GENUS-THREE-FIXED-MARK-CONIC-OBSTRUCTION",
+            "ARITH-HYPERELLIPTIC-MAXIMAL-THREE-TORSION-BAD-TWO",
+            "ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-REDUCTION"
+          ],
+          "dependencies": [
+            "ARITH-GENUS-THREE-CUBIC-MARKED-NORM-ETALE-CHART",
+            "ARITH-GENUS-THREE-SIMPLE-CRT-ELEMENTARY-THREE-TORSION-FAMILY",
+            "ARITH-GENUS-THREE-TWO-NORM-SIMPLE-WEIERSTRASS-FAMILY",
+            "ARITH-FROBENIUS-TOWER-PRIMARY-INVARIANT-FACTORS",
+            "EXT-ARITH-MILNE-WEIL-ABELIAN-FROBENIUS-BOUNDS"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-GENUS-THREE-HG23-GLOBAL-OBSTRUCTIONS"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem HG23a.** The Jacobian \\(J_0\\) is geometrically simple and",
+              "kind": "theorem",
+              "line": 36,
+              "title": "Theorem HG23a.** The Jacobian \\(J_0\\) is geometrically simple and",
+              "nodes": [
+                "ARITH-GENUS-THREE-NODE-QUADRATIC-TORSION-AND-TWISTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary HG23b.** For a rational squareclass \\(d\\), let",
+              "kind": "corollary",
+              "line": 146,
+              "title": "Corollary HG23b.** For a rational squareclass \\(d\\), let",
+              "nodes": [
+                "ARITH-GENUS-THREE-NODE-QUADRATIC-TORSION-AND-TWISTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition HG23c.** There is no affine line or geometrically",
+              "kind": "proposition",
+              "line": 192,
+              "title": "Proposition HG23c.** There is no affine line or geometrically",
+              "nodes": [
+                "ARITH-GENUS-THREE-FIXED-MARK-CONIC-OBSTRUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition HG23d.** If \\(C/\\mathbb F_2\\) is a smooth",
+              "kind": "proposition",
+              "line": 234,
+              "title": "Proposition HG23d.** If \\(C/\\mathbb F_2\\) is a smooth",
+              "nodes": [
+                "ARITH-HYPERELLIPTIC-MAXIMAL-THREE-TORSION-BAD-TWO"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition HG23e.** On the chart \\(v\\ne\\pm1,\\ w\\ne0\\),",
+              "kind": "proposition",
+              "line": 320,
+              "title": "Proposition HG23e.** On the chart \\(v\\ne\\pm1,\\ w\\ne0\\),",
+              "nodes": [
+                "ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-REDUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Exact HG23 arithmetic, full quadratic-character exclusion, complete restricted conic obstruction, finite-field reduction theorem and four-equation equivalence; global existence remains open."
+        },
+        {
+          "path": "arithmetic/verify_genus_three_global_marked_obstructions.py",
+          "sha256": "d2005bd58b94d4dabe017bc74341111a34e2abe4986a1a87b1e4f66069d05d43",
+          "role": "evidence",
+          "claims": [
+            "ARITH-GENUS-THREE-NODE-QUADRATIC-TORSION-AND-TWISTS",
+            "ARITH-GENUS-THREE-FIXED-MARK-CONIC-OBSTRUCTION",
+            "ARITH-HYPERELLIPTIC-MAXIMAL-THREE-TORSION-BAD-TWO",
+            "ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-REDUCTION"
+          ],
+          "dependencies": [
+            "ARITH-GENUS-THREE-CUBIC-MARKED-NORM-ETALE-CHART",
+            "ARITH-GENUS-THREE-SIMPLE-CRT-ELEMENTARY-THREE-TORSION-FAMILY",
+            "ARITH-GENUS-THREE-TWO-NORM-SIMPLE-WEIERSTRASS-FAMILY",
+            "ARITH-FROBENIUS-TOWER-PRIMARY-INVARIANT-FACTORS",
+            "EXT-ARITH-MILNE-WEIL-ABELIAN-FROBENIUS-BOUNDS"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-GENUS-THREE-HG23-GLOBAL-OBSTRUCTIONS"
+          ],
+          "statements": [],
+          "explanation": "Exact number-field Mumford classes, explicit disjoint-divisor pairing resultants, reduction order bounds, derived Bezout minors and coefficient comparison; no approximate proof input."
+        },
+        {
+          "path": "arithmetic/sources/bruin-nasserden-burkhardt-1705.09006v3.pdf",
+          "sha256": "e4d84263b04294adea81aecce0232e359c4a0ed03855c00e57315c5a4224bc3a",
+          "role": "reference",
+          "claims": [
+            "ARITH-HYPERELLIPTIC-MAXIMAL-THREE-TORSION-BAD-TWO"
+          ],
+          "dependencies": [
+            "ARITH-GENUS-THREE-CUBIC-MARKED-NORM-ETALE-CHART",
+            "ARITH-GENUS-THREE-SIMPLE-CRT-ELEMENTARY-THREE-TORSION-FAMILY",
+            "ARITH-GENUS-THREE-TWO-NORM-SIMPLE-WEIERSTRASS-FAMILY",
+            "ARITH-FROBENIUS-TOWER-PRIMARY-INVARIANT-FACTORS",
+            "EXT-ARITH-MILNE-WEIL-ABELIAN-FROBENIUS-BOUNDS"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-GENUS-THREE-HG23-GLOBAL-OBSTRUCTIONS"
+          ],
+          "statements": [],
+          "explanation": "Inspected primary Bruin-Nasserden v3 for the genus-two full-level finite-field obstruction and lower-genus cubic discriminant interpretation; context only."
         }
       ]
     },

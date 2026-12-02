@@ -120,6 +120,15 @@ combinations; it is not an upper bound on the entire rational
 three-torsion group. Neither this calculation nor HG21a excludes a
 third class obtained by a different construction.
 
+The specific comparison curve is now settled in
+[HG23a–HG23b](GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md): its exact
+rational torsion is \(C_3^2\), its exact torsion over
+\(\mathbb Q(\sqrt{-3})\) is \(C_3^3\), and none of its quadratic
+twists has three rational three-torsion directions. This is a full
+calculation for this fixed curve, beyond the visible-function
+restriction above; it is not an exclusion of the whole circle chart
+or of the coefficient family below.
+
 ## HG21b. A coefficient family with all upper certificates fixed
 
 Write \(R_0=\{a/b\in\mathbb Q:\gcd(b,5\cdot13\cdot17)=1\}\), and set
@@ -253,6 +262,12 @@ with modulus \(5^{46}\cdot13\cdot17\). Marked solvability at other places
 and a global rational marked point remain open. No local-to-global
 implication for (9), or rationality or genus zero/one for a curve cut
 out of (9), is asserted.
+
+[HG23c](GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md) also excludes
+lines and conics through the original HG18 seed when all three
+quadratic marks are fixed. Varying the marks or finding a curve of
+higher degree remains possible. HG23e records a separate four-equation
+third-norm problem; no global independent solution is asserted.
 
 ## Exact replay
 

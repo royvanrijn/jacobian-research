@@ -47,19 +47,7 @@ def circle_obstruction():
     print("      genus-one gate E:y^2=x^3-432 has exactly three rational points.")
 
 
-def templates():
-    R = PolynomialRing(QQ, "T")
-    T = R.gen()
-    S = PolynomialRing(R, "X")
-    X = S.gen()
-    roots = [QQ(1), QQ(5)/7, -QQ(11)/7, -QQ(1)/7]
-    p = prod(X-a for a in roots)*(X*X-T)
-    g = X*X+p[4]/3
-    r = g**3-p
-    D = R(r.discriminant())
-    F, remainder = (16*D).quo_rem((T-1)**2)
-    assert not remainder and F.degree() == 7 and F.is_squarefree()
-    assert F(1) == (QQ(663552)/117649)**2
+def visible_sections(R):
     # Exact visible Mestre-section inputs, coefficient order increasing.
     # Xi=(T-1)Ai, Yi=(T-1)Bi on Y^2=X^3+16D. These identities,
     # not a numerical section search, certify their divisor residues.
@@ -74,8 +62,24 @@ def templates():
          "-10334/137781", "553/19683", "343/19683"],
         ["-174708535/203297472", "33277445/29042496", "282235/296352",
          "16133/6048", "2653/1728", "343/1728"]]
-    for av, bv in zip(a_inputs, b_inputs):
-        aa, bb = [R([QQ(q) for q in values]) for values in (av, bv)]
+    return [(R([QQ(q) for q in av]), R([QQ(q) for q in bv]))
+            for av, bv in zip(a_inputs, b_inputs)]
+
+
+def templates():
+    R = PolynomialRing(QQ, "T")
+    T = R.gen()
+    S = PolynomialRing(R, "X")
+    X = S.gen()
+    roots = [QQ(1), QQ(5)/7, -QQ(11)/7, -QQ(1)/7]
+    p = prod(X-a for a in roots)*(X*X-T)
+    g = X*X+p[4]/3
+    r = g**3-p
+    D = R(r.discriminant())
+    F, remainder = (16*D).quo_rem((T-1)**2)
+    assert not remainder and F.degree() == 7 and F.is_squarefree()
+    assert F(1) == (QQ(663552)/117649)**2
+    for aa, bb in visible_sections(R):
         assert bb*bb-F == (T-1)*aa**3
         assert aa.degree() == 3 and bb.degree() == 5
         assert gcd(aa, bb*(T-1)) == 1 and aa.is_squarefree()

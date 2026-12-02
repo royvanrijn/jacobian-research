@@ -2207,8 +2207,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Conditional natural-scale lower bound for the consecutive Gaussian triple | Internal result | proved | [Source](GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md) |
 | HG21 has independent marked local solutions at5,13,17 | Internal result | proved | [Source](GENUS_THREE_HG21_LOCAL_MARKED_SOLVABILITY.md) |
 | Consecutive Gaussian triple coefficient from near-full pair distribution | Internal result | proved | [Source](GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md) |
+| Exact quadratic-field torsion and all quadratic twists of the simple HG21 comparison curve | Internal result | proved | [Source](GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md) |
+| No lines or conics through the original fixed-mark Hermite seed | Internal result | proved | [Source](GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md) |
+| Maximal rational three-rank forces bad curve reduction at two | Internal result | proved | [Source](GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md) |
+| A third cubic norm reduces to four explicit rational equations | Internal result | proved | [Source](GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md) |
 
-**Computed obligations:** 239 unresolved; 40 resolved within their exact scope.
+**Computed obligations:** 241 unresolved; 40 resolved within their exact scope.
 
 
 Scope limits:
