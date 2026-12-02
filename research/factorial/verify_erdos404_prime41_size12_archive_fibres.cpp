@@ -16,9 +16,8 @@ namespace {
 using erdos404_two_digit_coset::CosetSupport;
 constexpr unsigned inner_width = 8 * p;
 constexpr unsigned late_width = 2 * p;
-constexpr Wide constant_modulus = powers[18] * p;
+constexpr Wide depth_twelve_modulus = powers[18] * p;
 constexpr Word derivative_modulus = powers[7];
-constexpr Word upper_order_inner = Word(lower) * upper;
 
 struct Jet {
     Wide constant = 0;
@@ -54,14 +53,15 @@ void each_site(const std::string& line, unsigned span, Visit visit) {
     }
 }
 
-// For fixed A modulo p^2, store the remaining digits of A together with B.
-// The affine upper value is A + p^4 u B modulo p^6.
+// For fixed A modulo the projection, store the remaining four digits and B.
+// After projection, the affine value in the fibre is a + p^2 u B mod p^4.
 using Point = std::pair<unsigned, unsigned>;
-using Buckets = std::array<std::vector<Point>, lower>;
+using Buckets = std::vector<std::vector<Point>>;
 
 Buckets read_points(std::istream& input, const std::array<Jet, inner_width>& jets,
+                    Wide constant_modulus, unsigned projection,
                     unsigned offset, unsigned span, unsigned expected = 0) {
-    Buckets output;
+    Buckets output(projection);
     std::string previous;
     unsigned count = 0;
     for (std::string line; std::getline(input, line);) {
@@ -85,7 +85,7 @@ Buckets read_points(std::istream& input, const std::array<Jet, inner_width>& jet
         }
         const Word a = value.constant / powers[13];
         const unsigned b = value.derivative / powers[5];
-        output[a % lower].emplace_back(a / lower, b);
+        output[a % projection].emplace_back(a / projection, b);
     }
     if (!input.eof() || count == 0 || (expected && count != expected)) {
         throw std::runtime_error("incomplete mask input");
@@ -105,13 +105,14 @@ using HoleProfile = std::array<Word, lower>;
 
 HoleProfile projected_fibre(unsigned q, const Buckets& middle, const Buckets& late) {
     CosetSupport support;
+    const unsigned projection = middle.size();
     Word pairs = 0;
 #ifdef _OPENMP
     #pragma omp parallel for reduction(+:pairs) schedule(dynamic)
 #endif
-    for (unsigned a = 0; a < lower; ++a) {
+    for (unsigned a = 0; a < projection; ++a) {
         const unsigned carry = q < a;
-        const unsigned b = q + carry * lower - a;
+        const unsigned b = q + carry * projection - a;
         pairs += Word(middle[a].size()) * late[b].size();
         for (const auto& [x, slope1] : middle[a]) {
             for (const auto& [y, slope2] : late[b]) {
@@ -152,7 +153,11 @@ HoleProfile projected_fibre(unsigned q, const Buckets& middle, const Buckets& la
     return profile;
 }
 
-Point projected_shift(std::istream& input) {
+template<unsigned outer_width>
+Point projected_shift(std::istream& input, unsigned projection) {
+    constexpr unsigned outer_prefix = outer_width - inner_width;
+    constexpr unsigned shift = outer_prefix - prefix;
+    constexpr Wide cutoff = shift == 0 ? low_cutoff : low_cutoff * p;
     std::string positive, negative, third, extra;
     if (!std::getline(input, positive) || !std::getline(input, negative)) {
         throw std::runtime_error("expected two outer masks");
@@ -164,13 +169,14 @@ Point projected_shift(std::istream& input) {
         positive = std::move(negative);
         negative = std::move(third);
     }
-    constexpr Wide c_limit = low_cutoff * lower;
-    constexpr Word d_limit = powers[8];
-    const auto jets = jets_at_zero<width>(c_limit, d_limit);
-    std::array<bool, prefix> used{};
+    const Wide c_limit = cutoff * projection;
+    const Word d_limit = powers[6] * projection;
+    const auto jets = jets_at_zero<outer_width>(c_limit, d_limit);
+    std::array<bool, outer_prefix> used{};
     const auto sum = [&](const std::string& encoded) {
         Jet value;
-        each_site(encoded, prefix, [&](unsigned site) {
+        each_site(encoded, prefix, [&](unsigned index) {
+            const unsigned site = index + shift;
             if (used[site]) throw std::runtime_error("signed supports overlap");
             used[site] = true;
             value.constant += jets[site].constant;
@@ -182,16 +188,18 @@ Point projected_shift(std::istream& input) {
     const Jet right = sum(negative);
     const Wide a = (c_limit + left.constant - right.constant) % c_limit;
     const Word b = (d_limit + left.derivative - right.derivative) % d_limit;
-    if (a % low_cutoff || b % powers[6]) {
+    if (a % cutoff || b % powers[6]) {
         throw std::runtime_error("early masks do not share their lower class");
     }
 
     constexpr Word full = (Word(1) << p) - 1;
-    verify_ordinary_anchors(factorial_weights());
-    for (unsigned layer = 0; layer < prefix / p; ++layer) {
+    for (unsigned layer = 0; layer < outer_width / p - 1; ++layer) {
         Word support = 1;
         for (unsigned j = layer * p; j < (layer + 1) * p; ++j) {
-            if (used[j]) continue;
+            if (j < outer_prefix) {
+                if (used[j]) continue;
+            } else if (std::find(anchor_offsets.begin(), anchor_offsets.end(), j % p)
+                       == anchor_offsets.end()) continue;
             if (jets[j].constant % powers[layer]) throw std::runtime_error("invalid early valuation");
             const unsigned digit = jets[j].constant / powers[layer] % p;
             support |= ((support << digit) | (support >> (p - digit))) & full;
@@ -199,21 +207,27 @@ Point projected_shift(std::istream& input) {
         if (support != full) throw std::runtime_error("early complement misses an anchor digit");
     }
     // Transport by the inverse of the window multiplier's unit part.
-    // That unit part is fixed modulo p^2 on all boundaries of depth twelve.
-    if (jets[prefix].constant % powers[5]) throw std::runtime_error("unexpected multiplier valuation");
-    const unsigned unit = jets[prefix].constant / powers[5] % lower;
+    // At either depth that unit part is fixed modulo the projected order.
+    constexpr Wide multiplier_valuation = powers[outer_prefix / p];
+    if (jets[outer_prefix].constant % multiplier_valuation)
+        throw std::runtime_error("unexpected multiplier valuation");
+    const unsigned unit = jets[outer_prefix].constant / multiplier_valuation % projection;
     unsigned inverse = 1;
-    while (inverse < lower && unit * inverse % lower != 1) ++inverse;
-    if (inverse == lower) throw std::runtime_error("invalid multiplier unit");
-    const unsigned base = a / low_cutoff * inverse % lower;
-    const unsigned slope = b / powers[6] * inverse % lower;
+    while (inverse < projection && Word(unit) * inverse % projection != 1) ++inverse;
+    if (inverse == projection) throw std::runtime_error("invalid multiplier unit");
+    const unsigned base = a / cutoff * inverse % projection;
+    const unsigned slope = b / powers[6] * inverse % projection;
     if (base % p == 0 || slope % p != 0) throw std::runtime_error("projected shift needs a fixed unit low digit");
+    if constexpr (shift != 0) {
+        if (slope != 0) throw std::runtime_error("depth thirteen requires a constant projected shift");
+    }
     return {base, slope};
 }
 
 void binary_cover(const Buckets& middle, const Buckets& late, const Point& shift) {
-    std::array<bool, lower> checked{};
-    std::vector<std::array<bool, lower>> complete(lower);
+    const unsigned projection = middle.size();
+    std::vector<bool> checked(projection);
+    std::vector<std::array<bool, lower>> complete(projection);
     unsigned class_count = 0;
     const auto check = [&](unsigned q) {
         if (checked[q]) return;
@@ -223,17 +237,17 @@ void binary_cover(const Buckets& middle, const Buckets& late, const Point& shift
         ++class_count;
     };
     // Take even positions on the cycle generated by the shift. A constant
-    // unit shift gives a cycle modulo p^2. A shift with constant low digit
+    // unit shift gives a cycle modulo the projection. A shift with constant low digit
     // gives a cycle modulo p, and we take every lift of each chosen digit.
-    const unsigned cycle = shift.second == 0 ? lower : p;
+    const unsigned cycle = shift.second == 0 ? projection : p;
     for (unsigned k = 0; k < cycle; k += 2) {
-        const unsigned base = k * shift.first % cycle;
-        for (unsigned q = base; q < lower; q += cycle) check(q);
+        const unsigned base = Word(k) * shift.first % cycle;
+        for (unsigned q = base; q < projection; q += cycle) check(q);
     }
-    for (unsigned q = 0; q < lower; ++q) {
+    for (unsigned q = 0; q < projection; ++q) {
         for (unsigned u = 0; u < lower; ++u) {
-            const unsigned delta = (shift.first + shift.second * u) % lower;
-            const unsigned alternate = (q + lower - delta) % lower;
+            const unsigned delta = (shift.first + Word(shift.second) * u) % projection;
+            const unsigned alternate = (q + projection - delta) % projection;
             if (complete[q][u] || complete[alternate][u]) continue;
             check(q);
             if (complete[q][u]) continue;
@@ -244,7 +258,7 @@ void binary_cover(const Buckets& middle, const Buckets& late, const Point& shift
             }
         }
     }
-    std::cout << "Verified all " << lower << " projected classes at every parameter "
+    std::cout << "Verified all " << projection << " projected classes at every parameter "
               << "using " << class_count << " late projected fibre replays.\n";
 }
 }
@@ -252,32 +266,54 @@ void binary_cover(const Buckets& middle, const Buckets& late, const Point& shift
 int main(int argc, char** argv) {
     try {
         if (argc < 3) {
-            throw std::runtime_error("pass a sorted middle mask file and projected classes or "
-                                     "--binary-cover [outer mask file]; pipe the size-nine masks into stdin");
+            throw std::runtime_error("pass a sorted middle mask file, optional --depth-thirteen, "
+                                     "and projected classes, --check-switch [outer mask file], "
+                                     "or --binary-cover [outer mask file]; "
+                                     "pipe sorted late masks into stdin");
         }
+        const bool deeper = std::string(argv[2]) == "--depth-thirteen";
+        int first_class = deeper ? 3 : 2;
+        if (argc <= first_class) throw std::runtime_error("missing projected class");
+        const Wide constant_modulus = deeper ? depth_twelve_modulus * p : depth_twelve_modulus;
+        const unsigned projection = deeper ? lower * p : lower;
+        const std::string mode = argv[first_class];
+        Point shift{};
+        if (mode == "--binary-cover" || mode == "--check-switch") {
+            if (argc <= first_class + 1) throw std::runtime_error("missing early mask file");
+            std::ifstream outer(argv[first_class+1]);
+            shift = deeper ? projected_shift<14*p>(outer, projection)
+                           : projected_shift<13*p>(outer, projection);
+            std::cout << "Projected shift " << shift.first << " + " << shift.second << "u\n";
+            if (mode == "--check-switch") first_class += 2;
+        }
+        if (argc == first_class) return 0;
         const auto jets = jets_at_zero<inner_width>(constant_modulus, derivative_modulus);
         std::ifstream input(argv[1]);
-        const auto middle = read_points(input, jets, 0, prefix);
-        const auto late = read_points(std::cin, jets, prefix, late_width, 550'455);
-        if (std::string(argv[2]) == "--binary-cover") {
-            if (argc != 4) throw std::runtime_error("binary cover requires the outer mask file");
-            std::ifstream outer(argv[3]);
-            const auto shift = projected_shift(outer);
-            std::cout << "Projected shift " << shift.first << " + " << shift.second << "u\n";
+        const auto middle = read_points(input, jets, constant_modulus, projection, 0, prefix);
+        const auto late = read_points(std::cin, jets, constant_modulus, projection, prefix, late_width,
+                                      deeper ? 0 : 550'455);
+        if (mode == "--binary-cover") {
+            if (argc != first_class+2) throw std::runtime_error("binary cover takes only the outer mask file");
             binary_cover(middle, late, shift);
             return 0;
         }
+        const bool require_full = first_class < argc && std::string(argv[first_class]) == "--require-fibres";
+        if (require_full) ++first_class;
+        if (first_class == argc) throw std::runtime_error("missing projected class");
         std::array<bool, lower> certified{};
-        for (int i = 2; i < argc; ++i) {
+        for (int i = first_class; i < argc; ++i) {
             std::size_t end;
             const auto q = std::stoul(argv[i], &end);
-            if (argv[i][end] || q >= lower) throw std::runtime_error("invalid projected class");
+            if (argv[i][end] || q >= projection) throw std::runtime_error("invalid projected class");
             auto holes = projected_fibre(q, middle, late);
+            if (require_full && std::any_of(holes.begin(), holes.end(), [](Word h) { return h != 0; })) {
+                throw std::runtime_error("a required projected fibre has holes");
+            }
             for (unsigned u = 0; u < lower; ++u) certified[u] |= holes[u] == 0;
         }
         const unsigned covered = std::count(certified.begin(), certified.end(), true);
         std::cout << "Certified parameter union " << covered << '/' << lower
-                  << " modulo " << lower << " (upper order " << upper_order_inner << ")\n";
+                  << " modulo " << lower << " (upper order " << Word(projection)*upper << ")\n";
         if (covered != lower) {
             std::cout << "Uncertified parameters:";
             for (unsigned u = 0; u < lower; ++u) if (!certified[u]) std::cout << ' ' << u;
