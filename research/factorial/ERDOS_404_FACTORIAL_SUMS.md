@@ -674,8 +674,8 @@ xz -dc research/factorial/erdos404_prime41_size9_witnesses.txt.xz \
 Together the block covers cross every boundary through \(p^{10}-p\).
 The same nine-digit lift applies at \(p^{10}\), giving precision
 \(J(p^{10}-p)+9=\sum_{i=1}^{9}p^i=J(p^{10})-1\). This proves the
-lower bound by choosing \(-1\) and adding \(1!\). The first size-ten
-jump still requires one more digit.
+lower bound by choosing \(-1\) and adding \(1!\). The [uniform ten-digit lift](ERDOS_404_ONE_DIGIT_LIFT.md#uniform-size-ten-by-reusing-the-nine-digit-masks)
+strengthens this bound to \(f(1,41)\ge13\,758\,225\,792\,906\,210\).
 
 ### Disjoint families at the first size-nine boundary
 
