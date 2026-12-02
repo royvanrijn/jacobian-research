@@ -352,6 +352,7 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | A cubic polynomial generic-fibre chart suffices for sextic Keller inversion | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY.md) |
 | Common partial degrees through twenty-three force planar inversion | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_THREE.md) |
 | A quartic polynomial generic-fibre chart with bounded top coefficient suffices for sextic inversion | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_THREE.md) |
+| Equal local tensor prices and exact Engel index allow different inverse degrees | Internal result | proved | [Source](subtree-shuffling/TENSOR_PRICE_ENGEL_OBSTRUCTION.md) |
 
 **Computed obligations:** 28 unresolved; 8 resolved within their exact scope.
 

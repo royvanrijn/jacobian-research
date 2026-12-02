@@ -26094,6 +26094,24 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written reduction and internal audit, with exact source certificates for the two admitted finite systems."
+        },
+        {
+          "id": "JAC-CUBIC-TENSOR-PRICE-ENGEL-CANCELLATION-OBSTRUCTION",
+          "title": "Equal local tensor prices and exact Engel index allow different inverse degrees",
+          "state": "proved",
+          "scope": "The polarized cubic gate tensors have the same local orbit and coefficient support in each pair. The exact index-three pair has inverse degrees 29 and 9 in dimension 99, and the exact index-four pair has degrees 207 and 27 in dimension 120. At the high degree some common tree contraction survives only on the plus map.",
+          "canonical_source": "jacobian/subtree-shuffling/TENSOR_PRICE_ENGEL_OBSTRUCTION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written construction with an internal replay of both retained rational inverse witnesses and a cube-zero polarization check.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "The polarized cubic gate tensors have the same local orbit and coefficient support in each pair. The exact index-three pair has inverse degrees 29 and 9 in dimension 99, and the exact index-four pair has degrees 207 and 27 in dimension 120. At the high degree some common tree contraction survives only on the plus map."
         }
       ],
       "open_questions": [
@@ -97244,6 +97262,150 @@
             "No auxiliary determinant geometric irreducibility, genus or rationality assertion.",
             "Independent mathematical review, replay and formal verification remain pending; no novelty claim."
           ]
+        },
+        {
+          "id": "ARITH-ABC-PRIME-SUPPORT-SUNFLOWER-SUPERSATURATION",
+          "title": "Exact prime-support sunflowers retain the fixed-tuple exponent",
+          "state": "proved",
+          "scope": "For any fixed r>=2 and distinct positive primitive abc triples of height at most X forming a family F with |F|>=X^d at fixed d>0, at least |F|^r X^{-o(1)} ordered r-tuples have distinct supports forming a sunflower with nonempty petals and a consistent role for every core prime. The bound follows from the published sunflower and S-unit estimates.",
+          "canonical_source": "arithmetic/ABC_PRIME_SUPPORT_SUNFLOWERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof in the stated scope.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For any fixed r>=2 and distinct positive primitive abc triples of height at most X forming a family F with |F|>=X^d at fixed d>0, at least |F|^r X^{-o(1)} ordered r-tuples have distinct supports forming a sunflower with nonempty petals and a consistent role for every core prime. The bound follows from the published sunflower and S-unit estimates."
+        },
+        {
+          "id": "ARITH-ABC-PRIME-SUPPORT-SUNFLOWERS-LIGHT-CORES",
+          "title": "Near-full abc families have exact sunflowers with light common cores",
+          "state": "proved",
+          "scope": "At fixed petal count and any fixed 0<xi<1/4, with sufficiently small fixed height-first budgets and saturation deficits, the full global tuple exponent survives with common radical less than n^xi. The fixed-letter version concerns the two free roles. The same core bound is compatible with every fixed polylogarithmic power of petals at sufficiently late budgets.",
+          "canonical_source": "arithmetic/ABC_PRIME_SUPPORT_SUNFLOWERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof in the stated scope.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "At fixed petal count and any fixed 0<xi<1/4, with sufficiently small fixed height-first budgets and saturation deficits, the full global tuple exponent survives with common radical less than n^xi. The fixed-letter version concerns the two free roles. The same core bound is compatible with every fixed polylogarithmic power of petals at sufficiently late budgets."
+        },
+        {
+          "id": "ARITH-ABC-OCCURRENCE-TENSOR-PRICE-RELABELING-OBSTRUCTION",
+          "title": "Ordinary spectral prices cannot distinguish a genuine occurrence matching from its derangement",
+          "state": "proved",
+          "scope": "In the IM1 role-prime-colored induced matching, permuting one role by a derangement preserves the local tensor orbit, all spectral values, the three exact dictionaries and their separate arithmetic caps, and pairwise coprimality. Every additive defect becomes nonzero. Over C the full cyclic addition tensor is also locally equivalent to the diagonal with the same role dimensions.",
+          "canonical_source": "arithmetic/ABC_SHARED_SCALE_BILINEAR_TREE_HISTORIES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof in the stated scope.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "In the IM1 role-prime-colored induced matching, permuting one role by a derangement preserves the local tensor orbit, all spectral values, the three exact dictionaries and their separate arithmetic caps, and pairwise coprimality. Every additive defect becomes nonzero. Over C the full cyclic addition tensor is also locally equivalent to the diagonal with the same role dimensions."
+        },
+        {
+          "id": "ARITH-ABC-MODULAR-INDUCED-MATCHINGS-WITH-SMALL-MELLIN-MOMENTS",
+          "title": "Exact additive matchings can have uniformly small nonprincipal moments",
+          "state": "proved",
+          "scope": "SS9 and SS10. For fixed k prime probes with Q/N^3 tending to infinity, there are N induced unit additive rows modulo Q with uniformly O(sqrt(log(4Q)/N)+max_j sqrt(q_j)/(q_j-2)) nonprincipal moments. Independent marked rows give this squared loss relative to any block kernel away from the trivial pullback. With Q<=X^(1/2-delta) the rows lift to primitive squarefree integer triples in the height shell, with height-scale radicals.",
+          "canonical_source": "arithmetic/ABC_SHARED_SCALE_BILINEAR_TREE_HISTORIES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof in the stated scope.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "SS9 and SS10. For fixed k prime probes with Q/N^3 tending to infinity, there are N induced unit additive rows modulo Q with uniformly O(sqrt(log(4Q)/N)+max_j sqrt(q_j)/(q_j-2)) nonprincipal moments. Independent marked rows give this squared loss relative to any block kernel away from the trivial pullback. With Q<=X^(1/2-delta) the rows lift to primitive squarefree integer triples in the height shell, with height-scale radicals."
+        },
+        {
+          "id": "ARITH-ABC-QUARTET-EXACT-MELLIN-KERNEL-AND-SPECTRAL-BOUNDS",
+          "title": "The depth-two tree has an explicit Mellin kernel and a disjoint-mask norm bound",
+          "state": "proved",
+          "scope": "QK1 to QK4. The exact all-unit-data, three-block depth-two kernel has common-parity character support. For centered unit dictionaries of size n^{d+o(1)} and q of exponent beta>=4d, every squared coefficient is O(n^{-beta-2d+o(1)}). With at least one disjoint bottom pair and all dictionary sizes at most min(q/2,q^{3/4}), its squared norm is O(q^{-1/2}).",
+          "canonical_source": "arithmetic/ABC_QUARTET_MELLIN_KERNEL.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof of the coefficient formula and norm estimate. An internal finite replay checked the exact formula and parity cancellations over q=3,5,7,11.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "QK1 to QK4. The exact all-unit-data, three-block depth-two kernel has common-parity character support. For centered unit dictionaries of size n^{d+o(1)} and q of exponent beta>=4d, every squared coefficient is O(n^{-beta-2d+o(1)}). With at least one disjoint bottom pair and all dictionary sizes at most min(q/2,q^{3/4}), its squared norm is O(q^{-1/2})."
+        },
+        {
+          "id": "ARITH-ABC-MATCHED-RADICAL-RATIO-MELLIN-SEPARATION",
+          "title": "Exact radical ratios distinguish a genuine matching from a target derangement",
+          "state": "proved",
+          "scope": "MR1 to MR3. For explicitly bounded common role gcds and injective radical labels, the detector of exact three-role ratios has quantitatively low false acceptance for independent labels and for a suitable derangement of the target role. Under the stated thresholds its squared Mellin gap is at least c/(2N) on at least c|U|^3/(2N^2) triply nonprincipal characters.",
+          "canonical_source": "arithmetic/ABC_MATCHED_RADICAL_RATIO_INCIDENCE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof in the stated scope.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "MR1 to MR3. For explicitly bounded common role gcds and injective radical labels, the detector of exact three-role ratios has quantitatively low false acceptance for independent labels and for a suitable derangement of the target role. Under the stated thresholds its squared Mellin gap is at least c/(2N) on at least c|U|^3/(2N^2) triply nonprincipal characters."
+        },
+        {
+          "id": "ARITH-ABC-SUNFLOWER-MULTIHOMOGENEOUS-PRODUCT-TRANSFER",
+          "title": "A classified degree-two product transfer preserves the sunflower prime powers",
+          "state": "proved",
+          "scope": "SP1 and SP2 classify universal multihomogeneous degree-two transfers preserving the three divisibility factors. Nonzero fixed positive-output parameters give a positive primitive specialization on a role-consistent sunflower. The original full powers outside parameter primes survive in their roles, and the full gcd outside the prescribed pool divides each complementary integer.",
+          "canonical_source": "arithmetic/ABC_SUNFLOWER_PRODUCT_TRANSFER.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written classification and specialization proof. An internal finite check tested 1,440 small specializations of the identities and gcd divisibility.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "SP1 and SP2 classify universal multihomogeneous degree-two transfers preserving the three divisibility factors. Nonzero fixed positive-output parameters give a positive primitive specialization on a role-consistent sunflower. The original full powers outside parameter primes survive in their roles, and the full gcd outside the prescribed pool divides each complementary integer."
+        },
+        {
+          "id": "ARITH-ABC-SUNFLOWER-PRODUCT-TRANSFER-FRESH-RADICAL-FLOOR",
+          "title": "The degree-two sunflower transfer pays a full-scale fresh radical",
+          "state": "proved",
+          "scope": "For fixed parameters at the near-saturation endpoint, outside a power-small set of role-consistent sunflower tuples, each primitive output letter has fresh radical greater than n^(r/3-delta). These supports are disjoint. The total output radical exceeds n^(2r-kappa) at height O(X^(2r)) for every fixed kappa>0 with small enough tolerances. This excludes a fixed radical-exponent saving on full-exponent selections in this family.",
+          "canonical_source": "arithmetic/ABC_SUNFLOWER_PRODUCT_TRANSFER.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof in the stated scope.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For fixed parameters at the near-saturation endpoint, outside a power-small set of role-consistent sunflower tuples, each primitive output letter has fresh radical greater than n^(r/3-delta). These supports are disjoint. The total output radical exceeds n^(2r-kappa) at height O(X^(2r)) for every fixed kappa>0 with small enough tolerances. This excludes a fixed radical-exponent saving on full-exponent selections in this family."
         }
       ],
       "open_questions": [
@@ -338062,6 +338224,103 @@
           }
         ],
         "assessment": "Internal source application and written proof scope. Repository navigation replay is deferred."
+      },
+      {
+        "id": "EXT-BELL-CHUELUECHA-WARNKE-SUNFLOWER-BOUND",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "title": "Published sunflower bound for distinct equicardinal sets",
+        "scope": "For all integers r,k>=2, any family of at least (Cr log k)^k distinct k-sets has an r-petal sunflower for an absolute C>=4.",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "status": "proved",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/sources/bell-chueluecha-warnke-sunflowers-2009.09327v2.pdf",
+            "sha256": "ac7a19f532ad76836aa68017cb708c36e1ec959f330225fc7e2cc3b592ba122e",
+            "locator": "Theorem 1, p. 1, arXiv:2009.09327v2"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-ABC-SUNFLOWER-ANCHOR-SHARED-PRIME-RECORD",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "title": "An anchor removes the shared-support enumeration price in sunflower histories",
+        "scope": "For an exact sunflower of physical rows, mark each role of each row at most once. Given one anchor row, the SS3, SS6 and SS7 shared-prime record has only X^{o(1)} possibilities under their other reconstruction hypotheses. One fixed anchor has |F|^{r-1} X^{-o(1)} completions under the fixed-r sunflower count.",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "status": "partial"
+      },
+      {
+        "id": "ARITH-ABC-RECOVERED-HISTORY-CHARACTER-TWIST-COLLISION-AVERAGE",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "title": "Averaging permitted character twists of the signed tree statistic measures collision",
+        "scope": "In the fixed-mask symmetric SS8 model the uniform character average equals the squared kernel norm times the collision probability of the actual block products. Every twist is bounded by the squared kernel norm, which the signed upper bound already controls. With modulus product Q>n^(sh), u independent uniform matching rows have collision probability N^(-u) n^{o(1)} for blocks of size at most s and slot radical cap n^h.",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "status": "partial"
+      },
+      {
+        "id": "GAP-ARITH-ABC-RECOVERED-INCIDENCE-MELLIN-OVERLAP",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "title": "Lower-bound the incidence mass seen by the signed tree kernel",
+        "scope": "On the putative balanced small-radical cohort, lower-bound the weighted nonprincipal Mellin mass of the genuine three-role history distribution with simultaneously admissible masks, tree blocks and reconstruction depths. For fixed k probes with mask sizes n^{d+o(1)} and beta_j>=4d, the CT2 comparison scale is n^(-2kd+o(1)), and disjoint-mask quartets improve it to n^(-sum_j beta_j/2+o(1)). For the depth-two product kernel, surpassing the CT2 scale by a factor n^delta requires at least n^(sum_j beta_j+delta-o(1)) modes. The matched-ratio detector supplies many separated characters and an admissible bounded weight, but its accepted ratios still require conditional kernel magnitude or weighted spectral alignment.",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "status": "open",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "evidence_type": "mathematical_obligation",
+        "sources": [
+          {
+            "path": "arithmetic/ABC_SHARED_SCALE_BILINEAR_TREE_HISTORIES.md",
+            "sha256": "684dae8a9970f3f018f6a39bf8d426fe89214bc0c5695b65409619b7c94b03c9",
+            "locator": "A positive symmetric statistic and its Mellin overlap"
+          },
+          {
+            "path": "arithmetic/ABC_MATCHED_RADICAL_RATIO_INCIDENCE.md",
+            "sha256": "3e2786381acd41e5c2fc4257d6b3856bcdd175c014e31eb13e5483fc87c8d81b",
+            "locator": "Positive squared Mellin separation and Inserting the ratio test into the signed tree comparison"
+          },
+          {
+            "path": "arithmetic/ABC_QUARTET_MELLIN_KERNEL.md",
+            "sha256": "e9377b24cea2a8dbc1ee35b18ea32cb3a35e5c651af30b258cb65b644296e4ab",
+            "locator": "Individual frequencies and Squared norm with disjoint residue masks"
+          }
+        ],
+        "next_action": "Estimate the conditional kernel magnitude on the accepted radical ratios, or prove a lower bound for the actual kernel mass on the separated arithmetic modes at the applicable signed comparison scale."
+      },
+      {
+        "id": "ARITH-ABC-MATCHED-RATIO-WEIGHT-SIGNED-TREE-TRANSFER-OBSTRUCTION",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "title": "The exact ratio detector gives a bounded signed weight but leaves a kernel magnitude estimate",
+        "scope": "MR4. The ratio detector can weight the pre-spectator history law. With the masks fixed, the largest signed magnitude from allowed weights supported on the accepted ratios is the sum of their probabilities times the absolute conditional kernel. The pointwise test guarantee and a single favorable Fourier mode do not supply a lower bound at the signed comparison scale.",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "status": "partial"
+      },
+      {
+        "id": "SRC-ARITH-ABC-SUNFLOWER-PRODUCT-IDENTITY-AND-VALUATIONS",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "title": "Classification and valuation identities for universal degree-two role transfers",
+        "scope": "SP1 and SP2. Universal multihomogeneous degree-(2,...,2) polynomial identities divisible by the respective products of input letters are exactly the stated three-parameter space. A degree-one slot collapses after normalization. The positive specialization on a role-consistent sunflower preserves original prime powers outside parameter primes and satisfies the omitted-slot gcd divisibility.",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "arithmetic/ABC_SUNFLOWER_PRODUCT_TRANSFER.md",
+            "sha256": "7382b520e7792da0e2d20aae59ded8ed7c8f13b4d261eb7dadff5800bc68d944",
+            "locator": "Universal identities with the original divisibility and Arithmetic specialization and the common gcd"
+          }
+        ],
+        "evidence_type": "written_proof"
       }
     ],
     "implications": [
@@ -483169,7 +483428,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_SHARED_SCALE_BILINEAR_TREE_HISTORIES.md",
-          "sha256": "ce3597b850b7aec93f823e9d1d46978517b1b168d5946f0affa0a2fbdb1cec94",
+          "sha256": "684dae8a9970f3f018f6a39bf8d426fe89214bc0c5695b65409619b7c94b03c9",
           "locator": "Shared spectator scales and complete-label reconstruction"
         },
         "dependency_coverage": "partial"
@@ -483186,7 +483445,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_SHARED_SCALE_BILINEAR_TREE_HISTORIES.md",
-          "sha256": "ce3597b850b7aec93f823e9d1d46978517b1b168d5946f0affa0a2fbdb1cec94",
+          "sha256": "684dae8a9970f3f018f6a39bf8d426fe89214bc0c5695b65409619b7c94b03c9",
           "locator": "Reconstruction from normalized split data"
         },
         "dependency_coverage": "partial"
@@ -483200,7 +483459,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_SHARED_SCALE_BILINEAR_TREE_HISTORIES.md",
-          "sha256": "ce3597b850b7aec93f823e9d1d46978517b1b168d5946f0affa0a2fbdb1cec94",
+          "sha256": "684dae8a9970f3f018f6a39bf8d426fe89214bc0c5695b65409619b7c94b03c9",
           "locator": "A positive symmetric statistic and its Mellin overlap"
         },
         "dependency_coverage": "partial"
@@ -542196,6 +542455,194 @@
           "sha256": "f1ad66ce952e2ca556738fafae51eda2b92709adef522b26e852eff40e530747",
           "locator": "Equation (CO13e), p-adic root extraction and the level cost for primitive good split representatives"
         }
+      },
+      {
+        "id": "DERIVE-ARITH-ABC-PRIME-SUPPORT-SUNFLOWER-SUPERSATURATION",
+        "premises": [
+          "EXT-BELL-CHUELUECHA-WARNKE-SUNFLOWER-BOUND",
+          "EXT-BEUKERS-SCHLICKEWEI-RANK-SUNIT-BOUND"
+        ],
+        "conclusion": "ARITH-ABC-PRIME-SUPPORT-SUNFLOWER-SUPERSATURATION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ABC_PRIME_SUPPORT_SUNFLOWERS.md",
+          "sha256": "f13be62f60f0ba8a41b268e5f5ff7b82d1f4a14d760ebf289f6928eed1782931",
+          "locator": "Extraction and counting at bounded support size"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ABC-PRIME-SUPPORT-SUNFLOWERS-LIGHT-CORES",
+        "premises": [
+          "ARITH-ABC-PRIME-SUPPORT-SUNFLOWER-SUPERSATURATION",
+          "ARITH-ABC-SMALL-BUDGET-EFFECTIVE-POOL-AND-MANY-PRIME-SAVINGS",
+          "ARITH-ABC-FIXED-LETTER-HALF-EFFECTIVE-RADICAL-PRICE-COUNT"
+        ],
+        "conclusion": "ARITH-ABC-PRIME-SUPPORT-SUNFLOWERS-LIGHT-CORES",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ABC_PRIME_SUPPORT_SUNFLOWERS.md",
+          "sha256": "f13be62f60f0ba8a41b268e5f5ff7b82d1f4a14d760ebf289f6928eed1782931",
+          "locator": "Light cores at the small-budget endpoint"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ABC-SUNFLOWER-ANCHOR-SHARED-PRIME-RECORD",
+        "premises": [
+          "ARITH-ABC-PRIME-SUPPORT-SUNFLOWER-SUPERSATURATION",
+          "ARITH-ABC-SHARED-TREE-SCALE-COSETS-EXACT-ORIGINAL-SUPPORT-RECOVERY",
+          "ARITH-ABC-NORMALIZED-BILINEAR-TREE-SPLITS-RECOVER-ORIGINAL-LABELS-BY-CRT"
+        ],
+        "conclusion": "ARITH-ABC-SUNFLOWER-ANCHOR-SHARED-PRIME-RECORD",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ABC_PRIME_SUPPORT_SUNFLOWERS.md",
+          "sha256": "f13be62f60f0ba8a41b268e5f5ff7b82d1f4a14d760ebf289f6928eed1782931",
+          "locator": "Use in tuple constructions"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ABC-OCCURRENCE-TENSOR-PRICE-RELABELING-OBSTRUCTION",
+        "premises": [
+          "ARITH-ABC-BALANCED-OCCURRENCE-EXACT-INDUCED-ADDITIVE-MATCHING"
+        ],
+        "conclusion": "ARITH-ABC-OCCURRENCE-TENSOR-PRICE-RELABELING-OBSTRUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ABC_SHARED_SCALE_BILINEAR_TREE_HISTORIES.md",
+          "sha256": "684dae8a9970f3f018f6a39bf8d426fe89214bc0c5695b65409619b7c94b03c9",
+          "locator": "Tensor prices and the required Mellin overlap, local equivalences"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ABC-RECOVERED-HISTORY-CHARACTER-TWIST-COLLISION-AVERAGE",
+        "premises": [
+          "ARITH-ABC-SIGNED-RECOVERABLE-TREE-HISTORIES-POSITIVE-MELLIN-OVERLAP",
+          "ARITH-ABC-AUXILIARY-TREE-CYCLE-SHAPES-SEPARATE-PRINCIPAL-MODE-GAIN",
+          "ARITH-ABC-BALANCED-OCCURRENCE-EXACT-INDUCED-ADDITIVE-MATCHING"
+        ],
+        "conclusion": "ARITH-ABC-RECOVERED-HISTORY-CHARACTER-TWIST-COLLISION-AVERAGE",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ABC_SHARED_SCALE_BILINEAR_TREE_HISTORIES.md",
+          "sha256": "684dae8a9970f3f018f6a39bf8d426fe89214bc0c5695b65409619b7c94b03c9",
+          "locator": "Tensor prices and the required Mellin overlap, character twists and block-product fibres"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-CUBIC-TENSOR-PRICE-ENGEL-CANCELLATION-OBSTRUCTION",
+        "premises": [
+          "JAC-CUBIC-CUBE-ZERO-SHARP48-INVERSE-DEGREE29",
+          "JAC-CUBIC-INDEX-FOUR-SYZYGY58-INVERSE-DEGREE207"
+        ],
+        "conclusion": "JAC-CUBIC-TENSOR-PRICE-ENGEL-CANCELLATION-OBSTRUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/subtree-shuffling/TENSOR_PRICE_ENGEL_OBSTRUCTION.md",
+          "sha256": "fcc84ec3544d75b6d753696aec1d0d0071c5789cdd87fa07cc91b20735ba9620",
+          "locator": "Equal local prices and support with different inverse degrees; exact benchmarks"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ABC-MODULAR-INDUCED-MATCHINGS-WITH-SMALL-MELLIN-MOMENTS",
+        "premises": [
+          "ARITH-ABC-THREE-SUPPORT-MELLIN-JACOBI-IDENTITY",
+          "ARITH-ABC-SIGNED-RECOVERABLE-TREE-HISTORIES-POSITIVE-MELLIN-OVERLAP"
+        ],
+        "conclusion": "ARITH-ABC-MODULAR-INDUCED-MATCHINGS-WITH-SMALL-MELLIN-MOMENTS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ABC_SHARED_SCALE_BILINEAR_TREE_HISTORIES.md",
+          "sha256": "684dae8a9970f3f018f6a39bf8d426fe89214bc0c5695b65409619b7c94b03c9",
+          "locator": "Small multiplicative moments on exact additive matchings, including SS9 and SS10 and the squarefree lifting argument"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ABC-QUARTET-EXACT-MELLIN-KERNEL-AND-SPECTRAL-BOUNDS",
+        "premises": [
+          "ARITH-ABC-NORMALIZED-BILINEAR-TREE-SPLITS-RECOVER-ORIGINAL-LABELS-BY-CRT",
+          "ARITH-ABC-AUXILIARY-TREE-CYCLE-SHAPES-SEPARATE-PRINCIPAL-MODE-GAIN",
+          "ARITH-ABC-SPARSE-AUXILIARY-RESIDUE-MASK-MIXED-CHARACTER-FLATNESS"
+        ],
+        "conclusion": "ARITH-ABC-QUARTET-EXACT-MELLIN-KERNEL-AND-SPECTRAL-BOUNDS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ABC_QUARTET_MELLIN_KERNEL.md",
+          "sha256": "e9377b24cea2a8dbc1ee35b18ea32cb3a35e5c651af30b258cb65b644296e4ab",
+          "locator": "Exact support, quartet coefficient formula, individual frequencies and squared norm"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ABC-MATCHED-RADICAL-RATIO-MELLIN-SEPARATION",
+        "premises": [
+          "ARITH-ABC-BALANCED-OCCURRENCE-EXACT-INDUCED-ADDITIVE-MATCHING",
+          "ARITH-ABC-SMALL-BUDGET-EFFECTIVE-POOL-AND-MANY-PRIME-SAVINGS"
+        ],
+        "conclusion": "ARITH-ABC-MATCHED-RADICAL-RATIO-MELLIN-SEPARATION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ABC_MATCHED_RADICAL_RATIO_INCIDENCE.md",
+          "sha256": "3e2786381acd41e5c2fc4257d6b3856bcdd175c014e31eb13e5483fc87c8d81b",
+          "locator": "Exact ratio separation and positive squared Mellin separation, MR1 to MR3"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ABC-MATCHED-RATIO-WEIGHT-SIGNED-TREE-TRANSFER-OBSTRUCTION",
+        "premises": [
+          "ARITH-ABC-MATCHED-RADICAL-RATIO-MELLIN-SEPARATION",
+          "ARITH-ABC-NORMALIZED-BILINEAR-TREE-SPLITS-RECOVER-ORIGINAL-LABELS-BY-CRT",
+          "ARITH-ABC-SIGNED-RECOVERABLE-TREE-HISTORIES-POSITIVE-MELLIN-OVERLAP",
+          "ARITH-ABC-QUARTET-EXACT-MELLIN-KERNEL-AND-SPECTRAL-BOUNDS"
+        ],
+        "conclusion": "ARITH-ABC-MATCHED-RATIO-WEIGHT-SIGNED-TREE-TRANSFER-OBSTRUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ABC_MATCHED_RADICAL_RATIO_INCIDENCE.md",
+          "sha256": "3e2786381acd41e5c2fc4257d6b3856bcdd175c014e31eb13e5483fc87c8d81b",
+          "locator": "Inserting the ratio test into the signed tree comparison"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ABC-SUNFLOWER-MULTIHOMOGENEOUS-PRODUCT-TRANSFER",
+        "premises": [
+          "SRC-ARITH-ABC-SUNFLOWER-PRODUCT-IDENTITY-AND-VALUATIONS",
+          "ARITH-ABC-PRIME-SUPPORT-SUNFLOWER-SUPERSATURATION"
+        ],
+        "conclusion": "ARITH-ABC-SUNFLOWER-MULTIHOMOGENEOUS-PRODUCT-TRANSFER",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ABC_SUNFLOWER_PRODUCT_TRANSFER.md",
+          "sha256": "7382b520e7792da0e2d20aae59ded8ed7c8f13b4d261eb7dadff5800bc68d944",
+          "locator": "Universal identities with the original divisibility and Arithmetic specialization and the common gcd"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ABC-SUNFLOWER-PRODUCT-TRANSFER-FRESH-RADICAL-FLOOR",
+        "premises": [
+          "ARITH-ABC-SUNFLOWER-MULTIHOMOGENEOUS-PRODUCT-TRANSFER",
+          "ARITH-ABC-PRIME-SUPPORT-SUNFLOWERS-LIGHT-CORES",
+          "ARITH-ABC-SMALL-BUDGET-EFFECTIVE-POOL-AND-MANY-PRIME-SAVINGS",
+          "ARITH-ABC-ARBITRARY-COEFFICIENTS-AND-LOCAL-GROUP-DICTIONARY-BOUND",
+          "ARITH-ABC-OMITTED-SLOT-RECORD-LOOMIS-WHITNEY"
+        ],
+        "conclusion": "ARITH-ABC-SUNFLOWER-PRODUCT-TRANSFER-FRESH-RADICAL-FLOOR",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ABC_SUNFLOWER_PRODUCT_TRANSFER.md",
+          "sha256": "7382b520e7792da0e2d20aae59ded8ed7c8f13b4d261eb7dadff5800bc68d944",
+          "locator": "The fresh radical at near saturation"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -583933,6 +584380,15 @@
               "nodes": [
                 "JAC-SUCCESSIVE-RESTART-UNIVERSALITY"
               ]
+            },
+            {
+              "path": "jacobian/subtree-shuffling/TENSOR_PRICE_ENGEL_OBSTRUCTION.md",
+              "locator": "Lemma 3.3 and Theorem 1.4",
+              "role": "context",
+              "nodes": [
+                "JAC-CUBIC-TENSOR-PRICE-ENGEL-CANCELLATION-OBSTRUCTION",
+                "GAP-JAC-INDEX-FOUR-WEIGHTED-GRADE104"
+              ]
             }
           ],
           "verification": "source_read",
@@ -598411,6 +598867,15 @@
                 "EXT-BEUKERS-SCHLICKEWEI-RANK-SUNIT-BOUND",
                 "ARITH-ABC-MINIMAL-REPAIR-THREE-SUPPORT-OCCURRENCE-EQUIVALENCE"
               ]
+            },
+            {
+              "path": "arithmetic/ABC_PRIME_SUPPORT_SUNFLOWERS.md",
+              "locator": "Fixed-support multiplicity, Theorem 1.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-BEUKERS-SCHLICKEWEI-RANK-SUNIT-BOUND",
+                "ARITH-ABC-PRIME-SUPPORT-SUNFLOWER-SUPERSATURATION"
+              ]
             }
           ],
           "title_status": "source_title",
@@ -603866,7 +604331,8 @@
             "https://github.com/openai/math/blob/main/preprints/the-additive-indecomposability-of-the-primes-September-24-2026/paper.pdf#page=46",
             "https://github.com/openai/math/blob/main/preprints/the-additive-indecomposability-of-the-primes-September-24-2026/paper.pdf#page=47",
             "https://github.com/openai/math/blob/main/preprints/the-additive-indecomposability-of-the-primes-September-24-2026/paper.pdf#page=65",
-            "https://github.com/openai/math/blob/main/preprints/the-additive-indecomposability-of-the-primes-September-24-2026/build/sections/06-tree.tex"
+            "https://github.com/openai/math/blob/main/preprints/the-additive-indecomposability-of-the-primes-September-24-2026/build/sections/06-tree.tex",
+            "https://github.com/openai/math/blob/main/preprints/the-additive-indecomposability-of-the-primes-September-24-2026/paper.pdf#page=35"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -603889,6 +604355,24 @@
                 "ARITH-ABC-AUXILIARY-TREE-TWO-SIDED-CYCLE-PROJECTION-CANCELLATION",
                 "ARITH-ABC-AUXILIARY-TREE-CYCLE-SHAPES-SEPARATE-PRINCIPAL-MODE-GAIN",
                 "ARITH-ABC-DIRECT-ROW-TREE-SPLITS-FAIL-UNIFORM-HISTORY-LAW"
+              ]
+            },
+            {
+              "path": "arithmetic/ABC_QUARTET_MELLIN_KERNEL.md",
+              "locator": "Equation (6.2), Lemma 6.1 and the affine-action estimate labeled eq:src42",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-ABC-QUARTET-EXACT-MELLIN-KERNEL-AND-SPECTRAL-BOUNDS"
+              ]
+            },
+            {
+              "path": "arithmetic/ABC_MATCHED_RADICAL_RATIO_INCIDENCE.md",
+              "locator": "Proposition 5.1, Section 7.1 and Proposition 7.1",
+              "role": "context",
+              "nodes": [
+                "ARITH-ABC-MATCHED-RADICAL-RATIO-MELLIN-SEPARATION",
+                "ARITH-ABC-MATCHED-RATIO-WEIGHT-SIGNED-TREE-TRANSFER-OBSTRUCTION",
+                "GAP-ARITH-ABC-RECOVERED-INCIDENCE-MELLIN-OVERLAP"
               ]
             }
           ],
@@ -632448,6 +632932,95 @@
           "resource_type": "paper",
           "verification": "source_read",
           "verification_basis": "Read Theorem 1 and Remark 1; the power saving is for an average with N^(1/6+epsilon)<=H<=N^(1/2-epsilon)."
+        },
+        {
+          "id": "REF-ABC-BELL-CHUELUECHA-WARNKE-SUNFLOWERS",
+          "title": "Note on Sunflowers",
+          "citation": "Tolson Bell, Suchakree Chueluecha and Lutz Warnke, Discrete Mathematics 344 (2021), arXiv:2009.09327v2.",
+          "identifiers": {
+            "arxiv": "2009.09327v2"
+          },
+          "urls": [
+            "https://arxiv.org/abs/2009.09327v2"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/bell-chueluecha-warnke-sunflowers-2009.09327v2.pdf",
+              "sha256": "ac7a19f532ad76836aa68017cb708c36e1ec959f330225fc7e2cc3b592ba122e",
+              "locator": "Theorem 1, p. 1, arXiv:2009.09327v2"
+            }
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/ABC_PRIME_SUPPORT_SUNFLOWERS.md",
+              "locator": "Theorem 1, p. 1, arXiv:2009.09327v2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-BELL-CHUELUECHA-WARNKE-SUNFLOWER-BOUND",
+                "ARITH-ABC-PRIME-SUPPORT-SUNFLOWER-SUPERSATURATION"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Theorem 1 and the equicardinal-set hypothesis were inspected. The bounded-size and primitive-row transfers are written in the canonical proof."
+        },
+        {
+          "id": "REF-OAI-EXPONENTIAL-SUNFLOWERS-2026-11-24",
+          "title": "An exponential bound for sunflowers",
+          "citation": "OpenAI Math Release preprint, 24 November 2026.",
+          "identifiers": {},
+          "urls": [
+            "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/An-exponential-bound-for-sunflowers-November-24-2026/paper.pdf"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/ABC_PRIME_SUPPORT_SUNFLOWERS.md",
+              "locator": "Theorem 1.1, conditional stronger threshold",
+              "role": "context",
+              "nodes": [
+                "ARITH-ABC-PRIME-SUPPORT-SUNFLOWER-SUPERSATURATION"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "The stated fixed-petal result was inspected. The sharper threshold is recorded as a conditional application of the preprint."
+        },
+        {
+          "id": "REF-OAI-EUCLIDEAN-TENSOR-PRICES-2026-11-24",
+          "title": "Euclidean geometry in the asymptotic spectrum of tensors",
+          "citation": "OpenAI Math Release preprint, 24 November 2026.",
+          "identifiers": {},
+          "urls": [
+            "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/ABC_SHARED_SCALE_BILINEAR_TREE_HISTORIES.md",
+              "locator": "Theorem 1.1 and paragraph defining spectral points",
+              "role": "context",
+              "nodes": [
+                "ARITH-ABC-OCCURRENCE-TENSOR-PRICE-RELABELING-OBSTRUCTION"
+              ]
+            },
+            {
+              "path": "jacobian/subtree-shuffling/TENSOR_PRICE_ENGEL_OBSTRUCTION.md",
+              "locator": "Theorem 1.1 and Sections 2.1 to 2.4",
+              "role": "context",
+              "nodes": [
+                "JAC-CUBIC-TENSOR-PRICE-ENGEL-CANCELLATION-OBSTRUCTION"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "The local restriction axioms and comparison hypotheses were inspected. The equal-orbit obstructions hold for every spectral point and use no existence assertion."
         }
       ],
       "internal_citations": [
@@ -655073,6 +655646,28 @@
           "explanation": null
         },
         {
+          "path": "arithmetic/ABC_MATCHED_RADICAL_RATIO_INCIDENCE.md",
+          "sha256": "3e2786381acd41e5c2fc4257d6b3856bcdd175c014e31eb13e5483fc87c8d81b",
+          "claims": [
+            "ARITH-ABC-MATCHED-RADICAL-RATIO-MELLIN-SEPARATION",
+            "ARITH-ABC-MATCHED-RATIO-WEIGHT-SIGNED-TREE-TRANSFER-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "ARITH-ABC-BALANCED-OCCURRENCE-EXACT-INDUCED-ADDITIVE-MATCHING",
+            "ARITH-ABC-SMALL-BUDGET-EFFECTIVE-POOL-AND-MANY-PRIME-SAVINGS",
+            "ARITH-ABC-NORMALIZED-BILINEAR-TREE-SPLITS-RECOVER-ORIGINAL-LABELS-BY-CRT",
+            "ARITH-ABC-SIGNED-RECOVERABLE-TREE-HISTORIES-POSITIVE-MELLIN-OVERLAP",
+            "ARITH-ABC-AUXILIARY-TREE-CYCLE-SHAPES-SEPARATE-PRINCIPAL-MODE-GAIN",
+            "ARITH-ABC-QUARTET-EXACT-MELLIN-KERNEL-AND-SPECTRAL-BOUNDS"
+          ],
+          "gaps": [
+            "GAP-ARITH-ABC-RECOVERED-INCIDENCE-MELLIN-OVERLAP"
+          ],
+          "statements": [],
+          "role": "proof",
+          "explanation": null
+        },
+        {
           "path": "arithmetic/ABC_MELLIN_REAL_FILTER_OBSTRUCTION.md",
           "sha256": "2fc5f4b2bdce36ce33e02f305bd5e59d28c2920973c35a905763be82eaadfa75",
           "claims": [
@@ -656693,6 +657288,28 @@
           "explanation": null
         },
         {
+          "path": "arithmetic/ABC_PRIME_SUPPORT_SUNFLOWERS.md",
+          "sha256": "f13be62f60f0ba8a41b268e5f5ff7b82d1f4a14d760ebf289f6928eed1782931",
+          "claims": [
+            "ARITH-ABC-PRIME-SUPPORT-SUNFLOWER-SUPERSATURATION",
+            "ARITH-ABC-PRIME-SUPPORT-SUNFLOWERS-LIGHT-CORES",
+            "ARITH-ABC-SUNFLOWER-ANCHOR-SHARED-PRIME-RECORD"
+          ],
+          "dependencies": [
+            "EXT-BELL-CHUELUECHA-WARNKE-SUNFLOWER-BOUND",
+            "EXT-BEUKERS-SCHLICKEWEI-RANK-SUNIT-BOUND",
+            "ARITH-ABC-SMALL-BUDGET-EFFECTIVE-POOL-AND-MANY-PRIME-SAVINGS",
+            "ARITH-ABC-FIXED-LETTER-HALF-EFFECTIVE-RADICAL-PRICE-COUNT",
+            "ARITH-ABC-JOINT-TENSOR-NORM-FRESH-RADICAL-GROWTH",
+            "ARITH-ABC-SHARED-TREE-SCALE-COSETS-EXACT-ORIGINAL-SUPPORT-RECOVERY",
+            "ARITH-ABC-NORMALIZED-BILINEAR-TREE-SPLITS-RECOVER-ORIGINAL-LABELS-BY-CRT"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "proof",
+          "explanation": null
+        },
+        {
           "path": "arithmetic/ABC_PRIMITIVE_NORM_RAY_PACKING.md",
           "sha256": "9880d2769f9695c451c460bab880d54f6c92b03b0fd6a3464a21f227c9593916",
           "claims": [
@@ -657254,6 +657871,25 @@
             "ARITH-ABC-GROWING-DEGREE-COUNTABLE-BOUNDARY-ORDER-TERMINAL"
           ],
           "gaps": [],
+          "statements": [],
+          "role": "proof",
+          "explanation": null
+        },
+        {
+          "path": "arithmetic/ABC_QUARTET_MELLIN_KERNEL.md",
+          "sha256": "e9377b24cea2a8dbc1ee35b18ea32cb3a35e5c651af30b258cb65b644296e4ab",
+          "claims": [
+            "ARITH-ABC-QUARTET-EXACT-MELLIN-KERNEL-AND-SPECTRAL-BOUNDS"
+          ],
+          "dependencies": [
+            "ARITH-ABC-NORMALIZED-BILINEAR-TREE-SPLITS-RECOVER-ORIGINAL-LABELS-BY-CRT",
+            "ARITH-ABC-AUXILIARY-TREE-CYCLE-SHAPES-SEPARATE-PRINCIPAL-MODE-GAIN",
+            "ARITH-ABC-SPARSE-AUXILIARY-RESIDUE-MASK-MIXED-CHARACTER-FLATNESS",
+            "ARITH-ABC-BALANCED-OCCURRENCE-EXACT-INDUCED-ADDITIVE-MATCHING"
+          ],
+          "gaps": [
+            "GAP-ARITH-ABC-RECOVERED-INCIDENCE-MELLIN-OVERLAP"
+          ],
           "statements": [],
           "role": "proof",
           "explanation": null
@@ -658446,11 +659082,14 @@
         },
         {
           "path": "arithmetic/ABC_SHARED_SCALE_BILINEAR_TREE_HISTORIES.md",
-          "sha256": "ce3597b850b7aec93f823e9d1d46978517b1b168d5946f0affa0a2fbdb1cec94",
+          "sha256": "684dae8a9970f3f018f6a39bf8d426fe89214bc0c5695b65409619b7c94b03c9",
           "claims": [
             "ARITH-ABC-SHARED-TREE-SCALE-COSETS-EXACT-ORIGINAL-SUPPORT-RECOVERY",
             "ARITH-ABC-NORMALIZED-BILINEAR-TREE-SPLITS-RECOVER-ORIGINAL-LABELS-BY-CRT",
-            "ARITH-ABC-SIGNED-RECOVERABLE-TREE-HISTORIES-POSITIVE-MELLIN-OVERLAP"
+            "ARITH-ABC-SIGNED-RECOVERABLE-TREE-HISTORIES-POSITIVE-MELLIN-OVERLAP",
+            "ARITH-ABC-OCCURRENCE-TENSOR-PRICE-RELABELING-OBSTRUCTION",
+            "ARITH-ABC-RECOVERED-HISTORY-CHARACTER-TWIST-COLLISION-AVERAGE",
+            "ARITH-ABC-MODULAR-INDUCED-MATCHINGS-WITH-SMALL-MELLIN-MOMENTS"
           ],
           "dependencies": [
             "ARITH-ABC-GROWING-RADICAL-DICTIONARY-SPECTATOR-SUBGROUP-LAW",
@@ -658458,9 +659097,15 @@
             "ARITH-ABC-AUXILIARY-TREE-TWO-SIDED-CYCLE-PROJECTION-CANCELLATION",
             "ARITH-ABC-AUXILIARY-TREE-CYCLE-SHAPES-SEPARATE-PRINCIPAL-MODE-GAIN",
             "ARITH-ABC-SHARED-TREE-SCALE-COSETS-EXACT-ORIGINAL-SUPPORT-RECOVERY",
-            "ARITH-ABC-NORMALIZED-BILINEAR-TREE-SPLITS-RECOVER-ORIGINAL-LABELS-BY-CRT"
+            "ARITH-ABC-NORMALIZED-BILINEAR-TREE-SPLITS-RECOVER-ORIGINAL-LABELS-BY-CRT",
+            "ARITH-ABC-BALANCED-OCCURRENCE-EXACT-INDUCED-ADDITIVE-MATCHING",
+            "ARITH-ABC-SIGNED-RECOVERABLE-TREE-HISTORIES-POSITIVE-MELLIN-OVERLAP",
+            "ARITH-ABC-THREE-SUPPORT-MELLIN-JACOBI-IDENTITY",
+            "ARITH-ABC-QUARTET-EXACT-MELLIN-KERNEL-AND-SPECTRAL-BOUNDS"
           ],
-          "gaps": [],
+          "gaps": [
+            "GAP-ARITH-ABC-RECOVERED-INCIDENCE-MELLIN-OVERLAP"
+          ],
           "statements": [],
           "role": "proof",
           "explanation": null
@@ -659064,6 +659709,26 @@
             "GAP-ARITH-ABC-SPLIT-QUARTIC-FINITENESS",
             "GAP-ARITH-ABC-CYCLIC-FIBRE-FIELD-DISCRIMINANT"
           ],
+          "statements": [],
+          "role": "proof",
+          "explanation": null
+        },
+        {
+          "path": "arithmetic/ABC_SUNFLOWER_PRODUCT_TRANSFER.md",
+          "sha256": "7382b520e7792da0e2d20aae59ded8ed7c8f13b4d261eb7dadff5800bc68d944",
+          "claims": [
+            "ARITH-ABC-SUNFLOWER-MULTIHOMOGENEOUS-PRODUCT-TRANSFER",
+            "SRC-ARITH-ABC-SUNFLOWER-PRODUCT-IDENTITY-AND-VALUATIONS",
+            "ARITH-ABC-SUNFLOWER-PRODUCT-TRANSFER-FRESH-RADICAL-FLOOR"
+          ],
+          "dependencies": [
+            "ARITH-ABC-PRIME-SUPPORT-SUNFLOWER-SUPERSATURATION",
+            "ARITH-ABC-PRIME-SUPPORT-SUNFLOWERS-LIGHT-CORES",
+            "ARITH-ABC-SMALL-BUDGET-EFFECTIVE-POOL-AND-MANY-PRIME-SAVINGS",
+            "ARITH-ABC-ARBITRARY-COEFFICIENTS-AND-LOCAL-GROUP-DICTIONARY-BOUND",
+            "ARITH-ABC-OMITTED-SLOT-RECORD-LOOMIS-WHITNEY"
+          ],
+          "gaps": [],
           "statements": [],
           "role": "proof",
           "explanation": null
@@ -665827,6 +666492,18 @@
             }
           ],
           "explanation": "Written Pell separation, all-box joint surface determinant, second determinants and scoped component estimates. The independent averaged pair route to 6/25 is in its own proof source; the joint collision count stays open. The exact power-center order criterion and base-two prime bound are separate written and finite results. The Pell trace prime sweep yields least-index and prime-lifting criteria, with exact bounds for three fields."
+        },
+        {
+          "path": "arithmetic/sources/bell-chueluecha-warnke-sunflowers-2009.09327v2.pdf",
+          "sha256": "ac7a19f532ad76836aa68017cb708c36e1ec959f330225fc7e2cc3b592ba122e",
+          "claims": [
+            "EXT-BELL-CHUELUECHA-WARNKE-SUNFLOWER-BOUND"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "imported-source",
+          "explanation": null
         },
         {
           "path": "arithmetic/verify_erdos_364_power_centers.cpp",
@@ -812533,6 +813210,31 @@
           ],
           "role": "proof",
           "explanation": "Written universal arguments, exact finite controls and scoped primary inputs are represented separately; no additional assurance is inferred."
+        },
+        {
+          "path": "jacobian/subtree-shuffling/TENSOR_PRICE_ENGEL_OBSTRUCTION.md",
+          "sha256": "fcc84ec3544d75b6d753696aec1d0d0071c5789cdd87fa07cc91b20735ba9620",
+          "claims": [
+            "JAC-CUBIC-TENSOR-PRICE-ENGEL-CANCELLATION-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "JAC-CUBIC-CUBE-ZERO-SHARP48-INVERSE-DEGREE29",
+            "JAC-CUBIC-INDEX-FOUR-SYZYGY58-INVERSE-DEGREE207"
+          ],
+          "gaps": [
+            "GAP-JAC-INDEX-FOUR-WEIGHTED-GRADE104",
+            "GAP-JAC-INDEX-FOUR-WEIGHTED-GRADES-104-206"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition.** Suppose a homogeneous cubic \\(H\\colon K^n\\to K^n\\)",
+              "nodes": [
+                "JAC-CUBIC-TENSOR-PRICE-ENGEL-CANCELLATION-OBSTRUCTION"
+              ]
+            }
+          ],
+          "role": "proof",
+          "explanation": null
         },
         {
           "path": "jacobian/subtree-shuffling/THIRD_COVECTOR_CUBIC_IMAGE_AND_RESTART_OBSTRUCTIONS.md",
