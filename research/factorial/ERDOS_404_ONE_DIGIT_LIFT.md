@@ -7,13 +7,14 @@ of \(p^r\), and reaches precision \(J(N-1)+r\). In units of
 \(D=J(N-1)-J(N-W_r)\). The requirement includes \(N\) with exact
 valuation larger than \(r\). The [uniform nine-digit theorem](ERDOS_404_FACTORIAL_SUMS.md#prime-41-and-equal-low-residues)
 gives the base cover with \(W_9=3p\).
-The uniform size-ten certificate below extends this base to \(W_{10}=8p\).
+The uniform certificates below extend this base to \(W_{10}=8p\) and
+\(W_{11}=13p\).
 
 ## The one-digit induction
 
 **Theorem (One-digit induction with disjoint reservoirs).**
 Take widths \(W_j=p\) for \(2\le j\le6\), \(W_7=2p\),
-\(W_8=W_9=3p\), \(W_{10}=8p\), and for \(r\ge11\) take
+\(W_8=W_9=3p\), \(W_{10}=8p\), \(W_{11}=13p\), and for \(r\ge12\) take
 \(W_{2a}=p^a\), \(W_{2a+1}=2p^a\). At step \(r\ge10\) assume uniform
 depth-\(j\) covers in these widths for every \(2\le j<r\).
 Then a reserved set covers modulo \(L=p^{D+r-1}\), leaving a positive
@@ -24,16 +25,16 @@ be their upper supports. A depth-\(r\) cover follows if
 \[
                          \sum_i (|S_i|-1)\ge p-1.                 \tag{1}
 \]
-The fibres and reservoirs can depend on \(N\). With the uniform size-ten
-base, carrying out this step for every \(r\ge11\) gives \(f(1,41)=\infty\).
+The fibres and reservoirs can depend on \(N\). With the uniform size-eleven
+base, carrying out this step for every \(r\ge12\) gives \(f(1,41)=\infty\).
 
 Put \(A=N-W_r\) and \(B=N-W_{r-1}\). Reserve \([B,N)\) for the
 depth-\((r-1)\) cover. For every boundary \(C\in(A,B]\) of size
 \(j=v_p(C)\ge2\), reserve \([C-W_j,C)\). These intervals fit in
-\([A,B)\). Indeed, for \(r\ge11\), \(A\) is a multiple of \(p^a\).
+\([A,B)\). Indeed, for \(r\ge12\), \(A\) is a multiple of \(p^a\).
 Each such boundary has size at most \(a\), and therefore lies at
 distance at least \(p^j\ge W_j\) from \(A\). At odd \(r=2a+1\) the
-sole size-\(a\) boundary in the window is \(N-p^a\). At \(r=10\)
+sole size-\(a\) boundary in the window is \(N-p^a\). At \(r=10,11\)
 all interior boundaries have size one.
 
 The interior reserved intervals are disjoint or nested. Endpoints
@@ -56,15 +57,16 @@ digits up to \(J(C-W_j)\). This works also at \(C=B\). Thus the
 prefix fills modulo \(p^{J(B)-J(A)}\). The terminal cover, multiplied
 by \(B!/A!\), fills through \(D+r-1\).
 
-The exposed prefix has length at least \(W_r/2\). Since \(A\equiv0\)
+For \(r\ge12\) the exposed prefix has length at least \(W_r/2\).
+Since \(A\equiv0\)
 modulo \(p^j\) for all interior sizes \(j\), the interior reserves
 cost at most \(W_r\sum_{j\ge2}W_j/p^j<W_r/35\). For this estimate
 the contribution from \(j=2,\ldots,6\) is below \(1/40\), the next
-four terms are \(2p^{-6}+3p^{-7}+3p^{-8}+8p^{-9}\), and every term
-from \(j\ge11\) is at most \(2p^{-\lceil j/2\rceil}\). All starts
+five terms are \(2p^{-6}+3p^{-7}+3p^{-8}+8p^{-9}+13p^{-10}\), and every term
+from \(j\ge12\) is at most \(2p^{-\lceil j/2\rceil}\). All starts
 and ends are multiples of \(p\). Hence at least
 \((35/p)(1/2-1/35)W_r\) sites are free: 35 per ordinary layer left
-after the interior and terminal reserves. At \(r=10\) the exact
+after the interior and terminal reserves. At \(r=10,11\) the exact
 count is 175.
 
 Fix a representative modulo \(L\) for each lower fibre. The sum
@@ -196,8 +198,220 @@ xz -dc research/factorial/erdos404_prime41_size9_witnesses.txt.xz \
 At the first boundary of size eleven, \(N=p^{11}\), the ten-digit
 cover is still available. The smaller-jump covers and this terminal
 lift reach \(J(p^{11})-1=\sum_{j=1}^{10}p^j\). Taking the residue \(-1\)
-and including \(1!\) gives the claimed bound. The one-digit induction
-may now start with \(r=11\).
+and including \(1!\) gives the claimed bound. The next certificate
+uses the same two reservoirs and expands one of their mask families.
+
+## Extending the sumset across another digit
+
+**Proposition (Sumset extension across one prime digit).**
+Let \(q\) be a power of \(p\) and let \(S,T\subseteq\mathbb Z/(pq)\)
+be supports of choices on disjoint sites. Suppose \(S\) projects onto
+\(\mathbb Z/q\). Write \(S_x,T_x\subseteq\mathbb F_p\) for their upper
+fibres, using representatives \(0\le \bar x<q\) for the lower classes.
+Then the upper fibre of \(S+T\) over \(t\) is
+\[
+ \bigcup_{s\bmod q}\left(S_{t-s}+T_s+
+             \left\lfloor\frac{\overline{t-s}+\bar s}{q}\right\rfloor\right).
+ \tag{6}
+\]
+A sufficient condition for full coverage is that for every \(t\) there
+is an \(s\) with \(|S_{t-s}|+|T_s|\ge p+1\). The exact test in (6)
+also permits several fibres to supply different upper digits.
+
+For a fixed lower pair the floor in (6) is the carry from adding
+their representatives. Taking all compatible lower pairs proves
+the identity. The sufficient condition follows by Cauchy–Davenport
+on the upper group. Thus \(T\) can change the previously covered
+digits, with \(S\) realizing the corresponding lower target. If
+\(H=(\mathbb Z/(pq))\setminus S\), another exact test is
+\(\bigcap_{b\in T}(H+b)=\varnothing\). Once \(S\) has only a small
+set of holes, this uses their intersection under the new shifts.
+
+A lower bound using only cardinalities is also available. Every
+nontrivial subgroup of the cyclic \(p\)-group contains the upper
+kernel of order \(p\). A set that projects onto \(\mathbb Z/q\)
+and is stabilized by this kernel is the full group. Since every
+nonempty translate of \(S\) projects onto \(\mathbb Z/q\), any
+proper \(S+T\) has trivial stabilizer. [Kneser's theorem](https://arxiv.org/pdf/1303.3539)
+gives \(|S+T|\ge\min(pq,|S|+|T|-1)\). In particular, disjoint
+reservoirs with \(\sum_i(|T_i|-1)\ge pq-|S|\) suffice even when all
+of them vary the low class. For a binary switch the growth is
+elementary: as long as \(S\) is proper, no nonzero translation
+stabilizes it, so \(S\cup(S+b)\) gains at least one element.
+
+### The quadratic size-eleven window
+
+**Proposition (Quadratic reduction in the 533-term window).**
+Take \(W=13p=533\) at \(N=p^{11}u\). The twelve ordinary anchor
+layers and the last six-digit cover give precision 18. The two
+size-ten mask families embed in the last eight layers, where their
+sumset still projects onto the next four digits. The first five
+layers leave 175 new free sites. For a mask on these sites write
+\(a,b,c\) for the constant, linear and quadratic coefficients of
+its normalized weight polynomial at zero. If \(p^{18}\mid a\)
+and \(p^{10}\mid b\), its correction after division by \(p^{18}\) is
+\[
+                     a/p^{18}+p^3u(b/p^{10})+p^4u^2c\pmod{p^5}.   \tag{7}
+\]
+It suffices to check the sumset of the old support and these new
+corrections modulo \(p^5\) for all \(p^2=1\,681\) classes of \(u\).
+Masks in one common constant and derivative class also work, with
+(7) applied to their differences from a reference mask.
+
+The factors \(N-533+i\) for \(1\le i<533\) have exactly twelve
+multiples of \(p\) and none of \(p^2\), giving \(D=12\). The six
+reserved offsets in each ordinary layer correct one digit.
+The final \(p\)-term cover corrects six more. Multiplying the old
+normalized polynomials by the first five layers' factorial ratio
+adds valuation five to their constants, giving divisibility by
+\(p^{18}\). That multiplier's derivative is divisible by \(p^4\),
+so the old linear coefficients are divisible by \(p^{10}\).
+The multiplier has five factors divisible by \(p\) at zero, and
+each coefficient of degree at most two retains at least three
+of these factors. Thus the old quadratic coefficient vanishes
+modulo \(p\). The multiplier after division by \(p^5\) is a unit,
+so the old support still projects onto \(\mathbb Z/p^4\) by the
+uniform size-ten theorem.
+
+The target modulus is \(p^{23}\), so terms of degree at least
+three vanish at \(N=p^{11}u\). Equation (7) follows by division,
+and replacing \(u\) by \(u+p^2\) leaves (7) unchanged. In a common
+nonzero class all masks have the same low contribution at the
+actual boundary, which the anchors absorb. The reference mask
+then contributes only a common upper translation. In particular
+a ternary signed mask with the two requisite congruences gives
+a pair of legal subset alternatives on its positive and negative
+sites. There are \(28\log_2(41)=150.0115\ldots\) nominal bits in the
+two congruences, leaving \(24.9885\ldots\) out of 175 bits. This
+guarantees some common class of at least
+\(\lceil 2^{175}/41^{28}\rceil\) masks by pigeonhole. It gives no
+lower bound on the number of distinct upper values in that class.
+
+A projected missing-residue test can relax the derivative condition
+on a pair of new masks. Suppose their difference still satisfies
+\(p^{18}\mid a\), but only \(p^7\mid b\). Write
+\(d(u)=a/p^{18}+u(b/p^7)+p^4u^2c\pmod{p^5}\) for the switch.
+For each fixed \(u_0\bmod p^2\), the old support is fixed, with
+missing set \(H_{u_0}\). The new shift is constant modulo
+\(p^{\min(5,2+v_p(b/p^7))}\) on that class. If its projection avoids
+the difference set of the projected holes, then the holes and their
+translate are disjoint for every \(u\) in the class. Different
+classes may use different switches. For \(p^{10}\mid b\) the test
+uses the full group, including the quadratic term.
+
+**Theorem (Disjoint quadratic switch at size eleven).**
+In the 533-term window, one new binary reservoir on the first five
+layers extends the old support from four upper digits to five,
+uniformly at all positive boundaries divisible by \(p^{11}\).
+
+Use the 4,201 selected masks from the enlarged prefix family in
+the last eight layers, including the empty mask and the 120
+size-ten prefix masks. Keep the 550,455 nine-digit masks. In
+the first five layers use the two masks from the
+[quadratic switch certificate](erdos404_prime41_size11_quadratic_switch.txt).
+Its first line selects the middle masks by their index in the
+enlarged file. The next two lines encode the positive and negative
+alternatives, with the low bit at \(N-533\). The switch uses 136
+sites. In each exposed layer the unused sites' subset sums cover
+all 41 ordinary residues, so these sites can serve as the prefix
+anchors. The two outer masks and all remaining reservoirs thus
+use disjoint sites whenever a choice is made.
+
+The signed difference of the outer alternatives preserves the
+18 anchor digits. In units of \(p^{18}\) its upper shift is
+\[
+        92\,952\,511+51\,087\,363u+7p^4u^2\pmod{p^5}.         \tag{8}
+\]
+The verifier derives the three coefficients using the first
+three coefficients of the product recurrence. The derivative
+is divisible by \(p^7\). For each \(u_0\bmod p^2\), the old support
+has at most three holes, so it already projects onto the full
+group of four upper digits. There are 388 holes across 345 classes
+before adding the outer choice.
+
+To check the shift in the old support's coordinates, divide by the
+unit \(F_{5p}(N)/p^5\), where \(F_{5p}\) is the product of the first
+\(5p\) factors. This unit is constant modulo \(p^5\) as \(N\) ranges
+over multiples of \(p^{11}\). In fact each of the five factors
+divisible by \(p\) can first be divided by \(p\), and the resulting
+factors vary by multiples of \(p^{10}\). In the old coordinates the
+projection of (8) modulo \(p^2\) is \(480+743u_0\). For all 1,681
+classes this shift separates the projected hole set from its
+translate. Hence the original hole sets are disjoint under the
+actual shift for every lift of every class. The anchors correct
+the lower digits after subtracting the common contribution of
+the two outer alternatives modulo \(p^{18}\).
+
+The outer masks were found by matching ternary signed lists in
+nested constant–derivative lattices, with a final join at constant
+precision 18 and derivative precision seven. Using all sites in
+the signed search allows ordinary anchors to be chosen from the
+complement afterward. The replay checks those anchor alphabets
+directly. The quadratic term in (8) is nonzero. Membership in
+the projected difference set depends only on the two lowest
+upper digits, which are fixed on each checked class.
+
+Replay from the repository root using GCC 13.3.0 and `xz` 5.4.5.
+
+~~~sh
+g++ -std=c++20 -O3 -march=native -fopenmp -Wall -Wextra \
+  research/factorial/verify_erdos404_prime41_size11.cpp -o /tmp/verify_erdos404_size11
+set -o pipefail
+xz -dc research/factorial/erdos404_prime41_size9_witnesses.txt.xz \
+  | OMP_NUM_THREADS=8 /tmp/verify_erdos404_size11 research/factorial/erdos404_prime41_size11_witnesses.txt \
+      research/factorial/erdos404_prime41_size11_quadratic_switch.txt
+~~~
+
+### Uniform size eleven in the 328-term window
+
+**Theorem (Uniform eleven-digit lift at prime 41).**
+For every positive \(N\) divisible by \(p^{11}\), the window of 328
+factorials gives full coverage modulo \(p^{18}\) in units of
+\((N-328)!\). Thus all size-eleven jumps lift and
+\[
+                         f(1,41)\ge564\,087\,257\,509\,154\,651.
+\]
+
+Keep the seven ordinary anchor layers and the final six-digit
+cover from the size-ten proof. Keep the 550,455 nine-digit masks
+on the two late free layers. On the first five layers use the
+[enlarged family of 7,269 prefix masks](erdos404_prime41_size11_witnesses.txt),
+including the empty mask and all 120 masks used for size ten.
+The two mask families and the anchors occupy disjoint sites.
+
+In this window \(D=7\). The anchor precision is still 13 and the
+desired full precision is 18. Since \(N=p^{11}u\), the terms of
+degree at least two vanish modulo \(p^{18}\). Both mask families
+have constant divisible by \(p^{13}\) and derivative divisible by
+\(p^5\). In units of \(p^{13}\), their values are
+\(a/p^{13}+p^3u(b/p^5)\pmod{p^5}\), of period \(p^2\).
+The [verifier](verify_erdos404_prime41_size11.cpp) checks these
+congruences by evaluating the mask polynomials at zero and at
+\(p^{11}\). It forms the cyclic union of the translates of the
+old support for each of the 1,681 parameter classes. This covers
+all \(p^7=194\,754\,273\,881\) parameter and upper-residue pairs.
+The extra prefix masks need only preserve the first 13 digits.
+Their combined support with the nine-digit masks covers the
+remaining five digits.
+
+The enlarged prefix family was obtained from three seeds of the
+nested constant–derivative search used for size ten. Use the same
+executable for the affine replay.
+
+~~~sh
+set -o pipefail
+xz -dc research/factorial/erdos404_prime41_size9_witnesses.txt.xz \
+  | OMP_NUM_THREADS=8 /tmp/verify_erdos404_size11 research/factorial/erdos404_prime41_size11_witnesses.txt
+~~~
+
+Five ordinary anchor layers can be prepended to place this cover
+in the prescribed 533-term window. They fill five extra low digits
+and multiply the 328-term contribution by \(p^5\) times a unit.
+This gives precision 23 in that window. At the first size-twelve
+boundary \(N=p^{12}\), the eleven-digit cover is still available.
+Together with all smaller covers, it reaches precision
+\(J(p^{12})-1=\sum_{j=1}^{11}p^j\). Taking the residue \(-1\) and
+including \(1!\) gives the stated bound.
 
 ## Restrictions on switch constructions
 

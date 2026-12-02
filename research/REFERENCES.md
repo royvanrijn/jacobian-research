@@ -269,6 +269,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 
 ## Reference issues
 
+- unmapped external URL: factorial/ERDOS_404_ONE_DIGIT_LIFT.md :: https://arxiv.org/pdf/1303.3539
 - unmapped external URL: plurality-stability/THREE_CELL_EXACT_ALIGNED_HESSIAN.md :: https://arxiv.org/html/2608.00333v1#A1
 
 | Cited resource | Kind | Evidence status | Retained primary source | Uses / mapped inputs |

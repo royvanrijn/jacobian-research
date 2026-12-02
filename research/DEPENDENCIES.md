@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 16462 claim/source nodes, 13345 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 671; proved: 15717.
+The graph contains 16462 claim/source nodes, 13345 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 668; proved: 15681; stale: 39.
 
 The complete endpoint inventory contains 741 records. Curated topic obligation lists omit 101 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -3730,7 +3730,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Factorial moment functionals, composition rigidity and Strong Factorial families. Coefficient-uniform windows are proved for all quadratic phases in every dimension. Ordinary two-monomial coprimality in arbitrary dimension first remains at terminal fifteen. The initial homogeneous bivariate trinomial window has a finite global degree reduction and is the immediate completion priority. The arbitrary-dimensional two-monomial residual still contains infinitely many exponent profiles.
 
-**Computed obligation progress:** 2 falsified; 82 open; 39 proved / discharged.
+**Computed obligation progress:** 2 falsified; 79 open; 39 proved / discharged; 3 stale.
 
 **Authored scope assessment:** The initial homogeneous bivariate trinomial window at orders 1, 2, 3 has a proved finite global reduction: every possible failure has degree below a computable absolute bound. The bound has not been numerically evaluated and the complete residual has not been checked. Prioritize finishing this theorem by exact residual exclusion or a uniform resultant/remainder inequality; practical cost is unknown. This does not settle arbitrary starting windows.
 
@@ -5169,7 +5169,7 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | GAP-FACTORIAL-EIT-V-ELLIPTIC-CONTINUED-DENSITY-COMPARISON | verification | proved / discharged | partial | Verify the (S*) case of EIT V thm:linear on T=conv{(−1/2,−1),(1/2,0),(−1/2,1)} with q=Y^2−X^3+3X. At every nonzero algebraic scale, a nonzero algebraic linear combination of the 1 and X basis periods lies outside the fixed boundary span. The needed density continuation is EIT V lem:elliptic-continuation. This obligation belongs to the elliptic period consequence. | none in declared routes |
 | GOAL-FACTORIAL-SFC-THREE-VARIABLES | goal | open | partial | For every nonzero f in C[x,y,z] with s nonzero monomials and every n>=1, at least one L(f^n),...,L(f^(n+s-1)) is nonzero. Arbitrary degrees and supports; this is the standard dimension-three conjecture. | FACTORIAL-GENERAL-SFC (open) |
 | FACTORIAL-GAP3-HURWITZ-TN | mathematical | open | partial | Prove that the whole infinite H3(W_(n,n+beta-1)) is totally nonnegative for every integer n>=2 and every beta>0; the n<=16 theorem and first nine pivots do not prove this. | FACTORIAL-GAP3-STAIRCASE-POSITIVITY (open) |
-| GAP-FACT-ERDOS404-INFINITE-SEQUENCE | mathematical | open | partial | Construct increasing indices starting at 1 such that the 5-adic valuations of their partial factorial sums tend to infinity. The compactness implication from f(1,5)=infinity is proved in the canonical note, but that premise is open. | GAP-FACT-ERDOS404-F-ONE-FIVE-INFINITE (open) |
+| GAP-FACT-ERDOS404-INFINITE-SEQUENCE | mathematical | stale | partial | Construct increasing indices starting at 1 such that the 5-adic valuations of their partial factorial sums tend to infinity. The compactness implication from f(1,5)=infinity is proved in the canonical note, but that premise is open. | ERDOS404-UNBOUNDED-TO-INFINITE-SEQUENCE (stale); GAP-FACT-ERDOS404-F-ONE-FIVE-INFINITE (open) |
 | GAP-SFC-HOMOGENEOUS-TRINOMIAL-REMAINDER-SIGN | mathematical | open | partial | Prove R(L,H;a,d)<0 in the chart eliminating column 2 for every real L,H>=0 and integer d>=2, 0<a<d. The all-height test covers d<=80 and the leading height part gives a fixed-support interior sign threshold. Coefficientwise nonpositivity is a sufficient route. | GAP-SFC-HOMOGENEOUS-TRINOMIAL-NORMALIZED-GAP-STEPS (open); GAP-SFC-HOMOGENEOUS-TRINOMIAL-FACTORED-GAP-INCREMENTS (open); GAP-SFC-HOMOGENEOUS-TRINOMIAL-REAL-SPACING-ONE (open) |
 | GAP-FACTORIAL-EIT-V-STRICT-EXTREMUM-COMPARISON | verification | proved / discharged | partial | Verify the Paper V linear comparison for the strict interior minimum of q=X^d-dX+Y^2 on Paper VI's stated triangle, d odd and d>=max(3,n−1). In particular the marker X^(n−3) gives a transcendental period at every nonzero algebraic scale. | none in declared routes |
 | GAP-FACTORIAL-EIT-VI-ELLIPTIC-ALL-SCALE-PERIOD | mathematical | open | partial | For the fixed triangle and phase of EIT VI thm:elliptic-family, J_k(ξ)=∫_T ((1−2X−2Y)/4)^k exp(ξq) dX dY is transcendental and hence nonzero for every k≥0 and every nonzero algebraic ξ. This removes the exceptional scales for the corresponding block-radial factorial limit. | GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIMALITY (open) |
@@ -5177,9 +5177,9 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | GOAL-FACTORIAL-SFC-TWO-VARIABLES | goal | open | partial | For every nonzero f in C[x,y] with s nonzero monomials and every n>=1, at least one L(f^n),...,L(f^(n+s-1)) is nonzero. Arbitrary degrees and supports; this is the standard dimension-two conjecture, not the two-monomial family. | FACTORIAL-GENERAL-SFC (open) |
 | GAP-SFC-HOMOGENEOUS-TRINOMIAL-INITIAL-AXIS | mathematical | open | partial | Rule out simultaneous ordinary factorial zeros at orders 1, 2 and 3 on the exact finite residual of homogeneous bivariate trinomials with smaller exponent below 2 times 10^30 in every column and shifted angular diameter less than 44. The proposed full residual is executable and unrun. | GAP-SFC-HOMOGENEOUS-TRINOMIAL-NORMALIZED-GAP-STEPS (open); GAP-SFC-HOMOGENEOUS-TRINOMIAL-FACTORED-GAP-INCREMENTS (open); GAP-SFC-HOMOGENEOUS-TRINOMIAL-REAL-SPACING-ONE (open); GAP-SFC-HOMOGENEOUS-TRINOMIAL-LAGUERRE-RESULTANT-COEFFICIENTS (open) |
 | GOAL-FACTORIAL-SFC-BINARY-QUADRATICS | goal | open | partial | For every nonzero f in C[x,y] of total degree at most two, with its actual number s of nonzero monomials, and every n>=1, at least one moment from n through n+s-1 is nonzero. Constant and linear terms are included; homogeneous quadratic closure alone does not prove this. | FACTORIAL-GENERAL-SFC (open) |
-| GAP-FACT-ERDOS404-PRIME41-UNBOUNDED-JUMPS | mathematical | open | partial | At prime 41, prove that the anchored target lifts through all jumps of size at least eleven. Every smaller jump is covered, and ten digits lift at every boundary divisible by 41^10. A single compatible prefix carry and suffix residue suffice at each larger jump. | GAP-FACT-ERDOS404-CONSTANT-DERIVATIVE-EXPONENTIAL-COLLISIONS (open); GAP-FACT-ERDOS404-SCALAR-COMPLEMENTARY-HIGH-FREQUENCIES (open); GAP-FACT-ERDOS404-UNIFORM-ONE-DIGIT-RESERVOIRS (open) |
+| GAP-FACT-ERDOS404-PRIME41-UNBOUNDED-JUMPS | mathematical | stale | partial | At prime 41, prove that the anchored target lifts through all jumps of size at least eleven. Every smaller jump is covered, and ten digits lift at every boundary divisible by 41^10. A single compatible prefix carry and suffix residue suffice at each larger jump. | GAP-FACT-ERDOS404-CONSTANT-DERIVATIVE-EXPONENTIAL-COLLISIONS (open); FACT-ERDOS404-SCALAR-EXPONENTIAL-WINDOWS (stale); GAP-FACT-ERDOS404-SCALAR-COMPLEMENTARY-HIGH-FREQUENCIES (open); ERDOS404-ONE-DIGIT-RESERVOIRS-TO-UNBOUNDED-JUMPS (stale); FACT-ERDOS404-ONE-DIGIT-INDUCTION (stale); ERDOS404-PRIME41-TWO-FAMILIES-TO-SIZE-TEN-PRECISION (stale); CERT-FACT-ERDOS404-PRIME41-SIZE-TEN-COMPLEMENT (stale); ERDOS404-PRIME41-AFFINE-RESERVOIR-TO-SIZE-NINE-PRECISION (stale); CERT-FACT-ERDOS404-PRIME41-AFFINE-SIZE-NINE (stale); ERDOS404-PRIME41-AFFINE-RESERVOIR-TO-BOUNDED-PRECISION (stale); CERT-FACT-ERDOS404-PRIME41-AFFINE-SIZE-EIGHT (stale); CERT-FACT-ERDOS404-PRIME41-UNIFORM-JUMPS-THROUGH-SEVEN (stale); GAP-FACT-ERDOS404-UNIFORM-ONE-DIGIT-RESERVOIRS (open) |
 | GOAL-SFC-POLYNOMIAL-MONOMIAL-LINEAR-WINDOWS | goal | open | partial | Every ordinary nonzero monomial-linear frame over a characteristic-zero field with nonnegative exponents and polynomial primitive H has a nonzero factorial moment in every window of length equal to its actual support. | GAP-SFC-PRIMITIVE-MARKED-COMPOSITION-CONTACT (open) |
-| GAP-FACT-ERDOS404-ANY-PRIME-INFINITE-SEQUENCE | mathematical | open | partial | Do there exist a prime p and an infinite increasing sequence a_1<a_2<... of positive indices whose partial factorial sums have p-adic valuations tending to infinity? Equivalently, does f(a,p)=infinity hold for some positive a and prime p by compactness? The recorded p=5 and a=1 route is sufficient. The existence of many cancelling starts in Z_p, with a Hausdorff dimension lower bound, gives no individual positive-integer start. At prime 41, f(1,41)>=13758225792906210, one digit short of crossing the first size-eleven jump. | GAP-FACT-ERDOS404-F-ONE-FIVE-INFINITE (open); GAP-FACT-ERDOS404-CONSTANT-DERIVATIVE-EXPONENTIAL-COLLISIONS (open); GAP-FACT-ERDOS404-SCALAR-COMPLEMENTARY-HIGH-FREQUENCIES (open); GAP-FACT-ERDOS404-UNIFORM-ONE-DIGIT-RESERVOIRS (open) |
+| GAP-FACT-ERDOS404-ANY-PRIME-INFINITE-SEQUENCE | mathematical | stale | partial | Do there exist a prime p and an infinite increasing sequence a_1<a_2<... of positive indices whose partial factorial sums have p-adic valuations tending to infinity? Equivalently, does f(a,p)=infinity hold for some positive a and prime p by compactness? The recorded p=5 and a=1 route is sufficient. The existence of many cancelling starts in Z_p, with a Hausdorff dimension lower bound, gives no individual positive-integer start. At prime 41, f(1,41)>=13758225792906210, one digit short of crossing the first size-eleven jump. | ERDOS404-FIVE-ADIC-TO-SOME-PRIME-SEQUENCE (stale); ERDOS404-UNBOUNDED-TO-INFINITE-SEQUENCE (stale); GAP-FACT-ERDOS404-F-ONE-FIVE-INFINITE (open); ERDOS404-PRIME41-UNBOUNDED-JUMPS-TO-EXISTENCE (stale); ERDOS404-PRIME41-TWO-FAMILIES-TO-SIZE-TEN-PRECISION (stale); CERT-FACT-ERDOS404-PRIME41-SIZE-TEN-COMPLEMENT (stale); ERDOS404-PRIME41-AFFINE-RESERVOIR-TO-SIZE-NINE-PRECISION (stale); CERT-FACT-ERDOS404-PRIME41-AFFINE-SIZE-NINE (stale); ERDOS404-PRIME41-AFFINE-RESERVOIR-TO-BOUNDED-PRECISION (stale); CERT-FACT-ERDOS404-PRIME41-AFFINE-SIZE-EIGHT (stale); CERT-FACT-ERDOS404-PRIME41-UNIFORM-JUMPS-THROUGH-SEVEN (stale); GAP-FACT-ERDOS404-CONSTANT-DERIVATIVE-EXPONENTIAL-COLLISIONS (open); FACT-ERDOS404-SCALAR-EXPONENTIAL-WINDOWS (stale); GAP-FACT-ERDOS404-SCALAR-COMPLEMENTARY-HIGH-FREQUENCIES (open); ERDOS404-ONE-DIGIT-RESERVOIRS-TO-UNBOUNDED-JUMPS (stale); FACT-ERDOS404-ONE-DIGIT-INDUCTION (stale); GAP-FACT-ERDOS404-UNIFORM-ONE-DIGIT-RESERVOIRS (open) |
 | GAP-SFC-POWERED-TRIANGLE-FINITE-STARTS | mathematical | proved / discharged | partial | For each integer 2<=D<=35 and 3<=n<10000, prove the support-sized factorial window for every nonzero a(xy)^D+b(yz)^D+c(zx)^D over characteristic-zero fields. The actual number of active monomials sets the window length. This finite residual is equivalent to the unrestricted powered-triangle claim for D>=2. | none in declared routes |
 | FACTORIAL-KZ-SIMPLEX-FORMAL-VISIBILITY | mathematical | open | partial | For the same coherent representatives xi_Q from FACTORIAL-KZ-SIMPLEX-REPRESENTATION, prove xi_Q!=0 modulo every allowed formal relation. Retain actual-chain detection and boundary terms; nonexactness of a differential alone is insufficient. | FACTORIAL-KZ-SIMPLEX-REPRESENTATION (open); EIT-III-SIMPLEX-FORMAL-VISIBILITY-AND-NUMERICAL-NONVANISHING-EQUIVALENCE (open) |
 | FACTORIAL-GAP-FULL-RANK | mathematical | open | partial | For each terminal n>=2, gap d>=3 and positive Gamma shape beta, at the physical parameter gamma=n+beta-1 the (d-1)-minors of the actual matrix J(z) have no common nonzero root. | FACTORIAL-LOWER-ONE-HIGHER-GAP-EQUIVALENCE (open) |
@@ -11368,3 +11368,76 @@ flowchart LR
 Overview: 80 statements and 82 routes (827 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
+
+## Changed or missing evidence
+
+These declarations require inspection and revalidation. Updating a digest alone does not repair the supporting argument.
+
+| Owner | Source | Freshness |
+|---|---|---|
+| CERT-FACT-ERDOS404-DYADIC-VARIABLE-ALPHABETS | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| CERT-FACT-ERDOS404-PRIME41-AFFINE-SIZE-EIGHT | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| CERT-FACT-ERDOS404-PRIME41-AFFINE-SIZE-NINE | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| CERT-FACT-ERDOS404-PRIME41-FIRST-SIZE-NINE-COMPLEMENT | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| CERT-FACT-ERDOS404-PRIME41-SIZE-TEN-COMPLEMENT | [factorial/ERDOS_404_ONE_DIGIT_LIFT.md](factorial/ERDOS_404_ONE_DIGIT_LIFT.md) | changed |
+| CERT-FACT-ERDOS404-PRIME41-SIZE-TEN-FIRST-BOUNDARY | [factorial/ERDOS_404_ONE_DIGIT_LIFT.md](factorial/ERDOS_404_ONE_DIGIT_LIFT.md) | changed |
+| CERT-FACT-ERDOS404-PRIME41-UNIFORM-JUMPS-THROUGH-SEVEN | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| FACT-ERDOS404-DYADIC-EXACT-EXCESS-THROUGH-EIGHTY | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| FACT-ERDOS404-DYADIC-TAIL-OBSTRUCTION | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| FACT-ERDOS404-LARGE-FINITE-EXCESS | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| FACT-ERDOS404-LOCAL-BLOCKS | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| FACT-ERDOS404-MIDGAP-CORRECTION-SIZE | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| FACT-ERDOS404-MINIMUM-COVERING-LOOKBACK | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| FACT-ERDOS404-ONE-DIGIT-AFFINE-CERTIFICATE | [factorial/ERDOS_404_ONE_DIGIT_LIFT.md](factorial/ERDOS_404_ONE_DIGIT_LIFT.md) | changed |
+| FACT-ERDOS404-ONE-DIGIT-INDUCTION | [factorial/ERDOS_404_ONE_DIGIT_LIFT.md](factorial/ERDOS_404_ONE_DIGIT_LIFT.md) | changed |
+| FACT-ERDOS404-ONE-DIGIT-SWITCH-PROMOTIONS | [factorial/ERDOS_404_ONE_DIGIT_LIFT.md](factorial/ERDOS_404_ONE_DIGIT_LIFT.md) | changed |
+| FACT-ERDOS404-ONE-DIGIT-WIDTH-LOWER-BOUND | [factorial/ERDOS_404_ONE_DIGIT_LIFT.md](factorial/ERDOS_404_ONE_DIGIT_LIFT.md) | changed |
+| FACT-ERDOS404-SCALAR-EXPONENTIAL-WINDOWS | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| FACT-ERDOS404-SCALAR-MIXED-TERMINAL-COLLISIONS | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| FACT-ERDOS404-SHORT-WINDOW-UPPER-RESIDUES | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| FACT-ERDOS404-SPARSE-SWITCH-LOCALIZATION | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| FACT-ERDOS404-THREE-ADIC-CLASS-SIX | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| FACT-ERDOS404-TWO-FAMILY-FOURIER-CRITERION | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| GAP-FACT-ERDOS404-F-ONE-FIVE-INFINITE | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| GAP-FACT-ERDOS404-UNIFORM-FIVE-ADIC-CARRY-INVARIANT | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| GAP-FACT-ERDOS404-UNIFORM-ONE-DIGIT-RESERVOIRS | [factorial/ERDOS_404_ONE_DIGIT_LIFT.md](factorial/ERDOS_404_ONE_DIGIT_LIFT.md) | changed |
+| GAP-FACT-ERDOS404-UNIFORM-ONE-DIGIT-RESERVOIRS | [factorial/ERDOS_404_ONE_DIGIT_LIFT.md](factorial/ERDOS_404_ONE_DIGIT_LIFT.md) | changed |
+| GAP-FACT-ERDOS404-UNIFORM-ONE-DIGIT-RESERVOIRS | [factorial/ERDOS_404_ONE_DIGIT_LIFT.md](factorial/ERDOS_404_ONE_DIGIT_LIFT.md) | changed |
+| SRC-FACT-ERDOS404-FIXED-PATTERN-ROOT-PROOF | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| SRC-FACT-ERDOS404-PADIC-START-DIMENSION-PROOF | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| FACT-ERDOS404-PRIME41-COVERAGE-BELOW-FIRST-SIZE-EIGHT | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| ERDOS404-PRIME41-UNIFORM-COVERS-TO-BOUNDED-PRECISION | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| FACT-ERDOS404-PRIME41-THROUGH-SIZE-EIGHT | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| ERDOS404-PRIME41-AFFINE-RESERVOIR-TO-BOUNDED-PRECISION | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| FACT-ERDOS404-FULL-COVERAGE-BELOW-FIRST-SIZE-NINE | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| ERDOS404-LOW-AND-LARGE-JUMPS-GIVE-488272 | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| GAP-FACT-ERDOS404-INFINITE-SEQUENCE | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| ERDOS404-UNBOUNDED-TO-INFINITE-SEQUENCE | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| FACT-ERDOS404-PER-PATTERN-PADIC-ROOT-BOUND | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| ERDOS404-ANALYTIC-BOUND-FOR-EACH-PATTERN | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| FACT-ERDOS404-PADIC-START-HAUSDORFF-DIMENSION | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| ERDOS404-DIGIT-BLOCKS-GIVE-PADIC-START-DIMENSION | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| SRC-FACT-ERDOS404-PERIODIC-RESIDUE-ALPHABETS | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| ERDOS404-CONTRACTION-TO-PERIODIC-ALPHABET-DIMENSION | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| FACT-ERDOS404-PRIME41-FIRST-SIZE-EIGHT-SIX-DIGITS | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| ERDOS404-PRIME41-SIX-DIGITS-INTO-FIRST-SIZE-EIGHT | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| FACT-ERDOS404-PRIME41-THROUGH-SIZE-NINE | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| ERDOS404-PRIME41-AFFINE-RESERVOIR-TO-SIZE-NINE-PRECISION | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| FACT-ERDOS404-DYADIC-DIMENSION-AND-EXCESS-DENSITY | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| ERDOS404-PERIODIC-ALPHABET-TO-DYADIC-DENSITY | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| FACT-ERDOS404-PRIME41-DIMENSION-AND-EXCESS-DENSITY | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| ERDOS404-PERIODIC-ALPHABET-TO-PRIME41-DENSITY | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| FACT-ERDOS404-PRIME41-THROUGH-SIZE-TEN | [factorial/ERDOS_404_ONE_DIGIT_LIFT.md](factorial/ERDOS_404_ONE_DIGIT_LIFT.md) | changed |
+| FACT-ERDOS404-PRIME41-THROUGH-SIZE-TEN | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| ERDOS404-PRIME41-TWO-FAMILIES-TO-SIZE-TEN-PRECISION | [factorial/ERDOS_404_ONE_DIGIT_LIFT.md](factorial/ERDOS_404_ONE_DIGIT_LIFT.md) | changed |
+| GAP-FACT-ERDOS404-PRIME41-UNBOUNDED-JUMPS | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| GAP-FACT-ERDOS404-PRIME41-UNBOUNDED-JUMPS | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| GAP-FACT-ERDOS404-PRIME41-UNBOUNDED-JUMPS | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| GAP-FACT-ERDOS404-PRIME41-UNBOUNDED-JUMPS | [factorial/ERDOS_404_ONE_DIGIT_LIFT.md](factorial/ERDOS_404_ONE_DIGIT_LIFT.md) | changed |
+| GAP-FACT-ERDOS404-PRIME41-UNBOUNDED-JUMPS | [factorial/ERDOS_404_ONE_DIGIT_LIFT.md](factorial/ERDOS_404_ONE_DIGIT_LIFT.md) | changed |
+| ERDOS404-ONE-DIGIT-RESERVOIRS-TO-UNBOUNDED-JUMPS | [factorial/ERDOS_404_ONE_DIGIT_LIFT.md](factorial/ERDOS_404_ONE_DIGIT_LIFT.md) | changed |
+| GAP-FACT-ERDOS404-ANY-PRIME-INFINITE-SEQUENCE | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| GAP-FACT-ERDOS404-ANY-PRIME-INFINITE-SEQUENCE | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| GAP-FACT-ERDOS404-ANY-PRIME-INFINITE-SEQUENCE | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| ERDOS404-FIVE-ADIC-TO-SOME-PRIME-SEQUENCE | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
+| ERDOS404-PRIME41-UNBOUNDED-JUMPS-TO-EXISTENCE | [factorial/ERDOS_404_FACTORIAL_SUMS.md](factorial/ERDOS_404_FACTORIAL_SUMS.md) | changed |
