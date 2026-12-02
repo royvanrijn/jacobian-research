@@ -78,6 +78,7 @@ def dot(coefficients, values):
 class ConicRows:
     def __init__(self):
         self.equalities, self.inequalities, self.socs = [], [], []
+        self.box_inequalities = []
         self.variables = 0
 
     def new(self, *shape):
@@ -91,6 +92,11 @@ class ConicRows:
 
     def positive(self, *rows):
         self.inequalities.extend(rows)
+
+    def box_positive(self, *rows):
+        start = len(self.inequalities)
+        self.box_inequalities.extend(range(start, start + len(rows)))
+        self.positive(*rows)
 
     def soc(self, *rows):
         self.socs.append(rows)
@@ -201,7 +207,7 @@ def head_rows(problem, x, box):
                        *x[6:9]], dtype=object)
     head = np.array([first, second, -(first+second)], dtype=object)
     for value, (lower, upper) in zip(x, box, strict=True):
-        problem.positive(value-constant(lower), constant(upper)-value)
+        problem.box_positive(value-constant(lower), constant(upper)-value)
     # A balanced indicator has centered norm sqrt(2)/3 < 33/70.
     cap = arb(33)/70
     actual = {next(iter(value.coefficients)): arbq(l).union(arbq(h))
@@ -212,7 +218,7 @@ def head_rows(problem, x, box):
         lower, upper = max((-cap).lower(), ball.lower()), min(cap.upper(), ball.upper())
         if lower>upper:
             raise ValueError("Empty retained head interval")
-        problem.positive(value-constant(lower), constant(upper)-value)
+        problem.box_positive(value-constant(lower), constant(upper)-value)
         enclosures.append((lower, upper))
     return head, np.array(enclosures, dtype=object).reshape(3, 5, 2)
 
@@ -250,7 +256,7 @@ def spectrum_rows(problem, spectrum, head, bounds):
         entries = head[:,columns].ravel()
         limits = bounds[:,columns].reshape(-1,2)
         chord = sum(value*(l+h)-constant(l*h) for value,(l,h) in zip(entries,limits,strict=True))
-        problem.positive(chord-w[i])
+        problem.box_positive(chord-w[i])
         problem.energy(entries, w[i], constant(1))
     return residual_mass, overlap, energy
 
@@ -350,6 +356,8 @@ def model(box, data, whiten):
     m, d, z = problem.new(n,3), problem.new(n,3,5), problem.new(n,3,3)
     charge, pair_charge = problem.new(n,3), problem.new(3,n,3)
     x, spectrum = problem.new(9), problem.new(DEGREE+4)
+    problem.head_indices = tuple(next(iter(value.coefficients)) for value in x)
+    problem.weight_indices = tuple(next(iter(value.coefficients)) for value in spectrum[:2])
     head, bounds = head_rows(problem,x,box)
     problem.eq(*(m.sum(axis=1)-np.array([constant(p) for p in grid.mass],dtype=object)),
                *(value-constant(Fraction(1,3)) for value in m.sum(axis=0)), *d.sum(axis=1).ravel())
@@ -412,7 +420,7 @@ def numeric_ray(problem):
     return ray
 
 
-def dual_bound(problem, ray):
+def dual_affine(problem, ray, *, drop_box=False):
     rows = problem.rows()
     if len(ray)!=len(rows) or any(type(y) is not int or abs(y)>UNIT*2**12 for y in ray):
         raise ValueError("Invalid integer dual vector")
@@ -427,14 +435,20 @@ def dual_bound(problem, ray):
         j += len(cone)
     defect = [arb(0) for _ in range(problem.variables)]
     offset = arb(0)
-    for y,row in zip(ray,rows,strict=True):
-        if not y:
+    omit = {len(problem.equalities)+idx for idx in problem.box_inequalities} if drop_box else set()
+    for k,(y,row) in enumerate(zip(ray,rows,strict=True)):
+        if not y or k in omit:
             continue
         for index,value in row.coefficients.items():
             if index==-1:
                 offset += y*value
             else:
                 defect[index] += y*value
+    return offset, defect
+
+
+def dual_bound(problem, ray):
+    offset, defect = dual_affine(problem, ray)
     # Every candidate has a realization of these auxiliaries in [-1,1].
     return (offset+sum(abs(x).upper() for x in defect)).upper()/UNIT
 
