@@ -50961,6 +50961,12 @@
           "question": "Construct disjoint free reservoirs whose constant-lower upper supports have sum of cardinality increments at least 40, at every p^r-divisible boundary for each r>=12 in the adaptive one-digit induction. A construction starting only beyond a cutoff requires the finite preceding depth covers as well."
         },
         {
+          "node": "GAP-FACT-ERDOS404-REUSABLE-PRIMARY-PROJECTED-HOLES",
+          "kind": "mathematical",
+          "source": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
+          "question": "At every sufficiently large prime-41 boundary with p^r dividing N, construct primary masks in one lower class whose holes projected modulo p^h are fewer than the projected shifts of a disjoint terminal menu in the linear layout. Supply compatible local covers for the finite initial depths."
+        },
+        {
           "node": "GAP-SFC-HOMOGENEOUS-TRINOMIAL-HARMLESS-GCD",
           "kind": "mathematical",
           "source": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_SHORT_SPANS.md",
@@ -51236,7 +51242,8 @@
         "GAP-FACT-ERDOS404-CONSTANT-DERIVATIVE-EXPONENTIAL-COLLISIONS",
         "GAP-FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-PHYSICAL-CONTACT",
         "GAP-FACT-ERDOS404-SCALAR-COMPLEMENTARY-HIGH-FREQUENCIES",
-        "GAP-FACT-ERDOS404-UNIFORM-ONE-DIGIT-RESERVOIRS"
+        "GAP-FACT-ERDOS404-UNIFORM-ONE-DIGIT-RESERVOIRS",
+        "GAP-FACT-ERDOS404-REUSABLE-PRIMARY-PROJECTED-HOLES"
       ],
       "scope_note": " The dense univariate quadratic sharp-window problem is proved by the complete divided-power argument. Its earlier partial resonance frontier and exact equivalence also yield all remaining rational pair coprimality; full binary quadratic SFC and SFC(2) remain open. The new no-carry ordinary Newton-polygon/factor-degree proof removes the height guard and strengthens a necessary dense resonance criterion. Hurwitz integrality is not asserted, and the no-height packet alone supplies no universal Dense seed. Quadraticmomentnativepolygons now transfer atalloddprimeunitconstants, withfull equalityforpdividingmomentindex and a precise genericinitialblock. Bounded degree capacities give additional necessary resonance constraints; that native-polygon packet alone supplies no full quadratic Strong Factorial seed. The existing dense quadratic/residual-coprimality equivalence extends to restricted four-term binary and five-term ternary classes by a reversible linear-adjunction proof. All four restricted members are now proved via the complete Dense theorem; full binary/SFC2/SFC3 goals are not equivalent. The dense univariate quadratic support-three Strong Factorial window is proved by an independent divided-power Hensel factorization and different argument. Existing written equivalences propagate exactly the restricted assertions; full inhomogeneous binary quadratic, SFC(2) and SFC(3) goals remain open. Every nonzero one-variable polynomial of degree at most2 satisfies the actual-support Strong Factorial window. Independently proved sparse strata extend the existing Dense equivalence to this all-support assertion. Full binary quadratic SFC, SFC2 and SFC3 are not concluded. Additional exact binary quadratic sectors: even four-term phases on b=2a,b=2c,a=c; and every nonzero g(x+y) with deg g<=2, with actual support windows. These do not prove the full binary quadratic or SFC2/SFC3 goals. Symmetric bilinear four-support and full symmetric six-support binary quadratics have all-field Strong Factorial windows, with exact four-window transport to the five-term affine-face sector. General binary quadratic SFC/SFC2/SFC3 remain OPEN; no-cross symmetric five-support is a separate OPEN target. Local quadratic face-forcing branches v2z=-1 and>=1 are excluded. Exact exceptional quadratic-family pair-coprimeness is equivalent to the still-OPEN universalT3 gate; it conditionally suffices for the existing symmetric b0 five-window. Necessary prefix starts below46 are excluded without claiming universal closure. Full binary/SFC2/SFC3 remain OPEN. Exact q1/q2 exceptional pairs are coprime; actual symmetric five-moment prefix extends through2641. The remaining q>=5 pair criterion is a new OPEN member equivalent to oldR using proved finite context, retaining oldR/U and b0 only as conditional targets. No infinite/fullbinary/SFC2/SFC3 assertion is proved."
     },
@@ -314928,7 +314935,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
             "locator": "Theorem (One-digit induction with disjoint reservoirs)."
           }
         ],
@@ -314949,7 +314956,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
             "locator": "Proposition (Affine one-digit certificate)."
           },
           {
@@ -314975,7 +314982,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
             "locator": "Proposition (Minimum support and promotion depth under a terminal reserve)."
           }
         ],
@@ -314996,7 +315003,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
             "locator": "Proposition (Width-growth lower bound for whole-terminal reservation)."
           }
         ],
@@ -315017,7 +315024,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
             "locator": "Theorem (Depth ten at the first prime-41 boundary)."
           },
           {
@@ -315053,7 +315060,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
             "locator": "Theorem (Uniform ten-digit lift at prime 41)."
           },
           {
@@ -315089,7 +315096,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
             "locator": "Theorem (Uniform ten-digit lift at prime 41)."
           },
           {
@@ -315115,7 +315122,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
             "locator": "Proposition (Sumset extension across one prime digit)."
           }
         ],
@@ -315136,7 +315143,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
             "locator": "Proposition (Quadratic reduction in the 533-term window)."
           }
         ],
@@ -315157,7 +315164,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
             "locator": "Theorem (Uniform eleven-digit lift at prime 41)."
           },
           {
@@ -315193,7 +315200,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
             "locator": "Theorem (Disjoint quadratic switch at size eleven)."
           },
           {
@@ -315239,7 +315246,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
             "locator": "Theorem (Uniform eleven-digit lift at prime 41)."
           },
           {
@@ -315265,12 +315272,12 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
             "locator": "Theorem (Depth twelve at the first prime-41 boundary)."
           },
           {
             "path": "factorial/verify_erdos404_prime41_size12_first_boundary.cpp",
-            "sha256": "9c3937bcb9d9c8b4e8a8e3cba492d2ea5d10f290e96574a05128a5a9ba78ad8c",
+            "sha256": "8f5033d337802e2aa80eeacec4a6ba7c694c064ac7af2cf39da4d1f384743473",
             "locator": "Literal radix-41^18 recurrence and bucketed cyclic coverage"
           },
           {
@@ -315306,7 +315313,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
             "locator": "Theorem (Depth twelve at the first prime-41 boundary)."
           }
         ],
@@ -315327,7 +315334,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
             "locator": "Proposition (Promotion bound using the whole factorial prefix)."
           }
         ],
@@ -315348,8 +315355,194 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
             "locator": "Proposition (Newton tests for uniform factorial boundary classes)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-PROJECTED-HOLE-RECURRENCE",
+        "title": "Projected-hole recurrence for disjoint correction menus",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "Each independent correction intersects translated projected hole sets, with a prime-power Kneser profile and a restricted-menu averaging criterion. When precision increases by one digit, the new projected hole set is the union of the absent coarse residues and the present but incompletely lifted residues, after projection.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
+            "sha256": "420c0118202044f6056ecc334d8c99f242db42523e418b40bcad4a37421468e3",
+            "locator": "Proposition (Projected-hole recurrence for disjoint reservoirs)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-REUSABLE-LINEAR-RESERVOIR-LAYOUT",
+        "title": "Linear shallow-anchor layout with reusable primary masks",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "Conditional on smaller compatible local covers, aligned prime-41 windows with width linear in the depth reserve only interior windows and low anchors through D+6. Old primary sites embed after renormalization, and correction sites can be kept disjoint. The result gives no uniform coverage bound on the primary.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
+            "sha256": "420c0118202044f6056ecc334d8c99f242db42523e418b40bcad4a37421468e3",
+            "locator": "Proposition (Shallow anchors with reusable primary masks)."
+          },
+          {
+            "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
+            "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
+            "locator": "Theorem (Uniform eleven-digit lift at prime 41)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-SHORT-PROJECTED-CORRECTION-MENUS",
+        "title": "Deterministic short terminal menus with growing projected support",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "For large h<=r/2 a terminal reserve with O(h/log h) sites in the shallow-anchor layout supplies a common-lower-class menu of size at least 2^(c h/log h) after projection modulo 41^h.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
+            "sha256": "420c0118202044f6056ecc334d8c99f242db42523e418b40bcad4a37421468e3",
+            "locator": "Proposition (Short terminal menus with growing projected support)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "CERT-FACT-ERDOS404-REUSABLE-FIXED-PALETTES",
+        "title": "Exact fixed terminal correction palettes on 11 to 57 sites",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_computation",
+        "scope": "Five alternative footprints on 11, 26, 41, 50 and 57 sites provide 2, 4, 8, 41 and 1681 distinct projected shifts. The first four use projection modulo 41 and transfer at depth nine or above. The fifth uses projection modulo 41^2 and transfers from depth ten. They preserve the independent shallow anchors.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
+            "sha256": "420c0118202044f6056ecc334d8c99f242db42523e418b40bcad4a37421468e3",
+            "locator": "Proposition (Exact fixed palettes for one and two projected digits)."
+          },
+          {
+            "path": "factorial/verify_erdos404_reusable_palettes.py",
+            "sha256": "34eeeb80c9da16debab997860c61fe56bcfffdd702f6d01653139119f325a794",
+            "locator": "Exact supports, anchor disjointness and old archive compatibility"
+          },
+          {
+            "path": "factorial/erdos404_reusable_palettes.txt",
+            "sha256": "d995fe54bf1e92f2cc83d9daf18d8818986d1a8f8b5d3f1b2b6d429f9c7fd715",
+            "locator": "Five fixed mask portfolios"
+          },
+          {
+            "path": "factorial/erdos404_prime41_size9_witnesses.txt.xz",
+            "sha256": "b66408f388f36248dbebbc23d015c3b1437eb886309cad72ecfeefe39d68b30b",
+            "locator": "Old late masks used in the compatibility diagnostic"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "CERT-FACT-ERDOS404-REUSABLE-142-TERMINAL-MASKS",
+        "title": "Exact fixed terminal menu with 142 options on 50 sites",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_computation",
+        "scope": "One separate 50-site reserve provides a common-lower-class menu with projected support sizes 40, 135 and 142 modulo 41, 41^2 and 41^3 respectively. It transfers whenever r>=8+h for projection modulo 41^h.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
+            "sha256": "420c0118202044f6056ecc334d8c99f242db42523e418b40bcad4a37421468e3",
+            "locator": "Proposition (A 142-option fixed terminal menu)."
+          },
+          {
+            "path": "factorial/verify_erdos404_reusable_terminal_masks.py",
+            "sha256": "f4ec5bbf91164daebeb1490189a84aca8c3e07a1992162dcc998b837387c0bd2",
+            "locator": "Exact negative-boundary support and projected sizes"
+          },
+          {
+            "path": "factorial/erdos404_reusable_terminal_masks.txt",
+            "sha256": "9fff6d1b886f9f4374f458b0cc9f9fdc272d486990f2e9e98bf3205872b58a8f",
+            "locator": "142 masks in one lower class"
+          },
+          {
+            "path": "factorial/verify_erdos404_prime41_size8.py",
+            "sha256": "2a271326be422a43d122053cd93fc41f083826386f700dc0985cf7f123080a09",
+            "locator": "Ordinary anchor coefficients imported by the checker"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "CERT-FACT-ERDOS404-DEPTH-TWELVE-PROJECTED-CALIBRATION",
+        "title": "Asymmetric projected-hole calibration at the first prime-41 depth-twelve boundary",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_computation",
+        "scope": "At N=41^12 in the existing 533-term window, 160000 distinct middle residues combined with the old late menu leave 45 holes, separated modulo 41^2 by a single disjoint outer shift. At 170000 middle residues there are 19 projected holes, below the 37 outer projected shifts. This calibration adds no valuation precision.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
+            "sha256": "420c0118202044f6056ecc334d8c99f242db42523e418b40bcad4a37421468e3",
+            "locator": "Proposition (Projected repair in the first size-twelve window)."
+          },
+          {
+            "path": "factorial/verify_erdos404_prime41_size12_first_boundary.cpp",
+            "sha256": "8f5033d337802e2aa80eeacec4a6ba7c694c064ac7af2cf39da4d1f384743473",
+            "locator": "Exact projected-calibration replay"
+          },
+          {
+            "path": "factorial/generate_erdos404_prime41_size12_middle.cpp",
+            "sha256": "fb4187b2f88843faddcaa11b70cc1045eaeb13fd353dc2956b4340f3f2375ae4",
+            "locator": "Deterministic middle-mask generation"
+          },
+          {
+            "path": "factorial/erdos404_prime41_size12_first_boundary.txt",
+            "sha256": "03688a836167176847e472abdd5a418219c74639194729dd7b1993d888ba26bb",
+            "locator": "37 old outer masks"
+          },
+          {
+            "path": "factorial/erdos404_prime41_size9_witnesses.txt.xz",
+            "sha256": "b66408f388f36248dbebbc23d015c3b1437eb886309cad72ecfeefe39d68b30b",
+            "locator": "Retained late masks"
+          },
+          {
+            "path": "factorial/erdos404_prime41_size11_witnesses.txt",
+            "sha256": "45c1860a3b76cbf68be288315476dece02c3e6a1d0b3b2d5d7fdef4222cc4fd3",
+            "locator": "Retained middle masks"
           }
         ],
         "independent_replay": false,
@@ -315495,31 +315688,41 @@
           },
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
             "locator": "Theorem (Uniform ten-digit lift at prime 41)."
           },
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
             "locator": "Theorem (One-digit induction with disjoint reservoirs)."
           },
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
             "locator": "Theorem (Uniform eleven-digit lift at prime 41)."
           },
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
             "locator": "Theorem (Depth twelve at the first prime-41 boundary)."
           },
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
             "locator": "Proposition (Newton tests for uniform factorial boundary classes)."
+          },
+          {
+            "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
+            "sha256": "420c0118202044f6056ecc334d8c99f242db42523e418b40bcad4a37421468e3",
+            "locator": "Proposition (Projected-hole recurrence for disjoint reservoirs)."
+          },
+          {
+            "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
+            "sha256": "420c0118202044f6056ecc334d8c99f242db42523e418b40bcad4a37421468e3",
+            "locator": "Proposition (Shallow anchors with reusable primary masks)."
           }
         ],
-        "next_action": "Find boundary-adaptive upper starting residues or a uniform hole bound for the actual factorial windows. Exact Newton tests handle arbitrary polynomial degree, and the whole-prefix promotion bound excludes bounded-gain local merge constructions."
+        "next_action": "Control the newly incomplete fibres of reusable primary masks at the actual boundary precision. Disjoint fixed or growing terminal menus supply exact correction thresholds. Other routes remain the boundary-adaptive one-digit switches and scalar Fourier bounds."
       },
       {
         "id": "GAP-FACT-ERDOS404-CONSTANT-DERIVATIVE-EXPONENTIAL-COLLISIONS",
@@ -315593,31 +315796,72 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
             "locator": "Theorem (One-digit induction with disjoint reservoirs)."
           },
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
             "locator": "Proposition (Minimum support and promotion depth under a terminal reserve)."
           },
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
             "locator": "Proposition (Width-growth lower bound for whole-terminal reservation)."
           },
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
             "locator": "Proposition (Promotion bound using the whole factorial prefix)."
           },
           {
             "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-            "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+            "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
             "locator": "Proposition (Newton tests for uniform factorial boundary classes)."
           }
         ],
         "next_action": "Find boundary-dependent switch families or uniform sparsity of projected holes using actual factorial weights. Bounded promotions fail with the whole prefix, and integer-span quotient counts do not guarantee uniform equal-low pairs in exponential windows."
+      },
+      {
+        "id": "GAP-FACT-ERDOS404-REUSABLE-PRIMARY-PROJECTED-HOLES",
+        "title": "Uniform projected-hole control for the reusable prime-41 primary reservoir",
+        "kind": "gap",
+        "status": "open",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "evidence_type": "mathematical_obligation",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "scope": "At every sufficiently large prime-41 boundary with p^r dividing N, construct primary masks in one lower class whose holes projected modulo p^h are fewer than the projected shifts of a disjoint terminal menu in the linear layout. Supply compatible local covers for the finite initial depths.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
+            "sha256": "420c0118202044f6056ecc334d8c99f242db42523e418b40bcad4a37421468e3",
+            "locator": "Proposition (Projected-hole recurrence for disjoint reservoirs)."
+          },
+          {
+            "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
+            "sha256": "420c0118202044f6056ecc334d8c99f242db42523e418b40bcad4a37421468e3",
+            "locator": "Proposition (Shallow anchors with reusable primary masks)."
+          },
+          {
+            "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
+            "sha256": "420c0118202044f6056ecc334d8c99f242db42523e418b40bcad4a37421468e3",
+            "locator": "Proposition (Short terminal menus with growing projected support)."
+          },
+          {
+            "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
+            "sha256": "420c0118202044f6056ecc334d8c99f242db42523e418b40bcad4a37421468e3",
+            "locator": "Proposition (Exact fixed palettes for one and two projected digits)."
+          },
+          {
+            "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
+            "sha256": "420c0118202044f6056ecc334d8c99f242db42523e418b40bcad4a37421468e3",
+            "locator": "Proposition (Projected repair in the first size-twelve window)."
+          }
+        ],
+        "next_action": "Bound the projections of the present but underfilled coarse fibres at the new precision using actual factorial weights. For h=2 the fixed 57-site menu needs one complete projected fibre. The first depth-twelve calibration uses a different, disjoint outer allocation."
       },
       {
         "id": "ARITH-ABC-FREY-FULL-RESIDUAL-IMAGE-ODD-GE5",
@@ -519321,7 +519565,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-          "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+          "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
           "locator": "Theorem (Uniform ten-digit lift at prime 41)."
         },
         "dependency_coverage": "complete"
@@ -519336,7 +519580,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-          "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+          "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
           "locator": "Theorem (Uniform eleven-digit lift at prime 41)."
         },
         "dependency_coverage": "complete"
@@ -519351,7 +519595,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-          "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+          "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
           "locator": "Theorem (Depth twelve at the first prime-41 boundary)."
         },
         "dependency_coverage": "complete"
@@ -519399,8 +519643,27 @@
         "status": "proved",
         "proof": {
           "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-          "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+          "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
           "locator": "Theorem (One-digit induction with disjoint reservoirs)."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "ERDOS404-REUSABLE-PROJECTED-HOLES-TO-UNBOUNDED-JUMPS",
+        "premises": [
+          "FACT-ERDOS404-PROJECTED-HOLE-RECURRENCE",
+          "FACT-ERDOS404-REUSABLE-LINEAR-RESERVOIR-LAYOUT",
+          "FACT-ERDOS404-SHORT-PROJECTED-CORRECTION-MENUS",
+          "CERT-FACT-ERDOS404-REUSABLE-FIXED-PALETTES",
+          "FACT-ERDOS404-PRIME41-THROUGH-SIZE-ELEVEN",
+          "GAP-FACT-ERDOS404-REUSABLE-PRIMARY-PROJECTED-HOLES"
+        ],
+        "conclusion": "GAP-FACT-ERDOS404-PRIME41-UNBOUNDED-JUMPS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
+          "sha256": "420c0118202044f6056ecc334d8c99f242db42523e418b40bcad4a37421468e3",
+          "locator": "Proposition (Shallow anchors with reusable primary masks)."
         },
         "dependency_coverage": "complete"
       },
@@ -649707,6 +649970,30 @@
           "resource_type": "paper",
           "title_status": "source_title",
           "verification_basis": "Checked Definition 3.2 and the specialization to prime p. The two boundary domains and congruence lattices are computed directly in the factorial note."
+        },
+        {
+          "id": "REF-FACT-BOLLOBAS-JANSON-RIORDAN-TRANSLATES-2011",
+          "title": "On covering by translates of a set",
+          "citation": "Béla Bollobás, Svante Janson and Oliver Riordan, Random Structures & Algorithms (2011), DOI 10.1002/rsa.20346.",
+          "identifiers": {},
+          "urls": [
+            "https://www2.math.uu.se/~svantejs/papers/sj240.pdf"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
+              "locator": "Proposition (Projected-hole recurrence for disjoint reservoirs).",
+              "nodes": [
+                "FACT-ERDOS404-PROJECTED-HOLE-RECURRENCE"
+              ],
+              "role": "context"
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Checked Theorem 3.1 and its greedy averaging proof for unrestricted translates. The fixed boundary family and restricted mask catalogue are handled directly in the factorial note."
         }
       ],
       "internal_citations": [
@@ -847311,7 +847598,7 @@
         },
         {
           "path": "factorial/ERDOS_404_ONE_DIGIT_LIFT.md",
-          "sha256": "0d481501efd166044d61b6a8655a3cc5bb85417879f0f9fae68f7df2768cae75",
+          "sha256": "af374d065deb19a5de7525d01546b669a46335ed3aed91b12bd83de3f18dee88",
           "role": "proof",
           "claims": [
             "FACT-ERDOS404-ONE-DIGIT-INDUCTION",
@@ -847339,7 +847626,7 @@
             {
               "locator": "Theorem (One-digit induction with disjoint reservoirs).",
               "kind": "theorem",
-              "line": 14,
+              "line": 18,
               "title": "Theorem (One-digit induction with disjoint reservoirs).",
               "nodes": [
                 "FACT-ERDOS404-ONE-DIGIT-INDUCTION"
@@ -847349,7 +847636,7 @@
             {
               "locator": "Proposition (Affine one-digit certificate).",
               "kind": "proposition",
-              "line": 85,
+              "line": 89,
               "title": "Proposition (Affine one-digit certificate).",
               "nodes": [
                 "FACT-ERDOS404-ONE-DIGIT-AFFINE-CERTIFICATE"
@@ -847359,7 +847646,7 @@
             {
               "locator": "Theorem (Depth ten at the first prime-41 boundary).",
               "kind": "theorem",
-              "line": 111,
+              "line": 115,
               "title": "Theorem (Depth ten at the first prime-41 boundary).",
               "nodes": [
                 "CERT-FACT-ERDOS404-PRIME41-SIZE-TEN-FIRST-BOUNDARY"
@@ -847369,7 +847656,7 @@
             {
               "locator": "Theorem (Uniform ten-digit lift at prime 41).",
               "kind": "theorem",
-              "line": 146,
+              "line": 150,
               "title": "Theorem (Uniform ten-digit lift at prime 41).",
               "nodes": [
                 "CERT-FACT-ERDOS404-PRIME41-SIZE-TEN-COMPLEMENT",
@@ -847380,7 +847667,7 @@
             {
               "locator": "Proposition (Sumset extension across one prime digit).",
               "kind": "proposition",
-              "line": 205,
+              "line": 209,
               "title": "Proposition (Sumset extension across one prime digit).",
               "nodes": [
                 "FACT-ERDOS404-ONE-DIGIT-SUMSET-EXTENSION"
@@ -847390,7 +847677,7 @@
             {
               "locator": "Proposition (Quadratic reduction in the 533-term window).",
               "kind": "proposition",
-              "line": 243,
+              "line": 247,
               "title": "Proposition (Quadratic reduction in the 533-term window).",
               "nodes": [
                 "FACT-ERDOS404-SIZE-ELEVEN-QUADRATIC-REDUCTION"
@@ -847400,7 +847687,7 @@
             {
               "locator": "Theorem (Disjoint quadratic switch at size eleven).",
               "kind": "theorem",
-              "line": 301,
+              "line": 305,
               "title": "Theorem (Disjoint quadratic switch at size eleven).",
               "nodes": [
                 "CERT-FACT-ERDOS404-PRIME41-SIZE-ELEVEN-QUADRATIC-SWITCH"
@@ -847410,7 +847697,7 @@
             {
               "locator": "Theorem (Uniform eleven-digit lift at prime 41).",
               "kind": "theorem",
-              "line": 366,
+              "line": 370,
               "title": "Theorem (Uniform eleven-digit lift at prime 41).",
               "nodes": [
                 "CERT-FACT-ERDOS404-PRIME41-SIZE-ELEVEN-AFFINE",
@@ -847421,7 +847708,7 @@
             {
               "locator": "Theorem (Depth twelve at the first prime-41 boundary).",
               "kind": "theorem",
-              "line": 417,
+              "line": 421,
               "title": "Theorem (Depth twelve at the first prime-41 boundary).",
               "nodes": [
                 "CERT-FACT-ERDOS404-PRIME41-FIRST-SIZE-TWELVE",
@@ -847432,7 +847719,7 @@
             {
               "locator": "Proposition (Minimum support and promotion depth under a terminal reserve).",
               "kind": "proposition",
-              "line": 462,
+              "line": 466,
               "title": "Proposition (Minimum support and promotion depth under a terminal reserve).",
               "nodes": [
                 "FACT-ERDOS404-ONE-DIGIT-SWITCH-PROMOTIONS"
@@ -847442,7 +847729,7 @@
             {
               "locator": "Proposition (Width-growth lower bound for whole-terminal reservation).",
               "kind": "proposition",
-              "line": 503,
+              "line": 507,
               "title": "Proposition (Width-growth lower bound for whole-terminal reservation).",
               "nodes": [
                 "FACT-ERDOS404-ONE-DIGIT-WIDTH-LOWER-BOUND"
@@ -847452,7 +847739,7 @@
             {
               "locator": "Proposition (Promotion bound using the whole factorial prefix).",
               "kind": "proposition",
-              "line": 538,
+              "line": 542,
               "title": "Proposition (Promotion bound using the whole factorial prefix).",
               "nodes": [
                 "FACT-ERDOS404-WHOLE-PREFIX-PROMOTION-BOUND"
@@ -847462,7 +847749,7 @@
             {
               "locator": "Proposition (Newton tests for uniform factorial boundary classes).",
               "kind": "proposition",
-              "line": 565,
+              "line": 569,
               "title": "Proposition (Newton tests for uniform factorial boundary classes).",
               "nodes": [
                 "FACT-ERDOS404-NEWTON-BOUNDARY-CLASSES"
@@ -847471,6 +847758,86 @@
             }
           ],
           "explanation": "One-digit induction, exact uniform lifts through size eleven and across the first size-twelve boundary, quadratic extensions, whole-prefix promotion bounds, and exact Newton boundary-class tests."
+        },
+        {
+          "path": "factorial/ERDOS_404_REUSABLE_RESERVOIRS.md",
+          "sha256": "420c0118202044f6056ecc334d8c99f242db42523e418b40bcad4a37421468e3",
+          "role": "proof",
+          "claims": [
+            "FACT-ERDOS404-PROJECTED-HOLE-RECURRENCE",
+            "FACT-ERDOS404-REUSABLE-LINEAR-RESERVOIR-LAYOUT",
+            "FACT-ERDOS404-SHORT-PROJECTED-CORRECTION-MENUS",
+            "CERT-FACT-ERDOS404-REUSABLE-FIXED-PALETTES",
+            "CERT-FACT-ERDOS404-REUSABLE-142-TERMINAL-MASKS",
+            "CERT-FACT-ERDOS404-DEPTH-TWELVE-PROJECTED-CALIBRATION"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-FACT-ERDOS404-REUSABLE-PRIMARY-PROJECTED-HOLES"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition (Projected-hole recurrence for disjoint reservoirs).",
+              "kind": "proposition",
+              "line": 22,
+              "title": "Proposition (Projected-hole recurrence for disjoint reservoirs).",
+              "nodes": [
+                "FACT-ERDOS404-PROJECTED-HOLE-RECURRENCE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Shallow anchors with reusable primary masks).",
+              "kind": "proposition",
+              "line": 116,
+              "title": "Proposition (Shallow anchors with reusable primary masks).",
+              "nodes": [
+                "FACT-ERDOS404-REUSABLE-LINEAR-RESERVOIR-LAYOUT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Short terminal menus with growing projected support).",
+              "kind": "proposition",
+              "line": 182,
+              "title": "Proposition (Short terminal menus with growing projected support).",
+              "nodes": [
+                "FACT-ERDOS404-SHORT-PROJECTED-CORRECTION-MENUS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Exact fixed palettes for one and two projected digits).",
+              "kind": "proposition",
+              "line": 220,
+              "title": "Proposition (Exact fixed palettes for one and two projected digits).",
+              "nodes": [
+                "CERT-FACT-ERDOS404-REUSABLE-FIXED-PALETTES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A 142-option fixed terminal menu).",
+              "kind": "proposition",
+              "line": 257,
+              "title": "Proposition (A 142-option fixed terminal menu).",
+              "nodes": [
+                "CERT-FACT-ERDOS404-REUSABLE-142-TERMINAL-MASKS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Projected repair in the first size-twelve window).",
+              "kind": "proposition",
+              "line": 277,
+              "title": "Proposition (Projected repair in the first size-twelve window).",
+              "nodes": [
+                "CERT-FACT-ERDOS404-DEPTH-TWELVE-PROJECTED-CALIBRATION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Projected-hole recursion and refinement, reusable shallow anchors, terminal correction menus and an exact asymmetric first depth-twelve calibration."
         },
         {
           "path": "factorial/verify_erdos404_prime41_size10_first_boundary.py",
@@ -847541,7 +847908,8 @@
           "claims": [
             "CERT-FACT-ERDOS404-PRIME41-SIZE-ELEVEN-AFFINE",
             "CERT-FACT-ERDOS404-PRIME41-SIZE-ELEVEN-QUADRATIC-SWITCH",
-            "CERT-FACT-ERDOS404-PRIME41-FIRST-SIZE-TWELVE"
+            "CERT-FACT-ERDOS404-PRIME41-FIRST-SIZE-TWELVE",
+            "CERT-FACT-ERDOS404-DEPTH-TWELVE-PROJECTED-CALIBRATION"
           ],
           "dependencies": [],
           "gaps": [],
@@ -847553,7 +847921,8 @@
           "sha256": "03688a836167176847e472abdd5a418219c74639194729dd7b1993d888ba26bb",
           "role": "evidence",
           "claims": [
-            "CERT-FACT-ERDOS404-PRIME41-FIRST-SIZE-TWELVE"
+            "CERT-FACT-ERDOS404-PRIME41-FIRST-SIZE-TWELVE",
+            "CERT-FACT-ERDOS404-DEPTH-TWELVE-PROJECTED-CALIBRATION"
           ],
           "dependencies": [],
           "gaps": [],
@@ -847562,15 +847931,76 @@
         },
         {
           "path": "factorial/verify_erdos404_prime41_size12_first_boundary.cpp",
-          "sha256": "9c3937bcb9d9c8b4e8a8e3cba492d2ea5d10f290e96574a05128a5a9ba78ad8c",
+          "sha256": "8f5033d337802e2aa80eeacec4a6ba7c694c064ac7af2cf39da4d1f384743473",
           "role": "evidence",
           "claims": [
-            "CERT-FACT-ERDOS404-PRIME41-FIRST-SIZE-TWELVE"
+            "CERT-FACT-ERDOS404-PRIME41-FIRST-SIZE-TWELVE",
+            "CERT-FACT-ERDOS404-DEPTH-TWELVE-PROJECTED-CALIBRATION"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
           "explanation": "Literal modular factorial products and exact bucketed sumset coverage at N=41^12."
+        },
+        {
+          "path": "factorial/generate_erdos404_prime41_size12_middle.cpp",
+          "sha256": "fb4187b2f88843faddcaa11b70cc1045eaeb13fd353dc2956b4340f3f2375ae4",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-DEPTH-TWELVE-PROJECTED-CALIBRATION"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Reproducible enlarged middle reservoir at the first depth-twelve boundary."
+        },
+        {
+          "path": "factorial/verify_erdos404_reusable_palettes.py",
+          "sha256": "34eeeb80c9da16debab997860c61fe56bcfffdd702f6d01653139119f325a794",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-REUSABLE-FIXED-PALETTES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact common lower classes and projected supports for five disjoint-from-anchor footprints."
+        },
+        {
+          "path": "factorial/erdos404_reusable_palettes.txt",
+          "sha256": "d995fe54bf1e92f2cc83d9daf18d8818986d1a8f8b5d3f1b2b6d429f9c7fd715",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-REUSABLE-FIXED-PALETTES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Fixed terminal masks for one and two projected digits."
+        },
+        {
+          "path": "factorial/verify_erdos404_reusable_terminal_masks.py",
+          "sha256": "f4ec5bbf91164daebeb1490189a84aca8c3e07a1992162dcc998b837387c0bd2",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-REUSABLE-142-TERMINAL-MASKS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Integer factorial replay of the exact 142-option terminal menu."
+        },
+        {
+          "path": "factorial/erdos404_reusable_terminal_masks.txt",
+          "sha256": "9fff6d1b886f9f4374f458b0cc9f9fdc272d486990f2e9e98bf3205872b58a8f",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-REUSABLE-142-TERMINAL-MASKS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "The 142 masks for the alternative 50-site terminal correction."
         },
         {
           "path": "factorial/erdos404_prime41_size11_quadratic_switch.txt",
@@ -847739,7 +848169,9 @@
             "CERT-FACT-ERDOS404-PRIME41-SIZE-TEN-COMPLEMENT",
             "CERT-FACT-ERDOS404-PRIME41-SIZE-ELEVEN-AFFINE",
             "CERT-FACT-ERDOS404-PRIME41-SIZE-ELEVEN-QUADRATIC-SWITCH",
-            "CERT-FACT-ERDOS404-PRIME41-FIRST-SIZE-TWELVE"
+            "CERT-FACT-ERDOS404-PRIME41-FIRST-SIZE-TWELVE",
+            "CERT-FACT-ERDOS404-REUSABLE-FIXED-PALETTES",
+            "CERT-FACT-ERDOS404-DEPTH-TWELVE-PROJECTED-CALIBRATION"
           ],
           "dependencies": [],
           "gaps": [],
@@ -847775,7 +848207,8 @@
           "sha256": "2a271326be422a43d122053cd93fc41f083826386f700dc0985cf7f123080a09",
           "role": "evidence",
           "claims": [
-            "CERT-FACT-ERDOS404-PRIME41-AFFINE-SIZE-EIGHT"
+            "CERT-FACT-ERDOS404-PRIME41-AFFINE-SIZE-EIGHT",
+            "CERT-FACT-ERDOS404-REUSABLE-142-TERMINAL-MASKS"
           ],
           "dependencies": [],
           "gaps": [],

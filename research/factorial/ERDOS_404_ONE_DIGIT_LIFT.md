@@ -1,5 +1,9 @@
 # One-digit induction for Erdős #404
 
+The [reusable-reservoir construction](ERDOS_404_REUSABLE_RESERVOIRS.md)
+uses shallow anchors and keeps small projected correction palettes
+disjoint from the primary masks across depths.
+
 Let \(p=41\) and \(J(n)=v_p(n!)\). A uniform depth-\(r\) local cover
 uses the factorials on \([N-W_r,N)\), for every positive multiple \(N\)
 of \(p^r\), and reaches precision \(J(N-1)+r\). In units of

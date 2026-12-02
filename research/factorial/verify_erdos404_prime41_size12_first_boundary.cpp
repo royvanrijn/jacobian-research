@@ -4,6 +4,7 @@
 #include <cstdint>
 #include <fstream>
 #include <iostream>
+#include <iterator>
 #include <stdexcept>
 #include <string>
 #include <utility>
@@ -151,14 +152,13 @@ struct OldSupport {
     Word holes;
 };
 
-OldSupport build_old_support(const Buckets& later, const Buckets& middle) {
-    std::vector<Word> bits(std::size_t(lower) * cyclic_word_count);
+void extend_old_support(OldSupport& old, const Buckets& later, const Buckets& middle) {
     Word hits = 0;
 #ifdef _OPENMP
     #pragma omp parallel for reduction(+:hits)
 #endif
     for (unsigned residue = 0; residue < lower; ++residue) {
-        Word* support = bits.data() + std::size_t(residue) * cyclic_word_count;
+        Word* support = old.bits.data() + std::size_t(residue) * cyclic_word_count;
         for (unsigned a = 0; a < lower; ++a) {
             const bool carry = residue < a;
             const auto& complement = later[residue + carry * lower - a];
@@ -177,7 +177,13 @@ OldSupport build_old_support(const Buckets& later, const Buckets& middle) {
         }
         hits += std::popcount(support[word_count - 1] & final_word_mask);
     }
-    return {std::move(bits), upper_order - hits};
+    old.holes = upper_order - hits;
+}
+
+OldSupport build_old_support(const Buckets& later, const Buckets& middle) {
+    OldSupport old{std::vector<Word>(std::size_t(lower) * cyclic_word_count), 0};
+    extend_old_support(old, later, middle);
+    return old;
 }
 
 void union_shifted(Word* target, const Word* source, unsigned length, unsigned phase) {
@@ -244,19 +250,118 @@ Word count_holes(const OldSupport& old, const std::vector<Word>& outer) {
     return holes;
 }
 
+std::array<unsigned char, lower> projected_holes(const OldSupport& old) {
+    std::array<unsigned char, lower> result{};
+#ifdef _OPENMP
+    #pragma omp parallel for
+#endif
+    for (unsigned residue = 0; residue < lower; ++residue) {
+        const Word* words = old.bits.data() + std::size_t(residue) * cyclic_word_count;
+        result[residue] = !complete(words, word_count, true);
+    }
+    return result;
+}
+
+Word calibration_order(Word value) {
+    // A fixed bijective mixing of the residue ranks the nested trial pools.
+    value += 0x9e3779b97f4a7c15ULL;
+    value = (value ^ (value >> 30)) * 0xbf58476d1ce4e5b9ULL;
+    value = (value ^ (value >> 27)) * 0x94d049bb133111ebULL;
+    return value ^ (value >> 31);
+}
+
+void verify_projected_calibration(const std::vector<Word>& outer,
+                                  const std::vector<Word>& middle,
+                                  const std::vector<Word>& enlarged,
+                                  const Buckets& later) {
+    if (!std::includes(enlarged.begin(), enlarged.end(), middle.begin(), middle.end())) {
+        throw std::runtime_error("enlarged middle pool misses a retained value");
+    }
+    std::vector<Word> additions;
+    std::set_difference(enlarged.begin(), enlarged.end(), middle.begin(), middle.end(),
+                        std::back_inserter(additions));
+    std::sort(additions.begin(), additions.end(), [](Word a, Word b) {
+        return calibration_order(a) < calibration_order(b);
+    });
+
+    std::array<bool, lower> projected_outer{};
+    for (Word shift : outer) {
+        projected_outer[shift % lower] = true;
+    }
+    const unsigned projected_outer_size = std::count(projected_outer.begin(), projected_outer.end(), true);
+    constexpr Word binary_shift = 749'499'367;
+    if (projected_outer_size != 37 || outer.front() != 0 ||
+        !std::binary_search(outer.begin(), outer.end(), binary_shift)) {
+        throw std::runtime_error("missing projected corrections");
+    }
+
+    struct Stage { unsigned size; Word holes; unsigned projected; };
+    constexpr std::array<Stage, 8> stages{{
+        {7'269, 2'045'853'257, 1'681}, {50'000, 14'460'763, 1'681},
+        {100'000, 44'268, 1'681}, {140'000, 432, 377}, {150'000, 126, 122},
+        {160'000, 45, 45}, {170'000, 19, 19}, {180'000, 8, 8},
+    }};
+    if (middle.size() != stages.front().size || enlarged.size() < stages.back().size) {
+        throw std::runtime_error("incorrect middle pool size");
+    }
+    auto old = build_old_support(later, make_buckets(middle));
+    unsigned processed = 0;
+    for (const auto& [size, expected_holes, expected_projected] : stages) {
+        const unsigned end = size - middle.size();
+        if (end != processed) {
+            const std::vector<Word> tranche(additions.begin() + processed, additions.begin() + end);
+            extend_old_support(old, later, make_buckets(tranche));
+            processed = end;
+        }
+        const auto projection = projected_holes(old);
+        const unsigned projected_size = std::count(projection.begin(), projection.end(), 1);
+        if (old.holes != expected_holes || projected_size != expected_projected) {
+            throw std::runtime_error("unexpected hole profile at middle size " + std::to_string(size));
+        }
+        std::cout << "Middle " << size << ", holes " << old.holes
+                  << ", projected modulo 41^2 " << projected_size << '\n';
+        if (size == 160'000) {
+            for (unsigned r = 0; r < lower; ++r) {
+                if (projection[r] && projection[(r + binary_shift % lower) % lower]) {
+                    throw std::runtime_error("projected holes meet their binary translate");
+                }
+            }
+            if (count_holes(old, {0, binary_shift}) != 0) {
+                throw std::runtime_error("exact binary coverage failed");
+            }
+            std::cout << "Verified the binary repair using shift " << binary_shift << '\n';
+        }
+        if (size == 170'000) {
+            if (projected_outer_size <= projected_size) {
+                throw std::runtime_error("projected outer pool does not exceed the projected hole count");
+            }
+            std::cout << "Verified the projected size criterion with " << projected_outer_size
+                      << " outer residues for " << projected_size << " projected holes.\n";
+        }
+    }
+}
+
 int main(int argc, char** argv) {
     try {
-        if (argc != 3) {
-            throw std::runtime_error("pass the outer and middle mask files and pipe the size-nine masks into stdin");
+        const bool calibrated = argc == 5 && std::string(argv[1]) == "--projected-calibration";
+        if (argc != 3 && !calibrated) {
+            throw std::runtime_error("pass outer and middle mask files, optionally with --projected-calibration first and an enlarged middle mask file last, and pipe the size-nine masks into stdin");
         }
-        std::ifstream outer_file(argv[1]);
-        std::ifstream middle_file(argv[2]);
+        const int offset = calibrated ? 1 : 0;
+        std::ifstream outer_file(argv[1 + offset]);
+        std::ifstream middle_file(argv[2 + offset]);
         const Weights weights = factorial_weights();
         verify_ordinary_anchors(weights);
         const auto outer = read_values(outer_file, weights, 0, prefix, 37);
-        const auto middle = make_buckets(read_values(middle_file, weights, prefix, prefix, 7'269));
+        const auto middle = read_values(middle_file, weights, prefix, prefix, 7'269);
         const auto later = make_buckets(read_values(std::cin, weights, 2 * prefix, 2 * p, 550'455));
-        const auto old = build_old_support(later, middle);
+        if (calibrated) {
+            std::ifstream enlarged_file(argv[4]);
+            const auto enlarged = read_values(enlarged_file, weights, prefix, prefix, 306'824);
+            verify_projected_calibration(outer, middle, enlarged, later);
+            return 0;
+        }
+        const auto old = build_old_support(later, make_buckets(middle));
         const Word holes = count_holes(old, outer);
         std::cout << "Old holes " << old.holes << ", remaining holes " << holes << '\n';
         if (holes != 0) {
