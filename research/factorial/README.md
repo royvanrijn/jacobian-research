@@ -1213,7 +1213,7 @@ Scope limits:
 - The finite-zeta determinant comparison identifies a missing common-factor transfer lemma. An exact fully shared profile at N=15,p=127 has zero moments 14,15 and a full-rank marked Hankel matrix. Coefficient multiplication preserves the original gcd corank. The global common-factor amplification remains open; ordinary univariate binomials remain closed.
 - The dominant initial-prime Gaussian closure propagates to finite independent-height decisions, separated clusters with a homogeneous tripled class at its assigned start, and the explicit corner formula with s=3,M=q+2. It includes every 9*89^e. Offsets and starts remain fixed when applying these cutoffs; unrestricted odd starts stay open.
 - Every middle-order family n=6*p^e with prime p>12 is covered, including the exceptional prime31: its entire row unit changes the leading compatibility17 to the uniform nonzero residue20 at e>=3; e=1,2 use the established prefix. This leaves the unrestricted odd-start Gaussian gate open.
-- Paper VI v2 gives eventual nonvanishing for coupled cube and single-simplex monomial phases, and extends two retained Gamma families to eventual nonvanishing at complex parameters. See [the precise families and proof inputs](image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md).
+- Paper VI v2 gives eventual nonvanishing for coupled cube and single-simplex monomial phases, and extends two retained Gamma families to eventual nonvanishing at complex parameters.
 
 Tracked obligations (computed states):
 

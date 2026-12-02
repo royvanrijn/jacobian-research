@@ -398,7 +398,7 @@ Scope limits:
 - For a noninvertible three-variable sextic Keller map, every nonzero target-linear combination has ordinary degree at least four.
 - The parallel-coefficient scalar r=g(x)+A(x)v with A nonconstant is excluded through degree six, and through degree seven if its degree is at least five.
 - In three variables the minimum ordinary degree of a noninvertible Keller map is either six or seven. The degree-seven upper bound is realized by the retained Alpöge–Gallagher example.
-- The ind-Zariski closure formula holds for every complex plane automorphism stratum of length two by the critical-value proof of Furter rigidity. See [the exact stratum ranges](../factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md#length-two-multidegree-closures).
+- The ind-Zariski closure formula holds for every complex plane automorphism stratum of length two by the critical-value proof of Furter rigidity.
 
 Tracked obligations (computed states):
 
