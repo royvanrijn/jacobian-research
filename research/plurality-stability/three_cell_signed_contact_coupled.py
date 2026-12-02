@@ -1,0 +1,379 @@
+"""Numerical SOCP for a stationary three-cell contact with coupled OU residuals."""
+
+import argparse
+from collections import Counter
+from concurrent.futures import ProcessPoolExecutor
+import json
+from itertools import product
+from pathlib import Path
+
+import clarabel
+import numpy as np
+from scipy import sparse
+
+from three_cell_signed_contact_panel_kernel import rectangular_grid
+from three_cell_signed_contact_residual_search import (
+    ANCHOR_RATES, PRICE_HIGH, PRICE_LOW, RHO, axis_map, read_inputs, simplex_stability,
+)
+
+
+LABEL_PLANE = np.array([[1., 1/np.sqrt(3)], [-1., 1/np.sqrt(3)], [0., -2/np.sqrt(3)]])/np.sqrt(2)
+PAIRS = ((0, 1), (0, 2), (1, 2))
+HDEG = np.array([1, 1, 2, 2, 2])
+EYE3 = np.eye(3)
+TOLERANCE = 2e-7
+
+
+def inverse_root(matrix):
+    """Spectral inverse square root on resolved positive modes."""
+    matrix = (matrix+matrix.T)/2
+    eigenvalues, vectors = np.linalg.eigh(matrix)
+    keep = eigenvalues > 2e-11
+    return (vectors[:, keep]/np.sqrt(eigenvalues[keep])).T
+
+
+def affine_sum(a, b):
+    """Apply a constant matrix to the leading axis of affine rows."""
+    return np.einsum("ab,b...->a...", a, b)
+
+
+class Problem:
+    """Collect affine cone arguments in Clarabel's b - A x convention."""
+
+    def __init__(self):
+        self.equalities, self.inequalities, self.socs = [], [], []
+
+    def eq(self, *rows):
+        self.equalities.extend(rows)
+
+    def positive(self, *rows):
+        self.inequalities.extend(rows)
+
+    def soc(self, *rows):
+        self.socs.append(rows)
+
+    def energy(self, rows, energy, mass):
+        self.soc(energy+mass, energy-mass, *(2*rows.reshape(-1, rows.shape[-1])))
+
+    def run(self, objective, settings):
+        n = len(objective)
+        rows = np.vstack([*self.equalities, *self.inequalities,
+                          *(row for cone in self.socs for row in cone)])
+        cones = []
+        if self.equalities:
+            cones.append(clarabel.ZeroConeT(len(self.equalities)))
+        if self.inequalities:
+            cones.append(clarabel.NonnegativeConeT(len(self.inequalities)))
+        cones.extend(clarabel.SecondOrderConeT(len(parts)) for parts in self.socs)
+        system = sparse.csc_matrix(-rows[:, :n])
+        return clarabel.DefaultSolver(sparse.csc_matrix((n, n)), objective, system,
+                                     rows[:, -1].copy(), cones, settings).solve()
+
+
+def price_products(problem, w, mass, beta, panel_mass, one):
+    """McCormick boxes for m*beta, with the exact sharing sum rules."""
+    lower, upper = PRICE_LOW, PRICE_HIGH
+    for j in range(3):
+        value = w[j]
+        b = beta[j]
+        problem.positive(value-lower*mass,
+                         value-upper*mass-panel_mass*(b-upper*one),
+                         upper*mass-value,
+                         lower*mass+panel_mass*(b-lower*one)-value)
+
+
+class CoupledModel:
+    def __init__(self, bins, degree, kernel, *, kernel_slack=False):
+        self.grid = rectangular_grid(bins, RHO)
+        self.kernel = kernel if isinstance(kernel, str) else ("full" if kernel else "none")
+        self.kernel_slack = kernel_slack
+        self.n = n = len(self.grid.mass)
+        self.degree = degree
+        self.prob = p = self.grid.mass
+        self.phi = self.grid.features[:, 1:]
+        self.h = p[:, None]*self.phi
+        self.theta = self.h*RHO**HDEG
+        self.whiten_panel = np.array([inverse_root(c[1:, 1:])
+                                      for c in self.grid.feature_covariance])
+        j = self.grid.features*p[:, None]
+        degree_h = np.r_[0, HDEG]
+
+        def residual_gram(grid, rate):
+            kernel_mass = grid.kernel_mean*p[None, :]
+            return kernel_mass - (j*rate**degree_h)@j.T
+
+        k1 = np.diag(p)-j@j.T
+        self.panel_root = inverse_root(k1)
+        if self.kernel in ("full", "gram"):
+            kr = residual_gram(self.grid, RHO)
+            k2 = residual_gram(rectangular_grid(bins, RHO**2), RHO**2)
+            self.weighted_root = inverse_root(kr)
+            self.joint_root = inverse_root(np.block([[k1, kr], [kr, k2]]))
+        self.degrees = np.arange(1, degree+1)
+        self.r_power = RHO**self.degrees
+        self.r2_power = self.r_power**2
+        self.head_map = axis_map()
+        a, b = np.arccos(-RHO), np.arccos(RHO/2)
+        self.scaled_slope = 3*RHO/(2*np.pi**2)*(a/np.sqrt(1-RHO**2)
+                                                + b/(2*np.sqrt(1-RHO**2/4)))
+        self.setup_variables()
+        self.make_settings()
+
+    def setup_variables(self):
+        n = self.n
+        sizes = [(n,3), (n,3,5), (n,3), (n,3,3), (n,3), (3,n,3),
+                 (n,3,3), (3,), (9,), (self.degree+4,), (1,)]
+        dim = sum(int(np.prod(shape)) for shape in sizes)
+        unit = np.eye(dim+1)
+        self.one = unit[-1]
+        variables = []
+        offset = 0
+        for shape in sizes:
+            count = int(np.prod(shape))
+            variables.append(unit[offset:offset+count].reshape((*shape, dim+1)))
+            offset += count
+        (self.m, self.d, self.dev, self.z, self.charge, self.pair_charge,
+         self.w, self.beta, self.x, self.spectrum, tau) = variables
+        self.tau = tau[0]
+        self.head = np.einsum("ijk,kd->ijd", self.head_map, self.x)
+        self.objective = self.tau[:-1].copy()
+
+    def make_settings(self):
+        self.settings = clarabel.DefaultSettings()
+        self.settings.verbose = False
+        self.settings.max_iter = 125
+        self.settings.time_limit = 10.
+        self.settings.max_threads = 1
+        self.settings.tol_feas = 1e-8
+        self.settings.tol_gap_abs = 1e-8
+
+
+    def spectrum_rows(self, problem, box, lo, hi):
+        w = self.spectrum[:self.degree]
+        mass_tail, energy_tail, square_tail, slope_tail = self.spectrum[-4:]
+        one = self.one
+        r = RHO
+        degree = self.degree+1
+        total_energy = self.r_power@w + energy_tail
+        slope = (self.degrees*self.r_power)@w + slope_tail
+        squared_score = self.r2_power@w + square_tail
+        residual_mass = (2/3)*one-w[0]-w[1]
+        residual_overlap = total_energy-r*w[0]-r*r*w[1]
+        residual_energy = squared_score-r*r*w[0]-r**4*w[1]
+        problem.positive(*self.spectrum)
+        problem.eq(w.sum(axis=0)+mass_tail-(2/3)*one,
+                   total_energy-(simplex_stability(r)-1/3)*one)
+        problem.positive(r**degree*mass_tail-energy_tail,
+                         r**degree*energy_tail-square_tail,
+                         slope_tail-degree*energy_tail,
+                         degree*r**degree*mass_tail-slope_tail,
+                         self.scaled_slope*one-slope,
+                         w[0]-(2473/10000)*one,
+                         (9/(8*np.pi))*one-w[0])
+        problem.energy(energy_tail[None, :], square_tail, mass_tail)
+        for anchor in ANCHOR_RATES:
+            a = float(anchor)
+            energy = squared_score if a == r*r else a**self.degrees@w
+            problem.positive((simplex_stability(a)-1/3)*one-energy)
+        for i, columns in enumerate((slice(0, 2), slice(2, 5))):
+            head = self.head[:, columns]
+            l, h = lo[:, columns], hi[:, columns]
+            chord = np.einsum("ij,ijd->d", l+h, head)-(l*h).sum()*one
+            problem.positive(chord-w[i])
+            problem.energy(head, w[i], one)
+        problem.positive(*(self.x-box[:, :1]*one), *(box[:, 1:]*one-self.x))
+        problem.positive(*(self.head-lo[..., None]*one).reshape(15, -1),
+                         *(hi[..., None]*one-self.head).reshape(15, -1))
+        return residual_mass, residual_overlap, residual_energy
+
+    def residual_rows(self, problem, overlap_budget, energy):
+        one = self.one
+        z = self.z
+        aggregate = z.sum(axis=1)
+        overlap = z.sum(axis=0)
+        problem.eq(*(z.sum(axis=2).reshape(-1, len(one))), *aggregate.sum(axis=0))
+        problem.eq(*(overlap[i,j]-overlap[j,i] for i,j in PAIRS),
+                   sum(overlap[i,i] for i in range(3))-overlap_budget)
+        a = np.einsum("ia,ijd,jb->abd", LABEL_PLANE, overlap, LABEL_PLANE)
+        problem.soc(a[0,0]+a[1,1], a[0,0]-a[1,1], 2*a[0,1])
+        problem.positive(energy-self.charge.sum(axis=(0, 1)))
+        problem.energy(affine_sum(self.panel_root, aggregate), energy, one)
+        for k, (i,j) in enumerate(PAIRS):
+            pair_overlap = overlap[i,i]+overlap[j,j]-overlap[i,j]-overlap[j,i]
+            problem.positive(RHO**3*pair_overlap-self.pair_charge[k].sum(axis=(0, 1)))
+            contrast_head = self.head[i]-self.head[j]
+            problem.energy(contrast_head, (2/3)*one-pair_overlap/RHO**3, one)
+        for c,i in product(range(self.n), range(3)):
+            mass = self.m[c,i]
+            problem.energy(z[c,i], self.charge[c,i], mass)
+            for k, (j,l) in enumerate(PAIRS):
+                contrast = z[c,i,j]-z[c,i,l]
+                problem.energy(contrast[None, :], self.pair_charge[k,c,i], mass)
+        return aggregate
+
+    def kernel_rows(self, problem, aggregate, residual_mass, overlap):
+        one = self.one
+        projected = np.einsum("ck,jkd->cjd", self.h, self.head) + self.prob[:,None,None]*one/3
+        v = self.m-projected
+        head_score = np.einsum("ck,jkd->cjd", self.theta, self.head)+self.prob[:,None,None]*one/3
+        full = aggregate+head_score
+        slack = self.tau if self.kernel_slack else np.zeros_like(one)
+        if self.kernel in ("full", "range"):
+            lo = affine_sum(self.grid.kernel_lo, self.m)
+            hi = affine_sum(self.grid.kernel_hi, self.m)
+            padding = self.prob[:,None,None]*slack
+            problem.positive(*(full-lo+padding).reshape(-1, len(one)),
+                             *(hi-full+padding).reshape(-1, len(one)))
+        if self.kernel in ("full", "gram"):
+            problem.energy(affine_sum(self.joint_root, np.concatenate((v, aggregate))),
+                           residual_mass+slack, one)
+            problem.energy(affine_sum(self.weighted_root, aggregate), overlap+slack, one)
+
+    def winner_rows(self, problem, box, lo, hi):
+        one = self.one
+        shape = self.grid.feature_covariance[:, 1:, 1:]
+        signs = np.array(list(product((-1., 1.), repeat=5)))
+        weights = RHO**HDEG
+        problem.eq(self.beta.sum(axis=0))
+        problem.positive(*(self.beta-PRICE_LOW*one), *(PRICE_HIGH*one-self.beta), self.tau)
+        slots = self.w
+        problem.eq(*slots.sum(axis=2).reshape(-1, len(one)),
+                   *(slots.sum(axis=1)-self.prob[:,None,None]*self.beta).reshape(-1, len(one)),
+                   *(slots.sum(axis=0)-self.beta[None,:,:]/3).reshape(-1, len(one)))
+        for c,i in product(range(self.n), range(3)):
+            mass, deviation = self.m[c,i], self.d[c,i]
+            p = self.prob[c]
+            v = self.dev[c,i]
+            price_products(problem, slots[c,i], mass, self.beta, p, one)
+            problem.soc(p*one, 2*v, 2*mass-p*one)
+            problem.positive(v)
+            for j in range(3):
+                if i == j:
+                    continue
+                left, right = weights*(lo[i]-hi[j]), weights*(hi[i]-lo[j])
+                center, radius = (left+right)/2, (right-left)/2
+                corners = signs*radius
+                width = np.sqrt(max(0., np.einsum("ik,kl,il->i", corners, shape[c], corners).max()))
+                row = self.z[c,i,i]-self.z[c,i,j]+slots[c,i,j]-slots[c,i,i]
+                row = row+center@deviation+width*v+p*self.tau
+                direction = (self.phi[c]*weights)@(self.head_map[i]-self.head_map[j])
+                upper = np.maximum(direction, 0)@box[:,1]+np.minimum(direction, 0)@box[:,0]
+                lower = np.maximum(direction, 0)@box[:,0]+np.minimum(direction, 0)@box[:,1]
+                average = (self.phi[c]*weights)@(self.head[i]-self.head[j])
+                problem.positive(row+upper*mass, row+lower*mass+p*(average-lower*one))
+
+    def test(self, box, caps):
+        direction = self.head_map
+        lo = np.maximum(np.maximum(direction, 0)@box[:,0]+np.minimum(direction, 0)@box[:,1], caps[:,0])
+        hi = np.minimum(np.maximum(direction, 0)@box[:,1]+np.minimum(direction, 0)@box[:,0], caps[:,1])
+        if np.any(lo>hi):
+            return "coordinate", 0., 0
+        problem = Problem()
+        one = self.one
+        n = len(one)
+        problem.eq(*(self.m.sum(axis=1)-self.prob[:,None]*one),
+                   *(self.m.sum(axis=0)-one/3), *self.d.sum(axis=1).reshape(-1, n))
+        moments = np.einsum("ck,cid->ikd", self.phi, self.m)+self.d.sum(axis=0)
+        problem.eq(*(moments-self.head).reshape(-1, n))
+        for c,i in product(range(self.n), range(3)):
+            p = self.prob[c]
+            m = self.m[c,i]
+            d = self.whiten_panel[c]@self.d[c,i]
+            problem.soc(p*one, 2*m-p*one, *(2*d))
+        residual_mass, residual_overlap, residual_energy = self.spectrum_rows(problem, box, lo, hi)
+        aggregate = self.residual_rows(problem, residual_overlap, residual_energy)
+        if self.kernel != "none":
+            self.kernel_rows(problem, aggregate, residual_mass, residual_overlap)
+        if self.kernel_slack:
+            problem.positive(self.tau)
+        else:
+            self.winner_rows(problem, box, lo, hi)
+        result = problem.run(self.objective, self.settings)
+        status = str(result.status)
+        if status == "PrimalInfeasible":
+            return "base", 0., result.iterations
+        if status != "Solved" and not (status == "AlmostSolved" and result.r_prim < 1e-7
+                                       and result.obj_val <= TOLERANCE):
+            return "unresolved", 0., result.iterations
+        margin = float(result.obj_val)
+        label = "kernel-gap" if self.kernel_slack else "winner"
+        return (label if margin>TOLERANCE else "survives"), margin, result.iterations
+
+
+
+def solve_box(task):
+    box, caps = task
+    out = MODEL.test(box, caps)
+    baseline = BASELINE.test(box, caps) if BASELINE is not None else None
+    return out, baseline
+
+
+def select_entries(entries, count, probe, digest):
+    if probe:
+        prior = json.loads(probe.read_text())
+        key = "resume_sha256" if "rankings" in prior else "input_sha256"
+        if prior["summary"][key] != digest:
+            raise ValueError("The LP probe belongs to another frontier")
+        if "rankings" in prior:
+            ranked = prior["rankings"]
+            chosen = [row for row in ranked if row["numerical_result"] in ("base", "unresolved")]
+            chosen.extend(row for row in ranked if row["numerical_result"] == "survives")
+        else:
+            chosen = [row for row in prior["boxes"] if row["coupled"][0] in ("base", "winner", "kernel-gap")]
+        order = {tuple(map(tuple, entry["path"])): j for j, entry in enumerate(entries)}
+        return [order[tuple(map(tuple, row["path"]))] for row in chosen[:count]]
+    if count is None or count>=len(entries):
+        return list(range(len(entries)))
+    return np.linspace(0, len(entries)-1, count, dtype=int).tolist()
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--resume", required=True, type=Path)
+    parser.add_argument("--bins", type=int, default=3, help="panels per coordinate")
+    parser.add_argument("--degree", type=int, default=12)
+    parser.add_argument("--workers", type=int, default=4)
+    parser.add_argument("--sample", type=int, help="number of evenly spaced boxes or ranked LP cases")
+    parser.add_argument("--probe", type=Path, help="prior LP rankings or conic exclusions to retest")
+    parser.add_argument("--kernel", choices=("full", "range", "gram", "none"), default="full")
+    parser.add_argument("--compare", action="store_true", help="also solve without the kernel linkage")
+    parser.add_argument("--kernel-slack", action="store_true",
+                        help="minimize the slack needed to fit the kernel rows, with winners omitted")
+    parser.add_argument("--output", type=Path)
+    args = parser.parse_args()
+    if args.bins<2 or args.degree<3 or args.workers<1 or args.sample is not None and args.sample<1:
+        parser.error("use bins>=2, degree>=3 and a positive worker and sample count")
+    if args.kernel_slack and (args.kernel == "none" or args.compare):
+        parser.error("--kernel-slack requires linkage and a single conic model")
+    receipt, digest, caps, boxes = read_inputs(args.resume)
+    entries = receipt["frontier"]
+    ids = select_entries(entries, args.sample, args.probe, digest)
+    global MODEL, BASELINE
+    MODEL = CoupledModel(args.bins, args.degree, args.kernel, kernel_slack=args.kernel_slack)
+    BASELINE = CoupledModel(args.bins, args.degree, False) if args.compare else None
+    tasks = [(boxes[j], caps) for j in ids]
+    if args.workers==1:
+        out = list(map(solve_box, tasks))
+    else:
+        with ProcessPoolExecutor(max_workers=args.workers) as pool:
+            out = list(pool.map(solve_box, tasks, chunksize=8))
+    counts = dict(Counter(coupled[0] for coupled, _ in out))
+    margins = [row[1] for row, _ in out if row[0] in ("survives", "winner", "kernel-gap")]
+    summary = {"scope": "floating-point screening only", "input_sha256": digest,
+               "total": len(entries), "tested": len(ids), "counts": counts,
+               "bins": args.bins, "degree": args.degree, "probe": args.probe is not None,
+               "kernel": args.kernel, "kernel_slack": args.kernel_slack,
+               "margin_range": [min(margins), max(margins)] if margins else None}
+    if args.compare:
+        summary["baseline"] = dict(Counter(base[0] for _, base in out))
+        summary["linked_only"] = sum(base[0]=="survives" and row[0] in ("base", "winner")
+                                     for row, base in out)
+    if args.output:
+        details = [{"path": entries[j]["path"], "coupled": row, "baseline": base}
+                   for j,(row,base) in zip(ids, out, strict=True)]
+        args.output.write_text(json.dumps({"summary": summary, "boxes": details})+"\n")
+    print(json.dumps(summary, sort_keys=True))
+
+
+if __name__ == "__main__":
+    main()

@@ -63,8 +63,22 @@ def simplex_stability(r):
     return 1/3+3*(np.arccos(-r)**2-np.arccos(r/2)**2)/(4*np.pi**2)
 
 
+def simplex_weights(order):
+    """Return the simplex Hermite masses through the requested degree."""
+    # The odd coefficients of arcsin(x) and the even coefficients of
+    # arcsin(x)^2 obey the same two-step recurrence.
+    series = np.ones(order+1)
+    for m in range(3, order+1):
+        series[m] = series[m-2]*(m-2)**2/(m*(m-1))
+    degrees = np.arange(order+1)
+    half = .5**degrees
+    weights = series*np.where(degrees % 2, 3*(1+half)/(4*np.pi), 3*(1-half)/(4*np.pi**2))
+    weights[0] = 1/3
+    return weights
+
+
 class Model:
-    def __init__(self, radials, angles, cutoff, degree, mode):
+    def __init__(self, radials, angles, cutoff, degree, mode, *, spectral_tangents=9, spectral_links=True):
         ctx.prec = PRECISION
         grid = AssignmentGrid(radials, angles, cutoff, anchors=ANCHOR_RATES)
         _, weights, means = grid.midpoint_arrays()
@@ -77,6 +91,9 @@ class Model:
         self.head_start = self.assign+self.nf
         self.spec_start = self.head_start+9
         self.degrees = np.arange(1, degree+1)
+        self.simplex_weights = simplex_weights(degree)
+        self.spectral_tangents = spectral_tangents
+        self.spectral_links = spectral_links
         self.spec_size = degree+4
         self.slack = self.spec_start+2*self.spec_size
         self.dim = self.slack+1
@@ -107,7 +124,7 @@ class Model:
         return slice(start, start+len(self.degrees)), start+len(self.degrees)
 
     def equalities(self):
-        rows = np.zeros((self.n+26+(self.mode == "mean")*self.nf, self.dim))
+        rows = np.zeros((self.n+22+4*self.spectral_links+(self.mode == "mean")*self.nf, self.dim))
         rhs = np.zeros(len(rows))
         for i, weight in enumerate(self.mass):
             rows[i, 3*i:3*i+3] = 1
@@ -136,8 +153,28 @@ class Model:
             else:
                 rhs[j], rhs[j+1] = 2/3, self.stability-1/3
             j += 2
+        if self.spectral_links:
+            absolute, absolute_tail = self.spectrum(0)
+            transfer, transfer_tail = self.spectrum(1)
+            for k, sl in enumerate((slice(0, 2), slice(2, 5))):
+                features = np.arange(15).reshape(3, 5)[:, sl].ravel()+self.assign
+                ref = self.ref[:, sl].ravel()
+                rows[j, features] = 2*ref
+                rows[j, absolute.start+k], rows[j, transfer.start+k] = -1, 1
+                rhs[j] = ref@ref
+                j += 1
+            anchor = RHO**2
+            rows[j, absolute], rows[j, transfer] = -anchor**self.degrees, anchor**self.degrees
+            rows[j, absolute_tail+2], rows[j, transfer_tail+2] = -1, 1
+            rows[j, self.feature(self.anchors[anchor])] = -2
+            rhs[j] = 1/3-simplex_stability(anchor)
+            j += 1
+            scaled = self.degrees*RHO**self.degrees
+            rows[j, absolute], rows[j, transfer] = -scaled, scaled
+            rows[j, absolute_tail+3], rows[j, transfer_tail+3] = -1, 1
+            rows[j, self.feature(SCALED_SLOPE)] = -2
+            rhs[j] = -self.slope
         return csr_matrix(rows), rhs
-
 
     def inequalities(self):
         rows, rhs = [], []
@@ -184,6 +221,29 @@ class Model:
                 if transfer:
                     row[self.feature(index)] = -2
                 add(row, 0. if transfer else simplex_stability(anchor)-1/3)
+        if self.spectral_tangents:
+            absolute, _ = self.spectrum(0)
+            transfer, _ = self.spectrum(1)
+            grid = np.linspace(-1., 1., self.spectral_tangents)
+            for k, m in enumerate(self.degrees):
+                reference = self.simplex_weights[m]
+                if reference <= 0.:
+                    row = self.row()
+                    row[absolute.start+k], row[transfer.start+k] = 1., -1.
+                    add(row)
+                    add(-row)
+                    continue
+                maximum = 9/(8*np.pi) if m == 1 else min(
+                    2/3-2473/10000, (self.stability-1/3-RHO*2473/10000)/RHO**m)
+                reach = np.sqrt(maximum/reference)
+                slopes = np.unique(np.r_[grid*np.abs(grid)*reach, -1., 1.])
+                # u = (W_m(f)+W_m(T)-W_m(e))/(2 W_m(T)).
+                # W_m(f) >= W_m(T) u^2 implies every supporting tangent.
+                for slope in slopes:
+                    if slope:
+                        row = self.row()
+                        row[absolute.start+k], row[transfer.start+k] = slope-1, -slope
+                        add(row, reference*slope*(slope-1))
         return csr_matrix(rows), np.array(rhs)
 
     def head(self, box, caps):
@@ -347,6 +407,10 @@ def main():
     parser.add_argument("--angular", type=int, default=12)
     parser.add_argument("--cutoff", type=int, default=8)
     parser.add_argument("--degree", type=int, default=12)
+    parser.add_argument("--spectral-tangents", type=int, default=9,
+                        help="samples for degreewise reference-weight tangents, 0 disables")
+    parser.add_argument("--spectral-links", action=argparse.BooleanOptionalAction, default=True,
+                        help="link the two spectra at low degrees, at r^2 and in slope")
     parser.add_argument("--mode", choices=("mean", "range"), default="mean")
     parser.add_argument("--winner", choices=("baseline", "unshifted", "shifted"), default="shifted")
     parser.add_argument("--workers", type=int, default=4)
@@ -359,6 +423,8 @@ def main():
     args = parser.parse_args()
     if min(args.radial, args.angular, args.cutoff, args.workers, args.price_splits) < 1:
         parser.error("grid sizes and worker count must be positive")
+    if args.spectral_tangents < 0:
+        parser.error("--spectral-tangents must be nonnegative")
     if args.degree < 3 or args.limit is not None and args.limit < 1:
         parser.error("use degree at least 3 and a positive optional limit")
     receipt, digest, caps, frontier = read_inputs(args.resume)
@@ -377,7 +443,8 @@ def main():
         entries = [entries[j] for j in selected]
     frontier, entries = frontier[:args.limit], entries[:args.limit]
     global MODEL
-    MODEL = Model(args.radial, args.angular, args.cutoff, args.degree, args.mode)
+    MODEL = Model(args.radial, args.angular, args.cutoff, args.degree, args.mode,
+                  spectral_tangents=args.spectral_tangents, spectral_links=args.spectral_links)
     if not len(frontier):
         parser.error("The numerical search requires a nonempty frontier")
     intervals = np.array([MODEL.head(box, caps) for box in frontier])
@@ -407,6 +474,7 @@ def main():
         "resume_sha256": digest, "mode": args.mode, "grid": [args.radial, args.angular, args.cutoff],
         "degree": args.degree, "price_splits": args.price_splits, "winner": args.winner,
         "pair_budget": args.pair_budget, "probe": args.probe is not None,
+        "spectral_tangents": args.spectral_tangents, "spectral_links": args.spectral_links,
     }
     if args.output:
         rankings = [{"path": entry["path"], "numerical_result": status, "margin": margin}

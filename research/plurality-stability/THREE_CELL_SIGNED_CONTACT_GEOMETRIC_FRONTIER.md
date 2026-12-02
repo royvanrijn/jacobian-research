@@ -492,3 +492,241 @@ use the single energy bound on the sum of their squared norms
 divided by their label masses, along with orthogonality to the
 entire retained Hermite head.
 [Numerical run record](three_cell_signed_contact_residual_experiment.json)
+
+## Degreewise coupling and spatially coupled residuals
+
+Write \(e=f-t\). In each chaos, the polarization identity and
+Cauchy--Schwarz give
+\[
+ [W_m(f)+W_m(t)-W_m(e)]^2\le4W_m(f)W_m(t).
+\]
+For \(s=W_m(t)>0\), this is \(a\ge s[(a+s-v)/(2s)]^2\) in
+the two unknown weights \(a=W_m(f)\) and \(v=W_m(e)\). Each
+fixed tangent with parameter \(\theta\) supplies the LP row
+\[
+ (\theta-1)a-\theta v\le s\theta(\theta-1).
+\]
+If \(s=0\), the constraint is \(a=v\).
+
+The exact stability formula for \(T\) gives the odd weights from
+\(3(1+2^{-m})[z^m]\arcsin(z)/(4\pi)\), and the positive even
+weights from \(3(1-2^{-m})[z^m]\arcsin^2(z)/(4\pi^2)\).
+The series coefficients on each parity obey
+\(c_m=(m-2)^2c_{m-2}/(m(m-1))\), starting with \(c_1=1\)
+for \(\arcsin\) and \(c_2=1\) for its square. These follow from
+the differential equations
+\((1-z^2)u''-zu'=0\) and \((1-z^2)v''-zv'=2\), respectively.
+The LP uses the resulting weights through degree twelve.
+It maps nine equally spaced parameters on \([-1,1]\) to
+signed quadratic slope samples scaled to the degree's
+maximum overlap, and includes the slopes \(\pm1\).
+[Exact simplex stability](THREE_CELL_DEFICIT_AND_PERIMETER.md#exact-correlation-derivative-for-the-three-cell-simplex)
+
+The previous numerical program allocated four linking equalities
+without filling their coefficients. The current program includes
+the two exact head weights, the \(r^2\) energy link, and the
+scaled slope link. It retains switches to reproduce the unlinked
+model and isolate the degreewise tangents.
+
+### A coupled finite-panel conic relaxation
+
+Use the absolute residual \(F=(I-P)f\), \(R=T_rF\), where
+\(P\) projects through degree two, and let \(p_C=\gamma(C)\).
+The assignment masses and residual integrals are
+\[
+ m_{Ci}=\gamma(C\cap A_i),\qquad z_{Ci}=\int_{C\cap A_i}R\,d\gamma .
+\]
+They satisfy \(\sum_i m_{Ci}=p_C\), \(\sum_C m_{Ci}=1/3\), and
+\(\sum_j(z_{Ci})_j=0\). Introduce charges \(q_{Ci}\) with
+\(\|z_{Ci}\|^2\le m_{Ci}q_{Ci}\) and \(\sum_{Ci}q_{Ci}\le E\).
+The inequality follows by Cauchy--Schwarz on the assigned subset
+and is a rotated second-order cone, including \(m_{Ci}=0\).
+The exact overlap matrix \(O_{ij}=\sum_C(z_{Ci})_j\) is
+\(\langle F_i,T_rF_j\rangle\). It is symmetric positive
+semidefinite on the centered label plane and has trace
+\(B=S_r(T)-1/3-rW_1(f)-r^2W_2(f)\) at a right contact.
+On every label contrast \(v=\mathbf e_i-\mathbf e_j\), its
+directional perspective bound is
+\[
+ \sum_{C,k}\frac{|v\cdot z_{Ck}|^2}{m_{Ck}}
+ \le r^3v^{\mathsf T}Ov .
+\]
+It follows from \(T_r^2\preceq r^3T_r\) on the tail. The
+absolute spectrum retains \(M=\|F\|^2\), \(B\), and
+\(E=\|R\|^2\), together with the target slope and certified
+anchors. In the aggregate omitted spectrum, Cauchy--Schwarz
+also gives \(B_{\infty}^2\le M_{\infty}E_{\infty}\).
+
+For the integrated winner row let \(H\) be the vector of the five
+nonconstant head Hermites and write \(\bar H_C=\mathbb E[H\mid C]\).
+The centered moment
+\(d_{Ci}=\int_{C\cap A_i}(H-\bar H_C)\,d\gamma\) obeys
+\[
+ \|\operatorname{Cov}(H\mid C)^{-1/2}d_{Ci}\|^2
+       \le m_{Ci}(p_C-m_{Ci}).
+\]
+This follows by projecting the centered indicator within the
+panel. In particular it applies on the unbounded panels. The
+moments \(m_{Ci}\bar H_C+d_{Ci}\) sum to the proposed head.
+Write \(c\) for the smoothed absolute head coefficient contrast
+between a proposed winner \(i\) and its competitor \(j\). The
+integrated head contrast is \(m_{Ci}(c\cdot\bar H_C)+c\cdot d_{Ci}\).
+For \(l\le a=c\cdot\bar H_C\le u\), the first term has the
+two affine upper bounds \(u m_{Ci}\) and
+\(l m_{Ci}+p_C(a-l)\). The second has the upper bound
+\(\bar c\cdot d_{Ci}+D\sqrt{m_{Ci}(p_C-m_{Ci})}\), where
+\(\bar c\) is the box center and \(D\) bounds
+\(\|\operatorname{Cov}(H\mid C)^{1/2}(c-\bar c)\|\).
+The square root has a cone representation. Use both affine
+bounds in the winner row after adding the actual contrast of
+\(z_{Ci}\). The price products \(m_{Ci}\beta_j\) use the
+McCormick inequalities and their exact sums over panels,
+assigned labels, and price labels. Thus the same centered
+prices and residual variables enter all the inequalities.
+
+### Mehler linkage and Gram bounds
+
+Define \(Q_C=(I-P)1_C\),
+\(v_{Cj}=\langle Q_C,F_j\rangle\), and
+\(s_{Cj}=\sum_i(z_{Ci})_j\). The first quantity is
+\(m_{Cj}-\langle P1_C,f_j\rangle\). The second obeys the
+self-adjoint identity
+\[
+ s_{Cj}=\langle T_rQ_C,F_j\rangle
+       =\sum_D\int_{D\cap A_j} T_r1_C\,d\gamma
+          -\langle T_rP1_C,f_j\rangle .                     \tag{SL}
+\]
+For \(C\) a rectangle, the smoothed indicator is a product of
+two conditional normal interval probabilities. The program
+precomputes its minimum and maximum on each source rectangle
+\(D\). Multiply their bounds by the same \(m_{Dj}\) and sum over
+\(D\) to constrain the first term in (SL). The complete
+Gaussian quantile grid includes the unbounded panels.
+
+To retain joint information across panels, put
+\[
+ K_a(C,D)=\langle1_C,T_a1_D\rangle,\qquad
+ J_{C\ell}=\langle1_C,H_\ell\rangle,\qquad
+ G_a=K_a-J\operatorname{diag}(a^{|\ell|})J^{\mathsf T},
+\]
+including the constant Hermite in \(J\). Here
+\(K_1=\operatorname{diag}(p_C)\), since the panels form a
+partition. These matrices are Gram matrices of the projected
+panels at correlations \(1,r,r^2\). The Gram of the combined
+family \((Q_C,T_rQ_C)_C\) is
+\(\mathcal G=\left(\begin{smallmatrix}G_1&G_r\\G_r&G_{r^2}\end{smallmatrix}\right)\).
+Bessel's inequality and the corresponding individual tests give
+\[
+ \left\|\mathcal G^{-1/2}\binom v s\right\|_F^2\le M,\qquad
+ \|G_r^{-1/2}s\|_F^2\le B,\qquad
+ \|G_1^{-1/2}s\|_F^2\le E.
+\]
+Inverse roots here act on the range. For example, the middle
+bound tests \(T_{\sqrt r}F_j\) against \(T_{\sqrt r}Q_C\).
+The last tests \(R_j\) against \(Q_C\), using its exact
+orthogonality to the finite Hermite head. No representative-point
+equality for \(R\) is needed. The numerical model drops
+unresolved small Gram eigenmodes and checks the cone constraints
+on the retained whitened rows.
+
+These conditions constrain the aggregate residual for every
+panel using the same assignment masses, spectral budget, and
+label-conditional integral variables. Spatial variation of the
+residual within a panel can still leave different distributions
+with the same aggregate data. The conic model is a finite
+necessary relaxation before numerical evaluation.
+[Panel tables](three_cell_signed_contact_panel_kernel.py) ·
+[Coupled conic program](three_cell_signed_contact_coupled.py)
+
+### Numerical comparison
+
+Each run uses the 5,643 representative boxes from the same
+materialized receipt. The LP rows below use \(12\times12\)
+polar panels and two price subdivisions. The full SOCP runs
+use Cartesian quantile grids and include both kinds of Mehler
+linkage. The LP uses both spectra. The first conic prototype
+uses the absolute one, so the SOCP comparison removes only
+its kernel constraints while keeping its other rows fixed.
+
+| Numerical model | Boxes tested | Base infeasible | Survive | Unresolved |
+| --- | ---: | ---: | ---: | ---: |
+| Shared-energy LP, omitted links reproduced | 5,643 | 6 | 5,634 | 3 |
+| LP with the four exact links | 5,643 | 6 | 5,621 | 16 |
+| LP with links and degreewise tangents | 5,643 | 6 | 5,619 | 18 |
+| Linked SOCP, \(4\times4\) | 5,643 | 135 | 5,432 | 76 |
+| Linked SOCP, \(6\times6\) | 5,643 | 1,061 | 4,385 | 197 |
+
+Neither LP addition creates a winner exclusion. Across the
+5,603 boxes solved as survivors by the linked LPs with and
+without tangents, no margin changed by more than \(7.11\cdot
+10^{-9}\). A \(20\times20\) targeted replay with three price
+subdivisions resolved all 18 outstanding tangent LPs as
+survivors. The best solved margin stayed near \(-2.05\cdot
+10^{-5}\).
+
+Removing kernel linkage makes 128 of the 135 flagged
+\(4\times4\) boxes and 942 of the 1,061 flagged \(6\times6\)
+boxes numerically feasible in the same absolute SOCP.
+The flags are base infeasibilities with free winner slack.
+They arise from the assignment and residual consistency
+constraints. The simplex control passes with kernel linkage
+at \(3\times3\), \(4\times4\), \(6\times6\), and \(7\times7\).
+
+A separate numerical margin replaces the two kernel range
+bounds by bounds padded by \(p_C\delta\), and adds \(\delta\)
+to the joint \(M\) and weighted \(B\) kernel cone budgets.
+Minimize \(\delta\ge0\) with winner rows omitted. At
+\(4\times4\), 117 flagged boxes have positive solved slack,
+with values between \(6.79\cdot10^{-5}\) and \(0.04214\).
+The remaining 18 slack solves are unresolved. At \(6\times6\),
+263 flagged boxes have positive solved slack, from
+\(7.21\cdot10^{-5}\) to \(0.10729\). Of these, 260 also pass
+the no-link control. The other 798 slack solves did not meet
+the solver acceptance criteria. These tests use floating kernel
+integrals, whitening and conic duals. The certified frontier
+remains 5,643 boxes.
+
+The eight largest coarse slack examples also have numerical
+infeasibility rays that remain separated after projection onto
+the dual cones. For a primal system \(Ax+s=b\) with \(s\) in
+the product cone and all actual variable coordinates bounded
+by 1, any dual-cone vector \(y\) with
+\(b^{\mathsf T}y+\|A^{\mathsf T}y\|_1<0\) rules out that
+system. This test permits a residual affine defect in the dual
+ray. The stored probe evaluates this inequality in floating
+point. Directed verification would enclose the panel
+coefficients and certify any fixed whitening matrix \(W\)
+using a bound on \(WGW^{\mathsf T}\), which avoids directed
+eigenvector computation.
+
+Use the same materialized receipt as in the preceding section.
+The prototype uses Clarabel 0.11.1. Install it into an ignored
+local directory and point the solver at that directory.
+
+    .venv/bin/python -m pip install --target .scratch/pis-conic-deps --no-deps clarabel==0.11.1
+
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python \
+      research/plurality-stability/three_cell_signed_contact_residual_search.py \
+      --resume /tmp/contact-resume.json --mode range --price-splits 2 --workers 8 \
+      --output /tmp/contact-degree-coupled.json
+
+    PYTHONPATH=.scratch/pis-conic-deps OPENBLAS_NUM_THREADS=1 .venv/bin/python \
+      research/plurality-stability/three_cell_signed_contact_coupled.py \
+      --resume /tmp/contact-resume.json --bins 6 --workers 12 \
+      --output /tmp/contact-conic-six.json
+
+Rerun the last command using `--probe /tmp/contact-conic-six.json`
+and a different output path to revisit its flagged boxes. Add
+`--kernel none` for the no-link control or `--kernel-slack`
+for the padded-kernel margin. Use `--bins 4` in the full scan
+and in its probes for the coarser series. For the LP controls,
+use `--spectral-tangents 0` and also `--no-spectral-links`
+to reproduce the earlier omitted-link configuration.
+
+On the targeted 48-box set, the \(6\times6\) conic model
+reports 6 base failures with neither kernel restriction,
+19 with kernel ranges alone, 10 with both Gram tests alone,
+and 31 with all three restrictions. Of the 31, 22 are solved
+as feasible by the no-link control. The selected paths and
+largest numerical margins are retained with the run summaries.
+[Experiment record](three_cell_signed_contact_coupled_experiment.json)

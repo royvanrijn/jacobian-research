@@ -1,0 +1,472 @@
+{
+  "scope": "Floating-point degree-coupled LP and spatial SOCP screening at correlation 3/4.",
+  "versions": {
+    "python": "3.12.3",
+    "python-flint": "0.9.0",
+    "numpy": "1.26.4",
+    "scipy": "1.14.1",
+    "clarabel": "0.11.1"
+  },
+  "sources": {
+    "three_cell_signed_contact_coupled.py": "81a72c56eec8027ae16c1f24e6b74e49b81f3be6557e53fc0393530714e59a0b",
+    "three_cell_signed_contact_panel_kernel.py": "ea83589889d0da711e7f81d532e0e6cafde65ac69a67b54d3ac9d9d2e45884ef",
+    "three_cell_signed_contact_residual_search.py": "276a2f89653a8253112ebf83c37ffaf49644b94c5825db51f012c9d602e2aa3d",
+    "three_cell_signed_contact_projection_verification.json": "de9c4a06651b71fd20e01e5962b7093a9b4259c4061c750f7225fc41d2fbaeb4"
+  },
+  "certified_frontier": 5643,
+  "full_six_linked_only_infeasible": 942,
+  "full_six_linked_only_with_positive_kernel_slack": 260,
+  "runs": {
+    "lp_original_residual": {
+      "scope": "floating-point screening only",
+      "total": 5643,
+      "tested": 5643,
+      "counts": {
+        "survives": 5634,
+        "base": 6,
+        "unresolved": 3
+      },
+      "solves": 11280,
+      "winner_margin_range": [
+        -0.014144165278210205,
+        -2.0527060789751662e-05
+      ],
+      "transport_max": {
+        "transport-trace": -3.6473412044651994,
+        "transport-directional": -2.036708020413209,
+        "transport-first": -0.26475521654414375,
+        "transport-coupled": -2.63124802426307,
+        "transport-angular-mp6": -8.632980067640599
+      },
+      "resume_sha256": "a34c711f7dfb5518e0219bdecf0eb510e9aa82ce3ae9d28ac594287f74859595",
+      "mode": "range",
+      "grid": [
+        12,
+        12,
+        8
+      ],
+      "degree": 12,
+      "price_splits": 2,
+      "winner": "shifted",
+      "pair_budget": true,
+      "probe": false,
+      "spectral_tangents": 0,
+      "spectral_links": false
+    },
+    "lp_exact_links": {
+      "scope": "floating-point screening only",
+      "total": 5643,
+      "tested": 5643,
+      "counts": {
+        "survives": 5621,
+        "unresolved": 16,
+        "base": 6
+      },
+      "solves": 11282,
+      "winner_margin_range": [
+        -0.01414416527821021,
+        -2.0527060789740648e-05
+      ],
+      "transport_max": {
+        "transport-trace": -3.6473412044651994,
+        "transport-directional": -2.036708020413209,
+        "transport-first": -0.26475521654414375,
+        "transport-coupled": -2.63124802426307,
+        "transport-angular-mp6": -8.632980067640599
+      },
+      "resume_sha256": "a34c711f7dfb5518e0219bdecf0eb510e9aa82ce3ae9d28ac594287f74859595",
+      "mode": "range",
+      "grid": [
+        12,
+        12,
+        8
+      ],
+      "degree": 12,
+      "price_splits": 2,
+      "winner": "shifted",
+      "pair_budget": true,
+      "probe": false,
+      "spectral_tangents": 0,
+      "spectral_links": true
+    },
+    "lp_degree_coupled": {
+      "scope": "floating-point screening only",
+      "total": 5643,
+      "tested": 5643,
+      "counts": {
+        "survives": 5619,
+        "unresolved": 18,
+        "base": 6
+      },
+      "solves": 11298,
+      "winner_margin_range": [
+        -0.014144165278210214,
+        -2.0527060789751662e-05
+      ],
+      "transport_max": {
+        "transport-trace": -3.6473412044651994,
+        "transport-directional": -2.036708020413209,
+        "transport-first": -0.26475521654414375,
+        "transport-coupled": -2.63124802426307,
+        "transport-angular-mp6": -8.632980067640599
+      },
+      "resume_sha256": "a34c711f7dfb5518e0219bdecf0eb510e9aa82ce3ae9d28ac594287f74859595",
+      "mode": "range",
+      "grid": [
+        12,
+        12,
+        8
+      ],
+      "degree": 12,
+      "price_splits": 2,
+      "winner": "shifted",
+      "pair_budget": true,
+      "probe": false,
+      "spectral_tangents": 9,
+      "spectral_links": true
+    },
+    "lp_degree_fine_probe": {
+      "scope": "floating-point screening only",
+      "total": 5643,
+      "tested": 48,
+      "counts": {
+        "survives": 42,
+        "base": 6
+      },
+      "solves": 91,
+      "winner_margin_range": [
+        -0.012692999345162397,
+        -2.0527060789751662e-05
+      ],
+      "transport_max": {
+        "transport-trace": -3.80818652100018,
+        "transport-directional": -2.036708020413209,
+        "transport-first": -0.2771400205793902,
+        "transport-coupled": -2.7227098598436292,
+        "transport-angular-mp6": -9.945630562410868
+      },
+      "resume_sha256": "a34c711f7dfb5518e0219bdecf0eb510e9aa82ce3ae9d28ac594287f74859595",
+      "mode": "range",
+      "grid": [
+        20,
+        20,
+        8
+      ],
+      "degree": 12,
+      "price_splits": 3,
+      "winner": "shifted",
+      "pair_budget": true,
+      "probe": true,
+      "spectral_tangents": 9,
+      "spectral_links": true
+    },
+    "socp_four": {
+      "scope": "floating-point screening only",
+      "input_sha256": "a34c711f7dfb5518e0219bdecf0eb510e9aa82ce3ae9d28ac594287f74859595",
+      "total": 5643,
+      "tested": 5643,
+      "counts": {
+        "survives": 5432,
+        "base": 135,
+        "unresolved": 76
+      },
+      "bins": 4,
+      "degree": 12,
+      "probe": false,
+      "margin_range": [
+        -1.1944415799553528e-09,
+        6.749757022190983e-11
+      ]
+    },
+    "socp_six": {
+      "scope": "floating-point screening only",
+      "input_sha256": "a34c711f7dfb5518e0219bdecf0eb510e9aa82ce3ae9d28ac594287f74859595",
+      "total": 5643,
+      "tested": 5643,
+      "counts": {
+        "base": 1061,
+        "unresolved": 197,
+        "survives": 4385
+      },
+      "bins": 6,
+      "degree": 12,
+      "probe": false,
+      "kernel": "full",
+      "margin_range": [
+        -1.4675664596705804e-08,
+        4.478440855559595e-09
+      ]
+    },
+    "socp_four_comparison": {
+      "scope": "floating-point screening only",
+      "input_sha256": "a34c711f7dfb5518e0219bdecf0eb510e9aa82ce3ae9d28ac594287f74859595",
+      "total": 5643,
+      "tested": 135,
+      "counts": {
+        "base": 135
+      },
+      "bins": 4,
+      "degree": 12,
+      "probe": true,
+      "kernel": "full",
+      "kernel_slack": false,
+      "margin_range": null,
+      "baseline": {
+        "survives": 128,
+        "unresolved": 1,
+        "base": 6
+      },
+      "linked_only": 128
+    },
+    "socp_six_unlinked_control": {
+      "scope": "floating-point screening only",
+      "input_sha256": "a34c711f7dfb5518e0219bdecf0eb510e9aa82ce3ae9d28ac594287f74859595",
+      "total": 5643,
+      "tested": 1061,
+      "counts": {
+        "survives": 942,
+        "unresolved": 47,
+        "base": 72
+      },
+      "bins": 6,
+      "degree": 12,
+      "probe": true,
+      "kernel": "none",
+      "kernel_slack": false,
+      "margin_range": [
+        -3.407132189548776e-10,
+        -3.755024693711794e-14
+      ]
+    },
+    "socp_four_slack": {
+      "scope": "floating-point screening only",
+      "input_sha256": "a34c711f7dfb5518e0219bdecf0eb510e9aa82ce3ae9d28ac594287f74859595",
+      "total": 5643,
+      "tested": 135,
+      "counts": {
+        "kernel-gap": 117,
+        "unresolved": 18
+      },
+      "bins": 4,
+      "degree": 12,
+      "probe": true,
+      "kernel": "full",
+      "kernel_slack": true,
+      "margin_range": [
+        6.791924392500652e-05,
+        0.0421401715647333
+      ]
+    },
+    "socp_six_slack": {
+      "scope": "floating-point screening only",
+      "input_sha256": "a34c711f7dfb5518e0219bdecf0eb510e9aa82ce3ae9d28ac594287f74859595",
+      "total": 5643,
+      "tested": 1061,
+      "counts": {
+        "unresolved": 798,
+        "kernel-gap": 263
+      },
+      "bins": 6,
+      "degree": 12,
+      "probe": true,
+      "kernel": "full",
+      "kernel_slack": true,
+      "margin_range": [
+        7.212190787652166e-05,
+        0.10728854963335917
+      ]
+    },
+    "socp_six_targeted": {
+      "scope": "floating-point screening only",
+      "input_sha256": "a34c711f7dfb5518e0219bdecf0eb510e9aa82ce3ae9d28ac594287f74859595",
+      "total": 5643,
+      "tested": 48,
+      "counts": {
+        "base": 31,
+        "survives": 14,
+        "unresolved": 3
+      },
+      "bins": 6,
+      "degree": 12,
+      "probe": true,
+      "margin_range": [
+        -2.18130284140644e-09,
+        -2.012643050725915e-11
+      ],
+      "baseline": {
+        "survives": 38,
+        "base": 6,
+        "unresolved": 4
+      },
+      "linked_only": 22
+    },
+    "socp_six_targeted_range": {
+      "scope": "floating-point screening only",
+      "input_sha256": "a34c711f7dfb5518e0219bdecf0eb510e9aa82ce3ae9d28ac594287f74859595",
+      "total": 5643,
+      "tested": 48,
+      "counts": {
+        "survives": 22,
+        "unresolved": 7,
+        "base": 19
+      },
+      "bins": 6,
+      "degree": 12,
+      "probe": true,
+      "kernel": "range",
+      "margin_range": [
+        -2.898117169442498e-10,
+        -3.0509698842380478e-12
+      ]
+    },
+    "socp_six_targeted_gram": {
+      "scope": "floating-point screening only",
+      "input_sha256": "a34c711f7dfb5518e0219bdecf0eb510e9aa82ce3ae9d28ac594287f74859595",
+      "total": 5643,
+      "tested": 48,
+      "counts": {
+        "survives": 36,
+        "unresolved": 2,
+        "base": 10
+      },
+      "bins": 6,
+      "degree": 12,
+      "probe": true,
+      "kernel": "gram",
+      "margin_range": [
+        -3.037917235291967e-09,
+        -4.198776586726233e-12
+      ]
+    }
+  },
+  "path_encoding": "Two digits per subdivision step. The first is the axis, the second is the side.",
+  "six_panel_kernel_slack_shortlist": [
+    {
+      "path": "011120011121513140610010200110210110210010",
+      "kernel_slack": 0.10728854963335917
+    },
+    {
+      "path": "011120011121513141610110200010200010210010",
+      "kernel_slack": 0.08505135970000129
+    },
+    {
+      "path": "011120011121503140600010200110200011200111",
+      "kernel_slack": 0.08237565374065817
+    },
+    {
+      "path": "011120011121513141610010200111200110210010",
+      "kernel_slack": 0.06967603801377208
+    },
+    {
+      "path": "011120011121513141610110200010200010210011",
+      "kernel_slack": 0.065955333712101
+    },
+    {
+      "path": "0111200111205031710010210111210010200011",
+      "kernel_slack": 0.06576512722127459
+    },
+    {
+      "path": "0111210110205131710010200111200011200111",
+      "kernel_slack": 0.06533555574585076
+    },
+    {
+      "path": "0111210110205031710010200111200011200111",
+      "kernel_slack": 0.0652622403729123
+    },
+    {
+      "path": "0111210110205030710010200011210110200011",
+      "kernel_slack": 0.06516461802947406
+    },
+    {
+      "path": "0111210110205131710010200011210110200011",
+      "kernel_slack": 0.06378600475054441
+    },
+    {
+      "path": "0111210110205031710010200011210110200011",
+      "kernel_slack": 0.06362297921149554
+    },
+    {
+      "path": "011120011121513141610010200111200010200111",
+      "kernel_slack": 0.06295736041823097
+    }
+  ],
+  "dual_screen_columns": [
+    "b_dot_y",
+    "affine_defect_l1",
+    "negative_sum"
+  ],
+  "coarse_approximate_dual_probes": [
+    {
+      "path": "0111200111205030710010210111210010200011",
+      "kernel_slack": 0.0421401715647333,
+      "dual_screen": [
+        -55.51250291631277,
+        2.7850483548952105e-09,
+        55.51250291352772
+      ]
+    },
+    {
+      "path": "011120011121503140600010200110200011200111",
+      "kernel_slack": 0.032670998493668744,
+      "dual_screen": [
+        -54.2595181234683,
+        2.778682054354753e-09,
+        54.25951812068961
+      ]
+    },
+    {
+      "path": "0111200111205130710010210111210010200011",
+      "kernel_slack": 0.031185504098176574,
+      "dual_screen": [
+        -113.66613274431074,
+        1.6443610858572675e-09,
+        113.66613274266638
+      ]
+    },
+    {
+      "path": "011120011121513140610010200110200011210011",
+      "kernel_slack": 0.029754928826176405,
+      "dual_screen": [
+        -31.250661376599965,
+        8.385667053165212e-10,
+        31.250661375761396
+      ]
+    },
+    {
+      "path": "0111200111205031710010210111210010200011",
+      "kernel_slack": 0.029705716118500463,
+      "dual_screen": [
+        -42.37970617751853,
+        1.84590997087389e-09,
+        42.37970617567262
+      ]
+    },
+    {
+      "path": "0111200111205131710010210111210010200011",
+      "kernel_slack": 0.02542881050466706,
+      "dual_screen": [
+        -77.55609793852273,
+        1.172564831948532e-09,
+        77.55609793735016
+      ]
+    },
+    {
+      "path": "0111200111205030710010210011210111210010",
+      "kernel_slack": 0.024375171936658283,
+      "dual_screen": [
+        -53.28408950256835,
+        2.154068380053645e-09,
+        53.28408950041428
+      ]
+    },
+    {
+      "path": "0111200111205031710010210110210111210011",
+      "kernel_slack": 0.021978852212539375,
+      "dual_screen": [
+        -58.00781214106428,
+        1.277912322213662e-09,
+        58.00781213978637
+      ]
+    }
+  ]
+}
