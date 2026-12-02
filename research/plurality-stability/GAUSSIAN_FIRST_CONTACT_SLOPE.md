@@ -165,6 +165,62 @@ vanish with the tail and degree cutoffs. The strict comparison on the
 distant moment body still has to be certified.
 [Compact core comparison, B17](POSITIVE_CORRELATION_CONTINUATION.md#a-finite-test-for-distant-competitors-on-a-correlation-band)
 
+## A joint Hermite tail bound for a planar first contact
+
+For three cells, use the aligned transfer \(e=1_A-1_T\) and its
+Hermite weights \(W_m(e)=\sum_i\|\Pi_m e_i\|_2^2\). Put
+\(P_N(r)=\sum_{m=1}^N r^m W_m(e)\). At a first contact from
+below, \(Q_r=2L_r\) and \(Q'_r\ge2L'_r\). Fix \(\sigma>r\)
+and use the relative Mehler bound \(Q_\sigma\le C_r L_r\) in
+the proof of the planar tail estimate (3) in the linked note.
+Set \(p=r/\sigma\) and
+\[
+ q=2L_r-P_N(r),\qquad B=C_r L_r-P_N(\sigma).
+\]
+Then \(B\ge0\), \(0\le q\le p^{N+1}B\), and every integer
+\(j\ge N+1\) gives the necessary inequality
+\[
+ 2L'_r\le P'_N(r)
+       +\left(\frac{j}{r}-\frac{1}{\sigma-r}\right)q
+       +\frac{p^j}{\sigma-r}B.                                  \tag{6}
+\]
+Indeed, for each omitted degree \(m>N\) put \(x_m=p^m\) and
+\(y_m=(m/r)p^m\). These lie on the concave graph
+\(y=x\log(x)/(r\log p)\). The line through the adjacent
+points for \(j,j+1\) lies above all the other discrete
+points. Its slope is \(j/r-1/(\sigma-r)\) and its intercept
+is \(p^j/(\sigma-r)\). Sum the line inequality with weights
+\(\sigma^m W_m(e)\). The weighted sum of the \(x_m\) is
+exactly \(q\), whereas the total weight is at most \(B\).
+The positive intercept permits this upper bound on the total
+weight. The weighted sum of the \(y_m\) is \(Q'_r-P'_N(r)\).
+
+For \(r\le18/25\), the choice \(\sigma=31/32\) gives
+\(p\le3/4\). Using the relative tail estimate with
+\(\tau_N=2^{18}(3/4)^N\) also gives the simple constraints
+\[
+ 0\le q\le\tau_N L_r,\qquad
+ 2rL'_r-rP'_N(r)-(N+1)q\le (81/64)\tau_N L_r.                    \tag{7}
+\]
+For the second bound, weight the omitted terms by \(m-(N+1)\)
+and apply \(\max_{u\in\mathbb Z_{\ge0}} u(3/4)^u=81/64\).
+This bounds the resulting sum by
+\((81/64)p^{N+1}C_r L_r\le(81/64)\tau_N L_r\).
+
+The explicit lower interval ends at \(69/100\). On
+\([69/100,18/25]\), the existing bounds exclude a nonsimplex
+contact with aligned first-moment regret \(R\le2^{-770}\) or
+first Hermite weight \(W_1(A)\le3/50\). For the remaining
+class, the common finite moment body can retain both linear
+features \(L_r,L'_r\) and impose (6) or (7) jointly with the
+tie residual \(q\). A strict infeasibility certificate on
+\([69/100,7/10]\) would extend optimality and rigidity through
+\(7/10\). Testing the rational point \(7/10\) would assess
+the feasibility relaxation there. The interval comparison
+still requires the full slab.
+[Relative Hermite tail, local cutoff and moment body](THREE_CELL_HERMITE_SEPARATION.md#relative-truncation-on-the-full-plane)
+[Certified lower interval](THREE_CELL_CONDITIONAL_CENTRAL_SHIFT_BOOTSTRAP.md#directed-correlation-cover)
+
 ## The normal energy and a bulk criterion
 
 Let \(U_i=T_r1_{A_i}\). The slope has an unconditional Hermite formula
