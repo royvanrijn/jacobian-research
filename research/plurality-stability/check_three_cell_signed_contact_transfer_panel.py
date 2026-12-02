@@ -47,8 +47,10 @@ def gauss(n):
 
 
 class Features:
-    def __init__(self, grid, score_order):
+    def __init__(self, grid, score_order, panel=PANEL, label=0):
         self.grid = grid
+        self.panel = panel
+        self.label = label
         self.rates = tuple(map(_rational,RATES))
         self.factor = 1/(2*arb.pi()).sqrt()
         self.root2 = arb(2).sqrt()
@@ -56,6 +58,7 @@ class Features:
         self.normals = (
             ((self.root3/2,-arb(1)/2),(self.root3/2,arb(1)/2)),
             ((-self.root3/2,arb(1)/2),(arb(0),arb(1))),
+            ((-self.root3/2,-arb(1)/2),(arb(0),-arb(1))),
         )
         self.score_rule = []
         for z,weight in gauss(score_order):
@@ -80,11 +83,11 @@ class Features:
         value = _normal_cdf(u)*_normal_cdf(v)
         value += sum(weight*(-decay*squared+mixed*product).exp()
                      for weight,decay,mixed in self.score_rule)
-        # Plackett's parameter is t=(z+1)/4. On |z|<=2, |t|<=3/4
-        # and |1-t^2|>=7/16, with the principal square root analytic.
-        detmin = arb(7)/16
-        majorant = ((squared.abs_upper()+3*product.abs_upper()/2)/(2*detmin)).exp()
-        majorant /= 8*arb.pi()*detmin.sqrt()
+        # At these real x,y nodes, the Plackett exponent decomposes as
+        # -(u+v)^2/[4(1+t)]-(u-v)^2/[4(1-t)]. On the complex radius-two
+        # disk, |t|<=3/4, so both reciprocals have positive real part.
+        # Also |1-t^2|>=7/16, with the principal square root analytic.
+        majorant = 1/(8*arb.pi()*(arb(7)/16).sqrt())
         error = 8*majorant/arb(2)**(2*len(self.score_rule))
         value += arb(0,error.upper())
         if not with_slope:
@@ -97,7 +100,6 @@ class Features:
     def score_bound(self, xn, xim, yn, yim, rate, label, with_slope=False):
         scale = rate/(1-rate*rate).sqrt()
         u,v = ((abs(a)*xim+abs(b)*yim)*scale for a,b in self.normals[label])
-        un,vn = ((abs(a)*xn+abs(b)*yn)*scale for a,b in self.normals[label])
         # Along real Plackett parameters the real-part quadratic is
         # nonnegative, so discarding it gives a uniform complex bound.
         bound = self.cdf_bound(u)*self.cdf_bound(v)
@@ -105,8 +107,10 @@ class Features:
         if not with_slope:
             return bound
         angle = self.root3/2
-        slope = (un*self.pdf_bound(u)*self.cdf_bound((v+u/2)/angle)
-                 +vn*self.pdf_bound(v)*self.cdf_bound((u+v/2)/angle))
+        # For z=a+ib, |z phi(z)| <= (1+|b|) exp(b^2/2)/sqrt(2*pi).
+        un,vn = ((abs(a)*xn+abs(b)*yn)*scale for a,b in self.normals[label])
+        slope = ((1+u).min(un)*self.pdf_bound(u)*self.cdf_bound((v+u/2)/angle)
+                 +(1+v).min(vn)*self.pdf_bound(v)*self.cdf_bound((u+v/2)/angle))
         return bound,slope/(1-rate*rate)
 
     def at(self, x, y):
@@ -119,10 +123,10 @@ class Features:
             return [last-first for first,last in zip(values[:-1],values[1:],strict=True)]
 
         kx,ky = one_direction(x),one_direction(y)
-        smooth = [self.score(x,y,a,0) for a in self.rates[:-1]]
-        smooth.extend(self.score(x,y,rate,0,with_slope=True))
-        smooth.append(self.score(x,y,rate,1))
-        centered = [v-m for v,m in zip(head,grid.features[PANEL,1:],strict=True)]
+        smooth = [self.score(x,y,a,self.label) for a in self.rates[:-1]]
+        smooth.extend(self.score(x,y,rate,self.label,with_slope=True))
+        smooth.append(self.score(x,y,rate,(self.label+1)%3))
+        centered = [v-m for v,m in zip(head,grid.features[self.panel,1:],strict=True)]
         return np.array([*centered,*[a*b for a in kx for b in ky][:-1],*smooth],dtype=object)
 
     def product_bounds(self, patch):
@@ -131,17 +135,20 @@ class Features:
         yim = 2*(abs(patch.yz)+abs(patch.yw))+4*abs(patch.yzw)
         xn,yn = abs(patch.x0)+xim,abs(patch.y0)+yim
         head = (xn,yn,(xn*xn+1)/self.root2,xn*yn,(yn*yn+1)/self.root2)
-        centered = [v+abs(h) for v,h in zip(head,self.grid.features[PANEL,1:],strict=True)]
+        centered = [v+abs(h) for v,h in zip(head,self.grid.features[self.panel,1:],strict=True)]
         rate = self.rates[-1]
         scale = rate/(1-rate*rate).sqrt()
         u,v = scale*xim,scale*yim
         # Each real conditional interval probability is at most one.
         kernel = (1+2*u*self.pdf_bound(u))*(1+2*v*self.pdf_bound(v))
-        smooth = [self.score_bound(xn,xim,yn,yim,a,0) for a in self.rates[:-1]]
-        smooth.extend(self.score_bound(xn,xim,yn,yim,rate,0,with_slope=True))
-        smooth.append(self.score_bound(xn,xim,yn,yim,rate,1))
+        smooth = [self.score_bound(xn,xim,yn,yim,a,self.label) for a in self.rates[:-1]]
+        smooth.extend(self.score_bound(xn,xim,yn,yim,rate,self.label,with_slope=True))
+        smooth.append(self.score_bound(xn,xim,yn,yim,rate,(self.label+1)%3))
         jacobian = abs(patch.xz)*(abs(patch.yw)+2*abs(patch.yzw))
+        x_real = (abs(patch.x0)-xim).max(0)
+        y_real = (abs(patch.y0)-yim).max(0)
         density = jacobian*self.pdf_bound(xim)*self.pdf_bound(yim)
+        density *= (-(x_real*x_real+y_real*y_real)/2).exp()
         return density,np.array([*centered,*([kernel]*(len(self.grid.mass)-1)),*smooth],dtype=object)
 
 
@@ -202,23 +209,28 @@ def directed_reference_panel(*, precision=112, order=34, score_order=38):
         rule = gauss(order)
         ordinary,cross = quadrature(f,rectangle,rule,True)
         wedge = quadrature(f,triangle,rule,False)[0]+quadrature(f,rest,rule,False)[0]
-        mass = grid.mass[PANEL]
-        if not (ordinary[0]/mass).contains(1):
-            raise ArithmeticError("The panel integral does not enclose its known mass")
-        tail = len(RATES)+2
-        means = np.r_[wedge[0]/mass,ordinary[-tail:]/mass]
-        base_mean = np.r_[[arb(0)]*5,grid.kernel_mean[:-1,PANEL]]
-        joint = np.column_stack((wedge[1:-tail]/mass,cross[:-tail]/mass))
-        joint -= np.outer(base_mean,means)
-        second = np.empty((tail+1,tail+1),dtype=object)
-        second[0,0] = means[0]
-        second[0,1:] = second[1:,0] = wedge[-tail:]/mass
-        second[1:,1:] = cross[-tail:]/mass
-        covariance = second-np.outer(means,means)
-        gram = arb_mat(grid.feature_covariance[PANEL,1:,1:].tolist())
-        fit = np.array(gram.solve(arb_mat(joint[:5].tolist())).tolist(),dtype=object)
-        residual = covariance-joint[:5].T@fit
-        return PanelEnclosures(means,joint,covariance,residual)
+        return assemble_panel(grid,PANEL,ordinary,wedge,cross)
+
+
+def assemble_panel(grid, panel, ordinary, wedge, cross):
+    """Build the conditional covariance tables from Gaussian integrals."""
+    mass = grid.mass[panel]
+    if not (ordinary[0]/mass).contains(1):
+        raise ArithmeticError("The panel integral does not enclose its known mass")
+    tail = len(RATES)+2
+    means = np.r_[wedge[0]/mass,ordinary[-tail:]/mass]
+    base_mean = np.r_[[arb(0)]*5,grid.kernel_mean[:-1,panel]]
+    joint = np.column_stack((wedge[1:-tail]/mass,cross[:-tail]/mass))
+    joint -= np.outer(base_mean,means)
+    second = np.empty((tail+1,tail+1),dtype=object)
+    second[0,0] = means[0]
+    second[0,1:] = second[1:,0] = wedge[-tail:]/mass
+    second[1:,1:] = cross[-tail:]/mass
+    covariance = second-np.outer(means,means)
+    gram = arb_mat(grid.feature_covariance[panel,1:,1:].tolist())
+    fit = np.array(gram.solve(arb_mat(joint[:5].tolist())).tolist(),dtype=object)
+    residual = covariance-joint[:5].T@fit
+    return PanelEnclosures(means,joint,covariance,residual)
 
 
 def main():

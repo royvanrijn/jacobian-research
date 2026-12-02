@@ -1208,6 +1208,99 @@ original proved anchors.
 [Higher band receipt](three_cell_signed_contact_spectral_export_high_verification.json) ·
 [Grouped-frontier receipt](three_cell_signed_contact_spectral_export_reuse_verification.json)
 
+## Fresh spatial cones with a variable contact correlation
+
+The shared-spectrum LP was rerun on the coordinates of the 4,003
+boxes remaining after the grouped point replay. It gave zero
+directed exclusions at each of \(4/5,17/20,9/10\), both with the
+proved anchors alone and with conditional anchors
+\(23/25,19/20,49/50\). For example, the run at \(4/5\) is
+
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python \
+      research/plurality-stability/check_three_cell_signed_contact_spectral_export.py \
+      --resume /tmp/contact-spatial-reuse-resume.json \
+      --generate /tmp/contact-conditional-80.json --interval 4/5 4/5 \
+      --upper-anchor 23/25 --upper-anchor 19/20 --upper-anchor 49/50 --workers 4
+
+Omit the three `--upper-anchor` arguments for the matched proved-anchor
+run. A stronger screen tied \(W_1,W_2\) to the same quadratic head
+used by the spatial inequalities, kept 64 explicit degrees and
+used the 16 top-ranked archived sources per box. With the conditional
+anchors \(r+1/100,r+3/100,19/20,49/50\), it found no directed
+exclusion at these three correlations. At \(4/5\) one box reached
+the eight-iteration limit of the numerical quadratic search. At
+\(3/4\) the stronger screen reproduced the two known exclusions.
+These are scope checks on the archived rays and the specified
+searches.
+
+The fresh cone keeps the local regression and Mehler coefficients
+at \(r_0=3/4\) and substitutes target-correlation constraints for
+the three frozen contact rows. For a truncation degree \(M\),
+keep \(W_1,\ldots,W_M\) and
+\(\tau=\sum_{m>M}W_m\). The four coarse spectral aggregates of the
+frozen model share these same variables. The omitted mass is
+\(\tau\), and the omitted stability, squared stability operator and
+scaled slope contributions at \(r_0\) are between zero and
+\[
+ \tau r_0^{M+1},\qquad
+ \tau r_0^{2(M+1)},\qquad
+ \tau(M+1)r_0^{M+1},
+\]
+respectively, by monotonicity on the omitted degrees. The
+target stability equality lies between the retained sum
+\(\sum_{m\le M} r^m W_m\) and that sum plus \(\tau r^{M+1}\).
+The target slope cap and the anchor upper bounds use the retained
+sums, since all omitted terms are nonnegative. At a right contact
+the first weight also satisfies \(W_1\ge C(r)\).
+
+For a fixed certificate, let \(P(r)\) be the sum of the four target
+rows with their cone multipliers. These are the two stability
+bounds, the slope cap and the first-weight floor. All other rows
+stay fixed over the band. At its midpoint, the dual defect on
+the nonnegative weights and \(\tau\) is bounded by \(2/3\) times
+its largest spectral coefficient. The remaining defect terms
+use the unit bounds from the spatial model. To extend this
+bound, add \(\tfrac12|I|\sup_I |P'|\). Differentiating the four
+rows gives a constant term and one coefficient per spectral
+coordinate. For either sign of \(P'\), let \(g_m\) be the directed
+upper coefficients and let \(g_*\) be their maximum beyond degree
+two, including the tail. Parseval bounds the spectral part by
+\[
+ \frac23g_*+(g_1-g_*)W_1+(g_2-g_*)W_2.
+\]
+Both low weights are exact quadratics of the aligned head, so
+the box maximum uses the same separable quadratic maximization
+as the grouped replay. This keeps the cancellations among the
+four target rows and the dependence on the actual moment box.
+
+The local \(4\times4\) cone kept 48 explicit degrees and was
+reoptimized on 16 selected boxes at each target. The matched
+counts with the proved anchors and with the conditional anchors
+above both were \(0,1,1\) at \(4/5,17/20,9/10\). The two
+witnesses use the same moment box, with path
+`011021011120503171300111210011210111210011`. Both ordinary
+right-contact witnesses extend to bands using only the proved
+anchors.
+
+| Band | Upper dual bound, rounded upwards |
+| --- | ---: |
+| \([849/1000,851/1000]\) | \(-3.6180\times10^{-9}\) |
+| \([1799/2000,1801/2000]\) | \(-1.8250\times10^{-9}\) |
+
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python \
+      research/plurality-stability/check_three_cell_signed_contact_parametric_cone.py \
+      --resume /tmp/contact-spatial-reuse-resume.json --verify
+
+The receipt also records the 16 paths and conditional anchor
+settings at each point. To rerun a screen, pass the target as
+both `--interval` endpoints and each recorded path as a `--path`
+argument, with `--generate` and the desired `--upper-anchor`
+arguments. Generation uses Clarabel and the replay uses the
+directed spatial coefficients and integer rays. The two bands
+exclude the stated box without any inherited pointwise exclusions.
+[Parametric cone checker](check_three_cell_signed_contact_parametric_cone.py) ·
+[Two-band receipt](three_cell_signed_contact_parametric_cone_verification.json.xz)
+
 ## Directed reference regression on one bounded panel
 
 The rectangle \([0,\Phi^{-1}(3/4)]^2\) of the \(4\times4\)
@@ -1265,8 +1358,187 @@ orders 37 and 41.
     .venv/bin/python research/plurality-stability/check_three_cell_signed_contact_transfer_panel.py \
       --precision 112 --order 34 --score-order 38
 
-The check covers the stated panel and the Hermite regression.
-A directed signed SOCP still needs enclosures on unbounded
-panels, normalized Mehler mixed regression, and assembly
-with shared covariance.
+This replay covers the stated bounded panel and the
+Hermite regression. The grid extension follows below.
 [Directed panel checker](check_three_cell_signed_contact_transfer_panel.py)
+
+## Directed reference regression on all quantile panels
+
+The full \(4\times4\) grid has 16 source panels and three
+choices of the distinguished label. Each panel lies in one
+closed coordinate quadrant. For negative \(x\) the reference
+label is fixed by the sign of \(y\). For positive \(x\) the
+label changes at \(|y|=\sqrt3x\). Split the rectangle at the
+two ordinate values divided by \(\sqrt3\). The intersection
+with each sector becomes strips with affine vertical bounds,
+so the polynomial square maps and analytic quadrature
+bounds of the bounded-panel check apply.
+
+Clip unbounded panels at coordinate magnitude 11. For each
+discarded coordinate face, the one-sided Gaussian probability
+is \(\overline\Phi(11)\), and the integral of \(x^2+y^2\)
+on that face is \(11\phi(11)+2\overline\Phi(11)\).
+Use the union bound if two faces are present. Each reference
+score and each Mehler panel probability is bounded by one.
+The scaled final score derivative is bounded by
+\(2\phi(1)/(1-r_0^2)<2\). The centered Hermites in the
+cross moments are bounded by \(2+\max_j|\bar H_j|+x^2+y^2\).
+There is at most one Hermite per integrated product.
+These estimates bound all clipped tails. In the inner
+bivariate cdf quadrature at real thresholds \(u,v\)
+the exponent is
+\(- (u+v)^2/[4(1+t)]-(u-v)^2/[4(1-t)]\).
+On its complex integration disk \(|t|\le3/4\) both
+reciprocals have positive real part, which gives a
+uniform inner error even at the outermost tiles.
+
+For the mixed fit, use the exact conditional centered
+Gram \(G_D\) of five Hermites and fifteen raw Mehler
+functions. Let \(J_D\) be their cross covariance with
+the seven reference features and \(C_D\) the reference
+covariance. Enclose \(B=G_D^{-1}J_D\) by an Arb solve.
+For a fixed dyadic midpoint \(B_0\) put \(E=J_D-G_DB_0\).
+The residual covariance is computed by the identity
+\[
+  C_D-J_D^\top B
+    =C_D-J_D^\top B_0-B_0^\top E-E^\top(B-B_0),
+\]
+which leaves the remaining fit uncertainty in the last
+term. The 48-case directed replay gives maximum radii
+below \(3.05\times10^{-22}\) for the means and
+\(3.79\times10^{-16}\) for the full mixed residual
+covariances. The independent floating quadrature at
+order 48 differs by less than \(1.73\times10^{-14}\)
+on its recorded input quantities. Four unbounded cases
+also had all entries overlap in a second directed
+configuration at precision 144 with a wider tail cutoff.
+
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python \
+      research/plurality-stability/check_three_cell_signed_contact_transfer_grid.py \
+      --workers 8 --mixed --compare-order 48
+
+These are directed input enclosures for the signed
+model. Directed outer matrix roots, conic assembly and
+signed witness replay remain.
+[Grid checker](check_three_cell_signed_contact_transfer_grid.py) ·
+[Input regression replay](three_cell_signed_contact_transfer_grid_verification.json)
+
+## A matched pilot for label and two-scale Gram constraints
+
+In a panel \(D\) of mass \(p_D\), include the constant
+and any finite set of whitened centered local tests.
+Let \(V_D\) be the matrix of assigned moments and \(m_D\)
+the three assigned masses. Orthogonality of the label
+indicators gives the affine positive semidefinite constraint
+\[
+ \begin{pmatrix}
+  p_D I& V_D\\ V_D^\top&\operatorname{diag}(m_D)
+ \end{pmatrix}\succeq 0 .
+\]
+Since the label sum projects to the constant, the block
+annihilates \((-e_0,\mathbf1)\), with \(e_0\) the constant
+coordinate. Restrict its label columns and rows to
+\(\mathbf1^\perp\). This removes the redundant label
+direction without losing a constraint. The pilot uses
+five Hermite coordinates and the three largest covariance
+modes of the standardized local Mehler residuals, jointly
+whitened. Its semidefinite blocks are at most \(11\times 11\).
+
+The second kernel uses \(q_2=9/10\) with the original
+\(q_1=3/4\), and \(q_0=1\). If \(P\) projects onto
+degrees zero through two and \(Q_C=(I-P)1_C\),
+then the joint projection Gram between the test families
+at the three scales is
+\[
+ \mathsf K_{aC,bD}=
+  \langle Q_C,T_{q_aq_b}Q_D\rangle .
+\]
+The three blocks of assigned moments refer to
+\(T_{q_a}Q_C\) for the same panel assignments and the
+same five Hermite moments. For \(q_2\) use the local
+regression prediction from those assignments, with
+remaining conditional standard deviation bounded
+by the shared perspective variable on the source
+panel. Intersect with the exact pointwise kernel ranges.
+The two-kernel control applies the projection bound
+separately for \((1,q_1)\) and \((1,q_2)\).
+The shared model also uses the joint block above.
+Its trace bound is the same residual mass
+\(2/3-W_1-W_2\).
+
+The two runs used the grouped \(3/4\) frontier,
+a \(4\times4\) grid, and twelve explicit Hermite
+degrees. Each run selected sixteen paths. The
+absolute run sampled eight historical signed flags
+and eight feasible cases. The signed run sampled
+eight historical unresolved cases and eight feasible
+cases. At the same precision on the same boxes,
+the five variants returned the following floating-point
+statuses in the signed run.
+
+| Variant | Infeasible flag | Feasible | Solver unresolved |
+| --- | ---: | ---: | ---: |
+| Single kernel | 0 | 8 | 8 |
+| Single kernel with local label PSD | 0 | 7 | 9 |
+| Two separate kernel Grams | 6 | 8 | 2 |
+| Shared two-kernel Gram | 7 | 8 | 1 |
+| Shared two-kernel Gram with local label PSD | 0 | 7 | 9 |
+
+The seven shared-Gram flags all came from unresolved
+single-kernel solves. Two had also been unresolved
+with separate Grams, and one separate-Gram flag
+became unresolved after imposing the shared Gram.
+No variant flagged a box in the absolute run.
+Every variant passed its simplex control.
+These statuses identify a probe for directed two-scale
+replay. They supply no new point exclusions. The local
+semidefinite blocks provided no positive flag in this
+pilot.
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python \
+      research/plurality-stability/three_cell_signed_contact_multiscale_probe.py \
+      --resume /tmp/contact-spatial-reuse-resume.json \
+      --selection research/plurality-stability/three_cell_signed_contact_multiscale_experiment.json \
+      --signed --output /tmp/contact-two-scale-signed.json
+
+Omit the signed option to replay the absolute run.
+Both use Clarabel 0.11.1 with the semidefinite cone
+enabled. The per-box results store the exact
+selection and numerical statuses.
+[Multiscale probe](three_cell_signed_contact_multiscale_probe.py) ·
+[Matched numerical results](three_cell_signed_contact_multiscale_experiment.json)
+
+### An angular anchor row in the same assignment
+
+For a fixed lower anchor and chord as in (AC9), write \(K\)
+for its positive spectral operator and \(k_n\) for its
+degree-\(n\) multiplier. For each retained angular mode \(m\),
+chirality \(\epsilon\), and reference label \(j\), include
+the real and imaginary parts of
+\(\Psi_{m,\epsilon,j}=K\Pi_m^{\rm ang}1_{T^\epsilon_j}\)
+among the panel test functions. With
+\(V_{D,m,\epsilon,j,i}=\langle\Psi_{m,\epsilon,j},1_{A_i}\rangle_D\),
+the coefficient in (AC9) is exactly
+\[
+  \widehat H^\epsilon_m=-\sum_D\sum_i V_{D,m,\epsilon,i,i}.
+\]
+Thus the same local assignment and label Gram can carry
+the angular information. If \(\mathscr I\) is a finite set
+of mode and chirality pairs with \(\tau_m>0\), its extra
+cone row is the quadratic perspective
+\[
+  \sum_{(m,\epsilon)\in\mathscr I}
+  \frac{\left|\sum_D\sum_i V_{D,m,\epsilon,i,i}\right|^2}{\tau_m}
+       \le E_K,\qquad
+  E_K=\sum_{n\ge1} k_n W_n(A).
+\]
+Use the common absolute spectrum also used in the contact
+and spatial constraints. Above its explicit head, the
+omitted nonnegative \(K\)-energy is at most the tail mass
+times an upper bound on the multiplier there, found by
+bounding its exponential and degree-weighted exponential
+terms. The formula requires the cross covariances of the
+angular tests with the existing local features. Those
+covariances and this angular row were outside the
+two-kernel pilot.
+[Rotation and reflection bounds (AC9)](THREE_CELL_CONTACT_CORRELATION_ANCHORS.md#simultaneous-rotation-and-reflection-cuts)

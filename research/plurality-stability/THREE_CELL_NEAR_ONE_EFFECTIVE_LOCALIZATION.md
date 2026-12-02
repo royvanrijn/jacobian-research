@@ -414,4 +414,211 @@ and their derivatives there are proportional to these Gaussian
 centroids. Hence the Jacobian is transverse with reversed
 orientation. This is a balanced splice, with no stationarity
 or maximizing claim. It isolates the need for a quantitative
-stationary rigidity argument to control the noise scale.
+stationary rigidity argument to control the noise scale. The multiscale finite tests use locally translated
+and rotated reference models to obtain the bounded chart directly.
+[Multiscale rigidity](THREE_CELL_NEAR_ONE_MULTISCALE_RIGIDITY.md)
+
+## Quantitative directional cut convergence and prices
+
+For an aligned simplex \(T\), let \(d=\gamma_2\{A\ne T\}\).
+Assume \(N_r(A)\le N_r(T)\). Write \(\nu^A_{e,i}\) for the
+signed measure in (P2), with the signed numerator
+\(1_{A_i}(w+ez/2)-1_{A_i}(w-ez/2)\), and let
+\(\mu^A_{e,i}=|\nu^A_{e,i}|\). Write \(\mu^T_{0,i}\) for
+the limiting reference measure from (P3). There is an
+absolute \(C\) such that, for \(0<e\le1/4\) and bounded
+tests \(F_i(w,z)\) of common absolute bound \(M\) and
+spatial Lipschitz constant \(K\), uniformly in \(z\),
+\[
+ \left|\sum_i\int F_i\,d(\mu^A_{e,i}-\mu^T_{0,i})\right|
+ \le C\big[M(\sqrt d+e)+K(d+e\sqrt d+e)\big].
+                                                               \tag{EL8}
+\]
+The tests need no regularity as functions of \(z\). In
+particular this controls both spatial cut localization
+and Gaussian displacement directions. Related first-variation
+limits for periodic convolution energies are proved by
+Laux--Otto under convergence of the energies. The proof
+here uses an explicit reference-ray sign test and the
+simplex disagreement bound.
+[Laux--Otto, Propositions 3.2 and 3.5](https://arxiv.org/pdf/1602.05857)
+
+First consider any bounded test \(H(w,z)\) of size at most
+\(M\) and with spatial Lipschitz constant at most \(B\).
+Shift the two endpoints in the integral of
+\(H\,d(\nu^A_{e,i}-\nu^T_{e,i})\). The function
+\(1_{A_i}-1_{T_i}\) then multiplies the difference
+quotient of \(H(\cdot,z)\phi_a\). The absolute value of
+that quotient is bounded by the integral, over
+\(-1/2\le t\le1/2\), of
+\[
+ |z|\big(B+M|u+tez|/a^2\big)\phi_a(u+tez).
+\]
+In this expression \(a^2=1-e^2/4\) and \(u\) is the
+shifted integration point. With the additional factor
+\(d\gamma_2(z)\), the marginal density of \(u\) is the
+Gaussian of variance \(a^2+t^2e^2\le1\) and is bounded by
+\(C\phi_1(u)\). The conditional Gaussian of \(z\) given
+\(u\) has covariance at most \(I\) and mean of magnitude
+at most \(Ce|u|\). Thus the first moment in \(|z|\) is
+bounded by \(C(1+e|u|)\), and the conditional moment of
+\(|z|\,|u+tez|\) by \(C(1+|u|^2)\).
+Using \(\sum_i|1_{A_i}-1_{T_i}|=2\mathbf1_{\{A\ne T\}}\)
+and Cauchy--Schwarz in the Gaussian moments gives
+\[
+ \sum_i\left|\int H_i\,d(\nu^A_{e,i}-\nu^T_{e,i})\right|
+ \le C\big[B(d+e\sqrt d)+M\sqrt d\big].                    \tag{EL9}
+\]
+The signed-measure calculation uses only label distance.
+
+Put \(\lambda=\sqrt d+e\). Around each outward ray choose
+a Lipschitz angular cutoff, supported in a fixed narrow cone
+and equal to one on a narrower cone around the ray. The
+supports of the three cutoffs are disjoint. Multiply them
+by a radial cutoff that is zero for \(|w|\le\lambda\) and
+one for \(|w|\ge2\lambda\). For each \(T_i\), weight the
+two incident ray cutoffs by \(\operatorname{sgn}(z\cdot n)\),
+with \(n\) the inward normal on the corresponding ray.
+Call the resulting function \(\psi_i(w,z)\). Then
+\(|\psi_i|\le1\) and its spatial Lipschitz constant is
+at most \(C/\lambda\).
+
+For the reference, use the signed difference as an average
+of translated directional derivatives:
+\[
+ \int H\,d\nu^T_{e,i}
+ =
+ \int_{\mathbb R^2}\int_{\partial T_i}\int_{-1/2}^{1/2}
+ H(x+tez,z)\phi_a(x+tez)(z\cdot n_i(x))\,dt\,
+ d\mathcal H^1(x)\,d\gamma_2(z).
+                                                               \tag{EL10}
+\]
+This follows first by testing the distributional derivative
+in \(x\) and then by extension to Lipschitz tests. In the
+interior of an incident ray, \(\psi_i(x+tez,z)\) is its
+directional sign whenever \(|x|\ge C(\lambda+e|z|)\).
+The contribution of the part within this radius is at
+most \(CM(\lambda+e)\) after integration in \(z\),
+using the density bound and the first two moments of \(|z|\).
+For the rest replace \(F_i(x+tez,z)\) by \(F_i(x,z)\)
+and the density by \(\phi_1(x)\). The spatial displacement
+cost is at most \(CKe\) after integration in \(z\), since
+\(\phi_a\) has uniformly bounded mass on any shifted ray.
+The density cost is at most \(CMe\): the integrals of
+\(|\nabla\phi_a|\) on shifted rays are uniformly bounded
+by separating the coordinates along and perpendicular to
+the ray. The variance change at zero shift is \(O(e^2)\)
+in the same ray integral. Consequently
+\[
+ \left|\sum_i\int F_i\psi_i\,d\nu^T_{e,i}
+          -\sum_i\int F_i\,d\mu^T_{0,i}\right|
+ \le C(M\lambda+Ke).                                     \tag{EL11}
+\]
+
+The measures \(\mu^A_{e,i}-\psi_i\nu^A_{e,i}\) are
+nonnegative. Their total mass summed over the three
+labels is at most \(C\lambda\): apply (EL9) and (EL11)
+with \(F_i=1\), and use
+\[
+ \sum_i\mu^A_{e,i}(\mathbb R^4)
+ \le\frac{3}{\pi}\frac{\theta_r}{e}
+ \le\frac3\pi+Ce^2
+ =\sum_i\mu^T_{0,i}(\mathbb R^4)+Ce^2 .
+\]
+Here the first inequality uses the ray-crossing estimate
+for the simplex and \(N_r(A)\le N_r(T)\). For arbitrary
+\(F_i\), the nonnegative measures cost at most \(CM\lambda\),
+(EL9) applies to \(H_i=F_i\psi_i\) with
+\(B\le K+CM/\lambda\), and (EL11) finishes (EL8).
+If \(d=0\) the estimate gives an \(O(e)\) comparison.
+
+For an actual balanced planar maximizer with sufficiently
+small \(d,e\), the same estimate gives the price bound
+\[
+ |\beta|\le C\min\left\{d,\,
+      e(\sqrt d+e)\big(1+|\log(\sqrt d+e)|\big)\right\}.       \tag{EL12}
+\]
+Use the two fixed flows in (EL6). For either such flow \(V\)
+the limiting pullback multiplier is
+\(D_0(V)=2\operatorname{div}V(w)-w\cdot V(w)-z^TDV(w)z\).
+The integral against \(\frac12\sum_i\mu^T_{0,i}\) is
+zero by the first variation of the simplex perimeter,
+as in (P4). On \(|z|\le L\), the function \(D_0(V)\)
+has spatial Lipschitz and supremum bounds \(C_V(1+L^2)\).
+The actual pulled-back multiplier differs from it there
+by at most \(C_Ve(1+L^3)\), using the midpoint Taylor
+expansion of the two flow values. For \(|z|>L\),
+the density comparison used in (EL6) bounds the
+\(\mu^A_{e,i}\)-integral of \(|D_e(V)|\) by
+\(C_Ve^{-cL^2}N_{1-2e^2}(A)/e\le C'_Ve^{-cL^2}\).
+The reference integral has the same type of tail bound
+by Gaussian moments. Choose \(L=C_0\sqrt{1+|\log\lambda|}\)
+so the tails are \(O(\lambda)\). Equation (EL8) now
+bounds the normalized noise variation by
+\(C_V\lambda(1+|\log\lambda|)\).
+Invert the volume matrix and combine with (EL6).
+This quantifies the first-variation step once \(d\) is
+small. The estimate concerns bounded physical flow directions.
+A test resolving a disk of radius \(e\) has a spatial
+Lipschitz constant of order \(1/e\), so (EL8) alone
+does not control the noise-length chart.
+
+## Purification on a finite noise-scale window
+
+Let \(u:\mathbb R^2\to\Delta_3\) have agreement gain at
+most \(\varepsilon\) for every compact replacement in a
+bounded window \(B\), with the standard Euclidean
+Gaussian kernel \(G\). For any finite partition of \(B\)
+into sets \(C\) of diameter at most \(D\), put
+\(g_D=(2\pi)^{-1}e^{-D^2/2}\). For each pair \(i,j\),
+\[
+ 2g_D\sum_C\left(\int_C\min(u_i,u_j)\right)^2
+ \le \varepsilon.                                           \tag{EL13}
+\]
+Indeed, put \(w_C=1_C\min(u_i,u_j)\) and take the
+admissible perturbations of both signs given by
+\(a=\sum_C s_C w_C(\mathbf e_i-\mathbf e_j)\),
+where \(s_C\) are independent random signs. Adding the
+two gain bounds cancels the linear terms. Averaging the
+remaining quadratic pairing in the signs removes the
+cross-cell terms. The kernel lower bound on each \(C^2\)
+gives (EL13). With \(J\) sets in the cover, its
+consequence for deterministic largest-label rounding is
+\[
+  \int_B\big|u-\mathbf e_{\arg\max u}\big|_1
+  \le 6\sqrt{J\varepsilon/(2g_D)} .
+\]
+This follows from \(1-\max_i u_i\le\sum_{i<j}\min(u_i,u_j)\)
+and Cauchy--Schwarz in the cells. A disjoint tiling with
+fixed \(D\) gives a polynomial dependence on window size.
+
+For a profile constant on the panels, \(u|_C=\pi_C\),
+there is also a linear impurity bound:
+\[
+ \sum_C \big(1-\|\pi_C\|_2^2\big)
+                 \iint_{C\times C}G(x-y)\,dx\,dy
+ \le\varepsilon .                                          \tag{EL14}
+\]
+Choose one random label on each panel, with law \(\pi_C\),
+independently across panels, and leave the exterior fixed.
+The resulting vector perturbation has pointwise mean zero.
+In the expected gain the linear terms and the between-panel
+interactions vanish, whereas the within-panel covariance
+is \(1-\|\pi_C\|_2^2\). The maximal gain bounds this average.
+This test also works for a finite set of replacement
+inequalities containing all deterministic panel recolorings.
+
+For example, on the \(4\times4\) tiling of \([-1,1]^2\)
+with uniform soft labels, (EL14) forces
+\(\varepsilon>0.1018\), independently of the exterior
+labels. A square of side \(b\) has within-panel integral
+\[
+ \left[2b(\Phi(b)-\tfrac12)+2(\phi(b)-\phi(0))\right]^2,
+\]
+and the claim follows by taking \(b=1/2\) and multiplying
+by \(16\cdot2/3\). On a fine mesh the within-panel
+weight scales as the square of the panel area. Thus an
+error estimate that merely tends to zero with mesh size
+does not by itself make (EL14) a purity bound at that
+mesh. Inequality (EL13) can instead use fixed diameter
+sets, including unions of fine panels.

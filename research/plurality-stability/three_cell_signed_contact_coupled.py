@@ -123,6 +123,8 @@ def price_products(problem, w, mass, beta, panel_mass, one):
 
 
 class CoupledModel:
+    problem_type = Problem
+
     def __init__(self, bins, degree, kernel, *, kernel_slack=False, signed_transfer=False, signed_kernel_fit=False):
         self.grid = rectangular_grid(bins, RHO)
         self.kernel = kernel if isinstance(kernel, str) else ("full" if kernel else "none")
@@ -503,7 +505,7 @@ class CoupledModel:
         hi = np.minimum(np.maximum(direction, 0)@box[:,1]+np.minimum(direction, 0)@box[:,0], caps[:,1])
         if np.any(lo>hi):
             return "coordinate", 0., 0
-        problem = Problem()
+        problem = self.problem_type()
         one = self.one
         n = len(one)
         problem.eq(*(self.m.sum(axis=1)-self.prob[:,None]*one),
