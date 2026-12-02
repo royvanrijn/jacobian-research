@@ -50,7 +50,7 @@ struct Experiment {
     std::vector<unsigned> sizes;
 };
 
-void run(const Experiment& test) {
+void run(const Experiment& test, bool emit_rows) {
     const auto& [name, p, layers, depth, unit, precision, anchor_cut, coarse_digits, sizes] = test;
     const unsigned width = p * layers;
     const Word modulus = power(p, precision);
@@ -132,6 +132,12 @@ void run(const Experiment& test) {
                 multiplicity.swap(merged);
             }
         }
+        if (emit_rows) {
+            static_assert(std::endian::native == std::endian::little);
+            std::cout.write(reinterpret_cast<const char*>(multiplicity.data()),
+                            std::streamsize(multiplicity.size() * sizeof(std::uint32_t)));
+            continue;
+        }
         std::vector<Word> coarse_count(coarse);
         std::vector<Wide> fine_energy(coarse);
         std::vector<unsigned> fibre_size(coarse);
@@ -178,10 +184,11 @@ int main(int argc, char** argv) {
         {"257-two-coarse",   257, 2, 9, 1, 4, 1, 2, std::vector<unsigned>(10, 30)},
         {"257-two-sixteen",  257, 2, 9, 1, 4, 1, 1, std::vector<unsigned>(16, 30)},
     };
-    if (argc != 2) throw std::invalid_argument("give one experiment name");
+    const bool emit_rows = argc == 3 && std::string_view(argv[2]) == "--rows";
+    if (argc != 2 && !emit_rows) throw std::invalid_argument("give one experiment name [--rows]");
     for (const auto& test : tests) {
         if (test.name == argv[1]) {
-            run(test);
+            run(test, emit_rows);
             return 0;
         }
     }

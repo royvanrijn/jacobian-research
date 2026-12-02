@@ -2,10 +2,12 @@
 
 #include <algorithm>
 #include <bit>
+#include <cstdint>
 #include <iomanip>
 #include <iostream>
 #include <numeric>
 #include <stdexcept>
+#include <string>
 #include <string_view>
 #include <vector>
 
@@ -395,6 +397,107 @@ void check_anchor_surplus_257(unsigned depth, unsigned anchor_exponent,
     static_assert(2 * families * p * (scale - 2) > 19 * (p + families - 2) * (scale + 1));
 }
 
+// Accumulate exact paired differences in two affine coordinates. Both masks
+// in a pair are drawn from the same coarse label in the zero anchor class.
+void emit_anchor_fourier_257(unsigned depth, unsigned start, unsigned quota,
+                             int sample_parameter = -1) {
+    constexpr unsigned p = 257, families = 10, q = p * p;
+    const Moduli moduli{p, depth};
+    auto join = moduli;
+    join.coarse = power(p, depth - 2);
+    join.high = q * Word(p);
+    join.point_bits = std::bit_width(join.high * p - 1);
+    const auto weights = weights_at_zero(moduli);
+    std::vector<Word> constants;
+    for (const auto& weight : weights) constants.push_back(weight.constant % join.coarse);
+    const unsigned prefix = erdos404::first_complete(constants, join.coarse);
+    if (prefix > start || start + families * quota > weights.size()) {
+        throw std::runtime_error("anchor and reservoir sites are not disjoint");
+    }
+    if (sample_parameter >= 0) {
+        if (sample_parameter >= int(p)) throw std::invalid_argument("parameter must be in F_257");
+        std::cout << "257-affine-" << depth << "-u" << sample_parameter << ' ' << p << ' '
+                  << p << ' ' << q << ' ' << families << '\n';
+    } else {
+        std::cout << "257-affine-" << depth << ' ' << p << ' ' << q << ' '
+                  << p << ' ' << families << ' ' << p << '\n';
+    }
+
+    for (unsigned i = 0; i < families; ++i) {
+        const auto left = enumerate(weights, start + i, families, quota / 2, join, false);
+        const auto right = enumerate(weights, start + i + families * (quota / 2), families,
+                                     quota - quota / 2, join, true);
+        auto packed = zero_points(left, right, join);
+        if (packed.empty()) throw std::runtime_error("empty anchored reservoir");
+        const auto points = count_points(packed, p);
+        if (sample_parameter >= 0) {
+            static_assert(std::endian::native == std::endian::little);
+            std::vector<std::uint32_t> multiplicity(join.high);
+            for (const auto& point : points) {
+                const Word value = point.constant + Word(q) * sample_parameter * point.derivative;
+                multiplicity[value % join.high] += point.multiplicity;
+            }
+            std::cout.write(reinterpret_cast<const char*>(multiplicity.data()),
+                            std::streamsize(multiplicity.size() * sizeof(std::uint32_t)));
+            continue;
+        }
+        struct Digit {
+            unsigned constant, slope, multiplicity;
+        };
+        std::vector<unsigned> offsets(q + 1);
+        std::vector<Word> mass(q);
+        for (const auto& point : points) {
+            const unsigned b = point.constant % q;
+            ++offsets[b + 1];
+            mass[b] += point.multiplicity;
+        }
+        std::partial_sum(offsets.begin(), offsets.end(), offsets.begin());
+        auto cursor = offsets;
+        std::vector<Digit> by_label(points.size());
+        for (const auto& point : points) {
+            const unsigned b = point.constant % q;
+            by_label[cursor[b]++] = {point.constant / q, point.derivative, point.multiplicity};
+        }
+
+        Word total = 0;
+        std::vector<Word> paired(q);
+        for (unsigned b = 0; b < q; ++b) {
+            const Word square = mass[b] * mass[b];
+            total += square;
+            std::cout << square << (b + 1 == q ? '\n' : ' ');
+            const unsigned last = offsets[b + 1];
+            for (unsigned j = offsets[b]; j < last; ++j) {
+                const auto [a1, d1, n1] = by_label[j];
+                paired[0] += Word(n1) * n1;
+                for (unsigned k = j + 1; k < last; ++k) {
+                    const auto [a2, d2, n2] = by_label[k];
+                    const unsigned x = (p + a1 - a2) % p;
+                    const unsigned y = (p + d1 - d2) % p;
+                    const Word count = Word(n1) * n2;
+                    paired[y * p + x] += count;
+                    paired[(y == 0 ? 0 : p - y) * p + (x == 0 ? 0 : p - x)] += count;
+                }
+            }
+        }
+        if (std::accumulate(paired.begin(), paired.end(), Word(0)) != total) {
+            throw std::runtime_error("wrong affine histogram mass");
+        }
+        for (unsigned u = 0; u < p; ++u) {
+            std::vector<Word> hist(p);
+            for (unsigned slope = 0; slope < p; ++slope) {
+                unsigned shift = u * slope % p;
+                for (unsigned constant = 0; constant < p; ++constant) {
+                    hist[shift] += paired[slope * p + constant];
+                    if (++shift == p) shift = 0;
+                }
+            }
+            for (unsigned d = 0; d < p; ++d) {
+                std::cout << hist[d] << (d + 1 == p ? '\n' : ' ');
+            }
+        }
+    }
+}
+
 } // namespace
 
 int main(int argc, char** argv) {
@@ -408,7 +511,21 @@ int main(int argc, char** argv) {
         check_anchor_surplus_257(5, 3, 5, 37, 45);
         return 0;
     }
-    if (argc != 1) throw std::runtime_error("usage: checker [--anchor-good|--anchor-surplus]");
+    if (argc == 2 && std::string_view(argv[1]) == "--fourier-257-4") {
+        emit_anchor_fourier_257(4, 29, 37);
+        return 0;
+    }
+    if (argc == 2 && std::string_view(argv[1]) == "--fourier-257-5") {
+        emit_anchor_fourier_257(5, 37, 45);
+        return 0;
+    }
+    if (argc == 3 && std::string_view(argv[1]) == "--fourier-257-5-sample") {
+        emit_anchor_fourier_257(5, 37, 45, std::stoi(argv[2]));
+        return 0;
+    }
+    if (argc != 1) throw std::runtime_error(
+        "usage: checker [--anchor-good|--anchor-surplus|--fourier-257-4|--fourier-257-5|"
+        "--fourier-257-5-sample u]");
     check(101, 4, 4, 32);
     check(257, 4, 10, 37);
     check(101, 5, 4, 39);

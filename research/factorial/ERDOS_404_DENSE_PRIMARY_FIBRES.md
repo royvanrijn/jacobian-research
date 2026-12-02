@@ -9,6 +9,7 @@ coarse coverage and high-digit completion.
 At prime 257 a [single ordinary layer](#one-layer-tests-at-other-primes)
 gives uniform depth eight at 257, and a disjoint early menu
 in a second layer extends the uniform lifts through depth ten.
+A third layer supplies a uniform lift at depth eleven.
 The [conditional-averaging tests](#conditional-averaging-at-the-required-coarse-target)
 use the additional capacity at 101 and 257 and separate coarse
 flattening from high-digit collisions.
@@ -1125,6 +1126,479 @@ divided by \(p^a\) and conditioned on an anchor match.
 This gives a second choice of compatible collision and
 coarse statistics.
 
+## Target-conditioned complementary Fourier mixing
+
+**Proposition (Complementary high frequencies at a prescribed coarse target).**
+Let \(Q=PM\), with \(P=p^n\) and \(M=p^h\).
+In reservoir \(i\), choose a coarse label by a law
+\(\lambda_i\) and then a valid mask by a conditional
+high law \(\nu_{i,b}\) in that label. A separate set
+of anchor sites can provide a coarse law \(\sigma\):
+use one anchor witness for each chosen anchor label.
+All physical sets are disjoint. Convolutions below
+are on the coarse group. Put
+\[
+  g_{i,t}(b)=\lambda_i(b)|\widehat\nu_{i,b}(t)|^2,\quad
+  E_i(t)=\sum_b g_{i,t}(b),\quad
+  V_t=\sigma*g_{1,t}*\cdots*g_{m,t},\quad
+  W=\sigma*\lambda_1*\cdots*\lambda_m .
+\]
+Full coverage follows if, for every coarse target \(x\),
+\[
+             W(x)>0,\qquad
+             \sum_{t\ne0}\sqrt{V_t(x)/W(x)}<1.
+\]
+Condition the labels on attaining \(x\). The conditional
+mean of the squared product of the high amplitudes is
+\(V_t(x)/W(x)\). Cauchy–Schwarz bounds the mean absolute
+product by its square root. Some tuple therefore has
+total nonprincipal absolute Fourier mass below one.
+Inversion gives positive mass at every high residue for
+that tuple. The carry of its coarse sum and the anchor
+witness simply translate the high target.
+
+For a subset \(J\), put \(U_J=\sigma*{*}_{j\in J}\lambda_j\)
+and \(\kappa_J=\max U_J/\min U_J\) when the minimum is
+positive. Since \(0\le g_{i,t}\le\lambda_i\),
+\[
+       V_t(x)\le\max(U_J)\prod_{i\notin J}E_i(t),\qquad
+       W(x)\ge\min(U_J).
+\]
+Thus it suffices to show
+\[
+             \sum_{t\ne0}\min_J
+                         \sqrt{\kappa_J\prod_{i\notin J}E_i(t)}<1 .
+\]
+The minimizing subset may vary with \(t\), and the
+condition selects one compatible mask tuple at the
+actual target. The physical site allocation is fixed.
+Fixed anchor classes can be centered and divided by
+the anchor modulus first, as in the
+[target-conditioned collision criterion](#conditional-averaging-at-the-required-coarse-target).
+
+**Proposition (Exact shell moments for complementary Fourier mixing).**
+Under squared-mass coarse weighting write \(n_i(b,z)\)
+for the number of masks in a coarse and high residue.
+Form
+\[
+ H_i(d)=\sum_{b,z}n_i(b,z)n_i(b,z+d),\qquad T_i=\sum_d H_i(d).
+\]
+Then \(E_i(t)=\widehat H_i(t)/T_i\). For instance,
+\[
+ \delta_i=\sum_{t\ne0}E_i(t)=\frac{M H_i(0)}{T_i}-1,\qquad
+ \beta_i=\sum_{t\ne0}E_i(t)^2=\frac{M\sum_d H_i(d)^2}{T_i^2}-1 .
+\]
+These identities follow by expanding the absolute
+square of the conditional high transform, then using
+orthogonality. For an integer \(s\ge1\) and characters
+of order dividing \(p^k\),
+\[
+      \sum_{\operatorname{ord}(t)\mid p^k}E_i(t)^s
+      =\frac{p^k}{T_i^s}
+                 \left[(\pi_k H_i)^{*s}\right](0),
+\]
+where \(\pi_k H_i\) sums counts over labels with the
+same residue modulo \(p^k\). Subtract the same
+expression at \(k-1\) for the exact order-\(p^k\) moment.
+
+For a set of frequencies \(\mathcal T\), let
+\(b_{i,s}=\sum_{t\in\mathcal T}E_i(t)^s\).
+If \(d\ge2\) reservoirs are left outside \(J\),
+Hölder bounds the contribution from \(\mathcal T\) by
+\[
+           \sqrt{\kappa_J}\prod_{i\notin J} b_{i,d/2}^{1/d}.
+\]
+When \(d\) is odd, use
+\(b_{i,d/2}\le\sqrt{b_{i,(d-1)/2}b_{i,(d+1)/2}}\).
+In particular, with three mixers and the full
+nonprincipal set, the sixth power of the bound is
+\(\kappa_J^3\prod_{i\notin J}\delta_i\beta_i\).
+Using only first moments gives the simpler bound
+\(\sqrt{\kappa_J}\prod_{i\notin J}\sqrt{b_{i,1}}\),
+by Hölder and the counting-measure norm inequality.
+Minimize the chosen bound separately on each shell.
+For example, four mixers with \(\beta_i=o(1)\) and
+a bounded smoothing ratio already suffice, even
+with nonvanishing total collision excess.
+
+For the other side of the estimate, two or more
+smoothing reservoirs with nonprincipal squared
+Fourier norms \(e_j\) give
+\(\max_x|P U_J(x)-1|\le\prod_{j\in J}\sqrt{e_j}\)
+by inversion and Hölder. An anchor Fourier factor
+only decreases the bound. Here
+\(e_j=P\sum_b\lambda_j(b)^2-1\), which is exact from
+the coarse masses. A bound \(\epsilon<1\) on this error
+gives \(\kappa_J\le(1+\epsilon)/(1-\epsilon)\).
+
+One can also keep all \(m\ge2\) reservoirs as mixers.
+Write \(K_i=P\sum_b\lambda_i(b)^2\) and suppose
+\(PW(x)\ge\omega>0\). Counting-measure Young gives
+\(\|V_t\|_\infty\le\prod_i\|g_{i,t}\|_{m/(m-1)}\).
+Interpolate each factor between \(\ell^1\) and
+\(\ell^2\), using \(\|g_{i,t}\|_1=E_i(t)\) and
+\(\|g_{i,t}\|_2^2\le K_i/P\). This gives
+\[
+ P\|V_t\|_\infty
+        \le\prod_i E_i(t)^{1-2/m}K_i^{1/m}.
+\]
+Thus for even \(m\ge4\), Hölder across the high
+characters gives the sufficient bound
+\[
+  \omega^{-1/2}
+      \prod_i K_i^{1/(2m)}
+      \prod_i\left(\sum_{t\ne0}E_i(t)^{m/2-1}\right)^{1/m}<1 .
+\]
+This test uses the same marginal moments and a lower
+bound on the full coarse convolution. It can be
+evaluated alongside the bounds using smoothing subsets.
+
+**Proposition (Mixed alias contraction at a matching valuation shell).**
+Let \(q\) be a fair binary mask law on \(\mathbb Z/Q\mathbb Z\).
+For its squared-mass coarse weighting,
+\[
+  \widehat g_t(k)=\frac1{P C(n)}
+      \sum_{s\bmod P}\widehat q(t+M(s+k))
+                        \overline{\widehat q(t+Ms)} .
+\]
+Indeed, for two independent masks \(X,X'\), summing
+over \(s\) imposes \(X\equiv X'\pmod P\). The remaining
+phase at that event is
+\(e^{2\pi i(t(X-X')/Q+kX/P)}\).
+At \(k=0\) this gives \(E(t)\).
+
+There are two estimates on this mixed transform.
+Write \(D_j=B_j-B'_j\) for the signed bits of the
+two masks on the reservoir's sites. Given these bits,
+the sites where \(D_j=0\) retain independent common fair
+bits, while the other sites have fixed bits. Since
+\(2X=\sum_j w_j+\sum_{j:D_j=0}(2B_j-1)w_j\) modulo
+\(P\) on a coarse match, the high phase contributes
+only a fixed unit conditional on the signed bits.
+For an arbitrary subset \(I\) of sites, discard the
+factors of modulus at most one on the complement.
+Given the signed bits on \(I\), the complement's
+difference law has its maximum at zero by Fourier
+inversion, since all its Fourier coefficients are
+nonnegative. Averaging over the signed bits on \(I\)
+therefore proves
+\[
+ |\widehat g_t(k)|\le
+ \min\!\left(E(t),\
+   \frac{C_{\overline I}(n)}{C(n)}
+        \prod_{j\in I}\frac{1+|\cos(\pi k w_j/P)|}{2}\right).
+\]
+The absolute cosine is unaffected by the choice of
+\(2^{-1}\bmod P\), since \(p\) is odd. The first term
+uses \(g_t\ge0\). This estimate targets coarse variation
+in the fine numerator itself, without removing that
+reservoir's high contribution from the product.
+
+A relative bound without a collision-ratio loss holds
+when exactly one site \(w\) has minimum valuation \(e\)
+in the reservoir and \(k\) has order \(p^{e+1}\) in the
+coarse group. Split \(s\bmod P\) into cycles of length
+\(p\) generated by \(k\). All larger-valuation sites
+annihilate \(k\), so their absolute factors are constant
+on each cycle. For the remaining site let
+\(f(a)=|\cos(\theta+\pi a u/p)|\), where
+\(kw/P\equiv u/p\pmod1\), \(p\nmid u\). On the cycle,
+\[
+ \sum_a f(a)^2=p/2,\qquad
+ \sum_a(f(a)^2-f(a+1)^2)^2=(p/2)\sin^2(\pi u/p).
+\]
+Use \(|f(a)^2-f(a+1)^2|\le2|f(a)-f(a+1)|\) to get
+\[
+ \sum_a f(a)f(a+1)\le
+        \left(1-\tfrac18\sin^2(\pi u/p)\right)\sum_a f(a)^2.
+\]
+Taking absolute values in the alias sum and summing
+the cycles gives this same factor between
+\(|\widehat g_t(k)|\) and \(E(t)\), uniformly in \(t\)
+and in the boundary. This contracts the first coarse
+shell seen by that reservoir. At higher coarse
+conductors the other factorial factors vary along the
+cycle, and the bound no longer follows from a single
+valuation layer.
+
+**Proposition (Many common bits survive conditioning on a coarse collision).**
+For a fair binary mask law on \(L\) sites in an odd
+prime-power group, condition the pair of masks on
+\(X\equiv X'\pmod P\). Write \(T\) for the set of sites
+where their bits differ and \(C=C(n)\) for the original
+coarse collision probability. Then every specified \(T\)
+has conditional probability at most
+\[
+                        2^{-(L+|T|)/2}/\sqrt C
+                              \ \le\ 2^{-|T|/2}.
+\]
+Unconditionally the support \(T\) has probability
+\(2^{-L}\), and given \(T\) the signed bits on it are
+independent fair signs. Let \(z_T\) be the probability
+that their signed sum is zero modulo \(P\).
+The probability that two independent sign sums agree
+is the collision probability \(C_T\) of ordinary binary
+masks on \(T\), since their sign sums are obtained by
+doubling and translating those binary mask sums.
+Thus \(z_T^2\le C_T\). Keeping equal bits off \(T\)
+shows \(C\ge 2^{-(L-|T|)}C_T\), and keeping all bits
+equal gives \(C\ge 2^{-L}\). Combining these inequalities
+gives the claimed bound.
+
+For \(0<\alpha<1/2\), the probability that at most
+\(\alpha L\) sites agree is then at most
+\[
+ (L+1)2^{-\gamma_\alpha L},\qquad
+             \gamma_\alpha=(1-\alpha)/2-H_2(\alpha),
+\]
+where \(H_2\) is the binary entropy. In particular
+\(\gamma_\alpha>0\) at \(\alpha=0.08\).
+More concretely, fix a coarse character \(k\) and
+suppose only \(\theta L\) sites have
+\(|\cos(\pi k w_j/P)|>\rho\), with
+\(0\le\theta<\alpha\) and \(0<\rho<1\).
+Conditional on the signed bits, the common bits give
+the same cosine product as in the
+[mixed alias estimate](#target-conditioned-complementary-fourier-mixing).
+Splitting according to the number of agreement sites yields
+\[
+ |\widehat g_t(k)|\le (L+1)2^{-\gamma_\alpha L}
+                                      +\rho^{(\alpha-\theta)L}.
+\]
+This holds uniformly in the high character \(t\), and
+uses no bound on a ratio of coarse collision probabilities.
+It gives contraction for those coarse characters with the
+stated phase dispersion. Bounding the exceptional coarse
+characters for the actual factorial products remains open.
+
+A second consequence is useful when each site's phase
+has a known moment. Put \(\rho_j=|\cos(\pi k w_j/P)|\)
+and let \(u\ge1\). Jensen bounds the expected product
+of \(\rho_j\) on agreement sites by the \(u\)-th root of
+its \(u\)-th moment. The stated probability of a
+particular difference support then gives
+\[
+ |\widehat g_t(k)|\le
+ \left[\,\frac{2^{-L/2}}{\sqrt C}
+            \prod_j(\rho_j^u+2^{-1/2})\,\right]^{1/u}.
+\]
+The prefactor inside the brackets is at most one by
+the diagonal contribution to \(C\).
+The product comes from summing over all subsets \(T\),
+with \(\rho_j^u\) at a site outside \(T\) and
+\(2^{-1/2}\) at a site inside \(T\).
+
+The common-bit proof uses independent mask bits before
+any fixed anchor-class restriction. For restriction to
+\(b\equiv z\bmod K\), put \(q=P/K\) and
+\(a_z=\sum_{b\equiv z\bmod K}\lambda(b)>0\).
+The restricted coarse transform, after centering and
+normalizing, is
+\[
+ \widehat g_{t\mid z}(k)=
+     \frac{e^{-2\pi i k z/P}}{K a_z}
+       \sum_{\xi\bmod K}e^{-2\pi i\xi z/K}
+                                     \widehat g_t(k+\xi q).
+\]
+This follows by Fourier expansion of the anchor-class
+indicator. It allows restriction after a bound on the
+original mixed spectrum. Independence of the common
+bits need not persist inside a fixed anchor class.
+
+**Proposition (Phase dispersion on growing coarse conductor shells).**
+Let a fair binary reservoir have \(L\) weights of
+valuation at most \(D\), with at most \(L_0\) weights
+of any one valuation. At coarse characters of order
+\(p^\ell\), \(\ell>D\), choose the numerator \(a\)
+uniformly among primitive residues modulo \(p^\ell\).
+For \(0<\eta<1/2\) put
+\[
+ \mu=\frac{\lfloor 2\eta p\rfloor+1}{p-1},\qquad
+ Y=\#\{j:\|a w_j/p^\ell\|\le\eta\}.
+\]
+For \(s>0\),
+\[
+ \Pr(Y\ge\theta L)
+       \le \bigl(e^{-s\theta}(1-\mu+\mu e^s)\bigr)^{L/L_0}
+                    \quad(\mu<\theta<1).
+\]
+Here \(\|x\|\) is distance to the nearest integer.
+
+Expose the base-\(p\) digits of \(a\) from low to high.
+At a site of valuation \(e\), its phase only uses
+digits through \(\ell-e-1\). Given the earlier
+digits, the newly exposed digit moves that phase
+over a translated uniform \(p\)-point grid because
+the normalized weight is a unit. The number of
+points in the near-integer arc is at most
+\(\lfloor2\eta p\rfloor+1\). At the first digit the
+primitive restriction leaves \(p-1\) equally likely
+choices, which explains the common bound \(\mu\).
+For a layer with \(b\le L_0\) sites, its count \(Z\)
+satisfies \(0\le Z\le b\) and conditional mean at most
+\(\mu b\). Convexity on that interval bounds the
+conditional exponential moment of \(Z/L_0\) by
+\(1-\mu+\mu e^{sb/L_0}\). This is at most
+\((1-\mu+\mu e^s)^{b/L_0}\) by concavity of
+\(x\mapsto x^{b/L_0}\). Successive layers use distinct
+new digits, so multiplication of the conditional
+bounds and Markov's inequality give the result.
+The argument also works after fixing any lower
+primitive prefix short enough to precede every
+valuation layer's newly exposed digit.
+
+For the actual factorial windows \(W\le p^r\) at
+\(p^r\mid N\), the valuations of the normalized
+weights are at most \(D=J_p(W-1)\) and each
+valuation occurs at most \(p\) times. Indeed the
+valuations of the relative factors equal their
+specialized values, and at least one of any \(p\)
+successive factors is divisible by \(p\).
+For \(p=257\), take
+\(\eta=1/200\), \(\theta=7/100\), and \(s=\log 4\).
+The fraction of exceptions on each coarse shell
+\(\ell>D\) is at most \(e^{-L/(20L_0)}\):
+use \(\mu=3/256\), \(\log(1+3\mu)\le3\mu\) and
+\(\log 4>4/3\).
+For every other character the common-bit estimate with
+\(\alpha=2/25\) and \(\rho=\cos(\pi/200)\) gives,
+for \(L\ge1024\),
+\[
+                      |\widehat g_t(k)|\le 2 e^{-10^{-6}L}
+                           \qquad\text{for all high }t.
+\]
+For these constants \(H_2(2/25)<21/50\) by direct
+comparison of the defining rational powers.
+Thus \(\gamma_\alpha>1/25\) and the first term
+is at most \(2^{-L/50}\) for \(L\ge1024\).
+For the second, \(\cos x\le e^{-x^2/2}\).
+
+The same digit argument gives a stronger bound on
+shells \(\ell>D+1\) at 257. Every layer then uses a
+noninitial digit, so each site's conditional mean of
+\(\rho_j^{20}\) equals
+\(\mu_{20}=\binom{20}{10}/2^{20}\) exactly. This is
+the constant term of \(\cos^{20}\) on the \(257\)-point
+grid. Its other Fourier degrees are smaller than 257.
+Apply the same conditional moment argument to the
+sum of \(\rho_j^{20}\) in each layer. With
+\(s=\log(6/5)\), the fraction of characters with mean
+above \(1/5\) is at most \(e^{-\gamma L/L_0}\), where
+\(\gamma=\tfrac15\log(6/5)-\log(1+\mu_{20}/5)>0\);
+the strict inequality follows by taking fifth powers.
+For all other characters, the common-bit moment
+bound and AM–GM give
+\[
+ |\widehat g_t(k)|\le
+         (2^{-1/2}+1/5)^{L/20}< e^{-0.0048 L}
+                               \qquad\text{for all high }t .
+\]
+This estimate has no minimum-size requirement on \(L\).
+The exponent follows, for example, by using
+\(\log(1-x)\le-x-x^2/2\) at
+\(x=1-2^{-1/2}-1/5\).
+
+This controls exponentially many actual growing-conductor
+characters in relative measure uniformly at the boundary.
+An individual shell can still contain exponentially many
+exceptions in absolute count. At large \(\ell\) the
+first \(\ell-D-1\) frequency digits are free in the proof.
+For example, the surrogate \(w_j=p^{e_j}\) with the
+same valuations has all phases in the near-integer arc
+whenever the primitive numerator satisfies
+\(0<a\le\eta p^{\ell-D}\). This gives
+\(\Omega_{p,\eta}(p^{\ell-D})\) exceptions as
+\(\ell-D\) grows. A sufficiently strong weighted estimate
+must use information beyond these valuation offsets.
+The subset-sum lower bound in [Griggs, Corollary 2](https://arxiv.org/pdf/math/9304211)
+assumes at least \(q-1\) reduced-residue weights modulo
+\(q\). In the growing shells here the modulus is exponential
+in the window length.
+
+**Proposition (Exact complementary Fourier calibrations at 101 and 257).**
+The
+[conditional checker](verify_erdos404_complementary_fourier.py)
+bounds the Fourier error using rational moments and
+rounds each positive root upwards on a \(10^{-12}\)
+grid by integer comparison. At coarse order at most
+257 it uses exact cyclic convolution of the squared
+coarse masses. At larger orders it uses the squared
+coarse Fourier norms to bound the smoothing ratios.
+The checker searches the smoothing subset separately
+on each high conductor. The whole-group bound uses
+one smoothing subset at a given boundary.
+
+The one-layer checks at 101 use the original alternating
+allocations and \(w_j=\prod_{k=1}^j(k-p)\bmod p^3\).
+The [counts exporter](verify_erdos404_conditional_averaging.cpp)
+is shared with the collision replay. Its companion
+[histogram checker](verify_erdos404_fourier_histograms.cpp)
+uses direct pairs for sparse rows and exact packed
+integer multiplication for dense rows. The packing
+base \(2^{64}\) exceeds the square of the number of
+masks in each row. Folding the product coefficients
+gives cyclic autocorrelations.
+
+For the full two-layer allocations at 257, the same
+[affine partial-anchor checker](verify_erdos404_candidate_prime_two_layers.cpp)
+enumerates all masks in the zero anchor classes.
+At absolute coarse precision \(p^r\) there is one
+affine high digit. Accumulating pairs within each
+coarse label gives a table of high differences
+\(d_0+u d_1\bmod p\), including multiplicities.
+Each of the \(p\) evaluations gives the exact
+histogram used for the moment bounds. A separate
+literal parameter sample at \(r=5,u=1\) uses the
+earlier coarse cutoff \(p^4\) and two high digits.
+The sparse and dense truncated examples from the
+conditional-averaging comparison use two valuation
+layers at boundaries divisible by \(p^9\), evaluated
+only modulo \(p^4\) including their anchor cut.
+
+| Case | Coarse order after anchors | High order | Boundary scope | Whole-group error bound | Shell-adaptive error bound |
+|:---|---:|---:|:---|---:|---:|
+| 101, four \(19\)-site reservoirs | 101 | 10,201 | Depth three | 0.105326232447 | 0.104909366277 |
+| 101, sites \(18,18,19,19\) | 101 | 10,201 | Depth three | 0.159561955773 | 0.159240812692 |
+| 257, ten \(23\)-site reservoirs | 257 | 66,049 | Truncated | 0.152047235368 | 0.152014433597 |
+| 257, ten \(30\)-site reservoirs | 257 | 66,049 | Truncated | 0.000002430799 | 0.000002418748 |
+| 257, ten \(37\)-site reservoirs | 66,049 | 257 | All depth-four parameters | 0.000260615159 | 0.000260615159 |
+| 257, ten \(45\)-site reservoirs | 66,049 | 257 | All depth-five parameters | 0.000264127349 | 0.000264127349 |
+| 257, ten \(45\)-site reservoirs | 257 | 66,049 | Depth five at \(u=1\) | 0.000000135989 | 0.000000135985 |
+
+The decimals round exact rational upper bounds for display.
+The sparse truncated split passes even though the
+sum of all ten maximum individual fibre sizes is only
+1,582. The density criterion cannot certify that split.
+Its largest normalized collision excess is over 910.
+The direct frequency-adaptive sums at 101 are about
+0.003079324 and 0.005712813, from an optional
+floating-point diagnostic. The coverage certificates
+use only the exact moment bounds. With all reservoirs
+in the Young bound, the sparse 257 run gives an exact
+upper bound below 0.013501. The same test does not
+pass for the four-reservoir layouts at 101.
+
+Use GCC 13.3.0, libgmp 6.3.0 and Python 3.12.3.
+The optional FFT diagnostic uses NumPy 1.26.4.
+
+~~~sh
+src=research/factorial
+g++ -std=c++20 -O3 -Wall -Wextra "$src/verify_erdos404_conditional_averaging.cpp" \
+  -o .scratch/verify_erdos404_conditional_averaging
+g++ -std=c++20 -O3 -Wall -Wextra "$src/verify_erdos404_fourier_histograms.cpp" \
+  -lgmpxx -lgmp -o .scratch/verify_erdos404_fourier_histograms
+g++ -std=c++20 -O3 -march=native -Wall -Wextra "$src/verify_erdos404_candidate_prime_two_layers.cpp" \
+  -o .scratch/verify_erdos404_candidate_prime_two_layers
+for case in 101-one 101-short 257-affine-4 257-affine-5; do
+  python3 "$src/verify_erdos404_complementary_fourier.py" "$case" --require
+done
+for case in 257-two-sparse 257-two-anchor 257-affine-5-sample; do
+  python3 "$src/verify_erdos404_complementary_fourier.py" "$case" --mixers 6 --require
+done
+~~~
+
+## Resource bounds and other calibrations
+
 **Proposition (Nominal reservation allowances for many reservoirs).**
 Take an aligned width above \((p-1)^2(r-O(1))/p\)
 and at most \((p-1)r\), so \(D\le r\). Reserving \(k\)
@@ -1597,6 +2071,138 @@ selecting the residue \(-1\) and adding \(1!\), it gives
   f(1,257)\ge J_{257}(257^{11})-1
           =1{,}261{,}898{,}404{,}749{,}972{,}064{,}253{,}706.
 \]
+
+**Theorem (Uniform depth-eleven lifting in three factorial layers at 257).**
+For \(p=257\) and every positive \(N\) divisible by
+\(p^{11}\), the 771-term window covers modulo
+\(p^{13}\) in units of \((N-771)!\).
+The trailing 514 terms reuse the uniform
+depth-nine cover modulo \(p^{10}\) in their own
+normalization. The embedding multiplier \(F_p(N)\)
+has valuation one since its only \(p\)-multiple
+factor is \(N-2p\). One ordinary anchor set in the
+first layer covers modulo \(p\). Together they
+supply any residue modulo \(p^{11}\).
+
+The remaining first-layer sites give masks whose
+constants \(a_I=P_I(0)\) vanish modulo \(p^{11}\).
+Since the evaluation at \(N=p^{11}u\) is affine
+modulo \(p^{13}\), the high catalogue is
+\[
+           a_I/p^{11}+u P_I'(0)\pmod{p^2}.
+\]
+The [interval-join generator](generate_erdos404_prime257_width771_catalogue.cpp)
+finds 2,008,871 masks. The
+[direct arithmetic replay](verify_erdos404_prime257_width771_catalogue.cpp)
+evaluates products at \(0\) and \(p^{11}\), checks
+that the early masks avoid the anchors and that
+their constants preserve the cut, and obtains
+2,008,376 distinct affine points. For \(u=u_0+p u_1\)
+it buckets by the constant low evaluated digit
+and by the slope modulo \(p\). It rotates the
+high-digit support in each bucket and verifies
+all 4,362,470,401 parameter–target pairs, including
+the class \(u=0\). The early masks and the suffix
+occupy disjoint sites.
+
+Use GCC 13.3.0 with OpenMP. The deterministic
+generated file is about 127 MiB and has SHA-256
+730a26cd6490275de21b17b6d8cff330f07b347ef79baa9768e48c53ac13be46.
+Generation took about 3 minutes 17 seconds and
+18 GiB of peak memory in the recorded run.
+
+~~~sh
+src=research/factorial
+for action in generate verify; do
+  g++ -std=c++20 -O3 -march=native -Wall -Wextra -fopenmp \
+    "$src/${action}_erdos404_prime257_width771_catalogue.cpp" \
+    -o ".scratch/${action}_erdos404_prime257_width771_catalogue"
+done
+.scratch/generate_erdos404_prime257_width771_catalogue > .scratch/p257_width771_interval_masks.txt
+.scratch/verify_erdos404_prime257_width771_catalogue < .scratch/p257_width771_interval_masks.txt
+~~~
+
+Together with the previous smaller jumps and the
+partial depth-eleven cover at the first depth-twelve
+boundary, this gives
+\[
+                    f(1,257)\ge J_{257}(257^{12})-1
+                      =324{,}307{,}890{,}020{,}742{,}820{,}513{,}202{,}699 .
+\]
+
+**Proposition (Depth-twelve lifting at the first prime-257 boundaries).**
+In the same 771-term window, the depth-eight suffix
+and two ordinary anchor sets cover modulo \(p^{10}\).
+The suffix multiplier \(F_{2p}(N)\) has valuation two
+and the anchors cover modulo \(p^2\). Use the
+depth-eleven early masks and the depth-ten upper menu
+from the 514-term construction on disjoint sites.
+
+At \(N=p^{12}u\), the early masks preserve the
+cutoff \(p^{11}\) and have upper values
+\(A+p u B\bmod p^3\), where \(A=a_I/p^{11}\).
+The embedded middle masks preserve \(p^{10}\)
+and their derivatives are zero modulo \(p^2\).
+Their contributions are therefore static modulo
+\(p^{14}\). The
+[CPU checker](verify_erdos404_prime257_width771_depth12.cpp)
+checks both guards by direct evaluations at \(0\)
+and \(p^{12}\). It checks the anchor cover and
+disjointness as well. If the required residue above
+\(p^{10}\) has low digit \(z\), only middle shifts
+with low digit \(z\) can be used. Their quotients
+and the evaluated early values must sum to the
+entire group of order \(p^3\). The replay unions
+bitset shifts and checks the remaining holes.
+
+The exact replay passes all parameter classes
+\(0\le u\le257\) with 2,008,870 distinct early
+points and 66,049 distinct middle points.
+It includes every positive depth-twelve boundary
+before \(N=p^{13}\). At \(N=p^{13}\) the same
+verified parameter \(u=p\) gives the truncation
+one digit below \(J_p(N)\). Hence
+\[
+  f(1,257)\ge J_{257}(257^{13})-1
+               =83{,}347{,}127{,}735{,}330{,}904{,}871{,}893{,}093{,}900.
+\]
+Full uniformity at depth twelve requires the remaining
+effective parameter classes modulo \(p^2\).
+
+The replay covers 1,125,517,363,458 parameter–target
+pairs. Use the generated early input above and the
+retained compressed middle masks.
+
+~~~sh
+src=research/factorial
+g++ -std=c++20 -O3 -march=native -Wall -Wextra -fopenmp \
+  "$src/verify_erdos404_prime257_width771_depth12.cpp" \
+  -o .scratch/verify_erdos404_prime257_width771_depth12
+xz -dc "$src/erdos404_prime257_width514_depth10_masks.txt.xz" \
+  > .scratch/p257_width514_depth10_masks.txt
+.scratch/verify_erdos404_prime257_width771_depth12 \
+  .scratch/p257_width771_interval_masks.txt .scratch/p257_width514_depth10_masks.txt 0 258
+~~~
+
+The same [GPU replay](verify_erdos404_prime257_width771_depth12_gpu.py)
+uses the verified affine point dump and an
+[integer CUDA kernel](verify_erdos404_prime257_width771_depth12.cu).
+On a 5080 with driver 617.42 and NVRTC 12.9 it
+also passes the initial parameter range. As a
+negative control, keeping only the first 32,896
+middle masks makes both CPU and GPU find 1,158
+holes at \(u=73\), and 1,154 at \(u=66048\).
+The full point dump has SHA-256
+b6e764030943c39c24240ea16fc19eda3f4e4ccb6e95aef8d0f638aa4ff7cfe1.
+
+~~~sh
+.scratch/verify_erdos404_prime257_width771_depth12 \
+  .scratch/p257_width771_interval_masks.txt .scratch/p257_width514_depth10_masks.txt \
+  --dump > .scratch/p257_width771_points.bin
+python3 research/factorial/verify_erdos404_prime257_width771_depth12_gpu.py \
+  .scratch/p257_width771_points.bin 0 258 \
+  --nvrtc "$nvrtc_library" --architecture sm_120
+~~~
 
 ## What the local recurrence must control
 
@@ -2771,4 +3377,98 @@ at most 35 projected holes has yet to be constructed.
 ~~~sh
 python3 -O research/factorial/verify_erdos404_prime41_size13_early_menus.py \
   --alternatives research/factorial/erdos404_prime41_size13_early_alternatives.txt.xz
+~~~
+
+**Proposition (Eight uniform depth-thirteen fibres and a 533-class repair criterion).**
+Write \(p=41\). The three-mask palette above has low
+projected shifts \(T=\{0,38,27\}\) modulo \(p\).
+The fixed row set
+\[
+ R=\{0,1,4,7,8,9,15,16,17,23,24,25,32,33,40\}
+\]
+satisfies \(R+T=\mathbb F_p\). Its full preimage in
+\(\mathbb Z/p^2\mathbb Z\) gives 615 sufficient
+projected primary classes. The variable part of the
+third shift does not affect the sum with a full row.
+For each such class the primary checker would require
+all 41 finer classes modulo \(p^3\).
+
+In fact 615 is optimal for a fixed projected primary
+support with the original three moves. The
+[checker](verify_erdos404_prime41_size13_early_menus.py)
+uses an exact circular dynamic program to minimize
+the size of a row cover. Multiplying \(T-27\) by 15
+normalizes the three low offsets to \(0,1,5\).
+For a bit string of row memberships, every output
+needs a bit at its own position or one or five steps
+back. Enumerate the initial five bits, append bits
+subject to this constraint, and require the final
+five-bit state to equal the initial state.
+This gives minimum 15.
+
+For an arbitrary fixed projected support let \(S_x\)
+be its high-digit set in low row \(x\), and let \(F\)
+be its full rows. For a uniform cover in output row
+\(x\), either \(S_{x-27}\) is full or the shifts
+0 and 120 alone fill the row. Otherwise a digit
+missing after both fixed shifts can be made missing
+from the third by varying its high translation
+\(9u\). If \(F\) is empty, the inequalities
+\(|S_x|+|S_{x-38}|\ge41\) give total size at least 841.
+If \(F\) is nonempty, delete constraints already
+satisfied by \(F\). The remaining edges
+\(\{x,x-38\}\) form a proper subgraph of a 41-cycle
+on nonfull rows, hence disjoint paths. A path on \(v\)
+vertices has a matching and a vertex cover of size
+\(\lfloor v/2\rfloor\). The matched edge constraints
+give total size at least \(41\lfloor v/2\rfloor\).
+Replacing its partial rows by the full vertex-cover
+rows therefore costs no more and satisfies every
+edge. This produces a full-row cover, which needs
+at least 15 rows as checked above.
+
+The [adaptive signed packet](erdos404_prime41_size13_adaptive_switches.txt)
+has 237 alternatives on the same early sites. Each
+selected pair is sign-compatible with both fixed
+switches and avoids all anchors. At a given \(u\),
+use the union of the three negative supports as
+the common reference. Executing at most one switch
+gives four legal mask alternatives in the same class
+modulo \(p^{19}\) when the selected fourth pair
+preserves the cut at that \(u\).
+The checker evaluates the adaptive affine coefficients
+modulo \(p^{20}\). Their differences are divisible by
+\(p^{18}\) for all parameters, so divisibility by
+\(p^{19}\) and the next digit depend only on the
+1,681 classes modulo \(p^2\). There are
+two conclusions.
+
+- For the two certified late projected fibres 0 and 1,
+  at every \(u\) there is a fourth move whose low
+  shift gives eight distinct projected classes after
+  adding the palette. Thus eight complete fibres
+  occur uniformly in the 574-term window.
+- For the fixed row set
+  \(\{0,1,4,5,8,9,13,17,21,25,29,33,37\}\),
+  there is a compatible fourth move at each \(u\)
+  which fills the missing low rows. The complete
+  preimage of this row set gives 533 sufficient
+  projected classes for uniform depth thirteen.
+  This is a conditional repair criterion. Of these
+  533 classes the late archive has certified the
+  individual projected classes 0 and 1, leaving 531
+  in this allocation.
+
+The move chosen for the two conclusions can differ.
+The archive uses signed joins with constant guard 18
+and derivative guard 5 from two deterministic seeds,
+then retains pairs meeting the needed parameter
+classes. The signed packet suffices for the exact
+replay without the search.
+
+~~~sh
+src=research/factorial
+python3 -O "$src/verify_erdos404_prime41_size13_early_menus.py" \
+  --adaptive "$src/erdos404_prime41_size13_adaptive_switches.txt" \
+  --alternatives "$src/erdos404_prime41_size13_early_alternatives.txt.xz"
 ~~~

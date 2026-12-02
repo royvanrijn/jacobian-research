@@ -4,7 +4,7 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2080 cited resources; 627 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2081 cited resources; 627 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
@@ -1530,6 +1530,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [On the distribution of M-tuples of B-numbers](https://doi.org/10.2298/PIM0591071N) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-CONNORS-KEATING-FIXED-PATTERNS, EXT-NOWAK-GAUSSIAN-TRIPLE-SIEVE |
 | [On the distribution of modular square roots of primes](https://doi.org/10.1007/s00209-024-03436-5) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-FIFTH-PRIME-OCCUPANCY-REDUCTION, GAP-ARITH-ABC-FIFTH-PRIME-OCCUPANCY-SAVING |
 | [On the distribution of rational points on ramified covers of abelian varieties](https://doi.org/10.1112/S0010437X22007746) | paper | source_read | [arithmetic/sources/cdjlz-2022-ramified-covers.pdf](arithmetic/sources/cdjlz-2022-ramified-covers.pdf) :: Section6.2 equation(13), Theorem6.9 and Remark6.10 printedpp2142-2145/PDF35-38; [arithmetic/sources/cdjlz-2022-ramified-covers.json](arithmetic/sources/cdjlz-2022-ramified-covers.json) :: Exact primary version, hash and directly read theorem locators | 6 uses; EXT-ABELIAN-NONDEGENERATE-KUMMER-INDEX, EXT-KUMMER-FROBENIUS-PRIMARY-REDUCTION |
+| [On the distribution of sums of residues](https://arxiv.org/abs/math/9304211) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACT-ERDOS404-GROWING-SHELL-PHASE-DISPERSION |
 | [On the division fields of an elliptic curve and an effective bound to the hypotheses of the local-global divisibility](https://arxiv.org/abs/2001.03429v3) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-LEGENDRE-CYCLIC-ISOGENY-DISCRIMINANT-ALL-LEVELS, ARITH-ABC-LEGENDRE-PROJECTIVE-DISCRIMINANT-UNIFORM-LEVEL |
 | [On the equality of periods of Kontsevich--Zagier](https://doi.org/10.5802/jtnb.1204) | paper | citation_only | not retained; citation/application boundary recorded | 2 uses;  |
 | [On the equation a^p+2^α b^p+c^p=0](https://arxiv.org/pdf/math/9508208) | paper | source_read | [arithmetic/sources/ribet-power-two-fermat-math-9508208.pdf](arithmetic/sources/ribet-power-two-fermat-math-9508208.pdf) :: Introduction and Theorem 3 | 1 uses; ARITH-ABC-FIFTH-HERON-TANGENT-RATIONAL-FACTOR-DEGREES, EXT-ARITH-RIBET-FERMAT-AND-POWER-TWO-EXPONENT-FIVE |

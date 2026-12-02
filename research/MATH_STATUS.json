@@ -52298,7 +52298,7 @@
           "source": "factorial/image-rigidity/SFC_TRIANGLE_OVERLAP_MOMENTS.md"
         },
         {
-          "question": "Do there exist a prime p and an infinite increasing sequence a_1<a_2<... of positive indices whose partial factorial sums have p-adic valuations tending to infinity? Equivalently, does f(a,p)=infinity hold for some positive a and prime p by compactness? The recorded p=5 and a=1 route is sufficient. The existence of many cancelling starts in Z_p, with a Hausdorff dimension lower bound, gives no individual positive-integer start. At prime 41, f(1,41)>=23127577557875340732 by the uniform depth-twelve construction. At prime 257, uniform local lifts through depth ten give f(1,257)>=1261898404749972064253706.",
+          "question": "Do there exist a prime p and an infinite increasing sequence a_1<a_2<... of positive indices whose partial factorial sums have p-adic valuations tending to infinity? Equivalently, does f(a,p)=infinity hold for some positive a and prime p by compactness? The recorded p=5 and a=1 route is sufficient. The existence of many cancelling starts in Z_p, with a Hausdorff dimension lower bound, gives no individual positive-integer start. At prime 41, f(1,41)>=23127577557875340732 by the uniform depth-twelve construction. At prime 257, the verified initial depth-twelve range gives f(1,257)>=83347127735330904871893093900.",
           "source": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
           "kind": "mathematical",
           "node": "GAP-FACT-ERDOS404-ANY-PRIME-INFINITE-SEQUENCE"
@@ -52385,7 +52385,7 @@
           "node": "GAP-FACT-ERDOS404-LARGER-PRIME-MANY-RESERVOIRS",
           "kind": "mathematical",
           "source": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-          "question": "At some fixed p in {101,257}, prove compatible coarse flattening and fine conditional collision or support bounds at every sufficiently large actual boundary and supply the finite bridge. Uniform local certificates currently cover depths through six at 101 and ten at 257."
+          "question": "At some fixed p in {101,257}, prove compatible coarse and fine complementary Fourier or support bounds at every sufficiently large actual boundary and supply the finite bridge. At 257 the first eleven depths hold uniformly and the checked depth-twelve range reaches the first depth-thirteen boundary."
         }
       ],
       "scope_notes": [
@@ -308300,7 +308300,7 @@
         "topic": "factorial",
         "origin": "internal",
         "dependency_coverage": "partial",
-        "scope": "Do there exist a prime p and an infinite increasing sequence a_1<a_2<... of positive indices whose partial factorial sums have p-adic valuations tending to infinity? Equivalently, does f(a,p)=infinity hold for some positive a and prime p by compactness? The recorded p=5 and a=1 route is sufficient. The existence of many cancelling starts in Z_p, with a Hausdorff dimension lower bound, gives no individual positive-integer start. At prime 41, f(1,41)>=23127577557875340732 by the uniform depth-twelve construction. At prime 257, uniform local lifts through depth ten give f(1,257)>=1261898404749972064253706.",
+        "scope": "Do there exist a prime p and an infinite increasing sequence a_1<a_2<... of positive indices whose partial factorial sums have p-adic valuations tending to infinity? Equivalently, does f(a,p)=infinity hold for some positive a and prime p by compactness? The recorded p=5 and a=1 route is sufficient. The existence of many cancelling starts in Z_p, with a Hausdorff dimension lower bound, gives no individual positive-integer start. At prime 41, f(1,41)>=23127577557875340732 by the uniform depth-twelve construction. At prime 257, the verified initial depth-twelve range gives f(1,257)>=83347127735330904871893093900.",
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
@@ -308319,18 +308319,28 @@
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Prime-41 precision at the first thirteen-digit jump)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Theorem (Uniform eight-digit one-layer lifts at 257)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Theorem (Uniform ten-digit lifts in two factorial layers at 257)."
+          },
+          {
+            "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
+            "locator": "Theorem (Uniform depth-eleven lifting in three factorial layers at 257)."
+          },
+          {
+            "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
+            "locator": "Proposition (Depth-twelve lifting at the first prime-257 boundaries)."
           }
         ],
         "next_action": "Find an all-precision cancellation at any fixed prime and positive starting index. The periodic alphabet estimates bound the density of finite-precision witnesses from below, leaving a fixed positive integer identity to be proved."
@@ -317129,7 +317139,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Two dense primary fibres with permanent correction)."
           }
         ],
@@ -317150,7 +317160,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Linear windows for two primary reservoirs)."
           },
           {
@@ -317176,7 +317186,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (A split-independent obstruction for truncated factorial units)."
           }
         ],
@@ -317197,7 +317207,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Layerwise collision attribution and nonmonotone relative energy)."
           }
         ],
@@ -317218,7 +317228,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Compatible boundary classes for the two collision ratios)."
           }
         ],
@@ -317239,7 +317249,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Contracting derivative selections in an affine catalogue)."
           }
         ],
@@ -317260,7 +317270,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (An asymmetric pair of dense primary fibres at depth twelve)."
           },
           {
@@ -317316,7 +317326,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Permanent depth-twelve lifts on two boundary progressions)."
           },
           {
@@ -317367,7 +317377,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (A signed-support test for a random disjoint split)."
           }
         ],
@@ -317388,7 +317398,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Averaged Fourier tests for paired splits)."
           }
         ],
@@ -317409,7 +317419,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (A balanced split certified by the averaged shell test)."
           },
           {
@@ -317435,7 +317445,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Slower linear widths leave parameter-independent prefixes)."
           },
           {
@@ -317461,7 +317471,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (A parameter-dependent affine digit tree)."
           },
           {
@@ -317487,7 +317497,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Digit-tree calibration of sampled W451 affine catalogues)."
           },
           {
@@ -317538,7 +317548,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (A quadratic test for a uniform binary switch)."
           }
         ],
@@ -317559,7 +317569,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (A uniform early switch must change at least seven sites)."
           },
           {
@@ -317585,7 +317595,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Two-digit permanent lifts in the 451-term window)."
           },
           {
@@ -317636,7 +317646,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Truncated recurrences do not control the final conductor shells)."
           },
           {
@@ -317677,7 +317687,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Parameter precision is local to the valuation layer)."
           }
         ],
@@ -317698,7 +317708,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (A common guard confines boundary dependence to one digit)."
           }
         ],
@@ -317719,7 +317729,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Incidence and blocking bounds for a row)."
           },
           {
@@ -317745,7 +317755,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Measured narrow-window affine searches)."
           },
           {
@@ -317806,12 +317816,12 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Fixed top-digit switches in the 287- and 328-term windows)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (An adaptive top-digit switch in the 287-term window)."
           },
           {
@@ -317842,7 +317852,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (A top-digit switch removes adjacent-hole pairs)."
           }
         ],
@@ -317863,7 +317873,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Coarse coverage with disjoint high-digit completion)."
           }
         ],
@@ -317884,7 +317894,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Scalar bit capacity for three reservoirs)."
           },
           {
@@ -317920,7 +317930,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Coarse sections force a first high-digit change)."
           }
         ],
@@ -317941,7 +317951,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Late sites are fixed on each coarse boundary progression)."
           },
           {
@@ -317972,7 +317982,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (High-digit switches require dispersed and growing support)."
           },
           {
@@ -317998,7 +318008,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Uniform early projected switches in the 533-term window)."
           },
           {
@@ -318034,7 +318044,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Exact coarse and high split tests at primes 41, 101 and 257)."
           },
           {
@@ -318060,7 +318070,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Uniform six-digit one-layer lifts at 101 and 257)."
           },
           {
@@ -318096,7 +318106,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Theorem (Uniform twelve-digit lift at prime 41)."
           },
           {
@@ -318162,7 +318172,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Prime-41 precision at the first thirteen-digit jump)."
           },
           {
@@ -318188,7 +318198,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Sharp density and quotient tests for many reservoirs)."
           }
         ],
@@ -318209,7 +318219,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Many-reservoir Fourier completion by conductor)."
           }
         ],
@@ -318230,7 +318240,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Collision control of the projected good classes)."
           }
         ],
@@ -318251,7 +318261,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Good labels within an anchor class)."
           }
         ],
@@ -318272,7 +318282,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Nominal reservation allowances for many reservoirs)."
           }
         ],
@@ -318293,7 +318303,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Many-reservoir tests through two valuation layers)."
           },
           {
@@ -318303,7 +318313,7 @@
           },
           {
             "path": "factorial/verify_erdos404_candidate_prime_two_layers.cpp",
-            "sha256": "9bf2b0888f8f0cefe03dd007c4acabb3c4f073eba4f832d9c667f966a66e13fe",
+            "sha256": "b599719dd3772d9da5815b36790a68651ab841f741798a247085741653839aea",
             "locator": "Exact two-layer coarse covers and uniform high support"
           },
           {
@@ -318329,7 +318339,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Theorem (Uniform eight-digit one-layer lifts at 257)."
           },
           {
@@ -318385,7 +318395,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Regenerated late archives fill two projected fibres at depth thirteen)."
           },
           {
@@ -318446,7 +318456,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Target-conditioned collision criterion)."
           }
         ],
@@ -318467,7 +318477,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Leave-one-out and final-shell bounds for conditional averaging)."
           }
         ],
@@ -318488,7 +318498,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Sublinear number of individually boundary-independent coarse weights)."
           }
         ],
@@ -318509,7 +318519,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Joint choice of anchor classes by averaged Fourier errors)."
           }
         ],
@@ -318530,12 +318540,12 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Exact conditional-averaging calibrations)."
           },
           {
             "path": "factorial/verify_erdos404_conditional_averaging.cpp",
-            "sha256": "4c1892035c1819d39d32505568e49e5df3217772f1acee4584d87d5d0ab27874",
+            "sha256": "1a1132abda4c4182d00a96bea9c1060ef399d95caf8854abdf4a151a3fda4749",
             "locator": "Exact deterministic factorial mask counts"
           },
           {
@@ -318561,12 +318571,12 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Uniform two-layer calibration with a partial coarse prefix at 101)."
           },
           {
             "path": "factorial/verify_erdos404_candidate_prime_two_layers.cpp",
-            "sha256": "9bf2b0888f8f0cefe03dd007c4acabb3c4f073eba4f832d9c667f966a66e13fe",
+            "sha256": "b599719dd3772d9da5815b36790a68651ab841f741798a247085741653839aea",
             "locator": "Full affine boundary and conditional support replay with --anchor-good"
           },
           {
@@ -318592,12 +318602,12 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Uniform target averaging above partial anchors at 257)."
           },
           {
             "path": "factorial/verify_erdos404_candidate_prime_two_layers.cpp",
-            "sha256": "9bf2b0888f8f0cefe03dd007c4acabb3c4f073eba4f832d9c667f966a66e13fe",
+            "sha256": "b599719dd3772d9da5815b36790a68651ab841f741798a247085741653839aea",
             "locator": "Full affine boundary and squared-mass collision replay with --anchor-surplus"
           },
           {
@@ -318623,7 +318633,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Theorem (Uniform ten-digit lifts in two factorial layers at 257)."
           },
           {
@@ -318689,7 +318699,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Six complete projected fibres at prime-41 depth thirteen)."
           },
           {
@@ -318714,8 +318724,317 @@
           },
           {
             "path": "factorial/verify_erdos404_prime41_size13_early_menus.py",
-            "sha256": "fd0c97cb83f87827a7226d876058f4ad17bb1d818a67811b8f36083704e3f7ed",
+            "sha256": "519fdd61882d46d8b94115160c4bfe65b74e6a27f943ef4096c0cd71405c2c4f",
             "locator": "Direct arithmetic check of the disjoint early menus and every affine boundary class"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-TARGET-COMPLEMENTARY-FOURIER",
+        "title": "Complementary Fourier mixing at a prescribed coarse target",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "Condition the product of coarse mask laws on the prescribed target. The sum of square roots of conditioned product energies below one suffices for complete high coverage. Different smoothing subsets may bound different high characters.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
+            "locator": "Proposition (Complementary high frequencies at a prescribed coarse target)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-TARGET-COMPLEMENTARY-SHELL-MOMENTS",
+        "title": "Exact shell moments and smoothing bounds for complementary Fourier mixing",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "High-difference histograms give exact moments on each conductor. Hölder, with interpolation for odd mixer counts, gives shell bounds. Coarse norms bound smoothing ratios. An all-reservoir Young bound uses the same marginal moments and a lower bound for the full coarse convolution.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
+            "locator": "Proposition (Exact shell moments for complementary Fourier mixing)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-TARGET-MIXED-ALIAS-MATCHING-SHELL",
+        "title": "Mixed alias contraction at the first occupied coarse shell",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "An exact shifted alias autocorrelation describes the mixed spectrum. Common bits bound its coarse variation. For a unique minimum-valuation weight e the absolute mixed amplitude contracts relative to the principal coarse amplitude on order p^(e+1), uniformly over all fine characters.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
+            "locator": "Proposition (Mixed alias contraction at a matching valuation shell)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-COARSE-COLLISION-COMMON-BITS",
+        "title": "Common fair bits survive a coarse collision",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "A signed-support estimate bounds the probability of too few agreement sites and gives a moment bound on all mixed Fourier amplitudes. An anchor restriction is an additional exact alias sum.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
+            "locator": "Proposition (Many common bits survive conditioning on a coarse collision)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-GROWING-SHELL-PHASE-DISPERSION",
+        "title": "Uniform typical phase contraction on growing factorial conductor shells",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "Expose a different character digit for each valuation layer. At p=257 the mixed spectrum decays exponentially off an exponentially small fraction of every shell above the largest valuation, uniformly in the actual boundary and fine frequency. The absolute exceptional count can be exponential; control of its contribution is open.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
+            "locator": "Proposition (Phase dispersion on growing coarse conductor shells)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "CERT-FACT-ERDOS404-TARGET-COMPLEMENTARY-FOURIER-REPLAY",
+        "title": "Exact complementary Fourier calibrations in one and two factorial layers",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_computation",
+        "scope": "Packed histograms and exact rational comparisons certify the two prime-101 allocations, the truncated sparse and dense prime-257 allocations, and the full two-layer prime-257 allocation at all depth-four and depth-five parameters with one high digit. Two high digits also pass at depth five at parameter one. The sparse split passes despite an individual total support ceiling of 1582 below the high group order 66049.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
+            "locator": "Proposition (Exact complementary Fourier calibrations at 101 and 257)."
+          },
+          {
+            "path": "factorial/verify_erdos404_complementary_fourier.py",
+            "sha256": "299139c7431e1083970993ada9b1d2239191b651e4ad5a3f153526d7c772d088",
+            "locator": "Exact conductor moment and smoothing comparisons"
+          },
+          {
+            "path": "factorial/verify_erdos404_fourier_histograms.cpp",
+            "sha256": "94312c841df081363482872e7a0dfd878138561147ef5577d18fa76948888cd7",
+            "locator": "Packed exact high-difference histogram replay"
+          },
+          {
+            "path": "factorial/verify_erdos404_conditional_averaging.cpp",
+            "sha256": "1a1132abda4c4182d00a96bea9c1060ef399d95caf8854abdf4a151a3fda4749",
+            "locator": "Deterministic full counts for the reproduced allocations"
+          },
+          {
+            "path": "factorial/verify_erdos404_candidate_prime_two_layers.cpp",
+            "sha256": "b599719dd3772d9da5815b36790a68651ab841f741798a247085741653839aea",
+            "locator": "Full two-layer affine histogram replay"
+          },
+          {
+            "path": "factorial/erdos404_cyclic_subset_bits.hpp",
+            "sha256": "f0c878521b84c891ea8e1b464b41d5f5a23390ac3d843888b59eae25b5979de9",
+            "locator": "Exact bounded cyclic anchor-support arithmetic"
+          },
+          {
+            "path": "factorial/verify_erdos404_conditional_averaging.py",
+            "sha256": "78b51e16374aebbd6809ebba338917d48f8c15b8a2d8a13b8fb4e17a1310b7fb",
+            "locator": "Exact packed cyclic convolution of nonnegative integer vectors"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "CERT-FACT-ERDOS404-PRIME257-UNIFORM-ELEVEN",
+        "title": "Uniform depth eleven at prime 257",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_computation",
+        "scope": "A 771-term window uses the depth-nine suffix, ordinary anchors and a disjoint first-layer affine menu. The exact replay covers all 4362470401 parameter–target pairs, yielding f(1,257)>=324307890020742820513202699.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
+            "locator": "Theorem (Uniform depth-eleven lifting in three factorial layers at 257)."
+          },
+          {
+            "path": "factorial/generate_erdos404_prime257_width771_catalogue.cpp",
+            "sha256": "64339e1d1fefe895d5695a0419719ae5e6c98462e26ca87714ec9f59f62dbf95",
+            "locator": "Deterministic interval joins for the early affine masks"
+          },
+          {
+            "path": "factorial/verify_erdos404_prime257_width771_catalogue.cpp",
+            "sha256": "c47e0bf62e434bfc28faec6cfe85af2fcb44dfd6c750521950e7f6a7f45f9990",
+            "locator": "Direct factorial evaluation and all-parameter affine support replay"
+          },
+          {
+            "path": "factorial/verify_erdos404_prime257_width514_catalogue.py",
+            "sha256": "7adcc977fe99cf2cb626cc2a7528ce4911e1207464add3b440a87c0fc22cde4a",
+            "locator": "Direct replay of the disjoint depth-nine suffix menu"
+          },
+          {
+            "path": "factorial/erdos404_prime257_width514_depth9_masks.txt.xz",
+            "sha256": "1c2efaa4b4aad65f6bf14825844db2921a1a88fa365b61dd18be83b07fbc757b",
+            "locator": "Exact depth-nine suffix menu"
+          },
+          {
+            "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
+            "sha256": "23230a1ca9fba51c195cc90d6511b2583dff82986859deaac7a89999cd7a7f61",
+            "locator": "Local covering criterion at every carry boundary"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "CERT-FACT-ERDOS404-PRIME257-FIRST-DEPTH-TWELVE-BOUNDARIES",
+        "title": "Verified prime-257 depth twelve before the first depth-thirteen jump",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_computation",
+        "scope": "In the 771-term window, disjoint early and middle menus complete the cover for every effective u from 0 through 257, giving f(1,257)>=83347127735330904871893093900. Effective parameters beyond this initial range are outside this certificate.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
+            "locator": "Proposition (Depth-twelve lifting at the first prime-257 boundaries)."
+          },
+          {
+            "path": "factorial/generate_erdos404_prime257_width771_catalogue.cpp",
+            "sha256": "64339e1d1fefe895d5695a0419719ae5e6c98462e26ca87714ec9f59f62dbf95",
+            "locator": "Deterministic first-layer mask generation"
+          },
+          {
+            "path": "factorial/verify_erdos404_prime257_width771_depth12.cpp",
+            "sha256": "aa35d2e9cd819b435fdf80df3b614414bf09710726cef385710c74cc65320051",
+            "locator": "Exact CPU replay of the initial parameter range"
+          },
+          {
+            "path": "factorial/verify_erdos404_prime257_width771_depth12_gpu.py",
+            "sha256": "a801ca2efec00f216349791a012865119ff7371edda8078f82caf71b3ffd976b",
+            "locator": "Optional integer CUDA replay of the same affine point input"
+          },
+          {
+            "path": "factorial/verify_erdos404_prime257_width771_depth12.cu",
+            "sha256": "023a6ace58ec137136ac68b153f0817e7e75a8ccb04fb83664d9fa6150ac7699",
+            "locator": "Exact bitset scatter, union and hole count kernel"
+          },
+          {
+            "path": "factorial/erdos404_prime257_width514_depth10_masks.txt.xz",
+            "sha256": "aeb05dd42716224be720c17a9fdc0e0499b57b71e3cd1e220c74a8593e56046a",
+            "locator": "Disjoint depth-ten middle masks"
+          },
+          {
+            "path": "factorial/verify_erdos404_prime257_high_catalogue.py",
+            "sha256": "fc0b99e0e1159eeeed33c2f019be347da7865d09dd3b0e21dde57ae4dbd97023",
+            "locator": "Verified disjoint depth-eight terminal menu"
+          },
+          {
+            "path": "factorial/erdos404_prime257_depth8_masks.txt.xz",
+            "sha256": "12e4463c499275bcd5ebd973b19e761ff1aa88170652c63be29f95ae32a1c392",
+            "locator": "Exact depth-eight terminal menu"
+          },
+          {
+            "path": "factorial/verify_erdos404_large_prime_blocks.cpp",
+            "sha256": "7c1a5c9b9b2d453abd8b28f29792687e4ece916a4ea4ca6de21fe46e6c273661",
+            "locator": "Verified terminal base and initial prefix"
+          },
+          {
+            "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
+            "sha256": "23230a1ca9fba51c195cc90d6511b2583dff82986859deaac7a89999cd7a7f61",
+            "locator": "Local covering criterion at every carry boundary"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "CERT-FACT-ERDOS404-PRIME41-DEPTH-THIRTEEN-EIGHT-FIBRES",
+        "title": "Eight uniform depth-thirteen fibres and a 533-class repair criterion at prime 41",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_computation",
+        "scope": "The original three shifts require at least 615 classes for any fixed projected primary support. Choosing a compatible fourth early switch per boundary gives eight distinct complete projected fibres uniformly. A separate adaptive choice reduces the sufficient fixed late target to 533 classes; 531 of those have not been verified.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
+            "locator": "Proposition (Eight uniform depth-thirteen fibres and a 533-class repair criterion)."
+          },
+          {
+            "path": "factorial/verify_erdos404_prime41_size13_early_menus.py",
+            "sha256": "519fdd61882d46d8b94115160c4bfe65b74e6a27f943ef4096c0cd71405c2c4f",
+            "locator": "Exact quotient optimization and all-parameter adaptive replay"
+          },
+          {
+            "path": "factorial/erdos404_prime41_size13_adaptive_switches.txt",
+            "sha256": "ed817d73d08e3efeebbd55ea578b475cd613d9355ffe235a1f464b3993a49191",
+            "locator": "237 retained compatible signed pairs"
+          },
+          {
+            "path": "factorial/erdos404_prime41_size12_early_switch.txt",
+            "sha256": "76f26a38ddfb19699f787bc38a58490e530ae86d6e16d9a2024d58314d240fc5",
+            "locator": "Original early signed direction"
+          },
+          {
+            "path": "factorial/erdos404_prime41_size13_compatible_switch.txt",
+            "sha256": "88faf459c8dc3979cc70d39c2473826ead76c8420cf8e3c9c8ad9f605893a7b2",
+            "locator": "Second compatible early signed direction"
           }
         ],
         "independent_replay": false,
@@ -318896,26 +319215,31 @@
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Coarse coverage with disjoint high-digit completion)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Prime-41 precision at the first thirteen-digit jump)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Regenerated late archives fill two projected fibres at depth thirteen)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Six complete projected fibres at prime-41 depth thirteen)."
+          },
+          {
+            "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
+            "locator": "Proposition (Eight uniform depth-thirteen fibres and a 533-class repair criterion)."
           }
         ],
-        "next_action": "At depth thirteen, fill the remaining projected classes with the enlarged early menus, or obtain at most 35 projected holes and use the exact adaptive switch repair. At growing depths, establish compatible restricted coarse coverage and final-digit completion."
+        "next_action": "At depth thirteen, certify the 531 remaining late fibres of the selected 533-class target or build a larger compatible early palette. At growing depths, establish compatible restricted coarse coverage and final-digit completion."
       },
       {
         "id": "GAP-FACT-ERDOS404-CONSTANT-DERIVATIVE-EXPONENTIAL-COLLISIONS",
@@ -319091,62 +319415,62 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Two dense primary fibres with permanent correction)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Linear windows for two primary reservoirs)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Compatible boundary classes for the two collision ratios)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (A signed-support test for a random disjoint split)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Averaged Fourier tests for paired splits)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Slower linear widths leave parameter-independent prefixes)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (A parameter-dependent affine digit tree)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Truncated recurrences do not control the final conductor shells)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Parameter precision is local to the valuation layer)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (A common guard confines boundary dependence to one digit)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Incidence and blocking bounds for a row)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (A top-digit switch removes adjacent-hole pairs)."
           }
         ],
@@ -319167,27 +319491,27 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Coarse coverage with disjoint high-digit completion)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Scalar bit capacity for three reservoirs)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Coarse sections force a first high-digit change)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Late sites are fixed on each coarse boundary progression)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (High-digit switches require dispersed and growing support)."
           }
         ],
@@ -319204,85 +319528,125 @@
         "topic": "factorial",
         "origin": "internal",
         "dependency_coverage": "partial",
-        "scope": "At some fixed p in {101,257}, prove compatible coarse flattening and fine conditional collision or support bounds at every sufficiently large actual boundary and supply the finite bridge. Uniform local certificates currently cover depths through six at 101 and ten at 257.",
+        "scope": "At some fixed p in {101,257}, prove compatible coarse and fine complementary Fourier or support bounds at every sufficiently large actual boundary and supply the finite bridge. At 257 the first eleven depths hold uniformly and the checked depth-twelve range reaches the first depth-thirteen boundary.",
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Sharp density and quotient tests for many reservoirs)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Many-reservoir Fourier completion by conductor)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Collision control of the projected good classes)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Good labels within an anchor class)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Nominal reservation allowances for many reservoirs)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Many-reservoir tests through two valuation layers)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Theorem (Uniform eight-digit one-layer lifts at 257)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Target-conditioned collision criterion)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Leave-one-out and final-shell bounds for conditional averaging)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Sublinear number of individually boundary-independent coarse weights)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Joint choice of anchor classes by averaged Fourier errors)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Exact conditional-averaging calibrations)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Uniform two-layer calibration with a partial coarse prefix at 101)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Uniform target averaging above partial anchors at 257)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Theorem (Uniform ten-digit lifts in two factorial layers at 257)."
+          },
+          {
+            "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
+            "locator": "Proposition (Complementary high frequencies at a prescribed coarse target)."
+          },
+          {
+            "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
+            "locator": "Proposition (Exact shell moments for complementary Fourier mixing)."
+          },
+          {
+            "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
+            "locator": "Proposition (Mixed alias contraction at a matching valuation shell)."
+          },
+          {
+            "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
+            "locator": "Proposition (Many common bits survive conditioning on a coarse collision)."
+          },
+          {
+            "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
+            "locator": "Proposition (Phase dispersion on growing coarse conductor shells)."
+          },
+          {
+            "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
+            "locator": "Proposition (Exact complementary Fourier calibrations at 101 and 257)."
+          },
+          {
+            "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
+            "locator": "Theorem (Uniform depth-eleven lifting in three factorial layers at 257)."
+          },
+          {
+            "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
+            "locator": "Proposition (Depth-twelve lifting at the first prime-257 boundaries)."
           }
         ],
-        "next_action": "On one disjoint allocation at 257, bound the conditioned final-shell collision excess and leave-one-out coarse errors on a common anchor choice. Supply finite bridge widths starting at depth eleven."
+        "next_action": "At 257, control the absolute contribution of exceptional coarse characters and the matched fine spectra on one disjoint allocation. Supply the uniform finite bridge above the proved range."
       },
       {
         "id": "GAP-FACT-ERDOS404-UNIFORM-DEPTH-TWELVE-PERMANENT",
@@ -319299,67 +319663,67 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Contracting derivative selections in an affine catalogue)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (An asymmetric pair of dense primary fibres at depth twelve)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Permanent depth-twelve lifts on two boundary progressions)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (A parameter-dependent affine digit tree)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Digit-tree calibration of sampled W451 affine catalogues)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (A quadratic test for a uniform binary switch)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (A uniform early switch must change at least seven sites)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Two-digit permanent lifts in the 451-term window)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (A common guard confines boundary dependence to one digit)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Incidence and blocking bounds for a row)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Measured narrow-window affine searches)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (Fixed top-digit switches in the 287- and 328-term windows)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-            "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+            "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
             "locator": "Proposition (A top-digit switch removes adjacent-hole pairs)."
           }
         ],
@@ -523451,7 +523815,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-          "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+          "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
           "locator": "Proposition (Linear windows for two primary reservoirs)."
         },
         "dependency_coverage": "complete"
@@ -523466,7 +523830,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-          "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+          "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
           "locator": "Proposition (Coarse coverage with disjoint high-digit completion)."
         },
         "dependency_coverage": "complete"
@@ -523478,13 +523842,15 @@
           "FACT-ERDOS404-GOOD-CLASS-PROJECTION-ENERGY",
           "GAP-FACT-ERDOS404-LARGER-PRIME-MANY-RESERVOIRS",
           "FACT-ERDOS404-TARGET-CONDITIONED-AVERAGING",
-          "FACT-ERDOS404-TARGET-AVERAGING-ANCHOR-CHOICE"
+          "FACT-ERDOS404-TARGET-AVERAGING-ANCHOR-CHOICE",
+          "FACT-ERDOS404-TARGET-COMPLEMENTARY-FOURIER",
+          "FACT-ERDOS404-TARGET-COMPLEMENTARY-SHELL-MOMENTS"
         ],
         "conclusion": "GAP-FACT-ERDOS404-ANY-PRIME-INFINITE-SEQUENCE",
         "status": "proved",
         "proof": {
           "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-          "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+          "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
           "locator": "Proposition (Target-conditioned collision criterion)."
         },
         "dependency_coverage": "complete"
@@ -523499,7 +523865,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-          "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+          "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
           "locator": "Proposition (Prime-41 precision at the first thirteen-digit jump)."
         },
         "dependency_coverage": "complete"
@@ -654690,6 +655056,31 @@
               "role": "context"
             }
           ]
+        },
+        {
+          "id": "REF-FACT-GRIGGS-SUMS-OF-RESIDUES",
+          "title": "On the distribution of sums of residues",
+          "citation": "Jerrold R. Griggs, Bull. Amer. Math. Soc. (N.S.) 28 (1993), 329–333; arXiv:math/9304211v1.",
+          "canonical_ids": {
+            "arxiv": "math/9304211v1"
+          },
+          "urls": [
+            "https://arxiv.org/abs/math/9304211",
+            "https://arxiv.org/pdf/math/9304211"
+          ],
+          "verification": "source_read",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
+              "locator": "Proposition (Phase dispersion on growing coarse conductor shells).",
+              "nodes": [
+                "FACT-ERDOS404-GROWING-SHELL-PHASE-DISPERSION"
+              ],
+              "role": "context"
+            }
+          ],
+          "scope": "Corollary 2 requires at least q−1 reduced-residue weights modulo q for its positive lower bound. It does not apply to a linear factorial window at an exponential coarse modulus."
         }
       ],
       "internal_citations": [
@@ -852593,7 +852984,7 @@
         },
         {
           "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
-          "sha256": "0b16dc94dfe9f79944e71405ada44b775d3f90a0119364c8e87f540b578ba748",
+          "sha256": "e7c69eba3a10603164b536de7ea8dfcf6a534ce730252eb8bcce6390f08ad193",
           "role": "proof",
           "claims": [
             "FACT-ERDOS404-DENSE-PRIMARY-FIBRE-CRITERION",
@@ -852646,7 +853037,16 @@
             "CERT-FACT-ERDOS404-PRIME101-PARTIAL-ANCHOR-TWO-LAYERS",
             "CERT-FACT-ERDOS404-PRIME257-PARTIAL-ANCHOR-TARGET-AVERAGING",
             "CERT-FACT-ERDOS404-PRIME257-UNIFORM-TEN",
-            "CERT-FACT-ERDOS404-PRIME41-DEPTH-THIRTEEN-SIX-FIBRES"
+            "CERT-FACT-ERDOS404-PRIME41-DEPTH-THIRTEEN-SIX-FIBRES",
+            "FACT-ERDOS404-TARGET-COMPLEMENTARY-FOURIER",
+            "FACT-ERDOS404-TARGET-COMPLEMENTARY-SHELL-MOMENTS",
+            "FACT-ERDOS404-TARGET-MIXED-ALIAS-MATCHING-SHELL",
+            "FACT-ERDOS404-COARSE-COLLISION-COMMON-BITS",
+            "FACT-ERDOS404-GROWING-SHELL-PHASE-DISPERSION",
+            "CERT-FACT-ERDOS404-TARGET-COMPLEMENTARY-FOURIER-REPLAY",
+            "CERT-FACT-ERDOS404-PRIME257-UNIFORM-ELEVEN",
+            "CERT-FACT-ERDOS404-PRIME257-FIRST-DEPTH-TWELVE-BOUNDARIES",
+            "CERT-FACT-ERDOS404-PRIME41-DEPTH-THIRTEEN-EIGHT-FIBRES"
           ],
           "dependencies": [],
           "gaps": [
@@ -852659,7 +853059,7 @@
             {
               "locator": "Proposition (Two dense primary fibres with permanent correction).",
               "kind": "proposition",
-              "line": 22,
+              "line": 23,
               "title": "Proposition (Two dense primary fibres with permanent correction).",
               "nodes": [
                 "FACT-ERDOS404-DENSE-PRIMARY-FIBRE-CRITERION"
@@ -852669,7 +853069,7 @@
             {
               "locator": "Proposition (A signed-support test for a random disjoint split).",
               "kind": "proposition",
-              "line": 89,
+              "line": 90,
               "title": "Proposition (A signed-support test for a random disjoint split).",
               "nodes": [
                 "FACT-ERDOS404-RANDOM-SPLIT-SIGNED-SUPPORT"
@@ -852679,7 +853079,7 @@
             {
               "locator": "Proposition (Averaged Fourier tests for paired splits).",
               "kind": "proposition",
-              "line": 149,
+              "line": 150,
               "title": "Proposition (Averaged Fourier tests for paired splits).",
               "nodes": [
                 "FACT-ERDOS404-PAIRED-AVERAGED-FOURIER-CRITERION"
@@ -852689,7 +853089,7 @@
             {
               "locator": "Proposition (A balanced split certified by the averaged shell test).",
               "kind": "proposition",
-              "line": 206,
+              "line": 207,
               "title": "Proposition (A balanced split certified by the averaged shell test).",
               "nodes": [
                 "CERT-FACT-ERDOS404-BALANCED-SPLIT-LAYER-CALIBRATION"
@@ -852699,7 +853099,7 @@
             {
               "locator": "Proposition (Linear windows for two primary reservoirs).",
               "kind": "proposition",
-              "line": 243,
+              "line": 244,
               "title": "Proposition (Linear windows for two primary reservoirs).",
               "nodes": [
                 "FACT-ERDOS404-DENSE-PRIMARY-LINEAR-WINDOWS"
@@ -852709,7 +853109,7 @@
             {
               "locator": "Proposition (Slower linear widths leave parameter-independent prefixes).",
               "kind": "proposition",
-              "line": 307,
+              "line": 308,
               "title": "Proposition (Slower linear widths leave parameter-independent prefixes).",
               "nodes": [
                 "FACT-ERDOS404-SLOW-LINEAR-WIDTH-INVARIANT-PREFIXES"
@@ -852719,7 +853119,7 @@
             {
               "locator": "Proposition (Coarse coverage with disjoint high-digit completion).",
               "kind": "proposition",
-              "line": 349,
+              "line": 350,
               "title": "Proposition (Coarse coverage with disjoint high-digit completion).",
               "nodes": [
                 "FACT-ERDOS404-COARSE-HIGH-COMPLETION"
@@ -852729,7 +853129,7 @@
             {
               "locator": "Proposition (Scalar bit capacity for three reservoirs).",
               "kind": "proposition",
-              "line": 414,
+              "line": 415,
               "title": "Proposition (Scalar bit capacity for three reservoirs).",
               "nodes": [
                 "CERT-FACT-ERDOS404-THREE-RESERVOIR-CAPACITY"
@@ -852739,7 +853139,7 @@
             {
               "locator": "Proposition (Coarse sections force a first high-digit change).",
               "kind": "proposition",
-              "line": 469,
+              "line": 470,
               "title": "Proposition (Coarse sections force a first high-digit change).",
               "nodes": [
                 "FACT-ERDOS404-COARSE-SECTION-BRANCHING"
@@ -852749,7 +853149,7 @@
             {
               "locator": "Proposition (Late sites are fixed on each coarse boundary progression).",
               "kind": "proposition",
-              "line": 513,
+              "line": 514,
               "title": "Proposition (Late sites are fixed on each coarse boundary progression).",
               "nodes": [
                 "FACT-ERDOS404-LATE-PROGRESSION-STATIONARY"
@@ -852759,7 +853159,7 @@
             {
               "locator": "Proposition (High-digit switches require dispersed and growing support).",
               "kind": "proposition",
-              "line": 553,
+              "line": 554,
               "title": "Proposition (High-digit switches require dispersed and growing support).",
               "nodes": [
                 "FACT-ERDOS404-FINAL-BAND-SWITCH-SPAN"
@@ -852769,7 +853169,7 @@
             {
               "locator": "Proposition (Sharp density and quotient tests for many reservoirs).",
               "kind": "proposition",
-              "line": 609,
+              "line": 610,
               "title": "Proposition (Sharp density and quotient tests for many reservoirs).",
               "nodes": [
                 "FACT-ERDOS404-MANY-RESERVOIR-KNESER"
@@ -852779,7 +853179,7 @@
             {
               "locator": "Proposition (Many-reservoir Fourier completion by conductor).",
               "kind": "proposition",
-              "line": 654,
+              "line": 655,
               "title": "Proposition (Many-reservoir Fourier completion by conductor).",
               "nodes": [
                 "FACT-ERDOS404-MANY-RESERVOIR-HIGH-FOURIER"
@@ -852789,7 +853189,7 @@
             {
               "locator": "Proposition (Collision control of the projected good classes).",
               "kind": "proposition",
-              "line": 703,
+              "line": 704,
               "title": "Proposition (Collision control of the projected good classes).",
               "nodes": [
                 "FACT-ERDOS404-GOOD-CLASS-PROJECTION-ENERGY"
@@ -852799,7 +853199,7 @@
             {
               "locator": "Proposition (Good labels within an anchor class).",
               "kind": "proposition",
-              "line": 764,
+              "line": 765,
               "title": "Proposition (Good labels within an anchor class).",
               "nodes": [
                 "FACT-ERDOS404-GOOD-CLASSES-WITHIN-ANCHORS"
@@ -852809,7 +853209,7 @@
             {
               "locator": "Proposition (Target-conditioned collision criterion).",
               "kind": "proposition",
-              "line": 797,
+              "line": 798,
               "title": "Proposition (Target-conditioned collision criterion).",
               "nodes": [
                 "FACT-ERDOS404-TARGET-CONDITIONED-AVERAGING"
@@ -852819,7 +853219,7 @@
             {
               "locator": "Proposition (Leave-one-out and final-shell bounds for conditional averaging).",
               "kind": "proposition",
-              "line": 853,
+              "line": 854,
               "title": "Proposition (Leave-one-out and final-shell bounds for conditional averaging).",
               "nodes": [
                 "FACT-ERDOS404-TARGET-AVERAGING-FINAL-SHELLS"
@@ -852829,7 +853229,7 @@
             {
               "locator": "Proposition (Sublinear number of individually boundary-independent coarse weights).",
               "kind": "proposition",
-              "line": 966,
+              "line": 967,
               "title": "Proposition (Sublinear number of individually boundary-independent coarse weights).",
               "nodes": [
                 "FACT-ERDOS404-COARSE-STATIC-SITE-OBSTRUCTION"
@@ -852839,7 +853239,7 @@
             {
               "locator": "Proposition (Joint choice of anchor classes by averaged Fourier errors).",
               "kind": "proposition",
-              "line": 1022,
+              "line": 1023,
               "title": "Proposition (Joint choice of anchor classes by averaged Fourier errors).",
               "nodes": [
                 "FACT-ERDOS404-TARGET-AVERAGING-ANCHOR-CHOICE"
@@ -852847,9 +853247,69 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Proposition (Complementary high frequencies at a prescribed coarse target).",
+              "kind": "proposition",
+              "line": 1130,
+              "title": "Proposition (Complementary high frequencies at a prescribed coarse target).",
+              "nodes": [
+                "FACT-ERDOS404-TARGET-COMPLEMENTARY-FOURIER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Exact shell moments for complementary Fourier mixing).",
+              "kind": "proposition",
+              "line": 1178,
+              "title": "Proposition (Exact shell moments for complementary Fourier mixing).",
+              "nodes": [
+                "FACT-ERDOS404-TARGET-COMPLEMENTARY-SHELL-MOMENTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Mixed alias contraction at a matching valuation shell).",
+              "kind": "proposition",
+              "line": 1255,
+              "title": "Proposition (Mixed alias contraction at a matching valuation shell).",
+              "nodes": [
+                "FACT-ERDOS404-TARGET-MIXED-ALIAS-MATCHING-SHELL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Many common bits survive conditioning on a coarse collision).",
+              "kind": "proposition",
+              "line": 1323,
+              "title": "Proposition (Many common bits survive conditioning on a coarse collision).",
+              "nodes": [
+                "FACT-ERDOS404-COARSE-COLLISION-COMMON-BITS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Phase dispersion on growing coarse conductor shells).",
+              "kind": "proposition",
+              "line": 1407,
+              "title": "Proposition (Phase dispersion on growing coarse conductor shells).",
+              "nodes": [
+                "FACT-ERDOS404-GROWING-SHELL-PHASE-DISPERSION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Exact complementary Fourier calibrations at 101 and 257).",
+              "kind": "proposition",
+              "line": 1517,
+              "title": "Proposition (Exact complementary Fourier calibrations at 101 and 257).",
+              "nodes": [
+                "CERT-FACT-ERDOS404-TARGET-COMPLEMENTARY-FOURIER-REPLAY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Proposition (Nominal reservation allowances for many reservoirs).",
               "kind": "proposition",
-              "line": 1127,
+              "line": 1601,
               "title": "Proposition (Nominal reservation allowances for many reservoirs).",
               "nodes": [
                 "FACT-ERDOS404-MANY-RESERVOIR-CAPACITY"
@@ -852859,7 +853319,7 @@
             {
               "locator": "Proposition (Exact coarse and high split tests at primes 41, 101 and 257).",
               "kind": "proposition",
-              "line": 1181,
+              "line": 1655,
               "title": "Proposition (Exact coarse and high split tests at primes 41, 101 and 257).",
               "nodes": [
                 "CERT-FACT-ERDOS404-CANDIDATE-PRIME-SPLITS"
@@ -852869,7 +853329,7 @@
             {
               "locator": "Proposition (Many-reservoir tests through two valuation layers).",
               "kind": "proposition",
-              "line": 1232,
+              "line": 1706,
               "title": "Proposition (Many-reservoir tests through two valuation layers).",
               "nodes": [
                 "CERT-FACT-ERDOS404-MANY-CANDIDATE-RESERVOIR-TESTS"
@@ -852879,7 +853339,7 @@
             {
               "locator": "Proposition (Exact conditional-averaging calibrations).",
               "kind": "proposition",
-              "line": 1283,
+              "line": 1757,
               "title": "Proposition (Exact conditional-averaging calibrations).",
               "nodes": [
                 "CERT-FACT-ERDOS404-CONDITIONAL-AVERAGING-CALIBRATION"
@@ -852889,7 +853349,7 @@
             {
               "locator": "Proposition (Uniform two-layer calibration with a partial coarse prefix at 101).",
               "kind": "proposition",
-              "line": 1349,
+              "line": 1823,
               "title": "Proposition (Uniform two-layer calibration with a partial coarse prefix at 101).",
               "nodes": [
                 "CERT-FACT-ERDOS404-PRIME101-PARTIAL-ANCHOR-TWO-LAYERS"
@@ -852899,7 +853359,7 @@
             {
               "locator": "Proposition (Uniform target averaging above partial anchors at 257).",
               "kind": "proposition",
-              "line": 1384,
+              "line": 1858,
               "title": "Proposition (Uniform target averaging above partial anchors at 257).",
               "nodes": [
                 "CERT-FACT-ERDOS404-PRIME257-PARTIAL-ANCHOR-TARGET-AVERAGING"
@@ -852909,7 +853369,7 @@
             {
               "locator": "Proposition (Uniform six-digit one-layer lifts at 101 and 257).",
               "kind": "proposition",
-              "line": 1440,
+              "line": 1914,
               "title": "Proposition (Uniform six-digit one-layer lifts at 101 and 257).",
               "nodes": [
                 "CERT-FACT-ERDOS404-CANDIDATE-PRIME-SIX-DIGITS"
@@ -852919,7 +853379,7 @@
             {
               "locator": "Theorem (Uniform eight-digit one-layer lifts at 257).",
               "kind": "theorem",
-              "line": 1488,
+              "line": 1962,
               "title": "Theorem (Uniform eight-digit one-layer lifts at 257).",
               "nodes": [
                 "CERT-FACT-ERDOS404-PRIME257-UNIFORM-EIGHT"
@@ -852929,7 +853389,7 @@
             {
               "locator": "Theorem (Uniform ten-digit lifts in two factorial layers at 257).",
               "kind": "theorem",
-              "line": 1537,
+              "line": 2011,
               "title": "Theorem (Uniform ten-digit lifts in two factorial layers at 257).",
               "nodes": [
                 "CERT-FACT-ERDOS404-PRIME257-UNIFORM-TEN"
@@ -852937,9 +853397,29 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Theorem (Uniform depth-eleven lifting in three factorial layers at 257).",
+              "kind": "theorem",
+              "line": 2074,
+              "title": "Theorem (Uniform depth-eleven lifting in three factorial layers at 257).",
+              "nodes": [
+                "CERT-FACT-ERDOS404-PRIME257-UNIFORM-ELEVEN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Depth-twelve lifting at the first prime-257 boundaries).",
+              "kind": "proposition",
+              "line": 2132,
+              "title": "Proposition (Depth-twelve lifting at the first prime-257 boundaries).",
+              "nodes": [
+                "CERT-FACT-ERDOS404-PRIME257-FIRST-DEPTH-TWELVE-BOUNDARIES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Proposition (A split-independent obstruction for truncated factorial units).",
               "kind": "proposition",
-              "line": 1602,
+              "line": 2208,
               "title": "Proposition (A split-independent obstruction for truncated factorial units).",
               "nodes": [
                 "FACT-ERDOS404-DENSE-TRUNCATED-UNIT-OBSTRUCTION"
@@ -852949,7 +853429,7 @@
             {
               "locator": "Proposition (Truncated recurrences do not control the final conductor shells).",
               "kind": "proposition",
-              "line": 1640,
+              "line": 2246,
               "title": "Proposition (Truncated recurrences do not control the final conductor shells).",
               "nodes": [
                 "FACT-ERDOS404-LAST-CONDUCTOR-OBSTRUCTION"
@@ -852959,7 +853439,7 @@
             {
               "locator": "Proposition (Parameter precision is local to the valuation layer).",
               "kind": "proposition",
-              "line": 1718,
+              "line": 2324,
               "title": "Proposition (Parameter precision is local to the valuation layer).",
               "nodes": [
                 "FACT-ERDOS404-LAYER-PARAMETER-PRECISION"
@@ -852969,7 +853449,7 @@
             {
               "locator": "Proposition (Layerwise collision attribution and nonmonotone relative energy).",
               "kind": "proposition",
-              "line": 1738,
+              "line": 2344,
               "title": "Proposition (Layerwise collision attribution and nonmonotone relative energy).",
               "nodes": [
                 "FACT-ERDOS404-DENSE-RELATIVE-ENERGY-ATTRIBUTION"
@@ -852979,7 +853459,7 @@
             {
               "locator": "Proposition (Compatible boundary classes for the two collision ratios).",
               "kind": "proposition",
-              "line": 1776,
+              "line": 2382,
               "title": "Proposition (Compatible boundary classes for the two collision ratios).",
               "nodes": [
                 "FACT-ERDOS404-DENSE-COMPATIBLE-BOUNDARY-CLASSES"
@@ -852989,7 +853469,7 @@
             {
               "locator": "Proposition (Contracting derivative selections in an affine catalogue).",
               "kind": "proposition",
-              "line": 1812,
+              "line": 2418,
               "title": "Proposition (Contracting derivative selections in an affine catalogue).",
               "nodes": [
                 "FACT-ERDOS404-AFFINE-CONTRACTING-CATALOGUES"
@@ -852999,7 +853479,7 @@
             {
               "locator": "Proposition (A parameter-dependent affine digit tree).",
               "kind": "proposition",
-              "line": 1851,
+              "line": 2457,
               "title": "Proposition (A parameter-dependent affine digit tree).",
               "nodes": [
                 "FACT-ERDOS404-AFFINE-PARAMETER-DIGIT-TREE"
@@ -853009,7 +853489,7 @@
             {
               "locator": "Proposition (Digit-tree calibration of sampled W451 affine catalogues).",
               "kind": "proposition",
-              "line": 1904,
+              "line": 2510,
               "title": "Proposition (Digit-tree calibration of sampled W451 affine catalogues).",
               "nodes": [
                 "CERT-FACT-ERDOS404-W451-AFFINE-SAMPLED-CATALOGUES"
@@ -853019,7 +853499,7 @@
             {
               "locator": "Proposition (A common guard confines boundary dependence to one digit).",
               "kind": "proposition",
-              "line": 1964,
+              "line": 2570,
               "title": "Proposition (A common guard confines boundary dependence to one digit).",
               "nodes": [
                 "FACT-ERDOS404-AFFINE-FINAL-DIGIT-GUARD"
@@ -853029,7 +853509,7 @@
             {
               "locator": "Proposition (Incidence and blocking bounds for a row).",
               "kind": "proposition",
-              "line": 1994,
+              "line": 2600,
               "title": "Proposition (Incidence and blocking bounds for a row).",
               "nodes": [
                 "FACT-ERDOS404-AFFINE-ROW-INCIDENCE-BLOCKING"
@@ -853039,7 +853519,7 @@
             {
               "locator": "Proposition (Measured narrow-window affine searches).",
               "kind": "proposition",
-              "line": 2025,
+              "line": 2631,
               "title": "Proposition (Measured narrow-window affine searches).",
               "nodes": [
                 "CERT-FACT-ERDOS404-NARROW-AFFINE-SAMPLES"
@@ -853049,7 +853529,7 @@
             {
               "locator": "Proposition (Uniform early projected switches in the 533-term window).",
               "kind": "proposition",
-              "line": 2144,
+              "line": 2750,
               "title": "Proposition (Uniform early projected switches in the 533-term window).",
               "nodes": [
                 "CERT-FACT-ERDOS404-EARLY-PROJECTED-SWITCHES"
@@ -853059,7 +853539,7 @@
             {
               "locator": "Proposition (Fixed top-digit switches in the 287- and 328-term windows).",
               "kind": "proposition",
-              "line": 2167,
+              "line": 2773,
               "title": "Proposition (Fixed top-digit switches in the 287- and 328-term windows).",
               "nodes": [
                 "CERT-FACT-ERDOS404-NARROW-UNIFORM-SWITCHES"
@@ -853069,7 +853549,7 @@
             {
               "locator": "Proposition (A top-digit switch removes adjacent-hole pairs).",
               "kind": "proposition",
-              "line": 2193,
+              "line": 2799,
               "title": "Proposition (A top-digit switch removes adjacent-hole pairs).",
               "nodes": [
                 "FACT-ERDOS404-TOP-DIGIT-SWITCH-ADJACENT-HOLES"
@@ -853079,7 +853559,7 @@
             {
               "locator": "Proposition (An adaptive top-digit switch in the 287-term window).",
               "kind": "proposition",
-              "line": 2215,
+              "line": 2821,
               "title": "Proposition (An adaptive top-digit switch in the 287-term window).",
               "nodes": [
                 "CERT-FACT-ERDOS404-NARROW-UNIFORM-SWITCHES"
@@ -853089,7 +853569,7 @@
             {
               "locator": "Proposition (A quadratic test for a uniform binary switch).",
               "kind": "proposition",
-              "line": 2250,
+              "line": 2856,
               "title": "Proposition (A quadratic test for a uniform binary switch).",
               "nodes": [
                 "FACT-ERDOS404-QUADRATIC-UNIFORM-SECONDARY-SWITCH-TEST"
@@ -853099,7 +853579,7 @@
             {
               "locator": "Proposition (A uniform early switch must change at least seven sites).",
               "kind": "proposition",
-              "line": 2297,
+              "line": 2903,
               "title": "Proposition (A uniform early switch must change at least seven sites).",
               "nodes": [
                 "CERT-FACT-ERDOS404-W738-EARLY-SPARSE-SWITCH-EXCLUSION"
@@ -853109,7 +853589,7 @@
             {
               "locator": "Proposition (An asymmetric pair of dense primary fibres at depth twelve).",
               "kind": "proposition",
-              "line": 2319,
+              "line": 2925,
               "title": "Proposition (An asymmetric pair of dense primary fibres at depth twelve).",
               "nodes": [
                 "CERT-FACT-ERDOS404-DEPTH-TWELVE-DENSE-PRIMARY-SPLIT"
@@ -853119,7 +853599,7 @@
             {
               "locator": "Proposition (Permanent depth-twelve lifts on two boundary progressions).",
               "kind": "proposition",
-              "line": 2415,
+              "line": 3021,
               "title": "Proposition (Permanent depth-twelve lifts on two boundary progressions).",
               "nodes": [
                 "CERT-FACT-ERDOS404-DEPTH-TWELVE-PERMANENT-PROGRESSION"
@@ -853129,7 +853609,7 @@
             {
               "locator": "Proposition (Two-digit permanent lifts in the 451-term window).",
               "kind": "proposition",
-              "line": 2461,
+              "line": 3067,
               "title": "Proposition (Two-digit permanent lifts in the 451-term window).",
               "nodes": [
                 "CERT-FACT-ERDOS404-DEPTH-TWELVE-TWO-DIGIT-PROGRESSIONS"
@@ -853139,7 +853619,7 @@
             {
               "locator": "Theorem (Uniform twelve-digit lift at prime 41).",
               "kind": "theorem",
-              "line": 2514,
+              "line": 3120,
               "title": "Theorem (Uniform twelve-digit lift at prime 41).",
               "nodes": [
                 "CERT-FACT-ERDOS404-UNIFORM-DEPTH-TWELVE-ARCHIVE"
@@ -853149,7 +853629,7 @@
             {
               "locator": "Proposition (Prime-41 precision at the first thirteen-digit jump).",
               "kind": "proposition",
-              "line": 2604,
+              "line": 3210,
               "title": "Proposition (Prime-41 precision at the first thirteen-digit jump).",
               "nodes": [
                 "FACT-ERDOS404-PRIME41-THROUGH-SIZE-TWELVE"
@@ -853159,7 +853639,7 @@
             {
               "locator": "Proposition (Regenerated late archives fill two projected fibres at depth thirteen).",
               "kind": "proposition",
-              "line": 2621,
+              "line": 3227,
               "title": "Proposition (Regenerated late archives fill two projected fibres at depth thirteen).",
               "nodes": [
                 "CERT-FACT-ERDOS404-ARCHIVED-DEPTH-THIRTEEN-FIBRES"
@@ -853169,10 +853649,20 @@
             {
               "locator": "Proposition (Six complete projected fibres at prime-41 depth thirteen).",
               "kind": "proposition",
-              "line": 2718,
+              "line": 3324,
               "title": "Proposition (Six complete projected fibres at prime-41 depth thirteen).",
               "nodes": [
                 "CERT-FACT-ERDOS404-PRIME41-DEPTH-THIRTEEN-SIX-FIBRES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Eight uniform depth-thirteen fibres and a 533-class repair criterion).",
+              "kind": "proposition",
+              "line": 3381,
+              "title": "Proposition (Eight uniform depth-thirteen fibres and a 533-class repair criterion).",
+              "nodes": [
+                "CERT-FACT-ERDOS404-PRIME41-DEPTH-THIRTEEN-EIGHT-FIBRES"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -853433,12 +853923,13 @@
         },
         {
           "path": "factorial/verify_erdos404_candidate_prime_two_layers.cpp",
-          "sha256": "9bf2b0888f8f0cefe03dd007c4acabb3c4f073eba4f832d9c667f966a66e13fe",
+          "sha256": "b599719dd3772d9da5815b36790a68651ab841f741798a247085741653839aea",
           "role": "evidence",
           "claims": [
             "CERT-FACT-ERDOS404-MANY-CANDIDATE-RESERVOIR-TESTS",
             "CERT-FACT-ERDOS404-PRIME101-PARTIAL-ANCHOR-TWO-LAYERS",
-            "CERT-FACT-ERDOS404-PRIME257-PARTIAL-ANCHOR-TARGET-AVERAGING"
+            "CERT-FACT-ERDOS404-PRIME257-PARTIAL-ANCHOR-TARGET-AVERAGING",
+            "CERT-FACT-ERDOS404-TARGET-COMPLEMENTARY-FOURIER-REPLAY"
           ],
           "dependencies": [],
           "gaps": [],
@@ -853446,11 +853937,97 @@
           "explanation": "Disjoint two-layer many-reservoir exact calibration."
         },
         {
-          "path": "factorial/verify_erdos404_conditional_averaging.cpp",
-          "sha256": "4c1892035c1819d39d32505568e49e5df3217772f1acee4584d87d5d0ab27874",
+          "path": "factorial/verify_erdos404_complementary_fourier.py",
+          "sha256": "299139c7431e1083970993ada9b1d2239191b651e4ad5a3f153526d7c772d088",
           "role": "evidence",
           "claims": [
-            "CERT-FACT-ERDOS404-CONDITIONAL-AVERAGING-CALIBRATION"
+            "CERT-FACT-ERDOS404-TARGET-COMPLEMENTARY-FOURIER-REPLAY"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact complementary Fourier moment and coarse smoothing checks."
+        },
+        {
+          "path": "factorial/verify_erdos404_fourier_histograms.cpp",
+          "sha256": "94312c841df081363482872e7a0dfd878138561147ef5577d18fa76948888cd7",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-TARGET-COMPLEMENTARY-FOURIER-REPLAY"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Integer cyclic difference histograms from exact mask counts."
+        },
+        {
+          "path": "factorial/generate_erdos404_prime257_width771_catalogue.cpp",
+          "sha256": "64339e1d1fefe895d5695a0419719ae5e6c98462e26ca87714ec9f59f62dbf95",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-PRIME257-UNIFORM-ELEVEN",
+            "CERT-FACT-ERDOS404-PRIME257-FIRST-DEPTH-TWELVE-BOUNDARIES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Deterministic interval generator for the three-layer early masks."
+        },
+        {
+          "path": "factorial/verify_erdos404_prime257_width771_catalogue.cpp",
+          "sha256": "c47e0bf62e434bfc28faec6cfe85af2fcb44dfd6c750521950e7f6a7f45f9990",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-PRIME257-UNIFORM-ELEVEN"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact all-parameter affine replay of the first-layer masks."
+        },
+        {
+          "path": "factorial/verify_erdos404_prime257_width771_depth12.cpp",
+          "sha256": "aa35d2e9cd819b435fdf80df3b614414bf09710726cef385710c74cc65320051",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-PRIME257-FIRST-DEPTH-TWELVE-BOUNDARIES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact three-layer union of high shifts on the specified parameter range."
+        },
+        {
+          "path": "factorial/verify_erdos404_prime257_width771_depth12_gpu.py",
+          "sha256": "a801ca2efec00f216349791a012865119ff7371edda8078f82caf71b3ffd976b",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-PRIME257-FIRST-DEPTH-TWELVE-BOUNDARIES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Optional CUDA host for the same integer union and hole test."
+        },
+        {
+          "path": "factorial/erdos404_prime41_size13_adaptive_switches.txt",
+          "sha256": "ed817d73d08e3efeebbd55ea578b475cd613d9355ffe235a1f464b3993a49191",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-PRIME41-DEPTH-THIRTEEN-EIGHT-FIBRES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Compatible adaptive signed pairs for eight fibres and a 533-class repair."
+        },
+        {
+          "path": "factorial/verify_erdos404_conditional_averaging.cpp",
+          "sha256": "1a1132abda4c4182d00a96bea9c1060ef399d95caf8854abdf4a151a3fda4749",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-CONDITIONAL-AVERAGING-CALIBRATION",
+            "CERT-FACT-ERDOS404-TARGET-COMPLEMENTARY-FOURIER-REPLAY"
           ],
           "dependencies": [],
           "gaps": [],
@@ -853462,7 +854039,8 @@
           "sha256": "78b51e16374aebbd6809ebba338917d48f8c15b8a2d8a13b8fb4e17a1310b7fb",
           "role": "evidence",
           "claims": [
-            "CERT-FACT-ERDOS404-CONDITIONAL-AVERAGING-CALIBRATION"
+            "CERT-FACT-ERDOS404-CONDITIONAL-AVERAGING-CALIBRATION",
+            "CERT-FACT-ERDOS404-TARGET-COMPLEMENTARY-FOURIER-REPLAY"
           ],
           "dependencies": [],
           "gaps": [],
@@ -853486,7 +854064,8 @@
           "sha256": "7adcc977fe99cf2cb626cc2a7528ce4911e1207464add3b440a87c0fc22cde4a",
           "role": "evidence",
           "claims": [
-            "CERT-FACT-ERDOS404-PRIME257-UNIFORM-TEN"
+            "CERT-FACT-ERDOS404-PRIME257-UNIFORM-TEN",
+            "CERT-FACT-ERDOS404-PRIME257-UNIFORM-ELEVEN"
           ],
           "dependencies": [],
           "gaps": [],
@@ -853498,7 +854077,8 @@
           "sha256": "1c2efaa4b4aad65f6bf14825844db2921a1a88fa365b61dd18be83b07fbc757b",
           "role": "evidence",
           "claims": [
-            "CERT-FACT-ERDOS404-PRIME257-UNIFORM-TEN"
+            "CERT-FACT-ERDOS404-PRIME257-UNIFORM-TEN",
+            "CERT-FACT-ERDOS404-PRIME257-UNIFORM-ELEVEN"
           ],
           "dependencies": [],
           "gaps": [],
@@ -853510,7 +854090,8 @@
           "sha256": "aeb05dd42716224be720c17a9fdc0e0499b57b71e3cd1e220c74a8593e56046a",
           "role": "evidence",
           "claims": [
-            "CERT-FACT-ERDOS404-PRIME257-UNIFORM-TEN"
+            "CERT-FACT-ERDOS404-PRIME257-UNIFORM-TEN",
+            "CERT-FACT-ERDOS404-PRIME257-FIRST-DEPTH-TWELVE-BOUNDARIES"
           ],
           "dependencies": [],
           "gaps": [],
@@ -853519,10 +854100,11 @@
         },
         {
           "path": "factorial/verify_erdos404_prime41_size13_early_menus.py",
-          "sha256": "fd0c97cb83f87827a7226d876058f4ad17bb1d818a67811b8f36083704e3f7ed",
+          "sha256": "519fdd61882d46d8b94115160c4bfe65b74e6a27f943ef4096c0cd71405c2c4f",
           "role": "evidence",
           "claims": [
-            "CERT-FACT-ERDOS404-PRIME41-DEPTH-THIRTEEN-SIX-FIBRES"
+            "CERT-FACT-ERDOS404-PRIME41-DEPTH-THIRTEEN-SIX-FIBRES",
+            "CERT-FACT-ERDOS404-PRIME41-DEPTH-THIRTEEN-EIGHT-FIBRES"
           ],
           "dependencies": [],
           "gaps": [],
@@ -853534,7 +854116,8 @@
           "sha256": "88faf459c8dc3979cc70d39c2473826ead76c8420cf8e3c9c8ad9f605893a7b2",
           "role": "evidence",
           "claims": [
-            "CERT-FACT-ERDOS404-PRIME41-DEPTH-THIRTEEN-SIX-FIBRES"
+            "CERT-FACT-ERDOS404-PRIME41-DEPTH-THIRTEEN-SIX-FIBRES",
+            "CERT-FACT-ERDOS404-PRIME41-DEPTH-THIRTEEN-EIGHT-FIBRES"
           ],
           "dependencies": [],
           "gaps": [],
@@ -853571,7 +854154,8 @@
           "role": "evidence",
           "claims": [
             "CERT-FACT-ERDOS404-PRIME257-UNIFORM-EIGHT",
-            "CERT-FACT-ERDOS404-PRIME257-UNIFORM-TEN"
+            "CERT-FACT-ERDOS404-PRIME257-UNIFORM-TEN",
+            "CERT-FACT-ERDOS404-PRIME257-FIRST-DEPTH-TWELVE-BOUNDARIES"
           ],
           "dependencies": [],
           "gaps": [],
@@ -853596,7 +854180,8 @@
           "role": "evidence",
           "claims": [
             "CERT-FACT-ERDOS404-PRIME257-UNIFORM-EIGHT",
-            "CERT-FACT-ERDOS404-PRIME257-UNIFORM-TEN"
+            "CERT-FACT-ERDOS404-PRIME257-UNIFORM-TEN",
+            "CERT-FACT-ERDOS404-PRIME257-FIRST-DEPTH-TWELVE-BOUNDARIES"
           ],
           "dependencies": [],
           "gaps": [],
@@ -853622,7 +854207,8 @@
           "claims": [
             "CERT-FACT-ERDOS404-CANDIDATE-PRIME-SIX-DIGITS",
             "CERT-FACT-ERDOS404-PRIME257-UNIFORM-EIGHT",
-            "CERT-FACT-ERDOS404-PRIME257-UNIFORM-TEN"
+            "CERT-FACT-ERDOS404-PRIME257-UNIFORM-TEN",
+            "CERT-FACT-ERDOS404-PRIME257-FIRST-DEPTH-TWELVE-BOUNDARIES"
           ],
           "dependencies": [],
           "gaps": [],
@@ -853650,7 +854236,8 @@
             "CERT-FACT-ERDOS404-EARLY-PROJECTED-SWITCHES",
             "CERT-FACT-ERDOS404-UNIFORM-DEPTH-TWELVE-ARCHIVE",
             "CERT-FACT-ERDOS404-ARCHIVED-DEPTH-THIRTEEN-FIBRES",
-            "CERT-FACT-ERDOS404-PRIME41-DEPTH-THIRTEEN-SIX-FIBRES"
+            "CERT-FACT-ERDOS404-PRIME41-DEPTH-THIRTEEN-SIX-FIBRES",
+            "CERT-FACT-ERDOS404-PRIME41-DEPTH-THIRTEEN-EIGHT-FIBRES"
           ],
           "dependencies": [],
           "gaps": [],
