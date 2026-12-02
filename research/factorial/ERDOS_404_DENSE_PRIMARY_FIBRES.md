@@ -1130,7 +1130,12 @@ coarse statistics.
 
 The [virtual phase-energy bounds](ERDOS_404_VIRTUAL_PHASE_ENERGY.md)
 control absolute primitive mass in finite factorial shells and give
-a valuation limit on small integer relations.
+a valuation limit on small integer relations. Conditional moments
+across separated blocks give exponential bounds for the fraction of
+very low-energy characters. Exact short-block spectra and overlapping
+bounded-order moments can nevertheless coincide with examples having
+large absolute mass. This makes relative phase alignment across the
+blocks a separate obligation in a growing-conductor estimate.
 
 **Proposition (Complementary high frequencies at a prescribed coarse target).**
 Let \(Q=PM\), with \(P=p^n\) and \(M=p^h\).
@@ -2336,6 +2341,132 @@ python3 "$src/verify_erdos404_prime257_width771_depth12_gpu.py" \
   .scratch/p257_width771_augmented_points.bin 0 66049 \
   --nvrtc "$nvrtc_library" --architecture sm_120
 ~~~
+
+**Theorem (Uniform depth-thirteen lifting in four factorial layers at 257).**
+Put \(p=257\). For every positive \(N\) divisible by \(p^{13}\),
+the 1028-term window covers modulo \(p^{16}\) in units of
+\((N-1028)!\). The construction combines one complete projected
+fibre in the trailing 771 terms with a disjoint two-digit palette.
+
+In the 771-term normalization, the depth-eight terminal cover
+and two ordinary anchor sets cover modulo \(p^{10}\), as in the
+depth-twelve construction. Put \(N=p^{13}u\). For each early mask
+let \(a_E=P_E(0)\) and \(b_E=P_E'(0)\), and let \(a_M,b_M\) have
+the corresponding meaning for each middle mask, with the middle
+sites already embedded in the 771-term window. The
+[direct arithmetic checker](verify_erdos404_prime257_depth13_inputs.py)
+evaluates the factorial products at \(0\) and \(p^{13}\)
+modulo \(p^{15}\). It verifies all anchor exclusions,
+\(p^{11}\mid a_E,a_M\), and \(p\mid b_M\).
+Since \(2\cdot13\ge15\), evaluation is exactly affine.
+After division by \(p^{11}\), the two contributions modulo
+\(p^4\) have the forms
+\[
+           a_E/p^{11}+p^2 u b_E,\qquad
+           a_M/p^{11}+p^3 u(b_M/p).
+\]
+The lower two digits of this sum are independent of \(u\). For
+a row \(x\bmod p^2\), combine masks with compatible lower digits.
+Carry into the upper two digits is included in the intercept.
+The resulting row catalogue is affine modulo \(p^2\) in \(u\).
+
+The [fibre replay](verify_erdos404_prime257_depth13_fibre.cpp)
+checks every row \(x\equiv0\bmod p\) and all \(p^2=66{,}049\)
+parameters, including \(u=0\). There are \(p^2\) target values in
+each row for every parameter. The 2,008,871 archived early masks
+and 59,228 new middle masks leave three holes at coordinates
+\((x,u,\mathrm{target})\)
+\[
+       (7196,50837,28721),\quad (47802,52642,54182),
+                       \quad (48830,64191,41840).
+\]
+The [three additional middle masks](erdos404_prime257_width771_depth13_middle_repairs.txt)
+repair them. The augmented replay covers all
+\(p^5=1{,}121{,}154{,}893{,}057\) pairs.
+Thus, above the \(p^{10}\) cutoff, the primary contains the
+entire zero class modulo \(p^2\) in the group of order \(p^5\).
+The full trailing three-layer construction may realize any target
+modulo \(p^{10}\) independently of the primary choice.
+
+Embed the trailing 771 sites in the four-layer window. The
+embedding multiplier \(F_p(N)\) has valuation one, and the nine
+new ordinary anchors cover the remaining first digit. They and the
+suffix anchors and terminal cover therefore account for every target
+modulo \(p^{11}\) in the four-layer normalization. Above that
+cutoff, the embedding multiplies the primary by a unit and
+therefore preserves its complete zero fibre. The
+[outer palette generator](generate_erdos404_prime257_width1028_depth13_palette.cpp)
+finds 66,049 masks in the new first layer that avoid those anchors,
+vanish modulo \(p^{11}\), and realize all projected shifts modulo
+\(p^2\) after division by \(p^{11}\). The arithmetic checker
+verifies this at zero modulo \(p^{13}\), which suffices because
+\(p^{13}\mid N\). For a required upper residue, use the outer
+palette to match its projected class and the primary fibre
+to match the remaining three digits. This leaves all lower
+digits unchanged and uses disjoint sites.
+
+The [middle generator](generate_erdos404_prime257_width771_depth13_middle.cpp)
+uses the width-514 join with the final derivative constraint
+removed, emitting masks whose projected class is zero. Only the
+first batch and the retained repairs are needed. Reuse the
+generated depth-eleven early archive from above.
+
+~~~sh
+src=research/factorial
+for task in generate_erdos404_prime257_width771_depth13_middle \
+            generate_erdos404_prime257_width1028_depth13_palette \
+            verify_erdos404_prime257_depth13_fibre; do
+  g++ -std=c++20 -O3 -march=native -Wall -Wextra -fopenmp \
+    "$src/$task.cpp" -o ".scratch/$task"
+done
+.scratch/generate_erdos404_prime257_width771_depth13_middle \
+  17000000 1 --witness > .scratch/p257_width771_r13_middle_base.txt
+cat .scratch/p257_width771_r13_middle_base.txt \
+  "$src/erdos404_prime257_width771_depth13_middle_repairs.txt" \
+  > .scratch/p257_width771_r13_middle_final.txt
+.scratch/generate_erdos404_prime257_width1028_depth13_palette \
+  > .scratch/p257_width1028_r13_palette.txt
+python3 "$src/verify_erdos404_prime257_depth13_inputs.py" early \
+  .scratch/p257_width771_interval_masks.txt .scratch/p257_width771_r13_early.bin
+python3 "$src/verify_erdos404_prime257_depth13_inputs.py" middle \
+  .scratch/p257_width771_r13_middle_final.txt .scratch/p257_width771_r13_middle_final_points.bin
+python3 "$src/verify_erdos404_prime257_depth13_inputs.py" palette \
+  .scratch/p257_width1028_r13_palette.txt
+.scratch/verify_erdos404_prime257_depth13_fibre \
+  .scratch/p257_width771_r13_early.bin .scratch/p257_width771_r13_middle_final_points.bin
+~~~
+
+The replay uses GCC 13.3.0 with OpenMP and CPython 3.12.3.
+The full replay from retained sources completed with zero holes.
+The coverage stage took 4 minutes 22 seconds with about 94 MiB
+resident memory in the recorded run.
+The generated files and decoded inputs have the following SHA-256 digests.
+
+| Input | SHA-256 |
+|---|---|
+| Early mask archive | 730a26cd6490275de21b17b6d8cff330f07b347ef79baa9768e48c53ac13be46 |
+| First middle batch, 59,228 projected witnesses | 52e28e09fe786525de0f2f4cbf3645dfc97ef699625f5aadb970a97e1b9b84f9 |
+| Augmented middle masks | f07ef0df77aa1fd1dff4effc32a180d51802d093ea06bc6689b7e4232a2fe2aa |
+| Outer palette | 95d87393ad1ba614a120c2b5a5dc20c276052cfe8d15d8cdb8025563959dc32c |
+| Decoded early affine points | 669ae1132e6ac6d2e5ee05f6bab94ba19e9328eeacd03f4316129b0391ee8693 |
+| Decoded augmented middle affine points | 6a267414d8d0d647e56cd2be96ec1bdb0208b7f81283e886ae829915bcb6ea01 |
+
+The original masks reproduced the three missing coordinates on the
+affected rows. Direct evaluation of the decoded affine points gives
+repair/early-witness index pairs (2, 1578306), (3, 1705229), and
+(1, 1895176) in the order above. Repair indices start at one and
+archive indices at zero. Injecting an anchor bit into an outer mask
+causes the arithmetic verifier to reject it.
+
+The prefix induction now crosses every jump through depth thirteen.
+At \(N=p^{14}\), the same local cover supplies thirteen of the
+fourteen missing digits. With \(1!\) fixed, this gives
+\[
+    f(1,257)\ge J_{257}(257^{14})-1
+               =21{,}420{,}211{,}827{,}980{,}042{,}552{,}076{,}525{,}132{,}557.
+\]
+Unbounded carry sizes remain open.
+
 
 ## What the local recurrence must control
 

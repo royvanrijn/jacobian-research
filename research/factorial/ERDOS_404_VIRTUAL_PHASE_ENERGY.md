@@ -467,3 +467,295 @@ valuation band. A uniform estimate at growing
 precision must control the combined phase constraints
 or attain useful losses from larger rows and mask
 catalogues.
+
+## Cross-layer phase alignment
+
+**Proposition (Large primitive mass with exact short-block ratios).**
+Fix \(p\) and windows of width \(W=\Theta(r)\), with \(D=J_p(W-1)\) and
+\(F=D+r\). Partition the sites into consecutive blocks of length at most
+\(L\), where \(L(\log(L+2))^2=o(r)\). Put
+\[
+ h=\lceil\log_p(64W^{L+1})\rceil,\qquad J=F-h.
+\]
+There are integer polynomial surrogate weights with the following
+properties.
+
+- At every boundary \(N\ge W\) divisible by \(p^r\) they agree with the
+  factorial weights modulo \(p^J\) and retain the first \(r-1\) digits
+  of every normalized unit.
+- The factorial recurrence holds identically inside every block.
+  At each boundary, the entire labeled phase distribution of each
+  block on every primitive shell through \(p^F\) is unchanged.
+- At the allowed boundary \(N=p^F\), at least
+  \(W-\lfloor W/p\rfloor\) primitive numerators at conductor \(p^F\)
+  have squared Fourier product greater than \(0.99\), even with all
+  sites in the product.
+
+Write \(F_j(X)=\prod_{i=1}^j(X-W+i)\), \(0\le j<W\), and
+\(e_j=J_p(W-1)-J_p(W-1-j)\).
+Choose a union of terminal blocks of length between \(T\) and \(T+L\),
+where \(T=O_p(L\log(L+2)+\log W)\) is large enough that
+\[
+             d^{L-1}p^{-d/p}\le \frac{1}{64W^2}\qquad(d\ge T).
+\]
+Such a choice follows by bounding \((L-1)\log d\) above by
+\(d\log p/(2p)\) for \(d\ge C_p L\log(L+2)\).
+Leave the terminal blocks unchanged. Pick a unit \(\alpha\) modulo
+\(p^F\) that inverts the unit part of the first unchanged specialized
+weight \(F_s(0)\). For each earlier block starting at \(s'\), put
+\(c=\max(J,e_{s'}+r-1)\) and let \(S\) be the least signed residue of
+\(\alpha F_{s'}(0)\) modulo \(p^c\).
+Choose an integer \(t\equiv \alpha^{-1}S-F_{s'}(0)\pmod{p^F}\).
+In this block set
+\[
+ \widetilde F_j(X)=(F_{s'}(X)+t)
+                        \prod_{i=s'+1}^j(X-W+i).
+\]
+Since \(p^c\mid t\) and the valuations of the factors at \(N\) equal
+those at zero, the weight change at \(j\) is divisible by both
+\(p^J\) and \(p^{e_j+r-1}\). At any such \(N\), the entire block has a
+common unit multiplier modulo \(p^{F-e_{s'}}\), congruent to one
+modulo \(p^{c-e_{s'}}\), relative to the genuine weights. Multiplying
+the character numerator by that unit permutes primitive characters.
+The labeled block phase law stays unchanged even with the numerator
+fixed modulo \(p^b\) for \(b\le c-e_{s'}\).
+
+At \(N=p^F\), evaluate the integer polynomials at zero modulo \(p^F\).
+After scaling by \(\alpha\), an unchanged terminal weight has a
+representative of height at most \(p^{e_s}(T+L)^{T+L}\).
+Its height divided by \(p^F\) is \(o(W^{-2})\), since \(e_s\le D\)
+and \((T+L)\log(T+L)=o(r)\).
+In an earlier block starting at distance \(d=W-1-s'\) from the
+terminal site, the scaled representative is \(S\) times at most
+\(L-1\) factors of magnitude at most \(d\). Its height divided by
+\(p^F\) is at most
+\[
+ \tfrac12 W^{L-1}p^{-h}
+       +\tfrac12 d^{L-1}p^{-1-J_p(d)}
+ \le \frac{1}{64W^2}.
+\]
+The first term uses the definition of \(h\) and the second uses
+\(J_p(d)\ge d/p-1\) and the choice of \(T\).
+For a primitive numerator \(a=m\alpha\bmod p^F\) with \(1\le m\le W\),
+all centered phases have magnitude at most \(1/(64W)\).
+The squared product is at least
+\(1-W\pi^2/(64W)^2>0.99\), by the sine bound and the product
+inequality for factors in \([0,1]\).
+
+The scaled subset sums also lie in an integer interval of length
+at most \(p^F/(64W)\), since this length bounds the total absolute
+height. For any lower class modulo \(p^n\), the corresponding
+upper support has size at most
+\(1+\lfloor p^{F-n}/(64W)\rfloor\). Multiplication by the unit
+\(\alpha\) permutes lower classes and preserves their support sizes.
+Thus the same data allow failure of support coverage.
+
+Equal-sized consecutive blocks can preserve \(W-O(W/L)\) exact
+recurrence edges, every short-block marginal spectrum at full
+conductor, and every global shell below the final \(O(L\log W)\)
+digits. These data allow unbounded absolute primitive mass.
+Preserving the labeled joint phase law at each adjacent pair
+forces global agreement of the squared product up to a frequency
+permutation. To see this, condition the first cosine square in
+a pair on its primitive maximum. If its weight has valuation
+\(e<F\), its normalized phase numerator is then
+\(\pm1\bmod p^{F-e}\). The second cosine square determines the
+successive weight ratio modulo \(p^{F-e}\) up to sign. Reassign
+site signs successively to align these ratios. A unit scaling
+the first weight then scales every later weight by the same ratio
+modulo \(p^F\), by induction on the recurrence. Site signs leave
+the squared Fourier factors invariant.
+
+The countermodel can also preserve overlapping finite moment
+tests. Consider all intervals of at most \(k\) sites and mixed
+moments with power at most \(m\) at each site. Require
+\(mkW^{k-1}<p^{r-h-b}\), where the frequency numerator is fixed
+to a primitive prefix of \(b\ge1\) digits. Increase the genuine tail
+to length at least \(m+k+2\), subject to
+\((T+L)\log(T+L)\le(1-\epsilon)r\log p\) for a fixed
+\(\epsilon>0\). This weaker bound still makes its scaled height
+\(o(W^{-2})\). Below or at conductor \(p^J\), the weights
+coincide. On a shell \(p^\ell\) above it, an interval crossing
+a changed cut has specialized cofactors of magnitude at least
+\(m+2\). The nonzero modes of the moment expansion are signed
+integer combinations with coefficients of magnitude at most
+\(m\). On dividing by its first weight, the last nonzero term
+dominates all earlier terms and the specialization has magnitude
+at most \(mkW^{k-1}\), by the argument in the
+[conditional moment estimate](#exponential-bound-for-low-energy-characters-on-short-blocks).
+After restoring that first weight of valuation \(e\le D\),
+the combination has valuation below \(J-b<\ell-b\).
+The surrogate agrees modulo \(p^J\), so averaging over the
+unfixed frequency digits kills the same nonzero modes in both
+models. Intervals wholly within a block or the genuine tail
+have the full conditional phase law, for \(b\le r-1\).
+For fixed \(L\) one may take both \(k\) and \(m\) proportional
+to \(r/\log r\), with sufficiently small constants, and \(b\)
+a positive fixed fraction of \(r\). Thus even overlapping
+tests of these lengths and moment orders at full conductor
+leave the absolute mass obstruction.
+
+The first distinguishing order can be located for a single
+changed edge at the affine-zero boundary. Divide out the earlier
+weight of valuation \(e\), so the genuine ratio modulo
+\(p^{F-e}\) is \(-d\) with \(1\le d<W\), and the surrogate
+ratio \(c'\) agrees modulo \(p^{J-e}>2d\). Rescale the primitive
+numerator by the earlier unit in each model. In the mixed moment
+with powers \(a\) and \(1\) of the two squared cosine factors, the
+frequencies have the form \(n+c's\) with \(|n|\le a\) and
+\(s=0,\pm1\). For \(a<d\), any nonzero mode has a nonzero
+representative \(n-ds\) modulo \(p^{J-e}\), so it averages to zero
+even on the primitive shell. At \(a=d\) the two modes
+\((n,s)=(d,1),(-d,-1)\) average to one in the genuine model.
+If the ratio has changed modulo \(p^{F-e}\), their primitive
+means in the surrogate are either zero or \(-1/(p-1)\) by
+subtraction of the nonprimitive characters. Their coefficients
+are \(4^{-(d+1)}\) each. Thus this first distinguishing mixed
+moment detects the exact edge, with a difference of order
+\(4^{-d}\) when the multiplier is large.
+
+An [exact large-conductor replay](verify_erdos404_block_phase_counterexample.py)
+uses \(p=257\), \(r=5000\), \(W=4010\), \(D=15\), and blocks of
+length four. It retains all weights through \(257^{5006}\), the
+first \(r-1\) unit digits, and 3607 of the 4009 exact recurrence
+edges. On the 3995 primitive frequencies \(m\alpha\), \(1\le m\le W\),
+the surrogate total mass is at least \(3995(1-90/128^2)\).
+The integer height check bounds the sum of absolute centered
+phases by \(3/128\) at each such frequency. For the genuine weights,
+checking only the first 512 sites gives at least 215 phases at
+distance at least \(1/4\) from an integer for each of the same
+frequencies. Their genuine mass is therefore at most
+\(3995\cdot 2^{-215}\). The comparison is on this explicit subset
+of the shell, whose full order is \(257^{5015}\). Run
+\(\texttt{python3 research/factorial/verify_erdos404_block_phase_counterexample.py}\)
+from the repository root with CPython 3.12.3.
+
+**Proposition (Exact effect of relative rotations at \(257^3\)).**
+For \(W=514\) and \(N=257^2u\), consider the ten alternating
+reservoirs with the nine ordinary anchors excluded per layer.
+For each reservoir and \(u=0,1\), multiply the later layer by a
+unit \(v\bmod 257^2\), keeping the earlier layer fixed.
+The [exact replay](verify_erdos404_cross_layer_rotations.cpp)
+bounds the primitive shell mass below \(1/40000\) for all 65,792
+rotations in each of the 20 cases. The narrower set \(v\equiv1\bmod
+257\) preserves the full weights modulo \(257^2\) and gives mass
+below \(1/900000\) in each case.
+
+For the replay let \(A(x)\) count early ordered mask pairs with
+difference \(p x\bmod p^3\), and let \(B(y)\) count late ordered
+pairs with difference \(p y\bmod p^3\).
+If \(A_0,B_0\) are the folds of these arrays to \(p\), the primitive
+mass at rotation \(v\) is
+\[
+ 4^{-n}\left(p^3\sum_{y\bmod p^2} A(-vy)B(y)
+             -p^2\sum_{y\bmod p}A_0(-vy)B_0(y)\right).
+\]
+The arrays are symmetric. On each nonzero valuation class write
+the unit as a power of a generator; rotating then becomes cyclic
+correlation in the exponent. The checker uses packed integer
+multiplication to obtain every coefficient and also evaluates the
+original expression directly at every rotation congruent to one
+modulo \(p\) and at additional spaced exponents.
+The recurrence uses \(N-W+j\) at offset \(j\), with no truncation
+of the factorial ratios.
+
+Selected exact results, rounded for display, for the rotations
+that preserve the lower conductor are as follows. Rank counts
+rotations with strictly smaller mass, out of 257.
+
+| Group (zero-based), \(u=1\) | Genuine mass | Median rotated mass | Maximum rotated mass | Genuine rank |
+|---:|---:|---:|---:|---:|
+| 3 | \(2.78463\cdot10^{-9}\) | \(7.79067\cdot10^{-9}\) | \(9.11189\cdot10^{-8}\) | 1 |
+| 6 | \(2.55502\cdot10^{-9}\) | \(4.59497\cdot10^{-9}\) | \(1.65390\cdot10^{-7}\) | 25 |
+| 8 | \(2.35640\cdot10^{-7}\) | \(2.50414\cdot10^{-8}\) | \(2.56819\cdot10^{-7}\) | 255 |
+
+For group 6, the earlier sitewise truncation at \(p^2\) gives mass
+above 40 even though every ratio-preserving rotation here gives
+mass below \(1.7\cdot10^{-7}\) in the same lower conductor class.
+The genuine alignment varies from near the minimum to near the
+maximum as the reservoir changes. This finite comparison separates
+the effect of changing local factorial ratios from rotating
+intact layers. The large-conductor countermodel above allows a
+joint alignment with much greater primitive mass.
+
+Replay with GCC 13.3.0 and GMP from the repository root.
+
+~~~sh
+g++ -std=c++20 -O3 -march=native -Wall -Wextra \
+  research/factorial/verify_erdos404_cross_layer_rotations.cpp \
+  -lgmpxx -lgmp -o .scratch/verify_erdos404_cross_layer_rotations
+for u in 0 1; do
+  for group in {0..9}; do
+    .scratch/verify_erdos404_cross_layer_rotations "$group" "$u" || exit
+  done
+done
+~~~
+
+## Exponential bound for low-energy characters on short blocks
+
+**Proposition (Conditional high moments across separated factorial blocks).**
+Let \(p^r\mid N\), \(N\ge W\), \(W\le p^r\), and work at conductor
+\(p^\ell\). Take ordered disjoint consecutive intervals of sites
+from later to earlier, with starting valuations \(e_1>\cdots>e_t\).
+Choose any subset of \(m_i\) sites in interval \(i\), of length \(L_i\).
+Put \(b_0=1\), \(b_i=\ell-e_i\), and require \(b_i>b_{i-1}\).
+For an integer \(K\ge1\), assume every specialized factor inside
+the intervals has magnitude at least \(K+2\) and
+\[
+         K L_i W^{L_i-1}<p^{\min(r,b_i-b_{i-1})}.
+\]
+Let \(E(a)\) be the phase energy of a reservoir containing the
+selected sites. Uniformly conditional on any nonzero first
+frequency digit, the fraction of characters with \(E(a)\le T\)
+is bounded by
+\[
+    2^{KT}\left(\frac{\pi}{2K}\right)^{\frac12\sum_i m_i}.
+\]
+The mean of \(\Phi(a)^K\) has the same bound without \(2^{KT}\).
+
+Set \(g(x)=1-\tfrac12\sin^2(\pi x)\).
+For one interval the conditional mean of
+\(\prod_{j}g(aF_j(N)/p^\ell)^K\) given the previous
+\(b_{i-1}\) digits is exactly \((\int_0^1g(x)^K\,dx)^{m_i}\).
+To show this, expand in Fourier modes, with coefficients
+indexed by \(|c_j|\le K\). Divide the linear combination of
+weights by the interval's first weight, leaving a combination of
+integer factorial ratios. At \(N=0\) the largest nonzero term
+dominates the sum of all earlier terms in magnitude. Indeed, the
+ratios increase in magnitude by a factor at least \(K+2\) at
+each step, so the earlier absolute sum is strictly less than
+\(K/(K+1)\) times the last ratio. The combination is thus a
+nonzero integer of absolute size at most \(K L_i W^{L_i-1}\)
+and valuation less than \(\min(r,b_i-b_{i-1})\). Replacing zero by
+\(N\) preserves this valuation because the ratios are integer
+polynomials and \(p^r\mid N\). Averaging over the unknown frequency
+digits annihilates each such term by orthogonality at precision
+\(p^{\ell-b_{i-1}}\). Only the all-zero mode remains. Each
+earlier-conditioned product is measurable at its own precision
+\(p^{b_i}\), so iterating the conditional equalities multiplies
+these moments across the intervals.
+
+On \([-1/2,1/2]\), \(g(x)^K\le e^{-2Kx^2}\), giving the stated
+integral bound. Concavity of \(\log(1-y/2)\) for \(0\le y\le1\)
+gives \(g(x)\ge 2^{-\sin^2(\pi x)}\). Thus a character of energy
+at most \(T\) contributes at least \(2^{-KT}\) to the moment.
+Finally \(\cos^2(\pi x)\le g(x)\) yields the claim for \(\Phi^K\).
+
+At a final shell \(\ell=D+r\) with \(W=\Theta(r)\) and \(D=r+o(r)\),
+one can use two intervals of length
+\(\lfloor(1-\delta)r\log p/\log W\rfloor\) for fixed
+\(0<\delta<1\). Place one near the end, omitting the last
+\(\lceil 2r^\beta+2\rceil\) sites, and the other near the start.
+For \(K=\lfloor r^\beta\rfloor\), \(0<\beta<1\), their
+starting valuations are \(D-o(r)\) and \(0\). The two available
+digit gaps are \(r+o(r)\) and \(r-o(r)\) respectively.
+If the reservoir occupies at least a fraction \(\rho\) of
+the sites in each interval, the fraction of characters of
+energy at most \(T=O(\log r)\) is at most
+\(p^{-(\rho(1-\delta)\beta+o(1))r}\).
+This yields an exponential estimate for the very low-energy
+band using the exact factorial factors. It leaves exponentially
+many frequencies in the absolute bound, since the shell has
+\(\Theta(p^{D+r})\) characters. Applying the layerwise
+unique-digit estimate on the same exposed digits would need
+a further joint argument.
