@@ -49220,7 +49220,7 @@
           "source": "factorial/image-rigidity/SFC_TRIANGLE_OVERLAP_MOMENTS.md"
         },
         {
-          "question": "Do there exist a prime p and an infinite increasing sequence a_1<a_2<... of positive indices whose partial factorial sums have p-adic valuations tending to infinity? Equivalently, does f(a,p)=infinity hold for some positive a and prime p by compactness? The recorded p=5 and a=1 route is sufficient. The existence of many cancelling starts in Z_p, with a Hausdorff dimension lower bound, gives no individual positive-integer start. A uniform prime-41 certificate gives f(1,41)>=199623130720, with the first unhandled carry boundary of size eight.",
+          "question": "Do there exist a prime p and an infinite increasing sequence a_1<a_2<... of positive indices whose partial factorial sums have p-adic valuations tending to infinity? Equivalently, does f(a,p)=infinity hold for some positive a and prime p by compactness? The recorded p=5 and a=1 route is sufficient. The existence of many cancelling starts in Z_p, with a Hausdorff dimension lower bound, gives no individual positive-integer start. At prime 41, f(1,41)>=199623130726, two digits short of closing the first size-eight jump.",
           "source": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
           "kind": "mathematical",
           "node": "GAP-FACT-ERDOS404-ANY-PRIME-INFINITE-SEQUENCE"
@@ -49240,7 +49240,7 @@
         {
           "node": "GAP-FACT-ERDOS404-PRIME41-UNBOUNDED-JUMPS",
           "kind": "mathematical",
-          "question": "Prove a sufficient carry lift for factorial subsums at prime 41 through all jumps of size at least eight, including unbounded jump sizes. The exact one-block and two-block proof covers all jumps through size seven. A uniform covering proof would give f(1,41)=infinity and solve the existence question in Erdős #404.",
+          "question": "At prime 41, prove that the anchored target lifts through all jumps of size at least eight, including unbounded sizes. The existing covers handle all smaller jumps and the first six digits at 41^8. Only a common compatible prefix carry and suffix residue are needed.",
           "source": "factorial/ERDOS_404_FACTORIAL_SUMS.md"
         },
         {
@@ -303654,7 +303654,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+            "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
             "locator": "Uniform lifting obligation and A local covering criterion at every carry boundary"
           }
         ],
@@ -303674,7 +303674,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+            "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
             "locator": "Uniform lifting obligation; Small completed special case"
           }
         ],
@@ -303694,7 +303694,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+            "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
             "locator": "Uniform lifting obligation; Small completed special case"
           }
         ],
@@ -303872,7 +303872,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+            "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
             "locator": "Small completed special case"
           }
         ]
@@ -304884,7 +304884,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+            "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
             "locator": "A local covering criterion at every carry boundary"
           },
           {
@@ -304907,7 +304907,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+            "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
             "locator": "Proposition (Arbitrarily large finite factorial-sum excess)."
           }
         ]
@@ -304925,7 +304925,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+            "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
             "locator": "Proposition (Finite root bound for each fixed pattern)."
           }
         ]
@@ -304943,7 +304943,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+            "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
             "locator": "Proposition (Finite root bound for each fixed pattern)."
           }
         ]
@@ -304961,7 +304961,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+            "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
             "locator": "Theorem (Hausdorff dimension of constructed cancelling starts)."
           }
         ]
@@ -304979,7 +304979,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+            "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
             "locator": "Theorem (Hausdorff dimension of constructed cancelling starts)."
           }
         ]
@@ -304997,7 +304997,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+            "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
             "locator": "A periodic alphabet criterion"
           }
         ],
@@ -305018,7 +305018,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+            "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
             "locator": "The two block choices"
           },
           {
@@ -305049,7 +305049,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+            "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
             "locator": "Theorem (Dyadic cancellation dimension and excess density)."
           }
         ],
@@ -305070,7 +305070,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+            "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
             "locator": "Theorem (Dyadic cancellation dimension and excess density)."
           }
         ],
@@ -305091,7 +305091,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+            "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
             "locator": "Proposition (Dyadic tails miss a residue modulo sixteen)."
           }
         ]
@@ -305109,7 +305109,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+            "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
             "locator": "Proposition (Minimum lookback for full residue coverage)."
           }
         ]
@@ -305127,7 +305127,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+            "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
             "locator": "Proposition (Full coverage below the first size-nine jump)."
           },
           {
@@ -305152,21 +305152,21 @@
         "topic": "factorial",
         "origin": "internal",
         "dependency_coverage": "partial",
-        "scope": "Do there exist a prime p and an infinite increasing sequence a_1<a_2<... of positive indices whose partial factorial sums have p-adic valuations tending to infinity? Equivalently, does f(a,p)=infinity hold for some positive a and prime p by compactness? The recorded p=5 and a=1 route is sufficient. The existence of many cancelling starts in Z_p, with a Hausdorff dimension lower bound, gives no individual positive-integer start. A uniform prime-41 certificate gives f(1,41)>=199623130720, with the first unhandled carry boundary of size eight.",
+        "scope": "Do there exist a prime p and an infinite increasing sequence a_1<a_2<... of positive indices whose partial factorial sums have p-adic valuations tending to infinity? Equivalently, does f(a,p)=infinity hold for some positive a and prime p by compactness? The recorded p=5 and a=1 route is sufficient. The existence of many cancelling starts in Z_p, with a Hausdorff dimension lower bound, gives no individual positive-integer start. At prime 41, f(1,41)>=199623130726, two digits short of closing the first size-eight jump.",
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+            "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
             "locator": "Opening question of Erdős and Graham, uniform lifting obligation and finite-excess proposition"
           },
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+            "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
             "locator": "Prime 41 and equal low residues"
           },
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+            "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
             "locator": "Theorem (Dyadic cancellation dimension and excess density)."
           }
         ],
@@ -305414,7 +305414,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+            "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
             "locator": "Proposition (Size of corrections at large jumps)."
           }
         ]
@@ -312720,7 +312720,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+            "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
             "locator": "Prime 41 and equal low residues"
           },
           {
@@ -312746,13 +312746,76 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+            "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
             "locator": "Prime 41 and equal low residues"
           },
           {
             "path": "factorial/verify_erdos404_prime41_packets.cpp",
             "sha256": "a98063a6cccfd942e695d0795f94af35a862fe47d77fe23208b9a6c0dabd8e7c",
             "locator": "Uniform finite covering computation"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-PRIME41-FIRST-SIZE-EIGHT-SIX-DIGITS",
+        "title": "Prime 41 reaches six digits into its first size-eight jump",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "For N=41^8, the subset sums of 2! through (N-1)! cover every residue modulo 41^199623130726. The six added digits follow from the same 41-term support modulo 41^6, so f(1,41)>=199623130726.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
+            "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
+            "locator": "Corollary (Six digits inside the first size-eight jump)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-SPARSE-SWITCH-LOCALIZATION",
+        "title": "Sparse factorial switches preserving the last attained layer localize",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "Fix p and let N=p^r, T=v_p((N-1)!). For 0<eta<1/2 and 2eta<rho<1, signed subsets of at most floor(eta log(r)/log(log(r))) factorials below N with valuation >=T have all indices within r^rho of N for sufficiently large r. At any boundary v_p(N)=r with polynomial lookback the same holds for 0<eta<rho<1. Fixed support caps give bounded terminal windows in both settings.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
+            "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
+            "locator": "Proposition (Localization of sparse factorial switches)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-SHORT-WINDOW-UPPER-RESIDUES",
+        "title": "Exact residue count in short factorial windows before large jumps",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "If v_p(N)=r, 2<=W<N and 3(W-1)!<p^r, the subsets of factorials at indices N-W through N-1 attain exactly 3*2^(W-2) residues modulo p^v_p(N!). The only collisions are adding the two final factorials together. At odd p, W of order r/log(r) gives a fibre above the last attained precision with exponentially many different upper residues. Per-fibre multiplicity under the stated sparse smaller-jump covers is conditional.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
+            "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
+            "locator": "Proposition (Distinct upper residues from short factorial windows)."
           }
         ],
         "independent_replay": false,
@@ -312772,7 +312835,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+            "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
             "locator": "A long finite dyadic carry"
           },
           {
@@ -312796,15 +312859,20 @@
         "topic": "factorial",
         "origin": "internal",
         "dependency_coverage": "partial",
-        "scope": "Prove a sufficient carry lift for factorial subsums at prime 41 through all jumps of size at least eight, including unbounded jump sizes. The exact one-block and two-block proof covers all jumps through size seven. A uniform covering proof would give f(1,41)=infinity and solve the existence question in Erdős #404.",
+        "scope": "At prime 41, prove that the anchored target lifts through all jumps of size at least eight, including unbounded sizes. The existing covers handle all smaller jumps and the first six digits at 41^8. Only a common compatible prefix carry and suffix residue are needed.",
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-            "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+            "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
             "locator": "Prime 41 and equal low residues"
+          },
+          {
+            "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
+            "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
+            "locator": "Variable-width switches and the cancellation target"
           }
         ],
-        "next_action": "Extend the localized choice of equal-lower-residue subsets beyond size seven. At size eight the direct suffix modulus 41^8 is too large for the current cyclic bitset, and a bounded single-block width cannot handle jumps of unbounded size."
+        "next_action": "Prove that the incoming carries and available upper residues overlap in at least one common low fibre at each growing jump. Use multi-factorial alternatives or allow the lower choices to change jointly. Short-window residue counts alone do not control this intersection."
       },
       {
         "id": "ARITH-ABC-FREY-FULL-RESIDUAL-IMAGE-ODD-GE5",
@@ -508731,7 +508799,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+          "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
           "locator": "Uniform lifting obligation; Small completed special case"
         },
         "dependency_coverage": "partial"
@@ -508746,7 +508814,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+          "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
           "locator": "Opening scope and compactness; choose p=5"
         }
       },
@@ -508760,7 +508828,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+          "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
           "locator": "Proposition (Full coverage below the first size-nine jump)."
         }
       },
@@ -508774,7 +508842,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+          "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
           "locator": "Proposition (Finite root bound for each fixed pattern)."
         },
         "dependency_coverage": "partial"
@@ -508790,7 +508858,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+          "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
           "locator": "Theorem (Hausdorff dimension of constructed cancelling starts)."
         },
         "dependency_coverage": "partial"
@@ -508805,7 +508873,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+          "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
           "locator": "A periodic alphabet criterion"
         }
       },
@@ -508820,7 +508888,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+          "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
           "locator": "Theorem (Dyadic cancellation dimension and excess density)."
         }
       },
@@ -508835,7 +508903,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+          "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
           "locator": "Theorem (Dyadic cancellation dimension and excess density)."
         }
       },
@@ -515631,9 +515699,24 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+          "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
           "locator": "Prime 41 and equal low residues"
         }
+      },
+      {
+        "id": "ERDOS404-PRIME41-SIX-DIGITS-INTO-FIRST-SIZE-EIGHT",
+        "premises": [
+          "FACT-ERDOS404-PRIME41-COVERAGE-BELOW-FIRST-SIZE-EIGHT",
+          "CERT-FACT-ERDOS404-PRIME41-UNIFORM-JUMPS-THROUGH-SEVEN"
+        ],
+        "conclusion": "FACT-ERDOS404-PRIME41-FIRST-SIZE-EIGHT-SIX-DIGITS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
+          "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
+          "locator": "Corollary (Six digits inside the first size-eight jump)."
+        },
+        "dependency_coverage": "complete"
       },
       {
         "id": "ERDOS404-PRIME41-UNBOUNDED-JUMPS-TO-EXISTENCE",
@@ -515646,7 +515729,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+          "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
           "locator": "Prime 41 and equal low residues"
         }
       },
@@ -626983,6 +627066,78 @@
           "resource_type": "paper",
           "title_status": "source_title",
           "verification_basis": "Author-uploaded primary text. Inspected Theorems 4.2 and 5.1 and Proposition 10.1. The two-term estimate does not bound the maximum from above."
+        },
+        {
+          "id": "REF-FACT-BADO-AUTOMATIC-LIFTING-2026",
+          "title": "Automatic p-Adic Lifting and Exact Values for Factorial Subsums",
+          "citation": "Idriss Olivier Bado, International Journal of Advanced Mathematical Sciences 12(2), 127–136, 30 November 2026, DOI 10.14419/n7vecj22.",
+          "identifiers": {},
+          "urls": [
+            "https://www.sciencepubco.com/index.php/IJAMS/article/view/38547"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
+              "locator": "Variable-width switches and the cancellation target",
+              "nodes": [
+                "GAP-FACT-ERDOS404-PRIME41-UNBOUNDED-JUMPS"
+              ],
+              "role": "context"
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read the publisher PDF, which carries the title On the p-Adic Valuation of Sums of Distinct Factorials. Checked Theorem 4.2, Corollary 4.4 and Theorem 6.1."
+        },
+        {
+          "id": "REF-FACT-HAJDU-PAPP-FACTORIAL-UNIT-DENSITIES",
+          "title": "On asymptotic density properties of the sequence (n!)",
+          "citation": "Lajos Hajdu and András Papp, Theorems 2.1–2.2.",
+          "identifiers": {},
+          "urls": [
+            "https://math.unideb.hu/sites/default/files/inline-files/factsqp_revised.pdf#page=5"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
+              "locator": "Variable-width switches and the cancellation target",
+              "nodes": [
+                "GAP-FACT-ERDOS404-PRIME41-UNBOUNDED-JUMPS"
+              ],
+              "role": "context"
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read the authors’ text. The valuation congruences and factorial-unit moduli are fixed."
+        },
+        {
+          "id": "REF-FACT-HOWE-ET-AL-TRANSLATED-FACTORIAL-UNITS",
+          "title": "Joint distribution of factorial units and valuations in translated intervals",
+          "citation": "Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer, hexagon:2611.00310v1, Theorem 1.1.",
+          "identifiers": {},
+          "urls": [
+            "https://hexagonmath.org/pdf/2611.00310v1"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
+              "locator": "Variable-width switches and the cancellation target",
+              "nodes": [
+                "GAP-FACT-ERDOS404-PRIME41-UNBOUNDED-JUMPS"
+              ],
+              "role": "context"
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read the primary PDF. The bound is uniform in the interval start for fixed valuation and unit moduli."
         },
         {
           "id": "REF-FACT-ANASHIN-KHRENNIKOV-FACTORIAL-CLASS-B",
@@ -841316,7 +841471,7 @@
         },
         {
           "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
-          "sha256": "1c9de796307a4716dca75babeb635a354f9d99b41700064b47908e80a91443bb",
+          "sha256": "55957eabdbd2eb1c4858b464cea47070418cae4f4618df7d4b289eda91ce294d",
           "role": "proof",
           "claims": [
             "FACT-ERDOS404-THREE-ADIC-CLASS-SIX",
@@ -841333,7 +841488,10 @@
             "FACT-ERDOS404-DYADIC-EXACT-EXCESS-THROUGH-EIGHTY",
             "CERT-FACT-ERDOS404-DYADIC-VARIABLE-ALPHABETS",
             "FACT-ERDOS404-DYADIC-DIMENSION-AND-EXCESS-DENSITY",
-            "FACT-ERDOS404-PRIME41-DIMENSION-AND-EXCESS-DENSITY"
+            "FACT-ERDOS404-PRIME41-DIMENSION-AND-EXCESS-DENSITY",
+            "FACT-ERDOS404-PRIME41-FIRST-SIZE-EIGHT-SIX-DIGITS",
+            "FACT-ERDOS404-SPARSE-SWITCH-LOCALIZATION",
+            "FACT-ERDOS404-SHORT-WINDOW-UPPER-RESIDUES"
           ],
           "dependencies": [
             "SRC-FACT-ERDOS404-FIXED-PATTERN-ROOT-PROOF",
@@ -841428,7 +841586,7 @@
             {
               "locator": "Proposition (Exact dyadic excess at start 34).",
               "kind": "proposition",
-              "line": 577,
+              "line": 745,
               "title": "Proposition (Exact dyadic excess at start 34).",
               "nodes": [
                 "FACT-ERDOS404-DYADIC-EXACT-EXCESS-THROUGH-EIGHTY"
@@ -841438,16 +841596,46 @@
             {
               "locator": "Theorem (Dyadic cancellation dimension and excess density).",
               "kind": "theorem",
-              "line": 627,
+              "line": 794,
               "title": "Theorem (Dyadic cancellation dimension and excess density).",
               "nodes": [
                 "FACT-ERDOS404-DYADIC-DIMENSION-AND-EXCESS-DENSITY",
                 "FACT-ERDOS404-PRIME41-DIMENSION-AND-EXCESS-DENSITY"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Six digits inside the first size-eight jump).",
+              "kind": "corollary",
+              "line": 573,
+              "title": "Corollary (Six digits inside the first size-eight jump).",
+              "nodes": [
+                "FACT-ERDOS404-PRIME41-FIRST-SIZE-EIGHT-SIX-DIGITS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Localization of sparse factorial switches).",
+              "kind": "proposition",
+              "line": 600,
+              "title": "Proposition (Localization of sparse factorial switches).",
+              "nodes": [
+                "FACT-ERDOS404-SPARSE-SWITCH-LOCALIZATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Distinct upper residues from short factorial windows).",
+              "kind": "proposition",
+              "line": 669,
+              "title": "Proposition (Distinct upper residues from short factorial windows).",
+              "nodes": [
+                "FACT-ERDOS404-SHORT-WINDOW-UPPER-RESIDUES"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "The fixed-pattern analytic obstruction and large-dimensional p-adic starts complement the exact factorial blocks. Positive-integer membership and uniform lifting remain open. The prime-41 two-block coverage handles every size-seven boundary and yields precision 199623130720. The dyadic carry calculation gives an exact first failure at all forty even starts through 80. Periodically varying residue alphabets give improved dimension bounds at two and 41 and quantitative lower bounds for the density of positive starts admitting finite-precision cancellation."
+          "explanation": "The fixed-pattern analytic obstruction and large-dimensional p-adic starts complement the exact factorial blocks. Positive-integer membership and uniform lifting remain open. The prime-41 two-block coverage handles every size-seven boundary, and the same certificate yields precision 199623130726 inside the first size-eight jump. Sparse switch localization and exact short-window residue counts constrain the cancellation-only lifting route. The dyadic carry calculation gives an exact first failure at all forty even starts through 80. Periodically varying residue alphabets give improved dimension bounds at two and 41 and quantitative lower bounds for the density of positive starts admitting finite-precision cancellation."
         },
         {
           "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",

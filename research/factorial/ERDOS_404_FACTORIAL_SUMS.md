@@ -569,9 +569,177 @@ OMP_NUM_THREADS=12 /tmp/verify_erdos404_prime41_packets
 Induction applies at every boundary through \(N=p^8-p\).
 There \(J(N)=\sum_{i=1}^{7}p^i-7=199623130720\).
 Selecting residue \(-1\) and putting back \(1!\) proves the
-lower bound. A uniform extension through jumps of unbounded
-size remains open. The first size-eight boundary requires
-an additional argument.
+stated lower bound.
+
+**Corollary (Six digits inside the first size-eight jump).**
+At \(N=41^8\), the final 41 factorials, normalized by \((N-41)!\),
+have the same weights modulo \(41^6\) as the certified block before
+\(41^6\). The earlier factorials already cover all residues modulo
+\(41^{J(N-41)}\). Adding the final block therefore gives full coverage
+modulo \(41^{199623130726}\), so \(f(1,41)\ge199623130726\).
+This uses the existing sixth-power certificate. The last two digits of
+the first size-eight jump and the uniform extension remain open.
+
+## Variable-width switches and the cancellation target
+
+Bado's [Theorem 4.2 and Corollary 4.4](https://www.sciencepubco.com/index.php/IJAMS/article/view/38547)
+apply at an attained positive normalized valuation \(t\). One retains
+the terms below \(t\), then chooses a subset in the full valuation layer
+to correct the next digit. If the first failure beyond level one is at
+a boundary \(N\) with \(v_p(N)=r\), its normalized precision is between
+\(J(N-1)-J(a)+2\) and \(J(N-1)-J(a)+r\), inclusive. Theorem 6.1 gives
+exact finite values on classes of starts with a fixed window \(h\ne2\)
+and \(v_p(a+h)>\kappa_{p,h}\). For a long window before a growing jump,
+the distribution results of [Hajdu and Papp, Theorems 2.1–2.2](https://math.unideb.hu/sites/default/files/inline-files/factsqp_revised.pdf#page=5)
+and [Howe, Huffman, Kohlmeyer and Kruer, Theorem 1.1](https://hexagonmath.org/pdf/2611.00310v1)
+concern the separately normalized factorial units at fixed moduli. Here
+the valuation offsets must be retained, and the precision and low-residue
+conditioning grow with the jump.
+
+### Localization of sparse switches
+
+**Proposition (Localization of sparse factorial switches).**
+Fix a prime \(p\) and \(0<\eta<1/2\). Put \(N=p^r\)
+and \(T=J_p(N-1)\). For any \(2\eta<\rho<1\) and all sufficiently
+large \(r\), every signed sum of at most
+\(k=\lfloor\eta\log r/\log\log r\rfloor\) distinct positive factorials
+with indices below \(N\) and valuation at least \(T\) has all its terms
+within \(r^\rho\) indices of \(N\). For a fixed number of terms the
+window is bounded independently of \(r\).
+
+For the proof, partition the sum into inclusion-minimal nonempty signed
+subsets whose sum is zero modulo \(p^T\). In one such subset let
+\(n=n_1<\cdots<n_m<N\), put \(w=N-n\), \(d_i=n_i-n\), and write its
+prefix sums as \(S_i=n!P_i(n)\), where
+\[
+ P_i(X)=\sum_{j=1}^i e_j\prod_{h=1}^{d_j}(X+h),\qquad e_j\in\{-1,1\}.
+\]
+For \(i<m\), minimality gives \(v_p(S_i)<T\). The remaining terms
+are divisible by \(p^{J_p(n_{i+1})}\), so \(J_p(n_{i+1})\le v_p(S_i)\).
+Counting multiples of \(p\) between the indices bounds the next offset
+by \(d_{i+1}+1\le p(v_p(P_i(n))+2)\). The full sum has valuation at
+least \(T\), so the analogous terminal bound is
+\(w\le p(v_p(P_m(n))+2)\) when the valuation is finite.
+
+The only nonempty signed relation at the specialization \(X=-w\)
+is the pair with equal signs at \(N-2,N-1\). Indeed, divide \(P_i(-w)\)
+by \((w-1)!\) and remove a common sign to get a sum of
+\((-1)^h/h!\) with coefficients in \(\{-1,0,1\}\), where \(h=N-1-n_j\).
+When the first nonzero term has \(h\ge1\), its modulus exceeds the sum
+of all later moduli. The terms at \(h=0,1\) have equal moduli. Their
+net value must vanish for the sum to vanish, since the tail has modulus
+less than one, and then the tail must be empty by the same dominance
+test. The exceptional pair cannot occur as a proper prefix. As a full
+packet it is already within two positions of \(N\). In all other cases
+\(P_i(-w)\ne0\). The ordinary signed sums are nonzero as well, since
+each positive factorial from \(2!\) onward exceeds the sum of all the
+preceding positive factorials.
+
+The bound \(|P_i(n)|\le k N^{d_i}\) first gives
+\(d_i+1\le U^{i-1}\) and \(w\le U^m\), with
+\(U=C_p(1+r+\log(k+1))\) for a sufficiently large constant \(C_p\).
+Use the same recurrence with
+\(B=C_p(1+\log(k+1)+\log(w+1))\). The preliminary bound gives
+\(B=O_p(k\log r)\) and \(B^k\le r^{2\eta+o(1)}<r\).
+If \(d_i+1\le B^{i-1}\), the bound \(|P_i(-w)|\le k w^{d_i}\)
+implies \(v_p(P_i(-w))\le B^i<r\). The congruence
+\(P_i(n)\equiv P_i(-w)\pmod{p^r}\) gives the same valuation at \(n\).
+The next-offset and terminal bounds now give \(d_{i+1}+1\le B^i\)
+and \(w\le B^m\), respectively, because
+\(p(2+\log_p k+d_i\log_p w)\le B(d_i+1)\) with \(C_p\) sufficiently
+large. This proves \(w\le r^\rho\).
+For fixed \(k\), the sharpened bound \(w\le B^k\) also gives
+\(w=O_{p,k}(1)\).
+
+For arbitrary \(N\) with \(v_p(N)=r\) and a lookback bounded by
+\(r^c\) for a fixed \(c>0\), start the second estimate directly from
+\(w\le r^c\). Then \(B=O_{p,c}(\log r)\) and the same proof works
+for \(0<\eta<1\) and \(\eta<\rho<1\). The fixed term cap still
+gives a bounded window, uniformly over these boundary classes.
+
+Thus independently switchable pairs of subset fillings with at most
+\(k\) changed terms each, individually agreeing modulo \(p^T\),
+can provide only \(2^{\lfloor r^\rho\rfloor}\) distinct choices from a
+fixed filling at \(N=p^r\). Full upper coverage needs \(p^r\)
+choices. This leaves schemes with more terms per switch, switches that
+preserve a lower precision and jointly correct the intermediate digits,
+and cancellation at a specific target.
+
+### Growing families with a common low residue
+
+**Proposition (Distinct upper residues from short factorial windows).**
+Let \(r=v_p(N)\), \(T=J_p(N-1)\), and take \(2\le W<N\) with
+\(3(W-1)!<p^r\). Put \(A=N-W\) and \(D=T-J_p(A)=J_p(W-1)\).
+Normalize the factorials on \([A,N)\) by \(A!\). Modulo \(p^r\) they
+are the weights at \(A=-W\). If two subsets agree modulo
+\(p^{D+r}\), their specialized signed difference is an integer of
+modulus less than \(3(W-1)!\) divisible by \(p^r\), hence zero.
+The reverse reciprocal factorial argument above then says that the
+two subsets differ only by adding both final terms to one of them.
+Conversely this addition has valuation \(D+r\) after normalization,
+since \((N-2)!+(N-1)!=N(N-2)!\). Thus there are exactly
+\(3\cdot2^{W-2}\) different residues modulo \(p^{D+r}\).
+
+Some residue modulo \(p^D\) has at least \(3\cdot2^{W-2}/p^D\)
+distinct upper residues. For every odd prime, any sufficiently small
+constant times \(r/\log r\) is an admissible width for large \(r\).
+The lower bound on that fibre grows as
+\(p^{(\log_p2-1/(p-1))W-O_p(1)}\). The fibre is selected by averaging.
+
+There is a conditional bound for every fibre that uses sparse covering
+windows at smaller jumps. Suppose additionally that \(W=p^s\) with
+\(s<r\). For each \(2\le j<s\), suppose every interior size-\(j\)
+boundary has a covering window of length at most \(K_j\le p^j\), a
+multiple of \(p\). Fix one such window at each boundary. An ordinary
+\(p\)-term layer that meets none of these windows can reserve one term,
+except that the final layer is kept empty. There are at least
+\[
+ M=\frac{W}{p}-1-\sum_{j=2}^{s-1}\frac{W}{p^j}\frac{K_j}{p}
+\]
+reserved terms, using the bound \(W/p^j\) on the number of size-\(j\)
+boundaries. Each covering window fits after \(A\), since the first
+possible size-\(j\) boundary is at least \(p^j\) indices after \(A\).
+Every size-\(j\) cover is still available in the nonreserved terms.
+Each size-one boundary can use at least \(p-1\) terms from the layer
+immediately before it. The block induction up to \(N-p\) therefore
+covers every low residue modulo \(p^D\) with the nonreserved terms.
+After selecting an arbitrary subset of reserved terms, correct the
+desired low residue with those nonreserved terms. Distinct reserve
+choices yield distinct upper residues by the collision description,
+since the final layer is empty in all these fillings. Hence each low
+fibre has at least \(2^{\max(0,M)}\) upper residues. This gives many
+choices when \(\sum_{j=2}^{s-1}K_j/p^j\) stays bounded away from one.
+The bound does not locate those residues in the upper group.
+
+### A sufficient estimate at the target
+
+For any \(2\le A<N\), put \(L=J_p(A)\), \(D=T-L\) and \(Q=p^r\).
+Let \(C\) be the residues modulo \(p^D Q\) of
+\(-(1+\sum_{2\le i<A}\epsilon_i i!)/p^L\) from prefixes for which
+this quotient is integral. Let \(S\) be the subset support of
+\(i!/p^L\) for \(A\le i<N\), in the same group. Write
+\(C_b=\{u:b+p^D u\in C\}\) and \(S_b=\{u:b+p^D u\in S\}\) in
+\(\mathbb Z/Q\mathbb Z\), for \(0\le b<p^D\). The boundary lifts
+exactly when \(C_b\cap S_b\) is nonempty for some \(b\). All later
+factorials vanish at this precision.
+
+For any probabilities \(\mu,\nu\) supported on \(C_b,S_b\), take
+\(\widehat\mu(t)=\sum_x\mu(x)e^{2\pi itx/Q}\) and define
+\(\widehat\nu\) likewise. Fourier inversion gives the probability of
+matching the upper residues as
+\[
+ \frac{1}{Q}\left(1+\sum_{t=1}^{Q-1}
+                   \widehat\mu(t)\overline{\widehat\nu(t)}\right).
+\]
+In particular, Cauchy–Schwarz and Parseval suffice if
+\((Q\sum_x\mu(x)^2-1)(Q\sum_x\nu(x)^2-1)<1\) for one common low
+residue. Directly, \(|C_b|+|S_b|>Q\) suffices as well. If the suffix
+comes from disjoint binary switches with low-residue agreement, its
+Fourier transform is a phase times the product of the switch factors
+\((1+e^{2\pi it\delta/Q})/2\), with \(\delta\) the upper change of
+each switch. The missing step is a lower bound for the overlap in a
+common fibre at growing \(r\). A large fibre selected by averaging
+or coverage of the lower digits alone does not give that bound.
 
 ## A long finite dyadic carry
 
