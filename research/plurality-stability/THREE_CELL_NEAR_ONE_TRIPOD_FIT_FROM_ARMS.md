@@ -20,8 +20,23 @@ bounded ball and every noise radius \(s\) with
                   S_0\le s,\qquad es\le\ell_0
 \]
 there is a constant, binary halfplane, or regular tripod template
-with label area error at most \(\xi s^2\) in \(B_{16s}\). Enlarging
-\(S_0\) using the onset radius in (P6), the closed winner sets
+with label area error at most \(\xi s^2\) in \(B_{16s}\).
+For centers in a physical \(B_M\) and coarse mismatch at most
+\(10^{-8}\), (MF1) and (MF8) give explicit choices. Take
+\(\epsilon=\min(1,\xi/256)\) and its \(\lambda=\epsilon^2/(2\cdot10^{20})\).
+Use the physical mesoscopic scale \(\ell=16es\). It suffices to set
+\[
+ S_0=\frac{10^{22}}{16\lambda^{5/2}},\qquad
+ \ell_0=\min\left\{\frac{10^{-12}}{16K(2+M)},
+       \frac{\lambda}{16(4.56\cdot10^{10}+67(1+M))K^2}\right\},
+ \qquad K=2053 ,
+\]
+and impose \(e(2+M)\le10^{-33}\).
+Area in noise coordinates is multiplied by \((16s)^2\) when the fitted
+unit disk is returned to \(B_{16s}\).
+[Direct mesoscopic fit and Gaussian transfer](THREE_CELL_NEAR_ONE_DIRECT_MESOSCOPIC_FIT.md)
+
+Enlarging \(S_0\) using the onset radius in (P6), the closed winner sets
 in \(B_{8s}\) differ in local distance from the template sets
 by at most \(C\sqrt{\xi}s\). This estimate follows on the
 actual-winner side from the density at any active winner. On
@@ -286,8 +301,8 @@ triple follows from the uniform effective mesoscopic
 test, explicit binary window estimates, and the
 Gaussian comparison. The input of a separately
 enumerated three-label microscopic fit can be
-replaced by this ordered construction. It does not
-evaluate the uniform mesoscopic return thresholds.
+replaced by this ordered construction with the explicit
+mesoscopic area-fit choices above.
 The remaining chart steps are the uniqueness and
 orientation propagation on bounded physical regions,
 exterior confinement and the R17 tolerances. The

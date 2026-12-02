@@ -284,6 +284,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Uniform tangent alignment and graph closeness on physical compact sets | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE.md) |
 | A midpoint correction gives exact Gaussian torque conservation about the Gaussian center | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_AFFINE_TORQUE.md) |
 | Microscopic and mesoscopic three-cell model tests terminate | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_MULTISCALE_RIGIDITY.md) |
+| A three-jump boundary trace gives explicit mesoscopic model fitting | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_DIRECT_MESOSCOPIC_FIT.md) |
 | Uniform Gaussian nonlinear comparison for small graphs away from the vertex | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE.md) |
 | Relative control of near-one Gaussian interactions and regret in the extreme exterior | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE.md) |
 | Angular mode deficits and prefix obstruction for compatible three-arc slices | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_OBSTRUCTIONS.md) |
@@ -611,6 +612,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | A directed shared-head subtree closes the principal representative across the three-quarter band | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Adaptive shared-head batch replay closes 175 additional original three-quarter-band representatives | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Joint projected-head linear certificates close 182 additional full-band representatives | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
+| Shared centroid and projected second moments close full-band contact subtrees | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Exact rational PSD directions provide a directed coarse-child point ray | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | A shared lifted head enforces common low-degree energies and retains box-mixture slack | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | A directed normal-strip price bound on the signed-regret scale | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |

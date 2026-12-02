@@ -2465,6 +2465,17 @@ three updated profiles.
 [Higher-band subtree replay](check_three_cell_signed_contact_high_band_subtrees.py) ·
 [Retained higher-band overlays](three_cell_signed_contact_high_band_subtrees_verification.json.xz)
 
+Two more whole broad parents close with one four-ray directed chain each,
+without splitting the head. These chains are valid on the entire
+\([79/100,91/100]\) and use only the shared-head cone. The larger of the
+two normalized upper bounds is below \(-0.0016\). The search checked
+100 selected parents at the right endpoint, of which 18 replayed at
+that endpoint. Only the two retained parents completed the whole-band
+test. The broad spatial overlay now excludes sixteen original parents
+and leaves 2,500 representatives by itself. With the earlier disjoint
+unsigned witness, each narrower higher band has 2,495 remaining before
+the centroid-coupled LP overlay below.
+
 ## Directed joint projected-head LP
 
 On the correlation band the existing actual-head test requires
@@ -2529,3 +2540,33 @@ band. The compressed certificate is 44,832 bytes.
 
 [Projected LP checker](check_three_cell_signed_contact_projected_lp.py) ·
 [Directed complete-subtree receipt](three_cell_signed_contact_projected_lp_verification.json.xz)
+
+### Coupled centroid and projected second moments
+
+The projected upper bound can keep the three centroid coordinates in the same linear program as the six quadratic Hermite coordinates. Fix a direction and a label, and let \(m=\mathbb E[Zh(Z)]\) and \(v=\mathbb E[Z^2h(Z)]\), where \(0\le h\le1\) is the conditional label probability and \(Z\sim N(0,1)\). For \(a<b\),
+\[
+q(Z)h(Z)\ge\min(q(Z),0),\qquad q(z)=(z-a)(z-b).
+\]
+Thus \(v\ge (a+b)m + b_p(a,b)\), where \(p=\mathbb E h\) and \(b_p(a,b)=\mathbb E\min(q(Z),0)-abp\). Applying the same inequality to \(1-h\) and reflecting \(Z\) yields valid affine upper bounds for \(v\). The replay uses the existing directed support-intercept routine at \(p=1/3,2/3\), with a finite bank of slopes. For each of the 14 projection directions it retains affine rows in the actual \(m\) and \(v\). The choice of support slopes affects strength. Each chosen row remains valid throughout the subbox. Outward coefficient errors in the rows are charged against the retained box.
+
+Add one shared variable \(w=W_1\) and the existing three variables \(z_j=x_j^2+y_j^2+(x_j+y_j)^2\) for the quadratic head, with \(W_2=\sum_j z_j\). The relaxation uses affine tangents and box upper bounds for the squares, the centroid secant, the centroid PSD and \(D_3\) rows, and \(w+\sum_jz_j\le2/3\). The same \(w,z_j\) also satisfy the certified unconditional spectral support rows. The objective \(2u w+u^2\sum_jz_j\), with \(u\) the upper endpoint of the correlation band, must reach the directed lower bound from the contact value and derivative. For any proposed rational nonnegative multiplier \(\lambda\), an exact upper bound over \(Ax\le b\) and \(l\le x\le h\) is
+\[
+  \lambda^{\mathsf T}b+\sum_j\max\{(c-A^{\mathsf T}\lambda)_j l_j,(c-A^{\mathsf T}\lambda)_j h_j\}.
+\]
+Numerical optimization proposes multipliers. Every accepted terminal strictly separates the directed necessary lower bound using this rational estimate.
+
+Two targeted waves exclude 160 additional original-root representatives throughout \([749/1000,751/1000]\). Exact replay checks 2,874 coupled LP leaves and 2,452 inherited directed leaves. The previous projected LP, run on the same selected parents with the same split policy and depth caps, closes 37. The further reduction leaves 1,730 representatives across the wide band and 1,728 across the narrower common signed-replay interval. The completed trees are proof for their respective parent boxes. These counts leave open boxes throughout the band.
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_signed_contact_centroid_lp.py --verify --workers 6
+
+[Verifier](check_three_cell_signed_contact_centroid_lp.py) · [Receipt](three_cell_signed_contact_centroid_lp_verification.json.xz)
+
+### Coupled centroid replay on the wider band
+
+The same centroid-coupled rows close 21 new original-root parents throughout \([79/100,91/100]\). Their compact receipt retains 1,949 LP terminals and 205 inherited directed terminals. The replay starts from the independent broad archive, checks the exact parent boxes, and checks disjointness from the earlier broad overlay. Three of these paths are already covered by the earlier narrow replay near \(0.85\). The two new spatial and 21 new centroid-coupled broad paths are disjoint. With the older overlays, their union leaves 2,479 representatives on \([0.79,0.91]\), 2,477 on \([0.849,0.851]\), and 2,474 on \([0.8995,0.9005]\). The replay uses the broad band's existing spectral rows and no frozen spatial quadratures.
+
+The unsplit broad derivative bound loses most of the available margin. Put \(C(r)=3(S_r(T)-1/3)-rS'_r(T)\). Since \(W_2\ge0\), monotonic decrease of \(C(r)/r\) on a band \([l,u]\) would imply the single band inequality \(2uW_1+u^2W_2\ge C(u)\). In a directed diagnostic on 16 equal subintervals of \([79/100,91/100]\), the largest upper bound for \(rC'(r)-C(r)\) was below \(-0.415\). This raises the broad threshold from about \(0.1040\) to \(0.41359\). A further run at the stronger threshold closed none of the next 96 ranked parents through depth ten. Four independently tested rate subdivisions closed none of 32 other ranked parents through depth nine. The recorded 21-parent replay uses the unsplit threshold; these diagnostics give no additional frontier exclusions.
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_signed_contact_high_centroid_lp.py --verify --workers 6
+
+[Wider-band verifier](check_three_cell_signed_contact_high_centroid_lp.py) · [Wider-band receipt](three_cell_signed_contact_high_centroid_lp_verification.json.xz)

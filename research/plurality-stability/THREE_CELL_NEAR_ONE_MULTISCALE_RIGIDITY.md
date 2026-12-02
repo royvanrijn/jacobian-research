@@ -84,6 +84,14 @@ enumeration terminates and returns \(K,\eta\).
 
 ## The mesoscopic test
 
+The [direct mesoscopic fit](THREE_CELL_NEAR_ONE_DIRECT_MESOSCOPIC_FIT.md)
+now gives explicit comparison radii, area tolerances and kernel lengths
+for the model identification below. It extracts a low-jump boundary
+trace and then uses Gaussian-cut coercivity. Its explicit transfer
+(MF8) applies at bounded centers of an actual maximizer after coarse
+localization. The finite tests below also retain smoothed-score quantities
+and other geometry needed later in the chart.
+
 For an ordinary partition \(f\) and \(0<\delta\le1\), let
 \[
  J_\delta(f;B_R)=\delta^{-1}\iint_{\{x\in B_R\ {\rm or}\ y\in B_R\}}
