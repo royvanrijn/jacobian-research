@@ -37,6 +37,174 @@ For either displayed moment family, Corollary 8.7 shows that a scale transcenden
 
 Theorem 2.1 gives the normalized limit for $f=S^D+\text{lower terms}$. Proposition 2.3 gives $I_0+m^{-1}I_1+O(m^{-2})$ for $D\ge2$, where $I_0=\int e^{A/D}dt$ and $I_1=\int e^{A/D}(B/D^2-(D-1)A^2/(2D^3)-(n-1)A/D^2)dt$. Here $A,B$ are the degree-$(D-1)$, degree-$(D-2)$ layers on the simplex. The bound is uniform for bounded coefficients at fixed dimension and degree. If $I_0=0$ and $I_1\ne0$, eventual nonvanishing follows. Corollary 2.5 proves the same correction for positive integer shapes by replacing each variable with a sum of exponentials, using total shape in place of $n$, and using coordinate measure weighted by $\prod_i t_i^{\alpha_i-1}/\Gamma(\alpha_i)$. This correction, the cube and single-simplex results, and Lemma 9.1 have direct proofs.
 
-The elliptic recurrence in Proposition 7.1 is the recurrence recorded in the [elliptic comparison proof](EIT_KONTSEVICH_ZAGIER_AUDIT.md#elliptic-continued-density-comparison-and-period-consequence). The comparison gives nonvanishing whenever the specialized remainder vector is nonzero. Proposition 7.2 reports exact coprimality through $k=100$, giving the paper's all-scale dimension range $3\le n\le103$. Theorem 5.1 gives nonzero remainder vectors for every $k$ at a nonzero algebraic scale with $v(\xi)\le0$ at some place over five. All-index coprimality over $\mathbb Q[t]$ and replay of the finite certificate remain open here.
+The [elliptic comparison proof](EIT_KONTSEVICH_ZAGIER_AUDIT.md#elliptic-continued-density-comparison-and-period-consequence) gives nonvanishing whenever the specialized remainder vector is nonzero. All-index coprimality over $\mathbb Q[t]$ remains open.
 
 The end of Corollary 8.7 gives a finite-window implication of [Barez, Corollary 8.2](https://hexagonmath.org/2611.01318v1). For $F=(\prod_i x_i)(\sum_i\mu_i x_i)$ with $s>0$ nonzero $\mu_i$, $P(z)=\int_{\Delta_{d-1}}\exp(zF(t))dt$ has $P^{(k)}(0)=L_d(F^k)/\Gamma((d+1)k+d)$ by homogeneous radial integration. Thus the factorial $s$-window transfers to the Taylor coefficients at zero. General coupled angular and simplex nonvanishing, the unrestricted Factorial Conjecture, and the unrestricted Strong Factorial Conjecture remain open.
+
+## Elliptic remainders and moment families
+
+Use the elliptic \(q,T,\ell,J_k\) of Paper VI. For \(h=1/\xi\),
+let \(N_h\) be the polynomial twisted normal form in \(1,X\).
+In the notation of Proposition 7.1,
+\(N_h(\ell^k)=a_k(h)+b_k(h)X\) and
+\(W_k(t)=4^k(a_k(3t),b_k(3t))\).
+The vector at \(t=0\) is nonzero, since the Jacobian class
+evaluates as \((-1/4)^k,(3/4)^k\) at the two critical points.
+Let \(E_k\) be the finite set of nonzero scales where
+\(W_k(1/(3\xi))=0\). For nonzero algebraic \(\xi\notin E_k\)
+the period \(J_k(\xi)\) is transcendental by the checked comparison
+and literal Stokes. For real \(\xi\), it is positive by \(\ell>0\)
+on the interior of \(T\).
+
+Theorem 5.1 gives \(E_k\) only scales with \(v(\xi)>0\) at every
+place over five. In the free additive twisted quotient modulo five,
+multiplication by \(\ell^5\) commutes with the twisted derivatives.
+Its matrix
+\(\begin{pmatrix}h-1&2h^2+2\\2&-h-1\end{pmatrix}\)
+has determinant \(2\). The five initial normal forms in that
+theorem are nonzero at every residue-field specialization,
+so raising the matrix to powers covers every \(k\). If one
+place has \(v(\xi)\le0\), \(h=1/\xi\) is integral there and
+the remainder cannot have vanished over characteristic zero.
+
+An [exact checker](verify_eit_vi_elliptic_recurrence.py)
+constructs the integer recurrence of Proposition 7.1
+through \(k=100\). At each index at least one coordinate keeps
+its degree modulo \(101\), and the modular gcd is constant.
+A primitive integral common divisor would divide both integer
+polynomials by Gauss's lemma. Its leading coefficient would
+be a unit modulo \(101\) because it divides the leading
+coefficient of the coordinate that keeps its degree. Thus
+any nonconstant common divisor would remain nonconstant after
+reduction. This proves \(E_k=\varnothing\) in the checked range.
+Run from the repository root:
+
+```sh
+python3 research/factorial/image-rigidity/verify_eit_vi_elliptic_recurrence.py
+```
+
+The internal run returned 101 coprime pairs, indices 0 through 100, with maximum
+coordinate degree 50. The recurrence itself is the written
+identity of Proposition 7.1.
+
+Write \(S=\sum x_i\) and set
+\(Q(t)=q(t_1-1/2,t_1+2t_2-1)\) on \(S=1\).
+For \(n\ge3,D\ge4\), take
+\(f=S^D+D\xi S^{D-1}Q(x/S)+R\) with \(\deg R\le D-2\).
+The radial limit is \(J_{n-3}(\xi)/(2(n-3)!)\). Thus every
+algebraic scale outside \(E_{n-3}\) and every real scale gives
+eventual nonvanishing. By Lemma 9.1 the same eventual conclusion
+holds for all complex scales outside \(E_{n-3}\setminus\mathbb R\),
+with arbitrary complex \(R\). This domain is the complement of
+a finite algebraic set, and real algebraic scales in \(E_{n-3}\)
+already have positive limits. In dimensions 3 through 103 this
+covers all scales.
+
+The same slicing works for Gamma weights when \(\alpha_1=\alpha_2=1\)
+and \(\tau=\sum_{i\ge3}\alpha_i\) is a positive integer. The
+Dirichlet law of \(t_1,t_2,1-t_1-t_2\) has parameters \(1,1,\tau\),
+so the angular limit is a positive multiple of \(J_{\tau-1}\).
+The block-radial proof allows all positive real shapes for the
+limit itself. If the individual shapes are algebraic, the moment
+polynomials have algebraic rising-factorial coefficients and the
+same complex-parameter specialization applies. In particular
+\(1\le\tau\le101\) gives eventual nonvanishing at every complex
+scale in this weighted family.
+[Paper VI PDF, Theorems 2.1, 5.1 and 6.1, Propositions 7.1–7.2 and Lemma 9.1](sources/long-le-blanc-2612.00058v2.pdf)
+[Gamma block limit](COUPLED_BLOCK_PERIODS.tex)
+
+## A first correction at exceptional elliptic scales
+
+Fix \(n\ge3,\ D\ge4\) in the ordinary elliptic family above.
+At every \(\xi\in E_{n-3}\) there is an explicit proper affine
+subset of codimension two in the degree-\((D-2)\) layer outside which all
+sufficiently large moments are nonzero. Put \(k=n-3\) and \(h=1/\xi\).
+For a homogeneous degree-\((D-2)\) layer \(B\), let
+\(\overline B(X,Y)\) be its conditional average over the remaining
+simplex coordinates after fixing \(t_1,t_2\) and applying the
+elliptic affine map. This is polynomial in \(X,Y\) and linear in
+the coefficients of \(B\), with rational coefficients, by the
+Dirichlet moment formula. Paper VI, Proposition 2.3, gives the
+first normalized radial correction as a positive constant times
+the period with amplitude
+\[
+ r_{B,\xi}=\ell^k\left(
+       \frac{\overline B}{D^2}
+       -\frac{D-1}{2D}\xi^2 q^2-\frac{n-1}{D}\xi q
+                       \right).
+\]
+The excluded affine subset is \(N_h(r_{B,\xi})=0\).
+
+To compute the codimension, every four consecutive
+remainder vectors \(W_j(t)\) span \(\mathbb C^2\) at fixed \(t\ne0\).
+In Proposition 7.1 the coefficient of \(W_{j-2}\) in the
+equation for \(W_{j+2}\) is \(-36j(j-1)t^2\), nonzero
+for \(j\ge2\). Thus the span of a block contains the preceding
+vector, and iteration gives \(W_0=(1,0)\) and \(W_1=(1,-2)\).
+At a scale in \(E_k\) we have \(k\ge1\) and \(v_k=0\),
+where \(v_i=N_h(\ell^i)\). Consequently \(v_{k-1},v_{k+1},v_{k+2}\)
+span \(\mathbb C^2\). Proposition 7.1 uses the identity
+\(N_h(Xe^{s\ell})=(1/2-hs/4)N_h(e^{s\ell})-2\partial_s N_h(e^{s\ell})\).
+Its coefficient at order \(k\) is
+\[
+ N_h(X\ell^k)=\tfrac12 v_k-\tfrac{hk}{4}v_{k-1}-2v_{k+1}.
+\]
+Since \(hk\ne0\), the marker directions \(\ell,\ell^2,X\)
+for \(\overline B\) give the full two-dimensional remainder
+span. They can all be realized by homogenizing their affine
+simplex pullbacks into \(B\), since \(D-2\ge2\). The affine
+map \(B\mapsto N_h(r_{B,\xi})\) is therefore surjective and
+its zero set has codimension exactly two.
+
+For an algebraic \(B\) outside that set the correction is
+transcendental by the elliptic comparison and Stokes. With a
+zero leading period the nonzero correction suffices by
+Proposition 2.3. With a nonzero leading period the radial
+limit suffices. For arbitrary complex lower coefficients
+at fixed algebraic \(\xi\), apply Lemma 9.1 to the open
+condition on \(B\). The result asserts eventual nonvanishing
+of the moments for those coefficients.
+
+The four-consecutive-vector argument also gives a dimension
+window in the degree-\(D\ge4\) elliptic family. For any one
+complex scale and arbitrary lower layers, every four consecutive
+dimensions starting at \(n\ge3\) contain a dimension with
+eventually nonzero moments. For nonzero algebraic scales, the
+appropriate \(J_k\) in each block is transcendental by comparison.
+For transcendental scales each \(E_k\) is already excluded.
+[Paper VI PDF, Proposition 2.3, Proposition 7.1 and Lemma 9.1](sources/long-le-blanc-2612.00058v2.pdf)
+
+## Fixed-degree strict-extremum families
+
+Keep the Paper VI strict-extremum triangle and phase
+\(q=X^d-dX+Y^2\) for any \(d\ge3\), with the original
+moment polynomial in dimension \(n\ge3\) and degree \(D\ge d+1\).
+Its slicing marker is \(X^{n-3}\), including when \(d<n-1\).
+The one-variable part of its Stokes reduction in
+\(1,X,\ldots,X^{d-2}\) obeys
+\[
+ [X^{d-1+j}]=[X^j]-t j[X^{j-1}],\qquad t=1/(d\xi),
+\]
+with the last term omitted at \(j=0\). At \(t=0\) every
+\(X^k\) reduces to a basis vector, so the common-zero set
+of its remainder coordinates defines only finitely many
+nonzero algebraic exceptional scales. For algebraic scales
+outside that set, the [separable comparison](EIT_KONTSEVICH_ZAGIER_AUDIT.md#separable-phases-and-the-strict-extremum-application)
+and Stokes give a nonzero period. Real scales give positive
+periods. The same specialization as in the elliptic case
+therefore gives eventual nonvanishing outside the nonreal
+part of the exception set for all complex scales and lower layers.
+
+For each prime \(p\mid d-1\) and each place over it with
+\(v(\xi)\le0\), this certificate works for every \(k\).
+Indeed, reduce the **one-variable** twisted quotient
+over the residue field, so \(d\) remains a unit. The
+derivative of \(X^{d-1}\) vanishes there, and multiplication
+by it descends to the quotient. Its action on the basis by
+the displayed identity is unitriangular. Iterating this
+action on the basis remainders for the exponents
+\(0,\ldots,d-2\) makes every specialized remainder nonzero.
+The argument at \(p=2\) only reduces the \(X\)-quotient and
+requires no reduction of the \(Y\)-Gaussian factor. In
+particular \(d=3,\ D=4\) gives a strict-extremum quartic in
+every dimension at the same algebraic scale \(5i\).

@@ -14,12 +14,12 @@ of the active rows are used in the conclusions.
 degree. With any fixed admissible vector of multiplicities,
 only finitely many integer heights have a common root at any
 order. Even with independently varying multiplicities, the
-number of exceptional integer heights \(0\le T\le H\) is
-bounded by \(C(\log(2+H))^\kappa\). At fixed bounds on the
-number of types, their gaps and their polynomial degrees,
-the exponent and the constant can be taken uniform over the
-core and orientations, with a logarithmic dependence on a
-bound for the polynomial coefficients specified below.
+number of exceptional integer heights \(0\le T\le H\) is at most
+\(C_k(1+ED)^{a_k}\log^{b_k}(2+H+M_H)\), where \(k\) is the
+number of types, \(E\ge1\) bounds their polynomial degrees,
+\(D\ge1\) bounds the gaps of the nonconstant height types, and
+\(M_H=1+\max_{i,\,0\le t\le H}\max(0,\ell_i(t))\).
+The effective constants depend only on \(k\).
 
 The same conclusions hold under a more general real marker
 condition. For each terminal below the absolute cutoff, and
@@ -92,6 +92,16 @@ positivity of an even ordinary moment, and the
 [absolute eventual angular cutoff](MULTIVARIATE_EFFECTIVE_ABSOLUTE_EVENTUAL_ANGLES.md)
 handles all sufficiently large terminals.
 
+For fixed counts put \(S=\sum_i r_i d_i\deg\ell_i\), with
+constant types contributing zero. At order \(j\) each stripped
+coefficient has \(T\)-degree at most \(jS\). A term of the
+Sylvester determinant for terminal \(N=n+1\) uses \(N\) lower
+coefficients and \(n\) upper coefficients, so the nonzero
+resultant has degree at most \(2nNS\). There are at most
+\(2S\sum_{N=3}^{J-1}N(N-1)\) exceptional heights across all
+orders, where \(J\) is the absolute cutoff. This bound counts
+all admissible intervals together.
+
 For example, at \(n=2,N=3\), take one increasing unit-gap
 row with smaller exponent \(((3T+1)^3-1)/3\), and three
 decreasing unit-gap rows with smaller exponent \(T\).
@@ -115,23 +125,37 @@ box restrict to \(\ell_i(T)\ge0\) for those types. The base
 polynomials of their logarithms are then positive.
 Inactive types are omitted.
 
-If \(E\) bounds the polynomial degrees, choose \(A\ge1\)
-bounding the sum of absolute values of coefficients of each
-\(\ell_i\), plus \(d_i+1\). For \(0\le T\le H\) the maximum
-active row endpoint is at most \(A(1+H)^E\).
-The [absolute curvature twelve bound](MULTIVARIATE_ABSOLUTE_CURVATURE_12.md)
-therefore gives \(r_i\le12A(1+H)^E\) at any candidate
-collision. The proof of the block estimate applies with
-this multiplicity box and with auxiliary logarithms of
-polynomials of degree at most \(EJ\max_i d_i\), where
-\(J\) is the absolute cutoff. Its format bounds depend on
-the number of types, degree and gap bounds and \(J\).
-Thus the number of exceptions is
-\[
-                         O\big((\log(2+A+H))^\kappa\big)
-\]
-with uniform effective constants at fixed number of types,
-degree and gap bounds. Coprimality transfers to every
+At a collision the [absolute curvature twelve bound](MULTIVARIATE_ABSOLUTE_CURVATURE_12.md)
+gives \(r_i<12(\ell_i+d_i)/d_i^2\le12(\ell_i+1)\le12M_H\).
+The logarithms use \(O(kJ^2)\) auxiliary coordinates. Their
+base polynomials have degree at most \(EJD\) even if some
+constant-height gaps exceed \(D\), since those bases are
+constant. The admissibility inequalities have degree at
+most \(E\). Thus the restricted sub-Pfaffian format depends
+only on \(k,J\), and the degree is \(O_{k,J}(1+ED)\).
+The block theorem and the locally constant height argument
+give the stated polynomial dependence on \(ED\) and
+polylogarithmic dependence on the height bound of the
+integer witnesses. Coprimality transfers to every
 characteristic-zero field through the rational resultant.
-The count does not rule out infinitely many sparse exceptional
-heights when the multiplicities vary.
+
+If \(A=1+\max_i\|\ell_i\|_1\) for the coefficient norm,
+then \(M_H\le A(1+H)^E\). Consequently the exceptional
+count is \(H^{o(1)}\) even for a sequence of templates with
+fixed \(k\) and \(E,D,\log A=H^{o(1)}\). This estimate counts
+exceptions in the entire integer box. A density statement
+relative to admissible heights requires a lower bound for
+the number of admissible heights. Finiteness of the exception
+set over varying counts in a fixed template remains open.
+
+The same bounds apply to a common nonconstant polynomial pullback
+\(\ell_i(T)=g_i(v(T))\) over \(\mathbb Q\) if the \(g_i\) satisfy
+the first-marker hypotheses. For fixed integer multiplicities the
+resultant is a nonzero polynomial in the outer parameter by the
+first-marker argument, and substitution of a nonconstant polynomial
+preserves nonzero polynomials. This supplies the nonidentity needed
+for Ax freezing on each admissible interval of the pulled-back
+template. The degree and counting arguments use the degrees of
+the composed \(\ell_i\). For example \(v(T)=T^2\) allows
+positive-slope affine outer heights, even when the pulled-back
+heights never reach a negative first-marker value on the real axis.

@@ -1082,7 +1082,7 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | Consecutive collisions with paired Pólya frequency deconvolution | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_POLYA_FREQUENCY_DECONVOLUTION.md) |
 | Signed deconvolution quotient characterizes the upper Gamma log-ratio law | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_POLYA_FREQUENCY_DECONVOLUTION.md) |
 
-**Computed obligations:** 77 unresolved; 41 resolved within their exact scope.
+**Computed obligations:** 78 unresolved; 41 resolved within their exact scope.
 
 **Assessment update needed:** GAP-FACTORIAL-EIT-V-STRICT-EXTREMUM-COMPARISON, GAP-FACTORIAL-EIT-V-ELLIPTIC-CONTINUED-DENSITY-COMPARISON now has a resolved graph state. Read the computed states below when the authored assessment still uses open-problem wording.
 

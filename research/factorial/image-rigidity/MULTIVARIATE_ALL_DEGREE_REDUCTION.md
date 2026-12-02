@@ -2445,10 +2445,13 @@ uses Ax's theorem on semialgebraic arcs and Pfaffian block counting
 to bound exceptional heights by a power of their logarithm along
 any affine parameter ray, uniformly over all multiplicities.
 Slicing gives density-one all-degree regularity for independently
-varying row heights with bounded gaps, and allows one unrestricted
-gap after a curvature count. The
+varying row heights and gaps that grow subpolynomially, and allows
+one unrestricted gap when the others are bounded. The
 [polynomial first-marker theorem](MULTIVARIATE_POLYNOMIAL_HEIGHT_FIRST_MARKER.md)
-extends this count to polynomial heights with a real first marker.
+extends the count to polynomial heights with a real first marker.
+The bound is polynomial in the maximum height degree and the maximum
+gap of a nonconstant type, and polylogarithmic in the height box and
+the maximum smaller exponent.
 The [first-block prime criterion](MULTIVARIATE_FIRST_BLOCK_PRIME_INTERACTIONS.md)
 forces a collision to block large primes at both orders for every
 sufficiently large-gap row, without a template restriction.
