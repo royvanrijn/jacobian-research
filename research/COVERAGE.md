@@ -6,12 +6,15 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 7475/7475 documents; 8778 explicit source declarations indexed. 14 coverage issues.
+**Inventory:** 7475/7478 documents; 8778 explicit source declarations indexed. 17 coverage issues.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
 
 ## Coverage issues
 
+- unmapped retained document: factorial/verify_erdos404_prime257_width771_depth12_repairs.py
+- unmapped retained document: factorial/verify_erdos404_virtual_phase_energy.cpp
+- unmapped retained document: factorial/verify_erdos404_virtual_phase_energy.py
 - changed coverage source: ../results/README.md
 - changed coverage source: ../results/gaussian-many-sample-agreement/README.md
 - changed coverage source: ../results/gaussian-many-sample-agreement/metadata.json
