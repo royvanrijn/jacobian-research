@@ -2411,18 +2411,48 @@ The largest upper bound among these full-cone proof trees is below
 \(-1.95\times10^{-7}\). On \([1799/2000,1801/2000]\), the analogous
 12-parent pilot closes four complete subtrees with 15 direct cone
 leaves and one exact spectral-support cut. Its largest upper bound
-is below \(-2.44\times10^{-6}\). The unclosed pilot parents remain
-in the frontier. No conic closures in these two narrow experiments
+is below \(-2.44\times10^{-6}\). No conic closures in these two narrow experiments
 use PSD directions or actual-rate winner rows.
 
-For the narrow intervals the nine broad closures and the narrower
-conic closures are disjoint by original-root path. With the broad
-overlays alone 2,507 representatives remain. With the broad and
-respective narrower overlays, 2,499 and 2,503 representatives remain
-near \(0.85\) and \(0.90\), respectively. The earlier unsigned
-parametric-cone certificate excludes one further representative
-in each narrow band. It is disjoint from all these overlays
-and reduces the two counts to 2,498 and 2,502.
+### Broad-band conic parents and the high-end relaxation
+
+Five further original representatives close throughout
+\([79/100,91/100]\), using the fixed spatial kernel and
+the varying contact rows. Their twenty terminal subboxes
+are covered by two direct shared-head conic rays and
+eighteen endpoint ray chains. The largest directed
+upper bound in these five proofs is less than
+\(-1.22\cdot10^{-6}\) in the selected normalizations.
+All of the witnesses use the plain shared-head cone.
+The four old narrow-band paths
+\(\texttt{00112001112030405031}\),
+\(\texttt{00112001112030405131}\),
+\(\texttt{00112001112030415031}\), and
+\(\texttt{00112001112030415131}\) are now certified on
+the entire broad interval. Path \(\texttt{00112001112031}\)
+is a new closure in all profiles.
+
+For the new path, the search checked 57 short original
+representatives not covered by the previous overlays.
+After depth-two head contraction it first tested whether
+each open child had a directed ray at the right endpoint
+\(r=91/100\), then attempted broad endpoint interpolation.
+Among the other 56 parents, each has at least one child
+that remained numerically feasible in the endpoint shared
+cone (50 AlmostSolved, 6 Solved). Solver feasibility is
+a diagnostic of the current relaxation and carries no
+proof force about realizable partitions.
+
+The retained broad profile now has 14 whole parent
+exclusions. The two narrower profiles each add four
+conic parents disjoint from the broad profile. Thus the
+remaining counts are 2,502 on \([79/100,91/100]\) and
+2,498 on each narrow band before the older disjoint
+unsigned witness. Including that witness leaves 2,497
+on each narrow band. The five-root extension neither
+reuses nor modifies the original-root subdivisions.
+The same higher-band verification command replays all
+three updated profiles.
 
     OPENBLAS_NUM_THREADS=1 .venv/bin/python \
       research/plurality-stability/check_three_cell_signed_contact_band_frontier.py \
@@ -2434,3 +2464,68 @@ and reduces the two counts to 2,498 and 2,502.
 [Continuous broad band root](three_cell_signed_contact_band_frontier_broad_verification.json.xz) ·
 [Higher-band subtree replay](check_three_cell_signed_contact_high_band_subtrees.py) ·
 [Retained higher-band overlays](three_cell_signed_contact_high_band_subtrees_verification.json.xz)
+
+## Directed joint projected-head LP
+
+On the correlation band the existing actual-head test requires
+\(2uW_1+u^2W_2\ge C_{\mathrm{band}}\), with \(u\) the upper endpoint.
+The former cheap test maximizes the three degree-two coefficient
+pairs independently using their rectangular and label-sum bounds.
+One can also retain the full projected second-moment constraints as
+linear rows. These couple different degree-two coefficients within
+each label, so that the separate pair maxima need not be jointly
+possible.
+
+For a coefficient pair \(x,y\), its exact contribution to \(W_2\) is
+\(x^2+y^2+(x+y)^2\). Introduce one linear-program variable \(z\) for this
+contribution. A square on \([l,h]\) lies below the secant
+\((l+h)s-lh\). This gives one upper affine majorant on \(z\) using
+the three secants for \(x,y,x+y\), where the third interval comes
+from the dependent label after directed projected contraction.
+Two further valid affine majorants follow by using
+\(z=2(x^2+y^2+xy)\) and either box bound
+\[
+ xy\le u_xy+l_yx-u_xl_y,\qquad
+ xy\le l_xy+u_yx-l_xu_y.
+\]
+The remaining linear rows are the directed projected second-moment
+constraints, with the third label eliminated exactly. Irrational
+coefficients are replaced by rational centers and their directed
+radius errors are added to the right sides using the unit head cube.
+
+For the resulting nine-variable auxiliary polytope \(Aw\le b\)
+inside a box \([\ell,h]\), write \(c\cdot w=\sum_j z_j\).
+Every nonnegative rational row multiplier \(\lambda\) proves
+\[
+ W_2\le
+ \lambda^{\mathsf T}b+
+       \sum_j
+       \max\{(c-A^{\mathsf T}\lambda)_j\ell_j,\,
+             (c-A^{\mathsf T}\lambda)_j h_j\}.
+\]
+HiGHS proposes multipliers in the search. The checker uses only
+their dyadic integer numerators and this exact rational inequality
+on each terminal, followed by the uniform slope test with the
+directed \(W_1\) upper bound. Each subdivision can use the contracted
+box because its discarded points violate necessary projected
+bounds. A complete proof replays both children at every split.
+
+Three targeted waves exclude 182 additional original representatives
+over \([749/1000,751/1000]\), disjoint from all earlier overlays.
+The first two waves used depth caps eight and nine, with 64 and
+224 parents ranked by the independent pair upper slack.
+The third tested 192 previously untried parents at depth nine,
+ranking by the joint projected LP upper slack at each original box.
+The proof has 1,063 LP terminals and 2,573 inherited terminals,
+with no spatial cone rays. An ablation on those same 182 parents
+closes 68 using the same deterministic contracted splits and
+depth caps when the LP cut is disabled. The frontiers shrink to
+1,890 on the wide band and 1,888 on the narrower common signed
+band. The compressed certificate is 44,832 bytes.
+
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python \
+      research/plurality-stability/check_three_cell_signed_contact_projected_lp.py \
+      --verify --workers 6
+
+[Projected LP checker](check_three_cell_signed_contact_projected_lp.py) ·
+[Directed complete-subtree receipt](three_cell_signed_contact_projected_lp_verification.json.xz)

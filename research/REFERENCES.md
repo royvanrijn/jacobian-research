@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2083 cited resources; 627 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2084 cited resources; 627 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-252 scoped comparisons name 603 DAG nodes, including 186 of 5354 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+252 scoped comparisons name 603 DAG nodes, including 186 of 5358 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -1768,6 +1768,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Quandle Colorings of Knots and Applications](https://arxiv.org/abs/1312.3307) | paper | application_pending | not retained; citation/application boundary recorded | 5 uses;  |
 | [Quantitative estimates in Beurling–Helson type theorems](https://arxiv.org/pdf/1112.5677) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-MELLIN-ABSOLUTE-REAL-FILTER-SHARP-COST |
 | [Quantitative flatness and BV-estimates for stable nonlocal minimal surfaces](https://cvgmt.sns.it/media/doc/paper/2917/Quantita-Nonloca-Perim10.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-PIS-CSV-GAUSSIAN-HALFPLANE |
+| [Quantitative flatness results and BV-estimates for stable nonlocal minimal surfaces](https://arxiv.org/abs/1602.00540) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; PIS-THREE-CELL-NEAR-ONE-BINARY-SLIDING-GRAPH-COLLAR |
 | [Quantitative level lowering for weight two Hilbert modular forms](https://arxiv.org/abs/2408.15410) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-FREY-SIGNED-NEW-DEGREE-DIVISIBILITY, ARITH-ABC-FREY-TAME-OLD-TRACE-ANNIHILATOR |
 | [Quantitative Riemann Existence Theorem over a Number Field](https://arxiv.org/pdf/0809.0345v4) | paper | source_read | [arithmetic/sources/bilu-strambi-0809.0345v4.pdf](arithmetic/sources/bilu-strambi-0809.0345v4.pdf) :: Exact retained version; see source ledger | 1 uses; EXT-RIEMANN-EXISTENCE-NUMBER-FIELD |
 | [Quantitative Siegel’s theorem for Galois coverings](https://archive.mpim-bonn.mpg.de/id/eprint/376/1/preprint_1995_105.pdf) | paper | source_read | [arithmetic/sources/bilu-quantitative-siegel-mpim-1995-105.pdf](arithmetic/sources/bilu-quantitative-siegel-mpim-1995-105.pdf) :: §1.1, Theorem 1.1 and the definition of C(x,K,S), preprint pages 1–3 | 1 uses; ARITH-ABC-SPLIT-QUARTIC-CYCLIC-SPLIT-DENOMINATOR-OBSTRUCTION, GAP-ARITH-ABC-CYCLIC-FIBRE-FIELD-DISCRIMINANT |

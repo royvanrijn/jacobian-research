@@ -505,6 +505,169 @@ measured forces to regular angles, provided the other
 flux and phase-depth errors are small enough.
 
 
+## Gaussian-weighted slope error and force on an arm
+
+The equal-tension comparison can use the full Gaussian-weighted
+slope error, so there is no need to evaluate a uniform slope tolerance
+on a growing depth window. Let \(R\ge32\) and take the graph \(f\)
+in (AF1)–(AF3) with \(f(0)=0\), globally extended with
+\(\Lambda\le1/100\). Denote the energy bound in (AF2) by \(E_R\).
+Take the single fitted slope \(a=\frac12\int_{-1}^{1}f'(s)\,ds\).
+For \(1\le M\le R-1/4\), the cell variance proof of (AF3)
+also bounds the full cell union \(J_M\), of length at most
+\(2M+1/4\). If \(a_M\) is the mean on this union, then
+\[
+ |a-a_M|^2\le \tfrac12\int_{-1}^1 |f'-a_M|^2,\qquad
+ \int_{J_M}|f'-a|^2
+   = \int_{J_M}|f'-a_M|^2+|J_M||a_M-a|^2 .
+\]
+Thus \(\|f'-a\|_{L^2([-M,M])}^2\le45M^3E_R/k_*\).
+Rotate into the tangent and normal coordinates of \(t=as\):
+\[
+ \widetilde s=(s+a f(s))/\sqrt{1+a^2},\qquad
+ g(\widetilde s)=(f(s)-a s)/\sqrt{1+a^2}.
+\]
+The tangent coordinate derivative is at least \(999/1000\), so
+this is a globally defined graph with \(g(0)=0\) and
+\(\operatorname{Lip}(g)\le3\Lambda\). Since \(k_*>1/8\),
+integrating \(f'-a\) between zero and \(s\) gives
+\[
+              |g(t)|\le20(1+t^2)\sqrt{E_R},
+                   \qquad |t|\le R/4 .                   \tag{BW1}
+\]
+Indeed use \(M=\max(1,1000|t|/999)\) and
+\(19(1000/999)^2<20\). This estimate uses one slope at every
+observation radius.
+
+Let \(r_0=R/4\) and take the constant-weight Euclidean force of
+this rotated binary graph through the whole normal line.
+Write its components as \(A,B\) in (AF13), with
+\(a_0=\sqrt{2/\pi}\).
+For \(d=g(H)-g(0)\) and
+\(d_t=g((1-t)H)-g(-tH)\), use the common bound \(D(H)\) given
+by \(40(1+H^2)\sqrt{E_R}\) on \(|H|\le r_0\) and
+\(3\Lambda |H|\) on its complement.
+The exact force formulas in (AF13), the derivative bounds for
+\(\mathcal N\), and Cauchy–Schwarz give
+\[
+ |A-a_0|\le\phi(0)\mathbb E[(2+H^2)D(H)^2],\qquad
+ |B|^2\le4\phi(0)^2\mathbb E D(H)^2 .
+\]
+As in (AF13),
+\(\big|\,|(A,B)|-a_0\,\big|\le |A-a_0|+|B|^2/(2a_0)\).
+The Gaussian sixth moment gives
+\(\mathbb E[(3+H^2)(1+H^2)^2]=40\).
+Integrating the tail
+\(\mathbb E[(3+H^2)H^2 1_{\{|H|>r_0\}}]\)
+by parts gives at most \(2\phi(r_0)(r_0^3+6r_0+6/r_0)\).
+Consequently
+\[
+ \big|\,|(A,B)|-a_0\,\big|
+ \le26000\,E_R+
+   3\Lambda^2(r_0^3+6r_0+6/r_0)\exp(-r_0^2/2).             \tag{BW2}
+\]
+This calibration is on the magnitude of the full force and
+does not need uniform small slope on a depth window.
+To compare to a finite weighted straight cut, keep the last
+three terms of (AF14), multiply the right side of (BW2)
+by \(W_i\), and add these bounds. In those three terms use
+the existing global slope bound \(\lambda=3\Lambda\); it
+bounds the straight-cut tail support without being the
+local small slope in the main tension estimate.
+Equation (AF15) transfers the force to the circular arc.
+
+### Direct local force and torque calibration on an arc
+
+The same energy controls the curve-calibration error when
+the actual labels agree with the extended binary graph in
+the \(d\)-neighborhood of the arc, with \(1\le d\le R/20\).
+Use the oriented tangent of the fitted line. Let its normal
+coordinate along the arc have arclength derivative of
+magnitude at least \(\nu\ge1/2\), let the crossing \(x_i\)
+have graph height zero, and retain the length and endpoint
+depth bounds \(\ell,D\) of (AF12).
+For displacements of length \(r\le d\), a nonzero
+disagreement of either the actual graph or the fitted
+halfplane is possible only at arc points with
+\(|\text{normal coordinate}|\le2r\).
+Indeed the endpoint tangential coordinate has magnitude
+at most \(2|\text{normal coordinate}|+r\), so the assertion
+follows from \(|g(t)|\le3\Lambda |t|\).
+At such points the displaced endpoint has tangential
+coordinate of magnitude at most \(5r\le R/4\).
+By (BW1), each actual/halfplane label discrepancy there
+has its normal coordinate restricted to an interval
+of length at most \(1000(1+r^2)\sqrt{E_R}\). After division
+by \(\nu\), this bounds the arclength with a discrepancy
+at each shifted endpoint.
+
+Writing \(Q_d=(d^2+4)e^{-d^2/2}\), this yields the
+following replacements for (AF12):
+\[
+ \begin{split}
+ |F_i-a_0W_i\tau_i|
+ &\le \frac{32000 W_i\sqrt{E_R}}{\nu}
+          +\frac{120\alpha}{\nu^2}
+          +2W_{\max}\ell Q_d
+          +2W_i(D+5/D)e^{-D^2/2},\\
+ |M_i-(J(x_i-p))\cdot F_i|
+ &\le \frac{132000 W_i\sqrt{E_R}}{\nu^2}
+          +\frac{530\alpha}{\nu^3}
+          +2W_{\max}\ell^2 Q_d
+          +2W_i(D^2+6)e^{-D^2/2}\\
+ &\qquad+\frac{4\alpha}{\nu}
+          +\frac{\alpha\ell}{4}(d^2+2)e^{-d^2/2}.
+ \end{split}                                               \tag{BW3}
+\]
+For the discrepancy terms, the two shifted endpoints
+cost total arclength \(2000(1+r^2)\sqrt{E_R}/\nu\), and
+\(|x-x_i|\le2r/\nu\) gives the centered moment factor.
+For \(Z\sim N(0,I_2)\) with \(r=|Z|\), the needed expectations
+of \((1+r^2)(2+r^2)\) and \(r(1+r^2)(2+r^2)\)
+are \(16\) and \(26\sqrt{\pi/2}<33\).
+For the midpoint-weight variation,
+\(|W(\mathrm{midpoint})-W_i|\le (5/(2\nu))\alpha r\);
+the active arc length is at most \(4r/\nu\).
+Here the expectations of \(r^2(2+r^2)\) and
+\(r^3(2+r^2)\) are \(12\) and \(21\sqrt{\pi/2}<26.5\).
+For the \(V\)-term, use the same active arclength to
+obtain \(\alpha\mathbb E r^3/\nu<4\alpha/\nu\);
+the unrestricted piece has the stated Gaussian tail.
+The other tails are those of (AF12).
+
+When the annular radius and the actual binary collar length
+are comparable, one may take \(D,d\) proportional to that
+radius and make all cut tails exponentially small.
+The straight-cut magnitude comparison (BW2) then charges
+an error of order \(E_R\), rather than the order
+\(\sqrt{E_R}\) in the arc vector and intrinsic moment
+comparison (BW3). This distinction matters in (AF16):
+only the magnitude error enters the equal-tension angular
+error multiplied by the annulus radius. With
+\(E_R=O(\Lambda^2/R)\) plus a vanishing forcing error, the
+resulting angle contribution is \(O(\Lambda^2)\), with a
+constant independent of the collar radius or depth.
+Pressure, force transport and phase depth still have
+their own budgets in (AF16).
+
+The local pose-relative bound also permits an observation
+disk about any point \(p\), even if the pinned comparison
+tripod has apex \(v\ne p\). Keep that fixed exterior
+tripod and shift the tangential observation interval
+and its first seed cell in the proof of (QJ10) and the
+local pose lemma. The three slacks are nonnegative on
+all neighboring edges of the shifted interval, with the
+same total upper bound. The normal fiber intersections
+with an off-center observation disk have length at most
+\(2M\), so all clipping estimates retain their constants.
+The width seed still gives \(\min(d_0,-s)\) in the
+original tangent coordinate. The proof therefore gives
+mismatch at most \(1460 M^2\sqrt{\mathcal J}\) on
+\(B_M(p)\) relative to some translated fitted tripod.
+This avoids requiring the pinned exterior apex \(v\)
+to lie within a fixed microscopic distance of the actual
+central tie before applying the local fit.
+
 ### Annular synchronization under uniform collar fits
 
 The preceding estimates can be used on a family of cuts,

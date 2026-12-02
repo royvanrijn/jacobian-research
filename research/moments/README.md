@@ -226,6 +226,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Nonvanishing pair gradients at winning Euclidean ties | Internal result | proved | [Source](../plurality-stability/EUCLIDEAN_THREE_CELL_JUNCTION.md) |
 | Uniform noise-rescaled nonvanishing at near-one winning pairs | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE.md) |
 | Circular recoloring gives explicit pairwise transversality at the noise scale | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_TRANSVERSALITY.md) |
+| Localized translations give quantitative microscopic graphs in two-label windows | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_BINARY_SLIDING.md) |
 | Rank-one triple score ties and cusp junctions can minimize on fixed local windows | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md) |
 | A fitted regular tripod gives a quantitative rank-two score chart | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md) |
 | Fitted halfplanes and tripods give direct Gaussian transversality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md) |
@@ -253,6 +254,8 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Central Euclidean tripod coercivity modulo translations is independent of the exterior radius | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_POSE_RELATIVE_RIGIDITY.md) |
 | Distributed balance repairs and averaged gluing give a central pose fit | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_ANNULAR_GLUING.md) |
 | Force and corrected torque synchronize affine arm offsets under quantitative annular collar hypotheses | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_AFFINE_TORQUE.md) |
+| Gaussian-weighted slope excess controls the arm tension without increasing the observation-window constant | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_AFFINE_TORQUE.md) |
+| Mesoscopic models and analytic binary collars supply the microscopic tripod seed | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_TRIPOD_FIT_FROM_ARMS.md) |
 | A stationary binary graph has a local pose-relative variance bound on long collars | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_ANNULAR_GLUING.md) |
 | Stationary Gaussian binary slopes have price-free forcing and quantitative affine decay | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_AFFINE_TORQUE.md) |
 | Relative annular pinning and Gaussian compact replacements have polynomial costs | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md) |
@@ -607,6 +610,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Exact quadratic head and directed branching close 87 representative boxes across the three-quarter band | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | A directed shared-head subtree closes the principal representative across the three-quarter band | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Adaptive shared-head batch replay closes 175 additional original three-quarter-band representatives | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
+| Joint projected-head linear certificates close 182 additional full-band representatives | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Exact rational PSD directions provide a directed coarse-child point ray | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | A shared lifted head enforces common low-degree energies and retains box-mixture slack | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | A directed normal-strip price bound on the signed-regret scale | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
