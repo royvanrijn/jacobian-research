@@ -269,18 +269,24 @@ def weighted_budget(rows, multipliers):
     return fixed
 
 
-def assignment_support(grid, coeff, rows, multipliers, prices, allowed=None):
+def assignment_support(grid, coeff, rows, multipliers, prices, allowed=None, *, refinement=None):
     adjusted = list(coeff)
     for row, raw in zip(rows, multipliers, strict=True):
         if raw:
             scale = number(Fraction(raw, DENOMINATOR))
             adjusted = [a + scale * b for a, b in zip(adjusted, row.coefficients)]
     price_vector = [number(Fraction(p, DENOMINATOR)) for p in prices]
-    return grid.dual_lower(adjusted, label_prices=price_vector, allowed=allowed)
+    options = {}
+    if refinement is not None:
+        if len(refinement) != 2 or any(type(x) is not int or x < 0 for x in refinement):
+            raise ValueError("Invalid directed support refinement")
+        options = dict(support_depth=refinement[0], support_budget=refinement[1])
+    return grid.dual_lower(adjusted, label_prices=price_vector, allowed=allowed, **options)
 
 
-def certify(grid, coeff, constant, rows, multipliers, prices, allowed):
-    return (constant + assignment_support(grid, coeff, rows, multipliers, prices, allowed)
+def certify(grid, coeff, constant, rows, multipliers, prices, allowed, *, refinement=None):
+    return (constant + assignment_support(grid, coeff, rows, multipliers, prices, allowed,
+                                          refinement=refinement)
             - weighted_budget(rows, multipliers))
 
 
@@ -442,6 +448,16 @@ def make_grid(settings):
                           cutoff=settings["cutoff"], anchors=ANCHORS)
 
 
+def grid_spec(settings):
+    return tuple(settings[key] for key in ("radial", "angular", "cutoff"))
+
+
+def grid_for_spec(spec):
+    if (len(spec) != 3 or any(type(x) is not int or x <= 0 for x in spec)):
+        raise ValueError("Invalid directed proof grid")
+    return make_grid(dict(zip(("radial", "angular", "cutoff"), spec, strict=True)))
+
+
 def priced_inputs(grid, box, head, minimum, *, shared=False, regret_coordinates=False):
     reference = grid.reference_moments
     length = len(grid.feature_names)
@@ -464,13 +480,17 @@ class CachedWitness:
     multipliers: tuple
     prices: tuple
     support: arb
+    proof_grid: tuple | None
 
     def lower(self, rows):
         return self.support - weighted_budget(rows, self.multipliers)
 
     def proof(self, lower):
-        return {"multipliers": self.multipliers, "prices": self.prices,
-                "lower": lower.str(15), "mask": "all", "shared": True}
+        witness = {"multipliers": self.multipliers, "prices": self.prices,
+                   "lower": lower.str(15), "mask": "all", "shared": True}
+        if self.proof_grid is not None:
+            witness["proof_grid"] = self.proof_grid
+        return witness
 
 
 def valid_prices(multipliers, prices, row_count):
@@ -482,8 +502,9 @@ def valid_prices(multipliers, prices, row_count):
 class WitnessBank:
     """Cache unrestricted zero-objective support values independently of the box."""
 
-    def __init__(self, grid, capacity):
+    def __init__(self, grid, capacity, proof_grid=None):
         self.grid = grid
+        self.proof_grid = proof_grid
         self.capacity = capacity
         self.zero = vector(len(grid.feature_names), {})
         self.entries = {}
@@ -501,7 +522,7 @@ class WitnessBank:
         support = assignment_support(self.grid, self.zero, rows, *key)
         if not support.is_finite():
             return None
-        entry = CachedWitness(*key, support)
+        entry = CachedWitness(*key, support, self.proof_grid)
         self.entries[key] = entry
         if len(self.entries) > self.capacity:
             # Successful columns survive a batch of unsuccessful fresh proposals.
@@ -568,7 +589,10 @@ class Frontier:
 
 def run(settings, minimum, previous=None, seeds=(), shard=None):
     ctx.prec = PRECISION
-    grid = make_grid(settings)
+    base_grid = make_grid(settings)
+    chosen_grid = settings.get("proof_grid")
+    proof_grid = None if chosen_grid is None or tuple(chosen_grid) == grid_spec(settings) else tuple(chosen_grid)
+    grid = base_grid if proof_grid is None else grid_for_spec(proof_grid)
     adaptive = settings.get("strategy") == "adaptive"
     chart = settings.get("regret_coordinates", False)
     root = root_box(settings)
@@ -579,13 +603,13 @@ def run(settings, minimum, previous=None, seeds=(), shard=None):
         arrays = grid.midpoint_arrays()
         ranges = proposer_ranges(grid)
     moment_bounds, coordinate_prices = coordinate_bounds(
-        grid, None if previous is None else previous["coordinate_prices"]
+        base_grid, None if previous is None else previous["coordinate_prices"]
     )
     stability, slope = origin_checks()
     counts = Counter() if previous is None else Counter(previous["counts"])
     accepted = [] if previous is None else list(previous["prunes"])
     unresolved = []
-    bank = WitnessBank(grid, settings.get("reuse", 0) if adaptive else 0)
+    bank = WitnessBank(grid, settings.get("reuse", 0) if adaptive else 0, proof_grid)
 
     def inputs(box, head):
         return priced_inputs(grid, box, head, minimum, shared=adaptive, regret_coordinates=chart)
@@ -611,7 +635,7 @@ def run(settings, minimum, previous=None, seeds=(), shard=None):
     if shard is not None:
         queue = deque(node for i, node in enumerate(queue) if i % shard[1] == shard[0])
     focus = [Fraction(x) for x in settings["focus"]]
-    if adaptive and previous is not None and bank.entries:
+    if adaptive and previous is not None and bank.entries and settings.get("sweep", True):
         pending = deque()
         while queue:
             path, box, priority = queue.popleft()
@@ -638,6 +662,11 @@ def run(settings, minimum, previous=None, seeds=(), shard=None):
         counts["visited"] += 1
         head = get_head(box)
         reason = "priced-coordinate" if head is None else box_reason(box, head, regret_coordinates=chart)
+        geometry_mode = None
+        if reason is None and settings.get("geometry"):
+            reason = geometry_reason(box, chart, "direct")
+            if reason is not None:
+                geometry_mode = "direct"
         witness = None
         rows = None
         if reason is None and (bank.entries or counts["dual_attempted"] < settings["dual"]):
@@ -671,7 +700,9 @@ def run(settings, minimum, previous=None, seeds=(), shard=None):
                     else:
                         multipliers, prices = propose(arrays, objective, rows, masks,
                                                       ranges if kind == "priced-infeasible" else None)
-                    lower = certify(grid, objective, offset, rows, multipliers, prices, masks)
+                    refinement = settings.get("support_refinement")
+                    lower = certify(grid, objective, offset, rows, multipliers, prices, masks,
+                                    refinement=refinement)
                     if kind == "priced-infeasible" and adaptive:
                         bank.add(rows, multipliers, prices)
                     if lower.is_finite() and (kind == "priced-infeasible" and lower > 0
@@ -679,6 +710,10 @@ def run(settings, minimum, previous=None, seeds=(), shard=None):
                         reason = kind
                         witness = {"multipliers": multipliers, "prices": prices, "lower": lower.str(15),
                                    "shared": adaptive}
+                        if proof_grid is not None:
+                            witness["proof_grid"] = proof_grid
+                        if refinement is not None:
+                            witness["support_refinement"] = refinement
                         counts["fresh_pruned"] += 1
                         if kind == "priced-infeasible":
                             bank.touch(multipliers, prices)
@@ -687,7 +722,12 @@ def run(settings, minimum, previous=None, seeds=(), shard=None):
             counts[reason] += 1
             if witness is not None:
                 counts[f"priced_prune_depth_{depth}"] += 1
-            accepted.append({"path": path, "reason": reason, "witness": witness})
+            prune = {"path": path, "reason": reason, "witness": witness}
+            if geometry_mode is not None:
+                prune["geometry"] = geometry_mode
+            if proof_grid is not None and reason.startswith(("winner-", "circular-")):
+                prune["proof_grid"] = proof_grid
+            accepted.append(prune)
         elif depth >= settings["depth"]:
             unresolved.append((path, box))
         else:
@@ -750,6 +790,18 @@ def parallel_resume(settings, minimum, previous, seeds, workers):
     return result
 
 
+def geometry_reason(box, chart, mode):
+    from three_cell_signed_contact_geometry import centroid_reason, quadratic_geometry_reason
+
+    if mode not in ("centroid", "quadratic", "direct"):
+        raise ValueError(f"Unknown projected proof mode {mode!r}")
+    if mode != "quadratic":
+        reason = centroid_reason(*centroid_entries(box, chart))
+        if reason is not None or mode == "centroid":
+            return reason
+    return quadratic_geometry_reason(moments(box, chart))
+
+
 def replay(record):
     """Check a complete partition of the root and replay every claimed prune."""
     chart = record["settings"].get("regret_coordinates", False)
@@ -762,8 +814,17 @@ def replay(record):
     if not 0 <= minimum <= 1:
         raise ValueError("Invalid mismatch cutoff")
     origin_checks()
-    grid = make_grid(record["settings"])
-    moment_bounds, _ = coordinate_bounds(grid, record["coordinate_prices"])
+    base_grid = make_grid(record["settings"])
+    base_spec = grid_spec(record["settings"])
+    grids = {base_spec: base_grid}
+    moment_bounds, _ = coordinate_bounds(base_grid, record["coordinate_prices"])
+
+    def proof_grid(selected):
+        key = base_spec if selected is None else tuple(selected)
+        if key not in grids:
+            grids[key] = grid_for_spec(key)
+        return key, grids[key]
+
     leaves = {}
     for entry in record["prunes"] + record["frontier"]:
         path = tuple(tuple(step) for step in entry["path"])
@@ -793,14 +854,18 @@ def replay(record):
             if entry["box"] != encode(box):
                 raise ValueError(f"Incorrect frontier box {path}")
             return
-        head = prepare_head(box, moment_bounds, grid.reference_moments, chart)
+        head = prepare_head(box, moment_bounds, base_grid.reference_moments, chart)
         reason = entry["reason"]
-        if reason == "priced-coordinate":
+        if "geometry" in entry:
+            valid = geometry_reason(box, chart, entry["geometry"]) == reason
+        elif reason == "priced-coordinate":
             valid = head is None
         elif head is None:
             valid = False
         elif reason in ("priced-signed-objective", "priced-infeasible"):
             witness = entry["witness"]
+            spec, grid = proof_grid(witness.get("proof_grid"))
+            refinement = witness.get("support_refinement")
             masks = None if witness.get("mask") == "all" else winner_masks(grid, head)
             rows, coeff, constant = priced_inputs(grid, box, head, minimum,
                                                    shared=witness.get("shared", False),
@@ -811,17 +876,21 @@ def replay(record):
             if reason == "priced-infeasible":
                 zero = vector(len(coeff), {})
                 if masks is None:
-                    key = tuple(multipliers), tuple(prices)
+                    key = spec, tuple(multipliers), tuple(prices), tuple(refinement or ())
                     if key not in unmasked_supports:
-                        unmasked_supports[key] = assignment_support(grid, zero, rows, *key)
+                        unmasked_supports[key] = assignment_support(
+                            grid, zero, rows, multipliers, prices, refinement=refinement)
                     bound = unmasked_supports[key] - weighted_budget(rows, multipliers)
                 else:
-                    bound = certify(grid, zero, arb(0), rows, multipliers, prices, masks)
+                    bound = certify(grid, zero, arb(0), rows, multipliers, prices, masks,
+                                    refinement=refinement)
                 valid = bound.is_finite() and bound > 0
             else:
-                bound = certify(grid, coeff, constant, rows, multipliers, prices, masks)
+                bound = certify(grid, coeff, constant, rows, multipliers, prices, masks,
+                                refinement=refinement)
                 valid = bound.is_finite() and bound >= 0
         elif reason.startswith(("winner-", "circular-")):
+            _, grid = proof_grid(entry.get("proof_grid"))
             masks = winner_masks(grid, head)
             valid = reason == ("winner-empty-cell" if 0 in masks else circular_exclusion(grid, masks))
         else:
@@ -841,6 +910,10 @@ def main():
     parser.add_argument("--radial", type=int, default=16)
     parser.add_argument("--angular", type=int, default=12)
     parser.add_argument("--cutoff", type=int, default=6)
+    parser.add_argument("--proof-grid", type=int, nargs=3, metavar=("RADIAL", "ANGULAR", "CUTOFF"),
+                        help="certify new priced and winner witnesses on a separate grid")
+    parser.add_argument("--support-refinement", type=int, nargs=2, metavar=("DEPTH", "BUDGET"),
+                        help="selectively refine ambiguous panels for each fresh witness")
     parser.add_argument("--budget", type=int, default=1023)
     parser.add_argument("--dual", type=int, default=32, help="maximum priced LP proposals")
     parser.add_argument("--dual-depth", type=int)
@@ -861,6 +934,9 @@ def main():
     parser.add_argument("--output", type=Path)
     parser.add_argument("--verify", type=Path)
     parser.add_argument("--resume", type=Path, help="replay and extend a receipt on its original grid")
+    parser.add_argument("--sweep", action=argparse.BooleanOptionalAction, default=True,
+                        help="check the entire resumed frontier against inherited witnesses first")
+    parser.add_argument("--geometry", action="store_true", help="use directed moment geometry at each box")
     parser.add_argument("--workers", type=int, default=1,
                         help="divide the resumed frontier among this many processes")
     args = parser.parse_args()
@@ -876,12 +952,20 @@ def main():
     if min(args.radial, args.angular, args.cutoff, args.budget) <= 0 or min(
         args.dual, args.dual_depth, args.depth, args.reuse, args.axis_probes, args.cut_limit) < 0:
         parser.error("grid sizes and budget must be positive, and search limits nonnegative")
+    if args.proof_grid is not None and min(args.proof_grid) <= 0:
+        parser.error("--proof-grid requires three positive integers")
     if any(not lo <= x <= hi for x, (lo, hi) in zip(args.focus, REGRET_ROOT if args.regret_coordinates else ROOT)):
         parser.error("--focus must lie in the root moment box")
     settings = {key: getattr(args, key) for key in
                 ("radial", "angular", "cutoff", "budget", "dual", "dual_depth", "depth", "feasibility",
                  "strategy", "reuse", "axis_probes", "cut_limit", "regret_coordinates")}
     settings["focus"] = list(map(str, args.focus))
+    settings["proof_grid"] = args.proof_grid
+    settings["geometry"] = args.geometry
+    settings["sweep"] = args.sweep
+    if args.support_refinement is not None and min(args.support_refinement) < 0:
+        parser.error("--support-refinement requires two nonnegative integers")
+    settings["support_refinement"] = args.support_refinement
     previous = None
     minimum = args.min_mismatch
     if args.resume is not None:
@@ -891,6 +975,8 @@ def main():
         settings = dict(settings, focus=[], **{key: previous["settings"][key]
                                                 for key in ("radial", "angular", "cutoff")})
         settings["regret_coordinates"] = previous["settings"].get("regret_coordinates", False)
+        if args.proof_grid is None:
+            settings["proof_grid"] = previous["settings"].get("proof_grid")
         settings["budget"] = previous["counts"]["visited"] + args.budget
         settings["dual"] = previous["counts"].get("dual_attempted", 0) + args.dual
         settings["depth"] = max(previous["settings"]["depth"], args.depth)

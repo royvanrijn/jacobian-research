@@ -210,3 +210,7 @@ to resolve a signed objective on the scale of \(R_1\).
 The receipt supplies a partial right-contact exclusion at the single
 correlation \(3/4\).
 [Adaptive replay input](three_cell_signed_contact_adaptive_verification.json)
+
+The subsequent geometric replay shares centroid refinements across
+the surviving quadratic boxes and tightens the directed support near
+the simplex. [Geometric frontier](THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md)

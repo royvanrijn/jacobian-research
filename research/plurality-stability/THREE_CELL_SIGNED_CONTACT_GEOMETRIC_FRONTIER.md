@@ -1,0 +1,176 @@
+# The geometric frontier at three quarters
+
+The geometric replay excludes exactly \(1040558279/1073741824\)
+of the original ambient moment box at \(r=3/4\), about 96.91%.
+It refines the earlier 31.41% cover while retaining a nonempty
+frontier. The measure here is the volume of the rectangular
+parameter domain. It assigns no distribution to actual maximizers.
+[Adaptive parent](three_cell_signed_contact_adaptive_verification.json) ·
+[Geometric receipt](three_cell_signed_contact_geometric_verification.json)
+
+## Directed centroid and covariance conditions
+
+Write the centroid rows as \(u_i B\) in the simplex gauge, with
+\(B=\left(\begin{smallmatrix}a&b\\ b&d\end{smallmatrix}\right)\succeq 0\).
+The contact lower bound on
+\(W_1(A)=(3/2)(a^2+2b^2+d^2)\) can be combined with \(b^2\le ad\)
+within each box. The maximum first-moment value and the usual
+one-label centroid bound give independent exclusions. For the last
+bound, the larger squared norm among labels 1 and 2, using label
+0 as the horizontal simplex direction, is
+\[
+ \frac14\left(a^2+4b^2+3d^2+2\sqrt3\,|b|(a+d)\right).
+\]
+Its lower bound uses the same \(b\) throughout.
+[Right-contact first-moment bound, SC5](THREE_CELL_SIGNED_CONTACT_TEST.md#a-right-contact-purity-cut-through-three-quarters) ·
+[Sharp first-moment maximum](QUANTITATIVE_SIMPLEX_FIRST_MOMENT_STABILITY.md)
+
+For a symmetric direction \(V\), put \(v_i=u_i V\).
+The centroid support in direction \(V\) obeys
+\[
+ \frac32\operatorname{tr}(BV)\le H(h),\qquad
+ H(h)=\mathbb E\max_i v_i\cdot(X+h),\quad X\sim\gamma_2 .
+\]
+Indeed the balanced masses cancel \(\sum_i v_i\cdot h/3=0\).
+At \(h=0\), Gaussian symmetry gives
+\(H(0)=(\phi(0)/2)\sum_{i<j}|v_i-v_j|\). For three real
+numbers the sum of their three absolute pairwise differences is
+twice their range. Apply this to the three Gaussian scores
+and use the Gaussian absolute first moment.
+
+If the three vectors form a nondegenerate triangle, set
+\(g=\sum_i (\pi-\theta_i)v_i/(2\pi)\), where \(\theta_i\) is
+its interior angle at \(v_i\). Then \(g=\nabla H(0)\).
+The weights are the Gaussian probabilities of the normal cones.
+For a unit vector \(e\), the slope of the maximum in direction
+\(e\) lies between the smallest and largest \(e\cdot v_i\).
+Differentiating its Gaussian average shows that
+\[
+ \partial_{ee}H(h)\le \phi(0)(\max_i e\cdot v_i-\min_i e\cdot v_i)
+                      \le L=\phi(0)\operatorname{diam}\{v_i\}.
+\]
+In this derivative, multiply the directional slope by \(e\cdot X\).
+Its positive and negative Gaussian first moments have the same
+magnitude \(\phi(0)\), giving the range bound. Taylor's inequality at
+\(h=-g/L\) therefore gives \(H(h)\le H(0)-|g|^2/(2L)\).
+For rank-one directions, bottom, middle and top Gaussian thirds
+assigned in increasing slope order give the balanced support by
+one-dimensional rearrangement. The bank contains all 290 primitive
+integer symmetric directions with entries in \([-3,3]\). Arb
+encloses their supports and rounds them upwards to dyadic numbers.
+The box tests compare directed integer endpoints against these bounds.
+
+For a label of probability \(p\) and a unit vector \(e\), put
+\(Z=e\cdot X\). For any \(c\in\mathbb R\) and \(q>0\),
+\[
+ \int (Z-c)^2 1_A\,d\gamma
+ \ge pq^2-\mathbb E[(q^2-(Z-c)^2)_+]
+ \ge pq^2-\mathbb E[(q^2-Z^2)_+].
+\]
+The second inequality follows by layer cake, since each interval
+of fixed radius has maximal Gaussian mass when centered.
+Take \(c=\mathbb E[Z\mid A]\). With \(q=3/7\) for \(p=1/3\)
+and \(q=1\) for \(p=2/3\), this gives positive scalar lower
+bounds on the unnormalized covariance matrices of a label and
+its complement. The checker subtracts the corresponding scalar
+multiple of the identity and tests the diagonal and determinant
+conditions for the residual positive semidefinite matrix.
+
+For the normalized Hermite \(H=(Z^2-1)/\sqrt2\), the upper
+bound \(\int H1_A\le\mathbb E H_+=\sqrt2\phi(1)\) follows by
+discarding the negative part. The lower bound at probability
+\(1/3\) follows from the mass-price inequality
+\(\int H1_A\ge c/3-\mathbb E[(c-H)_+]\), with
+\(c=((3/7)^2-1)/\sqrt2\). The \(xy\) coefficient is bounded in
+absolute value by \(\mathbb E[(XY)_+]=1/\pi\) for independent
+standard Gaussian coordinates. The three label coefficients
+sum to zero at each nonconstant Hermite.
+[Directed checks](three_cell_signed_contact_geometry.py)
+
+## Factored subdivision and replay
+
+Of the 799 boxes in the adaptive frontier, the direct geometry pass
+excludes 302. The remaining boxes share 36 distinct projections onto
+\((a,b,d)\). For each projection, the checker builds a binary tree
+of depth at most 11 with splits in the centroid coordinates only.
+A projected exclusion applies to every compatible quadratic box.
+The 3,192 projected prunes and 6,624 projected survivors are stored
+once per projected tree. On their surviving products with the
+original quadratic boxes, the checker reapplies the covariance and
+coordinate constraints. This yields 24,852 additional conditional
+prunes, stored as checked bit masks over each projected frontier.
+The remaining full boxes number 68,456. They are much smaller than
+the 799 parents.
+
+The verifier replays the original root receipt, checks complete
+binary subdivision of each projected root, checks all covariance
+masks, and recomputes the exact volume. A projected subbox of local
+depth \(j\) in an original leaf of depth \(k\) has ambient fraction
+\(2^{-j-k}\). Distinct original leaves are disjoint up to boundaries
+even when they share the same projection. Regeneration produces the
+same compact receipt.
+
+    .venv/bin/python research/plurality-stability/check_three_cell_signed_contact_centroid.py \
+      --verify research/plurality-stability/three_cell_signed_contact_geometric_verification.json
+
+The same command with `--materialize /tmp/centroid-frontier.json`
+writes a full receipt that the signed-contact solver can resume.
+The compact receipt is the retained proof input.
+[Factored verifier](check_three_cell_signed_contact_centroid.py)
+
+## Priced support at the regret scale
+
+The priced evaluator now combines the coefficients of the shared
+Hermite polynomials before enclosing their values. It also exploits
+\(K=L-S/3\), where \(K,L,S\) denote signed loss, ordinary loss
+and scaled slope. The cost difference between two competing
+labels cancels the reference score terms exactly. For a fixed
+baseline label in a polar panel, switched costs are bounded
+using both the ranges and the means of its two competitor
+differences. The function \(\min(0,s,t)\) is concave, and the
+sum of its values at the low-low and high-high corners is
+at least the sum at the other two corners. The affine
+interpolants on the two triangles sharing the off-diagonal
+are therefore both global lower bounds on the rectangle.
+Their Gaussian means give the directed switch bound. The evaluator
+also retains the independent pointwise lower bound.
+
+There is a separate bound when the weighted loss to a competitor
+is bounded below by \(\eta\min(t,1)\) with \(\eta>0\), where
+\(t\) is the inward normal distance to the pair line.
+The signed score of the simplex gives a floor
+\(\min(t,1)/41\). The linked-loss representations use
+\(0\le S\le(20/7)L\) and \(S\le60K\).
+Let \(H\ge0\) bound the remaining competitor advantage on a
+panel of Gaussian mass \(w\), with \(t\ge t_0\) and tangent
+projection in an interval \(J\). Its switch charge is bounded by
+\[
+ w(H-\eta)_+
+ +\phi(0)\gamma_1(J)\frac{(\min(H,\eta)-\eta t_0)_+^2}{2\eta}.
+\]
+This uses the identity
+\((H-\eta\min(t,1))_+=(H-\eta)_++(\min(H,\eta)-\eta t)_+\).
+Integrate the second term on \([t_0,\infty)\) with the normal
+density bounded by \(\phi(0)\). For \(H<\eta\) the resulting
+bound is quadratic in \(H\). Thus a perturbation with
+\(H=O(\sqrt{R_1})\) admits an \(O(R_1)\) core charge without
+resolving the transverse width by uniform subdivision.
+
+On an \(8\times8\) grid with cutoff 8, take the label field
+\(2K+\delta(H_{0,x}-H_{1,x})\) and zero prices. Subtract the
+simplex field value and divide by \(\delta^2\). The directed
+lower bounds stay near \(-66.53\) for \(\delta=10^{-3},10^{-4},
+10^{-5}\), and near \(-35.98\) for the last two values with 24
+selective panel bisections. The bounds still fall short of
+positivity. The tail charge remains separate. These checks
+illustrate regret-scale evaluation and contribute no exclusions
+to the geometric receipt.
+
+A resumed search can place the next priced witnesses on a different
+Gaussian grid. Each leaf records its proof grid and any selective
+panel refinement. Replay keeps the original coordinate enclosures
+and evaluates each leaf on its own proof grid. The geometric cover
+and these integration bounds concern the fixed correlation \(3/4\).
+[Wider-strip score floor](THREE_CELL_SIGNED_CONTACT_NORMALIZED_LOCAL.md#a-sharper-local-cutoff) ·
+[Directed assignment evaluator](three_cell_signed_contact_assignment.py) ·
+[Resumable driver](check_three_cell_signed_contact_global.py)
