@@ -99472,6 +99472,46 @@
           "review_status": "internal_only",
           "graph_scope_note": "HG21b defines an explicit monic octic CRT family f=H+5^13*13*17*sum(z_j*x^j), where every rational z_j has denominator coprime to5*13*17. EVERY member is smooth genus3 with geometrically simple Jacobian and full rational torsion C3^r for some0<=r<=3; r is NOT determined. The local group at5 is exactly C3^3. Good13/17 orders2943,6912 give fullorderbound27 and a complete71-order root-ratio certificate proves absolute simplicity at13. The HG18 three-row problem in this region is24 explicit polynomial equations in32 rational variables plus stated integrality, nondegeneracy and independence conditions. No global marked point or marked local solvability in those charts is proved.",
           "verification_note": "SageMath10.9 exact internal replay passed: rank-zero genus-one gate with databases disabled, visible-section norms, CRT constants, direct13-extension counts, complete Frobenius root-ratio cutoff and universal denominator-cleared Hermite identity. Written Hensel and specialization steps supply the uniform statement. No independent external replay, external review, formal verification or historical priority is asserted. A targeted internal review and separate PARI/mwrank, function-field divisor, direct-count and alternate cyclotomic checks also passed; the retained review discloses its scope."
+        },
+        {
+          "id": "ARITH-HL-FIXED-SHIFT-MODEL",
+          "title": "Fixed-shift Hardy–Littlewood arithmetic models",
+          "state": "proved",
+          "scope": "For every fixed tuple of distinct integer shifts, periodic nonempty first-prime classes modulo a fixed even Q and arbitrary zero-one exponent rules, the product of models (1) on X<n<=2X and any fixed start progression has coefficient (2) at scale X/log(X)^sum(1-alpha_i). The coefficient is a nonnegative finite character sum of convergent products. The same scale is an unconditional upper bound for the actual tuple.",
+          "canonical_source": "arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof and scoped source application review. The Gaussian pair comparison uses the displayed ZF and G inputs. External review and formal verification remain pending.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For every fixed tuple of distinct integer shifts, periodic nonempty first-prime classes modulo a fixed even Q and arbitrary zero-one exponent rules, the product of models (1) on X<n<=2X and any fixed start progression has coefficient (2) at scale X/log(X)^sum(1-alpha_i). The coefficient is a nonnegative finite character sum of convergent products. The same scale is an unconditional upper bound for the actual tuple."
+        },
+        {
+          "id": "ARITH-HL-GAUSSIAN-PAIR-DENSE-SLOTS",
+          "title": "Fixed Gaussian pair with dense multiplicative restrictions",
+          "state": "proved",
+          "scope": "Under the scoped ZF and G inputs, the Gaussian pair comparison localizes to each fixed progression of the start. With two Gaussian slots and any fixed number of dense multiplicative indicators whose first-prime exclusions are finite, for pairwise distinct fixed shifts the actual tuple has the (2) coefficient on X/log X with additive little-o error.",
+          "canonical_source": "arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof and scoped source application review. The Gaussian pair comparison uses the displayed ZF and G inputs. External review and formal verification remain pending.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "Under the scoped ZF and G inputs, the Gaussian pair comparison localizes to each fixed progression of the start. With two Gaussian slots and any fixed number of dense multiplicative indicators whose first-prime exclusions are finite, for pairwise distinct fixed shifts the actual tuple has the (2) coefficient on X/log X with additive little-o error."
         }
       ],
       "open_questions": [
@@ -190793,7 +190833,7 @@
       {
         "id": "GAP-HL-DEPENDENT-SPARSE-CORRELATIONS",
         "title": "Further correlations for dependent sparse multiplicative patterns",
-        "scope": "Campaigngap: establish HLmodels on dependent sparse affinepatterns beyond the proved subgroup binary cases and the separately proved unfiltered C4-minus and prime-3-mod-10 cases under ZF/G. Eulerproductconvergence oralllocalconditions do not establishcorrelation. Duplicatedforms change logexponents; General arbitrary-S binary counts and fixed summand-state filters still require their own branch/frame verification. This is a stated proof-scope gap, not an assertion of historicalunsolvedstatus.",
+        "scope": "Establish actual sparse correlations on dependent affine patterns beyond the proved binary and mixed dense regimes. For distinct fixed shifts and periodic first-prime prescriptions the full arithmetic model and natural-scale upper sieve are available. The signed indicator-to-model transfer at that scale remains open in general. Arbitrary mixed binary prescriptions and fixed summand-state filters outside the proved binary cases still need their own arguments.",
         "kind": "gap",
         "status": "open",
         "topic": "arithmetic",
@@ -190805,9 +190845,15 @@
             "path": "arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md",
             "sha256": "62f14a06635204a7af0fc3bfc9d364d1ae8eb89ae39972ee6c375929ade746c4",
             "locator": "Sections5 and8 scope table and dependent-pattern cautions"
+          },
+          {
+            "path": "arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md",
+            "sha256": "5af72654f4bd4d0d6f66848154bf4f8d92160deef416b17bbecf9dbfdea0099b",
+            "locator": "Fixed Gaussian triples and a periodic comparison; three-sparse-slot benchmarks"
           }
         ],
-        "gap_kind": "mathematical"
+        "gap_kind": "mathematical",
+        "next_action": "For the fixed Gaussian triple (0,1,2), bound the centered cubic for the periodic comparison, or obtain a fixed-shift sparse comparison that controls the third slot."
       },
       {
         "id": "EXT-PRIME-GREEN-TAO-LOW-COMPLEXITY",
@@ -342262,6 +342308,24 @@
             "locator": "circle_obstruction and templates"
           }
         ]
+      },
+      {
+        "id": "ARITH-HL-FIXED-GAUSSIAN-CUBIC-REDUCTION",
+        "title": "Fixed Gaussian triple reduced to a periodic-model cubic",
+        "scope": "Under the scoped ZF and G inputs, for every fixed triple of distinct integer shifts, there is a slowly growing finite local mask with Landau–Ramanujan normalization for which the fixed Gaussian triple law is equivalent to an all-centered cubic being o(X/log(X)^(3/2)). All mixed terms with at most two actual slots have the predicted coefficient on this diagonal. Smallness of the cubic remains open.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md",
+            "sha256": "5af72654f4bd4d0d6f66848154bf4f8d92160deef416b17bbecf9dbfdea0099b",
+            "locator": "Proposition (fixed Gaussian cubic reduction), progression mixed terms and slow diagonal"
+          }
+        ],
+        "assessment": "Internal written proof and scoped source application review. The Gaussian pair comparison uses the displayed ZF and G inputs. External review and formal verification remain pending."
       }
     ],
     "implications": [
@@ -549029,6 +549093,56 @@
           "sha256": "c52d5c09f8c9e424f316c683a3944835b25c8a88892d31ab055a082fb323b3cd",
           "locator": "Sections 2 and 4 with the mixed model evaluation in section 9 of the quadratic-indicator proof"
         }
+      },
+      {
+        "id": "ARITH-HL-FIXED-SHIFT-MODEL-PROOF",
+        "premises": [
+          "EXT-SPLITTING-RICHERT-FUNDAMENTAL-LEMMA",
+          "EXT-HL-SELBERG-DELANGE-NORMALIZATION"
+        ],
+        "conclusion": "ARITH-HL-FIXED-SHIFT-MODEL",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md",
+          "sha256": "5af72654f4bd4d0d6f66848154bf4f8d92160deef416b17bbecf9dbfdea0099b",
+          "locator": "Theorem (fixed-shift model), (1)–(3), with capped valuations and marked CRT sieve remainders"
+        },
+        "dependency_coverage": "partial",
+        "assessment": "Internal written proof and scoped source application review. The Gaussian pair comparison uses the displayed ZF and G inputs. External review and formal verification remain pending."
+      },
+      {
+        "id": "ARITH-HL-GAUSSIAN-PAIR-DENSE-SLOTS-PROOF",
+        "premises": [
+          "ARITH-HL-FIXED-SHIFT-MODEL",
+          "ARITH-SPARSE-ARITHMETIC-MODEL-COMPARISON",
+          "ARITH-CONNORS-KEATING-COMPARISON-CONDITIONS",
+          "ARITH-CONNORS-KEATING-LOCAL-MODEL"
+        ],
+        "conclusion": "ARITH-HL-GAUSSIAN-PAIR-DENSE-SLOTS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md",
+          "sha256": "5af72654f4bd4d0d6f66848154bf4f8d92160deef416b17bbecf9dbfdea0099b",
+          "locator": "Corollary (two Gaussian slots with dense restrictions), (4); fixed-progression comparison and marked dense tails"
+        },
+        "dependency_coverage": "partial",
+        "assessment": "Internal written proof and scoped source application review. The Gaussian pair comparison uses the displayed ZF and G inputs. External review and formal verification remain pending."
+      },
+      {
+        "id": "ARITH-HL-FIXED-GAUSSIAN-CUBIC-REDUCTION-PROOF",
+        "premises": [
+          "ARITH-HL-GAUSSIAN-PAIR-DENSE-SLOTS",
+          "ARITH-CONNORS-KEATING-COMPARISON-CONDITIONS"
+        ],
+        "conclusion": "ARITH-HL-FIXED-GAUSSIAN-CUBIC-REDUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md",
+          "sha256": "5af72654f4bd4d0d6f66848154bf4f8d92160deef416b17bbecf9dbfdea0099b",
+          "locator": "Proposition (fixed Gaussian cubic reduction), progression mixed terms and slow diagonal"
+        },
+        "dependency_coverage": "partial",
+        "assessment": "Internal written proof and scoped source application review. The Gaussian pair comparison uses the displayed ZF and G inputs. External review and formal verification remain pending."
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -578007,7 +578121,8 @@
             "https://arxiv.org/html/1904.12845v2#S2",
             "https://arxiv.org/html/1904.12845v2#S3",
             "https://arxiv.org/pdf/1904.12845v2",
-            "https://arxiv.org/abs/1904.12845"
+            "https://arxiv.org/abs/1904.12845",
+            "https://doi.org/10.4171/jems/1374"
           ],
           "local_sources": [
             {
@@ -578306,6 +578421,14 @@
               "locator": "Independent linear parts condition does not directly treat n,N-n",
               "role": "context",
               "nodes": []
+            },
+            {
+              "path": "arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md",
+              "locator": "Theorem 1.9 requires pairwise independent linear parts",
+              "role": "context",
+              "nodes": [
+                "ARITH-HL-FIXED-SHIFT-MODEL"
+              ]
             }
           ],
           "verification": "source_read",
@@ -585133,7 +585256,8 @@
           "identifiers": {},
           "urls": [
             "https://arxiv.org/pdf/1606.04482v4",
-            "https://londmathsoc.onlinelibrary.wiley.com/doi/full/10.1112/plms.12309"
+            "https://londmathsoc.onlinelibrary.wiley.com/doi/full/10.1112/plms.12309",
+            "https://arxiv.org/abs/1606.04482"
           ],
           "local_sources": [
             {
@@ -585186,6 +585310,14 @@
               "nodes": [
                 "EXT-SPLITTING-MATTHIESEN-MOVING-TARGET",
                 "ARITH-HL-FINITE-CHARACTER-CORRELATION"
+              ]
+            },
+            {
+              "path": "arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md",
+              "locator": "arXiv v4 Theorem 2.1 requires pairwise independent linear parts",
+              "role": "context",
+              "nodes": [
+                "ARITH-HL-FIXED-SHIFT-MODEL"
               ]
             }
           ],
@@ -587789,7 +587921,8 @@
           "urls": [
             "https://arxiv.org/abs/1701.01157v1",
             "https://arxiv.org/abs/1701.01157",
-            "https://arxiv.org/pdf/1701.01157v1"
+            "https://arxiv.org/pdf/1701.01157v1",
+            "https://arxiv.org/pdf/1701.01157"
           ],
           "local_sources": [
             {
@@ -587846,6 +587979,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HEIMRATH-PROCESS-PALM-EQUIVALENCE"
+              ]
+            },
+            {
+              "path": "arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md",
+              "locator": "Conjecture 1.1 and Section 2.1, Gaussian specialization and the (0,1,2) coefficient",
+              "role": "context",
+              "nodes": [
+                "ARITH-HL-FIXED-GAUSSIAN-CUBIC-REDUCTION"
               ]
             }
           ],
@@ -589417,6 +589558,15 @@
               "nodes": [
                 "EXT-ARITH-RICHERT-UPPER-SIEVE-FIXED-DIMENSION",
                 "ARITH-ABC-WEIGHTED-TANGENT-CYCLOTOMIC-PRIME-INDEX-COUNT"
+              ]
+            },
+            {
+              "path": "arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md",
+              "locator": "Theorem 11.7, bounded dimension and CRT errors on full and marked intervals",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HL-FIXED-SHIFT-MODEL",
+                "EXT-SPLITTING-RICHERT-FUNDAMENTAL-LEMMA"
               ]
             }
           ],
@@ -639539,7 +639689,8 @@
           "identifiers": {},
           "urls": [
             "https://arxiv.org/abs/2611.32160v1",
-            "https://arxiv.org/pdf/2611.32160v1"
+            "https://arxiv.org/pdf/2611.32160v1",
+            "https://arxiv.org/abs/2611.32160"
           ],
           "local_sources": [],
           "uses": [
@@ -639562,6 +639713,14 @@
               "nodes": [
                 "ARITH-HEIMRATH-GROWING-WINDOW-AVERAGES",
                 "ARITH-HEIMRATH-CRT-PAIR-TRIPLE-COUNTERMODEL"
+              ]
+            },
+            {
+              "path": "arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md",
+              "locator": "Section 4, U(k) for fixed genera and shifts through the mean-spacing scale",
+              "role": "context",
+              "nodes": [
+                "GAP-HL-DEPENDENT-SPARSE-CORRELATIONS"
               ]
             }
           ],
@@ -882052,6 +882211,59 @@
           "statements": [],
           "role": "reference",
           "explanation": "Author preprint arXiv:2210.06457v1, Theorem 1.1 and equation (1.2)."
+        },
+        {
+          "path": "arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md",
+          "sha256": "5af72654f4bd4d0d6f66848154bf4f8d92160deef416b17bbecf9dbfdea0099b",
+          "claims": [
+            "ARITH-HL-FIXED-SHIFT-MODEL",
+            "ARITH-HL-GAUSSIAN-PAIR-DENSE-SLOTS",
+            "ARITH-HL-FIXED-GAUSSIAN-CUBIC-REDUCTION"
+          ],
+          "dependencies": [
+            "EXT-SPLITTING-RICHERT-FUNDAMENTAL-LEMMA",
+            "EXT-HL-SELBERG-DELANGE-NORMALIZATION",
+            "ARITH-SPARSE-ARITHMETIC-MODEL-COMPARISON",
+            "ARITH-CONNORS-KEATING-COMPARISON-CONDITIONS",
+            "ARITH-CONNORS-KEATING-LOCAL-MODEL"
+          ],
+          "gaps": [
+            "GAP-HL-DEPENDENT-SPARSE-CORRELATIONS"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem (fixed-shift model).** For any fixed residue class \\(a\\bmod q\\),",
+              "kind": "theorem",
+              "line": 81,
+              "title": "Theorem (fixed-shift model).** For any fixed residue class \\(a\\bmod q\\),",
+              "nodes": [
+                "ARITH-HL-FIXED-SHIFT-MODEL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (two Gaussian slots with dense restrictions).",
+              "kind": "corollary",
+              "line": 150,
+              "title": "Corollary (two Gaussian slots with dense restrictions).",
+              "nodes": [
+                "ARITH-HL-GAUSSIAN-PAIR-DENSE-SLOTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (fixed Gaussian cubic reduction).** Under the same ZF and G",
+              "kind": "proposition",
+              "line": 202,
+              "title": "Proposition (fixed Gaussian cubic reduction).** Under the same ZF and G",
+              "nodes": [
+                "ARITH-HL-FIXED-GAUSSIAN-CUBIC-REDUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "Fixed-shift local model, actual sparse upper bound, mixed dense comparison, and periodic Gaussian cubic reduction."
         }
       ]
     },

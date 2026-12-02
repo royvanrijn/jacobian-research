@@ -2201,6 +2201,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A classified degree-two product transfer preserves the sunflower prime powers | Internal result | proved | [Source](ABC_SUNFLOWER_PRODUCT_TRANSFER.md) |
 | The degree-two sunflower transfer pays a full-scale fresh radical | Internal result | proved | [Source](ABC_SUNFLOWER_PRODUCT_TRANSFER.md) |
 | An explicit coefficient family has simple Jacobians and only elementary rational three-torsion | Internal result | proved | [Source](GENUS_THREE_CUBIC_GLOBAL_INTERSECTION.md) |
+| Fixed-shift Hardy–Littlewood arithmetic models | Internal result | proved | [Source](FIXED_SHIFT_MULTIPLICATIVE_MODELS.md) |
+| Fixed Gaussian pair with dense multiplicative restrictions | Internal result | proved | [Source](FIXED_SHIFT_MULTIPLICATIVE_MODELS.md) |
 
 **Computed obligations:** 238 unresolved; 39 resolved within their exact scope.
 

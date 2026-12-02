@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 16254 claim/source nodes, 13201 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 652; proved: 15528.
+The graph contains 16257 claim/source nodes, 13204 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 652; proved: 15531.
 
 The complete endpoint inventory contains 719 records. Curated topic obligation lists omit 94 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9646,6 +9646,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-ABC-SUNFLOWER-MULTIHOMOGENEOUS-PRODUCT-TRANSFER](arithmetic/ABC_SUNFLOWER_PRODUCT_TRANSFER.md) | proved | partial | none in declared routes |
 | [ARITH-ABC-SUNFLOWER-PRODUCT-TRANSFER-FRESH-RADICAL-FLOOR](arithmetic/ABC_SUNFLOWER_PRODUCT_TRANSFER.md) | proved | partial | none in declared routes |
 | [ARITH-GENUS-THREE-SIMPLE-CRT-ELEMENTARY-THREE-TORSION-FAMILY](arithmetic/GENUS_THREE_CUBIC_GLOBAL_INTERSECTION.md) | proved | partial | none in declared routes |
+| [ARITH-HL-FIXED-SHIFT-MODEL](arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md) | proved | partial | none in declared routes |
+| [ARITH-HL-GAUSSIAN-PAIR-DENSE-SLOTS](arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -9781,7 +9783,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-HECKE-WEIGHTED-FULL-COMPARISON | mathematical | open | partial | OPEN: supply invariant-factor truncation with negligible weighted tails, positive actual/model bank-record envelopes, attach the conditional rough-mean calculation under explicit AUT to a complete record-preserving graph model, and prove weighted comparison-frequency control of sums lambda_Delta(p^2)eta(p)p^(it), or a sufficient integrated substitute. The marked normalization and positive bank masses do not supply these estimates. Distinct-form shared cross-masses also require a separate audit. | GAP-HECKE-WEIGHTED-FULL-COMPARISON (open) |
 | GAP-HEIMRATH-MIXED-FIELD-HIGHER-BOXES | mathematical | open | partial | For one label per distinct quadratic field, every fixed k>=3 and family of bounded windows disjoint within each label, prove the signed mixed box estimate (6). Lower orders on the current route are supplied by Bernays and the mixed pair theorem using ZF and G. | GAP-HEIMRATH-MIXED-FIELD-HIGHER-BOXES (open) |
 | GAP-HEIMRATH-U-ALL-ORDERS | mathematical | open | partial | For every fixed negative discriminant, its genus R, each fixed k>=3 and C0>0, max \|rho_k/rho^k-S_R\| over distinct shifts in (0,C0 sqrt(log x)] tends to zero. | GAP-HEIMRATH-U-ALL-ORDERS (open) |
-| GAP-HL-DEPENDENT-SPARSE-CORRELATIONS | mathematical | open | partial | Campaigngap: establish HLmodels on dependent sparse affinepatterns beyond the proved subgroup binary cases and the separately proved unfiltered C4-minus and prime-3-mod-10 cases under ZF/G. Eulerproductconvergence oralllocalconditions do not establishcorrelation. Duplicatedforms change logexponents; General arbitrary-S binary counts and fixed summand-state filters still require their own branch/frame verification. This is a stated proof-scope gap, not an assertion of historicalunsolvedstatus. | GAP-HL-DEPENDENT-SPARSE-CORRELATIONS (open) |
+| GAP-HL-DEPENDENT-SPARSE-CORRELATIONS | mathematical | open | partial | Establish actual sparse correlations on dependent affine patterns beyond the proved binary and mixed dense regimes. For distinct fixed shifts and periodic first-prime prescriptions the full arithmetic model and natural-scale upper sieve are available. The signed indicator-to-model transfer at that scale remains open in general. Arbitrary mixed binary prescriptions and fixed summand-state filters outside the proved binary cases still need their own arguments. | GAP-HL-DEPENDENT-SPARSE-CORRELATIONS (open) |
 | GAP-HL2-PRIME-COUNTING-SUBADDITIVITY | mathematical | open | partial | Decide whether pi(x+y) exceeds pi(x)+pi(y) for any integers x,y>=2. In particular, is the width-3159 factorial count of order 447 positive for some X? | GAP-HL2-PRIME-COUNTING-SUBADDITIVITY (open) |
 | GAP-PAIR-PRIMITIVE-HISTORICAL-PRIORITY | workflow | open | partial | The central arbitrary-pair separately primitive power-saving asymptotic is a checked short classical Baker deduction. Determine priority only for the remaining sharper 4/5 bound, explicit conductor/ramification/local tables and exact exception classifications. Named primary-source and database-access limits remain. This historical workflow obligation is not a missing premise of any mathematical theorem. | GAP-PAIR-PRIMITIVE-HISTORICAL-PRIORITY (open) |
 | GAP-PRIME-AP-BINARY-EVERY-TARGET | mathematical | open | partial | Campaigngoal: forfixedL even>=4, prove every sufficientlylargeN2modL is sumoftwoactualprimes1modL; orprove/refutethepredictedleadingconstant(e.gP.10forL12). Almost-allHq, semigroupbinary andprime-star resultsdo noteliminateeveryexception. Equivalentminimalprimebasisorderquestion isrecordedbutnotresolved; nohistoricalunsolvedclaiminferredfromsearch. | GAP-PRIME-AP-BINARY-EVERY-TARGET (open) |
@@ -10436,7 +10438,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (5342 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (5345 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
