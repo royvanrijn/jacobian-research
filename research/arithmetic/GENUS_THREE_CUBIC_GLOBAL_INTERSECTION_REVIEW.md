@@ -11,6 +11,11 @@ formal verification or a priority determination.
 | [HG21 note](GENUS_THREE_CUBIC_GLOBAL_INTERSECTION.md) | `e77e92654c19a2c24f027bd3a848da7e25650bf3f5c4e5e5171495837d2d6c0e` |
 | [Checker](verify_genus_three_cubic_global_intersection.py) | `a31734f182ff80184954771915f1d81d983763428600553c98dd88b1547788d4` |
 
+This review covers the frozen edition above. The subsequent
+[HG22 local-solvability proof](GENUS_THREE_HG21_LOCAL_MARKED_SOLVABILITY.md)
+has its own exact certificates and assurance scope; it is not part of
+this earlier review.
+
 ## Uniform coefficient tube and local torsion
 
 The proof applies to every tuple in R0, including nonintegral rational

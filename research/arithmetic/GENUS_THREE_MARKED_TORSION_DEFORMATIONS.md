@@ -41,8 +41,11 @@ Every member has a geometrically simple Jacobian and full rational
 torsion \((C_3)^r\), \(0\le r\le3\). Three independent marked classes
 are still needed: their construction is reduced to 24 explicit
 polynomial equations in 32 rational variables with stated integrality
-and independence conditions. Marked local solvability and an actual
-global solution of those equations are not established.
+and independence conditions.
+[HG22](GENUS_THREE_HG21_LOCAL_MARKED_SOLVABILITY.md) now establishes marked
+local solvability at 5, 13 and 17, uniformly on an explicit subfamily
+with modulus \(5^{46}\cdot13\cdot17\). An actual global rational marked
+solution of those equations remains open.
 The separate [HG13–HG14 construction](GENUS_THREE_RANK_ZERO_THREE_SHA.md)
 now gives rank-zero genus-three Jacobians with arbitrarily large
 elementary three-Sha. It uses a different HLP elliptic family; the

@@ -11716,6 +11716,174 @@
           ]
         },
         {
+          "id": "PIS-THREE-CELL-NEGATIVE-TAYLOR-COEFFICIENTWISE-RESERVE",
+          "title": "Coefficientwise negative Taylor reserve for circular masses",
+          "scope": "For every positive correlation, every angular Taylor coefficient of the negative remainder in the sharp aligned-arc bound is nonnegative. The first two integrated coefficients are phase moments under two different radial tilts. The first admits a positive lower bound at the same frequency as the second.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written analytic proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal mathematical audit."
+        },
+        {
+          "id": "PIS-THREE-CELL-EXACT-JOINT-RADIAL-MOMENT-DUAL",
+          "title": "Exact joint feasibility and constrained support for finitely many radial moments",
+          "scope": "A finite vector of weighted moments of ordinary simplex-valued radial profiles has a compact convex attainable set. Its support is the radial integral of a pointwise maximum over the simplex. Exact ordinary balance and projected residual budgets give a strong support dual without an interiority requirement on a feasible slice.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written analytic proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal mathematical audit."
+        },
+        {
+          "id": "PIS-THREE-CELL-EXACT-ALIGNED-FINITE-RADIAL-HIERARCHY",
+          "title": "Finite radial hierarchy for the exact aligned-arc objective",
+          "scope": "Positive powers of rho factor the exact aligned-arc objective through finitely many sine and linear radial moments at each degree, with a uniform geometric tail. Finite step approximations of the radial densities admit maximizing bin laws with at most two excess atoms under ordinary Gaussian balance, or two plus the number of additional scalar moment constraints. At 3/4, after retaining the exact separable potential, the positive feature tail has uniform error proportional to the squared weighted radial deviation.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written analytic proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal mathematical audit."
+        },
+        {
+          "id": "PIS-THREE-CELL-FIRST-TILT-QUARTIC-OBSTRUCTION-AT-THREE-QUARTERS",
+          "title": "Exactly balanced obstruction to the first-tilt quartic test at correlation 3/4",
+          "scope": "At correlation 3/4 an explicit balanced 28-annulus planar mass profile makes the sharp radial upper envelope with only the first-tilt quartic and exact CC5 positive remainder strictly positive. On this profile the wider quartic bound and the new two-tilt joint envelope are strictly negative.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md",
+          "checker": "plurality-stability/check_three_cell_first_tilt_quartic_obstruction.py",
+          "artifact_hash": "sha256:99b55a859c9ebcfc5f0169c9684a10ef750bfb3fe29c1e81fdff3fa8c053ef28",
+          "evidence": [
+            "plurality-stability/three_cell_first_tilt_quartic_obstruction_verification.json"
+          ],
+          "proof_type": "analytic reduction and directed interval certificate",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Arb certifies the positive first-tilt upper envelope on the exact 28-annulus balanced profile and the negative values there after strengthening the remainder. Internal default replay reproduced the receipt.",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_first_tilt_quartic_obstruction.py"
+          ],
+          "bounds": [
+            {
+              "sense": "lower",
+              "quantity": "First-tilt Taylor upper envelope on the exact 28-annulus profile",
+              "expression": "14/100000",
+              "domain": "The balanced witness in JR3",
+              "parameters": {
+                "k": 3,
+                "rho": "3/4"
+              },
+              "units": "stability"
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-MULTI-TILT-RADIAL-COMPARISON-AT-THREE-QUARTERS",
+          "title": "Five-tilt simplex comparison for restricted circular masses at correlation 3/4",
+          "scope": "At correlation 3/4 the regular simplex uniquely maximizes stability among ordinary balanced planar three-cell partitions whose circular label masses lie within 11/40 of 1/3 almost everywhere. The full centered scalar norm is below 399/200, including the omitted infinite modes.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md",
+          "checker": "plurality-stability/check_three_cell_restricted_profile_rho75.py",
+          "artifact_hash": "sha256:e88cbeab1ca7694d4a596d486562a0722fb12b3e0e8bcbf3ebfc4503aed6c91d",
+          "evidence": [
+            "plurality-stability/three_cell_restricted_profile_rho75_verification.json"
+          ],
+          "proof_type": "analytic reduction and directed interval certificate",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Arb encloses the finite centered Gram operator and the infinite positive tail by a total below 399/200. The five variance gains are checked in the same replay. Internal default replay reproduced the receipt.",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_restricted_profile_rho75.py"
+          ],
+          "bounds": [
+            {
+              "sense": "upper",
+              "quantity": "Centered normalized radial operator norm",
+              "expression": "399/200",
+              "domain": "Balanced planar three-cell circular mass profiles with |p_i(t)-1/3|<=11/40",
+              "parameters": {
+                "k": 3,
+                "rho": "3/4"
+              },
+              "units": "dimensionless"
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-RADIAL-MASS-NEIGHBORHOOD-AT-THREE-QUARTERS",
+          "title": "Strict simplex comparison near constant circular masses at correlation 3/4",
+          "scope": "At correlation 3/4 a sufficiently small ordinary integrated squared distance of the circular mass profile from the constant 1/3 profile suffices for the strict simplex comparison. The proof permits unrestricted masses on exceptional radii and gives an existential neighborhood size.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written analytic proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal mathematical audit."
+        },
+        {
+          "id": "PIS-THREE-CELL-ALMOST-PURE-RADIAL-PROFILE-EXCLUSION-AT-THREE-QUARTERS",
+          "title": "Explicit exclusion of nearly pure radial mass profiles at correlation 3/4",
+          "scope": "At correlation 3/4 a balanced planar partition has strictly smaller stability than the simplex whenever the Gaussian radial average of 1-max_i p_i is at most 1/1600. The exact independent aligned-arc upper envelope is strictly smaller for that average at most 1/3000. The ordinary balanced pure-radial gap is greater than 3/1000.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written analytic proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written radial Hermite comparison and explicit balance repair, internally audited.",
+          "bounds": [
+            {
+              "sense": "lower",
+              "quantity": "Simplex stability minus pure radial partition stability",
+              "expression": "3/1000",
+              "domain": "Every ordinary balanced pure radial three-cell partition in R^2",
+              "parameters": {
+                "rho": "3/4",
+                "k": 3
+              },
+              "units": "stability"
+            }
+          ]
+        },
+        {
           "id": "PIS-THREE-CANDIDATE-DISCRETE-THROUGH-69-100",
           "title": "Balanced low-influence three-candidate Plurality Is Stablest through 69/100",
           "scope": "For fixed 0<rho<=69/100 and epsilon>0, degree and influence thresholds independent of electorate size bound the stability of every balanced simplex-valued rule on the uniform ternary product by the limiting plurality stability plus epsilon. Noise keeps each coordinate with probability rho and otherwise resamples it uniformly.",
@@ -18949,6 +19117,125 @@
           "verification_note": "Written proof and internal mathematical review."
         },
         {
+          "id": "PIS-THREE-CELL-LOCAL-PENALIZED-ADAPTIVE-CALIBRATION",
+          "title": "A local penalized adaptive calibration and its exact tied-maximizer obstruction",
+          "scope": "For balanced planar three-cell partitions close to the simplex orbit and on compact positive correlation bands, the squared adaptive energy gap plus a fixed penalty times the stability deficit bounds a positive multiple of squared label distance. On compact simplex-optimal sets a global version is equivalent to strict adaptive energy comparison at every nonsimplex tie.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_CONSTRAINED_ADAPTIVE_CALIBRATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written analytic proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal mathematical audit."
+        },
+        {
+          "id": "PIS-THREE-CELL-EXACT-ADAPTIVE-CORRELATION-RESPONSE",
+          "title": "Exact quadratic adaptive response to correlation at a Gaussian noise maximizer",
+          "scope": "At an ordinary balanced planar three-cell maximizer, fixed-shape normal excess is uniformly quadratic in the correlation increment on compact bands. Its exact quadratic coefficient is a coercive tangent resolvent modulo coordinate rotation, and vanishes exactly when the mixed pair scores are constant on the regular arcs.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_CONSTRAINED_ADAPTIVE_CALIBRATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written analytic proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal mathematical audit."
+        },
+        {
+          "id": "PIS-THREE-CELL-ISOLATED-ADAPTIVE-NORMAL-SATURATION",
+          "title": "Normal saturation is isolated for a fixed nonsimplex maximizing partition",
+          "scope": "For any fixed balanced planar three-cell partition that is a nonsimplex actual maximizer at one positive correlation, normal saturation occurs at finitely many correlations in any compact interior band. A tangential test has a nonzero first Hermite coefficient via two-tag rigidity.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_CONSTRAINED_ADAPTIVE_CALIBRATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written analytic proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal mathematical audit."
+        },
+        {
+          "id": "PIS-THREE-CELL-CONSTRAINED-ADAPTIVE-VALUE-SECANT",
+          "title": "The constrained adaptive energy minimum is a value slope with a compensated secant approximation",
+          "scope": "For the planar balanced three-cell stability optimum V, the least squared adaptive energy on the exact maximizing level equals V'_-(r). The infimum of squared adaptive energy plus stability deficit divided by h minus h S''_r/2 approximates the backward value secant with uniform O(h^2) error on compact bands. A nonzero mixed pairing at an energy-minimizing tie gives a strictly lower finite-penalty value.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_CONSTRAINED_ADAPTIVE_CALIBRATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written analytic proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal mathematical audit."
+        },
+        {
+          "id": "PIS-THREE-CELL-ADAPTIVE-BALANCED-DILATION-NULL-MODE",
+          "title": "Vanishing adaptive dilation response gives a nonrotational null speed at a connected higher-order tie",
+          "scope": "At an ordinary balanced planar three-cell maximizer, if its strict winners are connected and both the scalar correlation response and exactly balanced dilation response vanish to quadratic order, then either it is the simplex or the dilation gives a nonrotational null speed with nonzero translation projection. At an accumulating tangential tie of zero deficit curvature the scalar response vanishes.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_CONSTRAINED_ADAPTIVE_CALIBRATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written analytic proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal mathematical audit."
+        },
+        {
+          "id": "PIS-THREE-CELL-ADAPTIVE-BALANCED-RADIAL-SHAPE-PROBE",
+          "title": "Balanced radial shape variations detect adaptive excess of every nonsimplex maximizer",
+          "scope": "Every nonsimplex actual balanced planar three-cell maximizer has a compact exactly balanced smooth shape flow whose initial velocity is radial and whose fixed-correlation adaptive excess over the normal energy is strictly positive at quadratic order. No connectivity or equal radial moment hypothesis is required.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_CONSTRAINED_ADAPTIVE_CALIBRATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written analytic proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal mathematical audit."
+        },
+        {
+          "id": "PIS-THREE-CELL-JOINT-HERMITE-PATCH-CONSTRAINT",
+          "title": "A signed joint Hermite cut constraint for tied ordinary maximizers",
+          "scope": "Balanced label exchanges at two tied ordinary maximizers require transfer interaction across a cut to dominate the absolute pairing with the sum of the two label scores. Finite Hermite truncations have an explicit Parseval tail bound. At symmetric overlap, a mixed transverse crossing makes the corresponding pair row sum strictly negative.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_CONSTRAINED_ADAPTIVE_CALIBRATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written analytic proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal mathematical audit."
+        },
+        {
           "id": "PIS-THREE-CELL-BOUNDED-SPECTATOR-TWO-STRAIGHT-PAIR-ARMS",
           "title": "A straight pair segment with a bounded spectator forces two exterior rays and disconnectedness",
           "scope": "At an actual balanced planar maximizer with one bounded spectator, any straight segment of the remaining pair continues to a whole affine adjusted-score tie line with genuine exterior rays in both directions. Every strict-winner component of those labels lies to one side of that line, and at least one of their winner sets is disconnected.",
@@ -20882,7 +21169,8 @@
         "GAP-PIS-THREE-CELL-TYPE-CONSTANT-POLARIZATION",
         "GAP-PIS-THREE-CELL-GLOBAL-PROFILE-CONSECUTIVE-ARC-REDUCTION",
         "GAP-PIS-LARGE-ALPHABET-FULL-NEGATIVE-VOTING",
-        "GAP-PIS-FOUR-FIVE-CELL-FINITE-REFLECTION-COMPARISON"
+        "GAP-PIS-FOUR-FIVE-CELL-FINITE-REFLECTION-COMPARISON",
+        "GAP-PIS-THREE-CELL-JOINT-RADIAL-COVER-AT-THREE-QUARTERS"
       ],
       "scope_note": " Any specified compact semisimple G/Q and positive-dimensional Qtorus S; full H normalizingS. Marker t^dimS is least unsafe, not all larger markers classified. Native all-char0 pair versus formally-real individual factors; no arbitrary old-phase descent or worldwide-priority assertion. Actual compactQ G/H with positive-dimensionalh and xQ in hperp Lie-free. One-point zero-submersion versus globalregularzero distinct; no generalleast=e, allH classification or complex-priority claim. NativeQ/allchar0 pair and formallyreal factors separately scoped. Actual E=Qsqrt(-d),positive rationalq and chosenrationalP; no allAIform classification. Purea>=3 families have leastunsafe2 and exacteveryorder ranges. Nativeallchar0 versusformalreal factors; complexunit/geometricstrength already has known-pair antecedents.Principal-face route has no CDKW or normal-delta premise. Exact input existence iff nonideal is distinct from product-failure classification. Only stated actual rational models and their scalar extensions are covered.Exact ALG cell/action input and native moment access are assumptions for finite reconstruction; additional positive-strata hypotheses gate finite amplification. No automatic computation or nonsymmetric-measure coefficient claim. UnsafeIFFell>=2;EVERYorderseedIFF2..a,modifiedIFF2..a+1 for a>=D,notasharpgeneralDpuritycutoff. Nativeallchar0pair versusformallyrealindividualMathieufactors; honestnonsphericitybounds. ScalarcoefficientsinKonly,notO(X). EventualsafetyIFFsupport<=1;initialcancellationspreventaneveryordernonmonomialclassification. Existingall-nconstructionandsourcepinsunchanged.Promises and finite Hopf/matrix input format are explicit. Raw original PS remains guarded source/resource evidence outside document-inventory suffixes, with no coverage entry. No first-DH-algorithm or converse classification is claimed. Specificone-variableGaussian+CTansatzwithrealamplifier; noarbitrarycomplexf, fullGaussianMathieuclassificationorJacobianresolution. DLMFcontextonly,allneededidentitieslocallyderived.The sharp boundary requires at least one Laurent variable. Formal-real positivity concerns the separate Gaussian factor only. Structured Gaussian classification keeps fixed degree in EACH constrained circular pair and the full rotational weights; no arbitrary ternary/higher or r=0 arbitrary-field classification.Affine criterion allows Laurent rank zero and variance cancellation. The degree boundary requires positive Laurent rank; degree-bounded phase classes are not algebras, and no rank-zero all-field arbitrary-degree boundary or minimal ordinary total degree is asserted. DG8 gives the optimal first-moment norm-and-closure coefficient near balanced circular profiles and repairs one explicit profile at3/5, but certifies failure of its separated upper-bound criterion at7/10. The all-positive-correlation target remains open; DG10 now gives the direct lower interval through11/25. DG9 retains the exact arc interaction with a globally valid mass-dependent secant penalty. It proves the explicit restricted profile comparison at9/10, but its sufficient all-profile criterion fails at99/100 for the different bounded six-exponential profile. The all-positive-correlation target remains open. DG10 proves every balanced competitor for0<rho<=11/25 by a complete directed isolated-eigenvalue certificate; the intermediate gap before the separate qualitative near-one interval remains unresolved. The adopted ST1-ST6 proof gives a qualitatively longer direct interval strictly beyond the first scalar obstruction rho_s in(11/25,1/2); no new numerical cutoff or all-rho closure is asserted. FA1-FA7 and DG17 now give the explicit all-partition direct cutoff221/500=.442 by finite-amplitude radial/angular domination. This is global in partition distance and uses no continuation. The all-positive-correlation target remains open. GAC7 now improves the all-amplitude angular bound by preserving common moments across radii; its sharp three-type boundary loss is invisible to pairwise optimization. GAC13 gives a global finite-angular-order error uniform over all profiles on compact correlation ranges, but the coupled radial sign remains open. TME1-TME11 sharpen the first/second-harmonic tradeoff to its optimal constant, add a global shared second-mode loss, and certify the explicit radial family at3/5 for all centered unit label directions and|epsilon|<=1/40. TME6 excludes exact shared first moments as a repair for the DG39 witness. These statements do not close all positive correlations. DG20 now adopts the stronger current unrestricted all-mass scalar interval through53/100 from GH1-GH10. Earlier221/500 and finite-amplitude endpoints retain their original scopes; no all-rho closure is inferred."
     },
@@ -97279,7 +97567,7 @@
           "sources": [
             {
               "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-              "sha256": "5aed1d8c1eb8b31b557f6fa199a7db4b0eddac9e9e27544718c867f57a0e3264",
+              "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
               "locator": "Proposition HG7"
             }
           ]
@@ -97360,7 +97648,7 @@
           "sources": [
             {
               "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-              "sha256": "5aed1d8c1eb8b31b557f6fa199a7db4b0eddac9e9e27544718c867f57a0e3264",
+              "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
               "locator": "Theorem HG8: explicit covers, dual isogenies and MCT16 consequence"
             }
           ]
@@ -97583,7 +97871,7 @@
           "sources": [
             {
               "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-              "sha256": "5aed1d8c1eb8b31b557f6fa199a7db4b0eddac9e9e27544718c867f57a0e3264",
+              "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
               "locator": "Proposition HG9"
             }
           ],
@@ -97612,7 +97900,7 @@
           "sources": [
             {
               "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-              "sha256": "5aed1d8c1eb8b31b557f6fa199a7db4b0eddac9e9e27544718c867f57a0e3264",
+              "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
               "locator": "Proposition HG10"
             }
           ]
@@ -97790,7 +98078,7 @@
           "sources": [
             {
               "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-              "sha256": "5aed1d8c1eb8b31b557f6fa199a7db4b0eddac9e9e27544718c867f57a0e3264",
+              "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
               "locator": "Theorem HG11"
             }
           ]
@@ -97817,7 +98105,7 @@
           "sources": [
             {
               "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-              "sha256": "5aed1d8c1eb8b31b557f6fa199a7db4b0eddac9e9e27544718c867f57a0e3264",
+              "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
               "locator": "Proposition HG12"
             }
           ]
@@ -99459,7 +99747,7 @@
           "id": "ARITH-GENUS-THREE-SIMPLE-CRT-ELEMENTARY-THREE-TORSION-FAMILY",
           "title": "An explicit coefficient family has simple Jacobians and only elementary rational three-torsion",
           "state": "proved",
-          "scope": "HG21b defines an explicit monic octic CRT family f=H+5^13*13*17*sum(z_j*x^j), where every rational z_j has denominator coprime to5*13*17. EVERY member is smooth genus3 with geometrically simple Jacobian and full rational torsion C3^r for some0<=r<=3; r is NOT determined. The local group at5 is exactly C3^3. Good13/17 orders2943,6912 give fullorderbound27 and a complete71-order root-ratio certificate proves absolute simplicity at13. The HG18 three-row problem in this region is24 explicit polynomial equations in32 rational variables plus stated integrality, nondegeneracy and independence conditions. No global marked point or marked local solvability in those charts is proved.",
+          "scope": "HG21b defines an explicit monic octic CRT family f=H+5^13*13*17*sum(z_j*x^j), where every rational z_j has denominator coprime to5*13*17. EVERY member is smooth genus3 with geometrically simple Jacobian and full rational torsion C3^r for some0<=r<=3; r is NOT determined. The local group at5 is exactly C3^3. Good13/17 orders2943,6912 give fullorderbound27 and a complete71-order root-ratio certificate proves absolute simplicity at13. The HG18 three-row problem in this region is24 explicit polynomial equations in32 rational variables plus stated integrality, nondegeneracy and independence conditions. HG21 alone gives no global marked point. HG22 separately establishes independent marked local solvability at5,13,17, uniformly on its refined5^46 subfamily; global marked rational nonemptiness remains open.",
           "canonical_source": "arithmetic/GENUS_THREE_CUBIC_GLOBAL_INTERSECTION.md",
           "checker": "arithmetic/verify_genus_three_cubic_global_intersection.py",
           "artifact_hash": "sha256:a31734f182ff80184954771915f1d81d983763428600553c98dd88b1547788d4",
@@ -99470,7 +99758,7 @@
           "sources": [
             {
               "path": "arithmetic/GENUS_THREE_CUBIC_GLOBAL_INTERSECTION.md",
-              "sha256": "e77e92654c19a2c24f027bd3a848da7e25650bf3f5c4e5e5171495837d2d6c0e",
+              "sha256": "588d6079086bef9038b0679185bf6e9facab7279f9378fc243fb6ca581357530",
               "locator": "Proposition HG21b and explicit equations8-9"
             }
           ],
@@ -99480,7 +99768,7 @@
           "external_review": false,
           "formal_verification": false,
           "review_status": "internal_only",
-          "graph_scope_note": "HG21b defines an explicit monic octic CRT family f=H+5^13*13*17*sum(z_j*x^j), where every rational z_j has denominator coprime to5*13*17. EVERY member is smooth genus3 with geometrically simple Jacobian and full rational torsion C3^r for some0<=r<=3; r is NOT determined. The local group at5 is exactly C3^3. Good13/17 orders2943,6912 give fullorderbound27 and a complete71-order root-ratio certificate proves absolute simplicity at13. The HG18 three-row problem in this region is24 explicit polynomial equations in32 rational variables plus stated integrality, nondegeneracy and independence conditions. No global marked point or marked local solvability in those charts is proved.",
+          "graph_scope_note": "HG21b defines an explicit monic octic CRT family f=H+5^13*13*17*sum(z_j*x^j), where every rational z_j has denominator coprime to5*13*17. EVERY member is smooth genus3 with geometrically simple Jacobian and full rational torsion C3^r for some0<=r<=3; r is NOT determined. The local group at5 is exactly C3^3. Good13/17 orders2943,6912 give fullorderbound27 and a complete71-order root-ratio certificate proves absolute simplicity at13. The HG18 three-row problem in this region is24 explicit polynomial equations in32 rational variables plus stated integrality, nondegeneracy and independence conditions. HG21 alone gives no global marked point. HG22 separately establishes independent marked local solvability at5,13,17, uniformly on its refined5^46 subfamily; global marked rational nonemptiness remains open.",
           "verification_note": "SageMath10.9 exact internal replay passed: rank-zero genus-one gate with databases disabled, visible-section norms, CRT constants, direct13-extension counts, complete Frobenius root-ratio cutoff and universal denominator-cleared Hermite identity. Written Hensel and specialization steps supply the uniform statement. No independent external replay, external review, formal verification or historical priority is asserted. A targeted internal review and separate PARI/mwrank, function-field divisor, direct-count and alternate cyclotomic checks also passed; the retained review discloses its scope."
         },
         {
@@ -99562,6 +99850,39 @@
           "verification_note": "Internally reviewed written argument and scoped classical sieve applications.",
           "dependency_coverage": "partial",
           "graph_scope_note": "For some sufficiently small fixed delta>0, take D=X^(1/2-delta) and z=X^(1/2-2delta). If the progression pair mass A_1 is asymptotic to X/(8log X) and its signed half-dimensional lower-sieve discrepancy (2) is o(X/log(X)^(3/2)), then the (0,1,2) actual triple count is at least c_delta X/log(X)^(3/2) on X<n<=2X. The pair mass follows under the existing ZF/G inputs; the discrepancy and the full leading coefficient remain open here."
+        },
+        {
+          "id": "ARITH-GENUS-THREE-HG21-INDEPENDENT-MARKED-LOCAL-SOLVABILITY",
+          "title": "HG21 has independent marked local solutions at5,13,17",
+          "state": "proved",
+          "scope": "HG22 proves independent nondegenerate HG18 marked local points of the actual HG21 equations overQ5,Q13,Q17: f=Fstar at5 and f=B at13,17, with integral local coefficient parameters. More uniformly, every monic f with coefficients integral at5,13,17, f=Fstar mod5^46 and f=B mod13/17, has three coprime normalized cubic-q norm rows over each completion, forming isotropic bases of its exact local3-primary groups C3^3. The refined coefficient region is an explicit nonempty HG21 subfamily, so all rational members retain geometric simplicity and full rational torsion C3^r, 0<=r<=3. At5 exact integer Hensel centers have inverse Jacobian valuations6,6,22 and correction valuations29,30,29; a vertical valuation matrix with mod3 determinant2 proves independence. At13/17 unit Jacobians, finite spans27 and Weil pairings1 certify the lifts. No global marked rational point, local solvability at every other place, or uniform marked statement on the entire larger5^13 tube is proved.",
+          "canonical_source": "arithmetic/GENUS_THREE_HG21_LOCAL_MARKED_SOLVABILITY.md",
+          "checker": "arithmetic/verify_genus_three_hg21_local_marked.py",
+          "artifact_hash": "sha256:6dacbac2e0431df21ffc2bf3f63bfc4469d12ab60b49fa603bed1caef2069ea3",
+          "evidence": [
+            "arithmetic/verify_genus_three_hg21_local_marked.py",
+            "arithmetic/genus_three_hg21_local_marked_certificate.json"
+          ],
+          "proof_type": "written+exact_certificate",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "graph_scope_note": "HG22 proves independent nondegenerate HG18 marked local points of the actual HG21 equations overQ5,Q13,Q17: f=Fstar at5 and f=B at13,17, with integral local coefficient parameters. More uniformly, every monic f with coefficients integral at5,13,17, f=Fstar mod5^46 and f=B mod13/17, has three coprime normalized cubic-q norm rows over each completion, forming isotropic bases of its exact local3-primary groups C3^3. The refined coefficient region is an explicit nonempty HG21 subfamily, so all rational members retain geometric simplicity and full rational torsion C3^r, 0<=r<=3. At5 exact integer Hensel centers have inverse Jacobian valuations6,6,22 and correction valuations29,30,29; a vertical valuation matrix with mod3 determinant2 proves independence. At13/17 unit Jacobians, finite spans27 and Weil pairings1 certify the lifts. No global marked rational point, local solvability at every other place, or uniform marked statement on the entire larger5^13 tube is proved.",
+          "sources": [
+            {
+              "path": "arithmetic/GENUS_THREE_HG21_LOCAL_MARKED_SOLVABILITY.md",
+              "sha256": "89eda8bf0f3447ab85ed2438ee8d92fac0970747d456caaffb7d3dedd39984e8",
+              "locator": "Theorem HG22, quantitative Hensel proof and vertical intersection certificate"
+            },
+            {
+              "path": "arithmetic/genus_three_hg21_local_marked_certificate.json",
+              "sha256": "c6fd38cabb4f1f7c513cc3773603c540df19192f3632b66a7ebe0dc1451a489b",
+              "locator": "Exact integer centers, invariant valuations and finite-field rows"
+            }
+          ],
+          "verification_note": "SageMath10.9 canonical-checkout exact replay passed in under one second. Five-adic proof inputs are exact integer/rational centers, inverse matrices, modular square-root series and Laurent polynomials; discovery torsion approximations are not proof inputs. Finite good-prime divisor arithmetic verifies27 combinations and isotropy. Uniform Hensel and graph-intersection implications are written proofs. This is internal proof and computation, not independent external replay, external review, formal verification or proof of historical priority."
         },
         {
           "id": "ARITH-HL-GAUSSIAN-TRIPLE-CONDITIONAL-ASYMPTOTIC",
@@ -101054,7 +101375,9 @@
         "VERIFY-ARITH-GENUS-THREE-COMPLETE-THREE-TORSION-FIELD",
         "VERIFY-ARITH-GENUS-THREE-LOCAL-COMPONENT-CRITERIA",
         "GAP-ARITH-GENUS-THREE-CRT-MARKED-INTERSECTION",
-        "VERIFY-ARITH-GENUS-THREE-CUBIC-GLOBAL-INTERSECTION"
+        "VERIFY-ARITH-GENUS-THREE-CUBIC-GLOBAL-INTERSECTION",
+        "GAP-ARITH-GENUS-THREE-HG21-MARKED-LOCAL-SOLVABILITY",
+        "VERIFY-ARITH-GENUS-THREE-HG21-LOCAL-MARKED-CERTIFICATES"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -323180,11 +323503,11 @@
         "sources": [
           {
             "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-            "sha256": "5aed1d8c1eb8b31b557f6fa199a7db4b0eddac9e9e27544718c867f57a0e3264",
+            "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
             "locator": "Open construction targets after HG7"
           }
         ],
-        "next_action": "HG21 supplies a coefficient region where all Jacobians are geometrically simple and full rational torsion is elementary3-primary of rank<=3. Solve its24 denominator-cleared HG18 equations in32 rational variables, with stated integrality/nondegeneracy and independent marks. Marked local solvability remains open. This is one explicit route, not a necessity theorem for all simple exact[3,3,3] examples; broader HG18 slices remain viable."
+        "next_action": "HG21 fixes geometric simplicity and full rational torsion upper certificates. HG22 supplies independent isotropic marked local solutions at5,13,17, uniformly on an explicit5^46 subfamily. Find a GLOBAL rational point on the24 HG18/HG21 polynomial equations in32variables with the stated integrality and independence conditions. Other local places and actual rational nonemptiness remain separate. This is one route, not a necessity theorem for every simple exact[3,3,3] example."
       },
       {
         "id": "GAP-ARITH-GENUS-THREE-INFINITE-MAXIMAL-THREE-TORSION-FAMILY",
@@ -323201,7 +323524,7 @@
         "sources": [
           {
             "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-            "sha256": "5aed1d8c1eb8b31b557f6fa199a7db4b0eddac9e9e27544718c867f57a0e3264",
+            "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
             "locator": "Open construction targets after HG7"
           }
         ],
@@ -323222,7 +323545,7 @@
         "sources": [
           {
             "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-            "sha256": "5aed1d8c1eb8b31b557f6fa199a7db4b0eddac9e9e27544718c867f57a0e3264",
+            "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
             "locator": "Open construction targets after HG7"
           }
         ],
@@ -323243,7 +323566,7 @@
         "sources": [
           {
             "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-            "sha256": "5aed1d8c1eb8b31b557f6fa199a7db4b0eddac9e9e27544718c867f57a0e3264",
+            "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
             "locator": "Open construction targets after HG7"
           }
         ],
@@ -326332,7 +326655,7 @@
         "id": "GAP-PIS-NONSIMPLEX-TIED-MAXIMIZER",
         "kind": "gap",
         "title": "Exclude a nonsimplex global maximizer tied with the simplex",
-        "scope": "For every fixed k>=3 and 0<rho<1 at which the balanced regular simplex is globally optimal, exclude an ordinary balanced nonsimplex partition with the same Gaussian noise stability. In particular rule out this alternative at the endpoint of the initial global optimality interval. A strictly positive simplex interface Hessian only supplies a local exclusion and does not prove this global rigidity. The full-rank affine fan alternative is excluded at every positive correlation by stationary score rigidity. General non-affine and rank-deficient candidates remain in scope. Reflected three-cell tangential ties approached by simplex-optimal correlations must have strictly positive fixed-partition deficit curvature. The moving tangential competitors and the balanced pair patches satisfy FC1–FC3. Translated Gaussian energy and degree now force all three labels to be unbounded, so a connected actual maximizer has only a single trivalent junction and three proper pair rays. In particular, the compact theta cannot occur as the entire network of an actual maximizer. The discrete affine, isolated-end and compact exterior-potential tests exclude additional classes of actual maximizing contacts. They leave unclassified networks and nonlinear oscillatory ends open. Connected strict winners with a semialgebraic jump network have been classified. Connectivity and semialgebraicity are not known for arbitrary maximizing contacts. Central score transversality narrows possible degenerations of the network to collinear triple equalities or a two-label arc identically tied with its absent label. Every bounded isolated graph end is straight by shifted-contour Gaussian rate improvement. An affine-separated pair already forces connected strict winners above 2/3. A centered affine-separated finite-height graph is symmetric when one half-profile is monotone or the proper junction level has odd endpoint orders. An asymmetric graph must cross its reflection at least three times. Exclusive-fiber graphs with a convex height have been classified. Exclusive-fiber graphs with finite switch sets already have one separating line. A reflected maximizer with an eventually convex tail is simplicial. The smooth reflected tail phase controls the correlation derivative but need not yet be linear. Pointwise-distinct triples of maximizing assignments including a simplex cannot contain a nonsimplex competitor. A candidate in the transition range cannot have two convex cells, or have both an affine-separated pair and a convex cell. In the exclusive-fiber finite-height class, one algebraic outer arc or another exclusive label pair forces the simplex. A reflected nonsimplex eventually concave end requires slope above (1+sqrt(1+rho²))/rho. The local simplex value has an exact measurable quadratic expansion in the masses. A nonsimplex tie with unequal prices, or with zero prices and excessive mass curvature, forces coexistence at nearby unequal quotas if the simplex is unique immediately to the left. Joint covariance and quota perturbations can detect a tie with unequal pressures or covariance derivatives. A strict contracted fourth-moment discrepancy is necessary at a nonsimplex first contact. The local simplex branch has an exact second-order covariance–quota envelope with nonzero mixed coefficient. These supply measurable joint perturbation tests for first-order-matched candidates. Compact buffered regular subarcs cannot supply the full measurable response of a positive-curvature tangential tie. A nonsimplex affine-separated graph without reflection requires infinitely many crossings. Three straight isolated ends give an exterior simplex and enforce strict tilted degree-one loss for any compact discrepancy. Under connected strict winners, the jump graph has only the three classified finite topologies, with no assumption about the geometry at infinity. Connectedness and an asymptotic classification of curved ends remain open. Three bounded isolated ends reduce the candidate to a compact simplex discrepancy, which requires bounded receiving components of every label. Two strictly obtuse bounded isolated ends already force zero prices and exclude higher-order contact. The existence of these ends and compact-core exclusion remain open in general. Two strictly obtuse bounded isolated ends with a connected common winner force the simplex when the third backward interface is a single continuous graph. In exact three-end bounded wedge networks, positively spanning directions force a centered simplex exterior or reflection, excluding higher-order ties there. A compact discrepancy has no spectator bisector, and a uniquely exposed outermost discrepancy must be an interior four-arm cusp. General non-graph ends and compact discrepancies remain unresolved. The two obtuse full-half-plane ends suffice with a connected common winner. A common wedge at infinity or an exactly conical exterior yields simplex exterior without a third graph. Higher-order contact is excluded throughout exact-three bounded wedge geometry. General curved or disconnected tails, compact discrepancies and ordinary first contacts remain unresolved. Three sufficiently long central pair arms force a strict derivative advantage at a nonsimplex maximizer and cannot occur at a right-accumulating tie or a maximum of the strict advantage. Compact projection constraints alone permit ordinary balanced asymmetric annular discrepancies. Nonsimplex compact maximizing shapes have only finitely many stationary scaling-correlation pairs in their affine orbit. The simplex-weighted perimeter gives a strict right-contact test, whose required lower bound is false for arbitrary balanced partitions. General last-endpoint maximizers remain unclassified. Balanced off-center Y shapes can satisfy arbitrarily high finite-order stationary score jets at the vertex. A nonsimplex right contact has at most two sufficiently long central pair arms, with or without a common junction. An annulus of sufficient width crossed by all three winners then needs a genuine junction. Accumulating failure components force an ordinary nonsimplex tangential tie, but the scalar Hermite and covariance constraints alone allow such accumulation in a compact abstract family. For the exterior interface, the index bound gives almost stability, and compactness is equivalent to vanishing critical reciprocal-gradient mass in unit balls. Any failure thereof produces a critical maximal tie in a dilation-linked local limit. Nondegenerate extrema do not carry limiting critical mass. The limit equations alone allow infinitely many walls. Finite ends and the unrestricted theta instability remain open. Realizing every fixed exterior chart in one balanced partition still leaves the moving central chart independent under the limiting winner equations alone. A tangential nonsimplex tie has strictly smaller positive pair-interface Mehler energy than the simplex. Zero-price candidates with the three exact reference score lines require all three mismatch types on every reference mirror. The full outward orbit has an almost-everywhere finite equilibrium limit. Fractional phases would force superquadratic planar interface growth. In the compact-discrepancy branch a nonsimplex right contact needs a uniformly positive cumulative spectator violation in a bounded window. Even a strict single-ray spectral gap and the three exact line identities permit source oscillations without the defect's own winner equation. A compact discrepancy cannot have consecutive circular slices almost everywhere. A nonsimplex right contact with exact lines must keep a positive angular L1 distance from the consecutive-arc class on a positive measure of radii in a fixed annulus. A finite simplex cylinder implies full stationary rigidity. Spherically convex compact discrepancies are excluded in every active dimension. Planar nonsimplex actual maximizers with exact adjusted reference lines require uniformly nonconsecutive slices without a derivative or exterior hypothesis. Every nonsimplex exact-line planar maximizer has all three cells disconnected, with uniform component mass and both transfer orientations. With small pressures, any unbounded exact-line defect has thick recurrence on one ray. A clean thick annulus forces exact exterior agreement. Compact stationary defects with consecutive circular slices are excluded even without stability. An arbitrary nonsimplex actual maximizer has a nonzero holomorphic balanced shape witness. The same fixed shape has uniformly finitely many stationary correlations on compact bands and any nearby stationary shape must move by at least a power of the correlation displacement. A sufficiently accurate regular simplex core already forces global equality for an ordinary balanced stationary winner. Uniformly accurate obtuse exterior tripod scores already force an exact regular simplex exterior, with no exact initial lines. Two accurate binary tails suffice for global rigidity if the common cell is connected. Noncompact defects from an obtuse tripod need positive-volume unit balls arbitrarily far away. An isolated full-half-plane end with measurable one-crossing and essentially sublinear height straightens without an oscillation or slope hypothesis. Exact exterior discrete scale invariance forces finitely many rays, and a three-label exterior then has three or six centered sectors. An actual balanced maximizer with three exterior labels and one connected cell is simplicial in this branch. The six-sector exterior requires at least four strict-winner components per label and sixteen genuine junctions. It needs extra circular arcs and positive intermediate compensation for a strictly negative central-to-exterior rotation interaction. A tangential tie in that branch has positive fixed-shape curvature. In the three-cell case, co-maximizers cannot have a nontrivial zero-cost complementary cut in distinct active planes. At right contacts, a generic same-plane orientation of the simplex likewise makes every nontrivial balanced complementary cut strictly lose. Two finite straight segments starting at zero on a convex cell also force the simplex. In the plane, a nonsimplex maximizer's difference from a centered simplex cannot satisfy any finite directional product equation. Two-sided deviations or a steep slope are required in the reflected affine-tail regimes of the exact folded score comparison. If the three labels never occur on one centered circle, any noncollinear triple forces an exact circular wall and a disconnected radial satellite. The full discrete outward limit of every balanced three-cell maximizing partition is now ordinary and its scaled essential-interface distances converge to a closed null set. In the connected proper-tripod branch local C1 sheet convergence to a regular limit rules out coalescing layers. Arbitrary limiting-interface regularity, possible winding or curvature, and disconnected maximizing partitions remain unresolved.",
+        "scope": "For every fixed k>=3 and 0<rho<1 at which the balanced regular simplex is globally optimal, exclude an ordinary balanced nonsimplex partition with the same Gaussian noise stability. In particular rule out this alternative at the endpoint of the initial global optimality interval. A strictly positive simplex interface Hessian only supplies a local exclusion and does not prove this global rigidity. The full-rank affine fan alternative is excluded at every positive correlation by stationary score rigidity. General non-affine and rank-deficient candidates remain in scope. Reflected three-cell tangential ties approached by simplex-optimal correlations must have strictly positive fixed-partition deficit curvature. The moving tangential competitors and the balanced pair patches satisfy FC1–FC3. Translated Gaussian energy and degree now force all three labels to be unbounded, so a connected actual maximizer has only a single trivalent junction and three proper pair rays. In particular, the compact theta cannot occur as the entire network of an actual maximizer. The discrete affine, isolated-end and compact exterior-potential tests exclude additional classes of actual maximizing contacts. They leave unclassified networks and nonlinear oscillatory ends open. Connected strict winners with a semialgebraic jump network have been classified. Connectivity and semialgebraicity are not known for arbitrary maximizing contacts. Central score transversality narrows possible degenerations of the network to collinear triple equalities or a two-label arc identically tied with its absent label. Every bounded isolated graph end is straight by shifted-contour Gaussian rate improvement. An affine-separated pair already forces connected strict winners above 2/3. A centered affine-separated finite-height graph is symmetric when one half-profile is monotone or the proper junction level has odd endpoint orders. An asymmetric graph must cross its reflection at least three times. Exclusive-fiber graphs with a convex height have been classified. Exclusive-fiber graphs with finite switch sets already have one separating line. A reflected maximizer with an eventually convex tail is simplicial. The smooth reflected tail phase controls the correlation derivative but need not yet be linear. Pointwise-distinct triples of maximizing assignments including a simplex cannot contain a nonsimplex competitor. A candidate in the transition range cannot have two convex cells, or have both an affine-separated pair and a convex cell. In the exclusive-fiber finite-height class, one algebraic outer arc or another exclusive label pair forces the simplex. A reflected nonsimplex eventually concave end requires slope above (1+sqrt(1+rho²))/rho. The local simplex value has an exact measurable quadratic expansion in the masses. A nonsimplex tie with unequal prices, or with zero prices and excessive mass curvature, forces coexistence at nearby unequal quotas if the simplex is unique immediately to the left. Joint covariance and quota perturbations can detect a tie with unequal pressures or covariance derivatives. A strict contracted fourth-moment discrepancy is necessary at a nonsimplex first contact. The local simplex branch has an exact second-order covariance–quota envelope with nonzero mixed coefficient. These supply measurable joint perturbation tests for first-order-matched candidates. Compact buffered regular subarcs cannot supply the full measurable response of a positive-curvature tangential tie. A nonsimplex affine-separated graph without reflection requires infinitely many crossings. Three straight isolated ends give an exterior simplex and enforce strict tilted degree-one loss for any compact discrepancy. Under connected strict winners, the jump graph has only the three classified finite topologies, with no assumption about the geometry at infinity. Connectedness and an asymptotic classification of curved ends remain open. Three bounded isolated ends reduce the candidate to a compact simplex discrepancy, which requires bounded receiving components of every label. Two strictly obtuse bounded isolated ends already force zero prices and exclude higher-order contact. The existence of these ends and compact-core exclusion remain open in general. Two strictly obtuse bounded isolated ends with a connected common winner force the simplex when the third backward interface is a single continuous graph. In exact three-end bounded wedge networks, positively spanning directions force a centered simplex exterior or reflection, excluding higher-order ties there. A compact discrepancy has no spectator bisector, and a uniquely exposed outermost discrepancy must be an interior four-arm cusp. General non-graph ends and compact discrepancies remain unresolved. The two obtuse full-half-plane ends suffice with a connected common winner. A common wedge at infinity or an exactly conical exterior yields simplex exterior without a third graph. Higher-order contact is excluded throughout exact-three bounded wedge geometry. General curved or disconnected tails, compact discrepancies and ordinary first contacts remain unresolved. Three sufficiently long central pair arms force a strict derivative advantage at a nonsimplex maximizer and cannot occur at a right-accumulating tie or a maximum of the strict advantage. Compact projection constraints alone permit ordinary balanced asymmetric annular discrepancies. Nonsimplex compact maximizing shapes have only finitely many stationary scaling-correlation pairs in their affine orbit. The simplex-weighted perimeter gives a strict right-contact test, whose required lower bound is false for arbitrary balanced partitions. General last-endpoint maximizers remain unclassified. Balanced off-center Y shapes can satisfy arbitrarily high finite-order stationary score jets at the vertex. A nonsimplex right contact has at most two sufficiently long central pair arms, with or without a common junction. An annulus of sufficient width crossed by all three winners then needs a genuine junction. Accumulating failure components force an ordinary nonsimplex tangential tie, but the scalar Hermite and covariance constraints alone allow such accumulation in a compact abstract family. For the exterior interface, the index bound gives almost stability, and compactness is equivalent to vanishing critical reciprocal-gradient mass in unit balls. Any failure thereof produces a critical maximal tie in a dilation-linked local limit. Nondegenerate extrema do not carry limiting critical mass. The limit equations alone allow infinitely many walls. Finite ends and the unrestricted theta instability remain open. Realizing every fixed exterior chart in one balanced partition still leaves the moving central chart independent under the limiting winner equations alone. A tangential nonsimplex tie has strictly smaller positive pair-interface Mehler energy than the simplex. Zero-price candidates with the three exact reference score lines require all three mismatch types on every reference mirror. The full outward orbit has an almost-everywhere finite equilibrium limit. Fractional phases would force superquadratic planar interface growth. In the compact-discrepancy branch a nonsimplex right contact needs a uniformly positive cumulative spectator violation in a bounded window. Even a strict single-ray spectral gap and the three exact line identities permit source oscillations without the defect's own winner equation. A compact discrepancy cannot have consecutive circular slices almost everywhere. A nonsimplex right contact with exact lines must keep a positive angular L1 distance from the consecutive-arc class on a positive measure of radii in a fixed annulus. A finite simplex cylinder implies full stationary rigidity. Spherically convex compact discrepancies are excluded in every active dimension. Planar nonsimplex actual maximizers with exact adjusted reference lines require uniformly nonconsecutive slices without a derivative or exterior hypothesis. Every nonsimplex exact-line planar maximizer has all three cells disconnected, with uniform component mass and both transfer orientations. With small pressures, any unbounded exact-line defect has thick recurrence on one ray. A clean thick annulus forces exact exterior agreement. Compact stationary defects with consecutive circular slices are excluded even without stability. An arbitrary nonsimplex actual maximizer has a nonzero holomorphic balanced shape witness. The same fixed shape has uniformly finitely many stationary correlations on compact bands and any nearby stationary shape must move by at least a power of the correlation displacement. A sufficiently accurate regular simplex core already forces global equality for an ordinary balanced stationary winner. Uniformly accurate obtuse exterior tripod scores already force an exact regular simplex exterior, with no exact initial lines. Two accurate binary tails suffice for global rigidity if the common cell is connected. Noncompact defects from an obtuse tripod need positive-volume unit balls arbitrarily far away. An isolated full-half-plane end with measurable one-crossing and essentially sublinear height straightens without an oscillation or slope hypothesis. Exact exterior discrete scale invariance forces finitely many rays, and a three-label exterior then has three or six centered sectors. An actual balanced maximizer with three exterior labels and one connected cell is simplicial in this branch. The six-sector exterior requires at least four strict-winner components per label and sixteen genuine junctions. It needs extra circular arcs and positive intermediate compensation for a strictly negative central-to-exterior rotation interaction. A tangential tie in that branch has positive fixed-shape curvature. In the three-cell case, co-maximizers cannot have a nontrivial zero-cost complementary cut in distinct active planes. At right contacts, a generic same-plane orientation of the simplex likewise makes every nontrivial balanced complementary cut strictly lose. Two finite straight segments starting at zero on a convex cell also force the simplex. In the plane, a nonsimplex maximizer's difference from a centered simplex cannot satisfy any finite directional product equation. Two-sided deviations or a steep slope are required in the reflected affine-tail regimes of the exact folded score comparison. If the three labels never occur on one centered circle, any noncollinear triple forces an exact circular wall and a disconnected radial satellite. The full discrete outward limit of every balanced three-cell maximizing partition is now ordinary and its scaled essential-interface distances converge to a closed null set. In the connected proper-tripod branch local C1 sheet convergence to a regular limit rules out coalescing layers. Arbitrary limiting-interface regularity, possible winding or curvature, and disconnected maximizing partitions remain unresolved. The constrained adaptive calibration holds near the simplex orbit. A fixed maximizing shape has an exact quadratic adaptive correlation response and, if nonsimplex, has isolated normal saturation and a balanced radial shape probe. These constraints leave strict adaptive comparison between different tied shapes unresolved.",
         "status": "open",
         "topic": "moments",
         "origin": "internal",
@@ -328399,6 +328722,11 @@
             "path": "plurality-stability/THREE_CELL_CONDITIONAL_CENTRAL_SHIFT_BOOTSTRAP.md",
             "sha256": "9c238735adc971556fe4a3cbac96d9946a8c72839096836a0c559d1a5aebe6b1",
             "locator": "Marked-pair moments through Directed correlation cover, CC1–CC10"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CONSTRAINED_ADAPTIVE_CALIBRATION.md",
+            "sha256": "aab56f98b42d8c1b0a3494eac02ff005c0aacca470970fd48bbec5b86636f62a",
+            "locator": "Local calibration and the global obstruction; Adaptive response and shape probes"
           }
         ],
         "next_action": "Exclude a nonsimplex tie in the unresolved intermediate range. The tied shape must have a uniformly positive dilation residual and annular mass error. At tangential endpoint contact, balanced dilation provides a curvature or radial-moment obstruction. Exact simultaneous circular saturation now forces the simplex. The remaining candidate has positive integrated angular envelope slack, uniformly on compact correlation intervals. Prove that this or another structural deficit exceeds any positive relaxed gain for a nonsimplex tied competitor. For a compact discrepancy, try to establish the cumulative tilted spectator order by a mass-preserving transfer coupled across actual winning regions. Source identities and individual score-ray tests do not imply the needed ordering. In the compact branch either force circular connectivity of actual winners or use the uniform disconnected-slice witness in a comparison that changes shapes and retains the mass constraints. Determine whether actual maximality rules out the thick radial recurrence in the exact-line branch, or produces a clean annulus and then excludes the remaining disconnected compact competitors. Control a moving nonsimplex branch or derive finite approximate tripod geometry from unrestricted global maximality. The fixed-shape witness does not bound the number of moving contacts. A right tie at r<=73/100 has quantitative simultaneous three-label angular mass. The constant-direction surface criterion fails on ordinary balanced partitions, while the adaptive surface functional is lower semicontinuous, attains its infimum and retains tagged interfaces at a simplex energy limit. Its global minimizer classification is open. The simplex adaptive surface energy has a coercive smooth three-arm Hessian, including moving junctions; rough and topologically distinct adaptive minimizers are still uncontrolled. Normal saturation is equivalent to componentwise score stationarity and nonnegative first extra-coordinate form, and forces complete adjacency. A fixed finite family of dual tests cannot certify the sharp adaptive minimum near one. Regular compact ties admit finite analytic charts and one-sided power-law improvement under strict accumulation. If all nonsimplex ties at a correlation are regular compact the global gap has exact convergent Puiseux germs on both sides. A pure-exterior right tie has a strict minimum enclosing radius where the truncated first-moment threshold is positive. General adaptive minimizers obey a two-pressure stationarity law for a mixture of attaining tests, with strictly positive tensions at regular junctions and analytic regularity of already two-phase open regions. Controlling third-phase incursions and classifying the global adaptive minimizers remain open. Adaptive minimizers have positive support density, line or tripod tangents, exact tagged convergence at tripods, and isolated tripod points. At line tangents any tag excess is a collapsed third phase and requires collinearity for every sharp frozen test. A reflection of a single actual maximizing cell now rules out all disk cells and forces noncollinear mirror corners in the bounded convex case. For actual balanced maximizers, bounded winner components have zero signed posterior degree and paired transverse triple orientations. Any two triple points force all labels across their contracted bisector. Equal-radius triples select a specific three-type reflection witness. The rank-unrestricted adaptive surface problem still agrees with the maximizer correlation derivative and has a unique scalar diagonal certificate, with quantitative comparison at points of full tagged density. A stationary pressure mixture can be selected from sharp tests at common-scale tangents and gives higher-order constraints on smooth collapsed layers. Degenerate weighted Euclidean examples show why local geometry alone cannot exclude a layer. For actual maximizers, bounded reflected cells force same-label complement defects at both parallel infinities, even a bisected cell cannot have a one-sided binary exterior when bounded, and the odd Schur comparison gives an explicit mismatch spread condition for equal posteriors. Duplicated posteriors also require all pairs to share positive-measure families of slices. The adaptive problem has a sharp near-one perimeter limit in every rank and the sharp initial slope in rank at least two. A balanced alternating film shows sharp endpoint energy and Gaussian label convergence do not imply strict perimeter convergence. At actual noise maximizers the adaptive optimizer is an isometric normal frame, and mixed shape-correlation stationarity is equivalent to adaptive stationarity; equal radial second moments then force the simplex. Bounded spectators with a straight pair wall force two exterior straight arms and a disconnected exterior label, while uniform local asymptotic binary separation straightens exactly. Equal posteriors and critical posterior directions require at least five directed slice types, and compact simplex discrepancies have a degree-one proper posterior map. At a centroid mirror, actual candidates must have positive mismatch of the other two labels. A regular moving compact-exterior stationary branch must also solve the fixed-variance X-ray and Jacobi equations. Isolated ties remain open. The directional cut forces at least two uniformly nonflat tags on a nonsimplex compact-band candidate. A parallel pair and a straight different arc already force the simplex. Compact defects require large angular spread and have restricted support faces and spectator caps. Tilted centroid mirrors force directional crossover on their actual interfaces. These exclusions leave general curved or disconnected ties open. Compact defect hulls now have a forced exposed gap along a reference center ray, so every strictly convex hull and every convex defect support are excluded. Forward face contact orders and the weighted half-strip compensation constrain the remaining thick defects. Exact score lines force uniform full normal rank on all tags. The noncompact case and compact cases with bridged faces remain open. For continuation from below, prove the strict upper slope comparison on exact ties using the modified Gaussian operator or the pressure-corrected radial identity."
@@ -329411,7 +329739,7 @@
         "id": "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
         "kind": "gap",
         "title": "Direct global three-cell quadratic-versus-regret inequality",
-        "scope": "For every d>=2, every0<rho<1 and every ordinary balanced Gaussian three-cell partition A, prove Qtilde_rho(1_A-1_T)<=2L_rho(A;T). This is global three-cell Gaussian simplex optimality. The independent same-label reserve proof SLV1-SLV8, adopted in DG21, gives0<rho<=61/100; stronger current scalar/feasibility bootstrap intervals are recorded in THREE_CELL_SHARP_VARIANCE_ABSORPTION.md and the registered endpoint results. The full all-positive-correlation target remains open. The original finite-amplitude comparison begins with the interval 0<rho<=221/500: DG17/FA1-FA7 certify a global finite-amplitude radial/angular comparison on[11/25,221/500], extending DG10 and DG4. Equal circular masses are settled at every positive correlation. The separate near-one result proves a qualitative interval adjacent to1, but no certified overlap closing the intermediate range is established. In the polar route the exact remaining comparison is R_rho<=D_rho+C_rho. DG5 excludes the scalar all-rho sufficient estimate at1/2. DG6-DG9 retain closure and exact arc interactions and prove restricted profile comparisons, but their sufficient all-profile criteria fail at explicit certified profiles. The complete all-positive-correlation target remains open. The adopted joint-angular theorem now proves the comparison whenever the squared circular-mass deviation is small on a fixed annulus, uniformly on any compact positive correlation interval, with arbitrary angular shapes and arbitrary inner and outer profiles. DG11 combines it with the direct lower and qualitative near-one intervals: any strict failure in any dimension has a planar global maximizer with a definite annular discrepancy in one fixed intermediate correlation range. Excluding those separated profiles remains open. DG12 adds an exact all-reflection cut condition preserving every circular mass. It proves a monotone sorting step for at most two pair types, and falsifies the universal type-constant step with all three types by an explicit balanced construction; it does not close the global inequality. DG13 shows that any nonsimplex actual maximizer must exhibit all three reflected pair types for some reflection. Combined with annular localization and a proved strong compactness argument, every strict failure has a planar maximizing representative detected by a finite fixed family of reflections with uniformly positive masses of all three types. These necessary witnesses and their positive scalar polarization defect are not yet excluded. DG14 proves that even a single ordinary balanced global partition cannot always be replaced nondecreasingly by consecutive arcs at fixed circular masses, for every fixed positive correlation and even uniformly interior mass profiles. It controls radial self-interactions and all measurable rotations, strengthening the earlier bilinear-pair obstruction. A classification restricted to actual global maximizers is not falsified. The current direct lower interval is qualitatively stronger than the explicit11/25 cutoff: ST1-ST6, adopted in DG15, prove comparison for all0<rho<rho_s+epsilon, where11/25<rho_s<1/2 is the first separated scalar obstruction above the certified range and epsilon>0. Strict angular loss of every nonzero scalar null profile and annular coercivity cross that obstruction directly. That qualitative argument alone supplies no numerical endpoint or overlap with the near-one interval. RMA1-RMA4 now isolate a uniformly finite adverse scalar radial space at every compact positive correlation interval, including above1/2. Polynomial angular moment losses give a stronger global upper bound. Some finite angular order dominates the complete radial quadratic space on each compact interval; ordertwo explicitly dominates the old positive direction in span{f,g} at99/100. This is directional domination, not the all-feasible-amplitude nonlinear inequality. FA1-FA7 now realize the nonlinear amplitude program on[11/25,221/500]: feasibility bounds the adverse one-mode amplitude below27/1000 and an annular angular penalty absorbs its positive scalar contribution plus the trial residual. This proves the all-partition direct cutoff221/500; the remaining all-correlation nonlinear comparison is still open. GAC1-GAC9 now retain the same first moment slices across radii via an exact global rank-one optimization. A sharp three-type half-mass loss is positive even when every independently optimized pair deficit vanishes, and remains positive under sufficiently small integrated mass errors. GAC10-GAC13 give a global finite-angular-order envelope with an explicit all-amplitude error uniform over all profiles on each compact correlation range. These results strengthen the global comparison but do not establish the missing scalar-versus-angular sign. The projected FA18-FA21 extension now certifies the explicit cutoff 8859/20000, with equality rigidity on the added slab. The remaining all-correlation problem is open. The all-amplitude GH comparison now proves the explicit cutoff 29/50 with equality rigidity on the added interval. FA9–FA10 now certify 0<rho<=447/1000 using projected residuals and radius-weighted angular errors. FA11 supplies a uniform planar score margin and an unevaluated right neighborhood. FA12 retains the first angular deficit in the separate scalar comparison through 53/100 and proves a uniform score margin with a positive unevaluated right neighborhood. The adjoining scalar slab through 107/200 is directed-certified, with the FA12 relative margin continuing beyond this explicit endpoint. TME1-TME11 now give the sharp all-mass first/second energy tradeoff, global two-mode matrix-field certificates and an extra nonnegative shared polynomial loss. A complete cube certificate makes the angular losses outweigh the positive scalar contribution at3/5 for every centered unit label direction and all|epsilon|<=1/40 of the explicit bounded radial profile. TME6 proves that exact sharing of first moments alone cannot fix DG39 on its equal-pair99/100 witness. The full finite-space/all-amplitude domination remains open. FA13 extends the relative score margin through the independent sharp scalar cutoff 29/50 and yields a positive unevaluated right neighborhood. The sharp quartic finite-amplitude extension reaches 3/5, with equality rigidity on the new interval. SV1–SV5 use the same-label sharp Taylor slack to improve the exact centered linear scalar norm. Full directed covers give 0<rho<=623/1000 and the retained angular reserve continues the result to an unevaluated right neighborhood. The reserved SV6–SV9 bootstrap gives a complete extension through 0.630, and the score margin continues to a positive unevaluated right neighborhood. The reserved two-stage tilted second-moment test now certifies 0<rho<=641/1000, with an unevaluated strict continuation. BC1–BC9 address the separate restricted near-one junction problem. The excess-purity comparison extends the unrestricted cutoff to 513/800. SV10–SV11 now give a directed reserved extension through 129/200 and the same right-neighborhood conclusion. Adaptive reserved tilted-mean stages with exact complementary compression now cover 0<rho<=81/125 and an unevaluated right neighborhood. The restricted two-block tetrahedral comparison does not settle the unrestricted near-one problem. The full-radius trial comparison certifies the unrestricted interval through 2611/4000. The projected-moment proofs certify 0<rho<=329/500 and an unevaluated strict right neighborhood. The proposed signed-axis and graded central higher covers had an invalid clipping-origin bound and fail corrected replay. The independent signed projected-moment method certifies the unrestricted interval through 2661/4000 and an unevaluated right neighborhood, using a different feasibility inequality from the earlier invalidated graded cover. The adjoining signed projected-moment cover raises the current explicit unrestricted cutoff to 167/250 and retains a strict right neighborhood. The signed shifted-clipping bootstrap certifies the unrestricted interval through 671/1000. The signed central-reserve cover extends the current unrestricted pure-correlation comparison through 84/125 and gives an unevaluated positive right neighborhood. The central shifted-clipping bootstrap certifies the unrestricted interval through 339/500. The conditional central-shift bootstrap extends the explicit cutoff to 69/100. Near-equal circular profiles have incompatible preferred pair rotations in general. A quantitative circulation loss improves the independently optimized pair envelope, and comparison with the full radial gain remains open. The exact all-harmonic annular joint optimum is known for uniformly near-equal prescribed widths. A leading weighted phase projection gives strict quartic pair-envelope loss for every bounded globally balanced rank-two width direction. The finite-amplitude radial comparison remains open. The ordinary simplicial posterior lift strictly contracts the first-moment deficit and gives a conditional first-auxiliary-chaos comparison in a sharp moving metric. An unweighted full-noise monotonicity comparison for this lift would suffice for the three-cell theorem and remains open. The rotation-averaged range, balance and triangle relaxation has an exact circle certificate but is strictly larger than the true simplex value near one. The witness fails both positive semidefiniteness and four-point consistency. Finite label consistency has a convergent hierarchy, while exactness of a fixed stronger relaxation in the remaining range is open. The PSD mixed-radius identity proves the global simplex bound on the constant angular mean face, and vanishing same-radius overlap at 2π/3 is a sufficient condition for this face. Controlling the zeroth angular mode gain under stronger consistency remains open. The Mehler derivative excludes a positive independent-radius representation past π/2. Four-point constraints prune common-slope finite-shell tangents near one. Fixed finite label consistency levels do not characterize global consistency, even with PSD. The signed variable-slope finite-shell tangent class has a strict leading near-one comparison. A compact single facet admits a quantitative local PSD triangle comparison. Across three facets the PSD plus full level-four relaxation strictly beats the simplex near one. A level-five test excludes the unaveraged witness. Whether a higher fixed level gives the needed comparison remains open. Compatible local label laws force an ordinary balanced mixture within the constant-direction ribbon model. Label-indexed pair positivity recovers the signed compact-facet local comparison across all rays. Unanchored label-indexed pair positivity is equivalent to scalar PSD. Its bare relaxed objective strictly exceeds the simplex in the plane at every positive correlation. A bounded thin tubular support gives a strict comparison even at the junction. Compatible four-point or separate five-point laws control the full variable-direction compact noise-scale ribbon model via a positive Mehler triple lift. Every fixed coherent level still has an anchored nonrepresentation example. Finite Brownian posterior histories have a strict supermartingale gap, whereas a geometric accumulating history identifies the endpoint. Exact equality rigidity makes even one nondecreasing posterior lift at an actual maximizer sufficient. For every rho>(sqrt(7)-1)/3 a balanced polygonal partition has strict full-noise loss near the identity lift. The perimeter strictly decreases for fixed nonsimplicial input, giving near-one improvement at each fixed scale. Small-scale score regret contraction and simplex-unique-band comparison are dimension independent.",
+        "scope": "For every d>=2, every0<rho<1 and every ordinary balanced Gaussian three-cell partition A, prove Qtilde_rho(1_A-1_T)<=2L_rho(A;T). This is global three-cell Gaussian simplex optimality. The independent same-label reserve proof SLV1-SLV8, adopted in DG21, gives0<rho<=61/100; stronger current scalar/feasibility bootstrap intervals are recorded in THREE_CELL_SHARP_VARIANCE_ABSORPTION.md and the registered endpoint results. The full all-positive-correlation target remains open. The original finite-amplitude comparison begins with the interval 0<rho<=221/500: DG17/FA1-FA7 certify a global finite-amplitude radial/angular comparison on[11/25,221/500], extending DG10 and DG4. Equal circular masses are settled at every positive correlation. The separate near-one result proves a qualitative interval adjacent to1, but no certified overlap closing the intermediate range is established. In the polar route the exact remaining comparison is R_rho<=D_rho+C_rho. DG5 excludes the scalar all-rho sufficient estimate at1/2. DG6-DG9 retain closure and exact arc interactions and prove restricted profile comparisons, but their sufficient all-profile criteria fail at explicit certified profiles. The complete all-positive-correlation target remains open. The adopted joint-angular theorem now proves the comparison whenever the squared circular-mass deviation is small on a fixed annulus, uniformly on any compact positive correlation interval, with arbitrary angular shapes and arbitrary inner and outer profiles. DG11 combines it with the direct lower and qualitative near-one intervals: any strict failure in any dimension has a planar global maximizer with a definite annular discrepancy in one fixed intermediate correlation range. Excluding those separated profiles remains open. DG12 adds an exact all-reflection cut condition preserving every circular mass. It proves a monotone sorting step for at most two pair types, and falsifies the universal type-constant step with all three types by an explicit balanced construction; it does not close the global inequality. DG13 shows that any nonsimplex actual maximizer must exhibit all three reflected pair types for some reflection. Combined with annular localization and a proved strong compactness argument, every strict failure has a planar maximizing representative detected by a finite fixed family of reflections with uniformly positive masses of all three types. These necessary witnesses and their positive scalar polarization defect are not yet excluded. DG14 proves that even a single ordinary balanced global partition cannot always be replaced nondecreasingly by consecutive arcs at fixed circular masses, for every fixed positive correlation and even uniformly interior mass profiles. It controls radial self-interactions and all measurable rotations, strengthening the earlier bilinear-pair obstruction. A classification restricted to actual global maximizers is not falsified. The current direct lower interval is qualitatively stronger than the explicit11/25 cutoff: ST1-ST6, adopted in DG15, prove comparison for all0<rho<rho_s+epsilon, where11/25<rho_s<1/2 is the first separated scalar obstruction above the certified range and epsilon>0. Strict angular loss of every nonzero scalar null profile and annular coercivity cross that obstruction directly. That qualitative argument alone supplies no numerical endpoint or overlap with the near-one interval. RMA1-RMA4 now isolate a uniformly finite adverse scalar radial space at every compact positive correlation interval, including above1/2. Polynomial angular moment losses give a stronger global upper bound. Some finite angular order dominates the complete radial quadratic space on each compact interval; ordertwo explicitly dominates the old positive direction in span{f,g} at99/100. This is directional domination, not the all-feasible-amplitude nonlinear inequality. FA1-FA7 now realize the nonlinear amplitude program on[11/25,221/500]: feasibility bounds the adverse one-mode amplitude below27/1000 and an annular angular penalty absorbs its positive scalar contribution plus the trial residual. This proves the all-partition direct cutoff221/500; the remaining all-correlation nonlinear comparison is still open. GAC1-GAC9 now retain the same first moment slices across radii via an exact global rank-one optimization. A sharp three-type half-mass loss is positive even when every independently optimized pair deficit vanishes, and remains positive under sufficiently small integrated mass errors. GAC10-GAC13 give a global finite-angular-order envelope with an explicit all-amplitude error uniform over all profiles on each compact correlation range. These results strengthen the global comparison but do not establish the missing scalar-versus-angular sign. The projected FA18-FA21 extension now certifies the explicit cutoff 8859/20000, with equality rigidity on the added slab. The remaining all-correlation problem is open. The all-amplitude GH comparison now proves the explicit cutoff 29/50 with equality rigidity on the added interval. FA9–FA10 now certify 0<rho<=447/1000 using projected residuals and radius-weighted angular errors. FA11 supplies a uniform planar score margin and an unevaluated right neighborhood. FA12 retains the first angular deficit in the separate scalar comparison through 53/100 and proves a uniform score margin with a positive unevaluated right neighborhood. The adjoining scalar slab through 107/200 is directed-certified, with the FA12 relative margin continuing beyond this explicit endpoint. TME1-TME11 now give the sharp all-mass first/second energy tradeoff, global two-mode matrix-field certificates and an extra nonnegative shared polynomial loss. A complete cube certificate makes the angular losses outweigh the positive scalar contribution at3/5 for every centered unit label direction and all|epsilon|<=1/40 of the explicit bounded radial profile. TME6 proves that exact sharing of first moments alone cannot fix DG39 on its equal-pair99/100 witness. The full finite-space/all-amplitude domination remains open. FA13 extends the relative score margin through the independent sharp scalar cutoff 29/50 and yields a positive unevaluated right neighborhood. The sharp quartic finite-amplitude extension reaches 3/5, with equality rigidity on the new interval. SV1–SV5 use the same-label sharp Taylor slack to improve the exact centered linear scalar norm. Full directed covers give 0<rho<=623/1000 and the retained angular reserve continues the result to an unevaluated right neighborhood. The reserved SV6–SV9 bootstrap gives a complete extension through 0.630, and the score margin continues to a positive unevaluated right neighborhood. The reserved two-stage tilted second-moment test now certifies 0<rho<=641/1000, with an unevaluated strict continuation. BC1–BC9 address the separate restricted near-one junction problem. The excess-purity comparison extends the unrestricted cutoff to 513/800. SV10–SV11 now give a directed reserved extension through 129/200 and the same right-neighborhood conclusion. Adaptive reserved tilted-mean stages with exact complementary compression now cover 0<rho<=81/125 and an unevaluated right neighborhood. The restricted two-block tetrahedral comparison does not settle the unrestricted near-one problem. The full-radius trial comparison certifies the unrestricted interval through 2611/4000. The projected-moment proofs certify 0<rho<=329/500 and an unevaluated strict right neighborhood. The proposed signed-axis and graded central higher covers had an invalid clipping-origin bound and fail corrected replay. The independent signed projected-moment method certifies the unrestricted interval through 2661/4000 and an unevaluated right neighborhood, using a different feasibility inequality from the earlier invalidated graded cover. The adjoining signed projected-moment cover raises the current explicit unrestricted cutoff to 167/250 and retains a strict right neighborhood. The signed shifted-clipping bootstrap certifies the unrestricted interval through 671/1000. The signed central-reserve cover extends the current unrestricted pure-correlation comparison through 84/125 and gives an unevaluated positive right neighborhood. The central shifted-clipping bootstrap certifies the unrestricted interval through 339/500. The conditional central-shift bootstrap extends the explicit cutoff to 69/100. Near-equal circular profiles have incompatible preferred pair rotations in general. A quantitative circulation loss improves the independently optimized pair envelope, and comparison with the full radial gain remains open. The exact all-harmonic annular joint optimum is known for uniformly near-equal prescribed widths. A leading weighted phase projection gives strict quartic pair-envelope loss for every bounded globally balanced rank-two width direction. The finite-amplitude radial comparison remains open. The ordinary simplicial posterior lift strictly contracts the first-moment deficit and gives a conditional first-auxiliary-chaos comparison in a sharp moving metric. An unweighted full-noise monotonicity comparison for this lift would suffice for the three-cell theorem and remains open. The rotation-averaged range, balance and triangle relaxation has an exact circle certificate but is strictly larger than the true simplex value near one. The witness fails both positive semidefiniteness and four-point consistency. Finite label consistency has a convergent hierarchy, while exactness of a fixed stronger relaxation in the remaining range is open. The PSD mixed-radius identity proves the global simplex bound on the constant angular mean face, and vanishing same-radius overlap at 2π/3 is a sufficient condition for this face. Controlling the zeroth angular mode gain under stronger consistency remains open. The Mehler derivative excludes a positive independent-radius representation past π/2. Four-point constraints prune common-slope finite-shell tangents near one. Fixed finite label consistency levels do not characterize global consistency, even with PSD. The signed variable-slope finite-shell tangent class has a strict leading near-one comparison. A compact single facet admits a quantitative local PSD triangle comparison. Across three facets the PSD plus full level-four relaxation strictly beats the simplex near one. A level-five test excludes the unaveraged witness. Whether a higher fixed level gives the needed comparison remains open. Compatible local label laws force an ordinary balanced mixture within the constant-direction ribbon model. Label-indexed pair positivity recovers the signed compact-facet local comparison across all rays. Unanchored label-indexed pair positivity is equivalent to scalar PSD. Its bare relaxed objective strictly exceeds the simplex in the plane at every positive correlation. A bounded thin tubular support gives a strict comparison even at the junction. Compatible four-point or separate five-point laws control the full variable-direction compact noise-scale ribbon model via a positive Mehler triple lift. Every fixed coherent level still has an anchored nonrepresentation example. Finite Brownian posterior histories have a strict supermartingale gap, whereas a geometric accumulating history identifies the endpoint. Exact equality rigidity makes even one nondecreasing posterior lift at an actual maximizer sufficient. For every rho>(sqrt(7)-1)/3 a balanced polygonal partition has strict full-noise loss near the identity lift. The perimeter strictly decreases for fixed nonsimplicial input, giving near-one improvement at each fixed scale. Small-scale score regret contraction and simplex-unique-band comparison are dimension independent. At correlation 3/4, the joint radial comparison is certified for circular masses within 11/40 of 1/3 and in an ordinary radial L2 neighborhood of the constant profile. The first-tilt quartic envelope has an exact feasible obstruction, and the complete joint radial cover remains open.",
         "status": "open",
         "topic": "moments",
         "origin": "internal",
@@ -330006,6 +330334,11 @@
             "path": "plurality-stability/THREE_CELL_CONDITIONAL_CENTRAL_SHIFT_BOOTSTRAP.md",
             "sha256": "9c238735adc971556fe4a3cbac96d9946a8c72839096836a0c559d1a5aebe6b1",
             "locator": "Marked-pair moments through Directed correlation cover, CC1–CC10"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md",
+            "sha256": "aba080eefb8eaa6a6c059a32ead67770c4b964a5fae0b62084b01ee6738d5018",
+            "locator": "The first-tilt obstruction; Directed comparison for restricted masses; Exact finite joint feasibility"
           }
         ],
         "gap_kind": "mathematical",
@@ -330094,7 +330427,7 @@
         "id": "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
         "kind": "goal",
         "title": "Balanced three-cell Standard Simplex Conjecture at every positive correlation",
-        "scope": "Prove global Gaussian simplex optimality and equality rigidity for balanced measurable three-cell partitions in every d>=2 at every 0<rho<1, then obtain the balanced low-influence three-candidate plurality corollary. The explicit lower interval reaches 69/100, and the exact near-one result gives a qualitative interval adjacent to one. Closing the remaining intermediate range requires excluding a nonsimplex maximizer tied at a transition correlation. The unrestricted optimal value equals the supremum over balanced conical partitions across finite dimensions. Every adjacent conical plateau has the simplex value. Plateaus in arbitrarily large dimensions would force the unrestricted simplex value. This remains open at general correlations. Axial conical optimizers are excluded and the radial spectator class has an exact asymptotic value loss. Neither result gives a plateau for unrestricted conical values. Near-maximizers are compact modulo embeddings in arbitrary ambient dimensions. Unrestricted conical optima have the same first-order loss as radial spectator optima. Any sequence approaching a nonsimplex planar maximizer pays its strictly positive radial dilation coefficient at order 1/n, without assumptions on angular slice masses. This yields the asymptotic rate for a suboptimal simplex. The dimension-independent global comparison remains open. Measurable local growth is uniform over all ambient dimensions on compact interior bands. Combined with first-order conical comparison it gives the exact scaled delay of a possible conical transition behind a planar one. A planar nonsimplex tie is still possible under these restrictions. The ordinary centroid condition together with every sharp two-time posterior perimeter inequality still permits an incompatible adaptive rule beating simplex agreement. A valid argument must retain the common endpoint restriction or use actual score geometry. The triangle-only agreement relaxation is false as a global proof route. The fractional obstruction is outside the class of ordinary partitions. Even imposing PSD and every four-point three-label convex-hull test leaves a strict relaxed objective gap above the simplex near one. The three-ribbon witness is fractional and fails finite label consistency at level five before rotation averaging. Bare unanchored label-pair positivity strictly overestimates the simplex at every positive correlation. This is a relaxation obstruction even in the plane, not a new ordinary correlation interval. The posterior lift can tie an actual maximizer at one nontrivial scale only when the input is a simplex. Establishing such a step at general correlations requires new global control on actual maximizers. Nontrivial balanced complementary patches of actual co-maximizers in distinct planes are strictly suboptimal. At a right contact, generic appropriately labeled simplex orientations give the same strictness for cuts in the common plane. These restrictions concern recombination and leave the existence of nonsimplex ties open. Stationary winner tails cannot have persistent fixed-period oscillations; their score derivatives are logarithmically integrable in fixed strips. A distant pocket requires exterior interaction near its contracted center. If no centered circle contains all three strict winners, a noncollinear triple forces an exact circular wall and a radial moat, and collinear cusps match the circle to low order. Reflected affine wedges are strictly optimized at the simplex, and a reflected maximizing graph with an affine asymptote of slope at most one is simplicial. Global maximizers have no bounded whole labels by translation degree. Connected strict winners therefore give one proper tripod. The unrestricted regularity and rigidity of its ends and the possibility of disconnected winners remain open. The full discrete outward limit of every balanced three-cell maximizing partition is now ordinary and its scaled essential-interface distances converge to a closed null set. In the connected proper-tripod branch local C1 sheet convergence to a regular limit rules out coalescing layers. Arbitrary limiting-interface regularity, possible winding or curvature, and disconnected maximizing partitions remain unresolved.",
+        "scope": "Prove global Gaussian simplex optimality and equality rigidity for balanced measurable three-cell partitions in every d>=2 at every 0<rho<1, then obtain the balanced low-influence three-candidate plurality corollary. The explicit lower interval reaches 69/100, and the exact near-one result gives a qualitative interval adjacent to one. Closing the remaining intermediate range requires excluding a nonsimplex maximizer tied at a transition correlation. The unrestricted optimal value equals the supremum over balanced conical partitions across finite dimensions. Every adjacent conical plateau has the simplex value. Plateaus in arbitrarily large dimensions would force the unrestricted simplex value. This remains open at general correlations. Axial conical optimizers are excluded and the radial spectator class has an exact asymptotic value loss. Neither result gives a plateau for unrestricted conical values. Near-maximizers are compact modulo embeddings in arbitrary ambient dimensions. Unrestricted conical optima have the same first-order loss as radial spectator optima. Any sequence approaching a nonsimplex planar maximizer pays its strictly positive radial dilation coefficient at order 1/n, without assumptions on angular slice masses. This yields the asymptotic rate for a suboptimal simplex. The dimension-independent global comparison remains open. Measurable local growth is uniform over all ambient dimensions on compact interior bands. Combined with first-order conical comparison it gives the exact scaled delay of a possible conical transition behind a planar one. A planar nonsimplex tie is still possible under these restrictions. The ordinary centroid condition together with every sharp two-time posterior perimeter inequality still permits an incompatible adaptive rule beating simplex agreement. A valid argument must retain the common endpoint restriction or use actual score geometry. The triangle-only agreement relaxation is false as a global proof route. The fractional obstruction is outside the class of ordinary partitions. Even imposing PSD and every four-point three-label convex-hull test leaves a strict relaxed objective gap above the simplex near one. The three-ribbon witness is fractional and fails finite label consistency at level five before rotation averaging. Bare unanchored label-pair positivity strictly overestimates the simplex at every positive correlation. This is a relaxation obstruction even in the plane, not a new ordinary correlation interval. The posterior lift can tie an actual maximizer at one nontrivial scale only when the input is a simplex. Establishing such a step at general correlations requires new global control on actual maximizers. Nontrivial balanced complementary patches of actual co-maximizers in distinct planes are strictly suboptimal. At a right contact, generic appropriately labeled simplex orientations give the same strictness for cuts in the common plane. These restrictions concern recombination and leave the existence of nonsimplex ties open. Stationary winner tails cannot have persistent fixed-period oscillations; their score derivatives are logarithmically integrable in fixed strips. A distant pocket requires exterior interaction near its contracted center. If no centered circle contains all three strict winners, a noncollinear triple forces an exact circular wall and a radial moat, and collinear cusps match the circle to low order. Reflected affine wedges are strictly optimized at the simplex, and a reflected maximizing graph with an affine asymptote of slope at most one is simplicial. Global maximizers have no bounded whole labels by translation degree. Connected strict winners therefore give one proper tripod. The unrestricted regularity and rigidity of its ends and the possibility of disconnected winners remain open. The full discrete outward limit of every balanced three-cell maximizing partition is now ordinary and its scaled essential-interface distances converge to a closed null set. In the connected proper-tripod branch local C1 sheet convergence to a regular limit rules out coalescing layers. Arbitrary limiting-interface regularity, possible winding or curvature, and disconnected maximizing partitions remain unresolved. The constrained adaptive calibration holds near the simplex orbit. A fixed maximizing shape has an exact quadratic adaptive correlation response and, if nonsimplex, has isolated normal saturation and a balanced radial shape probe. These constraints leave strict adaptive comparison between different tied shapes unresolved. At correlation 3/4, the joint radial comparison is certified for circular masses within 11/40 of 1/3 and in an ordinary radial L2 neighborhood of the constant profile. The first-tilt quartic envelope has an exact feasible obstruction, and the complete joint radial cover remains open.",
         "status": "open",
         "topic": "moments",
         "origin": "internal",
@@ -332166,6 +332499,16 @@
             "path": "plurality-stability/THREE_CELL_CONDITIONAL_CENTRAL_SHIFT_BOOTSTRAP.md",
             "sha256": "9c238735adc971556fe4a3cbac96d9946a8c72839096836a0c559d1a5aebe6b1",
             "locator": "Marked-pair moments through Directed correlation cover, CC1–CC10"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CONSTRAINED_ADAPTIVE_CALIBRATION.md",
+            "sha256": "aab56f98b42d8c1b0a3494eac02ff005c0aacca470970fd48bbec5b86636f62a",
+            "locator": "Local calibration and the global obstruction; Adaptive response and shape probes"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md",
+            "sha256": "aba080eefb8eaa6a6c059a32ead67770c4b964a5fae0b62084b01ee6738d5018",
+            "locator": "The first-tilt obstruction; Directed comparison for restricted masses; Exact finite joint feasibility"
           }
         ],
         "next_action": "Bridge the intermediate correlations between the implicit lower extension and the exact near-one interval. The separated scalar form has growing positive index near one, so a uniformly bounded collection of radial moments cannot repair it. Use the joint angular constraints at intermediate correlations or exclude the required first tie by its interface geometry."
@@ -341179,7 +341522,7 @@
         "sources": [
           {
             "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-            "sha256": "5aed1d8c1eb8b31b557f6fa199a7db4b0eddac9e9e27544718c867f57a0e3264",
+            "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
             "locator": "HG11: five-integral parameter restriction after the theorem"
           },
           {
@@ -342336,7 +342679,7 @@
         "sources": [
           {
             "path": "arithmetic/GENUS_THREE_CUBIC_GLOBAL_INTERSECTION.md",
-            "sha256": "e77e92654c19a2c24f027bd3a848da7e25650bf3f5c4e5e5171495837d2d6c0e",
+            "sha256": "588d6079086bef9038b0679185bf6e9facab7279f9378fc243fb6ca581357530",
             "locator": "Proposition HG21a and visible-section divisor equations3-4"
           },
           {
@@ -342375,13 +342718,18 @@
         "endpoint_role": "alternative_method",
         "evidence_type": "open_obligation",
         "dependency_coverage": "partial",
-        "scope": "Find rational coefficients in equations8-9 with z_j denominators coprime5*13*17, c_i nonzero and HG18 coprimality, whose three marked order3classes have27distinct combinations. This restricted problem is open; even simultaneous marked local solvability in the chosen monic charts at5,13,17 has not been established.",
-        "next_action": "First establish marked local solvability with independent classes, then find an actual rational point or a rational/positive-rank genus-one subcurve of the24 cleared equations in32variables. Compute genus before extending a one-dimensional search; retain the exact integrality and independence conditions.",
+        "scope": "Find rational coefficients in HG21 equations8-9 with z_j denominators coprime5*13*17, c_i nonzero and HG18 coprimality, whose three marked order3classes have27distinct combinations. The GLOBAL rational-point problem remains open. HG22 now proves marked local solvability at5,13,17 and gives a uniform local statement on a nonempty refined5^46 subfamily.",
+        "next_action": "Use HG22 independent isotropic local rows and refined congruences to seek an actual rational point or a rational/positive-rank genus-one subcurve on the24 cleared equations in32variables. Check other local places as needed and compute genus before extending a one-dimensional search. Three prescribed local solutions supply no local-to-global theorem.",
         "sources": [
           {
             "path": "arithmetic/GENUS_THREE_CUBIC_GLOBAL_INTERSECTION.md",
-            "sha256": "e77e92654c19a2c24f027bd3a848da7e25650bf3f5c4e5e5171495837d2d6c0e",
+            "sha256": "588d6079086bef9038b0679185bf6e9facab7279f9378fc243fb6ca581357530",
             "locator": "Remaining explicit marked intersection problem / evidence scope"
+          },
+          {
+            "path": "arithmetic/GENUS_THREE_HG21_LOCAL_MARKED_SOLVABILITY.md",
+            "sha256": "89eda8bf0f3447ab85ed2438ee8d92fac0970747d456caaffb7d3dedd39984e8",
+            "locator": "Theorem HG22 resolves the prescribed marked local milestone only"
           }
         ]
       },
@@ -342401,7 +342749,7 @@
         "sources": [
           {
             "path": "arithmetic/GENUS_THREE_CUBIC_GLOBAL_INTERSECTION.md",
-            "sha256": "e77e92654c19a2c24f027bd3a848da7e25650bf3f5c4e5e5171495837d2d6c0e",
+            "sha256": "588d6079086bef9038b0679185bf6e9facab7279f9378fc243fb6ca581357530",
             "locator": "Remaining explicit marked intersection problem / evidence scope"
           }
         ]
@@ -342441,6 +342789,26 @@
           }
         ],
         "assessment": "Internal written proof and scoped source application review. The Gaussian pair comparison uses the displayed ZF and G inputs. External review and formal verification remain pending."
+      },
+      {
+        "id": "GAP-PIS-THREE-CELL-CONSTRAINED-ADAPTIVE-SLOPE",
+        "kind": "gap",
+        "title": "Strict constrained adaptive comparison at a right contact",
+        "scope": "At a balanced three-cell simplex tie approached by higher simplex-optimal correlations, prove that a nonsimplex actual maximizer has squared adaptive energy strictly larger than the simplex correlation derivative. This would exclude the tie because normal saturation and the one-sided contact slope give the opposite bound. Local calibration is proved. Fixed-shape saturation isolation and the joint cut conditions leave comparison of different maximizing shapes open.",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_CONSTRAINED_ADAPTIVE_CALIBRATION.md",
+            "sha256": "aab56f98b42d8c1b0a3494eac02ff005c0aacca470970fd48bbec5b86636f62a",
+            "locator": "Local calibration and the global obstruction, CA1–CA2; The constrained surface profile and its penalty"
+          }
+        ],
+        "next_action": "Obtain a lower bound for the adaptive energy on distant actual maximizing partitions with the exact simplex stability. The compensated value secant and radial probes control responses, while the slope comparison at the base tie is unresolved."
       },
       {
         "id": "FACT-FURTER-TWO-FACTOR-RIGIDITY",
@@ -343026,6 +343394,48 @@
         "gap_kind": "mathematical"
       },
       {
+        "id": "GAP-ARITH-GENUS-THREE-HG21-MARKED-LOCAL-SOLVABILITY",
+        "title": "The three prescribed HG21 marked local-solvability conditions are realized",
+        "kind": "gap",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "status": "proved",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "dependency_coverage": "partial",
+        "evidence_type": "written+exact_certificate",
+        "scope": "At each ofQ5,Q13,Q17 the HG21 scheme has a nondegenerate local point with three independent isotropic order3marks. HG22 also gives a uniform result on an explicit refined5^46 coefficient subfamily. This resolves only the prescribed local milestone, not global marked nonemptiness.",
+        "next_action": "The prescribed local milestone is complete internally. Continue with the separate global marked-intersection obligation; external audit remains in the verification endpoint.",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_THREE_HG21_LOCAL_MARKED_SOLVABILITY.md",
+            "sha256": "89eda8bf0f3447ab85ed2438ee8d92fac0970747d456caaffb7d3dedd39984e8",
+            "locator": "Theorem HG22 and assurance scope"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-GENUS-THREE-HG21-LOCAL-MARKED-CERTIFICATES",
+        "title": "Externally audit the exact HG21 marked local certificates",
+        "kind": "gap",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "status": "open",
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "dependency_coverage": "partial",
+        "evidence_type": "open_obligation",
+        "scope": "Audit HG22 quantitative nonunit Hensel lemma, exact integer centers and residual preconditioning, uniform5^46 perturbation, principal-divisor graph independence, Gauss square-root error bounds, finite-field divisor transport, Weil pairing sign and actual HG18/HG21 chart recovery. Internal exact checks pass; global marked existence is not asserted.",
+        "next_action": "Obtain external mathematical review and independent replay without upgrading the current internal assurance.",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_THREE_HG21_LOCAL_MARKED_SOLVABILITY.md",
+            "sha256": "89eda8bf0f3447ab85ed2438ee8d92fac0970747d456caaffb7d3dedd39984e8",
+            "locator": "Theorem HG22 and assurance scope"
+          }
+        ]
+      },
+      {
         "id": "GAP-HL-GAUSSIAN-PAIR-ABSOLUTE-DISTRIBUTION",
         "title": "Absolute inert-modulus distribution of the Gaussian pair",
         "scope": "Prove (3) for the dyadically restricted pair b(n)b(n+1), n divisible by 8, for every sufficiently small fixed epsilon>0. The inert-supported moduli run through X^(1-epsilon) and may include prime powers.",
@@ -343391,6 +343801,127 @@
             "locator": "Rank-constrained and quantum MAX-CUT, product-state SDP gap"
           }
         ]
+      },
+      {
+        "id": "EXT-AUMANN-COMPACT-CONVEX-SET-INTEGRAL",
+        "kind": "claim",
+        "title": "Aumann integral of a measurable compact-valued correspondence",
+        "scope": "On the nonatomic Lebesgue interval, the set of integrals of measurable selections is convex. Integrably bounded closed values give compactness. A Borel graph with nonempty fibers permits measurable selection via Proposition 2.1.",
+        "status": "proved",
+        "origin": "external",
+        "topics": [
+          "moments"
+        ],
+        "dependency_coverage": "complete",
+        "evidence_type": "external_theorem",
+        "citation": "Robert J. Aumann, Integrals of Set-Valued Functions, Journal of Mathematical Analysis and Applications 12 (1965), 1–12.",
+        "assessment": "The primary theorem statements and measurable selection hypotheses were inspected.",
+        "sources": [
+          {
+            "path": "plurality-stability/sources/aumann-1965-integrals-of-set-valued-functions.pdf",
+            "sha256": "8fd9bb2fc51cb6f151bfd03b89cc69c8b5433609c998c5616aad303792dd2f5b",
+            "locator": "Theorems 1 and 4 and Proposition 2.1, pp. 2–3"
+          }
+        ]
+      },
+      {
+        "id": "SRC-PIS-THREE-CELL-FIRST-TILT-QUARTIC-OBSTRUCTION-AT-THREE-QUARTERS",
+        "kind": "source",
+        "origin": "internal",
+        "topic": "moments",
+        "title": "Directed first-tilt obstruction and stronger remainder comparisons at 3/4",
+        "scope": "Arb certifies the positive first-tilt upper envelope on the exact 28-annulus balanced profile and the negative values there after strengthening the remainder.",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/check_three_cell_first_tilt_quartic_obstruction.py",
+            "sha256": "99b55a859c9ebcfc5f0169c9684a10ef750bfb3fe29c1e81fdff3fa8c053ef28",
+            "locator": "Directed checker or imported routine"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_sharp_positive_arc_envelope.py",
+            "sha256": "b7b6ade8ffab6192084713fc564bdba91f44ab65004ab71833da917646cfac72",
+            "locator": "Directed checker or imported routine"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_global_scalar_through_half.py",
+            "sha256": "827b923ff66c2e976527b6489db79d3a1008db87d9ed8e4832f0595671e9f4cb",
+            "locator": "Directed checker or imported routine"
+          },
+          {
+            "path": "plurality-stability/three_cell_first_tilt_quartic_obstruction_verification.json",
+            "sha256": "188f8e34cbfba74350a802ae26e66efd7d5f685535ef7eb41b6fc90206c2c29a",
+            "locator": "Default replay at correlation 3/4"
+          }
+        ]
+      },
+      {
+        "id": "SRC-PIS-THREE-CELL-MULTI-TILT-RADIAL-COMPARISON-AT-THREE-QUARTERS",
+        "kind": "source",
+        "origin": "internal",
+        "topic": "moments",
+        "title": "Directed five-tilt restricted-profile comparison at 3/4",
+        "scope": "Arb encloses the finite centered Gram operator and the infinite positive tail by a total below 399/200. The five variance gains are checked in the same replay.",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/check_three_cell_restricted_profile_rho75.py",
+            "sha256": "e88cbeab1ca7694d4a596d486562a0722fb12b3e0e8bcbf3ebfc4503aed6c91d",
+            "locator": "Directed checker or imported routine"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_global_scalar_through_half.py",
+            "sha256": "827b923ff66c2e976527b6489db79d3a1008db87d9ed8e4832f0595671e9f4cb",
+            "locator": "Directed checker or imported routine"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_sharp_positive_arc_envelope.py",
+            "sha256": "b7b6ade8ffab6192084713fc564bdba91f44ab65004ab71833da917646cfac72",
+            "locator": "Directed checker or imported routine"
+          },
+          {
+            "path": "plurality-stability/sharper_hermite_radial_quadrature.py",
+            "sha256": "a204e1df228038d40476f5160e20b6dfa255cb390747603fac8a677b54daab6b",
+            "locator": "Directed checker or imported routine"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_sharp_undamped_extension.py",
+            "sha256": "c47d99d50e6ea35f258afeb57450641443043f858913b92321f3eb54fdf50951",
+            "locator": "Directed checker or imported routine"
+          },
+          {
+            "path": "plurality-stability/three_cell_restricted_profile_rho75_verification.json",
+            "sha256": "596e820ef2c3468dc7892fe773df88ef8ec4e5529a985ea29a55c5b039fa6507",
+            "locator": "Default replay at correlation 3/4"
+          }
+        ]
+      },
+      {
+        "id": "GAP-PIS-THREE-CELL-JOINT-RADIAL-COVER-AT-THREE-QUARTERS",
+        "kind": "gap",
+        "title": "Unrestricted three-cell radial cover at correlation 3/4",
+        "scope": "Cover all balanced measurable radial profiles outside the proved constant and pure radial profile neighborhoods at correlation 3/4. The first-tilt quartic and CC5 test fails on an exact feasible profile. The exact aligned objective and coupled multipliers retain both Taylor remainders and yield finite upper programs. Uniform negativity on all the remaining profiles is unresolved.",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md",
+            "sha256": "aba080eefb8eaa6a6c059a32ead67770c4b964a5fae0b62084b01ee6738d5018",
+            "locator": "A neighborhood in radial mass distance; Exact finite joint feasibility; Finite radial programs with at most two extra atoms"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md",
+            "sha256": "aba080eefb8eaa6a6c059a32ead67770c4b964a5fae0b62084b01ee6738d5018",
+            "locator": "A strict comparison near pure radial profiles, JR10"
+          }
+        ],
+        "next_action": "Enclose the globally feasible adverse amplitudes by the projected-residual dual, then certify the exact aligned or the stronger Taylor upper envelope on the remaining directional and moment bins. Include a rigorous bound on the radial approximation and the outer trial cover."
       }
     ],
     "implications": [
@@ -528428,7 +528959,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-          "sha256": "5aed1d8c1eb8b31b557f6fa199a7db4b0eddac9e9e27544718c867f57a0e3264",
+          "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
           "locator": "HG7: three independent norm identities, coefficient Jacobian and moving-involution matrices"
         }
       },
@@ -528535,7 +529066,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-          "sha256": "5aed1d8c1eb8b31b557f6fa199a7db4b0eddac9e9e27544718c867f57a0e3264",
+          "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
           "locator": "HG8: smoothness for all rational R!=0, degree-two push–pull, all-local Kummer transfer and MCT16"
         }
       },
@@ -529348,7 +529879,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-          "sha256": "5aed1d8c1eb8b31b557f6fa199a7db4b0eddac9e9e27544718c867f57a0e3264",
+          "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
           "locator": "HG9: pro-two Tate image and fixed nonzero mod-two vector"
         }
       },
@@ -529362,7 +529893,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-          "sha256": "5aed1d8c1eb8b31b557f6fa199a7db4b0eddac9e9e27544718c867f57a0e3264",
+          "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
           "locator": "HG10: equation (11), normalization and complete rational/conic classification"
         }
       },
@@ -530033,7 +530564,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-          "sha256": "5aed1d8c1eb8b31b557f6fa199a7db4b0eddac9e9e27544718c867f57a0e3264",
+          "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
           "locator": "HG11: two norm identities, congruence reductions, absolute simplicity and nonconstant invariant"
         }
       },
@@ -530047,7 +530578,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-          "sha256": "5aed1d8c1eb8b31b557f6fa199a7db4b0eddac9e9e27544718c867f57a0e3264",
+          "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
           "locator": "HG12: integral norm, exact resultants, simultaneous Hensel neighbourhood and all-prime valuation proof"
         }
       },
@@ -549153,7 +549684,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-          "sha256": "5aed1d8c1eb8b31b557f6fa199a7db4b0eddac9e9e27544718c867f57a0e3264",
+          "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
           "locator": "HG11: exact factorization at the only smooth mod5 residue and prime-to5 torsion injection"
         }
       },
@@ -550044,7 +550575,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_THREE_CUBIC_GLOBAL_INTERSECTION.md",
-          "sha256": "e77e92654c19a2c24f027bd3a848da7e25650bf3f5c4e5e5171495837d2d6c0e",
+          "sha256": "588d6079086bef9038b0679185bf6e9facab7279f9378fc243fb6ca581357530",
           "locator": "HG21b coefficient congruences, Hensel factorization and good-reduction certificates"
         }
       },
@@ -550058,7 +550589,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_THREE_CUBIC_GLOBAL_INTERSECTION.md",
-          "sha256": "e77e92654c19a2c24f027bd3a848da7e25650bf3f5c4e5e5171495837d2d6c0e",
+          "sha256": "588d6079086bef9038b0679185bf6e9facab7279f9378fc243fb6ca581357530",
           "locator": "HG21a exact elliptic gate and visible-section divisors"
         }
       },
@@ -550074,7 +550605,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_THREE_CUBIC_GLOBAL_INTERSECTION.md",
-          "sha256": "e77e92654c19a2c24f027bd3a848da7e25650bf3f5c4e5e5171495837d2d6c0e",
+          "sha256": "588d6079086bef9038b0679185bf6e9facab7279f9378fc243fb6ca581357530",
           "locator": "Equations8-9 plus independence and HG21b imply the complete construction target"
         }
       },
@@ -550208,6 +550739,132 @@
         },
         "dependency_coverage": "partial",
         "assessment": "Internal written proof and scoped source application review. The Gaussian pair comparison uses the displayed ZF and G inputs. External review and formal verification remain pending."
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-LOCAL-PENALIZED-ADAPTIVE-CALIBRATION",
+        "premises": [
+          "PIS-THREE-CELL-DIMENSION-FREE-MEASURABLE-LOCAL-GROWTH",
+          "PIS-THREE-CELL-RELATIVE-HOLOMORPHIC-DEFICIT",
+          "PIS-THREE-CELL-ADAPTIVE-NORMAL-SATURATION",
+          "PIS-THREE-CELL-ADAPTIVE-SURFACE-LOWER-SEMICONTINUITY",
+          "PIS-POSITIVE-CORRELATION-MAXIMIZER-COMPACTNESS"
+        ],
+        "conclusion": "PIS-THREE-CELL-LOCAL-PENALIZED-ADAPTIVE-CALIBRATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_CONSTRAINED_ADAPTIVE_CALIBRATION.md",
+          "sha256": "aab56f98b42d8c1b0a3494eac02ff005c0aacca470970fd48bbec5b86636f62a",
+          "locator": "Local calibration and the global obstruction, CA1–CA2"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-EXACT-ADAPTIVE-CORRELATION-RESPONSE",
+        "premises": [
+          "PIS-THREE-CELL-ADAPTIVE-UNIQUE-NORMAL-FRAME-AT-MAXIMIZER",
+          "PIS-THREE-CELL-MAXIMIZER-EXTRINSIC-GAP-AND-FLUX",
+          "PIS-POSITIVE-CORRELATION-MAXIMIZER-COMPACTNESS",
+          "PIS-THREE-CELL-CRITICAL-MEASURE-COMPACTNESS",
+          "PIS-THREE-CELL-GLOBAL-INTERFACE-LENGTH",
+          "PIS-THREE-CELL-ADAPTIVE-NORMAL-SATURATION"
+        ],
+        "conclusion": "PIS-THREE-CELL-EXACT-ADAPTIVE-CORRELATION-RESPONSE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_CONSTRAINED_ADAPTIVE_CALIBRATION.md",
+          "sha256": "aab56f98b42d8c1b0a3494eac02ff005c0aacca470970fd48bbec5b86636f62a",
+          "locator": "Adaptive response to a change in correlation, CA3–CA6"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-ISOLATED-ADAPTIVE-NORMAL-SATURATION",
+        "premises": [
+          "PIS-THREE-CELL-MAXIMIZER-FULL-ACTIVE-RANK",
+          "PIS-THREE-CELL-TWO-PARALLEL-TAGS-OR-ONE-ADDITIONAL-STRAIGHT-ARC",
+          "PIS-THREE-CELL-MAXIMIZER-REGULAR-TRIPLE-STRUCTURE",
+          "PIS-THREE-CELL-GLOBAL-INTERFACE-LENGTH",
+          "PIS-THREE-CELL-ADAPTIVE-NORMAL-SATURATION"
+        ],
+        "conclusion": "PIS-THREE-CELL-ISOLATED-ADAPTIVE-NORMAL-SATURATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_CONSTRAINED_ADAPTIVE_CALIBRATION.md",
+          "sha256": "aab56f98b42d8c1b0a3494eac02ff005c0aacca470970fd48bbec5b86636f62a",
+          "locator": "Isolated saturation for a fixed nonsimplex maximizer, CA7"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-CONSTRAINED-ADAPTIVE-VALUE-SECANT",
+        "premises": [
+          "PIS-THREE-CELL-EXACT-ADAPTIVE-CORRELATION-RESPONSE",
+          "PIS-THREE-CELL-JOINT-VOLUME-CORRELATION-DERIVATIVE-AT-TIES",
+          "PIS-THREE-CELL-ADAPTIVE-QUADRATIC-DEPARTURE-AT-NOISE-MAXIMIZER",
+          "PIS-THREE-CELL-ADAPTIVE-AND-NOISE-DOUBLE-STATIONARITY",
+          "PIS-THREE-CELL-ADAPTIVE-NORMAL-SATURATION"
+        ],
+        "conclusion": "PIS-THREE-CELL-CONSTRAINED-ADAPTIVE-VALUE-SECANT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_CONSTRAINED_ADAPTIVE_CALIBRATION.md",
+          "sha256": "aab56f98b42d8c1b0a3494eac02ff005c0aacca470970fd48bbec5b86636f62a",
+          "locator": "The constrained surface profile and its penalty, CA8–CA10"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-ADAPTIVE-BALANCED-DILATION-NULL-MODE",
+        "premises": [
+          "PIS-THREE-CELL-EXACT-ADAPTIVE-CORRELATION-RESPONSE",
+          "PIS-THREE-CELL-MIXED-DILATION-MASS-RESOLVENT",
+          "PIS-THREE-CELL-CONNECTED-WINNER-INTERFACE-TOPOLOGY",
+          "PIS-THREE-CELL-TRANSLATION-DEGREE-EVERY-LABEL-UNBOUNDED",
+          "PIS-THREE-CELL-TRANSLATED-CONE-MAXIMIZER-RIGIDITY",
+          "PIS-THREE-CELL-FIRST-TIE-MIXED-VARIATION-AND-PATCH-CUTS"
+        ],
+        "conclusion": "PIS-THREE-CELL-ADAPTIVE-BALANCED-DILATION-NULL-MODE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_CONSTRAINED_ADAPTIVE_CALIBRATION.md",
+          "sha256": "aab56f98b42d8c1b0a3494eac02ff005c0aacca470970fd48bbec5b86636f62a",
+          "locator": "Balanced dilation and the interface kernel, CA11"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-ADAPTIVE-BALANCED-RADIAL-SHAPE-PROBE",
+        "premises": [
+          "PIS-THREE-CELL-ADAPTIVE-QUADRATIC-DEPARTURE-AT-NOISE-MAXIMIZER",
+          "PIS-THREE-CELL-MAXIMIZER-REGULAR-TRIPLE-STRUCTURE",
+          "PIS-THREE-CELL-MAXIMIZER-FULL-ACTIVE-RANK",
+          "PIS-THREE-CELL-CONVEX-OR-CONICAL-MAXIMIZER-RIGIDITY",
+          "PIS-THREE-CELL-ADAPTIVE-NORMAL-SATURATION"
+        ],
+        "conclusion": "PIS-THREE-CELL-ADAPTIVE-BALANCED-RADIAL-SHAPE-PROBE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_CONSTRAINED_ADAPTIVE_CALIBRATION.md",
+          "sha256": "aab56f98b42d8c1b0a3494eac02ff005c0aacca470970fd48bbec5b86636f62a",
+          "locator": "A balanced radial shape probe without connectedness, CA12"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-JOINT-HERMITE-PATCH-CONSTRAINT",
+        "premises": [
+          "PIS-THREE-CELL-FIRST-TIE-MIXED-VARIATION-AND-PATCH-CUTS",
+          "PIS-THREE-CELL-SYMMETRIC-OVERLAP-PAIR-REDUCTION",
+          "PIS-THREE-CELL-MAXIMIZER-REGULAR-TRIPLE-STRUCTURE"
+        ],
+        "conclusion": "PIS-THREE-CELL-JOINT-HERMITE-PATCH-CONSTRAINT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_CONSTRAINED_ADAPTIVE_CALIBRATION.md",
+          "sha256": "aab56f98b42d8c1b0a3494eac02ff005c0aacca470970fd48bbec5b86636f62a",
+          "locator": "Joint Hermite restrictions on ordinary ties, CA13 and the finite tail test"
+        }
       },
       {
         "id": "CRITICAL-VALUES-TO-FURTER-TWO-FACTOR-RIGIDITY",
@@ -550478,6 +551135,36 @@
         "assessment": "Internally reviewed written argument and scoped classical sieve applications."
       },
       {
+        "id": "ARITH-GENUS-THREE-HG21-INDEPENDENT-MARKED-LOCAL-SOLVABILITY-PROOF",
+        "premises": [
+          "ARITH-GENUS-THREE-CUBIC-MARKED-NORM-ETALE-CHART",
+          "ARITH-GENUS-THREE-SPLIT-SEMISTABLE-LOCAL-THREE-TORSION",
+          "ARITH-GENUS-THREE-SIMPLE-CRT-ELEMENTARY-THREE-TORSION-FAMILY"
+        ],
+        "conclusion": "ARITH-GENUS-THREE-HG21-INDEPENDENT-MARKED-LOCAL-SOLVABILITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GENUS_THREE_HG21_LOCAL_MARKED_SOLVABILITY.md",
+          "sha256": "89eda8bf0f3447ab85ed2438ee8d92fac0970747d456caaffb7d3dedd39984e8",
+          "locator": "HG22: Hensel bounds, exact vertical independence, good-prime rows and Hermite recovery"
+        }
+      },
+      {
+        "id": "HG22-TO-HG21-PRESCRIBED-MARKED-LOCAL-SOLVABILITY",
+        "premises": [
+          "ARITH-GENUS-THREE-HG21-INDEPENDENT-MARKED-LOCAL-SOLVABILITY"
+        ],
+        "conclusion": "GAP-ARITH-GENUS-THREE-HG21-MARKED-LOCAL-SOLVABILITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GENUS_THREE_HG21_LOCAL_MARKED_SOLVABILITY.md",
+          "sha256": "89eda8bf0f3447ab85ed2438ee8d92fac0970747d456caaffb7d3dedd39984e8",
+          "locator": "Theorem HG22 assertion1"
+        }
+      },
+      {
         "id": "ARITH-HL-GAUSSIAN-TRIPLE-CONDITIONAL-ASYMPTOTIC-PROOF",
         "conclusion": "ARITH-HL-GAUSSIAN-TRIPLE-CONDITIONAL-ASYMPTOTIC",
         "premises": [
@@ -550680,6 +551367,117 @@
           "path": "plurality-stability/SHARP_CUT_HARDNESS_TRANSFERS.md",
           "sha256": "bce379d45d5637d8149cef3924b3642838120e82c079e51186b503a0183bc279",
           "locator": "Rank-constrained and quantum MAX-CUT, Hwang et al. Theorems 8.2 and 9.1"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-NEGATIVE-TAYLOR-COEFFICIENTWISE-RESERVE",
+        "premises": [
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-29-50",
+          "PIS-THREE-CELL-SHARP-ARC-QUARTIC-AND-FIRST-MOMENT-DEFICIT"
+        ],
+        "conclusion": "PIS-THREE-CELL-NEGATIVE-TAYLOR-COEFFICIENTWISE-RESERVE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md",
+          "sha256": "aba080eefb8eaa6a6c059a32ead67770c4b964a5fae0b62084b01ee6738d5018",
+          "locator": "Two separate remainders, JR1–JR2"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-EXACT-JOINT-RADIAL-MOMENT-DUAL",
+        "premises": [
+          "EXT-AUMANN-COMPACT-CONVEX-SET-INTEGRAL",
+          "PIS-THREE-CELL-QUADRATIC-DUAL-FOR-CENTRAL-MASS"
+        ],
+        "conclusion": "PIS-THREE-CELL-EXACT-JOINT-RADIAL-MOMENT-DUAL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md",
+          "sha256": "aba080eefb8eaa6a6c059a32ead67770c4b964a5fae0b62084b01ee6738d5018",
+          "locator": "Exact finite joint feasibility, JR6–JR7 and JR9"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-EXACT-ALIGNED-FINITE-RADIAL-HIERARCHY",
+        "premises": [
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-29-50",
+          "PIS-THREE-CELL-EXACT-JOINT-RADIAL-MOMENT-DUAL"
+        ],
+        "conclusion": "PIS-THREE-CELL-EXACT-ALIGNED-FINITE-RADIAL-HIERARCHY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md",
+          "sha256": "aba080eefb8eaa6a6c059a32ead67770c4b964a5fae0b62084b01ee6738d5018",
+          "locator": "Exact finite joint feasibility, JR8; Relative radial truncation error, JR11; Finite radial programs with at most two extra atoms"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-FIRST-TILT-QUARTIC-OBSTRUCTION-AT-THREE-QUARTERS",
+        "premises": [
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-29-50",
+          "PIS-THREE-CELL-SHARP-ARC-QUARTIC-AND-FIRST-MOMENT-DEFICIT",
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-69-100",
+          "PIS-THREE-CELL-NEGATIVE-TAYLOR-COEFFICIENTWISE-RESERVE",
+          "SRC-PIS-THREE-CELL-FIRST-TILT-QUARTIC-OBSTRUCTION-AT-THREE-QUARTERS"
+        ],
+        "conclusion": "PIS-THREE-CELL-FIRST-TILT-QUARTIC-OBSTRUCTION-AT-THREE-QUARTERS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md",
+          "sha256": "aba080eefb8eaa6a6c059a32ead67770c4b964a5fae0b62084b01ee6738d5018",
+          "locator": "The first-tilt obstruction, JR3"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-MULTI-TILT-RADIAL-COMPARISON-AT-THREE-QUARTERS",
+        "premises": [
+          "PIS-THREE-CELL-NEGATIVE-TAYLOR-COEFFICIENTWISE-RESERVE",
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-69-100",
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-29-50",
+          "PIS-THREE-CELL-CIRCULAR-BALANCE-RIGIDITY",
+          "SRC-PIS-THREE-CELL-MULTI-TILT-RADIAL-COMPARISON-AT-THREE-QUARTERS"
+        ],
+        "conclusion": "PIS-THREE-CELL-MULTI-TILT-RADIAL-COMPARISON-AT-THREE-QUARTERS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md",
+          "sha256": "aba080eefb8eaa6a6c059a32ead67770c4b964a5fae0b62084b01ee6738d5018",
+          "locator": "Directed comparison for restricted masses, JR4–JR5"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-RADIAL-MASS-NEIGHBORHOOD-AT-THREE-QUARTERS",
+        "premises": [
+          "PIS-THREE-CELL-MULTI-TILT-RADIAL-COMPARISON-AT-THREE-QUARTERS",
+          "PIS-THREE-CELL-NEGATIVE-TAYLOR-COEFFICIENTWISE-RESERVE",
+          "PIS-THREE-CELL-CIRCULAR-BALANCE-RIGIDITY"
+        ],
+        "conclusion": "PIS-THREE-CELL-RADIAL-MASS-NEIGHBORHOOD-AT-THREE-QUARTERS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md",
+          "sha256": "aba080eefb8eaa6a6c059a32ead67770c4b964a5fae0b62084b01ee6738d5018",
+          "locator": "A neighborhood in radial mass distance"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-ALMOST-PURE-RADIAL-PROFILE-EXCLUSION-AT-THREE-QUARTERS",
+        "premises": [
+          "PIS-THREE-CELL-CIRCULAR-BALANCE-COMPARISON"
+        ],
+        "conclusion": "PIS-THREE-CELL-ALMOST-PURE-RADIAL-PROFILE-EXCLUSION-AT-THREE-QUARTERS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md",
+          "sha256": "aba080eefb8eaa6a6c059a32ead67770c4b964a5fae0b62084b01ee6738d5018",
+          "locator": "A strict comparison near pure radial profiles, JR10"
         }
       }
     ],
@@ -636597,6 +637395,15 @@
               "nodes": [
                 "PIS-ALL-CELL-ADAPTIVE-NORMAL-SATURATION-AT-MAXIMIZERS"
               ]
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_CONSTRAINED_ADAPTIVE_CALIBRATION.md",
+              "locator": "Planar setting and the stability optimum, Theorem 1.9",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-HEILMAN-TARTER-MAXIMIZER-DIMENSION-REDUCTION",
+                "PIS-THREE-CELL-CONSTRAINED-ADAPTIVE-VALUE-SECANT"
+              ]
             }
           ]
         },
@@ -637182,6 +637989,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-GENUS-THREE-CUBIC-MARKED-NORM-ETALE-CHART"
+              ]
+            },
+            {
+              "path": "arithmetic/GENUS_THREE_HG21_LOCAL_MARKED_SOLVABILITY.md",
+              "locator": "Sources: Proposition2 pole-space comparison; HG22 verifies its own specific local rows",
+              "role": "context",
+              "nodes": [
+                "ARITH-GENUS-THREE-HG21-INDEPENDENT-MARKED-LOCAL-SOLVABILITY"
               ]
             }
           ]
@@ -642758,6 +643573,50 @@
           "resource_type": "paper",
           "title_status": "source_title",
           "verification_basis": "The actual published abstract states the 0.793733 approximation guarantee for MAX E2LIN3."
+        },
+        {
+          "id": "EXT-PAPER-AUMANN-1965-SET-VALUED-INTEGRALS",
+          "title": "Integrals of Set-Valued Functions",
+          "citation": "Robert J. Aumann, Integrals of Set-Valued Functions, Journal of Mathematical Analysis and Applications 12 (1965), 1–12.",
+          "identifiers": {
+            "doi": "10.1016/0022-247X(65)90049-1"
+          },
+          "urls": [
+            "https://doi.org/10.1016/0022-247X(65)90049-1",
+            "https://econweb.ucsd.edu/~rstarr/201/Aumann%20Journal%20of%20Mathematical%20Analysis%20and%20Applications%201965.pdf"
+          ],
+          "local_sources": [
+            {
+              "path": "plurality-stability/sources/aumann-1965-integrals-of-set-valued-functions.pdf",
+              "sha256": "8fd9bb2fc51cb6f151bfd03b89cc69c8b5433609c998c5616aad303792dd2f5b",
+              "locator": "Theorems 1 and 4 and Proposition 2.1, pp. 2–3"
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "citation_aliases": [],
+          "verification_basis": "Primary PDF, Theorems 1 and 4 and Proposition 2.1",
+          "retained_review_scope": "Compactness and convexity of the integral and measurable selection on nonempty analytic graphs.",
+          "uses": [
+            {
+              "path": "plurality-stability/sources/aumann-1965-integrals-of-set-valued-functions.pdf",
+              "locator": "Theorems 1 and 4 and Proposition 2.1, pp. 2–3",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-AUMANN-COMPACT-CONVEX-SET-INTEGRAL"
+              ]
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md",
+              "locator": "Exact finite joint feasibility, JR6–JR7",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-AUMANN-COMPACT-CONVEX-SET-INTEGRAL",
+                "PIS-THREE-CELL-EXACT-JOINT-RADIAL-MOMENT-DUAL"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -651394,7 +652253,7 @@
           ],
           "application": "Combine the HG20 exact local torsion criterion with fixed13/17 reductions and HG18 Hermite charts. Reduce a narrow additional-point route to a rankzero genus-one curve.",
           "novelty_limit": "The explicit CRT coefficient region and narrow obstruction are proved. The norm, Hensel and finite-field simplicity mechanisms are classical; no r=3 specialization or new general simplicity criterion is asserted.",
-          "remaining_obligation": "Find an actual independent three-marked rational point; marked local chart solvability, external review, independent replay and historical priority remain unresolved.",
+          "remaining_obligation": "Find an independent three-marked GLOBAL rational point. HG22 separately resolves the three prescribed marked local conditions on an explicit refined5^46 region. External review, independent replay and historical priority remain unresolved.",
           "inspection_scope": "The exact LYW Mestre formula and Howe-Zhu sufficient all-Frobenius-powers statement were inspected; the new equations and local hypotheses are checked directly.",
           "references": [
             {
@@ -651411,7 +652270,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/GENUS_THREE_CUBIC_GLOBAL_INTERSECTION.md",
-              "sha256": "e77e92654c19a2c24f027bd3a848da7e25650bf3f5c4e5e5171495837d2d6c0e",
+              "sha256": "588d6079086bef9038b0679185bf6e9facab7279f9378fc243fb6ca581357530",
               "locator": "HG21a-HG21b written proofs and exact remaining equations"
             }
           ]
@@ -651446,6 +652305,32 @@
               "path": "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md",
               "sha256": "c52d5c09f8c9e424f316c683a3944835b25c8a88892d31ab055a082fb323b3cd",
               "locator": "Sections 2–4: matched hypotheses, bounds and proof"
+            }
+          ]
+        },
+        {
+          "id": "ANTECEDENT-ARITH-HG22-PRESCRIBED-MARKED-LOCAL-CERTIFICATES",
+          "title": "HG22 completes a specific local chart problem using classical methods",
+          "relation": "classical_method",
+          "nodes": [
+            "ARITH-GENUS-THREE-HG21-INDEPENDENT-MARKED-LOCAL-SOLVABILITY"
+          ],
+          "application": "Realize independent local3torsion in normalized cubic-q HG21 charts at5,13,17, using quantitative Hensel lifting and a principal-divisor vertical valuation test.",
+          "novelty_limit": "Hensel, norm-divisor and graph-intersection mechanisms are classical; HG22 supplies exact witnesses and a uniform refined coefficient region. No global rational construction or historical-priority claim.",
+          "remaining_obligation": "Global marked nonemptiness, possible other local constraints, independent external replay and external review remain open.",
+          "inspection_scope": "Actual Lupoian Proposition2 was inspected. Its general completeness is not imported overQp; each row, normalization, coprimality and independence condition is certified directly. HG20 supplies the explicit regular model.",
+          "references": [
+            {
+              "paper_id": "REF-ARITH-LUPOIAN-GENUS-THREE-THREE-TORSION-2210.02225V4",
+              "locator": "Proposition2 and proof, pp4-6",
+              "statement": "The characteristic-zero even-octic pole-space construction gives cubic norm equations. HG22 uses this as context and proves its own local normalized examples."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/GENUS_THREE_HG21_LOCAL_MARKED_SOLVABILITY.md",
+              "sha256": "89eda8bf0f3447ab85ed2438ee8d92fac0970747d456caaffb7d3dedd39984e8",
+              "locator": "Theorem HG22 and complete local proof"
             }
           ]
         }
@@ -863339,7 +864224,7 @@
         },
         {
           "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
-          "sha256": "5aed1d8c1eb8b31b557f6fa199a7db4b0eddac9e9e27544718c867f57a0e3264",
+          "sha256": "586affe8299af699482610e4f891a800d54e2349bd9500baf7208959e9115d02",
           "role": "proof",
           "claims": [
             "ARITH-GENUS-THREE-MARKED-NORM-SMOOTH-DEFORMATIONS",
@@ -863365,7 +864250,8 @@
             "ARITH-GENUS-THREE-COMPLETE-THREE-TORSION-FIELD",
             "ARITH-GENUS-THREE-SPLIT-SEMISTABLE-LOCAL-THREE-TORSION",
             "ARITH-GENUS-THREE-SIMPLE-CRT-ELEMENTARY-THREE-TORSION-FAMILY",
-            "ARITH-GENUS-THREE-CIRCLE-MESTRE-INFINITY-OBSTRUCTION"
+            "ARITH-GENUS-THREE-CIRCLE-MESTRE-INFINITY-OBSTRUCTION",
+            "ARITH-GENUS-THREE-HG21-INDEPENDENT-MARKED-LOCAL-SOLVABILITY"
           ],
           "gaps": [
             "GAP-ARITH-GENUS-THREE-SIMPLE-EXACT-THREE-TORSION",
@@ -863378,7 +864264,7 @@
             {
               "locator": "Proposition HG7.** At the three displayed rows, the coefficient",
               "kind": "proposition",
-              "line": 136,
+              "line": 147,
               "title": "Proposition HG7.** At the three displayed rows, the coefficient",
               "nodes": [
                 "ARITH-GENUS-THREE-MARKED-NORM-SMOOTH-DEFORMATIONS"
@@ -863388,7 +864274,7 @@
             {
               "locator": "Theorem HG8.** For every \\(R\\in\\mathbb Q^\\times\\), let",
               "kind": "theorem",
-              "line": 245,
+              "line": 256,
               "title": "Theorem HG8.** For every \\(R\\in\\mathbb Q^\\times\\), let",
               "nodes": [
                 "ARITH-GENUS-THREE-MORDELL-COVER-UNBOUNDED-THREE-SHA"
@@ -863398,7 +864284,7 @@
             {
               "locator": "Proposition HG9.** Let \\(A/\\mathbb Q\\) be isogenous over",
               "kind": "proposition",
-              "line": 332,
+              "line": 343,
               "title": "Proposition HG9.** Let \\(A/\\mathbb Q\\) be isogenous over",
               "nodes": [
                 "ARITH-GENUS-THREE-HLP-ISOGENY-ODD-TORSION-OBSTRUCTION"
@@ -863408,7 +864294,7 @@
             {
               "locator": "Proposition HG10.** The normalization of (11) is the elliptic",
               "kind": "proposition",
-              "line": 394,
+              "line": 405,
               "title": "Proposition HG10.** The normalization of (11) is the elliptic",
               "nodes": [
                 "ARITH-GENUS-THREE-HLP-REPEATED-FACTOR-CLASSIFICATION"
@@ -863418,7 +864304,7 @@
             {
               "locator": "Theorem HG11.** For every integer \\(a\\equiv-9\\pmod{185}\\),",
               "kind": "theorem",
-              "line": 501,
+              "line": 512,
               "title": "Theorem HG11.** For every integer \\(a\\equiv-9\\pmod{185}\\),",
               "nodes": [
                 "ARITH-GENUS-THREE-TWO-NORM-SIMPLE-WEIERSTRASS-FAMILY"
@@ -863428,7 +864314,7 @@
             {
               "locator": "Proposition HG12.** Put",
               "kind": "proposition",
-              "line": 612,
+              "line": 623,
               "title": "Proposition HG12.** Put",
               "nodes": [
                 "ARITH-GENUS-THREE-TWO-NORM-SIMULTANEOUS-VIRTUALITY"
@@ -883913,7 +884799,7 @@
         },
         {
           "path": "arithmetic/GENUS_THREE_CUBIC_GLOBAL_INTERSECTION.md",
-          "sha256": "e77e92654c19a2c24f027bd3a848da7e25650bf3f5c4e5e5171495837d2d6c0e",
+          "sha256": "588d6079086bef9038b0679185bf6e9facab7279f9378fc243fb6ca581357530",
           "role": "proof",
           "claims": [
             "ARITH-GENUS-THREE-SIMPLE-CRT-ELEMENTARY-THREE-TORSION-FAMILY",
@@ -883923,7 +884809,8 @@
             "ARITH-GENUS-THREE-CUBIC-MARKED-NORM-ETALE-CHART",
             "ARITH-GENUS-THREE-SPLIT-SEMISTABLE-LOCAL-THREE-TORSION",
             "EXT-ARITH-MULLER-REITSMA-GOOD-REDUCTION-TORSION-BOUND",
-            "EXT-ARITH-HOWE-ZHU-FROBENIUS-POWER-SIMPLICITY"
+            "EXT-ARITH-HOWE-ZHU-FROBENIUS-POWER-SIMPLICITY",
+            "ARITH-GENUS-THREE-HG21-INDEPENDENT-MARKED-LOCAL-SOLVABILITY"
           ],
           "gaps": [
             "GAP-ARITH-GENUS-THREE-CRT-MARKED-INTERSECTION",
@@ -883933,7 +884820,7 @@
             {
               "locator": "Proposition HG21a.** In the above distinct-constant circle chart,",
               "kind": "proposition",
-              "line": 49,
+              "line": 54,
               "title": "Proposition HG21a.** In the above distinct-constant circle chart,",
               "nodes": [
                 "ARITH-GENUS-THREE-CIRCLE-MESTRE-INFINITY-OBSTRUCTION"
@@ -883943,7 +884830,7 @@
             {
               "locator": "Proposition HG21b.** Every curve \\(C_z:y^2=f_z(x)\\) is smooth of",
               "kind": "proposition",
-              "line": 135,
+              "line": 140,
               "title": "Proposition HG21b.** Every curve \\(C_z:y^2=f_z(x)\\) is smooth of",
               "nodes": [
                 "ARITH-GENUS-THREE-SIMPLE-CRT-ELEMENTARY-THREE-TORSION-FAMILY"
@@ -884239,7 +885126,7 @@
         },
         {
           "path": "arithmetic/GENUS_THREE_CUBIC_GLOBAL_INTERSECTION_REVIEW.md",
-          "sha256": "677ecade9f435041bce9a219723d39ee6de7d722aab22b7b18b04397dc59e03f",
+          "sha256": "2c1ecb99587ffb2d46b58bd6d3b66dfda901fe2d3922846c80f756f681034362",
           "role": "documentation",
           "claims": [],
           "dependencies": [
@@ -884340,6 +885227,95 @@
           ],
           "role": "proof",
           "explanation": "Fixed-shift local model, actual sparse upper bound, mixed dense comparison, and periodic Gaussian cubic reduction."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_CONSTRAINED_ADAPTIVE_CALIBRATION.md",
+          "sha256": "aab56f98b42d8c1b0a3494eac02ff005c0aacca470970fd48bbec5b86636f62a",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-LOCAL-PENALIZED-ADAPTIVE-CALIBRATION",
+            "PIS-THREE-CELL-EXACT-ADAPTIVE-CORRELATION-RESPONSE",
+            "PIS-THREE-CELL-ISOLATED-ADAPTIVE-NORMAL-SATURATION",
+            "PIS-THREE-CELL-CONSTRAINED-ADAPTIVE-VALUE-SECANT",
+            "PIS-THREE-CELL-ADAPTIVE-BALANCED-DILATION-NULL-MODE",
+            "PIS-THREE-CELL-ADAPTIVE-BALANCED-RADIAL-SHAPE-PROBE",
+            "PIS-THREE-CELL-JOINT-HERMITE-PATCH-CONSTRAINT"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-DIMENSION-FREE-MEASURABLE-LOCAL-GROWTH",
+            "PIS-THREE-CELL-RELATIVE-HOLOMORPHIC-DEFICIT",
+            "PIS-THREE-CELL-ADAPTIVE-NORMAL-SATURATION",
+            "PIS-THREE-CELL-ADAPTIVE-SURFACE-LOWER-SEMICONTINUITY",
+            "PIS-POSITIVE-CORRELATION-MAXIMIZER-COMPACTNESS",
+            "PIS-THREE-CELL-ADAPTIVE-UNIQUE-NORMAL-FRAME-AT-MAXIMIZER",
+            "PIS-THREE-CELL-MAXIMIZER-EXTRINSIC-GAP-AND-FLUX",
+            "PIS-THREE-CELL-CRITICAL-MEASURE-COMPACTNESS",
+            "PIS-THREE-CELL-GLOBAL-INTERFACE-LENGTH",
+            "PIS-THREE-CELL-MAXIMIZER-FULL-ACTIVE-RANK",
+            "PIS-THREE-CELL-TWO-PARALLEL-TAGS-OR-ONE-ADDITIONAL-STRAIGHT-ARC",
+            "PIS-THREE-CELL-MAXIMIZER-REGULAR-TRIPLE-STRUCTURE",
+            "PIS-THREE-CELL-EXACT-ADAPTIVE-CORRELATION-RESPONSE",
+            "PIS-THREE-CELL-JOINT-VOLUME-CORRELATION-DERIVATIVE-AT-TIES",
+            "PIS-THREE-CELL-ADAPTIVE-QUADRATIC-DEPARTURE-AT-NOISE-MAXIMIZER",
+            "PIS-THREE-CELL-ADAPTIVE-AND-NOISE-DOUBLE-STATIONARITY",
+            "PIS-THREE-CELL-MIXED-DILATION-MASS-RESOLVENT",
+            "PIS-THREE-CELL-CONNECTED-WINNER-INTERFACE-TOPOLOGY",
+            "PIS-THREE-CELL-TRANSLATION-DEGREE-EVERY-LABEL-UNBOUNDED",
+            "PIS-THREE-CELL-TRANSLATED-CONE-MAXIMIZER-RIGIDITY",
+            "PIS-THREE-CELL-FIRST-TIE-MIXED-VARIATION-AND-PATCH-CUTS",
+            "PIS-THREE-CELL-CONVEX-OR-CONICAL-MAXIMIZER-RIGIDITY",
+            "PIS-THREE-CELL-SYMMETRIC-OVERLAP-PAIR-REDUCTION"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-NONSIMPLEX-TIED-MAXIMIZER",
+            "GAP-PIS-THREE-CELL-CONSTRAINED-ADAPTIVE-SLOPE"
+          ],
+          "statements": [
+            {
+              "locator": "Local calibration and the global obstruction, CA1–CA2",
+              "nodes": [
+                "PIS-THREE-CELL-LOCAL-PENALIZED-ADAPTIVE-CALIBRATION"
+              ]
+            },
+            {
+              "locator": "Adaptive response to a change in correlation, CA3–CA6",
+              "nodes": [
+                "PIS-THREE-CELL-EXACT-ADAPTIVE-CORRELATION-RESPONSE"
+              ]
+            },
+            {
+              "locator": "Isolated saturation for a fixed nonsimplex maximizer, CA7",
+              "nodes": [
+                "PIS-THREE-CELL-ISOLATED-ADAPTIVE-NORMAL-SATURATION"
+              ]
+            },
+            {
+              "locator": "The constrained surface profile and its penalty, CA8–CA10",
+              "nodes": [
+                "PIS-THREE-CELL-CONSTRAINED-ADAPTIVE-VALUE-SECANT"
+              ]
+            },
+            {
+              "locator": "Balanced dilation and the interface kernel, CA11",
+              "nodes": [
+                "PIS-THREE-CELL-ADAPTIVE-BALANCED-DILATION-NULL-MODE"
+              ]
+            },
+            {
+              "locator": "A balanced radial shape probe without connectedness, CA12",
+              "nodes": [
+                "PIS-THREE-CELL-ADAPTIVE-BALANCED-RADIAL-SHAPE-PROBE"
+              ]
+            },
+            {
+              "locator": "Joint Hermite restrictions on ordinary ties, CA13 and the finite tail test",
+              "nodes": [
+                "PIS-THREE-CELL-JOINT-HERMITE-PATCH-CONSTRAINT"
+              ]
+            }
+          ],
+          "explanation": "Local calibration, exact adaptive response, constrained value profile, and necessary rigidity conditions for actual tied maximizers."
         },
         {
           "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
@@ -884474,6 +885450,71 @@
           "explanation": "Gaussian parity and quantitative cutoff tail, with a signed pair-distribution criterion for the consecutive triple lower bound."
         },
         {
+          "path": "arithmetic/GENUS_THREE_HG21_LOCAL_MARKED_SOLVABILITY.md",
+          "sha256": "89eda8bf0f3447ab85ed2438ee8d92fac0970747d456caaffb7d3dedd39984e8",
+          "role": "proof",
+          "claims": [
+            "ARITH-GENUS-THREE-HG21-INDEPENDENT-MARKED-LOCAL-SOLVABILITY"
+          ],
+          "dependencies": [
+            "ARITH-GENUS-THREE-CUBIC-MARKED-NORM-ETALE-CHART",
+            "ARITH-GENUS-THREE-SPLIT-SEMISTABLE-LOCAL-THREE-TORSION",
+            "ARITH-GENUS-THREE-SIMPLE-CRT-ELEMENTARY-THREE-TORSION-FAMILY"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-GENUS-THREE-HG21-LOCAL-MARKED-CERTIFICATES"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem HG22.** The following statements hold.",
+              "kind": "theorem",
+              "line": 30,
+              "title": "Theorem HG22.** The following statements hold.",
+              "nodes": [
+                "ARITH-GENUS-THREE-HG21-INDEPENDENT-MARKED-LOCAL-SOLVABILITY"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "HG22 prescribed local existence and uniform refined coefficient theorem, with nonunit Hensel and exact vertical independence proofs."
+        },
+        {
+          "path": "arithmetic/verify_genus_three_hg21_local_marked.py",
+          "sha256": "6dacbac2e0431df21ffc2bf3f63bfc4469d12ab60b49fa603bed1caef2069ea3",
+          "role": "evidence",
+          "claims": [
+            "ARITH-GENUS-THREE-HG21-INDEPENDENT-MARKED-LOCAL-SOLVABILITY"
+          ],
+          "dependencies": [
+            "ARITH-GENUS-THREE-CUBIC-MARKED-NORM-ETALE-CHART",
+            "ARITH-GENUS-THREE-SPLIT-SEMISTABLE-LOCAL-THREE-TORSION",
+            "ARITH-GENUS-THREE-SIMPLE-CRT-ELEMENTARY-THREE-TORSION-FAMILY"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-GENUS-THREE-HG21-LOCAL-MARKED-CERTIFICATES"
+          ],
+          "statements": [],
+          "explanation": "Exact QQ inverse-Jacobian bounds, integer series, Laurent Gauss valuations, regular-graph control, finite divisor spans and Weil pairings."
+        },
+        {
+          "path": "arithmetic/genus_three_hg21_local_marked_certificate.json",
+          "sha256": "c6fd38cabb4f1f7c513cc3773603c540df19192f3632b66a7ebe0dc1451a489b",
+          "role": "evidence",
+          "claims": [
+            "ARITH-GENUS-THREE-HG21-INDEPENDENT-MARKED-LOCAL-SOLVABILITY"
+          ],
+          "dependencies": [
+            "ARITH-GENUS-THREE-CUBIC-MARKED-NORM-ETALE-CHART",
+            "ARITH-GENUS-THREE-SPLIT-SEMISTABLE-LOCAL-THREE-TORSION",
+            "ARITH-GENUS-THREE-SIMPLE-CRT-ELEMENTARY-THREE-TORSION-FAMILY"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-GENUS-THREE-HG21-LOCAL-MARKED-CERTIFICATES"
+          ],
+          "statements": [],
+          "explanation": "Pinned exact certificate containing three integer Hensel centers and six good-prime norm rows; no approximation is a proof input."
+        },
+        {
           "path": "plurality-stability/SHARP_CUT_HARDNESS_TRANSFERS.md",
           "claims": [
             "EXT-UNIQUE-GAMES-UNWEIGHTED-BIPARTITE-TRANSLATIONS",
@@ -884551,6 +885592,164 @@
           "sha256": "c7e3852bf52e0c4507d36e9f8a7fcc37e7c2434f739d9257bfa93efee45b6143",
           "role": "imported-source",
           "explanation": "Unmodified upstream rational radial certificate at commit 6b720fe57bfe."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md",
+          "sha256": "aba080eefb8eaa6a6c059a32ead67770c4b964a5fae0b62084b01ee6738d5018",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-NEGATIVE-TAYLOR-COEFFICIENTWISE-RESERVE",
+            "PIS-THREE-CELL-EXACT-JOINT-RADIAL-MOMENT-DUAL",
+            "PIS-THREE-CELL-EXACT-ALIGNED-FINITE-RADIAL-HIERARCHY",
+            "PIS-THREE-CELL-FIRST-TILT-QUARTIC-OBSTRUCTION-AT-THREE-QUARTERS",
+            "PIS-THREE-CELL-MULTI-TILT-RADIAL-COMPARISON-AT-THREE-QUARTERS",
+            "PIS-THREE-CELL-RADIAL-MASS-NEIGHBORHOOD-AT-THREE-QUARTERS",
+            "PIS-THREE-CELL-ALMOST-PURE-RADIAL-PROFILE-EXCLUSION-AT-THREE-QUARTERS"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-29-50",
+            "PIS-THREE-CELL-SHARP-ARC-QUARTIC-AND-FIRST-MOMENT-DEFICIT",
+            "EXT-AUMANN-COMPACT-CONVEX-SET-INTEGRAL",
+            "PIS-THREE-CELL-QUADRATIC-DUAL-FOR-CENTRAL-MASS",
+            "PIS-THREE-CELL-EXACT-JOINT-RADIAL-MOMENT-DUAL",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-69-100",
+            "PIS-THREE-CELL-NEGATIVE-TAYLOR-COEFFICIENTWISE-RESERVE",
+            "SRC-PIS-THREE-CELL-FIRST-TILT-QUARTIC-OBSTRUCTION-AT-THREE-QUARTERS",
+            "PIS-THREE-CELL-CIRCULAR-BALANCE-RIGIDITY",
+            "SRC-PIS-THREE-CELL-MULTI-TILT-RADIAL-COMPARISON-AT-THREE-QUARTERS",
+            "PIS-THREE-CELL-MULTI-TILT-RADIAL-COMPARISON-AT-THREE-QUARTERS",
+            "PIS-THREE-CELL-CIRCULAR-BALANCE-COMPARISON"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-JOINT-RADIAL-COVER-AT-THREE-QUARTERS",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [
+            {
+              "locator": "Two separate remainders, JR1–JR2",
+              "nodes": [
+                "PIS-THREE-CELL-NEGATIVE-TAYLOR-COEFFICIENTWISE-RESERVE"
+              ]
+            },
+            {
+              "locator": "Exact finite joint feasibility, JR6–JR7 and JR9",
+              "nodes": [
+                "PIS-THREE-CELL-EXACT-JOINT-RADIAL-MOMENT-DUAL"
+              ]
+            },
+            {
+              "locator": "Exact finite joint feasibility, JR8; Relative radial truncation error, JR11; Finite radial programs with at most two extra atoms",
+              "nodes": [
+                "PIS-THREE-CELL-EXACT-ALIGNED-FINITE-RADIAL-HIERARCHY"
+              ]
+            },
+            {
+              "locator": "The first-tilt obstruction, JR3",
+              "nodes": [
+                "PIS-THREE-CELL-FIRST-TILT-QUARTIC-OBSTRUCTION-AT-THREE-QUARTERS"
+              ]
+            },
+            {
+              "locator": "Directed comparison for restricted masses, JR4–JR5",
+              "nodes": [
+                "PIS-THREE-CELL-MULTI-TILT-RADIAL-COMPARISON-AT-THREE-QUARTERS"
+              ]
+            },
+            {
+              "locator": "A neighborhood in radial mass distance",
+              "nodes": [
+                "PIS-THREE-CELL-RADIAL-MASS-NEIGHBORHOOD-AT-THREE-QUARTERS"
+              ]
+            },
+            {
+              "locator": "A strict comparison near pure radial profiles, JR10",
+              "nodes": [
+                "PIS-THREE-CELL-ALMOST-PURE-RADIAL-PROFILE-EXCLUSION-AT-THREE-QUARTERS"
+              ]
+            }
+          ],
+          "explanation": "Joint ordinary radial feasibility, both Taylor losses, and directed positive and negative tests at correlation 3/4."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_first_tilt_quartic_obstruction.py",
+          "sha256": "99b55a859c9ebcfc5f0169c9684a10ef750bfb3fe29c1e81fdff3fa8c053ef28",
+          "role": "evidence",
+          "claims": [
+            "SRC-PIS-THREE-CELL-FIRST-TILT-QUARTIC-OBSTRUCTION-AT-THREE-QUARTERS",
+            "PIS-THREE-CELL-FIRST-TILT-QUARTIC-OBSTRUCTION-AT-THREE-QUARTERS"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-JOINT-RADIAL-COVER-AT-THREE-QUARTERS",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [],
+          "explanation": "Directed checker or imported routine"
+        },
+        {
+          "path": "plurality-stability/three_cell_first_tilt_quartic_obstruction_verification.json",
+          "sha256": "188f8e34cbfba74350a802ae26e66efd7d5f685535ef7eb41b6fc90206c2c29a",
+          "role": "evidence",
+          "claims": [
+            "SRC-PIS-THREE-CELL-FIRST-TILT-QUARTIC-OBSTRUCTION-AT-THREE-QUARTERS",
+            "PIS-THREE-CELL-FIRST-TILT-QUARTIC-OBSTRUCTION-AT-THREE-QUARTERS"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-JOINT-RADIAL-COVER-AT-THREE-QUARTERS",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [],
+          "explanation": "Default replay at correlation 3/4"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_restricted_profile_rho75.py",
+          "sha256": "e88cbeab1ca7694d4a596d486562a0722fb12b3e0e8bcbf3ebfc4503aed6c91d",
+          "role": "evidence",
+          "claims": [
+            "SRC-PIS-THREE-CELL-MULTI-TILT-RADIAL-COMPARISON-AT-THREE-QUARTERS",
+            "PIS-THREE-CELL-MULTI-TILT-RADIAL-COMPARISON-AT-THREE-QUARTERS"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-JOINT-RADIAL-COVER-AT-THREE-QUARTERS",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [],
+          "explanation": "Directed checker or imported routine"
+        },
+        {
+          "path": "plurality-stability/three_cell_restricted_profile_rho75_verification.json",
+          "sha256": "596e820ef2c3468dc7892fe773df88ef8ec4e5529a985ea29a55c5b039fa6507",
+          "role": "evidence",
+          "claims": [
+            "SRC-PIS-THREE-CELL-MULTI-TILT-RADIAL-COMPARISON-AT-THREE-QUARTERS",
+            "PIS-THREE-CELL-MULTI-TILT-RADIAL-COMPARISON-AT-THREE-QUARTERS"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-JOINT-RADIAL-COVER-AT-THREE-QUARTERS",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [],
+          "explanation": "Default replay at correlation 3/4"
+        },
+        {
+          "path": "plurality-stability/sources/aumann-1965-integrals-of-set-valued-functions.pdf",
+          "sha256": "8fd9bb2fc51cb6f151bfd03b89cc69c8b5433609c998c5616aad303792dd2f5b",
+          "role": "imported-source",
+          "claims": [
+            "EXT-AUMANN-COMPACT-CONVEX-SET-INTEGRAL"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Retained primary text. Theorems 1 and 4 and Proposition 2.1 were inspected for convexity, compactness and measurable selection."
         }
       ]
     },

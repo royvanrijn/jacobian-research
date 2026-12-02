@@ -7,6 +7,11 @@ additional point in a rational Mestre chart, and constructs an explicit
 coefficient family in which geometric simplicity and every torsion upper
 bound required for that target already hold. Finding three independent
 rational marked norm classes in that family remains open.
+The [HG22 local certificates](GENUS_THREE_HG21_LOCAL_MARKED_SOLVABILITY.md)
+now establish independent, nondegenerate marked solutions at 5, 13 and 17.
+They also give a uniform marked statement on the explicit subfamily
+with the stronger congruence \(f\equiv F_*\pmod {5^{46}}\). A global
+rational marked solution is still required.
 
 The norm equations and their rational one-row coordinates are
 [HG18](GENUS_THREE_CUBIC_MARKED_NORMS.md). The local component-group and
@@ -238,13 +243,16 @@ an exact Jacobian calculation. Such a solution would have
 full torsion upper bound already supplied by HG21b.
 
 The coefficient family (5) has rational points and the specified local
-Jacobian torsion groups. The checker also exhibits finite three-torsion
-spans of size 27 at 13 and 17. These statements do **not** exhibit a
-simultaneous marked solution of (9) in the chosen HG18 monic charts over
-\(\mathbb Q_5\), \(\mathbb Q_{13}\), or \(\mathbb Q_{17}\). Marked local
-solvability and independence in those charts remain separate obligations;
-no local-to-global implication for (9) is asserted. Nor is rationality
-or genus zero/one asserted for a curve cut out of (9).
+Jacobian torsion groups. Its original checker exhibits finite
+three-torsion spans of size 27 at 13 and 17.
+[HG22](GENUS_THREE_HG21_LOCAL_MARKED_SOLVABILITY.md) supplies the additional
+marked solutions of (9), with independent isotropic classes and all
+chart conditions, over \(\mathbb Q_5,\mathbb Q_{13},\mathbb Q_{17}\).
+It also proves a uniform marked statement on a nonempty subfamily
+with modulus \(5^{46}\cdot13\cdot17\). Marked solvability at other places
+and a global rational marked point remain open. No local-to-global
+implication for (9), or rationality or genus zero/one for a curve cut
+out of (9), is asserted.
 
 ## Exact replay
 

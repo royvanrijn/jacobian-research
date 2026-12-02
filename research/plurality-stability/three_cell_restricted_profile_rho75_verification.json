@@ -1,0 +1,35 @@
+{
+  "status": "pass",
+  "rho": "3/4",
+  "profile_linf_cap": "11/40",
+  "normalized_gains": [
+    "2047/1000",
+    "769/1000",
+    "287/250",
+    "577/1000",
+    "167/250"
+  ],
+  "mode_order": 320,
+  "row_order": 96,
+  "panels": 512,
+  "inner_radius": 6,
+  "outer_row_constant": "9/250",
+  "precision_bits": 144,
+  "python": "3.12.3",
+  "python_flint": "0.9.0",
+  "finite_trial_rayleigh": "[1.9945 +/- 4.56e-5]",
+  "finite_trial_residual_squared": "[+/- 3.94e-10]",
+  "compressed_fourth_trace": "[1.031 +/- 3.42e-4]",
+  "second_eigenvalue_upper": 1.0078689681602642,
+  "finite_top_upper": 1.9944721530620297,
+  "infinite_trace_tail_upper": 0.00020365897203741972,
+  "full_top_upper": 1.9946758120340955,
+  "required_cap": "399/200",
+  "source_sha256": {
+    "check_three_cell_restricted_profile_rho75.py": "e88cbeab1ca7694d4a596d486562a0722fb12b3e0e8bcbf3ebfc4503aed6c91d",
+    "check_three_cell_global_scalar_through_half.py": "827b923ff66c2e976527b6489db79d3a1008db87d9ed8e4832f0595671e9f4cb",
+    "check_three_cell_sharp_positive_arc_envelope.py": "b7b6ade8ffab6192084713fc564bdba91f44ab65004ab71833da917646cfac72",
+    "sharper_hermite_radial_quadrature.py": "a204e1df228038d40476f5160e20b6dfa255cb390747603fac8a677b54daab6b",
+    "check_three_cell_sharp_undamped_extension.py": "c47d99d50e6ea35f258afeb57450641443043f858913b92321f3eb54fdf50951"
+  }
+}

@@ -529,6 +529,13 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Unrestricted balanced three-cell Gaussian simplex inequality through 339/500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CENTRAL_SHIFT_BOOTSTRAP.md) |
 | Balanced low-influence three-candidate Plurality Is Stablest through 339/500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CENTRAL_SHIFT_BOOTSTRAP.md) |
 | Unrestricted balanced three-cell Gaussian simplex inequality through 69/100 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONDITIONAL_CENTRAL_SHIFT_BOOTSTRAP.md) |
+| Coefficientwise negative Taylor reserve for circular masses | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md) |
+| Exact joint feasibility and constrained support for finitely many radial moments | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md) |
+| Finite radial hierarchy for the exact aligned-arc objective | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md) |
+| Exactly balanced obstruction to the first-tilt quartic test at correlation 3/4 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md) |
+| Five-tilt simplex comparison for restricted circular masses at correlation 3/4 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md) |
+| Strict simplex comparison near constant circular masses at correlation 3/4 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md) |
+| Explicit exclusion of nearly pure radial mass profiles at correlation 3/4 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_RADIAL_DUAL.md) |
 | Balanced low-influence three-candidate Plurality Is Stablest through 69/100 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONDITIONAL_CENTRAL_SHIFT_BOOTSTRAP.md) |
 | Dimension reduction and simultaneous domination for finite Gaussian noise profiles | Internal result | proved | [Source](../plurality-stability/GAUSSIAN_NOISE_PROFILE_DIMENSION_REDUCTION.md) |
 | Exact reduction for continuum Gaussian noise objectives of finite negative index | Internal result | proved | [Source](../plurality-stability/GAUSSIAN_NOISE_PROFILE_DIMENSION_REDUCTION.md) |
@@ -952,6 +959,13 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Actual three-cell noise maximizers have a unique adaptive normal Gram frame with a quadratic gap | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADAPTIVE_AT_NOISE_MAXIMIZERS.md) |
 | Adaptive energy and noise correlation derivative agree to first shape order at an actual maximizer | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADAPTIVE_AT_NOISE_MAXIMIZERS.md) |
 | Simultaneous adaptive stationarity at a noise maximizer forces the mixed dilation constraint | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADAPTIVE_AT_NOISE_MAXIMIZERS.md) |
+| A local penalized adaptive calibration and its exact tied-maximizer obstruction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONSTRAINED_ADAPTIVE_CALIBRATION.md) |
+| Exact quadratic adaptive response to correlation at a Gaussian noise maximizer | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONSTRAINED_ADAPTIVE_CALIBRATION.md) |
+| Normal saturation is isolated for a fixed nonsimplex maximizing partition | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONSTRAINED_ADAPTIVE_CALIBRATION.md) |
+| The constrained adaptive energy minimum is a value slope with a compensated secant approximation | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONSTRAINED_ADAPTIVE_CALIBRATION.md) |
+| Vanishing adaptive dilation response gives a nonrotational null speed at a connected higher-order tie | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONSTRAINED_ADAPTIVE_CALIBRATION.md) |
+| Balanced radial shape variations detect adaptive excess of every nonsimplex maximizer | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONSTRAINED_ADAPTIVE_CALIBRATION.md) |
+| A signed joint Hermite cut constraint for tied ordinary maximizers | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONSTRAINED_ADAPTIVE_CALIBRATION.md) |
 | A straight pair segment with a bounded spectator forces two exterior rays and disconnectedness | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BOUNDED_SPECTATOR_STRAIGHT_PAIR.md) |
 | A binary forward exterior confines wrong-side labels and fixes all straight pair walls | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BOUNDED_SPECTATOR_STRAIGHT_PAIR.md) |
 | Uniform local asymptotic binary agreement forces an exact centered exterior | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BOUNDED_SPECTATOR_STRAIGHT_PAIR.md) |
@@ -1051,7 +1065,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Local C1 sheet convergence excludes collapsed outward layers of connected maximizers | Internal result | proved | [Source](../plurality-stability/THREE_CELL_OUTWARD_LIMIT_TOPOLOGY.md) |
 | A radial obtuse outward limit with C1 sheet convergence forces a connected maximizer to be simplicial | Internal result | proved | [Source](../plurality-stability/THREE_CELL_OUTWARD_LIMIT_TOPOLOGY.md) |
 
-**Computed obligations:** 45 unresolved; 32 resolved within their exact scope.
+**Computed obligations:** 46 unresolved; 32 resolved within their exact scope.
 
 **Assessment update needed:** GAP-PIS-FULL-RANK-STATIONARY-STABILITY now has a resolved graph state. Read the computed states below when the authored assessment still uses open-problem wording.
 

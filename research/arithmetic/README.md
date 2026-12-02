@@ -2205,9 +2205,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Fixed Gaussian pair with dense multiplicative restrictions | Internal result | proved | [Source](FIXED_SHIFT_MULTIPLICATIVE_MODELS.md) |
 | Gaussian fixed-shift truncation near the square-root cutoff | Internal result | proved | [Source](GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md) |
 | Conditional natural-scale lower bound for the consecutive Gaussian triple | Internal result | proved | [Source](GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md) |
+| HG21 has independent marked local solutions at5,13,17 | Internal result | proved | [Source](GENUS_THREE_HG21_LOCAL_MARKED_SOLVABILITY.md) |
 | Consecutive Gaussian triple coefficient from near-full pair distribution | Internal result | proved | [Source](GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md) |
 
-**Computed obligations:** 238 unresolved; 39 resolved within their exact scope.
+**Computed obligations:** 239 unresolved; 40 resolved within their exact scope.
 
 
 Scope limits:
