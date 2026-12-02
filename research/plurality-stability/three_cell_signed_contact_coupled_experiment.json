@@ -606,5 +606,755 @@
         "probe_status": "survives"
       }
     }
+  },
+  "signed_transfer": {
+    "scope": "Floating-point screening. The exact mathematical cover is unchanged by these runs.",
+    "sources": {
+      "three_cell_signed_contact_coupled.py": "f5fe80175c523def47994d01843dffdec63ce3d8814b830b7d514d43880897cb",
+      "three_cell_signed_contact_transfer.py": "4eb2d9ce18b97c14c1a211413ce2b053c0525895c455236299c204ccf652ea9d"
+    },
+    "full_run": {
+      "scope": "floating-point screening only",
+      "input_sha256": "d44548f5055f770ba8cbec5f5cd955b06654aa14b47051a60ea11c65077f071d",
+      "total": 4267,
+      "tested": 4267,
+      "counts": {
+        "base": 640,
+        "unresolved": 321,
+        "survives": 3306
+      },
+      "bins": 4,
+      "degree": 12,
+      "probe": false,
+      "kernel": "local",
+      "kernel_slack": false,
+      "margin_range": [
+        -9.604591353801505e-10,
+        1.5014626479692015e-11
+      ],
+      "signed_transfer": true,
+      "signed_kernel_fit": true,
+      "explained_kernel_variance": 0.9933457928663102
+    },
+    "raw_full_run_sha256": "491d40cb7e0f9ed019705e95f0ea1256b428885ff2aabfc2360e0a1df27453e2",
+    "unsigned_comparison_source": {
+      "summary": {
+        "scope": "floating-point screening only",
+        "input_sha256": "a34c711f7dfb5518e0219bdecf0eb510e9aa82ce3ae9d28ac594287f74859595",
+        "total": 5643,
+        "tested": 5643,
+        "counts": {
+          "base": 1494,
+          "survives": 3924,
+          "unresolved": 225
+        },
+        "bins": 4,
+        "degree": 12,
+        "probe": false,
+        "kernel": "local",
+        "kernel_slack": false,
+        "margin_range": [
+          -9.152750910215388e-10,
+          -1.0815102108073944e-12
+        ],
+        "explained_kernel_variance": 0.9933457928663102
+      },
+      "raw_run_sha256": "64805bd076cd8ea111f0e676e30c6a95455422372893d0d9639f5df913102082"
+    },
+    "matched_on_spatial_frontier": [
+      {
+        "unsigned": "base",
+        "signed": "base",
+        "boxes": 101
+      },
+      {
+        "unsigned": "base",
+        "signed": "unresolved",
+        "boxes": 34
+      },
+      {
+        "unsigned": "survives",
+        "signed": "base",
+        "boxes": 379
+      },
+      {
+        "unsigned": "survives",
+        "signed": "survives",
+        "boxes": 3305
+      },
+      {
+        "unsigned": "survives",
+        "signed": "unresolved",
+        "boxes": 240
+      },
+      {
+        "unsigned": "unresolved",
+        "signed": "base",
+        "boxes": 160
+      },
+      {
+        "unsigned": "unresolved",
+        "signed": "survives",
+        "boxes": 1
+      },
+      {
+        "unsigned": "unresolved",
+        "signed": "unresolved",
+        "boxes": 47
+      }
+    ],
+    "matched_on_grouped_frontier": [
+      {
+        "unsigned": "base",
+        "signed": "base",
+        "boxes": 12
+      },
+      {
+        "unsigned": "base",
+        "signed": "unresolved",
+        "boxes": 11
+      },
+      {
+        "unsigned": "survives",
+        "signed": "base",
+        "boxes": 379
+      },
+      {
+        "unsigned": "survives",
+        "signed": "survives",
+        "boxes": 3305
+      },
+      {
+        "unsigned": "survives",
+        "signed": "unresolved",
+        "boxes": 240
+      },
+      {
+        "unsigned": "unresolved",
+        "signed": "base",
+        "boxes": 39
+      },
+      {
+        "unsigned": "unresolved",
+        "signed": "survives",
+        "boxes": 1
+      },
+      {
+        "unsigned": "unresolved",
+        "signed": "unresolved",
+        "boxes": 16
+      }
+    ],
+    "latest_directed_frontier_size": 4003,
+    "latest_directed_frontier_sha256": "27a5e3236f610e2641aac56a92e700aca4e6f41adc802455fbe6fa7470151d58",
+    "pilot": {
+      "scope": "floating-point screening only",
+      "input_sha256": "d44548f5055f770ba8cbec5f5cd955b06654aa14b47051a60ea11c65077f071d",
+      "total": 4267,
+      "tested": 80,
+      "counts": {
+        "base": 10,
+        "survives": 62,
+        "unresolved": 8
+      },
+      "bins": 4,
+      "degree": 12,
+      "probe": false,
+      "kernel": "local",
+      "kernel_slack": false,
+      "margin_range": [
+        -4.166715528857013e-10,
+        -4.737272445256767e-12
+      ],
+      "signed_transfer": true,
+      "explained_kernel_variance": 0.9933457928663102,
+      "baseline_kernel": "local",
+      "baseline": {
+        "base": 2,
+        "survives": 75,
+        "unresolved": 3
+      },
+      "linked_only": 6
+    },
+    "pilot_approximate_dual_targets": [
+      {
+        "path": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "result": [
+          "base",
+          0.0,
+          29
+        ],
+        "screen": [
+          -4.657404371259059e-06,
+          3.25004563303307e-14,
+          4.657404306258146e-06
+        ]
+      },
+      {
+        "path": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "result": [
+          "base",
+          0.0,
+          29
+        ],
+        "screen": [
+          -5.452724023381587e-06,
+          4.8375453985258597e-14,
+          5.45272392663068e-06
+        ]
+      },
+      {
+        "path": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "result": [
+          "base",
+          0.0,
+          27
+        ],
+        "screen": [
+          -4.323917748561695e-06,
+          6.418725839479717e-14,
+          4.323917620187178e-06
+        ]
+      },
+      {
+        "path": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "result": [
+          "base",
+          0.0,
+          28
+        ],
+        "screen": [
+          -3.1439914071002342e-06,
+          9.159020232464978e-15,
+          3.143991388782194e-06
+        ]
+      },
+      {
+        "path": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "result": [
+          "base",
+          0.0,
+          25
+        ],
+        "screen": [
+          -7.4629114997174645e-06,
+          6.081283245285694e-14,
+          7.4629113780917994e-06
+        ]
+      },
+      {
+        "path": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "result": [
+          "base",
+          0.0,
+          31
+        ],
+        "screen": [
+          -2.49040975589844e-06,
+          1.2781738201066707e-14,
+          2.4904097303349637e-06
+        ]
+      }
+    ],
+    "reproduction_flags": [
+      "--bins",
+      "4",
+      "--degree",
+      "12",
+      "--kernel",
+      "local",
+      "--signed-transfer",
+      "--signed-kernel-fit"
+    ]
   }
 }

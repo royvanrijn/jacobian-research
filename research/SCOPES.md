@@ -7836,6 +7836,48 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Complete parent-cover replay and directed check of 1376 distinct exclusions. The eight original coarse targets also passed a separate internal replay. The retained artifact includes shared dyadic whitening matrices.
 
+### PIS-THREE-CELL-SIGNED-CONTACT-SPATIAL-GROUPED-PARTIAL-COVER
+
+[Exact quadratic reuse of spatial rays excludes 264 additional right-contact boxes](plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md)
+
+**Exact scope:** At r=3/4, 64 shared proof groups remove 264 of the 4267 remaining D3 representative moment boxes for ordinary balanced planar right contacts. Exact quadratic maxima give 238 exclusions and validated enclosing-box containment gives 26. The additional original ambient fraction is 87/524288. The point frontier retains 4003 representative boxes with ambient fraction 763/262144.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Grouped replay and the global continuation driver verify the same 264 distinct additional exclusions. The point cover is incomplete.
+
+### PIS-THREE-CELL-SIGNED-CONTACT-FROZEN-SPATIAL-BAND
+
+[Frozen-rate cone rays exclude 77 right-contact boxes on a correlation band](plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md)
+
+**Exact scope:** For every r in [749/1000,751/1000], no ordinary balanced planar right-contact maximizer has moment coordinates in the 77 fixed boxes listed in the band manifest. The certification reuses exact cone rays at 3/4. The inherited moment cover has its original pointwise scope.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** All 77 charged bounds are strictly negative on the entire band. The two endpoints are evaluated with Arb and the affine remainder areas are exact.
+
+### PIS-THREE-CELL-SIGNED-CONTACT-SPATIAL-TRANSFER-RELAXATION
+
+[Signed transfer spectra and residuals share the same spatial assignment](plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md)
+
+**Exact scope:** The absolute and signed transfer spectra and shared kernel assignments obey the conic necessary conditions in the signed model. In the 4x4 floating-point screening at r=3/4, 430 of the 4003 latest directed frontier boxes are flagged infeasible, of which 379 were numerically feasible in the matched unsigned model.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Reference-score regression and whitening are numerical. The signed solves give screening targets for directed bounds.
+
 ### PIS-THREE-CELL-SIGNED-NORMAL-STRIP-SUPPORT-BOUND
 
 [A directed normal-strip price bound on the signed-regret scale](plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md)
@@ -18269,7 +18311,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 - **GAP-PIS-LARGE-ALPHABET-FULL-NEGATIVE-VOTING** (mathematical; proved / discharged): For every k>=ceil(exp(3000)), d>=k-1 and -1/(k-1)<=rho<0, the central regular simplex uniquely minimizes actual same-partition Gaussian noise stability among all measurable fractional k-label assignments with free masses, up to orthogonal maps, labels and null sets.
 - **GAP-PIS-FOUR-FIVE-CELL-FINITE-REFLECTION-COMPARISON** (mathematical; open): Establish FR4 on a compact positive band reaching a remaining four- or five-cell global comparison, or prove an independent bound placing all true maximizers below the spanning-tree reflection threshold. FR2–FR3 reduce the former question to a finite balanced moment body. The copy and cross-interface tests supply necessary constraints, and the strict stationary radial example rules out an argument using only first variation and fixed-orbit flips. Raw FR4 is verified on [2^-8771,2^-8770] for four cells. The anisotropic tetrahedral cone defeats the padded comparison at degrees 1 through 3 on [1/2,1), even with the first-moment guard.
 - **GAP-PIS-THREE-CELL-JOINT-RADIAL-COVER-AT-THREE-QUARTERS** (mathematical; open): Cover all balanced measurable radial profiles outside the proved constant-profile region and the purity cuts E<=73/500 or M<=11/50 at correlation 3/4. The first-tilt quartic and CC5 test fails on an exact feasible profile. The exact aligned objective and coupled multipliers retain both Taylor remainders and yield finite upper programs. Uniform negativity on all the remaining profiles is unresolved.
-- **GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY** (mathematical; open): Cover ordinary balanced planar right-contact candidates away from the simplex orbit. The signed degree-two test at rho=3/4 has a directed local gap, and an actual right contact through 3/4 must have E and M greater than 61/200. Exact transport moment constraints are available. The far degree-two or multi-cutoff comparison remains unresolved. Exact disagreement and shared lower and upper anchor budgets reduce the scalar spectrum constraints to a common integer-interpolated mean window. Actual spatial realizability and global exclusion remain open. At 3/4 a directed executable moment cover excludes 68 boxes and retains 888 unresolved frontier boxes in its first recorded run. The signed local argument now applies on the explicit aligned-regret radius 2^-362. The adaptive search and cached support replay certify four shallow priced exclusions with exact ambient volume 1/16. The retained root cover has 665 excluded and 799 unresolved boxes. The improved explicit local radius is 1/6400000000 in aligned first-moment regret. A factored centroid and conditional covariance replay now excludes 1040558279/1073741824 of the original ambient moment box and retains a nonempty frontier. Linked score integration and normal-strip bounds control the kernel correction at the signed-regret scale for small head perturbations. Sharp projected moment bounds now raise the exact ambient exclusion to 523891775/536870912; the D3 representative frontier has 5643 boxes. An open set in that frontier is realizable by balanced partitions, so the remaining exclusion needs contact-specific information. Shifted shared winner-energy, pair residual, and joint transport tests were implemented and screened on all 5643 symmetry-reduced boxes at r=3/4. The range scan and targeted refinement produce zero positive stationarity margins; the certified frontier is unchanged. Degreewise Hermite coupling is implemented and adds no LP exclusion. The spatial Mehler SOCP at 6x6 flags 1061 boxes numerically, 942 of which pass the no-link control. Directed spatial certificates and closure of the frontier remain open. Local quadratic Mehler regression raises the numerical 4x4 flags to 1494. Directed spatial cone replay excludes 1376 of the 5643 representative boxes, with a retained 4267-box frontier at r=3/4.
+- **GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY** (mathematical; open): Cover ordinary balanced planar right-contact candidates away from the simplex orbit. The signed degree-two test at rho=3/4 has a directed local gap, and an actual right contact through 3/4 must have E and M greater than 61/200. Exact transport moment constraints are available. The far degree-two or multi-cutoff comparison remains unresolved. Exact disagreement and shared lower and upper anchor budgets reduce the scalar spectrum constraints to a common integer-interpolated mean window. Actual spatial realizability and global exclusion remain open. At 3/4 a directed executable moment cover excludes 68 boxes and retains 888 unresolved frontier boxes in its first recorded run. The signed local argument now applies on the explicit aligned-regret radius 2^-362. The adaptive search and cached support replay certify four shallow priced exclusions with exact ambient volume 1/16. The retained root cover has 665 excluded and 799 unresolved boxes. The improved explicit local radius is 1/6400000000 in aligned first-moment regret. A factored centroid and conditional covariance replay now excludes 1040558279/1073741824 of the original ambient moment box and retains a nonempty frontier. Linked score integration and normal-strip bounds control the kernel correction at the signed-regret scale for small head perturbations. Sharp projected moment bounds now raise the exact ambient exclusion to 523891775/536870912; the D3 representative frontier has 5643 boxes. An open set in that frontier is realizable by balanced partitions, so the remaining exclusion needs contact-specific information. Shifted shared winner-energy, pair residual, and joint transport tests were implemented and screened on all 5643 symmetry-reduced boxes at r=3/4. The range scan and targeted refinement produce zero positive stationarity margins; the certified frontier is unchanged. Degreewise Hermite coupling is implemented and adds no LP exclusion. The spatial Mehler SOCP at 6x6 flags 1061 boxes numerically, 942 of which pass the no-link control. Local quadratic Mehler regression raises the numerical 4x4 flags to 1494. Directed spatial cone replay excludes 1376 of the 5643 representative boxes, with a retained 4267-box frontier at r=3/4. Exact shared spatial rays now reduce the point frontier at r=3/4 to 4003 boxes. Frozen-kernel charges exclude 77 specified boxes throughout [749/1000,751/1000]. The signed spatial cone model has floating-point screening results.
 - **GAP-PIS-THREE-CELL-EXACT-ALIGNED-COVER-THROUGH-17-20** (mathematical; open): For every 69/100<=rho<=17/20, certify the simplex value as the maximum of the exact independently centered-arc objective over all ordinary balanced measurable three-label radial profiles. Strict comparison is known near constant masses and in the explicit purity regions. Cover profiles outside those classes, or give an exact witness that exceeds the simplex value.
 
 Tracked obligations from the catalogue:

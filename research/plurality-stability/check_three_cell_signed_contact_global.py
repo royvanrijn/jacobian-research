@@ -765,8 +765,8 @@ def run(settings, minimum, previous=None, seeds=(), shard=None):
         "simplex_stability": stability.str(19), "simplex_scaled_slope": slope.str(19),
         "prunes": accepted,
         "frontier": [{"path": path, "box": encode(box)} for path, box in unresolved],
-        **({"coupled_models": previous["coupled_models"]}
-           if previous is not None and "coupled_models" in previous else {}),
+        **({key:previous[key] for key in ("coupled_models","coupled_groups") if key in previous}
+           if previous is not None else {}),
     }
 
 
@@ -860,6 +860,11 @@ def replay(record):
         leaves[path] = entry
     splits = {}
     unmasked_supports = {}
+    if "coupled_groups" in record:
+        from check_three_cell_signed_contact_reuse import spatial_sources
+
+        group_sources = spatial_sources(record)
+    group_cache = {}
     for path in leaves:
         for i, (axis, side) in enumerate(path):
             if not (0 <= axis < len(ROOT) and side in (0, 1)):
@@ -882,6 +887,18 @@ def replay(record):
                 raise ValueError(f"Incorrect frontier box {path}")
             return
         reason = entry["reason"]
+        if entry.get("geometry") == "coupled-group":
+            from check_three_cell_signed_contact_reuse import group_check
+
+            index = entry["witness"]["group"]
+            groups = record.get("coupled_groups", [])
+            if chart or reason!="coupled-group" or type(index) is not int or not 0<=index<len(groups):
+                raise ValueError(f"Invalid spatial group at {path}")
+            if index not in group_cache:
+                group_cache[index] = group_check(groups[index],record["coupled_models"],group_sources)
+            if not group_cache[index].covers(box):
+                raise ValueError(f"Failed spatial group replay at {path}")
+            return
         if entry.get("geometry") == "coupled-spatial":
             from check_three_cell_signed_contact_coupled import verify_exclusion
 

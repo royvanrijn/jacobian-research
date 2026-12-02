@@ -243,11 +243,16 @@ def spectrum_rows(problem, spectrum, head, bounds):
     stability, slope = simplex_numbers()
     if not 0<slope<1:
         raise ArithmeticError("Could not verify the unit bound for the scaled slope")
-    problem.eq(sum(w)+mass_tail-constant(Fraction(2,3)), total_energy-constant(stability-arb(1)/3))
+    problem.eq(sum(w)+mass_tail-constant(Fraction(2,3)))
+    problem.contact_equality = len(problem.equalities)
+    problem.eq(total_energy-constant(stability-arb(1)/3))
     problem.positive(*spectrum, mass_tail*r**cutoff-energy_tail,
                      energy_tail*r**cutoff-square_tail, slope_tail-energy_tail*cutoff,
-                     mass_tail*(cutoff*r**cutoff)-slope_tail, constant(slope)-scaled_slope,
-                     w[0]-constant(Fraction(2473,10000)), constant(9/(8*arb.pi()))-w[0])
+                     mass_tail*(cutoff*r**cutoff)-slope_tail)
+    problem.contact_slope = len(problem.inequalities)
+    problem.positive(constant(slope)-scaled_slope)
+    problem.first_weight_floor = len(problem.inequalities)
+    problem.positive(w[0]-constant(Fraction(2473,10000)), constant(9/(8*arb.pi()))-w[0])
     problem.energy([energy_tail], square_tail, mass_tail)
     for anchor in (*ANCHORS, r*r):
         value = square_score if anchor==r*r else dot((anchor**m for m in modes), w)

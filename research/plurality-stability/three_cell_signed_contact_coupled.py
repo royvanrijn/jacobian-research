@@ -11,10 +11,13 @@ import clarabel
 import numpy as np
 from scipy import sparse
 
+from three_cell_signed_contact_assignment import simplex_moments
 from three_cell_signed_contact_panel_kernel import local_kernel_regression, rectangular_grid
 from three_cell_signed_contact_residual_search import (
-    ANCHOR_RATES, PRICE_HIGH, PRICE_LOW, RHO, axis_map, read_inputs, simplex_stability,
+    ANCHOR_RATES, PRICE_HIGH, PRICE_LOW, RHO, axis_map, read_inputs, simplex_stability, simplex_weights,
 )
+
+from three_cell_signed_contact_transfer import simplex_panel_tables
 
 
 LABEL_PLANE = np.array([[1., 1/np.sqrt(3)], [-1., 1/np.sqrt(3)], [0., -2/np.sqrt(3)]])/np.sqrt(2)
@@ -83,9 +86,10 @@ class Problem:
 class SparseAffineRows:
     """Additional Clarabel rows on the dense head and sparse kernel variables."""
 
-    def __init__(self, base_dimension, extra_dimension):
+    def __init__(self, base_dimension, extra_dimension, extra_columns=None):
         self.base_dimension = base_dimension
         self.dimension = base_dimension+extra_dimension
+        self.extra_columns = extra_columns
         self.i, self.j, self.a, self.b = [], [], [], []
 
     def add(self, affine, terms=()):
@@ -98,7 +102,7 @@ class SparseAffineRows:
         for column, value in terms:
             if value:
                 self.i.append(i)
-                self.j.append(self.base_dimension+column)
+                self.j.append(self.base_dimension+column if self.extra_columns is None else self.extra_columns[column])
                 self.a.append(-value)
 
     def matrix(self):
@@ -119,10 +123,16 @@ def price_products(problem, w, mass, beta, panel_mass, one):
 
 
 class CoupledModel:
-    def __init__(self, bins, degree, kernel, *, kernel_slack=False):
+    def __init__(self, bins, degree, kernel, *, kernel_slack=False, signed_transfer=False, signed_kernel_fit=False):
         self.grid = rectangular_grid(bins, RHO)
         self.kernel = kernel if isinstance(kernel, str) else ("full" if kernel else "none")
         self.kernel_slack = kernel_slack
+        self.signed_transfer = signed_transfer
+        self.signed_kernel_fit = signed_kernel_fit
+        if signed_kernel_fit and (not signed_transfer or self.kernel!="local"):
+            raise ValueError("The signed Mehler fit requires local kernel mode and signed transfer")
+        if signed_transfer and (self.kernel not in ("full","gram","local","flow") or kernel_slack):
+            raise ValueError("Signed transfer requires the OU Gram linkage in winner mode")
         self.n = n = len(self.grid.mass)
         self.degree = degree
         self.prob = p = self.grid.mass
@@ -152,10 +162,15 @@ class CoupledModel:
         a, b = np.arccos(-RHO), np.arccos(RHO/2)
         self.scaled_slope = 3*RHO/(2*np.pi**2)*(a/np.sqrt(1-RHO**2)
                                                 + b/(2*np.sqrt(1-RHO**2/4)))
-        self.setup_variables()
-        self.make_settings()
         if self.kernel == "local":
             self.regression = local_kernel_regression(self.grid)
+        if signed_transfer:
+            self.transfer_rates = tuple(map(float, ANCHOR_RATES))+(RHO,)
+            self.transfer_tables = simplex_panel_tables(self.grid,self.transfer_rates,regression=self.regression if signed_kernel_fit else None)
+            self.reference_head = np.array([[float(value.mid()) for value in row]
+                                            for row in simplex_moments()])
+        self.setup_variables()
+        self.make_settings()
         if self.kernel in ("local", "flow"):
             self.local_extension = self.local_mehler_rows()
 
@@ -165,6 +180,10 @@ class CoupledModel:
                  (n,3,3), (3,), (9,), (self.degree+4,), (1,)]
         if self.kernel == "local":
             sizes.append((n,3))
+        if self.signed_kernel_fit:
+            sizes.append((n,n,2))
+        if self.signed_transfer:
+            sizes.extend(((self.degree+4,),self.transfer_tables.mean.shape,(n,3),(3,n,3)))
         dim = sum(int(np.prod(shape)) for shape in sizes)
         unit = np.eye(dim+1)
         self.one = unit[-1]
@@ -177,7 +196,11 @@ class CoupledModel:
         (self.m, self.d, self.dev, self.z, self.charge, self.pair_charge,
          self.w, self.beta, self.x, self.spectrum, tau) = variables[:11]
         if self.kernel == "local":
-            self.regression_dev = variables[-1]
+            self.regression_dev = variables[11]
+        if self.signed_kernel_fit:
+            self.kernel_vars = variables[12]
+        if self.signed_transfer:
+            self.transfer_spectrum,self.transfer_eta,self.transfer_charge,self.transfer_pair_charge = variables[-4:]
         self.tau = tau[0]
         self.head = np.einsum("ijk,kd->ijd", self.head_map, self.x)
         self.objective = self.tau[:-1].copy()
@@ -230,6 +253,116 @@ class CoupledModel:
                          *(hi[..., None]*one-self.head).reshape(15, -1))
         return residual_mass, residual_overlap, residual_energy
 
+    def signed_transfer_rows(self, problem, aggregate):
+        """Link the absolute and signed spectra to the same spatial assignment."""
+        one = self.one
+        r = RHO
+        degree = self.degree+1
+        tables = self.transfer_tables
+        flows = (tables.mean[...,None]*self.m[:,:,None,:]
+                 +np.einsum("cifk,cikd->cifd",tables.coefficients,self.d)
+                 +np.einsum("cifk,cikd->cifd",tables.residual_root,self.transfer_eta))
+        if self.signed_kernel_fit:
+            kernels = np.concatenate((self.kernel_vars,-self.kernel_vars.sum(axis=2,keepdims=True)),axis=2)
+            flows += np.einsum("cifk,kcid->cifd",tables.kernel_fit,kernels[:-1])
+        for c,i in product(range(self.n),range(3)):
+            # One centered-indicator projection uses both the local Hermites
+            # and the orthogonal regression residuals of the simplex scores.
+            m = self.m[c,i]
+            d = self.whiten_panel[c]@self.d[c,i]
+            p = self.prob[c]
+            fit = tables.kernel_root[c]@kernels[:-1,c,i] if self.signed_kernel_fit else []
+            problem.soc(p*one,2*m-p*one,*(2*d),*(2*self.transfer_eta[c,i]),*(2*f for f in fit))
+            # The first flow counts the part of this label agreeing with t.
+            same = flows[c,i,0]
+            reference_mass = tables.sector_masses[c,i]*one
+            problem.positive(same,m-same,reference_mass-same,
+                             same-m-reference_mass+p*one)
+
+        cross = flows.sum(axis=(0,1))
+        score_index = {a:k+1 for k,a in enumerate(self.transfer_rates)}
+        reference = simplex_weights(self.degree)[1:]
+        absolute = self.spectrum[:self.degree]
+        w = self.transfer_spectrum[:self.degree]
+        mass_tail,energy_tail,square_tail,slope_tail = self.transfer_spectrum[-4:]
+        energy = self.r_power@w+energy_tail
+        squared_score = self.r2_power@w+square_tail
+        slope = (self.degrees*self.r_power)@w+slope_tail
+        norm = w.sum(axis=0)+mass_tail
+        absolute_r2 = self.r2_power@absolute+self.spectrum[-2]
+        absolute_slope = (self.degrees*self.r_power)@absolute+self.spectrum[-1]
+        problem.eq(norm-2*(one-cross[0]),
+                   energy-2*(simplex_stability(r)*one-cross[score_index[r]]),
+                   squared_score-absolute_r2-(simplex_stability(r*r)+1/3)*one+2*cross[score_index[r*r]],
+                   slope-absolute_slope-self.scaled_slope*one+2*cross[-2])
+        problem.positive(*self.transfer_spectrum,r**degree*mass_tail-energy_tail,
+                         r**degree*energy_tail-square_tail,slope_tail-degree*energy_tail,
+                         degree*r**degree*mass_tail-slope_tail)
+        problem.energy(energy_tail[None,:],square_tail,mass_tail)
+        for anchor in ANCHOR_RATES:
+            a = float(anchor)
+            target = squared_score if a==r*r else a**self.degrees@w
+            problem.positive(2*(simplex_stability(a)*one-cross[score_index[a]])-target)
+
+        for i,columns in enumerate((slice(0,2),slice(2,5))):
+            pair = np.einsum("ik,ikd->d",self.reference_head[:,columns],self.head[:,columns])
+            problem.eq(w[i]-absolute[i]-reference[i]*one+2*pair)
+
+        reference_tail = (2/3-reference.sum(),
+                          simplex_stability(r)-1/3-self.r_power@reference,
+                          simplex_stability(r*r)-1/3-self.r2_power@reference,
+                          self.scaled_slope-(self.degrees*self.r_power)@reference)
+        # Cauchy-Schwarz for each chaos and its four nonnegative weighted
+        # direct sums on the omitted tail.
+        for f,e,t in zip(self.spectrum,self.transfer_spectrum,
+                         (*reference,*reference_tail),strict=True):
+            problem.soc(f+t*one,f+t*one-e,f-t*one)
+
+        residual_norm = norm-w[0]-w[1]
+        residual_overlap = energy-r*w[0]-r*r*w[1]
+        residual_energy = squared_score-r*r*w[0]-r**4*w[1]
+        head_error = self.head-self.reference_head[...,None]*one
+        panel_error = (self.m-tables.sector_masses[...,None]*one
+                       -np.einsum("ck,jkd->cjd",self.h,head_error))
+        reference_residual = (self.prob[:,None]*(tables.mean[:,:,score_index[r]]-1/3)
+                              -self.theta@self.reference_head.T)
+        score_error = aggregate-reference_residual[...,None]*one
+        problem.energy(affine_sum(self.panel_root,score_error),residual_energy,one)
+        problem.energy(affine_sum(self.weighted_root,score_error),residual_overlap,one)
+        problem.energy(affine_sum(self.joint_root,np.concatenate((panel_error,score_error))),
+                       residual_norm,one)
+
+        # The shifted perspective charges the same signed spectrum, using
+        # each assigned slice's integral of the reference score.
+        reference_flows = np.empty_like(self.z)
+        for i in range(3):
+            reference_flows[:,i,i] = flows[:,i,score_index[r]]
+            reference_flows[:,i,(i+1)%3] = flows[:,i,-1]
+            reference_flows[:,i,(i+2)%3] = self.m[:,i]-flows[:,i,score_index[r]]-flows[:,i,-1]
+        problem.eq(*(reference_flows.sum(axis=1)
+                     -self.prob[:,None,None]*tables.mean[:,:,score_index[r],None]*one).reshape(-1,len(one)))
+        owned_head = self.phi[:,None,:,None]*self.m[:,:,None,:]+self.d
+        reference_piece = (reference_flows-self.m[:,:,None,:]/3
+                           -np.einsum("jk,k,cikd->cijd",self.reference_head,r**HDEG,owned_head))
+        z = self.z-reference_piece
+        cross_tail = reference_piece.sum(axis=0)
+        ref_tail_overlap = simplex_stability(r)-1/3-r*reference[0]-r*r*reference[1]
+        label_projection = np.eye(3)-np.ones((3,3))/3
+        overlap = (self.z.sum(axis=0)-cross_tail-cross_tail.transpose(1,0,2)
+                   +.5*ref_tail_overlap*label_projection[...,None]*one)
+        a = np.einsum("ia,ijd,jb->abd",LABEL_PLANE,overlap,LABEL_PLANE)
+        problem.soc(a[0,0]+a[1,1],a[0,0]-a[1,1],2*a[0,1])
+        problem.positive(residual_energy-self.transfer_charge.sum(axis=(0,1)))
+        for k,(i,j) in enumerate(PAIRS):
+            signed_pair = overlap[i,i]+overlap[j,j]-overlap[i,j]-overlap[j,i]
+            problem.positive(r**3*signed_pair-self.transfer_pair_charge[k].sum(axis=(0,1)))
+        for c,i in product(range(self.n),range(3)):
+            m = self.m[c,i]
+            problem.energy(z[c,i],self.transfer_charge[c,i],m)
+            for k,(j,l) in enumerate(PAIRS):
+                contrast = z[c,i,j]-z[c,i,l]
+                problem.energy(contrast[None,:],self.transfer_pair_charge[k,c,i],m)
+
     def residual_rows(self, problem, overlap_budget, energy):
         one = self.one
         z = self.z
@@ -277,8 +410,10 @@ class CoupledModel:
         """Sparse standardized kernel contributions with both conservation laws."""
         n = self.n
         one = self.one
-        equalities = SparseAffineRows(len(one)-1, 2*n*n)
-        inequalities = SparseAffineRows(len(one)-1, 2*n*n)
+        columns = np.argmax(self.kernel_vars.reshape(2*n*n,-1),axis=1) if self.signed_kernel_fit else None
+        extra = 0 if self.signed_kernel_fit else 2*n*n
+        equalities = SparseAffineRows(len(one)-1,extra,columns)
+        inequalities = SparseAffineRows(len(one)-1,extra,columns)
         mean = self.grid.kernel_mean
         local = self.kernel == "local"
         if local:
@@ -389,6 +524,8 @@ class CoupledModel:
             problem.extension = self.local_extension
         residual_mass, residual_overlap, residual_energy = self.spectrum_rows(problem, box, lo, hi)
         aggregate = self.residual_rows(problem, residual_overlap, residual_energy)
+        if self.signed_transfer:
+            self.signed_transfer_rows(problem,aggregate)
         if self.kernel != "none":
             self.kernel_rows(problem, aggregate, residual_mass, residual_overlap)
         if self.kernel_slack:
@@ -452,7 +589,11 @@ def main():
                         help="sample boxes of this prior solver status")
     parser.add_argument("--kernel", choices=("full", "range", "gram", "local", "flow", "none"), default="full")
     parser.add_argument("--compare", action="store_true", help="also solve with the baseline kernel")
-    parser.add_argument("--baseline-kernel", choices=("full", "range", "gram", "flow", "none"), default="none")
+    parser.add_argument("--baseline-kernel", choices=("full", "range", "gram", "local", "flow", "none"), default="none")
+    parser.add_argument("--signed-kernel-fit",action="store_true",
+                        help="also fit the reference scores to the local standardized Mehler flows")
+    parser.add_argument("--signed-transfer",action="store_true",
+                        help="include the signed transfer spectrum and its simplex-score features")
     parser.add_argument("--kernel-slack", action="store_true",
                         help="minimize the slack needed to fit the kernel rows, with winners omitted")
     parser.add_argument("--output", type=Path)
@@ -461,13 +602,18 @@ def main():
         parser.error("use bins>=2, degree>=3 and a positive worker and sample count")
     if args.kernel_slack and (args.kernel == "none" or args.compare):
         parser.error("--kernel-slack requires linkage and a single conic model")
+    if args.signed_transfer and (args.kernel in ("none","range") or args.kernel_slack):
+        parser.error("--signed-transfer requires the OU Gram linkage in winner mode")
+    if args.signed_kernel_fit and (not args.signed_transfer or args.kernel!="local"):
+        parser.error("--signed-kernel-fit requires --signed-transfer and --kernel local")
     receipt, digest, caps, boxes = read_inputs(args.resume)
     entries = receipt["frontier"]
     if args.probe_status and not args.probe:
         parser.error("--probe-status requires --probe")
     ids = select_entries(entries, args.sample, args.probe, digest, args.probe_status)
     global MODEL, BASELINE
-    MODEL = CoupledModel(args.bins, args.degree, args.kernel, kernel_slack=args.kernel_slack)
+    MODEL = CoupledModel(args.bins,args.degree,args.kernel,kernel_slack=args.kernel_slack,
+                         signed_transfer=args.signed_transfer,signed_kernel_fit=args.signed_kernel_fit)
     BASELINE = CoupledModel(args.bins, args.degree, args.baseline_kernel) if args.compare else None
     tasks = [(boxes[j], caps) for j in ids]
     if args.workers==1:
@@ -482,6 +628,10 @@ def main():
                "bins": args.bins, "degree": args.degree, "probe": args.probe is not None,
                "kernel": args.kernel, "kernel_slack": args.kernel_slack,
                "margin_range": [min(margins), max(margins)] if margins else None}
+    if args.signed_transfer:
+        summary["signed_transfer"] = True
+    if args.signed_kernel_fit:
+        summary["signed_kernel_fit"] = True
     if MODEL.kernel == "local":
         summary["explained_kernel_variance"] = MODEL.regression.explained_fraction
     if args.probe_status:

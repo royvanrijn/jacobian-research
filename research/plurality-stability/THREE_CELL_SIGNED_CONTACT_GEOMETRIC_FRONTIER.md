@@ -885,3 +885,208 @@ correlation gap remain open.
 [Directed verifier](check_three_cell_signed_contact_coupled.py) ·
 [Directed panel tables](three_cell_signed_contact_directed_kernel.py) ·
 [Directed cone receipt](three_cell_signed_contact_coupled_verification.json.xz)
+
+## Reusing spatial rays on other boxes
+
+The conic rows that depend on the head box lie in the
+nonnegative orthant. They bound the nine coordinates and
+their fifteen Hermite entries, and place upper chords on
+the first two weights. Setting their dual multipliers to
+zero preserves dual-cone membership. The remaining rows
+give a single affine inequality for every actual right
+contact at \(r=3/4\), independent of the box which generated
+the ray.
+
+Write the head as \(x=(a,b,d,u_1,u_2,u_3,v_1,v_2,v_3)\),
+with centroid matrix \(\left(\begin{smallmatrix}a&b\\b&d\end{smallmatrix}\right)\)
+and the two independent quadratic label rows \(u,v\).
+The actual first two weights are
+\[
+ W_1=\tfrac32(a^2+2b^2+d^2),\qquad
+ W_2=2\sum_{j=1}^3(u_j^2+u_jv_j+v_j^2).
+\]
+Substitute these exact functions for the two weight
+coordinates in the ray inequality. Enclose the affine
+error in every other auxiliary coordinate by its unit
+bound. Use directed upper endpoints for the weight
+coefficients, since the weights are nonnegative. For each
+linear head coefficient use an exact dyadic midpoint and
+charge the coefficient uncertainty against the unit bound
+of the head coordinate. This gives
+\[
+ c+\ell\cdot x+\lambda_1W_1(x)+\lambda_2W_2(x)\ \ge\ 0 .
+\]
+All displayed coefficients in the computed upper expression
+are exact rationals. A negative maximum over a box excludes
+it. The maximum splits into three one-dimensional
+quadratics and three two-dimensional quadratics. Check the
+ends or interior vertex in each one-dimensional interval.
+In a rectangle check the four edges, and also the interior
+stationary point if the quadratic is strictly concave.
+The exact rational maximum enters replay.
+
+Applying the original 1,376 rays in this way excludes 222
+additional boxes, with no numerical optimization in the
+reuse pass. Re-optimizing on certified enclosing rectangles
+gives another source of shared rays. The group checker
+verifies the entire enclosing rectangle and then checks
+containment for every listed frontier leaf. A fresh ray on
+an enclosing rectangle can also be reused as a quadratic
+bound elsewhere.
+
+The combined replay excludes 264 distinct boxes, with 238
+checked by quadratic maxima and 26 by containment. The
+64 shared proof groups remove an exact \(87/524288\) of the
+original ambient root volume. The point frontier has
+4,003 boxes and unresolved representative ambient volume
+\(763/262144\). These exclusions retain the hypotheses of
+the original spatial proof at \(r=3/4\).
+
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python \
+      research/plurality-stability/check_three_cell_signed_contact_reuse.py \
+      --resume /tmp/contact-spatial-resume.json \
+      --verify research/plurality-stability/three_cell_signed_contact_reuse_verification.json.xz \
+      --materialize /tmp/contact-spatial-reuse-resume.json
+
+The input here is the materialized output of the directed
+cone replay. The group receipt replays the inherited cover
+and keeps shared proof indices when resumed by the existing
+search driver.
+[Group checker](check_three_cell_signed_contact_reuse.py) ·
+[Grouped proof receipt](three_cell_signed_contact_reuse_verification.json.xz)
+
+## Frozen-kernel replay on a correlation band
+
+Keep the conic model and all Gaussian panel coefficients at
+\(r_0=3/4\). For a hypothetical right contact at \(r\),
+this model still describes the same partition at the frozen
+kernel. Its unconditional constraints, including the fixed
+anchor comparisons, hold. The three contact rows that require
+an adjustment are the stability equality, the slope cap and
+the first-weight floor.
+
+Put \(D(s)=S_s(T)-S_s(A)\),
+\(h=r-r_0\), and \(z=D'(r)\ge0\). At the contact, \(D(r)=0\).
+The slope coefficients in the Hermite series imply
+\[
+  W_1(A) \ge C(r)+z,\qquad
+  C(r)=\frac{2(S_r(T)-1/3)}r-S'_r(T).
+\]
+Indeed \(rS'_r(A)\ge2(S_r(A)-1/3)-rW_1(A)\). The function
+\(C\) is nonincreasing by the nonnegative simplex Hermite
+weights and the factors \(2-m\) on degrees \(m\ge2\).
+Consequently a box upper bound on \(W_1(A)\) and the upper
+endpoint of the band give an upper bound on \(z\).
+
+For equality multiplier \(y_E\) and nonnegative slope and
+floor multipliers \(y_S,y_F\), the three frozen rows contribute
+\[
+ (y_Eh+r_0y_S+y_F)z
+ +y_F(C(r)-2473/10000)
+ -\int_0^h (r_0y_S+y_Eu)D''(r_0+u)\,du
+\]
+or more. Here the equality row is \(S_{r_0}(A)-S_{r_0}(T)\).
+The proof uses the integral Taylor formulas from \(r_0\) to
+\(r\). The derivative remainder is enclosed using the exact
+simplex second derivative and
+\[
+ 0\le S_s''(A)\le
+ (2/3-\max(0,\inf_I C))\max_{m\ge2}m(m-1)s^{m-2}
+\]
+on the band \(I\). The maximum over integer degrees follows
+from the decreasing successive ratio
+\(s(m+1)/(m-1)\). Integrating the positive and negative
+parts of the affine coefficient keeps the cancellation
+between the equality and slope charges. The costs are
+nondecreasing away from the frozen rate on each side, so the
+checker evaluates both endpoints. The omitted slope
+coordinate has a unit bound at the frozen rate for every
+balanced partition, since
+\(r_0S'_{r_0}(A)\le(2/3)\max_m m r_0^m=27/32\).
+
+The retained replay excludes 77 of the original spatial
+boxes uniformly on \([749/1000,751/1000]\). It reuses the
+exact point rays, with no change to the Gaussian quadratures
+or whitening matrices. The inherited point subdivisions
+have their stated correlation scope. This band certifies the
+listed boxes throughout the interval.
+
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python \
+      research/plurality-stability/check_three_cell_signed_contact_band.py \
+      --resume /tmp/contact-resume.json --verify --workers 6
+
+Here the input is again the materialized projected frontier,
+before the first spatial cone overlay.
+[Band checker](check_three_cell_signed_contact_band.py) ·
+[Band witness manifest](three_cell_signed_contact_band_verification.json)
+
+## Signed transfer in the coupled cone model
+
+The optional signed model keeps \(e=f-t\) and its residual
+\(F_e=(I-P)e\) on the same spatial assignment as the absolute
+model. Agreement with the reference determines \(\|e\|^2\).
+The reference score integrals determine the remaining cross
+terms through
+\[
+ \langle e,T_s e\rangle
+ = S_s(A)+S_s(T)-2\langle f,T_s t\rangle .
+\]
+The same relation differentiated at \(r\) links the two
+scalar slopes. The mixed model imposes degreewise
+Cauchy--Schwarz as an exact cone, including the four weighted
+aggregates of the omitted spectrum. It also keeps the exact
+linear polarization of the first two weights.
+
+The panel masses and residual score integrals of \(e\) are
+differences of the absolute and reference quantities. They
+therefore obey the same projected-panel Gram constraints with
+the transfer budgets. The local perspective bounds subtract
+each assigned slice's integral of \(T_r(I-P)t\) from the
+absolute slice integral. The transfer overlap matrix then
+bounds the contrast energies as well.
+
+For the reference integration, the model uses \(t_i\),
+\(T_s t_i\), and the scaled derivative of \(T_r t_i\).
+Each assigned integral is represented as its panel mean
+times the mass, a linear fit against available local
+moments, and a residual charged to the remaining
+conditional variance. The mixed option adds the standardized
+Mehler flows to the regressors alongside the five Hermites.
+The extra prediction is linked to the existing flow
+variables. Orthogonality of the regression residuals is what
+allows the predictor and its remainder to share a single
+perspective budget. Reference score quadratures and
+whitening in this model use floating-point arithmetic.
+
+At \(r=3/4\), the order-32 quadrature with a \(4\times4\)
+panel grid flags 640 of the 4,267 boxes in the directed
+spatial input as numerically infeasible. It returns numerical
+feasibility on 3,306 boxes and an unresolved status on 321.
+The matched unsigned model flags 135 boxes on that same
+input. Restricting the two outputs to the 4,003 boxes left
+by the grouped replay gives:
+
+| Model | Numerically infeasible | Numerically feasible | Solver unresolved |
+| --- | ---: | ---: | ---: |
+| Unsigned local Mehler | 23 | 3,924 | 56 |
+| Signed with mixed local regression | 430 | 3,306 | 267 |
+
+On this frontier 379 signed infeasibility flags correspond
+to numerically feasible unsigned solves. Six selected
+order-32 dual rays have approximate margins between
+\(2.49\times10^{-6}\) and \(7.46\times10^{-6}\).
+Some of these six flags become solver-unresolved at other
+quadrature orders. Exact-simplex and small box controls
+were feasible on both the \(4\times4\) and \(6\times6\)
+grids. The directed frontier has 4,003 boxes. Using the
+signed rays in a proof requires enclosures of the
+reference-score regressions and their residual covariance.
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python \
+      research/plurality-stability/three_cell_signed_contact_coupled.py \
+      --resume /tmp/contact-spatial-resume.json --bins 4 --degree 12 \
+      --kernel local --signed-transfer --signed-kernel-fit \
+      --workers 10 --output /tmp/contact-signed-screen.json
+
+[Signed conic model](three_cell_signed_contact_transfer.py) and
+[matched floating-point results](three_cell_signed_contact_coupled_experiment.json).
