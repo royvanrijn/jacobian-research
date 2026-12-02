@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 16535 claim/source nodes, 13377 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 675; proved: 15786.
+The graph contains 16542 claim/source nodes, 13377 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 675; proved: 15793.
 
 The complete endpoint inventory contains 745 records. Curated topic obligation lists omit 102 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -5156,7 +5156,7 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | GAP-FACT-ERDOS404-REUSABLE-PRIMARY-PROJECTED-HOLES | mathematical | open | partial | At every sufficiently large prime-41 boundary with p^r dividing N, construct primary masks in one lower class whose holes projected modulo p^h are fewer than the projected shifts of a disjoint terminal menu in the linear layout. Supply compatible local covers for the finite initial depths. | GAP-FACT-ERDOS404-REUSABLE-PRIMARY-PROJECTED-HOLES (open) |
 | GAP-FACT-ERDOS404-SCALAR-COMPLEMENTARY-HIGH-FREQUENCIES | mathematical | open | partial | Obtain a scalar complementary overlap below one uniformly over every actual boundary of jump size r, in the prescribed exponential windows with s=9, for all r above a fixed cutoff. Supply compatible covers for the finitely many remaining smaller sizes. A suitable carry-weighted bound could instead prove the anchored cancellation if the compatible carry supports are controlled at every boundary. | GAP-FACT-ERDOS404-SCALAR-COMPLEMENTARY-HIGH-FREQUENCIES (open) |
 | GAP-FACT-ERDOS404-UNIFORM-DENSE-FIBRES | mathematical | open | partial | At each sufficiently large depth and every boundary divisible by 41^r, find two disjoint primary reservoirs with common-lower-class supports of combined size greater than 41^(r-8). Supply compatible covers for the finitely many earlier depths. | GAP-FACT-ERDOS404-UNIFORM-DENSE-FIBRES (open) |
-| GAP-FACT-ERDOS404-UNIFORM-DEPTH-TWELVE-PERMANENT | mathematical | open | partial | Cover all boundaries N divisible by 41^12 with the permanent 57-site allocation. The fixed 533-term layout admits an affine check on u modulo 41^12, including zero. | GAP-FACT-ERDOS404-UNIFORM-DEPTH-TWELVE-PERMANENT (open) |
+| GAP-FACT-ERDOS404-UNIFORM-DEPTH-TWELVE-PERMANENT | mathematical | open | partial | Cover all boundaries N divisible by 41^12 with the permanent 57-site allocation. The W451 construction covers two parameter progressions modulo 41^8. The W287 and W328 switches work uniformly as separate local corrections. | GAP-FACT-ERDOS404-UNIFORM-DEPTH-TWELVE-PERMANENT (open) |
 | GAP-FACT-ERDOS404-UNIFORM-FIVE-ADIC-CARRY-INVARIANT | mathematical | open | partial | Find a carry invariant for distinct factorial subset sums containing 1! that supports every precision, including unbounded jumps in factorial valuations. Full residue coverage is proved through precision 488272. | GAP-FACT-ERDOS404-UNIFORM-FIVE-ADIC-CARRY-INVARIANT (open) |
 | GAP-FACT-ERDOS404-UNIFORM-ONE-DIGIT-RESERVOIRS | mathematical | open | partial | Construct disjoint free reservoirs whose constant-lower upper supports have sum of cardinality increments at least 40, at every p^r-divisible boundary for each r>=12 in the adaptive one-digit induction. A construction starting only beyond a cutoff requires the finite preceding depth covers as well. | GAP-FACT-ERDOS404-UNIFORM-ONE-DIGIT-RESERVOIRS (open) |
 | GAP-FACTORIAL-3 | verification | open | partial | Independent mathematical and priority review. | GAP-FACTORIAL-3 (open) |
@@ -5744,7 +5744,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 85 routes (3462 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 85 routes (3469 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
