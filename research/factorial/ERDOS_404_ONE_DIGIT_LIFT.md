@@ -205,7 +205,7 @@ uses the same two reservoirs and expands one of their mask families.
 
 **Proposition (Sumset extension across one prime digit).**
 Let \(q\) be a power of \(p\) and let \(S,T\subseteq\mathbb Z/(pq)\)
-be supports of choices on disjoint sites. Suppose \(S\) projects onto
+be nonempty supports on disjoint sites. Suppose \(S\) projects onto
 \(\mathbb Z/q\). Write \(S_x,T_x\subseteq\mathbb F_p\) for their upper
 fibres, using representatives \(0\le \bar x<q\) for the lower classes.
 Then the upper fibre of \(S+T\) over \(t\) is
@@ -281,8 +281,8 @@ actual boundary, which the anchors absorb. The reference mask
 then contributes only a common upper translation. In particular
 a ternary signed mask with the two requisite congruences gives
 a pair of legal subset alternatives on its positive and negative
-sites. There are \(28\log_2(41)=150.0115\ldots\) nominal bits in the
-two congruences, leaving \(24.9885\ldots\) out of 175 bits. This
+sites. There are \(28\log_2(41)\approx150.01146\) nominal bits in the
+two congruences, leaving about \(24.98854\) out of 175 bits. This
 guarantees some common class of at least
 \(\lceil 2^{175}/41^{28}\rceil\) masks by pigeonhole. It gives no
 lower bound on the number of distinct upper values in that class.
