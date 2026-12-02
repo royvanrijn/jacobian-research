@@ -38426,6 +38426,136 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal exact rank controls for the displayed template through lower order n=26. The written divisor argument proves the rank in all orders. The finite-jet procedure gives a computable cutoff. No numerical cutoff was evaluated.
 
+### FACTORIAL-MULTIVARIATE-VALUED-FIBER-CHARACTER-SUPPORT
+
+[Support and precision limits for valuation-only factorial characters](factorial/image-rigidity/MULTIVARIATE_VALUED_FIBER_FACTORIAL_CHARACTERS.md)
+
+**Exact scope:** At any prime and any pair of coefficient weight arrays admitting two distinct common roots, a normalized Laurent character with at least five nonzero positions in either parent cannot be forced to a constant residue by the existence of the two roots and the valuations. For each fixed pair it must balance the proportional classes of the residual rank-two kernel, so four supported positions require two opposite pairs. When its class balance fails, fixing L digits still permits lifts whose character values differ at depth at most B_e L, where B_e is the larger positive or negative exponent sum in that parent.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+### FACTORIAL-MULTIVARIATE-SPARSE-STRICT-CROSS-ORDER-CHARACTERS
+
+[A strict Gaussian-neutral character supported on four positions per parent](factorial/image-rigidity/MULTIVARIATE_VALUED_FIBER_FACTORIAL_CHARACTERS.md)
+
+**Exact scope:** For each n>=4 and N=n+1 the normalized symmetric two-radius contrasts with the stated radius ordering give a positive ordinary shared-tail character that vanishes on the Gaussian clock chart and is O(Z+B4). At the specified same-slope paired binomial face, two common roots of quotient residue of order three give a congruence of depth at least the minimum of the off-face gap and v_p(u^3-1), with the fixed core constant retained. The frozen terminal-fifteen scan has 72 two-parent four-slot faces, only two with admissible symmetric radii, and no common residue order at either.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact scan covers 20,662 prime/profile combinations on the frozen profiles and all their shared slopes. The cube-class example uses synthetic coefficient arrays.
+
+### FACTORIAL-MULTIVARIATE-DISTINCT-SLOPE-CHARACTER-OBSTRUCTION
+
+[Distinct-slope obstruction to universal strict factorial character congruences](factorial/image-rigidity/MULTIVARIATE_DISTINCT_SLOPE_CHARACTER_OBSTRUCTION.md)
+
+**Exact scope:** For adjacent orders one of which is twice an odd prime greater than three, including terminal fifteen, an orderwise affine-neutral character forced to a nonzero residue by a two-distinct-slope lift fiber cannot both vanish on the positive Gaussian clocks and have a universal strict sign on ordinary shared tails. The obstruction uses binomial edge secants and skew-response centroids.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact scan found 61 pairs of distinct shared slopes with four binomial faces and no Gaussian-neutral secant alignment among them.
+
+### FACTORIAL-MULTIVARIATE-GAUSSIAN-CLOCK-DEPENDENCE-DECISION
+
+[Bounded exact rational-bias decision for isolated Gaussian clocks](factorial/image-rigidity/MULTIVARIATE_IRRATIONAL_BIAS_CLOCK_BOUNDARY.md)
+
+**Exact scope:** For any isolated positive algebraic physical clock pair, an elementary degree and Mahler-measure bound limits the denominator of a possible rational bias. Checking the resulting algebraic power equations decides multiplicative dependence even when both clocks are algebraic units.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+### FACTORIAL-MULTIVARIATE-LINKED-INDEPENDENT-GAUSSIAN-CLOCKS
+
+[Multiplicatively independent Gaussian clocks for linked positive rational laws](factorial/image-rigidity/MULTIVARIATE_IRRATIONAL_BIAS_CLOCK_BOUNDARY.md)
+
+**Exact scope:** At every terminal N>=3 the Gaussian reference equations admit multiplicatively independent positive rational clocks for a pair of proportional moment arrays from one bounded positive joint law with rational atoms and masses. The explicit terminal-three example is transverse. This result imposes linked positive-law realizability and does not assert an ordinary factorial core.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact terminal-three check uses rational weights, clock identities, valuations and the transverse derivative.
+
+### FACTORIAL-MULTIVARIATE-TWO-COUNT-LOG-RELATION-NONLIFTING
+
+[Effective two-count nonlifting given a clock logarithm relation](factorial/image-rigidity/MULTIVARIATE_IRRATIONAL_BIAS_CLOCK_BOUNDARY.md)
+
+**Exact scope:** For the two separately balanced count groups of a common affine height with independent clock directions and full joint divisor rank, at a positive physical Gaussian contact a supplied nonzero algebraic polynomial relation between the two clock logarithms gives a computable exclusion neighborhood and height cutoff. The relation may be nonlinear and the bias irrational. The unrestricted case of algebraically independent logarithms remains open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+### FACTORIAL-MULTIVARIATE-UNIT-RESIDUE-TWO-ROOT-FEASIBILITY
+
+[Exact two-root feasibility with prescribed coefficient unit digits](factorial/image-rigidity/MULTIVARIATE_UNIT_RESIDUE_ROOT_PAIRS.md)
+
+**Exact scope:** For two univariate polynomials of fixed degrees, prescribed coefficient valuations and unit digits modulo powers of p, existence of a lift over the algebraic closure of Q_p with two distinct nonzero common roots is decidable. It reduces to two field variables for the sum and product of the roots via an inhomogeneous rank-two Cramer determinant criterion and effective quantifier elimination.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+### FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-UNIT-RESIDUE-CERTIFICATES
+
+[Terminal-fifteen unit certificates from scaled Sylvester pivots](factorial/image-rigidity/MULTIVARIATE_UNIT_RESIDUE_ROOT_PAIRS.md)
+
+**Exact scope:** On the frozen 324 terminal-fifteen profiles, actual coefficient units through at most eight digits certify all 258 prime/profile combinations surviving Newton even-degree, first residual widths and the valuation-only two-root test, with five certificates at one digit. One exact infinite ordinary progression has a one-digit certificate at p=7 where the earlier conditions permit degree two.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal replay checks scaled Smith pivots, witness deletions, and the infinite affine progression at p=7.
+
+### FACTORIAL-MULTIVARIATE-TWO-DISTINCT-SLOPE-CHARACTER-MENUS
+
+[Two compatible moving-prime depth tests at terminal fifteen](factorial/image-rigidity/MULTIVARIATE_DISTINCT_SLOPE_CHARACTER_OBSTRUCTION.md)
+
+**Exact scope:** At terminal fifteen two specified distinct-slope binomial secant contrasts are each Gaussian-neutral and have strictly positive sum on every nonempty unequal ordinary shared tail. The moving-prime menus force at least one of two explicit height and depth budgets, with an added log(1/eta) term for any charged nonzero character whose fixed core constant is one. Both valuation menus can be prescribed by arbitrarily diffuse balanced ordinary additions, without a corresponding denominator bound.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+### FACTORIAL-SFC-ALIGNED-QUADRATIC-TRUNCATION-SLICES
+
+[Sharp quadratic truncation bounds in aligned polynomial slices](factorial/image-rigidity/SFC_QUADRATIC_TRUNCATION_CONTACT_SLICES.md)
+
+**Exact scope:** For a normalized aligned pair a,H with H' dividing gcd(a,a') and a quadratic truncation b, contact is at most four with at most two distinct nonzero roots of a. It is at most five for three groups with p_i=1 mod 9 and R_i=(2,1,1) mod 9 up to reindexing, allowing unbounded multiplicities, and for all degree pairs (5,2). A primitive degree-(5,2) example attains five.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact binomial-sum replay checks the model expansions and finite-field identities.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

@@ -1088,6 +1088,16 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | Finite reconstruction of literal ordinary Euler blocks | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_ORDINARY_EULER_BLOCK_RECONSTRUCTION.md) |
 | Ordinary profiles with prescribed matching moment laws at finitely many orders | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_ORDINARY_EULER_BLOCK_RECONSTRUCTION.md) |
 | Uniform rational-bias nonlifting for two independent affine count groups | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_TWO_COUNT_GROUP_RATIONAL_BIAS.md) |
+| Support and precision limits for valuation-only factorial characters | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_VALUED_FIBER_FACTORIAL_CHARACTERS.md) |
+| A strict Gaussian-neutral character supported on four positions per parent | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_VALUED_FIBER_FACTORIAL_CHARACTERS.md) |
+| Distinct-slope obstruction to universal strict factorial character congruences | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_DISTINCT_SLOPE_CHARACTER_OBSTRUCTION.md) |
+| Bounded exact rational-bias decision for isolated Gaussian clocks | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_IRRATIONAL_BIAS_CLOCK_BOUNDARY.md) |
+| Multiplicatively independent Gaussian clocks for linked positive rational laws | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_IRRATIONAL_BIAS_CLOCK_BOUNDARY.md) |
+| Effective two-count nonlifting given a clock logarithm relation | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_IRRATIONAL_BIAS_CLOCK_BOUNDARY.md) |
+| Exact two-root feasibility with prescribed coefficient unit digits | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_UNIT_RESIDUE_ROOT_PAIRS.md) |
+| Terminal-fifteen unit certificates from scaled Sylvester pivots | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_UNIT_RESIDUE_ROOT_PAIRS.md) |
+| Two compatible moving-prime depth tests at terminal fifteen | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_DISTINCT_SLOPE_CHARACTER_OBSTRUCTION.md) |
+| Sharp quadratic truncation bounds in aligned polynomial slices | Internal result | proved | [Source](image-rigidity/SFC_QUADRATIC_TRUNCATION_CONTACT_SLICES.md) |
 
 **Computed obligations:** 78 unresolved; 41 resolved within their exact scope.
 

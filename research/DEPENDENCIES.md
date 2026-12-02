@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 16409 claim/source nodes, 13310 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 667; proved: 15668.
+The graph contains 16419 claim/source nodes, 13320 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 667; proved: 15678.
 
 The complete endpoint inventory contains 737 records. Curated topic obligation lists omit 101 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -5070,6 +5070,16 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | [FACTORIAL-MULTIVARIATE-ORDINARY-EULER-BLOCK-RECONSTRUCTION](factorial/image-rigidity/MULTIVARIATE_ORDINARY_EULER_BLOCK_RECONSTRUCTION.md) | proved | partial | none in declared routes |
 | [FACTORIAL-MULTIVARIATE-ORDINARY-MOMENT-LAW-NONUNIQUENESS](factorial/image-rigidity/MULTIVARIATE_ORDINARY_EULER_BLOCK_RECONSTRUCTION.md) | proved | partial | none in declared routes |
 | [FACTORIAL-MULTIVARIATE-TWO-COUNT-GROUP-RATIONAL-BIAS-NONLIFTING](factorial/image-rigidity/MULTIVARIATE_TWO_COUNT_GROUP_RATIONAL_BIAS.md) | proved | partial | none in declared routes |
+| [FACTORIAL-MULTIVARIATE-VALUED-FIBER-CHARACTER-SUPPORT](factorial/image-rigidity/MULTIVARIATE_VALUED_FIBER_FACTORIAL_CHARACTERS.md) | proved | partial | none in declared routes |
+| [FACTORIAL-MULTIVARIATE-SPARSE-STRICT-CROSS-ORDER-CHARACTERS](factorial/image-rigidity/MULTIVARIATE_VALUED_FIBER_FACTORIAL_CHARACTERS.md) | proved | partial | none in declared routes |
+| [FACTORIAL-MULTIVARIATE-DISTINCT-SLOPE-CHARACTER-OBSTRUCTION](factorial/image-rigidity/MULTIVARIATE_DISTINCT_SLOPE_CHARACTER_OBSTRUCTION.md) | proved | partial | none in declared routes |
+| [FACTORIAL-MULTIVARIATE-GAUSSIAN-CLOCK-DEPENDENCE-DECISION](factorial/image-rigidity/MULTIVARIATE_IRRATIONAL_BIAS_CLOCK_BOUNDARY.md) | proved | partial | none in declared routes |
+| [FACTORIAL-MULTIVARIATE-LINKED-INDEPENDENT-GAUSSIAN-CLOCKS](factorial/image-rigidity/MULTIVARIATE_IRRATIONAL_BIAS_CLOCK_BOUNDARY.md) | proved | partial | none in declared routes |
+| [FACTORIAL-MULTIVARIATE-TWO-COUNT-LOG-RELATION-NONLIFTING](factorial/image-rigidity/MULTIVARIATE_IRRATIONAL_BIAS_CLOCK_BOUNDARY.md) | proved | partial | none in declared routes |
+| [FACTORIAL-MULTIVARIATE-UNIT-RESIDUE-TWO-ROOT-FEASIBILITY](factorial/image-rigidity/MULTIVARIATE_UNIT_RESIDUE_ROOT_PAIRS.md) | proved | partial | none in declared routes |
+| [FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-UNIT-RESIDUE-CERTIFICATES](factorial/image-rigidity/MULTIVARIATE_UNIT_RESIDUE_ROOT_PAIRS.md) | proved | partial | none in declared routes |
+| [FACTORIAL-MULTIVARIATE-TWO-DISTINCT-SLOPE-CHARACTER-MENUS](factorial/image-rigidity/MULTIVARIATE_DISTINCT_SLOPE_CHARACTER_OBSTRUCTION.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-ALIGNED-QUADRATIC-TRUNCATION-SLICES](factorial/image-rigidity/SFC_QUADRATIC_TRUNCATION_CONTACT_SLICES.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -5677,7 +5687,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 85 routes (3377 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 85 routes (3387 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

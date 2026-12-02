@@ -49929,6 +49929,193 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal exact rank controls for the displayed template through lower order n=26. The written divisor argument proves the rank in all orders. The finite-jet procedure gives a computable cutoff. No numerical cutoff was evaluated."
+        },
+        {
+          "id": "FACTORIAL-MULTIVARIATE-VALUED-FIBER-CHARACTER-SUPPORT",
+          "title": "Support and precision limits for valuation-only factorial characters",
+          "scope": "At any prime and any pair of coefficient weight arrays admitting two distinct common roots, a normalized Laurent character with at least five nonzero positions in either parent cannot be forced to a constant residue by the existence of the two roots and the valuations. For each fixed pair it must balance the proportional classes of the residual rank-two kernel, so four supported positions require two opposite pairs. When its class balance fails, fixing L digits still permits lifts whose character values differ at depth at most B_e L, where B_e is the larger positive or negative exponent sum in that parent.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/MULTIVARIATE_VALUED_FIBER_FACTORIAL_CHARACTERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written exact valued-linear-algebra proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only"
+        },
+        {
+          "id": "FACTORIAL-MULTIVARIATE-SPARSE-STRICT-CROSS-ORDER-CHARACTERS",
+          "title": "A strict Gaussian-neutral character supported on four positions per parent",
+          "scope": "For each n>=4 and N=n+1 the normalized symmetric two-radius contrasts with the stated radius ordering give a positive ordinary shared-tail character that vanishes on the Gaussian clock chart and is O(Z+B4). At the specified same-slope paired binomial face, two common roots of quotient residue of order three give a congruence of depth at least the minimum of the off-face gap and v_p(u^3-1), with the fixed core constant retained. The frozen terminal-fifteen scan has 72 two-parent four-slot faces, only two with admissible symmetric radii, and no common residue order at either.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/MULTIVARIATE_VALUED_FIBER_FACTORIAL_CHARACTERS.md",
+          "checker": "factorial/image-rigidity/verify_multivariate_sparse_character_faces.py",
+          "artifact_hash": "sha256:520d887a829b561616fe27aa6edefe2d32deb35b9cd75eda07aee038d28923ed",
+          "evidence": [
+            "factorial/image-rigidity/multivariate_tropical_sylvester_verification.json"
+          ],
+          "proof_type": "written positive trigamma and valuation proof with finite exact scan",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "python3 research/factorial/image-rigidity/verify_multivariate_sparse_character_faces.py"
+          ],
+          "verification_note": "Internal exact scan covers 20,662 prime/profile combinations on the frozen profiles and all their shared slopes. The cube-class example uses synthetic coefficient arrays."
+        },
+        {
+          "id": "FACTORIAL-MULTIVARIATE-DISTINCT-SLOPE-CHARACTER-OBSTRUCTION",
+          "title": "Distinct-slope obstruction to universal strict factorial character congruences",
+          "scope": "For adjacent orders one of which is twice an odd prime greater than three, including terminal fifteen, an orderwise affine-neutral character forced to a nonzero residue by a two-distinct-slope lift fiber cannot both vanish on the positive Gaussian clocks and have a universal strict sign on ordinary shared tails. The obstruction uses binomial edge secants and skew-response centroids.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/MULTIVARIATE_DISTINCT_SLOPE_CHARACTER_OBSTRUCTION.md",
+          "checker": "factorial/image-rigidity/verify_multivariate_distinct_slope_characters.py",
+          "artifact_hash": "sha256:478e2ada6a6659ece4b0c1e562ffd42382b8626ee4f65b79627f77b7ca4ac6a0",
+          "evidence": [
+            "factorial/image-rigidity/multivariate_tropical_sylvester_verification.json"
+          ],
+          "proof_type": "written proof with residual fibers and arithmetic of edge centroids",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "python3 research/factorial/image-rigidity/verify_multivariate_distinct_slope_characters.py"
+          ],
+          "verification_note": "Internal exact scan found 61 pairs of distinct shared slopes with four binomial faces and no Gaussian-neutral secant alignment among them."
+        },
+        {
+          "id": "FACTORIAL-MULTIVARIATE-GAUSSIAN-CLOCK-DEPENDENCE-DECISION",
+          "title": "Bounded exact rational-bias decision for isolated Gaussian clocks",
+          "scope": "For any isolated positive algebraic physical clock pair, an elementary degree and Mahler-measure bound limits the denominator of a possible rational bias. Checking the resulting algebraic power equations decides multiplicative dependence even when both clocks are algebraic units.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/MULTIVARIATE_IRRATIONAL_BIAS_CLOCK_BOUNDARY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written height and algebraic computation proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only"
+        },
+        {
+          "id": "FACTORIAL-MULTIVARIATE-LINKED-INDEPENDENT-GAUSSIAN-CLOCKS",
+          "title": "Multiplicatively independent Gaussian clocks for linked positive rational laws",
+          "scope": "At every terminal N>=3 the Gaussian reference equations admit multiplicatively independent positive rational clocks for a pair of proportional moment arrays from one bounded positive joint law with rational atoms and masses. The explicit terminal-three example is transverse. This result imposes linked positive-law realizability and does not assert an ordinary factorial core.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/MULTIVARIATE_IRRATIONAL_BIAS_CLOCK_BOUNDARY.md",
+          "checker": "factorial/image-rigidity/verify_multivariate_irrational_bias_clock_boundary.py",
+          "artifact_hash": "sha256:32b4b03f047e89ffe102cbc431b62b218b62fb8f17b7db668bbdcdc7498a803e",
+          "evidence": [],
+          "proof_type": "written moment-cone proof with exact four-atom replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "python3 research/factorial/image-rigidity/verify_multivariate_irrational_bias_clock_boundary.py"
+          ],
+          "verification_note": "Internal exact terminal-three check uses rational weights, clock identities, valuations and the transverse derivative."
+        },
+        {
+          "id": "FACTORIAL-MULTIVARIATE-TWO-COUNT-LOG-RELATION-NONLIFTING",
+          "title": "Effective two-count nonlifting given a clock logarithm relation",
+          "scope": "For the two separately balanced count groups of a common affine height with independent clock directions and full joint divisor rank, at a positive physical Gaussian contact a supplied nonzero algebraic polynomial relation between the two clock logarithms gives a computable exclusion neighborhood and height cutoff. The relation may be nonlinear and the bias irrational. The unrestricted case of algebraically independent logarithms remains open.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/MULTIVARIATE_IRRATIONAL_BIAS_CLOCK_BOUNDARY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written auxiliary-polynomial and Ax proof over the exact count-fraction field",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only"
+        },
+        {
+          "id": "FACTORIAL-MULTIVARIATE-UNIT-RESIDUE-TWO-ROOT-FEASIBILITY",
+          "title": "Exact two-root feasibility with prescribed coefficient unit digits",
+          "scope": "For two univariate polynomials of fixed degrees, prescribed coefficient valuations and unit digits modulo powers of p, existence of a lift over the algebraic closure of Q_p with two distinct nonzero common roots is decidable. It reduces to two field variables for the sum and product of the roots via an inhomogeneous rank-two Cramer determinant criterion and effective quantifier elimination.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/MULTIVARIATE_UNIT_RESIDUE_ROOT_PAIRS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written valuation proof with effective quantifier elimination",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only"
+        },
+        {
+          "id": "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-UNIT-RESIDUE-CERTIFICATES",
+          "title": "Terminal-fifteen unit certificates from scaled Sylvester pivots",
+          "scope": "On the frozen 324 terminal-fifteen profiles, actual coefficient units through at most eight digits certify all 258 prime/profile combinations surviving Newton even-degree, first residual widths and the valuation-only two-root test, with five certificates at one digit. One exact infinite ordinary progression has a one-digit certificate at p=7 where the earlier conditions permit degree two.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/MULTIVARIATE_UNIT_RESIDUE_ROOT_PAIRS.md",
+          "checker": "factorial/image-rigidity/verify_multivariate_unit_residue_pairs.py",
+          "artifact_hash": "sha256:6b919c63a190498fa2ea67f878d3b3bd609b1c2b7a1a5f14a0d4f3341e13b2f5",
+          "evidence": [
+            "factorial/image-rigidity/multivariate_unit_residue_pairs_verification.json",
+            "factorial/image-rigidity/multivariate_tropical_sylvester_verification.json"
+          ],
+          "proof_type": "written stability proof with exact finite and progression certificates",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "python3 research/factorial/image-rigidity/verify_multivariate_unit_residue_pairs.py"
+          ],
+          "verification_note": "Internal replay checks scaled Smith pivots, witness deletions, and the infinite affine progression at p=7."
+        },
+        {
+          "id": "FACTORIAL-MULTIVARIATE-TWO-DISTINCT-SLOPE-CHARACTER-MENUS",
+          "title": "Two compatible moving-prime depth tests at terminal fifteen",
+          "scope": "At terminal fifteen two specified distinct-slope binomial secant contrasts are each Gaussian-neutral and have strictly positive sum on every nonempty unequal ordinary shared tail. The moving-prime menus force at least one of two explicit height and depth budgets, with an added log(1/eta) term for any charged nonzero character whose fixed core constant is one. Both valuation menus can be prescribed by arbitrarily diffuse balanced ordinary additions, without a corresponding denominator bound.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/MULTIVARIATE_DISTINCT_SLOPE_CHARACTER_OBSTRUCTION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written exact secant kernel comparison and multi-prime divisibility proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only"
+        },
+        {
+          "id": "FACTORIAL-SFC-ALIGNED-QUADRATIC-TRUNCATION-SLICES",
+          "title": "Sharp quadratic truncation bounds in aligned polynomial slices",
+          "scope": "For a normalized aligned pair a,H with H' dividing gcd(a,a') and a quadratic truncation b, contact is at most four with at most two distinct nonzero roots of a. It is at most five for three groups with p_i=1 mod 9 and R_i=(2,1,1) mod 9 up to reindexing, allowing unbounded multiplicities, and for all degree pairs (5,2). A primitive degree-(5,2) example attains five.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/SFC_QUADRATIC_TRUNCATION_CONTACT_SLICES.md",
+          "checker": "factorial/image-rigidity/verify_sfc_quadratic_truncation_contact.py",
+          "artifact_hash": "sha256:5e84cb787889b1148237b05a4e3a3bd992387efd95029b26d92c2f0b3331ceeb",
+          "evidence": [],
+          "proof_type": "written moment comparison and exact projective reduction at three",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "python3 research/factorial/image-rigidity/verify_sfc_quadratic_truncation_contact.py"
+          ],
+          "verification_note": "Internal exact binomial-sum replay checks the model expansions and finite-field identities."
         }
       ],
       "open_questions": [
@@ -345683,9 +345870,19 @@
             "path": "factorial/image-rigidity/MULTIVARIATE_DIFFUSE_SUBRESULTANT_ESCAPE_HEIGHT.md",
             "sha256": "35d7ca590ab626f4835ec7653f3cd7c69b6294be82f7955726f001b8eea67cb6",
             "locator": "A necessary escape inequality; Combining binomial faces into a strict factorial character"
+          },
+          {
+            "path": "factorial/image-rigidity/MULTIVARIATE_VALUED_FIBER_FACTORIAL_CHARACTERS.md",
+            "sha256": "886434d25b16d6d7a7f4ffdcff6e75c22cddc133442e1fe83e28f7abc85c276c",
+            "locator": "A support obstruction for every feasible valued pair; An equal-slope pattern where the support gate can pass"
+          },
+          {
+            "path": "factorial/image-rigidity/MULTIVARIATE_IRRATIONAL_BIAS_CLOCK_BOUNDARY.md",
+            "sha256": "8a9a5929b826ff0554f1e3f9623c76c76276c45caa30ba1ff8608d2f111d173c",
+            "locator": "Effective two-count exclusion given a relation between logarithms"
           }
         ],
-        "next_action": "Obtain a lower bound for moving binomial-face depths or an upper bound for primitive support-subtuple heights near a positive contact. The outside-prime inequality and mixed-characteristic root-pair feasibility test give separate necessary conditions without fixing the contributing primes."
+        "next_action": "Use actual factorial unit digits and compatible same-slope faces to charge sparse mixed-order characters, or establish new height bounds for the surviving cases. The valued-fiber support obstruction prevents a fourth or higher one-parent log difference from receiving valuation-only prime depth at any prime where two-root lifts remain feasible. The two-count method still requires a supplied algebraic relation on the clock logarithms."
       },
       {
         "id": "FACTORIAL-MARKED-COMPOSITION-FIELD-PRESERVATION",
@@ -554450,6 +554647,154 @@
           "locator": "The exact coefficient coordinates; A polynomial constraint on the integer count branches; Excluding all branches with a positive count fraction; Computing a neighborhood and height cutoff; A template with opposite signed bias directions"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-MULTIVARIATE-VALUED-FIBER-CHARACTER-SUPPORT",
+        "premises": [
+          "FACTORIAL-MULTIVARIATE-VALUED-ROOT-PAIR-LIFT-TEST"
+        ],
+        "conclusion": "FACTORIAL-MULTIVARIATE-VALUED-FIBER-CHARACTER-SUPPORT",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_VALUED_FIBER_FACTORIAL_CHARACTERS.md",
+          "sha256": "886434d25b16d6d7a7f4ffdcff6e75c22cddc133442e1fe83e28f7abc85c276c",
+          "locator": "A support obstruction for every feasible valued pair; A finite bound on the extra depth from a unit box"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-MULTIVARIATE-SPARSE-STRICT-CROSS-ORDER-CHARACTERS",
+        "premises": [
+          "FACTORIAL-MULTIVARIATE-VALUED-FIBER-CHARACTER-SUPPORT",
+          "FACTORIAL-MULTIVARIATE-POSITIVE-DIFFUSE-EXCEPTION-SIGNED-JETS",
+          "FACTORIAL-MULTIVARIATE-DIFFUSE-SUBRESULTANT-MOVING-PRIME-DEPTH"
+        ],
+        "conclusion": "FACTORIAL-MULTIVARIATE-SPARSE-STRICT-CROSS-ORDER-CHARACTERS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_VALUED_FIBER_FACTORIAL_CHARACTERS.md",
+          "sha256": "886434d25b16d6d7a7f4ffdcff6e75c22cddc133442e1fe83e28f7abc85c276c",
+          "locator": "A strict cross-order character with four positions per parent; An equal-slope pattern where the support gate can pass; Frozen terminal-fifteen comparison"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-MULTIVARIATE-DISTINCT-SLOPE-CHARACTER-OBSTRUCTION",
+        "premises": [
+          "FACTORIAL-MULTIVARIATE-VALUED-FIBER-CHARACTER-SUPPORT",
+          "FACTORIAL-MULTIVARIATE-POSITIVE-DIFFUSE-EXCEPTION-SIGNED-JETS"
+        ],
+        "conclusion": "FACTORIAL-MULTIVARIATE-DISTINCT-SLOPE-CHARACTER-OBSTRUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_DISTINCT_SLOPE_CHARACTER_OBSTRUCTION.md",
+          "sha256": "e12ff067152bf660f94491944774ba478bd5b2840ea6b00d9f95f8b109381979",
+          "locator": "Only binomial edge secants survive on the valuation fiber; Gaussian neutrality and the first skew response; The obstruction at twice an odd prime"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-MULTIVARIATE-GAUSSIAN-CLOCK-DEPENDENCE-DECISION",
+        "premises": [
+          "FACTORIAL-MULTIVARIATE-DIFFUSE-PHYSICAL-EXCEPTION-POINTS"
+        ],
+        "conclusion": "FACTORIAL-MULTIVARIATE-GAUSSIAN-CLOCK-DEPENDENCE-DECISION",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_IRRATIONAL_BIAS_CLOCK_BOUNDARY.md",
+          "sha256": "8a9a5929b826ff0554f1e3f9623c76c76276c45caa30ba1ff8608d2f111d173c",
+          "locator": "A bounded exact search for rational bias"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-MULTIVARIATE-LINKED-INDEPENDENT-GAUSSIAN-CLOCKS",
+        "premises": [
+          "FACTORIAL-MULTIVARIATE-PF-TWO-DECONVOLUTION-COLLISIONS"
+        ],
+        "conclusion": "FACTORIAL-MULTIVARIATE-LINKED-INDEPENDENT-GAUSSIAN-CLOCKS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_IRRATIONAL_BIAS_CLOCK_BOUNDARY.md",
+          "sha256": "8a9a5929b826ff0554f1e3f9623c76c76276c45caa30ba1ff8608d2f111d173c",
+          "locator": "Multiplicatively independent clocks in the linked moment model"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-MULTIVARIATE-TWO-COUNT-LOG-RELATION-NONLIFTING",
+        "premises": [
+          "FACTORIAL-MULTIVARIATE-TWO-COUNT-GROUP-RATIONAL-BIAS-NONLIFTING",
+          "FACTORIAL-MULTIVARIATE-OPPOSED-TWO-CLOCK-DEPENDENCE",
+          "FACTORIAL-MULTIVARIATE-OPPOSED-EFFECTIVE-RATIONAL-CONTACTS"
+        ],
+        "conclusion": "FACTORIAL-MULTIVARIATE-TWO-COUNT-LOG-RELATION-NONLIFTING",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_IRRATIONAL_BIAS_CLOCK_BOUNDARY.md",
+          "sha256": "8a9a5929b826ff0554f1e3f9623c76c76276c45caa30ba1ff8608d2f111d173c",
+          "locator": "Effective two-count exclusion given a relation between logarithms"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-MULTIVARIATE-UNIT-RESIDUE-TWO-ROOT-FEASIBILITY",
+        "premises": [
+          "FACTORIAL-MULTIVARIATE-VALUED-ROOT-PAIR-LIFT-TEST"
+        ],
+        "conclusion": "FACTORIAL-MULTIVARIATE-UNIT-RESIDUE-TWO-ROOT-FEASIBILITY",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_UNIT_RESIDUE_ROOT_PAIRS.md",
+          "sha256": "29d660d00f2b31eec2d24092a706c06e9dc27e3ef2f78784eeba2a312ccb404f",
+          "locator": "Exact feasibility in two valued variables"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-UNIT-RESIDUE-CERTIFICATES",
+        "premises": [
+          "FACTORIAL-MULTIVARIATE-UNIT-RESIDUE-TWO-ROOT-FEASIBILITY",
+          "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-TROPICAL-MINORS",
+          "FACTORIAL-MULTIVARIATE-VALUED-ROOT-PAIR-TERMINAL-FIFTEEN"
+        ],
+        "conclusion": "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-UNIT-RESIDUE-CERTIFICATES",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_UNIT_RESIDUE_ROOT_PAIRS.md",
+          "sha256": "29d660d00f2b31eec2d24092a706c06e9dc27e3ef2f78784eeba2a312ccb404f",
+          "locator": "Assignment scaling of the Sylvester shifts; Terminal-fifteen replay; An infinite first-digit progression"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-MULTIVARIATE-TWO-DISTINCT-SLOPE-CHARACTER-MENUS",
+        "premises": [
+          "FACTORIAL-MULTIVARIATE-DISTINCT-SLOPE-CHARACTER-OBSTRUCTION",
+          "FACTORIAL-MULTIVARIATE-BALANCED-ROW-LOCAL-COEFFICIENT-INTERPOLATION"
+        ],
+        "conclusion": "FACTORIAL-MULTIVARIATE-TWO-DISTINCT-SLOPE-CHARACTER-MENUS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_DISTINCT_SLOPE_CHARACTER_OBSTRUCTION.md",
+          "sha256": "e12ff067152bf660f94491944774ba478bd5b2840ea6b00d9f95f8b109381979",
+          "locator": "Two distinct-slope menus can be used together at terminal fifteen; Depth certificates for the two menus"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-SFC-ALIGNED-QUADRATIC-TRUNCATION-SLICES",
+        "premises": [
+          "SRC-FACTORIAL-SFC-MONOMIAL-LINEAR-CONTACT-BOUND"
+        ],
+        "conclusion": "FACTORIAL-SFC-ALIGNED-QUADRATIC-TRUNCATION-SLICES",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_QUADRATIC_TRUNCATION_CONTACT_SLICES.md",
+          "sha256": "2fb2790edc91ad35295ecb8f12a211340ddc4a6c4fce027aff1f2d2ac09236ad",
+          "locator": "Coefficients of the marked germ; Two groups; Three groups in the indicated congruence class; The degree-five quartic-moment certificate and attainment"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -647136,6 +647481,14 @@
               "nodes": [
                 "FACTORIAL-MULTIVARIATE-VALUED-ROOT-PAIR-LIFT-TEST"
               ]
+            },
+            {
+              "path": "factorial/image-rigidity/MULTIVARIATE_DISTINCT_SLOPE_CHARACTER_OBSTRUCTION.md",
+              "locator": "Propositions 2.3 and 4.2, initial-matroid comparison for the reduction of the two-root evaluation constraints",
+              "role": "context",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-DISTINCT-SLOPE-CHARACTER-OBSTRUCTION"
+              ]
             }
           ]
         },
@@ -647159,6 +647512,32 @@
               "role": "context",
               "nodes": [
                 "FACTORIAL-MULTIVARIATE-TWO-COUNT-GROUP-RATIONAL-BIAS-NONLIFTING"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-SFC-KUHLMANN-LOMBARDI-PERDRY-VALUED-QE",
+          "title": "Dynamic Computations Inside the Algebraic Closure of a Valued Field",
+          "citation": "Franz-Viktor Kuhlmann, Henri Lombardi and Hervé Perdry, Valuation Theory and Its Applications II, Fields Institute Communications 33 (2003), 133–156.",
+          "identifiers": {
+            "arxiv": "2202.05512"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2202.05512"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the two-sorted quantifier elimination statement and the valued coefficient field hypotheses.",
+          "uses": [
+            {
+              "path": "factorial/image-rigidity/MULTIVARIATE_UNIT_RESIDUE_ROOT_PAIRS.md",
+              "locator": "Theorem 3.16, effective quantifier elimination in the algebraic closure of a computable valued coefficient field",
+              "role": "mathematical_input",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-UNIT-RESIDUE-TWO-ROOT-FEASIBILITY"
               ]
             }
           ]
@@ -890432,6 +890811,170 @@
             }
           ],
           "explanation": "Two balanced affine count groups, rational-bias auxiliary polynomial and differential rank exclusion."
+        },
+        {
+          "path": "factorial/image-rigidity/MULTIVARIATE_VALUED_FIBER_FACTORIAL_CHARACTERS.md",
+          "sha256": "886434d25b16d6d7a7f4ffdcff6e75c22cddc133442e1fe83e28f7abc85c276c",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-VALUED-FIBER-CHARACTER-SUPPORT",
+            "FACTORIAL-MULTIVARIATE-SPARSE-STRICT-CROSS-ORDER-CHARACTERS"
+          ],
+          "dependencies": [
+            "FACTORIAL-MULTIVARIATE-VALUED-ROOT-PAIR-LIFT-TEST",
+            "FACTORIAL-MULTIVARIATE-VALUED-FIBER-CHARACTER-SUPPORT",
+            "FACTORIAL-MULTIVARIATE-POSITIVE-DIFFUSE-EXCEPTION-SIGNED-JETS",
+            "FACTORIAL-MULTIVARIATE-DIFFUSE-SUBRESULTANT-MOVING-PRIME-DEPTH"
+          ],
+          "gaps": [
+            "GAP-FACTORIAL-MULTIVARIATE-UNRESTRICTED-POSITIVE-CONTACT-NONLIFTING"
+          ],
+          "statements": [],
+          "explanation": "Reduced evaluation fibers, extra unit precision bound, sparse strict two-radius contrasts and a finite face census."
+        },
+        {
+          "path": "factorial/image-rigidity/verify_multivariate_sparse_character_faces.py",
+          "sha256": "520d887a829b561616fe27aa6edefe2d32deb35b9cd75eda07aee038d28923ed",
+          "role": "evidence",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-SPARSE-STRICT-CROSS-ORDER-CHARACTERS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact frozen terminal-fifteen census of the full four-slot face patterns."
+        },
+        {
+          "path": "factorial/image-rigidity/MULTIVARIATE_DISTINCT_SLOPE_CHARACTER_OBSTRUCTION.md",
+          "sha256": "e12ff067152bf660f94491944774ba478bd5b2840ea6b00d9f95f8b109381979",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-DISTINCT-SLOPE-CHARACTER-OBSTRUCTION",
+            "FACTORIAL-MULTIVARIATE-TWO-DISTINCT-SLOPE-CHARACTER-MENUS"
+          ],
+          "dependencies": [
+            "FACTORIAL-MULTIVARIATE-VALUED-FIBER-CHARACTER-SUPPORT",
+            "FACTORIAL-MULTIVARIATE-POSITIVE-DIFFUSE-EXCEPTION-SIGNED-JETS",
+            "FACTORIAL-MULTIVARIATE-BALANCED-ROW-LOCAL-COEFFICIENT-INTERPOLATION"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Distinct-slope binomial secants, centroid obstruction, and a two-menu terminal-fifteen alternative."
+        },
+        {
+          "path": "factorial/image-rigidity/MULTIVARIATE_IRRATIONAL_BIAS_CLOCK_BOUNDARY.md",
+          "sha256": "8a9a5929b826ff0554f1e3f9623c76c76276c45caa30ba1ff8608d2f111d173c",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-GAUSSIAN-CLOCK-DEPENDENCE-DECISION",
+            "FACTORIAL-MULTIVARIATE-LINKED-INDEPENDENT-GAUSSIAN-CLOCKS",
+            "FACTORIAL-MULTIVARIATE-TWO-COUNT-LOG-RELATION-NONLIFTING"
+          ],
+          "dependencies": [
+            "FACTORIAL-MULTIVARIATE-DIFFUSE-PHYSICAL-EXCEPTION-POINTS",
+            "FACTORIAL-MULTIVARIATE-PF-TWO-DECONVOLUTION-COLLISIONS",
+            "FACTORIAL-MULTIVARIATE-TWO-COUNT-GROUP-RATIONAL-BIAS-NONLIFTING",
+            "FACTORIAL-MULTIVARIATE-OPPOSED-TWO-CLOCK-DEPENDENCE",
+            "FACTORIAL-MULTIVARIATE-OPPOSED-EFFECTIVE-RATIONAL-CONTACTS"
+          ],
+          "gaps": [
+            "GAP-FACTORIAL-MULTIVARIATE-UNRESTRICTED-POSITIVE-CONTACT-NONLIFTING"
+          ],
+          "statements": [],
+          "explanation": "Finite dependence decision, linked positive-law independent-clock example, and effective nonlifting given a relation."
+        },
+        {
+          "path": "factorial/image-rigidity/verify_multivariate_irrational_bias_clock_boundary.py",
+          "sha256": "32b4b03f047e89ffe102cbc431b62b218b62fb8f17b7db668bbdcdc7498a803e",
+          "role": "evidence",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-LINKED-INDEPENDENT-GAUSSIAN-CLOCKS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact transverse four-atom terminal-three independent-clock replay."
+        },
+        {
+          "path": "factorial/image-rigidity/MULTIVARIATE_UNIT_RESIDUE_ROOT_PAIRS.md",
+          "sha256": "29d660d00f2b31eec2d24092a706c06e9dc27e3ef2f78784eeba2a312ccb404f",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-UNIT-RESIDUE-TWO-ROOT-FEASIBILITY",
+            "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-UNIT-RESIDUE-CERTIFICATES"
+          ],
+          "dependencies": [
+            "FACTORIAL-MULTIVARIATE-VALUED-ROOT-PAIR-LIFT-TEST",
+            "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-TROPICAL-MINORS",
+            "FACTORIAL-MULTIVARIATE-VALUED-ROOT-PAIR-TERMINAL-FIFTEEN"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Effective finite unit-box feasibility and practical scaled Sylvester certificates."
+        },
+        {
+          "path": "factorial/image-rigidity/verify_multivariate_unit_residue_pairs.py",
+          "sha256": "6b919c63a190498fa2ea67f878d3b3bd609b1c2b7a1a5f14a0d4f3341e13b2f5",
+          "role": "evidence",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-UNIT-RESIDUE-CERTIFICATES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact unit-digit diagnostics, finite comparison and the one-digit infinite progression."
+        },
+        {
+          "path": "factorial/image-rigidity/multivariate_unit_residue_pairs_verification.json",
+          "sha256": "5536bc1599fa8f44c0a1589e4c5b98a8a6817fba56a58d71544682d32d1ee32a",
+          "role": "evidence",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-UNIT-RESIDUE-CERTIFICATES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Frozen unit-depth counts and certifying progression parameters."
+        },
+        {
+          "path": "factorial/image-rigidity/verify_multivariate_distinct_slope_characters.py",
+          "sha256": "478e2ada6a6659ece4b0c1e562ffd42382b8626ee4f65b79627f77b7ca4ac6a0",
+          "role": "evidence",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-DISTINCT-SLOPE-CHARACTER-OBSTRUCTION"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact frozen valuation census of pairs of distinct binomial shared slopes."
+        },
+        {
+          "path": "factorial/image-rigidity/SFC_QUADRATIC_TRUNCATION_CONTACT_SLICES.md",
+          "sha256": "2fb2790edc91ad35295ecb8f12a211340ddc4a6c4fce027aff1f2d2ac09236ad",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-SFC-ALIGNED-QUADRATIC-TRUNCATION-SLICES"
+          ],
+          "dependencies": [
+            "SRC-FACTORIAL-SFC-MONOMIAL-LINEAR-CONTACT-BOUND"
+          ],
+          "gaps": [
+            "GAP-SFC-PRIMITIVE-MARKED-COMPOSITION-CONTACT"
+          ],
+          "statements": [],
+          "explanation": "Two-group moment comparison, an unbounded three-group congruence slice, and a sharp primitive degree-(5,2) example."
+        },
+        {
+          "path": "factorial/image-rigidity/verify_sfc_quadratic_truncation_contact.py",
+          "sha256": "5e84cb787889b1148237b05a4e3a3bd992387efd95029b26d92c2f0b3331ceeb",
+          "role": "evidence",
+          "claims": [
+            "FACTORIAL-SFC-ALIGNED-QUADRATIC-TRUNCATION-SLICES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact degree-two through degree-four binomial coefficient expansions and reduction at three."
         }
       ]
     },

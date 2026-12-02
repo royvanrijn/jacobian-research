@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2070 cited resources; 627 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2071 cited resources; 627 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-252 scoped comparisons name 603 DAG nodes, including 186 of 5263 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+252 scoped comparisons name 603 DAG nodes, including 186 of 5273 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -805,6 +805,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [DLMF, Gamma Function, Infinite Products](https://dlmf.nist.gov/5.8.E2) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-PF-SIGNED-GAMMA-STRUCTURE, FACTORIAL-MULTIVARIATE-PF-TWO-DECONVOLUTION-COLLISIONS |
 | [Does the Jones polynomial detect the unknot?](https://arxiv.org/pdf/math/0012086) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT, JONES-BIGELOW-SPECIALIZED-WITNESS-POWERS |
 | [Drei Sätze über die n-dimensionale euklidische Sphäre](https://doi.org/10.4064/fm-20-1-177-190) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-PIS-BORSUK-ULAM-ODD-MAP, PIS-MAXIMIZER-BISECTING-REFLECTION-COPIES |
+| [Dynamic Computations Inside the Algebraic Closure of a Valued Field](https://arxiv.org/pdf/2202.05512) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-UNIT-RESIDUE-TWO-ROOT-FEASIBILITY |
 | [Dynamic Newton--Puiseux Theorem](https://arxiv.org/abs/1304.6770v2) | paper | citation_only | not retained; citation/application boundary recorded | 4 uses;  |
 | Dynamics in One Complex Variable | book | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Dynamics of holomorphic correspondences on Riemann surfaces](https://arxiv.org/abs/1808.10130) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MONOMIAL-LINEAR-UNIFORM-CONTACT-AND-INITIAL-WINDOW |
@@ -2250,7 +2251,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Trees](https://doi.org/10.1007/978-3-642-61856-7) | book | application_pending | not retained; citation/application boundary recorded | 6 uses;  |
 | [Triangulation of semi-analytic sets](https://www.numdam.org/item/ASNSP_1964_3_18_4_449_0.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-PIS-SEMIALGEBRAIC-GRAPH-AND-PUISEUX-ENDS, PIS-THREE-CELL-CONNECTED-ALGEBRAIC-END-RIGIDITY |
 | [Triples of Consecutive Powerful Numbers: Pell Addresses, a Height Inequality, and Witnesses](https://doi.org/10.5281/zenodo.23127702) | preprint | source_read | not retained; citation/application boundary recorded | 1 uses; ERDOS-364-PELL-MINIMAL-REPAIR |
-| [Tropical Linear Spaces](https://arxiv.org/pdf/math/0410455) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-VALUED-ROOT-PAIR-LIFT-TEST |
+| [Tropical Linear Spaces](https://arxiv.org/pdf/math/0410455) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; FACTORIAL-MULTIVARIATE-DISTINCT-SLOPE-CHARACTER-OBSTRUCTION, FACTORIAL-MULTIVARIATE-VALUED-ROOT-PAIR-LIFT-TEST |
 | [Twin primes and the parity problem](https://mrammurty-ai.github.io/TwinPrimes-Parity.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; GAP-REFLECTED-PRIME-GAUSSIAN-NORM-POINTWISE |
 | [Twin squareful numbers](https://doi.org/10.1017/S144678871200016X) | paper | source_read | [arithmetic/sources/chan-twin-squareful-2012.pdf](arithmetic/sources/chan-twin-squareful-2012.pdf) :: Theorems 3–4 and complete fixed-shift proof | 3 uses; ARITH-ERDOS943-2026-LITERATURE-TRANSFER-BOUNDARIES, ARITH-ERDOS943-SQUAREFULL-REPRESENTATIONS-FIVE-FOURTEENTHS, ARITH-ERDOS943-SQUAREFULL-REPRESENTATIONS-SEVEN-NINETEENTHS |
 | [Twins of powerful numbers](https://doi.org/10.7169/facm/2013.49.2.12) | paper | source_read | not retained; citation/application boundary recorded | 7 uses; ARITH-ERDOS943-2026-LITERATURE-TRANSFER-BOUNDARIES, ARITH-ERDOS943-SQUAREFULL-REPRESENTATIONS-FIVE-FOURTEENTHS, ARITH-ERDOS943-SQUAREFULL-REPRESENTATIONS-ONE-THIRD, ARITH-ERDOS943-SQUAREFULL-REPRESENTATIONS-SEVEN-NINETEENTHS, ARITH-ERDOS943-SQUAREFULL-REPRESENTATIONS-THREE-TENTHS, ARITH-POWERFUL-SUM-GRAPH-BOUND |
