@@ -8,9 +8,9 @@ developing results, changing their evidence, or preparing manuscripts. It covers
 repository hygiene, mathematical validity, paper writing and review requirements.
 
 Keep a single source of truth for this project. Do all new research in the
-canonical Ubuntu-24.04 WSL checkout at `/home/royvanrijn/src/jacobian-research`
-or a linked Git worktree that shares its Git directory. Record the results and
-their supporting evidence in this repository. Use `royvanrijn/jacobian-research`
+canonical Ubuntu-24.04 WSL checkout at `/home/royvanrijn/src/jacobian-research`.
+Work and commit directly on `main`. Record the results and their supporting
+evidence in this repository. Use `royvanrijn/jacobian-research`
 as the project's sole GitHub repository. Follow the
 [canonical workspace instructions](working-guide/REPOSITORY.md#canonical-workspace)
 to verify the checkout before starting.
