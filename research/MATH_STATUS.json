@@ -6039,6 +6039,37 @@
         },
         {
           "state": "proved",
+          "checker": "plurality-stability/check_three_cell_affine_torque.py",
+          "artifact_hash": "sha256:8dfe4eb03ba733269b18add9313700b4cf27d0c7625c7be54fd9f5e7294d84b2",
+          "evidence": [],
+          "proof_type": "written analytic proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "id": "PIS-THREE-CELL-NEAR-ONE-FORCE-TORQUE-ANNULAR-SYNCHRONIZATION",
+          "canonical_source": "plurality-stability/THREE_CELL_NEAR_ONE_AFFINE_TORQUE.md",
+          "title": "Force and corrected torque synchronize affine arm offsets under quantitative annular collar hypotheses",
+          "scope": "Local arc stresses give force and centered moment calibrations. The exact flux lines have quantitative concurrency and one common regular orientation. Binary force magnitude error is quadratic in the slope relative to an affine arm. The transport estimate AF16 yields a strip fit on an entire annulus if uniform binary graph collars, calibrated arcs, common cyclic labels and deep joining paths are supplied. Uniform hypotheses for arbitrary maximizers remain open.",
+          "verification_note": "Conditional cut-to-line calibration, corrected force and torque transport, and explicit Gaussian radial moment estimates.",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_affine_torque.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Quadratic coefficient in the Euclidean force magnitude error",
+              "sense": "upper",
+              "expression": "6 phi(0)",
+              "domain": "Lipschitz binary graph compared in its fitted tangent coordinates",
+              "parameters": {
+                "slope": "lambda<=1"
+              }
+            }
+          ]
+        },
+        {
+          "state": "proved",
           "checker": null,
           "artifact_hash": null,
           "evidence": [],
@@ -6053,6 +6084,41 @@
           "title": "A stationary binary graph has a local pose-relative variance bound on long collars",
           "scope": "A bounded ordinary binary graph with score residual epsilon on [-2R,2R] has weighted squared-difference energy at most 2 phi(0) H^2/R + 8 epsilon H R on [-R,R]. For a fixed central interval a neighboring-cell chain bounds the variance modulo its constant translation. The explicit Gaussian-score transfer uses a graph-agreement neighborhood. This graph theorem does not give junction decay.",
           "verification_note": "Symmetric linearization of the binary score, a cutoff product identity, and an unpinned one-dimensional variance estimate."
+        },
+        {
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_affine_torque.py",
+          "artifact_hash": "sha256:8dfe4eb03ba733269b18add9313700b4cf27d0c7625c7be54fd9f5e7294d84b2",
+          "evidence": [],
+          "proof_type": "written analytic proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "id": "PIS-THREE-CELL-NEAR-ONE-PRICE-FREE-AFFINE-SLOPE-DECAY",
+          "canonical_source": "plurality-stability/THREE_CELL_NEAR_ONE_AFFINE_TORQUE.md",
+          "title": "Stationary Gaussian binary slopes have price-free forcing and quantitative affine decay",
+          "scope": "For a Lipschitz binary graph the slope obeys a symmetric integral equation. A finite-collar cutoff gives affine approximation with a slope energy bounded by 2 phi(0) Lambda^2/R + 8 epsilon_1 Lambda R and independent of total graph height oscillation. The actual adjusted tie removes constant score prices in the explicit Gaussian derivative residual. A separate finite-difference estimate uses only a score residual.",
+          "verification_note": "Written cutoff, interval variance, derivative kernel-transfer and translation estimates. Gaussian moment and conditional numerical margins checked directly.",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_affine_torque.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Central affine approximation error of the graph height",
+              "sense": "upper",
+              "expression": "1.4*10^-8",
+              "domain": "Actual Gaussian pair with the Lipschitz graph and agreement conditions of AF5",
+              "parameters": {
+                "R": "10^8",
+                "radius": "M=5",
+                "lip": "10^-6",
+                "depth": "20",
+                "noise": "e<=10^-23"
+              }
+            }
+          ]
         },
         {
           "state": "proved",
@@ -6676,6 +6742,23 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written proof, with scope confined to the stated competitor class or maximizer regime."
+        },
+        {
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written analytic proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "id": "PIS-THREE-CELL-NEAR-ONE-CORRECTED-GAUSSIAN-TORQUE",
+          "canonical_source": "plurality-stability/THREE_CELL_NEAR_ONE_AFFINE_TORQUE.md",
+          "title": "A midpoint correction gives exact Gaussian torque conservation about the Gaussian center",
+          "scope": "The symmetric weighted stationary Gaussian stress has the corrected rotational flux AF7. Its source is zero at the physical Gaussian center and proportional to the physical pivot offset elsewhere. The pressure has no torque along circular cuts centered at the chosen pivot.",
+          "verification_note": "The antisymmetric ordered-pair torque defect is the divergence of an explicit segment flux. The remaining midpoint and pressure terms are radial about the physical Gaussian center."
         },
         {
           "state": "proved",
@@ -13387,6 +13470,52 @@
         },
         {
           "state": "proved",
+          "checker": "plurality-stability/check_three_cell_signed_contact_high_band_subtrees.py",
+          "artifact_hash": "sha256:b993c1432ae49f3eda55cdb2942fc9e5f1bd91afd3c323172d6feae65f4922c3",
+          "evidence": [
+            "plurality-stability/three_cell_signed_contact_high_band_subtrees_verification.json.xz",
+            "plurality-stability/three_cell_signed_contact_band_frontier_broad_verification.json.xz"
+          ],
+          "proof_type": "directed interval arithmetic and exact rational shared-head subtree replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "id": "PIS-THREE-CELL-SIGNED-CONTACT-BROAD-ROOT-AND-HIGHER-SHARED-HEAD-SUBTREES",
+          "canonical_source": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
+          "title": "Full-root replay and directed higher-band subtrees transfer the shared-head method beyond three quarters",
+          "scope": "A full-root archive certifies uniform leaf exclusions on [79/100,91/100] without conditional anchors, leaving 20253 boxes and 2516 representatives before overlays. Nine shared-head geometric parents close throughout the broad interval. Eight and four additional conic parents close on [849/1000,851/1000] and [1799/2000,1801/2000]. With earlier disjoint unsigned witnesses, the remaining counts are 2507 broad, 2498 near .85 and 2502 near .90.",
+          "verification_note": "Three original-root archives, identical subdivision shapes, fixed spatial kernel, exact variable-contact rate rows, and separately directed overlays.",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_signed_contact_high_band_subtrees.py --verify --workers 8"
+          ],
+          "bounds": [
+            {
+              "quantity": "Remaining original moment representatives",
+              "sense": "upper",
+              "expression": "2507",
+              "domain": "Band [79/100,91/100] with its broad shared-head overlay",
+              "parameters": {}
+            },
+            {
+              "quantity": "Remaining original moment representatives",
+              "sense": "upper",
+              "expression": "2498",
+              "domain": "Band [849/1000,851/1000] with the broad, narrow and prior unsigned overlays",
+              "parameters": {}
+            },
+            {
+              "quantity": "Remaining original moment representatives",
+              "sense": "upper",
+              "expression": "2502",
+              "domain": "Band [1799/2000,1801/2000] with the broad, narrow and prior unsigned overlays",
+              "parameters": {}
+            }
+          ]
+        },
+        {
+          "state": "proved",
           "checker": "plurality-stability/check_three_cell_signed_contact_parametric_cone.py",
           "artifact_hash": "sha256:ceae769b44443cb7d81e391ef46e4bf442227023ed07b25df3a5e289495e0fda",
           "evidence": [
@@ -13619,6 +13748,67 @@
         },
         {
           "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "plurality-stability/three_cell_signed_contact_rearrangement_probe.py",
+            "plurality-stability/three_cell_signed_contact_rearrangement_experiment.json"
+          ],
+          "proof_type": "written pullback and Gram inequalities with a separate numerical pilot",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "id": "PIS-THREE-CELL-SIGNED-CONTACT-PRODUCT-FREE-REARRANGEMENT-CONES",
+          "canonical_source": "plurality-stability/THREE_CELL_SIGNED_CONTACT_REARRANGEMENTS.md",
+          "title": "Fixed measure-preserving rearrangements give product-free Hermite and Mehler competitor cuts",
+          "scope": "A fixed Gaussian-measure-preserving Markov competitor gives a convex necessary energy bound from the retained Hermite head. Piecewise signed-coordinate permutations of equal panels supply exact pulled-back probes from the same Mehler assignments. General quantile-coordinate maps can be tested with a shared regression residual Gram budget. The 13 matched numerical baselines show no violations for the tested piecewise orthogonal and degree-eight quantile probes. This numerical result does not advance the directed frontier.",
+          "verification_note": "Purification of a balanced fractional competitor, exact Gaussian kernel symmetries and a Bessel Gram projection.",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 .venv/bin/python research/plurality-stability/three_cell_signed_contact_rearrangement_probe.py --workers 7 --degree 8 --output /tmp/three_cell_signed_contact_rearrangement_experiment.json"
+          ]
+        },
+        {
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_signed_contact_panel_rearrangements.py",
+          "artifact_hash": "sha256:be623aa3511daeb7111f8459c1ad4e0c8551570120e902b539d0b60ae19d5fa4",
+          "evidence": [
+            "plurality-stability/three_cell_signed_contact_panel_rearrangements_verification.json"
+          ],
+          "proof_type": "directed Gaussian kernel enclosures and exact integer vertex enumeration",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "id": "PIS-THREE-CELL-SIGNED-CONTACT-PANEL-AVERAGE-COMPETITOR-OBSTRUCTION",
+          "canonical_source": "plurality-stability/THREE_CELL_SIGNED_CONTACT_REARRANGEMENTS.md",
+          "title": "Balanced four-by-four panel averages are strictly suboptimal at every positive correlation",
+          "scope": "Every balanced fractional profile constant on the 16 equal-mass Gaussian quantile rectangles has noise stability strictly below the regular three-sector simplex for 0<rho<1. Hence all panel-permutation competitors on this 4-by-4 grid give redundant cuts. The proof uses two exact transportation-vertex classes, first-weight and total-norm endpoint estimates, and a directed 102-interval compact cover.",
+          "verification_note": "The rounded entry upper bounds hold at the vertices of the true positive-semidefinite objective, with exact integer maximization.",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_signed_contact_panel_rearrangements.py --verify research/plurality-stability/three_cell_signed_contact_panel_rearrangements_verification.json"
+          ],
+          "bounds": [
+            {
+              "quantity": "Total squared label norm",
+              "sense": "upper",
+              "expression": "23/24",
+              "domain": "Balanced fractional profiles on the 4-by-4 Gaussian quantile grid",
+              "parameters": {}
+            },
+            {
+              "quantity": "First homogeneous Hermite weight",
+              "sense": "upper",
+              "expression": "0.341588552",
+              "domain": "Balanced fractional profiles on the 4-by-4 Gaussian quantile grid",
+              "parameters": {}
+            }
+          ]
+        },
+        {
+          "state": "proved",
           "checker": "plurality-stability/check_three_cell_signed_contact_exact_head.py",
           "artifact_hash": "sha256:bad929b781d35ce42138166440667df438d5ea3af77b745f9f34fae328a963db",
           "evidence": [
@@ -13692,6 +13882,44 @@
               "sense": "upper",
               "expression": "2245",
               "domain": "Original-root band archive at rho in [7491/10000,7509/10000]",
+              "parameters": {}
+            }
+          ]
+        },
+        {
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_signed_contact_directional_batch.py",
+          "artifact_hash": "sha256:ec3f17e91d8bc4928b2c3e5e793134d96512651e2b4fb0c664f2cf3284579130",
+          "evidence": [
+            "plurality-stability/three_cell_signed_contact_directional_batch_verification.json.xz"
+          ],
+          "proof_type": "directed interval arithmetic and exact rational shared-head subtree replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "id": "PIS-THREE-CELL-SIGNED-CONTACT-DIRECTED-SHARED-HEAD-BATCH",
+          "canonical_source": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
+          "title": "Adaptive shared-head batch replay closes 175 additional original three-quarter-band representatives",
+          "scope": "An adaptive two-batch selection and exact scan give 175 entire new original-root parent exclusions through [749/1000,751/1000]. The retained proof has 1873 exact leaves, 156 plain SOCP rays and two endpoint chains. After earlier overlays the wide and common narrower bands retain 2072 and 2070 representatives, respectively.",
+          "verification_note": "The complete subtrees exclude all their moment points. The overlay skips every earlier exact-head, principal and signed chain lineage.",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_signed_contact_directional_batch.py --verify --workers 8"
+          ],
+          "bounds": [
+            {
+              "quantity": "Remaining original moment representatives",
+              "sense": "upper",
+              "expression": "2072",
+              "domain": "Band [749/1000,751/1000] with existing overlays and new batch",
+              "parameters": {}
+            },
+            {
+              "quantity": "Remaining original moment representatives",
+              "sense": "upper",
+              "expression": "2070",
+              "domain": "Band [7491/10000,7509/10000] with existing overlays and new batch",
               "parameters": {}
             }
           ]
@@ -337657,7 +337885,7 @@
         "id": "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
         "kind": "goal",
         "title": "Balanced three-cell Standard Simplex Conjecture at every positive correlation",
-        "scope": "Prove global Gaussian simplex optimality and equality rigidity for balanced measurable three-cell partitions in every d>=2 at every 0<rho<1, then obtain the balanced low-influence three-candidate plurality corollary. The explicit lower interval reaches 1731/2500, and the exact near-one result gives a qualitative interval adjacent to one. Closing the remaining intermediate range requires excluding a nonsimplex maximizer tied at a transition correlation. The unrestricted optimal value equals the supremum over balanced conical partitions across finite dimensions. Every adjacent conical plateau has the simplex value. Plateaus in arbitrarily large dimensions would force the unrestricted simplex value. This remains open at general correlations. Axial conical optimizers are excluded and the radial spectator class has an exact asymptotic value loss. Neither result gives a plateau for unrestricted conical values. Near-maximizers are compact modulo embeddings in arbitrary ambient dimensions. Unrestricted conical optima have the same first-order loss as radial spectator optima. Any sequence approaching a nonsimplex planar maximizer pays its strictly positive radial dilation coefficient at order 1/n, without assumptions on angular slice masses. This yields the asymptotic rate for a suboptimal simplex. The dimension-independent global comparison remains open. Measurable local growth is uniform over all ambient dimensions on compact interior bands. Combined with first-order conical comparison it gives the exact scaled delay of a possible conical transition behind a planar one. A planar nonsimplex tie is still possible under these restrictions. The ordinary centroid condition together with every sharp two-time posterior perimeter inequality still permits an incompatible adaptive rule beating simplex agreement. A valid argument must retain the common endpoint restriction or use actual score geometry. The triangle-only agreement relaxation is false as a global proof route. The fractional obstruction is outside the class of ordinary partitions. Even imposing PSD and every four-point three-label convex-hull test leaves a strict relaxed objective gap above the simplex near one. The three-ribbon witness is fractional and fails finite label consistency at level five before rotation averaging. Bare unanchored label-pair positivity strictly overestimates the simplex at every positive correlation. This is a relaxation obstruction even in the plane, not a new ordinary correlation interval. The posterior lift can tie an actual maximizer at one nontrivial scale only when the input is a simplex. Establishing such a step at general correlations requires new global control on actual maximizers. Nontrivial balanced complementary patches of actual co-maximizers in distinct planes are strictly suboptimal. At a right contact, generic appropriately labeled simplex orientations give the same strictness for cuts in the common plane. These restrictions concern recombination and leave the existence of nonsimplex ties open. Stationary winner tails cannot have persistent fixed-period oscillations; their score derivatives are logarithmically integrable in fixed strips. A distant pocket requires exterior interaction near its contracted center. If no centered circle contains all three strict winners, a noncollinear triple forces an exact circular wall and a radial moat, and collinear cusps match the circle to low order. Reflected affine wedges are strictly optimized at the simplex, and a reflected maximizing graph with an affine asymptote of slope at most one is simplicial. Global maximizers have no bounded whole labels by translation degree. Connected strict winners therefore give one proper tripod. The unrestricted regularity and rigidity of its ends and the possibility of disconnected winners remain open. The full discrete outward limit of every balanced three-cell maximizing partition is now ordinary and its scaled essential-interface distances converge to a closed null set. In the connected proper-tripod branch local C1 sheet convergence to a regular limit rules out coalescing layers. Arbitrary limiting-interface regularity, possible winding or curvature, and disconnected maximizing partitions remain unresolved. The constrained adaptive calibration holds near the simplex orbit. A fixed maximizing shape has an exact quadratic adaptive correlation response and, if nonsimplex, has isolated normal saturation and a balanced radial shape probe. These constraints leave strict adaptive comparison between different tied shapes unresolved. At correlation 3/4, the joint radial comparison is certified for circular masses within 11/40 of 1/3 and in an ordinary radial L2 neighborhood of the constant profile. The first-tilt quartic envelope has an exact feasible obstruction, and the complete joint radial cover remains open. At 3/4, retaining radial degrees two and four and angular parity excludes E<=73/500 or M<=11/50, including for the independently centered-arc envelope. The signed finite-degree right-contact route has a directed local degree-two certificate at 3/4. Through 3/4, every right-contact maximizer in the plane has both radial mixing and impurity above 61/200. Transport stationarity and second variation give further finite Hermite constraints on actual maximizers. No distant signed comparison is yet certified. Rescaled Gaussian windows give a strict shape gain and an exact correlation and price budget, while scalar simultaneous balance near unit variance fails for nonsimplex maximizers. A rightmost nonsimplex equality contact gives conditional strict upper anchors. Coarse near-one localization has an effective finite test, while the noise-scale chart needs additional rigidity. Shared-spectrum cone inequalities exclude specified boxes uniformly on [37/50,19/25] and [79/100,91/100]. Complete interval covers remain open. Microscopic and mesoscopic model tests now give a terminating multiscale route to a computable near-one threshold. Numerical threshold evaluation and complete middle-band coverage remain open. A directed subdivision now covers the original moment root throughout [749/1000,751/1000] with 19227 unresolved leaves. Quantitative recoloring and explicit near-one comparison constants are available under the stated local and chart hypotheses. Neighboring-fiber propagation gives polynomial pinned tripod coercivity. A complete explicit relative comparison budget is available conditional on quantitative chart and confinement inputs. A signed conic overlay removes three original-root leaves on [749999/10^6,750001/10^6]. A volume-neutral microscopic model comparison gives a linear fit bound conditional on compatible local masses and annular fit. Wider inner tubes give an explicit positive relative chart comparison at cutoff radius nine under stated geometric assumptions. Distributed microscopic volume repair keeps the central pose and has quadratic length cost. Pose-relative local coercivity removes the exterior radius from the central Euclidean fit constant. Directed actual-head tests and prior overlays leave 2248 representative boxes on [.749,.751]. Averaged annular gluing, broad binary score-level repairs and a local variance estimate on actual binary graphs  sharpen the conditional localization route. A complete principal-parent proof leaves 2247 representatives on [.749,.751].",
+        "scope": "Prove global Gaussian simplex optimality and equality rigidity for balanced measurable three-cell partitions in every d>=2 at every 0<rho<1, then obtain the balanced low-influence three-candidate plurality corollary. The explicit lower interval reaches 1731/2500, and the exact near-one result gives a qualitative interval adjacent to one. Closing the remaining intermediate range requires excluding a nonsimplex maximizer tied at a transition correlation. The unrestricted optimal value equals the supremum over balanced conical partitions across finite dimensions. Every adjacent conical plateau has the simplex value. Plateaus in arbitrarily large dimensions would force the unrestricted simplex value. This remains open at general correlations. Axial conical optimizers are excluded and the radial spectator class has an exact asymptotic value loss. Neither result gives a plateau for unrestricted conical values. Near-maximizers are compact modulo embeddings in arbitrary ambient dimensions. Unrestricted conical optima have the same first-order loss as radial spectator optima. Any sequence approaching a nonsimplex planar maximizer pays its strictly positive radial dilation coefficient at order 1/n, without assumptions on angular slice masses. This yields the asymptotic rate for a suboptimal simplex. The dimension-independent global comparison remains open. Measurable local growth is uniform over all ambient dimensions on compact interior bands. Combined with first-order conical comparison it gives the exact scaled delay of a possible conical transition behind a planar one. A planar nonsimplex tie is still possible under these restrictions. The ordinary centroid condition together with every sharp two-time posterior perimeter inequality still permits an incompatible adaptive rule beating simplex agreement. A valid argument must retain the common endpoint restriction or use actual score geometry. The triangle-only agreement relaxation is false as a global proof route. The fractional obstruction is outside the class of ordinary partitions. Even imposing PSD and every four-point three-label convex-hull test leaves a strict relaxed objective gap above the simplex near one. The three-ribbon witness is fractional and fails finite label consistency at level five before rotation averaging. Bare unanchored label-pair positivity strictly overestimates the simplex at every positive correlation. This is a relaxation obstruction even in the plane, not a new ordinary correlation interval. The posterior lift can tie an actual maximizer at one nontrivial scale only when the input is a simplex. Establishing such a step at general correlations requires new global control on actual maximizers. Nontrivial balanced complementary patches of actual co-maximizers in distinct planes are strictly suboptimal. At a right contact, generic appropriately labeled simplex orientations give the same strictness for cuts in the common plane. These restrictions concern recombination and leave the existence of nonsimplex ties open. Stationary winner tails cannot have persistent fixed-period oscillations; their score derivatives are logarithmically integrable in fixed strips. A distant pocket requires exterior interaction near its contracted center. If no centered circle contains all three strict winners, a noncollinear triple forces an exact circular wall and a radial moat, and collinear cusps match the circle to low order. Reflected affine wedges are strictly optimized at the simplex, and a reflected maximizing graph with an affine asymptote of slope at most one is simplicial. Global maximizers have no bounded whole labels by translation degree. Connected strict winners therefore give one proper tripod. The unrestricted regularity and rigidity of its ends and the possibility of disconnected winners remain open. The full discrete outward limit of every balanced three-cell maximizing partition is now ordinary and its scaled essential-interface distances converge to a closed null set. In the connected proper-tripod branch local C1 sheet convergence to a regular limit rules out coalescing layers. Arbitrary limiting-interface regularity, possible winding or curvature, and disconnected maximizing partitions remain unresolved. The constrained adaptive calibration holds near the simplex orbit. A fixed maximizing shape has an exact quadratic adaptive correlation response and, if nonsimplex, has isolated normal saturation and a balanced radial shape probe. These constraints leave strict adaptive comparison between different tied shapes unresolved. At correlation 3/4, the joint radial comparison is certified for circular masses within 11/40 of 1/3 and in an ordinary radial L2 neighborhood of the constant profile. The first-tilt quartic envelope has an exact feasible obstruction, and the complete joint radial cover remains open. At 3/4, retaining radial degrees two and four and angular parity excludes E<=73/500 or M<=11/50, including for the independently centered-arc envelope. The signed finite-degree right-contact route has a directed local degree-two certificate at 3/4. Through 3/4, every right-contact maximizer in the plane has both radial mixing and impurity above 61/200. Transport stationarity and second variation give further finite Hermite constraints on actual maximizers. No distant signed comparison is yet certified. Rescaled Gaussian windows give a strict shape gain and an exact correlation and price budget, while scalar simultaneous balance near unit variance fails for nonsimplex maximizers. A rightmost nonsimplex equality contact gives conditional strict upper anchors. Coarse near-one localization has an effective finite test, while the noise-scale chart needs additional rigidity. Shared-spectrum cone inequalities exclude specified boxes uniformly on [37/50,19/25] and [79/100,91/100]. Complete interval covers remain open. Microscopic and mesoscopic model tests now give a terminating multiscale route to a computable near-one threshold. Numerical threshold evaluation and complete middle-band coverage remain open. A directed subdivision now covers the original moment root throughout [749/1000,751/1000] with 19227 unresolved leaves. Quantitative recoloring and explicit near-one comparison constants are available under the stated local and chart hypotheses. Neighboring-fiber propagation gives polynomial pinned tripod coercivity. A complete explicit relative comparison budget is available conditional on quantitative chart and confinement inputs. A signed conic overlay removes three original-root leaves on [749999/10^6,750001/10^6]. A volume-neutral microscopic model comparison gives a linear fit bound conditional on compatible local masses and annular fit. Wider inner tubes give an explicit positive relative chart comparison at cutoff radius nine under stated geometric assumptions. Distributed microscopic volume repair keeps the central pose and has quadratic length cost. Pose-relative local coercivity removes the exterior radius from the central Euclidean fit constant. Directed actual-head tests and prior overlays leave 2248 representative boxes on [.749,.751]. Averaged annular gluing, broad binary score-level repairs and a local variance estimate on actual binary graphs  sharpen the conditional localization route. A complete principal-parent proof leaves 2247 representatives on [.749,.751]. Corrected rotational flux and local affine slope estimates give conditional near-one annular synchronization.  Directed shared-head batches and a broad higher-rate original-root replay reduce three nonempty band frontiers.",
         "status": "open",
         "topic": "moments",
         "origin": "internal",
@@ -339772,7 +340000,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-            "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+            "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
             "locator": "Shared-spectrum bounds from the spatial rays"
           },
           {
@@ -339782,7 +340010,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-            "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+            "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
             "locator": "Complete moment-root frontier on a correlation band"
           },
           {
@@ -339802,7 +340030,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-            "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+            "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
             "locator": "Directed refinement using the actual quadratic head"
           },
           {
@@ -339812,8 +340040,18 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-            "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+            "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
             "locator": "Directed closure of the principal shared-head subtree"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_NEAR_ONE_AFFINE_TORQUE.md",
+            "sha256": "9f996912c51f8b56407718f9f93bff439ee7a7a41d2215a81a641bb84a6ec977",
+            "locator": "Annular synchronization under uniform collar fits"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
+            "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
+            "locator": "Adaptive batch of complete shared-head subtrees; Directed shared-head subtrees on higher bands"
           }
         ],
         "next_action": "Complete a band cover with an empty frontier and evaluate the near-one chart inputs, or exclude all rightmost equality contacts by structural comparison."
@@ -351301,7 +351539,7 @@
         "id": "GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY",
         "kind": "gap",
         "title": "Signed finite Hermite comparison for distant three-cell right contacts",
-        "scope": "Cover ordinary balanced planar right-contact candidates away from the simplex orbit. The signed degree-two test at rho=3/4 has a directed local gap, and an actual right contact through 3/4 must have E and M greater than 61/200. Exact transport moment constraints are available. The far degree-two or multi-cutoff comparison remains unresolved. Exact disagreement and shared lower and upper anchor budgets reduce the scalar spectrum constraints to a common integer-interpolated mean window. Actual spatial realizability and global exclusion remain open. At 3/4 a directed executable moment cover excludes 68 boxes and retains 888 unresolved frontier boxes in its first recorded run. The signed local argument now applies on the explicit aligned-regret radius 2^-362. The adaptive search and cached support replay certify four shallow priced exclusions with exact ambient volume 1/16. The retained root cover has 665 excluded and 799 unresolved boxes. The improved explicit local radius is 1/6400000000 in aligned first-moment regret. A factored centroid and conditional covariance replay now excludes 1040558279/1073741824 of the original ambient moment box and retains a nonempty frontier. Linked score integration and normal-strip bounds control the kernel correction at the signed-regret scale for small head perturbations. Sharp projected moment bounds now raise the exact ambient exclusion to 523891775/536870912; the D3 representative frontier has 5643 boxes. An open set in that frontier is realizable by balanced partitions, so the remaining exclusion needs contact-specific information. Shifted shared winner-energy, pair residual, and joint transport tests were implemented and screened on all 5643 symmetry-reduced boxes at r=3/4. The range scan and targeted refinement produce zero positive stationarity margins; the certified frontier is unchanged. Degreewise Hermite coupling is implemented and adds no LP exclusion. The spatial Mehler SOCP at 6x6 flags 1061 boxes numerically, 942 of which pass the no-link control. Local quadratic Mehler regression raises the numerical 4x4 flags to 1494. Directed spatial cone replay excludes 1376 of the 5643 representative boxes, with a retained 4267-box frontier at r=3/4. Exact shared spatial rays now reduce the point frontier at r=3/4 to 4003 boxes. Frozen-kernel charges exclude 77 specified boxes throughout [749/1000,751/1000]. The signed spatial cone model has floating-point screening results. Shared-spectrum extraction gives 171 per-box exclusions on [37/50,19/25], 323 on [749/1000,751/1000], 154 on [79/100,91/100], and two from the grouped frontier on [749999/1000000,750001/1000000]. Fresh target-spectral cones exclude one originally retained box on two small bands around 17/20 and 9/10. Signed reference input enclosures now cover all grid panels. The two-kernel signed pilot has floating-point flags among previously solver-unresolved boxes. The original-root interval replay leaves 19227 unresolved boxes on [749/1000,751/1000]. The directed signed-transfer replay additionally excludes four boxes at the single rate 3/4. The signed original-root interval overlay removes three entire leaves on [749999/10^6,750001/10^6], leaving 19224 unresolved leaves and 2333 representative-wedge leaves. Directed ray interpolation extends the three-leaf improvement to [7491/10000,7509/10000] and one leaf to the full [749/1000,751/1000] band. Matched actual-rate winner tests give no additional numerical exclusion among seven base-feasible sampled leaves. The observed head secant slack and true quadratic slope–value constraint identify a concrete weakness of the retained relaxation. Directed actual-head contact and contraction tests close 87 entire representatives at depth at most three. This leaves 2248 representatives through [.749,.751] and 2246 through [.7491,.7509] with signed interpolation. A shared lifted head improves some subdivided midpoint solves while retaining substantial weight inflation on the principal parent. The complete principal subtree closes on [.749,.751] under projected contraction and the shared lift with endpoint rays.  This leaves 2247 representatives on the wide band. Finite balanced swaps detect genuine positive-score-gap violations  on numerical incumbents, but their broad product relaxation adds no directed closure.",
+        "scope": "Cover ordinary balanced planar right-contact candidates away from the simplex orbit. The signed degree-two test at rho=3/4 has a directed local gap, and an actual right contact through 3/4 must have E and M greater than 61/200. Exact transport moment constraints are available. The far degree-two or multi-cutoff comparison remains unresolved. Exact disagreement and shared lower and upper anchor budgets reduce the scalar spectrum constraints to a common integer-interpolated mean window. Actual spatial realizability and global exclusion remain open. At 3/4 a directed executable moment cover excludes 68 boxes and retains 888 unresolved frontier boxes in its first recorded run. The signed local argument now applies on the explicit aligned-regret radius 2^-362. The adaptive search and cached support replay certify four shallow priced exclusions with exact ambient volume 1/16. The retained root cover has 665 excluded and 799 unresolved boxes. The improved explicit local radius is 1/6400000000 in aligned first-moment regret. A factored centroid and conditional covariance replay now excludes 1040558279/1073741824 of the original ambient moment box and retains a nonempty frontier. Linked score integration and normal-strip bounds control the kernel correction at the signed-regret scale for small head perturbations. Sharp projected moment bounds now raise the exact ambient exclusion to 523891775/536870912; the D3 representative frontier has 5643 boxes. An open set in that frontier is realizable by balanced partitions, so the remaining exclusion needs contact-specific information. Shifted shared winner-energy, pair residual, and joint transport tests were implemented and screened on all 5643 symmetry-reduced boxes at r=3/4. The range scan and targeted refinement produce zero positive stationarity margins; the certified frontier is unchanged. Degreewise Hermite coupling is implemented and adds no LP exclusion. The spatial Mehler SOCP at 6x6 flags 1061 boxes numerically, 942 of which pass the no-link control. Local quadratic Mehler regression raises the numerical 4x4 flags to 1494. Directed spatial cone replay excludes 1376 of the 5643 representative boxes, with a retained 4267-box frontier at r=3/4. Exact shared spatial rays now reduce the point frontier at r=3/4 to 4003 boxes. Frozen-kernel charges exclude 77 specified boxes throughout [749/1000,751/1000]. The signed spatial cone model has floating-point screening results. Shared-spectrum extraction gives 171 per-box exclusions on [37/50,19/25], 323 on [749/1000,751/1000], 154 on [79/100,91/100], and two from the grouped frontier on [749999/1000000,750001/1000000]. Fresh target-spectral cones exclude one originally retained box on two small bands around 17/20 and 9/10. Signed reference input enclosures now cover all grid panels. The two-kernel signed pilot has floating-point flags among previously solver-unresolved boxes. The original-root interval replay leaves 19227 unresolved boxes on [749/1000,751/1000]. The directed signed-transfer replay additionally excludes four boxes at the single rate 3/4. The signed original-root interval overlay removes three entire leaves on [749999/10^6,750001/10^6], leaving 19224 unresolved leaves and 2333 representative-wedge leaves. Directed ray interpolation extends the three-leaf improvement to [7491/10000,7509/10000] and one leaf to the full [749/1000,751/1000] band. Matched actual-rate winner tests give no additional numerical exclusion among seven base-feasible sampled leaves. The observed head secant slack and true quadratic slope–value constraint identify a concrete weakness of the retained relaxation. Directed actual-head contact and contraction tests close 87 entire representatives at depth at most three. This leaves 2248 representatives through [.749,.751] and 2246 through [.7491,.7509] with signed interpolation. A shared lifted head improves some subdivided midpoint solves while retaining substantial weight inflation on the principal parent. The complete principal subtree closes on [.749,.751] under projected contraction and the shared lift with endpoint rays.  This leaves 2247 representatives on the wide band. Finite balanced swaps detect genuine positive-score-gap violations  on numerical incumbents, but their broad product relaxation adds no directed closure. A 175-parent plain shared-head batch leaves 2072 wide-band representatives. A genuine broad original-root archive covers [.79,.91] with nonempty frontier, and directed shared-head subtrees extend the higher narrow-band exclusions. Fixed product-free rearrangement cones are valid, while all 4-by-4 panel averaging cuts are redundant.",
         "status": "open",
         "topic": "moments",
         "origin": "internal",
@@ -351351,7 +351589,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-            "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+            "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
             "locator": "Factored geometric subdivision and regret-scale pricing"
           },
           {
@@ -351361,7 +351599,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-            "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+            "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
             "locator": "Centroid-conditioned projected second moments; Joint quadratic support and symmetry; Projected replay and remaining obstruction"
           },
           {
@@ -351371,17 +351609,17 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-            "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+            "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
             "locator": "A shared residual budget for stationary winners; Numerical test on the representative frontier"
           },
           {
             "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-            "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+            "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
             "locator": "Degreewise coupling and spatially coupled residuals; Mehler linkage and Gram bounds"
           },
           {
             "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-            "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+            "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
             "locator": "Local quadratic Mehler coupling; Directed spatial exclusions; Retained cone replay"
           },
           {
@@ -351391,7 +351629,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-            "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+            "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
             "locator": "Reusing spatial rays on other boxes; Frozen-kernel replay on a correlation band; Signed transfer in the coupled cone model"
           },
           {
@@ -351406,46 +351644,56 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-            "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+            "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
             "locator": "Shared-spectrum bounds from the spatial rays"
           },
           {
             "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-            "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+            "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
             "locator": "Fresh spatial cones with a variable contact correlation; Directed reference regression on all quantile panels; A matched pilot for label and two-scale Gram constraints"
           },
           {
             "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-            "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+            "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
             "locator": "Complete moment-root frontier on a correlation band; Directed signed-transfer exclusions at three quarters"
           },
           {
             "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-            "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+            "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
             "locator": "Signed spatial certificates over a correlation interval"
           },
           {
             "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-            "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+            "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
             "locator": "Correlation subdivision with interpolated conic rays"
           },
           {
             "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-            "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+            "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
             "locator": "Actual-rate winner pilot with a shared residual correction"
           },
           {
             "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-            "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+            "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
             "locator": "Directed refinement using the actual quadratic head; Shared lifted quadratic head pilot"
           },
           {
             "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-            "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+            "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
             "locator": "Directed closure of the principal shared-head subtree; Finite balanced swaps in the actual-rate signed model"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
+            "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
+            "locator": "Adaptive batch of complete shared-head subtrees; Directed shared-head subtrees on higher bands"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_REARRANGEMENTS.md",
+            "sha256": "71f3f85b970ef93888a5c5bd457c1f3d9efb66ab7bb0f3f3ae3e1b9651292acb",
+            "locator": "Complete no-go for the four-by-four panel average; Exact local Mehler probes under piecewise orthogonal maps"
           }
         ],
-        "next_action": "Reuse the shared-head endpoint-ray method across other surviving representative subtrees.  Prioritize the compatible projected geometry and shared spectral bounds, then revisit balanced swaps where panel-product ranges are narrow."
+        "next_action": "Continue complete-parent shared-head replay across the remaining bands. Use higher-information spatial probes when a contracted head still admits lifted feasibility."
       },
       {
         "id": "SRC-PIS-GAUSSIAN-GAUSSIAN-PRESERVING-TRANSPORT-KERNEL",
@@ -352066,7 +352314,7 @@
         "id": "GAP-PIS-THREE-CELL-NEAR-ONE-EFFECTIVE-JUNCTION",
         "kind": "gap",
         "title": "Effective bounded junction comparison for near-one three-cell maximizers",
-        "scope": "Obtain the R17 quantitative chart, confinement and coarse localization for every actual balanced planar maximizer at an explicit noise cutoff. Changed-area and local volume-neutral comparison give polynomial fit estimates. The balanced exterior obstruction shows that mass matching can spoil an annular fit. An exterior-first quadratic repair gives a separate route with only a stationary price term. The explicit R17 budget applies at cutoff radius nine with post-gauge tolerance at least 2*10^-17. With two prescribed long graph collars, exact distributed mass repair retains the exterior-aligned central tripod. The pose-relative slack inequality uses a fixed central disk and an arbitrary translated apex. The new gluing estimate only needs a small annular two-endpoint defect interaction.  Graph-free score-level repairs obtain sufficient patches from coarse localization, phase density and prices.  Tripod score contrasts locate the fitted apex if centered at a known actual tie.",
+        "scope": "Obtain the R17 quantitative chart, confinement and coarse localization for every actual balanced planar maximizer at an explicit noise cutoff. Changed-area and local volume-neutral comparison give polynomial fit estimates. The balanced exterior obstruction shows that mass matching can spoil an annular fit. An exterior-first quadratic repair gives a separate route with only a stationary price term. The explicit R17 budget applies at cutoff radius nine with post-gauge tolerance at least 2*10^-17. With two prescribed long graph collars, exact distributed mass repair retains the exterior-aligned central tripod. The pose-relative slack inequality uses a fixed central disk and an arbitrary translated apex. The new gluing estimate only needs a small annular two-endpoint defect interaction.  Graph-free score-level repairs obtain sufficient patches from coarse localization, phase density and prices.  Tripod score contrasts locate the fitted apex if centered at a known actual tie. Price-free slope forcing gives affine decay on actual long Lipschitz binary collars.  Corrected torque is conserved about the physical Gaussian center, and force and torque give a conditional whole-annulus synchronization estimate.",
         "status": "open",
         "topic": "moments",
         "origin": "internal",
@@ -352128,9 +352376,14 @@
             "path": "plurality-stability/THREE_CELL_NEAR_ONE_ANNULAR_GLUING.md",
             "sha256": "e36b59fea0045e4f80f698f6fc595acd2c3aff9519699529092090c7744df1da",
             "locator": "Averaging the mixed defect; Exact volume preservation and the central fit; A scale gain on a stationary binary graph"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_NEAR_ONE_AFFINE_TORQUE.md",
+            "sha256": "9f996912c51f8b56407718f9f93bff439ee7a7a41d2215a81a641bb84a6ec977",
+            "locator": "Price-free Gaussian forcing and a difference-quotient option; Annular synchronization under uniform collar fits"
           }
         ],
-        "next_action": "Prove quantitative decay of the annular defect-column energy at a dynamically fitted tripod pose for arbitrary actual maximizers.  The stationary binary graph variance estimate leaves the junction-scale propagation unresolved.  Align the resulting poses and verify exterior confinement and the R17 tolerances."
+        "next_action": "Derive uniform long binary graph collars, calibrated arcs and deep joining phases for arbitrary actual maximizers. Then use AF16 and the annular defect comparison to obtain the microscopic fits, and verify uniform chart orientation and exterior confinement at R17 tolerances."
       },
       {
         "id": "SRC-PIS-THREE-CELL-NEAR-ONE-QUANTITATIVE-SMOOTHING",
@@ -561239,7 +561492,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+          "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
           "locator": "Directed centroid and covariance conditions; Factored subdivision and replay"
         }
       },
@@ -561255,7 +561508,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+          "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
           "locator": "Priced support at the regret scale"
         }
       },
@@ -561319,7 +561572,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+          "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
           "locator": "Centroid-conditioned projected second moments; Joint quadratic support and symmetry; Projected replay and remaining obstruction"
         }
       },
@@ -561336,7 +561589,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+          "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
           "locator": "A shared residual budget for stationary winners; Numerical test on the representative frontier"
         }
       },
@@ -561351,7 +561604,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+          "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
           "locator": "Degreewise coupling and spatially coupled residuals; Mehler linkage and Gram bounds"
         }
       },
@@ -561365,7 +561618,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+          "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
           "locator": "Local quadratic Mehler coupling"
         }
       },
@@ -561381,7 +561634,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+          "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
           "locator": "Directed spatial exclusions; Retained cone replay"
         }
       },
@@ -561395,7 +561648,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+          "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
           "locator": "Reusing spatial rays on other boxes"
         }
       },
@@ -561409,7 +561662,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+          "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
           "locator": "Frozen-kernel replay on a correlation band"
         }
       },
@@ -561424,7 +561677,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+          "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
           "locator": "Signed transfer in the coupled cone model"
         }
       },
@@ -561501,7 +561754,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+          "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
           "locator": "Shared-spectrum bounds from the spatial rays"
         }
       },
@@ -561515,7 +561768,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+          "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
           "locator": "Directed reference regression on one bounded panel"
         }
       },
@@ -561621,7 +561874,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+          "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
           "locator": "Fresh spatial cones with a variable contact correlation"
         }
       },
@@ -561636,7 +561889,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+          "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
           "locator": "Directed reference regression on all quantile panels"
         }
       },
@@ -561650,7 +561903,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+          "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
           "locator": "A matched pilot for label and two-scale Gram constraints"
         }
       },
@@ -561739,7 +561992,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+          "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
           "locator": "Complete moment-root frontier on a correlation band"
         }
       },
@@ -561754,7 +562007,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+          "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
           "locator": "Directed signed-transfer exclusions at three quarters"
         }
       },
@@ -561832,7 +562085,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+          "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
           "locator": "Signed spatial certificates over a correlation interval"
         }
       },
@@ -561952,7 +562205,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+          "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
           "locator": "Actual-rate winner pilot with a shared residual correction"
         }
       },
@@ -562001,7 +562254,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+          "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
           "locator": "Directed refinement using the actual quadratic head"
         }
       },
@@ -562015,7 +562268,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+          "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
           "locator": "Shared lifted quadratic head pilot"
         }
       },
@@ -562109,7 +562362,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+          "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
           "locator": "Directed closure of the principal shared-head subtree"
         }
       },
@@ -562124,7 +562377,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+          "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
           "locator": "Finite balanced swaps in the actual-rate signed model; Residual projections; Matched floating-point pilot"
         }
       },
@@ -562139,8 +562392,113 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+          "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
           "locator": "Directed rational PSD cuts at a coarse head"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-NEAR-ONE-PRICE-FREE-AFFINE-SLOPE-DECAY",
+        "premises": [
+          "PIS-THREE-CELL-NEAR-ONE-BINARY-SCORE-DECAY"
+        ],
+        "conclusion": "PIS-THREE-CELL-NEAR-ONE-PRICE-FREE-AFFINE-SLOPE-DECAY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_NEAR_ONE_AFFINE_TORQUE.md",
+          "sha256": "9f996912c51f8b56407718f9f93bff439ee7a7a41d2215a81a641bb84a6ec977",
+          "locator": "The slope equation and affine fit; Price-free Gaussian forcing and a difference-quotient option"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-NEAR-ONE-CORRECTED-GAUSSIAN-TORQUE",
+        "premises": [
+          "PIS-THREE-CELL-NEAR-ONE-BOUNDED-GRAPH-ALIGNMENT",
+          "PIS-THREE-CELL-EUCLIDEAN-JUNCTION-AFFINE-ASYMPTOTES"
+        ],
+        "conclusion": "PIS-THREE-CELL-NEAR-ONE-CORRECTED-GAUSSIAN-TORQUE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_NEAR_ONE_AFFINE_TORQUE.md",
+          "sha256": "9f996912c51f8b56407718f9f93bff439ee7a7a41d2215a81a641bb84a6ec977",
+          "locator": "A corrected torque for the weighted Gaussian stress"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-NEAR-ONE-FORCE-TORQUE-ANNULAR-SYNCHRONIZATION",
+        "premises": [
+          "PIS-THREE-CELL-NEAR-ONE-PRICE-FREE-AFFINE-SLOPE-DECAY",
+          "PIS-THREE-CELL-NEAR-ONE-CORRECTED-GAUSSIAN-TORQUE",
+          "PIS-THREE-CELL-NEAR-ONE-ANNULAR-POSE-FIT",
+          "PIS-THREE-CELL-EUCLIDEAN-JUNCTION-AFFINE-ASYMPTOTES"
+        ],
+        "conclusion": "PIS-THREE-CELL-NEAR-ONE-FORCE-TORQUE-ANNULAR-SYNCHRONIZATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_NEAR_ONE_AFFINE_TORQUE.md",
+          "sha256": "9f996912c51f8b56407718f9f93bff439ee7a7a41d2215a81a641bb84a6ec977",
+          "locator": "Three cut lines from force and moment; Local calibration of an arc without angular extrapolation; Quadratic force magnitude error on a fitted arm; Annular synchronization under uniform collar fits"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-SIGNED-CONTACT-DIRECTED-SHARED-HEAD-BATCH",
+        "premises": [
+          "PIS-THREE-CELL-SIGNED-CONTACT-PRINCIPAL-SHARED-HEAD-SUBTREE"
+        ],
+        "conclusion": "PIS-THREE-CELL-SIGNED-CONTACT-DIRECTED-SHARED-HEAD-BATCH",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
+          "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
+          "locator": "Adaptive batch of complete shared-head subtrees"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-SIGNED-CONTACT-BROAD-ROOT-AND-HIGHER-SHARED-HEAD-SUBTREES",
+        "premises": [
+          "PIS-THREE-CELL-SIGNED-CONTACT-FULL-ROOT-BAND-PARTIAL-COVER",
+          "PIS-THREE-CELL-SIGNED-CONTACT-PRINCIPAL-SHARED-HEAD-SUBTREE",
+          "PIS-THREE-CELL-SIGNED-CONTACT-PARAMETRIC-CONE-PARTIAL-BANDS"
+        ],
+        "conclusion": "PIS-THREE-CELL-SIGNED-CONTACT-BROAD-ROOT-AND-HIGHER-SHARED-HEAD-SUBTREES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
+          "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
+          "locator": "Directed shared-head subtrees on higher bands"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-SIGNED-CONTACT-PRODUCT-FREE-REARRANGEMENT-CONES",
+        "premises": [
+          "PIS-THREE-CELL-SIGNED-CONTACT-FINITE-BALANCED-SWAPS",
+          "PIS-POSITIVE-CORRELATION-MAXIMIZER-COMPACTNESS"
+        ],
+        "conclusion": "PIS-THREE-CELL-SIGNED-CONTACT-PRODUCT-FREE-REARRANGEMENT-CONES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_REARRANGEMENTS.md",
+          "sha256": "71f3f85b970ef93888a5c5bd457c1f3d9efb66ab7bb0f3f3ae3e1b9651292acb",
+          "locator": "Fixed balanced competitor rearrangements; Exact local Mehler probes under piecewise orthogonal maps; General quantile-coordinate maps and regression budgets"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-SIGNED-CONTACT-PANEL-AVERAGE-COMPETITOR-OBSTRUCTION",
+        "premises": [
+          "PIS-THREE-CELL-SIGNED-CONTACT-PRODUCT-FREE-REARRANGEMENT-CONES"
+        ],
+        "conclusion": "PIS-THREE-CELL-SIGNED-CONTACT-PANEL-AVERAGE-COMPETITOR-OBSTRUCTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_REARRANGEMENTS.md",
+          "sha256": "71f3f85b970ef93888a5c5bd457c1f3d9efb66ab7bb0f3f3ae3e1b9651292acb",
+          "locator": "Complete no-go for the four-by-four panel average"
         }
       }
     ],
@@ -655203,6 +655561,59 @@
             }
           ],
           "scope": "Corollary 2 requires at least q−1 reduced-residue weights modulo q for its positive lower bound. It does not apply to a linear factorial window at an exponential coarse modulus."
+        },
+        {
+          "id": "REF-PIS-FARINA-VALDINOCI-SLOPE-LINEARIZATION",
+          "title": "Flatness results for nonlocal minimal cones and subgraphs",
+          "citation": "Alberto Farina and Enrico Valdinoci, equation (3.8) and Appendix B.",
+          "urls": [
+            "https://arxiv.org/abs/1706.05701"
+          ],
+          "local_sources": [],
+          "identifiers": {
+            "arxiv": "1706.05701"
+          },
+          "resource_type": "paper",
+          "verification": "source_read",
+          "title_status": "source_title",
+          "verification_basis": "Read the differentiated fractional graph equation and its justification. The integrable Gaussian derivative estimate and numerical bounds are proved directly.",
+          "uses": [
+            {
+              "path": "plurality-stability/THREE_CELL_NEAR_ONE_AFFINE_TORQUE.md",
+              "locator": "The slope equation and affine fit",
+              "role": "context",
+              "nodes": [
+                "PIS-THREE-CELL-NEAR-ONE-PRICE-FREE-AFFINE-SLOPE-DECAY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-PIS-ALIKAKOS-ANTONOPOULOS-DAMIALIS-FORCE",
+          "title": "Plateau angle conditions for the vector-valued Allen-Cahn equation",
+          "citation": "Nicholas D. Alikakos, Panagiotis Antonopoulos and Apostolos Damialis, equations (11) and (19).",
+          "urls": [
+            "https://arxiv.org/abs/1210.0231"
+          ],
+          "local_sources": [],
+          "identifiers": {
+            "arxiv": "1210.0231"
+          },
+          "resource_type": "paper",
+          "verification": "source_read",
+          "title_status": "source_title",
+          "verification_basis": "Read the local stress divergence formulation and the conditional force balance. It gives analogy and no imported nonlocal Gaussian identity.",
+          "uses": [
+            {
+              "path": "plurality-stability/THREE_CELL_NEAR_ONE_AFFINE_TORQUE.md",
+              "locator": "A corrected torque for the weighted Gaussian stress",
+              "role": "context",
+              "nodes": [
+                "PIS-THREE-CELL-NEAR-ONE-CORRECTED-GAUSSIAN-TORQUE",
+                "PIS-THREE-CELL-NEAR-ONE-FORCE-TORQUE-ANNULAR-SYNCHRONIZATION"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -901047,7 +901458,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md",
-          "sha256": "c6a74acec04665e50c3f8ccf817a3292b63f7360003e7fc4c7e9f8c9b29fd10b",
+          "sha256": "3b076fc69128c6bd5464455be52d72e8ab06b8f12fa6c879587cee8862fe669b",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-SIGNED-CONTACT-GEOMETRIC-PARTIAL-COVER",
@@ -901073,7 +901484,9 @@
             "PIS-THREE-CELL-SIGNED-CONTACT-SHARED-QUADRATIC-HEAD-PILOT",
             "PIS-THREE-CELL-SIGNED-CONTACT-PRINCIPAL-SHARED-HEAD-SUBTREE",
             "PIS-THREE-CELL-SIGNED-CONTACT-FINITE-BALANCED-SWAPS",
-            "PIS-THREE-CELL-SIGNED-CONTACT-RATIONAL-DIRECTION-POINT-PROBE"
+            "PIS-THREE-CELL-SIGNED-CONTACT-RATIONAL-DIRECTION-POINT-PROBE",
+            "PIS-THREE-CELL-SIGNED-CONTACT-DIRECTED-SHARED-HEAD-BATCH",
+            "PIS-THREE-CELL-SIGNED-CONTACT-BROAD-ROOT-AND-HIGHER-SHARED-HEAD-SUBTREES"
           ],
           "dependencies": [
             "PIS-THREE-CELL-SIGNED-CONTACT-ADAPTIVE-PARTIAL-COVER",
@@ -901240,6 +901653,18 @@
               "locator": "Directed rational PSD cuts at a coarse head",
               "nodes": [
                 "PIS-THREE-CELL-SIGNED-CONTACT-RATIONAL-DIRECTION-POINT-PROBE"
+              ]
+            },
+            {
+              "locator": "Adaptive batch of complete shared-head subtrees",
+              "nodes": [
+                "PIS-THREE-CELL-SIGNED-CONTACT-DIRECTED-SHARED-HEAD-BATCH"
+              ]
+            },
+            {
+              "locator": "Directed shared-head subtrees on higher bands",
+              "nodes": [
+                "PIS-THREE-CELL-SIGNED-CONTACT-BROAD-ROOT-AND-HIGHER-SHARED-HEAD-SUBTREES"
               ]
             }
           ],
@@ -902795,6 +903220,243 @@
           ],
           "statements": [],
           "explanation": "One directed positive-direction ray and numerical bank reuse outcomes."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_NEAR_ONE_AFFINE_TORQUE.md",
+          "sha256": "9f996912c51f8b56407718f9f93bff439ee7a7a41d2215a81a641bb84a6ec977",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-NEAR-ONE-PRICE-FREE-AFFINE-SLOPE-DECAY",
+            "PIS-THREE-CELL-NEAR-ONE-CORRECTED-GAUSSIAN-TORQUE",
+            "PIS-THREE-CELL-NEAR-ONE-FORCE-TORQUE-ANNULAR-SYNCHRONIZATION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-NEAR-ONE-BINARY-SCORE-DECAY",
+            "PIS-THREE-CELL-NEAR-ONE-BOUNDED-GRAPH-ALIGNMENT",
+            "PIS-THREE-CELL-EUCLIDEAN-JUNCTION-AFFINE-ASYMPTOTES",
+            "PIS-THREE-CELL-NEAR-ONE-ANNULAR-POSE-FIT"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-NEAR-ONE-EFFECTIVE-JUNCTION"
+          ],
+          "statements": [
+            {
+              "locator": "The slope equation and affine fit; Price-free Gaussian forcing and a difference-quotient option",
+              "nodes": [
+                "PIS-THREE-CELL-NEAR-ONE-PRICE-FREE-AFFINE-SLOPE-DECAY"
+              ]
+            },
+            {
+              "locator": "A corrected torque for the weighted Gaussian stress",
+              "nodes": [
+                "PIS-THREE-CELL-NEAR-ONE-CORRECTED-GAUSSIAN-TORQUE"
+              ]
+            },
+            {
+              "locator": "Three cut lines from force and moment; Local calibration of an arc without angular extrapolation; Quadratic force magnitude error on a fitted arm; Annular synchronization under uniform collar fits",
+              "nodes": [
+                "PIS-THREE-CELL-NEAR-ONE-FORCE-TORQUE-ANNULAR-SYNCHRONIZATION"
+              ]
+            }
+          ],
+          "explanation": "Price-free affine slope bounds and finite-scale corrected torque and annular synchronization."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_SIGNED_CONTACT_REARRANGEMENTS.md",
+          "sha256": "71f3f85b970ef93888a5c5bd457c1f3d9efb66ab7bb0f3f3ae3e1b9651292acb",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-PRODUCT-FREE-REARRANGEMENT-CONES",
+            "PIS-THREE-CELL-SIGNED-CONTACT-PANEL-AVERAGE-COMPETITOR-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-FINITE-BALANCED-SWAPS",
+            "PIS-POSITIVE-CORRELATION-MAXIMIZER-COMPACTNESS"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY"
+          ],
+          "statements": [
+            {
+              "locator": "Fixed balanced competitor rearrangements; Exact local Mehler probes under piecewise orthogonal maps; General quantile-coordinate maps and regression budgets",
+              "nodes": [
+                "PIS-THREE-CELL-SIGNED-CONTACT-PRODUCT-FREE-REARRANGEMENT-CONES"
+              ]
+            },
+            {
+              "locator": "Complete no-go for the four-by-four panel average",
+              "nodes": [
+                "PIS-THREE-CELL-SIGNED-CONTACT-PANEL-AVERAGE-COMPETITOR-OBSTRUCTION"
+              ]
+            }
+          ],
+          "explanation": "Product-free fixed rearrangements and the four-by-four panel-averaging obstruction."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_affine_torque.py",
+          "sha256": "8dfe4eb03ba733269b18add9313700b4cf27d0c7625c7be54fd9f5e7294d84b2",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-NEAR-ONE-PRICE-FREE-AFFINE-SLOPE-DECAY",
+            "PIS-THREE-CELL-NEAR-ONE-FORCE-TORQUE-ANNULAR-SYNCHRONIZATION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-NEAR-ONE-BINARY-SCORE-DECAY",
+            "PIS-THREE-CELL-EUCLIDEAN-JUNCTION-AFFINE-ASYMPTOTES"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-NEAR-ONE-EFFECTIVE-JUNCTION"
+          ],
+          "statements": [],
+          "explanation": "Directed scalar kernel and affine-height margins."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_signed_contact_directional_batch.py",
+          "sha256": "ec3f17e91d8bc4928b2c3e5e793134d96512651e2b4fb0c664f2cf3284579130",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-DIRECTED-SHARED-HEAD-BATCH"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-PRINCIPAL-SHARED-HEAD-SUBTREE"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY"
+          ],
+          "statements": [],
+          "explanation": "Independent verifier of the complete original three-quarter-band subtree overlay."
+        },
+        {
+          "path": "plurality-stability/three_cell_signed_contact_directional_batch_verification.json.xz",
+          "sha256": "dac9b2f83ccddd82b59d1457d9440a22e93a13a2fd978a8d76e1b3c576d07c2b",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-DIRECTED-SHARED-HEAD-BATCH"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-PRINCIPAL-SHARED-HEAD-SUBTREE"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY"
+          ],
+          "statements": [],
+          "explanation": "Stored exact subtree geometry, rational rays and adaptive endpoint chains."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_signed_contact_high_band_subtrees.py",
+          "sha256": "b993c1432ae49f3eda55cdb2942fc9e5f1bd91afd3c323172d6feae65f4922c3",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-BROAD-ROOT-AND-HIGHER-SHARED-HEAD-SUBTREES"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-FULL-ROOT-BAND-PARTIAL-COVER",
+            "PIS-THREE-CELL-SIGNED-CONTACT-PRINCIPAL-SHARED-HEAD-SUBTREE"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY"
+          ],
+          "statements": [],
+          "explanation": "High-band reparameterized full-root and shared-head replay."
+        },
+        {
+          "path": "plurality-stability/three_cell_signed_contact_band_frontier_broad_verification.json.xz",
+          "sha256": "0ce59e7d6aefe7c57537acfa906161a2e4e4ea5ca6986725dfb82f46062f430d",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-BROAD-ROOT-AND-HIGHER-SHARED-HEAD-SUBTREES"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-FULL-ROOT-BAND-PARTIAL-COVER"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY"
+          ],
+          "statements": [],
+          "explanation": "Uniform full-root subdivision certified throughout the continuous broad band."
+        },
+        {
+          "path": "plurality-stability/three_cell_signed_contact_high_band_subtrees_verification.json.xz",
+          "sha256": "97d4234beafe1e527f908408c5ffb01e0a408f2a106d8ad5d30737e0fd870df4",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-BROAD-ROOT-AND-HIGHER-SHARED-HEAD-SUBTREES"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-FULL-ROOT-BAND-PARTIAL-COVER",
+            "PIS-THREE-CELL-SIGNED-CONTACT-PRINCIPAL-SHARED-HEAD-SUBTREE"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY"
+          ],
+          "statements": [],
+          "explanation": "Complete broad and narrow interval overlay subtrees."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_signed_contact_panel_rearrangements.py",
+          "sha256": "be623aa3511daeb7111f8459c1ad4e0c8551570120e902b539d0b60ae19d5fa4",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-PANEL-AVERAGE-COMPETITOR-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-PRODUCT-FREE-REARRANGEMENT-CONES"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY"
+          ],
+          "statements": [],
+          "explanation": "Directed kernel and exact integer vertex maxima."
+        },
+        {
+          "path": "plurality-stability/three_cell_signed_contact_panel_rearrangements_verification.json",
+          "sha256": "52760905d14f7f3979f675ba2132c9ad99f5a9e0ad3c91288d8b09d216b4a004",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-PANEL-AVERAGE-COMPETITOR-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-PRODUCT-FREE-REARRANGEMENT-CONES"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY"
+          ],
+          "statements": [],
+          "explanation": "Recorded all-positive-r bounds and compact endpoint covering."
+        },
+        {
+          "path": "plurality-stability/three_cell_signed_contact_rearrangement_probe.py",
+          "sha256": "9498ea3a84cca842c2ad13d5ee38be25667adc2e98b9c498406a8bcc38cf6447",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-PRODUCT-FREE-REARRANGEMENT-CONES"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-FINITE-BALANCED-SWAPS",
+            "PIS-POSITIVE-CORRELATION-MAXIMIZER-COMPACTNESS"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY"
+          ],
+          "statements": [],
+          "explanation": "Matched finite product-free probe implementation."
+        },
+        {
+          "path": "plurality-stability/three_cell_signed_contact_rearrangement_experiment.json",
+          "sha256": "932e36b1805d96b298cc0f45781835a4d86f1734115b95bdcdbb5c5ec60eca26",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-PRODUCT-FREE-REARRANGEMENT-CONES"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-CONTACT-FINITE-BALANCED-SWAPS",
+            "PIS-POSITIVE-CORRELATION-MAXIMIZER-COMPACTNESS"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-SIGNED-RIGHT-CONTACT-FAR-FEASIBILITY"
+          ],
+          "statements": [],
+          "explanation": "Thirteen midpoint screens and numerical projected scores."
         }
       ]
     },

@@ -252,7 +252,9 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Neighboring Gaussian fibers give sharp-order polynomial pinned tripod coercivity | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md) |
 | Central Euclidean tripod coercivity modulo translations is independent of the exterior radius | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_POSE_RELATIVE_RIGIDITY.md) |
 | Distributed balance repairs and averaged gluing give a central pose fit | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_ANNULAR_GLUING.md) |
+| Force and corrected torque synchronize affine arm offsets under quantitative annular collar hypotheses | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_AFFINE_TORQUE.md) |
 | A stationary binary graph has a local pose-relative variance bound on long collars | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_ANNULAR_GLUING.md) |
+| Stationary Gaussian binary slopes have price-free forcing and quantitative affine decay | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_AFFINE_TORQUE.md) |
 | Relative annular pinning and Gaussian compact replacements have polynomial costs | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md) |
 | Averaged annular gluing charges two endpoint defects and gives a quadratic strip bound | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_ANNULAR_GLUING.md) |
 | Gaussian compact replacement errors scale with changed area | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_VOLUME_NEUTRAL_JUNCTION.md) |
@@ -277,6 +279,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Global angular moment bounds with exact arc interaction and a mass-dependent secant penalty | Internal result | proved | [Source](../plurality-stability/THREE_CELL_DIRECT_GLOBAL_INEQUALITY.md) |
 | The coupled bound handles an explicit family of circular mass profiles at correlation one half | Internal result | proved | [Source](../plurality-stability/THREE_CELL_DIRECT_GLOBAL_INEQUALITY.md) |
 | Uniform tangent alignment and graph closeness on physical compact sets | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE.md) |
+| A midpoint correction gives exact Gaussian torque conservation about the Gaussian center | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_AFFINE_TORQUE.md) |
 | Microscopic and mesoscopic three-cell model tests terminate | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_MULTISCALE_RIGIDITY.md) |
 | Uniform Gaussian nonlinear comparison for small graphs away from the vertex | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE.md) |
 | Relative control of near-one Gaussian interactions and regret in the extreme exterior | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE.md) |
@@ -589,6 +592,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Frozen-rate cone rays exclude 77 right-contact boxes on a correlation band | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Frozen spatial rays become reusable spectral inequalities across correlations | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | A complete original-root subdivision has uniform exclusions on a correlation band | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
+| Full-root replay and directed higher-band subtrees transfer the shared-head method beyond three quarters | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Fresh frozen-kernel cones exclude a surviving box at two higher correlation bands | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Signed transfer spectra and residuals share the same spatial assignment | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Local label PSD and shared two-kernel projection give joint spatial constraints | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
@@ -598,8 +602,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Directed signed spatial witnesses refine an original-root correlation frontier | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Actual-rate transported winner constraints retain a shared pairwise spectrum | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Balanced finite swaps yield coupled score and Hermite-energy constraints | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
+| Fixed measure-preserving rearrangements give product-free Hermite and Mehler competitor cuts | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_REARRANGEMENTS.md) |
+| Balanced four-by-four panel averages are strictly suboptimal at every positive correlation | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_REARRANGEMENTS.md) |
 | Exact quadratic head and directed branching close 87 representative boxes across the three-quarter band | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | A directed shared-head subtree closes the principal representative across the three-quarter band | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
+| Adaptive shared-head batch replay closes 175 additional original three-quarter-band representatives | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Exact rational PSD directions provide a directed coarse-child point ray | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | A shared lifted head enforces common low-degree energies and retains box-mixture slack | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | A directed normal-strip price bound on the signed-regret scale | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |

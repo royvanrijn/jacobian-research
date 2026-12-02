@@ -2326,3 +2326,111 @@ running from the repository root.
 
 [Finite-swap model](three_cell_signed_contact_finite_swaps.py) ·
 [Matched numerical receipt](three_cell_signed_contact_finite_swaps_experiment.json)
+
+## Adaptive batch of complete shared-head subtrees
+
+The batch proof starts from the original moment representatives
+on \([749/1000,751/1000]\). It replays the original root and excludes
+path lineages already covered by the exact-head refinements, signed
+interpolation overlays, and principal shared-head proof. The two
+signed overlays valid on a narrower common band are also skipped
+during this search, so each retained new parent is disjoint from
+all previous overlays.
+
+At each candidate, try exact projected contraction and the actual
+slope–value test. Rank the partially open parents by the number of
+remaining leaves, then by the largest
+\(2u\overline W_1+u^2\overline W_2-C(u)\) across their leaves,
+where \(u=751/1000\) and the upper bounds come from the contracted
+head and projected dependent-label constraints. These rankings
+choose proof work. A closure requires directed replay. Apply the
+same shared lifted cone as for the principal parent to all remaining
+terminal boxes, and use direct interval rays or endpoint
+interpolation if required.
+
+The depth-five sweep closed 44 eligible parents by exact
+contraction and spectral geometry. All 24 selected partially open
+parents closed with one direct shared-head SOCP ray each. A matched
+deeper search using only exact cuts closed 68 parents at depth
+seven, including 13 of the conically closed parents. The first
+union therefore adds 79 complete parent exclusions. It retains 68
+purely exact trees and 11 trees using the shared-head cone. The
+first conic batch uses no PSD directional cuts.
+
+A second batch excluded the first union from consideration
+and ranked the remaining representatives after depth-seven exact
+subdivision. All 96 selected parents close. Their 147 conic
+terminal boxes require 145 direct rays and two endpoint chains.
+Combining the two batches therefore closes 175 entirely new
+representatives. The archived proof uses 156 direct rays,
+two chains, and 1,873 exact leaves (1,328 slope–value, 526
+contraction, 17 projected and two quadratic). The largest
+retained conic upper bound is below \(-3.62\cdot10^{-7}\).
+All ray proofs use the plain shared-head cone. The full-band
+frontier decreases from 2,247 to 2,072 representatives,
+or from 2,245 to 2,070 on the common narrower signed band.
+This is a finite overlay for the stated interval.
+
+
+Replay from the repository root.
+
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python \
+      research/plurality-stability/check_three_cell_signed_contact_directional_batch.py \
+      --verify --workers 6
+
+[Directed batch checker](check_three_cell_signed_contact_directional_batch.py) ·
+[Complete subtree receipt](three_cell_signed_contact_directional_batch_verification.json.xz)
+
+## Directed shared-head subtrees on higher bands
+
+The original-root cover can be replayed on the whole interval
+\([79/100,91/100]\). The split tree is the same one as in the two
+narrow higher-band archives, and every leaf is rechecked at the broad
+interval. The 77,960 uniform exclusions leave 20,253 unresolved
+boxes and 2,516 representatives. The broad proof uses no conditional
+upper anchors.
+
+The shared-head subtrees keep the spatial kernel, its signed
+comparison and the pair-spectrum correction at \(q=3/4\). The
+balanced Gaussian coordinate caps come from arbitrary fixed quota
+prices and hold independently of the contact rate. The frozen contact
+equality, slope and first-weight floor are erased. The four exact
+target rows then carry all contact-rate dependence. For the cheap
+slope–value test and the additional fixed cone row, the first two
+weights satisfy \(2uW_1+u^2W_2\ge C_{\mathrm{band}}\), with \(u\)
+the band upper endpoint and \(C_{\mathrm{band}}\) obtained by the
+same directed test as the three-quarter-rate proof. Both the exact
+projected contraction and the lifted product rows are unchanged.
+
+On the continuous broad interval nine complete representative
+subtrees close by projection and quadratic geometry at depth at
+most five. On \([849/1000,851/1000]\), 12 additional promising
+parents are split to depth two for shared-head tests. Eight close
+completely, with 23 direct cone leaves and nine endpoint chains.
+The largest upper bound among these full-cone proof trees is below
+\(-1.95\times10^{-7}\). On \([1799/2000,1801/2000]\), the analogous
+12-parent pilot closes four complete subtrees with 15 direct cone
+leaves and one exact spectral-support cut. Its largest upper bound
+is below \(-2.44\times10^{-6}\). The unclosed pilot parents remain
+in the frontier. No conic closures in these two narrow experiments
+use PSD directions or actual-rate winner rows.
+
+For the narrow intervals the nine broad closures and the narrower
+conic closures are disjoint by original-root path. With the broad
+overlays alone 2,507 representatives remain. With the broad and
+respective narrower overlays, 2,499 and 2,503 representatives remain
+near \(0.85\) and \(0.90\), respectively. The earlier unsigned
+parametric-cone certificate excludes one further representative
+in each narrow band. It is disjoint from all these overlays
+and reduces the two counts to 2,498 and 2,502.
+
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python \
+      research/plurality-stability/check_three_cell_signed_contact_band_frontier.py \
+      --verify research/plurality-stability/three_cell_signed_contact_band_frontier_broad_verification.json.xz
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python \
+      research/plurality-stability/check_three_cell_signed_contact_high_band_subtrees.py \
+      --verify --workers 8
+
+[Continuous broad band root](three_cell_signed_contact_band_frontier_broad_verification.json.xz) ·
+[Higher-band subtree replay](check_three_cell_signed_contact_high_band_subtrees.py) ·
+[Retained higher-band overlays](three_cell_signed_contact_high_band_subtrees_verification.json.xz)

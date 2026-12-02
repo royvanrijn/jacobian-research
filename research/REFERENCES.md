@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2081 cited resources; 627 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2083 cited resources; 627 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-252 scoped comparisons name 603 DAG nodes, including 186 of 5347 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+252 scoped comparisons name 603 DAG nodes, including 186 of 5354 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -968,6 +968,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Finiteness theorems for K3 surfaces and abelian varieties of CM type](https://arxiv.org/abs/1704.01647) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-CYCLIC-FOUR-POINT-NONCM-BOUNDED-DEGREE |
 | [Fisher, Section 2](https://www.dpmms.cam.ac.uk/~taf1000/papers/minbqtc.pdf) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Flajolet and Sedgewick, equation 2](https://doi.org/10.1016/0304-3975(94)00281-M) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
+| [Flatness results for nonlocal minimal cones and subgraphs](https://arxiv.org/abs/1706.05701) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; PIS-THREE-CELL-NEAR-ONE-PRICE-FREE-AFFINE-SLOPE-DECAY |
 | [FLINT documentation for complex-ball polynomials](https://flintlib.org/doc/acb_poly/index.html) | software documentation | source_read | not retained; citation/application boundary recorded | 2 uses; FACT-MULTIVARIATE-TERMINAL-SEVEN-RETAINED-ROWS-REPLAY, FACT-MULTIVARIATE-TERMINAL-SIX-RETAINED-ROWS-REPLAY |
 | [Flipping bridge surfaces and bounds on the stable bridge number](https://msp.org/agt/2011/11-4/agt-v11-n4-p05-p.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; MRC-MORIAH-PURCELL-HIGHLY-TWISTED-BRIDGE |
 | [Formal degree of regular supercuspidals](https://ems.press/content/serial-article-files/48115) | paper | source_read | [arithmetic/sources/schwein-formal-degree-2024.pdf](arithmetic/sources/schwein-formal-degree-2024.pdf) :: Equation (4.4), p.3723 | 3 uses; ARITH-GENUS-THREE-PELL-CYCLOTOMIC-RAY-EXACT-CHARACTER-CONDUCTORS, ARITH-LOCAL-DICKSON-CYCLOTOMIC-NORM-UNITS-THREE-TORSION-TYPES, ARITH-LOCAL-DICKSON-PRIMITIVE-UNITS-NONCYCLOTOMIC-CONDUCTORS, ARITH-PELL-PRIME-PATH-ALL-PRIME-POWER-WILD-RAY-CONDUCTORS, ARITH-PELL-PRIME-PATH-COMPOSITE-MIRROR-EXACT-WILD-CONDUCTORS, EXT-ARITH-SCHWEIN-ARTIN-CONDUCTOR-INDUCTION |
@@ -1694,6 +1695,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Plane curves in boxes and equal sums of two powers](https://arxiv.org/pdf/math/0506497) | paper | source_read | not retained; citation/application boundary recorded | 4 uses; ARITH-ABC-AVERAGED-ROOT-SPACING-SLICED-RESIDUE-LATTICE, ARITH-ABC-FROZEN-COFACTOR-AFFINE-CURVE-BOUND, ARITH-ABC-ROOT-SPACING-SLICED-RESIDUE-LATTICE, ARITH-ABC-SLICED-DIFFERENT-POWER-REPEAT-LATTICE, EXT-HEATH-BROWN-AFFINE-RECTANGLE-CURVES |
 | [Plane Jacobian Conjecture for rational polynomials](https://arxiv.org/abs/0804.3172v3) | paper | source_read | [jacobian/monodromy-theory/sources/chau-rational-pairs-0804.3172v3.pdf](jacobian/monodromy-theory/sources/chau-rational-pairs-0804.3172v3.pdf) :: Theorem 2 (two rational components), Theorem 3 (nonproperness) and Theorem 4 (polar ends) | 3 uses; DIX-ORDER-TWELVE-FORTY-TWO-PLANAR-RESIDUE-PERMUTATION-LIFTING, EXT-CHAU-COMPONENT, EXT-CHAU-TWO-RATIONAL-KELLER-COMPONENTS, JAC-PLANE-KELLER-DIRECTIONAL-RAMIFICATION, JAC-PLANE-KELLER-SMOOTH-NORMALIZATION-POLAR-BOUNDARY |
 | [Plane trees and Shabat polynomials](https://www.labri.fr/perso/zvonkin/Research/avec-betrema-2.pdf) | paper | source_read | [arithmetic/sources/betrema-zvonkin-plane-trees-shabat-1996.pdf](arithmetic/sources/betrema-zvonkin-plane-trees-shabat-1996.pdf) :: Sections2–3, Main Theorem and plane-tree color/cyclic-order definitions | 1 uses; ARITH-POLYNOMIAL-TWO-FACTOR-COMPONENT-CLASSIFICATION, EXT-BETREMA-ZVONKIN-PLANE-TREE-ROTATIONS |
+| [Plateau angle conditions for the vector-valued Allen-Cahn equation](https://arxiv.org/abs/1210.0231) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; PIS-THREE-CELL-NEAR-ONE-CORRECTED-GAUSSIAN-TORQUE, PIS-THREE-CELL-NEAR-ONE-FORCE-TORQUE-ANNULAR-SYNCHRONIZATION |
 | Plucker formulas for plane algebraic curves with a given Newton polygon | paper | citation_only | not retained; citation/application boundary recorded | 2 uses;  |
 | [Point Processes and Gap Statistics for Translation Surfaces](https://arxiv.org/pdf/2610.17277v1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-HEIMRATH-PROCESS-PALM-EQUIVALENCE |
 | [Points on some Shimura varieties over finite fields](https://doi.org/10.1090/S0894-0347-1992-1124982-1) | paper | source_read | not retained; citation/application boundary recorded | 4 uses; CM-NONSPLIT-ORDINARY-ABSOLUTELY-SIMPLE-UNITARY-FAMILIES, CM-RANK-FOUR-TYPE-C2-REAL-DESCENT, CM-SIMPLE-SIGNATURE-REAL-BASE-DENSITY-HALF, EXT-CM-KOTTWITZ-PEL-POINTS |
