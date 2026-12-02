@@ -1,9 +1,12 @@
+#include "erdos404_power41_two_digit_coset.hpp"
+
 #include <algorithm>
 #include <array>
 #include <bit>
 #include <cstdint>
 #include <fstream>
 #include <iostream>
+#include <memory>
 #include <stdexcept>
 #include <string>
 #include <vector>
@@ -208,19 +211,19 @@ using Derivatives = std::array<unsigned, width>;
 constexpr unsigned bucket_count = p * p * p;
 constexpr Word complete_digit_set = (Word(1) << p) - 1;
 
-Derivatives slopes_at_zero() {
+Derivatives slopes_at_zero(unsigned modulus) {
     Derivatives derivatives{};
     unsigned constant = 1;
     for (unsigned i = 1; i < width; ++i) {
-        const unsigned factor = (p - (width - i) % p) % p;
-        derivatives[i] = (factor * derivatives[i - 1] + constant) % p;
-        constant = (factor * constant) % p;
+        const unsigned factor = (modulus - (width - i) % modulus) % modulus;
+        derivatives[i] = (factor * derivatives[i - 1] + constant) % modulus;
+        constant = (factor * constant) % modulus;
     }
     return derivatives;
 }
 
 void verify_primary(const Weights& weights, const std::vector<unsigned>& available,
-                    bool ablate, bool coset_mode) {
+                    bool ablate, bool coset_mode, bool wide_mode) {
     std::vector<unsigned char> reached(fibre_size);
     std::array<unsigned char, mask_bytes> mask{};
     std::array<Weight, mask_bytes * 8> selectable{};
@@ -229,9 +232,28 @@ void verify_primary(const Weights& weights, const std::vector<unsigned>& availab
     if (ablate) for (auto& row : omitted) row.reserve(fibre_size - required_holes);
     std::vector<std::array<Word, p>> coset(coset_mode ? bucket_count : 0);
     std::array<unsigned, mask_bytes * 8> selectable_slopes{};
-    if (coset_mode) {
-        const auto slopes = slopes_at_zero();
+    if (coset_mode || wide_mode) {
+        const auto slopes = slopes_at_zero(wide_mode ? p * p : p);
         for (unsigned i = 0; i < available.size(); ++i) selectable_slopes[i] = slopes[available[i]];
+    }
+    using TwoDigitCoset = erdos404_two_digit_coset::CosetSupport;
+    const auto two_digit = wide_mode ? std::make_unique<TwoDigitCoset>() : nullptr;
+    struct ByteValue {
+        Weight sum{};
+        unsigned slope = 0;
+    };
+    std::vector<std::array<ByteValue, 256>> bytes;
+    if (wide_mode) {
+        bytes.resize(mask_bytes);
+        for (unsigned byte = 0; byte < mask_bytes; ++byte) {
+            for (unsigned code = 1; code < 256; ++code) {
+                const unsigned i = 8 * byte + std::countr_zero(code);
+                auto result = bytes[byte][code & (code - 1)];
+                result.sum.add(selectable[i]);
+                result.slope += selectable_slopes[i];
+                bytes[byte][code] = result;
+            }
+        }
     }
     unsigned seen = 0;
     while (std::cin.read(reinterpret_cast<char*>(mask.data()), mask.size())) {
@@ -239,20 +261,30 @@ void verify_primary(const Weights& weights, const std::vector<unsigned>& availab
         Weight sum;
         unsigned slope = 0;
         std::array<Weight, ordinary_layers> by_layer{};
-        for (unsigned j = 0; j < mask.size(); ++j) {
-            unsigned bits = mask[j];
-            while (bits != 0) {
-                const unsigned selected = 8 * j + std::countr_zero(bits);
-                sum.add(selectable[selected]);
-                slope += selectable_slopes[selected];
-                if (ablate) by_layer[available[selected] / p].add(selectable[selected]);
-                bits &= bits - 1;
+        if (wide_mode) {
+            for (unsigned j = 0; j < mask.size(); ++j) {
+                const auto& value = bytes[j][mask[j]];
+                sum.add(value.sum);
+                slope += value.slope;
+            }
+        } else {
+            for (unsigned j = 0; j < mask.size(); ++j) {
+                unsigned bits = mask[j];
+                while (bits != 0) {
+                    const unsigned selected = 8 * j + std::countr_zero(bits);
+                    sum.add(selectable[selected]);
+                    slope += selectable_slopes[selected];
+                    if (ablate) by_layer[available[selected] / p].add(selectable[selected]);
+                    bits &= bits - 1;
+                }
             }
         }
         if (sum.digit[0] != 0 || sum.digit[1] != 0 || sum.digit[2] % (palette_divisor * palette_size) != 0)
             throw std::runtime_error("mask leaves the fixed lower class");
         const unsigned residue = (sum.digit[2] / (palette_divisor * palette_size)) % fibre_size;
-        if (coset_mode) {
+        if (two_digit) {
+            two_digit->add(residue, slope % (p * p));
+        } else if (coset_mode) {
             auto& bucket = coset[residue % bucket_count];
             const unsigned intercept = residue / bucket_count;
             slope %= p;
@@ -274,6 +306,15 @@ void verify_primary(const Weights& weights, const std::vector<unsigned>& availab
     }
     if (!std::cin.eof() || std::cin.gcount() != 0) {
         throw std::runtime_error("incomplete fibre or malformed witness stream");
+    }
+    if (two_digit) {
+        two_digit->examine();
+        if (two_digit->missing() != 0)
+            throw std::runtime_error("missing " + std::to_string(two_digit->missing()) + " two-digit parameter-target pairs");
+        std::cout << "Verified all " << Word(fibre_size) * p * p
+                  << " parameter and residue pairs in the two-digit boundary coset from "
+                  << seen << " masks.\n";
+        return;
     }
     if (coset_mode) {
         for (const auto& bucket : coset)
@@ -305,13 +346,17 @@ void verify_primary(const Weights& weights, const std::vector<unsigned>& availab
 
 int main(int argc, char** argv) {
     try {
-        const bool coset_mode = argc == 4 && std::string(argv[1]) == "--boundary-coset";
+        const std::string mode = argc == 4 ? argv[1] : "";
+        const bool wide_mode = mode == "--boundary-two-digits";
+        const bool coset_mode = mode == "--boundary-coset";
+        const bool vary_boundary = wide_mode || coset_mode;
         const bool ablate = required_holes == 1 && argc == 3 && std::string(argv[2]) == "--layers";
-        if (argc != 2 && !coset_mode && !ablate) {
-            throw std::runtime_error("pass [--boundary-coset u0] palette [--layers] and pipe the witnesses");
-        }
+        if (argc != 2 && !vary_boundary && !ablate)
+            throw std::runtime_error("pass [--boundary-coset u0 | --boundary-two-digits u0] palette [--layers] and pipe the witnesses");
+        if (wide_mode && width != 11 * p)
+            throw std::runtime_error("two-digit boundary cosets require the 451-term layout");
         Word parameter = 1;
-        if (coset_mode) {
+        if (vary_boundary) {
             std::size_t parsed = 0;
             const std::string input(argv[2]);
             if (input.empty() || !std::all_of(input.begin(), input.end(), [](char ch) {
@@ -320,15 +365,15 @@ int main(int argc, char** argv) {
                 throw std::runtime_error("invalid boundary parameter");
             }
             parameter = std::stoull(input, &parsed);
-            if (parsed != input.size() || parameter >= powers[width / p - 2]) {
+            if (parsed != input.size() || parameter >= powers[width / p - (wide_mode ? 3 : 2)]) {
                 throw std::runtime_error("boundary representative exceeds the coset modulus");
             }
         }
         std::ios::sync_with_stdio(false);
         const auto weights = literal_weights(parameter);
-        const auto available = verify_palette(weights, argv[coset_mode ? 3 : 1]);
+        const auto available = verify_palette(weights, argv[vary_boundary ? 3 : 1]);
         verify_ordinary_anchors(weights);
-        verify_primary(weights, available, ablate, coset_mode);
+        verify_primary(weights, available, ablate, coset_mode, wide_mode);
     } catch (const std::exception& e) {
         std::cerr << e.what() << '\n';
         return 1;

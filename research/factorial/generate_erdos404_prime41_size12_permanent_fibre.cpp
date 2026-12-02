@@ -1,4 +1,5 @@
 #include "erdos404_prime41_size12_weights.hpp"
+#include "erdos404_power41_two_digit_coset.hpp"
 
 #include <algorithm>
 #include <bit>
@@ -27,8 +28,12 @@ constexpr unsigned goal = upper;
 #endif
 using PackedMask = std::array<unsigned char, (count_free + 7) / 8>;
 
-using Derivatives = std::array<unsigned, width>;
-constexpr unsigned derivative_sites = 2 * (p - anchor_offsets.size());
+struct Derivatives {
+    std::array<unsigned, width> weight{};
+    unsigned modulus;
+    unsigned free_prefix;
+};
+using TwoDigitCoset = erdos404_two_digit_coset::CosetSupport;
 constexpr unsigned bucket_count = p * p * p;
 constexpr Word full_digit_set = (Word(1) << p) - 1;
 
@@ -191,7 +196,7 @@ struct Node {
     const Plan& spec;
     std::vector<Residue> values;
     std::vector<Word> traces;
-    std::vector<unsigned char> slopes;
+    std::vector<std::uint16_t> slopes;
     std::unique_ptr<Node> left, right;
 };
 using Pointer = std::unique_ptr<Node>;
@@ -206,15 +211,15 @@ void enumerate_leaf(Node& node, const Weights& weights, const std::vector<unsign
     Residue sum;
     unsigned mask = 0;
     unsigned slope = 0;
-    const bool track_slope = slopes && node.spec.first < derivative_sites;
+    const bool track_slope = slopes && node.spec.first < slopes->free_prefix;
     for (unsigned i = 0; i < size; ++i) {
         if (i != 0) {
             const unsigned change = std::countr_zero(i);
             mask ^= 1U << change;
             if (track_slope) {
-                const unsigned delta = (*slopes)[available[node.spec.first + change]];
-                slope += ((mask >> change) & 1U) ? delta : p - delta;
-                if (slope >= p) slope -= p;
+                const unsigned delta = slopes->weight[available[node.spec.first + change]];
+                slope += ((mask >> change) & 1U) ? delta : slopes->modulus - delta;
+                if (slope >= slopes->modulus) slope -= slopes->modulus;
             }
             sum = sum + (((mask >> change) & 1U) ? weights[available[node.spec.first + change]] : negs[change]);
         }
@@ -271,7 +276,7 @@ Pointer build(unsigned id, const Weights& weights, const std::vector<unsigned>& 
     node->values.reserve(cap);
     node->traces.reserve(cap);
     Word accepted = 0;
-    const bool track_slope = slopes && spec.first < derivative_sites;
+    const bool track_slope = slopes && spec.first < slopes->free_prefix;
     join(*node->left, *node->right, spec.digits, [&](unsigned i, unsigned j) {
         ++accepted;
         Word index = node->values.size();
@@ -281,7 +286,8 @@ Pointer build(unsigned id, const Weights& weights, const std::vector<unsigned>& 
         }
         const Residue sum = node->left->values[i] + node->right->values[j];
         const Word trace = i | (Word(j) << 32);
-        const unsigned slope = track_slope ? (slope_at(*node->left, i) + slope_at(*node->right, j)) % p : 0;
+        const unsigned slope = track_slope
+            ? (slope_at(*node->left, i) + slope_at(*node->right, j)) % slopes->modulus : 0;
         if (index == node->values.size()) {
             node->values.push_back(sum);
             node->traces.push_back(trace);
@@ -294,8 +300,8 @@ Pointer build(unsigned id, const Weights& weights, const std::vector<unsigned>& 
     });
     std::vector<Residue>().swap(node->left->values);
     std::vector<Residue>().swap(node->right->values);
-    std::vector<unsigned char>().swap(node->left->slopes);
-    std::vector<unsigned char>().swap(node->right->slopes);
+    std::vector<std::uint16_t>().swap(node->left->slopes);
+    std::vector<std::uint16_t>().swap(node->right->slopes);
     std::cerr << spec.first << '-' << spec.last << " div " << spec.digits
               << ": " << accepted << " accepted, " << node->values.size() << " kept\n";
     return node;
@@ -320,10 +326,72 @@ void replay(const Node& node, unsigned id, const Weights& weights, const std::ve
     }
 }
 
+std::pair<Word, Word> examine_two_digits(const Node& left, const Node& right,
+                                        const Weights& weights, const std::vector<unsigned>& available,
+                                        const std::vector<unsigned>& sorted_available,
+                                        const std::array<unsigned, width>& site_labels,
+                                        const Derivatives& slopes, TwoDigitCoset& support) {
+    struct Match {
+        unsigned left, right;
+        std::uint16_t top, slope;
+    };
+    constexpr unsigned prefixes = erdos404_two_digit_coset::bucket_count;
+    std::vector<std::vector<Match>> by_prefix(prefixes);
+    Word total = 0;
+    join(left, right, root.digits, [&](unsigned i, unsigned j) {
+        ++total;
+        const Residue sum = left.values[i] + right.values[j];
+        if (sum.low != 0 || sum.high % high_divisor != 0) throw std::runtime_error("wrong root match");
+        const unsigned residue = unsigned(sum.high / high_divisor % upper);
+        const unsigned prefix = residue % prefixes;
+        if (support.pending[prefix] != 0) {
+            const unsigned slope = (slope_at(left, i) + slope_at(right, j)) % slopes.modulus;
+            by_prefix[prefix].push_back({i, j, static_cast<std::uint16_t>(residue / prefixes),
+                                        static_cast<std::uint16_t>(slope)});
+        }
+    });
+
+    Word emitted = 0;
+    unsigned errors = 0;
+#ifdef _OPENMP
+#pragma omp parallel for schedule(dynamic, 4) reduction(+:emitted,errors)
+#endif
+    for (unsigned prefix = 0; prefix < prefixes; ++prefix) {
+        std::string witnesses;
+        for (const Match& match : by_prefix[prefix]) {
+            const unsigned residue = prefix + prefixes * match.top;
+            if (!support.add(residue, match.slope)) continue;
+            Residue reconstructed;
+            PackedMask selected{};
+            replay(left, match.left, weights, available, site_labels, reconstructed, selected);
+            replay(right, match.right, weights, available, site_labels, reconstructed, selected);
+            unsigned checked_slope = 0;
+            for (unsigned bit = 0; bit < slopes.free_prefix; ++bit) {
+                if ((selected[bit / 8] >> (bit % 8)) & 1U)
+                    checked_slope += slopes.weight[sorted_available[bit]];
+            }
+            if (reconstructed.low != 0 || reconstructed.high % high_divisor != 0 ||
+                reconstructed.high / high_divisor % upper != residue ||
+                checked_slope % slopes.modulus != match.slope) ++errors;
+            witnesses.append(reinterpret_cast<const char*>(selected.data()), selected.size());
+            ++emitted;
+        }
+        if (!witnesses.empty()) {
+#ifdef _OPENMP
+#pragma omp critical
+#endif
+            std::cout.write(witnesses.data(), witnesses.size());
+        }
+    }
+    if (errors) throw std::runtime_error("two-digit mask reconstruction mismatch");
+    return {total, emitted};
+}
+
 std::pair<Word, Word> examine_seed(Word seed, const Weights& weights,
                                   const std::vector<unsigned>& sorted_available,
                                   std::vector<unsigned char>& reached, unsigned remaining,
-                                  const Derivatives* slopes, CosetSupport* coset) {
+                                  const Derivatives* slopes, CosetSupport* coset,
+                                  TwoDigitCoset* two_digit) {
     std::mt19937_64 rng(seed);
     auto available = sorted_available;
     for (auto i = available.begin(); i != available.end();) {
@@ -336,6 +404,9 @@ std::pair<Word, Word> examine_seed(Word seed, const Weights& weights,
     for (unsigned i = 0; i < sorted_available.size(); ++i) site_labels[sorted_available[i]] = i;
     const auto left = build(root.left, weights, available, slopes, rng);
     const auto right = build(root.right, weights, available, slopes, rng);
+    if (two_digit)
+        return examine_two_digits(*left, *right, weights, available, sorted_available,
+                                 site_labels, *slopes, *two_digit);
     Word total = 0;
     Word extra = 0;
     join(*left, *right, root.digits, [&](unsigned i, unsigned j) {
@@ -344,7 +415,7 @@ std::pair<Word, Word> examine_seed(Word seed, const Weights& weights,
         const Residue sum = left->values[i] + right->values[j];
         if (sum.low != 0 || sum.high % high_divisor != 0) throw std::runtime_error("wrong root match");
         const unsigned residue = unsigned(sum.high / high_divisor % upper);
-        const unsigned slope = coset ? (slope_at(*left, i) + slope_at(*right, j)) % p : 0;
+        const unsigned slope = slopes ? (slope_at(*left, i) + slope_at(*right, j)) % slopes->modulus : 0;
         if (coset ? !coset->add(residue, slope) : reached[residue] != 0) return;
         Residue reconstructed;
         PackedMask selected{};
@@ -352,14 +423,14 @@ std::pair<Word, Word> examine_seed(Word seed, const Weights& weights,
         replay(*right, j, weights, available, site_labels, reconstructed, selected);
         if (reconstructed.low != sum.low || reconstructed.high != sum.high)
             throw std::runtime_error("reconstruction mismatch");
-        if (coset) {
+        if (slopes) {
             unsigned checked_slope = 0;
-            for (unsigned bit = 0; bit < derivative_sites; ++bit) {
+            for (unsigned bit = 0; bit < slopes->free_prefix; ++bit) {
                 if ((selected[bit / 8] >> (bit % 8)) & 1U) {
-                    checked_slope += (*slopes)[sorted_available[bit]];
+                    checked_slope += slopes->weight[sorted_available[bit]];
                 }
             }
-            if (checked_slope % p != slope) throw std::runtime_error("mask derivative disagreement");
+            if (checked_slope % slopes->modulus != slope) throw std::runtime_error("mask derivative disagreement");
         } else {
             reached[residue] = 1;
         }
@@ -393,46 +464,57 @@ Weights actual_weights(Word parameter) {
     return result;
 }
 
-Derivatives first_derivatives() {
-    Derivatives out{};
+Derivatives first_derivatives(unsigned digits) {
+    const unsigned modulus = wide_powers[digits];
+    const unsigned active_layers = digits + 1;
+    Derivatives result{{}, modulus, active_layers * (p - static_cast<unsigned>(anchor_offsets.size()))};
     unsigned constant = 1;
     for (unsigned j = 1; j < local_width; ++j) {
-        out[j] = (out[j - 1] * (j % p) + constant) % p;
-        constant = (constant * (j % p)) % p;
-        if (j >= 2 * p && out[j] != 0) {
-            throw std::runtime_error("unexpected nonzero derivative past the first two layers");
-        }
+        const unsigned factor = (modulus - (local_width - j) % modulus) % modulus;
+        result.weight[j] = (result.weight[j - 1] * factor + constant) % modulus;
+        constant = (constant * factor) % modulus;
+        if (j >= active_layers * p && result.weight[j] != 0)
+            throw std::runtime_error("unexpected nonzero derivative outside the active layers");
     }
-    return out;
+    return result;
 }
 }
 
 int main(int argc, char** argv) {
     try {
-        const bool coset_mode = argc > 1 && std::string(argv[1]) == "--boundary-coset";
-        const int palette_arg = coset_mode ? 3 : 1;
-        if (argc <= palette_arg + 1) {
-            throw std::runtime_error("pass [--boundary-coset u0] palette seed...");
-        }
+        const std::string mode = argc > 1 ? argv[1] : "";
+        const bool wide_mode = mode == "--boundary-two-digits";
+        const bool coset_mode = mode == "--boundary-coset";
+        const bool vary_boundary = coset_mode || wide_mode;
+        const int palette_arg = vary_boundary ? 3 : 1;
+        if (argc <= palette_arg + 1)
+            throw std::runtime_error("pass [--boundary-coset u0 | --boundary-two-digits u0] palette seed...");
+        if (wide_mode && local_width != 11 * p)
+            throw std::runtime_error("two-digit boundary cosets require the 451-term layout");
         std::ios::sync_with_stdio(false);
-        const Word parameter = coset_mode ? read_number(argv[2]) : 1;
-        if (parameter >= wide_powers[local_width / p - 2])
+        const Word parameter = vary_boundary ? read_number(argv[2]) : 1;
+        if (parameter >= wide_powers[local_width / p - (wide_mode ? 3 : 2)])
             throw std::runtime_error("boundary representative exceeds the coset modulus");
         const auto weights = actual_weights(parameter);
         const auto available = available_offsets(argv[palette_arg]);
-        const auto derivatives = first_derivatives();
+        const auto derivatives = first_derivatives(wide_mode ? 2 : 1);
         const auto coset = coset_mode ? std::make_unique<CosetSupport>() : nullptr;
+        const auto two_digit = wide_mode ? std::make_unique<TwoDigitCoset>() : nullptr;
         std::vector<unsigned char> reached(upper);
         unsigned total_reached = 0;
         for (int i = palette_arg + 1; i < argc; ++i) {
             const Word seed = read_number(argv[i]);
             const auto [high_matches, extra] = examine_seed(seed, weights, available, reached,
                                                             goal - total_reached,
-                                                            coset_mode ? &derivatives : nullptr,
-                                                            coset.get());
+                                                            vary_boundary ? &derivatives : nullptr,
+                                                            coset.get(), two_digit.get());
             if (!std::cout) throw std::runtime_error("failed to write witness stream");
             std::cerr << "seed " << seed << ": " << high_matches << " exact masks, ";
-            if (coset) {
+            if (two_digit) {
+                two_digit->examine();
+                std::cerr << extra << " checked contributions, missing " << two_digit->missing() << '\n';
+                if (two_digit->missing() == 0) return 0;
+            } else if (coset) {
                 std::cerr << extra << " checked contributions, " << coset->complete
                           << '/' << bucket_count << " buckets complete, missing "
                           << coset->missing() << '\n';

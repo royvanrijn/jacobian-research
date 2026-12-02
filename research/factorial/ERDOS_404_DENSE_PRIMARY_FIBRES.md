@@ -72,6 +72,160 @@ give the lift in the same way as for (1).
 The multiscale transfer in that note applies with the original
 valuation offsets and the final cut at \(D+8\).
 
+## Random site partitions and signed supports
+
+**Proposition (A signed-support test for a random disjoint split).**
+Let \(I\) be the primary sites at an actual boundary, with
+the anchors and palette already excluded. For \(T\subseteq I\),
+let \(z_K(T)\) and \(z_Q(T)\) be the probabilities that the
+sum of the weights on \(T\) with independent fair signs
+vanishes modulo \(K\) and \(Q\), respectively. Give \(T\)
+probability proportional to \(z_K(T)^2\) and put
+\(x_T=z_Q(T)/z_K(T)\) on its support. A disjoint split
+passing the two-family lifting test exists if either
+\[
+        \mathbb E_T x_T^2<4/M^2
+        \qquad\text{or}\qquad
+        \mathbb E_T x_T<1/(M-1),
+        \quad M=Q/K .
+\]
+The first condition uses the asymmetric collision criterion,
+and the second uses the matched-frequency criterion.
+
+Assign each site independently to one of \(A,B\) with
+probability one half. Write \(D_A,D_B\) for the differences
+of two independent fair masks on each family. Conditional
+on the split, let \(w=C_A(D+8)C_B(D+8)\), the probability
+that both differences vanish modulo \(K\). Under the
+probability measure on splits weighted proportionally to
+\(w\), the exact means are
+\[
+       \mathbb E_w(R_A R_B)=\mathbb E_T x_T^2,\qquad
+       \mathbb E_w\sum_t E_A(t)E_B(t)=M\,\mathbb E_T x_T .
+\]
+To see this, condition on the common set \(T\) of sites
+whose elementary differences are nonzero. Its original
+law is uniform over subsets of \(I\), since a difference
+of two fair bits is nonzero with probability one half.
+On \(T\), the signs in \(X=D_A+D_B\) and \(Y=D_A-D_B\)
+are independent fair signs, jointly over the original
+split and mask choices. Each sign of \(X\) is the
+elementary difference and each sign of \(Y\) additionally
+uses the independent assignment. Since \(p\) is odd,
+the low conditions on \(D_A,D_B\) are equivalent to
+the low conditions on \(X,Y\). The same holds for
+the simultaneous full conditions. Thus the relevant
+unconditional probabilities are the uniform-subset averages
+of \(z_K^2,z_Q^2,z_Qz_K\), respectively.
+
+At a fixed split, \(E_i(t)\) is the Fourier transform on
+\(G_0\) of \(D_i/K\) conditional on its low condition.
+Orthogonality gives
+\(\sum_t E_A(t)E_B(t)=M\Pr(X\equiv0\bmod Q\mid
+D_A\equiv D_B\equiv0\bmod K)\). Taking the weighted
+mean proves the second identity. Taking the ratio of
+the two joint-vanishing probabilities proves the first.
+Under the first sufficient bound, some split satisfies
+\(R_A R_B<4/M^2\), hence passes (2) by AM–GM. Under
+the second, some split satisfies
+\(\sum_{t\ne0}E_A(t)E_B(t)<1/(M-1)\), which gives
+the matched-frequency test by Cauchy–Schwarz. This
+removes the need to predict a particular split in
+advance. The signed-support estimates for the actual
+factorials remain open.
+
+**Proposition (Averaged Fourier tests for paired splits).**
+For either independent site assignment or independent
+orientations of disjoint site pairs, define
+\(H(t)=\mathbb E[S_A(t)S_B(t)]\), where \(S_A,S_B\) are
+the unnormalized alias sums in the two-family test.
+If \(\sum_{t\ne0}\sqrt{H(t)}<\sqrt{H(0)}\), there is a
+successful split. Indeed, weighting splits proportionally
+to \(S_A(0)S_B(0)\), Cauchy–Schwarz bounds the expected
+normalized matched-frequency sum by
+\(\sum_{t\ne0}\sqrt{H(t)/H(0)}\).
+
+For \(h,q\equiv t\bmod M\), use the factor
+\((\phi_j(h)+\phi_j(q))/2\) per independent site,
+or the factor
+\((\phi_i(h)\phi_j(q)+\phi_j(h)\phi_i(q))/2\)
+per oriented pair. Multiplication and summation over
+the aliases gives \(H(t)\). In both cases the diagonal
+\(h=q\) contributes the Fourier product of the union
+of sites. For independent assignments, an off-diagonal
+site factor is
+\[
+ \frac{1+\cos(\pi(h+q)w_j/Q)\cos(\pi(h-q)w_j/Q)}2
+ \le\frac{1+|\cos(\pi(h-q)w_j/Q)|}2.
+\]
+The difference frequency belongs to the lower dual group
+because \(h-q\) is a multiple of \(M\).
+In a pair, the expected factor is at most the smaller
+of the two corresponding independent-site factors,
+since all \(\phi_j\) lie in \([0,1]\). These bounds
+control the contributions from phase differences.
+To prove contraction at high upper conductors still
+requires the phase sums or the factorial recurrence at
+the full precision.
+
+The conductor sums have an exact integer formulation.
+Put \(X=D_A+D_B\), \(Y=D_A-D_B\) as above, now using
+the selected distribution on splits. For \(s\ge0\), put
+\[
+ U_s=\frac{\Pr(X\equiv0\bmod Kp^s,\ Y\equiv0\bmod K)}
+           {\Pr(X\equiv Y\equiv0\bmod K)} .
+\]
+Orthogonality on the subgroup of characters of order
+dividing \(p^s\) gives the normalized shell mass
+\[
+    \sum_{\operatorname{ord}(t)=p^s}H(t)/H(0)
+                   =p^s U_s-p^{s-1}U_{s-1}\qquad(s\ge1).
+\]
+The left side is nonnegative. One sufficient test is to
+sum the square roots of these shell masses multiplied
+by their character counts \(p^s-p^{s-1}\) and obtain less
+than one. For a pair of sites the joint integer law of
+\((X,Y)\) comes from averaging the two orientations
+of its independent elementary mask differences, each
+with relative masses \(1,2,1\) on \(-1,0,1\).
+Products of these small laws give the axis probabilities
+by exact modular convolution.
+
+**Proposition (A balanced split certified by the averaged shell test).**
+In the 533-term window at a boundary \(p^{12}\mid N\),
+use the ordinary layer starting at \(N-5p\). Take all
+35 non-anchor sites except offsets \(30,34,38\), giving
+32 sites. In units of the first factorial of that layer,
+take \(K=p\) and \(Q=p^3\). Pairing neighbors in index
+order and averaging the orientations passes the
+conductor-shell test. With the alternating fixed
+orientation the shell test is inconclusive. The latter
+statement concerns the shell bound and gives no
+obstruction to that split's actual support.
+
+The [exact replay](verify_erdos404_balanced_split.cpp)
+uses integer joint difference counts at each cutoff.
+The normalized square-root shell sums are bounded by
+the following intervals.
+
+| Pairing and orientation | Shell-sum interval |
+|---|---:|
+| Neighbors, averaged | [0.999458, 0.999460] |
+| Neighbors, alternating fixed | [1.053126, 1.053128] |
+| Neighbors, first fixed | [0.900087, 0.900089] |
+| Separated unit residues, averaged | [1.042230, 1.042232] |
+| Separated unit residues, alternating fixed | [0.883126, 0.883128] |
+
+This compares the criterion on the same weights and
+moduli. It uses a single ordinary layer and does not
+give the shell bound for a growing factorial window.
+
+~~~sh
+g++ -std=c++20 -O3 -march=native -Wall -Wextra \
+  research/factorial/verify_erdos404_balanced_split.cpp -o .scratch/dense_balanced_split
+.scratch/dense_balanced_split
+~~~
+
 ## Aligned widths and capacity
 
 **Proposition (Linear windows for two primary reservoirs).**
@@ -137,6 +291,46 @@ At depth twelve that width is only \(3p\) and leaves 13 primary
 sites in total, so even an arbitrarily uneven split cannot
 meet (1). The larger bridge width is needed for this
 calibration. Capacity comparisons impose no mixing condition.
+
+**Proposition (Slower linear widths leave parameter-independent prefixes).**
+For \(c\in\{24,30,36\}\), use the same finer grid with
+\(X=c(r-8)\). For sufficiently large \(r\), the width
+satisfies
+\[
+        (40/41)c(r-8)<W\le c(r-8),\qquad D+8\le r.
+\]
+The interior-window argument is unchanged. At depth \(a\)
+the room at the left cut is at least \(p^{a-1}\), which is
+enough under the same smaller-width hypothesis. The bit
+surplus proof uses \((40/41)c\) in place of \(1600/41\).
+In particular it is positive for \(r\ge83,65,55\),
+respectively, by the explicit rational comparison in the
+[window checker](verify_erdos404_dense_window.py). Padding
+the early widths by the existing bridge and a floor of
+574 gives the following exact finite exceptions to the
+raw scalar capacity comparison. These depths can use the
+larger width rule if compatible covers are available.
+
+| Slope \(c\) | Finite scalar capacity failures of the padded rule | Guaranteed parameter-independent fraction of \(r-8\) |
+|---:|:---|---:|
+| 24 | 25–57 and 59 | \(2/5\) |
+| 30 | 25–32 | \(1/4\) |
+| 36 | 25 | \(1/10\) |
+
+For \(K=p^{D+8}\) and \(D+8\le r\), equality of constant
+lower residues is already equality at every boundary
+modulo \(K\). After subtracting a representative and dividing
+by \(K\), the affine catalogue takes the form
+\[
+       A+p^g uB \pmod{p^{r-8}},\qquad g=r-D-8 .
+\]
+Indeed the quadratic and higher terms vanish at full
+precision since \(D\le r\). Thus each of the first \(g\)
+upper digits is independent of \(u\). The displayed fractions
+follow from \(D\le W/40\). Each constant prefix of this
+length can be certified separately and its support size
+added at the same parameter. The estimates on width and
+capacity do not give a lower bound for those support sizes.
 
 ## What the local recurrence must control
 
@@ -291,6 +485,186 @@ selection; a catalogue that passes through different
 representatives at different parameters can have larger
 pointwise support than the tree finds.
 
+**Proposition (A parameter-dependent affine digit tree).**
+Let \(P\subseteq(\mathbb Z/p^m\mathbb Z)^2\) and let
+\(m=k_1+\cdots+k_h\) be a partition into consecutive digit
+blocks, of radices \(q_i=p^{k_i}\). At a node fixing both
+input prefixes through block \(i-1\), let \(d,e\) be the
+next constant and derivative blocks of a child. For each
+parameter class \(v\bmod p^{\max_i k_i}\), give witnessed
+leaves value one and obtain the parent value from its
+children by
+\[
+ F(\text{parent};v)=\sum_{t\bmod q_i}
+       \max_{d+ve\equiv t\bmod q_i} F(\text{child};v).
+\]
+The root value bounds \(|\{A+uB:(A,B)\in P\}|\) for all
+\(u\equiv v\bmod p^{\max_i k_i}\). To prove this, subtract
+the node's common evaluated prefix. The \(d,e\) child
+then lies in output class \(d+ue\bmod q_i\). Its higher
+support has the inductive bound, since the incoming carry
+only translates it. Distinct output classes are disjoint,
+and in each class at least the largest child survives.
+For two independent catalogues one can take the sum of
+their root values separately at each \(v\), before
+minimizing over parameters.
+
+Coalescing consecutive blocks cannot weaken the bound
+when the comparison uses the same fixed actual parameter.
+For a fixed first output block, the finer tree commits
+to one of its child nodes, then uses its later contributions.
+After coalescing, for each longer output block one can
+choose the same descendant or a different descendant with
+a larger bound. Intermediate carries permute the longer
+output labels within the fixed first output block. Thus
+the old choices still contribute at least their old sum.
+With a single full-size block the procedure gives the
+exact pointwise support.
+
+The tree also allows all input points to remain in play
+until the parameter class is chosen. For example, in
+\(\mathbb F_p^2\) take \((a,0)\), \((a,1)\) for every nonzero
+\(a\), and \((0,2)\). The output support is full in every
+direction \(A+uB\). For \(u=0\) the last point gives zero;
+for \(u\ne0\) the pair \((-u,1)\) gives zero. At one digit,
+a contracting selection requires a common derivative, so
+it can select at most \(p-1\) points from this catalogue.
+
+The [sparse checker](check_erdos404_affine_catalogue.py)
+implements the recurrence using only observed child pairs.
+Its tests compare a full coalesced block against direct
+enumeration over small prime-power rings and check that
+the smaller blocks give lower bounds at all parameter
+classes. Run the tests with
+`python3 research/factorial/check_erdos404_affine_catalogue.py --self-test`.
+
+**Proposition (Digit-tree calibration of sampled W451 affine catalogues).**
+At the zero base in the 451-term window, retain masks on
+the 293 non-anchor and non-palette sites. The following
+four finite catalogues have constant class zero modulo
+\(p^{18}\) and the displayed derivative class zero.
+The upper coordinates are the actual normalized
+\((a/p^{18}, b/p^6)\bmod p^4\).
+
+| Derivative guard | Verified points | Exact support at \(u=0\) | One-digit uniform lower bound |
+|---:|---:|---:|---:|
+| \(p^6\) | 386,811 | 361,394 | 2,469 |
+| \(p^7\) | 14,708 | 14,685 | 2,671 |
+| \(p^8\) | 375 | 375 | 371 |
+| \(p^9\) | 7 | 7 | 7 |
+
+Coalescing into two two-digit blocks for the \(p^7\) guard
+raises the uniform lower bound to 2,684. Exact evaluation
+in the 1,681 effective boundary classes for the \(p^8\)
+guard gives a minimum of 373. The exact minimum over
+the 41 effective classes for the \(p^9\) guard is seven.
+For each sample,
+the exact support at \(u=0\) is already below the full
+fibre size. The much smaller one-digit lower bounds in
+the larger samples separately measure losses in the tree.
+The join caps in the search make each catalogue a sample
+of legal masks. The counts do not bound the number of
+other legal masks that could be found on those sites.
+
+The [generator](generate_erdos404_prime41_size12_affine_catalogue.cpp)
+matches both constant and derivative congruences using the
+[four fixed join plans](erdos404_prime41_size12_affine_plans.txt).
+The [coefficient checker](verify_erdos404_prime41_size12_affine_catalogue.py)
+recomputes the legal site sums independently from the streamed
+mask files. Files of masks and affine pairs are scratch
+data. Replay with GCC 13.3.0 and Python 3.12.
+
+~~~sh
+mkdir -p .scratch
+g++ -std=c++20 -O3 -march=native -Wall -Wextra \
+  research/factorial/generate_erdos404_prime41_size12_affine_catalogue.cpp -o .scratch/generate_451_affine
+for guard in 6 7 8 9; do
+  awk -v guard="$guard" '$1=="guard" {take=($2==guard); next} take' \
+    research/factorial/erdos404_prime41_size12_affine_plans.txt > ".scratch/affine451_$guard.plan"
+  .scratch/generate_451_affine ".scratch/affine451_$guard.plan" 23 40412301 \
+    ".scratch/affine451_$guard.masks" > ".scratch/affine451_$guard.pairs"
+  python3 research/factorial/verify_erdos404_prime41_size12_affine_catalogue.py \
+    ".scratch/affine451_$guard.pairs" ".scratch/affine451_$guard.masks" "$guard"
+  python3 research/factorial/check_erdos404_affine_catalogue.py \
+    --binary32 ".scratch/affine451_$guard.pairs"
+done
+python3 research/factorial/check_erdos404_affine_catalogue.py \
+  --binary32 --blocks 2,2 ".scratch/affine451_7.pairs"
+for guard in 8 9; do
+  python3 research/factorial/check_erdos404_affine_catalogue.py \
+    --binary32 --exact ".scratch/affine451_$guard.pairs"
+done
+~~~
+
+## Uniform secondary switches
+
+**Proposition (A quadratic test for a uniform binary switch).**
+In the 738-term window let \(N=p^{12}u\). Write the signed
+difference of two masks as \(a+bN+cN^2+\cdots\) in
+window units. The two masks share the class modulo \(p^{25}\)
+at every \(u\) if and only if
+\[
+                 p^{25}\mid a,\quad p^{13}\mid b,\quad p\mid c.
+\]
+The terms of degree at least three vanish at this precision.
+Necessity follows by evaluation at \(u=0,1,-1\), since two
+is a unit. Under these three conditions, the masks give
+two distinct upper residues for every \(u\) exactly when
+\[
+     a/p^{25} + (b/p^{13})u+(c/p)u^2
+                    \not\equiv0\pmod{p^4}
+            \qquad\text{for all }u.
+\]
+This condition can be checked without enumerating the
+parameters. For a quadratic with coefficients \(A,B,C\),
+first remove the largest common \(p\)-power, reducing the
+modulus to \(p^j\). If all three coefficients vanish
+modulo \(p^4\), the switch gives no new residue.
+When \(C\) is a unit the remaining quadratic has a root
+exactly when \(B^2-4AC\) is a square modulo \(p^j\), by
+completing the square. When \(C\) is a nonunit and \(B\)
+is a unit the unique root modulo \(p\) lifts, because
+the derivative is a unit. If both are nonunits, the
+remaining constant \(A\) is a unit and no root is possible.
+For example a nonsquare discriminant modulo \(p\) suffices,
+as does an odd discriminant valuation below \(j\). The
+stronger target \(v_p(a)=25,\ v_p(b)\ge14,\ v_p(c)\ge2\)
+is the case of a constant nonzero first upper digit.
+
+If the changed sites are all at or after a common prefix
+of valuation \(e\ge2\) in the early part of the window,
+divide the signed polynomial by that prefix product.
+Each numerical factor in the prefix has valuation zero
+or one. The constant, linear and quadratic coefficients
+of the factor then have valuations at least \(e,e-1,e-2\).
+In particular the strong target follows from
+\(v_p(a_{\rm rel})=25-e\) and \(v_p(b_{\rm rel})\ge14-e\)
+in the relative polynomial. The quadratic condition is
+automatic by multiplying the two Taylor expansions.
+The switch remains a finite search obligation. It would
+complete a disjoint primary support missing at most one
+upper residue at every boundary.
+
+**Proposition (A uniform early switch must change at least seven sites).**
+Among all 287 sites in the first seven layers of the
+738-term window, the 31,355,899 signed constant sums
+of support at most three are pairwise distinct modulo
+\(p^{16}\). The [exhaustive checker](verify_erdos404_size12_sparse_secondary_switch.cpp)
+generates the exact specialized products at zero, enumerates
+these signed sums, sorts them and checks for repeated
+residues. A nonzero signed relation on at most six sites
+can be written as a difference of two distinct such sums.
+It therefore cannot vanish even modulo \(p^{16}\).
+The lower-class condition modulo \(p^{25}\) at \(u=0\)
+already rules out such a switch. This includes sites
+that might later be selected as anchors.
+
+~~~sh
+g++ -std=c++20 -O3 -march=native -Wall -Wextra \
+  research/factorial/verify_erdos404_size12_sparse_secondary_switch.cpp -o .scratch/dense_sparse_switch
+.scratch/dense_sparse_switch
+~~~
+
 ## Two incomplete primary fibres at the first depth-twelve boundary
 
 **Proposition (An asymmetric pair of dense primary fibres at depth twelve).**
@@ -434,6 +808,57 @@ every boundary, so the same top-digit coverage test would
 apply to this new joint catalogue. The two progression
 witnesses use base evaluations and do not provide such a
 joint constant–derivative catalogue.
+
+**Proposition (Two-digit permanent lifts in the 451-term window).**
+The same permanent allocation lifts depth twelve for every
+positive \(N=p^{12}u\) with \(u\equiv0\) or \(1\bmod p^8\).
+In the 451-term units put \(u=u_0+p^8t\), and evaluate each
+primary mask exactly at the base \(N_0=p^{12}u_0\).
+All selected base values vanish modulo \(p^{18}\). At any
+boundary in the class, its normalized upper value is
+\[
+        A+p^2tB \pmod{p^4},\qquad
+        B=P'_I(0)\pmod{p^2},
+\]
+by exact Taylor evaluation modulo \(p^{22}\). This leaves
+two fixed upper digits \(A\bmod p^2\), and two parameter
+digits to test in each such row.
+
+The [two-digit replay](verify_erdos404_prime41_size12_permanent_fibre.cpp)
+checks the high two digits by a finite-field table.
+Write \(t=t_0+pt_1\) and \(A=x+p^2a\). For each fixed
+\(x,t_0\), decompose
+\(a+t_0B=z_0+pz_1\bmod p^2\). The high target's low
+digit is \(z_0\) and its high digit is
+\(z_1+t_1(B\bmod p)\bmod p\). Tables of the available
+\(z_1\) for each low target and slope can therefore be
+combined by cyclic shifts to check every \(t_1\).
+The table checks all \(p^6=4{,}750{,}104{,}241\) parameter
+and residue pairs per base. The checker recomputes all
+base sums and derivatives from the masks and excludes
+the palette and anchors. It checks ordinary anchors and
+the palette at the base. Their lower cover and projections
+remain the same throughout the class because the change
+in the boundary is divisible by \(p^{20}\). The final
+six-digit anchor transfers as before.
+
+Replay with the dense layout and OpenMP. Both bases
+finish with the first three seeds.
+
+~~~sh
+g++ -std=c++20 -O3 -march=native -Wall -Wextra -fopenmp -DERDOS404_DENSE_FIBRES \
+  research/factorial/generate_erdos404_prime41_size12_permanent_fibre.cpp -o .scratch/generate_451_two_digits
+g++ -std=c++20 -O3 -march=native -Wall -Wextra -fopenmp -DERDOS404_DENSE_FIBRES \
+  research/factorial/verify_erdos404_prime41_size12_permanent_fibre.cpp -o .scratch/verify_451_two_digits
+set -o pipefail
+export OMP_NUM_THREADS=8
+for base in 0 1; do
+  .scratch/generate_451_two_digits --boundary-two-digits "$base" \
+    research/factorial/erdos404_reusable_palettes.txt 40412190 40412191 40412192 \
+    | .scratch/verify_451_two_digits --boundary-two-digits "$base" \
+        research/factorial/erdos404_reusable_palettes.txt
+done
+~~~
 
 The remaining induction obligation is a uniform dense-fibre
 bound at the actual boundaries, along with covers for the

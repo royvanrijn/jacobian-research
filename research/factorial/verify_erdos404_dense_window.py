@@ -20,14 +20,14 @@ def coarse_width(depth: int) -> int:
     return bound // step * step
 
 
-def fine_width(depth: int) -> int:
+def fine_width(depth: int, slope: int = 40) -> int:
     if depth <= 21:
         return 533
     if depth == 22:
         return 574
-    bound = 40 * (depth - 8)
+    bound = slope * (depth - 8)
     step = max(PRIME, largest_power(bound) // PRIME)
-    return bound // step * step
+    return max(574, bound // step * step)
 
 
 def factorial_valuation(n: int) -> int:
@@ -83,6 +83,16 @@ def main() -> None:
     print("Scalar capacity exceptions for the one-leading-digit cut: 12–22, 86–92.")
     print("The finer cut with the finite bridge has scalar capacity from depth twelve.")
     print("Joint capacity exceptions for the finer cut: 12–116, 136–141.")
+    for slope, first, expected in (
+        (24, 83, [*range(25, 58), 59]),
+        (30, 65, list(range(25, 33))),
+        (36, 55, [25]),
+    ):
+        assert slope * (first - 8) >= PRIME**2
+        check_linear_tail(Fraction(40 * slope, 41), first)
+        actual = exceptions(lambda depth: fine_width(depth, slope), first - 1)
+        assert actual == expected
+        print(f"Slope {slope}: finite capacity failures {actual}; none from depth {first}.")
 
 
 if __name__ == "__main__":
