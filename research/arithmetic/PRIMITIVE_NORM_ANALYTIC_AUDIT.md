@@ -15,7 +15,7 @@ proved improvements. Equation references retain its original numbering.
 | Investigation | Finding and status |
 |---|---|
 | General asymptotic | Supported by the exact all-index source estimate; no failed hypothesis identified in (13)--(20). |
-| Exponent | The original Rouse route gives every eta<1/18; the subsequent Waibel application now gives every eta<1/8, including1/9; see the novelty comparison. |
+| Exponent | The Rouse route gives every \(\eta<1/18\). The audited Waibel route with separate cutoffs gives \(O_\epsilon(N^{7/8+\epsilon})\). The current proof gives \(O_\epsilon(N^{4/5+\epsilon})\) by the first-coefficient functional and a product cutoff. |
 | Normalization | \(4\pi^2/\sqrt{\det A}\) is correct for \(Q=x^{\mathsf T}Ax/2\); the displayed Rouse Section 3 prefactor is inconsistent with that convention. |
 | Finite local test | Valid at arbitrary target valuations; the maximum determinant valuation can even be replaced by the minimum. |
 | Effective -8 specialization | The class number, normalization, dyadic factorization and normalizer average reconstruct correctly under the identified classical spectral imports. |
@@ -557,7 +557,49 @@ internal audit and replay, not external human review, formal
 verification, or an established novelty claim.
 
 
-The subsequent [novelty comparison](PRIMITIVE_NORM_NOVELTY.md) applies newer classical inputs and supersedes the earlier quantitative choices with eta<1/8 and the general distinct-value lower bound N/(log N)^(log4+epsilon). The Rouse-based derivation above remains a valid independent weaker route.
+The [novelty comparison](PRIMITIVE_NORM_NOVELTY.md) records the
+classical inputs for the stronger coordinate error and the general
+distinct-value lower bound \(N/(\log N)^{\log 4+\epsilon}\).
+
+## First-coefficient and product-cutoff improvement
+
+The quantitative steps (P.1)–(P.5) in the canonical proof use the
+unchanged Petersson norm bound of Waibel's Theorem 1 and replace the
+index- and level-dependent Fourier evaluation step. The local
+orthogonal basis formulas in Schulze-Pillot–Yenirce's Theorem 8
+(PDF p. 6) apply prime by prime, including primes dividing the
+newform's level. Their normalized Petersson product is converted
+to the unnormalized product of Waibel's equation (3) (PDF p. 2).
+The level index cancels the maximum squared degeneracy factor in
+each oldclass. Parseval on the embedded width-one cusp strip bounds
+the sum of newform weights at each level, by the squared operator
+norm of the first-coefficient functional. The classical good-prime
+Ramanujan bound for arbitrary-level holomorphic newforms and the
+bad-prime newform bounds used in the proof of Schulze-Pillot–Yenirce's
+Theorem 11 give the needed all-index input. Axiom's arbitrary-level
+nebentypus statement supplies the good-prime coefficient inequality.
+Hecke adjunction and the prime-power recurrence complete its
+good-prime application. The bad-prime local theory and oldform
+formulas are separate inputs.
+
+The product cutoff \(de\le Z\) needs a separate tail proof. The
+argument counts positive two-block representations by a coprime
+progression on each dyadic box, then uses the one-divisor bound when
+the product of the dyadic sizes exceeds \((N/g^2)^{2/3}\). Positivity
+of both block values is needed when counting divisors of the residual.
+The original target-uniform genus completion applies with weight
+\((de)^\alpha\) as before. Using the old coefficient estimate after
+this cutoff already gives \(O_\epsilon(N^{5/6+\epsilon})\).
+The new coefficient step gives \(O_\epsilon(N^{4/5+\epsilon})\)
+at \(Z=N^{1/5}\), including bad-prime target powers. The argument
+uses the original norm estimate and local density formulas.
+For a cutoff \(Z=N^\gamma\), the two terms
+\(N/Z\) and \(N^{1/2}Z^{3/2}\) put the best exponent from this
+error budget at \(4/5\). An improvement from the same cutoff would
+require a smaller summed cusp term, a smaller representation tail,
+or an estimate that uses cancellation across the terms.
+The written derivation has been checked internally. The finite
+checker addresses the existing normalizations.
 
 ## All orders and invariance within genera
 
@@ -583,7 +625,8 @@ For genus mates, each integral local isometry is in
 prime power and preserves nonzero blocks modulo \(p\). Consequently
 all primitive local densities agree, as does the archimedean
 factor. Subtraction of the general asymptotics proves the stated
-\(O_\epsilon(N^{7/8+\epsilon})\) difference. The restriction to
+\(O_\epsilon(N^{4/5+\epsilon})\) difference by the updated error
+bound. The restriction to
 fixed genera matters: equal discriminant alone need not give equal
 local densities. Proper orientation imposes no extra condition
 on these coordinate representation counts.

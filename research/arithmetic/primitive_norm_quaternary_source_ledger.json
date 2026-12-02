@@ -59,9 +59,11 @@
       "local_path": "sources/schulze-pillot-yenirce-1602.01803v6.pdf",
       "sha256": "33f5d9176c8dca6bd8270aafbe0c38b7f5fc24f85cbe6f07f61a0ae40f0184f0",
       "statements_used": [
-        "Theorem 12, PDF p.12: all-n Fourier bound for arbitrary fixed integral weight, level and character."
+        "Lemma 7 and Theorem 8, PDF pp.5-6: tensor-product decomposition of the oldclass, explicit local orthogonal bases and norm factors for p dividing or not dividing the base level.",
+        "Theorem 11 proof, PDF pp.10-11: classical good-prime and bad-prime newform bounds; equations (3.1)-(3.2) before the crude base-norm estimate are used in (P.1)-(P.2).",
+        "Theorem 12, PDF p.12: all-n Fourier bound for arbitrary fixed integral weight, level and character, used in the older Rouse and direct Waibel routes."
       ],
-      "inspection_scope": "Actual theorem and its all-index, arbitrary-character scope inspected internally."
+      "inspection_scope": "Actual theorem and proof locations inspected internally. The source uses level-index-normalized norms. The current proof converts to the unnormalized norm, where the covering index offsets the oldform dilation, and uses the first-coefficient functional at each base level."
     }
   ],
   "angular_scope": "Qualitative angular equidistribution and fixed positive-length balance intervals through all locally admissible targets; no angular power-saving error or shrinking-window claim.",
@@ -140,7 +142,7 @@
     "reviewed_revision": "841f6e73699bee3d5fafe657b4ff0aec23a8bbf8",
     "report": "PRIMITIVE_NORM_ANALYTIC_AUDIT.md",
     "status": "Internal mathematical audit; no external human review or formal verification.",
-    "exponent": "Current strongest proved range: every eta<1/8, explicit1/9, from Waibel2012.04311v2 Lemma15 and averaged target gcd. The earlier Rouse route remains valid for eta<1/18.",
+    "exponent": "The audited rectangular Waibel route gives every eta<1/8, and the earlier Rouse route gives every eta<1/18. The current (P.1)-(P.5) argument gives O_epsilon(N^(4/5+epsilon)); the product cutoff with the direct Waibel coefficient estimate gives O_epsilon(N^(5/6+epsilon)).",
     "completion": "Weighted absolute Euler product for every fixed alpha<1, uniformly in N and all valuations. Target factors have N^o(1) product, but need not be 1+O(1/p).",
     "local_test": "Existing maximum-valuation modulus is valid; minimum determinant valuation also suffices because both blocks are primitive.",
     "consequences": "Coordinate lower bounds unchanged. Corrected Henriot fractional moments improve general V lower to N/(logN)^(log4+epsilon); upper NJ12/logN. Elementary cubic-moment log6 bound remains an independent weaker route.",
@@ -215,9 +217,10 @@
     "date": "2026-11-18",
     "report": "PRIMITIVE_NORM_NOVELTY.md",
     "scope": "General pair-primitive theorem and exact -8 classification; -11 supplementary context only.",
-    "verdict": "Method and principal analytic inputs are classical. The targeted review verifies a short Baker2006 adaptation yielding the full arbitrary-pair separately primitive power-saving asymptotic and eventual local-global existence. This scope alone is not a standalone novelty claim. Sharper7/8, explicit local arithmetic and exact -8/-11/-7 results need separate priority assessments. Liouville whole-vector formulas and Plaksin eventual routes remain classical.",
+    "verdict": "Method and principal analytic inputs are classical. The targeted review verifies a short Baker2006 adaptation yielding the full arbitrary-pair separately primitive power-saving asymptotic and eventual local-global existence. This scope alone is not a standalone novelty claim. The sharper exponent, explicit local arithmetic and exact -8/-11/-7 results need separate priority assessments. Liouville whole-vector formulas and Plaksin eventual routes remain classical.",
     "applications": [
-      "WaibelLemma15 plus target-gcd averaging: O_epsilon(N^(7/8+epsilon)), every eta<1/8, explicit1/9.",
+      "Waibel Lemma 15 plus target-gcd averaging: O_epsilon(N^(7/8+epsilon)) with a square cutoff and O_epsilon(N^(5/6+epsilon)) with the product cutoff.",
+      "Waibel Theorem 1 norm bound, Ramanujan and the Schulze-Pillot-Yenirce oldform basis with the first-coefficient functional and product cutoff: O_epsilon(N^(4/5+epsilon)).",
       "Corrected HenriotNewTheorem5 plus fractional Holder: V(N)>>N/(logN)^(log4+epsilon); upper V(N)<<NJ12(N)/logN, uniformly all valuations.",
       "Plaksin1984/1985 with Q8 and Gaussian forms, the integral parity map, prime-coordinate gcd deletion and doubling: ALL eventual strong-core and P8+P8 coverage, with coordinate counts >>N/log\u00b2N. No numerical onset here.",
       "Fixed-content binary forms also covered after dividing bounded h|lcm(c1,c2)."
@@ -277,7 +280,7 @@
         "level_counterexample": "A=2*[[2,1],[1,2]] plus diag(2,6), primitive and positive, has L12. Atc=d2,D=diag(2,2,1,1),dhat1, S=8*[[2,-1],[-1,2]] plus diag(6,2) has level24=2L.",
         "choice_counterexample": "q=x^2+2xy+3y^2+z^2+w^2 has L8. Atc2,U=I is a polynomial diagonalization mod2 with allscalar exponents0, but D=I gives S=4A^-1 with odd diagonal entries3,1. The true Jordan substitutionx=X-Y gives X^2+2Y^2, D=diag(1,2,1,1),S=diag(2,4,2,2),level8.",
         "repair": "Choose determinant-one true local Jordan bases and approximate them globally to M_p>=max(v_p(c),v_p(L)+2). The local block exponents prove S even integral and level(S) divides2L. These matrix tests are stable under that precision. Only the dyadic dhat exception can require the extra2.",
-        "effect": "Uniform absolute factors only in the rank-four upper-norm estimate, all genus representatives, and the fixed-form7/8+epsilon deduction.",
+        "effect": "Uniform absolute factors only in the rank-four upper-norm estimate and its fixed-form quantitative deductions, for all genus representatives.",
         "proof_location": "PRIMITIVE_NORM_ANALYTIC_BRIDGE.md, Sharper power saving from Waibel, true-Jordan choice and auxiliary-level repair."
       },
       "phase_free_gauss_support_and_genus_uniformity": {
@@ -696,7 +699,7 @@
       "AdditiveClassDisappearance; CG.1-CG.3",
       "GenusInvariantConvolution; CG.4 and proof"
     ],
-    "scope": "Every fixed imaginary quadratic order, with arbitrary class group: primitive norm self-sum equals its finite-residue local admissible set apart from finitely many exceptions. Within fixed genera, replacing either binary form leaves the entire leading coordinate convolution unchanged, with difference O_epsilon(N^(7/8+epsilon)).",
+    "scope": "Every fixed imaginary quadratic order, with arbitrary class group: primitive norm self-sum equals its finite-residue local admissible set apart from finitely many exceptions. Within fixed genera, replacing either binary form leaves the entire leading coordinate convolution unchanged, with difference O_epsilon(N^(4/5+epsilon)).",
     "local_modulus": "Product over p dividing 2D of p^(2 v_p(abs(D))+1); sufficient and enumerable, not necessarily minimal.",
     "proof_inputs": "The existing arbitrary-binary-pair theorem, integral-basis norm determinant abs(D), GL_2(Z_p) invariance of nonzero blocks, and positive same-field local factors. No additional class-group distribution theorem is imported.",
     "replay": "Fresh full replay at bound256 passes after adding the fail-closed assertion guard; mathematical certificate payload unchanged. Current receipt SHA256 eaefb4309aa0424480ba2b4cff10437477f814b22f6265e0b61b13c5bb4b238e. Finite normalization evidence only.",
@@ -722,7 +725,7 @@
       "Plaksin1984/1985 implies the full eventual primitive x^2+5y^2 selfsum range by regrouping and a square-root gcd deletion.",
       "Bredikhin-Linnik1966 supplies a prior exact-v1 prime-orientation class-mixing lemma with a direct primitive-residual specialization."
     ],
-    "verdict": "Positive classical deduction found: the general separately primitive arbitrary-binary-pair power-saving asymptotic and eventual primitive-local existence follow by a short Baker2006 proof adaptation. The general theorem alone is insufficient as a central standalone novelty claim. Exact printed designated-block statement not located; sharper7/8, explicit local tables/conductor criteria and exact exceptions require their own priority comparisons.",
+    "verdict": "Positive classical deduction found: the general separately primitive arbitrary-binary-pair power-saving asymptotic and eventual primitive-local existence follow by a short Baker2006 proof adaptation. The general theorem alone is insufficient as a central standalone novelty claim. Exact printed designated-block statement not located; sharper exponents, explicit local tables/conductor criteria and exact exceptions require their own priority comparisons.",
     "public_database_access": {
       "MathSciNet": "No live result set: institutional-authentication page.",
       "zbMATH": "No live result set: web403 and API timeouts.",

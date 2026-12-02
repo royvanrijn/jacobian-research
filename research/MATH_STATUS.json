@@ -56334,7 +56334,7 @@
           "id": "ARITH-PAIR-PRIMITIVE-QUATERNARY-LOCAL-GLOBAL",
           "title": "Eventual local-global principle for two separately primitive binary forms",
           "state": "proved",
-          "scope": "Fix any two primitive positive-definite integral binary forms Q1,Q2 with symmetric integral even-diagonal Gram matrices A1,A2. The number R*(N) of integral coordinate representations Q1(z)+Q2(w)=N with both coordinate pairs separately coprime equals (4 pi^2/sqrt(det A1 det A2)) N product_p beta*_p(N) + O_Q1,Q2,eta(N^(1-eta)) for every fixed0<eta<1/8, including eta=1/9. The factors count pair-primitive local roots with normalization p^(-3h), are explicit at good primes, and their product is between N^(-epsilon) and N^epsilon on locally admissible targets. Hence every sufficiently large locally admissible N is represented. This includes all ideal classes and nonmaximal orders, with all target valuations. It is a deduction from classical quaternary bounds and two Mobius inversions; WaibelLemma15 plus target-gcd averaging gives the strongest stated error. Rouse remains a weaker route. Method classical; priority for this exact arbitrary-pair deduction is unverified. It supplies no numerical cutoff, complete exact exception list, unweighted value-pair leading asymptotic, C12+C12 result. A separately sourced angular corollary now gives qualitative fixed macroscopic balance; a separate -8 Hecke argument gives the explicit onset2^78.",
+          "scope": "Fix any two primitive positive-definite integral binary forms Q1,Q2 with symmetric integral even-diagonal Gram matrices A1,A2. The number R*(N) of integral coordinate representations Q1(z)+Q2(w)=N with both coordinate pairs separately coprime equals (4 pi^2/sqrt(det A1 det A2)) N product_p beta*_p(N) + O_Q1,Q2,eta(N^(1-eta)) for every fixed 0<eta<1/5, equivalently error O_Q1,Q2,epsilon(N^(4/5+epsilon)). The factors count pair-primitive local roots with normalization p^(-3h), are explicit at good primes, and their product is between N^(-epsilon) and N^epsilon on locally admissible targets. Hence every sufficiently large locally admissible N is represented. This includes all ideal classes and nonmaximal orders, with all target valuations. It is a deduction from classical quaternary bounds and two Mobius inversions; Waibel’s uniform cusp norm, the all-index oldform bound and a product cutoff give the 4/5 error. The same cutoff with Waibel’s all-index coefficient estimate gives a 5/6 fallback. Method classical; priority for this exact arbitrary-pair deduction is unverified. It supplies no numerical cutoff, complete exact exception list, unweighted value-pair leading asymptotic, C12+C12 result. A separately sourced angular corollary now gives qualitative fixed macroscopic balance; a separate -8 Hecke argument gives the explicit onset2^78.",
           "canonical_source": "arithmetic/PRIMITIVE_NORM_ANALYTIC_BRIDGE.md",
           "checker": "arithmetic/verify_primitive_norm_quaternary.py",
           "artifact_hash": "sha256:3f7a6f3c4ce80df8adaee6332b7c742b107a01d1b2901dedb8cb7b1e429462bb",
@@ -56354,13 +56354,13 @@
           "review_status": "internal_only",
           "verification_note": "Primary theorem statements and exact application hypotheses inspected internally; new Waibel/divisor-averaging and corrected-Henriot fractional-moment deductions separately reread internally. No external human review, formal verification or priority certification. Current full finite replays pass with assertions enabled; -O, -OO and PYTHONOPTIMIZE execution are explicitly rejected before certificate output, with runtime regression controls. Mathematical certificate payloads are unchanged.",
           "dependency_coverage": "partial",
-          "graph_scope_note": "Fix any two primitive positive-definite integral binary forms Q1,Q2 with symmetric integral even-diagonal Gram matrices A1,A2. The number R*(N) of integral coordinate representations Q1(z)+Q2(w)=N with both coordinate pairs separately coprime equals (4 pi^2/sqrt(det A1 det A2)) N product_p beta*_p(N) + O_Q1,Q2,eta(N^(1-eta)) for every fixed0<eta<1/8, including eta=1/9. The factors count pair-primitive local roots with normalization p^(-3h), are explicit at good primes, and their product is between N^(-epsilon) and N^epsilon on locally admissible targets. Hence every sufficiently large locally admissible N is represented. This includes all ideal classes and nonmaximal orders, with all target valuations. It is a deduction from classical quaternary bounds and two Mobius inversions; WaibelLemma15 plus target-gcd averaging gives the strongest stated error. Rouse remains a weaker route. Method classical; priority for this exact arbitrary-pair deduction is unverified. It supplies no numerical cutoff, complete exact exception list, unweighted value-pair leading asymptotic, C12+C12 result. A separately sourced angular corollary now gives qualitative fixed macroscopic balance; a separate -8 Hecke argument gives the explicit onset2^78."
+          "graph_scope_note": "Fix any two primitive positive-definite integral binary forms Q1,Q2 with symmetric integral even-diagonal Gram matrices A1,A2. The number R*(N) of integral coordinate representations Q1(z)+Q2(w)=N with both coordinate pairs separately coprime equals (4 pi^2/sqrt(det A1 det A2)) N product_p beta*_p(N) + O_Q1,Q2,eta(N^(1-eta)) for every fixed0<eta<1/5, including eta=1/9. The factors count pair-primitive local roots with normalization p^(-3h), are explicit at good primes, and their product is between N^(-epsilon) and N^epsilon on locally admissible targets. Hence every sufficiently large locally admissible N is represented. This includes all ideal classes and nonmaximal orders, with all target valuations. It is a deduction from classical quaternary bounds and two Mobius inversions; WaibelLemma15 plus target-gcd averaging gives the strongest stated error. Rouse remains a weaker route. Method classical; priority for this exact arbitrary-pair deduction is unverified. It supplies no numerical cutoff, complete exact exception list, unweighted value-pair leading asymptotic, C12+C12 result. A separately sourced angular corollary now gives qualitative fixed macroscopic balance; a separate -8 Hecke argument gives the explicit onset2^78."
         },
         {
           "id": "ARITH-PRIMITIVE-NORM-CLASS-DISAPPEARANCE",
           "title": "Additive disappearance of class obstructions for every imaginary quadratic order",
           "state": "proved",
-          "scope": "For every fixed imaginary quadratic order O_D of discriminant D<0, let P_D be its positive integral-basis norms with coprime coordinates. Then P_D+P_D equals the pair-primitive locally admissible set A_D among N>=2, apart from a finite set E_D. There is no class-number restriction, and conductor primes are included. A_D is a finite residue test modulo the sufficient modulus product_(p|2D) p^(2vp(abs(D))+1). For maximal orders PL3All gives a complete smaller congruence table, including the ramified-three unit quotient and all dyadic cases. The coordinate count equals (4pi^2/abs(D)) N product_p beta*_p(N)+O_(D,epsilon)(N^(7/8+epsilon)), is at least c_D N on all sufficiently large admissible targets, and yields at least c_(D,epsilon)N^(1-epsilon) distinct ordered value pairs. Replacing either of any fixed binary-form pair by a form in its respective genus preserves the entire leading coordinate convolution: the count difference is O_(forms,epsilon)(N^(7/8+epsilon)); their value sumsets differ finitely. One eventual threshold works over the finitely many class pairs in two fixed genera. These are explicit corollaries of the existing quaternary deduction and integral local isometries, without a new class-group distribution theorem. No numerical general cutoff, complete general exception list, unweighted leading asymptotic or historical priority is asserted.",
+          "scope": "For every fixed imaginary quadratic order O_D of discriminant D<0, let P_D be its positive integral-basis norms with coprime coordinates. Then P_D+P_D equals the pair-primitive locally admissible set A_D among N>=2, apart from a finite set E_D. There is no class-number restriction, and conductor primes are included. A_D is a finite residue test modulo the sufficient modulus product_(p|2D) p^(2vp(abs(D))+1). For maximal orders PL3All gives a complete smaller congruence table, including the ramified-three unit quotient and all dyadic cases. The coordinate count equals (4pi^2/abs(D)) N product_p beta*_p(N)+O_(D,epsilon)(N^(4/5+epsilon)), is at least c_D N on all sufficiently large admissible targets, and yields at least c_(D,epsilon)N^(1-epsilon) distinct ordered value pairs. Replacing either of any fixed binary-form pair by a form in its respective genus preserves the entire leading coordinate convolution: the count difference is O_(forms,epsilon)(N^(4/5+epsilon)); their value sumsets differ finitely. One eventual threshold works over the finitely many class pairs in two fixed genera. These are explicit corollaries of the existing quaternary deduction and integral local isometries, without a new class-group distribution theorem. No numerical general cutoff, complete general exception list, unweighted leading asymptotic or historical priority is asserted.",
           "canonical_source": "arithmetic/PRIMITIVE_NORM_ANALYTIC_BRIDGE.md",
           "checker": "arithmetic/verify_primitive_norm_quaternary.py",
           "artifact_hash": "sha256:3f7a6f3c4ce80df8adaee6332b7c742b107a01d1b2901dedb8cb7b1e429462bb",
@@ -56382,7 +56382,7 @@
           "review_status": "internal_only",
           "verification_note": "The actual general proof and primary Rouse/Waibel all-index estimates were reconstructed internally. Root and two internal agents checked the order-norm and genus-invariance corollaries; the complete maximal-order table has exact local image and lifting proofs. Unchanged quaternary checker replay and the extended local checker replay match their retained receipts byte-identically; finite checks do not prove the uniform analytic theorem. No external human review, formal verification or certified priority. Current full finite replays pass with assertions enabled; -O, -OO and PYTHONOPTIMIZE execution are explicitly rejected before certificate output, with runtime regression controls. Mathematical certificate payloads are unchanged.",
           "dependency_coverage": "partial",
-          "graph_scope_note": "For every fixed imaginary quadratic order O_D of discriminant D<0, let P_D be its positive integral-basis norms with coprime coordinates. Then P_D+P_D equals the pair-primitive locally admissible set A_D among N>=2, apart from a finite set E_D. There is no class-number restriction, and conductor primes are included. A_D is a finite residue test modulo the sufficient modulus product_(p|2D) p^(2vp(abs(D))+1). For maximal orders PL3All gives a complete smaller congruence table, including the ramified-three unit quotient and all dyadic cases. The coordinate count equals (4pi^2/abs(D)) N product_p beta*_p(N)+O_(D,epsilon)(N^(7/8+epsilon)), is at least c_D N on all sufficiently large admissible targets, and yields at least c_(D,epsilon)N^(1-epsilon) distinct ordered value pairs. Replacing either of any fixed binary-form pair by a form in its respective genus preserves the entire leading coordinate convolution: the count difference is O_(forms,epsilon)(N^(7/8+epsilon)); their value sumsets differ finitely. One eventual threshold works over the finitely many class pairs in two fixed genera. These are explicit corollaries of the existing quaternary deduction and integral local isometries, without a new class-group distribution theorem. No numerical general cutoff, complete general exception list, unweighted leading asymptotic or historical priority is asserted."
+          "graph_scope_note": "For every fixed imaginary quadratic order O_D of discriminant D<0, let P_D be its positive integral-basis norms with coprime coordinates. Then P_D+P_D equals the pair-primitive locally admissible set A_D among N>=2, apart from a finite set E_D. There is no class-number restriction, and conductor primes are included. A_D is a finite residue test modulo the sufficient modulus product_(p|2D) p^(2vp(abs(D))+1). For maximal orders PL3All gives a complete smaller congruence table, including the ramified-three unit quotient and all dyadic cases. The coordinate count equals (4pi^2/abs(D)) N product_p beta*_p(N)+O_(D,epsilon)(N^(4/5+epsilon)), is at least c_D N on all sufficiently large admissible targets, and yields at least c_(D,epsilon)N^(1-epsilon) distinct ordered value pairs. Replacing either of any fixed binary-form pair by a form in its respective genus preserves the entire leading coordinate convolution: the count difference is O_(forms,epsilon)(N^(4/5+epsilon)); their value sumsets differ finitely. One eventual threshold works over the finitely many class pairs in two fixed genera. These are explicit corollaries of the existing quaternary deduction and integral local isometries, without a new class-group distribution theorem. No numerical general cutoff, complete general exception list, unweighted leading asymptotic or historical priority is asserted."
         },
         {
           "id": "ARITH-TWO-QUADRATIC-SPLITTING-COROLLARY",
@@ -95834,7 +95834,7 @@
           "sources": [
             {
               "path": "arithmetic/GENUS_THREE_THREE_MARKED_ELLIPTIC_QUOTIENTS.md",
-              "sha256": "8cf04717178903555960209ff0ee39215c54bc723f6694417b85b70e08fd4c2e",
+              "sha256": "5bf3a15ff9c008133d485cca975fab7e3fc4355e73b82110bbbc95cb1faa33ba",
               "locator": "Theorem HG6"
             },
             {
@@ -98265,7 +98265,7 @@
       "scope_notes": [
         "For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.",
         "Companion preprints published on Hexagon on 2026-11-19: Pointwise Correlations of Quadratic Form Values and Splitting Semigroups (hexagon:2611.00672v1) and Exact Sumsets of Primitive Quadratic Norms (hexagon:2611.00673v1), with current editions in results/ and verified public deposits preserved under published/. The flagship contains CK/Smilansky ordinary fixed-shift asymptotics, shared arithmetic-model comparison, subgroup/coset sums, independent classical genus comparison and explicit primitive-form leading terms for fixed discriminants in one common quadratic field. The exact companion independently classifies all four discriminants -3,-7,-8,-11 with its existing certificates. Its proof does not depend on the flagship or the recent zero-free/graph inputs. Reciprocal companion citations express context rather than a proof implication. Public deposit does not establish external mathematical review, independent replay, formal verification or historical priority; the reserved Zenodo DOIs remain separately scoped until their public records are verified.",
-        "For every fixed imaginary quadratic order, with arbitrary class group, primitive principal norm self-sums contain every sufficiently large pair-primitive locally admissible target. The local set is periodic with an explicit conductor-sensitive modulus; PL3All gives a closed table for every maximal order. Within fixed genera, finer class data leave the full leading coordinate convolution unchanged, with O_epsilon(N^(7/8+epsilon)) difference. This is an explicit consequence of the existing quaternary theorem. This coordinate-count route supplies no numerical general cutoff or unweighted leading constant. The separate value-correlation source records the latter conclusion using its stated analytic imports.",
+        "For every fixed imaginary quadratic order, with arbitrary class group, primitive principal norm self-sums contain every sufficiently large pair-primitive locally admissible target. The local set is periodic with an explicit conductor-sensitive modulus; PL3All gives a closed table for every maximal order. Within fixed genera, finer class data leave the full leading coordinate convolution unchanged, with O_epsilon(N^(4/5+epsilon)) difference. This is an explicit consequence of the existing quaternary theorem. This coordinate-count route supplies no numerical general cutoff or unweighted leading constant. The separate value-correlation source records the latter conclusion using its stated analytic imports.",
         "Six-prime coefficient: tests at 2,3,5,11,17,53 have exact coefficient2081912199403/9893175318390 and certified-field coefficient13361/114520, with square-root logarithmic error. Earlier prefix coefficients retain their exact finite scopes.",
         "Affine image: Serre and the uniform Kummer index give an open rank-two adelic affine image over each fixed number field. Outside a finite auxiliary set, complete affine factors are independent of the entire exceptional image. No numerical threshold or independence across varying residue primes is claimed.",
         "Sha multiplicity: Sha[2-infinity]=0 and dim Sha[p] is even for everyp, without assuming Sha finite. For sufficiently largep, actual multiplicity c_p recovers dim Sha[p]=2floor((c_p-1)/2). Exactly two copies mean deep formal image and zeroSha[p]; at least three mean nonzeroSha[p]. Density remains open.",
@@ -98349,7 +98349,7 @@
         "The primitive x^2+14y^2 binarysumset isexactlyclassifiedthrough2^24:118actualadmissibleexceptions,max8876, with2507shortanchors coveringallpositivecases and118exhaustivenegatives. Globalexceptioncompleteness remainsopen. Ramifiedcoordinateidentities switchprincipal/class-two forms withgcdguards; 7M liesinP0+P0 exactlywhenM liesinU2+U2.",
         "For discriminant-56, individualclassfailures are a pointwise lower-order additive term: R_L-R_P<<N J_-56(N)/log^(5/4)N uniformlyallN>=3, henceR_P/R_L=1+O(log^(-1/4)N) on every sufficientlylarge49-admissibletarget. The proof usesathin-square envelope, exactuniformCRT, self-containedSelbergoptimization andfixedAPMertens. This class-error comparison transfers any independently supplied genus leading asymptotic; it does not compute that asymptotic. The prime-discriminantcounttheorem also dropsitsredundantodd-class-numberhypothesis viaaclassicalfractionalideal proof.",
         "Discriminant-7 now has the exact binary identity P+P={N>=2:49 not dividingN} minus{7,77,203}; its split core has exceptions11,29. Complete finite/infinite quaternionic sieve certificates and exceptional-quotient descent establish global completeness, with at leastN^(2/3)/20000 ordered value pairs on every eligibleN>=2^69. Internal proof review and byte-identical finite replay do not assert external review, formal verification or priority.",
-        "Targeted historical review verifies that the full arbitrary-binary-pair separately primitive power-saving coordinate asymptotic and eventual local-global theorem are short deductions from Baker2006 uniform analytic lemmas/proofs plus elementary tails/local completion. Gaussian cases have still earlier antecedents. No standalone novelty claim for central generality alone is warranted; sharper7/8, explicit local arithmetic and exact exceptions require separate priority checks. The mathematical theorem and assurance remain unchanged.",
+        "Targeted historical review verifies that the full arbitrary-binary-pair separately primitive power-saving coordinate asymptotic and eventual local-global theorem are short deductions from Baker2006 uniform analytic lemmas/proofs plus elementary tails/local completion. Gaussian cases have still earlier antecedents. No standalone novelty claim for central generality alone is warranted; the sharper 4/5 exponent, explicit local arithmetic and exact exceptions require separate priority checks. The mathematical theorem and assurance remain unchanged.",
         "For every fixed imaginary quadratic order O with arbitrary conductor and ring class group G, ordered primitive principal norm numerical-value sums and their individual local-shadow sums have sharp scale N J_O(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside the finite local set. J_O omits primes dividing2disc(O). For B=2G nonzero, every0<delta<delta_star(B), delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4, gives R_Lambda-R_P<<O,delta N J_O/log^(1+delta)N uniformly allN>=3 and all target valuations. Hence exponent1/5 is available in every fixed order, with order-dependent constants. If2G=0, P=Lambda and the error is zero. Relative comparison holds on sufficiently large admissible targets. No endpoint, varying-order uniformity, numerical onset, exact global exception classification or new quantitative leading-term remainder is inferred.",
         "For every fixed imaginary quadratic order, exact Euler/Gamma-normalized core and primitive-value marginal constants and cumulative pair asymptotic c_O^2 X^2/(2logX) are proved. Hidden individual class failures are lower order. A uniform bad-prefix tail bound and Haar-value identity reduce the FULL pointwise leading constant to explicit BinaryCoreCorrelation LC.9. An unconditional small-split-prime auxiliary-weight removal has relative cost1/sqrt(loglogN). The current binary argument imports the primary 2026 ZF and graph theorems as proved results and therefore claims an unconditional pointwise leading term, including C4+C4. Full independent verification of those imports and their application remains separate. Internal validation records are review evidence, not primary proof. Candidate local constants are VALUE densities, not coordinate densities; no extra Beta factor.",
         "Conditional on uniformfixedDirichletzero-freehalfplaneZF and the specified k=1weighted-dilationgraphinputG, all fixed abelian splitting semigroups have pointwise unweighted binary leading constants, arbitrary nonnestedsubgroups, fixed residuefilters andcoprimebadcoefficients. Main c1*c2*Gamma*C_common-forbidden*J_common-forbidden(N)*N/[AB log^(2-rho1-rho2)N]. Includes primitiveGaussian explicitcoefficients on alladmissibleresidues, everyfixedimaginaryquadraticorder viaactualHaarvaluefactorsandlower-orderclasserror, andC12+C12 main12c12² C_E J_E N/log^(3/2)N onN2mod12. The modular conditional deduction records its logical premises. The current binary argument imports the primary 2026 ZF and graph G theorems as proved results and therefore claims unconditional completion. Full independent verification of those imports and their application remains separate; internal validation records are review evidence, not primary proof. No external review, formal verification or priority claim is asserted.",
@@ -98358,7 +98358,7 @@
         "The shared sparse arithmetic comparison is proved from C1 boundedness, C2 one common invariant prime class, C3 recordwise one-variable means and C4 a positive sparse-scale upper envelope. It derives reflected-grid and separate fixed-shift energy using exactly the existing ZF/G inputs and elementary Walsh conversion; no application asymptotic or energy conclusion is a hypothesis.",
         "Every fixed nonempty prime coset now has an unfiltered self-sum asymptotic. All negative/complex branches are retained for centering; generated residue group H and prime density rho remain distinct. The order-four class3 modulo10 has Gamma5/2 when5 divides the even target and15/8 otherwise. Arbitrary mixed/disjoint prime pairs, whole-value state filters and uniform intermediate growing shifts remain outside the theorem.",
         "One quadratic-character Euler-indicator theorem now covers the fixed-shift ordinary pair conjectures for x^2+d y^2,d=1,2,3,4,7 under the same explicit ZF/G imports, including d=2,h=1 coefficient1/sqrt2. The coupled bad-prime Haar factor and finite valuation masks prevent unsupported principal-form generalization; the d=3 inert2 and d=4,7 order restrictions are explicit. This is one coherent extension with no additional analytic hypothesis. Internal written application review, exact local checks and scoped primary-source inspection. ZF and G remain explicit imported analytic inputs; this extension does not independently revalidate their complete preprints. Finite checks certify only their stated domains. No independent whole-proof replay, formal verification, external human review, numerical onset, growing-shift uniformity or priority claim is asserted.",
-        "The squared-Delta shift-one direction remains open. Classical Hecke/Miller input gives an unconditional truncated-pair asymptotic and positive normalized constant; the exact signed large-divisor remainder is unproved. A separate weighted marked comparison retains G/ideal inputs and bounded invariant factors; it supplies neither the unbounded-weight reduction nor the required automorphic frequency estimate.",
+        "The prescribed squared-Delta shift-one asymptotic remains open. The doubly truncated pair has error O(X^(4/5+epsilon)), the two mixed divisor tails are O(X^(14/15+epsilon)) at cutoff X^(2/15), and the signed double-large term is O(X). A saving to o(X) for that last term would yield the stated positive constant. The weighted marked route also needs weighted tails, a bank envelope and a frequency estimate.",
         "Erdos675 now distinguishes a reviewed prior positive-density prime-partition construction from the OPEN fixed sums-of-two-squares translation question. A polynomial-norm reduction and an infinite initial-eight-bit Pell family are elementary partial results; local positivity does not prove all-N recurrence.",
         "Erdős #675: integral points on every fixed curve of the position-nine Pell norm surface are finite. For any fixed algebraic parameter variety, at most O(sqrt(A) log(2A)) offsets through A admit a function-field Gaussian norm identity. No fixed finite collection of such families supplies all positive positions. The arbitrary-prefix translation problem remains open.",
         "Erdos675 is deferred as a separate stretch goal for later research. Its notes, exact checks and partial results are retained outside the current norm-counting and binary-correlation papers; no paper result depends on this programme.",
@@ -184835,7 +184835,7 @@
       {
         "id": "SRC-PAIR-PRIMITIVE-MOBIUS-COMPLETION",
         "title": "Double Mobius truncation and absolute genus completion",
-        "scope": "For fixed positive binary Q1,Q2, Mobius tail O(N^(1+epsilon)/D), zero blocks O(D²N^epsilon), and weighted absolute genus completion for every alpha<1 are uniform in target valuations. For squarefree d,e, applying Waibel to the primitive scaled form gives cusp errors summing to O_epsilon(N^(1/2+epsilon)D^(3+epsilon)+N^(3/4+epsilon)D^(1+epsilon)), by averaging gcd(N,d²)^(1/4) with a positive divisor expansion. D=N^(1/8) gives O_epsilon(N^(7/8+epsilon)), any eta<1/8 including1/9. The older Rouse route retains eta<1/18. Fixed binary contents add only h|lcm(c1,c2).",
+        "scope": "For fixed positive binary Q1,Q2, the double Mobius sum truncated at de<=Z has a representation tail O_epsilon(N^epsilon(N/Z+N^(2/3))), zero-block error O_epsilon(N^epsilon Z log(2Z)), and genus completion tail O_alpha,epsilon(N^(1+epsilon) Z^(-alpha)) for every alpha<1. The estimates include all target valuations. Fixed binary contents add only their bounded content-divisor factors.",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -184844,16 +184844,16 @@
         "sources": [
           {
             "path": "arithmetic/PRIMITIVE_NORM_ANALYTIC_BRIDGE.md",
-            "sha256": "65919db2416758e2d3ea9e9e0b90618ad5580f5544d4aa52376e85c6553523ce",
-            "locator": "Mobius truncation equations10-14; Absolute completion equations15-20; real-volume normalization"
+            "sha256": "b6b410eab8ce17c9bffcbb815516dde94e5cc0e9237e09714fa90d8fe33724c1",
+            "locator": "Equations (10), (11), (19) and (P.4), including the dyadic product-cutoff proof"
           },
           {
             "path": "arithmetic/PRIMITIVE_NORM_NOVELTY.md",
-            "sha256": "f90c1e6076eb6c7d7bccca2317a30f118b0512d50132d9e15007a5e179741ef1",
+            "sha256": "0cfc208209a92bd0019e70f6123584f495ab51cad6c0a64dcd504283a52119ff",
             "locator": "Exact antecedent comparisons, failed hypotheses, applied classical estimates and search limits"
           }
         ],
-        "assessment": "Primary theorem statements and exact application hypotheses inspected internally; new Waibel/divisor-averaging and corrected-Henriot fractional-moment deductions separately reread internally. No external human review, formal verification or priority certification."
+        "assessment": "Written tail estimates and absolute Euler completion. Existing finite controls verify local and Mobius normalizations."
       },
       {
         "id": "SRC-PRIMITIVE-NORM-BOUNDED-CLASSIFICATIONS",
@@ -185016,7 +185016,7 @@
           },
           {
             "path": "arithmetic/PRIMITIVE_NORM_ANALYTIC_BRIDGE.md",
-            "sha256": "65919db2416758e2d3ea9e9e0b90618ad5580f5544d4aa52376e85c6553523ce",
+            "sha256": "b6b410eab8ce17c9bffcbb815516dde94e5cc0e9237e09714fa90d8fe33724c1",
             "locator": "Appended named declarations pending review; existing mapped claims do not acquire these conclusions"
           },
           {
@@ -185161,7 +185161,7 @@
         "sources": [
           {
             "path": "arithmetic/PRIMITIVE_NORM_ANALYTIC_BRIDGE.md",
-            "sha256": "65919db2416758e2d3ea9e9e0b90618ad5580f5544d4aa52376e85c6553523ce",
+            "sha256": "b6b410eab8ce17c9bffcbb815516dde94e5cc0e9237e09714fa90d8fe33724c1",
             "locator": "Exact dyadic shell formulas29-31 and modular/Sturm proof"
           }
         ],
@@ -185202,7 +185202,7 @@
         "sources": [
           {
             "path": "arithmetic/PRIMITIVE_NORM_ANALYTIC_BRIDGE.md",
-            "sha256": "65919db2416758e2d3ea9e9e0b90618ad5580f5544d4aa52376e85c6553523ce",
+            "sha256": "b6b410eab8ce17c9bffcbb815516dde94e5cc0e9237e09714fa90d8fe33724c1",
             "locator": "Equations32-36; class number one double coset, dyadic factorization and spectral hypothesis checks"
           }
         ],
@@ -185444,7 +185444,7 @@
         "sources": [
           {
             "path": "arithmetic/PRIMITIVE_NORM_ANALYTIC_BRIDGE.md",
-            "sha256": "65919db2416758e2d3ea9e9e0b90618ad5580f5544d4aa52376e85c6553523ce",
+            "sha256": "b6b410eab8ce17c9bffcbb815516dde94e5cc0e9237e09714fa90d8fe33724c1",
             "locator": "Equations20b-20i: exact mixed target ratios, Mertens lower bound, corrected-Henriot fractional moments, Holder conversion and upper-sieve scale"
           }
         ],
@@ -185662,7 +185662,7 @@
           },
           {
             "path": "arithmetic/PRIMITIVE_NORM_ANALYTIC_BRIDGE.md",
-            "sha256": "65919db2416758e2d3ea9e9e0b90618ad5580f5544d4aa52376e85c6553523ce",
+            "sha256": "b6b410eab8ce17c9bffcbb815516dde94e5cc0e9237e09714fa90d8fe33724c1",
             "locator": "Sharper power saving from Waibel: explicit rank-four counterexample to the literal source equation24 and direct uniform factor-four dyadic repair; direct rank-four equation18 phase-sign correction and its unchanged upper-bound use; Smith-invariant comparison and genus-uniform equation24 repair; direct local-density proof and explicit exclusion of Lemma8"
           },
           {
@@ -185729,7 +185729,7 @@
         "sources": [
           {
             "path": "arithmetic/PRIMITIVE_NORM_NOVELTY.md",
-            "sha256": "f90c1e6076eb6c7d7bccca2317a30f118b0512d50132d9e15007a5e179741ef1",
+            "sha256": "0cfc208209a92bd0019e70f6123584f495ab51cad6c0a64dcd504283a52119ff",
             "locator": "Exact antecedent comparisons, failed hypotheses, applied classical estimates and search limits"
           },
           {
@@ -185743,7 +185743,7 @@
       {
         "id": "SRC-PAIR-PRIMITIVE-NOVELTY-COMPARISON",
         "title": "Targeted primary-source comparison of the separately primitive two-block theorem",
-        "scope": "Targeted proof-level historical comparison finds a short Baker2006 Sections4/6 first-power adaptation yielding the FULL raw arbitrary-binary-pair separately primitive coordinate asymptotic with a positive power saving, all positive targets/valuations, elementary block-gcd tails and local completion. A radial weight and zero-block bound complete the full-shell deduction. Gaussian results have earlier Brudern-Fouvry/Schinzel antecedents; Plaksin gives eventual -8/-20 existence. Thus central general existence/unspecified-power-saving scope is a classical deduction, insufficient alone as a standalone novelty claim. Sharper7/8, explicit local arithmetic and exact exceptions remain separate priority questions. Named access limits remain, without weakening the positive deduction found.",
+        "scope": "Targeted proof-level historical comparison finds a short Baker2006 Sections4/6 first-power adaptation yielding the FULL raw arbitrary-binary-pair separately primitive coordinate asymptotic with a positive power saving, all positive targets/valuations, elementary block-gcd tails and local completion. A radial weight and zero-block bound complete the full-shell deduction. Gaussian results have earlier Brudern-Fouvry/Schinzel antecedents; Plaksin gives eventual -8/-20 existence. Thus central general existence/unspecified-power-saving scope is a classical deduction, insufficient alone as a standalone novelty claim. Sharper 4/5, explicit local arithmetic and exact exceptions remain separate priority questions. Named access limits remain, without weakening the positive deduction found.",
         "kind": "source",
         "status": "proved",
         "topic": "arithmetic",
@@ -185752,7 +185752,7 @@
         "sources": [
           {
             "path": "arithmetic/PRIMITIVE_NORM_NOVELTY.md",
-            "sha256": "f90c1e6076eb6c7d7bccca2317a30f118b0512d50132d9e15007a5e179741ef1",
+            "sha256": "0cfc208209a92bd0019e70f6123584f495ab51cad6c0a64dcd504283a52119ff",
             "locator": "Exact antecedent comparisons, failed hypotheses, applied classical estimates and search limits"
           },
           {
@@ -185872,7 +185872,7 @@
           },
           {
             "path": "arithmetic/PRIMITIVE_NORM_ANALYTIC_BRIDGE.md",
-            "sha256": "65919db2416758e2d3ea9e9e0b90618ad5580f5544d4aa52376e85c6553523ce",
+            "sha256": "b6b410eab8ce17c9bffcbb815516dde94e5cc0e9237e09714fa90d8fe33724c1",
             "locator": "Explicit first-power adaptation of Baker, B.1-B.12: lattice changes, overlap, target dependence, full error budget and recomputed Euler factors"
           }
         ],
@@ -186866,16 +186866,16 @@
         "title": "Historical priority of remaining quantitative and exact primitive-norm refinements",
         "kind": "gap",
         "status": "open",
-        "scope": "The central arbitrary-pair separately primitive power-saving asymptotic is a checked short classical Baker deduction. Determine priority only for the remaining sharper7/8 bound, explicit conductor/ramification/local tables and exact exception classifications. Named primary-source and database-access limits remain. This historical workflow obligation is not a missing premise of any mathematical theorem.",
+        "scope": "The central arbitrary-pair separately primitive power-saving asymptotic is a checked short classical Baker deduction. Determine priority only for the remaining sharper 4/5 bound, explicit conductor/ramification/local tables and exact exception classifications. Named primary-source and database-access limits remain. This historical workflow obligation is not a missing premise of any mathematical theorem.",
         "sources": [
           {
             "path": "arithmetic/PRIMITIVE_NORM_NOVELTY.md",
-            "sha256": "f90c1e6076eb6c7d7bccca2317a30f118b0512d50132d9e15007a5e179741ef1",
+            "sha256": "0cfc208209a92bd0019e70f6123584f495ab51cad6c0a64dcd504283a52119ff",
             "locator": "Targeted historical review: exact comparison, verified overlaps, access limitations and qualified verdict"
           },
           {
             "path": "arithmetic/primitive_norm_quaternary_source_ledger.json",
-            "sha256": "904961aaab3989bd5f99e30eeb40a385c7841f1481a872e223764bad39631397",
+            "sha256": "e4ec232cf3d525dcfe17a6f77724f8594420bc376b00f097020224c3334022f3",
             "locator": "targeted_two_block_review: named unread leads and actual database access"
           }
         ],
@@ -188331,7 +188331,7 @@
         "sources": [
           {
             "path": "arithmetic/PRIMITIVE_NORM_ANALYTIC_BRIDGE.md",
-            "sha256": "65919db2416758e2d3ea9e9e0b90618ad5580f5544d4aa52376e85c6553523ce",
+            "sha256": "b6b410eab8ce17c9bffcbb815516dde94e5cc0e9237e09714fa90d8fe33724c1",
             "locator": "Fixed-character justification of the Fourier bound: direct all-cusp weight-two endpoint construction and strong L2 limit; complete Gauss expansion, modulus sum and full-space Cauchy."
           }
         ],
@@ -190314,7 +190314,7 @@
       {
         "id": "ARITH-SQUARED-HECKE-FIXED-SHIFT",
         "title": "Prescribed shift one for squared Delta Hecke eigenvalues",
-        "scope": "OPEN: prove sum_{n<=X}|lambda_Delta(n)|^2|lambda_Delta(n+1)|^2 ~ C_Delta,Delta(1)X, with C defined in the canonical note. The arithmetic normalization and a truncated divisor-pair asymptotic are proved, but the full signed large-divisor remainder is not estimated. Neither the existing Dirichlet-only theorem nor the bounded-factor weighted marked comparison proves this target. Broader fixed full-level f,g pairs are recorded as context; no varying shifts, ramified levels or Maass forms are claimed.",
+        "scope": "Prove sum_{n<=X}|lambda_Delta(n)|^2|lambda_Delta(n+1)|^2=C_Delta,Delta(1)X+o(X), with the explicit positive constant in the canonical note. The full sum is O(X). At Z=X^(2/15) the mixed divisor terms have power savings; the signed double-large term remains open. The weighted marked route has separate bank, tail and frequency obligations.",
         "kind": "goal",
         "status": "open",
         "topic": "arithmetic",
@@ -190323,8 +190323,8 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "bc44f1a9c7e564a9459247a7b279c4945311c41bf8699ccb0987bb5dd1d98acd",
-            "locator": "Opening mathematical status and target definition; Section5 unestimated signed remainder"
+            "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
+            "locator": "Opening mathematical status, (H.15), and (H.15b)"
           }
         ],
         "assessment": "Internal written mathematical and source review with exact finite checks only in their stated domains. The full prescribed-shift asymptotic and the signed large-divisor remainder remain open. The truncated theorem is a consequence of established Hecke/Deligne/Miller input; no historical novelty is claimed. The marked graph comparison retains scoped G and ideal inputs and bounded invariant factors. No independent whole-proof replay, external human review, formal verification, numerical onset or complete frequency estimate is asserted."
@@ -190341,7 +190341,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "bc44f1a9c7e564a9459247a7b279c4945311c41bf8699ccb0987bb5dd1d98acd",
+            "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
             "locator": "Proposition HeckePairConstant and Section3; exact local means, convergence, positivity and finite-prime model"
           }
         ],
@@ -190350,7 +190350,7 @@
       {
         "id": "ARITH-HECKE-TRUNCATED-PAIR",
         "title": "Unconditional truncated divisor-pair asymptotic for squared Hecke coefficients",
-        "scope": "For two fixed normalized full-level holomorphic forms and 1<=Z<=X, a_f,Z(n)=sum_{d|n,d<=Z}lambda_f(d^2) satisfies sum_{n<=X}a_f,Z(n)a_g,Z(n+1)=C_f,g(1)X+O_{f,g,epsilon}(XZ^(-1/4+epsilon)+Z^2 log^4(2Z)). Taking Z=X^(4/9) gives O(X^(8/9+epsilon)). This is a known-input consequence of classical Hecke/Deligne identities and Miller cancellation, without the recent ZF/G inputs; no priority claim or full-weight asymptotic follows.",
+        "scope": "For two fixed normalized full-level holomorphic cusp eigenforms and 1<=Z<=X, a_f,Z(n)=sum_{d|n,d<=Z}lambda_f(d^2) satisfies sum_{n<=X}a_f,Z(n)a_g,Z(n+1)=C_f,g(1)X+O_{f,g,epsilon}(XZ^(-1/2+epsilon)+Z^2 log^4(2Z)). Taking Z=X^(2/5) gives O(X^(4/5+epsilon)). The main constant and form hypotheses are identical to the earlier 8/9 bound.",
         "kind": "claim",
         "status": "open",
         "topic": "arithmetic",
@@ -190359,16 +190359,16 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "bc44f1a9c7e564a9459247a7b279c4945311c41bf8699ccb0987bb5dd1d98acd",
+            "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
             "locator": "Theorem HeckeTruncatedPairs and Section4; CRT expansion, double Dirichlet correction and bounded partial sums"
           }
         ],
-        "assessment": "Internal written mathematical and source review with exact finite checks only in their stated domains. The full prescribed-shift asymptotic and the signed large-divisor remainder remain open. The truncated theorem is a consequence of established Hecke/Deligne/Miller input; no historical novelty is claimed. The marked graph comparison retains scoped G and ideal inputs and bounded invariant factors. No independent whole-proof replay, external human review, formal verification, numerical onset or complete frequency estimate is asserted."
+        "assessment": "Written deduction from the classical degree-three untwisted estimate, the coprime Euler correction and CRT."
       },
       {
         "id": "ARITH-HECKE-LARGE-DIVISOR-REDUCTION",
         "title": "Exact signed large-divisor criterion for the full shift-one asymptotic",
-        "scope": "For the fixed forms and Z=X^(4/9), write a_f=a_f,Z+r_f,Z. The desired full shifted-pair asymptotic with the normalized constant holds if and only if the combined signed sum of r_f,Z*a_g,Z, a_f,Z*r_g,Z and r_f,Z*r_g,Z across shift one is o(X). The equivalence is proved; neither the signed estimate nor any termwise absolute estimate is asserted.",
+        "scope": "For the same fixed forms at Z=X^(2/15), the full shift-one asymptotic holds if and only if sum_{n<=X}r_f,Z(n)r_g,Z(n+1)=o(X). The two mixed terms and the double truncation have errors O(X^(14/15+epsilon)).",
         "kind": "claim",
         "status": "open",
         "topic": "arithmetic",
@@ -190377,16 +190377,16 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "bc44f1a9c7e564a9459247a7b279c4945311c41bf8699ccb0987bb5dd1d98acd",
+            "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
             "locator": "Proposition HeckeLargeDivisorReduction; exact expansion H.15 and truncated-pair theorem"
           }
         ],
-        "assessment": "Internal written mathematical and source review with exact finite checks only in their stated domains. The full prescribed-shift asymptotic and the signed large-divisor remainder remain open. The truncated theorem is a consequence of established Hecke/Deligne/Miller input; no historical novelty is claimed. The marked graph comparison retains scoped G and ideal inputs and bounded invariant factors. No independent whole-proof replay, external human review, formal verification, numerical onset or complete frequency estimate is asserted."
+        "assessment": "Exact signed expansion and the written one-endpoint-truncated estimate."
       },
       {
         "id": "HYP-HECKE-LARGE-DIVISOR-PAIR-REMAINDER",
         "title": "Unestimated signed large-divisor pair remainder",
-        "scope": "OPEN: for f=g=Delta and Z=X^(4/9), prove the combined signed remainder R_f,g(X) in equationH.15 is o(X). It contains the two mixed truncated/large-divisor terms and the large/large term. The full coefficients are positive but these remainder summands are signed. One-variable Miller cancellation alone does not control the coupled divisibility constraints.",
+        "scope": "For f=g=Delta and Z=X^(2/15), prove sum_{n<=X}r_f,Z(n)r_g,Z(n+1)=o(X). The signed bilinear divisor variables d,e>Z satisfy ell*e-k*d=1 with k*d<=X. The full linear upper bound and the mixed-tail estimates give O(X) for this signed sum; an o(X) saving remains open.",
         "kind": "claim",
         "status": "open",
         "topic": "arithmetic",
@@ -190395,11 +190395,12 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "bc44f1a9c7e564a9459247a7b279c4945311c41bf8699ccb0987bb5dd1d98acd",
-            "locator": "Section5 equationH.15 and following unresolved estimate"
+            "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
+            "locator": "Equation (H.15), its bilinear and trace forms, and the bound (H.15b)"
           }
         ],
-        "assessment": "Internal written mathematical and source review with exact finite checks only in their stated domains. The full prescribed-shift asymptotic and the signed large-divisor remainder remain open. The truncated theorem is a consequence of established Hecke/Deligne/Miller input; no historical novelty is claimed. The marked graph comparison retains scoped G and ideal inputs and bounded invariant factors. No independent whole-proof replay, external human review, formal verification, numerical onset or complete frequency estimate is asserted."
+        "assessment": "Internal written mathematical and source review with exact finite checks only in their stated domains. The full prescribed-shift asymptotic and the signed large-divisor remainder remain open. The truncated theorem is a consequence of established Hecke/Deligne/Miller input; no historical novelty is claimed. The marked graph comparison retains scoped G and ideal inputs and bounded invariant factors. No independent whole-proof replay, external human review, formal verification, numerical onset or complete frequency estimate is asserted.",
+        "next_action": "Obtain cancellation uniformly in the coupled dilations after truncating the square-Mobius factors, or control the coupled Hecke trace weighted by W_X,Z(m)."
       },
       {
         "id": "ARITH-HECKE-PRIME-INVARIANCE-OBSTRUCTION",
@@ -190413,7 +190414,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "bc44f1a9c7e564a9459247a7b279c4945311c41bf8699ccb0987bb5dd1d98acd",
+            "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
             "locator": "Proposition HeckePrimeInvarianceObstruction; Section6 exact n=1 argument and Hecke recurrence"
           },
           {
@@ -190472,7 +190473,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "bc44f1a9c7e564a9459247a7b279c4945311c41bf8699ccb0987bb5dd1d98acd",
+            "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
             "locator": "Sections6-7 remaining analytic obligations, explicit AUT contour calculation and height/conductor limitation"
           },
           {
@@ -190513,7 +190514,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "bc44f1a9c7e564a9459247a7b279c4945311c41bf8699ccb0987bb5dd1d98acd",
+            "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
             "locator": "Section7 explicit analytic interface AUT, equationH.17 and imprimitive convention in Section6"
           }
         ],
@@ -190531,7 +190532,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "bc44f1a9c7e564a9459247a7b279c4945311c41bf8699ccb0987bb5dd1d98acd",
+            "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
             "locator": "Section7 equationsH.17-H.18, contour proof and exact-record multiplier margin"
           }
         ],
@@ -313486,27 +313487,27 @@
           },
           {
             "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-            "sha256": "c295de2467e0d6f6faf9e4c3699c153707a78a68ef652d8003b5f259556467b2",
+            "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
             "locator": "Primitive toric denominator, (CO3) and (CO5), and the exact comparison (CO14)"
           },
           {
             "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-            "sha256": "c295de2467e0d6f6faf9e4c3699c153707a78a68ef652d8003b5f259556467b2",
+            "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
             "locator": "The local factor at the auxiliary prime, (CO6)–(CO7)"
           },
           {
             "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-            "sha256": "c295de2467e0d6f6faf9e4c3699c153707a78a68ef652d8003b5f259556467b2",
+            "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
             "locator": "A smaller discriminant with the same splitting conditions, (CO10)"
           },
           {
             "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-            "sha256": "c295de2467e0d6f6faf9e4c3699c153707a78a68ef652d8003b5f259556467b2",
+            "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
             "locator": "Global central values and the Néron period, (CO11)–(CO12)"
           },
           {
             "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-            "sha256": "c295de2467e0d6f6faf9e4c3699c153707a78a68ef652d8003b5f259556467b2",
+            "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
             "locator": "An exact comparison using two auxiliary primes, (CO14)"
           },
           {
@@ -314491,7 +314492,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-            "sha256": "c295de2467e0d6f6faf9e4c3699c153707a78a68ef652d8003b5f259556467b2",
+            "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
             "locator": "An effective surjective CM orbit, (CO2), and the terminal-edge estimate in Characters of exact conductor"
           },
           {
@@ -314537,7 +314538,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-            "sha256": "c295de2467e0d6f6faf9e4c3699c153707a78a68ef652d8003b5f259556467b2",
+            "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
             "locator": "Inversion and the scalar denominators, (CO1) and (CO3)"
           },
           {
@@ -314563,7 +314564,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-            "sha256": "c295de2467e0d6f6faf9e4c3699c153707a78a68ef652d8003b5f259556467b2",
+            "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
             "locator": "Characters of exact conductor, (CO4)–(CO5)"
           },
           {
@@ -314589,7 +314590,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-            "sha256": "c295de2467e0d6f6faf9e4c3699c153707a78a68ef652d8003b5f259556467b2",
+            "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
             "locator": "The local factor at the auxiliary prime, (CO6)–(CO7)"
           },
           {
@@ -314744,7 +314745,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-            "sha256": "c295de2467e0d6f6faf9e4c3699c153707a78a68ef652d8003b5f259556467b2",
+            "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
             "locator": "Removing the conductor power from the denominator loss, (CO8)"
           }
         ],
@@ -314765,7 +314766,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-            "sha256": "c295de2467e0d6f6faf9e4c3699c153707a78a68ef652d8003b5f259556467b2",
+            "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
             "locator": "A smaller discriminant with the same splitting conditions, (CO9)–(CO10)"
           },
           {
@@ -314791,7 +314792,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-            "sha256": "c295de2467e0d6f6faf9e4c3699c153707a78a68ef652d8003b5f259556467b2",
+            "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
             "locator": "Global central values and the Néron period, (CO11)–(CO12)"
           },
           {
@@ -314905,7 +314906,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-            "sha256": "c295de2467e0d6f6faf9e4c3699c153707a78a68ef652d8003b5f259556467b2",
+            "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
             "locator": "Removing the odd class-number loss by simultaneous CM surjectivity, (CO13)"
           },
           {
@@ -314921,7 +314922,7 @@
       {
         "id": "ARITH-ABC-FREY-TORIC-DYADIC-SATURATION",
         "title": "The exact-conductor toric denominator recovers the dyadic part for a prime discriminant",
-        "scope": "Choose K of negative prime discriminant -r with the prescribed Frey ramification signs and r=7 modulo 8. For any inert good tower prime q=1 modulo 4, at all sufficiently large depths the minimum 2-adic valuation of the exact-conductor period sums is v_2(i_5). The unique dyadic class group lift acts by the r-neighbor relation and the trace is separated on a connected Brandt graph.",
+        "scope": "For the fixed-level Frey class set X of size s, take quadratic prime discriminant -r with the prescribed splitting and r=7 modulo 8, and an inert good tower prime q=1 modulo 4. For n>=3 and q^((n-2)/2)>4(n-1)(r+1)s, the minimum valuation e_2^prim equals v_2(i_5) and the dyadic denominator valuation equals max(0,v_2(H)-2v_2(i_5)). The proof uses the oriented r-edge class set at Eichler level mr and effective covering at q. The odd coefficient-prime thresholds are qualitative.",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -314931,18 +314932,23 @@
         "sources": [
           {
             "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-            "sha256": "c295de2467e0d6f6faf9e4c3699c153707a78a68ef652d8003b5f259556467b2",
-            "locator": "The coefficient prime 2 for a prime discriminant"
-          },
-          {
-            "path": "arithmetic/sources/cornut-vatsal-cm-points-quaternion-2005.pdf",
-            "sha256": "6bcac60a4e5935372f03b1aaf41837ba2c73905a6d6e494978a7f2016855348a",
-            "locator": "Corollary 2.10 at the subgroup marking both the q directions and the r edge"
+            "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
+            "locator": "The coefficient prime 2 for a prime discriminant; equation (CO13a)"
           },
           {
             "path": "arithmetic/sources/kohel-hecke-module-structure.pdf",
             "sha256": "65a1fe6127ad0c0ff5caf951b85aa1c50562fc02c8487212c73ac2da36418487",
-            "locator": "§§3.2–3.3, Brandt graph correspondence at good primes for Eichler orders"
+            "locator": "Sections 3.2–3.3, Brandt graph and weight-two theta pairing at a split prime away from Eichler level"
+          },
+          {
+            "path": "arithmetic/sources/deligne-weil-I.pdf",
+            "sha256": "8392b345d4854e6dc55fb42cfc0b616d941935983723627237239a87348f42e5",
+            "locator": "Theorem 8.2, weight-two good-prime bound"
+          },
+          {
+            "path": "arithmetic/ABC_FREY_FIXED_LEVEL_UNWEIGHTED_MONODROMY.md",
+            "sha256": "4dc20acb93f32947053cc655b35c6cefaf520ea8fb4bb6cc3139a85c2a85b0f7",
+            "locator": "Two fixed levels with unit monodromy weights, unit argument at 11"
           }
         ],
         "independent_replay": false,
@@ -314962,7 +314968,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-            "sha256": "c295de2467e0d6f6faf9e4c3699c153707a78a68ef652d8003b5f259556467b2",
+            "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
             "locator": "An exact comparison using two auxiliary primes, (CO14)"
           },
           {
@@ -319086,7 +319092,7 @@
         "sources": [
           {
             "path": "arithmetic/GENUS_THREE_THREE_MARKED_ELLIPTIC_QUOTIENTS.md",
-            "sha256": "8cf04717178903555960209ff0ee39215c54bc723f6694417b85b70e08fd4c2e",
+            "sha256": "5bf3a15ff9c008133d485cca975fab7e3fc4355e73b82110bbbc95cb1faa33ba",
             "locator": "HG1, focused primary-literature comparison after the proof"
           }
         ],
@@ -337533,6 +337539,201 @@
             "locator": "Recovery with prescribed volumes, Theorem 2.2 and Lemma 2.6"
           }
         ]
+      },
+      {
+        "id": "EXT-HECKE-FRIEDLANDER-IWANIEC-DEGREE-THREE",
+        "title": "Degree-three untwisted summation for a Dirichlet series",
+        "kind": "claim",
+        "status": "proved",
+        "scope": "Under Friedlander–Iwaniec (1.2)–(1.5) and the stated coefficient and analytic-growth hypotheses, the degree-three ordinary coefficient sum is its pole contribution plus O(D^(1/4) X^(1/2+epsilon)), for X>=D^(1/2). The application uses D=1 and no pole.",
+        "topic": "arithmetic",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/friedlander-iwaniec-summation-l-functions-2005.pdf",
+            "sha256": "76c013a2b2968ded65f82ce94ec170311a04dc7f408f5d1917fa8e375d310f95",
+            "locator": "Proposition 3.2 and equation (3.4), printed p. 500; hypotheses (1.2)–(1.5)"
+          }
+        ],
+        "assessment": "Internal application and proof audit. No independent review or formal verification is asserted."
+      },
+      {
+        "id": "EXT-HECKE-LEVEL-ONE-SYMMETRIC-SQUARE-FUNCTIONAL-EQUATION",
+        "title": "Functional equation of the level-one holomorphic symmetric square",
+        "kind": "claim",
+        "status": "proved",
+        "scope": "For full-level normalized holomorphic cusp eigenforms of even weight k and trivial character, the symmetric square completed L-function is entire with conductor one, gamma shifts 1,k-1,k and self-dual functional equation. Its local roots are 1,alpha_p^2,beta_p^2. The finite-order input uses the cuspidal Gelbart–Jacquet lift and standard completed L-function growth, as justified in Section 2.",
+        "topic": "arithmetic",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/iwaniec-michel-symmetric-square-second-moment.pdf",
+            "sha256": "f18a39100f85ac430ae4d24ca2b8716b2b5a722c9f788685bda12184be9cc726",
+            "locator": "Section 2, equations (2.20)–(2.23), PDF pp. 5–6; conductor one specialization, local factors, entire completed function and self-dual functional equation"
+          },
+          {
+            "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+            "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
+            "locator": "Section 2, finite order via Gelbart–Jacquet Theorem 9.3 and Lagarias Theorem 2.1(6)"
+          }
+        ],
+        "assessment": "Internal application and proof audit. No independent review or formal verification is asserted."
+      },
+      {
+        "id": "ARITH-HECKE-SYMMETRIC-SQUARE-UNTWISTED-SUM",
+        "title": "Untwisted cancellation for squared-index Hecke coefficients",
+        "kind": "claim",
+        "status": "open",
+        "scope": "For a fixed full-level normalized holomorphic cusp eigenform, sum_{n<=T}lambda_f(n^2)=O_f,epsilon(T^(1/2+epsilon)) and sum_{n<=T}lambda_f(n^2)/n=L(1,Sym^2f)/zeta(2)+O_f,epsilon(T^(-1/2+epsilon)). The uniform additive exponent remains 3/4.",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "evidence_type": "written_proof",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+            "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
+            "locator": "Section 2, equation (H.5)"
+          }
+        ],
+        "assessment": "Internal application and proof audit. No independent review or formal verification is asserted."
+      },
+      {
+        "id": "ARITH-HECKE-ONE-TRUNCATED-ENDPOINT",
+        "title": "Power savings for the two mixed shifted divisor tails",
+        "kind": "claim",
+        "status": "open",
+        "scope": "For two fixed normalized full-level holomorphic cusp eigenforms and Z=X^(2/15), the two one-endpoint-truncated shift-one correlations equal C_f,g(1)X+O(X^(14/15+epsilon)). The mixed truncated/large-divisor sums each have the same error bound. For fixed Z=X^delta with 0<delta<1/5 both mixed terms are o(X).",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "evidence_type": "written_proof",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+            "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
+            "locator": "Theorem HeckeOneTruncatedEndpoint and (H.15a)"
+          }
+        ],
+        "assessment": "Internal application and proof audit. No independent review or formal verification is asserted."
+      },
+      {
+        "id": "ARITH-HECKE-FULL-PAIR-LINEAR-UPPER-BOUND",
+        "title": "Linear upper bound for the full shifted Hecke-square pair",
+        "kind": "claim",
+        "status": "open",
+        "scope": "For fixed normalized full-level holomorphic cusp eigenforms f,g, sum_{n<=X}lambda_f(n)^2 lambda_g(n+1)^2=O_f,g(X). The main constant and an o(X) error still require the double-large divisor estimate.",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "evidence_type": "written_proof",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+            "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
+            "locator": "A linear upper bound for the full coefficients, (H.15b)"
+          }
+        ],
+        "assessment": "Internal application and proof audit. No independent review or formal verification is asserted."
+      },
+      {
+        "id": "ARITH-FREY-UNMARKED-POWER-TRACE-DENOMINATOR-OBSTRUCTION",
+        "title": "Unmarked power traces do not determine an integral projector denominator",
+        "kind": "claim",
+        "status": "proved",
+        "scope": "There are two four-vertex symmetric integral (q+1)-regular Ramanujan multigraphs with identical power traces and identical Chebyshev and nonbacktracking traces, whose primitive simple eigenlines have projector denominators with distinct 173-adic valuations, even on the degree-zero lattice. This is an abstract adjacency-lattice obstruction and does not assert such a pair in genuine Brandt modules.",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "evidence_type": "written_proof",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
+            "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
+            "locator": "What unmarked Hecke power traces can determine"
+          }
+        ],
+        "assessment": "Internal application and proof audit. No independent review or formal verification is asserted."
+      },
+      {
+        "id": "EXT-PAIR-PRIMITIVE-OLDSPACE-ORTHOGONAL-BASIS",
+        "title": "Orthogonal oldform basis and newform coefficient bounds",
+        "kind": "claim",
+        "status": "proved",
+        "scope": "For an integral-weight primitive newform of level M and character inducing the character at L divisible by M, the Schulze-Pillot–Yenirce oldclass has the tensor product of its local orthogonal bases. In weight two the local Fourier estimate uses |a_f(p)|<=2 sqrt(p) at good primes and |a_f(p)|<=sqrt(p) and a single local Euler root at bad primes. The Petersson normalization is converted at level L.",
+        "topic": "arithmetic",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/schulze-pillot-yenirce-1602.01803v6.pdf",
+            "sha256": "33f5d9176c8dca6bd8270aafbe0c38b7f5fc24f85cbe6f07f61a0ae40f0184f0",
+            "locator": "Lemma 7 and Theorem 8, including tensor product; proof of Theorem 11, PDF pp. 6, 10–11, and local all-index newform estimates"
+          }
+        ],
+        "assessment": "Internal application and proof audit. No independent review or formal verification is asserted."
+      },
+      {
+        "id": "ARITH-PAIR-PRIMITIVE-UNIFORM-COEFFICIENT",
+        "title": "Level-uniform weight-two cusp coefficients via the first coefficient",
+        "kind": "claim",
+        "status": "open",
+        "scope": "For every even Dirichlet character modulo L, F in S_2(Gamma_0(L),chi), and n>=1, the unnormalized Petersson norm gives |a_F(n)|<<_epsilon ||F||_L sqrt(n)(nL)^epsilon. The estimate includes indices divisible by level primes and its constant is uniform in the character.",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "evidence_type": "written_proof",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/PRIMITIVE_NORM_ANALYTIC_BRIDGE.md",
+            "sha256": "b6b410eab8ce17c9bffcbb815516dde94e5cc0e9237e09714fa90d8fe33724c1",
+            "locator": "A coefficient bound from the first-coefficient functional, (P.1)–(P.2)"
+          }
+        ],
+        "assessment": "Internal application and proof audit. No independent review or formal verification is asserted."
+      },
+      {
+        "id": "ARITH-FROBENIUS-TOWER-PRIMARY-INVARIANT-FACTORS",
+        "title": "Primary invariant factors in a Frobenius extension tower",
+        "kind": "claim",
+        "status": "proved",
+        "scope": "Let A be principally polarized of dimension g over F_q and ell odd, ell coprime to q, q=-1 modulo ell, with rational ell-torsion rank at least g. Its ell-primary invariant factors are the plus Smith valuations each increased by v_ell(n) over F_(q^n), and for even n also the minus Smith valuations each increased by v_ell(n). Their base sums are v_ell(P(1)) and v_ell(P(-1)); minimal sums g force all base valuations one.",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "evidence_type": "written_proof",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_THREE_THREE_MARKED_ELLIPTIC_QUOTIENTS.md",
+            "sha256": "5bf3a15ff9c008133d485cca975fab7e3fc4355e73b82110bbbc95cb1faa33ba",
+            "locator": "Proposition HG16, Weil pairing, integral split and binomial power argument"
+          }
+        ],
+        "assessment": "Internal application and proof audit. No independent review or formal verification is asserted."
+      },
+      {
+        "id": "ARITH-GENUS-THREE-HG1-LOCAL-THREE-TORSION-TOWER-AT-17",
+        "title": "Exact three-primary tower at 17 for the split HG1 Jacobian",
+        "kind": "claim",
+        "status": "open",
+        "scope": "For the good reduction of the HG1 Jacobian at 17, J(F_(17^n))[3^infty] is a product of three cyclic groups of order 3^(1+v_3(n)) for odd n and six such groups for even n. The smallest extension degree for full J[3^a] is 2*3^(a-1) for every a>=1.",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "evidence_type": "written_proof",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_THREE_THREE_MARKED_ELLIPTIC_QUOTIENTS.md",
+            "sha256": "5bf3a15ff9c008133d485cca975fab7e3fc4355e73b82110bbbc95cb1faa33ba",
+            "locator": "Application to HG1 following Proposition HG16; exact square-residue table at 17"
+          }
+        ],
+        "assessment": "Internal application and proof audit. No independent review or formal verification is asserted."
       }
     ],
     "implications": [
@@ -386077,15 +386278,14 @@
           "EXT-PAIR-PRIMITIVE-WAIBEL-COEFFICIENT",
           "SRC-PAIR-PRIMITIVE-MOBIUS-COMPLETION",
           "SRC-PRIMITIVE-NORM-LOCAL-STRUCTURE",
-          "EXT-ROUSE-QUATERNARY-UNIFORM-CUSP",
-          "ARITH-PAIR-PRIMITIVE-FIXED-CHARACTER-COEFFICIENT"
+          "ARITH-PAIR-PRIMITIVE-UNIFORM-COEFFICIENT"
         ],
         "conclusion": "ARITH-PAIR-PRIMITIVE-QUATERNARY-LOCAL-GLOBAL",
         "status": "proved",
         "proof": {
           "path": "arithmetic/PRIMITIVE_NORM_ANALYTIC_BRIDGE.md",
-          "sha256": "65919db2416758e2d3ea9e9e0b90618ad5580f5544d4aa52376e85c6553523ce",
-          "locator": "Theorem2; equations10-20a and Sharper power saving from Waibel: squarefree scaled-form invariant comparison and target-gcd averaging"
+          "sha256": "b6b410eab8ce17c9bffcbb815516dde94e5cc0e9237e09714fa90d8fe33724c1",
+          "locator": "Theorem (2) and equations (P.1)–(P.5); scaled invariant bounds, cusp norm, product cutoff and local-density completion"
         },
         "dependency_coverage": "partial"
       },
@@ -386098,7 +386298,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/PRIMITIVE_NORM_ANALYTIC_BRIDGE.md",
-          "sha256": "65919db2416758e2d3ea9e9e0b90618ad5580f5544d4aa52376e85c6553523ce",
+          "sha256": "b6b410eab8ce17c9bffcbb815516dde94e5cc0e9237e09714fa90d8fe33724c1",
           "locator": "Two quadratic splitting kernels: H=ker chi1, kappa=2"
         },
         "dependency_coverage": "partial"
@@ -386173,7 +386373,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/PRIMITIVE_NORM_ANALYTIC_BRIDGE.md",
-          "sha256": "65919db2416758e2d3ea9e9e0b90618ad5580f5544d4aa52376e85c6553523ce",
+          "sha256": "b6b410eab8ce17c9bffcbb815516dde94e5cc0e9237e09714fa90d8fe33724c1",
           "locator": "Formula29 modular identities from complete finite Sturm coefficient lists; formula30 inclusion-exclusion"
         },
         "dependency_coverage": "partial"
@@ -386189,7 +386389,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/PRIMITIVE_NORM_ANALYTIC_BRIDGE.md",
-          "sha256": "65919db2416758e2d3ea9e9e0b90618ad5580f5544d4aa52376e85c6553523ce",
+          "sha256": "b6b410eab8ce17c9bffcbb815516dde94e5cc0e9237e09714fa90d8fe33724c1",
           "locator": "CorollaryPairPrimitiveAngle23-28; uniform positive finite-sieve tail and fixed harmonic theta estimates"
         },
         "dependency_coverage": "partial"
@@ -386332,7 +386532,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/PRIMITIVE_NORM_ANALYTIC_BRIDGE.md",
-          "sha256": "65919db2416758e2d3ea9e9e0b90618ad5580f5544d4aa52376e85c6553523ce",
+          "sha256": "b6b410eab8ce17c9bffcbb815516dde94e5cc0e9237e09714fa90d8fe33724c1",
           "locator": "Equations20b-20i: local ratios, Mertens, corrected-Henriot fractional moments/Holder and sharp upper-sieve scale"
         },
         "dependency_coverage": "partial"
@@ -386346,7 +386546,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/PRIMITIVE_NORM_ANALYTIC_BRIDGE.md",
-          "sha256": "65919db2416758e2d3ea9e9e0b90618ad5580f5544d4aa52376e85c6553523ce",
+          "sha256": "b6b410eab8ce17c9bffcbb815516dde94e5cc0e9237e09714fa90d8fe33724c1",
           "locator": "Order-specific class number one, adelic quotient, strong-approximation/JL bridge and equations32-36"
         },
         "dependency_coverage": "partial"
@@ -386453,7 +386653,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/PRIMITIVE_NORM_NOVELTY.md",
-          "sha256": "f90c1e6076eb6c7d7bccca2317a30f118b0512d50132d9e15007a5e179741ef1",
+          "sha256": "0cfc208209a92bd0019e70f6123584f495ab51cad6c0a64dcd504283a52119ff",
           "locator": "Plaksin specialization, finite local prime-unit test and elementary O(N^(1/2+epsilon)) gcd deletion"
         },
         "dependency_coverage": "partial"
@@ -387020,7 +387220,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/PRIMITIVE_NORM_ANALYTIC_BRIDGE.md",
-          "sha256": "65919db2416758e2d3ea9e9e0b90618ad5580f5544d4aa52376e85c6553523ce",
+          "sha256": "b6b410eab8ce17c9bffcbb815516dde94e5cc0e9237e09714fa90d8fe33724c1",
           "locator": "AdditiveClassDisappearance CG.1-CG.3; GenusInvariantConvolution CG.4; determinant and primitive-block isometries; direct genus cancellation"
         }
       },
@@ -387880,7 +388080,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/PRIMITIVE_NORM_ANALYTIC_BRIDGE.md",
-          "sha256": "65919db2416758e2d3ea9e9e0b90618ad5580f5544d4aa52376e85c6553523ce",
+          "sha256": "b6b410eab8ce17c9bffcbb815516dde94e5cc0e9237e09714fa90d8fe33724c1",
           "locator": "Fixed-character justification of the Fourier bound; fixed-conductor Gauss inversion and both n/L ranges."
         },
         "dependency_coverage": "partial"
@@ -389320,7 +389520,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-          "sha256": "bc44f1a9c7e564a9459247a7b279c4945311c41bf8699ccb0987bb5dd1d98acd",
+          "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
           "locator": "Proof of Proposition HeckePairConstant: Hecke local series, normalized Euler product and positivity"
         }
       },
@@ -389328,7 +389528,7 @@
         "id": "HECKE-TRUNCATED-PAIR-CLASSICAL",
         "premises": [
           "EXT-HECKE-CLASSICAL-IDENTITIES-AND-BOUNDS",
-          "EXT-HECKE-MILLER-GL3-ADDITIVE-TWIST",
+          "ARITH-HECKE-SYMMETRIC-SQUARE-UNTWISTED-SUM",
           "ARITH-HECKE-PAIR-CONSTANT"
         ],
         "conclusion": "ARITH-HECKE-TRUNCATED-PAIR",
@@ -389336,29 +389536,29 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-          "sha256": "bc44f1a9c7e564a9459247a7b279c4945311c41bf8699ccb0987bb5dd1d98acd",
-          "locator": "Proof of Theorem HeckeTruncatedPairs: uniform one-variable cancellation, CRT and absolutely summable double correction"
+          "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
+          "locator": "Theorem HeckeTruncatedPairs, (H.11)–(H.14), including the rectangular cutoff"
         }
       },
       {
         "id": "HECKE-LARGE-DIVISOR-REDUCTION",
         "premises": [
-          "ARITH-HECKE-TRUNCATED-PAIR"
+          "ARITH-HECKE-TRUNCATED-PAIR",
+          "ARITH-HECKE-ONE-TRUNCATED-ENDPOINT"
         ],
         "conclusion": "ARITH-HECKE-LARGE-DIVISOR-REDUCTION",
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-          "sha256": "bc44f1a9c7e564a9459247a7b279c4945311c41bf8699ccb0987bb5dd1d98acd",
-          "locator": "Proof of Proposition HeckeLargeDivisorReduction: exact three-term signed expansion"
+          "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
+          "locator": "Proposition HeckeLargeDivisorReduction, exact expansion at Z=X^(2/15)"
         }
       },
       {
         "id": "HECKE-FULL-PAIR-IF-SIGNED-REMAINDER",
         "premises": [
-          "ARITH-HECKE-TRUNCATED-PAIR",
-          "ARITH-HECKE-PAIR-CONSTANT",
+          "ARITH-HECKE-LARGE-DIVISOR-REDUCTION",
           "HYP-HECKE-LARGE-DIVISOR-PAIR-REMAINDER"
         ],
         "conclusion": "ARITH-SQUARED-HECKE-FIXED-SHIFT",
@@ -389366,7 +389566,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-          "sha256": "bc44f1a9c7e564a9459247a7b279c4945311c41bf8699ccb0987bb5dd1d98acd",
+          "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
           "locator": "Proposition HeckeLargeDivisorReduction, the direction from the unestimated signed remainder to the full target; no graph-only route"
         }
       },
@@ -389380,7 +389580,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-          "sha256": "bc44f1a9c7e564a9459247a7b279c4945311c41bf8699ccb0987bb5dd1d98acd",
+          "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
           "locator": "Proof of Proposition HeckePrimeInvarianceObstruction: integer-square parity at n=1 and the prime-power recurrence"
         }
       },
@@ -512920,7 +513120,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-          "sha256": "c295de2467e0d6f6faf9e4c3699c153707a78a68ef652d8003b5f259556467b2",
+          "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
           "locator": "An effective surjective CM orbit, (CO2)"
         }
       },
@@ -512934,7 +513134,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-          "sha256": "c295de2467e0d6f6faf9e4c3699c153707a78a68ef652d8003b5f259556467b2",
+          "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
           "locator": "Inversion and the scalar denominators, (CO1) and (CO3)"
         }
       },
@@ -512950,7 +513150,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-          "sha256": "c295de2467e0d6f6faf9e4c3699c153707a78a68ef652d8003b5f259556467b2",
+          "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
           "locator": "Characters of exact conductor, (CO4)–(CO5)"
         }
       },
@@ -512964,7 +513164,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-          "sha256": "c295de2467e0d6f6faf9e4c3699c153707a78a68ef652d8003b5f259556467b2",
+          "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
           "locator": "The local factor at the auxiliary prime, (CO6)–(CO7)"
         }
       },
@@ -513304,7 +513504,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-          "sha256": "c295de2467e0d6f6faf9e4c3699c153707a78a68ef652d8003b5f259556467b2",
+          "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
           "locator": "Removing the conductor power from the denominator loss, (CO8)"
         }
       },
@@ -513319,7 +513519,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-          "sha256": "c295de2467e0d6f6faf9e4c3699c153707a78a68ef652d8003b5f259556467b2",
+          "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
           "locator": "A smaller discriminant with the same splitting conditions, (CO9)–(CO10)"
         }
       },
@@ -513335,7 +513535,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-          "sha256": "c295de2467e0d6f6faf9e4c3699c153707a78a68ef652d8003b5f259556467b2",
+          "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
           "locator": "Global central values and the Néron period, (CO11)–(CO12)"
         }
       },
@@ -513505,7 +513705,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-          "sha256": "c295de2467e0d6f6faf9e4c3699c153707a78a68ef652d8003b5f259556467b2",
+          "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
           "locator": "Removing the odd class-number loss by simultaneous CM surjectivity, (CO13)"
         }
       },
@@ -513520,7 +513720,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-          "sha256": "c295de2467e0d6f6faf9e4c3699c153707a78a68ef652d8003b5f259556467b2",
+          "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
           "locator": "The coefficient prime 2 for a prime discriminant"
         }
       },
@@ -513536,7 +513736,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-          "sha256": "c295de2467e0d6f6faf9e4c3699c153707a78a68ef652d8003b5f259556467b2",
+          "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
           "locator": "An exact comparison using two auxiliary primes, (CO14)"
         }
       },
@@ -519053,7 +519253,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_THREE_THREE_MARKED_ELLIPTIC_QUOTIENTS.md",
-          "sha256": "8cf04717178903555960209ff0ee39215c54bc723f6694417b85b70e08fd4c2e",
+          "sha256": "5bf3a15ff9c008133d485cca975fab7e3fc4355e73b82110bbbc95cb1faa33ba",
           "locator": "Theorem HG1"
         }
       },
@@ -519068,7 +519268,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_THREE_THREE_MARKED_ELLIPTIC_QUOTIENTS.md",
-          "sha256": "8cf04717178903555960209ff0ee39215c54bc723f6694417b85b70e08fd4c2e",
+          "sha256": "5bf3a15ff9c008133d485cca975fab7e3fc4355e73b82110bbbc95cb1faa33ba",
           "locator": "Proposition HG3"
         }
       },
@@ -519085,7 +519285,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_THREE_THREE_MARKED_ELLIPTIC_QUOTIENTS.md",
-          "sha256": "8cf04717178903555960209ff0ee39215c54bc723f6694417b85b70e08fd4c2e",
+          "sha256": "5bf3a15ff9c008133d485cca975fab7e3fc4355e73b82110bbbc95cb1faa33ba",
           "locator": "Theorem HG2"
         }
       },
@@ -519101,7 +519301,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_THREE_THREE_MARKED_ELLIPTIC_QUOTIENTS.md",
-          "sha256": "8cf04717178903555960209ff0ee39215c54bc723f6694417b85b70e08fd4c2e",
+          "sha256": "5bf3a15ff9c008133d485cca975fab7e3fc4355e73b82110bbbc95cb1faa33ba",
           "locator": "Corollary HG4"
         }
       },
@@ -519931,7 +520131,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/GENUS_THREE_THREE_MARKED_ELLIPTIC_QUOTIENTS.md",
-          "sha256": "8cf04717178903555960209ff0ee39215c54bc723f6694417b85b70e08fd4c2e",
+          "sha256": "5bf3a15ff9c008133d485cca975fab7e3fc4355e73b82110bbbc95cb1faa33ba",
           "locator": "Theorem HG5, dual degree 2^9 and local Kummer compatibility"
         }
       },
@@ -522536,7 +522736,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_THREE_THREE_MARKED_ELLIPTIC_QUOTIENTS.md",
-          "sha256": "8cf04717178903555960209ff0ee39215c54bc723f6694417b85b70e08fd4c2e",
+          "sha256": "5bf3a15ff9c008133d485cca975fab7e3fc4355e73b82110bbbc95cb1faa33ba",
           "locator": "HG6: proved elliptic ranks, full rational fibres, finite Sylow certificate and 17-obstruction"
         }
       },
@@ -541445,6 +541645,84 @@
           "path": "plurality-stability/THREE_CELL_COMPACT_XRAY_BRANCH.md",
           "sha256": "769cd60de270185dd86a2c8a5338134f51bce0e359352f76d3d3aa05f560ceb9",
           "locator": "The projection and interface equations for a moving branch and A visibility condition that excludes motion, XJ4–XJ5"
+        }
+      },
+      {
+        "id": "HECKE-UNTWISTED-DEGREE-THREE",
+        "premises": [
+          "EXT-HECKE-CLASSICAL-IDENTITIES-AND-BOUNDS",
+          "EXT-HECKE-FRIEDLANDER-IWANIEC-DEGREE-THREE",
+          "EXT-HECKE-LEVEL-ONE-SYMMETRIC-SQUARE-FUNCTIONAL-EQUATION"
+        ],
+        "conclusion": "ARITH-HECKE-SYMMETRIC-SQUARE-UNTWISTED-SUM",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+          "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
+          "locator": "Section 2, degree-three estimate, square-Mobius convolution and partial summation in (H.5)"
+        }
+      },
+      {
+        "id": "HECKE-ONE-TRUNCATED-USING-ADDITIVE-TWISTS",
+        "premises": [
+          "ARITH-HECKE-TRUNCATED-PAIR",
+          "ARITH-HECKE-SYMMETRIC-SQUARE-UNTWISTED-SUM",
+          "EXT-HECKE-MILLER-GL3-ADDITIVE-TWIST"
+        ],
+        "conclusion": "ARITH-HECKE-ONE-TRUNCATED-ENDPOINT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+          "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
+          "locator": "Section 5, rectangular CRT mean and complementary-divisor summation by additive characters"
+        }
+      },
+      {
+        "id": "HECKE-FULL-PAIR-UPPER-SIEVE",
+        "premises": [
+          "EXT-HECKE-CLASSICAL-IDENTITIES-AND-BOUNDS",
+          "EXT-PAIR-PRIMITIVE-HENRIOT-UPPER",
+          "EXT-HECKE-MANGEREL-PRIME-MASS"
+        ],
+        "conclusion": "ARITH-HECKE-FULL-PAIR-LINEAR-UPPER-BOUND",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+          "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
+          "locator": "Equation (H.15b), corrected Henriot upper sieve and harmonic prime masses"
+        }
+      },
+      {
+        "id": "PAIR-PRIMITIVE-OLDSPACE-FIRST-COEFFICIENT",
+        "premises": [
+          "EXT-PAIR-PRIMITIVE-OLDSPACE-ORTHOGONAL-BASIS"
+        ],
+        "conclusion": "ARITH-PAIR-PRIMITIVE-UNIFORM-COEFFICIENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/PRIMITIVE_NORM_ANALYTIC_BRIDGE.md",
+          "sha256": "b6b410eab8ce17c9bffcbb815516dde94e5cc0e9237e09714fa90d8fe33724c1",
+          "locator": "Equations (P.1)–(P.2) and the embedded cusp-strip bound"
+        }
+      },
+      {
+        "id": "GENUS-THREE-HG1-PRIMARY-TOWER",
+        "premises": [
+          "ARITH-FROBENIUS-TOWER-PRIMARY-INVARIANT-FACTORS",
+          "ARITH-GENUS-THREE-HYPERELLIPTIC-JACOBIAN-RATIONAL-THREE-RANK-THREE",
+          "EXT-ARITH-MULLER-REITSMA-GOOD-REDUCTION-TORSION-BOUND"
+        ],
+        "conclusion": "ARITH-GENUS-THREE-HG1-LOCAL-THREE-TORSION-TOWER-AT-17",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GENUS_THREE_THREE_MARKED_ELLIPTIC_QUOTIENTS.md",
+          "sha256": "5bf3a15ff9c008133d485cca975fab7e3fc4355e73b82110bbbc95cb1faa33ba",
+          "locator": "Application to HG1: good reduction and Frobenius polynomial at 17, with P(1)=3456 and P(-1)=6912"
         }
       }
     ],
@@ -570897,6 +571175,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-PAIR-PRIMITIVE-HENRIOT-UPPER"
+              ]
+            },
+            {
+              "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+              "locator": "Equation (H.15b), upper bound for x and x+1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PAIR-PRIMITIVE-HENRIOT-UPPER",
+                "ARITH-HECKE-FULL-PAIR-LINEAR-UPPER-BOUND"
               ]
             }
           ],
@@ -625209,6 +625496,15 @@
                 "ARITH-GENUS-THREE-TWO-NORM-SIMPLE-WEIERSTRASS-FAMILY",
                 "GAP-ARITH-GENUS-THREE-SIMPLE-EXACT-SIX-SIX-TORSION"
               ]
+            },
+            {
+              "path": "arithmetic/GENUS_THREE_THREE_MARKED_ELLIPTIC_QUOTIENTS.md",
+              "locator": "HG16 application at 17; Section 1.1 good reduction",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MULLER-REITSMA-GOOD-REDUCTION-TORSION-BOUND",
+                "ARITH-GENUS-THREE-HG1-LOCAL-THREE-TORSION-TOWER-AT-17"
+              ]
             }
           ],
           "verification": "source_read",
@@ -631180,6 +631476,255 @@
               ]
             }
           ]
+        },
+        {
+          "id": "EXT-HECKE-FRIEDLANDER-IWANIEC-DEGREE-THREE",
+          "title": "Summation Formulae for Coefficients of L-functions",
+          "citation": "J. B. Friedlander and H. Iwaniec, Canadian Journal of Mathematics 57 (2005), 494–505.",
+          "identifiers": {
+            "doi": "10.4153/CJM-2005-021-5"
+          },
+          "urls": [
+            "https://doi.org/10.4153/CJM-2005-021-5"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/friedlander-iwaniec-summation-l-functions-2005.pdf",
+              "sha256": "76c013a2b2968ded65f82ce94ec170311a04dc7f408f5d1917fa8e375d310f95",
+              "locator": "Proposition 3.2 and equation (3.4), printed p. 500; hypotheses (1.2)–(1.5)"
+            }
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+              "locator": "Section 2, Frobenius roots and (H.5)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-FRIEDLANDER-IWANIEC-DEGREE-THREE",
+                "ARITH-HECKE-SYMMETRIC-SQUARE-UNTWISTED-SUM"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Read Proposition 3.2 and verified the coefficient, degree, archimedean, conductor, finite-order and residue hypotheses at level one."
+        },
+        {
+          "id": "EXT-HECKE-LEVEL-ONE-SYMMETRIC-SQUARE-FUNCTIONAL-EQUATION",
+          "title": "The second moment of the symmetric square L-functions",
+          "citation": "H. Iwaniec and P. Michel, Annales Academiae Scientiarum Fennicae Mathematica 26 (2001), 465–482. Retained author excerpt, pp. 1–6.",
+          "identifiers": {},
+          "urls": [
+            "https://www.epfl.ch/labs/tan/wp-content/uploads/2018/10/sym.pdf",
+            "https://www.acadsci.fi/mathematica/Vol26/iwaniec.pdf"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/iwaniec-michel-symmetric-square-second-moment.pdf",
+              "sha256": "f18a39100f85ac430ae4d24ca2b8716b2b5a722c9f788685bda12184be9cc726",
+              "locator": "Section 2, equations (2.20)–(2.23), PDF pp. 5–6; conductor one specialization, local factors, entire completed function and self-dual functional equation"
+            }
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+              "locator": "Section 2, degree-three functional equation",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-LEVEL-ONE-SYMMETRIC-SQUARE-FUNCTIONAL-EQUATION",
+                "ARITH-HECKE-SYMMETRIC-SQUARE-UNTWISTED-SUM"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Read equations (2.20)–(2.23); the finite-order comparison is separately cited at its proof use."
+        },
+        {
+          "id": "REF-JETCHEV-KANE-EFFECTIVE-CM-REDUCTION",
+          "title": "Equidistribution of Heegner points and ternary quadratic forms",
+          "citation": "D. Jetchev and B. Kane, Mathematische Annalen 350 (2011), 501–532, Theorem 6.1.",
+          "identifiers": {
+            "arxiv": "0908.3905"
+          },
+          "urls": [
+            "https://arxiv.org/abs/0908.3905"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
+              "locator": "Comparison after (CO13a)",
+              "role": "context",
+              "nodes": [
+                "ARITH-ABC-FREY-TORIC-DYADIC-SATURATION"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Inspected Theorem 6.1 for effective single-reduction surjectivity; it does not supply the dyadic trace comparison."
+        },
+        {
+          "id": "EXT-PAIR-PRIMITIVE-OLDSPACE-ORTHOGONAL-BASIS",
+          "title": "Petersson products of bases of spaces of cusp forms and estimates for Fourier coefficients",
+          "citation": "R. Schulze-Pillot and A. Yenirce, arXiv:1602.01803v6, Lemma 7, Theorems 8 and 11.",
+          "identifiers": {
+            "arxiv": "1602.01803v6"
+          },
+          "urls": [
+            "https://arxiv.org/abs/1602.01803v6"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/schulze-pillot-yenirce-1602.01803v6.pdf",
+              "sha256": "33f5d9176c8dca6bd8270aafbe0c38b7f5fc24f85cbe6f07f61a0ae40f0184f0",
+              "locator": "Lemma 7 and Theorem 8, including tensor product; proof of Theorem 11, PDF pp. 6, 10–11, and local all-index newform estimates"
+            }
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/PRIMITIVE_NORM_ANALYTIC_BRIDGE.md",
+              "locator": "Equations (P.1)–(P.2), local orthogonal oldforms and all-index newform bounds",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PAIR-PRIMITIVE-OLDSPACE-ORTHOGONAL-BASIS",
+                "ARITH-PAIR-PRIMITIVE-UNIFORM-COEFFICIENT"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Read the local basis and its norm formulas in the pinned edition. The cusp-strip summation is supplied in the canonical proof."
+        },
+        {
+          "id": "REF-RYBAKOV-FINITE-FIELD-RATIONAL-GROUPS",
+          "title": "The groups of points on abelian varieties over finite fields",
+          "citation": "S. Rybakov, Central European Journal of Mathematics 8 (2010), 282–288, Section 2.",
+          "identifiers": {
+            "arxiv": "0903.0106v4"
+          },
+          "urls": [
+            "https://arxiv.org/abs/0903.0106v4"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/GENUS_THREE_THREE_MARKED_ELLIPTIC_QUOTIENTS.md",
+              "locator": "Proposition HG16, Frobenius cokernel comparison",
+              "role": "context",
+              "nodes": [
+                "ARITH-FROBENIUS-TOWER-PRIMARY-INVARIANT-FACTORS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Read Section 2 for the Tate-module cokernel and Theorem 1 for the distinct isogeny-class group classification."
+        },
+        {
+          "id": "REF-AXIOM-RAMANUJAN-PETERSSON-PINNED",
+          "title": "The Ramanujan–Petersson conjecture",
+          "citation": "Axiom Math, Lean development and technical report, revision dd91d581966c5c49e9b1221afe2530e326718dba.",
+          "identifiers": {},
+          "urls": [
+            "https://github.com/AxiomMath/RamanujanPetersson/tree/dd91d581966c5c49e9b1221afe2530e326718dba",
+            "https://github.com/AxiomMath/RamanujanPetersson/blob/dd91d581966c5c49e9b1221afe2530e326718dba/TechnicalReport.pdf",
+            "https://github.com/AxiomMath/RamanujanPetersson/blob/dd91d581966c5c49e9b1221afe2530e326718dba/Challenge/Basic.lean#L71-L78"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/RAMANUJAN_PETERSSON_DEPENDENCY_AUDIT.md",
+              "locator": "The external proof and its inputs",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-TRUNCATED-PAIR",
+                "ARITH-ABC-FREY-TORIC-DYADIC-SATURATION",
+                "ARITH-PAIR-PRIMITIVE-UNIFORM-COEFFICIENT"
+              ]
+            },
+            {
+              "path": "arithmetic/PRIMITIVE_NORM_ANALYTIC_BRIDGE.md",
+              "locator": "Equation (P.1), comparison with the formalized good-prime estimate",
+              "role": "context",
+              "nodes": [
+                "ARITH-PAIR-PRIMITIVE-UNIFORM-COEFFICIENT"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "webpage",
+          "verification_basis": "Read both challenge statements, solution imports, comparator configuration, power-sum lemma and technical report at the pinned revision. No local comparator replay."
+        },
+        {
+          "id": "REF-HECKE-WALKER-HURWITZ-CORRELATION",
+          "title": "Self-Correlations of Hurwitz Class Numbers",
+          "citation": "A. Walker, Algebra & Number Theory 19 (2025), 2433–2470, arXiv:2402.01455v1.",
+          "identifiers": {},
+          "urls": [
+            "https://arxiv.org/abs/2402.01455"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+              "locator": "Section 5, comparison of fixed-shift Hurwitz counts",
+              "role": "context",
+              "nodes": [
+                "HYP-HECKE-LARGE-DIVISOR-PAIR-REMAINDER"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read Theorem 1.1 at arXiv v1; the discriminant difference here varies with two trace variables."
+        },
+        {
+          "id": "REF-HECKE-DENG-MATSUSAKA-ONO-TRACE",
+          "title": "Eichler–Selberg relations for singular moduli",
+          "citation": "Y. Deng, T. Matsusaka and K. Ono, Forum of Mathematics, Sigma 12 (2024), e117.",
+          "identifiers": {},
+          "urls": [
+            "https://doi.org/10.1017/fms.2024.126"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+              "locator": "Section 5, Hurwitz trace arguments",
+              "role": "context",
+              "nodes": [
+                "HYP-HECKE-LARGE-DIVISOR-PAIR-REMAINDER"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read Section 2.1, equations (2.4)–(2.5), for the class-number arguments in the full-level trace."
+        },
+        {
+          "id": "REF-HECKE-LAGARIAS-STANDARD-L-FUNCTION-ORDER",
+          "title": "Li coefficients for automorphic L-functions",
+          "citation": "J. C. Lagarias, Annales de l’Institut Fourier 57 (2007), 1689–1740, Theorem 2.1(6) and its proof.",
+          "identifiers": {},
+          "urls": [
+            "https://www.numdam.org/item/AIF_2007__57_5_1689_0.pdf"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+              "locator": "Section 2, completed finite order in the application of (H.5)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-LEVEL-ONE-SYMMETRIC-SQUARE-FUNCTIONAL-EQUATION"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read Theorem 2.1(6) and the associated completed-function growth argument; applied to the cuspidal Gelbart–Jacquet lift."
         }
       ],
       "internal_citations": [
@@ -639214,7 +639759,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/GENUS_THREE_THREE_MARKED_ELLIPTIC_QUOTIENTS.md",
-              "sha256": "8cf04717178903555960209ff0ee39215c54bc723f6694417b85b70e08fd4c2e",
+              "sha256": "5bf3a15ff9c008133d485cca975fab7e3fc4355e73b82110bbbc95cb1faa33ba",
               "locator": "HG1 proof, focused primary-literature comparison, and HG5"
             },
             {
@@ -670799,17 +671344,19 @@
         },
         {
           "path": "arithmetic/PRIMITIVE_NORM_ANALYTIC_AUDIT.md",
-          "sha256": "b163cec5b1b149f572946e50d89715765fe8233fe58cd7732df5b85e6326875f",
+          "sha256": "aca8f78b3bbe2b70a8b299c7abd2d101ad50899bcfdba7d3885fc44587b261b2",
           "claims": [
             "ARITH-PAIR-PRIMITIVE-QUATERNARY-LOCAL-GLOBAL",
             "ARITH-PAIR-PRIMITIVE-LOWER-COUNTS",
             "ARITH-D8-QUATERNIONIC-HECKE-TRANSFER",
-            "ARITH-PRIMITIVE-NORM-CLASS-DISAPPEARANCE"
+            "ARITH-PRIMITIVE-NORM-CLASS-DISAPPEARANCE",
+            "ARITH-PAIR-PRIMITIVE-UNIFORM-COEFFICIENT"
           ],
           "dependencies": [
             "EXT-ROUSE-QUATERNARY-UNIFORM-CUSP",
             "EXT-PAIR-PRIMITIVE-MERTENS-AP",
-            "EXT-D8-SPECTRAL-CLASSICAL-INPUTS"
+            "EXT-D8-SPECTRAL-CLASSICAL-INPUTS",
+            "EXT-PAIR-PRIMITIVE-OLDSPACE-ORTHOGONAL-BASIS"
           ],
           "gaps": [],
           "statements": [],
@@ -670818,7 +671365,7 @@
         },
         {
           "path": "arithmetic/PRIMITIVE_NORM_ANALYTIC_BRIDGE.md",
-          "sha256": "65919db2416758e2d3ea9e9e0b90618ad5580f5544d4aa52376e85c6553523ce",
+          "sha256": "b6b410eab8ce17c9bffcbb815516dde94e5cc0e9237e09714fa90d8fe33724c1",
           "claims": [
             "ARITH-PAIR-PRIMITIVE-QUATERNARY-LOCAL-GLOBAL",
             "ARITH-PAIR-PRIMITIVE-ANGULAR-BALANCE",
@@ -670827,7 +671374,8 @@
             "ARITH-D8-QUATERNIONIC-HECKE-TRANSFER",
             "ARITH-PAIR-PRIMITIVE-LOWER-COUNTS",
             "ARITH-PRIMITIVE-NORM-CLASS-DISAPPEARANCE",
-            "ARITH-PAIR-PRIMITIVE-FIXED-CHARACTER-COEFFICIENT"
+            "ARITH-PAIR-PRIMITIVE-FIXED-CHARACTER-COEFFICIENT",
+            "ARITH-PAIR-PRIMITIVE-UNIFORM-COEFFICIENT"
           ],
           "dependencies": [
             "EXT-ROUSE-QUATERNARY-UNIFORM-CUSP",
@@ -670840,20 +671388,11 @@
             "EXT-PAIR-PRIMITIVE-WAIBEL-COEFFICIENT",
             "EXT-PAIR-PRIMITIVE-HENRIOT-UPPER",
             "ARITH-PRIMITIVE-NORM-MAXIMAL-LOCAL-TABLE",
-            "EXT-PAIR-PRIMITIVE-PETERSSON-TRACE-WEIL"
+            "EXT-PAIR-PRIMITIVE-PETERSSON-TRACE-WEIL",
+            "EXT-PAIR-PRIMITIVE-OLDSPACE-ORTHOGONAL-BASIS"
           ],
           "gaps": [],
           "statements": [
-            {
-              "locator": "Theorem.** For every fixed \\(0<\\eta<1/8\\), in particular",
-              "kind": "theorem",
-              "line": 34,
-              "title": "Theorem.** For every fixed \\(0<\\eta<1/8\\), in particular",
-              "nodes": [
-                "ARITH-PAIR-PRIMITIVE-QUATERNARY-LOCAL-GLOBAL"
-              ],
-              "mapping_kind": "exact-statement"
-            },
             {
               "locator": "Corollary AdditiveClassDisappearance.** Fix any imaginary quadratic",
               "kind": "corollary",
@@ -670881,6 +671420,16 @@
               "title": "Corollary PairPrimitiveAngle.** For every continuous function",
               "nodes": [
                 "ARITH-PAIR-PRIMITIVE-ANGULAR-BALANCE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem.** For every fixed \\(0<\\eta<1/5\\),",
+              "kind": "theorem",
+              "line": 35,
+              "title": "Theorem.** For every fixed \\(0<\\eta<1/5\\),",
+              "nodes": [
+                "ARITH-PAIR-PRIMITIVE-QUATERNARY-LOCAL-GLOBAL"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -672267,7 +672816,7 @@
         },
         {
           "path": "arithmetic/PRIMITIVE_NORM_NOVELTY.md",
-          "sha256": "f90c1e6076eb6c7d7bccca2317a30f118b0512d50132d9e15007a5e179741ef1",
+          "sha256": "0cfc208209a92bd0019e70f6123584f495ab51cad6c0a64dcd504283a52119ff",
           "claims": [
             "SRC-PAIR-PRIMITIVE-NOVELTY-COMPARISON",
             "ARITH-D8-CLASSICAL-PRIME-COORDINATE-SUBCASES",
@@ -674591,7 +675140,7 @@
         },
         {
           "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-          "sha256": "bc44f1a9c7e564a9459247a7b279c4945311c41bf8699ccb0987bb5dd1d98acd",
+          "sha256": "ec9feac616390b56566c832b34d44abd892b6c9c3bff18b613788fde88ebba91",
           "role": "proof",
           "claims": [
             "ARITH-SQUARED-HECKE-FIXED-SHIFT",
@@ -674599,13 +675148,20 @@
             "ARITH-HECKE-TRUNCATED-PAIR",
             "ARITH-HECKE-LARGE-DIVISOR-REDUCTION",
             "ARITH-HECKE-PRIME-INVARIANCE-OBSTRUCTION",
-            "ARITH-HECKE-ROUGH-MEANS-UNDER-AUT"
+            "ARITH-HECKE-ROUGH-MEANS-UNDER-AUT",
+            "ARITH-HECKE-SYMMETRIC-SQUARE-UNTWISTED-SUM",
+            "ARITH-HECKE-ONE-TRUNCATED-ENDPOINT",
+            "ARITH-HECKE-FULL-PAIR-LINEAR-UPPER-BOUND"
           ],
           "dependencies": [
             "EXT-HECKE-CLASSICAL-IDENTITIES-AND-BOUNDS",
             "EXT-HECKE-MILLER-GL3-ADDITIVE-TWIST",
             "ARITH-HECKE-WEIGHTED-MARKED-COMPARISON",
-            "ARITH-HECKE-DELTA-QUADRATIC-BANK-MASS"
+            "ARITH-HECKE-DELTA-QUADRATIC-BANK-MASS",
+            "EXT-HECKE-FRIEDLANDER-IWANIEC-DEGREE-THREE",
+            "EXT-HECKE-LEVEL-ONE-SYMMETRIC-SQUARE-FUNCTIONAL-EQUATION",
+            "EXT-PAIR-PRIMITIVE-HENRIOT-UPPER",
+            "EXT-HECKE-MANGEREL-PRIME-MASS"
           ],
           "gaps": [
             "HYP-HECKE-LARGE-DIVISOR-PAIR-REMAINDER",
@@ -674632,15 +675188,6 @@
               "mapping_kind": "exact-statement"
             },
             {
-              "locator": "Proposition HeckeLargeDivisorReduction.** For these fixed forms,",
-              "kind": "proposition",
-              "title": "Proposition HeckeLargeDivisorReduction.** For these fixed forms,",
-              "nodes": [
-                "ARITH-HECKE-LARGE-DIVISOR-REDUCTION"
-              ],
-              "mapping_kind": "exact-statement"
-            },
-            {
               "locator": "Proposition HeckePrimeInvarianceObstruction.** The whole sequence",
               "kind": "proposition",
               "title": "Proposition HeckePrimeInvarianceObstruction.** The whole sequence",
@@ -674648,9 +675195,29 @@
                 "ARITH-HECKE-PRIME-INVARIANCE-OBSTRUCTION"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem HeckeOneTruncatedEndpoint.** For the same fixed forms and",
+              "kind": "theorem",
+              "line": 307,
+              "title": "Theorem HeckeOneTruncatedEndpoint.** For the same fixed forms and",
+              "nodes": [
+                "ARITH-HECKE-ONE-TRUNCATED-ENDPOINT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition HeckeLargeDivisorReduction.** At \\(Z=X^{2/15}\\), the",
+              "kind": "proposition",
+              "line": 355,
+              "title": "Proposition HeckeLargeDivisorReduction.** At \\(Z=X^{2/15}\\), the",
+              "nodes": [
+                "ARITH-HECKE-LARGE-DIVISOR-REDUCTION"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "Internal written mathematical and source review with exact finite checks only in their stated domains. The full prescribed-shift asymptotic and the signed large-divisor remainder remain open. The truncated theorem is a consequence of established Hecke/Deligne/Miller input; no historical novelty is claimed. The marked graph comparison retains scoped G and ideal inputs and bounded invariant factors. No independent whole-proof replay, external human review, formal verification, numerical onset or complete frequency estimate is asserted."
+          "explanation": "Level-one local identities, exact main constant, enhanced truncated estimates, full linear upper bound, and the remaining coupled double-large divisor estimate."
         },
         {
           "path": "arithmetic/SQUAREFREE_TWIN_CORRELATION_NEAR_ZERO.md",
@@ -679236,7 +679803,7 @@
         },
         {
           "path": "arithmetic/primitive_norm_quaternary_source_ledger.json",
-          "sha256": "904961aaab3989bd5f99e30eeb40a385c7841f1481a872e223764bad39631397",
+          "sha256": "e4ec232cf3d525dcfe17a6f77724f8594420bc376b00f097020224c3334022f3",
           "claims": [
             "EXT-ROUSE-QUATERNARY-UNIFORM-CUSP",
             "ARITH-PRIMITIVE-NORM-CLASS-DISAPPEARANCE"
@@ -682381,7 +682948,8 @@
           "path": "arithmetic/sources/schulze-pillot-yenirce-1602.01803v6.pdf",
           "sha256": "33f5d9176c8dca6bd8270aafbe0c38b7f5fc24f85cbe6f07f61a0ae40f0184f0",
           "claims": [
-            "EXT-PAIR-PRIMITIVE-FIXED-CUSP-ALL-INDEX"
+            "EXT-PAIR-PRIMITIVE-FIXED-CUSP-ALL-INDEX",
+            "EXT-PAIR-PRIMITIVE-OLDSPACE-ORTHOGONAL-BASIS"
           ],
           "dependencies": [],
           "gaps": [],
@@ -839915,7 +840483,7 @@
         },
         {
           "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
-          "sha256": "c295de2467e0d6f6faf9e4c3699c153707a78a68ef652d8003b5f259556467b2",
+          "sha256": "f291671887441243a7503b92ca8ee96f6689e7f4a0fd5ca622d8acd36e24605c",
           "claims": [
             "ARITH-ABC-FREY-SURJECTIVE-RING-CLASS-ORBIT",
             "ARITH-ABC-FREY-TORIC-SCALAR-DENOMINATOR",
@@ -839926,7 +840494,8 @@
             "ARITH-ABC-FREY-TORIC-GLOBAL-PERIODS",
             "ARITH-ABC-FREY-TORIC-ODD-PRIMARY-SATURATION",
             "ARITH-ABC-FREY-TORIC-DYADIC-SATURATION",
-            "ARITH-ABC-FREY-TORIC-EXACT-TWO-ORBIT-DENOMINATOR"
+            "ARITH-ABC-FREY-TORIC-EXACT-TWO-ORBIT-DENOMINATOR",
+            "ARITH-FREY-UNMARKED-POWER-TRACE-DENOMINATOR-OBSTRUCTION"
           ],
           "dependencies": [
             "ARITH-ABC-FREY-FIXED-LEVEL-UNIT-MONODROMY",
@@ -839937,7 +840506,7 @@
           ],
           "statements": [],
           "role": "proof",
-          "explanation": "Uniform surjective CM orbit by fixed-level Brandt mixing, exact inversion and all-prime scalar denominator formula, including primitive characters. The unregularized exact-conductor spherical local integral is explicit. Depth-independent Fourier loss, its Burgess improvement, and the exact global period normalization are proved. Simultaneous CM surjectivity and the ramified local edge give exact denominator recovery up to the bounded component correction at arbitrary depth."
+          "explanation": "Uniform surjective CM orbit by fixed-level Brandt mixing, exact inversion and all-prime scalar denominator formula, including primitive characters. The unregularized exact-conductor spherical local integral is explicit. Depth-independent Fourier loss, its Burgess improvement, and the exact global period normalization are proved. Simultaneous CM surjectivity and the ramified local edge give exact denominator recovery up to the bounded component correction at arbitrary depth. The dyadic comparison has an explicit depth by mixing on the edge class set; the unmarked trace obstruction concerns abstract integral multigraphs."
         },
         {
           "path": "arithmetic/sources/chida-hsieh-anticyclotomic-special-values.pdf",
@@ -847145,7 +847714,7 @@
         },
         {
           "path": "arithmetic/GENUS_THREE_THREE_MARKED_ELLIPTIC_QUOTIENTS.md",
-          "sha256": "8cf04717178903555960209ff0ee39215c54bc723f6694417b85b70e08fd4c2e",
+          "sha256": "5bf3a15ff9c008133d485cca975fab7e3fc4355e73b82110bbbc95cb1faa33ba",
           "role": "proof",
           "claims": [
             "ARITH-GENUS-THREE-HYPERELLIPTIC-JACOBIAN-RATIONAL-THREE-RANK-THREE",
@@ -847153,14 +847722,17 @@
             "ARITH-GENUS-THREE-INDEPENDENT-TWO-AND-FIVE-VIRTUAL-UNIT-OBSTRUCTIONS",
             "ARITH-GENUS-THREE-SAME-CONDUCTOR-TRIPLE-TWIST-QUANTITATIVE",
             "ARITH-GENUS-THREE-EXACT-THREE-PRIMARY-SELMER-TRANSFER",
-            "ARITH-GENUS-THREE-FULL-RATIONAL-ARITHMETIC"
+            "ARITH-GENUS-THREE-FULL-RATIONAL-ARITHMETIC",
+            "ARITH-FROBENIUS-TOWER-PRIMARY-INVARIANT-FACTORS",
+            "ARITH-GENUS-THREE-HG1-LOCAL-THREE-TORSION-TOWER-AT-17"
           ],
           "dependencies": [
             "EXT-ARITH-HOWE-LEPREVOST-POONEN-GENUS-THREE-HYPERELLIPTIC-GLUING",
             "EXT-ARITH-STEWART-TOP-DISTINCT-POWERFREE-PARTS",
             "EXT-ARITH-COHEN-PAZUKI-GENERAL-THREE-ISOGENY-KUMMER",
             "ARITH-BIELLIPTIC-TWIST-MIRROR-CLASS-RANK-TWO-MARKED-PRIMES",
-            "EXT-ARITH-POONEN-SCHAEFER-EVEN-DEGREE-DESCENT"
+            "EXT-ARITH-POONEN-SCHAEFER-EVEN-DEGREE-DESCENT",
+            "EXT-ARITH-MULLER-REITSMA-GOOD-REDUCTION-TORSION-BOUND"
           ],
           "gaps": [
             "VERIFY-ARITH-GENUS-THREE-RATIONAL-THREE-RANK-THREE-PRIORITY"
@@ -847223,6 +847795,16 @@
               "title": "Theorem HG6.** For the curve (1),",
               "nodes": [
                 "ARITH-GENUS-THREE-FULL-RATIONAL-ARITHMETIC"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition HG16.** Let \\(A/\\mathbb F_q\\) be a principally polarized",
+              "kind": "proposition",
+              "line": 563,
+              "title": "Proposition HG16.** Let \\(A/\\mathbb F_q\\) be a principally polarized",
+              "nodes": [
+                "ARITH-FROBENIUS-TOWER-PRIMARY-INVARIANT-FACTORS"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -869858,6 +870440,57 @@
             }
           ],
           "explanation": "Analytic conditions for fixed-cell Gaussian noise stability."
+        },
+        {
+          "path": "arithmetic/sources/friedlander-iwaniec-summation-l-functions-2005.pdf",
+          "sha256": "76c013a2b2968ded65f82ce94ec170311a04dc7f408f5d1917fa8e375d310f95",
+          "role": "reference",
+          "claims": [],
+          "dependencies": [
+            "EXT-HECKE-FRIEDLANDER-IWANIEC-DEGREE-THREE"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact primary degree-three untwisted summation theorem used in (H.5)."
+        },
+        {
+          "path": "arithmetic/sources/iwaniec-michel-symmetric-square-second-moment.pdf",
+          "sha256": "f18a39100f85ac430ae4d24ca2b8716b2b5a722c9f788685bda12184be9cc726",
+          "role": "reference",
+          "claims": [],
+          "dependencies": [
+            "EXT-HECKE-LEVEL-ONE-SYMMETRIC-SQUARE-FUNCTIONAL-EQUATION"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Author excerpt through Section 2; contains the symmetric-square local factors and functional equation."
+        },
+        {
+          "path": "arithmetic/RAMANUJAN_PETERSSON_DEPENDENCY_AUDIT.md",
+          "sha256": "ae1b392bc8f1ff5c4bfc22d919d7565252eb6f4a256541381192bdcb7ec0cb0c",
+          "role": "reference",
+          "claims": [],
+          "dependencies": [
+            "ARITH-HECKE-TRUNCATED-PAIR",
+            "ARITH-HECKE-ONE-TRUNCATED-ENDPOINT",
+            "ARITH-HECKE-FULL-PAIR-LINEAR-UPPER-BOUND",
+            "ARITH-HECKE-LARGE-DIVISOR-REDUCTION",
+            "ARITH-ABC-FREY-TORIC-DYADIC-SATURATION",
+            "ARITH-FREY-UNMARKED-POWER-TRACE-DENOMINATOR-OBSTRUCTION",
+            "ARITH-PAIR-PRIMITIVE-QUATERNARY-LOCAL-GLOBAL",
+            "ARITH-PAIR-PRIMITIVE-UNIFORM-COEFFICIENT",
+            "ARITH-FROBENIUS-TOWER-PRIMARY-INVARIANT-FACTORS",
+            "ARITH-GENUS-THREE-HG1-LOCAL-THREE-TORSION-TOWER-AT-17"
+          ],
+          "gaps": [
+            "ARITH-SQUARED-HECKE-FIXED-SHIFT",
+            "HYP-HECKE-LARGE-DIVISOR-PAIR-REMAINDER",
+            "GAP-HECKE-WEIGHTED-FULL-COMPARISON",
+            "GAP-ARITH-ABC-FREY-FIXED-LEVEL-UNWEIGHTED-NORM",
+            "GAP-ARITH-GENUS-THREE-SIMPLE-EXACT-THREE-TORSION"
+          ],
+          "statements": [],
+          "explanation": "Source-level comparison of Axiom’s pinned classical theorem, the actual arithmetic proof dependencies, and ranked remaining obligations."
         }
       ]
     },

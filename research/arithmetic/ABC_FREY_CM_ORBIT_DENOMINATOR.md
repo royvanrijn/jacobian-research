@@ -37,9 +37,10 @@ The coefficient array \(u(t)u(t')/H\) has exact common denominator
 image order. Choosing \(K\) by Burgess gives
 \(H\ll_\epsilon d_{\rm prim}R^{1/4+\epsilon}\).
 Equations (CO11) and (CO12) identify the Petersson and Néron
-normalizations of the same central values. At qualitatively large
+normalizations of the same central values. At sufficiently large
 depth, (CO14) recovers \(H/\gcd(H,i_5^2)\) from the lcm of
-two exact-conductor denominators.
+two exact-conductor denominators. For prime discriminant, (CO13a)
+gives an effective depth for the coefficient prime \(2\).
 
 ## An effective surjective CM orbit
 
@@ -647,41 +648,119 @@ at all primes. The reduction of this generator at inert \(q\)
 is outside \(\mathbb F_q\), so it is not an
 \(\mathcal A_{n,q}\)-unit.
 
-Keep \(U^*\) and \(F\) as above with \(\ell=2\). The function
-\(F\) is again nonconstant modulo \(2\). If all ordered pairs
-of distinct outgoing directions gave the same difference,
-three directions at one vertex would force that difference
-to be zero by addition. Then the even-walk argument would
-make \(w\) constant.
+The effective comparison uses the class set \(Y\) of the
+Eichler level \(mr\). Put \(b_r=g_n^{-1}\sigma g_n\), using the
+uniformizer idele above as the representative of \(\sigma\).
+This is supported at \(r\) and independent of \(n\). At \(r\)
+the reference lattice and its translate by \(b_r\) are
+neighbors because the quadratic uniformizer sends
+\(\mathcal O_{K,r}\) into a sublattice of index \(r\).
+The new level group is
+\[
+ U_r=\widehat{\mathcal R}^{\times}
+                  \cap b_r\widehat{\mathcal R}^{\times}b_r^{-1}.
+\]
+It stabilizes the two lattices at \(r\) and is unchanged
+elsewhere. The maps \(\pi_0,pi_1:Y\to X\), given by forgetting
+the edge and by right translation by \(b_r\) before forgetting
+it, give the two endpoints of every oriented \(r\)-edge.
+There are \(r+1\) outgoing directions over each class of \(X\)
+because the class stabilizers are central. The level at \(11\)
+remains Eichler of exponent one, so the unit argument at that
+prime applies on \(Y\) as well. In particular \(s_Y=|Y|=(r+1)s\)
+and both class sets have weights one.
+[Unit weights at the fixed Frey level](ABC_FREY_FIXED_LEVEL_UNWEIGHTED_MONODROMY.md#two-fixed-levels-with-unit-monodromy-weights).
 
-At \(r\), the local component of \(g_{n-1}\) is fixed across
-the \(q\)-tower, and conjugating the uniformizer idele by
-\(g_{n-1}\) gives an adelic element \(b_r\) supported at \(r\).
-The base lattice and its translate by \((b_r)_r\) are
-neighbors, since the quadratic uniformizer has norm of
-valuation one. Let \(U^{**}=U^*\cap b_rU^*b_r^{-1}\).
-Its reduced norm is still \(\widehat{\mathbb Z}^\times\),
-since the additional stabilizer at \(r\) is an edge
-stabilizer of the split local tree. The two maps from
-\(X^{**}\) to \(X^*\) given by the identity and right
-translation by \(b_r\) realize every ordered \(r\)-edge.
-The \(r\)-neighbor graph on \(X^*\) is connected by the
-Brandt spectrum bound. Indeed the level at \(q\) in \(U^*\)
-is Eichler of exponent two: stabilizing the two specified
-neighbor lattices stabilizes the path between them. The
-Ramanujan bound at good \(r\) then gives a one-dimensional
-\(r+1\) eigenspace. Since \(F\) is nonconstant modulo \(2\),
-some \(r\)-edge has distinct \(F\)-values at its endpoints.
+Let \(b=v_2(i_5)\) and \(w(x)=(v(x)-v(x_0))/2^b\) for a fixed
+\(x_0\in X\). This is integral with nonconstant reduction modulo
+\(2\) by the coordinate-difference gcd in (CO4). On \(Y\) put
+\[
+                      W(y)=w(\pi_0 y)+w(\pi_1 y).
+\]
+The \(r\)-graph on \(X\) is connected and nonbipartite. In fact,
+on degree zero its spectrum lies in \([-2\sqrt r,2\sqrt r]\)
+by the same weight-two Brandt argument as at \(q\) in (CO2).
+If \(W\equiv0\pmod2\), connectivity makes \(w\) constant
+modulo \(2\). If \(W\equiv1\pmod2\), the two residues of \(w\)
+give a bipartition. Thus \(W\) is nonconstant modulo \(2\).
 
-Apply Cornut–Vatsal, Corollary 2.10, at \(U^{**}\) with just
-the identity translation. For all sufficiently large \(n\)
-some \(t g_{n-1}\) realizes this \(r\)-edge. In the torus
-trace over \(\{1,\sigma\}\), the two parent classes in \(X^*\)
-are \([t g_{n-1}]\) and \([t g_{n-1}b_r]\).
-Their \(F\)-values therefore sum to a unit modulo \(2\).
-This is the sibling difference for the \(2\)-Sylow trace.
-Fourier inversion on the odd-order quotient proves
-\(e_2^{\rm prim}=v_2(i_5)\), exactly as in (CO13).
+The map \(t\mapsto[tg_n]\) from \(G_n\) to \(Y\) is well defined.
+At \(r\), all units of \(\mathcal O_{K,r}\) preserve the two
+lattices because they commute with the uniformizer, and the
+optimal intersection at every other place stays the same.
+Its two projections to \(X\) are \([tg_n]\) and
+\([t\sigma g_n]\), so the pullback of \(W\) is the
+\(\{1,\sigma\}\)-trace of the pullback of \(w\).
+
+At \(q\) the new level is still maximal and \(q\nmid 5Dmr\).
+The \(q\)-neighbor graph on \(Y\) has only the constant line
+outside the degree-zero cusp spectrum. In Kohel's pairing
+\(\Theta\) from §3.3, a nonzero degree-zero eigenvector pairs
+with some basis vector to give a nonzero coefficient at
+index one. This produces a nonzero
+weight-two cusp form of trivial character and level \(5Dmr\)
+with the same \(T_q\)-eigenvalue. The weight-two bound at the
+good prime \(q\) therefore gives \(|\lambda|\le2\sqrt q\) on
+degree zero. In particular this graph is connected and
+nonbipartite.
+[Kohel, §§3.2–3.3](sources/kohel-hecke-module-structure.pdf).
+
+Because \(q\) is inert, the local \(q\)-unit orbit covers
+the whole tree sphere, with no excluded initial directions.
+Put \(j=n-2\ge1\). As in (CO4), the count of paths from the
+CM root whose step \(n-1\) is a prescribed oriented edge is
+the full sphere count of length \(j\) to its tail with the
+paths ending in the reverse direction removed. The main term
+of this difference is \(q^j/s_Y\). From the Chebyshev bound
+in (CO2) the full sphere error is at most
+\(2(j+1)q^{j/2}\). The specified-direction error after
+reversing the paths is at most
+\(2j q^{(j-1)/2}/(1-q^{-1/2})\), by iterating the subtraction
+in (CO2), including the \(S_0\) error. Since \(q\ge5\),
+the sum of the errors is at most \(4(j+1)q^{j/2}\).
+Thus every prescribed final direction occurs as soon as
+\(q^{(n-2)/2}>4(n-1)s_Y\).
+
+If every pair of outgoing directions at a class of \(Y\)
+had the same \(W\)-value modulo \(2\), the even-walk
+argument of (CO4) would make \(W\) constant on \(Y\).
+Choose a pair with different values and an incoming edge
+whose reverse is neither direction. The final-edge count
+places both directions in one sibling set in the local
+orbit. For some \(t\in G_n\) and \(k\in\ker(G_n\to G_{n-1})\)
+this yields \(W([tg_n])-W([tkg_n])\not\equiv0\pmod2\).
+On the quotient \(G_n/\{1,\sigma\}\), Fourier inversion
+has odd denominator and only characters nontrivial on the
+image of \(k\) contribute to this difference. The Fourier
+coefficient of the trace for such a character is exactly the
+full \(w\)-period of its inflation to \(G_n\). Some such
+period is a unit at the chosen place over \(2\), so the
+corresponding \(v\)-period has valuation \(b\). All primitive
+\(v\)-periods have valuation at least \(b\) because their
+characters kill the constant term in \(v(x)=v(x_0)+2^bw(x)\).
+Together with (CO3), this proves
+\[
+ \begin{gathered}
+  e_2^{\rm prim}=v_2(i_5),\qquad
+  v_2(d_{\rm prim})=\max\{0,v_2(H)-2v_2(i_5)\}\qquad
+  \text{if } n\ge3,\quad q^{(n-2)/2}>4(n-1)(r+1)s .
+ \end{gathered}
+\tag{CO13a}
+\]
+The first depth satisfying the inequality is
+\(O(1+\log_q((r+1)s))\) and it holds at every greater depth.
+This gives an effective depth for the \(2\)-part of the
+comparison for fixed \(r,q\). The odd coefficient primes
+in (CO13) still use simultaneous CM surjectivity.
+
+Jetchev–Kane, Theorem 6.1, gives effective single-reduction
+surjectivity on the supersingular set of \(X_0(N)\) with
+conductor prime to the level and the reduction prime. Its
+threshold depends on the ternary theta decomposition and
+the field discriminant. Equation (CO13a) uses the different
+finite target of oriented \(r\)-edges in the Frey class set
+and the trace of the two ring classes attached to the
+endpoints. [Jetchev–Kane, Theorem 6.1](https://arxiv.org/abs/0908.3905).
 
 ## An exact comparison using two auxiliary primes
 
@@ -721,9 +800,56 @@ then satisfies (CO14) in place of the lcm.
 
 This removes the class-number loss for the unbounded-depth
 comparison. The effective comparison (CO10) still bounds the
-discriminant and depth in terms of \(R\). The proof of (CO14)
-gives no uniform quantitative bound for the depths in terms of
-\(R\), and the sharp Petersson-normalized denominator bound
-remains open. An unbounded ratio of \(d_*\) to
+discriminant and depth in terms of \(R\). Equation (CO13a)
+controls the depth at \(2\) in terms of the chosen \(r,q\)
+and \(s\). The general depth in (CO14) and the sharp
+Petersson-normalized denominator bound remain open. An
+unbounded ratio of \(d_*\) to
 \(R^{2+\epsilon}\) at a fixed positive exponent slack would
 disprove abc because \(d_*\mid H\).
+
+## What unmarked Hecke power traces can determine
+
+The full sequence of power traces of a regular adjacency
+operator can fail to determine even the prime support of a
+primitive eigenline's projector denominator. The failure
+persists for symmetric integral adjacency matrices with the
+same Ramanujan bound and nonbacktracking recurrence as (CO2).
+
+Let \(\ell=173\), \(v_0=(1,-1,0,0)^t\) and
+\(v_1=(165,-165,52,-52)^t\). These are primitive integral
+vectors of coordinate sum zero with
+\[
+                    v_0^t v_0=2,\qquad v_1^t v_1=2\ell^2 .
+\]
+Choose a prime \(q\equiv7\pmod 8\) with \(q>4\ell^4\), and put
+\(m_0=(q+1)/4\). With \(J\) the all-ones matrix of size four,
+define
+\[
+             A_0=m_0 J+2\ell^2 v_0 v_0^t,\qquad
+             A_1=m_0 J+2v_1 v_1^t .
+\]
+Both matrices are positive and symmetric with row sum \(q+1\)
+and even diagonals. They are adjacency matrices of connected
+regular multigraphs, counting each loop twice on the diagonal.
+Each has spectrum \(q+1,4\ell^2,0,0\), and
+\(4\ell^2<2\sqrt q\). The line for \(4\ell^2\) is spanned by
+\(v_i\) for \(A_i\).
+
+Every polynomial in the adjacency operator has the same
+trace for the two graphs. This includes the sphere
+polynomials and the polynomials giving the sums of powers of
+the roots of \(T^2-\lambda T+q\), since the latter satisfy
+the recurrence \(p_0=2\), \(p_1=\lambda\),
+\(p_j=\lambda p_{j-1}-q p_{j-2}\). However the projectors
+\(v_iv_i^t/(v_i^tv_i)\) have respective denominators \(2\)
+and \(2\ell^2\) on the integral coordinate lattice.
+On the integral degree-zero lattice both coordinate-difference
+gcds are one, so integral degree-zero vectors pair with each
+\(v_i\) to give every integer. The two projector denominators have
+different \(173\)-parts even on degree zero.
+
+This abstract multigraph example concerns unmarked traces
+of one good operator and its recurrence. For Frey modules,
+integral Hecke structure or toric periods can supply arithmetic
+information beyond those traces.

@@ -32,8 +32,7 @@ Write
  J=\frac{4\pi^2}{\sqrt{\det A_1\det A_2}}.
 \]
 
-**Theorem.** For every fixed \(0<\eta<1/8\), in particular
-\(\eta=1/9\),
+**Theorem.** For every fixed \(0<\eta<1/5\),
 \[
  R^*(N)=JN\prod_p\beta_p^*(N)+O_{Q_1,Q_2,\eta}(N^{1-\eta}).
  \tag{2}
@@ -136,7 +135,7 @@ representations with both pairs primitive satisfies, for every fixed
 \(\epsilon>0\),
 \[
  R_D^*(N)=\frac{4\pi^2}{|D|}N\prod_p\beta_{D,p}^*(N)
-                       +O_{D,\epsilon}(N^{7/8+\epsilon}),  \tag{CG.3}
+                       +O_{D,\epsilon}(N^{4/5+\epsilon}),  \tag{CG.3}
 \]
 and \(R_D^*(N)\gg_D N\) for every sufficiently large
 \(N\in\mathcal A_D\). In particular, for every fixed \(\epsilon>0\)
@@ -150,7 +149,7 @@ integral binary forms \(Q_1,Q_2,Q'_1,Q'_2\), with \(Q_i\) and \(Q'_i\)
 in the same genus for \(i=1,2\). Then
 \[
  R_{Q_1,Q_2}^*(N)-R_{Q'_1,Q'_2}^*(N)
-                    =O_{\mathbf Q,\epsilon}(N^{7/8+\epsilon}). \tag{CG.4}
+                    =O_{\mathbf Q,\epsilon}(N^{4/5+\epsilon}). \tag{CG.4}
 \]
 Their local admissible target sets are identical, and their primitive
 value sumsets differ by at most finitely many integers. For any fixed
@@ -168,7 +167,7 @@ of form classes in those genera.
 Both are primitive positive integral forms, and their Gram determinant
 is \(|D|\). Primitivity of the element is exactly primitivity of
 its two coordinates; a change of integral basis preserves it.
-The theorem (2), with its Waibel error proved below, gives (CG.3).
+The theorem (2) gives (CG.3).
 The local criterion (4) gives (CG.2) and exact nonrepresentation
 outside \(\mathcal A_D\). For the self-sum all good-prime target
 ratios in (20b) exceed one, while admissible bad-prime densities have
@@ -191,18 +190,11 @@ classes in each fixed positive-definite genus, so taking the maximum
 of their finitely many thresholds proves the last assertion.
 \(\square\)
 
-There is also a direct proof of (CG.4) before singular-series
-completion. For every Möbius divisor pair \(d,e\), the scaled
-quaternary forms \(d^2Q_1\oplus e^2Q_2\) and
-\(d^2Q'_1\oplus e^2Q'_2\) remain locally isometric, so their genus
-coefficients cancel exactly. Truncate the two Möbius sums at
-\(d,e\le H\). The large-gcd tails cost \(O(N^{1+\epsilon}/H)\),
-the removed zero blocks \(O(H^2N^\epsilon)\), and the total cusp
-difference costs
-\(O(N^{1/2+\epsilon}H^{3+\epsilon}
-      +N^{3/4+\epsilon}H^{1+\epsilon})\).
-Taking \(H=N^{1/8}\) proves (CG.4) directly. Thus genus invariance
-does not require a separate class-group equidistribution estimate.
+For every Möbius divisor pair \(d,e\), the scaled forms
+\(d^2Q_1\oplus e^2Q_2\) and \(d^2Q'_1\oplus e^2Q'_2\)
+are also locally isometric. Their genus coefficients cancel term by
+term, so the argument below gives (CG.4) directly from the truncated
+cusp difference and the two representation tails.
 
 This proves that finer ideal-class obstructions within a genus do
 not persist in these additive existence problems, and do not change
@@ -1240,7 +1232,100 @@ The alternative \(\sqrt L\) factor follows from the separately
 cited Schulze-Pillot--Yenirce all-index estimate, with its norm
 converted to this unnormalized convention.
 
-### Applying the bound to the Möbius family
+### A coefficient bound from the first-coefficient functional
+
+For every even Dirichlet character \(\chi\) modulo \(L\), every
+\(C\in S_2(\Gamma_0(L),\chi)\), and every \(n\ge1\),
+\[
+ |a_C(n)|\ll_\epsilon \|C\|_L n^{1/2}(nL)^\epsilon,
+ \tag{P.1}
+\]
+where \(\|\cdot\|_L\) is the unnormalized Petersson norm. The bound is
+effective and applies at indices divisible by level primes. The proof
+uses the local oldform basis of Schulze-Pillot--Yenirce and keeps the
+sum of squared first coefficients of the newforms at each level.
+
+At a level \(M\mid L\) to which \(\chi\) descends, write \(\chi_M\)
+for the corresponding character modulo \(M\). Let \(f\) range over
+the distinct newforms normalized by \(a_f(1)=1\). Their classical
+coefficient bounds are
+\[
+ |a_f(p)|\le
+ \begin{cases}2\sqrt p,&p\nmid M,\\ \sqrt p,&p\mid M,\end{cases}
+ \qquad |a_f(n)|\le \tau(n)\sqrt n .
+\]
+The good-prime bound is the arbitrary-level holomorphic
+Ramanujan–Petersson theorem, formalized with nebentypus in
+[Axiom's challenge statement](https://github.com/AxiomMath/RamanujanPetersson/blob/dd91d581966c5c49e9b1221afe2530e326718dba/Challenge/Basic.lean#L71-L78).
+At a good prime, the normalized quadratic Euler roots both have
+modulus one. Equivalently, one can combine the prime coefficient
+bound with the usual Hecke adjunction relation
+\(\overline{a_f(p)}=\overline{\chi_M(p)}a_f(p)\), which makes
+\(a_f(p)/\sqrt{\chi_M(p)}\) real. The prime-power recursion then
+bounds the normalized coefficient by \(j+1\) at \(p^j\).
+At a bad prime the local newform theory gives
+\(a_f(p^j)=a_f(p)^j\) and the displayed one-root bound. The Hecke
+relations and multiplicativity give the all-index bound. The two
+prime-size bounds and the all-index bound are used in
+the proof of Theorem 11 of the
+[retained Schulze-Pillot--Yenirce edition](sources/schulze-pillot-yenirce-1602.01803v6.pdf),
+PDF pp. 10–11. The bad-prime bound and the oldform formulas are
+separate inputs from the cited formal theorem.
+
+Put \(b=L/M\) and \(V_d f(z)=d f(dz)\) in weight two. By Theorem 8
+and the tensor product following Lemma 7 in that edition, the oldclass
+of \(f\) has an orthonormal basis at level \(L\) whose elements have the
+form
+\[
+ h=\|f\|_L^{-1}\sum_{d\mid b} c_d V_d f,
+ \qquad \sum_{d\mid b}|c_d|\le K^{\omega(b)}
+ \tag{P.2}
+\]
+for an absolute \(K\). To see the bound, the local basis at \(p^r\Vert b\)
+is triangular in \(V_{p^j}\), with at most three terms in each vector.
+In the notation of (3.1)–(3.2) the lower-shift coefficients, expressed
+in the scaled \(V_d\) convention here, have absolute values at most
+\(2/\sqrt p\) and \(1/p\). The squared norms before unit normalization
+are at least \(1-1/p\) for \(p\mid M\) and
+\((1-1/p^2)(1-4p/(p+1)^2)\) for \(p\nmid M\), the latter at least
+\(1/12\) even at \(p=2\). The normalized Petersson product in the
+source differs from the unnormalized product by division by the
+level index in \(\mathrm{SL}_2(\mathbb Z)\). Converting both the unit
+vectors and the base vector at level \(L\) gives precisely
+\(\|f\|_L^{-1}\) in (P.2). Distinct newforms have orthogonal oldclasses.
+
+Now \(|a_{V_d f}(n)|\le \sqrt d\,\tau(n)\sqrt n\), with zero
+coefficient if \(d\nmid n\). The oldclass has \(\tau(b)\) basis
+vectors, and
+\[
+ \|f\|_L^2=[\Gamma_0(M):\Gamma_0(L)]\|f\|_M^2
+ \ge b\,\|f\|_M^2.
+\]
+The inequality follows from the index formula since \(M\mid L\).
+Summing (P.2) in the oldclass therefore gives
+\[
+ \sum_{h\text{ in the oldclass of }f}|a_h(n)|^2
+ \ll_\epsilon (nL)^\epsilon n\,\|f\|_M^{-2}.
+\]
+At level \(M\), the open strip \(|x|<1/2,\ y>1\) embeds in
+\(\Gamma_0(M)\backslash\mathbb H\). A matrix with lower-left entry
+nonzero maps points of height greater than one to height less than
+one, and the other matrices act by integral translations. Its
+Petersson measure for weight two is \(dx\,dy\). Integrating the
+Fourier expansion in \(x\) gives
+\[
+ \|F\|_M^2\ge \frac{e^{-4\pi}}{4\pi}|a_F(1)|^2
+ \qquad(F\in S_2(\Gamma_0(M),\chi_M)).
+\]
+Thus the squared norm of the first-coefficient functional is at
+most \(4\pi e^{4\pi}\). Applying this to the orthonormal newforms
+\(f/\|f\|_M\) shows that \(\sum_f\|f\|_M^{-2}\le4\pi e^{4\pi}\).
+The number of possible \(M\) is at most \(\tau(L)\). The bound on
+the sum of squared \(n\)-th coefficients of the full orthonormal
+basis and Cauchy–Schwarz give (P.1), with the divisor losses absorbed
+by choosing their epsilon smaller.
+
+### Applying the norm bound to the Möbius family
 
 Only squarefree \(d,e\) occur. Put \(g=(d,e)\),
 \(u=d/g\), \(v=e/g\), \(t=uv\), and \(n=N/g^2\), discarding
@@ -1260,61 +1345,98 @@ character is the one determined by \(\Delta_0\), independent of
 \(d,e\). Hence the character-dependent constant above depends only
 on the original fixed binary pair.
 
-Waibel's estimate, using the second entry of that minimum, therefore
-gives
+The uniform norm bound gives \(\|\theta_A-\theta_{\mathrm{gen} A}\|_L
+\ll_{Q_1,Q_2,\epsilon}t^{1/2+\epsilon}\). By (P.1), this gives the
+per-pair bound
+\[
+ |c_{d,e}(N)|\ll_{Q_1,Q_2,\epsilon} (nt)^\epsilon n^{1/2} t^{1/2}.
+ \tag{P.3}
+\]
+
+### Product cutoff in the Möbius sums
+
+For any \(Z\ge1\), truncate (10) at \(de\le Z\). To bound the
+discarded terms absolutely, fix \(g^2\mid N\) and use the coprime
+\(u,v\) and the target \(n\) above. Each counted representation
+yields positive integers \(a=Q_1(z),\ b=Q_2(w)\) with
+\(u^2a+v^2b=n\). Each pair \((a,b)\) has at most \(O(n^\epsilon)\)
+representations by (11). In a dyadic box \(U\le u<2U\),
+\(V\le v<2V\), the congruence \(u^2a\equiv n\pmod{v^2}\)
+puts \(a\le n/u^2\) in one progression. Summing over the box
+therefore costs \(O(n^\epsilon(UV+n/(UV)))\).
+
+There is a second bound \(O(n^{1+\epsilon}/\max(U,V))\). For
+\(U\ge V\), sum over \(u\) and \(1\le a<n/u^2\). A positive
+residual \(n-u^2a\) admits at most \(\tau(n-u^2a)\) choices of
+\(v\) with \(v^2\mid n-u^2a\), and then fixes \(b\). The other
+order follows by exchanging the two slots. If \(UV\le n^{2/3}\),
+use the first bound. If \(UV>n^{2/3}\), then
+\(\max(U,V)>n^{1/3}\), so the second bound suffices. In either
+case the box costs \(O(n^\epsilon(n/(UV)+n^{2/3}))\).
+An omitted pair can occur only in a box with \(4UV>Z/g^2\).
+There are \(O(\log^2(2N))\) boxes and at most \(\tau(N)\) choices
+of \(g\). Because \(n/(UV)<4N/Z\) in those boxes, the omitted
+representation terms in (10) cost
+\[
+ O_{Q_1,Q_2,\epsilon}(N^\epsilon(N/Z+N^{2/3})). \tag{P.4}
+\]
+
+The genus terms outside \(de\le Z\) cost
+\(O_{\alpha,\epsilon}(N^{1+\epsilon}Z^{-\alpha})\) by (19) for
+every \(\alpha<1\). Replacing \(r'_{d,e}\) by the full theta
+coefficient costs \(O(N^\epsilon Z\log(2Z))\) by (11) and the
+number of pairs \(de\le Z\). For fixed \(g\), an index
+\(t=uv\le Z/g^2\) comes from at most \(\tau(t)\) pairs. Summing
+(P.3) up to \(Z/g^2\) thus costs
+\(O_\epsilon(N^{1/2+\epsilon}Z^{3/2+\epsilon}g^{-4})\).
+The sum over \(g\) converges. Taking \(Z=N^{1/5}\) balances
+\(N/Z\) and \(N^{1/2}Z^{3/2}\), and taking \(\alpha\) sufficiently
+close to one for any prescribed \(\epsilon\) gives
+\[
+ R^*(N)=JN\prod_p\beta_p^*(N)
+       +O_{Q_1,Q_2,\epsilon}(N^{4/5+\epsilon}). \tag{P.5}
+\]
+Equations (3) and (P.5) give eventual existence with the same local
+criterion. The estimate concerns coordinates and gives no numerical
+onset or complete finite exception list.
+
+### Alternative bound from the all-index estimate
+
+Using the second entry of Waibel's minimum directly gives
 \[
  |c_{d,e}(N)|\ll_{Q_1,Q_2,\epsilon}N^\epsilon(de)^\epsilon
  \left\{N^{1/2}(de)^{1/2}
    +N^{3/4}(de)^{-1/2}(N,L_0(de)^2)^{1/4}\right\}.
 \]
 The discarded powers of \(g\) are \(g^{-2}\) and \(g^{-1/2}\), so both are favorable.
-The target gcd can be averaged, rather than maximized. For squarefree
-\(d\), set \(G_N(d)=(N,d^2)^{1/4}\). Expanding its prime factors gives
+The target gcd can be averaged. For squarefree \(t\), put
+\(G_n(t)=(n,t^2)^{1/4}\). Expanding its prime factors gives
 \[
- \sum_{\substack{d\le D\\d\ {\rm squarefree}}}
-       d^{-1/2}G_N(d)
- \le 2D^{1/2}
-       \prod_{p\mid N}\left(1+
-           \frac{p^{\min(v_p(N),2)/4}-1}{p}\right)
- \ll_\epsilon D^{1/2}N^\epsilon.
+ \sum_{\substack{t\le Y\\t\ {\rm squarefree}}}
+       t^{-1/2}G_n(t)
+ \le 2Y^{1/2}
+       \prod_{p\mid n}\left(1+
+           \frac{p^{\min(v_p(n),2)/4}-1}{p}\right)
+ \ll_\epsilon Y^{1/2}n^\epsilon.
 \]
 The expansion uses
-\(\sum_{d\le D,\ k\mid d}d^{-1/2}\le2D^{1/2}/k\);
-the last target-prime product is \(N^{o(1)}\).
-Also
-\[
- (N,L_0(de)^2)^{1/4}
- \le L_0^{1/4}(N,(de)^2)^{1/4}
- \le L_0^{1/4}G_N(d)G_N(e),
-\]
-including common primes.
-Consequently the total truncated cusp error is
-\[
- O_{Q_1,Q_2,\epsilon}
-       (N^{1/2+\epsilon}D^{3+\epsilon}
-          +N^{3/4+\epsilon}D^{1+\epsilon}).
-\]
-With the unchanged Möbius tail, zero blocks, and genus completion,
-the full budget is
-\[
- O_{Q_1,Q_2,\alpha,\epsilon}\left(
- N^{1+\epsilon}D^{-1}
- +N^{1/2+\epsilon}D^{3+\epsilon}
- +N^{3/4+\epsilon}D^{1+\epsilon}
- +D^2N^\epsilon+N^{1+\epsilon}D^{-\alpha}\right).
-\]
-Take \(D=N^{1/8}\) and \(\alpha<1\) arbitrarily close to 1.
-After allocating arbitrarily small epsilon losses, this proves
-\[
- R^*(N)=JN\prod_p\beta_p^*(N)
-       +O_{Q_1,Q_2,\epsilon}(N^{7/8+\epsilon}),
-\]
-equivalently every fixed \(\eta<1/8\). For an explicit
-\(\eta=1/9\), take \(\alpha=15/16\) and choose all combined epsilon
-losses below \(1/1000\). The largest pre-loss exponent is
-\(1-15/128<8/9-1/1000\). The literal endpoint
-\(O(N^{7/8})\) is not asserted.
-Equations (3) and (2) prove eventual existence.
+\(\sum_{t\le Y,\ k\mid t}t^{-1/2}\le2Y^{1/2}/k\).
+The last target-prime product is \(n^{o(1)}\).
+At fixed \(g\), use the norm and level comparisons at the reduced
+index \(n\) and put \(Y=Z/g^2\). The resulting cusp bound consists of
+the term in (P.3) and a term bounded by
+\((nt)^\epsilon n^{3/4}t^{-1/2}G_n(t)\) times a fixed-form constant.
+The factor \(\tau(t)\) for the coprime pairs is absorbed in epsilon.
+Summing the latter term first over \(t\) and then over \(g\) costs
+\(O_\epsilon(N^{3/4+\epsilon}Z^{1/2+\epsilon})\), since
+\(n^{3/4}Y^{1/2}=N^{3/4}Z^{1/2}g^{-5/2}\).
+Together with (P.4), this gives \(O_\epsilon(N^{5/6+\epsilon})\)
+using \(Z=N^{1/6}\), with the same treatment of the genus and zero
+terms. The earlier square cutoff \(d,e\le D\) gives a cusp budget
+\(O_\epsilon(N^{1/2+\epsilon}D^{3+\epsilon}
++N^{3/4+\epsilon}D^{1+\epsilon})\) by the same weight average in
+each divisor and leads to \(O_\epsilon(N^{7/8+\epsilon})\) at
+\(D=N^{1/8}\).
 
 The same proof extends to any two fixed positive-definite integral
 binary forms with fixed coefficient contents \(c_1,c_2\).
@@ -2402,7 +2524,7 @@ internal mathematical audit, not external human review.
 
 This gives a second proof of the full coordinate asymptotic with a
 small positive power saving. It does not recover the stronger
-\(7/8+\epsilon\) error above. The input is the analytic estimates
+\(4/5+\epsilon\) error above. The input is the analytic estimates
 and displayed proofs in R.C.Baker, The values of a quadratic form
 at square-free points, Acta Arith.124(2006),101--137:
 [retained primary edition](sources/baker-squarefree-points-2006.pdf).
@@ -2750,6 +2872,6 @@ a separate bibliographic question.
 In particular, an unspecified-power-saving general two-block
 theorem, qualitative class-obstruction disappearance and genus
 invariance alone do not support a strong claim of a new analytic
-breakthrough. The sharper \(7/8+\epsilon\) error, explicit local
+breakthrough. The sharper \(4/5+\epsilon\) error, explicit local
 classification and exact exception theorems must be evaluated
 on their own statements and arithmetic content.

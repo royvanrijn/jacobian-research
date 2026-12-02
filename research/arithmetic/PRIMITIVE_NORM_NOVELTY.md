@@ -39,7 +39,7 @@ uniformly through the positive targets. The existence consequence
 must cover every sufficiently large separately primitive locally
 admissible target, including arbitrary permitted target valuations.
 
-The precise \(7/8+\epsilon\) exponent, the printed finite admissibility
+The precise power-saving exponent, the printed finite admissibility
 modulus and the genus-invariant corollary are assessed separately.
 An older theorem can precede the central result without printing
 those particular consequences. A general relative asymptotic, even
@@ -248,7 +248,7 @@ short proof adaptation, not an immediate application of Baker's
 printed Theorem 1 and not a claim that he printed the two-block
 statement. Under the review's standard, it substantially weakens
 a standalone novelty claim for generality and separate
-primitiveness alone. The sharper \(7/8+\epsilon\) bound, explicit
+primitiveness alone. The sharper \(4/5+\epsilon\) bound, explicit
 local arithmetic and exact exceptions require their own comparisons.
 
 ### Search coverage, access limitations and verdict
@@ -305,7 +305,7 @@ classical deduction already found.
 | Möbius truncation, large-factor tail and singular-series completion | Brüdern--Fouvry 1994 Theorem 3; Brüdern 2014 Theorem 2 and Lemmas 2,4,5 | Classical architecture; the full Gaussian two-block power-saving asymptotic is already a short deduction. |
 | Arbitrary fixed binary pair, each block primitive, every locally admissible target | Short first-power adaptation of Baker 2006, Sections 4 and 6, plus elementary two-block tails and local completion | The central power-saving theorem is a classical deduction; no standalone novelty claim for this scope alone. |
 | All imaginary quadratic orders and invariance within fixed genera | The preceding arbitrary-binary-pair theorem and integral local isometries | Explicit class-group consequence, with no class-number restriction; an immediate corollary, not a new analytic input. |
-| Power saving | Waibel 2021 v2, published 2022, is stronger than the previously used Rouse bound | Now improved to \(O_\epsilon(N^{7/8+\epsilon})\), by specialization and target-gcd averaging. |
+| Power saving | Waibel 2021 v2, Theorem 1 and Lemma 15. Schulze-Pillot–Yenirce v6, Theorem 8 and proof of Theorem 11 | \(O_\epsilon(N^{4/5+\epsilon})\) follows by summing first-coefficient weights and truncating by the product of the two Möbius divisors. Historical priority remains undetermined. |
 | Linear same-field coordinate lower bound and mixed-field envelope | Exact local factors plus fixed-character Mertens | Immediate consequences once the asymptotic is proved. |
 | Distinct-value lower and upper bounds | Corrected Henriot 2014 plus Hölder | Now \(N/\log^{\log4+\epsilon}N\) below and \(N J_{12}(N)/\log N\) above; classical inputs, new application here. |
 | Fixed macroscopic balance | Harmonic theta theory plus the positive sieve tail | Classical equidistribution deduction; no shrinking-window theorem. |
@@ -329,7 +329,7 @@ GenusInvariantConvolution is a further immediate consequence. Replacing
 either binary form by an integral form in the same genus leaves
 every pair-primitive local density unchanged, hence leaves the full
 leading coordinate convolution unchanged. The difference is
-\(O_\epsilon(N^{7/8+\epsilon})\), and the two value sumsets differ
+\(O_\epsilon(N^{4/5+\epsilon})\), and the two value sumsets differ
 by finitely many targets. This identifies what disappears: finer
 class obstructions within fixed genera. Local genus restrictions
 remain.
@@ -355,21 +355,28 @@ For the primitive scaled family \(u^2Q_1\oplus v^2Q_2\),
 \]
 The last comparison uses the good-prime Jordan exponents
 \(0,0,2,2\); the finitely many bad-prime patterns are bounded uniformly.
-The all-index estimate retains a target gcd. Averaging that gcd over
-the squarefree Möbius divisors gives a truncated cusp error
-\[
- O_\epsilon(N^{1/2+\epsilon}D^{3+\epsilon}
-                   +N^{3/4+\epsilon}D^{1+\epsilon}).
-\]
-Together with the existing elementary tails, \(D=N^{1/8}\) proves
-\[
- R^*(N)=JN\prod_p\beta_p^*(N)+O_\epsilon(N^{7/8+\epsilon}).
-\]
-Every fixed \(\eta<1/8\), in particular \(\eta=1/9\), is therefore
-proved with the same local criterion. This is an application of an
-existing analytic result and an elementary averaging step, not an
-improvement to Waibel's theorem. Waibel's equations (1)--(2) also
-independently confirm the real factor \(4\pi^2/\sqrt{\det A}\).
+The product cutoff \(de\le Z\) bounds the representation tail by
+\(O_\epsilon(N^\epsilon(N/Z+N^{2/3}))\). With Waibel's all-index
+coefficient bound and squarefree target-gcd averaging, the cusp
+error is \(O_\epsilon(N^{1/2+\epsilon}Z^{3/2+\epsilon}
++N^{3/4+\epsilon}Z^{1/2+\epsilon})\). This gives
+\(O_\epsilon(N^{5/6+\epsilon})\) at \(Z=N^{1/6}\), improving the
+earlier \(O_\epsilon(N^{7/8+\epsilon})\) from separate cutoffs.
+
+Keeping Waibel's norm bound, the proof now uses the orthogonal
+oldform basis from Schulze-Pillot–Yenirce's Theorem 8, after
+conversion to the unnormalized Petersson norm. The authors use
+Ramanujan–Petersson and bad-prime newform bounds in the proof of
+Theorem 11. Summing the first-coefficient weights at each base
+level by a cusp-strip estimate removes the quarter-power index
+and target-gcd term. The new total cusp error is
+\(O_\epsilon(N^{1/2+\epsilon}Z^{3/2+\epsilon})\), and
+\(Z=N^{1/5}\) proves \(O_\epsilon(N^{4/5+\epsilon})\) in the
+coordinate asymptotic. The earlier literature survey establishes
+classical antecedents for the asymptotic with some power saving.
+Priority for the new error bound needs a separate comparison.
+Waibel's equations (1)–(2) confirm the real factor
+\(4\pi^2/\sqrt{\det A}\).
 
 Henriot's **New Theorem 5**, printed p.377 of the
 [2014 erratum](https://doi.org/10.1017/S0305004114000280), gives

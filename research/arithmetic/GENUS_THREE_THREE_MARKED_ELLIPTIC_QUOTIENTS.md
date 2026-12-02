@@ -546,3 +546,118 @@ This is not an independent replay or a computation of the full Sha group.
 The [marked-norm deformation calculation](GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md)
 uses the same three cubic norm certificates and records the still-open
 geometrically simple, infinite-family, virtual-unit and large-Sha targets.
+
+## Frobenius powers and the three-primary groups at 17
+
+For a smooth genus-\(g\) curve \(C/\mathbb F_q\), let
+\(P(T)=\det(T-F\mid T_\ell\operatorname{Jac}(C)\otimes\mathbb Q_\ell)\).
+The extension count \(q^j+1-\#C(\mathbb F_{q^j})\) is the
+\(j\)-th power sum of the \(2g\) Frobenius roots. Newton's identities
+give the first \(g\) coefficients after the leading coefficient from
+the first \(g\) counts. The pairing \(\alpha\leftrightarrow q/\alpha\)
+determines the others. In particular \(\#J(\mathbb F_q)=P(1)\) and
+\(\#J(\mathbb F_{q^2})=P(1)P(-1)\). These are the standard
+zeta-function identities. An integral hypothesis gives additional
+information about the group structure over higher extensions.
+
+**Proposition HG16.** Let \(A/\mathbb F_q\) be a principally polarized
+abelian variety of dimension \(g\), and let \(\ell\) be an odd prime
+with \(\ell\nmid q\) and \(q\equiv-1\bmod\ell\). Suppose
+\(\dim_{\mathbb F_\ell}A(\mathbb F_q)[\ell]\ge g\). There are two
+\(g\)-tuples of positive integers \(e_i^+, e_i^-\) such that, for every
+\(n\ge1\),
+\[
+ A(\mathbb F_{q^n})[\ell^\infty]\ \simeq\
+ \bigoplus_{i=1}^{g}\mathbb Z/\ell^{e_i^++v_\ell(n)}\mathbb Z
+ \ \oplus\
+ \begin{cases}
+ 0,&n\text{ odd},\\
+ \displaystyle\bigoplus_{i=1}^{g}
+       \mathbb Z/\ell^{e_i^-+v_\ell(n)}\mathbb Z,&n\text{ even}.
+ \end{cases}
+ \tag{HG16}
+\]
+Their sums are \(v_\ell(P(1))\) and \(v_\ell(P(-1))\), respectively.
+If both valuations equal \(g\), all the exponents \(e_i^\pm\) equal
+one. The same sums can be obtained from the two group orders over
+\(\mathbb F_q\) and \(\mathbb F_{q^2}\).
+
+To prove this, the rational \(\ell\)-torsion is isotropic for the
+perfect Weil pairing. Indeed \(F\) fixes its vectors and multiplies
+the pairing by \(q=-1\) in additive coordinates on \(\mu_\ell\).
+Thus the rational subspace has dimension exactly \(g\) and is
+Lagrangian. Pairing with it identifies the quotient with its dual
+on which \(F\) acts as \(-1\). These distinct scalars give the
+decomposition into the \(+1\) and \(-1\) eigenspaces modulo \(\ell\).
+Over \(\mathbb Z_\ell\) the two coprime factors of the characteristic
+polynomial modulo \(\ell\) lift by Hensel's lemma to coprime monic
+factors. Bézout and Cayley–Hamilton split \(T_\ell A\) into the
+corresponding rank-\(g\) summands \(T_+\) and \(T_-\), with
+\(F|_{T_\pm}\equiv\pm I\bmod\ell\). Define \(e_i^+\) as the
+valuations of the Smith factors of \(F-I\) on \(T_+\) and \(e_i^-\)
+as those of \(-F-I\) on \(T_-\). These maps are nonsingular over
+\(\mathbb Q_\ell\) by the Weil absolute values \(q^{1/2}>1\).
+The complementary factors at \(+1\) and \(-1\) are units, giving
+the determinant valuation assertions.
+
+For any endomorphism \(B\equiv I\bmod\ell\) on a free
+\(\mathbb Z_\ell\)-module, the factor multiplying \(B-I\) in
+\(B^m-I\) is a unit if \(\ell\nmid m\), since it reduces to \(mI\).
+For \(m=\ell\) this factor is \(\ell\) times a unit. To see the
+latter, put \(D=B-I\) and divide the binomial polynomial
+\(\sum_{j=1}^{\ell}\binom{\ell}{j}D^{j-1}\) by \(\ell\).
+The intermediate terms are divisible by \(\ell\) and the last
+term is divisible by \(\ell^{\ell-2}\), so the quotient is
+congruent to \(I\) modulo \(\ell\). Iteration shows that each
+Smith valuation for \(B^n-I\) increases by exactly \(v_\ell(n)\).
+Apply this on \(T_+\) to \(F\) and on \(T_-\) to \(-F\) for even
+\(n\). For odd \(n\), \(F^n-I\) is invertible on \(T_-\).
+The \(\ell\)-primary rational group is the kernel on
+\(T_\ell A\otimes\mathbb Q_\ell/\mathbb Z_\ell\), equivalently the
+cokernel on \(T_\ell A\), since the map over \(\mathbb Q_\ell\) is
+invertible. This proves (HG16).
+[Rybakov, §2, Frobenius cokernels](https://arxiv.org/abs/0903.0106v4).
+
+**Application to HG1.** At \(p=17\) the hyperelliptic octic \(F(t)\)
+in (1) is squarefree. The successive degrees in the Euclidean
+algorithm for \(F,F'\) over \(\mathbb F_{17}\) are
+\(8,7,6,5,4,3,2,1,0\). The elliptic models (2) also have good
+reduction there, with cubic discriminants \(2,13,16\bmod17\),
+respectively. The isogeny in HG1, induced by the three degree-eight
+maps, preserves the Frobenius polynomial. Prime-to-17 reduction preserves the three independent
+rational three-torsion points.
+
+For exact counts, reduce \(h_i\) to \(10,12,13\), respectively.
+In the following table the second column lists \(x\) for which
+\(x^3+(h_i x+h_i+1)^2\) is a nonzero square, and the third lists
+its zeros. Each nonzero square contributes two points and each
+zero one point. There is one point at infinity.
+
+| \(h_i\bmod17\) | Nonzero-square arguments | Zero arguments | \(\#E_i(\mathbb F_{17})\) | Trace |
+|---:|---|---|---:|---:|
+| 10 | \(0,3,4,5,6,7,8,9,11,12\) | \(1,2,16\) | 24 | \(-6\) |
+| 12 | \(0,9,11,14\) | \(2,8,16\) | 12 | \(6\) |
+| 13 | \(0,1,5,11\) | \(4,15,16\) | 12 | \(6\) |
+
+Consequently \(P(T)=(T^2+6T+17)(T^2-6T+17)^2\),
+\(P(1)=24\cdot12^2=3456\), and \(P(-1)=12\cdot24^2=6912\).
+As an exact count check, evaluating the octic directly over the base
+field and its extensions defined by \(u^2-3\) and \(u^3+3u+1\)
+gives \(12,284,5004\) curve points, respectively. Both displayed
+determinants have three-adic valuation three. For every odd \(n\), the
+three-primary group of the HG1 reduction over \(\mathbb F_{17^n}\)
+is \((\mathbb Z/3^{1+v_3(n)}\mathbb Z)^3\). For every even \(n\)
+it is \((\mathbb Z/3^{1+v_3(n)}\mathbb Z)^6\). In particular the
+least extension degree making all of \(J[3^a]\) rational is
+\(2\cdot3^{a-1}\) for each \(a\ge1\).
+
+The group formula uses the rational torsion directions in addition
+to the counts. The earlier order calculation at 17 gives the
+three-adic order at degree one. The second determinant and the
+integral splitting give the full three-primary structure over
+every extension. For a prospective simple genus-three example,
+a good prime with a three-adic order of exactly three still
+certifies that a known rank-three rational subgroup is the full
+three-primary torsion. Geometric simplicity and other torsion
+primes require separate tests.
+[Müller–Reitsma, §1.1 and Theorem 1.1](sources/muller-reitsma-genus-three-torsion-2211.03372v4.pdf).
