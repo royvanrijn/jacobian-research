@@ -1925,3 +1925,130 @@ the relaxation and do not change the directed frontier.
 The replay uses Clarabel 0.11.1 and the existing signed-grid inputs.
 [Winner pilot](three_cell_signed_contact_winner_transport.py) ·
 [Retained matched numerical outcomes](three_cell_signed_contact_winner_transport_experiment.json)
+
+## Directed refinement using the actual quadratic head
+
+Put \(C(r)=3(S_r(T)-1/3)-rS'_r(T)\). The right-contact
+slope and value inequality above is equivalent to
+\(2W_1+rW_2\ge C(r)/r\).
+The checker encloses \(rC'(r)-C(r)\) strictly below zero
+throughout \([749/1000,751/1000]\), using the existing
+directed simplex value and derivative formulas.
+Since \(W_2\ge0\), every contact in that band satisfies
+\[
+  2uW_1+u^2W_2\ge C(u),\qquad u=751/1000 .
+\]
+This test uses the first two weights of the actual head.
+After centroid and projected-moment contraction, the
+upper bound on each quadratic pair is obtained by
+maximizing \(2(u_j^2+u_jv_j+v_j^2)\) at the vertices of
+the rectangle intersected with the projected interval
+for \(u_j+v_j\). The cut needs a strict upper-versus-lower
+separation. Signed spatial witnesses can also be reused
+where the enclosing subbox verifies the same witness.
+
+The remainder of \(W_2\) beyond its tangent at the box
+center is maximized when each pair of deviations reaches
+its coordinate half-widths with the same sign. The maximum is
+\(2\sum_j(d_{u,j}^2+d_{u,j}d_{v,j}+d_{v,j}^2)\).
+Bisecting \(u_j\) reduces it by
+\(3d_{u,j}^2/2+d_{u,j}d_{v,j}\), and likewise for \(v_j\).
+The first weight has remainder
+\(3(d_a^2+2d_b^2+d_d^2)/2\).
+Weight the reductions by \(2u\) and \(u^2\) and split on
+the largest reduction. Interval propagation contracts
+each midpoint child only by necessary moment constraints.
+A node is closed only when its directed cut passes or
+both children close.
+
+For the ten selected parent boxes from the actual-rate
+winner pilot, at depth at most nine this split rule
+excludes \(559985/654848\) of their exact dyadic ambient
+volume. The relative-width control excludes
+\(558207/654848\). Both leave an unresolved part of each
+of these ten parents.
+
+A separate depth-three sweep starting from the 2,336
+surviving representatives of the original full-root
+band archive closes 87 entire representatives on
+\([749/1000,751/1000]\). Seventeen close without a split.
+The proof trees for the 87 have 235 slope–value and
+35 contraction terminal cuts. These parents have
+disjoint path lineages from the three previous
+signed-transfer interpolation exclusions. Including
+the one signed-transfer exclusion valid throughout
+the wider band leaves 2,248 representatives there.
+Including all three on the common narrower band
+\([7491/10000,7509/10000]\) leaves 2,246.
+
+Replay both proof receipts from the repository root.
+
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python \
+      research/plurality-stability/check_three_cell_signed_contact_exact_head.py --verify
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python \
+      research/plurality-stability/check_three_cell_signed_contact_exact_head.py \
+      --verify research/plurality-stability/three_cell_signed_contact_exact_head_frontier_delta.json
+
+[Directed exact-head checker](check_three_cell_signed_contact_exact_head.py) ·
+[Ten-parent comparison](three_cell_signed_contact_exact_head_verification.json) ·
+[Complete subtrees for the 87 exclusions](three_cell_signed_contact_exact_head_frontier_delta.json)
+
+## Shared lifted quadratic head pilot
+
+For the common nine head coordinates \(x\), all absolute,
+transfer and pairwise degree-one and degree-two energies
+are affine in \(x\) and \(X=xx^{\mathsf T}\).
+The shared relaxation uses the block constraint
+\[
+   \begin{pmatrix}1&x^{\mathsf T}\\x&X\end{pmatrix}\succeq 0
+\]
+and linearized products of valid box and geometric
+support inequalities. It uses the same lifted head for
+the ten spectral weights entering the signed cone.
+The strongest tested model also retains local covariance
+Gram constraints for each label and its complement.
+
+The exact convex hull of lifted heads over a box can
+still allow head weights above the squares of the
+represented mean coordinates. For a single quadratic
+pair with intervals \([\ell_u,h_u]\) and \([\ell_v,h_v]\),
+choose endpoint Bernoulli variables \(U,V\) with means
+\(u,v\) using a common uniform threshold. Their square
+expectations attain the diagonal secants. Their mixed
+expectation attains
+\[
+ \min\bigl(\ell_u v+h_v u-\ell_u h_v,\,
+ h_u v+\ell_v u-h_u\ell_v\bigr).
+\]
+Choose different pairs and centroid coordinates
+independently. The first- and second-degree absolute
+weight envelopes can be attained simultaneously this way.
+Thus a tighter geometric enclosure or restrictions on
+the representing head distribution can still matter
+when using a joint lift.
+
+In the matched numerical pilot the principal original
+box at \(r=0.75\) stays solver-feasible in all six variants.
+Its excess second weight falls from \(0.17491\) in the
+geometry SOCP to \(0.17223\) in the strongest lifted
+model. Two other original boxes and the near-simplex
+control also stay solver-feasible. The principal box
+stays feasible at both endpoints of the band.
+
+On the complete matched depth-four subdivision of the
+principal box, both variants first reject the same four
+empty supported-head subboxes. The geometry SOCP
+reports seven numerically infeasible, four feasible and
+one insufficient-progress result on the other twelve.
+The strongest joint lift reports eleven numerically
+infeasible and one insufficient-progress result.
+The comparison adds product and covariance rows as well
+as the shared semidefinite block. These solver outcomes
+do not modify either directed frontier.
+
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python \
+      research/plurality-stability/three_cell_signed_contact_shared_head.py \
+      --output /tmp/three_cell_signed_contact_shared_head.json
+
+[Shared-head numerical model](three_cell_signed_contact_shared_head.py) ·
+[Matched numerical receipt](three_cell_signed_contact_shared_head_experiment.json)

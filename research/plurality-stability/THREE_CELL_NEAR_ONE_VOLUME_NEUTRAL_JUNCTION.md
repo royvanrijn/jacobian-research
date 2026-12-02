@@ -411,6 +411,10 @@ This allows the initial tripod to stay exterior-aligned when
 its price projection already matches.
 [The price estimate (EL12)](THREE_CELL_NEAR_ONE_EFFECTIVE_LOCALIZATION.md#quantitative-directional-cut-convergence-and-prices)
 
+[Distributed microscopic repairs](THREE_CELL_NEAR_ONE_DISTRIBUTED_REPAIR.md)
+give a quadratic correction cost while keeping the central pose fixed,
+under actual graph hypotheses on two longer arm patches.
+
 ## A unique nondegenerate tie from a volume-neutral fit
 
 Suppose \(A\) is an actual Gaussian maximizer, \(\delta\le10^{-6}\),

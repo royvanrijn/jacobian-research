@@ -249,8 +249,10 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Strict Gaussian comparison on every fixed noise-scale support ball | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE.md) |
 | Pinned Euclidean tripod defects satisfy explicit quadratic coercivity | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md) |
 | Neighboring Gaussian fibers give sharp-order polynomial pinned tripod coercivity | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md) |
+| Central Euclidean tripod coercivity modulo translations is independent of the exterior radius | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_POSE_RELATIVE_RIGIDITY.md) |
 | Relative annular pinning and Gaussian compact replacements have polynomial costs | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md) |
 | Gaussian compact replacement errors scale with changed area | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_VOLUME_NEUTRAL_JUNCTION.md) |
+| Distributed microscopic repairs preserve the central tripod pose and exact Gaussian masses | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_DISTRIBUTED_REPAIR.md) |
 | Tripod translation has an explicit local Gaussian mass inverse | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_VOLUME_NEUTRAL_JUNCTION.md) |
 | Volume-neutral tripod replacement gives a linear microscopic fit bound | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_VOLUME_NEUTRAL_JUNCTION.md) |
 | Exact local mass fitting can spoil a centered exterior fit even under balance | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_VOLUME_NEUTRAL_JUNCTION.md) |
@@ -590,6 +592,8 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Directed signed-transfer cones exclude four grouped frontier boxes | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Directed signed spatial witnesses refine an original-root correlation frontier | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Actual-rate transported winner constraints retain a shared pairwise spectrum | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
+| Exact quadratic head and directed branching close 87 representative boxes across the three-quarter band | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
+| A shared lifted head enforces common low-degree energies and retains box-mixture slack | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | A directed normal-strip price bound on the signed-regret scale | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Circular purity exclusion at right contacts through three quarters | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_TEST.md) |
 | Score reversal at four fifths for the fixed signed multiplier 1/3 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_TEST.md) |
