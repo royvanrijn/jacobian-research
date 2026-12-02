@@ -957,6 +957,10 @@ only on the constant. At a growing jump, this reformulation removes
 the higher Taylor coefficients for linear lookback with \(D\le r-s\).
 The unresolved step is to force the needed upper value using the
 actual attainable constants and slopes at unbounded precision.
+The [constant–derivative collision reduction](ERDOS_404_CONSTANT_DERIVATIVE_LIFT.md)
+fixes the derivative class in each of two families. It gives an
+aligned linear-width construction and a uniform subexponential
+collision bound. The sufficient exponential bound remains open.
 
 ## A long finite dyadic carry
 
