@@ -278,3 +278,8 @@ of the exact derivative class. Even with \(B=r-1\), this bound is
 Such truncated data force the surrogate ratio above the
 threshold in (1). An argument based only on these growing but
 truncated unit congruences cannot establish (1) for the true factorials.
+
+The [scalar Fourier construction](ERDOS_404_SCALAR_FOURIER_LIFT.md)
+uses actual boundary weights without fixing a derivative class.
+It gives complementary frequency tests and the exact transfer
+through the projected valuation filtration.

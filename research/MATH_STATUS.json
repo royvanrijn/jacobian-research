@@ -50692,6 +50692,12 @@
           "question": "Find a cutoff r0 such that the aligned constant–derivative construction (or its wide variant) has R_1^(-1)+R_2^(-1)>41^(r-6) for every r>=r0, and cover the finitely many remaining smaller jumps with local widths at most 41j. The proved uniform 2^(-c r/log r) decay leaves a logarithmic loss in the exponent."
         },
         {
+          "node": "GAP-FACT-ERDOS404-SCALAR-COMPLEMENTARY-HIGH-FREQUENCIES",
+          "kind": "mathematical",
+          "source": "factorial/ERDOS_404_SCALAR_FOURIER_LIFT.md",
+          "question": "Obtain a scalar complementary overlap below one uniformly over every actual boundary of jump size r, in the prescribed exponential windows with s=9, for all r above a fixed cutoff. Supply compatible covers for the finitely many remaining smaller sizes. A suitable carry-weighted bound could instead prove the anchored cancellation if the compatible carry supports are controlled at every boundary."
+        },
+        {
           "node": "GAP-SFC-HOMOGENEOUS-TRINOMIAL-HARMLESS-GCD",
           "kind": "mathematical",
           "source": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_SHORT_SPANS.md",
@@ -50965,7 +50971,8 @@
         "GAP-SFC-PRIMITIVE-MARKED-COMPOSITION-CONTACT",
         "GOAL-SFC-POLYNOMIAL-MONOMIAL-LINEAR-WINDOWS",
         "GAP-FACT-ERDOS404-CONSTANT-DERIVATIVE-EXPONENTIAL-COLLISIONS",
-        "GAP-FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-PHYSICAL-CONTACT"
+        "GAP-FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-PHYSICAL-CONTACT",
+        "GAP-FACT-ERDOS404-SCALAR-COMPLEMENTARY-HIGH-FREQUENCIES"
       ],
       "scope_note": " The dense univariate quadratic sharp-window problem is proved by the complete divided-power argument. Its earlier partial resonance frontier and exact equivalence also yield all remaining rational pair coprimality; full binary quadratic SFC and SFC(2) remain open. The new no-carry ordinary Newton-polygon/factor-degree proof removes the height guard and strengthens a necessary dense resonance criterion. Hurwitz integrality is not asserted, and the no-height packet alone supplies no universal Dense seed. Quadraticmomentnativepolygons now transfer atalloddprimeunitconstants, withfull equalityforpdividingmomentindex and a precise genericinitialblock. Bounded degree capacities give additional necessary resonance constraints; that native-polygon packet alone supplies no full quadratic Strong Factorial seed. The existing dense quadratic/residual-coprimality equivalence extends to restricted four-term binary and five-term ternary classes by a reversible linear-adjunction proof. All four restricted members are now proved via the complete Dense theorem; full binary/SFC2/SFC3 goals are not equivalent. The dense univariate quadratic support-three Strong Factorial window is proved by an independent divided-power Hensel factorization and different argument. Existing written equivalences propagate exactly the restricted assertions; full inhomogeneous binary quadratic, SFC(2) and SFC(3) goals remain open. Every nonzero one-variable polynomial of degree at most2 satisfies the actual-support Strong Factorial window. Independently proved sparse strata extend the existing Dense equivalence to this all-support assertion. Full binary quadratic SFC, SFC2 and SFC3 are not concluded. Additional exact binary quadratic sectors: even four-term phases on b=2a,b=2c,a=c; and every nonzero g(x+y) with deg g<=2, with actual support windows. These do not prove the full binary quadratic or SFC2/SFC3 goals. Symmetric bilinear four-support and full symmetric six-support binary quadratics have all-field Strong Factorial windows, with exact four-window transport to the five-term affine-face sector. General binary quadratic SFC/SFC2/SFC3 remain OPEN; no-cross symmetric five-support is a separate OPEN target. Local quadratic face-forcing branches v2z=-1 and>=1 are excluded. Exact exceptional quadratic-family pair-coprimeness is equivalent to the still-OPEN universalT3 gate; it conditionally suffices for the existing symmetric b0 five-window. Necessary prefix starts below46 are excluded without claiming universal closure. Full binary/SFC2/SFC3 remain OPEN. Exact q1/q2 exceptional pairs are coprime; actual symmetric five-moment prefix extends through2641. The remaining q>=5 pair criterion is a new OPEN member equivalent to oldR using proved finite context, retaining oldR/U and b0 only as conditional targets. No infinite/fullbinary/SFC2/SFC3 assertion is proved."
     },
@@ -314422,7 +314429,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_CONSTANT_DERIVATIVE_LIFT.md",
-            "sha256": "c306c6a876e4ca5c7460c95d7d1001743bca4593feb9487775de52dba191ca2b",
+            "sha256": "b1864932268093f39b2f226f587d774de9cb4898d503ec111abe1b38adb2af25",
             "locator": "Theorem (Two-family constant–derivative lift)."
           }
         ],
@@ -314443,7 +314450,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_CONSTANT_DERIVATIVE_LIFT.md",
-            "sha256": "c306c6a876e4ca5c7460c95d7d1001743bca4593feb9487775de52dba191ca2b",
+            "sha256": "b1864932268093f39b2f226f587d774de9cb4898d503ec111abe1b38adb2af25",
             "locator": "Proposition (Aligned prime-41 entropy surplus)."
           },
           {
@@ -314469,7 +314476,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_CONSTANT_DERIVATIVE_LIFT.md",
-            "sha256": "c306c6a876e4ca5c7460c95d7d1001743bca4593feb9487775de52dba191ca2b",
+            "sha256": "b1864932268093f39b2f226f587d774de9cb4898d503ec111abe1b38adb2af25",
             "locator": "Proposition (Subexponential relative collision bound)."
           }
         ],
@@ -314490,7 +314497,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_CONSTANT_DERIVATIVE_LIFT.md",
-            "sha256": "c306c6a876e4ca5c7460c95d7d1001743bca4593feb9487775de52dba191ca2b",
+            "sha256": "b1864932268093f39b2f226f587d774de9cb4898d503ec111abe1b38adb2af25",
             "locator": "Exact calibration of the proposed split"
           },
           {
@@ -314521,8 +314528,154 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_CONSTANT_DERIVATIVE_LIFT.md",
-            "sha256": "c306c6a876e4ca5c7460c95d7d1001743bca4593feb9487775de52dba191ca2b",
+            "sha256": "b1864932268093f39b2f226f587d774de9cb4898d503ec111abe1b38adb2af25",
             "locator": "Truncating the normalized constants loses the needed information"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-SCALAR-COMPLEMENTARY-FOURIER",
+        "title": "Derivative-free Fourier lifts by matching frequencies",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "With actual scalar weights and an independent lower cover, normalize alias energies separately for each family or after multiplying the two energies at each fine character. The summed nonprincipal square-root overlap below one gives full local coverage. The separate-family bound can also be weighted by the modulus of the Fourier transform of an incoming carry law in a single compatible low fibre.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_SCALAR_FOURIER_LIFT.md",
+            "sha256": "078c511ffb043e41dc3d72768a52edc63c882251bc6fcf56604b51e7dd68aa90",
+            "locator": "Theorem (Scalar complementary Fourier criteria)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-SCALAR-EXPONENTIAL-WINDOWS",
+        "title": "Exponential prime-41 local windows for scalar induction",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "At size r>=10 use width W_r=41^ceil(r/2). Under uniform covers of these prescribed widths at smaller sizes 10 through r-1, the known widths through nine and the smaller prescribed covers fit as nested or disjoint reservations. With the nine-digit terminal cover and ordinary anchors, reserve a full cover modulo 41^(D+9) while leaving more than 16W_r/41-O(1) free sites per family.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_SCALAR_FOURIER_LIFT.md",
+            "sha256": "078c511ffb043e41dc3d72768a52edc63c882251bc6fcf56604b51e7dd68aa90",
+            "locator": "Proposition (Exponential scalar window envelope)."
+          },
+          {
+            "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
+            "locator": "Theorem (Uniform nine-digit lift at prime 41)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-SCALAR-MIXED-TERMINAL-COLLISIONS",
+        "title": "Scalar and mixed collision bounds with exact valuation offsets",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "At upper conductor cutoff 41^k, matching-frequency cross mass equals a joint collision probability of the two differences subject to the separate lower congruences. A terminal piece V satisfying 3(V-1)!<41^(s+k) bounds the scalar collision ratio by 41^(J(V-1)+s)2^(-m_R) and the cumulative cross mass by 41^(k+2J(V-1)+2s)2^(-m_A-m_B). The aligned linear windows give subexponential scalar relative decay in k.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_SCALAR_FOURIER_LIFT.md",
+            "sha256": "078c511ffb043e41dc3d72768a52edc63c882251bc6fcf56604b51e7dd68aa90",
+            "locator": "Proposition (Scalar and mixed terminal collision bounds)."
+          },
+          {
+            "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
+            "sha256": "66c1f521509ae6f49b7d3e2c50194697d38cbb11829ca6da4de147027c451146",
+            "locator": "Proposition (Distinct upper residues from short factorial windows)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-SCALAR-LATTICE-TRANSFER",
+        "title": "Exact Fourier transfer along nested evaluated factorial ideals",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "Under convolution and passage to a smaller subgroup, multiply each old alias energy by the corresponding block energy, sum the lifts and normalize at the trivial exit. With D<=r the dual-number ideals evaluate to scalar factorial valuation ideals. The cyclic dual quotient of order 41^(2v) projects to the scalar quotient of order 41^v. The transfer retains fine-frequency correlations for both families.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_SCALAR_FOURIER_LIFT.md",
+            "sha256": "078c511ffb043e41dc3d72768a52edc63c882251bc6fcf56604b51e7dd68aa90",
+            "locator": "Proposition (Exact multiscale Fourier transfer)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-SCALAR-TERMINAL-RESONANCE",
+        "title": "Shared Fourier resonances in short terminal factorial windows",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "If both scalar free families are confined to width V<=(log p)r/(2 log r), the negative specialization forces at least floor(p^(r/4)) common nonprincipal upper frequencies with conditional Fourier moduli at least cos(3 pi p^(-r/4)) in every nonempty lower fibre, for sufficiently large r and fixed suffix s. The separate and combined unweighted tests cannot succeed on that short piece alone.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_SCALAR_FOURIER_LIFT.md",
+            "sha256": "078c511ffb043e41dc3d72768a52edc63c882251bc6fcf56604b51e7dd68aa90",
+            "locator": "Convolution through nested lattices"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "CERT-FACT-ERDOS404-SCALAR-FOURIER-PROJECTIONS",
+        "title": "Exact complementary spectra on wider factorial projections",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_computation",
+        "scope": "At every jump size 10 through 19 use width 369 through 738 and actual projected scalar weights. With L=41 and Q=41^3 the overlap bound is below 4e-11. In a thinned projection with L=41 and Q=41^4 the per-fibre upper supports have at most 16384 and 1681 residues and the bound is below 0.034 despite a separate Cauchy bound greater than 12. Terminal families have distinct lower sums at s=6 and a two-shell bound below 0.352 at the actual cutoff with s=0. The earlier wide joint diagonal tests are inconclusive at all ten sizes.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_SCALAR_FOURIER_LIFT.md",
+            "sha256": "078c511ffb043e41dc3d72768a52edc63c882251bc6fcf56604b51e7dd68aa90",
+            "locator": "Wider finite calibration"
+          },
+          {
+            "path": "factorial/verify_erdos404_scalar_spectrum.py",
+            "sha256": "e60c275bab86ac08181cdff1e3de6afc97b4154d27085bfc0da320bf2f2774e0",
+            "locator": "overlap_bound and main"
+          },
+          {
+            "path": "factorial/verify_erdos404_collision_window.py",
+            "sha256": "cdd1c4d410719846fa3b9e16fdec7a322ec26988a5c268fad0a42f691e36e797",
+            "locator": "build_window, factorial_jets and diagonal_bound"
           }
         ],
         "independent_replay": false,
@@ -314627,11 +314780,16 @@
           },
           {
             "path": "factorial/ERDOS_404_CONSTANT_DERIVATIVE_LIFT.md",
-            "sha256": "c306c6a876e4ca5c7460c95d7d1001743bca4593feb9487775de52dba191ca2b",
+            "sha256": "b1864932268093f39b2f226f587d774de9cb4898d503ec111abe1b38adb2af25",
             "locator": "Theorem (Two-family constant–derivative lift)."
+          },
+          {
+            "path": "factorial/ERDOS_404_SCALAR_FOURIER_LIFT.md",
+            "sha256": "078c511ffb043e41dc3d72768a52edc63c882251bc6fcf56604b51e7dd68aa90",
+            "locator": "Theorem (Scalar complementary Fourier criteria)."
           }
         ],
-        "next_action": "Prove upper overlap in a common low fibre. The constant–derivative formulation gives an exact Fourier inequality and variable-width entropy surplus. The short-terminal argument gives subexponential relative decay and the required exponential scale remains open."
+        "next_action": "Prove upper overlap in a compatible low fibre. The scalar Fourier route has an exact nested-lattice transfer and permits wider windows. Uniform complementary mass at the actual high conductors is open in both the scalar and constant–derivative routes."
       },
       {
         "id": "GAP-FACT-ERDOS404-CONSTANT-DERIVATIVE-EXPONENTIAL-COLLISIONS",
@@ -314648,16 +314806,47 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_CONSTANT_DERIVATIVE_LIFT.md",
-            "sha256": "c306c6a876e4ca5c7460c95d7d1001743bca4593feb9487775de52dba191ca2b",
+            "sha256": "b1864932268093f39b2f226f587d774de9cb4898d503ec111abe1b38adb2af25",
             "locator": "Exact Fourier formulation"
           },
           {
             "path": "factorial/ERDOS_404_CONSTANT_DERIVATIVE_LIFT.md",
-            "sha256": "c306c6a876e4ca5c7460c95d7d1001743bca4593feb9487775de52dba191ca2b",
+            "sha256": "b1864932268093f39b2f226f587d774de9cb4898d503ec111abe1b38adb2af25",
             "locator": "Proposition (Subexponential relative collision bound)."
           }
         ],
         "next_action": "Bound the summed high-character Fourier mass relative to the low-character mass with the exact valuation offsets. The ordinary dual-layer contraction and short terminal injection do not yet control the needed exponential scale."
+      },
+      {
+        "id": "GAP-FACT-ERDOS404-SCALAR-COMPLEMENTARY-HIGH-FREQUENCIES",
+        "title": "Uniform complementary high-frequency bound for scalar factorial lifts",
+        "kind": "gap",
+        "status": "open",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "evidence_type": "mathematical_obligation",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "scope": "Obtain a scalar complementary overlap below one uniformly over every actual boundary of jump size r, in the prescribed exponential windows with s=9, for all r above a fixed cutoff. Supply compatible covers for the finitely many remaining smaller sizes. A suitable carry-weighted bound could instead prove the anchored cancellation if the compatible carry supports are controlled at every boundary.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_SCALAR_FOURIER_LIFT.md",
+            "sha256": "078c511ffb043e41dc3d72768a52edc63c882251bc6fcf56604b51e7dd68aa90",
+            "locator": "Theorem (Scalar complementary Fourier criteria)."
+          },
+          {
+            "path": "factorial/ERDOS_404_SCALAR_FOURIER_LIFT.md",
+            "sha256": "078c511ffb043e41dc3d72768a52edc63c882251bc6fcf56604b51e7dd68aa90",
+            "locator": "Proposition (Exponential scalar window envelope)."
+          },
+          {
+            "path": "factorial/ERDOS_404_SCALAR_FOURIER_LIFT.md",
+            "sha256": "078c511ffb043e41dc3d72768a52edc63c882251bc6fcf56604b51e7dd68aa90",
+            "locator": "Proposition (Exact multiscale Fourier transfer)."
+          }
+        ],
+        "next_action": "Control matching high-frequency mass under the exact transfer on scalar ideals using the actual factorial units. The earlier layers must suppress common terminal resonances. The finite projected bounds cover only specified low conductors."
       },
       {
         "id": "ARITH-ABC-FREY-FULL-RESIDUAL-IMAGE-ODD-GE5",
@@ -518312,8 +518501,24 @@
         "status": "proved",
         "proof": {
           "path": "factorial/ERDOS_404_CONSTANT_DERIVATIVE_LIFT.md",
-          "sha256": "c306c6a876e4ca5c7460c95d7d1001743bca4593feb9487775de52dba191ca2b",
+          "sha256": "b1864932268093f39b2f226f587d774de9cb4898d503ec111abe1b38adb2af25",
           "locator": "Aligned windows and the entropy budget, strong induction on size"
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "ERDOS404-SCALAR-FOURIER-TO-UNBOUNDED-JUMPS",
+        "premises": [
+          "FACT-ERDOS404-SCALAR-COMPLEMENTARY-FOURIER",
+          "FACT-ERDOS404-SCALAR-EXPONENTIAL-WINDOWS",
+          "GAP-FACT-ERDOS404-SCALAR-COMPLEMENTARY-HIGH-FREQUENCIES"
+        ],
+        "conclusion": "GAP-FACT-ERDOS404-PRIME41-UNBOUNDED-JUMPS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/ERDOS_404_SCALAR_FOURIER_LIFT.md",
+          "sha256": "078c511ffb043e41dc3d72768a52edc63c882251bc6fcf56604b51e7dd68aa90",
+          "locator": "A wider scalar induction envelope"
         },
         "dependency_coverage": "complete"
       },
@@ -846000,7 +846205,7 @@
         },
         {
           "path": "factorial/ERDOS_404_CONSTANT_DERIVATIVE_LIFT.md",
-          "sha256": "c306c6a876e4ca5c7460c95d7d1001743bca4593feb9487775de52dba191ca2b",
+          "sha256": "b1864932268093f39b2f226f587d774de9cb4898d503ec111abe1b38adb2af25",
           "role": "proof",
           "claims": [
             "FACT-ERDOS404-CONSTANT-DERIVATIVE-LIFT",
@@ -846059,6 +846264,78 @@
           "gaps": [],
           "statements": [],
           "explanation": "Implements the aligned cuts and balanced families and replays the exact ordinary-layer and full-ratio calibration."
+        },
+        {
+          "path": "factorial/ERDOS_404_SCALAR_FOURIER_LIFT.md",
+          "sha256": "078c511ffb043e41dc3d72768a52edc63c882251bc6fcf56604b51e7dd68aa90",
+          "role": "proof",
+          "claims": [
+            "FACT-ERDOS404-SCALAR-COMPLEMENTARY-FOURIER",
+            "FACT-ERDOS404-SCALAR-EXPONENTIAL-WINDOWS",
+            "FACT-ERDOS404-SCALAR-MIXED-TERMINAL-COLLISIONS",
+            "FACT-ERDOS404-SCALAR-LATTICE-TRANSFER",
+            "FACT-ERDOS404-SCALAR-TERMINAL-RESONANCE",
+            "CERT-FACT-ERDOS404-SCALAR-FOURIER-PROJECTIONS"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-FACT-ERDOS404-SCALAR-COMPLEMENTARY-HIGH-FREQUENCIES"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem (Scalar complementary Fourier criteria).",
+              "kind": "theorem",
+              "line": 10,
+              "title": "Theorem (Scalar complementary Fourier criteria).",
+              "nodes": [
+                "FACT-ERDOS404-SCALAR-COMPLEMENTARY-FOURIER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Exponential scalar window envelope).",
+              "kind": "proposition",
+              "line": 61,
+              "title": "Proposition (Exponential scalar window envelope).",
+              "nodes": [
+                "FACT-ERDOS404-SCALAR-EXPONENTIAL-WINDOWS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Scalar and mixed terminal collision bounds).",
+              "kind": "proposition",
+              "line": 121,
+              "title": "Proposition (Scalar and mixed terminal collision bounds).",
+              "nodes": [
+                "FACT-ERDOS404-SCALAR-MIXED-TERMINAL-COLLISIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Exact multiscale Fourier transfer).",
+              "kind": "proposition",
+              "line": 173,
+              "title": "Proposition (Exact multiscale Fourier transfer).",
+              "nodes": [
+                "FACT-ERDOS404-SCALAR-LATTICE-TRANSFER"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Derivative-free complementary Fourier criteria and window envelope, exact matching-shell collision bounds and transfer through evaluated lattices. The exact finite calibrations are on the indicated projections."
+        },
+        {
+          "path": "factorial/verify_erdos404_scalar_spectrum.py",
+          "sha256": "e60c275bab86ac08181cdff1e3de6afc97b4154d27085bfc0da320bf2f2774e0",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-SCALAR-FOURIER-PROJECTIONS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Replays terminal lower injectivity and exact conductor overlap on derivative-free projections of the wider aligned windows."
         },
         {
           "path": "factorial/verify_erdos404_prime41_size9.cpp",
