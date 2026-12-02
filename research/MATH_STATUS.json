@@ -330082,6 +330082,16 @@
             "locator": "Known global interval, continuation and rigidity restrictions"
           },
           {
+            "path": "plurality-stability/THREE_CELL_HERMITE_SEPARATION.md",
+            "sha256": "60e0dedc94b99f55551e59e31a47f1e082dfa004e5bb0ccc6ca5fe74b0228a41",
+            "locator": "Aligned cutoff, additive truncation obstruction, relative Hermite tail, and degree-two screen"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_hermite_separation.py",
+            "sha256": "44bf7bbcf38bb10333634ad1ddc0380453cbe56eba150246c02aac2741bfb64f",
+            "locator": "Directed rational estimates in the local, truncation and degree-two comparisons"
+          },
+          {
             "path": "plurality-stability/THREE_CELL_NEAR_ONE.md",
             "sha256": "4484006e88afea603c0c8457d257c5b10a5c6ffa2ccd2bd95aea3ecb99273d6a",
             "locator": "Moving maximizers and the junction scale near correlation one"
@@ -868289,6 +868299,30 @@
             }
           ],
           "explanation": "Reversible translation comparison, convexity exclusion, local affine limits, and pressure constraints at higher-order ties."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_HERMITE_SEPARATION.md",
+          "sha256": "60e0dedc94b99f55551e59e31a47f1e082dfa004e5bb0ccc6ca5fe74b0228a41",
+          "role": "proof",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [],
+          "explanation": "Quantitative planar local comparison and the bounded first-moment class on [69/100,18/25], with a finite comparison for the remaining class."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_hermite_separation.py",
+          "sha256": "44bf7bbcf38bb10333634ad1ddc0380453cbe56eba150246c02aac2741bfb64f",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [],
+          "explanation": "Exact rational bounds for the local and truncation constants and the restricted degree-two comparison."
         },
         {
           "path": "plurality-stability/THREE_CELL_HERMITE_CONTACT_BOUNDS.md",
