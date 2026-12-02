@@ -20802,7 +20802,8 @@
         "The sharp two-mode theorem computes the exact weighted first/second Fourier energy at every circular mass. A complete4D mass-cube cover supports an explicit finite-amplitude gap epsilon^2/500 at3/5 on the bounded DG5 radial family, for all centered unit label directions and arbitrary angular shapes. This is restricted-profile domination, not all-partition optimality at3/5. Shared first moments alone leave the positive DG39 witness unchanged; the two-mode or higher shared loss must be compared with the full adverse radial coefficient region.",
         "A connected transposition-reflection graph forces a regular simplex at any balanced global maximizer. Two reflection components impose parallel halfspace fibers. In active dimension three nonsimplex actual maximizers have a positive spanning-tree reflection defect on compact positive correlation bands.",
         "Positive global maximality gives a uniform Gaussian perimeter and an O(N^-1/2) Hermite tail for actual maximizers on compact bands. In four and five cells this yields the finite reflection certificate FR4, whose global comparison is open. Transverse second variation excludes bipartite interface adjacency.",
-        "The original four-cell FR4 test passes analytically on [2^-8771,2^-8770]. A degree-one moment comparison with the explicit local radius proves 0<rho<=2^-1655 for four cells. A conical witness defeats the padded degree-one through degree-three test on [1/2,1); an unresolved-band strict comparison remains open."
+        "The original four-cell FR4 test passes analytically on [2^-8771,2^-8770]. A degree-one moment comparison with the explicit local radius proves 0<rho<=2^-1655 for four cells. A conical witness defeats the padded degree-one through degree-three test on [1/2,1); an unresolved-band strict comparison remains open.",
+        "The balanced three-candidate result reaches the optimum of the folded MAX-2-LIN(3) verifier, giving an approximation hardness factor about 0.79642 with the imported Unique Games theorem."
       ],
       "gap_ids": [
         "MOMENTS-SAFETY-PURITY",
@@ -330047,6 +330048,11 @@
             "path": "plurality-stability/heilman_positive_interval_replay.json",
             "sha256": "8cb9b43a48a951ab97c9feffa23640a2a753982af2fa423b9fac638c4ff27991",
             "locator": "Pinned input hashes and default Appendix A.4 replay"
+          },
+          {
+            "path": "plurality-stability/sources/heilman-2608.00333v1.pdf",
+            "sha256": "225a538b41d36176f70f166df6f412e6459826f08048393ba317cc6d8c1ee25b",
+            "locator": "Theorem A.1, proof and Lemma A.4"
           }
         ]
       },
@@ -332534,6 +332540,11 @@
             "path": "plurality-stability/THREE_CELL_DIRECT_GLOBAL_INEQUALITY.md",
             "sha256": "017b6f8cef9940db447fd719da68ebb2e6f566a83a996dec7f195b523c7a75aa",
             "locator": "Proposition DG4; exact analytic inputs DG15-DG17 and inspected Corollary A.3 application"
+          },
+          {
+            "path": "plurality-stability/sources/heilman-2608.00333v1.pdf",
+            "sha256": "225a538b41d36176f70f166df6f412e6459826f08048393ba317cc6d8c1ee25b",
+            "locator": "Corollary A.3 (142) and its proof"
           }
         ]
       },
@@ -335872,7 +335883,7 @@
         "sources": [
           {
             "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-            "sha256": "be5278ff6c5dd8332a295839e7c7629d1f20f064cb970faf637dfd28fc2eeea4",
+            "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
             "locator": "V1 and V2: scope and use of Theorems 1.1–1.2"
           }
         ]
@@ -335889,8 +335900,13 @@
         "sources": [
           {
             "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-            "sha256": "be5278ff6c5dd8332a295839e7c7629d1f20f064cb970faf637dfd28fc2eeea4",
+            "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
             "locator": "Exact results and the remaining comparison, Theorem 7.1"
+          },
+          {
+            "path": "plurality-stability/sources/heilman-2608.00333v1.pdf",
+            "sha256": "225a538b41d36176f70f166df6f412e6459826f08048393ba317cc6d8c1ee25b",
+            "locator": "Theorem 7.1, proof of (53), Lemma 9.3 and §10"
           }
         ]
       },
@@ -335923,7 +335939,7 @@
         "sources": [
           {
             "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-            "sha256": "be5278ff6c5dd8332a295839e7c7629d1f20f064cb970faf637dfd28fc2eeea4",
+            "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
             "locator": "VG1: exact Gaussian simplex minimization"
           },
           {
@@ -336506,7 +336522,7 @@
         "sources": [
           {
             "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-            "sha256": "be5278ff6c5dd8332a295839e7c7629d1f20f064cb970faf637dfd28fc2eeea4",
+            "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
             "locator": "V12a: common Gaussian shift and ordered smoothed scores"
           }
         ]
@@ -337214,7 +337230,7 @@
         "sources": [
           {
             "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-            "sha256": "be5278ff6c5dd8332a295839e7c7629d1f20f064cb970faf637dfd28fc2eeea4",
+            "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
             "locator": "VG2: Theorem 7.1, Lemma 7.3 and negative branch of Theorem 1.10"
           }
         ]
@@ -337231,7 +337247,7 @@
         "sources": [
           {
             "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-            "sha256": "be5278ff6c5dd8332a295839e7c7629d1f20f064cb970faf637dfd28fc2eeea4",
+            "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
             "locator": "VG1–VG2 and their proof notes"
           },
           {
@@ -343063,6 +343079,318 @@
           }
         ],
         "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-PIS-HEILMAN-NEGATIVE-THREE-CELL-PLANAR-PROFILES",
+        "title": "Heilman planar matched-mass three-cell bound and strict radial comparison",
+        "scope": "For two ordinary planar Gaussian three-cell partitions with corresponding masses equal, and 0<s<=1/2, the positive-correlation paired agreement at s is bounded below by the value for (T,−T). Equality forces both radial mass profiles to be constantly (1/3,1/3,1/3). The paper's finite negative radial bounds concern 1/43<=s<=1/2; the earlier proof supplies 0<s<1/43.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "plurality-stability/sources/heilman-2608.00333v1.pdf",
+            "sha256": "225a538b41d36176f70f166df6f412e6459826f08048393ba317cc6d8c1ee25b",
+            "locator": "Equation (53), Lemma 9.3 and inequalities (132)–(133)"
+          },
+          {
+            "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
+            "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
+            "locator": "Full three-cell matched-mass comparison, including arXiv:2306.03312v3 §9, (54) and (65)"
+          },
+          {
+            "path": "plurality-stability/sources/cut_bounds_6b720fe57bfe/plur_cert.py",
+            "sha256": "eb0489a1e3e02eeee08178795cf52a84807d71a8bf36b0dc4bf1a4a78a6fed85",
+            "locator": "Upstream negative Hilbert–Schmidt comparison on [1/43,1/2], read with the source"
+          }
+        ],
+        "citation": "Steven Heilman, arXiv:2608.00333v1, submitted 31 July 2026."
+      },
+      {
+        "id": "PIS-THREE-CELL-FULL-NEGATIVE-MATCHED-PAIR-ORDINARY",
+        "title": "Three-cell negative matched-mass comparison and rigidity for ordinary partitions",
+        "scope": "For d>=2 and −1/2<=rho<0, among pairs of ordinary measurable three-cell Gaussian partitions with corresponding masses equal and free common masses, the agreement minimum is the same-fan value. Every minimizing pair is a common orthogonal image of two identical regular central fans, with simultaneous label permutations and equality modulo null sets.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "derived_theorem",
+        "sources": [
+          {
+            "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
+            "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
+            "locator": "Full three-cell matched-mass comparison"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-FULL-NEGATIVE-MATCHED-PAIR-FRACTIONAL",
+        "title": "Three-cell negative matched-mass comparison and rigidity for fractional assignments",
+        "scope": "For d>=2 and −1/2<=rho<0, among pairs of measurable simplex-valued Gaussian three-cell assignments with corresponding masses equal and free common masses, the agreement minimum is attained exactly at common ordinary central three-sector fans up to a common orthogonal map, simultaneous labels and null sets. In particular same-partition equality forces that fan.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "derived_theorem",
+        "sources": [
+          {
+            "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
+            "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
+            "locator": "Full three-cell matched-mass comparison, fractional equality via purity"
+          }
+        ]
+      },
+      {
+        "id": "EXT-UNIQUE-GAMES-UNWEIGHTED-BIPARTITE-TRANSLATIONS",
+        "title": "Unique Games hardness with simple bipartite translations",
+        "scope": "For every fixed independent epsilon,delta∈(0,1/2), a deterministic polynomial-time 3SAT reduction gives an explicit unweighted simple bipartite instance of additive translation constraints over some fixed F_2^s. Its value is at least 1−epsilon on satisfiable inputs and at most delta on unsatisfiable inputs. This supplies ordinary bipartite permutation Unique Games hardness.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "plurality-stability/sources/openai-unique-games-adc7f124.pdf",
+            "sha256": "04d0290a9cb7ee815060f82cf556cee893d32b5255613160ca8b8d02a5fe1289",
+            "locator": "Theorem 1.1 and §7"
+          },
+          {
+            "path": "plurality-stability/SHARP_CUT_HARDNESS_TRANSFERS.md",
+            "sha256": "bce379d45d5637d8149cef3924b3642838120e82c079e51186b503a0183bc279",
+            "locator": "Unique Games input and its application to ordinary permutation Label Cover"
+          }
+        ],
+        "citation": "OpenAI, The Unique Games Theorem, manuscript dated 23 September 2026, 6 October release snapshot adc7f124."
+      },
+      {
+        "id": "EXT-PIS-KKMO-FOLDED-TERNARY-VERIFIER",
+        "title": "KKMO transfer from balanced ternary stability to MAX-2-LIN(3)",
+        "scope": "For any fixed 0<rho<1, an upper bound S on stability of balanced simplex-valued ternary functions with arbitrarily small additive error under sufficiently small bounded-degree influences gives the corresponding ordinary Unique Label Cover reduction with completeness (1+2rho)/3−epsilon, soundness S+epsilon, and all constraints x_i−x_j=c mod 3.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "plurality-stability/SHARP_CUT_HARDNESS_TRANSFERS.md",
+            "sha256": "bce379d45d5637d8149cef3924b3642838120e82c079e51186b503a0183bc279",
+            "locator": "MAX-2-LIN(3), KKMO Theorem 12 and printed §11.4 p.35 proof"
+          }
+        ],
+        "citation": "Khot–Kindler–Mossel–O'Donnell, SIAM J. Comput. 37 (2007), §11.4."
+      },
+      {
+        "id": "PIS-MAX-2-LIN-3-FOLDED-HARDNESS-CURVE",
+        "title": "MAX-2-LIN(3) hardness curve through correlation 69/100",
+        "scope": "For every fixed 0<rho<=69/100 and epsilon>0, it is NP-hard to distinguish optimum at least (1+2rho)/3−epsilon from at most S(rho)+epsilon for ternary equations x_i−x_j=c mod 3, whenever those thresholds give a nontrivial gap. Here S(rho)=1/3+3/(4pi^2)(acos(−rho)^2−acos(rho/2)^2). This includes Heilman's rho=2/5 and the improved rho=3/5 with limiting ratio about 0.7965143.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "derived_theorem",
+        "sources": [
+          {
+            "path": "plurality-stability/SHARP_CUT_HARDNESS_TRANSFERS.md",
+            "sha256": "bce379d45d5637d8149cef3924b3642838120e82c079e51186b503a0183bc279",
+            "locator": "MAX-2-LIN(3), actual folded verifier and existing fractional discrete interval"
+          },
+          {
+            "path": "plurality-stability/sources/heilman-2608.00333v1.pdf",
+            "sha256": "225a538b41d36176f70f166df6f412e6459826f08048393ba317cc6d8c1ee25b",
+            "locator": "Theorem 1.5 and Appendix B"
+          }
+        ]
+      },
+      {
+        "id": "PIS-MAX-2-LIN-3-OPTIMIZED-FOLDED-HARDNESS",
+        "title": "Optimized folded-verifier hardness of MAX-2-LIN(3)",
+        "scope": "For every epsilon>0 it is NP-hard to approximate shift-only MAX-2-LIN(3) within alpha+epsilon, where alpha=min_{0<rho<1} 3S(rho)/(1+2rho) is approximately 0.79642. The unique minimizing correlation lies in (3/5,16/25), inside the earlier 513/800 discrete range. This optimizes the folded verifier's bound; a matching approximation algorithm is a separate question.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "derived_theorem",
+        "sources": [
+          {
+            "path": "plurality-stability/SHARP_CUT_HARDNESS_TRANSFERS.md",
+            "sha256": "bce379d45d5637d8149cef3924b3642838120e82c079e51186b503a0183bc279",
+            "locator": "MAX-2-LIN(3), folded-verifier optimum and explicit derivative enclosures"
+          }
+        ]
+      },
+      {
+        "id": "PIS-HEILMAN-MAX-3-CUT-SHARP-HARDNESS",
+        "title": "Sharp MAX-3-CUT hardness from the three-cell negative endpoint",
+        "scope": "For every epsilon>0 it is NP-hard to approximate MAX-3-CUT within alpha_3+epsilon, where alpha_3=1−S(−1/2) is the Frieze–Jerrum ratio about 0.83600811464. The Unique Games input is the explicit bipartite permutation theorem.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "derived_theorem",
+        "sources": [
+          {
+            "path": "plurality-stability/SHARP_CUT_HARDNESS_TRANSFERS.md",
+            "sha256": "bce379d45d5637d8149cef3924b3642838120e82c079e51186b503a0183bc279",
+            "locator": "MAX-3-CUT"
+          },
+          {
+            "path": "plurality-stability/sources/heilman-2608.00333v1.pdf",
+            "sha256": "225a538b41d36176f70f166df6f412e6459826f08048393ba317cc6d8c1ee25b",
+            "locator": "Theorem 1.4 and §10"
+          }
+        ]
+      },
+      {
+        "id": "EXT-PIS-HEILMAN-VECTOR-BORELL-RADIAL-CERTIFICATE",
+        "title": "Heilman uniform radial operator bounds for the vector-valued comparison",
+        "scope": "The weighted nonconstant radial Laguerre operator has norm <0.987 for k=3 and 0<eta<=5843/10000, and <0.989 for k>=4 and 0<eta<=3/5. The proof uses the finite k=3,4 block bounds, tail estimates and the dimension-four compression with the positive-operator inequality after (48).",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "plurality-stability/sources/heilman-2608.00333v1.pdf",
+            "sha256": "225a538b41d36176f70f166df6f412e6459826f08048393ba317cc6d8c1ee25b",
+            "locator": "Propositions 4.1, 4.3–4.5, (33) and (48)"
+          },
+          {
+            "path": "plurality-stability/SHARP_CUT_HARDNESS_TRANSFERS.md",
+            "sha256": "bce379d45d5637d8149cef3924b3642838120e82c079e51186b503a0183bc279",
+            "locator": "Vector-valued Gaussian stability, corrected termwise comparison and internal certificate replay"
+          },
+          {
+            "path": "plurality-stability/sources/cut_bounds_6b720fe57bfe/certify_quantum_cut.py",
+            "sha256": "d0c6468a4120112a1d6b1b6067319855d0f8247aec3f936359b6f54e8ce27c58",
+            "locator": "Exact rational rank-three upstream block and tail"
+          },
+          {
+            "path": "plurality-stability/sources/cut_bounds_6b720fe57bfe/certify_rank_k_cut.py",
+            "sha256": "c7e3852bf52e0c4507d36e9f8a7fcc37e7c2434f739d9257bfa93efee45b6143",
+            "locator": "Exact rational rank-three, rank-four and Z block and tail controls"
+          }
+        ],
+        "citation": "Steven Heilman, arXiv:2608.00333v1, submitted 31 July 2026."
+      },
+      {
+        "id": "EXT-PIS-HNPTW-VECTOR-BORELL-REDUCTION-AND-CUT-TRANSFERS",
+        "title": "Dimension reduction and cut transfers for vector-valued Gaussian stability",
+        "scope": "Hwang–Neeman–Parekh–Thompson–Wright give dimension reduction for a centered ball-valued maximizer and classify projection equality on the zero-shell-mean slice. Their product-state SDP gap proof uses the sphere inequality at the BOV optimizing negative correlation. Their dictatorship-test and cut transfers use the sphere inequality at the matching negative correlation; the full quantum objective uses its own distinct soundness argument.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "plurality-stability/SHARP_CUT_HARDNESS_TRANSFERS.md",
+            "sha256": "bce379d45d5637d8149cef3924b3642838120e82c079e51186b503a0183bc279",
+            "locator": "Hwang et al. Lemma 5.4, Theorems 6.1, 8.2, 10.1 and 11.3, Appendix C"
+          }
+        ],
+        "citation": "Hwang–Neeman–Parekh–Thompson–Wright, arXiv:2111.01254v3."
+      },
+      {
+        "id": "PIS-HEILMAN-VECTOR-BORELL-ON-CERTIFIED-INTERVALS",
+        "title": "Vector-valued Borell comparison on the certified intervals",
+        "scope": "For n>=k>=3, normalized projection to a k-plane minimizes Gaussian stability among measurable R^n→B^k at negative correlation −eta with no mean constraint, and maximizes it at eta among mean-zero maps. The range is 0<eta<=5843/10000 for k=3 and 0<eta<=3/5 for k>=4. The optimizers are the normalized orthogonal projections up to orthogonal maps and null sets.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "derived_theorem",
+        "sources": [
+          {
+            "path": "plurality-stability/sources/heilman-2608.00333v1.pdf",
+            "sha256": "225a538b41d36176f70f166df6f412e6459826f08048393ba317cc6d8c1ee25b",
+            "locator": "Theorems 1.6, 2.1–2.2, Proposition 3.5 and §5"
+          },
+          {
+            "path": "plurality-stability/SHARP_CUT_HARDNESS_TRANSFERS.md",
+            "sha256": "bce379d45d5637d8149cef3924b3642838120e82c079e51186b503a0183bc279",
+            "locator": "Vector-valued Gaussian stability"
+          }
+        ]
+      },
+      {
+        "id": "PIS-HEILMAN-RANK-CUT-SHARP-HARDNESS",
+        "title": "Sharp hardness of fixed-rank MAX-CUT and product-state Quantum MAX-CUT",
+        "scope": "For every fixed k>=3 and epsilon>0, it is NP-hard to approximate rank-k MAX-CUT within alpha_BOV,k+epsilon. For k=3 this is product-state Quantum MAX-CUT, with alpha_BOV,3 about 0.9563372685. The Gaussian comparison covers the optimizing negative correlation and the known BOV algorithm has the matching ratio.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "derived_theorem",
+        "sources": [
+          {
+            "path": "plurality-stability/sources/heilman-2608.00333v1.pdf",
+            "sha256": "225a538b41d36176f70f166df6f412e6459826f08048393ba317cc6d8c1ee25b",
+            "locator": "Theorems 1.7–1.8, equation (7) and Proposition 6.1"
+          },
+          {
+            "path": "plurality-stability/SHARP_CUT_HARDNESS_TRANSFERS.md",
+            "sha256": "bce379d45d5637d8149cef3924b3642838120e82c079e51186b503a0183bc279",
+            "locator": "Rank-constrained and quantum MAX-CUT"
+          }
+        ]
+      },
+      {
+        "id": "PIS-HEILMAN-FULL-QUANTUM-MAX-CUT-HARDNESS",
+        "title": "Inapproximability for the unrestricted Quantum MAX-CUT energy",
+        "scope": "For every epsilon>0 it is NP-hard to approximate unrestricted Quantum MAX-CUT within alpha_BOV,3+epsilon. This is the hardness bound for general quantum states from the separate soundness proof. A matching unrestricted algorithm lies outside this conclusion.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "derived_theorem",
+        "sources": [
+          {
+            "path": "plurality-stability/sources/heilman-2608.00333v1.pdf",
+            "sha256": "225a538b41d36176f70f166df6f412e6459826f08048393ba317cc6d8c1ee25b",
+            "locator": "Corollary 1.9"
+          },
+          {
+            "path": "plurality-stability/SHARP_CUT_HARDNESS_TRANSFERS.md",
+            "sha256": "bce379d45d5637d8149cef3924b3642838120e82c079e51186b503a0183bc279",
+            "locator": "Rank-constrained and quantum MAX-CUT, separate general-energy soundness"
+          }
+        ]
+      },
+      {
+        "id": "PIS-HEILMAN-PRODUCT-STATE-QUANTUM-CUT-SDP-GAP",
+        "title": "Product-state Quantum MAX-CUT SDP integrality gap",
+        "scope": "The Hwang–Neeman–Parekh–Thompson–Wright product-state SDP has integrality-gap ratio alpha_BOV,3. Their Gaussian graph construction and discretization give instances tending to that ratio, and the algorithmic ratio gives the matching inequality. This consequence has no complexity hardness premise.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "derived_theorem",
+        "sources": [
+          {
+            "path": "plurality-stability/SHARP_CUT_HARDNESS_TRANSFERS.md",
+            "sha256": "bce379d45d5637d8149cef3924b3642838120e82c079e51186b503a0183bc279",
+            "locator": "Rank-constrained and quantum MAX-CUT, product-state SDP gap"
+          }
+        ]
       }
     ],
     "implications": [
@@ -535997,7 +536325,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-          "sha256": "be5278ff6c5dd8332a295839e7c7629d1f20f064cb970faf637dfd28fc2eeea4",
+          "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
           "locator": "Exact results and the remaining comparison: weak atomwise rounding and compactness"
         },
         "dependency_coverage": "partial"
@@ -536011,7 +536339,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-          "sha256": "be5278ff6c5dd8332a295839e7c7629d1f20f064cb970faf637dfd28fc2eeea4",
+          "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
           "locator": "V1–V4: convex benchmark, Gumbel limit, second-degree comparison and higher Hermite bounds"
         },
         "dependency_coverage": "partial"
@@ -536321,7 +536649,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-          "sha256": "be5278ff6c5dd8332a295839e7c7629d1f20f064cb970faf637dfd28fc2eeea4",
+          "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
           "locator": "V8–V10: maxima, geometric distance, axial second moment and Hermite remainder"
         },
         "dependency_coverage": "partial"
@@ -536807,7 +537135,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-          "sha256": "be5278ff6c5dd8332a295839e7c7629d1f20f064cb970faf637dfd28fc2eeea4",
+          "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
           "locator": "V11–V15: assigned score distribution and the zero-sum matrix projection"
         },
         "dependency_coverage": "partial"
@@ -536825,7 +537153,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-          "sha256": "be5278ff6c5dd8332a295839e7c7629d1f20f064cb970faf637dfd28fc2eeea4",
+          "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
           "locator": "V16–V21: combined deficit absorption, polar alignment and relative Hermite remainder"
         },
         "dependency_coverage": "partial"
@@ -537374,7 +537702,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-          "sha256": "be5278ff6c5dd8332a295839e7c7629d1f20f064cb970faf637dfd28fc2eeea4",
+          "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
           "locator": "VG2: endpoint-inclusive transfer and finite-net uniformization"
         },
         "dependency_coverage": "partial"
@@ -537403,7 +537731,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-          "sha256": "be5278ff6c5dd8332a295839e7c7629d1f20f064cb970faf637dfd28fc2eeea4",
+          "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
           "locator": "VG1 covers the entire exact target"
         },
         "dependency_coverage": "partial"
@@ -538043,7 +538371,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-          "sha256": "be5278ff6c5dd8332a295839e7c7629d1f20f064cb970faf637dfd28fc2eeea4",
+          "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
           "locator": "V18 and the centroid-length spread estimate following it"
         },
         "dependency_coverage": "partial"
@@ -550180,6 +550508,179 @@
         },
         "dependency_coverage": "partial",
         "assessment": "Internal written reduction using Iwaniec's exact asymptotic sieve statement and proof range."
+      },
+      {
+        "id": "HEILMAN-PLANAR-STRICTNESS-TO-NEGATIVE-THREE-CELL-MATCHED-PAIR",
+        "premises": [
+          "EXT-PIS-HEILMAN-NEGATIVE-THREE-CELL-PLANAR-PROFILES",
+          "EXT-PIS-HEILMAN-NEGATIVE-PAIRED-DIMENSION-REDUCTION",
+          "EXT-PIS-CIRCULAR-REARRANGEMENT"
+        ],
+        "conclusion": "PIS-THREE-CELL-FULL-NEGATIVE-MATCHED-PAIR-ORDINARY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
+          "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
+          "locator": "Full three-cell matched-mass comparison, strict first angular moment and common active plane"
+        }
+      },
+      {
+        "id": "NEGATIVE-THREE-CELL-ORDINARY-PAIRS-AND-PURITY-TO-FRACTIONAL-RIGIDITY",
+        "premises": [
+          "PIS-THREE-CELL-FULL-NEGATIVE-MATCHED-PAIR-ORDINARY",
+          "PIS-NEGATIVE-GAUSSIAN-MINIMIZER-PURITY"
+        ],
+        "conclusion": "PIS-THREE-CELL-FULL-NEGATIVE-MATCHED-PAIR-FRACTIONAL",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
+          "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
+          "locator": "Full three-cell matched-mass comparison, last two paragraphs"
+        }
+      },
+      {
+        "id": "NEGATIVE-THREE-CELL-MATCHED-PAIRS-TO-SAME-PARTITION-VALUE",
+        "premises": [
+          "PIS-THREE-CELL-FULL-NEGATIVE-MATCHED-PAIR-FRACTIONAL"
+        ],
+        "conclusion": "PIS-THREE-CELL-FULL-NEGATIVE-FRACTIONAL",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
+          "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
+          "locator": "Full three-cell matched-mass comparison, set f=g"
+        }
+      },
+      {
+        "id": "BALANCED-TERNARY-INTERVAL-TO-MAX-2-LIN-3-HARDNESS-CURVE",
+        "premises": [
+          "EXT-UNIQUE-GAMES-UNWEIGHTED-BIPARTITE-TRANSLATIONS",
+          "EXT-PIS-KKMO-FOLDED-TERNARY-VERIFIER",
+          "PIS-HEILMAN-THREE-CELL-EXACT-NOISE-VALUE",
+          "PIS-THREE-CANDIDATE-DISCRETE-THROUGH-69-100"
+        ],
+        "conclusion": "PIS-MAX-2-LIN-3-FOLDED-HARDNESS-CURVE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "plurality-stability/SHARP_CUT_HARDNESS_TRANSFERS.md",
+          "sha256": "bce379d45d5637d8149cef3924b3642838120e82c079e51186b503a0183bc279",
+          "locator": "MAX-2-LIN(3), folded verifier soundness"
+        }
+      },
+      {
+        "id": "MAX-2-LIN-3-HARDNESS-CURVE-TO-VERIFIER-OPTIMUM",
+        "premises": [
+          "PIS-MAX-2-LIN-3-FOLDED-HARDNESS-CURVE",
+          "PIS-HEILMAN-THREE-CELL-EXACT-NOISE-VALUE"
+        ],
+        "conclusion": "PIS-MAX-2-LIN-3-OPTIMIZED-FOLDED-HARDNESS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "plurality-stability/SHARP_CUT_HARDNESS_TRANSFERS.md",
+          "sha256": "bce379d45d5637d8149cef3924b3642838120e82c079e51186b503a0183bc279",
+          "locator": "MAX-2-LIN(3), strictly increasing derivative numerator"
+        }
+      },
+      {
+        "id": "EARLIER-TERNARY-INTERVAL-TO-MAX-2-LIN-3-VERIFIER-OPTIMUM",
+        "premises": [
+          "EXT-UNIQUE-GAMES-UNWEIGHTED-BIPARTITE-TRANSLATIONS",
+          "EXT-PIS-KKMO-FOLDED-TERNARY-VERIFIER",
+          "PIS-HEILMAN-THREE-CELL-EXACT-NOISE-VALUE",
+          "PIS-THREE-CANDIDATE-DISCRETE-THROUGH-513-800"
+        ],
+        "conclusion": "PIS-MAX-2-LIN-3-OPTIMIZED-FOLDED-HARDNESS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "plurality-stability/SHARP_CUT_HARDNESS_TRANSFERS.md",
+          "sha256": "bce379d45d5637d8149cef3924b3642838120e82c079e51186b503a0183bc279",
+          "locator": "MAX-2-LIN(3), entire optimizer bracket lies below 513/800"
+        }
+      },
+      {
+        "id": "NEGATIVE-TERNARY-ENDPOINT-TO-SHARP-MAX-3-CUT-HARDNESS",
+        "premises": [
+          "EXT-UNIQUE-GAMES-UNWEIGHTED-BIPARTITE-TRANSLATIONS",
+          "PIS-THREE-CELL-FULL-NEGATIVE-FRACTIONAL",
+          "EXT-PIS-ISAKSSON-MOSSEL-NEGATIVE-VOTING-TRANSFER",
+          "PIS-HEILMAN-THREE-CELL-EXACT-NOISE-VALUE"
+        ],
+        "conclusion": "PIS-HEILMAN-MAX-3-CUT-SHARP-HARDNESS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "plurality-stability/SHARP_CUT_HARDNESS_TRANSFERS.md",
+          "sha256": "bce379d45d5637d8149cef3924b3642838120e82c079e51186b503a0183bc279",
+          "locator": "MAX-3-CUT, Isaksson–Mossel Appendix A.4 and Heilman Theorem 1.4"
+        }
+      },
+      {
+        "id": "RADIAL-NORM-AND-DIMENSION-REDUCTION-TO-VECTOR-BORELL",
+        "premises": [
+          "EXT-PIS-HEILMAN-VECTOR-BORELL-RADIAL-CERTIFICATE",
+          "EXT-PIS-HNPTW-VECTOR-BORELL-REDUCTION-AND-CUT-TRANSFERS"
+        ],
+        "conclusion": "PIS-HEILMAN-VECTOR-BORELL-ON-CERTIFIED-INTERVALS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "plurality-stability/SHARP_CUT_HARDNESS_TRANSFERS.md",
+          "sha256": "bce379d45d5637d8149cef3924b3642838120e82c079e51186b503a0183bc279",
+          "locator": "Vector-valued Gaussian stability, analytic norm and even-odd steps"
+        }
+      },
+      {
+        "id": "VECTOR-BORELL-TO-RANK-CUT-SHARP-HARDNESS",
+        "premises": [
+          "EXT-UNIQUE-GAMES-UNWEIGHTED-BIPARTITE-TRANSLATIONS",
+          "EXT-PIS-HNPTW-VECTOR-BORELL-REDUCTION-AND-CUT-TRANSFERS",
+          "PIS-HEILMAN-VECTOR-BORELL-ON-CERTIFIED-INTERVALS"
+        ],
+        "conclusion": "PIS-HEILMAN-RANK-CUT-SHARP-HARDNESS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "plurality-stability/SHARP_CUT_HARDNESS_TRANSFERS.md",
+          "sha256": "bce379d45d5637d8149cef3924b3642838120e82c079e51186b503a0183bc279",
+          "locator": "Rank-constrained and quantum MAX-CUT, optimizing correlation and verifier"
+        }
+      },
+      {
+        "id": "VECTOR-BORELL-TO-FULL-QUANTUM-MAX-CUT-HARDNESS",
+        "premises": [
+          "EXT-UNIQUE-GAMES-UNWEIGHTED-BIPARTITE-TRANSLATIONS",
+          "EXT-PIS-HNPTW-VECTOR-BORELL-REDUCTION-AND-CUT-TRANSFERS",
+          "PIS-HEILMAN-VECTOR-BORELL-ON-CERTIFIED-INTERVALS"
+        ],
+        "conclusion": "PIS-HEILMAN-FULL-QUANTUM-MAX-CUT-HARDNESS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "plurality-stability/SHARP_CUT_HARDNESS_TRANSFERS.md",
+          "sha256": "bce379d45d5637d8149cef3924b3642838120e82c079e51186b503a0183bc279",
+          "locator": "Hwang et al. Theorem 11.3 applied at the rank-three optimizing correlation"
+        }
+      },
+      {
+        "id": "VECTOR-BORELL-TO-PRODUCT-STATE-QUANTUM-CUT-SDP-GAP",
+        "premises": [
+          "EXT-PIS-HNPTW-VECTOR-BORELL-REDUCTION-AND-CUT-TRANSFERS",
+          "PIS-HEILMAN-VECTOR-BORELL-ON-CERTIFIED-INTERVALS"
+        ],
+        "conclusion": "PIS-HEILMAN-PRODUCT-STATE-QUANTUM-CUT-SDP-GAP",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "plurality-stability/SHARP_CUT_HARDNESS_TRANSFERS.md",
+          "sha256": "bce379d45d5637d8149cef3924b3642838120e82c079e51186b503a0183bc279",
+          "locator": "Rank-constrained and quantum MAX-CUT, Hwang et al. Theorems 8.2 and 9.1"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -613919,6 +614420,14 @@
                 "PIS-PAPER-SIMPLEX-MAIN"
               ],
               "application_locator": "Version 3, Theorem 1.5, earlier balanced Gaussian three-cell comparison through 0.1082."
+            },
+            {
+              "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
+              "locator": "§9, (54) and (65), small-correlation matched-mass paired comparison",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-HEILMAN-NEGATIVE-THREE-CELL-PLANAR-PROFILES"
+              ]
             }
           ],
           "verification": "source_read",
@@ -614030,6 +614539,14 @@
               "role": "context",
               "nodes": [
                 "PIS-FOUR-CELL-ALL-CORRELATION-INTERFACE-GAP"
+              ]
+            },
+            {
+              "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
+              "locator": "Theorem 7.9, common active subspace for every ordinary minimizing pair",
+              "role": "mathematical_input",
+              "nodes": [
+                "PIS-THREE-CELL-FULL-NEGATIVE-MATCHED-PAIR-ORDINARY"
               ]
             }
           ],
@@ -637331,15 +637848,25 @@
         {
           "id": "REF-PIS-HEILMAN-SHARP-HARDNESS-2026",
           "title": "Sharp Hardness for MAX-3-CUT and Quantum MAX-CUT",
-          "citation": "Steven Heilman, arXiv:2608.00333v1, July 2026.",
+          "citation": "Steven Heilman, arXiv:2608.00333v1, submitted 31 July 2026.",
           "urls": [
             "https://arxiv.org/pdf/2608.00333v1",
             "https://github.com/sheilman77/cut_bounds",
             "https://arxiv.org/html/2608.00333v1",
-            "https://arxiv.org/abs/2608.00333v1"
+            "https://arxiv.org/abs/2608.00333v1",
+            "https://raw.githubusercontent.com/sheilman77/cut_bounds/6b720fe57bfe/certify_quantum_cut.py",
+            "https://raw.githubusercontent.com/sheilman77/cut_bounds/6b720fe57bfe/certify_rank_k_cut.py"
           ],
-          "local_sources": [],
-          "identifiers": {},
+          "local_sources": [
+            {
+              "path": "plurality-stability/sources/heilman-2608.00333v1.pdf",
+              "sha256": "225a538b41d36176f70f166df6f412e6459826f08048393ba317cc6d8c1ee25b",
+              "locator": "Exact arXiv v1 PDF, Sections 2–10 and Appendices A–B"
+            }
+          ],
+          "identifiers": {
+            "arxiv": "2608.00333"
+          },
           "uses": [
             {
               "path": "plurality-stability/THREE_CELL_GLOBAL_OBSTRUCTIONS.md",
@@ -637451,12 +637978,37 @@
                 "PIS-PAPER-SIMPLEX-MAIN"
               ],
               "application_locator": "Version 1, Theorem 1.2, balanced Gaussian three-cell comparison through 2/5 and the discussion of stability estimates."
+            },
+            {
+              "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
+              "locator": "§§7–10, paired comparison, radial strictness and Remark 10.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-HEILMAN-NEGATIVE-THREE-CELL-PLANAR-PROFILES",
+                "PIS-THREE-CELL-FULL-NEGATIVE-MATCHED-PAIR-ORDINARY",
+                "PIS-THREE-CELL-FULL-NEGATIVE-MATCHED-PAIR-FRACTIONAL"
+              ]
+            },
+            {
+              "path": "plurality-stability/SHARP_CUT_HARDNESS_TRANSFERS.md",
+              "locator": "Theorems 1.4–1.8, 2.1–2.2, Propositions 4.1–4.5, Corollary 1.9 and Appendix B",
+              "role": "mathematical_input",
+              "nodes": [
+                "PIS-MAX-2-LIN-3-FOLDED-HARDNESS-CURVE",
+                "PIS-MAX-2-LIN-3-OPTIMIZED-FOLDED-HARDNESS",
+                "PIS-HEILMAN-MAX-3-CUT-SHARP-HARDNESS",
+                "EXT-PIS-HEILMAN-VECTOR-BORELL-RADIAL-CERTIFICATE",
+                "PIS-HEILMAN-VECTOR-BORELL-ON-CERTIFIED-INTERVALS",
+                "PIS-HEILMAN-RANK-CUT-SHARP-HARDNESS",
+                "PIS-HEILMAN-FULL-QUANTUM-MAX-CUT-HARDNESS",
+                "PIS-HEILMAN-PRODUCT-STATE-QUANTUM-CUT-SDP-GAP"
+              ]
             }
           ],
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Actual Theorem A.1, all-parameter Corollary A.3 and its Lemma A.2/first-mode proof, positive radial formulas, mean-zero HS step and tail hypotheses inspected. The extension certificate retains unchanged pinned upstream code. This is an internal application/source audit, not a complete independent mathematical review."
+          "verification_basis": "Actual Theorem A.1, all-parameter Corollary A.3 and its Lemma A.2/first-mode proof, positive radial formulas, mean-zero HS step and tail hypotheses inspected. The extension certificate retains unchanged pinned upstream code. This is an internal application/source audit, not a complete independent mathematical review. The v1 proof was checked for the negative matched-mass and cut applications. The two exact rational vector certificates were replayed internally; the previously retained positive certificate replay has separate scope."
         },
         {
           "id": "REF-PIS-FRIEDBERG-LUTTINGER",
@@ -638855,11 +639407,21 @@
                 "PIS-LARGE-ALPHABET-NEGATIVE-VOTING-APPROXIMATION",
                 "GAP-PIS-LARGE-ALPHABET-FULL-NEGATIVE-VOTING"
               ]
+            },
+            {
+              "path": "plurality-stability/SHARP_CUT_HARDNESS_TRANSFERS.md",
+              "locator": "Theorem 12 and actual proof in §11.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-KKMO-FOLDED-TERNARY-VERIFIER",
+                "PIS-MAX-2-LIN-3-FOLDED-HARDNESS-CURVE",
+                "PIS-MAX-2-LIN-3-OPTIMIZED-FOLDED-HARDNESS"
+              ]
             }
           ],
           "verification": "source_read",
           "title_status": "source_title",
-          "verification_basis": "Checked the endpoint, low-influence premise, fractional range and additive error in the actual proposition."
+          "verification_basis": "Checked the endpoint, low-influence premise, fractional range and additive error in the actual proposition. Read Definition 22 and §11.4 printed p.35 for the source and output alphabets, exact folding, completeness and fractional soundness."
         },
         {
           "id": "REF-PIS-GROSS-NELSON-GAUSSIAN-HYPERCONTRACTIVITY",
@@ -639306,6 +639868,15 @@
               "nodes": [
                 "EXT-PIS-ISAKSSON-MOSSEL-BALANCED-DISCRETE-TRANSFER",
                 "PIS-ALL-CELL-EXACT-BALANCED-PLURALITY-VALUE-TRANSFER"
+              ]
+            },
+            {
+              "path": "plurality-stability/SHARP_CUT_HARDNESS_TRANSFERS.md",
+              "locator": "Theorem 7.1, Lemma 7.3 and Appendix A.4, fractional input and negative endpoint",
+              "role": "mathematical_input",
+              "nodes": [
+                "PIS-HEILMAN-MAX-3-CUT-SHARP-HARDNESS",
+                "PIS-MAX-2-LIN-3-FOLDED-HARDNESS-CURVE"
               ]
             }
           ],
@@ -640021,7 +640592,8 @@
           "citation": "Yeongwoo Hwang, Joe Neeman, Ojas Parekh, Kevin Thompson and John Wright, arXiv:2111.01254v3, Section 4.1.",
           "urls": [
             "https://hwangy.github.io/files/vector_borell.pdf",
-            "https://arxiv.org/abs/2111.01254v3"
+            "https://arxiv.org/abs/2111.01254v3",
+            "https://arxiv.org/pdf/2111.01254v3"
           ],
           "local_sources": [],
           "identifiers": {
@@ -640038,6 +640610,18 @@
               "role": "mathematical_input",
               "nodes": [
                 "PIS-GAUSSIAN-CONE-SPECTATOR-ANGULAR-SLICE-COMPARISON"
+              ]
+            },
+            {
+              "path": "plurality-stability/SHARP_CUT_HARDNESS_TRANSFERS.md",
+              "locator": "Lemma 5.4, Theorems 6.1, 8.2, 9.1, 10.1 and 11.3, and Appendix C",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-HNPTW-VECTOR-BORELL-REDUCTION-AND-CUT-TRANSFERS",
+                "PIS-HEILMAN-VECTOR-BORELL-ON-CERTIFIED-INTERVALS",
+                "PIS-HEILMAN-RANK-CUT-SHARP-HARDNESS",
+                "PIS-HEILMAN-FULL-QUANTUM-MAX-CUT-HARDNESS",
+                "PIS-HEILMAN-PRODUCT-STATE-QUANTUM-CUT-SDP-GAP"
               ]
             }
           ]
@@ -642091,6 +642675,89 @@
           "resource_type": "paper",
           "title_status": "source_title",
           "verification_basis": "Lemma 2.4 and §2.3, parity and large inert-prime tail in an almost-prime problem"
+        },
+        {
+          "id": "EXT-PAPER-OPENAI-UNIQUE-GAMES-THEOREM",
+          "title": "The Unique Games Theorem",
+          "citation": "OpenAI, 23 September 2026 manuscript, October 6 release snapshot adc7f124.",
+          "urls": [
+            "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Unique-Games-Theorem-September-23-2026/paper.pdf",
+            "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Computability/UniqueGames/Theorem.lean#L23"
+          ],
+          "identifiers": {},
+          "local_sources": [
+            {
+              "path": "plurality-stability/sources/openai-unique-games-adc7f124.pdf",
+              "sha256": "04d0290a9cb7ee815060f82cf556cee893d32b5255613160ca8b8d02a5fe1289",
+              "locator": "Theorem 1.1 and §7"
+            }
+          ],
+          "uses": [
+            {
+              "path": "plurality-stability/SHARP_CUT_HARDNESS_TRANSFERS.md",
+              "locator": "Unique Games input",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-UNIQUE-GAMES-UNWEIGHTED-BIPARTITE-TRANSLATIONS",
+                "PIS-HEILMAN-MAX-3-CUT-SHARP-HARDNESS",
+                "PIS-MAX-2-LIN-3-OPTIMIZED-FOLDED-HARDNESS",
+                "PIS-HEILMAN-RANK-CUT-SHARP-HARDNESS",
+                "PIS-HEILMAN-FULL-QUANTUM-MAX-CUT-HARDNESS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Checked Theorem 1.1, the reduction's model and its use by ordinary permutation-label verifiers. The independent technical exposition is separately cited. No local Lean replay is asserted."
+        },
+        {
+          "id": "EXT-PAPER-MOSHKOVITZ-UNIQUE-GAMES-2026",
+          "title": "On The Proof of The Unique Games Conjecture",
+          "citation": "Dana Moshkovitz, ECCC TR26-353, November 2026.",
+          "urls": [
+            "https://eccc.weizmann.ac.il/report/2026/353/"
+          ],
+          "identifiers": {},
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "plurality-stability/SHARP_CUT_HARDNESS_TRANSFERS.md",
+              "locator": "Unique Games input, independent exposition",
+              "role": "context",
+              "nodes": [
+                "EXT-UNIQUE-GAMES-UNWEIGHTED-BIPARTITE-TRANSLATIONS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Checked the independent exposition and Theorem 2 for the same near-perfect completeness and arbitrary fixed soundness input."
+        },
+        {
+          "id": "EXT-PAPER-GOEMANS-WILLIAMSON-COMPLEX-SDP",
+          "title": "Approximation algorithms for MAX-3-CUT and other problems via complex semidefinite programming",
+          "citation": "Michel X. Goemans and David P. Williamson, J. Computer and System Sciences 68 (2004), 442–470.",
+          "urls": [
+            "https://www.sciencedirect.com/science/article/pii/S0022000003001454"
+          ],
+          "identifiers": {},
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "plurality-stability/SHARP_CUT_HARDNESS_TRANSFERS.md",
+              "locator": "MAX-2-LIN(3), matching approximation boundary",
+              "role": "context",
+              "nodes": [
+                "PIS-MAX-2-LIN-3-OPTIMIZED-FOLDED-HARDNESS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "The actual published abstract states the 0.793733 approximation guarantee for MAX E2LIN3."
         }
       ],
       "internal_citations": [
@@ -869353,7 +870020,7 @@
         },
         {
           "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-          "sha256": "be5278ff6c5dd8332a295839e7c7629d1f20f064cb970faf637dfd28fc2eeea4",
+          "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
           "role": "proof",
           "claims": [
             "EXT-PIS-BORELL-FUNCTIONAL-COMPARISON",
@@ -869367,7 +870034,10 @@
             "PIS-LARGE-ALPHABET-NEGATIVE-VOTING-EXACT",
             "PIS-LARGE-ALPHABET-NEGATIVE-VOTING-DISCRETE",
             "EXT-PIS-ISAKSSON-MOSSEL-NEGATIVE-VOTING-TRANSFER",
-            "PIS-LARGE-ALPHABET-NEGATIVE-VOTING-COVARIANCE-CONTROL"
+            "PIS-LARGE-ALPHABET-NEGATIVE-VOTING-COVARIANCE-CONTROL",
+            "EXT-PIS-HEILMAN-NEGATIVE-THREE-CELL-PLANAR-PROFILES",
+            "PIS-THREE-CELL-FULL-NEGATIVE-MATCHED-PAIR-ORDINARY",
+            "PIS-THREE-CELL-FULL-NEGATIVE-MATCHED-PAIR-FRACTIONAL"
           ],
           "dependencies": [
             "PIS-FIXED-CELL-SMALL-NEGATIVE-OPTIMALITY",
@@ -869384,7 +870054,7 @@
             "VERIFY-PIS-LARGE-ALPHABET-NEGATIVE-VOTING-EXACT"
           ],
           "statements": [],
-          "explanation": "Negative Gaussian voting interval, exact scalar bound, uniform additive simplex comparison and candidate moment localization, plus the fractional consequence of Heilman's exact three-cell theorem. The orthoplex gives a quantitative obstruction to uniform localization using only the first moments. The second Hermite projection and covariance estimate give growing-k localization and a smaller global additive error. VG1 combines exponential localization and the polynomial local radius, and VG2 is its endpoint-inclusive discrete consequence. The numerical proof gives cutoff ceil(exp(3000))."
+          "explanation": "Large-alphabet negative voting estimates and exact comparison and rigidity for three-cell matched-mass pairs."
         },
         {
           "path": "plurality-stability/NEGATIVE_SMALL_CORRELATION.md",
@@ -883802,6 +884472,85 @@
           ],
           "role": "proof",
           "explanation": "Gaussian parity and quantitative cutoff tail, with a signed pair-distribution criterion for the consecutive triple lower bound."
+        },
+        {
+          "path": "plurality-stability/SHARP_CUT_HARDNESS_TRANSFERS.md",
+          "claims": [
+            "EXT-UNIQUE-GAMES-UNWEIGHTED-BIPARTITE-TRANSLATIONS",
+            "EXT-PIS-KKMO-FOLDED-TERNARY-VERIFIER",
+            "PIS-MAX-2-LIN-3-FOLDED-HARDNESS-CURVE",
+            "PIS-MAX-2-LIN-3-OPTIMIZED-FOLDED-HARDNESS",
+            "PIS-HEILMAN-MAX-3-CUT-SHARP-HARDNESS",
+            "EXT-PIS-HEILMAN-VECTOR-BORELL-RADIAL-CERTIFICATE",
+            "EXT-PIS-HNPTW-VECTOR-BORELL-REDUCTION-AND-CUT-TRANSFERS",
+            "PIS-HEILMAN-VECTOR-BORELL-ON-CERTIFIED-INTERVALS",
+            "PIS-HEILMAN-RANK-CUT-SHARP-HARDNESS",
+            "PIS-HEILMAN-FULL-QUANTUM-MAX-CUT-HARDNESS",
+            "PIS-HEILMAN-PRODUCT-STATE-QUANTUM-CUT-SDP-GAP"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "sha256": "bce379d45d5637d8149cef3924b3642838120e82c079e51186b503a0183bc279",
+          "role": "proof",
+          "explanation": "Scoped cut and SDP transfers from exact Gaussian inequalities and the imported Unique Games theorem."
+        },
+        {
+          "path": "plurality-stability/sources/heilman-2608.00333v1.pdf",
+          "claims": [
+            "EXT-PIS-HEILMAN-THREE-THROUGH-TWO-FIFTHS",
+            "EXT-PIS-HEILMAN-POSITIVE-ARC-REDUCTION-ALL-PARAMETERS",
+            "EXT-PIS-HEILMAN-THREE-FULL-NEGATIVE",
+            "EXT-PIS-HEILMAN-NEGATIVE-THREE-CELL-PLANAR-PROFILES",
+            "PIS-HEILMAN-MAX-3-CUT-SHARP-HARDNESS",
+            "PIS-MAX-2-LIN-3-FOLDED-HARDNESS-CURVE",
+            "EXT-PIS-HEILMAN-VECTOR-BORELL-RADIAL-CERTIFICATE",
+            "PIS-HEILMAN-VECTOR-BORELL-ON-CERTIFIED-INTERVALS",
+            "PIS-HEILMAN-RANK-CUT-SHARP-HARDNESS",
+            "PIS-HEILMAN-FULL-QUANTUM-MAX-CUT-HARDNESS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "sha256": "225a538b41d36176f70f166df6f412e6459826f08048393ba317cc6d8c1ee25b",
+          "role": "imported-source",
+          "explanation": "Exact arXiv:2608.00333v1 PDF and theorem locators."
+        },
+        {
+          "path": "plurality-stability/sources/openai-unique-games-adc7f124.pdf",
+          "claims": [
+            "EXT-UNIQUE-GAMES-UNWEIGHTED-BIPARTITE-TRANSLATIONS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "sha256": "04d0290a9cb7ee815060f82cf556cee893d32b5255613160ca8b8d02a5fe1289",
+          "role": "imported-source",
+          "explanation": "Exact OpenAI October 6 release manuscript on bipartite permutation Unique Games."
+        },
+        {
+          "path": "plurality-stability/sources/cut_bounds_6b720fe57bfe/certify_quantum_cut.py",
+          "claims": [
+            "EXT-PIS-HEILMAN-VECTOR-BORELL-RADIAL-CERTIFICATE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "sha256": "d0c6468a4120112a1d6b1b6067319855d0f8247aec3f936359b6f54e8ce27c58",
+          "role": "imported-source",
+          "explanation": "Unmodified upstream rational radial certificate at commit 6b720fe57bfe."
+        },
+        {
+          "path": "plurality-stability/sources/cut_bounds_6b720fe57bfe/certify_rank_k_cut.py",
+          "claims": [
+            "EXT-PIS-HEILMAN-VECTOR-BORELL-RADIAL-CERTIFICATE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "sha256": "c7e3852bf52e0c4507d36e9f8a7fcc37e7c2434f739d9257bfa93efee45b6143",
+          "role": "imported-source",
+          "explanation": "Unmodified upstream rational radial certificate at commit 6b720fe57bfe."
         }
       ]
     },

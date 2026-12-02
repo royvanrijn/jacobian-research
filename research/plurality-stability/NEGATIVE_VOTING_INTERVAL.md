@@ -886,3 +886,68 @@ transfer equality classification by itself.
 The three-cell result and (VG1) have different ranges of \(k\).
 The exact result (VG1) proves the requested eventual Gaussian
 inequality and its discrete consequence (VG2).
+
+## Full three-cell matched-mass comparison
+
+Let \(P_s(f,g)=\sum_{i=1}^3\langle f_i,T_{-s}g_i\rangle\), where
+\(d\ge2,\ 0<s\le1/2\), and the corresponding Gaussian masses agree.
+The common mass vector is free. The minimum over fractional assignments
+is \(P_s(T,T)\) for the central regular three-sector fan \(T\).
+The minimizing pairs are common orthogonal images of \((T,T)\) up to
+simultaneous label permutations and null sets. In particular the same-partition
+inequality has this equality classification.
+
+For ordinary assignments, reflect the second partition so the comparison
+is at positive correlation \(s\) with benchmark \((T,-T)\).
+The planar inequality is (53) of Heilman's v1. The proof in
+§10 gives it for \(1/43\le s\le1/2\), using the two strict
+norm bounds in Lemma 9.3 for the unrestricted symmetric radial mode
+and the mean-zero antisymmetric mode. Since \(J_*(t)>0\) for \(t>0\),
+(132)–(133) force both radial mass profiles to be constantly
+\((1/3,1/3,1/3)\) at equality. The earlier arXiv:2306.03312v3,
+§9, (54) and (65), proves the same matched-mass planar inequality and
+forces both profiles to be constant for \(0<s<1/43\). The two arguments
+cover the common endpoint by the newer certificate. Theorem 7.9 of
+arXiv:2209.11216v1 puts every ordinary minimizing pair in a common plane
+after rotation. The cylinder embedding gives the same minimum in all
+dimensions \(d\ge2\).
+[Heilman v1, Theorems 1.2 and 7.1, (53), Lemma 9.3, (132)–(133), Remark 10.1](https://arxiv.org/pdf/2608.00333v1).
+[Earlier small-correlation proof](https://arxiv.org/pdf/2306.03312v3).
+[Dimension reduction](https://arxiv.org/html/2209.11216#S7).
+
+The angular equality step can use the first-mode argument in
+[Circular balance](THREE_CELL_GLOBAL_OBSTRUCTIONS.md#circular-balance-and-compatibility-of-first-angular-moments).
+For positive radii the unnormalized angular kernel \(e^{a\cos\theta}\)
+has \(a>0\). Split it as \(ae^{-a}\cos\theta\) plus the nonnegative
+radially decreasing remainder \(e^{a\cos\theta}-ae^{-a}\cos\theta\).
+For each label the remainder is minimized by opposing arcs, by
+applying circular rearrangement to the complement of the second
+slice. For two slices of mass \(1/3\), the cosine pairing is the
+dot product of their first angular vectors. Its minimum is
+\(-(\sin(\pi/3)/\pi)^2\), achieved only if both vectors have maximal
+length and opposite direction. The unique sets attaining each
+maximal length are arcs centered in that vector direction. Equality
+of the integrated comparison forces this equality for almost every
+pair of radii. By Fubini the midpoint of each label is constant in
+radius and opposite the corresponding midpoint of the other
+partition. The arcs tile the circles, so their midpoints within
+each partition are spaced by \(2\pi/3\). Reflecting the second side
+back gives the common fan.
+
+The [purity result](NEGATIVE_VOTING_MINIMIZERS.md#matched-mass-pairs)
+gives existence and ordinariness of every minimizer of the fractional
+problem in these same dimensions and at these correlations. Thus the
+ordinary classification applies to all fractional minimizers. For
+the value comparison alone one can instead approximate \(f\) and
+\(g\) weakly by ordinary partitions, matching the corresponding
+global masses exactly by splitting the atoms of each finite
+subdivision according to the two fractional assignments. Compactness
+of \(T_{-s}\) then passes the paired functional to the limit.
+
+The negative comparison uses the author's printed finite norm
+certificate on \(1/43\le s\le1/2\). The pinned upstream
+`plur_cert.py` is already retained. The earlier local Lemma A.4
+replay concerns positive correlations and supplies no replay of
+Lemma 9.3. All-cell or four-cell statements require separate
+inputs. The positive Theorem A.1 interval is already subsumed by
+the repository's longer three-cell value interval.
