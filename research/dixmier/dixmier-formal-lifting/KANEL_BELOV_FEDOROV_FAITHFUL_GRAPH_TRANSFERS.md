@@ -5,7 +5,8 @@ Write \(A=A_1(\mathbb C)\) for the first Weyl algebra. In
 Conjecture 1.2, the assertion \(DC'_1\) says that every unital
 \(\mathbb C\)-algebra map \(A\to D\) to a complex domain Morita equivalent
 to \(A\) is an isomorphism. Theorem 2.3 identifies this assertion with
-invertibility of all endomorphisms of \(\operatorname{Mat}_2(A)\).
+invertibility of all endomorphisms of \(\operatorname{Mat}_r(A)\) for any
+fixed \(r\ge2\), equivalently for every finite matrix size.
 In particular \(DC'_1\) implies ordinary \(DC_1\) by taking \(D=A\).
 
 ## From the plane Jacobian conjecture
@@ -83,3 +84,95 @@ one such family per complex map, with a bound allowed to depend on
 that map and family. The multiplicity-one lift with constant arithmetic
 support on a dense open belongs to the separate implication in
 Theorem 1.6(ii), which assumes Conjecture 1.5.
+
+## From multiplicity-one plane graph lifts
+
+**Theorem DenseOpenPlaneGraphsGeneralizedDixmierTransfer.** Assume
+\(DC'_1\). If the graph of every complex plane Keller map admits a
+multiplicity-one lifting \(\mathcal D_{\mathbb A^2}\)-module in the
+sense of Conjecture 1.5, then \(JC_2\) holds.
+
+Here the arithmetic model has scheme-theoretic \(p\)-support equal to
+the Frobenius-twisted graph and normalized multiplicity one at every
+closed point of a dense open subset. Proposition 3.8 makes the
+characteristic-zero lift a projective left \(A_1\)-generator of rank
+one. Its right action is a unital map from \(A_1\) to the opposite of
+its left endomorphism algebra, a Morita-equivalent domain. Under
+\(DC'_1\) this map is an isomorphism, so the module is an invertible
+bimodule. By Lemmas 4.1 and 4.2 this property spreads to an arithmetic
+open subset. The support graphs on that subset identify the induced
+center isomorphisms with the Frobenius twists of the reductions of the
+Keller map. The plane inverse degree bound and the finite identities
+(22) then recover a characteristic-zero inverse. This is v2
+Theorem 1.6(ii), Proposition 3.8 and §4.2. Proposition 3.11 gives
+uniqueness up to isomorphism if such a lift exists. Its generic
+uniqueness statement also applies to two arithmetic realizations of
+the same faithful family.
+
+**Corollary DenseOpenPlaneGraphsSupplyFaithfulFamilies.** Conjecture
+1.5 supplies the bounded faithful-family premise of the other reverse
+transfer. For each map, work over a common arithmetic model for the map
+and lift and localize using Proposition 3.8 to obtain both a finite
+left presentation and the fiber identifications with the actual graph
+modules. The numbers and degrees of its relations give a common
+Berest--Wilson bound by Lemma 5.4. Choose finite closed points of
+growing characteristic avoiding the first \(i\) nonzero elements of
+the localized model at stage \(i\), as in the uniform-bound argument.
+This gives a faithful arithmetic family by restriction to the map's
+ring of definition.
+
+**Corollary PlaneAutomorphismsAdmitDenseOpenGraphLifts.** Every complex
+plane polynomial automorphism of Jacobian one admits such a lift, so
+\(JC_2\) implies Conjecture 1.5. The special affine and triangular
+decomposition and its characteristic-\(p\) center formulas yield a
+Weyl automorphism whose reductions act on the center by the pullback of
+the coefficientwise Frobenius twist of the plane automorphism.
+Spread the finite decomposition, its inverse and all its coefficients
+over an integral arithmetic base, inverting finitely many primes to
+integrate the shear polynomials. Twist the right action on the
+regular left \(A_1\)-module by the Weyl automorphism. In each remaining
+closed fiber, the center of the right action is the stated pullback
+and the annihilator of the two-factor center is precisely its graph
+ideal. The module has rank \(p^2\) over that graph center, so (11) gives
+normalized multiplicity one. Proposition 3.8 gives holonomicity in
+characteristic zero. The decomposition and center formulas are in
+[Belov-Kanel--Kontsevich, §1.1 and Propositions 2--3](https://arxiv.org/pdf/math/0512169),
+also used in Kanel-Belov--Fedorov v2 Proposition 7.1.
+
+## Prescribed arithmetic lifts of Long's map
+
+**Theorem LongPrescribedCenterNonlifting.** Let \(f\) be Long's fixed
+symplectic endomorphism of \(\mathbb A^4\) with the coordinates of v2
+§6.3. For each integer \(r\geq1\), no endomorphism of
+\(\operatorname{Mat}_r(A_2(\mathbb C))\) admits an integral finite-type
+\(\mathbb Z[1/30]\)-model over which its reductions induce
+\((f_s^{(1)})^*\) on the entire center at a Zariski-dense set of closed
+points. The graph of \(f\) also has no multiplicity-one lift with
+constant arithmetic support. These are Theorem 1.4(i) and Proposition
+6.5. The latter already rules out a left-finite bimodule with a
+projective generic left fiber of rank one if the three central
+relations for \(R,S,T\) in (40) hold along such a set. Either model
+would give that bimodule. Local nilpotence and the finite Taylor
+expansion of Lemma 6.6 recover a scalar commutator-one pair of orders
+two and three over \(F(r)(v)\), which Lemma 6.1 excludes.
+
+A spatially bounded \(\hbar\)-adic Long assignment specifies a
+classical reduction at \(\hbar=0\). Its arithmetic center at a
+nonzero specialization requires a separate comparison, as the shear
+in [Bounded realization](BOUNDED_REALIZATION.md#classical-reduction-does-not-prescribe-arithmetic-support)
+illustrates. The bounded assignment and finite \(\hbar\)-adic graph
+realization goals therefore remain open in their stated scopes.
+
+Theorem 1.4(ii) and Proposition 6.4 give a distinct counterexample to
+the general Kontsevich lifting conjecture already in base dimension
+two. The smooth closed exact affine plane
+\((v,z)\mapsto(v,2z+v^2z^2;3v^2z^4,2v^3z^3)\) in
+\(T^*\mathbb A^2\) has no multiplicity-one lift. Its cotangent
+projection is generically two-to-one. In the product of left and right
+phase planes used for the Keller graph problem, its left projection
+\((v,z)\mapsto(v,3v^2z^4)\) has generic degree four. It therefore
+leaves Conjecture 1.5 open. Corollary 5.9
+also rules out simultaneous bounds on generators, relations and
+Bernstein relation degrees for the splitting modules of these two
+specific counterexamples along any nonprincipal ultrafilter with
+characteristic tending to infinity.

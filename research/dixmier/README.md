@@ -202,7 +202,7 @@ Formal Weyl lifts, scalar mate obstructions, finite centralizers and exact quant
 | Two differential orders through twenty force Weyl generation | Internal result | proved | [Source](../jacobian/planar-degree-frontier/SMALL_PARTIAL_GCD_STANDARD_CORNERS.md) |
 | Two differential orders through twenty-three force Weyl generation | Internal result | proved | [Source](../jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_THREE.md) |
 
-**Computed obligations:** 26 unresolved; 5 resolved within their exact scope.
+**Computed obligations:** 27 unresolved; 5 resolved within their exact scope.
 
 
 Scope limits:
@@ -284,5 +284,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [For every complex plane polynomial Keller map of Jacobian one, find a finitely generated integral arithmetic model and one family of reductions to finite fields of characteristics tending to infinity, faithful in a nonprincipal ultraproduct, for which the Berest–Wilson invariants of the actual preserved splitting graph bimodules remain bounded on a set in the ultrafilter.](dixmier-formal-lifting/KANEL_BELOV_FEDOROV_FAITHFUL_GRAPH_TRANSFERS.md) — DIX-GAP-PLANE-KELLER-GRAPH-FAITHFUL-BOUNDED-FAMILY
 - **mathematical / open:** [Can the repeated moving spectral blocks admit a monodromy-preserving refinement beyond the fixed-rank divisor? The precise rational spatial refinement is controlled by the indicial translation stabilizer and has no rank-one summands.](dixmier-formal-lifting/POLYNOMIAL_WEYL_FIXED_AND_MOVING_SPECTRAL_SPLITTINGS.md) — DIX-GAP-WEYL-TRANSITIVE-POLYNOMIAL-SPECTRAL-SPLITTING
 - **mathematical / open:** [Can a nonzero differential submodule of the rank-ak or rank-bk entire-solution connection map nontrivially and horizontally to the fixed ordinary spectral jets over C((lambda^-1))?](dixmier-formal-lifting/POLYNOMIAL_WEYL_FIXED_AND_MOVING_SPECTRAL_SPLITTINGS.md) — DIX-GAP-WEYL-FIXED-SPECTRAL-FORMAL-COMPARISON
+- **mathematical / open:** [For every complex plane Keller map f with Jacobian one, find a holonomic D-module over the affine phase plane with an integral finite-type arithmetic model whose scheme-theoretic p-support is Γ_(f_s)^(1) with normalized multiplicity one at every closed point of some dense open subset. This is Kanel-Belov–Fedorov v2 Conjecture 1.5.](dixmier-formal-lifting/KANEL_BELOV_FEDOROV_FAITHFUL_GRAPH_TRANSFERS.md) — DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

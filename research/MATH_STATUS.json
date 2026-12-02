@@ -27613,7 +27613,8 @@
         "Every three-variable characteristic-zero Keller map of ordinary degree at most five is invertible. The ordinary-degree lower bound for noninvertibility is six.",
         "For a noninvertible three-variable sextic Keller map, every nonzero target-linear combination has ordinary degree at least four.",
         "The parallel-coefficient scalar r=g(x)+A(x)v with A nonconstant is excluded through degree six, and through degree seven if its degree is at least five.",
-        "In three variables the minimum ordinary degree of a noninvertible Keller map is either six or seven. The degree-seven upper bound is realized by the retained Alpöge–Gallagher example."
+        "In three variables the minimum ordinary degree of a noninvertible Keller map is either six or seven. The degree-seven upper bound is realized by the retained Alpöge–Gallagher example.",
+        "The ind-Zariski closure formula holds for every complex plane automorphism stratum of length two by the critical-value proof of Furter rigidity. See [the exact stratum ranges](../factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md#length-two-multidegree-closures)."
       ],
       "gap_ids": [
         "GAP-JACOBIAN-1",
@@ -49097,7 +49098,8 @@
         "The initial homogeneous trinomial window is also excluded at span 81 for a=1,2,40,80: the full remainder gcd is harmless and the reduced S is positive. The universal harmless-gcd assertion and finite-candidate exclusion at other supports remain open.",
         "The finite-zeta determinant comparison identifies a missing common-factor transfer lemma. An exact fully shared profile at N=15,p=127 has zero moments 14,15 and a full-rank marked Hankel matrix. Coefficient multiplication preserves the original gcd corank. The global common-factor amplification remains open; ordinary univariate binomials remain closed.",
         "The dominant initial-prime Gaussian closure propagates to finite independent-height decisions, separated clusters with a homogeneous tripled class at its assigned start, and the explicit corner formula with s=3,M=q+2. It includes every 9*89^e. Offsets and starts remain fixed when applying these cutoffs; unrestricted odd starts stay open.",
-        "Every middle-order family n=6*p^e with prime p>12 is covered, including the exceptional prime31: its entire row unit changes the leading compatibility17 to the uniform nonzero residue20 at e>=3; e=1,2 use the established prefix. This leaves the unrestricted odd-start Gaussian gate open."
+        "Every middle-order family n=6*p^e with prime p>12 is covered, including the exceptional prime31: its entire row unit changes the leading compatibility17 to the uniform nonzero residue20 at e>=3; e=1,2 use the established prefix. This leaves the unrestricted odd-start Gaussian gate open.",
+        "Paper VI v2 gives eventual nonvanishing for coupled cube and single-simplex monomial phases, and extends two retained Gamma families to eventual nonvanishing at complex parameters. See [the precise families and proof inputs](image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md)."
       ],
       "gap_ids": [
         "FACTORIAL-GENERAL-FC",
@@ -53280,6 +53282,12 @@
           "question": "Can a nonzero differential submodule of the rank-ak or rank-bk entire-solution connection map nontrivially and horizontally to the fixed ordinary spectral jets over C((lambda^-1))?",
           "source": "dixmier/dixmier-formal-lifting/POLYNOMIAL_WEYL_FIXED_AND_MOVING_SPECTRAL_SPLITTINGS.md",
           "kind": "mathematical"
+        },
+        {
+          "node": "DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT",
+          "question": "For every complex plane Keller map f with Jacobian one, find a holonomic D-module over the affine phase plane with an integral finite-type arithmetic model whose scheme-theoretic p-support is Γ_(f_s)^(1) with normalized multiplicity one at every closed point of some dense open subset. This is Kanel-Belov–Fedorov v2 Conjecture 1.5.",
+          "source": "dixmier/dixmier-formal-lifting/KANEL_BELOV_FEDOROV_FAITHFUL_GRAPH_TRANSFERS.md",
+          "kind": "mathematical"
         }
       ],
       "scope_notes": [
@@ -53371,7 +53379,8 @@
         "DIX-GAP-PLANE-KELLER-GRAPH-FAITHFUL-BOUNDED-FAMILY",
         "DIX-GAP-POLYNOMIAL-WEYL-ORDER-TEN",
         "DIX-GAP-WEYL-TRANSITIVE-POLYNOMIAL-SPECTRAL-SPLITTING",
-        "DIX-GAP-WEYL-FIXED-SPECTRAL-FORMAL-COMPARISON"
+        "DIX-GAP-WEYL-FIXED-SPECTRAL-FORMAL-COMPARISON",
+        "DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT"
       ]
     },
     {
@@ -152053,6 +152062,11 @@
             "path": "dixmier/dixmier-formal-lifting/PLANE_KELLER_GRAPH_BW_FILTRATION.md",
             "sha256": "6c7adf52ac5dc15ae898cec8b66be1bc83621b99cae83af667a19e51337da21a",
             "locator": "Source scope"
+          },
+          {
+            "path": "dixmier/dixmier-formal-lifting/KANEL_BELOV_FEDOROV_FAITHFUL_GRAPH_TRANSFERS.md",
+            "sha256": "70ebc37533bb5313b2d6aba1fe2190c86c1e1cb3b3725a62468e953cde8f3192",
+            "locator": "Prescribed arithmetic lifts of Long's map"
           }
         ],
         "origin": "internal",
@@ -153172,6 +153186,11 @@
             "path": "dixmier/dixmier-formal-lifting/PLANE_KELLER_GRAPH_BW_FILTRATION.md",
             "sha256": "6c7adf52ac5dc15ae898cec8b66be1bc83621b99cae83af667a19e51337da21a",
             "locator": "Source scope and Actual modules and arithmetic conditions"
+          },
+          {
+            "path": "dixmier/dixmier-formal-lifting/KANEL_BELOV_FEDOROV_FAITHFUL_GRAPH_TRANSFERS.md",
+            "sha256": "70ebc37533bb5313b2d6aba1fe2190c86c1e1cb3b3725a62468e953cde8f3192",
+            "locator": "Prescribed arithmetic lifts of Long's map"
           }
         ],
         "origin": "internal",
@@ -307138,7 +307157,7 @@
         "sources": [
           {
             "path": "dixmier/dixmier-formal-lifting/KANEL_BELOV_FEDOROV_FAITHFUL_GRAPH_TRANSFERS.md",
-            "sha256": "5d8134b6a5a60526573cf25e89d28b0f4ae1d9153768119f074c17a43d388f45",
+            "sha256": "70ebc37533bb5313b2d6aba1fe2190c86c1e1cb3b3725a62468e953cde8f3192",
             "locator": "FaithfulBoundedGraphsGeneralizedDixmierTransfer"
           }
         ]
@@ -307158,7 +307177,7 @@
         "sources": [
           {
             "path": "dixmier/dixmier-formal-lifting/KANEL_BELOV_FEDOROV_FAITHFUL_GRAPH_TRANSFERS.md",
-            "sha256": "5d8134b6a5a60526573cf25e89d28b0f4ae1d9153768119f074c17a43d388f45",
+            "sha256": "70ebc37533bb5313b2d6aba1fe2190c86c1e1cb3b3725a62468e953cde8f3192",
             "locator": "FaithfulBoundedGraphsGeneralizedDixmierTransfer"
           }
         ]
@@ -342326,6 +342345,552 @@
           }
         ],
         "assessment": "Internal written proof and scoped source application review. The Gaussian pair comparison uses the displayed ZF and G inputs. External review and formal verification remain pending."
+      },
+      {
+        "id": "FACT-FURTER-TWO-FACTOR-RIGIDITY",
+        "title": "Furter rigidity for every pair of degree bounds",
+        "scope": "For m,n>=1 and normalized polynomials a=z+O(z^2), b=z+O(z^2) over a characteristic-zero field with degrees at most m+1,n+1, the condition a(b(z))=z+O(z^(m+n+2)) forces a=b=z. This is R(m,n); every inverse R(m) window follows.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "derived_theorem",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
+            "sha256": "a1a3314d5d43fefdaadac5a3afca499c2131d81ef5157b10397e63235e291e0d",
+            "locator": "Two-factor rigidity"
+          },
+          {
+            "path": "factorial/image-rigidity/sources/barez-2611.01318v1.pdf",
+            "sha256": "254582172a72987f15ee73f3807223c261744e8e8964cf8cfe56807bd626c7f8",
+            "locator": "Theorem 1.2, Corollary 1.3 and Remark 4.2"
+          }
+        ]
+      },
+      {
+        "id": "FACT-FURTER-COMPOSITION-COEFFICIENT-MAP",
+        "title": "Finite flat composition-coefficient map",
+        "scope": "For m,n>=1 over C, the normalized polynomial coefficient map from the m+n coefficients of a,b to the first m+n nonlinear coefficients of a∘b is finite flat and surjective of degree binomial(m+n,m). Each fiber has that scheme length and the generic geometric fiber consists of that many distinct points.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "derived_theorem",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
+            "sha256": "a1a3314d5d43fefdaadac5a3afca499c2131d81ef5157b10397e63235e291e0d",
+            "locator": "Finite flat composition map and sharp contact"
+          },
+          {
+            "path": "factorial/image-rigidity/sources/barez-2611.01318v1.pdf",
+            "sha256": "254582172a72987f15ee73f3807223c261744e8e8964cf8cfe56807bd626c7f8",
+            "locator": "Corollary 6.1"
+          }
+        ]
+      },
+      {
+        "id": "FACT-FURTER-SHARP-COMPOSITION-CONTACT",
+        "title": "Sharpness of the composition contact bound",
+        "scope": "For every pair of positive degrees with at least one degree at least two, normalized complex polynomials of those degrees attain contact order deg(a)+deg(b)-1 with the identity.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "derived_theorem",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
+            "sha256": "a1a3314d5d43fefdaadac5a3afca499c2131d81ef5157b10397e63235e291e0d",
+            "locator": "Finite flat composition map and sharp contact"
+          },
+          {
+            "path": "factorial/image-rigidity/sources/barez-2611.01318v1.pdf",
+            "sha256": "254582172a72987f15ee73f3807223c261744e8e8964cf8cfe56807bd626c7f8",
+            "locator": "Corollary 6.2 and degree-one case"
+          }
+        ]
+      },
+      {
+        "id": "EXT-FURTER-THEOREM-B",
+        "title": "Furter's length-two closure criterion",
+        "scope": "For complex plane polynomial automorphisms and m,n>=1, Furter's Theorem B implies from R(m,n) that the ind-Zariski closure of G_(m+1,n+1) is the union of strata G_e for e below (m+1,n+1) in his order.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "jacobian",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
+            "sha256": "a1a3314d5d43fefdaadac5a3afca499c2131d81ef5157b10397e63235e291e0d",
+            "locator": "Length-two multidegree closures, Furter's published theorem and proof locator"
+          }
+        ],
+        "citation": "J.-P. Furter, Polynomial composition rigidity and plane polynomial automorphisms, J. London Math. Soc.(2)91(1)(2015),180–202, doi:10.1112/jlms/jdu064; published online1December2014."
+      },
+      {
+        "id": "JAC-LENGTH-TWO-POLYDEGREE-CLOSURE",
+        "title": "Length-two polydegree closures over C",
+        "scope": "For d1,d2>=2, the ind-Zariski closure of G_(d1,d2) in Aut(A^2_C) is the union of the affine stratum, singleton strata G_(s) for 2<=s<=d1+d2-1, and G_(u,v) for 2<=u<=d1 and 2<=v<=d2. The general higher-length closure equality is outside this scope.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "derived_theorem",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
+            "sha256": "a1a3314d5d43fefdaadac5a3afca499c2131d81ef5157b10397e63235e291e0d",
+            "locator": "Length-two multidegree closures"
+          },
+          {
+            "path": "factorial/image-rigidity/sources/barez-2611.01318v1.pdf",
+            "sha256": "254582172a72987f15ee73f3807223c261744e8e8964cf8cfe56807bd626c7f8",
+            "locator": "Corollary 7.2"
+          }
+        ]
+      },
+      {
+        "id": "FACT-PRODUCT-TIMES-LINEAR-SFC",
+        "title": "Strong Factorial windows for a product times a linear form",
+        "scope": "For r>=1 and 0≠μ∈C^r, f=(∏X_i)(∑μ_i X_i) with s nonzero coefficients has a nonzero factorial moment in every window of s consecutive positive indices. The internal critical-value refinement can replace s by the number of distinct critical values of z∏(1−μ_i z).",
+        "kind": "claim",
+        "status": "open",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "derived_theorem",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
+            "sha256": "a1a3314d5d43fefdaadac5a3afca499c2131d81ef5157b10397e63235e291e0d",
+            "locator": "Factorial windows and simplex Taylor coefficients"
+          },
+          {
+            "path": "factorial/image-rigidity/sources/barez-2611.01318v1.pdf",
+            "sha256": "254582172a72987f15ee73f3807223c261744e8e8964cf8cfe56807bd626c7f8",
+            "locator": "Corollary 8.2, term-count window"
+          }
+        ]
+      },
+      {
+        "id": "FACT-PRODUCT-TIMES-LINEAR-SIMPLEX-TAYLOR-WINDOWS",
+        "title": "Simplex Taylor windows for a product times a linear form",
+        "scope": "For f=(∏X_i)(∑μ_i X_i) with nonzero μ∈C^r and s active terms, the standard coordinate simplex period P(z)=∫exp(z f(t))dt has a nonzero Taylor coefficient in every s consecutive positive degrees. Equivalently P^(k)(0)=L(f^k)/Γ((r+1)k+r) at each positive k.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "derived_theorem",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
+            "sha256": "a1a3314d5d43fefdaadac5a3afca499c2131d81ef5157b10397e63235e291e0d",
+            "locator": "Factorial windows and simplex Taylor coefficients"
+          }
+        ]
+      },
+      {
+        "id": "FACT-FURTER-R3-ALL-INVERSE-COMPLETE-INTERSECTIONS",
+        "title": "Furter R(3) inverse fibers at every index",
+        "scope": "For every d>=2 in characteristic zero, the ideal in the three normalized quartic coefficients generated by the coefficients of z^d,z^(d+1),z^(d+2) of its formal compositional inverse has radical the origin ideal. With variable weights 1,2,3 the resulting weighted complete intersection has length binomial(d+2,3) and socle weight 3d−3. This includes the previously certified finite window range.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "derived_theorem",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
+            "sha256": "a1a3314d5d43fefdaadac5a3afca499c2131d81ef5157b10397e63235e291e0d",
+            "locator": "Two-factor rigidity, all-index R(3) complete intersection"
+          }
+        ]
+      },
+      {
+        "id": "DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT",
+        "title": "Dense-open multiplicity-one plane Keller graph lifts",
+        "scope": "For every complex plane Keller map f with Jacobian one, find a holonomic D-module over the affine phase plane with an integral finite-type arithmetic model whose scheme-theoretic p-support is Γ_(f_s)^(1) with normalized multiplicity one at every closed point of some dense open subset. This is Kanel-Belov–Fedorov v2 Conjecture 1.5.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "dixmier",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "sources": [
+          {
+            "path": "dixmier/dixmier-formal-lifting/sources/kanel-belov-fedorov-2610.33919v2.pdf",
+            "sha256": "63dc81223e1b711d6b2cf01b38390a013838c6eca76f33404c6f8d82ff700ed2",
+            "locator": "Definitions in §1.3, Conjecture 1.5 and Proposition 3.8"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "next_action": "Construct the prescribed graph module on a dense arithmetic open for every plane Keller map. Existing faithful-family criteria require realization only along one suitable ultrafilter."
+      },
+      {
+        "id": "DIX-EXT-KF-DENSE-OPEN-GRAPH-UNIQUENESS",
+        "title": "Uniqueness for multiplicity-one plane graph lifts",
+        "scope": "For a fixed complex plane Keller map with Jacobian one, two holonomic D-module lifts of its graph with the prescribed scheme-theoretic arithmetic p-support and normalized multiplicity one are isomorphic. The common-family uniqueness in Proposition 3.11 uses a Zariski-dense set of matching actual graph-module fibers.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "dixmier",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "dixmier/dixmier-formal-lifting/sources/kanel-belov-fedorov-2610.33919v2.pdf",
+            "sha256": "63dc81223e1b711d6b2cf01b38390a013838c6eca76f33404c6f8d82ff700ed2",
+            "locator": "Proposition 3.11 and §§3.5–3.6"
+          }
+        ],
+        "citation": "Alexey Kanel-Belov and Timofey Fedorov, arXiv:2610.33919v2, 20 November 2026. First version 24 October 2026."
+      },
+      {
+        "id": "DIX-KF-DENSE-OPEN-GRAPH-TRANSFER",
+        "title": "Generalized DC'1 with dense-open plane graph lifts implies JC2",
+        "scope": "If every complex Jacobian-one plane Keller graph admits a dense-open multiplicity-one arithmetic lift and generalized DC'1 holds, then JC2 holds.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "dixmier",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "dixmier/dixmier-formal-lifting/KANEL_BELOV_FEDOROV_FAITHFUL_GRAPH_TRANSFERS.md",
+            "sha256": "70ebc37533bb5313b2d6aba1fe2190c86c1e1cb3b3725a62468e953cde8f3192",
+            "locator": "DenseOpenPlaneGraphsGeneralizedDixmierTransfer"
+          },
+          {
+            "path": "dixmier/dixmier-formal-lifting/sources/kanel-belov-fedorov-2610.33919v2.pdf",
+            "sha256": "63dc81223e1b711d6b2cf01b38390a013838c6eca76f33404c6f8d82ff700ed2",
+            "locator": "Theorem 1.6(ii) and §4.2"
+          }
+        ],
+        "citation": "Alexey Kanel-Belov and Timofey Fedorov, arXiv:2610.33919v2, 20 November 2026. First version 24 October 2026."
+      },
+      {
+        "id": "DIX-KF-DENSE-OPEN-TO-FAITHFUL-FAMILIES",
+        "title": "Dense-open plane graph lifts supply bounded faithful families",
+        "scope": "A multiplicity-one dense-open arithmetic lift of a complex Jacobian-one plane Keller graph supplies one faithful family of the actual graph bimodules with a common Berest–Wilson bound. Therefore Conjecture 1.5 supplies the faithful-family premise of the alternative transfer.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "dixmier",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "dixmier/dixmier-formal-lifting/KANEL_BELOV_FEDOROV_FAITHFUL_GRAPH_TRANSFERS.md",
+            "sha256": "70ebc37533bb5313b2d6aba1fe2190c86c1e1cb3b3725a62468e953cde8f3192",
+            "locator": "DenseOpenPlaneGraphsSupplyFaithfulFamilies"
+          },
+          {
+            "path": "dixmier/dixmier-formal-lifting/sources/kanel-belov-fedorov-2610.33919v2.pdf",
+            "sha256": "63dc81223e1b711d6b2cf01b38390a013838c6eca76f33404c6f8d82ff700ed2",
+            "locator": "Proposition 3.8 and Lemma 5.4"
+          }
+        ]
+      },
+      {
+        "id": "DIX-KF-PLANE-AUTOMORPHISM-GRAPH-LIFT",
+        "title": "Multiplicity-one arithmetic graph lifts for plane symplectic automorphisms",
+        "scope": "For each complex plane polynomial automorphism of Jacobian one there is a multiplicity-one dense-open graph lift, obtained from the regular left Weyl module by the compatible Weyl automorphism on the right. Thus JC2 is sufficient for the assertion of Conjecture 1.5.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "dixmier",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "dixmier/dixmier-formal-lifting/KANEL_BELOV_FEDOROV_FAITHFUL_GRAPH_TRANSFERS.md",
+            "sha256": "70ebc37533bb5313b2d6aba1fe2190c86c1e1cb3b3725a62468e953cde8f3192",
+            "locator": "PlaneAutomorphismsAdmitDenseOpenGraphLifts"
+          },
+          {
+            "path": "dixmier/dixmier-formal-lifting/sources/kanel-belov-fedorov-2610.33919v2.pdf",
+            "sha256": "63dc81223e1b711d6b2cf01b38390a013838c6eca76f33404c6f8d82ff700ed2",
+            "locator": "Propositions 3.8 and 7.1"
+          }
+        ]
+      },
+      {
+        "id": "DIX-EXT-KF-LONG-PRESCRIBED-CENTER-NONLIFTING",
+        "title": "No prescribed arithmetic Long graph lift or matrix center lift",
+        "scope": "For Long's exact complex symplectic map, its graph has no multiplicity-one lift of constant arithmetic support. For every integer r>=1 no endomorphism of Mat_r(A2(C)) has an integral finite-type Z[1/30] model with reduction equal on the entire center to pullback by the specified Frobenius twist on a Zariski-dense set of closed points. Proposition 6.5 also excludes the left-finite rank-one projective generic bimodule satisfying the three exact R,S,T central relations (40) on such a set.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "dixmier",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "dixmier/dixmier-formal-lifting/KANEL_BELOV_FEDOROV_FAITHFUL_GRAPH_TRANSFERS.md",
+            "sha256": "70ebc37533bb5313b2d6aba1fe2190c86c1e1cb3b3725a62468e953cde8f3192",
+            "locator": "LongPrescribedCenterNonlifting"
+          },
+          {
+            "path": "dixmier/dixmier-formal-lifting/sources/kanel-belov-fedorov-2610.33919v2.pdf",
+            "sha256": "63dc81223e1b711d6b2cf01b38390a013838c6eca76f33404c6f8d82ff700ed2",
+            "locator": "Theorem 1.4(i), Proposition 6.5, (40), Lemmas 6.1 and 6.6"
+          }
+        ],
+        "citation": "Alexey Kanel-Belov and Timofey Fedorov, arXiv:2610.33919v2, 20 November 2026. First version 24 October 2026."
+      },
+      {
+        "id": "DIX-EXT-KF-KONTSEVICH-PLANE-NONLIFTING",
+        "title": "A smooth exact affine Lagrangian plane has no multiplicity-one lift",
+        "scope": "The specific smooth closed exact affine Lagrangian plane in T* A^2 of (3) and its stated products with cotangent fibers in all base dimensions >=2 have no multiplicity-one lift of constant arithmetic support. Corollary 5.9 excludes uniformly bounded presentations for the prescribed splitting modules of the two §6 counterexamples along nonprincipal ultrafilters with growing characteristic.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "dixmier",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "dixmier/dixmier-formal-lifting/KANEL_BELOV_FEDOROV_FAITHFUL_GRAPH_TRANSFERS.md",
+            "sha256": "70ebc37533bb5313b2d6aba1fe2190c86c1e1cb3b3725a62468e953cde8f3192",
+            "locator": "Prescribed arithmetic lifts of Long's map, final paragraph"
+          },
+          {
+            "path": "dixmier/dixmier-formal-lifting/sources/kanel-belov-fedorov-2610.33919v2.pdf",
+            "sha256": "63dc81223e1b711d6b2cf01b38390a013838c6eca76f33404c6f8d82ff700ed2",
+            "locator": "Theorem 1.4(ii), Corollary 5.9, Proposition 6.4 and §6.4"
+          }
+        ],
+        "citation": "Alexey Kanel-Belov and Timofey Fedorov, arXiv:2610.33919v2, 20 November 2026. First version 24 October 2026."
+      },
+      {
+        "id": "EXT-EIT-VI-EVENTUAL-SPECIALIZATION",
+        "title": "Specialization of eventual nonvanishing to complex parameters",
+        "scope": "Let M_m be a sequence of regular functions on an affine finite-type parameter space defined over Qbar and U a Zariski-open subset defined over Qbar. If every algebraic point in U has only finitely many zero values in the indexed sequence, then every complex point does. The conclusion is pointwise in the parameters.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/sources/long-le-blanc-2612.00058v2.pdf",
+            "sha256": "57cc0537f8213d9c1d0c9dc8e43a2eeb1c9b21d70dda274399c86b5f2076fb0b",
+            "locator": "Lemma 9.1"
+          },
+          {
+            "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
+            "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+            "locator": "Transfer from algebraic to complex parameters"
+          }
+        ],
+        "citation": "Christopher D. Long and Antoine-Auguste Le Blanc, Hexagon 2612.00058v2, December 2026; earlier repository edition also retained."
+      },
+      {
+        "id": "EXT-EIT-VI-GAMMA-FIRST-RADIAL-CORRECTION",
+        "title": "First flat radial correction for positive integer Gamma shapes",
+        "scope": "For f=S^D+lower homogeneous layers with fixed D>=2 and n>=1 positive integer Gamma shapes, the normalized moments have expansion I0+I1/m+O(m^-2), uniformly on bounded layer coefficients. I0 is the weighted simplex exponential integral of the next-to-top layer A divided by D. The I1 integrand multiplies the same exponential by B/D^2−(D−1)A^2/(2D^3)−(sum of shapes−1)A/D^2 for the degree-(D−2) layer B. If I0=0 and I1≠0, eventual nonvanishing follows.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/sources/long-le-blanc-2612.00058v2.pdf",
+            "sha256": "57cc0537f8213d9c1d0c9dc8e43a2eeb1c9b21d70dda274399c86b5f2076fb0b",
+            "locator": "Theorem 2.1, Proposition 2.3 and Corollary 2.5"
+          },
+          {
+            "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
+            "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+            "locator": "Radial correction and the remaining elliptic questions"
+          }
+        ],
+        "citation": "Christopher D. Long and Antoine-Auguste Le Blanc, Hexagon 2612.00058v2, December 2026; earlier repository edition also retained."
+      },
+      {
+        "id": "FACT-EIT-VI-CUBE-LINEAR-RELATIONS",
+        "title": "Linear relations among coupled monomial cube periods",
+        "scope": "For a finite set of distinct nonzero algebraic scales λ, rational exponent tuples a with all a_i>=1, and algebraic coefficients c_(λ,a), the sum of c_(λ,a)∫_[0,1]^r exp(λ∏u_i^a_i)du is algebraic iff for each λ the rational function ∑_a c_(λ,a)∏(1+a_i T)^(-1) is zero, in which case the sum is zero. In particular every single such period is transcendental. For positive rational exponents and independent rational Beta(ρ_i,1) densities with algebraic polynomial markers, the partial-fraction basis algorithm decides algebraicity and returns the value if algebraic.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "derived_theorem",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/sources/long-le-blanc-2612.00058v2.pdf",
+            "sha256": "57cc0537f8213d9c1d0c9dc8e43a2eeb1c9b21d70dda274399c86b5f2076fb0b",
+            "locator": "Proposition 8.3 and Corollary 8.4"
+          },
+          {
+            "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
+            "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+            "locator": "Coupled cube periods and their factorial moments"
+          }
+        ]
+      },
+      {
+        "id": "FACT-EIT-VI-CUBE-COMPLEX-SCALE-MOMENTS",
+        "title": "Eventual factorial nonvanishing for coupled monomial block phases",
+        "scope": "For r>=1 and positive integers a_i, let S_i=X_i+Y_i, d_1=a_1+1, d_i=a_i for i>1, D=∑d_i. For every ξ∈C and complex polynomial R of degree at most D−2, f=∏S_i^d_i+d_1 ξ∏X_i^a_i+R has only finitely many zero positive factorial moments. At algebraic ξ the leading normalized limit is nonzero.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "derived_theorem",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/sources/long-le-blanc-2612.00058v2.pdf",
+            "sha256": "57cc0537f8213d9c1d0c9dc8e43a2eeb1c9b21d70dda274399c86b5f2076fb0b",
+            "locator": "Corollary 8.4, factorial application"
+          },
+          {
+            "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
+            "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+            "locator": "Coupled cube periods and their factorial moments"
+          }
+        ]
+      },
+      {
+        "id": "EXT-SALIKHOV-HYPERGEOMETRIC-E-FUNCTION-INDEPENDENCE",
+        "title": "Salikhov's t=1 criterion for hypergeometric E-functions",
+        "scope": "In Salikhov's equation (1) with t=1 and l>=0, rational upper and shifted lower parameters satisfying the admissibility exclusions and ν_j−λ_i∉Z for every pair give algebraic independence of the function and its first l derivatives at every nonzero algebraic argument.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
+            "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+            "locator": "Single-simplex periods and their factorial moments, Salikhov equation (1) and Theorem 1"
+          }
+        ],
+        "citation": "V. Kh. Salikhov, Math. USSR-Sb. 69 (1991), 203–226, Theorem 1, t=1."
+      },
+      {
+        "id": "FACT-EIT-VI-SIMPLEX-MONOMIAL-INDEPENDENCE",
+        "title": "Algebraic independence for specified simplex monomial periods",
+        "scope": "For d>=2, positive rational Dirichlet shapes β_i and positive integer powers a_i, let Ψ(z)=E exp(z∏T_i^a_i). Form U={(β_i+h)/a_i} and V={1}∪{(∑β_i+h)/(∑a_i)} with the index ranges of Proposition 8.5, retaining multiplicities and cancelling common entries. If no residual denominator minus a residual numerator parameter is an integer, the derivatives of orders 0 through |V'|−1 are algebraically independent at every nonzero algebraic scale. For uniform shapes and all powers q>=1 equal this gives orders 0 through q(d−1)−1 for the coordinate-measure period.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "derived_theorem",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/sources/long-le-blanc-2612.00058v2.pdf",
+            "sha256": "57cc0537f8213d9c1d0c9dc8e43a2eeb1c9b21d70dda274399c86b5f2076fb0b",
+            "locator": "Proposition 8.5 and Corollary 8.6"
+          },
+          {
+            "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
+            "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+            "locator": "Single-simplex periods and their factorial moments"
+          }
+        ]
+      },
+      {
+        "id": "FACT-EIT-VI-SIMPLEX-COMPLEX-SCALE-MOMENTS",
+        "title": "Eventual factorial nonvanishing for powers of the simplex coordinate product",
+        "scope": "For d>=2 and integer q>=1, every ξ∈C and complex polynomial R of degree at most dq−1 give only finitely many zero positive factorial moments for f=S^(dq+1)+(dq+1)ξ(∏X_i)^q+R. The radial limit is nonzero at every algebraic ξ.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "derived_theorem",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/sources/long-le-blanc-2612.00058v2.pdf",
+            "sha256": "57cc0537f8213d9c1d0c9dc8e43a2eeb1c9b21d70dda274399c86b5f2076fb0b",
+            "locator": "Corollary 8.6"
+          },
+          {
+            "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
+            "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+            "locator": "Single-simplex periods and their factorial moments"
+          }
+        ]
+      },
+      {
+        "id": "FACT-EIT-VI-MOMENT-SCALE-DEPENDENCE",
+        "title": "No uniform eventual threshold for the two monomial phase families",
+        "scope": "In the stated cube and simplex moment families, a scale transcendental over the coefficient field of the fixed remainder gives nonzero moments at every positive index. With zero remainder each odd index has a negative real algebraic scale giving a zero at that index, excluding a uniform threshold even over negative real algebraic scales.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/sources/long-le-blanc-2612.00058v2.pdf",
+            "sha256": "57cc0537f8213d9c1d0c9dc8e43a2eeb1c9b21d70dda274399c86b5f2076fb0b",
+            "locator": "Corollary 8.7"
+          },
+          {
+            "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
+            "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+            "locator": "Single-simplex periods and their factorial moments, dependence on scale"
+          }
+        ],
+        "citation": "Christopher D. Long and Antoine-Auguste Le Blanc, Hexagon 2612.00058v2, December 2026; earlier repository edition also retained."
+      },
+      {
+        "id": "FACT-EIT-VI-HIGH-DEGREE-FLAT-GAMMA-COMPLEX-EVENTUAL",
+        "title": "Eventual nonvanishing at complex coefficients for high-degree flat Gamma phases",
+        "scope": "Let X_i be independent Gamma(α_i,1) with n>=2 positive integer shapes and N=∑α_i. For S=∑X_i, complex polynomial p of degree at least N, complex linear L with L/S nonconstant on S=1, D>=deg(p)+1, and complex R of degree at most D−2, f=S^D+D S^(D−1)p(L/S)+R has only finitely many zero positive Gamma moments.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "derived_theorem",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
+            "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+            "locator": "Transfer from algebraic to complex parameters, high-degree affine-coordinate Gamma family"
+          }
+        ]
+      },
+      {
+        "id": "FACT-EIT-VI-SQUAREFREE-BLOCK-GAMMA-COMPLEX-EVENTUAL",
+        "title": "Eventual nonvanishing at complex scale for squarefree block Gamma phases",
+        "scope": "For every member of family (6) in COUPLED_BLOCK_PERIODS.tex with fixed positive algebraic inactive Gamma shapes, arbitrary complex scale and the original arbitrary complex K,R terms, only finitely many positive Gamma moments vanish. All-shapes-one is the factorial case.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "derived_theorem",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
+            "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+            "locator": "Transfer from algebraic to complex parameters, squarefree block Gamma family"
+          }
+        ]
       }
     ],
     "implications": [
@@ -509229,7 +509794,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "dixmier/dixmier-formal-lifting/KANEL_BELOV_FEDOROV_FAITHFUL_GRAPH_TRANSFERS.md",
-          "sha256": "5d8134b6a5a60526573cf25e89d28b0f4ae1d9153768119f074c17a43d388f45",
+          "sha256": "70ebc37533bb5313b2d6aba1fe2190c86c1e1cb3b3725a62468e953cde8f3192",
           "locator": "UniformPlaneGraphBoundSuppliesFaithfulFamilies"
         }
       },
@@ -509243,7 +509808,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "dixmier/dixmier-formal-lifting/KANEL_BELOV_FEDOROV_FAITHFUL_GRAPH_TRANSFERS.md",
-          "sha256": "5d8134b6a5a60526573cf25e89d28b0f4ae1d9153768119f074c17a43d388f45",
+          "sha256": "70ebc37533bb5313b2d6aba1fe2190c86c1e1cb3b3725a62468e953cde8f3192",
           "locator": "Opening definition, with D=A"
         }
       },
@@ -509287,7 +509852,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "dixmier/dixmier-formal-lifting/KANEL_BELOV_FEDOROV_FAITHFUL_GRAPH_TRANSFERS.md",
-          "sha256": "5d8134b6a5a60526573cf25e89d28b0f4ae1d9153768119f074c17a43d388f45",
+          "sha256": "70ebc37533bb5313b2d6aba1fe2190c86c1e1cb3b3725a62468e953cde8f3192",
           "locator": "PlaneJacobianToGeneralizedDixmierTransfer"
         }
       },
@@ -509302,7 +509867,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "dixmier/dixmier-formal-lifting/KANEL_BELOV_FEDOROV_FAITHFUL_GRAPH_TRANSFERS.md",
-          "sha256": "5d8134b6a5a60526573cf25e89d28b0f4ae1d9153768119f074c17a43d388f45",
+          "sha256": "70ebc37533bb5313b2d6aba1fe2190c86c1e1cb3b3725a62468e953cde8f3192",
           "locator": "FaithfulBoundedGraphsGeneralizedDixmierTransfer"
         }
       },
@@ -509316,7 +509881,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "dixmier/dixmier-formal-lifting/KANEL_BELOV_FEDOROV_FAITHFUL_GRAPH_TRANSFERS.md",
-          "sha256": "5d8134b6a5a60526573cf25e89d28b0f4ae1d9153768119f074c17a43d388f45",
+          "sha256": "70ebc37533bb5313b2d6aba1fe2190c86c1e1cb3b3725a62468e953cde8f3192",
           "locator": "UniformPlaneGraphBoundSuppliesFaithfulFamilies"
         }
       },
@@ -549143,6 +549708,226 @@
         },
         "dependency_coverage": "partial",
         "assessment": "Internal written proof and scoped source application review. The Gaussian pair comparison uses the displayed ZF and G inputs. External review and formal verification remain pending."
+      },
+      {
+        "id": "CRITICAL-VALUES-TO-FURTER-TWO-FACTOR-RIGIDITY",
+        "premises": [
+          "FACT-RIGIDITY-CRITICAL-VALUES-THM-COMPOSITION"
+        ],
+        "conclusion": "FACT-FURTER-TWO-FACTOR-RIGIDITY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
+          "sha256": "a1a3314d5d43fefdaadac5a3afca499c2131d81ef5157b10397e63235e291e0d",
+          "locator": "Two-factor rigidity"
+        }
+      },
+      {
+        "id": "FURTER-RIGIDITY-TO-FINITE-FLAT-COMPOSITION-MAP",
+        "premises": [
+          "FACT-FURTER-TWO-FACTOR-RIGIDITY"
+        ],
+        "conclusion": "FACT-FURTER-COMPOSITION-COEFFICIENT-MAP",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
+          "sha256": "a1a3314d5d43fefdaadac5a3afca499c2131d81ef5157b10397e63235e291e0d",
+          "locator": "Proof of the finite flat composition map"
+        }
+      },
+      {
+        "id": "FINITE-FLAT-COMPOSITION-MAP-TO-SHARP-CONTACT",
+        "premises": [
+          "FACT-FURTER-COMPOSITION-COEFFICIENT-MAP",
+          "FACT-RIGIDITY-CRITICAL-VALUES-THM-COMPOSITION"
+        ],
+        "conclusion": "FACT-FURTER-SHARP-COMPOSITION-CONTACT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
+          "sha256": "a1a3314d5d43fefdaadac5a3afca499c2131d81ef5157b10397e63235e291e0d",
+          "locator": "Fiber with last coordinate one and all earlier coordinates zero"
+        }
+      },
+      {
+        "id": "FURTER-RIGIDITY-TO-LENGTH-TWO-POLYDEGREE-CLOSURE",
+        "premises": [
+          "FACT-FURTER-TWO-FACTOR-RIGIDITY",
+          "EXT-FURTER-THEOREM-B"
+        ],
+        "conclusion": "JAC-LENGTH-TWO-POLYDEGREE-CLOSURE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
+          "sha256": "a1a3314d5d43fefdaadac5a3afca499c2131d81ef5157b10397e63235e291e0d",
+          "locator": "Length-two multidegree closures"
+        }
+      },
+      {
+        "id": "FURTER-INVERSE-WINDOW-TO-PRODUCT-TIMES-LINEAR-SFC",
+        "premises": [
+          "FACT-RIGIDITY-CRITICAL-VALUES-COR-RIGIDITY",
+          "FACT-RIGIDITY-CRITICAL-VALUES-COR-REFINED"
+        ],
+        "conclusion": "FACT-PRODUCT-TIMES-LINEAR-SFC",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
+          "sha256": "a1a3314d5d43fefdaadac5a3afca499c2131d81ef5157b10397e63235e291e0d",
+          "locator": "Edo–van den Essen bridge and critical-value refinement"
+        }
+      },
+      {
+        "id": "PRODUCT-TIMES-LINEAR-SFC-TO-SIMPLEX-TAYLOR-WINDOWS",
+        "premises": [
+          "FACT-PRODUCT-TIMES-LINEAR-SFC"
+        ],
+        "conclusion": "FACT-PRODUCT-TIMES-LINEAR-SIMPLEX-TAYLOR-WINDOWS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
+          "sha256": "a1a3314d5d43fefdaadac5a3afca499c2131d81ef5157b10397e63235e291e0d",
+          "locator": "Homogeneity and the exact Dirichlet moment normalization"
+        }
+      },
+      {
+        "id": "FURTER-INVERSE-RIGIDITY-TO-ALL-R3-COMPLETE-INTERSECTIONS",
+        "premises": [
+          "FACT-RIGIDITY-CRITICAL-VALUES-COR-RIGIDITY"
+        ],
+        "conclusion": "FACT-FURTER-R3-ALL-INVERSE-COMPLETE-INTERSECTIONS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
+          "sha256": "a1a3314d5d43fefdaadac5a3afca499c2131d81ef5157b10397e63235e291e0d",
+          "locator": "Two-factor rigidity, coefficient weights and Hilbert series"
+        }
+      },
+      {
+        "id": "KF-DENSE-OPEN-GRAPHS-TO-FAITHFUL-BOUNDED-FAMILIES",
+        "premises": [
+          "DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT",
+          "DIX-KF-DENSE-OPEN-TO-FAITHFUL-FAMILIES"
+        ],
+        "conclusion": "DIX-GAP-PLANE-KELLER-GRAPH-FAITHFUL-BOUNDED-FAMILY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "dixmier/dixmier-formal-lifting/KANEL_BELOV_FEDOROV_FAITHFUL_GRAPH_TRANSFERS.md",
+          "sha256": "70ebc37533bb5313b2d6aba1fe2190c86c1e1cb3b3725a62468e953cde8f3192",
+          "locator": "DenseOpenPlaneGraphsSupplyFaithfulFamilies"
+        }
+      },
+      {
+        "id": "BEUKERS-TO-EIT-VI-CUBE-LINEAR-RELATIONS",
+        "premises": [
+          "EXT-EIT-BEUKERS-POLYNOMIAL-LIFTING"
+        ],
+        "conclusion": "FACT-EIT-VI-CUBE-LINEAR-RELATIONS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
+          "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+          "locator": "Coupled cube periods and their factorial moments, pole separation, shifts and specialization"
+        }
+      },
+      {
+        "id": "CUBE-PERIOD-AND-BLOCK-RADIAL-TO-COMPLEX-MOMENTS",
+        "premises": [
+          "FACT-EIT-VI-CUBE-LINEAR-RELATIONS",
+          "FACT-COUPLED-BLOCK-PERIODS-THM-BLOCK",
+          "EXT-EIT-VI-EVENTUAL-SPECIALIZATION"
+        ],
+        "conclusion": "FACT-EIT-VI-CUBE-COMPLEX-SCALE-MOMENTS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
+          "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+          "locator": "Coupled cube periods and their factorial moments, normalized phase and specialization"
+        }
+      },
+      {
+        "id": "SALIKHOV-TO-EIT-VI-SIMPLEX-MONOMIAL-INDEPENDENCE",
+        "premises": [
+          "EXT-SALIKHOV-HYPERGEOMETRIC-E-FUNCTION-INDEPENDENCE"
+        ],
+        "conclusion": "FACT-EIT-VI-SIMPLEX-MONOMIAL-INDEPENDENCE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
+          "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+          "locator": "Single-simplex periods and their factorial moments, parameter cancellation"
+        }
+      },
+      {
+        "id": "SIMPLEX-MONOMIAL-INDEPENDENCE-TO-COMPLEX-MOMENTS",
+        "premises": [
+          "FACT-EIT-VI-SIMPLEX-MONOMIAL-INDEPENDENCE",
+          "EXT-EIT-VI-GAMMA-FIRST-RADIAL-CORRECTION",
+          "EXT-EIT-VI-EVENTUAL-SPECIALIZATION"
+        ],
+        "conclusion": "FACT-EIT-VI-SIMPLEX-COMPLEX-SCALE-MOMENTS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
+          "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+          "locator": "Single-simplex periods and their factorial moments, radial specialization"
+        }
+      },
+      {
+        "id": "EIT-VI-SPECIALIZATION-TO-HIGH-DEGREE-FLAT-GAMMA",
+        "premises": [
+          "FACTORIAL-EIT-II-HIGH-DEGREE-FLAT-GAMMA",
+          "EXT-EIT-VI-EVENTUAL-SPECIALIZATION"
+        ],
+        "conclusion": "FACT-EIT-VI-HIGH-DEGREE-FLAT-GAMMA-COMPLEX-EVENTUAL",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
+          "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+          "locator": "Transfer from algebraic to complex parameters, first application"
+        }
+      },
+      {
+        "id": "EIT-VI-SPECIALIZATION-TO-SQUAREFREE-BLOCK-GAMMA",
+        "premises": [
+          "FACT-COUPLED-BLOCK-PERIODS-COR-FC",
+          "EXT-EIT-VI-EVENTUAL-SPECIALIZATION"
+        ],
+        "conclusion": "FACT-EIT-VI-SQUAREFREE-BLOCK-GAMMA-COMPLEX-EVENTUAL",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
+          "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+          "locator": "Transfer from algebraic to complex parameters, second application"
+        }
+      },
+      {
+        "id": "EIT-VI-BAREZ-TO-SIMPLEX-TAYLOR-WINDOWS",
+        "premises": [
+          "FACT-PRODUCT-TIMES-LINEAR-SFC"
+        ],
+        "conclusion": "FACT-PRODUCT-TIMES-LINEAR-SIMPLEX-TAYLOR-WINDOWS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/image-rigidity/sources/long-le-blanc-2612.00058v2.pdf",
+          "sha256": "57cc0537f8213d9c1d0c9dc8e43a2eeb1c9b21d70dda274399c86b5f2076fb0b",
+          "locator": "Last paragraph of Corollary 8.7, homogeneous radial integration"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -549459,7 +550244,7 @@
             "dependency_coverage": "complete",
             "proof": {
               "path": "dixmier/dixmier-formal-lifting/KANEL_BELOV_FEDOROV_FAITHFUL_GRAPH_TRANSFERS.md",
-              "sha256": "5d8134b6a5a60526573cf25e89d28b0f4ae1d9153768119f074c17a43d388f45",
+              "sha256": "70ebc37533bb5313b2d6aba1fe2190c86c1e1cb3b3725a62468e953cde8f3192",
               "locator": "PlaneJacobianToGeneralizedDixmierTransfer"
             }
           },
@@ -549475,7 +550260,7 @@
             "dependency_coverage": "complete",
             "proof": {
               "path": "dixmier/dixmier-formal-lifting/KANEL_BELOV_FEDOROV_FAITHFUL_GRAPH_TRANSFERS.md",
-              "sha256": "5d8134b6a5a60526573cf25e89d28b0f4ae1d9153768119f074c17a43d388f45",
+              "sha256": "70ebc37533bb5313b2d6aba1fe2190c86c1e1cb3b3725a62468e953cde8f3192",
               "locator": "FaithfulBoundedGraphsGeneralizedDixmierTransfer"
             }
           },
@@ -549506,6 +550291,22 @@
               "sha256": "02c1793a5086c23f50eecf2970291049279ad244949af6f0707b52903e9e2a57"
             },
             "dependency_coverage": "partial"
+          },
+          {
+            "id": "KF-GENERALIZED-DC1-AND-DENSE-OPEN-GRAPHS-TO-JC2",
+            "premises": [
+              "GOAL-DIX-GENERALIZED-DC1",
+              "DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT",
+              "DIX-KF-DENSE-OPEN-GRAPH-TRANSFER"
+            ],
+            "conclusion": "GOAL-JC2",
+            "status": "proved",
+            "dependency_coverage": "complete",
+            "proof": {
+              "path": "dixmier/dixmier-formal-lifting/KANEL_BELOV_FEDOROV_FAITHFUL_GRAPH_TRANSFERS.md",
+              "sha256": "70ebc37533bb5313b2d6aba1fe2190c86c1e1cb3b3725a62468e953cde8f3192",
+              "locator": "DenseOpenPlaneGraphsGeneralizedDixmierTransfer"
+            }
           }
         ]
       },
@@ -562890,15 +563691,15 @@
             "arxiv": "2610.33919"
           },
           "urls": [
-            "https://arxiv.org/html/2610.33919v1",
             "https://arxiv.org/html/2610.33919v2",
-            "https://arxiv.org/pdf/2610.33919v2"
+            "https://arxiv.org/pdf/2610.33919v2",
+            "https://arxiv.org/html/2610.33919v1"
           ],
           "local_sources": [
             {
               "path": "dixmier/dixmier-formal-lifting/sources/kanel-belov-fedorov-2610.33919v2.pdf",
               "sha256": "63dc81223e1b711d6b2cf01b38390a013838c6eca76f33404c6f8d82ff700ed2",
-              "locator": "v2, Theorems 1.4 and 1.8, Proposition 3.2, §5.1 and §5.3–§5.5, Lemma 6.1"
+              "locator": "v2, Theorems 1.4, 1.6 and 1.8; Propositions 3.2, 3.8, 3.11 and 6.4–6.5; §§4.2, 5.1 and 5.3–5.6"
             }
           ],
           "uses": [
@@ -562971,6 +563772,20 @@
                 "DIX-KF-FAITHFUL-BOUNDED-GRAPH-TRANSFER",
                 "DIX-KF-UNIFORM-BOUND-TO-FAITHFUL-FAMILIES"
               ]
+            },
+            {
+              "path": "dixmier/dixmier-formal-lifting/KANEL_BELOV_FEDOROV_FAITHFUL_GRAPH_TRANSFERS.md",
+              "locator": "Theorem 1.6(ii), Propositions 3.8 and 3.11, and Theorem 1.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT",
+                "DIX-EXT-KF-DENSE-OPEN-GRAPH-UNIQUENESS",
+                "DIX-KF-DENSE-OPEN-GRAPH-TRANSFER",
+                "DIX-KF-DENSE-OPEN-TO-FAITHFUL-FAMILIES",
+                "DIX-KF-PLANE-AUTOMORPHISM-GRAPH-LIFT",
+                "DIX-EXT-KF-LONG-PRESCRIBED-CENTER-NONLIFTING",
+                "DIX-EXT-KF-KONTSEVICH-PLANE-NONLIFTING"
+              ]
             }
           ],
           "verification": "source_read",
@@ -562978,7 +563793,7 @@
           "citation_aliases": [],
           "id": "EXT-PAPER-ARXIV-2610-33919",
           "title_status": "source_title",
-          "verification_basis": "Compared exact v1/v2 statements. Read v2 Theorem 1.4 and Lemma 6.1, the plane graph module and filtration results, and the faithful-family realization and conditional transfer passages. The full arithmetic comparison for a candidate classical Long quantization remains an application obligation."
+          "verification_basis": "Exact v2 theorem statements and transfer proofs checked, including the dense-open and faithful-family routes, uniqueness and the prescribed-center obstruction. No arithmetic comparison for a general bounded classical Long quantization is established."
         },
         {
           "title": "Meridional ranks of iterated Whitehead doubles",
@@ -566094,9 +566909,18 @@
               "locator": "Typst citation @Fur15; pinned refs.yml entry Fur15",
               "role": "context",
               "nodes": []
+            },
+            {
+              "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
+              "locator": "Length-two multidegree closures",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-FURTER-THEOREM-B",
+                "JAC-LENGTH-TWO-POLYDEGREE-CLOSURE"
+              ]
             }
           ],
-          "verification": "citation_only",
+          "verification": "source_read",
           "resource_type": "paper",
           "citation_aliases": [
             "Fur15"
@@ -566105,7 +566929,7 @@
             "Identity split from an accidentally merged resource. Bibliographic metadata comes from the exact pinned refs.yml entry Fur15; no proof/application assurance is upgraded."
           ],
           "title_status": "source_title",
-          "verification_basis": "Bibliographic identity only; independent proof/application review is outside this repair."
+          "verification_basis": "Published Theorem B (p. 183), notation and the §4 proof inspected for its exact R(m,n) input and length-two conclusion."
         },
         {
           "title": "Meridional Generators and Plat Presentations of Torus Links",
@@ -567135,7 +567959,8 @@
           "urls": [
             "https://arxiv.org/html/math/0405549",
             "https://doi.org/10.4007/annals.2006.163.369",
-            "https://arxiv.org/html/math/0405549v1"
+            "https://arxiv.org/html/math/0405549v1",
+            "https://annals.math.princeton.edu/articles/PMSC2000/11j81"
           ],
           "local_sources": [
             {
@@ -567224,6 +568049,14 @@
               "nodes": [
                 "EXT-EIT-BEUKERS-POLYNOMIAL-LIFTING",
                 "EXT-EIT-III-POLYNOMIAL-VALUE-TRANSFER"
+              ]
+            },
+            {
+              "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
+              "locator": "Beukers Theorem 3.2 at a nonsingular nonzero algebraic argument",
+              "role": "mathematical_input",
+              "nodes": [
+                "FACT-EIT-VI-CUBE-LINEAR-RELATIONS"
               ]
             }
           ],
@@ -568346,9 +569179,13 @@
         },
         {
           "title": "Exponential Periods and Factorial Moments",
-          "citation": "Exponential Periods and Factorial Moments",
-          "identifiers": {},
+          "citation": "Christopher D. Long and Antoine-Auguste Le Blanc, Hexagon 2612.00058v2, December 2026; earlier repository edition also retained.",
+          "identifiers": {
+            "hexagon": "2612.00058v2"
+          },
           "urls": [
+            "https://hexagonmath.org/2612.00058v2",
+            "https://hexagonmath.org/pdf/2612.00058v2",
             "https://raw.githubusercontent.com/long-mathematics/exponential-integral-theorem/92db79eedeb064694ff20e9201d73fc2bc0857f4/papers/06-exponential-factorial-moments/exponential-factorial-moments.tex"
           ],
           "local_sources": [
@@ -568356,6 +569193,11 @@
               "path": "factorial/image-rigidity/sources/long-eit-vi-current.tex",
               "sha256": "d038dc4dcb464c18a8df93457b862b6edbeb0583445cde0d2473ff51179bc87b",
               "locator": "Retained primary source; exact use and review scope in source_ledger.json"
+            },
+            {
+              "path": "factorial/image-rigidity/sources/long-le-blanc-2612.00058v2.pdf",
+              "sha256": "57cc0537f8213d9c1d0c9dc8e43a2eeb1c9b21d70dda274399c86b5f2076fb0b",
+              "locator": "Theorem 2.1, Proposition 2.3, Corollary 2.5, §§5–9, particularly Proposition 8.3, Corollaries 8.4 and 8.6–8.7, Proposition 8.5 and Lemma 9.1"
             }
           ],
           "uses": [
@@ -568370,6 +569212,32 @@
               "locator": "bibitem PaperVI (line 378)",
               "role": "context",
               "nodes": []
+            },
+            {
+              "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
+              "locator": "Sections 2, 8 and 9 with direct applications",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-EIT-VI-EVENTUAL-SPECIALIZATION",
+                "EXT-EIT-VI-GAMMA-FIRST-RADIAL-CORRECTION",
+                "FACT-EIT-VI-CUBE-LINEAR-RELATIONS",
+                "FACT-EIT-VI-CUBE-COMPLEX-SCALE-MOMENTS",
+                "EXT-SALIKHOV-HYPERGEOMETRIC-E-FUNCTION-INDEPENDENCE",
+                "FACT-EIT-VI-SIMPLEX-MONOMIAL-INDEPENDENCE",
+                "FACT-EIT-VI-SIMPLEX-COMPLEX-SCALE-MOMENTS",
+                "FACT-EIT-VI-MOMENT-SCALE-DEPENDENCE",
+                "FACT-EIT-VI-HIGH-DEGREE-FLAT-GAMMA-COMPLEX-EVENTUAL",
+                "FACT-EIT-VI-SQUAREFREE-BLOCK-GAMMA-COMPLEX-EVENTUAL",
+                "FACT-PRODUCT-TIMES-LINEAR-SIMPLEX-TAYLOR-WINDOWS"
+              ]
+            },
+            {
+              "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
+              "locator": "Corollary 8.7, product-times-linear simplex windows",
+              "role": "mathematical_input",
+              "nodes": [
+                "FACT-PRODUCT-TIMES-LINEAR-SIMPLEX-TAYLOR-WINDOWS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -568381,7 +569249,7 @@
           "retained_review_scope": "Radial Theorem2.1 and the COMPLETE block-radial theorem proof, including compact coordinate-boundary and unbounded-tail estimates, now internally checked. Its block-separable angular substitution and product step are checked; usable nonzero inputs here are the independently checked affine and cubic classes. The block limit is extended to EVERY positive real Gamma shape and all polynomial markers, and the new coupled product-uniform angular family is proved independently by explicit E-functions. Odd-family general geometric inputs, original elliptic continued-density detector and complete finite gcd range remain outside the completed audit. No blanket audit of all source angular inputs is claimed.",
           "id": "EXT-PAPER-EXPONENTIAL-PERIODS-AND-FACTORIAL-MOMENTS",
           "title_status": "source_title",
-          "verification_basis": "Retained scoped source ledger"
+          "verification_basis": "Deposited v2: checked radial correction, coupled cube, single-simplex monomials, and specialization. The odd and elliptic Paper V proof inputs and finite elliptic replay retain their existing audit scope."
         },
         {
           "title": "SGA1, Revetements etales et groupe fondamental, Expose XII",
@@ -568489,11 +569357,13 @@
           "verification_basis": "Bibliographic identity only; independent proof/application review is outside this repair."
         },
         {
-          "title": "External reference: https://github.com/ipitchford/furter-r3-through-299",
-          "citation": "https://github.com/ipitchford/furter-r3-through-299",
+          "title": "Exact finite rigidity for Furter's R(3): all windows through n=299",
+          "citation": "Anonymous, Zenodo version 0.1.0, record 21939362 (2026), with companion certificate repository.",
           "identifiers": {},
           "urls": [
-            "https://github.com/ipitchford/furter-r3-through-299"
+            "https://github.com/ipitchford/furter-r3-through-299",
+            "https://doi.org/10.5281/zenodo.21939362",
+            "https://github.com/ipitchford/furter-r3-through-299/blob/main/manuscript/paper.md"
           ],
           "local_sources": [],
           "uses": [
@@ -568502,13 +569372,23 @@
               "locator": "additional_primary_references[6]",
               "role": "context",
               "nodes": []
+            },
+            {
+              "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
+              "locator": "Historical finite scope and analytic extension",
+              "role": "context",
+              "nodes": [
+                "FACT-FURTER-TWO-FACTOR-RIGIDITY",
+                "FACT-RIGIDITY-CRITICAL-VALUES-COR-RIGIDITY",
+                "FACT-FURTER-R3-ALL-INVERSE-COMPLETE-INTERSECTIONS"
+              ]
             }
           ],
           "verification": "citation_only",
           "resource_type": "paper",
           "citation_aliases": [],
           "id": "EXT-PAPER-EXTERNAL-REFERENCE-HTTPS-GITHUB-COM-IPITCHFORD-FURTER-R3-THROUGH-299",
-          "title_status": "identifier_only",
+          "title_status": "source_title",
           "verification_basis": "Citation metadata/application record; no source-proof verification asserted"
         },
         {
@@ -570600,9 +571480,13 @@
         },
         {
           "title": "Polynomial composition rigidity via critical values",
-          "citation": "Polynomial composition rigidity via critical values",
-          "identifiers": {},
+          "citation": "Liqsweep (contributed by Sayed Barez), Hexagon 2611.01318v1, 29 November 2026; earlier pinned Typst edition also retained.",
+          "identifiers": {
+            "hexagon": "2611.01318v1"
+          },
           "urls": [
+            "https://hexagonmath.org/2611.01318v1",
+            "https://hexagonmath.org/pdf/2611.01318v1",
             "https://github.com/blueberryvertigo/polynomial-composition-rigidity/blob/051c74aad9ef9bf8804c371964803aee099c5b63/rigidity.typ",
             "https://raw.githubusercontent.com/blueberryvertigo/polynomial-composition-rigidity/051c74aad9ef9bf8804c371964803aee099c5b63/README.md",
             "https://raw.githubusercontent.com/blueberryvertigo/polynomial-composition-rigidity/051c74aad9ef9bf8804c371964803aee099c5b63/rigidity.typ"
@@ -570617,6 +571501,11 @@
               "path": "factorial/image-rigidity/sources/rigidity.typ",
               "sha256": "8a6e152c797c227529e88572db140fcfb5b6c3ad61650c2a94fc6304cb334af6",
               "locator": "Retained primary source; exact use and review scope in source_ledger.json"
+            },
+            {
+              "path": "factorial/image-rigidity/sources/barez-2611.01318v1.pdf",
+              "sha256": "254582172a72987f15ee73f3807223c261744e8e8964cf8cfe56807bd626c7f8",
+              "locator": "Lemmas 2.1 and 3.1, Theorem 1.2, Corollaries 1.3, 5.1, 6.1–6.2, 7.2 and 8.2"
             }
           ],
           "uses": [
@@ -570653,6 +571542,28 @@
               "nodes": [
                 "FACTORIAL-NONZERO-CRITICAL-VALUE-REFINEMENT-AND-WEIGHTED-RADIAL-TRANSFER"
               ]
+            },
+            {
+              "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
+              "locator": "Sections 2–8, written proof and consequences",
+              "role": "mathematical_input",
+              "nodes": [
+                "FACT-RIGIDITY-CRITICAL-VALUES-THM-COMPOSITION",
+                "FACT-RIGIDITY-CRITICAL-VALUES-COR-RIGIDITY",
+                "FACT-FURTER-TWO-FACTOR-RIGIDITY",
+                "FACT-FURTER-COMPOSITION-COEFFICIENT-MAP",
+                "FACT-FURTER-SHARP-COMPOSITION-CONTACT",
+                "JAC-LENGTH-TWO-POLYDEGREE-CLOSURE",
+                "FACT-PRODUCT-TIMES-LINEAR-SFC"
+              ]
+            },
+            {
+              "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
+              "locator": "Paper VI Corollary 8.7 uses Barez Corollary 8.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "FACT-PRODUCT-TIMES-LINEAR-SIMPLEX-TAYLOR-WINDOWS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -570664,7 +571575,7 @@
           "retained_review_scope": "Claim and source location read.",
           "id": "EXT-PAPER-POLYNOMIAL-COMPOSITION-RIGIDITY-VIA-CRITICAL-VALUES",
           "title_status": "source_title",
-          "verification_basis": "Retained scoped source ledger"
+          "verification_basis": "Exact deposited written proof compared with the earlier Typst proof and the imported Furter and Edo–van den Essen statements. The Lean development was outside this check."
         },
         {
           "title": "Public announcement of a counterexample to the Jacobian conjecture",
@@ -583861,6 +584772,15 @@
                 "FACTORIAL-SFC-POWERED-TRIANGLE-UNIFORM-TERMINAL-BOUND",
                 "FACTORIAL-SFC-POWERED-TRIANGLE-FINITE-REDUCTION",
                 "FACTORIAL-SFC-POWERED-TRIANGLE-ALL-ORDERS"
+              ]
+            },
+            {
+              "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
+              "locator": "Factorial windows, Theorem 2.25(5) and Lemmas 2.26–2.27",
+              "role": "mathematical_input",
+              "nodes": [
+                "FACT-PRODUCT-TIMES-LINEAR-SFC",
+                "FACT-PRODUCT-TIMES-LINEAR-SIMPLEX-TAYLOR-WINDOWS"
               ]
             }
           ],
@@ -640781,6 +641701,61 @@
           "verification": "source_read",
           "resource_type": "paper",
           "verification_basis": "Exact source statement inspected for the reciprocal-energy comparison. The source supplies no premise to the second-pool proof."
+        },
+        {
+          "id": "EXT-PAPER-ARXIV-MATH-0512169",
+          "title": "The Jacobian conjecture is stably equivalent to the Dixmier conjecture",
+          "citation": "A. Belov-Kanel and M. Kontsevich, arXiv:math/0512169.",
+          "identifiers": {
+            "arxiv": "math/0512169"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/math/0512169"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "dixmier/dixmier-formal-lifting/KANEL_BELOV_FEDOROV_FAITHFUL_GRAPH_TRANSFERS.md",
+              "locator": "PlaneAutomorphismsAdmitDenseOpenGraphLifts, center compatibility",
+              "role": "mathematical_input",
+              "nodes": [
+                "DIX-KF-PLANE-AUTOMORPHISM-GRAPH-LIFT"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "citation_aliases": [],
+          "verification_basis": "§1.1 and Propositions 2–3 inspected for the compatible Weyl automorphism in rank one."
+        },
+        {
+          "id": "EXT-PAPER-SALIKHOV-HYPERGEOMETRIC-E-FUNCTIONS",
+          "title": "A criterion for the algebraic independence of values of a class of hypergeometric E-functions",
+          "citation": "V. Kh. Salikhov, Math. USSR-Sb. 69 (1991), 203–226.",
+          "identifiers": {
+            "doi": "10.1070/SM1991v069n01ABEH002113"
+          },
+          "urls": [
+            "https://doi.org/10.1070/SM1991v069n01ABEH002113"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
+              "locator": "Single-simplex periods and their factorial moments, t=1 application",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-SALIKHOV-HYPERGEOMETRIC-E-FUNCTION-INDEPENDENCE",
+                "FACT-EIT-VI-SIMPLEX-MONOMIAL-INDEPENDENCE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "citation_aliases": [],
+          "verification_basis": "Primary equation (1) and Theorem 1, t=1 case; matched all admissibility conditions in Paper VI."
         }
       ],
       "internal_citations": [
@@ -837910,12 +838885,19 @@
           "role": "imported-source",
           "claims": [
             "DIX-EXT-KF-GRAPH-NORM-COLENGTH",
-            "DIX-EXT-KF-FAITHFUL-GRAPH-REALIZATION"
+            "DIX-EXT-KF-FAITHFUL-GRAPH-REALIZATION",
+            "DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT",
+            "DIX-EXT-KF-DENSE-OPEN-GRAPH-UNIQUENESS",
+            "DIX-KF-DENSE-OPEN-GRAPH-TRANSFER",
+            "DIX-KF-DENSE-OPEN-TO-FAITHFUL-FAMILIES",
+            "DIX-KF-PLANE-AUTOMORPHISM-GRAPH-LIFT",
+            "DIX-EXT-KF-LONG-PRESCRIBED-CENTER-NONLIFTING",
+            "DIX-EXT-KF-KONTSEVICH-PLANE-NONLIFTING"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
-          "explanation": "Version 2 primary source for precisely scoped actual graph and faithful-family results."
+          "explanation": "Pinned arXiv v2 primary source, including the conditional transfer and scoped counterexamples."
         },
         {
           "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
@@ -841711,12 +842693,19 @@
         },
         {
           "path": "dixmier/dixmier-formal-lifting/KANEL_BELOV_FEDOROV_FAITHFUL_GRAPH_TRANSFERS.md",
-          "sha256": "5d8134b6a5a60526573cf25e89d28b0f4ae1d9153768119f074c17a43d388f45",
+          "sha256": "70ebc37533bb5313b2d6aba1fe2190c86c1e1cb3b3725a62468e953cde8f3192",
           "role": "proof",
           "claims": [
             "DIX-KF-JC2-TO-GENERALIZED-DC1",
             "DIX-KF-FAITHFUL-BOUNDED-GRAPH-TRANSFER",
-            "DIX-KF-UNIFORM-BOUND-TO-FAITHFUL-FAMILIES"
+            "DIX-KF-UNIFORM-BOUND-TO-FAITHFUL-FAMILIES",
+            "DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT",
+            "DIX-EXT-KF-DENSE-OPEN-GRAPH-UNIQUENESS",
+            "DIX-KF-DENSE-OPEN-GRAPH-TRANSFER",
+            "DIX-KF-DENSE-OPEN-TO-FAITHFUL-FAMILIES",
+            "DIX-KF-PLANE-AUTOMORPHISM-GRAPH-LIFT",
+            "DIX-EXT-KF-LONG-PRESCRIBED-CENTER-NONLIFTING",
+            "DIX-EXT-KF-KONTSEVICH-PLANE-NONLIFTING"
           ],
           "dependencies": [
             "DIX-EXT-KF-FAITHFUL-TRANSFER-STATEMENTS",
@@ -841728,7 +842717,7 @@
             "DIX-GAP-PLANE-KELLER-GRAPH-FAITHFUL-BOUNDED-FAMILY",
             "DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM"
           ],
-          "explanation": "Exact forward and guarded reverse transfers from the retained v2 paper.",
+          "explanation": "Exact Kanel-Belov–Fedorov plane graph transfer and prescribed arithmetic Long obstruction, with separate dense-open and faithful-family hypotheses.",
           "statements": [
             {
               "locator": "Theorem PlaneJacobianToGeneralizedDixmierTransfer.** The complex plane",
@@ -841757,6 +842746,46 @@
               "title": "Corollary UniformPlaneGraphBoundSuppliesFaithfulFamilies.** The",
               "nodes": [
                 "DIX-KF-UNIFORM-BOUND-TO-FAITHFUL-FAMILIES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem DenseOpenPlaneGraphsGeneralizedDixmierTransfer.** Assume",
+              "kind": "theorem",
+              "line": 89,
+              "title": "Theorem DenseOpenPlaneGraphsGeneralizedDixmierTransfer.** Assume",
+              "nodes": [
+                "DIX-KF-DENSE-OPEN-GRAPH-TRANSFER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary DenseOpenPlaneGraphsSupplyFaithfulFamilies.** Conjecture",
+              "kind": "corollary",
+              "line": 111,
+              "title": "Corollary DenseOpenPlaneGraphsSupplyFaithfulFamilies.** Conjecture",
+              "nodes": [
+                "DIX-KF-DENSE-OPEN-TO-FAITHFUL-FAMILIES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary PlaneAutomorphismsAdmitDenseOpenGraphLifts.** Every complex",
+              "kind": "corollary",
+              "line": 123,
+              "title": "Corollary PlaneAutomorphismsAdmitDenseOpenGraphLifts.** Every complex",
+              "nodes": [
+                "DIX-KF-PLANE-AUTOMORPHISM-GRAPH-LIFT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem LongPrescribedCenterNonlifting.** Let \\(f\\) be Long's fixed",
+              "kind": "theorem",
+              "line": 143,
+              "title": "Theorem LongPrescribedCenterNonlifting.** Let \\(f\\) be Long's fixed",
+              "nodes": [
+                "DIX-EXT-KF-LONG-PRESCRIBED-CENTER-NONLIFTING"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -882264,6 +883293,82 @@
           ],
           "role": "proof",
           "explanation": "Fixed-shift local model, actual sparse upper bound, mixed dense comparison, and periodic Gaussian cubic reduction."
+        },
+        {
+          "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
+          "claims": [
+            "FACT-FURTER-TWO-FACTOR-RIGIDITY",
+            "FACT-FURTER-COMPOSITION-COEFFICIENT-MAP",
+            "FACT-FURTER-SHARP-COMPOSITION-CONTACT",
+            "EXT-FURTER-THEOREM-B",
+            "JAC-LENGTH-TWO-POLYDEGREE-CLOSURE",
+            "FACT-PRODUCT-TIMES-LINEAR-SFC",
+            "FACT-PRODUCT-TIMES-LINEAR-SIMPLEX-TAYLOR-WINDOWS",
+            "FACT-FURTER-R3-ALL-INVERSE-COMPLETE-INTERSECTIONS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "sha256": "a1a3314d5d43fefdaadac5a3afca499c2131d81ef5157b10397e63235e291e0d",
+          "role": "proof",
+          "explanation": "Written comparison with the previously retained critical-value proof, the finite flat map, the length-two closure and the factorial and simplex applications."
+        },
+        {
+          "path": "factorial/image-rigidity/sources/barez-2611.01318v1.pdf",
+          "claims": [
+            "FACT-FURTER-TWO-FACTOR-RIGIDITY",
+            "FACT-FURTER-COMPOSITION-COEFFICIENT-MAP",
+            "FACT-FURTER-SHARP-COMPOSITION-CONTACT",
+            "JAC-LENGTH-TWO-POLYDEGREE-CLOSURE",
+            "FACT-PRODUCT-TIMES-LINEAR-SFC"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "sha256": "254582172a72987f15ee73f3807223c261744e8e8964cf8cfe56807bd626c7f8",
+          "role": "imported-source",
+          "explanation": "Exact Hexagon 2611.01318v1 PDF, with the corresponding earlier Typst source separately retained."
+        },
+        {
+          "path": "factorial/image-rigidity/EIT_VI_PERIODS_AND_SPECIALIZATION.md",
+          "claims": [
+            "EXT-EIT-VI-EVENTUAL-SPECIALIZATION",
+            "EXT-EIT-VI-GAMMA-FIRST-RADIAL-CORRECTION",
+            "FACT-EIT-VI-CUBE-LINEAR-RELATIONS",
+            "FACT-EIT-VI-CUBE-COMPLEX-SCALE-MOMENTS",
+            "EXT-SALIKHOV-HYPERGEOMETRIC-E-FUNCTION-INDEPENDENCE",
+            "FACT-EIT-VI-SIMPLEX-MONOMIAL-INDEPENDENCE",
+            "FACT-EIT-VI-SIMPLEX-COMPLEX-SCALE-MOMENTS",
+            "FACT-EIT-VI-MOMENT-SCALE-DEPENDENCE",
+            "FACT-EIT-VI-HIGH-DEGREE-FLAT-GAMMA-COMPLEX-EVENTUAL",
+            "FACT-EIT-VI-SQUAREFREE-BLOCK-GAMMA-COMPLEX-EVENTUAL",
+            "FACT-PRODUCT-TIMES-LINEAR-SIMPLEX-TAYLOR-WINDOWS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "sha256": "75862385b0f6e0eddcb391908c9b6c2576954d458cfbec29deb82a0d45377208",
+          "role": "proof",
+          "explanation": "Checked deposited Paper VI v2 results, exact application of Beukers and Salikhov, and specialization upgrades of two retained Gamma families."
+        },
+        {
+          "path": "factorial/image-rigidity/sources/long-le-blanc-2612.00058v2.pdf",
+          "claims": [
+            "EXT-EIT-VI-EVENTUAL-SPECIALIZATION",
+            "EXT-EIT-VI-GAMMA-FIRST-RADIAL-CORRECTION",
+            "FACT-EIT-VI-CUBE-LINEAR-RELATIONS",
+            "FACT-EIT-VI-CUBE-COMPLEX-SCALE-MOMENTS",
+            "FACT-EIT-VI-SIMPLEX-MONOMIAL-INDEPENDENCE",
+            "FACT-EIT-VI-SIMPLEX-COMPLEX-SCALE-MOMENTS",
+            "FACT-EIT-VI-MOMENT-SCALE-DEPENDENCE",
+            "FACT-PRODUCT-TIMES-LINEAR-SIMPLEX-TAYLOR-WINDOWS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "sha256": "57cc0537f8213d9c1d0c9dc8e43a2eeb1c9b21d70dda274399c86b5f2076fb0b",
+          "role": "imported-source",
+          "explanation": "Exact Hexagon 2612.00058v2 PDF, with the earlier TeX separately retained."
         }
       ]
     },
