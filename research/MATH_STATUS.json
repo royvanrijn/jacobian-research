@@ -50171,6 +50171,188 @@
             "python3 research/factorial/image-rigidity/verify_sfc_quadratic_truncation_contact.py"
           ],
           "verification_note": "Internal exact binomial-sum replay checks the model expansions and finite-field identities."
+        },
+        {
+          "id": "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-FROZEN-CORE-SEPARATION",
+          "title": "Continuous angular separation for every frozen terminal-fifteen core",
+          "scope": "At orders 14 and 15 no exact ordinary core among the 13 used to generate the 27 frozen Gaussian references has a common root argument at any strength tau>=0. Hence no physical bias or integer drift at these cores gives a compactified collision. Appending unequal shared ordinary rows of maximum relative gap at most 2^-80 gives coprime ordinary moments at these orders, with arbitrary tail size and strength.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/MULTIVARIATE_TERMINAL_FIFTEEN_FROZEN_CORE_SEPARATION.md",
+          "checker": "factorial/image-rigidity/verify_multivariate_terminal_fifteen_gaussian_contacts.py",
+          "artifact_hash": "sha256:17a85a66591e362f224417337939120186473586b1c50edfd5b3819224ac4128",
+          "evidence": [
+            "factorial/image-rigidity/multivariate_tropical_sylvester_verification.json"
+          ],
+          "proof_type": "exact factorial inputs, rigorous uniform Rouché enclosures and analytic curvature bound",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            ".venv/bin/python research/factorial/image-rigidity/verify_multivariate_terminal_fifteen_gaussian_contacts.py"
+          ],
+          "verification_note": "Internal Python-FLINT 0.9.0 replay certified 2,554 rational strength cells, covering [0,12] on each of the 13 frozen cores, with the stated perturbation box. The absolute curvature theorem covers larger strengths."
+        },
+        {
+          "id": "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-HIGH-CURVATURE",
+          "title": "Terminal-fifteen separation at high or private curvature",
+          "scope": "For arbitrary ordinary retained cores and Gaussian strength tau>=0, the order 14 and 15 Gaussian roots have disjoint arguments when total curvature S>=8 or private degree p+q>=4, and in the listed lower-degree private cases above their individual shared-plus-Gaussian thresholds. Any positive relative bias and integer drift are allowed.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/MULTIVARIATE_TERMINAL_FIFTEEN_HIGH_CURVATURE.md",
+          "checker": "factorial/image-rigidity/verify_multivariate_terminal_fifteen_high_curvature.py",
+          "artifact_hash": "sha256:e285f12a6a0260aba222ff941bcf415aac1d7b348dec69f6532a65c19c3793bc",
+          "evidence": [],
+          "proof_type": "written exact coefficient bounds and rational interval fixed-ray counts",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "python3 research/factorial/image-rigidity/verify_multivariate_terminal_fifteen_high_curvature.py"
+          ],
+          "verification_note": "Internal standard-library replay verifies 13 boxes, 2,060 radial cells and 390 anchor signs."
+        },
+        {
+          "id": "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-BOUNDED-TRANSLATION-SIGN",
+          "title": "Uniform large-span signed remainder on bounded translation boxes",
+          "scope": "For any real B>=0 and 0<=L,H<=B, the exact original homogeneous bivariate trinomial remainder R is negative above the explicit total-degree cutoff in (1), with positive integer adjacent gaps. The cutoff is O(B+1). The proof retains the pair on one side and bounds the mixed moments of the separated singleton on the other.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_BOUNDED_TRANSLATIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written exact Beta-ratio inequalities and angular perturbation estimates",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only"
+        },
+        {
+          "id": "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-TRANSLATIONS-THROUGH-EIGHT",
+          "title": "Every-span signed remainder for ordinary translations through eight",
+          "scope": "For integer common translations 0<=L,H<=8 and all integer 0<a<d, the original signed remainder R<0. Hence every such homogeneous bivariate trinomial over a characteristic-zero field has a nonzero factorial moment at orders 1, 2 or 3.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_BOUNDED_TRANSLATIONS.md",
+          "checker": "factorial/image-rigidity/verify_sfc_trinomial_bounded_translations.py",
+          "artifact_hash": "sha256:03a6d9649c6b401d408af244426eb3ad3585ed375c2015f026570f8b9b6f5c49",
+          "evidence": [],
+          "proof_type": "written bounded-box cutoff and exact integer finite verification",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "python3 research/factorial/image-rigidity/verify_sfc_trinomial_bounded_translations.py --bound 8"
+          ],
+          "verification_note": "Internal exact (directed integer rounding) replay checked 7,781,372 residual profiles below degree 886, after the span and angular screens."
+        },
+        {
+          "id": "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SEPARATED-SINGLETON",
+          "title": "Initial homogeneous trinomial window with one separated singleton",
+          "scope": "At arbitrary ordinary translation and degree D, let W be the larger adjacent shifted angular distance. If 2304 exp(-W²/8)<1/((D+1)(D+2)^4), there is no nonzero common direction of the first three moments over a characteristic-zero field. This bound allows the nearer pair to have arbitrary positive integer gap. It uses the singleton-eliminated chart with the pair ordered by its pure squares.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_BOUNDED_TRANSLATIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written exact Beta-ratio and angular perturbation proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only"
+        },
+        {
+          "id": "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-INTEGRAL-AXIS-SIEVE",
+          "title": "Quasi-linear candidate bound for a fixed homogeneous trinomial axis profile",
+          "scope": "Assign the three columns to two axes with fixed ordinary offsets of maximum M>=1. A failure at orders 1,2,3 can occur only below the explicit 128(M+1)(8+ceil(log_2(M+1))) cutoff or at an integer root of a nonzero integer polynomial of degree at most 18M. For three columns on one side only the latter list is necessary.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_INTEGRAL_AXIS_SIEVE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written integral resultant bound and geometric mixed-moment error",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only"
+        },
+        {
+          "id": "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-AXIS-OFFSETS-THROUGH-TWELVE",
+          "title": "All degrees for homogeneous trinomial axes with offsets through twelve",
+          "scope": "If each of the three distinct ordinary homogeneous bivariate trinomial columns has its smaller exponent at most twelve, the first three factorial moments have no common nonzero coefficient direction over any characteristic-zero field, with arbitrary common degree.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_INTEGRAL_AXIS_SIEVE.md",
+          "checker": "factorial/image-rigidity/verify_sfc_axis_integral_resultant_sieve.py",
+          "artifact_hash": "sha256:dbb87de02074bd8354857e9ef0813ea5a27e68a57bab98ea448587dd54ac1293",
+          "evidence": [],
+          "proof_type": "written integral cutoff and exact finite profile and degree verification",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            ".venv/bin/python research/factorial/image-rigidity/verify_sfc_axis_integral_resultant_sieve.py --max-offset 12"
+          ],
+          "verification_note": "Internal replay enumerated 1,300 side assignments up to reflection and permutation and checked 4,798,409 ordinary instances with exact arithmetic."
+        },
+        {
+          "id": "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SEPARATED-SINGLETON-REMAINDER-SIGN",
+          "title": "Original trinomial remainder sign with one separated singleton",
+          "scope": "For real L,H>=0 and positive integer gaps, write W for the larger adjacent shifted angular distance and D for the total degree. If 2304 exp(-W²/8)<1/[8(D+1)²(D+2)^4], the original last-column elimination remainder R is negative. Both placements and both pure square orderings of the nearby pair are covered.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_BOUNDED_TRANSLATIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written exact Beta-ratio inequalities, log-convexity and casewise positive estimates",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only"
+        },
+        {
+          "id": "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-REFLECTION-SIGN",
+          "title": "Strict signed remainder for reflection-symmetric homogeneous trinomials",
+          "scope": "For every real L>=0 and integer g>=1, the signed remainder R(L,L;g,2g) is strictly negative. The two outer columns are exchanged by reflection and the middle column is fixed. For ordinary exponents the first three moments have no common nonzero direction over every characteristic-zero coefficient field.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_REFLECTION_SIGN.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written Beta-integral and explicit Gamma-series sign proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only"
+        },
+        {
+          "id": "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-SHARED-NEAR-FLAT",
+          "title": "Terminal-fifteen angular separation in the shared near-flat region",
+          "scope": "For an all-shared ordinary retained core with Gaussian strength tau>=0, let u be the lower normalized reflected outer mean at degree 14. If 999/1000<=u<1, the roots at orders 14 and 15 have disjoint arguments. This includes all such references with total curvature 0<S<=1/500. Arbitrary physical drift and bias preserve the separation.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/MULTIVARIATE_TERMINAL_FIFTEEN_HIGH_CURVATURE.md",
+          "checker": "factorial/image-rigidity/verify_multivariate_terminal_fifteen_near_flat.py",
+          "artifact_hash": "sha256:a62255831b4485adda481c50f5be0260d204b5764cdf8853d8a28386932f9109",
+          "evidence": [],
+          "proof_type": "written linked outer-ratio and annulus bounds with exact grouped Cayley ray checks",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "python3 research/factorial/image-rigidity/verify_multivariate_terminal_fifteen_near_flat.py"
+          ],
+          "verification_note": "Internal standard-library replay verifies 3,595 exact projected cells on 26 degree and ray combinations and the ordered Hermite anchor signs."
         }
       ],
       "open_questions": [
@@ -50726,7 +50908,8 @@
         "GAP-FACTORIAL-MULTIVARIATE-UNRESTRICTED-POSITIVE-CONTACT-NONLIFTING",
         "GAP-SFC-PRIMITIVE-MARKED-COMPOSITION-CONTACT",
         "GOAL-SFC-POLYNOMIAL-MONOMIAL-LINEAR-WINDOWS",
-        "GAP-FACT-ERDOS404-CONSTANT-DERIVATIVE-EXPONENTIAL-COLLISIONS"
+        "GAP-FACT-ERDOS404-CONSTANT-DERIVATIVE-EXPONENTIAL-COLLISIONS",
+        "GAP-FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-PHYSICAL-CONTACT"
       ],
       "scope_note": " The dense univariate quadratic sharp-window problem is proved by the complete divided-power argument. Its earlier partial resonance frontier and exact equivalence also yield all remaining rational pair coprimality; full binary quadratic SFC and SFC(2) remain open. The new no-carry ordinary Newton-polygon/factor-degree proof removes the height guard and strengthens a necessary dense resonance criterion. Hurwitz integrality is not asserted, and the no-height packet alone supplies no universal Dense seed. Quadraticmomentnativepolygons now transfer atalloddprimeunitconstants, withfull equalityforpdividingmomentindex and a precise genericinitialblock. Bounded degree capacities give additional necessary resonance constraints; that native-polygon packet alone supplies no full quadratic Strong Factorial seed. The existing dense quadratic/residual-coprimality equivalence extends to restricted four-term binary and five-term ternary classes by a reversible linear-adjunction proof. All four restricted members are now proved via the complete Dense theorem; full binary/SFC2/SFC3 goals are not equivalent. The dense univariate quadratic support-three Strong Factorial window is proved by an independent divided-power Hensel factorization and different argument. Existing written equivalences propagate exactly the restricted assertions; full inhomogeneous binary quadratic, SFC(2) and SFC(3) goals remain open. Every nonzero one-variable polynomial of degree at most2 satisfies the actual-support Strong Factorial window. Independently proved sparse strata extend the existing Dense equivalence to this all-support assertion. Full binary quadratic SFC, SFC2 and SFC3 are not concluded. Additional exact binary quadratic sectors: even four-term phases on b=2a,b=2c,a=c; and every nonzero g(x+y) with deg g<=2, with actual support windows. These do not prove the full binary quadratic or SFC2/SFC3 goals. Symmetric bilinear four-support and full symmetric six-support binary quadratics have all-field Strong Factorial windows, with exact four-window transport to the five-term affine-face sector. General binary quadratic SFC/SFC2/SFC3 remain OPEN; no-cross symmetric five-support is a separate OPEN target. Local quadratic face-forcing branches v2z=-1 and>=1 are excluded. Exact exceptional quadratic-family pair-coprimeness is equivalent to the still-OPEN universalT3 gate; it conditionally suffices for the existing symmetric b0 five-window. Necessary prefix starts below46 are excluded without claiming universal closure. Full binary/SFC2/SFC3 remain OPEN. Exact q1/q2 exceptional pairs are coprime; actual symmetric five-moment prefix extends through2641. The remaining q>=5 pair criterion is a new OPEN member equivalent to oldR using proved finite context, retaining oldR/U and b0 only as conditional targets. No infinite/fullbinary/SFC2/SFC3 assertion is proved."
     },
@@ -318907,9 +319090,19 @@
             "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_SHORT_SPANS.md",
             "sha256": "43e2b21f2dc13aa26478a21d8f8627aa902a720f3556182c473fec640740dd79",
             "locator": "Common factorial factors and exact sign check, and Integral and shift formulas"
+          },
+          {
+            "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_BOUNDED_TRANSLATIONS.md",
+            "sha256": "b36388e5187336c863b46010b6f561a4fee90d062f810b08b84f564e24d0b96f",
+            "locator": "Uniform signs above the cutoff; Exact residual for the ordinary box"
+          },
+          {
+            "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_REFLECTION_SIGN.md",
+            "sha256": "463733c12d243ede793da407b871b20502038b7c0db3da47d7a1feb1b4a12159",
+            "locator": "The even and odd contrasts; Explicit remainder sign"
           }
         ],
-        "next_action": "For the actual sign the remaining supports have some adjacent shifted angular distance below 12. A separate uniform proof of the normalized gap steps would establish the coefficientwise form. Strict positivity at zero heights is proved. The exact total-degree cube can now be removed. Separate positivity of BG-CF is false even at (a,d,L,H)=(1,2,0,10), so the remaining cubic terms require coupled control.",
+        "next_action": "Treat the surviving angular clusters outside the bounded-height and reflection-symmetric regions. One sufficiently large adjacent angular gap now proves the sign in the original chart. In the close cluster use divided differences in the three exponents to compare the normalized exact Beta remainder with the Gaussian determinant uniformly.",
         "context_references": [
           {
             "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_ANGULAR_SEPARATION.md",
@@ -318939,9 +319132,14 @@
             "path": "factorial/image-rigidity/SFC_UNIFORM_HOMOGENEOUS_TRINOMIAL_INITIAL_CORNER.md",
             "sha256": "a33aa79e4a205331c16d246af3859e298dd8b114449d3e66f4e2cf896b522773",
             "locator": "Remaining axis profiles, bounded exponent residual"
+          },
+          {
+            "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_INTEGRAL_AXIS_SIEVE.md",
+            "sha256": "ca8fd0d90274ca94fb4b1a99c47d9a5fc8a66bb76f4ff365e86fe23e23267c04",
+            "locator": "Uniform comparison with the mixed-side moments; Exact replay"
           }
         ],
-        "next_action": "Immediate completion priority: evaluate or sharpen the absolute degree cutoff and perform the finite exact support tests over all projective coefficient directions, or prove the uniform resultant/remainder inequality directly. The cutoff has not been numerically evaluated, so practicality is unknown. The axis-degree sieve works independently of limiting gamma zeros. The signed cubic remainder already removes every span<=80 profile at every height; its uniform sign endpoint is an alternative finish. Arbitrary positive starting windows are outside this target.",
+        "next_action": "The integral axis sieve covers every degree when all smaller exponents are at most twelve. Evaluate or replace the absolute interior cutoff, or use the signed remainder on the remaining close-cluster supports.",
         "context_references": [
           {
             "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_SHORT_SPANS.md",
@@ -346108,9 +346306,14 @@
             "path": "factorial/image-rigidity/MULTIVARIATE_IRRATIONAL_BIAS_CLOCK_BOUNDARY.md",
             "sha256": "8a9a5929b826ff0554f1e3f9623c76c76276c45caa30ba1ff8608d2f111d173c",
             "locator": "Effective two-count exclusion given a relation between logarithms"
+          },
+          {
+            "path": "factorial/image-rigidity/MULTIVARIATE_TERMINAL_FIFTEEN_FROZEN_CORE_SEPARATION.md",
+            "sha256": "1a5af8040e13e8e01747e1092c748d2ed3de7bc3db304551ababc49efd44b2f2",
+            "locator": "Continuous exclusion on the frozen terminal-fifteen cores"
           }
         ],
-        "next_action": "Use actual factorial unit digits and compatible same-slope faces to charge sparse mixed-order characters, or establish new height bounds for the surviving cases. The valued-fiber support obstruction prevents a fourth or higher one-parent log difference from receiving valuation-only prime depth at any prime where two-root lifts remain feasible. The two-count method still requires a supplied algebraic relation on the clock logarithms."
+        "next_action": "At terminal fifteen, first resolve the existence question for an exact ordinary retained core. The 13 frozen cores are excluded at every strength, and broad curvature regions are excluded for arbitrary cores. At a verified contact, specialize the arithmetic bounds to its exact algebraic clocks."
       },
       {
         "id": "FACTORIAL-MARKED-COMPOSITION-FIELD-PRESERVATION",
@@ -346414,6 +346617,32 @@
           }
         ],
         "next_action": "Exclude the remaining one-dimensional full-label stationary profiles with repeated ordinary or grouped intervals and the strict translated energy floor. For the sign, use the actual geometry and nonlocal interactions along extended interfaces to constrain reversals of the tilted centroid triangle. Then exclude extra binary walls and locate the surviving junction."
+      },
+      {
+        "id": "GAP-FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-PHYSICAL-CONTACT",
+        "title": "Decide terminal-fifteen physical Gaussian contact for ordinary retained cores",
+        "scope": "At orders 14 and 15, find a genuine positive-strength common root for an exact finite ordinary retained core and admissible bias and integer drift, or prove that none exists across all ordinary retained cores.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "factorial",
+        "origin": "internal",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "evidence_type": "mathematical_obligation",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/MULTIVARIATE_TERMINAL_FIFTEEN_FROZEN_CORE_SEPARATION.md",
+            "sha256": "1a5af8040e13e8e01747e1092c748d2ed3de7bc3db304551ababc49efd44b2f2",
+            "locator": "Continuous strength exclusion on all 13 frozen ordinary cores"
+          },
+          {
+            "path": "factorial/image-rigidity/MULTIVARIATE_TERMINAL_FIFTEEN_HIGH_CURVATURE.md",
+            "sha256": "4c62430b05a745b469c00a569f51091086e2d2c79493b67033d384af7b9f7ec4",
+            "locator": "Private allocations and total-curvature exclusions; The shared near-flat region"
+          }
+        ],
+        "next_action": "The frozen cores are all excluded. A physical contact elsewhere must have total curvature below eight and private degree at most three, and satisfy the stated stricter bounds for its private allocation. Search exact ordinary cores in the remaining region or prove direct angular separation there before imposing new nonlifting conditions. For fully shared cores, the remaining region also has S>1/500 and lower outer mean below 999/1000."
       }
     ],
     "implications": [
@@ -555077,6 +555306,153 @@
           "sha256": "c256a7a8b6246ca24a29d34fc9a658c72218d370e0eab566d0bc3dbcbc1dd4c2",
           "locator": "The moment domain through Reproduction and remaining coverage"
         }
+      },
+      {
+        "id": "DERIVE-FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-FROZEN-CORE-SEPARATION",
+        "premises": [
+          "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-TROPICAL-MINORS",
+          "FACTORIAL-MULTIVARIATE-DIFFUSE-PHYSICAL-EXCEPTION-POINTS",
+          "FACTORIAL-MULTIVARIATE-ABSOLUTE-CURVATURE-12"
+        ],
+        "conclusion": "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-FROZEN-CORE-SEPARATION",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_TERMINAL_FIFTEEN_FROZEN_CORE_SEPARATION.md",
+          "sha256": "1a5af8040e13e8e01747e1092c748d2ed3de7bc3db304551ababc49efd44b2f2",
+          "locator": "Interval certificate; Ordinary tails and replay"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-HIGH-CURVATURE",
+        "premises": [
+          "FACTORIAL-MULTIVARIATE-TERMINAL-FOURTEEN-HIGH-CURVATURE",
+          "FACTORIAL-MULTIVARIATE-TERMINAL-SIX-JOINT-RAY-BANDS"
+        ],
+        "conclusion": "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-HIGH-CURVATURE",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_TERMINAL_FIFTEEN_HIGH_CURVATURE.md",
+          "sha256": "4c62430b05a745b469c00a569f51091086e2d2c79493b67033d384af7b9f7ec4",
+          "locator": "Exact coefficient bounds; Angular sector counts"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-BOUNDED-TRANSLATION-SIGN",
+        "premises": [
+          "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-ANGULAR-SIGN"
+        ],
+        "conclusion": "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-BOUNDED-TRANSLATION-SIGN",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_BOUNDED_TRANSLATIONS.md",
+          "sha256": "b36388e5187336c863b46010b6f561a4fee90d062f810b08b84f564e24d0b96f",
+          "locator": "A pair on the same side of the midpoint; Decoupling the other axis; Uniform signs above the cutoff"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-TRANSLATIONS-THROUGH-EIGHT",
+        "premises": [
+          "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-BOUNDED-TRANSLATION-SIGN",
+          "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SHORT-SPANS"
+        ],
+        "conclusion": "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-TRANSLATIONS-THROUGH-EIGHT",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_BOUNDED_TRANSLATIONS.md",
+          "sha256": "b36388e5187336c863b46010b6f561a4fee90d062f810b08b84f564e24d0b96f",
+          "locator": "Exact residual for the ordinary box"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SEPARATED-SINGLETON",
+        "premises": [
+          "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-ANGULAR-SIGN"
+        ],
+        "conclusion": "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SEPARATED-SINGLETON",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_BOUNDED_TRANSLATIONS.md",
+          "sha256": "b36388e5187336c863b46010b6f561a4fee90d062f810b08b84f564e24d0b96f",
+          "locator": "A separated singleton at arbitrary translations"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-INTEGRAL-AXIS-SIEVE",
+        "premises": [
+          "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-AXIS-DEGREE-SIEVE"
+        ],
+        "conclusion": "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-INTEGRAL-AXIS-SIEVE",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_INTEGRAL_AXIS_SIEVE.md",
+          "sha256": "ca8fd0d90274ca94fb4b1a99c47d9a5fc8a66bb76f4ff365e86fe23e23267c04",
+          "locator": "An integer polynomial with degree at most 18M; Uniform comparison with the mixed-side moments"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-AXIS-OFFSETS-THROUGH-TWELVE",
+        "premises": [
+          "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-INTEGRAL-AXIS-SIEVE"
+        ],
+        "conclusion": "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-AXIS-OFFSETS-THROUGH-TWELVE",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_INTEGRAL_AXIS_SIEVE.md",
+          "sha256": "ca8fd0d90274ca94fb4b1a99c47d9a5fc8a66bb76f4ff365e86fe23e23267c04",
+          "locator": "Exact replay"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SEPARATED-SINGLETON-REMAINDER-SIGN",
+        "premises": [
+          "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SEPARATED-SINGLETON"
+        ],
+        "conclusion": "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SEPARATED-SINGLETON-REMAINDER-SIGN",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_BOUNDED_TRANSLATIONS.md",
+          "sha256": "b36388e5187336c863b46010b6f561a4fee90d062f810b08b84f564e24d0b96f",
+          "locator": "Sign in the original endpoint chart"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-REFLECTION-SIGN",
+        "premises": [
+          "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SHORT-SPANS"
+        ],
+        "conclusion": "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-REFLECTION-SIGN",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_REFLECTION_SIGN.md",
+          "sha256": "463733c12d243ede793da407b871b20502038b7c0db3da47d7a1feb1b4a12159",
+          "locator": "The even and odd contrasts; A strictly positive mixed cubic coefficient; When z>=2; When z<2"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-SHARED-NEAR-FLAT",
+        "premises": [
+          "FACTORIAL-MULTIVARIATE-MATCHED-OUTER-RATIO-MONOTONICITY",
+          "FACTORIAL-MULTIVARIATE-FACTORIAL-GAUSSIAN-ANNULUS-HOMOTOPY",
+          "FACTORIAL-MULTIVARIATE-TERMINAL-TWELVE-CAYLEY",
+          "FACTORIAL-MULTIVARIATE-TERMINAL-THIRTEEN-CAYLEY"
+        ],
+        "conclusion": "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-SHARED-NEAR-FLAT",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_TERMINAL_FIFTEEN_HIGH_CURVATURE.md",
+          "sha256": "4c62430b05a745b469c00a569f51091086e2d2c79493b67033d384af7b9f7ec4",
+          "locator": "The shared near-flat region"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -616831,6 +617207,14 @@
                 "FACTORIAL-BINARY-QUADRATIC-INITIAL-ACTUAL-SUPPORT-WINDOW"
               ],
               "scope": "Actual publisher abstract/Introduction statement read: FC for homogeneous binarypolynomials concerns vanishing at everyorder. No initial-support bound or inhomogeneous extension is inferred. No localprimary file was retained; local_sources is honestly empty."
+            },
+            {
+              "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_INTEGRAL_AXIS_SIEVE.md",
+              "locator": "Theorem 2.6 assumes vanishing at all positive orders",
+              "role": "context",
+              "nodes": [
+                "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-INTEGRAL-AXIS-SIEVE"
+              ]
             }
           ],
           "retained_review_scope": "Actual publisher theorem statement read; comparison of FC and sharp SFC quantifiers only. No imported proof premise.",
@@ -647837,6 +648221,80 @@
               "role": "mathematical_input",
               "nodes": [
                 "FACTORIAL-MULTIVARIATE-UNIT-RESIDUE-TWO-ROOT-FEASIBILITY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-SFC-JOHANSSON-ARB-MIDPOINT-RADIUS",
+          "title": "Arb: Efficient Arbitrary-Precision Midpoint-Radius Interval Arithmetic",
+          "citation": "Fredrik Johansson, IEEE Transactions on Computers 66(8), 1281–1292 (2017).",
+          "identifiers": {
+            "arxiv": "1611.02831"
+          },
+          "urls": [
+            "https://arxiv.org/abs/1611.02831"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the midpoint-radius construction and outward error propagation.",
+          "uses": [
+            {
+              "path": "factorial/image-rigidity/MULTIVARIATE_TERMINAL_FIFTEEN_FROZEN_CORE_SEPARATION.md",
+              "locator": "Sections II–III, rounding and interval enclosure arithmetic",
+              "role": "mathematical_input",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-FROZEN-CORE-SEPARATION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-SFC-PYTHON-FLINT-BALL-ARITHMETIC",
+          "title": "python-flint 0.9.0: General concepts",
+          "citation": "Python-FLINT documentation, General concepts, version 0.9.0.",
+          "identifiers": {},
+          "urls": [
+            "https://python-flint.readthedocs.io/en/stable/general.html"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "documentation",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the versioned documentation for exact rationals, rigorous Arb/Acb intervals and precision control.",
+          "uses": [
+            {
+              "path": "factorial/image-rigidity/MULTIVARIATE_TERMINAL_FIFTEEN_FROZEN_CORE_SEPARATION.md",
+              "locator": "Exact versus approximate numbers and global precision context",
+              "role": "mathematical_input",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-FROZEN-CORE-SEPARATION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-SFC-NIST-DLMF-PSI-INTEGRAL",
+          "title": "NIST DLMF: Psi Function, Euler’s Constant, and Derivatives",
+          "citation": "NIST Digital Library of Mathematical Functions, Equation 5.9.12.",
+          "identifiers": {},
+          "urls": [
+            "https://dlmf.nist.gov/5.9.E12"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "documentation",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the integral equation and its positive-real hypotheses.",
+          "uses": [
+            {
+              "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_BOUNDED_TRANSLATIONS.md",
+              "locator": "Equation 5.9.12, differentiated at positive arguments to obtain the trigamma log-ratio kernel",
+              "role": "mathematical_input",
+              "nodes": [
+                "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SEPARATED-SINGLETON-REMAINDER-SIGN"
               ]
             }
           ]
@@ -891514,6 +891972,204 @@
           ],
           "statements": [],
           "explanation": "Directed partial moment cover and its input or component."
+        },
+        {
+          "path": "factorial/image-rigidity/MULTIVARIATE_TERMINAL_FIFTEEN_FROZEN_CORE_SEPARATION.md",
+          "sha256": "1a5af8040e13e8e01747e1092c748d2ed3de7bc3db304551ababc49efd44b2f2",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-FROZEN-CORE-SEPARATION"
+          ],
+          "dependencies": [
+            "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-TROPICAL-MINORS",
+            "FACTORIAL-MULTIVARIATE-DIFFUSE-PHYSICAL-EXCEPTION-POINTS",
+            "FACTORIAL-MULTIVARIATE-ABSOLUTE-CURVATURE-12"
+          ],
+          "gaps": [
+            "GAP-FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-PHYSICAL-CONTACT"
+          ],
+          "statements": [],
+          "explanation": "Continuous root disks, the full frozen input and the ordinary uniform perturbation consequence."
+        },
+        {
+          "path": "factorial/image-rigidity/verify_multivariate_terminal_fifteen_gaussian_contacts.py",
+          "sha256": "17a85a66591e362f224417337939120186473586b1c50edfd5b3819224ac4128",
+          "role": "evidence",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-FROZEN-CORE-SEPARATION"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact factorial construction and directed-ball Rouché and angular comparisons."
+        },
+        {
+          "path": "factorial/image-rigidity/MULTIVARIATE_TERMINAL_FIFTEEN_HIGH_CURVATURE.md",
+          "sha256": "4c62430b05a745b469c00a569f51091086e2d2c79493b67033d384af7b9f7ec4",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-HIGH-CURVATURE",
+            "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-SHARED-NEAR-FLAT"
+          ],
+          "dependencies": [
+            "FACTORIAL-MULTIVARIATE-TERMINAL-FOURTEEN-HIGH-CURVATURE",
+            "FACTORIAL-MULTIVARIATE-TERMINAL-SIX-JOINT-RAY-BANDS",
+            "FACTORIAL-MULTIVARIATE-MATCHED-OUTER-RATIO-MONOTONICITY",
+            "FACTORIAL-MULTIVARIATE-FACTORIAL-GAUSSIAN-ANNULUS-HOMOTOPY",
+            "FACTORIAL-MULTIVARIATE-TERMINAL-TWELVE-CAYLEY",
+            "FACTORIAL-MULTIVARIATE-TERMINAL-THIRTEEN-CAYLEY"
+          ],
+          "gaps": [
+            "GAP-FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-PHYSICAL-CONTACT"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem.** Assume \\(S>0\\). The two root argument sets are disjoint",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-HIGH-CURVATURE",
+                "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-SHARED-NEAR-FLAT"
+              ]
+            }
+          ],
+          "explanation": "Factorial caps and uniform angular sectors at high or private curvature and grouped Cayley separation in the fully shared near-flat region."
+        },
+        {
+          "path": "factorial/image-rigidity/verify_multivariate_terminal_fifteen_high_curvature.py",
+          "sha256": "e285f12a6a0260aba222ff941bcf415aac1d7b348dec69f6532a65c19c3793bc",
+          "role": "evidence",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-HIGH-CURVATURE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact rational annulus and Bernstein radial checks for the high and private curvature boxes."
+        },
+        {
+          "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_BOUNDED_TRANSLATIONS.md",
+          "sha256": "b36388e5187336c863b46010b6f561a4fee90d062f810b08b84f564e24d0b96f",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-BOUNDED-TRANSLATION-SIGN",
+            "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-TRANSLATIONS-THROUGH-EIGHT",
+            "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SEPARATED-SINGLETON",
+            "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SEPARATED-SINGLETON-REMAINDER-SIGN"
+          ],
+          "dependencies": [
+            "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-ANGULAR-SIGN"
+          ],
+          "gaps": [
+            "GAP-SFC-HOMOGENEOUS-TRINOMIAL-REMAINDER-SIGN",
+            "GAP-SFC-HOMOGENEOUS-TRINOMIAL-INITIAL-AXIS"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem.** For every real \\(B\\ge0\\), there is an explicit degree",
+              "nodes": [
+                "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-BOUNDED-TRANSLATION-SIGN",
+                "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-TRANSLATIONS-THROUGH-EIGHT",
+                "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SEPARATED-SINGLETON",
+                "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SEPARATED-SINGLETON-REMAINDER-SIGN"
+              ]
+            },
+            {
+              "locator": "Corollary.** For arbitrary ordinary homogeneous bivariate trinomial",
+              "nodes": [
+                "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-BOUNDED-TRANSLATION-SIGN",
+                "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-TRANSLATIONS-THROUGH-EIGHT",
+                "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SEPARATED-SINGLETON",
+                "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SEPARATED-SINGLETON-REMAINDER-SIGN"
+              ]
+            },
+            {
+              "locator": "Corollary.** For real nonnegative translations and positive integer",
+              "nodes": [
+                "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-BOUNDED-TRANSLATION-SIGN",
+                "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-TRANSLATIONS-THROUGH-EIGHT",
+                "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SEPARATED-SINGLETON",
+                "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SEPARATED-SINGLETON-REMAINDER-SIGN"
+              ]
+            },
+            {
+              "locator": "Corollary.** The signed remainder is strictly positive in the original",
+              "nodes": [
+                "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-BOUNDED-TRANSLATION-SIGN",
+                "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-TRANSLATIONS-THROUGH-EIGHT",
+                "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SEPARATED-SINGLETON",
+                "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SEPARATED-SINGLETON-REMAINDER-SIGN"
+              ]
+            }
+          ],
+          "explanation": "Decoupled Beta moment inequalities, explicit bounded-box sign cutoff, isolated singleton tests in both charts and exact residual coverage."
+        },
+        {
+          "path": "factorial/image-rigidity/verify_sfc_trinomial_bounded_translations.py",
+          "sha256": "03a6d9649c6b401d408af244426eb3ad3585ed375c2015f026570f8b9b6f5c49",
+          "role": "evidence",
+          "claims": [
+            "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-TRANSLATIONS-THROUGH-EIGHT"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact finite ordinary remainder verification using rational fixed-point moment bounds."
+        },
+        {
+          "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_INTEGRAL_AXIS_SIEVE.md",
+          "sha256": "ca8fd0d90274ca94fb4b1a99c47d9a5fc8a66bb76f4ff365e86fe23e23267c04",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-INTEGRAL-AXIS-SIEVE",
+            "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-AXIS-OFFSETS-THROUGH-TWELVE"
+          ],
+          "dependencies": [
+            "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-AXIS-DEGREE-SIEVE"
+          ],
+          "gaps": [
+            "GAP-SFC-HOMOGENEOUS-TRINOMIAL-INITIAL-AXIS"
+          ],
+          "statements": [],
+          "explanation": "Multihomogeneous resultant and integer lower bound for an effective candidate list, with exact exhaustion through offset twelve."
+        },
+        {
+          "path": "factorial/image-rigidity/verify_sfc_axis_integral_resultant_sieve.py",
+          "sha256": "dbb87de02074bd8354857e9ef0813ea5a27e68a57bab98ea448587dd54ac1293",
+          "role": "evidence",
+          "claims": [
+            "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-AXIS-OFFSETS-THROUGH-TWELVE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact integer roots and modular or integer Sylvester checks on the residual ordinary candidates."
+        },
+        {
+          "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_REFLECTION_SIGN.md",
+          "sha256": "463733c12d243ede793da407b871b20502038b7c0db3da47d7a1feb1b4a12159",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-REFLECTION-SIGN"
+          ],
+          "dependencies": [
+            "FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SHORT-SPANS"
+          ],
+          "gaps": [
+            "GAP-SFC-HOMOGENEOUS-TRINOMIAL-REMAINDER-SIGN"
+          ],
+          "statements": [],
+          "explanation": "Even and odd coefficient contrasts, a positive mixed cubic coefficient, and explicit sign at all symmetric heights and spans."
+        },
+        {
+          "path": "factorial/image-rigidity/verify_multivariate_terminal_fifteen_near_flat.py",
+          "sha256": "a62255831b4485adda481c50f5be0260d204b5764cdf8853d8a28386932f9109",
+          "role": "evidence",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-SHARED-NEAR-FLAT"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact rational grouped Cayley radial projection and limiting Hermite anchor checks."
         }
       ]
     },

@@ -1098,8 +1098,18 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | Terminal-fifteen unit certificates from scaled Sylvester pivots | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_UNIT_RESIDUE_ROOT_PAIRS.md) |
 | Two compatible moving-prime depth tests at terminal fifteen | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_DISTINCT_SLOPE_CHARACTER_OBSTRUCTION.md) |
 | Sharp quadratic truncation bounds in aligned polynomial slices | Internal result | proved | [Source](image-rigidity/SFC_QUADRATIC_TRUNCATION_CONTACT_SLICES.md) |
+| Continuous angular separation for every frozen terminal-fifteen core | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_TERMINAL_FIFTEEN_FROZEN_CORE_SEPARATION.md) |
+| Terminal-fifteen separation at high or private curvature | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_TERMINAL_FIFTEEN_HIGH_CURVATURE.md) |
+| Uniform large-span signed remainder on bounded translation boxes | Internal result | proved | [Source](image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_BOUNDED_TRANSLATIONS.md) |
+| Every-span signed remainder for ordinary translations through eight | Internal result | proved | [Source](image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_BOUNDED_TRANSLATIONS.md) |
+| Initial homogeneous trinomial window with one separated singleton | Internal result | proved | [Source](image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_BOUNDED_TRANSLATIONS.md) |
+| Quasi-linear candidate bound for a fixed homogeneous trinomial axis profile | Internal result | proved | [Source](image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_INTEGRAL_AXIS_SIEVE.md) |
+| All degrees for homogeneous trinomial axes with offsets through twelve | Internal result | proved | [Source](image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_INTEGRAL_AXIS_SIEVE.md) |
+| Original trinomial remainder sign with one separated singleton | Internal result | proved | [Source](image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_BOUNDED_TRANSLATIONS.md) |
+| Strict signed remainder for reflection-symmetric homogeneous trinomials | Internal result | proved | [Source](image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_REFLECTION_SIGN.md) |
+| Terminal-fifteen angular separation in the shared near-flat region | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_TERMINAL_FIFTEEN_HIGH_CURVATURE.md) |
 
-**Computed obligations:** 79 unresolved; 41 resolved within their exact scope.
+**Computed obligations:** 80 unresolved; 41 resolved within their exact scope.
 
 **Assessment update needed:** GAP-FACTORIAL-EIT-V-STRICT-EXTREMUM-COMPARISON, GAP-FACTORIAL-EIT-V-ELLIPTIC-CONTINUED-DENSITY-COMPARISON now has a resolved graph state. Read the computed states below when the authored assessment still uses open-problem wording.
 

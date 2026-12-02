@@ -24904,7 +24904,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Factorial moment functionals, composition rigidity and Strong Factorial families. Coefficient-uniform windows are proved for all quadratic phases in every dimension. Ordinary two-monomial coprimality in arbitrary dimension first remains at terminal fifteen. The initial homogeneous bivariate trinomial window has a finite global degree reduction and is the immediate completion priority. The arbitrary-dimensional two-monomial residual still contains infinitely many exponent profiles.
 
-**Computed obligation progress:** 2 falsified; 79 open; 39 proved / discharged.
+**Computed obligation progress:** 2 falsified; 80 open; 39 proved / discharged.
 
 **Authored scope assessment:** The initial homogeneous bivariate trinomial window at orders 1, 2, 3 has a proved finite global reduction: every possible failure has degree below a computable absolute bound. The bound has not been numerically evaluated and the complete residual has not been checked. Prioritize finishing this theorem by exact residual exclusion or a uniform resultant/remainder inequality; practical cost is unknown. This does not settle arbitrary starting windows.
 
@@ -38584,6 +38584,136 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal exact binomial-sum replay checks the model expansions and finite-field identities.
 
+### FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-FROZEN-CORE-SEPARATION
+
+[Continuous angular separation for every frozen terminal-fifteen core](factorial/image-rigidity/MULTIVARIATE_TERMINAL_FIFTEEN_FROZEN_CORE_SEPARATION.md)
+
+**Exact scope:** At orders 14 and 15 no exact ordinary core among the 13 used to generate the 27 frozen Gaussian references has a common root argument at any strength tau>=0. Hence no physical bias or integer drift at these cores gives a compactified collision. Appending unequal shared ordinary rows of maximum relative gap at most 2^-80 gives coprime ordinary moments at these orders, with arbitrary tail size and strength.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python-FLINT 0.9.0 replay certified 2,554 rational strength cells, covering [0,12] on each of the 13 frozen cores, with the stated perturbation box. The absolute curvature theorem covers larger strengths.
+
+### FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-HIGH-CURVATURE
+
+[Terminal-fifteen separation at high or private curvature](factorial/image-rigidity/MULTIVARIATE_TERMINAL_FIFTEEN_HIGH_CURVATURE.md)
+
+**Exact scope:** For arbitrary ordinary retained cores and Gaussian strength tau>=0, the order 14 and 15 Gaussian roots have disjoint arguments when total curvature S>=8 or private degree p+q>=4, and in the listed lower-degree private cases above their individual shared-plus-Gaussian thresholds. Any positive relative bias and integer drift are allowed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal standard-library replay verifies 13 boxes, 2,060 radial cells and 390 anchor signs.
+
+### FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-BOUNDED-TRANSLATION-SIGN
+
+[Uniform large-span signed remainder on bounded translation boxes](factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_BOUNDED_TRANSLATIONS.md)
+
+**Exact scope:** For any real B>=0 and 0<=L,H<=B, the exact original homogeneous bivariate trinomial remainder R is negative above the explicit total-degree cutoff in (1), with positive integer adjacent gaps. The cutoff is O(B+1). The proof retains the pair on one side and bounds the mixed moments of the separated singleton on the other.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+### FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-TRANSLATIONS-THROUGH-EIGHT
+
+[Every-span signed remainder for ordinary translations through eight](factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_BOUNDED_TRANSLATIONS.md)
+
+**Exact scope:** For integer common translations 0<=L,H<=8 and all integer 0<a<d, the original signed remainder R<0. Hence every such homogeneous bivariate trinomial over a characteristic-zero field has a nonzero factorial moment at orders 1, 2 or 3.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact (directed integer rounding) replay checked 7,781,372 residual profiles below degree 886, after the span and angular screens.
+
+### FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SEPARATED-SINGLETON
+
+[Initial homogeneous trinomial window with one separated singleton](factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_BOUNDED_TRANSLATIONS.md)
+
+**Exact scope:** At arbitrary ordinary translation and degree D, let W be the larger adjacent shifted angular distance. If 2304 exp(-W²/8)<1/((D+1)(D+2)^4), there is no nonzero common direction of the first three moments over a characteristic-zero field. This bound allows the nearer pair to have arbitrary positive integer gap. It uses the singleton-eliminated chart with the pair ordered by its pure squares.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+### FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-INTEGRAL-AXIS-SIEVE
+
+[Quasi-linear candidate bound for a fixed homogeneous trinomial axis profile](factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_INTEGRAL_AXIS_SIEVE.md)
+
+**Exact scope:** Assign the three columns to two axes with fixed ordinary offsets of maximum M>=1. A failure at orders 1,2,3 can occur only below the explicit 128(M+1)(8+ceil(log_2(M+1))) cutoff or at an integer root of a nonzero integer polynomial of degree at most 18M. For three columns on one side only the latter list is necessary.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+### FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-AXIS-OFFSETS-THROUGH-TWELVE
+
+[All degrees for homogeneous trinomial axes with offsets through twelve](factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_INTEGRAL_AXIS_SIEVE.md)
+
+**Exact scope:** If each of the three distinct ordinary homogeneous bivariate trinomial columns has its smaller exponent at most twelve, the first three factorial moments have no common nonzero coefficient direction over any characteristic-zero field, with arbitrary common degree.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal replay enumerated 1,300 side assignments up to reflection and permutation and checked 4,798,409 ordinary instances with exact arithmetic.
+
+### FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SEPARATED-SINGLETON-REMAINDER-SIGN
+
+[Original trinomial remainder sign with one separated singleton](factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_BOUNDED_TRANSLATIONS.md)
+
+**Exact scope:** For real L,H>=0 and positive integer gaps, write W for the larger adjacent shifted angular distance and D for the total degree. If 2304 exp(-W²/8)<1/[8(D+1)²(D+2)^4], the original last-column elimination remainder R is negative. Both placements and both pure square orderings of the nearby pair are covered.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+### FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-REFLECTION-SIGN
+
+[Strict signed remainder for reflection-symmetric homogeneous trinomials](factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_REFLECTION_SIGN.md)
+
+**Exact scope:** For every real L>=0 and integer g>=1, the signed remainder R(L,L;g,2g) is strictly negative. The two outer columns are exchanged by reflection and the middle column is fixed. For ordinary exponents the first three moments have no common nonzero direction over every characteristic-zero coefficient field.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+### FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-SHARED-NEAR-FLAT
+
+[Terminal-fifteen angular separation in the shared near-flat region](factorial/image-rigidity/MULTIVARIATE_TERMINAL_FIFTEEN_HIGH_CURVATURE.md)
+
+**Exact scope:** For an all-shared ordinary retained core with Gaussian strength tau>=0, let u be the lower normalized reflected outer mean at degree 14. If 999/1000<=u<1, the roots at orders 14 and 15 have disjoint arguments. This includes all such references with total curvature 0<S<=1/500. Arbitrary physical drift and bias preserve the separation.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal standard-library replay verifies 3,595 exact projected cells on 26 degree and ray combinations and the ordered Hermite anchor signs.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -40594,6 +40724,7 @@ Tracked obligations from the catalogue:
 - **GAP-SFC-PRIMITIVE-MARKED-COMPOSITION-CONTACT** (mathematical; open): For characteristic-zero normalized polynomial pairs a,H with H' dividing gcd(a,a'), deg a>deg H>=2 and K(a,H)=K(z), prove ord_0(H-b(a))<=n+deg a-deg H for all n>=1 and deg b<=n. This is the primitive polynomial target for the all-start monomial-linear support-size window.
 - **GOAL-SFC-POLYNOMIAL-MONOMIAL-LINEAR-WINDOWS** (mathematical; open): Every ordinary nonzero monomial-linear frame over a characteristic-zero field with nonnegative exponents and polynomial primitive H has a nonzero factorial moment in every window of length equal to its actual support.
 - **GAP-FACT-ERDOS404-CONSTANT-DERIVATIVE-EXPONENTIAL-COLLISIONS** (mathematical; open): Find a cutoff r0 such that the aligned constant–derivative construction (or its wide variant) has R_1^(-1)+R_2^(-1)>41^(r-6) for every r>=r0, and cover the finitely many remaining smaller jumps with local widths at most 41j. The proved uniform 2^(-c r/log r) decay leaves a logarithmic loss in the exponent.
+- **GAP-FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-PHYSICAL-CONTACT** (mathematical; open): At orders 14 and 15, find a genuine positive-strength common root for an exact finite ordinary retained core and admissible bias and integer drift, or prove that none exists across all ordinary retained cores.
 
 Tracked obligations from the catalogue:
 

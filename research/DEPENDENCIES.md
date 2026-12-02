@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 16427 claim/source nodes, 13323 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 668; proved: 15685.
+The graph contains 16438 claim/source nodes, 13333 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 669; proved: 15695.
 
-The complete endpoint inventory contains 738 records. Curated topic obligation lists omit 101 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 739 records. Curated topic obligation lists omit 101 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -3724,7 +3724,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Factorial moment functionals, composition rigidity and Strong Factorial families. Coefficient-uniform windows are proved for all quadratic phases in every dimension. Ordinary two-monomial coprimality in arbitrary dimension first remains at terminal fifteen. The initial homogeneous bivariate trinomial window has a finite global degree reduction and is the immediate completion priority. The arbitrary-dimensional two-monomial residual still contains infinitely many exponent profiles.
 
-**Computed obligation progress:** 2 falsified; 79 open; 39 proved / discharged.
+**Computed obligation progress:** 2 falsified; 80 open; 39 proved / discharged.
 
 **Authored scope assessment:** The initial homogeneous bivariate trinomial window at orders 1, 2, 3 has a proved finite global reduction: every possible failure has degree below a computable absolute bound. The bound has not been numerically evaluated and the complete residual has not been checked. Prioritize finishing this theorem by exact residual exclusion or a uniform resultant/remainder inequality; practical cost is unknown. This does not settle arbitrary starting windows.
 
@@ -5082,6 +5082,16 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | [FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-UNIT-RESIDUE-CERTIFICATES](factorial/image-rigidity/MULTIVARIATE_UNIT_RESIDUE_ROOT_PAIRS.md) | proved | partial | none in declared routes |
 | [FACTORIAL-MULTIVARIATE-TWO-DISTINCT-SLOPE-CHARACTER-MENUS](factorial/image-rigidity/MULTIVARIATE_DISTINCT_SLOPE_CHARACTER_OBSTRUCTION.md) | proved | partial | none in declared routes |
 | [FACTORIAL-SFC-ALIGNED-QUADRATIC-TRUNCATION-SLICES](factorial/image-rigidity/SFC_QUADRATIC_TRUNCATION_CONTACT_SLICES.md) | proved | partial | none in declared routes |
+| [FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-FROZEN-CORE-SEPARATION](factorial/image-rigidity/MULTIVARIATE_TERMINAL_FIFTEEN_FROZEN_CORE_SEPARATION.md) | proved | partial | none in declared routes |
+| [FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-HIGH-CURVATURE](factorial/image-rigidity/MULTIVARIATE_TERMINAL_FIFTEEN_HIGH_CURVATURE.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-BOUNDED-TRANSLATION-SIGN](factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_BOUNDED_TRANSLATIONS.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-TRANSLATIONS-THROUGH-EIGHT](factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_BOUNDED_TRANSLATIONS.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SEPARATED-SINGLETON](factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_BOUNDED_TRANSLATIONS.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-INTEGRAL-AXIS-SIEVE](factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_INTEGRAL_AXIS_SIEVE.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-AXIS-OFFSETS-THROUGH-TWELVE](factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_INTEGRAL_AXIS_SIEVE.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-SEPARATED-SINGLETON-REMAINDER-SIGN](factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_BOUNDED_TRANSLATIONS.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-REFLECTION-SIGN](factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_REFLECTION_SIGN.md) | proved | partial | none in declared routes |
+| [FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-SHARED-NEAR-FLAT](factorial/image-rigidity/MULTIVARIATE_TERMINAL_FIFTEEN_HIGH_CURVATURE.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -5119,6 +5129,7 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | GAP-FACTORIAL-MULTIBLOCK-MERGER-ALL-ORDER-INTERLACING | mathematical | open | partial | For every finite number r>=1 of physical mirrored blocks, integers b_i>=1 and real h_i>=0 not all zero, prove strict real-root interlacing of p_n and p_(n+1) from formula (1) for every n>=6, or exhibit an admissible failure. Starts n=1,...,5 are proved, as are the first four positive Euclidean pivots at every start. The integer slot shifts must be retained. This limit comparison alone would not prove unrestricted ordinary linked-array coprimality, full dimension-two SFC, or support-three SFC. | GAP-FACTORIAL-MULTIBLOCK-MERGER-ALL-ORDER-INTERLACING (open) |
 | GAP-FACTORIAL-MULTIVARIATE-MOMENT-AMPLIFICATION-TRANSFER | mathematical | open | partial | For arbitrary ordinary multivariate monomial pairs in the remaining residual, derive from an actual characteristic-zero common factor a multiplication-compatible family whose reduction has a finite evaluation factorization and useful rank defect at justified eligible primes, while its rational determinant has an independent nonzero proof. Plain coefficient multiplication, factorial product transport, and two local modular zeros alone do not supply this bridge. The p=127 terminal-15 control must be excluded by the hypotheses or compatible with the proposed rank bound. Eligible-prime supply and denominator estimates remain separate; ordinary univariate binomials are closed. | GAP-FACTORIAL-MULTIVARIATE-MOMENT-AMPLIFICATION-TRANSFER (open) |
 | GAP-FACTORIAL-MULTIVARIATE-SHARED-AND-PRIVATE-FOUR-RESIDUAL | goal | open | partial | Prove physical coprimality for the fully shared and exactly one private side with 1<=P<=4 portion of the ordinary two-monomial residual at 15<=N<N_ang, using its respective strict shared-curvature caps. This is the remaining sufficient obligation. The integer exponent profiles and tail multiplicities remain unbounded. | GAP-FACTORIAL-MULTIVARIATE-SHARED-AND-PRIVATE-FOUR-RESIDUAL (open) |
+| GAP-FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-PHYSICAL-CONTACT | mathematical | open | partial | At orders 14 and 15, find a genuine positive-strength common root for an exact finite ordinary retained core and admissible bias and integer drift, or prove that none exists across all ordinary retained cores. | GAP-FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-PHYSICAL-CONTACT (open) |
 | GAP-FACTORIAL-MULTIVARIATE-UNRESTRICTED-POSITIVE-CONTACT-NONLIFTING | mathematical | open | partial | For each fixed ordinary core, adjacent residual pair and fixed signed tail gap, prove uniform exclusion of all sufficiently diffuse ordinary collision tails near every positive physical Gaussian contact, with no restriction on prime support, height, row counts, gaps, or heights beyond diffuseness. | GAP-FACTORIAL-MULTIVARIATE-UNRESTRICTED-POSITIVE-CONTACT-NONLIFTING (open) |
 | GAP-GAMMA-POWER-HANKEL-TWO-SHAPE-TRANSFER | mathematical | open | partial | Construct a proved transfer from the formal Gamma-power branched fraction and same-shape cumulant Hankel matrix to consecutive binomial moments at distinct shapes beta+a(N-1) and beta+aN, including the needed resultant coprimality or strict determinant conclusion. Fixed-shape coefficientwise Hankel nonnegativity alone does not supply this open step. | GAP-GAMMA-POWER-HANKEL-TWO-SHAPE-TRANSFER (open) |
 | GAP-ORDINARY-BINOMIAL-ALL-ORDER-SQUAREFREENESS | mathematical | open | partial | Decide whether the actual repeated-root triple set is EMPTY: for EVERY integer a>=0,d>=1,m>=2, prove gcd_Q(A_(m;a,d),A_(m;a,d)_prime)=1, or exhibit an actual repeated-root triple. A support-uniform eventual cutoff and finiteness of this set do not prove emptiness. | GAP-ORDINARY-BINOMIAL-ALL-ORDER-SQUAREFREENESS (open) |
@@ -5690,7 +5701,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 85 routes (3393 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 85 routes (3404 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
