@@ -676,6 +676,9 @@ The same nine-digit lift applies at \(p^{10}\), giving precision
 \(J(p^{10}-p)+9=\sum_{i=1}^{9}p^i=J(p^{10})-1\). This proves the
 lower bound by choosing \(-1\) and adding \(1!\). The [first size-twelve lift](ERDOS_404_ONE_DIGIT_LIFT.md#the-first-size-twelve-boundary)
 strengthens this bound to \(f(1,41)\ge1\,128\,174\,515\,018\,309\,303\).
+The [uniform twelve-digit lift](ERDOS_404_DENSE_PRIMARY_FIBRES.md#an-archived-lift-at-every-depth-twelve-boundary)
+now gives \(f(1,41)\ge23\,127\,577\,557\,875\,340\,732\),
+with twelve digits of the first size-thirteen jump covered.
 
 ### Disjoint families at the first size-nine boundary
 

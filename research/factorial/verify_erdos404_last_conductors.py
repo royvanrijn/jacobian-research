@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check mixed-precision truncations of growing factorial windows exactly."""
+"""Check mixed precisions and final-digit parameter dependence exactly."""
 
 from collections import Counter
 
@@ -14,6 +14,20 @@ def valuation(n: int) -> int:
         result += 1
         n //= P
     return result
+
+
+def final_digits(width: int) -> int:
+    gap = 0
+    while P**gap < 16 * width:
+        gap += 1
+    return gap
+
+
+def factorial_products(boundary: int, width: int, modulus: int) -> list[int]:
+    weights = [1]
+    for j in range(1, width):
+        weights.append(weights[-1] * (boundary - width + j) % modulus)
+    return weights
 
 
 def primary_sites(width: int) -> list[int]:
@@ -53,6 +67,28 @@ def check_affine(r: int, width: int, valuation_span: int, actual: list[int],
         previous_constant, previous_derivative = new_constant, new_derivative
 
 
+def check_parameter_cutoff(r: int, width: int, span: int, gap: int,
+                           actual: list[int]) -> None:
+    assert width % P == 0 and gap <= span and 2 * gap <= span + r
+    boundary = P**r
+    modulus, high_order = P**(span + r), P**gap
+    coarse = modulus // high_order
+    parameter = high_order - 1
+    other = factorial_products(boundary + coarse * parameter, width, modulus)
+    cutoff = P * (gap + 1)
+    derivative = 0
+    last_sensitive = 0
+    for j in range(1, width):
+        factor = boundary - width + j
+        derivative = (actual[j - 1] + factor * derivative) % high_order
+        assert (other[j] - actual[j]) % modulus == coarse * (parameter * derivative % high_order)
+        if derivative:
+            last_sensitive = j
+    assert last_sensitive < cutoff
+    print(f"Depth {r}, W={width}: last parameter-sensitive offset {last_sensitive}, "
+          f"stationary from offset {cutoff} in the test at u=1 modulo 41^{span-gap}.")
+
+
 def replay(r: int, width: int) -> None:
     boundary = P**r
     assert 1 < width < boundary
@@ -62,15 +98,11 @@ def replay(r: int, width: int) -> None:
     D = valuations[-1]
     full = D + r
     modulus = P**full
-    gap = 0
-    while P**gap < 16 * width:
-        gap += 1
+    gap = final_digits(width)
     common = full - gap
     assert common >= max(D + 8, r) and D <= r
 
-    actual = [1]
-    for j in range(1, width):
-        actual.append(actual[-1] * (boundary - width + j) % modulus)
+    actual = factorial_products(boundary, width, modulus)
     cutoffs = [max(common, e + r - 1) for e in valuations]
     surrogate = []
     for weight, e, c in zip(actual, valuations, cutoffs, strict=True):
@@ -102,6 +134,7 @@ def replay(r: int, width: int) -> None:
 
     if r == 12:
         check_depth_twelve_witness(sites, actual, modulus, lower_modulus, low, high)
+    check_parameter_cutoff(r, width, D, gap, actual)
 
 
 def check_depth_twelve_witness(sites: list[int], weights: list[int], modulus: int,
@@ -120,3 +153,8 @@ if __name__ == "__main__":
     replay(12, 451)
     for depth in (20, 40, 80, 160, 320):
         replay(depth, fine_width(depth))
+    depth = 640
+    width = fine_width(depth)
+    span = sum(valuation(j) for j in range(1, width))
+    check_parameter_cutoff(depth, width, span, final_digits(width),
+                           factorial_products(P**depth, width, P**(span + depth)))

@@ -70,7 +70,9 @@ struct CosetSupport {
         complete = done;
     }
 
-    void examine_bucket(unsigned prefix) {
+    // For a fresh bucket, the caller may also accumulate exact hole counts by
+    // the parameter t = t0 + p*t1.
+    void examine_bucket(unsigned prefix, Word* parameter_holes = nullptr) {
         // For each initial parameter digit and intercept digit, store
         // the possible high digits separately for each high-parameter slope.
         std::array<Word, p * p * p> zeros{};
@@ -108,6 +110,9 @@ struct CosetSupport {
                         if (shift >= p) shift -= p;
                     }
                     Word absent = full_digit_set ^ support;
+                    if (parameter_holes) {
+                        parameter_holes[t0 + p * t1] += std::popcount(absent);
+                    }
                     if (count < sparse_limit) {
                         while (absent != 0 && count < sparse_limit) {
                             const unsigned x1 = std::countr_zero(absent);

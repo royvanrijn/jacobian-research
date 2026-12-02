@@ -1,5 +1,11 @@
 # Dense primary fibres for Erdős #404
 
+The [archived lift](#an-archived-lift-at-every-depth-twelve-boundary)
+covers every prime-41 boundary divisible by \(41^{12}\).
+The [final-shell split](#separating-the-final-conductor-shells)
+reduces the remaining asymptotic problem to compatible
+coarse coverage and high-digit completion.
+
 The [permanent allocation](ERDOS_404_REUSABLE_RESERVOIRS.md#the-permanent-57-site-allocation-at-depth-twelve)
 gives a complete primary fibre at \(N=41^{12}\). To use this
 allocation at larger jumps, two independent primary supports
@@ -331,6 +337,364 @@ follow from \(D\le W/40\). Each constant prefix of this
 length can be certified separately and its support size
 added at the same parameter. The estimates on width and
 capacity do not give a lower bound for those support sizes.
+
+## Separating the final conductor shells
+
+**Proposition (Coarse coverage with disjoint high-digit completion).**
+Let \(F=D+r\), \(Q=p^F\), \(h=\lceil\log_p(16W)\rceil\),
+\(P=p^{F-h}\) and \(M=p^h\). Reserve the ordinary and final
+anchors, smaller interior covers and the permanent palette.
+Let \(A,B,C\) be disjoint sets of the remaining sites. Denote by
+\(U_A\) the coarse support modulo \(P\) of \(A\) and the
+reserved sites. For \(i=B,C\), choose a mask catalogue in one
+class modulo \(P\), subtract one of its representatives and
+divide by \(P\) to obtain the high support \(S_i\) modulo \(M\).
+If \(U_A=\mathbb Z/P\mathbb Z\) and \(|S_B|+|S_C|>M\),
+the window has full support modulo \(Q\).
+
+Given a target, first subtract the two representatives.
+Realize its lower residue with the \(A\) and reserved masks.
+The remaining difference is a multiple of \(P\). The
+intersection of \(S_B\) with any translate of \(-S_C\)
+is nonempty by cardinality, so the two high masks remove
+the remaining difference. The argument also allows a
+single full high support in \(B\) and the empty mask in \(C\).
+For fair binary masks in \(i\), let
+\(R_i=C_i(F)/C_i(F-h)\). Exactly as for (2), a lower
+class has inverse collision at least \(1/R_i\), and its
+support has at least that size. Therefore
+\[
+                          R_B^{-1}+R_C^{-1}>p^h
+\]
+suffices for the high-digit condition. On linear windows
+the symmetric target \(R_i<2/p^h\) is of order \(1/r\).
+It is a relative estimate conditioned at precision \(P\).
+
+The coarse requirement can be weakened when the high masks
+have useful supports in several lower classes. For a fixed
+\(0<\theta_i<1\), let \(G_i\) be the lower residues whose
+high support exceeds \(\theta_i M\).
+If \(\theta_B+\theta_C\ge1\) and
+\[
+                       U_A+G_B+G_C=\mathbb Z/P\mathbb Z,
+\]
+the same argument applies, choosing the two lower classes
+to match each coarse target. This permits \(U_A\) to have
+holes. In particular the elementary cardinality test
+\(|U_A|+|G_B+G_C|>P\) suffices.
+
+The same collisions give one quantitative bound on \(G_i\).
+Let \(E_i=C_i(F-h)\) and let \(w_b\) be the lower class
+probabilities. The total squared mass of classes outside
+\(G_i\) satisfies
+\[
+       \sum_{b\notin G_i}w_b^2\le
+          E_i\,\frac{M R_i-1}{\theta_i^{-1}-1}.
+\]
+Indeed a nonempty class with conditional collision \(c_b\)
+has \(Mc_b\ge1\), and outside \(G_i\) it has \(Mc_b\ge1/\theta_i\).
+Cauchy–Schwarz bounds the ordinary mass of the bad classes by
+the square root of \(P\) times the squared mass bound. Applying
+Cauchy–Schwarz to the good mass gives
+\[
+ |G_i|\ \ge\ \frac{1}{E_i}
+    \left(1-\sqrt{P E_i\,\frac{M R_i-1}{\theta_i^{-1}-1}}\right)_+^2 .
+\]
+This bound needs control of the coarse energy as well as of the
+relative high collision. The earlier uniform lifting statement
+does not give a coarse cover on restricted \(A\) sites. The
+support and energy estimates needed for that step remain open.
+
+**Proposition (Scalar bit capacity for three reservoirs).**
+In the finer aligned schedule above, the nominal bit budgets
+can be computed using the protected interior windows, six
+ordinary anchors per unprotected layer, the final 41 sites
+and the permanent 57 sites. Put
+\(\beta(k)=\lceil k\log_2 p\rceil\) for \(k\ge1\).
+The following comparisons concern the number of available sites.
+
+| Allocation and required binary choices | Exact failure depths for \(r\ge12\) |
+|:---|:---|
+| Three full budgets \(\beta(F)\) | 12–159 and 178–184 |
+| Coarse budget \(\beta(F-h)\) and two full budgets \(\beta(F)\) | 12–127, 132–134 and 136–152 |
+| One coarse and one full budget | None |
+| Contiguous \(A,B,C\), coarse budget on \(A\), effective full budgets on \(B,C\) | 15–35 |
+
+For the contiguous variant, if the first site in \(B\)
+has valuation \(e_B\), all sums from \(B\) are in the ideal
+\(p^{e_B}\). The effective full budget is
+\(\beta(F-e_B)\) and the effective coarse cut is \(F-h-e_B\).
+The same applies to \(C\). In the checked schedule each of these
+coarse cuts is positive, since \(e_B,e_C\le D\) and \(r>h\).
+The contiguous nominal capacity extends to depth twelve.
+For example \(W=533\) leaves 363 sites. Taking the first 113
+for \(A\) and the next 113 for \(B\) gives \(e_B=3\),
+\(e_C=6\), and the last 137 sites exceed \(C\)'s 97-bit budget.
+
+The scalar tail uses the same interior reservation count as the
+two-family bound. A protected interval is a union of whole
+41-site layers, so removing all protected intervals leaves
+at least \((34/41)W-92\) primary sites after the anchor and
+palette exclusions. For \(r\ge385\) one third, rounded down,
+exceeds \((D+r)\log_2 p\). Indeed \(D\le W/40\),
+\(W>(1600/41)(r-8)\) and \(\log_2 p<134/25\), so the
+surplus has the lower bound
+\[
+ \left(\frac{34}{123}-\frac{134}{1000}\right)
+      \frac{1600}{41}(r-8)-\frac{92}{3}-1-\frac{134}{25}r>0 .
+\]
+The coefficient of \(r\) is \(24958/126075>0\). For all
+smaller depths in the table, only size-two interior windows
+need removal. With \(T\) the available site count, the first
+three comparisons are \(T\ge3\beta(F)\),
+\(T\ge\beta(F-h)+2\beta(F)\), and \(T\ge\beta(F-h)+\beta(F)\).
+Allowing the three equal allocations to differ by one site
+does not change the first failure set. For contiguous cuts the
+[exact replay](verify_erdos404_dense_window.py) counts the sites
+at each valuation and tests the permissible first sites of
+\(B\) and \(C\). Padding the widths at depths 15 through
+44 by \(\min(r+1,36)p\) removes all nominal failures in
+the contiguous allocation. These padded windows obey
+\(D\le r\) and \(W_r\le50r\), lie below \(p^2\), and
+preserve monotonicity. The bound \(W_j\le50j\) in the
+later reservation proof still applies. These comparisons
+give no support lower bound.
+
+**Proposition (Coarse sections force a first high-digit change).**
+Suppose a reservoir realizes every class modulo \(P\), and
+choose one actual mask value \(f(x)\) for each lower class
+\(x\). Let \(w\) be a disjoint additional factorial weight
+with \(p\)-valuation \(e<v_p(P)\). For each \(x\) the
+values \(f(x)+w\) and \(f(x+w)\) share a lower class.
+Summing the high increments
+\((f(x)+w-f(x+w))/P\) over an orbit of translation by \(w\)
+gives \(w/p^e\). Hence some increment is a unit modulo \(p\).
+In particular there is a switch that changes the first digit
+above \(P\). This uses the coarse cover itself as part of
+the switch.
+
+If two disjoint reservoirs each cover all lower classes,
+choose sections \(f,g\) and consider \(f(x)+g(c-x)\) as \(x\)
+varies. At most one coarse target \(c\) can have a singleton
+first high digit in this sumset. Indeed two such classes
+\(c,c'\) would imply \(g(y+c'-c)-g(y)\) is a constant lift
+of \(c'-c\) modulo \(pP\). Iterating by the order of
+\(c'-c\) modulo \(P\) would make this lift zero modulo
+\(pP\), which is impossible by its valuation. An additional
+disjoint weight changing the coarse class removes even that
+exception. These deductions obtain branching in the next
+digit from coarse covers but give no density estimate in
+the final \(h\) digits.
+
+A coarse section also gives an exact Fourier normalization.
+Give its \(P\) chosen witnesses the uniform law \(\mu_f\).
+For each alias class \(t\bmod M\), Parseval on the coarse
+group gives
+\(\sum_{\xi\equiv t\bmod M}|\widehat\mu_f(\xi)|^2=1\).
+Indeed at \(\xi=t+Mm\) these coefficients are the coarse
+Fourier transform of \(x\mapsto e^{2\pi i t f(x)/Q}\),
+which has modulus one at every \(x\). Adding a disjoint
+law \(\nu\) leaves the coarse law uniform and gives
+relative collision
+\[
+       \frac1M\sum_{\xi\bmod Q}
+                     |\widehat\mu_f(\xi)|^2|\widehat\nu(\xi)|^2 .
+\]
+This reduces the relative collision estimate for the
+combined reservoir to a weighted contraction of one
+normalized spectrum in each of the \(M\) alias classes.
+
+**Proposition (Late sites are fixed on each coarse boundary progression).**
+Assume \(W\) is a multiple of \(p\), \(D\ge h\), and \(F\ge2h\).
+At a base \(N_0=p^r u_0\), write \(u=u_0+p^{D-h}t\).
+Then \(N=N_0+Pt\) and
+\[
+   F_j(N)\equiv F_j(N_0)+PtF_j'(N_0)\pmod Q .
+\]
+The terms of degree at least two vanish because \(P^2\)
+is divisible by \(Q\). Among the first \(j\) factors
+exactly \(\lfloor j/p\rfloor\) are multiples of \(p\).
+Every derivative term omits just one factor. Consequently
+\[
+           v_p(F'_j(N_0))\ge \max(0,\lfloor j/p\rfloor-1).
+\]
+For \(j\ge p(h+1)\) the derivative term is zero modulo
+\(Q\). Assigning the first \(p(h+1)\) sites to the coarse
+construction or leaving them unused makes the high
+reservoirs stationary throughout each progression. All
+sites are fixed modulo \(P\) on the same progression, so
+the coarse test is also stationary there. On a linear width
+schedule this costs \(O(\log r)\) sites. The number of
+different progression bases can still be exponential.
+
+For reservoirs retaining early sites, a fixed coarse fibre
+at the base has exact high values \(a+t b\bmod p^h\),
+with \(b\) obtained from the full derivative modulo \(p^h\).
+For a signed difference in the coarse kernel, put
+\(e=\min(v_p(b),h)\). If \(e<h\), it contributes a collision
+at exactly one class of \(t\bmod p^{h-e}\) when \(p^e\mid a\),
+and none otherwise. If \(e=h\), the collision occurs for
+all \(t\) exactly when \(p^h\mid a\). Thus the remaining
+parameter average within a progression can use the
+actual coarse-kernel differences and the \(p^h\) possible
+values of \(t\). This requires finding those differences
+at the base. The [exact replay](verify_erdos404_last_conductors.py)
+checks the product and derivative relation sitewise through
+depth 640. At the tested depths the last potentially
+changing offset \(p(h+1)-1\) does change at the tested
+parameter shift.
+
+**Proposition (High-digit switches require dispersed and growing support).**
+Suppose \(W<p^r\) is a multiple of \(p\) and \(r>h\).
+Consider a nonempty signed difference on primary sites
+that vanishes modulo \(P\), with changed offsets
+\(j_1<\cdots<j_k\). Write \(e_j=v_p(F_j(N))\) and
+\(d_i=j_i-j_1\). After factoring out \(F_{j_1}(N)\),
+the signed sum is an integer polynomial \(S(N)\) and is
+zero modulo \(p^{F-h-e_{j_1}}\). Evaluation at zero
+preserves its residue modulo
+\(p^{\min(r,F-h-e_{j_1})}\), whose exponent is at least \(r-h\).
+The integer \(S(0)\) is nonzero and has magnitude less
+than \(2W^{d_k}\). Before the final 41 sites the consecutive
+product magnitudes grow by factors at least \(p+1\), so
+the largest term dominates all preceding terms. It follows
+that
+\[
+           d_k>\frac{(r-h)\log p-\log 2}{\log W}.                  \tag{4}
+\]
+
+For the support bound, use the prefix argument from
+[sparse factorial switch localization](ERDOS_404_FACTORIAL_SUMS.md#localization-of-sparse-switches).
+If \(D\le r\), apply the same domination to every proper
+signed prefix of the changed terms. The prefix through
+\(j_i\), still in units of \(F_{j_1}(N)\), is zero modulo
+\(p^{e_{j_{i+1}}-e_{j_1}}\), because the remaining signed
+terms and the entire difference are zero at that precision.
+The exponent is at most \(r\), so the nonzero specialized
+prefix is divisible by the same power. Since
+\(e_{j_{i+1}}-e_{j_1}\ge\lfloor d_{i+1}/p\rfloor\), we have
+\[
+         d_{i+1}<p(1+\log_p 2+d_i\log_p W),\qquad
+         d_k+1\le [p(\log_p W+2)]^{k-1}.
+\]
+Together with (4), this gives
+\(k\ge(1-o(1))\log r/\log\log r\) on a linear schedule.
+Even widely spaced switches therefore need an unbounded
+number of changed sites.
+
+If one reserves the entire previous terminal window
+\(W_{r-h}\) for the coarse part, all high sites lie in
+the fresh earlier interval of width \(W_r-W_{r-h}\).
+For a monotone linear schedule this width can exceed
+the lower bound in (4) at only \(O((\log R)^2)\) depths
+in \([R,2R]\). To see this, bound each \(h\) by a common
+\(H=O(\log R)\), and sum \(W_r-W_{r-H}\) over the interval.
+The sum telescopes to \(O(RH)\), whereas each eligible
+depth needs \(\Omega(R/\log R)\) new sites. The finer
+aligned schedule has only \(O(p^2)\) width changes on
+such an interval: the grid spacing is at least a constant
+multiple of \(R/p^2\) and the grid scale changes at most
+once for large \(R\). Each width change can affect at most
+\(H\) depths. Thus only \(O(\log R)\) depths can use the
+fresh interval for a switch in that schedule.
+
+## One-layer tests at other primes
+
+**Proposition (Exact coarse and high split tests at primes 41, 101 and 257).**
+In a \(p\)-term window at a boundary divisible by \(p^3\)
+the normalized weights are \(j!\bmod p^3\), \(0\le j<p\).
+In this test \(P=p\) and \(M=p^2\). Use ordinary anchors
+to cover modulo \(p\). The [exact split replay](verify_erdos404_candidate_prime_splits.cpp)
+then uses the first \(2m\) non-anchor sites for \(B,C\).
+It takes \(m=17\) at 41 and \(m=29\) at each larger prime.
+Alternating the sites and splitting them into two ranges
+both pass the high-support and symmetric collision tests.
+The exact collision numerators and denominators are
+computed by cyclic convolution of binary choices modulo
+\(p^3\) and aggregation modulo \(p\).
+
+| Prime | Anchor offsets | High group size | Largest supports, alternating | \(p^2R_B,p^2R_C\), alternating |
+|---:|:---|---:|:---|:---|
+| 41 | 0, 2, 3, 4, 5, 10 | 1,681 | 1,462, 1,433 | 1.52066, 1.54879 |
+| 101 | 6, 7, 27, 33, 55, 59, 63 | 10,201 | 10,201, 10,201 | 1.00140, 1.00162 |
+| 257 | 4, 9, 43, 115, 143, 165, 199, 211, 234 | 66,049 | 66,049, 66,049 | 1.03210, 1.02801 |
+
+At 101 and 257 all lower classes in both tested splits
+have complete high supports. At 41 the zero-class
+supports in the alternating split have sizes 1,436 and
+1,394, and each reservoir has 41 distinct normalized
+high supports. The seven and nine anchors at the larger
+primes meet the lower bound \(\lceil\log_2 p\rceil\).
+
+For comparison, take a linearly aligned width with
+\(W>(p-1)^2(r-O(1))/p\) and \(D\le r\). With \(k\)
+anchors per layer and an additional reserved fraction
+\(\phi\) of the sites, the full scalar budgets for three
+roughly equal reservoirs have positive linear margin
+whenever
+\[
+            \phi < 1-\frac{k}{p}-
+                       \frac{6p\log_2 p}{(p-1)^2}.
+\]
+The right sides are approximately \(0.527\) at 101
+and \(0.777\) at 257. This comparison uses only widths
+and binary capacity. The one-layer tests do not address
+the restricted coarse cover in a growing window.
+
+~~~sh
+g++ -std=c++20 -O3 -march=native -Wall -Wextra \
+  research/factorial/verify_erdos404_candidate_prime_splits.cpp \
+  -o .scratch/verify_erdos404_candidate_prime_splits
+.scratch/verify_erdos404_candidate_prime_splits
+~~~
+
+**Proposition (Uniform six-digit one-layer lifts at 101 and 257).**
+For \(p=101,257\) the last \(p\) factorials before each
+positive boundary divisible by \(p^6\) cover modulo \(p^6\)
+in units of \((N-p)!\). The
+[large-prime checker](verify_erdos404_large_prime_blocks.cpp)
+works with the actual coefficients \(j!\) modulo the
+tested power, which transfer to the boundary by evaluation
+at \(N=0\). Reducing this cover gives the tests at jumps
+of sizes one through five as well. At the first jump
+\(N=p\), the checker independently verifies the residues
+using offsets 2 through 11, so the global prefix induction
+does not use \(0!\) or \(1!\) in the optional sums.
+
+The ordinary prefix of 31 sites for 101 and 37 for 257
+covers modulo \(p^4\) by exact cyclic subset sums.
+At depth five, two disjoint lists on sites outside those
+prefixes are matched at the same lower cutoff \(p^4\).
+The 19-site lists at 101 give 2,663 matches and the
+22-site lists at 257 give 3,995 matches. Their high
+supports are the entire next digit at the respective primes.
+
+At 101 the depth-six proof uses the \(p^4\) prefix and
+four separate 15-site lists on offsets 31 through 90.
+Joining pairs modulo \(p^2\) gives 105,247 and 105,172
+entries. Joining at the \(p^4\) cutoff gives 1,086,220
+matches, covering all \(p^2\) high residues. At 257 retain
+the depth-five cover on offsets 0 through 80 and use four
+new 17-site lists on offsets 81 through 148. Joins modulo
+\(p^2\) give 259,757 and 260,052 entries. Their final
+join modulo \(p^5\) gives 3,961 matches covering the next
+digit. These covers yield
+\[
+        f(1,101)\ge1{,}072{,}135{,}352{,}106,\qquad
+        f(1,257)\ge289{,}262{,}341{,}920{,}006,
+\]
+by the same prefix induction and the partial six-digit
+cover at the first seventh-order jump. The point of
+these tests is that wider ordinary layers accommodate
+several disjoint lists at useful precisions. They do
+not require a permanent palette for these two primes.
+
+~~~sh
+g++ -std=c++20 -O3 -march=native -Wall -Wextra \
+  research/factorial/verify_erdos404_large_prime_blocks.cpp \
+  -o .scratch/verify_erdos404_large_prime_blocks
+.scratch/verify_erdos404_large_prime_blocks
+~~~
 
 ## What the local recurrence must control
 
@@ -876,6 +1240,29 @@ python3 research/factorial/check_erdos404_affine_rows.py --self-test --catalogue
 
 ## Uniform secondary switches
 
+**Proposition (Uniform early projected switches in the 533-term window).**
+At \(N=p^{12}u\), two masks among the first \(5p\) sites
+avoid the ordinary anchors and differ by
+\(404p^{18}\bmod p^{20}\) in 533-term units. Their disjoint
+supports have 41 and 37 sites. The [binary switch input](erdos404_prime41_size12_early_switch.txt)
+lists the two masks. The [exact early replay](verify_erdos404_prime41_size12_early_menus.py)
+evaluates their difference at \(N=0,p^{12}\). These
+two evaluations determine the affine polynomial modulo
+\(p^{20}\), since \(p^{24}\) kills the higher terms.
+
+The same checker verifies seven alternative early pairs.
+Their differences preserve the 18 lower digits and offer
+at least five distinct unit projected shifts up to sign at
+every \(u\bmod p^2\). Each pair can be used as an alternative
+with its own common lower class. For example, at most
+three projected holes have at most three nonzero differences
+up to sign, so some pair eliminates every projected hole
+if all other projected fibres of the late catalogue are
+complete. The archived size-eleven pair, with its own
+complementary anchors, also works as a binary projected
+switch at depth twelve. Its shift in 328-term units is
+\(480+205u\bmod p^2\).
+
 **Proposition (Fixed top-digit switches in the 287- and 328-term windows).**
 For every positive \(N=p^{12}u\), two fixed masks on the
 287-term primary sites give difference \(24p^{17}\bmod p^{18}\).
@@ -1221,8 +1608,109 @@ for base in 0 1; do
 done
 ~~~
 
-The remaining induction obligation is a uniform dense-fibre
-bound at the actual boundaries, along with covers for the
-finite bridge. The all-boundary prefix induction then gives
-\(f(1,41)=\infty\), and compactness supplies the infinite
-selection starting at \(1!\).
+## An archived lift at every depth-twelve boundary
+
+**Theorem (Uniform twelve-digit lift at prime 41).**
+For every positive boundary \(N\) divisible by \(41^{12}\),
+the last 533 factorials before \(N\) cover modulo \(41^{24}\)
+in units of \((N-533)!\).
+
+Use the 328-term normalization for the late primary.
+The middle reservoir occupies offsets 0 through 204 in
+that normalization and the archived nine-digit reservoir
+uses offsets 205 through 286. Both avoid the ordinary
+anchors and the final 41 sites. The [archive checker](verify_erdos404_prime41_size12_archive_fibres.cpp)
+independently recomputes both Taylor coefficients for every
+mask. Their constants vanish modulo \(p^{13}\) and their
+derivatives vanish modulo \(p^5\). Thus at \(N=p^{12}u\)
+the normalized value above the cutoff \(p^{13}\) is
+\[
+        A+p^4uB\bmod p^6,\qquad
+        A=P_I(0)/p^{13},\qquad B=P'_I(0)/p^5 .
+\]
+There are only \(p^2\) parameters. Split \(A\) into
+its class \(q\bmod p^2\), the next two digits giving a row,
+and the final two digits giving its intercept. For each
+fixed \(q\), the combined middle and archive masks supply
+two-digit affine points in \(p^2\) rows. The checker uses
+bitsets of intercepts and slopes to verify that each row
+attains all two-digit outputs at each parameter. It
+includes the lower-coordinate carry when adding the two
+reservoirs. A successful \(q\) therefore gives the entire
+corresponding \(p^4\)-element fibre.
+
+The normalization multiplier from 328 to 533 terms
+is \(p^5 U(N)\) and \(U(N)\equiv1068\bmod p^2\).
+In fact its residue modulo \(p^7\) is constant across
+the boundaries, because the multiplier is an integer
+polynomial and \(N\equiv0\bmod p^{12}\).
+It takes the late cutoff to \(p^{18}\) and multiplies
+the projected coordinate by \(U(N)\). The early switch
+therefore translates the projected late classes by
+\(1068^{-1}\cdot404=120\bmod p^2\) in late units.
+The shift 120 is a unit. The selected classes are the
+even positions on its cycle in \(\mathbb Z/p^2\mathbb Z\).
+Those classes together with their translate by 120 cover
+the whole cycle. Each selected class is checked at all
+\(p^2\) parameters, including zero. The replay verifies all
+841 fibres with no missing values. It examines
+72,075,271,885 admissible affine sums and checks
+3,994,837,666,681 parameter–residue pairs before the binary shift.
+
+For a target, subtract one early representative and then
+choose the ordinary anchors and final layer to supply the
+lower residue modulo \(p^{18}\). The switch preserves it.
+The early anchors avoid its two supports, and the final
+anchor uses the [existing six-digit cover](verify_erdos404_prime41_packets.cpp).
+Above that lower cutoff, the selected projected classes
+and their translate provide every complete fibre. Thus
+the remainder can be filled by the two late reservoirs
+and the chosen early mask. All three are disjoint from
+each other and the selected anchors.
+
+For replay, compile with GCC 13.3.0 and OpenMP. The
+middle pool has 261,719 distinct masks and the compressed
+size-nine archive has 550,455. The first new seed uses a
+list cap of 12,000,000 and the remaining twelve use
+16,000,000. Each new generator run uses the five-digit
+derivative guard. The original size-eleven witnesses also
+pass that guard.
+
+~~~sh
+set -euo pipefail
+mkdir -p .scratch/erdos404_depth_twelve
+work=.scratch/erdos404_depth_twelve
+src=research/factorial
+g++ -std=c++20 -O3 -march=native -Wall -Wextra \
+  "$src/generate_erdos404_prime41_size12_middle.cpp" -o "$work/generate"
+g++ -std=c++20 -O3 -march=native -Wall -Wextra -fopenmp \
+  "$src/verify_erdos404_prime41_size12_archive_fibres.cpp" -o "$work/verify"
+"$work/generate" 40412401 --derivative-five 12000000 > "$work/seed-40412401.txt"
+for seed in $(seq 40412402 40412413); do
+  "$work/generate" "$seed" --derivative-five 16000000 > "$work/seed-$seed.txt"
+done
+LC_ALL=C sort -u "$src/erdos404_prime41_size11_witnesses.txt" \
+  "$work"/seed-404124*.txt > "$work/middle.txt"
+xz -dc "$src/erdos404_prime41_size9_witnesses.txt.xz" |
+  OMP_NUM_THREADS=16 "$work/verify" "$work/middle.txt" --binary-cover \
+    "$src/erdos404_prime41_size12_early_switch.txt"
+python3 "$src/verify_erdos404_prime41_size12_early_menus.py"
+~~~
+
+The SHA-256 digest of the sorted middle pool is
+f2ec6fbcd62e501d603497c5d7bb92dd90258a007121f2ea202350ed558859bd.
+
+**Proposition (Prime-41 precision at the first thirteen-digit jump).**
+Uniform coverage through depth twelve gives
+\[
+                 f(1,41)\ \ge\ 23\,127\,577\,557\,875\,340\,732.
+\]
+All actual jumps before \(N=p^{13}\) have size at most
+twelve. At that boundary the same uniform local
+twelve-digit cover supplies \(J_p(N)-1\) digits.
+The [prefix induction](ERDOS_404_FACTORIAL_SUMS.md#a-local-covering-criterion-at-every-carry-boundary)
+therefore covers the residue \(-1\) at that precision
+using factorial indices at least two. Adding \(1!\)
+gives the bound, where \(J_p(p^{13})=(p^{13}-1)/(p-1)\).
+The open all-depth problem starts with jumps of size
+at least thirteen.

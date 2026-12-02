@@ -15,10 +15,11 @@ constexpr std::array<U, 18> pp = [] {
     for (unsigned i = 1; i < a.size(); ++i) a[i] = a[i - 1] * 41;
     return a;
 }();
-constexpr W D = pp[4];
+constexpr W derivative_guard = pp[4];
+W D = derivative_guard;
 constexpr U C = pp[13];
 constexpr U cmask = (U{1} << 70) - 1;
-constexpr unsigned cap = 3'400'000;
+unsigned cap = 3'400'000;
 std::array<std::pair<U, W>, 205> jets;
 std::array<W, 6> derivative_unit;
 std::vector<unsigned> free_offsets;
@@ -46,8 +47,13 @@ W pow_mod(W x, W k, W q) {
 U key(U item, unsigned cut) {
     U c = item & cmask;
     W d = item >> 70;
-    // At cut 12 the constant has eight fixed digits and the derivative four.
-    if (cut >= 11) return c % pp[cut - 4] + pp[cut - 4] * d;
+    if (cut == 18) {
+        // The children already vanish modulo p^8 and p^4, respectively.
+        // Retain the extra derivative digit for the strengthened root guard.
+        if (d % derivative_guard || c % pp[8]) throw std::runtime_error("incorrect H12");
+        return c / pp[8] + pp[5] * (d / derivative_guard);
+    }
+    if (cut >= 11) return c % pp[cut - 4] + pp[cut - 4] * (d % derivative_guard);
     unsigned level = cut / 2;
     W q = pp[level];
     W correction = (c / q * derivative_unit[level]) % q;
@@ -101,27 +107,8 @@ std::vector<U> order(const Node& node, unsigned cut, bool inverse) {
 
 template <class Fun>
 void matched(const Node& left, const Node& right, unsigned cut, Fun accept) {
-    auto l = (cut == 18 ? std::vector<U>{} : order(left, cut, false));
-    if (cut == 18) {
-        // Both children have constant precision eight and derivative precision four.
-        l.reserve(left.values.size());
-        for (unsigned i = 0; i < left.values.size(); ++i) {
-            U item = left.values[i];
-            if (item >> 70 || (item & cmask) % pp[8]) throw std::runtime_error("incorrect H12");
-            l.push_back((((item & cmask) / pp[8]) << 32) | i);
-        }
-        std::sort(l.begin(), l.end());
-    }
-    auto r = (cut == 18 ? std::vector<U>{} : order(right, cut, true));
-    if (cut == 18) {
-        r.reserve(right.values.size());
-        for (unsigned i = 0; i < right.values.size(); ++i) {
-            U item = neg(right.values[i]);
-            if (item >> 70 || (item & cmask) % pp[8]) throw std::runtime_error("incorrect H12");
-            r.push_back((((item & cmask) / pp[8]) << 32) | i);
-        }
-        std::sort(r.begin(), r.end());
-    }
+    auto l = order(left, cut, false);
+    auto r = order(right, cut, true);
     std::size_t i = 0, j = 0;
     while (i < l.size() && j < r.size()) {
         U x = l[i] >> 32, y = r[j] >> 32;
@@ -193,7 +180,17 @@ void init() {
 }
 
 int main(int argc, char** argv) {
-    if (argc != 2) throw std::runtime_error("pass one generator seed");
+    if (argc < 2 || argc > 4 || (argc > 2 && std::string(argv[2]) != "--derivative-five")) {
+        throw std::runtime_error("pass a generator seed, optionally --derivative-five [list-cap]");
+    }
+    if (argc > 2) D = pp[5];
+    if (argc == 4) {
+        const unsigned long proposed = std::stoul(argv[3]);
+        if (proposed == 0 || proposed > 100'000'000) {
+            throw std::runtime_error("invalid list cap");
+        }
+        cap = proposed;
+    }
     const unsigned seed = std::stoul(argv[1]);
     rng.seed(seed);
     init();
