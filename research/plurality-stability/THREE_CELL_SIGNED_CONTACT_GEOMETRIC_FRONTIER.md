@@ -1846,3 +1846,82 @@ An empty assigned panel has zero correction. The first
 inequality allows the budget to retain the same label-pair
 spectrum as the frozen cone. This is a necessary constraint for
 a model with winner rows. The receipts above omit those rows.
+
+## Actual-rate winner pilot with a shared residual correction
+
+For each label pair retain the spectrum
+\(v_{jk,m}=W_m(1_{A_j}-1_{A_k})\).
+Its sum is \(2/3\), and \(\sum_{j<k}v_{jk,m}=3W_m(A)\),
+since the nonconstant projected label vectors sum to zero.
+Their three squared distances obey the usual two-vector
+Gram inequality degree by degree. On the first two degrees,
+they use the same head coordinates as the assignment cone.
+
+For the residual above degree two, write
+\[
+      T_r=(r/q)^3T_q+(r-q)K_r,\qquad
+      (K_r)_3=0,\qquad
+      (K_r)_m=r^3\sum_{\ell=0}^{m-4}
+                      r^{m-4-\ell}q^\ell\quad(m\ge4).
+\]
+This polynomial works across \(r=q\) without interval division.
+Use one correction vector in each assigned slice, retaining
+centeredness and symmetric global overlap. For either positive
+multiplier \(T_q\) or \(K_r\), the slicewise Bessel budget on a
+label pair is the corresponding weighted sum of \(v_{jk,m}\)
+with the multiplier squared. A tail with maximum multiplier
+\(K\) charges at most \(K\) times the tail overlap, since
+\(a^2\le Ka\) on \(0\le a\le K\). This couples the new correction
+budget to the same retained pair spectra and the frozen
+residual. The five head modes use the actual rate \(r\).
+Integrated price and winner envelopes use these common slices.
+The price bounds from (PE2) remain inside \([-0.06,1/12]\)
+on the tested band. Use the simplex value at the lower endpoint
+for both bounds, and the arccosine at the upper endpoint for
+the lower bound. Directed evaluation gives lower bound greater
+than \(-0.05843\) and upper bound below \(0.08150\).
+
+The matched numerical pilot tested the principal surviving leaf
+and a near-simplex head control at \(0.749,0.750,0.751\).
+The principal leaf remained solver-feasible in all three
+actual-rate winner cones, with primal residual at most
+\(3.40\cdot10^{-10}\). A ten-leaf sample at \(0.75\) included
+the principal leaf and one seed-611 draw at each of nine
+depths. Three leaves were already solver-infeasible in the
+base relaxation. All seven others remained solver-feasible
+with pair spectra and integrated winners.
+
+The principal winner incumbents overstate the represented
+second Hermite weight by \(0.1743\) to \(0.1764\) under the
+box secants. Pinning the nine head coordinates near each pair
+incumbent with radius \(10^{-6}\) removed five of the seven
+incumbents in both controls, with and without winner rows.
+Two remained solver-feasible, including one when panel masses
+were also pinned within \(10^{-7}\).
+A necessary head condition explains these five deletions.
+At a right contact, the equality of stability and the slope
+inequality give
+\[
+       2r W_1(A)+r^2 W_2(A)
+           \ \ge\ 3(S_r(T)-1/3)-rS_r'(T),
+\]
+by subtracting three times the stability contribution from
+each degree in the slope sum. The omitted coefficients in
+\(3(S_r(A)-1/3)-rS_r'(A)\) are nonpositive above degree two.
+Evaluating this cut on the actual squares of the represented
+heads rejects exactly those five numerical incumbents.
+Using the unrefined box maximum for the head and the endpoint
+bound for the right side, the cut removes zero leaves on
+\([0.749,0.751]\). It identifies a constraint lost to the
+secants in the numerical incumbents.
+
+The solver uses midpoint data. These tests quantify slack in
+the relaxation and do not change the directed frontier.
+
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python \
+      research/plurality-stability/three_cell_signed_contact_winner_transport.py \
+      --workers 8 --output /tmp/three_cell_winner_transport_experiment.json
+
+The replay uses Clarabel 0.11.1 and the existing signed-grid inputs.
+[Winner pilot](three_cell_signed_contact_winner_transport.py) ·
+[Retained matched numerical outcomes](three_cell_signed_contact_winner_transport_experiment.json)

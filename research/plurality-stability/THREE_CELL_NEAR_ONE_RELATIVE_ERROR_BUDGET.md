@@ -63,6 +63,10 @@ separately. The most restrictive explicit chart allowance
 comes from the product of the Taylor and anchored displacement
 constants.
 
+[The wide-tube comparison](THREE_CELL_NEAR_ONE_WIDE_CHART.md)
+reduces the cutoff radius to nine and improves the conditional
+chart allowance. It reuses the unchanged relative bounds below.
+
 ## Local model error and tangent accuracy
 
 Suppose each adjusted score and each scaled score gradient at a

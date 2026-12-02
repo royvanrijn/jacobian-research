@@ -122,7 +122,7 @@ This is coercive since it is at least
 \((\min_i t_i)(\max\lambda-\min\lambda)-R\int w\).
 Differentiation gives the target masses. If two prices give these
 masses, monotonicity of the gradient forces the winners to agree
-almost everywhere: at a point where the winners differ the
+almost everywhere because at a point where the winners differ the
 pairing with the price difference is strictly positive.
 The common open cells are nonempty. Their adjacency graph in the
 open disk is connected by generic paths transverse to the rays
@@ -240,6 +240,14 @@ This patch has area at least .01 and Gaussian density
 greater than .09 from its midpoint direction on \(\partial B_R\).
 This proves the stated lower bound for all angles.
 
+The same patch proof covers a reversed labeled orientation.
+For centered tripods then the three labeled sector-center differences
+are equally spaced. The sum of the three angular overlap lengths
+is \(2\pi/3\), so the disagreement exceeds the needed \(\pi/4\).
+The translation bound is unchanged. The geometric lower bound
+also gives \(|p|\le120(b_0+b_p)\) whenever both the centered
+and translated exterior fits are available and \(|p|\le1/10\).
+
 The example can have exactly balanced physical Gaussian masses
 when \(x_0=0\) and \(eR\le1/10\). Correct the global mass errors
 by changing labels in the physical annulus \(1\le |x|\le2\).
@@ -302,7 +310,7 @@ nonzero, \(|w|\le4+e|z|/2\) and
 Indeed \(\|W\|_\infty\le\ell\), \(\|DW\|_\infty\le60\ell\)
 and \(\|D^2W\|_\infty\le3000\ell\). The acceleration
 \(DW\,W\) has norm at most \(60\ell^2\) and Lipschitz bound
-\(6600\ell^2\); composed with \(F_s\) the latter is at most
+\(6600\ell^2\). Composing with \(F_s\) makes the latter at most
 \(6700\ell^2\). The difference-coordinate term in \(L''\)
 is thus bounded by \(10500\ell^2|z|^2\), using
 \(|\partial_s z_s|\le61\ell|z|\) and
@@ -392,7 +400,7 @@ If \(\beta\ne0\) is centered, set
 \(v=-U^{\mathsf T}\beta/|U^{\mathsf T}\beta|\).
 On the segment \(\{sv:|s|\le r\}\), the derivative of
 \(\beta\cdot F(sv)/|\beta|\) is at least
-\((3/\sqrt2)w_*(R-r)\): the weighted label Laplacian
+\((3/\sqrt2)w_*(R-r)\) because the weighted label Laplacian
 in (VN3) is bounded below on centered vectors, and
 \(UU^{\mathsf T}\beta=(3/2)\beta\).
 Thus the price projection can be matched exactly with displacement
@@ -432,7 +440,7 @@ Indeed its lower bound for tangential coordinate \(t\) is
 Write \(P\) for the candidate's actual Gaussian scores
 in noise coordinates and \(\beta\) for the stationary prices.
 Throughout \(B_{1/4}(p)\), each row-gradient error from \(P^Y\)
-is below \(0.0037\): the inner mismatch contributes
+is below \(0.0037\). The inner mismatch contributes
 \(m/(2\pi)\), the outer tail at evaluation distance at
 least \(15/4\) contributes at most
 \((15/4+4/15)e^{-(15/4)^2/2}\), and the noise-coordinate

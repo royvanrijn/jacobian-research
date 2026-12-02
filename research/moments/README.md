@@ -229,6 +229,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Rank-one triple score ties and cusp junctions can minimize on fixed local windows | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md) |
 | A fitted regular tripod gives a quantitative rank-two score chart | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md) |
 | Fitted halfplanes and tripods give direct Gaussian transversality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md) |
+| A fitted tripod gives existence and uniqueness of a nondegenerate local triple tie | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_VOLUME_NEUTRAL_JUNCTION.md) |
 | Strict Euclidean junction comparison for restricted finite transfers | Internal result | proved | [Source](../plurality-stability/EUCLIDEAN_THREE_CELL_JUNCTION.md) |
 | Fractional counterexample for the convex TV extension of Gaussian junction cut | Internal result | proved | [Source](../plurality-stability/EUCLIDEAN_THREE_CELL_JUNCTION.md) |
 | Three concurrent affine asymptotes for Euclidean minimizing junctions | Internal result | proved | [Source](../plurality-stability/EUCLIDEAN_THREE_CELL_JUNCTION.md) |
@@ -249,6 +250,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Pinned Euclidean tripod defects satisfy explicit quadratic coercivity | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md) |
 | Neighboring Gaussian fibers give sharp-order polynomial pinned tripod coercivity | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md) |
 | Relative annular pinning and Gaussian compact replacements have polynomial costs | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md) |
+| Gaussian compact replacement errors scale with changed area | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_VOLUME_NEUTRAL_JUNCTION.md) |
+| Tripod translation has an explicit local Gaussian mass inverse | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_VOLUME_NEUTRAL_JUNCTION.md) |
+| Volume-neutral tripod replacement gives a linear microscopic fit bound | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_VOLUME_NEUTRAL_JUNCTION.md) |
+| Exact local mass fitting can spoil a centered exterior fit even under balance | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_VOLUME_NEUTRAL_JUNCTION.md) |
+| Remote repair is quadratic after subtracting the stationary price term | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_VOLUME_NEUTRAL_JUNCTION.md) |
 | The complete two-row moment sector has a strict gap at every positive correlation | Internal result | proved | [Source](../plurality-stability/SIMPLEX_INTERFACE_SYMMETRY.md) |
 | The four-cell sign sector has a strict gap at every positive correlation | Internal result | proved | [Source](../plurality-stability/SIMPLEX_INTERFACE_SYMMETRY.md) |
 | The full four-cell interface problem is exactly one constrained scalar standard inequality | Internal result | proved | [Source](../plurality-stability/SIMPLEX_INTERFACE_SYMMETRY.md) |
@@ -286,6 +292,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Exact balanced three-cell simplex optimality near correlation one | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_EXACT.md) |
 | The near-one core and exterior energies have explicit coercivity constants | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md) |
 | Explicit relative comparison is positive with fitted near-one chart inputs | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_RELATIVE_ERROR_BUDGET.md) |
+| Wide inner tubes give a positive fitted near-one comparison at cutoff radius nine | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_WIDE_CHART.md) |
 | A terminating multiscale construction gives an effective near-one three-cell threshold in principle | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_MULTISCALE_RIGIDITY.md) |
 | Balanced low-influence three-candidate plurality is stablest near correlation one | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_EXACT.md) |
 | Both endpoints of a strict three-cell failure interval have nonsimplex ties | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_EXACT.md) |
@@ -582,6 +589,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Directed signed reference regressions cover all quantile panels and labels | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Directed signed-transfer cones exclude four grouped frontier boxes | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Directed signed spatial witnesses refine an original-root correlation frontier | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
+| Actual-rate transported winner constraints retain a shared pairwise spectrum | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | A directed normal-strip price bound on the signed-regret scale | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Circular purity exclusion at right contacts through three quarters | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_TEST.md) |
 | Score reversal at four fifths for the fixed signed multiplier 1/3 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_TEST.md) |
