@@ -99561,6 +99561,26 @@
           "verification_note": "Internally reviewed written argument and scoped classical sieve applications.",
           "dependency_coverage": "partial",
           "graph_scope_note": "For some sufficiently small fixed delta>0, take D=X^(1/2-delta) and z=X^(1/2-2delta). If the progression pair mass A_1 is asymptotic to X/(8log X) and its signed half-dimensional lower-sieve discrepancy (2) is o(X/log(X)^(3/2)), then the (0,1,2) actual triple count is at least c_delta X/log(X)^(3/2) on X<n<=2X. The pair mass follows under the existing ZF/G inputs; the discrepancy and the full leading coefficient remain open here."
+        },
+        {
+          "id": "ARITH-HL-GAUSSIAN-TRIPLE-CONDITIONAL-ASYMPTOTIC",
+          "title": "Consecutive Gaussian triple coefficient from near-full pair distribution",
+          "state": "proved",
+          "scope": "Assume A_1(X) is asymptotic to X/(8log X) and for each sufficiently small fixed epsilon>0 the sum of absolute Gaussian pair remainders (3) over inert-supported moduli up to X^(1-epsilon) is little-o of X/log(X)^(3/2), including prime powers. Then the actual count on X<n<=2X has the Freiberg–Kurlberg–Rosenzweig coefficient K/4 times prod_(p inert)(1-2/(p(p-1))). The distribution estimate remains open here.",
+          "canonical_source": "arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written reduction using Iwaniec's exact asymptotic sieve statement and proof range.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "Assume A_1(X) is asymptotic to X/(8log X) and for each sufficiently small fixed epsilon>0 the sum of absolute Gaussian pair remainders (3) over inert-supported moduli up to X^(1-epsilon) is little-o of X/log(X)^(3/2), including prime powers. Then the actual count on X<n<=2X has the Freiberg–Kurlberg–Rosenzweig coefficient K/4 times prod_(p inert)(1-2/(p(p-1))). The distribution estimate remains open here."
         }
       ],
       "open_questions": [
@@ -190907,12 +190927,12 @@
           },
           {
             "path": "arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md",
-            "sha256": "5af72654f4bd4d0d6f66848154bf4f8d92160deef416b17bbecf9dbfdea0099b",
+            "sha256": "88351320d2e6a46b66d6066227d1ff4593940b5b086097fbdf9e375a3a87fa21",
             "locator": "Fixed Gaussian triples and a periodic comparison; three-sparse-slot benchmarks"
           },
           {
             "path": "arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md",
-            "sha256": "b9a88ef65882e3b0cbb3a6e0b10f90aa66587ceb112237563ad5874173ececd9",
+            "sha256": "ad5dd6f27cad101004aaad9d5221bdbe409828005f629409840d1bb9aa3004f5",
             "locator": "Large inert primes and the lower-bound comparison"
           }
         ],
@@ -342400,7 +342420,7 @@
         "sources": [
           {
             "path": "arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md",
-            "sha256": "5af72654f4bd4d0d6f66848154bf4f8d92160deef416b17bbecf9dbfdea0099b",
+            "sha256": "88351320d2e6a46b66d6066227d1ff4593940b5b086097fbdf9e375a3a87fa21",
             "locator": "Proposition (fixed Gaussian cubic reduction), progression mixed terms and slow diagonal"
           }
         ],
@@ -342964,7 +342984,7 @@
         "sources": [
           {
             "path": "arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md",
-            "sha256": "b9a88ef65882e3b0cbb3a6e0b10f90aa66587ceb112237563ad5874173ececd9",
+            "sha256": "ad5dd6f27cad101004aaad9d5221bdbe409828005f629409840d1bb9aa3004f5",
             "locator": "Corollary (conditional lower bound below level one-half), (2) and the square-root gain"
           }
         ],
@@ -342983,11 +343003,66 @@
         "sources": [
           {
             "path": "arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md",
-            "sha256": "b9a88ef65882e3b0cbb3a6e0b10f90aa66587ceb112237563ad5874173ececd9",
+            "sha256": "ad5dd6f27cad101004aaad9d5221bdbe409828005f629409840d1bb9aa3004f5",
             "locator": "Corollary (conditional lower bound below level one-half), (2) and the square-root gain"
           }
         ],
         "gap_kind": "mathematical"
+      },
+      {
+        "id": "GAP-HL-GAUSSIAN-PAIR-ABSOLUTE-DISTRIBUTION",
+        "title": "Absolute inert-modulus distribution of the Gaussian pair",
+        "scope": "Prove (3) for the dyadically restricted pair b(n)b(n+1), n divisible by 8, for every sufficiently small fixed epsilon>0. The inert-supported moduli run through X^(1-epsilon) and may include prime powers.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md",
+            "sha256": "ad5dd6f27cad101004aaad9d5221bdbe409828005f629409840d1bb9aa3004f5",
+            "locator": "Corollary (conditional leading coefficient), (3) and Iwaniec's Theorem 4"
+          }
+        ],
+        "gap_kind": "mathematical"
+      },
+      {
+        "id": "GOAL-HL-GAUSSIAN-TRIPLE-LEADING-COEFFICIENT",
+        "title": "Exact Hardy–Littlewood coefficient for consecutive Gaussian triples",
+        "scope": "Prove T(X)~C_012 X/log(X)^(3/2) for the three fixed shifts (0,1,2) on X<n<=2X.",
+        "kind": "goal",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md",
+            "sha256": "ad5dd6f27cad101004aaad9d5221bdbe409828005f629409840d1bb9aa3004f5",
+            "locator": "Corollary (conditional leading coefficient), (3) and Iwaniec's Theorem 4"
+          }
+        ],
+        "gap_kind": "mathematical"
+      },
+      {
+        "id": "EXT-HL-IWANIEC-ASYMPTOTIC-HALF-SIEVE",
+        "title": "Iwaniec asymptotic sieve for sums of two squares",
+        "scope": "Acta Arithmetica 29 (1976), Theorem 4 with the dimension-one-half Omega conditions, inert sieving primes, odd parts 1 mod 4, and omega constant on positive prime powers. With finite set of maximum M, Q^8<M, the norm count has the stated product, the relative logarithm error, and absolute errors O(M/Q) and the original divisor remainders through M/Q. The proof uses square parts as well as squarefree sieve divisors.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "assessment": "Primary theorem and reduction in §9 inspected.",
+        "sources": [
+          {
+            "path": "arithmetic/sources/iwaniec-half-dimensional-sieve-1976.pdf",
+            "sha256": "ca6e84aafb32ee62dcd5ce76679c65652bf677ccd4e36d200576024fac1eca67",
+            "locator": "Theorem 4, printed p.72 and §9 pp.90–92 (square part and divisibility remainders)"
+          }
+        ],
+        "evidence_type": "external_theorem"
       }
     ],
     "implications": [
@@ -549766,7 +549841,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md",
-          "sha256": "5af72654f4bd4d0d6f66848154bf4f8d92160deef416b17bbecf9dbfdea0099b",
+          "sha256": "88351320d2e6a46b66d6066227d1ff4593940b5b086097fbdf9e375a3a87fa21",
           "locator": "Theorem (fixed-shift model), (1)–(3), with capped valuations and marked CRT sieve remainders"
         },
         "dependency_coverage": "partial",
@@ -549784,7 +549859,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md",
-          "sha256": "5af72654f4bd4d0d6f66848154bf4f8d92160deef416b17bbecf9dbfdea0099b",
+          "sha256": "88351320d2e6a46b66d6066227d1ff4593940b5b086097fbdf9e375a3a87fa21",
           "locator": "Corollary (two Gaussian slots with dense restrictions), (4); fixed-progression comparison and marked dense tails"
         },
         "dependency_coverage": "partial",
@@ -549800,7 +549875,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md",
-          "sha256": "5af72654f4bd4d0d6f66848154bf4f8d92160deef416b17bbecf9dbfdea0099b",
+          "sha256": "88351320d2e6a46b66d6066227d1ff4593940b5b086097fbdf9e375a3a87fa21",
           "locator": "Proposition (fixed Gaussian cubic reduction), progression mixed terms and slow diagonal"
         },
         "dependency_coverage": "partial",
@@ -550035,7 +550110,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md",
-          "sha256": "b9a88ef65882e3b0cbb3a6e0b10f90aa66587ceb112237563ad5874173ececd9",
+          "sha256": "ad5dd6f27cad101004aaad9d5221bdbe409828005f629409840d1bb9aa3004f5",
           "locator": "Theorem (Gaussian cutoff tail), (1) and the upper sieve in the larger prime"
         },
         "dependency_coverage": "partial",
@@ -550051,7 +550126,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md",
-          "sha256": "b9a88ef65882e3b0cbb3a6e0b10f90aa66587ceb112237563ad5874173ececd9",
+          "sha256": "ad5dd6f27cad101004aaad9d5221bdbe409828005f629409840d1bb9aa3004f5",
           "locator": "Corollary (conditional lower bound below level one-half), (2) and the square-root gain"
         },
         "dependency_coverage": "partial",
@@ -550068,11 +550143,43 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md",
-          "sha256": "b9a88ef65882e3b0cbb3a6e0b10f90aa66587ceb112237563ad5874173ececd9",
+          "sha256": "ad5dd6f27cad101004aaad9d5221bdbe409828005f629409840d1bb9aa3004f5",
           "locator": "Corollary (conditional lower bound below level one-half), (2) and the square-root gain"
         },
         "dependency_coverage": "partial",
         "assessment": "Internally reviewed written argument and scoped classical sieve applications."
+      },
+      {
+        "id": "ARITH-HL-GAUSSIAN-TRIPLE-CONDITIONAL-ASYMPTOTIC-PROOF",
+        "conclusion": "ARITH-HL-GAUSSIAN-TRIPLE-CONDITIONAL-ASYMPTOTIC",
+        "premises": [
+          "EXT-HL-IWANIEC-ASYMPTOTIC-HALF-SIEVE"
+        ],
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md",
+          "sha256": "ad5dd6f27cad101004aaad9d5221bdbe409828005f629409840d1bb9aa3004f5",
+          "locator": "Corollary (conditional leading coefficient), (3) and Iwaniec's Theorem 4"
+        },
+        "dependency_coverage": "partial",
+        "assessment": "Internal written reduction using Iwaniec's exact asymptotic sieve statement and proof range."
+      },
+      {
+        "id": "GOAL-HL-GAUSSIAN-TRIPLE-LEADING-COEFFICIENT-FROM-PAIR-SIEVE",
+        "conclusion": "GOAL-HL-GAUSSIAN-TRIPLE-LEADING-COEFFICIENT",
+        "premises": [
+          "ARITH-HL-GAUSSIAN-TRIPLE-CONDITIONAL-ASYMPTOTIC",
+          "ARITH-HL-GAUSSIAN-PAIR-DENSE-SLOTS",
+          "GAP-HL-GAUSSIAN-PAIR-ABSOLUTE-DISTRIBUTION"
+        ],
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md",
+          "sha256": "ad5dd6f27cad101004aaad9d5221bdbe409828005f629409840d1bb9aa3004f5",
+          "locator": "Corollary (conditional leading coefficient), (3) and Iwaniec's Theorem 4"
+        },
+        "dependency_coverage": "partial",
+        "assessment": "Internal written reduction using Iwaniec's exact asymptotic sieve statement and proof range."
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -583714,6 +583821,15 @@
                 "EXT-FBS-IWANIEC-HALF-DIMENSIONAL-SIEVE",
                 "ARITH-HL-GAUSSIAN-TRIPLE-CONDITIONAL-LOWER"
               ]
+            },
+            {
+              "path": "arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md",
+              "locator": "Theorem 4, printed p.72 and §9 pp.90–92 (square part and divisibility remainders)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HL-IWANIEC-ASYMPTOTIC-HALF-SIEVE",
+                "ARITH-HL-GAUSSIAN-TRIPLE-CONDITIONAL-ASYMPTOTIC"
+              ]
             }
           ],
           "verification": "source_read",
@@ -589057,7 +589173,7 @@
             },
             {
               "path": "arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md",
-              "locator": "Conjecture 1.1 and Section 2.1, Gaussian specialization and the (0,1,2) coefficient",
+              "locator": "Conjecture 1.1 and Section 2.2, Gaussian specialization and the (0,1,2) coefficient",
               "role": "context",
               "nodes": [
                 "ARITH-HL-FIXED-GAUSSIAN-CUBIC-REDUCTION"
@@ -589065,7 +589181,7 @@
             },
             {
               "path": "arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md",
-              "locator": "Conjecture 1.1 and §2.1, the (0,1,2) predicted coefficient",
+              "locator": "Conjecture 1.1 and §2.2, the (0,1,2) predicted coefficient",
               "role": "context",
               "nodes": [
                 "GAP-HL-DEPENDENT-SPARSE-CORRELATIONS"
@@ -692405,7 +692521,8 @@
           "path": "arithmetic/sources/iwaniec-half-dimensional-sieve-1976.pdf",
           "sha256": "ca6e84aafb32ee62dcd5ce76679c65652bf677ccd4e36d200576024fac1eca67",
           "claims": [
-            "EXT-FBS-IWANIEC-HALF-DIMENSIONAL-SIEVE"
+            "EXT-FBS-IWANIEC-HALF-DIMENSIONAL-SIEVE",
+            "EXT-HL-IWANIEC-ASYMPTOTIC-HALF-SIEVE"
           ],
           "dependencies": [],
           "gaps": [],
@@ -883503,7 +883620,7 @@
         },
         {
           "path": "arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md",
-          "sha256": "5af72654f4bd4d0d6f66848154bf4f8d92160deef416b17bbecf9dbfdea0099b",
+          "sha256": "88351320d2e6a46b66d6066227d1ff4593940b5b086097fbdf9e375a3a87fa21",
           "claims": [
             "ARITH-HL-FIXED-SHIFT-MODEL",
             "ARITH-HL-GAUSSIAN-PAIR-DENSE-SLOTS",
@@ -883632,20 +883749,24 @@
         },
         {
           "path": "arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md",
-          "sha256": "b9a88ef65882e3b0cbb3a6e0b10f90aa66587ceb112237563ad5874173ececd9",
+          "sha256": "ad5dd6f27cad101004aaad9d5221bdbe409828005f629409840d1bb9aa3004f5",
           "claims": [
             "ARITH-HL-GAUSSIAN-NEAR-SQUARE-ROOT-TAIL",
-            "ARITH-HL-GAUSSIAN-TRIPLE-CONDITIONAL-LOWER"
+            "ARITH-HL-GAUSSIAN-TRIPLE-CONDITIONAL-LOWER",
+            "ARITH-HL-GAUSSIAN-TRIPLE-CONDITIONAL-ASYMPTOTIC"
           ],
           "dependencies": [
             "EXT-SPLITTING-RICHERT-FUNDAMENTAL-LEMMA",
             "EXT-FBS-IWANIEC-HALF-DIMENSIONAL-SIEVE",
-            "ARITH-HL-GAUSSIAN-PAIR-DENSE-SLOTS"
+            "ARITH-HL-GAUSSIAN-PAIR-DENSE-SLOTS",
+            "EXT-HL-IWANIEC-ASYMPTOTIC-HALF-SIEVE"
           ],
           "gaps": [
             "GAP-HL-GAUSSIAN-PAIR-INERT-SIEVE-REMAINDER",
             "GOAL-HL-GAUSSIAN-TRIPLE-NATURAL-SCALE-LOWER",
-            "GAP-HL-DEPENDENT-SPARSE-CORRELATIONS"
+            "GAP-HL-DEPENDENT-SPARSE-CORRELATIONS",
+            "GAP-HL-GAUSSIAN-PAIR-ABSOLUTE-DISTRIBUTION",
+            "GOAL-HL-GAUSSIAN-TRIPLE-LEADING-COEFFICIENT"
           ],
           "statements": [
             {
@@ -883665,6 +883786,16 @@
               "title": "Corollary (conditional lower bound below level one-half).",
               "nodes": [
                 "ARITH-HL-GAUSSIAN-TRIPLE-CONDITIONAL-LOWER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (conditional leading coefficient).** Assume",
+              "kind": "corollary",
+              "line": 195,
+              "title": "Corollary (conditional leading coefficient).** Assume",
+              "nodes": [
+                "ARITH-HL-GAUSSIAN-TRIPLE-CONDITIONAL-ASYMPTOTIC"
               ],
               "mapping_kind": "exact-statement"
             }

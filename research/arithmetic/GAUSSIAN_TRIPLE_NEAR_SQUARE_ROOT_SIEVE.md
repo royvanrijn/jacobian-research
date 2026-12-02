@@ -8,14 +8,14 @@ predicted coefficient on \(X/(\log X)^{3/2}\) is
                    \left(1-\frac{2}{p(p-1)}\right).
 \]
 Cochrane and Dressler prove an upper bound of that order. The coefficient
-is the example in Freiberg–Kurlberg–Rosenzweig, §2.1. The
+is the example in Freiberg–Kurlberg–Rosenzweig, §2.2. The
 [fixed-shift model theorem](FIXED_SHIFT_MULTIPLICATIVE_MODELS.md)
 gives the same coefficient for the arithmetic model, and a separate
 reduction to a centered cubic. This note gives a direct large-prime
-comparison for the actual count and a sufficient pair-distribution
-estimate for the matching lower bound.
+comparison for the actual count and two sufficient pair-distribution
+estimates, one for the lower bound and one for the exact coefficient.
 [Cochrane–Dressler, pp. 301–304](https://www.math.ksu.edu/~cochrane/research/sumsquare.pdf)
-· [Freiberg–Kurlberg–Rosenzweig, Conjecture 1.1 and §2.1](https://arxiv.org/abs/1701.01157)
+· [Freiberg–Kurlberg–Rosenzweig, Conjecture 1.1 and §2.2](https://arxiv.org/abs/1701.01157)
 
 ## Large inert primes
 
@@ -184,3 +184,59 @@ Fixed-\(d\) asymptotics leave (2) open. Even that estimate supplies a
 lower bound through the half-dimensional sieve, while the conjectural
 coefficient requires an asymptotic for the high-cutoff count in (1)
 or a separate comparison at the same accuracy.
+
+## The coefficient from asymptotic half-dimensional sieving
+
+Extend \(A_d(X)\) to all integers supported on \(\mathcal P\) by the same
+divisibility condition and extend \(g\) multiplicatively by
+\(g(p^a)=(p+1)/(p^a(p-1))\) for \(a\ge1\). The progression
+\(n\equiv-2\bmod p^a\) still forces both pair slots to be units, so its
+Haar mass is \(p^{-a}\) against the full pair mass \((p-1)/(p+1)\).
+
+**Corollary (conditional leading coefficient).** Assume
+\(A_1(X)\sim X/(8L)\). If for each sufficiently small fixed
+\(\varepsilon>0\) the pair satisfies
+\[
+ \sum_{\substack{d\le X^{1-\varepsilon}\\ p\mid d\Rightarrow p\in\mathcal P}}
+             |A_d(X)-g(d)A_1(X)|=o_\varepsilon(X/L^{3/2}),
+ \tag{3}
+\]
+then the consecutive Gaussian triple count on \(X<n\le2X\) is
+\(\sim C_{012}X/L^{3/2}\).
+
+**Proof.** Apply Iwaniec's Theorem 4, using the finite set of
+odd integers \(u=(n+2)/2\) coming from the pair starts counted by \(A_1\).
+The map is injective and every \(u\equiv1\bmod4\). Every Gaussian triple
+has \(n\equiv0\bmod8\): odd \(n\) would give two odd norms differing by
+two, even \(n\) forces \(n\equiv0\bmod4\) by \(n+1\), and the odd part
+of \(n+2\) then forces \(n\equiv0\bmod8\). Since \(b(2u)=b(u)\), the
+theorem's norm count on this set is exactly the triple count.
+
+The sieve main-mass parameter is \(A_1(X)\), and the maximum \(M\) of
+the set lies between \(X/2\) and \(X+1\). The multiplicative sieve
+weight is \(\omega(p^a)=p^a g(p^a)=(p+1)/(p-1)\) on \(\mathcal P\)
+and zero elsewhere, with \(0\le\omega(p)<p\). The two logarithmic
+density sums in the theorem differ from
+\(\sum_{p\in\mathcal P}\log p/p\) on every prime interval by bounded
+amounts, giving dimension \(1/2\) with fixed constants. The
+prime-power weights are constant in \(a\) as required. The proof in
+§9 partitions by inert square part and uses remainders for the
+resulting original moduli through \(M/Q\). Assumption (3) includes
+these prime-power moduli.
+[Iwaniec, Theorem 4, p. 72 and proof §9](sources/iwaniec-half-dimensional-sieve-1976.pdf)
+
+Take \(Q=X^{2\varepsilon}\) with \(\varepsilon<1/16\). Then \(Q^8<M\)
+for large \(X\) and \(M/Q\le X^{1-\varepsilon}\). The theorem's
+absolute error \(O(M/Q)\) is negligible, and (3) pays its summed
+remainder. Its remaining relative error is
+\(O(\varepsilon^\gamma)+o_\varepsilon(1)\) for an absolute
+\(\gamma>0\). The main term is
+\[
+ \frac{\sqrt2\,A_1(X)}{\sqrt{\log M}}
+       \prod_{p\in\mathcal P}(1-p^{-2})^{-1/2}
+                   \left(1+\frac{1-\omega(p)}p\right).
+\]
+The two prime factors combine to give \(2K\prod_{p\in\mathcal P}
+(1-2/[p(p-1)])\) including the prefactor \(\sqrt2\). Substituting
+the pair mass gives \(C_{012}\). Let \(X\) tend to infinity and then
+\(\varepsilon\) tend to zero. \(\square\)
