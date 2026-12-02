@@ -9,7 +9,7 @@ coarse coverage and high-digit completion.
 At prime 257 a [single ordinary layer](#one-layer-tests-at-other-primes)
 gives uniform depth eight at 257, and a disjoint early menu
 in a second layer extends the uniform lifts through depth ten.
-A third layer supplies a uniform lift at depth eleven.
+A third layer supplies uniform lifts through depth twelve.
 The [conditional-averaging tests](#conditional-averaging-at-the-required-coarse-target)
 use the additional capacity at 101 and 257 and separate coarse
 flattening from high-digit collisions.
@@ -2222,8 +2222,8 @@ one digit below \(J_p(N)\). Hence
   f(1,257)\ge J_{257}(257^{13})-1
                =83{,}347{,}127{,}735{,}330{,}904{,}871{,}893{,}093{,}900.
 \]
-Full uniformity at depth twelve requires the remaining
-effective parameter classes modulo \(p^2\).
+The complete parameter replay below gives uniformity
+at depth twelve.
 
 The replay covers 1,125,517,363,458 parameter–target
 pairs. Use the generated early input above and the
@@ -2258,6 +2258,52 @@ b6e764030943c39c24240ea16fc19eda3f4e4ccb6e95aef8d0f638aa4ff7cfe1.
 python3 research/factorial/verify_erdos404_prime257_width771_depth12_gpu.py \
   .scratch/p257_width771_points.bin 0 258 \
   --nvrtc "$nvrtc_library" --architecture sm_120
+~~~
+
+**Theorem (Uniform depth-twelve lifting in three factorial layers at 257).**
+Enlarging the middle menu by 20 masks gives
+coverage modulo \(p^{14}\) in the 771-term window
+at every positive boundary divisible by \(p^{12}\).
+The complete integer GPU replay of the original
+two menus checks all \(p^2=66{,}049\) effective
+boundary classes and all \(p^4\) high targets per
+class. It finds exactly 20 holes among
+288,136,807,515,649 parameter–target pairs, one at
+each of 20 distinct parameters.
+
+The [retained middle additions](erdos404_prime257_width771_depth12_repairs.txt)
+are legal masks on the same middle sites.
+The CPU checker verifies their anchor exclusion,
+constant guard and derivative guard together with
+the old menu. It finds zero holes in the 20
+exceptional parameters, checking all 87,249,408,020
+pairs there. Adding masks preserves every
+representation outside that list. This establishes
+the uniform lift, including \(u=0\).
+
+The [replay record](erdos404_prime257_width771_depth12_gpu_receipt.txt)
+pins the original generated input and CUDA device
+binary. The full scan used an equivalent host with
+the same integer operations. Its compiled kernel
+equals the retained kernel compiled with the stated
+flags. The kernel duplicates the cyclic early
+bitset, unions slices for each middle shift and
+counts uncovered bits in a 64-bit counter.
+
+For replay, run the GPU command above with limits
+\(\texttt{0 66049}\) on the original point dump.
+Then enlarge the original middle file and check the
+exceptional parameters on the CPU.
+
+~~~sh
+cat .scratch/p257_width514_depth10_masks.txt \
+  research/factorial/erdos404_prime257_width771_depth12_repairs.txt \
+  > .scratch/p257_width771_middle_augmented.txt
+for u in 1655 7029 7637 10281 14268 18535 19879 19996 20430 29672 29862 30247 35489 36489 39180 43585 46214 49491 54921 63944; do
+  .scratch/verify_erdos404_prime257_width771_depth12 \
+    .scratch/p257_width771_interval_masks.txt \
+    .scratch/p257_width771_middle_augmented.txt "$u" "$((u+1))" || exit 1
+done
 ~~~
 
 ## What the local recurrence must control

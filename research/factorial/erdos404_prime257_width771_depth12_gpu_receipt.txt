@@ -1,0 +1,29 @@
+Prime 257, width 771, depth twelve, full integer affine support replay
+Parameters: 0 through 66048 inclusive
+High targets per parameter: 4362470401
+Total parameter-target pairs: 288136807515649
+Checked 66049 parameters in 1201.305s
+Original middle menu: 288136807515629 covered, 20 holes.
+One hole each at the following parameters:
+1655 7029 7637 10281 14268 18535 19879 19996 20430 29672 29862 30247 35489 36489 39180 43585 46214 49491 54921 63944
+Added 20 exact middle masks. CPU replay checked all the listed parameters
+with the enlarged menu, giving 87249408020 out of 87249408020 possible pairs.
+Outside the listed parameters the original GPU replay already covers every target.
+Total parameter-target pairs covered after the additions: 288136807515649.
+
+Early generated mask text SHA-256: 730a26cd6490275de21b17b6d8cff330f07b347ef79baa9768e48c53ac13be46
+Middle compressed mask SHA-256: aeb05dd42716224be720c17a9fdc0e0499b57b71e3cd1e220c74a8593e56046a
+Added middle mask text SHA-256: 4c69c379c59965099452e4711697e15d2a391ac55cc75903cb8ed577643e407d
+Original serialized affine point input SHA-256: b6e764030943c39c24240ea16fc19eda3f4e4ccb6e95aef8d0f638aa4ff7cfe1
+The exact generated point file was reproduced by the retained CPU checker.
+NVRTC CUBIN SHA-256: 2b0345b0c15c150b0f374987d17fd03f48b0478fe1b2a9f90eab208b58da6019
+The full scanner and the retained kernel produced this identical CUBIN.
+Original full progress log SHA-256: e4503443a12e925e17db5c31a0577157be1fbd2d5be4875124ec60d6ef693403
+
+Environment: Ubuntu-24.04 WSL, RTX 5080, driver 617.42, CUDA driver API 13040,
+NVRTC 12.9 (nvidia-cuda-nvrtc-cu12 12.9.86), sm_120, Python 3.12.3.
+CPU control with the original middle menu: 0..257 and individual parameters
+12345, 33024, 66048, zero holes. Incomplete-menu CPU and GPU controls:
+u=73, 1158 holes; u=66048, 1154 holes.
+Original-menu CPU exception transcript SHA-256: 80b72865a0d89266cf8e5d19a84a62e32e3a79d811ac7a906cc75b8f18d8b242
+Augmented-menu CPU exception transcript SHA-256: 9fe60c40f62c9dac4b803dfb360f12886c610ee7f8a55717558cd18ff06c9266
