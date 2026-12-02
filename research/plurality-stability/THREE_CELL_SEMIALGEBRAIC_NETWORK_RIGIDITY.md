@@ -3,15 +3,12 @@
 Let \(A\) be a balanced planar Gaussian maximizer at \(0<r<1\).
 Suppose each of the three strict-winner sets is connected and
 the closure of its actual jump interfaces is semialgebraic.
-If all three cells are unbounded, \(A\) is the regular simplex.
-Exactly two unbounded cells are impossible. Thus a potential
-nonsimplex maximizer under this reduction must have a bounded
-interface network with just one unbounded cell. Its graph is a
-compact theta with two trivalent junctions. Its three arcs cannot
-all be graphs over the same axis, and each arc is curved.
-The exterior algebraic-arc obstruction also excludes this compact
-case when the jump network is semialgebraic.
-[Connected semialgebraic maximizers](THREE_CELL_CIRCULAR_INTERFACE_OBSTRUCTION.md#connected-semialgebraic-maximizers)
+Then \(A\) is the regular simplex. The translation-degree
+argument gives unboundedness of every maximizing cell, so
+only the three-unbounded-cell branch below is needed. The
+two- and one-unbounded-cell analyses record the other
+graph configurations before that unboundedness result.
+[Unboundedness of every maximizing label](THREE_CELL_TRANSLATION_DEGREE_AND_UNBOUNDEDNESS.md#degree-on-centered-circles)
 
 The proof uses the analytic interface structure of actual
 maximizers and their exact Gaussian conditional scores on

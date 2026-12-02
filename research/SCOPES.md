@@ -7496,6 +7496,34 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Written proof and internal audit.
 
+### PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-69-100
+
+[Unrestricted balanced three-cell Gaussian simplex inequality through 69/100](plurality-stability/THREE_CELL_CONDITIONAL_CENTRAL_SHIFT_BOOTSTRAP.md)
+
+**Exact scope:** For every d>=2 and 0<rho<=69/100 the simplex is globally optimal among ordinary balanced measurable Gaussian three-cell partitions. Equality determines the regular simplex up to rotation, relabelling and null sets. The extension retains coupled conditional moments in separate Taylor remainders.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** All 760 adjoining slabs passed directed interval checks, with largest operator upper bound 1.99899184269918 below 1999/1000. The baseline was reproduced byte for byte and the analytic comparison and enclosure directions were internally audited.
+
+### PIS-THREE-CANDIDATE-DISCRETE-THROUGH-69-100
+
+[Balanced low-influence three-candidate Plurality Is Stablest through 69/100](plurality-stability/THREE_CELL_CONDITIONAL_CENTRAL_SHIFT_BOOTSTRAP.md)
+
+**Exact scope:** For fixed 0<rho<=69/100 and epsilon>0, degree and influence thresholds independent of electorate size bound the stability of every balanced simplex-valued rule on the uniform ternary product by the limiting plurality stability plus epsilon. Noise keeps each coordinate with probability rho and otherwise resamples it uniformly.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal audit.
+
 ### PIS-SIMULTANEOUS-NOISE-PROFILE-DOMINATION
 
 [Dimension reduction and simultaneous domination for finite Gaussian noise profiles](plurality-stability/GAUSSIAN_NOISE_PROFILE_DIMENSION_REDUCTION.md)
@@ -13754,6 +13782,1028 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Written proof and internal mathematical review.
 
+### PIS-THREE-CELL-DIRECTIONAL-SIGN-CUT-ORDERED-FIBERS
+
+[The translation sign cut forces ordered fibers when two cyclic pair speeds have the same weak sign](plurality-stability/THREE_CELL_DIRECTIONAL_INTERFACE_SIGNS.md)
+
+**Exact scope:** For actual planar three-cell positive-noise maximizers, the first extra-coordinate form gives (DO1) on every oriented directional sign class. If two cyclic tag speeds are nonnegative then the third is nonpositive. The labels lie in order on almost every directional fiber, and the outer labels have no bounded strict-winner components.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-PARALLEL-PAIR-DIRECTIONAL-MONOTONICITY
+
+[A pair with parallel normals forces exclusive fibers and unbounded strict-winner components](plurality-stability/THREE_CELL_DIRECTIONAL_INTERFACE_SIGNS.md)
+
+**Exact scope:** If one tag has normals along a single unoriented line, the first extra-coordinate kernel makes all three cell indicators monotone in the tangent direction. The common label of the other two pairs has an epigraph, the two remaining labels are exclusive on the corresponding fibers, and none of the strict-winner components is bounded.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-COMPACT-DEFECT-NORMAL-APERTURE
+
+[Compact simplex discrepancies require mixed normal signs in every direction and curvature on every pair](plurality-stability/THREE_CELL_DIRECTIONAL_INTERFACE_SIGNS.md)
+
+**Exact scope:** If each label of an actual maximizer has a bounded strict-winner component, at least two tags have both normal signs in every direction and the sum of the three oriented angular apertures, capped at pi, exceeds 2pi. A genuine compact simplex discrepancy consequently has deviation beyond 60 degrees on at least one tag and beyond 30 degrees on at least two. Every pair must contain a curved regular subarc inside the compact discrepancy.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-STRAIGHT-SCORE-LINE-INTERSECTION-RIGIDITY
+
+[Intersecting nonparallel score lines force an actual junction and exclude a nontrivial straight one-junction network](plurality-stability/THREE_CELL_DIRECTIONAL_INTERFACE_SIGNS.md)
+
+**Exact scope:** At an actual planar maximizer, two nonparallel full affine adjusted-score equalities of different pairs intersect at a genuine noncollinear triple, including when the supporting arcs themselves do not reach the crossing. If all regular arcs are straight and at most one genuine triple exists, a balanced maximizer is simplex, with no assumed connectedness or semialgebraicity.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-TWO-PARALLEL-TAGS-OR-ONE-ADDITIONAL-STRAIGHT-ARC
+
+[One parallel pair and a straight arc on any other pair force the centered simplex](plurality-stability/THREE_CELL_TWO_PARALLEL_TAG_RIGIDITY.md)
+
+**Exact scope:** An actual balanced planar three-cell maximizer at any positive correlation is the simplex if one tag has all unoriented normals parallel and a different tag has a nonempty straight regular open arc. That arc determines a full score-equality half-plane, and the two fixed directions force a cell to be a translated wedge.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-UNIFORM-TWO-TAG-NORMAL-RANK-GAP
+
+[Two pairs of a nonsimplex maximizer have a uniform weighted normal-rank gap](plurality-stability/THREE_CELL_TWO_PARALLEL_TAG_RIGIDITY.md)
+
+**Exact scope:** On a compact interior positive-correlation band, every nonsimplex balanced planar maximizer has at least two tags on which the a-weighted normal Gram matrix has smallest eigenvalue uniformly bounded below. The proof permits collapsed or extra weak unsigned tagged surface mass by passing to signed boundary measures and analytic score equalities.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-COMPACT-FORWARD-EXPOSED-SYMMETRIC-CAP
+
+[A unique forward exposed point forces a reflected spectator cap and a hull corner](plurality-stability/THREE_CELL_FORWARD_EXPOSED_CAP.md)
+
+**Exact scope:** For compact simplex discrepancies of actual balanced planar maximizers, a positive singleton forward exposed point lies on its reference ray as a genuine junction. The terminal transverse changes are equal analytic spectator half-widths. A strictly convex C1 defect hull is excluded, and an origin-symmetric hull with a singleton maximal center exposure is excluded by comparison with the center-exposed cusp.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-COMPACT-DISCREPANCY-REFLECTION-EXPOSED-FACES
+
+[A compact reference-reflection discrepancy has an exposed segment at each longitudinal end](plurality-stability/THREE_CELL_FORWARD_EXPOSED_CAP.md)
+
+**Exact scope:** For a nontrivial compact discrepancy, the mismatch support with each reference reflection and pair label interchange is nonempty. The convex hull of each such support has a nontrivial exposed segment in both directions along the mirror, from weighted slice cancellation and exclusion of an isolated mirror exposure.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-TILTED-CENTROID-MIRROR-DIRECTIONAL-PAIRING
+
+[Tilted centroid mirrors force order-square-root directional fibre pairing](plurality-stability/THREE_CELL_TILTED_CENTROID_PAIRING.md)
+
+**Exact scope:** For an actual planar three-cell maximizer and direction perpendicular to a designated centroid, Gaussian pairing of the other two labels within the same fibers at scalar correlation q is at least c sqrt(1−q). The normalized limit equals their directional interface integral divided by sqrt(pi), uniformly bounded below over compact balanced positive-noise bands. A uniform positive fiber gap is excluded.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-TILTED-CENTROID-MIRROR-WEIGHTED-INTERFACE
+
+[A directional interface weight is bounded below by opposite normal interactions of the centroid cell](plurality-stability/THREE_CELL_TILTED_CENTROID_PAIRING.md)
+
+**Exact scope:** At an actual planar maximizer the weighted directional perimeter between the two noncentroid labels has an explicit positive lower bound in terms of the opposite-sign interface interaction of the designated centroid cell. The bound uses the tilted finite swap and the scalar odd Mehler pairing, and requires no exact score line or connectivity.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-COMPACT-DEFECT-TRANSVERSE-SUPPORT-EXCLUSION
+
+[A transversely supported compact discrepancy cannot touch a reference sector center ray](plurality-stability/THREE_CELL_COMPACT_DEFECT_HULL_GAPS.md)
+
+**Exact scope:** If a nonzero defect support point is on the center ray of its reference label and has a supporting line, that line must be parallel to the ray. The two wrong-label equality line otherwise forces either coincident gradients at a genuine triple or an open dormant tie in a pure wrong-label region.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-COMPACT-DEFECT-HULL-EXPOSED-GAP
+
+[Every compact simplex discrepancy has a hull face bridging a gap across a sector center ray](plurality-stability/THREE_CELL_COMPACT_DEFECT_HULL_GAPS.md)
+
+**Exact scope:** Whenever the hull interior meets a reference sector center ray, its outer endpoint is absent from the compact discrepancy support and lies in the relative interior of an exposed line segment with a gap around the endpoint. Some center ray always meets the hull interior, and every one does for the antipodal germ. This excludes every convex defect support and every strictly convex defect hull. Any supporting line missing the origin contacts the defect in finitely many points.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-COMPACT-DEFECT-OPPOSITE-FORWARD-SUPPORT
+
+[At least two forward supports of a compact defect are positive and straddle their axes](plurality-stability/THREE_CELL_COMPACT_DEFECT_HULL_GAPS.md)
+
+**Exact scope:** If a forward reference support is positive, its exposed hull face has defect contacts on both closed transverse halves. The sum of any two forward supports has the explicit HG3 lower bound from the third label's lost mass. Two supports are thus uniformly positive over compact bands of nonsimplex compact ties.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-COMPACT-DEFECT-OFF-AXIS-CONTACT-ORDERS
+
+[The two sides of an off-axis forward face must match their largest even contact orders](plurality-stability/THREE_CELL_COMPACT_DEFECT_HULL_GAPS.md)
+
+**Exact scope:** For a positive forward support with no axial defect contact, the actual finitely many off-axis contacts have analytic pair graphs with finite even orders. The changed width at a contact is given by HG4. The largest orders among the contacts on the two sides agree by the exact weighted projection constraint.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-COMPACT-RIGHT-CONTACT-WEIGHTED-RAY-COMPENSATION
+
+[Missing simplex rays at a compact right tie obey a weighted compensation inequality](plurality-stability/THREE_CELL_FORWARD_RAY_COMPENSATION.md)
+
+**Exact scope:** At every compact nonsimplex right tie, the weighted length of missing reference slices where the two labels fail to return within calibrated half-strips must pay for the strict weight gains on good missing slices and the off-tube interface weight. A candidate with both incident labels returning in their respective half-strips at almost every missing slice is excluded even without a total discrepancy bound.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-COMPACT-RIGHT-CONTACT-UNIFORM-HALF-STRIP
+
+[A compact right tie requires a uniformly thick missing reference half-strip](plurality-stability/THREE_CELL_FORWARD_RAY_COMPENSATION.md)
+
+**Exact scope:** On every compact positive-correlation band, a nonsimplex compact right tie has a uniformly positive longitudinal measure of missing slices in a bounded interval. On each such slice an entire calibrated half-strip lacks its correct label, and the opposite half-line has a definite transverse Gaussian mass of changes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-SMOOTH-WINNER-BOUNDARY-SWITCH-OBSTRUCTION
+
+[A smooth connected boundary component cannot switch adjacent labels](plurality-stability/THREE_CELL_SMOOTH_BOUNDARY_SWITCH.md)
+
+**Exact scope:** A connected one-sided embedded smooth boundary component of any actual three-cell planar maximizer cannot meet both other labels along open arcs, excluding a whole bounded smooth Jordan cell without reflection assumptions. If a bounded connected smooth whole cell has multiple boundary components, at least one other strict winner is disconnected.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-ODD-AND-UNIFORMLY-BOUNDED-CENTRAL-CONTACT-ORDER
+
+[A continuous-tangent switch has finite odd order with a uniform central bound](plurality-stability/THREE_CELL_SMOOTH_BOUNDARY_SWITCH.md)
+
+**Exact scope:** A one-sided continuously differentiable change of neighboring label is a matching of two analytic wall graphs with finite odd order m at least three. The boundary is C^{m-1} and fails to be C^m there. Orders are uniformly bounded on strongly closed compact parameter families with uniform triple-gradient separation and no dormant common-score wall, including disks of radius R<3 on compact bands in [339/500,1).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-AFFINE-SEPARATION-CONNECTEDNESS-ALL-POSITIVE-CORRELATIONS
+
+[An affine separating line forces centered finite heights and connected winners at every positive correlation](plurality-stability/THREE_CELL_AFFINE_SEPARATION_ALL_CORRELATIONS.md)
+
+**Exact scope:** For an actual balanced planar maximizer, affine separation of two labels implies centered separation, a finite continuous third-cell graph and connected strict winners at every positive correlation. A summed reversible switch-matrix bound controls the fixed-axis term without the previous two-thirds threshold. The existing affine-separated convex-cell and semialgebraic rigidity consequences extend accordingly.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-ALMOST-FLAT-TAG-SURVIVES-MAXIMIZER-LIMIT
+
+[A single almost parallel pair stays parallel at an actual maximizer limit](plurality-stability/THREE_CELL_FLAT_TAG_SCORE_LINE_EXCLUSION.md)
+
+**Exact scope:** If the first-block weighted tangent energy on one pair tends to zero along a strongly convergent sequence of actual balanced planar maximizers, the limiting pair has the exact parallel-normal property. The comparison of positive and negative retained flux proves this without passing to unsigned tagged surface measure limits.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-SCORE-LINE-UNIFORM-APPROXIMATE-FLAT-TAG-EXCLUSION
+
+[An almost parallel pair rules out a uniformly small different-pair score on a fixed segment](plurality-stability/THREE_CELL_FLAT_TAG_SCORE_LINE_EXCLUSION.md)
+
+**Exact scope:** For compact positive-correlation bands, fixed disk and fixed segment length, an actual nonsimplex maximizer has a uniform positive lower bound on either the smallest weighted normal eigenvalue of one tag or the supremum of any different pair contrast along the segment. This gives a uniform analytic zero bound in the almost parallel regime, including dormant equalities.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-EXACT-SCORE-LINES-ALL-TAGS-NORMAL-RANK
+
+[Two exact score lines force uniform full normal rank on all pairs of a nonsimplex maximizer](plurality-stability/THREE_CELL_FLAT_TAG_SCORE_LINE_EXCLUSION.md)
+
+**Exact scope:** At compact positive correlations, two distinct pair equality lines meeting a fixed disk force each of the three weighted normal Gram matrices of an actual nonsimplex maximizer to have a uniformly positive smallest eigenvalue. Applies to compact simplex discrepancies with no common outer radius bound and to exact-line right ties.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-SECTOR-LOSS-HULL-EXPOSED-GAP
+
+[The hull of an individual simplex-sector loss bridges a gap if it crosses its positive center ray](plurality-stability/THREE_CELL_SECTOR_LOSS_HULL_RIGIDITY.md)
+
+**Exact scope:** For an actual compact planar simplex-exterior maximizer, a supporting line at a loss contact on its own positive reference center ray must be parallel to that ray. If the convex hull of that reference sector's losses crosses the ray in its interior, its outer endpoint lies strictly inside an exposed segment with a neighborhood disjoint from the individual loss set. A strict loss on the ray suffices.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-SECTOR-LOSS-HULL-RIGHT-CONTACT-FACES
+
+[A compact nonsimplex right contact needs flat faces in at least two reference-sector loss hulls](plurality-stability/THREE_CELL_SECTOR_LOSS_HULL_RIGIDITY.md)
+
+**Exact scope:** For a simplex germ the actual strict spectator interval lies in a common exposed face of the loss hulls of the two incident reference sectors. An antipodal germ instead supplies an exposed gap in every individual sector loss hull. Two strictly convex sector loss hulls thus exclude the compact right-contact branch.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-CONVEX-SECTOR-LOSSES-ONE-FORWARD-EXCURSION
+
+[Convex individual loss sets allow at most one forward spectator excursion ray](plurality-stability/THREE_CELL_SECTOR_LOSS_HULL_RIGIDITY.md)
+
+**Exact scope:** If every individual compact simplex-sector loss set of an actual planar maximizer is convex, each is contained in one half of its own reference sector and the central germ is the simplex. A strict spectator excursion needs a mutually selected adjacent reference ray. At a nonsimplex right contact the loss is confined to at most two angles between consecutive sector centers, and the other two forward rays are full actual pair interfaces up to surface-null sets.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-MIRRORED-CAP-PROJECTION-RIGIDITY
+
+[A unique axial projection minimum identifies mirrored spectator caps and excludes a compact maximizer](plurality-stability/THREE_CELL_THREE_CAP_PROJECTION_RIGIDITY.md)
+
+**Exact scope:** For an actual balanced compact simplex-exterior maximizer at any positive correlation, assume all discrepancy consists of mirrored continuous spectator caps in the three antipodal sectors. If for two of the caps the shared oblique projection has a unique minimum at its axial start, the weighted projections identify their analytic width germs and full regular walls. The resulting reflection implies equality with the simplex.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-SEPARATED-FAMILIES-OF-MIRRORED-CAP-PROJECTION-RIGIDITY
+
+[Projection rigidity excludes finite separated families of mirrored spectator caps](plurality-stability/THREE_CELL_THREE_CAP_PROJECTION_RIGIDITY.md)
+
+**Exact scope:** When each label has finitely many caps with disjoint closed axial intervals, axial-minimum ordering and the positive weighted projection identify the earliest matched cap, then all subsequent caps by subtraction. No projection-minimum condition is needed in the self-reflected third family.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-AFFINE-SEPARATED-LIMITING-SLOPE-REFLECTION
+
+[A finite limiting slope of either affine-separated height arm forces reflection](plurality-stability/THREE_CELL_AFFINE_SEPARATED_ASYMPTOTIC_SLOPE.md)
+
+**Exact scope:** At every positive correlation, if a balanced planar maximizer has an affine-separated pair and one height profile satisfies h(x)/x to a finite limit m, then h(x)=mx+O(1), its slope converges to m, and both profiles are reflections. The proof combines a Gaussian derivative recursion and coupling of bounded local translated graph slopes. Zero slope already forces the simplex.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-AFFINE-SEPARATED-LIMITING-SLOPE-NECESSARY-STEEPNESS
+
+[An affine-separated nonsimplex maximizer with a limiting slope must have a steep concave tail](plurality-stability/THREE_CELL_AFFINE_SEPARATED_ASYMPTOTIC_SLOPE.md)
+
+**Exact scope:** A finite limiting slope of either affine-separated arm of a nonsimplex maximizer must exceed (1+sqrt(1+r^2))/r. Slopes at most one straighten in a forward binary half-plane; larger slopes give exactly three wedge ends, so the leading acute-tail correction gives eventual concavity and then the strict critical-angle restriction.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-AFFINE-SEPARATED-LIMITING-SLOPE-HIGHER-ORDER-CONTACT-EXCLUSION
+
+[A nonsimplex affine-separated right contact with a limiting slope cannot have a higher-order first match](plurality-stability/THREE_CELL_AFFINE_SEPARATED_ASYMPTOTIC_SLOPE.md)
+
+**Exact scope:** For an affine-separated nonsimplex planar right contact with finite asymptotic slope on one arm and zero derivative of the fixed-partition deficit, acute-end score asymptotics and the mixed contact inequality give a strictly positive second derivative.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-STATIONARY-LONGITUDINAL-TAIL-REGRET-AND-DILATION-BUDGET
+
+[Gaussian stationary winners have finite longitudinal dilation and score-regret budgets](plurality-stability/GAUSSIAN_LONGITUDINAL_TAIL_BUDGET.md)
+
+**Exact scope:** In every chosen direction of a planar stationary Gaussian winner with constant label prices, the adjusted-score regret and squared smoothed label change under longitudinal dilation are integrable against ds/s times transverse Gaussian measure. The same bound controls longitudinal derivatives after the stated Gaussian smoothing. Proof uses a weighted positive-kernel identity and bounded commutators.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-STATIONARY-LONGITUDINAL-TRANSVERSE-LIMITS
+
+[Logarithmically typical translated windows share a transverse stationary winner across scales](plurality-stability/GAUSSIAN_LONGITUDINAL_TAIL_BUDGET.md)
+
+**Exact scope:** Outside exceptional diagnostics of finite logarithmic measure, simultaneous local weak limits at all fixed powers of the longitudinal scale factor agree with one profile independent of longitudinal position. It solves the one-dimensional fractional Gaussian winner rule with the same prices. Ordinary profiles give strong local label convergence.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-FRACTIONAL-LONGITUDINAL-TRANSVERSE-PROFILE-CLASSIFICATION
+
+[A nonconstant fractional three-cell transverse profile has two equally priced labels splitting one winning region](plurality-stability/GAUSSIAN_LONGITUDINAL_TAIL_BUDGET.md)
+
+**Exact scope:** Every nonconstant fractional transverse limit has a uniform half-split of two equally priced labels on a single two-group winning set and the third label on its complement. The two-group region satisfies the exact scalar threshold equation LT10. If any original cell is bounded, the only fractional alternative is a constant price-determined split of the two exterior labels.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-UNBOUNDED-CONVEX-SECTOR-LOSS-RAY-ALTERNATIVE
+
+[Exact centered score lines force a ray alternative for unbounded convex sector losses](plurality-stability/THREE_CELL_SECTOR_LOSS_HULL_RIGIDITY.md)
+
+**Exact scope:** A convex individual loss set at an actual maximizing partition with three exact centered score lines contains the entire positive sector center ray in its interior if it contains any strict loss on that ray. In the simplex-germ case convex losses still allow at most one forward spectator-excursion ray and force two full pair rays. At a right contact all losses therefore lie in at most two angles between consecutive sector centers. In the antipodal-germ case a convex loss set contains a fixed-width strip along its positive sector center ray, excluding return of the correct label there. At a nonsimplex right contact the antipodal germ is excluded when all three loss sets are convex, because the three reverse rays then form full centered antipodal simplex arms.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-STATIONARY-TRANSLATED-ORBIT-ENERGY-FULL-SUPPORT-EXCLUSION
+
+[Exact translated energy monotonicity excludes full-support fractional exterior equilibria](plurality-stability/GAUSSIAN_TRANSLATED_ORBIT_ENERGY.md)
+
+**Exact scope:** For an ordinary stationary Gaussian winner of any finite number of labels, physical-size windows along an outward dilation orbit form an exact iteration of the same priced Gaussian threshold assignment. The adjusted energy increases by a squared Mehler norm and a nonnegative regret. If a constant fractional equilibrium has all adjusted scores tied, including every fully supported fractional equilibrium, compactness would make the increasing energy approach a strictly smaller value, which is impossible.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-FRACTIONAL-OUTWARD-OMISSION-DISTANCE-BOUND
+
+[Two-label exterior mixing requires a macroscopically nearby omitted cell](plurality-stability/GAUSSIAN_TRANSLATED_ORBIT_ENERGY.md)
+
+**Exact scope:** At a two-label fractional phase of an actual planar three-cell maximizer, the liminf of the distance to the omitted strict winner divided by the orbit radius is at most sqrt(1-r). A one-step contrast energy bound charges the next omitted phase, and the resulting Gaussian tail estimate contradicts the reciprocal-gradient interface bound if the ratio is larger. In particular any bounded cell forces the exterior limit to be ordinary at every positive correlation.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-EXACT-MACROSCOPIC-OMISSION-DISTANCE
+
+[The absent labels are determined by exact dilation-invariant omission distances](plurality-stability/GAUSSIAN_TRANSLATED_ORBIT_ENERGY.md)
+
+**Exact scope:** For any label of an actual planar three-cell maximizer, rescaled distances to its strict-winner set converge locally uniformly to the distance from the complement of an open dilation-invariant omission set. Almost every phase with zero probability of that label belongs to this set. Its fractional two-label portion is confined to an explicit collar of relative depth at most sqrt(1-r).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-FRACTIONAL-OUTWARD-ENTRANCE-OBSTRUCTION
+
+[A two-label fractional phase needs nearby new entries into its missing cell](plurality-stability/GAUSSIAN_TRANSLATED_ORBIT_ENERGY.md)
+
+**Exact scope:** Only points newly entering the omitted label along two consecutive translated windows can dissipate pair contrast energy. At a fractional phase their liminf distance from the window center relative to its orbit radius is at most sqrt(1-r). Eventual monotonic loss of the omitted cell under the translations excludes the fractional phase regardless of this distance.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-STRICT-TRANSLATION-ENERGY-FLOOR
+
+[Centroid rank gives a strict translated energy floor for every exterior phase](plurality-stability/GAUSSIAN_TRANSLATED_ORBIT_ENERGY.md)
+
+**Exact scope:** The priced translation energy of an actual balanced planar three-cell maximizer exceeds its unshifted stability by at least a positive constant times min(|q|^2,1) at every translation q. The constant is uniform on compact positive-correlation bands. Every physical exterior equilibrium therefore has an adjusted energy strictly greater than the maximizer's central stability.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-FRACTIONAL-OUTWARD-PRICE-OBSTRUCTION
+
+[Exterior equilibrium prices exclude mixing at zero pressure and restrict the omitted label at high stability](plurality-stability/GAUSSIAN_TRANSLATED_ORBIT_ENERGY.md)
+
+**Exact scope:** The strict translated energy floor gives opposite pressure inequalities for pure and two-label fractional phases. Equal prices force an ordinary exterior whenever stability is at least one half, in particular for a balanced maximizer at r at least 4pi/27. If stability is at least two thirds and fractional phases exist, they all omit the same label, which is absent from almost every phase globally.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-ISOLATED-TRIPLE-WEIGHTED-PROJECTION-ALIGNMENT
+
+[Three weighted slice projections force a trivalent isolated compact junction to align with the reference lines](plurality-stability/THREE_CELL_ISOLATED_JUNCTION_PROJECTIONS.md)
+
+**Exact scope:** At a genuine trivalent junction of a compact simplex-exterior maximizer, assume that each of its three longitudinal projection values misses all other vertices and that every incident tangent has nonzero projection. The weighted projection jump then determines three Gaussian primitive germ identities. A collinear junction would force coincident arc germs. At a transverse junction interlacing of median slopes forces every tag tangent line to align with its own reference ray. Regular projection tangencies elsewhere are allowed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-ISOLATED-TRIPLE-WEIGHTED-PROJECTION-JETS
+
+[Weighted projection identities determine all local wall jets at an isolated compact junction](plurality-stability/THREE_CELL_ISOLATED_JUNCTION_PROJECTIONS.md)
+
+**Exact scope:** For a trivalent compact simplex-exterior junction with all three projections isolated and incident projection derivatives nonzero, the three analytic wall germs are determined by their common center p. The normal quadratic derivative on tag e is p dot n_e divided by 1-r^2, and each higher-order coefficient follows by an invertible three-by-three system. Curved edges joining such endpoints reach a maximum distance from their own reference line in the interior; regular graphs over that line have curvature of both signs.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-COMPACT-ISOLATED-JUNCTIONS-ON-ONE-REFERENCE-LINE-RIGIDITY
+
+[A compact network of isolated trivalent junctions on one reference line forces the simplex](plurality-stability/THREE_CELL_ISOLATED_JUNCTION_PROJECTIONS.md)
+
+**Exact scope:** For a compact simplex-exterior maximizer, suppose the finite graph has only trivalent junctions, all are isolated in the three projections and have nonzero incident longitudinal tangents, all lie on one reference line, and every edge has a junction endpoint. The local jets then enforce reflection, analytic continuation of the interfaces precludes any unmatched edge, and the spectator bisector test gives the simplex.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-ANTIPODAL-SIX-COMPONENT-EXACT-NETWORK
+
+[The minimal six-component antipodal compact defect is enclosed by one six-arc circuit](plurality-stability/THREE_CELL_COMPACT_ANTIPODAL_SIX_COMPONENTS.md)
+
+**Exact scope:** An actual balanced compact simplex-exterior maximizer with antipodal central germ has at least six strict-winner components. If it has exactly six, Euler's formula forces the origin and one trivalent vertex on each open reference half-ray. The defect selects the antipodal assignment inside a single circuit with one analytic arc per 60-degree chamber, and the reference assignment outside.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-COMPACT-ANTIPODAL-SIX-COMPONENT-PROJECTION-EXCLUSION
+
+[A six-component antipodal compact defect requires an endpoint and interior projection collision](plurality-stability/THREE_CELL_COMPACT_ANTIPODAL_SIX_COMPONENTS.md)
+
+**Exact scope:** An actual maximizer with antipodal central germ and exactly six strict-winner components must have, in some reference projection, a zero longitudinal tangent at a compact arc endpoint and an interior critical point of a compact arc at the same projected value. The reflected projected-mass proof allows collinear score cusps and all six junction radii.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-REGULAR-OUTWARD-TRIPLE-EQUAL-PRICES
+
+[Regular noncentral outward junctions force equal prices and a 120-degree fan](plurality-stability/THREE_CELL_OUTWARD_TRIPLE_JET_RIGIDITY.md)
+
+**Exact scope:** At every positive correlation, if outward dilations of a stationary planar three-cell winner converge locally in C^1 at a nondegenerate trivalent junction away from zero, consecutive physical junctions have asymptotically zero displacement after contraction. The limiting exact source and observation fan rule then makes all prices equal and all three angles 120 degrees.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-REGULAR-OUTWARD-TRIPLE-VANISHING-JETS
+
+[All higher wall jets vanish at a regular outward triple](plurality-stability/THREE_CELL_OUTWARD_TRIPLE_JET_RIGIDITY.md)
+
+**Exact scope:** If the three junction arcs converge locally in C^m at a noncentral trivalent outward junction, all limiting tangent-height derivatives through orders 2 to m vanish and physical junction displacement from the exact dilation chain is o(R_n^(1-m)). Linearization on the three full score lines leaves only a common rotation among polynomial perturbations, and a pinned tangent removes it.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-REGULAR-ANALYTIC-OUTWARD-NETWORK-NO-NONCENTRAL-TRIPLES
+
+[A regular analytic ordinary outward network has no noncentral triple vertices](plurality-stability/THREE_CELL_OUTWARD_TRIPLE_JET_RIGIDITY.md)
+
+**Exact scope:** For a stationary planar three-cell winner with ordinary dilation limit, a locally finite embedded analytic network on the punctured plane and C^m convergence for every finite m at every nondegenerate junction force the vertex-bearing subgraph to be straight and Euclidean stationary. The radial test using discrete dilation then forces radial tangents and excludes all noncentral vertices. The convergence and local regularity are hypotheses.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-UNIQUE-BALANCING-TRANSLATION
+
+[Only the zero translation of a three-cell maximizer preserves all its prescribed Gaussian masses](plurality-stability/THREE_CELL_TRANSLATION_DEGREE_AND_UNBOUNDEDNESS.md)
+
+**Exact scope:** For any actual planar three-cell Gaussian maximizer at positive correlation with positive prescribed masses, the Gaussian mass map has full derivative rank at zero and nowhere else attains the prescribed mass vector. A quantitative uniform mass-distance gap follows from strict translated energy gain and repair by relabelling only the surplus mass.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-TRANSLATION-DEGREE-EVERY-LABEL-UNBOUNDED
+
+[Winding of the translated Gaussian mass map forces all three maximizing labels to be unbounded](plurality-stability/THREE_CELL_TRANSLATION_DEGREE_AND_UNBOUNDEDNESS.md)
+
+**Exact scope:** At any positive correlation, any actual planar three-cell Gaussian maximizer with positive prescribed masses has a smoothed translated mass map of degree one in absolute value on every centered circle. Every maximizing label is unbounded, has positive physical area near every large centered circle, and has at least linear ordinary area growth in expanding disks. All bounds are uniform for balanced maximizers on compact positive-correlation bands.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-CONNECTED-GLOBAL-MAXIMIZER-SINGLE-TRIPOD-TOPOLOGY
+
+[A connected three-cell maximizer has one trivalent junction and three proper pair rays](plurality-stability/THREE_CELL_TRANSLATION_DEGREE_AND_UNBOUNDEDNESS.md)
+
+**Exact scope:** At every positive correlation, if the three strict-winner sets of an actual balanced planar maximizer are connected, all three are unbounded and the jump graph is a single trivalent junction and three proper rays, one of each pair type. The two previously conditional topologies involving bounded whole labels cannot occur for actual maximizers.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-CONNECTED-PUISEUX-ENDS-UNCONDITIONAL-THREE-LABEL-BRANCH
+
+[Connected maximizers with Puiseux ends are simplicial without an unboundedness assumption](plurality-stability/THREE_CELL_TRANSLATION_DEGREE_AND_UNBOUNDEDNESS.md)
+
+**Exact scope:** An actual balanced planar maximizer with connected strict winners is the simplex if its jump closure is semialgebraic or if the three proper rays admit convergent Puiseux parametrizations at infinity. Full label unboundedness follows from translation degree, so the three-unbounded-cell end analysis applies.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-EXACT-PERIODIC-LIMIT-CHAIN-MAXIMIZER-EXCLUSION
+
+[A strict energy floor on all exterior charts excludes the exact periodic chain at infinity](plurality-stability/THREE_CELL_TRANSLATION_DEGREE_AND_UNBOUNDEDNESS.md)
+
+**Exact scope:** Every physical window limit on every fixed scale of an escaping contraction chain of actual balanced planar maximizers has priced Gaussian energy strictly above the central stability. The equal-price cyclic periodic chain with periods decreasing geometrically under inward dilation would converge in energy to one third, so it cannot be realized by an actual maximizing partition even along exceptional sequences.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-FULL-RANK-MAXIMIZER-TRANSLATION-DEGREE-UNBOUNDEDNESS
+
+[Full centroid rank forces all maximizing labels to be unbounded in any label count](plurality-stability/THREE_CELL_TRANSLATION_DEGREE_AND_UNBOUNDEDNESS.md)
+
+**Exact scope:** For a positive-mass stationary k-cell Gaussian maximizer in dimension k-1 whose centroid vectors span that dimension, the same strict translation comparison proves that the normalized mass map on every centered sphere has degree of absolute value one. Every cell is unbounded. Full centroid rank is an explicit hypothesis for this extension.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-BALANCED-MAXIMIZER-QUOTA-ENDPOINT-PRICE-BOUNDS
+
+[Pure and binary quota endpoints bound all balanced maximizing label prices](plurality-stability/THREE_CELL_ORDINARY_OUTWARD_LIMIT.md)
+
+**Exact scope:** At every positive correlation the global strong quota supporting inequality bounds each price using the pure-label simplex vertex and the half-half binary edge midpoint. The explicit upper and lower endpoints in PE2 depend only on correlation and the global balanced stability value.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-ALL-POSITIVE-CORRELATIONS-ORDINARY-OUTWARD-LIMIT
+
+[Every actual balanced three-cell maximizer has an ordinary full outward limit](plurality-stability/THREE_CELL_ORDINARY_OUTWARD_LIMIT.md)
+
+**Exact scope:** For every positive correlation the entire sequence 1_A(r^{-n} dot) converges locally in Gaussian and Lebesgue label distance to an ordinary r-invariant partition, with almost-everywhere strong physical-window convergence. In the previously open band, the quota endpoint price bound and the simplex angular disagreement estimate make every two-label equilibrium energy too small; lower correlations have the exact simplex already.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-ESSENTIAL-INTERFACE-OUTWARD-DISTANCE-LIMIT
+
+[Rescaled essential interface distances converge locally uniformly to a closed null limiting set](plurality-stability/THREE_CELL_ORDINARY_OUTWARD_LIMIT.md)
+
+**Exact scope:** Separating essential pure balls from dormant score ties gives the distance convergence of r^n J to the closed r-invariant complement of the open pure phases. The complement has area zero and the physical distance to J is bounded by its limiting counterpart plus a fixed constant.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-QUOTA-RAY-PROPER-INVERSE-PATH
+
+[The Gaussian translated mass map lifts each quota ray to a proper embedded physical path](plurality-stability/THREE_CELL_TRANSLATED_MASS_RAYS.md)
+
+**Exact scope:** For positive three-cell masses, every quota ray from the prescribed mass vector has a proper analytic-piecewise embedded inverse path from the balancing center. At the regular center the positive sign-changing half-branch has valence one; every other finite vertex has even valence. Proper paths for distinct directions are disjoint except at the origin and preserve their cyclic order.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-TRANSLATED-MASS-RAY-BOUNDED-COMPONENT-CHAIN
+
+[A proper mass ray forces an escaping chain if a label has only bounded components](plurality-stability/THREE_CELL_TRANSLATED_MASS_RAYS.md)
+
+**Exact scope:** Along the inverse mass ray toward a pure label, fixed-radius physical windows have a uniformly positive amount of that label. If all its actual strict winner components are bounded, an infinite chain of distinct escaping components has strictly bounded distances between consecutive members, with the stated explicit radius.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-GAUSSIAN-ORDERED-STRIP-BOUNDARY-QUANTILE-CONVEXITY
+
+[Ordered Gaussian interval stability is convex in the boundary quantiles](plurality-stability/THREE_CELL_ORDERED_STRIP_EXTERIOR_EXCLUSION.md)
+
+**Exact scope:** For a finite ordered family of distinct labels, or a family with the outer label repeated once and all inner labels distinct, the positive-correlation stability is strictly convex in ordered Gaussian cut quantiles. The same convexity holds for repeated or distinct disjoint groups of labels shared uniformly within a group, including a two-group repeated outer profile. Fixed prices contribute only a linear term. The proof decomposes the Hessian into positive neighboring Mehler blocks.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-ORDERED-STATIONARY-ESCAPING-STRIP-EXCLUSION
+
+[Stationary ordered and cyclic interval profiles cannot be actual escaping chart limits](plurality-stability/THREE_CELL_ORDERED_STRIP_EXTERIOR_EXCLUSION.md)
+
+**Exact scope:** For every positive correlation, an escaping physical window of a balanced planar three-cell maximizer cannot be a stationary transverse three-interval profile with distinct labels or a cyclic four-interval profile with only the outer label repeated. The result also holds for the disjoint uniformly shared group profiles with the same order restrictions and all three labels represented, comparing with a balanced fractional reference.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-ORDERED-STRIP-INWARD-CHAIN-EXCLUSION
+
+[All-label inward exterior chains cannot approach the ordered and cyclic strip classes](plurality-stability/THREE_CELL_ORDERED_STRIP_EXTERIOR_EXCLUSION.md)
+
+**Exact scope:** In a scale-linked escaping window chain of an actual balanced planar maximizer, once every label is present in some chart, none of the ordered ordinary or uniform-group strip classes can be approached in local label distance along an inward subsequence. The constant probability score floor propagates positive mass for all labels and the decreasing priced energy makes successive charts share the same stationary limit. No wall regularity is required.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-FRACTIONAL-ORDERED-TRANSVERSE-REGIONS-EXTERIOR-EXCLUSION
+
+[A stationary fractional transverse mixing region cannot be one interval, its complement, or a half-line](plurality-stability/THREE_CELL_ORDERED_STRIP_EXTERIOR_EXCLUSION.md)
+
+**Exact scope:** The exact equal-price two-label mixture with a third exterior label is excluded as an escaping stationary transverse chart at every positive correlation if its mixed region is one interval, one interval's complement, or a half-line, through ordered uniform-group convexity. On the unresolved band any stationary mixed region containing intervals of arbitrarily large length is also excluded by its translated energy floor.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-EXCEPTIONAL-FRACTIONAL-CHARTS-EQUAL-PRICE-PAIR
+
+[An exceptional fractional physical chart forces a single equal-price pair](plurality-stability/THREE_CELL_EXCEPTIONAL_FRACTIONAL_CHARTS.md)
+
+**Exact scope:** For any escaping physical-window chain of an actual balanced planar maximizer, two different co-occurring fractional pairs in one chart are impossible. If a chart mixes a pair at all, its two prices are equal, and every subsequent chart is exactly a half-half pair on one ordinary region and pure in the remaining label on the complement. Pairwise unequal prices therefore force ordinarity even in exceptional windows.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-EXCEPTIONAL-FRACTIONAL-CHART-GROUPED-STATIONARY-PROFILE
+
+[Exceptional fractional chains reduce to one nontrivial stationary binary region](plurality-stability/THREE_CELL_EXCEPTIONAL_FRACTIONAL_CHARTS.md)
+
+**Exact scope:** The equal-price merged group satisfies a scalar threshold recursion, has a uniform positive amount of its complement in every standard translated Gaussian window, and has a nontrivial ordinary stationary binary profile along some inward subsequence. The recursion and convergence require no exterior graph regularity.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-ZERO-PRICE-TWO-WALL-CHART-ENERGY-EXCLUSION
+
+[Stationary two-wall strips at zero prices are below the simplex throughout the remaining band](plurality-stability/THREE_CELL_ZERO_PRICE_TWO_WALL_CHARTS.md)
+
+**Exact scope:** For r at least 339/500, a stationary ordinary scalar two-wall strip with zero prices, including the case of equal outer labels, has stability strictly below the regular simplex. The width equation gives a monotone normalized Price derivative and a finite rational endpoint comparison. Hence such a strip cannot be any escaping physical chart of a balanced zero-price maximizer.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-ZERO-PRICE-THIN-LABEL-TWO-WALL-CHAIN-EXCLUSION
+
+[A bounded-inradius label at zero prices cannot have an entire inward chain of two-wall strips](plurality-stability/THREE_CELL_ZERO_PRICE_TWO_WALL_CHARTS.md)
+
+**Exact scope:** For r at least 339/500, an actual balanced zero-price maximizer has no escaping chain from a label of bounded Euclidean inradius consisting of ordinary two-wall strips with that middle label. Outer labels may agree; width bounds and the priced energy descent produce an excluded stationary two-wall limit.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-OUTWARD-PURE-SUPPORT-INTERSECTION
+
+[Limiting cell supports recover the exact pure phases and the limiting interface](plurality-stability/THREE_CELL_OUTWARD_LIMIT_TOPOLOGY.md)
+
+**Exact scope:** The limiting closed omission complements K_i cover the plane. The pure phase of a label is the complement of the other two limiting supports, and the scaled essential interface distance limit is the union of their pair intersections. The distinction between a support and the closure of its open phase can retain thin label traces.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-OUTWARD-TAGGED-CONTINUA
+
+[Every outward limiting support and every connected-tripod pair has a continuum joining zero to infinity](plurality-stability/THREE_CELL_OUTWARD_LIMIT_TOPOLOGY.md)
+
+**Exact scope:** For any actual maximizer a proper inverse mass ray gives a compactified continuum from zero to infinity in each K_i. For connected actual strict winners the compactified limiting interface and whole limiting cell supports are connected. Each of the three actual pair rays has a subsequential limiting continuum in the corresponding pair support intersection with both endpoints, and their union is the full compactified limiting interface.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-REGULAR-OUTWARD-INTERFACE-TORUS-CLASSIFICATION
+
+[A vertex-free embedded limiting interface of a connected maximizer has parallel essential torus curves](plurality-stability/THREE_CELL_OUTWARD_LIMIT_TOPOLOGY.md)
+
+**Exact scope:** If the limiting closed interface off zero is a locally embedded one-dimensional manifold, it descends to finitely many disjoint simple circles of a common primitive winding on the log-polar torus. Compact lifted loops are excluded by connectedness. Each lift runs from zero to infinity and every pair support contains an entire lifted strand.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-CONNECTED-REGULAR-OUTWARD-AT-MOST-THREE-STRANDS
+
+[Exact pure access curves bound the regular connected outward interface by three proper strands](plurality-stability/THREE_CELL_OUTWARD_LIMIT_TOPOLOGY.md)
+
+**Exact scope:** For a connected actual maximizer with a regular vertex-free limiting interface, every lifted pure strip has a proper periodic curve whose far tail has the actual label. These curves partition the far plane into corridors and each limiting strand consumes at least one of the three actual pair rays. The number of strands is the number of pure labels present, at most three. The strands are individually r-invariant, and if all labels are present each actual pair has a unique tagged limiting strand with no third trace.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-C1-SHEET-OUTWARD-NONCOLLAPSE
+
+[Local C1 sheet convergence excludes collapsed outward layers of connected maximizers](plurality-stability/THREE_CELL_OUTWARD_LIMIT_TOPOLOGY.md)
+
+**Exact scope:** For a connected actual tripod with a regular limiting closed interface, assume locally the full scaled interface is a union of the assigned pair graphs converging in C1 to each strand. One or two pure labels would yield two or three collapsing sheets; bounded missing-label inradius and positive score recurrence would extract an escaping chain of three-interval or cyclic four-interval profiles. The ordered-strip exclusion gives all three pure labels and hence three distinct strands.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
+### PIS-THREE-CELL-OBTUSE-RADIAL-OUTWARD-LIMIT-C1-SHEET-RIGIDITY
+
+[A radial obtuse outward limit with C1 sheet convergence forces a connected maximizer to be simplicial](plurality-stability/THREE_CELL_OUTWARD_LIMIT_TOPOLOGY.md)
+
+**Exact scope:** For a connected maximizer, suppose its limiting essential interface has the regularity and C1 sheet convergence of the noncollapse criterion and its three limiting strands are centered rays with all opening angles strictly obtuse. Uniform limiting-support convergence supplies full binary forward half-planes, the graph convergence gives sublinear isolated ends, and two straightened ends with connected common label force the simplex.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal mathematical review.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -16453,12 +17503,12 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 - **GAP-PIS-ALL-CELL-POSITIVE-CORRELATION-INTERFACE-KERNEL** (mathematical; open): For every fixed k>=2 and 0<rho<1, establish nonnegativity of the full Gaussian simplex interface form on balanced L2 facet speeds with exactly the geometric rotational kernel. For k=3,4,5 the all-correlation gaps are proved, and k=2 has its separate interface argument. For k>=6 the full gap holds through p_k/(2-p_k), where p_k is the Gaussian facet probability. For k=6 and k=7 the full gap also holds sufficiently near one. The standard sector has normalized near-one limit one at each fixed k>=4. Every nonstandard six-cell block, every higher exterior hook, every nonstandard two-row block, and the mixed (k-3,2,1) family are controlled at all positive correlations. The six-cell gap now holds throughout 0<rho<=77/100 with a dimension-independent gap modulo rotations. The radial directed cover on [7/10,77/100] also certifies the invariant stationary-gap ratio above one. The sufficient stationary gap comparison also holds through 1/3 and at the three certified test points. The full all-correlation question remains open.
 - **GAP-PIS-THREE-CELL-STANDARD-ALL-CORRELATION** (mathematical; proved / discharged): For every 0<rho<1, S23 holds strictly for every nonzero h in L2(nu) with zero unweighted nu-mean. S34 proves the upper-correlation range rho>1/3; S29 and the elementary G(1/2)<9/16 bound prove the overlapping range rho<=1/2. The full three-cell interface gap now holds for every positive correlation; global ties remain separate.
 - **GAP-PIS-STATIONARY-STABLE-CLASSIFICATION** (mathematical; open): For fixed k>=3 and 0<rho<1, determine whether every balanced stationary partition with nonpositive second variation under all mass-preserving smooth deformations must be simplicial. Specify and justify the admissible regularity and junction hypotheses; prove the regular/equal-mass structure rather than assuming it. Ordinary stationarity and second-variation stability are the target, without importing hyperstability as an unstated extra condition. Full-rank affine fans are classified in every cell count, and centered conical winners in the active plane are classified under the stated extra-coordinate stability hypothesis. A local score-winner classification holds near a simplex wherever its interface gap is known. For three cells, ordinary stable score winners are classified at sufficiently small positive correlation under the stated regularity hypotheses. The dormant-score point tests concern actual global maximizers and rule out a central dormant interior tie. The semialgebraic rigidity result assumes actual global maximality and connected strict winners.
-- **GAP-PIS-NONSIMPLEX-TIED-MAXIMIZER** (mathematical; open): For every fixed k>=3 and 0<rho<1 at which the balanced regular simplex is globally optimal, exclude an ordinary balanced nonsimplex partition with the same Gaussian noise stability. In particular rule out this alternative at the endpoint of the initial global optimality interval. A strictly positive simplex interface Hessian only supplies a local exclusion and does not prove this global rigidity. The full-rank affine fan alternative is excluded at every positive correlation by stationary score rigidity. General non-affine and rank-deficient candidates remain in scope. Reflected three-cell tangential ties approached by simplex-optimal correlations must have strictly positive fixed-partition deficit curvature. The moving tangential competitors and the balanced pair patches satisfy FC1–FC3. A connected semialgebraic maximizer with only one unbounded cell must have a compact curved theta graph with projection backtracking. The discrete affine, isolated-end and compact exterior-potential tests exclude additional classes of actual maximizing contacts. They leave unclassified networks and nonlinear oscillatory ends open. Connected strict winners with a semialgebraic jump network have been classified. Connectivity and semialgebraicity are not known for arbitrary maximizing contacts. Central score transversality narrows possible degenerations of the network to collinear triple equalities or a two-label arc identically tied with its absent label. Every bounded isolated graph end is straight by shifted-contour Gaussian rate improvement. An affine-separated pair already forces connected strict winners above 2/3. A centered affine-separated finite-height graph is symmetric when one half-profile is monotone or the proper junction level has odd endpoint orders. An asymmetric graph must cross its reflection at least three times. Exclusive-fiber graphs with a convex height have been classified. Exclusive-fiber graphs with finite switch sets already have one separating line. A reflected maximizer with an eventually convex tail is simplicial. The smooth reflected tail phase controls the correlation derivative but need not yet be linear. Pointwise-distinct triples of maximizing assignments including a simplex cannot contain a nonsimplex competitor. A candidate in the transition range cannot have two convex cells, or have both an affine-separated pair and a convex cell. In the exclusive-fiber finite-height class, one algebraic outer arc or another exclusive label pair forces the simplex. A reflected nonsimplex eventually concave end requires slope above (1+sqrt(1+rho²))/rho. The local simplex value has an exact measurable quadratic expansion in the masses. A nonsimplex tie with unequal prices, or with zero prices and excessive mass curvature, forces coexistence at nearby unequal quotas if the simplex is unique immediately to the left. Joint covariance and quota perturbations can detect a tie with unequal pressures or covariance derivatives. A strict contracted fourth-moment discrepancy is necessary at a nonsimplex first contact. The local simplex branch has an exact second-order covariance–quota envelope with nonzero mixed coefficient. These supply measurable joint perturbation tests for first-order-matched candidates. Compact buffered regular subarcs cannot supply the full measurable response of a positive-curvature tangential tie. A nonsimplex affine-separated graph without reflection requires infinitely many crossings. Three straight isolated ends give an exterior simplex and enforce strict tilted degree-one loss for any compact discrepancy. Under connected strict winners, the jump graph has only the three classified finite topologies, with no assumption about the geometry at infinity. Connectedness and an asymptotic classification of curved ends remain open. Three bounded isolated ends reduce the candidate to a compact simplex discrepancy, which requires bounded receiving components of every label. Two strictly obtuse bounded isolated ends already force zero prices and exclude higher-order contact. The existence of these ends and compact-core exclusion remain open in general. Two strictly obtuse bounded isolated ends with a connected common winner force the simplex when the third backward interface is a single continuous graph. In exact three-end bounded wedge networks, positively spanning directions force a centered simplex exterior or reflection, excluding higher-order ties there. A compact discrepancy has no spectator bisector, and a uniquely exposed outermost discrepancy must be an interior four-arm cusp. General non-graph ends and compact discrepancies remain unresolved. The two obtuse full-half-plane ends suffice with a connected common winner. A common wedge at infinity or an exactly conical exterior yields simplex exterior without a third graph. Higher-order contact is excluded throughout exact-three bounded wedge geometry. General curved or disconnected tails, compact discrepancies and ordinary first contacts remain unresolved. Three sufficiently long central pair arms force a strict derivative advantage at a nonsimplex maximizer and cannot occur at a right-accumulating tie or a maximum of the strict advantage. Compact projection constraints alone permit ordinary balanced asymmetric annular discrepancies. Nonsimplex compact maximizing shapes have only finitely many stationary scaling-correlation pairs in their affine orbit. The simplex-weighted perimeter gives a strict right-contact test, whose required lower bound is false for arbitrary balanced partitions. General last-endpoint maximizers remain unclassified. Balanced off-center Y shapes can satisfy arbitrarily high finite-order stationary score jets at the vertex. A nonsimplex right contact has at most two sufficiently long central pair arms, with or without a common junction. An annulus of sufficient width crossed by all three winners then needs a genuine junction. Accumulating failure components force an ordinary nonsimplex tangential tie, but the scalar Hermite and covariance constraints alone allow such accumulation in a compact abstract family. For the exterior interface, the index bound gives almost stability, and compactness is equivalent to vanishing critical reciprocal-gradient mass in unit balls. Any failure thereof produces a critical maximal tie in a dilation-linked local limit. Nondegenerate extrema do not carry limiting critical mass. The limit equations alone allow infinitely many walls. Finite ends and the unrestricted theta instability remain open. Realizing every fixed exterior chart in one balanced partition still leaves the moving central chart independent under the limiting winner equations alone. A tangential nonsimplex tie has strictly smaller positive pair-interface Mehler energy than the simplex. Zero-price candidates with the three exact reference score lines require all three mismatch types on every reference mirror. The full outward orbit has an almost-everywhere finite equilibrium limit. Fractional phases would force superquadratic planar interface growth. In the compact-discrepancy branch a nonsimplex right contact needs a uniformly positive cumulative spectator violation in a bounded window. Even a strict single-ray spectral gap and the three exact line identities permit source oscillations without the defect's own winner equation. A compact discrepancy cannot have consecutive circular slices almost everywhere. A nonsimplex right contact with exact lines must keep a positive angular L1 distance from the consecutive-arc class on a positive measure of radii in a fixed annulus. A finite simplex cylinder implies full stationary rigidity. Spherically convex compact discrepancies are excluded in every active dimension. Planar nonsimplex actual maximizers with exact adjusted reference lines require uniformly nonconsecutive slices without a derivative or exterior hypothesis. Every nonsimplex exact-line planar maximizer has all three cells disconnected, with uniform component mass and both transfer orientations. With small pressures, any unbounded exact-line defect has thick recurrence on one ray. A clean thick annulus forces exact exterior agreement. Compact stationary defects with consecutive circular slices are excluded even without stability. An arbitrary nonsimplex actual maximizer has a nonzero holomorphic balanced shape witness. The same fixed shape has uniformly finitely many stationary correlations on compact bands and any nearby stationary shape must move by at least a power of the correlation displacement. A sufficiently accurate regular simplex core already forces global equality for an ordinary balanced stationary winner. Uniformly accurate obtuse exterior tripod scores already force an exact regular simplex exterior, with no exact initial lines. Two accurate binary tails suffice for global rigidity if the common cell is connected. Noncompact defects from an obtuse tripod need positive-volume unit balls arbitrarily far away. An isolated full-half-plane end with measurable one-crossing and essentially sublinear height straightens without an oscillation or slope hypothesis. Exact exterior discrete scale invariance forces finitely many rays, and a three-label exterior then has three or six centered sectors. An actual balanced maximizer with three exterior labels and one connected cell is simplicial in this branch. The six-sector exterior requires at least four strict-winner components per label and sixteen genuine junctions. It needs extra circular arcs and positive intermediate compensation for a strictly negative central-to-exterior rotation interaction. A tangential tie in that branch has positive fixed-shape curvature. In the three-cell case, co-maximizers cannot have a nontrivial zero-cost complementary cut in distinct active planes. At right contacts, a generic same-plane orientation of the simplex likewise makes every nontrivial balanced complementary cut strictly lose. Two finite straight segments starting at zero on a convex cell also force the simplex. In the plane, a nonsimplex maximizer's difference from a centered simplex cannot satisfy any finite directional product equation. Two-sided deviations or a steep slope are required in the reflected affine-tail regimes of the exact folded score comparison. If the three labels never occur on one centered circle, any noncollinear triple forces an exact circular wall and a disconnected radial satellite.
+- **GAP-PIS-NONSIMPLEX-TIED-MAXIMIZER** (mathematical; open): For every fixed k>=3 and 0<rho<1 at which the balanced regular simplex is globally optimal, exclude an ordinary balanced nonsimplex partition with the same Gaussian noise stability. In particular rule out this alternative at the endpoint of the initial global optimality interval. A strictly positive simplex interface Hessian only supplies a local exclusion and does not prove this global rigidity. The full-rank affine fan alternative is excluded at every positive correlation by stationary score rigidity. General non-affine and rank-deficient candidates remain in scope. Reflected three-cell tangential ties approached by simplex-optimal correlations must have strictly positive fixed-partition deficit curvature. The moving tangential competitors and the balanced pair patches satisfy FC1–FC3. Translated Gaussian energy and degree now force all three labels to be unbounded, so a connected actual maximizer has only a single trivalent junction and three proper pair rays. In particular, the compact theta cannot occur as the entire network of an actual maximizer. The discrete affine, isolated-end and compact exterior-potential tests exclude additional classes of actual maximizing contacts. They leave unclassified networks and nonlinear oscillatory ends open. Connected strict winners with a semialgebraic jump network have been classified. Connectivity and semialgebraicity are not known for arbitrary maximizing contacts. Central score transversality narrows possible degenerations of the network to collinear triple equalities or a two-label arc identically tied with its absent label. Every bounded isolated graph end is straight by shifted-contour Gaussian rate improvement. An affine-separated pair already forces connected strict winners above 2/3. A centered affine-separated finite-height graph is symmetric when one half-profile is monotone or the proper junction level has odd endpoint orders. An asymmetric graph must cross its reflection at least three times. Exclusive-fiber graphs with a convex height have been classified. Exclusive-fiber graphs with finite switch sets already have one separating line. A reflected maximizer with an eventually convex tail is simplicial. The smooth reflected tail phase controls the correlation derivative but need not yet be linear. Pointwise-distinct triples of maximizing assignments including a simplex cannot contain a nonsimplex competitor. A candidate in the transition range cannot have two convex cells, or have both an affine-separated pair and a convex cell. In the exclusive-fiber finite-height class, one algebraic outer arc or another exclusive label pair forces the simplex. A reflected nonsimplex eventually concave end requires slope above (1+sqrt(1+rho²))/rho. The local simplex value has an exact measurable quadratic expansion in the masses. A nonsimplex tie with unequal prices, or with zero prices and excessive mass curvature, forces coexistence at nearby unequal quotas if the simplex is unique immediately to the left. Joint covariance and quota perturbations can detect a tie with unequal pressures or covariance derivatives. A strict contracted fourth-moment discrepancy is necessary at a nonsimplex first contact. The local simplex branch has an exact second-order covariance–quota envelope with nonzero mixed coefficient. These supply measurable joint perturbation tests for first-order-matched candidates. Compact buffered regular subarcs cannot supply the full measurable response of a positive-curvature tangential tie. A nonsimplex affine-separated graph without reflection requires infinitely many crossings. Three straight isolated ends give an exterior simplex and enforce strict tilted degree-one loss for any compact discrepancy. Under connected strict winners, the jump graph has only the three classified finite topologies, with no assumption about the geometry at infinity. Connectedness and an asymptotic classification of curved ends remain open. Three bounded isolated ends reduce the candidate to a compact simplex discrepancy, which requires bounded receiving components of every label. Two strictly obtuse bounded isolated ends already force zero prices and exclude higher-order contact. The existence of these ends and compact-core exclusion remain open in general. Two strictly obtuse bounded isolated ends with a connected common winner force the simplex when the third backward interface is a single continuous graph. In exact three-end bounded wedge networks, positively spanning directions force a centered simplex exterior or reflection, excluding higher-order ties there. A compact discrepancy has no spectator bisector, and a uniquely exposed outermost discrepancy must be an interior four-arm cusp. General non-graph ends and compact discrepancies remain unresolved. The two obtuse full-half-plane ends suffice with a connected common winner. A common wedge at infinity or an exactly conical exterior yields simplex exterior without a third graph. Higher-order contact is excluded throughout exact-three bounded wedge geometry. General curved or disconnected tails, compact discrepancies and ordinary first contacts remain unresolved. Three sufficiently long central pair arms force a strict derivative advantage at a nonsimplex maximizer and cannot occur at a right-accumulating tie or a maximum of the strict advantage. Compact projection constraints alone permit ordinary balanced asymmetric annular discrepancies. Nonsimplex compact maximizing shapes have only finitely many stationary scaling-correlation pairs in their affine orbit. The simplex-weighted perimeter gives a strict right-contact test, whose required lower bound is false for arbitrary balanced partitions. General last-endpoint maximizers remain unclassified. Balanced off-center Y shapes can satisfy arbitrarily high finite-order stationary score jets at the vertex. A nonsimplex right contact has at most two sufficiently long central pair arms, with or without a common junction. An annulus of sufficient width crossed by all three winners then needs a genuine junction. Accumulating failure components force an ordinary nonsimplex tangential tie, but the scalar Hermite and covariance constraints alone allow such accumulation in a compact abstract family. For the exterior interface, the index bound gives almost stability, and compactness is equivalent to vanishing critical reciprocal-gradient mass in unit balls. Any failure thereof produces a critical maximal tie in a dilation-linked local limit. Nondegenerate extrema do not carry limiting critical mass. The limit equations alone allow infinitely many walls. Finite ends and the unrestricted theta instability remain open. Realizing every fixed exterior chart in one balanced partition still leaves the moving central chart independent under the limiting winner equations alone. A tangential nonsimplex tie has strictly smaller positive pair-interface Mehler energy than the simplex. Zero-price candidates with the three exact reference score lines require all three mismatch types on every reference mirror. The full outward orbit has an almost-everywhere finite equilibrium limit. Fractional phases would force superquadratic planar interface growth. In the compact-discrepancy branch a nonsimplex right contact needs a uniformly positive cumulative spectator violation in a bounded window. Even a strict single-ray spectral gap and the three exact line identities permit source oscillations without the defect's own winner equation. A compact discrepancy cannot have consecutive circular slices almost everywhere. A nonsimplex right contact with exact lines must keep a positive angular L1 distance from the consecutive-arc class on a positive measure of radii in a fixed annulus. A finite simplex cylinder implies full stationary rigidity. Spherically convex compact discrepancies are excluded in every active dimension. Planar nonsimplex actual maximizers with exact adjusted reference lines require uniformly nonconsecutive slices without a derivative or exterior hypothesis. Every nonsimplex exact-line planar maximizer has all three cells disconnected, with uniform component mass and both transfer orientations. With small pressures, any unbounded exact-line defect has thick recurrence on one ray. A clean thick annulus forces exact exterior agreement. Compact stationary defects with consecutive circular slices are excluded even without stability. An arbitrary nonsimplex actual maximizer has a nonzero holomorphic balanced shape witness. The same fixed shape has uniformly finitely many stationary correlations on compact bands and any nearby stationary shape must move by at least a power of the correlation displacement. A sufficiently accurate regular simplex core already forces global equality for an ordinary balanced stationary winner. Uniformly accurate obtuse exterior tripod scores already force an exact regular simplex exterior, with no exact initial lines. Two accurate binary tails suffice for global rigidity if the common cell is connected. Noncompact defects from an obtuse tripod need positive-volume unit balls arbitrarily far away. An isolated full-half-plane end with measurable one-crossing and essentially sublinear height straightens without an oscillation or slope hypothesis. Exact exterior discrete scale invariance forces finitely many rays, and a three-label exterior then has three or six centered sectors. An actual balanced maximizer with three exterior labels and one connected cell is simplicial in this branch. The six-sector exterior requires at least four strict-winner components per label and sixteen genuine junctions. It needs extra circular arcs and positive intermediate compensation for a strictly negative central-to-exterior rotation interaction. A tangential tie in that branch has positive fixed-shape curvature. In the three-cell case, co-maximizers cannot have a nontrivial zero-cost complementary cut in distinct active planes. At right contacts, a generic same-plane orientation of the simplex likewise makes every nontrivial balanced complementary cut strictly lose. Two finite straight segments starting at zero on a convex cell also force the simplex. In the plane, a nonsimplex maximizer's difference from a centered simplex cannot satisfy any finite directional product equation. Two-sided deviations or a steep slope are required in the reflected affine-tail regimes of the exact folded score comparison. If the three labels never occur on one centered circle, any noncollinear triple forces an exact circular wall and a disconnected radial satellite. The full discrete outward limit of every balanced three-cell maximizing partition is now ordinary and its scaled essential-interface distances converge to a closed null set. In the connected proper-tripod branch local C1 sheet convergence to a regular limit rules out coalescing layers. Arbitrary limiting-interface regularity, possible winding or curvature, and disconnected maximizing partitions remain unresolved.
 - **GAP-PIS-THREE-CELL-ENCLOSED-COMPONENT-INDEX** (mathematical; open): Determine whether an actual balanced planar three-cell global maximizer at 0<rho<1 can have a positive-area bounded component outside the closure of one strict winner set. The component may contain one or both other labels. The third-negative-direction argument excludes centered disks and some translated circles, with an exclusion also for thin annular trapping. Size, exterior-interaction and angular restrictions leave the unrestricted geometry open. The dormant-wall thin-layer test gives the same-pair norm bound and explicit necessary radius conditions for compact dormant walls. This does not resolve arbitrary pockets. Compact simplex discrepancies must have three spectator imbalances. A singleton outermost facet requires a collinear four-arm cusp with the stated leading ratio; multiple exposures remain possible. CTurn1–CTurn4 force a quantitative amount of backward travel on a compact three-arc theta network. Such networks with unrestricted turning and general enclosed components remain open. On compact theta networks the rotational cut form has an exact endpoint-flux compression. Whole-arm cuts at unequal vertex radii yield only the original rotation. Sufficiently many regular nodal cuts on a fixed geometry give instability near the local limit. At arbitrary correlation, theta networks with two exterior graphs must have thick middle folds, and theta networks confined between the junction abscissae must have thick folds on at least one arm. The general enclosed-component index argument is open. A finite-amplitude radial rotation excludes the class with two equal adjacent arcs on each Gaussian circle and both corresponding cells bounded, including arbitrarily winding profiles in that class. Coupling two translation directions on the three theta arms bounds an oriented cross-agreement derivative by the real cut margin. An explicit bound now counts mixed surrounded regions in any bounded disk and excludes individual shapes by area, perimeter and placement. This does not rule out all mixed pockets or pockets escaping to infinity. General bounded strict winners must instead supply a quantified contribution from interior challenger equality or a dormant outer-wall slope difference. A bounded component cannot contain a connected thick region meeting one of its own outward dilates. The exact outward interior-distance identity gives a separate pointwise inradius bound for regions outside the associated pure exterior phase. In the near-one regime, a quantitative comparison excludes bounded isolated groups separated by a fixed positive distance. The general all-correlation topology problem remains open. Bounded distant fills require exterior interaction near the contracted center under a tilted law. Positive-volume separated pockets in a fixed strip have summable reciprocal positions.
 - **GAP-PIS-NEAR-ONE-EXACT-OPTIMALITY** (mathematical; open): For every fixed k>=3 prove or refute existence of epsilon_k>0 such that all balanced Gaussian partitions in d>=k-1 have stability at most the regular simplex for 1-epsilon_k<rho<1, with equality rigidity. Quantitative multi-bubble stability must be paired with nonlocal errors relative to moving competitors; the fixed-partition perimeter limit and fixed-b<1 exterior estimates do not settle this statement. CT12 proves strict comparison away from higher junctions for any fixed cell count and a necessary relative junction-loss bound for unrestricted ties or improvers. CT14–CT18 also treat triple junctions with fourth-score separation at the same radius scale and bound the necessary inner loss linearly in d_R. For k=4, arbitrary exterior-only changes beyond order (1-rho)^(-1/6) are excluded. CT19–CT20 give exponential fourth-score localization for actual maximizers, reducing the tetrahedral sign to polynomial-strength coercivity on a growing ball. BC1–BC9 prove a relative comparison for arbitrary block choice with ordered labels inside each block, on balls of order e sqrt(log(1/e)) in physical space. In tetrahedral 2+2 splits reflected pairs also qualify. The unrestricted CT19 core obligation remains. BC10 extends the ordered and reflected classes to a fixed small physical ball with polynomial margins, and also controls ordinary binary and cyclic transfer graphs with at most one arrow entering or leaving each label. BC11 gives an exactly balanced obstruction to the convex componentwise fractional cut on that scale. The unrestricted ordinary core comparison remains open. BR1–BR8 pay every shared-destination interaction and leave a single shared-source residual. Ordinary ET7 covers a sufficiently small noise-scale ball without transfer restrictions. ET1 transfers Euclidean coercivity relative to exact cost, with an explicit radius-dependent error. WD1–WD3 give uniform winning-phase density and confine the bounded-region outgoing interaction to shrinking neighborhoods where three reference scores are close, up to a Gaussian relative tail error.
 - **GAP-PIS-NORMALIZED-DEFICIT-MONOTONICITY** (mathematical; falsified): The candidate universal law says rho -> (S_rho(T)-S_rho(A))/arccos(rho) is nondecreasing on (0,1) for every fixed balanced finite-Gaussian-perimeter k-cell partition A in d>=k-1. FALSIFIED already for k=3,d=2 by the three slabs D5: D9 gives c+beta3*acos(rho)+O(acos(rho)^2), above its limit c near one. This falsifies this precise candidate, not every normalized law or simplex optimality.
-- **GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY** (mathematical; open): For every d>=2, every0<rho<1 and every ordinary balanced Gaussian three-cell partition A, prove Qtilde_rho(1_A-1_T)<=2L_rho(A;T). This is global three-cell Gaussian simplex optimality. The independent same-label reserve proof SLV1-SLV8, adopted in DG21, gives0<rho<=61/100; stronger current scalar/feasibility bootstrap intervals are recorded in THREE_CELL_SHARP_VARIANCE_ABSORPTION.md and the registered endpoint results. The full all-positive-correlation target remains open. The original finite-amplitude comparison begins with the interval 0<rho<=221/500: DG17/FA1-FA7 certify a global finite-amplitude radial/angular comparison on[11/25,221/500], extending DG10 and DG4. Equal circular masses are settled at every positive correlation. The separate near-one result proves a qualitative interval adjacent to1, but no certified overlap closing the intermediate range is established. In the polar route the exact remaining comparison is R_rho<=D_rho+C_rho. DG5 excludes the scalar all-rho sufficient estimate at1/2. DG6-DG9 retain closure and exact arc interactions and prove restricted profile comparisons, but their sufficient all-profile criteria fail at explicit certified profiles. The complete all-positive-correlation target remains open. The adopted joint-angular theorem now proves the comparison whenever the squared circular-mass deviation is small on a fixed annulus, uniformly on any compact positive correlation interval, with arbitrary angular shapes and arbitrary inner and outer profiles. DG11 combines it with the direct lower and qualitative near-one intervals: any strict failure in any dimension has a planar global maximizer with a definite annular discrepancy in one fixed intermediate correlation range. Excluding those separated profiles remains open. DG12 adds an exact all-reflection cut condition preserving every circular mass. It proves a monotone sorting step for at most two pair types, and falsifies the universal type-constant step with all three types by an explicit balanced construction; it does not close the global inequality. DG13 shows that any nonsimplex actual maximizer must exhibit all three reflected pair types for some reflection. Combined with annular localization and a proved strong compactness argument, every strict failure has a planar maximizing representative detected by a finite fixed family of reflections with uniformly positive masses of all three types. These necessary witnesses and their positive scalar polarization defect are not yet excluded. DG14 proves that even a single ordinary balanced global partition cannot always be replaced nondecreasingly by consecutive arcs at fixed circular masses, for every fixed positive correlation and even uniformly interior mass profiles. It controls radial self-interactions and all measurable rotations, strengthening the earlier bilinear-pair obstruction. A classification restricted to actual global maximizers is not falsified. The current direct lower interval is qualitatively stronger than the explicit11/25 cutoff: ST1-ST6, adopted in DG15, prove comparison for all0<rho<rho_s+epsilon, where11/25<rho_s<1/2 is the first separated scalar obstruction above the certified range and epsilon>0. Strict angular loss of every nonzero scalar null profile and annular coercivity cross that obstruction directly. That qualitative argument alone supplies no numerical endpoint or overlap with the near-one interval. RMA1-RMA4 now isolate a uniformly finite adverse scalar radial space at every compact positive correlation interval, including above1/2. Polynomial angular moment losses give a stronger global upper bound. Some finite angular order dominates the complete radial quadratic space on each compact interval; ordertwo explicitly dominates the old positive direction in span{f,g} at99/100. This is directional domination, not the all-feasible-amplitude nonlinear inequality. FA1-FA7 now realize the nonlinear amplitude program on[11/25,221/500]: feasibility bounds the adverse one-mode amplitude below27/1000 and an annular angular penalty absorbs its positive scalar contribution plus the trial residual. This proves the all-partition direct cutoff221/500; the remaining all-correlation nonlinear comparison is still open. GAC1-GAC9 now retain the same first moment slices across radii via an exact global rank-one optimization. A sharp three-type half-mass loss is positive even when every independently optimized pair deficit vanishes, and remains positive under sufficiently small integrated mass errors. GAC10-GAC13 give a global finite-angular-order envelope with an explicit all-amplitude error uniform over all profiles on each compact correlation range. These results strengthen the global comparison but do not establish the missing scalar-versus-angular sign. The projected FA18-FA21 extension now certifies the explicit cutoff 8859/20000, with equality rigidity on the added slab. The remaining all-correlation problem is open. The all-amplitude GH comparison now proves the explicit cutoff 29/50 with equality rigidity on the added interval. FA9–FA10 now certify 0<rho<=447/1000 using projected residuals and radius-weighted angular errors. FA11 supplies a uniform planar score margin and an unevaluated right neighborhood. FA12 retains the first angular deficit in the separate scalar comparison through 53/100 and proves a uniform score margin with a positive unevaluated right neighborhood. The adjoining scalar slab through 107/200 is directed-certified, with the FA12 relative margin continuing beyond this explicit endpoint. TME1-TME11 now give the sharp all-mass first/second energy tradeoff, global two-mode matrix-field certificates and an extra nonnegative shared polynomial loss. A complete cube certificate makes the angular losses outweigh the positive scalar contribution at3/5 for every centered unit label direction and all|epsilon|<=1/40 of the explicit bounded radial profile. TME6 proves that exact sharing of first moments alone cannot fix DG39 on its equal-pair99/100 witness. The full finite-space/all-amplitude domination remains open. FA13 extends the relative score margin through the independent sharp scalar cutoff 29/50 and yields a positive unevaluated right neighborhood. The sharp quartic finite-amplitude extension reaches 3/5, with equality rigidity on the new interval. SV1–SV5 use the same-label sharp Taylor slack to improve the exact centered linear scalar norm. Full directed covers give 0<rho<=623/1000 and the retained angular reserve continues the result to an unevaluated right neighborhood. The reserved SV6–SV9 bootstrap gives a complete extension through 0.630, and the score margin continues to a positive unevaluated right neighborhood. The reserved two-stage tilted second-moment test now certifies 0<rho<=641/1000, with an unevaluated strict continuation. BC1–BC9 address the separate restricted near-one junction problem. The excess-purity comparison extends the unrestricted cutoff to 513/800. SV10–SV11 now give a directed reserved extension through 129/200 and the same right-neighborhood conclusion. Adaptive reserved tilted-mean stages with exact complementary compression now cover 0<rho<=81/125 and an unevaluated right neighborhood. The restricted two-block tetrahedral comparison does not settle the unrestricted near-one problem. The full-radius trial comparison certifies the unrestricted interval through 2611/4000. The projected-moment proofs certify 0<rho<=329/500 and an unevaluated strict right neighborhood. The proposed signed-axis and graded central higher covers had an invalid clipping-origin bound and fail corrected replay. The independent signed projected-moment method certifies the unrestricted interval through 2661/4000 and an unevaluated right neighborhood, using a different feasibility inequality from the earlier invalidated graded cover. The adjoining signed projected-moment cover raises the current explicit unrestricted cutoff to 167/250 and retains a strict right neighborhood. The signed shifted-clipping bootstrap certifies the unrestricted interval through 671/1000. The signed central-reserve cover extends the current unrestricted pure-correlation comparison through 84/125 and gives an unevaluated positive right neighborhood. The central shifted-clipping bootstrap certifies the unrestricted interval through 339/500. Near-equal circular profiles have incompatible preferred pair rotations in general. A quantitative circulation loss improves the independently optimized pair envelope, and comparison with the full radial gain remains open. The exact all-harmonic annular joint optimum is known for uniformly near-equal prescribed widths. A leading weighted phase projection gives strict quartic pair-envelope loss for every bounded globally balanced rank-two width direction. The finite-amplitude radial comparison remains open. The ordinary simplicial posterior lift strictly contracts the first-moment deficit and gives a conditional first-auxiliary-chaos comparison in a sharp moving metric. An unweighted full-noise monotonicity comparison for this lift would suffice for the three-cell theorem and remains open. The rotation-averaged range, balance and triangle relaxation has an exact circle certificate but is strictly larger than the true simplex value near one. The witness fails both positive semidefiniteness and four-point consistency. Finite label consistency has a convergent hierarchy, while exactness of a fixed stronger relaxation in the remaining range is open. The PSD mixed-radius identity proves the global simplex bound on the constant angular mean face, and vanishing same-radius overlap at 2π/3 is a sufficient condition for this face. Controlling the zeroth angular mode gain under stronger consistency remains open. The Mehler derivative excludes a positive independent-radius representation past π/2. Four-point constraints prune common-slope finite-shell tangents near one. Fixed finite label consistency levels do not characterize global consistency, even with PSD. The signed variable-slope finite-shell tangent class has a strict leading near-one comparison. A compact single facet admits a quantitative local PSD triangle comparison. Across three facets the PSD plus full level-four relaxation strictly beats the simplex near one. A level-five test excludes the unaveraged witness. Whether a higher fixed level gives the needed comparison remains open. Compatible local label laws force an ordinary balanced mixture within the constant-direction ribbon model. Label-indexed pair positivity recovers the signed compact-facet local comparison across all rays. Unanchored label-indexed pair positivity is equivalent to scalar PSD. Its bare relaxed objective strictly exceeds the simplex in the plane at every positive correlation. A bounded thin tubular support gives a strict comparison even at the junction. Compatible four-point or separate five-point laws control the full variable-direction compact noise-scale ribbon model via a positive Mehler triple lift. Every fixed coherent level still has an anchored nonrepresentation example. Finite Brownian posterior histories have a strict supermartingale gap, whereas a geometric accumulating history identifies the endpoint. Exact equality rigidity makes even one nondecreasing posterior lift at an actual maximizer sufficient. For every rho>(sqrt(7)-1)/3 a balanced polygonal partition has strict full-noise loss near the identity lift. The perimeter strictly decreases for fixed nonsimplicial input, giving near-one improvement at each fixed scale. Small-scale score regret contraction and simplex-unique-band comparison are dimension independent.
-- **GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL** (mathematical; open): Prove global Gaussian simplex optimality and equality rigidity for balanced measurable three-cell partitions in every d>=2 at every 0<rho<1, then obtain the balanced low-influence three-candidate plurality corollary. The explicit lower interval reaches 339/500, and the exact near-one result gives a qualitative interval adjacent to one. Closing the remaining intermediate range requires excluding a nonsimplex maximizer tied at a transition correlation. The unrestricted optimal value equals the supremum over balanced conical partitions across finite dimensions. Every adjacent conical plateau has the simplex value. Plateaus in arbitrarily large dimensions would force the unrestricted simplex value. This remains open at general correlations. Axial conical optimizers are excluded and the radial spectator class has an exact asymptotic value loss. Neither result gives a plateau for unrestricted conical values. Near-maximizers are compact modulo embeddings in arbitrary ambient dimensions. Unrestricted conical optima have the same first-order loss as radial spectator optima. Any sequence approaching a nonsimplex planar maximizer pays its strictly positive radial dilation coefficient at order 1/n, without assumptions on angular slice masses. This yields the asymptotic rate for a suboptimal simplex. The dimension-independent global comparison remains open. Measurable local growth is uniform over all ambient dimensions on compact interior bands. Combined with first-order conical comparison it gives the exact scaled delay of a possible conical transition behind a planar one. A planar nonsimplex tie is still possible under these restrictions. The ordinary centroid condition together with every sharp two-time posterior perimeter inequality still permits an incompatible adaptive rule beating simplex agreement. A valid argument must retain the common endpoint restriction or use actual score geometry. The triangle-only agreement relaxation is false as a global proof route. The fractional obstruction is outside the class of ordinary partitions. Even imposing PSD and every four-point three-label convex-hull test leaves a strict relaxed objective gap above the simplex near one. The three-ribbon witness is fractional and fails finite label consistency at level five before rotation averaging. Bare unanchored label-pair positivity strictly overestimates the simplex at every positive correlation. This is a relaxation obstruction even in the plane, not a new ordinary correlation interval. The posterior lift can tie an actual maximizer at one nontrivial scale only when the input is a simplex. Establishing such a step at general correlations requires new global control on actual maximizers. Nontrivial balanced complementary patches of actual co-maximizers in distinct planes are strictly suboptimal. At a right contact, generic appropriately labeled simplex orientations give the same strictness for cuts in the common plane. These restrictions concern recombination and leave the existence of nonsimplex ties open. Stationary winner tails cannot have persistent fixed-period oscillations; their score derivatives are logarithmically integrable in fixed strips. A distant pocket requires exterior interaction near its contracted center. If no centered circle contains all three strict winners, a noncollinear triple forces an exact circular wall and a radial moat, and collinear cusps match the circle to low order. Reflected affine wedges are strictly optimized at the simplex, and a reflected maximizing graph with an affine asymptote of slope at most one is simplicial.
+- **GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY** (mathematical; open): For every d>=2, every0<rho<1 and every ordinary balanced Gaussian three-cell partition A, prove Qtilde_rho(1_A-1_T)<=2L_rho(A;T). This is global three-cell Gaussian simplex optimality. The independent same-label reserve proof SLV1-SLV8, adopted in DG21, gives0<rho<=61/100; stronger current scalar/feasibility bootstrap intervals are recorded in THREE_CELL_SHARP_VARIANCE_ABSORPTION.md and the registered endpoint results. The full all-positive-correlation target remains open. The original finite-amplitude comparison begins with the interval 0<rho<=221/500: DG17/FA1-FA7 certify a global finite-amplitude radial/angular comparison on[11/25,221/500], extending DG10 and DG4. Equal circular masses are settled at every positive correlation. The separate near-one result proves a qualitative interval adjacent to1, but no certified overlap closing the intermediate range is established. In the polar route the exact remaining comparison is R_rho<=D_rho+C_rho. DG5 excludes the scalar all-rho sufficient estimate at1/2. DG6-DG9 retain closure and exact arc interactions and prove restricted profile comparisons, but their sufficient all-profile criteria fail at explicit certified profiles. The complete all-positive-correlation target remains open. The adopted joint-angular theorem now proves the comparison whenever the squared circular-mass deviation is small on a fixed annulus, uniformly on any compact positive correlation interval, with arbitrary angular shapes and arbitrary inner and outer profiles. DG11 combines it with the direct lower and qualitative near-one intervals: any strict failure in any dimension has a planar global maximizer with a definite annular discrepancy in one fixed intermediate correlation range. Excluding those separated profiles remains open. DG12 adds an exact all-reflection cut condition preserving every circular mass. It proves a monotone sorting step for at most two pair types, and falsifies the universal type-constant step with all three types by an explicit balanced construction; it does not close the global inequality. DG13 shows that any nonsimplex actual maximizer must exhibit all three reflected pair types for some reflection. Combined with annular localization and a proved strong compactness argument, every strict failure has a planar maximizing representative detected by a finite fixed family of reflections with uniformly positive masses of all three types. These necessary witnesses and their positive scalar polarization defect are not yet excluded. DG14 proves that even a single ordinary balanced global partition cannot always be replaced nondecreasingly by consecutive arcs at fixed circular masses, for every fixed positive correlation and even uniformly interior mass profiles. It controls radial self-interactions and all measurable rotations, strengthening the earlier bilinear-pair obstruction. A classification restricted to actual global maximizers is not falsified. The current direct lower interval is qualitatively stronger than the explicit11/25 cutoff: ST1-ST6, adopted in DG15, prove comparison for all0<rho<rho_s+epsilon, where11/25<rho_s<1/2 is the first separated scalar obstruction above the certified range and epsilon>0. Strict angular loss of every nonzero scalar null profile and annular coercivity cross that obstruction directly. That qualitative argument alone supplies no numerical endpoint or overlap with the near-one interval. RMA1-RMA4 now isolate a uniformly finite adverse scalar radial space at every compact positive correlation interval, including above1/2. Polynomial angular moment losses give a stronger global upper bound. Some finite angular order dominates the complete radial quadratic space on each compact interval; ordertwo explicitly dominates the old positive direction in span{f,g} at99/100. This is directional domination, not the all-feasible-amplitude nonlinear inequality. FA1-FA7 now realize the nonlinear amplitude program on[11/25,221/500]: feasibility bounds the adverse one-mode amplitude below27/1000 and an annular angular penalty absorbs its positive scalar contribution plus the trial residual. This proves the all-partition direct cutoff221/500; the remaining all-correlation nonlinear comparison is still open. GAC1-GAC9 now retain the same first moment slices across radii via an exact global rank-one optimization. A sharp three-type half-mass loss is positive even when every independently optimized pair deficit vanishes, and remains positive under sufficiently small integrated mass errors. GAC10-GAC13 give a global finite-angular-order envelope with an explicit all-amplitude error uniform over all profiles on each compact correlation range. These results strengthen the global comparison but do not establish the missing scalar-versus-angular sign. The projected FA18-FA21 extension now certifies the explicit cutoff 8859/20000, with equality rigidity on the added slab. The remaining all-correlation problem is open. The all-amplitude GH comparison now proves the explicit cutoff 29/50 with equality rigidity on the added interval. FA9–FA10 now certify 0<rho<=447/1000 using projected residuals and radius-weighted angular errors. FA11 supplies a uniform planar score margin and an unevaluated right neighborhood. FA12 retains the first angular deficit in the separate scalar comparison through 53/100 and proves a uniform score margin with a positive unevaluated right neighborhood. The adjoining scalar slab through 107/200 is directed-certified, with the FA12 relative margin continuing beyond this explicit endpoint. TME1-TME11 now give the sharp all-mass first/second energy tradeoff, global two-mode matrix-field certificates and an extra nonnegative shared polynomial loss. A complete cube certificate makes the angular losses outweigh the positive scalar contribution at3/5 for every centered unit label direction and all|epsilon|<=1/40 of the explicit bounded radial profile. TME6 proves that exact sharing of first moments alone cannot fix DG39 on its equal-pair99/100 witness. The full finite-space/all-amplitude domination remains open. FA13 extends the relative score margin through the independent sharp scalar cutoff 29/50 and yields a positive unevaluated right neighborhood. The sharp quartic finite-amplitude extension reaches 3/5, with equality rigidity on the new interval. SV1–SV5 use the same-label sharp Taylor slack to improve the exact centered linear scalar norm. Full directed covers give 0<rho<=623/1000 and the retained angular reserve continues the result to an unevaluated right neighborhood. The reserved SV6–SV9 bootstrap gives a complete extension through 0.630, and the score margin continues to a positive unevaluated right neighborhood. The reserved two-stage tilted second-moment test now certifies 0<rho<=641/1000, with an unevaluated strict continuation. BC1–BC9 address the separate restricted near-one junction problem. The excess-purity comparison extends the unrestricted cutoff to 513/800. SV10–SV11 now give a directed reserved extension through 129/200 and the same right-neighborhood conclusion. Adaptive reserved tilted-mean stages with exact complementary compression now cover 0<rho<=81/125 and an unevaluated right neighborhood. The restricted two-block tetrahedral comparison does not settle the unrestricted near-one problem. The full-radius trial comparison certifies the unrestricted interval through 2611/4000. The projected-moment proofs certify 0<rho<=329/500 and an unevaluated strict right neighborhood. The proposed signed-axis and graded central higher covers had an invalid clipping-origin bound and fail corrected replay. The independent signed projected-moment method certifies the unrestricted interval through 2661/4000 and an unevaluated right neighborhood, using a different feasibility inequality from the earlier invalidated graded cover. The adjoining signed projected-moment cover raises the current explicit unrestricted cutoff to 167/250 and retains a strict right neighborhood. The signed shifted-clipping bootstrap certifies the unrestricted interval through 671/1000. The signed central-reserve cover extends the current unrestricted pure-correlation comparison through 84/125 and gives an unevaluated positive right neighborhood. The central shifted-clipping bootstrap certifies the unrestricted interval through 339/500. The conditional central-shift bootstrap extends the explicit cutoff to 69/100. Near-equal circular profiles have incompatible preferred pair rotations in general. A quantitative circulation loss improves the independently optimized pair envelope, and comparison with the full radial gain remains open. The exact all-harmonic annular joint optimum is known for uniformly near-equal prescribed widths. A leading weighted phase projection gives strict quartic pair-envelope loss for every bounded globally balanced rank-two width direction. The finite-amplitude radial comparison remains open. The ordinary simplicial posterior lift strictly contracts the first-moment deficit and gives a conditional first-auxiliary-chaos comparison in a sharp moving metric. An unweighted full-noise monotonicity comparison for this lift would suffice for the three-cell theorem and remains open. The rotation-averaged range, balance and triangle relaxation has an exact circle certificate but is strictly larger than the true simplex value near one. The witness fails both positive semidefiniteness and four-point consistency. Finite label consistency has a convergent hierarchy, while exactness of a fixed stronger relaxation in the remaining range is open. The PSD mixed-radius identity proves the global simplex bound on the constant angular mean face, and vanishing same-radius overlap at 2π/3 is a sufficient condition for this face. Controlling the zeroth angular mode gain under stronger consistency remains open. The Mehler derivative excludes a positive independent-radius representation past π/2. Four-point constraints prune common-slope finite-shell tangents near one. Fixed finite label consistency levels do not characterize global consistency, even with PSD. The signed variable-slope finite-shell tangent class has a strict leading near-one comparison. A compact single facet admits a quantitative local PSD triangle comparison. Across three facets the PSD plus full level-four relaxation strictly beats the simplex near one. A level-five test excludes the unaveraged witness. Whether a higher fixed level gives the needed comparison remains open. Compatible local label laws force an ordinary balanced mixture within the constant-direction ribbon model. Label-indexed pair positivity recovers the signed compact-facet local comparison across all rays. Unanchored label-indexed pair positivity is equivalent to scalar PSD. Its bare relaxed objective strictly exceeds the simplex in the plane at every positive correlation. A bounded thin tubular support gives a strict comparison even at the junction. Compatible four-point or separate five-point laws control the full variable-direction compact noise-scale ribbon model via a positive Mehler triple lift. Every fixed coherent level still has an anchored nonrepresentation example. Finite Brownian posterior histories have a strict supermartingale gap, whereas a geometric accumulating history identifies the endpoint. Exact equality rigidity makes even one nondecreasing posterior lift at an actual maximizer sufficient. For every rho>(sqrt(7)-1)/3 a balanced polygonal partition has strict full-noise loss near the identity lift. The perimeter strictly decreases for fixed nonsimplicial input, giving near-one improvement at each fixed scale. Small-scale score regret contraction and simplex-unique-band comparison are dimension independent.
+- **GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL** (mathematical; open): Prove global Gaussian simplex optimality and equality rigidity for balanced measurable three-cell partitions in every d>=2 at every 0<rho<1, then obtain the balanced low-influence three-candidate plurality corollary. The explicit lower interval reaches 69/100, and the exact near-one result gives a qualitative interval adjacent to one. Closing the remaining intermediate range requires excluding a nonsimplex maximizer tied at a transition correlation. The unrestricted optimal value equals the supremum over balanced conical partitions across finite dimensions. Every adjacent conical plateau has the simplex value. Plateaus in arbitrarily large dimensions would force the unrestricted simplex value. This remains open at general correlations. Axial conical optimizers are excluded and the radial spectator class has an exact asymptotic value loss. Neither result gives a plateau for unrestricted conical values. Near-maximizers are compact modulo embeddings in arbitrary ambient dimensions. Unrestricted conical optima have the same first-order loss as radial spectator optima. Any sequence approaching a nonsimplex planar maximizer pays its strictly positive radial dilation coefficient at order 1/n, without assumptions on angular slice masses. This yields the asymptotic rate for a suboptimal simplex. The dimension-independent global comparison remains open. Measurable local growth is uniform over all ambient dimensions on compact interior bands. Combined with first-order conical comparison it gives the exact scaled delay of a possible conical transition behind a planar one. A planar nonsimplex tie is still possible under these restrictions. The ordinary centroid condition together with every sharp two-time posterior perimeter inequality still permits an incompatible adaptive rule beating simplex agreement. A valid argument must retain the common endpoint restriction or use actual score geometry. The triangle-only agreement relaxation is false as a global proof route. The fractional obstruction is outside the class of ordinary partitions. Even imposing PSD and every four-point three-label convex-hull test leaves a strict relaxed objective gap above the simplex near one. The three-ribbon witness is fractional and fails finite label consistency at level five before rotation averaging. Bare unanchored label-pair positivity strictly overestimates the simplex at every positive correlation. This is a relaxation obstruction even in the plane, not a new ordinary correlation interval. The posterior lift can tie an actual maximizer at one nontrivial scale only when the input is a simplex. Establishing such a step at general correlations requires new global control on actual maximizers. Nontrivial balanced complementary patches of actual co-maximizers in distinct planes are strictly suboptimal. At a right contact, generic appropriately labeled simplex orientations give the same strictness for cuts in the common plane. These restrictions concern recombination and leave the existence of nonsimplex ties open. Stationary winner tails cannot have persistent fixed-period oscillations; their score derivatives are logarithmically integrable in fixed strips. A distant pocket requires exterior interaction near its contracted center. If no centered circle contains all three strict winners, a noncollinear triple forces an exact circular wall and a radial moat, and collinear cusps match the circle to low order. Reflected affine wedges are strictly optimized at the simplex, and a reflected maximizing graph with an affine asymptote of slope at most one is simplicial. Global maximizers have no bounded whole labels by translation degree. Connected strict winners therefore give one proper tripod. The unrestricted regularity and rigidity of its ends and the possibility of disconnected winners remain open. The full discrete outward limit of every balanced three-cell maximizing partition is now ordinary and its scaled essential-interface distances converge to a closed null set. In the connected proper-tripod branch local C1 sheet convergence to a regular limit rules out coalescing layers. Arbitrary limiting-interface regularity, possible winding or curvature, and disconnected maximizing partitions remain unresolved.
 - **GAP-PIS-EUCLIDEAN-THREE-LABEL-JUNCTION-RIGIDITY** (mathematical; proved / discharged): Every planar compact-perturbation minimizer of the unit Euclidean Gaussian convolution cut with three nonempty phases is a regular tripod up to an isometry, labels and null sets. The affine asymptotes and exponential tails reduce it to strict finite-area comparison.
 - **GAP-PIS-POSITIVE-RADIAL-SCALAR-ALL-CORRELATION** (mathematical; falsified): The assertion that <f,Kplus_rho f> <=2 integral Jplus_rho*f^2 dnu for every 0<rho<1 and every bounded mean-zero f in L2(exp(-t)dt) is false. The explicit f=exp(-t)+2exp(-16t)-21/34 at rho=1/2 has quotient>2.07. Additive centering cannot change its quadratic form. This falsifies an optional sufficient method beyond its source range, not any Gaussian partition inequality or Heilman Theorem A.1.
 - **GAP-PIS-EXPLICIT-GAMMA-CRITERION-ALL-CORRELATION** (mathematical; falsified): The assertion that the right side of DG29, with the explicit Gamma of DG26, is nonpositive for every balanced circular mass profile and every 0<rho<1 is false. At rho=3/5, profiles p(sqrt(2t))=1/3+epsilon*(1,-1,0)*(exp(-t)+2exp(-16t)-21/34) are feasible and balanced for small epsilon, and the right side divided by 2epsilon^2 tends to a number in [0.0038888594281296417,0.0043384122595988344]. This does not refute the valid upper bound DG29 or simplex optimality.
@@ -21392,6 +22442,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written construction with an internal replay of both retained rational inverse witnesses and a cube-zero polarization check.
 
+### JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR-RESIDUAL
+
+[Common partial degree twenty-four leaves only (16,24)](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_FOUR_PASSPORTS.md)
+
+**Exact scope:** A characteristic-zero noninvertible planar Keller pair of common partial degree at most twenty-four reduces by target powers to (16,24). A norm with second Jacobian identity excludes the (18,24) profile. The same residual profile holds for characteristic-zero first-Weyl-algebra scalar-commutator pairs with both differential orders at most twenty-four.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal audit of the scopes and imported statements.
+
+### JAC-PLANE-EIGHT-TWENTY-EIGHT-LEADING-PASSPORTS
+
+[The degree-28 leading factor in (16,24) forces five marked covers](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_FOUR_PASSPORTS.md)
+
+**Exact scope:** For a characteristic-zero noninvertible planar Keller pair with partial degrees (16,24) and common leading factor of degree 28, the primitive corner is (8,28) and its scalar edge is forced at slope 3/8 after the fractional root shift. The leading polynomials yield the degree-21 passport (2^10 1,3^7,17 1^4). Over C there are exactly five leading classes up to rescaling, with 35 total in the monic A(0)=1 gauge and variable nonzero bracket. The identical top system occurs in the two stipulated GGHV Laurent polygons.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal audit of the scopes and imported statements.
+
+### JAC-PLANE-EIGHT-TWENTY-EIGHT-LAURENT-BANDS-EXCLUDED
+
+[Both degree-108 Laurent polygon systems have exact exclusions](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_FOUR_PASSPORTS.md)
+
+**Exact scope:** Both exact Newton polygon pairs of GGHV Proposition 4.3, retaining their nonzero vertices, are impossible with bracket x^2 over algebraically closed characteristic-zero fields. The five-class passport proves exhaustiveness of the leading solution field, the archived Case 1 checkpoint regenerates from the exact bands, and the characteristic-zero lower certificates replay. This concerns the two stipulated polygon systems.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact replay of the archived certificate and checkpoint regeneration with supplemental checks.
+
+### JAC-PLANE-SIX-MIXED-LEADING-FACTOR-RESIDUE-PASSPORT
+
+[The gcd-six mixed leading factors have a three-point residue passport](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_FOUR_PASSPORTS.md)
+
+**Exact scope:** For each fixed count r,s of multiplicity-fifteen and multiplicity-three roots of a multi-root common leading factor of a noninvertible characteristic-zero planar Keller pair with nondividing partial degrees of gcd six, put D=(5r+s)/2. The axial residue map has degree 3r and partitions (2^(D-r-s)1^s,3^r,(D-1)1^(3r-D+1)). Hence s<=r+2, and only finitely many affine leading-factor classes occur over C for these counts. At degree 24 the only possible class is x^15(x^3+1)^3.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal audit of the scopes and imported statements.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -21554,7 +22660,6 @@ Tracked obligations from the catalogue:
 | JAC-FIXED-COORDINATE-ENGEL-AMALGAMATION | claim | proved / partial | Two homogeneous cubic maps sharing a fixed u coordinate glue with Jacobian power p zero whenever each has power p zero. An exact index from either block survives. If both original maps are polynomial automorphisms, the glued map is one too and its inverse degree is the maximum of their inverse degrees. | [jacobian/subtree-shuffling/SUCCESSIVE_RESTART_UNIVERSALITY.md](jacobian/subtree-shuffling/SUCCESSIVE_RESTART_UNIVERSALITY.md): FixedCoordinateAmalgamation, block powers1-2 |
 | JAC-ODD-SHEAR-UNIFORM-POLYNOMIAL-LIFT | claim | proved / partial | For every odd m>=3, C1=1+cΛ^p w^m,C2=w+dΛ^p C1^m,c=m(m-i)/(m²-1),d=(1-c)^-m, and finite sums in equation1 give F_m polynomial overQ(i) with det-1. The m3 primaryA12 model is verified exactly including full expandedJacobian. | [jacobian/monodromy-theory/UNIFORM_ALTERNATING_SHEAR_KELLER_MAPS.md](jacobian/monodromy-theory/UNIFORM_ALTERNATING_SHEAR_KELLER_MAPS.md): Sections1-3: uniform formula and polynomial lift proof |
 | EXT-JC2-DEGREE-100 | claim | proved / partial | Every complex polynomial plane Keller map (P,Q) with max(deg P, deg Q) <= 100 has a two-sided polynomial inverse. | [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Four-variable Hessian conjecture and planar degree bounds, Conditional corollary and cotangent-doubling converse |
-| JC2-DEGREE-124 | claim | conditional / partial | Every complex polynomial plane Keller map of maximum component degree at most 124 has a two-sided polynomial inverse. | [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Four-variable Hessian conjecture and planar degree bounds, degree 124 and degree 125 transfers in the Proposition 4.3 paragraph |
 | JAC-STRUCTURE | claim | proved / partial | For char!=2,h degreeN>=3,hprime(0)!=0, h(S)+BS^2-C has geometric/arithmetic group S_N. Allowed profiles are stably atomic; Pi=0 fibres are explicit. When group order is invertible, no marked equivariant map affine-linear in moving variables realizes the natural N-point set. | [jacobian/universal-keller-structure/PROOF.md](jacobian/universal-keller-structure/PROOF.md): Main statement and complete proof |
 | JAC-CANONICAL-FILTER | claim | proved / partial | For rankN>=2 finite etale algebra A over the stated Z[1/(2N)!] base, invariant filtering gives a canonical marked determinant-one polynomial self-map of V_A=A^3+O^3, full fibre SpecA, dimension3N+3 and generic degree3^(N+1). It is non-atomic and all subgroup-fixed restrictions are explicit. | [jacobian/universal-keller-canonical-filter/PROOF.md](jacobian/universal-keller-canonical-filter/PROOF.md): Main statement and complete proof |
 | JAC-CANONICAL-FILTER-S1 | claim | proved / partial | In the exact setting/notation of JAC-CANONICAL-FILTER, the named sub-result states:  Over R0=Z[1/6] put  t=1+xy, q=t^2*z+y^2*(1+3t),     K(x,y,z)=(t*q, -(y+3x*q)/2, x*(5-3t)-x^3*z).           (1.1)  This is the determinant-one normalization of the retained F1/UAM1 cubic. Its coordinate degrees are7,6,4 and its generic degree is3. Direct polynomial differentiation gives det(DK)=1. The original seed is published and independently formally verified; these facts do not formally verify the new receiver below.  The exact complete SCHEME fibres used here are  K^-1(mu)=empty,       mu=(1/3,-1,2/3),     K^-1(0)={0},     K^-1(rho)={p0,p1,p2}, rho=(-1/4,0,0),                 (1.2)  where | [jacobian/universal-keller-canonical-filter/PROOF.md](jacobian/universal-keller-canonical-filter/PROOF.md): Section 1. A three-dimensional seed with empty, singleton and split triple fibres |
@@ -21617,7 +22722,6 @@ Tracked obligations from the catalogue:
 | JAC-INDEX4-ALL-CUBIC-HELPER-FAMILIES | claim | proved / partial | All ordinary cubic helpers withgammaY=-108u²w² areY0+the18-dimensionaltriplekernel; thosewithgammaY=-108uw³ areY1+thatkernel. No helper variation is omitted. | [jacobian/subtree-shuffling/THIRD_COVECTOR_CUBIC_IMAGE_AND_RESTART_OBSTRUCTIONS.md](jacobian/subtree-shuffling/THIRD_COVECTOR_CUBIC_IMAGE_AND_RESTART_OBSTRUCTIONS.md): Complete ordinary cubic image and the two explicit helpers |
 | JAC-SUCCESSIVE-RESTART-REALIZES-EVERY-GRADE | claim | proved / partial | If universal U_N is nonzero in the cubic Engel-p quotient, the truncated finite graded quotient embeds as an independent branch sharing fixed u, in N successive parallel rounds over any scaffold of inverse degreeD*. The resulting degree is max(D*,2N+1), the old scaffold is unchanged and its exact nilpotency index survives. | [jacobian/subtree-shuffling/SUCCESSIVE_RESTART_UNIVERSALITY.md](jacobian/subtree-shuffling/SUCCESSIVE_RESTART_UNIVERSALITY.md): RestartRealizesEveryGrade; graded coordinates3-5 |
 | JAC-ODD-SHEAR-AMBIENT-ALTERNATING-AND-CONSTANTS | claim | proved / partial | N=m(m+1),poles(m²,m),N/2 distinct individual3cycle branches. Critical parameterization is birational by its uniquezero/coprime valuations. Disc(X^m(P-T)) has constant class(-1)^((m-1)/2)m. GeometricA_N; overQ(i), arithmeticA_N iff m square, elseS_N with exact constantsQ(i,√m). | [jacobian/monodromy-theory/UNIFORM_ALTERNATING_SHEAR_KELLER_MAPS.md](jacobian/monodromy-theory/UNIFORM_ALTERNATING_SHEAR_KELLER_MAPS.md): Sections4-6: critical-curve birationality and equations12-13 |
-| EXT-JC2-DEGREE-107 | claim | conditional / partial | Every complex polynomial plane Keller map whose maximum component degree is at most 107 has a two-sided polynomial inverse. | [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Four-variable Hessian conjecture and planar degree bounds, paragraph beginning The transfer takes any planar component-degree bound |
 | JAC-CANONICAL-FACTOR-LENGTH | claim | proved / partial | The rankN invariant-filter receiver has exactly N+1 geometric nonautomorphism factors maximally, even after identity stabilization; two canonical factors of degrees3 and3^N descend over every permitted base. Its canonical volume lift uses one extra determinant-dual line, rank3N+4, without changing generic or coordinate degree. | [jacobian/universal-keller-canonical-filter/PROOF.md](jacobian/universal-keller-canonical-filter/PROOF.md): Section5 equations(5.1)-(5.3) and exact maximum factor-length proof |
 | JAC-INTERMEDIATE | claim | proved / partial | An embedded curve cancels a plane Keller postfactor. Every signal-retaining native factor is trivial on its target side; a proper stabilized factor must pass through the specified constrained non-plane generic surface, without native-degree/Laurent-r bounds. | [jacobian/universal-keller-intermediate-surfaces/PROOF.md](jacobian/universal-keller-intermediate-surfaces/PROOF.md): Main statement and complete proof |
 | JAC-INTERMEDIATE-S1 | claim | proved / partial | In the exact setting/notation of JAC-INTERMEDIATE, the named sub-result states:  The published inputs are HC4MYGL0, Gwozdziewicz's [Injectivity on one line](https://arxiv.org/html/alg-geom/9305008v1), Theorem1.1, and Abhyankar--Moh rectification of a polynomially embedded affine line, explicitly invoked in that source. They were already imported in the HC(4) research. We reproduce their elementary consequence, not a proof of these classical theorems.  **Plane cancellation lemma.** Let E:A2->A2 be Keller. If a polynomial curve gamma:A1->A2 makes E composed gamma a CLOSED EMBEDDING, then E is an automorphism. | [jacobian/universal-keller-intermediate-surfaces/PROOF.md](jacobian/universal-keller-intermediate-surfaces/PROOF.md): Section 1. UARELPLANE1: an embedded curve cancels a plane Keller postfactor |
@@ -21638,7 +22742,6 @@ Tracked obligations from the catalogue:
 | JAC-INDEX17-EXPLICIT-COMPRESSED-RESTART-TOWERS | claim | proved / partial | Over every characteristic-zero field and fixed-u cubic scaffold with (JH_*)^p=0, p>=17, for each M>=0 an M-round tower adds 17M coordinates and has inverse degree max(D_*,2M+1). An exact index-p scaffold retains exact index p. | [jacobian/subtree-shuffling/INDEX_SEVENTEEN_RESTART_TOWERS.md](jacobian/subtree-shuffling/INDEX_SEVENTEEN_RESTART_TOWERS.md): Compressed tower construction |
 | JAC-INDEX4-RESET-ARCHITECTURE-DEGREE-CEILING | claim | proved / partial | For a fixed original automorphism withD=degG,B=degG_w>=1,E=degV(G)>=2, the first block has inverse degree max(D,B+E+2); after at least two blocks the degree equalsmax(D,B+E+2,B+6), independent of further iteration. | [jacobian/subtree-shuffling/REPEATABLE_INDEX_FOUR_BLOCK_AND_INVERSE_RESET.md](jacobian/subtree-shuffling/REPEATABLE_INDEX_FOUR_BLOCK_AND_INVERSE_RESET.md): Exact inverse reset and a uniform degree ceiling, R9 |
 | JAC-ALTERNATING-COSET-INERTIA-CRITERION | claim | proved / partial | For n=2b>=8, a faithful transitive A_n/H action with the prescribed finite DT inertia passes the fixed-sheet test iff H contains a DT. Then H normally generatesA_n. Natural degree-n actions all pass and finite DT cycles normally generateA_n. This is a necessary group criterion, not polynomial realization. | see incoming proof routes |
-| EXT-JC2-DEGREE-104 | claim | proved / partial | Every complex polynomial plane Keller map (P,Q) with max(deg P, deg Q) <= 104 has a two-sided polynomial inverse. | [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Four-variable Hessian conjecture and planar degree bounds, paragraph beginning The transfer takes any planar component-degree bound |
 | JAC-PF155 | claim | proved / partial | For the fixed v2 parent every degree<=5 constant-nonzero-Hessian graph has zero quintic trace and one of two quartic/cubic classes over Q(sqrt34); fields not containing sqrt34 admit none. Two complex residual classes await the subsequent proof. | [jacobian/affine-complements/QUINTIC_GRAPH_COVERAGE_AND_TWO_CONJUGATE_TRACE_CLASSES.md](jacobian/affine-complements/QUINTIC_GRAPH_COVERAGE_AND_TWO_CONJUGATE_TRACE_CLASSES.md): Main statement and complete proof |
 | JAC-PF155-S2 | claim | proved / partial | In the exact setting/notation of JAC-PF155, the named sub-result states:  The retained field-valued HC4MYG5J theorem gives EVERY candidate trace as  T=kappa y^5+A y^4+D y^3p+h y^3+i y^2p+e yp^2+f p^3             +rho y^2q+T_le2.                                      (2)  This keeps all 18 surviving trace parameters. Write  a=[pq]T_le2, b=[yq]T_le2, c=[q^2]T_le2,     W=2a+3, Rho=20rho+123, V=16rho-2D+89,     P=8rho^2+99rho+279, Q=160rho^2+1968rho+6021.  The forced first normal coefficient is S=(F_plane(T)-Cdet)/64. Here Cdet is the desired constant; it is distinct from the parameter c. The degree-six and degree-five plane faces give  V^2+2kappa*Rho=0,                                             (3)     32Va+40a*kappa-8Ve-12Vrho-39V+60kappa+Q=0,                     (4)     c(4V+5kappa)=0,  fV=0,                                      (5)     2Vi-(16rho+99)A-(16V+20kappa)b=0.                            (6) | [jacobian/affine-complements/QUINTIC_GRAPH_COVERAGE_AND_TWO_CONJUGATE_TRACE_CLASSES.md](jacobian/affine-complements/QUINTIC_GRAPH_COVERAGE_AND_TWO_CONJUGATE_TRACE_CLASSES.md): Section 2. Complete leading-trace reduction and plane equations |
 | JAC-PF155-S3 | claim | proved / partial | In the exact setting/notation of JAC-PF155, the named sub-result states:  Let w7,w6,w5 denote respectively the coefficients y^7, y^5p, y^4q in [x]D_(T+xS). By HC4MYGJ2, an arbitrary x^2U with deg U<=3 changes this first transverse determinant by -192U. All three witnesses must vanish for every degree-five graph. Their extraction uses the exact finite Hessian-jet recipe of [PF154](jacobian/affine-complements/FIRST_JET_ADMISSIBLE_NONTERMINATION_AND_SECOND_JET_QUOTIENT.md).  The retained derivation keeps all 18 parameters in (2), with f=0 justified above, and forms S using its complete forced degree-at-most-four part. On c=0 the three witnesses depend ONLY on  (kappa,D,e,rho,a).                                            (8)  In particular A,i,b,h, every other lower coefficient and Cdet cancel identically. This is the coverage step missing from the earlier sparse trace exclusion HC4MYG5K. The exact full expressions, including the c!=0 terms, are retained in the [exact witness data](jacobian/affine-complements/sources/second-jet-coverage/witnesses.json). The checker rederives them from the actual parent Hessian jets using exact polynomial multiplication. The cancellation is not inferred from samples. | [jacobian/affine-complements/QUINTIC_GRAPH_COVERAGE_AND_TWO_CONJUGATE_TRACE_CLASSES.md](jacobian/affine-complements/QUINTIC_GRAPH_COVERAGE_AND_TWO_CONJUGATE_TRACE_CLASSES.md): Section 3. Repair-invariant second-jet witnesses on the COMPLETE trace |
@@ -21782,7 +22885,10 @@ Tracked obligations from the catalogue:
 | JAC-PF188 | claim | proved / partial | There is NO actual noninvertible complex plane Keller pair with a target coordinate of ruling degree6 in the retained complete marked quadratic source-image model. All leading degrees, all actual A slopes, any number of supports and arbitrary source/companion coefficient degrees are covered. After PF187 every first quartic is a square; for its generic first deformation m<2L, two same-constant moment identities have a nonzero aligned vector with strictly increasing pole order r*(2L-m)+ell/2 above the retained finite-cluster bound. At m=2L, the full first parameter response at BOTH square centers is quadratic and exhausts all four escaping roots, forbidding every actual polynomial-mate pole. Complete original-end coverage requires an A pole, giving the contradiction. There is no surviving D33, larger-D or central-residue subcase inside this ruling-six model. Applying the model to broader global cases still requires its structural coverage/import inputs; higher rulings, other deck classes, target derivative/trace integrality, HC4 and JC2 remain open. | [jacobian/affine-complements/RULING_SIX_SQUARE_DEFORMATION_AND_MARKED_QUADRATIC_EXCLUSION.md](jacobian/affine-complements/RULING_SIX_SQUARE_DEFORMATION_AND_MARKED_QUADRATIC_EXCLUSION.md): Sections1-7, generic deformation split, full-unit nonzero two-moment vector, every cap response and complete original-end contradiction |
 | JAC-PF185 | claim | proved / partial | In the entire D30 class retained by PF184, the actual globally reduced companion has deg_w Q=27, equivalently top odd companion index k=9. A third moment relation has only the controlled c_-1*M/h term, of pole order<=14. Cubic-balance moment coefficients exclude both other odd congruence classes and every k=3 mod6 with k>=15 without an assumed degree cutoff. The remaining k=3 case would give at most four total poles on all four quartic sheets, contradicting b_field=8. This gate fixes the companion degree without a coefficient-degree cutoff; PF186 subsequently excludes its compatibility by an adapted zero moment and closes the entire D30 class. The full source-image/import and trace-integrality obligations remain open. | [jacobian/affine-complements/RULING_SIX_CUBIC_BALANCE_COMPANION_DEGREE_TWENTY_SEVEN.md](jacobian/affine-complements/RULING_SIX_CUBIC_BALANCE_COMPANION_DEGREE_TWENTY_SEVEN.md): Sections1-6, constant prefix, three moments for arbitrary odd indices, and complete k=3 exclusion |
 | JAC-PF186 | claim | proved / partial | The ENTIRE leading D=30 class is excluded for actual complex whole-plane Keller targets of ruling6 in the complete marked quadratic source-image model, with unrestricted source coefficient degrees and unrestricted reduced companion degree. For a=-K/(2h), the adapted cubic weight w*(w-a)^2/a annihilates the inverse-half-power residue exactly and gives a zero constant-coefficient companion relation. Its finite root-cluster contribution has pole order<=7, while the required k=9 character has exact pole14 and every smaller positive odd character has pole<=13. The adapted and quartic centers differ by a bounded term; all two finite and four escaping roots are retained. The alternative arbitrary-index proof excludes every k=3 mod6 without a cutoff. Together with prior D24/D27 exclusions and 3 dividing D, this forces D>=33, intermediate generic degree>=7 and original generic degree>=14. These are intermediate necessary bounds on a hypothetical ruling-six model, not a surviving frontier: PF187/188 subsequently exclude the entire retained marked quadratic ruling-six class. Broader global model/import coverage, higher rulings and automatic target/trace integrality remain open. | [jacobian/affine-complements/RULING_SIX_ADAPTED_CUBIC_MOMENT_AND_DEGREE30_EXCLUSION.md](jacobian/affine-complements/RULING_SIX_ADAPTED_CUBIC_MOMENT_AND_DEGREE30_EXCLUSION.md): Sections1-8, exact negative-character cancellation, bounded center mismatch, finite-cluster bound, unique weighted top pole and degree33 corollary |
+| JC2-DEGREE-124 | claim | conditional / partial | Every complex polynomial plane Keller map of maximum component degree at most 124 has a two-sided polynomial inverse. | [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Four-variable Hessian conjecture and planar degree bounds, degree 124 and degree 125 transfers in the Proposition 4.3 paragraph |
+| EXT-JC2-DEGREE-107 | claim | conditional / partial | Every complex polynomial plane Keller map whose maximum component degree is at most 107 has a two-sided polynomial inverse. | [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Four-variable Hessian conjecture and planar degree bounds, paragraph beginning The transfer takes any planar component-degree bound |
 | JAC-MAX11-MOMENTUM-FRAME-ORDER-OBSTRUCTION | claim | proved / partial | For planar pairs covered by the shared-resultant (12,42) graded-algebra theorem, every nonconstant element of k[P,Q] has X-degree at least 12. No polynomial target change can give two momentum degrees at most 11 in a polynomial source frame preserving the position pencil k[x]. | [jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md](jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md): Transfer to the repository’s plane families, shared-resultant planar (12,42) |
+| EXT-JC2-DEGREE-104 | claim | proved / partial | Every complex polynomial plane Keller map (P,Q) with max(deg P, deg Q) <= 104 has a two-sided polynomial inverse. | [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Four-variable Hessian conjecture and planar degree bounds, paragraph beginning The transfer takes any planar component-degree bound |
 
 ### Topic obligations
 
@@ -21811,7 +22917,7 @@ Tracked obligations from the catalogue:
 - **GAP-JAC-CUBIC-CUBE-ZERO** (mathematical; proved / discharged): Close the exact fixedp=3 cubic subtree-shuffle case: eventual membership from grade15 and uniform inverse degree bound29. Higher path lengths and the all-index family are separate.
 - **GOAL-JAC-INDEX-FOUR-UNIFORM-207** (mathematical; open): For every characteristic-zero field and every dimension, every homogeneous cubic H with (JH)^4=0 gives I-H a polynomial inverse of degree at most 207.
 - **GAP-JAC-INDEX-FOUR-WEIGHTED-GRADES-104-206** (mathematical; open): The weighted inverse class U_k vanishes in the one-generator symmetric ternary Engel algebra A_(3,4) for every integer 104 <= k <= 206. This conjunction is equivalent to the uniform inverse-degree ceiling 207.
-- **GAP-JC2-RESIDUAL-LAURENT-EXCLUSION-VERIFICATION** (verification; open): Audit exhaustiveness of the normalized GGHV reductions, check the correspondence between both Laurent configurations and Helali's two systems, and independently verify the two characteristic-zero exclusions or their exact certificates.
+- **GAP-JC2-RESIDUAL-LAURENT-EXCLUSION-VERIFICATION** (verification; open): Complete the audit that the normalized GGHV reductions exhaust all relevant global degree-below-125 cases, including admission to the Proposition 4.3 Laurent polygons. The exact support encodings and both local characteristic-zero exclusions have now been checked with the certificate replay and regenerated Case 1 input.
 - **GAP-JAC-BGV-UNRESTRICTED-WITT-DEGREE-GROWTH** (mathematical; open): For each fixed odd prime and degree cap, determine whether the prescribed BGV seed eventually has no determinant-one lift within the cap, across all correction choices. Radial and affine-line restrictions give scoped exclusions. The unrestricted minimum and existence of an integral polynomial lift beyond them remain open.
 - **GAP-JAC-PLANE-SIX-SHEET-ADMISSION** (mathematical; open): Exclude actual polynomial plane Keller maps of generic sheet degree six. Retain the refined S6 and A6 affine cusp profiles and the full normalization. The two saturated S6 profiles and the A6 case with two unramified primes require nonabelian Orevkov invariant. With one unramified prime A6 requires a unique A1 source singularity over an ordinary cusp, and with zero its sole intrinsic cusp is (2,5). All cases have no proper intermediate field. In the smooth six-sheet cases, the S₆ directional bounds are 7, 7 and 8, with weighted total-degree bounds 8, 8 and 9. A sole-transposition exceptional fold has original longitudinal degree at least 48. The immersed sole-transposition slice strengthens the fold bound to 60, with restriction degrees (8,10) at equality. The immersed A₆ sole 3-cycle branch has composite width at least six and genus at least two. At width six the remaining genus and pole-count pairs are (2,4) and (3,2). In both cuspidal alternating profiles, every width is composite and at least six, the ordinary degree of the ramified curve is at least eight, and no polynomial target frame has coprime widths. The singular width-five genus-two profile is excluded. Marked admission of the mixed symmetric elliptic slices remains open.
 - **GAP-JAC-QUINTIC-INDEPENDENT-LEADING-COMPLETION** (mathematical; proved / discharged): In characteristic zero no polynomial Keller map has degree-five leading vector (z⁵,z³q,zq²), q=x²+yz.
@@ -23056,7 +24162,6 @@ Tracked obligations from the catalogue:
 | HESS-HC4-COTANGENT-MONODROMY-TRANSFER | claim | proved / partial | The gradient of R(x)+v^T G(x), with G any plane Keller map, is a polynomial product G times the identity up to source and target coordinate changes. Doubling with R=0 realizes its exact generic degree and monodromy action. Under Tang's complex four-variable alternative every noninvertible HC4 gradient has this model. | [jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md](jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md): Hessian gradients and Weyl position assignments |
 | HESS-HC4-COUNTEREXAMPLE-BASE-DEGREES-THROUGH-125 | claim | conditional / partial | Assume Tang's structural alternative and the existential GGHV degree reduction. Over C, a four-variable Hessian counterexample of potential degree at most 125 gives existence of a reduced planar counterexample of component degrees 72 and 108. Conversely that planar candidate gives a Hessian counterexample of degree exactly 109 by cotangent doubling. In particular, existence through degree 125 is equivalent to existence at degree 109 under these assumptions. | [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Four-variable Hessian conjecture and planar degree bounds, Degree restriction and the residual Laurent systems, first two paragraphs |
 | HESS-HC4-DEGREE-101 | claim | proved / partial | Every complex four-variable polynomial potential of total degree at most 101 with nonzero constant Hessian determinant has a polynomially invertible gradient. | [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Four-variable Hessian conjecture and planar degree bounds, Conditional corollary and cotangent-doubling converse |
-| HESS-HC4-DEGREE-125 | claim | conditional / partial | Every complex four-variable polynomial potential of total degree at most 125 with nonzero constant Hessian determinant has a polynomially invertible gradient. | [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Four-variable Hessian conjecture and planar degree bounds, degree 124 and degree 125 transfers in the Proposition 4.3 paragraph |
 | FOUND-MENG-NORMAL-JET | claim | proved / partial | For the fixed scaled Meng-Yang parent the all-normal determinant recurrence is triangular and formally soluble under the specified noncharacteristic hypotheses. Affine/degree<=4 graphs and arbitrary-degree graphs with degree<=4 complete plane first jet are excluded; polynomial termination does not follow. | [foundations/HC4_MENG_YANG_GRAPH_OBSTRUCTIONS.md](foundations/HC4_MENG_YANG_GRAPH_OBSTRUCTIONS.md): Main statement and complete proof |
 | HESS-LW-S3 | claim | open / partial | In the exact setting/notation of HESS-LW, the named sub-result states:  For f in H define Tf off the exceptional target curve by summing its values over the d inverse branches. It is single-valued and holomorphic there. Cauchy--Schwarz and (1) give  \|\|Tf\|\|_(A2(V)) <= sqrt(d)*\|J\|*\|\|f\|\|_H.          (4)  A holomorphic function with finite L2 norm off a complex hypersurface extends across it: Laurent coefficients exclude negative normal powers at generic points, and Hartogs handles the remaining finite set. Thus T is a bounded map H->A2(V). For Cg=g composed with K,  \|\|Cg\|\|_H^2=d\|J\|^-2 \|\|g\|\|_(A2(V))^2,     TC=d Id, C^*=\|J\|^-2 T,     Pi=(1/d)CT is the ORTHOGONAL projection onto C(A2(V)). (5)  These are direct change-of-variable identities; they do not assume that the original map U->V is proper, and are not a new import of Bell's proper mapping theorem. In particular an analytic trace retraction is automatic even in the putative noninverse case. It is NOT the algebraic retraction R->B forbidden by KO2: the polynomial vectors on which this Hilbert trace acts are exactly Lambda, rather than all R. No polynomial density in H or extension of T to all source polynomials is asserted. | [hessian/hc4-triangular-graphs/BERGMAN_TRACE_DUAL_AND_MULTIPLIER_DOMAIN_RIGIDITY.md](hessian/hc4-triangular-graphs/BERGMAN_TRACE_DUAL_AND_MULTIPLIER_DOMAIN_RIGIDITY.md): Section 3. A bounded Hilbert trace retraction exists AUTOMATICALLY |
 | HESS-LW-S7 | claim | open / partial | In the exact setting/notation of HESS-LW, the named sub-result states:  For EVERY integer a>=3, consider the connected open polynomial polyhedron  W_a={\|y\|<1, \|x^a*y\|<1} subset C2.  It is complete Reinhardt and logarithmically convex, hence pseudoconvex. Its Taylor series converge on compact subpolydisks; finite subcovers of a compact set give uniform polynomial approximation, so it is Runge. It contains the entire line y=0 and has finite volume. Direct integration gives  \|\|x^m y^n\|\|^2       =pi^2 / ((m+1)*(n+1-(m+1)/a))         iff m+1<a*(n+1),                           (9)  and divergence otherwise. Distinct monomials are orthogonal. In particular Vol(W_a)=pi^2*a/(a-1), x is L2 for all a>=3, and x^(a-2) is an allowed Bergman vector whose product with x is NOT L2. The coefficient functional of x^(a-2)y^0 is continuous and nonzero. Every function in the natural domain of M_x has that coefficient zero, since multiplication shifts it to the forbidden monomial x^(a-1). Thus Dom(M_x) is NOT DENSE.  This whole-ambient-plane, Runge, finite-volume example rules out a generic functional-analysis assertion of dense coordinate multiplication. It is NOT an actual Keller pullback: the defining polynomial map (x^a*y,y) has Jacobian a*x^(a-1)*y, which vanishes. No inference from this control to the missing actual Keller density assertion is made. | [hessian/hc4-triangular-graphs/BERGMAN_TRACE_DUAL_AND_MULTIPLIER_DOMAIN_RIGIDITY.md](hessian/hc4-triangular-graphs/BERGMAN_TRACE_DUAL_AND_MULTIPLIER_DOMAIN_RIGIDITY.md): Section 7. Entire coordinate multiplication need not have dense domain, even on Runge sets |
@@ -23068,7 +24173,6 @@ Tracked obligations from the catalogue:
 | HESSIAN-FIRST-REPLICA-VELOCITY-INDEX | claim | proved / partial | For every given nonzero polynomial replica δ=p(y)∂_x of an actual complex plane Keller source, E₁=C(P,Q,δ(P),δ(Q)) has [L:E₁] dividing gcd([L:F],deg p+1). For monomial p the extension L/E₁ is cyclic Galois; if the actual rational deck group is trivial, E₁=L. Coprimality of [L:F] and deg p+1 also gives E₁=L for arbitrary polynomial p. | [hessian/hc4-triangular-graphs/DIRECT_REPLICA_INDEX_FROM_A_DESCENDED_DIFFERENTIAL.md](hessian/hc4-triangular-graphs/DIRECT_REPLICA_INDEX_FROM_A_DESCENDED_DIFFERENTIAL.md): Sections 2.1, 2.2 and 4, equations (12)–(15) |
 | HESSIAN-WEIGHTED-FIRST-VELOCITY-TRANSVERSE-INTEGRALITY | claim | proved / partial | For every actual complex plane Keller map and every fixed polynomial source frame, let p(y) be a nonzero polynomial, a=p(y)P_x, b=p(y)Q_x and J=B[a,b]. For a polynomial primitive H'=p, the element H(y) belongs to Frac(J) and is integral over J. In particular y is integral over J, whether or not Frac(J)=L. | [hessian/hc4-triangular-graphs/DIRECT_REPLICA_INDEX_FROM_A_DESCENDED_DIFFERENTIAL.md](hessian/hc4-triangular-graphs/DIRECT_REPLICA_INDEX_FROM_A_DESCENDED_DIFFERENTIAL.md): Sections 2.1 and 4, Hamiltonian identity dH(y)=a dQ-b dP and field membership; [hessian/hc4-triangular-graphs/REPLICA_DEGREE_AND_SOURCE_DERIVATIVE_FIELD_RECONSTRUCTION.md](hessian/hc4-triangular-graphs/REPLICA_DEGREE_AND_SOURCE_DERIVATIVE_FIELD_RECONSTRUCTION.md): Section 6.1, regular differential of a specified rational primitive gives membership in a normal domain |
 | HESSIAN-CABLE-ACTION-VECTOR | claim | proved / partial | Every irreducible rational fibre with affine-line normalization in the exact primary genus-three cable ambient class f1, with its coefficient D nonzero, has a matching-endpoint action vector that is not identically zero, for every polynomial ambient embedding in that class. The actual ring is generated intrinsically in degrees3 and4, but this is not a target automorphism. Its physical action is a nonzero scalar times the weighted intrinsic action gap*C^2*(8A*sigma+9C)/40, with C nonzero and sigma^3+4A*sigma/3-C=0. Repeated contacts and triple points are included; an individual action can vanish. This pointwise theorem alone excludes no full cable Keller family. | [hessian/hc4-triangular-graphs/CABLE_GENUS_THREE_WEIGHTED_PERIODS_AND_NONVANISHING.md](hessian/hc4-triangular-graphs/CABLE_GENUS_THREE_WEIGHTED_PERIODS_AND_NONVANISHING.md): Sections1-6, exact cable ring, coefficient comparison, weighted action and vector nonvanishing |
-| HESS-HC4-DEGREE-108 | claim | conditional / partial | Every complex four-variable polynomial potential of total degree at most 108 with nonzero constant Hessian determinant has a polynomially invertible gradient. | [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Four-variable Hessian conjecture and planar degree bounds, paragraph beginning The transfer takes any planar component-degree bound |
 | FOUND-MENG-QUINTIC | claim | proved / partial | For the fixed v2 parent, complete two-slope degree-five graph jets, projective-gradient cone classification and lower degree-two trace calculations restrict all degree-five graphs and support the later residual exclusion. | [foundations/HC4_MENG_YANG_QUINTIC_SCHUR_FRONTIER.md](foundations/HC4_MENG_YANG_QUINTIC_SCHUR_FRONTIER.md): Main statement and complete proof |
 | HESS-LW | claim | proved / partial | For actual complex polynomial plane Keller maps on one bounded target ball meeting all omitted primes, polynomial source L2 vectors equal the full finite trace dual Lambda. A bounded trace retraction is automatic, but multiplication regularity is exactly an unproved L4 estimate; needed Bergman coordinate-domain density is not supplied. | [hessian/hc4-triangular-graphs/BERGMAN_TRACE_DUAL_AND_MULTIPLIER_DOMAIN_RIGIDITY.md](hessian/hc4-triangular-graphs/BERGMAN_TRACE_DUAL_AND_MULTIPLIER_DOMAIN_RIGIDITY.md): Main statement and complete proof |
 | HESS-LW-S2 | claim | proved / partial | In the exact setting/notation of HESS-LW, the named sub-result states:  We have the GLOBAL embedded identities  R intersect H = Lambda,     {r in R : integral_U \|r\|^(2d)<infinity} = S.     (2)  At a generic omitted prime choose smooth analytic coordinates (u,v), with E={u=0}. If r has pole order q>0 there, (1), or the source volume itself, gives the local radial test  integral \|r\|^p dV_X        comparable to integral_0^epsilon rho^(2e-1-pq) d rho,     finite iff p*q<2e.                             (3)  Units are bounded above and below after shrinking the chart. At p=2 this is exactly q<=e-1, the codifferent bound. Consequently r in R intersect H satisfies every height-one canonical-module condition and lies in Lambda. The ball sees every omitted prime; source divisors cause no polynomial pole.  For the converse Lambda*Omega is a regular reflexive canonical form on Z. At smooth points its coefficient is holomorphic and its canonical L2 density is locally integrable. At a finite quotient point take a finite small quotient chart C2/G->Z. Away from the origin the chart is etale, so the pullback is a holomorphic top form there. Hartogs extends its coefficient over the origin. Its canonical L2 integral is finite on a smaller cover chart; division by \|G\| gives the integral downstairs. Compactness of the finite preimage of closure V gives the global norm. On X the canonical density is \|J\|^2 \|r\|^2 dV_X. Thus Lambda is contained in H, proving the first identity including ALL finite singular points. No Grauert--Riemenschneider or Lp extension theorem is newly imported. | [hessian/hc4-triangular-graphs/BERGMAN_TRACE_DUAL_AND_MULTIPLIER_DOMAIN_RIGIDITY.md](hessian/hc4-triangular-graphs/BERGMAN_TRACE_DUAL_AND_MULTIPLIER_DOMAIN_RIGIDITY.md): Section 2. LW0: the polynomial L2 vectors are EXACTLY the finite trace dual |
@@ -23078,7 +24182,6 @@ Tracked obligations from the catalogue:
 | HESSIAN-ARBITRARY-SOURCE-LND-INTERMEDIATE-INDEX | claim | proved / partial | For a nonzero source locally nilpotent derivation δ of an actual complex plane Keller map, let k be the polynomial weight degree in an adapted source frame. It is independent of the adapted frame. Every embedded δ-stable intermediate E, including the field of its two first velocities, has index dividing gcd([L:F],k+1). | [hessian/hc4-triangular-graphs/REPLICA_DEGREE_AND_SOURCE_DERIVATIVE_FIELD_RECONSTRUCTION.md](hessian/hc4-triangular-graphs/REPLICA_DEGREE_AND_SOURCE_DERIVATIVE_FIELD_RECONSTRUCTION.md): Sections 1, 3 and 6: intrinsic degree and index; direct replica note, Section 4 |
 | HESS-HC4-GENERIC-DEGREE-THROUGH-FOUR | claim | proved / partial | Every complex four-variable potential with nonzero constant Hessian determinant and gradient of generic field degree at most four has a polynomially invertible gradient. | [jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md](jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md): Low generic degrees and the A4 exclusion |
 | HESS-HC4-GEOMETRIC-A4-EXCLUDED | claim | proved / partial | No complex four-variable polynomial gradient with nonzero constant Hessian determinant has geometric generic monodromy abstractly A4, in any faithful transitive action. | [jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md](jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md): Low generic degrees and the A4 exclusion |
-| HESS-HC4-DEGREE-105 | claim | proved / partial | Every complex four-variable polynomial potential of total degree at most 105 with nonzero constant Hessian determinant has a polynomially invertible gradient. | [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Four-variable Hessian conjecture and planar degree bounds, paragraph beginning The transfer takes any planar component-degree bound |
 | HESS-LZ | claim | proved / partial | For all actual complex plane Keller maps and integers m>=1, polynomial L^(2m) vectors form O_Z(floor(Ram/m)), a finite projective lattice. For m>=3 its trace form is perfect iff Ram=0 and, using retained purity, iff polynomial inverse exists. Automatic perfection is open. | [hessian/hc4-triangular-graphs/EVEN_MOMENT_LATTICES_AND_SIXTH_MOMENT_TRACE_TEST.md](hessian/hc4-triangular-graphs/EVEN_MOMENT_LATTICES_AND_SIXTH_MOMENT_TRACE_TEST.md): Main statement and complete proof |
 | HESS-LZ-S2 | claim | proved / partial | In the exact setting/notation of HESS-LZ, the named sub-result states:  Let M=1+max_i a_i, with max(empty)=0. This is the largest finite ramification index, with M=1 in the unramified case. Then  Lambda=T_1 contains T_2 contains T_3 contains ... contains S,     T_m=S iff m>=M.                               (2)  If m<M, some floor(a_i/m)>0 and the coherent divisorial module attains that pole at its generic prime, so T_m properly contains S. In particular the last jump is T_(M-1) != T_M=S when M>=2. Since M<=d=[L:F], this recovers LW0's sufficient cutoff L^(2d); no new field-degree bound is claimed.  The complete multiplicative statements include  products of m elements of T_m lie in Lambda,     T_(2m)*T_(2m) subset T_m,     (T_m^m)^(reflexive S-hull)=O_Z(m*floor(Ram/m)). (3)  They follow either from valuations or from Holder's inequality and (1). The last module equals Lambda exactly when m divides EVERY coefficient a_i. This statement is about a REFLEXIVE HULL. Equality of ordinary products with that hull at singular points is NOT asserted. | [hessian/hc4-triangular-graphs/EVEN_MOMENT_LATTICES_AND_SIXTH_MOMENT_TRACE_TEST.md](hessian/hc4-triangular-graphs/EVEN_MOMENT_LATTICES_AND_SIXTH_MOMENT_TRACE_TEST.md): Section 2. Multiplication and the EXACT terminal lattice |
 | HESS-LZ-S3 | claim | proved / partial | In the exact setting/notation of HESS-LZ, the named sub-result states:  For m>=2, put b_i=floor(a_i/m). Its target trace dual is  T_m^#=O_Z(Ram-floor(Ram/m)),     T_m subset T_m^# subset Lambda.                (5)  The source-DVR exponents are -b_i and -(a_i-b_i), as in LY0; both are reflexive surface modules, so the equality is GLOBAL. Trace(T_m*T_m) is ALWAYS regular because 2b_i<=a_i. The finite projective trace Gram map therefore has the perfect residual linking module  Q_m=T_m^#/T_m.                                (6)  This quotient is Cohen--Macaulay of pure curve support when nonzero, with no independent point-supported piece. At a target prime D its length, or equivalently its trace-discriminant valuation, is EXACTLY  sum_(E over D) f_E*(a_E-2*floor(a_E/m)),         (7) | [hessian/hc4-triangular-graphs/EVEN_MOMENT_LATTICES_AND_SIXTH_MOMENT_TRACE_TEST.md](hessian/hc4-triangular-graphs/EVEN_MOMENT_LATTICES_AND_SIXTH_MOMENT_TRACE_TEST.md): Section 3. Trace duality of EVERY even-moment lattice |
@@ -23135,6 +24238,9 @@ Tracked obligations from the catalogue:
 | HESSIAN-CYCLIC-INTERMEDIATE-SHARP-MONOMIAL-REPLICA-DEGREE | claim | proved / partial | For any proper embedded intermediate E of an actual complex plane Keller extension with L/E cyclic Galois and m=[L:E], the minimum degree of a monomial weight over all polynomial source frames in which it preserves E is m−1. The cyclic deck construction attains it. | [hessian/hc4-triangular-graphs/REPLICA_DEGREE_AND_SOURCE_DERIVATIVE_FIELD_RECONSTRUCTION.md](hessian/hc4-triangular-graphs/REPLICA_DEGREE_AND_SOURCE_DERIVATIVE_FIELD_RECONSTRUCTION.md): Section 5, equations (11)–(12), the converse, and the lower bound from (7) |
 | HESSIAN-INTERMEDIATE-ADMITS-MONOMIAL-SOURCE-REPLICA | claim | open / partial | For a fixed embedded intermediate F⊆E⊊L in an actual complex polynomial plane Keller extension, some polynomial source frame admits a nonzero monomial replica c(y−a)^k∂_x preserving E. | [hessian/hc4-triangular-graphs/REPLICA_DEGREE_AND_SOURCE_DERIVATIVE_FIELD_RECONSTRUCTION.md](hessian/hc4-triangular-graphs/REPLICA_DEGREE_AND_SOURCE_DERIVATIVE_FIELD_RECONSTRUCTION.md): Section 5, equations (11)–(12) and converse from the cyclic source-image theorem |
 | HESSIAN-INTERMEDIATE-CYCLIC-GALOIS | claim | open / partial | For a fixed embedded intermediate F⊆E⊊L in an actual complex polynomial plane Keller extension, L/E is cyclic Galois. | [hessian/hc4-triangular-graphs/REPLICA_DEGREE_AND_SOURCE_DERIVATIVE_FIELD_RECONSTRUCTION.md](hessian/hc4-triangular-graphs/REPLICA_DEGREE_AND_SOURCE_DERIVATIVE_FIELD_RECONSTRUCTION.md): Section 5, cyclic fixed field and converse |
+| HESS-HC4-DEGREE-125 | claim | conditional / partial | Every complex four-variable polynomial potential of total degree at most 125 with nonzero constant Hessian determinant has a polynomially invertible gradient. | [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Four-variable Hessian conjecture and planar degree bounds, degree 124 and degree 125 transfers in the Proposition 4.3 paragraph |
+| HESS-HC4-DEGREE-108 | claim | conditional / partial | Every complex four-variable polynomial potential of total degree at most 108 with nonzero constant Hessian determinant has a polynomially invertible gradient. | [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Four-variable Hessian conjecture and planar degree bounds, paragraph beginning The transfer takes any planar component-degree bound |
+| HESS-HC4-DEGREE-105 | claim | proved / partial | Every complex four-variable polynomial potential of total degree at most 105 with nonzero constant Hessian determinant has a polynomially invertible gradient. | [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Four-variable Hessian conjecture and planar degree bounds, paragraph beginning The transfer takes any planar component-degree bound |
 
 ### Topic obligations
 
@@ -41569,7 +42675,6 @@ Tracked obligations from the catalogue:
 | DIX-SINGLE-PUNCTURE-FOURIER-EQUALITY-CASE | claim | proved / partial | Over an algebraically closed characteristic-zero constant field, let E be irreducible of rank N and generic inverse-Fourier rank r for its minimal extension, with at most one finite singularity q0. If N=2r>0 and E splits on some finite algebraic extension, it splits on the quadratic power cover. Its local module at q0 is the direct sum of r trivial lines and r half-residue Kummer lines, and no slope at infinity exceeds one. | [dixmier/dixmier-formal-lifting/FOURIER_CYCLIC_RANK_BUDGET.md](dixmier/dixmier-formal-lifting/FOURIER_CYCLIC_RANK_BUDGET.md): A self twist uses up inverse Fourier rank, equality in (2), (4) and the proof of (5) |
 | DIX-POSITIONAL-COMMUTATIVE-MONODROMY-TRANSFER | claim | proved / partial | Over characteristic zero the commutative polynomial map read from the ordered first-order momentum and position images of every positional finite Weyl endomorphism has the scheme-fibre types and arithmetic and geometric permutation actions of its positional Keller map. Surjectivity is equivalent to positional invertibility. Every Keller map gives such an endomorphism, so in rank two the noninvertible spectra coincide with the planar Keller spectra. | [jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md](jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md): Hessian gradients and Weyl position assignments |
 | DIX-RANK2-POSITIONAL-DEGREE-100 | claim | proved / partial | Every endomorphism of the second Weyl algebra over C of Bernstein degree at most 100 sending positions to the polynomial multiplication algebra is surjective. | [dixmier/dixmier-formal-lifting/IDENTITY_LIFTS_AND_UNBOUNDED_INVERSES.md](dixmier/dixmier-formal-lifting/IDENTITY_LIFTS_AND_UNBOUNDED_INVERSES.md): Converse for assignments preserving the multiplication algebra, rank-two degree-preserving equivalence |
-| DIX-RANK2-POSITIONAL-DEGREE-124 | claim | conditional / partial | Every endomorphism of the second Weyl algebra over C of Bernstein degree at most 124 sending positions to the polynomial multiplication algebra is surjective. | [dixmier/dixmier-formal-lifting/IDENTITY_LIFTS_AND_UNBOUNDED_INVERSES.md](dixmier/dixmier-formal-lifting/IDENTITY_LIFTS_AND_UNBOUNDED_INVERSES.md): Converse for assignments preserving the multiplication algebra, rank-two degree-preserving equivalence |
 | DIX-QPN1 | claim | proved / partial | In K(v)[a;h v^-1 partial_v], char0, S=g*a^n+mu*v+sum c_(j,e)*v^e*a^j, n>=2,g*mu!=0, j,e>=0, with j-k<n for e=2k and j<k for e=2k+1 outside the anchors, has no finite constant-commutator scalar mate on any finite algebraic coefficient cover. Fixed scalar matrix padding is also excluded. Generic momentum order may be arbitrarily high; negative-v and boundary terms are outside scope. | [dixmier/dixmier-formal-lifting/MIXED_NEWTON_P_POWER_OBSTRUCTION.md](dixmier/dixmier-formal-lifting/MIXED_NEWTON_P_POWER_OBSTRUCTION.md): Sections The exact polynomial support region; The same coefficient cannot be changed inside this region; Finite-characteristic necessity and descent |
 | DIX-QPN2-VALUED-REDUCTION | claim | proved / partial | A hypothetical finite rational differential-operator pair with coefficients in K((t)), finite fixed supports and encoded regularity, unit coefficients and finite parameter orders can be replaced by an algebraic etale coefficient model and then by regular finite-characteristic formal coefficient solutions at arbitrarily large good primes. The original arbitrary formal series are not directly reduced. | [dixmier/dixmier-formal-lifting/CLOSED_NEWTON_CONE_OBSTRUCTION.md](dixmier/dixmier-formal-lifting/CLOSED_NEWTON_CONE_OBSTRUCTION.md): Section Why the formal coefficients admit suitable good reductions |
 | DIX-GROWING-SELFADJOINT-SQUARE | claim | proved / partial | For char0, eta!=0 and positive integers d,p, use k(V)[F;eta*V^(1-d)*partial_V]. If U~u*V^p with u!=0, W rational with deg_infinity W<2p (including W=0), then P=(F^2+U)^2+W has no finite rational scalar mate in any order and none on finite algebraic coefficient covers. Adjoint projects every mate to odd flows B_m; with a=(m+1)/2 the F^2 coefficient of [P,B_m] has nonzero leading term -4*eta*a*p*binom(m/2,a)*u^a*V^(a*p-d). The largest odd flow cannot cancel, while W corrections have strictly lower weight. No parameter-regularity or centralizer-polynomial assertion. | [dixmier/dixmier-formal-lifting/GENERAL_SELFADJOINT_SQUARE_INFINITY_OBSTRUCTION.md](dixmier/dixmier-formal-lifting/GENERAL_SELFADJOINT_SQUARE_INFINITY_OBSTRUCTION.md): Adjoint projection; Weight bounds; The nonzero quadratic-flow coefficient, equations(1)-(11) |
@@ -41651,7 +42756,6 @@ Tracked obligations from the catalogue:
 | DIX-QRM1 | claim | proved / partial | In the exact finite global chart of QEP1, any global original-momentum-order<=1 D with [D,r]=h is d+f(r,v)*a+q(r,v), f,q in K((h))[r,v,v^-1]. If a finite S commuting with r has positive r-divisor order N in its leading a coefficient p_m, the a^m equation partial_r p_m+f*delta(p_m)-m*p_m*delta(f)=0 is impossible: its first term has r-order N-1, the other terms at least N. In particular S_lambda and S_(lambda,nu) have p4=-3lambda^2*h^2*r^5*v^-6 and no such globally admitted first-order D, even with scalar h poles. No higher-order D exclusion. | [dixmier/dixmier-formal-lifting/GLOBAL_R_MATE_ORDER_OBSTRUCTION.md](dixmier/dixmier-formal-lifting/GLOBAL_R_MATE_ORDER_OBSTRUCTION.md): The global normal form; A divisor obstruction in the highest momentum coefficient |
 | DIX-QFT1-S3 | claim | proved / partial | In the exact setting/notation of DIX-QFT1, the named sub-result states:  The normal-ordered Fourier operator associated to A*h*partial_a+C is \[  \widehat L=-q A(h\partial_q)-h A'(h\partial_q)                                   +C(h\partial_q).           \tag{6} \] If P in (4) has degree m>=1, then C=AP+B has degree d+m. The transformed operator has order d+m and nonzero constant leading coefficient. Consequently the entire Fourier module is a nonsingular polynomial connection on the affine q-line. Fourier transformation is an equivalence, so it is irreducible.  It remains irreducible after finite algebraic covers. A nonsingular connection has a fundamental matrix of entire functions over C. Every algebraic element of its Picard--Vessiot field is meromorphic and unramified on the affine line, hence rational. Thus its differential Galois group is connected. Finite algebraic base change cannot reduce that connected group or split its irreducible representation. The same argument and finite-coefficient descent were used in QPH1.  For the standard Picard--Vessiot finite-part theorem and the entire-function argument, see [Singer, Corollary3.10 and Section6 after Proposition9](https://arxiv.org/html/0712.4124). We use the standard Galois correspondence; no independent verification of all the results in that source is asserted. | [dixmier/dixmier-formal-lifting/RATIONAL_LINE_FOURIER_OBSTRUCTION.md](dixmier/dixmier-formal-lifting/RATIONAL_LINE_FOURIER_OBSTRUCTION.md): Section A nonconstant polynomial part gives no finite singularities |
 | DIX-QKR1 | claim | proved / partial | For a rankN irreducible minimal-extension connection reducible on a cyclic power cover, inverse-Fourier rank r has N<=2r; an order-e Kummer self-twist costs at least(1-1/e)N plus branch irregularity. A rankm pushforward along v^d/d costs at least(d-1)m. These are generic connection ranks. | [dixmier/dixmier-formal-lifting/FOURIER_CYCLIC_RANK_BUDGET.md](dixmier/dixmier-formal-lifting/FOURIER_CYCLIC_RANK_BUDGET.md): Main statement and complete proof |
-| DIX-RANK2-POSITIONAL-DEGREE-107 | claim | conditional / partial | Every endomorphism of the second Weyl algebra over C of Bernstein degree at most 107 sending positions to the polynomial multiplication algebra is surjective. | [dixmier/dixmier-formal-lifting/IDENTITY_LIFTS_AND_UNBOUNDED_INVERSES.md](dixmier/dixmier-formal-lifting/IDENTITY_LIFTS_AND_UNBOUNDED_INVERSES.md): Converse for assignments preserving the multiplication algebra, rank-two degree-preserving equivalence |
 | DIX-QPN2 | claim | proved / partial | Let eta=t^e*u, e>=1,uunit, over K[[t]], char0. A finite scalar S=g*a^n+mu*v+sum c_(j,m)*v^m*a^j, n>=2, with regular coefficients, unit g,mu, m>=0, even m=2k satisfying j-k<=n and odd m=2k+1 satisfying j<=k, has no finite nonzero-constant-commutator mate on any finite algebraic coefficient cover. If the even gate is strict outside a^n, g may have positive finite t order. Fixed scalar matrix padding is also excluded; negative v powers and support above the cone are not covered. | [dixmier/dixmier-formal-lifting/CLOSED_NEWTON_CONE_OBSTRUCTION.md](dixmier/dixmier-formal-lifting/CLOSED_NEWTON_CONE_OBSTRUCTION.md): Statement; The coefficient and its leading parameter order; Why the formal coefficients admit suitable good reductions |
 | DIX-RESONANT-ORDERED-SQUARE-CRITICAL | claim | proved / partial | For [A,V]=eta/V and beta*g*eta!=0, P=g*(A+beta*(V^-4*A)^2)^2+mu*V has no finite rational or finite algebraic-cover scalar mate in any order. E=V^-4*A and F=E+V^4/(2beta) normalize it to the growing-square theorem with d6,p8 and slow degree<=1. Its bottom character vanishes at both primitive24 and primitive12 roots; that failure of older divisor tests does not evade the infinity theorem. | [dixmier/dixmier-formal-lifting/GENERAL_SELFADJOINT_SQUARE_INFINITY_OBSTRUCTION.md](dixmier/dixmier-formal-lifting/GENERAL_SELFADJOINT_SQUARE_INFINITY_OBSTRUCTION.md): The ordered resonant critical face, equations(12)-(13) |
 | DIX-RESONANT-ORDERED-SQUARE-GLOBAL | claim | proved / partial | For nonzero h-independent lambda, take global L=X^4*C, W=L^2, E0=vW+Wv and S=S_b-3lambda*h^3*(R*E0+C*W+W*C)-3R*lambda^2*h^6*W^2. Both vW,Wv are globally polynomial. It has Long classical reduction and exact centered form -3r*(z+lambda*h^3*W)^2+2v. The full generic operator, not only its critical face, normalizes by E=v^-4*(z-v), beta=lambda*h^3*r^2, F=E+v^4/(2beta) to d6,p8 with U=v/beta-v^8/(4beta^2)-2h*v^-2/beta and slow W=-2v/(3r*beta^2). Thus no finite generic mate commuting with exactR exists, in any order or finite algebraic position cover. No centralizer or pole-removal hypothesis is used. | [dixmier/dixmier-formal-lifting/GENERAL_SELFADJOINT_SQUARE_INFINITY_OBSTRUCTION.md](dixmier/dixmier-formal-lifting/GENERAL_SELFADJOINT_SQUARE_INFINITY_OBSTRUCTION.md): The actual globally admitted candidate is excluded directly, equations(14)-(17) |
@@ -41701,7 +42805,6 @@ Tracked obligations from the catalogue:
 | DIX-AIRY-FIRST-COEFFICIENT-CAP25-H5-OBSTRUCTION | claim | proved / partial | For F0=fI2 and exactly F1=M V f, there is no graded2-by-2full matrix jet of common spatial degree 25 satisfying all six relations through h5. Every F2,F3,F4 matrix entry is allowed. After complete lower-family classification, the h5 known side is R0+v Rv; u/w and all quadratic parameters cancel exactly. A rational274-row functional kills all 712F4 columns and has values1,0. This excludes the whole prescribed-first-coefficient family, not other first data, other connections, larger caps, nongraded matrices or all matrix carriers. | [dixmier/dixmier-formal-lifting/AIRY_FIRST_COEFFICIENT_CAP25_OBSTRUCTION.md](dixmier/dixmier-formal-lifting/AIRY_FIRST_COEFFICIENT_CAP25_OBSTRUCTION.md): A constant h5 obstruction on the entire family |
 | DIX-QCS1-ROOT-TO-RATIONAL-LONG | claim | proved / partial | For an actual prescribed regular root in Frac(K0((h))(r)(v)[b;h partial_v]) with r-independent regular ordering parameters, the explicit D_s and ordered quadratic F give D=D_s+F and a full actual rational Long tuple, with exactly the prescribed fourth classical image. The coefficient field must admit one finite rational r presentation. No root, global finite PBW admission or bounded lift is supplied. QQL1 excludes the root premise in the fixed homogeneous family; the conditional formulas do not construct a Long tuple. | [dixmier/dixmier-formal-lifting/CLASSICAL_QUINTIC_COVER_SQUARE.md](dixmier/dixmier-formal-lifting/CLASSICAL_QUINTIC_COVER_SQUARE.md): Section The fourth image is explicit once the actual root exists |
 | DIX-QFT1 | claim | proved / partial | A simple minimal-extension rational rank-one pre-Fourier connection whose h=0 coefficient has polynomial degree>=3 has Fourier transform irreducible over every finite algebraic position cover. Arbitrary finite poles and rational corrections are allowed; higher generic rank and additional boundary constituents remain outside scope. | [dixmier/dixmier-formal-lifting/RATIONAL_LINE_FOURIER_OBSTRUCTION.md](dixmier/dixmier-formal-lifting/RATIONAL_LINE_FOURIER_OBSTRUCTION.md): Main statement and complete proof |
-| DIX-RANK2-POSITIONAL-DEGREE-104 | claim | proved / partial | Every endomorphism of the second Weyl algebra over C of Bernstein degree at most 104 sending positions to the polynomial multiplication algebra is surjective. | [dixmier/dixmier-formal-lifting/IDENTITY_LIFTS_AND_UNBOUNDED_INVERSES.md](dixmier/dixmier-formal-lifting/IDENTITY_LIFTS_AND_UNBOUNDED_INVERSES.md): Converse for assignments preserving the multiplication algebra, rank-two degree-preserving equivalence |
 | DIX-QAS2-GLOBAL | claim | proved / partial | For h-independent scalars lambda*nu!=0, S_(lambda,nu)=S_lambda+nu*h*X^2*C is globally admitted and has critical P_sigma with beta=lambda*r^2, g=-3r, mu=2, sigma=nu*r. Its critical rational centralizer k[P_sigma] permits finite Gauss parameter-pole subtraction and gives no generic finite rational-position or finite algebraic-cover mate commuting with exact R, in any partner order. The nu=0 case is the separate direct adjoint closure. Arbitrary nonsymmetric Laurent corrections remain outside the theorem. | [dixmier/dixmier-formal-lifting/TWISTED_ADJOINT_SQUARE_OBSTRUCTION.md](dixmier/dixmier-formal-lifting/TWISTED_ADJOINT_SQUARE_OBSTRUCTION.md): The full globally admitted mixed square, final nonsymmetric corollary |
 | DIX-THREE-BLOCK-QUARTIC-NO-MATE | claim | proved / partial | For every cubicC3 and quadraticC2 of nonzero leadingg in the specified fixed-bottom three-block family, no finite scalar mate exists in any order overk(V) or a finite algebraic coefficient cover. Non-square top uses the mixed top theorem; ell3!=0 uses the a=-2 all-index residue recurrence; ell3=0,tau!=0 uses the a=3 recurrence with exact cancellation of all base selfadjoint A2 terms; ell3=tau=0 uses twisted-adjoint parity and odd leading valuation. Other bottoms, extra blocks and general quartic Laurent operators are outside scope. | [dixmier/dixmier-formal-lifting/THREE_BLOCK_QUARTIC_MOMENT_NORMAL_FORM.md](dixmier/dixmier-formal-lifting/THREE_BLOCK_QUARTIC_MOMENT_NORMAL_FORM.md): The non-square top branch through The nonselfadjoint upper residual |
 | DIX-MATRIX-SCALAR-RESIDUE-ROOT | claim | proved / partial | In a separated discretely valued division ring with central h and commutative characteristic-zero residue, an h-regular matrix P with P^5=A I and nonzero scalar residue p0 I is p I for an actual scalar root p in D. First-difference valuation gives uniqueness, and conjugation by every rational constant matrix forces scalarity. A sole nonzero eigenbranch plus the separable fifth-power equation already forces the scalar residue. QQL1 then excludes same-branch matrix roots of A=U G(J) in the actual source. | [dixmier/dixmier-formal-lifting/MATRIX_EULER_SECTORS_AND_SCALAR_RESIDUES.md](dixmier/dixmier-formal-lifting/MATRIX_EULER_SECTORS_AND_SCALAR_RESIDUES.md): A matrix root with scalar residue is scalar |
@@ -41743,10 +42846,13 @@ Tracked obligations from the catalogue:
 | DIX-MATRIX-CONSTANT-EULER-ADMISSION | claim | proved / partial | For the constant-sector class above, any h-regular Long affine S=rP+4/(3r) I_n has classical trace4n/(3r), so no arbitrary rational gauge with regular output or stable finite coherent original PBW lattice can make that full generic second image globally admitted. This allows arbitrary constant Jordan corrections and does not require P^5 scalar. Genuinely source-dependent matrix Euler corrections, changed scalar J, matrix-valued polynomial constraints and other generic representations remain outside these results. | [dixmier/dixmier-formal-lifting/MATRIX_EULER_SECTORS_AND_SCALAR_RESIDUES.md](dixmier/dixmier-formal-lifting/MATRIX_EULER_SECTORS_AND_SCALAR_RESIDUES.md): Consequence for the full second image and admission |
 | DIX-LONG-SCALAR-LARGER-ORDER-AT-LEAST-SIX | claim | proved / partial | In the exact-first-image regular finite scalar Long chart with classical orders 2 and 3, the larger generic differential order is at least 6. If the smaller order is 4, the larger is even. Equal generic orders (6,6) reduce by leading cancellation to orders 4 and 6. | [dixmier/dixmier-formal-lifting/SCALAR_LONG_EQUAL_ORDER_CANCELLATION.md](dixmier/dixmier-formal-lifting/SCALAR_LONG_EQUAL_ORDER_CANCELLATION.md): Equal-order cancellation, equal-order cancellation in the regular Long chart |
 | DIX-POLYNOMIAL-FOUR-SIX-EXACT-DOUBLE-ROOT-EXCLUSION | claim | proved / partial | A characteristic-zero actual polynomial Weyl pair of orders four and six with leading coefficients proportional to h² and h³ cannot have nonzero constant commutator if h has any root of multiplicity exactly two over an algebraic closure. There is no bound on deg h. | [dixmier/dixmier-formal-lifting/LOW_DEGREE_LEADING_FACTOR_POLYNOMIAL_FOUR_SIX_EXCLUSION.md](dixmier/dixmier-formal-lifting/LOW_DEGREE_LEADING_FACTOR_POLYNOMIAL_FOUR_SIX_EXCLUSION.md): PolynomialFourSixExactDoubleRootExclusion |
-| DIX-POLYNOMIAL-GCD-THREE-DEGREE-PAIR-BOUND-UNDER-PLANAR-107 | claim | conditional / complete | Assuming inversion of complex plane Keller maps of maximum component degree at most 107, an actual characteristic-zero polynomial Weyl pair of nondividing differential orders of gcd three would have larger normalized Bernstein degree b(d+3)>=108, where d is the degree of the common leading factor. | see incoming proof routes |
-| DIX-POLYNOMIAL-WEYL-ORDER-TEN-DEGREE-THIRTY-EXCLUSION-UNDER-PLANAR-107 | claim | conditional / complete | Assuming complex planar Keller inversion through maximum component degree 107, a proper characteristic-zero polynomial Weyl pair with an order-ten member has common leading-factor degree d>=35 after fixed-member reduction to orders 10,15. | see incoming proof routes |
 | DIX-POLYNOMIAL-WEYL-PROPER-ORDER-TWELVE-BOUND | claim | proved / complete | In a proper characteristic-zero polynomial Weyl pair with nonzero scalar commutator, each differential order is composite and at least twelve. The order-eight theorem excludes orders below ten, and the primitive-factor corollary excludes ten and eleven. | [dixmier/dixmier-formal-lifting/POLYNOMIAL_WEYL_PRIMITIVE_LEADING_FACTOR_OBSTRUCTION.md](dixmier/dixmier-formal-lifting/POLYNOMIAL_WEYL_PRIMITIVE_LEADING_FACTOR_OBSTRUCTION.md): PolynomialWeylProperOrderTwelveBound |
+| DIX-RANK2-POSITIONAL-DEGREE-124 | claim | conditional / partial | Every endomorphism of the second Weyl algebra over C of Bernstein degree at most 124 sending positions to the polynomial multiplication algebra is surjective. | [dixmier/dixmier-formal-lifting/IDENTITY_LIFTS_AND_UNBOUNDED_INVERSES.md](dixmier/dixmier-formal-lifting/IDENTITY_LIFTS_AND_UNBOUNDED_INVERSES.md): Converse for assignments preserving the multiplication algebra, rank-two degree-preserving equivalence |
+| DIX-RANK2-POSITIONAL-DEGREE-107 | claim | conditional / partial | Every endomorphism of the second Weyl algebra over C of Bernstein degree at most 107 sending positions to the polynomial multiplication algebra is surjective. | [dixmier/dixmier-formal-lifting/IDENTITY_LIFTS_AND_UNBOUNDED_INVERSES.md](dixmier/dixmier-formal-lifting/IDENTITY_LIFTS_AND_UNBOUNDED_INVERSES.md): Converse for assignments preserving the multiplication algebra, rank-two degree-preserving equivalence |
 | JAC-MAX11-MOMENTUM-FRAME-ORDER-OBSTRUCTION | claim | proved / partial | For planar pairs covered by the shared-resultant (12,42) graded-algebra theorem, every nonconstant element of k[P,Q] has X-degree at least 12. No polynomial target change can give two momentum degrees at most 11 in a polynomial source frame preserving the position pencil k[x]. | [jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md](jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md): Transfer to the repository’s plane families, shared-resultant planar (12,42) |
+| DIX-POLYNOMIAL-WEYL-ORDER-TEN-DEGREE-THIRTY-EXCLUSION-UNDER-PLANAR-107 | claim | conditional / complete | Assuming complex planar Keller inversion through maximum component degree 107, a proper characteristic-zero polynomial Weyl pair with an order-ten member has common leading-factor degree d>=35 after fixed-member reduction to orders 10,15. | see incoming proof routes |
+| DIX-RANK2-POSITIONAL-DEGREE-104 | claim | proved / partial | Every endomorphism of the second Weyl algebra over C of Bernstein degree at most 104 sending positions to the polynomial multiplication algebra is surjective. | [dixmier/dixmier-formal-lifting/IDENTITY_LIFTS_AND_UNBOUNDED_INVERSES.md](dixmier/dixmier-formal-lifting/IDENTITY_LIFTS_AND_UNBOUNDED_INVERSES.md): Converse for assignments preserving the multiplication algebra, rank-two degree-preserving equivalence |
+| DIX-POLYNOMIAL-GCD-THREE-DEGREE-PAIR-BOUND-UNDER-PLANAR-107 | claim | conditional / complete | Assuming inversion of complex plane Keller maps of maximum component degree at most 107, an actual characteristic-zero polynomial Weyl pair of nondividing differential orders of gcd three would have larger normalized Bernstein degree b(d+3)>=108, where d is the degree of the common leading factor. | see incoming proof routes |
 
 ### Topic obligations
 
@@ -43344,7 +44450,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the stronger carrier support-capacity estimate remains open. On the original marked-octic parameter line, MO2a gives ≫ X^(1/4)/(log X)^2 imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 216 open; 37 proved / discharged.
+**Computed obligation progress:** 238 open; 39 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -71366,7 +72472,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Written sign quotient and degree-eight push-pull computation, with exact branch, map, invariant and pairwise nonisogeny checks. This exhibits the property asked about after Theorem 9 of Levin–Yan–Wiljanen.
+**Verification limits:** Written sign quotient and degree-eight push-pull computation, with exact branch, map, invariant and pairwise nonisogeny checks. This exhibits the property asked about after Theorem 9 of Levin–Yan–Wiljanen. A targeted internal PDF-first AI review and subsequent source audit on2026-12-02 found no fatal mathematical flaw; current report is ../results/genus-three-rational-three-torsion/REVIEW.md. This remains internal same-environment review, not external specialist review or a strict context-free blind-reader test.
 
 ### ARITH-GENUS-THREE-THREE-MARKED-TWISTS-SAME-CONDUCTOR
 
@@ -71786,7 +72892,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Written polarization, sign orthogonality, push-pull and local/global Kummer proof HG5; Sage 10.9 replays the displayed maps and their degrees only. No Selmer computation, independent replay, formal verification or external review.
+**Verification limits:** Written polarization, sign orthogonality, push-pull and local/global Kummer proof HG5; Sage 10.9 replays the displayed maps and their degrees only. No Selmer computation, independent replay, formal verification or external review. A targeted internal PDF-first AI review and subsequent source audit on2026-12-02 found no fatal mathematical flaw; current report is ../results/genus-three-rational-three-torsion/REVIEW.md. This remains internal same-environment review, not external specialist review or a strict context-free blind-reader test.
 
 ### ARITH-MARKED-OCTIC-GENUS-ELEVEN-PRYM-AND-THREE-POWER-ISOGENY
 
@@ -72922,7 +74028,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** SageMath 10.9 exact internal replay; written proof interprets the certificates. No independent replay, formal verification or external review.
+**Verification limits:** SageMath 10.9 exact internal replay; written proof interprets the certificates. No independent replay, formal verification or external review. A targeted internal PDF-first AI review and subsequent source audit on2026-12-02 found no fatal mathematical flaw; current report is ../results/genus-three-rational-three-torsion/REVIEW.md. This remains internal same-environment review, not external specialist review or a strict context-free blind-reader test.
 
 ### ARITH-GENUS-THREE-MARKED-NORM-SMOOTH-DEFORMATIONS
 
@@ -73300,7 +74406,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** SageMath 10.9 internal exact replay passed. Includes generic norm identities, marked spans and point counts, direct F_5/F_25/F_125 point enumeration, all 71 possible Frobenius quotient root-of-unity orders, a nonconstant geometric invariant, integral norm/resultant/Hensel certificates and the failed-virtuality control at t=1. The infinite and all-prime conclusions use the written proofs; no independent replay, formal verification or external review.
+**Verification limits:** SageMath 10.9 internal exact replay passed. Includes generic norm identities, marked spans and point counts, direct F_5/F_25/F_125 point enumeration, all 71 possible Frobenius quotient root-of-unity orders, a nonconstant geometric invariant, integral norm/resultant/Hensel certificates and the failed-virtuality control at t=1. The infinite and all-prime conclusions use the written proofs; no independent replay, formal verification or external review. Current exact replay also checks every mod5 parameter residue and the unique smooth factorization of degrees2+5, giving the separately scoped five-integral two-torsion restriction.
 
 ### ARITH-GENUS-THREE-TWO-NORM-SIMULTANEOUS-VIRTUALITY
 
@@ -73314,7 +74420,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** SageMath 10.9 internal exact replay passed. Includes generic norm identities, marked spans and point counts, direct F_5/F_25/F_125 point enumeration, all 71 possible Frobenius quotient root-of-unity orders, a nonconstant geometric invariant, integral norm/resultant/Hensel certificates and the failed-virtuality control at t=1. The infinite and all-prime conclusions use the written proofs; no independent replay, formal verification or external review.
+**Verification limits:** SageMath 10.9 internal exact replay passed. Includes generic norm identities, marked spans and point counts, direct F_5/F_25/F_125 point enumeration, all 71 possible Frobenius quotient root-of-unity orders, a nonconstant geometric invariant, integral norm/resultant/Hensel certificates and the failed-virtuality control at t=1. The infinite and all-prime conclusions use the written proofs; no independent replay, formal verification or external review. Current exact replay also checks every mod5 parameter residue and the unique smooth factorization of degrees2+5, giving the separately scoped five-integral two-torsion restriction.
 
 ### ARITH-QUARTIC-PELL-MORDELL-EXACT-GENERIC-RANK-THREE
 
@@ -73876,6 +74982,426 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof in the stated scope.
 
+### ARITH-HEIMRATH-WINDOW-MOMENT-UPPER-BOUNDS
+
+[All fixed short-window moments are bounded for quadratic-form values](arithmetic/HEIMRATH_POISSON_MOMENTS.md)
+
+**Exact scope:** For every fixed negative discriminant, genus or class and bounded window at scale sqrt(log x), moments of every fixed order are uniformly bounded, including for counts to the right of a uniformly chosen represented integer. The tuple upper bound is uniform with the explicit collision factor J_k. The proof uses the inert-prime upper sieve and fixed-progression Mertens.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and scoped primary-source checks.
+
+### ARITH-HEIMRATH-CLASS-MOMENT-TRANSFER
+
+[All fixed moments transfer between a genus and each class](arithmetic/HEIMRATH_POISSON_MOMENTS.md)
+
+**Exact scope:** For fixed d, genus and class, finite families of bounded windows at the common mean spacing, and every fixed polynomial in the counts, the signed class–genus difference is O((log x)^(-theta+epsilon)) for admissible Bernays theta and each 0<epsilon<theta. This includes mixed factorial moments and the anchored law for right-hand windows. Any genus or class distributional limit of these count vectors gives convergence of all their fixed moments.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and scoped primary-source checks.
+
+### ARITH-HEIMRATH-ANCHORED-CRT-AVERAGES
+
+[Quantitative local averages on boxes with fixed anchors](arithmetic/HEIMRATH_POISSON_MOMENTS.md)
+
+**Exact scope:** For any fixed d, genus and fixed distinct anchor set A including the empty set, the normalized series averaged over m free slots in prescribed intervals dilated by H has main term S_R(A) times box volume and absolute error O(H^m/(log H log log H)). Complete periods cancel when a free slot is centered. Tail collisions are averaged conditionally on the small-prime residues.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and scoped primary-source checks.
+
+### ARITH-HEIMRATH-AVERAGED-MOMENT-CRITERIA
+
+[Single signed correlation criteria for each factorial moment](arithmetic/HEIMRATH_POISSON_MOMENTS.md)
+
+**Exact scope:** For arbitrary fixed d and genus, the kth factorial limit on a window or mixed limit on disjoint windows is equivalent to one signed sum of actual minus local k-point terms on the corresponding box. At order k after lower limits, equivalently sum the all-centered product with constant center rho. For a single window the shifts can be anchored with weight k!(H-span). The class has the same moment limits.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and scoped primary-source checks.
+
+### ARITH-HEIMRATH-POISSON-PROCESS-AND-GAP-CRITERIA
+
+[Averaged criteria for joint Poisson counts and consecutive gaps](arithmetic/HEIMRATH_POISSON_MOMENTS.md)
+
+**Exact scope:** For every fixed d and genus, signed box errors o(1) at all orders characterize joint Poisson count laws on the specified windows and give point-process convergence when available on all disjoint interval boxes. Anchored errors o(rho) at all orders yield the Poisson right-hand process and joint unit-exponential gaps. The single ordinary gap needs only the one-window void law at every length. Class analogues follow on the same scale.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proofs; Gaussian antecedent FKR Theorem 1.2 and §4 checked in the retained primary edition.
+
+### ARITH-HEIMRATH-GENUS-LOGARITHMIC-PAIRS
+
+[Logarithmic-shift pair asymptotic for arbitrary fixed genera under ZF and G](arithmetic/HEIMRATH_CORRELATION_BRIDGES.md)
+
+**Exact scope:** For two fixed genera of arbitrary negative discriminants, including different fields and nonmaximal orders, the unweighted pair count is b(d1)b(d2) X/log X times the normalized mixed singular series, with additive O(X J_12(h)/(log X)^(1+1/(8192 phi(m)))) uniformly in 1<=|h|<=(log X)^A for fixed A, both dyadically and cumulatively. Here m is the fixed modulus 8 times the product of odd bad primes. The proof uses the pinned ZF and G imports.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internally checked application of the retained ZF and G preprints. The explicit dependency on those imports is unchanged. No independent proof of their infinite estimates was undertaken in this campaign.
+
+### ARITH-HEIMRATH-GENUS-AND-CLASS-POISSON-VARIANCE
+
+[Poisson variance at the mean spacing for every fixed genus and class under ZF and G](arithmetic/HEIMRATH_CORRELATION_BRIDGES.md)
+
+**Exact scope:** At y N_R(X)/X -> tau>0 with uniformly chosen integer starts up to X, the first two genus and class factorial moments tend to tau and tau^2, so the variance tends to tau. The proof inherits ZF and G through the genus pair asymptotic.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internally checked application of the retained ZF and G preprints. The explicit dependency on those imports is unchanged. No independent proof of their infinite estimates was undertaken in this campaign.
+
+### ARITH-HEIMRATH-POINTWISE-CLASS-CORRELATION-TRANSFER
+
+[Uniform pointwise transfer of genus correlations to classes](arithmetic/HEIMRATH_CLASS_CORRELATIONS.md)
+
+**Exact scope:** For fixed d,k and distinct integer shifts in [0,x], the genus-minus-class correlation density is bounded by the fixed-order prime collision product times O_(k,d)((log log x)^(r-2)/(log x)^(k/2+(1-1/r)/2)), with r the least prime divisor of the order of the square subgroup. Genus and class coincide if that subgroup is trivial. The mixed-discriminant bound sums the corresponding relative savings over slots. The estimate gives normalized U(k) equivalence and transfers fixed positive and mixed patterns and short-window factorial moments.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and scoped primary-source checks.
+
+### ARITH-HEIMRATH-FIXED-TWO-POSITIVE-PATTERNS
+
+[Two-positive fixed patterns for arbitrary fixed genera and classes under ZF and G](arithmetic/HEIMRATH_CORRELATION_BRIDGES.md)
+
+**Exact scope:** With two fixed distinct prescribed positive positions and a finite disjoint set of fixed zero positions, the unweighted pattern count has leading b(d)^2 S_R({u,v}) X/log X when S_R>0. A zero local pair factor precludes the pattern. Applies to every fixed negative discriminant, genus and its classes, and gives fixed consecutive gaps. Uses the pair inputs ZF and G.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internally checked application of the retained ZF and G preprints. The explicit dependency on those imports is unchanged. No independent proof of their infinite estimates was undertaken in this campaign.
+
+### ARITH-HEIMRATH-GROWING-WINDOW-AVERAGES
+
+[Unconditional averaged factorial asymptotics beyond the mean spacing](arithmetic/HEIMRATH_CENTERED_CANCELLATION.md)
+
+**Exact scope:** For every fixed negative discriminant, genus or class, integer windows H<=X with H/sqrt(log X)->infinity have relative L^r concentration for every fixed r>=1 about b(d)H/sqrt(log X), on dyadic or cumulative integer starting ranges. All fixed factorial moments have the corresponding relative asymptotic. For genera this is the signed series-subtracted estimate divided by the diverging mean to the kth power.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and scoped primary-source checks.
+
+### ARITH-HEIMRATH-CLASS-VOID-GAP-BOUNDS
+
+[Unconditional void tails and gap-power bounds for individual quadratic forms](arithmetic/HEIMRATH_CENTERED_CANCELLATION.md)
+
+**Exact scope:** For each class or genus of fixed negative discriminant, integer dyadic window void probability at length T sqrt(log X) is O_(d,epsilon)(T^(-1/2+epsilon)) uniformly for sufficiently large T with this length at most X/2. For every fixed 1<=gamma<3/2 the sum of forward gap powers at represented starts <=X has order X(log X)^((gamma-1)/2).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and scoped primary-source checks.
+
+### ARITH-HEIMRATH-CRT-PAIR-TRIPLE-COUNTERMODEL
+
+[A CRT and pair countermodel for the centered triple](arithmetic/HEIMRATH_CENTERED_CANCELLATION.md)
+
+**Exact scope:** For any fixed genus there are deterministic triangular indicator arrays satisfying the finite congruence masks used at each fixed order in Heimrath 7.3, the mean and uniform U(2), and the mixed third moment limits for an auxiliary periodic local model. Their intensity-one third factorial limit is 1/2 and their signed all-centered limit is -1/2. The arrays are auxiliary indicators.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and scoped primary-source checks.
+
+### ARITH-GENUS-THREE-SIMPLE-EXACT-SIX-SIX-TORSION
+
+[A geometrically simple genus-three Jacobian has exact full torsion \[6,6\]](arithmetic/GENUS_THREE_SIMPLE_SIX_SIX_TORSION.md)
+
+**Exact scope:** The explicit smooth degree-seven curve y^2=-2582630848*x^7+208927682544*x^6-824713407924*x^5+834992995021*x^4-1233258180*x^3+3062100*x^2+8000*x has a geometrically simple Jacobian over Q with EXACT full rational torsion (Z/6)^2. Two ramified marked cubic norm identities give independent three-torsion and rational branch points 0,2,infinity give two-rank two. Good-prime orders 1584,7128,84996 at11,19,43 have gcd36. Irreducible P11 and a complete root-of-unity-ratio exclusion certify absolute simplicity. The Mordell-Weil rank and entire Sha are not determined. This realizes the [6,6] exception in the inspected MR2023 statement; historical priority and external review are separate.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** SageMath10.9 exact internal replay passed. HG16-HG17 include QQ Cantor arithmetic, all36 combinations, direct finite-field counts through degree3 at11,19,43, the proved71-order cyclotomic cutoff, rational family identities, prime19 marking controls, denominator units and unequal geometric invariants. A separate targeted internal AI audit checked full function-field divisors, alternate cyclotomic-field gcds, Pade derivation and the specialization bridge. HG18 checks exact determinants/ranks, rational inverse interpolation, matching derivatives, moving infinity series and one-row nonisotriviality. No independent external replay, formal verification, external review, rank calculation or historical-priority claim is asserted.
+
+### ARITH-GENUS-THREE-INFINITE-SIMPLE-EXACT-SIX-SIX-FAMILY
+
+[Infinitely many geometric genus-three classes have simple exact \[6,6\] Jacobians](arithmetic/GENUS_THREE_SIMPLE_SIX_SIX_TORSION.md)
+
+**Exact scope:** For every integer s congruent to -3 modulo8987=11*19*43, the explicit HG17 rational Pade family y^2=f_s(t) is a smooth hyperelliptic genus-three curve with geometrically simple Jacobian and exact full rational torsion [6,6]. Primitive coefficient denominators are units at all three good primes. Prime19 preserves all ramified marking nondegeneracy conditions; prime11 supplies independence and simplicity. A nonconstant binary-octic invariant proves infinitely many geometric curve isomorphism classes. This is rational three-rank TWO, not the remaining maximal-three-rank family goal.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** SageMath10.9 exact internal replay passed. HG16-HG17 include QQ Cantor arithmetic, all36 combinations, direct finite-field counts through degree3 at11,19,43, the proved71-order cyclotomic cutoff, rational family identities, prime19 marking controls, denominator units and unequal geometric invariants. A separate targeted internal AI audit checked full function-field divisors, alternate cyclotomic-field gcds, Pade derivation and the specialization bridge. HG18 checks exact determinants/ranks, rational inverse interpolation, matching derivatives, moving infinity series and one-row nonisotriviality. No independent external replay, formal verification, external review, rank calculation or historical-priority claim is asserted.
+
+### ARITH-GENUS-THREE-CUBIC-MARKED-NORM-ETALE-CHART
+
+[Cubic marked norms give a full etale coefficient chart and rational one-row coordinates](arithmetic/GENUS_THREE_CUBIC_MARKED_NORMS.md)
+
+**Exact scope:** The HG7 seed with cubic q_i=u_i*t^3+t^2+v_i*t+w_i has36 equations in44 coefficients, invertible12x12 auxiliary matrices, local dimension8 and etale projection onto all8 monic-octic coefficients. The moving infinity root specializes as D3=D2+infinity_minus and recovers the same torsion class. Explicit rational Hermite coordinates (ell,r,k) parametrize EACH ONE-ROW norm chart and reduce simultaneous matching to16 equations in24 coordinates. A one-row rational family changes geometric moduli. No simultaneous rational three-row curve or geometrically simple exact[3,3,3] example is supplied.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** SageMath10.9 exact internal replay passed. HG16-HG17 include QQ Cantor arithmetic, all36 combinations, direct finite-field counts through degree3 at11,19,43, the proved71-order cyclotomic cutoff, rational family identities, prime19 marking controls, denominator units and unequal geometric invariants. A separate targeted internal AI audit checked full function-field divisors, alternate cyclotomic-field gcds, Pade derivation and the specialization bridge. HG18 checks exact determinants/ranks, rational inverse interpolation, matching derivatives, moving infinity series and one-row nonisotriviality. No independent external replay, formal verification, external review, rank calculation or historical-priority claim is asserted.
+
+### ARITH-HEIMRATH-GAUSSIAN-POSITIVE-OCCUPANCY
+
+[Positive occupancy at every fixed order at the Gaussian mean spacing](arithmetic/HEIMRATH_CORRELATION_BRIDGES.md)
+
+**Exact scope:** For every fixed tau>0 and M>=1 a positive proportion of uniform integer starting windows of length floor(tau sqrt(log X)/K) contain at least M sums of two squares. This gives a positive liminf for every fixed factorial moment on dyadic or cumulative starts, independently of ZF and G.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and scoped primary-source checks.
+
+### ARITH-HEIMRATH-MIXED-FIELD-DIAGONAL-SIEVE
+
+[Unconditional suppression of coincident sites from distinct quadratic fields](arithmetic/HEIMRATH_MIXED_FIELDS.md)
+
+**Exact scope:** For a fixed mixed collection of ordinary norm indicators at m distinct offsets, the prime-square upper bound has exponent sum_(r=1..m)(1-2^(-ell_r)), where ell_r is the rank of the quadratic characters tested at position r. Coincident terms in short-window factorial moments of distinct fields contribute O((log x)^(-1/4)), and the superposition has simple subsequential limits.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and scoped primary-source checks.
+
+### ARITH-HEIMRATH-SAME-FIELD-OVERLAP-CONSTANT
+
+[Exact overlap intensities for binary quadratic form values](arithmetic/HEIMRATH_MIXED_FIELDS.md)
+
+**Exact scope:** For arbitrary fixed genera or classes the common-value count for two fields is b_ij x/sqrt(log x)+o(x/sqrt(log x)). Distinct fields have b_ij=0 with upper bound O(x/(log x)^(3/4)). In a common field, including nonmaximal orders, the exact leading coefficient is a singleton Bernays constant times the product of bad-place intersection-to-singleton mass ratios. The formula applies to any fixed finite common-field intersection and gives all exact nonempty label intensities by inclusion-exclusion.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and scoped primary-source checks.
+
+### ARITH-HEIMRATH-MIXED-FIELD-COVARIANCE
+
+[Exact limiting covariance of mixed quadratic-form counts under ZF and G](arithmetic/HEIMRATH_MIXED_FIELDS.md)
+
+**Exact scope:** On the common sqrt(log x) scale, arbitrary fixed genera or classes and any two bounded half-open intervals I,J have covariance tending to b_ij*|I intersect J|. The constant b_ij is the unconditional shared-value intensity, zero for two different fields. The distinct-shift contribution uses the fixed-genus logarithmic-shift pair theorem under the existing ZF and G imports.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and scoped primary-source checks.
+
+### ARITH-HEIMRATH-MIXED-FIELD-POISSON-CRITERIA
+
+[Signed joint Poisson criteria across distinct quadratic fields](arithmetic/HEIMRATH_MIXED_FIELDS.md)
+
+**Exact scope:** For one fixed genus or class label per distinct quadratic field, an order-k mixed factorial product in windows disjoint within each label has its independent Poisson limit if and only if (6) holds on its box. The criterion permits overlap of windows of different labels. All such criteria are equivalent to independent Poisson point processes of the Bernays intensities on the common sqrt(log x) coordinate.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and scoped primary-source checks.
+
+### ARITH-HEIMRATH-WINDOW-PALM-DIFFERENCE
+
+[Finite-window differences transfer factorial limits and one-window laws to represented starts](arithmetic/HEIMRATH_PALM_TRANSFER.md)
+
+**Exact scope:** For a fixed genus or class and all fixed lengths on its mean-spacing scale, the integer-start order-(k+1) factorial limit is equivalent to the represented-start order-k single-window limit. One-window Poisson laws at all lengths are equivalent for both sampling modes and give each rth following-neighbor distance a Gamma(r,1) limit.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and scoped primary-source checks.
+
+### ARITH-HEIMRATH-PROCESS-PALM-EQUIVALENCE
+
+[Full point process and joint successive gaps have equivalent Poisson limits](arithmetic/HEIMRATH_PALM_TRANSFER.md)
+
+**Exact scope:** For a fixed genus or class, convergence of the uniformly integer-based process to unit Poisson is equivalent to joint independent Exp(1) limits of every fixed consecutive gap block sampled at a represented value.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and scoped primary-source checks.
+
+### ARITH-HEIMRATH-PAIR-SERIES-POWER-SAVING
+
+[Power-saving average of the pair singular series for any fixed genus](arithmetic/HEIMRATH_INVERSE_GAP_MOMENTS.md)
+
+**Exact scope:** If r is the number of primes dividing 2d, then the normalized pair singular series satisfies sum_(h<=H) S_R(h)=H+O_d(H^(1-1/(r+1)) log(2H)). The finite part of sum_(h<=H) S_R(h)/h-log H therefore converges.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and scoped primary-source checks.
+
+### ARITH-HEIMRATH-INVERSE-GAP-MOMENT-ASYMPTOTICS
+
+[Critical and larger inverse-gap moments under ZF and G](arithmetic/HEIMRATH_INVERSE_GAP_MOMENTS.md)
+
+**Exact scope:** For any fixed genus or class with reciprocal density s_X, E G_X^(-1)=log s_X+O_d(1). For fixed sigma>1 the scaled inverse moment rho^(sigma-1) E G_X^(-sigma) tends to the explicit series sum_h S_R(h)/h^sigma. A converging subsequential gap law yields the finite-part constant in (7). All leading assertions depend on the pair imports ZF and G.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and scoped primary-source checks.
+
+### ARITH-HEIMRATH-FOLLOWING-NEIGHBOR-MOMENT-TRANSFER
+
+[Moment transfer for every fixed following-neighbor distance](arithmetic/HEIMRATH_INVERSE_GAP_MOMENTS.md)
+
+**Exact scope:** At represented starts the normalized distance to the rth following value has lower tail O_(d,r)(t^r) uniformly at large X, 0<t<=1. Its powers are uniformly integrable throughout -r<gamma<3/2 for arbitrary fixed d. If the single-window Poisson laws hold at all lengths, the rth distance has these moments converging to Gamma(r+gamma)/Gamma(r).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and scoped primary-source checks.
+
+### ARITH-HEIMRATH-GAUSSIAN-FIXED-THREE-POSITIVE-PATTERNS
+
+[Fixed Gaussian patterns with at most three required values](arithmetic/HEIMRATH_GAUSSIAN_FIXED_TRIPLES.md)
+
+**Exact scope:** For any fixed disjoint finite sets of integer offsets P,Z with |P|<=3, at least a constant times sqrt(X)/sqrt(log X) cumulative integer starts n<=X realize sums of two squares at P and failures at Z. The bound is unconditional and the excluded offsets may lie anywhere outside P.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and scoped primary-source checks.
+
+### ARITH-HEIMRATH-FIXED-QUADRATIC-PAIR-RECURRENCE
+
+[Unconditional quadratic pairs with prescribed missing positions](arithmetic/HEIMRATH_FIXED_QUADRATIC_PAIRS.md)
+
+**Exact scope:** For a fixed primitive positive definite integral binary form, fixed positive distance and finite excluded offsets, impose an optional fixed progression satisfying (1) at p|2dm. There are Omega_(data,epsilon)(X^(1-epsilon)) distinct cumulative starts realizing both positives in that class and all exclusions in the complement of every form of the discriminant. For m=1 the criterion is positivity of the genus pair singular series.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and scoped primary-source checks.
+
+### ARITH-HEIMRATH-PAIR-OCCUPANCY-GROWING-THIRD-COUNTERMODEL
+
+[Pair, occupancy and growing-window data leave the third moment undetermined](arithmetic/HEIMRATH_TRIPLE_COUNTERMODEL_PROPAGATION.md)
+
+**Exact scope:** Auxiliary deterministic triangular arrays with the finite CRT masks satisfy the uniform U(2) analogue, positive occupancy at every finite level, bounded critical moments and growing-window relative moment concentration. Their critical third factorial moment tends to 1+3 epsilon with either small sign of epsilon, while the mixed triples involving their periodic model tend to one.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and scoped primary-source checks.
+
+### ARITH-GENUS-THREE-COMPLETE-THREE-TORSION-FIELD
+
+[The maximal-three-rank example has a complete degree18 torsion field and field-growth classification](arithmetic/GENUS_THREE_THREE_TORSION_FIELD.md)
+
+**Exact scope:** For the fixed HG1 Jacobian, Q(J[3])=Q(zeta3,cuberoot2,cuberoot5) has degree18 and faithful mod3 image C3^2 semidirect C2 acting on three elliptic blocks by the forms a,b,a+b. All28 intermediate fields and their incidences are classified. For EVERY numberfield F the rational3-torsion dimension is3,4or6, with dimension4 exactly when F contains one of Q(zeta3,cuberoot2),Q(zeta3,cuberoot5),Q(zeta3,cuberoot10) but not the fullfield; dimension5 is impossible. Good-prime reduction dimensions3,4,6 have natural densities11/18,1/3,1/18. Every nontrivial rational quadratic twist has no rational 3-torsion. These statements concern this split Jacobian, not an arbitrary genus-three Jacobian or its Selmer/Sha size.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Exact SageMath10.9 canonical-checkout replay passed. HG19 has a separate internal derivation/checker completed before reading the main files, then targeted review; shared Sage arithmetic and prior communication are disclosed. HG20 includes written model/resolution and Neron lifting proofs plus exact graph/Smith/count certificates. This is not external review, independent external replay, formal verification or proof of priority.
+
+### ARITH-GENUS-THREE-SPLIT-SEMISTABLE-LOCAL-THREE-TORSION
+
+[Split semistable components determine local three-torsion but the proposed curve fails globally](arithmetic/GENUS_THREE_LOCAL_COMPONENT_OBSTRUCTIONS.md)
+
+**Exact scope:** For Cstar:y²=product_i=0..3((x-i)²-5^(3(i+1))), the explicit stable Z5 model has two rational genuszero components joined by four split nodes of thickness3,6,9,12. Its component pairing has SNF(3,3,150), Frobenius is trivial, and Jstar(Q5)[3^infinity]=C3^3 by unique 3-divisibility of the identity subgroup. Nevertheless Jstar(Q)[3]=0 by good13 order1840. Generally, prime-to-p torsion equals rational component torsion when the identity special-fibre group has order prime to that prime. In the split genus-three four-edge graph at p=2mod3, local3-rank3 occurs iff every thickness is divisible by3. These are necessary local rejection tests, not global existence.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Exact SageMath10.9 canonical-checkout replay passed. HG19 has a separate internal derivation/checker completed before reading the main files, then targeted review; shared Sage arithmetic and prior communication are disclosed. HG20 includes written model/resolution and Neron lifting proofs plus exact graph/Smith/count certificates. This is not external review, independent external replay, formal verification or proof of priority.
+
 ### ARITH-ABC-MODULAR-INDUCED-MATCHINGS-WITH-SMALL-MELLIN-MOMENTS
 
 [Exact additive matchings can have uniformly small nonprincipal moments](arithmetic/ABC_SHARED_SCALE_BILINEAR_TREE_HISTORIES.md)
@@ -73945,6 +75471,20 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal written proof in the stated scope.
+
+### ARITH-GENUS-THREE-SIMPLE-CRT-ELEMENTARY-THREE-TORSION-FAMILY
+
+[An explicit coefficient family has simple Jacobians and only elementary rational three-torsion](arithmetic/GENUS_THREE_CUBIC_GLOBAL_INTERSECTION.md)
+
+**Exact scope:** HG21b defines an explicit monic octic CRT family f=H+5^13*13*17*sum(z_j*x^j), where every rational z_j has denominator coprime to5*13*17. EVERY member is smooth genus3 with geometrically simple Jacobian and full rational torsion C3^r for some0<=r<=3; r is NOT determined. The local group at5 is exactly C3^3. Good13/17 orders2943,6912 give fullorderbound27 and a complete71-order root-ratio certificate proves absolute simplicity at13. The HG18 three-row problem in this region is24 explicit polynomial equations in32 rational variables plus stated integrality, nondegeneracy and independence conditions. No global marked point or marked local solvability in those charts is proved.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** SageMath10.9 exact internal replay passed: rank-zero genus-one gate with databases disabled, visible-section norms, CRT constants, direct13-extension counts, complete Frobenius root-ratio cutoff and universal denominator-cleared Hermite identity. Written Hensel and specialization steps supply the uniform statement. No independent external replay, external review, formal verification or historical priority is asserted. A targeted internal review and separate PARI/mwrank, function-field divisor, direct-count and alternate cyclotomic checks also passed; the retained review discloses its scope.
 
 ### Supporting statements and targets
 
@@ -74132,7 +75672,7 @@ Tracked obligations from the catalogue:
 | ARITH-FIXED-ASYM-LOCAL-NORMALIZATION | claim | proved / partial | Fix q >= 3, L = lcm(2,q), kappa = phi(q) = phi(L), and a fixed nonprincipal quadratic literal character chi modulo L, with zero values on nonunits. Let C_q contain 1 and integers with all prime factors 1 modulo q, and let A_chi contain 1 and integers with all prime factors satisfying chi(p) = 1. The exact main term is (2L/kappa) rho_F rho_G times the product over p not dividing L of D_p/(M_A,p M_B,p). The local congruence integrals retain common coefficient factors, zero cases and arbitrary valuations. They include p = 3 whenever 3 does not divide L. Literal residue means are a point mass at 1 for the first sequence and mass 2/kappa on the kernel of chi for the second, giving factor 2L/kappa regardless of chi(-1). A shift containing a prime of L is inadmissible and would have zero denominator. | [arithmetic/ASYMMETRIC_FIXED_MODULUS_THEORY.md](arithmetic/ASYMMETRIC_FIXED_MODULUS_THEORY.md): Sections 2 and 4: Q7-Q11 and Q17, including prime 3 and coefficient gcds |
 | ARITH-FREY-UNMARKED-POWER-TRACE-DENOMINATOR-OBSTRUCTION | claim | proved / partial | There are two four-vertex symmetric integral (q+1)-regular Ramanujan multigraphs with identical power traces and identical Chebyshev and nonbacktracking traces, whose primitive simple eigenlines have projector denominators with distinct 173-adic valuations, even on the degree-zero lattice. This is an abstract adjacency-lattice obstruction and does not assert such a pair in genuine Brandt modules. | [arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md](arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md): What unmarked Hecke power traces can determine |
 | ARITH-FROBENIAN-BINARY-SINGULAR-MOMENT | claim | proved / partial | For every fixed C>0 and Y>=1, sum_(N<=Y) S_C(N)^2 <<_C Y. The nonnegative squarefree divisor expansion has b(p)=2C/p+C^2/p^2 and gives the convergent bound Y product_p(1+2C/p^2+C^2/p^3). | [arithmetic/BINARY_SUMS_WITH_PRESCRIBED_PRIME_FACTORS.md](arithmetic/BINARY_SUMS_WITH_PRESCRIBED_PRIME_FACTORS.md): Singular-factor lemma FBS3 and its squarefree-divisor proof, F7 |
-| ARITH-FROBENIUS-TOWER-PRIMARY-INVARIANT-FACTORS | claim | proved / partial | Let A be principally polarized of dimension g over F_q and ell odd, ell coprime to q, q=-1 modulo ell, with rational ell-torsion rank at least g. Its ell-primary invariant factors are the plus Smith valuations each increased by v_ell(n) over F_(q^n), and for even n also the minus Smith valuations each increased by v_ell(n). Their base sums are v_ell(P(1)) and v_ell(P(-1)); minimal sums g force all base valuations one. | [arithmetic/GENUS_THREE_THREE_MARKED_ELLIPTIC_QUOTIENTS.md](arithmetic/GENUS_THREE_THREE_MARKED_ELLIPTIC_QUOTIENTS.md): Proposition HG16, Weil pairing, integral split and binomial power argument |
+| ARITH-FROBENIUS-TOWER-PRIMARY-INVARIANT-FACTORS | claim | proved / partial | Let A be principally polarized of dimension g over F_q and ell odd, ell coprime to q, q=-1 modulo ell, with rational ell-torsion rank at least g. Its ell-primary invariant factors are the plus Smith valuations each increased by v_ell(n) over F_(q^n), and for even n also the minus Smith valuations each increased by v_ell(n). Their base sums are v_ell(P(1)) and v_ell(P(-1)); minimal sums g force all base valuations one. | [arithmetic/GENUS_THREE_THREE_MARKED_ELLIPTIC_QUOTIENTS.md](arithmetic/GENUS_THREE_THREE_MARKED_ELLIPTIC_QUOTIENTS.md): Proposition HG6a, Weil pairing, integral split and binomial power argument |
 | ARITH-GAUSSIAN-CHARACTER-CONCENTRATION | claim | proved / partial | For arbitrary bounded bank-free cofactors, choose gamma=conjugateeta0 on the fixed Gaussian unit state. Exact-one-bank F has nonprincipalenergy>=c M^2/q \|sum_p eta0(p)\|^2. Thus a generic arbitrary-log-saving energy bound would imply pointwise short-prime cancellation for everyeta0. This does not disprove the estimate for actual Gaussian cofactors. Retaining the old uniformprimeinput also forces split-prime quadratic nonresidues belowexp(C log(q)^.25). | [arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md](arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md): ModuleH.5 GaussianCharacterConcentration and H.6 nonresidue implication |
 | ARITH-GAUSSIAN-WEIGHTED-REPLACEMENT | claim | proved / partial | Logicalimplication: if H.12 holds for the actual finite family of Gaussian centered/list coefficients at every requested fixed logarithmic precision, then ModuleE target-grid energy and the pointwise C4 leading term follow with graphG retained. The coefficient scope is restricted; no classical proof of H.12 is asserted. | [arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md](arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md): ModuleH.4 GaussianWeightedReplacement H.12 and its proof |
 | ARITH-GENUS-THREE-MESTRE-FERMAT-CUBIC-RATIONAL-POINTS | claim | proved / partial | The rational group of y^2=x^3+1 is cyclic of order six with points O,(-1,0),(0,+/-1),(2,+/-3). Exact mwrank upper bound zero and Sage proved rank zero with rank databases disabled, followed by complete rational torsion enumeration. Internal computation only. | [arithmetic/GENUS_THREE_MESTRE_DEGENERATIONS.md](arithmetic/GENUS_THREE_MESTRE_DEGENERATIONS.md): Lemma HG15a; [arithmetic/verify_genus_three_mestre_degenerations.py](arithmetic/verify_genus_three_mestre_degenerations.py): Rank-zero and complete rational-point certificate |
@@ -74141,6 +75681,8 @@ Tracked obligations from the catalogue:
 | ARITH-HASSE-RANK256-AND-FIXED-MAP | gap | open / partial | For the ORIGINALDT paired pencil, the rank-256 product has density-zero local solubility after every solvable arithmetic rational pullback. An infinite thin family or nonsolvable repair remains open. The concentrated Arala pencil supplies a separate infinite rank-256 Hasse family and a fixed threefold realization. | [arithmetic/ALTERNATING_WEIGHTED_COVERS_PRIORITY_AND_OPTIMAL_HASSE.md](arithmetic/ALTERNATING_WEIGHTED_COVERS_PRIORITY_AND_OPTIMAL_HASSE.md): Optimal uniform alternate-cover Hasse families; [arithmetic/NONZERO_BRANCH_RESIDUAL_S6_AND_SOLVABLE_PULLBACKS.md](arithmetic/NONZERO_BRANCH_RESIDUAL_S6_AND_SOLVABLE_PULLBACKS.md): OriginalDT solvable-pullback density obstruction |
 | ARITH-HECKE-PAIR-FINITE-CHECKS | claim | proved / partial | Exact internal finite checker:1600 tau coefficients from the q logarithmic derivative;40 normalized Hecke-convolution checks;612 finite CRT divisor-pair identities;320 rational local-Haar enclosures;4 Delta shift-one prime normalizations;23 prime-power checks against the q expansion. It also checks a(11)>1 and rejects optimized Python execution. No asymptotic estimate is tested. | [arithmetic/verify_squared_hecke_pairs.py](arithmetic/verify_squared_hecke_pairs.py): Executable finite-domain tests and explicit asymptotic_tested:false receipt |
 | ARITH-HECKE-ROUGH-MEANS-UNDER-AUT | claim | conditional / partial | Assuming AUT, for fixed full-level holomorphic f, y=exp((log X)^(2/5)), rough density kappa_y as defined in Section7, bounded periodic tests of period<=log^B X and smooth dyadic test weights with stated derivative budgets, the rough centered sum is O(T exp(-c log T/log y) log^C X), uniformly X^(2/5)<=T<=X^2. The contour proof uses the integer pole and deleted Euler factors; zeros of the symmetric-square numerator are not singularities. Exact records r<=exp(sqrt(log X)) retain a superlogarithmic margin after their crude multiplier bound. This is a conditional one-variable statement, not the prime-logarithmic-derivative frequency estimate or a full graph attachment. | [arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md](arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md): Section7 equationsH.17-H.18, contour proof and exact-record multiplier margin |
+| ARITH-HEIMRATH-INTEGRAL-GENUS-LOCAL-GLOBAL | claim | proved / partial | For fixed primitive positive definite integral binary form and n>0, representation over every Z_p by that form is equivalent to integral representation by a form in its proper genus. Rational Hasse–Minkowski and determinant-one local lattice patching preserve the given discriminant, including nonfundamental ones. | [arithmetic/HEIMRATH_CORRELATION_BRIDGES.md](arithmetic/HEIMRATH_CORRELATION_BRIDGES.md): Local membership and its rough component, rational vector and finitely modified local lattices |
+| ARITH-HEIMRATH-SINGLETON-POISSON-COUNTERMODEL | claim | proved / partial | There exists a stationary simple process on the real line having Poisson counts on each bounded interval, whose represented-point consecutive gaps are dependent. Every fixed sum of consecutive gaps has the matching gamma distribution in the countermodel. | [arithmetic/HEIMRATH_PALM_TRANSFER.md](arithmetic/HEIMRATH_PALM_TRANSFER.md): Why one-window laws leave the joint question, skew exponential block density and Palm inversion |
 | ARITH-HL-CLOSURE-ZERO-DENSITY | claim | proved / partial | Fivepositive-densitymultiplicativeEuler sets with2-adic valuationclasses1,2,0mod3 andtwoodd-onlysets, onforms x,y,x+y,x+2y-1,2x+y-1, haveactualsetwitnessesineveryfinitequotient butno globalpositivepoint. Normals pairwiseindependent, matrixsurjective, realbulkpositive. Only2-adicclosureparameterisx=y0; beta2=0. Individualdensities11/14,9/14,4/7,1/2,1/2 andallrho1. | [arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md](arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md): Theorem EulerClosureCounterexample H.13 and explicitwitnesses |
 | ARITH-HL-DENSE-EULER-CORRELATION | claim | proved / partial | Boundedmultiplicative0/1indicators with f_i(p)=1 outsidefiniteB and arbitraryhigherexponentrules satisfy uniformabsolute count volK X^d prod beta_p+o(X^d), for all nonzero affine normals and movingO(X)intercepts inpositivefixedbulk, d>=1. Pairwiseindependence isunnecessary. TruncateALLsmallprimevaluations, thenCRT; largep exclusions implyp² divides aform. Relativeexistence stillrequiresuniformpositiveleadingproduct. | [arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md](arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md): Theorem DenseEulerHardyLittlewood H.11 andelementarydoublelimitproof |
 | ARITH-HP1-TRANSVERSE-FERMAT-INTERSECTION-AND-ONE-SIDED-DIVISORS | claim | proved / partial | For HP1, the progression conic meets the Fermat curve transversely by the endpoint and gradient modulus tests. The two norm functions have ell-multiple divisors and distinct one-sided endpoint zeros. An ell-th root of a bounded-exponent product would have pole orders less than ell at both infinities and hence be a polynomial in the base parameter. | [arithmetic/ABC_COHERENT_HIGHER_PRIME_PROGRESSION_FIELDS.md](arithmetic/ABC_COHERENT_HIGHER_PRIME_PROGRESSION_FIELDS.md): Proposition HP1, conic transversality and endpoint divisor proof |
@@ -74270,7 +75812,7 @@ Tracked obligations from the catalogue:
 | EXT-ABC-KRICK-PARDO-SOMBRA-HEIGHT-BOUNDED-NULLSTELLENSATZ | claim | proved / partial | Theorem 1. An integer polynomial system with no common complex zero admits a polynomial combination equal to a nonzero integer. At fixed degree and ambient dimension this integer has logarithmic height O(log H) when all input coefficients are bounded by H. | [arithmetic/ABC_PRIVATE_BOUNDARY_VALUATION_GRIDS.md](arithmetic/ABC_PRIVATE_BOUNDARY_VALUATION_GRIDS.md): A fixed integer supports every root on a low-degree component |
 | EXT-ABC-LANIEWSKI-MULLER-EXACT-WRONSKIAN-IMAGE | claim | proved / partial | Section 4 computes the exact Wronskian image on the lattice of additive arithmetic derivatives and the optimal coefficient between the Wronskian and its operator norm, for a fixed primitive triple. | [arithmetic/sources/abc-laniewski-muller-2610.26490v1.pdf](arithmetic/sources/abc-laniewski-muller-2610.26490v1.pdf): Section 4 |
 | EXT-ABC-MASON-STOTHERS-POLYNOMIAL-DEGREE-RADICAL | claim | proved / partial | For pairwise coprime polynomials over characteristic zero with nonzero sum relation and at least one nonconstant term, the maximum degree is at most the degree of their product radical minus one. Browning–Verzobio, Lemma 2.7. | [arithmetic/ABC_DIVISIBLE_POWER_ROOT_PLANES.md](arithmetic/ABC_DIVISIBLE_POWER_ROOT_PLANES.md): One-parameter recovery and count |
-| EXT-ABC-MILNE-KUMMER-DEGREE-FROM-CLASS-SUBGROUP | claim | proved / partial | Milne, Fields and Galois Theory, Theorem 5.30. If the base contains the q-th roots of unity and has characteristic zero, adjoining the q-th roots of finitely many elements gives degree equal to the order of their generated subgroup modulo q-th powers. | [arithmetic/ABC_SHARED_BOX_FULL_POWER_RANK.md](arithmetic/ABC_SHARED_BOX_FULL_POWER_RANK.md): Stability under base change |
+| EXT-ABC-MILNE-KUMMER-DEGREE-FROM-CLASS-SUBGROUP | claim | proved / partial | Milne, Fields and Galois Theory, Theorem 5.30. If the base contains the q-th roots of unity and has characteristic zero, adjoining the q-th roots of finitely many elements gives degree equal to the order of their generated subgroup modulo q-th powers. | [arithmetic/ABC_SHARED_BOX_FULL_POWER_RANK.md](arithmetic/ABC_SHARED_BOX_FULL_POWER_RANK.md): Stability under base change; [arithmetic/sources/milne-fields-galois-510.pdf](arithmetic/sources/milne-fields-galois-510.pdf): Theorem5.30 and preceding primitive-root hypothesis, pp74-76 |
 | EXT-ABC-MONTGOMERY-VAUGHAN-BRUN-TITCHMARSH | claim | proved / partial | For x>0 and y>1, pi(x+y)-pi(x)<=2y/log y. | [arithmetic/sources/montgomery-vaughan-large-sieve-1973.pdf](arithmetic/sources/montgomery-vaughan-large-sieve-1973.pdf): Theorem 2, equation (1.12) |
 | EXT-ABC-MONTGOMERY-VAUGHAN-SHORT-PROGRESSION-BRUN-TITCHMARSH | claim | proved / partial | Montgomery–Vaughan, Theorem 2, equation (1.10). For reduced residue a modulo q and real x,y>0 with y>q, the count in (x,x+y] is at most 2y/(phi(q) log(y/q)). | [arithmetic/ABC_FINE_VALUATION_DIVISIBILITY.md](arithmetic/ABC_FINE_VALUATION_DIVISIBILITY.md): Prime degree indices also evade sparse signed grids |
 | EXT-ABC-MONTGOMERY-VAUGHAN-SPACED-ADDITIVE-LARGE-SIEVE | claim | proved / partial | The squared additive transforms at delta-spaced points on the circle are bounded by (length plus inverse spacing) times the coefficient square sum, with an absolute constant. | [arithmetic/sources/montgomery-vaughan-large-sieve-1973.pdf](arithmetic/sources/montgomery-vaughan-large-sieve-1973.pdf): Theorem 1, equation (1.4), p. 119 |
@@ -74341,6 +75883,8 @@ Tracked obligations from the catalogue:
 | EXT-BCK-UNIFORM-AFFINE-CURVE-BOUND | claim | proved / partial | An irreducible affine curve in A^n_Q of degree d>1 has O_n(d^2 H^(1/d) (log H)^kappa) integer points of height at most H, with an absolute logarithm exponent. | [arithmetic/sources/binyamini-cluckers-kato-2401.03982v2.pdf](arithmetic/sources/binyamini-cluckers-kato-2401.03982v2.pdf): Corollary 8 |
 | EXT-BCK-UNIFORM-PROJECTIVE-CURVE-BOUND | claim | proved / partial | Theorem 1 over Q bounds rational points of projective height at most H on an integral curve of degree d in projective n-space by c(n) d^2 H^(2/d) (log H)^12. | [arithmetic/sources/binyamini-cluckers-kato-2401.03982v2.pdf](arithmetic/sources/binyamini-cluckers-kato-2401.03982v2.pdf): Theorem 1 |
 | EXT-BELL-CHUELUECHA-WARNKE-SUNFLOWER-BOUND | claim | proved / partial | For all integers r,k>=2, any family of at least (Cr log k)^k distinct k-sets has an r-petal sunflower for an absolute C>=4. | [arithmetic/sources/bell-chueluecha-warnke-sunflowers-2009.09327v2.pdf](arithmetic/sources/bell-chueluecha-warnke-sunflowers-2009.09327v2.pdf): Theorem 1, p. 1, arXiv:2009.09327v2 |
+| EXT-BERNAYS-CLASS-GENUS-COUNTS | claim | proved / partial | For fixed negative discriminant d, every proper class and genus has positive-value count asymptotic to b(d)x/sqrt(log x), with one common b(d)>0. For C in R, the excess of R over C is O_(d,theta)(x/(log x)^(1/2+theta)) for 0<theta<1/h(d), theta<=1/4. The comparison is zero if each genus consists of one class. | [arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md](arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md): Bernays counting and the class–genus comparison; Bernays Part II pp. 91–92, 102, 117–129; Heimrath §2 Inputs A and B |
+| EXT-BERNAYS-EXCEPTIONAL-PRIME-INPUT | claim | proved / partial | Bernays gives two-way coprime composition in the primitive and unrestricted senses and the identification of a genus with a square-subgroup coset. The prime Dirichlet series of a class has leading log(1/(s-1)) coefficient 1/h(d) for a nonambiguous class and 1/(2h(d)) for an ambiguous class. Applies also to nonfundamental discriminants. | [arithmetic/HEIMRATH_CLASS_CORRELATIONS.md](arithmetic/HEIMRATH_CLASS_CORRELATIONS.md): Exceptional integers and the split-prime input, Bernays pp. 94, 96–97 and 120–122 |
 | EXT-BETREMA-ZVONKIN-PLANE-TREE-ROTATIONS | claim | proved / partial | For bicolored plane trees the cyclic order at every vertex and the two vertex colors are part of the isomorphism data; degree partitions have N+1 parts in total. This is primary context; the exact braid/color quotient in H4 is proved directly. | [arithmetic/sources/betrema-zvonkin-plane-trees-shabat-1996.pdf](arithmetic/sources/betrema-zvonkin-plane-trees-shabat-1996.pdf): Section3, pp50–51, plane isomorphism/color definitions and degree-partition lemma |
 | EXT-BEUKERS-SCHLICKEWEI-RANK-SUNIT-BOUND | claim | proved / partial | The solution count is at most 2^(8r+8) in the rational closure of a finitely generated rank-r subgroup of (C*)^2. | [arithmetic/sources/beukers-schlickewei-s-units.pdf](arithmetic/sources/beukers-schlickewei-s-units.pdf): Theorem 1.1, p. 189 |
 | EXT-BIERSTONE-MILMAN-CHARACTERISTIC-ZERO-LOG-RESOLUTION | claim | proved / partial | Theorems 1.6 and 1.10 give embedded resolution and make a pulled-back ideal a normal-crossings divisor by a finite composite of blowups with smooth centers in characteristic zero. Applied to a resolved variety and the boundary ideal, this supplies the good log models after spreading. | [arithmetic/sources/bierstone-milman-resolution-9508005v2.pdf](arithmetic/sources/bierstone-milman-resolution-9508005v2.pdf): Theorems 1.6 and 1.10 |
@@ -74450,6 +75994,14 @@ Tracked obligations from the catalogue:
 | EXT-HECKE-PASCADI-TRILINEAR-KLOOSTERMAN-FRACTIONS | claim | proved / partial | The dyadic bound of Pascadi arXiv:2611.34917v1 equation (4.11) applies with arbitrary complex coefficients, multiplier ±1 and L>=1; the shifted Hecke application uses theta=7/64 and handles either orientation by Poisson summation in the shorter modulus. | [arithmetic/sources/pascadi-kloosterman-fractions-2611.34917v1.pdf](arithmetic/sources/pascadi-kloosterman-fractions-2611.34917v1.pdf): Theorem 4.7 and its equation (4.11), pp. 41–42; dyadic M,N,A, arbitrary complex weights, L>=1 and multiplier ±1 |
 | EXT-HEEGNER-D43-D67-D163-CLASSICAL-HECKE-INPUTS | claim | proved / partial | For D=43,67,163 the stated maximal orders have discriminant D, principal projective stabilizer2 and mass(D-1)/12. Retaining all classes gives principal weight6/(D-1) and ramified point weight12/(D^2-1). Outside the discriminant and added level, the complement of all norm characters has all-ideal Hecke norm at most tau(m)sqrt(m). The imported ideal-class representative bound is (2/pi)sqrt(D). Actual primary statements and all changed specialization constants are separated from finite checking. | [arithmetic/sources/voight-quaternion-algebras-author.pdf](arithmetic/sources/voight-quaternion-algebras-author.pdf): 15.5.5/15.5.7 maximal orders;25.1.1 mass;14.7.4,28.5.3 norms/approximation;41.3.1/41.3.6 all-ideal operators; [arithmetic/sources/milne-ant308.pdf](arithmetic/sources/milne-ant308.pdf): Theorem4.3 printedp70/PDF72 ideal-class representative bound; [arithmetic/sources/jacquet-langlands-IAS-2026.pdf](arithmetic/sources/jacquet-langlands-IAS-2026.pdf): Theorem14.4 p248 and Section5 Proposition5.20 pp105-106; [arithmetic/sources/deligne-weil-I.pdf](arithmetic/sources/deligne-weil-I.pdf): Theorem8.2 p302/PDF31 arbitrary-level unramified weight-two roots |
 | EXT-HEEGNER-QUATERNION-ORDER-MASS | claim | proved / partial | For B=(-p,-1) of discriminant p with prime p=3 mod 4, O=Z[(1+i)/2]+Z[(1+i)/2]j is maximal. The inverse-projective-unit mass is (p-1)/12. Positive rational numbers are reduced norms. | [arithmetic/sources/voight-quaternion-algebras-author.pdf](arithmetic/sources/voight-quaternion-algebras-author.pdf): Examples 14.2.13 and 15.5.7, Theorem 25.1.1 and Main Theorem 14.7.4 |
+| EXT-HEIMRATH-CRT-IDENTITY | claim | proved / partial | For every fixed order k, averaging a truncated normalized local factor over all independent shifts modulo p^alpha gives exactly one, also allowing repeats. The full periodic product has complete residue mean one by CRT. | [arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md](arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md): The CRT average and Theorem 7.3; Heimrath Lemma 7.1 and (7.5) |
+| EXT-HEIMRATH-FRIEDLANDER-IWANIEC-HALF-SIEVE | claim | proved / partial | Theorem 1 and §2 apply to counts of divisibility by squarefree divisors with the stated dimension-one-half prime sum, sieve root bound, and summable remainders. The lower sieve itself does not impose a fundamental quadratic discriminant; for a polynomial sequence the remainders are controlled by the local root count. | [arithmetic/HEIMRATH_GAUSSIAN_FIXED_TRIPLES.md](arithmetic/HEIMRATH_GAUSSIAN_FIXED_TRIPLES.md): Counting the remaining norms; Friedlander–Iwaniec Theorem 1, printed pp. 1–2 and §2 |
+| EXT-HEIMRATH-GRAPH-LOGARITHMIC-DISPLACEMENT | claim | proved / partial | For every fixed C2, Definition 3.3 allows integer displacement k with 0<\|k\|<=(log x)^C2. Under the ideal norm, bank, coefficient and endpoint hypotheses, Theorem 3.5 and Corollary 3.11 are uniform in that k. The root returns to the integer position and the first endpoint in the corollary is mark-independent. | [arithmetic/sources/weighted-dilation-graphs-sep24-2026.pdf](arithmetic/sources/weighted-dilation-graphs-sep24-2026.pdf): Definition 3.3, Theorem 3.5, Corollary 3.11 and applicable Section 3 proof |
+| EXT-HEIMRATH-KIMMEL-KUPERBERG-CLUSTERS | claim | proved / partial | The q=1 specialization of the proof of Theorem 1 supplies, for each fixed number of bins M>=2 and sufficiently small fixed eta>0, at least a constant times X/sqrt(log X) distinct starting integers in (X,2X] with M sums of two squares within eta sqrt(log X)+O(1) forward, and with n+4 free of inert primes below X^xi for a fixed xi>0. The residue restriction and uniqueness of the tuple are retained. | [arithmetic/HEIMRATH_CORRELATION_BRIDGES.md](arithmetic/HEIMRATH_CORRELATION_BRIDGES.md): Positive occupancy at each fixed order; Kimmel–Kuperberg §2.4, (23), (24), (27), and (8)–(9) |
+| EXT-HEIMRATH-LOCAL-DENSITIES | claim | proved / partial | For primitive positive definite forms of each fixed negative discriminant d, the local value image for a genus, singleton masses and all translated intersections are determined at every prime by §§5–6, including p=2, all primes dividing d, and conductor primes. Prime-power truncation incurs absolute error at most k/p^alpha for odd p and 4k/2^alpha at 2; positive singleton masses at p\|2d are at least 1/6. | [arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md](arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md): Local densities at odd primes; Local densities at 2; Local regularity; Heimrath §§5–6 |
+| EXT-HEIMRATH-MR-SHORT-INTERVALS | claim | proved / partial | Applications use the unconditional clauses of Theorem 1.5 for positive number-field norm-form values, and Theorem 1.9 for 1-bounded real multiplicative functions with fixed (alpha,X^theta)-nonvanishing and h=h0 H(f;X), 2<=h0<=X^theta, theta<=1/16. Zero-frequency specialization uses the almost-real-valued clause. | [arithmetic/sources/matomaki-radziwill-2007.04290v1.pdf](arithmetic/sources/matomaki-radziwill-2007.04290v1.pdf): Theorem 1.5(i)–(ii), Definition 1.8 and Theorem 1.9, printed pp. 5, 7–8; proofs in §§11–13 |
+| EXT-HEIMRATH-PLAKSIN-GAUSSIAN-GAP-POWERS | claim | proved / partial | For increasing positive sums of two squares, sum of powers of gaps with starts <=X is O_gamma(X(log X)^((gamma-1)/2)) for each fixed 1<=gamma<2. Theorem 1 is used with the later correction. | [arithmetic/HEIMRATH_INVERSE_GAP_MOMENTS.md](arithmetic/HEIMRATH_INVERSE_GAP_MOMENTS.md): Positive powers in orders of the Gaussian field, Plaksin Theorem 1 and correction |
+| EXT-HEIMRATH-POISSON-MECKE-SLIVNYAK | claim | proved / partial | The stationary Poisson process of intensity one obeys the Mecke formula, and its Palm version is obtained by adding a point at the origin. This identifies the Palm transition and gap-cell inversion limits. | [arithmetic/HEIMRATH_PALM_TRANSFER.md](arithmetic/HEIMRATH_PALM_TRANSFER.md): Joint Palm convergence and its converse; Last–Penrose Theorems 4.1 and 9.4 |
 | EXT-HILBERT-FULL-ARITHMETIC-SPECIALIZATION | claim | proved / partial | For a monic irreducible polynomial over a number-field rational function field, a Hilbert set of parameters preserves its full arithmetic Galois group. Zywina Theorem1.1, retained author version30Nov2010 pp1-2, requires no regularity of the splitting field; the full-group set has the stated height density one. Applied also after dividing the degree-ten pencil by its constant leading coefficient9. | [arithmetic/sources/zywina-quantitative-hit-2010.pdf](arithmetic/sources/zywina-quantitative-hit-2010.pdf): Theorem1.1 and its height-density formulation, pp1-2; Theorem1.2 and discussion of regularity p2; [arithmetic/alternating_specialization_source_ledger.json](arithmetic/alternating_specialization_source_ledger.json): Number-field, irreducibility, monicity and nonregular-constant application |
 | EXT-HILDEBRAND-TENENBAUM-COMPACT-DICKMAN-ASYMPTOTIC | claim | proved / partial | The smooth-integer count Psi(x,y) is (rho(u)+o(1))x for u=log x/log y in a fixed compact subset of (0,infinity). | [arithmetic/sources/hildebrand-tenenbaum-smooth-1986.pdf](arithmetic/sources/hildebrand-tenenbaum-smooth-1986.pdf): Equations (1.1) and (1.5) |
 | EXT-HL-FINITE-EXCEPTIONAL-CHARACTERS | claim | proved / partial | Matthiesen2018 Cor4.2 applies to M_H, requiring primepowerbound and positive absolute prime mean beforeFmembership; H1,alpha rho/2,kceil16/rho²,kprime2 retain<=3kprimitivecharacters fromthree scales, with naturalEf logarithmicsavingrho/6. Prop5.1proof supplies fixed-conductor Wrefinement after stablemeans/Fmembership. | [arithmetic/sources/matthiesen-generalized-fourier-2018.pdf](arithmetic/sources/matthiesen-generalized-fourier-2018.pdf): Cor4.2p1322/proofpp1323-1324;Prop5.1proofpp1354-1355 |
@@ -74650,6 +76202,7 @@ Tracked obligations from the catalogue:
 | ARITH-ELLIPTIC-EXACT-COMMON-QUOTIENT-CORRELATION | claim | proved / partial | For the profinite rational group Pi and actual reduction kernels Kp,Kq, D=Pi/(Kp+Kq) has order d and pole-return intersection probability d/(\|Rp\|\|Rq\|); covariance is (d-1)/(\|Rp\|\|Rq\|). More general finite-prefix and branch probabilities are exact fibre-product sums over D, with the equivalent common-character Fourier identity. Reduction orders alone determine neither the common quotient nor conditional return positivity. | [arithmetic/ELLIPTIC_EXCEPTION_COMMON_QUOTIENT_MOMENTS.md](arithmetic/ELLIPTIC_EXCEPTION_COMMON_QUOTIENT_MOMENTS.md): ECM1 |
 | ARITH-FIXED-QUADRATIC-COEFFICIENT-RIGIDITY | claim | proved / partial | A nonconstant rational affine target line with a fixed irreducible monic quadratic factor and generically nonzero pi has constant pi, centered factor W^2+v in W=pi S, and 16pi^2 v^2+9pi-24v=0. Conversely every admissible pair gives exactly the affine line(1.3). | [arithmetic/FIXED_QUADRATIC_LINE_RIGIDITY.md](arithmetic/FIXED_QUADRATIC_LINE_RIGIDITY.md): Lemma 1.1 (a fixed factor forces a constant first coordinate) |
 | ARITH-MOVING-QUADRATIC-FACTOR-CHART | claim | proved / partial | On the open pi*u!=0, choosing q(W)=W^2+uW+v gives the explicit rational three-parameter quadratic-factor incidence chart in Proposition5.1. Its cubic coefficient equation determines the target; FMA3 still supplies the discriminant-resolvent and local conditions. No ambient parametrization of all Hasse targets is inferred from this chart alone. | [arithmetic/FIXED_QUADRATIC_LINE_RIGIDITY.md](arithmetic/FIXED_QUADRATIC_LINE_RIGIDITY.md): Proposition 5.1 (rational chart for noncentered quadratic factors) |
+| ARITH-GENUS-THREE-CIRCLE-MESTRE-INFINITY-OBSTRUCTION | claim | proved / partial | For rational distinct a,b,c with a+b+c=-1 and a²+b²+c²=3, abc-1 is never a rational cube. The square-discriminant gate maps to E:y²=x³-432, whose only rational points are O,(12,+/-36); the resulting cubic is irreducible. For the k2 node specialization, the three retained visible norm functions have the same residual divisor2Pplus+Pminus modulo3 and yield at most2directions through their multiplicative combinations. This is not an upper bound on the entire rational three-torsion group, nor an obstruction to every Mestre ansatz. | [arithmetic/GENUS_THREE_CUBIC_GLOBAL_INTERSECTION.md](arithmetic/GENUS_THREE_CUBIC_GLOBAL_INTERSECTION.md): Proposition HG21a and visible-section divisor equations3-4; [arithmetic/verify_genus_three_cubic_global_intersection.py](arithmetic/verify_genus_three_cubic_global_intersection.py): circle_obstruction and templates |
 | ARITH-CUBIC-RESOLVENT-ORDER-DISCRIMINANT | claim | proved / partial | For a non-Galois cubic numberfield L with quadratic resolvent K, Disc(L)=d_K*f^2 with f a positive integer. Even/odd terms of the embedding determinant yield an integral quadratic resolvent order whose index in O_K is f. These are maximal-order field discriminants. | [arithmetic/RANK_FIVE_DISCRIMINANT_CLASSIFICATION.md](arithmetic/RANK_FIVE_DISCRIMINANT_CLASSIFICATION.md): Lemma RDF2 |
 | ARITH-SECOND-LINE-EXACT-HEIGHT | claim | proved / partial | For reduced a=m/n!=0, the actual target z_(a+k/a) is represented by forms(6) with content 2^min(2v2n,15)*3^min(2v3m,3); its height is Q(m,n) divided by this content. | [arithmetic/FIXED_MAP_SECOND_LINE_COUNT.md](arithmetic/FIXED_MAP_SECOND_LINE_COUNT.md): Lemma SLC2 |
 | FOUND-RELATIVE-COMPILER | claim | proved / partial | The relative quadratic-gauge coefficient atlas and full marked finite-etale incidence are explicit in rankN>=3 over Q and the stated Hasse/base-invertibility extension; the normalized profile uses N-3 parameters. Generator-line choice-free stable descent fails generically at N>=5. | [foundations/verified/UNIVERSAL_RELATIVE_KELLER_MAP.md](foundations/verified/UNIVERSAL_RELATIVE_KELLER_MAP.md): Main statement and complete proof |
@@ -74692,6 +76245,8 @@ Tracked obligations from the catalogue:
 | ARITH-IMAGINARY-QUADRATIC-ABELIANIZATION-PRESERVING-TOWER-CUTS | claim | proved / partial | MP6: for imaginary quadratic K≠Q(sqrt(-3)), d=rk_3 Cl(K), marked primes l_i and 3-powers e_i≥1 killing their 3-primary ideal classes, impose Frob_(l_i)^(e_i)=1. Set b_i=e_i when e_i>1 and b_i=2 when e_i=1. If 1−dt+dt^3+sum_i t^(b_i)<0 for some 0<t<1, the quotient is infinite with the entire abelianization Cl(K)_(3) unchanged. If each marked class has exact order e_i, its decomposition group is C_(e_i). Conjugation-stable marked prime/exponent pairs give an extension Galois over Q. | [arithmetic/MIXED_THREE_POWER_CLASS_GROUPS_FROM_TWO_PRIME_FIBRES.md](arithmetic/MIXED_THREE_POWER_CLASS_GROUPS_FROM_TWO_PRIME_FIBRES.md): Lemma MP6, presentation, lifted cuts, closed commutator kernel, decomposition and symmetry proof |
 | ARITH-ABC-SPLIT-QUARTIC-FIXED-PRIME-EXCESS-BOUND | claim | proved / partial | For any fixed finite prime set S and any epsilon>0, the full S-part of uv(u−v)(u+v) is O(us u^epsilon), s=min(v,u−v), on coprime opposite-parity pairs. A strict deficit delta forces the excess supported outside S to be at least a constant times u^(delta−epsilon). | [arithmetic/ABC_SQUAREFREE_KERNEL_PROJECTIVE_LOCKS.md](arithmetic/ABC_SQUAREFREE_KERNEL_PROJECTIVE_LOCKS.md): A fixed set of primes cannot supply the excess |
 | ARITH-ABC-MIXED-COMPLETE-ROWS-KUMMER-CURVE | claim | proved / partial | For m distinct shifts and fixed coefficients and exponents q_i>=2, the resulting affine curve has degree (product q_i)/min q_i. Its common columns number O_{q,epsilon}(X^(1/product q_i+epsilon)) for complete values at most X. This also applies to affine terms with distinct zeros. | [arithmetic/ABC_DIFFUSE_FACTOR_GRAPH.md](arithmetic/ABC_DIFFUSE_FACTOR_GRAPH.md): The curve for several fixed complete rows |
+| ARITH-HEIMRATH-DISTRIBUTION-TRANSFER | claim | proved / partial | For fixed d, C in R and window length y=O(sqrt(log x)), class and genus counts at the same uniformly chosen integer differ with probability O_(d,theta)(y/(log x)^(1/2+theta)). A fixed finite vector of windows has the same limiting laws whenever one exists. | [arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md](arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md): Coupling of genus and class window counts; Heimrath §3 |
+| ARITH-HEIMRATH-U1 | claim | proved / partial | For each fixed d and genus and C0>0, the single-shift density divided by rho=N_R(x)/x tends uniformly to 1 for integer 0<h<=C0 sqrt(log x). | [arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md](arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md): Hypothesis U(k) and its normalization, singleton endpoint estimate |
 | ARITH-ABC-TAME-PUISEUX-EXACT-VALUATION-DIVISIBILITY | claim | proved / partial | Outside a polynomial-height support and boundedly many discriminant specializations, rational witnesses on a branch with least Puiseux denominator q satisfy q dividing the exact original valuation e. Tame inertia rotates the parameter and fixes the evaluated rational value among distinct roots. | [arithmetic/ABC_WIDE_COFACTOR_CONGRUENCES.md](arithmetic/ABC_WIDE_COFACTOR_CONGRUENCES.md): Exact divisibility on Puiseux branches |
 | ARITH-ABC-QUARTIC-PRIME-POWER-DETERMINANT-FIBRES | claim | proved / partial | For x<=O(Y), z<=O(Y^2), a unit twist gamma and prime p>=Y^(2-12/500), the congruences xz^4=gamma mod p^4 and x/z^4=gamma mod p^4 have respective bounds O_epsilon(Y^(21/25+epsilon)) and O_epsilon(Y^(3/4+epsilon)). Prime-power column divisibility forces a translated monomial determinant to vanish and bounded-degree plane curves control each block. | [arithmetic/ABC_OMITTED_COORDINATE_GRAPH.md](arithmetic/ABC_OMITTED_COORDINATE_GRAPH.md): Quartic congruence estimates; [arithmetic/verify_abc_quartic_determinant.py](arithmetic/verify_abc_quartic_determinant.py): prime-power determinant and height margins |
 | ARITH-ABC-AFFINE-THREE-ROOT-COVER | claim | proved / partial | For nonzero A,B,C, count Ax^p y^q+Bz^r+C=0 in a positive H-box with r>=5 by O_{p,q,r,epsilon}(X^epsilon H^(3/sqrt(r))) if the coefficients have absolute height O(X). A coefficient-uniform cover and the function-field three-term bound force nonconstant curves to have degree Omega(sqrt(r)). | [arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md](arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md): An affine surface after fixing a complete letter |
@@ -74736,6 +76291,7 @@ Tracked obligations from the catalogue:
 | ARITH-HECKE-DELTA-FULL-PAIR-GAUSSIAN-LOWER | claim | proved / partial | For every fixed B>0 the full Delta shift-one squared pair sum is at least a positive B-dependent constant times X (log X)^(-2) exp(B sqrt(log log X)). The application uses a fixed joint Gaussian box and the explicit Delta prime-power nonvanishing implication. | [arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md](arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md): Proposition DeltaPairGaussianLowerBound and (G1) |
 | ARITH-HECKE-SYMMETRIC-SQUARE-UNTWISTED-SUM | claim | proved / partial | For a fixed full-level normalized holomorphic cusp eigenform, sum_{n<=T}lambda_f(n^2)=O_f,epsilon(T^(1/2+epsilon)) and sum_{n<=T}lambda_f(n^2)/n=L(1,Sym^2f)/zeta(2)+O_f,epsilon(T^(-1/2+epsilon)). The uniform additive exponent remains 3/4. | [arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md](arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md): Section 2, equation (H.5) |
 | ARITH-HECKE-DELTA-QUADRATIC-BANK-MASS | claim | proved / partial | For b(p)=\|lambda_Delta(p)\|^2 in the actual subpower banks, 0<=b(p)<=4 and the known untwisted first prime moment gives sum b(p)/p=V_g+o(1). Cauchy-Schwarz and b^2<=4b yield 1+o(1)<=W_g/V_g<=4+o(1), hence fixed positive uniform bounds. No Sato-Tate or fourth-moment theorem is needed; this is not a high-frequency cancellation estimate. | [arithmetic/HECKE_WEIGHTED_BANK_COMPARISON.md](arithmetic/HECKE_WEIGHTED_BANK_COMPARISON.md): Section4 Delta specialization: harmonic first moment and Cauchy-Schwarz bounds |
+| ARITH-HEIMRATH-SINGULAR-SERIES | claim | proved / partial | For each distinct k-tuple the normalized local factor product converges absolutely among its nonzero factors, is taken to be zero if any factor vanishes, and is O_(k,d)((log log(\|Delta\|+3))^(k-1)). | [arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md](arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md): Local regularity and singular-series convergence; Heimrath Corollary 7.2 |
 | ARITH-HL-LEADING-CHARACTER-GAMMA | claim | proved / partial | For nonempty prime-residue supportS, rho=\|S\|/phiL, mu_eta=average_S eta: Re mu_eta=rho iff eta=1onS iff eta∈<S>perp. Absoluteequality allowsnontrivialphase; S3mod4 givesmu_chi4=-1/2. Leadingcoefficients are Gamma-normalized. These explicitly repair the two printed LM2.5(3a)/2.8 interfaces without changing earlier ownsubgroupconstants. | [arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md](arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md): Sections1-2 H.2-H.3, exact retained-edition source corrections |
 | ARITH-MINUS4-EVEN-LOCAL-CRITERION | claim | proved / partial | For the unfiltered prime-factor semigroup supported on primes 3 mod 4, all values are odd and both odd unit states modulo four occur. Every even target has simultaneous roots in every finite quotient: at good forbidden primes 1 mod 4 the unit-pair roots are positive, allowed-prime valuations are unrestricted, and CRT/Dirichlet words realize the generated full odd unit group. Odd targets have zero count identically. This is a finite-image criterion, not by itself a binary global-existence proof. | [arithmetic/PRIME_THREE_MOD_FOUR_SUMS.md](arithmetic/PRIME_THREE_MOD_FOUR_SUMS.md): Sections 1 and 6: finite factor two and the exact all-finite-quotient criterion |
 | ARITH-MINUS4-MARGINAL-EULER | claim | proved / partial | F_minus(s)^2=(1-2^(-s)) zeta(s) P3(s)/L(s,chi_-4), F_chi(s)=F_minus(2s)/F_minus(s), c_minus=sqrt(2 P3)/pi, and sum_(n<=X) chi(n) f(n)=-(pi c_minus/4) X/log^(3/2)X+O(X/log^(5/2)X). Both odd states have leading mass c_minus/2. The one-variable calculation uses the stated complex-parameter Selberg--Delange input or the explicit Hankel calculation; no binary correlation follows from it alone. | [arithmetic/PRIME_THREE_MOD_FOUR_SUMS.md](arithmetic/PRIME_THREE_MOD_FOUR_SUMS.md): Section 2, (M.3)-(M.4): Euler identities, Gamma factors and fixed marginal means |
@@ -75103,7 +76659,8 @@ Tracked obligations from the catalogue:
 | ARITH-ABC-TWO-TALL-TERMS-TAIL-AFFINE-INEQUALITIES | claim | proved / partial | On the dyadic band for the actual largest term, both it and the larger addend have exponent one in complete height. Label the shorter addend A and sort the two tall labels. This gives rigorous lower modulus bounds when freezing the entire tail of either tall letter, and height upper bounds for tail releases in any letter. Subset geometry and both residue/collision estimates remain valid for these aggregate tail selections. | [arithmetic/ABC_PAIR_DEVIATION_CERTIFICATE_AUDIT.md](arithmetic/ABC_PAIR_DEVIATION_CERTIFICATE_AUDIT.md): Exponent inequalities with both tall terms retained |
 | ARITH-ABC-SPLIT-QUARTIC-FIXED-ORDER-ROOT-EXCESS | claim | proved / partial | For L_i=A_i x_i^k_i with fixed positive A_i,k_i and sum 1/k_i>=2, let J=product x_i/rad(x_i). Then rad(uv(u−v)(u+v)) J >> u^(2−epsilon) unless exactly two unequal nontrivial orders are on long forms and the short form has order one. With no nontrivial orders, with two equal ones, or with at least three, J can be replaced by its part outside any fixed prime set. | [arithmetic/ABC_SQUAREFREE_KERNEL_PROJECTIVE_LOCKS.md](arithmetic/ABC_SQUAREFREE_KERNEL_PROJECTIVE_LOCKS.md): Fixed valuation orders and the short factor |
 | ARITH-ABC-SPLIT-QUARTIC-HYPERBOLIC-FIXED-ORDER-FINITENESS | claim | proved / partial | If L_i=A_i x_i^k_i with fixed positive A_i,k_i on the quartic factors and sum 1/k_i<2, there are finitely many coprime opposite-parity u>v>0. It is enough for all valuations of L_i outside one fixed set of primes to be divisible by k_i. | [arithmetic/ABC_SQUAREFREE_KERNEL_PROJECTIVE_LOCKS.md](arithmetic/ABC_SQUAREFREE_KERNEL_PROJECTIVE_LOCKS.md): The fixed cover and the real proximity estimate |
-| ARITH-GENUS-THREE-HG1-LOCAL-THREE-TORSION-TOWER-AT-17 | claim | proved / partial | For the good reduction of the HG1 Jacobian at 17, J(F_(17^n))[3^infty] is a product of three cyclic groups of order 3^(1+v_3(n)) for odd n and six such groups for even n. The smallest extension degree for full J[3^a] is 2*3^(a-1) for every a>=1. | [arithmetic/GENUS_THREE_THREE_MARKED_ELLIPTIC_QUOTIENTS.md](arithmetic/GENUS_THREE_THREE_MARKED_ELLIPTIC_QUOTIENTS.md): Application to HG1 following Proposition HG16; exact square-residue table at 17 |
+| ARITH-GENUS-THREE-HG1-LOCAL-THREE-TORSION-TOWER-AT-17 | claim | proved / partial | For the good reduction of the HG1 Jacobian at 17, J(F_(17^n))[3^infty] is a product of three cyclic groups of order 3^(1+v_3(n)) for odd n and six such groups for even n. The smallest extension degree for full J[3^a] is 2*3^(a-1) for every a>=1. | [arithmetic/GENUS_THREE_THREE_MARKED_ELLIPTIC_QUOTIENTS.md](arithmetic/GENUS_THREE_THREE_MARKED_ELLIPTIC_QUOTIENTS.md): Application to HG1 following Proposition HG6a; exact square-residue table at 17 |
+| ARITH-GENUS-THREE-HG11-FIVE-INTEGRAL-TWO-TORSION-BOUND | claim | proved / partial | For a rational HG11 parameter integral at5, the displayed septic has smooth reduction only for a=1 mod5. It factors there as irreducible degrees2+5, so J(F5)[2] has dimension1 and rational two-rank is at most1. Dropping only the modulo37 condition cannot yield [6,6]. Singular reduction of this particular model at5 and parameters with5 in the denominator remain outside this restriction. | [arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md](arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md): HG11: five-integral parameter restriction after the theorem; [arithmetic/verify_genus_three_two_norm_family.py](arithmetic/verify_genus_three_two_norm_family.py): All five residue classes and irreducible quadratic/quintic factorization |
 | ARITH-ABC-SPLIT-QUARTIC-CYCLIC-ORDER-DISCRIMINANT-LOSS | claim | proved / partial | On full-degree cyclic fibres the finite order–field discriminant difference outside S is sum_p ((1−1/k)m_p−1+gcd(k,m_p)/k) log p and can be proportional to log u on an explicit primitive family. The archimedean diagonal term is (1−1/k)log(u/s)+O(1). Combined with K7 this yields the arithmetic-discriminant inequality without constraining the field-discriminant deficit for such fibres. | [arithmetic/ABC_SQUAREFREE_KERNEL_PROJECTIVE_LOCKS.md](arithmetic/ABC_SQUAREFREE_KERNEL_PROJECTIVE_LOCKS.md): The normalization cost in the arithmetic discriminant |
 | ARITH-MORDELL-EXPLICIT-TAME-AND-WILD-KUMMER-BASIS | claim | proved / partial | For L=Q(sqrt(6)), choose norm(-p) generators pi_p and uniquely adjust p*pi_p by (5+2sqrt(6))^e modulo cubes so its sqrt(6) coefficient is divisible by 3. These give all tame ray coordinates; [5+2sqrt(6)] is the extra wild coordinate exactly when epsilon_R=1. Generator choices at a fixed prime ideal alter only cubes; conjugating the prime reverses the ray coordinate. | [arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md](arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md): Proposition MCT3, complete basis construction and norm/unit/local-three checks |
 | ARITH-MORDELL-RAY-PAIRING-EXPLICIT-HEISENBERG-FIELD | claim | proved / partial | For a=-35+15 sqrt(6), b=667+276 sqrt(6) and the exact cubic norm solution (2), the symmetrized Kummer construction (6)-(7) has a degree-54 quotient H/Q with group Heis_3 semidirect C_2, unramified outside 2,3,5,23, with abelianization Q(sqrt(-2)). For allowed q outside 5,23 the finite-field kappa(q) is the central coordinate of squared Frobenius, independent of both embedding choices. | [arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md](arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md): Coordinates and an exact norm solution; Explicit central symbol; The governing extension and its descent, equations (1)-(7) |
@@ -75137,6 +76694,7 @@ Tracked obligations from the catalogue:
 | C6-PRIME-QUOTIENT-AND-GCD-FILTER | claim | proved / partial | For odd prime N, every actual nonsingular selected-edge balanced six-cycle has a unique sigma=+/-1 and nonzero m with U-sigma V=mN, \|m\|<<T, gcd(U,V)\|m; the negative sign has m comparable to T. | [arithmetic/ERDOS_943_SIX_CYCLES.md](arithmetic/ERDOS_943_SIX_CYCLES.md): Lemma PrimeQuotientFilter |
 | ARITH-HECKE-REMAINDER-SECOND-MOMENT | claim | proved / partial | For every fixed 0<delta<1, Z=X^delta, the dyadic sum of \|r_f,Z(n)\|^2 is at least a constant times X log X. A matching upper bound holds for Z<=sqrt(X)/log^2(2X), hence exact order for 0<delta<1/2 and for logarithmically reduced square-root cutoffs with log exponent at least 2. | [arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md](arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md): Proposition HeckeRemainderSecondMoment, the prime times small integer sector and squared lcm identity |
 | ARITH-HECKE-TRUNCATED-PAIR | claim | proved / partial | For two fixed normalized full-level holomorphic cusp eigenforms and 1<=Z<=X, a_f,Z(n)=sum_{d\|n,d<=Z}lambda_f(d^2) satisfies sum_{n<=X}a_f,Z(n)a_g,Z(n+1)=C_f,g(1)X+O_{f,g,epsilon}(XZ^(-1/2+epsilon)+Z^2 log^4(2Z)). Taking Z=X^(2/5) gives O(X^(4/5+epsilon)). The main constant and form hypotheses are identical to the earlier 8/9 bound. | [arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md](arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md): Theorem HeckeTruncatedPairs and Section4; CRT expansion, double Dirichlet correction and bounded partial sums |
+| ARITH-HEIMRATH-THEOREM-7-3 | claim | proved / partial | For every fixed negative discriminant, genus and order k, the sum of S_R over strictly increasing integer k-tuples in (0,H) equals (H^k/k!)(1+O_(k,d)(1/log log H)). | [arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md](arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md): The CRT average and Theorem 7.3; Heimrath Theorem 7.3 |
 | ARITH-HL-EULER-COSET-MARGINALS | claim | proved / partial | For Eulerindicators coprimetoL, first-prime supportS positive and arbitraryhigher0/1rules, maximalratio r_eta=prod F_p(eta(p)/p)/F_p(1/p) is absconvergent/nonzero. Independentprime-squaredefects define π onG/<S>, and eachunitclassa has leadingmass c_f π(aH)/\|H\|. L10example hasunequal positive1/9masses, so H alone is not a uniformmask. | [arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md](arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md): Theorem EulerCosetMarginals H.4-H.5 andL10 example |
 | ARITH-HL-UNIFORM-PERIODIC-AP | claim | proved / partial | Uniform H.6 for q<=log^C X containingL/fullprimorial and y∈[sqrtX,X]. SW/Halasz excludes every nonmax inducedcharacter withrealpartgapDelta; 2018Cor4.2 retainsbounded3kterms; maximalfiniteEulerderivative/Hankelbounds verify moving-qGamma-normalizedcoprimality. AP=>stablemeans=>F=>fixedW is noncircular. No multivariable logarithmicrate inferred. | [arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md](arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md): Section3 complete Delta/HMT/3k/partialEuler proof |
 | ARITH-MINUS4-TWO-BRANCH-MODEL | claim | proved / partial | Under the same ZF input, the rough positive and negative character branches are both retained with arbitrary logarithmic centering at polylogarithmic moduli and smooth costs. Their analytic factor ratio is asymptotic to e^gamma log y, and the negative density is O((log X)^(-3/5)) relative to the positive one. D(n)=f(n_S)[M0(n_R)+chi(n_R)Mchi(n_R)]/V is nonnegative, O((log X)^(-3/10)), and exactly invariant under every allowed small prime, including repeated factors. Direct reciprocal-L and Hankel bounds supply the moving-cutoff uniformity; a fixed-function theorem is not used as a uniform moving-cutoff theorem. | [arithmetic/PRIME_THREE_MOD_FOUR_SUMS.md](arithmetic/PRIME_THREE_MOD_FOUR_SUMS.md): Lemma MinusFourInvariantModel; Section 3, (M.5)-(M.11) |
@@ -75184,6 +76742,9 @@ Tracked obligations from the catalogue:
 | ARITH-MS-FLAGSHIP-LEM-OLDER-QUADRATIC-FILTER | claim | proved / partial | For fixed quadratic splitting restrictions and fixed bad-prime coefficients/residue filters, the binary numerical-value count has order NJ/logN on every sufficiently large admissible target, using only classical completion and positive restoration. | [../results/pointwise-binary-splitting-semigroups/older-norm-route.tex](../results/pointwise-binary-splitting-semigroups/older-norm-route.tex): lem:older-quadratic-filter |
 | ARITH-FIXED-QUADRATIC-LINE-CLASSIFICATION | claim | proved / partial | All nonconstant rational affine target lines with one fixed irreducible quadratic factor are exactly (pi,v)=(1,3/4),(-2,3/4),(-2,-3/8). The first two retain Q(sqrt(-3)), the third Q(sqrt6). Only the first two can contain Hasse failures; moving quadratic factors are outside this exact classification. | [arithmetic/FIXED_QUADRATIC_LINE_RIGIDITY.md](arithmetic/FIXED_QUADRATIC_LINE_RIGIDITY.md): Theorem 3.1 (complete fixed-quadratic line classification) |
 | ARITH-ERDOS675-POWER-FREE-ROW-COLLISIONS | claim | proved / partial | Fix r>=2 and a,epsilon>0. For rows jp^r<=N with p>aY, Y=N^(1/r), and j r-free, primes q>=epsilon Y that can hit two different rows number o_(r,a,epsilon)(Y/log Y). A prime q>c_r N^(1/(r+1)) hits at most one site per bounded coefficient j. The collision curves are diagonal plane curves of degree r. | [arithmetic/ERDOS_675_SQUAREFREE_RETURNS.md](arithmetic/ERDOS_675_SQUAREFREE_RETURNS.md): ### Density and collisions between rows |
+| ARITH-HEIMRATH-DILUTE-CRITICAL-WINDOWS | claim | proved / partial | For any fixed d, genus or class and fixed 0<tau<=1, at the mean-spacing window of parameter tau the multiple-hit limsup is O_d(tau^2); the zero and singleton probabilities differ from 1-tau and tau respectively by at most O_d(tau^2) in limsup. | [arithmetic/HEIMRATH_CENTERED_CANCELLATION.md](arithmetic/HEIMRATH_CENTERED_CANCELLATION.md): Section 1, (2) |
+| ARITH-HEIMRATH-INVERSE-GAP-UNIFORM-INTEGRABILITY | claim | proved / partial | For every fixed negative discriminant and class or genus, uniformly for large X and 0<t<=1, P(G_X<=t)<<_d t for the first normalized gap G_X. Negative powers G_X^(-sigma) are uniformly integrable for fixed 0<sigma<1. | [arithmetic/HEIMRATH_INVERSE_GAP_MOMENTS.md](arithmetic/HEIMRATH_INVERSE_GAP_MOMENTS.md): Uniform small-gap estimates, (1) |
+| ARITH-HEIMRATH-UNCONDITIONAL-PROCESS-STRUCTURE | claim | proved / partial | Each fixed genus and class yields a tight rescaled point process with stationary, simple, intensity-one subsequential limits. A class and its genus have the same limits along each convergent subsequence. | [arithmetic/HEIMRATH_POISSON_MOMENTS.md](arithmetic/HEIMRATH_POISSON_MOMENTS.md): Joint Poisson laws, point processes and gaps, tightness, stationarity and simplicity argument |
 | ARITH-MS-FLAGSHIP-PROP-GR-ENERGY | claim | proved / partial | Under C1-C3 and the existing zero-free input, small-bank extraction and recordwise one-variable centering derive target-grid residue energy uniformly in target valuations and nonunit fixed-modulus gcd profiles, with the stated cofactor/modulus margin and physical arc width. Energy is a conclusion, not a comparison hypothesis. | [../results/pointwise-binary-splitting-semigroups/reflected-comparison.tex](../results/pointwise-binary-splitting-semigroups/reflected-comparison.tex): prop:gr-energy |
 | ARITH-SPARSE-FIXED-SHIFT-COMPARISON-ENERGY | claim | proved / partial | For fixed nonzero h and a centered bounded invariant endpoint satisfying C1-C3, the existing elementary additive-window/logarithmic Plancherel conversion, low-frequency record means and high-frequency selected-prime estimate give arbitrary logarithmic wide-major-arc energy saving. The scale is Y=x H1 H2, width polylog(x)/(abs(h) H1 H2), and cofactor Y/P exceeds x polylog(x) by every logarithmic factor. No reflected narrow-arc estimate is used at this width and no intermediate growing-sublinear-shift uniformity is claimed. | [../results/pointwise-binary-splitting-semigroups/fixed-shift-comparison.tex](../results/pointwise-binary-splitting-semigroups/fixed-shift-comparison.tex): prop:fixed-comparison-energy |
 | ARITH-SPLITTING-UNIFORM-ADDITIVE-WINDOWS | claim | proved / partial | For anyI⊂[0,1], Ax/N∈I multiplies the S.7 main by\|I\| with absolute error O(S_N log^-deltaN), uniformly inI. Relativeasymptotic requires \|I\|log^deltaN→infinity; no power-short windows. | [arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md](arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md): ModuleJ.6 QuantitativeAdditiveWindows |
@@ -75422,6 +76983,8 @@ Tracked obligations from the catalogue:
 | ARITH-HECKE-NEAR-SQUARE-ROOT-PRODUCT-SECTOR | claim | proved / partial | For fixed 0<kappa<1/20 and sufficiently small fixed delta>0, the contribution to the signed double-large term from d,e>X^(1/2-delta), de<=X^(1+kappa) is O(X^(1-xi)) for some xi>0. The bounds also allow further shortening either divisor interval. | [arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md](arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md): Equations (H.15d)–(H.15h), zero frequency, sharp gates and Pascadi exponents |
 | ARITH-HECKE-ONE-TRUNCATED-ENDPOINT | claim | proved / partial | For two fixed normalized full-level holomorphic cusp eigenforms and Z=X^(2/15), the two one-endpoint-truncated shift-one correlations equal C_f,g(1)X+O(X^(14/15+epsilon)). The mixed truncated/large-divisor sums each have the same error bound. For fixed Z=X^delta with 0<delta<1/5 both mixed terms are o(X). | [arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md](arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md): Theorem HeckeOneTruncatedEndpoint and (H.15a) |
 | ARITH-HECKE-SQUARE-ROOT-ONE-ENDPOINT | claim | proved / partial | For fixed full-level holomorphic forms, at Z=X^(1/3) the one-truncated pair is C_f,g(1) X+O(X^(5/6+epsilon)), and both mixed tails obey the same error. At Z=sqrt(X)/(log(2X))^L they have O_A(X/(log(2X))^A) errors for sufficiently large L. | [arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md](arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md): Averaged progression errors reach the square-root cutoff; consequences of (AP1) and the near-root logarithmic estimate |
+| ARITH-HEIMRATH-LABELLED-CRT-AVERAGES | claim | proved / partial | Fixed labels may vary by field, discriminant or genus across slots. The normalized singular-series mean on a fixed box dilated by T equals its volume times T^k, with error O(T^k/(log T log log T)); a fixed distinct labelled anchor set multiplies the free-slot volume by its own normalized series. | [arithmetic/HEIMRATH_MIXED_FIELDS.md](arithmetic/HEIMRATH_MIXED_FIELDS.md): Normalized local averages for labelled tuples, (4) and the anchor statement |
+| ARITH-HEIMRATH-CONDITIONAL-POISSON-IMPLICATION | claim | proved / partial | For arbitrary fixed d and genus, U(k) implies convergence of the kth genus factorial moment to tau^k at y rho -> tau. Under U(k) in all fixed orders the genus and each class converge in law to Poisson(tau). | [arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md](arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md): Factorial moments and conditional Poisson convergence; Heimrath Theorems 8.1, 1.2 and 1.1 |
 | ARITH-HL-FINITE-CHARACTER-CORRELATION | claim | proved / partial | For s>=2,d>=2 pairwise independent fixed nonzero affine normals, movingO(T)intercepts andfixedpositivebulk, Eulerindicators coprimetoevenL withnonemptyperiodicfirst-primeS_i and arbitraryhigher0/1exponents have H.8: volK*(prodci)*H_ell*T^d/log^(s-sumrho)+uniformo(natural scale). H_ell is H.7 finitecharacter sumofabsconvergentEulerproducts, with principalnu denominators, and H.9 nonnegativejointcoset interpretation. Relativeexistence requiresuniformpositiveH, not merelyclosureadmissibility. | [arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md](arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md): Theorem EulerHardyLittlewood H.7-H.9, phases and absolute prefix moments |
 | ARITH-SHARED-C12-POSITIVE-PROPORTION | claim | proved / partial | For every sufficiently large X, at least c2 X targets N in (X,2X], N=2 mod12, have T(N)>=c1 X/log^(9/4)X. Fixed-difference pairs a,a+12 are counted by the unconditional Iwaniec-Pomykala Theorem 1; coprimality is automatic. An ordinary C12 marginal interval gives the first moment, and the uniform upper bound plus target second moment gives the positive proportion by Cauchy-Schwarz. No ZF/G input, conditional all-target sum theorem or exact leading asymptotic is used. | [arithmetic/SHARED_SUMMAND_C12_CORRELATION.md](arithmetic/SHARED_SUMMAND_C12_CORRELATION.md): Theorem SharedC12PositiveProportion; Section 4, (ST.4)-(ST.5) |
 | ARITH-HECKE-WEIGHTED-MARKED-COMPARISON | claim | proved / partial | Under the exact scoped G and ideal-comparison inputs, original reciprocal-prime banks, bounded nonnegative prime weights b(p) with uniformly positive bounded quadratic masses W_g=sum b(p)^2/p, and invariant factors alpha,beta bounded by one, the harmonic raw self-pair admits the marked comparison with explicit scalars product_g(W_g/V_g)^(1-t_g). Physical L2 exponents and comparison coefficient costs are independent of the eventual fixed mark length. Zero b(p) is allowed. This is a bounded-factor self-case comparison, not a new label-law theorem, unbounded arithmetic tail estimate, automorphic frequency estimate or full shifted-pair asymptotic. | [arithmetic/HECKE_WEIGHTED_BANK_COMPARISON.md](arithmetic/HECKE_WEIGHTED_BANK_COMPARISON.md): Proposition HeckeWeightedMarkedComparison; normalized-vertex, shared-label and collision proofs |
@@ -75451,6 +77014,10 @@ Tracked obligations from the catalogue:
 | ARITH-FIXED-QUADRATIC-LINES-NO-INTEGER-TARGETS | claim | proved / partial | None of the three classified affine lines contains a point of Z^3: their coordinate relations are12c-9b=4,48c-9b=-224,96c+9b=8, each impossiblemod3. | [arithmetic/FIXED_QUADRATIC_LINE_RIGIDITY.md](arithmetic/FIXED_QUADRATIC_LINE_RIGIDITY.md): Corollary 4.2 (no integral targets on the fixed-quadratic lines) |
 | ARITH-THIRD-QUADRATIC-LINE-LOCAL-CLASSIFICATION | claim | proved / partial | For w_a=(2,8/3+128a/9,-1/6-4a/3), the fibre is everywhere locally soluble iff a is a nonzero rational cube, exactly its Q-point condition. For a!=0 its algebra is Q(sqrt6) x Q[Z]/(Z^3-a); the wrong quadratic resolvent excludes every noncube. At a0 only Q(sqrt6) survives. | [arithmetic/FIXED_QUADRATIC_LINE_RIGIDITY.md](arithmetic/FIXED_QUADRATIC_LINE_RIGIDITY.md): Theorem 4.1 (the third line is locally soluble only at rational cubes) |
 | ARITH-ABC-FIFTH-OCCUPANCY-FOURTH-MOMENT-59-29 | claim | open / partial | For each sign iota and epsilon>0, the fourth moment of \|Cl(Q(sqrt(iota d)))[5]\| over positive squarefree d<=X, excluding the rational field, is O_epsilon(X^(59/29+epsilon)). This is currently conditional on uniform residual occupancy PO7 throughout PO8. The current unconditional exponent remains 53/26. | [arithmetic/ABC_COHERENT_PRIME_PATH_HIGHER_ODD_TORSION.md](arithmetic/ABC_COHERENT_PRIME_PATH_HIGHER_ODD_TORSION.md): Prime occupancy with the field window retained, PO0--PO10 |
+| ARITH-HEIMRATH-HIGHER-INVERSE-MOMENTS-FROM-FIXED-TUPLES | claim | proved / partial | For r>=2 and sigma>r, the normalized inverse moment rho^(sigma-r) E G_(X,r)^(-sigma) converges to the fixed singular-series sum (9) if each distinct fixed (r+1)-tuple has its asymptotic. The implication needs no growing-shift asymptotic and transfers to classes. | [arithmetic/HEIMRATH_INVERSE_GAP_MOMENTS.md](arithmetic/HEIMRATH_INVERSE_GAP_MOMENTS.md): The fixed-tuple input for higher inverse moments, (9) |
+| ARITH-HEIMRATH-GAUSSIAN-ANCHORED-OCCUPANCY | claim | proved / partial | For every fixed r>=1 and lambda>0, a positive limiting lower proportion of represented Gaussian starts have at least r successive values within a forward window of length lambda times the mean spacing. | [arithmetic/HEIMRATH_PALM_TRANSFER.md](arithmetic/HEIMRATH_PALM_TRANSFER.md): Gap bounds from positive occupancy and pair variance |
+| ARITH-HEIMRATH-GAUSSIAN-ORDER-GAP-POWER-TRANSFER | claim | proved / partial | For every fixed class or genus of discriminant -4f^2, powers of the normalized first gap are uniformly integrable for -1<gamma<2. For positive powers use the contained dilated Gaussian norm sequence. | [arithmetic/HEIMRATH_INVERSE_GAP_MOMENTS.md](arithmetic/HEIMRATH_INVERSE_GAP_MOMENTS.md): Positive powers in orders of the Gaussian field |
+| ARITH-HEIMRATH-FINITE-UNION-VOID-CRITERION | claim | proved / partial | For a fixed genus or class, convergence of void probabilities to exp(-\|U\|) for finite unions of bounded half-open intervals with rational endpoints is equivalent to full scale-normalized Poisson point-process convergence. | [arithmetic/HEIMRATH_PALM_TRANSFER.md](arithmetic/HEIMRATH_PALM_TRANSFER.md): A criterion using voids in finite unions, (P.6) |
 | AKF-FIVE-ACTUAL-BOX-ESTIMATES | claim | proved / partial | For primitive full-k boxes the two side estimates, omitted-k and omitted-(k+1) all-height graph bounds, and J_k are valid. The (k+1) height loss vanishes; no old aggregate theorem or free interval radicand substitution is used. | [arithmetic/ERDOS_943_ALL_K_FULL_COHERENT_CYCLE_SAVINGS.md](arithmetic/ERDOS_943_ALL_K_FULL_COHERENT_CYCLE_SAVINGS.md): Section3 Equations8--12 |
 | AKF-ALL-BOX-COHERENT-SIX-CYCLE-COUNT | claim | proved / partial | Threshold balance Y=sqrt(D*L) in the original/complementary cover gives actual coherent C6 <<E*n^(w+epsilon), w=S+(xprime-k*x)^++(x-k*xprime)^+. No anticipated edge count, compactness or open frequency premise. | [arithmetic/ERDOS_943_ALL_K_FULL_COHERENT_CYCLE_SAVINGS.md](arithmetic/ERDOS_943_ALL_K_FULL_COHERENT_CYCLE_SAVINGS.md): Section4 Equation17 |
 | AKF-NONCOHERENT-ACTUAL-SIX-CYCLE-COUNT | claim | proved / partial | Actual omitted-base-k simple C6 noncoherent root products have count <<n^epsilon(n^(3S-1/k)+n^(6S-1)). Divisor-many ordered root allocations and nonzero determinant kappa1^3*kappa2^3*(U^k-V^k) uniquely recover all six canonical kernels. | [arithmetic/ERDOS_943_ALL_K_FULL_COHERENT_CYCLE_SAVINGS.md](arithmetic/ERDOS_943_ALL_K_FULL_COHERENT_CYCLE_SAVINGS.md): Section5 Equation19 and determinant |
@@ -75627,6 +77194,7 @@ Tracked obligations from the catalogue:
 | ARITH-SPLITTING-ORDINARY-BASIS-ORDER | claim | proved / partial | For proper H, C_H union{0} has exact asymptotic basis order min{s>=2: union_(j=2..s)jH=Z/L}, with d+1<=order<=L+1. Full H gives order2 ifLpower2, else3. For every q>=3, {0}unionC_q has exact orderlcm(2,q)+1: C4order5, C3order7, C12order13. A finite residue algorithm determines the order; no integer cutoff or exact initial exception list follows. | [arithmetic/SPLITTING_SEMIGROUP_LOCAL_GLOBAL.md](arithmetic/SPLITTING_SEMIGROUP_LOCAL_GLOBAL.md): Theorem SplittingOrdinaryBasisOrder G.8-G.9, finite algorithm and exact examples |
 | ARITH-SPLITTING-RELATIVE-BASIS-ORDER | claim | proved / partial | For subgroup H and C_H, put d=gcd(L,{h-1}), m=L/d, S=(H-1)/d. The exact least k>=2 covering every sufficiently large N=kmodd is min{k>=2:kS=Z/m}<=max(2,m-\|H\|+1). Every fixed later order also works. For H={+/-1}, evenL>=8, order=L/2-1, so no universal relative order. All claims are eventual, fixed-parameter consequences of Goldbach existence. | [arithmetic/SPLITTING_SEMIGROUP_LOCAL_GLOBAL.md](arithmetic/SPLITTING_SEMIGROUP_LOCAL_GLOBAL.md): Theorem SplittingRelativeBasisOrder G.7; increasing sumsets and sharp +/-1 family |
 | ARITH-X011-OCCUPANCY-FULL-FIVE-SELMER-SECOND-MOMENT-59-29 | claim | open / partial | For E=X_0(11), Cremona 11a1 (LMFDB 11.a2), negative squarefree radicands d with gcd(d,55)=1 and (d/11)=-1, X>=2 and every epsilon>0, sum_(\|d\|<=X) \|Sel_5(E^(d)/Q)\|^2 <<_epsilon X^(59/29+epsilon). This prospective improvement requires the open uniform occupancy estimate through the fifth-torsion fourth-moment premise. The current unconditional exponent remains 53/26. | [arithmetic/X011_FIVE_SELMER_MOMENTS_FROM_QUADRATIC_TORSION.md](arithmetic/X011_FIVE_SELMER_MOMENTS_FROM_QUADRATIC_TORSION.md): Conditional occupancy improvement, Corollary (Conditional five-Selmer second moment), (7) |
+| ARITH-HEIMRATH-FOLLOWING-NEIGHBOR-MOMENTS-GAUSSIAN-ORDERS | claim | proved / partial | For fixed d=-4f^2 and every fixed r, powers of the represented-start normalized distance to the rth following value are uniformly integrable throughout -r<gamma<2. Poisson one-window laws imply the same Gamma moment limits in that wider range. | [arithmetic/HEIMRATH_INVERSE_GAP_MOMENTS.md](arithmetic/HEIMRATH_INVERSE_GAP_MOMENTS.md): Moments of the distance to the r-th following value, applying the Gaussian-order positive-power input |
 | GAP-REFLECTED-PRIME-GAUSSIAN-NORM-POINTWISE | gap | proved / partial | The original moving-residue Type I and determinant-lattice minor-arc obligations are discharged by the pointwise continuation. The uniform all-target asymptotic with C(T) is established under the retained ZF hypothesis, which enters through the major arcs. | [arithmetic/REFLECTED_PRIME_NORM_POINTWISE.md](arithmetic/REFLECTED_PRIME_NORM_POINTWISE.md): Sections 1-4, exact Type I, (PN.8) and conditional assembly; [arithmetic/PRIME_PLUS_GAUSSIAN_NORM.md](arithmetic/PRIME_PLUS_GAUSSIAN_NORM.md): Sections 2-3, (PN.5) and original proof obligation |
 | AKF-SOLVED-MORRIS-EDGE-SELF-BOUND | claim | proved / partial | Actual selected simple edges have exponent C_k=max(4V/3,(6V+w)/5,V+S/2-1/(6k),V+S-1/6), from both cycle sectors and Morris1.5a with self-term solved by absorption. This is selected-edge count, independent of fixed-edge root multiplicity. | [arithmetic/ERDOS_943_ALL_K_FULL_COHERENT_CYCLE_SAVINGS.md](arithmetic/ERDOS_943_ALL_K_FULL_COHERENT_CYCLE_SAVINGS.md): Section5 Equation20 |
 | ADP-ALL-DEGREE-NEARLY-LINEAR-RESTRICTION | claim | proved / partial | For ANY fixed c_-,c_+>0, N comparable to T^5, the union over ALL integers d>=1 of the specified nonzero reduced diagonal Pade witnesses of height<=4T^2, with distinct unit kernels in[T,2T), has O_(eps,c_-,c_+)(T^(1+eps)) kernel pairs. Degree may be chosen per pair; squarefree kernels and unit numerator/denominator are optional additional restrictions. No statement bounds arbitrary rational witnesses in K_N(T). | [arithmetic/ALL_DEGREE_DIAGONAL_PADE_KERNEL_RESTRICTION.md](arithmetic/ALL_DEGREE_DIAGONAL_PADE_KERNEL_RESTRICTION.md): Theorem1;Section7 |
@@ -75977,6 +77545,9 @@ Tracked obligations from the catalogue:
 | ARITH-ASYM-UNIFORM-DIVISIBILITY | claim | proved / partial | For allowed b in C12 and c in A3, the count with b dividing m and c dividing l equals F_B(b) G_C(c) times N S_(Bb,Cc;ub,vc)(N)/(ubvc), plus O(N^(1-eta)) after the stated family-power reduction. A forbidden divisor makes the count zero. The estimate is uniform when B,C,u,v,b,c are each at most the specified N^(theta/10), or under a sufficiently small total-product bound. Powers are allowed; finite differences give exact prescribed valuations when every tested product stays in range. Summing N^epsilon_family events consumes that much of the error saving. | [arithmetic/ASYMMETRIC_UNIFORM_COEFFICIENTS.md](arithmetic/ASYMMETRIC_UNIFORM_COEFFICIENTS.md): Divisibility events, equation (6), exact prefactor and finite-difference consequences |
 | ARITH-MIXED-FIELD-GENUS-INVARIANCE | claim | proved / partial | Replacing either fixed form by one in its own genus leaves the mixed numerical-value count unchanged up to relative O(W1 Phi_B1+W2 Phi_B2) on sufficiently large common admissible targets. No genus identification across different discriminants. If both doubled groups are trivial, equality holds at every target. | [arithmetic/PRIMITIVE_NORM_DIFFERENT_FIELDS_CLASS_ERROR.md](arithmetic/PRIMITIVE_NORM_DIFFERENT_FIELDS_CLASS_ERROR.md): MixedFieldGenusInvariance, D.20 |
 | ARITH-COUPLED-MIXED-TWO-LARGE-PRIME-BOUND | claim | proved / partial | At z=N^(1/2-epsilon) and every sufficiently large target N=2 modulo 12, the sifted pairs having a component outside C12 number at most C0*epsilon^(5/4)*N J_12(N)/(log N)^(3/2). C0 is independent of 0<epsilon<1/100 and the onset may depend on epsilon. The same scale is comparable to R_0 V_N(z); square prime pairs and all target valuations are allowed. | [arithmetic/COUPLED_GAUSSIAN_EISENSTEIN_SIEVE.md](arithmetic/COUPLED_GAUSSIAN_EISENSTEIN_SIEVE.md): Theorem CoupledTwoLargePrimes, Sections 3–4 and equations (27)–(39) |
+| ARITH-HEIMRATH-GAUSSIAN-U2 | claim | proved / partial | For d=-4 the existing fixed/logarithmic Gaussian pair asymptotic implies U(2) in Heimrath’s additive density normalization, using the existing ZF and G route and the Gaussian one-point remainder. | [arithmetic/HEIMRATH_CORRELATION_BRIDGES.md](arithmetic/HEIMRATH_CORRELATION_BRIDGES.md): Existing correlations and precise scope, CK row and normalization below the table |
+| ARITH-HEIMRATH-CLASS-LOGARITHMIC-PAIRS | claim | proved / partial | The genus pair formula (1), including the explicit uniform additive error, holds with either or both genus indicators replaced by individual classes, for arbitrary fixed negative discriminants including different fields. In particular every class satisfies its U(2) with the genus series under these inputs. | [arithmetic/HEIMRATH_CORRELATION_BRIDGES.md](arithmetic/HEIMRATH_CORRELATION_BRIDGES.md): Statement, mixed class comparison immediately after equation (1) |
+| ARITH-HEIMRATH-SMALL-SPACING-COUNTS | claim | proved / partial | For any fixed genus or class and tau>0, empirical normalized next-gap probability up to tau lies in [tau-C_d tau^2,tau] in liminf/limsup. The pair theorem and prime-square triple upper bound yield the genus inequality; Bernays gives the deletion bound for classes. | [arithmetic/HEIMRATH_CORRELATION_BRIDGES.md](arithmetic/HEIMRATH_CORRELATION_BRIDGES.md): A small-window bound for nearest-neighbour gaps, equation (8) |
 | ARITH-MS-FLAGSHIP-THM-C12 | claim | proved / partial | Explicit C12+C12 unrestricted ordered numerical-pair asymptotic A12J12(N)N/log(N)^(3/2), positive target factor and logarithmic remainder on N=2 mod12; other classes vanish. | [../results/pointwise-binary-splitting-semigroups/theorems.tex](../results/pointwise-binary-splitting-semigroups/theorems.tex): thm:c12 |
 | ARITH-MS-FLAGSHIP-THM-LOCAL | claim | proved / partial | All finite-quotient representability is equivalent to the joint congruence/prime-divisor conditions, and is the criterion for every sufficiently large target. | [../results/pointwise-binary-splitting-semigroups/theorems.tex](../results/pointwise-binary-splitting-semigroups/theorems.tex): thm:local |
 | ARITH-THREE10-QUANTITATIVE-CORRELATION | claim | proved / partial | Let C consist of 1 and positive integers all of whose prime factors are 3 mod 10. Under the same fixed Dirichlet zero-free half-plane ZF and physical weighted-dilation root-moment input G, the ordered unweighted count R(N) on every sufficiently large even N is A J(N) N/log^(3/2)N times (1+O((log N)^(-1/32768))), uniformly in all target prime valuations. With F the set of odd primes not 3 mod 10, including 5, A=2c^2 product_(p in F)(1-(p-1)^(-2)), J(N)=product_(p\|N,p in F)(p-1)/(p-2), and c=Gamma(1/4)^(-1) lim_(s->1+) (s-1)^(1/4) F_C(s). Equivalently the finite factor modulo 10 is 15/8 when 5 does not divide N and 5/2 when it does. Odd targets have zero count and evenness is exactly finite-quotient admissibility. The prime density is 1/4 even though 3 generates the whole unit group. Four branch parameters 1/4,i/4,-1/4,-i/4, conjugated rough characters and fourth-root slot phases are retained. No general coset theorem, prescribed individual summand-state result or three-factor dependent correlation is inferred. | [arithmetic/PRIME_THREE_MOD_TEN_SUMS.md](arithmetic/PRIME_THREE_MOD_TEN_SUMS.md): Theorem PrimeThreeModuloTenCorrelation; target energy, scalar model and complete logarithmic error budget; [arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md](arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md): Modules G, E and J: transferred comparison hypotheses and precision order |
@@ -76107,6 +77678,8 @@ Tracked obligations from the catalogue:
 | ARITH-ABC-EXACT-VALUATION-RAYS | claim | proved / partial | On each collinear repeat ray, a prime dividing a free power factor on either copy lies in the intersection of their exact valuation groups, outside a fixed finite exceptional set. The minimum retained index in the intersection is the fullness of the ray multiplier, with seven for the tail. Disjoint groups leave only subpolynomially many multipliers. Both modular and short-strip counts yield affine branches. | [arithmetic/ABC_OMITTED_COORDINATE_GRAPH.md](arithmetic/ABC_OMITTED_COORDINATE_GRAPH.md): Exact valuation support in a mixed residue ray |
 | ARITH-ABC-SLICED-DIFFERENT-POWER-REPEAT-LATTICE | claim | proved / partial | With lifted root exponents rho1 and rho2 and lock exponent w>max(rho1,rho2), put t=rho1+rho2−w. A reduced-basis slicing and the affine rectangle bound improve the rank-two arm to t/2+min(r1/Q,r2/P). The collinear arm is unchanged. An exact unit profile improves the best same-lock unsliced cap 1073/2000 to 641/1200. | [arithmetic/ABC_OMITTED_COORDINATE_GRAPH.md](arithmetic/ABC_OMITTED_COORDINATE_GRAPH.md): Slicing the rank-two lattice for unequal lifted powers |
 | ARITH-MIXED-FIELD-REFINED-23-56-EXAMPLES | claim | proved / partial | Relative errors are O(ell^(7/6)/L^(1/3)) for minus23/Gaussian, O(ell^(1/8)/L^(1/4)) for minus56/Gaussian, and O(ell^(1/4)/L^(1/4)) for minus56/minus7. The last is a concrete failure of unconditional density halving. Minus23/Gaussian has an admissible attaining primorial sequence with J12=1, showing the product cannot be absorbed into a larger shadow-count normalization. | [arithmetic/PRIMITIVE_NORM_TARGET_FACTOR_REFINEMENT.md](arithmetic/PRIMITIVE_NORM_TARGET_FACTOR_REFINEMENT.md): Section6, three comparisons and normalization obstruction |
+| ARITH-HEIMRATH-ANCHORED-FIRST-MOMENT | claim | proved / partial | For every fixed genus or class, the expected number of further values in a window of fixed mean-spacing length lambda to the right of a uniformly chosen represented value tends to lambda. | [arithmetic/HEIMRATH_PALM_TRANSFER.md](arithmetic/HEIMRATH_PALM_TRANSFER.md): The finite difference in window length, (P.2) for k=1 |
+| ARITH-HEIMRATH-FOLLOWING-NEIGHBOR-LIMITING-TAIL | claim | proved / partial | For any fixed genus or class and r>=1, at every fixed t>=4r the limsup represented-start probability that the normalized rth following-neighbor distance exceeds t is at most 16r/t^2. The statement gives the corresponding bound for subsequential laws. | [arithmetic/HEIMRATH_PALM_TRANSFER.md](arithmetic/HEIMRATH_PALM_TRANSFER.md): Gap bounds from positive occupancy and pair variance, (P.5) |
 | ARITH-BALANCED-RECIPROCAL-FINITE-RATIONAL-CANDIDATE-PROCEDURE | claim | proved / partial | Construct the finite rational quotient, localize at its explicitgoodopen, remove nilpotents, find a separating primitive element by enumerating integerlinearforms, factor its squarefree minimalpolynomial overQ and recover rationalroots/coordinates. Each step terminates; raw quotientlengthbounds the separatingdegree. The degree26 quotient has7raw/13strong equations and rawlength290400; its full elimination and rationalpointlist have not been executed. | [arithmetic/BALANCED_RECIPROCAL_RATIONAL_QUOTIENT.md](arithmetic/BALANCED_RECIPROCAL_RATIONAL_QUOTIENT.md): Finite complete rational-candidate procedure |
 | ARITH-DEGREE26-BALANCED-RESIDUE-DEGREE-ONE-LOCAL-OBSTRUCTION | claim | proved / partial | Γ(F37)isempty: eta0 givesconstant30, squareeta reduces to thecompleteemptylabelledcensus, andall18nonsquareetas haveunitideals. UniformlocalintegralitythenΓ(L)emptyforallfiniteL/Q37 withresidueF37, arbitraryramification. InparticularΓ(Q37)empty; abalancedgoodmodeloveranumberfield cannot havearesiduedegree1primeabove37. | [arithmetic/DEGREE_TWENTY_SIX_RECIPROCAL_GLOBAL_OBSTRUCTION.md](arithmetic/DEGREE_TWENTY_SIX_RECIPROCAL_GLOBAL_OBSTRUCTION.md): Sections1-2 and residue-degree-one corollary |
 | ARITH-ERDOS943-LARGE-KERNELS-REQUIRE-CLASS-TORSION | claim | proved / partial | For a coprime representation under the ideal-class descent hypotheses, if max(b,d)>(4M rad(k)^2)^(1/3), the ramified-twist ideal class has nontrivial order dividing k, exactly k for odd prime k. In balanced primitive prime-power boxes all sufficiently large representations have fundamental ideal-class exponent. For odd perfect powers N=M^k at odd k>=3, balanced coprime representations require nontrivial k-torsion. | [arithmetic/ERDOS_943_PRIME_POWER_DESCENT.md](arithmetic/ERDOS_943_PRIME_POWER_DESCENT.md): Corollary LargeKernelsRequireTorsion |
@@ -76636,7 +78209,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-ELLIPTIC-CONDUCTOR-2GAMMA-LINEAR-MOMENT** (mathematical; open): For E(q) the number of Q-isogeny classes of elliptic curves of conductor q, prove sum_(q<=Q) E(q)^(2gamma)<<_epsilon Q^(1+epsilon) for Q>=2 and every epsilon>0, with gamma as in PTBW Theorem 1.12. This is implied by the sharp full quadratic 3-torsion second moment, hence by the AFM5 sharp degree-nine count or equivalent cubic-pair bound. No converse is asserted.
 - **VERIFY-ARITH-HURWITZ-FIXED-PROJECTION-EXTRACTION** (verification; open): Independently review Lemma 19: literal pair gathering with A and R fixed, split-lift conjugation, edgewise-to-pointwise projection rigidity, and CBC at an active attachment. Audit the all-complementary-braid application of Lemma 18 in Theorem 20 and the degree-thirteen base, two-leaf absorption and exact marking-removal dependencies. Current proof audit and five-checker replay are internal only.
 - **VERIFY-ARITH-MIXED-HURWITZ-ISOLATION-CONNECTIVITY** (verification; open): Independently review M1--M7: both Q^2 pruning identities, maximization and common complementary phases, unique-largest paired-leaf alignment, the three-way type obstruction, diagonal star induction, outside support in the five-move escape, degree-five boundary, all four pure degree-seven cores, mixed-nine completeness, one-anchor restoration, exact marking, monodromy and lifting conventions. Present proof audit and replay are internal only.
-- **GAP-ARITH-GENUS-THREE-SIMPLE-EXACT-SIX-SIX-TORSION** (mathematical; open): Find a smooth rational hyperelliptic genus-three curve with geometrically simple Jacobian and full rational torsion exactly (Z/6)^2. Two independent three-torsion markings and rational two-rank two are both required; exclude extra odd torsion and four-torsion. HG11 constructs only exact [3,3] and does not close this Müller–Reitsma exception.
+- **GAP-ARITH-GENUS-THREE-SIMPLE-EXACT-SIX-SIX-TORSION** (mathematical; proved / discharged): The explicit smooth degree-seven curve y^2=-2582630848*x^7+208927682544*x^6-824713407924*x^5+834992995021*x^4-1233258180*x^3+3062100*x^2+8000*x has a geometrically simple Jacobian over Q with EXACT full rational torsion (Z/6)^2. Two ramified marked cubic norm identities give independent three-torsion and rational branch points 0,2,infinity give two-rank two. Good-prime orders 1584,7128,84996 at11,19,43 have gcd36. Irreducible P11 and a complete root-of-unity-ratio exclusion certify absolute simplicity. The Mordell-Weil rank and entire Sha are not determined. This realizes the [6,6] exception in the inspected MR2023 statement; historical priority and external review are separate. HG17 also proves infinitely many geometric curve classes.
 - **GOAL-ARITH-INDEX-TWO-MIXTURE-CONNECTIVITY** (mathematical; proved / discharged): Determine literal, absolute and fully marked connectivity for all fixed-full-cycle minimal tuples with arbitrary counts of Ts and DTs; prove extraction/restoration and classify the genuine index-two exceptions and monodromy/lifting conventions.
 - **VERIFY-ARITH-INDEX-TWO-MIXTURE-PROOF** (verification; open): Review A1–A11: the maximum over all Ts, preservation under arbitrary complementary factors, phase containment and aligned leaves, noncircular induction/restoration, Q^5 support scope, stabilizer image S_k x S_m, pure-PB exceptions, monodromy, Fried lift convention, higher-index families and the complete nonminimal lifting split. Present audit and execution are internal only.
 - **GAP-ARITH-HIGHER-INDEX-DISCONNECTED-TREE-FACTORS** (mathematical; open): For everyN and every nonidentity finite passport with index sumN-1 and fixed full-cycle product, classify all components with precise literal/absolute/marked conventions, actual monodromy, blocks, deck and genuine lifting invariants. Unrestricted connectivity is false. Existing index-two, pure-DT, r<=2, proper-primitive exceptions, involution/simple, single-cycle-tail and stable Hermite results retain their exact scopes. Return transport gives complete fibre2/3/4 and cyclic-inner criteria with inherited obstructions. The first-deficit determinant reduction remains exact, and Z1-Z5 now close all k2 positive first deficits: oneS_N component forp>=5, plus Y's sole p4 repeated-pair quadratic exception, with all markings/groups/counts. First deficits withk>=3, deeper deficits, zero-simple passports, remaining primitiveS_N/A_N components, larger noncyclic return fibres and a complete reduced lifting classification remain open outside resolved families. The overall objective remains a complete component classification.
@@ -76665,6 +78238,30 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-POLYNOMIAL-DUPLICATED-CYCLE-PATH-NORMALIZATION** (verification; open): Audit X1-X4:four-core completeness, literal capture identity, synchronized twist/relabeling, every nonzero matching phase, independent path-distance control, heavy-exchange distance complements, unchanged complementary cycles, canonical path uniqueness, directS_N proof, aligned lifts and exact full literal/absolute counts. Current proof audit and replay are internal only.
 - **VERIFY-ARITH-POLYNOMIAL-TWO-CYCLE-PAIR-PURE-NORMALIZATION** (verification; open): Audit Y1-Y5:unequal four-core completeness; all support mismatches includingO/B inverse exchange; periodic word rigidity; role reattachments; distance complements; canonical normalization; pure braid bookkeeping; aligned pure lift anchors; literal centralizer conversion; exact sizes and3+1 primary input. Current audit/replay is internal only.
 - **VERIFY-ARITH-POLYNOMIAL-TWO-HEAVY-FIRST-DEFICIT** (verification; open): Audit Z1-Z5:hub cut-side invariance and gathering, outside creation, exclusive-buffer deletion, both leaf transfer colors, three-edge/capacity graph proof, cycle-role selection, Lj+1 pure component rotation, primary labeled poles/zeros/nonresonance and collision removal, cabling residual centralizer, phase correction, pure-marking stabilizers and exact factorial counts. Current audit/replay is internal only.
+- **GAP-HEIMRATH-U-ALL-ORDERS** (mathematical; open): For every fixed negative discriminant, its genus R, each fixed k>=3 and C0>0, max |rho_k/rho^k-S_R| over distinct shifts in (0,C0 sqrt(log x)] tends to zero.
+- **GAP-HEIMRATH-U2-ALL-GENERA** (mathematical; proved / discharged): For each fixed negative discriminant and genus, U(2) is absolute o(1) for rho_2(h;x)/rho^2-S_R(h), uniformly in distinct shifts in (0,C0 sqrt(log x)] for each fixed C0. The available proof uses ZF and G.
+- **GAP-HEIMRATH-AVERAGED-ALL-ORDERS** (mathematical; open): For every fixed d, genus, positive window length and fixed k>=2, the single span-weighted average in (7) tends to zero; only net signed cancellation is required.
+- **GAP-HEIMRATH-GAUSSIAN-THIRD-FACTORIAL** (mathematical; open): For each fixed tau>0 the average third falling factorial at the Gaussian mean spacing tends to tau^3. The existing all-centered triangular sum is sufficient and necessary with the lower moments already proved along the ZF and G route.
+- **GAP-HEIMRATH-GAUSSIAN-AVERAGED-ALL-ORDERS** (mathematical; open): For d=-4 and every fixed tau>0 and order k>=3 the signed mean-spacing window average of actual minus local k-point terms in (7) is o(1). Orders one and two are handled by the existing CK route.
+- **GOAL-HEIMRATH-GAUSSIAN-POISSON** (mathematical; open): For every fixed tau>0 the number of positive sums of two squares in a uniformly based mean-spacing window tends in law to Poisson(tau).
+- **GOAL-HEIMRATH-GENUS-AND-CLASS-POISSON** (mathematical; open): For every fixed negative discriminant and genus or class, each fixed mean-spacing window has limiting count law Poisson(tau). The project seeks an unconditional arithmetic proof.
+- **VERIFY-ARITH-GENUS-THREE-SIMPLE-EXACT-SIX-SIX-TORSION** (verification; open): Independently replay and externally review HG16-HG17: ramified divisor support, rational torsion independence, full order bound, proved complete root-of-unity cutoff, specialization of endomorphisms, primitive denominator units, prime19 support conditions, and geometric invariant. The two current AI passes and all replays are internal; historical priority remains unestablished.
+- **VERIFY-ARITH-GENUS-THREE-CUBIC-MARKED-NORM-CHART** (verification; open): Review HG18 auxiliary determinants, formal versus rational interpretation, fixed-pole-bundle divisor across u=0, finite-etale independence, inverse Hermite chart, and nonconstant one-row moduli. No actual simultaneous rational deformation has been produced.
+- **GAP-HEIMRATH-MIXED-FIELD-HIGHER-BOXES** (mathematical; open): For one label per distinct quadratic field, every fixed k>=3 and family of bounded windows disjoint within each label, prove the signed mixed box estimate (6). Lower orders on the current route are supplied by Bernays and the mixed pair theorem using ZF and G.
+- **GOAL-HEIMRATH-MIXED-FIELD-POISSON** (mathematical; open): For one fixed genus or class label per distinct imaginary quadratic field, the joint rescaled processes converge to independent homogeneous Poisson processes of the Bernays intensities.
+- **GAP-HEIMRATH-GAUSSIAN-ANCHORED-SECOND** (mathematical; open): For each fixed lambda>0, take a uniformly chosen positive sum of two squares a<=X and count further sums of two squares in (a,a+floor(lambda*sqrt(log X)/K)]. Prove the second falling factorial expectation tends to lambda^2. By finite differences this is equivalent to the third integer-start factorial limit at all fixed lengths.
+- **GOAL-HEIMRATH-REPRESENTED-START-POISSON** (mathematical; open): For all fixed negative discriminants, genera, classes and fixed lengths lambda>0, the count of future values relative to a uniformly chosen represented integer converges to Poisson(lambda).
+- **GOAL-HEIMRATH-FOLLOWING-NEIGHBOR-GAMMA** (mathematical; open): For any fixed genus or class and each fixed r>=1, the normalized distance from a uniformly chosen represented value to its rth following value tends to Gamma(r,1). This is a joint assertion over the marginal indices r, with a separate weak limit for each r.
+- **GOAL-HEIMRATH-QUADRATIC-POISSON-PROCESS** (mathematical; open): For all fixed d, genus and class, the rescaled value point process at a uniformly chosen integer tends to the unit-rate homogeneous Poisson process.
+- **GOAL-HEIMRATH-JOINT-EXPONENTIAL-GAPS** (mathematical; open): For all fixed d, genus and class, at a uniform represented start each fixed finite block of normalized consecutive gaps converges to independent Exp(1) variables.
+- **GAP-HEIMRATH-FINITE-UNION-VOIDS** (mathematical; open): For all fixed d, genus and class, every finite union U of bounded intervals with rational endpoints has scaled integer-start void probability tending to exp(-|U|).
+- **GAP-ERDOS675-FIXED-POSITIVE-TUPLE-LOWER** (mathematical; open): For every fixed N, let k_N count the positive positions in the initial Gaussian block and let S_N(X) count all untranslated-start all-positive occurrences at those prescribed positions. Prove limsup (log X)^((k_N+1)/2) S_N(X)/X=infinity. A natural-scale fixed tuple lower bound is sufficient.
+- **GAP-HEIMRATH-GAUSSIAN-ANCHORED-VARIANCE** (mathematical; open): For each fixed lambda>0, sample a uniformly chosen positive sum of two squares a<=X. The variance of the count of further sums of two squares in the next floor(lambda*sqrt(log X)/K) integers tends to lambda.
+- **GAP-HEIMRATH-ANCHORED-MIXED-BOXES** (mathematical; open): For every fixed genus, each fixed order and disjoint bounded future windows, the signed averaged anchored error in (9) of the factorial-moment note is o(rho), with rho the density of represented values.
+- **VERIFY-ARITH-GENUS-THREE-COMPLETE-THREE-TORSION-FIELD** (verification; open): Externally review HG19 field equality, basis signs, 28field lattice, arbitrary-numberfield fixedspace argument, exact Chebotarev densities and all-quadratic-twists corollary; separately replay certificates. Internal separate derivation and targeted review passed. Classical Fisher mechanism is explicitly acknowledged; historical priority is not established.
+- **VERIFY-ARITH-GENUS-THREE-LOCAL-COMPONENT-CRITERIA** (verification; open): Review HG20 stable model, completed node equations, regular resolution, Frobenius-fixed components, unique-divisibility lifting, general obstruction sequence and exact finitefield rejection. Internal replay passed; no global maximal3torsion existence follows from local data.
+- **GAP-ARITH-GENUS-THREE-CRT-MARKED-INTERSECTION** (mathematical; open): Find rational coefficients in equations8-9 with z_j denominators coprime5*13*17, c_i nonzero and HG18 coprimality, whose three marked order3classes have27distinct combinations. This restricted problem is open; even simultaneous marked local solvability in the chosen monic charts at5,13,17 has not been established.
+- **VERIFY-ARITH-GENUS-THREE-CUBIC-GLOBAL-INTERSECTION** (verification; open): Audit HG21a rankzero gate and its narrow scope, visible divisor residues, HG21b Hensel factorization and thickness stability, full torsion bound/exponent, complete Frobenius simplicity and denominator-cleared equations. Internal exact checks pass; no r=3 specialization has been proved.
 
 Tracked obligations from the catalogue:
 

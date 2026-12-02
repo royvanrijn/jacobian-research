@@ -353,6 +353,10 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | Common partial degrees through twenty-three force planar inversion | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_THREE.md) |
 | A quartic polynomial generic-fibre chart with bounded top coefficient suffices for sextic inversion | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_THREE.md) |
 | Equal local tensor prices and exact Engel index allow different inverse degrees | Internal result | proved | [Source](subtree-shuffling/TENSOR_PRICE_ENGEL_OBSTRUCTION.md) |
+| Common partial degree twenty-four leaves only (16,24) | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_FOUR_PASSPORTS.md) |
+| The degree-28 leading factor in (16,24) forces five marked covers | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_FOUR_PASSPORTS.md) |
+| Both degree-108 Laurent polygon systems have exact exclusions | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_FOUR_PASSPORTS.md) |
+| The gcd-six mixed leading factors have a three-point residue passport | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_FOUR_PASSPORTS.md) |
 
 **Computed obligations:** 28 unresolved; 8 resolved within their exact scope.
 

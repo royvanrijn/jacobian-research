@@ -528,6 +528,8 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Exact quadratic dual bound for central mass in the signed trial comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CENTRAL_MASS_DUAL.md) |
 | Unrestricted balanced three-cell Gaussian simplex inequality through 339/500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CENTRAL_SHIFT_BOOTSTRAP.md) |
 | Balanced low-influence three-candidate Plurality Is Stablest through 339/500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CENTRAL_SHIFT_BOOTSTRAP.md) |
+| Unrestricted balanced three-cell Gaussian simplex inequality through 69/100 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONDITIONAL_CENTRAL_SHIFT_BOOTSTRAP.md) |
+| Balanced low-influence three-candidate Plurality Is Stablest through 69/100 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONDITIONAL_CENTRAL_SHIFT_BOOTSTRAP.md) |
 | Dimension reduction and simultaneous domination for finite Gaussian noise profiles | Internal result | proved | [Source](../plurality-stability/GAUSSIAN_NOISE_PROFILE_DIMENSION_REDUCTION.md) |
 | Exact reduction for continuum Gaussian noise objectives of finite negative index | Internal result | proved | [Source](../plurality-stability/GAUSSIAN_NOISE_PROFILE_DIMENSION_REDUCTION.md) |
 | A strict adaptive agreement gap at every Gaussian reveal time | Internal result | proved | [Source](../plurality-stability/GAUSSIAN_POSTERIOR_PARTITION_COMPATIBILITY.md) |
@@ -975,6 +977,79 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | A centroid mirror requires the other labels to share a reflected fiber | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CENTROID_MIRROR_MISMATCH.md) |
 | Compact simplex ties admit a fixed narrower-Gaussian moment comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMPACT_XRAY_BRANCH.md) |
 | A moving compact stationary branch must satisfy simultaneous weighted projection and Jacobi equations | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMPACT_XRAY_BRANCH.md) |
+| The translation sign cut forces ordered fibers when two cyclic pair speeds have the same weak sign | Internal result | proved | [Source](../plurality-stability/THREE_CELL_DIRECTIONAL_INTERFACE_SIGNS.md) |
+| A pair with parallel normals forces exclusive fibers and unbounded strict-winner components | Internal result | proved | [Source](../plurality-stability/THREE_CELL_DIRECTIONAL_INTERFACE_SIGNS.md) |
+| Compact simplex discrepancies require mixed normal signs in every direction and curvature on every pair | Internal result | proved | [Source](../plurality-stability/THREE_CELL_DIRECTIONAL_INTERFACE_SIGNS.md) |
+| Intersecting nonparallel score lines force an actual junction and exclude a nontrivial straight one-junction network | Internal result | proved | [Source](../plurality-stability/THREE_CELL_DIRECTIONAL_INTERFACE_SIGNS.md) |
+| One parallel pair and a straight arc on any other pair force the centered simplex | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TWO_PARALLEL_TAG_RIGIDITY.md) |
+| Two pairs of a nonsimplex maximizer have a uniform weighted normal-rank gap | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TWO_PARALLEL_TAG_RIGIDITY.md) |
+| A unique forward exposed point forces a reflected spectator cap and a hull corner | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FORWARD_EXPOSED_CAP.md) |
+| A compact reference-reflection discrepancy has an exposed segment at each longitudinal end | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FORWARD_EXPOSED_CAP.md) |
+| Tilted centroid mirrors force order-square-root directional fibre pairing | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TILTED_CENTROID_PAIRING.md) |
+| A directional interface weight is bounded below by opposite normal interactions of the centroid cell | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TILTED_CENTROID_PAIRING.md) |
+| A transversely supported compact discrepancy cannot touch a reference sector center ray | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMPACT_DEFECT_HULL_GAPS.md) |
+| Every compact simplex discrepancy has a hull face bridging a gap across a sector center ray | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMPACT_DEFECT_HULL_GAPS.md) |
+| At least two forward supports of a compact defect are positive and straddle their axes | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMPACT_DEFECT_HULL_GAPS.md) |
+| The two sides of an off-axis forward face must match their largest even contact orders | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMPACT_DEFECT_HULL_GAPS.md) |
+| Missing simplex rays at a compact right tie obey a weighted compensation inequality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FORWARD_RAY_COMPENSATION.md) |
+| A compact right tie requires a uniformly thick missing reference half-strip | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FORWARD_RAY_COMPENSATION.md) |
+| A smooth connected boundary component cannot switch adjacent labels | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SMOOTH_BOUNDARY_SWITCH.md) |
+| A continuous-tangent switch has finite odd order with a uniform central bound | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SMOOTH_BOUNDARY_SWITCH.md) |
+| An affine separating line forces centered finite heights and connected winners at every positive correlation | Internal result | proved | [Source](../plurality-stability/THREE_CELL_AFFINE_SEPARATION_ALL_CORRELATIONS.md) |
+| A single almost parallel pair stays parallel at an actual maximizer limit | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FLAT_TAG_SCORE_LINE_EXCLUSION.md) |
+| An almost parallel pair rules out a uniformly small different-pair score on a fixed segment | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FLAT_TAG_SCORE_LINE_EXCLUSION.md) |
+| Two exact score lines force uniform full normal rank on all pairs of a nonsimplex maximizer | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FLAT_TAG_SCORE_LINE_EXCLUSION.md) |
+| The hull of an individual simplex-sector loss bridges a gap if it crosses its positive center ray | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SECTOR_LOSS_HULL_RIGIDITY.md) |
+| A compact nonsimplex right contact needs flat faces in at least two reference-sector loss hulls | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SECTOR_LOSS_HULL_RIGIDITY.md) |
+| Convex individual loss sets allow at most one forward spectator excursion ray | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SECTOR_LOSS_HULL_RIGIDITY.md) |
+| A unique axial projection minimum identifies mirrored spectator caps and excludes a compact maximizer | Internal result | proved | [Source](../plurality-stability/THREE_CELL_THREE_CAP_PROJECTION_RIGIDITY.md) |
+| Projection rigidity excludes finite separated families of mirrored spectator caps | Internal result | proved | [Source](../plurality-stability/THREE_CELL_THREE_CAP_PROJECTION_RIGIDITY.md) |
+| A finite limiting slope of either affine-separated height arm forces reflection | Internal result | proved | [Source](../plurality-stability/THREE_CELL_AFFINE_SEPARATED_ASYMPTOTIC_SLOPE.md) |
+| An affine-separated nonsimplex maximizer with a limiting slope must have a steep concave tail | Internal result | proved | [Source](../plurality-stability/THREE_CELL_AFFINE_SEPARATED_ASYMPTOTIC_SLOPE.md) |
+| A nonsimplex affine-separated right contact with a limiting slope cannot have a higher-order first match | Internal result | proved | [Source](../plurality-stability/THREE_CELL_AFFINE_SEPARATED_ASYMPTOTIC_SLOPE.md) |
+| Gaussian stationary winners have finite longitudinal dilation and score-regret budgets | Internal result | proved | [Source](../plurality-stability/GAUSSIAN_LONGITUDINAL_TAIL_BUDGET.md) |
+| Logarithmically typical translated windows share a transverse stationary winner across scales | Internal result | proved | [Source](../plurality-stability/GAUSSIAN_LONGITUDINAL_TAIL_BUDGET.md) |
+| A nonconstant fractional three-cell transverse profile has two equally priced labels splitting one winning region | Internal result | proved | [Source](../plurality-stability/GAUSSIAN_LONGITUDINAL_TAIL_BUDGET.md) |
+| Exact centered score lines force a ray alternative for unbounded convex sector losses | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SECTOR_LOSS_HULL_RIGIDITY.md) |
+| Exact translated energy monotonicity excludes full-support fractional exterior equilibria | Internal result | proved | [Source](../plurality-stability/GAUSSIAN_TRANSLATED_ORBIT_ENERGY.md) |
+| Two-label exterior mixing requires a macroscopically nearby omitted cell | Internal result | proved | [Source](../plurality-stability/GAUSSIAN_TRANSLATED_ORBIT_ENERGY.md) |
+| The absent labels are determined by exact dilation-invariant omission distances | Internal result | proved | [Source](../plurality-stability/GAUSSIAN_TRANSLATED_ORBIT_ENERGY.md) |
+| A two-label fractional phase needs nearby new entries into its missing cell | Internal result | proved | [Source](../plurality-stability/GAUSSIAN_TRANSLATED_ORBIT_ENERGY.md) |
+| Centroid rank gives a strict translated energy floor for every exterior phase | Internal result | proved | [Source](../plurality-stability/GAUSSIAN_TRANSLATED_ORBIT_ENERGY.md) |
+| Exterior equilibrium prices exclude mixing at zero pressure and restrict the omitted label at high stability | Internal result | proved | [Source](../plurality-stability/GAUSSIAN_TRANSLATED_ORBIT_ENERGY.md) |
+| Three weighted slice projections force a trivalent isolated compact junction to align with the reference lines | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ISOLATED_JUNCTION_PROJECTIONS.md) |
+| Weighted projection identities determine all local wall jets at an isolated compact junction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ISOLATED_JUNCTION_PROJECTIONS.md) |
+| A compact network of isolated trivalent junctions on one reference line forces the simplex | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ISOLATED_JUNCTION_PROJECTIONS.md) |
+| The minimal six-component antipodal compact defect is enclosed by one six-arc circuit | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMPACT_ANTIPODAL_SIX_COMPONENTS.md) |
+| A six-component antipodal compact defect requires an endpoint and interior projection collision | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMPACT_ANTIPODAL_SIX_COMPONENTS.md) |
+| Regular noncentral outward junctions force equal prices and a 120-degree fan | Internal result | proved | [Source](../plurality-stability/THREE_CELL_OUTWARD_TRIPLE_JET_RIGIDITY.md) |
+| All higher wall jets vanish at a regular outward triple | Internal result | proved | [Source](../plurality-stability/THREE_CELL_OUTWARD_TRIPLE_JET_RIGIDITY.md) |
+| A regular analytic ordinary outward network has no noncentral triple vertices | Internal result | proved | [Source](../plurality-stability/THREE_CELL_OUTWARD_TRIPLE_JET_RIGIDITY.md) |
+| Only the zero translation of a three-cell maximizer preserves all its prescribed Gaussian masses | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TRANSLATION_DEGREE_AND_UNBOUNDEDNESS.md) |
+| Winding of the translated Gaussian mass map forces all three maximizing labels to be unbounded | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TRANSLATION_DEGREE_AND_UNBOUNDEDNESS.md) |
+| A connected three-cell maximizer has one trivalent junction and three proper pair rays | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TRANSLATION_DEGREE_AND_UNBOUNDEDNESS.md) |
+| Connected maximizers with Puiseux ends are simplicial without an unboundedness assumption | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TRANSLATION_DEGREE_AND_UNBOUNDEDNESS.md) |
+| A strict energy floor on all exterior charts excludes the exact periodic chain at infinity | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TRANSLATION_DEGREE_AND_UNBOUNDEDNESS.md) |
+| Full centroid rank forces all maximizing labels to be unbounded in any label count | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TRANSLATION_DEGREE_AND_UNBOUNDEDNESS.md) |
+| Pure and binary quota endpoints bound all balanced maximizing label prices | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ORDINARY_OUTWARD_LIMIT.md) |
+| Every actual balanced three-cell maximizer has an ordinary full outward limit | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ORDINARY_OUTWARD_LIMIT.md) |
+| Rescaled essential interface distances converge locally uniformly to a closed null limiting set | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ORDINARY_OUTWARD_LIMIT.md) |
+| The Gaussian translated mass map lifts each quota ray to a proper embedded physical path | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TRANSLATED_MASS_RAYS.md) |
+| A proper mass ray forces an escaping chain if a label has only bounded components | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TRANSLATED_MASS_RAYS.md) |
+| Ordered Gaussian interval stability is convex in the boundary quantiles | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ORDERED_STRIP_EXTERIOR_EXCLUSION.md) |
+| Stationary ordered and cyclic interval profiles cannot be actual escaping chart limits | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ORDERED_STRIP_EXTERIOR_EXCLUSION.md) |
+| All-label inward exterior chains cannot approach the ordered and cyclic strip classes | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ORDERED_STRIP_EXTERIOR_EXCLUSION.md) |
+| A stationary fractional transverse mixing region cannot be one interval, its complement, or a half-line | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ORDERED_STRIP_EXTERIOR_EXCLUSION.md) |
+| An exceptional fractional physical chart forces a single equal-price pair | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXCEPTIONAL_FRACTIONAL_CHARTS.md) |
+| Exceptional fractional chains reduce to one nontrivial stationary binary region | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXCEPTIONAL_FRACTIONAL_CHARTS.md) |
+| Stationary two-wall strips at zero prices are below the simplex throughout the remaining band | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ZERO_PRICE_TWO_WALL_CHARTS.md) |
+| A bounded-inradius label at zero prices cannot have an entire inward chain of two-wall strips | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ZERO_PRICE_TWO_WALL_CHARTS.md) |
+| Limiting cell supports recover the exact pure phases and the limiting interface | Internal result | proved | [Source](../plurality-stability/THREE_CELL_OUTWARD_LIMIT_TOPOLOGY.md) |
+| Every outward limiting support and every connected-tripod pair has a continuum joining zero to infinity | Internal result | proved | [Source](../plurality-stability/THREE_CELL_OUTWARD_LIMIT_TOPOLOGY.md) |
+| A vertex-free embedded limiting interface of a connected maximizer has parallel essential torus curves | Internal result | proved | [Source](../plurality-stability/THREE_CELL_OUTWARD_LIMIT_TOPOLOGY.md) |
+| Exact pure access curves bound the regular connected outward interface by three proper strands | Internal result | proved | [Source](../plurality-stability/THREE_CELL_OUTWARD_LIMIT_TOPOLOGY.md) |
+| Local C1 sheet convergence excludes collapsed outward layers of connected maximizers | Internal result | proved | [Source](../plurality-stability/THREE_CELL_OUTWARD_LIMIT_TOPOLOGY.md) |
+| A radial obtuse outward limit with C1 sheet convergence forces a connected maximizer to be simplicial | Internal result | proved | [Source](../plurality-stability/THREE_CELL_OUTWARD_LIMIT_TOPOLOGY.md) |
 
 **Computed obligations:** 45 unresolved; 32 resolved within their exact scope.
 

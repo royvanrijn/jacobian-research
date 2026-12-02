@@ -560,7 +560,7 @@ determines the others. In particular \(\#J(\mathbb F_q)=P(1)\) and
 zeta-function identities. An integral hypothesis gives additional
 information about the group structure over higher extensions.
 
-**Proposition HG16.** Let \(A/\mathbb F_q\) be a principally polarized
+**Proposition HG6a.** Let \(A/\mathbb F_q\) be a principally polarized
 abelian variety of dimension \(g\), and let \(\ell\) be an odd prime
 with \(\ell\nmid q\) and \(q\equiv-1\bmod\ell\). Suppose
 \(\dim_{\mathbb F_\ell}A(\mathbb F_q)[\ell]\ge g\). There are two
@@ -575,7 +575,7 @@ with \(\ell\nmid q\) and \(q\equiv-1\bmod\ell\). Suppose
  \displaystyle\bigoplus_{i=1}^{g}
        \mathbb Z/\ell^{e_i^-+v_\ell(n)}\mathbb Z,&n\text{ even}.
  \end{cases}
- \tag{HG16}
+ \tag{HG6a}
 \]
 Their sums are \(v_\ell(P(1))\) and \(v_\ell(P(-1))\), respectively.
 If both valuations equal \(g\), all the exponents \(e_i^\pm\) equal
@@ -615,7 +615,7 @@ Apply this on \(T_+\) to \(F\) and on \(T_-\) to \(-F\) for even
 The \(\ell\)-primary rational group is the kernel on
 \(T_\ell A\otimes\mathbb Q_\ell/\mathbb Z_\ell\), equivalently the
 cokernel on \(T_\ell A\), since the map over \(\mathbb Q_\ell\) is
-invertible. This proves (HG16).
+invertible. This proves (HG6a).
 [Rybakov, §2, Frobenius cokernels](https://arxiv.org/abs/0903.0106v4).
 
 **Application to HG1.** At \(p=17\) the hyperelliptic octic \(F(t)\)

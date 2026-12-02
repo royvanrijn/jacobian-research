@@ -16,7 +16,33 @@ HG11 supplies a separate infinite family of geometrically simple
 Jacobians with exact torsion [3,3] and a rational Weierstrass point.
 HG12 imposes simultaneous all-prime virtuality for its two marked
 functions. These are intermediate construction results, not solutions
-of the three-direction or exact [6,6] targets.
+of the three-direction target.
+The separate [HG16–HG17 construction](GENUS_THREE_SIMPLE_SIX_SIX_TORSION.md)
+now gives an explicit geometrically simple Jacobian with exact full
+torsion [6,6], and infinitely many such geometric classes in a rational
+family. It resolves that exact-torsion construction target.
+The enlarged [HG18 cubic-norm chart](GENUS_THREE_CUBIC_MARKED_NORMS.md)
+has dimension eight, full octic coefficient projection and rational
+one-row interpolation coordinates; the simultaneous rational
+three-direction construction remains open.
+The [HG19 torsion-field theorem](GENUS_THREE_THREE_TORSION_FIELD.md)
+determines the complete degree-eighteen three-torsion field of HG1,
+its field lattice and reduction densities. It proves that number-field
+three-torsion dimensions are exactly 3, 4 or 6 and that every nontrivial
+rational quadratic twist has no rational three-torsion.
+The [HG20 local criteria](GENUS_THREE_LOCAL_COMPONENT_OBSTRUCTIONS.md)
+give exact local three-torsion for split totally degenerate reduction
+when the identity group is uniquely three-divisible. The proposed
+thicknesses (3,6,9,12) work locally at 5, but that explicit curve
+has no global rational three-torsion, by good reduction at 13.
+The [HG21 coefficient family](GENUS_THREE_CUBIC_GLOBAL_INTERSECTION.md)
+combines that 5-adic model with fixed good reductions at 13 and 17.
+Every member has a geometrically simple Jacobian and full rational
+torsion \((C_3)^r\), \(0\le r\le3\). Three independent marked classes
+are still needed: their construction is reduced to 24 explicit
+polynomial equations in 32 rational variables with stated integrality
+and independence conditions. Marked local solvability and an actual
+global solution of those equations are not established.
 The separate [HG13–HG14 construction](GENUS_THREE_RANK_ZERO_THREE_SHA.md)
 now gives rank-zero genus-three Jacobians with arbitrarily large
 elementary three-Sha. It uses a different HLP elliptic family; the
@@ -35,7 +61,8 @@ existence statement for **exact full torsion** on geometrically simple
 genus-three hyperelliptic Jacobians. Remark 1.2 also distinguishes split
 examples. These are the exceptions in that inspected 2023 statement;
 the bounded literature check here is not a claim that all four remain
-unresolved in later literature. A simple example merely containing
+unresolved in later literature. HG16–HG17 now realize the exact [6,6]
+case in this repository. A simple example merely containing
 \((\mathbb Z/3)^3\) would not settle the exact [3,3,3] case unless its
 other torsion were excluded. HG6 has full torsion [3,6,12], so it does
 not realize that exception even without the simplicity condition.
@@ -159,6 +186,15 @@ good reduction. For the exact Müller–Reitsma [3,3,3] target, additionally
 prove the full rational torsion is exactly 27. The full-rank tangent
 calculation removes a local coefficient obstruction; these global tasks
 remain open.
+
+The [HG18 enlargement](GENUS_THREE_CUBIC_MARKED_NORMS.md) allows a cubic
+term in each \(q_i\). It has coefficient dimension eight and projects
+étale onto all eight octic coefficients at this seed. Rational
+interpolation coordinates for each row reduce simultaneous matching to
+16 equations in 24 coordinates. The extra root at infinity is included
+in the specialized divisor, so the markings agree with HG7 at the seed.
+This is now the less restrictive local formulation of the maximal
+three-torsion search; simultaneous rational curves remain unconstructed.
 
 ## Infinite split families, virtual units and the real obstruction
 
@@ -486,6 +522,21 @@ Infinitely many geometric isomorphism classes occur among these curves.
 This theorem supplies two marked directions for the construction
 campaign. It does not realize either exact [6,6] or [3,3,3], and no
 historical-priority claim is made for this intermediate torsion group.
+
+There is a stronger restriction on reusing this particular family for
+exact [6,6]. For \(a\in\mathbb Q\) integral at 5, its only smooth
+reduction in the displayed model is \(a\equiv1\pmod5\). There
+\[
+ f_a(t)\bmod5=(t^2+2t+3)(t^5+2t^4+3t^2+4t+4),
+\]
+with both factors irreducible. The odd-degree branch description gives
+\(\dim_{\mathbb F_2}J_a(\mathbb F_5)[2]=1\). Prime-to-5 torsion
+injectivity therefore excludes rational two-rank two for these smooth
+specializations. Dropping only the modulo-37 condition does not give
+exact [6,6]. Other parameters would require a singular reduction of
+this model at 5 or a denominator divisible by 5; this is not an
+impossibility statement for the entire family. The separate HG16–HG17
+construction avoids this restriction.
 
 **Proof.** At \(a=-9\),
 \[

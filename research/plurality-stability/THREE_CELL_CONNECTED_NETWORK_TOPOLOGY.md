@@ -12,6 +12,13 @@ possibilities.
 | Two, with labels 1 and 2 | Two trivalent junctions joined by compact arcs of types \(1,3\) and \(2,3\), with one proper \(1,2\) ray at each junction |
 | One | Two trivalent junctions joined by three compact arcs, one for each pair of labels |
 
+The translation-degree argument proves that all three strict
+winners of every actual balanced maximizer are unbounded.
+Thus only the first row occurs for actual maximizers with
+connected winners. The other rows record the intermediate
+graph count before applying that argument.
+[Unboundedness of every maximizing label](THREE_CELL_TRANSLATION_DEGREE_AND_UNBOUNDEDNESS.md#degree-on-centered-circles)
+
 Here a proper ray is an embedded copy of \([0,\infty)\) whose tail
 eventually leaves every compact subset of the plane. This gives a finite
 embedded graph after one-point compactification of the unbounded network.

@@ -48,6 +48,22 @@ assert integral_f == (196*tt**7-5211*tt**6+41022*tt**5+116149*tt**4
 assert ff.is_squarefree() and ff.is_irreducible()
 assert gcd(gg1, qq1*tt) == gcd(gg2, qq2*tt) == 1
 
+# All parameters integral at five reduce to these five possibilities.
+# The only smooth model has exactly two irreducible finite branch factors,
+# hence finite-field two-rank one (infinity is the rational eighth branch).
+for residue in range(5):
+    fp = specialize(f, residue).change_ring(GF(5))
+    if residue == 1:
+        z = fp.parent().gen()
+        quadratic = z*z+2*z+3
+        quintic = z**5+2*z**4+3*z*z+4*z+4
+        assert fp == quadratic*quintic
+        assert quadratic.is_irreducible() and quintic.is_irreducible()
+        assert fp.is_squarefree()
+    else:
+        assert not fp.is_squarefree()
+print("HG11 at 5: only residue one is smooth, with branch degrees 2+5")
+
 frobenius = {}
 for p, expected_count in [(5, 108), (37, 46215)]:
     k = GF(p)

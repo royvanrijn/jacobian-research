@@ -1,0 +1,6 @@
+Pell polynomial B reconstructed from the PDF definition: -t^12 + 11*t^11 - 23*t^10 - 74*t^9 - 3*t^8 + 1053*t^7 + 621*t^6 - 2916*t^5 - 8697*t^4 - 3923*t^3 + 487*t^2 + 278*t - 4444
+Pell norm: 19440000
+h = 3/2 label = 90a1 PARI ellrank = [0, 0, 0, []] mwrank = 0 certain = True torsion order = 6 conductor = 90
+h = -3/4 label = 90b1 PARI ellrank = [0, 0, 0, []] mwrank = 0 certain = True torsion order = 6 conductor = 90
+h = -7/6 label = 30a2 PARI ellrank = [0, 0, 0, []] mwrank = 0 certain = True torsion order = 12 conductor = 30
+PASS: separate mwrank/PARI zero upper bounds, labels and Pell reconstruction.
