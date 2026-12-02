@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2079 cited resources; 627 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2080 cited resources; 627 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-252 scoped comparisons name 603 DAG nodes, including 186 of 5339 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+252 scoped comparisons name 603 DAG nodes, including 186 of 5347 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -1458,6 +1458,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [On Non-Oscillating Integrals for Computing Inhomogeneous Airy Functions](https://arxiv.org/pdf/math/0109187v1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; GAUSSIAN-CUBIC-RADIAL-RELATIVE-AIRY-SOURCE |
 | [On p-adic unit-root formulas](https://www.matrix-inst.org.au/wp_Matrix2016/wp-content/uploads/2017/09/Vlasenko.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-HASSE-WITT-NATIVE-ORDER-PAIRING |
 | [On partition functions of Gaussian random variables](https://arxiv.org/pdf/2609.38904v1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-PIS-SMOOTHED-GAUSSIAN-MAXIMUM-COMPARISON, PIS-NEGATIVE-VOTING-CENTROID-SPREAD |
+| [On Polyhedral and Second-Order Cone Decompositions of Semidefinite Optimization Problems](https://arxiv.org/abs/1910.03143) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; PIS-THREE-CELL-SIGNED-CONTACT-PRINCIPAL-SHARED-HEAD-SUBTREE |
 | On polynomial rings in two variables | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [On power residues and exponential congruences](https://doi.org/10.4064/aa-27-1-397-420) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-BALANCED-RESIDUE-SUPPORT-DENSITY-ONE |
 | [On powers of Stieltjes moment sequences, I](https://web.math.ku.dk/~berg/manus/potens1.pdf) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-WEIGHTED-TANH-ANGLE-OBSTRUCTION |

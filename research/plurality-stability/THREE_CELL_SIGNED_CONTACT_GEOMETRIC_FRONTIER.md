@@ -2052,3 +2052,277 @@ do not modify either directed frontier.
 
 [Shared-head numerical model](three_cell_signed_contact_shared_head.py) ·
 [Matched numerical receipt](three_cell_signed_contact_shared_head_experiment.json)
+
+## Directed closure of the principal shared-head subtree
+
+The principal parent is the original unresolved representative
+with path \(\texttt{01112101102051317101102000}\).
+The directed model first performs the exact projected contraction.
+It adds the projected second-moment rows, their box-product
+constraints, and the band-wide slope–value bound to the
+shared-head cone with the absolute, transfer and pairwise
+energies. The actual-rate contact value, slope and first-weight
+rows are the only four rows that vary with the contact rate
+(counting the two sides of the value row separately).
+Pair spectra and Mehler transport are frozen at \(q=3/4\).
+The directed cone omits actual-rate winner rows.
+
+For a normalized box coordinate \(y_i=(x_i-c_i)/h_i\),
+let \(X_{ij}\) represent \(y_i y_j\). The extra variables in
+the ray formation have uniform bounds. The products \(X_{ij}\)
+are in \([-1,1]\) on the true enclosure, each pair spectrum
+sums to \(2/3\), and the conditional whitened head size is at most
+\(\sqrt{m_C(p_C-m_C)}\le1/2\) on a panel of mass \(p_C\).
+In the frozen pair correction the multiplier on degree \(m\ge4\)
+is \((m-3)q^{m-1}\), bounded by \(729/1024\).
+Each slice correction has magnitude at most one by
+Cauchy–Schwarz, and each perspective charge is no larger
+than the total pair energy, at most \(2/3\).
+These bounds allow the existing directed residual correction
+to be used with the enlarged cone.
+
+An optional PSD directional row is available for any rational
+\(v=(v_0,\ldots,v_9)\ne0\):
+\[
+ v_0^2+2v_0\sum_{i\ge1}v_i y_i
+                   +\sum_{i,j\ge1}v_i v_j X_{ij}\ge0 .
+\]
+For an actual head this is the square of \(v_0+\sum_i v_i y_i\).
+A numerical negative eigenvector can propose a direction.
+The row is evaluated from its exact rational entries and its
+validity is independent of the numerical eigenvalue.
+When reusing a direction on a different box, substitute the
+new affine coordinates into this same linear form before
+squaring. This is the rank-one separation step of the PSD
+outer-approximation method, here applied to a directed SOCP
+with spatial and Hermite constraints.
+[Bertsimas–Cory-Wright, Sections 2–3](https://arxiv.org/abs/1910.03143)
+
+For some leaves the direct band bound is weaker than a
+chain of endpoint rays. Each integer ray is certified at
+its indicated endpoint, then rescaled by a positive
+normalizer (its slope multiplier, the sum of its target-row
+multipliers or the fixed ray unit). The existing paired
+first-derivative and curvature bound applies to each
+consecutive pair. The two endpoint row sums are separately
+valid for any genuine contact at an intermediate rate.
+Only their four fixed-form target rows require interpolation,
+even when the two endpoints use different frozen cone rows.
+Ordered endpoint rates cover the entire claimed band.
+
+The matched depth-four tree has sixteen terminal boxes.
+Eight close by exact contraction and one by the actual-head
+slope–value test. Two close by direct shared-head SOCP rays,
+and five by endpoint chains of lengths \(5,3,3,3,2\).
+The largest directed upper bound among the conic tests is
+less than \(-1.61\cdot10^{-7}\) in the selected normalizations.
+All seven conic closures use the plain shared-head cone and
+require zero PSD directions. Every moment point in the
+principal parent is covered by the verified branch tree.
+This closes the parent throughout \([0.749,0.751]\).
+
+Its original path is disjoint from the 87 previous exact-head
+closures and the earlier signed interpolation paths.
+After overlaying the new receipt, the number of unresolved
+representatives is 2,247 on the wide band and 2,245 on
+\([0.7491,0.7509]\). Both band frontiers remain open.
+
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python \
+      research/plurality-stability/check_three_cell_signed_contact_directional_subtree.py \
+      --verify --workers 6
+
+[Directed branch checker](check_three_cell_signed_contact_directional_subtree.py) ·
+[Exact shared-head cone rows](check_three_cell_signed_contact_directional_head.py) ·
+[Sixteen-leaf proof and endpoint rays](three_cell_signed_contact_directional_subtree_verification.json.xz)
+
+## Directed rational PSD cuts at a coarse head
+
+The positive-direction check uses the coarse principal child
+ending in \(\texttt{40608130}\) at \(\rho=3/4\). The plain
+coarse cone reached insufficient progress. Ten exact rational
+directions proposed from a numerical semidefinite dual give a
+directed SOCP upper bound below \(-3.21\cdot10^{-8}\), with
+positive multipliers on all ten directional rows. This child
+lies inside the principal full-band proof above, so this
+point certificate adds no frontier exclusion.
+
+In the matched numerical pilot, five of sixteen tested boxes
+reported infeasibility and eleven remained solver-feasible.
+Reusing eight exactly transformed bank directions on those
+eleven boxes retained numerical feasibility in all eleven.
+All eight tightened depth-three children of the second tested
+representative retain feasible numerical points with positive
+minimum normalized head eigenvalue. Their minimum across
+the eight exceeds \(3.0\cdot10^{-4}\). These outcomes
+measure the limited transfer of the tested directional bank.
+They do not resolve any additional band box.
+
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python \
+      research/plurality-stability/three_cell_signed_contact_directional_head_pilot.py \
+      --verify --workers 8
+
+[Point-ray verifier and numerical pilot](three_cell_signed_contact_directional_head_pilot.py) ·
+[Directed point witness and matched pilot receipt](three_cell_signed_contact_directional_head_experiment.json.xz)
+
+
+## Finite balanced swaps in the actual-rate signed model
+
+Let \(f_i=1_{A_i}\) be a balanced ordinary maximizer, fix distinct
+labels \(i,j\), and choose slices \(B=C\cap A_i\), \(E=D\cap A_j\).
+Write \(a=\gamma(B)\), \(b=\gamma(E)\), \(g=b1_B-a1_E\),
+and \(U=T_r(f_i-f_j)\). If either slice is empty, the inequalities
+below are void. For \(a,b>0\) the fractional assignment
+\[
+             f_\lambda=f+\lambda g(\mathbf e_j-\mathbf e_i)
+\]
+has the same masses and takes values in the simplex for
+\(0\le\lambda\le1/\max(a,b)\).
+The ordinary optimum also equals the fractional optimum.
+Indeed \(T_r\) is compact on Gaussian \(L^2\) in the active finite
+dimension, so the balanced fractional class has a maximizer.
+If that maximizer has two labels positive on a set of positive
+measure, an equal-mass split on a region where both labels
+are bounded below gives two opposite nonzero feasible variations.
+Strict positivity of \(T_r\) makes the quadratic objective
+strictly convex along that line. Therefore the fractional
+maximum is ordinary.
+
+Use signed slice scores \(S_B=\int_B U\) and \(S_E=-\int_EU\)
+and put \(L=bS_B+aS_E\).
+Expanding the stability gain gives
+\[
+          S_r(f_\lambda)-S_r(f)
+          =-2\lambda L+2\lambda^2\langle g,T_rg\rangle .
+\]
+It follows from optimality at the largest allowed \(\lambda\) that
+\(\langle g,T_rg\rangle\le\max(a,b)L\).
+The usual first-order swap condition is \(L\ge0\). Stationary
+price differences cancel from \(L\).
+
+Let \(h_B,h_E\) denote the vectors of first and second normalized
+Hermite moments, and \(d_B,d_E\) their deviations from the
+conditional panel means \(\overline H_C,\overline H_D\).
+With \(W=\operatorname{diag}(r,r,r^2,r^2,r^2)\), set
+\[
+ A=(ab)(\overline H_C-\overline H_D)+b d_B-a d_E .
+\]
+The two cones
+\[
+ \|\sqrt W A\|_2^2\le (a+b)L,\qquad
+ \|\sqrt W A\|_2^2\le\max(\gamma(C),\gamma(D))L
+\]
+are both necessary. If a mass enclosure implies \(a\ge b\),
+one can replace \(a+b\) by \(a\), and likewise for the other
+order. A common \(ab\) variable is used for all five moment
+coordinates.
+
+The integrated score \(S_B\) is \((W(h_i-h_j))\cdot h_B\)
+plus \(z_{Ci,i}-z_{Ci,j}\), using the actual-correlation
+transported residual. Analogously \(S_E\) uses the opposite
+contrast on slice \(E\). Their magnitudes are at most \(a,b\).
+Every product in the lower Hermite test and the integrated
+scores has four McCormick rows after enclosing its two factors.
+For a conditioned panel mass \(p\), one has
+\[
+    |d_{B,k}|\le\sqrt{\operatorname{Var}_C(H_k)}\sqrt{a(p-a)}.
+\]
+The uncentered moment is in
+\[
+    \frac p2\left[
+         \overline H_{C,k}-\sqrt{\overline H_{C,k}^2+
+                                     \operatorname{Var}_C(H_k)},\
+         \overline H_{C,k}+\sqrt{\overline H_{C,k}^2+
+                                     \operatorname{Var}_C(H_k)}\right].
+\]
+The latter bound follows by maximizing a linear functional
+on the semicircle parameterized by \(a/p\) and
+\(\sqrt{a(p-a)}/p\). These are explicit outward product bounds
+for a directed implementation.
+
+### Residual projections
+
+One can retain a higher-degree component of the swap energy
+without introducing new kernel integrals. Take
+\(\chi=(I-\Pi_{\le2})(f_i-f_j)\). When
+\(D_{ij}=\langle\chi,T_r\chi\rangle>0\),
+\[
+ \langle g,T_rg\rangle
+   \ge \|\sqrt W A\|_2^2+
+       \frac{\langle g,T_r\chi\rangle^2}{D_{ij}}.
+\]
+This follows from orthogonal Hermite degrees and
+Cauchy–Schwarz in the \(T_r\)-inner product. The quotient is
+zero when \(\chi=0\). The numerator's linear contrast before
+squaring is \(b(z_{Ci,i}-z_{Ci,j})+
+a(z_{Dj,j}-z_{Dj,i})\), and the denominator is the summed
+transported residual overlap of the two labels. Any directed
+positive upper bound for the denominator gives an extra
+scaled coordinate in the same cones. For additional frozen
+panel directions \(T_q Q_K\), where \(Q_K=(I-\Pi_{\le2})1_K\),
+the identity
+\[
+  |\langle g,T_qQ_K\rangle|^2
+       \le \langle (I-\Pi_{\le2})g,T_r(I-\Pi_{\le2})g\rangle
+           \langle Q_K,T_{q^2/r}Q_K\rangle
+\]
+holds when \(q^2/r<1\). It follows degree by degree with
+the Gaussian semigroup multipliers. Several such directions
+can share their Gram matrix. These residual projections
+give additional necessary constraints beyond the numerical
+Hermite-head pilot.
+
+### Matched floating-point pilot
+
+At \(r=3/4\) the pilot uses the three original survivor boxes
+and the near-exact simplex-head control in both the geometry
+SOCP and the shared lifted model. It also examines the
+sixteen depth-four children of the principal survivor after
+projected coordinate contraction. The latter test has eight
+empty contractions, five solver-infeasible baseline cones,
+and three solver-feasible baseline cones.
+A geometry SOCP on the principal box at each band endpoint
+completes the 26 baseline cases.
+
+The slice diagnostic ranges over all panel pairs and distinct
+label pairs with both assigned masses at least \(10^{-4}\).
+For each feasible incumbent it compares the low Hermite energy
+to the exact product evaluation of the corresponding represented
+score gap. The strongest violations come from a negative
+score gap, so matched recuts select only pairs with positive
+gap, at least \(10^{-10}\), and a finite violation exceeding
+\(10^{-8}\). The largest finite violations in representative
+cases are:
+
+| Baseline case | Score gap \(L\) | Hermite gain with \(\lambda=1/\max(a,b)\) | Hermite gain with fixed panel scale |
+| --- | ---: | ---: | ---: |
+| Principal geometry SOCP | \(4.6244\cdot10^{-6}\) | \(3.4570\cdot10^{-5}\) | \(1.1587\cdot10^{-5}\) |
+| Principal shared lift | \(4.0742\cdot10^{-7}\) | \(2.3907\cdot10^{-5}\) | \(5.2697\cdot10^{-6}\) |
+| Contracted child ending in 40608030 | \(1.0835\cdot10^{-5}\) | \(3.5949\cdot10^{-5}\) | \(1.6784\cdot10^{-5}\) |
+| Contracted child ending in 40608130 | \(1.1929\cdot10^{-5}\) | \(3.9595\cdot10^{-5}\) | \(1.8616\cdot10^{-5}\) |
+
+Twelve of the thirteen feasible incumbents have at least one
+selected violation. Adding the corresponding McCormick swap
+rows to the full spatial box leaves all twelve broad tests
+solver-feasible. With the original variables pinned within
+\(10^{-7}\) of each incumbent, all twelve linear swap controls
+remain solver-feasible, while the finite quadratic rows yield
+five solver-infeasible, five insufficient-progress and two
+numerical-error results. The five solver-infeasible cases
+include the principal shared-lift incumbent and all three
+contracted feasible incumbents. One near-simplex-head diagnostic
+is also flagged. A simplex head does not specify the spatial
+assignment and residual variables of the genuine simplex.
+The pinning test only covers neighborhoods of numerical
+incumbents. Full-box product slack still permits broad
+feasibility.
+
+The retained experiment uses Clarabel 0.11.1 on midpoint data.
+These outcomes have no directed exclusion force. Replay by
+running from the repository root.
+
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python \
+      research/plurality-stability/three_cell_signed_contact_finite_swaps.py \
+      --workers 8 --output /tmp/three_cell_finite_swaps_experiment.json
+
+[Finite-swap model](three_cell_signed_contact_finite_swaps.py) ·
+[Matched numerical receipt](three_cell_signed_contact_finite_swaps_experiment.json)
