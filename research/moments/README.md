@@ -1311,6 +1311,9 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Both endpoint profile comparisons retain the relative reserve 1/500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_LARGER_RESERVE.md) |
 | The enlarged endpoint reserves certify the entire intervening band | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_LARGER_RESERVE.md) |
 | Unrestricted balanced three-cell simplex optimality and uniqueness through 31/40 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_LARGER_RESERVE.md) |
+| The balanced tilted resolvent bounds the first raw moment and vector mean jointly | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BALANCED_TILTED_RESOLVENT.md) |
+| The Euclidean translation mode determines the inverse-gap order of pairwise angular compensation | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ANGULAR_TRANSLATION_OBSTRUCTION.md) |
+| Compressed scores give rigorous balance-price estimates and price-free spatial cuts | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BALANCED_COMPRESSED_WINNERS.md) |
 | Area-based orientation and shorter force collars enlarge the near-one interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_AREA_ALIGNMENT.md) |
 | The discrete transfer values constrain the Hermite spectrum across rotation angles | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TRANSFER_ROTATION_RECURRENCE.md) |
 | All positive-rate transfer rotation inequalities still permit abstract right contacts | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TRANSFER_ROTATION_RECURRENCE.md) |
