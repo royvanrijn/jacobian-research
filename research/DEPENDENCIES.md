@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 16710 claim/source nodes, 13455 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 678; proved: 15958.
+The graph contains 16710 claim/source nodes, 13455 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 678; proved: 15954; stale: 4.
 
 The complete endpoint inventory contains 749 records. Curated topic obligation lists omit 103 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -11468,3 +11468,12 @@ flowchart LR
 Overview: 80 statements and 82 routes (827 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
+
+## Changed or missing evidence
+
+These declarations require inspection and revalidation. Updating a digest alone does not repair the supporting argument.
+
+| Owner | Source | Freshness |
+|---|---|---|
+| CERT-FACT-ERDOS404-PRIME257-FIRST-SIXTEEN | [factorial/verify_erdos404_prime257_depth16_first_core.cu](factorial/verify_erdos404_prime257_depth16_first_core.cu) | changed |
+| CERT-FACT-ERDOS404-PRIME257-TWO-DIGIT-DEPTH-SIXTEEN | [factorial/verify_erdos404_prime257_depth16_first_core.cu](factorial/verify_erdos404_prime257_depth16_first_core.cu) | changed |

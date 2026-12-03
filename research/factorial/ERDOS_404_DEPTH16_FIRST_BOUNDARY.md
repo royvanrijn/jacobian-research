@@ -334,3 +334,95 @@ OMP_NUM_THREADS=12 "$work/core" \
 | Evaluated shifts | 4573f45da01436a7f64acf7aed54b7dd389ce32a479bf6bafb6c1dfff19dd8b8 |
 | Completed high bitmap | 9c80c46ded6d51a2ff51a6ad29697eb64c180bde664147d58dc6aa7518031c73 |
 | Recorded run log including timings | feb119a804dd3234e378d127328b752d87b879eecc93e76cde3db2899e75478d |
+
+## Reusing early shards across boundary classes
+
+**Theorem (Depth-sixteen lifting on four boundary progressions at 257).**
+For every positive \(N=p^{16}u\) with
+\(u\equiv0,1,2,\) or \(3\bmod p^2\), the \(1542\)-site
+window covers modulo \(p^{21}\) in units of \((N-1542)!\).
+
+The early root generator uses precisely the same physical
+mask selections at every \(u\bmod p^2\). Its leaf lists
+include every binary choice on the allocated sites. Its
+three joins and its root condition depend on the centered
+residues modulo \(p^{10}\), which are independent of \(u\)
+since \(N=p^{16}u\). Sorting can change the order within
+a residue class, but each join visits every matching
+pair. Its list sizes passed as reserves are memory
+capacities. They do not limit the emitted masks.
+
+The quotient of each such mask by \(p^{10}\), reduced
+modulo \(p^8\), is affine in \(u\) with slope divisible
+by \(p^6\). Its low six digits are a common key in the
+two archives at \(u=1,2\). For any key occurring once,
+the same physical mask occurs in both streams. Interpolate
+its final two digits from these two values and omit all
+repeated keys. The [core checker](verify_erdos404_prime257_depth16_first_core.cu)
+verifies that the sorted key multisets agree in each
+tile used, and processes each interpolated tile without
+writing a new early archive. No interpolation is used
+for the middle lists, whose size limits can change the
+retained masks at different parameters.
+
+The integer interpolation fixture exercises a wrap
+in the varying limb, a repeated key to omit and two
+different parameter classes. The literal audit of 170
+early masks checks the affine values separately. The
+middle replay still checks 5,452 masks at their logged
+stream positions for each newly generated middle list.
+
+The replays at \(u=0\) and \(u=3\) cover all
+\(4\,362\,470\,401\) high ranks by the ninth and eighth
+early tiles, respectively. The case \(u=0\) uses polynomial
+evaluation at zero and represents positive boundaries
+divisible by \(p^{18}\). The middle guards, high ranks,
+and compensated shifts agree throughout each progression,
+by the same modulus comparison as for \(u=1,2\). The
+independent anchors and outer palettes are unchanged in
+this application of the depth-sixteen composition.
+
+**Corollary (The anchored lower bound after three depth-sixteen lifts at 257).**
+\[
+ f(1,257)\ge J_{257}(4\cdot257^{16})-1
+ =5{,}659{,}134{,}284{,}105{,}015{,}322{,}088{,}409{,}633{,}921{,}294{,}399 .
+\]
+The three exact depth-sixteen boundaries before
+\(4p^{16}\) are covered by \(u=1,2,3\). All intervening
+jumps have depth at most fifteen. Use the all-divisible
+depth-fifteen cover to supply fifteen of the sixteen
+digits at \(4p^{16}\), and then use Legendre's formula.
+
+### Replay using interpolation
+
+Use the two earlier replays' early directories as
+shown below. The compilation of the CUDA checker is
+unchanged. For \(u=0,3\) only the middle file and
+the evaluated shift file are new.
+
+~~~sh
+for u in 0 3; do
+  run="$work/u$u"
+  mkdir -p "$run"
+  g++ -std=c++20 -O3 -march=native -Wall -Wextra -fopenmp \
+    -DERDOS404_FIRST_DEPTH16_CORE=1 -DERDOS404_DEPTH16_PARAMETER="$u" \
+    -DERDOS404_PROJECTED_EXTRA_DIGIT=2 \
+    "$src/generate_erdos404_prime257_width771_depth14_middle_projected.cpp" -o "$run/gen-middle"
+  "$run/gen-middle" 34000000 8 > "$run/middle.bin" 2> "$run/middle.log"
+  python3 "$src/verify_erdos404_prime257_depth16_core_samples.py" \
+    "$run/middle.log" "$run/middle.bin" "$run/early-audit.bin" --parameter "$u"
+  python3 "$src/verify_erdos404_prime257_depth16_mixed_auxiliary.py" \
+    "$work/pre-cancel.bin" "$run/shifts.bin" --parameter "$u"
+  OMP_NUM_THREADS=12 "$work/core" \
+    "$run/middle.bin" "$work/early" "$run/shifts.bin" "$run/core.bin" \
+    --interpolate "$work/u2/early" "$u"
+done
+~~~
+
+| Replay input or output | \(u\) | SHA-256 |
+|---|---:|---|
+| Middle stream | 0 | e576f13ddac4f26c51814406fdf0a0db2f9e3450d340f70a5a1c99b8e854d51f |
+| Middle stream | 3 | 0d6446be28aa3a007e4ff3de8434cd60eef488af28f824cc5b7477cef2a45074 |
+| Evaluated shifts | 0 | b70a22bfccd9150c67b52127b312ff2cd12d2242dfab600739fce2ed474354b4 |
+| Evaluated shifts | 3 | 8be933130ba4a0d2726d74a7a16b3de8d64c4af54788e76176d074fbf13fed98 |
+| Completed high bitmap | 0 and 3 | 9c80c46ded6d51a2ff51a6ad29697eb64c180bde664147d58dc6aa7518031c73 |

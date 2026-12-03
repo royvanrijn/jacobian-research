@@ -134,6 +134,96 @@ Early pack_early(const std::vector<Point>& points, Word left, Word right) {
     return out;
 }
 
+constexpr Word parameter_order = p*p;
+constexpr unsigned parameter_bits = std::bit_width(parameter_order-1);
+constexpr Word parameter_mask = (Word{1}<<parameter_bits)-1;
+
+Word interpolation_rank(Point point, Word left, Word right) {
+    if (point.low()<left || point.low()>=right)
+        throw std::runtime_error("Point in wrong interpolation shard");
+    const Word stable = ((point.low()-left)<<parameter_bits) | (point.high()%parameter_order);
+    return (stable<<parameter_bits) | (point.high()/parameter_order);
+}
+
+void sort_interpolation_ranks(std::vector<Word>& ranks) {
+    // The final limb can vary with u. Sort on the stable 45-bit key above it.
+    constexpr unsigned radix_bits=15;
+    constexpr unsigned radix=1U<<radix_bits;
+    std::vector<Word> next(ranks.size());
+    std::vector<std::size_t> offsets(radix);
+    for (unsigned shift=parameter_bits; shift<2*parameter_bits+28; shift+=radix_bits) {
+        const auto digit=[&](Word rank) { return (rank>>shift)&(radix-1); };
+        std::fill(offsets.begin(),offsets.end(),0);
+        for (Word rank:ranks) ++offsets[digit(rank)];
+        std::size_t total=0;
+        for (std::size_t& offset:offsets) {
+            const auto count=offset;
+            offset=total;
+            total+=count;
+        }
+        for (Word rank:ranks) next[offsets[digit(rank)]++]=rank;
+        ranks.swap(next);
+    }
+}
+
+std::vector<Word> read_interpolation_ranks(const std::filesystem::path& path, Word left, Word right) {
+    std::vector<Word> ranks;
+    {
+        const auto points=read_points(path);
+        ranks.reserve(points.size());
+        for (Point point:points) ranks.push_back(interpolation_rank(point,left,right));
+    }
+    sort_interpolation_ranks(ranks);
+    return ranks;
+}
+
+Early interpolate_early(const std::vector<Word>& one, const std::vector<Word>& two,
+                        Word left, Word right, Word parameter) {
+    if (one.size()!=two.size() || one.size()>UINT32_MAX)
+        throw std::runtime_error("Interpolation shard sizes disagree or exceed the index range");
+    Early out{std::vector<unsigned>(right-left+1),{}};
+    out.high.reserve(one.size());
+    const Word parameter_delta=(parameter+parameter_order-1)%parameter_order;
+    for (std::size_t i=0; i<one.size();) {
+        const Word key=one[i]>>parameter_bits;
+        std::size_t end=i;
+        for (; end<one.size() && one[end]>>parameter_bits==key; ++end) {
+            if (two[end]>>parameter_bits!=key)
+                throw std::runtime_error("The stable interpolation key multisets disagree");
+        }
+        if (end-i==1) {
+            const Word initial=one[i]&parameter_mask;
+            const Word slope=((two[i]&parameter_mask)+parameter_order-initial)%parameter_order;
+            const Word promoted=(initial+parameter_delta*slope)%parameter_order;
+            out.high.push_back((key&parameter_mask)+parameter_order*promoted);
+            ++out.offsets[(key>>parameter_bits)+1];
+        }
+        i=end;
+    }
+    for (std::size_t i=1; i<out.offsets.size(); ++i) out.offsets[i]+=out.offsets[i-1];
+    return out;
+}
+
+void self_test_interpolation() {
+    // The first point wraps its varying limb between u=1 and u=2.
+    // The two records at key (8, 0) are ambiguous and must be omitted.
+    const std::vector<Point> one{encode(8,0),encode(7,order-1),encode(8,parameter_order)};
+    const std::vector<Point> two{encode(8,0),encode(8,parameter_order),encode(7,parameter_order-1)};
+    const auto ranks=[](const std::vector<Point>& points) {
+        std::vector<Word> packed;
+        for (Point point:points) packed.push_back(interpolation_rank(point,7,9));
+        sort_interpolation_ranks(packed);
+        return packed;
+    };
+    const auto initial=ranks(one), next=ranks(two);
+    const auto zero=interpolate_early(initial,next,7,9,0);
+    const auto three=interpolate_early(initial,next,7,9,3);
+    if (zero.offsets!=std::vector<unsigned>{0,1,1} || three.offsets!=zero.offsets ||
+        zero.high!=std::vector<Word>{order-parameter_order-1} ||
+        three.high!=std::vector<Word>{2*parameter_order-1})
+        throw std::runtime_error("Affine early interpolation self-test failed");
+}
+
 __global__ void join(const Point* middle, Range query, Word early_left,
     const unsigned* offsets, const Word* high_early, Word* bitmap) {
     const unsigned index=blockIdx.x*blockDim.x+threadIdx.x;
@@ -231,8 +321,13 @@ void self_test(Device<Word>& bitmap, Device<unsigned>& counts) {
 } // namespace
 
 int main(int argc, char** argv) try {
-    if (argc!=2 && argc!=5 && argc!=6)
-        throw std::runtime_error("usage: checker self-test | MIDDLE EARLY_DIR SHIFTS OUTPUT [MAX_TILES]");
+    const bool interpolate=argc==8 && std::string(argv[5])=="--interpolate";
+    if (argc!=2 && argc!=5 && argc!=6 && !interpolate)
+        throw std::runtime_error("usage: checker self-test | MIDDLE EARLY_DIR SHIFTS OUTPUT "
+                                 "[MAX_TILES | --interpolate EARLY_U2_DIR PARAMETER]");
+    self_test_interpolation();
+    const auto parameter=interpolate ? std::stoul(argv[7]) : 0;
+    if (parameter>=parameter_order) throw std::runtime_error("Invalid interpolation parameter");
     Device<Word> bitmap(bitmap_words);
     Device<unsigned> counts(scan_blocks);
     check(cudaMemset(bitmap.data,0,bitmap_words*sizeof(Word)));
@@ -260,9 +355,14 @@ int main(int argc, char** argv) try {
     std::vector<Point>().swap(middle);
     Word found=0;
     for (unsigned tile=0; tile<limit && found<order; ++tile) {
-        const auto path=std::filesystem::path(argv[2])/("tile_"+std::to_string(tile)+".bin");
+        const auto name="tile_"+std::to_string(tile)+".bin";
+        const auto path=std::filesystem::path(argv[2])/name;
         const Word left=Word(tile)*tile_size, right=std::min(order,left+tile_size);
-        const auto early=pack_early(read_points(path),left,right);
+        const auto early=interpolate
+            ? interpolate_early(read_interpolation_ranks(path,left,right),
+                read_interpolation_ranks(std::filesystem::path(argv[6])/name,left,right),
+                left,right,parameter)
+            : pack_early(read_points(path),left,right);
         run_queries(queries[tile],dev_middle,left,early,bitmap);
         found=coverage(bitmap,counts);
         const double seconds=std::chrono::duration<double>(std::chrono::steady_clock::now()-begin).count();

@@ -1152,3 +1152,93 @@ g++ -std=c++20 -O3 -Wall -Wextra \
   research/factorial/verify_erdos404_unused_guard_fibres.cpp -o /tmp/erdos404-unused-guards
 /tmp/erdos404-unused-guards
 ~~~
+
+## Auxiliary masks sharing an anchor pool
+
+**Proposition (Pairwise anchor availability suffices for the difference test).**
+Keep the fine palette \(S\) on independent sites,
+and let the auxiliary masks \(I_c\), of values \(c\in B\),
+use sites that can also occur in middle anchor masks.
+Representations must use one auxiliary mask and a
+middle witness disjoint from it. Count \(c'-c\) in
+the difference test if the middle pool after omitting
+\(I_c\cup I_{c'}\) still covers modulo \(q\). In the
+doubled-difference proposition, the same conclusions
+hold with the fibres of \(B-B\) replaced by these
+qualified difference fibres.
+
+For a pair of bad labels \(x,y\), use the same common
+middle class \(x-\bar c=y-\bar c'\) as in the
+disjoint proof. The hypothesis gives one middle
+witness realizing that class and avoiding both
+auxiliary masks. Its sum with either auxiliary and
+any palette mask is legal. The same relation with
+the omitted-palette difference set \(T-T\) follows.
+It suffices that the witness exists for the common
+label involved. The test only counts differences
+with verified anchor witnesses and can pool them
+over overlapping choices of auxiliary sites.
+
+**Proposition (Ordinary factorial covers after arbitrary site deletions).**
+In one full ordinary valuation layer at \(p=41,101,257\),
+the surviving factorial sites cover the outgoing
+digit after any deletion of at most \(26,71,209\)
+sites, respectively.
+
+Normalize by the factorial at the start of the layer.
+The \(p\) site values reduce to \(j!\bmod p\) for
+\(0\le j<p\), since the start index is divisible by
+\(p\). Let \(C_i\) be the multiplicities of the sign
+classes \(\{a,-a\}\), in descending order. For any
+surviving sublist let \(m_i\) be its sorted multiplicities,
+padded by zeros. Replacing a weight by its negative
+just translates the support. Orient each sign class
+consistently, then place one of its weights in each
+of the first \(m_i\) tiers. Tier \(t\) has
+\(d_t=\#\{i:m_i\ge t\}\) elements with no opposite
+pair. Its subsum support has size at least
+\(\min(p,1+d_t(d_t+1)/2)\). Cauchy–Davenport combines
+the tiers and gives support at least
+\(\min(p,1+\sum_t d_t(d_t+1)/2)=\min(p,1+\sum_i i\,m_i)\).
+[Balandraud, Theorem 3](https://arxiv.org/pdf/1702.06419)
+
+The sorted \(m_i\) satisfy \(m_i\le C_i\). For any
+fixed number of surviving sites, minimizing
+\(\sum_i i\,m_i\) under these upper bounds is achieved
+by filling the largest \(C_i\) first, because their
+indices have the smallest costs. The exact guarantee
+reaches \(p\) with \(15,30,48\) sites, respectively.
+The successive scores below and at those guaranteed
+sizes are \(36,41\) at \(41\), \(93,100\) at \(101\),
+and \(247,258\) at \(257\).
+
+~~~python
+from collections import Counter
+from itertools import accumulate
+
+for p, keep, below, at in [(41, 15, 36, 41), (101, 30, 93, 100), (257, 48, 247, 258)]:
+    weights = Counter()
+    value = 1
+    for j in range(p):
+        weights[min(value, p-value)] += 1
+        value = value * (j+1) % p
+    costs = [i for i, count in enumerate(sorted(weights.values(), reverse=True), 1)
+             for _ in range(count)]
+    scores = list(accumulate(costs, initial=0))
+    assert scores[keep-1] == below < p-1 <= at == scores[keep]
+~~~
+
+In the movable-cut allocation, an auxiliary pair at
+\(257\) may therefore use any union of at most 209
+sites in an unprotected ordinary layer without fixing
+nine anchor sites beforehand. For a shallower jump
+\(2\le g\le5\) it can instead use sites from just one
+of the two disjoint scalar packets between them,
+leaving the other for \(g\) outgoing digits. Preserve
+the designated deeper interior windows and the
+earlier terminal cover. The same prefix induction
+then constructs the common middle witness after the
+sites are omitted. This supplies a uniform rule for
+which signed differences can be counted. Obtaining
+the needed high-digit diversity among those differences
+remains open.
