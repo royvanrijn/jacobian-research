@@ -1,51 +1,49 @@
 # An explicit near-one interval for three-cell plurality
 
-Put \(Q=10^{40\cdot10^{1010}+67300}\). For every \(d\ge2\) and
-every correlation
+For every \(d\ge2\) and every correlation
 \[
-           1-\tfrac12\,10^{-20Q}\le\rho<1,                   \tag{NT1}
+           1-\tfrac12\,10^{-750000}\le\rho<1,              \tag{NT1}
 \]
 the regular three-cell simplex maximizes Gaussian noise stability
 among ordinary balanced partitions of \(\mathbb R^d\), uniquely
 up to rotation, label permutation and null sets. The corresponding
 balanced low-influence three-candidate plurality inequality holds
-throughout the same interval. The very small width of (NT1) comes
-from the Gaussian lower bound over a large observation square in
-the binary collar comparison.
+throughout the same interval. The estimate uses the polynomial binary collar, followed by
+quantitative annular fitting and the bounded comparison.
 
 ## Cutoff and order of choices
 
 Write \(e=\sqrt{2(1-\rho)}\) and define
 \[
  \begin{split}
- A_0&=10^{1010}, & S_{\rm ch}&=10^{A_0}, & b&=10^6S_{\rm ch},\\
- m_*&=10^{-3300},& h&=\frac{m_*}{10^5(1+b)^2}, &
- \Lambda&=h/10^{20},\\
+ S_{\rm ch}&=10^{2200}, & b&=10^6S_{\rm ch},\\
+ m_*&=10^{-120},& h&=\frac{m_*}{10^5(1+b)^2}, &
+ \Lambda&=10^{-2281},\\
  \alpha&=10^{-8}\Lambda,& \xi&=10^{-14}\alpha^2, &
  S_{\rm a}&=10^{90}\xi^{-5},\\
- U&=10^{\lceil10^5 S_{\rm a}^2\rceil},&
- R_{\rm a}&=10^8 U.
+ \theta&=10^{-30}\Lambda^3,&
+ U&=10^{650}\bigl(100(4S_{\rm a}+1)\bigr)^4(2\theta)^{-4},
+ & R_{\rm a}&=10^{123000}.
  \end{split}                                               \tag{NT2}
 \]
-In fact the proof works for all \(0<e\le R_{\rm a}^{-10}\).
-For (NT1), compare on the logarithmic scale. Since
-\(1+b\le10b\), we have \(h\ge10^{-2A_0-3319}\) and
-\(\Lambda\ge10^{-2A_0-3339}\). Also
-\(S_{\rm a}=10^{240}\Lambda^{-10}\le10^{20A_0+33630}\).
-This gives
+Here (NT1) gives \(e\le10^{-375000}\).
+As \(1+b\le10b\), one has \(h\ge10^{-4539}\) and
+\(\Lambda\le\sqrt h/10^{11}\).
+Moreover \(S_{\rm a}=10^{23050}\) and
 \[
- \log_{10} R_{\rm a}=8+\lceil 10^5 S_{\rm a}^2\rceil
-    \le 8+10^{40A_0+67265}<Q.
+              U\le10^{1742}\Lambda^{-52}=10^{120354}.
 \]
-Thus (NT1) implies \(e^2\le10^{-20Q}<R_{\rm a}^{-20}\).
+This follows from \(100(4S_{\rm a}+1)\le10^3S_{\rm a}\)
+and \(2\theta\ge10^{-30}\Lambda^3\).
 The radius \(R_{\rm a}\) is for the microscopic launch annulus.
 The final Gaussian comparison uses physical cutoff radius 9.
 
 Consider an actual balanced planar maximizer at such a noise
-length. The coarse bound (UR6) with \(p=10000\) gives a centered
-simplex \(T\) with Gaussian mismatch at most \(10^{-10000}\).
-Indeed \(R_{\rm a}>S_{\rm ch}\) and
-\(10 A_0>71\cdot10000+570\).
+length. The coarse bound (UR6) with \(p=4000\) gives a centered
+simplex \(T\) with Gaussian mismatch at most \(10^{-4000}\).
+The inequality \(375000>71\cdot4000+570\)
+gives the coarse input, and \(e\le S_{\rm ch}^{-10}\)
+gives the noise restriction for the chart transfer.
 Using this alignment, the bounded-chart construction gives an
 actual triple near zero by its fixed-circle winding test.
 Denote its physical position by \(p_0\).
@@ -60,13 +58,12 @@ The constants (NT2) are chosen before taking \(e\) small.
 Apply the explicit launch collar theorem (CB3)–(CB4) at \(p_0\),
 with \(\Lambda,\alpha,\xi,S_{\rm a},U,R_{\rm a}\).
 Its radius and noise conditions hold. In particular
-\(R_{\rm a}\ge10^6U\), \(e\le U^{-10}\), and
+\(R_{\rm a}\ge10^6U\), \(e\le(10^{16}U)^{-1}\),
+\(\ell_*=10^{-55}\xi^2=10^{-9239}\), and
 \[
- R_{\rm a}^9\ge2\cdot10^{55}\xi^{-2},
- \qquad R_{\rm a}^8\ge10^{35}/\Lambda .
+ eR_{\rm a}\le10^{-252000}<\ell_*/2,\qquad
+ eR_{\rm a}^2\le10^{-129000}<10^{-35}\Lambda.
 \]
-These two bounds follow already from \(R_{\rm a}\ge S_{\rm a}\),
-\(S_{\rm a}=10^{240}\Lambda^{-10}\) and \(\Lambda\le1\).
 Thus the three annular binary graphs exist with actual slopes
 at most \(\Lambda\) in the launch axes. Their one-sided
 winner-set bounds and launch apex error are stronger than
@@ -74,11 +71,10 @@ those required in (NC1), since \(5R_{\rm a}+1<8R_{\rm a}\)
 and \(\alpha<10^{-6}\).
 
 Next (NC1)–(NC3) give a regular annular tripod with strip
-half-width at most \(h\). For (NC2), the slope condition is
-the definition of \(\Lambda\), and already \(S_{\rm a}\)
-exceeds \(10^{17}/h\) and has eighth power above \(10^{30}/h^2\).
-Consequently \(R_{\rm a}\ge10^{17}/h\) and
-\(e\le h^2/(10^{30}R_{\rm a}^2)\).
+half-width at most \(h\). For (NC2), the slope condition follows
+from the definition of \(\Lambda\) and the lower bound on \(h\).
+Also \(R_{\rm a}\ge10^{17}/h\) and
+\(eR_{\rm a}^2\le10^{-129000}<h^2/10^{30}\).
 The annular tripod apex \(v\) is within \(R_{\rm a}/8\) noise
 units of the actual triple. Its physical position is still
 in \(B_2\). The unweighted annular defect between radii
@@ -92,7 +88,9 @@ triple lies in \(B_R(v)\) because \(R\ge8b\).
 The radius condition follows from \(R\ge10^{17}/h\), which
 in particular implies \(R^3\ge 10^4/h=10^9(1+b)^2/m_*\).
 For the noise condition, use \((1+R)^3\le8R^3\) and
-\(R^7\ge 24\cdot10^{25}/h\).
+\[
+ eR^3\le10^{-6000}<h/(24\cdot10^{25}).
+\]
 It follows that
 \(e\le m_* / [10^{30}(1+M)(1+R)^3(1+b)^2]\).
 The central comparison therefore gives the required area error
@@ -143,7 +141,10 @@ limit with the regular simplex stability. The condition on
 ordinary influences implies the stated degree-\(D\) condition.
 [Isaksson–Mossel](https://arxiv.org/pdf/0903.3362)
 
-The interval (NT1) provides a numerical right endpoint for a
-two-ended proof. The fixed compact middle range from the existing
-lower certificate to the near-one interval remains open.
+The loss from the binary collar is now polynomial in the observation
+radius and inverse slope tolerance. The force estimates in the bounded chart use the local Gaussian
+density, so they do not carry a minimum-density loss over the
+whole bounded region. The interval is still very small because
+of the mesoscopic fit tolerances and the large launch support. The middle range from the lower
+certificate to the near-one interval remains open.
 [Exact scalar margins](check_three_cell_numeric_near_one.py)

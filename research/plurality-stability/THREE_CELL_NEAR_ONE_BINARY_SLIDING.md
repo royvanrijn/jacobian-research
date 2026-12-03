@@ -61,6 +61,169 @@ the angle in (SL2) is \(O_{L,M}(e^{1/4})\).
 [Explicit pair-gradient lower bound](THREE_CELL_NEAR_ONE_QUANTITATIVE_TRANSVERSALITY.md#explicit-transfer-to-bounded-gaussian-noise-windows)
 [Directed scalar checks](check_three_cell_binary_sliding.py)
 
+## Polynomial support for the binary collar
+
+The fixed-window estimate controls the normal along a single
+interface by chaining local graphs. To exclude a second interface,
+compare the cut of two extended, separated graphs with the cost
+of a constant fill of a disk. This uses actual maximality and the
+binary labels in the larger window.
+
+Let \(A\) be an actual balanced planar Gaussian maximizer with
+coarse mismatch at most \(10^{-8}\) from a centered simplex,
+and work at a pair tie with physical center \(|x_0|\le M\).
+Given \(b\ge1\) and \(0<\varepsilon\le1/100\), put
+\[
+ T_b=100(b+1),\qquad U_b=10^{650} T_b^4\varepsilon^{-4}.
+ \tag{BP1}
+\]
+Suppose the ball \(B_{4U_b}\) in noise coordinates has only the
+two incident labels, and
+\[
+                    e\le [10^{15}(M+3)U_b]^{-1}.
+ \tag{BP2}
+\]
+Then the square \([-b,b]^2\) in the frame of the actual pair
+normal at the tie contains exactly one active interface graph.
+It passes through the center, has slope at most \(\varepsilon\)
+in absolute value and separates the indicated two winner labels.
+The support radius in (BP1) is polynomial in \(b\) and
+\(\varepsilon^{-1}\).
+
+### Follow each candidate interface with fixed-window estimates
+
+In the rest of the proof write \(T=T_b\), \(U=U_b\), and
+\(\theta=\varepsilon/(10^4 T)\).
+At every pair tie in \(B_{2T}\) the binary theorem
+(SL1)–(SL3) applies after recentering, with support radius
+\(U\), \(L=21\), and observation square of half-width 10.
+The physical center then has norm at most \(M+1\), and the
+recentered \(B_{2U}\) lies inside the original \(B_{4U}\).
+For these fixed parameters, (SL2) gives
+\[
+          \theta_{21}^4\le 10^{600}(U^{-1}+e^3 U^2)
+                          <\theta^4.                       \tag{BP3}
+\]
+Use \(\exp(2\cdot21^2)<10^{441}\), \(g=9\cdot10^{-10}\)
+and the second member of the minimum in (SL2).
+Equation (BP2) gives \(e\le U^{-1}\). In particular all zeros on
+these local squares form the unique local graph with slope at most
+\(2\theta\) in the frame at the square center, and two ties in
+its distance-20 test have oriented-normal difference at most
+\(\theta\).
+
+From any tie \(y\in B_{2b}\), track its graph in its initial
+tangent and normal coordinates as far as \(s=\pm T\).
+Here is an explicit continuation argument. As long as the
+normal error from that at the seed is at most \(2T\theta\), the
+local graph through the last tie projects with positive tangent
+derivative onto the initial tangent and extends the graph by at
+least one unit in \(s\) in either direction. On this step all
+normals differ from the last normal by at most \(\theta\).
+The induction over at most \(\lceil T\rceil+1\) such steps
+keeps the normal error at most \(2T\theta\). Thus the graph has
+slope at most \(4T\theta<\varepsilon\), and its height relative
+to its seed is at most \(4T^2\theta\). The tracked region stays
+in \(B_{2T}\), since \(|y|\le2b\) and \(4T^2\theta\le 4\cdot10^{-6}T\).
+Orient all graph normals into the same first label. Each normal
+segment of half-length 4 in the initial frame based on a tracked
+point is on the corresponding graph sides. Indeed the segment
+lies in the square given by (SL3) at that point. On this segment
+the local graph has a single intersection and the sign of the
+normal projection agrees with that in the initial frame.
+
+Compare the tracked graph through zero to a tracked graph
+through any tie \(y\in B_{2b}\) off the first graph. Their
+subarcs \(|s|\le .92T\) in their respective coordinates must
+be at distance greater than 8. Otherwise a point on the second
+arc belongs to the unique local graph through the approaching
+point on the first arc, by the square of half-width 10. The
+local connecting subarc has length less than 9 and its
+projection is within the domain of the first graph, since
+\(T\ge200\). Uniqueness of the local graph then puts the approaching
+point of the second arc on the first track. Moreover (BP3)
+and the normal-drift estimates show that the two initial
+oriented normals differ by at most \((4T+1)\theta\).
+Thus the second graph can also be expressed as a graph over the
+first tangent, and its projected interval contains
+\([-.97T,.97T]\), using \(|y|\le.02T\) and the height bound \(4\cdot10^{-6}T\) in its own frame. The two projected
+intervals have connected overlap containing the approaching
+point and the projection of \(y\). Equality of the two graph
+heights is closed on that overlap and open in its interior
+by local implicit uniqueness at active ties. It would therefore
+put \(y\) on the first track. This contradiction proves the
+separation.
+
+### Bound the number of tracked interfaces by the cut
+
+Use the Euclidean ordered cut on pairs with at least one endpoint
+in \(B_T\). For any one track, integrate displacements \(|z|\le3\)
+and first-endpoint tangent coordinates \(|s|\le .9T\) in its
+initial frame. Let \(g\) be the graph height in that frame.
+The normal coordinates of first endpoints crossing the graph form
+an interval of length
+\[
+          |z_n-g(s+z_t)+g(s)|\ge|z_n|-\varepsilon |z_t|.
+\]
+Both endpoints are within normal distance 4 of their graph
+points. Their tangent coordinates are in \([-.92T,.92T]\),
+and their norm relative to the original center is below \(T\),
+using the maximal seed displacement \(2b\). Thus both labels
+on these pairs are determined by the tracked graph. The
+one-track contribution is at least
+\[
+ 1.8T\left(\sqrt{2/\pi}(1-\varepsilon)
+              -\mathbb E[|Z|1_{\{|Z|>3\}}]\right)>1.8T\cdot .73 ,
+       \qquad Z\sim N(0,I_2).
+\]
+Here \(\mathbb E[|Z|1_{\{|Z|>3\}}]\le (3+1/3)\exp(-9/2)<.05\).
+For two distinct tracks these integrations have disjoint
+first-endpoint regions by the distance-8 separation.
+They would therefore force cut greater than \(2.628T\).
+
+For the upper bound fill \(B_T\) alternately with each of the
+two labels. The average Euclidean cut of the fills is at most
+\[
+              \pi T\sqrt{2/\pi}+\pi T^2\exp(-T^2/2).
+\]
+Indeed a pair crossing the disk with binary exterior endpoint
+disagrees with probability \(1/2\). The disk translation bound
+in (MF2) gives the first term. Any exterior spectator is off
+\(B_{2T}\), so the remaining probability \(1/2\) on those
+ordered crossing pairs is bounded by the second term.
+One fill is no worse than this average.
+
+By (UR1), the potential gain of that fill in the normalized
+Gaussian cut is at most \(2\cdot10^{19}e\pi T^2\).
+The normalization divides by \(e^2\phi_a^{(2)}(x_0)\),
+\(a^2=1-e^2/4\). The marginal ratio on the ball is at most two,
+as in (AG17). For either partition the Gaussian midpoint
+weight changes its touched Euclidean cut by at most
+\(16\pi T^2 e(M+1)(T+1)\), by the same weight comparison argument
+with all of \(B_T\) as endpoint support. Consequently the
+original Euclidean cut is at most
+\[
+ \pi T\sqrt{2/\pi}
+ +\pi T^2\exp(-T^2/2)
+ +\bigl(2\cdot10^{19}+32(M+1)(T+1)\bigr)\pi T^2 e < 2.52T.
+\]
+Use \(e\le [10^{25}(M+1)(T+1)^2]^{-1}\), which follows
+from (BP1)–(BP2). The UR1 smallness conditions, in particular
+\(eT\le10^{-17}\), follow as well. This contradicts the
+two-track lower bound.
+
+There is therefore no active tie off the first graph in
+\(B_{2b}\). Restrict that graph to the square in the statement.
+It stays inside the square because it passes through zero and
+has slope at most \(\varepsilon\). Each of the two sides in
+the square is connected and cannot change its strictly winning
+label without an additional zero. The local sign at the central
+tie labels the two sides. This proves (BP1)–(BP2).
+
+[Uniform volume repair (UR1)](THREE_CELL_NEAR_ONE_UNIFORM_VOLUME_REPAIR.md#repair-after-a-compact-replacement)
+· [Midpoint weight comparison (AG17)](THREE_CELL_NEAR_ONE_ANNULAR_GLUING.md#central-fitting-using-the-uniform-volume-directions)
+· [Disk translation bound (MF2)](THREE_CELL_NEAR_ONE_DIRECT_MESOSCOPIC_FIT.md#smoothing-and-sharp-upper-bounds-on-variation)
+
 ## Priced local minimality and a widened cut bound
 
 Write \(a^2=1-e^2/4\), and use the normalized pair kernel

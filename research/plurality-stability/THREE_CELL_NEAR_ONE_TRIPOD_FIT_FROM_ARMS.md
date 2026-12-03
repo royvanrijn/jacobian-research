@@ -173,13 +173,14 @@ centered at \(p\), with physical lengths specified where needed. Let \(0<\Lambda
 \[
  \alpha=10^{-8}\Lambda,\quad \xi=10^{-14}\alpha^2,\quad
  S=10^{90}\xi^{-5},\quad \ell_*=10^{-55}\xi^2,\quad
- U=10^{\lceil 10^5 S^2\rceil}.
+ \theta=10^{-30}\Lambda^3,\quad
+ U=10^{650}\bigl(100(4S+1)\bigr)^4(2\theta)^{-4}.
 \]
 Suppose the coarse Gaussian label mismatch is at most \(10^{-119}\)
 and the noise length and launch radius satisfy
 \[
  R\ge 10^6U,\qquad
- e\le \min\{U^{-10},\,\ell_*/(2R),\,10^{-35}\Lambda/R^2\}.
+ e\le \min\{(10^{16}U)^{-1},\,\ell_*/(2R),\,10^{-35}\Lambda/R^2\}.
                                                                \tag{CB3}
 \]
 Obtain the launch tripod \(Y\) on \(B_{16R}(p)\) from (MF1) and
@@ -222,21 +223,17 @@ to its model pair line and tangential coordinate at least
 that tangential coordinate is in fact larger than \(R/10\).
 The model spectator lies in the opposite axial halfspace, so
 the actual spectator is absent in \(B_{R/100}(x)\).
-This supplies the binary graph theorem on support radius \(U\).
-Use \(b=4S\), \(L=16S\) in (SL1)–(SL3), with physical center
-given by \(x\). Conditions (CB3) imply
+This supplies the polynomial binary graph theorem (BP1)–(BP2)
+with \(b=4S\), slope target \(2\theta\), and support \(U\).
+In fact \(B_{4U}(x)\subset B_{R/100}(x)\), and the physical
+center satisfies \(|x_{\rm physical}|<2\).
+Thus the graph is anchored at the tie in the square with
+normal \(n_x\) into the first incident label, with
 \[
-  \theta_L^4\le 10^{300S^2+90}(U^{-1}+e^3 U^2),
-  \qquad 2\theta_L\le 2\cdot10^{-14}\Lambda/S^2 .                 \tag{CB4}
+                   \operatorname{Lip}(g_x)\le2\theta .
+                                                               \tag{CB4}
 \]
-For the first inequality use \(\pi\exp(2L^2)\le 10^{300S^2}\),
-\(g=9\cdot10^{-10}\), and the second member of the minimum in
-(SL2). For the second, \(e\le U^{-10}\) and
-\(U\ge10^{10^5S^2}\) give \(\theta_L\le U^{-1/5}\).
-The power defining \(S\) gives the displayed comparison with
-\(\Lambda/S^2\). Thus the graph is anchored at the tie and, in
-the square with normal \(n_x\) into the first incident label,
-has slope at most \(2\theta\) for \(\theta=10^{-14}\Lambda/S^2\).
+[Polynomial binary collar (BP1)–(BP2)](THREE_CELL_NEAR_ONE_BINARY_SLIDING.md#polynomial-support-for-the-binary-collar)
 
 Set \(H=10^8/\Lambda\) and \(T=R/10^4\).
 Start with the centered halfplane cut of half-length \(H\)
@@ -291,8 +288,10 @@ depth \(t/20\) and on the last comparison with depth
 \(R/(2\cdot10^5)\).
 For the initial force use (JD5). The area difference from the
 anchored halfplane in \(B_{3H}\) is at most \(18\theta H^2\)
-by graph integration. The remaining (JD5) terms are
-\(20eH^2+4H e+50H\exp(-H^2/16)\).
+by graph integration. The leading calibration error
+\(40\cdot18\theta H^2\) is at most \(7.2\cdot10^{-12}\Lambda\),
+since \(H=10^8/\Lambda\).
+The remaining (JD5) terms are \(20eH^2+4He+50H\exp(-H^2/16)\).
 By (CB3) and \(H<S\), the total with the chain error is at most
 \(10^{-8}\Lambda\). Thus each \(n_x\) has unit direction within
 \(2\cdot10^{-6}\Lambda\) of the orientation determined by \(F^*\),
@@ -455,7 +454,7 @@ outside the reference-line strips of half-width
 In particular, for target \(0<h\le1\), the scalar assumptions imply
 \(H_R\le h\) if
 \[
- \Lambda\le h/10^{20},\quad R\ge10^{17}/h,\quad
+ \Lambda\le\sqrt h/10^{11},\quad R\ge10^{17}/h,\quad
  0<e\le h^2/(10^{30}R^2).
  \tag{NC2}
 \]
@@ -641,9 +640,12 @@ strips on the shifted annulus.
 
 Lastly \(R^4q_R\le 5!(2\cdot10^{12})^5/R^6\) by
 \(\exp(-x)\le 5!/x^5\). Under (NC2) it is at most \(h^2/10^{30}\).
-Then \(\sqrt E\le 15\Lambda+\sqrt{eR^2}+\sqrt{R^4q_R}\) and
-\(RE\le 200\Lambda^2+\Lambda(eR^2+R^4q_R)\)
-show \(B_R^{\mathrm{err}}\le3h/10^{15}\).
+Then
+\(\sqrt E\le 15\Lambda/\sqrt R+\sqrt{eR^2}+\sqrt{R^4q_R}\)
+and \(RE\le200\Lambda^2+\Lambda(eR^2+R^4q_R)\).
+Using \(\Lambda\le\sqrt h/10^{11}\) and \(R\ge10^{17}/h\)
+gives \(B_R^{\mathrm{err}}<4h/10^{15}\) and
+\(\Lambda+B_R^{\mathrm{err}}<10^{-10}\).
 This proves (NC1) at half-width at most \(h\) and verifies all its
 scalar hypotheses.
 

@@ -2653,3 +2653,37 @@ listed overlays. These exclusions apply on the subinterval only.
 
 [Lower-band verifier](check_three_cell_signed_contact_lower_band_centroid_lp.py)
 · [Lower-band receipt](three_cell_signed_contact_lower_band_centroid_lp_verification.json.xz)
+
+
+### Original-root cover between the lower certificate and the three-quarter band
+
+The retained replay covers the full original moment domain on
+\([1731/2500,749/1000]\). It uses the previously retained split
+shape as a guide. Every terminal is tested with the constraints
+for the new interval, including the monotone endpoint head floor.
+The root replay excludes 48,155 centroid terminals, 25,460
+quadratic terminals and 21,558 projected terminals. It leaves
+17,831 open leaves, including 2,262 symmetry representatives.
+The remaining ambient fraction at this stage is
+\(6271425/268435456\).
+
+An exact overlay excludes 919 disjoint whole representative
+parents uniformly over the same interval. The overlay contains
+9,459 joint LP terminals and 9,598 inherited directed terminals.
+The search first closed 388 parents with direct bounds and 348
+by retesting previously useful split shapes at the new interval.
+Three new adaptive batches of 128 parents then yielded 73, 67
+and 43 further whole closures. The final lower-gap frontier has
+1,343 open representatives. Coverage of the original root and
+all retained midpoint children is checked on replay.
+
+A numerical diagnostic retained the shared-rate spectral
+variables on 16 subintervals. Several joint support bounds
+tightened, but the matched search among 1,386 previously feasible
+representatives gave no additional direct LP exclusions. Those
+experimental rows are not needed for the retained proof.
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_signed_contact_lower_gap_frontier.py --verify --workers 6
+
+[Lower-gap verifier](check_three_cell_signed_contact_lower_gap_frontier.py)
+· [Full-root receipt and overlays](three_cell_signed_contact_lower_gap_frontier_verification.json.xz)

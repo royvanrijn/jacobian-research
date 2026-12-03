@@ -395,6 +395,135 @@ The last two Gaussian tails sum to no more than the
 stated \(50H\exp(-H^2/16)\).
 
 
+## Relative force comparison at bounded physical centers
+
+The absolute flux constants in (JD4) and (JD5) can be divided
+by the local midpoint density, even when that density is very
+small. Use the same binary or triple geometry hypotheses and
+ordinary stationary maximizer as in those estimates. Refer
+all terms to a physical center \(x_0\in B_M\) and to its
+weight \(w_0=\phi_a^{(2)}(x_0)>0\).
+For (JD4) suppose \(e(M+2)(8R+1)\le10^{-14}\), \(R\ge1\),
+and for (JD5) suppose \(e(M+2)(4H+2)\le10^{-14}\), \(H\ge2\).
+Use the same SL4 coarse distance and \(e(M+2)\le10^{-33}\)
+assumptions as in the original estimates.
+
+For the force comparison of two straight cuts in (JD4) with
+joining depth \(d\ge2\), one has
+\[
+  \frac{|F(\Gamma)-F(\Gamma')|}{w_0}
+  \le 10^6\left[
+        (M+1)(eR+e|\beta|R^2)+|\beta|R+
+                          R e^{-d^2/16}\right] .           \tag{RF1}
+\]
+For the force calibration of a centered halfplane in (JD5)
+with mismatch \(m\) in \(B_{3H}\), one has
+\[
+ \left| \frac{F([-Hn,Hn])}{w_0}
+               -\sqrt{2/\pi}\,J^{\mathsf T}n \right|
+ \le100m+100e(M+1)H^2+8H|\beta|+
+                               1000H e^{-H^2/16}.           \tag{RF2}
+\]
+Here \(|\beta|\) is the Euclidean norm of the score prices,
+and forces use the mollified stress in (JD4) and (JD5).
+
+### Normalized kernel and cut estimates
+
+Use the noise coordinates and notation of (WS1). On
+\(B_{8R+1}\) in (RF1), or on \(B_{3H}\) in (RF2), let
+\(r=|z|\). The explicit radial midpoint density gives
+\[
+ \frac{W(x+z/2)}{w_0}\le2e^{r/10},\qquad
+ \frac{|\nabla W(x+z/2)|}{w_0}
+              \le4e(M+1)(1+r)e^{r/10}.
+\]
+The same bounds hold for any midpoint \(x+c z\) with
+\(|c|\le1/2\) in the stress. Indeed the log weight ratio is
+\(-[2e\,x_0\cdot u+e^2|u|^2]/(2a^2)\) at \(u=x+cz\),
+and the gradient introduces \(e|x_0+eu|/a^2\).
+For the volume density in this spatial ball, explicitly
+\(\gamma(x)/w_0\le2\) and \(|\nabla\gamma(x)|/w_0\le3e(M+1)\).
+For the first bound the additional exponent at \(x=0\) is
+\((a^{-2}-1)|x_0|^2/2\), which is at most \(e^2 M^2\)
+and is negligible under the same smallness assumptions.
+
+The Gaussian of standard deviation two, \(G_2\), bounds
+\((1+r)e^{r/10}G(z)\) up to the factor 16. For this, use
+\(r/10\le r^2/8+1/50\) and
+\(\sup_{r\ge0}(1+r)e^{-r^2/4}<2\).
+Apply (SL5) with the radius \(t\) of each source ball inside
+\(B_{8R+1}\). Its proof uses (SL4), the one-label fill,
+and a rotation chain and does not require the binary
+hypothesis that is used only later in the collar theorem.
+Together with the above derivative bounds this gives
+\[
+ \int_{B_t}\frac{|f^0+2b\nabla\gamma|}{w_0}
+ \le 21760 e(M+1)t+6\pi e(M+1)|\beta|t^2 ,
+ \qquad 1\le t\le8R+1 .
+\]
+The widening radius in (SL5) is available because
+\(e(M+2)(8R+1)\le10^{-14}\) gives the needed SL4 conditions
+even at \(2t\).
+
+At a point of phase depth \(d\ge2\), the mollified pressure-free
+stress involves only \(|z|\ge d-1\).
+For any lower cutoff \(u\ge1\), direct polar integration gives
+\[
+ \int_{|z|\ge u} 2(2+|z|^2)e^{|z|/10}G(z)\,dz
+       \le 16(1+u^2)e^{-3u^2/8}
+       \le 128e^{-u^2/4}.
+\]
+In fact use \(r/10\le r^2/8+1/50\), then integrate
+the \(2+r^2\) moments. The last inequality uses
+\(\sup_{v\ge0}(1+v)e^{-v/8}<8\).
+Since \(d-1\ge d/2\), the normalized mollified stress
+norm is bounded by \(128e^{-d^2/16}+4|\beta|\),
+including the pressure term. Apply Stokes on the joining
+polygon, allowing multiplicity two, use \(t=8R+1\)
+for the source of the mollified stress, and use total join
+length \(32R\). This proves (RF1).
+
+### Halfplane calibration in the normalized stress
+
+For \(|z|\le H\), the integration points in the mollified cut
+calibration lie in \(B_{3H}\). The Gaussian midpoint ratio is
+then at most two and differs from one by at most
+\(4e(M+1)(H+1+|z|)\). The profile change from the actual
+configuration to the exact halfplane, with the same weights,
+has contribution at most \(64m\) in normalized units.
+As in (JD5), integration of the mollifier along the cut is
+a density bounded by 4, and the two changed endpoints give
+\(8m\) before the stress multiplier. Its weighted Gaussian
+moment is at most \(2\mathbb E(2+|Z|^2)=8\).
+For the replacement of the actual midpoint ratio by one
+on the halfplane, integrate its bound against the cut length
+\(2H\) and the multiplier \(2+|z|^2\). Since
+\[
+ \mathbb E(2+|Z|^2)=4,\qquad
+ \mathbb E\big[|Z|(2+|Z|^2)\big]<8 ,
+\]
+this is at most \(80e(M+1)H^2\) when \(H\ge2\).
+The discarded \(|z|>H\) tails of both cut profiles cost
+at most \(512H e^{-H^2/4}\), by the polar integral above.
+The pressure costs at most \(8H|\beta|\).
+The halfplane infinite-cut calibration is (WS5), with
+unit weight after normalization.
+The remaining truncation error from this infinite cut
+is at most \(2048H^{-1}e^{-H^2/16}\): integrate the same
+pure-depth bound beyond the two endpoints, since their
+phase depth in the straight halfplane is their distance
+from its line. Since \(H\ge2\), the last two tail costs
+sum to less than \(1000H e^{-H^2/16}\). This proves (RF2).
+
+Both inequalities concern the physical fluxes before division,
+with a common local density singled out on their right sides.
+When two short bounded physical chains are joined, their
+reference weights can be compared explicitly rather than
+losing a fixed lower bound for all densities in \(B_M\).
+For example, centers at physical distance \(r_*\) have
+\(W\)-ratio bounded by
+\(\exp((2M+r_*)r_*/(2a^2))\).
+
 ### Deep joins without comparing model angles
 
 Let \(0<\alpha\le1/100\), and use noise coordinates at a bounded

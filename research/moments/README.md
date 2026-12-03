@@ -220,6 +220,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Noise-length blow-ups of maximizers minimize the Euclidean Gaussian cut | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE.md) |
 | Uniform phase density and open-ray halfplane blow-ups near one | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE.md) |
 | Explicit winner density separates triple ties and controls bounded graph continuation | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_BOUNDED_JUNCTION.md) |
+| Force comparison and calibration use the local Gaussian density | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_BOUNDED_JUNCTION.md) |
 | A fine microscopic tripod yields a numerical bounded chart with the cutoff rotation gauge | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_NUMERIC_BOUNDED_CHART.md) |
 | Every fixed-cell active interface gap lifts uniformly in ambient dimension | Internal result | proved | [Source](../plurality-stability/SIMPLEX_INTERFACE_SYMMETRY.md) |
 | The reflected higher-cell sign kernel is a positive ordered-chamber determinant | Internal result | proved | [Source](../plurality-stability/SIMPLEX_INTERFACE_SYMMETRY.md) |
@@ -230,6 +231,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Uniform noise-rescaled nonvanishing at near-one winning pairs | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE.md) |
 | Circular recoloring gives explicit pairwise transversality at the noise scale | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_TRANSVERSALITY.md) |
 | Localized translations give quantitative microscopic graphs in two-label windows | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_BINARY_SLIDING.md) |
+| A disk cut comparison gives polynomial support for binary interface charts | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_BINARY_SLIDING.md) |
 | Rank-one triple score ties and cusp junctions can minimize on fixed local windows | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md) |
 | A fitted regular tripod gives a quantitative rank-two score chart | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md) |
 | Fitted halfplanes and tripods give direct Gaussian transversality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md) |
@@ -362,6 +364,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Sharp circular first-moment penalty and a radial Hermite bound | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_ANGULAR_ENVELOPE.md) |
 | Polynomial interface length growth for stationary planar scores | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_INTERFACE_BOUNDS.md) |
 | Global volume-flux and perimeter bounds at three-cell maximizers | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_INTERFACE_BOUNDS.md) |
+| Schur complementation couples centroid and covariance energies at stationary contacts | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_INTERFACE_BOUNDS.md) |
 | Translation index and extrinsic block for planar stationary stability | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_INTERFACE_BOUNDS.md) |
 | Gaussian pressure contribution to the perimeter bound | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_INTERFACE_BOUNDS.md) |
 | Convex Gaussian covariance gives an explicit first-moment interface gap | Internal result | proved | [Source](../plurality-stability/SIMPLEX_INTERFACE_SYMMETRY.md) |
@@ -620,6 +623,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Joint projected-head linear certificates close 182 additional full-band representatives | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Shared centroid and projected second moments close full-band contact subtrees | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | The monotone simplex contact floor closes 179 complete lower broad-band representatives | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
+| An original-root right-contact replay covers the lower part of the intermediate gap | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Exact rational PSD directions provide a directed coarse-child point ray | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | A shared lifted head enforces common low-degree energies and retains box-mixture slack | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | A directed normal-strip price bound on the signed-regret scale | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |

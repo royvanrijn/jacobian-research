@@ -10,16 +10,17 @@ actual triple.
 Use the constants
 \[
  \begin{gathered}
- M=100,\qquad \ell=10^{-3300},\quad d_0=10^{-3400},\qquad
- \xi=10^{-76},\quad \alpha=10^{-30},\\
- H=10^9,\qquad S_0=10^{500},\quad b=10S_0,\quad L=4b,\qquad
- S=10^{\,10^{1010}},\qquad D=10^5 S.
+ M=100,\qquad \ell=10^{-120},\quad d_0=10^{-200},\qquad
+ \xi=10^{-30},\quad \alpha=10^{-7},\\
+ H=10^9,\qquad S_0=10^{250},\quad b=10S_0,\qquad
+ S=10^{2200},\qquad D=10^5 S.
  \end{gathered}
 \]
-Assume \(0<e\le S^{-10}\) and \(\gamma_2(A\ne T)\le10^{-10000}\).
-The latter follows by (UR6) since \(S^{-10}<10^{-710570}\).
+Assume \(0<e\le S^{-10}\) and \(\gamma_2(A\ne T)\le10^{-4000}\).
+The coarse distance follows from (UR6) if also \(e\le10^{-284570}\),
+as is the case in (NT1).
 There is an actual triple \(p\) in \(B_{\ell/2}\).
-Suppose the actual labels agree to area tolerance \(10^{-3300}\)
+Suppose the actual labels agree to area tolerance \(10^{-120}\)
 with a translated and rotated regular tripod \(Y_*\) on
 \(B_{10D}(p)\), in noise coordinates. Then the triple in \(B_{72}\)
 is unique, and in that physical ball every active pair normal is
@@ -37,7 +38,7 @@ This follows from \((2\pi)^{-1}>1/10\) and
 \(\exp(-5000)>3^{-5000}>10^{-2500}\).
 A winner farther than \(d_0\) from its reference sector would
 contribute more than \(10^{-3000} c_{\rm den} d_0^2\) of Gaussian
-mismatch in \(B_{d_0}\). This exceeds \(10^{-10000}\).
+mismatch in \(B_{d_0}\). This exceeds \(10^{-4000}\).
 Conversely, a point in the reference sector at distance greater
 than \(d_0\) from its actual winner set would contribute at least
 \(10^{-3000}\pi d_0^2/3\), since the sector contains its tangent
@@ -57,8 +58,8 @@ scale \(S_0\le s\le \ell/e\), (MF1) and (MF8) give a constant
 phase, halfplane or tripod fit on \(B_{16s}\) with mismatch
 at most \(\xi s^2\). Use \(\epsilon=\xi/256\), \(K=2053\)
 and \(\lambda=\epsilon^2/(2\cdot10^{20})\).
-Here \(\lambda>10^{-178}\), so
-\(10^{22}/(16\lambda^{5/2})<10^{467}<S_0\) and
+Here \(\lambda>10^{-86}\), so
+\(10^{22}/(16\lambda^{5/2})<10^{237}<S_0\) and
 \[
  \ell<\min\left\{
  \frac{10^{-12}}{16K(M+2)},
@@ -71,35 +72,36 @@ by the deep-join argument: \(\xi<c_{\rm den}\alpha^2\),
 These windows are used in physical coordinates only on radii
 up to \(16\ell\).
 
-All force integrals below use the same physical Gaussian weight.
+All force integrals use the same physical Gaussian weight.
 Changing the noise-coordinate origin translates the mollified stress
-and does not change the flux at the physical cut. At every center
-used below the calibration amplitude in (JD5) is at least
-\(10^{-3000}\). Indeed \(a^2\ge99/100\) and for \(|x_0|\le100\)
-one has \(|x_0|^2/(2a^2)<5100\) and
-\((2\pi a^2)^{-1}\sqrt{2/\pi}>1/10\). The price bound
-\(\|\beta\|_2<10^{-20}e\) follows from (CF2).
+and does not change the flux at the physical cut. Use the relative
+estimates (RF1) and (RF2). In each central chain the common physical
+reference center is \(p\); in each outer comparison it is the first
+tie \(x\). Every local origin for a calibration or for applying
+(RF1) is within physical distance \(4\ell\) of the common center.
+The ratio of their midpoint weights is between \(1/2\) and 2, by
+the explicit local density ratio following (RF2). Therefore, in
+units of the common midpoint density, the calibration amplitude
+at any of these centers is at least \(\tfrac12\sqrt{2/\pi}>1/3\).
+The price bound \(\|\beta\|_2<10^{-20}e\) follows from (CF2).
 
 ### Calibration of binary cut chains
 
-For any active pair tie \(x\) whose noise-coordinate \(B_{2S}(x)\)
-is binary, (SL1)–(SL3) apply with support \(S\) and observation
-square of half-width \(b\). In fact \(2b\le L-1\),
-\(L+1\le S/2\), and the scale restrictions follow from
-\(e\le S^{-10}\). Use \(g=9\cdot10^{-10}\) in (SL2).
-Since \(L<10^{502}\), \(\exp(2L^2)<10^{10^{1004}}\).
-The bracket in (SL2) is at most \(10^8/S\), by bounding its
-second term by \(10^{68}e^3 S^2\).
-Consequently \(\theta_L<10^{-3300}\).
-The graph on the observation square has slope
-at most \(2\cdot10^{-3300}\) in the frame \(n_x\) of the
-actual unit oriented normal at \(x\), and goes through the
-origin. Its mismatch in \(B_{3H}\) from the halfplane through
-the origin with that normal is at most \(18\cdot10^{-3300}H^2\).
-For the normal cut of half-length \(H\), (JD5) gives force within
-\(10^{-3278}\) of
+For any active pair tie \(x\) whose noise-coordinate \(B_{4S}(x)\)
+is binary, the polynomial theorem (BP1)–(BP2) supplies the graph
+on the square of half-width \(b\), with slope at most
+\(2\cdot10^{-120}\) in its oriented actual frame \(n_x\).
+Indeed \(100(b+1)<10^{254}\), so using
+\(\varepsilon=2\cdot10^{-120}\) in (BP1) gives
+\(U_b\le10^{2146}<S\).
+Equation (BP2) holds by \(e\le S^{-10}\) and \(M=100\).
+The graph passes through the origin. Its mismatch in \(B_{3H}\)
+from the centered halfplane with that normal is at most
+\(18\cdot10^{-120}H^2\).
+For the normal cut of half-length \(H\), (RF2) gives force within
+\(10^{-97}\phi_a^{(2)}(x)\) of
 \(\phi_a^{(2)}(x)\sqrt{2/\pi}\,J^{\mathsf T}n_x\).
-Here the leading error is \(40\cdot18\cdot10^{-3300}H^2\).
+The leading relative error is \(100\cdot18\cdot10^{-120}H^2\).
 
 Suppose in addition that a larger physical or noise-scale binary
 window allows centered fits at every scale from \(S_0\) to \(t\),
@@ -111,7 +113,7 @@ line therefore lies at distance at most \(\alpha u\) from \(x\).
 Use the normal cut of half-length \(u/10\) through the foot on
 this line. Its endpoint depths in the model are at least \(u/10\).
 Increasing the scale by a factor at most two allows comparison
-of successive cuts by (JD4), with \(R=u\), as both cuts and
+of successive cuts by (RF1), with \(R=u\), as both cuts and
 their joining paths are in the first \(B_{8u}\) window and the
 second cut has the same local purity. The common-depth lemma
 gives actual depth at least \(u/20\). Their joins have length
@@ -124,7 +126,7 @@ first use concentric cuts \([-r n_x,r n_x]\) with dyadic
 actual phase depth at least \(r/2\), by the small slope in
 the square of half-width \(b\). The flux difference for nested
 cuts is precisely the flux on the intervening pieces, and the
-pure-depth bound in the proof of (JD4) gives the same estimate.
+pure-depth bound in the proof of (RF1) gives the same relative tail estimate.
 At \(S_0\), compare the last such cut to the first model cut
 using the \(S_0\)-model as the common convex sector for each
 join. The long cut's endpoint depth is at least \(S_0/2\)
@@ -138,7 +140,7 @@ Every scale increase is dyadic except at most one final truncation
 in each chain. For a dyadic sequence up to \(r_{\max}\le\ell/e\),
 the sum of \(r\) is at most \(4r_{\max}\) and the sum of \(r^2\)
 at most \(4r_{\max}^2\).
-In (JD4) all radii in our comparisons are at most \(\ell/e\).
+In (RF1) all radii in our comparisons are at most \(\ell/e\).
 For depths at least \(r/20000\) with \(r\ge H\), the Gaussian tail
 can be summed without counting the total number of scales:
 \[
@@ -147,7 +149,7 @@ can be summed without counting the total number of scales:
  \le 10^{-4991}(H/r)^{1999}.
 \]
 Use \(\exp(-u)\le1000!/u^{1000}\) for the first bound.
-For each of the finitely many joins below the hypotheses of (JD4)
+For each of the finitely many joins below the hypotheses of (RF1)
 hold with \(R=r\) as indicated, in particular
 \(e(8R+1)(M+2)<10^{-14}\).
 In comparing any two calibrated forces below there are at most
@@ -155,22 +157,20 @@ six dyadic chains and eight single joins.
 Even allowing a bound \(100\ell\) on their summed \(er\),
 \(100\ell^2\) on their summed \((er)^2\),
 and \(100\cdot10^{-4991}\) on their summed tail terms,
-the total geometric force error is below \(10^{-3293}\).
-Together with calibration errors it is below \(10^{-3270}\).
-For two positive calibrations \(aJ^{\mathsf T}n\) and
-\(a'J^{\mathsf T}n'\), a difference below \(10^{-3270}\) implies
-\[
- |n-n'|\le 2\cdot10^{-3270}/10^{-3000}<10^{-260},
-\]
-by normalization.
+the total force transfer error from (RF1), in units of the common
+midpoint weight, is below \(10^{-108}\), including the factor two
+for local weight ratios. With calibration errors it is below
+\(10^{-95}\). For two calibrated forces with amplitudes above
+\(1/3\) in these same units, normalization gives oriented-normal
+error below \(10^{-90}\).
 
 ### Transfer from the central tripod
 
 The fitted tripod scores determine all oriented active pair normals
-in \(B_{2D}(p)\) in noise coordinates up to \(10^{-260}\)
+in \(B_{2D}(p)\) in noise coordinates up to \(10^{-90}\)
 relative to the corresponding \(Y_*\) normals. Indeed (JD3a) at
 radius \(2D\), with tail margin \(1000\), gives common score and
-gradient error below \(10^{-3299}\), and the microscopic normal
+gradient error below \(10^{-119}\), and the microscopic normal
 estimate in (JD3) applies. The same quantitative score spread puts
 the fitted apex within one noise unit of \(p\).
 For any competing triple in \(B_{2D}(p)\), the two-score
@@ -187,12 +187,12 @@ This proves uniqueness in \(B_{72}\).
 
 For larger distances, calibrate the central positive-ray cut
 of \(Y_*\) at ray distance \(D\) from its apex and of half-length
-\(D/10\) by (JD5). The comparison halfplane agrees exactly
+\(D/10\) by (RF2). The comparison halfplane agrees exactly
 with \(Y_*\) on \(B_{3D/10}\) about this cut's center because the
 spectator is across the perpendicular line at the apex.
-The amount of profile mismatch is therefore at most \(10^{-3300}\).
-The terms \(20e(D/10)^2\), \(4(D/10)|\beta|\) and the Gaussian
-tail in (JD5) give total calibration error below \(10^{-3297}\).
+The amount of profile mismatch is therefore at most \(10^{-120}\).
+The remaining noise, price and Gaussian tail terms in (RF2)
+give total relative calibration error below \(10^{-116}\).
 
 Connect that cut to the canonical \(p\)-tripod cut at mesoscopic
 scale \(D\). The fitted \(Y_*\) has two-sided winner-set error at
@@ -215,12 +215,12 @@ put its normal coordinate within \(\alpha s\) of that ray's line,
 and its outward tangent coordinate above \(0.9s\) relative to the
 model apex. The spectator is absent in \(B_{s/16}(x)\), as in the
 cross-scale case of the deep-join lemma. This contains the binary
-seed \(B_{2S}\). Apply the calibrated binary chain up to
+seed \(B_{4S}\). Apply the calibrated binary chain up to
 \(t=s/1024\), and compare its final cut to the canonical
 \(p\)-tripod cut at radius \(s\) as in the same lemma, with depth
 at least \(s/20000\) and total join length less than \(12s\).
 The comparison and normalization show that the actual pair
-normal at \(x\) is within \(10^{-260}\) of the oriented normal
+normal at \(x\) is within \(10^{-90}\) of the oriented normal
 of \(Y_*\) for its label pair. Thus this uniform transfer holds
 throughout \(|x-p|\le\ell\) in physical coordinates.
 
@@ -234,7 +234,7 @@ Since \(|p|\le2d_0\), this gives \(\tau\cdot x>.49\ell\).
 The spectator reference sector lies in \(\{\tau\cdot z\le0\}\).
 Hence \(B_{\ell/8}(x)\) is binary by the coarse winner inclusion.
 All pair ties \(y\in B_{\ell/10^4}(x)\) have the same pair and
-have binary \(B_{\ell/16}(y)\), containing \(B_{2eS}(y)\).
+have binary \(B_{\ell/16}(y)\), containing \(B_{4eS}(y)\).
 Take the same top noise scale \(t=\ell/(4096e)\) at \(x\)
 and every such \(y\), applying the binary cut chain in each
 window. The top cuts have actual endpoint depth at least
@@ -242,9 +242,9 @@ window. The top cuts have actual endpoint depth at least
 at least \(t/10-\alpha t-d_0/e\) in the coarse reference
 sector. Joining endpoints there and converting back gives
 actual depth at least \(t/20\). The total join length is below
-\(12t\) because \(\ell/(10^4e)<t\). Apply (JD4) with \(R=2t\)
+\(12t\) because \(\ell/(10^4e)<t\). Apply (RF1) with \(R=2t\)
 about \(x\). Normalization of the compared forces gives
-\(|n_y-n_x|<10^{-260}\). The same proof applies to nearby
+\(|n_y-n_x|<10^{-90}\). The same proof applies to nearby
 tie centers in the indicated ball even if just outside \(B_{72}\),
 since the local tests and all coarse inclusions are on \(B_{90}\).
 
@@ -264,12 +264,12 @@ The coarse inclusion forces those actual strict labels and
 excludes the spectator throughout the segment.
 Every zero of the adjusted pair contrast is active there.
 In the outer case all these ties belong to
-\(B_{\ell/10^4}(x)\) and have unit normals within \(10^{-260}\)
+\(B_{\ell/10^4}(x)\) and have unit normals within \(10^{-90}\)
 of \(u=n_x\). In the central case all ties on the segment
 lie within physical distance \(\ell\) of \(p\), so the analogous
 claim holds for \(u\) equal to the corresponding \(Y_*\) normal.
 At every zero the directional derivative of the contrast along
-\(v\) is strictly positive, since \(d/2>10^{-260}\).
+\(v\) is strictly positive, since \(d/2>10^{-90}\).
 This is incompatible with a positive score at the first endpoint
 and a negative score at the last. We conclude that every outer
 tie and all three central orientations have their desired
@@ -310,9 +310,9 @@ in the exterior argument. This verifies the stated bounded
 
 [Coarse localization (UR6)](THREE_CELL_NEAR_ONE_UNIFORM_VOLUME_REPAIR.md)
 · [Mesoscopic fitting (MF1, MF8)](THREE_CELL_NEAR_ONE_DIRECT_MESOSCOPIC_FIT.md)
-· [Density, triple ties and stress comparisons (JD1)–(JD6)](THREE_CELL_NEAR_ONE_BOUNDED_JUNCTION.md)
+· [Density, triple ties and stress comparisons (JD1)–(JD6), (RF1)–(RF2)](THREE_CELL_NEAR_ONE_BOUNDED_JUNCTION.md)
 · [Prices and exterior confinement (CF2, CF5)](THREE_CELL_NEAR_ONE_EFFECTIVE_EXTERIOR.md)
-· [Binary sliding (SL1)–(SL3)](THREE_CELL_NEAR_ONE_BINARY_SLIDING.md)
+· [Polynomial binary collar (BP1)–(BP2)](THREE_CELL_NEAR_ONE_BINARY_SLIDING.md#polynomial-support-for-the-binary-collar)
 · [Rotation gauge (R16)](THREE_CELL_NEAR_ONE_RELATIVE_ERROR_BUDGET.md)
 · [Relative comparison (R17)](THREE_CELL_NEAR_ONE_WIDE_CHART.md)
 
