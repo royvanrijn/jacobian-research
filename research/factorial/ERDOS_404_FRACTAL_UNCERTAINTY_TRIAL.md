@@ -1684,3 +1684,90 @@ alias the digit-path law can concentrate exponentially
 strongly on a single lift. The needed bound is on the
 weighted occurrence of such prefixes across the actual
 sequence of tiles.
+
+**Proposition (A short terminal band has aligned primitive lifts at every boundary).**
+Fix \(0<\varepsilon<1\). Let \(x\) grow with \(r\) and
+satisfy \((2x)^x\le p^{(1-\varepsilon)r}\), where
+\(p=257\). Use only reserve sites of reverse distance
+\(x\le d\le2x\) from \(N-1\), at any positive
+\(p^r\)-divisible boundary \(N\). Write \(D=J(2x)\).
+In units of \((N-1-2x)!\) the precision is
+\(Q_0=p^{r+D}\).
+In every primitive frequency class modulo \(p^b\) for
+\(1\le b\le D+\varepsilon r/2\), there is a lift at
+which every probability law on masks in the band
+has squared Fourier amplitude greater than \(1/16\)
+for sufficiently large \(r\).
+The independent fair bits on any subpool have
+squared amplitude \(1-O(1/x)\) there.
+Rescaling frequencies by the factorial embedding
+unit transfers the assertion to the terminal units
+of a larger window.
+
+For \(0\le j\le x\), put
+\(P_j(X)=\prod_{d=2x-j+1}^{2x}(X-d)\),
+\(a_j=P_j(0)\), and \(B_j=P'_j(0)\).
+Here \(D\le r\) for large \(r\). Thus at
+\(N=p^r u\) the actual local weights are
+\(a_j+p^r u B_j\bmod Q_0\).
+Fix a primitive numerator residue \(\alpha_0\)
+modulo \(p^k\), where \(k=\max(b,D)\), lifting the
+prescribed prefix. The phase at site \(j\) for an
+integer numerator \(\alpha\) in this class is
+\(a_j\theta+c_j\bmod1\), where
+\(\theta=\alpha/Q_0\) and
+\(c_j=\alpha_0 u B_j/p^D\).
+In particular the added term may vary with
+the actual boundary, but is fixed on the chosen
+frequency class.
+
+First take \(\theta\) real. Start with the phase
+\(\phi_x=0\) at the last site and work backwards.
+Since \(a_{j+1}=-(2x-j)a_j\), at step \(j\)
+solve
+\[
+ -(2x-j)\phi_j
+       \equiv \phi_{j+1}-c_{j+1}-(2x-j)c_j\pmod1
+ \quad\text{with}\quad
+ |\phi_j|\le\frac{1}{2(2x-j)}.
+\]
+Use the centered representative on the right, and
+divide by the integer coefficient. Taking
+\(\theta=\phi_0-c_0\) then gives
+\(a_j\theta+c_j\equiv\phi_j\bmod1\) for every \(j\).
+Round \(\theta\) to the nearest \(\alpha/Q_0\)
+with \(\alpha\equiv\alpha_0\bmod p^k\), permitting
+integer translates of the full period.
+The phases have representatives \(\psi_j\) with
+\[
+       |\psi_j-\phi_j|
+           \le (2x)^x p^{k-r-D}/2
+           \le p^{-\varepsilon r/2}/2 .
+\]
+This numerator is primitive. It follows that
+\(\sum_j|\psi_j|\le\tfrac12\log 2+o(1)<3/8\)
+and \(\sum_j|\psi_j|^2=O(1/x)\).
+
+Every legal mask phase lies in a single real
+interval of length at most \(\sum_j|\psi_j|\).
+Averaging unit circle points in this arc gives
+modulus at least \(\cos(3\pi/8)>1/4\), independent
+of the positive mask law. For fair bits,
+\(\prod_j(1-\sin^2(\pi\psi_j))\ge
+1-\pi^2\sum_j|\psi_j|^2\).
+A primitive character of the local top conductor
+extends to the full group when the band is embedded
+at its factorial valuation. This proves the claimed
+bounds for the actual weights. In particular a
+single reserve of this width cannot provide a uniform
+constant squared amplitude below \(1/256^2\);
+the assertion concerns the maximum and leaves
+open the weighted mass of the aligned lifts.
+
+The [exact replay](verify_erdos404_short_band_alignment.py)
+uses rational backward rounding at \(r=2048,\ x=512\),
+checks the primitive numerator and its prescribed prefix,
+and evaluates the resulting phases by literal factorial
+products for five boundary parameters and three prefix lengths.
+The \(u=0\) calculation is the specialization for the
+overdivisible class.

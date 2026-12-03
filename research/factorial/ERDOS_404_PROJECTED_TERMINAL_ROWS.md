@@ -1826,6 +1826,41 @@ and the unchanged protected covers. Thus each common witness
 is legal under the per-depth budget. The maximum width of an
 earlier cover need not be disjoint from auxiliary sites.
 
+**Proposition (The newly exposed staircase strip cannot supply a fixed-cutoff switch at small representatives).**
+In a within-block staircase step \(R<r<4R\),
+use either allowed width \(W=U_r-P_0\) or \(W=U_r\).
+Put \(D=J(W-1)\) and work in units of \((N-W)!\).
+Suppose \(N\equiv N_0\bmod p^{D+r}\), and put
+\(H_0=|N_0|+W+1\). For all sufficiently large blocks,
+if \(\log_p H_0\le 4m/p\), any two binary masks
+confined to the newly exposed sites before the
+old width \(U_{r-1}\) and agreeing modulo
+\(p^{D+r-1}\) already agree modulo \(p^{D+r}\).
+More generally an integer word on this strip with
+coefficient magnitude at most \(B\) cannot give a
+nonzero fine shift if \(2B H_0^{4P_0}<p^{D+r-1}\).
+
+Indeed the strip has length at most \(4P_0<16pRm\).
+Polynomial evaluation at \(N_0\) preserves the
+full congruence. A signed combination of its
+products, with coefficient bound \(B\), has
+integer magnitude less than \(2B H_0^{4P_0}\)
+by the geometric sum of the degree bounds.
+For the binary case take \(B=1\). Since
+\(W\ge V/2\), we have
+\(D\ge V/(2p)-2\ge128Rm^2-2\), whereas
+\(4P_0\log_p H_0\le64Rm^2\).
+A specialized difference that vanishes through
+the coarse guard is therefore the zero integer.
+The condition includes the first boundary
+\(N=p^r\) and sufficiently overdivisible boundaries
+by taking \(N_0=0\). It also rules out gaining fine
+residual diversity by changing only this strip
+while holding the older mask fixed.
+The argument leaves changes on the previous
+terminal interval available.
+
+
 **Corollary (A moving reserved site and the empty-palette cap).**
 In the staircase schedule, enumerate the unprotected ordinary
 layers outside the frozen base tail in increasing reverse
@@ -2223,6 +2258,40 @@ masks can be excluded simultaneously. A sufficient
 Fourier upper bound for the actual carry law is
 \(1/(M-1)\) on the sum on the left. The estimate on the
 actual factorial mask laws is still needed.
+
+**Proposition (A constant spectral bound suffices to obtain one full fibre).**
+Work in a group \(G\) of order \(Mq\) with fine subgroup
+\(H\) of order \(M>1\). Suppose an earlier mask family
+covers the quotient \(G/H\). Choose its uniform law
+\(\lambda\) on one representative per coarse label.
+Use a disjoint reserve with any mask probability law
+\(\rho\). Put
+\[
+  W_f=\sum_{\chi|_H\ne1}
+            |\widehat\lambda(\chi)\widehat\rho(\chi)|^2.
+\]
+If \(W_f<1/(M-1)\), the actual combined mask support
+contains a complete fine fibre. In particular it
+suffices that \(\max_{\chi|_H\ne1}|\widehat\rho(\chi)|^2
+<1/(M-1)^2\). The laws and bound can also be taken
+in a local subgroup if the earlier support covers
+one coarse coset within it and the reserve stays
+in that subgroup.
+
+The projection of \(\lambda*\rho\) is uniform, so
+its coarse Fourier mass is one. On an incomplete
+coarse fibre, Cauchy--Schwarz gives squared mass
+at least \((1/q)^2/(M-1)\); on a complete fibre it
+gives at least \((1/q)^2/M\). Parseval therefore bounds
+the fraction of incomplete fibres by \((M-1)W_f\).
+For the pointwise sufficient bound, the transversal
+has \(Mq\sum_z\lambda(z)^2=M\), so its fine squared
+mass is exactly \(M-1\).
+The old-cover sites are used in this full fibre.
+An application to the prescribed carry still needs
+a matching coarse label or a further witness
+compatible with the fibre masks.
+
 
 ### Pairwise witnesses for larger omitted sets
 
@@ -3027,6 +3096,59 @@ After accounting for the common class of the second-layer masks,
 choose anchors and trailing masks for the target modulo \(p^{12}\).
 The palette and the binary choice supply the two remaining digits
 with disjoint sites.
+
+**Proposition (A uniform two-layer promotion modulo the sixteenth power).**
+In the \(1799=7p\)-term normalization at \(p=257\),
+there are disjoint families on the first two layers
+whose paired sums realize every \(p^{14}z\bmod p^{16}\)
+for \(z\bmod p^2\), uniformly at all boundaries divisible
+by \(p^{16}\). Both families avoid the ordinary anchors
+of their own layers. The first is drawn from the existing
+65,943-mask bank modulo \(p^{14}\); the second is newly
+constructed. Each selected pair has both of its
+values divisible by \(p^{12}\).
+
+The [exact replay](verify_erdos404_prime257_width1799_promoted_palette.py)
+evaluates both constituent masks in the \(7p\)-term units.
+The stored first-layer labels are looked up in the
+[earlier bank](erdos404_prime257_width1799_earlier_palette_masks.txt.xz),
+and each [paired certificate row](erdos404_prime257_width1799_promoted_palette_masks.txt.xz)
+supplies one second-layer mask. Matching opposite labels
+modulo \(p^2\) after division by \(p^{12}\) promotes the
+guard to \(p^{14}\), with the resulting quotient checked
+modulo \(p^2\). The replay checks every pair and site
+exclusion. The normalized weights are integer polynomials
+in \(N\), so their values modulo \(p^{16}\) are their
+constant values at every allowed boundary. The support
+is thus uniform. The two-digit promotion is at precision
+\(p^{16}\); the full depth-sixteen lift in the \(7p\)-term
+normalization is at precision \(p^{22}\).
+These second-layer masks can use sites of the
+three-step reserve in the \(6p\)-term normalization.
+
+
+The Cartesian product of the two retained banks has
+at most 13 physical mask pairs in any class modulo
+\(p^{16}\), even allowing nonzero lower complements.
+The maximum is one at lower complement zero.
+To replay this bound, [the counter](verify_erdos404_promoted_alternative_classes.cpp)
+uses the verified residues divided by \(p^{12}\).
+For each low target modulo \(p^2\), a second-bank
+value has at most one matching first-bank value,
+because the earlier bank has unique low labels.
+The counter groups the resulting high labels,
+including the integer carry from the low digits.
+This covers all complementary classes of the
+retained banks, so the two banks alone can give at
+most 13 distinct next-digit lifts in any one
+\(p^{16}\) fibre. Further promotion needs
+additional masks.
+
+~~~sh
+g++ -std=c++20 -O3 -fopenmp research/factorial/verify_erdos404_promoted_alternative_classes.cpp -o /tmp/erdos404-bank-count
+python3 research/factorial/verify_erdos404_prime257_width1799_promoted_palette.py --residues | /tmp/erdos404-bank-count
+~~~
+
 
 **Proposition (An early switch at the full depth-sixteen cutoff).**
 In the same window, take \(N=p^{16}u\). Two fixed masks on
