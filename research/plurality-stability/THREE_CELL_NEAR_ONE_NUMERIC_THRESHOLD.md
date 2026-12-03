@@ -60,6 +60,15 @@ The sharp relative comparison uses the same post-gauge tolerance \(6\cdot10^{-9}
 at physical cutoff radius nine.
 [Area alignment and complete numerical composition](THREE_CELL_NEAR_ONE_AREA_ALIGNMENT.md)
 
+Tapered shell gluing now gives the larger unrestricted interval
+\[
+           1-\tfrac12\,10^{-1698}\le\rho<1 .
+\]
+This keeps the post-gauge tolerance and physical exterior
+comparison from (R23). A longer selected shell reduces the
+cost of the pressure-driven mismatch from (WP5).
+[Exact tapered-shell comparison and composition](THREE_CELL_NEAR_ONE_TAPERED_SHELL.md)
+
 ## Cutoff and order of choices
 
 Write \(e=\sqrt{2(1-\rho)}\) and define

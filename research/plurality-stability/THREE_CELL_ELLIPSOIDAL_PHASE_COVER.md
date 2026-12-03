@@ -1,6 +1,6 @@
 # Stage-updated ellipsoid clipping for the radial comparison
 
-**Replay status.** The radial endpoint reserves and interval claims using the projected clipping or higher-tilt mean bank are pending corrected replay. [Finite arithmetic audit](THREE_CELL_RADIAL_INTERVAL_ARITHMETIC_AUDIT.md)
+All adjoining base slabs and the isolated \(73/100\) comparison have passed the corrected finite-square calculation. The archive uses the corrected checker. [Finite arithmetic audit](THREE_CELL_RADIAL_INTERVAL_ARITHMETIC_AUDIT.md)
 
 
 An adverse width profile must lie in the residual ellipsoid of

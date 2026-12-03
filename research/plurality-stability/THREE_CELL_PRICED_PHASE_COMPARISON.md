@@ -1,6 +1,6 @@
 # Priced phase moments in the residual ellipsoid
 
-**Replay status.** The radial endpoint reserves and interval claims using the projected clipping or higher-tilt mean bank are pending corrected replay. [Finite arithmetic audit](THREE_CELL_RADIAL_INTERVAL_ARITHMETIC_AUDIT.md)
+The corrected replay now covers \([1819/2500,151/200]\). The older intervals and anchors beyond this endpoint recorded below require corrected replay. [Finite arithmetic audit](THREE_CELL_RADIAL_INTERVAL_ARITHMETIC_AUDIT.md)
 
 
 The radial quadratic comparison gives both a modal amplitude

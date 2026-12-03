@@ -1,10 +1,9 @@
 # Finite arithmetic in the radial residual bounds
 
-The certified adjoining lower interval currently reaches \(18/25=0.72\).
-The archived radial replays that invoke the two residual banks described
-below require revalidation. This includes the former endpoint \(39/50\),
-its stronger singleton reserve and the resulting conditional join to
-\(157/200\).
+The certified adjoining lower interval reaches \(151/200=0.755\).
+The old radial replays beyond this interval require revalidation,
+including the former endpoint \(39/50\) and its stronger singleton
+reserve and conditional join to \(157/200\).
 The near-one proof and the high-rate local and grid-neighborhood
 comparisons use separate calculations.
 
@@ -51,8 +50,8 @@ The higher-tilt mean bank enters the priced comparison from
 \(1819/2500\) to \(151/200\), and the later additive and priced
 support replays inherit both banks.
 The first slab of the next comparison, \([18/25,1441/2000]\),
-matched its retained data under finite-square audit. A complete
-revalidation of that adjoining cover is in progress.
+matched its retained data under finite-square audit. All 24 adjoining slabs and the isolated \(73/100\)
+comparison have now been recalculated with the corrected enclosure.
 
 The reflected angular curvature inequalities are comparisons
 conditional on the endpoint reserves. Their scalar calculation
@@ -65,3 +64,45 @@ They retain their stated scopes.
 [Exact first-phase coverage](THREE_CELL_JOINT_SHIFTED_PHASE_TILTS.md#directed-correlation-cover)
 · [Projected clipping bank](check_three_cell_ellipsoidal_phase_tilts.py)
 · [Higher-tilt mean bank](check_three_cell_ellipsoidal_priced_phase.py)
+
+## Corrected adjoining phase comparison
+
+The corrected base checker gives strict width deficit on
+\([18/25,1819/2500]\) and at \(73/100\). The maximum enclosed
+norm plus omitted trace on the base cover is below
+\(1.996512162\). The priced checker then gives the full exact
+cover \([1819/2500,151/200]\) in 35 adjoining slabs, with
+final norm plus tail below \(1.995700521\). The finite guards
+apply throughout. Where retained prices or stage data did
+not replay, the proof recomputes new prices and checks the
+corresponding slabs directly. The old slabs from \(1847/2500\) to \(3701/5000\)
+and from \(1509/2000\) to \(151/200\) each use two adjoining
+subslabs. The old
+numerical range beyond the corrected endpoint still requires
+its own corrected replay.
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_ellipsoidal_phase_tilts.py --verify research/plurality-stability/three_cell_ellipsoidal_phase_tilts_verification.json.xz --workers 4
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_ellipsoidal_priced_phase.py --verify research/plurality-stability/three_cell_ellipsoidal_priced_phase_verification.json.xz --workers 4
+~~~
+
+[Corrected base proof](THREE_CELL_ELLIPSOIDAL_PHASE_COVER.md)
+· [Corrected base receipt](three_cell_ellipsoidal_phase_tilts_verification.json.xz)
+· [Priced phase proof](THREE_CELL_PRICED_PHASE_COMPARISON.md)
+· [Corrected priced receipt](three_cell_ellipsoidal_priced_phase_verification.json.xz)
+
+## Contiguous lower interval and voting transfer
+
+Join the independently established lower range through \(18/25\)
+to the corrected base range and the priced range at their exact
+closed endpoints. The strict norm margin controls every nonconstant
+width profile, using actual circular rearrangement as an upper bound.
+Constant widths with equality give the simplex by the fixed-width
+angular equality statement. Dimension reduction for actual positive
+correlation maximizers gives unrestricted optimality and uniqueness
+for every \(0<\rho\le151/200\) and every \(d\ge2\).
+The Gaussian-to-discrete transfer gives the sharp asymptotic balanced
+low-influence voting inequality throughout that interval.
+
+[Angular equality and radial comparison](THREE_CELL_ELLIPSOIDAL_PHASE_COVER.md#directed-correlation-comparison)
+· [Balanced Gaussian-to-discrete transfer](GAUSSIAN_DISCRETE_STABILITY_TRANSFER.md)

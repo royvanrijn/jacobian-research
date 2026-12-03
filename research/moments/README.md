@@ -1207,14 +1207,14 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | A radial antipodal average restricts centroid rank and yields an even angular reserve | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ANTIPODAL_CENTROID_RESERVE.md) |
 | A priced exact-arc comparison covers all label directions at three quarters | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_MODAL_COVER.md) |
 | Profile-dependent Hessian bounds strengthen a compatible modal comparison near 0.78 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SENSITIVE_COVER.md) |
-| Suspended replay: Updated residual ellipsoids certify adjoining radial comparison slabs | Partial result | open | [Source](../plurality-stability/THREE_CELL_ELLIPSOIDAL_PHASE_COVER.md) |
+| Updated residual ellipsoids certify adjoining radial comparison slabs | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ELLIPSOIDAL_PHASE_COVER.md) |
 | Suspended comparison: A resolved tilted mean and split sine bound extend the radial comparison | Partial result | open | [Source](../plurality-stability/THREE_CELL_ELLIPSOIDAL_PHASE_COVER.md) |
 | Suspended comparison: Joint first sine-moment gains bridge the remaining three-quarter subintervals | Partial result | open | [Source](../plurality-stability/THREE_CELL_ELLIPSOIDAL_PHASE_COVER.md) |
 | Suspended comparison: A joint three-width sine deficit and optimized odd phases extend the radial comparison | Partial result | open | [Source](../plurality-stability/THREE_CELL_COUPLED_PHASE_GAINS.md) |
 | Suspended comparison: The adjoining directed comparison closes every correlation through 7601/10000 | Partial result | open | [Source](../plurality-stability/THREE_CELL_ELLIPSOIDAL_PHASE_COVER.md) |
 | Full undamped first positive Taylor extraction fails for balanced radial profiles | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FIRST_SINE_MOMENTS.md) |
 | A directed bound extracts 141/200 of the undamped positive cosine slack | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
-| Exact sine secants and multiscale raw moments strengthen the repaired first gain | Internal result | open | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
+| Exact sine secants and multiscale raw moments strengthen the repaired first gain | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
 | The signed paired Taylor comparison enlarges the exact-arc modal cover near 39/50 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PAIRED_TAYLOR_COVER.md) |
 | A direct exact-arc proof closes a full adverse residual ellipsoid on a modal cell | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADVERSE_MODAL_SLICE.md) |
 | The low Hermite head enforces an antipodal angular reserve through 83/100 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ANTIPODAL_JOINT_HEAD.md) |
@@ -1223,7 +1223,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | A sharp coupled Fourier bound holds on every half-width circle | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WIDTH_LATTICE_LOCAL_ANGULAR.md) |
 | A compatible width-only comparison excludes near-lattice widths through seven eighths | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WIDTH_LATTICE_LOCAL_ANGULAR.md) |
 | A joint width-lattice chord estimate gives a strict geometric reserve | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WIDTH_LATTICE_PARITY.md) |
-| A common compatible angular support retains the signed stage-updated ellipsoid | Internal result | open | [Source](../plurality-stability/THREE_CELL_SIGNED_COMPATIBLE_ELLIPSOID.md) |
+| A common compatible angular support retains the signed stage-updated ellipsoid | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_COMPATIBLE_ELLIPSOID.md) |
 | Suspended replay: The repaired priced phase comparison closes adjoining correlation slabs and anchors | Partial result | open | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
 | The repaired direct comparison establishes simplex optimality through 1513/2000 | Internal result | open | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
 | Balanced low-influence three-candidate plurality attains the limiting optimum on the current range | Internal result | open | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
@@ -1296,13 +1296,13 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Sharper smoothing and weighted phase packing enlarge the near-one interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_NUMERIC_THRESHOLD.md) |
 | Ray-tensor features compress the relative Gaussian interaction | Internal result | proved | [Source](../plurality-stability/LOCAL_GAUSSIAN_SCORE_WINNER_RIGIDITY.md) |
 | An exact joint assignment support test has a logarithmic price grid | Internal result | proved | [Source](../plurality-stability/LOCAL_GAUSSIAN_SCORE_WINNER_RIGIDITY.md) |
-| The first angular coefficient retains a joint sine remainder bound | Internal result | open | [Source](../plurality-stability/THREE_CELL_COUPLED_SINE_FLOOR.md) |
+| The first angular coefficient retains a joint sine remainder bound | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COUPLED_SINE_FLOOR.md) |
 | Suspended replay: Four direct priced-sine comparisons reach 3073/4000 | Partial result | open | [Source](../plurality-stability/THREE_CELL_COUPLED_SINE_FLOOR.md) |
 | Suspended replay: Seven coupled sine comparisons join the lower interval to 77/100 | Partial result | open | [Source](../plurality-stability/THREE_CELL_COUPLED_SINE_FLOOR.md) |
 | Unrestricted balanced three-cell simplex optimality and uniqueness through 77/100 | Internal result | open | [Source](../plurality-stability/THREE_CELL_COUPLED_SINE_FLOOR.md) |
 | Balanced low-influence three-candidate plurality attains the limiting optimum through 77/100 | Internal result | open | [Source](../plurality-stability/THREE_CELL_COUPLED_SINE_FLOOR.md) |
 | Gaussian rare-set interaction strengthens the measurable local energy comparison | Internal result | open | [Source](../plurality-stability/LOCAL_GAUSSIAN_SCORE_WINNER_RIGIDITY.md) |
-| The coupled sine gain uses the raw moment and mean of the same tilted law | Internal result | open | [Source](../plurality-stability/THREE_CELL_MEAN_CAPPED_SINE_FLOOR.md) |
+| The coupled sine gain uses the raw moment and mean of the same tilted law | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MEAN_CAPPED_SINE_FLOOR.md) |
 | Suspended replay: The mean-capped comparison closes the next full slab | Partial result | open | [Source](../plurality-stability/THREE_CELL_MEAN_CAPPED_SINE_FLOOR.md) |
 | Unrestricted balanced three-cell simplex optimality and uniqueness through 3081/4000 | Internal result | open | [Source](../plurality-stability/THREE_CELL_MEAN_CAPPED_SINE_FLOOR.md) |
 | Suspended replay: The mean-capped interval comparison reaches 1541/2000 | Partial result | open | [Source](../plurality-stability/THREE_CELL_MEAN_CAPPED_SINE_FLOOR.md) |
@@ -1359,8 +1359,13 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | The full radial residual ellipsoid bounds every adverse leading amplitude at 29/40 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ELLIPSOIDAL_MODAL_CLIPPING.md) |
 | A projected reference gives a strict exact-arc comparison on a modal sector at three quarters | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CLIPPED_REFERENCE_COMPARISON.md) |
 | Joint balance and triangle support improve the full-row comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md) |
-| The full live adverse operator gives a joint tilted raw and mean ellipse | Internal result | open | [Source](../plurality-stability/THREE_CELL_FULL_TILTED_RESIDUAL_METRIC.md) |
+| The full live adverse operator gives a joint tilted raw and mean ellipse | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FULL_TILTED_RESIDUAL_METRIC.md) |
 | Stationary Gaussian winners admit balanced grid approximations with a quadratic core value error | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STATIONARY_QUANTILE_COVER.md) |
+| The finite-square priced comparison covers the adjoining interval through 151/200 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_INTERVAL_ARITHMETIC_AUDIT.md) |
+| The corrected directed interval reaches 151/200 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_INTERVAL_ARITHMETIC_AUDIT.md) |
+| Signed spectral pricing closes every amplitude branch of the supplied 157/200 stage | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_SPECTRAL_SINE_SUPPORT.md) |
+| Common winner prices and shared transport support exclude two high-rate masked families | Internal result | open | [Source](../plurality-stability/THREE_CELL_SQ1_COMMON_PRICE_MASKS.md) |
+| Tapered shell gluing widens the fully composed near-one simplex interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_TAPERED_SHELL.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 
