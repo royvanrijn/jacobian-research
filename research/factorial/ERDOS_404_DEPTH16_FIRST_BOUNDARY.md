@@ -170,11 +170,12 @@ The early-shard digest hashes the sequence of raw
 
 ## Extending the progression by two independent terminal palettes
 
-**Theorem (Depth-sixteen lifting on the two-digit parameter progression at 257).**
+**Theorem (Depth-sixteen lifting on the first two boundary progressions at 257).**
 The same \(1542\)-term window covers modulo \(p^{21}\)
-at every \(N=p^{16}u>0\) with \(u\equiv1\bmod p^2\),
-for \(p=257\). A new auxiliary catalogue has exactly
-two effective parameter digits for its evaluation.
+at every \(N=p^{16}u>0\) with \(u\equiv1\) or \(2\pmod{p^2}\),
+for \(p=257\). The auxiliary catalogue and the trailing
+primary weights in their own normalization depend on only
+these two parameter digits.
 
 Keep the old trailing \(3p\) primary and two outer
 palettes. Replace the depth-eight terminal anchor
@@ -217,11 +218,13 @@ from the auxiliary search. Literal factorial products
 verify the two physical masks and the exact boundary
 dependence at the sampled parameter classes.
 
-Use these 387 shifts at \(u=1\) and the existing
-widened early and middle streams. The same
+Evaluate the 387 shifts and the widened early and middle
+streams at the representatives \(u=1\) and \(u=2\). The
 [core join](verify_erdos404_prime257_depth16_first_core.cu)
 fills all \(4{,}362{,}470{,}401\) high ranks by the ninth
-early shard, including the correct low-label carries.
+early shard at \(u=1\) and by the eighth at \(u=2\), including
+the correct low-label carries. Each replay starts from an
+empty bitmap and checks the resulting count on the host.
 The two original outer palettes still supply the
 four projected digits above \(p^{13}\). Their
 projection uses only precision \(p^{16}\) in the
@@ -229,19 +232,33 @@ trailing \(5p\)-site normalization, and \(p^{16}\mid N\).
 They remain disjoint from the primary and the two
 new terminal sets.
 
-For \(u\equiv1\bmod p^2\), the actual trailing \(3p\)
-weights agree modulo \(p^{18}\) with their weights
-at \(p^{16}\). Thus the original core streams remain
-valid in that normalization. The auxiliary catalogue
-also agrees through the necessary precision, by
-the displayed affine formula. The core embedding
-unit is fixed modulo \(p^8\), since the integral
-embedding polynomial at the two boundaries agrees
-modulo \(p^{18}\) and has valuation three. The anchor,
-projected palette and high corrections then work
-throughout this enlarged progression. The affine
-input formula includes \(u\equiv0\bmod p^2\);
-coverage outside \(u\equiv1\bmod p^2\) is open.
+At every \(u\equiv j\pmod{p^2}\) for \(j=1,2\), the
+trailing \(3p\) weights agree modulo \(p^{18}\) with
+their weights at \(jp^{16}\). Thus the corresponding
+core stream remains valid in that normalization. The
+auxiliary catalogue agrees by the displayed affine
+formula. The core embedding unit is fixed modulo
+\(p^8\), since the integral embedding polynomial at
+the two boundaries agrees modulo \(p^{18}\) and has
+valuation three. The anchors, projected palettes and
+high corrections then work at every boundary in the
+two stated classes. Coverage at the other parameter
+classes remains open.
+
+### Anchorage after the second depth-sixteen boundary
+
+**Corollary (The anchored lower bound after two depth-sixteen lifts at 257).**
+\[
+ f(1,257)\ge J_{257}(3\cdot257^{16})-1
+ =4{,}244{,}350{,}713{,}078{,}761{,}491{,}566{,}307{,}225{,}440{,}970{,}799 .
+\]
+The two progressions cross the first two depth-sixteen
+boundaries, \(257^{16}\) and \(2\cdot257^{16}\). All
+intervening jumps have depth at most fifteen. Use the
+uniform smaller covers at those jumps and the first fifteen
+missing digits at \(3\cdot257^{16}\), where the next
+depth-sixteen jump occurs. The value follows from
+Legendre's formula.
 
 ### Replay of the two new palettes and core
 
@@ -274,3 +291,46 @@ OMP_NUM_THREADS=12 "$work/core" \
 | Affine auxiliary points | 70d98b13cf550d890bf85d91bca438393b3e4cc78925a4f095f317b19f692610 |
 | Evaluated shifts at \(u=1\) | dc49c28950cae32e22bc9a6846ceaadc033ce8e0b36764518511e474034cccd5 |
 | Completed high bitmap | 9c80c46ded6d51a2ff51a6ad29697eb64c180bde664147d58dc6aa7518031c73 |
+
+For \(u=2\), set `ERDOS404_DEPTH16_PARAMETER=2` in both
+generators. The early generator adds \(u p^6\) times the
+lower limb modulo \(p^2\) in the quotient above the \(p^{10}\)
+guard. The middle generator adds \(u p^2\) times its lower
+limb modulo \(p\) in the quotient above its \(p^{14}\) limb. These are the
+Taylor terms from the actual factor \(p^{16}u-(W-i)\);
+the guard residues and the embedding unit are unchanged.
+The literal product audit finds all 170 early samples
+and verifies 5,452 middle masks at their logged stream
+indices, at \(N=2p^{16}\). The new streams contain
+4,129,950,648 early records and 544,797,409 middle records.
+Each representative's streams use about 54 GiB. The
+\(u=2\) run reuses the terminal menus and core checker.
+
+~~~sh
+mkdir -p "$work/u2/early"
+g++ -std=c++20 -O3 -march=native -Wall -Wextra -fopenmp \
+  -DERDOS404_FIRST_DEPTH16_CORE=1 -DERDOS404_DEPTH16_PARAMETER=2 \
+  "$src/generate_erdos404_prime257_depth15_first_early.cpp" -o "$work/u2/gen-early"
+g++ -std=c++20 -O3 -march=native -Wall -Wextra -fopenmp \
+  -DERDOS404_FIRST_DEPTH16_CORE=1 -DERDOS404_DEPTH16_PARAMETER=2 \
+  -DERDOS404_PROJECTED_EXTRA_DIGIT=2 \
+  "$src/generate_erdos404_prime257_width771_depth14_middle_projected.cpp" -o "$work/u2/gen-middle"
+"$work/u2/gen-early" "$work/u2/early" 2> "$work/u2/early.log"
+"$work/u2/gen-middle" 34000000 8 > "$work/u2/middle.bin" 2> "$work/u2/middle.log"
+python3 "$src/verify_erdos404_prime257_depth16_core_samples.py" \
+  "$work/u2/middle.log" "$work/u2/middle.bin" "$work/u2/early-audit.bin" --parameter 2
+"$work/audit-early" "$work/u2/early" "$work/u2/early-audit.bin"
+python3 "$src/verify_erdos404_prime257_depth16_mixed_auxiliary.py" \
+  "$work/pre-cancel.bin" "$work/u2/shifts.bin" --parameter 2
+OMP_NUM_THREADS=12 "$work/core" \
+  "$work/u2/middle.bin" "$work/u2/early" "$work/u2/shifts.bin" "$work/u2/core.bin" \
+  > "$work/u2/core.log"
+~~~
+
+| Replay file at \(u=2\) | SHA-256 |
+|---|---|
+| Early shards | c08192a6205dfc203cd51575d8732319dac4c9d81cf25efdee4fca5f47639d4a |
+| Middle stream | fb46fcd8a703482f62061427f7303bc030ded406b7404006f4270977bf54ad69 |
+| Evaluated shifts | 4573f45da01436a7f64acf7aed54b7dd389ce32a479bf6bafb6c1dfff19dd8b8 |
+| Completed high bitmap | 9c80c46ded6d51a2ff51a6ad29697eb64c180bde664147d58dc6aa7518031c73 |
+| Recorded run log including timings | feb119a804dd3234e378d127328b752d87b879eecc93e76cde3db2899e75478d |

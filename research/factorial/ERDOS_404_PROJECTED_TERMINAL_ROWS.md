@@ -540,3 +540,282 @@ the fine collision budget also passes. The absolute
 number of good rows is not enough on its own: it is
 their bad complement that must be compared with the
 carry supply at the same cut.
+
+
+## Scalar buffer labels through jump five
+
+**Proposition (A sharper polynomial projected carry allowance).**
+Fix \(p=257\). Use the smaller-jump cover hypotheses of
+the safe-cut proposition, with the tighter width bounds
+\[
+  U_j=pj\quad(2\le j\le15),\qquad
+  U_j=\max(pj,p^{\lfloor j/2\rfloor})\quad(j\ge16).
+\]
+For every sufficiently large exact depth \(r\) and every
+boundary \(N\) of that depth, there are disjoint buffer,
+low-anchor and middle-anchor intervals as in the
+polynomial projection proposition. Their lookback width
+satisfies \(W\le p^{\lfloor r/2\rfloor}\). For every target
+the buffer supplies at least the following fraction of the
+projected group as distinct compatible carries:
+\[
+                      r^{-1/80\,000\,000\,000-o(1)} .
+\]
+The same conclusion holds with the shorter fine group if
+the additional all-divisible cover hypothesis at depth
+\(r-h\) holds in this tighter width envelope, for \(h\ge2\).
+
+### Two scalar packets on separate sites
+
+**Lemma (Disjoint five- and six-digit scalar packets at 257).**
+The same formal \(257\)-site layer has disjoint site sets
+covering modulo \(257^5\) and \(257^6\), respectively.
+
+In the formal \(p\)-site layer starting at \(-p\), use the
+weights \(\prod_{k=1}^j(k-p)\) for \(0\le j<p\).
+Offsets \(0,\ldots,80\) cover modulo \(p^5\), and the
+separate offsets \(81,\ldots,109\) and \(118,\ldots,189\)
+jointly cover modulo \(p^6\). The first packet is the
+existing four-digit prefix and fifth-digit repair. In the
+second packet the first range covers modulo \(p^3\)
+and the second gives all \(p^3\) shifts divisible by \(p^3\)
+modulo \(p^6\). The
+[integer verifier](verify_erdos404_large_prime_blocks.cpp)
+splits that second range into four 18-site lists. It first
+joins each pair with sum zero modulo \(p^2\), giving
+\(1\,040\,766\) and \(1\,040\,513\) masks counted with
+multiplicity. It then joins the two quotient menus
+with sum zero modulo \(p\). The first \(313\,321\,907\)
+matches already give all \(16\,974\,593\) desired shifts.
+
+~~~sh
+g++ -std=c++20 -O3 -Wall -Wextra \
+  research/factorial/verify_erdos404_large_prime_blocks.cpp -o /tmp/erdos404-scalar
+/tmp/erdos404-scalar
+~~~
+
+On a layer ending at a jump of depth \(1\le g\le5\),
+write \(n_0\) for the relative start in the buffer, so
+\(n_0+p=p^g v\) with \(p\nmid v\).
+The first packet covers the outgoing \(g\) digits,
+since its weights specialize to the formal weights
+modulo \(p^g\). In the second packet fix one mask
+for each value \(x+p^g z\bmod p^{g+1}\) at \(-p\),
+where \(x\bmod p^g\) and \(z\bmod p\) are independent
+uniform digits or digit blocks. It is the formal layer
+that supplies the extra digit. The actual layer is only
+asserted to reproduce \(x\bmod p^g\).
+
+### A unit derivative from the extra scalar digit
+
+Take \(a=\lfloor r/2\rfloor\) in the earlier polynomial
+cut construction. Choose \(A=N-W\ge2\) on the same
+\(p^s\)-grid, with \(p^a/4\le W\le p^a\). This choice
+keeps \(s=\log_p r+O_p(1)\), \(D=J(B)=a-\Theta_p(L)\)
+and \(t=D+J(B+\ell_0)-J(B)=D+k'\le a\), with \(k'>s\)
+for large \(r\). The smaller envelope improves all the
+safe-cut exclusions. In the buffer reserve only the
+windows for depths \(g>5\), and mark every \(p\)-site
+layer meeting a reservation as protected. On all other
+layers use both scalar packets. Prefix induction through
+ordinary packets and the protected covers supplies every
+residue modulo \(p^D\) on sites disjoint from the free
+packets. The entire protected interval can also supply
+the shallow anchor at any jump of depth at most five
+ending in a protected layer. The low and middle anchors
+after the cut use the previous allocation. In the shorter
+fine-group version, the final window costs at most
+\(4p^{\lfloor(r-h)/2\rfloor-\lfloor r/2\rfloor}+o(1)\)
+of the terminal interval.
+
+Consider a pair of free masks whose first difference
+occurs on a layer starting at \(n_0\), at valuation \(e\)
+in units of \(A!\). Factor out the prefix product through
+that start, and call the resulting signed difference
+polynomial \(P_0(X)\), evaluated at \(X=A\).
+A collision modulo \(p^t\) implies \(P_0(A)=0\bmod
+p^{t-e}\). As \(t-e\ge k'>s\), it requires
+\(P_0(0)=0\bmod p^s\).
+
+Let \(\Delta f(Y)\) be the local difference polynomial
+on the first differing layer, where the weights in a
+layer starting at \(Y\) are \(\prod_{k=1}^j(Y+k)\).
+The low label \(x\) must agree, since later layers
+start at a valuation at least \(e+g\).
+The high digit \(z\) differs. Write
+\[
+ \alpha=\Delta f(n_0)/p^g\bmod p,\qquad
+ d=\Delta f'(n_0)\bmod p,\qquad
+ U=\prod_{k=1}^{p-1}(n_0+k)\bmod p .
+\]
+As \(n_0+p=p^g v\), Taylor expansion at \(n_0\) gives
+\(\Delta f(-p)/p^g\equiv\alpha-vd\ne0\bmod p\).
+If \(q\) is the local signed sum modulo \(p\) on the
+immediately following physical layer, use \(q=0\) when
+that layer is absent or protected. At \(X=0\) its
+prefix multiplier has value \(p^g vU\bmod p^{g+1}\)
+and derivative \(U\bmod p\). Every farther multiplier
+has at least two factors divisible by \(p\), so its
+value is zero modulo \(p^{g+1}\) and its derivative is
+zero modulo \(p\). It follows that
+\[
+       \alpha+vUq=0,\qquad
+       P_0'(0)\equiv d+Uq=d-\alpha/v\ne0\bmod p .
+\]
+Thus any potentially colliding pair has at most one
+root class modulo \(p^{t-e}\) in the \(p^s\)-grid, by
+simple-root lifting. This uses the exact factorial factors
+across the boundary between the two layers.
+
+### Prefix charging and the projected count
+
+For \(y\) on the \(p\)-grid, let \(G(y)\) be the total
+outgoing valuation increments of the protected layers
+completed by \(y\). A reservation of depth \(j>5\)
+ending at offset \(q\) covers at most \(U_j/(p-1)+j\)
+outgoing digits. In fact \(q\equiv0\bmod p^j\) and
+the sum of the interior valuations in that window is
+\(J(U_j-1)\). If its start is before \(y\), then
+\(q\le 100y/99\) since \(U_j\le q/100\).
+Using \(y\le pJ(y)\) and counting endpoints on the
+\(p^j\)-grid gives
+\[
+ \begin{split}
+ G(y)&\le\gamma J(y),\\
+ \gamma&=\frac{100}{99}\sum_{j\ge6}
+              \frac{pU_j/(p-1)+pj}{p^j}
+              <\frac1{80\,000\,000\,000}.
+ \end{split}
+\]
+For the last comparison one can bound the linear part
+using \(\sum_{j\ge6}j/p^{j-1}=(6p-5)/(p^4(p-1)^2)\)
+and the exponential part by
+\(\sum_{j\ge16}p^{-j/2}<(16/15)p^{-8}\).
+
+Number the unprotected layers from zero, and let \(e_j\)
+be the valuation at the start of layer \(j\). There are
+\(e_j-G_j+j\) independent base-\(p\) digits before
+this layer, where \(G_j\) is the prefix charge at its
+start. The probability of pairwise agreement there is
+\(p^{-2(e_j-G_j+j)}\). The root condition then costs
+at most \(p^{s-t+e_j}\) on the \(A\)-grid. For \(j\le
+2s\) one more cost follows from \(P_0(0)=0\bmod
+p^s\). Fix the first mask and all extra digits \(z\)
+of the second. Its remaining low labels in the interval
+\([e_j,e_j+s)\) have prescribed digits wherever the
+layer is unprotected. Indeed a first change in an
+unprotected label changes the sum at that valuation
+before any later layer can contribute. In the final
+crossing layer only the prescribed low part of its label
+is used. The number of constrained digits is at least
+\[
+                         s-\gamma(e_j+s+O_p(\log(s+2))).
+\]
+To see the last error bound, the number of unprotected
+layers completed in a prefix of valuation \(e\) is
+at least \((1-1/(p-1)-\gamma)e\), by counting the
+outgoing increments beyond one per layer. Hence
+\(e_j=O_p(s)\) for \(j\le2s\), and the grid offset
+where \(e_j+s\) is crossed is \(O_p(s)\). A jump there
+has size \(O_p(\log(s+2))\).
+
+The early-layer collision terms are therefore at most
+\[
+   p^{-t+\gamma s+O_p(\log(s+2))}
+       \sum_{j\le2s}p^{-(1-3\gamma)e_j-2j}.
+\]
+For \(j>2s\) the extra scalar condition can be
+discarded, giving at most \(p^{s-t}\sum_{j>2s}p^{-2j}\).
+The diagonal term is \(p^{-(D-G(B)+l)}\), where \(l\)
+is the number of unprotected layers. It is
+\(o(p^{-t})\) by the same prefix count. Consequently
+at least half the placements have collision probability
+\(O_p(p^{-t+\gamma s+O_p(\log(s+2))})\), and the
+safe-cut exclusions discard at most \(1/4+o(1)\).
+
+At such a placement, Cauchy–Schwarz bounds the full
+free-mask support modulo \(p^t\) below by the inverse
+collision probability. Some class modulo \(p^D\)
+then contains at least \(p^{k'-\gamma s-O_p(\log(s+2))}\)
+distinct residues. One anchor mask completes that
+common class to a prescribed target modulo \(p^D\).
+Subtracting the resulting sums from the target and
+dividing by the common factorial factor at \(C\)
+preserves distinctness modulo \(p^{k'}\).
+Since \(p^s=\Theta_p(r)\), this proves the allowance.
+
+The required terminal estimate is still pointwise in \(N\):
+on this same allocation the bad projected rows must
+occupy less than the available carry fraction. Agreement
+with the factorial weights through the buffer comparison
+precision leaves the projected carry supply intact, so
+the [prescribed-target obstruction](ERDOS_404_TARGET_BUFFERS.md#why-the-anchored-target-still-needs-exact-high-digits)
+still rules out using truncated recurrence alone for that
+estimate. No fine-support estimate is asserted here.
+
+
+### Refinement for sparse missing coarse labels
+
+**Corollary (A finer carry projection can avoid sparse vertical holes).**
+Use the scalar buffer above, with terminal modulus \(Q\)
+and a lower cutoff \(K\) divisible by \(P'=Pp^c\), where
+\(P=p^{k'}\) and \(0\le c\le a-D-k'\).
+Call a label modulo \(K\) bad if some full terminal target
+in that class is absent from the terminal support. If at
+the selected cut at most \(H\) bad labels lie over each
+class modulo \(P\), then the buffer lifts every target
+provided
+\[
+                 HP<p^{k'+c-\gamma s-O_p(\log(s+2))}
+\]
+with the loss constant of the buffer proof. In particular
+any fixed polynomial bound on \(H\) suffices with a
+suitably large constant multiple of \(\log_p r\) extra
+digits, when that choice satisfies \(P'\mid K\).
+The full comparison interval allows \(c=\Theta_p(L)\)
+when \(K/P\) is large enough.
+
+Indeed the proof can compare masks at
+\(t=D+k'+c\), still at most \(a\). The root-grid
+bound changes only by the extra factor \(p^{-c}\).
+Since \(t\le a=D+O_p(L)\), the diagonal remains
+negligible, and scalar-prefix forcing stays at \(s\)
+digits. Thus the compatible
+carries modulo \(P'\) have the cardinality on the right.
+The projection of the set of all bad labels modulo
+\(P'\) has size at most \(HP\). A carry outside this
+projection is a full target in a complete \(K\)-class.
+
+Here is one sufficient condition for \(H=1\). Suppose
+two independent middle reservoirs, with all weights
+divisible by \(P\), each cover \(P\mathbb Z/K\mathbb Z\).
+Choose one mask per middle class in each, divide by
+\(P\), and reduce modulo \(pK/P\). If \(pK\mid Q\),
+the resulting sets \(A_1,A_2\) are transversals for
+reduction from \(\mathbb Z/(pK/P)\mathbb Z\) onto
+\(\mathbb Z/(K/P)\mathbb Z\). Their sum has at most one
+singleton fibre in this reduction. In fact if the
+entire fibre at \(x\) is the singleton \(z\), then
+for each \(a\in A_1\) the unique \(b\in A_2\) over
+\(x-a\) satisfies \(b=z-a\), so \(A_2=z-A_1\).
+Two singleton fibres over distinct classes would give
+two such translates and a period \(d\) of \(A_2\)
+with nonzero reduction modulo \(K/P\). Multiplying \(d\)
+by the order of its reduction gives a nonzero vertical
+period, which is impossible for a transversal.
+
+Assume additionally a disjoint low anchor cover
+modulo \(P\) and a disjoint palette in one class modulo
+\(K\) whose high support omits residues in at most one
+class modulo \(p\). For any target modulo \(P\) fix
+one low witness to match it after the common palette
+representative is included. Each nonsingleton middle
+fibre then supplies two different shifts modulo \(p\)
+in the high group. The two translates of the palette's
+missing set are disjoint, so together these shifts
+fill the entire high group above that \(K\)-class.
+Only the singleton middle fibre can give a bad
+\(K\)-label over the prescribed \(P\)-row. This argument
+requires the two middle covers and the palette on
+disjoint physical sites. Their coexistence at all
+sufficiently large actual boundaries is open.

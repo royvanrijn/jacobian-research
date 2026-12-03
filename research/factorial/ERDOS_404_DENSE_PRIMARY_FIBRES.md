@@ -2688,7 +2688,7 @@ the first size-fifteen boundary \(N=p^{15}\) gives
 \]
 The [uniform depth-fifteen certificate](ERDOS_404_DEPTH15_UNIFORM.md)
 uses a four-digit outer palette and the same two-digit affine row replay.
-The first depth-sixteen boundary and unbounded carry sizes remain open.
+The [depth-sixteen certificate](ERDOS_404_DEPTH16_FIRST_BOUNDARY.md) crosses the first two boundaries at depth sixteen. Uniform depth sixteen and unbounded carry sizes remain open.
 
 The [carry-buffer and projected-hole estimates](ERDOS_404_TARGET_BUFFERS.md)
 give a route for extending this construction. The depth-fifteen

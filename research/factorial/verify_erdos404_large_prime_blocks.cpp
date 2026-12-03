@@ -72,10 +72,12 @@ Word visit_zero_class(std::vector<Word> left, std::vector<Word> right,
             while (jj < right.size() && (right[jj] >> high_bits) == second_key) {
                 ++jj;
             }
-            matches += (ii - i) * (jj - j);
             for (; i < ii; ++i) {
                 for (std::size_t k = j; k < jj; ++k) {
-                    visit(((left[i] & high_mask) + high - (right[k] & high_mask)) % high);
+                    ++matches;
+                    if (visit(((left[i] & high_mask) + high - (right[k] & high_mask)) % high)) {
+                        return matches;
+                    }
                 }
             }
             j = jj;
@@ -85,14 +87,21 @@ Word visit_zero_class(std::vector<Word> left, std::vector<Word> right,
 }
 
 void check_digit_coverage(Word prime, unsigned depth, std::vector<Word> left,
-                          std::vector<Word> right, Word lower, Word high) {
+                          std::vector<Word> right, Word lower, Word high,
+                          bool stop_when_full = false) {
     std::vector<bool> digits(high);
+    Word covered = 0;
     const Word matches = visit_zero_class(std::move(left), std::move(right), lower, high,
-                                          [&](Word shift) { digits[shift] = true; });
-    const auto covered = std::count(digits.begin(), digits.end(), true);
+        [&](Word shift) {
+            if (!digits[shift]) {
+                digits[shift] = true;
+                ++covered;
+            }
+            return stop_when_full && covered == high;
+        });
     std::cout << prime << '^' << depth << " disjoint high-digit masks: " << matches
               << " matches give " << covered << '/' << high << " shifts\n";
-    if (covered != static_cast<std::ptrdiff_t>(high)) {
+    if (covered != high) {
         throw std::runtime_error("a high digit is missing");
     }
 }
@@ -113,7 +122,7 @@ void check_fifth_digit(Word prime, std::size_t coarse_terms, std::size_t list_te
 }
 
 void check_sixth_digit(Word prime, std::size_t coarse_terms, std::size_t list_terms,
-                       unsigned coarse_exponent) {
+                       unsigned coarse_exponent, bool stop_when_full = false) {
     const Word modulus = power(prime, 6);
     const Word inner_lower = power(prime, 2);
     const auto weights = block_weights(prime, 0, modulus);
@@ -125,7 +134,10 @@ void check_sixth_digit(Word prime, std::size_t coarse_terms, std::size_t list_te
         visit_zero_class(subset_sums(std::span(weights).subspan(first, list_terms), modulus),
                          subset_sums(std::span(weights).subspan(first + list_terms, list_terms), modulus),
                          inner_lower, modulus / inner_lower,
-                         [&](Word shift) { shifts.push_back(shift); });
+                         [&](Word shift) {
+                             shifts.push_back(shift);
+                             return false;
+                         });
         return shifts;
     };
     auto left = menu(coarse_terms);
@@ -134,7 +146,8 @@ void check_sixth_digit(Word prime, std::size_t coarse_terms, std::size_t list_te
               << coarse_terms << " through " << coarse_terms + 4 * list_terms - 1
               << "; inner menu lengths " << left.size() << " and " << right.size() << '\n';
     check_digit_coverage(prime, 6, std::move(left), std::move(right),
-                         power(prime, coarse_exponent - 2), power(prime, 6 - coarse_exponent));
+                         power(prime, coarse_exponent - 2), power(prime, 6 - coarse_exponent),
+                         stop_when_full);
 }
 
 void check_prime(Word prime, std::span<const unsigned> anchors,
@@ -200,6 +213,19 @@ void check_prime(Word prime, std::span<const unsigned> anchors,
     std::cout << prime << " induced precision " << supported_valuation << '\n';
 }
 
+void check_disjoint_scalar_templates() {
+    constexpr Word prime = 257;
+    // The existing depth-five cover ends at offset 80.
+    constexpr std::size_t start = 81;
+    constexpr std::size_t repair = 118;
+    const Word modulus = power(prime, 3);
+    const auto weights = block_weights(prime, 0, modulus);
+    const auto count = first_complete(std::span(weights).subspan(start, repair - start), modulus);
+    std::cout << "257^3 independent scalar base uses offsets " << start << " through "
+              << start + count - 1 << '\n';
+    check_sixth_digit(prime, repair, 18, 3, true);
+}
+
 } // namespace
 
 int main() {
@@ -211,4 +237,5 @@ int main() {
     constexpr std::array initial257{10U, 20U, 29U};
     check_prime(101, anchor101, ordinary101, initial101, 19, 15, false);
     check_prime(257, anchor257, ordinary257, initial257, 22, 17, true);
+    check_disjoint_scalar_templates();
 }

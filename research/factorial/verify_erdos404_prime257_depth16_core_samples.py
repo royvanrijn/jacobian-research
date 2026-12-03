@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
-"""Check old physical core samples against the actual depth-sixteen streams."""
+"""Check physical core samples against the actual depth-sixteen streams."""
 import argparse
 from pathlib import Path
 import re
 import struct
 
 p = 257
-N = p**16
 core_width = 3*p
 guard = p**10
 projection = p**4
@@ -34,7 +33,8 @@ def analyse(mask, values, offset, allowed):
     return encode(value//guard)
 
 
-def main(middle_log, middle_stream, expected_early):
+def main(middle_log, middle_stream, expected_early, parameter):
+    N=p**16*parameter
     actual=weights(N-core_width,2*p,modulus)
     local=weights(N-2*p,p,p**17)
     allowed=set(range(p))-ordinary
@@ -72,7 +72,7 @@ def main(middle_log, middle_stream, expected_early):
             assert check==actual_packed,(index,check,actual_packed)
             count+=1
     assert count==5452,count
-    print(f"Verified {count} middle physical samples at the literal p^16 boundary.")
+    print(f"Verified {count} middle physical samples at the literal {parameter}*p^16 boundary.")
 
 
 if __name__=="__main__":
@@ -82,5 +82,8 @@ if __name__=="__main__":
     parser.add_argument("middle_log",type=Path)
     parser.add_argument("middle_stream",type=Path)
     parser.add_argument("expected_early",type=Path)
+    parser.add_argument("--parameter",type=int,default=1)
     args=parser.parse_args()
-    main(args.middle_log,args.middle_stream,args.expected_early)
+    if not 0<=args.parameter<p**2:
+        parser.error("parameter must be in [0, p^2)")
+    main(args.middle_log,args.middle_stream,args.expected_early,args.parameter)

@@ -1065,3 +1065,76 @@ done
 .scratch/generate_erdos404_prime257_paired_depth6 .scratch/erdos404_prime257_paired_depth6_masks.txt
 python3 "$src/verify_erdos404_prime257_paired_depth6.py" .scratch/erdos404_prime257_paired_depth6_masks.txt
 ~~~
+
+
+## Exact relations in the final conductor shells
+
+**Proposition (Operator-norm limit for exact-zero virtual relations).**
+Let \(v_p(N)=r\), and take \(1\le W<p^r\) with
+\(N>W\). In reverse order write the normalized
+terminal weights as
+\[
+           w_d(N)=\frac{(N-1-d)!}{(N-W)!},
+               \qquad 0\le d<W .
+\]
+Regard \(w_d(X)\) as the corresponding integral product
+and put \(F=J(W-1)+r\). All integral relations among the
+specialized weights \(w_d(0)\) are generated freely by
+\[
+           b_d=d\,\mathbf e_d+\mathbf e_{d-1},
+                          \qquad 1\le d<W .
+\]
+Moreover, if the rows of a nonzero matrix \(A\) belong
+to this relation lattice, then at conductor \(p^{F-h+1}\)
+with \(1\le h\le F\), for every unit numerator \(a\),
+\[
+ \frac{\sum_i\|a(Aw(N))_i/p^{F-h+1}\|_{\mathbb R/\mathbb Z}^2}
+      {\|A\|_{\rm op}^2}
+          \ \le\ \sum_{d\ge(p-1)h}d^{-2}.
+\]
+This is \(O_p(1/h)\), including when the virtual relations
+reuse sites with arbitrary integer coefficients.
+
+Indeed \(w_{d-1}(X)=(X-d)w_d(X)\) and
+\(w_d(0)=(-1)^dw_0(0)/d!\), so the rows \(b_d\)
+are relations. In any relation whose last nonzero
+coordinate is \(d\), multiplying its normalized sum by
+\(d!\) shows that its last coefficient is divisible by
+\(d\). Cancel it with the corresponding multiple of
+\(b_d\) and descend. The rows are independent by their
+last coordinates.
+
+Let \(B\) have rows \(b_d\), and write \(A=LB\) with
+\(L\) integral. Put \(T=\operatorname{diag}(1,\ldots,W-1)\).
+Discarding coordinate zero, a row vector \(y\) maps
+under \(T^{-1}B\) to the vector with entries
+\(y_d+y_{d+1}/(d+1)\), where \(y_W=0\). The shift part
+has norm at most \(1/2\), so \(\|LT\|_{\rm op}\le
+2\|A\|_{\rm op}\). At the actual boundary
+\(b_dw(N)=Nw_d(N)\), whose valuation is \(F-J(d)\).
+This uses \(v_p(N-j)=v_p(j)\) for \(1\le j<W\).
+If \(\theta_d\) is the centered phase of
+\(aNw_d(N)/p^{F-h+1}\), then \(\theta_d=0\) whenever
+\(J(d)<h\). Reduction modulo integers in the
+coordinates of \(L\theta\) can only decrease the
+Euclidean norm. Therefore
+\[
+ \frac{\sum_i\|(L\theta)_i\|_{\mathbb R/\mathbb Z}^2}
+      {\|A\|_{\rm op}^2}
+           \le 4\sum_d \theta_d^2/d^2
+           \le \sum_{d\ge(p-1)h}d^{-2},
+\]
+using \(|\theta_d|\le1/2\) and \(J(d)\le d/(p-1)\).
+
+In particular, these relations can access every final
+shell for which \(J(W-1)\ge h\). Take the least \(d\)
+with \(J(d)\ge h\) and multiply \(b_d\) by
+\(p^{J(d)-h}\); the resulting virtual weight has
+valuation \(F-h\). Here \(d\le ph\) and
+\(J(d)-h<v_p(d)\), so its largest coefficient is at
+most \(ph^2\). The bound above shows that this access
+alone gives a vanishing certified phase contribution
+at growing \(h\) by the centered-distance operator
+inequality. It leaves open larger contributions from
+the physical phases or from virtual rows whose constants
+are nonzero multiples of high powers of \(p\).

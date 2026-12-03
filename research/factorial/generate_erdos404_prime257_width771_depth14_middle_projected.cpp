@@ -14,7 +14,8 @@
 // ERDOS404_PROJECTED_EXTRA_DIGIT=1 retains the extra digit for the depth-15 bitmap.
 // ERDOS404_FIRST_DEPTH15_CORE=1 packs the expanded join for N=257^15.
 // In that build, ERDOS404_DEPTH15_AFFINE=1 retains the derivative.
-// ERDOS404_FIRST_DEPTH16_CORE=1 with EXTRA_DIGIT=2 evaluates at N=257^16.
+// ERDOS404_FIRST_DEPTH16_CORE=1 with EXTRA_DIGIT=2 evaluates at N=257^16*u.
+// ERDOS404_DEPTH16_PARAMETER selects u and defaults to 1.
 
 namespace {
 using Word = std::uint64_t;
@@ -37,6 +38,11 @@ constexpr bool affine=ERDOS404_DEPTH15_AFFINE;
 #ifndef ERDOS404_FIRST_DEPTH16_CORE
 #define ERDOS404_FIRST_DEPTH16_CORE 0
 #endif
+#ifndef ERDOS404_DEPTH16_PARAMETER
+#define ERDOS404_DEPTH16_PARAMETER 1
+#endif
+constexpr unsigned depth16_parameter=ERDOS404_DEPTH16_PARAMETER;
+static_assert(depth16_parameter < 257*257);
 constexpr bool depth16=ERDOS404_FIRST_DEPTH16_CORE;
 constexpr bool expanded_core=first_depth15_core||depth16;
 static_assert(!affine || first_depth15_core);
@@ -74,7 +80,7 @@ std::array<Weight,prime> weights() {
         const Wide product=low*factor;
         const auto rem=product%leaf_low_order;
         const Word quotient=(high*factor+product/leaf_low_order+(rem!=0))%leaf_top_order;
-        const Word correction=(power(2)*(low%prime))%leaf_top_order;
+        const Word correction=(power(2)*(low%prime)*depth16_parameter)%leaf_top_order;
         values[j]={rem?leaf_low_order-rem:0,(leaf_top_order-quotient+correction)%leaf_top_order};
     }
     return values;

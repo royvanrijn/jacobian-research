@@ -12,7 +12,8 @@
 // Exact early three-layer enumeration. Every record is a sum of masks
 // on disjoint child sites. The default specializes at N=257^15.
 // ERDOS404_DEPTH15_AFFINE=1 retains the derivative modulo 257^2.
-// ERDOS404_FIRST_DEPTH16_CORE=1 evaluates at N=257^16 and writes low-four-digit shards.
+// ERDOS404_FIRST_DEPTH16_CORE=1 writes low-four-digit shards at N=257^16*u.
+// ERDOS404_DEPTH16_PARAMETER selects u and defaults to 1.
 
 namespace {
 using Word=std::uint64_t;
@@ -33,6 +34,11 @@ constexpr Wide power(unsigned exponent) {
 #ifndef ERDOS404_FIRST_DEPTH16_CORE
 #define ERDOS404_FIRST_DEPTH16_CORE 0
 #endif
+#ifndef ERDOS404_DEPTH16_PARAMETER
+#define ERDOS404_DEPTH16_PARAMETER 1
+#endif
+constexpr unsigned depth16_parameter=ERDOS404_DEPTH16_PARAMETER;
+static_assert(depth16_parameter < 257*257);
 constexpr bool affine=ERDOS404_DEPTH15_AFFINE, depth16=ERDOS404_FIRST_DEPTH16_CORE;
 static_assert(!(affine && depth16));
 using Upper=std::conditional_t<depth16,Wide,Word>;
@@ -96,10 +102,10 @@ std::array<Weight,p> weights() {
         const Wide product=Wide(low)*factor;
         const Signed remainder=product%guard;
         if constexpr (depth16) {
-            // Multiplication by p^16-factor adds p^6*low to the quotient
+            // Multiplication by p^16*u-factor adds p^6*u*low to the quotient
             // above the p^10 guard and leaves the lower remainder unchanged.
             const Upper quotient=(Wide(high)*factor+product/guard+(remainder!=0))%high_order;
-            const Upper correction=power(6)*(low%power(2));
+            const Upper correction=power(6)*(low%power(2))*depth16_parameter;
             result[j]={remainder?guard-remainder:0,(high_order-quotient+correction)%high_order,0};
         } else {
             const Word quotient=(Wide(high)*factor+product/guard)%high_order;
