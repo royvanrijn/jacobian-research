@@ -1167,3 +1167,186 @@ This follows by Markov's inequality at any threshold
 assertion is in the actual frequency coordinates of a later
 factorial cut. An estimate for the terminal spectral weight
 of those lifts is still needed.
+
+**Corollary (A relative variation bound for a later factorial law).**
+In the real-interval setting, let \(\tau\) be a law on
+actual masks at or after \(Z\), in \(Z!\) units modulo
+\(Q'\). Fix \(t_0\bmod p^b\) and put \(L=Q'/p^b\).
+In the expansion of \(\widehat\tau(t_0+p^b j)\) as a
+Fourier series on \(j\bmod L\), let
+\[
+ \gamma_y=\sum_{z\equiv y\bmod L}
+           \tau(z)\exp(2\pi i t_0z/Q'),\qquad y\bmod L.
+\]
+If its spectral mass on the alias is positive, let \(R\)
+be the root mean square distance of \(y\bmod L\) from
+any chosen center \(c\bmod L\) with weights \(|\gamma_y|^2\).
+Weight the lifts \(a\) above the alias by
+\(|\widehat\tau(aU\bmod Q')|^2\) and normalize to probability.
+The carry-square mean under this law differs from
+\(2^{-n_f}\) by at most
+\[
+                   \varepsilon+2\pi(|u|-1)R/L.
+\]
+At the threshold \(2^{-n_f/2}\rho^{n_f}\) of the real-bin
+proof, the weighted probability of the exceptional lifts
+is at most
+\[
+              (199/(200\rho))^{n_f}+2\pi(|u|-1)R/L.
+\]
+These are relative estimates, independently of the raw
+mass of the terminal law on the alias.
+
+Write \(g(j)=\widehat\tau(t_0+p^b j)\) and \(f=|g|^2\).
+Parseval gives
+\(\|g(\cdot+s)-e^{2\pi i sc/L}g\|_2
+ \le 2\pi |s|R\|g\|_2/L\). Cauchy–Schwarz then gives
+\(\|f(\cdot+s)-f\|_1\le4\pi |s|R\|f\|_1/L\).
+The bin result controls the uniform moving average of
+the carry-square function or the exceptional indicator
+after averaging the \(p^v\) lifts over each \(t\).
+Replacing this moving average by the original function
+in the pairing with \(f\) costs at most the mean of the
+displayed variation bound for \(0\le s<|u|\), divided
+by \(\|f\|_1\).
+
+For example, use only sites from \(Z\) through
+\(Z+\lfloor F/(10(C+1)r)\rfloor\) in the small-representative
+setting. In \(Z!\) units the factors at \(N_0\) have real
+size at most \(p^{(C+1)r}\), so all mask sums have real
+height at most \(p^{F/10+o(F)}\). These are valid residue
+representatives modulo \(L\) by the boundary congruence.
+With center \(c=0\) this gives \(R\le p^{F/10+o(F)}\),
+while \(|u|\le p^{F/10}\) and
+\(L\ge p^{2F/5}\). The variation error is exponentially
+smaller than \(2^{-n_f}\). This controls the weighting
+by an actual later law over a growing strip, provided
+its selected sites satisfy compatibility. Its carry-square
+mean remains near \(2^{-n_f}\), and this strip alone
+supplies too little normalization to meet the absolute
+overlap threshold.
+
+## Aligned strips in the intermediate suffix
+
+**Proposition (Joint high moments on many actual intermediate strips).**
+Use the geometric resultant schedule at \(p=257\) under
+its earlier-cover hypotheses. Put
+\(\sigma=\lceil\log_p(mr)\rceil\),
+\(\ell=\lfloor \sigma/(16\log_p(\sigma+2))\rfloor\), and
+\(k_*=\lfloor\ell/2\rfloor\). For all sufficiently large
+blocks and every \(p^r\)-divisible endpoint there is a
+choice of resultant width and carry law \(\eta\) together
+with a law \(\nu\) of independent fair bits on
+\[
+                        B=\Theta_p(mr/\log r)
+\]
+actual sites between one quarter and one third of the
+window. The intermediate law needs at most one available
+site per unprotected ordinary layer. Each site must avoid
+inherited deletions and the other charged pools, and the
+fixed pool must fit the simultaneous-witness budget. At every
+alias \(a\equiv t\bmod p^b\) for \(b\le b_*\) it satisfies
+\[
+ \mathbb E_t|\widehat\eta\widehat\nu|^2=2^{-n_f-B},
+ \qquad
+ \mathbb E_t|\widehat\eta\widehat\nu|^{2k}
+      \le \left(\frac{\binom{2k}{k}}{4^k}\right)^{n_f+B}
+      \quad (1\le k\le k_*).
+\]
+Here \(n_f\) is the number of free prefix bits, and
+\(\mathbb E_t\) is the uniform average over the lifts.
+
+**Placement and local independence.**
+Use \(p^\sigma\)-aligned absolute starts \(Z\) in
+\([A+W/4,A+W/3-2\ell]\). There are \(\Theta_p(m)\)
+such starts. At a start \(Z\), select one site per
+unprotected ordinary layer contained in \([Z+\ell,Z+2\ell)\).
+Reservations of depth \(j\ge\sigma\) cannot cross such
+a short strip. A reservation ending after \(Z\) has its
+endpoint at least \(p^\sigma\) away and width at most
+\(U_{s_i}\ll p^\sigma\). A reservation ending at \(Z\)
+lies to the left. For \(j<\sigma\), the next possible
+endpoint is at least \(p^j\) away, and \(U_j/p^j<1/100\).
+Only depths \(j\le\log_p(4\ell)\) can intersect the strip.
+The protected length there is at most
+\(\ell/100+O_p(\sum_{j\le\log_p(4\ell)}U_j)=\ell/100+o(\ell)\).
+The geometric widths give the last estimate by
+\(U_j\le p^j/j^4\) for \(j\ge16\).
+Thus there are \(\Theta_p(\ell)\) selected sites per
+start. The intermediate strip region lies before the
+old terminal tail. Its reverse layer ranges are disjoint
+between geometric blocks, so a charge of one per
+selected layer can be made at the block level.
+
+The weight of a site \(Z+j\), normalized by \(Z!\),
+is \(j!\bmod p^\sigma\) since \(p^\sigma\mid Z\).
+A nonzero combination of the selected \(j!\) with
+coefficients of magnitude at most \(k_*\) is nonzero
+over the integers. The greatest factorial dominates
+the sum of the others since the ratios are at least
+\(\ell\). Its absolute value is at most \(2k_*(2\ell)!\),
+which is less than \(p^\sigma\) for large \(\sigma\).
+Thus a strip relation with some nonzero coefficient
+has valuation strictly less than \(\sigma\) in
+its own units. The starting valuations of successive
+strips, measured in units of \(A!\), differ by at least
+\(p^{\sigma-1}>\sigma\).
+
+**Joint independence with the carry.**
+Use the two safe resultant widths with the same signed-box
+proof at the comparison precision
+\(g_0=\lfloor U_r/(24p)\rfloor\). The log-height bound
+\(2m^2r\le U_r/(32p)\) is strictly below \(g_0\).
+This certifies the entire initial interval of \(m\)
+sites at the chosen width. The first strip starts at
+a valuation at least \(W/(4p)-1\ge U_r/(16p)-1>g_0\).
+Thus a nonzero relation in the initial interval
+cannot be canceled by the intermediate sites.
+For a relation confined to the strips, the first
+nonzero strip determines a valuation below its
+starting valuation plus \(\sigma\). Even the last
+strip starts at a valuation at most
+\(W/(3(p-1))+O_p(r)\), so this is strictly below
+\(F-b_*\). The actual values therefore give joint
+signed-box dissociation through \(F-b\) for all the
+stated aliases, despite the division by the carry
+guard at \(E\).
+
+In the expansion of a \(2k\)-th moment, equality
+modulo the alias modulus forces identical site
+counts across the two sums of \(k\) masks. In
+particular this holds on all \(n_f+B\) independent
+free sites. This proves the binomial bound. For
+\(k=1\), equality of the free bits also fixes the
+actual anchor witness in the carry, giving equality
+in the squared moment. Every valuation comparison
+uses only \(p^r\mid N\) with \(W<p^r\).
+
+**Corollary (A stronger conditional overlap bound at intermediate sites).**
+Let \(H_b=Q/p^b\) and let \(w_t\) be any probability law on
+the lifts in an alias of the proposition. If \(k=k_*\)
+and
+\[
+        H_b\max_a w_t(a)\le(k+1)^{(n_f+B)/4},
+\]
+then
+\[
+\sum_{a\equiv t} w_t(a)|\widehat\eta(a)\widehat\nu(a)|^2
+        \le (k+1)^{-(n_f+B)/(4k)}
+        = \exp(-\Omega_p(m\log r)).
+\]
+Indeed Hölder bounds the left side by the \(k\)-th root
+of the uniform \(2k\)-moment times
+\((H_b\max w_t)^{1/k}\). The central binomial factor
+is at most \((k+1)^{-1/2}\).
+The permitted relative peak height is \(\exp(\Theta_p(rm))\).
+
+For the squared spectrum of a further compatible factor,
+the absolute bound still includes its alias mass.
+In particular the intermediate strips alone have
+unnormalized overlap \(H_b2^{-n_f-B}\) in each alias,
+which remains exponential in the window width.
+The new suppression can be used if another actual
+factor supplies enough coarse normalization and
+satisfies the stated density bound. Neither property
+is assumed for an arbitrary terminal law.

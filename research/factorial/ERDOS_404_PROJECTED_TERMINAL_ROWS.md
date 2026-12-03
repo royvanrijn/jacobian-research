@@ -3430,3 +3430,54 @@ Its side condition still holds since \(j=O(m)\). This
 reduces the number of required labels by \(p^{\Omega_p(m)}\)
 while retaining a deficit allowance of
 \(\exp(\Omega_p(rm))\) within that smaller coset.
+
+**Proposition (Cycle completion from one coarse auxiliary coset).**
+Work in \(\mathbb Z/(qM)\mathbb Z\), where \(q,M\) are
+powers of \(p\) and \(M>1\). Suppose a fine palette omits
+one value in the kernel of reduction modulo \(q\).
+Let \(S\) be a legal auxiliary family on sites disjoint
+from the palette. Suppose every pair of its masks shares
+a coarse witness at every label after excluding both
+masks and the palette. Suppose the
+projection of \(S\) contains all but at most \(B\) members
+of one coset modulo \(p^k\) in the coarse group, with
+\(0\le k\le v_p(q)\).
+Let \(\lambda\) be the least nonnegative integer for which
+\(p^\lambda>B\). There are at most \(p^{k+\lambda}\)
+incomplete coarse labels.
+
+If \(k+\lambda\ge v_p(q)\) this bound is immediate.
+Suppose two distinct incomplete labels \(c,c'\) are
+congruent modulo \(p^{k+\lambda}\). Fix missing targets
+\(x,x'\) above them and let \(\Delta=c'-c\).
+Whenever two auxiliary values \(s,s'\) differ by
+\(\Delta\bmod q\), a common witness \(w\) for the label
+\(c-s=c'-s'\bmod q\) makes both \(x-s-w\) and
+\(x'-s'-w\) equal the one omitted palette value. Hence
+every such auxiliary difference is the same full lift
+\(x'-x\) of \(\Delta\).
+
+Translation by \(\Delta\) partitions the coarse auxiliary
+coset into \(p^{v_p(\Delta)-k}\) cycles, all of length
+\(d=q/p^{v_p(\Delta)}\). At least one cycle is complete
+in the projection because the number of cycles exceeds
+\(B\). Choose a legal auxiliary representative at each
+point of that cycle. Their successive differences must
+all equal \(x'-x\), which would give \(d(x'-x)=0\).
+But every full lift of \(\Delta\ne0\) has order \(dM\)
+in the cyclic group. This proves that there is at most
+one incomplete label in each class modulo
+\(p^{k+\lambda}\).
+
+The same proof in the quotient of order \(qp\) works
+when the missing palette shifts are contained in one
+coset of \(pH\), where \(H\) is the original fine
+subgroup. This requires all lifts above every other
+class in \(H/pH\). Applied to the geometric
+resultant bridge, a carry family with more than
+\(p^{k+\lambda}\) distinct coarse labels must then
+meet a successful lift at the actual boundary.
+The auxiliary masks can reuse sites from the earlier
+cover when their pairwise deletion charge fits.
+The complete coset and the compatible palette still
+have to be supplied at growing depth.
