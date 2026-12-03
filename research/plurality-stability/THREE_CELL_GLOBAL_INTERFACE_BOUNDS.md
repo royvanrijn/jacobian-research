@@ -439,6 +439,260 @@ For any certified two endpoints, subtract the right side of
 in $s$. If it is nonnegative at both endpoints, (IB13)
 fails throughout the interval.
 
+### Joint interface constraints and anisotropic tail elimination
+
+Retain the three edge integrals \(\ell_e\), \(w_e\), and
+\(t_e=\int_{\Sigma_e}a_e\,d\nu_e\) from above. At a right contact,
+\[
+ \ell_e^2\le w_et_e,\qquad
+ \sum_e t_e\le T_r:=rS'_r(T),\qquad
+ \ell_{ij}+\ell_{ik}\ge p_*,\qquad \sum_e\ell_e\ge P .
+                                                               \tag{IB16}
+\]
+The three variables on each edge are nonnegative. The pointwise
+bound on \(a_e\) also gives
+\(t_e\le a_{\max}\ell_e\) and \(\ell_e\le a_{\max}w_e\).
+Each product constraint in (IB16) is a rotated second-order cone.
+For a fixed matrix upper bound \(U_B\), the additional condition
+\(\sum_e w_e d_e d_e^{\mathsf T}\preceq U_B\) is one ordinary
+second-order cone. For a real symmetric two-by-two matrix \(M\)
+the exact test is
+\(\|(M_{11}-M_{22},2M_{12})\|_2\le\operatorname{tr}M\).
+
+There is an immediate restriction on the contact topology.
+Take a unit label vector perpendicular to one \(d_e\).
+Its squared projection onto each of the other two edge vectors
+is \(3/2\). The weighted Cauchy--Schwarz lower bound and (IB1)
+give
+\[
+  \frac{3}{2}(\ell_f+\ell_g)^2
+    \le rS'_r(A)\,v^{\mathsf T}Jv < S'_r(A).
+\]
+Adding the two individual perimeter constraints incident to \(e\)
+now gives
+\[
+             \ell_e>p_*-\sqrt{S'_r(T)/6}                        \tag{IB16a}
+\]
+at a right contact. The right side exceeds \(0.0479\) for
+\(r\le7/10\) and \(0.00068\) for \(r\le83/100\).
+Use the monotonicity of \(S'_r(T)\) and enclose the endpoint
+values by the explicit simplex slope [formula](check_three_cell_signed_contact_band.py).
+At a fixed \(r\), a directed upper enclosure for
+\(v^{\mathsf T}U_Bv\) can strengthen the lower bound on \(\ell_e\)
+by replacing \(S'_r(T)\) under the square root with
+\(r S'_r(T)v^{\mathsf T}U_Bv\). In particular all three pairs
+must have positive Gaussian interface measure in the first
+correlation band.
+
+A fixed lower matrix \(Q_-\preceq Q=C^{-\mathsf T}D C^{-1}\)
+gives such an upper bound on a band \([l,u]\). Put
+\(c=\min\{l^2(1-l),u^2(1-u)\}\). As \(Q\succeq0\),
+\[
+ J^{-1}\succ rI+r^2(1-r)Q\succeq lI+cQ_- .
+\]
+When the last matrix is positive definite, take its inverse as
+\(U_B\). For a moment box whose centroid map is too close to
+singular to invert by intervals, one can take \(Q_-=0\).
+
+There is an exact weighted support characterization of (IB16)
+with the two \(a_{\max}\) inequalities omitted. For a positive
+semidefinite \(N\) let
+\[
+ L_N=\min_{\ell}\sum_e\ell_e\sqrt{d_e^{\mathsf T}N d_e},
+\]
+where the length constraints are those in (IB16).
+The minimum is the smaller cost among permutations of
+\((0,p_*,p_*)\) and \((2p_*-P,P-p_*,P-p_*)\).
+In fact \(3p_*/2<P<2p_*\). The first inequality follows from
+\(p_*<\phi(0)\), and the second from \(p_*/P>3/5\) above.
+The same active-constraint argument as in (IB9) gives the
+listed vertices, including the case of zero cost on an edge.
+
+For any \(T_r>0\), the joint cone with the \(a_{\max}\)
+inequalities omitted is feasible under \(J\preceq U_B\) if and
+only if
+\[
+                       L_N^2\le T_r\operatorname{tr}(N U_B)
+                       \quad\text{for all }N\succeq0 .         \tag{IB17}
+\]
+Indeed the infimum of \(\operatorname{tr}(N J)\) at a fixed
+feasible length vector is the squared weighted length cost
+divided by \(T_r\). To see sharpness when the edge costs are
+all positive, let \(t_e\) be proportional to
+\(\ell_e\sqrt{d_e^{\mathsf T}N d_e}\) and put \(w_e=\ell_e^2/t_e\)
+on contributing edges. Edges with zero length may have both
+integrals zero. If a positive length has zero weight, allocate
+a positive amount tending to zero to its \(t_e\). This gives
+the same infimum. For sufficiency, the sum of the feasible
+flux-matrix set and the positive semidefinite cone is convex
+and closed. In a convergent sequence in this sum, its two
+positive semidefinite summands have bounded traces. This
+bounds each \(w_e\), each \(t_e\) by the total cap, and then
+each \(\ell_e\) by Cauchy--Schwarz. Subsequence limits preserve
+the inequalities. A separating functional must be nonnegative
+on the positive semidefinite cone and so is represented by
+\(N\succeq0\). Its exact infimum gives (IB17). Thus the full
+family of probes couples all three edges. A few preselected
+directions may give a weaker test.
+
+The gradient caps can also be retained in the support test.
+For \(\xi_e=d_e^{\mathsf T}N d_e\), \(a=a_{\max}>0\), and
+\(\lambda\ge0\), set
+\[
+ \psi_a(\xi,\lambda)=
+ \begin{cases}
+ 2\sqrt{\xi\lambda}, & \xi\le a^2\lambda,\\
+ \xi/a+\lambda a, & \xi\ge a^2\lambda .
+ \end{cases}
+\]
+Minimizing \(\xi w+\lambda t\) under \(wt\ge\ell^2\) and
+\(0\le t\le a\ell\) gives \(\ell\psi_a(\xi,\lambda)\).
+For \(\ell>0\), put \(t=z\ell\) and minimize
+\(\xi/z+\lambda z\) over \(0<z\le a\). Zero coefficients
+are interpreted by taking the infimum, including \(z\downarrow0\).
+The inequality \(\ell\le a w\) follows from the same
+two constraints. For \(\ell=0\) the minimum is zero.
+
+Dualizing \(\sum_e t_e\le T_r\) now gives the exact capped
+support
+\[
+ \inf_{\text{capped edge data}}\operatorname{tr}(NJ)
+ =\sup_{\lambda\ge0}\left[
+    \min_{\ell}\sum_e\ell_e\psi_a(\xi_e,\lambda)-\lambda T_r
+   \right].
+\]
+The constraints are convex and have a strict feasible point
+before imposing any upper bound on \(J\). Choose strictly
+feasible lengths, positive \(t_e\) small enough to satisfy
+both upper bounds strictly, and large \(w_e\). Thus the
+one-constraint dual has no gap. The inner minimum again uses
+the six perimeter vertices. In particular any fixed
+\(N\succeq0\) and rational \(\lambda\ge0\) for which the
+bracket exceeds \(\operatorname{tr}(N U_B)\) certify
+infeasibility of the capped cone.
+
+For the tail comparison put
+\[
+ h=W_1+2rW_2,\qquad
+ U_{\rm tail}=S_r(T)-1/3-rW_1-r^2W_2,\qquad
+ k=\frac{3(1-r)}r U_{\rm tail}.
+\]
+An actual contact has \(U_{\rm tail}\ge0\). In (IB10) write
+\(Z=(1-r)(M_A-X-rD)\), so \(Z\succeq0\) and
+\(\operatorname{tr} Z\ge k\). For \(N\succeq0\), set
+\(A_N=C^{\mathsf T}NC\). The exact maximum over this tail
+relaxation is
+\[
+ \sup_{\substack{Z\succeq0\\\operatorname{tr}Z\ge k}}
+      \operatorname{tr}\big(A_N(H_0+Z)^{-1}\big)
+  =\operatorname{tr}(A_NH_0^{-1})-
+    k\,\lambda_{\min}
+      \big(H_0^{-1}A_NH_0^{-1},I+kH_0^{-1}\big).
+                                                               \tag{IB18}
+\]
+Here \(\lambda_{\min}(B,W)=\min_{v\ne0}v^{\mathsf T}Bv/(v^{\mathsf T}Wv)\).
+Inverse monotonicity permits reducing the trace to \(k\).
+The objective is convex in \(Z\), since for each vector \(a\),
+\(a^{\mathsf T}(H_0+Z)^{-1}a\) is the supremum over \(v\) of
+\(2a^{\mathsf T}v-v^{\mathsf T}(H_0+Z)v\). A decomposition
+into rank-one matrices of trace \(k\) therefore bounds the
+value by the largest rank-one value. For \(Z=kvv^{\mathsf T}\),
+\(|v|=1\), inverting the rank-one update subtracts
+\(k v^{\mathsf T}H_0^{-1}A_NH_0^{-1}v/
+(1+kv^{\mathsf T}H_0^{-1}v)\) from the trace without \(Z\).
+Minimizing this subtraction proves (IB18). When \(k=0\) the
+claim follows directly by taking \(Z=0\).
+
+For every nonzero \(N\succeq0\), combining (IB7), (IB16) and
+(IB18) gives the strict test
+\[
+ L_N^2 <
+ S'_r(T)\left[
+    \operatorname{tr}(A_NH_0^{-1})-
+    k\,\lambda_{\min}
+      \big(H_0^{-1}A_NH_0^{-1},I+kH_0^{-1}\big)
+ \right].                                                       \tag{IB19}
+\]
+The strict inequality comes from the positive definite
+Schur gap. The correction vanishes for a rank-one probe
+and is positive for a positive definite probe if the tail
+value is positive.
+
+The cap-free comparison has a stronger form using the entire
+available slope budget. Put \(s=S'_r(A)\), \(s_T=S'_r(T)\) and
+\[
+ \widehat J=(s/s_T)J,\qquad
+ \widehat w_e=(s/s_T)w_e,\qquad
+ \widehat t_e=(s_T/s)t_e.
+\]
+Here \(s>0\) by (IB2) and the perimeter comparison.
+The new variables preserve edge Cauchy--Schwarz and the lengths,
+with \(\sum_e\widehat t_e=r s_T\). Define the positive Schur slack
+\[
+ \widehat G=\frac1r C^{\mathsf T}\widehat J^{-1}C-H_0 .
+\]
+By (IB7) and the derivative identity, with \(Z\) as in (IB18),
+\(\widehat G\succ(s_T/s)Z+(s_T/s-1)H_0\).
+Using \(\operatorname{tr}Z=(1-r)(s-h)\) and
+\(\operatorname{tr}H_0-(1-r)h=rW_1\) gives
+\[
+ \operatorname{tr}\widehat G>
+       (1-r)(s_T-h)+(s_T/s-1)rW_1 .
+\]
+Consequently some positive semidefinite \(\widehat Z\prec\widehat G\)
+has trace \(\widehat k=(1-r)(s_T-h)\), by scaling \(\widehat G\).
+Apply (IB18) with \(\widehat k\) and apply Cauchy--Schwarz to
+the hatted integrals to obtain (IB19) with \(\widehat k\)
+in place of \(k\). This only strengthens (IB19) because
+\(s_T-h\ge 3U_{\rm tail}/r\) and the maximum in (IB18)
+decreases with the required trace. The two gradient caps are
+available for the original edge integrals. Rescaling them can
+invalidate either cap.
+
+For fixed genuine edge data one can also eliminate the tail
+while retaining a common orientation across every probe.
+Given \(J\succ0\) and a required trace \(k_*\ge0\), a matrix
+\(Z\succeq0\) with \(\operatorname{tr}Z=k_*\) and
+\(H_0+Z\prec C^{\mathsf T}J^{-1}C/r\) exists precisely when
+\(G=C^{\mathsf T}J^{-1}C/r-H_0\succ0\) and
+\(\operatorname{tr}G>k_*\).
+Necessity follows by tracing the strict order. Sufficiency
+follows by scaling \(G\). For the unscaled edge data take
+\(k_*=(1-r)(\sum_e t_e/r-h)\). After multiplying by \(\det J\)
+the trace test is
+\[
+ \sum_e w_e\big(2W_1-|C^{\mathsf T}d_e|^2\big)
+ >
+ 3\left(r^2 W_1+(1-r)\sum_e t_e\right)
+          \sum_{e<f} w_e w_f .                                 \tag{IB20}
+\]
+For this expansion use
+\(\operatorname{adj}(J)=(\operatorname{tr}J)I-J\) and
+\(\det J=3\sum_{e<f}w_e w_f\). This retains the slope and the
+orientation with the same edge data. Its polynomial constraint
+is generally nonconvex.
+
+At a fixed head and rate, the difference between the squared
+weighted length cost and the right side is concave in \(N\).
+For a fixed length vector, the squared cost is a sum of linear
+terms and positive multiples of geometric means of two linear
+forms. Its minimum over the vertices is concave. The smallest
+generalized eigenvalue in (IB18) is an infimum of linear
+functions of \(N\). Thus one can search for the strongest
+probe over the positive semidefinite trace-one disk by
+convex optimization. A rational probe has the same validity
+regardless of how it was found. To enclose the correction from
+below, for positive definite \(B,W\) in two dimensions use
+\[
+ \lambda_{\min}(B,W)=
+ \frac{2\det B}{\operatorname{tr}(\operatorname{adj}(W)B)+
+     \sqrt{\operatorname{tr}(\operatorname{adj}(W)B)^2-4\det W\det B}} .
+\]
+In a box the upper endpoint of the denominator and a
+nonnegative lower endpoint of \(\det B\) give the required
+direction. This supports a directed cut only when the interval
+also verifies an invertible \(C\) and positive \(H_0\).
+
 ### Rotation and translation in the same Mehler block
 
 Use the notation of (IB8), and let \(J_{\mathrm{rot}}\) be the planar

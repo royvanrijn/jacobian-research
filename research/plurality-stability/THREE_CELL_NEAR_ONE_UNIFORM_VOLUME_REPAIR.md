@@ -24,7 +24,11 @@ Indeed, divide \(\arccos q\) into at most
 \(\lceil\arccos q/\arccos\rho\rceil\) equal steps on a circle in a
 two-copy Gaussian space. The disagreement in each step is bounded by
 \(N_\rho(A)\), by monotonicity of the Hermite expansion, and
-\(N_\rho(T)=3\arccos\rho/(2\pi)\).
+\(N_\rho(T)\le3\arccos\rho/(2\pi)\). A differing-label pair
+crosses at least one of the three tripod rays. For each ray,
+simultaneous negation of the endpoints splits the supporting-line
+crossing probability \(\arccos\rho/\pi\) equally between its two
+rays. Summing the three positive-ray probabilities gives the bound.
 The maximum jump of a normalized label contrast is \(\sqrt2\).
 In particular \(\|T_q g_i-g_i\|_1<0.007\).
 
@@ -240,10 +244,10 @@ Extend the shifted midpoint integral over the full plane with
 weight \(\phi_a^{(2)}\). The discarded \(z\) tail and the Taylor
 remainder have the same pointwise bounds as in (MF3), now
 integrated against Gaussian mass at most one.
-Since \(N_\rho(T)/e=3\arcsin(e/2)/(\pi e)\), use
-\(\arcsin(t)\le t+t^3\) for \(0\le t\le1/2\) and
-\(\sqrt{2/\pi}\,\mathcal P_\gamma(T)=3/(2\pi)\).
-It follows that \(P_v\le\mathcal P_\gamma(T)+\omega<2\).
+The ray-crossing bound gives \(N_\rho(T)/e\le3\arcsin(e/2)/(\pi e)\).
+Together with \(\arcsin(t)\le t+t^3\) for \(0\le t\le1/2\)
+and \(\sqrt{2/\pi}\,\mathcal P_\gamma(T)=3/(2\pi)\), this yields
+\(P_v\le\mathcal P_\gamma(T)+\omega<2\).
 
 Call a nominal tile active when the boundary of its reference model
 meets \(B_{2s}(c)\). If its model is active, it has a segment of

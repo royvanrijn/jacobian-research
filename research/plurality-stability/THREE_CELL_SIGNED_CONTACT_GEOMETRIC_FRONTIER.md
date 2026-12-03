@@ -2773,3 +2773,163 @@ The \(73/100\) overlay contains 40 of them.
 
 [Schur-flux verifier](check_three_cell_signed_contact_schur_flux.py)
 · [Schur-flux receipt](three_cell_signed_contact_schur_flux_verification.json.xz)
+
+
+### An affine joint flux-and-tail bound for a contracted box
+
+Set $T=uS'_u(T_{\rm simplex})$, $a=a_{\max}(u)$ and
+$\kappa=\max\{3p_*^2/(2T),p_*/a\}$. A direction-by-direction
+Cauchy--Schwarz lower bound and the score gradient bound give
+$J\succeq\kappa I_E$. On $[l,u]$ write
+\[
+ R=r C^{-\mathsf T}DC^{-1}+C^{-\mathsf T}M_{\rm tail}C^{-1},
+ \qquad
+ q=\frac{\kappa^{-1}-l}{\min_{r\in[l,u]}r(1-r)}.
+\]
+Then $R\succeq0$, $R\preceq qI_E$ by (IB7), and with
+$U=(rI_E+r(1-r)R)^{-1}$ one has
+\[
+ J\prec U=r^{-1}I_E-(1-r)UR
+ \preceq l^{-1}I_E-\kappa(1-u)R.
+\]
+Here $UR$ is symmetric since $U$ is a function of $R$, and
+$U\succeq\kappa I_E$ implies $UR\succeq\kappa R$.
+
+For a fixed invertible centroid midpoint $C_0$ define
+$E=(C-C_0)C_0^{-1}$ and $H=C_0^{-\mathsf T}M_{\rm tail}C_0^{-1}$.
+For every $\epsilon>0$, matrix Young's inequality applied to
+$R^{1/2}(I_E+E)$ gives
+\[
+ R\succeq\frac{l C_0^{-\mathsf T}DC_0^{-1}+H}{1+\epsilon}
+          -\frac q\epsilon E^{\mathsf T}E .
+\]
+Indeed $(I_E+E)^{\mathsf T}R(I_E+E)
+ =C_0^{-\mathsf T}(rD+M_{\rm tail})C_0^{-1}$ and the exact
+quadratic part $rD$ is at least $lD$. Also
+$0\preceq H\preceq q(I_E+E)^{\mathsf T}(I_E+E)$.
+These bounds and the upper secant for $U$ give affine 2-by-2
+positive-semidefinite conditions in the shared lifted head,
+the symmetric tail $H$, and the three reciprocal edge weights.
+
+The derivative total $t=\sum_e t_e$ satisfies
+\[
+ \operatorname{tr}(C_0^\mathsf T H C_0)=t/r-W_1-2rW_2.
+\]
+Consequently the model retains both
+$\operatorname{tr}(C_0^\mathsf T H C_0)\ge t/u-W_1-2uW_2$
+and the lower bound obtained from the omitted stability,
+\[
+ \operatorname{tr}(C_0^\mathsf T H C_0)
+ \ge \frac3u\big(S_l(T_{\rm simplex})-1/3-uW_1-u^2W_2\big).
+\]
+The right side of the latter may be negative, in which case it follows
+from positivity. The upper trace bound is $T/l-W_1-2lW_2$.
+The direct value and slope inequalities also give
+$t\ge lW_1+2l^2W_2$ and
+$t\ge3(S_l(T_{\rm simplex})-1/3)-2uW_1-u^2W_2$.
+The important point is that the same edge $t_e$ enter the cone and
+the trace of the same tail.
+
+The certificate bounds edge variables by
+$w_e\le 1/(2l)$ from (IB1), $t_e\le T$ from the right contact,
+and $\ell_e\le\sqrt{T/(2l)}$ from Cauchy--Schwarz.
+It bounds $H$ in operator norm by
+$(T/l)\|C_0^{-1}\|_{\rm F}^2$ since $M_{\rm tail}\succeq0$.
+Every normalized lifted product lies in $[-1,1]$.
+All multipliers used in directed replay are integer orthant
+or Lorentz cone elements, with the PSD direction cuts valid
+on exact head products.
+
+The matched depth-five search on 48 open first-band representatives
+produced four complete directed trees. Three of these also closed
+with the old Schur model at the same depth and are retained using
+that probe-only model. Path
+011120011121503141600110210010210110200010
+uses seven joint-tail conic terminals and three centroid LP terminals.
+The other retained trees use fourteen old conic terminals, fourteen
+centroid LP terminals and one cheap quadratic terminal.
+The largest normalized dual upper bound is below
+$-4.41173\cdot10^{-8}$.
+
+The unbranched comparison on all 599 first-band representatives left
+every box successfully solved by each of the old Schur, shared-head
+joint edge, and shared-head joint edge with the derivative-tail
+matrix models. The older broader-LP incumbent screen was not
+a matched test of the first-band spectral restrictions.
+Using first-band centroid LP incumbents, 318 of 599 fail the exact
+quadratic slope–value comparison. Among the remaining 281 nominal
+points the capped edge cone flags four, and the uncapped cone
+flags two of these four. Every one of the four violates both
+the nonnegative contact stability tail and the ordinary slope budget
+at both band endpoints. Hence these point flags do not survive
+the independent spectral controls.
+
+
+For a unit probe $v\perp d_e$, the gradient cap raises the sharp
+scalar support to $(3/2)\max\{p_*^2/T,p_*/a\}$.
+Only the other two edges contribute, with equal squared projections
+$3/2$, and the minimum of their length sum is $p_*$. With their
+slope allocations proportional to their lengths, the support value
+is approached by letting the unused edge consume arbitrarily little
+slope. In the first band the capped support exceeds $0.697$
+while the uncapped support is below $0.475$.
+
+The stronger directional order $J\succeq 6p_*vv^{\mathsf T}/(5a)$
+also holds in this band. To verify it, the gradient cap gives
+$J\succeq a^{-1}\sum\ell_e d_e d_e^{\mathsf T}$. It suffices to
+verify the latter order at the six perimeter vertices because
+the recession directions only increase this matrix. A zero-edge
+vertex has eigenvalues $p_*$ and $3p_*$ before division by $a$.
+If its vanishing edge is $e$, then $v$ is a $3p_*$-eigenvector.
+If another edge vanishes, then the squared overlap with the
+$3p_*$-eigenvector is $1/4$, so the inverse quadratic form at $v$
+is $5/(6p_*)$. The two eigenvalues at a positive vertex are
+$3p_*-P$ and $3(P-p_*)$. Both exceed $6p_*/5$ since
+$7p_*/5<P<9p_*/5$. Combining this rank-one order with the Schur
+upper bound gives
+\[
+ v^\mathsf TQv < \frac{5a/(6p_*)-l}
+                     {\min_{r\in[l,u]} r^2(1-r)}.
+\]
+These complementary cuts did not flag any of the 599 unbranched
+boxes. At the decisive parent, both the joint cone with the tail
+removed and the old cone with only these extra complementary probes
+left an open branch at depth five.
+
+
+### First-gap subtree replay
+
+Starting from the 599 representatives of the first band
+\([1731/2500,7/10]\), the existing centroid-coupled bound
+and adaptive subdivision close a further 148 complete
+parents. A separate replay of the joint flux trees closes
+four parents, one already in the 148. Their exact union leaves
+448 representatives. Recomputing the spectral rows on
+\([4329/6250,139/200]\) gives 172 whole-parent exclusions
+after the same union, leaving 427 representatives on that
+narrower band.
+
+The matched depth-ten optimization of the split axis from
+the worst LP margin of its two children closed 9 of 100
+selected parents. The secant-error rule closed 13 on the
+same sample, with seven in common. Both sets of valid trees
+enter the union. Neither search proposes removing a parent
+if any child remains unresolved.
+
+The stand-alone anisotropic test (IB19), including the
+saturated derivative-tail budget, was evaluated by
+floating-point probe optimization on the first-band centroid
+LP incumbents at \(r=0.70\). Of the 599 heads, 242 pass both
+the nonnegative stability-tail and joint slope–value checks
+using the actual squared head coordinates. No tested probe
+of (IB19) excluded those 242 heads. The closest saturated
+margin was approximately \(-0.0402\). These tests concern
+the selected heads, while the verified joint-tail cone uses
+a shared orientation across the candidate edge data.
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_signed_contact_first_gap.py --verify --with-joint --workers 4
+
+[Whole-parent LP verifier](check_three_cell_signed_contact_first_gap.py)
+· [Whole-parent LP receipt](three_cell_signed_contact_first_gap_verification.json.xz)
+· [Joint flux verifier](check_three_cell_signed_contact_joint_flux.py)
+· [Joint flux receipt](three_cell_signed_contact_joint_flux_verification.json.xz)

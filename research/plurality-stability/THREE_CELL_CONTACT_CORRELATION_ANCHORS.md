@@ -348,12 +348,27 @@ correlation below \(r_*\). If strict failures do not accumulate
 from below, every tied derivative is zero. Using only the set
 of strict value failures can therefore miss the equality
 endpoint required for uniqueness.
-In particular every (s>r_*) is a strict upper anchor for
-each fixed nonsimplex maximizer at (r_*). A proposed
-correlation band ([l,u]) can use any fixed (sin(u,1))
+In particular every \(s>r_*\) is a strict upper anchor for
+each fixed nonsimplex maximizer at \(r_*\). A proposed
+correlation band \([l,u]\) can use any fixed \(s\in(u,1)\)
 as an upper anchor in a certificate about this rightmost
-contact. No separately established simplex interval at (s)
-is needed for that conditional use.
+contact. The comparison at \(s\) follows conditionally from
+the definition of \(r_*\).
+
+The same argument works on a compact interval \([a,b]\)
+when the simplex is independently known to be uniquely
+optimal at both \(a\) and \(b\). Restrict the failure set
+\(\mathcal E\) to \([a,b]\). It is compact by the same uniform
+local comparison and maximizing compactness, and any rightmost
+failure is in \((a,b)\). It satisfies (AC6), with strict
+upper anchors in \((r_*,b]\). Excluding all such contacts in
+\((a,b)\) then proves optimality and uniqueness throughout
+\([a,b]\). A certificate for this restricted failure set may
+use the slope inequality in (AC6) and upper anchors up to \(b\).
+A certificate without an independently established upper
+endpoint can still exclude contacts in its band, while a
+failure interval that continues beyond the band remains possible.
+
 [Maximizer compactness and contact slopes](GAUSSIAN_FIRST_CONTACT_SLOPE.md#the-first-appearance-of-a-nonsimplex-maximizer) ·
 [Uniform measurable local comparison](GAUSSIAN_SIMPLEX_DIMENSION_FREE_LOCAL_GROWTH.md) ·
 [Exact near-one optimality](THREE_CELL_NEAR_ONE_EXACT.md)
