@@ -1293,6 +1293,14 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Exact Mehler norms reduce the relative compact-core cutoff | Internal result | proved | [Source](../plurality-stability/LOCAL_GAUSSIAN_SCORE_WINNER_RIGIDITY.md) |
 | Gaussian-weighted blended centers give a stronger explicit near-one localization bound | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_SHARP_WEIGHTED_BLEND_PACKING.md) |
 | Sharper smoothing and weighted phase packing enlarge the near-one interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_NUMERIC_THRESHOLD.md) |
+| Ray-tensor features compress the relative Gaussian interaction | Internal result | proved | [Source](../plurality-stability/LOCAL_GAUSSIAN_SCORE_WINNER_RIGIDITY.md) |
+| An exact joint assignment support test has a logarithmic price grid | Internal result | proved | [Source](../plurality-stability/LOCAL_GAUSSIAN_SCORE_WINNER_RIGIDITY.md) |
+| The first angular coefficient retains a joint sine remainder bound | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COUPLED_SINE_FLOOR.md) |
+| Four direct priced-sine comparisons reach 3073/4000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COUPLED_SINE_FLOOR.md) |
+| Seven coupled sine comparisons join the lower interval to 77/100 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COUPLED_SINE_FLOOR.md) |
+| Unrestricted balanced three-cell simplex optimality and uniqueness through 77/100 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COUPLED_SINE_FLOOR.md) |
+| Balanced low-influence three-candidate plurality attains the limiting optimum through 77/100 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COUPLED_SINE_FLOOR.md) |
+| Area-based orientation and shorter force collars enlarge the near-one interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_AREA_ALIGNMENT.md) |
 | The discrete transfer values constrain the Hermite spectrum across rotation angles | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TRANSFER_ROTATION_RECURRENCE.md) |
 | All positive-rate transfer rotation inequalities still permit abstract right contacts | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TRANSFER_ROTATION_RECURRENCE.md) |
 | Transfer spectra and all rotated affine-regret bounds admit an abstract rightmost contact | Internal result | proved | [Source](../plurality-stability/THREE_CELL_POSTERIOR_HEAD_CLIPPING.md) |

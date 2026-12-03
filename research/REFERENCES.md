@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2087 cited resources; 627 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2088 cited resources; 627 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-253 scoped comparisons name 604 DAG nodes, including 187 of 5519 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+253 scoped comparisons name 604 DAG nodes, including 187 of 5527 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -2100,6 +2100,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [The factorial conjecture and images of locally nilpotent derivations](https://doi.org/10.1017/S0004972719000546) | paper | source_read | not retained; citation/application boundary recorded | 8 uses; FACTORIAL-SFC-HOMOGENEOUS-ANGULAR-SEPARATED-WINDOWS, FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-ANGULAR-SIGN, FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-COPRIME-HEIGHT-ELIMINATION, IMAGE2-HOPF-DIRICHLET-LAW-AND-QUINTIC-SUBALGEBRA-OBSTRUCTION |
 | [The factorial conjecture and images of locally nilpotent derivations](https://doi.org/10.1017/S0004972719000546) | paper | source_read | not retained; citation/application boundary recorded | 6 uses; FACTORIAL-BINARY-PRIME-POWER-AXIS-ACTUAL-SUPPORT-WINDOWS, FACTORIAL-BINARY-QUADRATIC-INITIAL-ACTUAL-SUPPORT-WINDOW, FACTORIAL-HOMOGENEOUS-BINARY-QUADRATIC-SFC, FACTORIAL-SFC-HOMOGENEOUS-CENTERED-HIGHER-LIFT-FOUR-COLUMN, FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-INTEGRAL-AXIS-SIEVE, FACTORIAL-UNIVARIATE-QUADRATIC-RESONANCE-FRONTIER |
 | [The factorial function and generalizations, extended](https://arxiv.org/pdf/2310.12949) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACT-ERDOS404-NEWTON-BOUNDARY-CLASSES |
+| [The Fast Gauss Transform](https://doi.org/10.1137/0912004) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; PIS-THREE-CELL-RAY-TENSOR-KERNEL-COMPRESSION |
 | [The four operations on perverse motives](https://doi.org/10.4171/JEMS/1402) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [The four-dimensional Hessian conjecture for quintic potentials with a ternary cone top](https://hexagonmath.org/2611.00134) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; EXT-GIRAUDIN-HC4-DEGREE-5, GAP-HC4-GIRAUDIN-QUINTIC-REPRODUCTION |
 | [The Gaussian Double-Bubble and Multi-Bubble Conjectures](https://arxiv.org/html/1805.10961v3) | paper | source_read | not retained; citation/application boundary recorded | 16 uses; EXT-PIS-MILMAN-NEEMAN-GAUSSIAN-MULTIBUBBLE, EXT-PIS-ZHANG-BALANCED-COVARIANCE-DEFICIT, PIS-ALL-CELL-ADAPTIVE-CONDITIONAL-TWO-PHASE-LIMIT, PIS-ALL-CELL-ADAPTIVE-SHARP-HIGH-CORRELATION-GAMMA-LIMIT, PIS-ALL-CELL-FULL-RANK-CENTROIDAL-WINNER-RIGIDITY, PIS-ALL-CELL-MEASURABLE-LOCAL-FIRST-MOMENT-RIGIDITY, PIS-ALL-CELL-SMALL-NOISE-HERMITE-SPECTRUM, PIS-ALL-CELL-SMALL-NOISE-SCORE-PRESSURE-PROFILE, PIS-NEAR-UNIFORM-GAUSSIAN-COVARIANCE-COERCIVITY, PIS-PAPER-SIMPLEX-FIRST-MOMENT, PIS-THREE-CELL-ADAPTIVE-MINIMIZER-PRESSURE-STATIONARITY, PIS-THREE-CELL-ADAPTIVE-NEAR-ONE-SHARP-MINIMUM-PROFILE, PIS-THREE-CELL-ADAPTIVE-SMALL-R-SHARP-FIRST-ORDER-PROFILE, PIS-THREE-CELL-ADAPTIVE-SMALL-R-TAGGED-MOMENT-COMPACTNESS, PIS-THREE-CELL-ADAPTIVE-SURFACE-MINIMIZER-PROFILE, PIS-THREE-CELL-DIFFUSE-TRANSFER-ROTATION-SPECTRAL-OBSTRUCTION, PIS-THREE-CELL-INTERFACE-PERIMETER-DETERMINANT-CUTS, PIS-THREE-CELL-SMALL-CORRELATION-STABLE-WINNER-RIGIDITY |

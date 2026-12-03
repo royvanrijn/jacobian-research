@@ -50,6 +50,74 @@ def ascend(first, losses, vectors):
     return index, 64
 
 
+def max_price_cycle(scores, assignment):
+    caps = np.zeros((len(assignment), 3, 3))
+    for source in range(3):
+        assigned = assignment[:, :, source] == 1
+        for target in range(3):
+            excess = scores[:, :, target] - scores[:, :, source]
+            caps[:, source, target] = np.max(np.where(assigned, excess, -np.inf), axis=1)
+    cycles = [
+        ((0, 1), (1, 0)),
+        ((1, 2), (2, 1)),
+        ((2, 0), (0, 2)),
+        ((0, 1), (1, 2), (2, 0)),
+        ((0, 2), (2, 1), (1, 0)),
+    ]
+    return [(len(cycle), sum(caps[:, i, j] for i, j in cycle)) for cycle in cycles]
+
+
+def panel_winner_price_defect(kernel, partition):
+    # All panels have mass 1/12. Each directed edge takes the largest
+    # average competing-label score excess on a source-label panel.
+    scores = 12 * np.einsum("pq,fqi->fpi", kernel, partition)
+    return np.max([
+        np.maximum(gain, 0)**2 / (24 * length)
+        for length, gain in max_price_cycle(scores, partition)
+    ], axis=0)
+
+
+def interior_score_probes(rate, partition, n):
+    # Evaluate the Gaussian probability of each colored panel at probes
+    # close to both sides of annular and angular panel boundaries.
+    split = np.sqrt(2 * log(2))
+    nx, nw = roots_legendre(n)
+    fractions = np.array([0.025, 0.15, 0.5, 0.85, 0.975])
+    angles = np.arange(6) * (pi / 3)
+    points, panel_labels = [], []
+    for annulus, (lo_r, hi_r) in enumerate(((0, split), (split, 3.4))):
+        for sector, lo_a in enumerate(angles):
+            probe_r = lo_r + (hi_r - lo_r) * fractions
+            probe_a = lo_a + (pi / 3) * fractions
+            points.extend(np.stack(np.broadcast_arrays(
+                probe_r[:, None] * np.cos(probe_a),
+                probe_r[:, None] * np.sin(probe_a),
+            ), axis=-1).reshape(-1, 2))
+            panel_labels.extend([6 * annulus + sector] * len(fractions)**2)
+    points = np.array(points)
+    mean = rate * points
+    variance = 1 - rate**2
+    table = np.empty((len(points), 12))
+    for annulus, (lo_r, hi_r) in enumerate(((0, split), (split, 9.0))):
+        radial = lo_r + (hi_r - lo_r) * (nx + 1) / 2
+        radial_weight = nw * (hi_r - lo_r) * radial / 2
+        for sector, lo_a in enumerate(angles):
+            angular = lo_a + (pi / 6) * (nx + 1)
+            angular_weight = nw * (pi / 6)
+            sample = np.stack(np.broadcast_arrays(
+                radial[:, None] * np.cos(angular),
+                radial[:, None] * np.sin(angular),
+            ), axis=-1).reshape(-1, 2)
+            weight = np.outer(radial_weight, angular_weight).ravel()
+            distance = (np.sum(mean**2, axis=1)[:, None]
+                        + np.sum(sample**2, axis=1) - 2 * mean @ sample.T)
+            density = np.exp(-distance / (2 * variance)) / (2 * pi * variance)
+            table[:, 6 * annulus + sector] = density @ weight
+    assert np.max(np.abs(np.sum(table, axis=1) - 1)) < 1e-10
+    scores = np.einsum("pq,fqi->fpi", table, partition)
+    return np.max([gain for _, gain in max_price_cycle(scores, partition[:, panel_labels])], axis=0)
+
+
 def check(rate, transfers, reference, n):
     kernel_pilot.ANNULI = 2
     kernel_pilot.SECTORS = 6
@@ -70,6 +138,24 @@ def check(rate, transfers, reference, n):
     print("rate", rate, "max Q/L", best, "loss", losses[idx], "price",
           np.linalg.norm(vectors[idx])/(2*losses[idx]),
           "support ascent recovered", recovered, "/64 with", distinct, "terminal values")
+    defect = panel_winner_price_defect(kernel, transfers + reference)
+    remaining = defect < 1e-14
+    print(
+        "panel price witnesses", len(defect) - np.count_nonzero(remaining),
+        "of", len(defect), "tested",
+        "largest surviving Q/L", max(ratios[remaining], default=float("nan")),
+        "unconstrained maximum's penalty floor", defect[idx],
+    )
+    probe_cycles = interior_score_probes(rate, transfers + reference, n)
+    probe_survivors = probe_cycles < 1e-9
+    print(
+        "interior score-cycle witnesses", len(defect) - np.count_nonzero(probe_survivors),
+        "of", len(defect), "tested",
+        "largest surviving Q/L", max(ratios[probe_survivors], default=float("nan")),
+        "unconstrained maximum's cycle sum", probe_cycles[idx],
+    )
+
+
 
 
 def main():
@@ -87,4 +173,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-

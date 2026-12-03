@@ -51,6 +51,9 @@ def main():
         price_ratio = a(53)/50
         count_cap = 5500 if cutoff == 138 else 10480
         assert a("0.1")*price_ratio**count_cap > high_penalty
+        hermite_degree = 60 if cutoff == 138 else 110
+        residual_compression = b**(hermite_degree + 1)
+        assert residual_compression < a("0.0034")
         print("upper", upper, "local weighted ratio", local_ratio.upper(),
               "penalty intervals <=", count_cap, flush=True)
 
@@ -59,4 +62,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-

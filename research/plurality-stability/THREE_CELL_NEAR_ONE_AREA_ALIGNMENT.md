@@ -7,6 +7,12 @@ optimality and uniqueness hold in every admissible dimension for
 \]
 Mismatch area determines normal alignment and permits shorter binary force calibration. The argument supplies the chart required by (R18)–(R23) for actual maximizers, with a post-gauge tolerance of \(6\cdot10^{-9}\).
 
+At the noise and annular caps of (R23), the directed core budget
+has positive root \(6.4230868901\ldots\cdot10^{-9}\). The smaller
+chart tolerance used here keeps both comparison coefficients above
+\(1/512\).
+[Directed comparison budget](check_three_cell_explicit_binary_comparison.py)
+
 [Previous near-one composition (ST2)](THREE_CELL_NEAR_ONE_SHARP_WEIGHTED_BLEND_PACKING.md) · [Final relative comparison](THREE_CELL_NEAR_ONE_EXPLICIT_BINARY_COMPARISON.md) · [Short physical chart (SP1)](THREE_CELL_NEAR_ONE_SHORT_PHYSICAL_CHART.md)
 
 ## Detect the orientation in area

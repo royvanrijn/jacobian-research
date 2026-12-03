@@ -1380,3 +1380,90 @@ score winner assignments. This is a necessary stationarity
 reduction, with no numerical search claim. The grid experiment
 above illustrates why solving a few of these equations by
 iteration cannot replace a complete certificate.
+
+## A joint smoothed-score penalty for actual winners
+
+Use a slab \([a,b]\), the segmented projection in (LW11), and the
+same transfers and loss terms as in (NS2). Let \(f=1_A\),
+\(e=f-1_T\), and set \(v=P_{V_b}T_{\sqrt b}e\) componentwise.
+The constant component of \(e\) vanishes by balance. At rate
+\(r\in[a,b]\), write the exact scores as \(U_i+R_i\), where
+\[
+ U_i=T_r1_{T_i}+T_{r/\sqrt b}v_i,\qquad
+ R_i=T_{r/\sqrt b}(I-P_{V_b})T_{\sqrt b}e_i.
+\]
+The two rates multiply to \(r\). The missed feature is orthogonal
+to every Hermite through \(N_0\). Smoothing once more therefore gives
+\[
+ \sum_i\|R_i\|_2^2\le
+ (r^2/b)^{N_0+1}\left(10^{-4}L_{a,s}+\tfrac1{10}L_{a,d}\right).
+ \tag{NS12}
+\]
+This bound uses the rate-\(a\) loss through the uniform normal score
+floor, as in (NS3). The factor \((r^2/b)^{N_0+1}\) is less than
+\(0.0034\) on both stated bands.
+
+In the centered label plane let \(K_i=\{y:y_i\ge y_j\ \forall j\}\).
+If \(f\) is an actual adjusted-score winner at rate \(r\), there
+are centered prices \(\beta\) with \(|\beta_i-\beta_j|\le1\).
+The price bound follows from the positive mass of every label
+and the fact that the unadjusted scores lie in \([0,1]\).
+At every point of \(A_i\), the exact centered adjusted score
+is in \(K_i\). Hence for some such \(\beta\),
+\[
+ \sum_i\int_{A_i}\operatorname{dist}^2\left(
+       U(x)-\tfrac13\mathbf 1-\beta,\ K_i\right)d\gamma_2(x)
+ \le (r^2/b)^{N_0+1}\left(10^{-4}L_{a,s}+\tfrac1{10}L_{a,d}\right).
+ \tag{NS13}
+\]
+This uses a single residual vector for all score comparisons. For a
+centered vector \(y\) order the other two labels so that \(y_j\ge y_k\).
+The squared distance is zero when \(y_i\ge y_j\). If \(y_i<y_j\)
+and \((y_i+y_j)/2\ge y_k\), it is \((y_i-y_j)^2/2\), by averaging the
+first two coordinates. In the remaining case the projection pools
+all three coordinates and the squared distance is \(|y|^2\).
+Indeed the first case satisfies the inequalities already, and after
+a violation, average the offending pair at the orthogonal projection
+onto its face. Pooling \(i,k\) alone would still leave the larger \(j\)
+above \(i\). If the third inequality fails after pooling \(i,j\), the
+projection is on the intersection of both active faces.
+
+For fixed \(v,\beta\), the integrand in (NS13) is one more linear
+assignment probe with one value for each possible label. The
+square root of its integral changes by at most
+\(\big(\sum_i\|\Delta v_i\|_2^2+|\Delta\beta|^2\big)^{1/2}\)
+when \(v,\beta\) change and \(f,r\) are fixed. The distance function
+is 1-Lipschitz. Apply the triangle inequality in \(L^2\), then use
+the contraction of \(T_{r/\sqrt b}\) and the orthogonality of the
+centered feature differences to constant prices. This provides a
+direct correction for an approximate head and price when applying
+(NS13) in a joint assignment test.
+
+The coarse grid in the support pilot permits an additional control
+using integrated exact scores. For each oriented label pair, retain
+a panel of source label \(i\) with the largest mean excess of
+the score of \(j\) over that of \(i\). For any directed cycle of
+length \(c\), let \(C\) be the sum of those excesses. The sum is
+independent of the price because the price differences cancel.
+The chosen panels have distinct source labels and their common
+mass is \(p=1/12\). The penalty is at least \(p(C_+)^2/(2c)\).
+On each panel use the distance to the single halfspace for
+that pair, then Jensen and Cauchy–Schwarz. This is a joint
+price restriction on all assignments, even when testing only
+a few panel mean scores. At \(r=0.90\) the numerical test detects
+positive cycle bounds in 51 of the 727 aligned colorings. At \(r=0.95\)
+it detects none. The highest-ratio coloring at each rate survives
+this panel-mean screen.
+
+A second numerical check uses 25 interior score probes per panel,
+including points near both radial and angular edges. It uses the
+same cycle cancellation with Gaussian conditional probabilities
+at the probe coordinates. At each rate it detects 721 of the 727
+aligned colorings. The six remaining colorings assign the labels in
+repeated cyclic order around six equal sectors in both annuli.
+Their centroid matrices vanish. Their constant circular masses
+allow strict comparison with the simplex by angular rearrangement.
+The probes were evaluated by floating-point quadrature. This screen
+concerns only the enumerated panel colorings.
+
+[Exact-kernel scalar bounds](check_three_cell_normalized_assignment_support.py) · [Floating-point panel pilot](three_cell_normalized_assignment_pilot.py)
