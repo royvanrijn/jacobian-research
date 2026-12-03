@@ -220,6 +220,270 @@ simplex orbit tends to zero by local coercivity. These
 bounds are uniform over compact positive correlation bands
 where the simplex gap holds.
 
+## An explicit planar winner basin on \([0.9,0.95]\)
+
+A balanced comparison against shortened, normal transfer strips
+gives a numerical version of (LW2) without estimating the
+candidate's score prices. For \(9/10\le\rho\le19/20\), let
+\(T\) be the regular simplex in the exact moment alignment of
+(B12). If \(A\) is balanced, ordinary and planar, and
+\(\gamma_2(A\ne T)\le10^{-1157}\), then
+\[
+             R_\rho(A)\ \ge\ L_\rho(A;T)/20000.                 \tag{LW3}
+\]
+In particular a balanced adjusted-score winner in this basin
+is a regular simplex. This quantitative radius uses
+the closest-moment alignment, the same gauge as in (B17).
+
+### Project the transfers with an explicit error
+
+Suppose \(L=L_\rho(A;T)>0\) and put \(s^2=L/\rho\),
+\(R=71\), and \(h=10^{-29}\). The assumption gives
+\(s\le10^{-578}\) since \(L\le\gamma_2(A\ne T)\).
+Use weights \(w(x)=e^{\alpha|x|^2}\), with \(\alpha=19/78+10^{-4}\), \(\beta=1/4-\alpha\),
+and let \(K_\rho=(M_\rho-1)/\rho\) be the exact centered
+Mehler kernel. Directly from its quadratic exponent,
+\[
+ |K_\rho(x,y)|\le13\,w(x)w(y),\qquad
+ |\nabla_x K_\rho|,|\nabla_y K_\rho|
+                      \le10^4\,w(x)w(y).
+\]
+In the value bound use \(b=19/20\) and
+\(\alpha_0=b/(2(1+b))=76/312\), so
+\(M_\rho(x,y)\le (400/39)e^{\alpha_0(|x|^2+|y|^2)}\).
+For a derivative, \(\nabla_x K_\rho=M_\rho(y-\rho x)/(1-\rho^2)\).
+Absorb each linear factor using
+\(\sup_{r\ge0} r e^{-r^2/10000}<43\).
+Also \(r\le e^{\alpha r^2}\) for \(r\ge0\), so \(w\)
+dominates both the volume and moment tests.
+
+For each ordered transfer \(i\to j\), use inward normal \(t\)
+into \(T_i\) and tangential coordinate \(z\) along the positive
+reference ray of the pair. Let
+\(C_{ij}=\int\min(t,1)h_{ij}\,d\gamma_2\). The saturated
+bound in (B5) gives \(\sum C_{ij}\le 10s^2\), using
+\(\ell=3/(2\sqrt{2\pi})\) and
+\(\ell^2/(\ell+2)>1/10\).
+Keep only \(|x|\le R,\ 0\le t\le h,\ z\ge4h\), and
+project each kept transfer to the ray, dividing its mass by
+\(s\). Let \(f\) be the resulting signed difference density
+on each ray for positive gain of the first label, in cyclic
+order \((12,23,31)\). Its label measure is \(\lambda^f\).
+Write \(\mu=(1_A-1_T)\gamma_2/s\) and use the weighted
+variation norm \(\|\eta\|_w=\sum_i\int w\,d|\eta_i|\).
+With
+\[
+ W_R=e^{\alpha R^2},\qquad
+ E=1000\left(e^{-\beta(R^2-1)}+\sqrt h+W_R s/h\right),             \tag{LW4}
+\]
+one has \(\|\mu\|_w,\|\lambda^f\|_w\le250\), and
+\[
+ \left|\sum_i\int u_i\,d(\mu_i-\lambda_i^f)\right|\le E
+ \quad\text{if}\quad |u_i|,\ |\nabla u_i|\le w.
+\]
+To see this, on \(t\ge1\) use the weighted square integral
+of the slab, which is at most \(78\), or
+\(78e^{-2\beta R^2}\) outside \(B_R\).
+For \(t<1\) the one-sided estimate
+\((\int h_{ij}\phi_1(t)\,dt)^2\le2\phi_1(0)\int t h_{ij}\phi_1(t)\,dt\)
+reduces the weighted square bound to the tangential Gaussian.
+Its total integral with weight \(w^2\) is \((1-4\alpha)^{-1/2}<\sqrt{78}\).
+Outside \(|x|\le R\) it is at most
+\(18e^{-2\beta(R^2-1)}\), by the normal Chernoff bound.
+The multiplier \(e^{2\alpha}\) is less than 2.
+Cauchy–Schwarz gives a weighted squared bound of
+\(250 C_{ij}\), and at most
+\(250e^{-2\beta(R^2-1)}C_{ij}\) for its exterior part.
+In converting errors for one transfer to label variation,
+count both labels. The resulting exterior loss is at most
+\(250e^{-\beta(R^2-1)}\).
+Inside \(B_R\), discarded normal depths \(t>h\)
+cost at most \(20 W_R s/h\).
+At shallow depths a point of \(T_i\) has \(z\ge-t/\sqrt3\);
+the discarded tangential interval therefore has length at
+most \(5h\), with weight \(w\le2\) there. The same one-sided
+square estimate on this interval bounds this loss by
+\(120\sqrt h\). Moving a retained point vertically to the
+ray costs at most \(h w(x)\) for any test as above, giving
+the asserted bound.
+
+The normalized normal derivative \(a_{\rho,ij}/\rho\) is
+between \(1/2\) and 3 by (B7), and the second normal
+derivative of \(U_{\rho,ij}/\rho\) has magnitude at most 20.
+For the latter, differentiate the conditional Gaussian
+and use \(\rho\sqrt2/(1-\rho^2)<20\).
+Thus the first normal moment of each retained transfer
+gives its quadratic density bound with relative factor
+\(1-20h\). Summing the two directions of each ray and
+using \((u-v)^2\le u^2+v^2\) for nonnegative densities gives
+\(A_\rho(f)\le2/(1-20h)\), as in (B16).
+Also \(|s f|\le h\) pointwise.
+
+### A balanced competitor with a smaller strip displacement
+
+The signed approximation has volume and rotational moment
+errors of magnitude at most \(E\). In the plane the moment
+gauge on cyclic speeds is
+\(\sum_{ij}\int z f_{ij}\,d\nu=0\): the exact aligned
+moment test pairs each label moment with the quarter-turn
+of the corresponding simplex moment, divided by \(\ell\).
+On a facet pair their difference is the ray tangent, up
+to a common orientation sign. The compact approximation
+error for this test follows from (LW4).
+
+Set \(b(z)=1_{[1,2]}(z)/\nu([1,2])\).
+Its \(L^2(\nu)\) norm is below 8 and its maximum is below
+60, since \(\phi_1(0)\phi_1(2)>1/60\).
+If the volume errors are the three coordinates \(m_i\),
+add \(-m_1 b\) on edge 12 and \(m_3 b\) on edge 23.
+This cancels the volumes and changes the rotational
+moment by at most \(4E\). Cancel the remaining rotation
+moment by adding the same multiple of \(b\) on all
+three cyclic edges, with magnitude at most \(5E/3\).
+Let \(g\) be the resulting balanced, moment-gauged speed.
+The total absolute coefficients added are less than \(7E\).
+Consequently
+\[
+ \|g-f\|_{L^2(\nu)}\le60E,\qquad
+ \|g-f\|_\infty\le500E,\qquad
+ \|\lambda^g-\lambda^f\|_w\le42E .
+\]
+The last bound uses \(w(z)<3\) on the support of \(b\).
+For \(E\le10^{-6}\), (B7) now gives
+\(A_\rho(g)\le2+1000E\).
+
+Take \(\eta=97/5000\) and \(u=1-\eta\).
+In each oriented ray fiber place a single transfer
+from the second to the first label for positive \(g\),
+and the opposite transfer for negative \(g\).
+Use normal width \(a\) specified by
+\[
+                 \int_0^a e^{-v^2/2}\,dv=su|g(z)|.
+\]
+Under \(500sE\le h/20\), this width is at most \(2h\).
+Because \(g\) is supported on \(z\ge 4h\), the three
+transfer regions lie in their corresponding reference
+sectors on their chosen sides and are disjoint.
+Indeed their angles from their respective rays are at
+most \(\arctan(1/2)\). The resulting ordinary partition
+\(B\) is exactly balanced since its normalized projected
+speed is \(ug\). The normal derivative and Hessian
+bounds above imply
+\[
+           \frac{L_\rho(B;T)}{L}\le
+                 (1+50h)\,\frac{u^2}{2}\,A_\rho(g).
+\]
+Here \(U_{\rho,ij}/\rho\le(1+40h)(a_{\rho,ij}/\rho)t\)
+on \(0\le t\le2h\), and \(t\le(1+4h^2)\int_0^t
+e^{-v^2/2}\,dv\). Integrate this last inequality against
+\(e^{-t^2/2}\,dt\).
+
+For label measures let \(\mathcal K\) be the bilinear pairing
+with \(K_\rho\), summed over the three labels. The projection bounds,
+the change from \(f\) to \(g\), and the kernel derivative estimates give
+\[
+ \begin{split}
+ |\mathcal K(\mu,\mu)-B_\rho(g)|&\le5.3\cdot10^6 E,\\
+ \left|\mathcal K((1_B-1_T)\gamma_2/s,\mu)-u B_\rho(g)\right|
+                           &\le5.7\cdot10^6 E.
+ \end{split}
+\]
+For the first line the projection costs at most
+\(10^4(250+250)E\), and the correction costs at most
+\(13(250+251)42E\).
+In the second line the correction and projection of \(\mu\)
+cost at most \((10^4+13\cdot42)251E\).
+The transfer widths of \(B\) are at most \(2h\), and its
+normalized weighted variation is at most \(2\cdot251\).
+Projecting these widths costs at most
+\(10^4\cdot250\cdot2\cdot251\cdot2h\), which is at
+most \(3\cdot10^6 E\) since \(1000h\le E\).
+
+In the planar moment gauge the distance to the rotation space
+in (S37) is precisely \(\|g\|_{L^2(\nu)}\), since a rotation
+has speed a common signed multiple of \(z\) on the cyclic rays.
+By the formula for the gap in (S37) and the upper bound
+\(A_\rho(g)\le \|g\|_{L^2(\nu)}^2/\sqrt{1-\rho^2}\) in (B7),
+\[
+             B_\rho(g)\le(1-\eta)A_\rho(g).
+\]
+The function \((1-\rho)(3\rho-1)/(3\rho)\) decreases on this
+band, and multiplying its right endpoint by \(\ell\) gives
+a value above \(97/5000\). The linear assignment gain achieved
+by \(B\) has normalized lower bound
+\[
+ \frac{R_\rho(A)}{L}\ \ge\
+ 1-(1-u)B_\rho(g)-(1+50h)\frac{u^2}{2}A_\rho(g)-11\cdot10^6 E
+ \ \ge\ \eta^2-12\cdot10^6 E .
+\]
+For the first inequality expand the objective of \(B\)
+against \(T_\rho1_A\); the constant kernel cancels by balance.
+For the second, use
+\((1-u)(1-\eta)+u^2/2=(1-\eta^2)/2\) and
+\(A_\rho(g)\le 2+1000E\).
+At the stated \(R,h,s\), one has \(W_R<10^{534}\)
+and \(E<2\cdot10^{-11}\), so all strip-width and error bounds hold.
+It follows that \(\eta^2-12\cdot10^6 E>1/20000\).
+If \(L=0\), the saturated score margin directly identifies
+\(A=T\) up to null sets. This proves (LW3).
+[Directed scalar checks](check_three_cell_score_winner_basin.py)
+
+### A relative core test just outside this basin
+
+On the same correlation band a concrete version of (B17) uses
+core radius \(R_c=76\) and degrees through \(N=1000\):
+\[
+ S_\rho(T)-S_\rho(A)
+ \ge \left(2-\frac1{5000}\right)L_c-P_{1000}(\rho,e^c)
+                              +\frac{199}{100}L_t.                \tag{LW5}
+\]
+The cost \(L_c\) uses the exact Gaussian scores, and the moment
+body uses the joint three-label assignments of (B17).
+
+For the exterior apply the weighted estimate in (LW4) to the
+exterior transfers alone. In its proof the total reference cost
+is \(L_t\), and the weight-tail factor is
+\(e^{-\beta(R_c^2-1)}\). Thus the exterior quadratic interaction
+is at most \(c_t L_t\), where
+\(c_t=13\cdot250^2 e^{-2\beta(R_c^2-1)}<10^{-24}\).
+The same full weighted estimate gives \(\widetilde Q_\rho(e^c)
+\le 10^6 L_c\) since \(13\cdot250^2<10^6\).
+For the mixed term, use positivity of \(T_\rho-\Pi_0\) and
+\[
+ 2\sqrt{10^6c_t L_cL_t}
+        \le 10^{-4}L_c+10^{10}c_t L_t .
+\]
+
+To bound only the interaction above degree \(1000\),
+use \(r_1=39/40\) and the larger weight \(w_1(x)=
+e^{\alpha_1|x|^2}\), where
+\(\alpha_1=(1+3r_1)/(8(1+r_1))\).
+The weighted square Gaussian integral in dimension two is
+\((1-4\alpha_1)^{-1}=158\). The same one-sided
+calculation as in (LW4) gives squared weight bound \(500C_{ij}\)
+per transfer. After normalizing by \(\sqrt{L_c/\rho}\) the
+total label variation is at most \(350\). Also
+\(|M_{r_1}-1|\le22w_1\otimes w_1\). Consequently
+\(\widetilde Q_{r_1}(e^c)\le3\cdot10^6L_c\), and comparison
+of the Hermite multipliers gives
+\[
+ \widetilde Q_\rho(e^c)-P_{1000}(\rho,e^c)
+   \le 3\cdot10^6(38/39)^{1000}L_c<10^{-4}L_c .
+\]
+This proves (LW5) with the stated constants.
+
+If \(\gamma_2(A\ne T)\ge10^{-1157}\), the mass
+\(\exp(-R_c^2/2)\) outside the core is less than half that
+threshold. Every distant aligned competitor therefore
+has a core mismatch at least \(10^{-1157}/2\).
+A strict **relative** bound
+\(P_{1000}<(2-1/5000)L_c\) on the compatible constrained
+core body would now suffice to exclude every distant
+competitor before using (LW3) on the local basin.
+These explicit analytic budgets fix the tail and degree
+errors in this test. The core sign remains unproved.
+[Exact-kernel numerical core pilot](THREE_CELL_EXACT_KERNEL_CORE_PILOT.md)
+
 ## Stable planar winners at sufficiently small correlation
 
 There is \(\varepsilon>0\) such that a balanced planar

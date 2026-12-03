@@ -273,13 +273,27 @@ norm is \(1.965021368<1.999\). The fixed-field replay also
 verifies the isolated rate \(\rho=19/25=0.76\) in 19 gain
 updates with comparison norm at most \(1.934405776<1.999\).
 Both use the same direct comparison and give the same
-uniqueness conclusion. The current connected interval is
-\(0<\rho\le1513/2000\).
+uniqueness conclusion.
 
 [Supplementary rate receipt](three_cell_ellipsoidal_priced_phase_extra_verification.json.xz)
 
 ~~~sh
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_ellipsoidal_priced_phase.py --verify research/plurality-stability/three_cell_ellipsoidal_priced_phase_extra_verification.json.xz
+~~~
+
+## Adjoining extension through \(3043/4000\)
+
+Twenty additional rational slabs cover
+\([1513/2000,3043/4000]=[0.7565,0.76075]\).
+Their separate fixed-field replay verifies an upper comparison
+norm of \(1.997710793<1.999\) and checks exact endpoint adjacency.
+The direct comparison, equality case and dimension reduction
+therefore apply for every \(0<\rho\le3043/4000\).
+
+[Extension rate receipt](three_cell_ellipsoidal_priced_phase_extension_verification.json.xz)
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_ellipsoidal_priced_phase.py --verify research/plurality-stability/three_cell_ellipsoidal_priced_phase_extension_verification.json.xz --workers 3
 ~~~
 
 ## Gaussian-to-discrete consequence of the current direct interval

@@ -11,6 +11,11 @@ balanced low-influence three-candidate plurality inequality holds
 throughout the same interval. The estimate uses the polynomial binary collar, followed by
 quantitative annular fitting and the bounded comparison.
 
+The prescribed-tolerance comparison below enlarges this interval to
+\[
+           1-\tfrac12\,10^{-155702}\le\rho<1.                   \tag{NT3}
+\]
+
 ## Cutoff and order of choices
 
 Write \(e=\sqrt{2(1-\rho)}\) and define
@@ -58,7 +63,7 @@ The constants (NT2) are chosen before taking \(e\) small.
 Apply the explicit launch collar theorem (CB3)–(CB4) at \(p_0\),
 with \(\Lambda,\alpha,\xi,S_{\rm a},U,R_{\rm a}\).
 Its radius and noise conditions hold. In particular
-\(R_{\rm a}\ge10^6U\), \(e\le(10^{16}U)^{-1}\),
+\(R_{\rm a}\ge\max(S_{\rm a},10^6U)\), \(e\le(10^{16}U)^{-1}\),
 \(\ell_*=10^{-55}\xi^2=10^{-9239}\), and
 \[
  eR_{\rm a}\le10^{-252000}<\ell_*/2,\qquad
@@ -113,6 +118,95 @@ least one cutoff is positive. This finishes the planar proof.
 · [Relative comparison (R17)](THREE_CELL_NEAR_ONE_WIDE_CHART.md)
 · [Equality in the core and exterior energies](THREE_CELL_NEAR_ONE_EXACT.md#exact-comparison-and-equality)
 
+## Composition with the prescribed chart tolerance
+
+Assume \(e\le10^{-77851}\). The explicit coarse test (UR5) with
+\[
+ M=228,\qquad \xi=10^{-11102},\qquad s=10^{-22257}
+\]
+gives a centered simplex with Gaussian mismatch less than
+\(10^{-1383}\). In the scalar evaluation, the mass error
+\(b\) has \(\sqrt b\le10^{-5548}\). These constants use (UR5)
+directly.
+[Coarse localization](THREE_CELL_NEAR_ONE_UNIFORM_VOLUME_REPAIR.md#explicit-input-and-example-for-gaussian-maximizers)
+
+Take \(\theta=6\cdot10^{-12}\) in (BC1). Then
+\(d_0=6\cdot10^{-119}\), and the coarse mismatch is below
+\(10^{-1145}d_0^2\). The winding test gives an actual triple
+\(p\) within \(10^{-100}/2\) of the physical origin.
+It remains to fit a microscopic tripod to area error
+\(m_*=10^{-33}\) on \(B_{b_{\rm ch}}(p)\), where
+\(b_{\rm ch}=10^{1696}\) in noise coordinates.
+[Prescribed-tolerance bounded chart (BC1)](THREE_CELL_NEAR_ONE_NUMERIC_BOUNDED_CHART.md#chart-transfer-with-a-prescribed-normal-tolerance)
+
+Choose
+\[
+ h=\frac{m_*}{10^5(1+b_{\rm ch})^2},\qquad
+ \Lambda=10^{-1728},\qquad R_{\rm a}=10^{28500}.
+\]
+Here \(h\ge10^{-3432}\) and
+\(\Lambda\le\sqrt h/10^{11}\).
+Use (CB3)–(CB4) at \(p\) with this \(\Lambda\) and radius
+\(R_{\rm a}\). The fine mesoscopic tolerance in (CB3) is
+\(\xi=10^{-3486}\) and its scale onset is \(S=10^{17520}\).
+The intermediate fits use the fixed \(\xi_b=10^{-26}\).
+For the binary seed, \(H=10^{1736}\) exceeds \(S_b=10^{220}\),
+so \(100(4B+1)<10^{1739}\). The seed slope parameter in
+(CB3) is \(10^{-5214}\), and \(U<10^{28462}\).
+Thus \(R_{\rm a}\ge\max(S,10^6U)\).
+The other bounds in (CB3) follow from
+\[
+ eR_{\rm a}\le10^{-49351},\qquad
+ eR_{\rm a}^2\le10^{-20851},\qquad
+ \ell_*=10^{-7027}.
+\]
+The graph slopes are at most \(\Lambda\) in the launch axes.
+The apex and winner-set estimates of (CB3) are stronger than
+the inputs of (NC1), including its required winner-set region
+\(B_{5R_{\rm a}+1}\). For (NC2), we have
+\(R_{\rm a}\ge10^{17}/h\) and
+\(eR_{\rm a}^2\le h^2/10^{30}\).
+We obtain a regular annular tripod of strip half-width \(h\)
+and apex \(v\) within \(R_{\rm a}/8\) noise units of \(p\).
+[Launch collars with two fit tolerances and numerical annular fit](THREE_CELL_NEAR_ONE_TRIPOD_FIT_FROM_ARMS.md#explicit-annular-graph-collars)
+
+Apply (AG18) at the physical center corresponding to \(v\),
+with \(M=2\) and \(R=R_{\rm a}\). The observation ball
+\(B_{b_{\rm ch}}(p)\) lies in \(B_R(v)\).
+The off-center pose-relative comparison bounds its area error
+by \(1460 b_{\rm ch}^2\) times the right side of (AG18).
+For the strip and Gaussian tail terms, use
+\(h=m_*/[10^5(1+b_{\rm ch})^2]\),
+\(\exp(-R^2/16)\le512/R^4\), and \(R^3\ge10^4/h\).
+Those terms contribute at most \(0.0584m_*\) and \(0.006m_*\).
+For the replacement error, the coefficient
+\(2\cdot10^{19}+32(M+1)(R+1)\) in (AG18) is at most \(10^3R\).
+The resulting contribution is at most
+\[
+  10^{11} e b_{\rm ch}^2 R^{5/2}
+      \le 10^{-3198}<10^{-3}m_* .
+\]
+This proves the required fit on \(B_{b_{\rm ch}}(p)\).
+[Central fitting (AG18)](THREE_CELL_NEAR_ONE_ANNULAR_GLUING.md#central-fitting-using-the-uniform-volume-directions)
+
+Now (BC1) gives the unique actual triple and all the
+bounded-chart conditions with post-gauge displacement
+and clipped core slope at most \(6\cdot10^{-9}\);
+annular heights and slopes also obey that bound.
+The independent exterior confinement (CF2) and (CF5)
+applies with margin for the gauge rotation.
+The explicit relative comparison (R23) at cutoff radius 9 gives
+\(N_\rho(A)-N_\rho(T)\ge (E_C+E_O)/512\).
+Maximality forces both energies to vanish. Their vanishing
+characterizes the regular simplex in this gauge.
+This proves (NT3) for the planar maximizer and applies to
+every maximizer in higher dimension by the same dimension
+reduction as in (NT1).
+[Exact relative comparison (R23)](THREE_CELL_NEAR_ONE_EXPLICIT_BINARY_COMPARISON.md)
+· [Exterior confinement](THREE_CELL_NEAR_ONE_EFFECTIVE_EXTERIOR.md)
+· [Zero energy](THREE_CELL_NEAR_ONE_EXACT.md#exact-comparison-and-equality)
+· [Composed scalar budgets](check_three_cell_composed_near_one.py)
+
 ## Ambient dimension and the voting consequence
 
 Existence and dimension reduction follow from Heilman–Tarter,
@@ -120,10 +214,10 @@ Lemma 2.3 and Theorem 1.9, with three positive prescribed masses
 at positive correlation. Every optimizer is cylindrical over a
 planar optimizer after rotation and null changes. Its planar
 partition is balanced and satisfies the previous proof. This gives
-the stated Gaussian optimum and equality throughout (NT1).
+the stated Gaussian optimum and equality throughout (NT3).
 [Heilman–Tarter](https://arxiv.org/abs/2011.05583)
 
-For any fixed \(\rho\) in (NT1) and any \(\epsilon>0\), there
+For any fixed \(\rho\) in (NT3) and any \(\epsilon>0\), there
 are \(D\) and \(\tau>0\) such that every balanced
 \(f:[3]^m\to\Delta_3\) under the uniform product measure with every
 degree-\(D\) influence at most \(\tau\) has
@@ -136,7 +230,7 @@ The product noise retains each vote with probability \(\rho\)
 and resamples it uniformly otherwise. Isaksson–Mossel,
 Theorem 7.1, gives an ordinary Gaussian partition of the same
 masses whose stability differs by at most \(\epsilon\).
-Apply (NT1) and their Lemma 7.3, which identifies the plurality
+Apply (NT3) and their Lemma 7.3, which identifies the plurality
 limit with the regular simplex stability. The condition on
 ordinary influences implies the stated degree-\(D\) condition.
 [Isaksson–Mossel](https://arxiv.org/pdf/0903.3362)
@@ -144,7 +238,8 @@ ordinary influences implies the stated degree-\(D\) condition.
 The loss from the binary collar is now polynomial in the observation
 radius and inverse slope tolerance. The force estimates in the bounded chart use the local Gaussian
 density, so they do not carry a minimum-density loss over the
-whole bounded region. The interval is still very small because
-of the mesoscopic fit tolerances and the large launch support. The middle range from the lower
+whole bounded region. In (NT3) the coarse localization budget fixes the cutoff.
+The microscopic launch and the final geometric comparison have
+slack at that noise length. The middle range from the lower
 certificate to the near-one interval remains open.
 [Exact scalar margins](check_three_cell_numeric_near_one.py)

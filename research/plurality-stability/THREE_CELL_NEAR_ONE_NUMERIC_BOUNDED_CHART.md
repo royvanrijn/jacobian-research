@@ -306,6 +306,129 @@ at most \(1/16\) under this rotation by the angular margin
 in the exterior argument. This verifies the stated bounded
 (R17) inputs under the one microscopic fit.
 
+## Chart transfer with a prescribed normal tolerance
+
+Fix \(10^{-21}\le\theta\le6\cdot10^{-12}\). A shorter choice of the
+observation scales achieves normal tolerance \(\theta\) in
+\(B_{72}\). Use
+\[
+ \begin{gathered}
+ M=100,\quad \ell=10^{-100},\quad d_0=10^{-107}\theta,\quad
+ \alpha=10^{-5},\quad \xi=10^{-23},\\
+ H=10^7,\quad S_0=10^{203},\quad S_{\rm ch}=10^{1690},\quad
+ D=10^5 S_{\rm ch},\quad b_{\rm ch}=10D,\quad m_*=10^{-33}.
+ \end{gathered}                                                    \tag{BC1}
+\]
+Suppose \(e\le S_{\rm ch}^{-10}\) and
+\(\gamma_2(A\ne T)\le10^{-1145}d_0^2\). The coarse
+fixed-circle test gives an actual triple \(p\) in \(B_{\ell/2}\).
+If the labels agree up to area \(m_*\) with a regular tripod of
+free pose on \(B_{b_{\rm ch}}(p)\) in noise coordinates, this
+triple is unique in \(B_{72}\). The post-gauge displacement,
+clipped core slope, and annular heights and slopes for \(R=9\)
+are bounded by \(10^3\theta\). The same exterior confinement
+and coarse distance hypotheses as in (R17) hold.
+
+Here are the changes in the proof of the preceding chart
+transfer.
+
+* Run the physical density and winding tests in
+  \(B_{72.01}\). On \(B_{72.1}\) the Gaussian density exceeds
+  \(10^{-1132}\): \(\exp(23/10)<10\),
+  \((72.1)^2/(2\cdot 2.3)<1131\), and \(1/(2\pi)>1/10\).
+  The label-distance assumption is less than
+  \(10^{-1132}c_{\rm den}d_0^2\). The \(d_0\)-balls used
+  in (JD1) lie in \(B_{72.1}\), and their noise-coordinate
+  radii are at least 4. The two-sided coarse error is
+  therefore \(d_0\). All triple ties in \(B_{72}\) lie in
+  \(B_{2d_0}\); the winding proof on \(\partial B_{\ell/2}\)
+  uses \(4d_0<\ell\). The far binary patches compare nearby
+  ties displaced by at most \(\ell/10^4\) from a tie in
+  \(B_{72}\). The mesoscopic windows have radius at most
+  \(16\ell\) and the extra space for the descending crossings
+  is at most \(d_0+\ell/10^5\). These comparisons use only
+  the two-sided coarse inclusion in \(B_{72.01}\).
+  The Gaussian derivative and flux constants may still use
+  the common bound \(M=100\).
+* At radii \(S_0\le s\le \ell/e\), take
+  \(\epsilon=\xi/256\), \(K=2053\) and
+  \(\lambda=\epsilon^2/(2\cdot10^{20})\) in (MF1) and
+  (MF8). Here \(\lambda>10^{-72}\),
+  \(10^{22}/(16\lambda^{5/2})<S_0\), and the two physical
+  restrictions on \(\ell\) in the earlier transfer still
+  hold. Also \(\xi<c_{\rm den}\alpha^2\) and
+  \(\alpha S_0\ge4\). The deep joins lose at most the
+  amounts in the deep-join lemma. The largest relative
+  loss needed for the small outgoing-arm comparison is
+  \((2+1/1024)\alpha\); hence
+  \(1/10240-(2+1/1024)\alpha>1/20000\).
+* At a tie with binary \(B_{4S_{\rm ch}}\), use (BP1)–(BP2)
+  with half-width \(10S_0\) and slope target \(2\cdot10^{-42}\).
+  In (BP1), \(100(10S_0+1)<10^{207}\), so
+  \(U_b<10^{1646}<S_{\rm ch}\).
+  The error in (RF2) for the cut at \(H\) is below
+  \(2\cdot10^{-25}\), since its mismatch is at most
+  \(18\cdot10^{-42}H^2\). On joins of depth at least
+  \(r/20000\) with \(r\ge H\), use
+  \[
+       r\exp[-r^2/(16(20000)^2)]
+            \le 10^{1200}r^{-199}
+            \le 10^{-193}(H/r)^{199}.
+  \]
+  The first inequality follows from the term of order 100
+  in the exponential series. The same dyadic sums and
+  bounded number of joins as above give a total (RF1)
+  error below \(10^{-88}\). We use \(|\beta|\le10^{-20}e\)
+  from (CF2) and the existing weight ratios between \(1/2\)
+  and \(2\), so the lower bound \(1/3\) for the rescaled
+  calibration amplitude is unchanged.
+* The central fit has a tail margin of at least 1000 on
+  \(B_{2D}(p)\). Formula (JD3a) gives common error less than
+  \(2\cdot10^{-33}\) for the scores and their gradients.
+  Thus the central normal error is at most \(2.6\cdot10^{-27}\)
+  by the normal estimate following (JD3a). The apex spread
+  and least singular value tests still give uniqueness in
+  \(B_{2D}(p)\). For more distant triples the mesoscopic
+  separation proof uses the unchanged bound \(4\alpha<1\).
+  At the central calibration cut of length \(2D/10\) the
+  halfplane agrees exactly with the fitted tripod in the
+  calibration disk as before, and the (RF2) error is less
+  than \(2\cdot10^{-31}\). The pure-label error for that
+  tripod is at most 4 noise units by (JD1); its joins to
+  the mesoscopic cuts still have depth at least \(r/20\).
+  For the comparison at \(s/1024\), \(s\ge D\), the binary
+  window contains \(B_{4S_{\rm ch}}\) and \(s/1024\ge S_0\).
+  At the outer bounded patches the top scale
+  \(\ell/(4096e)\) also exceeds \(S_0\).
+  All compared oriented normals differ by less than
+  \(10^{-23}\) after normalizing the two calibrated
+  forces, including the dyadic and single-join errors.
+* For the descending crossing, set the detection threshold
+  \(d=\theta/10\). Its endpoints have reference distances at
+  least \(\ell\theta/(2\cdot10^6)>d_0\).
+  The derivative test is strict because
+  \(\theta/20>10^{-23}\). The geometry of this segment and
+  the absence of the spectator follow from the same
+  \(d_0,\ell\) inequalities as above. Adding the orientation
+  transfer error gives normal error less than \(\theta\).
+  In (JD6) this gives initial slope at most \(2\theta\);
+  take \(\delta_0=3\theta\) for the rotation gauge.
+  The slopes after rotation and after clipping are at most
+  \(4\delta_0\) and \(30\delta_0\), respectively.
+  The graph heights relative to the centered reference
+  on the annulus are bounded by \(4\delta_0(6R+1)+|p|\),
+  which is less than \(10^3\theta\). The clipped core is
+  constant past \(3R\). The gauge angle is below \(2\delta_0\),
+  hence below the exterior rotation margin \(10^{-3}\).
+  It also keeps the Gaussian mismatch below \(10^{-8}\).
+
+For \(\theta=6\cdot10^{-12}\), Gaussian mismatch at most
+\(10^{-1383}\) suffices in (BC1) and the post-gauge
+tolerance is \(6\cdot10^{-9}\). For use with the original (R17),
+\(\theta=10^{-21}\) asks for mismatch at most \(10^{-1401}\)
+and yields tolerance \(10^{-18}\).
+[Scalar checks for the prescribed tolerance](check_three_cell_composed_near_one.py)
+
 ## Proof sources
 
 [Coarse localization (UR6)](THREE_CELL_NEAR_ONE_UNIFORM_VOLUME_REPAIR.md)

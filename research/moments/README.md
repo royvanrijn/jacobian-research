@@ -1224,8 +1224,19 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | A joint width-lattice chord estimate gives a strict geometric reserve | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WIDTH_LATTICE_PARITY.md) |
 | A common compatible angular support retains the signed stage-updated ellipsoid | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_COMPATIBLE_ELLIPSOID.md) |
 | The repaired priced phase comparison closes adjoining correlation slabs and anchors | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
-| The current direct comparison establishes simplex optimality through 1513/2000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
+| The repaired direct comparison establishes simplex optimality through 1513/2000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
 | Balanced low-influence three-candidate plurality attains the limiting optimum on the current range | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
+| The exact binary graph comparison permits a larger bounded chart | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_EXPLICIT_BINARY_COMPARISON.md) |
+| A coarser fit along the arms reduces the annular binary support | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_TRIPOD_FIT_FROM_ARMS.md) |
+| One microscopic fit supplies a bounded chart at prescribed normal tolerance | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_NUMERIC_BOUNDED_CHART.md) |
+| The fully composed near-one theorem widens the exact three-cell interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_NUMERIC_THRESHOLD.md) |
+| Shortened transfer strips give an exact-kernel local winner basin | Internal result | proved | [Source](../plurality-stability/LOCAL_GAUSSIAN_SCORE_WINNER_RIGIDITY.md) |
+| A finite relative core comparison has explicit tail and degree budgets | Internal result | proved | [Source](../plurality-stability/LOCAL_GAUSSIAN_SCORE_WINNER_RIGIDITY.md) |
+| Conditional Gaussian centroids give a joint three-label smoothed-score penalty | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md) |
+| Exact Gaussian scores control the bounded winner geometry at 0.9 and 0.95 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXACT_KERNEL_CORE_PILOT.md) |
+| The repaired priced phase proof covers twenty more adjoining slabs | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
+| The direct balanced three-cell comparison reaches 3043/4000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
+| Balanced low-influence three-candidate plurality attains the limiting optimum through 3043/4000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
 | Suspended comparison: Balanced low-influence three-candidate plurality attains the limiting optimum on the extended range | Partial result | open | [Source](../plurality-stability/THREE_CELL_ELLIPSOIDAL_PHASE_COVER.md) |
 | A two-mode centered radial projection is subcritical at three quarters | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md) |
 | A flat exterior sharp row yields one-mode comparisons at three higher correlation ranges | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FLAT_ROW_SPECTRAL.md) |

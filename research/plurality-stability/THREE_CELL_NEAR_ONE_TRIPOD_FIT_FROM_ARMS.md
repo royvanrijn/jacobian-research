@@ -173,13 +173,26 @@ centered at \(p\), with physical lengths specified where needed. Let \(0<\Lambda
 \[
  \alpha=10^{-8}\Lambda,\quad \xi=10^{-14}\alpha^2,\quad
  S=10^{90}\xi^{-5},\quad \ell_*=10^{-55}\xi^2,\quad
- \theta=10^{-30}\Lambda^3,\quad
- U=10^{650}\bigl(100(4S+1)\bigr)^4(2\theta)^{-4}.
+ \theta=10^{-30}\Lambda^3 .
 \]
+For the intermediate binary fits use
+\[
+ \alpha_b=10^{-6},\qquad \xi_b=10^{-26},\qquad
+ S_b=10^{90}\xi_b^{-5}=10^{220},\qquad H=10^8/\Lambda .
+\]
+The support of the initial binary graph is controlled by
+\[
+ B=\max\{H,S_b\},\qquad
+ U=10^{650}\bigl(100(4B+1)\bigr)^4(2\theta)^{-4}.
+\]
+The graph supplies the force at \(H\), the intermediate models
+preserve pure joins between cuts, and the finer fit enters at
+launch radius \(R\). This gives support growth \(\Lambda^{-16}\)
+when \(H\ge S_b\).
 Suppose the coarse Gaussian label mismatch is at most \(10^{-119}\)
 and the noise length and launch radius satisfy
 \[
- R\ge 10^6U,\qquad
+ R\ge \max\{S,10^6U\},\qquad
  e\le \min\{(10^{16}U)^{-1},\,\ell_*/(2R),\,10^{-35}\Lambda/R^2\}.
                                                                \tag{CB3}
 \]
@@ -206,11 +219,11 @@ Indeed those centers are in \(B_2\), and the strongest relevant
 radius constraint \(e(8R+1)(2+2)\le10^{-14}\) follows from (CB3).
 The price bound \(\|\beta\|_2\le e\) follows from the
 [coarse price estimate](THREE_CELL_NEAR_ONE_EFFECTIVE_EXTERIOR.md#price-control-from-coarse-distance-alone).
-In the mesoscopic model at scale \(t\in[S,R]\), use
-\(\epsilon=\xi/256\), \(K=2053\), and physical scale \(16et\).
+For the mesoscopic model at launch scale \(R\), use
+\(\epsilon=\xi/256\), \(K=2053\), and physical scale \(16eR\).
 Then \(\lambda=\epsilon^2/(2\cdot10^{20})\ge\xi^2/10^{26}\).
 The kernel and almost-minimality inequalities of (MF1) and (MF8)
-hold by \(t\ge S\) and \(et\le\ell_*\).
+hold by \(R\ge S\) and \(eR\le\ell_*\).
 The deep-join winner-set bound applies since
 \(\xi<(9\cdot10^{-13})\alpha^2\) and \(\alpha S\ge4\).
 At \(p\) all three labels are active, so the launch model is a
@@ -224,7 +237,7 @@ that tangential coordinate is in fact larger than \(R/10\).
 The model spectator lies in the opposite axial halfspace, so
 the actual spectator is absent in \(B_{R/100}(x)\).
 This supplies the polynomial binary graph theorem (BP1)–(BP2)
-with \(b=4S\), slope target \(2\theta\), and support \(U\).
+with \(b=4B\), slope target \(2\theta\), and support \(U\).
 In fact \(B_{4U}(x)\subset B_{R/100}(x)\), and the physical
 center satisfies \(|x_{\rm physical}|<2\).
 Thus the graph is anchored at the tie in the square with
@@ -235,34 +248,48 @@ normal \(n_x\) into the first incident label, with
 \]
 [Polynomial binary collar (BP1)–(BP2)](THREE_CELL_NEAR_ONE_BINARY_SLIDING.md#polynomial-support-for-the-binary-collar)
 
-Set \(H=10^8/\Lambda\) and \(T=R/10^4\).
-Start with the centered halfplane cut of half-length \(H\)
-and use scales beginning with \(10H\). Join this cut to cuts
-at successive doubled scales, taking the last step slightly
-shorter if needed to end at \(T\).
-For a scale \(t\le S\), use the halfplane through \(x\) from
-the small graph. Its two-sided winner-set error on
-\(B_{2t}(x)\) is at most \(4\theta t\), by projection at
-fixed tangential coordinate. For \(t\ge S\), use a mesoscopic
-model centered at \(x\). The spectator is absent in the
-actual \(B_{R/100}(x)\). Since \(16t\le16T\), two-sided
-winner-set comparison excludes the model spectator in
-\(B_{4t}(x)\), and both incident labels occur there.
-Inside this smaller disk the model is a binary halfplane:
-if it is a tripod globally, the lack of its third phase
-excludes its apex and its other sides there. The foot of
-the model pair line is at distance at most \(\alpha t\)
-from \(x\). Use a cut through the foot in the model normal
-direction of half-length \(t/10\), oriented toward the
-first label. The cut endpoints at consecutive scales
-\(t,t'\) with \(t\le t'\le2t\) lie in their model phases at
-depth at least \(t/10\), and their joining polygons and
-endpoint neighborhoods are inside their smaller comparison
-regions. The deep-join estimate gives actual depth at least
-\(t/20\) for the joins, since \(4\theta\le\alpha\).
-Here the halfplane models from the anchored graph have
-the stated two-sided error in the whole needed region,
-including the Borel closure of the winner sets.
+Set \(T=R/10^4\), which is at least \(100B\). Start with the
+centered halfplane cut of half-length \(H\) and use scales beginning
+with \(10H\). Join this cut to cuts at successive doubled scales,
+taking the last step slightly shorter if needed to end at \(T\).
+
+For a scale \(t<S_b\), use the halfplane through \(x\) from the
+small graph. Its two-sided winner-set error on \(B_{2t}(x)\)
+is at most \(4\theta t\), by projection at fixed tangential
+coordinate. For \(S_b\le t\le T\), apply (MF1) and (MF8) with
+\(\epsilon_b=\xi_b/256\) and physical scale \(16et\).
+Here \(t\ge S_b\) and
+\[
+ et\le eR\le\ell_*
+ \le10^{-55}\xi_b^2 ,
+\]
+so the two mesoscopic conditions hold with \(\xi_b\).
+The deep-join winner-set bound gives error at most
+\(\alpha_b t\), since \(\xi_b<9\cdot10^{-13}\alpha_b^2\)
+and \(\alpha_b t\ge4\).
+The actual spectator is absent in \(B_{R/100}(x)\), which
+contains the fit and the winner-set comparison neighborhoods
+at \(16t\le16T\). The model spectator is therefore absent in
+\(B_{4t}(x)\), where the tie ensures both incident model labels occur.
+The model is binary halfplane geometry there. The foot of its
+pair line is at distance at most \(\alpha_b t\) from \(x\).
+Use the normal cut through the foot of half-length \(t/10\).
+
+At the first join, both cuts have half-length \(H\).
+Its endpoints and their depth-\(H\) neighborhoods lie in
+\(B_{3H}(x)\), where the anchored graph has two-sided error
+at most \(6\theta H\). The first scale \(10H\) has error at
+most \(10\alpha_bH\), including the case that it uses the
+anchored graph, since \(4\theta<\alpha_b\).
+The deep-join bound gives actual depth at least
+\(H-12\theta H-10\alpha_bH>H/2\).
+At successive scales \(t\le t'\le2t\), the endpoint depths are
+at least \(t/10\) in their own models, and the endpoints and
+joins with these depth neighborhoods fit in the needed
+comparison balls. Their actual depth is at least
+\(t/10-(2t+t')\alpha_b\ge t/20\).
+Thus changing the intermediate tolerance leaves every depth
+used in the force estimates unchanged.
 
 The last cut is joined to the launch tripod cut through
 \(q+R\tau\) of half-length \(R/10\), with \(\tau\) the
@@ -270,7 +297,7 @@ outgoing ray for the pair. All corresponding endpoints
 and joins are in \(B_{8R}(p)\). The last local cut has
 intrinsic endpoint depth \(T/10\). The deep-join estimate
 gives actual depth at least \(R/(2\cdot10^5)\) on these
-last joins, since \(T/10-2\alpha R-\alpha T\) is larger
+last joins, since \(T/10-2\alpha R-\alpha_b T\) is larger
 than this quantity. The combined length of the two joins
 is at most \(14R\). In (JD4) the last comparison can use
 the noise-coordinate ball about \(p\) with radius \(8R\).
@@ -292,7 +319,7 @@ by graph integration. The leading calibration error
 \(40\cdot18\theta H^2\) is at most \(7.2\cdot10^{-12}\Lambda\),
 since \(H=10^8/\Lambda\).
 The remaining (JD5) terms are \(20eH^2+4He+50H\exp(-H^2/16)\).
-By (CB3) and \(H<S\), the total with the chain error is at most
+By (CB3) and \(H\le B\le U\le R\), the total with the chain error is at most
 \(10^{-8}\Lambda\). Thus each \(n_x\) has unit direction within
 \(2\cdot10^{-6}\Lambda\) of the orientation determined by \(F^*\),
 since the multiplier
