@@ -303,3 +303,105 @@ arbitrary prescribed classes are not certified by (1).
 The all-boundary induction needs a separate estimate
 on those classes, or a method to obtain strict loss
 without averaging over the actual boundary digit.
+## An obstruction to extending the boundary average pointwise
+
+**Proposition (Integer surrogates preserve the averaged transfer but fail at the first boundary).**
+Use the hypotheses and the least-power width \(W\ge4pr\)
+of the density theorem at \(p=257\). There is a family
+of positive integer weights on the same boundary
+parameters \(N\ge p^r\) with \(p^r\mid N\) that
+preserves the valuation offsets, the reserved coarse
+covers, the mixed Taylor labels, and the boundary-digit
+congruences used by the averaged transfer. The density
+estimate holds for this family. At \(N=p^r\) its local
+subset sums omit \(-1\bmod p^{D+r}\).
+
+Write \(N_0=p^r\) and
+\[
+  w_j(N)=\prod_{i=1}^{j}(N-W+i),\qquad
+  e_j=v_p(w_j(N)),\qquad M=p^{D+r}.
+\]
+The offsets \(e_j\) are independent of \(N\). At \(N_0\)
+let \(z_j\) be the least positive representative of
+\(w_j(N_0)\bmod p^{e_j+r-1}\).
+Choose a positive integer \(\lambda_j\) so that
+\(\lambda_j w_j(N_0)\equiv z_j\bmod M\).
+This is possible since after division by \(p^{e_j}\)
+the genuine weight is a unit. The congruence implies
+\(\lambda_j\equiv1\bmod p^{r-1}\).
+Set \(w_j^*(N)=\lambda_j w_j(N)\). These are positive
+integers with the same valuations and the same first
+\(r-1\) unit digits as the genuine weights.
+
+Put \(Q=p^{D+r-1}\). The terms below valuation \(D\)
+have total least positive representative less than
+\(pQ/(p-1)\) since there are at most \(p\) per valuation.
+In the last layer, pair the final \(p-1\) terms at
+distances \(2i,2i-1\) from \(N_0\). In units of \(p^D\)
+divide the two representatives further by \(p^{r-1}\).
+They have the form \(t\) and \(\{-(2i-1)t\}\) for
+\(0<t<1\). Their sum is at most \(2-1/(2i-1)\), since
+on each linear interval the maximum is at its left
+endpoint. Including the unpaired site gives last
+layer height less than \((p-H)Q\), with
+\(H=\sum_{i=1}^{(p-1)/2}(2i-1)^{-1}>2\).
+Consequently the total height is below \(M-1\).
+The \(w_j^*(N_0)\) reduce modulo \(M\) to exactly
+these representatives, so they omit that target.
+
+To check the transfer, write the normalized ratios
+at any layer start \(i\) as
+\(R_{ij}=w_j/w_i\). Then
+\[
+             R^*_{ij}=(\lambda_j/\lambda_i)R_{ij},
+             \qquad \lambda_j/\lambda_i\equiv1\bmod p^{r-1}.
+\]
+They are \(p\)-integral polynomials in \(N\),
+and their valuations are unchanged. They agree
+with the genuine ratios modulo \(p^{r-1}\);
+their derivatives also agree at that precision.
+For a perturbation \(\delta\) of valuation \(h\),
+the change in \(R^*_{ij}\) minus that in \(R_{ij}\)
+is divisible by \(p^{h+r-1}\), since \(R_{ij}\)
+has integer coefficients. In the ordinary-layer
+transfer \(h=b-1\), so the perturbation formula
+for a local mask is unchanged modulo \(p^b\).
+For the step to the suffix, the divisor \(p\)
+loses one digit and the variation of the unit
+\(G^*_v\) still agrees with the genuine one
+modulo \(p^{b-1}\). All normalized suffix
+ratios have the required periodicity. The same
+fixed mask representatives as in the genuine
+transfer give uniform mixed labels. The base
+phase \(e_{p^b}(\alpha_0 P_I(n))\) can be replaced
+by the corresponding surrogate phase, which
+has modulus one. Orthogonality therefore gives
+the same average bound, and the low-conductor
+transfer uses the same uniform labels.
+
+For a reserved interior size-\(j\) cover,
+\(p^j\le W/p<4pr\) and \(W_j\le p^j/100\).
+Thus \(J_p(W_j-1)\le W_j/(p-1)<r/24\)
+and \(j<\log_p(4pr)<r/2\) for the stated range.
+Its local precision \(J_p(W_j-1)+j\) is at
+most \(r-1\) and the cover is retained. The
+ordinary anchors are retained at precision
+one as well. This gives the same coarse-uniform
+law and the same shell costs as in the density
+theorem. In particular its bound (1) also
+applies to the surrogates.
+
+The construction can also use the representatives
+of the [prescribed-target surrogates](ERDOS_404_TARGET_BUFFERS.md#why-the-anchored-target-still-needs-exact-high-digits)
+at \(N_0\), when that proposition's anchored-witness
+hypothesis holds. Indeed, divide their weights in
+the window by \(p^{J_p(N_0-W)}\) and multiply by the
+inverse of the unit part of \((N_0-W)!\) modulo
+\(M\). These residues also agree with the
+genuine normalized weights modulo
+\(p^{e_j+r-1}\), as needed to choose the same type
+of multipliers. Thus even the anchored-target
+failure can coexist with the averaged transfer.
+A proof of the exceptional classes needs information
+that distinguishes the exact factorial weights from
+these constant unit rescalings.

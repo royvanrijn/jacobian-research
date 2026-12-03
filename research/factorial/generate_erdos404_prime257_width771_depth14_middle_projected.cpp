@@ -12,6 +12,7 @@
 
 // Store the constant quotient and slope modulo p for the derivative-free join.
 // ERDOS404_PROJECTED_EXTRA_DIGIT=1 retains the extra digit for the depth-15 bitmap.
+// ERDOS404_FIRST_DEPTH15_CORE=1 packs the expanded join for N=257^15.
 
 namespace {
 using Word = std::uint64_t;
@@ -23,7 +24,14 @@ constexpr Word prime = 257;
 #endif
 constexpr unsigned extra=ERDOS404_PROJECTED_EXTRA_DIGIT;
 static_assert(extra<=1);
-constexpr unsigned leaf_bits = 14;
+#ifndef ERDOS404_FIRST_DEPTH15_CORE
+#define ERDOS404_FIRST_DEPTH15_CORE 0
+#endif
+constexpr bool first_depth15_core = ERDOS404_FIRST_DEPTH15_CORE;
+static_assert(!first_depth15_core || extra==1);
+constexpr unsigned leaf_bits = first_depth15_core ? 15 : 14;
+constexpr std::size_t join_cap = first_depth15_core ? 34'000'000 : 17'000'000;
+constexpr std::size_t first_parent_cap = first_depth15_core ? 4'300'000 : 1'100'000;
 constexpr std::array<unsigned,9> anchors{4,9,43,115,143,165,199,211,234};
 constexpr Wide power(unsigned exponent) {
     Wide value = 1;
@@ -201,10 +209,28 @@ void recover(const Group& group, Index at, const std::vector<unsigned>& sites, M
     }
 }
 
+Word first_depth15_point(Word quotient, unsigned derivative) {
+    constexpr Word order = power(7);
+    constexpr Word projection = power(3);
+    constexpr Word unit=[] {
+        Word value = order-2;
+        for (unsigned j=1;j<prime;++j)
+            value=Wide(value)*(order-3*prime+j)%order;
+        return value;
+    }();
+    // Embed the second layer in the 771-term normalization before
+    // evaluating its affine term at N=257^15. Its constant has guard p^9.
+    const Word shift=Wide(unit)*quotient%order;
+    const Word slope=prime*((unit%prime)*derivative%prime);
+    const Word value=(shift+power(5)*slope)%order;
+    const Word label=(projection-value%projection)%projection;
+    return (label<<33)|(value/projection);
+}
+
 void generate(std::size_t cap, unsigned iterations, bool witness) {
-    if (cap < 1 || cap > 17'000'000 ||
+    if (cap < 1 || cap > join_cap ||
         iterations < 1 || iterations > power(3)) {
-        throw std::invalid_argument("Depth must be 9 or 10, with a positive bounded cap and batch count");
+        throw std::invalid_argument("Invalid second parent cap or batch count");
     }
     std::vector<unsigned> sites;
     for (unsigned j = 0; j < prime; ++j) {
@@ -219,7 +245,7 @@ void generate(std::size_t cap, unsigned iterations, bool witness) {
     }
     for (unsigned j = 0; j < first.size(); ++j) {
         first[j] = merge(leaves[2*j], leaves[2*j+1], prime, 0, power(14+extra), power(2),
-                         false, 1'100'000, j%2 != 0);
+                         false, first_parent_cap, j%2 != 0);
         std::cerr << "First parent " << j << ' ' << first[j].list.size() << '\n';
     }
     for (unsigned j = 0; j < second.size(); ++j) {
@@ -228,18 +254,31 @@ void generate(std::size_t cap, unsigned iterations, bool witness) {
         std::cerr << "Second parent " << j << ' ' << second[j].list.size() << '\n';
     }
 
+    std::vector<Word> packed_points;
+    if constexpr (first_depth15_core) packed_points.reserve(1U<<20);
+    const auto write_points = [&] {
+        std::cout.write(reinterpret_cast<const char*>(packed_points.data()),
+            packed_points.size()*sizeof(Word));
+        if (!std::cout) throw std::runtime_error("middle stream write failed");
+        packed_points.clear();
+    };
     Word seen = 0, emitted = 0;
     for (unsigned t = 0; t < iterations; ++t) {
         const Word right_target = t ? power(3)-t : 0;
         const auto left = merge(second[0], second[1], power(3), t, power(9+extra), power(3),
-                                false, 17'000'000, false);
+                                false, join_cap, false);
         const auto right = merge(second[2], second[3], power(3), right_target, power(9+extra), power(3),
-                                 false, 17'000'000, true);
+                                 false, join_cap, true);
         join(left, right, power(3), 0, power(6+extra), [&](Wide q, unsigned derivative, Index a, Index b) {
             ++seen;
             if (!witness) {
-                const std::array<Word,2> item{Word(q),derivative};
-                std::cout.write(reinterpret_cast<const char*>(item.data()),sizeof(item));
+                if constexpr (first_depth15_core) {
+                    packed_points.push_back(first_depth15_point(Word(q),derivative));
+                    if (packed_points.size()==packed_points.capacity()) write_points();
+                } else {
+                    const std::array<Word,2> item{Word(q),derivative};
+                    std::cout.write(reinterpret_cast<const char*>(item.data()),sizeof(item));
+                }
                 if (seen<=5 || seen%100003==0) {
                     Mask mask{};
                     recover(left,a,sites,mask);
@@ -259,6 +298,7 @@ void generate(std::size_t cap, unsigned iterations, bool witness) {
             }
             return true;
         });
+        if (!packed_points.empty()) write_points();
         std::cerr << "Batch " << t << ": third parents " << left.list.size() << '/' << right.list.size()
                   << ", cumulative root matches " << seen << ", emitted witnesses " << emitted << '\n';
     }
