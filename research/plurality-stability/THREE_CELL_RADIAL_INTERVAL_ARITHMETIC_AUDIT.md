@@ -1,14 +1,13 @@
 # Finite arithmetic in the radial residual bounds
 
-The certified adjoining lower interval reaches \(1527/2000=0.7635\).
-The corrected \(31/40\) and \(39/50\) reserves also certify the
-separate closed band \([31/40,39/50]\). The intervening slabs
-and other historical reserves require corrected proof data.
-The near-one theorem and the high-rate local and grid-neighborhood
-comparisons use separate calculations.
+The corrected comparison proves the contiguous lower interval
+through \(39/50=0.78\). Fresh singleton reserves at \(1531/2000\)
+and \(31/40\) support reflected-curvature joins across the
+intervening slabs. Other historical reserves require separate
+replays. The near-one theorem and the high-rate local and
+grid-neighborhood comparisons use separate calculations.
 
-[Adjoining lower interval](THREE_CELL_PROFILE_REFLECTED_JOIN_7635.md)
-· [Separate restored band](THREE_CELL_SHARP_REFLECTED_CURVATURE.md)
+[Complete restored interval](THREE_CELL_PROFILE_REFLECTED_JOIN_775.md)
 
 ## Nonfinite interval squares
 

@@ -1269,8 +1269,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Balanced low-influence three-candidate plurality attains the limiting optimum through 6123/8000 | Internal result | open | [Source](../plurality-stability/THREE_CELL_ADDITIVE_PHASE_COMPARISON.md) |
 | The second angular tilt has a positive variance reserve under a mean cap | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADDITIVE_POSITIVE_EXTRACTION.md) |
 | Suspended replay: Polynomial second-tilt floors extend the direct additive comparison | Partial result | open | [Source](../plurality-stability/THREE_CELL_ADDITIVE_POSITIVE_EXTRACTION.md) |
-| The direct balanced three-cell comparison reaches 1531/2000 | Internal result | open | [Source](../plurality-stability/THREE_CELL_ADDITIVE_POSITIVE_EXTRACTION.md) |
-| Balanced low-influence three-candidate plurality attains the limiting optimum through 1531/2000 | Internal result | open | [Source](../plurality-stability/THREE_CELL_ADDITIVE_POSITIVE_EXTRACTION.md) |
+| Balanced low-influence three-candidate plurality attains the limiting optimum through 1531/2000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADDITIVE_POSITIVE_EXTRACTION.md) |
 | Suspended replay: A profile-sensitive directed sine comparison proves simplex optimality at 77/100 | Partial result | open | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_COMPARISON.md) |
 | The 77/100 anchor supplies an explicit left-hand simplex interval | Internal result | open | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_COMPARISON.md) |
 | Gaussian midpoint weighting preserves a relative estimate for pinned tripod loss | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_WEIGHTED_TRIPOD_PINNING.md) |
@@ -1320,7 +1319,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | The strong 39/50 reserve pays the curvature cost of a possible join to 157/200 | Internal result | open | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_78_STRONG_RESERVE.md) |
 | The corrected full priced comparison proves simplex optimality at 39/50 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_78.md) |
 | A signed and reflected curvature bound joins the two relative anchors through 39/50 | Internal result | open | [Source](../plurality-stability/THREE_CELL_SHARP_REFLECTED_CURVATURE.md) |
-| Unrestricted balanced three-cell simplex optimality and uniqueness through 39/50 | Internal result | open | [Source](../plurality-stability/THREE_CELL_SHARP_REFLECTED_CURVATURE.md) |
+| Corrected global balanced three-cell simplex optimality through 39/50 | Internal result | open | [Source](../plurality-stability/THREE_CELL_PROFILE_REFLECTED_JOIN_775.md) |
 | The actual annular crossing tolerance permits a shorter launch and widens the exact near-one interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_LAUNCH_FORCE_MARGIN.md) |
 | Joint Gaussian score-cycle bounds exclude neighborhoods of all nonsimplex two-annulus grid colorings | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BALANCED_COMPRESSED_WINNERS.md) |
 | A joint conditional centroid penalty reduces the compatible compact-core Hermite cutoffs | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONDITIONAL_CENTROID_PENALTY.md) |
@@ -1370,6 +1369,8 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | The live mean-cap and reflected-curvature comparison prove global simplex optimality through 1527/2000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_REFLECTED_JOIN_7635.md) |
 | The exact reflected score floor improves the fully composed near-one simplex interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_TAPERED_SHELL.md) |
 | Corrected relative radial reserve 1/500 at 31/40 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_LARGER_RESERVE.md) |
+| Corrected reflected continuation proves global simplex optimality through 1531/2000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_REFLECTED_JOIN_7655.md) |
+| Balanced score winners have sharper core depth and a very-far contraction | Internal result | open | [Source](../plurality-stability/THREE_CELL_BALANCED_WINNER_DEPTH.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 
