@@ -2128,3 +2128,163 @@ The generated text has SHA-256
 The repaired palette is a lower-precision calibration. At full
 depth-sixteen precision \(p^{22}\) the two-digit guard is
 \(p^{20}\), and a uniform palette at that guard remains open.
+
+## Carry weights within frequency fibres
+
+**Proposition (A pointwise carry test using exact alias averages).**
+Let \(G=\mathbb Z/Q\mathbb Z\), \(Q=pK\), and take \(L\mid K\)
+and \(H=Q/L\). Let \(\alpha_0\) be a law on legal early masks
+with uniform projection modulo \(L\). On disjoint sites
+let the later mask law have values in \(L G\), and let
+\(\lambda_1\) be its law after division by \(L\), on
+\(\mathbb Z/H\mathbb Z\). Assume \(\lambda_1\) is uniform
+modulo \(H/p\). If the set \(\mathcal B\) of compatible
+terminal carries is distinct modulo \(L\), then a
+sufficient condition for at least one of its members
+to have an actual terminal representation is
+\[
+        \sum_{\substack{t\bmod H\\p\nmid t}}
+             |\widehat\lambda_1(t)|
+                  < \sqrt{|\mathcal B|/L}.
+\]
+
+Put \(\eta\) uniform on \(\mathcal B\). The correlation
+of the terminal law with \(\eta\) is positive if the
+nonprincipal Fourier contribution has magnitude less
+than the principal contribution. The terminal law is
+uniform modulo \(K\), so only primitive characters and
+the principal character contribute. Group the primitive
+frequencies by \(a\equiv t\bmod H\). Orthogonality of
+the \(L\) lifts gives
+\[
+  \sum_{a\equiv t\bmod H}|\widehat\alpha_0(a)|^2\le1,
+  \qquad
+  \sum_{a\equiv t\bmod H}|\widehat\eta(a)|^2
+                    =L/|\mathcal B|.
+\]
+For the first inequality only pairs of mask values in
+the same class modulo \(L\) survive, and their signed
+contribution is bounded by the squared mass \(1/L^2\)
+of that class times \(L\). For the second, the carries
+have no surviving off-diagonal pairs. The factor
+\(\widehat\lambda_1(t)\) is common to the lifts. Applying
+Cauchy–Schwarz in each fibre gives the claimed absolute
+bound. The factor \(1/\sqrt{|\mathcal B|}\) uses the
+actual carry set even when its lifts inside \(G\) vary.
+
+More generally, on any frequency fibre of this form,
+a probability law on lifts with mass at most \(A/L\)
+per lift has carry-square expectation at most \(A/|\mathcal B|\).
+There is an exact weighted version for a third law \(\rho\)
+on independent physical sites. Suppose no difference of two
+distinct carries is a difference of two \(\rho\)-support
+points modulo \(L\). Expanding both squares shows that
+\[
+ \sum_{a\equiv t\bmod H}|\widehat\rho(a)|^2|\widehat\eta(a)|^2
+       =\frac{1}{|\mathcal B|}
+          \sum_{a\equiv t\bmod H}|\widehat\rho(a)|^2.
+\]
+Orthogonality forces a match of the two differences modulo
+\(L\), and the hypothesis leaves only diagonal carry pairs.
+Thus, after adding this reservoir, a sufficient test is
+\[
+ \sum_{p\nmid t}|\widehat\lambda_1(t)|
+       \left(\sum_{a\equiv t\bmod H}|\widehat\rho(a)|^2\right)^{1/2}
+       <\sqrt{|\mathcal B|}.
+\]
+The separated-block calculation above gives the no-match
+condition for certain actual factorial
+reservoirs with \(L\) equal to the middle modulus of that
+calculation. This supplies exact damping on those allocations.
+The unweighted mass of the remaining laws still enters the test.
+
+The following obstruction shows why a count of exceptional
+prefixes alone cannot replace a bound on the distribution of
+their lifts.
+
+**Proposition (Two exceptional frequencies can miss the entire actual carry set).**
+Fix \(p=257\). Use \(A=N-W\ge2\) and a buffer on offsets
+\(0,\ldots,B-1\), where \(B=O_p(r)\), \(p^r\mid N\),
+and \(W<p^r\) grows exponentially with \(r\).
+In units of \(A!\) write
+\[
+ F_i(X)=\prod_{j=1}^i(X-W+j),\quad F=J(W-1)+r,\quad
+ D=v_p(F_B(N)),\quad U=F_B(N)/p^D.
+\]
+Take \(Q=p^{F-D}\), \(K=Q/p\), and let \(\mathcal B\)
+be any nonempty collection of actual compatible carries
+distinct modulo \(K\). At \(N=p^r\), or at
+\(N\equiv0\bmod p^F\), every prescribed primitive
+prefix modulo \(p^b\) for \(b=O(r)\) admits a lift \(a\)
+for which all the carries have phase differences
+\[
+    |e^{2\pi i a(y-y')/Q}-1|
+              \le \delta=p^{-F+O_p(r^2)}
+              \qquad(y,y'\in\mathcal B).
+\]
+There exists a coarse-uniform law that misses every
+carry, with absolute Fourier mass off its principal
+character and \(\pm a\) at most \(p^{-2F+O_p(r^2)}\).
+This is a countermodel for tests using arbitrary
+coarse-uniform laws.
+
+For prefix \(t\bmod p^b\), choose the integer
+\(0<n<p^b\) satisfying \(Un\equiv t\bmod p^b\), and
+set \(a=Un\bmod Q\). With \(S_I\) the buffer sum, the
+carry is \(y_I=U^{-1}(X_0-S_I)/p^D\bmod Q\).
+Thus the character on \(y_I-y_{I'}\) is
+\[
+              \exp\bigl(-2\pi i n(S_I-S_{I'})/p^F\bigr).
+\]
+At the first boundary the integer difference has
+height at most \(B p^{rB}\). In the overdivisible
+case specialize the polynomials at zero modulo \(p^F\);
+the congruent difference has height at most \(BW^B\).
+This proves the phase bound.
+
+Fix \(y_*\in\mathcal B\). The nonnegative law
+\[
+             \lambda_0(x)=
+       \frac{1-\Re \exp(2\pi i a(x-y_*)/Q)}{Q}
+\]
+is uniform modulo \(K\) and supported in Fourier space
+on \(0,\pm a\). Its mass at any \(y\in\mathcal B\)
+is at most \(\delta^2/(2Q)\). Move this mass to \(y+K\).
+That destination is outside \(\mathcal B\), so the new
+law \(\lambda\) has every required carry missing and
+the same coarse projection. The sum of the Fourier
+errors is at most \(Q\) times the \(\ell^1\) norm of the
+change in physical space, hence at most \(|\mathcal B|\delta^2\).
+Here \(|\mathcal B|\le 2^B=p^{O_p(r)}\).
+The example also works with \(2^T\) integer counts in
+each coarse row, keeping zero counts on the
+missing carries. On each row, subtract one for each
+positive cell from the budget, round its probabilities
+to counts with that budget, then restore one at each
+positive cell. This changes the conditional law in
+\(\ell^1\) by at most \(3p\,2^{-T}\). Taking \(T=25F\)
+makes the added Fourier error \(O(p^{-2F})\).
+
+Signed interpolation on the carries also has a
+conditioning cost. Any weights summing to one and
+killing both characters \(\pm a\) must have
+\(\ell^1\) norm at least \(2/\delta^2\). Indeed their
+weighted sum of \(1-\Re \exp(2\pi i a(y-y_*)/Q)\)
+is one, and each summand before weighting is at most
+\(\delta^2/2\).
+
+There is a coarser sufficient spread condition for actual lift
+laws. After the same rescaling by \(U\), the carry-square
+function is a trigonometric polynomial with frequencies
+\((S_I-S_{I_*})/p^D\), using specialized sums in the overdivisible
+case. They are distinct integers of height \(H_B=p^{O_p(r^2)}\).
+The function has integral \(1/|\mathcal B|\) and Lipschitz
+constant at most \(4\pi H_B\) on the real circle. Partition
+the circle into \(M\ge H_B|\mathcal B|\) equal intervals.
+If an actual lift law assigns each interval mass at most
+\(C/M\), its carry-square expectation is \(O(C/|\mathcal B|)\):
+sum cell suprema, each bounded by its mean plus the
+Lipschitz constant divided by \(M\). This only asks for
+spread on \(p^{O_p(r^2)}\) real intervals at exponential
+width. The actual weighted factorial lift laws still
+need this or another complementary estimate.

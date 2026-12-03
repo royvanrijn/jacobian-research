@@ -13,6 +13,9 @@ One sufficient case of [Erdős #404](https://www.erdosproblems.com/404) is
                          f(1,5)=\infty. \tag{404.1}
 \]
 The exact block calculation below gives \(f(1,5)\ge488272\).
+The [positive recurrence construction](ERDOS_404_POSITIVE_CARRIES.md)
+gives infinite cancellation with nearly logarithmic multiplicities
+and quantifies the binary coverage from shallow carry depths.
 
 ## Uniform lifting obligation
 

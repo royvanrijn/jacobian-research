@@ -96,8 +96,8 @@ this implies \(N\le2n\), since \(N/2>2p\log_p N+1\) for
 large \(N\). Thus every contributing boundary is within
 \(O_p(1+\log(n+2))\) of \(n\). There are \(O_p(1)\) boundaries
 at each depth in their individual intervals of length \(2pr+1\).
-In the common interval there is at most one depth larger than the
-base-\(p\) logarithm of its length. Its contribution is
+In the common interval there is at most one boundary whose
+depth exceeds the base-\(p\) logarithm of its length. Its contribution is
 \(O_p(\log(n+2)(1+\log\log(n+3))^2)\). The total for the
 other depths is
 \(O_p((1+\log\log(n+3))^2(1+\log\log\log(n+10))^2)\).
@@ -137,6 +137,9 @@ apply the depth-\(R\) cover, whose window also fits.
 The [binary local-cover induction](ERDOS_404_FACTORIAL_SUMS.md#a-local-covering-criterion-at-every-carry-boundary)
 within this fresh block supplies one mask per residue in
 the interval of precisions \([J(B),J(N-1)+R)\).
+For a window starting at \(A\), the prefix precision \(J(A)\)
+is already supplied by the preceding multiple of \(p\),
+including when that multiple is \(A\) itself.
 Choose a single such mask. The positive correction
 batch above then settles the remaining \(b=r-R\) digits,
 where \(r=v_p(N)\ge R+1\). The sought levels start at
@@ -191,9 +194,10 @@ classes even when the precision splits a block. Counting
 balls gives the box dimension, and the mass bound on a
 ball gives the same lower bound for Hausdorff dimension.
 
+**Corollary (A large compact binary support at 257).**
 At \(p=257\) the [uniform depth-fifteen cover](ERDOS_404_DEPTH15_UNIFORM.md)
 together with the shallower covers gives \(R=15\).
-The repeated-site density bound is less than \(257^{-15}\).
+The repeated-site density bound is at most \(3\cdot257^{-15}/256\).
 Adding a fixed \(1!\) to \(A_{15}\) shows that the
 compact set of binary factorial sums with \(1!\) retained
 contains a compact subset of dimension \(1-257^{-15}\).
