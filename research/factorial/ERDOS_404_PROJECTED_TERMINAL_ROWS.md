@@ -1242,3 +1242,382 @@ sites are omitted. This supplies a uniform rule for
 which signed differences can be counted. Obtaining
 the needed high-digit diversity among those differences
 remains open.
+
+## Spectral bounds for missing targets
+
+**Proposition (A Fourier defect bound with compatible auxiliary masks).**
+Let \(G=\mathbb Z/(qM)\mathbb Z\), let \(H\) be the kernel
+modulo \(q\), and let \(T=H\setminus S\) be the omitted
+shifts of an independent fine palette. Suppose the
+auxiliary mask law \(\nu\) is supported on choices for
+which every pair can share a middle witness as in the
+pairwise anchor proposition. For a nonempty symmetric
+set \(V\subset H\setminus(T-T)\) put
+\[
+ \rho(\chi)=|\widehat\nu(\chi)|^2,\qquad
+ c(\chi)=\bigl(-\textstyle\sum_{v\in V}\chi(v)\bigr)_+\rho(\chi).
+\]
+If \(E\) is the set of incomplete middle labels, then
+\[
+             |E|\le \frac q{|V|}
+                    \sum_{t\ne1}\max_{\chi:\,\chi|_H=t}c(\chi).
+\]
+In particular when \(T\) is a singleton this gives
+\(|E|\le q\max_{\chi|_H\ne1}|\widehat{\nu}(\chi)|^2\).
+If the omissions all lie in one first-fine class,
+one may restrict to the complete classes and use
+this version in the quotient with \(M=p\).
+
+Select one missing target over each bad label and
+write \(f\) for their indicator on \(G\). For any
+available auxiliary difference \(d\), any two selected
+targets differing by \(d+v\) with \(v\in H\) would force
+\(v\in T-T\). This is the common-witness subtraction.
+It forbids all differences \(d+v\) with \(v\in V\).
+Writing \(\mu=\nu*\widetilde\nu\), Fourier inversion
+of the resulting zero sum gives, with unnormalized
+transform for \(f\),
+\[
+ 0=\sum_\chi \Bigl(\sum_{v\in V}\chi(v)\Bigr)
+                 \rho(\chi)|\widehat f(\chi)|^2 .
+\]
+The symmetry of \(V\) makes its character sums real.
+The principal term is \(|V||E|^2\). All characters
+trivial on \(H\) have nonnegative terms. For each
+fixed character \(t\) of \(H\), the \(q\) extensions
+are the twists by the characters of the middle
+quotient. Their squared \(f\)-coefficients sum to
+\(q|E|\) by Parseval on that quotient, since there is
+one selected point per label. Bounding the negative
+terms by their maximum over each extension family
+proves the formula. When \(V=H\setminus\{0\}\) the
+nontrivial character sums are all \(-1\).
+
+Two variations can be used without estimating the
+largest exceptional coefficient. If \(L\mid q\),
+select one bad label per occupied class modulo \(L\)
+and one missing target above it. For each coset
+\(\mathcal C\) of the character subgroup of order
+\(L\), the squared \(f\)-coefficients sum to
+\(L|\pi_L(E)|\) by the same twisted Parseval argument.
+Consequently
+\[
+ |\pi_L(E)|\le \frac{L}{|V|}
+       \sum_{\mathcal C:\,\chi|_H\ne1\text{ on }\mathcal C}
+                          \max_{\chi\in\mathcal C}c(\chi).
+\]
+Also an exceptional list \(J\) of frequencies costs
+at most \(|E|^2\sum_{\chi\in J}c(\chi)\), because
+\(|\widehat f|\le |E|\). If this sum of coefficients
+is less than \(|V|\), subtract it from the principal
+coefficient before applying the same bound to the
+other frequencies. Both arguments allow convex
+combinations of the difference laws
+\(\nu_i*\widetilde\nu_i\). Compatibility is then
+required within each law separately.
+
+If the auxiliary support is injective modulo \(q\),
+the same twisted Parseval applied to \(\nu\) gives
+\(\sum_{\chi:\chi|_H=t}\rho(\chi)=q\sum_b\nu(b)^2\)
+for each \(t\). Hence the maximum is at least the
+reciprocal of the auxiliary support size. An
+auxiliary partial transversal can certify defects
+by the doubled-difference test even when it is too
+sparse for the maximum-coefficient bound.
+
+With the \(209\)-site union allowance one can choose
+104 sites uniformly out of the \(n\ge104\) sites
+of an unprotected ordinary layer and use independent
+fair bits on the chosen sites. If the phases are
+\(\theta_j=aw_j/Q\), Jensen's inequality bounds the
+squared Fourier amplitude by the mean over the
+chosen sets of \(\prod_j \cos^2(\pi\theta_j)\).
+Maclaurin's inequality bounds this mean by
+\[
+ \left(1-\frac1n\sum_j\sin^2(\pi\theta_j)\right)^{104}
+              \le \exp\left(-\frac{104}{n}
+                                \sum_j\sin^2(\pi\theta_j)\right).
+\]
+The bounds multiply across independently chosen
+layers. The available factorial phases at the last
+conductors still need a pointwise estimate, or a
+bound on the weighted exceptions.
+
+The condition \(T-T\ne H\) is a weaker palette target
+than a single omitted class. It follows, for example,
+whenever \(|T|(|T|-1)+1<M\). This condition need only
+be verified in the final group of order \(p^2\), or
+in the order-\(p\) quotient if the palette is periodic.
+
+In the truncated depth-sixteen calibration, keep
+only \(158\,538\) records from each of the same two
+streams. Their palette has 204 holes distributed
+across 145 first-fine classes. The two retained mixed
+shifts \(2\,725\,474\,746\) and \(2\,930\,358\,744\)
+have the same middle label modulo \(p^2\); their
+difference divided by \(p^2\) is \(3102\).
+The integer replay checks \(T\cap(T+3102)=\varnothing\).
+With one fewer record in each stream the translated
+intersection contains \(36\,583\). The repair uses
+the same disjoint physical reservoirs and is at the
+same truncated precision \(p^{17}\) as before.
+
+The full-precision adaptive switch illustrates the
+difference between the two tests. The equal-weight
+law on its two masks has squared Fourier amplitude
+\(\cos^2(\pi a\delta/p^2)\) at a primitive numerator
+\(a\), where \(p^{19}\delta\) is the signed
+difference and \(\delta\) is a unit. Its maximum
+is \(\cos^2(\pi/p^2)\). The direct difference test
+can repair a palette missing one projected fine
+class even though this two-mask law has large
+individual Fourier coefficients. The exact
+[switch certificate](ERDOS_404_DEPTH16_FIRST_BOUNDARY.md#an-adaptive-switch-at-the-two-digit-cutoff)
+uses sites compatible with its stated core layout.
+
+The [global surrogate](ERDOS_404_GLOBAL_RECURRENCE_OBSTRUCTION.md#earlier-sites-and-sparse-exact-recurrence-errors)
+also limits what can be deduced about this spectrum
+from a truncated recurrence. At its blocked boundaries
+\(N=p^r\) let \(Q_0=p^{J(N-1)+r}\). Its construction
+gives positive scaled representatives before \(N-2p\)
+whose total is at most \(Q_0/(p-1)+o(Q_0)\), including
+any old sites. For a law confined to those sites the
+corresponding primitive character has all mask phases
+on an arc of length at most \(2\pi/(p-1)+o(1)\).
+The real part after rotating to the midpoint is at
+least \(\cos(\pi/(p-1)+o(1))\).
+This gives a squared-amplitude lower bound near one
+for every such auxiliary law in the surrogate. In
+the current epoch the retained unit precision is
+\(r\) digits, while only \(O_p(r^2)\) recurrence
+edges fail. The estimate for the actual factorial
+coefficients needs information beyond those two controls.
+
+### The size of an edge set needed for a cycle argument
+
+**Proposition (Sparse auxiliary directions allow defects in every projected class).**
+Consider only missing-target edge constraints whose
+nonzero middle directions belong to a set \(D\) in
+\(\mathbb Z/q\mathbb Z\). Assume there is no contradictory
+constraint at middle direction zero. If \(L\mid q\) and
+\[
+                     q/L> 2|D|(L-1),
+\]
+then those edge constraints alone allow an assignment
+of missing-target lifts in every class modulo \(L\).
+Indeed choose one label in each class in turn. The
+previous choices rule out at most \(2|D|(L-1)\) points
+in the new class. The selected labels have no edges
+between them, so arbitrary fine lifts satisfy every
+constraint. This argument concerns the edge equations.
+The actual defects of a factorial sumset still need
+not realize these assignments.
+
+At \(p=257\) with the wide scalar-buffer schedule,
+\(\log_2 q=(\log_2 p)W/256+O_p(r)\) by Legendre's
+formula. If the directions tested are induced by
+signed differences using at most \(m\le W/384\)
+physical sites, then
+\[
+ |D|\le\sum_{i\le m}2^i\binom Wi
+        \le(m+1)(6\cdot384)^{W/384}
+        <(m+1)2^{W/32}.
+\]
+Here \(2^i\binom Wi\le(6W/i)^i\), increasing in this
+range. Since \(\log_2 257>8\), the gap in the exponents
+implies the greedy criterion for every projection of
+order \(p^{O(r)}\). Thus the entire system of cycles
+on these directions permits defects in every projected
+class, in the absence of a contradictory zero
+direction or additional constraints.
+
+For the adjacent recurrence, with full precision
+\(F=J(W-1)+r\) and \(v_p(N)=r+s\), the exact relation
+\(dw_d+w_{d-1}=Nw_d\) has valuation \(F+s-J(d)\).
+Its two-digit middle displacement vanishes when
+\(J(d)\le s+2\), and its fine displacement is nonzero
+only for \(J(d)=s+1,s+2\). For a periodic palette
+tested in the first fine digit, only \(J(d)=s+2\)
+contributes. At an exact jump these are all within
+the last \(3p\) sites. A full previous terminal cover
+must have unbounded width even at these boundaries.
+For fixed \(L\) and large \(r\), the support on the
+last \(L\) sites agrees modulo \(p^{r-2}\) with
+its integer specialization at zero, whose height
+is less than \(3(L-1)!\). Hence reserving an entire
+previous terminal window takes these adjacent edges
+for all sufficiently large exact jumps. At
+\(s\ge J(W-1)\), every exact zero-specialization
+relation vanishes through full precision at the
+boundary. Modular relations with nonzero specialized
+constants are needed to use cycles there.
+
+## A shorter buffer with an exponential allowance
+
+**Proposition (Exponential defect allowance from a shorter scalar buffer).**
+Fix \(p=257\) and choose \(\kappa=1/2\) or \(9/10\).
+In the scalar-buffer hypotheses replace
+\(\lfloor j/2\rfloor\) in the width envelope for
+\(j\ge16\) by \(\lfloor\kappa j\rfloor\). For all
+sufficiently large \(r\), uniformly at every positive
+\(p^r\)-divisible boundary, there is an admissible
+safe cut within \(W\le p^{\lfloor\kappa r\rfloor}\).
+At a projected order \(Pp^c\) the buffer reaches
+at least \(Pp^{c-\gamma s-O_p(\log(s+2))}\) distinct
+compatible carries per target, with
+\[
+   P=p^{k'}=r^{\Theta(1)},\qquad
+   c=\frac{199}{399}\kappa r-O_p(r^{49/50}),\qquad
+   \gamma<1/10\,000.
+\]
+The available low and middle anchors are as in the
+scalar-buffer theorem. With one earlier all-divisible
+depth-\((r-2)\) terminal cover, any bound of
+\(Pp^{\beta r}\) bad labels modulo \(K\), for a
+constant \(\beta<(199/399)\kappa\), suffices for
+the two-digit lift.
+
+Set \(a=\lfloor\kappa r\rfloor\), \(\alpha=399/200\),
+and replace the earlier nominal buffer length by
+\[
+       B_0=p\left\lfloor\frac{(p-1)a}{p\alpha}\right\rfloor.
+\]
+Keep \(s\) as the least exponent with \(p^s>B_0\),
+and use the same search \(B\in[B_0-2L,B_0-L]\) on
+the \(p\)-grid, with \(L=p\lceil r^{49/50}/p\rceil\).
+The safe-cut count requires only that the total
+reservation fraction is below \(1/100\),
+\(\sum_{j\le h_0}U_j=o(L)\), and \(B+\ell_0\)
+lies at least \(L-\ell_0\) below \(p^s\).
+These all hold in either width envelope, with the
+same \(h_0=\lfloor(21/20)\log_p r\rfloor\) and
+the same logarithmic gap \(\ell_0\) between cuts.
+In fact \((21/20)(9/10)=189/200<49/50\).
+Depths above \(h_0\) exclude an \(o(1)\) fraction
+of the start grid by the previous estimate. The
+valuation gains are still independent of the start
+on this grid because \(B+\ell_0<p^s\).
+
+Write \(D=J(B)\) and \(k'=J(B+\ell_0)-J(B)>s\).
+Then \(D=a/\alpha-\Theta_p(L)\) by the floor
+counts. Compare sums now at
+\(t=\lfloor\alpha D\rfloor\le a\).
+At any first-differing layer of valuation \(e_j\)
+this still gives \(t-e_j>s\), and the root-grid
+probability is \(p^{s-t+e_j}\). Each of the early
+first-difference terms has the same \(s\)-digit
+scalar-prefix requirement as before. The bound
+for their sum and the late terms is still
+\(O_p(p^{-t+\gamma s+O_p(\log(s+2))})\), where
+\(\gamma\) is the same prefix charge with the
+chosen width envelope.
+
+For the larger envelope, use
+\(\max(pj,p^{\lfloor9j/10\rfloor})\le
+pj+p^{\lfloor9j/10\rfloor}\) in that charge.
+The exponential part of the sum is bounded using
+\[
+ \sum_{j\ge16}p^{\lfloor9j/10\rfloor-j}
+                  =\frac{5}{p^2}+\frac{10}{p^2(p-1)} .
+\]
+Together with the linear part bounded earlier,
+this gives \(\gamma<1/10\,000\), and
+\(1/(p-1)+2\gamma<1/200\). The smaller envelope
+keeps its stronger bound on \(\gamma\).
+The number of free scalar digits is
+\(D-G(B)+l\ge(2-1/(p-1)-2\gamma)D>\alpha D\).
+Thus the diagonal remains negligible despite the
+larger comparison precision. The previous
+Markov and safe-cut intersection argument gives
+a single placement with the required collision bound.
+
+Comparing through \(p^t\) then yields at least
+\(p^{t-D-\gamma s-O_p(\log(s+2))}\) distinct carries
+by the common-class argument. Here
+\(c=t-D-k'=(199/399)a-O_p(L)\).
+All estimates use \(p^r\mid N\), including at
+higher exact valuations. In the shortened fine
+group, \(p^{k'+c}\mid K\) since \(k'+c<r-2\)
+for large \(r\). The earlier depth-\((r-2)\) cover
+still fits after the safe cuts, because
+\(\lfloor\kappa r\rfloor-\lfloor\kappa(r-2)\rfloor\ge1\).
+The number of bad labels therefore can grow
+exponentially in \(r\) while remaining smaller
+than the number of carried choices.
+
+For a single omitted fine shift, the spectral
+criterion now suffices with
+\(\max_{\chi|_H\ne1}\rho(\chi)\le p^{\beta r}/q\).
+The corresponding energy goal for the 104-site
+law is \((257/104)(\log q-\beta r\log p)\).
+This still requires an estimate on the actual
+weights at growing precision.
+
+### Depth-sixteen high-conductor calibration
+
+**Proposition (Certified finite Fourier comparisons at the depth-sixteen conductor).**
+Use \(p=257\), window \(W=1542\) and full conductor
+\(p^{21}\) in units of \((N-W)!\). For the fair
+binary law on the 88 terminal pre-cancellation sites,
+there is a primitive frequency with energy less than
+8 and squared Fourier amplitude greater than
+\(0.0000724554714875\), at every \(p^{16}\)-divisible
+boundary. Its \(p^5\) primitive aliases together
+have mass greater than \(81\,000\,000\).
+
+At the zero specialization use effective conductor
+\(p^{16}\) and numerator
+\[
+                101740567466335849907307987949439837537.
+\]
+All 88 weights have valuation five in the full
+normalization. In the last layer, the local ratios
+modulo \(p^{16}\) are independent of \(N/p^{16}\).
+The effective frequency at another boundary differs
+by the inverse change of the common embedding unit.
+It gives the same phases. The full conductor has
+exactly \(p^5\) lifts of this effective frequency,
+all primitive. This tests the fair law on the
+physical sites; the guarded terminal catalogue is
+a different mask law.
+
+On the earliest layer let the 248 nonanchor sites
+be available. At the zero specialization, the
+[interval verifier](verify_erdos404_prime257_depth16_high_conductor.py)
+compares the fair law on the first 104 available
+sites with the law that first selects 104 out of 248
+uniformly and then uses fair bits. Both have alias
+multiplicity one. On the full primitive row
+\(a=1+d p^{20}\), \(0\le d<p\), their certified
+maximum squared amplitudes are bounded as follows.
+
+| Auxiliary law | Upper bound on maximum in this row |
+|---|---:|
+| Fixed first 104 sites | \(4.20681081905\cdot10^{-43}\) |
+| Uniform 104-site allocation | \(1.90797849476\cdot10^{-51}\) |
+
+The adaptive law has strictly lower amplitude at
+132 row frequencies and strictly higher amplitude
+at 125. These are bounds on the displayed row.
+The maximum over all primitive frequencies of
+either earliest-layer law remains unestimated.
+
+The replay evaluates the complex phases using
+320-bit scaled integers. A Machin interval encloses
+\(\pi\); quadrant reduction keeps the Taylor
+arguments below one in absolute value. The
+alternating remainder and the fixed-point recurrence
+bound each phase coordinate. A fair bit contributes
+\((1+\chi(w_j))/2\). For the adaptive law the
+average product over size-\(k\) subsets of the first
+\(j\) factors obeys the exact recurrence
+\[
+ A_{j,k}=\frac{j-k}{j}A_{j-1,k}
+              +\frac{k}{j}\frac{1+\chi(w_j)}2 A_{j-1,k-1}.
+\]
+The verifier propagates a coordinate error bound
+for these rounded updates before squaring.
+
+~~~sh
+python3 research/factorial/verify_erdos404_prime257_depth16_high_conductor.py --calibrate
+~~~

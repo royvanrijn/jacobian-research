@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Replay a one-hole palette and doubled-difference repair at prime 257."""
+"""Replay nearly complete palettes and difference repairs at prime 257."""
 
 import argparse
 from collections import defaultdict
@@ -38,9 +38,9 @@ def buckets(ranks):
     return by_middle
 
 
-def palette_holes(early, middle):
-    left = buckets(read_ranks(early, PREFIX_LENGTH))
-    right = buckets(read_ranks(middle, PREFIX_LENGTH))
+def palette_holes(early, middle, prefix_length):
+    left = buckets(read_ranks(early, prefix_length))
+    right = buckets(read_ranks(middle, prefix_length))
     support = bytearray(MIDDLE)
     for label, top in left.items():
         carry = int(label != 0)
@@ -71,7 +71,7 @@ def main():
     parser.add_argument("middle_stream", type=Path)
     parser.add_argument("mixed_shifts", type=Path)
     args = parser.parse_args()
-    holes = palette_holes(args.early_tile_zero, args.middle_stream)
+    holes = palette_holes(args.early_tile_zero, args.middle_stream, PREFIX_LENGTH)
     if holes != [10803]:
         raise ValueError(f"unexpected palette holes: {holes}")
     print(f"Two {PREFIX_LENGTH:,}-record prefixes leave one palette hole: {holes[0]}")
@@ -79,6 +79,21 @@ def main():
     values = set(read_ranks(args.mixed_shifts))
     if len(values) != 387:
         raise ValueError(f"expected 387 mixed shifts, found {len(values)}")
+    residues = {value % PACKED_RADIX for value in values}
+    repair = 2_725_474_746, 2_930_358_744
+    if not set(repair) <= residues or (repair[1] - repair[0]) % MIDDLE:
+        raise ValueError("the mixed catalogue lacks the legal 204-hole repair pair")
+    shift = (repair[1] - repair[0]) // MIDDLE
+    finer_holes = set(palette_holes(args.early_tile_zero, args.middle_stream, 158_538))
+    if len(finer_holes) != 204 or len({hole % P for hole in finer_holes}) != 145:
+        raise ValueError("unexpected short-prefix palette hole profile")
+    if finer_holes & {(hole + shift) % MIDDLE for hole in finer_holes}:
+        raise ValueError("the repair leaves a common hole")
+    previous_holes = set(palette_holes(args.early_tile_zero, args.middle_stream, 158_537))
+    if 36_583 not in previous_holes & {(hole + shift) % MIDDLE for hole in previous_holes}:
+        raise ValueError("the shorter-prefix negative control did not reproduce")
+    print(f"Two 158,538-record prefixes leave 204 holes, all repaired by shift {shift}")
+
     expected = [(386, 183, 257, 257, True), (387, 386, 59191, 43277, True),
                 (387, 387, 148731, 648, False), (387, 387, 149379, 4, False),
                 (387, 387, 149383, 0, False), (387, 387, 149383, 0, False),
