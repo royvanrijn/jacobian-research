@@ -324,6 +324,284 @@ and its exact translation eigenspace from the repository. The primary
 source for the Gaussian dimension reduction and translation variation
 identities is [Heilman–Tarter](https://arxiv.org/abs/2011.05583).
 
+### Coupling all three edge perimeters
+
+Write $P=P_\gamma(T)=3/(2\sqrt{2\pi})$, and put $s=S'_r(A)$.
+For every actual balanced maximizer,
+\[
+ \operatorname{tr}J\ge \frac{2P^2}{rs},\qquad
+ \sqrt{\det_E J}\ge \frac{\eta P^2}{rs},
+ \qquad
+ \eta=\frac{(b+4\sqrt{b^2/4+3/b^2})^2}{50}>\frac{39}{40},
+ \qquad b=(18-2\sqrt{33})^{1/4}.                              \tag{IB9}
+\]
+The trace bound counts all interfaces since $|d_e|^2=2$.
+The determinant bound also uses the three individual
+Gaussian isoperimetric inequalities.
+
+In fact for every positive definite matrix $N$ on $E$,
+\[
+ \operatorname{tr}(NJ)
+ \ge \frac{(\sum_e \ell_e\sqrt{d_e^{\mathsf T}Nd_e})^2}{rs}.
+\]
+This follows from Cauchy--Schwarz on the union of the
+interfaces, because $\sum_e\int_{\Sigma_e}a_e\,d\nu_e=rs$.
+For $N=I_E$, use the Gaussian multi-bubble bound
+$\sum_e\ell_e\ge P$. For the determinant, minimize over
+$\det_E N=1$ and use $\inf_N\operatorname{tr}(NJ)=2\sqrt{\det_E J}$.
+In this minimization the normalized lengths $\ell_e/P$ are
+nonnegative, their sum is at least one, and their pairwise sums
+are at least $3/5$. Indeed, $\Phi(11/25)>2/3$ by
+$\phi(0)>199/500$ and the integral of $1-x^2/2$ on $[0,11/25]$.
+This gives $p_*/P=(2/3)\exp(-\Phi^{-1}(1/3)^2/2)>3/5$.
+
+The minimum of the linear length cost occurs at a permutation
+of $(0,3/5,3/5)$ or $(1/5,2/5,2/5)$. With one zero length,
+the other two must both be at least $3/5$. With all lengths
+positive, a vertex needs three independent active constraints
+and the three pairwise equations alone violate the total bound.
+Thus the total and two pairwise bounds are active.
+Choose the cyclic orientations of $d_e$. The three vectors
+$z_e=N^{1/2}d_e$ sum to zero and the magnitude of the area
+determinant of any two is $\sqrt{3}$. The first vertex has
+weighted cost at least $(6/5)3^{1/4}$, by AM--GM.
+For the second, put $b'=|z_1|$ on the edge of weight $1/5$.
+The transverse components of $z_2,z_3$ relative to $z_1$
+have magnitude $\sqrt{3}/b'$, and their longitudinal
+components sum to $-b'$. Convexity of the Euclidean norm
+therefore bounds the weighted cost below by
+$(b'+4\sqrt{(b')^2/4+3/(b')^2})/5$.
+Its minimum occurs at $b'=b$. The derivative equation,
+after squaring, gives $(b')^4=18\pm2\sqrt{33}$, and the
+unsquared equation requires $(b')^4<12$. The cost diverges
+at either endpoint. At $b'=b$ it is less than the first
+vertex bound, as is already seen by evaluating at $b'=\sqrt2$.
+For the rational comparison in (IB9), squaring gives
+$15973/10000<b<15975/10000$ and
+$b^2/4+3/b^2>(13466/10000)^2$ from those bounds.
+Thus $\eta>(15973+4\cdot13466)^2/(50\cdot10000^2)>39/40$.
+The perimeter comparison here is the balanced planar
+case of the [Gaussian multi-bubble theorem](https://arxiv.org/html/1805.10961v3).
+
+### A determinant cut with the derivative tail
+
+Put $X=C^{\mathsf T}C\succ0$, $D=\sum_i B_i^2$,
+$H_r=rX+(1-r)M_A$, and $H_0=X+r(1-r)D$.
+From (IB7) and the translation formula for $L$,
+$J^{-1}\succ r^2I_E+r(1-r)C^{-\mathsf T}M_AC^{-1}$.
+Equivalently, $J\prec r^{-1} C H_r^{-1} C^{\mathsf T}$.
+By (IB9) and the determinant of this positive order,
+\[
+ \det H_r < \left(\frac{s}{\eta P^2}\right)^2\det X .
+                                                               \tag{IB10}
+\]
+For a right contact, this implies the finite polynomial head cut
+\[
+ \det X+v\operatorname{tr}(\operatorname{adj}(X)D)+v^2\det D
+ < \left(\frac{S'_r(T)}{\eta P^2}\right)^2\det X,\qquad v=r(1-r).
+                                                               \tag{IB11}
+\]
+The two coefficients of positive degree in $v$ are nonnegative.
+On a band $[l,u]\subset[1/2,1)$, testing (IB11) with $r=u$
+as a fixed coefficient gives a valid necessary condition
+throughout the band, since $v$ decreases and $S'_r(T)$ increases.
+The trace bound in (IB9) also gives the head cut
+\[
+ (2-\kappa)\det X
+   >(\kappa-1)v\operatorname{tr}(\operatorname{adj}(X)D)
+     +\kappa v^2\det D,\qquad \kappa=2P^2/S'_r(T).
+                                                               \tag{IB12}
+\]
+Indeed, $\operatorname{tr}(XH_0^{-1})\ge
+\operatorname{tr}(XH_r^{-1})>2P^2/s$.
+The leftmost trace is $(2\det X+v\operatorname{tr}(\operatorname{adj}(X)D))/\det H_0$.
+
+To keep the derivative tail, let $h=\operatorname{tr}(X+rD)=W_1+2rW_2$.
+The matrix $M_A-X-rD$ is positive semidefinite with trace $s-h$,
+so in two dimensions
+\[
+ \det H_0+(1-r)(s-h)\lambda_{\min}(H_0)
+ < \left(\frac{s}{\eta P^2}\right)^2\det X .                   \tag{IB13}
+\]
+This uses the determinant expansion and
+$\operatorname{adj}(H_0)\succeq\lambda_{\min}(H_0) I_2$.
+At a right contact, the equality of stability and the derivative
+bound give
+\[
+ h+\frac3r\max\{0,S_r(T)-1/3-rW_1-r^2W_2\}
+     \le s\le S'_r(T).
+\]
+The lower endpoint follows by multiplying each tail weight in
+stability by its degree, which is at least three. The interval
+can be tightened by other contact or anchor inequalities.
+For any certified two endpoints, subtract the right side of
+(IB13) from its left side. The resulting function is concave
+in $s$. If it is nonnegative at both endpoints, (IB13)
+fails throughout the interval.
+
+### Rotation and translation in the same Mehler block
+
+Use the notation of (IB8), and let \(J_{\mathrm{rot}}\) be the planar
+quarter-turn, distinct from the label-flux matrix \(J=FF^*\). Set
+\[
+ c_A=\sum_i B_i J_{\mathrm{rot}}m_i,\qquad
+ R_A=\sum_{n\ge1}r^n\Omega_n,\qquad
+ \Omega_n=\sum_i\|(J_{\mathrm{rot}}x)\cdot\nabla\Pi_n f_i\|_2^2 .
+\]
+An actual balanced planar maximizer satisfies the strict block inequality
+\[
+ \boxed{
+ \begin{pmatrix}
+ M_A-C^{\mathsf T}C-r\sum_i B_i^2 & r c_A\\
+ r c_A^{\mathsf T} & R_A-rW_1(A)
+ \end{pmatrix}\succ0 .}                                                \tag{IB14}
+\]
+In particular the lower bound in (IB8) can include the positive
+rank-one term \(r^2c_Ac_A^{\mathsf T}/(R_A-rW_1(A))\). It may be
+kept together with the upper bounds on \(M_A\) from (IB7)–(IB8).
+The same argument applies under the hypotheses on ordinary stable
+stationary planar partitions above.
+
+Write \(X(x)=J_{\mathrm{rot}}x\) and \(s_{\rm rot}=X\cdot N\). For any
+speed \(s\), let \(m_{s,i}\) be its signed Gaussian surface flux out of
+label \(i\), with the conventions of (IB8). Differentiating a rotation
+of the partition gives \(m_{s_{\rm rot},i}=-X\cdot\nabla f_i\) in the
+Gaussian distribution convention. The OU operator commutes with
+rotations. Therefore on the regular interface \(e=(i,j)\),
+\[
+ (K s_{\rm rot})_e=-X\cdot\nabla(T_r f_i-T_r f_j)
+                  = a_e s_{{\rm rot},e}.
+\]
+The interface prices are constant along each interface and remain
+unchanged when the entire partition is rotated. Polynomial interface
+length growth, the Gaussian decay of the joint kernel, and the bound on
+\(a_e\) justify the use of this at-most-linear speed in \(\mathcal H\)
+and in the kernel form. Thus \(\mathcal K s_{\rm rot}=s_{\rm rot}\) and
+\(\langle s_{\rm rot},\mathcal K s_{\rm rot}\rangle_a=R_A\), the latter
+by the Mehler expansion of the signed flux. The translation speed
+\(s_v=v\cdot N\) has \(\mathcal K s_v=r^{-1}s_v\) by (G2).
+The speeds are orthogonal since the eigenvalues differ.
+
+The constant and linear Hermite moments of the two fluxes follow from
+Gaussian divergence:
+\[
+ \begin{array}{c|cc}
+     & \displaystyle\int dm_{s,i} &
+       \displaystyle\int x\,dm_{s,i}\\ \hline
+ s_v & (Cv)_i & -B_i v\\
+ s_{\rm rot} & 0 & J_{\mathrm{rot}}m_i .
+ \end{array}
+\]
+Indeed \(X\) has Gaussian divergence zero, and differentiating the
+coordinate test function \(x_j\) along \(X\) gives \((J_{\mathrm{rot}}x)_j\).
+In particular \(s_{\rm rot}\ne0\) since the centroid map has full rank.
+By the translation identity of (IB8), the kernel form on
+\(s_v+t s_{\rm rot}\) is \(v^{\mathsf T} M_Av+t^2 R_A\).
+Subtract its constant and linear Mehler contributions, as given by
+the table. The remaining quadratic form is exactly (IB14).
+It is nonnegative because it is a sum of the higher squared Hermite
+moments with positive weights. If it vanishes, each signed flux of
+\(s_v+t s_{\rm rot}\) has no moments of degree at least two. Subtracting
+its affine Hermite density times Gaussian measure leaves a finite
+signed measure with all Hermite moments zero and Gaussian tails.
+The same uniqueness argument as in (IB1) makes that measure zero.
+The original flux is supported on the interfaces and singular to
+Gaussian measure, so it too is zero. Its kernel form then vanishes.
+The translation and rotation norms are positive on their respective
+nonzero speeds and the eigenspaces are orthogonal. Hence \(v=0=t\),
+which proves strictness.
+
+#### Upper bounds for the rotational remainder
+
+The first two angular energies are
+\[
+ \Omega_1=W_1(A),\qquad
+ \Omega_2=\tfrac12\sum_i\|[J_{\mathrm{rot}},B_i]\|_{\rm F}^2 .
+\]
+The second formula follows by differentiating
+\(\Pi_2 f_i(x)=(x^{\mathsf T} B_i x-\operatorname{tr} B_i)/2\);
+the centered quadratic associated to a symmetric matrix \(B\) has
+squared norm \(\|B\|_{\rm F}^2/2\).
+A polynomial of total degree at most \(n\), restricted to each
+circle, has no angular Fourier frequency with absolute value greater
+than \(n\). Angular Parseval and radial integration give
+\(\Omega_n\le n^2W_n(A)\).
+
+At a right contact put
+\[
+ \begin{split}
+ M&=\tfrac23-W_1-W_2,\\
+ U&=S_r(T)-\tfrac13-rW_1-r^2W_2,\\
+ V&=rS'_r(T)-rW_1-2r^2W_2 .
+ \end{split}
+\]
+Here \(M,U\) are the exact tail mass and value and \(V\) is an upper
+bound for the tail slope, all from degree three onward. In
+particular the rotational remainder is bounded above by
+\[
+ \overline R_1=r^2\Omega_2+K_r M,\qquad K_r=\max_{n\ge3}n^2r^n.
+\]
+The maximum is attained at \(3\) or an integer adjacent to
+\(-2/\log r\), as follows by differentiating \(x^2r^x\).
+More generally, any constants \(\lambda,\eta,\nu\) with \(\nu\ge0\)
+and \(\lambda r^{-n}+\eta+\nu n\ge n^2\) for \(n\ge3\) give the bound
+\(r^2\Omega_2+\lambda M+\eta U+\nu V\).
+If \(s\) is a valid upper anchor, a term \(\zeta(s/r)^n\), with
+\(\zeta\ge0\), can be added to this majorant and contributes at most
+\(\zeta(S_s(T)-1/3-sW_1-s^2W_2)\) to the bound.
+
+A second bound uses smoothing and avoids large maximum multipliers
+near \(r=1\). Put \(u_i=T_{\sqrt r}f_i\), and for \(x\ne0\) let
+\(\tau(x)=J_{\mathrm{rot}}x/|x|\) and
+\(q(x)=((1-r)/r)\sum_i|\partial_{\tau(x)}u_i(x)|^2\).
+For a conditional standard Gaussian \(Z\), differentiation gives
+\[
+ \sqrt{(1-r)/r}\,\partial_{\tau}u_i(x)
+   =\mathbb E[(\tau\cdot Z)f_i(\sqrt r\,x+\sqrt{1-r}Z)].
+\]
+These three moment numbers sum to zero. The sum of the positive
+numbers is at most \(\mathbb E[(Z_1)_+]=\phi(0)\), and the sum of the
+absolute values of the negative numbers has the same bound. Their
+sum of squares is therefore at most \(2\phi(0)^2=1/\pi\).
+Also \(q(x)\le 1-\sum_i u_i(x)^2\) by applying Cauchy–Schwarz
+to the centered label indicators. Its total integral is at most
+\(((1-r)/r)\sum_i\|\nabla u_i\|_2^2=(1-r)S'_r(A)\).
+The latter is at most \(1-S_r(A)\), term by term in the Hermite
+expansion. At a right contact take
+\(\nu_*=\min(1/\pi,(1-r)S'_r(T))\), so that
+\(0\le q\le 1/\pi\) and \(\int q\,d\gamma_2\le\nu_*\).
+
+Since \(|X_{\gamma}|^2/2\) for \(X_{\gamma}\sim\gamma_2\) has the
+unit exponential law, the largest \(\int |x|^2q\,d\gamma_2\) with
+these constraints fills the upper tail with density \(1/\pi\).
+To verify this directly, subtract \(2\log(1/(\pi\nu_*))\) from
+\(|x|^2\) and compare the integrands inside and outside that upper
+tail, then use the mass upper bound. Thus
+\[
+ R_A=\frac r{1-r}\int |x|^2q(x)\,d\gamma_2(x)
+ \le \frac{2r}{1-r}\nu_*[1+\log(1/(\pi\nu_*))].
+\]
+Subtract \(rW_1\) for a second upper bound \(\overline R_2\) on the
+rotational remainder. The function in square brackets times
+\(\nu_*\) is understood by continuity at zero.
+
+If \(\overline R\) is any of these upper bounds, the trace and Schur
+complement in (IB14) imply the strictly necessary right-contact cut
+\[
+                  r^3|c_A|^2 < V\,\overline R .                      \tag{IB15}
+\]
+All of \(c_A,\Omega_2,W_1,W_2\) are affine in the shared quadratic
+Hermite-head lift. A simple uniform rotated second-order cone for
+\(r\in[l,u]\subset(0,1)\) uses \(l^3|c_A|^2\) on the left,
+\(\overline V=uS'_u(T)-lW_1-2l^2W_2\) and
+\(\overline R=u^2\Omega_2+K_u M\) on the right, with both upper
+budgets nonnegative. The enclosure directions use nonnegativity
+of the Hermite weights, angular energies and tail mass. This is a
+condition on actual maximizers or verified stable stationary
+partitions with the requisite contact slope. It does not impose
+an angular eigenvalue estimate for arbitrary competitors.
+
+
 ### Scope of the Schur improvement
 
 The bound (IB7) is sharp as an estimate for the stated abstract
@@ -344,6 +622,15 @@ projected contraction of those boxes or coupling with the
 spatial conic model. Equations (IB7) and (IB8) are necessary
 conditions on actual maximizers, with no new directed exclusion
 inferred from this experiment.
+
+A separate floating-point check at \(r=0.749\) evaluated (IB11)–(IB15)
+on 1,328 centroid-coupled LP heads from the lower-gap frontier.
+The determinant and trace cuts did not reject any head that passed
+the isotropic and spectator tests. The scalar rotation test failed
+at two additional heads, both of which already failed the exact
+contact slope budget. The new block can be used jointly with (IB7)
+without reducing it to this scalar test. These are point-head
+observations.
 
 ## The same bounds for ordinary stable stationary partitions
 

@@ -365,6 +365,8 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Polynomial interface length growth for stationary planar scores | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_INTERFACE_BOUNDS.md) |
 | Global volume-flux and perimeter bounds at three-cell maximizers | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_INTERFACE_BOUNDS.md) |
 | Schur complementation couples centroid and covariance energies at stationary contacts | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_INTERFACE_BOUNDS.md) |
+| Joint Gaussian perimeter bounds impose determinant constraints on actual contacts | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_INTERFACE_BOUNDS.md) |
+| One Mehler block couples global translations and rotation at actual maximizers | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_INTERFACE_BOUNDS.md) |
 | Translation index and extrinsic block for planar stationary stability | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_INTERFACE_BOUNDS.md) |
 | Gaussian pressure contribution to the perimeter bound | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_INTERFACE_BOUNDS.md) |
 | Convex Gaussian covariance gives an explicit first-moment interface gap | Internal result | proved | [Source](../plurality-stability/SIMPLEX_INTERFACE_SYMMETRY.md) |
@@ -624,6 +626,8 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Shared centroid and projected second moments close full-band contact subtrees | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | The monotone simplex contact floor closes 179 complete lower broad-band representatives | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | An original-root right-contact replay covers the lower part of the intermediate gap | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
+| Directed lower-gap refinements eliminate whole parents on three subintervals | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
+| Directed Schur-flux cones close additional original representatives across the lower gap | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Exact rational PSD directions provide a directed coarse-child point ray | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | A shared lifted head enforces common low-degree energies and retains box-mixture slack | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | A directed normal-strip price bound on the signed-regret scale | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
@@ -1176,6 +1180,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Local and explicit mass-box comparisons for the exact aligned radial objective through 17/20 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXACT_ALIGNED_HESSIAN.md) |
 | Purity exclusions for the exact aligned radial objective through 17/20 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXACT_ALIGNED_HESSIAN.md) |
 | Unrestricted balanced three-cell Gaussian simplex comparison through 1731/2500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGHER_ORDER_CONDITIONAL_SHIFT.md) |
+| Unrestricted balanced three-cell Gaussian simplex comparison through 4329/6250 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGHER_ORDER_CONDITIONAL_SHIFT.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 

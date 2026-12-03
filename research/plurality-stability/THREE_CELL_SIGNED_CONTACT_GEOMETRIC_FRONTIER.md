@@ -2687,3 +2687,89 @@ experimental rows are not needed for the retained proof.
 
 [Lower-gap verifier](check_three_cell_signed_contact_lower_gap_frontier.py)
 · [Full-root receipt and overlays](three_cell_signed_contact_lower_gap_frontier_verification.json.xz)
+
+
+### Directed subinterval refinements of the lower-gap cover
+
+The lower-gap full-root receipt leaves 1,343 original representatives.
+For each subinterval below, recompute the monotone endpoint contact
+floor and the spectral support rows. Then check each recorded overlay
+on one full open parent from the pinned base receipt.
+
+| Correlation band | Closed parents | Open parents | Joint LP terminals | Inherited terminals |
+| --- | ---: | ---: | ---: | ---: |
+| \([1731/2500,7/10]\) | 744 | 599 | 859 | 1,048 |
+| \([1731/2500,71/100]\) | 621 | 722 | 840 | 874 |
+| \([71/100,73/100]\) | 247 | 1,096 | 71 | 176 |
+
+Counts are relative to the same 1,343-parent base. Each overlay has
+its own correlation scope. The same search on \([73/100,749/1000]\)
+tested all parents directly and 96 selected adaptive roots without a
+complete new parent proof.
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_signed_contact_lower_gap_refinement.py --verify --workers 4
+
+[Subinterval verifier](check_three_cell_signed_contact_lower_gap_refinement.py)
+· [Subinterval receipt](three_cell_signed_contact_lower_gap_refinement_verification.json.xz)
+
+
+### Directed Schur-flux exclusions across the full lower gap
+
+The Schur bound (IB7) also gives affine rows in the shared quadratic
+head after fixing a centroid probe within each contracted box. Use an
+orthonormal coordinate system for the label plane, let
+\(D=\sum_i B_i^2\), and set \(Q=C^{-\mathsf T}D C^{-1}\), where
+\(C\) is the invertible active centroid matrix. Then
+\[
+ J^{-1}\succ rI+r^2(1-r)Q.
+\]
+Write \(b=p_*^2/(uS'_u(T))\) for the upper endpoint \(u\) of the
+tested band \([l,u]\). The flux lower bounds following (IB8) give
+\(J\succeq 3bI/2\) and \(J\succeq b d_e d_e^{\mathsf T}\), where
+\(d_e\) is an edge vector of norm \(\sqrt2\). Put
+\(c=\min\{l^2(1-l),u^2(1-u)\}\). These imply
+\[
+ Q\preceq q_{\rm all}I,\qquad
+ v_e^{\mathsf T}Q v_e\le q_{\rm edge},\qquad
+ q_{\rm all}=\frac{2/(3b)-l}{c},\quad
+ q_{\rm edge}=\frac{1/(2b)-l}{c},\quad v_e=d_e/\sqrt2 .
+\]
+For the rank-one bound, compare \(b d_e d_e^{\mathsf T}\) to
+\((rI+r^2(1-r)Q)^{-1}\) and conjugate by its inverse square root.
+Hermite positivity gives monotonicity of \(r S'_r(T)\), and
+\(r^2(1-r)\) takes its minimum at a band endpoint.
+
+Let \(C_0\) be the invertible centroid midpoint used by the verifier.
+For a fixed matrix \(Z\), decompose
+\(C C_0^{-1}Z=Z+(C-C_0)C_0^{-1}Z\).
+If \(q_Z\) bounds \(\operatorname{tr}(Z^{\mathsf T}QZ)\), then
+\[
+ \left(\sum_i\| B_i C_0^{-1}Z\|_{\rm F}^2\right)^{1/2}
+ \le \sqrt{q_Z}+\sqrt{q_{\rm all}}\,
+        \max_{C\ {\rm in\ box}}\|(C-C_0)C_0^{-1}Z\|_{\rm F}.
+\]
+The verifier uses the three probes \(Z=v_e\), with \(q_Z=q_{\rm edge}\),
+and \(Z=I/\sqrt2\), with \(q_Z=q_{\rm all}\). Convexity reduces the
+last maximum to the eight rational centroid corners. After squaring,
+the left side is affine in the shared lifted head. Every realized
+head also satisfies the retained rational PSD direction inequalities.
+
+The directed replay combines these rows with the existing projected
+moment and contact conditions. It closes 65 entire original
+representatives on \([1731/2500,749/1000]\), leaving 1,278. The
+largest normalized dual upper bound is below \(-2.54569\cdot10^{-7}\).
+Every dual correction uses the exact contracted bounds on the head
+and weight variables and the unit bounds on realized normalized
+lift products. The retained witnesses use no numerical eigenvalue
+decision in replay.
+
+Taking the union with the subinterval overlays gives 599 remaining
+representatives through \(7/10\), 722 through \(71/100\), and 1,071
+through \(73/100\), all starting from \(1731/2500\). The first two
+subinterval overlays already contain the 65 Schur exclusions.
+The \(73/100\) overlay contains 40 of them.
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_signed_contact_schur_flux.py --verify --with-subintervals --workers 4
+
+[Schur-flux verifier](check_three_cell_signed_contact_schur_flux.py)
+· [Schur-flux receipt](three_cell_signed_contact_schur_flux_verification.json.xz)

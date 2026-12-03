@@ -1,11 +1,11 @@
-# Higher-order conditional radial comparison through 1731/2500
+# Higher-order conditional radial comparison through 4329/6250
 
-For \(69/100\le\rho\le1731/2500\), the exact independently
+For \(69/100\le\rho\le4329/6250\), the exact independently
 aligned-arc objective of every balanced measurable three-label
 radial profile is at most the simplex value. Equality forces
 all circular masses to be \(1/3\) almost everywhere.
 Consequently the unrestricted balanced Gaussian three-cell
-comparison and equality rigidity extend to \(0<\rho\le1731/2500\)
+comparison and equality rigidity extend to \(0<\rho\le4329/6250\)
 in every dimension \(d\ge2\).
 
 ## The directed extension
@@ -54,11 +54,27 @@ certificate through \(69/100\).
 [Equality for circular balance](THREE_CELL_DIRECT_GLOBAL_INEQUALITY.md)
 [Heilman–Tarter, Theorem 1.9](https://doi.org/10.1017/fms.2021.56)
 
-## Replay
+## Six additional slabs
+
+The same comparison with the settings of the last row certifies
+six adjoining slabs of width \(1/25000\), beginning at \(1731/2500\).
+Each uses the degree-256 Gram block and the full positive feature tail.
+The largest terminal upper bound is below \(1.990786\).
+The strict gain steps and terminal comparison extend both optimality
+and equality rigidity through \(4329/6250=0.69264\).
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_higher_order_conditional_shift_extension.py --verify --workers 6
+~~~
+
+[Extension checker](check_three_cell_higher_order_conditional_shift_extension.py)
+· [Extension receipt](three_cell_higher_order_conditional_shift_extension_verification.json)
+
+## Replay of the initial cover
 
 Run each command from the repository root with Python 3.12.3,
 python-flint 0.9.0, NumPy 1.26.4 and 110-bit Arb arithmetic.
-The receipt normalizes the directed runs with the three band
+The receipt normalizes the directed runs with the four band
 settings above and stores every accepted gain path. The fixed
 replay command rechecks the same slabs and asserts adjacency
 and strict terminal comparison. The largest recorded upper
