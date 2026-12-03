@@ -708,7 +708,7 @@ be the valuation at the start of layer \(j\). There are
 \(e_j-G_j+j\) independent base-\(p\) digits before
 this layer, where \(G_j\) is the prefix charge at its
 start. The probability of pairwise agreement there is
-\(p^{-2(e_j-G_j+j)}\). The root condition then costs
+\(p^{-(e_j-G_j+j)}\). The root condition then costs
 at most \(p^{s-t+e_j}\) on the \(A\)-grid. For \(j\le
 2s\) one more cost follows from \(P_0(0)=0\bmod
 p^s\). Fix the first mask and all extra digits \(z\)
@@ -733,10 +733,13 @@ has size \(O_p(\log(s+2))\).
 The early-layer collision terms are therefore at most
 \[
    p^{-t+\gamma s+O_p(\log(s+2))}
-       \sum_{j\le2s}p^{-(1-3\gamma)e_j-2j}.
+       \sum_{j\le2s}p^{2\gamma e_j-j}.
 \]
 For \(j>2s\) the extra scalar condition can be
-discarded, giving at most \(p^{s-t}\sum_{j>2s}p^{-2j}\).
+discarded, giving at most \(p^{s-t}\sum_{j>2s}p^{G_j-j}\).
+Both sums are bounded using
+\(j\ge(1-1/(p-1)-\gamma)e_j\);
+in particular \(2\gamma e_j-j\le-3j/4\).
 The diagonal term is \(p^{-(D-G(B)+l)}\), where \(l\)
 is the number of unprotected layers. It is
 \(o(p^{-t})\) by the same prefix count. Consequently
@@ -1595,15 +1598,25 @@ maximum squared amplitudes are bounded as follows.
 |---|---:|
 | Fixed first 104 sites | \(4.20681081905\cdot10^{-43}\) |
 | Uniform 104-site allocation | \(1.90797849476\cdot10^{-51}\) |
+| Fair bits on all 248 nonanchor sites | \(1.50962923426\cdot10^{-113}\) |
 
 The adaptive law has strictly lower amplitude at
 132 row frequencies and strictly higher amplitude
-at 125. These are bounds on the displayed row.
+at 125. All three bounds are on the displayed row.
 The maximum over all primitive frequencies of
-either earliest-layer law remains unestimated.
+these earliest-layer laws remains unestimated.
+
+The 248-site law is physically compatible with
+the palette-free allocation. The nine ordinary
+anchors of its layer fill the first digit, and
+the trailing five-layer all-divisible depth-fifteen
+cover completes the coarse precision \(p^{20}\).
+The fair law on the remaining 248 sites satisfies
+the strict one-digit pointwise threshold
+\(p^{-20}/(p-1)^2\) on this entire tested row.
 
 The replay evaluates the complex phases using
-320-bit scaled integers. A Machin interval encloses
+640-bit scaled integers. A Machin interval encloses
 \(\pi\); quadrant reduction keeps the Taylor
 arguments below one in absolute value. The
 alternating remainder and the fixed-point recurrence
@@ -1621,3 +1634,389 @@ for these rounded updates before squaring.
 ~~~sh
 python3 research/factorial/verify_erdos404_prime257_depth16_high_conductor.py --calibrate
 ~~~
+
+## A one-digit lift without a separate fine palette
+
+**Proposition (A squared Fourier defect bound without a fine palette).**
+Let \(G=\mathbb Z/(qM)\mathbb Z\), with fine subgroup
+\(H=\ker(G\to\mathbb Z/q\mathbb Z)\), \(M\ge2\).
+Let \(\alpha\) be any law of legal anchor masks with
+uniform projection modulo \(q\). Let \(\nu\) be a
+law of masks on disjoint sites. Put
+\[
+       \mathcal D(\alpha,\nu)=
+          \sum_{\chi|_H\ne1}|\widehat\alpha(\chi)|^2
+                                      |\widehat\nu(\chi)|^2 .
+\]
+Then the sum support has at most
+\[
+              q(M-1)\mathcal D(\alpha,\nu)
+         \ \le\ q(M-1)^2\max_{\chi|_H\ne1}|\widehat\nu(\chi)|^2
+\]
+incomplete labels modulo \(q\).
+
+Indeed the law \(\lambda=\alpha*\nu\) gives each
+middle row total mass \(1/q\). A row with any missing
+point is supported on at most \(M-1\) points. By
+Cauchy–Schwarz its contribution to the squared
+distance to uniform is at least
+\[
+        \frac1{q^2}\left(\frac1{M-1}-\frac1M\right).
+\]
+The Fourier coefficients of \(\lambda\) on the
+nonprincipal coarse characters are zero. Hence the
+total squared distance to uniform is
+\(\mathcal D(\alpha,\nu)/(qM)\) by Parseval. The
+same argument for \(\alpha\) gives
+\(\sum_{\chi|_H\ne1}|\widehat\alpha(\chi)|^2\le M-1\),
+because the mass \(1/q\) in each row has squared
+mass at most \(1/q^2\). This proves both estimates.
+
+A single previous local cover supplies \(\alpha\)
+by choosing one physical anchor mask per middle
+label. Independent anchor choices in disjoint
+valuation blocks also work, since at each block
+the preceding choices just translate its target.
+The first inequality permits large coefficients
+of \(\nu\) where the anchor law already contracts.
+It also applies to a mixture of legal sum laws
+obtained from different anchor allocations. In
+this case replace \(\mathcal D(\alpha,\nu)\)
+by the fine squared Fourier mass of the mixture,
+which by convexity is at most the mean of the
+individual masses.
+
+For the factorial allocation, let \(P\) be the
+low projection and \(K\) the full coarse cutoff.
+One may take the joint low and middle anchors as
+\(\alpha\) on the group of order \(Q=MK\), with
+uniform projection modulo \(K\). With the
+exponential carry allowance \(Pp^{\beta r}\),
+a sufficient global estimate is
+\[
+     \mathcal D(\alpha,\nu)
+          \le\frac{Pp^{\beta r}}{K(M-1)} .
+\]
+For \(M=p\), a stronger sufficient estimate uses
+fair bits on the remaining fixed sites. If the
+sum of their phase energies at each primitive
+character is at least
+\[
+        \log(K/P)-\beta r\log p+2\log(p-1),
+\]
+then the maximum-coefficient bound suffices.
+In an ordinary layer the reserved nine-site
+anchor leaves 248 possible fair bits. The target
+energy per site of the window, at leading order
+for an exponentially wide window, is now
+\(\log(p)/(p-1)\), about \(0.02167\) at \(257\).
+The physical allocation uses no separately
+reserved high palette. It still requires a
+uniform estimate on the actual factorial phases
+or on their weighted fine Fourier mass.
+
+**Proposition (Unrounded widths leave one fine digit).**
+Use \(p=257\). At each smaller depth \(j\le15\)
+use the previous width bound \(pj\). At \(j\ge16\)
+take either of the width envelopes
+\[
+ U_j=\max(pj,p\lceil p^{0.9j-1}\rceil)
+      \quad\text{or}\quad
+ U_j=\max(pj,p\lceil p^{j-1}/j^4\rceil).
+\]
+Assume the smaller covers and the all-divisible
+terminal cover at depth \(r-1\) in the chosen
+envelope. At every \(p^r\)-divisible boundary the
+scalar buffer and one previous terminal cover
+can leave just one fine digit, with cutoff
+\[
+                   K=p^{J(N-1)-J(C)+r-1},\qquad Q=pK .
+\]
+For sufficiently large \(r\) there is a cut
+within \(W\le U_r\) tolerating \(Pp^{\beta r}\)
+bad labels at this cutoff for any fixed
+\(\beta<597/1330\) in the first envelope or
+\(\beta<239/479\) in the second.
+
+Write \(a=\lfloor\log_p U_r\rfloor\) and use
+the shorter-buffer construction, with comparison
+factor \(\alpha=399/200\) in the first envelope
+and \(479/240\) in the second. Use margins
+\(L=p\lceil r^{49/50}/p\rceil\) and
+\(p\lceil r/(p\log r)\rceil\), respectively.
+For the larger depths in the safe-cut count
+take \(h_0=\lfloor(21/20)\log_p r\rfloor\) in
+the first envelope and
+\(\lfloor\log_p(r\log r)\rfloor\) in the second.
+In the latter case the geometric growth of
+\(p^j/j^4\) gives
+\(\sum_{j\le h_0}U_j=O_p(h_0^2+r/\log^3 r)=o(L)\).
+The first envelope uses the earlier exponent
+\(189/200\) in this check. Also
+\(r/p^{h_0}+\sum_{j>h_0}U_j/p^j=o(1)\) in both cases.
+
+Use the \(p^s\)-grid of widths up to \(U_r\).
+A residue class of this grid modulo \(p^b\),
+\(s\le b\le a\), has at most \(2p^{s-b}\) of
+the grid points, because it contains at least
+one full period. Thus the unsafe-placement
+estimate and the Hensel collision estimate incur
+at most a fixed factor of two. This includes
+interior endpoints of depth \(a\), now possible
+when \(W\) exceeds \(p^a\). As before discard
+\(W<U_r/4\). The previous terminal window then
+takes at most \(4p^{-0.9}+o(1)\) of the lookback
+in the first envelope and \(4/p+o(1)\) in the
+second. In particular it fits after the cuts
+regardless of rounding at an individual depth.
+
+For the prefix charge the tail
+\(\sum_{j\ge16}p^{-j}(U_j-pj)_+\) is bounded
+in the first envelope by
+\[
+    \frac{(7/12)^{16}}{1-7/12}+\frac1{p^{14}(p-1)}
+\]
+using \(p^{-1/10}<7/12\). In the second,
+replace its first term by
+\(16^{-4}+(3\cdot16^3)^{-1}\) by integral
+comparison. These bounds give a total
+reservation fraction below \(1/100\). In the
+prefix charge formula they give
+\(\gamma<0.000437460\) and \(\gamma<0.000097997\),
+respectively, so \(2-1/(p-1)-2\gamma>\alpha\)
+in each case. The diagonal is negligible at
+comparison \(t=\lfloor\alpha D\rfloor\le a\).
+The remaining collision and common-class
+arguments give extra carry digits
+\[
+    c=(1-\alpha^{-1})a-O_p(L).
+\]
+Here \(a=0.9r+O(1)\) or
+\(a=r-4\log_p r+O(1)\), yielding the two
+stated exponents. All factorial valuation
+comparisons remain valid since \(U_r<p^r\).
+
+Together these propositions reduce this
+one-copy induction route to a single uniform
+fine spectral estimate on compatible, disjoint
+factorial supports. It concerns only the
+primitive conductor when \(Q=pK\).
+
+### More carry choices from increasing scalar precision
+
+**Proposition (Increasing scalar precision gives a larger one-digit defect allowance).**
+In the preceding two width envelopes, the comparison
+can be made so that the extra carry digits satisfy
+\[
+        c=\tfrac{57}{100}a+O_p(L),\qquad
+        a=\lfloor\log_p U_r\rfloor ,
+\]
+with the same polynomial fractional loss and one
+previous all-divisible depth-\((r-1)\) cover.
+In particular any bad-label budget \(Pp^{\beta r}\)
+with fixed \(\beta<513/1000\) in the first envelope,
+or \(\beta<57/100\) in the second, suffices.
+
+Use the same safe cuts with
+\(B_0=p\lfloor43(p-1)a/(100p)\rfloor\),
+so \(D=J(B)=0.43a-O_p(L)\), and now take the
+comparison precision \(t=a\). Keep the anchor
+packet and the protected covers exactly as before.
+For unprotected layer \(i\), let \(e_i\) be its
+starting valuation and \(g_i\le5\) be its outgoing
+jump. Use the existing independent scalar packet
+at the formal local start \(-p\), selecting a uniform
+scalar label modulo \(p^{\max(d,g_i+1)}\). Take
+\(d=2,3,4,5,6\) in the successive ranges of
+\(e_i/a\) cut at \(0.34,\ 0.385,\ 0.40,\ 0.41\).
+All of these labels occur in the certified six-digit
+packet.
+
+Here is the root estimate for the later stages.
+After dividing out the common prefix, write \(R(X)\)
+for the signed difference with first differing
+layer at relative offset \(n_i\). Put \(b=t-e_i\).
+If a collision is possible on the \(p^s\)-grid,
+then \(R(0)=0\bmod p^s\). At \(X_*=-n_i-p\)
+every term after this layer vanishes exactly,
+because it includes the factor \(X+n_i+p\).
+The remaining value is the difference of the
+two distinct scalar labels at \(-p\).
+Thus \(R(X_*)\ne0\bmod p^{j_0}\) with
+\(j_0=\max(d,g_i+1)\), and \(v_p(X_*)=g_i\).
+Some coefficient \(R_k\) of positive degree
+satisfies \(v_p(R_k)+g_i k<j_0\).
+One has \(k\le d-1\), and
+\(v_p(R_k)+sk\le(d-1)s\): for \(j_0=d\) this
+follows from \(g_i\ge1\); for \(j_0=g_i+1>d\)
+one must have \(k=1\) and \(R_1\) a unit.
+
+Divide \(R(p^s Z)\) by the common coefficient
+power \(p^v\). Then \(s\le v\le(d-1)s\)
+and the largest index \(k_0\) with a unit
+coefficient is at most \(d-1\). If it is zero
+there is no root. Otherwise the \(k_0\)-th
+divided difference at distinct integral points
+is a unit: the coefficient of degree \(k_0\)
+enters unchanged, and each higher monomial has
+an integral divided difference with a coefficient
+divisible by \(p\). If \(k_0+1\) roots lay in
+distinct classes modulo
+\(p^{\lceil(b-v)/k_0\rceil}\), the interpolation
+formula would instead make that difference
+divisible by \(p\). Indeed each product of
+\(k_0\) pairwise denominators would have valuation
+less than \(b-v\). Hence the relative root count
+on the start grid is at most
+\[
+           2(d-1)p^{s-(t-e_i)/(d-1)} .
+\]
+The modulus of each root class in \(Z\) is at
+most \(p^{a-s}\), since \(v\ge s\), so the
+unrounded grid count applies.
+
+For the first stage the simple-root and
+scalar-prefix estimates still apply. The
+valuation interval needed for the additional
+\(s\) forced digits is within the first stage
+whenever \(i\le2s\). The later-index part of
+that stage uses the previous geometric bound
+with the prefix agreement probability. For
+stages \(d\ge3\), let \(\mathcal L(e)\) be the
+number of free digits before valuation \(e\).
+The prefix charge bounds the number of valuation
+levels without an active start by \(\delta e\),
+where \(\delta=1/(p-1)+\gamma<0.0044\).
+If every valuation level were active, integrating
+the successive rates \(2,3,4,5,6\) would give an
+ideal digit count. The actual count is at least
+that ideal minus \(6\delta e+O(1)\).
+The probability of prior agreement is
+\(p^{-\mathcal L(e)}\). At the successive
+stage starts the lower bounds for
+\((\mathcal L(e)+(a-e)/(d-1))/a\),
+before the \(O(1/a)\) rounding loss, are
+\(1.001024,\ 1.009836,\ 1.01444,\ 1.032176\).
+They increase within each stage. The last
+stage gives \(\mathcal L(D)/a>1.03\) for large
+\(r\). Thus the late collisions and the
+diagonal are negligible compared with the
+earlier collision bound.
+
+The same safe-grid averaging, and the same
+common-class selection of carried sums, now
+give at least \(p^{a-D-\gamma s-O_p(\log(s+2))}\)
+distinct carry projections. Subtracting the
+low projection digits \(k'=O_p(\log r)\)
+leaves the displayed \(c\). Every factorial
+comparison still holds throughout the
+all-divisible boundary classes.
+
+**Proposition (A short exposed block cannot supply the terminal correction).**
+At depth \(r\), suppose the terminal cover ends a
+distance \(\ell\) or more after all auxiliary sites
+in a single block of reverse indices
+\(\ell\le d\le m\). Assume \(1\le\ell\le m<W<p^r\).
+At a boundary divisible by \(p^{r+J(W-1)}\),
+a nontrivial switch at the one-digit cutoff in
+this block requires
+\[
+        (m-\ell)\log_p m>J(m)+r-1-\log_p 2 .
+\]
+At the first boundary \(N=p^r\) and for \(W=o(p^r)\),
+the corresponding necessary bound is
+\((m-\ell)r>J(m)+r-1-\log_p 2\).
+
+Divide the weights in the block by \((N-1-m)!\).
+At the more divisible boundary they specialize
+through full precision to
+\((-1)^{m-d}m!/d!\). The signed difference has
+absolute height less than \(2m!/\ell!\).
+To give a shift it must be nonzero and divisible
+by \(p^{J(m)+r-1}\), which gives the first
+inequality. At \(N=p^r\) the same normalized
+weights are products of positive factors less
+than \(p^r\), and their sum is less than
+\(2p^{r(m-\ell)}\) since the ratios exceed two.
+This gives the other inequality.
+
+The same calculation controls the spectrum of
+an arbitrary law on masks in the block. Choose
+a primitive frequency that removes the unit of
+the common factorial multiplier. In the more
+divisible case all mask phases then lie on an
+arc of length at most
+\(2\pi\cdot 2m!/(\ell!\,p^{J(m)+r})\).
+If \(m-\ell=o(m/\log m)\), this arc shrinks and
+the Fourier magnitude tends to one. In
+particular, assigning only a short block
+outside an exponentially wide reserved suffix
+cannot establish the required uniform spectral
+bound. The argument allows separated auxiliary
+sites with a large total span.
+
+## Independent early-layer corrections at 257
+
+**Proposition (A repaired two-digit palette in the 1799-term window).**
+Let \(p=257\), \(W=7p\), and \(p^{16}\mid N\). Normalize by
+\((N-W)!\). The first ordinary layer has a palette on its
+248 nonanchor sites whose sums are \(p^{12}z\bmod p^{14}\)
+for 65,943 distinct \(z\bmod p^2\). The 106 omitted shifts
+have no pair at difference \(1\) or \(245\). Two masks on the
+second ordinary layer, also avoiding its anchors, have a common
+lower class modulo \(p^{12}\) and upper difference \(245\).
+In combination with those anchors and the trailing five-layer
+depth-fourteen cover, these sites cover modulo \(p^{14}\).
+
+Every normalized weight is an integer polynomial in \(N\).
+Modulo \(p^{14}\) it specializes at \(N=0\) throughout these
+boundary classes. The
+[retained masks](erdos404_prime257_width1799_earlier_palette_masks.txt.xz)
+and [archive lines 153 and 121](erdos404_prime257_depth16_mixed_auxiliary_masks.txt)
+are checked by exact modular products. The two archive masks
+agree modulo \(p^{12}\) in class \(7753103798783828362774775832\).
+The two sets of omitted shifts separated by \(245\) are
+disjoint, so the pair of translations covers the fine group.
+The verifier checks both sets of nine ordinary anchors up to
+\(p^2\). The [trailing uniform cover](ERDOS_404_DENSE_PRIMARY_FIBRES.md)
+supplies multiples of \(p^2\) modulo \(p^{12}\), since the
+normalization multiplier to the third layer has valuation two.
+After accounting for the common class of the second-layer masks,
+choose anchors and trailing masks for the target modulo \(p^{12}\).
+The palette and the binary choice supply the two remaining digits
+with disjoint sites.
+
+**Proposition (An early switch at the full depth-sixteen cutoff).**
+In the same window, take \(N=p^{16}u\). Two fixed masks on
+the first ordinary layer, disjoint from all later sites and
+from the nine anchors of the first layer, have signed difference
+\[
+ p^{16}\cdot129215844579380\,(u-103447163968772)\pmod{p^{22}}.
+\]
+The slope after division by \(p^{16}\) is a unit. The
+difference has exact valuation 20 when
+\(u\equiv4265820260\bmod p^4\) except when
+\(u\equiv300913807528\bmod p^5\). It has exact valuation 21
+on this latter progression except when
+\(u\equiv103447163968772\bmod p^6\). At
+\(u=300913807528\) the last digit of the difference
+is \(198\). The signed constant and derivative are verified
+directly. Taylor terms of degree at least two are divisible
+by \(p^{32}\), so the verified affine expression determines
+the valuations over the stated progressions.
+
+From the repository root, replay both propositions with
+
+~~~sh
+python3 research/factorial/verify_erdos404_prime257_width1799_depth16_earlier_palette.py
+~~~
+
+The [generator](generate_erdos404_prime257_width1799_depth16_earlier_palette.cpp)
+takes an output mask path. The retained catalogue came from
+seven processed strips with 416,149 root matches, using GCC
+13.3.0 with `-std=c++20 -O3 -march=native -pthread -Wall -Wextra`.
+The generated text has SHA-256
+`39fb66643d9edd212cbd0f3494374abe9eea6c5c0ce60475a71526a8b3000efc`.
+The repaired palette is a lower-precision calibration. At full
+depth-sixteen precision \(p^{22}\) the two-digit guard is
+\(p^{20}\), and a uniform palette at that guard remains open.

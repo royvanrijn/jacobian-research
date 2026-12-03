@@ -15,8 +15,8 @@ ORDER = P**21
 TERMINAL_ORDER = P**16
 TERMINAL_NUMERATOR = 101740567466335849907307987949439837537
 ANCHORS = {4, 9, 43, 115, 143, 165, 199, 211, 234}
-SCALE = 1 << 320
-TERMS = 40
+SCALE = 1 << 640
+TERMS = 64
 ROOT_ERROR = 2 * TERMS + 4
 AVERAGE_ERROR = 2 * P * (ROOT_ERROR + 3)
 
@@ -31,8 +31,8 @@ def factorial_products(parameter):
 
 
 def pi_midpoint():
-    a, b = atan_bracket(5, 80)
-    c, d = atan_bracket(239, 30)
+    a, b = atan_bracket(5, 160)
+    c, d = atan_bracket(239, 60)
     low, high = 16*a - 4*d, 16*b - 4*c
     midpoint = (low + high) / 2
     value = round_scaled(midpoint.numerator * SCALE, midpoint.denominator)
@@ -139,14 +139,16 @@ def calibrate(pi_scaled, weights):
     count = 104
     if len(sites) != 248 or gcd(ORDER, *sites) != 1 or gcd(ORDER, *sites[:count]) != 1:
         raise ValueError("incorrect earliest-layer allocation or alias")
-    fixed, adaptive = [], []
+    fixed, adaptive, full = [], [], []
     for digit in range(P):
         a = 1 + digit*(ORDER // P)
         roots = [root(a*w % ORDER, ORDER, pi_scaled) for w in sites]
         fixed.append(fair_squared(roots[:count]))
         adaptive.append(adaptive_squared(roots, count))
+        full.append(fair_squared(roots))
     print("Primitive row a=1+d*p^20, d=0,...,256. Both alias counts are one.")
-    for label, law in (("fixed first 104 free sites", fixed), ("uniform 104-of-248 sites", adaptive)):
+    for label, law in (("fixed first 104 free sites", fixed), ("uniform 104-of-248 sites", adaptive),
+                       ("all 248 sites with nine fixed anchors", full)):
         print(label)
         print("  minimum squared magnitude", interval(min(x for x, _ in law), min(y for _, y in law)))
         print("  maximum squared magnitude", interval(max(x for x, _ in law), max(y for _, y in law)))
@@ -154,6 +156,8 @@ def calibrate(pi_scaled, weights):
     lower = sum(a1 < f0 for (a0, a1), (f0, f1) in zip(adaptive, fixed, strict=True))
     higher = sum(f1 < a0 for (a0, a1), (f0, f1) in zip(adaptive, fixed, strict=True))
     print(f"Adaptive magnitude strictly lower at {lower} frequencies and higher at {higher}.")
+    if max(upper for _, upper in full) * P**20 * (P-1)**2 >= SCALE:
+        raise ValueError("the 248-site law missed the one-digit pointwise threshold on the tested row")
 
 
 if __name__ == "__main__":
