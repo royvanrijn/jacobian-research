@@ -1376,6 +1376,10 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Exact adjusted line traces preclude nearby exterior defects | Internal result | open | [Source](../plurality-stability/THREE_CELL_SIGNED_EXTERIOR_SUPPORT_TRACE.md) |
 | Tangential midpoint weights widen the unrestricted near-one simplex interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_TANGENTIAL_WEIGHT.md) |
 | Stationary price-adjusted repair extends the unrestricted near-one simplex interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_PRICE_ADJUSTED_REPAIR.md) |
+| Localized ray projection controls shallow and sparse thick transfers | Internal result | open | [Source](../plurality-stability/THREE_CELL_SHALLOW_TRANSFER_RIGIDITY.md) |
+| Directed shallow envelopes enlarge the local basin for balanced score winners | Internal result | open | [Source](../plurality-stability/THREE_CELL_SHALLOW_WINNER_ENVELOPE.md) |
+| Same-label contraction and signed forcing at the first deep transfer | Internal result | open | [Source](../plurality-stability/THREE_CELL_FIRST_DEPTH_CORRIDOR.md) |
+| A narrower annular chart and quadratic tangential weights widen unrestricted near-one optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_NARROW_ANNULUS.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 
