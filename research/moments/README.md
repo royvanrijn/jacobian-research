@@ -1276,6 +1276,14 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Weighted pinning and centered force estimates enlarge the final interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_NUMERIC_THRESHOLD.md) |
 | Translated local tripods with a common orientation supply the bounded chart | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_ORIENTED_LOCAL_CHART.md) |
 | An explicit near-one interval from a common-orientation local chart | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_NUMERIC_THRESHOLD.md) |
+| The full profile-sensitive interval comparison extends the adjoining three-cell cover | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_INTERVAL.md) |
+| The unrestricted direct three-cell comparison reaches 12249/16000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_INTERVAL.md) |
+| Balanced low-influence three-candidate plurality attains the limiting optimum through 12249/16000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_INTERVAL.md) |
+| Clipping all labels together strengthens the affine-regret transfer constraint | Internal result | proved | [Source](../plurality-stability/THREE_CELL_POSTERIOR_HEAD_CLIPPING.md) |
+| Joint posterior moment clipping excludes twelve whole broad-band heads | Internal result | proved | [Source](../plurality-stability/THREE_CELL_POSTERIOR_HEAD_CLIPPING.md) |
+| An explicit regret neighborhood forces a transverse central winner chart | Internal result | proved | [Source](../plurality-stability/THREE_CELL_POSTERIOR_HEAD_CLIPPING.md) |
+| A sharp binary smoothing and trace argument shortens the mesoscopic collars | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_FAST_BINARY_FIT.md) |
+| Short binary collars enlarge the unrestricted interval adjacent to one | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_NUMERIC_THRESHOLD.md) |
 | Three-cell posterior regret has an exact price-and-mismatch support formula | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md) |
 | Affine score regret bounds the entire signed transfer spectrum | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md) |
 | The affine-regret spectral row excludes five additional whole broad-band heads | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md) |

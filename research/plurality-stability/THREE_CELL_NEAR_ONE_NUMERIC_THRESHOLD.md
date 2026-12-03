@@ -42,6 +42,11 @@ fit accuracy and enlarge the interval to
 \[
            1-\tfrac12\,10^{-4140}\le\rho<1.                     \tag{NT9}
 \]
+A sharp binary mesoscopic fit shortens the calibration collars
+and their launch scale. This gives
+\[
+           1-\tfrac12\,10^{-2660}\le\rho<1.                    \tag{NT10}
+\]
 
 ## Cutoff and order of choices
 
@@ -357,6 +362,30 @@ equality at the lower rate endpoint.
 [Local orientation chart and launch (OL1)–(OL2)](THREE_CELL_NEAR_ONE_ORIENTED_LOCAL_CHART.md)
 · [Exact budget replay](check_three_cell_near_one_oriented_local_chart.py)
 
+## Composition with shorter binary calibration collars
+
+The binary fit (FB1) uses the sharp smoothing identity and a
+single circular trace with at most two jumps. Its directed input
+at noise radius \(10^{60}\) replaces the general mesoscopic fit
+on known two-phase windows. For each such window the short force
+calibration and the depth comparisons stay inside its reduced
+chart. The mesoscopic fit at a tripod center continues to use the
+three-phase theorem. The resulting bounded chart uses launch
+radius \(10^{580}\) and central observation radius \(10^{576}\)
+in noise coordinates.
+
+At \(0<e\le10^{-1330}\), packed-score rounding gives mismatch
+at most \(10^{-378}\). The physical junction displacement is
+at most \(10^{-181}\), and the centered prices are at most
+\(10^{-170}e\). Weighted pinning still gives the \(10^{-33}\)
+local tripod fits of (OL1) with a shared orientation. The
+shorter collars and local orientation chart give (SP1) and the
+explicit relative comparison (R23), including their uniqueness
+conclusion. This proves (NT10) including its lower endpoint.
+The coarse mismatch bound now governs the cutoff.
+[Binary mesoscopic fit and composition (FB1)–(FB2)](THREE_CELL_NEAR_ONE_FAST_BINARY_FIT.md)
+· [Exact budget replay](check_three_cell_near_one_fast_binary_fit.py)
+
 ## Ambient dimension and the voting consequence
 
 Existence and dimension reduction follow from Heilman–Tarter,
@@ -364,7 +393,7 @@ Lemma 2.3 and Theorem 1.9, with three positive prescribed masses
 at positive correlation. Every optimizer is cylindrical over a
 planar optimizer after rotation and null changes. Its planar
 partition is balanced and satisfies the previous proof. This gives
-the stated Gaussian optimum and equality throughout (NT9).
+the stated Gaussian optimum and equality throughout (NT10).
 [Heilman–Tarter](https://arxiv.org/abs/2011.05583)
 
 For any fixed \(\rho\) in (NT8) and any \(\epsilon>0\), there
@@ -380,7 +409,7 @@ The product noise retains each vote with probability \(\rho\)
 and resamples it uniformly otherwise. Isaksson–Mossel,
 Theorem 7.1, gives an ordinary Gaussian partition of the same
 masses whose stability differs by at most \(\epsilon\).
-Apply (NT9) and their Lemma 7.3, which identifies the plurality
+Apply (NT10) and their Lemma 7.3, which identifies the plurality
 limit with the regular simplex stability. The condition on
 ordinary influences implies the stated degree-\(D\) condition.
 [Isaksson–Mossel](https://arxiv.org/pdf/0903.3362)
