@@ -323418,7 +323418,7 @@
         "topic": "factorial",
         "origin": "internal",
         "dependency_coverage": "partial",
-        "scope": "At p=257 and every sufficiently large actual exact carry depth r, bound the terminal holes against the compatible projected carry supply at a selected cut, with a finite bridge and compatible earlier widths. For the shared Taylor buffer one sufficient estimate is at most W² bad rows modulo p^(r-J(B)) at W<=p^(r/1000). For the larger mixed Taylor family it suffices to find one good W<=p^floor(9r/10) with fewer than p^(2r/5) projected bad rows. Excluding a translate of the corresponding carry set also suffices. Safe cut selection now supplies disjoint low and middle anchors with exact projected smoothing. The remaining estimate on this allocation is the fine collision or support budget at every prescribed boundary, plus the finite bridge. A polynomial-size projection now tolerates a bad-row fraction r^(−1/64−o(1)) at compatible safe cuts. Under the tighter half-depth width envelope, disjoint scalar packets improve the tolerated fraction to r^(−1/80000000000−o(1)); this remains a pointwise terminal estimate. The all-divisible two-digit route allows a polynomial bad-label count per low row, or the corresponding global budget. Kneser cardinality or doubled signed differences can certify the budget with one middle cover. No growing-precision estimate on the actual disjoint factorial supports is proved. Pairwise available anchor witnesses allow auxiliary masks to share ordinary-layer sites, with a 209-site union allowance at 257. Growing-precision diversity remains open. Shorter scalar buffers now allow an exponential bad-label count Pp^(βr) for β<597/1330 in the nine-tenths width envelope. The spectral graph bound requires either a pointwise factorial amplitude estimate or control of weighted exceptions. The one-digit unrounded width schedule and increasing scalar digits permit up to Pp^(βr) defects for β<0.513 in the 0.9 envelope or β<0.57 in the wider envelope. A single uniform fine product Fourier bound suffices with disjoint sites and no independent palette. The actual factorial estimate and finite all-divisible bridge remain open. At exact depth sixteen a primitive first-layer coefficient exceeds the one-defect threshold, and a disjoint second layer suppresses that frequency. Exact multiple integer roots and direct centered power rows have quantitative ceilings. Separated auxiliary blocks cannot supply edges between actual carry labels under the stated height inequalities. Actual compatible carries give exact alias damping with a complementary spread or no-match property. A two-frequency model shows that a bound on the number of exceptional lifts alone cannot guarantee a hit. Positive recurrence corrections give a near-logarithmic multiplicity bound and a thin complement to a large binary support. Replacing those corrections by distinct factorials remains open. The uniform resultant bridge gives exp(Ω(sqrt(U_r/r))) actual distinct binary coarse carries under the same smaller-cover hypothesis, with exp(Ω(U_r/r)) when the boundary has a small representative. The terminal Fourier estimate remains open at this larger defect allowance. Bounded-coefficient resultants control higher Fourier moments of binary carries within each frequency-prefix class. The missing-target test isolates the negative terminal weights on these classes. Harmonic virtual pairs bound low-energy exceptions on any auxiliary allocation with seven available sites per valuation layer. Thin-fibre estimates provide a second route using one full and near-complete independent coarse projections, together with a partial fine palette. At depth four, a disjoint factorial replay supplies all nonzero doubled directions and repairs the at-most-one defective row with an unused site. The growing-depth obligation remains open. A bounded depth-indexed deletion schedule allows pairwise witnesses to reuse one earlier terminal cover. The overlapping two-site template validates the mechanism at depth four. A moving compatible layer gives a uniform weak primitive loss at exact and moderately overdivisible jumps. The required aggregate weighted estimate at growing conductors remains open. Block-aged budgets permit several unresolved digits per same-endpoint step and give a weak loss on all fine shells. Multiple-mask common witnesses allow a palette-free weighted test. The square-root bridge remains available. Short independent-switch palettes fail the inherited site budget even with block ageing, and correlated palettes satisfy a packing bound. An exact robust singleton difference certificate covers ordinary layers; its transfer through genuine large jumps and the aggregate weighted bound remain open. The finite p-adic uncertainty trial supplies actual porous carries and a reflected weighted-block bound. Two exceptional primitive modes saturate the relative scale at special actual boundaries. An exact compatible sparse suffix law gives all-boundary normalized weighted escape, with unnormalized mass still too large. The robust singleton transfer now composes across actual two-digit jumps as well. Geometric width blocks make the earlier same-endpoint terminal width smaller than the square-root carry buffer and admit safe cuts from the end of the verified base. A moving compatible factorial chain gives a pointwise loss uniformly on every fine shell even at arbitrarily overdivisible boundaries. Positive local alphabets and the spare-bit cocycle give exact unnormalized alias mass and attenuation on individual blocks. A legal coarse-uniform prefix law with the needed relative weighted escape would suffice under the plateau. Its construction through growing interior jump sizes remains open. A mass-one complex auxiliary measure on legal masks can remove any fixed number of fine aliases using compatible actual factorial spares. Its subexponential cost is uniform, including all overdivisible boundaries, and the two aligned obstruction modes are removable. The absolute overlap on the remaining aliases is unresolved.",
+        "scope": "At p=257 and every sufficiently large actual exact carry depth r, bound the terminal holes against the compatible projected carry supply at a selected cut, with a finite bridge and compatible earlier widths. For the shared Taylor buffer one sufficient estimate is at most W² bad rows modulo p^(r-J(B)) at W<=p^(r/1000). For the larger mixed Taylor family it suffices to find one good W<=p^floor(9r/10) with fewer than p^(2r/5) projected bad rows. Excluding a translate of the corresponding carry set also suffices. Safe cut selection now supplies disjoint low and middle anchors with exact projected smoothing. The remaining estimate on this allocation is the fine collision or support budget at every prescribed boundary, plus the finite bridge. A polynomial-size projection now tolerates a bad-row fraction r^(−1/64−o(1)) at compatible safe cuts. Under the tighter half-depth width envelope, disjoint scalar packets improve the tolerated fraction to r^(−1/80000000000−o(1)); this remains a pointwise terminal estimate. The all-divisible two-digit route allows a polynomial bad-label count per low row, or the corresponding global budget. Kneser cardinality or doubled signed differences can certify the budget with one middle cover. No growing-precision estimate on the actual disjoint factorial supports is proved. Pairwise available anchor witnesses allow auxiliary masks to share ordinary-layer sites, with a 209-site union allowance at 257. Growing-precision diversity remains open. Shorter scalar buffers now allow an exponential bad-label count Pp^(βr) for β<597/1330 in the nine-tenths width envelope. The spectral graph bound requires either a pointwise factorial amplitude estimate or control of weighted exceptions. The one-digit unrounded width schedule and increasing scalar digits permit up to Pp^(βr) defects for β<0.513 in the 0.9 envelope or β<0.57 in the wider envelope. A single uniform fine product Fourier bound suffices with disjoint sites and no independent palette. The actual factorial estimate and finite all-divisible bridge remain open. At exact depth sixteen a primitive first-layer coefficient exceeds the one-defect threshold, and a disjoint second layer suppresses that frequency. Exact multiple integer roots and direct centered power rows have quantitative ceilings. Separated auxiliary blocks cannot supply edges between actual carry labels under the stated height inequalities. Actual compatible carries give exact alias damping with a complementary spread or no-match property. A two-frequency model shows that a bound on the number of exceptional lifts alone cannot guarantee a hit. Positive recurrence corrections give a near-logarithmic multiplicity bound and a thin complement to a large binary support. Replacing those corrections by distinct factorials remains open. The uniform resultant bridge gives exp(Ω(sqrt(U_r/r))) actual distinct binary coarse carries under the same smaller-cover hypothesis, with exp(Ω(U_r/r)) when the boundary has a small representative. The terminal Fourier estimate remains open at this larger defect allowance. Bounded-coefficient resultants control higher Fourier moments of binary carries within each frequency-prefix class. The missing-target test isolates the negative terminal weights on these classes. Harmonic virtual pairs bound low-energy exceptions on any auxiliary allocation with seven available sites per valuation layer. Thin-fibre estimates provide a second route using one full and near-complete independent coarse projections, together with a partial fine palette. At depth four, a disjoint factorial replay supplies all nonzero doubled directions and repairs the at-most-one defective row with an unused site. The growing-depth obligation remains open. A bounded depth-indexed deletion schedule allows pairwise witnesses to reuse one earlier terminal cover. The overlapping two-site template validates the mechanism at depth four. A moving compatible layer gives a uniform weak primitive loss at exact and moderately overdivisible jumps. The required aggregate weighted estimate at growing conductors remains open. Block-aged budgets permit several unresolved digits per same-endpoint step and give a weak loss on all fine shells. Multiple-mask common witnesses allow a palette-free weighted test. The square-root bridge remains available. Short independent-switch palettes fail the inherited site budget even with block ageing, and correlated palettes satisfy a packing bound. An exact robust singleton difference certificate covers ordinary layers; its transfer through genuine large jumps and the aggregate weighted bound remain open. The finite p-adic uncertainty trial supplies actual porous carries and a reflected weighted-block bound. Two exceptional primitive modes saturate the relative scale at special actual boundaries. An exact compatible sparse suffix law gives all-boundary normalized weighted escape, with unnormalized mass still too large. The robust singleton transfer now composes across actual two-digit jumps as well. Geometric width blocks make the earlier same-endpoint terminal width smaller than the square-root carry buffer and admit safe cuts from the end of the verified base. A moving compatible factorial chain gives a pointwise loss uniformly on every fine shell even at arbitrarily overdivisible boundaries. Positive local alphabets and the spare-bit cocycle give exact unnormalized alias mass and attenuation on individual blocks. A legal coarse-uniform prefix law with the needed relative weighted escape would suffice under the plateau. Its construction through growing interior jump sizes remains open. A mass-one complex auxiliary measure on legal masks can remove any fixed number of fine aliases using compatible actual factorial spares. Its subexponential cost is uniform, including all overdivisible boundaries, and the two aligned obstruction modes are removable. The absolute overlap on the remaining aliases is unresolved. Compatible signed interpolation now removes growing sets of prescribed aliases. A promoted catalogue supplies wider harmonic aliases with boundary-independent relative values. The unweighted fine-mass minimum and the exact weighted calibration of the promoted catalogue alone show why a substantial earlier coarse allocation and a bound on the actual residual weighted spectrum are still needed. An exact depth-three two-layer replay verifies the absolute weighted test in every boundary class with a compatible 18-site suffix and no complete auxiliary fine fibre.",
         "sources": [
           {
             "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
@@ -323727,27 +323727,27 @@
           },
           {
             "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
-            "sha256": "bbf789538ded0fa74879ba96e2c377226e80cef38a07987af0ecc2dccc60427d",
+            "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed",
             "locator": "Proposition (A porous resultant carry law)."
           },
           {
             "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
-            "sha256": "bbf789538ded0fa74879ba96e2c377226e80cef38a07987af0ecc2dccc60427d",
+            "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed",
             "locator": "Proposition (Actual porous carries can saturate a two-frequency Fourier minor)."
           },
           {
             "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
-            "sha256": "bbf789538ded0fa74879ba96e2c377226e80cef38a07987af0ecc2dccc60427d",
+            "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed",
             "locator": "Proposition (Sparse weighted tails do not follow from the low factorial units)."
           },
           {
             "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
-            "sha256": "bbf789538ded0fa74879ba96e2c377226e80cef38a07987af0ecc2dccc60427d",
+            "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed",
             "locator": "Proposition (Relative Fourier block contraction from conditional branching)."
           },
           {
             "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
-            "sha256": "bbf789538ded0fa74879ba96e2c377226e80cef38a07987af0ecc2dccc60427d",
+            "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed",
             "locator": "Proposition (Exact weighted alias escape for a sparse actual suffix law)."
           },
           {
@@ -323777,31 +323777,51 @@
           },
           {
             "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
-            "sha256": "bbf789538ded0fa74879ba96e2c377226e80cef38a07987af0ecc2dccc60427d",
+            "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed",
             "locator": "Proposition (Exact digit mass for partial transversals)."
           },
           {
             "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
-            "sha256": "bbf789538ded0fa74879ba96e2c377226e80cef38a07987af0ecc2dccc60427d",
+            "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed",
             "locator": "Proposition (A spare factorial attenuates a coarse transversal on each alias)."
           },
           {
             "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
-            "sha256": "bbf789538ded0fa74879ba96e2c377226e80cef38a07987af0ecc2dccc60427d",
+            "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed",
             "locator": "Corollary (A plateau suffix law needs only a relative alias bound)."
           },
           {
             "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
-            "sha256": "bbf789538ded0fa74879ba96e2c377226e80cef38a07987af0ecc2dccc60427d",
+            "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed",
             "locator": "Proposition (Exact removal of finitely many fine aliases)."
           },
           {
             "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
             "sha256": "5ee283e9f3b30c018a0304c37b1e4d8a89c96ab6f50aed0f4f078d5aa951c9cc",
             "locator": "Proposition (Any 125 sites in an ordinary layer cover two digits at 257)."
+          },
+          {
+            "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
+            "locator": "Proposition (Broad harmonic alias removal from a promoted factorial catalogue).",
+            "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed"
+          },
+          {
+            "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
+            "locator": "Proposition (Growing cancellation budget with one site per layer).",
+            "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed"
+          },
+          {
+            "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
+            "locator": "Proposition (Exact minimum of the unweighted fine mass).",
+            "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed"
+          },
+          {
+            "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
+            "locator": "Proposition (Uniform weighted overlap calibration at depth three).",
+            "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed"
           }
         ],
-        "next_action": "Bound the absolute weighted overlap of the actual resultant carry and a compatible suffix on the remaining fine aliases, or construct a coarse-uniform compatible law with relative escape. The arbitrary-deletion two-digit replay reduces the cost of shallow paired covers, but growing interior jumps and the all-divisible bridge beyond depth fifteen still need a proof."
+        "next_action": "Localize the actual weighted bridge–suffix spectrum in the removable aliases and bound its residual absolute mass, or obtain the same bound directly on a compatible coarse allocation. The all-divisible base currently ends at depth fifteen."
       },
       {
         "id": "FACT-ERDOS404-VIRTUAL-PHASE-ENERGY-TRANSFER",
@@ -358920,7 +358940,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
-            "sha256": "bbf789538ded0fa74879ba96e2c377226e80cef38a07987af0ecc2dccc60427d",
+            "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed",
             "locator": "Proposition (A porous resultant carry law)."
           }
         ],
@@ -358941,7 +358961,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
-            "sha256": "bbf789538ded0fa74879ba96e2c377226e80cef38a07987af0ecc2dccc60427d",
+            "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed",
             "locator": "Proposition (Actual porous carries can saturate a two-frequency Fourier minor)."
           }
         ],
@@ -358962,7 +358982,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
-            "sha256": "bbf789538ded0fa74879ba96e2c377226e80cef38a07987af0ecc2dccc60427d",
+            "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed",
             "locator": "Proposition (Sparse weighted tails do not follow from the low factorial units)."
           }
         ],
@@ -358983,7 +359003,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
-            "sha256": "bbf789538ded0fa74879ba96e2c377226e80cef38a07987af0ecc2dccc60427d",
+            "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed",
             "locator": "Proposition (Relative Fourier block contraction from conditional branching)."
           }
         ],
@@ -359004,7 +359024,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
-            "sha256": "bbf789538ded0fa74879ba96e2c377226e80cef38a07987af0ecc2dccc60427d",
+            "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed",
             "locator": "Proposition (Exact weighted alias escape for a sparse actual suffix law)."
           }
         ],
@@ -359166,7 +359186,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
-            "sha256": "bbf789538ded0fa74879ba96e2c377226e80cef38a07987af0ecc2dccc60427d",
+            "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed",
             "locator": "Proposition (Exact digit mass for partial transversals)."
           }
         ],
@@ -359187,7 +359207,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
-            "sha256": "bbf789538ded0fa74879ba96e2c377226e80cef38a07987af0ecc2dccc60427d",
+            "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed",
             "locator": "Proposition (A spare factorial attenuates a coarse transversal on each alias)."
           }
         ],
@@ -359208,7 +359228,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
-            "sha256": "bbf789538ded0fa74879ba96e2c377226e80cef38a07987af0ecc2dccc60427d",
+            "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed",
             "locator": "Corollary (A plateau suffix law needs only a relative alias bound)."
           }
         ],
@@ -359229,7 +359249,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
-            "sha256": "bbf789538ded0fa74879ba96e2c377226e80cef38a07987af0ecc2dccc60427d",
+            "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed",
             "locator": "Proposition (Exact removal of finitely many fine aliases)."
           }
         ],
@@ -359262,6 +359282,100 @@
             "path": "factorial/erdos404_prime257_robust_two_digits.txt",
             "sha256": "148e721217ce874ab5bc103025b8cebdd7dd89b323edc714529663be426277fd",
             "locator": "125-site case and serial replay"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-PROMOTED-HARMONIC-ALIAS-CANCELLATION",
+        "title": "Boundary-independent promoted masks remove broad harmonic Fourier aliases",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "At 257, a fixed compatible 80-site-per-layer pool in a short late band contains many masks with differences of valuation at least J(N-1)+Omega(r/log r) and fixed relative full values in local units. Lagrange interpolation cancels exponentially many consecutive harmonic aliases modulo p^(r−ell), with logarithmic variation o(m/r). This holds at all p^r-divisible boundaries. The remaining weighted mass is unresolved.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
+            "locator": "Proposition (Broad harmonic alias removal from a promoted factorial catalogue).",
+            "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-GROWING-ARBITRARY-FINE-ALIAS-CANCELLATION",
+        "title": "Exponentially many prescribed fine aliases can be removed with compatible spares",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "In sufficiently large geometric blocks at 257, for every fixed gamma<1/4 one spare per selected ordinary layer removes up to p^(gamma R_i) specified fine aliases at log variation o(m/r), uniformly at every p^r-divisible boundary. A residual absolute weighted overlap of exp(−c m/r) off those aliases would suffice. No localization of the actual weighted spectrum is claimed.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
+            "locator": "Proposition (Growing cancellation budget with one site per layer).",
+            "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-UNWEIGHTED-FINE-MASS-MINIMUM",
+        "title": "The legal support determines the minimum unweighted fine Fourier mass",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "For any legal mask support the unweighted fine Fourier mass optimized over complex mass-one measures is q divided by the sum of s/(M−s) across occupied coarse fibres of size s<M, or zero when a full fibre exists. The strict palette-free threshold thus cannot be reached unweighted without a full fibre. For a promoted catalogue alone, the actual weighted overlap is also exact by separated carry translates and is too large.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
+            "locator": "Proposition (Exact minimum of the unweighted fine mass).",
+            "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "CERT-FACT-ERDOS404-UNIFORM-DEPTH3-WEIGHTED-OVERLAP",
+        "title": "Exact two-layer replay verifies the palette-free weighted overlap at 257",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_computation",
+        "scope": "At every 257^3-divisible boundary the two-layer construction has fixed-site-compatible carry and auxiliary laws with absolute weighted fine overlap below 1/256. The exact replay checks all 257 affine boundary classes, including zero, and every low target follows by translation. The auxiliary has no complete fine fibre. This is a fixed-depth verification.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
+            "locator": "Proposition (Uniform weighted overlap calibration at depth three).",
+            "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed"
+          },
+          {
+            "path": "factorial/verify_erdos404_prime257_weighted_overlap.cpp",
+            "locator": "Exact integer convolution replay",
+            "sha256": "7479727d9d06f3d1d8a8d4afe8c9f0d5b62259a91d032c451d4b391cabdc6bf0"
+          },
+          {
+            "path": "factorial/erdos404_prime257_weighted_overlap.txt",
+            "locator": "All 257 affine boundary classes",
+            "sha256": "fe739a4725e053ed9c3890def7bc5e2974a679d78b8ae9602adc80294b3b2568"
           }
         ],
         "independent_replay": false,
@@ -570791,7 +570905,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
-          "sha256": "bbf789538ded0fa74879ba96e2c377226e80cef38a07987af0ecc2dccc60427d",
+          "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed",
           "locator": "Proposition (A porous resultant carry law)."
         }
       },
@@ -570805,7 +570919,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
-          "sha256": "bbf789538ded0fa74879ba96e2c377226e80cef38a07987af0ecc2dccc60427d",
+          "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed",
           "locator": "Proposition (Actual porous carries can saturate a two-frequency Fourier minor)."
         }
       },
@@ -570819,7 +570933,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
-          "sha256": "bbf789538ded0fa74879ba96e2c377226e80cef38a07987af0ecc2dccc60427d",
+          "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed",
           "locator": "Proposition (Sparse weighted tails do not follow from the low factorial units)."
         }
       },
@@ -570834,7 +570948,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
-          "sha256": "bbf789538ded0fa74879ba96e2c377226e80cef38a07987af0ecc2dccc60427d",
+          "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed",
           "locator": "Proposition (Exact weighted alias escape for a sparse actual suffix law)."
         }
       },
@@ -570894,7 +571008,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
-          "sha256": "bbf789538ded0fa74879ba96e2c377226e80cef38a07987af0ecc2dccc60427d",
+          "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed",
           "locator": "Corollary (A plateau suffix law needs only a relative alias bound)."
         }
       },
@@ -571143,7 +571257,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
-          "sha256": "bbf789538ded0fa74879ba96e2c377226e80cef38a07987af0ecc2dccc60427d",
+          "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed",
           "locator": "Proposition (Exact removal of finitely many fine aliases)."
         }
       },
@@ -571316,6 +571430,67 @@
           "path": "plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md",
           "sha256": "a490cf06213f63269ce532070da4f5f4ec6958b1eec82c682433774a5379c150",
           "locator": "Gaussian-to-discrete consequence including the adjoining extension"
+        }
+      },
+      {
+        "id": "FACT-ERDOS404-PROMOTED-HARMONIC-ALIAS-CANCELLATION-ROUTE",
+        "premises": [
+          "FACT-ERDOS404-GEOMETRIC-RESULTANT-WIDTH-SCHEDULE",
+          "FACT-ERDOS404-COMPATIBLE-EXCEPTIONAL-ALIAS-REMOVAL"
+        ],
+        "conclusion": "FACT-ERDOS404-PROMOTED-HARMONIC-ALIAS-CANCELLATION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
+          "locator": "Proposition (Broad harmonic alias removal from a promoted factorial catalogue).",
+          "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed"
+        }
+      },
+      {
+        "id": "FACT-ERDOS404-GROWING-ARBITRARY-FINE-ALIAS-CANCELLATION-ROUTE",
+        "premises": [
+          "FACT-ERDOS404-GEOMETRIC-RESULTANT-WIDTH-SCHEDULE",
+          "FACT-ERDOS404-COMPATIBLE-EXCEPTIONAL-ALIAS-REMOVAL"
+        ],
+        "conclusion": "FACT-ERDOS404-GROWING-ARBITRARY-FINE-ALIAS-CANCELLATION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
+          "locator": "Proposition (Growing cancellation budget with one site per layer).",
+          "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed"
+        }
+      },
+      {
+        "id": "FACT-ERDOS404-UNWEIGHTED-FINE-MASS-MINIMUM-ROUTE",
+        "premises": [
+          "FACT-ERDOS404-PROMOTED-HARMONIC-ALIAS-CANCELLATION",
+          "FACT-ERDOS404-RESULTANT-BRIDGE-HIGH-MOMENTS"
+        ],
+        "conclusion": "FACT-ERDOS404-UNWEIGHTED-FINE-MASS-MINIMUM",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
+          "locator": "Proposition (Exact minimum of the unweighted fine mass).",
+          "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed"
+        }
+      },
+      {
+        "id": "CERT-FACT-ERDOS404-UNIFORM-DEPTH3-WEIGHTED-OVERLAP-ROUTE",
+        "premises": [
+          "FACT-ERDOS404-UNWEIGHTED-FINE-MASS-MINIMUM",
+          "CERT-FACT-ERDOS404-ARBITRARY-125-SITE-LAYER-COVER",
+          "FACT-ERDOS404-MULTIPLE-COMPATIBLE-AUXILIARIES-FINE-FIBRES"
+        ],
+        "conclusion": "CERT-FACT-ERDOS404-UNIFORM-DEPTH3-WEIGHTED-OVERLAP",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
+          "locator": "Proposition (Uniform weighted overlap calibration at depth three).",
+          "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed"
         }
       }
     ],
@@ -916967,7 +917142,7 @@
         },
         {
           "path": "factorial/ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md",
-          "sha256": "bbf789538ded0fa74879ba96e2c377226e80cef38a07987af0ecc2dccc60427d",
+          "sha256": "5c13d6759321300ee0bc434f5fc137086ff562736181d665d7d8ac77b29bf7ed",
           "role": "proof",
           "claims": [
             "FACT-ERDOS404-POROUS-RESULTANT-CARRY-LAW",
@@ -916978,7 +917153,11 @@
             "FACT-ERDOS404-EXACT-POSITIVE-TRANSVERSAL-MASS",
             "FACT-ERDOS404-COARSE-TRANSVERSAL-ALIAS-COCYCLE",
             "FACT-ERDOS404-PLATEAU-RELATIVE-TO-ABSOLUTE-OVERLAP",
-            "FACT-ERDOS404-COMPATIBLE-EXCEPTIONAL-ALIAS-REMOVAL"
+            "FACT-ERDOS404-COMPATIBLE-EXCEPTIONAL-ALIAS-REMOVAL",
+            "FACT-ERDOS404-PROMOTED-HARMONIC-ALIAS-CANCELLATION",
+            "FACT-ERDOS404-GROWING-ARBITRARY-FINE-ALIAS-CANCELLATION",
+            "FACT-ERDOS404-UNWEIGHTED-FINE-MASS-MINIMUM",
+            "CERT-FACT-ERDOS404-UNIFORM-DEPTH3-WEIGHTED-OVERLAP"
           ],
           "dependencies": [],
           "gaps": [],
@@ -917070,6 +917249,46 @@
               "title": "Proposition (Exact removal of finitely many fine aliases).",
               "nodes": [
                 "FACT-ERDOS404-COMPATIBLE-EXCEPTIONAL-ALIAS-REMOVAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Broad harmonic alias removal from a promoted factorial catalogue).",
+              "kind": "proposition",
+              "line": 649,
+              "title": "Proposition (Broad harmonic alias removal from a promoted factorial catalogue).",
+              "nodes": [
+                "FACT-ERDOS404-PROMOTED-HARMONIC-ALIAS-CANCELLATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Growing cancellation budget with one site per layer).",
+              "kind": "proposition",
+              "line": 727,
+              "title": "Proposition (Growing cancellation budget with one site per layer).",
+              "nodes": [
+                "FACT-ERDOS404-GROWING-ARBITRARY-FINE-ALIAS-CANCELLATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Exact minimum of the unweighted fine mass).",
+              "kind": "proposition",
+              "line": 767,
+              "title": "Proposition (Exact minimum of the unweighted fine mass).",
+              "nodes": [
+                "FACT-ERDOS404-UNWEIGHTED-FINE-MASS-MINIMUM"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Uniform weighted overlap calibration at depth three).",
+              "kind": "proposition",
+              "line": 816,
+              "title": "Proposition (Uniform weighted overlap calibration at depth three).",
+              "nodes": [
+                "CERT-FACT-ERDOS404-UNIFORM-DEPTH3-WEIGHTED-OVERLAP"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -917918,6 +918137,30 @@
           ],
           "statements": [],
           "explanation": "Checker or retained replay evidence for the scoped comparison."
+        },
+        {
+          "path": "factorial/verify_erdos404_prime257_weighted_overlap.cpp",
+          "sha256": "7479727d9d06f3d1d8a8d4afe8c9f0d5b62259a91d032c451d4b391cabdc6bf0",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-UNIFORM-DEPTH3-WEIGHTED-OVERLAP"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Uniform depth-three bridge–suffix weighted overlap, with compatible factorial masks."
+        },
+        {
+          "path": "factorial/erdos404_prime257_weighted_overlap.txt",
+          "sha256": "fe739a4725e053ed9c3890def7bc5e2974a679d78b8ae9602adc80294b3b2568",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-UNIFORM-DEPTH3-WEIGHTED-OVERLAP"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Uniform depth-three bridge–suffix weighted overlap, with compatible factorial masks."
         }
       ]
     },

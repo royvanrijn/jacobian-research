@@ -644,3 +644,221 @@ the compatible auxiliary measure. With the empty-mask palette
 \(\{0\}\) the threshold is \(1/(M-1)\), provided the entire site
 pool still admits a common witness. A bound on the remaining raw
 mass and a bridge beyond the verified depth-fifteen base remain open.
+
+### A boundary-independent catalogue of promoted masks
+
+**Proposition (Broad harmonic alias removal from a promoted factorial catalogue).**
+Use the geometric depth blocks at \(p=257\). For all sufficiently
+large blocks with initial depth \(R_i\), take
+\[
+ L=p\left\lfloor\frac{R_i}{16p\log_p R_i}\right\rfloor,\qquad
+ D=J(2L-1),\qquad \ell=\lfloor L/64\rfloor .
+\]
+Assume the layer budgets leave 80 sites in each unprotected ordinary
+layer of \([N-2L,N-L)\), disjoint from the other reservoirs. The
+entire selection of 80 per layer must fit the simultaneous-witness
+budget. Then there is a catalogue of at least \(p^{L/200}\) masks
+with relative values in the ideal \(p^{e_*+\ell}\), where
+\(e_*=J(N-1)-J(E)\) is measured in suffix units. The relative values
+are pairwise distinct at every fine character and in local units
+are independent of \(N\) at full precision. This holds for every
+positive \(p^r\)-divisible endpoint in the block.
+
+Put \(A=N-2L\). The selected layers are beyond the frozen tail,
+after the carry cut, and in disjoint reverse bands as \(i\) varies.
+At large \(i\) the reservation count leaves at least \(0.98L/p\)
+unprotected layers. This follows from density less than \(1/100\)
+and error \(O_p(\sum_{j\le\log_p(2L)}U_j)=o(L)\).
+Normalize by \(A!\). For offsets \(0\le j<L\) set
+\(P_j(X)=\prod_{k=1}^j(X-2L+k)\), including \(P_0=1\).
+At \(X=0\) the magnitudes grow by factors at least \(L+1\).
+A nonempty ternary difference at zero is therefore nonzero
+and has magnitude below \(2(2L)^L<p^{\lfloor R_i/2\rfloor}\).
+It follows that distinct masks give distinct sums modulo
+\(p^{\lfloor R_i/2\rfloor}\) at every \(p^r\)-divisible \(N\).
+
+Group the masks by \(P_I(0)\bmod p^{D+\ell}\) and
+\(P'_I(0)\bmod p^D\), where \(P_I=\sum_{j\in I}P_j\).
+The number of possible labels is at most \(p^{2D+\ell}\),
+with \(2D+\ell\le L/32\). There are at least
+\(2^{80\cdot0.98L/p}\) masks. Using \(2^{25}>p^3\), some
+class contains at least \(p^{L/200}\) masks.
+For masks in that class
+\[
+ P_I(N)-P_{I'}(N)\equiv P_I(0)-P_{I'}(0)\pmod{p^{D+r}} .
+\]
+The linear term vanishes by the derivative guard and the rest
+by \(2r\ge D+r\). On changing to suffix units the multiplier has
+valuation \(e_*-D\). Each nonzero difference has valuation in
+\([e_*+\ell,\ e_*-D+\lfloor R_i/2\rfloor)\), strictly below
+\(e_*+s_i+1\), the smallest fine conductor exponent. The asserted
+pairwise distinction and independence in local units follow.
+
+Fix a fine character \(a_0\) and select \(2K+1\) catalogue
+values \(x_j\), where \(2K+1\le p^{L/200}\). Put
+\(b=r-\ell\). After removing the common phase, the values
+\(z_j=\exp(2\pi i a_0(x_j-x_0)/Q)\) are distinct \(p^b\)-th
+roots of unity. By Lagrange interpolation, the coefficient
+of \(Z^K\) of any polynomial of degree at most \(2K\)
+is a linear combination of its values at the \(z_j\).
+Multiplying the coefficient of each value by \(z_j^K\)
+defines a mass-one complex measure \(\sigma\) on the
+actual masks. Indeed testing the monomials \(Z^{K+k}\)
+gives \(\sum_j\sigma(x_j)z_j^k=\mathbf 1_{k=0}\) for
+\(-K\le k\le K\). It follows that \(\widehat\sigma\)
+vanishes on all aliases of \(k a_0\bmod p^b\) for
+\(0<|k|\le K\). The common phase at \(x_0\) does not
+affect the zeros even if it varies within an alias.
+
+Distinct nodes have separation at least \(4/p^b\).
+The coefficient of \(Z^K\) in each Lagrange polynomial
+has magnitude at most \(\binom{2K}{K}(p^b/4)^{2K}\).
+Thus \(\|\sigma\|_1\le p^{O(Kb)}\). Taking
+\(K=\lfloor p^{L/500}\rfloor\) keeps the resulting
+logarithmic cost \(O(Kb)=o(m/r)\) at the geometric
+resultant scale \(m\). All masks use the same fixed
+pool, so the site charge in the simultaneous-witness
+requirement is independent of \(K\). For any compatible
+independent auxiliary law \(\nu_0\), the absolute overlap of
+\(\eta\) and \(\nu_0*\sigma\) on fine characters is bounded by
+the overlap of \(\eta\) and \(\nu_0\) off these aliases times
+\(p^{O(Kb)}\). The catalogue gives no estimate on which
+aliases carry the significant unconditional mass.
+
+**Proposition (Growing cancellation budget with one site per layer).**
+For every fixed \(0<\gamma<1/4\) and all sufficiently large
+geometric blocks at \(257\), let \(K=\lfloor p^{\gamma R_i}\rfloor\)
+and \(D_0=4pK\). Put \(b=r+J(D_0+p)\).
+With one spare site per unprotected ordinary layer in the
+reverse band \([D_0/2,D_0]\), one can remove any \(K\)
+specified fine aliases modulo \(p^b\) by a mass-one
+complex measure on compatible masks, with variation
+\[
+                  p^{O_p(Kr+K^2)} = \exp(o(m/r)).
+\]
+The entire site pool consists of at most one spare per
+layer, disjoint from the other auxiliary and palette sites.
+It must fit the incremental block budget together with
+those sites, independently of how many masks are compared
+in the witness argument.
+
+The band contains \(2K+O(1)\) ordinary layers, of which
+at most a \(1/100+o(1)\) fraction are protected by the
+reservation count. These bands are disjoint across large
+blocks, after the carry cut and beyond the frozen tail.
+Use different available layers for the different aliases.
+At reverse distance \(d\), any fine character of conductor
+\(p^{e_*+t'}\) has phase of exact denominator \(p^{t'+J(d)}\),
+where \(s_i<t'\le r\). This phase is nonzero and constant
+modulo one on the alias. Its sine magnitude is at least
+\(2/p^b\). The single-site cancelling factor defined above
+has variation at most \(p^b\). Their product has variation
+at most \(p^{Kb}\), and \(Kb=O_p(Kr+K^2)\).
+The geometric lower bound on \(m\) makes this exponent
+\(o(m/r)\) for \(\gamma<1/4\). The argument uses the
+actual valuation identity \(v_p(N-d)=v_p(d)\) at all
+\(p^r\)-divisible boundaries. Here \(b\le b_*\) for large
+blocks, though these aliases are finer than those of the
+promoted catalogue. Consequently a residual overlap of
+\(\exp(-c m/r)\) off at most \(K\) of these aliases would
+survive their removal and pass the palette-free test.
+
+### The limit of unweighted cancellation on a fixed support
+
+**Proposition (Exact minimum of the unweighted fine mass).**
+Let \(Q=qM\) with \(M>1\) and let \(S\ne\varnothing\) be a possible
+auxiliary support, with \(s_c=\#\{x\in S:x\equiv c\bmod q\}\).
+Over all complex measures \(\nu\) of mass one on \(S\),
+\[
+ \min_\nu \sum_{M\nmid a}|\widehat\nu(a)|^2
+ = \frac{q}{\displaystyle\sum_{c:s_c>0} s_c/(M-s_c)}
+\]
+if all the \(s_c\) are less than \(M\), and the minimum is
+zero if some \(s_c=M\). In particular the unweighted strict
+palette-free threshold \(1/(M-1)\) is attainable precisely
+when the support already contains a complete fine fibre.
+
+Write \(v_c=\sum_{x\equiv c\bmod q}\nu(x)\). Parseval on
+the full group and then on the coarse group gives the fine
+sum as \(q\sum_c (M\sum_{x\equiv c}|\nu(x)|^2-|v_c|^2)\).
+For fixed \(v_c\) this is minimized by equal weights on that
+fibre, giving \(q\sum_{c:s_c>0}(M/s_c-1)|v_c|^2\).
+Weighted Cauchy–Schwarz under \(\sum_c v_c=1\) gives the
+formula, with equality for \(v_c\) proportional to
+\(s_c/(M-s_c)\) when no fibre is complete.
+In that case \(\sum_c s_c/(M-s_c)\le q(M-1)\).
+A uniform complete fibre gives zero.
+
+There is an exact weighted calibration for the promoted
+catalogue alone. Let \(\eta\) be the actual resultant carry
+law. If \(\zeta\) guard digits were divided out at the cut,
+the resultant separation proves injection modulo \(p^{g-\zeta}\)
+in suffix units. Here \(g\le F/2+1\le F-r+\ell=e_*+\zeta+\ell\)
+for large blocks, using \(F\) for the full exponent in the
+original window. Thus the support is injective modulo
+\(p^{e_*+\ell}\). If \(\nu\) is based only on
+the promoted catalogue, it is supported in one class modulo
+\(p^{e_*+\ell}\) and is coarse-injective. The translates in
+\(\eta*\widetilde\nu\) by different carries are disjoint even
+modulo \(q\), since \(e_*+\ell<\log_p q\). Within each
+translate the coarse projection is injective as well. Hence
+\[
+ \sum_{M\nmid a}|\widehat\eta(a)\widehat\nu(a)|^2
+       =(M-1)q\,\|\eta\|_2^2\|\nu\|_2^2.
+\]
+In particular, on the geometric schedule the promoted catalogue
+alone cannot meet \(1/(M-1)\). The logarithms of the respective
+support sizes are \(O(m)\) and \(O(L)\), while \(\log q=\Theta_p(U_r)\).
+An earlier suffix allocation with substantial coarse support is
+needed for the weighted test.
+
+### An exact weighted replay on two factorial layers
+
+**Proposition (Uniform weighted overlap calibration at depth three).**
+At \(p=257\), consider width \(2p\) at any positive
+\(p^3\)-divisible endpoint \(N\) and cut at \(E=N-p\).
+In suffix units take \(Q=p^3\), \(q=p^2\), and \(M=p\).
+There are compatible laws \(\eta,\nu\) from actual binary
+masks such that the weighted fine mass is below \(1/(p-1)\)
+for every target and every boundary class. The auxiliary
+support has at most 12 points in any fine fibre.
+
+In the first layer, reserve the nine ordinary anchors at
+offsets \(4,9,43,115,143,165,199,211,234\) relative to \(N-2p\).
+Use the first 26 remaining sites for the carry law. Select
+a uniformly random mask conditional on its sum being zero
+modulo \(p\). This leaves 261,185 masks. For any target
+use a fixed anchor mask that gives its low digit.
+This only translates the carry law obtained after dividing
+by \(E!/(N-2p)!\) and does not change its Fourier magnitudes.
+Use fair bits on the first 18 sites of the last layer for
+\(\nu\). All auxiliary masks use only those 18 sites, so
+any \(p\) of them can share a coarse witness through \(p^2\)
+on the complement. This uses the
+[arbitrary-deletion two-digit replay](ERDOS_404_PROJECTED_TERMINAL_ROWS.md#positive-local-alphabets-for-two-and-three-digits).
+
+The [exact replay](verify_erdos404_prime257_weighted_overlap.cpp)
+computes the first-layer factorial weights modulo \(p^4\).
+The quotient \(u=N/p^3\bmod p\) includes the higher-valuation
+class \(u=0\). The normalization at \(E\) divides out the
+one factor of \(p\) and then uses the exact remaining unit.
+The final-layer weights are the specialization at zero
+modulo \(p^3\). For each \(u\), the program computes the
+integer convolution of the carry counts and reflected
+auxiliary counts by packed multiplication. The packing
+base exceeds the maximum possible coefficient. If \(T\)
+is the total count and \(C,\bar C\) are the counts at full
+and coarse precision after the convolution, the weighted
+fine mass is exactly
+\[
+                \frac{Q\sum_x C(x)^2-q\sum_b\bar C(b)^2}{T^2}.
+\]
+The verifier tests the strict inequality after clearing
+denominators. The [largest replayed value](erdos404_prime257_weighted_overlap.txt)
+is \(2808379729290158770/4687878066525542809600\), attained at
+\(u=220\). The unweighted minimum for the same auxiliary
+support is at least \((257-12)/12\) by the fibre-size bound.
+This calibrates the palette-free lift at a
+fixed depth, with inherited-site freedom from the
+arbitrary-deletion witness. It gives no growing-depth
+estimate for the same mass.

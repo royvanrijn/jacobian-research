@@ -1,0 +1,22 @@
+Exact palette-free weighted overlap in a two-layer factorial window at p=257
+
+Replay from the repository root with GMP 6.3.0
+  g++ -std=c++20 -O3 -Wall -Wextra research/factorial/verify_erdos404_prime257_weighted_overlap.cpp -lgmpxx -lgmp -o /tmp/erdos404-weighted-overlap
+  /tmp/erdos404-weighted-overlap
+
+The program accepts one boundary digit u as its sole argument.
+The following command replays all boundary classes in parallel.
+  seq 0 256 | xargs -P 12 -n 1 /tmp/erdos404-weighted-overlap
+
+Boundary classes: 257
+Threshold failures: 0
+Carry masks in each class: 261185
+Auxiliary masks: 262144
+Largest auxiliary fine fibre: 12
+
+u=220 carry masks 261185, full square 276336323492916, coarse square 70975915497271682, weighted fine mass 2808379729290158770/4687878066525542809600, passes principal threshold 1
+u=0 carry masks 261185, full square 276244831675054, coarse square 70975915497271682, weighted fine mass 1255343358252578604/4687878066525542809600, passes principal threshold 1
+
+The first row gives the maximum; the second includes every boundary of higher valuation.
+SHA-256 of the 257 lines beginning u=, in numeric u order with LF endings:
+1fcad4fd82fdfd5ea298309d53fd715da87585a664c6617cae420ebbaf95cfe9
