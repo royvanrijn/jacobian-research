@@ -1245,6 +1245,13 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | The repaired priced phase proof covers more adjoining slabs | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
 | The direct balanced three-cell comparison reaches 12201/16000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
 | Balanced low-influence three-candidate plurality attains the limiting optimum through 12201/16000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
+| A common clock realization and weighted balance repair sharpen the near-one localization rate | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_PACKED_SCORE_ROUNDING.md) |
+| One microscopic tripod pose suffices in every local stress and score window | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_LOCAL_CHART_FIT.md) |
+| Short crossings give the binary collar with smaller absolute support | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_SHORT_COLLAR.md) |
+| The balanced three-cell near-one theorem holds on a wider explicit interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_NUMERIC_THRESHOLD.md) |
+| The repaired priced phase proof covers thirteen more adjoining slabs | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
+| The direct balanced three-cell comparison reaches 763/1000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
+| Balanced low-influence three-candidate plurality attains the limiting optimum through 763/1000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
 | The planar centroid deficit gives an explicit quadratic perimeter stability bound | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_PACKED_SCORE_ROUNDING.md) |
 | The physical junction controls the midpoint-density replacement error | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_GOOD_SHELL.md) |
 | The balanced three-cell near-one theorem holds on a wider explicit interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_NUMERIC_THRESHOLD.md) |

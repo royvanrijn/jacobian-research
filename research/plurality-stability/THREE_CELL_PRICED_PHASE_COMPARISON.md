@@ -327,6 +327,22 @@ simplex optimality and uniqueness for every
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_ellipsoidal_priced_phase.py --verify research/plurality-stability/three_cell_ellipsoidal_priced_phase_further_verification.json.xz --workers 4
 ~~~
 
+## Adjoining extension through \(763/1000\)
+
+Thirteen rational slabs cover
+\([12201/16000,763/1000]=[0.7625625,0.763]\).
+Their fixed-field replay verifies the exact adjoining endpoints
+and bounds the largest comparison norm by \(1.991016316<1.999\).
+The adjoining direct comparisons give unrestricted three-cell
+simplex optimality and uniqueness for every
+\(0<\rho\le763/1000\).
+
+[Adjoining rate receipt through 0.763](three_cell_ellipsoidal_priced_phase_to_763_verification.json.xz)
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_ellipsoidal_priced_phase.py --verify research/plurality-stability/three_cell_ellipsoidal_priced_phase_to_763_verification.json.xz --workers 7
+~~~
+
 ## Gaussian-to-discrete consequence of the current direct interval
 
 For every fixed positive correlation in the proved range, the

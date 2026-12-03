@@ -220,3 +220,87 @@ Converting the sum of cell boundary measures to counting
 each interface once with the planar Gaussian density gives
 at least \(G/600\). This implies (PSR3).
 [Heilman, Theorem 1.6](https://arxiv.org/html/1901.03934)
+
+## Weighted translation repair
+
+The square repair above can be replaced by a single translated clock
+realization. For every actual balanced planar maximizer and
+\(0<e\le10^{-1200}\), the improved estimate is
+\[
+           d(A,\operatorname{Orb}T)\le 10^{280}e^{99/200}.
+                                                                  \tag{PSR4}
+\]
+In particular, \(e\le10^{-3360}\) suffices for mismatch \(10^{-1383}\).
+
+Write \(P_*=\mathcal P_\gamma(T)\), let \(B_0\) be the clipped clock
+realization used above, and let \(\Delta=d(A,B_0)\). For every such
+realization of finite perimeter the unequal-mass perimeter profile gives
+\[
+                     \mathcal P_\gamma(B_0)\ge P_*-200\Delta .
+                                                                  \tag{PSR5}
+\]
+In fact its volume vector differs from the balanced vector by Euclidean
+norm at most \(\sqrt2\Delta\). If \(\Delta\le1/200\), the Gaussian mass
+map of \(T+z\) realizes these volumes at some \(|z|\le10\Delta\).
+Use the same inverse-derivative and Hessian bounds as in (CSP11)
+with \(T\) as the partition being translated and the volume vector of
+\(B_0\) as the target. For \(\Delta\le1/200\) the contraction stays in
+\(B_{1/16}\), since \(4\sqrt2\Delta+(\sqrt2/4)/16<1/16\). The
+Gaussian multi-bubble theorem gives
+\(\mathcal P_\gamma(B_0)\ge\mathcal P_\gamma(T+z)\) at those volumes.
+Put \(W(r)=(r+1/16)\exp(r/16)\). The mean-value bound for a translation's
+density factor gives
+\(\mathcal P_\gamma(T+z)\ge P_*-|z|\int W\,d\mathcal P_\gamma(T)\).
+The integral is below \(4\) by integrating on the three rays, using
+\(W(r)\le2(1+r)\exp(r^2/16)\).
+For \(\Delta>1/200\) the lower bound (PSR5) follows from
+\(P_*<1\). This establishes (PSR5) for every outcome.
+[Milman–Neeman, Theorems 1.1–1.2](https://arxiv.org/html/1805.10961v3)
+· [Mass translation and weighted repair (CSP11)](THREE_CELL_SMOOTHED_SCORE_PENALTY.md#exact-balance-by-translation-under-coarse-localization)
+
+For \(10^{-(n+1)}<e\le10^{-n}\), \(n\ge1200\), put
+\(K_n=10^{530}(n+1)^6\). The same clipped clock estimates before
+balancing give
+\(\mathbb E\Delta\le5e\) and \(\mathbb E\mathcal P_\gamma(B_0)
+\le P_*+K_n e<2\).
+They also bound the expected perimeter density by \(40/e\)
+pointwise. This follows on each binary or triple region from
+the bound \(\sum|\nabla q_i|\le(2/Z)\sum|\nabla v_i|\) used
+above and is valid for weighted integrals by exhaustion.
+Therefore, with \(R=4\sqrt{n+1}\) and \(P_W=\int W\,d\mathcal P_\gamma(B_0)\),
+\[
+ \mathbb E P_W\le 2W(R)+\frac{40}{e}
+                         \int_{|x|>R} W(|x|)\,d\gamma_2
+                  \le3\cdot10^{n/100}.
+\]
+Indeed \(W(r)\le\exp(r^2/8)\) for \(r\ge4\), by the value
+and the logarithmic derivative at and above four. Thus the tail
+integral is at most \((4/3)\exp(-6(n+1))\).
+Also \(R/16\le n/100\) and \(R+1/16\le5(n+1)\le10^{n/200}\),
+and \(\exp(2)<10\), so \(W(R)\le10^{n/100}\).
+
+Apply Markov's inequality to the three nonnegative variables
+\(\Delta,\ \mathcal P_\gamma(B_0)-P_*+200\Delta,\ P_W\).
+There is a common realization with
+\[
+  \Delta\le20e,\qquad
+  \mathcal P_\gamma(B_0)-P_*+200\Delta\le8K_n e,\qquad
+  P_W\le12\cdot10^{n/100}.
+\]
+Each threshold is at least four times the corresponding expectation.
+Apply (CSP11) to this realization using the initial coarse alignment
+\(d(A,T)\le10^{-8}\), and translate it by \(|z|\le10\Delta\) to obtain
+a balanced \(B\). The perimeter repair costs at most \(10\Delta P_W\).
+The label mismatch from the translation is at most \(32|z|P_W\)
+by the interface sweep bound, using
+\(\exp(r/16)\le16W(r)\) and allowing both changed indicators.
+Since \(8K_n\le10^{538+n/100}\) and
+\(10^{n/100}e\le e^{99/100}\), these bounds imply
+\[
+ \mathcal P_\gamma(B)-P_*\le10^{539}e^{99/100},\qquad
+ d(A,B)\le10^5e^{99/100}.
+\]
+Here the polynomial bound for \(K_n\) follows at \(n=1200\)
+and then from \(((n+2)/(n+1))^{600}<10\).
+Using (PSR3) on the balanced \(B\) proves (PSR4).
+[Exact scalar checks](check_three_cell_packed_weighted_rounding.py)
