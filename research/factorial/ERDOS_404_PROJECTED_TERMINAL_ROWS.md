@@ -3674,6 +3674,410 @@ gap of \(p^{-O_p(r/\log r)}\).
 Both estimates still require an auxiliary support near the
 stated saturation level and the compatible palette.
 
+**Proposition (A short nonzero fine translation detects a remainder in the fibre cap).**
+Suppose all carries \(X\) fail with the reserved singleton
+choices \(0,w_1,\ldots,w_\ell\) available. As in the
+reserved-site test, assume a palette and the available
+common witnesses bound \(S-(X-\{0,w_1,\ldots,w_\ell\})\)
+by \(t\) points per coarse fibre. Take any coset \(C\)
+of a subgroup containing \(H\) and all the reserved
+weights, and any \(U\subseteq (S-X)\cap C\). Let \(q_C\)
+be the number of coarse labels in \(C\) and put
+\(B=tq_C-|U|\). Suppose an integer combination
+\(g=\sum_j c_j w_j\) belongs to \(H\), has order \(d\),
+and has word length \(K=\sum_j|c_j|\). If \(a=t\bmod d>0\),
+failure forces
+\[
+                            B\ge\frac{q_C}{K+1/a}.
+\]
+
+Both \(U\) and \(U+w_j\) are in the same capped set
+inside \(C\), so their symmetric difference has at most
+\(2B\) elements. This bound also holds for translation
+by \(-w_j\). Hence
+\(\lvert U\mathbin{\triangle}(U+g)\rvert\le2KB\).
+Translation by \(g\) preserves the coarse labels.
+A fibre that changes contributes at least two elements
+to the symmetric difference, so at most \(KB\) fibres
+change. Every invariant fibre is a union of
+\(d\)-cycles, and therefore has size at most \(t-a\).
+At most \(B/a\) fibres can be invariant. Summing the
+two counts gives the inequality. In particular with
+the empty-mask palette \(t=M-1\), every nonzero
+fine translation qualifies since its order is a power
+of \(p\) greater than one.
+
+**Corollary (A polynomial word and local defect allowance with a lagged cover).**
+In the geometric schedule at \(p=257\), let \(R=R_i\)
+and \(R\le r<4R\). Suppose the earlier same-endpoint
+cover depth \(s\) satisfies \(s\le R/3\), as with
+\(s=R_{i-1}-1\) when the preceding two depth blocks
+are available. For all sufficiently large \(R\) and
+every \(p^r\)-divisible boundary, one reserved site
+per selected unprotected layer gives a fine
+translation of order at least \(p^{r-s-\lceil R/32\rceil+1}\)
+with word length \(O_p(R^{2p+1})\).
+The layers used by different geometric blocks for
+this construction are disjoint. The result uses one
+additional charge in the selected layers and assumes
+that charge is available.
+
+Set \(X_0=p\lfloor R/(2p\log_p R)\rfloor\) and use
+the reverse band \([X_0,2X_0)\), well after the earlier
+carry cut and beyond the frozen tail. The geometric
+reservation count leaves at least \(0.98 X_0/p\)
+unprotected whole ordinary layers there. Select one
+surviving site in each. Let \(d_0>\cdots>d_m\)
+be the chosen reverse offsets and write
+\(A_j=d_0!/d_j!\), so \(A_0=1\).
+Every gap \(u_j=d_j-d_{j+1}\) gives the integer radix
+\(A_{j+1}/A_j\ge X_0^{u_j}\). Use digit bounds
+\(0\le c_j<X_0^{\min(2p,u_j)}\) for \(0\le j<m\)
+and set the last digit to zero. The resulting integer
+sums \(\sum_j c_j A_j\) are distinct and in
+\([0,A_m)\) by the divisibility chain.
+
+The sum of the truncated gaps is
+at least \(mp-(p-1)\). Indeed if two successive
+selected layers differ by \(b\) in their layer numbers,
+then \(u_j\le (b+1)p-1\), and the loss on truncation
+is at most \((b-1)p\). Subtract these losses from the
+span between the extreme sites, which is at least
+\(p\) times the difference of the extreme layer
+numbers minus \(p-1\). Consequently the number of
+sums is at least \(p^{0.485R}\) for large \(R\),
+while \(A_m\le(2X_0)^{X_0}\le p^{0.51R}\).
+
+In the units of the earliest selected factorial,
+the coarse precision is \(p^k\) with \(k=s+J(d_0)\).
+Put \(a=\lceil R/32\rceil\).
+If all pairs of sums agreeing modulo \(p^k\)
+also agreed modulo \(p^{k+a}\), they could occupy
+at most \(p^k\) classes of the latter modulus. Their
+total count would then be at most
+\(p^k+A_m/p^a<p^{0.485R}\), since
+\(J(d_0)=O_p(R/\log R)\) and \(s\le R/3\).
+Thus two sums differ with valuation in \([k,k+a)\).
+Use the corresponding signed digit differences,
+adjusted by \((-1)^{d_0-d_j}\), as coefficients on the
+physical weights. After normalizing by the earliest
+selected factorial, the exact weights agree with
+\((-1)^{d_0-d_j}A_j\bmod p^r\), and \(k+a<r\).
+The integer difference therefore gives the same
+valuation at every actual boundary, including the
+overdivisible ones. The word length is bounded by
+\(mX_0^{2p}\).
+
+The subgroup containing all reserved weights can be
+taken to be \(p^{e_*-J(d_0)}G\). A coset of it has
+\(q_C=p^k=p^{s+O_p(r/\log r)}\) coarse labels. For a
+compatible support with empty-mask palette, or any
+cap \(t\) with \(p^{r-s-a+1}\nmid t\), the proposition
+allows a deficit less than \(q_C/(1+K)\) in just
+one such coset. The earlier theorem requires a
+simultaneously available coarse witness or its
+pairwise-clique variant in that coset. The
+construction of a support within this deficit
+remains open.
+
+
+**Corollary (An adaptive earlier depth gives a polynomial generator).**
+In block \(i\ge2\) take the preliminary depth
+\(s_0=R_{i-1}\) in the preceding block and construct
+the polynomial word above independently of the final
+coarse cutoff. Its actual valuation in suffix units
+is \(e_*+s\), with
+\[
+           s_0\le s<s_0+\lceil R_i/32\rceil<R_i.
+\]
+Use that depth \(s\) for the earlier same-endpoint
+cover. The word now generates the fine group itself.
+The previous-block width and inherited deletion budget
+are the same at all candidate depths \(s\). The
+safe-window construction and signed-box comparison
+can therefore use this adaptive cutoff: the older
+window remains within the same cap, and \(F-(r-s)\)
+still exceeds the comparison exponent. This uses all
+the earlier-depth covers in the preceding block
+under the required inherited deletions.
+
+In the local coarse coset of order
+\(q_C=p^{s+J(d_0)}\), a compatible support within
+\(q_C/(K+1/t)\) of the cap \(tq_C\) now forces a lift
+for any \(1\le t<M\), with \(K=O_p(R_i^{2p+1})\).
+Indeed the reserved word has order \(M=p^{r-s}\),
+so the remainder in the fibre-cap test is \(t\).
+The auxiliary supports and common witnesses must use
+the resulting cutoff. The improved tolerance uses
+only singleton choices on the reserved sites.
+
+
+**Proposition (Short fine generators on a local coarse coset).**
+Use the geometric block schedule at \(p=257\), with
+\(s_i=R_i-1\), suffix cut \(E\), and
+\(e_*=J(N-1)-J(E)\). In every sufficiently large block,
+uniformly over positive \(p^r\)-divisible boundaries and allowed
+inherited deletions, a reserved pool of actual factorial sites
+after the cut supplies a signed integer combination of valuation
+\(e_*+s_i\) and coefficient sum in absolute value at most
+\(K=p^{O_p(r/(\log r)^4)}\). It uses at most two sites in
+any ordinary layer, with each layer charged to at most one block.
+It requires the corresponding spare deletion charges. All pool
+weights lie in \(G_0=p^{e_*-J(d_0)}G\) for a reverse site
+distance \(d_0=O_p(r/\log r)\).
+
+Keep the common-witness assumptions of the reserved-site
+proposition, excluding the whole new pool from the witnesses,
+auxiliary masks and palette. If all actual carries fail, then for
+any \(X_0\subset X\), any coset \(C\) of \(G_0\), and any
+\(U\subset (S-X_0)\cap C\),
+\[
+       t p^{s_i+J(d_0)}-|U|\ \ge\ \frac{|U|}{tK}.
+\]
+The same statement holds with \(C=G\) and \(q\) in place of
+\(p^{s_i+J(d_0)}\).
+
+An ordinary layer at reverse layer distance \(d\in p\mathbb Z\)
+is \([N-d-p,N-d)\). A site \(n\) in this layer has reverse
+site distance \(d'=N-1-n\in[d,d+p-1]\), so \(J(d')=J(d)\).
+List the unprotected ordinary layers beyond the frozen tail
+in order of increasing \(d\). The list is defined by the schedule
+in reverse distances. A protected interval at endpoint distance
+\(t'\) can affect only layers with \(d\ge t'\), and its depth
+is \(v_p(t')\) throughout the relevant range \(t'<p^r\).
+Thus the list up to that range agrees for all actual boundaries
+and blocks that include it.
+
+Assign the layer of list index \(\ell\ge1\) to block \(i\) if
+\[
+ \ell\equiv 2^k+2^{k+1}(i-2^k)\pmod{2^{2k+1}},
+ \qquad k=\lfloor\log_2 i\rfloor .
+\]
+The lowest nonzero binary digit forces \(k\), and the next
+\(k\) digits force \(i\), so the assignments are disjoint.
+A block's layers recur at gaps of at most \(2i^2\) in the list.
+
+Take \(X_i=16R_i/\log_p R_i\), rounded to a multiple of \(p\).
+For any interval of reverse distances of length \(L\) in
+\([0,3X_i]\), the excluded length is at most
+\[
+ L\sum_{j\ge2}\frac{U_j}{p^j}
+ + O_p\!\left(1+\sum_{2\le j\le\log_p(3X_i+p)} U_j\right).
+\]
+Indeed, for each depth \(j\) the possible endpoints of
+overlapping reservations lie in an interval of length
+\(L+U_j+O(p)\) and are spaced by at least \(p^j\).
+The frozen tail adds a fixed length to the error. The
+reservation fraction is below \(1/100\), and the envelope
+\(U_j\le p^j/j^4\) beyond the finite base bounds the error by
+\(O_p(1+X_i/(\log X_i)^4)\). The block's layers therefore
+have gaps, including the initial gap from zero, at most
+\[
+                  G_i=O_p(X_i/(\log X_i)^4+i^2+1)
+\]
+in this range. They are after the carry cut and have ample
+surviving sites under the inherited deletion allowance.
+
+Choose one surviving site in each such layer in \([X_i,2X_i]\),
+with reverse site distances \(d_0>d_1>\cdots>d_L\). Write
+\(w_d=(N-1-d)!/E!\) for a site's normalized weight.
+Set \(u=v_p(N)-s_i\). If \(u>J(d_0)\), use the weights
+of this chain. The constant of the polynomial ratio
+\(w_{d_j}/w_{d_0}\) is
+\[
+            a_j=(-1)^{d_0-d_j}d_0!/d_j! .
+\]
+The numbers \(|a_j|\) form a divisibility chain beginning at
+one. Its final member exceeds \(p^{s_i+J(d_0)}\), since the
+span of reverse distances is \(X_i-O_p(G_i+p)\) and each
+factor in that span is at least \(X_i\). Integer mixed-radix
+division therefore writes \(p^{s_i+J(d_0)}=\sum_j c_j a_j\)
+with \(\sum_j|c_j|\le L\max_{j<L}|a_{j+1}/a_j|\).
+The logarithm base \(p\) of this bound is
+\(O_p(\log X_i+(G_i+p)\log X_i)=O_p(r/(\log r)^4)\).
+Each actual polynomial ratio agrees with its constant modulo
+\(p^{v_p(N)}\), and \(s_i+J(d_0)<v_p(N)\). Thus
+\(\sum_j c_jw_{d_j}\) has valuation \(e_*+s_i\).
+
+If \(u\le J(d_0)\), use the first layer assigned to the block
+with \(J(d)\ge u\). Its layer distance is at most the layer
+distance of \(d_0\), and \(J(d)-u=O_p(G_i+\log X_i)\) by
+the gap bound and Legendre's formula. This also covers the
+first assigned layer by comparing to \(J(0)=0\). At least
+seven sites survive there. Two have distinct harmonic prefixes
+by the finite harmonic count in the
+[seven-site proposition](ERDOS_404_VIRTUAL_PHASE_ENERGY.md#counting-low-energy-frequencies-with-the-available-valuation-covers).
+Order their weights so that \(w_b/w_a=R(N)\) for an integer
+polynomial \(R\). All factors of \(R(0)\) are units, and
+the difference of the harmonic prefixes gives \(R'(0)\) a
+unit. Therefore \(v_p(R(N)-R(0))=v_p(N)\). The combination
+\[
+                p^{J(d)-u}\bigl(w_b-R(0)w_a\bigr)
+\]
+has valuation \(e_*+s_i\) and coefficient sum at most
+\(p^{J(d)-u}(1+(d+p)^{p-1})\). This meets the same bound on
+\(K\). The pool need only contain the sites used in the
+chosen branch, and all have reverse valuation distance
+\(J(d')\le J(d_0)\).
+
+For the local defect conclusion, let \(V\) be the subset-sum
+menu of the reserved pool. If all carries fail then so do all
+members of \(X-V\) on its complement. Hence every coarse
+fibre of \(S-(X-V)\) has at most \(t\) values. For each
+reserved weight \(w\), both \(U\) and \(U+w\) lie in its
+intersection with \(C\). This gives
+\(|U\mathbin{\triangle}(U+w)|\le2(t|G_0|/M-|U|)\).
+Triangle inequalities along the integer combination produce
+the same bound multiplied by \(K\) for translation by the
+primitive fine generator. Every occupied fibre of \(U\) is
+proper and hence contributes at least two points to this
+last symmetric difference. There are at least \(|U|/t\)
+occupied fibres, which proves the bound.
+
+**Proposition (One closed walk of full fibres suffices).**
+Let \(A\subseteq S-X\) be a set of auxiliary-minus-carry
+values, and let \(V\) consist of all binary masks on a
+reserved pool disjoint from the other sites. Suppose
+failure of all carries would bound \(A+V\) by \(t\)
+points in each coarse fibre, by the available common
+witnesses and palette. Let
+\[
+              g=\sum_{j=1}^L(v_j-v'_j),\qquad v_j,v'_j\in V,
+\]
+be a fine element of order \(d\) with \(d\nmid t\).
+It suffices for \(A\) to have at least \(t\) points in
+each fibre along one translated coarse walk with
+successive steps \(\pi(v_j-v'_j)\).
+
+Indeed in case of failure those fibres each have
+exactly \(t\) points, since \(0\in V\). For a step from
+\(b\) to \(b'\), the translates \(A_b+v_j\) and
+\(A_{b'}+v'_j\) are in the same fibre of \(A+V\), so
+they are equal. Hence \(A_{b'}=A_b+v_j-v'_j\).
+The walk returns to its initial coarse label.
+Its equations make that initial \(t\)-element fibre
+invariant under translation by \(g\), which would
+make its cardinality a multiple of \(d\).
+
+An integer combination of the reserved weights with
+maximum coefficient magnitude \(L\) gives a walk with
+at most \(L\) steps. In step \(j\) use the positive
+and negative coefficients of magnitude at least \(j\)
+for the two masks. This only uses legal masks on the
+same reserved pool. If all reserve weights lie in
+a subgroup containing \(H\), one can translate the
+walk within a coset of that subgroup with \(q_C\)
+coarse labels. For a support capped at \(t\) per
+fibre, a total deficiency \(B<q_C/L\) in the coset
+suffices for some translate: at most \(B\) labels
+have incomplete fibres, and each of the at most
+\(L\) distinct walk labels can exclude at most
+\(B\) starting positions.
+
+**Corollary (A constant-length walk with an adaptive cutoff).**
+At \(257\), under the geometric width and
+earlier-cover hypotheses, for every sufficiently
+large block \(R=R_i\) and every \(p^r\)-divisible
+boundary \(R\le r<4R\), there is an adaptive depth
+\(s<R/6\) and a reserved pool with a generating
+fine walk of length at most \(p^2-1=66\,048\).
+The same-endpoint earlier cover must be used at
+this resulting \(s\). Each selected layer costs one
+site in the block-aged budget. Layers used by
+different blocks in this construction are disjoint.
+
+Take \(X_0=p\lfloor R/(8p\log_p R)\rfloor\) and
+use reverse offsets in \([X_0/3,X_0]\).
+These bands are disjoint for large blocks since
+the ratio of successive \(X_0\)'s tends to four.
+As in the polynomial construction choose one
+available site per unprotected ordinary layer.
+There are \(n\ge0.98(2X_0/3)/p\) such sites for
+large \(R\). In units of the earliest selected
+factorial the absolute specialized weights are
+\(A_j=d_0!/d_j!\), beginning at \(A_0=1\).
+Successive radices exceed \(p^2\) for large \(R\)
+because each is at least \(X_0/3\).
+Thus the \(p^{2n}\) combinations with integer
+digits \(0,\ldots,p^2-1\) are all distinct over
+the integers. Their span is at most
+\(n p^2 X_0^{2X_0/3}\), which is less than
+\(p^{R/6}\) for large \(R\).
+
+Set \(s_0=\lfloor X_0/(10p)\rfloor\).
+The count of combinations exceeds
+\(p^{s_0+J(d_0)}\), since
+\[
+  2n\ \ge\bigl(0.98\cdot4/3\bigr)X_0/p
+     \quad\text{and}\quad
+  s_0+J(d_0)\ \le(1/10+p/(p-1))X_0/p.
+\]
+There are two distinct integer sums with the
+same coarse residue. Their difference has
+valuation \(J(d_0)+s\) for \(s_0\le s<R/6\).
+The actual normalized weights agree, up to their
+individual signs, with the integer specialization
+modulo \(p^r\), so these signed digits give a
+primitive fine shift at the chosen depth \(s\)
+even at overdivisible boundaries.
+
+The older width is bounded by the preceding-block
+cap. Use the actual earlier block \(j<i\)
+containing \(s\), with inherited budget
+\(b_j=\sum_{k>j}d_k\), which includes \(b_i+d_i\).
+The selected sites avoid all current interior
+reservations. The old terminal start is safe
+because an interior endpoint within its maximum
+width \(U_s<p^s\) has depth less than \(s\).
+Thus the square-root carry window and the
+earlier-cover comparison remain available. Once the auxiliary
+support and palette supply the walk's \(t\)-element
+fibres, the proposition closes the step. The
+constant bound is on the number of specified
+coarse fibres, rather than on the number of
+fine representatives needed in each fibre.
+
+
+**Corollary (A genuine binary switch reduces the walk to one fibre).**
+If the selected layers in the constant-word
+construction can each spare 16 sites, use those
+sites instead of one and use binary digits.
+Their distinct reverse distances give successive
+absolute specialized weight ratios at least
+\(X_0/3>2\), so all binary sums are distinct over
+the integers. With \(n\) unprotected layers there
+are \(2^{16n}\) sums, still greater than
+\(p^{s_0+J(d_0)}\), since \(2^{16}>257^{19/10}\)
+and \(n\ge0.98(2X_0/3)/p\). Their span is again
+less than \(p^{R/6}\). The same collision and
+choice of \(s\) therefore give two physical masks
+in one coarse class whose difference generates
+\(H\). The earlier-width and inherited-charge
+conditions are as above. The whole reserved pool
+now costs 16 sites per selected layer, and the
+union of these two masks costs no more.
+
+With this pool a single \(t\)-element fibre of
+\(S-X\) suffices under the same cap on \(S-(X-V)\).
+Its two translates by the selected masks have
+the same coarse label and cannot be equal: equality
+would make a nonempty proper subset invariant
+under a generator of \(H\). This variant supplies
+a physically legal binary switch uniformly at its
+adaptive cutoff. Constructing that \(t\)-element
+fibre with compatible witnesses and palette
+is still required.
+
+
+[Exact replay](verify_erdos404_reserved_words.py) checks
+the normalized mixed-radix and harmonic rows at
+valuations 4096, 4412, 4413 and 4423. It also checks
+the counting inequalities on the adaptive bands at
+\(R=65\,536\) and \(R=262\,144\). These counting checks
+certify a collision by pigeonhole at the tested
+parameters. The uniform existence statements use
+the band and specialization arguments above.
+
 **Proposition (Cycle completion from one coarse auxiliary coset).**
 Work in \(\mathbb Z/(qM)\mathbb Z\), where \(q,M\) are
 powers of \(p\) and \(M>1\). Suppose a fine palette omits
