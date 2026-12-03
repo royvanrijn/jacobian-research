@@ -95,6 +95,18 @@ EXTRA = (
     ("14/125", "43/500", "199/100"),
 )
 
+REFINED = (
+    ("33/100", "79/500", "101/100"),
+    ("287/1000", "147/1000", "107/100"),
+    ("141/500", "18/125", "11/10"),
+    ("57/250", "127/1000", "147/100"),
+    ("51/250", "59/500", "31/20"),
+    ("23/125", "14/125", "17/10"),
+    ("159/1000", "53/500", "7/4"),
+    ("149/1000", "21/200", "46/25"),
+    ("131/1000", "97/1000", "189/100"),
+)
+
 base=modal.base
 exact=parabolic.joint.exact
 phase=exact.shifted
@@ -104,7 +116,8 @@ FIRST_GAIN=modal.first_gain
 QUARTIC=phase.quartic_ratio
 
 
-def certify_slab(left,right,declared_stages=None,declared_fields=None):
+def certify_slab(left,right,declared_stages=None,declared_fields=None,*,refined=False):
+    claims=(*EXTRA,*REFINED) if refined else EXTRA
     base.ctx.prec=base.cc10.PRECISION
     minorants=bounds()
 
@@ -119,7 +132,7 @@ def certify_slab(left,right,declared_stages=None,declared_fields=None):
         raw=arb(stage["mu_raw_profile_upper"]).upper()
         mean=arb(stage["mu_mean_upper"]).upper()
         best=max(old,coupled_first_gain(stage))
-        for raw_cap,mean_cap,coefficient in EXTRA:
+        for raw_cap,mean_cap,coefficient in claims:
             if raw<=base.enclose(Fraction(raw_cap)) and mean<=base.enclose(Fraction(mean_cap)):
                 best=max(best,base.enclose(Fraction(coefficient)).lower())
         return best
@@ -133,7 +146,10 @@ def certify_slab(left,right,declared_stages=None,declared_fields=None):
         patch.object(phase,"quartic_ratio",tilted_quartic),
         patch.object(modal,"first_gain",first_gain),
     ):
-        return modal.certify_slab(left,right,declared_stages,declared_fields)
+        result=modal.certify_slab(left,right,declared_stages,declared_fields)
+    if refined:
+        result["refined_moment_caps"]=True
+    return result
 
 
 def pins():
@@ -143,7 +159,8 @@ def pins():
 
 def replay_one(record):
     left,right=map(Fraction,record["rho"])
-    check=certify_slab(left,right,record["stages"],record["ellipsoid_fields"])
+    check=certify_slab(left,right,record["stages"],record["ellipsoid_fields"],
+                       refined=record.get("refined_moment_caps",False))
     if check!=record:
         raise ValueError("The coupled higher-phase slab differs from the retained receipt")
     return check
@@ -156,7 +173,7 @@ main.__globals__.update(RECEIPT=RECEIPT,certify_slab=certify_slab,verify=verify,
 
 def moment_receipt(write=False):
     with ProcessPoolExecutor(max_workers=3) as pool:
-        records = list(pool.map(modal.moments.replay_claim, EXTRA))
+        records = list(pool.map(modal.moments.replay_claim, (*EXTRA,*REFINED)))
     if write:
         MOMENT_RECEIPT.write_text(json.dumps(records, indent=2)+"\n")
     elif records != json.loads(MOMENT_RECEIPT.read_text()):

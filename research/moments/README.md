@@ -1202,6 +1202,16 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Joint balance and mode clipping with four even phase gains certifies 143/200 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_SHIFTED_PHASE_TILTS.md) |
 | Exact first-order and even phase reserves certify additional correlation bands | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_SHIFTED_PHASE_TILTS.md) |
 | The adjoining direct comparison proves unrestricted three-cell optimality through 18/25 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_SHIFTED_PHASE_TILTS.md) |
+| Exact sine moments strengthen the first tilted variance coefficient | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FIRST_SINE_MOMENTS.md) |
+| A radial antipodal average restricts centroid rank and yields an even angular reserve | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ANTIPODAL_CENTROID_RESERVE.md) |
+| A priced exact-arc comparison covers all label directions at three quarters | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_MODAL_COVER.md) |
+| Profile-dependent Hessian bounds strengthen a compatible modal comparison near 0.78 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SENSITIVE_COVER.md) |
+| Updated residual ellipsoids certify adjoining radial comparison slabs | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ELLIPSOIDAL_PHASE_COVER.md) |
+| A resolved tilted mean and split sine bound extend the radial comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ELLIPSOIDAL_PHASE_COVER.md) |
+| Joint first sine-moment gains bridge the remaining three-quarter subintervals | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ELLIPSOIDAL_PHASE_COVER.md) |
+| A joint three-width sine deficit and optimized odd phases extend the radial comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COUPLED_PHASE_GAINS.md) |
+| The adjoining directed comparison closes every correlation through 7601/10000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ELLIPSOIDAL_PHASE_COVER.md) |
+| Balanced low-influence three-candidate plurality attains the limiting optimum on the extended range | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ELLIPSOIDAL_PHASE_COVER.md) |
 | A two-mode centered radial projection is subcritical at three quarters | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md) |
 | A flat exterior sharp row yields one-mode comparisons at three higher correlation ranges | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FLAT_ROW_SPECTRAL.md) |
 | The full radial residual ellipsoid bounds every adverse leading amplitude at 29/40 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ELLIPSOIDAL_MODAL_CLIPPING.md) |

@@ -111,3 +111,35 @@ by \(2\alpha+\beta q\). Use the maximum of these affine
 minorants and the preceding validated odd bound.
 Every retained coefficient belongs to its own angular power.
 The actual angular rearrangement loss remains available.
+
+## Directed correlations
+
+The comparison certifies \([7543/10000,7601/10000]\) in 46
+rate slabs and points. The largest enclosed comparison norm is
+\(1.998984811<1.999\).
+It uses the exact moment caps in the supplementary receipt,
+the current residual ellipsoid and the previously validated
+odd and even remainders. Each retained slab concerns the direct
+global comparison with unique simplex equality after dimension
+reduction. A separate [directed angular profile bound near \(0.78\)](THREE_CELL_PROFILE_SENSITIVE_COVER.md)
+applies on its specified modal region.
+
+
+At \(153/200\) a stronger pilot reached a first coefficient of
+\(1.24\), while its remaining profile bounds allowed a first raw
+moment around \(0.247\). At \(77/100\) the corresponding pilot still
+allowed about \(0.315\) at coefficient \(1.03\). These are
+diagnostics of a sufficient comparison. In this range the remaining
+loss comes from how the modal constraints bound the joint width law.
+A profile-specific exact-arc comparison or phase bound that prices
+the modal constraints directly can use information discarded by
+the separate moment caps.
+
+[Checker](check_three_cell_ellipsoidal_coupled_phase.py)
+· [Supplementary moment receipt](three_cell_ellipsoidal_coupled_phase_moments.json)
+· [Retained rate receipt](three_cell_ellipsoidal_coupled_phase_verification.json.xz)
+
+~~~sh
+.venv/bin/python research/plurality-stability/check_three_cell_ellipsoidal_coupled_phase.py --verify-moments
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_ellipsoidal_coupled_phase.py --verify --workers 4
+~~~

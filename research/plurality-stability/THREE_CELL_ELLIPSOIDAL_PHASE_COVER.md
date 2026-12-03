@@ -289,3 +289,38 @@ its right in this calculation.
 ~~~sh
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_ellipsoidal_parabolic_first.py --verify research/plurality-stability/three_cell_ellipsoidal_parabolic_first_high_verification.json.xz --workers 3
 ~~~
+
+## Directed interval cover
+
+The [exact sine-moment gains](THREE_CELL_FIRST_SINE_MOMENTS.md)
+supply an additional 31 rate slabs and points. Their
+exact cover is \([1497/2000,7499/10000]\), \([15001/20000,15087/20000]\), \(151/200\).
+The largest enclosed comparison norm is
+\(1.998920913<1.999\).
+
+The [coupled sine and higher-phase comparison](THREE_CELL_COUPLED_PHASE_GAINS.md)
+gives the exact cover \([7543/10000,7601/10000]\).
+The complete set of stage-updated receipts contains 151 slabs
+and points. The exact union with the lower theorem establishes
+global simplex optimality and simplex-unique equality throughout
+\(0<\rho\le 7601/10000\) for balanced measurable Gaussian
+three-cell partitions in every \(d\ge2\).
+
+
+[Joint sine-moment checker](check_three_cell_ellipsoidal_sine_moments.py)
+· [Retained sine-moment receipt](three_cell_ellipsoidal_sine_moments_verification.json.xz)
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_ellipsoidal_sine_moments.py --verify --workers 4
+~~~
+
+## Voting consequence
+
+At every fixed correlation in these proved intervals, a sequence
+of balanced three-candidate voting rules with maximum voter
+influence tending to zero has a limit superior for stability at
+most the limiting stability of plurality. This follows from the
+[Gaussian-to-discrete transfer, VT1](GAUSSIAN_DISCRETE_STABILITY_TRANSFER.md).
+Deterministic plurality with a neutral tie-breaking rule is exactly
+balanced, has maximum voter influence tending to zero and attains
+the limiting value.
