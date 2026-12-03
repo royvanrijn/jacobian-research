@@ -10,14 +10,19 @@
 #include <tuple>
 #include <vector>
 
-// Retain the full six upper digits of the W514 derivative-free middle join.
-// The binary records store the constant quotient and the slope modulo p.
+// Store the constant quotient and slope modulo p for the derivative-free join.
+// ERDOS404_PROJECTED_EXTRA_DIGIT=1 retains the extra digit for the depth-15 bitmap.
 
 namespace {
 using Word = std::uint64_t;
 using Wide = unsigned __int128;
 using Index = std::uint32_t;
 constexpr Word prime = 257;
+#ifndef ERDOS404_PROJECTED_EXTRA_DIGIT
+#define ERDOS404_PROJECTED_EXTRA_DIGIT 0
+#endif
+constexpr unsigned extra=ERDOS404_PROJECTED_EXTRA_DIGIT;
+static_assert(extra<=1);
 constexpr unsigned leaf_bits = 14;
 constexpr std::array<unsigned,9> anchors{4,9,43,115,143,165,199,211,234};
 constexpr Wide power(unsigned exponent) {
@@ -26,17 +31,18 @@ constexpr Wide power(unsigned exponent) {
     return value;
 }
 
-constexpr Wide modulus = power(15);
+constexpr Wide quotient_order = power(14+extra);
 struct Weight {
-    Wide value;
+    Wide high;
+    Word low;
     unsigned derivative;
 };
 
 Wide multiply_small(Wide value, unsigned factor) {
     Wide product=0;
     while (factor) {
-        if (factor&1) product=(product+value)%modulus;
-        value=(value+value)%modulus;
+        if (factor&1) product=(product+value)%quotient_order;
+        value=(value+value)%quotient_order;
         factor>>=1;
     }
     return product;
@@ -44,13 +50,16 @@ Wide multiply_small(Wide value, unsigned factor) {
 
 std::vector<Weight> weights() {
     std::vector<Weight> values(prime);
-    values[0] = {1, 0};
+    values[0] = {0, 1, 0};
     for (unsigned j = 1; j < prime; ++j) {
         const auto factor = 2*prime-j;
-        const auto [value, derivative] = values[j-1];
-        const Wide magnitude = multiply_small(value,factor);
-        values[j] = {magnitude ? modulus-magnitude : 0,
-                     unsigned((value % prime + prime*prime - (factor % prime)*derivative) % prime)};
+        const auto [high, low, derivative] = values[j-1];
+        const auto product=low*factor;
+        const Wide new_high=(multiply_small(high,factor)+product/prime)%quotient_order;
+        const auto new_low=product%prime;
+        values[j] = {(quotient_order-new_high-(new_low!=0))%quotient_order,
+                     (prime-new_low)%prime,
+                     unsigned((low+prime*prime-(factor%prime)*derivative)%prime)};
     }
     return values;
 }
@@ -83,26 +92,33 @@ Group leaf(const std::vector<unsigned>& sites, const std::vector<Weight>& values
     Group result;
     result.offset = offset;
     result.list.resize(1U << leaf_bits);
-    Wide residue = 0;
+    Wide upper = 0;
+    Word lower=0;
     unsigned derivative = 0;
     Index mask = 0;
     for (Index k = 1; k < result.list.size(); ++k) {
         const unsigned bit = std::countr_zero(k);
         const Index flag = Index{1} << bit;
-        const auto [value, rate] = values[sites[offset+bit]];
+        const auto [high, low, rate] = values[sites[offset+bit]];
         if (mask & flag) {
-            residue += modulus-value;
+            upper += quotient_order-high-1;
+            lower += prime-low;
             derivative += prime-rate;
         } else {
-            residue += value;
+            upper += high;
+            lower += low;
             derivative += rate;
         }
-        if (residue >= modulus) residue -= modulus;
+        if (lower>=prime) {lower-=prime;++upper;}
+        upper%=quotient_order;
         if (derivative >= prime) derivative -= prime;
         mask ^= flag;
-        result.list[k] = entry(negate && residue ? modulus-residue : residue,
-                              negate && derivative ? prime-derivative : derivative,
-                              mask, 0, prime, false);
+        if (negate) {
+            result.list[k]={(prime-lower)%prime,(quotient_order-upper-(lower!=0))%quotient_order,
+                            unsigned((prime-derivative)%prime),mask,0};
+        } else {
+            result.list[k]={lower,upper,derivative,mask,0};
+        }
     }
     std::sort(result.list.begin(), result.list.end());
     return result;
@@ -202,12 +218,12 @@ void generate(std::size_t cap, unsigned iterations, bool witness) {
         leaves[j] = leaf(sites, values, leaf_bits*j, j%2 != 0);
     }
     for (unsigned j = 0; j < first.size(); ++j) {
-        first[j] = merge(leaves[2*j], leaves[2*j+1], prime, 0, power(14), power(2),
+        first[j] = merge(leaves[2*j], leaves[2*j+1], prime, 0, power(14+extra), power(2),
                          false, 1'100'000, j%2 != 0);
         std::cerr << "First parent " << j << ' ' << first[j].list.size() << '\n';
     }
     for (unsigned j = 0; j < second.size(); ++j) {
-        second[j] = merge(first[2*j], first[2*j+1], power(2), 0, power(12), power(3),
+        second[j] = merge(first[2*j], first[2*j+1], power(2), 0, power(12+extra), power(3),
                           false, cap, j%2 != 0);
         std::cerr << "Second parent " << j << ' ' << second[j].list.size() << '\n';
     }
@@ -215,11 +231,11 @@ void generate(std::size_t cap, unsigned iterations, bool witness) {
     Word seen = 0, emitted = 0;
     for (unsigned t = 0; t < iterations; ++t) {
         const Word right_target = t ? power(3)-t : 0;
-        const auto left = merge(second[0], second[1], power(3), t, power(9), power(3),
+        const auto left = merge(second[0], second[1], power(3), t, power(9+extra), power(3),
                                 false, 17'000'000, false);
-        const auto right = merge(second[2], second[3], power(3), right_target, power(9), power(3),
+        const auto right = merge(second[2], second[3], power(3), right_target, power(9+extra), power(3),
                                  false, 17'000'000, true);
-        join(left, right, power(3), 0, power(6), [&](Wide q, unsigned derivative, Index a, Index b) {
+        join(left, right, power(3), 0, power(6+extra), [&](Wide q, unsigned derivative, Index a, Index b) {
             ++seen;
             if (!witness) {
                 const std::array<Word,2> item{Word(q),derivative};

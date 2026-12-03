@@ -2688,6 +2688,12 @@ the first size-fifteen boundary \(N=p^{15}\) gives
 \]
 Unbounded carry sizes remain open.
 
+The [carry-buffer and projected-hole estimates](ERDOS_404_TARGET_BUFFERS.md)
+give a route for extending this construction. The depth-fifteen
+reuse calibration tests the sum across different coarse rows,
+even when each compatible pair of individual fibres is too
+small to complete the final digit.
+
 ## What the local recurrence must control
 
 **Proposition (A split-independent obstruction for truncated factorial units).**
