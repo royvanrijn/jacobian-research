@@ -405,3 +405,165 @@ failure can coexist with the averaged transfer.
 A proof of the exceptional classes needs information
 that distinguishes the exact factorial weights from
 these constant unit rescalings.
+## A fixed-boundary estimate from overlapping frequency bands
+
+**Proposition (Deterministic highest-shell savings from logarithmic shears).**
+Fix \(p=257\), an exact boundary \(N=p^r u\) with
+\(p\nmid u\), and a terminal width \(W<p^r\) divisible
+by \(p\). Normalize by \((N-W)!\). Put \(g=J_p(W-1)\)
+and \(q=r+g\), and let \(s\) be the largest valuation
+of a factor in the window strictly before \(N\).
+Assume \(r\ge g+s\).
+Use two disjoint mixed-template laws in each of \(l\)
+active nonterminal layers. Each law uses one uniform
+mask per value digit \(x\), with second value digit fixed.
+In \(m\) of those layers also take the derivative digit
+uniformly, choosing one mask per pair \((x,d)\).
+Select these \(m\) layers to end in exact size-one
+carries and to have starting valuation at most \(g-2\).
+
+Let \(H\) bound the absolute specialized value at zero
+of any mask sum formed in either law. The absolute
+product of the two resulting Fourier laws, summed
+over primitive numerators modulo \(p^q\), is at most
+\[
+  (1-1/p)\,p^{\,r+g-l-m}\exp(4\pi H/p^r).                 \tag{3}
+\]
+In particular, one can take \(W=\Theta_p(r/\log r)\)
+and obtain \(p^{r-\Omega_p(r/\log r)}\) for the highest
+shell of this short terminal window at every exact
+boundary, with a choice of laws using only the verified
+ordinary-layer templates.
+
+Write \(R_i(X)\) for the factorial product from the
+window start to the start of layer \(i\), with boundary
+variable \(X\) and specialization \(X=0\). Put
+\(A_i=R_i(0)\), \(e_i=v_p(A_i)\) and
+\(L_i=R_i'(0)/A_i\). The derivative ratios are sums of
+cofactor reciprocals, so \(v_p(L_i)\ge-s\).
+For a joint mask, write \(V(X)=\sum_i R_i(X)P_i(X)\)
+with the \(P_i\) in their local layer normalizations,
+and set \(V_0=V(0)\), \(V_1=V'(0)\).
+We have \(q\le2r\) and \(V(N)\equiv V_0+p^ru V_1
+\bmod p^q\).
+
+At a base numerator \(a\), vary the high band
+\(z\bmod p^{g+s}\) and one lower digit \(b_i\bmod p\)
+for each selected layer using
+\[
+ \alpha=a+p^{r-s} z+
+      \sum_{\text{selected }i}
+       \bigl(p^{g-e_i-1}-uL_i p^{q-e_i-1}\bigr)b_i
+            \pmod {p^q}.
+\]
+The lower positions \(g-e_i-1\) are distinct and
+positive. The shear terms have valuation at least
+\(r-s\), because \(e_i\le g-1\). The lower positions
+sit below the high band since \(r-s\ge g\).
+These choices partition the primitive numerators
+into panels of \(p^{g+s+m}\) elements. In fact one can
+take each base with the specified low positions and
+the whole high band zero, then recover the low
+digits first and the high band after subtracting
+the shear.
+
+Use the additive character \(\chi\) of \(\mathbb Q_p\)
+that is trivial on \(\mathbb Z_p\) and on a class
+\(a/p^h+\mathbb Z_p\) has value \(\exp(2\pi i a/p^h)\).
+Writing \(e(y)=\exp(2\pi i y)\) for real \(y\), the
+mask phase on a panel is its base phase times
+\[
+ \chi\left(\frac{zV_0}{p^{g+s}}+
+       \sum_{\text{selected }i}
+           \frac{b_i u(V_1-L_iV_0)}{p^{e_i+1}}\right)
+   e\left(\frac{V_0}{p^r}\sum_{\text{selected }i}
+                       \frac{b_i}{p^{e_i+1}}\right).
+\]
+The high band and shears multiply the \(p^ru V_1\)
+term by an integral phase. This gives the displayed
+identity including the small final factor.
+
+The vectors from the first exponential are
+orthogonal over the panel variables for distinct
+mask tuples in either law. Summing \(z\) first
+kills pairs with unequal \(V_0\bmod p^{g+s}\).
+For an equal-value pair take the earliest layer
+\(i\) with different masks. Their \(x\) digits agree
+because later values have higher valuation. Thus
+\(i\) is selected and its derivative digits differ.
+Its value difference in local units is divisible
+by \(p^2\). The next physical layer starts at
+valuation \(e_i+1\), so its \(x\) digits must agree
+as well by comparison modulo \(p^{e_i+2}\).
+In \(V_1-L_i V_0\), the derivative of the multiplier
+in layer \(i\) cancels. Its surviving difference
+has valuation exactly \(e_i\).
+The next layer's contribution has valuation at least
+\(e_i+1\), since \(L_{i+1}-L_i\) has valuation at least
+\(-1\) and the next value difference is divisible
+by \(p\). For any farther layer \(j\), the same
+estimate uses the largest valuation \(s_{ij}\)
+between the starts. The intervening factors include
+at least two multiples of \(p\), so
+\(e_j-e_i\ge s_{ij}+1\), and
+\(v_p(L_j-L_i)\ge-s_{ij}\). Its contribution
+also vanishes modulo \(p^{e_i+1}\).
+Summing the \(b_i\) digit kills the pair.
+
+Each law has \(p^{l+m}\) equally weighted mask tuples.
+By this orthogonality the Euclidean norm of the ideal
+Fourier amplitude on one panel is
+\(p^{(g+s-l)/2}\). For the final exponential use its power
+series in \(V_0/p^r\). The multiplier
+\(\sum b_i/p^{e_i+1}\) and each of its powers have
+absolute value at most one. Orthogonality bounds the
+Euclidean norm of the term of order \(k\) by
+\(p^{(g+s-l)/2}(2\pi H/p^r)^k/k!\).
+The triangle inequality and then Cauchy–Schwarz
+give \(p^{g+s-l}\exp(4\pi H/p^r)\) for the absolute
+product sum on a panel. Multiply by the number of
+primitive panels \((1-1/p)p^{r-s-m}\) to get (3).
+
+For the stated asymptotic, take \(W\) to be the largest
+multiple of \(p\) up to \(r\log p/(2\log r)\).
+Then \(H\le W!\le p^{r/2+o(r)}\). Activate all
+\(l=W/p-1\) nonterminal layers for the scalar laws.
+There are at least \(l-1-W/p^2\) ordinary layers
+available for the derivative labels, while
+\(g-l\le W/(p(p-1))\).
+The net saving \(m-(g-l)\) is a positive constant
+times \(W\). This estimate uses the genuine coefficient
+relations across layers and gives an absolute sum on
+the short highest shell at a prescribed boundary.
+The bound still grows with \(r\).
+
+For longer windows, write the specialized value as
+\(V_0=p^r c+a_0\) with centered remainder \(a_0\).
+The residual exponential then adds the *same* wrap
+integer \(c\) to each lower-digit phase numerator
+\(u(V_1-L_i V_0)\). The remaining phase only involves
+\(a_0/p^r\). The short-window proof takes \(c=0\).
+
+For \(m>0\), let \(e_*\) be the largest selected
+starting valuation. Group the masks by \(c\bmod
+p^{e_*+1}\). Within each class the wrap is a common
+unit-modulus multiplier on the panel. The same
+orthogonality estimate and power series, now
+with \(|a_0/p^r|\le 1/2\), bound the norm from
+a class of probability mass \(\mu\) by
+\(e^\pi p^{(g+s-l)/2}\sqrt{\mu}\).
+If there are at most \(C\) classes in either law,
+summing their norms costs at most \(\sqrt C\)
+by Cauchy–Schwarz. Hence the factor
+\(\exp(4\pi H/p^r)\) in (3) can also be bounded by
+\[
+ e^{2\pi}\min\bigl\{p^{e_*+1},\
+                  2\lfloor H/p^r+1/2\rfloor+1\bigr\}.
+\]
+This handles moderate wrap. For a linear width,
+the class count can use up the savings. Even
+though the same \(c\) shifts every numerator,
+the phases have different denominators. A bound
+for linear windows still needs to control the
+wrapped derivative labels jointly with the
+specialized values.

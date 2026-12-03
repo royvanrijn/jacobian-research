@@ -13,6 +13,7 @@
 // Store the constant quotient and slope modulo p for the derivative-free join.
 // ERDOS404_PROJECTED_EXTRA_DIGIT=1 retains the extra digit for the depth-15 bitmap.
 // ERDOS404_FIRST_DEPTH15_CORE=1 packs the expanded join for N=257^15.
+// In that build, ERDOS404_DEPTH15_AFFINE=1 retains the derivative.
 
 namespace {
 using Word = std::uint64_t;
@@ -28,6 +29,11 @@ static_assert(extra<=1);
 #define ERDOS404_FIRST_DEPTH15_CORE 0
 #endif
 constexpr bool first_depth15_core = ERDOS404_FIRST_DEPTH15_CORE;
+#ifndef ERDOS404_DEPTH15_AFFINE
+#define ERDOS404_DEPTH15_AFFINE 0
+#endif
+constexpr bool affine=ERDOS404_DEPTH15_AFFINE;
+static_assert(!affine || first_depth15_core);
 static_assert(!first_depth15_core || extra==1);
 constexpr unsigned leaf_bits = first_depth15_core ? 15 : 14;
 constexpr std::size_t join_cap = first_depth15_core ? 34'000'000 : 17'000'000;
@@ -209,7 +215,8 @@ void recover(const Group& group, Index at, const std::vector<unsigned>& sites, M
     }
 }
 
-Word first_depth15_point(Word quotient, unsigned derivative) {
+template<bool Affine>
+auto first_depth15_point(Word quotient, unsigned derivative) {
     constexpr Word order = power(7);
     constexpr Word projection = power(3);
     constexpr Word unit=[] {
@@ -221,10 +228,15 @@ Word first_depth15_point(Word quotient, unsigned derivative) {
     // Embed the second layer in the 771-term normalization before
     // evaluating its affine term at N=257^15. Its constant has guard p^9.
     const Word shift=Wide(unit)*quotient%order;
-    const Word slope=prime*((unit%prime)*derivative%prime);
-    const Word value=(shift+power(5)*slope)%order;
-    const Word label=(projection-value%projection)%projection;
-    return (label<<33)|(value/projection);
+    const Word slope=(unit%prime)*derivative%prime;
+    const Word label=(projection-shift%projection)%projection;
+    if constexpr (Affine) {
+        const Word high=shift/projection;
+        return std::array<Index,3>{Index(label),Index(high),Index((slope<<1)|(high>>32))};
+    } else {
+        const Word value=(shift+power(6)*slope)%order;
+        return (label<<33)|(value/projection);
+    }
 }
 
 void generate(std::size_t cap, unsigned iterations, bool witness) {
@@ -254,11 +266,11 @@ void generate(std::size_t cap, unsigned iterations, bool witness) {
         std::cerr << "Second parent " << j << ' ' << second[j].list.size() << '\n';
     }
 
-    std::vector<Word> packed_points;
+    std::vector<decltype(first_depth15_point<affine>(0,0))> packed_points;
     if constexpr (first_depth15_core) packed_points.reserve(1U<<20);
     const auto write_points = [&] {
         std::cout.write(reinterpret_cast<const char*>(packed_points.data()),
-            packed_points.size()*sizeof(Word));
+            packed_points.size()*sizeof(packed_points[0]));
         if (!std::cout) throw std::runtime_error("middle stream write failed");
         packed_points.clear();
     };
@@ -273,7 +285,7 @@ void generate(std::size_t cap, unsigned iterations, bool witness) {
             ++seen;
             if (!witness) {
                 if constexpr (first_depth15_core) {
-                    packed_points.push_back(first_depth15_point(Word(q),derivative));
+                    packed_points.push_back(first_depth15_point<affine>(Word(q),derivative));
                     if (packed_points.size()==packed_points.capacity()) write_points();
                 } else {
                     const std::array<Word,2> item{Word(q),derivative};

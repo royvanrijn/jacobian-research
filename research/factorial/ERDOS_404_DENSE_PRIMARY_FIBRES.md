@@ -2686,7 +2686,9 @@ the first size-fifteen boundary \(N=p^{15}\) gives
   f(1,257)\ge J_{257}(257^{15})-1
      =5{,}504{,}994{,}439{,}790{,}870{,}935{,}883{,}666{,}959{,}067{,}406.
 \]
-The [first depth-fifteen boundary certificate](ERDOS_404_DEPTH15_FIRST_BOUNDARY.md) extends the finite bound by crossing \(N=p^{15}\). Uniform depth fifteen and unbounded carry sizes remain open.
+The [uniform depth-fifteen certificate](ERDOS_404_DEPTH15_UNIFORM.md)
+uses a four-digit outer palette and the same two-digit affine row replay.
+The first depth-sixteen boundary and unbounded carry sizes remain open.
 
 The [carry-buffer and projected-hole estimates](ERDOS_404_TARGET_BUFFERS.md)
 give a route for extending this construction. The depth-fifteen

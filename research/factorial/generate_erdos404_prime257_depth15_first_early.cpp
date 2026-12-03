@@ -6,9 +6,9 @@
 #include <stdexcept>
 #include <vector>
 
-// Standalone exact early fixed-parameter enumeration (three-layer window,
-// boundary N=257^15). Every record is a sum on its disjoint child site sets.
-// Drop reconstruction pointers and derivatives after evaluating each weight.
+// Exact early three-layer enumeration. Every record is a sum of masks
+// on disjoint child sites. The default specializes at N=257^15.
+// ERDOS404_DEPTH15_AFFINE=1 retains the derivative modulo 257^2.
 
 namespace {
 using Word=std::uint64_t;
@@ -27,16 +27,25 @@ constexpr Signed guard=power(10);
 constexpr Word high_order=power(7), projection=power(3);
 constexpr unsigned upper_bits=57;
 constexpr Word upper_mask=(Word{1}<<upper_bits)-1;
+constexpr Word slope_order=power(2);
+#ifndef ERDOS404_DEPTH15_AFFINE
+#define ERDOS404_DEPTH15_AFFINE 0
+#endif
+constexpr bool affine=ERDOS404_DEPTH15_AFFINE;
+constexpr unsigned slope_bits=affine?17:0, payload_bits=upper_bits+slope_bits;
+constexpr Word slope_mask=(Word{1}<<slope_bits)-1;
 
 struct Loose {
     Word top, rest, upper;
-    static Loose encode(Wide key, Word upper_) {
-        return {Word(key>>64),Word(key),upper_};
+    static Loose encode(Wide key, Word upper_, Word slope_) {
+        return {(Word(key>>64)<<slope_bits)|(slope_&slope_mask),Word(key),upper_};
     }
-    Wide key() const { return (Wide(top)<<64)|rest; }
+    Wide key() const { return (Wide(top>>slope_bits)<<64)|rest; }
     Word high() const { return upper; }
+    Word slope() const { return top&slope_mask; }
     bool operator<(const Loose& rhs) const {
-        if (top!=rhs.top) return top<rhs.top;
+        if ((top>>slope_bits)!=(rhs.top>>slope_bits))
+            return (top>>slope_bits)<(rhs.top>>slope_bits);
         return rest<rhs.rest;
     }
 };
@@ -44,11 +53,12 @@ static_assert(sizeof(Loose)==24);
 
 struct Packed {
     Wide value;
-    static Packed encode(Wide key, Word upper) {
-        return {(key<<upper_bits)|upper};
+    static Packed encode(Wide key, Word upper, Word slope) {
+        return {(key<<payload_bits)|(Wide(upper)<<slope_bits)|(slope&slope_mask)};
     }
-    Wide key() const { return value >> upper_bits; }
-    Word high() const { return Word(value)&upper_mask; }
+    Wide key() const { return value >> payload_bits; }
+    Word high() const { return Word(value>>slope_bits)&upper_mask; }
+    Word slope() const { return Word(value)&slope_mask; }
     bool operator<(const Packed& rhs) const { return value<rhs.value; }
 };
 static_assert(sizeof(Packed)==16);
@@ -73,7 +83,9 @@ std::array<Weight,p> weights() {
         const Word derivative=(Word(low%power(2))+Word(power(2))*(factor+1)-factor*slope)%power(2);
         result[j]={remainder?guard-remainder:0,(high_order-quotient-(remainder!=0))%high_order,derivative};
     }
-    for (auto& item:result) item.upper=(item.upper+power(5)*item.slope)%high_order;
+    if constexpr (!affine) {
+        for (auto& item:result) item.upper=(item.upper+power(5)*item.slope)%high_order;
+    }
     return result;
 }
 
@@ -83,7 +95,7 @@ Group<Loose> leaf(const std::vector<unsigned>& sites,const std::array<Weight,p>&
     out.radius=guard/2;
     out.list.reserve(Word{1}<<count);
     Signed value=0;
-    Word upper=0,mask=0;
+    Word upper=0,mask=0,slope=0;
     for (Word k=0;k<(Word{1}<<count);++k) {
         if (k) {
             const unsigned bit=std::countr_zero(k);
@@ -92,15 +104,18 @@ Group<Loose> leaf(const std::vector<unsigned>& sites,const std::array<Weight,p>&
             if (mask&flag) {
                 value+=guard-part.lower;
                 upper+=high_order-part.upper-1;
+                slope+=slope_order-part.slope;
             } else {
                 value+=part.lower;
                 upper+=part.upper;
+                slope+=part.slope;
             }
             if (value>=guard) {
                 value-=guard;
                 ++upper;
             }
             if (upper>=high_order) upper-=high_order;
+            if (slope>=slope_order) slope-=slope_order;
             mask^=flag;
         }
         Signed centered=value;
@@ -109,7 +124,7 @@ Group<Loose> leaf(const std::vector<unsigned>& sites,const std::array<Weight,p>&
             centered-=guard;
             if (++quotient==high_order) quotient=0;
         }
-        out.list.push_back(Loose::encode(Wide(centered+out.radius),quotient));
+        out.list.push_back(Loose::encode(Wide(centered+out.radius),quotient,slope));
     }
     std::sort(out.list.begin(),out.list.end());
     return out;
@@ -121,7 +136,7 @@ Group<T> merge(const Group<U>& left,const Group<U>& right,Signed radius,bool cir
     Group<T> out;
     out.radius=radius;
     if constexpr(sizeof(T)==16) {
-        if (((Wide(radius*2)<<upper_bits)>>upper_bits)!=Wide(radius*2))
+        if (((Wide(radius*2)<<payload_bits)>>payload_bits)!=Wide(radius*2))
             throw std::runtime_error("packed residue overflow");
     }
     out.list.reserve(reserve);
@@ -134,7 +149,7 @@ Group<T> merge(const Group<U>& left,const Group<U>& right,Signed radius,bool cir
             for (std::size_t k=j;k<end;++k) {
                 const auto& b=right.list[k];
                 const Word q=(a.high()+b.high()+high_order+wrap)%high_order;
-                out.list.push_back(T::encode(Wide(x+right.residue(b)+radius),q));
+                out.list.push_back(T::encode(Wide(x+right.residue(b)+radius),q,(a.slope()+b.slope())%slope_order));
             }
         }
     }
@@ -142,15 +157,25 @@ Group<T> merge(const Group<U>& left,const Group<U>& right,Signed radius,bool cir
     return out;
 }
 
+template<bool Affine>
+auto stream_point(Word label, Word upper, Word slope) {
+    if constexpr (Affine) {
+        return std::array<std::uint32_t,3>{std::uint32_t(label),std::uint32_t(upper),
+            std::uint32_t((slope<<1)|(upper>>32))};
+    } else {
+        return (label<<33)|upper;
+    }
+}
+
 void catalogue(const Group<Packed>& left,const Group<Packed>& right) {
     const auto& a=left.list;
     const auto& b=right.list;
     Word count=0;
     std::size_t i=0,j=b.size();
-    std::vector<Word> chunk;
+    std::vector<decltype(stream_point<affine>(0,0,0))> chunk;
     chunk.reserve(1U<<20);
     const auto write=[&] {
-        std::cout.write(reinterpret_cast<const char*>(chunk.data()),chunk.size()*sizeof(Word));
+        std::cout.write(reinterpret_cast<const char*>(chunk.data()),chunk.size()*sizeof(chunk[0]));
         if (!std::cout) throw std::runtime_error("early stream write failed");
         chunk.clear();
     };
@@ -168,7 +193,8 @@ void catalogue(const Group<Packed>& left,const Group<Packed>& right) {
             const Word label=q%projection;
             // A nonzero label and its complement carry one projected unit.
             const Word upper=(q/projection+(label!=0))%power(4);
-            chunk.push_back((label<<33)|upper);
+            const Word slope=(a[s].slope()+b[t].slope())%slope_order;
+            chunk.push_back(stream_point<affine>(label,upper,slope));
             if (chunk.size()==chunk.capacity()) write();
             ++count;
         }
