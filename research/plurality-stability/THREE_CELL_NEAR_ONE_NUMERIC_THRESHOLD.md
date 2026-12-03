@@ -52,6 +52,14 @@ Gaussian-weighted phase packing and sharper mesoscopic smoothing give
            1-\tfrac12\,10^{-2046}\le\rho<1.                    \tag{NT11}
 \]
 
+Area-based alignment of binary collars and their shorter force calibration give
+\[
+           1-\tfrac12\,10^{-1770}\le\rho<1.                    \tag{NT12}
+\]
+The sharp relative comparison uses the same post-gauge tolerance \(6\cdot10^{-9}\)
+at physical cutoff radius nine.
+[Area alignment and complete numerical composition](THREE_CELL_NEAR_ONE_AREA_ALIGNMENT.md)
+
 ## Cutoff and order of choices
 
 Write \(e=\sqrt{2(1-\rho)}\) and define

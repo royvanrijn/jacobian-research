@@ -765,3 +765,618 @@ definitions. A strict comparison on that remaining moment body
 is still needed.
 
 [Exact-kernel scalar checks for (LW6)–(LW7)](check_three_cell_projection_energy_basin.py)
+
+
+## A smaller feature space for the compact core
+
+The core error in (LW7) can be retained using fewer Gaussian features.
+All low Hermite degrees are used, while the additional high-degree
+features are concentrated along the three supporting lines of the
+reference simplex. The construction is an orthogonal projection of
+the original Mehler feature, so the resulting quadratic test uses
+the same assignment for all three labels.
+
+At correlation \(r\), write \(F_r(x)=M_{\sqrt r}(x,\cdot)\) as an
+\(L^2(\gamma_2)\) vector. Its univariate version is \(F_r^1\).
+Let \(h_j\) be the probabilists' Hermite polynomials divided by
+\(\sqrt{j!}\). Put \(\sigma_r^2=(1-r)/(1+r)\) and
+\[
+ v_{\ell,r}(y)=(1-r^2)^{1/4}F_r^1(0)(y)h_\ell(y/\sigma_r).
+\]
+The square of \(F_r^1(0)\) times standard Gaussian measure is
+\((1-r^2)^{-1/2}\gamma_{\sigma_r}\), proving orthonormality of
+these vectors. Completing the square in the Mehler density and
+using the Hermite generating function gives
+\[
+ F_r^1(t)
+ = (1-r^2)^{-1/4}e^{-r^2t^2/[2(1-r^2)]}
+       \sum_{\ell\ge0}\frac{(\sqrt{r/(1-r^2)}\,t)^\ell}
+                           {\sqrt{\ell!}}v_{\ell,r}.
+ \tag{LW8}
+\]
+Thus near any one ray the normal feature lies close to a space of
+small dimension. The Gaussian Hermite and Taylor expansions used
+here also underlie the fast Gauss transform. The relative loss
+estimate below comes from the simplex score margin.
+[Greengard–Strain, §2](https://doi.org/10.1137/0912004)
+
+Include all planar Hermites of total degree at most \(N_0\) in
+a space \(V_r\). In the tangent and normal coordinates of every
+reference supporting line, also include
+\[
+             h_j(y_{\rm tan})v_{\ell,r}(y_{\rm nor}),
+                    \qquad 0\le j\le J,\quad 0\le\ell\le K .
+\]
+The resulting scalar space has dimension
+\((N_0+1)(N_0+2)/2+3(J+1)(K+1)\).
+For independence, a linear relation has a polynomial term and three
+polynomial terms multiplied by different nonconstant Gaussian factors
+in the three normal coordinates. Restrict to a generic ray along
+which the three squared normal projections are positive and distinct.
+Exponential decay then separates all four polynomial terms along
+that ray, starting with the term of slowest decay. Their restrictions
+vanish along every such ray, and hence each polynomial is identically
+zero. Within each family the polynomials are independent by their
+degrees in the two coordinates.
+
+Let \(P\) denote the orthogonal projection onto \(V_r\).
+For \(e^c_i=(1_{A_i}-1_{T_i})1_{B_{R_c}}\), set
+\[
+     \mathcal Q_{V_r}(e^c)=\sum_i
+             \left\|P\int e_i^c(x)[F_r(x)-1]\,d\gamma_2(x)\right\|^2.
+\]
+The constant belongs to \(V_r\), and the complete unprojected feature
+norm equals the centered quadratic interaction
+\(\widetilde Q_r(e^c)\). The remainder is the squared feature norm
+in \(V_r^\perp\).
+
+To control that remainder relatively, let \(h>0\) and partition the
+transfer points by their distance \(t\) from the interface line of
+their ordered label pair. At a point of the source sector with inward
+normal distance \(t\ge0\), the reflected gap estimate in (LW6) gives
+\[
+    U_{r,ij}(x)\ge c_h\min(t/h,1),\qquad
+    c_h=\tfrac12\big[\Phi(2(9/10)h/\sqrt{1-(9/10)^2})-\tfrac12\big]
+\]
+for \(r\ge9/10\). This follows by concavity of \(\Phi\) on the positive
+half-line and monotonicity of \(r/\sqrt{1-r^2}\).
+Let \(L_s,L_d\) denote the core score losses where \(t\le h\) and
+\(t>h\). On the latter set the squared \(L^2\) norm of the transfer is
+at most \(2L_d/c_h\), so the missed interaction of that part is at
+most \(2r^{N_0+1}L_d/c_h\). This uses the ordinary Hermites already
+included in \(V_r\).
+
+On \(t\le h\) use the additional features in the same pair frame.
+The planar Mehler feature factors into the two univariate features.
+With \(r\le b\), define
+\[
+ \begin{split}
+ \lambda_b&=\frac{bh^2}{1-b^2},\\
+ U_b&=\frac{\exp\!\left(bh^2/(1+b)\right)}{\sqrt{1-b^2}},\\
+ E_b&=\frac{\lambda_b^{K+1}}
+    {(K+1)!\sqrt{1-b^2}\left(1-\lambda_b/(K+2)\right)},\qquad
+ I_b=\frac{U_b b^{J+1}+E_b}{1-b},
+ \end{split}
+\]
+where \(\lambda_b<K+2\).
+The full squared normal feature norm is at most \(U_b\);
+(LW8) bounds the normal residual by \(E_b\), using the ratio
+of consecutive squared coefficients. A pointwise bound on the
+squared missing product feature is thus
+\[
+       U_b\sum_{j>J}r^j h_j(z)^2
+                  + E_b\sum_{j\ge0}r^j h_j(z)^2
+\]
+in the tangent coordinate \(z\). Its Gaussian tangent integral
+is at most \(I_b\). It bounds the squared \(V_r^\perp\) projection
+because the pair's rectangular feature span is contained in \(V_r\).
+
+As in (LW6), the square of the mass in a normal fiber costs
+at most \(2\phi(0)\) times its first moment. The latter is
+bounded by \(h/c_h\) times the score loss of that fiber.
+Cauchy–Schwarz in the tangent integral and over the six ordered
+transfers, with squared label norm two, gives a shallow feature
+error at most \((24\phi(0)h I_b/c_h)L_s\) in squared norm.
+Combining shallow and deep errors by Cauchy–Schwarz with the two
+loss shares yields
+\[
+    \widetilde Q_r(e^c)-\mathcal Q_{V_r}(e^c)
+     \le \frac{24\phi(0)h I_b+2b^{N_0+1}}{c_h}\,L_c .
+ \tag{LW9}
+\]
+This bound applies even when the core has nonzero label mass error.
+
+The directed parameters below give a coefficient less than \(10^{-4}\)
+in (LW9). With the same core radii and exterior control as (LW7) one has
+\[
+ S_r(T)-S_r(A)
+ \ge (2-1/5000)L_c-\mathcal Q_{V_r}(e^c)+\tfrac{199}{100}L_t .
+ \tag{LW10}
+\]
+
+| Upper rate \(b\) | \(h\) | \(N_0\) | \(J\) | \(K\) | Scalar feature count |
+|---:|---:|---:|---:|---:|---:|
+| \(91/100\) | \(3/25\) | 133 | 185 | 4 | 11,835 |
+| \(19/20\) | \(3/20\) | 240 | 358 | 6 | 36,700 |
+
+For example, the longer band formerly used total degree 520,
+which requires 135,981 scalar features including the constant.
+The new quadratic objective is defined by a positive definite Gram
+matrix of the listed basis. Each Gram entry is a polynomial moment
+under a tilted centered Gaussian with explicit covariance. The core
+linear feature scores themselves are the coefficients in (LW8)
+times the tangent Hermite scores, or the ordinary Mehler eigenfunction
+scores for the first part of the basis. Thus one can keep the
+same joint core assignments and the same exact score loss in the
+finite test. The sign of this compressed distant comparison remains
+an open step.
+
+### Separate the costs of deep and shallow transfers
+
+The same feature construction can charge two different error budgets
+to the two losses. Write \(k_s=24\phi(0)h I_b/c_h\) and
+\(k_d=2b^{N_0+1}/c_h\). The proof gives the missed feature
+norm bound \(\sqrt{k_s L_s}+\sqrt{k_d L_d}\).
+For any \(\epsilon_s,\epsilon_d>0\) such that
+\(k_s/\epsilon_s+k_d/\epsilon_d\le1\), weighted Cauchy–Schwarz
+bounds its square by \(\epsilon_s L_s+\epsilon_d L_d\).
+Taking \(\epsilon_s=10^{-4}\), \(\epsilon_d=1/10\) gives
+\[
+  S_r(T)-S_r(A)
+  \ge (2-1/5000)L_s+(19/10-10^{-4})L_d
+              -\mathcal Q_{V_r}(e^c)+\tfrac{199}{100}L_t .
+ \tag{LW11}
+\]
+The following parameters use \(h=3/25\) on both bands.
+
+| Upper rate \(b\) | \(N_0\) | \(J\) | \(K\) | Scalar feature count |
+|---:|---:|---:|---:|---:|
+| \(91/100\) | 60 | 180 | 4 | 4,606 |
+| \(19/20\) | 110 | 355 | 5 | 12,624 |
+
+Both residual arguments also hold over the full plane with the
+untruncated transfer \(e\), using its total shallow and deep losses.
+Then no exterior or mixed charge is needed. This gives
+\(S_r(T)-S_r(A)\ge (2-\epsilon_s)L_s+(2-\epsilon_d)L_d-
+\mathcal Q_{V_r}(e)\) under the two loss budgets. In particular
+the loss in the ratio test is a single explicit linear functional
+of the joint transfers.
+
+[Directed feature counts and omitted interaction](check_three_cell_tensor_core.py)
+
+## A finite joint assignment test with a logarithmic price grid
+
+Let \(T\) be the fixed planar three-sector simplex and \(B_*\) its
+centroid matrix, with rows indexed by labels. For a balanced partition
+\(f\), let \(B(f)\) be its centroid matrix. We work in the exact polar
+gauge
+\[
+B_*^{\mathsf T}B(f)=B(f)^{\mathsf T}B_*\succeq0.
+\tag{NS1}
+\]
+Every balanced partition has such an alignment (use an orthogonal
+polar decomposition of the cross-centroid matrix). Conversely the gauge
+is sufficient for \(B_*\) to be a closest centroid orbit point, by
+maximizing the trace against orthogonal matrices. Closest alignment need
+not be unique. A vanishing skew component alone would retain rotations
+by \(\pi\) and invalidate a strict global comparison relative to \(T\).
+
+For an interval \([a,b]\subset[9/10,19/20]\), use the full-plane
+projected Mehler space \(V_b\) of (LW11), at the upper endpoint \(b\).
+Use the short-band basis when \(b\le91/100\). Denote by \(v(f)\) the
+joint label feature of \(f-1_T\) after orthogonal projection,
+so \(P(f)=\|v(f)\|^2=\mathcal Q_{V_b}(f-1_T)\). All features, including
+the centered score loss, are computed from the same assignment.
+Use the adjusted loss
+\[
+J(f)=(1-1/20000)L_{a,s}(f)+(19/20)L_{a,d}(f),
+\tag{NS2}
+\]
+with \(s,d\) the split at the corresponding depth in (LW11).
+The (LW9) proof bounds the shallow and deep residuals at feature rate
+\(b\) using only the uniform lower bound
+\(U_{a,ij}\ge c_h\min(t/h,1)\) on the loss rates. Thus it applies
+unchanged with target-loss rates measured at \(a\), even though the
+feature rate is \(b\). In particular, for \(a\le r\le b\),
+\[
+Q_r(f-1_T)\le Q_b(f-1_T)
+ \le P(f)+10^{-4}L_{a,s}(f)+(1/10)L_{a,d}(f).
+\]
+Since \(L_r\ge L_a\) by (CT3), this proves
+\[
+S_r(T)-S_r(f)\ge 2J(f)-P(f).
+\tag{NS3}
+\]
+
+For unit \(z\) in the joint feature Hilbert space and \(\lambda>0\),
+define the support
+\[
+F_z(\lambda)=\sup_{f\text{ balanced and satisfying (NS1)}}
+    [\langle z,v(f)\rangle-\lambda J(f)].
+\tag{NS4}
+\]
+This is a linear assignment optimization. It is unchanged by allowing
+fractional assignments \(f(x)\in\Delta_3\). To see this, fix the values
+of the finitely many linear features involved in \(P,J\), balance, and
+the entire cross-centroid matrix. The resulting weakly compact convex
+subset of \(L^2(\gamma_2)^3\) has an extreme point. Any nonordinary
+extreme point would admit a positive measure set on which two selected
+label coordinates are bounded below by the same positive constant.
+Choose more disjoint positive-measure subsets of that set than
+constraints. The finite homogeneous linear system for the features of
+a signed transfer between those two labels admits a nonzero solution
+constant on each subset. Multiply this solution by a sufficiently
+small factor. The resulting perturbation is feasible with either
+sign, preserves every fixed feature and contradicts extremality.
+Thus an ordinary partition reproduces the fractional feature values.
+In particular, no convex relaxation of (NS1) is required.
+For example, upper bounds on (NS4) may use mass multipliers and a
+matrix multiplier for the skew equality and PSD constraint in (NS1),
+followed by integration of a pointwise maximum of three prices.
+Any such valid upper bound suffices without dual attainment.
+
+For \(f\ne 1_T\) the loss \(J>0\), by the strict simplex score gap in
+each open sector. The assignment \(1_T\) contributes zero to (NS4).
+Then
+\[
+\sup_{f\ne1_T}\frac{P(f)}{J(f)}
+  =4\sup_{\|z\|=1,\ \lambda>0}\lambda F_z(\lambda).
+\tag{NS5}
+\]
+For a fixed \(f\) with \(v\ne0\), use \(z=v/\|v\|\). The parabola
+\(\lambda\langle z,v\rangle-\lambda^2J\) has maximum
+\(P/(4J)\) at \(\lambda_*=\|v\|/(2J)\). For arbitrary \(z\), this
+parabola is bounded above by \(P/(4J)\) by Cauchy–Schwarz. This
+proves (NS5), including \(v=0\).
+
+### The local part removes the far end of the price grid
+
+The six normal strips of depth \(u\le1\) have joint mass at most
+\(6\phi(0)u\), so use \(u=D/(12\phi(0))\le1\) for the Gaussian
+mismatch \(D\le1\). At least \(D/2\) must then have depth
+\(\ge u\), with score loss at least \(u/10\) per unit mass by (LW7).
+Consequently \(L_a\ge D^2/(240\phi(0))\) and \(J>D^2/102\) if
+\(D>0\). For any slab \(b-a\le10^{-5}\),
+\((L_b/L_a)\le C=\exp(15\cdot10^{-5})\), by integrating (CT3).
+The same bound compares the two losses separately for any fixed
+depth split and thus holds for the weighted loss in (NS2).
+The global centered interaction estimate used in (LW7) gives
+\(P\le (K_b+20)L_b\le C(K_b+20)J/(19/20)\).
+
+For \(\lambda\le1/10\) one has \(4\lambda F_z(\lambda)
+ \le4\lambda\sqrt 2<1.996\), since \(v\) has norm at most
+\(\|f-1_T\|_2\le\sqrt2\). For large \(\lambda\), any positive support
+contribution requires
+\(J<C(K_b+20)/[(19/20)\lambda^2]\). This forces
+\(D<d_0\) for \(\lambda\ge\lambda_{\rm hi}\) according to
+\[
+ \begin{array}{c|c|c}
+  b&d_0&\lambda_{\rm hi}\\\hline
+  b\le91/100&10^{-135}&10^{138}\\
+  b\le19/20&10^{-260}&10^{264}
+ \end{array}.
+\]
+For this step use the corresponding upper endpoint rate in \(K_b\).
+The \(D\)-entrance can therefore be used without explicitly removing
+the local neighborhood from the support optimization.
+
+At these entrances the same LW6 proof bounds the projected quadratic
+ratio relative to the weighted loss. In (LW6), let \(h_0\) be its
+normal depth, and use its \(a_{\rm LW},c_{\rm LW},E,s_0\) on the
+given compact band. Since \(h_0\) is smaller than the shallow cutoff
+in (LW11), the weighted loss at rate \(b\) is at least
+\((1-1/20000)L_{b,s}^{\rm LW6}+(19/20)L_{b,d}^{\rm LW6}\). The
+junction part contributes at least \(19/20\) of its unweighted cost
+as well. Weighted Cauchy–Schwarz in the final LW6 norm estimate gives
+\[
+\frac{\sqrt{Q_b}}{\sqrt{J_b}}
+\le
+\sqrt{\frac{a_{\rm LW}^2}{1-1/20000}+
+      \frac{c_{\rm LW}^2}{19/20}}
+ +\frac{230E+18s_0^{1/3}}{\sqrt{19/20}},
+\tag{NS6}
+\]
+where \(J_b\) denotes the weighted loss (NS2) at rate \(b\).
+The squared scalar bounds at \(D=d_0\) are less than \(1.980833\)
+and \(1.992263\) on the short and long bands. Multiply by \(C\)
+to bound \(P/J\) when the score and feature rates use opposite endpoints.
+These bounds remain less than \(1.996\). Equation (NS5) applied
+pointwise therefore handles \(4\lambda F_z(\lambda)<1.996\) for
+\(\lambda\ge\lambda_{\rm hi}\).
+
+### Sampling the middle price range
+
+Use the positive prices
+\(\lambda_j=(1/10)(53/50)^j\), terminating at the first one
+\(\ge\lambda_{\rm hi}\). There are at most \(5500\) or \(10480\)
+intervals for the respective bands. This count grows only logarithmically
+in the inverse entrance. For any parabola above, normalize its
+peak value to one. Its value sampled at \(\lambda\) is
+\[
+1-(\lambda/\lambda_*-1)^2 .
+\]
+When \(\lambda_*\) lies between two adjacent prices, at least one of
+the endpoints loses at most \((3/103)^2\); the worst peak is the
+arithmetic midpoint of the two prices. For peaks outside the listed
+prices we use the automatic estimates above.
+
+Use in addition any unit-sphere net with Euclidean chord radius
+\(3/100\) in the joint projected feature space. The nearest point
+to \(z_*=v/\|v\|\) satisfies
+\(\langle z,v\rangle\ge(1-(3/100)^2/2)\|v\|\).
+For this new direction use its own optimum price rather than
+reusing the price for \(z_*\), so the squared angular loss and the
+price loss apply multiplicatively. The combination proves the
+following fully finite sufficient test: if the assignment support
+in (NS4) satisfies \(4\lambda_j F_z(\lambda_j)\le1.996\) for
+every listed price and every net direction, then
+\[
+ P/J\le \frac{1.996}
+  {(1-(3/103)^2)(1-(3/100)^2/2)^2}<1.999494.
+\tag{NS7}
+\]
+By (NS3) this would give global strict comparison for every
+\(r\in[a,b]\) and uniqueness up to the simplex orbit.
+
+[Directed scalar bounds for the support test](check_three_cell_normalized_assignment_support.py)
+
+The support test itself has not been certified. The dimension of the directional cover is the main obstruction.
+A complete practical proof needs a way to bound many directions
+together. The loss and interaction are computed from the same three-label assignment.
+
+### Exact price dual
+
+For a fixed direction and price in (NS4), write \(\ell(f)\) for its
+affine payoff, \(h(f)=0\) for the two balance equations and the
+skew-centroid equation, and \(M(f)\) for the symmetric cross-centroid
+matrix. Then
+\[
+F_z(\lambda)=\inf_{\xi,\ \Gamma\succeq0}
+ \sup_{f(x)\in\Delta_3}
+       [\ell(f)+\xi\cdot h(f)+\langle\Gamma,M(f)\rangle].
+\tag{NS8}
+\]
+The inner supremum is the pointwise maximum of three prices
+integrated against the Gaussian measure, plus the fixed offset
+in the affine payoff. The sign of the PSD term is positive for
+an upper bound on the constrained maximization.
+
+For completeness, finite-dimensional supporting hyperplanes give
+duality here. Define \(V(u,W)\) as the maximum of \(\ell(f)\) under
+\(h(f)=u,\ M(f)\succeq W\), taking minus infinity if infeasible.
+This finite-dimensional value is concave, is finite near \((0,0)\),
+and admits a supergradient there. To see the interior claim,
+\((1-\tau)(1/3,1/3,1/3)+\tau1_T\) for \(0<\tau<1\) has all three
+coordinates uniformly bounded away from zero and a positive
+definite cross-centroid matrix. The image of bounded zero-sum
+perturbations spans all equality coordinates (or restrict to the
+linear equality image). Finitely many such perturbations therefore
+give all small \(u\) while retaining strict positive definiteness.
+All sufficiently small \(W\) are feasible. The function \(V\)
+decreases in \(W\) in the PSD order and remains feasible at every
+negative semidefinite \(W\), starting from \(u=0\). This forces the
+matrix component \(G\) of any supergradient at \((0,0)\) to satisfy
+\(G\preceq0\) (use \(V(0,-W)\ge V(0,0)\) for \(W\succeq0\)).
+For any fractional \(f\), compare its payoff to
+\(V(h(f),M(f))\) and use the supergradient inequality.
+Its negative components give the \(\xi,\Gamma\) in (NS8), attaining
+the dual upper bound. The same dual applies to ordinary competitors
+by the finite-feature purification above.
+
+### Small floating-point support-ascent pilot
+
+A two-annulus, six-angle polar discretization gives 34,650
+ordinary balanced panel colorings and 727 nonreference colorings
+in the polar gauge (tested at \(10^{-13}\) tolerance). The pilot uses integrated panel-kernel quadrature and unweighted loss \(L\) on ordinary panel colorings. The largest
+enumerated \(Q/L\) is \(1.7681490561\) at \(r=0.90\) and
+\(1.8399719858\) at \(r=0.95\). The optimizing prices are
+\(0.8478382769\) and \(0.7995462783\). These are grid values
+only.
+
+The coordinate-ascent scheme alternates (NS4) over the
+enumerated colorings with \(z=v/\|v\|\) and
+\(\lambda=\|v\|/(2L)\), each chosen exactly from the current
+coloring. It reached the grid optimum in only one of 64
+seeded starts at either rate, with 55 and 56 distinct
+terminal objective values. Even this grid presents many fixed points for support ascent. Reproduce in
+canonical WSL with the following command.
+
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python research/plurality-stability/three_cell_normalized_assignment_pilot.py
+
+The enumeration does not prove a continuous kernel inequality.
+
+
+### An explicit anisotropic support norm
+
+The directional net need not be measured in the ambient Euclidean
+norm. A direct operator bound gives a valid anisotropic metric.
+Let \(Z=(Z_i)_{i=1}^3\) be a centered joint feature direction
+(\(\sum_i Z_i=0,\ \langle Z_i,1\rangle=0\)); put
+\(Z_{ij}=Z_j-Z_i\). Take the same depth \(h\) as in the
+feature construction, set \(\mu=b h^2/(1-b^2)\), and let
+\(H_{j\ell}^{ij}\) denote the LW8 product feature in the
+\((i,j)\) pair frame with rate \(b\). For any \(\zeta\in(0,1)\)
+define the positive quadratic form
+\[
+\begin{aligned}
+W_s(Z)
+&=\frac{2\phi(0)h}{c_h}
+ \frac{\exp(\mu/\zeta)}{\sqrt{1-b^2}}
+ \sum_{i\ne j}\sum_{j'\ge0,\ \ell\ge0}
+ b^{j'}\zeta^\ell
+   |\langle Z_{ij},H^{ij}_{j'\ell}\rangle|^2,\\
+W_d(Z)&=\frac{2}{c_h}\sum_i\|T_{\sqrt b} Z_i\|_2^2,\qquad
+W(Z)=\frac{W_s(Z)}{1-1/20000}+\frac{W_d(Z)}{19/20}.
+\end{aligned}
+\tag{NS9}
+\]
+These can be restricted to the feature space in (NS4); all entries
+of a finite truncation are Gaussian polynomial moments.
+
+To verify this bound, split the transfer support at depth \(h\).
+For a shallow ordered transfer in ray coordinate \(z\), with normal
+fiber mass \(m(z)\), the absolute directional payoff is at most
+\(m(z)\sup_{0\le t\le h}|\langle Z_{ij},F_b(z,t)\rangle|\).
+The fiber estimate in (LW9) gives
+\(m(z)^2\le2\phi(0)h/c_h\) times the loss of that fiber.
+In the series of (LW8), apply Cauchy–Schwarz with weights
+\(\zeta^\ell\) to the normal components. The numerical factor
+\(\sum_\ell (\mu/\zeta)^\ell/\ell!=\exp(\mu/\zeta)\) is uniform
+over the strip and the prefactor \(e^{-b^2t^2/[2(1-b^2)]}\le1\).
+Integrating in \(z\) uses orthogonality of tangential Hermites.
+Cauchy–Schwarz over the six ordered transfers proves
+\(|\langle Z,v_s\rangle|^2\le W_s(Z)L_{a,s}\).
+For the deep transfers,
+\(\|e_d\|_2^2\le2L_{a,d}/c_h\), and move the Mehler convolution
+onto \(Z\) by self-adjointness, giving
+\(|\langle Z,v_d\rangle|^2\le W_d(Z)L_{a,d}\).
+The two loss weights then give
+\[
+ |\langle Z,v(f)\rangle|^2\le W(Z)J(f).
+\tag{NS10}
+\]
+This holds for the full smoothed transfer paired with \(Z\), and hence
+for the projected transfer when \(Z\) is in the projection space.
+The normalized feature support
+\(h(Z)=\sup_{f:J(f)>0}\langle Z,v(f)\rangle/\sqrt{J(f)}\)
+therefore satisfies
+\(|h(Z)-h(Z')|\le\sqrt{W(Z-Z')}\). For a finite certificate,
+one can use a direction net in this metric, or project a direction
+onto a coarse set and charge its complement with the corresponding
+eigenvalue of \(W\). This estimate alone does not produce a practical
+direction count; a useful application would need much sharper
+directional information on the surviving score assignments.
+
+### An explicit anisotropic support norm
+
+The directional net need not be measured in the ambient Euclidean
+norm. A direct operator bound gives a valid anisotropic metric.
+Let \(Z=(Z_i)_{i=1}^3\) be a centered joint feature direction
+(\(\sum_i Z_i=0,\ \langle Z_i,1\rangle=0\)); put
+\(Z_{ij}=Z_j-Z_i\). Take the same depth \(h\) as in the
+feature construction, set \(\mu=b h^2/(1-b^2)\), and let
+\(H_{j\ell}^{ij}\) denote the LW8 product feature in the
+\((i,j)\) pair frame with rate \(b\). For any \(\zeta\in(0,1)\)
+define the positive quadratic form
+\[
+\begin{aligned}
+W_s(Z)
+&=\frac{2\phi(0)h}{c_h}
+ \frac{\exp(\mu/\zeta)}{\sqrt{1-b^2}}
+ \sum_{i\ne j}\sum_{j'\ge0,\ \ell\ge0}
+ b^{j'}\zeta^\ell
+   |\langle Z_{ij},H^{ij}_{j'\ell}\rangle|^2,\\
+W_d(Z)&=\frac{2}{c_h}\sum_i\|T_{\sqrt b} Z_i\|_2^2,\qquad
+W(Z)=\frac{W_s(Z)}{1-1/20000}+\frac{W_d(Z)}{19/20}.
+\end{aligned}
+\tag{NS9}
+\]
+These can be restricted to the feature space in (NS4); all entries
+of a finite truncation are Gaussian polynomial moments.
+
+To verify this bound, split the transfer support at depth \(h\).
+For a shallow ordered transfer in ray coordinate \(z\), with normal
+fiber mass \(m(z)\), the absolute directional payoff is at most
+\(m(z)\sup_{0\le t\le h}|\langle Z_{ij},F_b(z,t)\rangle|\).
+The fiber estimate in (LW9) gives
+\(m(z)^2\le2\phi(0)h/c_h\) times the loss of that fiber.
+In the series of (LW8), apply Cauchy–Schwarz with weights
+\(\zeta^\ell\) to the normal components. The numerical factor
+\(\sum_\ell (\mu/\zeta)^\ell/\ell!=\exp(\mu/\zeta)\) is uniform
+over the strip and the prefactor \(e^{-b^2t^2/[2(1-b^2)]}\le1\).
+Integrating in \(z\) uses orthogonality of tangential Hermites.
+Cauchy–Schwarz over the six ordered transfers proves
+\(|\langle Z,v_s\rangle|^2\le W_s(Z)L_{a,s}\).
+For the deep transfers,
+\(\|e_d\|_2^2\le2L_{a,d}/c_h\), and move the Mehler convolution
+onto \(Z\) by self-adjointness, giving
+\(|\langle Z,v_d\rangle|^2\le W_d(Z)L_{a,d}\).
+The two loss weights then give
+\[
+ |\langle Z,v(f)\rangle|^2\le W(Z)J(f).
+\tag{NS10}
+\]
+This holds for the full smoothed transfer paired with \(Z\), and hence
+for the projected transfer when \(Z\) is in the projection space.
+The normalized feature support
+\(h(Z)=\sup_{f:J(f)>0}\langle Z,v(f)\rangle/\sqrt{J(f)}\)
+therefore satisfies
+\(|h(Z)-h(Z')|\le\sqrt{W(Z-Z')}\). For a finite certificate,
+one can use a direction net in this metric, or project a direction
+onto a coarse set and charge its complement with the corresponding
+eigenvalue of \(W\). A practical count still requires tighter directional bounds on the surviving score assignments.
+
+
+The double series per frame in (NS9) also has a closed-form kernel.
+Its tangential factor is \(M_b(y_{\mathrm{tan}},y'_{\mathrm{tan}})\).
+The normal factor is
+\[
+  v_{0,b}(y_{\mathrm{nor}})v_{0,b}(y'_{\mathrm{nor}})
+  M_\zeta(y_{\mathrm{nor}}/\sigma_b,y'_{\mathrm{nor}}/\sigma_b).
+\]
+This follows by summing the products of orthonormal Hermites with
+geometric weights. Pairing this kernel with basis elements gives
+polynomial moments of a centered tilted Gaussian, so no truncation
+of the series is needed to form the finite matrix of \(W_s\).
+
+### Ordinary and unique score assignments at each support price
+
+Each support in (NS4) with \(\lambda>0\) has a unique balanced
+polar-gauged maximizing partition, up to null sets. In particular
+the directional and price derivatives of the support exist,
+including when its value is zero.
+
+To prove this claim, use a minimizing price in (NS8). On each region
+with fixed reference sector \(k\) and fixed shallow/deep choices for
+both alternatives, the three assignment prices are real analytic in
+\(x\). The region boundaries, being portions of finitely many
+straight lines, have measure zero. A difference of two prices
+\(i,j\) within this region extends to a real analytic function on
+the whole plane. Its feature term, including all centroid and
+balance prices, is a polynomial plus polynomials tapered by
+strictly decaying Gaussians in the three reference normal
+coordinates. To check this for the nonpolynomial LW features,
+\(T_{\sqrt b}v_{\ell,b}(t)\) is the corresponding coefficient in
+(LW8). The other terms use ordinary Hermites. Its loss term is a
+linear combination \(-\lambda\sum_l d_l T_a1_{T_l}\) with
+nonzero label coefficient vector \(d\) summing to zero.
+Indeed the costs of assigning the two labels differ by
+\(\omega_i(T_a1_{T_k}-T_a1_{T_i})
+ -\omega_j(T_a1_{T_k}-T_a1_{T_j})\), where each
+\(\omega_l\) is \(1-1/20000\) or \(19/20\)
+and the cost of the source label is zero.
+If the price difference were identically zero, use generic
+rays avoiding the three supports. Each tapered term decays.
+The boundedness of the simplex scores forces the polynomial part
+to be constant, since a nonconstant polynomial grows on an open
+set of generic directions. Along generic rays in sector \(T_l\)
+the loss combination has limit \(-\lambda d_l\), which is not the
+same for all \(l\). This contradicts the constant term.
+Thus the analytic difference is nonzero and its zero set has
+zero planar measure. This applies to every piece and pair.
+By (NS8), every maximizing assignment must attain the price-wise
+upper bound almost everywhere, and consequently equals its unique
+winning label almost everywhere.
+
+Finite-dimensional compactness of the joint feasible moments now
+gives
+\(\partial_z F_z(\lambda)=v(f_{z,\lambda})\) and
+\(\partial_\lambda F_z(\lambda)=-J(f_{z,\lambda})\).
+For a direct proof use the upper and lower first differences
+from their respective optimizing assignments; compactness and
+uniqueness imply that the optimizing moment vector is continuous.
+At any positive maximum of \(\lambda F_z(\lambda)\) over
+the unit sphere and the open price range, its optimizer must
+satisfy
+\[
+  z=\frac{v(f_{z,\lambda})}{\|v(f_{z,\lambda})\|},
+  \qquad
+  \lambda=\frac{\|v(f_{z,\lambda})\|}{2J(f_{z,\lambda})}.
+\tag{NS11}
+\]
+Equivalently, maximizing ratios above the automatic end-range
+bounds must be ordinary moment fixed points of unique weighted
+score winner assignments. This is a necessary stationarity
+reduction, with no numerical search claim. The grid experiment
+above illustrates why solving a few of these equations by
+iteration cannot replace a complete certificate.

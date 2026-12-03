@@ -1912,6 +1912,104 @@ needs the required auxiliary fibres along its coarse walk
 or a separate shorter switch. In both tests the old witness
 depends on the union of excluded masks.
 
+**Proposition (An exponential width schedule leaves a proportional fresh strip).**
+At \(p=257\), keep the all-divisible base caps
+\(U_j=pj\) for \(j\le15\). For each \(r\ge16\) use
+\[
+ U_r=p4^{r+2},\qquad
+ m=\left\lfloor\sqrt{U_r/(64pr)}\right\rfloor,
+ \qquad P_0\text{ the least }p\text{-power at least }4rm.
+\]
+Assume the earlier strengthened all-divisible covers
+within these caps and the per-depth deletion budget.
+At every boundary divisible by \(p^r\), the two-width
+resultant construction gives a safe cut and
+\(\exp(\Omega_p(m))\) compatible carries. The
+depth-\((r-1)\) cover is available after this cut.
+Between the cut and its maximum window there
+are \(\Omega_p(U_r)\) sites, with a positive fraction
+in unprotected ordinary layers. Thus physically
+independent auxiliary masks can use a proportional
+strip while the previous cover supplies the
+one-digit predecessor precision.
+
+Write \(U=U_r\), take the two greatest multiples
+of \(P_0\) not exceeding \(U\), and use one of them
+as \(W\). We have \(P_0<4prm\),
+\(U\ge64prm^2\), and \(m\ge8192\).
+Consequently both widths are in \([U/2,U]\), and
+both exceed \(U_{r-1}+m\) because
+\(U_{r-1}\le U/4\). The starts are aligned modulo
+\(P_0\). Also \(U<p^r\) and
+\(\sum_{j\ge2}U_j/p^j<1/100\), so every
+interior endpoint has depth below \(r\) and the
+valuation and protection lists are uniform at all
+\(p^r\)-divisible boundaries.
+
+For the safe cut, put \(a=\lfloor\log_p U\rfloor\)
+and \(\sigma=v_p(P_0)\).
+The earlier caps are increasing and the largest
+interior reservation is at most \(U_a<P_0-m\).
+To check this, \(\log_p4<1/4\) gives
+\(a\le1+(r+2)/4\). If \(a\le15\), use \(U_a\le15p\);
+otherwise \(r\ge58\) and
+\(U_a\le p\,2^{7+r/2}<P_0-m\), using
+\(P_0\ge4rm\ge2^r\sqrt r\).
+Reservations at depth at least \(\sigma\) thus
+miss the first \(m\) sites. A reservation of
+smaller depth \(j\) cannot cross the start and
+can reach those sites only if
+\(p^j-U_j\le m\). In particular \(p^j\le100m/99\).
+Writing \(l=\lfloor\log_p(100m/99)\rfloor\), the
+sum of all such caps is bounded by
+\[
+                           \sum_{2\le j\le l} U_j \le 0.008m .
+\]
+For \(2\le l\le15\), use \(m\ge0.99p^l\) and
+\(\sum_{j=2}^l j\le l(l+1)/2-1\); the ratio is
+largest at \(l=2\). For \(l\ge16\), use
+\(119p+(4/3)p4^{l+2}\) for the sum, whose ratio
+to \(0.99p^l\) decreases from well below
+\(0.008\). In an interval of length \(L\) in
+the first \(m\) sites the total protected length
+is at most \(L/100+3\sum_{2\le j\le l}U_j\).
+This gives a safe \(p\)-grid cut in the last
+\(m/20\) sites: for \(l\ge2\) the unprotected
+length of that interval exceeds \(p\), and for
+\(l<2\) the interval is unprotected and
+\(m/20>p\). There are \(\Omega_p(m)\)
+unprotected layers before this cut.
+
+The signed-box resultant comparison at the two
+widths has height at most \(2m^2r\le U/(32p)\)
+in base-\(p\) logarithms and comparison exponent
+at least \(U/(4p)-1\), exactly as for the
+staircase. The coefficient range \(P_0/16\) fits
+since \(P_0+m+P_0/16+3<p^r\).
+Completing the low digits and invoking the
+earlier same-endpoint cover on the complement
+of the charged sites gives the stated carries
+and one-digit cutoff. The reserved complement
+uses the same per-depth identity
+\(b_{r-1}(\ell)=b_r(\ell)+d_r(\ell)\).
+The chosen earlier start is safe since any
+reservation crossing it would have its endpoint
+inside the earlier maximum-width interval.
+
+Finally the strip from the cut to the preceding
+maximum window has length at least \(U/4-m\).
+The same endpoint count bounds its protected
+length by its length divided by 100 plus
+\(3\sum_{j\le a}U_j=o(U)\), since
+\(\sum_{j\le a}U_j=O_p(4^a+1)=O_p(U^{\log_p4}+1)\).
+Distinct requested depths at the same endpoint
+have disjoint newly exposed strips by their caps.
+This placement avoids the
+[short staircase strip obstruction](#a-staircase-width-schedule-for-a-one-digit-terminal-step).
+A suitable auxiliary law on the larger strip is
+still needed to fill the final digit.
+
+
 ### Limits on a short terminal palette
 
 **Proposition (Sparse signed changes cannot supply a fine shift in a short tail).**
