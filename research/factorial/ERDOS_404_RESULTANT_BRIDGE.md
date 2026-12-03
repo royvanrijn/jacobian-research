@@ -227,3 +227,100 @@ that modulus, and hence at the full coarse
 modulus in units of \(A!\). Choose the safe cut
 and complete the masks as above. The same count
 of at least \(0.9m\) independent free sites applies.
+
+## High Fourier moments on frequency-prefix classes
+
+**Proposition (Uniform high moments of the binary bridge law).**
+Assume the hypotheses of the uniform square-root-scale bridge at
+prime 257. Work on its two safe adjacent width-grid placements
+\(W_0,W_1\). Their spacing is \(p^s\), with
+\(s=\lceil\log_p(mr)\rceil\), so \(p^s\gg m\). Let
+\[
+  F_i=J(W_i-1)+r,\qquad
+  b_*=\left\lfloor\tfrac12\min(F_0,F_1)\right\rfloor,\qquad
+  g=\min(F_0,F_1)-b_* .
+\]
+Use the same \(m=\lfloor\sqrt{U_r/(64pr)}\rfloor\).
+Take any integer \(1\le h\le p^s/16\). There is one of these
+widths \(W\) for which the prefix of \(m\) factorial sites is
+\(h\)-dissociated modulo \(p^g\): every signed vector with
+coefficients of magnitude at most \(h\) that gives zero modulo
+\(p^g\) is the all-zero vector.
+
+Indeed, if both widths had a nontrivial relation, use a polynomial
+\(Q_i(X)=\sum_{j<m}c_{ij}P_j(X-W_i)\) for each width, where
+\(P_j(X)=\prod_{\ell=1}^{j}(X+\ell)\) and \(|c_{ij}|\le h\).
+A nonconstant such polynomial has all its complex roots within
+distance \(h+1\) of some \(W_i-\ell\), \(1\le\ell<m\):
+when every factor has magnitude at least \(h+1\), the last
+nonzero term dominates the sum of all earlier terms. This follows
+by dividing by the largest product term and using the finite
+geometric series with ratio at most \(1/(h+1)\).
+A nonzero constant polynomial cannot be a relation since \(g\gg\log_p h\).
+
+The two root regions are disjoint because
+\(m+2(h+1)<p^s\). The leading coefficients are nonzero integers
+of magnitude at most \(h\). For a root \(z\) of \(Q_0\), each
+factor in \(Q_1(z)\) has magnitude at most \(p^s+m+h+3\), giving
+\(|Q_1(z)|\le 2h(p^s+m+h+3)^m\).
+The product formula therefore bounds the logarithm of their
+nonzero resultant by
+\[
+    m^2\log_p(p^s+m+h+3)+m\log_p(2h^2)
+      \le m^2r+O(mr)<g
+\]
+for large \(r\). The integer Bézout identity still makes the
+resultant divisible by \(p^g\), contradiction.
+
+Use a safe cut \(E\) in the last \(m/20\) of this entire good
+prefix and put \(A=N-W\), \(D=J(E)-J(A)\), \(Q=p^{F-D}\)
+where \(F=J(W-1)+r\). Here \(p^s\mid A\) and \(E-A<m<p^s\), so
+\(D=J(E-A)\le m/(p-1)\) and \(F-D\ge b_*\) for large \(r\).
+The bridge has \(n\ge0.9m\) free sites.
+Choose a fair independent binary mask on these free sites,
+then deterministically choose a disjoint anchor witness in the
+prefix to match the low target through \(D\). Let \(S\) be the
+resulting normalized total in units of \(A!\). For the given
+target \(X_0\), let \(\eta\) be its residual carry law in the
+cyclic group of order \(Q\), after division by \(E!/A!\).
+
+Fix \(1\le k\le h\), any \(0\le b\le b_*\), and any frequency
+prefix \(t\bmod p^b\). Then
+\[
+ \frac{p^b}{Q}\sum_{a\equiv t\bmod p^b}|\widehat\eta(a)|^{2k}
+           \ \le\ \left(\frac{\binom{2k}{k}}{4^k}\right)^n .
+\]
+To see this, expand the \(2k\)-th power with two groups of \(k\)
+independent bridge draws. Summing over the lifts puts the
+difference of the two residual sums to zero modulo \(Q/p^b\).
+In the original normalization that is \(p^{F-b}\mid
+\sum_i S_i-\sum_i S'_i\). The coefficient vector of this last
+difference lies in \([-k,k]\), so \(h\)-dissociation forces
+all the site counts to be equal, including the free site counts.
+The moment is exactly the probability of full site-count
+agreement, independently of the specified frequency prefix.
+This is at most the probability of agreement on the independent
+fair free sites. At one site the probability that two independent
+\(\operatorname{Bin}(k,1/2)\) variables agree is
+\(\binom{2k}{k}/4^k\).
+
+The anchor choices can vary with the free mask. The coincidence
+test retains their coefficients before bounding the agreement
+probability using the free sites alone.
+
+Writing \(u_k=\binom{2k}{k}/4^k\), the recurrence
+\(u_{k+1}/u_k=(2k+1)/(2k+2)\) gives
+\(u_k\le(k+1)^{-1/2}\) by induction. The bound is uniformly
+exponentially small in \(m\log(k+1)\), up to \(k\) exponential
+in \(r\). For any actual probability law \(\varpi\) on the lifts
+of \(t\), with \(H=Q/p^b\) and \(k>1\), Hölder now bounds its
+carry-square expectation by
+\[
+ \sum_a\varpi(a)|\widehat\eta(a)|^2
+   \ \le\
+   (k+1)^{-n/(2k)}
+   \left(\frac1H\sum_a(H\varpi(a))^{k/(k-1)}
+                  \right)^{(k-1)/k}.
+\]
+The resulting test for an actual terminal difference law is given in
+the [missing-target argument](ERDOS_404_PROJECTED_TERMINAL_ROWS.md#testing-the-actual-bridge-carries).

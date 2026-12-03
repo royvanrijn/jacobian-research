@@ -2310,3 +2310,358 @@ Lipschitz constant divided by \(M\). This only asks for
 spread on \(p^{O_p(r^2)}\) real intervals at exponential
 width. The actual weighted factorial lift laws still
 need this or another complementary estimate.
+
+## Growing thin fibres with one previous cover
+
+Let \(G=\mathbb Z/(pq)\mathbb Z\), \(q=p^m\), \(m\ge1\),
+and \(\pi:G\to\mathbb Z/q\mathbb Z\). Let \(2\le k\le p\).
+The fibre of a set at \(x\) means its inverse image above
+\(x\) under \(\pi\). Call an output fibre small if it has fewer than
+\(k\) elements.
+
+### A full last transversal
+
+**Proposition (Few fibres with fewer than one lift per reservoir).**
+
+Suppose \(A_1,\ldots,A_{k-1}\) and \(C\) are nonempty,
+\(|\pi(A_i)|\ge q-b_i\), and \(\pi(C)=\mathbb Z/q\mathbb Z\).
+Put \(B=\sum_{i<k}b_i\) and assume \(B+k-2<q\).
+Then \(A_1+\cdots+A_{k-1}+C\) has at most
+\[
+                         \max\{1,\,2(B+k-2)\}
+\]
+small output fibres. One may replace \(C\) by a transversal,
+since enlargement cannot increase the defect count.
+
+If there is a small output fibre \(x_0\), every fibre of
+\(S=A_1+\cdots+A_{k-1}\) has at most \(k-1\) elements.
+A nontrivial stabilizer of \(S\) would contain the order-\(p\)
+fine subgroup. This would give at least \(p\) elements in each
+nonempty fibre, so \(S\) is aperiodic. The two-set form of [Kneser's theorem](https://arxiv.org/abs/1303.3539v1),
+Theorem 1 in DeVos's proof, gives the iterated bound below. Every intermediate sum has trivial
+stabilizer, since a period of an intermediate sum would be a period
+of \(S\).
+\[
+           |S|\ge (k-1)q-B-k+2.
+\]
+At most \(e\le B+k-2\) fibres of \(S\) have fewer than \(k-1\)
+elements. Call the other fibres good. They are nonempty by
+the hypothesis. Every small output fibre has exactly \(k-1\)
+elements, since it receives a translate of each good \(S\)
+fibre.
+
+Write \(c(t)\) for the element of \(C\) over \(t\), and let
+\(T_d\) be the output fibre over \(x_0+d\) for a small output.
+For every good \(S\) fibre over \(z\) we have
+\(T_d=S_z+c(x_0+d-z)\) by equality of the cardinalities.
+In particular \(T_d=T_0+\delta_d\). This translation is
+unique, since a period of \(T_0\) would have to be fine and
+its nonempty size is \(k-1<p\).
+Let \(E=\{x_0-z:S_z\ \text{is not good}\}\). Then for
+each small displacement \(d\),
+\[
+             c(t+d)-c(t)=\delta_d\qquad(t\notin E).
+\]
+If there are at least two small outputs, fix \(d_0\ne0\)
+among their displacements and define
+\(\xi(t)=c(t+d_0)-c(t)-\delta_{d_0}\).
+This is supported on \(E\) and is nonzero. Indeed, summing
+around a coarse \(d_0\)-cycle of length \(\ell\) would otherwise
+give \(\ell\delta_{d_0}=0\) in \(G\). A lift of a nonzero
+coarse element has order \(p\ell\) in \(G\).
+
+If \(t,t+d_0\notin E\), applying the equation for \(d\) at
+both positions gives \(\xi(t+d)=\xi(t)=0\).
+Choose \(t_*\) with \(\xi(t_*)\ne0\).
+Every small-output displacement \(d\) has
+\(t_*-d\in E\cup(E-d_0)\), so there are at most \(2e\).
+For \(B=0\), any nonzero bad difference is a coarse unit:
+each coarse cycle for that difference must meet \(E\),
+and \(e\le k-2<p\). This also bounds the small-output count
+by \(p\). For \(k=2\) and \(B=0\), at most one singleton
+fibre is possible.
+
+### A partial last transversal
+
+**Proposition (Thin fibres with partial projections in every reservoir).**
+
+The last set \(C\) may instead project onto at least \(q-b\)
+labels. Continue to write \(B=\sum_{i<k} b_i\), and assume
+\[
+              q>B+(p-k+4)b+k-2 .
+\]
+Then the number of small output fibres is at most
+\[
+ \max\{1,e(e+2)\},\qquad e=B+(p-k+3)b+k-2.
+\]
+Again one may select a partial transversal within \(C\).
+For a small output \(x_0\), write \(D_0=x_0-\pi(C)\) and
+let \(b_0=q-|D_0|\le b\). Each \(S\) fibre on \(D_0\) has
+size at most \(k-1\). If at least one such fibre is
+nonempty, \(S\) is aperiodic. If all are empty, this would
+imply \(|\pi(S)|\le b\), whereas
+\(|\pi(S)|\ge q-\max_{i<k}b_i>b\) because the sum includes
+a translate of each nonempty reservoir. Kneser therefore
+again gives \(|S|\ge(k-1)q-B-k+2\).
+At most \(b\) fibres can exceed \(k-1\), and their excess
+is at most \((p-k+1)b\). Hence at most
+\(B+(p-k+1)b+k-2\) fibres lie below \(k-1\). Let \(E\)
+contain all nongood fibres and the complement of \(D_0\).
+Its size is at most \(e\).
+
+For every small displacement \(d\), the sets
+\(x_0-\pi(C)\) and \(x_0+d-\pi(C)\) intersect in a good
+\(S\) fibre, by the bound on \(q\). Thus the output
+fibres \(T_0,T_d\) have size \(k-1\) and are translates
+\(T_d=T_0+\delta_d\) with unique \(\delta_d\). On each
+\(z\notin E\), write \(S_z=T_0+\lambda_z\) and select the
+element \(a_z=t_0+\lambda_z\) for a fixed \(t_0\in T_0\).
+For any small displacement \(d\) and \(z,z+d\notin E\),
+adding \(c(x_0-z)\) to the two good \(S\) fibres gives
+\[
+                         a_{z+d}-a_z=\delta_d.
+\]
+
+If some nonzero \(d_0\) is small, follow a coarse \(d_0\)-cycle
+with at least one good vertex and divide it into gaps between
+consecutive good vertices. At least one such gap
+\(z,z+d_0,\ldots,z+\ell d_0\) has nonzero lift anomaly
+\[
+                a_{z+\ell d_0}-a_z-\ell\delta_{d_0}.
+\]
+Otherwise summing the gap relations gives that the order
+of \(d_0\) times \(\delta_{d_0}\) vanishes in \(G\), which is
+impossible. The anomalous gap has at most \(|E|+2\) vertices,
+as only its endpoints are good and its length is at most the
+cycle length. For any small displacement \(d\), this gap
+translated by \(d\) must meet \(E\). If it misses \(E\),
+the endpoint translation relations and the ordinary
+\(d_0\)-edges along the new gap make the original anomaly
+zero. Thus all small displacements lie in
+\(E-\{z,z+d_0,\ldots,z+\ell d_0\}\), giving the bound.
+
+These two bounds are global counts of bad coarse labels.
+For the one-digit factorial decomposition one can add an
+independent fine palette of cardinality \(p-k+1\), which
+fills each fibre of at least \(k\) elements by the elementary
+intersection argument. What remains is an actual factorial
+construction of the nearly complete auxiliary projections
+and the palette at growing jump sizes.
+
+### A deterministic sparse doubled difference template
+
+**Proposition (Order-sharp doubled differences in a cyclic prime-power group).**
+
+For every fixed prime \(p\) and \(q=p^m>1\), there is a
+partial transversal \(X\subset C_{pq}\) of size \(O_p(\sqrt q)\)
+for which the difference fibre \(X-X\) above every
+nonzero coarse \(d\in C_q\) contains two distinct lifts.
+The order \(\sqrt q\) is necessary, since distinct
+ordered pairs produce at most one lift and every one
+of \(q-1\) directions needs two:
+\[
+                    |X|(|X|-1)\ge2(q-1).
+\]
+
+For odd \(p\) write \(q=pq'\), and split \(q'=st\) into
+powers of \(p\) with \(s\le t\) and exponents differing by at most one.
+Set
+\[
+       A=\{0,\ldots,s-1\},\quad
+       B=\{s,2s,\ldots,(t-1)s\},\quad
+       \Omega=A\cup B .
+\]
+Each nonzero residue modulo \(q'\) lies in \(A-B\) or
+\(B-A\): the latter covers integer differences from
+\(1\) through \(q'-s\), and the former covers the negatives.
+Define \(c(u)=1\) on \(A\) and \(c(u)=2\) on \(B\). The lifts
+are
+\[
+  X=\{v+pu+q\,c(u)v^2 \bmod pq:
+                    0\le v<p,\ u\in\Omega\}.
+\]
+For \(d=p d'\ne0\), take a cross-type difference \(u-u'=d'\)
+modulo \(q'\) and use the same low representative \(v\)
+in both endpoints. The fine value varies by
+\((c(u)-c(u'))v^2\), which takes two different values.
+
+For a nonzero low digit \(e=d\bmod p\) choose one
+\(\Delta\in\{e,e-p\}\) allowing the most representatives
+\(v,v+\Delta\in[0,p)\). Choose fixed \(u,u'\in\Omega\)
+whose difference equals \((d-\Delta)/p\) modulo \(q'\).
+The high coefficient, apart from a fixed carry, is
+\[
+                         c(u)(v+\Delta)^2-c(u')v^2.
+\]
+It is nonconstant of degree at most two. If \(p\ge5\),
+there are at least three eligible \(v\). A nonconstant
+quadratic cannot be constant on three distinct arguments.
+For \(p=3\), choose \(\Delta=1\) for \(e=1\) and evaluate
+at \(v=0,1\), giving difference \(-c(u')\ne0\).
+For \(e=2\), choose \(\Delta=-1\) and \(v=1,2\), giving
+difference \(c(u)\ne0\). Thus the construction works
+for odd \(p\). Its size is \(p(s+t-1)\).
+
+For \(p=2\) and \(q\ge8\), take \(q=8q'\), and use the same
+split \(q'=st\) into powers of two. Use \(\beta(v,u)\) in
+place of \(c(u)v^2\), where
+\[
+                 \beta(v,u)=1[v=7]+1[v=2]\,1[u\in B]
+                  \pmod2,\qquad 0\le v<8.
+\]
+The lifts are \(v+8u+q\beta(v,u)\) modulo \(2q\).
+For nonzero \(d\) with low residue zero modulo 8, choose
+opposite types internally and compare \(v=0,2\).
+For nonzero low residue choose an actual signed difference
+of magnitude at most four. By reversal it suffices to
+check positive \(\Delta=1,2,3,4\). For every choice of
+the two types, the high differences
+\(\beta(v+\Delta,u)-\beta(v,u')\) attain both bits.
+The pair with \(v=7-\Delta\) gives one unless one of
+the endpoints is 2. That endpoint does not occur
+since \(7-\Delta\ge3\), so the bit is one for all types.
+For a zero choose any \(v\) other than \(7-\Delta\)
+whose two endpoints avoid 2. Among \(8-\Delta\ge4\)
+values at most three are excluded. This proves the
+claim with size \(8(s+t-1)\). For \(q=2,4\), the
+full integer interval \([0,q-1]\) suffices as a
+transversal because the two ordinary differences
+\(d\) and \(d-q\) are both available for each
+\(1\le d<q\).
+
+With a fine palette omitting one residue, the doubled
+difference lemma bounds incomplete rows by one for this
+abstract choice of the auxiliary set. The remaining obligation is to realize the interval and grid
+projections and their lifts with compatible factorial masks.
+
+**Proposition (A disjoint factorial doubled-difference template at 257).**
+
+Let \(p=257\) and \(p^4\mid N\) with \(N>0\). In the
+\(p\)-site layer before \(N\), normalize by \((N-p)!\).
+At coarse modulus \(q=p^3\) and full modulus \(pq=p^4\),
+binary masks give the interval and grid construction with a
+quadratic tag. Its differences have two lifts above every
+nonzero residue modulo \(q\). An independent coarse cover
+and a fine palette of \(p-1\) shifts occupy sites disjoint
+from the auxiliary masks. The resulting restricted sumset
+has at most one incomplete coarse label. One further
+disjoint factorial site completes the full cover.
+
+Remove the nine ordinary anchors
+\(4,9,43,115,143,165,199,211,234\) and the reserved offsets
+\(0,1,256\), measured from \(N-p\). Assign the remaining
+offsets in increasing order to six consecutive pools of
+ranks \([0,40),[40,80),[80,110),[110,140),[140,176)\)
+and \([176,216)\), with ranks starting at zero.
+The first two pools supply the tags
+\[
+       v+q(cv^2\bmod p)\pmod{pq},
+                   \qquad 0\le v<p,\quad c=1,2.
+\]
+The next two pools have projected supports containing
+\(p v\) and \(p^2v\bmod q\), respectively, for \(0\le v<p\).
+Use the first prefix with \(c=1\) and the nonzero grid prefix
+with \(c=2\). The high residue of a prefix witness is fixed
+when the low tag \(v\) varies. It therefore translates the
+high differences without changing the quadratic separation
+in the preceding construction with \(q'=p^2\) and \(s=t=p\).
+All auxiliary points combine two masks on disjoint sites.
+
+The fifth pool covers all \(p^3\) coarse residues.
+The sixth supplies shifts \(qz\) for \(0\le z\le p-2\).
+Both pools are disjoint from all four auxiliary pools, so
+the same coarse witness is available after excluding any
+pair of auxiliary masks. The nine ordinary anchors remain
+available on their own sites and cover modulo \(p\).
+The doubled-difference lemma then gives the claimed bound
+with the one omitted fine shift.
+
+The site of rank 216 gives a nonzero shift modulo \(q\).
+If a target has an incomplete coarse label, subtracting
+this weight sends it to a different coarse label, which
+is complete. The recovered sum can include the extra site
+because all six pools avoid it.
+
+The [exact replay](verify_erdos404_prime257_doubled_differences.cpp)
+checks each physical mask and all \(16{,}974{,}592\)
+nonzero projected differences. The tag joins visit
+\(380{,}315\) and \(475{,}189\) pairs, respectively.
+Each prefix has 256 nonzero projected values.
+The coarse bitmap occupies \(16{,}974{,}593\) residues
+and the fine palette finds 256 shifts after \(1{,}779\)
+joins. The positive boundary products at \(N=p^4\) and
+\(N=p^5\) agree with the specialized products
+\(\prod_{i=1}^{j}(i-p)\) modulo \(p^4\). The product
+formula gives the same congruence for every \(p^4\)-divisible
+boundary. The verified moduli are those of this one layer.
+
+~~~sh
+g++ -std=c++20 -O3 -Wall -Wextra \
+  research/factorial/verify_erdos404_prime257_doubled_differences.cpp \
+  -o /tmp/erdos404-prime257-doubled
+/tmp/erdos404-prime257-doubled
+~~~
+
+## Testing the actual bridge carries
+
+**Proposition (A weighted frequency-prefix test for the bridge carries).**
+Let \(G=\mathbb Z/Q\mathbb Z\), \(Q=qM\), and use a palette and
+pairwise-compatible auxiliary law as in the
+[Fourier defect bound](#spectral-bounds-for-missing-targets). Write
+\(V\) and \(c(a)\) for its permitted shifts and negative weights.
+Let \(\eta\) be any law of compatible carries for the prescribed
+target. If every carry of positive mass is missing, then
+\[
+                        |V|\le\sum_{a\bmod Q} c(a)|\widehat\eta(a)|^2.
+\]
+Indeed the forbidden-difference identity applies with \(f=\eta\):
+the summands in physical space still vanish whenever both
+endpoints have positive mass. Its principal term is \(|V|\);
+discarding all other positive terms gives the inequality. The
+condition uses the missing target itself, with its fine digit.
+There is no selection of a different missing lift over its label.
+
+Suppose \(Q\) is the bridge's full terminal modulus and \(\eta\)
+is its [binary carry law](ERDOS_404_RESULTANT_BRIDGE.md#high-fourier-moments-on-frequency-prefix-classes).
+Use its moment theorem with \(h\ge2\). Choose \(b\le b_*\) and
+let \(A_t=\sum_{a\equiv t\bmod p^b}c(a)\).
+Set \(H_b=Q/p^b\). When \(A_t>0\), let
+\(\varpi_t(a)=c(a)/A_t\) on this frequency-prefix class. For each
+such class one can choose an integer \(2\le k_t\le h\) separately.
+The following inequality suffices for a legal representation:
+\[
+ \sum_{t:\,A_t>0}
+     A_t(k_t+1)^{-n/(2k_t)}
+     \left[\frac1{H_b}\sum_{a\equiv t\bmod p^b}
+       (H_b\varpi_t(a))^{k_t/(k_t-1)}\right]^{(k_t-1)/k_t}
+     < |V|.
+\]
+This follows by applying the bridge's conditional moment and
+Hölder on each frequency-prefix class.
+
+One can also use a direct exception budget in the same test.
+For any \(\beta>0\) the fraction of lifts in a class with
+\(|\widehat\eta|>e^{-\beta}\) is at most
+\(e^{2k\beta}(k+1)^{-n/2}\).
+If the actual negative weights place mass at most \(E_t\)
+on this exceptional set, their contribution from the class
+is at most \(A_te^{-2\beta}+E_t\). In particular a bound
+\(H_b\varpi_t\le D_t\) gives
+\(E_t\le A_tD_t e^{2k\beta}(k+1)^{-n/2}\).
+For \(\beta=O(r)\), choose the bridge with \(h=\lfloor p^s/16\rfloor\)
+and use \(k=\lfloor n/r\rfloor\) at large \(r\). The exceptional
+fraction is then \(\exp(-\Omega_p(rn))\). The weight of these exceptions
+under the actual terminal law remains to be bounded.
+
+For a terminal law \(\lambda\) with uniform projection modulo
+\(q\), one can instead test the carry directly. If its support
+misses the support of \(\eta\), Fourier inversion gives
+\[
+  1\le \sum_{a:\,\chi_a|_H\ne1}|\widehat\lambda(a)|\,|\widehat\eta(a)|.
+\]
+The same prefix test applies with \(c(a)=|\widehat\lambda(a)|\)
+for those characters, principal threshold \(1\), and the factor
+\((k_t+1)^{-n/(4k_t)}\). The density moment has exponent
+\(2k_t/(2k_t-1)\) with outer power \((2k_t-1)/(2k_t)\).
+This is Hölder with the same \(2k_t\)-th bridge moment. This
+version requires a legal coarse-uniform terminal law.

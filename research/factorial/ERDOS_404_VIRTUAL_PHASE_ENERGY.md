@@ -1565,3 +1565,221 @@ Consequently their total gives at most
 The estimate includes overlapping rows. The
 centre \(c=0\) has exact-zero specialization and
 belongs to the earlier exact-relation bound.
+
+## Counting low-energy frequencies with the available valuation covers
+
+**Proposition (Low-energy primitive frequencies below the bridge scale).**
+Use \(p=257\) and take a safe aligned interval \([C,N)\) of width \(W=\exp(\Theta_p(r))\)
+with \(p^r\mid N\), within the width envelope for depth \(r\).
+Assume the earlier all-divisible binary covers in the given widths
+\(U_j\). Write \(F=J(N-1)-J(C)+r\). For the normalized physical
+weights \(w_i=i!/C!\), \(C\le i<N\), write
+\[
+                 E(a)=\sum_{C\le i<N}
+                      \sin^2(\pi a w_i/p^F).
+\]
+This theorem refers to the energy of *all* physical sites, including
+the ones that a disjoint cover might reserve. For either width envelope
+of the resultant bridge, and \(T=\mathrm{polylog}(r)\), the absolute
+number of primitive numerators at energy at most \(T\) is
+\[
+             \exp(o_p(\sqrt{W/r})).
+\]
+
+When revealing frequency digits from low to high, let
+\(e_-=J(Y-1)-J(C)\) and \(e_+=J(Y)-J(C)=e_-+j\)
+at an interior depth-\(j\) boundary \(Y\). The phase constraints of the later sites use only
+the first prefix of length \(F-e_+\). The next \(j-1\) digits
+correspond to the missing valuations between \(e_-\) and \(e_+\).
+Use the depth-\(j\) binary cover of some width \(W_j\le U_j\),
+inside the reserved interval \([Y-U_j,Y)\). Normalize by
+\((Y-W_j)!\). The energy of the whole reservation bounds
+the energy on the actual cover.
+
+For any fixed prefix of length \(F-e_+\), at most one pattern of
+those next \(j-1\) digits can extend to a numerator with
+energy strictly below \(1/(9U_j)\) on that local window.
+Indeed two extensions with different patterns would have a
+difference frequency giving a nonprincipal character on the
+group of exact precision covered by the block. The character's
+order divides the covering modulus, since the original prefix
+agrees. Some mask in the block realizes distance at least \(1/3\)
+from an integer under that difference character. Thus, for the
+phase vectors \(x_i=a w_i/p^F\) and \(x'_i=a'w_i/p^F\),
+\[
+ \frac19\le
+ \left(\sum_i\|x_i-x'_i\|\right)^2
+ \le 2 U_j\sum_i(\|x_i\|^2+\|x'_i\|^2)
+ \le \frac{U_j}{2}\bigl(E_{\rm block}(a)+E_{\rm block}(a')\bigr).
+\]
+The two small local energies contradict this. It is not necessary
+to specify any of the later extensions of the unique pattern.
+An analogous one-small-child assertion holds for the one frequency
+digit at each occupied ordinary valuation. Use any one site at
+that valuation, and the inequality
+\(\sin^2 x+\sin^2(x+\pi u/p)\ge1-|\cos(\pi u/p)|\) for units \(u\).
+At that site a costly ordinary child pays a positive constant
+depending only on \(p\).
+
+Choose a depth cutoff \(j_0<r\). Call a missing-digit choice
+costly if its block energy is at least \(1/(9U_j)\), and a
+single occupied-layer choice costly if the corresponding
+one-site threshold is met. At a fixed depth \(j\), the local
+certificate windows are disjoint, since their endpoints are
+spaced by at least \(p^j\) and \(U_j\le p^j\). Thus the number
+of costly decisions at that depth is at most \(9TU_j\).
+Summing over \(j\le j_0\) gives \(O_p(TU_{j_0})\), since the
+width envelope grows geometrically at large depth. The costly
+ordinary choices contribute \(O_p(T)\), as their sites are
+distinct. Ignore all restrictions at higher-depth gaps.
+Their aggregate free-digit count is
+\[
+ \sum_{j>j_0}(j-1)(W/p^j+1)
+              =O_p(r W/p^{j_0}+r^2).
+\]
+There are only \(r\) initially unconstrained digits from the
+terminal layer. For costly choices there are at most \(W\)
+places, at most \(r\) digits per choice, and the remaining
+non-costly choices have at most one pattern per earlier prefix.
+Consequently
+\[
+  \log_p\#\{a:\ p\nmid a,\ E(a)\le T\}
+     \le O_p\bigl(rT U_{j_0}+r W/p^{j_0}+r^2\bigr).
+\]
+
+In the nine-tenths envelope take
+\(j_0=\lfloor(10/19)\log_p W\rfloor\).
+Both principal terms are \(O_p(W^{9/19}\mathrm{polylog}(W))\).
+In the \(p^j/j^4\) envelope choose
+\(p^{j_0}\asymp\sqrt W\,r^2\), with \(j_0\le r-1\) for
+large \(r\). Then \(U_{j_0}=O_p(\sqrt W/r^2)\),
+and the count exponent is \(O_p((T+1)\sqrt W/r+r^2)\).
+These are both smaller than the logarithmic scale of the
+resultant-bridge carry supply.
+
+A cover used here to reject two missing-digit patterns can contain
+reserved anchor sites. Applying this bound to a disjoint auxiliary
+law requires a compatible supply of certificates. The count also
+leaves open the aggregate Fourier mass above the energy threshold.
+
+**Proposition (Seven auxiliary sites per layer suffice for the low-energy count).**
+Fix \(p=257\), \(p^r\mid N\), an aligned cut \(C\), and
+\(W=N-C<p^r\). Suppose \([Y-pj,Y)\subset [C,N)\) at
+each interior boundary \(Y\) of exact depth \(j\ge2\).
+A safe cut for reservations of width \(U_j\ge pj\) has
+this property. Take a fixed auxiliary allocation
+\(\mathcal V\subset[C,N)\) with at least seven sites
+in every ordinary \(p\)-site factorial layer. Normalize
+the weights by \(C!\), put \(F=J(N-1)-J(C)+r\), and define
+\[
+  E_{\mathcal V}(a)=
+    \sum_{n\in\mathcal V}\sin^2\!\left(\pi a(n!/C!)/p^F\right).
+\]
+For \(T\ge0\), the number of primitive numerators of
+energy at most \(T\) is at most
+\[
+                  p^{O_p(r+Tr^{2p+2})}.
+\]
+Thus at exponential width and \(T=\mathrm{polylog}(r)\),
+the count is \(\exp(o_p(\sqrt{W/r}))\). No binary
+cover on the auxiliary sites is assumed.
+
+For \(0\le i<p\), put \(H_i=\sum_{\ell=1}^i \ell^{-1}\bmod p\).
+The greatest multiplicity of a value among the \(H_i\)
+is six. This finite arithmetic statement can be replayed
+with the following calculation.
+
+~~~python
+from collections import Counter
+
+p = 257
+values = [0]
+for i in range(1, p):
+    values.append((values[-1] + pow(i, -1, p)) % p)
+assert max(Counter(values).values()) == 6
+~~~
+
+At a depth-\(j\) boundary \(Y\), write \(e_-=J(Y-1)-J(C)\).
+For a requested valuation \(e_-+s\), \(1\le s<j\), choose
+the least \(d\) with \(J(d)\ge j-s\). Then \(d\) is a positive
+multiple of \(p\), \(d\le p(j-s)\), and
+\(b=J(d)-(j-s)\) satisfies \(0\le b<v_p(d)\). The layer
+\([Y-d-p,Y-d)\) is inside \([Y-pj,Y)\). Its sites
+\(n_i=Y-d-p+i\), \(0\le i<p\), all have absolute valuation
+\(J(Y-1)-J(d)\). In fact \(d+p\le pj<p^j\), and the
+factors from \(Y-d\) through \(Y-1\) have valuations
+equal to those of \(d,\ldots,1\).
+
+There are available indices \(i<k\) in this layer with
+\(H_i\ne H_k\). For
+\[
+     R(X)=\prod_{\ell=i+1}^k (X-d-p+\ell),
+\]
+the quotient \(n_k!/n_i!\) is \(R(Y)\).
+The derivative \(R'(0)\equiv R(0)(H_k-H_i)\bmod p\) is
+a unit. Since \(v_p(Y)=j\), it follows that
+\(v_p(R(Y)-R(0))=j\). Hence the signed virtual weight
+\[
+                     p^b(n_k!-R(0)n_i!)/C!
+\]
+has valuation \(e_-+s\). Its coefficient vector has
+Euclidean norm \(O_p(j^p)\), using \(p^b\le d\),
+\(|R(0)|\le(d+p)^{p-1}\), and \(d\le p(j-s)\).
+This is a phase inequality on two available sites.
+
+Reveal numerator digits from low to high. At \(Y\), put
+\(e_+=e_-+j\) and fix the prefix of length \(F-e_+\).
+Two extensions disagreeing in their next \(j-1\) digits
+have a difference \(p^{F-e_+}u\) with
+\(v_p(u)\le j-2\). Choose the virtual valuation above
+with \(s=j-1-v_p(u)\). The difference-frequency
+phase of the virtual weight has order \(p\), so its
+sine magnitude is at least \(\sin(\pi/p)\).
+The integer sine addition bound for the virtual row,
+Cauchy–Schwarz, and
+\(|\sin(x-y)|\le|\sin x|+|\sin y|\) now give
+\[
+ E_{\mathcal V\cap[Y-pj,Y)}(a)
+     + E_{\mathcal V\cap[Y-pj,Y)}(a') \ge c_p j^{-2p}.
+\]
+Consequently at most one pattern of the missing digits
+can extend to an energy below \(c_p j^{-2p}/2\) in this
+patch. A single occupied-valuation digit likewise has
+at most one small child, by using any available site at
+that valuation.
+
+Start with at most \(p^r\) choices for the \(r\) terminal
+seed digits. At any fixed depth \(j\), the patches
+\([Y-pj,Y)\) are disjoint, since their endpoints are spaced
+by at least \(p^j\) and \(pj<p^j\). A numerator of energy
+at most \(T\) can therefore have only \(O_p(Tj^{2p})\)
+costly missing-digit choices of that depth. There are also
+\(O_p(T)\) costly ordinary choices, as their test sites
+are disjoint. Altogether the costly choices number
+\(O_p(Tr^{2p+1})\), each with at most \(r\) digits and
+\(O_p(W)\) possible positions. Every other choice at its
+current prefix has at most one pattern. This gives the
+stated count. If the allocation has a prescribed adjacent
+pair in each layer, the coefficient bound improves to
+\(O_p(j^2)\), and the same argument gives the count
+\(p^{O_p(r+Tr^6)}\).
+
+The same argument permits an allocation with uncovered layers.
+Charge one free digit for every occupied valuation without an
+available physical site. For a depth-\(j\) gap, mark the
+\(t\)-th missing digit, numbered from zero, if the layer chosen
+with \(s=j-1-t\) has fewer than seven available sites. Once the
+marked digits of the gap are fixed, two different extensions of
+the remaining digits disagree first at an unmarked digit. Its
+virtual row therefore separates those extensions as before.
+Thus each marked digit also costs only one free digit. If \(G\)
+is the total of these two counts over the window, the bound is
+\(p^{G+O_p(r+Tr^{2p+2})}\). Fully protected large windows can
+still contribute many free digits to \(G\).
+
+For fair bits on \(\mathcal V\), this bounds the number
+of low-energy frequencies of the auxiliary law itself.
+To use the result in a disjoint terminal factorization,
+the independent coarse cover must leave those sites
+available. The count alone still gives no absolute
+sum estimate beyond the energy threshold.
