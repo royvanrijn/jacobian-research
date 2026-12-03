@@ -25,3 +25,20 @@ After 32 updates the directed comparison norm plus the omitted spectral tail is 
 ~~~sh
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_profile_sine_mean_cap.py
 ~~~
+
+## The adjoining slab through \(1541/2000\)
+
+On \([3081/4000,1541/2000]\), the priced gains \(9/5,12/5,53/20\)
+again activate at stages 6, 13 and 22. Their complete supports
+have respectively 154, 207 and 498 priced boxes and 21, 29 and
+48 analytic boxes. The shared raw and mean caps increase the gain
+through stage 31. After 32 updates the directed spectrum bound with
+its tail is less than \(1.993444458\). The adjoining direct range
+therefore reaches \(1541/2000=0.7705\), with the same uniqueness and
+voting conclusions.
+
+[Exact adjoining slab receipt](three_cell_profile_sine_mean_cap_to7705_verification.json.xz)
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_profile_sine_mean_cap.py --receipt research/plurality-stability/three_cell_profile_sine_mean_cap_to7705_verification.json.xz
+~~~
