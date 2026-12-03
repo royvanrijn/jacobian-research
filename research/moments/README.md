@@ -1207,11 +1207,26 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | A priced exact-arc comparison covers all label directions at three quarters | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_MODAL_COVER.md) |
 | Profile-dependent Hessian bounds strengthen a compatible modal comparison near 0.78 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SENSITIVE_COVER.md) |
 | Updated residual ellipsoids certify adjoining radial comparison slabs | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ELLIPSOIDAL_PHASE_COVER.md) |
-| A resolved tilted mean and split sine bound extend the radial comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ELLIPSOIDAL_PHASE_COVER.md) |
-| Joint first sine-moment gains bridge the remaining three-quarter subintervals | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ELLIPSOIDAL_PHASE_COVER.md) |
-| A joint three-width sine deficit and optimized odd phases extend the radial comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COUPLED_PHASE_GAINS.md) |
-| The adjoining directed comparison closes every correlation through 7601/10000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ELLIPSOIDAL_PHASE_COVER.md) |
-| Balanced low-influence three-candidate plurality attains the limiting optimum on the extended range | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ELLIPSOIDAL_PHASE_COVER.md) |
+| Suspended comparison: A resolved tilted mean and split sine bound extend the radial comparison | Partial result | open | [Source](../plurality-stability/THREE_CELL_ELLIPSOIDAL_PHASE_COVER.md) |
+| Suspended comparison: Joint first sine-moment gains bridge the remaining three-quarter subintervals | Partial result | open | [Source](../plurality-stability/THREE_CELL_ELLIPSOIDAL_PHASE_COVER.md) |
+| Suspended comparison: A joint three-width sine deficit and optimized odd phases extend the radial comparison | Partial result | open | [Source](../plurality-stability/THREE_CELL_COUPLED_PHASE_GAINS.md) |
+| Suspended comparison: The adjoining directed comparison closes every correlation through 7601/10000 | Partial result | open | [Source](../plurality-stability/THREE_CELL_ELLIPSOIDAL_PHASE_COVER.md) |
+| Full undamped first positive Taylor extraction fails for balanced radial profiles | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FIRST_SINE_MOMENTS.md) |
+| A directed bound extracts 141/200 of the undamped positive cosine slack | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
+| Exact sine secants and multiscale raw moments strengthen the repaired first gain | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
+| The signed paired Taylor comparison enlarges the exact-arc modal cover near 39/50 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PAIRED_TAYLOR_COVER.md) |
+| A direct exact-arc proof closes a full adverse residual ellipsoid on a modal cell | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADVERSE_MODAL_SLICE.md) |
+| The low Hermite head enforces an antipodal angular reserve through 83/100 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ANTIPODAL_JOINT_HEAD.md) |
+| A shared antipodal type support cover excludes small even angular energy through 0.879 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ANTIPODAL_JOINT_HEAD.md) |
+| Neighboring radial bins bound even angular energy by width and true angular slacks | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WIDTH_LATTICE_LOCAL_ANGULAR.md) |
+| A sharp coupled Fourier bound holds on every half-width circle | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WIDTH_LATTICE_LOCAL_ANGULAR.md) |
+| A compatible width-only comparison excludes near-lattice widths through seven eighths | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WIDTH_LATTICE_LOCAL_ANGULAR.md) |
+| A joint width-lattice chord estimate gives a strict geometric reserve | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WIDTH_LATTICE_PARITY.md) |
+| A common compatible angular support retains the signed stage-updated ellipsoid | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_COMPATIBLE_ELLIPSOID.md) |
+| The repaired priced phase comparison closes adjoining correlation slabs and anchors | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
+| The current direct comparison establishes simplex optimality through 1513/2000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
+| Balanced low-influence three-candidate plurality attains the limiting optimum on the current range | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
+| Suspended comparison: Balanced low-influence three-candidate plurality attains the limiting optimum on the extended range | Partial result | open | [Source](../plurality-stability/THREE_CELL_ELLIPSOIDAL_PHASE_COVER.md) |
 | A two-mode centered radial projection is subcritical at three quarters | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md) |
 | A flat exterior sharp row yields one-mode comparisons at three higher correlation ranges | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FLAT_ROW_SPECTRAL.md) |
 | The full radial residual ellipsoid bounds every adverse leading amplitude at 29/40 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ELLIPSOIDAL_MODAL_CLIPPING.md) |

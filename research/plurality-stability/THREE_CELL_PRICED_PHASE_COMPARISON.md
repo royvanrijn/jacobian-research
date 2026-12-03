@@ -1,0 +1,292 @@
+# Priced phase moments in the residual ellipsoid
+
+The radial quadratic comparison gives both a modal amplitude
+bound and a residual ellipsoid. Price the raw moments of all
+used tilts against the same simplex-valued profile. Bound the
+tilted means with the current ellipsoid before computing the
+odd and even phase reserves. For the first coefficient, the
+exact scalar sine envelope and cross-label moment constraints
+give a joint lower bound.
+[Residual ellipsoid](THREE_CELL_ELLIPSOIDAL_PHASE_COVER.md)
+· [Phase reserves](THREE_CELL_COUPLED_PHASE_GAINS.md)
+
+## Sharp sine envelope at fixed scalar moments
+
+Let \(X\) take values in \([0,1]\), with mean \(m\) and variance
+\(v\). Put \(a=\min(m,1-m)\). If \(a=0\), the sine mean is zero.
+Otherwise put \(y=a+v/a\). Then
+\[
+ \mathbb E\sin(\pi X)\le a\,G(y),\qquad
+ G(x)=
+ \begin{cases}
+  \sin(\pi x)/x,&0<x\le1/2,\\
+  4(1-x),&1/2\le x\le1,
+ \end{cases}
+ \quad G(0)=\pi .
+ \tag{PT1}
+\]
+To see this, reflect \(X\) when necessary so that its mean is
+\(a\). On \([0,1/2]\), \(\sin(\pi x)/x=\pi\int_0^1\cos(\pi xt)\,dt\)
+is concave. Its tangent at \(1/2\) is \(4(1-x)\). The elementary
+bound \(\sin(\pi x)\le 4x(1-x)\) ensures that \(G\) majorizes
+the sine ratio everywhere. Jensen under the probability law
+weighted by \(X/a\) proves (PT1).
+
+For \(y\le1/2\), the two-point distribution on \(0,y\) with mean
+\(a\) attains equality. For \(y\ge1/2\), a distribution on
+\(0,1/2,1\) attains equality. Its masses at \(1/2,1\) are
+\(4a(1-y)\) and \(a(2y-1)\), respectively. Their sum is at most
+one because \(a\le1/2\).
+
+Let \(s=\sin(\pi m)\). For \(y>a\) the bound in (PT1) equals
+\(s-bv\), where \(b=(G(a)-G(y))/(y-a)\). At \(y=a\) use the
+right derivative, with sign reversed. Concavity makes this
+secant coefficient nondecreasing in both arguments. On a
+moment box with \(a\in[a_-,a_+]\), \(V\ge V_-\), and normalized
+coordinate variance \(e_i\ge e_i^-\), the checker uses the
+directed secant at \(a_-\) and \(a_-+V_-e_i^-/a_+\).
+A lower bound \(b_-\) on the coefficient gives
+\(s^2-(\mathbb E\sin(\pi X))^2\ge 2s b_-v-b_-^2v^2\).
+Here \(s-b_-v\) is nonnegative by (PT1).
+This supplies a concave quadratic for each coordinate in the
+normalized moment cover of (FM1).
+[Exact first sine moment](THREE_CELL_FIRST_SINE_MOMENTS.md)
+
+## Cross-label moment contraction
+
+For label means \(m_i\) and \(V=\sum_i\operatorname{Var}(p_i)>0\),
+write \(e_i=\operatorname{Var}(p_i)/V\). On the triangle the
+three centered coordinates sum to zero. Consequently
+\[
+ 0\le \mathbb E[p_jp_k]
+   =m_jm_k+V(e_i-1/2),\qquad \{i,j,k\}=\{1,2,3\}.
+ \tag{PT2}
+\]
+Let \(K_i\) be an upper bound on \(2m_jm_k\) across a moment box.
+When \(V_->0\), raise the lower bound on \(e_i\) to at least
+\((1-K_i/V_-)/2\). When \(e_i^+<1/2\), lower the upper bound on
+\(V\) to at most \(K_i/(1-2e_i^+)\). Both contractions follow
+from \(V(1-2e_i)\le K_i\). All endpoints and sine secants are
+enclosed with directed arithmetic. The cover retains the
+earlier normalized moment identities and uses the same
+common price for \(\sum_i e_i=1\).
+
+The resulting conditional inequalities include
+\(F\ge(107/100)V\) at \(R\le2/5,\ |\mu|\le1/5\), and
+\(F\ge(223/200)V\) at \(R\le143/500,\ |\mu|\le163/1000\).
+These are lower bounds on the exact formal first coefficient
+\(F\). The extraction below determines its available fraction
+in the full exponential comparison.
+
+## A valid fraction of the undamped first coefficient
+
+For a fixed mass sum \(s=p+q\), let \(H(g)\) be the positive
+Taylor slack for the angular kernel \(g(\cos(\pi v))\) in
+the sharp arc comparison (SP2). The map \(H\) is linear,
+vanishes on constants, and is nonnegative on increasing
+convex \(g\). Write \(c\) for the cosine argument. For every
+\(a\ge0\), the directed calculation below proves
+\[
+             H(e^{ac})\ge\frac{141}{200}aH(c).                    \tag{PT5}
+\]
+The full undamped factor \(a\) can be too large. See the pure
+pair and balanced examples in
+[the first sine coefficient audit](THREE_CELL_FIRST_SINE_MOMENTS.md).
+
+To verify (PT5), the checker first establishes
+\[
+ H((1+c)^j)\ge b_jH(c)\quad (1\le j\le13),\qquad H(c^2)\le2H(c).
+ \tag{PT6}
+\]
+The coefficients \(b_j\) are the exact rationals in the receipt,
+with \(b_{13}=430\). Write \(S=s/2\), so \(S\in\Delta_3\), and
+take a kernel polynomial with Fourier coefficients \(w_m\) of
+\(\cos(m\pi v)\), \(m\ge1\). In units of \(\pi^{-2}\) its
+positive slack is
+\[
+ \pi^2 H(g)=P\sum_i(S_i-1/3)^2+
+     \sum_{m\ge1}\frac{w_m}{2m^2}
+       \left[\sum_i\cos(2m\pi S_i)-3\cos(2m\pi/3)\right],
+ \qquad
+ P=\sum_{m\ge1}\frac{w_m}{m^2}
+     [9\cos(2m\pi/3)-3-6(-1)^m].
+ \tag{PT7}
+\]
+This follows from the second primitive and (SP4). The
+constant Fourier coefficient cancels.
+
+After permuting labels put
+\(S=(t,(1-t)/2+y,(1-t)/2-y)\), with \(t,y\ge0\) and
+\(3t+2y\le1\). There are two types of equality points.
+At \(t=1/3,y=0\) the slack and its gradient vanish.
+On a neighborhood of this point, the checker proves
+\(P-\pi^2g_0(\cos(2\pi S_i))>0\), where \(g_0\) is the
+kernel polynomial with its constant Fourier mode removed.
+The Taylor expression is therefore nonnegative there.
+At \(t=y=0\) the checker bounds the \(t\)-derivative
+below by zero on a small rectangle and the second
+\(y\)-derivative below by zero along \(t=0\).
+The slack and its \(y\)-derivative vanish at the vertex,
+so these bounds prove nonnegativity on the rectangle.
+For the remaining boxes it applies (PT7) at the midpoint,
+with the two first derivatives and global bounds on the
+three second derivatives enclosing the error.
+The cover uses exact rational subdivisions.
+
+The functions \((1+c)^j\) are increasing and convex on
+\([-1,1]\), so omitted terms of the shifted exponential
+series have nonnegative slack. For \(a\in[0,11]\), the
+retained terms give the lower coefficient
+\(e^{-a}\sum_{j=1}^{13}b_j a^{j-1}/j!\) relative to \(aH(c)\).
+The checker lower-bounds the polynomial at the left
+endpoint and the exponential at the right endpoint of
+each of 2,200 rational panels.
+
+For \(a\ge11\), put \(\Psi(x)=H((c-x)_+)\ge0\), where
+the sign follows by smoothing the increasing convex
+positive part in (SP2).
+The hinge representation of an increasing convex kernel and
+(PT6) yield
+\[
+ \int_{-1}^1\Psi(x)\,dx
+   =H(c)+\tfrac12H(c^2)\le2H(c),\qquad
+ \int_{-1}^1(1+x)^{11}\Psi(x)\,dx\ge \frac{430}{156}H(c).
+\]
+Since \((1+x)^{11}\le1\) for \(x\le0\), the latter integral
+over \(x\ge0\) is at least \((59/78)H(c)\).
+On that interval \(e^{ax}\ge(1+x)^{11}\).
+Consequently
+\[
+ H(e^{ac})/a=e^{-a}H(c)+a\int_{-1}^1e^{ax}\Psi(x)\,dx
+       \ge\frac{59}{78}aH(c).
+\]
+This finishes the full angular-parameter range.
+
+The first negative slack can be retained once, at its full
+coefficient. If \(Q\) bounds \(F/V\) below and \(N\) bounds
+the first negative slack per unit variance below, then
+the first gain in the radial comparison is at least
+\[
+                    \frac{141}{200}Q+\frac{59}{200}N .          \tag{PT8}
+\]
+Here \(N\) comes only from the first inequality in (SR23).
+It contains no positive same-label or central gain.
+The whole previous safe first bound is also available
+as an alternative. Taking its maximum with (PT8) uses the
+first coefficient once. The proofs of the higher phase
+reserves apply with their coefficients unchanged.
+
+[Positive slack checker](check_three_cell_positive_slack_extraction.py)
+· [Directed receipt](three_cell_positive_slack_extraction_verification.json)
+
+~~~sh
+.venv/bin/python research/plurality-stability/check_three_cell_positive_slack_extraction.py --verify --workers 5
+~~~
+
+## Pricing the even and first raw moments
+
+The same priced triangle support that bounds an odd tilted
+raw moment \(R_j=\int|p-p_*|^2\,d\mu_j\) applies to \(j=1\)
+and to the even tilts. Its pointwise integrand is a scalar
+quadratic plus a linear functional on the label triangle.
+The prices use exact ordinary balance and the modal projection.
+The radius-ten exterior, Gaussian moments and directed support
+enclosures are unchanged from the stage-updated ellipsoid.
+For \(j=1\), keep the smaller of this raw-moment cap and the
+previous cap before computing the sine gain. At each even
+order, keep the smaller of the priced moment and the
+interpolation bound from the neighboring odd orders.
+[Triangle support](THREE_CELL_FULL_ROW_TILT_COMPARISON.md#direction-dependent-support-on-the-triangle)
+
+## Tilted means in the current comparison
+
+Write \(H=L^2(W,dn)\) and \(g_j=d\mu_j/(W\,dn)\).
+Let \(P\) project off the normalized trial \(\varphi\) and
+the ordinary balance vector, and let \(C_j\) be the \(j\)-th
+feature of the centered finite radial comparison. Its radial
+factor is \(y^j e^{-r^2y^2}\), so
+\[
+ Pg_j=PC_j/\sigma_j,\qquad
+ \sigma_j=\Gamma(1+j/2)\sqrt{k_j},
+\]
+where \(k_j\) is its coefficient in that comparison.
+Use the same finite resolvent as for the first tilted mean.
+If \(A\) is the adverse modal amplitude, the center of the
+residual ellipsoid and Cauchy–Schwarz in its metric give
+\[
+ |\mu_j|\le A\left[
+ |\langle\varphi,g_j\rangle_H|
+ +\frac{b_*}{\delta}\|Pg_j\|_H
+ +\sqrt{(e+b_*^2/\delta)\langle Pg_j,B^{-1}Pg_j\rangle_H}
+ \right].
+ \tag{PT3}
+\]
+All tilted probes share the current row and projected
+resolvent. The numerical inverse only proposes dyadic
+coefficients. The residual bound for the inverse quadratic
+form is the same as for the panel probes.
+
+If \(|\mu_j|\le M_j\le\sqrt{2/3}/2\), the centered quartic
+identity gives the valid phase coefficient
+\[
+ \frac43-2\sqrt{\frac23}M_j+2M_j^2-3R_j^+.
+ \tag{PT4}
+\]
+Indeed the bound before imposing caps is decreasing in
+\(|\mu_j|\) on this interval. Use the maximum of (PT4) and
+the previous quartic coefficient. The phase minorants still
+apply separately at each order. The first coefficient is
+updated by (PT1)–(PT2) and (PT8), and the compatible angular
+rearrangement loss remains available for the terminal test.
+
+[Moment checker](check_three_cell_mixed_sine_moments.py)
+· [Moment receipt](three_cell_mixed_sine_moments_verification.json)
+· [Correlation checker](check_three_cell_ellipsoidal_priced_phase.py)
+
+~~~sh
+.venv/bin/python research/plurality-stability/check_three_cell_mixed_sine_moments.py --verify --workers 6
+~~~
+
+## Directed adjoining range
+
+The corrected comparison covers
+\([1819/2500,151/200]=[0.7276,0.755]\) in 33 adjoining
+rational slabs. The largest enclosed comparison norm is
+\(1.997526060<1.999\). A separate fixed-field replay verifies
+each slab and checks the exact endpoint cover. Together with
+the preceding valid direct comparison and dimension reduction,
+this establishes unrestricted three-cell optimality and
+unique simplex equality for every \(0<\rho\le151/200\).
+
+[Adjoining rate receipt](three_cell_ellipsoidal_priced_phase_verification.json.xz)
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_ellipsoidal_priced_phase.py --verify --workers 4
+~~~
+
+
+## Corrected additional comparison
+
+Three adjoining slabs extend the verified interval from
+\(151/200\) to \(1513/2000\). Their largest enclosed comparison
+norm is \(1.965021368<1.999\). The fixed-field replay also
+verifies the isolated rate \(\rho=19/25=0.76\) in 19 gain
+updates with comparison norm at most \(1.934405776<1.999\).
+Both use the same direct comparison and give the same
+uniqueness conclusion. The current connected interval is
+\(0<\rho\le1513/2000\).
+
+[Supplementary rate receipt](three_cell_ellipsoidal_priced_phase_extra_verification.json.xz)
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_ellipsoidal_priced_phase.py --verify research/plurality-stability/three_cell_ellipsoidal_priced_phase_extra_verification.json.xz
+~~~
+
+## Gaussian-to-discrete consequence of the current direct interval
+
+For every fixed positive correlation in the proved range, the
+Gaussian-to-discrete transfer bounds the asymptotic stability of
+balanced three-candidate rules whose maximum voter influence tends
+to zero. Exactly balanced plurality with the neutral tie-breaking
+rule attains the limiting value.
+[Balanced voting transfer](GAUSSIAN_DISCRETE_STABILITY_TRANSFER.md)

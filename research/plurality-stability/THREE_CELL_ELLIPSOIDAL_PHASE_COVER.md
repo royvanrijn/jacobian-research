@@ -103,6 +103,15 @@ for the terminal comparison.
 
 ## Exact combined first-coefficient gain
 
+The following is an identity for the linear angular coefficient.
+The full positive linear slack cannot in general be subtracted
+from the exponential envelope with nonnegative remainder.
+The earlier proofs that used this step need a repaired
+extraction. The basic stage-updated comparison through
+\(1819/2500\) below uses the independent same-label bound from
+(SV3)–(SV4) instead.
+[Balanced obstruction to undamped extraction, FM6–FM7](THREE_CELL_FIRST_SINE_MOMENTS.md#an-obstruction-to-extracting-the-full-linear-coefficient)
+
 Use independent circular arcs only for the upper comparison.
 The first coefficient of their excess over the reference
 simplex, normalized by \(C=\rho(1-\rho^2)/(2\pi)\), is
@@ -224,11 +233,10 @@ On an interval of raw moments \(R\in[L,M]\), the quadratic
 \]
 is concave. If it is nonnegative at the endpoints for
 \(q\ge0\), then \(F\ge q(R-m^2)\) throughout this interval.
-The final first gain takes the stronger of the previous
+The former continuation takes the stronger of the previous
 bound and these split comparisons. Each split uses the
 quadratic sine envelope below \(L\) and the parabolic
-bound above \(L\). Both account for the full first
-coefficient once.
+bound above \(L\). This gives a bound for \(F\) itself.
 
 ## Directed correlation comparison
 
@@ -253,70 +261,37 @@ regular simplex up to rotations, relabelling and null sets.
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_ellipsoidal_phase_tilts.py --verify
 ~~~
 
-## Parabolic continuation
+[Repaired priced comparison](THREE_CELL_PRICED_PHASE_COMPARISON.md)
 
-The raw-moment split and joint tilted mean extend the direct
-comparison through \([1819/2500,1497/2000]\) in 46 adjoining
-slabs. The largest enclosed comparison norm is
-\(1.997994666<1.999\). A fixed-field replay verifies each slab
-using the retained rational probe fields, with the connected
-cover checked at exact rational endpoints.
+## Undamped continuation receipts
 
-[Checker](check_three_cell_ellipsoidal_parabolic_first.py)
-· [Retained continuation receipt](three_cell_ellipsoidal_parabolic_first_verification.json.xz)
+The parabolic, sine-moment and coupled-phase receipts used
+the full undamped first coefficient. Their box and norm
+comparisons replay as arithmetic conditional on that
+extraction. The balanced counterexample (FM7) invalidates
+the universal extraction lemma. The earlier conclusion
+through \(7601/10000\) is suspended. The receipts are retained
+to locate which slabs need a new proof.
 
-~~~sh
-OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_ellipsoidal_parabolic_first.py --verify --workers 6
-~~~
-
-## Directed comparisons near three quarters
-
-With the joint first tilted mean and the raw-moment split, the
-strict radial comparison holds on
-\([7499/10000,15001/20000]\) and at \(94/125\).
-The closed band uses two slabs meeting at \(3/4\).
-The largest upper bound among the three retained cases is
-\(1.996428823<1.999\). A separate point calculation at
-\(3/4\) gives the upper bound \(1.990470302\).
-These are direct global comparisons for balanced measurable
-partitions and do not require a right-contact slope assumption.
-The isolated rate \(94/125\) has no established interval to
-its right in this calculation.
-
-[Checker](check_three_cell_ellipsoidal_parabolic_first.py)
-· [Retained higher-rate receipt](three_cell_ellipsoidal_parabolic_first_high_verification.json.xz)
-
-~~~sh
-OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_ellipsoidal_parabolic_first.py --verify research/plurality-stability/three_cell_ellipsoidal_parabolic_first_high_verification.json.xz --workers 3
-~~~
-
-## Directed interval cover
-
-The [exact sine-moment gains](THREE_CELL_FIRST_SINE_MOMENTS.md)
-supply an additional 31 rate slabs and points. Their
-exact cover is \([1497/2000,7499/10000]\), \([15001/20000,15087/20000]\), \(151/200\).
-The largest enclosed comparison norm is
-\(1.998920913<1.999\).
-
-The [coupled sine and higher-phase comparison](THREE_CELL_COUPLED_PHASE_GAINS.md)
-gives the exact cover \([7543/10000,7601/10000]\).
-The complete set of stage-updated receipts contains 151 slabs
-and points. The exact union with the lower theorem establishes
-global simplex optimality and simplex-unique equality throughout
-\(0<\rho\le 7601/10000\) for balanced measurable Gaussian
-three-cell partitions in every \(d\ge2\).
-
-
-[Joint sine-moment checker](check_three_cell_ellipsoidal_sine_moments.py)
-· [Retained sine-moment receipt](three_cell_ellipsoidal_sine_moments_verification.json.xz)
-
-~~~sh
-OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_ellipsoidal_sine_moments.py --verify --workers 4
-~~~
+- The parabolic receipts tested 46 slabs on
+  \([1819/2500,1497/2000]\), two slabs on
+  \([7499/10000,15001/20000]\), and a point at \(94/125\).
+  [Checker](check_three_cell_ellipsoidal_parabolic_first.py) ·
+  [Lower receipt](three_cell_ellipsoidal_parabolic_first_verification.json.xz) ·
+  [Higher receipt](three_cell_ellipsoidal_parabolic_first_high_verification.json.xz)
+- The sine-moment receipt tested
+  \([1497/2000,7499/10000]\), \([15001/20000,15087/20000]\),
+  and \(151/200\).
+  [Checker](check_three_cell_ellipsoidal_sine_moments.py) ·
+  [Receipt](three_cell_ellipsoidal_sine_moments_verification.json.xz)
+- The coupled-phase receipt tested
+  \([7543/10000,7601/10000]\).
+  [Conditional replay record](THREE_CELL_COUPLED_PHASE_GAINS.md)
 
 ## Voting consequence
 
-At every fixed correlation in these proved intervals, a sequence
+At every fixed correlation in the proved range of the basic
+stage-updated comparison, a sequence
 of balanced three-candidate voting rules with maximum voter
 influence tending to zero has a limit superior for stability at
 most the limiting stability of plurality. This follows from the

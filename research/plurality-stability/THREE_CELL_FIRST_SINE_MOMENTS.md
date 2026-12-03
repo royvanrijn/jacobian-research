@@ -10,12 +10,12 @@ The exact first scalar gain in the aligned-arc comparison is
        -\frac{11}{4}R+\frac54|\mu|^2 .
   \tag{FM1}
 \]
-A lower bound \(F\ge qV\) supplies the first tilted variance
-coefficient \(q\) in the normalization of
-[the shifted phase comparison](THREE_CELL_JOINT_SHIFTED_PHASE_TILTS.md).
-It uses the first positive and negative remainders together.
-All retained angular powers of order at least two and the actual
-angular rearrangement loss remain available.
+This is the exact sum of the **linear** positive and negative
+Taylor coefficients. The directed moment inequalities below
+are valid for this scalar functional. Using its full value
+as a gain in the exponential comparison requires a separate
+bound on the signed remainder. The unrestricted extraction
+used in some of the subsequent interval certificates fails.
 
 Indeed let \(p'\) be an independent copy. In units \(1/(2\pi^2)\),
 the linear cosine positive slack in (SV1) has bracket
@@ -26,6 +26,104 @@ Adding, dividing by two, and using the cosine difference identity
 gives (FM1) after averaging. The Gaussian first radial factor
 multiplies \(F/\pi^2\) by \(\rho\pi(1-\rho^2)/2\).
 [Positive and negative slack](THREE_CELL_SHARP_VARIANCE_ABSORPTION.md)
+
+## An obstruction to extracting the full linear coefficient
+
+Let \(\mathscr P_n(s)\) be the positive Taylor slack for
+\(k(v)=\cos^n(\pi v)\), using the linear definition (SP1) of
+the sharp comparison coefficient:
+\[
+ \mathscr P_n(s)=\frac14 P_n |s-2p_*|^2
+       -\frac12\sum_i [G_n(s_i)-G_n(2/3)],
+ \qquad G_n''(v)=\cos^n(\pi v),\quad G_n(0)=G_n'(0)=0 .
+\]
+This definition extends to any signed kernel by linearity.
+It does not assert \(\mathscr P_n\ge0\). For \(s=(2,0,0)\)
+direct integration gives
+\[
+ \mathscr P_1(s)=\frac5{4\pi^2},\qquad
+ \mathscr P_2(s)=-\frac{27}{32\pi^2}.                              \tag{FM6}
+\]
+For \(n=1\) use \(G_1(v)=(1-\cos(\pi v))/\pi^2\) and
+\(P_1=-3/(2\pi^2)\). For \(n=2\) the constant part of
+\(\cos^2(\pi v)\) has zero slack. The remaining half of
+\(\cos(2\pi v)\) has
+\(P_2-1/2=-27/(16\pi^2)\), by (SP4).
+For \(s=(1,1,0)\) the defining identity (SP1) gives
+\(\mathscr P_n=0\) for each \(n\). The negative Taylor slack
+vanishes on pairs of pure widths for every coefficient since
+each difference coordinate is \(0,1,\) or \(-1\), and the
+coefficient \(M_n\) is \(2G_n(1)\).
+[Sharp positive envelope and cosine moments](THREE_CELL_SHARP_POSITIVE_ARC_ENVELOPE.md)
+
+In particular, at two identical pure widths the remaining
+full exponential slack after using the undamped linear term
+is \(-27a^2/(64\pi^2)+O(a^3)\) as \(a\downarrow0\).
+The sign also fails **after integration for balanced profiles**.
+Use any radial pure partition into three equal Gaussian masses,
+for example the three intervals of \(t=|x|^2/2\) cut at
+\(\log(3/2)\) and \(\log 3\). Only pairs of the same label
+contribute to the remainder. Write \(d=1-r^2\) and let
+\(\mu_n=\operatorname{Gamma}(1+n/2,d)\), with \(d\) the scale.
+Integrating the \(n\)-th term against the polar Gaussian
+density gives
+\[
+ d r^n\frac{2^n\Gamma(1+n/2)^2}{n!}
+       \mathscr P_n(2,0,0)\sum_i\mu_n(A_i^{\mathrm{rad}})^2 .
+\]
+The term for \(n=2\) is at most \(-9dr^2/(16\pi^2)\) by
+\(\sum_i\mu_2(A_i^{\mathrm{rad}})^2\ge1/3\).
+For \(n\ge1\), the gamma duplication identity followed by
+Jensen for the square root gives
+\[
+ \frac{2^n\Gamma(1+n/2)^2}{n!}
+ =\sqrt{\pi}\,\frac{\Gamma(1+n/2)}{\Gamma((n+1)/2)}
+ \le \sqrt{\pi(n+1)/2}\le n+1 .
+\]
+Also \(|P_n|\le1\) and \(|G_n(v)|\le v^2/2\) give
+\(|\mathscr P_n(2,0,0)|\le2\). The full remainder after
+using \(n=1\) is therefore at most
+\[
+          -\frac{9dr^2}{16\pi^2}
+                   +2r^3\frac{4-3r}{(1-r)^2}<0
+                       \qquad (r=1/1000).                         \tag{FM7}
+\]
+For the last inequality use \(d>9/10\) and \(\pi^2<10\).
+This counterexample concerns the extraction inequality.
+The radial pure partitions here lie within the previously
+proved simplex-optimality range.
+
+The same failure occurs at \(r=37/50\), inside the earlier
+proposed parabolic continuation. Use the ordinary radial
+quantile \(v=1-e^{-t}\), put cuts at
+\[
+  \frac1{120}(0,20,38,73,91,110,114,119,120),
+\]
+and assign successive intervals to labels
+\((1,0,2,0,1,0,2,1)\). Each label has mass \(1/3\).
+For a single harmonic \(\cos(m\pi u)\) the positive slack
+at \((2,0,0)\), by (SP4), is
+\[
+ \frac{(9/2)\cos(2m\pi/3)-1/2-4(-1)^m}{(m\pi)^2}.
+\]
+The usual binomial cosine expansion gives \(\mathscr P_n\)
+from these harmonics. Integrate \(2\le n\le80\) using
+regularized incomplete gamma functions. The absolute tail
+is bounded by \(2\sum_{n\ge81}(n+1)r^n\) as in (FM7).
+The resulting directed upper bound on the remainder is
+less than \(-0.00011853\). This exhibits failure of the
+integrated extraction at a correlation to which it was applied.
+[Directed counterexample](check_three_cell_undamped_first_positive_counterexample.py)
+
+A safe unconditional estimate for the positive Taylor slack is
+\(a e^{-a}\mathscr P_1\) from (SV1). The undamped rank-one
+same-label bound (SV3)–(SV4) is another valid option. The latter
+uses the full positive slack once, while the verified odd and
+even **negative** reserves use a separate part of the expansion.
+A certificate using (FM1) as the undamped combined gain must
+control the omitted positive slack or replace it with a
+valid lower bound. Numerical replay of the moment and norm
+inequalities cannot establish that implication.
 
 ## Two scalar upper bounds
 
@@ -137,10 +235,10 @@ shape.
 
 The receipt gives the rational raw-moment cap, mean-norm cap,
 proven gain, and number of boxes replayed for each inequality.
-Each statement concerns the first tilted coefficient under
-its stated moment caps. The inequalities can replace an
-existing first coefficient; they cannot be added to first
-phase or first positive remainder gains.
+Each statement concerns the scalar expression (FM1) under
+the stated moment caps. Applying it to the exponential kernel
+requires a valid joint accounting of the Taylor slacks,
+as in the obstruction above.
 
 ~~~sh
 .venv/bin/python research/plurality-stability/check_three_cell_first_sine_moments.py --verify --workers 3

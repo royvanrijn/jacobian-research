@@ -1,0 +1,92 @@
+{
+  "factor": "141/200",
+  "radial_panels": 2200,
+  "tail_coefficient": "59/78",
+  "coefficients": [
+    "1",
+    "6/5",
+    "17/10",
+    "131/50",
+    "427/100",
+    "719/100",
+    "62/5",
+    "109/5",
+    "39",
+    "70",
+    "128",
+    "235",
+    "430"
+  ],
+  "shapes": [
+    {
+      "degree": 0,
+      "vertex_radius": "1/512",
+      "boxes": 191
+    },
+    {
+      "degree": 1,
+      "vertex_radius": null,
+      "boxes": 0
+    },
+    {
+      "degree": 2,
+      "vertex_radius": "1/512",
+      "boxes": 389
+    },
+    {
+      "degree": 3,
+      "vertex_radius": "1/512",
+      "boxes": 537
+    },
+    {
+      "degree": 4,
+      "vertex_radius": "1/512",
+      "boxes": 631
+    },
+    {
+      "degree": 5,
+      "vertex_radius": "1/512",
+      "boxes": 805
+    },
+    {
+      "degree": 6,
+      "vertex_radius": "1/512",
+      "boxes": 887
+    },
+    {
+      "degree": 7,
+      "vertex_radius": "1/512",
+      "boxes": 919
+    },
+    {
+      "degree": 8,
+      "vertex_radius": "1/512",
+      "boxes": 989
+    },
+    {
+      "degree": 9,
+      "vertex_radius": "1/512",
+      "boxes": 1087
+    },
+    {
+      "degree": 10,
+      "vertex_radius": "1/512",
+      "boxes": 1035
+    },
+    {
+      "degree": 11,
+      "vertex_radius": "1/512",
+      "boxes": 1171
+    },
+    {
+      "degree": 12,
+      "vertex_radius": "1/512",
+      "boxes": 1211
+    },
+    {
+      "degree": 13,
+      "vertex_radius": "1/512",
+      "boxes": 1135
+    }
+  ]
+}

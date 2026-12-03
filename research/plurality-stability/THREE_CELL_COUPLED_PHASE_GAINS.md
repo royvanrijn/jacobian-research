@@ -1,5 +1,12 @@
 # Coupled sine and higher-phase gains
 
+The scalar minorants below remain valid for their stated moment
+constraints. The interval replay used the full undamped first
+positive coefficient and supplies no direct comparison until that
+extraction is corrected.
+[Balanced obstruction, FM6–FM7](THREE_CELL_FIRST_SINE_MOMENTS.md#an-obstruction-to-extracting-the-full-linear-coefficient)
+· [Repaired priced comparison](THREE_CELL_PRICED_PHASE_COMPARISON.md)
+
 Use \(p_*,R,V,\mu,F\) from
 [the exact first sine moment, FM1](THREE_CELL_FIRST_SINE_MOMENTS.md).
 The first scalar slack admits a bound with no panel parameters. It uses
@@ -114,14 +121,14 @@ The actual angular rearrangement loss remains available.
 
 ## Directed correlations
 
-The comparison certifies \([7543/10000,7601/10000]\) in 46
+The conditional replay tests \([7543/10000,7601/10000]\) in 46
 rate slabs and points. The largest enclosed comparison norm is
 \(1.998984811<1.999\).
 It uses the exact moment caps in the supplementary receipt,
 the current residual ellipsoid and the previously validated
-odd and even remainders. Each retained slab concerns the direct
-global comparison with unique simplex equality after dimension
-reduction. A separate [directed angular profile bound near \(0.78\)](THREE_CELL_PROFILE_SENSITIVE_COVER.md)
+odd and even remainders. Each slab also needs a valid first
+positive remainder bound before it can establish global
+optimality. A separate [directed angular profile bound near \(0.78\)](THREE_CELL_PROFILE_SENSITIVE_COVER.md)
 applies on its specified modal region.
 
 
