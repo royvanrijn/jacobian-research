@@ -1248,6 +1248,104 @@ which signed differences can be counted. Obtaining
 the needed high-digit diversity among those differences
 remains open.
 
+### Inherited deletions with one earlier terminal cover
+
+**Proposition (Pairwise terminal witnesses with bounded inherited deletions).**
+
+Fix a prime \(p\) for which an ordinary valuation layer
+covers the outgoing digit after any \(a_0\) site deletions.
+At \(257\) one may take \(a_0=209\).
+Fix a certified all-divisible base depth \(R\), such as
+\(R=15\) at \(257\), and monotone \(p\)-multiple width caps
+\(U_j\) from the one-digit induction. Use a safe window
+of width \(W\in[U_r/4,U_r]\) containing the entire
+\(U_{r-1}\) terminal interval and the earlier carry cut.
+
+Index each ordinary layer \(\ell\) by its reverse distance
+from the endpoint \(N\). Since \(N\) and the \(U_j\) are
+multiples of \(p\), the label
+\[
+ j(\ell)=\min\{j:\ell\subseteq [N-U_j,N)\}
+\]
+is unchanged by passing to a shorter window at the same
+endpoint. Choose nonnegative integer budgets \(d_k(\ell)\)
+depending only on depth \(k\) and on the reverse layer.
+Require
+\[
+ d_k(\ell)=0\quad\text{if }j(\ell)\le R\text{ or }j(\ell)>k,
+ \qquad
+ \sup_\ell\sum_{k>R}d_k(\ell)<a_0.
+\]
+At depth \(r\) let \(b_r(\ell)=\sum_{k>r}d_k(\ell)\).
+The strengthened depth-\(r\) claim requires binary
+coverage in a window with a safe aligned start at every
+\(p^r\)-divisible endpoint after any inherited deletion
+\(F\) with \(|F\cap\ell|\le b_r(\ell)\).
+Require \(F\) to avoid the reservations \([Y-U_j,Y)\)
+at smaller exact-depth-\(j\) interior endpoints
+\(Y\in[N-U_r,N)\). The layers in the \(U_R\) tail
+have zero budget, so the existing finite base applies.
+
+At depth \(r\) choose the auxiliary law and the fine
+palette after the carry cut. Both avoid \(F\) and the
+interior reservations. The union of any two auxiliary
+masks with the entire palette site pool may use at most
+\(d_r(\ell)\) sites per layer. For each such pair
+\(I,I'\), put
+\[
+ F'=F\cup I\cup I'\cup\{\text{palette sites}\}.
+\]
+Inside the maximum width of the prior depth at this same
+endpoint, this satisfies
+\[
+     |F'\cap\ell|\le b_r(\ell)+d_r(\ell)=b_{r-1}(\ell).
+\]
+Its protected interior endpoints also belong to the current
+maximum terminal interval. Thus the inductive strengthened
+claim supplies a depth-\((r-1)\) witness after excluding
+both auxiliaries and the palette. The lower target in
+this terminal region can be chosen arbitrarily, because
+the previous claim holds at every divisible boundary.
+
+At other interior endpoints use prior covers with empty
+inherited deletion, since their reservations avoid \(F'\).
+At an ordinary unreserved layer the total deletion is
+at most \(a_0\). The selected start of the prior terminal
+window is safe for the current reservations. Any interior
+endpoint that could make this start unsafe would lie to its
+right inside the maximum prior window. There the prior
+claim already required a safe start. Prefix induction
+therefore gives a common coarse witness for \(I,I'\).
+Each actual representation uses one earlier terminal
+witness, with its mask choices allowed to depend on
+the excluded pair.
+
+The square-root-scale carry supply survives. In each
+unreserved ordinary layer before the carry cut, choose
+\(a_0-\sup_\ell\sum_k d_k(\ell)>0\) undeleted sites
+for free bits before choosing anchors. The remaining
+sites still cover the outgoing digit. The protected
+interior windows retain all their sites. The resultant
+prefix safety count leaves a positive fraction of
+unreserved layers, giving \(n=\Omega_p(m)\) free bits
+in the dissociated prefix. The distinct carry count
+and the higher moments retain their square-root scale
+with this \(n\).
+
+For example, for fixed \(T,d\) with \(Td<a_0\), give
+budget \(d_k(\ell)=d\) at the \(T\) ages
+\(j(\ell)\le k\le j(\ell)+T-1\) if \(j(\ell)>R\).
+Then \(b_r(\ell)=d\max(0,j(\ell)+T-1-r)\) on nonfrozen
+layers. More general schedules may also give a layer
+one or several nonconsecutive ages.
+
+A terminal defect bound, uniform over the allowed
+inherited deletions and over actual boundaries, would
+therefore complete the strengthened inductive step.
+It must use legal auxiliary masks and a compatible
+palette, or provide a direct support test under the same
+allocations.
+
 ## Spectral bounds for missing targets
 
 **Proposition (A Fourier defect bound with compatible auxiliary masks).**
@@ -2601,6 +2699,41 @@ g++ -std=c++20 -O3 -Wall -Wextra \
   -o /tmp/erdos404-prime257-doubled
 /tmp/erdos404-prime257-doubled
 ~~~
+
+**Proposition (Pairwise reuse of coarse anchor sites in one layer at 257).**
+In the same depth-four normalization, a single family of
+auxiliary masks, each of size at most two, gives two lifts over
+every nonzero coarse direction. The auxiliary sites are also
+the coarse anchor sites. After excluding any two auxiliary
+masks, the remaining sites still cover modulo \(p^3\).
+Together with the independent one-hole palette, one spare
+ordinary site then gives full coverage modulo \(p^4\) at
+every \(p^4\)-divisible boundary.
+
+Continue to exclude the nine ordinary anchors and the offsets
+\(0,1,256\). Reserve ranks \([176,216)\) among the other
+245 sites for the palette as before. In the remaining sorted
+list of 205 sites, place each rank into its group modulo five.
+Each group has 41 sites and covers modulo \(p^3\).
+Use all masks of size zero, one or two on those 205 sites for
+auxiliary values. A pair deletes at most four sites, so at
+least one of the five coarse covers survives intact. Its
+witness may be chosen at any prescribed coarse label after
+both auxiliary masks have been excluded.
+
+The [replay](verify_erdos404_prime257_doubled_differences.cpp)
+also checks this allocation, including all five coarse bitmaps.
+It enumerates the \(21{,}116\) auxiliary masks and obtains
+\(21{,}116\) distinct values modulo \(p^4\).
+The \(222{,}932{,}170\) unordered pairs give doubled
+differences in all \(16{,}974{,}592\) nonzero coarse directions
+after including reversal. The cutoff and boundary specialization
+are unchanged. With the independent 256-shift palette,
+the doubled-difference lemma leaves at most one incomplete
+coarse label. The spare site at offset \(4\) has nonzero
+projection modulo \(p^3\), and its inclusion or omission
+repairs the possible defect. The command above with GCC
+13.3.0 verifies both allocations.
 
 ## Testing the actual bridge carries
 

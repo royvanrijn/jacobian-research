@@ -1783,3 +1783,86 @@ To use the result in a disjoint terminal factorization,
 the independent coarse cover must leave those sites
 available. The count alone still gives no absolute
 sum estimate beyond the energy threshold.
+
+### Primitive attenuation on sites within the deletion budget
+
+**Proposition (A uniform weak primitive loss on a moving auxiliary layer).**
+At prime \(p=257\), use either square-root bridge width envelope
+and the [inherited-deletion schedule](ERDOS_404_PROJECTED_TERMINAL_ROWS.md#inherited-deletions-with-one-earlier-terminal-cover),
+with frozen base depth \(R\).
+For all sufficiently large \(r\), there is a scheduled auxiliary
+layer at reverse distance \(d_r=\Theta_p(r)\).
+It has a law on three choices whose pairwise union uses at most
+two sites in that layer. For \(v_p(N)=r+s\),
+\(0\le s<J(d_r)\), the actual law can be chosen after any allowed
+inherited deletion to satisfy
+\[
+  \max_{p\nmid a} |\widehat\nu(a)|^2 \le 1-p^{-r/48}
+\]
+at the full conductor of the depth-\(r\) lifting problem.
+This includes all exact depth-\(r\) jumps.
+
+Index ordinary layers by their reverse distance \(d\), so the
+layer is \([N-d-p,N-d)\), with \(d\) a multiple of \(p\).
+Beyond the frozen base tail, list the distances \(d\) whose
+layers miss all interior reservations, in increasing order.
+The list can be defined without \(N\): the exact valuation
+of an endpoint \(N-t\) is \(v_p(t)\) for \(0<t<p^r\).
+Up to distance \(X\), the number of layers excluded by interior
+reservations is at most
+\[
+  \frac Xp\sum_{j\ge2}\frac{U_j}{p^j}
+  +\frac1p\sum_{2\le j\le\log_p X}U_j+O_p(1).
+\]
+Each reservation ending at distance \(t\) can exclude only
+layers with \(d\ge t\). There are at most \(X/p^j+1\)
+relevant endpoints of depth \(j\), with no such endpoints
+when \(p^j>X\). The second sum is \(o(X)\) in both envelopes.
+For large \(X\) at least \(0.98 X/p\) layers remain.
+
+Give the \(l\)-th retained layer to a block of at most 104
+consecutive depths. Begin the blocks at a fixed depth large
+enough that each assigned layer is included in the tail at
+each of its assigned depths. Assign deletion budget two to
+that layer at each of those depths. This uses at most
+208 deletions per physical layer over all depths. For all
+large \(r\) its distance satisfies
+\[
+    d_r\le \frac{p\,r}{0.98\cdot104}+O_p(1),\qquad
+    J(d_r)\le d_r/(p-1).
+\]
+The bounded start of the schedule absorbs the skipped base
+layers. After inherited deletions, at least \(p-208\) sites
+are available in the assigned layer. Its distance is
+\(O_p(r)\), so it lies after the square-root bridge cut.
+
+Write \(F=e_*+r\), with \(e_*\) the valuation of \((N-1)!\)
+in the suffix normalization. All weights in the assigned layer
+have valuation \(e_*-J(d_r)\).
+Choose two available sites \(i,k\) with distinct harmonic
+prefixes as in the seven-site proposition. Their quotient
+is \(R_0(N)\) for a polynomial \(R_0(X)\) with
+\(R_0'(0)\) a unit and \(\lvert R_0(0)\rvert\le(d_r+p)^{p-1}\).
+It follows that
+\[
+  p^{J(d_r)-s-1}\bigl(w_k-R_0(0)w_i\bigr)
+\]
+has valuation exactly \(F-1\).
+At a primitive numerator its sine magnitude is at least
+\(\sin(\pi/p)\). The virtual weight inequality bounds
+the sum of the two physical phase energies from below by
+\[
+   \frac{\sin^2(\pi/p)}
+        {p^{2(J(d_r)-s-1)}\bigl(1+R_0(0)^2\bigr)} .
+\]
+
+Give equal mass to the empty mask and the two singleton
+masks. Its squared amplitude is one minus \(4/9\) times
+the sum of the two phase energies and the energy of their
+difference. Since \(2p/(0.98\cdot104(p-1))<1/48\), the
+displayed energy lower bound absorbs the polynomial factor
+in \(d_r\) and the constants, for all large \(r\).
+The attenuation applies to each primitive numerator on an
+allocation compatible with one earlier cover. The remaining
+Fourier mass can still be large, and this estimate does not
+apply to arbitrarily overdivisible boundaries.

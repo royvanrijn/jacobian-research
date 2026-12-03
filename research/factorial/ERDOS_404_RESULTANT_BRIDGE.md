@@ -324,3 +324,56 @@ carry-square expectation by
 \]
 The resulting test for an actual terminal difference law is given in
 the [missing-target argument](ERDOS_404_PROJECTED_TERMINAL_ROWS.md#testing-the-actual-bridge-carries).
+
+## Irreducible factors in boundary-dependent signed switches
+
+**Proposition (A factor-degree requirement for a boundary-dependent valuation).**
+Fix \(0<D<p^r\) and a signed difference of two binary masks
+whose earliest nonzero site is \(N-D\).
+After division by \((N-D)!\), write its normalized difference as
+\[
+  Q(N-D),\qquad Q(t)=\sum_{j=0}^{D-1}c_j\prod_{\ell=1}^{j}(t+\ell),
+  \qquad c_j\in\{-1,0,1\},\quad c_0=\pm1 .
+\]
+Except for the terminal pair \(D=2,\ Q(t)=\pm(t+2)\),
+the following holds. If the normalized difference has different
+valuations at two positive \(p^r\)-divisible boundaries, then
+\(Q\) has an irreducible factor over \(\mathbb Z\) of degree at least
+\[
+                         \left\lceil\frac{r}{\log_p(D+2)}\right\rceil .
+\]
+More quantitatively, if every irreducible factor has degree \(l\)
+with \(l\log_p(D+2)\le r-h\) for an integer \(h\ge1\), then
+\[
+                    Q(N-D)/Q(-D)\in 1+p^h\mathbb Z_p
+\]
+for every positive \(p^r\)-divisible \(N\).
+
+The highest nonzero coefficient in the rising factorial basis
+is \(\pm1\), so the nonconstant polynomial is monic up to sign.
+As in the resultant argument, its complex roots are within
+distance two of some \(-j\), \(1\le j<D\). Every monic irreducible
+factor \(F\) of degree \(l\) therefore has
+\(\lvert F(-D)\rvert\le(D+2)^l\).
+In addition \(Q(-1)=c_0=\pm1\). If \(-D\) is a root, its
+linear factor evaluated at \(-1\) divides \(\pm1\), forcing
+\(D=2\). The formula for \(Q\) at \(D=2\) then gives precisely
+the terminal pair. This pair's normalized difference is
+\(\pm N\) and vanishes through the full depth-\(r\) window
+precision after restoring its leading factorial.
+
+For every other switch, all \(F(-D)\) are nonzero.
+A factor with \(l\log_p(D+2)<r\) has
+\(v_p(F(-D))<r\). Integer polynomial evaluation gives
+\(F(N-D)\equiv F(-D)\bmod p^r\), so this factor's valuation
+is constant and the ratio of evaluations belongs to
+\(1+p^{r-v_p(F(-D))}\mathbb Z_p\).
+Apply this to every factor, including multiplicities.
+The valuation of the leading factorial also has the same
+offset in any aligned normalization with width less than
+\(p^r\), by the fixed valuations of all interior factors.
+
+In particular, at widths \(D=O_p(r)\), variation requires
+a factor of degree \(\Omega_p(r/\log r)\). The assertion
+leaves room for factors of those degrees and for highly
+divisible constant specializations.

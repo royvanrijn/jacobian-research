@@ -234,6 +234,62 @@ void check_differences(const Catalogue& tags_a, const Catalogue& tags_b,
     }
     std::cout << "All " << coarse-1 << " nonzero directions have doubled fine lifts.\n";
 }
+
+void check_overlapping_differences(const Layer& layer,
+                                   const std::vector<unsigned>& available) {
+    constexpr unsigned group_count = 5;
+    std::array<std::vector<Word>, group_count> anchors;
+    std::vector<Word> weights;
+    for (unsigned rank = 0; rank < available.size(); ++rank) {
+        if (176 <= rank && rank < 216) continue;
+        const Word weight = layer[available[rank]];
+        anchors[weights.size()%group_count].push_back(weight);
+        weights.push_back(weight);
+    }
+    for (const auto& group : anchors) {
+        if (group.size() != 41 || support_size<coarse>(group) != coarse)
+            throw std::runtime_error("An overlapping anchor group omits a label.");
+    }
+
+    std::vector<Word> sums{0};
+    for (unsigned i = 0; i < weights.size(); ++i) {
+        sums.push_back(weights[i]);
+        for (unsigned j = i+1; j < weights.size(); ++j)
+            sums.push_back((weights[i]+weights[j])%full);
+    }
+    const auto physical_masks = sums.size();
+    std::sort(sums.begin(), sums.end());
+    sums.erase(std::unique(sums.begin(), sums.end()), sums.end());
+    constexpr std::uint16_t unseen = p, doubled = p+1;
+    std::vector<std::uint16_t> first(coarse/2+1, unseen);
+    Word visits = 0;
+    for (auto i = sums.begin(); i != sums.end(); ++i) {
+        for (auto j = i+1; j != sums.end(); ++j) {
+            ++visits;
+            const Word delta = *j-*i;
+            Word low = delta%coarse;
+            Word high = delta/coarse;
+            if (low == 0) continue;
+            if (low > coarse/2) {
+                low = coarse-low;
+                high = p-1-high;
+            }
+            auto& tag = first[low];
+            if (tag == unseen) tag = std::uint16_t(high);
+            else if (tag != high) tag = doubled;
+        }
+    }
+    if (!std::all_of(first.begin()+1, first.end(),
+                     [](auto tag) { return tag == doubled; }))
+        throw std::runtime_error("An overlapping difference direction is not doubled.");
+    const auto repair_offset = ordinary_anchors.front();
+    if (layer[repair_offset]%coarse == 0)
+        throw std::runtime_error("The overlapping repair has zero coarse shift.");
+    std::cout << "Shared anchor sites: five 41-site covers, "
+              << physical_masks << " masks of size at most two, " << sums.size()
+              << " full values, " << visits << " unordered pairs. All " << coarse-1
+              << " nonzero directions doubled. Repair offset " << repair_offset << ".\n";
+}
 }
 
 int main() {
@@ -285,4 +341,5 @@ int main() {
     check_differences(tags_a,tags_b,interval,grid);
     std::cout << "Disjoint repair: offset " << available[216] << " shifts the coarse label by "
               << final_shift.front()%coarse << ".\n";
+    check_overlapping_differences(layer, available);
 }
