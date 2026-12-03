@@ -1921,3 +1921,93 @@ and \(J(d_r)\le d_r/(p-1)\) yield the stated exponent.
 The estimate controls the maximum on all fine shells
 in this boundary range. A bound on their aggregated
 weight is still required.
+
+### A phase test uniform also at overdivisible boundaries
+
+**Proposition (A moving reverse chain attenuates every fine conductor).**
+Use the [geometric width schedule](ERDOS_404_RESULTANT_BRIDGE.md#geometric-depth-blocks-and-an-older-terminal-cover-below-the-buffer-scale)
+at \(257\) and the associated block-aged cutoff \(s_i=R_i-1\).
+For all sufficiently large blocks there is a compatible
+suffix law \(\rho\) on actual sites, using one site per
+selected ordinary layer. After any allowed inherited
+deletion, and at every positive \(p^r\)-divisible boundary
+\(N\) in the block, its independent fair bits satisfy
+\[
+ \max_{\chi|_H\ne1}|\widehat\rho(\chi)|^2
+                 \le 1-p^{-C_p r/\log r}
+\]
+for a constant \(C_p>0\). Here \(|H|=p^{r-s_i}\).
+The same site selection works for all fine conductors at
+that boundary.
+
+Use reverse distances from \(N-1\) in
+\([X_i,2X_i]\), where \(X_i=16R_i/\log_p R_i\),
+rounded to a multiple of \(p\). These intervals are
+disjoint for large \(i\), far after the carry cut and
+outside the frozen base tail. Charge one site per
+unreserved layer in this interval to the whole block.
+All masks in the law use this same site pool, so it fits
+bounded inherited deletions. In the reverse range up to
+\(2X_i+p\), the interior depths are at most
+\(\log_p(2X_i+p)\). The upper envelope \(U_j\le p^j/j^4\)
+beyond the finite base gives
+\[
+       \sum_{j\le\log_p(2X_i+p)} U_j
+                     =O_p(X_i/(\log X_i)^4).
+\]
+In an interval of length \(L\) in this range the protected
+part has length at most \(L/100\) plus three times this
+sum. Thus the endpoints and consecutive gaps of the
+selected site chain cost \(O_p(X_i/(\log X_i)^4+p)\)
+in reverse distance. On every unprotected layer at
+least \(p-209\) sites survive the inherited deletion.
+
+In suffix units write \(w_d=(N-1-d)!/E!\),
+\(e_*=J(N-1)-J(E)\), \(u_d=w_d/p^{e_*-J(d)}\).
+A fine character has conductor \(p^{e_*+t}\) with
+\(s_i<t\le r\), and a primitive numerator \(a\).
+Let \(\theta_d\) denote the centered phase of
+\(a w_d/p^{e_*+t}\), modulo one. Set
+\[
+  \lambda=\lceil\log_p(2X_i+p)\rceil,\qquad
+  z_d=p^{J(d)+\lambda}\theta_d\bmod1
+                 =a u_d/p^{t-\lambda}\bmod1 .
+\]
+Since \(t>\lambda\), these are nonzero phases of
+denominator \(p^{t-\lambda}\). The exact factorial
+recurrence gives
+\[
+  z_{d-1}\equiv -\frac{d}{p^{v_p(d)}}z_d \pmod 1.
+\]
+Indeed \(u_{d-1}=(N-d)u_d/p^{v_p(d)}\), and
+\(N/p^{v_p(d)}\) vanishes modulo \(p^{t-\lambda}\).
+This argument also covers all higher valuations of \(N\).
+
+Let \(B_{\max}\) be the largest product of those positive
+unit factors between consecutive retained sites, and
+\(B_{\rm all}\) their product between the extreme sites.
+The gap bound gives
+\(\log_p B_{\max}=O_p(X_i)\).
+On the other hand
+\[
+ \log_p B_{\rm all}\ge
+ (X_i-o(X_i))\log_p X_i-J(\lfloor2X_i\rfloor)>r
+\]
+for large \(i\), since \(r<4R_i\).
+If every retained \(\lvert\theta_d\rvert\) were less
+than \(1/(4B_{\max}p^{J(\lfloor2X_i\rfloor)+\lambda})\),
+the centered \(z_d\) would satisfy the exact integer
+multiplication recurrence along the chain. For each
+step the two sides have absolute value below \(1/4\),
+so equality modulo one implies equality in \(\mathbb R\).
+This would give magnitude at least
+\(B_{\rm all}/p^{t-\lambda}>1/2\) at the last site.
+Thus some physical phase has magnitude at least that
+threshold. Since \(J(\lfloor2X_i\rfloor)+\lambda=O_p(X_i)\),
+its cosine-square factor gives the claimed loss.
+
+This is a pointwise estimate on legal factorial choices.
+It yields a strict reduction of any weighted spectral
+mass when the site pool is available, with a loss of
+order \(p^{-O(r/\log r)}\). An absolute overlap bound
+near the required threshold is still needed.

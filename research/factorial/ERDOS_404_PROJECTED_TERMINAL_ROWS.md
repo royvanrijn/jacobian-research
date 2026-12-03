@@ -1184,6 +1184,17 @@ label involved. The test only counts differences
 with verified anchor witnesses and can pool them
 over overlapping choices of auxiliary sites.
 
+The same qualified difference also works if a common
+anchor is available after deleting just the symmetric
+difference of the two masks. Remove their common sites
+from both auxiliary choices. Their difference in value
+is unchanged and both required coarse residual labels
+receive the same translation. The witness for the
+translated label, with either reduced auxiliary mask
+and the palette, is a legal representation. For several
+auxiliaries sharing a coarse witness the same argument
+removes their common intersection.
+
 **Proposition (Ordinary factorial covers after arbitrary site deletions).**
 In one full ordinary valuation layer at \(p=41,101,257\),
 the surviving factorial sites cover the outgoing
@@ -1420,6 +1431,95 @@ block is again nonzero. Choose such a residual at every
 subsequent stage and keep both lifts at the final layer.
 The disjoint layers guarantee the occupancy bound. The
 local parameters in the layers can vary independently.
+
+### Positive local alphabets for two and three digits
+
+**Proposition (Sparse positive covers at depths two and three).**
+At \(p=257\), let \(N\) be a positive boundary divisible by
+\(p^h\), with \(h=2\) or \(3\). Normalize the terminal
+layer \([N-p,N)\) by \((N-p)!\). Every residue modulo
+\(p^h\) has a positive mask in this layer with the following
+uniform guarantees:
+
+| Depth | Tolerated deletions | Sites per mask | Sites in a union of two masks |
+| --- | ---: | ---: | ---: |
+| 2 | 47 | 4 | 8 |
+| 3 | 15 | 10 | 20 |
+
+The normalized weights are exactly
+\(\prod_{i=1}^{j}(i-p)\bmod p^h\) for offsets
+\(0\le j<p\), because \(N\equiv0\bmod p^h\).
+This includes boundaries of larger exact valuation at the
+stated precision. For two digits, group all masks of size
+at most two by their residue. For each nonzero target
+the replay joins pairs whose residues add to the target.
+It accepts 48 witnesses with pairwise disjoint physical
+supports. The deletion of a site can destroy at most one
+witness, so at least one remains. The empty mask realizes
+zero.
+
+For three digits, use the even and odd offsets as two disjoint
+pools. Their sizes are 129 and 128. For the masks of exactly
+five sites, the full integer collision counts modulo \(p^3\)
+are respectively \(4{,}738{,}269{,}214\) and
+\(4{,}386{,}551{,}768\). If a pool of size \(n\) loses
+\(u\) sites and its full ordered collision count is \(C\),
+its remaining support has at least
+\[
+           \left\lceil (\binom{n-u}{5})^2/C\right\rceil
+\]
+elements by Cauchy–Schwarz, since deleting masks can only
+decrease the collision count. The minimum sum of the two lower
+bounds over the 16 allocations of 15 deletions is
+\(17{,}348{,}206>p^3=16{,}974{,}593\). Hence each target
+occurs in the sum of the two supports by the finite-group
+intersection argument. Smaller deletion sets leave at least
+as many choices.
+
+~~~sh
+g++ -std=c++20 -O3 research/factorial/verify_erdos404_positive_coarse_alphabets.cpp -o /tmp/erdos404-positive-coarse
+/tmp/erdos404-positive-coarse
+~~~
+
+The [integer replay](verify_erdos404_positive_coarse_alphabets.cpp)
+checks offsets, disjoint joins and collision sums. Choosing
+one surviving mask per residue gives a uniform projected law
+at each of these depths. This supplies a positive local
+alphabet for the
+[Fourier digit mass calculation](ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md#unnormalized-mass-of-positive-local-alphabets).
+Its physical compatibility still requires the separate
+site-union allowance at the actual boundary.
+
+**Proposition (Five-site positive masks survive twenty-three deletions at depth three).**
+At \(257\), for every positive \(p^3\)-divisible boundary,
+the last \(257\) sites in their starting-factorial
+normalization cover modulo \(p^3\) with five sites per
+mask after any 23 deletions. A pair of masks excludes
+at most ten sites.
+
+Use the same specialization \(P_j(0)\bmod p^3\) as in
+the positive local alphabet. The
+[integer replay](verify_erdos404_depth3_five_masks.cpp)
+groups all \(54{,}870{,}480\) four-site masks in the first
+192 offsets by residue. For each of the \(16{,}974{,}593\)
+targets, it visits every candidate fifth site in the last
+65 offsets unless it has already found 24 witnesses.
+For each such site it searches the one residue bucket for a
+four-site mask avoiding all previously used sites for the
+target. The accepted witnesses have disjoint supports.
+The replay uses up to 12 deterministic rotations of the
+singleton and bucket orders. Every target has 24 disjoint
+witnesses in a single rotation, so 23 deletions leave a witness.
+
+~~~sh
+g++ -std=c++20 -O3 research/factorial/verify_erdos404_depth3_five_masks.cpp -o /tmp/erdos404-five-masks
+/tmp/erdos404-five-masks
+~~~
+
+Both positive three-digit replays use a fixed local
+precision. Their raw overlap relevance is the exact
+transversal factor \(p^{-3}\) in the
+[alias mass calculation](ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md#unnormalized-mass-of-positive-local-alphabets).
 
 ### Inherited deletions with one earlier terminal cover
 

@@ -377,3 +377,84 @@ In particular, at widths \(D=O_p(r)\), variation requires
 a factor of degree \(\Omega_p(r/\log r)\). The assertion
 leaves room for factors of those degrees and for highly
 divisible constant specializations.
+
+## Geometric depth blocks and an older terminal cover below the buffer scale
+
+**Theorem (A geometric width schedule for the all-divisible resultant bridge).**
+At \(p=257\) use the verified depth-fifteen base with
+\(U_j=pj\) for \(j\le15\). Start blocks at
+\(R_i=16\cdot4^{i-1}\), \(i\ge1\). For \(R_i\le r<R_{i+1}\) set
+\[
+ U_r=p\left\lfloor p^{R_i-1}/R_i^4\right\rfloor,\qquad
+ s_i=R_i-1,\qquad
+ m=\left\lfloor\sqrt{U_r/(64pr)}\right\rfloor .
+\]
+At every positive \(p^r\)-divisible boundary, assume the earlier
+all-divisible covers in these widths. Then the square-root
+resultant bridge and its high moments apply with the
+same-endpoint earlier cover at depth \(s_i\), allowing
+\(h=r-s_i\) fine digits. The compatible carries are distinct
+at the resulting coarse precision. The previous terminal
+width satisfies \(rU_{s_i}=o(m)\). Every interior jump in the
+chosen window belongs to a previous block. The width and cut
+inequalities below hold from \(r=16\).
+
+The reservation fraction obeys
+\[
+ \sum_{j\ge2}\frac{U_j}{p^j}
+ \le \frac{2p-1}{(p-1)^2}
+       +\frac{p}{p-1}\sum_{i\ge1} R_i^{-4}<\frac1{100}.
+\]
+Write \(U=U_r\), \(R=R_i\), \(U_{\rm old}=U_{s_i}\) and
+\(\sigma=\lceil\log_p(mr)\rceil\).
+We have \(U\ge p^R/(2R^4)\) and
+\(m\ge p^{R/2}/(64\sqrt p R^{5/2})\), using \(r<4R\).
+For \(R=16\), \(U_{\rm old}=15p\); for \(R\ge64\) it is
+at most \(p^{R/4}\). In particular
+\(rU_{\rm old}<10^{-4}m\) throughout.
+For the first block use \(p>2^8\), \(\sqrt p<2^5\)
+in the lower bound on \(m\). For later blocks the ratio
+is bounded by \(256\sqrt p R^{7/2}p^{-R/4}\), which is
+below \(10^{-4}\) at \(64\) and decreases.
+Also \(p^\sigma\le p m r<U/4\) by the displayed bounds.
+There are at least two adjacent grid widths in
+\([U/4,U]\) and \(\sigma<r\).
+
+For a grid width set \(A=N-W\). The interior depths
+are at most \(a=\lfloor\log_p U\rfloor<R\).
+If \(j<\sigma\), the endpoint \(A\) is aligned modulo
+\(p^j\), so a reservation of width \(U_j<p^j\)
+cannot cross it. If \(j\ge\sigma\), the first possible
+endpoint strictly after \(A\) is at least \(p^\sigma\)
+away. Its reservation of width at most \(U_{\rm old}\)
+misses the first \(m\) sites. In an interval of length \(L\)
+in those sites, the covered part of the depth-\(j\)
+reservations has length at most \(LU_j/p^j+3U_j\):
+there are at most \((L+U_j)/p^j+2\) possible endpoints.
+Summing gives at most \(L/100+3rU_{\rm old}\), and
+counting cut positions on the \(p\)-grid divides this bound
+by \(p\), up to \(O(r)\) rounding. There is a safe aligned
+cut in the last \(m/20\) sites. The entire previous
+terminal window is far after the cut.
+
+The signed-coefficient resultant proof applies to the two
+grid widths with \(g=\lceil\min_i F_i/2\rceil\).
+For \(h_{\rm dis}\le p^\sigma/16\), its integer resultant
+has logarithmic height at most \(m^2r+3mr\le 2m^2r\)
+since \(p^\sigma+m+h_{\rm dis}+3<p^r\) and \(m>3\).
+This is below \(g\ge U/(8p)-1\).
+Thus the same signed-box dissociation and low guard
+completion give \(\exp(\Omega_p(m))\) distinct coarse
+carries and the exact prefix moments. The comparison
+also works at the coarser cutoff \(F-h\), since \(h\le r\)
+and \(F-h\ge g\). Ordinary layers with budgeted deletions
+supply \(\Omega_p(m)\) free bits as in the
+[block-aged argument](ERDOS_404_PROJECTED_TERMINAL_ROWS.md#shared-budgets-for-blocks-of-depths).
+All valuation comparisons use \(v_p(N-d)=v_p(d)\) for
+\(0<d<W<p^r\), including at higher valuations.
+
+The schedule isolates the old same-endpoint terminal
+cover at a scale below the carry supply in logarithmic
+size. It leaves \(h=O(r)\) fine digits. A weighted
+terminal estimate at this cutoff would still be needed
+to run the induction beyond its verified base.

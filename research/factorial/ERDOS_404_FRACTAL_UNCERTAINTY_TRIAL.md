@@ -385,6 +385,155 @@ for the sparse law and \(b\le b_*\), the term
 overlap saving. The unrestricted product of unnormalized
 terminal masses and conditional overlaps still needs a
 bound with legal masks on intermediate suffix sites.
+
+
+## Unnormalized mass of positive local alphabets
+
+**Proposition (Exact digit mass for partial transversals).**
+Let \(Q=p^n\), \(q=p^{n-h}\), and \(M=p^h\).
+Use a product law \(\nu\) on disjoint actual blocks.
+Block \(j\) has weights divisible by \(p^{e_j}\).
+In its divided units choose a law \(\nu_j\) on local
+mask sums and write \(\tau_j\) for its projection
+modulo \(p^{d_j}\). The intervals of valuation digits
+\([e_j,e_j+d_j)\) are ordered, disjoint, and below
+\(n-h\). Then
+\[
+ \sum_{a\bmod Q}|\widehat\nu(a)|^2
+       \le Q\prod_j\sum_b\tau_j(b)^2.
+\]
+Equality holds if each local support has at most one
+representative per class modulo \(p^{d_j}\). In this
+case the full mask-sum support is injective modulo \(q\)
+and the unnormalized fine mass is exactly
+\[
+ \sum_{a: p^h\nmid a}|\widehat\nu(a)|^2
+       =(M-1)q\prod_j\sum_b\tau_j(b)^2 .
+\]
+
+To prove the first bound, sum from the highest frequency digit
+towards the lowest. At block \(j\), average over the
+\(d_j\) frequency digits starting at \(n-e_j-d_j\) while
+holding its lower frequency digits fixed. Later valuation
+blocks do not depend on these digits. For a fixed value of
+the lower digits, Parseval for the \(p^{d_j}\) possible
+digit strings gives the sum of squared absolute values of
+the phased masses within each local coarse class. The
+absolute value of the mass in class \(b\) is at most
+\(\tau_j(b)\) by the triangle inequality. If there is a
+single local representative for that class, its modulus
+is exactly \(\tau_j(b)\). Any gaps between the digit
+intervals integrate without a new factor. This proves
+the bound and its equality statement. For the fine-mass
+identity, two different tuples of local representatives
+differ on a first block. The difference there is nonzero
+modulo \(p^{e_j+d_j}\), and all later weights are divisible
+by that power. The coarse projection is therefore injective.
+Parseval on the full and coarse groups gives the fine formula.
+
+The [positive two- and three-digit alphabets](ERDOS_404_PROJECTED_TERMINAL_ROWS.md#positive-local-alphabets-for-two-and-three-digits)
+give exact local factors \(p^{-d_j}\) across their digit blocks.
+A fixed cutoff on local coverage depth still leaves
+exponential unnormalized mass. For example, at an aligned window
+of width \(W<p^r\) preceding a \(p^r\)-divisible endpoint,
+suppose partial transversals represent at most \(J\)
+outgoing digits in each ordinary valuation layer, and use no
+separate blocks for the excess. The interior jumps contribute
+at least
+\[
+ \sum_{s>J}\left\lfloor\frac{W-1}{p^s}\right\rfloor
+          = \frac{W}{p^J(p-1)}+O_p(r)
+\]
+unrepresented digits before any terminal cutoff of \(O(r)\)
+digits. The sum follows by counting \(v_p(d)>J\) for
+\(1\le d<W\) with their excess multiplicities. Keeping
+fewer than \(p^{d_j}\) coarse classes only raises the mass
+factor, since \(\sum_b\tau_j(b)^2\ge p^{-d_j}\).
+For fixed \(J\) and exponential \(W\), the exact raw fine
+mass is thus exponential in \(W\), while the square-root
+resultant bridge has \(\log\) support of order
+\(\sqrt{W/r}\). An estimate that controls only the normalized
+weight of exceptions does not compare these quantities.
+This calculation concerns the raw mass of the local
+transversal product. The weighted overlap with the actual
+carries remains a separate estimate.
+
+**Proposition (A spare factorial attenuates a coarse transversal on each alias).**
+In a local group of order \(Q_0=LH\), \(L=p^j\), let
+\(\lambda\) be uniform on one legal mask value \(x_b\)
+above each \(b\bmod L\).
+Let \(d\) be the value of an independent spare site
+whose valuation is \(e<j\), and take its fair-bit law
+\(\rho\). For any prefix \(t\bmod H\), write
+\[
+ c_b=\frac{x_{b-\bar d}-x_b+d}{L},\qquad k=p^{j-e}.
+\]
+Using integer representatives, the \(c_b\) are integers.
+Then
+\[
+ \sum_{a\equiv t\bmod H}|\widehat\lambda(a)\widehat\rho(a)|^2
+   =1-\frac1L\sum_b\sin^2(\pi t c_b/H)
+   \le 1-k^{-2}\sin^2\!\bigl(\pi t(d/p^e)/H\bigr).
+\]
+
+Indeed \(|\widehat\rho(a)|^2=(1+\cos(2\pi a d/Q_0))/2\).
+Expansion and orthogonality in the \(L\) lifts give mass
+one for the term \(|\widehat\lambda|^2\) by itself.
+For the cross term the only surviving pairs are those with
+\(x_{b'}+d-x_b\equiv0\bmod L\), which forces
+\(b'=b-\bar d\). This gives the identity.
+On each cycle of \(b\mapsto b-\bar d\) the terms \(x_b\)
+telescope and \(\sum c_b=kd/L=d/p^e\).
+The sine addition inequality followed by Cauchy–Schwarz
+gives
+\(\sin^2(\pi t(d/p^e)/H)\le k\sum_{\rm cycle}\sin^2(\pi t c_b/H)\).
+Sum over the \(L/k\) cycles.
+
+The bound applies to each disjoint valuation block when
+summing actual frequency masses by digits, with the
+appropriate unit rescaling of its prefix \(t\). It is
+independent of which legal higher lifts the coarse
+witnesses use. A spare late site of a tile whose outgoing
+jump has size \(g\) has \(j-e=g\); its guaranteed factor
+has coefficient \(p^{-2g}\). The product still needs a
+bound on the phase losses along the weighted paths.
+
+**Corollary (A plateau suffix law needs only a relative alias bound).**
+Use the geometric width schedule and let \(s_i\) be
+the earlier same-endpoint depth, \(h=r-s_i\).
+In suffix units let \(P=p^e\) be the valuation cutoff at a
+safe aligned start of that older terminal window of width
+at most \(U_{s_i}\). Suppose an auxiliary law \(\nu\)
+projects uniformly modulo \(P\) and its full site pool
+is legal for simultaneous common witnesses at the coarse
+precision \(Q/p^h\). Put \(b=\log_p(Q/P)\).
+If the actual carry law has squared overlap at most
+\(\exp(-c m/r)\), for a fixed \(c>0\), against the
+normalized squared weights of \(\nu\) on every positive-mass
+prefix \(t\bmod p^b\), then the palette-free test succeeds
+for all sufficiently large blocks.
+
+For any \(t\), orthogonality in the \(P\) alias lifts
+gives
+\[
+  \sum_{a\equiv t\bmod p^b}|\widehat\nu(a)|^2
+       \le P\sum_{x\bmod P}\Pr(\nu\bmod P=x)^2=1 .
+\]
+This follows by expanding the squared transform; pairs
+in the same class survive with phases of modulus one.
+Here \(b\le r+J(U_{s_i}-1)\) since the cut is within the
+older width. The geometric schedule gives
+\(b=o(m/r)\) and \(b\le b_*\) for large \(r\).
+Thus the absolute weighted fine sum is bounded by
+\(p^b\exp(-c m/r)<1/(p^h-1)\) for large blocks.
+
+This removes the old terminal volume from the requested
+relative estimate. The one-site suffix law proves
+the relative estimate with a different normalizer.
+The positive local alphabets supply exact coarse
+projection only through their certified depths. A single
+compatible actual law with both properties remains to
+be constructed.
 The verified all-divisible base for this induction is
 [depth fifteen](ERDOS_404_DEPTH15_UNIFORM.md); the
 [depth-sixteen checks](ERDOS_404_DEPTH16_FIRST_BOUNDARY.md)
