@@ -8,7 +8,7 @@ in \(H\) while the gluing estimate reduces its cost.
 The longer good shell below gives unrestricted three-cell
 Gaussian simplex optimality and uniqueness for
 \[
-                   1-\tfrac12\,10^{-1698}\le\rho<1 .
+                   1-\tfrac12\,10^{-1636}\le\rho<1 .
                                                                \tag{TG1}
 \]
 The sharp asymptotic balanced low-influence voting bound
@@ -65,10 +65,10 @@ No bound on the derivative of \(g\) enters this estimate.
 
 Use the fitted regular tripod \(Y\) from (WP5), apex \(v\),
 and candidate \(u\) in noise coordinates. Let the good
-shell centered on \(p\) have middle radius \(s_*\in[R,2R]\)
-and half-width \(W_{\rm sh}\). Assume \(|v-p|\le R/8\),
+shell centered on \(p\) have middle radius \(s_*\in[R/4,2R]\)
+and half-width \(W_{\rm sh}\). Assume \(|v-p|\le s_*/8\),
 the three reference phases agree with \(u\) outside strips
-of half-width \(H\le1\) about the three outgoing portions
+of half-width \(0<H<R/32\) about the three outgoing portions
 of the reference rays in that shell,
 and the actual interfaces there are binary graphs in
 the outgoing ray coordinates of \(Y\).
@@ -90,7 +90,7 @@ separated by more than \(D\). The radius on a
 defective fiber differs from that on the
 reference ray by at most \(H\). The tangential
 radial derivative on the reference ray there
-exceeds \(1/2\), since \(|v-p|\le R/8\) and the
+exceeds \(1/2\), since \(|v-p|\le s_*/8\) and the
 radius is in the good shell. The hard choice
 therefore agrees with the pure taper choice
 where the labels differ near the tangent sides.
@@ -177,8 +177,28 @@ and this midpoint density, and optimality give
 \(G_W(u,V)\le 2\cdot10^{19}em\). This is the same
 normalization as (WP3).
 
-Under the hypotheses of (WP2), insert (TG3) and the
-coercivity (QJ6) for the pinned \(U\).
+Use the weight bound \(|\nu|Q+\eta Q^2\le1/4\) on the
+support ball \(B_Q(v)\) as in (WP2). Its layer-cake term
+is at least \(3J/4\) because
+\(\inf_{B_Q}w\ge e^{-1/4}\ge 3/4\). Its proof bounds the
+loss beyond \(3J/4-4|\nu|m\) by
+\([20000(|\nu|+2\eta Q)+20\eta]L_{\rm reg}\), where
+\(L_{\rm reg}\) is the score regret. Retain the component
+bounds in the proof of (WP1). Sorting costs
+\(3.6\cdot10^6 QJ\). Centering costs \(4\cdot32400Q^2J\),
+and the width costs \(2\cdot11880Q^2J\).
+The positive-ray term costs
+\(8(80+5\cdot11880Q^2)J\). Thus
+\[
+ L_{\rm reg}\le (628560Q^2+3.6\cdot10^6Q+640)J.
+\]
+Use the absorption test
+\[
+ (628560Q^2+3.6\cdot10^6Q+640)
+       [20000(|\nu|+2\eta Q)+20\eta]\le\tfrac12 .               \tag{TG5}
+\]
+It gives the same conclusion (WP2).
+Insert (TG3) and (QJ6) for the pinned \(U\).
 With \(m\le15000R^{3/2}\sqrt{\mathcal J(U)}\), this gives
 \[
  \sqrt{\mathcal J(U)}
@@ -193,32 +213,90 @@ On the required central disks \(U=u\), so the off-center
 pose estimate below (BW3) applies to that same pinned cut.
 
 Keep the launch and chart radii \(R=(401/100)10^{469}\)
-and \(10^{469}\) from (NT13), and take \(e\le10^{-849}\).
-For \(10^{-1023}<e\le10^{-849}\), the coarse proof of (AA1)
-gives mismatch at most \(10^{-291}\). The physical
-patches and their orientations, the initial seed
-and force normalization in (NT13), and the smaller
-physical chart guard still pass at this larger noise length.
+and \(10^{469}\) from (NT13), and take \(e\le10^{-818}\).
+For \(10^{-1023}<e\le10^{-818}\), the coarse proof of (AA1)
+gives mismatch at most \(3.1\cdot10^{-276}\).
+Enlarge only the far binary patch length to \(10^{-62}\).
+Its phase-depth and orientation tests in (AA1) retain the
+density floor \(10^{-128}\) on \(B_{24.1}\) and depth
+\(4\cdot10^{-6}\) times the patch length. The same binary
+fits use the enlarged top scale \(\ell_f/(4096e)\).
+The checked maximum physical scale and sum of the
+force transport errors still fit the original budgets.
+The small central binary and ternary patches, initial
+seed and force normalization from (NT13) retain their
+original sizes. Thus the same physical chart and
+common rotation tolerance are available once the
+microscopic fit has been obtained.
 
-In (GS1), use \(10^{55}\) in place of its selection
-parameter \(L=10^5\), and \(W_{\rm sh}=10^{54}\)
-instead of \(W=10^4\). The binary measurement scale
-\(B=2\cdot10^4\), displacement cutoff \(d=1000\),
-\(q=e^{-500000}\) and the straight cuts do not change.
-There are at least \(R/(8\cdot10^{55})\) disjoint intervals
-available for (GS1). Each arm's inverse-image square
-on the selected interval has energy at most
-\(480\cdot10^{55} E/R\).
-For every radius within the longer shell, the full
-\(B\)-neighborhood still lies in the same square by
-\(1+W_{\rm sh}+1.01B<2\cdot10^{55}\).
+Select only intervals contained in \([R/4,13R/50]\).
+On that range the radial graph coordinates remain
+monotone with derivative in \([0.99,1.01]\).
+In fact the launch graph bias in the normal coordinate
+from \(p\) is at most \(3\alpha R\), so its radial
+derivative formula in (GS1) gives these bounds.
+Use (AF2) centered at tangential coordinate \(13R/50\)
+with half-radius \(R/50\). Its cutoff support
+\([11R/50,3R/10]\) lies in the binary launch collar.
+The energy square \([6R/25,7R/25]^2\) contains the
+inverse images of the entire selected radial range
+on each ray. Recenter (AF5) at the graph point at
+\(13R/50\). The binary collar gives the same
+score derivative residual \(3e+4R q_R\) as in (GS1),
+with \(q_R=\exp[-R^2/(2\cdot10^{12})]\).
+Consequently (AF2) bounds the energy per ray by
+\[
+ 40\Lambda^2/R+\tfrac{12}{25}e\Lambda R
+             +\tfrac{16}{25}\Lambda R^2 q_R\le E ,
+\]
+where \(E\) is the original budget of (GS1).
+
+In the shell selection replace \(10^5\) by \(10^{130}\),
+and use half-width \(W_{\rm sh}=10^{129}\).
+The binary measurement scale \(B=2\cdot10^4\),
+displacement cutoff \(d=1000\), \(q=e^{-500000}\)
+and the straight cuts do not change. There are at least
+\(R/(800\cdot10^{130})\) disjoint intervals of length
+\(4\cdot10^{130}\) in the selected radial range.
+Even allowing the \(60E\) total energy used in (GS1),
+the chosen inverse-image squares on the three arms
+have energy at most \(48000\cdot10^{130} E/R\).
+For each radius within the longer shell, its full
+\(B\)-neighborhood lies in the same square by
+\(1+W_{\rm sh}+1.01B<2\cdot10^{130}\).
 Thus the same local estimates (BW2)–(BW3) apply with
 this \(E_{\rm loc}\). The phase-side joins and all
 force and torque regions stay in the original range
-of (NC1), with join length at most \(16R\) and
-the same lower phase depth. The bound (WP5)
-uses these inputs and the common local energy bound.
-It gives \(H<2\cdot10^{-30}\) and \(|v-p|\le R/8\).
+of (NC1), whose arc geometry applies from \(R/4\).
+The join lengths are still at most \(16R\) with the
+same lower phase depth. The use of a reference circle
+in this smaller measured range preserves (AF16):
+the concurrency uses its forces and moments directly,
+and the upper bounds for the transport lengths and
+lever arms use only the upper bound \(2R\) on that radius.
+
+Use the force and moment rows of (WP4) with this common
+local energy bound. Verify the tests used in (NC1) and
+(AF16) directly, using \(A\ge1/200\) for the common reference
+force magnitude. They give \(V_*<A/100\),
+\(a_M<AR/100\), and \((3\Delta+\delta_F)/A<1/300\).
+The normalization and angular estimate then put the
+fitted directions within \(3/100\) of the launch rays.
+For the two reference cut lines, the smallest singular
+value exceeds \(A/2\), and (NC1) gives
+\[
+ |v-p|/R\le 3\left[a_M/(AR)+3\cdot10^{-6}+2V_*/A\right]
+                      <1/1000 .
+\]
+This passes the apex and order tests for (AF16).
+The explicit bound there is less than \(10^{12}Z_*\),
+and \(H=10^{12}Z_*<R/32\).
+The entire changed set lies in \(B_{13R/50}(p)\),
+since the taper rectangles are within the selected shell
+and all other changes lie inside its middle radius.
+It therefore lies in \(B_Q(v)\), \(Q=21R/80\).
+Use this smaller radius in (TG5), and keep \(3R\)
+in (QJ6) and the volume repair.
 
 On each shell circle (GS2) gives exactly one corresponding
 transition in each of the three outgoing ray neighborhoods.
@@ -231,7 +309,7 @@ reference ray radial derivative lower bound \(1/2\).
 The center of each taper rectangle is within \(3H\) of the
 actual crossing at \(s_*\). In the launch coordinates the
 actual crossing has height at most \(\alpha R\) and tangent
-coordinate in \([0.9R,2.1R]\), by (GS1).
+coordinate in \([6R/25,7R/25]\), by the inner-shell calculation.
 The whole rectangle therefore stays strictly within the
 original tangent range \([R/5,21R/5]\) and normal half-width
 \(R/32\), since its two dimensions are both smaller than
@@ -249,12 +327,16 @@ This yields the required graph in the fitted ray
 coordinates. The strip bounds at flux-admissible radii
 extend to the whole shell by continuity of the graph.
 
-Use \(L=10^{53}\), \(D=1000\) in (TG3).
+Use \(L=10^{128}\), \(D=1000\) in (TG3).
+The pivot bound from (GS5) can use
+\(|p_0|\le 2\cdot10^7\sqrt{d}\) in its phase-density
+case because \((2\cdot10^7)^2>320/(9\cdot10^{-13})\).
+The scalar bound also includes the case \(|p_0|<16e\).
 The ledger uses \(\eta\le e^2\),
-\(|\nu|\le 2e(|p_0|+ eR/8)\) with \(p_0\) the
-physical pivot, and \(R^{3/2}<3\cdot10^{704}\).
-It checks the two hypotheses of (WP2) and
-\(\sqrt{\mathcal J(U)}<17h\) from (TG4) with
+\(|\nu|\le(100/99)e(|p_0|+eR/8)\) since \(a^2\ge99/100\),
+and \(R^{3/2}<3\cdot10^{704}\).
+It checks the weight variation, the absorption bound
+(TG5) and \(\sqrt{\mathcal J(U)}<17h\) from (TG4) with
 \(h=3\cdot10^{-54}\), by two rational bounds on
 the terms in (TG4). As in (NT13), this supplies
 the common fitted orientation and mismatch less
@@ -268,11 +350,10 @@ applies for \(e\le10^{-1023}\). Dimension reduction
 and the balanced voting transfer are the same
 as in (NT13).
 
-With this gluing step, the inherited far physical
-patch requirement is the first failing guard
-when using the same scales at \(e=10^{-848}\).
-It compares coarse mismatch with the Gaussian
-mass of that binary patch.
+The absorption coefficient in (TG5) is less than
+\(0.499\) at \(e=10^{-818}\). With these same scales,
+the next decade requires a stronger weighted pinning
+estimate or a smaller support radius.
 
 ~~~sh
 python3 research/plurality-stability/check_three_cell_near_one_tapered_shell.py

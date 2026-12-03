@@ -1224,9 +1224,9 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | A compatible width-only comparison excludes near-lattice widths through seven eighths | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WIDTH_LATTICE_LOCAL_ANGULAR.md) |
 | A joint width-lattice chord estimate gives a strict geometric reserve | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WIDTH_LATTICE_PARITY.md) |
 | A common compatible angular support retains the signed stage-updated ellipsoid | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_COMPATIBLE_ELLIPSOID.md) |
-| Suspended replay: The repaired priced phase comparison closes adjoining correlation slabs and anchors | Partial result | open | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
-| The repaired direct comparison establishes simplex optimality through 1513/2000 | Internal result | open | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
-| Balanced low-influence three-candidate plurality attains the limiting optimum on the current range | Internal result | open | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
+| The repaired priced phase comparison closes adjoining correlation slabs and anchors | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
+| The repaired direct comparison establishes simplex optimality through 1513/2000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
+| Balanced low-influence three-candidate plurality attains the limiting optimum on the current range | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
 | The exact binary graph comparison permits a larger bounded chart | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_EXPLICIT_BINARY_COMPARISON.md) |
 | A coarser fit along the arms reduces the annular binary support | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_TRIPOD_FIT_FROM_ARMS.md) |
 | One microscopic fit supplies a bounded chart at prescribed normal tolerance | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_NUMERIC_BOUNDED_CHART.md) |
@@ -1240,11 +1240,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Suspended replay: The repaired priced phase proof covers twenty more adjoining slabs | Partial result | open | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
 | The direct balanced three-cell comparison reaches 3043/4000 | Internal result | open | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
 | Balanced low-influence three-candidate plurality attains the limiting optimum through 3043/4000 | Internal result | open | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
-| The positive angular Taylor slack retains its first two signed powers simultaneously | Internal result | open | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
+| The positive angular Taylor slack retains its first two signed powers simultaneously | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
 | Suspended replay: The repaired priced phase proof covers more adjoining slabs | Partial result | open | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
 | The direct balanced three-cell comparison reaches 381/500 | Internal result | open | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
 | Balanced low-influence three-candidate plurality attains the limiting optimum through 381/500 | Internal result | open | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
-| The second angular tilt retains a positive reserve alongside the certified first fraction | Internal result | open | [Source](../plurality-stability/THREE_CELL_ADDITIVE_POSITIVE_EXTRACTION.md) |
+| The second angular tilt retains a positive reserve alongside the certified first fraction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADDITIVE_POSITIVE_EXTRACTION.md) |
 | Suspended replay: The repaired priced phase proof covers more adjoining slabs | Partial result | open | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
 | The direct balanced three-cell comparison reaches 12201/16000 | Internal result | open | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
 | Balanced low-influence three-candidate plurality attains the limiting optimum through 12201/16000 | Internal result | open | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
@@ -1267,7 +1267,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Suspended replay: The additive angular reserve extends the adjoining direct interval | Partial result | open | [Source](../plurality-stability/THREE_CELL_ADDITIVE_PHASE_COMPARISON.md) |
 | The direct balanced three-cell comparison reaches 6123/8000 | Internal result | open | [Source](../plurality-stability/THREE_CELL_ADDITIVE_PHASE_COMPARISON.md) |
 | Balanced low-influence three-candidate plurality attains the limiting optimum through 6123/8000 | Internal result | open | [Source](../plurality-stability/THREE_CELL_ADDITIVE_PHASE_COMPARISON.md) |
-| The second angular tilt has a positive variance reserve under a mean cap | Internal result | open | [Source](../plurality-stability/THREE_CELL_ADDITIVE_POSITIVE_EXTRACTION.md) |
+| The second angular tilt has a positive variance reserve under a mean cap | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADDITIVE_POSITIVE_EXTRACTION.md) |
 | Suspended replay: Polynomial second-tilt floors extend the direct additive comparison | Partial result | open | [Source](../plurality-stability/THREE_CELL_ADDITIVE_POSITIVE_EXTRACTION.md) |
 | The direct balanced three-cell comparison reaches 1531/2000 | Internal result | open | [Source](../plurality-stability/THREE_CELL_ADDITIVE_POSITIVE_EXTRACTION.md) |
 | Balanced low-influence three-candidate plurality attains the limiting optimum through 1531/2000 | Internal result | open | [Source](../plurality-stability/THREE_CELL_ADDITIVE_POSITIVE_EXTRACTION.md) |
@@ -1318,7 +1318,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | The nonlocal conditional first variation requires joint information across posterior centers | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONDITIONAL_POSE_NONLOCAL_TERM.md) |
 | Suspended replay: The stronger priced comparison gives a relative radial reserve of 1/400 at 39/50 | Partial result | open | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_78_STRONG_RESERVE.md) |
 | The strong 39/50 reserve pays the curvature cost of a possible join to 157/200 | Internal result | open | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_78_STRONG_RESERVE.md) |
-| Suspended replay: The priced profile-sensitive comparison proves three-cell simplex optimality at 39/50 | Partial result | open | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_78.md) |
+| The corrected full priced comparison proves simplex optimality at 39/50 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_78.md) |
 | A signed and reflected curvature bound joins the two relative anchors through 39/50 | Internal result | open | [Source](../plurality-stability/THREE_CELL_SHARP_REFLECTED_CURVATURE.md) |
 | Unrestricted balanced three-cell simplex optimality and uniqueness through 39/50 | Internal result | open | [Source](../plurality-stability/THREE_CELL_SHARP_REFLECTED_CURVATURE.md) |
 | The actual annular crossing tolerance permits a shorter launch and widens the exact near-one interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_LAUNCH_FORCE_MARGIN.md) |

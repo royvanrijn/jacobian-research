@@ -1,9 +1,9 @@
 # Finite arithmetic in the radial residual bounds
 
-The certified adjoining lower interval reaches \(151/200=0.755\).
-The old radial replays beyond this interval require revalidation,
-including the former endpoint \(39/50\) and its stronger singleton
-reserve and conditional join to \(157/200\).
+The certified adjoining lower interval reaches \(1513/2000=0.7565\).
+The freshly replayed higher-rate anchors are \(19/25\) and \(39/50\).
+The old replays on the other higher slabs and the historical
+reserved endpoint comparisons require corrected proof data.
 The near-one proof and the high-rate local and grid-neighborhood
 comparisons use separate calculations.
 
@@ -32,6 +32,10 @@ the ordinary and stronger \(39/50\) archives and the two
 \(1/500\)-reserve archives reject that data mismatch. A portable
 receipt must verify the priced inequalities in the recomputed
 enclosures before it can establish those endpoint results again.
+The ordinary \(39/50\) result now has a new portable receipt with
+all seven support activations and 64 recomputed stages. Its wider
+historical relative reserve still requires a separate replay.
+[Corrected ordinary 39/50 proof and receipt](THREE_CELL_PROFILE_SINE_78.md)
 
 For a finite interval \(V\), the corrected code uses the original
 square when finite and otherwise encloses the square by
@@ -40,6 +44,13 @@ square and for a square subtracted in a projected norm.
 All nonnegative clamps in the implicated inverse estimates now
 check finiteness before comparing to zero. The current checker
 hashes therefore differ from the hashes in the affected archives.
+
+The separate pointwise sine-floor checker also used interval
+powers on balls containing zero. Its nonfinite values could
+only make a strict positivity test fail and trigger subdivision.
+Finite products with nonnegative square enclosures now give
+a full triangle cover in 2,303 visited boxes. Every directed
+conditional sine gain is unchanged.
 
 ## Scope of the repair
 
@@ -77,19 +88,23 @@ apply throughout. Where retained prices or stage data did
 not replay, the proof recomputes new prices and checks the
 corresponding slabs directly. The old slabs from \(1847/2500\) to \(3701/5000\)
 and from \(1509/2000\) to \(151/200\) each use two adjoining
-subslabs. The old
-numerical range beyond the corrected endpoint still requires
-its own corrected replay.
+subslabs. The supplementary checker then covers
+\([151/200,1513/2000]\) by six half-slabs and verifies
+the isolated \(19/25\) comparison. The largest enclosed
+norm on the supplemental interval is below \(1.988632104\).
+The isolated \(19/25\) bound is below \(1.938902043\).
 
 ~~~sh
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_ellipsoidal_phase_tilts.py --verify research/plurality-stability/three_cell_ellipsoidal_phase_tilts_verification.json.xz --workers 4
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_ellipsoidal_priced_phase.py --verify research/plurality-stability/three_cell_ellipsoidal_priced_phase_verification.json.xz --workers 4
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_ellipsoidal_priced_phase.py --verify research/plurality-stability/three_cell_ellipsoidal_priced_phase_extra_verification.json.xz --workers 4
 ~~~
 
 [Corrected base proof](THREE_CELL_ELLIPSOIDAL_PHASE_COVER.md)
 · [Corrected base receipt](three_cell_ellipsoidal_phase_tilts_verification.json.xz)
 · [Priced phase proof](THREE_CELL_PRICED_PHASE_COMPARISON.md)
 · [Corrected priced receipt](three_cell_ellipsoidal_priced_phase_verification.json.xz)
+· [Corrected supplementary receipt](three_cell_ellipsoidal_priced_phase_extra_verification.json.xz)
 
 ## Contiguous lower interval and voting transfer
 
@@ -100,7 +115,7 @@ width profile, using actual circular rearrangement as an upper bound.
 Constant widths with equality give the simplex by the fixed-width
 angular equality statement. Dimension reduction for actual positive
 correlation maximizers gives unrestricted optimality and uniqueness
-for every \(0<\rho\le151/200\) and every \(d\ge2\).
+for every \(0<\rho\le1513/2000\) and every \(d\ge2\).
 The Gaussian-to-discrete transfer gives the sharp asymptotic balanced
 low-influence voting inequality throughout that interval.
 

@@ -47,15 +47,16 @@ def certify_pointwise():
         return [t-arb(1)/3,(1-t)/2-y-arb(1)/3,(1-t)/2+y-arb(1)/3]
 
     def values(z):
-        weights=[v**2 for v in z]
+        # Multiplication encloses squares even when an Arb ball straddles zero.
+        weights=[(v*v).nonnegative_part() for v in z]
         losses=[b*(poly(x)+tail) for b,x in zip(weights,z,strict=True)]
         R=sum(weights)
         S=sum(losses)
         H=slope*S-intercept*R
         V=maximum*R
         diff=[losses[0]-losses[1],losses[0]-losses[2],losses[1]-losses[2]]
-        norm=sum(x**2 for x in diff)/3
-        return (S-low*R,high*R-S,H**2-norm,V**2-norm),(H,V,diff)
+        norm=sum((x*x).nonnegative_part() for x in diff)/3
+        return (S-low*R,high*R-S,(H*H).nonnegative_part()-norm,(V*V).nonnegative_part()-norm),(H,V,diff)
 
     def pair(values):
         return (values[0]-(values[1]+values[2])/2,values[2]-values[1])

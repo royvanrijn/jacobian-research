@@ -1,6 +1,6 @@
 # Priced phase moments in the residual ellipsoid
 
-The corrected replay now covers \([1819/2500,151/200]\). The older intervals and anchors beyond this endpoint recorded below require corrected replay. [Finite arithmetic audit](THREE_CELL_RADIAL_INTERVAL_ARITHMETIC_AUDIT.md)
+The corrected replay covers \([1819/2500,1513/2000]\) and the isolated rate \(19/25\). Comparison records on the later extension slabs still require corrected replay. [Finite arithmetic audit](THREE_CELL_RADIAL_INTERVAL_ARITHMETIC_AUDIT.md)
 
 
 The radial quadratic comparison gives both a modal amplitude
@@ -253,9 +253,9 @@ rearrangement loss remains available for the terminal test.
 ## Directed adjoining range
 
 The corrected comparison covers
-\([1819/2500,151/200]=[0.7276,0.755]\) in 33 adjoining
+\([1819/2500,151/200]=[0.7276,0.755]\) in 35 adjoining
 rational slabs. The largest enclosed comparison norm is
-\(1.997526060<1.999\). A separate fixed-field replay verifies
+\(1.995700521<1.999\). A separate fixed-field replay verifies
 each slab and checks the exact endpoint cover. Together with
 the preceding valid direct comparison and dimension reduction,
 this establishes unrestricted three-cell optimality and
@@ -270,11 +270,11 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-sta
 
 ## Corrected additional comparison
 
-Three adjoining slabs extend the verified interval from
+Six adjoining slabs extend the verified interval from
 \(151/200\) to \(1513/2000\). Their largest enclosed comparison
-norm is \(1.965021368<1.999\). The fixed-field replay also
-verifies the isolated rate \(\rho=19/25=0.76\) in 19 gain
-updates with comparison norm at most \(1.934405776<1.999\).
+norm is below \(1.988632104<1.999\). The fixed-field replay
+also verifies the isolated rate \(\rho=19/25=0.76\) in 22
+gain updates with comparison norm below \(1.938902043<1.999\).
 Both use the same direct comparison and give the same
 uniqueness conclusion.
 

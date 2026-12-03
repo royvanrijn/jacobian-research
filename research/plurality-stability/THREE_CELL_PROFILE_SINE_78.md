@@ -1,27 +1,51 @@
 # Three-cell simplex optimality at correlation \(39/50\)
 
-**Replay status.** The radial endpoint reserves and interval claims using the projected clipping or higher-tilt mean bank are pending corrected replay. [Finite arithmetic audit](THREE_CELL_RADIAL_INTERVAL_ARITHMETIC_AUDIT.md)
+At \(\rho=39/50=0.78\), the regular simplex uniquely maximizes Gaussian
+noise stability among balanced three-cell partitions in every
+admissible dimension. The corrected replay uses finite enclosures
+throughout the projected clipping and higher-tilt residual squares.
+[Finite arithmetic audit](THREE_CELL_RADIAL_INTERVAL_ARITHMETIC_AUDIT.md)
 
-
-At \(\rho=39/50=0.78\), the regular simplex uniquely maximizes Gaussian noise stability among balanced three-cell partitions in every admissible dimension. The comparison combines the [mean-capped sine estimate](THREE_CELL_MEAN_CAPPED_SINE_FLOOR.md) and [the tilted resolvent for the first radial gain](THREE_CELL_BALANCED_TILTED_RESOLVENT.md).
-
-| Zero-based stage | Priced first sine gain \(q\) | Priced boxes | Analytic boxes | Largest support upper bound |
+| Zero-based stage | Priced first sine gain \(q\) | Priced boxes | Analytic boxes | Largest support upper bound, rounded |
 |---:|---:|---:|---:|---:|
-| 5 | \(9/5\) | 275 | 26 | 2.244011747 |
-| 14 | \(12/5\) | 520 | 27 | 2.245392755 |
-| 34 | \(53/20\) | 250 | 34 | 2.244241315 |
-| 52 | \(14/5\) | 435 | 44 | 2.249213051 |
-| 84 | \(29/10\) | 242 | 40 | 2.249534356 |
-| 92 | \(63/20\) | 928 | 50 | 2.249996345 |
+| 5 | \(9/5\) | 277 | 25 | 2.246194615 |
+| 9 | \(12/5\) | 614 | 28 | 2.246511061 |
+| 15 | \(53/20\) | 299 | 31 | 2.246158355 |
+| 21 | \(14/5\) | 524 | 41 | 2.249938204 |
+| 27 | \(3\) | 842 | 38 | 2.249993561 |
+| 37 | \(63/20\) | 928 | 50 | 2.249928348 |
+| 55 | \(13/4\) | 768 | 76 | 2.249960709 |
 
-The first four stages use the existing priced comparisons. The stage 84 and 92 checks verify the low-amplitude branch with the exact resolvent parameter \(\lambda=391/100\) and respective amplitude caps \(23/125\) and \(18/125\). The replay verifies each full rational cover and checks each priced and analytic leaf on its recorded domain. It checks all 108 radial modal updates, including the first-gain mean caps and the existing compatible phase budgets.
+The first five activations use the [balanced tilted resolvent](THREE_CELL_BALANCED_TILTED_RESOLVENT.md).
+Stages 37 and 55 use the [full tilted residual metric](THREE_CELL_FULL_TILTED_RESIDUAL_METRIC.md)
+with price \(14/5\) and amplitude cutoffs \(77/500\) and \(133/1000\).
+The replay reconstructs the live spectrum at these activations
+before checking their low-amplitude branches. All seven certificates
+include exact rational covers of the complementary search domain and
+directed checks of each priced and analytic leaf.
 
-The final centered norm plus the omitted spectral tail is below \(1.997876080<2-10^{-5}\). By the [relative-reserve comparison](THREE_CELL_PROFILE_SINE_COMPARISON.md#fixed-comparison), the aligned-arc gain is strictly negative for every balanced radial profile with nonconstant widths at this rate. The constant-width angular equality case, dimension reduction and Gaussian-to-discrete transfer give simplex uniqueness and the sharp limiting balanced low-influence voting bound at \(39/50\).
+Stage 37 uses the usual priced sine support. Stage 55 also uses the
+raw-moment and sine-window prices in
+[SRF3](THREE_CELL_SIGNED_SPECTRAL_SINE_SUPPORT.md#srf3-pricing-a-high-amplitude-box).
+Its signed spectral-field price is zero. The low-amplitude branches
+use the same adverse threshold as the ordinary-reserve modal
+comparison. The full replay checks all 64 modal updates and the
+mean-cap gain activations, reaching a centered norm plus omitted tail
+below \(1.995401<2-10^{-5}\).
 
-The receipt is for the singleton \(\{39/50\}\). The [joint curvature proof](THREE_CELL_SHARP_REFLECTED_CURVATURE.md) joins this endpoint to the existing interval at \(31/40\).
+The [relative-reserve comparison](THREE_CELL_PROFILE_SINE_COMPARISON.md#fixed-comparison)
+now gives a strictly negative aligned-arc gain for every balanced
+radial profile with nonconstant widths at this rate. The constant-width
+angular equality case and dimension reduction give simplex uniqueness.
+Gaussian-to-discrete transfer gives the sharp limiting balanced
+low-influence voting bound at \(39/50\).
 
-[Directed checker](check_three_cell_profile_sine_78_singleton.py) · [Exact receipt](three_cell_profile_sine_78_singleton_verification.json.xz)
+This receipt covers exactly \(39/50\) with relative reserve \(1/100000\).
+The larger reserve and the correlation joins require separate
+corrected replays.
+
+[Directed checker](check_three_cell_finite_repaired_78.py) · [Exact receipt](three_cell_finite_repaired_78_verification.json.xz)
 
 ~~~sh
-OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_profile_sine_78_singleton.py
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_finite_repaired_78.py --workers 8
 ~~~

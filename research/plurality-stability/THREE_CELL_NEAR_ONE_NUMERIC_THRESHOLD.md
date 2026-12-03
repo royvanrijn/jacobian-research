@@ -62,7 +62,7 @@ at physical cutoff radius nine.
 
 Tapered shell gluing now gives the larger unrestricted interval
 \[
-           1-\tfrac12\,10^{-1698}\le\rho<1 .
+           1-\tfrac12\,10^{-1636}\le\rho<1 .
 \]
 This keeps the post-gauge tolerance and physical exterior
 comparison from (R23). A longer selected shell reduces the
