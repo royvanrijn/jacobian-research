@@ -17374,6 +17374,20 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Directed quantile, Gaussian score-separation and fixed-rate scalar bounds. The uniform bound is derived for all conditional three-cell assignments.
 
+### PIS-THREE-CELL-SMOOTHED-SCORE-UNIFORM-FLOOR-OBSTRUCTION
+
+[The uniform blended-region floor alone gives a vacuous occupancy estimate at both test rates](plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md)
+
+**Exact scope:** At rho=9/10 and 19/20 the integrated simplex conditional score penalty exceeds 1/800. Combining only that uniform blended-region floor with a universal smoothed-perimeter lower bound for all partitions at least as stable as the simplex cannot bound blended mass strictly below one. Fixed affine score probes also give the convex assignment row CSP16.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Directed Mehler expansion, Gaussian quantile and derivative enclosures on a finite polar cover of the standardized simplex score core.
+
 ### PIS-THREE-CELL-BOUNDED-EXACT-SCORE-CHART-9-10-19-20
 
 [Exact Gaussian scores control the bounded winner geometry at 0.9 and 0.95](plurality-stability/THREE_CELL_EXACT_KERNEL_CORE_PILOT.md)

@@ -25402,6 +25402,26 @@
           "verification_note": "Directed quantile, Gaussian score-separation and fixed-rate scalar bounds. The uniform bound is derived for all conditional three-cell assignments."
         },
         {
+          "id": "PIS-THREE-CELL-SMOOTHED-SCORE-UNIFORM-FLOOR-OBSTRUCTION",
+          "title": "The uniform blended-region floor alone gives a vacuous occupancy estimate at both test rates",
+          "scope": "At rho=9/10 and 19/20 the integrated simplex conditional score penalty exceeds 1/800. Combining only that uniform blended-region floor with a universal smoothed-perimeter lower bound for all partitions at least as stable as the simplex cannot bound blended mass strictly below one. Fixed affine score probes also give the convex assignment row CSP16.",
+          "state": "proved",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "checker": "plurality-stability/check_three_cell_smoothed_simplex_penalty.py",
+          "artifact_hash": "sha256:3d39fe7dd9aa7f823a0c421e34595480cd2fc9f3732c669d30c71ed772fad82e",
+          "evidence": [],
+          "proof_type": "written proof and directed Arb replay",
+          "canonical_source": "plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_smoothed_simplex_penalty.py"
+          ],
+          "verification_note": "Directed Mehler expansion, Gaussian quantile and derivative enclosures on a finite polar cover of the standardized simplex score core."
+        },
+        {
           "id": "PIS-THREE-CELL-BOUNDED-EXACT-SCORE-CHART-9-10-19-20",
           "title": "Exact Gaussian scores control the bounded winner geometry at 0.9 and 0.95",
           "scope": "At rho=9/10 and 19/20 and aligned mismatch at most 10^-6, an actual planar score-winner partition has the stated bounded score strips and a unique transverse triple in B_3. The generic projection-charge lower bound on the polar grid exceeds the numerical integer-grid margin; an exact balanced radial twist yields the O(delta^2) obstruction to an absolute core margin.",
@@ -346507,7 +346527,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md",
-            "sha256": "d96696cdf3c0eb70b09ff33e190914849e0b8ca9217d7a6f5210b2b5cf912650",
+            "sha256": "51e25c33e3ee2ee03a3bd5f602bebf908832a1d4b182922ca175a30b2ac3d77a",
             "locator": "Exact smoothed perimeter identity and joint penalty, CSP1–CSP5"
           },
           {
@@ -346532,7 +346552,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md",
-            "sha256": "d96696cdf3c0eb70b09ff33e190914849e0b8ca9217d7a6f5210b2b5cf912650",
+            "sha256": "51e25c33e3ee2ee03a3bd5f602bebf908832a1d4b182922ca175a30b2ac3d77a",
             "locator": "Integrated obstructions and effective allowance, CSP6–CSP11"
           },
           {
@@ -346722,7 +346742,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md",
-            "sha256": "d96696cdf3c0eb70b09ff33e190914849e0b8ca9217d7a6f5210b2b5cf912650",
+            "sha256": "51e25c33e3ee2ee03a3bd5f602bebf908832a1d4b182922ca175a30b2ac3d77a",
             "locator": "Priced joint support and a uniform penalty on the blended region"
           },
           {
@@ -346739,6 +346759,11 @@
             "path": "plurality-stability/THREE_CELL_ADDITIVE_PHASE_COMPARISON.md",
             "sha256": "4bfa3fc633237c8b028b1ce5e84dc40a9e9b7ebf3bec14ab482bbd991d84e6f9",
             "locator": "Gaussian-to-discrete consequence through 6123/8000"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md",
+            "sha256": "51e25c33e3ee2ee03a3bd5f602bebf908832a1d4b182922ca175a30b2ac3d77a",
+            "locator": "The uniform floor alone cannot localize at 9/10 or 19/20, CSP15–CSP16"
           }
         ],
         "next_action": "Close the relative distant core sign on continuous bands using joint label compatibility and actual score winners. The fixed adaptive split probes supply additional necessary spatial and Hermite constraints at right contacts and their upper anchors. Connect the resulting comparisons to the composed near-one interval, or exclude every remaining rightmost failure structurally."
@@ -572954,7 +572979,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md",
-          "sha256": "d96696cdf3c0eb70b09ff33e190914849e0b8ca9217d7a6f5210b2b5cf912650",
+          "sha256": "51e25c33e3ee2ee03a3bd5f602bebf908832a1d4b182922ca175a30b2ac3d77a",
           "locator": "Exact smoothed perimeter identity and joint penalty, CSP1–CSP5"
         }
       },
@@ -573088,7 +573113,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md",
-          "sha256": "d96696cdf3c0eb70b09ff33e190914849e0b8ca9217d7a6f5210b2b5cf912650",
+          "sha256": "51e25c33e3ee2ee03a3bd5f602bebf908832a1d4b182922ca175a30b2ac3d77a",
           "locator": "Integrated obstructions and effective allowance, CSP6–CSP11"
         }
       },
@@ -573831,7 +573856,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md",
-          "sha256": "d96696cdf3c0eb70b09ff33e190914849e0b8ca9217d7a6f5210b2b5cf912650",
+          "sha256": "51e25c33e3ee2ee03a3bd5f602bebf908832a1d4b182922ca175a30b2ac3d77a",
           "locator": "Priced joint support and a uniform penalty on the blended region"
         }
       },
@@ -573934,6 +573959,20 @@
           "path": "plurality-stability/THREE_CELL_ADDITIVE_PHASE_COMPARISON.md",
           "sha256": "4bfa3fc633237c8b028b1ce5e84dc40a9e9b7ebf3bec14ab482bbd991d84e6f9",
           "locator": "Gaussian-to-discrete consequence through 6123/8000"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-SMOOTHED-SCORE-UNIFORM-FLOOR-OBSTRUCTION",
+        "premises": [
+          "PIS-THREE-CELL-SMOOTHED-SCORE-PRICED-SUPPORT"
+        ],
+        "conclusion": "PIS-THREE-CELL-SMOOTHED-SCORE-UNIFORM-FLOOR-OBSTRUCTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md",
+          "sha256": "51e25c33e3ee2ee03a3bd5f602bebf908832a1d4b182922ca175a30b2ac3d77a",
+          "locator": "The uniform floor alone cannot localize at 9/10 or 19/20, CSP15–CSP16"
         }
       }
     ],
@@ -920806,12 +920845,13 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md",
-          "sha256": "d96696cdf3c0eb70b09ff33e190914849e0b8ca9217d7a6f5210b2b5cf912650",
+          "sha256": "51e25c33e3ee2ee03a3bd5f602bebf908832a1d4b182922ca175a30b2ac3d77a",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-SMOOTHED-SCORE-JOINT-CONDITIONAL-PENALTY",
             "PIS-THREE-CELL-SMOOTHED-SCORE-INTEGRATED-ROUNDING-ALLOWANCE",
-            "PIS-THREE-CELL-SMOOTHED-SCORE-PRICED-SUPPORT"
+            "PIS-THREE-CELL-SMOOTHED-SCORE-PRICED-SUPPORT",
+            "PIS-THREE-CELL-SMOOTHED-SCORE-UNIFORM-FLOOR-OBSTRUCTION"
           ],
           "dependencies": [
             "PIS-THREE-CELL-NEAR-ONE-UNIFORM-VOLUME-REPAIR-AND-COARSE-POWER"
@@ -920836,6 +920876,12 @@
               "locator": "Priced joint support and a uniform penalty on the blended region",
               "nodes": [
                 "PIS-THREE-CELL-SMOOTHED-SCORE-PRICED-SUPPORT"
+              ]
+            },
+            {
+              "locator": "The uniform floor alone cannot localize at 9/10 or 19/20, CSP15–CSP16",
+              "nodes": [
+                "PIS-THREE-CELL-SMOOTHED-SCORE-UNIFORM-FLOOR-OBSTRUCTION"
               ]
             }
           ],
@@ -921685,6 +921731,22 @@
           ],
           "statements": [],
           "explanation": "Checker or retained replay evidence for the scoped comparison."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_smoothed_simplex_penalty.py",
+          "sha256": "3d39fe7dd9aa7f823a0c421e34595480cd2fc9f3732c669d30c71ed772fad82e",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SMOOTHED-SCORE-UNIFORM-FLOOR-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SMOOTHED-SCORE-PRICED-SUPPORT"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [],
+          "explanation": "Directed checker for the simplex conditional penalty integral."
         }
       ]
     },

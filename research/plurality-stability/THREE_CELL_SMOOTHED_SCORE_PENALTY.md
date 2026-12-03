@@ -643,3 +643,88 @@ blended region at either rate. Converting this pointwise
 improvement to a bound on the orbit distance still requires a
 sharp integrated rounding or direct score-winner estimate.
 [Directed fixed-rate comparison](check_three_cell_smoothed_score_penalty.py)
+
+
+### The uniform floor alone cannot localize at \(9/10\) or \(19/20\)
+
+Write \(E_T\) for the penalty of the regular simplex. Directed
+integration of its conditional centroid formula gives
+\[
+  \int E_T\,d\gamma_2 > \begin{cases}
+  25949/10^7,&r=9/10,\\
+  12765/10^7,&r=19/20 .
+  \end{cases}                                                    \tag{CSP15}
+\]
+Both bounds exceed \(1/800\).
+To verify them, write \(t=|sx|/h\) and use the incoming unit normals
+of the two halfplanes defining conditional cell \(i\). Their
+dot product is \(1/2\). The conditional Gaussian probability is
+\(P=\Phi_2(b,d;1/2)\) with thresholds
+\(b=t\cos(\theta-2\pi i/3-\pi/6)\) and
+\(d=t\cos(\theta-2\pi i/3+\pi/6)\).
+If \(A=\partial_b P,\ B=\partial_d P\), the conditional first
+moment is the sum of the two inward normals with coefficients
+\(A,B\), by Gaussian integration by parts. Its norm is
+\(M=\sqrt{A^2+B^2+AB}\). Thus the label penalty is
+\(P(1-P)(1-M/I(P))\). In particular
+\[
+ A=\phi(b)\Phi\bigl((d-b/2)/(\sqrt3/2)\bigr),\qquad
+ B=\phi(d)\Phi\bigl((b-d/2)/(\sqrt3/2)\bigr).
+\]
+
+By symmetry and nonnegativity it suffices to integrate on
+\(0\le t\le3,\ 0\le\theta\le\pi/3\), with the angle normalized on
+this sector. The checker uses 240 radial and 140 angular
+intervals. It evaluates \(P\) at the threshold midpoints,
+retaining Mehler degrees through 17. Cauchy–Schwarz and the
+Bernoulli variance bound \(1/4\) charge the rest by \(2^{-20}\).
+Enlarge that probability by \(\phi(0)\) times the sum of the two
+threshold radii throughout the threshold rectangle.
+Bounds for the two derivatives of \(P(1-P)(1-M/I(P))\) use
+\(I'(P)=-\Phi^{-1}(P)\) and the derivatives of the explicit
+functions \(A,B\). Subtracting these derivative bounds times the
+threshold radii from the midpoint enclosure bounds the entire
+rectangle from below. If a valid positive term is unavailable,
+use zero. Integrate the resulting lower bounds with exact
+Gaussian radial bin masses.
+
+Let \(P_{\min}\) be any universal lower bound on
+\(\mathcal P_F(A)\) for partitions with \(S_r(A)\ge S_r(T)\).
+Since \(T\) is in this class, \(P_{\min}\le\mathcal P_F(T)\).
+Using (CSP1) with just the uniform penalty floor of (CSP14) yields
+\[
+ \gamma_2\{\min_i u_i\ge1/4\}
+ \le800\left(1-S_r(T)-\frac{2h}{s\sqrt\pi}P_{\min}\right).
+\]
+The right side is at least \(800\int E_T\,d\gamma_2>1\) at both
+rates. A sharper absolute lower bound on \(\mathcal P_F\) alone
+therefore cannot convert this particular floor into localization.
+
+A different use of the priced regret in (CSP13) retains the
+candidate's assignment inside the compact-core test (B17).
+Choose fixed linear vectors \(v_i\), prices \(\lambda_i\) and
+their corresponding winner \(W\). For any conditional candidate,
+the mismatch \(d_B\) to \(W\), component masses \(p_i\) and
+centroids \(m_i\) are linear probes of the same assignment.
+The proof of (CSP13) gives the convex quadratic row
+\[
+ \frac{d_B^2}{2C}+\sum_i v_i\cdot m_i-\sum_i\lambda_i p_i
+                \le\mathbb E\max_i(v_i\cdot Z-\lambda_i).
+\]
+The vectors in this row may be chosen independently of the
+candidate's gradients. Choosing \(v_i=c_i\) from (CSP6) and
+\(\lambda_i=-(s/h)c_i\cdot x\) makes \(W(Z)\) exactly the label
+of \(sx+hZ\) in the reference simplex. For
+\(D=1_{\{A\ne T\}}\) and
+\(g(y)=\max_i c_i\cdot y-c_{A(y)}\cdot y\), the row is
+\[
+            T_s g(x)\ge\frac{h}{12\phi(0)}[T_sD(x)]^2 .
+                                                                  \tag{CSP16}
+\]
+For a stronger fixed-center row one can use the exact Gaussian
+masses of the three near-tie strips in place of \(Ct\).
+Integrating the positive part of the mismatch minus their
+sum gives a convex function of \(d_B\).
+The strict distant comparison in (B17) remains open.
+[Directed simplex penalty calculation](check_three_cell_smoothed_simplex_penalty.py)
+· [Compact-core comparison](POSITIVE_CORRELATION_CONTINUATION.md#a-finite-test-for-distant-competitors-on-a-correlation-band)
