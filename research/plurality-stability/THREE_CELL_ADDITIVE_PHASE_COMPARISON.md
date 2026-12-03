@@ -91,15 +91,15 @@ every admissible dimension.
 
 ## Replayed correlation interval
 
-Twenty-five rational slabs cover
-\([763/1000,6121/8000]=[0.763,0.765125]\).
+Thirty-three rational slabs cover
+\([763/1000,6123/8000]=[0.763,0.765375]\).
 The fixed-field replays verify the exact adjoining endpoints
 and bound the largest comparison norm by \(1.995761340<1.999\).
 Together with the preceding adjoining comparisons, this gives
 unrestricted balanced three-cell simplex optimality and
-uniqueness for every \(0<\rho\le6121/8000\).
+uniqueness for every \(0<\rho\le6123/8000\).
 
-A separate point calculation at \(\rho=153/200\) uses 55
+An earlier standalone calculation at \(\rho=153/200\) uses 55
 gain updates and reaches norm at most \(1.974683031\).
 Using the same continuous first bound and supplementary
 moment rows without (AV2) stalls at this rate after
