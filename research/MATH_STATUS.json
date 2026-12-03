@@ -308796,8 +308796,13 @@
           },
           {
             "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
-            "sha256": "a7eaa070be08f8eac64ee5acb6b85cb931320fe453f07066d9e47eef3d97bf2f",
+            "sha256": "6db583005e23f1eda993c18a5da733e74917524e1a7c582116ed8acc635d1038",
             "locator": "Proposition (Distinct carries from a short nonterminal buffer)."
+          },
+          {
+            "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
+            "sha256": "6db583005e23f1eda993c18a5da733e74917524e1a7c582116ed8acc635d1038",
+            "locator": "Proposition (Shared Taylor classes give a narrower exponential buffer)."
           }
         ],
         "next_action": "Find an all-precision cancellation at any fixed prime and positive starting index. The periodic alphabet estimates bound the density of finite-precision witnesses from below, leaving a fixed positive integer identity to be proved."
@@ -319850,13 +319855,170 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
-            "sha256": "a7eaa070be08f8eac64ee5acb6b85cb931320fe453f07066d9e47eef3d97bf2f",
+            "sha256": "6db583005e23f1eda993c18a5da733e74917524e1a7c582116ed8acc635d1038",
             "locator": "Proposition (Distinct carries from a short nonterminal buffer)."
           },
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
             "sha256": "323aa3e34f8ecbca4e1d87eeddcf1f1229082fa123cde98816f123755b3fe53c",
             "locator": "Uniform larger-prime local anchors and lifted interior jumps"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-SIGNED-FACTORIAL-ROOT-EXCLUSION",
+        "title": "Uniform exclusion for signed factorial polynomials",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "For p=257 and any degree, a signed polynomial in rising-factorial basis with constant coefficient ±1 has at most 212 roots modulo p^k represented in distinct classes modulo p^(ell+1) within any fixed class modulo p, for 212 ell < k.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
+            "sha256": "6db583005e23f1eda993c18a5da733e74917524e1a7c582116ed8acc635d1038",
+            "locator": "Proposition (A uniform exclusion bound for signed factorial polynomials)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-MOVABLE-TARGET-BUFFER",
+        "title": "Movable buffer supplies exponentially many compatible projected carries",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "For p=257, exact jump depth r and integer 2^20≤t≤r, an aligned lookback W≤p^(t/500) gives a B=p floor(t/(200p)) buffer injective modulo p^t. Under the stated smaller-cover reservation bound its compatible carries have more than 2^(t/240) distinct projections modulo p^(t-J(B)) for every incoming target.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
+            "sha256": "6db583005e23f1eda993c18a5da733e74917524e1a7c582116ed8acc635d1038",
+            "locator": "Proposition (Movable factorial buffers with exponentially many compatible carries)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-LINEAR-LOOKBACK-JOINT-SEPARATION",
+        "title": "Joint mask separation in linear lookback",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "In the movable buffer parameter range, 213 distinct aligned starts in one exclusion period separate all B-bit masks jointly. Some start at a distance O(t) has at least 2^(B/213) unconditioned residues modulo p^t. This assertion imposes no prescribed low residue.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
+            "sha256": "6db583005e23f1eda993c18a5da733e74917524e1a7c582116ed8acc635d1038",
+            "locator": "Proposition (Joint mask separation in a linear lookback)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-SHARED-TAYLOR-TARGET-BUFFER",
+        "title": "Shared Taylor classes give a quadratic projected-hole budget",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "At p=257 with 2^20≤t≤r, B=p floor(8t/p), and the smaller-cover reservation bound, one of 213 specified distances W≤p^(t/1000) supplies more than 2^(t/62)>W² compatible carry projections modulo p^(t-J(B)), for every incoming target. The width and relative projections can be fixed across boundaries divisible by p^r. It suffices that the projected holes contain no translate of this carry set. Common low fibres across 213 cuts with polynomial spacing have at most polynomial size.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
+            "sha256": "6db583005e23f1eda993c18a5da733e74917524e1a7c582116ed8acc635d1038",
+            "locator": "Proposition (Shared Taylor classes give a narrower exponential buffer)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-SINGLE-ANCHOR-FOURIER-TRANSFER",
+        "title": "Conditional Fourier transfer through a single adaptive anchor",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "With fixed final high group and decreasing coarse precision, the sum of magnitudes of the partial high amplitudes is submultiplicative under independent addition and nonincreasing under exact coarse digit correction by one disjoint anchor witness per coarse label. Coarse label mergers can give strict additional losses.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
+            "sha256": "6db583005e23f1eda993c18a5da733e74917524e1a7c582116ed8acc635d1038",
+            "locator": "Proposition (Single-anchor Fourier transfer)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "CERT-FACT-ERDOS404-PRIME257-SUCCESSIVE-ANCHOR-MERGERS",
+        "title": "Exact two-layer anchor merger replay at 257",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_computation",
+        "scope": "At N=257² in a two-layer window, for coarse target zero, disjoint fair bits are individually coarse-injective. Exact disjoint anchors permit two successive horizon-preserving phase contractions with final high outcomes 0,128,128,256 and Fourier magnitude sin²(pi/514) at frequency one.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
+            "sha256": "6db583005e23f1eda993c18a5da733e74917524e1a7c582116ed8acc635d1038",
+            "locator": "Proposition (Two successive anchor mergers at prime 257)."
+          },
+          {
+            "path": "factorial/verify_erdos404_anchor_mergers.py",
+            "sha256": "388895ce9e1651895a1c8ac5e0480071d70bc99e8f96b56615d6c7812f625ed0",
+            "locator": "Exact integer digit and carry replay"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "CERT-FACT-ERDOS404-PRIME257-TRANSLATED-LAYER-RESILIENCE",
+        "title": "Eleven disjoint two-digit templates at every translated layer",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_computation",
+        "scope": "At p=257, each of eleven fixed disjoint 21-site templates outside the nine ordinary anchors covers p² at every p-term layer starting at a multiple of p. Exact replay covers all 2,827 cases. Any ten deleted sites leave one template, and replacing an ordinary anchor by a template at a depth-two interior jump charges at most twelve extra sites.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
+            "sha256": "6db583005e23f1eda993c18a5da733e74917524e1a7c582116ed8acc635d1038",
+            "locator": "Proposition (Resilient two-digit covers in translated layers at prime 257)."
+          },
+          {
+            "path": "factorial/verify_erdos404_anchor_mergers.py",
+            "sha256": "388895ce9e1651895a1c8ac5e0480071d70bc99e8f96b56615d6c7812f625ed0",
+            "locator": "Exact integer digit and carry replay"
           }
         ],
         "independent_replay": false,
@@ -319876,7 +320038,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
-            "sha256": "a7eaa070be08f8eac64ee5acb6b85cb931320fe453f07066d9e47eef3d97bf2f",
+            "sha256": "6db583005e23f1eda993c18a5da733e74917524e1a7c582116ed8acc635d1038",
             "locator": "Proposition (Sparse incidence of translated slope holes)."
           }
         ],
@@ -319897,7 +320059,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
-            "sha256": "a7eaa070be08f8eac64ee5acb6b85cb931320fe453f07066d9e47eef3d97bf2f",
+            "sha256": "6db583005e23f1eda993c18a5da733e74917524e1a7c582116ed8acc635d1038",
             "locator": "Proposition (Cross-row repair with reused depth-fifteen reservoirs at 257)."
           },
           {
@@ -319944,11 +320106,11 @@
         "origin": "internal",
         "dependency_coverage": "complete",
         "evidence_type": "written_proof",
-        "scope": "For large r at N=257^r, assuming a genuine anchored witness modulo p^(T-1), construct positive surrogate weights preserving the first r-1 unit digits, global residues modulo p^(T-1) and the corresponding recurrence. The surrogate has an anchored witness modulo p^(T+r-1) and fails at the exact anchored target modulo p^(T+r). The obstruction is for the truncated data.",
+        "scope": "For large r at N=257^r, assuming a genuine anchored witness modulo p^(T-1), construct positive surrogate weights preserving the first r-1 unit digits, global residues modulo p^(T-1) and the corresponding recurrence. The surrogate has an anchored witness modulo p^(T+r-1) and fails at the exact anchored target modulo p^(T+r). The obstruction is for the truncated data. At t=r−1, under the Taylor buffer's smaller-cover hypotheses, the surrogate projected terminal holes contain a translate of the genuine buffer projection set and exceed W², because the buffer itself agrees at its full precision.",
         "sources": [
           {
             "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
-            "sha256": "a7eaa070be08f8eac64ee5acb6b85cb931320fe453f07066d9e47eef3d97bf2f",
+            "sha256": "6db583005e23f1eda993c18a5da733e74917524e1a7c582116ed8acc635d1038",
             "locator": "Proposition (A prescribed-target obstruction for truncated factorial units)."
           }
         ],
@@ -319967,25 +320129,60 @@
         "topic": "factorial",
         "origin": "internal",
         "dependency_coverage": "partial",
-        "scope": "At p=257 and every sufficiently large actual exact carry depth r, prove that disjoint terminal palettes leave fewer than the 2^R compatible carries supplied by an aligned buffer, with an explicit finite bridge and compatible earlier widths. A fixed unconditional buffer already gives R=63488 for r>=2^18 under the stated width and alignment bounds. The depth-fifteen tests cover selected projections and parameter classes.",
+        "scope": "At p=257 and every sufficiently large actual exact carry depth r, bound the terminal holes against the compatible projected carry supply at a selected cut, with a finite bridge and compatible earlier widths. For the shared Taylor buffer one sufficient estimate is at most W² bad rows modulo p^(r-J(B)) at its selected width W≤p^(r/1000), with B=p floor(8r/p). Excluding a translate of the fixed carry projection set also suffices. The depth-fifteen tests cover selected projections and parameter classes.",
         "sources": [
           {
             "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
-            "sha256": "a7eaa070be08f8eac64ee5acb6b85cb931320fe453f07066d9e47eef3d97bf2f",
+            "sha256": "6db583005e23f1eda993c18a5da733e74917524e1a7c582116ed8acc635d1038",
             "locator": "Proposition (Distinct carries from a short nonterminal buffer)."
           },
           {
             "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
-            "sha256": "a7eaa070be08f8eac64ee5acb6b85cb931320fe453f07066d9e47eef3d97bf2f",
+            "sha256": "6db583005e23f1eda993c18a5da733e74917524e1a7c582116ed8acc635d1038",
             "locator": "Proposition (Sparse incidence of translated slope holes)."
           },
           {
             "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
-            "sha256": "a7eaa070be08f8eac64ee5acb6b85cb931320fe453f07066d9e47eef3d97bf2f",
+            "sha256": "6db583005e23f1eda993c18a5da733e74917524e1a7c582116ed8acc635d1038",
             "locator": "Proposition (Cross-row repair with reused depth-fifteen reservoirs at 257)."
+          },
+          {
+            "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
+            "sha256": "6db583005e23f1eda993c18a5da733e74917524e1a7c582116ed8acc635d1038",
+            "locator": "Proposition (A uniform exclusion bound for signed factorial polynomials)."
+          },
+          {
+            "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
+            "sha256": "6db583005e23f1eda993c18a5da733e74917524e1a7c582116ed8acc635d1038",
+            "locator": "Proposition (Movable factorial buffers with exponentially many compatible carries)."
+          },
+          {
+            "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
+            "sha256": "6db583005e23f1eda993c18a5da733e74917524e1a7c582116ed8acc635d1038",
+            "locator": "Proposition (Joint mask separation in a linear lookback)."
+          },
+          {
+            "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
+            "sha256": "6db583005e23f1eda993c18a5da733e74917524e1a7c582116ed8acc635d1038",
+            "locator": "Proposition (Shared Taylor classes give a narrower exponential buffer)."
+          },
+          {
+            "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
+            "sha256": "6db583005e23f1eda993c18a5da733e74917524e1a7c582116ed8acc635d1038",
+            "locator": "Proposition (Single-anchor Fourier transfer)."
+          },
+          {
+            "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
+            "sha256": "6db583005e23f1eda993c18a5da733e74917524e1a7c582116ed8acc635d1038",
+            "locator": "Proposition (Two successive anchor mergers at prime 257)."
+          },
+          {
+            "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
+            "sha256": "6db583005e23f1eda993c18a5da733e74917524e1a7c582116ed8acc635d1038",
+            "locator": "Proposition (Resilient two-digit covers in translated layers at prime 257)."
           }
         ],
-        "next_action": "Bound overlap of the actual cross-slope hole sets, grouped by the lower label. Control total exceptions across projected target classes and boundary parameters against the buffered carry supply."
+        "next_action": "Bound the projected missing rows of the actual terminal sumset at the movable cut, or prove that those rows cannot contain a translate of the buffer set. A uniform bound on compatible-history phase losses is a possible route. Supply the smaller uniform covers up to the asymptotic threshold."
       },
       {
         "id": "FACT-ERDOS404-VIRTUAL-PHASE-ENERGY-TRANSFER",
@@ -321083,18 +321280,28 @@
           },
           {
             "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
-            "sha256": "a7eaa070be08f8eac64ee5acb6b85cb931320fe453f07066d9e47eef3d97bf2f",
+            "sha256": "6db583005e23f1eda993c18a5da733e74917524e1a7c582116ed8acc635d1038",
             "locator": "Proposition (Distinct carries from a short nonterminal buffer)."
           },
           {
             "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
-            "sha256": "a7eaa070be08f8eac64ee5acb6b85cb931320fe453f07066d9e47eef3d97bf2f",
+            "sha256": "6db583005e23f1eda993c18a5da733e74917524e1a7c582116ed8acc635d1038",
             "locator": "Proposition (Sparse incidence of translated slope holes)."
           },
           {
             "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
-            "sha256": "a7eaa070be08f8eac64ee5acb6b85cb931320fe453f07066d9e47eef3d97bf2f",
+            "sha256": "6db583005e23f1eda993c18a5da733e74917524e1a7c582116ed8acc635d1038",
             "locator": "Proposition (Cross-row repair with reused depth-fifteen reservoirs at 257)."
+          },
+          {
+            "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
+            "sha256": "6db583005e23f1eda993c18a5da733e74917524e1a7c582116ed8acc635d1038",
+            "locator": "Proposition (Shared Taylor classes give a narrower exponential buffer)."
+          },
+          {
+            "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
+            "sha256": "6db583005e23f1eda993c18a5da733e74917524e1a7c582116ed8acc635d1038",
+            "locator": "Proposition (Single-anchor Fourier transfer)."
           }
         ],
         "next_action": "At p=257 prioritize the buffered terminal-hole estimate, which can accept exact exceptions instead of requiring full terminal coverage. The first depth-fifteen calibration verifies global cross-row mixing and complementary slopes on selected projected classes. Uniform terminal contraction remains an alternative route."
@@ -855533,13 +855740,20 @@
         },
         {
           "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
-          "sha256": "a7eaa070be08f8eac64ee5acb6b85cb931320fe453f07066d9e47eef3d97bf2f",
+          "sha256": "6db583005e23f1eda993c18a5da733e74917524e1a7c582116ed8acc635d1038",
           "role": "proof",
           "claims": [
             "FACT-ERDOS404-NONTERMINAL-TARGET-BUFFER",
             "FACT-ERDOS404-SPARSE-SLOPE-HOLE-INCIDENCE",
             "CERT-FACT-ERDOS404-PRIME257-DEPTH15-CROSS-ROW-REUSE",
-            "FACT-ERDOS404-TARGET-TRUNCATED-HEIGHT-OBSTRUCTION"
+            "FACT-ERDOS404-TARGET-TRUNCATED-HEIGHT-OBSTRUCTION",
+            "FACT-ERDOS404-SIGNED-FACTORIAL-ROOT-EXCLUSION",
+            "FACT-ERDOS404-MOVABLE-TARGET-BUFFER",
+            "FACT-ERDOS404-LINEAR-LOOKBACK-JOINT-SEPARATION",
+            "FACT-ERDOS404-SHARED-TAYLOR-TARGET-BUFFER",
+            "FACT-ERDOS404-SINGLE-ANCHOR-FOURIER-TRANSFER",
+            "CERT-FACT-ERDOS404-PRIME257-SUCCESSIVE-ANCHOR-MERGERS",
+            "CERT-FACT-ERDOS404-PRIME257-TRANSLATED-LAYER-RESILIENCE"
           ],
           "dependencies": [],
           "gaps": [
@@ -855549,7 +855763,7 @@
             {
               "locator": "Proposition (Distinct carries from a short nonterminal buffer).",
               "kind": "proposition",
-              "line": 13,
+              "line": 16,
               "title": "Proposition (Distinct carries from a short nonterminal buffer).",
               "nodes": [
                 "FACT-ERDOS404-NONTERMINAL-TARGET-BUFFER"
@@ -855557,9 +855771,79 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Proposition (A uniform exclusion bound for signed factorial polynomials).",
+              "kind": "proposition",
+              "line": 129,
+              "title": "Proposition (A uniform exclusion bound for signed factorial polynomials).",
+              "nodes": [
+                "FACT-ERDOS404-SIGNED-FACTORIAL-ROOT-EXCLUSION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Movable factorial buffers with exponentially many compatible carries).",
+              "kind": "proposition",
+              "line": 156,
+              "title": "Proposition (Movable factorial buffers with exponentially many compatible carries).",
+              "nodes": [
+                "FACT-ERDOS404-MOVABLE-TARGET-BUFFER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Joint mask separation in a linear lookback).",
+              "kind": "proposition",
+              "line": 249,
+              "title": "Proposition (Joint mask separation in a linear lookback).",
+              "nodes": [
+                "FACT-ERDOS404-LINEAR-LOOKBACK-JOINT-SEPARATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Shared Taylor classes give a narrower exponential buffer).",
+              "kind": "proposition",
+              "line": 268,
+              "title": "Proposition (Shared Taylor classes give a narrower exponential buffer).",
+              "nodes": [
+                "FACT-ERDOS404-SHARED-TAYLOR-TARGET-BUFFER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Single-anchor Fourier transfer).",
+              "kind": "proposition",
+              "line": 352,
+              "title": "Proposition (Single-anchor Fourier transfer).",
+              "nodes": [
+                "FACT-ERDOS404-SINGLE-ANCHOR-FOURIER-TRANSFER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Two successive anchor mergers at prime 257).",
+              "kind": "proposition",
+              "line": 414,
+              "title": "Proposition (Two successive anchor mergers at prime 257).",
+              "nodes": [
+                "CERT-FACT-ERDOS404-PRIME257-SUCCESSIVE-ANCHOR-MERGERS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Resilient two-digit covers in translated layers at prime 257).",
+              "kind": "proposition",
+              "line": 447,
+              "title": "Proposition (Resilient two-digit covers in translated layers at prime 257).",
+              "nodes": [
+                "CERT-FACT-ERDOS404-PRIME257-TRANSLATED-LAYER-RESILIENCE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Proposition (Sparse incidence of translated slope holes).",
               "kind": "proposition",
-              "line": 126,
+              "line": 486,
               "title": "Proposition (Sparse incidence of translated slope holes).",
               "nodes": [
                 "FACT-ERDOS404-SPARSE-SLOPE-HOLE-INCIDENCE"
@@ -855569,7 +855853,7 @@
             {
               "locator": "Proposition (Cross-row repair with reused depth-fifteen reservoirs at 257).",
               "kind": "proposition",
-              "line": 164,
+              "line": 524,
               "title": "Proposition (Cross-row repair with reused depth-fifteen reservoirs at 257).",
               "nodes": [
                 "CERT-FACT-ERDOS404-PRIME257-DEPTH15-CROSS-ROW-REUSE"
@@ -855579,7 +855863,7 @@
             {
               "locator": "Proposition (A prescribed-target obstruction for truncated factorial units).",
               "kind": "proposition",
-              "line": 281,
+              "line": 641,
               "title": "Proposition (A prescribed-target obstruction for truncated factorial units).",
               "nodes": [
                 "FACT-ERDOS404-TARGET-TRUNCATED-HEIGHT-OBSTRUCTION"
@@ -855587,7 +855871,20 @@
               "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "A short carry buffer, sparse translated-hole incidence and the actual depth-fifteen cross-row calibration."
+          "explanation": "Short and movable compatible carry buffers, an adaptive anchor transfer, sparse translated-hole incidence and limited depth-fifteen calibration."
+        },
+        {
+          "path": "factorial/verify_erdos404_anchor_mergers.py",
+          "sha256": "388895ce9e1651895a1c8ac5e0480071d70bc99e8f96b56615d6c7812f625ed0",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-PRIME257-SUCCESSIVE-ANCHOR-MERGERS",
+            "CERT-FACT-ERDOS404-PRIME257-TRANSLATED-LAYER-RESILIENCE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact two-stage anchor carries and all translated-layer two-digit template tests."
         },
         {
           "path": "factorial/verify_erdos404_prime257_depth15_samples.py",

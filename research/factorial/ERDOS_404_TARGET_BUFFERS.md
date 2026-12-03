@@ -7,7 +7,10 @@ the tested projected classes by moving between its rows.
 A useful inductive target is a bound on the number of
 remaining holes after these cross-row translations. A
 short independent buffer can absorb an explicit number of
-holes for the actual anchored target.
+holes for the actual anchored target. A movable buffer
+with a shared Taylor class gives more than quadratically
+many projected carries in the lookback width, conditional
+on the stated smaller covers.
 
 ## A reservoir of compatible carries
 
@@ -121,6 +124,363 @@ Bado's carry criterion in §5 specifies the survival of a
 single anchored path. The buffer supplies multiple
 compatible continuations before a designated jump.
 [A p-adic Reduction for Subsums of Factorials](https://www.researchgate.net/publication/408593445_A_p-adic_Reduction_for_Subsums_of_Factorials)
+
+## Movable buffers and an exponential supply
+
+**Proposition (A uniform exclusion bound for signed factorial polynomials).**
+Let \(p=257\), \(K=212\), and
+\[
+ P(X)=\sum_{j=0}^{d} e_j\prod_{i=1}^{j}(X+i),
+ \qquad e_j\in\{-1,0,1\},\quad e_0\in\{-1,1\}.
+\]
+In each residue class of \(X\bmod p\), the congruence
+\(P(X)\equiv0\bmod p^k\) meets at most \(K\) classes
+modulo \(p^{\ell+1}\) whenever \(\ell\ge1\) and \(K\ell<k\).
+The bound is independent of \(d\).
+
+Choose the representative \(-m\) of the residue with
+\(3\le m\le p+2\). The constant \(P(-m)\) is nonzero
+since it is \(e_0\bmod m-1\). Its absolute value is
+less than \(3(m-1)!\le3\cdot258!<257^{213}\).
+The coefficient of \(t^j\) in \(P(-m+pt)\) is divisible
+by \(p^j\). If there are \(K+1\) witnesses \(t_i\) in
+distinct classes modulo \(p^\ell\), divide by the monic
+polynomial \(\prod_i(t-t_i)\) over the integers. The
+remainder has degree at most \(K\). Its constant term
+is \(P(-m)\bmod p^{K+1}\), since the discarded degrees
+have coefficients divisible by \(p^{K+1}\) and monic
+reduction uses integral coefficients. But Lagrange
+interpolation of the remainder at the witnesses gives
+every coefficient valuation at least
+\(k-K(\ell-1)>K\). This contradicts the constant term.
+
+**Proposition (Movable factorial buffers with exponentially many compatible carries).**
+Let \(v_p(N)=r\) and \(2^{20}\le t\le r\). Set
+\[
+ B=p\left\lfloor\frac{t}{200p}\right\rfloor,\qquad
+ p^s=\min\{p^a:p^a>B\},\qquad
+ D=J(B),\qquad
+ \ell=\left\lfloor\frac{t-J(B-1)-1}{212}\right\rfloor .
+\]
+There is a distance \(W\in[2p^s,p^{t/500}]\) on the
+\(p^s\)-grid for which the \(B\) normalized factorial
+weights at \(A=N-W\) give distinct sums for all binary
+masks modulo \(p^t\). If all smaller jumps \(2\le j<s\)
+have complete covering windows of widths \(W_j\)
+that are multiples of \(p\) and satisfy
+\[
+          W_j\le p^j,\qquad
+          \sum_{j=2}^{s-1}W_j/p^j\le 1/100,
+\]
+then this same buffer supplies more than \(2^{t/240}\)
+compatible terminal targets with distinct projections
+modulo \(p^{t-D}\), for each prescribed lower residue
+and incoming carry. At \(C=A+B\), a sufficient terminal
+estimate is that fewer than \(2^{t/240}\) projected
+rows modulo \(p^{t-D}\) contain any hole in the full
+terminal sumset, formed from \(C!,\ldots,(N-1)!\) in units
+of \(C!\).
+
+To prove the injection, take any nonzero signed mask
+difference on the \(B\) sites. After factoring out its
+earliest weight at \(A+j_0\), it has the form
+\(P(A+j_0)\) from the exclusion bound. The factor has
+valuation \(J(j_0)\le J(B-1)\) since \(A\equiv0\bmod p^s\).
+A collision therefore requires the polynomial to vanish
+modulo \(p^{t-J(B-1)}\). For each sign vector there are
+at most \(212\) excluded aligned classes of \(A\) modulo
+\(p^{\ell+1}\). Put \(U=212\cdot 3^B\) and
+\(T=p^{\ell+1-s}\). In any interval of \(L\) successive
+aligned starts at most \(U(\lfloor L/T\rfloor+1)\)
+can be excluded. In particular every \(U+1\) consecutive
+aligned starts contains a good start since \(U<T\).
+The estimates
+\[
+ 3^B<p^{t/1000},\quad
+ \ell\ge t/213-2,\quad p^s\le pB,\quad
+ (U+2)p^s\le p^{t/500}
+\]
+hold in the stated range. For the second use
+\(J(B-1)\le B/256\); for the first use \(3^5<257\).
+For the last use \(212+2<p\) and
+\(2+\log_p(t/200)<t/1000\), also giving \(U<T\)
+with the stated lower bound on \(\ell\).
+Thus the first \(U+1\) aligned distances starting at
+\(2p^s\) suffice. In particular \(A\ge2\) and \(C<N\).
+The same count bounds the density of excluded starts
+in longer ranges of aligned choices.
+
+The buffer ends at a multiple of \(p\) and
+\(J(C)-J(A)=D\). Within \((A,C]\), the count of exact
+size-\(j\) jumps is at most \(\lfloor B/p^j\rfloor\).
+Reserve their windows and use the nine ordinary anchors
+in each untouched layer, as in the short-buffer proof.
+At least
+\[
+ R\ \ge\ \frac{p-9}{p}\,B
+             \left(1-\sum_{j=2}^{s-1}W_j/p^j\right)>t/240
+\]
+sites are free. The strict comparison uses \(B\ge t/220\).
+Choose an arbitrary mask on those sites and complete its
+prescribed low residue with the reserved sites. The
+resulting sums \(S\) are distinct modulo \(p^t\).
+Consequently the terminal targets
+\((C!/(p^D A!))^{-1}(X-S)/p^D\) are distinct modulo
+\(p^{t-D}\). This quotient is available since
+\(F_C=J(N)-J(C)\ge r\). If fewer than \(2^{t/240}\)
+projected rows contain a hole, at least one of the
+compatible targets lies in a wholly covered row.
+This suffices for the actual anchored lift, and
+applies to arbitrary local targets as well.
+
+The larger widths are compatible with strong induction
+on jump size. For example, the common width envelope
+\(\max(pj,p^{j/500})\) at depth \(j\ge2\) is at most
+\(p^j\), and the sum of those envelopes divided by
+\(p^j\) is less than \(1/100\). This follows by adding
+\((2p-1)/(p-1)^2\) and the geometric sum of
+\(p^{-499j/500}\) over \(j\ge2\).
+A separate estimate on terminal holes and a finite
+bridge are still required. In particular the terminal
+exponent is \(F_C=r+J(W-B-1)\), which can be much larger
+than \(r\). Counting projected bad rows avoids charging
+for every missing higher lift in a bad row, but it does
+require some rows to be complete.
+
+**Proposition (Joint mask separation in a linear lookback).**
+In the same range of \(t\), take any 213 distinct aligned
+starts in one period modulo \(p^{\ell+1}\). The map from
+a single \(B\)-site binary mask to the vector of its
+213 evaluations modulo \(p^t\) is injective. In
+particular, among the first 213 aligned distances
+starting at \(2p^s\), at least one buffer has at least
+\(2^{B/213}\) distinct normalized subset sums modulo
+\(p^t\). All these distances are \(O_p(t)\).
+
+Indeed each nonzero signed difference excludes at most
+212 starts in the list. The product of the 213 image
+sizes is therefore at least \(2^B\). The conclusion
+concerns the unconditioned support. Completion of a
+fixed lower residue can use different reserve masks
+at different starts, so joint separation does not
+give the same lower bound in a prescribed fibre
+at linear lookback.
+
+
+**Proposition (Shared Taylor classes give a narrower exponential buffer).**
+Under the same assumptions, take instead
+\(B=p\lfloor8t/p\rfloor\), \(D=J(B)\), and let \(p^s\)
+be the least power strictly above \(B\). Assume the
+smaller covering windows through \(s-1\) satisfy the
+same \(1/100\) reservation bound. Some aligned distance
+\(W\le p^{t/1000}\) then gives more than \(2^{t/62}\)
+compatible terminal targets with distinct projections
+modulo \(p^{t-D}\). This supply exceeds \(W^2\), so at most \(W^2\)
+projected rows containing any omitted terminal lift
+would suffice.
+
+Set \(u=\max(s,\lceil D/32\rceil)\), and use the 213
+distances \((i+2)p^u\) for \(0\le i\le212\).
+Let \(A_0\) be the start at the first distance. All
+starts are \(0\bmod p^s\), so the smaller boundaries,
+reservation widths and ordinary anchor offsets
+can be placed at the same relative sites. The free
+site count is \(R>0.955B\). The distances exceed \(B\)
+and are at most \(214p^u<p^{t/1000}\), since
+\(D\le t/32\) and \(u\le t/1024+1\) in the stated range.
+They give distinct residues at the exclusion precision:
+with \(\ell=\lfloor(t-J(B-1)-1)/212\rfloor\) one has
+\(\ell\ge t/220-2>u\), so their scaled coordinates
+\((A_i+j_0+m)/p\) are distinct modulo \(p^\ell\)
+for every \(j_0,m\) as in the exclusion proof.
+The map evaluating one free mask at all 213 starts
+is therefore injective modulo \(p^t\) jointly.
+
+For a free mask, expand its factorial polynomial at
+\(A_0\). Retain the coefficient of degree \(k\)
+modulo \(p^{D-ku}\) when \(ku<D\). Two masks with
+these coefficients equal have equal lower sums
+modulo \(p^D\) at each of the 213 starts. The number
+of retained coefficient classes is at most \(p^E\)
+with
+\[
+  E=\sum_{k\ge0}(D-ku)_+ \le 16.5D .
+\]
+Choose a common class of at least \(2^R/p^E\) masks.
+Their 213 evaluations have joint image size at least
+that large, so at one start the image modulo \(p^t\)
+has size at least \(2^{(R-E\log_2 p)/213}>2^{t/62}\).
+For the strict comparison, use
+\(D\le B/256\), \(B\ge7.99t\) and
+\(\log_2 p<8.01\), giving \(E\log_2 p<0.517B\).
+Also \(2\log_2 W<2(8.01)(t/1024+2)<t/62\).
+Within this class all lower sums agree at the selected
+start. The reserved sites can therefore use one
+common lower correction for all these masks, whatever
+the incoming target. The compatible terminal projections
+are distinct by division by \(p^D\) as before.
+
+The width and projected carry differences can be fixed
+for all boundaries divisible by \(p^r\). At each
+candidate width the normalized buffer polynomials agree
+modulo \(p^t\) at all such boundaries. The Taylor
+coefficients retained for the shared class also agree
+at their required precisions. The unit \(C!/(p^D A!)\)
+is fixed modulo \(p^{t-D}\) because its numerator after
+normalizing by \(A!\) is a polynomial in \(N\) fixed
+modulo \(p^t\). Changes in the common lower correction
+or incoming target therefore only translate one fixed
+projected carry set. It suffices that the projected
+terminal holes contain no translate of this set, even
+if the hole count exceeds the size of the set.
+
+There is a limitation to a shared-mask construction
+with much smaller spacing. At 213 aligned cuts spaced
+by \(p^u\), suppose two masks agree modulo \(p^D\)
+at every cut and first differ at \(j_0\). The scaled
+coordinates already differ modulo \(p^u\), so the
+polynomial exclusion bound gives \(D-J(j_0)\le212u\).
+Since \(D-J(j_0)\ge\lfloor(B-j_0)/p\rfloor\), any common
+lower class fixes the prefix outside the last
+\(p(212u+1)\) sites. Thus these common classes have
+only polynomial size when the spacing is polynomial
+in \(t\). This limitation allows large conditional
+classes at a single cut or with adaptive anchor masks.
+
+
+## Fourier contraction through adaptive anchors
+
+**Proposition (Single-anchor Fourier transfer).**
+Use a fixed final group \(\mathbb Z/M\mathbb Z\).
+At a stage with \(s\) coarse digits remaining, let \(\mu\)
+be a carry law modulo \(p^sM\). For \(t\bmod M\), define
+\[
+ c_{\mu,t}(x)=\sum_{y\bmod M}\mu(x+p^s y)\,e^{2\pi i ty/M},
+ \qquad
+ F_t(\mu)=\sum_{0\le x<p^s}|c_{\mu,t}(x)|.
+\]
+Independent addition satisfies \(F_t(\mu*\nu)\le
+F_t(\mu)F_t(\nu)\). If a disjoint anchor reservoir
+can fill the next \(g\le s\) digits, choosing one
+anchor witness as a function of the current coarse
+label and dividing out those digits cannot increase
+\(F_t\), with the final group \(M\) kept fixed.
+
+For independent addition, a pair of coarse labels
+\(x,w\) contributes at coarse label \(x+w\bmod p^s\)
+through \(c_{\mu,t}(x)c_{\nu,t}(w)\) multiplied by
+the phase of the coarse carry. Sum absolute values
+and apply the triangle inequality. For an anchor
+step, let \(d\bmod p^g\) be the next target digits.
+For a fixed coarse label \(x\), choose an available
+anchor sum \(a(x)\) with \(x+a(x)\equiv d\bmod p^g\).
+For a carry \(x+p^s y\), the map is
+\[
+  x+p^s y\longmapsto
+  (x+a(x)-d)/p^g+p^{s-g}y .
+\]
+Thus all mass at \(x\) moves to one new coarse label
+with its high coordinate translated by a common
+amount. The loss of \(F_t\) is exactly the sum,
+over new labels \(x'\), of
+\[
+   \sum_{x\mapsto x'}|c_{\mu,t}(x)|
+   -\left|\sum_{x\mapsto x'} c_{\mu,t}(x)
+             e^{2\pi i t\gamma(x)/M}\right|,
+\]
+where \(\gamma(x)\) is the high-coordinate translation.
+This can be strictly positive when paths with
+different phases land at the same new label.
+
+Starting from a fixed carry, these estimates bound
+the final Fourier magnitude by the product of the
+mixer factors and any bounds for the anchor losses.
+At \(s=0\) the norm is the magnitude of the ordinary
+high Fourier coefficient. Thus a bound below one
+on the sum of nonprincipal magnitudes ensures every
+high target is attained. The mixer estimates may
+also use
+\[
+ F_t(\mu)^2\ \le\
+ \sum_{a\bmod p^s}|\widehat\mu(t+Ma)|^2
+\]
+by Cauchy–Schwarz and Parseval applied to the coarse
+labels; the alias sum equals \(p^s\sum_x|c_{\mu,t}(x)|^2\).
+A single chosen anchor witness per coarse label
+suffices. A mixer whose masks have distinct coarse
+labels has \(F_t=1\) for every \(t\), and its strict
+contraction can only come from a later merger or
+from adding other independent laws.
+
+**Proposition (Two successive anchor mergers at prime 257).**
+At \(N=p^2\), normalize the \(2p\)-term window by
+\((N-2p)!\) and work modulo \(p^3\). Use independent
+fair bits on offsets 37 and 257, respectively.
+The disjoint anchor pools \([0,36]\) and \([385,421]\)
+cover the two coarse digits in their respective
+normalizations. At coarse target zero, the anchor
+choices can make the contribution of the first
+bit \(128p^2\bmod p^3\) and that of the second bit
+\(128p\bmod p^2\) after dividing by \(p\). Hence the
+final high law is uniform on the four outcomes
+\(0,128,128,256\bmod p\) with repetitions retained.
+Its Fourier magnitude at \(t=1\) is
+\(\sin^2(\pi/514)<1/25600\).
+
+Both bits have distinct coarse labels at the stage
+where they are added, so their mixer-only bounds
+are one. For each bit take the empty anchor mask
+when it is off and the mask in the
+[exact replay](verify_erdos404_anchor_mergers.py)
+when it is on. The first pair of paths agrees on
+the remaining coarse label after eliminating the
+first digit, since \(128p^2/p\) is divisible by \(p\).
+Both contractions are therefore strict at every
+nonprincipal frequency. The replay verifies the
+two digit covers, mixer valuations and carry
+outcomes using integer arithmetic. Run
+`python3 research/factorial/verify_erdos404_anchor_mergers.py`
+from the repository root with CPython 3.12.3.
+This is a fixed-boundary test at two coarse digits.
+For growing depths a useful bound must control the
+merger losses at the remaining high conductors.
+
+
+**Proposition (Resilient two-digit covers in translated layers at prime 257).**
+In every \(p\)-term layer starting at any multiple
+\(n\) of \(p=257\), there are eleven fixed, disjoint
+21-site templates each covering modulo \(p^2\) in
+units of \(n!\). They avoid the nine ordinary anchor
+offsets \(4,9,43,115,143,165,199,211,234\).
+In particular, after excluding any ten sites,
+one template remains available.
+
+List the 248 nonanchor offsets in increasing order.
+For \(i=0,\ldots,10\), use entries with zero-based
+indices \(i+11k\) for \(0\le k<21\). The exact replay
+checks all 2,827 template and boundary pairs. Its
+weights satisfy \(w_0=1\),
+\(w_j=(pb+j)w_{j-1}\bmod p^2\), for \(b=n/p\bmod p\).
+A cyclic bitmap implements inclusion or omission of
+each site and checks all \(p^2\) output residues.
+This is the second check in the
+[anchor replay](verify_erdos404_anchor_mergers.py).
+
+Inside a carry buffer, depth-two boundaries can
+therefore reserve a 21-site template in the last
+layer instead of all \(p\) sites. In the free-site
+count this costs at most 12 additional sites over
+the ordinary nine-anchor allocation in that layer.
+If \(n_j\) is the number of depth-\(j\) boundaries,
+the bound becomes
+\[
+ R\ \ge\ (p-9)\left(\frac Bp-\sum_{j\ge3} n_j\frac{W_j}{p}\right)
+                 -12n_2 .
+\]
+This covers two missing digits at a depth-two
+boundary. It supplies no growing-depth terminal
+coverage.
+
 
 ## Counting complementary holes as the boundary varies
 
@@ -324,3 +684,26 @@ so no subset of the positive surrogate weights is
 \(-1\bmod p^F\). This is an obstruction for those
 truncated inputs even at the anchored target. It concerns
 the surrogates and does not give a failed actual lift.
+
+The same obstruction applies to the projected-hole
+test for the movable Taylor buffer. Take \(t=r-1\)
+and assume the smaller covers required by that
+buffer. Its aligned distances satisfy
+\(W\ge 2p^u\) with \(u\ge J(B)/32\), so
+\(T-J(A)=J(W-1)\ge r\) for the stated large
+range. Thus \(J(A)+t\le T-1\). Every normalized
+buffer weight agrees with its surrogate modulo
+\(p^t\) in units of \(A!\). Truncating the genuine
+anchored witness to sites before \(A\) supplies a
+valid incoming anchored prefix through precision
+\(J(A)\) for the surrogates as well. Choose the
+Taylor buffer's common lower correction for this
+surrogate prefix. The distinct carry projections are
+then a translate of the same projected set as for
+the genuine buffer. Every such carry must be a hole
+in the surrogate terminal sumset at full precision,
+since the surrogates exclude the anchored target.
+Their projected holes therefore contain that
+translate and number more than \(W^2\). The exact
+terminal digits must enter any proof of the new
+projected estimate.
