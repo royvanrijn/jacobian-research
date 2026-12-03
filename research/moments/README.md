@@ -1285,6 +1285,10 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | The full profile-sensitive interval comparison extends the adjoining three-cell cover | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_INTERVAL.md) |
 | The unrestricted direct three-cell comparison reaches 383/500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_INTERVAL.md) |
 | Balanced low-influence three-candidate plurality attains the limiting optimum through 383/500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_INTERVAL.md) |
+| The full profile-sensitive interval comparison extends the adjoining three-cell cover | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_INTERVAL.md) |
+| The unrestricted direct three-cell comparison reaches 3069/4000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_INTERVAL.md) |
+| Balanced low-influence three-candidate plurality attains the limiting optimum through 3069/4000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_INTERVAL.md) |
+| A uniform curvature bound joins nearby relative aligned-arc certificates | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_COMPARISON.md) |
 | Exact normal projection gives a larger local energy basin | Internal result | proved | [Source](../plurality-stability/LOCAL_GAUSSIAN_SCORE_WINNER_RIGIDITY.md) |
 | Exact Mehler norms reduce the relative compact-core cutoff | Internal result | proved | [Source](../plurality-stability/LOCAL_GAUSSIAN_SCORE_WINNER_RIGIDITY.md) |
 | Gaussian-weighted blended centers give a stronger explicit near-one localization bound | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_SHARP_WEIGHTED_BLEND_PACKING.md) |

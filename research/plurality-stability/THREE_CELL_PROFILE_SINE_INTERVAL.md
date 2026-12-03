@@ -91,3 +91,23 @@ The first two supports use unconditional low-raw cutoffs \(31/200\) and \(51/100
 ~~~sh
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_profile_sine_interval.py --receipt research/plurality-stability/three_cell_profile_sine_interval_to766_verification.json.xz
 ~~~
+
+## The adjoining intervals through 3069/4000
+
+Five closed comparison slabs cover \([383/500,3069/4000]\).
+
+| Interval | Support stages | Gain updates | Final norm plus tail |
+|---|---:|---:|---:|
+| \([383/500,613/800]\) | 7, 18, 28 | 36 | 1.992278017 |
+| \([613/800,1533/2000]\) | 7, 18, 28 | 37 | 1.961742771 |
+| \([1533/2000,3067/4000]\) | 7, 18, 28 | 37 | 1.998911984 |
+| \([3067/4000,767/1000]\) | 7, 16, 26 | 37 | 1.944672833 |
+| \([767/1000,3069/4000]\) | 7, 16, 26 | 37 | 1.974094050 |
+
+The sine gains are \(9/5,12/5,53/20\) in each slab. The late supports have respectively 314, 282, 317, 331 and 343 priced boxes and 53, 47, 51, 51 and 51 analytic boxes. Respectively 25, 13, 16, 20 and 27 late boxes use the finer radial and simplex quadratures. The exact cover test verifies every root, including the absence of unresolved boxes. The combined lower interval extends unrestricted simplex optimality and uniqueness to every \(0<\rho\le3069/4000=0.76725\).
+
+[Exact adjoining interval receipt](three_cell_profile_sine_interval_to76725_verification.json.xz)
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_profile_sine_interval.py --receipt research/plurality-stability/three_cell_profile_sine_interval_to76725_verification.json.xz --workers 5
+~~~

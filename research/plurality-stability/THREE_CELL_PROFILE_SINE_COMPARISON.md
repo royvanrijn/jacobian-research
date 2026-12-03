@@ -178,7 +178,133 @@ low-influence voting bound throughout
 \[
                 [76999999/10^8,\ 77/100].
 \]
-The interval is separate from the direct comparison
-ending at \(1531/2000\).
+The proof of this interval uses only the relative comparison at \(77/100\).
 [Directed rate-transfer constants](check_three_cell_profile_sine_rate_transfer.py)
 · [Lower direct comparison](THREE_CELL_ADDITIVE_POSITIVE_EXTRACTION.md#correlation-extension-with-the-polynomial-floor)
+
+
+## Interpolation between two relative anchors
+
+Write \(X_r\) for the aligned-arc gain at rate \(r\) for the same
+physical width profile \(p\). For any endpoint \(s\) let
+\(B_s(p)=\int W_{0,s}(\sqrt{t/(1-s^2)})|p(t)-p_*|^2\,d\nu(t)\),
+where \(W_{0,s}\) is the initial flat row at \(s\) used by the
+profile comparison. Suppose
+\[
+ 383/500\le r_-\le r_+\le77/100,\qquad
+ r_+-r_-\le1/2800,\qquad
+ X_{r_\pm}\le-10^{-5}B_{r_\pm}(p)
+\]
+for every balanced profile with nonconstant widths. Then the
+unique regular simplex comparison holds throughout \([r_-,r_+]\).
+The relative inequality is the one proved by the profile replay
+when every modal update uses adverse threshold \(2-\tau-10^{-5}\)
+and the final centered norm plus its tail is below \(2-10^{-5}\).
+
+Put \(u=r/\sqrt{1-r^2}\), \(a=u|x|\), and let
+\(Y=a e_1+Z\) with \(Z\) standard planar Gaussian.
+The derivative in \(a\) of the Gaussian mass of an angular
+interval \([\alpha,\beta]\) is \(F_a(\beta)-F_a(\alpha)\), where
+\[
+ F_a(\theta)=\sin\theta\,\phi(a\sin\theta)\Phi(a\cos\theta).
+\]
+Indeed boundary flux across each ray uses the normal component
+\(\sin\theta\) of the translation and the half-line tangential
+integral of the Gaussian density. This applies also to angular
+intervals that cross \(\pi\). For \(\theta_0=\pi/3\), move an arc
+endpoint through angular distance \(v\) from \(\theta_0\).
+The positive score gap for an inward move to \(\theta_0-v\)
+is the angular mass on \([0,v]\) minus that on
+\([2\theta_0-v,2\theta_0]\). For an outward move to \(\theta_0+v\)
+it is the mass on \([0,v]\) minus that on
+\([2\theta_0,2\theta_0+v]\).
+Thus the second \(a\)-derivative is \(\partial_a F_a(v)\) plus
+a difference of \(\partial_a F_a\) over an angular interval
+of length \(v\) contained in \([\theta_0,4\theta_0]\).
+
+To bound that difference put \(H(t)=e^{t^2/2}\Phi(t)\).
+The integral formula \(H(t)=\phi(0)\int_0^\infty e^{-z^2/2+tz}dz\)
+shows that \(H,H'\) are increasing,
+and \(H'=t H+\phi(0)\). With \(c=\cos\theta,\ b=\sin\theta\),
+\[
+ \begin{split}
+ \partial_a F_a(\theta)&=\phi(0)e^{-a^2/2}
+                  [-a b^3 H(ac)+\phi(0)bc],\\
+ \partial_\theta\partial_a F_a(\theta)
+   &=\phi(0)e^{-a^2/2}
+         [-3a b^2 c H(ac)+a^2b^4 H'(ac)+\phi(0)(c^2-b^2)] .
+ \end{split}
+\]
+On \(0\le v\le2\theta_0\), the first derivative
+\(\partial_a F_a(v)\) is at most \(\phi(0)^2e^{-a^2/2}v\).
+On the comparison interval for the second derivative, \(c\le1/2\),
+\(|3b^2c|\le2/\sqrt3\), and \(H(ac)\le e^{a^2/8}\),
+\(H'(ac)\le(a/2)e^{a^2/8}+\phi(0)\).
+The second \(a\)-derivative of each positive gap, divided by \(v\),
+therefore has upper bound
+\[
+ C(a)=\phi(0)(2a/\sqrt3+a^3/2)e^{-3a^2/8}
+                       +\phi(0)^2(a^2+2)e^{-a^2/2}.
+\]
+Integrate the gap over \(0\le v\le\pi|p_i(t)-1/3|\) with angular
+density \(1/\pi\). Since \(a=u|x|\) and \(|x|^2=2t\),
+this gives \(2\partial_u^2 L_r\le
+\pi\int |x|^2 C(u|x|)|p(t)-p_*|^2\,d\nu(t)\).
+
+Differentiation under the radial integral is valid. First and second
+derivatives of the translated Gaussian angular masses in \(a\)
+have uniform bounds from the corresponding Gaussian Hermite
+\(L^1\) norms. Differentiation in \(u\) therefore costs at most a
+polynomial in \(|x|\), which is integrable.
+
+For the quadratic interaction use its termwise twice differentiable Hermite series in
+\(r(u)=u/\sqrt{1+u^2}\). The second derivative of \(r(u)^m\)
+is
+\[
+ m u^{m-2}(1+u^2)^{-m/2-2}(m-1-3u^2).
+\]
+All degrees \(m\ge6\) therefore contribute nonnegative curvature.
+For each of the first five degrees let \(K_m(x,x)\) be the diagonal
+of the orthogonal Hermite projection. The angular absolute transfer
+of each label at radius \(|x|\) has integral \(|p_i(t)-1/3|\).
+Using the evaluation norm \(\sqrt{K_m(x,x)}\), then weighted
+Cauchy–Schwarz in radius, gives for every \(s\) in the endpoint range
+\[
+       W_m(e)\le B_s(p)\int
+                 \frac{K_m(x,x)}{W_{0,s}(\sqrt{t/(1-s^2)})}\,d\nu(t).
+\]
+The diagonal only depends on the radius and its finite Hermite
+polynomial is evaluated on \((|x|,0)\).
+
+The directed check encloses the score-curvature ratio pointwise
+by dividing \(\pi|x|^2 C(u|x|)\) by the initial row. It bounds the
+five Hermite integrals using the same positive row coefficients
+on each panel. Use the first row coefficient near zero and the
+flat exterior row past \(y=10\) in both checks.
+These bounds hold uniformly in the curvature rate \(r\) and in
+the rate \(s\) defining the row. They give
+\(\partial_u^2 X_r\ge-41.22\,B_s(p)\).
+Taking \(s\) separately at the two endpoints gives this bound with
+\(B_*=\min(B_{r_-}(p),B_{r_+}(p))\).
+The ordinary chord bound for a function with second derivative at least
+\(-41.22\,B_*\) adds at most \(41.22 B_*(u_+-u_-)^2/8\) to the
+linear interpolation of its endpoint values. This error is strictly
+less than \(10^{-5}B_*\) for the stated width in \(r\).
+Nonconstant width profiles thus give strict deficit on the complete
+joined interval. The constant-width angular equality case and
+dimension reduction give the uniqueness assertion.
+
+A relative certificate on a short slab also supplies usable endpoint
+reserves. For a slab starting at \(l\) the positive initial row
+coefficients use powers of \(l\) up to degree 96. At a rate \(s\) in
+the slab, the row is at least \((l/s)^{96}W_{0,s}\) throughout the
+core, and the same lower comparison holds in the common flat exterior.
+Indeed the Gaussian factor and the scaled radial variable at the
+actual rate \(s\) are the same in both rows. If the slab width is at
+most \(1/4000\) and \(s\ge383/500\), the loss factor is greater than
+\(24/25\). Consequently two such slab-derived endpoint reserves,
+or one such reserve and the singleton reserve at \(77/100\), suffice
+for the interpolation when \(r_+-r_-\le1/3000\). Its error bound is
+less than \((24/25)10^{-5} B_*\).
+
+[Directed two-anchor curvature check](check_three_cell_two_anchor_curvature.py)
