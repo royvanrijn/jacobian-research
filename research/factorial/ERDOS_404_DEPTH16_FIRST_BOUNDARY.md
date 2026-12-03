@@ -242,8 +242,8 @@ formula. The core embedding unit is fixed modulo
 the two boundaries agrees modulo \(p^{18}\) and has
 valuation three. The anchors, projected palettes and
 high corrections then work at every boundary in the
-two stated classes. Coverage at the other parameter
-classes remains open.
+two stated classes. The interpolation replay below
+adds two further classes.
 
 ### Anchorage after the second depth-sixteen boundary
 
@@ -426,3 +426,96 @@ done
 | Evaluated shifts | 0 | b70a22bfccd9150c67b52127b312ff2cd12d2242dfab600739fce2ed474354b4 |
 | Evaluated shifts | 3 | 8be933130ba4a0d2726d74a7a16b3de8d64c4af54788e76176d074fbf13fed98 |
 | Completed high bitmap | 0 and 3 | 9c80c46ded6d51a2ff51a6ad29697eb64c180bde664147d58dc6aa7518031c73 |
+
+## An adaptive switch at the two-digit cutoff
+
+**Theorem (A uniform adaptive depth-sixteen switch at 257).**
+At every positive \(N=p^{16}u\), two auxiliary choices
+agree modulo \(p^{19}\) and differ by exactly \(p^{19}\)
+times a unit in the \(1542\)-site normalization.
+Both preserve the anchor guard \(p^{13}\). The switch
+can be selected using \(u\bmod p^4\).
+
+Use the earliest nonanchor sites and the terminal
+pre-cancellation sites at offsets \(169,\ldots,256\)
+of the last layer. All masks avoid the other anchors,
+the outer palettes and the early and middle core
+sites. They may use the same sites as the 387 mixed
+auxiliary masks and are alternative choices for that
+reservoir.
+
+Relax the root join of the mixed-auxiliary search by
+matching the centered constant modulo \(p^{10}\)
+without matching the slope. Reconstruct the binary
+mask through the disjoint leaf ranges. Its constant
+is divisible by \(p^{10}\). Use the same terminal
+pre-cancellation menu to raise that guard to \(p^{13}\).
+The terminal addend's boundary term vanishes through
+full precision, so the resulting normalized values
+above the guard have the form
+\[
+                        A+p^3u B\pmod{p^7}.
+\]
+This precision suffices for detecting a difference
+of valuation exactly \(19\) in the original units.
+
+Group the choices by \(A\bmod p^3\) and compare pairs
+whose slope difference \(\Delta B\) is a unit. Put
+\(c=\Delta A/p^3\) using integer representatives.
+There is a unique \(u_0\bmod p^3\) with
+\(c+u_0\Delta B\equiv0\bmod p^3\).
+At \(u=u_0+p^3t\) the pair agrees through \(p^{19}\).
+After dividing the signed difference by \(p^{19}\),
+its digit modulo \(p\) is
+\[
+                   (c+u_0\Delta B)/p^3+t\Delta B .
+\]
+This vanishes at one forbidden \(t\bmod p\). Two
+pairs assigned to the same \(u_0\) with different
+forbidden digits guarantee a usable pair for every
+lift of \(u_0\).
+
+The [adaptive replay](verify_erdos404_prime257_depth16_adaptive_switch.cpp)
+uses the first 118,000,000 constant-root joins in the
+first two trace tiles. It checks the traced centered
+keys against reconstructed physical sums and verifies
+every terminal cancellation entry. It finds two
+different forbidden digits for **all 16,974,593**
+residues \(u_0\), including zero, among 410,158,549
+matched pairs, of which 408,561,928 have a unit slope
+difference. The [compact physical
+example](erdos404_prime257_depth16_switch_u0.txt) at
+\(u_0=0\) passes the separate [literal mask audit](verify_erdos404_prime257_depth16_switch_masks.py).
+
+This certifies one uniform two-choice component at
+the desired cutoff. A high support whose omitted
+shifts are repaired by these two options would still
+have to be built on compatible sites. In particular
+the switch and the older mixed auxiliary catalogue
+cannot be added as independent reservoirs.
+
+### Replay of the adaptive switch
+
+Generate the terminal cancellation menu as before.
+Reuse the traces of the mixed auxiliary search or
+regenerate them with about 28 GiB of scratch space.
+The verifier uses about 21 GiB of resident memory,
+including the mapped traces.
+
+~~~sh
+mkdir -p "$work/mixed-trace"
+g++ -std=c++20 -O3 -march=native -Wall -Wextra -fopenmp \
+  "$src/generate_erdos404_prime257_depth16_mixed_auxiliary.cpp" -o "$work/gen-mixed"
+"$work/gen-mixed" "$work/mixed-trace" > "$work/mixed-masks.txt"
+g++ -std=c++20 -O3 -march=native -Wall -Wextra \
+  "$src/verify_erdos404_prime257_depth16_adaptive_switch.cpp" -o "$work/adaptive-switch"
+"$work/adaptive-switch" "$work/mixed-trace" "$work/pre-cancel.bin"
+python3 "$src/verify_erdos404_prime257_depth16_switch_masks.py"
+~~~
+
+The input digest is
+fb85de85d3ea67bcda5351a32a93dd5d30755efab08efc59c19582809a5cbc04.
+It hashes the raw input files concatenated in this
+order: first traces 0 through 7, second traces 0
+through 3, top traces 0, 1, 64, 65, and the terminal
+cancellation catalogue.
