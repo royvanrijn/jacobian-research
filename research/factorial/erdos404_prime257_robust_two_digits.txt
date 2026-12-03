@@ -17,3 +17,12 @@ inconclusive starts 0
 
 The 125-site output also reproduced in a serial build without -fopenmp.
 A separate 124-site run was inconclusive and gives no conclusion about coverage at that size.
+
+Two disjoint parity covers at depth three
+
+  /tmp/verify_erdos404_prime257_robust_two_digits --depth3-parities 38
+
+prime 257, modulus 16974593, parity 0, deletions 38, Fourier sum bound 50987452886866/70368744177664 (0.7245752853)
+prime 257, modulus 16974593, parity 1, deletions 38, Fourier sum bound 66809059289172/70368744177664 (0.9494138352)
+
+The same bounds at 39 deletions exceed one, so this test is inconclusive at 39.

@@ -65,6 +65,39 @@ def doubled_differences(values, middle):
     return len(projected), len({value % middle for value in projected}), len(first), doubled
 
 
+def cyclic_square(counts):
+    """Use packed exact integer multiplication to square a cyclic count law."""
+    modulus = len(counts)
+    total = sum(counts) ** 2
+    width = max(1, (total.bit_length() + 7) // 8)
+    packed = int.from_bytes(b"".join(n.to_bytes(width, "little") for n in counts), "little")
+    # Each coefficient is at most total, strictly below the packing base.
+    raw = (packed * packed).to_bytes((2 * modulus - 1) * width, "little")
+    result = [0] * modulus
+    for j in range(2 * modulus - 1):
+        result[j % modulus] += int.from_bytes(raw[j * width:(j + 1) * width], "little")
+    if sum(result) != total:
+        raise ValueError("incorrect mass after cyclic squaring")
+    return result
+
+
+def pairwise_fibre_cap(holes):
+    differences = {(a - b) % MIDDLE for a in holes for b in holes}
+    spectrum_input = [int(x not in differences) for x in range(MIDDLE)]
+    degree = sum(spectrum_input)
+    convolution = spectrum_input
+    for _ in range(5):
+        convolution = cyclic_square(convolution)
+    # Nonprincipal spectral moment of order 64, by Parseval.
+    mass = MIDDLE * sum(n * n for n in convolution) - degree**64
+    if degree != 35_288 or not 949**64 < mass <= 950**64:
+        raise ValueError("unexpected exact spectrum bound for pairwise defect test")
+    cap = MIDDLE * 950 // (degree + 950)
+    if cap != 1731:
+        raise ValueError("unexpected pairwise fine-fibre cap")
+    return degree, cap
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("early_tile_zero", type=Path)
@@ -93,6 +126,8 @@ def main():
     if 36_583 not in previous_holes & {(hole + shift) % MIDDLE for hole in previous_holes}:
         raise ValueError("the shorter-prefix negative control did not reproduce")
     print(f"Two 158,538-record prefixes leave 204 holes, all repaired by shift {shift}")
+    degree, cap = pairwise_fibre_cap(finer_holes)
+    print(f"For these 204 holes the {degree:,} forbidden differences give pairwise fibre cap {cap:,}.")
 
     expected = [(386, 183, 257, 257, True), (387, 386, 59191, 43277, True),
                 (387, 387, 148731, 648, False), (387, 387, 149379, 4, False),

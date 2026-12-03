@@ -1561,6 +1561,40 @@ larger deletion budgets in ordinary layers can be charged to
 separate compatible allocations, according to the number of copies
 required. The statement covers only two digits.
 
+**Proposition (Two parity alphabets survive 38 deletions at depth three).**
+At \(p=257\) and any positive \(p^3\)-divisible endpoint,
+split the last \(p\) sites into the even and odd offsets
+from the start of the layer. After up to 38 arbitrary
+deletions in either pool, each pool independently covers
+every residue modulo \(p^3\) in starting-factorial units.
+The same holds if a total of 38 deleted sites is allocated
+arbitrarily between the pools.
+
+Use the fixed specialization \(\prod_{i=1}^{j}(i-p)\)
+modulo \(p^3\) for the offset-\(j\) weight. At each character,
+retain the 91 or 90 smallest centered distances in the
+relevant parity, according to its original size. The
+lower polynomial penalty from the two-digit Fourier proof
+is monotone in distance, so this gives an upper bound on
+the amplitude for every permitted retained set.
+
+With \(x\) denoting a centered distance divided by \(p^3\)
+and \(S_i=\sum x^i\), that penalty sums to
+\(4.93 S_2+8 S_4+21 S_6\). The replay uses the exact
+second and fourth powers and \(S_6\ge S_4^2/S_2\) by
+Cauchy–Schwarz. With \(A=2^{20}\), put
+\(s_i=\lfloor A S_i\rfloor\) for \(i=2,4\).
+In units of \(1/A\) the sixth term can use
+\(\lfloor s_4^2/(s_2+1)\rfloor\) as a lower bound for
+\(A S_6\). The same rounded rational exponential table
+as in the two-digit replay bounds the total nonprincipal
+amplitude. Its largest bound is
+\(66809059289172/70368744177664<1\). Fourier inversion
+therefore gives both full three-digit alphabets, with
+independent physical pools after the deletions.
+The [integer replay](verify_erdos404_prime257_robust_two_digits.cpp)
+uses the `--depth3-parities 38` mode.
+
 ### Inherited deletions with one earlier terminal cover
 
 **Proposition (Pairwise terminal witnesses with bounded inherited deletions).**
@@ -1936,6 +1970,32 @@ intersection contains \(36\,583\). The repair uses
 the same disjoint physical reservoirs and is at the
 same truncated precision \(p^{17}\) as before.
 
+**Proposition (Pairwise spectral calibration for the 204-hole palette).**
+For the preceding actual \(u=2\) truncated palette the
+set \(V\) of forbidden fine differences has 35,288
+elements. The [exact replay](verify_erdos404_sparse_defect_calibration.py)
+bounds every nonprincipal Fourier coefficient of its
+indicator in absolute value by 950. Consequently the
+pairwise fine-fibre cap is
+\(\lfloor66049\cdot950/(35288+950)\rfloor=1731\).
+In particular the weighted ratio threshold with
+pairwise witnesses is \(66049/1731-1\).
+
+For the spectral bound, let \(c=1_V^{*32}\) on the
+fine cyclic group. Parseval gives the nonprincipal
+moment of order 64 as
+\[
+                66049\sum_z c(z)^2-|V|^{64}.
+\]
+The verifier squares cyclic counts by packed integer
+multiplication. Its packing base exceeds the sum of
+the product coefficients, so no carry can corrupt the
+extraction. The exact moment is between \(949^{64}\)
+and \(950^{64}\), with the upper bound giving the
+claimed cap by the pairwise spectral argument below.
+This tests the actual palette holes in the retained
+boundary class.
+
 The full-precision adaptive switch illustrates the
 difference between the two tests. The equal-weight
 law on its two masks has squared Fourier amplitude
@@ -2019,6 +2079,53 @@ masks can be excluded simultaneously. A sufficient
 Fourier upper bound for the actual carry law is
 \(1/(M-1)\) on the sum on the left. The estimate on the
 actual factorial mask laws is still needed.
+
+### Pairwise witnesses for larger omitted sets
+
+**Proposition (Pairwise witnesses and difference bounds for palette holes).**
+In the fine-fibre collision test let \(T=H\setminus S\) be
+the omitted shifts of the palette, and assume each auxiliary
+mask is disjoint from the palette. It is enough to require
+a common coarse witness for every collection of one or two
+auxiliary masks if
+every subset \(J\subset H\) with \(J-J\subset T-T\) has at
+most \(K\) points. If all carries are missing, the weighted
+fine sum is then at least \(M/K-1\) times the weighted coarse
+sum.
+
+Indeed take two possible values \(z_i=x_i-a_i\) of
+\(\eta*\widetilde\nu\) above the same coarse label. Their
+common witness \(w\) gives \(z_i-w\in T\), since a palette
+choice would otherwise represent \(x_i\). Thus the
+differences within every fibre lie in \(T-T\). Its cardinality
+is at most \(K\), and Cauchy–Schwarz in each fibre followed
+by Parseval gives the claim. This also applies to complex
+weights on the legal mask support.
+
+If \(T\) lies in a cyclic interval of \(t\) consecutive
+fine values, with \(2t-1<M\), one may take \(K=t\). To see
+this, translate a point of \(J\) to zero. All its other
+points have representatives in \([-(t-1),t-1]\).
+Whenever \(-u\) is present, \(1\le u\le t-1\), the
+positive representative \(t-u\) is forbidden, since
+their difference \(t\) is outside the allowed interval
+of differences modulo \(M\). These exclusions are distinct.
+If the image of the omitted set lies in such an interval
+in a quotient of \(H\), the quotient cap is multiplied by
+the size of the kernel.
+
+More generally, put \(V=H\setminus(T-T)\) and suppose
+it is nonempty. If \(|\sum_{v\in V}\chi(v)|\le L\) for
+all nonprincipal characters \(\chi\) of \(H\), one may take
+\[
+                         K=\left\lfloor \frac{ML}{|V|+L}\right\rfloor .
+\]
+The indicator of \(J\) has zero quadratic form against
+the adjacency operator with shifts in \(V\). On constants
+the operator acts by \(|V|\), and on the orthogonal
+complement its eigenvalues are at least \(-L\).
+Decomposing the indicator into these two parts gives
+\(0\ge |V||J|^2/M-L(|J|-|J|^2/M)\), which proves the bound.
 
 ### The size of an edge set needed for a cycle argument
 
@@ -3481,3 +3588,31 @@ The auxiliary masks can reuse sites from the earlier
 cover when their pairwise deletion charge fits.
 The complete coset and the compatible palette still
 have to be supplied at growing depth.
+
+**Corollary (Local cycle completion with incomplete witness availability).**
+In the cycle criterion, allow common witnesses only on
+a set \(U\) of coarse labels, available at every label in
+that set for any specified pair. Assume \(0\le k_1,k_2\le v_p(q)\).
+Suppose \(U\) misses at most
+\(B_1\) members of \(u_0+p^{k_1}\mathbb Z/q\mathbb Z\)
+and the auxiliary projection misses at most \(B_2\) members
+of \(s_0+p^{k_2}\mathbb Z/q\mathbb Z\). Keep the palette
+and pairwise disjointness conditions. Put \(k_-=\min(k_1,k_2)\),
+\(k_+=\max(k_1,k_2)\), and let \(p^\lambda>B_1+B_2\)
+with \(\lambda\) minimal. In the coarse coset
+\(u_0+s_0+p^{k_-}\mathbb Z/q\mathbb Z\) there are at most
+\(p^{k_+-k_-+\lambda}\) incomplete labels.
+
+For an incomplete \(c\) in that coset, intersect the auxiliary
+coset with \(c\) minus the witness coset. The intersection
+is a coset of \(p^{k_+}\mathbb Z/q\mathbb Z\).
+At most \(B_1+B_2\) of its members fail either the auxiliary
+or the witness condition. If another incomplete \(c'\) is
+congruent to \(c\bmod p^{k_++\lambda}\), the intersection
+contains a full translation cycle of \(c'-c\) avoiding
+both types of holes. Each successive pair in this cycle
+uses a common witness from \(U\), so the constant-lift
+contradiction in the proposition applies. Thus each finer
+class in the stated coarse coset contributes at most one
+incomplete label. If \(k_++\lambda\ge v_p(q)\), the size
+of the entire coarse coset already gives the bound.

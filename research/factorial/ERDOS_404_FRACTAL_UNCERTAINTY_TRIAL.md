@@ -1350,3 +1350,73 @@ The new suppression can be used if another actual
 factor supplies enough coarse normalization and
 satisfies the stated density bound. Neither property
 is assumed for an arbitrary terminal law.
+
+**Proposition (Short independent factorial blocks cannot exactly flatten the terminal quotient).**
+Let \(D=J(W-1)\) and \(1\le s\le r\), with \(W<p^r\).
+Consider a product of mask laws on disjoint physical blocks
+of at most \(L\) consecutive indices in \([N-W,N)\), with
+\(p^{D+r}\mid N\). Each law has total mass one and is
+supported on actual masks within its block. In units of
+\((N-W)!\), the product can vanish on at most the fraction
+\[
+   \frac{C_{p,L}}{(1-1/p)p^s},
+   \qquad
+   C_{p,L}=\sum_{d\ge1} L(d+1)^{L-1}p^{-J(d-1)}
+\]
+of primitive characters modulo \(p^{D+s}\).
+In particular these laws cannot give exact coarse
+flattening through \(D+s\) when the displayed fraction is
+less than one. This includes fixed \(L\) as \(s\) grows.
+
+To prove this, take a block beginning at \(N-d\) and
+normalize first by \((N-d)!\). Its local weights are the
+products of consecutive negative integers at \(N=0\),
+modulo \(p^{D+s}\). All integer subset sums lie in an
+interval of length at most \(L(d+1)^{L-1}\), since this
+bounds the sum of the absolute local weights. After
+translation they give a polynomial of at most this degree.
+The polynomial is nonzero because its value at one is
+one. The change to units of \((N-W)!\) multiplies the local
+frequencies by a unit times \(p^e\), where
+\(e=D-J(d-1)\). This follows by summing
+\(v_p(N-i)=v_p(i)\) for \(1\le i<d\), to compare
+\((N-d)!\) to \((N-1)!\).
+A primitive character modulo \(p^{D+s}\) maps to a
+primitive character modulo \(p^{D+s-e}\), with exactly
+\(p^e\) preimages. Thus at most
+\(p^e L(d+1)^{L-1}\) primitive global characters can be
+zeros of the block factor. A zero of the product must
+occur in at least one block. The distinct starts give the
+claimed bound after division by
+\((1-1/p)p^{D+s}\). This argument also allows complex
+weights of total mass one.
+
+For a growing length bound,
+\(\log_p C_{p,L}\le L\log_p L+O_p(L)\).
+Indeed \(J(d-1)\ge\lfloor(d-1)/p\rfloor\) gives exponential
+decay in \(d\) at rate \(\alpha=(\log p)/p\).
+Bound \((d+1)^{L-1}\exp(-\alpha(d+1)/2)\) by its real
+maximum and sum the remaining geometric series.
+Consequently \(L\le(1-\varepsilon)s/\log_p s\), for fixed
+\(0<\varepsilon<1\), leaves a surviving primitive fraction
+at least \(1-p^{-(\varepsilon-o(1))s}\). This obstructs exact
+coarse normalization by independent short blocks at the
+overdivisible boundaries required by the induction.
+The estimate leaves approximate normalization and
+correlated selections open.
+
+For blocks whose start is at reverse distance \(d\ge cW\)
+for a fixed \(c>0\), the same count gives a sharper
+fraction
+\[
+  \frac{WL(W+1)^{L-1}p^{-J(\lceil cW\rceil-1)}}
+       {(1-1/p)p^s}.
+\]
+In the geometric schedule the intermediate strips have
+\(d\ge W/2\) and \(L=O_p(r/\log r)\). There
+\(L\log_p(W+1)=O_p(r^2/\log r)=o(W)\),
+while \(J(\lceil W/2\rceil-1)=\Theta_p(W)\).
+Thus their independent factors can vanish on at most
+\(p^{-\Omega_p(W)}\) of the primitive characters at those
+overdivisible boundaries. Their high moments remain
+available for a weighted estimate.

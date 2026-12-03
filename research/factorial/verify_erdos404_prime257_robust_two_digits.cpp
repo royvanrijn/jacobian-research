@@ -4,6 +4,7 @@
 #include <cstdint>
 #include <iomanip>
 #include <iostream>
+#include <string>
 #include <string_view>
 
 namespace {
@@ -12,6 +13,7 @@ using Wide = unsigned __int128;
 
 constexpr int prime = 257;
 constexpr int modulus = prime * prime;
+constexpr int modulus3 = modulus * prime;
 constexpr int radius = modulus / 2;
 constexpr int exponent_cap = 8192;
 constexpr Word penalty_scale = Word{1} << 28;
@@ -72,9 +74,101 @@ Word spectral_bound(int start, int kept, const std::array<Word, radius + 1>& pen
     }
     return total;
 }
+
+Wide parity_bound(int parity, int deleted,
+                  const std::array<Word, exponent_cap + 1>& exponential) {
+    std::array<int, (prime + 1) / 2> weights{};
+    int count = 0;
+    Word weight = 1;
+    for (int j = 0; j < prime; ++j) {
+        if (j % 2 == parity) weights[count++] = int(weight);
+        weight = weight * (modulus3 - prime + j + 1) % modulus3;
+    }
+    const int kept = count - deleted;
+    constexpr int chunks = 1024;
+    constexpr Word parity_scale = Word{1} << 20;
+    constexpr Word modulus_squared = Word{modulus3} * modulus3;
+    constexpr Wide modulus_fourth = Wide{modulus_squared} * modulus_squared;
+    Wide total = 0;
+#ifdef _OPENMP
+#pragma omp parallel for reduction(+:total) schedule(static)
+#endif
+    for (int chunk = 0; chunk < chunks; ++chunk) {
+        const int start = 1 + std::int64_t(chunk) * (modulus3 / 2) / chunks;
+        const int end = 1 + std::int64_t(chunk + 1) * (modulus3 / 2) / chunks;
+        std::array<int, (prime + 1) / 2> residues{}, distances{};
+        for (int j = 0; j < count; ++j) {
+            residues[j] = int(Word(start - 1) * weights[j] % modulus3);
+        }
+        for (int a = start; a < end; ++a) {
+            for (int j = 0; j < count; ++j) {
+                const int next = residues[j] + weights[j];
+                residues[j] = next < modulus3 ? next : next - modulus3;
+                distances[j] = std::min(residues[j], modulus3 - residues[j]);
+            }
+            if (kept < count) {
+                std::nth_element(distances.begin(), distances.begin() + kept,
+                                 distances.begin() + count);
+            }
+            Word sum_squares = 0;
+            Wide sum_fourths = 0;
+            for (int j = 0; j < kept; ++j) {
+                const Word square = Word(distances[j]) * distances[j];
+                sum_squares += square;
+                sum_fourths += Wide{square} * square;
+            }
+            const Word square = Word(Wide{parity_scale} * sum_squares / modulus_squared);
+            const Word fourth = Word(parity_scale * sum_fourths / modulus_fourth);
+            // Cauchy--Schwarz gives (sum x^4)^2 <= (sum x^2)(sum x^6).
+            const Word sixth = Word(Wide{fourth} * fourth / (square + 1));
+            const Word energy = 493 * square / 100 + 8 * fourth + 21 * sixth;
+            const Word exponent = std::min<Word>(127 * energy / parity_scale, exponent_cap);
+            total += 2 * exponential[exponent];
+        }
+    }
+    return total;
+}
+
+std::string decimal(Wide n) {
+    std::string answer;
+    do {
+        answer.push_back(char('0' + n % 10));
+        n /= 10;
+    } while (n);
+    std::reverse(answer.begin(), answer.end());
+    return answer;
+}
 }
 
 int main(int argc, char** argv) {
+    if (argc >= 2 && std::string_view(argv[1]) == "--depth3-parities") {
+        int deleted = 34;
+        if (argc == 3) {
+            const std::string_view input(argv[2]);
+            const auto parsed = std::from_chars(input.data(), input.data() + input.size(), deleted);
+            if (parsed.ec != std::errc{} || parsed.ptr != input.data() + input.size()
+                || deleted < 0 || deleted >= prime / 2) {
+                std::cerr << "deleted_sites must be an integer from 0 to 127\n";
+                return 2;
+            }
+        } else if (argc != 2) {
+            std::cerr << "usage: " << argv[0] << " --depth3-parities [deleted_sites]\n";
+            return 2;
+        }
+        const auto exponential = exponential_bounds();
+        bool passed = true;
+        for (int parity = 0; parity < 2; ++parity) {
+            const Wide bound = parity_bound(parity, deleted, exponential);
+            passed = passed && bound < bound_scale;
+            std::cout << "prime " << prime << ", modulus " << modulus3
+                      << ", parity " << parity << ", deletions " << deleted
+                      << ", Fourier sum bound " << decimal(bound) << '/' << bound_scale
+                      << " (" << std::fixed << std::setprecision(10)
+                      << static_cast<long double>(bound) / bound_scale << ")\n";
+        }
+        return !passed;
+    }
+
     int kept = 128;
     if (argc == 2) {
         const std::string_view input(argv[1]);
