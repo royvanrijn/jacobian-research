@@ -1311,6 +1311,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Both endpoint profile comparisons retain the relative reserve 1/500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_LARGER_RESERVE.md) |
 | The enlarged endpoint reserves certify the entire intervening band | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_LARGER_RESERVE.md) |
 | Unrestricted balanced three-cell simplex optimality and uniqueness through 31/40 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_LARGER_RESERVE.md) |
+| The actual annular crossing tolerance permits a shorter launch and widens the exact near-one interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_LAUNCH_FORCE_MARGIN.md) |
 | Joint Gaussian score-cycle bounds exclude neighborhoods of all nonsimplex two-annulus grid colorings | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BALANCED_COMPRESSED_WINNERS.md) |
 | A joint conditional centroid penalty reduces the compatible compact-core Hermite cutoffs | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONDITIONAL_CENTROID_PENALTY.md) |
 | The balanced tilted resolvent bounds the first raw moment and vector mean jointly | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BALANCED_TILTED_RESOLVENT.md) |
