@@ -1304,6 +1304,8 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | The coupled sine gain uses the raw moment and mean of the same tilted law | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MEAN_CAPPED_SINE_FLOOR.md) |
 | The mean-capped comparison closes the next full slab | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MEAN_CAPPED_SINE_FLOOR.md) |
 | Unrestricted balanced three-cell simplex optimality and uniqueness through 3081/4000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MEAN_CAPPED_SINE_FLOOR.md) |
+| The coupled sine comparison proves simplex optimality and uniqueness at 31/40 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_775.md) |
+| An explicit sufficient endpoint reserve can join the next correlation gap | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_COMPARISON.md) |
 | Area-based orientation and shorter force collars enlarge the near-one interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_AREA_ALIGNMENT.md) |
 | The discrete transfer values constrain the Hermite spectrum across rotation angles | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TRANSFER_ROTATION_RECURRENCE.md) |
 | All positive-rate transfer rotation inequalities still permit abstract right contacts | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TRANSFER_ROTATION_RECURRENCE.md) |

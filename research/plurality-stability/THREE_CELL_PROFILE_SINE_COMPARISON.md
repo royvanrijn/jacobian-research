@@ -308,3 +308,20 @@ for the interpolation when \(r_+-r_-\le1/3000\). Its error bound is
 less than \((24/25)10^{-5} B_*\).
 
 [Directed two-anchor curvature check](check_three_cell_two_anchor_curvature.py)
+
+### A sufficient reserve for the wider join to \(31/40\)
+
+On \([3081/4000,31/40]\), the same curvature calculation gives
+\(\partial_u^2 X_r\ge-43 B_s(p)\) for either endpoint row.
+The directed chord error with the unrounded curvature enclosure
+is less than \(0.001852 B_*\). The preceding closed slab's
+initial row at \(3081/4000\) retains a factor of more than \(0.969\)
+of the singleton row, by \((3080/3081)^{96}>0.969\).
+Thus endpoint reserves of \(1/500\) would give strict comparison
+throughout this wider join, even with the smaller lower endpoint
+row. Such a reserve has to enter the adverse threshold at each
+stage of the endpoint bootstrap to control its profiles and prices.
+The terminal spectral norm alone supplies no bound on that
+earlier adverse-profile set.
+
+[Directed wider-join scalar calculation](check_three_cell_two_anchor_curvature_775.py)
