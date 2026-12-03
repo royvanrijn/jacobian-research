@@ -1138,3 +1138,34 @@ at growing \(h\) by the centered-distance operator
 inequality. It leaves open larger contributions from
 the physical phases or from virtual rows whose constants
 are nonzero multiples of high powers of \(p\).
+
+
+**Corollary (A short terminal interval cannot supply a fine palette).**
+Fix \(p\), \(h\) and \(r\ge h\), and use the last \(L\)
+sites with \(1\le L<p^r\) at a boundary \(p^r\mid N\).
+In units of \((N-L)!\) put \(D=J(L-1)\).
+If \(3(L-1)!<p^{r-h}\), any two masks with equal
+sums modulo \(p^{D+r-h}\) agree modulo \(p^{D+r}\).
+If the palette is required at every \(p^r\)-divisible
+boundary, this also precludes a nontrivial palette
+when \(3(L-1)!/p^D<p^{r-h}\).
+
+The signed difference of their specialized constants
+is at most \(\sum_{j=0}^{L-1}(L-1)!/j!<3(L-1)!\)
+in absolute value. Equality modulo \(p^{D+r-h}\) at
+\(N\) implies its divisibility by \(p^{r-h}\) at zero,
+so under the first inequality it is exactly zero.
+The integral kernel above implies that a nonzero
+relation with ternary coefficients can have no
+coordinate past \(d=1\), since its last coefficient
+is divisible by \(d\). It must then be the terminal
+pair with the same coefficient on both sites.
+Its actual value is \(Nw_1(N)\), up to sign, and has
+valuation \(D+r\). For the stronger necessary
+inequality, use a positive boundary with valuation
+at least \(D+r\). All weights then specialize
+through full precision and the guard at zero gives
+divisibility by \(p^{D+r-h}\) directly. By Stirling's
+formula, for fixed \(p,h\) a nontrivial uniform palette
+within such a terminal interval needs
+\(L\ge(\log p-o(1))r/\log r\).

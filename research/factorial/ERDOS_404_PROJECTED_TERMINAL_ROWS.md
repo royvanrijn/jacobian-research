@@ -551,8 +551,8 @@ the safe-cut proposition, with the tighter width bounds
   U_j=pj\quad(2\le j\le15),\qquad
   U_j=\max(pj,p^{\lfloor j/2\rfloor})\quad(j\ge16).
 \]
-For every sufficiently large exact depth \(r\) and every
-boundary \(N\) of that depth, there are disjoint buffer,
+For every sufficiently large \(r\) and every positive
+\(N\) divisible by \(p^r\), there are disjoint buffer,
 low-anchor and middle-anchor intervals as in the
 polynomial projection proposition. Their lookback width
 satisfies \(W\le p^{\lfloor r/2\rfloor}\). For every target
@@ -563,7 +563,8 @@ projected group as distinct compatible carries:
 \]
 The same conclusion holds with the shorter fine group if
 the additional all-divisible cover hypothesis at depth
-\(r-h\) holds in this tighter width envelope, for \(h\ge2\).
+\(r-h\) holds in this tighter width envelope, for \(h\ge2\). The
+terminal target is at absolute precision \(J(N-1)+r\).
 
 ### Two scalar packets on separate sites
 
@@ -614,7 +615,17 @@ cut construction. Choose \(A=N-W\ge2\) on the same
 keeps \(s=\log_p r+O_p(1)\), \(D=J(B)=a-\Theta_p(L)\)
 and \(t=D+J(B+\ell_0)-J(B)=D+k'\le a\), with \(k'>s\)
 for large \(r\). The smaller envelope improves all the
-safe-cut exclusions. In the buffer reserve only the
+safe-cut exclusions. For \(p^r\mid N\) and \(0<d<W<p^r\)
+one has \(v_p(N-d)=v_p(d)\). The relative depths of
+interior endpoints therefore agree for every such \(N\),
+and \(A=N-W\) still runs through all classes \(0\bmod p^s\)
+modulo \(p^a\). The buffer and low-anchor cuts occur at
+relative offsets \(B,B+\ell_0<p^s\), so their valuation
+gains are \(J(B),J(B+\ell_0)\), irrespective of the exact
+valuation of \(N\). All comparisons in the buffer are
+modulo \(p^t\) with \(t\le a\). Only the terminal cover
+invoked at the endpoint \(N\) requires the all-divisible
+hypothesis at its smaller depth. In the buffer reserve only the
 windows for depths \(g>5\), and mark every \(p\)-site
 layer meeting a reservation as protected. On all other
 layers use both scalar packets. Prefix induction through
@@ -819,3 +830,325 @@ Only the singleton middle fibre can give a bad
 requires the two middle covers and the palette on
 disjoint physical sites. Their coexistence at all
 sufficiently large actual boundaries is open.
+
+
+## Sparse defects from disjoint sumsets
+
+**Proposition (A projected sumset bound for sparse middle defects).**
+Let \(G=\mathbb Z/(qp^h)\mathbb Z\), where \(q\) is a power
+of \(p\), and let \(A\subseteq G\) cover modulo \(q\).
+Let \(S\) be a nonempty palette in the kernel of reduction
+modulo \(q\), and let \(B_1,\ldots,B_m\) be nonempty sets.
+For \(1\le j\le h\), let \(\pi_j\) be reduction modulo
+\(qp^j\) and \(s_j=|\pi_j(S)|\).
+The sum \(A+S+\sum_i B_i\) has at most \(b\) incomplete
+classes modulo \(q\) if
+\[
+            |\pi_j(A+S)|+\sum_i|\pi_j(B_i)|-m
+                      \ \ge\ qp^j-b
+                       \qquad(1\le j\le h).
+\]
+In particular \(|\pi_j(A+S)|\ge qs_j\), with equality
+when \(A\) is a transversal modulo \(q\).
+
+If the sum is proper, its stabilizer cannot contain the
+full fine subgroup, since the sum projects onto the entire
+middle group. The subgroups of \(G\) are nested, so the
+quotient by its stabilizer is one of the groups of order
+\(qp^j\) in the hypothesis. In this quotient the sum is
+aperiodic. Each partial sum is also aperiodic, since any
+period of a partial sum is a period of the full sum.
+Iterating Kneser's theorem gives the claimed lower bound
+in the quotient. [DeVos, Theorem 1](https://arxiv.org/pdf/1303.3539) Each
+missing quotient point describes one missing stabilizer
+coset and lies above a single middle label. Consequently
+at most \(b\) middle labels are incomplete.
+
+One can test only \(j=1\) when the selected \(S\) consists
+of full fibres of reduction modulo \(qp\), since that
+kernel is a period of \(S\). Conversely, for \(h=2\),
+when \(S\) projects onto all \(p\) first fine digits, a
+proper sum must have trivial stabilizer and only \(j=2\)
+needs testing. With \(d\) omitted fine shifts and a
+transversal \(A\), the latter test is
+\(\sum_i|B_i|\ge dq+m-b\).
+
+For factorial masks, this applies to auxiliaries in
+one chosen lower class each modulo \(P\), after subtracting
+their common representatives and dividing by \(P\).
+The selected lower classes can be arbitrary. The low
+anchor witness absorbs their lower sum and shifts the
+middle and fine targets. With \(K=Pq\), this gives at most
+\(bP\) bad labels modulo \(K\). If the conditional collision
+ratio of a reservoir is \(R_i=C_i(\log_p Q)/C_i(\log_p P)\),
+the same selected class gives simultaneously
+\[
+          |\pi_j(B_i)|\ge
+          \left\lceil \frac{1}{p^{h-j}R_i}\right\rceil .
+\]
+Indeed a class with full support at least \(1/R_i\) exists
+by the squared-mass collision argument, and a projected
+point has at most \(p^{h-j}\) preimages. For a periodic
+palette one may work at its quotient precision from the
+start.
+
+There is also a test with no conditioning. The disjoint
+low and middle covers together cover modulo \(K\), by
+choosing the low witness first. Choose their joint
+transversal and use the proposition on the full group
+of order \(Q\), with \(q=K\). The unconditioned auxiliary
+supports can then prove a global bound of \(bP\) bad
+labels, without any individual bound for a prescribed
+low row. The carry buffer requires only this global
+bound, since projection cannot increase the number of
+bad labels. These two forms use the same physical
+disjointness condition.
+
+### Differences of auxiliary sums
+
+**Proposition (Doubled auxiliary differences exclude sparse defects).**
+Let \(A\subseteq G\) cover modulo \(q\), let \(S\) be a
+palette as above, and let \(B=\sum_i B_i\) be the total
+auxiliary support. Write \(T\) for the set of missing
+palette shifts within the fine subgroup. Let \(D\) be
+the set of middle differences \(d\bmod q\) for which
+the fibre of \(B-B\) above \(d\) is not contained in any
+translate of \(T-T\) in \(G\). If \(E\) is the set of
+incomplete middle labels of \(A+S+B\), then
+\[
+                         (E-E)\cap D=\varnothing .
+\]
+In particular \(0\in D\) gives complete coverage. If
+\(E\ne\varnothing\), its size is at most \(q-|D|\).
+If a middle set \(L_0\) has all its nonzero differences
+in \(D\), then \(|E||L_0|\le q\), since the translates
+\(E+\ell\), \(\ell\in L_0\), are disjoint. In particular
+one can use a subgroup \(H_0\) with
+\(H_0\setminus\{0\}\subseteq D\).
+
+For \(x,y\in E\) choose respective missing targets
+\(\xi_x,\xi_y\). For any pair \(\beta,\beta'\in B\)
+with \(\beta'-\beta\) projecting to \(y-x\), choose one
+\(a\in A\) over \(x-\bar\beta=y-\bar\beta'\). The two
+differences \(\xi_x-a-\beta\) and
+\(\xi_y-a-\beta'\) must belong to \(T\). Subtracting
+shows that the entire difference fibre above \(y-x\)
+lies inside \(\xi_y-\xi_x+(T-T)\), as required.
+The bounds follow by fixing one \(x\) and by considering
+cosets of \(H_0\), respectively. The signed differences
+are used only to count defects. Each actual representation
+uses one original mask from each physical reservoir.
+
+If the palette omits a single fine shift, then \(D\)
+contains every middle difference which has two distinct
+lifts in \(B-B\). If it omits shifts only in one class
+modulo \(p\), two distinct lifts in the order-\(qp\)
+quotient suffice. In either case, two masks in the same
+middle class can eliminate all defects even if the
+auxiliary support is much smaller than \(q\). In the
+order-\(qp\) quotient with a palette consisting of
+\(p-1\) full fine classes, and a transversal \(A\), the
+defective rows are exactly the singleton fibres of
+\(A+B\).
+
+For that quotient, another sufficient condition is that
+each of two disjoint auxiliary reservoirs have signed
+difference support \(B_i-B_i\) projecting onto the
+middle group. Select a transversal from each difference
+support. Their sum has at most one singleton fibre by
+the preceding transversal argument. The full difference
+support \(B-B\) contains their sum, so \(|D|\ge q-1\)
+and at most one middle label is defective. This route
+uses signed difference covers and does not require full
+binary covers on the auxiliary sites.
+
+In the abstract cyclic model, even one auxiliary
+partial transversal of size \(O(\sqrt{q\log q})\) can
+give two lifts for every nonzero middle difference
+modulo \(qp\), leaving at most one bad row in this
+palette regime. To see this, for sufficiently large
+\(q\) at fixed \(p\), sample each middle label with
+probability \(\alpha=4\sqrt{\log q/q}\) and give it an
+independent uniform lift. For fixed nonzero \(d\), the
+cycles of translation by \(d\) provide at least \(q/3\)
+disjoint ordered edges. Each edge has both endpoints
+selected and difference outside a prescribed lift
+with probability \(\alpha^2(1-1/p)\). The chance that
+all differences over \(d\) lie at that prescribed lift
+is at most \(q^{-8/3}\). A union bound over the
+nonzero \(d\) and their \(p\) possible lifts, together
+with Markov's inequality for the selected size, gives
+the claim. This establishes the scale possible for
+arbitrary sets. It gives no distribution estimate for
+factorial masks.
+
+### The two-digit induction
+
+**Corollary (A two-digit lifting induction with a polynomial defect bound).**
+Fix \(p=257\). Suppose the earlier local covers at every
+smaller depth are all-divisible in the scalar buffer's
+width envelope. At the selected safe cut \(C\) for
+\(p^r\mid N\), take
+\[
+       K=p^{J(N-1)-J(C)+r-2},\qquad Q=p^2K .
+\]
+The low and middle anchors give a complete cover
+modulo \(K\), using one terminal cover at depth \(r-2\).
+Suppose the remaining sites supply disjoint auxiliaries
+and palette as in either proposition with at most
+\(O_p(r^d P)\) bad labels modulo \(K\), for some fixed
+\(d\), uniformly at the selected cut for every \(N\).
+Then the local lift at depth \(r\) is all-divisible in
+width \(p^{\lfloor r/2\rfloor}\) for all sufficiently
+large \(r\).
+
+Indeed choose \(c\) a sufficiently large constant
+multiple of \(\log_p r\) when selecting the scalar
+buffer. The resulting comparison \(t=D+k'+c\) stays
+at most \(a\), and the projection divides \(K\), since
+\(\log_p K\ge r-2\). The carry count is greater than
+the number of bad labels and therefore also greater than
+their projected count. This gives a local representation
+at precision \(J(N-1)+r\) in the corresponding factorial
+units. The same proof applies to \(v_p(N)>r\). Strong
+induction would follow from the uniform auxiliary
+hypothesis and a finite all-divisible bridge through the
+threshold. The current finite certificates do not establish
+the auxiliary hypothesis at growing precision or provide
+that full bridge.
+
+
+### Calibration on depth-sixteen mask streams
+
+**Proposition (A one-hole factorial palette repaired by a doubled difference).**
+At \(p=257\) use the
+[depth-sixteen site allocation](ERDOS_404_DEPTH16_FIRST_BOUNDARY.md#extending-the-progression-by-two-independent-terminal-palettes)
+and its streams at \(N=2p^{16}\). Above the \(p^{13}\)
+anchor cutoff, work modulo \(p^4\) and set \(q=p^2\).
+Use the old outer palettes as the middle cover. Form
+the fine palette from the first \(220\,000\) records
+in each of the initial early shard and the middle
+stream, joining only pairs whose low \(q\)-labels sum
+to zero. After including the carries and dividing by
+\(q\), the resulting palette contains \(66\,048\) of
+the \(66\,049\) fine shifts, omitting only \(10\,803\).
+The \(387\) mixed auxiliary masks are disjoint from
+these sites and the outer cover. They include two
+values \(9\,539\,866\) and \(10\,728\,748\bmod p^3\)
+with common middle label \(28\,810\bmod q\).
+Their difference therefore repairs every middle
+label. The repair still works if the palette is
+restricted to complete first-digit classes by
+discarding its class \(10\,803\bmod p=9\).
+
+In the last version, the Kneser cardinality test at
+\(j=1\) requires \(b\ge q+1-387=65\,663\) if the
+middle cover is counted as a transversal. The
+difference test instead gives \(b=0\). The following
+exact counts use only the \(387\) mixed masks, treating
+each \(p^e\) as a separate middle-group order.
+
+| \(e\) | Distinct points modulo \(p^{e+1}\) | Occupied middle labels | Middle differences attained | Doubled differences | Zero doubled |
+|---:|---:|---:|---:|---:|:---:|
+| 1 | 386 | 183 | 257 | 257 | yes |
+| 2 | 387 | 386 | 59,191 | 43,277 | yes |
+| 3 | 387 | 387 | 148,731 | 648 | no |
+| 4 | 387 | 387 | 149,379 | 4 | no |
+| 5 | 387 | 387 | 149,383 | 0 | no |
+| 6 | 387 | 387 | 149,383 | 0 | no |
+| 7 | 387 | 387 | 149,383 | 0 | no |
+
+At \(q=p^3\), the nonzero differences of
+\(\{0,7\,741\,445,2\,031\,104\}\) lie in \(D\); at
+\(q=p^4\) the set \(D\) contains a unit. Wherever a
+palette of the same one-missing-class shape is
+available at these cutoffs, these facts would bound
+the number of bad labels by \(\lfloor q/3\rfloor\)
+and \(\lfloor q/2\rfloor\), respectively.
+
+The displayed 4-digit correction takes place at total
+precision \(p^{17}\) in the \(1542\)-site normalization.
+The early and middle masks are evaluated modulo
+\(p^{14}\) in their trailing core normalization.
+Their membership and values at this precision transfer
+to all \(p^{16}\)-divisible boundaries by the integral
+factorial product formula. The mixed shifts modulo
+\(p^4\) transfer by their affine formula and the
+embedding unit is fixed at this precision. The
+outer-palette projection and the anchors already
+transfer by the depth-sixteen proof. This is a
+calibration inside that allocation, short of its
+full precision \(p^{21}\). At the corresponding
+two-digit cutoff for full precision, \(q=p^6\), the
+\(387\cdot386\) ordered nonzero differences are already
+distinct modulo \(q\). These six digits of the mixed
+values are independent of \(N/p^{16}\). Thus this
+catalogue alone supplies no doubled differences at
+that cutoff, including at the untested boundary
+parameters.
+
+[Replay the exact calculation](verify_erdos404_sparse_defect_calibration.py)
+with the existing \(u=2\) streams. It reads only the
+two stated prefixes and the shift file.
+
+~~~sh
+work=.scratch/p257-depth16-first/u2
+python3 research/factorial/verify_erdos404_sparse_defect_calibration.py \
+  "$work/early/tile_0.bin" "$work/middle.bin" "$work/shifts.bin"
+~~~
+
+| Replay input | SHA-256 |
+|---|---|
+| First 220,000 records of early tile zero | 1428059f004530a57a9b5cc08e03f69b77a58bfd40918db841586a9e0f516adb |
+| First 220,000 middle records | 58ff5559f4aeffea9e08ccc34794192d0bb4747c7125b3364fc4518f6a5f4365 |
+| Mixed auxiliary shifts at the representative | 4573f45da01436a7f64acf7aed54b7dd389ce32a479bf6bafb6c1dfff19dd8b8 |
+
+
+### Unused sites in the retained layouts
+
+**Proposition (Singleton guard fibres on the unused depth-fifteen sites).**
+In the \(1285\)-site depth-fifteen allocation, the
+28 unused sites in the last two layers are offsets
+\(249,\ldots,256\) of the penultimate layer and
+\(237,\ldots,256\) of the last layer. At every boundary
+divisible by \(257^{15}\), each occupied class of their
+mask sums modulo \(p^{12}\) has a single lift modulo
+\(p^{19}\). The same sites relative to the endpoint in
+the original \(1542\)-site depth-sixteen allocation
+have singleton \(p^{13}\)-class fibres modulo \(p^{21}\)
+at every \(p^{16}\)-divisible boundary. The eight
+penultimate-layer sites alone retain this property
+when the new terminal palettes occupy the entire last
+layer.
+
+For depth fifteen all these sites have valuation at
+least three in the \(1285\)-site normalization, and
+for depth sixteen at least four in the \(1542\)-site
+normalization. In each case divide the guard by this
+common power, leaving modulus \(p^9\). The guard
+residues at the actual boundary agree with their
+values at zero, computed from the exact factorial
+products. At full precision the sum of the last
+two weights is \(N\) times the penultimate weight,
+which vanishes modulo \(p^{19}\) or \(p^{21}\),
+respectively. Their signed difference contribution
+can therefore be compressed to one coefficient in
+\(\{-2,-1,0,1,2\}\) on the penultimate weight.
+The other 26 signed coefficients are ternary. Split
+these coordinates into two lists and count matching
+guard residues. The
+[integer verifier](verify_erdos404_unused_guard_fibres.cpp)
+finds only the all-zero compressed combination at
+both guards. At the smaller test modulus \(p^4\) in
+the divided units it finds \(3\,169\) combinations
+for each. Site disjointness and the input masks are
+those of the existing layouts. This test excludes an
+independent correction from the unused sites at these
+guards. It leaves reallocations of the existing
+sites open.
+
+~~~sh
+g++ -std=c++20 -O3 -Wall -Wextra \
+  research/factorial/verify_erdos404_unused_guard_fibres.cpp -o /tmp/erdos404-unused-guards
+/tmp/erdos404-unused-guards
+~~~

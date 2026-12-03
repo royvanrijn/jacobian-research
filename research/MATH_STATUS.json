@@ -320955,7 +320955,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
-            "sha256": "b621603a15284904c6209c8a90c3ac70769c0f1f7d30e3699bced2ad9ed3fd86",
+            "sha256": "130200c329faf60925beae09abb25c3a47bad17e1bb9e054baa4bb600a8ec9c3",
             "locator": "Proposition (Projected conditional collision bound with middle anchors)."
           },
           {
@@ -320981,7 +320981,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
-            "sha256": "b621603a15284904c6209c8a90c3ac70769c0f1f7d30e3699bced2ad9ed3fd86",
+            "sha256": "130200c329faf60925beae09abb25c3a47bad17e1bb9e054baa4bb600a8ec9c3",
             "locator": "Proposition (Disjoint low and middle anchors at a movable cut)."
           },
           {
@@ -321012,12 +321012,12 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
-            "sha256": "b621603a15284904c6209c8a90c3ac70769c0f1f7d30e3699bced2ad9ed3fd86",
+            "sha256": "130200c329faf60925beae09abb25c3a47bad17e1bb9e054baa4bb600a8ec9c3",
             "locator": "Proposition (Polynomial projection with a polynomial exceptional-row allowance)."
           },
           {
             "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
-            "sha256": "b621603a15284904c6209c8a90c3ac70769c0f1f7d30e3699bced2ad9ed3fd86",
+            "sha256": "130200c329faf60925beae09abb25c3a47bad17e1bb9e054baa4bb600a8ec9c3",
             "locator": "Proposition (Disjoint low and middle anchors at a movable cut)."
           },
           {
@@ -321043,7 +321043,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
-            "sha256": "b621603a15284904c6209c8a90c3ac70769c0f1f7d30e3699bced2ad9ed3fd86",
+            "sha256": "130200c329faf60925beae09abb25c3a47bad17e1bb9e054baa4bb600a8ec9c3",
             "locator": "Lemma (Disjoint five- and six-digit scalar packets at 257)."
           },
           {
@@ -321070,21 +321070,21 @@
         "origin": "internal",
         "dependency_coverage": "complete",
         "evidence_type": "written_proof",
-        "scope": "At p=257 and every sufficiently large actual exact carry depth r, under the smaller uniform covers of widths at most pj for j≤15 and max(pj,p^floor(j/2)) thereafter, safe cuts within p^floor(r/2) give disjoint anchor sites and at least fraction r^(−1/80000000000−o(1)) of the polynomial-size projected group as compatible carries for every target. No terminal fine-support estimate is assumed or proved.",
+        "scope": "At p=257 at every positive boundary divisible by p^r for all sufficiently large r, under the smaller uniform covers of widths at most pj for j≤15 and max(pj,p^floor(j/2)) thereafter, safe cuts within p^floor(r/2) give disjoint anchor sites and at least fraction r^(−1/80000000000−o(1)) of the polynomial-size projected group as compatible carries for every target. No terminal fine-support estimate is assumed or proved. The terminal target precision is J(N−1)+r.",
         "sources": [
           {
             "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
-            "sha256": "b621603a15284904c6209c8a90c3ac70769c0f1f7d30e3699bced2ad9ed3fd86",
+            "sha256": "130200c329faf60925beae09abb25c3a47bad17e1bb9e054baa4bb600a8ec9c3",
             "locator": "Proposition (A sharper polynomial projected carry allowance)."
           },
           {
             "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
-            "sha256": "b621603a15284904c6209c8a90c3ac70769c0f1f7d30e3699bced2ad9ed3fd86",
+            "sha256": "130200c329faf60925beae09abb25c3a47bad17e1bb9e054baa4bb600a8ec9c3",
             "locator": "Lemma (Disjoint five- and six-digit scalar packets at 257)."
           },
           {
             "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
-            "sha256": "b621603a15284904c6209c8a90c3ac70769c0f1f7d30e3699bced2ad9ed3fd86",
+            "sha256": "130200c329faf60925beae09abb25c3a47bad17e1bb9e054baa4bb600a8ec9c3",
             "locator": "Proposition (Polynomial projection with a polynomial exceptional-row allowance)."
           }
         ],
@@ -321105,13 +321105,143 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
-            "sha256": "b621603a15284904c6209c8a90c3ac70769c0f1f7d30e3699bced2ad9ed3fd86",
+            "sha256": "130200c329faf60925beae09abb25c3a47bad17e1bb9e054baa4bb600a8ec9c3",
             "locator": "Corollary (A finer carry projection can avoid sparse vertical holes)."
           },
           {
             "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
-            "sha256": "b621603a15284904c6209c8a90c3ac70769c0f1f7d30e3699bced2ad9ed3fd86",
+            "sha256": "130200c329faf60925beae09abb25c3a47bad17e1bb9e054baa4bb600a8ec9c3",
             "locator": "Proposition (A sharper polynomial projected carry allowance)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-PROJECTED-SUMSET-DEFECT-BOUND",
+        "title": "Projected sumsets bound sparse middle defects",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "In the cyclic group of order qp^h with a transversal modulo q, a palette in the fine subgroup and disjoint auxiliary supports B_i, the Kneser bounds at qp^j give at most b incomplete middle labels. A full low-and-middle transversal also allows unconditioned supports and a global defect budget.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
+            "sha256": "130200c329faf60925beae09abb25c3a47bad17e1bb9e054baa4bb600a8ec9c3",
+            "locator": "Proposition (A projected sumset bound for sparse middle defects)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-DOUBLED-DIFFERENCE-DEFECT-BOUND",
+        "title": "Doubled auxiliary differences exclude pairs of bad labels",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "For a middle cover A, palette with holes T and total auxiliary support B, the fibre of B−B at a difference of two bad middle labels is contained in a translate of T−T. Doubled differences suffice for one omitted fine class after quotienting, and doubling at zero repairs every row.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
+            "sha256": "130200c329faf60925beae09abb25c3a47bad17e1bb9e054baa4bb600a8ec9c3",
+            "locator": "Proposition (Doubled auxiliary differences exclude sparse defects)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-ALL-DIVISIBLE-SPARSE-DEFECT-INDUCTION",
+        "title": "All-divisible two-digit induction from a sparse defect bound",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "At p=257 and p^r dividing N, earlier all-divisible covers in the half-depth width envelope supply one middle cover through depth r−2 at N. If disjoint auxiliary sums leave at most O_p(r^d P) bad K-labels at the selected safe cut, the refined scalar buffer gives full lifting at each sufficiently large r in the same envelope. A uniform physical defect estimate and the finite all-divisible bridge remain open.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
+            "sha256": "130200c329faf60925beae09abb25c3a47bad17e1bb9e054baa4bb600a8ec9c3",
+            "locator": "Corollary (A two-digit lifting induction with a polynomial defect bound)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "CERT-FACT-ERDOS404-DOUBLED-DIFFERENCE-CALIBRATION-257",
+        "title": "A doubled-difference repair in the depth-sixteen mask allocation",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_computation",
+        "scope": "At p=257, depth-sixteen masks at the representative N=2p^16 give one missing fine shift in a two-digit palette at the truncated p^17 precision. Two 220,000-record prefixes form the palette, the outer palettes give the middle cover, and two of the 387 mixed shifts in one middle class repair all rows. At full precision with q=p^6 the mixed shifts alone have no doubled differences, uniformly in the parameter.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
+            "sha256": "130200c329faf60925beae09abb25c3a47bad17e1bb9e054baa4bb600a8ec9c3",
+            "locator": "Proposition (A one-hole factorial palette repaired by a doubled difference)."
+          },
+          {
+            "path": "factorial/verify_erdos404_sparse_defect_calibration.py",
+            "sha256": "f8bf78586ed58851dc5d27b447503ff75eb35eee2e02e142be323ebd3fda0c30",
+            "locator": "Exact packed integer palette join and difference profiles"
+          },
+          {
+            "path": "factorial/ERDOS_404_DEPTH16_FIRST_BOUNDARY.md",
+            "sha256": "4d3e09eae824c12525949a33ada8fbb63dcef55a0d7f393a97d47fba39fc05a1",
+            "locator": "Theorem (Depth-sixteen lifting on the first two boundary progressions at 257)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "CERT-FACT-ERDOS404-UNUSED-GUARD-FIBRES-257",
+        "title": "Unused sites have singleton guard fibres at depths fifteen and sixteen",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_computation",
+        "scope": "In the retained 5- and 6-layer layouts at p=257 the spare 28-site guard fibres have one shift at full precision. Equal guards are evaluated at zero, and exact signed enumeration after compressing the terminal pair gives only the all-zero vector. The result holds at every p^15- or p^16-divisible boundary respectively.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
+            "sha256": "130200c329faf60925beae09abb25c3a47bad17e1bb9e054baa4bb600a8ec9c3",
+            "locator": "Proposition (Singleton guard fibres on the unused depth-fifteen sites)."
+          },
+          {
+            "path": "factorial/verify_erdos404_unused_guard_fibres.cpp",
+            "sha256": "3da6ce9392c0acbdb962f4871e39226775718f09075312a2c005b98641d0331f",
+            "locator": "Exact signed meet-in-the-middle guard comparisons"
+          },
+          {
+            "path": "factorial/ERDOS_404_DEPTH15_UNIFORM.md",
+            "sha256": "dc1145421080214d43a0386e78ba45cb5787b8caffa7e93aed071c15198a5b06",
+            "locator": "Theorem (Uniform depth-fifteen lifting in five factorial layers at 257)."
+          },
+          {
+            "path": "factorial/ERDOS_404_DEPTH16_FIRST_BOUNDARY.md",
+            "sha256": "4d3e09eae824c12525949a33ada8fbb63dcef55a0d7f393a97d47fba39fc05a1",
+            "locator": "Theorem (Depth-sixteen lifting on the first boundary progression at 257)."
           }
         ],
         "independent_replay": false,
@@ -321131,7 +321261,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
-            "sha256": "b621603a15284904c6209c8a90c3ac70769c0f1f7d30e3699bced2ad9ed3fd86",
+            "sha256": "130200c329faf60925beae09abb25c3a47bad17e1bb9e054baa4bb600a8ec9c3",
             "locator": "Proposition (Exact projected collision tests in five factorial allocations)."
           },
           {
@@ -321162,7 +321292,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
-            "sha256": "b621603a15284904c6209c8a90c3ac70769c0f1f7d30e3699bced2ad9ed3fd86",
+            "sha256": "130200c329faf60925beae09abb25c3a47bad17e1bb9e054baa4bb600a8ec9c3",
             "locator": "Proposition (Complete fine fibres on most boundary parameters without interior covers)."
           },
           {
@@ -321617,7 +321747,7 @@
         "topic": "factorial",
         "origin": "internal",
         "dependency_coverage": "partial",
-        "scope": "At p=257 and every sufficiently large actual exact carry depth r, bound the terminal holes against the compatible projected carry supply at a selected cut, with a finite bridge and compatible earlier widths. For the shared Taylor buffer one sufficient estimate is at most W² bad rows modulo p^(r-J(B)) at W<=p^(r/1000). For the larger mixed Taylor family it suffices to find one good W<=p^floor(9r/10) with fewer than p^(2r/5) projected bad rows. Excluding a translate of the corresponding carry set also suffices. Safe cut selection now supplies disjoint low and middle anchors with exact projected smoothing. The remaining estimate on this allocation is the fine collision or support budget at every prescribed boundary, plus the finite bridge. A polynomial-size projection now tolerates a bad-row fraction r^(−1/64−o(1)) at compatible safe cuts. Under the tighter half-depth width envelope, disjoint scalar packets improve the tolerated fraction to r^(−1/80000000000−o(1)); this remains a pointwise terminal estimate.",
+        "scope": "At p=257 and every sufficiently large actual exact carry depth r, bound the terminal holes against the compatible projected carry supply at a selected cut, with a finite bridge and compatible earlier widths. For the shared Taylor buffer one sufficient estimate is at most W² bad rows modulo p^(r-J(B)) at W<=p^(r/1000). For the larger mixed Taylor family it suffices to find one good W<=p^floor(9r/10) with fewer than p^(2r/5) projected bad rows. Excluding a translate of the corresponding carry set also suffices. Safe cut selection now supplies disjoint low and middle anchors with exact projected smoothing. The remaining estimate on this allocation is the fine collision or support budget at every prescribed boundary, plus the finite bridge. A polynomial-size projection now tolerates a bad-row fraction r^(−1/64−o(1)) at compatible safe cuts. Under the tighter half-depth width envelope, disjoint scalar packets improve the tolerated fraction to r^(−1/80000000000−o(1)); this remains a pointwise terminal estimate. The all-divisible two-digit route allows a polynomial bad-label count per low row, or the corresponding global budget. Kneser cardinality or doubled signed differences can certify the budget with one middle cover. No growing-precision estimate on the actual disjoint factorial supports is proved.",
         "sources": [
           {
             "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
@@ -321691,28 +321821,43 @@
           },
           {
             "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
-            "sha256": "b621603a15284904c6209c8a90c3ac70769c0f1f7d30e3699bced2ad9ed3fd86",
+            "sha256": "130200c329faf60925beae09abb25c3a47bad17e1bb9e054baa4bb600a8ec9c3",
             "locator": "Proposition (Projected conditional collision bound with middle anchors)."
           },
           {
             "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
-            "sha256": "b621603a15284904c6209c8a90c3ac70769c0f1f7d30e3699bced2ad9ed3fd86",
+            "sha256": "130200c329faf60925beae09abb25c3a47bad17e1bb9e054baa4bb600a8ec9c3",
             "locator": "Proposition (Disjoint low and middle anchors at a movable cut)."
           },
           {
             "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
-            "sha256": "b621603a15284904c6209c8a90c3ac70769c0f1f7d30e3699bced2ad9ed3fd86",
+            "sha256": "130200c329faf60925beae09abb25c3a47bad17e1bb9e054baa4bb600a8ec9c3",
             "locator": "Proposition (Polynomial projection with a polynomial exceptional-row allowance)."
           },
           {
             "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
-            "sha256": "b621603a15284904c6209c8a90c3ac70769c0f1f7d30e3699bced2ad9ed3fd86",
+            "sha256": "130200c329faf60925beae09abb25c3a47bad17e1bb9e054baa4bb600a8ec9c3",
             "locator": "Proposition (A sharper polynomial projected carry allowance)."
           },
           {
             "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
-            "sha256": "b621603a15284904c6209c8a90c3ac70769c0f1f7d30e3699bced2ad9ed3fd86",
+            "sha256": "130200c329faf60925beae09abb25c3a47bad17e1bb9e054baa4bb600a8ec9c3",
             "locator": "Corollary (A finer carry projection can avoid sparse vertical holes)."
+          },
+          {
+            "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
+            "sha256": "130200c329faf60925beae09abb25c3a47bad17e1bb9e054baa4bb600a8ec9c3",
+            "locator": "Proposition (A projected sumset bound for sparse middle defects)."
+          },
+          {
+            "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
+            "sha256": "130200c329faf60925beae09abb25c3a47bad17e1bb9e054baa4bb600a8ec9c3",
+            "locator": "Proposition (Doubled auxiliary differences exclude sparse defects)."
+          },
+          {
+            "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
+            "sha256": "130200c329faf60925beae09abb25c3a47bad17e1bb9e054baa4bb600a8ec9c3",
+            "locator": "Corollary (A two-digit lifting induction with a polynomial defect bound)."
           }
         ],
         "next_action": "Bound the projected missing rows of the actual terminal sumset at the movable cut, or prove that those rows cannot contain a translate of the buffer set. A uniform bound on compatible-history phase losses is a possible route. Supply the smaller uniform covers up to the asymptotic threshold."
@@ -321730,7 +321875,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
-            "sha256": "4ba01ad43a52e37adf4d7b70e987e0645323ecffd591b753fe2f65b7451ddc0d",
+            "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
             "locator": "Proposition (Layer separation and overlap-safe virtual energy)."
           }
         ],
@@ -321751,8 +321896,29 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
-            "sha256": "4ba01ad43a52e37adf4d7b70e987e0645323ecffd591b753fe2f65b7451ddc0d",
+            "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
             "locator": "Proposition (Operator-norm limit for exact-zero virtual relations)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-TERMINAL-FINE-PALETTE-WIDTH",
+        "title": "A short suffix cannot carry a nontrivial fine palette",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "At p^r-divisible boundaries, if the last L sites satisfy 3(L−1)!<p^(r−h), two masks agreeing through depth r−h in this local interval also agree through depth r. The uniform all-divisible requirement excludes intervals with 3(L−1)!/p^J(L−1)<p^(r−h), so fixed h requires L≥(log p−o(1))r/log r.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
+            "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
+            "locator": "Corollary (A short terminal interval cannot supply a fine palette)."
           }
         ],
         "independent_replay": false,
@@ -321772,7 +321938,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
-            "sha256": "4ba01ad43a52e37adf4d7b70e987e0645323ecffd591b753fe2f65b7451ddc0d",
+            "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
             "locator": "Proposition (Exact digit transfer by grouping promoted mask differences)."
           }
         ],
@@ -321793,7 +321959,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
-            "sha256": "4ba01ad43a52e37adf4d7b70e987e0645323ecffd591b753fe2f65b7451ddc0d",
+            "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
             "locator": "Proposition (Small integer rows miss the intermediate valuation band)."
           }
         ],
@@ -321814,7 +321980,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
-            "sha256": "4ba01ad43a52e37adf4d7b70e987e0645323ecffd591b753fe2f65b7451ddc0d",
+            "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
             "locator": "Proposition (Factorial-radix phase comparison on higher shells)."
           }
         ],
@@ -321835,7 +322001,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
-            "sha256": "4ba01ad43a52e37adf4d7b70e987e0645323ecffd591b753fe2f65b7451ddc0d",
+            "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
             "locator": "Proposition (Uniform order-\\(257^2\\) virtual-pair bound in one ordinary layer)."
           },
           {
@@ -321861,7 +322027,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
-            "sha256": "4ba01ad43a52e37adf4d7b70e987e0645323ecffd591b753fe2f65b7451ddc0d",
+            "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
             "locator": "Proposition (Exact separation and promotion profiles at prime 257)."
           },
           {
@@ -321887,7 +322053,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
-            "sha256": "4ba01ad43a52e37adf4d7b70e987e0645323ecffd591b753fe2f65b7451ddc0d",
+            "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
             "locator": "Proposition (Certified virtual-energy screening of finite exceptional shells)."
           },
           {
@@ -321928,7 +322094,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
-            "sha256": "4ba01ad43a52e37adf4d7b70e987e0645323ecffd591b753fe2f65b7451ddc0d",
+            "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
             "locator": "Proposition (Large primitive mass with exact short-block ratios)."
           },
           {
@@ -321954,7 +322120,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
-            "sha256": "4ba01ad43a52e37adf4d7b70e987e0645323ecffd591b753fe2f65b7451ddc0d",
+            "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
             "locator": "Proposition (Exact effect of relative rotations at \\(257^3\\))."
           },
           {
@@ -321980,7 +322146,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
-            "sha256": "4ba01ad43a52e37adf4d7b70e987e0645323ecffd591b753fe2f65b7451ddc0d",
+            "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
             "locator": "Proposition (Conditional high moments across separated factorial blocks)."
           }
         ],
@@ -322001,7 +322167,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
-            "sha256": "4ba01ad43a52e37adf4d7b70e987e0645323ecffd591b753fe2f65b7451ddc0d",
+            "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
             "locator": "Proposition (Sparse factorial-radix estimate with the exact boundary term)."
           }
         ],
@@ -322022,7 +322188,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
-            "sha256": "4ba01ad43a52e37adf4d7b70e987e0645323ecffd591b753fe2f65b7451ddc0d",
+            "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
             "locator": "Proposition (Combined terminal moments and interior digit separation)."
           },
           {
@@ -322048,7 +322214,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
-            "sha256": "4ba01ad43a52e37adf4d7b70e987e0645323ecffd591b753fe2f65b7451ddc0d",
+            "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
             "locator": "Proposition (Exact absolute digit transfer with disjoint anchor laws)."
           },
           {
@@ -322089,7 +322255,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
-            "sha256": "4ba01ad43a52e37adf4d7b70e987e0645323ecffd591b753fe2f65b7451ddc0d",
+            "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
             "locator": "Proposition (Joint top-digit rotations of three factorial layers at 41)."
           },
           {
@@ -322754,52 +322920,52 @@
           },
           {
             "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
-            "sha256": "4ba01ad43a52e37adf4d7b70e987e0645323ecffd591b753fe2f65b7451ddc0d",
+            "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
             "locator": "Proposition (Layer separation and overlap-safe virtual energy)."
           },
           {
             "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
-            "sha256": "4ba01ad43a52e37adf4d7b70e987e0645323ecffd591b753fe2f65b7451ddc0d",
+            "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
             "locator": "Proposition (Exact digit transfer by grouping promoted mask differences)."
           },
           {
             "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
-            "sha256": "4ba01ad43a52e37adf4d7b70e987e0645323ecffd591b753fe2f65b7451ddc0d",
+            "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
             "locator": "Proposition (Small integer rows miss the intermediate valuation band)."
           },
           {
             "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
-            "sha256": "4ba01ad43a52e37adf4d7b70e987e0645323ecffd591b753fe2f65b7451ddc0d",
+            "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
             "locator": "Proposition (Factorial-radix phase comparison on higher shells)."
           },
           {
             "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
-            "sha256": "4ba01ad43a52e37adf4d7b70e987e0645323ecffd591b753fe2f65b7451ddc0d",
+            "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
             "locator": "Proposition (Uniform order-\\(257^2\\) virtual-pair bound in one ordinary layer)."
           },
           {
             "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
-            "sha256": "4ba01ad43a52e37adf4d7b70e987e0645323ecffd591b753fe2f65b7451ddc0d",
+            "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
             "locator": "Proposition (Exact separation and promotion profiles at prime 257)."
           },
           {
             "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
-            "sha256": "4ba01ad43a52e37adf4d7b70e987e0645323ecffd591b753fe2f65b7451ddc0d",
+            "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
             "locator": "Proposition (Certified virtual-energy screening of finite exceptional shells)."
           },
           {
             "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
-            "sha256": "4ba01ad43a52e37adf4d7b70e987e0645323ecffd591b753fe2f65b7451ddc0d",
+            "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
             "locator": "Proposition (Large primitive mass with exact short-block ratios)."
           },
           {
             "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
-            "sha256": "4ba01ad43a52e37adf4d7b70e987e0645323ecffd591b753fe2f65b7451ddc0d",
+            "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
             "locator": "Proposition (Exact effect of relative rotations at \\(257^3\\))."
           },
           {
             "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
-            "sha256": "4ba01ad43a52e37adf4d7b70e987e0645323ecffd591b753fe2f65b7451ddc0d",
+            "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
             "locator": "Proposition (Conditional high moments across separated factorial blocks)."
           },
           {
@@ -322809,22 +322975,22 @@
           },
           {
             "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
-            "sha256": "4ba01ad43a52e37adf4d7b70e987e0645323ecffd591b753fe2f65b7451ddc0d",
+            "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
             "locator": "Proposition (Sparse factorial-radix estimate with the exact boundary term)."
           },
           {
             "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
-            "sha256": "4ba01ad43a52e37adf4d7b70e987e0645323ecffd591b753fe2f65b7451ddc0d",
+            "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
             "locator": "Proposition (Combined terminal moments and interior digit separation)."
           },
           {
             "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
-            "sha256": "4ba01ad43a52e37adf4d7b70e987e0645323ecffd591b753fe2f65b7451ddc0d",
+            "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
             "locator": "Proposition (Exact absolute digit transfer with disjoint anchor laws)."
           },
           {
             "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
-            "sha256": "4ba01ad43a52e37adf4d7b70e987e0645323ecffd591b753fe2f65b7451ddc0d",
+            "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
             "locator": "Proposition (Joint top-digit rotations of three factorial layers at 41)."
           },
           {
@@ -322879,7 +323045,7 @@
           },
           {
             "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
-            "sha256": "4ba01ad43a52e37adf4d7b70e987e0645323ecffd591b753fe2f65b7451ddc0d",
+            "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
             "locator": "Proposition (Operator-norm limit for exact-zero virtual relations)."
           }
         ],
@@ -566078,7 +566244,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
-          "sha256": "b621603a15284904c6209c8a90c3ac70769c0f1f7d30e3699bced2ad9ed3fd86",
+          "sha256": "130200c329faf60925beae09abb25c3a47bad17e1bb9e054baa4bb600a8ec9c3",
           "locator": "Proposition (A sharper polynomial projected carry allowance)."
         },
         "dependency_coverage": "complete"
@@ -566092,7 +566258,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
-          "sha256": "b621603a15284904c6209c8a90c3ac70769c0f1f7d30e3699bced2ad9ed3fd86",
+          "sha256": "130200c329faf60925beae09abb25c3a47bad17e1bb9e054baa4bb600a8ec9c3",
           "locator": "Corollary (A finer carry projection can avoid sparse vertical holes)."
         },
         "dependency_coverage": "complete"
@@ -566110,6 +566276,66 @@
           "path": "factorial/ERDOS_404_DEPTH16_FIRST_BOUNDARY.md",
           "sha256": "4d3e09eae824c12525949a33ada8fbb63dcef55a0d7f393a97d47fba39fc05a1",
           "locator": "Corollary (The anchored lower bound after two depth-sixteen lifts at 257)."
+        }
+      },
+      {
+        "id": "FACT-ERDOS404-PROJECTED-SUMSET-DEFECT-BOUND-ROUTE",
+        "premises": [
+          "FACT-ERDOS404-MANY-RESERVOIR-KNESER"
+        ],
+        "conclusion": "FACT-ERDOS404-PROJECTED-SUMSET-DEFECT-BOUND",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
+          "sha256": "130200c329faf60925beae09abb25c3a47bad17e1bb9e054baa4bb600a8ec9c3",
+          "locator": "Proposition (A projected sumset bound for sparse middle defects)."
+        }
+      },
+      {
+        "id": "FACT-ERDOS404-ALL-DIVISIBLE-SPARSE-DEFECT-INDUCTION-ROUTE-KNESER",
+        "premises": [
+          "FACT-ERDOS404-SCALAR-PROJECTED-CARRY-SUPPLY-257",
+          "FACT-ERDOS404-SPARSE-VERTICAL-CARRY-AVOIDANCE",
+          "FACT-ERDOS404-PROJECTED-SUMSET-DEFECT-BOUND"
+        ],
+        "conclusion": "FACT-ERDOS404-ALL-DIVISIBLE-SPARSE-DEFECT-INDUCTION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
+          "sha256": "130200c329faf60925beae09abb25c3a47bad17e1bb9e054baa4bb600a8ec9c3",
+          "locator": "Corollary (A two-digit lifting induction with a polynomial defect bound)."
+        }
+      },
+      {
+        "id": "FACT-ERDOS404-ALL-DIVISIBLE-SPARSE-DEFECT-INDUCTION-ROUTE-DIFFERENCES",
+        "premises": [
+          "FACT-ERDOS404-SCALAR-PROJECTED-CARRY-SUPPLY-257",
+          "FACT-ERDOS404-SPARSE-VERTICAL-CARRY-AVOIDANCE",
+          "FACT-ERDOS404-DOUBLED-DIFFERENCE-DEFECT-BOUND"
+        ],
+        "conclusion": "FACT-ERDOS404-ALL-DIVISIBLE-SPARSE-DEFECT-INDUCTION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
+          "sha256": "130200c329faf60925beae09abb25c3a47bad17e1bb9e054baa4bb600a8ec9c3",
+          "locator": "Corollary (A two-digit lifting induction with a polynomial defect bound)."
+        }
+      },
+      {
+        "id": "FACT-ERDOS404-TERMINAL-FINE-PALETTE-WIDTH-ROUTE",
+        "premises": [
+          "FACT-ERDOS404-EXACT-RELATION-OPERATOR-LIMIT"
+        ],
+        "conclusion": "FACT-ERDOS404-TERMINAL-FINE-PALETTE-WIDTH",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
+          "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
+          "locator": "Corollary (A short terminal interval cannot supply a fine palette)."
         }
       }
     ],
@@ -612893,6 +613119,14 @@
               "locator": "Proposition (Sharp density and quotient tests for many reservoirs).",
               "nodes": [
                 "FACT-ERDOS404-MANY-RESERVOIR-KNESER"
+              ],
+              "role": "mathematical_input"
+            },
+            {
+              "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
+              "locator": "Proposition (A projected sumset bound for sparse middle defects).",
+              "nodes": [
+                "FACT-ERDOS404-PROJECTED-SUMSET-DEFECT-BOUND"
               ],
               "role": "mathematical_input"
             }
@@ -858112,7 +858346,7 @@
         },
         {
           "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
-          "sha256": "b621603a15284904c6209c8a90c3ac70769c0f1f7d30e3699bced2ad9ed3fd86",
+          "sha256": "130200c329faf60925beae09abb25c3a47bad17e1bb9e054baa4bb600a8ec9c3",
           "role": "proof",
           "claims": [
             "FACT-ERDOS404-PROJECTED-CONDITIONAL-MIDDLE-ANCHORS",
@@ -858122,13 +858356,19 @@
             "FACT-ERDOS404-POLYNOMIAL-PROJECTED-CARRY-SUPPLY",
             "CERT-FACT-ERDOS404-DISJOINT-SCALAR-PACKETS-257",
             "FACT-ERDOS404-SCALAR-PROJECTED-CARRY-SUPPLY-257",
-            "FACT-ERDOS404-SPARSE-VERTICAL-CARRY-AVOIDANCE"
+            "FACT-ERDOS404-SPARSE-VERTICAL-CARRY-AVOIDANCE",
+            "FACT-ERDOS404-PROJECTED-SUMSET-DEFECT-BOUND",
+            "FACT-ERDOS404-DOUBLED-DIFFERENCE-DEFECT-BOUND",
+            "FACT-ERDOS404-ALL-DIVISIBLE-SPARSE-DEFECT-INDUCTION",
+            "CERT-FACT-ERDOS404-DOUBLED-DIFFERENCE-CALIBRATION-257",
+            "CERT-FACT-ERDOS404-UNUSED-GUARD-FIBRES-257"
           ],
           "dependencies": [
             "FACT-ERDOS404-MOVABLE-MIXED-TAYLOR-TARGET-BUFFER",
             "FACT-ERDOS404-MANY-RESERVOIR-KNESER",
             "FACT-ERDOS404-SUFFIX-FIXED-BOUNDARY-DIGIT-TRANSFER",
-            "CERT-FACT-ERDOS404-CANDIDATE-PRIME-SIX-DIGITS"
+            "CERT-FACT-ERDOS404-CANDIDATE-PRIME-SIX-DIGITS",
+            "CERT-FACT-ERDOS404-PRIME257-TWO-DIGIT-DEPTH-SIXTEEN"
           ],
           "gaps": [
             "GAP-FACT-ERDOS404-BUFFERED-TERMINAL-HOLES"
@@ -858187,7 +858427,7 @@
             {
               "locator": "Lemma (Disjoint five- and six-digit scalar packets at 257).",
               "kind": "lemma",
-              "line": 569,
+              "line": 570,
               "title": "Lemma (Disjoint five- and six-digit scalar packets at 257).",
               "nodes": [
                 "CERT-FACT-ERDOS404-DISJOINT-SCALAR-PACKETS-257"
@@ -858207,10 +858447,60 @@
             {
               "locator": "Corollary (A finer carry projection can avoid sparse vertical holes).",
               "kind": "corollary",
-              "line": 758,
+              "line": 769,
               "title": "Corollary (A finer carry projection can avoid sparse vertical holes).",
               "nodes": [
                 "FACT-ERDOS404-SPARSE-VERTICAL-CARRY-AVOIDANCE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A projected sumset bound for sparse middle defects).",
+              "kind": "proposition",
+              "line": 836,
+              "title": "Proposition (A projected sumset bound for sparse middle defects).",
+              "nodes": [
+                "FACT-ERDOS404-PROJECTED-SUMSET-DEFECT-BOUND"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Doubled auxiliary differences exclude sparse defects).",
+              "kind": "proposition",
+              "line": 908,
+              "title": "Proposition (Doubled auxiliary differences exclude sparse defects).",
+              "nodes": [
+                "FACT-ERDOS404-DOUBLED-DIFFERENCE-DEFECT-BOUND"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A two-digit lifting induction with a polynomial defect bound).",
+              "kind": "corollary",
+              "line": 986,
+              "title": "Corollary (A two-digit lifting induction with a polynomial defect bound).",
+              "nodes": [
+                "FACT-ERDOS404-ALL-DIVISIBLE-SPARSE-DEFECT-INDUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A one-hole factorial palette repaired by a doubled difference).",
+              "kind": "proposition",
+              "line": 1022,
+              "title": "Proposition (A one-hole factorial palette repaired by a doubled difference).",
+              "nodes": [
+                "CERT-FACT-ERDOS404-DOUBLED-DIFFERENCE-CALIBRATION-257"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Singleton guard fibres on the unused depth-fifteen sites).",
+              "kind": "proposition",
+              "line": 1108,
+              "title": "Proposition (Singleton guard fibres on the unused depth-fifteen sites).",
+              "nodes": [
+                "CERT-FACT-ERDOS404-UNUSED-GUARD-FIBRES-257"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -858833,7 +859123,7 @@
         },
         {
           "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
-          "sha256": "4ba01ad43a52e37adf4d7b70e987e0645323ecffd591b753fe2f65b7451ddc0d",
+          "sha256": "fccfea365486d4d029912a4e871c3b33fb9b6a840dc130015382d3aac852dda3",
           "role": "proof",
           "claims": [
             "FACT-ERDOS404-VIRTUAL-PHASE-ENERGY-TRANSFER",
@@ -858850,7 +859140,8 @@
             "FACT-ERDOS404-COMBINED-INTERIOR-TERMINAL-LOW-ENERGY",
             "FACT-ERDOS404-PAIRED-ANCHOR-ABSOLUTE-DIGIT-TRANSFER",
             "CERT-FACT-ERDOS404-THREE-LAYER-ROTATIONS-41",
-            "FACT-ERDOS404-EXACT-RELATION-OPERATOR-LIMIT"
+            "FACT-ERDOS404-EXACT-RELATION-OPERATOR-LIMIT",
+            "FACT-ERDOS404-TERMINAL-FINE-PALETTE-WIDTH"
           ],
           "dependencies": [],
           "gaps": [
@@ -859004,6 +859295,16 @@
               "title": "Proposition (Operator-norm limit for exact-zero virtual relations).",
               "nodes": [
                 "FACT-ERDOS404-EXACT-RELATION-OPERATOR-LIMIT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A short terminal interval cannot supply a fine palette).",
+              "kind": "corollary",
+              "line": 1141,
+              "title": "Corollary (A short terminal interval cannot supply a fine palette).",
+              "nodes": [
+                "FACT-ERDOS404-TERMINAL-FINE-PALETTE-WIDTH"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -909300,6 +909601,30 @@
           ],
           "statements": [],
           "explanation": "Directed checker or exact witness input for the scoped comparison."
+        },
+        {
+          "path": "factorial/verify_erdos404_sparse_defect_calibration.py",
+          "sha256": "f8bf78586ed58851dc5d27b447503ff75eb35eee2e02e142be323ebd3fda0c30",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-DOUBLED-DIFFERENCE-CALIBRATION-257"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact two-digit palette holes and doubled signed differences in retained factorial mask streams."
+        },
+        {
+          "path": "factorial/verify_erdos404_unused_guard_fibres.cpp",
+          "sha256": "3da6ce9392c0acbdb962f4871e39226775718f09075312a2c005b98641d0331f",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-UNUSED-GUARD-FIBRES-257"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact signed comparisons for the unused sites at the two retained factorial guards."
         }
       ]
     },

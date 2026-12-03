@@ -1,0 +1,111 @@
+#!/usr/bin/env python3
+"""Replay a one-hole palette and doubled-difference repair at prime 257."""
+
+import argparse
+from collections import defaultdict
+from pathlib import Path
+from struct import Struct
+
+
+P = 257
+MIDDLE = P**2
+PACKED_RADIX = P**4
+RECORD = Struct("<III")
+PREFIX_LENGTH = 220_000
+
+
+def read_ranks(path, count=None):
+    with path.open("rb") as source:
+        if count is None:
+            data = source.read()
+        else:
+            data = source.read(RECORD.size * count)
+            if len(data) != RECORD.size * count:
+                raise ValueError(f"{path} has fewer than {count} packed masks")
+    for low, high, limb_bits in RECORD.iter_unpack(data):
+        low += (limb_bits & 1) << 32
+        high += (limb_bits >> 1) << 32
+        if limb_bits > 3 or max(low, high) >= PACKED_RADIX:
+            raise ValueError(f"invalid packed rank in {path}")
+        yield low + PACKED_RADIX * high
+
+
+def buckets(ranks):
+    by_middle = defaultdict(set)
+    for rank in ranks:
+        high, middle = divmod(rank % PACKED_RADIX, MIDDLE)
+        by_middle[middle].add(high)
+    return by_middle
+
+
+def palette_holes(early, middle):
+    left = buckets(read_ranks(early, PREFIX_LENGTH))
+    right = buckets(read_ranks(middle, PREFIX_LENGTH))
+    support = bytearray(MIDDLE)
+    for label, top in left.items():
+        carry = int(label != 0)
+        others = right.get(-label % MIDDLE, ())
+        for a in top:
+            for b in others:
+                support[(a + b + carry) % MIDDLE] = 1
+    return [value for value, seen in enumerate(support) if not seen]
+
+
+def doubled_differences(values, middle):
+    order = middle * P
+    projected = {value % order for value in values}
+    first = {}
+    doubled = set()
+    for a in projected:
+        for b in projected:
+            difference = (a - b) % order
+            label = difference % middle
+            if difference != first.setdefault(label, difference):
+                doubled.add(label)
+    return len(projected), len({value % middle for value in projected}), len(first), doubled
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("early_tile_zero", type=Path)
+    parser.add_argument("middle_stream", type=Path)
+    parser.add_argument("mixed_shifts", type=Path)
+    args = parser.parse_args()
+    holes = palette_holes(args.early_tile_zero, args.middle_stream)
+    if holes != [10803]:
+        raise ValueError(f"unexpected palette holes: {holes}")
+    print(f"Two {PREFIX_LENGTH:,}-record prefixes leave one palette hole: {holes[0]}")
+
+    values = set(read_ranks(args.mixed_shifts))
+    if len(values) != 387:
+        raise ValueError(f"expected 387 mixed shifts, found {len(values)}")
+    expected = [(386, 183, 257, 257, True), (387, 386, 59191, 43277, True),
+                (387, 387, 148731, 648, False), (387, 387, 149379, 4, False),
+                (387, 387, 149383, 0, False), (387, 387, 149383, 0, False),
+                (387, 387, 149383, 0, False)]
+    for exponent, target in enumerate(expected, 1):
+        points, labels, differences, doubled = doubled_differences(values, P**exponent)
+        result = points, labels, differences, len(doubled), 0 in doubled
+        if result != target:
+            raise ValueError(f"unexpected difference profile at p^{exponent}: {result}")
+        print(f"p^{exponent}: points, labels, differences, doubled, doubled zero = {result}")
+        if exponent == 3:
+            clique = (0, 7_741_445, 2_031_104)
+            if any((a - b) % P**exponent not in doubled for a in clique for b in clique if a != b):
+                raise ValueError("the doubled directions miss a difference of the three middle labels")
+        if exponent == 4 and not any(value % P for value in doubled):
+            raise ValueError("the doubled directions contain no unit")
+
+    witnesses = defaultdict(set)
+    for value in sorted(values):
+        witnesses[value % MIDDLE].add(value % (P * MIDDLE))
+    for label, shifts in sorted(witnesses.items()):
+        if len(shifts) >= 2:
+            a, b = sorted(shifts)[:2]
+            print(f"Repair witnesses: {a} and {b} modulo p^3, middle label {label}")
+            return
+    raise ValueError("no mixed pair gives doubled zero")
+
+
+if __name__ == "__main__":
+    main()
