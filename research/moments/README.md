@@ -1279,6 +1279,10 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | The full profile-sensitive interval comparison extends the adjoining three-cell cover | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_INTERVAL.md) |
 | The unrestricted direct three-cell comparison reaches 12249/16000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_INTERVAL.md) |
 | Balanced low-influence three-candidate plurality attains the limiting optimum through 12249/16000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_INTERVAL.md) |
+| The full profile-sensitive interval comparison extends the adjoining three-cell cover | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_INTERVAL.md) |
+| The unrestricted direct three-cell comparison reaches 3063/4000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_INTERVAL.md) |
+| Balanced low-influence three-candidate plurality attains the limiting optimum through 3063/4000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_INTERVAL.md) |
+| Transfer spectra and all rotated affine-regret bounds admit an abstract rightmost contact | Internal result | proved | [Source](../plurality-stability/THREE_CELL_POSTERIOR_HEAD_CLIPPING.md) |
 | Clipping all labels together strengthens the affine-regret transfer constraint | Internal result | proved | [Source](../plurality-stability/THREE_CELL_POSTERIOR_HEAD_CLIPPING.md) |
 | Joint posterior moment clipping excludes twelve whole broad-band heads | Internal result | proved | [Source](../plurality-stability/THREE_CELL_POSTERIOR_HEAD_CLIPPING.md) |
 | An explicit regret neighborhood forces a transverse central winner chart | Internal result | proved | [Source](../plurality-stability/THREE_CELL_POSTERIOR_HEAD_CLIPPING.md) |

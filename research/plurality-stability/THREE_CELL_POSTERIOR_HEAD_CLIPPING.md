@@ -252,3 +252,193 @@ graph and exterior estimates compatible with the local
 interface gap. The compact-core test (B17) with the added
 rows (PH3) still requires a strict margin on its entire
 distant domain.
+
+## A right-contact obstruction in the spectral relaxation
+
+The absolute and transfer spectra, (CSP20) at every orientation,
+Parseval and every stated anchor can coexist with a rightmost contact
+and a whole interval of apparent failure in the spectral relaxation.
+The following example makes explicit where pointwise assignment enters.
+
+Let \(t=1_T\) be the regular three-sector simplex in the plane,
+\(t_m=\Pi_m t\), and \(w_m=\|t_m\|_2^2\). Known coefficients from its
+exact noise-stability formula are
+\[
+ w_1=\frac9{8\pi},\quad
+ w_2=\frac9{16\pi^2},\quad
+ w_3=\frac9{64\pi},\quad
+ w_4=\frac{15}{64\pi^2},\quad
+ w_5=\frac{297}{5120\pi}.
+\]
+In particular each is strictly positive.
+Let \(77/100<a<b\), with \(b\in[79/100,91/100]\), and set
+\[
+ d_\epsilon(s)=\epsilon s(1-s)(s-a)(s-b).
+\]
+Prescribe \(v_m=w_m-[s^m]d_\epsilon(s)\) for positive degrees.
+For sufficiently small positive \(\epsilon\), all these weights are
+nonnegative, with degrees one through four strictly positive.
+Because \(d_\epsilon(1)=0\), their sum is \(2/3\).
+A profile with weights \(v_m\) satisfies the simplex upper comparison
+at every lower anchor \(s<a\) and every upper anchor \(s>b\).
+It has a strict surplus on \((a,b)\) and ties at \(b\), with
+\[
+ d_\epsilon'(b)=\epsilon b(1-b)(b-a)>0.
+\]
+Thus it satisfies the rightmost-contact derivative inequality, with
+strictness, while representing a strict interval of abstract failure.
+
+Define a balanced \(L^2(\gamma_2)^3\) vector \(f\) as follows.
+Take \(\Pi_0 f=(1,1,1)/3\) and
+\[
+  f_m=\sqrt{v_m/w_m}\,t_m\quad(1\le m\le4),\qquad
+  f_m=t_m\quad(m\ge6).
+\]
+For \(m=5\), use an orthogonal copy \(u_5\) of the three target
+coefficient vectors. In detail the degree-five planar Hermite
+space has dimension six. The three vectors \(t_{5,i}\) have
+equal norm \(\sqrt{w_5/3}\), sum to zero, and have mutual inner
+products \(-w_5/6\). Their span therefore has dimension two.
+Take two orthonormal degree-five functions of angular order three
+and on them place three vectors \(u_{5,i}\) of norm \(\sqrt{w_5/3}\)
+at mutual angles \(120^\circ\). This angular subspace can be obtained
+by projecting the real and imaginary parts of
+\(|y|^2(y_1+iy_2)^3\) onto degree five. The projections preserve angular
+order and their top-degree terms, so they are nonzero and span that
+two-dimensional space. Every 120-degree sector has zero Fourier
+coefficient of angular order three. Hence the chosen vectors are
+perpendicular to every rotated simplex degree-five coefficient,
+including \(t_{5,j}\). They have the same Gram matrix and zero sum.
+Put
+\[
+  f_5=\cos\theta\,t_5+\sin\theta\,u_5 .
+\]
+Then \(\|f_5\|^2=w_5=v_5\), each label has its required individual
+degree-five norm, and \(W_5(e)=2w_5(1-\cos\theta)\) for \(e=f-t\).
+The transfer mass in the first four degrees is
+\[
+  U_\epsilon=\sum_{m=1}^4 w_m(\sqrt{v_m/w_m}-1)^2=O(\epsilon^2).
+\]
+For sufficiently small \(\epsilon\), choose the angle by
+\(2w_5(1-\cos\theta)=2\epsilon-U_\epsilon\), which is in
+\((0,2w_5)\). Thus the total transfer mass is exactly \(2\epsilon\).
+
+Each \(f_i\) has mean \(1/3\) and squared norm \(1/3\), since its
+positive-degree squared norms are \(v_m/3\) and these sum to \(2/9\).
+The label sum is one since the positive-degree vectors sum to zero.
+The absolute and transfer spectral identities, including each
+same-degree polarization and Cauchy–Schwarz condition, hold for
+these actual \(L^2\) vectors. The first-moment matrix is a positive
+scalar multiple of the reference's first-moment matrix, so it
+satisfies the aligned positive-semidefinite gauge. Moreover the
+algebraic overlap matrix with the simplex has the exact entries
+\[
+  \langle f_i,t_i\rangle=\frac13-\frac{\epsilon}{3},\qquad
+  \langle f_i,t_j\rangle=\frac{\epsilon}{6}\quad(i\ne j).
+\]
+Indeed each positive-degree mixed Gram matrix is a nonnegative
+scalar multiple of that of \(t_m\). Its aggregate trace, including
+the constant degree, is \(1-\epsilon\) by the exact norm identity.
+Equal diagonal and off-diagonal entries and the label sum give
+the two claimed values. Thus all overlap entries are nonnegative,
+and the exact algebraic mismatch is
+\(1-\langle f,t\rangle=\epsilon=\frac12\|f-t\|_2^2\).
+
+The affine regret is interpreted by its linear algebraic formula
+\[
+ R_{\rm aff}=\frac{2\sqrt{2\pi}}3
+                    [w_1-\langle f_1,t_1\rangle].
+\]
+Since \(v_1=w_1-\epsilon ab\), the elementary square-root inequality
+gives
+\[
+ 4\phi(0)R_{\rm aff}
+ =\tfrac83(w_1-\sqrt{v_1w_1})
+ \ge \tfrac43 ab\,\epsilon >\tfrac45\epsilon .
+\]
+For every trial \(q\in(0,1)\),
+\[
+ \sqrt{1-q}\sum_m q^m W_m(e)
+ \le U_\epsilon+2\epsilon\max_{q\in(0,1)}\sqrt{1-q}\,q^5
+ \le U_\epsilon+\frac{2\epsilon}{\sqrt{11}}
+ <\tfrac45\epsilon
+\]
+when \(\epsilon\) is small. The maximum is at \(q=10/11\).
+This proves all the aligned CSP20 inequalities, together with the
+absolute stability constraints and the exact nonnegative algebraic
+overlap bookkeeping above.
+
+Pointwise assignment feasibility fails. If \(f\) were
+a simplex-valued fractional assignment, its individual mean and
+squared norm would force each component to be an indicator almost
+surely. But \(f_i-t_i\) is a polynomial of degree at most five,
+nonzero for at least one label by its first moment. A continuous
+nonconstant polynomial cannot take values in \(\{-1,0,1\}\) almost
+surely under a full-support Gaussian measure. This establishes failure of pointwise assignment feasibility.
+[Exact simplex stability](check_three_cell_signed_contact_coupled.py)
+
+### Rotated spectral probes
+
+The same construction satisfies (CSP20) against every rotated reference
+\(t^\theta\), after choosing \(\epsilon\) small enough uniformly in
+\(\theta\) and in the trial rate \(q\). In fact
+\(f_m=c_m t_m\) for \(m\le4\), with \(c_m-1=O(\epsilon)\).
+In degree five the target component is \(c_5t_5\), where
+\(c_5=\cos\theta_{\rm aux}\) and \(c_5-1=O(\epsilon)\); the orthogonal
+component has zero inner product against any rotated target by the
+angular choice above. If \(e=f-t\), the cross term upon expanding
+\(Q_q(f-t^\theta)\) around \(t-t^\theta\) is therefore
+\[
+ 2\sum_{m=1}^5 q^m(c_m-1)
+                         [w_m-\langle t_m,t_m^\theta\rangle].
+\]
+The representation of physical rotations on chaos \(m\) has angular
+orders at most \(m\). Thus the bracket is at most \(m^2w_m\theta^2/2\)
+for \(\theta\) measured near the identity. The cross term is
+\(O(\epsilon\theta^2)\), uniformly in \(q\). Also
+\[
+ 4\phi(0)\bigl(R_\theta(f)-R_\theta(t)\bigr)
+   =\tfrac83 w_1(1-c_1)\cos\theta
+   \ge \tfrac43 ab\,\epsilon\cos\theta
+\]
+whenever \(\cos\theta\ge0\), since the degree-one vectors transform
+linearly under rotation. The aligned transfer contribution is at
+most \((1/20+2/\sqrt{11})\epsilon\) for small \(\epsilon\).
+Since \((4/3)ab>4/5\), fix a sufficiently small angular neighborhood
+of zero so that the added regret dominates this transfer contribution
+and the cross term. In that neighborhood apply the true comparison
+between \(t\) and \(t^\theta\) to the unchanged term.
+
+Away from that neighborhood the true inequality
+\[
+ \sqrt{1-q}\,Q_q(t-t^\theta)\le4\phi(0)R_\theta(t)
+\]
+has strict and uniform slack. To see pointwise strictness in its
+mass-price proof, fix any finite posterior center and any unit
+centered price direction \(v\). Equality in the bound on the
+second derivative would require first that
+\(\max v_i-\min v_i=\sqrt2\), so \(v\) has the two opposite
+nonzero entries of a binary contrast and a strictly intermediate
+third entry. The directional derivative of the maximum takes
+that intermediate value on a set of positive posterior probability,
+since each of the three affine winner regions has interior at
+finite prices. It therefore fails the equality condition in the
+Gaussian bound using the extreme derivative values on the two
+sign half-lines. This proves a strictly smaller Hessian at each
+finite price. Testing the nonzero price proportional to the
+posterior mass difference gives a strict bound wherever those
+masses differ. For \(0<q<1\) and nonzero reference rotation, they
+differ on a set of positive Gaussian probability by injectivity
+of \(T_{\sqrt q}\). At \(q=0,1\) the displayed left side is zero
+by balance and bounded \(L^2\) norm, respectively. The right
+side is positive away from the identity. Continuity on the
+compact product of trial rates and angles away from the identity
+gives the claimed uniform slack. The perturbed expressions
+converge uniformly there to the true ones, so they preserve
+the inequality for sufficiently small \(\epsilon\).
+
+Hence positive Hermite weights, their exact shared transfer spectra,
+the complete aligned and rotated affine-regret spectral family,
+nonnegative overlap bookkeeping, and all lower and conditional upper
+anchors still permit this abstract interior contact. Realizability
+of label functions is the missing restriction.

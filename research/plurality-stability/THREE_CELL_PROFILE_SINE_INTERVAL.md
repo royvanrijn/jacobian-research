@@ -47,3 +47,25 @@ Both support roots are the full sine cube times the normalized complementary amp
 ~~~sh
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_profile_sine_interval.py
 ~~~
+
+## Wider adjoining interval through 3063/4000
+
+A second direct comparison covers the entire interval
+\[
+ [1531/2000,3063/4000]=[0.7655,0.76575].
+\]
+The three support certificates use the same interval-specific modal comparison throughout.
+
+| Stage, zero-based | Sine gain \(q\) | Amplitude cutoff \(A_0\) | Priced boxes | Analytic boxes | Largest directed upper bound |
+|---:|---:|---:|---:|---:|---:|
+| 7 | \(9/5\) | \(3/20\) | 133 | 28 | 2.242162289 |
+| 18 | \(12/5\) | \(49/500\) | 218 | 48 | 2.244187687 |
+| 28 | \(53/20\) | \(57/500\) | 265 | 50 | 2.249940487 |
+
+The first two supports use unconditional low-raw cutoffs \(31/200\) and \(51/1000\), respectively. The last uses the projected mean bound on the small-amplitude branch. Twenty of its priced boxes are replayed with the verifier's finer radial and simplex grids. The three dyadic root covers have no unresolved leaves. The final finite norm plus its tail is below \(1.987276634\) after 35 gain updates, so the profile comparison is strict for every nonconstant balanced width profile throughout this closed interval. In combination with the existing lower comparisons, this gives unrestricted simplex optimality and uniqueness for \(0<\rho\le3063/4000\).
+
+[Exact wider interval receipt](three_cell_profile_sine_interval_to76575_verification.json.xz)
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_profile_sine_interval.py --receipt research/plurality-stability/three_cell_profile_sine_interval_to76575_verification.json.xz
+~~~
