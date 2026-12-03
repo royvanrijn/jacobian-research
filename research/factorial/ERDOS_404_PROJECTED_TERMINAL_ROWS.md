@@ -2127,6 +2127,65 @@ complement its eigenvalues are at least \(-L\).
 Decomposing the indicator into these two parts gives
 \(0\ge |V||J|^2/M-L(|J|-|J|^2/M)\), which proves the bound.
 
+**Proposition (Pairwise defects with a weighted compatibility error).**
+Let \(G\) have order \(Q=qM\), let \(H\) be the fine
+subgroup of order \(M\), and put \(V=H\setminus(T-T)\) for
+the omitted shifts \(T\) of an independent fine palette.
+Let \(L\) bound the absolute values of the nonprincipal
+Fourier coefficients of \(1_V\) on \(H\). Draw two
+independent carry and auxiliary mask pairs \((X,I)\)
+and \((X',I')\) from the product of their probability laws.
+Write \(Z=X-a_I,\ Z'=X'-a_{I'}\), where \(a_I\) is the
+actual auxiliary value. Write \(\pi\) for the coarse
+projection. For \(\pi Z=\pi Z'\), call the pair compatible
+if a common witness at the coarse label
+\[
+             \pi Z+\pi(a_{I\cap I'})
+\]
+can avoid \(I\triangle I'\) and the palette sites.
+Let \(\epsilon\) be the probability of incompatibility
+conditioned on \(\pi Z=\pi Z'\), and let \(W_f,W_c\)
+be the fine and coarse squared Fourier masses of \(Z\)
+with the unnormalized transform. If every carry fails,
+then
+\[
+                 L W_f \ \ge\ (|V|-M\epsilon) W_c .
+\]
+This test allows a prescribed probability of incompatibility
+among the pairs that actually collide in the coarse quotient.
+
+Indeed for a compatible pair choose the shared witness
+\(w\) at the displayed label. Appending \(I\setminus I'\)
+or \(I'\setminus I\) to \(w\) uses distinct sites.
+The two fine residuals are
+\(Z-w+a_{I\cap I'}\) and \(Z'-w+a_{I\cap I'}\).
+They lie in \(T\) if both targets fail, so \(Z'-Z\notin V\).
+In particular a robust prior witness can test compatibility
+by the per-layer sizes of the symmetric difference,
+regardless of the number of sites the masks share.
+
+For the estimate let \(r_b(z)\) be the unnormalized
+probability of \(Z\) at fine lift \(z\) above coarse label
+\(b\), and \(\alpha_b=\sum_z r_b(z)\).
+The quadratic form of the adjacency operator with shifts
+in \(V\) on \(r_b\) is at least
+\[
+  |V|\alpha_b^2/M
+    -L\left(\sum_z r_b(z)^2-\alpha_b^2/M\right).
+\]
+Its sum over \(b\) is the probability that \(Z'-Z\in V\).
+Under failure this is at most
+\(\epsilon\sum_b\alpha_b^2\).
+Parseval gives \(W_c=q\sum_b\alpha_b^2\) and
+\(W_f=Q\sum_{b,z}r_b(z)^2-W_c\), proving the claim.
+For singleton omissions \(|V|=M-1\) and \(L=1\).
+For the 204-hole calibration, \(|V|=35288\), \(M=66049\)
+and \(L=950\). As one example, an overlap ratio below 36
+is still sufficient there with \(\epsilon\le1/100\).
+A growing-depth estimate on the conditional incompatibility
+is a separate requirement.
+
+
 ### The size of an edge set needed for a cycle argument
 
 **Proposition (Sparse auxiliary directions allow defects in every projected class).**
@@ -3537,6 +3596,83 @@ Its side condition still holds since \(j=O(m)\). This
 reduces the number of required labels by \(p^{\Omega_p(m)}\)
 while retaining a deficit allowance of
 \(\exp(\Omega_p(rm))\) within that smaller coset.
+
+**Proposition (The defect allowance from a reserved factorial site).**
+Use the same simultaneous-witness assumptions in the group of
+order \(qM\). Reserve a further site after the carry cut, disjoint
+from the palette and auxiliary masks, and exclude it from each
+common coarse witness. Let \(w\) be its normalized weight and
+\(\eta\) any law on the actual carries \(X\). Write \(\eta'\) for
+the law of a sample from \(\eta\) minus an independent fair choice
+between \(0\) and \(w\). Put \(B=tq-|S|\). If every carry in \(X\)
+fails even with the reserved site available, and \(kw\) generates
+\(H\) for some positive integer \(k\), then
+\[
+                          B\ge \frac{|S|}{tk}.
+\]
+Whether or not such a \(k\) exists, failure also implies
+\[
+ B\;\ge\;(1-t/M)|S|
+       \min_{\chi|_H\ne 1}(1-|\widehat{\eta'}(\chi)|^2).
+\]
+
+Indeed, all translated carries \(X'=X-\{0,w\}\) must then fail
+with the reserved site excluded. The common-witness argument gives
+\(|S-X'|\le tq\). For any \(x,y\in X'\) the two translates
+\(S-x\) and \(S-y\) each have size \(tq-B\) inside \(S-X'\).
+Thus \(|S\mathbin{\triangle}(S+(x-y))|\le 2B\). In particular
+this applies to \(x-y=w\). The triangle inequality under
+translation gives \(|S\mathbin{\triangle}(S+kw)|\le 2kB\).
+If \(kw\) generates \(H\), every occupied fibre of \(S\) is
+a nonempty proper subset of a cycle of length \(M\) under
+that translation. Each thus contributes at least two points
+to the symmetric difference. There are at least \(|S|/t\)
+occupied fibres, giving the first inequality.
+
+Alternatively, average the symmetric difference over independent
+samples from \(\eta'\). With the unnormalized transform on
+\(1_S\), Parseval gives
+\[
+ B\ge \frac1{qM}\sum_\chi |\widehat{1_S}(\chi)|^2
+                          (1-|\widehat{\eta'}(\chi)|^2).
+\]
+The energy on characters trivial on \(H\), divided by \(qM\),
+is \(M^{-1}\sum_c |S\cap\pi_q^{-1}(c)|^2\le t|S|/M\).
+The stated bound follows.
+
+The same argument permits pairwise witnesses if \(t\)
+is an upper bound on the size of any fine difference
+clique with differences in \(T-T\), for the omitted
+palette \(T\). The pairwise difference argument then
+gives \(|S-X'|\le tq\) directly. Shared auxiliary sites
+can be cancelled using the shifted coarse witness
+in the weighted pairwise test above. The reserved site
+must still be excluded from every such witness.
+
+At prime \(257\), use the geometric block schedule and write
+\(e_*=J(N-1)-J(E)\) at the suffix cut \(E\). A site
+\(N-1-d\) has normalized valuation \(e_*-J(d)\), including
+at overdivisible boundaries. Since \(q=p^{e_*+s_i}\), take
+\(k=p^{s_i+J(d)}\) to get \(v_p(kw)=v_p(q)\), so \(kw\)
+generates the fine subgroup.
+
+For all sufficiently large blocks, choose the site in the
+disjoint reverse intervals used in the
+[moving reverse chain](ERDOS_404_VIRTUAL_PHASE_ENERGY.md#a-phase-test-uniform-also-at-overdivisible-boundaries).
+Each lies outside the frozen tail and after the carry cut,
+and contains unprotected ordinary layers. Choose one surviving
+site there after inherited deletions, charge its exclusion to
+the block, and choose the other masks from its complement.
+This consumes one additional deletion charge in the chosen
+layer, provided the inherited schedule has that spare charge.
+The reverse distance is \(O_p(r/\log r)\), so a defect
+\(B<(|S|/t)p^{-s_i-J(d)}\) is sufficient. If the entire
+fixed moving-chain pool can be charged instead, replace the
+fair site by its translation menu. The spectral inequality
+still holds and the cited proposition gives a fine-character
+gap of \(p^{-O_p(r/\log r)}\).
+Both estimates still require an auxiliary support near the
+stated saturation level and the compatible palette.
 
 **Proposition (Cycle completion from one coarse auxiliary coset).**
 Work in \(\mathbb Z/(qM)\mathbb Z\), where \(q,M\) are

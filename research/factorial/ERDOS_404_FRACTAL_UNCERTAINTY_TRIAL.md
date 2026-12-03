@@ -498,6 +498,218 @@ jump has size \(g\) has \(j-e=g\); its guaranteed factor
 has coefficient \(p^{-2g}\). The product still needs a
 bound on the phase losses along the weighted paths.
 
+**Proposition (A spare factorial gives a controlled loss on a branching digit).**
+Let \(P=p^j\), with \(p\) odd, and \(Q_0=PH\) with
+\(p\mid H\). Suppose a tile in its local factorial units
+has legal choices covering modulo \(pP\), and a disjoint
+spare site of value \(d\) with \(e=v_p(d)<j\).
+There is a choice of one legal representative \(x_b\)
+over each \(b\bmod P\) such that every integer
+\[
+                       c_b=(x_{b-\bar d}-x_b+d)/P
+\]
+is a unit modulo \(p\). Moreover their residues include
+each nonzero digit at least \(P/p\) times. This choice
+does not depend on the entering Fourier prefix.
+
+To construct the representatives, take one cycle of
+\(b\mapsto b-\bar d\), of length \(k=p^{j-e}\).
+Its \(c_b\bmod p\) must add to \(d/p^e\bmod p\).
+Any list with that sum is possible: varying the next digit
+of each \(x_b\) changes the list by a cyclic difference,
+and cyclic differences give exactly the lists of sum zero.
+Assign \(k/p\) copies of each nonzero digit. Their sum
+is zero in \(\mathbb F_p\). Fill the remaining \(k/p\)
+positions with nonzero digits whose sum is \(d/p^e\).
+For a single position the prescribed sum is a unit.
+For two or more positions choose all but the last two,
+then write the remaining sum as the sum of two nonzero
+digits, possible for every odd \(p\).
+Do this on each cycle, and use the cover modulo \(pP\)
+to realize the resulting \(x_b\). At \(p=257\), the
+[robust parity alphabets](ERDOS_404_PROJECTED_TERMINAL_ROWS.md#positive-local-alphabets-for-two-and-three-digits)
+provide this freedom for \(j=1,2\), with \(e=0\) for any
+spare site in their valuation layer. They work in the
+terminal layer at every \(p^3\)-divisible endpoint after
+up to 38 deletions in the parity bank.
+
+Write \(\lambda\) for the uniform law on the \(x_b\)
+and \(\rho_d\) for the fair bit on the spare.
+In the alias of \(t\bmod H\) the squared mass of
+\(\lambda*\rho_d\) is \(1-E(t)\), where
+\(E(t)=P^{-1}\sum_b\sin^2(\pi t c_b/H)\).
+For \(t=t_0+uH/p\), the uniform mean of \(E(t)\) over
+\(u\in\mathbb F_p\) is exactly \(1/2\), since every
+\(c_b\) is a unit. For two distinct digits \(u,v\),
+\[
+ E(t_0+uH/p)+E(t_0+vH/p)\ \ge\
+            \Delta_p=\frac{p^2-1}{6p^2}.
+\]
+In fact \(\sin^2 x+\sin^2(x+y)\ge1-|\cos y|\).
+The \(P/p\) occurrences of each nonzero digit give
+a lower bound \(p^{-1}\sum_{l=1}^{p-1}(1-|\cos(\pi l/p)|)\).
+Using \(1-|\cos(\pi x)|\ge 2\|x\|^2\) gives \(\Delta_p\).
+For any distribution \(\kappa\) of the entering digit
+the expected squared mass is therefore at most
+\[
+               1-\frac{\Delta_p}{2}
+                       \left(1-\sum_u\kappa(u)^2\right).
+\]
+This follows by averaging the pairwise inequality over two
+independent draws from \(\kappa\) and discarding the
+nonnegative contribution of equal draws.
+
+[Exact replay](verify_erdos404_branching_digit.py) reconstructs
+one physical mask per coarse label after removing the first
+38 offsets of either parity. For each of the two guard
+precisions it checks all labels and their promoted unit
+shifts using actual factorial weights at \(N=p^3\)
+and \(N=p^5\). The replay illustrates the representative
+selection; arbitrary deletions and the other boundaries
+use the parity theorem.
+
+
+**Corollary (A tail estimate suffices for transfer through branching pairs).**
+Take disjoint coarse transversals on ordered valuation
+digit blocks below a fixed alias cutoff. Use disjoint
+pairs of consecutive, adjacent digit blocks, with a
+spare as in the proposition in the lower-valuation
+member of each pair. The positions of both members
+must be wholly in the free lifts above the fixed alias.
+A probability law on those lifts is obtained by the
+no-spare squared Fourier product, normalized by its
+alias mass. In increasing order of frequency digits,
+each block is sampled conditionally using the squared
+Fourier amplitudes of its own transversal. Orthogonality
+makes these probabilities sum to one on the block;
+digits in uncovered positions are uniform. Factors
+whose digits are fixed by the alias are constants. If
+the fixed alias ends within a block, first sample the
+remaining digits of that block using its conditional
+normalized squared amplitudes. Zero-mass aliases can
+be discarded.
+
+Within a pair, expose all but the highest digit of
+the earlier sampled block. The distribution
+\(\kappa\) of that last digit is now determined
+conditionally on the exposed prefix. It is the last
+digit of \(t\bmod H\) in the spare formula for the
+next block by adjacency. Call a pair good on this
+path if \(1-\sum_u\kappa(u)^2\ge\varepsilon\) at
+that step, for fixed \(0<\varepsilon\le1\). Put
+\(\delta=\varepsilon\Delta_p/2\).
+If \(N_{\rm good}\) counts good pairs on the no-spare
+path, the ratio of alias mass with spares to that without
+spares is at most
+\[
+          (1-\delta)^T
+         +\Pr_{\rm no\text{-}spare}(N_{\rm good}<T)
+          \qquad(T\in\mathbb Z_{\ge0}).
+\]
+Indeed the squared factor of the spare in the pair
+lies in \([0,1]\). Its conditional expectation given the
+prefix is at most \(1-\delta\) on the good event, by
+first integrating the lower-valuation block and then
+the single entering digit. Prior spare factors are
+determined by that prefix. Iterating conditional expectations
+shows that the expectation of the product of spare factors
+divided by \((1-\delta)^{N_{\rm good}}\) is at most one.
+Split the expected product at the stated threshold.
+The matrices and choices here apply to the actual legal
+tile masks. The estimate needs a growing-depth bound
+on low-good-count paths for an available allocation.
+
+
+If the spare and transversal pools are also disjoint
+from the actual intermediate strips, the path bound can
+be inserted before taking their
+[joint carry moments](#aligned-strips-in-the-intermediate-suffix).
+For an alias \(t\), let \(U_t>0\) be the raw mass without
+spares, \(A_t\) the upper bound above for its mass ratio,
+and \(D_t\) the peak of its no-spare squared spectrum
+divided by its mean. Write \(Z(a)\) for the actual joint
+squared carry and intermediate-mask amplitude and set
+\(M_{k,t}=\mathbb E_t Z(a)^k\) for the uniform moment on
+the alias. Hölder gives the absolute bound
+\[
+  \sum_{a\ {\rm in}\ t}
+       |\widehat{\lambda*\rho}(a)|^2 Z(a)
+     \ \le\ U_t A_t^{\,1-1/k}
+                   D_t^{\,1/k} M_{k,t}^{\,1/k}.
+\]
+Indeed the total post-spare mass is at most \(U_t A_t\)
+and the weighted \(k\)-moment is at most
+\(U_tD_t M_{k,t}\), since each spare modulus is at most
+one. This keeps the gain from the branch loss without
+asserting a separate density cap after normalization
+by the smaller mass. To apply the overlap test one
+must bound the sum over actual fine aliases and retain
+the common witnesses for the participating masks.
+
+
+**Corollary (Uniform primitive-alias contraction at the two-layer calibration).**
+Take \(p=257\), \(h\ge2\), and a two-layer factorial window ending
+at a positive endpoint divisible by \(p^{\max(3,h)}\),
+in units of \((N-2p)!\) and at precision \(Q=p^{h+1}\).
+Use two one-digit transversals, with the later layer
+covering modulo \(p^h\) in its own units, and a disjoint
+spare from the earlier layer. At every primitive prefix
+\(t_0\bmod p^{h-1}\), their squared Fourier mass on
+\(a\equiv t_0\bmod p^{h-1}\) is at most
+\[
+                        1-\tfrac38\Delta_p.
+\]
+The complete choice of masks is the same at all the
+primitive prefixes for the given boundary and deletions.
+The earlier layer allows any 131 removals, using the
+robust two-digit cover on any 125 sites plus one spare.
+The later layer allows any 132 removals for \(h=2\),
+or any 38 in its selected parity for \(h=3\).
+For \(2\le h\le8\) it also suffices to retain the
+[uniform terminal one-layer cover](ERDOS_404_DENSE_PRIMARY_FIBRES.md)
+through depth eight. Its masks still cover modulo \(p^h\)
+at each \(p^h\)-divisible endpoint because the local factorial
+products there agree modulo \(p^h\) with the specialization
+at zero.
+
+Use the earlier layer's cover to obtain the extra digit
+for the spare construction. Choose the later witnesses
+with values \(x_b=b+p^{h-1}b^2\bmod p^h\) in their own
+units. The later embedding multiplies frequencies in
+those units by a unit. Thus at a fixed primitive prefix
+we may take that local frequency to be \(t+p^{h-1}u\)
+with \(1\le t<p^{h-1}\) and \(p\nmid t\).
+Its squared Fourier amplitudes over \(u\)
+are the probabilities of the entering digit in the
+branching estimate. Write \(\alpha=t/p^{h-1}\).
+The transform is the normalized discrete Fourier
+transform of
+\(\exp(2\pi i(t b^2+\alpha b)/p)\) for \(b\in\mathbb F_p\),
+using the representatives \(0,\ldots,p-1\).
+The normalized transform of the quadratic factor has
+absolute value \(p^{-1/2}\) in each slot: in its squared
+sum, grouping pairs by their difference kills all
+nonzero differences by orthogonality because \(2t\ne0\).
+
+For the linear factor, subtract the nearest integer
+from \(\alpha\) to permute the slots. The absolute
+zero-slot amplitude is at most one. For the slots
+indexed by \(\pm k\), \(1\le k\le128\), its geometric
+sum and the inequality
+\(|\sin(\pi y/p)|\ge 2\|y/p\|\) show that the
+absolute amplitude is at most \(1/(2k-1)\).
+The \(\ell^1\) mass of this transform is bounded by
+\(1+2\sum_{k=1}^{128}1/(2k-1)<8\), a rational inequality.
+Convolving the two transforms gives squared probability
+at most \(64/257<1/4\) in every slot. Hence
+\(1-\sum_u\kappa(u)^2>3/4\), and the spare bound proves
+the claim. In this calculation each representative
+is specified modulo the full local conductor of
+its layer's branching rule. That freedom is available
+here at the shallow conductor; it remains to bound
+actual branching when the local conductor grows.
+
+
 **Corollary (A plateau suffix law needs only a relative alias bound).**
 Use the geometric width schedule and let \(s_i\) be
 the earlier same-endpoint depth, \(h=r-s_i\).
@@ -1420,3 +1632,55 @@ Thus their independent factors can vanish on at most
 \(p^{-\Omega_p(W)}\) of the primitive characters at those
 overdivisible boundaries. Their high moments remain
 available for a weighted estimate.
+
+**Proposition (A missing short-tile label gives excess mass on a primitive alias).**
+At \(p^{D+r}\mid N\), use a tile of at most \(\ell\) sites
+starting at \(N-d\), as in the preceding root count. In
+units of the first factorial of the tile the full
+precision is \(Q_0=p^{r+J(d-1)}\); the specialized integer
+mask sums lie in an interval of length
+\(B=\ell(d+1)^{\ell-1}\).
+Let \(P=p^j<Q_0\) be its coarse granularity and let
+a mass-one law \(\nu\), possibly complex, use only
+\(s<P\) coarse classes. The squared mass in the
+primitive alias \(a\equiv1\bmod Q_0/P\) in the tile
+units is at least
+\[
+ P\left(s^{-1/2}
+              -\frac{2\pi B\|\nu\|_1}{Q_0}\right)_+^2 .
+\]
+In particular it exceeds one if
+\(4\pi B\|\nu\|_1 P^{3/2}<Q_0\).
+
+To prove the bound translate the specialized integer mask
+interval to start at zero, which only changes Fourier
+phases. Put \(v_b=\sum_{x\equiv b\bmod P}\nu(x)\) and
+\(\gamma_b=\sum_{x\equiv b\bmod P}\nu(x)e^{2\pi i x/Q_0}\).
+Orthogonality over the \(P\) characters in the alias gives
+mass \(P\sum_b|\gamma_b|^2\).
+The triangle inequality and
+\(\lvert e^{2\pi i x/Q_0}-1\rvert\le 2\pi B/Q_0\)
+give \(\|\gamma-v\|_2\le2\pi B\|\nu\|_1/Q_0\).
+Cauchy–Schwarz gives \(\|v\|_2\ge s^{-1/2}\).
+Finally \(s^{-1/2}-P^{-1/2}\ge1/(2P^{3/2})\)
+since \(s\le P-1\).
+To transfer the alias back to the original units,
+multiply frequencies by the inverse of the tile's
+embedding unit. The resulting alias is still primitive.
+
+For a tile with \(d\) between two fixed positive
+multiples of \(W\), \(\log_p Q_0=\Theta_p(W)\).
+Hence an incomplete tile with
+\(\ell\log_p W+\log_p\|\nu\|_1+j=o(W)\)
+cannot attain the pointwise bound one on all nonprincipal
+aliases. The argument applies even to the permitted
+small-variation signed laws. If the tile is complete
+and the representatives have equal positive weights,
+the primitive lift at \(a=1\) itself has squared amplitude
+at least \(\cos^2(\pi B/Q_0)\) when \(B\le Q_0/2\):
+all phases lie in an arc of length \(2\pi B/Q_0\).
+Its alias mass is one by transversality. Thus on this
+alias the digit-path law can concentrate exponentially
+strongly on a single lift. The needed bound is on the
+weighted occurrence of such prefixes across the actual
+sequence of tiles.
