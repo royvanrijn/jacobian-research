@@ -1733,6 +1733,150 @@ therefore supply \(\exp(\Omega_p(\sqrt{U_r/r}))\)
 distinct compatible coarse carries. The high moment
 bound on full carry frequencies continues to hold.
 
+### A staircase width schedule for a one-digit terminal step
+
+**Proposition (Using the depth immediately below the requested one).**
+At \(p=257\), keep \(U_j=pj\) and the all-divisible base for
+\(j\le15\). Use blocks starting at \(R=16\cdot4^{i-1}\).
+For \(R\le r<4R\) put
+\[
+ V=p\left\lfloor\frac{p^{R-1}}{R^4}\right\rfloor,
+ \qquad m=\left\lfloor\sqrt{\frac{V}{256pR}}\right\rfloor,
+ \qquad P_0\text{ the least power of }p\text{ at least }4Rm,
+\]
+and take the width cap
+\[
+             U_r=P_0\left(\left\lceil\frac{V}{2P_0}\right\rceil
+                              +4(r-R)+4\right).
+\]
+Assume the earlier strengthened all-divisible covers with these
+caps and the per-depth deletion budgets of the preceding
+one-earlier-cover proposition. At every boundary divisible by
+\(p^r\), the square-root resultant bridge supplies
+\(\exp(\Omega_p(m))\) distinct compatible carries at a safe cut
+before the full maximum-width interval of the depth-\((r-1)\)
+cover. The suffix witnesses therefore leave just one fine digit.
+
+In fact \(V/2\le U_r\le V<p^R\). The upper bound follows from
+\((12R+1)P_0\le (12R+1)V/(64m)<V/2\), using
+\(P_0<4pRm\) and \(V\ge256pRm^2\). For this schedule the
+[geometric bridge estimates](ERDOS_404_RESULTANT_BRIDGE.md#geometric-depth-blocks-and-an-older-terminal-cover-below-the-buffer-scale)
+give \(m\ge p^{R/2}/(64\sqrt p R^{5/2})\) and
+\(4R U_{R-1}<10^{-4}m\). They apply with the present \(m\)
+because it is the lower width parameter at \(r=4R\) and the
+preceding-block cap is at most that block's geometric envelope.
+For \(R=16\) the preceding cap is the base value \(15p\).
+In particular \(m>R\) on all these blocks. The caps increase
+within a block by \(4P_0\) and increase across blocks. Also
+\(\sum_{j\ge2}U_j/p^j<1/100\) by the same upper envelopes.
+
+Use the two widths \(W=U_r-P_0\) and \(W=U_r\).
+Both exceed \(U_{r-1}+m\), by the within-block increment
+or by the smaller preceding-block bound. Thus \([A,A+m]\),
+where \(A=N-W\), lies before the maximum old terminal interval.
+The increment leaves only \(O(P_0)=O_p(rm)\) of new prefix
+space in a within-block step. The carry construction needs just
+\(m\) of that space.
+
+Since \(P_0<p^R\), the two starts are aligned modulo \(P_0\).
+Every interior endpoint has exact depth less than \(R\), since
+its positive reverse distance is less than \(p^R\). At depths
+below \(\log_p P_0\) no reservation can cross an aligned start,
+as \(U_j<p^j\). At higher depths the first endpoint after that
+start is at distance at least \(P_0\), and its reservation has
+width at most \(U_{R-1}\). Such a reservation misses the first
+\(m\) sites. In any interval of length \(L\) in this prefix,
+the total protected length is bounded by
+\(L\sum_j U_j/p^j+3rU_{R-1}\). This follows by counting
+the possible endpoints of the reservations intersecting the
+interval. Reservations start and end on the \(p\)-grid, so the
+same estimate gives a safe grid cut \(E\) in the last \(m/20\)
+sites and leaves a positive fraction of unprotected ordinary
+layers before it.
+
+The signed-box resultant estimate at the two widths uses
+spacing \(P_0\), degree less than \(m\), and coefficient bound
+\(P_0/16\). Its logarithmic height is at most \(2m^2r\le V/(32p)\).
+The comparison exponent \(g=\lceil\min_W(J(W-1)+r)/2\rceil\)
+is at least \(V/(4p)-1\), and is below both coarse exponents
+\(J(W-1)+r-1\). Here \(P_0+m+P_0/16+3<p^r\), as in the
+geometric bridge bound, so the same root separation and
+height comparison apply. After inherited deletions, with
+aggregate per-layer budget \(\beta<209\), each unprotected
+ordinary layer can give \(209-\beta\) sites to the free bits
+and still provide its outgoing digit. Protected intervals use
+the corresponding earlier covers with empty inherited deletion.
+Completing the low digits and dividing by the factorial at
+\(E\) then gives the stated distinct coarse carries.
+
+At the same endpoint, the call at \(r-1\) uses its own cap
+\(U_{r-1}\), even when it belongs to the current geometric
+block. This cap is relevant only to window placement.
+Auxiliary and reserved masks may occupy sites inside the old
+terminal interval. To obtain a common witness, add their site
+union to the inherited deletions, within the charge
+\(b_{r-1}(\ell)=b_r(\ell)+d_r(\ell)\) on each layer \(\ell\).
+The strengthened earlier cover is then invoked on the
+complement of that union. Its chosen start is safe for the
+current reservations: any endpoint whose reservation could
+cross that start lies to its right, inside the earlier maximum
+interval, so it was already protected there. The prefix
+between \(E\) and the chosen old start uses ordinary anchors
+and the unchanged protected covers. Thus each common witness
+is legal under the per-depth budget. The maximum width of an
+earlier cover need not be disjoint from auxiliary sites.
+
+**Corollary (A moving reserved site and the empty-palette cap).**
+In the staircase schedule, enumerate the unprotected ordinary
+layers outside the frozen base tail in increasing reverse
+distance, and give layer number \(r-15\) to depth \(r\).
+This list is independent of the actual boundary in the range
+used, because an endpoint at positive reverse distance
+\(a<p^r\) has exact depth \(v_p(a)\). The assigned distance
+\(d_r\) is \(O_p(r)\). Indeed, for \(T\) divisible by \(p\),
+the \(T/p\) whole layers up to reverse distance \(T\) lose
+at most length \(T\sum_{j\ge2}U_j/p^j+\sum_{j\le\log_p T}U_j\)
+to reservations, since a depth-\(j\) reservation can only
+intersect these layers if its endpoint is at reverse distance
+at most \(T\). The frozen tail costs at most another \(15p\).
+The first term is below \(T/100\); in the sum, the base terms
+are at most \(119p\), and the rest are at most
+\(\frac{p}{p-1}T/16^4\). With \(T=2p(r+151)\), more than
+\(r-15\) layers survive, and \(T<V/2-m\) throughout the
+schedule. This puts \(d_r+p\) after the carry cut at all
+\(r\ge16\). Give this layer one additional charge
+at depth \(r\), and reserve one surviving site. Different
+depths are charged on distinct layers, and all charges on the
+frozen base tail remain zero.
+
+Write \(e_*=J(N-1)-J(E)\), \(q=p^{e_*+r-1}\) and
+\(H=qG\) in the suffix group \(G\) of order \(pq\).
+With no separate fine palette, suppose the union of any at
+most \(p\) auxiliary masks with the reserved site fits the
+depth-\(r\) charges and avoids the protected intervals.
+The preceding common-witness construction applies to the
+whole union. If all carries fail despite the reserved
+singleton choices, \(S-(X-\{0,w\})\) has at most \(p-1\)
+points per coarse fibre.
+Indeed, \(p\) distinct points in one fibre admit a common
+witness for the opposite coarse label, after excluding all
+their auxiliary masks and the reserved site. One of the \(p\)
+choices then attains its carry in the full group. This
+argument uses the simultaneous union of up to \(p\) masks.
+
+For the site of weight \(w\) in the assigned layer,
+\(v_p(w)=e_*-J(d_r)\) at every all-divisible boundary.
+Therefore \(p^{r-1+J(d_r)}w\) generates \(H\). The
+[reserved-site defect test](#iterating-the-carry-set-against-a-nearly-saturated-auxiliary)
+applies with \(t=p-1\) and this word length, including at
+overdivisible boundaries. A genuine reserved binary switch
+with nonzero fine difference would make a single
+\((p-1)\)-element fibre sufficient by the closed-walk test.
+The singleton reserve supplies a word, and the proof still
+needs the required auxiliary fibres along its coarse walk
+or a separate shorter switch. In both tests the old witness
+depends on the union of excluded masks.
+
 ### Limits on a short terminal palette
 
 **Proposition (Sparse signed changes cannot supply a fine shift in a short tail).**
@@ -4077,6 +4221,169 @@ the counting inequalities on the adaptive bands at
 certify a collision by pigeonhole at the tested
 parameters. The uniform existence statements use
 the band and specialization arguments above.
+
+**Corollary (A compatible auxiliary fibre at a shared adaptive cutoff).**
+Use the band and earlier-cover hypotheses of the adaptive binary
+switch. Put \(N_b=\lfloor X_0/(8p)\rfloor\) and \(L_b=p^{N_b}\).
+After inheriting the stated deletions, if 16 sites per selected
+ordinary layer are available, there is an auxiliary family
+of at least \(L_b\) distinct values in one coarse class at depth
+\(s_0\). If 32 sites per layer are available, there is a cutoff
+\(s_0\le s<R/6\) with both a disjoint binary reserve switch generating
+the fine subgroup and an auxiliary family of at least \(L_b\)
+distinct values in one coarse class. The site charges are in
+addition to those of the independent palette and other pools.
+
+For one bank, take 16 surviving sites in each of the \(n\)
+unprotected layers. Let \(d_*\le X_0\) be the largest reverse
+distance in that bank and use units of \((N-1-d_*)!\). The
+\(2^{16n}\) specialized integer mask sums are distinct by the same
+greatest-term dominance as for the binary switch. The span is
+less than \(p^{R/6}\). Partition the mask sums modulo
+\(p^{s_0+J(d_*)}\), and keep a largest class. Its size is at least
+\[
+ \frac{2^{16n}}{p^{s_0+J(d_*)}}
+ \;>\;p^{X_0/(8p)}\;\ge\;L_b,
+\]
+since \(2^{16}>p^{19/10}\), \(n\ge0.98(2X_0/3)/p\), and
+\(s_0+J(d_*)\le(1/10+p/(p-1))X_0/p\). The difference of any two
+of these distinct sums has valuation less than \(R/6\), so its
+valuation is unchanged at the actual boundary by the congruence
+modulo \(p^r\). In suffix units the retained masks have distinct
+values and one common residue modulo \(p^{e_*+s_0}\).
+
+For two banks split the 32 sites per layer into disjoint banks
+of 16 and perform that construction in each. Let \(e_*+s_b\)
+be the least valuation of a difference within the retained
+class of bank \(b\), in suffix units. Then
+\(s_0\le s_b<R/6\). Take \(s=\min_b s_b\) and use as the
+reserve switch two masks from a minimizing bank whose difference
+attains the minimum. Its difference generates the fine subgroup
+at cutoff \(p^{e_*+s}\). Every retained mask in the other bank
+still has the same coarse label at that cutoff. Its values
+remain distinct. The earlier same-endpoint cover uses depth
+\(s\) and the inherited budget of the earlier block containing
+it, as in the adaptive cutoff above.
+
+For one bank, if the compatible witnesses and palette give
+a fine-fibre cap \(t<L_b\), take more than \(t\) auxiliary values
+from the bank. For any one actual carry \(x\), their differences
+with \(x\) lie in one coarse fibre and contradict the cap if all
+carries fail. This uses no additional reserve switch. For two
+banks, choose \(t\le L_b\) values in the auxiliary bank. Subtract
+one actual carry from them to obtain a \(t\)-element fibre of
+\(S-X\). Translation by the two reserve masks gives two
+\(t\)-element sets in one coarse fibre of \(S-(X-V)\). They
+differ because their relative shift generates the fine group
+and \(1\le t<M\). Their union contradicts the cap under failure.
+In both uses the palette and the fixed bank pools must be
+compatible with the common witnesses. The remaining requirement
+is a palette giving the stated cap at the growing cutoff.
+
+**Proposition (Residuals of the earlier cover can supply the auxiliary fibre).**
+Let \(D\) be an available mask support covering the coarse
+quotient \(G/H\). Let \(v_0,v_1\) be values of two reserve
+masks with the same coarse label, and let \(P\subset H\)
+be a fine palette whose omitted set \(T=H\setminus P\)
+has size \(1\le t<M=|H|\). The sites for \(D\), the
+reserve masks, and \(P\) must permit combining one choice
+from each. In particular \(D\) can be the earlier same-endpoint
+cover after imposing the required inherited exclusions.
+For the actual carries \(X\), put
+\[
+ {\cal R}=\{x-d-v_0:\ x\in X,\ d\in D,\
+                        \pi(d)=\pi(x-v_0)\}\subset H .
+\]
+If \(|{\cal R}|\ge t\) and the order of \(v_1-v_0\)
+does not divide \(t\), some carry lifts. Thus this variant
+can use the earlier cover itself to supply the residuals,
+without a second coarse witness for its masks.
+
+Indeed failure with both reserve choices forces
+\({\cal R}\subseteq T\) and
+\({\cal R}-(v_1-v_0)\subseteq T\).
+If \(|{\cal R}|\ge t\), both inclusions are equalities.
+The residual support would be invariant under
+\(v_1-v_0\), making its size a multiple of that
+element's order. Each successful choice in this
+argument uses one mask from \(D\).
+For an empty-mask palette \(t=M-1\), every nonzero
+fine difference qualifies. At the staircase cutoff
+\(r-1\) the required residual count is \(p-1=256\).
+Those residuals must come from matching the actual
+carries, or from extra available lifts of the earlier
+cover in their matched labels.
+
+More generally suppose \(D\) covers through the next
+\(j\) digits above the coarse cutoff, so
+\({\cal R}\) meets every coset of \(H'=p^jH\)
+for any one carry. Write \(\delta=v_1-v_0\).
+It suffices that \(P\cup(P+\delta)\) contain a
+complete coset of \(H'\): a residual in that coset
+then lifts with the matching reserve choice.
+The cardinality criterion can directly use
+\(|{\cal R}|\ge p^j\), with no separate auxiliary
+allocation. In particular an inherited depth-\((r-1)\)
+cover supplying \(j=r-1-s\) at an adaptive cutoff
+\(s\) suffices for the cardinality argument whenever
+\(t\le M/p\) and \(\delta\) is primitive.
+
+A binary switch at the fixed cutoff exists if masks
+from an earlier coarse cover may be used for it.
+Indeed exclude one site of weight \(w\) from a coarse
+transversal \(d_b\in D\). Along a complete orbit
+\(b\mapsto b+\pi(w)\), the differences
+\[
+                        d_{b+\pi(w)}-d_b-w
+\]
+sum to \(-\operatorname{ord}(\pi(w))w\).
+If this is nonzero in \(H\), at least one edge
+gives two actual masks of equal coarse label and
+different fine value. At a one-digit cutoff the
+nonzero difference is primitive. These masks use
+the earlier cover's sites. Using the residual test
+with a further earlier-cover witness requires that
+witness to remain available after excluding the
+switch sites, or after cancelling shared template
+choices. This argument alone gives no such deletion
+bound.
+
+
+**Proposition (A uniform three-step reserve at depth sixteen).**
+Take \(p=257\), \(W=1542=6p\), and normalize by
+\((N-W)!\) at any positive boundary with \(p^{16}\mid N\).
+The full modulus is \(p^{21}\), and the depth-fifteen
+cover in the trailing \(5p\) sites together with the
+nine earliest anchors supplies coarse witnesses
+modulo \(p^{20}\).
+There is a reserved pool of 86 sites in the earliest
+layer, avoiding those anchors and the trailing cover,
+whose binary menu gives a three-step coarse walk
+with primitive fine displacement \(215p^{20}\).
+
+In the [integer certificate](verify_erdos404_depth16_three_step.py)
+the 86 signed coefficients have magnitude at most three.
+For the corresponding mask-difference polynomial \(F(X)\),
+the checker verifies
+\[
+           F(0)\equiv 215p^{20}\pmod{p^{21}},
+             \qquad F'(0)\equiv0\pmod{p^5}.
+\]
+Putting \(X=N\) kills the derivative term modulo
+\(p^{21}\), and all higher terms are multiples of
+\(p^{32}\). Thus the displacement holds also at
+all higher-valuation endpoints. Decompose the integer
+combination into three differences of binary masks
+by sign and coefficient magnitude. Their projected
+steps form a closed walk modulo \(p^{20}\).
+The reserve is entirely in the newly exposed layer
+of the [six-layer construction](ERDOS_404_DEPTH16_FIRST_BOUNDARY.md),
+so it costs no deletion from the earlier terminal
+cover. Compatible auxiliary fibres of 256 points
+along a translate of this walk would suffice with
+the empty palette. The checker verifies the walk
+and the location of its sites.
+
 
 **Proposition (Cycle completion from one coarse auxiliary coset).**
 Work in \(\mathbb Z/(qM)\mathbb Z\), where \(q,M\) are
