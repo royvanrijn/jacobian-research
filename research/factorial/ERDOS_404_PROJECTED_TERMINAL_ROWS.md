@@ -7,7 +7,9 @@ bound the number of projected rows containing a missing lift.
 The [buffer construction](ERDOS_404_TARGET_BUFFERS.md#collision-bounds-for-mixed-taylor-buffers)
 specifies the number of rows that can be tolerated.
 The estimates here concern a prescribed boundary and
-probability laws on its mask choices.
+probability laws on its mask choices. The
+[resultant bridge](ERDOS_404_RESULTANT_BRIDGE.md) gives
+a larger uniform supply of carries at an actual safe cut.
 
 ## Conditional averaging after projection
 
@@ -2171,6 +2173,26 @@ have no surviving off-diagonal pairs. The factor
 Cauchy–Schwarz in each fibre gives the claimed absolute
 bound. The factor \(1/\sqrt{|\mathcal B|}\) uses the
 actual carry set even when its lifts inside \(G\) vary.
+
+There is an exact residual formulation. Draw \(y\) from
+\(\eta\), then draw \(x\) from \(\alpha_0\) conditioned
+on \(x\equiv y\bmod L\). Write \(\eta_{\rm res}\) for the
+law of \((y-x)/L\bmod H\). Orthogonality gives
+\[
+ \widehat\eta_{\rm res}(t)
+      =\sum_{a\equiv t\bmod H}
+                     \widehat\eta(a)\overline{\widehat\alpha_0(a)}.
+\]
+The two-terminal-law correlation with \(\eta\) is
+\(1/L\) times the correlation of \(\lambda_1\) with
+\(\eta_{\rm res}\). In particular \(|\widehat\eta_{\rm res}(t)|\le1\)
+always. The unweighted Cauchy bound above improves the
+bound obtained by ignoring the original carry distribution
+in the alias sum, but the trivial residual bound one
+already gives the ordinary inversion threshold
+\(\sum_{p\nmid t}|\widehat\lambda_1(t)|<1\). Further
+savings require dispersion of the residual carries or
+an additional reservoir.
 
 More generally, on any frequency fibre of this form,
 a probability law on lifts with mass at most \(A/L\)

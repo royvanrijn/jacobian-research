@@ -233,3 +233,77 @@ For \(B\ge p^r\) the coefficient lower bound is automatic.
 The bound concerns the exact-zero specialization class
 and explains why the positive recurrence construction
 uses coefficients growing with the carry depth.
+
+## Independent binary templates with reserved correction classes
+
+**Proposition (Three disjoint depth-five templates and a depth-seven upgrade at 257).**
+In the \(p\)-site layer immediately before \(N\), \(p=257\),
+remove offsets \(0,1,256\) and the nine ordinary anchors
+\(4,9,43,115,143,165,199,211,234\).
+Assign the remaining offsets in increasing order to
+three pools by rank modulo three, starting at rank zero.
+Each pool alone covers depth five at every \(p^5\)-divisible
+boundary. Alternatively pools zero and two give one
+depth-seven cover at every \(p^7\)-divisible boundary,
+with pool one still available as an independent
+depth-five cover.
+
+At depth \(j\) the normalized weights modulo \(p^j\)
+are the products \(\prod_{i=1}^{k}(i-p)\) for
+\(0\le k<p\), since \(p^j\mid N\). For each pool
+the first 37 sites jointly attain all \(p^4\)
+residues. On the other 45, 45, and 44 sites
+respectively, an exact meet-in-the-middle join
+gives \(8{,}180,\ 8{,}148,\ 3{,}954\) matches
+with sum divisible by \(p^4\). In each pool their
+upper shifts cover all \(p\) possibilities.
+The independent bases and palettes give the three
+claimed depth-five covers.
+
+Use the entire 81-site pool two for the upgrade.
+Split it into consecutive lists of 20, 20, 20,
+and 21 sites. At precision \(p^7\) keep the first
+half sums in low \(p^3\)-classes \(0,\ldots,15\)
+and the second half sums in the opposite classes.
+The two lists have \(1{,}035{,}748\) and
+\(2{,}072{,}885\) masks. Joining at zero modulo
+\(p^5\) gives \(2{,}031{,}761\) matches and all
+\(66{,}049\) upper values. Combine this palette
+with the depth-five pool zero base. This leaves pool
+one unused.
+
+The [exact replay](verify_erdos404_reserved_scalar_templates.cpp)
+uses packed cyclic bitsets for the bases and sorted
+joins for the guarded palettes. It enumerates masks
+on disjoint physical sites at every join. The two
+bitsets together use about 1.02 GiB of RAM.
+
+~~~sh
+g++ -std=c++20 -O3 -march=native -Wall -Wextra \
+  research/factorial/verify_erdos404_reserved_scalar_templates.cpp \
+  -o /tmp/erdos404-reserved-templates
+/tmp/erdos404-reserved-templates
+~~~
+
+**Corollary (A shared disjoint positive complement for three binary supports).**
+There are three compact binary tail sum supports at \(257\),
+each of Hausdorff and box dimension \(1-257^{-5}\), using
+mutually disjoint factorial sites. Each uniquely decomposes
+the same starting ideal when added to a common compact
+positive correction set of dimension \(257^{-5}\). This
+correction set uses sites disjoint from all three supports.
+
+Repeat one pool's template in every \(p\)-term layer.
+At each endpoint of exact depth \(r\), reduce the template
+to cover the first \(\min(r,5)\) digits. Those residues
+remain valid because the endpoint is divisible by that
+power of \(p\). Use one witness per low label. The higher
+digit intervals \(r-5\) use the positive construction
+independently of the chosen pool. Its physical support
+lies in the three excluded classes \(0,1,-1\bmod p\).
+The independent digit counting and unique decomposition
+from the macroblock construction apply to these layers
+without changing the dimension computation. In the
+upgraded layout the two disjoint binary supports have
+dimensions \(1-257^{-7}\) and \(1-257^{-5}\), and both
+avoid every positive correction site.
