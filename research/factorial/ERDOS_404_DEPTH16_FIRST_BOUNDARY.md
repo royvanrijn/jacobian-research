@@ -167,3 +167,110 @@ used about 40 GiB of host memory.
 
 The early-shard digest hashes the sequence of raw
 32-byte SHA-256 digests of shards 0 through 16.
+
+## Extending the progression by two independent terminal palettes
+
+**Theorem (Depth-sixteen lifting on the two-digit parameter progression at 257).**
+The same \(1542\)-term window covers modulo \(p^{21}\)
+at every \(N=p^{16}u>0\) with \(u\equiv1\bmod p^2\),
+for \(p=257\). A new auxiliary catalogue has exactly
+two effective parameter digits for its evaluation.
+
+Keep the old trailing \(3p\) primary and two outer
+palettes. Replace the depth-eight terminal anchor
+by three pieces in the last \(p\)-site layer. Its
+[depth-five base](ERDOS_404_DENSE_PRIMARY_FIBRES.md#one-layer-tests-at-other-primes)
+uses offsets 0 through 80. The two disjoint
+88-site sets at offsets 81–168 and 169–256 each
+supply masks with local constant divisible by \(p^5\)
+and a full three-digit support above that guard.
+The first of these completes the terminal anchors
+through depth eight. The second is available to
+cancel the low constant of the new earliest masks.
+
+For any mask in the second 88-site set, its embedding
+multiplier \(R\) into the \(6p\)-site normalization
+has \(v_p(R)=5\) and \(v_p(R')\ge4\) at zero,
+because the multiplier contains five factors of
+valuation one. Its local polynomial \(P_I\) has
+constant divisible by \(p^5\). The derivative of
+\(R P_I\) is therefore divisible by \(p^5\), and its
+\(p^{16}u\)-term vanishes modulo \(p^{21}\).
+Terms of degree at least two also vanish.
+It supplies every constant shift divisible by \(p^{10}\)
+modulo \(p^{13}\) with no boundary dependence at full
+precision.
+
+In the earliest layer find masks with constant
+divisible by \(p^{10}\) and derivative divisible by \(p^3\)
+at zero. For each, use one of the disjoint terminal
+witnesses to make the combined constant divisible by
+\(p^{13}\). After dividing by \(p^{13}\) and rescaling
+by the inverse core embedding unit, the 387 combined
+masks have upper values
+\[
+                    A+p^6u B \pmod{p^8}.
+\]
+Their \(A\bmod p^4\) labels are distinct and independent
+of \(u\). This removes three parameter digits
+from the auxiliary search. Literal factorial products
+verify the two physical masks and the exact boundary
+dependence at the sampled parameter classes.
+
+Use these 387 shifts at \(u=1\) and the existing
+widened early and middle streams. The same
+[core join](verify_erdos404_prime257_depth16_first_core.cu)
+fills all \(4{,}362{,}470{,}401\) high ranks by the ninth
+early shard, including the correct low-label carries.
+The two original outer palettes still supply the
+four projected digits above \(p^{13}\). Their
+projection uses only precision \(p^{16}\) in the
+trailing \(5p\)-site normalization, and \(p^{16}\mid N\).
+They remain disjoint from the primary and the two
+new terminal sets.
+
+For \(u\equiv1\bmod p^2\), the actual trailing \(3p\)
+weights agree modulo \(p^{18}\) with their weights
+at \(p^{16}\). Thus the original core streams remain
+valid in that normalization. The auxiliary catalogue
+also agrees through the necessary precision, by
+the displayed affine formula. The core embedding
+unit is fixed modulo \(p^8\), since the integral
+embedding polynomial at the two boundaries agrees
+modulo \(p^{18}\) and has valuation three. The anchor,
+projected palette and high corrections then work
+throughout this enlarged progression. The affine
+input formula includes \(u\equiv0\bmod p^2\);
+coverage outside \(u\equiv1\bmod p^2\) is open.
+
+### Replay of the two new palettes and core
+
+Use the early and middle streams from the preceding
+replay. The [terminal search](generate_erdos404_prime257_depth16_terminal_triples.cpp)
+reconstructs and directly evaluates all \(p^3\)
+physical witnesses for each 88-site set. The
+[retained earliest masks](erdos404_prime257_depth16_mixed_auxiliary_masks.txt)
+are sufficient for the [mixed auxiliary audit](verify_erdos404_prime257_depth16_mixed_auxiliary.py).
+They can also be regenerated using the
+[mixed search](generate_erdos404_prime257_depth16_mixed_auxiliary.cpp).
+Use the same GCC flags and pass a fresh trace directory
+with about 28 GiB available for the optional regeneration.
+
+~~~sh
+g++ -std=c++20 -O3 -march=native -Wall -Wextra \
+  "$src/generate_erdos404_prime257_depth16_terminal_triples.cpp" -o "$work/gen-terminal"
+"$work/gen-terminal" 81 40 "$work/anchor.bin"
+"$work/gen-terminal" 169 40 "$work/pre-cancel.bin"
+python3 "$src/verify_erdos404_prime257_depth16_mixed_auxiliary.py" \
+  "$work/pre-cancel.bin" "$work/mixed-shifts.bin" --affine-output "$work/affine.bin"
+OMP_NUM_THREADS=12 "$work/core" \
+  "$work/middle.bin" "$work/early" "$work/mixed-shifts.bin" "$work/mixed-core.bin"
+~~~
+
+| Replay file | SHA-256 |
+|---|---|
+| Terminal anchor menu | 78f2f054c321d5a33d43813ea086471923584ab7c21d84b6e9ecd18de494da8d |
+| Terminal cancellation menu | 24180c8e9b9d90eb0447a86817b409e6e132b7ae47bb548e57aede08ea5d1197 |
+| Affine auxiliary points | 70d98b13cf550d890bf85d91bca438393b3e4cc78925a4f095f317b19f692610 |
+| Evaluated shifts at \(u=1\) | dc49c28950cae32e22bc9a6846ceaadc033ce8e0b36764518511e474034cccd5 |
+| Completed high bitmap | 9c80c46ded6d51a2ff51a6ad29697eb64c180bde664147d58dc6aa7518031c73 |

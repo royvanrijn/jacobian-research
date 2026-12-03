@@ -1,0 +1,542 @@
+# Projected terminal rows for factorial lifting
+
+A movable buffer supplies several possible targets at
+the start of the terminal interval. Its carry set is large
+in the first \(k\) digits of that interval, so it suffices to
+bound the number of projected rows containing a missing lift.
+The [buffer construction](ERDOS_404_TARGET_BUFFERS.md#collision-bounds-for-mixed-taylor-buffers)
+specifies the number of rows that can be tolerated.
+The estimates here concern a prescribed boundary and
+probability laws on its mask choices.
+
+## Conditional averaging after projection
+
+**Proposition (Projected conditional collision bound with middle anchors).**
+Let \(P=p^k\mid K=p^n\mid Q=p^F\), put \(M=Q/K>1\), and
+take \(m\ge2\) physically disjoint primary reservoirs.
+Reserve independent middle anchors whose support modulo
+\(K\) is \(P\mathbb Z/K\mathbb Z\).
+For a primary reservoir let \(w_i(b)\) be its lower
+probability modulo \(K\), \(c_i(b)\) the collision
+probability conditional on that label, and
+\[
+  \lambda_i(b)=\frac{w_i(b)^2}{C_i(n)},\qquad
+  d_i(b)=Mc_i(b)-1
+\]
+on nonempty classes. Denote the pushforwards to
+\(\mathbb Z/P\mathbb Z\) of \(\lambda_i\) and \(\lambda_i d_i\)
+by \(l_i\) and \(e_i\). Put
+\[
+ W=l_1*\cdots*l_m,\qquad
+ D_i=e_i*\mathop{*}_{j\ne i}l_j,\qquad
+ \delta_i=\frac{M C_i(F)}{C_i(n)}-1,\qquad
+ T_i=D_i-\delta_i W .
+\]
+An independent anchor law modulo \(P\) may also enter
+by convolution in both \(W\) and all \(D_i\).
+A projected row \(x\) is wholly covered if \(W(x)>0\) and
+\[
+               \sum_i\frac{W(x)}{W(x)+D_i(x)}
+                            > 1+\frac{m-2}{p}.
+\]
+
+Draw the actual \(K\)-labels according to \(\lambda_i\)
+and condition only their projected sum on \(x\), including
+the optional anchor label. The conditional mean of \(d_i\)
+is \(D_i(x)/W(x)\). The size of the high support,
+divided by \(M\), is at least \(1/(1+d_i)\) by
+Cauchy–Schwarz. This is a convex function of \(d_i\).
+Jensen's inequality therefore gives a tuple with enough
+total support for the
+[sharp Kneser criterion](ERDOS_404_DENSE_PRIMARY_FIBRES.md#many-high-digit-reservoirs).
+In detail, if a sumset in the high cyclic group is
+proper with stabilizer \(H\), Kneser's theorem gives
+\(\sum_i |S_i|\le |S_1+\cdots+S_m|+(m-1)|H|
+\le M+(m-2)M/p\). Thus the chosen tuple fills the high
+group. Its \(K\)-labels are fixed. The difference
+between their sum and any desired lower target in row
+\(x\) is in \(P\mathbb Z/K\mathbb Z\), accounting also for
+the chosen optional anchor witness. Choose the middle
+witness to absorb that difference. Its high digit and
+the carry of the lower labels give one translation of
+the full high sumset. The disjoint witnesses then
+realize the original target.
+
+For \(0<\epsilon<1\) and \(\tau_i>0\), suppose
+\[
+        \sum_i\frac{1}{1+\delta_i+\tau_i/(1-\epsilon)}
+                   >1+\frac{m-2}{p}.
+\]
+It suffices at row \(x\) that \(P W(x)\ge1-\epsilon\) and
+\(P|T_i(x)|\le\tau_i\) for each \(i\). With the
+unnormalized Fourier transform on \(\mathbb Z/P\mathbb Z\),
+the number of bad rows is at most
+\[
+  P\sum_{t\ne0}\left[
+    \frac{|\widehat W(t)|^2}{\epsilon^2}
+       +\sum_i\frac{|\widehat T_i(t)|^2}{\tau_i^2}\right].
+\]
+Indeed each projection that fails either tolerance
+contributes at least its squared threshold to the sum
+of squared deviations from the mean. Parseval gives
+the bound after summing the failure counts. The
+projections of the squared masses must be taken after
+squaring at precision \(K\). Squaring at precision \(P\)
+would include pairs in different \(K\)-classes.
+
+If independent low anchors cover modulo \(P\), choose
+one witness per residue with equal mass. Their law is
+exactly uniform modulo \(P\). Convolving with this law
+makes \(W=1/P\) and \(D_i=\delta_i/P\). All the
+nonprincipal squared errors then vanish for every
+boundary, and it suffices that
+\(\sum_i(1+\delta_i)^{-1}>1+(m-2)/p\).
+An equivalent allocation uses a uniform low transversal
+inside one primary, with the rest of that primary's
+weights divisible by \(P\). For each projected label
+its conditional law is a translate of the same
+higher law. Its projected squared mass is uniform
+and its projected excess is proportional to that mass.
+Every centered defect again vanishes after convolution.
+
+## Safe cuts for disjoint anchor intervals at 257
+
+**Proposition (Disjoint low and middle anchors at a movable cut).**
+Fix \(p=257\). Suppose every exact jump \(2\le j<r\)
+has a uniform cover in a window of width at most \(U_j\),
+with the covering widths multiples of \(p\), where
+\[
+ U_j=pj\quad(2\le j\le15),\qquad
+ U_j=\max(pj,p^{\lfloor9j/10\rfloor})\quad(j\ge16).
+\]
+Assume the established depth-fifteen cover, including
+its version at boundaries divisible by higher powers.
+For every sufficiently large \(r\) and each exact
+depth-\(r\) boundary \(N\), there is a cut \(C\)
+after a movable buffer with the following properties.
+
+* The buffer length differs by \(o(r)\) from the length
+  in the [mixed Taylor buffer theorem](ERDOS_404_TARGET_BUFFERS.md#collision-bounds-for-mixed-taylor-buffers).
+  With \(D\) its valuation gain and \(k=r-D\), a projection
+  at \(k'=k-o(r)\) still has at least \(p^{2r/5}\) distinct
+  compatible carries for every target.
+* Disjoint low anchors occupy \([C,T)\) and cover modulo
+  \(p^{k'}\) in units of \(C!\). Middle anchors in \([T,N)\)
+  have all their weights divisible by \(p^{k'}\) and
+  cover \(p^{k'}\mathbb Z/p^n\mathbb Z\) for any
+  \(k'\le n\le J(N-1)-J(C)+15\).
+* Reserving both anchor sets leaves a fraction at least
+  \(1-9/p-1/100-o(1)\) of the terminal sites available
+  for primary reservoirs.
+
+Here \(J(n)=v_p(n!)\), and the losses and the choice of
+length are uniform over \(N\). The statement places no
+condition on the primary collision excesses.
+
+### Avoiding interior covering windows
+
+Put \(a=\lfloor9r/10\rfloor\) and let \(B_0\) be the
+buffer length in the mixed Taylor theorem. Take \(p^s\)
+to be the least power strictly above \(B_0\). Candidate
+starts are \(A=N-W\) for \(W=p^s,2p^s,\ldots,p^a\).
+For each interior smaller jump at \(Y<N\) of depth \(j\ge2\),
+declare the whole interval \([Y-U_j,Y)\) reserved.
+A cut is safe if it belongs to the interior of none
+of these intervals. Endpoints are allowed. The true
+cover is a subset of its reservation interval.
+
+Use the auxiliary sizes
+\[
+     h_0=\left\lfloor\frac{21}{20}\log_p r\right\rfloor,
+       \qquad L=p\left\lceil r^{49/50}/p\right\rceil .
+\]
+For large \(r\), \(h_0\ge s\) and
+\(\sum_{j\le h_0}U_j=O_p(h_0^2+r^{189/200})=o(L)\).
+Also \(\sum_{j\ge2}U_j/p^j<1/100\) by the envelope
+estimate for the movable buffer. In a length-\(L\)
+interval, depth-\(j\) covering windows can strike at most
+\[
+  (L/p^j+U_j/p^j+2)(U_j/p+1)
+\]
+of its \(p\)-grid points. Indeed such endpoints lie
+on the \(p^j\)-grid in an enlargement by \(U_j\),
+and each window contributes at most \(U_j/p+1\)
+grid points. Summed through \(h_0\) this is at most
+\(2(L/p)\sum_j U_j/p^j+O(\sum_{j\le h_0} U_j/p)\),
+so a safe \(p\)-grid point exists against all these depths.
+
+First choose a multiple \(B\) of \(p\) in
+\([B_0-2L,B_0-L]\) so \(C=A+B\) avoids all reservations
+of depths \(j<s\). Their placement relative to \(A\)
+is fixed on the candidate grid, and the count just
+proved gives such a \(B\). For depths \(s\le j\le h_0\)
+the first possible endpoint to the right of \(C\) is
+at least \(A+p^s\), at distance at least \(L\). The
+windows at such depths have width \(o(L)\) and cannot
+cross \(C\).
+
+Exclude \(W<p^a/4\). For a larger candidate, also exclude
+any reservation of depth \(j>h_0\) that meets
+\([C,C+2pr]\). Every possible such endpoint lies before
+\(N\) and after \(A\), hence has depth \(j<a\), since
+\(N\equiv0\bmod p^r\) and \(W\le p^a\).
+At that depth the endpoint condition requires some
+multiple of \(p^j\) at distance between \(B\) and
+\(B+2pr+U_j\) from \(A\). On the candidate grid
+\(A\bmod p^j\) is uniform among multiples of \(p^s\).
+The fraction that can be excluded for this depth is at
+most \((2pr+U_j+p^s)/p^j\).
+Summing over \(j>h_0\) costs \(o(1)\), since
+\(p^{h_0}\gg_p r^{21/20}\) and the tail of
+\(\sum_j U_j/p^j\) tends to zero.
+Thus \(C\) is safe for every unexcluded placement.
+
+### Carry supply, anchors and free sites
+
+The proof of the mixed Taylor buffer theorem still
+applies with \(B\) as just chosen and the original grid
+modulus \(p^s>B\). The relative cover reservations inside
+the buffer depend only on offsets from \(A\), so the
+same mixed-template mask law is available at all its
+candidate starts. It gives the collision bound
+\(C_W(r)\le 4p^{s-2l}\) at at least half the placements,
+where \(l\) is the number of unprotected ordinary layers.
+Its proof uses \(2l\le2D\le a\), \(r-G\ge a\), and
+\(G=D-l\le D/64\), all of which still hold. Now
+\(D=9r/20-o(r)\). The bound on compatible carries
+at their original projection \(p^k\) is at least
+\[
+         \tfrac14 p^{2l-D-s}\ge p^{(279/640)r-o(r)} .
+\]
+The safe-cut exclusions remove at most \(1/4+o(1)\)
+of all candidates, so at least one such placement
+has this carry supply and the required safety.
+
+For a remaining placement set
+\(T_0=C+p\lfloor(p-1)k/p\rfloor\). Choose a safe
+\(p\)-grid point \(T\) in \([T_0-2L,T_0-L]\) by the
+same reservation count. This interval lies wholly
+inside \([C,C+2pr]\), so depths above \(h_0\) need
+no further exclusions. Let \(k'=J(T)-J(C)\).
+Counting multiples of \(p^j\) for \(j\le h_0\) gives
+\(k'=(T-C)/(p-1)+O_p(\log r)\).
+There are no higher jumps between \(C\) and \(T\).
+Thus \(k'\le k\) and \(k-k'=O_p(L)=o(r)\).
+Projection from \(p^k\) to \(p^{k'}\) loses at most
+the factor \(p^{k-k'}\) in distinct carries. The
+remaining exponent exceeds \(2r/5\) for large \(r\).
+
+Use ordinary anchors and protected smaller covering
+windows between \(C\) and \(T\) for the low anchors.
+The cut \(C\) is safe, so every smaller cover ending
+after \(C\) can be taken from sites at or after \(C\).
+Induction over the successive boundaries fills through
+\(J(T)-J(C)=k'\). The same proof from \(T\), which is
+also safe, reaches \(J(N-1)\) in absolute valuation
+with disjoint sites. The existing \(5p\)-term depth-fifteen
+cover fits after \(T\) and extends that relative coverage
+by fifteen digits. For any one target the induction
+chooses the prefix strictly before the window it uses
+at a jump. This allows reservation intervals inside
+one anchor region to overlap. All terms at or after
+\(T\) have valuation at least \(k'\) after normalizing
+by \(C!\), which gives the required middle subgroup.
+
+Across the two anchor regions there are at most
+\(9(W-B)/p\) ordinary anchor sites. The count of
+depth-\(j\) reservations is at most
+\((W-B)/p^j+1\); the final cover adds only \(5p\)
+sites. Since \(W\ge p^a/4\), the endpoint charge
+\(\sum_{j<a}U_j\) is \(o(W)\). This yields the stated
+free fraction.
+
+The projected \(L^2\) requirement can therefore be
+met exactly on this allocation with the independent
+low anchors. For these safe cuts the outstanding
+asymptotic requirement is to attain the fine collision
+budget on the remaining primary sites, or to obtain
+the needed fine support directly. The upper cutoff
+\(n=J(N-1)-J(C)+15\) still leaves \(r-15\) fine digits.
+A substantially shallower fine group would require
+further middle coverage.
+
+### A shorter fine group under the stronger induction hypothesis
+
+Suppose additionally that the earlier construction at
+depth \(j=r-h\) covers its prescribed \(j\) missing
+digits at *every* \(p^j\)-divisible boundary, including
+the current boundary of exact depth \(r\). Here
+\(2\le h<r-15\). Use that terminal window in place
+of the depth-fifteen terminal cover. Its width is at most
+\(U_{r-h}\). With the same \(W\ge p^a/4\),
+\[
+ \frac{U_{r-h}}W
+   \le 4 p^{\lfloor9(r-h)/10\rfloor-\lfloor9r/10\rfloor}
+          + O_p(r/p^a).
+\]
+The right side is at most \(4/p+o(1)\) for \(h\ge2\).
+Consequently the entire earlier terminal window fits
+after \(T\). The middle anchors now reach
+\(n=J(N-1)-J(C)+r-h\), leaving \(M=p^h\).
+For \(h\) growing logarithmically with \(r\), the
+additional reservation is an \(o(1)\) fraction of
+the terminal interval. Even a fixed \(h=2\) costs
+at most \(4/p+o(1)\) in this count.
+
+This changes the fine group and the physical
+allocation together. In particular, the primary
+sites exclude the whole chosen terminal window.
+The collision ratios for the remaining sites have
+to be estimated at the new, deeper \(K\)-cutoff.
+Coarse-anchor coverage alone gives no such estimate.
+
+## Exact projected calibration
+
+**Proposition (Exact projected collision tests in five factorial allocations).**
+The four displayed allocations at primes 41 and 257
+have zero bad projected rows by the exact \(L^2\) test.
+The shortened prime-41 allocation fails the fine
+density budget at the tested depth.
+
+The [count generator](verify_erdos404_conditional_averaging.cpp)
+computes normalized factorial weights at the actual
+boundary and checks the reserved ordinary middle
+anchor in its own valuation layer. The
+[projected replay](verify_erdos404_conditional_averaging.py)
+pushes the integer squared masses and collision
+excesses to the smaller group. It computes the
+Parseval sums from the exact integer profiles. For
+example, if \(Z\) is the common normalizer, the coarse
+term is \(P\sum_x W_{\rm int}(x)^2/Z^2-1\).
+The centered profile for \(i\) uses the numerator and
+denominator of the exact rational \(\delta_i\).
+All scores and bad-row comparisons use integers or
+rational numbers. Only the displayed decimals are rounded.
+
+The exact replays use \(K=p^2\) and \(P=p\) in the
+selected units. The last case first takes a common
+class modulo the first anchor digit and uses the
+three-layer normalization after division by that
+digit. No uniform low-anchor factor is used in the
+reported Fourier masses.
+
+| Prime | Number of layers | Actual jump | Sites per primary | High order | Minimum score | Squared mass of \(W\) | Largest squared mass of \(T_i\) | Exact \(L^2\) upper bound on bad rows |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 41 | 3 | 2 | \(4\times25\) | \(41^2\) | 3.68768232 | \(2.136\cdot10^{-11}\) | \(9.768\cdot10^{-13}\) | 0 |
+| 41 | 3 | 3 | \(4\times26\) | \(41^3\) | 1.49451252 | \(4.277\cdot10^{-13}\) | \(1.014\cdot10^{-12}\) | 0 |
+| 257 | 2 | 2 | \(10\times25\) | \(257\) | 6.76013157 | \(1.465\cdot10^{-45}\) | \(5.825\cdot10^{-45}\) | 0 |
+| 257 | 3 | 2 | \(10\times30\) | \(257\) | 2.45112064 | \(6.436\cdot10^{-41}\) | \(1.083\cdot10^{-37}\) | 0 |
+
+Shortening the depth-three prime-41 allocation to
+\(4\times25\) gives squared coarse mass
+\(2.136\cdot10^{-11}\), while the minimum score is
+\(0.99181090\), below the required \(43/41\).
+This separates the two obligations in an actual
+factorial window even at small precision.
+
+Use GCC 13.3.0 and CPython 3.12.3 from the repository root.
+
+~~~sh
+src=research/factorial
+g++ -std=c++20 -O3 -march=native -Wall -Wextra \
+  "$src/verify_erdos404_conditional_averaging.cpp" -o .scratch/projected-averaging
+python3 "$src/verify_erdos404_conditional_averaging.py" \
+  .scratch/projected-averaging --project-digits 1 all
+~~~
+
+## Boundary-averaged fine collision excess on disjoint mixed templates
+
+**Proposition (Complete fine fibres on most boundary parameters without interior covers).**
+Let \(p=257\), \(r\ge15\), and take \(W=p^a\) to be the
+least power of \(p\) at least \(4pr\), so \(a<r\).
+Write \(D=J(W-1)\) and \(F=D+r\).
+Use one mixed-template law in each nonterminal
+ordinary layer. Omit all other layers, and use one
+fixed witness per Taylor label, as in the
+[boundary-digit transfer](ERDOS_404_BOUNDARY_AVERAGING.md#removing-a-layer-while-averaging-over-a-boundary-digit).
+There are eight mutually disjoint choices of such a
+reservoir. For each of them, in its \(D\)-digit lower
+group,
+\[
+ \mathbb E_{u\bmod p^D,\ p\nmid u}\delta_i(u)
+ \le \frac{p}{p-1}\,r\,p^{r-D+2G}\le p^{-2r},
+\]
+where \(G\) sums the valuation increments at the
+skipped nonterminal layers. No smaller carry covers
+are required for this estimate.
+
+For clarity, the one-layer transfer bounds
+\(\sum_{v,z}|L(v,z)|^2\le1\) for **each** mixed law
+by Parseval in the actual boundary digit \(v\) and its
+matching frequency lift \(z\). Consequently each active
+ordinary layer costs at most \(1/p\) in the averaged
+primitive squared mass when the remaining conductor
+exceeds \(p^r\). At lower conductors the single lift
+digit and uniform scalar label give cost at most one.
+A skipped increment \(g\) costs \(p^g\). At conductor
+\(p^\ell\) for \(D<\ell\le D+r\), the final count of
+primitive numerators is at most \(p^{\ell-D}\), and
+at least \(\ell-r-G\) active layers gain the factor
+\(1/p\). Apply this transfer first over all multiples
+of \(p^r\) and condition on exact units at the end.
+The squared mass per high shell before that conditioning
+is at most \(p^{r-D+2G}\).
+
+Counting intervals that end at depth at least two
+gives \(G\le 2W/p^2+W/[p^2(p-1)]\le(D+1)/64\).
+Parseval yields
+\[
+  \delta_i(u)
+    =\frac{\sum_{\operatorname{ord}(t)>p^D}
+                 |\widehat\mu_i(t)|^2}{p^D C_i(D)}.
+\]
+Use \(p^D C_i(D)\ge1\), \(D\ge4r-1\), and sum the
+\(r\) high shells to obtain the asserted mean. In
+particular, outside a proportion at most \(8p^{-r}\)
+of the exact boundary classes each reservoir has some
+complete \(p^r\)-element fibre. A row missing one fine
+residue has conditional excess at least \(1/(p^r-1)\).
+If the mean excess in one reservoir is less than this
+threshold, some row is complete. Markov's inequality
+and a union bound over the eight reservoirs prove the
+proportion claim.
+
+These fine fibres and the safe-cut result address
+different distributions. The present average ranges
+over actual boundary units. The safe-cut construction
+needs a compatible fine estimate at the one prescribed
+boundary, even when it belongs to the exceptional set
+of this average.
+
+## Compatible carries on a polynomial projection
+
+**Proposition (Polynomial projection with a polynomial exceptional-row allowance).**
+Under the hypotheses of the safe-cut proposition,
+the buffer and the two safe cuts can instead be chosen
+with a projection of order
+\(P=p^{k'}=r^{\Theta(1)}\).
+For every target the compatible carry projections
+occupy at least a fraction
+\[
+                         r^{-1/64-o(1)}
+\]
+of that group. The bounds on the anchors and free
+sites, including the optional shorter fine group,
+continue to hold. Thus the projected exceptional-row
+fraction needed for this version is only polynomially
+small in \(r\).
+
+### Choosing the two cuts at logarithmic valuation distance
+
+Keep \(a,L,h_0\) as in the safe-cut proof. This time
+set
+\[
+ B_0=p\left\lfloor\frac{(p-1)a}{p}\right\rfloor,\quad
+ K_0=10\lceil\log_p r\rceil,\quad
+ \ell_0=p\left\lfloor\frac{(p-1)K_0}{p}\right\rfloor .
+\]
+Take \(p^s\) least strictly above \(B_0\) and choose
+a multiple \(B\) of \(p\) in \([B_0-2L,B_0-L]\).
+The cuts are now \(C=A+B\), \(T=C+\ell_0\).
+Choose \(B\) so both cuts avoid reservations of depths
+less than \(s\). The earlier \(p\)-grid count, also
+applied to the translated interval for \(T\), excludes
+at most \(4\%\) plus \(o(1)\) of the \(B\)-grid.
+Both cuts are at least \(L-\ell_0\) below
+\(A+p^s\), so depths \(s\le j\le h_0\) are
+harmless. The same \(o(1)\) exclusion in the
+\(W\)-grid handles larger depths. As before discard
+\(W<p^a/4\). All the anchor and free-site conclusions
+follow from safety.
+
+Since \(B+\ell_0<p^s\), the valuations up to both
+cuts are fixed in the \(A\)-grid. Put
+\(D=J(B)\), \(k'=J(B+\ell_0)-J(B)\) and \(t=D+k'\).
+Floor counts give \(k'=K_0+O(s)\) with error at most
+\(s+2\), so \(k'\ge s\) for large \(r\).
+Here \(s=\log_p r+O_p(1)\) and
+\(D=a-\Theta_p(L)\), hence \(t\le a\).
+
+### Bounding collisions in only those digits
+
+Use the independent \((x,d)\) labels with fixed
+second value digit on each unprotected ordinary layer.
+For a prefix ending at a \(p\)-grid offset \(y\),
+let \(G(y)\) be its valuation span minus the number
+of unprotected layers completed in the prefix.
+Charge the whole length of a protected window
+if it starts before \(y\). A depth-\(j\) window
+ending at offset \(q\) has \(q\ge p^j\) and
+\(U_j\le p^j/100\le q/100\). Thus a window charged
+before \(y\) has \(q\le 100y/99\). The number of
+protected layers in the prefix is at most
+\((100y/(99p))\sum_j U_j/p^j\).
+The valuation increments above one per layer
+total at most \(y/[p(p-1)]\). Together these imply
+\[
+                         G(y)\le J(y)/64.
+\]
+If the first differing unprotected layer of two
+masks is numbered \(j\) from zero and starts at
+valuation \(e_j\), this gives \(e_j\le64j/63\).
+
+A pair that collides modulo \(p^t\) somewhere on
+the \(A\)-grid has a normalized signed polynomial
+\(P_0(X)\) after dividing out the common factorial
+product up to that layer. The simple-root proof
+gives \(P_0'(0)\) a unit. Since \(t-e_j\ge s\),
+the collision also requires \(P_0(0)\equiv0\bmod p^s\).
+For any potentially colliding pair its probability
+of collision over the full grid is at most
+\(p^{s-t+e_j}\), since \(t\le a\).
+
+There is an extra probability cost for the congruence
+at zero. Condition on the preceding labels agreeing,
+on the first mask, and on all derivative digits of
+the second. The second mask's scalar digits at all
+unprotected layers starting at valuations in
+\([e_j,e_j+s)\) are then determined if the congruence
+holds. In fact the first difference between two
+possible scalar vectors would be visible at its
+starting valuation in the normalized polynomial.
+If this interval has \(n_j\) active layers,
+the pair probability is therefore at most
+\(p^{-2j-n_j}\).
+
+For \(j\le2s\) the last boundary needed to cross
+\(e_j+s\) exists before the buffer ends, since
+\(D\) is much larger. If it is at offset \(y_*\),
+then \(J(y_*-p)<e_j+s\) and
+\(y_*\le p(e_j+s+1)\). Its valuation jump is
+\(O_p(\log(s+2))\). The prefix charge there yields
+\[
+           n_j\ge s-\frac{e_j+s+O_p(\log(s+2))}{64}.
+\]
+Use that bound for \(j\le2s\), and discard the extra
+cost for \(j>2s\). Summing over the first differing
+layer bounds the average collision probability by
+\[
+ p^{-2l}
+ +p^{s-t}\sum_{j\le2s}p^{-2j+e_j-n_j}
+ +p^{s-t}\sum_{j>2s}p^{-2j+e_j}
+                \ \ll_p\ p^{-t+s/64+O_p(\log(s+2))}.
+\]
+The two sums converge with the stated bound because
+\(-2j+(65/64)e_j\le-61j/63\) and
+\(-2j+e_j\le-62j/63\). The diagonal \(p^{-2l}\)
+is smaller, since \(l\ge63D/64\) and \(t=D+O(\log r)\).
+
+At least half the \(W\)-grid has collision probability
+at most twice this average. Intersect with the safe
+placements, which exclude at most \(1/4+o(1)\) of
+the grid. The common-class Cauchy–Schwarz argument
+for the movable buffer gives
+\(p^{k'-s/64-O_p(\log(s+2))}\) distinct compatible
+carries at a selected cut. This proves the claimed
+fraction. For tolerances bounded below, a squared
+Fourier sum smaller than this fraction would be
+sufficient in the projected-row criterion, provided
+the fine collision budget also passes. The absolute
+number of good rows is not enough on its own: it is
+their bad complement that must be compared with the
+carry supply at the same cut.

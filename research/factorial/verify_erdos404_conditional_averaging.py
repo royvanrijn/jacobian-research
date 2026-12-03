@@ -13,6 +13,10 @@ CASES = (
     "41-three", "41-three-fine", "257-two", "257-two-sparse", "257-two-anchor",
     "257-two-coarse", "257-two-sixteen",
 )
+PROJECTED_CASES = (
+    "41-middle-r2", "41-middle-r3", "41-middle-r3-short",
+    "257-middle-r2", "257-middle-three",
+)
 # These intervals retain eight decimal places, rounded to the nearest.
 EXPECTED = {
     "101-one": 137512924, "101-short": 109900745,
@@ -123,15 +127,96 @@ def check(binary, case):
     print(f"  support ceiling from individual maxima {sum(max_fibres)}/{high}", flush=True)
 
 
+def project(values, order):
+    projected = [0] * order
+    for b, value in enumerate(values):
+        projected[b % order] += value
+    return projected
+
+
+def check_projected(binary, case, digits):
+    prime, high, masses, excesses, _, sites = read_case(binary, case)
+    order = prime ** digits
+    if digits < 1 or order >= len(masses[0]) or len(masses[0]) % order:
+        raise ValueError("use a nontrivial proper projection of the coarse group")
+    # Push forward squared masses and collision excess separately.
+    # Squaring after projecting would count pairs from incompatible coarse labels.
+    masses = [project(row, order) for row in masses]
+    excesses = [project(row, order) for row in excesses]
+    groups = len(masses)
+    identity = [1] + [0] * (order - 1)
+    prefix = list(accumulate(masses, cyclic, initial=identity))
+    suffix = list(accumulate(reversed(masses), cyclic, initial=identity))[::-1]
+    weight = prefix[-1]
+    normalizer = sum(weight)
+    delta = [Fraction(sum(row), sum(mass)) for row, mass in zip(excesses, masses)]
+    defects = [cyclic(cyclic(prefix[i], suffix[i + 1]), excesses[i])
+               for i in range(groups)]
+    threshold = Fraction(prime + groups - 2, prime)
+    if any(Fraction(sum(row), normalizer) != d for row, d in zip(defects, delta)):
+        raise ValueError("projected convolution did not conserve collision mass")
+
+    weakest = None
+    failed = 0
+    for x, w in enumerate(weight):
+        score = sum((Fraction(w, w + row[x]) for row in defects), Fraction(0)) if w else Fraction(0)
+        failed += score <= threshold
+        if weakest is None or score < weakest:
+            weakest = score
+
+    # Parseval in integers. Every coefficient in each centered profile is scaled
+    # by the same normalizer and the corresponding mean's denominator.
+    flat_mass = Fraction(order * sum(w * w for w in weight), normalizer**2) - 1
+    error_masses = [
+        Fraction(order * sum((d.denominator * value - d.numerator * w)**2
+                             for value, w in zip(row, weight)),
+                 (d.denominator * normalizer)**2)
+        for row, d in zip(defects, delta)
+    ]
+    baseline = sum(1 / (1 + d) for d in delta)
+    print(f"{case}: projected P={order}, M={high}, layer counts={sites}")
+    print(f"  min score {float(weakest):.8f}, threshold {float(threshold):.8f},"
+          f" targets failing {failed}/{order}, baseline {float(baseline):.8f}")
+    print(f"  squared Fourier mass {float(flat_mass):.8e},"
+          f" max centered mass {float(max(error_masses)):.8e}")
+    if baseline <= threshold:
+        print("  no positive margin for the L² bad-row bound", flush=True)
+        return
+    eps = Fraction(1, 2)
+    tau = min(Fraction(1, 4), (baseline - threshold) / (4 * groups))
+    robust = sum(1 / (1 + d + tau / (1 - eps)) for d in delta)
+    if robust <= threshold:
+        raise ValueError("tolerance exhausts the density margin")
+    bound = order * (flat_mass / eps**2 + sum(error_masses) / tau**2)
+    # Verify the exact sufficient conditions before printing rounded diagnostics.
+    tolerant_bad = sum(
+        order * w < (1 - eps) * normalizer or any(
+            order * abs(d.denominator * row[x] - d.numerator * w)
+            > tau * normalizer * d.denominator for row, d in zip(defects, delta)
+        ) for x, w in enumerate(weight)
+    )
+    if not failed <= tolerant_bad <= bound:
+        raise ValueError("bad-row bound disagrees with exact row tests")
+    print(f"  tolerance failures {tolerant_bad}, exact integer L² upper bound"
+          f" {min(order, bound.numerator // bound.denominator)}", flush=True)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("binary", help="compiled companion C++ counts checker")
     parser.add_argument("cases", nargs="+", help="experiment names or 'all'")
+    parser.add_argument("--project-digits", type=int, help="test a proper projection of the coarse labels")
     args = parser.parse_args()
-    for case in CASES if args.cases == ["all"] else args.cases:
-        if case not in CASES:
+    if args.project_digits is not None and args.project_digits < 1:
+        parser.error("--project-digits must be positive")
+    defaults = CASES if args.project_digits is None else PROJECTED_CASES
+    for case in defaults if args.cases == ["all"] else args.cases:
+        if case not in CASES + PROJECTED_CASES:
             parser.error(f"unknown experiment: {case}")
-        check(args.binary, case)
+        if args.project_digits is None:
+            check(args.binary, case)
+        else:
+            check_projected(args.binary, case, args.project_digits)
 
 
 if __name__ == "__main__":

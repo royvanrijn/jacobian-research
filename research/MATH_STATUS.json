@@ -319468,12 +319468,12 @@
           },
           {
             "path": "factorial/verify_erdos404_conditional_averaging.cpp",
-            "sha256": "360dde68cdc9aaf396cd673a66d19c89cebc5a8505fe34dc3d7879983ce696fa",
+            "sha256": "08d19afca431299e2b8c1952e5496e70f7b049f36094d1925e689c556b95cb7c",
             "locator": "Exact deterministic factorial mask counts"
           },
           {
             "path": "factorial/verify_erdos404_conditional_averaging.py",
-            "sha256": "78b51e16374aebbd6809ebba338917d48f8c15b8a2d8a13b8fb4e17a1310b7fb",
+            "sha256": "5c1ed15ace39010560c32964af6b6771c137ef4be8f6654db6446f42e051f0bb",
             "locator": "Exact packed convolutions and all-target rational comparisons"
           }
         ],
@@ -319788,7 +319788,7 @@
           },
           {
             "path": "factorial/verify_erdos404_conditional_averaging.cpp",
-            "sha256": "360dde68cdc9aaf396cd673a66d19c89cebc5a8505fe34dc3d7879983ce696fa",
+            "sha256": "08d19afca431299e2b8c1952e5496e70f7b049f36094d1925e689c556b95cb7c",
             "locator": "Deterministic full counts for the reproduced allocations"
           },
           {
@@ -319803,7 +319803,7 @@
           },
           {
             "path": "factorial/verify_erdos404_conditional_averaging.py",
-            "sha256": "78b51e16374aebbd6809ebba338917d48f8c15b8a2d8a13b8fb4e17a1310b7fb",
+            "sha256": "5c1ed15ace39010560c32964af6b6771c137ef4be8f6654db6446f42e051f0bb",
             "locator": "Exact packed cyclic convolution of nonnegative integer vectors"
           },
           {
@@ -319844,12 +319844,12 @@
           },
           {
             "path": "factorial/verify_erdos404_conditional_averaging.py",
-            "sha256": "78b51e16374aebbd6809ebba338917d48f8c15b8a2d8a13b8fb4e17a1310b7fb",
+            "sha256": "5c1ed15ace39010560c32964af6b6771c137ef4be8f6654db6446f42e051f0bb",
             "locator": "Packed nonnegative cyclic convolution"
           },
           {
             "path": "factorial/verify_erdos404_conditional_averaging.cpp",
-            "sha256": "360dde68cdc9aaf396cd673a66d19c89cebc5a8505fe34dc3d7879983ce696fa",
+            "sha256": "08d19afca431299e2b8c1952e5496e70f7b049f36094d1925e689c556b95cb7c",
             "locator": "Deterministic factorial mask counts"
           },
           {
@@ -320469,7 +320469,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DEPTH16_FIRST_BOUNDARY.md",
-            "sha256": "21507e64686ce10933d9e8cbbf0597c9ed95fd823e05b82b8002ef67121f9bca",
+            "sha256": "713b9a4e8357161afc03f3de2095fe799a12386622e02a439f4de4cfaba03456",
             "locator": "Theorem (Depth-sixteen lifting on the first boundary progression at 257)."
           },
           {
@@ -320528,6 +320528,62 @@
         "external_review": false
       },
       {
+        "id": "CERT-FACT-ERDOS404-PRIME257-TWO-DIGIT-DEPTH-SIXTEEN",
+        "title": "Depth sixteen at 257 on a two-digit parameter progression",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_computation",
+        "scope": "For every positive N=257^16u with u=1 mod 257², the 1542-site window covers modulo 257^21 in its normalized units. Two disjoint 88-site terminal menus split off anchors and pre-cancel three constant digits. The 387 compensated shifts have form A+p^6uB mod p^8 and the exact replay at u=1 fills all 4,362,470,401 high ranks. Coverage for the other effective parameter classes remains open.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_DEPTH16_FIRST_BOUNDARY.md",
+            "sha256": "713b9a4e8357161afc03f3de2095fe799a12386622e02a439f4de4cfaba03456",
+            "locator": "Theorem (Depth-sixteen lifting on the two-digit parameter progression at 257)."
+          },
+          {
+            "path": "factorial/ERDOS_404_DEPTH16_FIRST_BOUNDARY.md",
+            "sha256": "713b9a4e8357161afc03f3de2095fe799a12386622e02a439f4de4cfaba03456",
+            "locator": "Theorem (Depth-sixteen lifting on the first boundary progression at 257)."
+          },
+          {
+            "path": "factorial/ERDOS_404_DEPTH15_UNIFORM.md",
+            "sha256": "dc1145421080214d43a0386e78ba45cb5787b8caffa7e93aed071c15198a5b06",
+            "locator": "Theorem (Uniform depth-fifteen lifting in five factorial layers at 257)."
+          },
+          {
+            "path": "factorial/verify_erdos404_prime257_depth16_first_core.cu",
+            "sha256": "8b02c678b7a28c6c745da5ffcbc5f01176737608febb1feacef721fcc55f3188",
+            "locator": "Exact three-reservoir CUDA join and complete bitmap"
+          },
+          {
+            "path": "factorial/generate_erdos404_prime257_depth16_terminal_triples.cpp",
+            "sha256": "af1b679d8feb8c82090f01e6f7c911c33e171798ce4a916f0df3bd6cd0464907",
+            "locator": "Exact generators and full physical replay of both disjoint terminal palettes."
+          },
+          {
+            "path": "factorial/generate_erdos404_prime257_depth16_mixed_auxiliary.cpp",
+            "sha256": "2e0d69c037b2e5370759025bcf854c4da8c26ce54dc1f83ffd71c72a4583b15b",
+            "locator": "Traced earliest mixed constant and derivative search."
+          },
+          {
+            "path": "factorial/verify_erdos404_prime257_depth16_mixed_auxiliary.py",
+            "sha256": "25c84af12ee3c129bae706f1241bc5a13cb839e93db54eac882faf0ff54d2683",
+            "locator": "Exact factorial and affine guard replay for 387 compensated auxiliary masks."
+          },
+          {
+            "path": "factorial/erdos404_prime257_depth16_mixed_auxiliary_masks.txt",
+            "sha256": "258151aaf0b0452073ae80ed8e08c47d346f42fdac03fae9946378bfe01593fc",
+            "locator": "The 387 physical earliest masks used in the two-digit parameter certificate."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
         "id": "FACT-ERDOS404-PRIME257-BOUND-AFTER-FIRST-SIXTEEN",
         "title": "Anchored bound after the first depth-sixteen lift at 257",
         "kind": "claim",
@@ -320540,12 +320596,12 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_DEPTH16_FIRST_BOUNDARY.md",
-            "sha256": "21507e64686ce10933d9e8cbbf0597c9ed95fd823e05b82b8002ef67121f9bca",
+            "sha256": "713b9a4e8357161afc03f3de2095fe799a12386622e02a439f4de4cfaba03456",
             "locator": "Corollary (The anchored lower bound after the first depth-sixteen lift at 257)."
           },
           {
             "path": "factorial/ERDOS_404_DEPTH16_FIRST_BOUNDARY.md",
-            "sha256": "21507e64686ce10933d9e8cbbf0597c9ed95fd823e05b82b8002ef67121f9bca",
+            "sha256": "713b9a4e8357161afc03f3de2095fe799a12386622e02a439f4de4cfaba03456",
             "locator": "Theorem (Depth-sixteen lifting on the first boundary progression at 257)."
           }
         ],
@@ -320714,6 +320770,151 @@
             "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
             "sha256": "cd1deb6f8b696813d7fd9f73de9e1244f78a4691d95aed391bbb61832deab7d1",
             "locator": "Proposition (Mixed Taylor coverage on disjoint ordinary-layer sites)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-PROJECTED-CONDITIONAL-MIDDLE-ANCHORS",
+        "title": "Projected conditional averaging and an exact bad-row bound",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "In the cyclic group Q=p^F, project K=p^n labels to P=p^k after squaring their mask probabilities. With disjoint middle anchors covering PZ/KZ, the projected conditional Jensen score proves every target in a successful row. A Parseval L² bound controls the number of failed projected rows. An independent one-witness low anchor law modulo P makes all the projected Fourier errors zero exactly.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
+            "sha256": "6569afff9da58561c532c7a3241c8a31b939cfe3624b464281de26224bcaed36",
+            "locator": "Proposition (Projected conditional collision bound with middle anchors)."
+          },
+          {
+            "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
+            "sha256": "f63da64dbafff90a2d7fdb040953c904f1b98ae19657c9a07a4bf4a684dfd98c",
+            "locator": "Proposition (Sharp density and quotient tests for many reservoirs)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-MOVABLE-SAFE-ANCHOR-CUTS",
+        "title": "Safe movable cuts leave disjoint low and middle anchor sites",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "At 257 under the smaller-cover width envelope and depth-fifteen cover, for all sufficiently large exact r, adjust the mixed Taylor buffer by o(r) sites and shorten the projection by o(r) digits. A safe cut still supplies at least p^(2r/5) compatible projections for every target. Disjoint low and middle anchors reach J(N−1)−J(C)+15, leaving at least 1−9/p−1/100−o(1) of terminal sites free. Under the stronger earlier depth-(r−h) cover at higher-valuation boundaries one can reserve its terminal window and leave just h fine digits, with the additional reservation cost stated in the proof.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
+            "sha256": "6569afff9da58561c532c7a3241c8a31b939cfe3624b464281de26224bcaed36",
+            "locator": "Proposition (Disjoint low and middle anchors at a movable cut)."
+          },
+          {
+            "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
+            "sha256": "a5845e70818a474774554f205996f80f62edcc69a4e0b16e462bfdfed008410d",
+            "locator": "Proposition (Large compatible carry supports from movable mixed Taylor buffers)."
+          },
+          {
+            "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
+            "sha256": "cd1deb6f8b696813d7fd9f73de9e1244f78a4691d95aed391bbb61832deab7d1",
+            "locator": "Proposition (Mixed Taylor coverage on disjoint ordinary-layer sites)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-POLYNOMIAL-PROJECTED-CARRY-SUPPLY",
+        "title": "Movable buffers on a polynomial projection",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "At 257 under the same safe-cut hypotheses, use B approximately (p−1) floor(9r/10) and two safe cuts separated by O(log r) valuation digits. The compatible carries have at least fraction r^(−1/64−o(1)) of the polynomial-size projected group, for every target. The proof uses a prefix reservation bound, a simple-root bound and extra scalar digit constraints on colliding masks. The same disjoint anchors fit.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
+            "sha256": "6569afff9da58561c532c7a3241c8a31b939cfe3624b464281de26224bcaed36",
+            "locator": "Proposition (Polynomial projection with a polynomial exceptional-row allowance)."
+          },
+          {
+            "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
+            "sha256": "6569afff9da58561c532c7a3241c8a31b939cfe3624b464281de26224bcaed36",
+            "locator": "Proposition (Disjoint low and middle anchors at a movable cut)."
+          },
+          {
+            "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
+            "sha256": "a5845e70818a474774554f205996f80f62edcc69a4e0b16e462bfdfed008410d",
+            "locator": "Proposition (Large compatible carry supports from movable mixed Taylor buffers)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "CERT-FACT-ERDOS404-PROJECTED-AVERAGING-REPLAY",
+        "title": "Exact projected collision calibration at 41 and 257",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_computation",
+        "scope": "The five tested two- and three-layer factorial allocations use K=p² and P=p in the selected normalization, with a disjoint middle layer. Four cases at 41 and 257 have zero projected bad rows by the exact rational Parseval certificate. The 25-site prime-41 depth-three allocation fails the fine collision budget while its coarse squared Fourier mass is below 3e−11.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
+            "sha256": "6569afff9da58561c532c7a3241c8a31b939cfe3624b464281de26224bcaed36",
+            "locator": "Proposition (Exact projected collision tests in five factorial allocations)."
+          },
+          {
+            "path": "factorial/verify_erdos404_conditional_averaging.cpp",
+            "sha256": "08d19afca431299e2b8c1952e5496e70f7b049f36094d1925e689c556b95cb7c",
+            "locator": "Exact mask counts and middle-anchor check"
+          },
+          {
+            "path": "factorial/verify_erdos404_conditional_averaging.py",
+            "sha256": "5c1ed15ace39010560c32964af6b6771c137ef4be8f6654db6446f42e051f0bb",
+            "locator": "Integer projection of squared masses and exact Parseval bad-row bound"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-AVERAGED-DISJOINT-FINE-FIBRES",
+        "title": "Boundary-average fine collision estimate without smaller carry covers",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "At p=257 and exact r>=15, take W least p-power at least 4pr. Eight disjoint single-template laws on ordinary nonterminal layers have mean δ=(p^r C(D+r)/C(D))−1 at most p^(−2r) over the actual exact units. Outside a proportion 8p^(−r), each law has one full p^r-element fine fibre. No smaller carry covers enter the estimate, which is not a bound at a prescribed boundary unit.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
+            "sha256": "6569afff9da58561c532c7a3241c8a31b939cfe3624b464281de26224bcaed36",
+            "locator": "Proposition (Complete fine fibres on most boundary parameters without interior covers)."
+          },
+          {
+            "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
+            "sha256": "cd1deb6f8b696813d7fd9f73de9e1244f78a4691d95aed391bbb61832deab7d1",
+            "locator": "Proposition (Ordinary-layer Fourier transfer averaged over an actual boundary digit)."
           }
         ],
         "independent_replay": false,
@@ -320966,7 +321167,7 @@
         "topic": "factorial",
         "origin": "internal",
         "dependency_coverage": "partial",
-        "scope": "At p=257, certify every remaining actual exact-boundary class in the local lifting induction, or the actual anchored target at those classes. Boundary-digit averaging supplies full local cover outside a proportion at most p^(−2r) under earlier interior covers. Uniform size-fifteen lifting and a size-sixteen lift on u=1 mod p^5 are proved. The other size-sixteen classes and the all-depth bridge remain open.",
+        "scope": "At p=257, certify every remaining actual exact-boundary class in the local lifting induction, or the actual anchored target at those classes. Boundary-digit averaging supplies full local cover outside a proportion at most p^(−2r) under earlier interior covers. Uniform size-fifteen lifting and a size-sixteen lift on u=1 mod p^2 are proved. The other size-sixteen classes and the all-depth bridge remain open.",
         "sources": [
           {
             "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
@@ -321162,7 +321363,7 @@
         "topic": "factorial",
         "origin": "internal",
         "dependency_coverage": "partial",
-        "scope": "At p=257 and every sufficiently large actual exact carry depth r, bound the terminal holes against the compatible projected carry supply at a selected cut, with a finite bridge and compatible earlier widths. For the shared Taylor buffer one sufficient estimate is at most W² bad rows modulo p^(r-J(B)) at W<=p^(r/1000). For the larger mixed Taylor family it suffices to find one good W<=p^floor(9r/10) with fewer than p^(2r/5) projected bad rows. Excluding a translate of the corresponding carry set also suffices.",
+        "scope": "At p=257 and every sufficiently large actual exact carry depth r, bound the terminal holes against the compatible projected carry supply at a selected cut, with a finite bridge and compatible earlier widths. For the shared Taylor buffer one sufficient estimate is at most W² bad rows modulo p^(r-J(B)) at W<=p^(r/1000). For the larger mixed Taylor family it suffices to find one good W<=p^floor(9r/10) with fewer than p^(2r/5) projected bad rows. Excluding a translate of the corresponding carry set also suffices. Safe cut selection now supplies disjoint low and middle anchors with exact projected smoothing. The remaining estimate on this allocation is the fine collision or support budget at every prescribed boundary, plus the finite bridge. A polynomial-size projection now tolerates a bad-row fraction r^(−1/64−o(1)) at compatible safe cuts.",
         "sources": [
           {
             "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
@@ -321233,6 +321434,21 @@
             "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
             "sha256": "a5845e70818a474774554f205996f80f62edcc69a4e0b16e462bfdfed008410d",
             "locator": "Proposition (Large compatible carry supports from movable mixed Taylor buffers)."
+          },
+          {
+            "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
+            "sha256": "6569afff9da58561c532c7a3241c8a31b939cfe3624b464281de26224bcaed36",
+            "locator": "Proposition (Projected conditional collision bound with middle anchors)."
+          },
+          {
+            "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
+            "sha256": "6569afff9da58561c532c7a3241c8a31b939cfe3624b464281de26224bcaed36",
+            "locator": "Proposition (Disjoint low and middle anchors at a movable cut)."
+          },
+          {
+            "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
+            "sha256": "6569afff9da58561c532c7a3241c8a31b939cfe3624b464281de26224bcaed36",
+            "locator": "Proposition (Polynomial projection with a polynomial exceptional-row allowance)."
           }
         ],
         "next_action": "Bound the projected missing rows of the actual terminal sumset at the movable cut, or prove that those rows cannot contain a translate of the buffer set. A uniform bound on compatible-history phase losses is a possible route. Supply the smaller uniform covers up to the asymptotic threshold."
@@ -321406,7 +321622,7 @@
           },
           {
             "path": "factorial/verify_erdos404_conditional_averaging.py",
-            "sha256": "78b51e16374aebbd6809ebba338917d48f8c15b8a2d8a13b8fb4e17a1310b7fb",
+            "sha256": "5c1ed15ace39010560c32964af6b6771c137ef4be8f6654db6446f42e051f0bb",
             "locator": "Cyclic-convolution source required by the imported helper"
           }
         ],
@@ -565245,7 +565461,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_DEPTH16_FIRST_BOUNDARY.md",
-          "sha256": "21507e64686ce10933d9e8cbbf0597c9ed95fd823e05b82b8002ef67121f9bca",
+          "sha256": "713b9a4e8357161afc03f3de2095fe799a12386622e02a439f4de4cfaba03456",
           "locator": "Corollary (The anchored lower bound after the first depth-sixteen lift at 257)."
         }
       },
@@ -857465,6 +857681,79 @@
           "explanation": "Short and movable compatible carry buffers, an adaptive anchor transfer, sparse translated-hole incidence and limited depth-fifteen calibration. A simple-root collision bound gives larger compatible carry sets at moving cuts."
         },
         {
+          "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
+          "sha256": "6569afff9da58561c532c7a3241c8a31b939cfe3624b464281de26224bcaed36",
+          "role": "proof",
+          "claims": [
+            "FACT-ERDOS404-PROJECTED-CONDITIONAL-MIDDLE-ANCHORS",
+            "FACT-ERDOS404-MOVABLE-SAFE-ANCHOR-CUTS",
+            "CERT-FACT-ERDOS404-PROJECTED-AVERAGING-REPLAY",
+            "FACT-ERDOS404-AVERAGED-DISJOINT-FINE-FIBRES",
+            "FACT-ERDOS404-POLYNOMIAL-PROJECTED-CARRY-SUPPLY"
+          ],
+          "dependencies": [
+            "FACT-ERDOS404-MOVABLE-MIXED-TAYLOR-TARGET-BUFFER",
+            "FACT-ERDOS404-MANY-RESERVOIR-KNESER",
+            "FACT-ERDOS404-SUFFIX-FIXED-BOUNDARY-DIGIT-TRANSFER"
+          ],
+          "gaps": [
+            "GAP-FACT-ERDOS404-BUFFERED-TERMINAL-HOLES"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition (Projected conditional collision bound with middle anchors).",
+              "kind": "proposition",
+              "line": 13,
+              "title": "Proposition (Projected conditional collision bound with middle anchors).",
+              "nodes": [
+                "FACT-ERDOS404-PROJECTED-CONDITIONAL-MIDDLE-ANCHORS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Disjoint low and middle anchors at a movable cut).",
+              "kind": "proposition",
+              "line": 103,
+              "title": "Proposition (Disjoint low and middle anchors at a movable cut).",
+              "nodes": [
+                "FACT-ERDOS404-MOVABLE-SAFE-ANCHOR-CUTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Exact projected collision tests in five factorial allocations).",
+              "kind": "proposition",
+              "line": 294,
+              "title": "Proposition (Exact projected collision tests in five factorial allocations).",
+              "nodes": [
+                "CERT-FACT-ERDOS404-PROJECTED-AVERAGING-REPLAY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Complete fine fibres on most boundary parameters without interior covers).",
+              "kind": "proposition",
+              "line": 348,
+              "title": "Proposition (Complete fine fibres on most boundary parameters without interior covers).",
+              "nodes": [
+                "FACT-ERDOS404-AVERAGED-DISJOINT-FINE-FIBRES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Polynomial projection with a polynomial exceptional-row allowance).",
+              "kind": "proposition",
+              "line": 412,
+              "title": "Proposition (Polynomial projection with a polynomial exceptional-row allowance).",
+              "nodes": [
+                "FACT-ERDOS404-POLYNOMIAL-PROJECTED-CARRY-SUPPLY"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Safe anchor allocation at movable cuts, exact projected conditional averaging and boundary-averaged fine collision bounds."
+        },
+        {
           "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
           "sha256": "cd1deb6f8b696813d7fd9f73de9e1244f78a4691d95aed391bbb61832deab7d1",
           "role": "proof",
@@ -857661,11 +857950,12 @@
         },
         {
           "path": "factorial/ERDOS_404_DEPTH16_FIRST_BOUNDARY.md",
-          "sha256": "21507e64686ce10933d9e8cbbf0597c9ed95fd823e05b82b8002ef67121f9bca",
+          "sha256": "713b9a4e8357161afc03f3de2095fe799a12386622e02a439f4de4cfaba03456",
           "role": "proof",
           "claims": [
             "CERT-FACT-ERDOS404-PRIME257-FIRST-SIXTEEN",
-            "FACT-ERDOS404-PRIME257-BOUND-AFTER-FIRST-SIXTEEN"
+            "FACT-ERDOS404-PRIME257-BOUND-AFTER-FIRST-SIXTEEN",
+            "CERT-FACT-ERDOS404-PRIME257-TWO-DIGIT-DEPTH-SIXTEEN"
           ],
           "dependencies": [
             "CERT-FACT-ERDOS404-PRIME257-UNIFORM-FIFTEEN"
@@ -857689,6 +857979,16 @@
               "title": "Corollary (The anchored lower bound after the first depth-sixteen lift at 257).",
               "nodes": [
                 "FACT-ERDOS404-PRIME257-BOUND-AFTER-FIRST-SIXTEEN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Depth-sixteen lifting on the two-digit parameter progression at 257).",
+              "kind": "theorem",
+              "line": 172,
+              "title": "Theorem (Depth-sixteen lifting on the two-digit parameter progression at 257).",
+              "nodes": [
+                "CERT-FACT-ERDOS404-PRIME257-TWO-DIGIT-DEPTH-SIXTEEN"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -858745,12 +859045,13 @@
         },
         {
           "path": "factorial/verify_erdos404_conditional_averaging.cpp",
-          "sha256": "360dde68cdc9aaf396cd673a66d19c89cebc5a8505fe34dc3d7879983ce696fa",
+          "sha256": "08d19afca431299e2b8c1952e5496e70f7b049f36094d1925e689c556b95cb7c",
           "role": "evidence",
           "claims": [
             "CERT-FACT-ERDOS404-CONDITIONAL-AVERAGING-CALIBRATION",
             "CERT-FACT-ERDOS404-TARGET-COMPLEMENTARY-FOURIER-REPLAY",
-            "CERT-FACT-ERDOS404-CERTIFIED-FREQUENCY-ADAPTIVE-FOURIER"
+            "CERT-FACT-ERDOS404-CERTIFIED-FREQUENCY-ADAPTIVE-FOURIER",
+            "CERT-FACT-ERDOS404-PROJECTED-AVERAGING-REPLAY"
           ],
           "dependencies": [],
           "gaps": [],
@@ -858759,13 +859060,14 @@
         },
         {
           "path": "factorial/verify_erdos404_conditional_averaging.py",
-          "sha256": "78b51e16374aebbd6809ebba338917d48f8c15b8a2d8a13b8fb4e17a1310b7fb",
+          "sha256": "5c1ed15ace39010560c32964af6b6771c137ef4be8f6654db6446f42e051f0bb",
           "role": "evidence",
           "claims": [
             "CERT-FACT-ERDOS404-CONDITIONAL-AVERAGING-CALIBRATION",
             "CERT-FACT-ERDOS404-TARGET-COMPLEMENTARY-FOURIER-REPLAY",
             "CERT-FACT-ERDOS404-CERTIFIED-FREQUENCY-ADAPTIVE-FOURIER",
-            "CERT-FACT-ERDOS404-VIRTUAL-EXACT-EXCEPTIONAL-SHELLS"
+            "CERT-FACT-ERDOS404-VIRTUAL-EXACT-EXCEPTIONAL-SHELLS",
+            "CERT-FACT-ERDOS404-PROJECTED-AVERAGING-REPLAY"
           ],
           "dependencies": [],
           "gaps": [],
@@ -908325,6 +908627,54 @@
           ],
           "statements": [],
           "explanation": "Directed checker or retained witness input for the scoped result."
+        },
+        {
+          "path": "factorial/generate_erdos404_prime257_depth16_terminal_triples.cpp",
+          "sha256": "af1b679d8feb8c82090f01e6f7c911c33e171798ce4a916f0df3bd6cd0464907",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-PRIME257-TWO-DIGIT-DEPTH-SIXTEEN"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact generators and full physical replay of both disjoint terminal palettes."
+        },
+        {
+          "path": "factorial/generate_erdos404_prime257_depth16_mixed_auxiliary.cpp",
+          "sha256": "2e0d69c037b2e5370759025bcf854c4da8c26ce54dc1f83ffd71c72a4583b15b",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-PRIME257-TWO-DIGIT-DEPTH-SIXTEEN"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Traced earliest mixed constant and derivative search."
+        },
+        {
+          "path": "factorial/verify_erdos404_prime257_depth16_mixed_auxiliary.py",
+          "sha256": "25c84af12ee3c129bae706f1241bc5a13cb839e93db54eac882faf0ff54d2683",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-PRIME257-TWO-DIGIT-DEPTH-SIXTEEN"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact factorial and affine guard replay for 387 compensated auxiliary masks."
+        },
+        {
+          "path": "factorial/erdos404_prime257_depth16_mixed_auxiliary_masks.txt",
+          "sha256": "258151aaf0b0452073ae80ed8e08c47d346f42fdac03fae9946378bfe01593fc",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-PRIME257-TWO-DIGIT-DEPTH-SIXTEEN"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "The 387 physical earliest masks used in the two-digit parameter certificate."
         }
       ]
     },

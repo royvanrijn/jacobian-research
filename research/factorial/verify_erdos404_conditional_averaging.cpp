@@ -48,10 +48,11 @@ struct Experiment {
     std::string_view name;
     unsigned p, layers, depth, unit, precision, anchor_cut, coarse_digits;
     std::vector<unsigned> sizes;
+    unsigned middle_layer = 0;
 };
 
 void run(const Experiment& test, bool emit_rows) {
-    const auto& [name, p, layers, depth, unit, precision, anchor_cut, coarse_digits, sizes] = test;
+    const auto& [name, p, layers, depth, unit, precision, anchor_cut, coarse_digits, sizes, middle_layer] = test;
     const unsigned width = p * layers;
     const Word modulus = power(p, precision);
     const Word anchor_modulus = power(p, anchor_cut);
@@ -67,6 +68,17 @@ void run(const Experiment& test, bool emit_rows) {
     }
     const auto anchors = anchor_offsets(p);
     require_anchors(p, anchors, weights);
+    if (middle_layer) {
+        // The middle digit is the last digit of the two-digit coarse label.
+        const Word divisor = power(p, anchor_cut + coarse_digits - 1);
+        std::vector<Word> middle(p);
+        for (unsigned j = 0; j < p; ++j) {
+            const Word value = weights[middle_layer * p + j];
+            if (value % divisor) throw std::runtime_error("middle anchor is below the projection");
+            middle[j] = value / divisor;
+        }
+        require_anchors(p, anchors, middle);
+    }
     std::vector<unsigned> free;
     for (unsigned j = 0; j < width; ++j) {
         if (std::find(anchors.begin(), anchors.end(), j % p) == anchors.end()) {
@@ -184,6 +196,11 @@ int main(int argc, char** argv) {
         {"257-two-anchor",   257, 2, 9, 1, 4, 1, 1, std::vector<unsigned>(10, 30)},
         {"257-two-coarse",   257, 2, 9, 1, 4, 1, 2, std::vector<unsigned>(10, 30)},
         {"257-two-sixteen",  257, 2, 9, 1, 4, 1, 1, std::vector<unsigned>(16, 30)},
+        {"41-middle-r2",      41, 3, 2, 1, 4, 0, 2, std::vector<unsigned>(4, 25), 1},
+        {"41-middle-r3",      41, 3, 3, 2, 5, 0, 2, std::vector<unsigned>(4, 26), 1},
+        {"41-middle-r3-short",41, 3, 3, 2, 5, 0, 2, std::vector<unsigned>(4, 25), 1},
+        {"257-middle-r2",    257, 2, 2, 1, 3, 0, 2, std::vector<unsigned>(10, 25), 1},
+        {"257-middle-three", 257, 3, 2, 2, 4, 1, 2, std::vector<unsigned>(10, 30), 2},
     };
     const bool emit_rows = argc == 3 && std::string_view(argv[2]) == "--rows";
     if (argc != 2 && !emit_rows) throw std::invalid_argument("give one experiment name [--rows]");
