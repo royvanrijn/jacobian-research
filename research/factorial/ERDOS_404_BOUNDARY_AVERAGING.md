@@ -567,3 +567,87 @@ the phases have different denominators. A bound
 for linear windows still needs to control the
 wrapped derivative labels jointly with the
 specialized values.
+## Wrapped collisions in linear windows
+
+**Proposition (Boundary-averaged collisions of wrapped Taylor labels).**
+Keep the two laws and the hypotheses of the
+fixed-boundary proposition, with \(m\ge1\).
+Set \(h=1+\max e_i\) over the selected layers,
+so \(h\le g-1\). For each law and each unit \(u\),
+let \(M_i(u)\) be the collision probability of the label
+\[
+ \left(V_0\bmod p^{g+s},\ c+uV_1\bmod p^h\right),
+ \qquad  V_0=p^r c+a_0,\quad |a_0|<p^r/2 .
+\]
+Then the absolute primitive product mass at conductor
+\(p^{r+g}\) is at most
+\[
+ e^{2\pi}(1-1/p)p^{r+g}\sqrt{M_1(u)M_2(u)} .
+\]
+Averaging over uniform units modulo \(p^h\) gives
+\[
+ \mathbb E_u M_i(u)
+ \le \left(1+\frac{p}{p-1}m\right)p^{-l-m}.
+\]
+Thus the same factor \((1+\frac{p}{p-1}m)p^{-l-m}\)
+bounds the average of \(\sqrt{M_1M_2}\).
+These estimates have no archimedean cutoff on \(V_0\).
+
+For the pointwise estimate, vary a full lower band
+\(b\bmod p^h\) and the top band \(z\bmod p^{g+s}\)
+by taking
+\[
+       \alpha=a+p^{g-h}b+p^{r-s}z .
+\]
+These bands are disjoint and avoid digit zero.
+Apart from the base phase the mask contributes
+\[
+ e_{p^{g+s}}(zV_0)\,e_{p^h}\big(b(c+uV_1)\big)
+      \exp(2\pi i b a_0/p^{r+h}).
+\]
+Here \(e_k(y)=\exp(2\pi i y/k)\).
+For the term of order \(j\) in the last exponential's
+power series, the absolute contribution of each label
+class is at most its probability times \(\pi^j/j!\).
+Orthogonality over \(b,z\), followed by multiplication
+by \((b/p^h)^j\) of modulus at most one, bounds the norm
+of the term by
+\(\sqrt{p^{g+s+h}M_i(u)}\,\pi^j/j!\).
+Sum in \(j\), apply Cauchy–Schwarz to the two laws
+on a panel, and multiply by the number of panels.
+
+For the average, take a pair of distinct masks with
+equal first label and let \(j\) be the earliest differing
+layer. By the argument for the fixed-boundary estimate,
+\(j\) is a selected layer and
+\(v_p(\Delta(V_1-L_jV_0))=e_j\).
+As \(v_p(\Delta V_0)\ge g+s\) and \(v_p(L_j)\ge-s\),
+also \(v_p(\Delta V_1)=e_j\).
+Thus the second-label collision determines at most one
+class of \(u\bmod p^{h-e_j}\), of probability at most
+\(\frac{p}{p-1}p^{e_j-h}\).
+For a fixed first mask and all derivative digits of the
+second, equality of the first label determines at most
+one scalar digit vector of the second. Its first differing
+scalar digit would otherwise give a nonzero difference
+at that layer's valuation, below \(g+s\). The conditional
+probability of matching the first label is therefore at
+most \(p^{-l}\). The earlier selected derivative labels
+must also agree, which costs \(p^{-m_{<j}}\), where
+\(m_{<j}\) counts selected layers before \(j\).
+The selected valuations increase by at least one each,
+so \(e_j-h-m_{<j}\le-m\).
+Sum the bound over the \(m\) choices of the first
+difference and add the diagonal probability \(p^{-l-m}\).
+
+At \(g+s=r\), the two label components are exactly
+the centered low residue and high quotient of the
+actual sum \(V(p^ru)\) modulo \(p^{r+h}\). More
+generally each label groups \(p^{r-g-s}\) residues
+of this modulus. Thus \(M_i(u)\) lies between the
+actual collision probability modulo \(p^{r+h}\)
+and \(p^{r-g-s}\) times that probability, by
+Cauchy–Schwarz within each label class. This explains
+why the averaged estimate alone cannot control a
+particular unit \(u\) by recovering just the lower
+Taylor labels.

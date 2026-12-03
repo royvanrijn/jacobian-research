@@ -14,6 +14,7 @@
 // ERDOS404_PROJECTED_EXTRA_DIGIT=1 retains the extra digit for the depth-15 bitmap.
 // ERDOS404_FIRST_DEPTH15_CORE=1 packs the expanded join for N=257^15.
 // In that build, ERDOS404_DEPTH15_AFFINE=1 retains the derivative.
+// ERDOS404_FIRST_DEPTH16_CORE=1 with EXTRA_DIGIT=2 evaluates at N=257^16.
 
 namespace {
 using Word = std::uint64_t;
@@ -24,7 +25,7 @@ constexpr Word prime = 257;
 #define ERDOS404_PROJECTED_EXTRA_DIGIT 0
 #endif
 constexpr unsigned extra=ERDOS404_PROJECTED_EXTRA_DIGIT;
-static_assert(extra<=1);
+
 #ifndef ERDOS404_FIRST_DEPTH15_CORE
 #define ERDOS404_FIRST_DEPTH15_CORE 0
 #endif
@@ -33,11 +34,17 @@ constexpr bool first_depth15_core = ERDOS404_FIRST_DEPTH15_CORE;
 #define ERDOS404_DEPTH15_AFFINE 0
 #endif
 constexpr bool affine=ERDOS404_DEPTH15_AFFINE;
+#ifndef ERDOS404_FIRST_DEPTH16_CORE
+#define ERDOS404_FIRST_DEPTH16_CORE 0
+#endif
+constexpr bool depth16=ERDOS404_FIRST_DEPTH16_CORE;
+constexpr bool expanded_core=first_depth15_core||depth16;
 static_assert(!affine || first_depth15_core);
 static_assert(!first_depth15_core || extra==1);
-constexpr unsigned leaf_bits = first_depth15_core ? 15 : 14;
-constexpr std::size_t join_cap = first_depth15_core ? 34'000'000 : 17'000'000;
-constexpr std::size_t first_parent_cap = first_depth15_core ? 4'300'000 : 1'100'000;
+static_assert(depth16 ? extra==2 && !first_depth15_core : extra<=1);
+constexpr unsigned leaf_bits = expanded_core ? 15 : 14;
+constexpr std::size_t join_cap = expanded_core ? 34'000'000 : 17'000'000;
+constexpr std::size_t first_parent_cap = expanded_core ? 4'300'000 : 1'100'000;
 constexpr std::array<unsigned,9> anchors{4,9,43,115,143,165,199,211,234};
 constexpr Wide power(unsigned exponent) {
     Wide value = 1;
@@ -45,6 +52,35 @@ constexpr Wide power(unsigned exponent) {
     return value;
 }
 
+#if ERDOS404_FIRST_DEPTH16_CORE
+// The local modulus is p^17. In the first stage use two limbs of
+// moduli p^14 and p^3; after the first guard there are p^16 values.
+// Dividing the two following guard digits leaves p^14, fitting Wide.
+constexpr Wide leaf_low_order = power(14);
+constexpr Word leaf_top_order = power(3);
+constexpr Wide first_low_order = power(13);
+
+struct Weight {
+    Wide lower;
+    Word upper;
+};
+
+std::array<Weight,prime> weights() {
+    std::array<Weight,prime> values{};
+    values[0] = {1, 0};
+    for (unsigned j = 1; j < prime; ++j) {
+        const Word factor=2*prime-j;
+        const auto [low,high]=values[j-1];
+        const Wide product=low*factor;
+        const auto rem=product%leaf_low_order;
+        const Word quotient=(high*factor+product/leaf_low_order+(rem!=0))%leaf_top_order;
+        const Word correction=(power(2)*(low%prime))%leaf_top_order;
+        values[j]={rem?leaf_low_order-rem:0,(leaf_top_order-quotient+correction)%leaf_top_order};
+    }
+    return values;
+}
+
+#else
 constexpr Wide quotient_order = power(14+extra);
 struct Weight {
     Wide high;
@@ -78,6 +114,8 @@ std::vector<Weight> weights() {
     return values;
 }
 
+#endif
+
 struct Entry {
     Word key;
     Wide high;
@@ -101,6 +139,74 @@ Entry entry(Wide value, unsigned derivative, Index left, Index right,
     return {attach_derivative ? key*prime+derivative : key, value / low, derivative, left, right};
 }
 
+#if ERDOS404_FIRST_DEPTH16_CORE
+Group leaf(const std::vector<unsigned>& sites, const std::array<Weight,prime>& values,
+           unsigned offset, bool negate) {
+    Group result;
+    result.offset = offset;
+    result.list.resize(1U << leaf_bits);
+    Wide lower=0;
+    Word upper=0;
+    Index mask=0;
+    for (Index k=1;k<result.list.size();++k) {
+        const unsigned bit=std::countr_zero(k);
+        const Index flag=Index{1}<<bit;
+        const auto [lo,hi]=values[sites[offset+bit]];
+        if (mask&flag) {
+            lower+=leaf_low_order-lo;
+            upper+=leaf_top_order-hi-1;
+        } else {
+            lower+=lo;
+            upper+=hi;
+        }
+        if (lower>=leaf_low_order) {lower-=leaf_low_order;++upper;}
+        if (upper>=leaf_top_order) upper-=leaf_top_order;
+        mask^=flag;
+        const Wide signed_low=negate?(leaf_low_order-lower)%leaf_low_order:lower;
+        const Word signed_high=negate?(leaf_top_order-upper-(lower!=0))%leaf_top_order:upper;
+        // The 'derivative' field is only a second quotient limb at leaves.
+        result.list[k]={Word(signed_low%prime),signed_low/prime,unsigned(signed_high),mask,0};
+    }
+    std::sort(result.list.begin(),result.list.end());
+    return result;
+}
+
+Group first_merge(const Group& left,const Group& right,std::size_t cap,bool negate) {
+    Group out;
+    out.left=&left;
+    out.right=&right;
+    out.list.reserve(cap);
+    const auto& a=left.list;
+    const auto& b=right.list;
+    std::size_t i=0,j=0;
+    while (i<a.size()&&j<b.size()) {
+        if (a[i].key<b[j].key) {++i;continue;}
+        if (a[i].key>b[j].key) {++j;continue;}
+        const std::size_t i0=i,j0=j;
+        const Word label=a[i].key;
+        while (i<a.size()&&a[i].key==label) ++i;
+        while (j<b.size()&&b[j].key==label) ++j;
+        for (std::size_t s=i0;s<i;++s) for (std::size_t t=j0;t<j;++t) {
+            const bool borrow=a[s].high<b[t].high;
+            Wide lower=(a[s].high+first_low_order-b[t].high)%first_low_order;
+            Word upper=(a[s].derivative+leaf_top_order-b[t].derivative-borrow)%leaf_top_order;
+            if (negate) {
+                upper=(leaf_top_order-upper-(lower!=0))%leaf_top_order;
+                lower=(first_low_order-lower)%first_low_order;
+            }
+            const Wide high=lower/power(2)+upper*power(11);
+            out.list.push_back({Word(lower%power(2)),high,0,Index(s),Index(t)});
+            if (out.list.size()==cap) {
+                std::sort(out.list.begin(),out.list.end());
+                return out;
+            }
+        }
+    }
+    std::sort(out.list.begin(),out.list.end());
+    return out;
+}
+
+#else
 Group leaf(const std::vector<unsigned>& sites, const std::vector<Weight>& values,
            unsigned offset, bool negate) {
     Group result;
@@ -137,6 +243,8 @@ Group leaf(const std::vector<unsigned>& sites, const std::vector<Weight>& values
     std::sort(result.list.begin(), result.list.end());
     return result;
 }
+
+#endif
 
 template<class Take>
 bool join(const Group& left, const Group& right, Word low, Word target,
@@ -239,6 +347,24 @@ auto first_depth15_point(Word quotient, unsigned derivative) {
     }
 }
 
+#if ERDOS404_FIRST_DEPTH16_CORE
+std::array<Index,3> depth16_point(Wide quotient) {
+    constexpr Word projection=power(4);
+    constexpr Wide order=power(8);
+    const Wide unit=[] {
+        Wide value=order-2;
+        for (unsigned j=1;j<prime;++j) value=(order-value*(3*prime-j)%order)%order;
+        return value;
+    }();
+    const Wide bottom=(unit%projection)*(quotient%projection);
+    const Word low=bottom%projection;
+    const Word high=(bottom/projection+(unit%projection)*(quotient/projection)
+                     +(unit/projection)*(quotient%projection))%projection;
+    return {Index(low),Index(high),Index((low>>32)|((high>>32)<<1))};
+}
+
+#endif
+
 void generate(std::size_t cap, unsigned iterations, bool witness) {
     if (cap < 1 || cap > join_cap ||
         iterations < 1 || iterations > power(3)) {
@@ -256,8 +382,12 @@ void generate(std::size_t cap, unsigned iterations, bool witness) {
         leaves[j] = leaf(sites, values, leaf_bits*j, j%2 != 0);
     }
     for (unsigned j = 0; j < first.size(); ++j) {
+#if ERDOS404_FIRST_DEPTH16_CORE
+        first[j] = first_merge(leaves[2*j], leaves[2*j+1], first_parent_cap, j%2 != 0);
+#else
         first[j] = merge(leaves[2*j], leaves[2*j+1], prime, 0, power(14+extra), power(2),
                          false, first_parent_cap, j%2 != 0);
+#endif
         std::cerr << "First parent " << j << ' ' << first[j].list.size() << '\n';
     }
     for (unsigned j = 0; j < second.size(); ++j) {
@@ -266,8 +396,12 @@ void generate(std::size_t cap, unsigned iterations, bool witness) {
         std::cerr << "Second parent " << j << ' ' << second[j].list.size() << '\n';
     }
 
+#if ERDOS404_FIRST_DEPTH16_CORE
+    std::vector<std::array<Index,3>> packed_points;
+#else
     std::vector<decltype(first_depth15_point<affine>(0,0))> packed_points;
-    if constexpr (first_depth15_core) packed_points.reserve(1U<<20);
+#endif
+    if constexpr (expanded_core) packed_points.reserve(1U<<20);
     const auto write_points = [&] {
         std::cout.write(reinterpret_cast<const char*>(packed_points.data()),
             packed_points.size()*sizeof(packed_points[0]));
@@ -284,8 +418,12 @@ void generate(std::size_t cap, unsigned iterations, bool witness) {
         join(left, right, power(3), 0, power(6+extra), [&](Wide q, unsigned derivative, Index a, Index b) {
             ++seen;
             if (!witness) {
-                if constexpr (first_depth15_core) {
+                if constexpr (expanded_core) {
+#if ERDOS404_FIRST_DEPTH16_CORE
+                    packed_points.push_back(depth16_point(q));
+#else
                     packed_points.push_back(first_depth15_point<affine>(Word(q),derivative));
+#endif
                     if (packed_points.size()==packed_points.capacity()) write_points();
                 } else {
                     const std::array<Word,2> item{Word(q),derivative};
@@ -295,7 +433,10 @@ void generate(std::size_t cap, unsigned iterations, bool witness) {
                     Mask mask{};
                     recover(left,a,sites,mask);
                     recover(right,b,sites,mask);
-                    std::cerr << "Middle sample " << seen << ' ' << Word(q) << ' ' << derivative << ' ' << std::hex << mask.back();
+                    std::cerr << "Middle sample " << seen << ' ';
+                    if constexpr (depth16) std::cerr << Word(q>>64) << ' ' << Word(q);
+                    else std::cerr << Word(q) << ' ' << derivative;
+                    std::cerr << ' ' << std::hex << mask.back();
                     for (auto k=mask.rbegin()+1;k!=mask.rend();++k) std::cerr << std::setfill('0') << std::setw(16) << *k;
                     std::cerr << std::dec << '\n';
                 }

@@ -53037,7 +53037,7 @@
           "source": "factorial/image-rigidity/SFC_TRIANGLE_OVERLAP_MOMENTS.md"
         },
         {
-          "question": "Do there exist a prime p and an infinite increasing sequence a_1<a_2<... of positive indices whose partial factorial sums have p-adic valuations tending to infinity? Equivalently, does f(a,p)=infinity hold for some positive a and prime p by compactness? The recorded p=5 and a=1 route is sufficient. The existence of many cancelling starts in Z_p, with a Hausdorff dimension lower bound, gives no individual positive-integer start. At prime 41, f(1,41)>=23127577557875340732 by the uniform depth-twelve construction. At prime 257, uniform lifts through depth fifteen give f(1,257)>=1414783571026253830522102408480323599.",
+          "question": "Do there exist a prime p and an infinite increasing sequence a_1<a_2<... of positive indices whose partial factorial sums have p-adic valuations tending to infinity? Equivalently, does f(a,p)=infinity hold for some positive a and prime p by compactness? The recorded p=5 and a=1 route is sufficient. The existence of many cancelling starts in Z_p, with a Hausdorff dimension lower bound, gives no individual positive-integer start. At prime 41, f(1,41)>=23127577557875340732 by the uniform depth-twelve construction. At prime 257, uniform lifts through depth fifteen and the first depth-sixteen lift give f(1,257)>=2829567142052507661044204816960647199.",
           "source": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
           "kind": "mathematical",
           "node": "GAP-FACT-ERDOS404-ANY-PRIME-INFINITE-SEQUENCE"
@@ -309039,7 +309039,7 @@
         "topic": "factorial",
         "origin": "internal",
         "dependency_coverage": "partial",
-        "scope": "Do there exist a prime p and an infinite increasing sequence a_1<a_2<... of positive indices whose partial factorial sums have p-adic valuations tending to infinity? Equivalently, does f(a,p)=infinity hold for some positive a and prime p by compactness? The recorded p=5 and a=1 route is sufficient. The existence of many cancelling starts in Z_p, with a Hausdorff dimension lower bound, gives no individual positive-integer start. At prime 41, f(1,41)>=23127577557875340732 by the uniform depth-twelve construction. At prime 257, uniform lifts through depth fifteen give f(1,257)>=1414783571026253830522102408480323599.",
+        "scope": "Do there exist a prime p and an infinite increasing sequence a_1<a_2<... of positive indices whose partial factorial sums have p-adic valuations tending to infinity? Equivalently, does f(a,p)=infinity hold for some positive a and prime p by compactness? The recorded p=5 and a=1 route is sufficient. The existence of many cancelling starts in Z_p, with a Hausdorff dimension lower bound, gives no individual positive-integer start. At prime 41, f(1,41)>=23127577557875340732 by the uniform depth-twelve construction. At prime 257, uniform lifts through depth fifteen and the first depth-sixteen lift give f(1,257)>=2829567142052507661044204816960647199.",
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
@@ -309098,7 +309098,7 @@
           },
           {
             "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
-            "sha256": "5b0982000c7004b52146488e6a8677d2f01e1afe14eae267bf0cc01069857fac",
+            "sha256": "cd1deb6f8b696813d7fd9f73de9e1244f78a4691d95aed391bbb61832deab7d1",
             "locator": "Theorem (Exponential density of local lifting at 257 under interior covers)."
           },
           {
@@ -320041,7 +320041,7 @@
           },
           {
             "path": "factorial/generate_erdos404_prime257_width771_depth14_middle_projected.cpp",
-            "sha256": "9d568d1fb3f737f097486ad3b28e2f2ac23fc863eb3c7dff2617da4e3594dfbc",
+            "sha256": "58929c836badeeb00033b58e8903c707755b2f9087e5d2e0bc6abc00f8afd912",
             "locator": "Exact packed middle points at full required precision"
           },
           {
@@ -320172,12 +320172,12 @@
           },
           {
             "path": "factorial/generate_erdos404_prime257_width771_depth14_middle_projected.cpp",
-            "sha256": "9d568d1fb3f737f097486ad3b28e2f2ac23fc863eb3c7dff2617da4e3594dfbc",
+            "sha256": "58929c836badeeb00033b58e8903c707755b2f9087e5d2e0bc6abc00f8afd912",
             "locator": "Expanded guarded middle masks and literal-boundary packing"
           },
           {
             "path": "factorial/generate_erdos404_prime257_depth15_first_early.cpp",
-            "sha256": "7571fb26cf158811ecd5130257c1a7c2f5aa1699940ad27093dff877d0983b40",
+            "sha256": "dfc0e7908afdbd54438bd756040ea57c9555161e5be47af38a37fc2e52278244",
             "locator": "Disjoint centered joins for the early masks at the first depth-fifteen boundary"
           },
           {
@@ -320228,12 +320228,12 @@
           },
           {
             "path": "factorial/generate_erdos404_prime257_depth15_first_early.cpp",
-            "sha256": "7571fb26cf158811ecd5130257c1a7c2f5aa1699940ad27093dff877d0983b40",
+            "sha256": "dfc0e7908afdbd54438bd756040ea57c9555161e5be47af38a37fc2e52278244",
             "locator": "Expanded early affine stream from disjoint guarded masks"
           },
           {
             "path": "factorial/generate_erdos404_prime257_width771_depth14_middle_projected.cpp",
-            "sha256": "9d568d1fb3f737f097486ad3b28e2f2ac23fc863eb3c7dff2617da4e3594dfbc",
+            "sha256": "58929c836badeeb00033b58e8903c707755b2f9087e5d2e0bc6abc00f8afd912",
             "locator": "Expanded middle affine stream with exact embedded derivative"
           },
           {
@@ -320296,6 +320296,103 @@
             "path": "factorial/ERDOS_404_DEPTH15_UNIFORM.md",
             "sha256": "dc1145421080214d43a0386e78ba45cb5787b8caffa7e93aed071c15198a5b06",
             "locator": "Theorem (Uniform depth-fifteen lifting in five factorial layers at 257)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "CERT-FACT-ERDOS404-PRIME257-FIRST-SIXTEEN",
+        "title": "First depth-sixteen boundary at prime 257",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_computation",
+        "scope": "For p=257 and every positive N=p^16u with u=1 mod p^5, a 1542-term window covers modulo p^21 in its normalized units. The first 13 digits use independent anchors and the next four use the disjoint depth-fifteen palettes. A new 369-mask auxiliary menu combines with widened early and middle streams to fill all 4,362,470,401 high ranks after nine early shards.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_DEPTH16_FIRST_BOUNDARY.md",
+            "sha256": "21507e64686ce10933d9e8cbbf0597c9ed95fd823e05b82b8002ef67121f9bca",
+            "locator": "Theorem (Depth-sixteen lifting on the first boundary progression at 257)."
+          },
+          {
+            "path": "factorial/ERDOS_404_DEPTH15_UNIFORM.md",
+            "sha256": "dc1145421080214d43a0386e78ba45cb5787b8caffa7e93aed071c15198a5b06",
+            "locator": "Theorem (Uniform depth-fifteen lifting in five factorial layers at 257)."
+          },
+          {
+            "path": "factorial/generate_erdos404_prime257_depth15_first_early.cpp",
+            "sha256": "dfc0e7908afdbd54438bd756040ea57c9555161e5be47af38a37fc2e52278244",
+            "locator": "Widened guarded early primary stream"
+          },
+          {
+            "path": "factorial/generate_erdos404_prime257_width771_depth14_middle_projected.cpp",
+            "sha256": "58929c836badeeb00033b58e8903c707755b2f9087e5d2e0bc6abc00f8afd912",
+            "locator": "Widened guarded middle stream with exact embedded units"
+          },
+          {
+            "path": "factorial/generate_erdos404_prime257_depth16_auxiliary.cpp",
+            "sha256": "c43c45ea047775d8ea508c6c22cbdd50d4fcfb37513461f8203472678fa84f44",
+            "locator": "Traced auxiliary mask generator"
+          },
+          {
+            "path": "factorial/erdos404_prime257_depth16_auxiliary_masks.txt",
+            "sha256": "fcb6ad08ae69a7d37e2837162236e58c0d261d89b05a18bdad158c50a7932610",
+            "locator": "369 retained physical auxiliary masks"
+          },
+          {
+            "path": "factorial/verify_erdos404_prime257_depth16_auxiliary.py",
+            "sha256": "14485df8b95397d62196ab27f10f641f237d1f4612637815de8f894a1a8c787e",
+            "locator": "Literal factorial evaluation of all auxiliary masks"
+          },
+          {
+            "path": "factorial/verify_erdos404_prime257_depth16_core_samples.py",
+            "sha256": "6eca7cfe6468fb33e82a096dcff27e03e495f4663c565f0d9bb7acb9bd2cc0ab",
+            "locator": "Literal factorial audit of 170 early and 5452 middle masks"
+          },
+          {
+            "path": "factorial/verify_erdos404_prime257_depth16_early_samples.cpp",
+            "sha256": "7ba67b59c58484e750982038025e918b8588af24000d5498dfd17d3a6249c734",
+            "locator": "Membership of the 170 evaluated early sample ranks"
+          },
+          {
+            "path": "factorial/verify_erdos404_prime257_depth16_first_core.cu",
+            "sha256": "8b02c678b7a28c6c745da5ffcbc5f01176737608febb1feacef721fcc55f3188",
+            "locator": "Exact three-reservoir CUDA join and host bitmap count"
+          },
+          {
+            "path": "factorial/erdos404_prime257_depth15_first_early_samples.txt",
+            "sha256": "2c054a68a4448ae63b758bfc811ce83748fc6f3abeef728c7558ea9a89417520",
+            "locator": "Early physical masks retained at the previous depth"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-PRIME257-BOUND-AFTER-FIRST-SIXTEEN",
+        "title": "Anchored bound after the first depth-sixteen lift at 257",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "f(1,257)≥J_257(2·257^16)−1=2829567142052507661044204816960647199. Uniform lifts through depth fifteen and the first depth-sixteen lift cross every jump before 2·257^16. The same depth-fifteen window supplies fifteen of the sixteen missing digits there.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_DEPTH16_FIRST_BOUNDARY.md",
+            "sha256": "21507e64686ce10933d9e8cbbf0597c9ed95fd823e05b82b8002ef67121f9bca",
+            "locator": "Corollary (The anchored lower bound after the first depth-sixteen lift at 257)."
+          },
+          {
+            "path": "factorial/ERDOS_404_DEPTH16_FIRST_BOUNDARY.md",
+            "sha256": "21507e64686ce10933d9e8cbbf0597c9ed95fd823e05b82b8002ef67121f9bca",
+            "locator": "Theorem (Depth-sixteen lifting on the first boundary progression at 257)."
           }
         ],
         "independent_replay": false,
@@ -320477,7 +320574,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
-            "sha256": "5b0982000c7004b52146488e6a8677d2f01e1afe14eae267bf0cc01069857fac",
+            "sha256": "cd1deb6f8b696813d7fd9f73de9e1244f78a4691d95aed391bbb61832deab7d1",
             "locator": "Proposition (Mixed Taylor coverage on disjoint ordinary-layer sites)."
           },
           {
@@ -320503,7 +320600,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
-            "sha256": "5b0982000c7004b52146488e6a8677d2f01e1afe14eae267bf0cc01069857fac",
+            "sha256": "cd1deb6f8b696813d7fd9f73de9e1244f78a4691d95aed391bbb61832deab7d1",
             "locator": "Proposition (Ordinary-layer Fourier transfer averaged over an actual boundary digit)."
           }
         ],
@@ -320524,7 +320621,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
-            "sha256": "5b0982000c7004b52146488e6a8677d2f01e1afe14eae267bf0cc01069857fac",
+            "sha256": "cd1deb6f8b696813d7fd9f73de9e1244f78a4691d95aed391bbb61832deab7d1",
             "locator": "Proposition (Deterministic loss from two mixed Taylor differences)."
           }
         ],
@@ -320545,7 +320642,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
-            "sha256": "5b0982000c7004b52146488e6a8677d2f01e1afe14eae267bf0cc01069857fac",
+            "sha256": "cd1deb6f8b696813d7fd9f73de9e1244f78a4691d95aed391bbb61832deab7d1",
             "locator": "Theorem (Exponential density of local lifting at 257 under interior covers)."
           }
         ],
@@ -320566,7 +320663,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
-            "sha256": "5b0982000c7004b52146488e6a8677d2f01e1afe14eae267bf0cc01069857fac",
+            "sha256": "cd1deb6f8b696813d7fd9f73de9e1244f78a4691d95aed391bbb61832deab7d1",
             "locator": "Proposition (Integer surrogates preserve the averaged transfer but fail at the first boundary)."
           },
           {
@@ -320592,13 +320689,86 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
-            "sha256": "5b0982000c7004b52146488e6a8677d2f01e1afe14eae267bf0cc01069857fac",
+            "sha256": "cd1deb6f8b696813d7fd9f73de9e1244f78a4691d95aed391bbb61832deab7d1",
             "locator": "Proposition (Deterministic highest-shell savings from logarithmic shears)."
           },
           {
             "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
-            "sha256": "5b0982000c7004b52146488e6a8677d2f01e1afe14eae267bf0cc01069857fac",
+            "sha256": "cd1deb6f8b696813d7fd9f73de9e1244f78a4691d95aed391bbb61832deab7d1",
             "locator": "Proposition (Mixed Taylor coverage on disjoint ordinary-layer sites)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-LINEAR-WRAP-AVERAGED-COLLISIONS",
+        "title": "Wrapped Taylor collisions in growing linear widths",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "At p=257 and exact jump r, for valuation span g with r>=g+s, selected disjoint mixed laws have wrapped-label collisions of average at most (1+p m/(p−1))p^(−l−m) over boundary units. The pointwise primitive mass bound is e^(2pi)(1−1/p)p^(r+g) times the geometric mean of the collision probabilities. At g+s=r wrapped collisions are exactly actual mask-sum collisions modulo p^(r+h). Prescribed-unit bounds remain open.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
+            "sha256": "cd1deb6f8b696813d7fd9f73de9e1244f78a4691d95aed391bbb61832deab7d1",
+            "locator": "Proposition (Boundary-averaged collisions of wrapped Taylor labels)."
+          },
+          {
+            "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
+            "sha256": "cd1deb6f8b696813d7fd9f73de9e1244f78a4691d95aed391bbb61832deab7d1",
+            "locator": "Proposition (Deterministic highest-shell savings from logarithmic shears)."
+          },
+          {
+            "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
+            "sha256": "cd1deb6f8b696813d7fd9f73de9e1244f78a4691d95aed391bbb61832deab7d1",
+            "locator": "Proposition (Mixed Taylor coverage on disjoint ordinary-layer sites)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-GLOBAL-SPARSE-RECURRENCE-OBSTRUCTION",
+        "title": "Sparse recurrence errors can block every anchored start",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "For each fixed p and finite genuine prefix, one positive sequence w_n=lambda_n n! agrees with the prefix and has lambda_n=1 modulo p^(1+floor(log_p n)). Its factorial recurrence fails at O_p((1+log_p X)^2) indices through X, yet it has no nonempty binary subsum zero in Z_p and has bounded valuation for each fixed smallest index. Any fixed late normalized window test agrees with genuine factorials at that fixed precision.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_GLOBAL_RECURRENCE_OBSTRUCTION.md",
+            "sha256": "60a7c8726892a3c81ee123b3c1e5bca68b7027af32a2227759bcbbaa08a7fabb",
+            "locator": "Theorem (A global factorial surrogate with sparse recurrence errors)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-ALL-PRIME-GLOBAL-RECURRENCE-OBSTRUCTION",
+        "title": "One global surrogate blocks every prime",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "One positive integer sequence with any prescribed genuine prefix has no nonempty binary subsum zero at any prime, while preserving the exact factorial recurrence outside O((1+log X)^3) indices through X and the first 1+floor(log_q n) genuine unit digits for each prime q<=n.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_GLOBAL_RECURRENCE_OBSTRUCTION.md",
+            "sha256": "60a7c8726892a3c81ee123b3c1e5bca68b7027af32a2227759bcbbaa08a7fabb",
+            "locator": "Corollary (One global surrogate obstructs every prime)."
           }
         ],
         "independent_replay": false,
@@ -320616,26 +320786,26 @@
         "topic": "factorial",
         "origin": "internal",
         "dependency_coverage": "partial",
-        "scope": "At p=257, certify every remaining actual exact-boundary class in the local lifting induction, or the actual anchored target at those classes. Boundary-digit averaging supplies full local cover outside a proportion at most p^(−2r) under earlier interior covers. Uniform size-fifteen lifting is proved. The first size-sixteen boundary and the all-depth bridge remain open.",
+        "scope": "At p=257, certify every remaining actual exact-boundary class in the local lifting induction, or the actual anchored target at those classes. Boundary-digit averaging supplies full local cover outside a proportion at most p^(−2r) under earlier interior covers. Uniform size-fifteen lifting and a size-sixteen lift on u=1 mod p^5 are proved. The other size-sixteen classes and the all-depth bridge remain open.",
         "sources": [
           {
             "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
-            "sha256": "5b0982000c7004b52146488e6a8677d2f01e1afe14eae267bf0cc01069857fac",
+            "sha256": "cd1deb6f8b696813d7fd9f73de9e1244f78a4691d95aed391bbb61832deab7d1",
             "locator": "Theorem (Exponential density of local lifting at 257 under interior covers)."
           },
           {
             "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
-            "sha256": "5b0982000c7004b52146488e6a8677d2f01e1afe14eae267bf0cc01069857fac",
+            "sha256": "cd1deb6f8b696813d7fd9f73de9e1244f78a4691d95aed391bbb61832deab7d1",
             "locator": "Proposition (Ordinary-layer Fourier transfer averaged over an actual boundary digit)."
           },
           {
             "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
-            "sha256": "5b0982000c7004b52146488e6a8677d2f01e1afe14eae267bf0cc01069857fac",
+            "sha256": "cd1deb6f8b696813d7fd9f73de9e1244f78a4691d95aed391bbb61832deab7d1",
             "locator": "Proposition (Deterministic loss from two mixed Taylor differences)."
           },
           {
             "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
-            "sha256": "5b0982000c7004b52146488e6a8677d2f01e1afe14eae267bf0cc01069857fac",
+            "sha256": "cd1deb6f8b696813d7fd9f73de9e1244f78a4691d95aed391bbb61832deab7d1",
             "locator": "Proposition (Integer surrogates preserve the averaged transfer but fail at the first boundary)."
           },
           {
@@ -320650,7 +320820,7 @@
           },
           {
             "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
-            "sha256": "5b0982000c7004b52146488e6a8677d2f01e1afe14eae267bf0cc01069857fac",
+            "sha256": "cd1deb6f8b696813d7fd9f73de9e1244f78a4691d95aed391bbb61832deab7d1",
             "locator": "Proposition (Deterministic highest-shell savings from logarithmic shears)."
           }
         ],
@@ -320747,7 +320917,7 @@
           },
           {
             "path": "factorial/generate_erdos404_prime257_width771_depth14_middle_projected.cpp",
-            "sha256": "9d568d1fb3f737f097486ad3b28e2f2ac23fc863eb3c7dff2617da4e3594dfbc",
+            "sha256": "58929c836badeeb00033b58e8903c707755b2f9087e5d2e0bc6abc00f8afd912",
             "locator": "Shared middle join with one extra constant digit"
           },
           {
@@ -320866,7 +321036,7 @@
           },
           {
             "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
-            "sha256": "5b0982000c7004b52146488e6a8677d2f01e1afe14eae267bf0cc01069857fac",
+            "sha256": "cd1deb6f8b696813d7fd9f73de9e1244f78a4691d95aed391bbb61832deab7d1",
             "locator": "Theorem (Exponential density of local lifting at 257 under interior covers)."
           },
           {
@@ -321774,7 +321944,7 @@
         "topic": "factorial",
         "origin": "internal",
         "dependency_coverage": "partial",
-        "scope": "At some fixed p in {101,257}, prove compatible coarse and fine complementary Fourier or support bounds at every sufficiently large actual boundary and supply the finite bridge. At 257 depths through fifteen hold uniformly.",
+        "scope": "At some fixed p in {101,257}, prove compatible coarse and fine complementary Fourier or support bounds at every sufficiently large actual boundary and supply the finite bridge. At 257 depths through fifteen hold uniformly and the first depth-sixteen boundary is crossed.",
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
@@ -322003,7 +322173,7 @@
           },
           {
             "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
-            "sha256": "5b0982000c7004b52146488e6a8677d2f01e1afe14eae267bf0cc01069857fac",
+            "sha256": "cd1deb6f8b696813d7fd9f73de9e1244f78a4691d95aed391bbb61832deab7d1",
             "locator": "Theorem (Exponential density of local lifting at 257 under interior covers)."
           },
           {
@@ -322013,7 +322183,7 @@
           },
           {
             "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
-            "sha256": "5b0982000c7004b52146488e6a8677d2f01e1afe14eae267bf0cc01069857fac",
+            "sha256": "cd1deb6f8b696813d7fd9f73de9e1244f78a4691d95aed391bbb61832deab7d1",
             "locator": "Proposition (Integer surrogates preserve the averaged transfer but fail at the first boundary)."
           },
           {
@@ -564843,6 +565013,21 @@
           "locator": "Corollary (The anchored lower bound after uniform depth fifteen at 257)."
         },
         "dependency_coverage": "complete"
+      },
+      {
+        "id": "FACT-ERDOS404-FIRST-SIXTEEN-ANCHORED-BOUND-ROUTE",
+        "premises": [
+          "CERT-FACT-ERDOS404-PRIME257-UNIFORM-FIFTEEN",
+          "CERT-FACT-ERDOS404-PRIME257-FIRST-SIXTEEN"
+        ],
+        "conclusion": "FACT-ERDOS404-PRIME257-BOUND-AFTER-FIRST-SIXTEEN",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/ERDOS_404_DEPTH16_FIRST_BOUNDARY.md",
+          "sha256": "21507e64686ce10933d9e8cbbf0597c9ed95fd823e05b82b8002ef67121f9bca",
+          "locator": "Corollary (The anchored lower bound after the first depth-sixteen lift at 257)."
+        }
       },
       {
         "id": "PROOF-GAP-PIS-THREE-CELL-NEAR-ONE-EFFECTIVE-JUNCTION-NT1",
@@ -856966,7 +857151,7 @@
         },
         {
           "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
-          "sha256": "5b0982000c7004b52146488e6a8677d2f01e1afe14eae267bf0cc01069857fac",
+          "sha256": "cd1deb6f8b696813d7fd9f73de9e1244f78a4691d95aed391bbb61832deab7d1",
           "role": "proof",
           "claims": [
             "CERT-FACT-ERDOS404-PRIME257-MIXED-TAYLOR-TEMPLATES",
@@ -856974,7 +857159,8 @@
             "FACT-ERDOS404-PRIME257-AVERAGED-LOCAL-LIFT",
             "FACT-ERDOS404-MIXED-TAYLOR-DETERMINANT-LOSS",
             "FACT-ERDOS404-AVERAGED-TRANSFER-SURROGATE-OBSTRUCTION",
-            "FACT-ERDOS404-LOG-SHEAR-DETERMINISTIC-HIGHEST-SHELL"
+            "FACT-ERDOS404-LOG-SHEAR-DETERMINISTIC-HIGHEST-SHELL",
+            "FACT-ERDOS404-LINEAR-WRAP-AVERAGED-COLLISIONS"
           ],
           "dependencies": [],
           "gaps": [
@@ -857040,9 +857226,55 @@
                 "FACT-ERDOS404-LOG-SHEAR-DETERMINISTIC-HIGHEST-SHELL"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Boundary-averaged collisions of wrapped Taylor labels).",
+              "kind": "proposition",
+              "line": 571,
+              "title": "Proposition (Boundary-averaged collisions of wrapped Taylor labels).",
+              "nodes": [
+                "FACT-ERDOS404-LINEAR-WRAP-AVERAGED-COLLISIONS"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ],
           "explanation": "Genuine boundary-digit Fourier contraction and the resulting density estimate, with the mixed Taylor template certificate."
+        },
+        {
+          "path": "factorial/ERDOS_404_GLOBAL_RECURRENCE_OBSTRUCTION.md",
+          "sha256": "60a7c8726892a3c81ee123b3c1e5bca68b7027af32a2227759bcbbaa08a7fabb",
+          "role": "proof",
+          "claims": [
+            "FACT-ERDOS404-GLOBAL-SPARSE-RECURRENCE-OBSTRUCTION",
+            "FACT-ERDOS404-ALL-PRIME-GLOBAL-RECURRENCE-OBSTRUCTION"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-FACT-ERDOS404-ANY-PRIME-INFINITE-SEQUENCE"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem (A global factorial surrogate with sparse recurrence errors).",
+              "kind": "theorem",
+              "line": 10,
+              "title": "Theorem (A global factorial surrogate with sparse recurrence errors).",
+              "nodes": [
+                "FACT-ERDOS404-GLOBAL-SPARSE-RECURRENCE-OBSTRUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (One global surrogate obstructs every prime).",
+              "kind": "corollary",
+              "line": 173,
+              "title": "Corollary (One global surrogate obstructs every prime).",
+              "nodes": [
+                "FACT-ERDOS404-ALL-PRIME-GLOBAL-RECURRENCE-OBSTRUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "A fixed global surrogate with genuine late unit digits, sparse exact recurrence errors and a sequence of blocking boundaries."
         },
         {
           "path": "factorial/ERDOS_404_DEPTH15_FIRST_BOUNDARY.md",
@@ -857113,6 +857345,42 @@
           "explanation": "Affine primary rows and independent four-digit projected palette for uniform depth fifteen."
         },
         {
+          "path": "factorial/ERDOS_404_DEPTH16_FIRST_BOUNDARY.md",
+          "sha256": "21507e64686ce10933d9e8cbbf0597c9ed95fd823e05b82b8002ef67121f9bca",
+          "role": "proof",
+          "claims": [
+            "CERT-FACT-ERDOS404-PRIME257-FIRST-SIXTEEN",
+            "FACT-ERDOS404-PRIME257-BOUND-AFTER-FIRST-SIXTEEN"
+          ],
+          "dependencies": [
+            "CERT-FACT-ERDOS404-PRIME257-UNIFORM-FIFTEEN"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem (Depth-sixteen lifting on the first boundary progression at 257).",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem (Depth-sixteen lifting on the first boundary progression at 257).",
+              "nodes": [
+                "CERT-FACT-ERDOS404-PRIME257-FIRST-SIXTEEN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (The anchored lower bound after the first depth-sixteen lift at 257).",
+              "kind": "corollary",
+              "line": 93,
+              "title": "Corollary (The anchored lower bound after the first depth-sixteen lift at 257).",
+              "nodes": [
+                "FACT-ERDOS404-PRIME257-BOUND-AFTER-FIRST-SIXTEEN"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Six-layer composition, exact high-fibre replay and anchored bound at the second depth-sixteen boundary."
+        },
+        {
           "path": "factorial/verify_erdos404_prime257_depth15_affine_masks.py",
           "sha256": "235b9eab0bbbf46bd44ed34247eb9702889d16851991a33740a14dffab1a4a19",
           "role": "evidence",
@@ -857138,13 +857406,15 @@
         },
         {
           "path": "factorial/generate_erdos404_prime257_depth15_first_early.cpp",
-          "sha256": "7571fb26cf158811ecd5130257c1a7c2f5aa1699940ad27093dff877d0983b40",
+          "sha256": "dfc0e7908afdbd54438bd756040ea57c9555161e5be47af38a37fc2e52278244",
           "role": "evidence",
           "claims": [
             "CERT-FACT-ERDOS404-PRIME257-FIRST-FIFTEEN",
             "CERT-FACT-ERDOS404-PRIME257-UNIFORM-FIFTEEN"
           ],
-          "dependencies": [],
+          "dependencies": [
+            "CERT-FACT-ERDOS404-PRIME257-FIRST-SIXTEEN"
+          ],
           "gaps": [],
           "statements": [],
           "explanation": "Disjoint centered joins for the early masks at the first depth-fifteen boundary."
@@ -857169,7 +857439,9 @@
             "CERT-FACT-ERDOS404-PRIME257-FIRST-FIFTEEN",
             "CERT-FACT-ERDOS404-PRIME257-UNIFORM-FIFTEEN"
           ],
-          "dependencies": [],
+          "dependencies": [
+            "CERT-FACT-ERDOS404-PRIME257-FIRST-SIXTEEN"
+          ],
           "gaps": [],
           "statements": [],
           "explanation": "170 early physical masks at sampled packed record positions."
@@ -857302,7 +857574,7 @@
         },
         {
           "path": "factorial/generate_erdos404_prime257_width771_depth14_middle_projected.cpp",
-          "sha256": "9d568d1fb3f737f097486ad3b28e2f2ac23fc863eb3c7dff2617da4e3594dfbc",
+          "sha256": "58929c836badeeb00033b58e8903c707755b2f9087e5d2e0bc6abc00f8afd912",
           "role": "evidence",
           "claims": [
             "CERT-FACT-ERDOS404-PRIME257-UNIFORM-FOURTEEN",
@@ -857310,7 +857582,9 @@
             "CERT-FACT-ERDOS404-PRIME257-FIRST-FIFTEEN",
             "CERT-FACT-ERDOS404-PRIME257-UNIFORM-FIFTEEN"
           ],
-          "dependencies": [],
+          "dependencies": [
+            "CERT-FACT-ERDOS404-PRIME257-FIRST-SIXTEEN"
+          ],
           "gaps": [],
           "statements": [],
           "explanation": "Exact packed middle points at full required precision."
@@ -907537,6 +907811,66 @@
           ],
           "statements": [],
           "explanation": "Exact full-root replay for the retained lower-gap domain."
+        },
+        {
+          "path": "factorial/generate_erdos404_prime257_depth16_auxiliary.cpp",
+          "sha256": "c43c45ea047775d8ea508c6c22cbdd50d4fcfb37513461f8203472678fa84f44",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "CERT-FACT-ERDOS404-PRIME257-FIRST-SIXTEEN"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Traced auxiliary mask generator."
+        },
+        {
+          "path": "factorial/erdos404_prime257_depth16_auxiliary_masks.txt",
+          "sha256": "fcb6ad08ae69a7d37e2837162236e58c0d261d89b05a18bdad158c50a7932610",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "CERT-FACT-ERDOS404-PRIME257-FIRST-SIXTEEN"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "369 retained physical auxiliary masks."
+        },
+        {
+          "path": "factorial/verify_erdos404_prime257_depth16_auxiliary.py",
+          "sha256": "14485df8b95397d62196ab27f10f641f237d1f4612637815de8f894a1a8c787e",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "CERT-FACT-ERDOS404-PRIME257-FIRST-SIXTEEN"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Literal factorial evaluation of all auxiliary masks."
+        },
+        {
+          "path": "factorial/verify_erdos404_prime257_depth16_core_samples.py",
+          "sha256": "6eca7cfe6468fb33e82a096dcff27e03e495f4663c565f0d9bb7acb9bd2cc0ab",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "CERT-FACT-ERDOS404-PRIME257-FIRST-SIXTEEN"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Literal factorial audit of 170 early and 5452 middle masks."
+        },
+        {
+          "path": "factorial/verify_erdos404_prime257_depth16_early_samples.cpp",
+          "sha256": "7ba67b59c58484e750982038025e918b8588af24000d5498dfd17d3a6249c734",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "CERT-FACT-ERDOS404-PRIME257-FIRST-SIXTEEN"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Membership of the 170 evaluated early sample ranks."
         }
       ]
     },
