@@ -1,5 +1,8 @@
 # Stage-updated ellipsoid clipping for the radial comparison
 
+**Replay status.** The radial endpoint reserves and interval claims using the projected clipping or higher-tilt mean bank are pending corrected replay. [Finite arithmetic audit](THREE_CELL_RADIAL_INTERVAL_ARITHMETIC_AUDIT.md)
+
+
 An adverse width profile must lie in the residual ellipsoid of
 the current radial form. A field separating that ellipsoid from
 the label triangle gives an amplitude cap. Recomputing the

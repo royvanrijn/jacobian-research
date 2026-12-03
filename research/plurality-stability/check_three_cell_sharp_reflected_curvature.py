@@ -30,7 +30,7 @@ def certify_ratio(mode):
 
     def value(p):
         a = [((omega*x).sin()-center)/omega for x in p]
-        return ratio*sum((x-arb(1)/3)**2 for x in p)-sum(v**2 for v in a)
+        return ratio*sum((x-arb(1)/3)*(x-arb(1)/3) for x in p)-sum(v*v for v in a)
 
     def gradient(p):
         first = [2*(ratio*(x-arb(1)/3)-((omega*x).sin()-center)*(omega*x).cos()/omega)
@@ -209,9 +209,11 @@ def check_joint_ratio():
         return [t,(1-t)/2-y,(1-t)/2+y]
 
     def value(p):
-        return remaining*sum((x-arb(1)/3)**2 for x in p)-sum(
-            w*sum((((a*x).sin()-c)/a)**2 for x in p)
-            for w,a,c in zip(price,angles,centers,strict=True))
+        transfer = ([((a*x).sin()-c)/a for x in p]
+                    for a,c in zip(angles,centers,strict=True))
+        penalty = sum(w*sum(d*d for d in values)
+                      for w,values in zip(price,transfer,strict=True))
+        return remaining*sum((x-arb(1)/3)*(x-arb(1)/3) for x in p)-penalty
 
     def gradient(p):
         vals=[2*(remaining*(x-arb(1)/3)-sum(w*((a*x).sin()-c)*(a*x).cos()/a

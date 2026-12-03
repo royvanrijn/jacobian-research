@@ -1,5 +1,8 @@
 # Relative radial reserve at correlation \(39/50\)
 
+**Replay status.** The radial endpoint reserves and interval claims using the projected clipping or higher-tilt mean bank are pending corrected replay. [Finite arithmetic audit](THREE_CELL_RADIAL_INTERVAL_ARITHMETIC_AUDIT.md)
+
+
 The aligned-arc gain at \(39/50\) obeys \(X_{39/50}<-B_{39/50}(p)/400\) for every balanced radial width profile with nonconstant widths. Here \(B_{39/50}\) uses the initial physical singleton row. This strengthens the [ordinary singleton comparison](THREE_CELL_PROFILE_SINE_78.md), which uses reserve \(10^{-5}\).
 
 As in the [larger-reserve comparison](THREE_CELL_PROFILE_SINE_LARGER_RESERVE.md), assume \(X_\rho/(1-\rho^2)\ge-\delta\|z\|_{H_0}^2\) with \(\delta=1/400\). Since the updated row is at least the initial row, the required spectral inequality at each stage is \(\mathcal Q_s(z)\ge(2-\tau-\delta)\|z\|_{H_s}^2\). The replay uses this threshold for the gap and excess, the clipping resolvent, the first tilted-mean resolvent and the higher-tilt mean resolvent. It retains the [balanced tilted resolvent](THREE_CELL_BALANCED_TILTED_RESOLVENT.md) with \(\lambda=391/100\) for the low-amplitude cuts at stages 78 and 119.

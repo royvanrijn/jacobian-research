@@ -37,8 +37,8 @@ class JointFirstProbeBank(ellipsoidal.ProbeBank):
         error=query-evaluated
         inner=ellipsoidal.ellipse.inner
         correction=2*inner(query,inverse)-inner(inverse,evaluated)+inner(error,error)/delta
-        norm_g=max(arb(0),(compressed[1,1]/scale**2).upper())
-        dual=max(arb(0),((norm_g+correction)/threshold).upper())
+        norm_g=ellipsoidal.nonnegative_upper(compressed[1,1]/scale**2)
+        dual=ellipsoidal.nonnegative_upper((norm_g+correction)/threshold)
         self.first_mean_coefficient=(abs(alpha)+residual*norm_g.sqrt()/delta
                            +(dual*(excess+residual**2/delta)).sqrt()).upper()
 

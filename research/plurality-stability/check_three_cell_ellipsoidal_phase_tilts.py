@@ -28,6 +28,23 @@ def as_numpy(a):
     return np.asarray([[float(a[i,j].mid()) for j in range(a.ncols())] for i in range(a.nrows())])
 
 
+def square_enclosure(value):
+    """Square a finite interval, including a symmetric ball about zero."""
+    if not value.is_finite():
+        raise ValueError("Nonfinite operand in a radial resolvent square")
+    square = value**2
+    if square.is_finite():
+        return square
+    return (value*value).nonnegative_part()
+
+
+def nonnegative_upper(bound):
+    """Enclose a known nonnegative value from a finite upper bound."""
+    if not bound.is_finite():
+        raise ValueError("Nonfinite radial resolvent bound")
+    return max(arb(0),bound.upper())
+
+
 class ProbeBank:
     def __init__(self,left,right,declared_fields=None):
         data=json.loads(lzma.decompress(ellipse.RECEIPT.read_bytes()))
@@ -119,11 +136,11 @@ class ProbeBank:
                 row_norm=comparisons[0,2*k+1]
                 columns=range(3*k,3*(k+1))
                 coeffs=[overlaps[0,i] for i in columns]
-                qnorm=max(arb(0),(row_norm-sum(masses[0,i]**2 for i in columns)/ww
-                                    -sum(v*v for v in coeffs)).upper())
-                correction=sum(2*rhs[j,i]*sol[j,i]-sol[j,i]*sol_image[j,i]+rem[j,i]**2/delta
+                qnorm=nonnegative_upper(row_norm-sum(square_enclosure(masses[0,i]) for i in columns)/ww
+                                         -sum(v*v for v in coeffs))
+                correction=sum(2*rhs[j,i]*sol[j,i]-sol[j,i]*sol_image[j,i]+square_enclosure(rem[j,i])/delta
                                for j in range(n) for i in columns)
-                dual=max(arb(0),((qnorm+correction)/thr).upper())
+                dual=nonnegative_upper((qnorm+correction)/thr)
                 penalty=(residual*qnorm.sqrt()/delta+(dual*penalty_growth).sqrt()).upper()
                 coeffs.sort(key=lambda t: float(t.mid()),reverse=True)
                 a=(2*coeffs[0]-coeffs[1]-coeffs[2])/arb(6).sqrt()

@@ -1,5 +1,8 @@
 # Three-cell simplex optimality at correlation \(39/50\)
 
+**Replay status.** The radial endpoint reserves and interval claims using the projected clipping or higher-tilt mean bank are pending corrected replay. [Finite arithmetic audit](THREE_CELL_RADIAL_INTERVAL_ARITHMETIC_AUDIT.md)
+
+
 At \(\rho=39/50=0.78\), the regular simplex uniquely maximizes Gaussian noise stability among balanced three-cell partitions in every admissible dimension. The comparison combines the [mean-capped sine estimate](THREE_CELL_MEAN_CAPPED_SINE_FLOOR.md) and [the tilted resolvent for the first radial gain](THREE_CELL_BALANCED_TILTED_RESOLVENT.md).
 
 | Zero-based stage | Priced first sine gain \(q\) | Priced boxes | Analytic boxes | Largest support upper bound |

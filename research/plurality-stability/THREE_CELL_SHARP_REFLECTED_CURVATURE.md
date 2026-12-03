@@ -1,5 +1,8 @@
 # Reflected Hermite curvature for the join to \(39/50\)
 
+**Replay status.** The radial endpoint reserves and interval claims using the projected clipping or higher-tilt mean bank are pending corrected replay. [Finite arithmetic audit](THREE_CELL_RADIAL_INTERVAL_ARITHMETIC_AUDIT.md)
+
+
 Balanced three-cell simplex optimality and uniqueness hold
 for all \(0<\rho\le39/50\). The join from \(31/40\) uses the
 proved endpoint reserves \(1/500\) and \(10^{-5}\).
@@ -49,7 +52,7 @@ It is the cosine coefficient in the bisector frame of label \(i\). Reflection ab
   =\left(\tfrac12,\tfrac{13}{25},1,\tfrac{13}{25},\tfrac{13}{25}\right).
                                                                           \tag{SC3}
 \]
-The case \(k=3\) follows from the sine difference quotient. For the other harmonics the directed check covers the ordered chamber \(p=(t_0,(1-t_0)/2-y,(1-t_0)/2+y)\) with \(t_0,y\ge0\), \(3t_0+2y\le1\). On \(\max_i|p_i-1/3|\le1/100\), each difference quotient is at most \(|\cos(k\pi/3)|+k\pi/100\) in absolute value. Its square is strictly below the displayed \(\beta_k\). The remaining boxes use the difference between the sides of (SC3) and its full-box first derivatives. The checker visits 165, 261, 275 and 301 boxes for \(k=1,2,4,5\), respectively. Permutation symmetry covers the full simplex.
+The case \(k=3\) follows from the sine difference quotient. For the other harmonics the directed check covers the ordered chamber \(p=(t_0,(1-t_0)/2-y,(1-t_0)/2+y)\) with \(t_0,y\ge0\), \(3t_0+2y\le1\). On \(\max_i|p_i-1/3|\le1/100\), each difference quotient is at most \(|\cos(k\pi/3)|+k\pi/100\) in absolute value. Its square is strictly below the displayed \(\beta_k\). The remaining boxes use the difference between the sides of (SC3) and its full-box first derivatives. The checker visits 157, 255, 267 and 295 boxes for \(k=1,2,4,5\), respectively. Permutation symmetry covers the full simplex.
 
 For Hermite degree \(m=2j+k\), the radial factor of an orthonormal polar probe is
 \[
@@ -140,7 +143,7 @@ check over the ordered width chamber gives the joint inequality
  \lambda_0|z|^2+2\sum_{k=1}^5\lambda_k\sum_i a_{i,k}(p)^2
                   \le 5.83\,|z|^2.                             \tag{SC6}
 \]
-It uses the same derivative enclosure as (SC3) and visits 1179
+It uses the same derivative enclosure as (SC3) and visits 1155
 boxes. The central box estimate uses
 \(\max_i|z_i|\le1/1000\). Combining (SC6) with the operator
 norm bounds on \(a_{i,k}\) and \(z_i\) gives

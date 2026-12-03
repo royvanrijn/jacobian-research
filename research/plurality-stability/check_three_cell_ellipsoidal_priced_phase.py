@@ -52,13 +52,13 @@ class TiltMeanBank(ORIGINAL_BANK):
         self.tilted_mean_coefficients = {}
         for column, degree in enumerate(degrees):
             alpha = image[degree, 0]/(norm.sqrt()*scales[degree])
-            norm_g = max(arb(0), (compressed[degree, degree]/scales[degree]**2).upper())
+            norm_g = ellipsoidal.nonnegative_upper(compressed[degree, degree]/scales[degree]**2)
             correction = sum(
                 2*projected[i, column]*inverse[i, column]
                 -inverse[i, column]*product[i, column]
-                +error[i, column]**2/delta for i in range(n)
+                +ellipsoidal.square_enclosure(error[i, column])/delta for i in range(n)
             )
-            dual = max(arb(0), ((norm_g+correction)/threshold).upper())
+            dual = ellipsoidal.nonnegative_upper((norm_g+correction)/threshold)
             self.tilted_mean_coefficients[degree] = (
                 abs(alpha)+residual*norm_g.sqrt()/delta
                 +(dual*(excess+residual**2/delta)).sqrt()

@@ -1,5 +1,8 @@
 # Priced phase moments in the residual ellipsoid
 
+**Replay status.** The radial endpoint reserves and interval claims using the projected clipping or higher-tilt mean bank are pending corrected replay. [Finite arithmetic audit](THREE_CELL_RADIAL_INTERVAL_ARITHMETIC_AUDIT.md)
+
+
 The radial quadratic comparison gives both a modal amplitude
 bound and a residual ellipsoid. Price the raw moments of all
 used tilts against the same simplex-valued profile. Bound the

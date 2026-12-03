@@ -16936,6 +16936,18 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Written union of exactly adjoining directed scope intervals, with the earlier lower interval as the initial cover.
 
+### PIS-THREE-CELL-RADIAL-RESOLVENT-INTERVAL-SQUARE-CORRECTION
+
+[The finite residual square enclosure corrects the radial resolvent arithmetic](plurality-stability/THREE_CELL_RADIAL_INTERVAL_ARITHMETIC_AUDIT.md)
+
+**Exact scope:** The identified python-flint nonfinite square can silently collapse a checked residual upper bound. The corrected clipping and tilted mean banks enclose finite residual squares and reject nonfinite upper bounds before clamping. The exact first-phase interval through 18/25 is outside the affected bank path, and the dependent higher-rate archives require corrected revalidation.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
 ### PIS-THREE-CELL-JOINT-FIRST-SINE-MOMENT-GAINS
 
 [Exact sine moments strengthen the first tilted variance coefficient](plurality-stability/THREE_CELL_FIRST_SINE_MOMENTS.md)
@@ -16994,17 +17006,17 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 ### PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER
 
-[Updated residual ellipsoids certify adjoining radial comparison slabs](plurality-stability/THREE_CELL_ELLIPSOIDAL_PHASE_COVER.md)
+[Suspended replay: Updated residual ellipsoids certify adjoining radial comparison slabs](plurality-stability/THREE_CELL_ELLIPSOIDAL_PHASE_COVER.md)
 
-**Exact scope:** Every ordinary balanced measurable Gaussian three-cell partition in d>=2 has simplex optimality and simplex-unique equality throughout the exact correlation cover [18/25,1819/2500], 73/100.
+**Exact scope:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open. Previously reported scope: Every ordinary balanced measurable Gaussian three-cell partition in d>=2 has simplex optimality and simplex-unique equality throughout the exact correlation cover [18/25,1819/2500], 73/100.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified).
 
-**Verification limits:** Directed replay of 25 rate slabs and points. The largest certified centered norm bound is 1.99651216095536.
+**Verification limits:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open.
 
 ### PIS-THREE-CELL-PARABOLIC-FIRST-PHASE-COVER
 
@@ -17016,7 +17028,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** PROOF-PIS-THREE-CELL-PARABOLIC-FIRST-PHASE-COVER (unverified).
+**Current blockers:** PROOF-PIS-THREE-CELL-PARABOLIC-FIRST-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified).
 
 **Verification limits:** The retained arithmetic is conditional on the full undamped first positive extraction. FM6–FM7 give a balanced counterexample to that extraction. The interval or voting claim has no proof from this receipt.
 
@@ -17030,7 +17042,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** PROOF-PIS-THREE-CELL-SINE-MOMENT-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-PARABOLIC-FIRST-PHASE-COVER (unverified).
+**Current blockers:** PROOF-PIS-THREE-CELL-SINE-MOMENT-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-PARABOLIC-FIRST-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified).
 
 **Verification limits:** The retained arithmetic is conditional on the full undamped first positive extraction. FM6–FM7 give a balanced counterexample to that extraction. The interval or voting claim has no proof from this receipt.
 
@@ -17044,7 +17056,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** PROOF-PIS-THREE-CELL-COUPLED-THREE-LABEL-AND-HIGHER-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-SINE-MOMENT-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-PARABOLIC-FIRST-PHASE-COVER (unverified).
+**Current blockers:** PROOF-PIS-THREE-CELL-COUPLED-THREE-LABEL-AND-HIGHER-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-SINE-MOMENT-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-PARABOLIC-FIRST-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified).
 
 **Verification limits:** The retained arithmetic is conditional on the full undamped first positive extraction. FM6–FM7 give a balanced counterexample to that extraction. The interval or voting claim has no proof from this receipt.
 
@@ -17058,7 +17070,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** PROOF-PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-7601-10000 (unverified); PROOF-PIS-THREE-CELL-PARABOLIC-FIRST-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-SINE-MOMENT-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-COUPLED-THREE-LABEL-AND-HIGHER-PHASE-COVER (unverified).
+**Current blockers:** PROOF-PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-7601-10000 (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-PARABOLIC-FIRST-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-SINE-MOMENT-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-COUPLED-THREE-LABEL-AND-HIGHER-PHASE-COVER (unverified).
 
 **Verification limits:** The retained arithmetic is conditional on the full undamped first positive extraction. FM6–FM7 give a balanced counterexample to that extraction. The interval or voting claim has no proof from this receipt.
 
@@ -17096,11 +17108,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** The first sine functional has an exact scalar two-moment envelope and joint cross-label constraints. The retained directed conditional gains can enter the exponential comparison by weighting the combined first moment by 141/200 and the strictly negative-part first reserve by 59/200. First and higher raw moments and tilted means use the current centered ellipsoid.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified).
 
 **Verification limits:** Exact reference sine secants and joint moment constraints, with 22 directed moment claims.
 
@@ -17220,25 +17232,25 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** A finite priced inequality for each common feature direction retains ordinary balance, the full radial ellipsoid and the actual three-label angular assignment. The signed simplex deficit gives a relative finite Hermite tail. A signed inverse price removes the radial feature directions without loss at a fixed angular head. A box of angular directions is covered by endpoint support bounds with an explicit squared-width error. The construction is global and avoids the pointwise local-state Bellman obstruction. No full separated modal cover is asserted.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified).
 
 ### PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER
 
-[The repaired priced phase comparison closes adjoining correlation slabs and anchors](plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md)
+[Suspended replay: The repaired priced phase comparison closes adjoining correlation slabs and anchors](plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md)
 
-**Exact scope:** Simplex optimality and simplex-unique equality for every balanced ordinary Gaussian three-cell partition in d>=2 on the exact certificate cover [1819/2500,1513/2000], 19/25.
+**Exact scope:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open. Previously reported scope: Simplex optimality and simplex-unique equality for every balanced ordinary Gaussian three-cell partition in d>=2 on the exact certificate cover [1819/2500,1513/2000], 19/25.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified).
 
-**Verification limits:** Directed replay of 37 slabs and points. Largest enclosed norm 1.99752605951598.
+**Verification limits:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open.
 
 ### PIS-THREE-CELL-DIRECT-GLOBAL-REPAIRED-THROUGH-1513-2000
 
@@ -17246,11 +17258,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** Global simplex optimality and uniqueness for every balanced ordinary measurable Gaussian three-cell partition in d>=2 for 0<rho<=1513/2000. Additional directly certified components are 19/25.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified).
 
 ### PIS-THREE-CELL-VOTING-REPAIRED-THROUGH-1513-2000
 
@@ -17258,11 +17270,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** For each fixed positive certified correlation through 1513/2000 and at the additional directly certified components 19/25, the Gaussian transfer gives the sharp asymptotic stability bound for balanced three-candidate voting rules with maximum voter influence tending to zero. Exactly balanced deterministic plurality attains the limiting value.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified).
 
 ### PIS-THREE-CELL-NEAR-ONE-EXPLICIT-BINARY-RELATIVE-COMPARISON
 
@@ -17404,17 +17416,17 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 ### PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000
 
-[The repaired priced phase proof covers twenty more adjoining slabs](plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md)
+[Suspended replay: The repaired priced phase proof covers twenty more adjoining slabs](plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md)
 
-**Exact scope:** For every balanced ordinary measurable Gaussian three-cell partition in d>=2, the simplex has the unique optimum throughout [1513/2000,3043/4000].
+**Exact scope:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open. Previously reported scope: For every balanced ordinary measurable Gaussian three-cell partition in d>=2, the simplex has the unique optimum throughout [1513/2000,3043/4000].
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified).
 
-**Verification limits:** The directed fixed-field replay covered all 20 exact adjoining slabs. Largest enclosed norm 1.9977107924395.
+**Verification limits:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open.
 
 ### PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-3043-4000
 
@@ -17422,11 +17434,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** Global simplex optimality and uniqueness for every balanced ordinary measurable Gaussian three-cell partition in d>=2 for 0<rho<=3043/4000.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified).
 
 ### PIS-THREE-CELL-VOTING-THROUGH-3043-4000
 
@@ -17434,11 +17446,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** For each fixed correlation 0<rho<=3043/4000, the Gaussian transfer gives the sharp asymptotic stability bound for balanced three-candidate voting rules with maximum voter influence tending to zero. Exactly balanced deterministic plurality attains the limiting value.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified).
 
 ### PIS-THREE-CELL-SIMULTANEOUS-SIGNED-ANGULAR-EXTRACTION
 
@@ -17446,27 +17458,27 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** For every two circular width vectors and every nonnegative kernel parameter a, the angular slack satisfies PT9. PT11 gives the exact combined second-order reserve under a radial tilt, which can have either sign. This is a separate ledger from the current priced phase certificate.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified).
 
 **Verification limits:** The finite polynomial shape conditions are directed and the remaining exponential coefficients are covered analytically.
 
 ### PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500
 
-[The repaired priced phase proof covers more adjoining slabs](plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md)
+[Suspended replay: The repaired priced phase proof covers more adjoining slabs](plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md)
 
-**Exact scope:** For every balanced ordinary measurable Gaussian three-cell partition in d>=2, the simplex has the unique optimum throughout [3043/4000,381/500].
+**Exact scope:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open. Previously reported scope: For every balanced ordinary measurable Gaussian three-cell partition in d>=2, the simplex has the unique optimum throughout [3043/4000,381/500].
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified).
 
-**Verification limits:** The directed fixed-field replay covered all 12 exact adjoining slabs. Largest enclosed norm 1.99732757443743.
+**Verification limits:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open.
 
 ### PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-381-500
 
@@ -17474,11 +17486,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** Global simplex optimality and uniqueness for every balanced ordinary measurable Gaussian three-cell partition in d>=2 for 0<rho<=381/500.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified).
 
 ### PIS-THREE-CELL-VOTING-THROUGH-381-500
 
@@ -17486,11 +17498,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** For each fixed correlation 0<rho<=381/500, the Gaussian transfer gives the sharp asymptotic stability bound for balanced three-candidate voting rules with maximum voter influence tending to zero. Exactly balanced deterministic plurality attains the limiting value.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified).
 
 ### PIS-THREE-CELL-ADDITIVE-SECOND-TILT-ANGULAR-EXTRACTION
 
@@ -17498,27 +17510,27 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** For every pair of circular width vectors and every nonnegative kernel parameter a, AP1 preserves the first extraction fraction 141/200 and adds a nonnegative quadratic reserve. AP2 gives its exact radial tilt. AP3 gives directed conditional variance coefficients for the stated raw second moment caps. The unrestricted uniform variance fraction is false.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified).
 
 **Verification limits:** Directed rational parameter and shape cover, with the remaining angular tail proved analytically. The new reserve is available for future modal comparisons and is separate from the adjoining lower interval.
 
 ### PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000
 
-[The repaired priced phase proof covers more adjoining slabs](plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md)
+[Suspended replay: The repaired priced phase proof covers more adjoining slabs](plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md)
 
-**Exact scope:** For every balanced ordinary measurable Gaussian three-cell partition in d>=2, the simplex has the unique optimum throughout [381/500,12201/16000].
+**Exact scope:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open. Previously reported scope: For every balanced ordinary measurable Gaussian three-cell partition in d>=2, the simplex has the unique optimum throughout [381/500,12201/16000].
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified).
 
-**Verification limits:** The directed fixed-field replay covered all 9 exact adjoining slabs. Largest enclosed norm 1.9810386362854.
+**Verification limits:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open.
 
 ### PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-12201-16000
 
@@ -17526,11 +17538,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** Global simplex optimality and uniqueness for every balanced ordinary measurable Gaussian three-cell partition in d>=2 for 0<rho<=12201/16000.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified).
 
 ### PIS-THREE-CELL-VOTING-THROUGH-12201-16000
 
@@ -17538,11 +17550,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** For each fixed correlation 0<rho<=12201/16000, the Gaussian transfer gives the sharp asymptotic stability bound for balanced three-candidate voting rules with maximum voter influence tending to zero. Exactly balanced deterministic plurality attains the limiting value.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified).
 
 ### PIS-THREE-CELL-NEAR-ONE-WEIGHTED-CLOCK-LOCALIZATION
 
@@ -17602,17 +17614,17 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 ### PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000
 
-[The repaired priced phase proof covers thirteen more adjoining slabs](plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md)
+[Suspended replay: The repaired priced phase proof covers thirteen more adjoining slabs](plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md)
 
-**Exact scope:** For every balanced ordinary measurable Gaussian three-cell partition in d>=2, the simplex has the unique optimum throughout [12201/16000,763/1000].
+**Exact scope:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open. Previously reported scope: For every balanced ordinary measurable Gaussian three-cell partition in d>=2, the simplex has the unique optimum throughout [12201/16000,763/1000].
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified).
 
-**Verification limits:** The directed fixed-field replay covered all 13 exact adjoining slabs. Largest enclosed norm 1.9910163151567.
+**Verification limits:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open.
 
 ### PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-763-1000
 
@@ -17620,11 +17632,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** Global simplex optimality and uniqueness for every balanced ordinary measurable Gaussian three-cell partition in d>=2 for 0<rho<=763/1000.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified).
 
 ### PIS-THREE-CELL-VOTING-THROUGH-763-1000
 
@@ -17632,25 +17644,25 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** For each fixed correlation 0<rho<=763/1000, the Gaussian transfer gives the sharp asymptotic stability bound for balanced three-candidate voting rules with maximum voter influence tending to zero. Exactly balanced deterministic plurality attains the limiting value.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified).
 
 ### PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250
 
-[The additive angular reserve extends the balanced direct comparison](plurality-stability/THREE_CELL_ADDITIVE_PHASE_COMPARISON.md)
+[Suspended replay: The additive angular reserve extends the balanced direct comparison](plurality-stability/THREE_CELL_ADDITIVE_PHASE_COMPARISON.md)
 
-**Exact scope:** For every balanced ordinary measurable Gaussian three-cell partition in d>=2, the simplex has the unique optimum throughout [763/1000,191/250]. The same comparison certifies the isolated rate 153/200.
+**Exact scope:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open. Previously reported scope: For every balanced ordinary measurable Gaussian three-cell partition in d>=2, the simplex has the unique optimum throughout [763/1000,191/250]. The same comparison certifies the isolated rate 153/200.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified).
 
-**Verification limits:** The directed fixed-field replay covered 8 adjoining slabs and 1 exact isolated rates. Largest enclosed norm 1.99576133999412. The additive gain is activated only after the combined first-coefficient budget is covered.
+**Verification limits:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open.
 
 ### PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-191-250
 
@@ -17658,11 +17670,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** Global simplex optimality and uniqueness for every balanced ordinary measurable Gaussian three-cell partition in d>=2 for 0<rho<=191/250. The same comparison certifies the isolated rate 153/200.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified).
 
 ### PIS-THREE-CELL-VOTING-THROUGH-191-250
 
@@ -17670,25 +17682,25 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** For each fixed correlation in the proved direct comparison, the Gaussian transfer gives the sharp asymptotic stability bound for balanced three-candidate voting rules with maximum voter influence tending to zero. Exactly balanced deterministic plurality attains the limiting value.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified).
 
 ### PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000
 
-[The additive angular reserve extends the balanced direct comparison](plurality-stability/THREE_CELL_ADDITIVE_PHASE_COMPARISON.md)
+[Suspended replay: The additive angular reserve extends the balanced direct comparison](plurality-stability/THREE_CELL_ADDITIVE_PHASE_COMPARISON.md)
 
-**Exact scope:** For every balanced ordinary measurable Gaussian three-cell partition in d>=2, the simplex has the unique optimum throughout [191/250,6113/8000].
+**Exact scope:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open. Previously reported scope: For every balanced ordinary measurable Gaussian three-cell partition in d>=2, the simplex has the unique optimum throughout [191/250,6113/8000].
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified).
 
-**Verification limits:** The directed fixed-field replay added 1 adjoining slabs to the retained comparison. The union contains 9 slabs and 1 isolated rates. Largest enclosed norm 1.99576133999412. The additive gain is activated only after the combined first-coefficient budget is covered.
+**Verification limits:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open.
 
 ### PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-6113-8000
 
@@ -17696,11 +17708,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** Global simplex optimality and uniqueness for every balanced ordinary measurable Gaussian three-cell partition in d>=2 for 0<rho<=6113/8000. The same comparison certifies the isolated rate 153/200.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified).
 
 ### PIS-THREE-CELL-VOTING-THROUGH-6113-8000
 
@@ -17708,25 +17720,25 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** For each fixed correlation in the proved direct comparison, the Gaussian transfer gives the sharp asymptotic stability bound for balanced three-candidate voting rules with maximum voter influence tending to zero. Exactly balanced deterministic plurality attains the limiting value.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified).
 
 ### PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000
 
-[The additive angular reserve closes the interval through the former isolated anchor](plurality-stability/THREE_CELL_ADDITIVE_PHASE_COMPARISON.md)
+[Suspended replay: The additive angular reserve closes the interval through the former isolated anchor](plurality-stability/THREE_CELL_ADDITIVE_PHASE_COMPARISON.md)
 
-**Exact scope:** For every balanced ordinary measurable Gaussian three-cell partition in d>=2, the simplex has the unique optimum throughout [6113/8000,6121/8000].
+**Exact scope:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open. Previously reported scope: For every balanced ordinary measurable Gaussian three-cell partition in d>=2, the simplex has the unique optimum throughout [6113/8000,6121/8000].
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified).
 
-**Verification limits:** The directed fixed-field replay added 16 adjoining slabs. The canonical union covers 25 adjoining slabs, with largest enclosed norm 1.99576133999412.
+**Verification limits:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open.
 
 ### PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-6121-8000
 
@@ -17734,11 +17746,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** Global simplex optimality and uniqueness for every balanced ordinary measurable Gaussian three-cell partition in d>=2 for 0<rho<=6121/8000.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified).
 
 ### PIS-THREE-CELL-VOTING-THROUGH-6121-8000
 
@@ -17746,25 +17758,25 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** For each fixed correlation in the proved direct comparison, the Gaussian transfer gives the sharp asymptotic stability bound for balanced three-candidate voting rules with maximum voter influence tending to zero. Exactly balanced deterministic plurality attains the limiting value.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified).
 
 ### PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000
 
-[The additive angular reserve extends the adjoining direct interval](plurality-stability/THREE_CELL_ADDITIVE_PHASE_COMPARISON.md)
+[Suspended replay: The additive angular reserve extends the adjoining direct interval](plurality-stability/THREE_CELL_ADDITIVE_PHASE_COMPARISON.md)
 
-**Exact scope:** For every balanced ordinary measurable Gaussian three-cell partition in d>=2, the simplex has the unique optimum throughout [6121/8000,6123/8000].
+**Exact scope:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open. Previously reported scope: For every balanced ordinary measurable Gaussian three-cell partition in d>=2, the simplex has the unique optimum throughout [6121/8000,6123/8000].
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified).
 
-**Verification limits:** The directed fixed-field replay added 8 adjoining slabs. The canonical union covers 33 adjoining slabs, with largest enclosed norm 1.99576133999412.
+**Verification limits:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open.
 
 ### PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-6123-8000
 
@@ -17772,11 +17784,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** Global simplex optimality and uniqueness for every balanced ordinary measurable Gaussian three-cell partition in d>=2 for 0<rho<=6123/8000.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified).
 
 ### PIS-THREE-CELL-VOTING-THROUGH-6123-8000
 
@@ -17784,11 +17796,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** For each fixed correlation in the proved direct comparison, the Gaussian transfer gives the sharp asymptotic stability bound for balanced three-candidate voting rules with maximum voter influence tending to zero. Exactly balanced deterministic plurality attains the limiting value.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified).
 
 ### PIS-THREE-CELL-POLYNOMIAL-SECOND-TILT-RESERVE
 
@@ -17796,27 +17808,27 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** For every probability law on the three-label width simplex, AP4–AP7 give a lower bound for the second positive same-label slack of two independent widths. The coefficient is above 1/1000 at tilted mean distance at most 13/100, uniformly in the tilted raw moment.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified).
 
 **Verification limits:** Exact cubic and quartic expectation bounds and directed angular shape replay.
 
 ### PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000
 
-[Polynomial second-tilt floors extend the direct additive comparison](plurality-stability/THREE_CELL_ADDITIVE_POSITIVE_EXTRACTION.md)
+[Suspended replay: Polynomial second-tilt floors extend the direct additive comparison](plurality-stability/THREE_CELL_ADDITIVE_POSITIVE_EXTRACTION.md)
 
-**Exact scope:** Unrestricted Gaussian three-cell simplex optimality and uniqueness for every d>=2 and rho in [6123/8000,1531/2000].
+**Exact scope:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open. Previously reported scope: Unrestricted Gaussian three-cell simplex optimality and uniqueness for every d>=2 and rho in [6123/8000,1531/2000].
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified).
 
-**Verification limits:** Directed additive comparison on 8 rational slabs, with largest enclosed norm 1.99762032640602. Both the original and the polynomial second-tilt floors are retained only within the same positive extraction budget.
+**Verification limits:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open.
 
 ### PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1531-2000
 
@@ -17824,11 +17836,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** Global simplex optimality and uniqueness for every balanced ordinary measurable Gaussian three-cell partition in d>=2 for 0<rho<=1531/2000.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified).
 
 ### PIS-THREE-CELL-VOTING-THROUGH-1531-2000
 
@@ -17836,25 +17848,25 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** At every fixed rate in the Gaussian comparison, exactly balanced three-candidate plurality attains the asymptotically sharp stability bound among balanced voting rules with maximum voter influence tending to zero.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified).
 
 ### PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100
 
-[A profile-sensitive directed sine comparison proves simplex optimality at 77/100](plurality-stability/THREE_CELL_PROFILE_SINE_COMPARISON.md)
+[Suspended replay: A profile-sensitive directed sine comparison proves simplex optimality at 77/100](plurality-stability/THREE_CELL_PROFILE_SINE_COMPARISON.md)
 
-**Exact scope:** For every balanced measurable Gaussian three-cell partition in d>=2, the simplex uniquely attains the optimum at rho=77/100. For the aligned-arc comparison, every nonconstant balanced width profile has the strict relative deficit d*10^(-5) times its squared initial-row norm.
+**Exact scope:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open. Previously reported scope: For every balanced measurable Gaussian three-cell partition in d>=2, the simplex uniquely attains the optimum at rho=77/100. For the aligned-arc comparison, every nonconstant balanced width profile has the strict relative deficit d*10^(-5) times its squared initial-row norm.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified).
 
-**Verification limits:** 54 directed gain updates, final norm upper 1.977800566701597. Three complete rational support covers certify persistent gain coefficients 9/5, 12/5 and 53/20. The fixed-stage receipt matches the recomputed directed modal states.
+**Verification limits:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open.
 
 ### PIS-THREE-CELL-PROFILE-SINE-EXPLICIT-LEFT-INTERVAL
 
@@ -17862,11 +17874,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** Global balanced Gaussian three-cell simplex optimality and uniqueness for every d>=2 throughout [76999999/100000000,77/100]. The sharp limiting balanced low-influence voting consequence holds at each fixed rate in that interval.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified).
 
 **Verification limits:** Analytic comparison in the fixed physical radial variable, with a directed initial-row check and exact rate-width arithmetic.
 
@@ -17928,17 +17940,17 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 ### PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-12249-16000
 
-[The full profile-sensitive interval comparison extends the adjoining three-cell cover](plurality-stability/THREE_CELL_PROFILE_SINE_INTERVAL.md)
+[Suspended replay: The full profile-sensitive interval comparison extends the adjoining three-cell cover](plurality-stability/THREE_CELL_PROFILE_SINE_INTERVAL.md)
 
-**Exact scope:** For every d>=2 and rho in [1531/2000,12249/16000], the regular simplex uniquely attains the Gaussian optimum among ordinary balanced three-cell partitions up to rotations, relabelling and null sets.
+**Exact scope:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open. Previously reported scope: For every d>=2 and rho in [1531/2000,12249/16000], the regular simplex uniquely attains the Gaussian optimum among ordinary balanced three-cell partitions up to rotations, relabelling and null sets.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-12249-16000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified).
 
-**Verification limits:** The directed checker verifies both full rational support roots and the 27 stage-updated modal gains across the correlation slab. The largest final norm is below 1.985625717.
+**Verification limits:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open.
 
 ### PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-12249-16000
 
@@ -17946,11 +17958,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** Global simplex optimality and uniqueness for every balanced ordinary measurable Gaussian three-cell partition in d>=2 for 0<rho<=12249/16000.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-12249-16000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified).
 
 ### PIS-THREE-CELL-VOTING-THROUGH-12249-16000
 
@@ -17958,25 +17970,25 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** For every positive rate in the adjoining Gaussian interval, exactly balanced three-candidate plurality attains the asymptotically sharp stability bound among balanced voting rules with maximum voter influence tending to zero.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-12249-16000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified).
 
 ### PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3063-4000
 
-[The full profile-sensitive interval comparison extends the adjoining three-cell cover](plurality-stability/THREE_CELL_PROFILE_SINE_INTERVAL.md)
+[Suspended replay: The full profile-sensitive interval comparison extends the adjoining three-cell cover](plurality-stability/THREE_CELL_PROFILE_SINE_INTERVAL.md)
 
-**Exact scope:** For every d>=2 and rho in [1531/2000,3063/4000], the regular simplex uniquely attains the Gaussian optimum among ordinary balanced three-cell partitions up to rotations, relabelling and null sets.
+**Exact scope:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open. Previously reported scope: For every d>=2 and rho in [1531/2000,3063/4000], the regular simplex uniquely attains the Gaussian optimum among ordinary balanced three-cell partitions up to rotations, relabelling and null sets.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3063-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified).
 
-**Verification limits:** Directed comparison on 1 closed slabs, with maximum terminal norm 1.98727663388968 and no unresolved sine support boxes.
+**Verification limits:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open.
 
 ### PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-3063-4000
 
@@ -17984,11 +17996,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** Global simplex optimality and uniqueness for every balanced ordinary measurable Gaussian three-cell partition in d>=2 for 0<rho<=3063/4000.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-12249-16000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3063-4000 (unverified).
 
 ### PIS-THREE-CELL-VOTING-THROUGH-3063-4000
 
@@ -17996,25 +18008,25 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** At every fixed rate in the Gaussian comparison, exactly balanced three-candidate plurality attains the asymptotically sharp stability bound among balanced voting rules with maximum voter influence tending to zero.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-12249-16000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3063-4000 (unverified).
 
 ### PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-383-500
 
-[The full profile-sensitive interval comparison extends the adjoining three-cell cover](plurality-stability/THREE_CELL_PROFILE_SINE_INTERVAL.md)
+[Suspended replay: The full profile-sensitive interval comparison extends the adjoining three-cell cover](plurality-stability/THREE_CELL_PROFILE_SINE_INTERVAL.md)
 
-**Exact scope:** For every d>=2 and rho in [3063/4000,383/500], the regular simplex uniquely attains the Gaussian optimum among ordinary balanced three-cell partitions up to rotations, relabelling and null sets.
+**Exact scope:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open. Previously reported scope: For every d>=2 and rho in [3063/4000,383/500], the regular simplex uniquely attains the Gaussian optimum among ordinary balanced three-cell partitions up to rotations, relabelling and null sets.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-383-500 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3063-4000 (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified).
 
-**Verification limits:** Directed comparison on 1 closed slab, with terminal norm 1.95432382481065 and no unresolved sine support boxes.
+**Verification limits:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open.
 
 ### PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-383-500
 
@@ -18022,11 +18034,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** Global simplex optimality and uniqueness for every balanced ordinary measurable Gaussian three-cell partition in d>=2 for 0<rho<=383/500.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-12249-16000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3063-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-383-500 (unverified).
 
 ### PIS-THREE-CELL-VOTING-THROUGH-383-500
 
@@ -18034,25 +18046,25 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** At every fixed rate in the Gaussian comparison, exactly balanced three-candidate plurality attains the asymptotically sharp stability bound among balanced voting rules with maximum voter influence tending to zero.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-12249-16000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3063-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-383-500 (unverified).
 
 ### PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3069-4000
 
-[The full profile-sensitive interval comparison extends the adjoining three-cell cover](plurality-stability/THREE_CELL_PROFILE_SINE_INTERVAL.md)
+[Suspended replay: The full profile-sensitive interval comparison extends the adjoining three-cell cover](plurality-stability/THREE_CELL_PROFILE_SINE_INTERVAL.md)
 
-**Exact scope:** For every d>=2 and rho in [383/500,3069/4000], the regular simplex uniquely attains the Gaussian optimum among ordinary balanced three-cell partitions up to rotations, relabelling and null sets.
+**Exact scope:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open. Previously reported scope: For every d>=2 and rho in [383/500,3069/4000], the regular simplex uniquely attains the Gaussian optimum among ordinary balanced three-cell partitions up to rotations, relabelling and null sets.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3069-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-383-500 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3063-4000 (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified).
 
-**Verification limits:** Directed comparison on 5 closed slabs, with maximum terminal norm 1.99891198328127 and no unresolved sine support boxes.
+**Verification limits:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open.
 
 ### PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-3069-4000
 
@@ -18060,11 +18072,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** Global simplex optimality and uniqueness for every balanced ordinary measurable Gaussian three-cell partition in d>=2 for 0<rho<=3069/4000.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-12249-16000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3063-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-383-500 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3069-4000 (unverified).
 
 ### PIS-THREE-CELL-VOTING-THROUGH-3069-4000
 
@@ -18072,11 +18084,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** At every fixed rate in the Gaussian comparison, exactly balanced three-candidate plurality attains the asymptotically sharp stability bound among balanced voting rules with maximum voter influence tending to zero.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-12249-16000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3063-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-383-500 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3069-4000 (unverified).
 
 ### PIS-THREE-CELL-TWO-ANCHOR-CURVATURE-INTERPOLATION
 
@@ -18084,11 +18096,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** For 383/500<=r_-<=r_+<=77/100, relative deficit reserves of 10^-5 against each singleton initial row give strict aligned-arc deficit at each intermediate rate whenever r_+-r_-<=1/2800. Short-slab reserves reduced by their explicit row comparison suffice for r_+-r_-<=1/3000. The regular simplex comparison follows under these endpoint hypotheses.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-383-500 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3063-4000 (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified).
 
 **Verification limits:** The directed loss and low-degree interaction bounds give semiconvexity constant below 41.22 and a chord error strictly smaller than the prescribed relative reserve.
 
@@ -18182,41 +18194,41 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** Every simplex-valued radial profile satisfies the seven coupled lower bounds on F/V in the proof table under the specified raw moments. The same pointwise label vector controls the centered sine remainder and its sum.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified).
 
 **Verification limits:** The directed simplex check covers 2,493 boxes and the averaged result uses the same allocated angular loss.
 
 ### PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3073-4000
 
-[Four direct priced-sine comparisons reach 3073/4000](plurality-stability/THREE_CELL_COUPLED_SINE_FLOOR.md)
+[Suspended replay: Four direct priced-sine comparisons reach 3073/4000](plurality-stability/THREE_CELL_COUPLED_SINE_FLOOR.md)
 
-**Exact scope:** For every d>=2 and rho in [3069/4000,3073/4000], the regular simplex is the unique balanced ordinary three-cell Gaussian maximizer up to rotations, relabelling and null sets.
+**Exact scope:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open. Previously reported scope: For every d>=2 and rho in [3069/4000,3073/4000], the regular simplex is the unique balanced ordinary three-cell Gaussian maximizer up to rotations, relabelling and null sets.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3073-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3069-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-383-500 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3063-4000 (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified).
 
-**Verification limits:** Four adjoining slabs replay with no unresolved priced-support boxes and norm below 1.991957458.
+**Verification limits:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open.
 
 ### PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-77-100
 
-[Seven coupled sine comparisons join the lower interval to 77/100](plurality-stability/THREE_CELL_COUPLED_SINE_FLOOR.md)
+[Suspended replay: Seven coupled sine comparisons join the lower interval to 77/100](plurality-stability/THREE_CELL_COUPLED_SINE_FLOOR.md)
 
-**Exact scope:** For every d>=2 and rho in [3073/4000,77/100], the regular simplex is the unique balanced ordinary three-cell Gaussian maximizer up to rotations, relabelling and null sets.
+**Exact scope:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open. Previously reported scope: For every d>=2 and rho in [3073/4000,77/100], the regular simplex is the unique balanced ordinary three-cell Gaussian maximizer up to rotations, relabelling and null sets.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-77-100 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3073-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3069-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-383-500 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3063-4000 (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified).
 
-**Verification limits:** All seven adjacent slabs replay with every coupled-floor activation and every priced box accounted for. The largest enclosed comparison norm is below 1.992091818.
+**Verification limits:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open.
 
 ### PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-77-100
 
@@ -18224,11 +18236,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** Global simplex optimality and uniqueness for every balanced ordinary measurable Gaussian three-cell partition in d>=2 for 0<rho<=77/100.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-12249-16000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3063-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-383-500 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3069-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3073-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-77-100 (unverified).
 
 ### PIS-THREE-CELL-VOTING-THROUGH-77-100
 
@@ -18236,11 +18248,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** At every fixed rate in (0,77/100], exactly balanced three-candidate plurality attains the asymptotically sharp stability bound among balanced voting rules with maximum voter influence tending to zero.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-12249-16000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3063-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-383-500 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3069-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3073-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-77-100 (unverified).
 
 ### PIS-THREE-CELL-RARE-SET-EXACT-ENERGY-BASIN
 
@@ -18248,11 +18260,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** On [9/10,91/100] at aligned mismatch at most 10^-111, and on [9/10,19/20] at mismatch at most 10^-223, the ordinary balanced planar stability deficit is at least L/200. The same directed estimate shortens the upper price cutoffs in the exact finite assignment criterion.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-12249-16000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3063-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-383-500 (unverified).
 
 **Verification limits:** The rare deep-transfer interaction uses the sharp two-set halfspace comparison and an explicit upper-tail integral.
 
@@ -18262,25 +18274,25 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** For every simplex-valued radial profile and the stated common raw and mean caps, the first sine coefficient has the lower bound certified by the extrema of three exact evaluations. The inequality preserves the original PT8 angular extraction budget.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified).
 
 ### PIS-THREE-CELL-MEAN-CAPPED-PROFILE-SINE-ADJOINING-COVER-THROUGH-3081-4000
 
-[The mean-capped comparison closes the next full slab](plurality-stability/THREE_CELL_MEAN_CAPPED_SINE_FLOOR.md)
+[Suspended replay: The mean-capped comparison closes the next full slab](plurality-stability/THREE_CELL_MEAN_CAPPED_SINE_FLOOR.md)
 
-**Exact scope:** For every d>=2 and rho in [77/100,3081/4000], the regular simplex is the unique maximizer among balanced ordinary three-cell Gaussian partitions up to rotations, relabelling and null sets.
+**Exact scope:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open. Previously reported scope: For every d>=2 and rho in [77/100,3081/4000], the regular simplex is the unique maximizer among balanced ordinary three-cell Gaussian partitions up to rotations, relabelling and null sets.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-MEAN-CAPPED-PROFILE-SINE-ADJOINING-COVER-THROUGH-3081-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-12249-16000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3063-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-383-500 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3069-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3073-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-77-100 (unverified).
 
-**Verification limits:** All priced domains are covered. The directed norm including its tail is below 1.962714325.
+**Verification limits:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open.
 
 ### PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-3081-4000
 
@@ -18288,25 +18300,25 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** Global simplex optimality and uniqueness for every balanced ordinary measurable Gaussian three-cell partition in d>=2 for 0<rho<=3081/4000. The Gaussian-to-discrete transfer gives asymptotic optimality of exactly balanced low-influence plurality at the same rates.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-12249-16000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3063-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-383-500 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3069-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3073-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-77-100 (unverified); PROOF-PIS-THREE-CELL-MEAN-CAPPED-PROFILE-SINE-ADJOINING-COVER-THROUGH-3081-4000 (unverified).
 
 ### PIS-THREE-CELL-MEAN-CAPPED-PROFILE-SINE-ADJOINING-COVER-THROUGH-1541-2000
 
-[The mean-capped interval comparison reaches 1541/2000](plurality-stability/THREE_CELL_MEAN_CAPPED_SINE_FLOOR.md)
+[Suspended replay: The mean-capped interval comparison reaches 1541/2000](plurality-stability/THREE_CELL_MEAN_CAPPED_SINE_FLOOR.md)
 
-**Exact scope:** For every d>=2 and rho in [3081/4000,1541/2000], the regular simplex is the unique balanced ordinary three-cell Gaussian maximizer up to rotations, relabelling and null sets.
+**Exact scope:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open. Previously reported scope: For every d>=2 and rho in [3081/4000,1541/2000], the regular simplex is the unique balanced ordinary three-cell Gaussian maximizer up to rotations, relabelling and null sets.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-MEAN-CAPPED-PROFILE-SINE-ADJOINING-COVER-THROUGH-1541-2000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-12249-16000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3063-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-383-500 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3069-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3073-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-77-100 (unverified); PROOF-PIS-THREE-CELL-MEAN-CAPPED-PROFILE-SINE-ADJOINING-COVER-THROUGH-3081-4000 (unverified).
 
-**Verification limits:** Three complete priced supports followed by the directed mean caps give final comparison norm plus tail below 1.993444458.
+**Verification limits:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open.
 
 ### PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1541-2000
 
@@ -18314,25 +18326,25 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** Global simplex optimality and uniqueness for every balanced ordinary measurable Gaussian three-cell partition in d>=2 for 0<rho<=1541/2000. The Gaussian-to-discrete transfer gives asymptotic optimality of exactly balanced low-influence plurality at the same rates.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-12249-16000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3063-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-383-500 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3069-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3073-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-77-100 (unverified); PROOF-PIS-THREE-CELL-MEAN-CAPPED-PROFILE-SINE-ADJOINING-COVER-THROUGH-3081-4000 (unverified); PROOF-PIS-THREE-CELL-MEAN-CAPPED-PROFILE-SINE-ADJOINING-COVER-THROUGH-1541-2000 (unverified).
 
 ### PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-31-40
 
-[The coupled sine comparison proves simplex optimality and uniqueness at 31/40](plurality-stability/THREE_CELL_PROFILE_SINE_775.md)
+[Suspended replay: The coupled sine comparison proves simplex optimality and uniqueness at 31/40](plurality-stability/THREE_CELL_PROFILE_SINE_775.md)
 
-**Exact scope:** For every d>=2 and rho=31/40, the regular simplex is the unique balanced ordinary three-cell Gaussian maximizer up to rotations, relabelling and null sets. The sharp asymptotic balanced low-influence voting bound follows at this rate.
+**Exact scope:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open. Previously reported scope: For every d>=2 and rho=31/40, the regular simplex is the unique balanced ordinary three-cell Gaussian maximizer up to rotations, relabelling and null sets. The sharp asymptotic balanced low-influence voting bound follows at this rate.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-31-40 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified).
 
-**Verification limits:** Four complete priced support covers and 51 directed stage updates give final norm plus tail below 1.973868118 at the singleton.
+**Verification limits:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open.
 
 ### PIS-THREE-CELL-TWO-ANCHOR-CURVATURE-775-CONDITIONAL-JOIN
 
@@ -18340,27 +18352,27 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** At 3081/4000 and 31/40, reserves of 1/500 against the indicated initial rows suffice for unrestricted simplex optimality throughout the joined interval. At singleton rates 31/40 and 39/50, respective reserves of 1/500 and 1/400 suffice for the second join. The directed tests establish curvature and endpoint row transport.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-383-500 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3063-4000 (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified).
 
 **Verification limits:** The chord errors are below 0.001852 and 0.002218 times the smaller singleton endpoint row cost. The first lower slab retains more than 0.969 of its singleton endpoint row.
 
 ### PIS-THREE-CELL-PROFILE-SINE-STRONGER-ANCHOR-RESERVES-775
 
-[Both endpoint profile comparisons retain the relative reserve 1/500](plurality-stability/THREE_CELL_PROFILE_SINE_LARGER_RESERVE.md)
+[Suspended replay: Both endpoint profile comparisons retain the relative reserve 1/500](plurality-stability/THREE_CELL_PROFILE_SINE_LARGER_RESERVE.md)
 
-**Exact scope:** For every ordinary balanced radial profile, the directed adverse bootstrap bounds aligned-arc gain by minus 1/500 of the initial weighted squared width difference over [77/100,3081/4000] and at the singleton 31/40. The reserve uses the slab's own initial row at the lower anchor.
+**Exact scope:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open. Previously reported scope: For every ordinary balanced radial profile, the directed adverse bootstrap bounds aligned-arc gain by minus 1/500 of the initial weighted squared width difference over [77/100,3081/4000] and at the singleton 31/40. The reserve uses the slab's own initial row at the lower anchor.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-PROFILE-SINE-STRONGER-ANCHOR-RESERVES-775 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-31-40 (unverified).
 
-**Verification limits:** The enlarged adverse set passes all price and moment bounds. Exact comparison norms including tail are bounded above by 1.983061072 and 1.972499429.
+**Verification limits:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open.
 
 ### PIS-THREE-CELL-TWO-ANCHOR-JOIN-THROUGH-31-40
 
@@ -18368,11 +18380,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** For every d>=2 and rho in [3081/4000,31/40], the regular simplex is the unique balanced ordinary three-cell Gaussian maximizer up to rotations, relabelling and null sets.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-PROFILE-SINE-STRONGER-ANCHOR-RESERVES-775 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-31-40 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-383-500 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3063-4000 (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified).
 
 ### PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-31-40
 
@@ -18380,11 +18392,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** Global simplex optimality and uniqueness for every balanced ordinary measurable Gaussian three-cell partition in d>=2 for 0<rho<=31/40. The Gaussian-to-discrete transfer gives asymptotic optimality of exactly balanced low-influence plurality at the same rates.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-12249-16000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3063-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-383-500 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3069-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3073-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-77-100 (unverified); PROOF-PIS-THREE-CELL-MEAN-CAPPED-PROFILE-SINE-ADJOINING-COVER-THROUGH-3081-4000 (unverified); PROOF-PIS-THREE-CELL-MEAN-CAPPED-PROFILE-SINE-ADJOINING-COVER-THROUGH-1541-2000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-STRONGER-ANCHOR-RESERVES-775 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-31-40 (unverified).
 
 ### PIS-THREE-CELL-LAYERED-TRANSFER-EXACT-ENERGY-BASIN
 
@@ -18392,11 +18404,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** For ordinary balanced planar partitions aligned to the simplex, DT1–DT3 give stability deficit at least L/200 at mismatch at most 10^-53 on [9/10,91/100] and at most 10^-108 on [9/10,19/20]. The weighted assignment ratios are below 1.995 and the finite middle price range has at most 2300 and 4470 intervals respectively.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-12249-16000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3063-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-383-500 (unverified).
 
 **Verification limits:** Directed scalar replay verifies both depth splittings, the Borell tail bounds, the projection errors and the finite price counts.
 
@@ -18440,17 +18452,17 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 ### PIS-THREE-CELL-PROFILE-SINE-STRONGER-RESERVE-78
 
-[The stronger priced comparison gives a relative radial reserve of 1/400 at 39/50](plurality-stability/THREE_CELL_PROFILE_SINE_78_STRONG_RESERVE.md)
+[Suspended replay: The stronger priced comparison gives a relative radial reserve of 1/400 at 39/50](plurality-stability/THREE_CELL_PROFILE_SINE_78_STRONG_RESERVE.md)
 
-**Exact scope:** Every balanced radial width profile with nonconstant widths has aligned-arc gain below minus 1/400 times the initial physical singleton row cost at rho=39/50.
+**Exact scope:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open. Previously reported scope: Every balanced radial width profile with nonconstant widths has aligned-arc gain below minus 1/400 times the initial physical singleton row cost at rho=39/50.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-PROFILE-SINE-STRONGER-RESERVE-78 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-39-50 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-STRONGER-ANCHOR-RESERVES-775 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-31-40 (unverified).
 
-**Verification limits:** The portable singleton replay verifies 135 modal updates and all exact support leaves, with centered norm plus tail below 1.979927557.
+**Verification limits:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open.
 
 ### PIS-THREE-CELL-REFLECTED-JOIN-785-REDUCTION
 
@@ -18458,27 +18470,27 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** Nonpositive aligned-arc gain at 157/200 for a fixed balanced radial width profile suffices for strict gain deficit at all 39/50<=rho<157/200 when the widths are nonconstant. The required right-endpoint comparison is open.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-PROFILE-SINE-STRONGER-RESERVE-78 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-39-50 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-STRONGER-ANCHOR-RESERVES-775 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-31-40 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-383-500 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3063-4000 (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified).
 
 **Verification limits:** The directed reflected head, score curvature and exact radial rows verify total chord coefficient below 0.001941, less than the proved left reserve.
 
 ### PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-39-50
 
-[The priced profile-sensitive comparison proves three-cell simplex optimality at 39/50](plurality-stability/THREE_CELL_PROFILE_SINE_78.md)
+[Suspended replay: The priced profile-sensitive comparison proves three-cell simplex optimality at 39/50](plurality-stability/THREE_CELL_PROFILE_SINE_78.md)
 
-**Exact scope:** At rho=39/50 the aligned-arc gain is strictly below minus 1/100000 times the relative initial row cost whenever widths are nonconstant. Consequently the regular simplex is the unique balanced ordinary three-cell Gaussian maximizer in every d>=2, up to rotations, relabelling and null sets. The sharp asymptotic voting bound follows at this rate.
+**Exact scope:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open. Previously reported scope: At rho=39/50 the aligned-arc gain is strictly below minus 1/100000 times the relative initial row cost whenever widths are nonconstant. Consequently the regular simplex is the unique balanced ordinary three-cell Gaussian maximizer in every d>=2, up to rotations, relabelling and null sets. The sharp asymptotic voting bound follows at this rate.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-39-50 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-STRONGER-ANCHOR-RESERVES-775 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-31-40 (unverified).
 
-**Verification limits:** Six exact full priced covers and 108 directed stage updates give final norm plus tail below 1.997876080 at the singleton.
+**Verification limits:** Archived arithmetic predates the finite residual-square correction. Corrected directed replay of this scope is open.
 
 ### PIS-THREE-CELL-SHARP-REFLECTED-CURVATURE-JOIN-39-50
 
@@ -18486,11 +18498,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** For every fixed balanced measurable radial width profile the signed score curvature and joint first five Hermite components give a directed chord cost below 0.000446 times the smaller endpoint row norm squared. The proved 1/500 and 1/100000 reserves imply strict aligned-arc comparison on the entire closed band [31/40,39/50] for nonconstant widths.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-39-50 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-STRONGER-ANCHOR-RESERVES-775 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-31-40 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-383-500 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3063-4000 (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified).
 
 **Verification limits:** The replay verifies the spectral block pivots and all angular shape boxes for the grouped head. The certified curvature constant is below 8.82.
 
@@ -18500,11 +18512,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** For every 0<rho<=39/50 and every d>=2, the regular simplex is the unique noise-stability maximizer among ordinary balanced measurable Gaussian three-cell partitions, up to rotations, relabelling and null sets. Gaussian-to-discrete transfer gives the sharp asymptotic balanced low-influence voting bound throughout the interval.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-12249-16000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3063-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-383-500 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3069-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3073-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-77-100 (unverified); PROOF-PIS-THREE-CELL-MEAN-CAPPED-PROFILE-SINE-ADJOINING-COVER-THROUGH-3081-4000 (unverified); PROOF-PIS-THREE-CELL-MEAN-CAPPED-PROFILE-SINE-ADJOINING-COVER-THROUGH-1541-2000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-STRONGER-ANCHOR-RESERVES-775 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-31-40 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-39-50 (unverified).
 
 ### PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-1736
 
@@ -18554,11 +18566,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** For every profile in the current radial modal ellipsoid, ordinary balance and the exact modal moment give the raw and mean ellipse TR1 at each resolvent price satisfying the stated positivity conditions. Directed reduced support replays at the pre-existing 31/40 anchor retain all required amplitude and directional boxes.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-PROFILE-SINE-STRONGER-ANCHOR-RESERVES-775 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-31-40 (unverified).
 
 **Verification limits:** At stages 25 and 36 the raw moduli are at most 2.534 and 2.155. Exact reduced covers replay with 468 and 198 priced leaves.
 
@@ -18608,11 +18620,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** Every balanced ordinary three-cell transfer satisfies TR1–TR7, including the universal transfer mass bound above degree N of at least 2D/(100 sqrt(N)), and the two-set Borell bounds on Q_r/(2D) over [9/10,93/100] and [93/100,19/20] in an alignment with mismatch D<=2/3. At actual planar right contacts, the perimeter bound gives the stated finite degree annulus.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-12249-16000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3063-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-383-500 (unverified).
 
 **Verification limits:** Directed Mehler series enclose the diagonal halfspace scores; the rotation identities retain signed and unsigned interactions of the actual transfer.
 
@@ -18622,11 +18634,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** A balanced Hilbert-space label vector outside the pointwise assignment class can obey all positive-rate inequalities TR1 with terminal angle at most pi/2, rotated CSP20, overlap and Parseval bookkeeping, and all lower and conditional upper right-contact anchors. Its absolute deficit changes sign on an interior interval. The obstruction concerns the spectrum-only relaxation.
 
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** none in declared routes.
+**Current blockers:** PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-REPAIRED-PRICED-PHASE-CORRELATION-COVER (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-3043-4000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-381-500 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-12201-16000 (unverified); PROOF-PIS-THREE-CELL-LOWER-PHASE-EXTENSION-THROUGH-763-1000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-191-250 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6113-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6121-8000 (unverified); PROOF-PIS-THREE-CELL-ADDITIVE-PHASE-EXTENSION-THROUGH-6123-8000 (unverified); PROOF-PIS-THREE-CELL-POLYNOMIAL-TILT-EXTENSION-THROUGH-1531-2000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-12249-16000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-COMPARISON-AT-77-100 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-3063-4000 (unverified); PROOF-PIS-THREE-CELL-PROFILE-SINE-ADJOINING-COVER-THROUGH-383-500 (unverified).
 
 ### PIS-THREE-CELL-AFFINE-SPECTRAL-RIGHT-CONTACT-OBSTRUCTION
 
@@ -18948,7 +18960,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** PROOF-PIS-THREE-CELL-VOTING-THROUGH-7601-10000 (unverified); PROOF-PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-7601-10000 (unverified); PROOF-PIS-THREE-CELL-PARABOLIC-FIRST-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-SINE-MOMENT-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-COUPLED-THREE-LABEL-AND-HIGHER-PHASE-COVER (unverified).
+**Current blockers:** PROOF-PIS-THREE-CELL-VOTING-THROUGH-7601-10000 (unverified); PROOF-PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-7601-10000 (unverified); PROOF-PIS-THREE-CELL-UPDATED-ELLIPSOID-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-PARABOLIC-FIRST-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-SINE-MOMENT-RADIAL-PHASE-COVER (unverified); PROOF-PIS-THREE-CELL-COUPLED-THREE-LABEL-AND-HIGHER-PHASE-COVER (unverified).
 
 **Verification limits:** The retained arithmetic is conditional on the full undamped first positive extraction. FM6–FM7 give a balanced counterexample to that extraction. The interval or voting claim has no proof from this receipt.
 
@@ -21744,8 +21756,8 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 - **GAP-PIS-THREE-CELL-ENCLOSED-COMPONENT-INDEX** (mathematical; open): Determine whether an actual balanced planar three-cell global maximizer at 0<rho<1 can have a positive-area bounded component outside the closure of one strict winner set. The component may contain one or both other labels. The third-negative-direction argument excludes centered disks and some translated circles, with an exclusion also for thin annular trapping. Size, exterior-interaction and angular restrictions leave the unrestricted geometry open. The dormant-wall thin-layer test gives the same-pair norm bound and explicit necessary radius conditions for compact dormant walls. This does not resolve arbitrary pockets. Compact simplex discrepancies must have three spectator imbalances. A singleton outermost facet requires a collinear four-arm cusp with the stated leading ratio; multiple exposures remain possible. CTurn1–CTurn4 force a quantitative amount of backward travel on a compact three-arc theta network. Such networks with unrestricted turning and general enclosed components remain open. On compact theta networks the rotational cut form has an exact endpoint-flux compression. Whole-arm cuts at unequal vertex radii yield only the original rotation. Sufficiently many regular nodal cuts on a fixed geometry give instability near the local limit. At arbitrary correlation, theta networks with two exterior graphs must have thick middle folds, and theta networks confined between the junction abscissae must have thick folds on at least one arm. The general enclosed-component index argument is open. A finite-amplitude radial rotation excludes the class with two equal adjacent arcs on each Gaussian circle and both corresponding cells bounded, including arbitrarily winding profiles in that class. Coupling two translation directions on the three theta arms bounds an oriented cross-agreement derivative by the real cut margin. An explicit bound now counts mixed surrounded regions in any bounded disk and excludes individual shapes by area, perimeter and placement. This does not rule out all mixed pockets or pockets escaping to infinity. General bounded strict winners must instead supply a quantified contribution from interior challenger equality or a dormant outer-wall slope difference. A bounded component cannot contain a connected thick region meeting one of its own outward dilates. The exact outward interior-distance identity gives a separate pointwise inradius bound for regions outside the associated pure exterior phase. In the near-one regime, a quantitative comparison excludes bounded isolated groups separated by a fixed positive distance. The general all-correlation topology problem remains open. Bounded distant fills require exterior interaction near the contracted center under a tilted law. Positive-volume separated pockets in a fixed strip have summable reciprocal positions. The adjusted-score degree transfers on loops avoiding the common outward support. A common-support continuum forces a one-dimensional stationary exterior profile. Negative junction indices remain open at nonvanishing scales.
 - **GAP-PIS-NEAR-ONE-EXACT-OPTIMALITY** (mathematical; open): For every fixed k>=3 prove or refute existence of epsilon_k>0 such that all balanced Gaussian partitions in d>=k-1 have stability at most the regular simplex for 1-epsilon_k<rho<1, with equality rigidity. Quantitative multi-bubble stability must be paired with nonlocal errors relative to moving competitors; the fixed-partition perimeter limit and fixed-b<1 exterior estimates do not settle this statement. CT12 proves strict comparison away from higher junctions for any fixed cell count and a necessary relative junction-loss bound for unrestricted ties or improvers. CT14–CT18 also treat triple junctions with fourth-score separation at the same radius scale and bound the necessary inner loss linearly in d_R. For k=4, arbitrary exterior-only changes beyond order (1-rho)^(-1/6) are excluded. CT19–CT20 give exponential fourth-score localization for actual maximizers, reducing the tetrahedral sign to polynomial-strength coercivity on a growing ball. BC1–BC9 prove a relative comparison for arbitrary block choice with ordered labels inside each block, on balls of order e sqrt(log(1/e)) in physical space. In tetrahedral 2+2 splits reflected pairs also qualify. The unrestricted CT19 core obligation remains. BC10 extends the ordered and reflected classes to a fixed small physical ball with polynomial margins, and also controls ordinary binary and cyclic transfer graphs with at most one arrow entering or leaving each label. BC11 gives an exactly balanced obstruction to the convex componentwise fractional cut on that scale. The unrestricted ordinary core comparison remains open. BR1–BR8 pay every shared-destination interaction and leave a single shared-source residual. Ordinary ET7 covers a sufficiently small noise-scale ball without transfer restrictions. ET1 transfers Euclidean coercivity relative to exact cost, with an explicit radius-dependent error. WD1–WD3 give uniform winning-phase density and confine the bounded-region outgoing interaction to shrinking neighborhoods where three reference scores are close, up to a Gaussian relative tail error.
 - **GAP-PIS-NORMALIZED-DEFICIT-MONOTONICITY** (mathematical; falsified): The candidate universal law says rho -> (S_rho(T)-S_rho(A))/arccos(rho) is nondecreasing on (0,1) for every fixed balanced finite-Gaussian-perimeter k-cell partition A in d>=k-1. FALSIFIED already for k=3,d=2 by the three slabs D5: D9 gives c+beta3*acos(rho)+O(acos(rho)^2), above its limit c near one. This falsifies this precise candidate, not every normalized law or simplex optimality.
-- **GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY** (mathematical; open): The current verified direct interval is 0<rho<=31/40. The former endpoint 7601/10000 depended on an invalid full positive Taylor extraction. The repaired priced gains use a directed fraction of that slack and keep the higher negative Taylor reserves separate. For every d>=2, every0<rho<1 and every ordinary balanced Gaussian three-cell partition A, prove Qtilde_rho(1_A-1_T)<=2L_rho(A;T). This is global three-cell Gaussian simplex optimality. The independent same-label reserve proof SLV1-SLV8, adopted in DG21, gives0<rho<=61/100; stronger current scalar/feasibility bootstrap intervals are recorded in THREE_CELL_SHARP_VARIANCE_ABSORPTION.md and the registered endpoint results. The full all-positive-correlation target remains open. The original finite-amplitude comparison begins with the interval 0<rho<=221/500: DG17/FA1-FA7 certify a global finite-amplitude radial/angular comparison on[11/25,221/500], extending DG10 and DG4. Equal circular masses are settled at every positive correlation. The separate near-one result proves a qualitative interval adjacent to1, but no certified overlap closing the intermediate range is established. In the polar route the exact remaining comparison is R_rho<=D_rho+C_rho. DG5 excludes the scalar all-rho sufficient estimate at1/2. DG6-DG9 retain closure and exact arc interactions and prove restricted profile comparisons, but their sufficient all-profile criteria fail at explicit certified profiles. The complete all-positive-correlation target remains open. The adopted joint-angular theorem now proves the comparison whenever the squared circular-mass deviation is small on a fixed annulus, uniformly on any compact positive correlation interval, with arbitrary angular shapes and arbitrary inner and outer profiles. DG11 combines it with the direct lower and qualitative near-one intervals: any strict failure in any dimension has a planar global maximizer with a definite annular discrepancy in one fixed intermediate correlation range. Excluding those separated profiles remains open. DG12 adds an exact all-reflection cut condition preserving every circular mass. It proves a monotone sorting step for at most two pair types, and falsifies the universal type-constant step with all three types by an explicit balanced construction; it does not close the global inequality. DG13 shows that any nonsimplex actual maximizer must exhibit all three reflected pair types for some reflection. Combined with annular localization and a proved strong compactness argument, every strict failure has a planar maximizing representative detected by a finite fixed family of reflections with uniformly positive masses of all three types. These necessary witnesses and their positive scalar polarization defect are not yet excluded. DG14 proves that even a single ordinary balanced global partition cannot always be replaced nondecreasingly by consecutive arcs at fixed circular masses, for every fixed positive correlation and even uniformly interior mass profiles. It controls radial self-interactions and all measurable rotations, strengthening the earlier bilinear-pair obstruction. A classification restricted to actual global maximizers is not falsified. The current direct lower interval is qualitatively stronger than the explicit11/25 cutoff: ST1-ST6, adopted in DG15, prove comparison for all0<rho<rho_s+epsilon, where11/25<rho_s<1/2 is the first separated scalar obstruction above the certified range and epsilon>0. Strict angular loss of every nonzero scalar null profile and annular coercivity cross that obstruction directly. That qualitative argument alone supplies no numerical endpoint or overlap with the near-one interval. RMA1-RMA4 now isolate a uniformly finite adverse scalar radial space at every compact positive correlation interval, including above1/2. Polynomial angular moment losses give a stronger global upper bound. Some finite angular order dominates the complete radial quadratic space on each compact interval; ordertwo explicitly dominates the old positive direction in span{f,g} at99/100. This is directional domination, not the all-feasible-amplitude nonlinear inequality. FA1-FA7 now realize the nonlinear amplitude program on[11/25,221/500]: feasibility bounds the adverse one-mode amplitude below27/1000 and an annular angular penalty absorbs its positive scalar contribution plus the trial residual. This proves the all-partition direct cutoff221/500; the remaining all-correlation nonlinear comparison is still open. GAC1-GAC9 now retain the same first moment slices across radii via an exact global rank-one optimization. A sharp three-type half-mass loss is positive even when every independently optimized pair deficit vanishes, and remains positive under sufficiently small integrated mass errors. GAC10-GAC13 give a global finite-angular-order envelope with an explicit all-amplitude error uniform over all profiles on each compact correlation range. These results strengthen the global comparison but do not establish the missing scalar-versus-angular sign. The projected FA18-FA21 extension now certifies the explicit cutoff 8859/20000, with equality rigidity on the added slab. The remaining all-correlation problem is open. The all-amplitude GH comparison now proves the explicit cutoff 29/50 with equality rigidity on the added interval. FA9–FA10 now certify 0<rho<=447/1000 using projected residuals and radius-weighted angular errors. FA11 supplies a uniform planar score margin and an unevaluated right neighborhood. FA12 retains the first angular deficit in the separate scalar comparison through 53/100 and proves a uniform score margin with a positive unevaluated right neighborhood. The adjoining scalar slab through 107/200 is directed-certified, with the FA12 relative margin continuing beyond this explicit endpoint. TME1-TME11 now give the sharp all-mass first/second energy tradeoff, global two-mode matrix-field certificates and an extra nonnegative shared polynomial loss. A complete cube certificate makes the angular losses outweigh the positive scalar contribution at3/5 for every centered unit label direction and all|epsilon|<=1/40 of the explicit bounded radial profile. TME6 proves that exact sharing of first moments alone cannot fix DG39 on its equal-pair99/100 witness. The full finite-space/all-amplitude domination remains open. FA13 extends the relative score margin through the independent sharp scalar cutoff 29/50 and yields a positive unevaluated right neighborhood. The sharp quartic finite-amplitude extension reaches 3/5, with equality rigidity on the new interval. SV1–SV5 use the same-label sharp Taylor slack to improve the exact centered linear scalar norm. Full directed covers give 0<rho<=623/1000 and the retained angular reserve continues the result to an unevaluated right neighborhood. The reserved SV6–SV9 bootstrap gives a complete extension through 0.630, and the score margin continues to a positive unevaluated right neighborhood. The reserved two-stage tilted second-moment test now certifies 0<rho<=641/1000, with an unevaluated strict continuation. BC1–BC9 address the separate restricted near-one junction problem. The excess-purity comparison extends the unrestricted cutoff to 513/800. SV10–SV11 now give a directed reserved extension through 129/200 and the same right-neighborhood conclusion. Adaptive reserved tilted-mean stages with exact complementary compression now cover 0<rho<=81/125 and an unevaluated right neighborhood. The restricted two-block tetrahedral comparison does not settle the unrestricted near-one problem. The full-radius trial comparison certifies the unrestricted interval through 2611/4000. The projected-moment proofs certify 0<rho<=329/500 and an unevaluated strict right neighborhood. The proposed signed-axis and graded central higher covers had an invalid clipping-origin bound and fail corrected replay. The independent signed projected-moment method certifies the unrestricted interval through 2661/4000 and an unevaluated right neighborhood, using a different feasibility inequality from the earlier invalidated graded cover. The adjoining signed projected-moment cover raises the current explicit unrestricted cutoff to 167/250 and retains a strict right neighborhood. The signed shifted-clipping bootstrap certifies the unrestricted interval through 671/1000. The signed central-reserve cover extends the current unrestricted pure-correlation comparison through 84/125 and gives an unevaluated positive right neighborhood. The central shifted-clipping bootstrap certifies the unrestricted interval through 339/500. The conditional central-shift bootstrap extends the explicit cutoff to 69/100. Near-equal circular profiles have incompatible preferred pair rotations in general. A quantitative circulation loss improves the independently optimized pair envelope, and comparison with the full radial gain remains open. The exact all-harmonic annular joint optimum is known for uniformly near-equal prescribed widths. A leading weighted phase projection gives strict quartic pair-envelope loss for every bounded globally balanced rank-two width direction. The finite-amplitude radial comparison remains open. The ordinary simplicial posterior lift strictly contracts the first-moment deficit and gives a conditional first-auxiliary-chaos comparison in a sharp moving metric. An unweighted full-noise monotonicity comparison for this lift would suffice for the three-cell theorem and remains open. The rotation-averaged range, balance and triangle relaxation has an exact circle certificate but is strictly larger than the true simplex value near one. The witness fails both positive semidefiniteness and four-point consistency. Finite label consistency has a convergent hierarchy, while exactness of a fixed stronger relaxation in the remaining range is open. The PSD mixed-radius identity proves the global simplex bound on the constant angular mean face, and vanishing same-radius overlap at 2π/3 is a sufficient condition for this face. Controlling the zeroth angular mode gain under stronger consistency remains open. The Mehler derivative excludes a positive independent-radius representation past π/2. Four-point constraints prune common-slope finite-shell tangents near one. Fixed finite label consistency levels do not characterize global consistency, even with PSD. The signed variable-slope finite-shell tangent class has a strict leading near-one comparison. A compact single facet admits a quantitative local PSD triangle comparison. Across three facets the PSD plus full level-four relaxation strictly beats the simplex near one. A level-five test excludes the unaveraged witness. Whether a higher fixed level gives the needed comparison remains open. Compatible local label laws force an ordinary balanced mixture within the constant-direction ribbon model. Label-indexed pair positivity recovers the signed compact-facet local comparison across all rays. Unanchored label-indexed pair positivity is equivalent to scalar PSD. Its bare relaxed objective strictly exceeds the simplex in the plane at every positive correlation. A bounded thin tubular support gives a strict comparison even at the junction. Compatible four-point or separate five-point laws control the full variable-direction compact noise-scale ribbon model via a positive Mehler triple lift. Every fixed coherent level still has an anchored nonrepresentation example. Finite Brownian posterior histories have a strict supermartingale gap, whereas a geometric accumulating history identifies the endpoint. Exact equality rigidity makes even one nondecreasing posterior lift at an actual maximizer sufficient. For every rho>(sqrt(7)-1)/3 a balanced polygonal partition has strict full-noise loss near the identity lift. The perimeter strictly decreases for fixed nonsimplicial input, giving near-one improvement at each fixed scale. Small-scale score regret contraction and simplex-unique-band comparison are dimension independent. At correlation 3/4, the joint radial comparison is certified for circular masses within 11/40 of 1/3 and in an ordinary radial L2 neighborhood of the constant profile. The first-tilt quartic envelope has an exact feasible obstruction, and the complete joint radial cover remains open. At 3/4, retaining radial degrees two and four and angular parity excludes E<=73/500 or M<=11/50, including for the independently centered-arc envelope. The signed finite-degree right-contact route has a directed local degree-two certificate at 3/4. Through 3/4, every right-contact maximizer in the plane has both radial mixing and impurity above 61/200. Transport stationarity and second variation give further finite Hermite constraints on actual maximizers. No distant signed comparison is yet certified. The mixed two-tilt reserve and directed comparison close the full initial interval through 3503/5000. The inverse-radius full-row certificate and weighted odd tilts cross 1/sqrt(2) on an adjoining direct comparison and extend the initial interval through 442/625. The same proof also gives the isolated anchor 177/250. A full positive aligned-arc violation is now directed at 97/100 and 49/50. The compatible comparison excludes both corresponding actual profile classes. Ordinary-balance modal caps extend the adjoining lower interval through 7087/10000. Exact directional triangle supports and two-positive-mode angular losses are proved, but the general angular reserve through the limiting amplitude bins is open. Every ordinary balanced Gaussian three-cell partition in d>=2 has simplex optimality and unique equality on [70999/100000,71/100]. The directed comparison combines exact triangle support, ordinary-balance amplitude caps and the unspent even phase variance. Exact sine moments and updated residual ellipsoid probes strengthen the radial comparison. The profile-dependent Hessian comparison near 39/50 has an explicit modal domain. The sharp antipodal centroid bound gives a quantified geometric exclusion for right contacts. Adjacent even Taylor terms rigorously compensate the seventh and ninth odd losses in the earlier weighted bootstrap. The flat exterior sharp row isolates one adverse mode in three higher-rate tests. The two-anchor curvature bound joins relative endpoint certificates with the stated width and reserve, including the final quarter-slab to 77/100 once its lower endpoint is certified. TR1 retains ordinary balance in a joint tilted mean and raw-moment bound. The complete 39/50 comparison retains projected moment support at all six activations. SC1–SC7 and the preceding reserves give an adjoining interval through 39/50. The directed reserve 1/400 at 39/50 suffices for the join to 157/200 conditional on a nonpositive aligned-arc comparison at 157/200.
-- **GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL** (mathematical; open): Prove global Gaussian simplex optimality and equality rigidity for balanced measurable three-cell partitions in every d>=2 and every 0<rho<1, then deduce the balanced low-influence voting consequence. The current verified interval is 0<rho<=39/50, including the reflected-curvature join from 31/40. NT13 proves a fully composed final interval of width 10^(-1736)/2. The former endpoint 7601/10000 depended on an invalid full positive Taylor extraction. The repaired priced gains use a directed fraction of that slack and keep the higher negative Taylor reserves separate. The signed Schur comparison excludes every balanced width profile in the enlarged modal ball near 39/50 and on a stated band. The whole modal domain is now covered at 39/50 by the priced profile comparison. A compatible head cover excludes width-lattice proximity through 7/8 at hypothetical right contacts. LW3 gives an exact-kernel winner basin at aligned mismatch 10^-1157 throughout [9/10,19/20]. LW6 gives a direct energy comparison at aligned mismatch 10^-260 throughout [9/10,19/20] and 10^-135 on [9/10,91/100]. LW7 reduces the core radius and degree budget. LW9–LW11 give a ray-adapted exact-kernel compression, and NS1–NS13 give a joint priced test with a logarithmic price grid. TR7 bounds the actual transfer interaction using the sign sets. The strict comparison on the remaining core moment body is open. Weighted translated-clock localization gives 10^280 e^(99/200) mismatch for actual maximizers at e<=10^-1200. Local chart calibration and a shorter binary collar give the terminal application at e<=10^-3360. The directed tests at 0.9 and 0.95 rule out sharp rounding with raw or normalized score marginals from the smoothed perimeter budget alone. The adaptive spectator split gives uniform diagonal improvement and joint spatial and Hermite cuts for actual maximizers. Fixed panel layer probes are dominated by a common labelled noise Gram constraint; a matched test at .85 and .90 retained feasible points in every tested box. Candidate-dependent layer exchanges preserve assignment data outside the exchanged panels. A full middle cover and the sign of the joint distant core comparison remain open. The unrestricted optimal value equals the supremum over balanced conical partitions across finite dimensions. Every adjacent conical plateau has the simplex value. Plateaus in arbitrarily large dimensions would force the unrestricted simplex value. This remains open at general correlations. Axial conical optimizers are excluded and the radial spectator class has an exact asymptotic value loss. Neither result gives a plateau for unrestricted conical values. Near-maximizers are compact modulo embeddings in arbitrary ambient dimensions. Unrestricted conical optima have the same first-order loss as radial spectator optima. Any sequence approaching a nonsimplex planar maximizer pays its strictly positive radial dilation coefficient at order 1/n, without assumptions on angular slice masses. This yields the asymptotic rate for a suboptimal simplex. The dimension-independent global comparison remains open. Measurable local growth is uniform over all ambient dimensions on compact interior bands. Combined with first-order conical comparison it gives the exact scaled delay of a possible conical transition behind a planar one. A planar nonsimplex tie is still possible under these restrictions. The ordinary centroid condition together with every sharp two-time posterior perimeter inequality still permits an incompatible adaptive rule beating simplex agreement. A valid argument must retain the common endpoint restriction or use actual score geometry. The triangle-only agreement relaxation is false as a global proof route. The fractional obstruction is outside the class of ordinary partitions. Even imposing PSD and every four-point three-label convex-hull test leaves a strict relaxed objective gap above the simplex near one. The three-ribbon witness is fractional and fails finite label consistency at level five before rotation averaging. Bare unanchored label-pair positivity strictly overestimates the simplex at every positive correlation. This is a relaxation obstruction even in the plane, not a new ordinary correlation interval. The posterior lift can tie an actual maximizer at one nontrivial scale only when the input is a simplex. Establishing such a step at general correlations requires new global control on actual maximizers. Nontrivial balanced complementary patches of actual co-maximizers in distinct planes are strictly suboptimal. At a right contact, generic appropriately labeled simplex orientations give the same strictness for cuts in the common plane. These restrictions concern recombination and leave the existence of nonsimplex ties open. Stationary winner tails cannot have persistent fixed-period oscillations; their score derivatives are logarithmically integrable in fixed strips. A distant pocket requires exterior interaction near its contracted center. If no centered circle contains all three strict winners, a noncollinear triple forces an exact circular wall and a radial moat, and collinear cusps match the circle to low order. Reflected affine wedges are strictly optimized at the simplex, and a reflected maximizing graph with an affine asymptote of slope at most one is simplicial. Global maximizers have no bounded whole labels by translation degree. Connected strict winners therefore give one proper tripod. The unrestricted regularity and rigidity of its ends and the possibility of disconnected winners remain open. The full discrete outward limit of every balanced three-cell maximizing partition is now ordinary and its scaled essential-interface distances converge to a closed null set. In the connected proper-tripod branch local C1 sheet convergence to a regular limit rules out coalescing layers. Arbitrary limiting-interface regularity, possible winding or curvature, and disconnected maximizing partitions remain unresolved. The constrained adaptive calibration holds near the simplex orbit. A fixed maximizing shape has an exact quadratic adaptive correlation response and, if nonsimplex, has isolated normal saturation and a balanced radial shape probe. These constraints leave strict adaptive comparison between different tied shapes unresolved. At correlation 3/4, the joint radial comparison is certified for circular masses within 11/40 of 1/3 and in an ordinary radial L2 neighborhood of the constant profile. The first-tilt quartic envelope has an exact feasible obstruction, and the complete joint radial cover remains open. At 3/4, retaining radial degrees two and four and angular parity excludes E<=73/500 or M<=11/50, including for the independently centered-arc envelope. The signed finite-degree right-contact route has a directed local degree-two certificate at 3/4. Through 3/4, every right-contact maximizer in the plane has both radial mixing and impurity above 61/200. Transport stationarity and second variation give further finite Hermite constraints on actual maximizers. No distant signed comparison is yet certified. Rescaled Gaussian windows give a strict shape gain and an exact correlation and price budget, while scalar simultaneous balance near unit variance fails for nonsimplex maximizers. A rightmost nonsimplex equality contact gives conditional strict upper anchors. Coarse near-one localization has an effective finite test, while the noise-scale chart needs additional rigidity. Shared-spectrum cone inequalities exclude specified boxes uniformly on [37/50,19/25] and [79/100,91/100]. Complete interval covers remain open. Microscopic and mesoscopic model tests now give a terminating multiscale route to a computable near-one threshold. Complete middle-band coverage remains open. A directed subdivision now covers the original moment root throughout [749/1000,751/1000] with 19227 unresolved leaves. Quantitative recoloring and explicit near-one comparison constants are available under the stated local and chart hypotheses. Neighboring-fiber propagation gives polynomial pinned tripod coercivity. A complete explicit relative comparison budget is available conditional on quantitative chart and confinement inputs. A signed conic overlay removes three original-root leaves on [749999/10^6,750001/10^6]. A volume-neutral microscopic model comparison gives a linear fit bound conditional on compatible local masses and annular fit. Wider inner tubes give an explicit positive relative chart comparison at cutoff radius nine under stated geometric assumptions. Distributed microscopic volume repair keeps the central pose and has quadratic length cost. Pose-relative local coercivity removes the exterior radius from the central Euclidean fit constant. Directed actual-head tests and prior overlays leave 2248 representative boxes on [.749,.751]. Averaged annular gluing, broad binary score-level repairs and a local variance estimate on actual binary graphs  sharpen the conditional localization route. A complete principal-parent proof leaves 2247 representatives on [.749,.751]. Corrected rotational flux and local affine slope estimates give conditional near-one annular synchronization.  Directed shared-head batches and a broad higher-rate original-root replay reduce three nonempty band frontiers. Weighted binary sliding supplies actual microscopic graph collars in two-label windows and weighted slope energy calibrates the long-arm force magnitude.  Compact directed head certificates and wider shared-head cones reduce three nonempty band frontiers. Explicit mesoscopic area-fit radii are available before the collar and confinement steps. Directed centroid-coupled LP and spatial conic overlays reduce the intermediate band frontiers without closing a band. There is now an explicit coarse Gaussian localization rate for actual maximizers and an unconditional numerical exterior bound. Complete middle-band exclusion remains open. NT1 now gives a numerical near-one endpoint with exact equality classification in all dimensions d>=2. This leaves an intermediate range for the two-ended architecture. A Schur-complement inequality strengthens necessary matrix constraints on actual contacts, and a full-root lower-gap cover leaves 1343 open representatives. The three perimeter lengths and the rotational mode supply further necessary matrix constraints at an actual right contact. The whole-band Schur witnesses leave 1278 representatives on [1731/2500,749/1000], and the exact joint overlays leave 1071 on the prefix through 73/100. The first gap through 7/10 now closes by the direct two-tilt comparison, which reaches 3503/5000. The whole near-one argument retains its separate scope. The inverse-radius full-row certificate and weighted odd tilts cross 1/sqrt(2) on an adjoining direct comparison and extend the initial interval through 442/625. The same proof also gives the isolated anchor 177/250. The compatible polar hierarchy has a uniform error, and its first two harmonics exclude two explicit profiles that beat the simplex in the aligned relaxation. The exact binary core bound reduces chart losses conditionally. Ordinary-balance modal caps extend the adjoining lower interval through 7087/10000. Optimized angular extraction gives stronger scoped high-correlation profile exclusions. Pressure-based anchoring strengthens the conditional fitted-chart comparison. Exact sine moments and updated residual ellipsoid probes strengthen the radial comparison. The profile-dependent Hessian comparison near 39/50 has an explicit modal domain. The sharp antipodal centroid bound gives a quantified geometric exclusion for right contacts. Adjacent even Taylor terms rigorously compensate the seventh and ninth odd losses in the earlier weighted bootstrap. The flat exterior sharp row isolates one adverse mode in three higher-rate tests. DT1–DT3 enlarge the measurable energy basin to mismatch 10^-53 on [9/10,91/100] and 10^-108 on [9/10,19/20], and shorten the finite price ranges. TR1 improves radial support costs. AT1–AT6 give the near-one inverse-gap order for pairwise Hessian correction, and BW1–BW6 give price-free spatial cuts for balanced winners. CP1–CP6 strengthen the joint conditional penalty and reduce the high-rate compact head. RN1–RN3 enlarge the excluded nonsimplex coarse-grid neighborhoods to 10^-4 near 0.90 and 2*10^-5 near 0.95. CT1–CT11 exclude nonsimplex finite concentric layer maximizers and circular ties under the stated exterior hypotheses. PC1–PC2 retain the two-center covariance missing from a separate matched-posterior estimate. The reserve 1/400 at 39/50 pays the full curvature cost of the next join if the aligned-arc endpoint at 157/200 passes.
+- **GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY** (mathematical; open): The current verified direct interval is 0<rho<=31/40. The former endpoint 7601/10000 depended on an invalid full positive Taylor extraction. The repaired priced gains use a directed fraction of that slack and keep the higher negative Taylor reserves separate. For every d>=2, every0<rho<1 and every ordinary balanced Gaussian three-cell partition A, prove Qtilde_rho(1_A-1_T)<=2L_rho(A;T). This is global three-cell Gaussian simplex optimality. The independent same-label reserve proof SLV1-SLV8, adopted in DG21, gives0<rho<=61/100; stronger current scalar/feasibility bootstrap intervals are recorded in THREE_CELL_SHARP_VARIANCE_ABSORPTION.md and the registered endpoint results. The full all-positive-correlation target remains open. The original finite-amplitude comparison begins with the interval 0<rho<=221/500: DG17/FA1-FA7 certify a global finite-amplitude radial/angular comparison on[11/25,221/500], extending DG10 and DG4. Equal circular masses are settled at every positive correlation. The separate near-one result proves a qualitative interval adjacent to1, but no certified overlap closing the intermediate range is established. In the polar route the exact remaining comparison is R_rho<=D_rho+C_rho. DG5 excludes the scalar all-rho sufficient estimate at1/2. DG6-DG9 retain closure and exact arc interactions and prove restricted profile comparisons, but their sufficient all-profile criteria fail at explicit certified profiles. The complete all-positive-correlation target remains open. The adopted joint-angular theorem now proves the comparison whenever the squared circular-mass deviation is small on a fixed annulus, uniformly on any compact positive correlation interval, with arbitrary angular shapes and arbitrary inner and outer profiles. DG11 combines it with the direct lower and qualitative near-one intervals: any strict failure in any dimension has a planar global maximizer with a definite annular discrepancy in one fixed intermediate correlation range. Excluding those separated profiles remains open. DG12 adds an exact all-reflection cut condition preserving every circular mass. It proves a monotone sorting step for at most two pair types, and falsifies the universal type-constant step with all three types by an explicit balanced construction; it does not close the global inequality. DG13 shows that any nonsimplex actual maximizer must exhibit all three reflected pair types for some reflection. Combined with annular localization and a proved strong compactness argument, every strict failure has a planar maximizing representative detected by a finite fixed family of reflections with uniformly positive masses of all three types. These necessary witnesses and their positive scalar polarization defect are not yet excluded. DG14 proves that even a single ordinary balanced global partition cannot always be replaced nondecreasingly by consecutive arcs at fixed circular masses, for every fixed positive correlation and even uniformly interior mass profiles. It controls radial self-interactions and all measurable rotations, strengthening the earlier bilinear-pair obstruction. A classification restricted to actual global maximizers is not falsified. The current direct lower interval is qualitatively stronger than the explicit11/25 cutoff: ST1-ST6, adopted in DG15, prove comparison for all0<rho<rho_s+epsilon, where11/25<rho_s<1/2 is the first separated scalar obstruction above the certified range and epsilon>0. Strict angular loss of every nonzero scalar null profile and annular coercivity cross that obstruction directly. That qualitative argument alone supplies no numerical endpoint or overlap with the near-one interval. RMA1-RMA4 now isolate a uniformly finite adverse scalar radial space at every compact positive correlation interval, including above1/2. Polynomial angular moment losses give a stronger global upper bound. Some finite angular order dominates the complete radial quadratic space on each compact interval; ordertwo explicitly dominates the old positive direction in span{f,g} at99/100. This is directional domination, not the all-feasible-amplitude nonlinear inequality. FA1-FA7 now realize the nonlinear amplitude program on[11/25,221/500]: feasibility bounds the adverse one-mode amplitude below27/1000 and an annular angular penalty absorbs its positive scalar contribution plus the trial residual. This proves the all-partition direct cutoff221/500; the remaining all-correlation nonlinear comparison is still open. GAC1-GAC9 now retain the same first moment slices across radii via an exact global rank-one optimization. A sharp three-type half-mass loss is positive even when every independently optimized pair deficit vanishes, and remains positive under sufficiently small integrated mass errors. GAC10-GAC13 give a global finite-angular-order envelope with an explicit all-amplitude error uniform over all profiles on each compact correlation range. These results strengthen the global comparison but do not establish the missing scalar-versus-angular sign. The projected FA18-FA21 extension now certifies the explicit cutoff 8859/20000, with equality rigidity on the added slab. The remaining all-correlation problem is open. The all-amplitude GH comparison now proves the explicit cutoff 29/50 with equality rigidity on the added interval. FA9–FA10 now certify 0<rho<=447/1000 using projected residuals and radius-weighted angular errors. FA11 supplies a uniform planar score margin and an unevaluated right neighborhood. FA12 retains the first angular deficit in the separate scalar comparison through 53/100 and proves a uniform score margin with a positive unevaluated right neighborhood. The adjoining scalar slab through 107/200 is directed-certified, with the FA12 relative margin continuing beyond this explicit endpoint. TME1-TME11 now give the sharp all-mass first/second energy tradeoff, global two-mode matrix-field certificates and an extra nonnegative shared polynomial loss. A complete cube certificate makes the angular losses outweigh the positive scalar contribution at3/5 for every centered unit label direction and all|epsilon|<=1/40 of the explicit bounded radial profile. TME6 proves that exact sharing of first moments alone cannot fix DG39 on its equal-pair99/100 witness. The full finite-space/all-amplitude domination remains open. FA13 extends the relative score margin through the independent sharp scalar cutoff 29/50 and yields a positive unevaluated right neighborhood. The sharp quartic finite-amplitude extension reaches 3/5, with equality rigidity on the new interval. SV1–SV5 use the same-label sharp Taylor slack to improve the exact centered linear scalar norm. Full directed covers give 0<rho<=623/1000 and the retained angular reserve continues the result to an unevaluated right neighborhood. The reserved SV6–SV9 bootstrap gives a complete extension through 0.630, and the score margin continues to a positive unevaluated right neighborhood. The reserved two-stage tilted second-moment test now certifies 0<rho<=641/1000, with an unevaluated strict continuation. BC1–BC9 address the separate restricted near-one junction problem. The excess-purity comparison extends the unrestricted cutoff to 513/800. SV10–SV11 now give a directed reserved extension through 129/200 and the same right-neighborhood conclusion. Adaptive reserved tilted-mean stages with exact complementary compression now cover 0<rho<=81/125 and an unevaluated right neighborhood. The restricted two-block tetrahedral comparison does not settle the unrestricted near-one problem. The full-radius trial comparison certifies the unrestricted interval through 2611/4000. The projected-moment proofs certify 0<rho<=329/500 and an unevaluated strict right neighborhood. The proposed signed-axis and graded central higher covers had an invalid clipping-origin bound and fail corrected replay. The independent signed projected-moment method certifies the unrestricted interval through 2661/4000 and an unevaluated right neighborhood, using a different feasibility inequality from the earlier invalidated graded cover. The adjoining signed projected-moment cover raises the current explicit unrestricted cutoff to 167/250 and retains a strict right neighborhood. The signed shifted-clipping bootstrap certifies the unrestricted interval through 671/1000. The signed central-reserve cover extends the current unrestricted pure-correlation comparison through 84/125 and gives an unevaluated positive right neighborhood. The central shifted-clipping bootstrap certifies the unrestricted interval through 339/500. The conditional central-shift bootstrap extends the explicit cutoff to 69/100. Near-equal circular profiles have incompatible preferred pair rotations in general. A quantitative circulation loss improves the independently optimized pair envelope, and comparison with the full radial gain remains open. The exact all-harmonic annular joint optimum is known for uniformly near-equal prescribed widths. A leading weighted phase projection gives strict quartic pair-envelope loss for every bounded globally balanced rank-two width direction. The finite-amplitude radial comparison remains open. The ordinary simplicial posterior lift strictly contracts the first-moment deficit and gives a conditional first-auxiliary-chaos comparison in a sharp moving metric. An unweighted full-noise monotonicity comparison for this lift would suffice for the three-cell theorem and remains open. The rotation-averaged range, balance and triangle relaxation has an exact circle certificate but is strictly larger than the true simplex value near one. The witness fails both positive semidefiniteness and four-point consistency. Finite label consistency has a convergent hierarchy, while exactness of a fixed stronger relaxation in the remaining range is open. The PSD mixed-radius identity proves the global simplex bound on the constant angular mean face, and vanishing same-radius overlap at 2π/3 is a sufficient condition for this face. Controlling the zeroth angular mode gain under stronger consistency remains open. The Mehler derivative excludes a positive independent-radius representation past π/2. Four-point constraints prune common-slope finite-shell tangents near one. Fixed finite label consistency levels do not characterize global consistency, even with PSD. The signed variable-slope finite-shell tangent class has a strict leading near-one comparison. A compact single facet admits a quantitative local PSD triangle comparison. Across three facets the PSD plus full level-four relaxation strictly beats the simplex near one. A level-five test excludes the unaveraged witness. Whether a higher fixed level gives the needed comparison remains open. Compatible local label laws force an ordinary balanced mixture within the constant-direction ribbon model. Label-indexed pair positivity recovers the signed compact-facet local comparison across all rays. Unanchored label-indexed pair positivity is equivalent to scalar PSD. Its bare relaxed objective strictly exceeds the simplex in the plane at every positive correlation. A bounded thin tubular support gives a strict comparison even at the junction. Compatible four-point or separate five-point laws control the full variable-direction compact noise-scale ribbon model via a positive Mehler triple lift. Every fixed coherent level still has an anchored nonrepresentation example. Finite Brownian posterior histories have a strict supermartingale gap, whereas a geometric accumulating history identifies the endpoint. Exact equality rigidity makes even one nondecreasing posterior lift at an actual maximizer sufficient. For every rho>(sqrt(7)-1)/3 a balanced polygonal partition has strict full-noise loss near the identity lift. The perimeter strictly decreases for fixed nonsimplicial input, giving near-one improvement at each fixed scale. Small-scale score regret contraction and simplex-unique-band comparison are dimension independent. At correlation 3/4, the joint radial comparison is certified for circular masses within 11/40 of 1/3 and in an ordinary radial L2 neighborhood of the constant profile. The first-tilt quartic envelope has an exact feasible obstruction, and the complete joint radial cover remains open. At 3/4, retaining radial degrees two and four and angular parity excludes E<=73/500 or M<=11/50, including for the independently centered-arc envelope. The signed finite-degree right-contact route has a directed local degree-two certificate at 3/4. Through 3/4, every right-contact maximizer in the plane has both radial mixing and impurity above 61/200. Transport stationarity and second variation give further finite Hermite constraints on actual maximizers. No distant signed comparison is yet certified. The mixed two-tilt reserve and directed comparison close the full initial interval through 3503/5000. The inverse-radius full-row certificate and weighted odd tilts cross 1/sqrt(2) on an adjoining direct comparison and extend the initial interval through 442/625. The same proof also gives the isolated anchor 177/250. A full positive aligned-arc violation is now directed at 97/100 and 49/50. The compatible comparison excludes both corresponding actual profile classes. Ordinary-balance modal caps extend the adjoining lower interval through 7087/10000. Exact directional triangle supports and two-positive-mode angular losses are proved, but the general angular reserve through the limiting amplitude bins is open. Every ordinary balanced Gaussian three-cell partition in d>=2 has simplex optimality and unique equality on [70999/100000,71/100]. The directed comparison combines exact triangle support, ordinary-balance amplitude caps and the unspent even phase variance. Exact sine moments and updated residual ellipsoid probes strengthen the radial comparison. The profile-dependent Hessian comparison near 39/50 has an explicit modal domain. The sharp antipodal centroid bound gives a quantified geometric exclusion for right contacts. Adjacent even Taylor terms rigorously compensate the seventh and ninth odd losses in the earlier weighted bootstrap. The flat exterior sharp row isolates one adverse mode in three higher-rate tests. The two-anchor curvature bound joins relative endpoint certificates with the stated width and reserve, including the final quarter-slab to 77/100 once its lower endpoint is certified. TR1 retains ordinary balance in a joint tilted mean and raw-moment bound. The complete 39/50 comparison retains projected moment support at all six activations. SC1–SC7 and the preceding reserves give an adjoining interval through 39/50. The join to 157/200 requires a revalidated left reserve and a nonpositive right endpoint. The projected clipping and higher-tilt mean banks now use finite square enclosures. Archived stages and priced covers using them require corrected replay.
+- **GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL** (mathematical; open): Prove global Gaussian simplex optimality and equality rigidity for balanced measurable three-cell partitions in every d>=2 and every 0<rho<1, then deduce the balanced low-influence voting consequence. The verified lower interval currently reaches 18/25. The archived higher-rate radial comparisons, including the join through 39/50, are under finite-arithmetic revalidation. NT13 proves a fully composed final interval of width 10^(-1736)/2. The former endpoint 7601/10000 depended on an invalid full positive Taylor extraction. The repaired priced gains use a directed fraction of that slack and keep the higher negative Taylor reserves separate. The signed Schur comparison excludes every balanced width profile in the enlarged modal ball near 39/50 and on a stated band. A compatible head cover excludes width-lattice proximity through 7/8 at hypothetical right contacts. LW3 gives an exact-kernel winner basin at aligned mismatch 10^-1157 throughout [9/10,19/20]. LW6 gives a direct energy comparison at aligned mismatch 10^-260 throughout [9/10,19/20] and 10^-135 on [9/10,91/100]. LW7 reduces the core radius and degree budget. LW9–LW11 give a ray-adapted exact-kernel compression, and NS1–NS13 give a joint priced test with a logarithmic price grid. TR7 bounds the actual transfer interaction using the sign sets. The strict comparison on the remaining core moment body is open. Weighted translated-clock localization gives 10^280 e^(99/200) mismatch for actual maximizers at e<=10^-1200. Local chart calibration and a shorter binary collar give the terminal application at e<=10^-3360. The directed tests at 0.9 and 0.95 rule out sharp rounding with raw or normalized score marginals from the smoothed perimeter budget alone. The adaptive spectator split gives uniform diagonal improvement and joint spatial and Hermite cuts for actual maximizers. Fixed panel layer probes are dominated by a common labelled noise Gram constraint; a matched test at .85 and .90 retained feasible points in every tested box. Candidate-dependent layer exchanges preserve assignment data outside the exchanged panels. A full middle cover and the sign of the joint distant core comparison remain open. The unrestricted optimal value equals the supremum over balanced conical partitions across finite dimensions. Every adjacent conical plateau has the simplex value. Plateaus in arbitrarily large dimensions would force the unrestricted simplex value. This remains open at general correlations. Axial conical optimizers are excluded and the radial spectator class has an exact asymptotic value loss. Neither result gives a plateau for unrestricted conical values. Near-maximizers are compact modulo embeddings in arbitrary ambient dimensions. Unrestricted conical optima have the same first-order loss as radial spectator optima. Any sequence approaching a nonsimplex planar maximizer pays its strictly positive radial dilation coefficient at order 1/n, without assumptions on angular slice masses. This yields the asymptotic rate for a suboptimal simplex. The dimension-independent global comparison remains open. Measurable local growth is uniform over all ambient dimensions on compact interior bands. Combined with first-order conical comparison it gives the exact scaled delay of a possible conical transition behind a planar one. A planar nonsimplex tie is still possible under these restrictions. The ordinary centroid condition together with every sharp two-time posterior perimeter inequality still permits an incompatible adaptive rule beating simplex agreement. A valid argument must retain the common endpoint restriction or use actual score geometry. The triangle-only agreement relaxation is false as a global proof route. The fractional obstruction is outside the class of ordinary partitions. Even imposing PSD and every four-point three-label convex-hull test leaves a strict relaxed objective gap above the simplex near one. The three-ribbon witness is fractional and fails finite label consistency at level five before rotation averaging. Bare unanchored label-pair positivity strictly overestimates the simplex at every positive correlation. This is a relaxation obstruction even in the plane, not a new ordinary correlation interval. The posterior lift can tie an actual maximizer at one nontrivial scale only when the input is a simplex. Establishing such a step at general correlations requires new global control on actual maximizers. Nontrivial balanced complementary patches of actual co-maximizers in distinct planes are strictly suboptimal. At a right contact, generic appropriately labeled simplex orientations give the same strictness for cuts in the common plane. These restrictions concern recombination and leave the existence of nonsimplex ties open. Stationary winner tails cannot have persistent fixed-period oscillations; their score derivatives are logarithmically integrable in fixed strips. A distant pocket requires exterior interaction near its contracted center. If no centered circle contains all three strict winners, a noncollinear triple forces an exact circular wall and a radial moat, and collinear cusps match the circle to low order. Reflected affine wedges are strictly optimized at the simplex, and a reflected maximizing graph with an affine asymptote of slope at most one is simplicial. Global maximizers have no bounded whole labels by translation degree. Connected strict winners therefore give one proper tripod. The unrestricted regularity and rigidity of its ends and the possibility of disconnected winners remain open. The full discrete outward limit of every balanced three-cell maximizing partition is now ordinary and its scaled essential-interface distances converge to a closed null set. In the connected proper-tripod branch local C1 sheet convergence to a regular limit rules out coalescing layers. Arbitrary limiting-interface regularity, possible winding or curvature, and disconnected maximizing partitions remain unresolved. The constrained adaptive calibration holds near the simplex orbit. A fixed maximizing shape has an exact quadratic adaptive correlation response and, if nonsimplex, has isolated normal saturation and a balanced radial shape probe. These constraints leave strict adaptive comparison between different tied shapes unresolved. At correlation 3/4, the joint radial comparison is certified for circular masses within 11/40 of 1/3 and in an ordinary radial L2 neighborhood of the constant profile. The first-tilt quartic envelope has an exact feasible obstruction, and the complete joint radial cover remains open. At 3/4, retaining radial degrees two and four and angular parity excludes E<=73/500 or M<=11/50, including for the independently centered-arc envelope. The signed finite-degree right-contact route has a directed local degree-two certificate at 3/4. Through 3/4, every right-contact maximizer in the plane has both radial mixing and impurity above 61/200. Transport stationarity and second variation give further finite Hermite constraints on actual maximizers. No distant signed comparison is yet certified. Rescaled Gaussian windows give a strict shape gain and an exact correlation and price budget, while scalar simultaneous balance near unit variance fails for nonsimplex maximizers. A rightmost nonsimplex equality contact gives conditional strict upper anchors. Coarse near-one localization has an effective finite test, while the noise-scale chart needs additional rigidity. Shared-spectrum cone inequalities exclude specified boxes uniformly on [37/50,19/25] and [79/100,91/100]. Complete interval covers remain open. Microscopic and mesoscopic model tests now give a terminating multiscale route to a computable near-one threshold. Complete middle-band coverage remains open. A directed subdivision now covers the original moment root throughout [749/1000,751/1000] with 19227 unresolved leaves. Quantitative recoloring and explicit near-one comparison constants are available under the stated local and chart hypotheses. Neighboring-fiber propagation gives polynomial pinned tripod coercivity. A complete explicit relative comparison budget is available conditional on quantitative chart and confinement inputs. A signed conic overlay removes three original-root leaves on [749999/10^6,750001/10^6]. A volume-neutral microscopic model comparison gives a linear fit bound conditional on compatible local masses and annular fit. Wider inner tubes give an explicit positive relative chart comparison at cutoff radius nine under stated geometric assumptions. Distributed microscopic volume repair keeps the central pose and has quadratic length cost. Pose-relative local coercivity removes the exterior radius from the central Euclidean fit constant. Directed actual-head tests and prior overlays leave 2248 representative boxes on [.749,.751]. Averaged annular gluing, broad binary score-level repairs and a local variance estimate on actual binary graphs  sharpen the conditional localization route. A complete principal-parent proof leaves 2247 representatives on [.749,.751]. Corrected rotational flux and local affine slope estimates give conditional near-one annular synchronization.  Directed shared-head batches and a broad higher-rate original-root replay reduce three nonempty band frontiers. Weighted binary sliding supplies actual microscopic graph collars in two-label windows and weighted slope energy calibrates the long-arm force magnitude.  Compact directed head certificates and wider shared-head cones reduce three nonempty band frontiers. Explicit mesoscopic area-fit radii are available before the collar and confinement steps. Directed centroid-coupled LP and spatial conic overlays reduce the intermediate band frontiers without closing a band. There is now an explicit coarse Gaussian localization rate for actual maximizers and an unconditional numerical exterior bound. Complete middle-band exclusion remains open. NT1 now gives a numerical near-one endpoint with exact equality classification in all dimensions d>=2. This leaves an intermediate range for the two-ended architecture. A Schur-complement inequality strengthens necessary matrix constraints on actual contacts, and a full-root lower-gap cover leaves 1343 open representatives. The three perimeter lengths and the rotational mode supply further necessary matrix constraints at an actual right contact. The whole-band Schur witnesses leave 1278 representatives on [1731/2500,749/1000], and the exact joint overlays leave 1071 on the prefix through 73/100. The first gap through 7/10 now closes by the direct two-tilt comparison, which reaches 3503/5000. The whole near-one argument retains its separate scope. The inverse-radius full-row certificate and weighted odd tilts cross 1/sqrt(2) on an adjoining direct comparison and extend the initial interval through 442/625. The same proof also gives the isolated anchor 177/250. The compatible polar hierarchy has a uniform error, and its first two harmonics exclude two explicit profiles that beat the simplex in the aligned relaxation. The exact binary core bound reduces chart losses conditionally. Ordinary-balance modal caps extend the adjoining lower interval through 7087/10000. Optimized angular extraction gives stronger scoped high-correlation profile exclusions. Pressure-based anchoring strengthens the conditional fitted-chart comparison. Exact sine moments and updated residual ellipsoid probes strengthen the radial comparison. The profile-dependent Hessian comparison near 39/50 has an explicit modal domain. The sharp antipodal centroid bound gives a quantified geometric exclusion for right contacts. Adjacent even Taylor terms rigorously compensate the seventh and ninth odd losses in the earlier weighted bootstrap. The flat exterior sharp row isolates one adverse mode in three higher-rate tests. DT1–DT3 enlarge the measurable energy basin to mismatch 10^-53 on [9/10,91/100] and 10^-108 on [9/10,19/20], and shorten the finite price ranges. TR1 improves radial support costs. AT1–AT6 give the near-one inverse-gap order for pairwise Hessian correction, and BW1–BW6 give price-free spatial cuts for balanced winners. CP1–CP6 strengthen the joint conditional penalty and reduce the high-rate compact head. RN1–RN3 enlarge the excluded nonsimplex coarse-grid neighborhoods to 10^-4 near 0.90 and 2*10^-5 near 0.95. CT1–CT11 exclude nonsimplex finite concentric layer maximizers and circular ties under the stated exterior hypotheses. PC1–PC2 retain the two-center covariance missing from a separate matched-posterior estimate. The reflected curvature comparisons remain conditional on valid relative endpoint reserves.
 - **GAP-PIS-EUCLIDEAN-THREE-LABEL-JUNCTION-RIGIDITY** (mathematical; proved / discharged): Every planar compact-perturbation minimizer of the unit Euclidean Gaussian convolution cut with three nonempty phases is a regular tripod up to an isometry, labels and null sets. The affine asymptotes and exponential tails reduce it to strict finite-area comparison.
 - **GAP-PIS-POSITIVE-RADIAL-SCALAR-ALL-CORRELATION** (mathematical; falsified): The assertion that <f,Kplus_rho f> <=2 integral Jplus_rho*f^2 dnu for every 0<rho<1 and every bounded mean-zero f in L2(exp(-t)dt) is false. The explicit f=exp(-t)+2exp(-16t)-21/34 at rho=1/2 has quotient>2.07. Additive centering cannot change its quadratic form. This falsifies an optional sufficient method beyond its source range, not any Gaussian partition inequality or Heilman Theorem A.1.
 - **GAP-PIS-EXPLICIT-GAMMA-CRITERION-ALL-CORRELATION** (mathematical; falsified): The assertion that the right side of DG29, with the explicit Gamma of DG26, is nonpositive for every balanced circular mass profile and every 0<rho<1 is false. At rho=3/5, profiles p(sqrt(2t))=1/3+epsilon*(1,-1,0)*(exp(-t)+2exp(-16t)-21/34) are feasible and balanced for small epsilon, and the right side divided by 2epsilon^2 tends to a number in [0.0038888594281296417,0.0043384122595988344]. This does not refute the valid upper bound DG29 or simplex optimality.

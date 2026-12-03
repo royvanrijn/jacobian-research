@@ -1,5 +1,8 @@
 # Relative radial deficit at the two continuation anchors
 
+**Replay status.** The radial endpoint reserves and interval claims using the projected clipping or higher-tilt mean bank are pending corrected replay. [Finite arithmetic audit](THREE_CELL_RADIAL_INTERVAL_ARITHMETIC_AUDIT.md)
+
+
 The directed comparison proves a relative aligned-arc deficit with coefficient \(1/500\) on the closed slab \([77/100,3081/4000]\) and at the singleton \(31/40\). These estimates are strong enough for the two-anchor interpolation across the intervening correlation interval.
 
 For a fixed balanced radial width profile \(p\), write \(z=p-p_*\) and let \(X_\rho\) be its aligned-arc gain over the constant simplex widths. Set \(d=1-\rho^2\), and let \(H_0\) use the initial lower row of the applicable rate or slab comparison. At any modal stage \(s\), the same profile satisfies
