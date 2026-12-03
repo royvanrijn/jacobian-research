@@ -593,4 +593,201 @@ Thus the condition \(d\le10^{-8}\) in the existing chart theorem is ample for th
  +R^{-2}\Big(\int_R^\infty(1+r)^2d\gamma_1(r)\Big)E_O\bigr].
                                                                \tag{R20}
 \]
-Equations (R18) and (R20) replace the core Taylor bound and the bump-based price bound in the relative comparison. The junction mean estimate still has to turn \(G+Z\) into a bound by the sector and exterior energies, with coefficients that allow absorption. Establishing the fitted graph and exterior confinement inputs at a useful noise length remains a separate geometric requirement.
+The next estimate combines (R18) and (R20) with the triple-tie
+mean bound for the relative comparison.
+
+## Pressure-based anchoring of the junction
+
+Assume the balanced stationary fitted chart and its clipping in (R7), with
+\(R\ge9\), \(eR\le1/100\), \(e\le1/100\), and
+\(\gamma_2(A\ne T)\le10^{-8}\) in the chosen gauge. Denote the clipped
+core by \(U\). Write \(L=\max_k\operatorname{Lip}(h_{C,k})\) and
+\(\delta=\max(L,|p|)\). Assume the chart heights are at most \(1/10\),
+including the annular graph heights, with \(\delta\le1/100\) and
+\(|p|(3R)\le1\). Use
+\[
+ G=e(|p|^2+\|h_C\|_\nu^2),\quad
+ Z=e^{-1}\sum_k\int_0^\infty e^{-r^2/(16e^2)}h_{C,k}(r)^2\,dr,\quad
+ \tau_R=R^{-2}\int_R^\infty(1+r)^2\,d\gamma_1(r).
+\]
+Here \(\nu(dr)=\phi(0)\,d\gamma_1(r)\) on the positive half-line and
+\(Z_0\) denotes the contribution from \([0,1]\).
+
+In this range (R18) holds with this \(Z\) and the constant-tail
+radius \(3R\). In its spectator estimate the tangential innovation
+threshold is at least \((.99r/e-.01)_+\). Gaussian Cauchy–Schwarz
+for each derivative of order at most three gives a factor bounded by
+a constant times \(\exp(-r^2/(10e^2))\). In the cross-strip estimate
+the squared distance in noise units is at least
+\((1-\sqrt2/10)^2(r^2+s^2)/e^2\). The derivatives of the midpoint
+and displacement factors leave the same \(1/10\) coefficient in each
+radial square after polynomial factors are absorbed. These exponents
+suffice for all the weighted strip integrals with \(Z\), including
+terms linear in \(|h_C|\) by Cauchy–Schwarz.
+
+In this normalization an explicit form of (R20) is
+\[
+ e^2|\beta|^2\le10^6\left[e(e^2+L^2)G+\tau_R E_O\right].
+                                                               \tag{R21}
+\]
+To see this, first bound the translation derivative of \(U\) in
+the exact ray splitting. Shifted positive-ray \(L^2(\gamma_1)\)
+norms of \(h_C\) are at most twice their unshifted values.
+On \([0,3R]\) the Gaussian density ratio is at most \(\exp(1)\).
+Past \(3R\) the height is constant, and the shifted tail ratio is
+less than four by integrating
+\(\phi(x)/\overline\Phi(x)\le x+1\) for \(x\ge1\).
+In a binary term, \(|G_\rho''(b)|\le e\) for \(|b|\le1/5\)
+follows by differentiating
+\(G_\rho'(b)=2\phi(b)[1-2\Phi((1-\rho)b/\sigma)]\).
+The diagonal term costs at most \(3e\|h_C^0\|_{\gamma_1}\)
+per ray. In the rectangle term the joint normal density is at
+most \(1/(5e)\). Its translation derivative in conjunction with
+tangential translation inserts a multiplier bounded by
+\(2|m'|+1\), where \(m'\) is the centered tangential midpoint.
+Use one height increment bounded by \(L|s-t|\), the other by
+\(|h_C^0(s)|+|h_C^0(t)|\), and midpoint–difference independence.
+The square mean of \((2|m'|+1)|s-t|\) is at most \(9e^2\).
+The combined diagonal and rectangle estimates give
+\(4(e+L)\|h_C^0\|_{\gamma_1}\) per ray.
+
+For the spectator term, put \(E_r=\exp(-r^2/(10e^2))\).
+The first derivative conditional formula gives
+\[
+ |D_p(r,t)|\le 2e^{-1}(|t|+e^2|p|)E_r,\qquad
+ |\partial_p D_p(r,t)|\le 2e E_r.
+\]
+The translated marginal derivative inserts a multiplier of magnitude
+at most \(r+1/5\). On the strip, \(|t|\le Lr\) and
+\((r+1/5)(Lr/e+e|p|)E_r\le2L+e\), by maximizing the
+linear and quadratic polynomials against \(E_r\).
+Integrating the two derivative contributions, including the factor
+two in the ray splitting, costs at most
+\(40(e+L)\|h_C^0\|_{\gamma_1}\) per ray.
+For a cross term the conditional kernel is bounded by
+\((5e^2)^{-1}\exp(-(r^2+s^2)/(4e^2))\).
+Indeed the unperturbed conditional displacement has length at
+least \(\sqrt{s^2+\rho^2r^2}\), the two graph increments cost
+at most \(\sqrt2/10\) times this length, and the common shift
+costs at most \((1-\rho)|p|\).
+The midpoint derivative inserts at most \(4(r+s+|p|)\).
+Retain half the separation exponent and use
+\[
+ \sup_{r,s\ge0}(r+s)e^{-(r^2+s^2)/(8e^2)}\le2e,\qquad
+ \int_0^\infty Ls e^{-s^2/(8e^2)}\,ds=4e^2L.
+\]
+For each first ray there are two ordered cross terms. Summed
+over the first rays their cost is at most
+\(8L\sum_k\|h_{C,k}^0\|_{\gamma_1}\).
+
+For the translated reference \(T_p\), differing reference labels
+restrict the midpoint for a fixed displacement \(ez\) to three
+strips, each of width at most \(e|z|\). The directional second
+derivative of the translated midpoint density is bounded by
+\(2(1+|w+p|^2)\phi_{a,2}(w+p)\). Its integral on a full line
+parallel to a strip is at most three. The first derivative
+vanishes at \(p=0\) by rotation, so the reference translation
+derivative has norm at most \(13e|p|\).
+Combining the chart estimates gives an upper bound
+\(20e|p|+64(e+L)\sum_k\|h_{C,k}^0\|_{\gamma_1}\).
+Its square is bounded by \(80000(e^2+L^2)G/e\), using
+\(\sum_k\|h_{C,k}^0\|_{\gamma_1}\le3\|h_C\|_\nu\).
+
+For the exterior part, the conditional first moment of the
+midpoint and the two endpoint orders in (R19) bound the
+translation derivative difference by
+\(3\int_{\{A\ne U\}}(1+|x|)\,d\gamma_2(x)\).
+The normal mismatch mass between \(A\) and \(U\) is at most
+\(2m(r)\) on a tube fiber, with \(m(r)\) the normal Gaussian
+mass of \(O\ne T\) there. Also \(|x|\le2r\) on these fibers.
+The reflection argument in the proof of (P14) gives the margin
+\(\min(|t|/\sigma,1)/100\) in the tube. For an explicit constant,
+restrict the innovation to the ball of radius \(1/3\) about the
+unit sector bisector. Its Gaussian mass is at least
+\(\exp(-8/9)/18\) and its inward normal component to either
+sector line is larger than \(1/2\). Its contribution is at least
+\((1-e^{-.99})\exp(-8/9)/18>1/100\) times the indicated
+truncated distance. The distance to the alternative pair line,
+when the competing label is the spectator, is no smaller than
+\(|t|\) in these tubes. The normal Gaussian mass at depth less
+than \(m(r)/(4\phi(0))\) is at most \(m(r)/2\).
+Thus \(L_O\ge\sum_k\int m(r)^2\,d\gamma_1(r)/320\).
+Cauchy–Schwarz now bounds the squared exterior derivative error
+by \(138240\int_R^\infty(1+r)^2\,d\gamma_1(r)\,L_O\).
+The translation mass derivative has smallest singular value above
+\(2/5\) by (R19) and the coarse distance assumption.
+Squaring the sum of the core and exterior derivatives, and using
+\(e^2R^2L_O\le E_O\), proves (R21).
+
+The triple-tie argument and the narrow-weight chain preceding
+(R17), before the old pressure estimate, give
+\[
+ \begin{split}
+ G+Z_0&\le7\cdot10^5 E_C+12|a_h|^2,\\
+ |a_h|^2&\le100e^2|\beta|^2+100e^3 G
+   +3200(\delta^4+e^2\delta^2)Z_0
+   +600e^{-2}\exp(-2/(3e^2))d^2,
+ \end{split}
+\]
+where \(d=\gamma_2(A\ne T_p)\). The chain only needs cells
+of length at least \(.99e\) and the stated two-point kernel and
+Gaussian density bounds on \([0,1]\), which hold for \(e\le1/100\).
+In the triple-tie estimate the normalized mean has mass
+normalizer at least \(.49\), and the ratio of the two conditional
+Gaussian densities on the local strip differs from one by at most
+\(4(|p|r+\delta^2(r/e)^2+e^2|p|^2)\).
+For \(|x-p|\ge1\), the conditional density at \(p\) relative to
+the Gaussian marginal is bounded by
+\(2e^{-2}\exp(-1/(3e^2))\). The two estimates therefore apply
+in the present range.
+
+The mismatch in this score tail satisfies
+\[
+ d^2\le 3G/e+7680E_O/(eR)^2 .
+\]
+For \(U\) against \(T_p\), integrate the signed-strip lengths
+against \(\phi(0)\phi(r+p\cdot\tau_k)\). Cauchy–Schwarz with
+\(\int_{\mathbb R}\phi(r+b)^2/\phi(r)\,dr=\exp(b^2)\) bounds
+the squared mismatch by \(3\phi(0)\exp(|p|^2)\|h_C\|_\nu^2\).
+For \(A\) against \(U\) the mismatch is at most twice that of
+\(O\) against \(T\). The union of the three supporting-line
+strips of depth at most \(u\) has mass at most \(6\phi(0)u\).
+Choosing \(u=\gamma_2(O\ne T)/(12\phi(0))\) in the same margin
+bound yields \(\gamma_2(O\ne T)^2\le960L_O\). Squaring the
+triangle inequality gives the displayed bound.
+
+Define
+\[
+\begin{split}
+ A_0={}&\max\left\{1200[10^6e(e^2+L^2)+e^3]
+    +21600 e^{-3}\exp(-2/(3e^2)),\
+        38400(\delta^4+e^2\delta^2)\right\},\\
+ B_0={}&1200\cdot10^6\tau_R
+       +55296000 e^{-4} R^{-2}\exp(-2/(3e^2)),\\
+ C_0={}&7e^{-2}\exp(-1/(32e^2)).
+\end{split}
+\]
+If \(A_0<1\), insertion and the Gaussian weight comparison on
+\([1,\infty)\) give
+\[
+              G+Z\le
+      \frac{1+C_0}{1-A_0}(7\cdot10^5 E_C+B_0 E_O).
+                                                               \tag{R22}
+\]
+In particular, \(e\le1/2000\) and \(\delta\le10^{-4}\), under the
+other hypotheses above, yield
+\[
+                  G+Z\le 8.4\cdot10^5 E_C+3\cdot10^{-10}E_O .
+\]
+For these estimates, \(A_0<.157\) and
+\(\tau_R\le \tau_9<1.5\cdot10^{-19}\), by the Gaussian tail
+bound \(\overline\Phi(R)\le\phi(R)/R\). The remaining exponential
+terms are bounded using \(\exp(-x)\le 720/x^6\).
+
+Using the row conversion (R4), the nonlinear core cost in (R18)
+is at most \(C[5\epsilon E_C+(6\epsilon+\max(|p|,L))(G+Z)]\).
+Equation (R22) inserts this cost directly in the core and exterior
+reserves. The pressure term in the denominator is now of order
+\(e^3+eL^2\). The bound at \(e=1/2000\) concerns this anchoring
+step. The enlarged noise range still requires quantitative final
+comparison bounds and uniform entry into the fitted chart.

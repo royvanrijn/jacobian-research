@@ -315,6 +315,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Explicit relative comparison is positive with fitted near-one chart inputs | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_RELATIVE_ERROR_BUDGET.md) |
 | Wide inner tubes give a positive fitted near-one comparison at cutoff radius nine | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_WIDE_CHART.md) |
 | Exact binary energies control the fitted tripod core and stationary prices | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_WIDE_CHART.md) |
+| Stationary pressures can be absorbed into the junction anchoring inequality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_WIDE_CHART.md) |
 | A terminating multiscale construction gives an effective near-one three-cell threshold in principle | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_MULTISCALE_RIGIDITY.md) |
 | A numerical near-one interval has exact balanced three-cell simplex optimality and uniqueness | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_NUMERIC_THRESHOLD.md) |
 | Balanced low-influence three-candidate plurality is stablest near correlation one | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_EXACT.md) |
@@ -466,6 +467,9 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Sharp first/second angular moment energy at every mass | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_TWO_MODE_ENERGY.md) |
 | Global two-mode matrix certificates and an additional polar loss | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_TWO_MODE_ENERGY.md) |
 | Two positive aligned-arc profiles are excluded by compatible harmonic comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) |
+| Optimized angular extraction gives a wider radial weight and a two-positive-mode comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) |
+| Optimized angular comparison excludes the retained profiles at 0.97, 0.98 and 0.99 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) |
+| The wider optimized angular tilt gives a terminal full-row comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md) |
 | Certified two-mode mass cube and finite-amplitude domination at3/5 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_TWO_MODE_ENERGY.md) |
 | Fully shared first moments do not repair the DG39 witness at99/100 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_TWO_MODE_ENERGY.md) |
 | The sharp positive scalar coefficient of the three-cell aligned-arc envelope | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_POSITIVE_ARC_ENVELOPE.md) |
@@ -1191,6 +1195,10 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Capped odd-tilt moments extend unrestricted three-cell optimality through 1763/2500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGHER_ORDER_CONDITIONAL_SHIFT.md) |
 | The full radial row and balance prices remove the 1/sqrt(2) integrability restriction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md) |
 | The full-row comparison crosses 1/sqrt(2) and certifies three-cell optimality through 442/625 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md) |
+| Directional triangle support sharpens the higher tilted moments | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md) |
+| Ordinary-balance modal bounds extend unrestricted three-cell optimality through 7087/10000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md) |
+| A two-mode centered radial projection is subcritical at three quarters | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md) |
+| Joint balance and triangle support improve the full-row comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 

@@ -893,3 +893,311 @@ correlation unresolved.
 [Directed checker](check_three_cell_compatible_polar.py)
 · [Exact annular inputs](three_cell_compatible_polar_inputs.json)
 · [Directed receipt](three_cell_compatible_polar_verification.json)
+
+## GAC8. Optimized monotone angular remainder
+
+Use unnormalized angular kernels. Let \(\Delta_m\) be the aligned-arc
+pairing minus the actual pairing for \(\cos(m\theta)\). On the mass
+domain of (GAC20), its proof gives \(\Delta_2\ge-K\Delta_1\) for the
+displayed maximum \(K=K(p,q)\). The full angular rearrangement loss
+for \(e^{a\cos\theta}\), \(a>0\), is at least
+\[
+ a\exp[-a\min(K,4)/4]\ \Gamma_{\rm sharp}(p,q).
+ \tag{GAC21}
+\]
+Outside that mass domain use \(K=4\), which is the ordinary
+first-mode comparison.
+
+Subtract \(P(z)=\lambda z+\mu(2z^2-1)\) with \(\lambda,\mu\ge0\).
+If \(\lambda+4\mu z\le ae^{az}\) on \([-1,1]\), the remainder
+is nondecreasing. Adding a constant makes it nonnegative and
+changes neither deficit. Circular rearrangement bounds the
+remainder by its aligned-arc pairing. For \(K\le4\), evaluate the
+derivative constraint at \(z=-K/4\) to bound \(\lambda-K\mu\)
+from above. The supporting tangent there attains the bound with
+\[
+ \mu=\tfrac14 a^2e^{-aK/4},\qquad
+ \lambda=ae^{-aK/4}(1+aK/4).
+\]
+For \(K>4\), evaluating at \(-1\) bounds
+\(\lambda-K\mu\le\lambda-4\mu\le ae^{-a}\), attained at \(\mu=0\).
+The estimate is optimal for the stated monotone quadratic extraction
+using the scalar tradeoff. For \(K\le4\) it replaces the previous
+combined coefficient \(ae^{-a}[1+a(1-K/4)]\). The exponential
+inequality \(e^x\ge1+x\) compares these coefficients directly.
+One may take the maximum with the measure-dependent secant loss
+(DG38) for each pair.
+[Measure-dependent first-mode comparison](THREE_CELL_DIRECT_GLOBAL_INEQUALITY.md#an-explicit-correction-for-angular-moment-closure)
+
+
+The tradeoff also applies when some masses exceed \(1/2\), provided
+each matched pair of cosines has the same sign and no cosine is zero.
+In that case use their absolute values in \(K\). In general, if
+none is zero, the same argument gives
+\[
+ \Delta_2\ \ge\ -K\Delta_1
+    -2\sum_i a_i b_i\,(-\cos(\pi p_i)\cos(\pi q_i))_+ .
+\]
+Weighted AM--GM compares the actual pairing with the product of
+the absolute arc caps. The last term accounts for the difference
+between that product and the signed aligned arc product. This
+provides a separate admissible estimate for pairs outside the
+interior mass cube, after charging the extra term times \(\mu\).
+
+### A wider radial weight and the two retained shell profiles
+
+On any block of radii where \(K(p,q)\le K_0\le4\), put
+\(d=1-\rho^2\), \(\kappa=\rho^2/d\), \(a=2\rho\sqrt{ts}/d\), and
+\(\zeta=1+K_0\rho/4\). The coefficient of \(\Gamma_{\rm sharp}\) in
+the polar integral has the lower bound
+\[
+ \frac1d e^{-\kappa(t+s)}a e^{-K_0a/4}
+ =
+ \frac{2\rho}{d^2}\sqrt{ts}\,
+ e^{-(\kappa+K_0\rho/(4d))(t+s)}
+ e^{(K_0\rho/(4d))(\sqrt t-\sqrt s)^2}.
+ \tag{GAC22}
+\]
+Dropping the last factor gives a product of two normalized
+\(\operatorname{Gamma}(3/2,d/\zeta)\) measures in the two radii with
+coefficient \(\pi\rho d/(2\zeta^3)\), restricted to the same block.
+This scale is at least \(1-\rho\). The corresponding unnormalized
+separable kernel with \(K_0=4\) is a pointwise minorant on the
+whole radial domain. One may allocate it to the shared-radius
+deficit (GAC19) and apply (GAC21) to the remaining coefficient of
+\(\Delta_1\). This subtracts the old rank-one kernel before using
+the pair penalty.
+
+On the centered mass cube of coordinate half-width \(\epsilon<1/6\)
+set \(c_-=\cos(\pi(1/3+\epsilon))\) and
+\(c_+=\cos(\pi(1/3-\epsilon))\). Then
+\(K\le c_+(1-c_-^2)/c_-\).
+Directed upper bounds at half-widths \(1/50,1/30,1/20\)
+are respectively \(0.998540,1.206052,1.530546\). The certified
+first-mode coercivity in (TME8) is \(1/10\) on the largest cube
+when \(F_1\) is used. It is also valid for \(\Gamma_{\rm sharp}\) there:
+positivity of the coefficients of both first-mode calibrating
+matrices is part of the proof of (TME9).
+[Certified first- and second-mode coercivities](THREE_CELL_SHARP_TWO_MODE_ENERGY.md#tme4-a-certified-cube-retaining-both-penalties)
+
+A wider cube can use (DG27) directly. Write \(a_-,a_+\) for
+the minimum and maximum first-mode caps on the cube, \(R=a_+/a_-\),
+and \(B=Rc_+/c_-\). The Gram of the three closing arc vectors has
+determinant on the centered plane equal to \(3\pi^2\prod_i a_i^2\).
+Indeed each principal two-by-two minor is
+\(a_i^2a_j^2\sin^2(\pi p_k)=\pi^2\prod_i a_i^2\).
+Its trace is at most \(3a_+^2\), so its smallest centered eigenvalue
+is at least \(\pi^2a_-^6/a_+^2\).
+
+Let \(r_i=b_i/a_i\) be the cap ratios, \(P\) the centered projection,
+and write \(q_i-p_i=w_i(r_i-1)\) with
+\(w_i\in[a_-/c_+,a_+/c_-]\) by the mean value theorem.
+Balance of the three coordinates gives
+\[
+ |p-q|^2
+ \le (a_+/c_-)^2 |Pr|^2
+       \left(1+3\,\frac{|Pw|^2}{(\sum_i w_i)^2}\right)
+ \le (a_+/c_-)^2 |Pr|^2\bigl(1+(B-1)^2/4\bigr).
+\]
+The first inequality separates the constant and centered parts of
+\(r-\mathbf1\) and uses \(w\cdot(r-\mathbf1)=0\).
+The second uses the variance bound by one quarter of squared range.
+The denominator in (DG27) is at most
+\(2[3R+R(R-1/R)^2]\). These bounds give a positive coefficient
+of \(|p-q|^2\) for the radial reserve. In particular both this
+coercivity and \(K_0<4\) are certified on the wider cube of
+half-width \(1/10\). The receipt reports the constants at
+each of the retained half-widths.
+
+
+For the two exact profiles of GAC7, use the actual pairwise \(K\)
+for each pair of distinct annuli. Keep the final factor in (GAC22)
+using a lower bound on the separation of the two \(\sqrt t\)-intervals.
+The directed comparison gives the following upper bounds on
+\(S_\rho(A)-S_\rho(T)\) for every ordinary partition with the
+respective profile.
+
+| Correlation | Earlier two-mode bound | Optimized pair bound | Optimized with shared reserve |
+| --- | ---: | ---: | ---: |
+| \(0.97\) | \(-4.9351\,10^{-8}\) | \(-1.0828\,10^{-7}\) | \(-8.8995\,10^{-8}\) |
+| \(0.98\) | \(-1.6519\,10^{-8}\) | \(-1.3430\,10^{-7}\) | \(-9.7017\,10^{-8}\) |
+
+### Retaining two positive mode deficits near equal widths
+
+One can also extract a weighted sum of the two matrix penalties from
+(TME8). For a pair of interior mass vectors whose two Grams are
+positive definite, let \(X_m,X_m^{-1}\) and \(\lambda_i\) be as in
+(TME9). Suppose all these \(\lambda_i\) are positive. Choose \(b\ge0\)
+at least the maximum, over the three labels, of
+\[
+ \frac{\sin^2(\pi p_i)\lambda_i(X_2)}{\lambda_i(X_1)},\qquad
+ \frac{\sin^2(\pi q_i)\lambda_i(X_2^{-1})}{\lambda_i(X_1^{-1})}.
+\]
+The proof of (TME9) gives
+\(\lambda\Delta_1+\mu\Delta_2\ge\lambda\Gamma_1+\mu\Gamma_2\)
+for \(\lambda\ge b\mu\ge0\).
+In particular \(b=4\) works on the certified cube. The pair-dependent
+maximum tends to \(3/4\) when both widths tend to \(p_*\).
+
+For bounds \(\Gamma_j\ge\gamma_j|p-q|^2\), \(\gamma_1>0\) and
+\(0\le v=\gamma_2/(4\gamma_1)\le1\), one can maximize
+\(\lambda\gamma_1+\mu\gamma_2\) under this extra ratio constraint.
+If \(a(v+b/4)\le1\), use the tangent at \(v\). Its value on the
+objective is \(\gamma_1ae^{av}\), the upper bound obtained by
+evaluating the derivative at \(v\). If \(a(v+b/4)>1\) and
+\(z_b=1/a-b/4>-1\), use the tangent at \(z_b\), which has
+\(\lambda=b\mu\). For any feasible coefficients,
+\[
+ \lambda+4v\mu
+ \le\frac{b+4v}{b+4z_b}(\lambda+4z_b\mu)
+ \le\frac{b+4v}{b+4z_b}ae^{az_b}.
+\]
+The difference in the first inequality reduces to a nonnegative
+multiple of \(\lambda-b\mu\). The tangent attains both bounds.
+In the second branch the resulting coefficient is
+\(\gamma_1(v+b/4)a^2 e^{1-ab/4}\).
+The branch hypotheses hold for all \(a>0\) when \(b\le4\).
+
+For the bounded equal-pair profiles of (TME6), on taking the small
+amplitude limit we may use the tangent at \(1/a-b/4\) for every
+\(a>0\). Supporting tangents to the exponential remain minorants
+even when the point of tangency lies outside \([-1,1]\). The ratio
+constraint still holds with equality. By the first and folded
+second Gram formulas, both \(\Gamma_j/|p-q|^2\) tend uniformly
+to \(1/8\) on the shrinking mass cubes, with the quotient taken
+only for \(p\ne q\). For the first mode this follows from the
+exact identity
+\((\sum_i w_i)^2-F_1^2=2\sum_{i<j} w_iw_j
+(1-\cos(\pi(p_k-q_k)))\) in (TME10), divided by
+\(\sum_i w_i+F_1\). The second-mode fold multiplies the squared
+width difference by four and the Gram scale by \(1/4\).
+The limiting loss per squared width difference is therefore
+\[
+ \frac{7}{128}a^2 e^{1-3a/16}.
+ \tag{GAC23}
+\]
+Dominated convergence applies at fixed \(\rho<1\):
+the polar kernel times any fixed polynomial in \(a\) is integrable,
+and the amplitude-normalized squared width differences are bounded.
+
+This loss rules out the six-exponential profile of (DG40) and
+(TME6) at \(0.99\), for all sufficiently small nonzero amplitudes.
+In the normalization of (DG40), the aligned-arc quadratic
+coefficient is less than \(6.66257\,10^{-5}\), the old secant
+comparison is positive, and (GAC23) subtracts more than
+\(9.77239\,10^{-5}\). The new coefficient is less than
+\(-3.10982\,10^{-5}\). The same comparison holds for the
+balanced label direction of (DG40) and for the unit equal-pair
+direction of (TME6), after normalizing by their squared lengths.
+The checker integrates the added loss by differentiating the closed
+quadrant expression in (DG40) twice in its angular exponent.
+All scope here concerns specified profiles.
+[Exact arcs and the six-exponential control](THREE_CELL_DIRECT_GLOBAL_INEQUALITY.md#an-explicit-correction-for-angular-moment-closure)
+
+~~~sh
+.venv/bin/python research/plurality-stability/check_three_cell_optimized_angular.py --verify
+~~~
+
+[Optimized-loss checker](check_three_cell_optimized_angular.py)
+· [Directed receipt](three_cell_optimized_angular_verification.json)
+
+### A third-mode extraction on a small mass cube
+
+For two slices with mass vectors near \(p_*\), a third mode can
+strictly improve the scalar two-mode extraction. First obtain a
+one-set moment bound. For one cell of mass \(x\),
+write \(c=\cos(\pi x)\), \(A=\sin(\pi x)/\pi\),
+\(B=\sin(3\pi x)/(3\pi)\), and let \(u_m\) be its Fourier moments.
+Rotate the first moment to be real and nonnegative. The centered arc
+with matching mass has first moment \(A\), third moment \(B\), and
+comparison cost \(h=A-|u_1|\). The integral of
+\(|\cos\theta-c|\) over the symmetric difference is \(h\).
+The constant and sine first moment of the signed difference vanish.
+After removing \(T_3(c)+i(4c^2-1)\sin\theta\) from \(e^{3i\theta}\),
+the remaining factor divided by \(\cos\theta-c\) has real
+and imaginary parts \(4(z^2+zc+c^2)-3\) and \(4(z+c)\sin\theta\),
+where \(z=\cos\theta\). At \(c=1/2\) its norm is at most four
+by the triple-angle identity for \(\cos(\theta/2)\).
+The change of the quotient as \(c\) varies is bounded by
+\(4|c-1/2|(1+|c+1/2|)\).
+It follows that \(|u_3-B|\le Mh\), where
+\(M=4+4|c-1/2|(1+|c+1/2|)\).
+The elementary cap \(|u_3|\le A\) follows by upper-level-set
+selection for \(\cos(3\theta)\). Comparing both bounds gives
+\[
+ |u_3|^2-B^2
+ \le K_3(x)(A^2-|u_1|^2),\qquad
+ K_3(x)=\frac{M(A+|B|)}{2A-(A-|B|)/M}.
+\]
+The ratio bound increases up to \(h=(A-|B|)/M\) when using
+\(|B|+Mh\), and decreases thereafter with the constant cap \(A\).
+At balanced widths \(K_3(1/3)=16/7\).
+
+For two equal-width slices use AM--GM on the third moment product
+and on the first moment product. With
+\(K_3=\max_i K_3(p_i)\) and \(K_2=\max_i\sin^2(\pi p_i)\)
+this gives \(\Delta_3\ge-K_3\Delta_1\) as well as
+\(\Delta_2\ge-K_2\Delta_1\). Take the optimal scalar two-mode
+coefficients \(\lambda_0,\mu_0\) for \(K_2\), set \(z_0=-K_2/4\),
+and add \(\eta T_3(z)\) with \(\eta=a^3e^{-a}/24\).
+Modify the other coefficients to
+\(\lambda=\lambda_0+(12z_0^2+3)\eta\) and
+\(\mu=\mu_0-6z_0\eta\).
+The derivative of the new polynomial is the original tangent
+plus \(12\eta(z-z_0)^2\), still a minorant by the uniform second
+derivative bound for \(ae^{az}\). For this fixed tangent the largest
+permitted \(\eta\) is
+\[
+ \eta_{\max}
+ =\frac{ae^{az_0}}{12(1+z_0)^2}
+       \bigl(e^{-a(1+z_0)}-1+a(1+z_0)\bigr),
+\]
+with its continuous limit at \(z_0=-1\).
+Indeed \((e^x-1-x)/x^2=\int_0^1(1-u)e^{ux}\,du\)
+is increasing, so the sharp tangent-error quotient is attained
+at \(z=-1\). This choice avoids charging the smallest second
+derivative over the entire interval.
+The gain in front of \(\Delta_1\)
+is \(\eta[3-3K_2^2/4-K_3]\). At \(p=p_*\) the bracket is \(131/448\),
+so it remains positive on some neighborhood.
+
+For unequal widths, let \(\tau\) bound \(|B|/A\) and \(M\) bound
+the quotient constant above throughout the cube. Normalize the
+two first moments of one label by their respective caps, and write
+their moduli as \(1-x,1-y\) and their phase difference as \(\theta\).
+The first pairing deficit in cap product units is
+\[
+ D=d+(1-d)(1-\cos\theta),\qquad d=x+y-xy.
+\]
+The normalized third moments have moduli bounded by
+\(f(x)=\min(1,\tau+Mx)\) and \(f(y)\). If \(d\ge1/8\), compare
+with \(f_0(x)=\min(1,4x)\).
+For fixed \(y\) the function \(f_0(x)f_0(y)/d\) increases
+up to \(x=1/4\) and decreases thereafter. Optimizing \(y\)
+in the same way gives the bound \(16/7\) for the quotient.
+Also \(f-f_0\le\tau+(M-4)x\) and \(x+y\le2d\).
+The aligned third pairing can be negative, with absolute value
+at most \(\tau^2\) in the same cap product units. Thus the
+actual third pairing minus the aligned pairing is bounded by
+\[
+ \left(\tfrac{16}{7}+16\tau+2(M-4)+8\tau^2\right)D .
+\]
+If \(d<1/8\), the difference from the phase-aligned arc third
+moment is at most \(Mx\) and \(My\) respectively in individual
+cap units. The phase contribution to the pairing excess is at
+most \(9\tau^2(1-\cos\theta)\) since
+\(1-\cos(3\theta)\le9(1-\cos\theta)\).
+The three error products are bounded by \(M\tau(x+y)+M^2xy\).
+Use \(xy\le d^2\), \(x+y\le(9/8)d\), and \(1-d\ge7/8\).
+The coefficient of \(D\) in this case is at most
+\(\max\{(72/7)\tau^2,(9M\tau+M^2)/8\}\).
+
+Taking the larger coefficient of the two cases gives
+\(\Delta_3\ge-K_3\Delta_1\) on the cube after summing labels.
+Use the same tangent and third polynomial with the scalar
+two-mode constant \(K_2=K(p,q)\).
+On the cube of half-width \(1/1000\) the checker bounds
+\(3-3K_2^2/4-K_3\) from below by \(0.1714\).
+This yields a directed improvement for unequal mass vectors
+as well. The third term uses the shared derivative budget and
+does not add to a separately optimized two-positive-mode loss.

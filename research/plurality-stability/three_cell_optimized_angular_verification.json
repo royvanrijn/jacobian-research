@@ -1,0 +1,66 @@
+{
+  "source_sha256": {
+    "check_three_cell_compatible_polar.py": "cb11c56ad087831d06e2676e9dfd0d1a9d50e60e1ad16f0a5e3d302de5528c12",
+    "three_cell_compatible_polar_inputs.json": "7e9fd129df9fed6faacdca691295d4651ec5752bf0a61a237b4c967f23109414",
+    "three_cell_compatible_polar_verification.json": "16c41e2324e42c716cdc07c3f53d98e124b55408abaeb4dd2485f0b888b37dc1",
+    "check_three_cell_coupled_radial.py": "3d34471ddee5b3d3ad6e680ac645fce7ff53aa6e0288ff6b8f4dfe9edaee9b1a"
+  },
+  "cubes": [
+    {
+      "epsilon": "1/50",
+      "K_upper": "[0.99853951245597847457589876360 +/- 4.91e-31]",
+      "width_loss_lower": "[0.015343660668790228799578242779 +/- 7.66e-32]"
+    },
+    {
+      "epsilon": "1/30",
+      "K_upper": "[1.2060511036681938202445586044 +/- 1.87e-29]",
+      "width_loss_lower": "[0.0087640264087617160956915024808 +/- 1.29e-32]"
+    },
+    {
+      "epsilon": "1/20",
+      "K_upper": "[1.5305450509982983015893699514 +/- 1.55e-29]",
+      "width_loss_lower": "[0.0037798026167571209886328670022 +/- 4.33e-32]"
+    },
+    {
+      "epsilon": "2/25",
+      "K_upper": "[2.4136011119652632170344635839 +/- 2.53e-31]",
+      "width_loss_lower": "[0.00047871589086045212542752877496 +/- 4.27e-33]"
+    },
+    {
+      "epsilon": "1/10",
+      "K_upper": "[3.4198206930300324120105736216 +/- 4.45e-29]",
+      "width_loss_lower": "[7.3618013214422193458042836540e-5 +/- 3e-37]"
+    }
+  ],
+  "witnesses": [
+    {
+      "rate": "97/100",
+      "aligned_excess": "[1.36e-8 +/- 2.20e-11]",
+      "prior_two_mode_loss_lower": "[6.2951158722969317579137758946e-8 +/- 1.37e-38]",
+      "optimized_pair_loss_lower": "[1.2188916376604791068899442211e-7 +/- 3.47e-36]",
+      "optimized_shared_loss_lower": "[1.0259496847021821673698678903e-7 +/- 3.50e-36]",
+      "optimized_pair_excess_upper": "[-1.0828934216553075452831307229e-7 +/- 4.85e-36]",
+      "optimized_shared_excess_upper": "[-8.8995146869701060576305439222e-8 +/- 1.90e-37]"
+    },
+    {
+      "rate": "49/50",
+      "aligned_excess": "[1.0464e-7 +/- 9.49e-12]",
+      "prior_two_mode_loss_lower": "[1.2116918233941946404112216374e-7 +/- 1.18e-36]",
+      "optimized_pair_loss_lower": "[2.3895860008762494900760711408e-7 +/- 1.10e-36]",
+      "optimized_shared_loss_lower": "[2.0166664708880786228063701825e-7 +/- 8.41e-37]",
+      "optimized_pair_excess_upper": "[-1.3430911259522331984584513868e-7 +/- 2.26e-37]",
+      "optimized_shared_excess_upper": "[-9.7017159596406233118875042850e-8 +/- 4.83e-37]"
+    }
+  ],
+  "small_amplitude_control": {
+    "rate": "99/100",
+    "arc_coefficient_upper": "[6.6625637623658523402830899939885966887231916189e-5 +/- 1.94e-52]",
+    "secant_coefficient_lower": "[1.2029839532091409933352516362092821111673401901e-6 +/- 4.99e-53]",
+    "cooperative_loss_lower": "[9.7723934569333495962711316182756374723541861761e-5 +/- 5.42e-53]",
+    "cooperative_coefficient_upper": "[-3.1098296945674972559880416242870407836309945572e-5 +/- 2.06e-52]"
+  },
+  "third_mode": {
+    "epsilon": "1/1000",
+    "margin_lower": "[0.17141268379422719452583609689146448582964442952 +/- 1.57e-48]"
+  }
+}
