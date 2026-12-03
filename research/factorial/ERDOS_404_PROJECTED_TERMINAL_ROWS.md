@@ -3339,9 +3339,11 @@ in each coarse fibre, and fix one legal auxiliary mask per value.
 Suppose any collection of at most \(t+1\) such masks shares a
 coarse witness at each label after excluding those masks and
 the palette.
-Write \(B=tq-|S|\) and take a positive integer \(k\) with
+Let \(L\) be any upper bound on the number of coarse labels
+occupied by \(S-X\), for example \(q\). Write \(B=tL-|S|\)
+and take a positive integer \(k\) with
 \[
-       \frac{kB}{tq}<\min\left(\frac12,1-\frac{t}{M}\right).
+       \frac{kB}{tL}<\min\left(\frac12,1-\frac{t}{M}\right).
 \]
 If every carry in \(X\) is missing, then
 \[
@@ -3353,10 +3355,10 @@ The sums of \(k\) carries are only used in the proof.
 
 The simultaneous-witness support argument gives at most \(t\)
 points of \(S-X\) above each coarse label. Hence
-\(|S-X|\le tq\). Put \(\beta=tq/|S|\). By the
+\(|S-X|\le tL\). Put \(\beta=tL/|S|\). By the
 [Plünnecke inequality in Petridis, Theorem 3.1](https://arxiv.org/pdf/1101.3507v3),
 some nonempty \(S'\subset S\) has \(|S'-kX|\le\beta^k|S'|\).
-Writing \(\delta=B/(tq)\), Bernoulli's inequality yields
+Writing \(\delta=B/(tL)\), Bernoulli's inequality yields
 \[
                  \beta^k\le(1-k\delta)^{-1}
                        \le 1+2k\delta,\qquad \beta^k<M/t.
@@ -3393,7 +3395,7 @@ proof at the coarse cutoff. These \(k\)-fold sums need no
 simultaneous mask compatibility because they do not represent
 the target.
 
-Take \(k=\lfloor p^\sigma/16\rfloor\) in the geometric schedule,
+For \(L=q\), take \(k=\lfloor p^\sigma/16\rfloor\) in the geometric schedule,
 where \(\sigma=\lceil\log_p(mr)\rceil\). For all sufficiently
 large blocks the stated witness conditions and
 \[
@@ -3410,3 +3412,21 @@ physical requirement is a compatible auxiliary with \(t\)
 lifts per coarse label up to this deficit budget. For the
 empty-mask palette \(t=M-1\), this still requires a nearly
 saturated auxiliary support.
+
+The auxiliary may instead occupy a single smaller coarse
+coset. Set \(j=\lfloor n_f/(4\log_2 p)\rfloor\) and retain
+the largest common residue class of \(X\) modulo \(p^j\).
+It contains at least \(2^{3n_f/4}\) free masks. By the
+[shattering argument](ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md#physical-porosity-of-actual-carries),
+it contains one legal carry for every assignment on a fixed
+subset of \(n'\ge \lfloor n_f/10\rfloor\) free bits, for
+large \(n_f\). The same count-vector construction gives
+\((k+1)^{n'}\) distinct coarse sums of the retained carries.
+If the compatible auxiliary projects into any one class
+modulo \(p^j\), their differences occupy at most
+\(L=q/p^j\) coarse labels. The deficit bound applies with
+\(B=tq/p^j-|S|\) and \(n'\) in place of \(n_f\).
+Its side condition still holds since \(j=O(m)\). This
+reduces the number of required labels by \(p^{\Omega_p(m)}\)
+while retaining a deficit allowance of
+\(\exp(\Omega_p(rm))\) within that smaller coset.

@@ -20,3 +20,19 @@ u=0 carry masks 261185, full square 276244831675054, coarse square 7097591549727
 The first row gives the maximum; the second includes every boundary of higher valuation.
 SHA-256 of the 257 lines beginning u=, in numeric u order with LF endings:
 1fcad4fd82fdfd5ea298309d53fd715da87585a664c6617cae420ebbaf95cfe9
+
+Depth four with an additional guard, on the same modulus 257^3
+  seq 0 256 | xargs -P 12 -n 1 /tmp/erdos404-weighted-overlap --depth4
+
+Boundary classes: 257
+Threshold failures: 0
+Carry masks in each class: 519761
+Auxiliary masks: 130527
+Largest auxiliary fine fibre: 10
+
+u=44 carry masks 519761, full square 271222451092115, coarse square 69685471596935093, weighted fine mass 1235006245091676638/4602651488385563338209, passes principal threshold 1
+u=0 carry masks 519761, full square 271216813339021, coarse square 69685471596935093, weighted fine mass 1139307680886535896/4602651488385563338209, passes principal threshold 1
+
+The first row gives the maximum; the second includes every boundary of higher valuation.
+SHA-256 of the 257 lines beginning u=, in numeric u order with LF endings:
+059649eb7651d634c9af63d07fa7b34738e8c9b6424231e3c58da75a26423564

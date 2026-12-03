@@ -863,6 +863,46 @@ fixed depth, with inherited-site freedom from the
 arbitrary-deletion witness. It gives no growing-depth
 estimate for the same mass.
 
+**Proposition (A one-digit guard compresses the depth-four weighted test).**
+At every positive \(257^4\)-divisible endpoint \(N\), a two-layer
+window again satisfies the palette-free weighted overlap bound
+with \(Q=p^3\), \(q=p^2\), and \(M=p\), after dividing out
+one extra guard digit. The auxiliary uses 25 sites and has
+at most ten values in a fine fibre.
+
+Put \(A=N-2p\), \(E=N-p\). In the first layer reserve offsets
+\(0,\ldots,124\) for the two low guard digits in units of \(A!\),
+using the [arbitrary 125-site alphabet](ERDOS_404_PROJECTED_TERMINAL_ROWS.md#positive-local-alphabets-for-two-and-three-digits).
+Take the fair mask law on offsets \(125,\ldots,159\) conditional
+on its sum being zero modulo \(p^2\). There are 519,761 such
+masks. For any target, a fixed guard mask makes their carries
+divisible by \(p\) once divided by \(E!/A!\). Divide by this
+additional \(p\) to obtain the law \(\eta\) modulo \(p^3\).
+The guard choice and the target only translate the resulting
+law. For \(\nu\), use offsets \(37,\ldots,61\) in the final
+layer, conditioned on zero modulo \(p\), and divide by \(p\).
+This leaves 130,527 auxiliary masks.
+
+The terminal offsets \(0,\ldots,28\) cover \(p^3\) in units
+of \(E!\), by the exact bitset check. In particular any
+coarse target \(c\bmod p^2\) in the compressed group has a
+witness from that pool for \(pc\bmod p^3\) before division.
+This witness is disjoint from the entire auxiliary. The
+simultaneous-witness argument therefore applies with the
+empty-mask palette and threshold \(1/256\).
+
+The same [packed replay](verify_erdos404_prime257_weighted_overlap.cpp)
+with the depth-four flag evaluates first-layer weights modulo
+\(p^5\) and checks all \(257\) values of \(N/p^4\bmod p\).
+In the final layer the weights agree with their specialization
+at zero modulo \(p^4\). The guard restricts the laws before
+their convolution. The convolution still has length \(p^3\)
+and uses the exact weighted fine sum of the depth-three
+replay. The [largest value](erdos404_prime257_weighted_overlap.txt)
+is \(1235006245091676638/4602651488385563338209\) at \(u=44\).
+This is a fixed-depth verification of guard compression
+with compatible pools.
+
 ## Exceptional lifts under a compatible early suffix law
 
 **Proposition (Subcollision-size carry amplitudes on most weighted lifts).**
@@ -1032,3 +1072,98 @@ therefore requires a complete fine fibre in at least one
 late section. The intermediate actual factorial sites
 fall outside this separation and are essential to a route
 that does not already supply such a fibre at the late end.
+
+## Real frequency intervals in the subsequent factorial units
+
+**Proposition (Carry moments in intervals of the actual subsequent frequency).**
+Use the geometric resultant setting and the guarded carry law
+above. Fix \(0\le b\le b_*\) and a constant \(C\ge1\).
+Suppose \(N\equiv N_0\bmod p^{F-b}\) for some integer
+\(|N_0|\le p^{Cr}\), where \(F=J(W-1)+r\). This includes
+the first boundary and sufficiently overdivisible boundaries.
+Write \(P_j(X)=\prod_{i=1}^{j}(X-W+i)\), with
+\(P_0=1\). Choose \(Z\) with
+\(E\le Z\le A+\lfloor F/(10(C+1)r)\rfloor\),
+and write
+\[
+ D=J(E)-J(A),\quad v=J(Z)-J(E),\quad
+ P_{Z-A}(N_0)=p^{D+v}u,\quad
+ P_{Z-A}(N)=p^{D+v}U,\quad Q'=p^{F-D-v}.
+\]
+Here \(u,U\) are integers prime to \(p\). In the carry
+coordinates scaled by \((E!/A!)/p^D\), the actual frequency
+at \(Z\) is \(t=aU\bmod Q'\).
+
+Take any residue \(t_0\bmod p^b\).
+In that class take \(|u|\) consecutive values of the
+progression \(t_0+p^b j\bmod Q'\), beginning at any \(j\).
+Average over those \(t\)'s and the \(p^v\) numerators \(a\)
+above each one. With \(H_0=4\sum_{j<E-A}|P_j(N_0)|\) and
+\(\varepsilon=2\pi H_0 p^{b-F}\), the two carry moments obey
+\[
+ \left|\mathbb E|\widehat\eta(a)|^2-2^{-n_f}\right|\le\varepsilon,
+ \qquad
+ \mathbb E|\widehat\eta(a)|
+   \le p^D\sqrt{(c_0^{n_f}+\mathcal E)
+                          (c_0^{n_f}p^{-D}+\mathcal E)},
+\]
+where \(c_0=11025/16384\) and
+\(\mathcal E=(221/128)^{n_f}\varepsilon\).
+In particular, for large geometric blocks the squared mean
+is \(2^{-n_f}(1+o(1))\) and the first moment is at most
+\(2^{-n_f/2}(199/200)^{n_f}\), uniformly over these intervals.
+
+All relevant factor magnitudes at \(N_0\) lie between six and
+\(p^{(C+1)r}\) for large blocks. Indeed \(p^r\mid N_0\) and
+\(W=o(p^r)\), including when \(N_0=0\).
+Therefore a nonzero signed combination of
+the early products with coefficients of magnitude at most
+four is nonzero at \(N_0\) by geometric dominance. Its
+magnitude is at most \(H_0<|P_{Z-A}(N_0)|\). Congruence of
+the boundary to \(N_0\bmod p^{F-b}\) ensures agreement of
+their phase increments as \(t\) varies by steps of \(p^b\).
+In fact \(D+v\le (C+1)r(Z-A)\le F/10\) by the same product
+bound. Thus \(|u|\le p^{F/10}\le Q'/p^b\), and a full
+interval fits in the prescribed class.
+
+For the squared moment, expand in two guarded prefix masks.
+Their difference \(d\) in \(A!\) units is divisible by \(p^D\).
+Averaging over the lifts \(a\) above \(t\) kills all terms
+with \(p^{D+v}\nmid d\). For a surviving pair of distinct masks
+let \(d_0\) be its difference at \(N_0\), put \(d'=d_0/p^{D+v}\)
+and \(L=Q'/p^b\). Then \(U\equiv u\bmod L\) and
+\(d/p^{D+v}\equiv d'\bmod L\). The average over the
+consecutive \(j\)'s is, up to a unit-modulus factor, the
+average of \(e^{2\pi i j x/L}\), where
+\(x\equiv u^{-1}d'\bmod L\).
+Write \(ux=d'+kL\). Since \(0<|d'|<|u|\), \(k\) is nonzero
+modulo \(|u|\). The phases \(e^{2\pi i jk/u}\) sum to zero
+over \(|u|\) consecutive \(j\)'s. In that interval the
+remaining factor \(e^{2\pi i j d'/(uL)}\) changes from its
+initial value by at most \(2\pi |d'|/L\le\varepsilon\).
+The diagonal terms give \(2^{-n_f}\); the total probability
+weight of the other terms is at most one.
+
+For the first moment use the guard expansion and the same
+polynomial \(G\) as in the early-strip estimate. Averaging
+the extra guard lifts expands \(a\bmod p^{F-D}\) to the
+\(p^{D+v}\) lifts of the same \(t\bmod Q'\) in the original
+window. This contributes the prefactor \(p^D\).
+The bin argument applies to each nonconstant trigonometric
+term of \(G\) and \(G|\widehat\alpha|^2\), with the same
+error \(\varepsilon\) per unit coefficient. The sums of
+absolute coefficients are at most \((221/128)^{n_f}\)
+because the coefficient norm of \(\sin^2\) is one and
+\(|\widehat\alpha|^2\) has coefficient norm one. The
+constant terms are respectively \(c_0^{n_f}\) and
+\(c_0^{n_f}p^{-D}\). Cauchy–Schwarz gives the stated bound.
+Since \(\log_p H_0=O_C(rm)=o(F)\) and \(b\le b_*\le F/2\),
+the errors are exponentially smaller than the main terms.
+
+Each interval thus contains an exponentially small fraction
+of lifts accounting for almost all its carry-square mass.
+This follows by Markov's inequality at any threshold
+\(2^{-n_f/2}\rho^{n_f}\) with \(199/200<\rho<1\). The
+assertion is in the actual frequency coordinates of a later
+factorial cut. An estimate for the terminal spectral weight
+of those lifts is still needed.
