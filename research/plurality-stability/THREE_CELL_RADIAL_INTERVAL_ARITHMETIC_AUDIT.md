@@ -1,7 +1,7 @@
 # Finite arithmetic in the radial residual bounds
 
-The certified adjoining lower interval reaches \(1513/2000=0.7565\).
-The freshly replayed higher-rate anchors are \(19/25\) and \(39/50\).
+The certified adjoining lower interval reaches \(19/25=0.76\).
+The corrected ordinary \(39/50\) singleton is also established.
 The old replays on the other higher slabs and the historical
 reserved endpoint comparisons require corrected proof data.
 The near-one proof and the high-rate local and grid-neighborhood
@@ -121,3 +121,16 @@ low-influence voting inequality throughout that interval.
 
 [Angular equality and radial comparison](THREE_CELL_ELLIPSOIDAL_PHASE_COVER.md#directed-correlation-comparison)
 · [Balanced Gaussian-to-discrete transfer](GAUSSIAN_DISCRETE_STABILITY_TRANSFER.md)
+
+
+## Reflected comparison through \(19/25\)
+
+The fresh right-endpoint replay at \(19/25\) uses the
+stronger live reserve \(1/1600\). The corrected last
+ordinary slab gives a relative left reserve of at
+least \(24/2500000\) on the singleton row at \(1513/2000\).
+The directed reflected-curvature bound joins these
+two endpoints and extends unrestricted Gaussian
+optimality, uniqueness and the balanced voting
+conclusion through \(19/25\).
+[Exact reflected join and replay](THREE_CELL_PROFILE_REFLECTED_JOIN_76.md)

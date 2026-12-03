@@ -1366,6 +1366,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Signed spectral pricing closes every amplitude branch of the supplied 157/200 stage | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_SPECTRAL_SINE_SUPPORT.md) |
 | Common winner prices and shared transport support exclude two high-rate masked families | Internal result | open | [Source](../plurality-stability/THREE_CELL_SQ1_COMMON_PRICE_MASKS.md) |
 | Tapered shell gluing widens the fully composed near-one simplex interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_TAPERED_SHELL.md) |
+| The reflected-curvature join proves unrestricted simplex optimality through 19/25 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_REFLECTED_JOIN_76.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 
