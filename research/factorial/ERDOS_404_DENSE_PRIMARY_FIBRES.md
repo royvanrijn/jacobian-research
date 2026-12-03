@@ -1132,10 +1132,12 @@ The [virtual phase-energy bounds](ERDOS_404_VIRTUAL_PHASE_ENERGY.md)
 control absolute primitive mass in finite factorial shells and give
 a valuation limit on small integer relations. Conditional moments
 across separated blocks give exponential bounds for the fraction of
-very low-energy characters. Exact short-block spectra and overlapping
-bounded-order moments can nevertheless coincide with examples having
-large absolute mass. This makes relative phase alignment across the
-blocks a separate obligation in a growing-conductor estimate.
+very low-energy characters. Certified interior carries reduce their
+absolute count. Two disjoint anchor menus give an exact non-increasing
+absolute Fourier transfer over the covered interior digits. The
+boundary term in the factorial recurrence gives a pointwise phase gap
+even at the highest conductor of an exact jump. The remaining
+estimate is for the absolute sum over the actual terminal prefixes.
 
 **Proposition (Complementary high frequencies at a prescribed coarse target).**
 Let \(Q=PM\), with \(P=p^n\) and \(M=p^h\).
@@ -2467,6 +2469,224 @@ fourteen missing digits. With \(1!\) fixed, this gives
 \]
 Unbounded carry sizes remain open.
 
+
+**Proposition (A targeted uniform two-digit primary fibre at depth fourteen).**
+At \(p=257\), in the \(771\)-term window put \(N=p^{14}u\).
+Use the depth-eight terminal cover and two ordinary anchor
+sets as before, covering modulo \(p^{10}\). On the disjoint
+remaining sites in the first two layers, generate masks
+whose embedded constants are zero modulo \(p^{10}\).
+For an early constant \(a\) and derivative \(b\), the
+normalized high value is
+\[
+           a/p^{10}+p^4u b\pmod{p^6}.
+\]
+The same formula applies to the embedded middle layer,
+with \(p\mid b\). In both layers the low four digits of
+the high value are independent of \(u\). Combining pairs
+with complementary low four digits, and including their
+carry, gives a catalogue evaluated affinely modulo \(p^2\).
+
+The [targeted early join](generate_erdos404_prime257_width771_depth14_early_target.cpp)
+uses a bitmap to keep only candidates whose projected low
+four digits have a complementary middle label. It visits
+515,856,277 exact root matches and reconstructs just
+1,795,459 witnesses. The
+[targeted middle join](generate_erdos404_prime257_width771_depth14_middle_target.cpp)
+then reconstructs 1,696,629 middle witnesses.
+The [direct arithmetic verifier](verify_erdos404_prime257_depth14_points.py)
+checks the site exclusions, the lower guards and the affine
+coefficients of every witness using products modulo \(p^{16}\).
+The [exact two-digit replay](verify_erdos404_prime257_depth14_target.cpp)
+joins the two audited sets, producing 1,798,222 distinct
+affine points from 1,798,619 compatible pairs. It covers all
+\(4,362,470,401\) parameter–target pairs, including \(u=0\).
+Thus the standalone primary contains the whole ideal
+\(p^{14}\mathbb Z/p^{16}\mathbb Z\).
+
+Replay with GCC 13.3.0 and CPython 3.12.3. The masks have
+SHA-256 digests
+4d406d80d19d98f2e5d7cf0b03f6838e39b0153e8d82123c6f8e7b3bf9e1d6b6
+and 8cde4e8ce8b887a39893404402b99c05472bc87b0b5c16018e5f8576d2d2494f.
+
+~~~sh
+src=research/factorial
+for task in generate_erdos404_prime257_width771_depth13_middle \
+            generate_erdos404_prime257_width771_depth14_early_target \
+            generate_erdos404_prime257_width771_depth14_middle_target \
+            verify_erdos404_prime257_depth14_target; do
+  g++ -std=c++20 -O3 -march=native -Wall -Wextra -fopenmp \
+    "$src/$task.cpp" -o ".scratch/$task"
+done
+.scratch/generate_erdos404_prime257_width771_depth13_middle \
+  17000000 1 > .scratch/p257_width771_r13_middle.bin
+.scratch/generate_erdos404_prime257_width771_depth14_early_target \
+  .scratch/p257_width771_r13_middle.bin > .scratch/p257_depth14_early_target_masks.txt
+python3 "$src/verify_erdos404_prime257_depth14_points.py" \
+  .scratch/p257_depth14_early_target_masks.txt .scratch/p257_depth14_early_target_points.bin
+.scratch/generate_erdos404_prime257_width771_depth14_middle_target \
+  17000000 1 .scratch/p257_depth14_early_target_points.bin \
+  > .scratch/p257_depth14_middle_target_masks.txt
+python3 "$src/verify_erdos404_prime257_depth14_points.py" --middle \
+  .scratch/p257_depth14_middle_target_masks.txt .scratch/p257_depth14_middle_target_points.bin
+.scratch/verify_erdos404_prime257_depth14_target \
+  .scratch/p257_depth14_early_target_points.bin .scratch/p257_depth14_middle_target_points.bin
+~~~
+
+**Theorem (Uniform depth-fourteen lifting in five factorial layers at 257).**
+For \(p=257\) and every positive boundary \(N\) divisible by \(p^{14}\),
+the 1285-term window covers modulo \(p^{18}\) in units of
+\((N-1285)!\).
+
+First work in the \(771\)-term normalization with \(N=p^{14}u\).
+Use the same disjoint primary allocations and the \(p^{10}\) guard as
+in the targeted two-digit replay. With three projected digits, the
+primary can keep every joined pair for which the sum of its normalized
+constant residues is zero modulo \(p^3\).
+The fourth digit chooses one of 257 rows. In each row the remaining
+two digits have affine values modulo \(p^2\) in \(u\); they include the
+carry from the constant addition. The upper values under consideration
+therefore cover the complete zero fibre modulo \(p^3\) in the group of
+order \(p^6\) as soon as every row fills all its affine outputs.
+
+The [early](generate_erdos404_prime257_width771_depth14_affine_rows.cpp)
+and [middle](generate_erdos404_prime257_width771_depth14_middle_projected.cpp)
+packed primary generators keep the relevant constants and derivatives
+during binary-mask joins. In the early layer a constant is stored as its
+remainder modulo \(p^{10}\) and quotient modulo \(p^6\). At each merge
+the lower carry is added to the quotient. In the middle layer the local
+constant is stored modulo \(p^{15}\) and the local derivative modulo
+\(p\). The embedding multiplier has valuation one, so this is enough
+to compute both embedded coefficients at the required precision. Each
+leaf contains binary masks on its own physical sites. Every join takes
+one choice from each disjoint child, and discarding an entry in a guard
+test only restricts the available catalogue.
+
+The join at the three-digit projection produced 462,190,388 affine pairs
+in the 257 fourth-digit rows. The
+[row verifier](verify_erdos404_prime257_depth14_rows.cpp) checks all
+\(1{,}121{,}154{,}893{,}057\) pairs of parameter and target.
+Without repairs there are exactly two missing triples
+\((\mathrm{row},u,\mathrm{target})\),
+\[
+                (38,62639,33611),\qquad (108,42160,56368).
+\]
+The two [retained mask pairs](erdos404_prime257_width771_depth14_repairs.tsv)
+are evaluated by [direct factorial arithmetic](verify_erdos404_prime257_depth14_repairs.py).
+They supply exactly those values in their projected rows.
+The repaired primary contains the entire subgroup
+\(p^{13}\mathbb Z/p^{16}\mathbb Z\).
+The independent original anchors cover modulo \(p^{10}\).
+
+The [coefficient audit](verify_erdos404_prime257_depth14_row_audit.py)
+checks 310 early and 157 middle sampled masks using direct factorial
+products. It also checks the entire row-zero multiset of 1,798,619
+coefficient pairs against the separately audited two-digit replay.
+
+Embed this three-layer core in the trailing \(771\) terms of the
+five-layer window. The embedding multiplier has valuation two.
+The two new ordinary anchor sets cover the first two digits independently
+of both the core and the two new early palettes. Thus the anchor
+precision is \(p^{12}\), and the primary contains the whole ideal
+\(p^{15}\mathbb Z/p^{18}\mathbb Z\) in the enlarged normalization.
+
+The early palettes occupy separate new \(p\)-term layers and their
+constants vanish modulo \(p^{12}\). They only need to cover the
+projected group modulo \(p^3\) after division by this cutoff.
+The later of the two palettes is embedded from the full raw
+width-1028 catalogue. The embedding gives its derivative valuation
+at least one, so its projected values are static. The [first-layer join](generate_erdos404_prime257_width1285_depth14_palette_early.cpp)
+generates a catalogue with projected values \(A+p^2u b\bmod p^3\).
+Selecting just the slope class \(b=219\) makes its parameter term a
+common translation. The [exact cyclic bitset replay](verify_erdos404_prime257_depth14_palette.py)
+verifies that its
+428 distinct intercepts plus the 1,895,838 distinct static shifts cover
+all \(p^3=16{,}974{,}593\) residues. The arithmetic replay checks
+the guards and the ordinary anchor exclusions using products
+at zero and \(p^{14}\). Hence this same palette covers the projection
+for every \(u\). Choose the anchor residues, then the projected shift,
+then the primary residue in the resulting fibre to realize any target
+modulo \(p^{18}\).
+
+The same palette also repairs the two holes without any additional
+masks in the primary. At each exceptional parameter, reduce the
+full palette shifts modulo \(p^4\) above the anchor cutoff.
+The [two-lift replay](verify_erdos404_prime257_depth14_palette_lifts.cpp)
+checks that each of the \(p^3\) projected classes has at least two
+distinct such lifts. It finishes after 176 and 196 early choices
+from the slope class, respectively. The lift calculation takes place
+modulo \(p^{16}\) before division by \(p^{12}\), so it depends only
+on the same \(u\bmod p^2\) as the primary. The two shifts with
+the required projection give distinct complementary targets in the
+primary fibre. At most one is the omitted target. This gives another
+way to assemble the uniform cover.
+
+The replay uses GCC 13.3.0 with OpenMP and CPython 3.12.3.
+Canonical regeneration reproduced all 257 affine row files byte
+for byte. The complete repaired row replay took 2 minutes 40
+seconds and about 65 MiB resident memory in the recorded run.
+Run the two-digit replay above before the optional row-zero audit
+so that the independently decoded points are available.
+
+~~~sh
+src=research/factorial
+work=.scratch/p257-depth14
+mkdir -p "$work/rows"
+for task in generate_erdos404_prime257_width771_depth14_middle_projected \
+            generate_erdos404_prime257_width771_depth14_affine_rows \
+            generate_erdos404_prime257_width1285_depth14_palette_early \
+            verify_erdos404_prime257_depth14_rows \
+            verify_erdos404_prime257_depth14_palette_lifts; do
+  g++ -std=c++20 -O3 -march=native -Wall -Wextra -fopenmp \
+    "$src/$task.cpp" -o ".scratch/$task"
+done
+.scratch/generate_erdos404_prime257_width771_depth14_middle_projected \
+  17000000 1 > "$work/middle.bin" 2> "$work/middle.log"
+.scratch/generate_erdos404_prime257_width771_depth14_affine_rows \
+  "$work/middle.bin" "$work/rows/row_" 2> "$work/early.log"
+python3 "$src/verify_erdos404_prime257_depth14_repairs.py" \
+  "$src/erdos404_prime257_width771_depth14_repairs.tsv" "$work/repairs.txt"
+.scratch/verify_erdos404_prime257_depth14_rows "$work/rows/row_" "$work/repairs.txt"
+.scratch/verify_erdos404_prime257_depth14_target \
+  .scratch/p257_depth14_early_target_points.bin .scratch/p257_depth14_middle_target_points.bin \
+  "$work/independent_row_zero.bin"
+python3 "$src/verify_erdos404_prime257_depth14_row_audit.py" \
+  "$work/early.log" "$work/middle.log" "$work/middle.bin" \
+  "$work/rows/row_0.bin" "$work/independent_row_zero.bin"
+
+.scratch/generate_erdos404_prime257_width1285_depth14_palette_early \
+  > "$work/palette_early.txt"
+sed 's/3\*prime-j/4*prime-j/' "$src/generate_erdos404_prime257_width771_catalogue.cpp" \
+  > "$work/palette_late.cpp"
+g++ -std=c++20 -O3 -march=native -Wall -Wextra -fopenmp \
+  "$work/palette_late.cpp" -o "$work/palette_late"
+"$work/palette_late" > "$work/palette_late.txt"
+python3 "$src/verify_erdos404_prime257_depth14_palette.py" \
+  "$work/palette_early.txt" "$work/palette_late.txt"
+python3 "$src/verify_erdos404_prime257_depth14_palette.py" \
+  "$work/palette_early.txt" "$work/palette_late.txt" --lift-directory "$work/lifts"
+for u in 62639 42160; do
+  .scratch/verify_erdos404_prime257_depth14_palette_lifts \
+    "$work/lifts/early_$u.bin" "$work/lifts/late_$u.bin" || exit
+done
+~~~
+
+| Replay input | SHA-256 |
+|---|---|
+| Packed middle points | 8f147c7c502bf7e66a99d5e8c5556a2ffca3ec7b8b13f44c3f863567ed4617ef |
+| Sorted independent row-zero ranks | 592271825bf0b5aeef0a1046ae586bf42b64eb919779c0a2ec257208e5990894 |
+| Early projected palette | c1746b4a7bbf95667cbbe8e96a95de9824f3561a33355d59ae28826f52f060e4 |
+| Late projected palette | 86d580f75d197eaf1dc8e3c3e21c4f17fe8815a81f71fbe06378b7aa817616ac |
+| Two primary mask-pair repairs | d2fd2117e4635473159d0d9ec69e5299f1c87027ef59e33c33c89d1a967b40a4 |
+
+Together with the smaller-jump covers, the prefix induction crosses every
+jump through depth fourteen. Applying the same fourteen-digit cover at
+the first size-fifteen boundary \(N=p^{15}\) gives
+\[
+  f(1,257)\ge J_{257}(257^{15})-1
+     =5{,}504{,}994{,}439{,}790{,}870{,}935{,}883{,}666{,}959{,}067{,}406.
+\]
+Unbounded carry sizes remain open.
 
 ## What the local recurrence must control
 

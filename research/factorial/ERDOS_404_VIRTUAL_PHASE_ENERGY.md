@@ -691,6 +691,66 @@ for u in 0 1; do
 done
 ~~~
 
+**Proposition (Joint top-digit rotations of three factorial layers at 41).**
+Take the width-\(123\) window at \(N=41^3u\), \(u=0,1\),
+and the four alternating reservoirs with the six ordinary
+anchors excluded in each layer. At conductor \(Q=41^\ell\),
+\(\ell=4,5\), keep the earliest layer fixed. Independently
+multiply the other two layers, of valuations 1 and 2, by
+\(1+41^{\ell-2}s\) and \(1+41^{\ell-3}t\), respectively.
+Every choice preserves all weights modulo \(Q/41\) and
+preserves the full factorial ratios inside each layer.
+
+The [integer replay](verify_erdos404_three_layer_rotations.cpp)
+counts signed mask differences with weights \(1,2,1\)
+at signs \(-1,0,1\). Condition the three layer differences
+on summing to zero modulo \(Q/41\), and tabulate the top
+digit of this sum together with the unit-coordinate
+residues \(y,z\bmod41\) of the last two layer differences.
+The rotations change only the top digit, by \(sy+tz\).
+The histogram thus gives the exact full collision count
+for each of the 1,681 choices of \((s,t)\) in one pass
+over its entries. A separate cyclic convolution modulo
+\(Q/41\) verifies the sum of the histogram. For \(n\)
+physical mask sites the shell is \(Q C(\ell)-(Q/41)C(\ell-1)\).
+The diagonal mask pairs imply the rotation-independent
+lower bound
+\[
+          Q\,2^{-n}-(Q/41)C(\ell-1).
+\]
+
+At \(41^4\) the mass is below \(1/3\) for every tested
+rotation of every reservoir. At \(41^5\), the 24-site
+reservoir has a diagonal lower bound above 5.6 for both
+boundary parameters. For \(u=1\), the genuine mass is
+\(6.69030108935\) and the minimum over rotations is
+\(6.40765597714\), rounded. Thus rotating intact layers
+cannot address the failure of this reservoir at the
+deeper conductor. For the other three reservoirs at this
+conductor, each with 27 sites, the genuine masses at \(u=1\)
+are approximately \(0.842,0.872,0.784\).
+The number of passing reservoirs depends on the physical
+allocation. Rotating which reservoir gets eight sites in
+each layer balances the totals to \(26,26,27,26\). Every
+rotation of each 26-site reservoir then has mass strictly
+between \(3/2\) and \(2\) for both tested boundary parameters.
+
+Replay with GCC 13.3.0.
+
+~~~sh
+g++ -std=c++20 -O3 -march=native -Wall -Wextra \
+  research/factorial/verify_erdos404_three_layer_rotations.cpp \
+  -o .scratch/verify_erdos404_three_layer_rotations
+for u in 0 1; do
+  for group in {0..3}; do
+    for ell in 4 5; do
+      .scratch/verify_erdos404_three_layer_rotations "$ell" "$group" "$u" || exit
+    done
+    .scratch/verify_erdos404_three_layer_rotations 5 "$group" "$u" --balanced || exit
+  done
+done
+~~~
+
 ## Exponential bound for low-energy characters on short blocks
 
 **Proposition (Conditional high moments across separated factorial blocks).**
@@ -759,3 +819,249 @@ many frequencies in the absolute bound, since the shell has
 \(\Theta(p^{D+r})\) characters. Applying the layerwise
 unique-digit estimate on the same exposed digits would need
 a further joint argument.
+
+## Pointwise contraction at the final conductors
+
+**Proposition (Sparse factorial-radix estimate with the exact boundary term).**
+Fix \(p\), \(N\ge W\), \(p^r\mid N\), and \(W\le p^r\). Write
+\(D=J_p(W-1)\) and \(s=v_p(N)\). Retain sites
+\(j_0<\cdots<j_m\) in the last \(L=W-j_0\) positions of the
+window, with
+\[
+ j_{i+1}-j_i\le g<p,\qquad
+ e_m=D,\qquad
+ A=\frac{(W-1-j_0)!}{(W-1-j_m)!}\ \ge\ p^{D+r-e_0}.
+\]
+Here \(e_i=v_p(F_{j_i}(N))\) and \(F_j(X)=\prod_{k=1}^j(X-W+k)\).
+For every \(e_0<\ell\le D+r\) and every primitive numerator \(a\)
+modulo \(p^\ell\), the product over the retained sites satisfies
+\[
+ \Phi(a)\ \le\
+ \begin{cases}
+  \exp(-3/L^{2g}), & \ell-e_0\le s,\\[2mm]
+  \exp\big(-4/(L^2(1+L^{2g}))\big), & \ell-e_0>s .
+ \end{cases}
+\]
+The bound also applies to a larger physical product containing
+the retained sites.
+
+If \(\lambda=\ell-e_0\le s\), divide by the first weight and
+specialize the integer ratios at \(N=0\) modulo \(p^\lambda\).
+The positive ratios \(R_i\) between consecutive retained sites
+are products of their intervening cofactors at zero, up to sign.
+They satisfy \(R_i\le L^g\) and \(\prod_iR_i=A\).
+Choose independent integer digits \(U_i\) uniformly from
+\(0,\ldots,R_i-1\), multiplying each by the sign of its
+specialized weight. The resulting integer linear combination
+of the specialized normalized weights is uniform on
+\(0,\ldots,A-1\). At the primitive character its Fourier
+magnitude is at most \(p^\lambda/(2A)\le1/2\), by the geometric
+series. For the actual centered phases \(\theta_i\), the same
+characteristic function is that of an independent digit sum,
+with variance at most \(L^{2g}\sum_i\theta_i^2/12\).
+Centering the sum and applying \(\cos x\ge1-x^2/2\) gives
+\(\sum_i\theta_i^2\ge3/(\pi^2L^{2g})\). The first bound follows
+from \(\cos^2(\pi\theta)\le e^{-\pi^2\theta^2}\).
+
+If \(\ell-e_0>s\), choose the consecutive retained sites with
+\(e_i<\ell-s\le e_{i+1}\). They exist because
+\(\ell-s\le D=e_m\). Their intervening factors form a polynomial
+\(R(X)\). Exactly one specialized cofactor \(-d\) is divisible
+by \(p\), since the gap is less than \(p\) and the site valuations
+increase. Hence \(R'(0)\) is a unit. The exact factorial ratio
+gives
+\[
+      F_{j_{i+1}}(N)-R(0)F_{j_i}(N)
+          =(R(N)-R(0))F_{j_i}(N),\qquad v_p(R(N)-R(0))=s.
+\]
+At a primitive numerator the phase of this virtual weight has
+denominator \(p^{\ell-s-e_i}\le p^{v_p(d)}\le L\).
+Its sine square is at least \(4/L^2\), using
+\(\sin(\pi x)\ge2x\) on \([0,1/2]\).
+The virtual row has squared coefficient norm
+\(1+R(0)^2\le1+L^{2g}\). The phase-energy row inequality gives
+the stated decay. This uses the genuine boundary dependence
+in precisely the case where specialization is too short.
+
+More precisely, put \(k=D+s-\ell\). Just before and after the
+crossed factor \(N-d\), the valuations are
+\(D-J_p(d)\) and \(D-J_p(d-1)\). Hence
+\(J_p(d-1)\le k<J_p(d)\) and \(d\le p(k+1)\).
+Each of the at most \(g\) specialized cofactors has magnitude at
+most \(d+g\). Therefore the second branch gives the sharper bound
+\[
+  \Phi(a)\le \exp\left(-\frac{4}{d^2(1+(d+g)^{2g})}\right).
+\]
+At an exact jump \(s=r\), the highest shell \(\ell=D+r\) crosses
+\(d=p\). The exponent is then bounded below by a positive constant
+depending only on \(p,g\). The final \(O(\log r)\) shells have
+inverse-polylogarithmic exponents. This branch needs only the
+two retained sites across the crossed carry.
+
+At fixed \(p,g\), the height condition follows for all
+sufficiently large \(r\) once
+\(L\ge(1+\varepsilon)r\log p/\log r\), provided the last
+retained site is in the terminal \(p\)-term layer.
+Indeed \(D-e_0=J_p(L-1)\), the last site's distance from the
+end is less than \(p\), and
+\(\log((L-1)!)-J_p(L-1)\log p=L\log L+O_p(L)\).
+Thus in a linear window the short retained tail can have
+\(L=\Theta_p(r/\log r)\). The resulting inverse-polynomial
+exponent applies through the highest conductor, even when
+the actual boundary has exactly valuation \(r\). This
+pointwise bound alone leaves the absolute mass sum open.
+
+## Transfers through certified interior carries
+
+**Proposition (Combined terminal moments and interior digit separation).**
+At \(p=257\), take \(W=\Theta(r)\) divisible by \(p^2\) and a
+positive boundary \(p^r\mid N\). For the fair-mask phase energy
+of all physical sites, the number of primitive numerators at
+conductor \(p^{D+r}\) of energy at most \(T=O(\log r)\) is at most
+\[
+           p^{r/2+G+o(r)},\qquad
+           G\le\frac{W}{(p-1)p^{13}} .
+\]
+This combines the terminal moment estimate with digit
+constraints on a disjoint portion of the frequency prefix.
+
+First consider a block whose minimum valuation is \(e\), with
+\(n\) physical sites and subset sums covering the normalized
+group of order \(p^g\). At conductor \(p^\ell\), fix the
+frequency through \(\ell-e-g\) digits and vary the next \(g\)
+digits as \(d\bmod p^g\). For any two distinct extensions, the
+difference character on the normalized group is nonprincipal.
+Its image contains a phase at distance at least \(1/3\) from
+an integer. Choose a subset of the block realizing such a
+phase difference. With normalized weights \(u_j\) and extension
+difference \(c\), the triangle inequality and Cauchy–Schwarz
+give \(\sum_j\|cu_j/p^g\|^2\ge1/(9n)\). The layer separation
+inequality then gives energy sum at least \(2/(9n)\) for
+the two extensions. At most one extension has block energy
+strictly below \(1/(9n)\). For
+\(g_0(x)=1-\tfrac12\sin^2(\pi x)\), the sum of the block
+\(g_0^K\) products over all children is at most
+\(1+p^g\exp(-K/(18n))\).
+
+Partition the earlier physical sites into disjoint interior
+windows and untouched ordinary layers. At an interior carry of
+size \(a\ge2\) use the available width for \(c=\min(a,13)\),
+at most \(4p\) by the
+[uniform local certificates](ERDOS_404_DENSE_PRIMARY_FIBRES.md#one-layer-tests-at-other-primes).
+These windows are disjoint because such carries are separated
+by at least \(p^2>4p\). They fit at the left end because the
+window starts at a multiple of \(p^2\). Pick the starting
+point of the terminal moment interval on the ordinary layer
+grid, outside any reserved interior window. This costs \(O(p)\)
+sites. For a reserved block of local valuation span \(D_0\),
+the valuation difference to the start of the next later block
+is \(D_0+a\). The covered precision is \(g=D_0+c\).
+When exposing frequency digits from low to high, allow
+\(a-c\) free digits, then use the block transfer on the next
+\(g\). The untouched ordinary layers have \(g=1\) and no free
+digits. The total \(G\) is at most
+\(\sum_{j\ge14}\#\{B:\ p^j\mid B,\ N-W<B<N\}\).
+Counting the interior multiples gives
+\(G\le W\sum_{j\ge14}p^{-j}=W/((p-1)p^{13})\).
+
+Take \(K=\lfloor r/(\log r)^2\rfloor\) and a terminal moment
+interval of length
+\(\lfloor(r\log p-4\log r)/\log W\rfloor-O(p)\),
+omitting the last \(2K+2\) positions. Its first valuation is
+\(e_0=D-o(r)\), so its entire moment uses a prefix of
+\(b=r+D-e_0=r+o(r)\) digits. Its length is
+\((1+o(1))r\log p/\log W\); the exact conditional moment
+hypotheses hold since all its cofactors exceed \(K+1\)
+and \(K L W^{L-1}<p^{r-1}\).
+The sum of its \(g_0^K\) product over primitive prefixes is
+at most
+\[
+       (p-1)p^{b-1}(\pi/(2K))^{L/2}=p^{r/2+o(r)}.
+\]
+Extend each such prefix using the earlier disjoint windows.
+Their transfer costs multiply to at most
+\((1+p^{16}e^{-K/(72p)})^{O(r)}=1+o(1)\), since
+their sizes and covered precisions are at most \(4p\) and
+16 respectively. The free digits cost \(p^G\).
+A character of energy at most \(T\) contributes at least
+\(2^{-KT}\) to the moment product and \(KT=o(r)\). This yields
+the claimed absolute count. Omitting \(2^{KT}\) gives the
+same bound on the \(K\)-th moment of the squared Fourier
+product. The estimates leave the absolute first moment open.
+
+**Proposition (Exact absolute digit transfer with disjoint anchor laws).**
+Suppose two disjoint physical reservoirs in the same valuation
+block each cover modulo \(p^g\) in the normalization of that
+block. In each, choose the lower label uniformly and any
+probability law on the actual witnesses of that label.
+For an already fixed frequency prefix \(a_0\) of length
+\(\ell-e-g\), put \(a_d=a_0+p^{\ell-e-g}d\), where \(e\) is
+the common starting valuation. For law \(i\), let
+\(\phi_{i,x}\) be the Fourier expectation at \(a_0\) in label
+\(x\bmod p^g\). Fourier orthogonality in the new digits gives
+\[
+ \sum_d|\widehat\mu_i(a_d)|^2
+       =p^{-g}\sum_x|\phi_{i,x}|^2\le1,\qquad
+ \sum_d|\widehat\mu_1(a_d)\widehat\mu_2(a_d)|
+       \le \prod_{i=1}^2\left(p^{-g}\sum_x|\phi_{i,x}|^2\right)^{1/2}.
+\]
+Indeed \(\widehat\mu_i(a_d)\) is the normalized discrete
+Fourier transform of \((\phi_{i,x})_x\), and the second
+inequality is Cauchy–Schwarz. With one witness per label the
+first inequality is equality. A spread of higher phases in a
+label gives a strict decrease without increasing the cost of
+transferring other digits.
+
+For two one-witness laws, the deficit from one also equals
+\(\tfrac12\sum_d(|\widehat\mu_1(a_d)|-|\widehat\mu_2(a_d)|)^2\),
+because both child amplitude vectors have squared norm one.
+Write
+\[
+        A_i(z)=p^{-g}\sum_x\phi_{i,x+z}\overline{\phi_{i,x}}.
+\]
+The squared child magnitudes are the normalized discrete
+Fourier transform of \(A_i\). Since the amplitudes are in
+\([0,1]\), Parseval bounds the deficit below by
+\((8p^g)^{-1}\sum_z|A_1(z)-A_2(z)|^2\).
+A complementary contraction can therefore come from different
+normalized differences even with a single witness per label.
+
+At \(p=257\), two such reservoirs fit disjointly in one
+ordinary layer through depth six. The base allocations
+\(0\)–\(36\) and \(128\)–\(164\) cover \(p^4\) each.
+On \(37\)–\(89\) and \(165\)–\(217\), the generated masks
+vanish modulo \(p^4\) and cover all \(p^2=66{,}049\) upper
+shifts independently in each allocation.
+At every boundary divisible by \(p^6\), the residues agree
+with the specialization at zero. Reduction gives the two
+covers at every smaller depth, including at a boundary
+of that exact smaller valuation. These families may therefore
+be used in every interior \(p\)-term layer, with
+\(g=\min(v_p(B),6)\) before its terminating boundary \(B\).
+Iterating the absolute transfer from earlier groups back to
+a fixed terminal prefix costs only \(p^{G_6}\), where
+\(G_6\le W/((p-1)p^6)\) counts the unfilled valuation digits.
+This gives an exact non-increasing transfer on the covered
+digits for chosen mask laws. An estimate on their strict
+losses at growing precision remains open.
+
+The [base checker](verify_erdos404_prime257_paired_anchor_base.cpp)
+uses exact cyclic bitsets modulo \(p^4\).
+The [deterministic join](generate_erdos404_prime257_paired_depth6.cpp)
+matches the opposed lower \(p^4\) residues of 26-site and 27-site
+halves. It finds all upper shifts after 822,434 and 705,875
+matches, respectively. The
+[direct arithmetic replay](verify_erdos404_prime257_paired_depth6.py)
+checks all 132,098 masks using integer factorial ratios and
+verifies the site exclusions. The generated catalogue has
+SHA-256 d527e893da1eba264b783430277dfb8a29dd0954984c6d4c17d0885e129161d8.
+
+~~~sh
+src=research/factorial
+for task in verify_erdos404_prime257_paired_anchor_base generate_erdos404_prime257_paired_depth6; do
+  g++ -std=c++20 -O3 -march=native -Wall -Wextra "$src/$task.cpp" -o ".scratch/$task"
+done
+.scratch/verify_erdos404_prime257_paired_anchor_base
+.scratch/generate_erdos404_prime257_paired_depth6 .scratch/erdos404_prime257_paired_depth6_masks.txt
+python3 "$src/verify_erdos404_prime257_paired_depth6.py" .scratch/erdos404_prime257_paired_depth6_masks.txt
+~~~
