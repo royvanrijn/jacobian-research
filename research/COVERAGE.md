@@ -6,12 +6,37 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 7619/7619 documents; 8883 explicit source declarations indexed. 14 coverage issues.
+**Inventory:** 7619/7644 documents; 8883 explicit source declarations indexed. 39 coverage issues.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
 
 ## Coverage issues
 
+- unmapped retained document: plurality-stability/THREE_CELL_ANTIPODAL_CENTROID_RESERVE.md
+- unmapped retained document: plurality-stability/THREE_CELL_COUPLED_PHASE_GAINS.md
+- unmapped retained document: plurality-stability/THREE_CELL_ELLIPSOIDAL_PHASE_COVER.md
+- unmapped retained document: plurality-stability/THREE_CELL_FIRST_SINE_MOMENTS.md
+- unmapped retained document: plurality-stability/THREE_CELL_PRICED_MODAL_COVER.md
+- unmapped retained document: plurality-stability/THREE_CELL_PROFILE_SENSITIVE_COVER.md
+- unmapped retained document: plurality-stability/check_three_cell_antipodal_centroid_reserve.py
+- unmapped retained document: plurality-stability/check_three_cell_ellipsoidal_combined_first.py
+- unmapped retained document: plurality-stability/check_three_cell_ellipsoidal_coupled_phase.py
+- unmapped retained document: plurality-stability/check_three_cell_ellipsoidal_joint_first.py
+- unmapped retained document: plurality-stability/check_three_cell_ellipsoidal_parabolic_first.py
+- unmapped retained document: plurality-stability/check_three_cell_ellipsoidal_phase_tilts.py
+- unmapped retained document: plurality-stability/check_three_cell_ellipsoidal_sine_moments.py
+- unmapped retained document: plurality-stability/check_three_cell_first_sine_moments.py
+- unmapped retained document: plurality-stability/check_three_cell_priced_modal_cover.py
+- unmapped retained document: plurality-stability/check_three_cell_profile_sensitive_cover.py
+- unmapped retained document: plurality-stability/three_cell_ellipsoidal_coupled_phase_moments.json
+- unmapped retained document: plurality-stability/three_cell_ellipsoidal_coupled_phase_verification.json.xz
+- unmapped retained document: plurality-stability/three_cell_ellipsoidal_parabolic_first_high_verification.json.xz
+- unmapped retained document: plurality-stability/three_cell_ellipsoidal_parabolic_first_verification.json.xz
+- unmapped retained document: plurality-stability/three_cell_ellipsoidal_phase_tilts_verification.json.xz
+- unmapped retained document: plurality-stability/three_cell_ellipsoidal_sine_moments_verification.json.xz
+- unmapped retained document: plurality-stability/three_cell_first_sine_moments_verification.json
+- unmapped retained document: plurality-stability/three_cell_priced_modal_cover_verification.json.xz
+- unmapped retained document: plurality-stability/three_cell_profile_sensitive_cover_verification.json.xz
 - changed coverage source: ../results/README.md
 - changed coverage source: ../results/gaussian-many-sample-agreement/README.md
 - changed coverage source: ../results/gaussian-many-sample-agreement/metadata.json
