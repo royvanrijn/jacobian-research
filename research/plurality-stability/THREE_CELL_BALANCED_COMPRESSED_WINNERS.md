@@ -307,3 +307,248 @@ box. It uses precisely the assigned masses already carried by
 the spatial relaxation. It does not impose a new assignment
 model or depend on a calibrated balance price. No numerical
 head-box replay of these rows has yet been performed.
+
+## Joint tail charges around a label cycle
+
+For pure Hermite scores, the omitted label functions
+\(e_i=P_{>N}f_i\) have a known Gram matrix. Let \(C\) have entries
+\(C_{\alpha i}=\langle h_\alpha,f_i\rangle\) for the normalized
+Hermites through degree \(N\), including the constant. Then
+\[
+ G_{ij}=\langle e_i,e_j\rangle
+       =\left(\tfrac13 I_3-C^{\mathsf T}C\right)_{ij},
+ \qquad G\mathbf 1=0.                                           \tag{BW7}
+\]
+This follows from \(f_if_j=0\) for distinct labels and balance.
+In particular the remaining energy in a contrast \(d\) is
+\(d^{\mathsf T}Gd\).
+
+Write \(k_{r,x}=P_{>N}M_r(x,\cdot)\) for the omitted Mehler
+evaluation vector, so the exact score error at \(x\) is
+\(\langle k_{r,x},e_i\rangle\).
+Fix a directed cycle with pair contrasts \(d_\ell\) and
+probe points \(x_\ell\), where \(d_\ell=\mathbf e_{j_\ell}-\mathbf e_{i_\ell}\)
+for the comparison \(i_\ell\to j_\ell\). The vectors \(d_\ell\)
+sum to zero. Set \(R_i=\sum_\ell d_{\ell i} k_{r,x_\ell}\) and
+\(K_{ij}=\langle R_i,R_j\rangle\).
+Both \(G\) and \(K\) act on the two-dimensional centered label
+plane. The representations use
+\[
+ \langle k_{r,x},k_{r,y}\rangle
+    = M_{r^2}(x,y)-\sum_{m=0}^N r^{2m}
+                     \sum_{|\alpha|=m}h_\alpha(x)h_\alpha(y).
+\]
+Thus the full signed cycle error has the bound
+\[
+ \left|\sum_i\langle e_i,R_i\rangle\right|
+ \le \operatorname{tr}\sqrt{G^{1/2}KG^{1/2}}
+ = \sqrt{\operatorname{tr}(GK)+2\sqrt{\det_H G\det_H K}}.        \tag{BW8}
+\]
+To prove it, let \(E\) and \(R\) be the two operators from the label
+plane to \(L^2(\gamma_2)\) with the indicated columns in an
+orthonormal centered label basis. Write their polar factorizations
+as \(E=S G^{1/2}\), \(R=T K^{1/2}\), where the partial isometries
+have operator norm at most one. Taking the trace of \(E^{\!*}R\)
+bounds the absolute error by the trace norm of \(K^{1/2}G^{1/2}\).
+The last expression in (BW8) follows from the trace and determinant
+of the positive two-by-two matrix \(G^{1/2}KG^{1/2}\).
+The proof covers singular matrices.
+
+For an opposite pair with contrast \(d\) the bound reduces to
+\[
+ \sqrt{d^{\mathsf T}Gd}\ \|k_{r,x}-k_{r,y}\|_2 .                \tag{BW9}
+\]
+In particular it vanishes when the probe points coincide. A cheap
+bound on the difference of the two tail sections uses (BW3) and
+a derivative tail. In dimension two, with the same \(p_0,R\)
+as in (BW3), put
+\[
+ H(p_0,R)=\exp[p_0R^2/(1+p_0)]
+          \frac{\operatorname{arsinh}(2p_0/(1-p_0^2))}{2p_0},
+ \qquad a=r^2/p_0<1 .
+\]
+For \(x,y\in B_R\),
+\[
+ \|k_{r,x}-k_{r,y}\|_2^2
+ \le |x-y|^2\,r^2 H(p_0,R)\,
+      \frac{a^N[(N+1)-Na]}{(1-a)^2}.                            \tag{BW10}
+\]
+In a unit direction, rotate that direction to the first coordinate.
+The squared derivative evaluation sum in degree \(m\) is at most
+\(m\,c_{m-1}(x)\) because
+\(\partial_1 h_\alpha=\sqrt{\alpha_1}h_{\alpha-\mathbf e_1}\).
+Apply the contour bound from (BW3) and sum over \(m>N\).
+The segment from \(x\) to \(y\) lies in \(B_R\), so the derivative
+norm bound applies on the whole segment.
+
+A directed lower bound on the projected cycle sum minus (BW8)
+over all probe points in the corresponding panels gives (BW6).
+The Gram bound retains the cancellation of the different tail
+sections. Alternatively (BW10) enlarges the charge computed at
+fixed panel centers to the entire panel product.
+
+
+## Pair-winner constraints for unknown panel masses
+
+Let \(c=P_{\le N}(f_j-f_i)\), \(M=\sqrt{2/3}\),
+\(k=P_{\le N}[M_r(x,\cdot)-M_r(y,\cdot)]\), and
+\(t=\|k_{r,x}-k_{r,y}\|_2\). Suppose panels \(C,D\) lie within
+radii \(R_C,R_D\) about \(x,y\), respectively. Define
+\[
+ u=\frac{\gamma(C\cap A_i)}{\gamma(C)},\qquad
+ v=\frac{\gamma(D\cap A_j)}{\gamma(D)},\qquad
+ \delta=2C_r(R_C+R_D).
+\]
+If both \(u,v\) are positive, the two distinct labels win at
+almost every point of the corresponding assigned slices.
+Their pair score contrast is \(2C_r\)-Lipschitz. Subtract the
+two winner inequalities to eliminate prices and apply (BW9).
+This gives
+\[
+ q(c)=\langle c,k\rangle-t\sqrt{M^2-\|c\|^2}-\delta\le0.       \tag{BW11}
+\]
+If one mass vanishes, \(u+v\le1\). Consequently every
+stationary winner satisfies
+\[
+ q(c)+U(u+v-2)\le0,\qquad
+ U=\min(2,M\|k\|).                                            \tag{BW12}
+\]
+Indeed \(q(c)\le M\|k\|\), and also \(q(c)\le2\) by (BW9) and the
+range of the exact contrast. To represent (BW12) by a
+second-order cone, replace the square root by a variable
+\(z\ge0\) with \(\|(c,z)\|\le M\). This couples the same head and
+assigned masses throughout a spatial relaxation. It can also
+be used in the test (B17), where it restricts the local assignment
+support of actual maximizing competitors. Retain the full head
+and its consistency with the core transfer variables when applying
+this cut. For a correlation band
+one may take interval upper bounds for \(t,\delta\) and enclose
+the projected evaluation \(k\) uniformly.
+
+A tighter formulation convexifies the whole disjunction. When
+\(k\ne0\), write \(c=\alpha k/\|k\|+b\) with \(b\perp k\).
+Introduce \(\theta\in[0,1]\), two real parallel components
+\(\alpha_0,\alpha_1\) and three nonnegative variables \(s_0,s_1,z_1\).
+The convex hull of precisely the pair disjunction on the common
+head ball is given by
+\[
+\begin{gathered}
+ 0\le u,v\le1,\qquad \theta\ge u+v-1,\qquad
+ \alpha_0+\alpha_1=\alpha,\qquad s_0+s_1\ge\|b\|,\\
+ \|(\alpha_0,s_0)\|\le M(1-\theta),\qquad
+ \|(\alpha_1,s_1,z_1)\|\le M\theta,\qquad
+ \|k\|\alpha_1-tz_1\le\delta\theta .                           \tag{BW13}
+\end{gathered}
+\]
+The two branches consist of the full head ball times the
+two mass axes, and the head ball restricted by (BW11) times
+the unit mass square. Convexifying the axes gives the triangle
+\(u+v\le1\). For weight \(\theta\) in the second branch, the
+weighted sum of the mass triangle and square is exactly the unit
+square restricted by \(u+v\le1+\theta\). One explicit splitting
+assigns \((u-\theta)_+,(v-\theta)_+\) to the scaled triangle and
+the remaining masses to the scaled square. The perpendicular
+head component can be split into collinear pieces of lengths at
+most \(s_0,s_1\). The two cones therefore give precisely the
+weighted sum of the two head sets. A finite set of such cuts
+still leaves the continuous moment cover required by (B17).
+
+[The compact-core comparison, B17](POSITIVE_CORRELATION_CONTINUATION.md#a-finite-test-for-distant-competitors-on-a-correlation-band)
+
+## Directed replay and stability under perturbations
+
+Write \(F_{ij,r,A}=T_r(1_{A_j}-1_{A_i})\). An opposite-pair
+witness bounds \(F_{ij,r,A}(x)-F_{ij,r,A}(y)\) strictly below
+by a positive number, with \(x,y\) inside the grid panels of
+labels \(i,j\), respectively. Gaussian continuity then excludes
+the coloring as a stationary winner. The checker uses (BW9)
+with the exact contrast Gram factor
+\(2/3-\|P_{\le N}(1_{A_j}-1_{A_i})\|^2\).
+It computes all panel moments by separating radial incomplete
+Gamma integrals from angular monomial integrals. The norm of
+the difference of the two tail sections is obtained by
+subtracting the finite Hermite head from the three exact
+Mehler products.
+
+The replay enumerates all \(34{,}650\) balanced colorings of the
+twelve equal-mass panels. It takes one representative per orbit
+under common rotations and reflections of the six angular sectors
+and simultaneous label permutations. There are \(543\) orbits.
+Apart from the regular simplex and the repeated six-sector alternating
+coloring, every orbit is excluded by a directed witness. The
+least margins exceed \(0.0097908\) at \(r=9/10\), degree \(24\),
+and \(0.0060682\) at \(r=19/20\), degree \(48\). The latter replay
+uses one additional pair of rational polar probe positions inside
+the inner annulus. Its normal distances from panel sides exceed
+\(1/2000\).
+
+The same witness excludes every stationary balanced partition
+\(A'\) satisfying
+\[
+ |r-r_0|\le1/50000,\qquad
+ \gamma_2\{A'\ne A\}\le1/(3\cdot10^9),                         \tag{BW14}
+\]
+when its directed margin at \(r_0\) exceeds \(1/200\).
+Each witness probe ball of radius \(a=1/2000\) is contained in its
+grid panel and has mass at least
+\(\tfrac12 a^2e^{-(17/5+a)^2/2}>1/(3\cdot10^9)\).
+Thus each ball contains a positive mass of its original label
+under \(A'\). Points of that label where the winner equations
+hold can be used instead of the two probes.
+
+For the score charges, write \(d=1-r^2\), \(h=1_{A_j}-1_{A_i}\)
+and \(R=17/5\). For \(|h|\le1\) the conditional Gaussian density
+gives
+\[
+ \|\nabla_x T_rh\|_\infty\le \frac{r}{\sqrt d}\sqrt{\frac2\pi},
+ \qquad
+ |\partial_r T_r h(x)|\le \frac{|x|}{\sqrt d}\sqrt{\frac2\pi}
+                       +\frac{4r}{d\,\mathrm e}.
+\]
+The second expression follows by differentiating the density
+of \(r x+\sqrt d\,Y\) and bounding the two terms by
+\(\mathbb E|Y_1|=\sqrt{2/\pi}\) and
+\(\mathbb E||Y|^2-2|=4/\mathrm e\).
+Completing the square gives
+\(\sup_z M_r(x,z)=e^{|x|^2/2}/d\).
+Changing the labels on a set of Gaussian mass \(\tau\) changes
+the contrast at each probe by at most \(2\tau e^{R^2/2}/d\).
+Change the rate at the fixed probes first, change the labels
+at the new rate second, and move the two probe points last.
+The sum of the three charges is less than \(1/200\) for the
+parameters of (BW14), using \(r\le951/1000\) throughout.
+This keeps the opposite-pair gap positive when evaluated
+at actual assigned winner points.
+
+The repeated six-sector alternating control has a uniform direct
+exclusion throughout \(899/1000\le r\le951/1000\).
+On every circular slice its three first harmonics vanish.
+Reference simplex slices each have first harmonic of modulus
+\(\sin(\pi/3)/\pi\). For two physical radii \(s,t\) the angular
+kernel is \(e^{a\cos\theta}\), \(a=rst/(1-r^2)\).
+Extract \(a e^{-a}\cos\theta\). The derivative in \(\cos\theta\)
+of the remaining kernel is nonnegative, so circular rearrangement
+gives a nonnegative remaining advantage for the simplex.
+For both \(s,t\) in \([1/4,1/2]\), one has \(1/4<a<5/2\),
+Gaussian radial mass greater than \(1/12\) per radius, and the
+radial density factor in the joint kernel exceeds \(e^{-5/2}\).
+The total first-harmonic gain on this product is greater than
+\(e^{-5}/2880>1/500000\).
+Changing labels on a set of Gaussian mass at most \(\tau\)
+changes stability by at most \(2\tau\), since disagreement in the
+agreement indicator requires at least one of the two Gaussian
+endpoints to change label. The same label-distance radius in
+(BW14) therefore also excludes all partitions near this control
+from global optimality.
+
+Thus on each of the two bands in (BW14), any actual global
+maximizer within the stated distance of a grid coloring must be
+near a simplex coloring. The admissible neighborhoods leave
+ordinary partitions at larger distances from all grid colorings
+unexamined.
+
+[Directed checker](check_three_cell_joint_winner_cycles.py) · [Exact witnesses](three_cell_joint_winner_cycles_verification.json.xz)
+
+~~~sh
+.venv/bin/python research/plurality-stability/check_three_cell_joint_winner_cycles.py
+~~~
