@@ -1467,3 +1467,57 @@ The probes were evaluated by floating-point quadrature. This screen
 concerns only the enumerated panel colorings.
 
 [Exact-kernel scalar bounds](check_three_cell_normalized_assignment_support.py) · [Floating-point panel pilot](three_cell_normalized_assignment_pilot.py)
+
+## A larger basin from rare-set interactions
+
+Borell's two-set Gaussian noise stability inequality also bounds the
+deep-transfer contribution in (LW6). Write \(\mathcal{H}_b(m)\) for its
+halfspace bound at mass \(m=\overline\Phi(u)\). For \(u>0\), translate
+both coordinates in the two-dimensional upper-tail integral by \(u\)
+and discard its remaining negative quadratic exponent. This gives
+\[
+ \mathcal{H}_b(m)\le
+ \frac{(1+b)^2}{2\pi u^2\sqrt{1-b^2}}e^{-u^2/(1+b)} .
+\]
+Gaussian integration by parts gives
+\(\overline\Phi(u)\ge u\phi(u)/(1+u^2)\).
+With \(p=2/(1+b)\) it follows that, for \(u\ge u_0>0\),
+\[
+ \mathcal{H}_b(m)\le C_b(u_0)m^p,\qquad
+ C_b(u_0)=
+ \frac{(1+b)^2 (2\pi)^{-b/(1+b)}}{\sqrt{1-b^2}}\,
+       u_0^{-bp}(1+u_0^{-2})^p .
+ \tag{NS14}
+\]
+Both inverse powers are decreasing on this range.
+[Two-set comparison for the signed transfers](THREE_CELL_TRANSFER_ROTATION_RECURRENCE.md)
+
+For a deep transfer write \(m_i=\gamma_2\{|e_{d,i}|>0\}\).
+When \(D\le\overline\Phi(u_0)\), all \(m_i\le D\).
+Kernel positivity, the two-set bound and monotonicity of the Hermite
+multipliers in the correlation give a squared feature norm at most
+\(\sum_i J_b(m_i,m_i)\). The support masses have sum
+\(2D_d\le5L_d/(2h_0)\), with \(h_0\) the depth in (LW6).
+Thus the squared coefficient of the deep loss in (LW6) can be replaced
+by
+\[
+                   C_b(u_0)\frac5{2h_0}D^{p-1}.                 \tag{NS15}
+\]
+The remaining terms of the norm proof and the weighted comparison
+in (NS6) are unchanged.
+
+| Band upper rate \(b\) | Depth \(h_0\) | \(u_0\) | Mismatch entrance | Weighted ratio upper bound | Price intervals |
+|---:|---:|---:|---:|---:|---:|
+| \(91/100\) | \(97/10^6\) | 22 | \(10^{-111}\) | \(1.993771\) | 4,550 |
+| \(19/20\) | \(52/10^6\) | 31 | \(10^{-223}\) | \(1.994935\) | 9,020 |
+
+Each band starts at \(9/10\). The squared bounds in the table
+apply to the full interaction \(Q_b/J_b\), using \(J_b\) in
+the sense of (NS6). In particular the original local deficit lower
+bound \(L/200\) holds at each larger mismatch entrance. For the
+opposite-endpoint support test on slabs of width \(10^{-5}\), the
+drift factor \(\exp(15\cdot10^{-5})\) still gives a ratio below
+1.996. The upper price cutoffs can be reduced to \(10^{114}\)
+and \(10^{227}\), respectively, preserving (NS7).
+
+[Directed scalar verification](check_three_cell_normalized_assignment_support.py)
