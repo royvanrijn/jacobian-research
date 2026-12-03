@@ -1375,6 +1375,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Shallow core transfers strictly lose at correlations from 0.90 to 0.91 | Internal result | open | [Source](../plurality-stability/THREE_CELL_SHALLOW_TRANSFER_RIGIDITY.md) |
 | Exact adjusted line traces preclude nearby exterior defects | Internal result | open | [Source](../plurality-stability/THREE_CELL_SIGNED_EXTERIOR_SUPPORT_TRACE.md) |
 | Tangential midpoint weights widen the unrestricted near-one simplex interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_TANGENTIAL_WEIGHT.md) |
+| Stationary price-adjusted repair extends the unrestricted near-one simplex interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_PRICE_ADJUSTED_REPAIR.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 
