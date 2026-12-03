@@ -1359,6 +1359,8 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | The full radial residual ellipsoid bounds every adverse leading amplitude at 29/40 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ELLIPSOIDAL_MODAL_CLIPPING.md) |
 | A projected reference gives a strict exact-arc comparison on a modal sector at three quarters | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CLIPPED_REFERENCE_COMPARISON.md) |
 | Joint balance and triangle support improve the full-row comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md) |
+| The full live adverse operator gives a joint tilted raw and mean ellipse | Internal result | open | [Source](../plurality-stability/THREE_CELL_FULL_TILTED_RESIDUAL_METRIC.md) |
+| Stationary Gaussian winners admit balanced grid approximations with a quadratic core value error | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STATIONARY_QUANTILE_COVER.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 

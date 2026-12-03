@@ -63,7 +63,12 @@ With the table's upper bound on \(R\), the bracket is concave in \(C\) on each l
 These gains enter the maximum of valid bounds for the existing PT8 coefficient. They use the same positive extraction allocation, and an activated \(q\) remains valid for the hypothetical adverse profile at each later stage. The profile interval checker, the older support tapes, and their source pins can therefore be retained.
 
 
-## Comparison through \(77/100\)
+## Archived correlation comparison through \(77/100\)
+
+The full comparison on this section's interval awaits corrected
+replay under the [finite arithmetic audit](THREE_CELL_RADIAL_INTERVAL_ARITHMETIC_AUDIT.md).
+The pointwise and averaged inequalities above have their own directed
+check and apply without that interval theorem.
 
 Four ordinary priced-sine comparisons extend the previously covered interval from \(3069/4000\) to \(3073/4000\). Their final norm bounds, including the omitted-mode trace, are \(1.965125671\), \(1.967226848\), \(1.988787208\), and \(1.991957458\), respectively. Their adjacent endpoints are \(3069/4000,\ 307/400,\ 3071/4000,\ 96/125,\ 3073/4000\).
 
