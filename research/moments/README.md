@@ -1270,6 +1270,8 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Polynomial second-tilt floors extend the direct additive comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADDITIVE_POSITIVE_EXTRACTION.md) |
 | The direct balanced three-cell comparison reaches 1531/2000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADDITIVE_POSITIVE_EXTRACTION.md) |
 | Balanced low-influence three-candidate plurality attains the limiting optimum through 1531/2000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADDITIVE_POSITIVE_EXTRACTION.md) |
+| A profile-sensitive directed sine comparison proves simplex optimality at 77/100 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_COMPARISON.md) |
+| The 77/100 anchor supplies an explicit left-hand simplex interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_COMPARISON.md) |
 | Gaussian midpoint weighting preserves a relative estimate for pinned tripod loss | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_WEIGHTED_TRIPOD_PINNING.md) |
 | Weighted pinning and centered force estimates enlarge the final interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_NUMERIC_THRESHOLD.md) |
 | Three-cell posterior regret has an exact price-and-mismatch support formula | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md) |
