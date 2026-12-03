@@ -325,3 +325,20 @@ The terminal spectral norm alone supplies no bound on that
 earlier adverse-profile set.
 
 [Directed wider-join scalar calculation](check_three_cell_two_anchor_curvature_775.py)
+
+Unequal reserves can also be used. If the two singleton endpoint
+reserves are \(\epsilon_-,\epsilon_+>0\), use \(B_*\) in their
+linear interpolation. At interpolation parameter \(0<t<1\), divide
+the two endpoint costs by \(t(1-t)\). Their coefficient has minimum
+\[
+  \min_{0<t<1}\left(\frac{\epsilon_-}{t}+
+                    \frac{\epsilon_+}{1-t}\right)
+                 =(\sqrt{\epsilon_-}+\sqrt{\epsilon_+})^2 .
+\]
+Thus a curvature bound \(C\) suffices when
+\(C(u_+-u_-)^2/2<(\sqrt{\epsilon_-}+\sqrt{\epsilon_+})^2\).
+A row conversion factor multiplies its endpoint reserve before this
+comparison. On \([31/40,39/50]\), the directed curvature is below
+44 and \(C(u_+-u_-)^2/8<0.002218\) using its unrounded bound.
+Consequently reserves \(1/500\) and \(1/400\) at the respective
+singleton endpoints would suffice for the second join.

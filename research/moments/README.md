@@ -1307,7 +1307,10 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | The mean-capped interval comparison reaches 1541/2000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MEAN_CAPPED_SINE_FLOOR.md) |
 | Unrestricted balanced three-cell simplex optimality and uniqueness through 1541/2000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MEAN_CAPPED_SINE_FLOOR.md) |
 | The coupled sine comparison proves simplex optimality and uniqueness at 31/40 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_775.md) |
-| An explicit sufficient endpoint reserve can join the next correlation gap | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_COMPARISON.md) |
+| Explicit endpoint reserves suffice for two adjacent correlation joins | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_COMPARISON.md) |
+| Both endpoint profile comparisons retain the relative reserve 1/500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_LARGER_RESERVE.md) |
+| The enlarged endpoint reserves certify the entire intervening band | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_LARGER_RESERVE.md) |
+| Unrestricted balanced three-cell simplex optimality and uniqueness through 31/40 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_LARGER_RESERVE.md) |
 | Area-based orientation and shorter force collars enlarge the near-one interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_AREA_ALIGNMENT.md) |
 | The discrete transfer values constrain the Hermite spectrum across rotation angles | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TRANSFER_ROTATION_RECURRENCE.md) |
 | All positive-rate transfer rotation inequalities still permit abstract right contacts | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TRANSFER_ROTATION_RECURRENCE.md) |
