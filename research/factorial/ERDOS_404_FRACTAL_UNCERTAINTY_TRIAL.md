@@ -539,3 +539,108 @@ The verified all-divisible base for this induction is
 [depth-sixteen checks](ERDOS_404_DEPTH16_FIRST_BOUNDARY.md)
 cover four parameter progressions. A proof for all
 boundaries beyond the verified base remains an obligation.
+
+## Removing exceptional aliases with compatible factorials
+
+**Proposition (Exact removal of finitely many fine aliases).**
+Use the [geometric widths](ERDOS_404_RESULTANT_BRIDGE.md#geometric-depth-blocks-and-an-older-terminal-cover-below-the-buffer-scale)
+at \(p=257\). Fix \(K_0\ge1\). For all sufficiently large blocks set \(X_i\)
+to the \(p\)-grid rounding up of \(64K_0 R_i/\log_p R_i\), write
+\(D_i=\lceil 2X_i+p\rceil\), and set \(b=r+J(D_i)\). In suffix units
+write \(Q=p^n=qM\) with \(M=p^{r-s_i}\). Given at most \(K_0\)
+fine prefixes modulo \(p^b\), there is a complex measure \(\sigma\) of
+mass one on legal masks of actual spare factorials with
+\[
+  \widehat\sigma(a)=0\text{ on the specified prefixes},
+  \qquad
+  \|\sigma\|_1\le p^{O_{p,K_0}(r/\log r)}.
+\]
+This holds at every positive \(p^r\)-divisible endpoint if each
+unprotected ordinary layer of the reverse band \([X_i,2X_i]\)
+has one undeleted site outside the other reservoirs, and if the
+block-aged budget allows that site in addition to the other choices.
+A fine prefix means \(M\nmid a\). If \(v_p(N)\ge r+J(D_i)\),
+the variation bound improves to \(p^{O_{p,K_0}(r/(\log r)^4)}\).
+
+**The signed collision inequality.**
+The [simultaneous-witness argument](ERDOS_404_PROJECTED_TERMINAL_ROWS.md#simultaneous-witnesses-with-a-smaller-fine-palette)
+also applies to a complex auxiliary measure \(\nu\) of mass one.
+If every carry of the probability law \(\eta\) is missing, the set
+of carry-minus-auxiliary values has at most \(t\) distinct lifts
+per coarse label when the palette omits \(t\) shifts and any \(t+1\)
+choices share a witness. This also bounds the support of
+\(\theta=\eta*\widetilde\nu\), with
+\(\widetilde\nu(x)=\overline{\nu(-x)}\). Cauchy–Schwarz on each
+coarse fibre, then Parseval on both groups, gives
+\[
+   \sum_{M\nmid a} |\widehat\eta(a)\widehat\nu(a)|^2
+   \ \ge\ (M/t-1)\sum_{M\mid a}|\widehat\eta(a)\widehat\nu(a)|^2
+   \ \ge\ M/t-1 .
+\]
+The complex weights enter only the inequality. A representation
+still uses ordinary binary masks.
+
+**Choice of spares.**
+Split the band into \(K_0\) parts of length \(X_i/K_0+O(p)\)
+along ordinary layer boundaries. The bands of successive geometric
+blocks are disjoint for large \(i\), after the carry cut and
+outside the frozen base tail. In an interval of length \(L\) in
+this band at most \(L/100+O_p(\sum_{j\le\log_p D_i}U_j)\)
+sites are protected. The additive error is
+\(O_p(X_i/(\log X_i)^4)\), as in the
+[moving chain](ERDOS_404_VIRTUAL_PHASE_ENERGY.md#a-moving-reverse-chain-attenuates-every-fine-conductor).
+Thus the available endpoints within each part span
+\(X_i/K_0-o(X_i)\) and successive spare sites can be chosen with
+gaps at most \(G_i=O_p(X_i/(\log X_i)^4+p)\).
+
+Use one part for each specified alias. Fix a character in it of
+exact conductor \(p^{e_*+t'}\), where \(s_i<t'\le r\) and
+\(e_*=J(N-1)-J(E)\) in suffix units. At reverse distance \(d\)
+let \(w_d=(N-1-d)!/E!\) and let \(\theta_d\) be the centered
+phase \(a w_d/Q\bmod 1\). Its exact denominator is \(p^{t'+J(d)}\).
+For successive distances \(d>d'\) the exact recurrence gives
+\(w_{d'}=P(N)w_d\) with \(P(X)=\prod_{\ell=d'+1}^{d}(X-\ell)\).
+With \(u=v_p(N)-r\), set \(B_i=\max(0,J(D_i)-u)\).
+Since \(P(N)-P(0)\) is divisible by \(p^{r+u}\),
+\[
+ \theta_{d'}-P(0)\theta_d \in p^{-B_i}\mathbb Z .
+\]
+If every \(|\theta_d|<p^{-B_i}/[2(1+D_i^{G_i})]\), this difference
+is zero in \(\mathbb R\), using \(|P(0)|\le D_i^{G_i}\).
+The product of the reverse distances between the extreme sites has
+base-\(p\) logarithm at least \((X_i/K_0-o(X_i))\log_p X_i\),
+which exceeds \(r+J(D_i)\) for large \(i\). Real multiplication
+would grow the initial magnitude, at least \(p^{-r-J(D_i)}\),
+beyond one. Therefore at some available site
+\[
+   |\sin(\pi a w_d/Q)|\ \ge\ \frac{p^{-B_i}}{1+D_i^{G_i}}.
+\]
+This proof works for every \(u\ge0\). Since \(n-v_p(w_d)=r+J(d)\le b\),
+the phase at this site is constant throughout the alias.
+
+With the positive exponent convention for the transform put
+\(z=\exp(2\pi i a w_d/Q)\) and use
+\(\sigma_d=(\delta_{w_d}-z\delta_0)/(1-z)\).
+This factor kills the whole alias and has variation
+\(2/|1-z|=1/|\sin(\pi a w_d/Q)|\). Convolving the factors
+uses disjoint sites and charges their fixed pool to the witness
+budget. The estimates follow from \(B_i=O_p(X_i)\) and
+\(G_i\log_p D_i=O_{p,K_0}(r/(\log r)^4)\).
+
+In particular, for an auxiliary law \(\nu_0\) before adding the
+spares, put \(\nu=\nu_0*\sigma\). If \(A_{\rm exc}\) is the union
+of the specified aliases, then
+\[
+ \sum_{M\nmid a}|\widehat\eta(a)\widehat\nu(a)|^2
+ \le p^{O_{p,K_0}(r/\log r)}
+     \sum_{\substack{M\nmid a\\a\notin A_{\rm exc}}}
+                 |\widehat\eta(a)\widehat\nu_0(a)|^2 .
+\]
+Thus both aligned frequencies in the two-frequency test can be
+removed along with their aliases using \(K_0=2\). The alias depth
+\(b=O_{p,K_0}(r)\) lies in the resultant moment range. The unitary
+Fourier minor keeps its large norm. The cancellation applies to
+the compatible auxiliary measure. With the empty-mask palette
+\(\{0\}\) the threshold is \(1/(M-1)\), provided the entire site
+pool still admits a common witness. A bound on the remaining raw
+mass and a bridge beyond the verified depth-fifteen base remain open.

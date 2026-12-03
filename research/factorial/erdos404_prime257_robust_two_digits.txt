@@ -1,0 +1,19 @@
+Exact Fourier upper bounds for arbitrary deletions in a 257-site factorial layer.
+
+Replay from the repository root:
+  g++ -std=c++20 -O3 -Wall -Wextra -fopenmp research/factorial/verify_erdos404_prime257_robust_two_digits.cpp -o /tmp/verify_erdos404_prime257_robust_two_digits
+  /tmp/verify_erdos404_prime257_robust_two_digits
+  /tmp/verify_erdos404_prime257_robust_two_digits 125
+
+prime 257, modulus 66049, kept sites 128
+checked starts 257, nonprincipal frequencies per start 66048
+largest Fourier sum bound 26702816571636/70368744177664 (0.3794698468) at start quotient 88
+inconclusive starts 0
+
+prime 257, modulus 66049, kept sites 125
+checked starts 257, nonprincipal frequencies per start 66048
+largest Fourier sum bound 59385976441506/70368744177664 (0.8439254833) at start quotient 88
+inconclusive starts 0
+
+The 125-site output also reproduced in a serial build without -fopenmp.
+A separate 124-site run was inconclusive and gives no conclusion about coverage at that size.

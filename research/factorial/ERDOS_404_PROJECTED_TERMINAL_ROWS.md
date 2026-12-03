@@ -1521,6 +1521,46 @@ precision. Their raw overlap relevance is the exact
 transversal factor \(p^{-3}\) in the
 [alias mass calculation](ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md#unnormalized-mass-of-positive-local-alphabets).
 
+**Proposition (Any 125 sites in an ordinary layer cover two digits at 257).**
+For every positive \(A\equiv0\bmod257\), choose any 125 sites
+in \([A,A+257)\). Their factorials, normalized by \(A!\),
+cover every residue modulo \(257^2\) by binary subset sums.
+Thus two disjoint pools in the same layer each supply an
+independent two-digit alphabet while leaving seven sites available.
+This applies at arbitrary ordinary layer starts, including the
+last layer at all boundaries divisible by \(257^2\).
+
+Write \(p=257\), \(q=p^2\). The normalized weights modulo \(q\)
+are \(w_j=\prod_{k=1}^j(A+k)\) for \(0\le j<p\).
+They depend only on \(A/p\bmod p\). For the fair mask law on
+a retained set \(I\), the absolute Fourier amplitude at \(a\)
+is \(\prod_{j\in I}\cos(\pi x_j)\), where
+\(x_j=\|a w_j/q\|\) is the distance to the nearest integer.
+On \(0\le y<\pi/2\), integrating
+\(\tan y\ge y+y^3/3+2y^5/15\) gives
+\(-\log\cos y\ge y^2/2+y^4/12+y^6/45\). The tangent inequality
+follows by iterating \(\tan'(y)=1+\tan^2 y\).
+Using \(\pi>223/71\) yields the lower penalty
+\(4.93x_j^2+8x_j^4+21x_j^6\).
+
+The [exact replay](verify_erdos404_prime257_robust_two_digits.cpp)
+rounds each of the three penalties down in units of \(2^{-28}\).
+It takes the 125 smallest centered distances over the entire layer,
+which gives a lower bound on the total penalty for any retained
+set of size 125. If \(S\) is the sum of the scaled penalties,
+the amplitude is at most \((127/128)^k\) for
+\(k=\min(8192,\lfloor127 S/2^{28}\rfloor)\), since
+\(\log(128/127)<1/127\). The checker rounds each iterative
+multiplication by \(127/128\) up in units of \(2^{-46}\).
+It checks every start and every nonprincipal character, using
+symmetry of the antipodal pair \(a,-a\).
+The [largest resulting sum bound](erdos404_prime257_robust_two_digits.txt)
+is \(59385976441506/70368744177664<1\). Fourier inversion then gives
+positive probability at every residue. The seven spare sites or
+larger deletion budgets in ordinary layers can be charged to
+separate compatible allocations, according to the number of copies
+required. The statement covers only two digits.
+
 ### Inherited deletions with one earlier terminal cover
 
 **Proposition (Pairwise terminal witnesses with bounded inherited deletions).**
