@@ -21,6 +21,10 @@ give the stronger unrestricted interval
 \[
            1-\tfrac12\,10^{-23500}\le\rho<1.                    \tag{NT4}
 \]
+Accounting for how close the physical junction lies to zero further gives
+\[
+           1-\tfrac12\,10^{-21000}\le\rho<1.                    \tag{NT5}
+\]
 
 ## Cutoff and order of choices
 
@@ -219,7 +223,7 @@ Suppose \(0<e\le10^{-11750}\), and take any balanced planar
 maximizer. The packed-score bound (PSR1), with the exact Mehler
 scores at smoothing parameter \(\sqrt\rho\), aligns it to a
 centered simplex with mismatch at most
-\(10^4(10^{-11750})^{1/8}<10^{-1383}\).
+\(10^5(10^{-11750})^{1/4}<10^{-1383}\).
 Use (BC1) at target normal tolerance parameter
 \(\theta=6\cdot10^{-12}\), observation radius \(10^{1696}\) and
 microscopic area tolerance \(10^{-33}\).
@@ -241,6 +245,21 @@ maximizer up to the stated equivalences. The conversion
 · [Annular shell fitting and chart guards](THREE_CELL_NEAR_ONE_GOOD_SHELL.md)
 · [Exact relative comparison](THREE_CELL_NEAR_ONE_EXPLICIT_BINARY_COMPARISON.md)
 
+## Composition with the junction-dependent density bound
+
+At \(0<e\le10^{-10500}\), the quadratic perimeter comparison
+used in (PSR1) gives mismatch at most
+\(10^5e^{1/4}\le10^{-1383}\). This also places the physical
+junction within \(10^{-1302}\) of the origin by (GS5).
+Use the same normal tolerance parameter, launch radius and
+observation radius as in (NT4). The sharper midpoint-density
+bound (GS6) supplies the central fit at this shorter noise
+restriction. The remaining launch, exterior and chart
+estimates and (R23) apply throughout this interval, using the
+explicit replay in the good-shell checker. Thus the vanishing
+of \(E_C+E_O\) gives the same conclusion with (NT5).
+[Junction-dependent density error (GS5)–(GS6)](THREE_CELL_NEAR_ONE_GOOD_SHELL.md#use-the-physical-position-of-the-triple-in-the-density-error)
+
 ## Ambient dimension and the voting consequence
 
 Existence and dimension reduction follow from Heilman–Tarter,
@@ -248,10 +267,10 @@ Lemma 2.3 and Theorem 1.9, with three positive prescribed masses
 at positive correlation. Every optimizer is cylindrical over a
 planar optimizer after rotation and null changes. Its planar
 partition is balanced and satisfies the previous proof. This gives
-the stated Gaussian optimum and equality throughout (NT4).
+the stated Gaussian optimum and equality throughout (NT5).
 [Heilman–Tarter](https://arxiv.org/abs/2011.05583)
 
-For any fixed \(\rho\) in (NT4) and any \(\epsilon>0\), there
+For any fixed \(\rho\) in (NT5) and any \(\epsilon>0\), there
 are \(D\) and \(\tau>0\) such that every balanced
 \(f:[3]^m\to\Delta_3\) under the uniform product measure with every
 degree-\(D\) influence at most \(\tau\) has
@@ -264,7 +283,7 @@ The product noise retains each vote with probability \(\rho\)
 and resamples it uniformly otherwise. Isaksson–Mossel,
 Theorem 7.1, gives an ordinary Gaussian partition of the same
 masses whose stability differs by at most \(\epsilon\).
-Apply (NT4) and their Lemma 7.3, which identifies the plurality
+Apply (NT5) and their Lemma 7.3, which identifies the plurality
 limit with the regular simplex stability. The condition on
 ordinary influences implies the stated degree-\(D\) condition.
 [Isaksson–Mossel](https://arxiv.org/pdf/0903.3362)

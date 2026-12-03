@@ -296,6 +296,21 @@ therefore apply for every \(0<\rho\le3043/4000\).
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_ellipsoidal_priced_phase.py --verify research/plurality-stability/three_cell_ellipsoidal_priced_phase_extension_verification.json.xz --workers 3
 ~~~
 
+## Adjoining extension through \(381/500\)
+
+Twelve further rational slabs cover
+\([3043/4000,381/500]=[0.76075,0.762]\) with largest comparison norm
+at most \(1.997327575<1.999\). The two fixed-field replay batches check
+all retained directed inequalities and the exact adjoining endpoints.
+This extends the direct simplex comparison and uniqueness to
+\(0<\rho\le381/500\), by dimension reduction.
+
+[Further rate receipt](three_cell_ellipsoidal_priced_phase_adjoining_verification.json.xz)
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_ellipsoidal_priced_phase.py --verify research/plurality-stability/three_cell_ellipsoidal_priced_phase_adjoining_verification.json.xz --workers 4
+~~~
+
 ## Gaussian-to-discrete consequence of the current direct interval
 
 For every fixed positive correlation in the proved range, the
@@ -304,3 +319,71 @@ balanced three-candidate rules whose maximum voter influence tends
 to zero. Exactly balanced plurality with the neutral tie-breaking
 rule attains the limiting value.
 [Balanced voting transfer](GAUSSIAN_DISCRETE_STABILITY_TRANSFER.md)
+
+## Simultaneous signed extraction of the first two powers
+
+Write \(H_1=H(c)\), \(H_2=H(c^2)\) and use the same positive
+Taylor functional as in (PT5). For every angular parameter \(a\ge0\)
+and every pair of width vectors,
+\[
+ H(e^{ac})\ge aH_1+\frac{a^2}{2}H_2.                             \tag{PT9}
+\]
+Here \(H_2\) is signed. In particular (PT9) is consistent with the
+obstruction to extracting the first term alone.
+
+Put \(q=1+c\). Multiplying the difference in (PT9) by \(e^a\)
+and matching coefficients in \(a\) gives
+\[
+ e^a\left[H(e^{ac})-aH_1-\frac{a^2}{2}H_2\right]
+ =\sum_{j\ge3}\frac{a^j}{j!}
+   \left[H(q^j)-jH_1-\binom j2H_2\right].                       \tag{PT10}
+\]
+The terms below degree three vanish by linearity and \(H(1)=0\).
+For \(3\le j\le9\), apply (PT7) to the polynomial
+\(\sum_{k=3}^j\binom jk c^k\). The directed checker uses its exact
+Fourier coefficients and the same center, edge and rational box
+tests as (PT6). The checker also proves \(H_2\le(6/5)H_1\).
+Together with (PT6), this proves nonnegativity in (PT10) for
+\(10\le j\le13\), since \(b_j\ge j+(6/5)\binom j2\) there.
+
+For \(j\ge14\), the hinge representation with the nonnegative
+\(\Psi\) from (PT6) yields
+\[
+ \frac{H(q^j)}{j(j-1)}
+ =\int_{-1}^1(1+x)^{j-2}\Psi(x)\,dx
+ \ge\int_0^1(1+x)^{11}\Psi(x)\,dx
+ \ge\frac{59}{78}H_1 .
+\]
+The last coefficient exceeds \(1/(j-1)+3/5\), giving the
+remaining terms of (PT10). Uniform convergence on the compact
+cosine domain justifies applying the bounded linear functional
+to the shifted exponential series.
+
+Under the second radial tilt, pair (PT9) with the exact negative
+Taylor slack \(N_2\) for \(c^2\). For independent widths with
+\(R_2=\mathbb E|p-p_*|^2\) and \(\mu_2=\mathbb E p-p_*\), this gives
+\[
+ \pi^2\,\mathbb E(H_2+N_2)
+ =\frac9{32}-\frac18\sum_i(\mathbb E\sin(2\pi p_i))^2
+       -\frac{27}{32}(R_2+|\mu_2|^2).                           \tag{PT11}
+\]
+Indeed the nonconstant Fourier term in \(c^2\) is
+\(\cos(2\pi v)/2\). The positive Taylor slack contributes
+\(\frac1{16}(\sum_i\cos(2\pi(p_i+p'_i))+3/2)\) and
+\(-\frac{27}{64}|p+p'-2p_*|^2\) in units of \(\pi^{-2}\).
+The negative slack contributes
+\(\frac1{16}\sum_i[1-\cos(2\pi(p_i-p'_i))]\).
+Combining the two cosine terms gives (PT11).
+For the uniform law on the three vertices, its value is
+\(-9/32\). A comparison using the full first power through (PT9)
+must include the signed second contribution. This uses the
+second negative slack, which would otherwise be available as an
+independent even reserve. The ledgers (PT8) and (PT9) can be used
+as alternatives.
+
+[Signed extraction checker](check_three_cell_signed_positive_extraction.py)
+· [Directed shape receipt](three_cell_signed_positive_extraction_verification.json)
+
+~~~sh
+.venv/bin/python research/plurality-stability/check_three_cell_signed_positive_extraction.py --verify
+~~~

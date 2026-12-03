@@ -1,0 +1,47 @@
+{
+  "first_power_ratio": "6/5",
+  "high_shifted_power_coefficient": "59/78",
+  "shapes": [
+    {
+      "degree": 0,
+      "vertex_radius": "1/512",
+      "boxes": 243
+    },
+    {
+      "degree": 3,
+      "vertex_radius": "1/512",
+      "boxes": 501
+    },
+    {
+      "degree": 4,
+      "vertex_radius": "1/512",
+      "boxes": 397
+    },
+    {
+      "degree": 5,
+      "vertex_radius": "1/512",
+      "boxes": 383
+    },
+    {
+      "degree": 6,
+      "vertex_radius": "1/512",
+      "boxes": 387
+    },
+    {
+      "degree": 7,
+      "vertex_radius": "1/512",
+      "boxes": 397
+    },
+    {
+      "degree": 8,
+      "vertex_radius": "1/512",
+      "boxes": 419
+    },
+    {
+      "degree": 9,
+      "vertex_radius": "1/512",
+      "boxes": 449
+    }
+  ],
+  "base_checker_sha256": "ac2bf7d65346b585fd3bd91d2c2c7d9d2fc92063fe72ccef313a892291cf892a"
+}

@@ -206,3 +206,51 @@ length for arbitrary maximizers.
 [Prescribed-tolerance bounded chart](THREE_CELL_NEAR_ONE_NUMERIC_BOUNDED_CHART.md#chart-transfer-with-a-prescribed-normal-tolerance)
 · [Relative comparison](THREE_CELL_NEAR_ONE_EXPLICIT_BINARY_COMPARISON.md)
 · [Scalar checks](check_three_cell_near_one_good_shell.py)
+
+## Use the physical position of the triple in the density error
+
+The same parameters work at \(e\le10^{-10500}\) when the coarse
+input comes from (PSR1). Let \(p_0\) be the physical point
+represented by the noise-coordinate pivot \(p\). The coarse
+chart puts \(p_0\) in \(B_{\ell/2}\). At least one of the
+reference simplex phases is at distance at least \(|p_0|/2\)
+from \(p_0\). Since all labels win at \(p_0\), (JD1) at
+\(|p_0|/4\) and the Gaussian density bound \(1/20\) on \(B_1\)
+give \(d(A,T)\ge (9\cdot10^{-13}/320)|p_0|^2\) if
+\(|p_0|\ge16e\). Combining the two cases with (PSR1) yields
+\[
+ |p_0|\le10^{10}e^{1/8}\le10^{-1302}.                         \tag{GS5}
+\]
+The bound at the comparison center is therefore stronger than
+the common physical radius cap used in (AG17).
+
+Indeed the proof of (AG17) keeps its volume-repair term
+\(2\cdot10^{19}e\,m\). For the midpoint-density term, put
+\(v=x+z/2\) with \(|x|\le s_*\le2R\), and write
+\(W(v)=\exp(-P-Q)\) where
+\[
+ |P|\le 2e|p_0|s_*+e|p_0||z|,
+ \qquad 0\le Q\le 2e^2s_*^2+e^2 |z|^2/2.
+\]
+Use \(|W(v)-1|\le(|P|+Q)\exp(|P|)\) and
+\(\exp(2e|p_0|s_*)\le2\). The bounds \(2,2,4\) on the
+Gaussian expectations of \(\exp(|Z|/10)\),
+\(|Z|\exp(|Z|/10)\), and \(|Z|^2\exp(|Z|/10)\) give
+\[
+ \sup_{|x|\le s_*}\mathbb E|W(x+Z/2)-1|
+ \le 8e|p_0|s_*+4e|p_0|+8e^2s_*^2+4e^2 .
+\]
+The two endpoint orders in (AG17) thus permit
+\[
+ C_R=2\cdot10^{19}
+      +128(R+1)(|p_0|+e(R+1))                                  \tag{GS6}
+\]
+in (GS4). All other launch, shell repinning and chart checks
+continue to hold. The replacement term
+\(1460 b^2\,15000 e C_R R^{3/2}\) with (GS6) is less than
+\(10^{-3}m_*\) at the new cutoff. As before the boundary
+error, the midpoint-density error and the volume repair concern
+one common, ordinary balanced maximizing partition.
+[Packed-score localization](THREE_CELL_NEAR_ONE_PACKED_SCORE_ROUNDING.md)
+· [Phase density (JD1)](THREE_CELL_NEAR_ONE_BOUNDED_JUNCTION.md#effective-phase-density-and-bounded-triple-uniqueness)
+· [Exact replay at both noise lengths](check_three_cell_near_one_good_shell.py)

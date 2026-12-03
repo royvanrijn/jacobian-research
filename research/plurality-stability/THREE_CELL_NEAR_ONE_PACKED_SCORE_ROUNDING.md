@@ -4,9 +4,9 @@ Write \(e=\sqrt{2(1-\rho)}\) and
 \(d(A,T)=\gamma_2\{A\ne T\}\) for labeled partitions. For every
 balanced planar maximizer and \(0<e\le10^{-1200}\),
 \[
- \inf_{T\ {\rm centered\ simplex}}d(A,T)\le 10^4 e^{1/8}.       \tag{PSR1}
+ \inf_{T\ {\rm centered\ simplex}}d(A,T)\le 10^5 e^{1/4}.       \tag{PSR1}
 \]
-In particular \(e\le10^{-11096}\) gives mismatch at most
+In particular \(e\le10^{-5552}\) gives mismatch at most
 \(10^{-1383}\). This uses the exact midpoint-smoothed score
 perimeter and a geometric packing estimate for the region where
 all three conditional masses are appreciable.
@@ -141,12 +141,8 @@ Since \(1-q_i\le5(1-u_i)\), the mismatch
 The event \(\Delta\le1/12\) has probability at least \(1-60e\).
 For each such outcome the square repair in (EL4) gives an ordinary
 balanced \(B\) with \(d(A,B)\le2\Delta\) and
-\(P_\gamma(B)\le P_\gamma(B_0)+34\sqrt\Delta\). Apply the
-quantitative Gaussian three-bubble perimeter inequality in the
-normalization following (EL4),
-\(P_\gamma(B)-P_\gamma(T)\ge10^{-11}d_3(B,T)^4\),
-where \(d_3\) is the infimum of the sum of cell symmetric
-differences over simplex alignments. Taking the conditional
+\(P_\gamma(B)\le P_\gamma(B_0)+34\sqrt\Delta\). Apply the quadratic Gaussian three-bubble bound (PSR3) below.
+Taking the conditional
 expectation of the resulting deterministic distance bound
 only requires measurability of \(\Delta\) and \(P_\gamma(B_0)\).
 The conditional mean of \(\Delta\) is at most \(10e\), and
@@ -154,9 +150,73 @@ that of the nonnegative upper bound
 \(P_\gamma(B_0)-P_\gamma(T)+34\sqrt\Delta\) is at most
 \(120\sqrt e\). Indeed the perimeter excess on the bad event is at
 least \(-P_\gamma(T)>-1\), so conditioning increases its upper bound
-to at most \(2\sqrt e+120e\). Jensen's inequality and the triangle
-inequality give \(d_3(A,T)/2\le20e+
-(120\cdot10^{11})^{1/4} e^{1/8}/2<10^4 e^{1/8}\), as claimed.
+to at most \(2\sqrt e+120e\). Jensen's inequality and the triangle inequality give
+\(d(A,\operatorname{Orb}T)\le20e+\sqrt{120\cdot10^7}\,e^{1/4}
+<10^5 e^{1/4}\), as claimed.
 [Square repair and perimeter stability](THREE_CELL_NEAR_ONE_EFFECTIVE_LOCALIZATION.md)
 · [Heilman, Theorem 1.6](https://arxiv.org/abs/1901.03934)
 · [Exact scalar replay](check_three_cell_packed_score_rounding.py)
+
+## Quadratic Gaussian three-bubble stability
+
+For any ordinary balanced planar partition \(B\),
+\[
+ P_\gamma(B)-P_\gamma(T)
+       \ge10^{-7}d(B,\operatorname{Orb}T)^2.                    \tag{PSR3}
+\]
+To deduce this form of stability from Heilman's Theorem 1.6,
+put \(c=3/(2\sqrt{2\pi})\), \(G=c^2-W_1(B)\) and
+\(\beta=\sqrt{W_1(B)}\), where \(c^2=W_1(T)\).
+For \(\beta>0\), normalize the centroid columns by \(\beta\).
+The three resulting vectors have sum zero and squared norm
+sum one. If \(\ell_e\) are the three pairwise distances,
+then \(\sum_e\ell_e^2=3\). The expected maximum of their
+Gaussian linear scores is \(c\sum_e\ell_e/3\).
+Indeed the angular integral of the support function of
+their triangle equals its perimeter. The mean radius for
+the planar Gaussian is \(\sqrt{\pi/2}\).
+The expectation of the score assigned by \(B\) is \(\beta\),
+so \(\beta\le c\sum_e\ell_e/3\le c\). This proves \(G\ge0\),
+including \(\beta=0\).
+
+For \(G\le10^{-4}\), one has \(\beta>0\) and
+\(\sum_e(\ell_e-1)^2\le6(1-\beta/c)\le24G\).
+In particular all \(\ell_e\) are between \(0.95\) and \(1.05\).
+Let \(P\) be the orthogonal projection onto the centered
+label plane. Double centering the difference of the
+squared-distance matrices bounds the Frobenius difference
+of the normalized Gram matrix from \(P/2\) by
+\(\sqrt{24G}(2.05)/\sqrt2\le8\sqrt G\).
+The least eigenvalue on the label plane is at least \(0.42\).
+Taking the polar factors to align the normalized centroid
+matrices, their Frobenius difference is bounded by the same
+\(8\sqrt G\) since
+\(\sqrt{0.42}+\sqrt{0.5}>1\). This uses the eigenvalue
+formula for square roots against the scalar matrix \(P/2\)
+on the centered label plane.
+
+The conical winners of the normalized centroid scores
+differ from \(B\) in mass at most \(2G/t+3t\) for any
+\(t>0\). A mismatch of score regret at least \(t\) costs
+\(t\) in the expected regret, which is at most \(c-\beta\le2G\).
+The other mismatches lie in one of the three pairwise
+Gaussian score strips of probability at most \(t\), using
+\(2\phi(0)/0.95<1\). Their conical winners differ from those
+of the aligned simplex on a set of mass at most
+\(3\cdot8\sqrt{2G}\le36\sqrt G\). In fact each disagreement
+requires two opposite signs of a pair score. Its Gaussian
+mass is the angle between the unit pair directions divided
+by \(\pi\), at most half their chord distance, in turn at
+most the unnormalized pair-vector distance since the
+reference pair has length one.
+Take \(t=\sqrt G\), with \(t\downarrow0\) if \(G=0\).
+For \(G>10^{-4}\), the trivial mismatch bound of one suffices.
+Together these estimates give
+\(d(B,\operatorname{Orb}T)\le 100\sqrt G\).
+
+At mass \(1/3\) the reference displacement in Heilman's
+Theorem 1.6 vanishes and its displayed constant is \(1/300\).
+Converting the sum of cell boundary measures to counting
+each interface once with the planar Gaussian density gives
+at least \(G/600\). This implies (PSR3).
+[Heilman, Theorem 1.6](https://arxiv.org/html/1901.03934)

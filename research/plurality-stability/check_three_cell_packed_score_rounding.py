@@ -51,10 +51,15 @@ def main():
     assert 4 * lipschitz < 5
     assert 60 * exponent < Fraction(1, 2)
     assert (118 - 120 * ten(-n // 2)) ** 2 > 34**2 * 10
-    assert 120 * ten(11) < (2 * (10**4 - 1))**4
-    assert 20**8 * exponent**7 < 1
-    assert 4 - 11096 // 8 == -1383
-    print("PSR1–PSR2: explicit localization and entrance guards verified")
+    assert 24 * ten(-4) < Fraction(1, 20)**2
+    assert 24 * Fraction(205, 100)**2 < 2 * 8**2
+    assert 2 / Fraction(95, 100)**2 < 3
+    assert 3**2 * 8**2 * 2 < 36**2
+    assert Fraction(1, 600 * 100**2) > ten(-7)
+    assert 120 * ten(7) < (10**5 - 1)**2
+    assert 20**4 * exponent**3 < 1
+    assert 5 - Fraction(5552, 4) == -1383
+    print("PSR1–PSR3: explicit localization and entrance guards verified")
 
 
 if __name__ == "__main__":

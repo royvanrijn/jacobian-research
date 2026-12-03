@@ -46,8 +46,8 @@ def check_chart_noise(noise):
     assert ten(-1383) < ten(-1145) * (6 * ten(-119))**2
 
 
-def check_launch():
-    e = ten(-11750)
+def check_launch(noise_power=11750, centered=False):
+    e = ten(-noise_power)
     radius = ten(3320)
     collar_slope = ten(-137)
     alpha = ten(-8) * collar_slope
@@ -97,11 +97,26 @@ def check_launch():
     assert 1460 * 8 * observation_radius**2 * radius * q < target_area / 1000
     assert 1460 * 6 * observation_radius**2 * h < target_area / 10
     assert 1460 * 15000 * 1000 < ten(11)
-    assert ten(11) * e * observation_radius**2 * ten(8300) <= ten(-47)
-    assert ten(-47) < target_area / 1000
+    if centered:
+        # GS5 follows from PSR1 and the JD1 ball at an actual triple.
+        assert ten(5) * 320 / (9 * ten(-13)) < ten(20)
+        assert 16 * e <= ten(-1302)
+        assert 8 * (1302 + 10) <= noise_power
+        assert Fraction(noise_power, 4) >= 1383 + 5
+        pivot_bound = ten(-1302)
+        assert 8 * e * pivot_bound * radius < 1
+        coefficient = 2 * ten(19) + 128 * (radius + 1) * (
+            pivot_bound + e * (radius + 1)
+        )
+        repair = 1460 * 15000 * e * observation_radius**2 * ten(4980) * coefficient
+        assert repair < target_area / 1000
+    else:
+        assert ten(11) * e * observation_radius**2 * ten(8300) <= ten(-47)
+        assert ten(-47) < target_area / 1000
     return e
 
 
 if __name__ == "__main__":
     check_chart_noise(check_launch())
-    print("CB3, GS1--GS4 and the revised BC1 noise budgets pass at e <= 10^-11750.")
+    check_chart_noise(check_launch(10500, centered=True))
+    print("CB3, GS1–GS6 and BC1 pass at e <= 10^-10500 using PSR1.")
