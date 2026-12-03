@@ -1311,6 +1311,12 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Both endpoint profile comparisons retain the relative reserve 1/500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_LARGER_RESERVE.md) |
 | The enlarged endpoint reserves certify the entire intervening band | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_LARGER_RESERVE.md) |
 | Unrestricted balanced three-cell simplex optimality and uniqueness through 31/40 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_LARGER_RESERVE.md) |
+| Depth-dependent Gaussian interactions enlarge the explicit local energy and assignment basin | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LAYERED_TRANSFER_BASIN.md) |
+| Clipped polar probes enlarge the directed continuum exclusions around all nonsimplex grid colorings | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ROBUST_WINNER_NEIGHBORHOODS.md) |
+| Gaussian score traces rule out finite annular switches and circular walls with affine or sufficiently conical ends | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CIRCULAR_SCORE_RIGIDITY.md) |
+| The nonlocal conditional first variation requires joint information across posterior centers | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONDITIONAL_POSE_NONLOCAL_TERM.md) |
+| The stronger priced comparison gives a relative radial reserve of 1/400 at 39/50 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_78_STRONG_RESERVE.md) |
+| The strong 39/50 reserve pays the curvature cost of a possible join to 157/200 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_78_STRONG_RESERVE.md) |
 | The priced profile-sensitive comparison proves three-cell simplex optimality at 39/50 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_78.md) |
 | A signed and reflected curvature bound joins the two relative anchors through 39/50 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_REFLECTED_CURVATURE.md) |
 | Unrestricted balanced three-cell simplex optimality and uniqueness through 39/50 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_REFLECTED_CURVATURE.md) |
