@@ -69,3 +69,25 @@ The first two supports use unconditional low-raw cutoffs \(31/200\) and \(51/100
 ~~~sh
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_profile_sine_interval.py --receipt research/plurality-stability/three_cell_profile_sine_interval_to76575_verification.json.xz
 ~~~
+
+## The adjoining interval through 383/500
+
+The direct comparison also covers
+\[
+ [3063/4000,383/500]=[0.76575,0.766].
+\]
+The three support certificates apply to the interval-specific modal comparison.
+
+| Stage, zero-based | Sine gain \(q\) | Amplitude cutoff \(A_0\) | Priced boxes | Analytic boxes | Largest directed upper bound |
+|---:|---:|---:|---:|---:|---:|
+| 7 | \(9/5\) | \(3/20\) | 133 | 28 | 2.242007229 |
+| 18 | \(12/5\) | \(49/500\) | 218 | 48 | 2.243900168 |
+| 28 | \(53/20\) | \(57/500\) | 290 | 52 | 2.249959244 |
+
+The first two supports use unconditional low-raw cutoffs \(31/200\) and \(51/1000\). The third uses the projected mean bound on the small-amplitude branch, with sixteen priced boxes checked by fine quadrature. There are no unresolved leaves in any root. The final norm plus tail is at most \(1.954323825\) after 36 gain updates. This extends unrestricted simplex optimality and uniqueness to every \(0<\rho\le383/500\).
+
+[Exact adjoining interval receipt](three_cell_profile_sine_interval_to766_verification.json.xz)
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_profile_sine_interval.py --receipt research/plurality-stability/three_cell_profile_sine_interval_to766_verification.json.xz
+~~~

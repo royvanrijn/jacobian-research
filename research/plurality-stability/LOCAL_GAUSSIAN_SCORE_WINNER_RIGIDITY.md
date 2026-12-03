@@ -555,3 +555,213 @@ For positive correlations bounded away from zero, local winner
 rigidity rules out stationary branches approaching \(T\)
 through a positive spectral gap. It places no upper bound
 on the stability of a distant stationary branch.
+
+
+## Energy comparison with normal projection at all radii
+
+For balanced ordinary planar partitions, use the same moment alignment as in
+(B12), and write \(D=\gamma_2(A\ne T)\), \(L=L_\rho(A;T)\).
+The following comparison applies to arbitrary balanced partitions:
+\[
+ \begin{array}{c|c}
+  \rho & \text{sufficient bound on }D\\ \hline
+  [9/10,91/100] &10^{-135}\\
+  [9/10,19/20] &10^{-260}
+ \end{array}
+ \quad\Longrightarrow\quad
+ S_\rho(T)-S_\rho(A)\ \ge\ L/200.                                \tag{LW6}
+\]
+It suffices for excluding local competing maximizers. It uses the stability
+deficit directly. For local stationarity alone, (LW3) gives its own conclusion.
+
+To prove (LW6), assume \(L>0\), put \(s^2=L/\rho\), and use the exact
+Mehler feature in \(L^2(\gamma_2)\)
+\[
+ \Psi_\rho(x)=\rho^{-1/2}\bigl(M_{\sqrt\rho}(x,\cdot)-1\bigr).
+\]
+Its inner product is \(K_\rho(x,y)=(M_\rho(x,y)-1)/\rho\).
+For a label measure, integrate this feature componentwise. On a facet,
+the squared norm of the resulting vector is \(B_\rho\). For the
+normalized balanced transfer \((1_A-1_T)\gamma_2/s\), it is \(Q_\rho(e)/L\).
+
+For each ordered transfer use normal coordinate \(t\ge0\) and ray
+coordinate \(z\), with \(z\ge-t/\sqrt3\) in the source sector. At depth
+\(h\le10^{-4}\), retain \(t\le h,\ z\ge0\) and project to \((z,0)\).
+The other regions are deep transfers \(t>h\) and junction transfers
+\(t\le h,\ z<0\). Denote their respective contributions to \(L\) by
+\(L_s,L_d,L_j\). The normal gap is bounded below by
+\[
+             U_{\rho,ij}(z,t)\ge\tfrac45\min(t,h) .
+\]
+For the reflected normal integral at the source point, retain the
+part with normal integration variable at least \(\rho t\). On that
+part the tangential Gaussian probability is at least \(1/2\), because
+\(z\ge-t/\sqrt3\). The retained integral is
+\(\tfrac12[\Phi(2\rho t/\sqrt{1-\rho^2})-\tfrac12]\).
+At \(t\le h\), its lower bound divided by \(t\) is at least
+\((\rho/\sqrt{1-\rho^2})\phi_1(2\rho h/\sqrt{1-\rho^2})>4/5\)
+by the endpoint bounds. At greater \(t\) use the monotonicity of the
+same displayed lower bound.
+
+Write \(f\) for the signed projected ray density, normalized by \(s\)
+and relative to Gaussian surface measure. The one-sided density estimate
+and (B7), with the normal Taylor error as in (LW4), give
+\[
+              A_\rho(f)\le \frac{2}{1-20h}\frac{L_s}{L}.
+\]
+In fact the reference score divided by \(\rho\) is bounded below on the
+retained strips by \((1-20h)(a_{\rho,ij}/\rho)t\), since the minimum
+normalized normal derivative is \(1/2\) and the Hessian bound is 20.
+Each one-sided density squared costs at most twice its first normal
+moment, with the density relative to the ray measure. The square of
+the difference of the two one-sided densities is at most the sum of
+their squares.
+
+Set \(\alpha=\rho/[2(1+\rho)]\). For \(0\le t\le h\),
+the diagonal Mehler formula and its mixed normal derivative imply
+\[
+ \|\Psi_\rho(z,t)\|\le4 e^{\alpha z^2},
+ \qquad
+ \|\partial_t\Psi_\rho(z,t)\|\le11 e^{\alpha z^2}.
+\]
+For the second bound the exact squared derivative is
+\(\rho^{-1}M_\rho(x,x)
+ [\rho/(1-\rho^2)+(\rho t/(1+\rho))^2]\).
+If \(m_{ij}(z)\) is the retained mass on a normal fiber relative
+to the one-dimensional Gaussian measure, then
+\(m_{ij}(z)^2\le2\phi_1(0)\int t h_{ij}(z,t)\,d\gamma_1(t)\).
+Cauchy–Schwarz across the six ordered transfers and the tangential
+Gaussian gives
+\[
+ \frac1s\sum_{ij}\int m_{ij}(z)e^{\alpha z^2}\,d\gamma_1(z)
+ \le
+ \sqrt{6\,2\phi_1(0)\sqrt{39}\,\tfrac54}\sqrt{L_s/L}.
+\]
+Here \(\int e^{2\alpha z^2}\,d\gamma_1(z)\le\sqrt{39}\).
+The normal derivative and the transfer label norm \(\sqrt2\) bound the
+feature error of the whole normal projection by
+\(100h\sqrt{L_s/L}\). No tangential cutoff is needed.
+
+The total junction mismatch is at most \(3s^{4/3}\). Indeed
+all the junction regions with \(t\le u\) have joint Gaussian mass at most
+\(u^2\), by their six triangular area bounds and the maximum Gaussian
+density. The regions with \(u<t\le h\) have mass at most
+\(5s^2/(4u)\). Choose \(u=s^{2/3}\). The junction feature contribution
+to the normalized norm is at most \(18s^{1/3}\), since
+\(|x|^2\le4h^2/3\).
+For the deep transfers the mismatch mass \(D_d\) is at most \(5L_d/(4h)\).
+Gaussian hypercontractivity in the form
+\(\|T_{\sqrt\rho}F\|_2\le\|F\|_{1+\rho}\) yields
+\[
+ \frac{\|\Pi_{\ge1}T_{\sqrt\rho}e_d\|}{\sqrt L}
+ \le (5/(2h))^{1/(1+b)} D^{1/(1+b)-1/2}\sqrt{L_d/L},
+ \qquad b\ge \rho .
+\]
+Indeed each component is signed with magnitude an indicator and their
+support masses sum to \(2D_d\). For the power \(p=2/(1+b)>1\), the sum
+of their powers is at most \((2D_d)^p\). Use \(L\le D\) and
+\((L_d/L)^{p/2}\le\sqrt{L_d/L}\). In this argument one can first
+replace each \(L^{1+\rho}\) norm by its \(L^{1+b}\) bound.
+[Gross, Theorem 1.1 (Nelson)](https://doi.org/10.1007/BF02392573)
+
+The projection errors in the volume and rotation constraints are
+each at most
+\[
+ E=(2/h+3)s+4(2/h)^{3/4}s^{1/2}+(3+12h)s^{1/3}.
+\]
+The volume estimate drops at most \(D_d+D_j\) on each label.
+The rotation moment of the deep part is bounded by
+\(2\int_{D_d}|x|d\gamma_2/s\), and
+\((\mathbb E|X|^4)^{1/4}<2\) gives the middle term.
+The junction has \(|x|\le2h\). The motion of retained transfers
+costs at most \(2\sum\int t h_{ij}\,d\gamma_2/s\le3s\)
+in the rotation moment. Each rotation test on a label has linear
+coefficient of norm at most one by the moment normalization in (LW4).
+
+Correct the volumes and rotation with the same unit-mass bumps on
+\([1,2]\) as in (LW4). The total absolute bump coefficients are below
+\(7E\) and their \(L^2\) change is below \(60E\). Their feature norm
+cost is below \(120E\), by \(\sqrt2\,7\sup_{1\le z\le2}\|\Psi_\rho(z,0)\|<120\).
+Also \(\sqrt{A_\rho(g)}\le\sqrt{A_\rho(f)}+110E\) for the corrected
+speed \(g\), by \(a_{\rho,ij}/\rho\le3\). The gap (S37) gives
+\(B_\rho(g)\le(1-\eta)A_\rho(g)\), with
+\(\eta=17/500\) through \(b=91/100\) and \(\eta=97/5000\)
+through \(b=19/20\). Thus, with
+\[
+ a=\sqrt{\frac{2(1-\eta)}{1-20h}}+100h,\qquad
+ c=(5/(2h))^{1/(1+b)}D^{1/(1+b)-1/2},
+\]
+the normalized transfer norm is at most
+\[
+ a\sqrt{L_s/L}+c\sqrt{L_d/L}+230E+18s^{1/3}
+ \ \le\ \sqrt{a^2+c^2}+230E+18s^{1/3}.
+\]
+This allocation uses \(L_s+L_d\le L\).
+The directed scalar check uses \(h=1/12500\) for the shorter band
+and \(h=1/20000\) for the longer band. The squared bounds are less
+than \(2-1/200\) at the indicated entrances for \(D\).
+The exact deficit is \(2L-Q_\rho(e)\), giving (LW6). If \(L=0\),
+strict reference scores identify the partition.
+
+### A smaller compact core
+
+There is a companion to (LW5) with the same coefficients and smaller
+core and degree parameters:
+\[
+ S_\rho(T)-S_\rho(A)
+ \ \ge\ (2-\tfrac1{5000})L_c-P_N(\rho,e^c)+\tfrac{199}{100}L_t,
+ \quad
+ (R_c,N)=
+ \begin{cases}(36,260)& b=91/100,\\(50,520)& b=19/20.
+ \end{cases}                                                     \tag{LW7}
+\]
+For this estimate the cut at depth 1 replaces the thin cutoff \(h\).
+It is applied to any subset of the transfers, with its own loss
+\(L'\) measured at the target \(\rho\), using \(U_{\rho,ij}\ge\min(t,1)/10\) from the general
+score margin of (PH6). This last margin holds for every
+\(\rho\in[9/10,99/100]\), by the same reflected normal integral.
+For a smoothing rate \(b'\) in that range define
+\[
+ \alpha_{b'}=\frac{b'}{2(1+b')},\qquad \beta_{b'}=\frac12-2\alpha_{b'},
+ \qquad
+ K_{b'}=\frac{2e^{2\alpha_{b'}}}{1-(b')^2}\,
+         \frac{120\phi_1(0)}{\sqrt{1-4\alpha_{b'}}}.
+\]
+For any such subset with signed transfer \(e'\), its centered interaction
+satisfies \(\widetilde Q_{b'}(e')\le (K_{b'}+20)L'\).
+To see this, for \(t\le1\) use the diagonal norm of the centered feature
+\(M_{\sqrt{b'}}(x,\cdot)-1\), the factor \(e^{\alpha_{b'}}\)
+from the normal coordinate, and the same squared density estimate
+and weighted Cauchy–Schwarz across six transfers. This costs \(K_{b'}\)
+times their own loss. For \(t>1\), each label support mass \(m_i\)
+is at most one, so \(\sum_i m_i^{2/(1+b')}\le\sum_i m_i\),
+which is at most 20 times the loss of the deep part.
+Combine the two feature norms by Cauchy–Schwarz with the two
+loss shares, as in (LW6).
+
+For the portion exterior to \(B_R\), the shallow transfers have
+\(|z|>\sqrt{R^2-1}\), which multiplies the weighted tangent mass
+by \(\operatorname{erfc}(\sqrt{\beta_b(R^2-1)})\).
+The deep transfers have \(m_i\le e^{-R^2/2}\), improving their
+hypercontractive bound by \(e^{-\beta_b R^2}\).
+Thus for \(\rho\le b\) the exterior interaction is at most \(k_b L_t\),
+where
+\[
+ k_b=K_b\operatorname{erfc}(\sqrt{\beta_b(R^2-1)})
+                 +20e^{-\beta_bR^2}.
+\]
+Positivity of the centered kernel bounds the mixed contribution
+by \(10^{-4}L_c+10^4(K_b+20)k_bL_t\).
+The tail above \(N\) costs at most
+\((K_{99/100}+20)(b/(99/100))^{N+1}L_c\), by comparison of
+the Hermite multipliers at the two rates. For each stated pair
+\((R_c,N)\) the directed check bounds the last coefficient by
+\(10^{-4}\) and \((1+10^4(K_b+20))k_b\) by \(1/100\).
+This proves (LW7). At each corresponding entrance in (LW6), the
+Gaussian mass outside the core is less than half the entrance
+threshold, so a distant partition has core mismatch at least that
+half. The score loss and the joint assignments retain their (B17)
+definitions. A strict comparison on that remaining moment body
+is still needed.
+
+[Exact-kernel scalar checks for (LW6)–(LW7)](check_three_cell_projection_energy_basin.py)

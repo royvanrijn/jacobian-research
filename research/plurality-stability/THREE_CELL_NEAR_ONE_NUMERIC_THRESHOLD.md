@@ -47,6 +47,10 @@ and their launch scale. This gives
 \[
            1-\tfrac12\,10^{-2660}\le\rho<1.                    \tag{NT10}
 \]
+Gaussian-weighted phase packing and sharper mesoscopic smoothing give
+\[
+           1-\tfrac12\,10^{-2046}\le\rho<1.                    \tag{NT11}
+\]
 
 ## Cutoff and order of choices
 
@@ -386,6 +390,27 @@ The coarse mismatch bound now governs the cutoff.
 [Binary mesoscopic fit and composition (FB1)–(FB2)](THREE_CELL_NEAR_ONE_FAST_BINARY_FIT.md)
 · [Exact budget replay](check_three_cell_near_one_fast_binary_fit.py)
 
+## Composition with Gaussian-weighted phase packing
+
+For \(10^{-1330}<e\le10^{-1023}\), the scalar transformation in
+(CSP1) sharpens the entrance scale for the ternary mesoscopic fit
+used in phase packing. Each selected blended center away from the
+origin supplies a disjoint mismatch patch. Charging its Gaussian
+weight to that patch gives a self-improving coarse estimate of
+\(3\cdot10^{133}\sqrt e\) in (ST1). This is at most \(10^{-378}\),
+so the physical entrance condition in (SP1) holds.
+
+Short binary calibration cuts at the relaxed slope tolerance
+\(2\cdot10^{-34}\) supply the same final bounded chart. The
+composed launch and observation radii in noise coordinates
+are \(10^{550}\) and \(10^{546}\). Weighted pinning gives
+(OL1), and the unchanged relative comparison (R23) gives
+optimality and uniqueness. The previous composition covers
+\(0<e\le10^{-1330}\). This proves (NT11) at its lower endpoint
+and at every greater correlation below one.
+[Weighted packing and comparison (ST0)–(ST2)](THREE_CELL_NEAR_ONE_SHARP_WEIGHTED_BLEND_PACKING.md)
+· [Exact budget replay](check_three_cell_near_one_sharp_weighted_blend_packing.py)
+
 ## Ambient dimension and the voting consequence
 
 Existence and dimension reduction follow from Heilman–Tarter,
@@ -393,7 +418,7 @@ Lemma 2.3 and Theorem 1.9, with three positive prescribed masses
 at positive correlation. Every optimizer is cylindrical over a
 planar optimizer after rotation and null changes. Its planar
 partition is balanced and satisfies the previous proof. This gives
-the stated Gaussian optimum and equality throughout (NT10).
+the stated Gaussian optimum and equality throughout (NT11).
 [Heilman–Tarter](https://arxiv.org/abs/2011.05583)
 
 For any fixed \(\rho\) in (NT8) and any \(\epsilon>0\), there
@@ -409,7 +434,7 @@ The product noise retains each vote with probability \(\rho\)
 and resamples it uniformly otherwise. Isaksson–Mossel,
 Theorem 7.1, gives an ordinary Gaussian partition of the same
 masses whose stability differs by at most \(\epsilon\).
-Apply (NT10) and their Lemma 7.3, which identifies the plurality
+Apply (NT11) and their Lemma 7.3, which identifies the plurality
 limit with the regular simplex stability. The condition on
 ordinary influences implies the stated degree-\(D\) condition.
 [Isaksson–Mossel](https://arxiv.org/pdf/0903.3362)
