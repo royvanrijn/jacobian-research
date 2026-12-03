@@ -143,6 +143,165 @@ each support point to be the balanced center or an edge
 midpoint, and the midpoint of distinct such points belongs
 to neither class. Thus the support would consist of one
 point, contradicting the lower bound on \(V\).
-The proof of this wider bound is qualitative. The explicit
-floors in (AP3) have not yet been used to certify a new rate
-interval.
+This compactness argument gives no numerical coefficient.
+
+
+## Polynomial bounds that use the tilted mean
+
+For a width \(x\) on the label triangle, put \(z=x-p_*\),
+\(u=|z|^2\), \(D=\sum_i z_i^3\), and define
+\[
+ K=u/6+D,\qquad K_\beta=u/6+(1-\beta)D-\beta u^2 .
+\]
+Write \(H=\pi^2T\). The directed angular comparison gives
+\[
+ \begin{array}{ll}
+ H\ge (11/100)K,& H\ge(33/50)K_{2/3},\\
+ H\ge(4/5)K_{7/10},& H\ge K_{3/4}.
+ \end{array}                                                     \tag{AP4}
+\]
+These are pointwise comparisons on the entire triangle.
+By (PT7) with \(w_1=4/5\) and \(w_2=1/2\),
+\[
+ H(x)=-\frac{231}{80}u
+ +\frac25\left(\sum_i\cos(2\pi x_i)+\frac32\right)
+ +\frac1{16}\left(\sum_i\cos(4\pi x_i)+\frac32\right).
+\]
+In the ordered chamber \(x=(t,(1-t)/2+y,(1-t)/2-y)\),
+put \(v=t-1/3\). Then \(u=3v^2/2+2y^2\) and
+\(D=3v^3/4-3v y^2\). The four differences in (AP4) and
+their first derivatives vanish at the balanced center.
+The directed Hessian test gives nonnegativity in a center
+neighborhood. At the edge midpoint the difference and its
+\(y\)-derivative are zero, with nonnegative \(t\)-derivative
+and positive boundary \(y\)-curvature on the tested rectangle.
+A midpoint Taylor bound with the full-box second derivatives
+covers the remaining ordered chamber. Symmetry covers the
+whole triangle.
+
+Now let \(P,Q\) be independent widths of the same law, set
+\(S=(P+Q)/2,\ Z=P-p_*,\ \mu=\mathbb EZ,\ m=|\mu|\),
+\(R=\mathbb E|Z|^2\), and \(V=R-m^2\).
+Use \(W=\operatorname{proj}_{\mathbf1^\perp}(Z_i^2)_i\).
+The centered three-label identities give
+\(\|W\|^2=u^2/6\) and \(W\cdot Z=D\), with \(u=|Z|^2\).
+In particular \(|D|\le u^{3/2}/\sqrt6\).
+The simplex product gives \(D\ge u/2-1/9\).
+The first bound for \(u\le1/6\) and the second for
+\(u\ge1/6\) imply \(K(P)\ge0\).
+Also \(K(P)\le u/2\) and
+\[
+ u^2\le u/3+D,\qquad \|W+Z/6\|^2\le K(P)/2.
+\]
+For the first inequality use
+\(\sum_i P_i^3\ge(\sum_i P_i^2)^2\) by Jensen under
+weights \(P_i\). For the second,
+\(\|W+Z/6\|^2=K(P)/3+u(u-1/6)/6\), and the first
+inequality gives \(u(u-1/6)\le K(P)\).
+
+Expanding the average of the cubic polynomial gives
+\[
+ \mathbb E K(S)=R/24+m^2/12+\mathbb E K(P)/4
+                                     +(3/4)\mu\cdot\mathbb EW.
+\]
+Using \(\|W\|=u/\sqrt6\) gives the first term in the next
+maximum. For the other, replace \(W\) by \(W+Z/6\)
+in the cross term and minimize the resulting quadratic
+in \(\sqrt{\mathbb EK(P)}\). Thus with \(a=3m/(4\sqrt6)\),
+\[
+ \mathbb E K(S)\ge
+ \max\left\{(1/24-a)V+(1/8-a)m^2,\quad V/24-9m^2/32\right\}.
+                                                               \tag{AP5}
+\]
+If \(m\le M\) and \(A=3M/(4\sqrt6)<1/8\), a convex
+combination of these bounds cancels the \(m^2\) charge
+after replacing \(a\) by \(A\). With \(c=9/32\) this gives
+\[
+ \pi^2\mathbb ET(S)\ge
+ \frac{11}{100}\left(\frac1{24}
+           -\frac{c A}{c+1/8-A}\right)V .
+                                                               \tag{AP6}
+\]
+In particular \(M=13/100\) gives a coefficient above \(1/1000\)
+uniformly over the full raw-moment range. This floor can
+remain positive at raw moments where (AP3) is zero.
+
+There is also a useful small-raw estimate for the quartic
+polynomials. Write \(Q_2=\mathbb E[ZZ^{\mathsf T}]\).
+Expanding the fourth moment of the average gives
+\[
+ 16\,\mathbb E|S-p_*|^4
+   =2\mathbb E u^2+2R^2+4\operatorname{tr}(Q_2^2)
+                                  +8\mu\cdot\mathbb E(uZ).
+\]
+Use \(\mathbb E u^2\le R/6+\mathbb E K(P)\) and
+\(\operatorname{tr}(Q_2^2)\le R^2\) to obtain
+\[
+ \mathbb E K_\beta(S)\ge
+ (1/24+\beta/48)R + m^2/12-3\beta R^2/8
+ + (2-3\beta)\mathbb E K(P)/8
+ +\mu\cdot\mathbb E\bigl[A_\beta W-B_\beta u Z\bigr],
+\]
+where \(A_\beta=3(1-\beta)/4\), \(B_\beta=\beta/2\).
+For \(0\le\beta\le3/4\) the norm on the right is pointwise
+at most \(C_\beta u\), with \(C_\beta=(3-\beta)/(4\sqrt6)\).
+For \(u\le1/6\) use the triangle inequality. For \(u\ge1/6\)
+divide the squared norm by \(u^2\) and use \(D\ge u/2-1/9\).
+The bound is a convex function of \(u\) on \([1/6,2/3]\),
+so it suffices to check its endpoints. The endpoint values
+are \((A_\beta+B_\beta)^2/6\) and
+\((A_\beta-2B_\beta)^2/6\). The latter is no larger,
+since \(B_\beta\le2A_\beta\).
+
+If \(R\le R^+\) and \(m\le M\), use \(0\le\mathbb EK(P)\le R/2\).
+For \(R^+>0\) the resulting lower bound is \(R\) times
+\[
+ \frac1{24}+\frac{\beta}{48}
+ +\min(0,(2-3\beta)/16)-\frac{3\beta}{8}R^+
+ +\min_{0\le z\le M}\left(\frac{z^2}{12R^+}-C_\beta z\right).
+                                                               \tag{AP7}
+\]
+The inner minimum is a single quadratic evaluation at
+\(\min(M,6R^+C_\beta)\). If the coefficient is positive,
+multiply it by the corresponding factor in (AP4) and use
+\(R\ge V\). When \(R^+=0\) the variance vanishes.
+The larger of (AP3), (AP6), and these positive quartic
+bounds is available in (AP2). In an ellipsoidal bootstrap
+the tilt-two mean may be bounded using the same current
+resolvent as the other tilted means. This gain uses the
+existing (AP1) budget and leaves its activation condition
+unchanged.
+
+[Directed polynomial and mean-cap checks](check_three_cell_positive_tilt_shape.py)
+· [Current tilted mean bounds](THREE_CELL_PRICED_PHASE_COMPARISON.md#tilted-means-in-the-current-comparison)
+
+
+## Correlation extension with the polynomial floor
+
+The additive phase comparison uses the maximum of the original
+(AP3) floor and the new coefficients in (AP6)–(AP7).
+The updated tilt-two mean is taken from the same signed residual
+ellipsoid used for the priced odd and even tilted moments.
+On every proposed stage the new lower bound enters only the
+second positive contribution after the existing compatibility
+test for its first-tilt budget. All phase gains at the negative
+Taylor orders retain their earlier derivations.
+
+Eight adjoining rational slabs cover
+\([6123/8000,1531/2000]\). The directed checker replays
+the retained field and price inputs and verifies the exact
+cover. The largest enclosed comparison norm is
+\(1.997620326407<1.999\).
+[Polynomial continuation checker](check_three_cell_polynomial_tilt_extension.py)
+· [Directed rate receipt](three_cell_polynomial_tilt_extension_verification.json.xz)
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_polynomial_tilt_extension.py --verify --workers 7
+~~~
+
+Together with the adjoining comparison through \(6123/8000\),
+this establishes unrestricted Gaussian three-cell simplex
+optimality and uniqueness for every \(0<\rho\le1531/2000\).
+The usual Gaussian-to-discrete transfer gives the sharp limiting
+balanced low-influence voting bound at the same rates.
+[Previous additive comparison](THREE_CELL_ADDITIVE_PHASE_COMPARISON.md)

@@ -1266,6 +1266,15 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | The additive angular reserve extends the adjoining direct interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADDITIVE_PHASE_COMPARISON.md) |
 | The direct balanced three-cell comparison reaches 6123/8000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADDITIVE_PHASE_COMPARISON.md) |
 | Balanced low-influence three-candidate plurality attains the limiting optimum through 6123/8000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADDITIVE_PHASE_COMPARISON.md) |
+| The second angular tilt has a positive variance reserve under a mean cap | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADDITIVE_POSITIVE_EXTRACTION.md) |
+| Polynomial second-tilt floors extend the direct additive comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADDITIVE_POSITIVE_EXTRACTION.md) |
+| The direct balanced three-cell comparison reaches 1531/2000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADDITIVE_POSITIVE_EXTRACTION.md) |
+| Balanced low-influence three-candidate plurality attains the limiting optimum through 1531/2000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADDITIVE_POSITIVE_EXTRACTION.md) |
+| Gaussian midpoint weighting preserves a relative estimate for pinned tripod loss | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_WEIGHTED_TRIPOD_PINNING.md) |
+| Weighted pinning and centered force estimates enlarge the final interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_NUMERIC_THRESHOLD.md) |
+| Three-cell posterior regret has an exact price-and-mismatch support formula | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md) |
+| Affine score regret bounds the entire signed transfer spectrum | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md) |
+| The affine-regret spectral row excludes five additional whole broad-band heads | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md) |
 | The signed Schur comparison excludes a larger modal ball across a correlation band | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADVERSE_MODAL_SLICE.md) |
 | A shorter physical chart preserves the relative comparison with less density loss | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_SHORT_PHYSICAL_CHART.md) |
 | The balanced three-cell near-one theorem holds on a wider explicit interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_NUMERIC_THRESHOLD.md) |

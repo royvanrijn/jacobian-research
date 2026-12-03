@@ -29,9 +29,13 @@ The local chart and weighted balance repair give
 \[
            1-\tfrac12\,10^{-6720}\le\rho<1.                     \tag{NT6}
 \]
-A shorter physical chart gives the current interval
+A shorter physical chart gives the interval
 \[
            1-\tfrac12\,10^{-5980}\le\rho<1.                     \tag{NT7}
+\]
+Weighted tripod pinning and the actual local Gaussian force scale give
+\[
+           1-\tfrac12\,10^{-5080}\le\rho<1.                     \tag{NT8}
 \]
 
 ## Cutoff and order of choices
@@ -310,6 +314,22 @@ core and exterior energies vanish. This gives (NT7) at the
 endpoint and at every larger rate.
 [Short physical chart and composition (SP1)–(SP2)](THREE_CELL_NEAR_ONE_SHORT_PHYSICAL_CHART.md)
 
+## Composition with weighted tripod pinning
+
+At noise length \(0<e\le10^{-2540}\), the same launch radius
+and physical chart as in (NT7) suffice. The packed-score
+bound gives label mismatch at most \(10^{-977}\).
+The actual triple is within \(10^{-481}\) of the physical
+origin, and the localized first-variation estimate bounds
+the price norm by \(10^{-469}e\). Hence the force and torque
+errors on the good shell use the centered scale in (WP4)
+and (WP5). Direct weighted pinning yields the relative
+cut bound (WP3) with the fitted apex as center. The gluing
+and local chart errors meet (LC2). Apply the shortened
+annulus and (R23), with exterior confinement as in (NT7),
+to obtain (NT8) including equality at the lower endpoint.
+[Weighted pinning and centered force estimates](THREE_CELL_NEAR_ONE_WEIGHTED_TRIPOD_PINNING.md)
+
 ## Ambient dimension and the voting consequence
 
 Existence and dimension reduction follow from Heilman–Tarter,
@@ -317,10 +337,10 @@ Lemma 2.3 and Theorem 1.9, with three positive prescribed masses
 at positive correlation. Every optimizer is cylindrical over a
 planar optimizer after rotation and null changes. Its planar
 partition is balanced and satisfies the previous proof. This gives
-the stated Gaussian optimum and equality throughout (NT7).
+the stated Gaussian optimum and equality throughout (NT8).
 [Heilman–Tarter](https://arxiv.org/abs/2011.05583)
 
-For any fixed \(\rho\) in (NT7) and any \(\epsilon>0\), there
+For any fixed \(\rho\) in (NT8) and any \(\epsilon>0\), there
 are \(D\) and \(\tau>0\) such that every balanced
 \(f:[3]^m\to\Delta_3\) under the uniform product measure with every
 degree-\(D\) influence at most \(\tau\) has
@@ -333,20 +353,15 @@ The product noise retains each vote with probability \(\rho\)
 and resamples it uniformly otherwise. Isaksson–Mossel,
 Theorem 7.1, gives an ordinary Gaussian partition of the same
 masses whose stability differs by at most \(\epsilon\).
-Apply (NT7) and their Lemma 7.3, which identifies the plurality
+Apply (NT8) and their Lemma 7.3, which identifies the plurality
 limit with the regular simplex stability. The condition on
 ordinary influences implies the stated degree-\(D\) condition.
 [Isaksson–Mossel](https://arxiv.org/pdf/0903.3362)
 
 The loss from the binary collar is now polynomial in the observation
-radius and inverse slope tolerance. The force estimates in the bounded chart use the local Gaussian
-density, so they do not carry a minimum-density loss over the
-whole bounded region. In (NT3) the coarse localization budget fixes the cutoff.
-The microscopic launch and the final geometric comparison have
-slack at that noise length. In (NT4), the observation radius for the microscopic chart drives the launch
-scale and the flattened replacement budget. In (NT7) the coarse fit is
-again the limiting budget. In (NT7) the physical chart has less density loss.
-The microscopic launch and its force and replacement errors now determine the
-cutoff. The middle range from the lower certificate to the near-one interval
-remains open.
+radius and inverse slope tolerance. The current comparison uses
+local Gaussian density along the chart and bounds the weighted
+replacement directly. The microscopic launch and the shell fit
+still set a very small explicit noise length. The middle range
+from the direct certificate to the near-one interval remains open.
 [Exact scalar margins](check_three_cell_numeric_near_one.py)

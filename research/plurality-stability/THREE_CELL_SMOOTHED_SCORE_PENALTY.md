@@ -728,3 +728,277 @@ sum gives a convex function of \(d_B\).
 The strict distant comparison in (B17) remains open.
 [Directed simplex penalty calculation](check_three_cell_smoothed_simplex_penalty.py)
 · [Compact-core comparison](POSITIVE_CORRELATION_CONTINUATION.md#a-finite-test-for-distant-competitors-on-a-correlation-band)
+
+
+## Exact joint conditional assignment support
+
+Use the vectors \(c_i\) of (CSP6), so that
+\(|c_i-c_j|=1\) for distinct labels. At a fixed posterior
+center let \(Y=\mu+hZ\), with \(Z\) standard Gaussian and
+\(h>0\). Denote the reference label by \(T(Y)\). For a
+candidate assignment at that center retain the masses \(p_i\),
+the label mismatch \(D\) to \(T\), and the affine regret
+\(G=\mathbb E[\max_i c_i\cdot Y-c_{A(Y)}\cdot Y]\).
+Define
+\[
+  F(\lambda,t)=\mathbb E\max_i
+            [c_i\cdot Y+\lambda_i+t1_{\{i\ne T(Y)\}}].
+\]
+The following inequality holds for all centered real prices
+\(\lambda\) and every \(t\in\mathbb R\):
+\[
+       G\ge\lambda\cdot p+tD-F(\lambda,t)+F(0,0).
+                                                               \tag{CSP17}
+\]
+Indeed the candidate label can be substituted in the
+maximum. The same applies to fractional assignments by
+averaging over labels. All three probes belong to one
+posterior assignment.
+
+Write \(b_{ij}=(c_i-c_j)\cdot\mu/h\). For each \(i\) let
+\(j,k\) be the two other labels. The derivative in \(t\)
+is an explicit bivariate Gaussian integral,
+\[
+ \partial_t F(\lambda,t)=1-\sum_i\Phi_2\left(
+ b_{ij}-\frac{\max(0,t+\lambda_j-\lambda_i)}h,\
+ b_{ik}-\frac{\max(0,t+\lambda_k-\lambda_i)}h;\frac12
+ \right).                                                      \tag{CSP18}
+\]
+Every pairwise score tie is Gaussian-null on each of the
+three reference sectors. Differentiating the maximum therefore
+gives the probability that the updated winner differs from
+the reference label. For reference label \(i\) to stay the
+winner, each of its two comparison inequalities must hold
+for both sets of scores. Keeping the stricter threshold
+gives the two positive-part terms in (CSP18).
+The correlation \(1/2\) is the inner product of the
+same-label unit normals. Integrate in \(t\), splitting at
+the finitely many price differences. The starting cost
+\(F(\lambda,0)\) uses the ordinary affine winner masses and
+their first moments from the two threshold derivatives of
+\(\Phi_2\). The conditional gap-only cuts arise at
+\(\lambda=0,\ t\ge0\), where (CSP18) is the distribution
+function of the gap between the two largest scores.
+
+The supremum of (CSP17) over \(\lambda,t\) is the minimum
+regret given \(p,D\). For fractional assignments the feasible
+set is weakly compact and convex in \(L^2(\gamma_2)^3\).
+Project it onto the linear coordinates \((p,D,G)\) and
+extend the minimum to infinity off the feasible \((p,D)\).
+This is a closed convex function whose conjugate is
+\(F(\lambda,t)-F(0,0)\), by pointwise maximization.
+Biconjugacy proves the identity. The same minimum holds for
+ordinary assignments. In the nonempty fiber of the optimal
+\((p,D,G)\), an extreme point is ordinary. Otherwise choose
+two labels both bounded below by some positive constant on a
+set of positive measure. Divide the set into more pieces
+than there are constraints. A null vector of their moment
+integrals gives a bounded nonzero perturbation between the
+two labels that preserves the fiber in both directions.
+This contradicts extremality.
+
+### The sharp mass bound and a spectral consequence
+
+Let \(p^0\) be the conditional masses of the reference
+labels and write \(\phi_0=\phi(0)\). Uniformly in the posterior
+center and in the candidate,
+\[
+                       G\ge \frac{h}{4\phi_0}|p-p^0|^2 .
+                                                               \tag{CSP19}
+\]
+Indeed the covariance of the centered affine Gaussian
+scores on \(\mathbf1^\perp\) is \(h^2 I/2\).
+For a unit direction \(v\) in that plane, the directional
+derivative of the maximum ranges between \(\min_i v_i\)
+and \(\max_i v_i\). Differentiating its Gaussian average in
+the same direction bounds the Hessian of
+\(F(\lambda,0)\) by \(2\phi_0/h\). More explicitly,
+integration against the one-dimensional standard Gaussian
+derivative bounds that Hessian entry by
+\((\sqrt2/h)\phi_0(\max_i v_i-\min_i v_i)\le2\phi_0/h\).
+Use the quadratic upper bound for
+\(F(\lambda,0)-F(0,0)\), whose linear term is \(p^0\cdot\lambda\),
+in (CSP17), and optimize \(\lambda\).
+The coefficient is sharp uniformly in the center. Along
+a reference ray with \(|\mu|/h\) tending to infinity the
+problem tends to the balanced binary comparison of the
+incident labels. Along their unit contrast the Hessian
+tends to \(2\phi_0/h\). The affine winner assignments for
+small prices along that contrast attain the limiting
+reciprocal quadratic coefficient.
+
+At positive masses the exact mass-only minimum is also
+\(h[I(p^0)+\nabla I(p^0)\cdot(p-p^0)-I(p)]\), where \(I\)
+is the Gaussian perimeter profile. To see the identification,
+minimize \(F(\lambda,0)-\lambda\cdot p\) on centered prices.
+This convex function is coercive for positive \(p_i\), and
+the winner masses at a minimizer are \(p\). This winner is
+a translate of the reference regular fan because centered
+prices are precisely shifts of a planar observation.
+Its normalized directional centroid sum equals its
+Gaussian perimeter by Gaussian divergence, with the unit
+normals \(c_i-c_j\) on the interfaces. The Gaussian
+multi-bubble theorem identifies this perimeter with \(I(p)\).
+Thus the affine optimum at \(p\) is \(h I(p)+\sum_i(c_i\cdot\mu)p_i\).
+Its derivative at \(p^0\) vanishes in the centered plane.
+Subtract the optima at \(p,p^0\) to obtain the stated minimum.
+[Milman–Neeman, Theorem 1.1 and profile smoothness in Section 11](https://arxiv.org/html/1805.10961v3)
+
+For a balanced planar partition let
+\[
+ e=1_A-1_T,\qquad
+ R_{\rm aff}=\int[\max_i c_i\cdot y-c_{A(y)}\cdot y]\,d\gamma_2(y).
+\]
+Average (CSP19) over observations with
+\(\mu=\sqrt r\,x,\ h=\sqrt{1-r},\ x\sim\gamma_2\).
+The mass difference is \(T_{\sqrt r}e(x)\) and the
+unconditional law of \(Y\) is \(\gamma_2\). Thus
+\[
+             \sqrt{1-r}\sum_{m\ge1}r^m W_m(e)
+                    \le4\phi_0 R_{\rm aff}\qquad(0<r<1).
+                                                               \tag{CSP20}
+\]
+The degree-zero coefficient vanishes by balance, and
+\(W_m\) is the sum of the squared degree-\(m\) Hermite
+coefficients over labels. In particular
+\(W_m(e)\le4\phi_0\sqrt{2m+1}(1+1/(2m))^m R_{\rm aff}\)
+by taking \(r=2m/(2m+1)\) in the single-degree bound.
+For a finite head one can use (CSP20) at several trial rates,
+with sums over all retained degrees. This gives linear
+constraints in the shared transfer spectrum and centroid
+regret. A corresponding spectral exclusion requires the
+complete conic witness for its stated boxes.
+[Signed transfer spectrum](THREE_CELL_SIGNED_CONTACT_TEST.md)
+
+
+### Testing all reference orientations with the same moment head
+
+The reference in (CSP20) may be any rotation of the simplex.
+Let \(a_m,t_m\) denote the candidate and reference Hermite
+heads and \(U_\theta\) their spatial rotation. The first
+reference moment in label \(i\) is
+\(\sqrt3/(2\sqrt{2\pi})\) times the unit bisector. Hence
+\[
+ 4\phi_0 R_{\rm aff}(U_\theta T)
+ =\tfrac83\bigl(W_1(T)-\langle a_1,U_\theta t_1\rangle\bigr).
+\]
+Retaining degrees one and two in (CSP20), for every \(\theta\)
+we have
+\[
+ \begin{split}
+ \mathcal B(\theta)={}&
+ \sqrt{1-r}\sum_{m=1}^2 r^m\bigl(W_m(A)+W_m(T)\bigr)
+       -\tfrac83 W_1(T)\\
+ &+\bigl(\tfrac83-2r\sqrt{1-r}\bigr)
+                   \langle a_1,U_\theta t_1\rangle
+       -2r^2\sqrt{1-r}\langle a_2,U_\theta t_2\rangle
+       \le0 .
+ \end{split}                                                     \tag{CSP21}
+\]
+The two pairings are trigonometric polynomials of orders
+one and two. The trace component of \(t_2\) vanishes
+because each reference cell has constant circular width.
+Thus testing additional rotations requires no spatial
+integration. One can choose directions with rational sine
+and cosine and use interval head bounds. Alternatively a
+uniform upper bound \(M>0\) on \(|\mathcal B''|\) gives
+\[
+        \mathcal B(0)+\mathcal B'(0)^2/(2M)\le0
+\]
+by evaluating the Taylor lower bound at
+\(\theta=\mathcal B'(0)/M\). For example take
+\[
+ M=\bigl(\tfrac83-2r\sqrt{1-r}\bigr)
+                   \sqrt{W_1(A)W_1(T)}
+      +8r^2\sqrt{1-r}\sqrt{W_2(A)W_2(T)} .
+\]
+This test retains the relative orientation of the two
+nontrivial heads. The trial rate \(r\) is arbitrary and
+need not be a contact correlation.
+
+## Directed broad-band head exclusions
+
+The conditional affine-regret inequality (CSP20) gives, for any
+ordinary balanced planar partition \(A\), any rotation \(\theta\) of
+the reference simplex, and any \(0<q<1\),
+\[
+ \sqrt{1-q}\,[q W_1(f-t^\theta)+q^2 W_2(f-t^\theta)]
+ \le 4\phi(0)R_{\mathrm{aff}}^\theta(A).
+\]
+Here \(R_{\mathrm{aff}}^\theta(A)=\int\sum_i(c_i^\theta\cdot y)
+(t_i^\theta-f_i)\,d\gamma_2(y)\), with \(c_i^\theta\) the rotated
+unit sector bisector divided by \(\sqrt3\). Higher Hermite degrees
+are dropped because their weights are nonnegative. The smoothing
+probe \(q\) is independent of the contact rate.
+
+Let \(a_m\) be the actual Hermite head in degree \(m=1,2\), and
+\(h_m^\theta\) the corresponding rotated simplex head. Its first
+moment is \(m_i^T=\kappa u_i\) with
+\(\kappa=\sqrt3/(2\sqrt{2\pi})\) and \(u_i\) the unit bisector.
+Consequently \(c_i=(2\sqrt{2\pi}/3)m_i^T\) and
+\[
+ 4\phi(0)R_{\mathrm{aff}}^\theta(A)
+ =\tfrac83\bigl(\|h_1^\theta\|^2-\langle a_1,h_1^\theta\rangle\bigr).
+\]
+For \(k_1=q\sqrt{1-q}\) and \(k_2=q^2\sqrt{1-q}\), define the
+necessary head quadratic
+\[
+ F_{q,\theta}(x)=
+   k_1\|a_1-h_1^\theta\|^2+
+   k_2\|a_2-h_2^\theta\|^2-
+   \tfrac83\bigl(\|h_1^\theta\|^2-\langle a_1,h_1^\theta\rangle\bigr)
+ \le0 .
+\]
+In the stored coordinates \(x=(a,b,d,u_1,u_2,u_3,v_1,v_2,v_3)\),
+the linear moment map represents label one by
+\((a,b,u_1,u_2,u_3)\), label two by
+\(((\sqrt3b-a)/2,(\sqrt3d-b)/2,v_1,v_2,v_3)\), and label three by
+minus their sum. Thus the quadratic part of \(F_{q,\theta}\) is
+\[
+  \tfrac32 k_1(a^2+2b^2+d^2)
+       +2k_2\sum_{j=1}^3(u_j^2+u_jv_j+v_j^2).
+\]
+It is convex and independent of \(\theta\). The rotation acts on
+the degree-two Hermite features
+\(((y_1^2-1)/\sqrt2,y_1y_2,(y_2^2-1)/\sqrt2)\).
+For the stored rational \(s=\tan(\theta/2)\), both
+\(\cos\theta=(1-s^2)/(1+s^2)\) and
+\(\sin\theta=2s/(1+s^2)\) are exact.
+
+For any dyadic proposal \(x_0\), convexity gives the box bound
+\[
+ F_{q,\theta}(x)\ge
+ F_{q,\theta}(x_0)+
+ \sum_{j=1}^9\min\{\partial_jF_{q,\theta}(x_0)(\ell_j-x_{0j}),
+                     \partial_jF_{q,\theta}(x_0)(u_j-x_{0j})\}.
+\]
+The checker uses Arb to evaluate the right-hand side from directed
+lower endpoints on the exact original-root box. A strictly positive
+bound excludes any actual partition head in that box at every
+correlation. Floating-point minimization of the separable quadratic
+proposes \(x_0\). The replay uses the stored dyadic proposal and
+validates the supporting tangent directly.
+
+The scan starts from all 2,516 original-root representative boxes
+on \([79/100,91/100]\), tries eleven rational smoothing parameters
+with the aligned reference first, and then sixteen rational
+half-angle tangents from \(\pm1/128\) through \(\pm1/4\). It records
+six aligned geometric exclusions with minimum directed violation
+greater than \(0.00016972\). There is one overlap with the 45
+previously certified broad parents. In total five new entire
+original-root boxes close, leaving 2,466 representatives on this
+band. The tested rotations produced no additional witnesses.
+Archive hashes fix the original root and the two earlier broad
+overlays used for deduplication.
+
+Replay the retained tangent witnesses from the repository root:
+
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_affine_regret_head.py --verify
+
+The earlier broad exclusion overlays come from the broad profile of
+the shared-head subtree receipt and from the high centroid LP receipt.
+Their union is used for deduplication. The new witnesses do not
+depend on the validity of any earlier exclusion in these overlays.
+
+[Checker](check_three_cell_affine_regret_head.py) ·
+[Directed receipt](three_cell_affine_regret_head_verification.json.xz)
