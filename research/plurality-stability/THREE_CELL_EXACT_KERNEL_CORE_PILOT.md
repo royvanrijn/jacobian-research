@@ -266,3 +266,155 @@ A global exterior comparison and a local coercivity step are
 still required to conclude winner isolation.
 
 [Exact three-cell pair scores (CT2)–(CT3)](THREE_CELL_CORRELATION_CONTACT.md#pointwise-score-growth)
+
+
+## Relative tail compression for the joint core comparison
+
+One can reduce the core radii in (LW11) from \(36,50\) to \(22.5,31\),
+respectively. The resulting comparison keeps the two core loss
+coefficients of (LW11) and uses the same candidate in the core features,
+winner restrictions and exterior term. A separate application excludes
+every partition whose defects lie outside \(B_8\) on \([0.90,0.91]\)
+or outside \(B_{12}\) on \([0.90,0.95]\).
+[The previous relative comparison, LW11](LOCAL_GAUSSIAN_SCORE_WINNER_RIGIDITY.md#a-smaller-feature-space-for-the-compact-core)
+
+Write \(f=1_A-1_T\) as a label vector. Let \(D\) be a subset of its
+transfer set contained in \(\{|x|\ge R\}\) with \(R\ge4\), and
+write \(f_D=f1_D\). Define the uncentered interaction \(Q_r(g)
+=\sum_i\langle g_i,T_r g_i\rangle\), its version \(\widetilde Q_r(g)\)
+with constants removed, and the score regret \(L_D\) over \(D\).
+For \(9/10\le r\le b\le19/20\), put
+\[
+  \lambda_b^2=(1-b^2)/b,\qquad
+  \Lambda_b(R)=\frac{10}{9}
+       \exp\left(-\frac{1-b}{2(1+b)}R^2\right).
+\]
+Then, with \(H=2/5\),
+\[
+ \widetilde Q_r(f_D)\le Q_r(f_D)\le k_b(R)L_D,\qquad
+ k_b(R)=\Lambda_b(R)\left[
+    \frac{6e^{H^2/4}}{(29/20)\sqrt{2\pi\lambda_b^2}}+\frac{200}{49}
+                          \right].                              \tag{ECP3}
+\]
+
+To prove the regret bounds used in (ECP3), take an ordered transfer
+from reference label \(i\) to assigned label \(j\). Use tangential
+coordinate \(s\) on the outward reference ray and inward normal depth
+\(t\ge0\), so \(s\ge-t/\sqrt3\). For \(t\le3/2\) and \(|x|\ge4\)
+this implies \(s\ge3\). In the reflected score integral on \(T_i\),
+restrict to nonnegative tangential coordinates. The integrand in
+that sector is nonnegative, and the restricted region is exactly
+the quadrant of nonnegative tangent and normal coordinates.
+The gap is therefore at least
+\[
+        \Phi(rs/\sigma)\,[2\Phi(rt/\sigma)-1],
+               \qquad \sigma=\sqrt{1-r^2}.
+\]
+The first factor exceeds \(0.99\). Concavity of the second factor
+on \(t\ge0\) gives the margin \((29/20)t\) for \(0\le t\le H\).
+For \(H<t\le3/2\) this lower bound at \(H\) already exceeds \(49/100\).
+For \(t>3/2\), the conditional probability of leaving \(T_i\) is
+at most \(\overline\Phi(rt/\sigma)+1/2\), by the two halfspace
+conditions for \(T_i\). Also \(T_r1_{T_j}(x)\le\overline\Phi(rt/\sigma)\).
+The gap again exceeds \(49/100\).
+
+Conjugating \(T_r\) by multiplication by \(\sqrt{\phi_2}\) gives
+the Lebesgue kernel
+\[
+   \frac1r \exp\left(-\frac{1-r}{4(1+r)}(|x|^2+|y|^2)\right)
+                K_{\sqrt{(1-r^2)/r}}(x-y),
+\]
+where \(K_\lambda\) is the planar Gaussian density with covariance
+\(\lambda^2 I\). On the exterior the prefactor is at most \(\Lambda_b(R)\).
+The convolution by \(K_\lambda\) is an \(L^2\) contraction.
+On deep transfers, apply these bounds to the absolute values of
+the conjugated components. Since the squared label vector on
+every transfer is two, their squared \(Q_r\) energy norm is
+at most \(\Lambda_b(R)(200/49)L_{D,d}\).
+
+For a thin ordered transfer \(F\), let
+\(a(s,t)=1_F(s,t)\sqrt{\phi_2(s,t)}\). On a fixed fiber,
+the ratio \(a(s,u)/a(s,t)\) for \(0\le u<t\le H\), with both points
+in \(F\), is at most \(e^{H^2/4}\). Integrating the two
+triangles of the squared fiber integral gives
+\[
+       \left(\int a(s,t)\,dt\right)^2
+            \le 2e^{H^2/4}\int t\,a(s,t)^2\,dt .
+\]
+Bound the normal factor of \(K_{\sqrt{(1-r^2)/r}}\) by
+\(1/\sqrt{2\pi\lambda_b^2}\) and use tangential \(L^2\)
+contraction. Thus the scalar \(Q_r\) for this ordered transfer
+is at most \(2e^{H^2/4}\Lambda_b(R)\) times its regret divided
+by \((29/20)\sqrt{2\pi\lambda_b^2}\).
+To sum the thin ordered transfers, group the two directions of each
+unordered edge with opposite signs. The \(T_{\sqrt r}\)-images
+of the two indicators are nonnegative, so subtracting them costs
+at most the sum of their squared norms. The map from the three
+signed edge coordinates to label coordinates has squared norm
+three, since its incidence matrix times its transpose is
+\(3I-\mathbf1\mathbf1^{\mathsf T}\). This yields the thin part
+of (ECP3). The triangle inequality and Cauchy–Schwarz across
+the two loss shares \(L_{D,s}\) and \(L_{D,d}\) give (ECP3).
+
+The estimate also applies to fractional assignments. Use the
+label probability on an ordered transfer as its transfer density
+\(p_{ij}\in[0,1]\). The deep squared label vector on reference
+cell \(i\) is at most \(2\sum_j p_{ij}\), by the convexity of
+squared norm and \(\sum_j p_{ij}\le1\). On a thin fiber the bound
+on the product of two conjugated transfer densities follows from
+\(p_{ij}(s,u)\le1\). It gives the same right side with
+\(t\,p_{ij}(s,t)\phi_2(s,t)\) in place of \(t\,a(s,t)^2\).
+The omission estimates of (LW11) use the identical bounds on
+fractional transfers and the density bound \(0\le p_{ij}\le1\)
+in their one-sided fiber estimate.
+
+For a partition whose changes all lie outside \(B_R\), the exact
+deficit \(2L_D-Q_r(f_D)\) is positive whenever \(k_b(R)<2\)
+and the changed set has positive measure. This application does
+not require balance. The directed upper bounds are \(1.977\)
+at \(R=8,b=0.91\) and \(1.657\) at \(R=12,b=0.95\).
+
+For the general balanced comparison write \(f_c=f1_{B_R}\),
+\(f_o=f-f_c\), with corresponding losses \(L_c\) and \(L_o\).
+In the centered Mehler feature space, Young's inequality for
+any \(\epsilon>0\) gives
+\[
+ Q_r(f)\le(1+\epsilon)\widetilde Q_r(f_c)
+          +(1+\epsilon^{-1})\,k_b(R)L_o.                          \tag{ECP4}
+\]
+Here balance gives \(Q_r(f)=\widetilde Q_r(f)\).
+For the following comparison take \(\epsilon=1/20000\). Retaining the
+core quadratic in (ECP4) avoids replacing it by a uniform
+multiple of the core regret. Use the same segmented projection
+\(V_r\) as in (LW11). Its omitted interaction costs at most
+\(10^{-4}L_{c,s}+L_{c,d}/10\), with the \(s,d\) split of
+(LW11) at depth \(3/25\). Since
+\(2/(1+\epsilon)-10^{-4}>1.9998\) and
+\(2/(1+\epsilon)-1/10>1.8999\), the exact deficit satisfies
+\[
+ \begin{split}
+ S_r(T)-S_r(A)\ \ge\ &(1+\epsilon)
+     [1.9998 L_{c,s}+1.8999 L_{c,d}-\mathcal Q_{V_r}(f_c)]\\
+     &+m_b L_o, \qquad
+ \begin{array}{c|c|c}
+ b & R & m_b\\\hline
+ 0.91&22.5&0.82\\
+ 0.95&31&1.06
+ \end{array}                                                     \tag{ECP5}
+ \end{split}
+\]
+The last coefficients use (ECP3) and directed upper bounds
+for \(k_b(R)\). In both bands the Gaussian area outside the
+new core remains below half the local entrance from (DT3).
+Thus the same distant cutoff gives a positive core mismatch
+lower bound. The common-price restrictions apply on the
+smaller core. The uniform strict sign of its joint assignment
+comparison is still an open obligation.
+
+[Exact layered entrance](THREE_CELL_LAYERED_TRANSFER_BASIN.md)
+· [Common-price constraints](THREE_CELL_SQ1_COMMON_PRICE_MASKS.md)
+· [Directed exterior comparison](check_three_cell_exterior_core_compression.py)
+
+~~~sh
+.venv/bin/python research/plurality-stability/check_three_cell_exterior_core_compression.py
+~~~
