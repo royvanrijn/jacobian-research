@@ -17360,6 +17360,20 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Exact Gaussian conditional scores and no decoupling of three label probabilities. The smoothed perimeter penalty has not been converted to a global winner localization.
 
+### PIS-THREE-CELL-SMOOTHED-SCORE-PRICED-SUPPORT
+
+[Priced joint score support gives a uniform three-cell smoothing penalty](plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md)
+
+**Exact scope:** For every conditional partition from Gaussian smoothing, CSP12–CSP13 compare the conditional first moments with an exact priced joint support and charge disagreement with its winner when score directions are distinct. The penalty is at least 1/800 wherever all three masses are at least 1/4 and exceeds 3/100 at equal masses. Fixed-rate replay at 0.9 and 0.95 gives no orbit-distance localization bound.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Directed quantile, Gaussian score-separation and fixed-rate scalar bounds. The uniform bound is derived for all conditional three-cell assignments.
+
 ### PIS-THREE-CELL-BOUNDED-EXACT-SCORE-CHART-9-10-19-20
 
 [Exact Gaussian scores control the bounded winner geometry at 0.9 and 0.95](plurality-stability/THREE_CELL_EXACT_KERNEL_CORE_PILOT.md)

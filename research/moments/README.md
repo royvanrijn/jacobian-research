@@ -1233,6 +1233,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Shortened transfer strips give an exact-kernel local winner basin | Internal result | proved | [Source](../plurality-stability/LOCAL_GAUSSIAN_SCORE_WINNER_RIGIDITY.md) |
 | A finite relative core comparison has explicit tail and degree budgets | Internal result | proved | [Source](../plurality-stability/LOCAL_GAUSSIAN_SCORE_WINNER_RIGIDITY.md) |
 | Conditional Gaussian centroids give a joint three-label smoothed-score penalty | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md) |
+| Priced joint score support gives a uniform three-cell smoothing penalty | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md) |
 | Exact Gaussian scores control the bounded winner geometry at 0.9 and 0.95 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXACT_KERNEL_CORE_PILOT.md) |
 | The repaired priced phase proof covers twenty more adjoining slabs | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
 | The direct balanced three-cell comparison reaches 3043/4000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |

@@ -524,3 +524,122 @@ small by choosing the truncation and the accepted mismatch
 together. These inequalities alone do not control the
 blended-region allowance for an arbitrary winner at \(9/10\)
 or \(19/20\).
+
+
+## Priced joint support and a uniform penalty on the blended region
+
+At a fixed smoothing center use the conditional partition \(B_i\)
+and centroids \(m_i\) from (CSP2), with \(p_i=u_i(x)\) and
+\(n_i=m_i/|m_i|\) when this is defined. Put \(v_i=w_i n_i\)
+and \(\phi_0=\phi(0)\). For arbitrary real prices \(\lambda_i\)
+define
+\[
+ P(v,\lambda)=\sum_i p_i\lambda_i+
+                    \mathbb E\max_i(v_i\cdot Z-\lambda_i).
+\]
+The shared assignment gives the exact decomposition
+\[
+ E(x)=\sum_i p_i(1-p_i)-P(v,\lambda)+
+       \mathbb E\left[\max_j(v_j\cdot Z-\lambda_j)
+                -(v_{B(Z)}\cdot Z-\lambda_{B(Z)})\right].
+                                                                  \tag{CSP12}
+\]
+Here \(B(Z)\) is the conditional label. The last term, the priced
+assignment regret, is nonnegative. Minimizing \(P(v,\lambda)\)
+uses the three prescribed masses together. The maximum in \(P\)
+depends on at most two Gaussian directions after subtracting the
+common linear score \(v_1\cdot Z\).
+
+For pairwise distinct \(v_i\), the minimum exists and its ordinary
+score-winner partition has the prescribed masses. Indeed, Jensen
+gives \(P(v,\lambda)\ge\sum_i p_i(\lambda_i-\min_j\lambda_j)
+\ge\min_i p_i\,(\max_i\lambda_i-\min_i\lambda_i)\). Thus \(P\) is
+coercive on centered prices. Score ties are Gaussian-null, so
+differentiating in each price at the minimum gives the mass
+equations. This proves that the minimum is the exact support of
+the conditional first moments at these masses. Inequality
+(CSP12) remains valid for coincident vectors.
+
+Let \(W\) be the winner partition for any prices and distinct
+vectors, and let \(d_B=\gamma(B\ne W)\).
+If a point has the wrong label and score regret at most \(t\),
+some pair of scores differs by at most \(t\). The difference
+for \(i,j\) has density bounded by \(\phi_0/|v_i-v_j|\),
+including for nonzero price difference. With
+\(C=2\phi_0\sum_{i<j}|v_i-v_j|^{-1}\), integration of the tail
+bound \((d_B-Ct)_+\) gives
+\[
+ E(x)\ge \sum_i p_i(1-p_i)-P(v,\lambda)+\frac{d_B^2}{2C}.
+                                                                  \tag{CSP13}
+\]
+The conditional score penalty thus charges the difference from
+the fitted winner as well as the loss forced by the prescribed
+masses and directions.
+
+A uniform bound follows from the simpler unweighted support
+with vectors \(n_i\). For any three real numbers, their range
+is half the sum of their three absolute pair differences.
+Symmetry of the Gaussian linear scores therefore gives
+\[
+ K(n):=\mathbb E\max_i n_i\cdot Z
+  =\frac{\phi_0}{2}\sum_{i<j}|n_i-n_j|
+  \le K_*:=\frac{3\sqrt3}{2}\phi_0.
+\]
+The final inequality uses
+\(\sum_{i<j}|n_i-n_j|^2=9-|\sum_i n_i|^2\).
+Every conditional partition satisfies \(\sum_i|m_i|\le K(n)\),
+even when some \(m_i=0\). At the mass barycenter the exact
+resulting penalty is
+\((2/9)[3I(1/3)-K_*]/I(1/3)\). The centered regular
+tripod attains it. With directed quantile bounds this quantity
+exceeds \(3/100\).
+
+We claim throughout the entire mass region \(p_i\ge1/4\) that
+\[
+                         E(x)\ge\frac1{800}.                     \tag{CSP14}
+\]
+First suppose \(p_{\max}\le12/25\). The function \(I\) is concave
+because \(I''=-1/I\). Its sum has a minimum over this mass
+polytope at a permutation of \((1/4,27/100,12/25)\), as seen by
+fixing two box bounds at a vertex. The directed gap between this
+sum and \(K_*\) exceeds \(1/100\).
+
+Now suppose \(p_i>12/25\) for some \(i\). Set
+\(D=3\sqrt3-\sum_{j<k}|n_j-n_k|\).
+If \(D\ge1/40\), then \(K(n)\le K_*-49/10000\).
+Otherwise
+\(\sum_{j<k}(|n_j-n_k|-\sqrt3)^2\le2\sqrt3 D\), so all
+side lengths lie in \((7/5,41/20)\). These points form a
+nondegenerate triangle. By the cosine law its internal angle
+\(\alpha_i\) at \(n_i\) satisfies \(1-\cos\alpha_i>9/50\) and
+therefore \(\alpha_i>3/5\). For the unpriced directional scores
+\(n_j\cdot Z\), the winner mass of \(i\) is the exterior angle
+\((\pi-\alpha_i)/(2\pi)\), by projecting onto the triangle plane
+and using rotational invariance there. Consequently the mass
+of \(B_i\) outside that winner cell exceeds \(3/40\).
+On \(B_i\) the positive regret has sublevel mass at most
+\(2\phi_0t/(7/5)\), by the two differences
+\((n_j-n_i)\cdot Z\in(0,t]\), \(j\ne i\).
+Integrating the tail lower bound just on \(B_i\) gives
+\[
+ K(n)-\sum_k |m_k|\ \ge\ (3/40)^2(7/5)/(4\phi_0)
+                         >49/10000 .
+\]
+Thus in both cases \(\sum_k|m_k|\le K_*-49/10000\).
+The convex hull of permutations of \((1/2,1/4,1/4)\) contains
+the entire mass region, so \(\sum I(p_k)\ge\phi_0+2I(1/4)\).
+The gap \(\phi_0+2I(1/4)-K_*+49/10000\) exceeds \(0.00269\).
+Finally \(w_k\ge 3/(16\phi_0)\), and every individual
+\(I(p_k)-|m_k|\) is nonnegative. This proves (CSP14) in both cases.
+All scalar bounds here follow from upper quantile arguments
+\(27/40,613/1000,51/1000\) for \(1/4,27/100,12/25\), and
+\(431/1000\) for \(1/3\), verified in the checker.
+
+Replacing the overlap-only floor at \(1/4\) by (CSP14) makes
+the explicit multiplier in (CSP4) exceed \(0.00332\) at \(9/10\)
+and \(0.00482\) at \(19/20\). Positivity of the smoothed perimeter
+alone gives no nontrivial upper bound on the measure of the
+blended region at either rate. Converting this pointwise
+improvement to a bound on the orbit distance still requires a
+sharp integrated rounding or direct score-winner estimate.
+[Directed fixed-rate comparison](check_three_cell_smoothed_score_penalty.py)

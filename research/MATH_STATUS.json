@@ -25372,7 +25372,7 @@
           "external_review": false,
           "review_status": "internal_only",
           "checker": "plurality-stability/check_three_cell_smoothed_score_penalty.py",
-          "artifact_hash": "sha256:3cc3d024c100eaceebbc9213f94fe4c078f9bf4428d94c005462e86ac241e6f2",
+          "artifact_hash": "sha256:7315a2eda9b3245a571a505deec1ff40fdca26443ba6b92b556ef3298bd741f7",
           "evidence": [],
           "proof_type": "written proof and directed Arb replay",
           "canonical_source": "plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md",
@@ -25380,6 +25380,26 @@
             "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_smoothed_score_penalty.py"
           ],
           "verification_note": "Exact Gaussian conditional scores and no decoupling of three label probabilities. The smoothed perimeter penalty has not been converted to a global winner localization."
+        },
+        {
+          "id": "PIS-THREE-CELL-SMOOTHED-SCORE-PRICED-SUPPORT",
+          "title": "Priced joint score support gives a uniform three-cell smoothing penalty",
+          "scope": "For every conditional partition from Gaussian smoothing, CSP12–CSP13 compare the conditional first moments with an exact priced joint support and charge disagreement with its winner when score directions are distinct. The penalty is at least 1/800 wherever all three masses are at least 1/4 and exceeds 3/100 at equal masses. Fixed-rate replay at 0.9 and 0.95 gives no orbit-distance localization bound.",
+          "state": "proved",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "checker": "plurality-stability/check_three_cell_smoothed_score_penalty.py",
+          "artifact_hash": "sha256:7315a2eda9b3245a571a505deec1ff40fdca26443ba6b92b556ef3298bd741f7",
+          "evidence": [],
+          "proof_type": "written proof and directed Arb replay",
+          "canonical_source": "plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_smoothed_score_penalty.py"
+          ],
+          "verification_note": "Directed quantile, Gaussian score-separation and fixed-rate scalar bounds. The uniform bound is derived for all conditional three-cell assignments."
         },
         {
           "id": "PIS-THREE-CELL-BOUNDED-EXACT-SCORE-CHART-9-10-19-20",
@@ -26229,7 +26249,7 @@
           "external_review": false,
           "review_status": "internal_only",
           "checker": "plurality-stability/check_three_cell_smoothed_score_penalty.py",
-          "artifact_hash": "sha256:3cc3d024c100eaceebbc9213f94fe4c078f9bf4428d94c005462e86ac241e6f2",
+          "artifact_hash": "sha256:7315a2eda9b3245a571a505deec1ff40fdca26443ba6b92b556ef3298bd741f7",
           "evidence": [],
           "proof_type": "written proof and directed Arb replay",
           "canonical_source": "plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md",
@@ -346394,7 +346414,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md",
-            "sha256": "8ab060213414e3e705419b4768a30b10090acf487ffb61c3de26de615da7baee",
+            "sha256": "d96696cdf3c0eb70b09ff33e190914849e0b8ca9217d7a6f5210b2b5cf912650",
             "locator": "Exact smoothed perimeter identity and joint penalty, CSP1–CSP5"
           },
           {
@@ -346419,7 +346439,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md",
-            "sha256": "8ab060213414e3e705419b4768a30b10090acf487ffb61c3de26de615da7baee",
+            "sha256": "d96696cdf3c0eb70b09ff33e190914849e0b8ca9217d7a6f5210b2b5cf912650",
             "locator": "Integrated obstructions and effective allowance, CSP6–CSP11"
           },
           {
@@ -346606,6 +346626,11 @@
             "path": "plurality-stability/THREE_CELL_ADAPTIVE_PAIR_SPLIT.md",
             "sha256": "5feeedd37a1a0c911b933b50095da0b6cffc9809e85c1368936d6bc25cd96eed",
             "locator": "The noise Gram matrix underlying layer probes and shape-dependent layer exchanges, AS8–AS11"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md",
+            "sha256": "d96696cdf3c0eb70b09ff33e190914849e0b8ca9217d7a6f5210b2b5cf912650",
+            "locator": "Priced joint support and a uniform penalty on the blended region"
           }
         ],
         "next_action": "Close the relative distant core sign on continuous bands using joint label compatibility and actual score winners. The fixed adaptive split probes supply additional necessary spatial and Hermite constraints at right contacts and their upper anchors. Connect the resulting comparisons to the composed near-one interval, or exclude every remaining rightmost failure structurally."
@@ -572701,7 +572726,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md",
-          "sha256": "8ab060213414e3e705419b4768a30b10090acf487ffb61c3de26de615da7baee",
+          "sha256": "d96696cdf3c0eb70b09ff33e190914849e0b8ca9217d7a6f5210b2b5cf912650",
           "locator": "Exact smoothed perimeter identity and joint penalty, CSP1–CSP5"
         }
       },
@@ -572835,7 +572860,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md",
-          "sha256": "8ab060213414e3e705419b4768a30b10090acf487ffb61c3de26de615da7baee",
+          "sha256": "d96696cdf3c0eb70b09ff33e190914849e0b8ca9217d7a6f5210b2b5cf912650",
           "locator": "Integrated obstructions and effective allowance, CSP6–CSP11"
         }
       },
@@ -573566,6 +573591,20 @@
           "path": "plurality-stability/THREE_CELL_ADAPTIVE_PAIR_SPLIT.md",
           "sha256": "5feeedd37a1a0c911b933b50095da0b6cffc9809e85c1368936d6bc25cd96eed",
           "locator": "The noise Gram matrix underlying layer probes and shape-dependent layer exchanges, AS8–AS11"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-SMOOTHED-SCORE-PRICED-SUPPORT",
+        "premises": [
+          "PIS-THREE-CELL-SMOOTHED-SCORE-JOINT-CONDITIONAL-PENALTY"
+        ],
+        "conclusion": "PIS-THREE-CELL-SMOOTHED-SCORE-PRICED-SUPPORT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md",
+          "sha256": "d96696cdf3c0eb70b09ff33e190914849e0b8ca9217d7a6f5210b2b5cf912650",
+          "locator": "Priced joint support and a uniform penalty on the blended region"
         }
       }
     ],
@@ -920380,11 +920419,12 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md",
-          "sha256": "8ab060213414e3e705419b4768a30b10090acf487ffb61c3de26de615da7baee",
+          "sha256": "d96696cdf3c0eb70b09ff33e190914849e0b8ca9217d7a6f5210b2b5cf912650",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-SMOOTHED-SCORE-JOINT-CONDITIONAL-PENALTY",
-            "PIS-THREE-CELL-SMOOTHED-SCORE-INTEGRATED-ROUNDING-ALLOWANCE"
+            "PIS-THREE-CELL-SMOOTHED-SCORE-INTEGRATED-ROUNDING-ALLOWANCE",
+            "PIS-THREE-CELL-SMOOTHED-SCORE-PRICED-SUPPORT"
           ],
           "dependencies": [
             "PIS-THREE-CELL-NEAR-ONE-UNIFORM-VOLUME-REPAIR-AND-COARSE-POWER"
@@ -920404,17 +920444,24 @@
               "nodes": [
                 "PIS-THREE-CELL-SMOOTHED-SCORE-INTEGRATED-ROUNDING-ALLOWANCE"
               ]
+            },
+            {
+              "locator": "Priced joint support and a uniform penalty on the blended region",
+              "nodes": [
+                "PIS-THREE-CELL-SMOOTHED-SCORE-PRICED-SUPPORT"
+              ]
             }
           ],
           "explanation": "Written proof within the specified scope."
         },
         {
           "path": "plurality-stability/check_three_cell_smoothed_score_penalty.py",
-          "sha256": "3cc3d024c100eaceebbc9213f94fe4c078f9bf4428d94c005462e86ac241e6f2",
+          "sha256": "7315a2eda9b3245a571a505deec1ff40fdca26443ba6b92b556ef3298bd741f7",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-SMOOTHED-SCORE-JOINT-CONDITIONAL-PENALTY",
-            "PIS-THREE-CELL-SMOOTHED-SCORE-INTEGRATED-ROUNDING-ALLOWANCE"
+            "PIS-THREE-CELL-SMOOTHED-SCORE-INTEGRATED-ROUNDING-ALLOWANCE",
+            "PIS-THREE-CELL-SMOOTHED-SCORE-PRICED-SUPPORT"
           ],
           "dependencies": [
             "PIS-THREE-CELL-NEAR-ONE-UNIFORM-VOLUME-REPAIR-AND-COARSE-POWER",
