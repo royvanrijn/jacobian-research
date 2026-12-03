@@ -1,0 +1,392 @@
+# A p-adic uncertainty trial for the factorial carry bridge
+
+Let \(p=257\). Use the
+[resultant bridge](ERDOS_404_RESULTANT_BRIDGE.md#high-fourier-moments-on-frequency-prefix-classes)
+and write its terminal group as \(G=\mathbb Z/Q\mathbb Z\),
+\(Q=p^n\). Let \(\eta\) be the actual probability law on
+compatible carries. A suffix auxiliary mask law \(\nu\)
+has weights \(w(a)=|\widehat\nu(a)|^2\) in the
+[compatible-witness test](ERDOS_404_PROJECTED_TERMINAL_ROWS.md#simultaneous-witnesses-with-a-smaller-fine-palette).
+The Fourier transforms of probability laws used here have
+no factor \(Q^{-1/2}\).
+
+Badalucco and Franchi's
+[finite theorem and single-block argument](https://arxiv.org/html/2607.11534v2)
+use the unitary Fourier matrix. Their Theorem 1.4 assumes
+\(L\)-porosity of the two sets, namely that each residue ball at
+depth \(j\le n-L\) has an unoccupied subball at depth \(j+L\).
+The universal sampling principle in their Theorem 3.2 and
+Corollary 3.3 gives injectivity on a transversal of a low
+quotient. Proposition 3.6 yields strict contraction on
+a fixed block, and Lemma 3.1 amplifies this across blocks.
+For a projection onto a spectral set \(Y\), the conclusion
+has the form
+\[
+   \sum_{a\in Y}|\widehat\eta(a)|^2
+       \le Q\,\|\eta\|_2^2\,
+            \|1_Y\mathcal F_Q1_{\operatorname{supp}\eta}\|^2.
+\]
+At the resultant scale \(|\operatorname{supp}\eta|=p^{o(n)}\),
+so a unitary power saving alone need not beat the principal
+term in the carry test.
+
+## Physical porosity of actual carries
+
+**Proposition (A porous resultant carry law).**
+Under the hypotheses of the resultant bridge, one can
+choose a carry law with \(1\)-porous support at all depths,
+retaining \(\Omega_p(m)\) independent free bits in its
+alias moment bound. This applies at every \(p^r\)-divisible
+boundary allowed by the bridge and with its permitted
+inherited deletions.
+
+For any finite support \(S\subset G\), prune its digit tree
+bottom-up, retaining the best \(p-1\) children at each node.
+With \(\alpha=\log_p(p-1)\) the pruned support has size at
+least \(|S|^\alpha\). For child counts \(n_1\ge\cdots\ge n_p\),
+the induction uses
+\[
+                   \sum_{i<p} n_i^\alpha
+                              \ \ge\ \bigl(\sum_i n_i\bigr)^\alpha .
+\]
+After normalizing the counts to sum one, the left side is
+concave on the simplex of sorted counts. Its vertices have
+equal mass on the first \(k\) coordinates for \(1\le k\le p\).
+The inequality holds at each vertex and hence throughout the
+simplex.
+
+The bridge carries are injectively indexed by the original
+\(n_f=\Omega_p(m)\) free bits. Thus the pruned family retains
+at least \(2^{\alpha n_f}\) parameter vectors. For a fixed
+\(c_p>0\) with binary entropy \(H_2(c_p)<\alpha\), this family
+shatters at least \(c_p n_f\) coordinates for large \(n_f\).
+Indeed the elementary shatter count bounds a family with no
+shattered \(d\)-set by \(\sum_{j<d}\binom{n_f}{j}\).
+That count follows by induction from the union and
+intersection of the two families obtained after deleting
+one coordinate. Keep a single porous carry for each
+assignment of the shattered bits, with fair independent
+probabilities on their assignments. In the resultant
+moment proof the congruence still forces equality of the
+full signed site-count vector. Equality on the independent
+shattered coordinates therefore gives the same binomial
+moment bound with their number in place of \(n_f\).
+Every retained mask uses the original bridge allocation.
+
+## The two-frequency test at the resultant scale
+
+**Proposition (Actual porous carries can saturate a two-frequency Fourier minor).**
+At \(N=p^r\), or at positive \(N\equiv0\bmod p^F\) with
+\(F=J(W-1)+r\) in the original window normalization,
+the actual resultant carry support admits two primitive
+frequencies whose restricted unitary Fourier norm squared is
+\((2-o(1))|\operatorname{supp}\eta|/Q\).
+This holds for the porous carry law as well.
+
+Use \(A=N-W\), the carry cut \(E\), \(D=J(E)-J(A)\)
+and the unit \(U=(E!/A!)/p^D\).
+For a carry \(y\) with mask sum \(S_y\) in the original units,
+\[
+   y-y_* \equiv -U^{-1}(S_y-S_{y_*})/p^D \pmod Q .
+\]
+At the first boundary the integer products give
+\(\lvert S_y-S_{y_*}\rvert\le 2m p^{rm}\).
+At the overdivisible boundary use the zero-specialized sums
+modulo \(p^F\); their height is at most \(2m W^m\) and their
+differences remain divisible by \(p^D\).
+For any prefix \(t\bmod p^b\) that is a unit with \(b\le b_*\),
+choose \(1\le u<p^b\) with \(Uu\equiv t\bmod p^b\) and
+set \(a=Uu\bmod Q\).
+All phases at \(a\), after removing the phase of \(y_*\),
+differ from 1 by \(O(m p^{b+rm-F})=o(1)\).
+Here \(rm=o(F)\) and \(b_*\le F/2\).
+
+The two-row unitary Fourier minor for \(\{a,-a\}\) and
+\(B=\operatorname{supp}\eta\) has squared norm
+\[
+    \frac{|B|+\left|\sum_{y\in B}e^{2\pi i(2a)y/Q}\right|}{Q}.
+\]
+This follows from its \(2\)-by-\(2\) Gram matrix. The phase
+bound gives \((2-o(1))|B|/Q\), essentially its full
+Hilbert–Schmidt norm squared. The two-frequency set is
+\(1\)-porous. Thus even simultaneous porosity of these
+two sets leaves no relative gain at these modes.
+
+The coarse-uniform countermodel can also use this longer
+actual bridge. For one remaining digit, start with the law
+\(Q^{-1}(1-\Re e^{2\pi i a(x-y_*)/Q})\).
+Move its mass at each \(y\in B\) to \(y+Q/p\).
+The projection stays uniform. The carries are distinct modulo
+\(Q/p\), so all destinations are outside their support. The aggregate absolute Fourier change
+is at most \(O(|B|m^2p^{2(b+rm-F)})\).
+Universal sampling gives no well-conditioned bound here:
+the original three-mode polynomial is already uniformly
+\(O(m^2p^{2(b+rm-F)})\) on the carry sample.
+This example tests the linear coarse-law criterion. The
+quadratic auxiliary test has a different principal threshold.
+
+At \(a=Uu\) with \(|u|\le p^F/(24mp^{rm})\), the same
+phase calculation gives \(|\widehat\eta(a)|\ge\cos(\pi/6)\).
+Multiplication by the unit \(U\) preserves the digit tree.
+Consequently this actual large-spectrum set projects onto
+every residue at every depth up to \(F-O(rm)\).
+It has no fixed-length porosity on that low-frequency
+range, even within unit prefix classes after restricting
+to primitive characters. This also applies to the porous
+carry law.
+
+There is also a countermodel for the quadratic test with
+a porous spectral support. In the frequency coordinate
+\(u=U^{-1}a\), take
+\[
+  \mathcal T=\Bigl\{\sum_{i=0}^{n-1}\epsilon_i p^i:
+                                      \epsilon_i\in\{0,1\}\Bigr\},
+  \qquad
+  \nu(x)=\frac{\lvert\sum_{t\in\mathcal T}e^{2\pi itx/Q}\rvert^2}
+                   {Q|\mathcal T|}.
+\]
+Transfer this law by the corresponding unit change in
+physical coordinates. Its Fourier support is \(\mathcal T-\mathcal T\),
+with balanced digits \(-1,0,1\). These digits are recovered
+successively modulo \(p\), so the support is \(1\)-porous at
+\(p=257\). A balanced vector with \(k\) nonzero digits
+has squared Fourier amplitude \(4^{-k}\), by the exact
+count of pairs in \(\mathcal T\).
+Take a length \(s=F-O(rm)\) small enough that every balanced
+vector in its first \(s\) digits belongs to the interval
+where \(|\widehat\eta|\ge\cos(\pi/6)\). If the fine subgroup
+has order \(p^h\), the fine weighted sum on these vectors
+alone is at least
+\[
+             \frac34\bigl[(3/2)^s-(3/2)^{\max(s-h,0)}\bigr].
+\]
+This follows by summing \(4^{-k}\) independently in the
+balanced digits. The subtracted vectors are precisely those
+with all of their first \(h\) digits zero. Thus both porous
+supports can coexist with a large weighted overlap. This
+countermodel is a probability law, with no claimed factorial
+mask realization.
+
+The same height calculation gives a restriction on actual
+auxiliary choices. At these special boundaries let every
+auxiliary site lie between the carry cut and the first
+\(\lfloor F/(2r)\rfloor\) sites after \(A\). After multiplication
+by \(U\), their normalized mask values have integer
+representatives of height at most \(p^{F/2+O(r)-D}\).
+This follows from the literal factorial products at \(N=p^r\),
+or from their exact polynomial specialization at zero
+in the overdivisible case. As all sites are after the cut,
+the representatives before normalization are divisible by
+\(p^D\). The actual carry-minus-auxiliary support then lies
+in an interval shorter than \(Q/p^h\) for \(h=O(\log r)\).
+Its fine squared mass is exactly
+\[
+  \sum_{\chi|_H\ne1}|\widehat\eta(\chi)\widehat\nu(\chi)|^2
+       =(p^h-1)(Q/p^h)\|\eta*\widetilde\nu\|_2^2
+       \ge p^h-1 .
+\]
+Indeed its full and coarse collisions coincide. These actual
+near-cut allocations therefore fail the strict quadratic
+test even before weighting exceptions individually.
+
+The full primitive spectrum of any rational mask law is
+either entirely present or entirely absent: evaluation at
+primitive roots of unity gives a Galois orbit. Fair-bit
+mask laws at odd \(p\) have every Fourier coefficient
+nonzero, since \(1+z\ne0\) for any odd-order root \(z\).
+Thus the source theorem on hard spectral supports requires
+a truncation and a weighted tail estimate in this application.
+
+**Proposition (Sparse weighted tails do not follow from the low factorial units).**
+At the same special boundaries, there are fair-bit
+surrogate suffix laws with the actual valuation profile
+and with a growing number of correct low unit digits.
+They have only \(\exp(O_p(r))\) designated exceptional
+frequencies, with aggregate squared Fourier mass
+\(\exp(-\Omega_p(r))\) outside that set. Nevertheless
+the actual carry-minus-surrogate support lies in a single
+integer interval shorter than the coarse modulus, in the
+unit coordinate used above. Its fine squared mass is
+at least \(M-1\) for \(M=p^h\), \(1\le h\le\lceil\log_p r\rceil\).
+
+Write \(L=N-E\) for the number of suffix sites, and
+\(e_i\) for their actual factorial valuations in suffix units,
+indexed by \(0\le i<L\).
+For \(p^r\mid N\) and \(L<p^r\),
+\(e_i=J(L-1)-J(L-i-1)\) and \(n=J(L-1)+r\).
+Work in the unit coordinate \(x\mapsto Ux\).
+Independently choose each surrogate \(w_i\) positive and at
+most \(Q/(8ML)\), with \(v_p(w_i)=e_i\) and with its
+unit equal to the genuine unit in this coordinate modulo
+\(p^T\). Take
+\(T=r-\lceil\log_p(64ML)\rceil\), which tends to infinity
+in both width envelopes. The candidates are a progression
+of step \(p^{T+e_i}\) and have cardinality at least
+\(p^{n-T-e_i}/(16ML)\).
+Hence their geometric sum shows that
+\(\mathbb E\cos^2(\pi a w_i/Q)\le3/4\) whenever the
+centered residue of \(a\) modulo \(p^{n-T-e_i}\)
+has magnitude at least \(32ML\).
+
+Let \(d(a)\) count the \(k\) in \(1\le k\le n-T\) for which
+the centered residue modulo \(p^k\) reaches that threshold.
+These are the last \(d(a)\) digit depths since centered
+distance is nondecreasing. All sites with \(e_i<d(a)\)
+therefore have the expected contraction. By the digit-sum
+formula \(e_i\le i/(p-1)+r\), so there are at least
+\((p-1)\max(0,d(a)-2r)-O_p(1)\) such sites.
+The number of \(a\) with \(d(a)=d\) is at most
+\((64ML+1)p^{T+d}\), by the centered residue at depth
+\(n-T-d\). The expected squared mass outside
+\(\{a:d(a)\le4r\}\) is bounded by the geometric series
+\[
+  (64ML+1)p^T(3/4)^{-2r(p-1)-O_p(1)}
+       \sum_{d>4r}\bigl[p(3/4)^{p-1}\bigr]^d
+      =\exp(-\Omega_p(r))
+\]
+at \(p=257\). Thus a deterministic selection with this bound
+exists. The exceptional set has at most \(\exp(O_p(r))\)
+points.
+
+All surrogate masks lie in an interval of length \(Q/(8M)\).
+The actual carries, after the translation and unit change,
+lie in an interval of length \(p^{O(rm)}=o(Q/M)\).
+Hence their difference support has at most one element
+per coarse label. Full and coarse collisions are equal.
+Parseval gives fine squared mass at least \(M-1\), as claimed.
+The surrogate preserves the elementary local congruences
+at the growing precision \(T\). Its exact factorial
+recurrence is uncontrolled.
+
+## Conditional weighted contraction
+
+**Proposition (Relative Fourier block contraction from conditional branching).**
+For probability laws \(\mu,\omega\) on \(\mathbb Z/p^n\mathbb Z\),
+define
+\[
+  K_{\mu,\omega}(y,x)=\sqrt{\mu(x)\omega(y)}e^{2\pi ixy/p^n}.
+\]
+Its Hilbert–Schmidt norm is one. At digit \(j\), let \(d_j(\mu)\)
+be \(1\) minus the largest conditional collision probability of
+that digit given any positive-mass prefix below it.
+Then, with \(c_p=1-\cos(2\pi/p)>0\),
+\[
+ \sum_y\omega(y)|\widehat\mu(y)|^2
+ \le \|K_{\mu,\omega}\|^2
+ \le \prod_{j=0}^{n-1}
+            \bigl(1-c_p d_j(\mu)d_{n-1-j}(\omega)\bigr)^{1/2}.
+\]
+
+The first inequality applies the matrix to \(\sqrt\mu\).
+For the product bound, split \(n=k+\ell\), write \(x=a+p^k b\)
+and \(y=t+p^\ell d\), and factor the kernel into the Fourier
+kernels in \(b,t\) and \(a,d\), with a diagonal phase
+\(e^{2\pi iat/p^n}\) between them.
+Disintegrate the probability weights into marginal and
+conditional laws. The resulting two operator norms are
+bounded by the largest norms of
+\(K_{\mu(b\mid a),\,\omega(t)}\) and
+\(K_{\mu(a),\,\omega(d\mid t)}\), respectively.
+Iterate with \(k=1\), which pairs reflected digit levels.
+At one digit, write \(K=K_{\mu,\omega}\). Expanding the
+trace gives
+\[
+  1-\operatorname{tr}((K^*K)^2)
+  =\sum_{x,x',y,y'}\mu(x)\mu(x')\omega(y)\omega(y')
+       \bigl[1-\cos(2\pi(x-x')(y-y')/p)\bigr].
+\]
+Since \(p\) is prime, each term with \(x\ne x'\) and
+\(y\ne y'\) has the bracket at least \(c_p\).
+The trace is an upper bound for \(\|K\|^4\), giving the
+factor at this digit. Conditional branching on both sides
+is the hypothesis that yields a relative gain. A singleton
+side gives no gain, as in the two-mode test.
+
+**Proposition (Exact weighted alias escape for a sparse actual suffix law).**
+Choose compatible suffix sites with at most one site
+at each factorial valuation, with independent fair bits.
+Together their entire site pool must lie within the
+inherited-deletion budget and avoid protected windows.
+Write their actual normalized weights as \(w_j\) with
+distinct valuations \(e_j\), \(0\le e_j<n\).
+If \(b\le b_*\), put \(d_b=\#\{j:e_j<n-b\}\).
+In any frequency prefix \(t\bmod p^b\) of positive spectral
+mass, let \(\omega_t\) be the probability proportional to
+\(|\widehat\nu|^2\) on that class. For the actual bridge
+law and any \(k>1\) in its moment range,
+\[
+\begin{split}
+ \omega_t\{|\widehat\eta|>e^{-\beta}\}
+       &\le 2^{d_b}\,e^{2k\beta}
+         \left(\binom{2k}{k}/4^k\right)^{n_f},\\
+ \sum_{a\equiv t\bmod p^b}\omega_t(a)|\widehat\eta(a)|^2
+       &\le 2^{d_b/k}\,
+         \left(\binom{2k}{k}/4^k\right)^{n_f/k}.
+\end{split}
+\]
+
+In fact \(w(a)=\prod_j\cos^2(\pi a w_j/Q)\).
+The factor at valuation \(e_j\) depends on the frequency
+digits only through digit \(n-1-e_j\), numbered from zero.
+Summing the highest free digit averages its one possible
+factor to \(1/2\), because the normalized unit is nonzero
+modulo \(p\). Iterate down to the prescribed prefix.
+Writing \(H_b=Q/p^b\), the exact spectral mass on that
+class is \(H_b\,2^{-d_b}\) times the product of the
+fixed factors. The conditional density relative to uniform
+is therefore bounded by \(2^{d_b}\).
+The two estimates are the bridge moment with Markov and
+with Hölder, respectively.
+
+When \(k=\lfloor n_f/r\rfloor\) and
+\(d_b\le n_f\log_2(k+1)/4\), these give
+\(\exp(-\Omega_p(rn_f))\) normalized exceptional weight
+for \(\beta=O(r)\) and \(\exp(-\Omega_p(r^2))\)
+normalized squared overlap. Their proofs apply equally
+at higher-valuation boundaries. The site union in the
+hypothesis gives simultaneous common witnesses by the
+[block-aged deletion argument](ERDOS_404_PROJECTED_TERMINAL_ROWS.md#shared-budgets-for-blocks-of-depths).
+The same conditional estimates hold on multiplying the
+spectral weight by any factor constant on the prefix.
+
+There is a stronger squared-overlap estimate for this
+particular actual law, with no sparsity cap on \(d_b\).
+For \(s\ge0\), it gives
+\[
+ \sum_{a\equiv t\bmod p^b}\omega_t(a)|\widehat\eta(a)|^2
+  \le \frac{1}{|\operatorname{supp}\eta|}
+           \sum_{j\le s}2^j\binom{d_b}{j}+2^{-s}
+\]
+for the uniform carry law, including its porous version.
+Indeed the variable part of the normalized spectrum, as
+a density in the lift variable, is the product of factors
+\(1+\cos(2\pi(t+p^b a')w_j/Q)\) with \(e_j<n-b\).
+Its Fourier coefficients have magnitude \(2^{-u}\) on a
+signed sum of Hamming weight \(u\) and are zero elsewhere.
+The signed sums are distinct modulo \(H_b\): a difference
+would have coefficients of magnitude at most two, and its
+unique least valuation term is nonzero modulo the next
+power of \(p\). This uses \(p=257\).
+The actual carries are also distinct modulo \(H_b\) by the
+resultant dissociation in units of the original window.
+In the expanded weighted overlap, each carry has at most
+\(\sum_{j\le s}2^j\binom{d_b}{j}\) other carries whose
+difference projects to a signed sum of Hamming weight
+at most \(s\). All other contributions are bounded by
+\(2^{-s}\) in absolute value. Choosing
+\(s=\lfloor c n_f/\log(2+n)\rfloor\) with small fixed
+\(c>0\) gives \(\exp(-\Omega_p(m/r))\) for the normalized
+overlap, uniformly over actual divisible boundaries and
+allowed inherited deletions.
+
+The exact mass formula explains the remaining restriction:
+for the sparse law and \(b\le b_*\), the term
+\(H_b2^{-d_b}\) can greatly exceed the reciprocal
+overlap saving. The unrestricted product of unnormalized
+terminal masses and conditional overlaps still needs a
+bound with legal masks on intermediate suffix sites.
+The verified all-divisible base for this induction is
+[depth fifteen](ERDOS_404_DEPTH15_UNIFORM.md); the
+[depth-sixteen checks](ERDOS_404_DEPTH16_FIRST_BOUNDARY.md)
+cover four parameter progressions. A proof for all
+boundaries beyond the verified base remains an obligation.

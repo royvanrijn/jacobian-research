@@ -1351,6 +1351,76 @@ different units \(v_j\), and the sets of high colors can vary. The construction 
 occupied valuations. Larger jumps still require a transfer
 through their missing valuations.
 
+### Doubled differences across a two-digit jump
+
+**Proposition (Two-site masks double every nonzero two-digit direction after deletions).**
+
+Let \(p=257\), and let \(N\) be any positive multiple of
+\(p^2\). Normalize the terminal layer \([N-p,N)\) by
+\((N-p)!\). Even after deleting any 49 of its sites, differences
+of masks using at most two sites each attain at least two
+distinct residues modulo \(p^3\) above each nonzero direction
+modulo \(p^2\).
+
+For the weight at offset \(j\), set
+\[
+  P_j(X)=\prod_{i=1}^{j}(X-p+i),\qquad
+  a_j=P_j(0)\bmod p^3,\qquad b_j=P'_j(0)\bmod p.
+\]
+With \(N=p^2 u\), the exact evaluation modulo \(p^3\) is
+\(P_j(N)=a_j+p^2u b_j\). The coefficient recurrences
+\(a_j=(j-p)a_{j-1}\) and
+\(b_j=a_{j-1}+(j-p)b_{j-1}\) start at \((1,0)\).
+For a difference of two masks with constant residue
+\(d+p^2 c\bmod p^3\) and slope \(b\bmod p\), its high
+color is \(c+u b\bmod p\). Reversing the ordered pair
+negates the difference, so one may check the
+\((p^2-1)/2=33{,}024\) directions up to sign.
+
+The [integer replay](verify_erdos404_depth2_affine_doubled.cpp)
+groups every mask of size at most two by its constant residue
+modulo \(p^2\). For each tested direction it greedily selects
+56 ordered mask pairs from buckets separated by that
+direction. After cancelling sites common to the two masks of
+one pair, the signed supports are pairwise disjoint across the
+56 witnesses. For all 257 parameter residues, the replay
+checks that the largest high color multiplicity is six.
+Consequently 49 arbitrary site deletions can remove at most
+49 witnesses, leaving at least seven. These witnesses have
+at least two high colors. The replay uses GCC 13.3.0.
+The proof includes \(u=0\), and
+thus applies to every boundary of higher valuation at the
+same three-digit precision.
+
+~~~sh
+g++ -std=c++20 -O3 research/factorial/verify_erdos404_depth2_affine_doubled.cpp -o /tmp/erdos404-depth2-doubled
+/tmp/erdos404-depth2-doubled
+~~~
+
+**Corollary (Mixed chains of one- and two-digit jumps).**
+Consider consecutive valuation layers whose outgoing
+jumps have sizes \(h_j\in\{1,2\}\). Allow arbitrary
+deletions up to 51 sites in a one-digit layer and up to 49
+in a two-digit layer. For \(s=\sum_j h_j\), the auxiliary
+differences from these layers attain two distinct lifts
+modulo \(p^{s+1}\) of every nonzero direction modulo
+\(p^s\). Each mask uses at most \(h_j\) physical sites in
+layer \(j\), so the union of a pair uses at most two or
+four sites per layer, respectively.
+
+Indeed, the normalized multiplier of a layer is a unit
+times \(p\) to the sum of the preceding jump sizes.
+Read the target in blocks of \(h_j\) digits, absorbing
+the layer unit into the local target. While the next block
+is zero, take the zero difference. At the first
+nonzero block, the two distinct lifts give residuals
+differing by a unit after division by \(p^{h_j}\).
+At least one residual is nonzero modulo \(p\), so the next
+block is again nonzero. Choose such a residual at every
+subsequent stage and keep both lifts at the final layer.
+The disjoint layers guarantee the occupancy bound. The
+local parameters in the layers can vary independently.
+
 ### Inherited deletions with one earlier terminal cover
 
 **Proposition (Pairwise terminal witnesses with bounded inherited deletions).**
@@ -3050,6 +3120,10 @@ repairs the possible defect. The command above with GCC
 13.3.0 verifies both allocations.
 
 ## Testing the actual bridge carries
+
+The [weighted uncertainty trial](ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md)
+gives a porous carry law, a test of the two-frequency obstruction,
+and an exact alias estimate for a sparse compatible suffix.
 
 **Proposition (A weighted frequency-prefix test for the bridge carries).**
 Let \(G=\mathbb Z/Q\mathbb Z\), \(Q=qM\), and use a palette and
