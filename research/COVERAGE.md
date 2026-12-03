@@ -6,13 +6,18 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 7740/7741 documents; 8950 explicit source declarations indexed. 15 coverage issues.
+**Inventory:** 7741/7747 documents; 8950 explicit source declarations indexed. 20 coverage issues.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
 
 ## Coverage issues
 
 - unmapped retained document: plurality-stability/THREE_CELL_POSTERIOR_HEAD_CLIPPING.md
+- unmapped retained document: plurality-stability/THREE_CELL_PROFILE_SINE_INTERVAL.md
+- unmapped retained document: plurality-stability/check_three_cell_posterior_head_clipping.py
+- unmapped retained document: plurality-stability/check_three_cell_profile_sine_interval.py
+- unmapped retained document: plurality-stability/three_cell_posterior_head_clipping_verification.json
+- unmapped retained document: plurality-stability/three_cell_profile_sine_interval_verification.json.xz
 - changed coverage source: ../results/README.md
 - changed coverage source: ../results/gaussian-many-sample-agreement/README.md
 - changed coverage source: ../results/gaussian-many-sample-agreement/metadata.json
@@ -2677,6 +2682,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [factorial/erdos404_prime257_weighted_overlap.txt](factorial/erdos404_prime257_weighted_overlap.txt) | evidence | 0 | CERT-FACT-ERDOS404-UNIFORM-DEPTH3-WEIGHTED-OVERLAP, CERT-FACT-ERDOS404-GUARDED-DEPTH4-WEIGHTED-OVERLAP | Uniform depth-three bridge–suffix weighted overlap, with compatible factorial masks. |
 | [factorial/erdos404_prime257_width1799_earlier_palette_masks.txt.xz](factorial/erdos404_prime257_width1799_earlier_palette_masks.txt.xz) | evidence | 0 | CERT-FACT-ERDOS404-WIDTH1799-REPAIRED-TWO-DIGIT-PALETTE, CERT-FACT-ERDOS404-WIDTH1799-TWO-LAYER-PROMOTION | Compressed literal subset masks for each retained shift modulo 257^2. |
 | [factorial/erdos404_prime257_width1799_promoted_palette_masks.txt.xz](factorial/erdos404_prime257_width1799_promoted_palette_masks.txt.xz) | evidence | 0 | CERT-FACT-ERDOS404-WIDTH1799-TWO-LAYER-PROMOTION | Physical second-bank masks indexed by the required promoted residue. |
+| [factorial/erdos404_prime257_width1799_promotion_late_shifts.txt](factorial/erdos404_prime257_width1799_promotion_late_shifts.txt) | evidence | 0 | CERT-FACT-ERDOS404-WIDTH1799-TWO-LAYER-PROMOTION | Twenty-two selected fourth-layer masks and their verified shifts above p^14. |
 | [factorial/erdos404_prime257_width514_depth10_masks.txt.xz](factorial/erdos404_prime257_width514_depth10_masks.txt.xz) | evidence | 0 | CERT-FACT-ERDOS404-PRIME257-UNIFORM-TEN, CERT-FACT-ERDOS404-PRIME257-FIRST-DEPTH-TWELVE-BOUNDARIES, CERT-FACT-ERDOS404-PRIME257-UNIFORM-TWELVE | All 66049 affine depth-ten early shifts. |
 | [factorial/erdos404_prime257_width514_depth9_masks.txt.xz](factorial/erdos404_prime257_width514_depth9_masks.txt.xz) | evidence | 0 | CERT-FACT-ERDOS404-PRIME257-UNIFORM-TEN, CERT-FACT-ERDOS404-PRIME257-UNIFORM-ELEVEN | All 257 affine depth-nine early shifts. |
 | [factorial/erdos404_prime257_width771_depth12_gpu_receipt.txt](factorial/erdos404_prime257_width771_depth12_gpu_receipt.txt) | evidence | 0 | CERT-FACT-ERDOS404-PRIME257-UNIFORM-TWELVE | Exact baseline GPU and exceptional CPU replay receipt. Includes the complete recheck on the augmented input and the independent coordinate audit. |
@@ -4759,7 +4765,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [factorial/verify_erdos404_prime41_size8.py](factorial/verify_erdos404_prime41_size8.py) | evidence | 0 | CERT-FACT-ERDOS404-PRIME41-AFFINE-SIZE-EIGHT, CERT-FACT-ERDOS404-REUSABLE-142-TERMINAL-MASKS | Checks the anchor alphabets, mask legality, and every upper affine projection. |
 | [factorial/verify_erdos404_prime41_size9.cpp](factorial/verify_erdos404_prime41_size9.cpp) | evidence | 0 | CERT-FACT-ERDOS404-PRIME41-AFFINE-SIZE-NINE | Checks all 115856201 boundary-class and upper-residue pairs and the mask and anchor conditions. |
 | [factorial/verify_erdos404_prime41_size9_complement.py](factorial/verify_erdos404_prime41_size9_complement.py) | evidence | 0 | CERT-FACT-ERDOS404-PRIME41-FIRST-SIZE-NINE-COMPLEMENT | Checks the five anchors, common low zero and the sumset of the two upper supports at 41^9. |
-| [factorial/verify_erdos404_promoted_alternative_classes.cpp](factorial/verify_erdos404_promoted_alternative_classes.cpp) | evidence | 0 | CERT-FACT-ERDOS404-WIDTH1799-TWO-LAYER-PROMOTION | Exact Cartesian-bank fibre counts for every complementary residue class modulo 257^16. |
+| [factorial/verify_erdos404_promoted_alternative_classes.cpp](factorial/verify_erdos404_promoted_alternative_classes.cpp) | evidence | 0 | CERT-FACT-ERDOS404-WIDTH1799-TWO-LAYER-PROMOTION | Exact Cartesian-bank fibre counts for every complementary residue class modulo 257^16. The same count checks the 22 translated upper rows for complete coverage. |
 | [factorial/verify_erdos404_reserved_scalar_templates.cpp](factorial/verify_erdos404_reserved_scalar_templates.cpp) | evidence | 0 | CERT-FACT-ERDOS404-PRIME257-RESERVED-SCALAR-TEMPLATES | Exact packed bitmap and guarded sorted-list replay |
 | [factorial/verify_erdos404_reserved_words.py](factorial/verify_erdos404_reserved_words.py) | evidence | 0 | FACT-ERDOS404-POLYNOMIAL-FINE-WORD-LAGGED-COVER, FACT-ERDOS404-ADAPTIVE-POLYNOMIAL-FINE-GENERATOR, FACT-ERDOS404-COLORED-FINE-GENERATOR-LOCAL-COSET, FACT-ERDOS404-ADAPTIVE-CONSTANT-FINE-WALK, FACT-ERDOS404-ADAPTIVE-BINARY-SINGLE-FIBRE-SWITCH | Exact p=257 normalized arithmetic for the fixed-cutoff factorial generator and adaptive pigeonhole counts. |
 | [factorial/verify_erdos404_reusable_palettes.py](factorial/verify_erdos404_reusable_palettes.py) | evidence | 0 | CERT-FACT-ERDOS404-REUSABLE-FIXED-PALETTES | Exact common lower classes and projected supports for five disjoint-from-anchor footprints. |

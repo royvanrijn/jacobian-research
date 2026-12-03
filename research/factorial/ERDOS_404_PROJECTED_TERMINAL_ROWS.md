@@ -3150,6 +3150,26 @@ python3 research/factorial/verify_erdos404_prime257_width1799_promoted_palette.p
 ~~~
 
 
+With [22 selected masks on the fourth layer](erdos404_prime257_width1799_promotion_late_shifts.txt),
+the same two retained banks jointly cover all four
+digits above \(p^{12}\) modulo \(p^{16}\).
+The verifier checks each fourth-layer value as
+\(p^{14}\) times its stored shift and checks its
+anchor exclusions. Thus the shifts translate only
+the upper two digits in the units of \(p^{12}\).
+In each low-two-digit class the counter first forms
+the actual high support of the two banks, whose
+smallest size is 41,350. It rotates that row by
+each of the 22 verified shifts and checks the
+union of all translations. All \(p^2\) rows are
+complete. This uses the Cartesian product of the
+two banks at the lower guard, where each pair is
+still an alternative within its own layer. The
+fourth-layer masks are compatible with these two
+banks; they may overlap their old outer-palette
+role.
+
+
 **Proposition (An early switch at the full depth-sixteen cutoff).**
 In the same window, take \(N=p^{16}u\). Two fixed masks on
 the first ordinary layer, disjoint from all later sites and
