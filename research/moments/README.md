@@ -1241,6 +1241,10 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | The repaired priced phase proof covers more adjoining slabs | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
 | The direct balanced three-cell comparison reaches 381/500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
 | Balanced low-influence three-candidate plurality attains the limiting optimum through 381/500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
+| The second angular tilt retains a positive reserve alongside the certified first fraction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADDITIVE_POSITIVE_EXTRACTION.md) |
+| The repaired priced phase proof covers more adjoining slabs | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
+| The direct balanced three-cell comparison reaches 12201/16000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
+| Balanced low-influence three-candidate plurality attains the limiting optimum through 12201/16000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
 | The planar centroid deficit gives an explicit quadratic perimeter stability bound | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_PACKED_SCORE_ROUNDING.md) |
 | The physical junction controls the midpoint-density replacement error | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_GOOD_SHELL.md) |
 | The balanced three-cell near-one theorem holds on a wider explicit interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_NUMERIC_THRESHOLD.md) |
