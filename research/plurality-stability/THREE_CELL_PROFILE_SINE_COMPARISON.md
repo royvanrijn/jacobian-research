@@ -100,16 +100,7 @@ Write
 Since \(d_0\,dn=d\nu\) under this change of variable, the
 relative deficit above gives \(X_{r_0}\le-10^{-5}B(p)\).
 Here \(X_r\) denotes the aligned-arc gain at rate \(r\)
-for the same physical width profile. The initial row satisfies
-\[
-                      w(t)\ge\tfrac1{50}\min(\sqrt t,1).
-\]
-The replay uses the positive constant coefficient of \(Q\)
-on \(0\le y\le1\), directed lower sums of the positive
-polynomial on the \(1/32\)-panels of \([1,10]\), and the flat
-exterior floor thereafter.
-
-For the comparison in \(r\), let \(e_i\) be the indicator of
+for the same physical width profile. For the comparison in \(r\), let \(e_i\) be the indicator of
 the centered arc of width \(p_i(t)\) minus the reference arc.
 These three signed functions are defined even when the
 three comparison arcs overlap. Their angular absolute
@@ -151,26 +142,33 @@ differences from that endpoint. It follows that
 The quadratic term is monotone in \(r\) for the fixed functions
 \(e_i\), since all their Hermite weights are nonnegative.
 At \(r_0\) the planar Mehler kernel satisfies
-\(M_{r_0}(x,y)\le3e^{9(t+s)/20}\), with \(s=|y|^2/2\),
-by \(x\cdot y\le t+s\). The angular absolute integrals of
-\(e_i\) and weighted Cauchy–Schwarz give
+\(M_{r_0}(x,y)\le d_0^{-1}\exp[r_0(t+s)/(1+r_0)]\),
+where \(s=|y|^2/2\), by \(x\cdot y\le t+s\).
+The angular absolute integrals and weighted
+Cauchy–Schwarz therefore give
 \[
-  Q_r\le Q_{r_0}\le3 A_0 B(p),\qquad
-  A_0=\int e^{9t/10}w(t)^{-1}\,d\nu(t)\le600 .
+  Q_r\le Q_{r_0}\le I_0 B(p),\qquad
+  I_0=\int_0^\infty \frac{2y e^{-(1-r_0)^2y^2}}{W_0(y)}\,dy .
 \]
-For \(A_0\) integrate \(50t^{-1/2}\) on \([0,1]\) and
-charge the rest by \(50e^{-t/10}\).
+Here the factor \(d_0^{-1}\) cancels with the Jacobian of
+\(t=d_0 y^2\).
+The checker gives \(I_0<70\) using the positive constant
+coefficient of \(Q\) on \([0,1/20]\), directed lower row
+enclosures on 200 panels up to \(y=10\), and the exact
+flat-exterior integral. In each panel divide the exact
+weighted numerator mass by the lower row enclosure.
 
 Set \(\delta=r_0-r\). The derivative of
-\(\log(r/\sqrt{1-r^2})\) is at most \(4\) on
-\([3/4,r_0]\), hence \(1-k^4\le16\delta\).
+\(\log(r/\sqrt{1-r^2})\) is at most \(10/3\) on
+\([3/4,r_0]\), hence \(1-k^4\le(40/3)\delta\).
 Combining the exact deficit, (PSL1) and the quadratic bound gives
 \[
  X_r\le k^4 X_{r_0}+(1-k^4)Q_{r_0}
- \le\left[-(1-16\delta)10^{-5}+16\cdot1800\delta\right] B(p).
+ \le\left[-(1-\tfrac{40}3\delta)10^{-5}
+           +\tfrac{40}3\cdot70\delta\right]B(p).
 \]
 The coefficient is strictly negative for
-\(0\le\delta\le3\cdot10^{-10}\).
+\(0\le\delta\le10^{-8}\).
 For nonconstant widths the aligned-arc upper bound is
 therefore strict. The constant-width angular equality
 theorem applies at every positive rate in this interval.
@@ -178,7 +176,7 @@ Dimension reduction and Gaussian-to-discrete transfer give
 simplex uniqueness and the sharp limiting balanced
 low-influence voting bound throughout
 \[
-                [7699999997/10^{10},\ 77/100].
+                [76999999/10^8,\ 77/100].
 \]
 The interval is separate from the direct comparison
 ending at \(1531/2000\).
