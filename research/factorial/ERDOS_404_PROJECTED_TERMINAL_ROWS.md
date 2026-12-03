@@ -3326,3 +3326,87 @@ for those characters, principal threshold \(1\), and the factor
 \(2k_t/(2k_t-1)\) with outer power \((2k_t-1)/(2k_t)\).
 This is Hölder with the same \(2k_t\)-th bridge moment. This
 version requires a legal coarse-uniform terminal law.
+
+## Iterating the carry set against a nearly saturated auxiliary
+
+**Proposition (Large carry sumsets force auxiliary defects).**
+Use the simultaneous-witness setting in a cyclic \(p\)-group.
+Let \(H\) be the fine subgroup of order \(M\), with coarse
+group of order \(q\) and palette omitting
+\(1\le t<M\) values. Let \(X\) be a nonempty set of actual carries.
+Let \(S\) be a set of auxiliary values with at most \(t\) values
+in each coarse fibre, and fix one legal auxiliary mask per value.
+Suppose any collection of at most \(t+1\) such masks shares a
+coarse witness at each label after excluding those masks and
+the palette.
+Write \(B=tq-|S|\) and take a positive integer \(k\) with
+\[
+       \frac{kB}{tq}<\min\left(\frac12,1-\frac{t}{M}\right).
+\]
+If every carry in \(X\) is missing, then
+\[
+                        |kX|\le M/p+2kB .
+\]
+For \(t=1\) the term \(M/p\) improves to \(1\).
+Here \(kX\) is the iterated sumset in the full group.
+The sums of \(k\) carries are only used in the proof.
+
+The simultaneous-witness support argument gives at most \(t\)
+points of \(S-X\) above each coarse label. Hence
+\(|S-X|\le tq\). Put \(\beta=tq/|S|\). By the
+[Plünnecke inequality in Petridis, Theorem 3.1](https://arxiv.org/pdf/1101.3507v3),
+some nonempty \(S'\subset S\) has \(|S'-kX|\le\beta^k|S'|\).
+Writing \(\delta=B/(tq)\), Bernoulli's inequality yields
+\[
+                 \beta^k\le(1-k\delta)^{-1}
+                       \le 1+2k\delta,\qquad \beta^k<M/t.
+\]
+Let \(K\) be the stabilizer of \(S'-kX\). If it contains
+\(H\), each occupied coarse label has all \(M\) values.
+A translate of \(S'\) lies in \(S'-kX\) and has at least
+\(|S'|/t\) coarse labels, giving \(|S'-kX|\ge M|S'|/t\),
+a contradiction. Since the group is cyclic of prime-power
+order, \(K\) must then have order at most \(M/p\).
+When \(t=1\), any nontrivial \(K\) would give at least \(p\)
+values over every occupied coarse label, contradicting
+\(|S'-kX|<2|S'|\). Thus \(K\) is trivial in that case.
+By [Kneser's theorem](https://arxiv.org/pdf/1303.3539),
+\[
+   |kX|-|K|\le |S'-kX|-|S'|
+           \le(\beta^k-1)|S'|\le 2kB .
+\]
+
+**Corollary (A resultant-scale deficit allowance after sumset iteration).**
+For the [geometric resultant bridge](ERDOS_404_RESULTANT_BRIDGE.md#high-fourier-moments-on-frequency-prefix-classes),
+let \(n_f\) be its free bit count and \(k\) be any positive
+integer in its signed-box range. Then the actual carry set \(X\)
+satisfies
+\[
+                            |\pi_q(kX)|\ge(k+1)^{n_f}.
+\]
+Indeed, to realize any vector of free-site counts in
+\(\{0,\ldots,k\}^{n_f}\), place each free site in the indicated
+number of the \(k\) masks and fill each guard with its anchor
+witness. A collision of the resulting carry sums modulo \(q\)
+implies equality of all free-site counts by the signed-box
+proof at the coarse cutoff. These \(k\)-fold sums need no
+simultaneous mask compatibility because they do not represent
+the target.
+
+Take \(k=\lfloor p^\sigma/16\rfloor\) in the geometric schedule,
+where \(\sigma=\lceil\log_p(mr)\rceil\). For all sufficiently
+large blocks the stated witness conditions and
+\[
+                  B<\frac{(k+1)^{n_f}-M/p}{2k}
+\]
+suffice for a successful carry. The numerator may use \(1\)
+in place of \(M/p\) for \(t=1\). The side condition of the
+proposition follows because \(\log_p((k+1)^{n_f})=O_p(rm)\),
+\(\log_p M=O(r)\), and \(\log_p q=\Theta_p(U_r)\).
+With \(n_f=\Omega_p(m)\), the admissible absolute defect
+scale is \(\exp(\Omega_p(rm))\), including at the higher
+valuations covered by the geometric schedule. The remaining
+physical requirement is a compatible auxiliary with \(t\)
+lifts per coarse label up to this deficit budget. For the
+empty-mask palette \(t=M-1\), this still requires a nearly
+saturated auxiliary support.

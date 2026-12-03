@@ -862,3 +862,173 @@ This calibrates the palette-free lift at a
 fixed depth, with inherited-site freedom from the
 arbitrary-deletion witness. It gives no growing-depth
 estimate for the same mass.
+
+## Exceptional lifts under a compatible early suffix law
+
+**Proposition (Subcollision-size carry amplitudes on most weighted lifts).**
+Use the geometric resultant schedule at \(p=257\), beginning
+at depth sixteen under its earlier-cover hypothesis.
+Suppose the inherited deletion allowance in the resultant strip
+is at most 112 per unprotected ordinary layer and the deletions
+avoid the protected windows. Choose its safe
+cut \(E\) so that both the prefix and a subsequent suffix strip
+lie in the same interval of \(m\) factorial sites on which the
+resultant proves signed-box dissociation. Let \(\eta\) be the actual
+guarded carry law, with \(n_f\) fair free bits. Suppose \(\nu\)
+is a mask law on sites from that subsequent strip, disjoint
+from the prefix and allowed by the inherited-deletion budget.
+For each frequency prefix \(t\bmod p^b\), \(b\le b_*\), use
+\(\omega_t\) for the probability on its lifts proportional to
+\(|\widehat\nu|^2\). Then
+\[
+\begin{split}
+ \mathbb E_{\omega_t}|\widehat\eta|^2 &= 2^{-n_f},\\
+ \mathbb E_{\omega_t}|\widehat\eta| &\le
+                   (99/100)^{n_f}2^{-n_f/2}.
+\end{split}
+\]
+The estimates apply to the actual factorial factors at every
+\(p^r\)-divisible endpoint, including higher valuations.
+
+**Compatible placement.**
+Take \(E-A\) between \(19m/20\) and \(39m/40\), where \(A\)
+is the chosen aligned start of the resultant interval.
+The [safe cut bounds](ERDOS_404_RESULTANT_BRIDGE.md#geometric-depth-blocks-and-an-older-terminal-cover-below-the-buffer-scale)
+give \(rU_{s_i}<10^{-4}m\) and \(m>100p\) from depth sixteen.
+Each unsafe grid cut uses a distinct protected \(p\)-site
+layer to its right. Applying the protected-length bound to
+the candidate interval extended by one layer gives at most
+\((m/40+p)/(100p)+3rU_{s_i}/p\) unsafe cuts, fewer than the
+\(m/(40p)-1\) lower bound on candidates. At most
+\(m/100+3rU_{s_i}<11m/1000\) sites in the whole strip are
+protected. Beyond \(E\) this leaves
+\(\Omega_p(m)\) whole unprotected layers. For example, a fixed
+spare per such layer is legal with one additional site per layer
+charged to the block budget. Its entire pool can be excluded
+simultaneously from the common witness. The reverse bands of the
+resultant strips belong to disjoint width ranges across geometric
+blocks.
+
+Before \(E\) put aside 48 surviving sites in each unprotected
+ordinary layer. They cover its outgoing digit by the 209-site
+deletion theorem. Use the protected earlier windows and these
+anchors to match the \(D=J(E)-J(A)\) guard digits. Each unprotected
+layer retains at least \(257-112-48=97\) free bits. Its
+available prefix length is at least \(939m/1000\), giving
+\(n_f\ge m/3\). Also \(D\le m/256\).
+In units of \(A!\), let \(\mu\) be the fair free-mask law and
+let \(\alpha\) be uniform on one anchor mask for each low residue
+modulo \(p^D\). The guard-conditioned law of \(\mu*\alpha\)
+gives the actual carry law after subtracting from the target
+and dividing by \(E!/A!\).
+
+Write \(F=J(W-1)+r\), \(Q=p^{F-D}\), and work in common
+suffix coordinates multiplied by the unit \((E!/A!)/p^D\).
+This only relabels frequency prefixes by a unit. Put \(\breve\nu\)
+for the law on the same auxiliary masks in the \(A!\) normalization,
+so that \(|\widehat{\breve\nu}(a+jQ)|=|\widehat\nu(a)|\).
+Since the guard has probability \(p^{-D}\), Fourier expansion of
+its indicator gives
+\[
+ |\widehat\eta(a)|
+    \le\sum_{j=0}^{p^D-1}
+                 |\widehat\mu(a+jQ)\widehat\alpha(a+jQ)|.
+\]
+The sign in the residual and the target phase do not affect
+this inequality. Averaging over \(a\equiv t\bmod p^b\) and
+summing over \(j\) gives \(p^D\) times the average over the
+full-window numerators \(\lambda\equiv t\bmod p^b\), since \(Q\)
+is a multiple of \(p^b\).
+
+Let \(P(x)=1-(1-x)/2-(1-x)^2/8-(1-x)^3/16-5(1-x)^4/128\).
+The binomial expansion of \(\sqrt{x}\) gives \(P(x)\ge\sqrt{x}\)
+on \([0,1]\). The mean of \(P(\cos^2(\pi u))\) for uniform
+\(u\bmod1\) is \(c_0=11025/16384\). For each free weight \(w_j\)
+in units of \(A!\) define
+\[
+ G(\lambda)=\prod_j P\bigl(\cos^2(\pi\lambda w_j/p^F)\bigr).
+\]
+Then \(G\ge|\widehat\mu|\). Its trigonometric expansion uses site
+coefficients of magnitude at most four. The expansions of
+\(|\widehat\alpha|^2\) and \(|\widehat{\breve\nu}|^2\) use coefficients
+of magnitude at most one on disjoint sites of the same resultant
+interval. Averaging over full-window lifts forces these site
+coefficients to vanish, since \(F-b\ge g\) in the signed-box proof.
+With \(\mathbb E_\lambda\) denoting this average, exact
+orthogonality therefore gives
+\[
+ \mathbb E_\lambda G|\widehat{\breve\nu}|^2
+        =c_0^{n_f}\|\nu\|_2^2,\qquad
+ \mathbb E_\lambda G|\widehat\alpha|^2|\widehat{\breve\nu}|^2
+        =c_0^{n_f}p^{-D}\|\nu\|_2^2 .
+\]
+Cauchy–Schwarz followed by the guard expansion bounds the suffix
+alias average of \(|\widehat\eta||\widehat\nu|^2\) by
+\(p^{D/2}c_0^{n_f}\|\nu\|_2^2\).
+Here the alias average of \(|\widehat\nu|^2\) is \(\|\nu\|_2^2\)
+by the same dissociation. The bound \(D/(2n_f)\le3/512\) and
+\[
+ \sqrt2\,c_0\,257^{3/512}
+    \ \le\ \frac{283}{200}\frac{11025}{16384}\frac{256}{247}
+    \ <\ \frac{99}{100}
+\]
+give the claimed fractional moment. The rational upper bound
+uses \(\log 257<6\) and \(e^{9/256}\le256/247\).
+
+For the squared moment, expand in the guarded prefix masks
+and the auxiliary masks. These use disjoint sites in the
+signed-box interval. Orthogonality again forces equality of
+the entire masks. The guarded prefix law has \(2^{n_f}\)
+distinct equally likely carries. This gives
+\(2^{-n_f}\|\nu\|_2^2\) before normalizing by \(\|\nu\|_2^2\).
+
+For \(\rho=199/200\), the lifts with
+\(|\widehat\eta|>2^{-n_f/2}\rho^{n_f}\) have
+\(\omega_t\)-measure at most \((198/199)^{n_f}\) by Markov's
+inequality. Nevertheless they carry at least
+\(2^{-n_f}(1-\rho^{2n_f})\) of the weighted squared overlap
+in every alias. The unnormalized overlap in the alias is
+exactly \((Q/p^b)2^{-n_f}\|\nu\|_2^2\), which is exponential
+on the window scale if the auxiliary is confined to this
+strip. Indeed its support size is at most \(2^m\) and
+\(F-D-b=\Theta_p(U_r)\). Thus even for actual factorial
+phases, the rare lifts dominate the test for this allocation.
+An estimate making their weight small under a larger compatible
+suffix law, with its own normalization, remains necessary.
+
+**Corollary (A gap between auxiliaries leaves the collision test to the late fibres).**
+In the preceding setting, write \(Q=p^n=qM\) and choose
+\(\log_p M\le b\le b_*\). Use any law \(\Lambda\) on
+auxiliary masks from the early strip and a disjoint late
+pool whose mask sums all have one residue modulo \(p^{n-b}\).
+The combined site charge with the palette must fit the
+simultaneous-witness budget. Group \(\Lambda\) by the early
+mask value \(z\), with submeasure \(\sigma_z\) on the late
+values. No independence of the early and late choices is
+assumed. The fine and coarse sums in the collision test are
+\[
+\begin{split}
+ \sum_{M\nmid a}|\widehat\eta(a)\widehat\Lambda(a)|^2
+   &=2^{-n_f}\sum_z\sum_{M\nmid a}|\widehat{\sigma_z}(a)|^2,\\
+ \sum_{M\mid a}|\widehat\eta(a)\widehat\Lambda(a)|^2
+   &=2^{-n_f}\sum_z\sum_{M\mid a}|\widehat{\sigma_z}(a)|^2 .
+\end{split}
+\]
+Indeed, after removing a common phase, each
+\(\widehat{\sigma_z}\) is constant within an alias.
+In the squared expansion of \(\widehat\eta\widehat\Lambda\),
+orthogonality in that alias forces equality of the guarded
+prefix masks and equality of the early auxiliary masks by
+signed-box dissociation. The surviving terms give the
+identities since an alias consists entirely of fine or
+coarse characters. This argument also allows complex
+weights on the auxiliary masks.
+
+If every coarse fibre of every \(\sigma_z\) has at most
+\(t\) points, Cauchy–Schwarz on those fibres gives a ratio
+at least \(M/t-1\) even with the full coarse term in the
+test. For the empty-mask palette, a strict certificate
+therefore requires a complete fine fibre in at least one
+late section. The intermediate actual factorial sites
+fall outside this separation and are essential to a route
+that does not already supply such a fibre at the late end.
