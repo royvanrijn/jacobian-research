@@ -28,6 +28,8 @@ obtains this confinement directly from sufficiently small coarse
 distance and the winner equations. The [coarse localization
 bound](THREE_CELL_NEAR_ONE_UNIFORM_VOLUME_REPAIR.md)
 supplies an explicit noise length for that distance.
+The [composed near-one theorem](THREE_CELL_NEAR_ONE_NUMERIC_THRESHOLD.md)
+verifies all the chart inputs at an explicit noise cutoff.
 
 ## Wide angular tubes and Taylor bound
 

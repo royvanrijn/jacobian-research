@@ -482,3 +482,97 @@ gives \(|p|<2\cdot10^{-21}\). This is a sufficient local
 jet input for this window. It does not impose that accuracy
 on other windows or prove a uniform R17 chart.
 [The fitted chart tolerance](THREE_CELL_NEAR_ONE_WIDE_CHART.md)
+
+## Central fitting using the uniform volume directions
+
+The [uniform volume repair (UR1)](THREE_CELL_NEAR_ONE_UNIFORM_VOLUME_REPAIR.md#repair-after-a-compact-replacement)
+yields a simpler quantitative comparison for a central window.
+Its repair cost is linear in changed area. Polynomial pinned
+coercivity absorbs that cost without any repair-patch geometry.
+
+Let \(A\) be an actual balanced planar maximizer. In noise
+coordinates at a physical center \(x_0\in B_M\) let \(u\) be its
+profile, and let \(Y\) be a regular tripod with apex zero.
+Suppose \(R\ge25\), \(2Re\le10^{-17}\), \(e(1+M)\le10^{-6}\),
+and \(e\le10^{-8}\).
+Define \(D,m_s,I(s),U_s\) as in (AG1).
+For every \(s\in[R,2R]\),
+\[
+ \mathcal J(U_s)\le 4I(s)+e\left(2\cdot10^{19}
+                          +32(M+1)(R+1)\right)m_s .
+                                                         \tag{AG17}
+\]
+To prove this, take the ordinary competitor obtained by replacing
+\(u\) by \(Y\) in \(B_s\) before restoring balance. By (UR1), its
+Gaussian agreement gain is bounded by \(10^{19} e m_\gamma\),
+where \(m_\gamma\) is the Gaussian area of the change in physical
+coordinates. Put \(a^2=1-e^2/4\). On the changed ball
+\[
+ m_\gamma\le 2 e^2\phi_a^{(2)}(x_0)m_s.
+\]
+Indeed the marginal ratio
+\(\phi_1^{(2)}(x_0+ex)/\phi_a^{(2)}(x_0)\) is at most 2 by
+the size bounds above. The normalized weighted agreement
+gain, after division by \(e^2\phi_a^{(2)}(x_0)\),
+is therefore at most \(2\cdot10^{19} e m_s\).
+
+For an endpoint \(x\) in the changed set, write
+\(W(v)=\phi_a^{(2)}(x_0+ev)/\phi_a^{(2)}(x_0)\).
+We have
+\[
+ |W(x)-1|\le2 e s(M+1),\qquad W(x)\le 2,\qquad
+ W(x+z/2)=W(x)\exp(-P-Q)
+\]
+with \(|P|\le(2/3)e(M+1)|z|\) and \(0\le Q\le e^2|z|^2/6\).
+As in (MF8), use
+\(|\exp(-P-Q)-1|\le(|P|+Q)\exp(|P|)\) and the
+bounds \(2,4\) on
+\(\mathbb E[|Z|\exp(|Z|/10)]\) and
+\(\mathbb E[|Z|^2\exp(|Z|/10)]\), respectively.
+The absolute difference of weighted and unweighted normalized
+agreement gains is at most
+\[
+  2m_s\sup_{x\in B_s}\mathbb E|W(x+Z/2)-1|
+                     \le16 e(M+1)(s+1)m_s.
+\]
+Every pair with a changed agreement has an endpoint in the changed
+set, which justifies the factor two. Now apply the exact expansion
+(AG1) and use \(s+1\le 2(R+1)\). This proves (AG17).
+
+Let \(h\le1\) be the strip half-width in (AG4) and write
+\(B=2\cdot10^{19}+32(M+1)(R+1)\).
+The polynomial pinned comparison has constant
+\(\kappa=(8\cdot10^6(2R)^3)^{-1}\).
+Solving \(J\le4I+eB\sqrt{J/\kappa}\) gives
+\[
+ \sqrt{\mathcal J(U_s)}
+    \le 4h+8R\exp(-R^2/16)+8000 e B R^{3/2}.                 \tag{AG18}
+\]
+Here (AG4) and \(\tau_R\le4\pi R^2\exp(-R^2/8)\) bound the
+first two terms. Let the observation disk \(B_b(p)\), \(b\ge1\),
+lie inside \(B_R\) in these same noise coordinates. The
+off-center [pose-relative comparison](THREE_CELL_NEAR_ONE_AFFINE_TORQUE.md#direct-local-force-and-torque-calibration-on-an-arc)
+converts (AG18) into an area fit on \(B_b(p)\) to a tripod
+of the same orientation as \(Y\), allowing a new translation.
+The area mismatch is at most \(1460 b^2\) times the right side.
+
+In particular, for a target area error \(0<m_*\le1\),
+the following choices suffice:
+\[
+ \begin{split}
+ R&\ge25,\qquad
+ R^3\ge 10^9(1+b)^2/m_*,\qquad B_b(p)\subset B_R,\\
+ h&\le m_*/[10^5(1+b)^2],\\
+ e&\le m_*/[10^{30}(1+M)(1+R)^3(1+b)^2].
+ \end{split}                                               \tag{AG19}
+\]
+For the middle term of (AG18) use
+\(\exp(-R^2/16)\le512/R^4\).
+The three terms after multiplying by \(1460 b^2\)
+are bounded by \(0.0584m_*,0.006m_*,0.001m_*\), respectively,
+under these choices. Hence the total is strictly below \(m_*\).
+These conditions reduce the fine central fit to annular strip
+control. They avoid the need to identify or estimate the prices on
+two remote repair patches. An averaged interaction bound
+from (AG2) or (AG3) can also be used in (AG18), replacing its
+first two terms by twice the square root of that bound.

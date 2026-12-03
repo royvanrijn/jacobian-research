@@ -13,6 +13,11 @@ the [moving-junction estimate (MJ0)](THREE_CELL_MOVING_JUNCTION.md),
 the [exterior tube estimates](THREE_CELL_EXTERIOR_TUBES.md), and
 the [three-cell interface gap (S37)](SIMPLEX_INTERFACE_SYMMETRY.md).
 
+An [explicit numerical interval](THREE_CELL_NEAR_ONE_NUMERIC_THRESHOLD.md)
+is available using the bounded chart and the quantitative refinement
+(R17). The proof below also gives the qualitative comparison and the
+quadratic own-mass estimate.
+
 ## Relative Taylor remainder for a clipped moving tripod
 
 Let $T$ be a central planar simplex, with any fixed orientation, $\rho=1-e^2/2$,

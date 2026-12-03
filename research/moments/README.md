@@ -220,6 +220,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Noise-length blow-ups of maximizers minimize the Euclidean Gaussian cut | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE.md) |
 | Uniform phase density and open-ray halfplane blow-ups near one | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE.md) |
 | Explicit winner density separates triple ties and controls bounded graph continuation | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_BOUNDED_JUNCTION.md) |
+| A fine microscopic tripod yields a numerical bounded chart with the cutoff rotation gauge | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_NUMERIC_BOUNDED_CHART.md) |
 | Every fixed-cell active interface gap lifts uniformly in ambient dimension | Internal result | proved | [Source](../plurality-stability/SIMPLEX_INTERFACE_SYMMETRY.md) |
 | The reflected higher-cell sign kernel is a positive ordered-chamber determinant | Internal result | proved | [Source](../plurality-stability/SIMPLEX_INTERFACE_SYMMETRY.md) |
 | A positive scalar permanent kernel for every higher-cell standard block | Internal result | proved | [Source](../plurality-stability/SIMPLEX_INTERFACE_SYMMETRY.md) |
@@ -258,6 +259,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Force and corrected torque synchronize affine arm offsets under quantitative annular collar hypotheses | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_AFFINE_TORQUE.md) |
 | Gaussian-weighted slope excess controls the arm tension without increasing the observation-window constant | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_AFFINE_TORQUE.md) |
 | Mesoscopic models and analytic binary collars supply the microscopic tripod seed | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_TRIPOD_FIT_FROM_ARMS.md) |
+| Numerical annular collars and force–torque fitting give an arbitrarily fine central tripod | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_TRIPOD_FIT_FROM_ARMS.md) |
 | A stationary binary graph has a local pose-relative variance bound on long collars | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_ANNULAR_GLUING.md) |
 | Stationary Gaussian binary slopes have price-free forcing and quantitative affine decay | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_AFFINE_TORQUE.md) |
 | Relative annular pinning and Gaussian compact replacements have polynomial costs | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md) |
@@ -311,6 +313,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Explicit relative comparison is positive with fitted near-one chart inputs | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_RELATIVE_ERROR_BUDGET.md) |
 | Wide inner tubes give a positive fitted near-one comparison at cutoff radius nine | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_WIDE_CHART.md) |
 | A terminating multiscale construction gives an effective near-one three-cell threshold in principle | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_MULTISCALE_RIGIDITY.md) |
+| A numerical near-one interval has exact balanced three-cell simplex optimality and uniqueness | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_NUMERIC_THRESHOLD.md) |
 | Balanced low-influence three-candidate plurality is stablest near correlation one | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_EXACT.md) |
 | Both endpoints of a strict three-cell failure interval have nonsimplex ties | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_EXACT.md) |
 | An all-degree Gaussian creation identity for the complete exterior hooks | Internal result | proved | [Source](../plurality-stability/SIMPLEX_INTERFACE_SYMMETRY.md) |
@@ -616,6 +619,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Adaptive shared-head batch replay closes 175 additional original three-quarter-band representatives | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Joint projected-head linear certificates close 182 additional full-band representatives | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Shared centroid and projected second moments close full-band contact subtrees | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
+| The monotone simplex contact floor closes 179 complete lower broad-band representatives | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | Exact rational PSD directions provide a directed coarse-child point ray | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | A shared lifted head enforces common low-degree energies and retains box-mixture slack | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |
 | A directed normal-strip price bound on the signed-regret scale | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_CONTACT_GEOMETRIC_FRONTIER.md) |

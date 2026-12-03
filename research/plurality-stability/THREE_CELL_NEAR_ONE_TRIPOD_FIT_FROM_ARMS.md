@@ -163,6 +163,170 @@ along each outgoing graph on the stated annulus.
 In particular each circular slice has just the three
 indicated label transitions.
 
+### Explicit annular graph collars
+
+Here are uniform constants for the launch step, using
+[the deep-join and flux estimates in JD4–JD5](THREE_CELL_NEAR_ONE_BOUNDED_JUNCTION.md#explicit-stress-comparison-between-two-cuts).
+Let \(p\) be an actual triple with physical \(|p|\le1/4\).
+The coordinates and radii in this subsection are in noise units
+centered at \(p\), with physical lengths specified where needed. Let \(0<\Lambda\le10^{-4}\), and put
+\[
+ \alpha=10^{-8}\Lambda,\quad \xi=10^{-14}\alpha^2,\quad
+ S=10^{90}\xi^{-5},\quad \ell_*=10^{-55}\xi^2,\quad
+ U=10^{\lceil 10^5 S^2\rceil}.
+\]
+Suppose the coarse Gaussian label mismatch is at most \(10^{-119}\)
+and the noise length and launch radius satisfy
+\[
+ R\ge 10^6U,\qquad
+ e\le \min\{U^{-10},\,\ell_*/(2R),\,10^{-35}\Lambda/R^2\}.
+                                                               \tag{CB3}
+\]
+Obtain the launch tripod \(Y\) on \(B_{16R}(p)\) from (MF1) and
+(MF8). Its apex \(q\) is at distance at most \(2\alpha R\) from \(p\),
+and inside \(B_{8R}(p)\) the actual winner sets and their
+corresponding model sectors have two-sided error at most
+\(\alpha R\). For each pair, in tangent and normal coordinates of
+the corresponding arm from \(q\), there is exactly one active
+interface graph in
+\[
+ [R/5,21R/5]\times[-R/32,R/32].
+\]
+Its height is at most \(\alpha R\) in absolute value and its slope
+has absolute value at most \(\Lambda\). The three graphs agree
+with the cyclic incident labels and exhaust the corresponding
+interfaces in the rectangle interiors. On each circle centered at
+\(p\) of radius in \([R/4,4R]\), the three graphs give exactly one
+transition per arm.
+
+Here and below the smallness conditions of (SL4), (JD1), and
+(JD4) hold at each physical center in this construction.
+Indeed those centers are in \(B_2\), and the strongest relevant
+radius constraint \(e(8R+1)(2+2)\le10^{-14}\) follows from (CB3).
+The price bound \(\|\beta\|_2\le e\) follows from the
+[coarse price estimate](THREE_CELL_NEAR_ONE_EFFECTIVE_EXTERIOR.md#price-control-from-coarse-distance-alone).
+In the mesoscopic model at scale \(t\in[S,R]\), use
+\(\epsilon=\xi/256\), \(K=2053\), and physical scale \(16et\).
+Then \(\lambda=\epsilon^2/(2\cdot10^{20})\ge\xi^2/10^{26}\).
+The kernel and almost-minimality inequalities of (MF1) and (MF8)
+hold by \(t\ge S\) and \(et\le\ell_*\).
+The deep-join winner-set bound applies since
+\(\xi<(9\cdot10^{-13})\alpha^2\) and \(\alpha S\ge4\).
+At \(p\) all three labels are active, so the launch model is a
+tripod and the apex bound follows from its sector distances.
+
+For a pair tie \(x\) in \(R/8\le |x-p|\le 5R\), the launch
+winner-set bounds give normal distance at most \(\alpha R\)
+to its model pair line and tangential coordinate at least
+\(-2\alpha R/\sqrt3\) from \(q\). Since \(|x-q|\ge R/8-2\alpha R\),
+that tangential coordinate is in fact larger than \(R/10\).
+The model spectator lies in the opposite axial halfspace, so
+the actual spectator is absent in \(B_{R/100}(x)\).
+This supplies the binary graph theorem on support radius \(U\).
+Use \(b=4S\), \(L=16S\) in (SL1)–(SL3), with physical center
+given by \(x\). Conditions (CB3) imply
+\[
+  \theta_L^4\le 10^{300S^2+90}(U^{-1}+e^3 U^2),
+  \qquad 2\theta_L\le 2\cdot10^{-14}\Lambda/S^2 .                 \tag{CB4}
+\]
+For the first inequality use \(\pi\exp(2L^2)\le 10^{300S^2}\),
+\(g=9\cdot10^{-10}\), and the second member of the minimum in
+(SL2). For the second, \(e\le U^{-10}\) and
+\(U\ge10^{10^5S^2}\) give \(\theta_L\le U^{-1/5}\).
+The power defining \(S\) gives the displayed comparison with
+\(\Lambda/S^2\). Thus the graph is anchored at the tie and, in
+the square with normal \(n_x\) into the first incident label,
+has slope at most \(2\theta\) for \(\theta=10^{-14}\Lambda/S^2\).
+
+Set \(H=10^8/\Lambda\) and \(T=R/10^4\).
+Start with the centered halfplane cut of half-length \(H\)
+and use scales beginning with \(10H\). Join this cut to cuts
+at successive doubled scales, taking the last step slightly
+shorter if needed to end at \(T\).
+For a scale \(t\le S\), use the halfplane through \(x\) from
+the small graph. Its two-sided winner-set error on
+\(B_{2t}(x)\) is at most \(4\theta t\), by projection at
+fixed tangential coordinate. For \(t\ge S\), use a mesoscopic
+model centered at \(x\). The spectator is absent in the
+actual \(B_{R/100}(x)\). Since \(16t\le16T\), two-sided
+winner-set comparison excludes the model spectator in
+\(B_{4t}(x)\), and both incident labels occur there.
+Inside this smaller disk the model is a binary halfplane:
+if it is a tripod globally, the lack of its third phase
+excludes its apex and its other sides there. The foot of
+the model pair line is at distance at most \(\alpha t\)
+from \(x\). Use a cut through the foot in the model normal
+direction of half-length \(t/10\), oriented toward the
+first label. The cut endpoints at consecutive scales
+\(t,t'\) with \(t\le t'\le2t\) lie in their model phases at
+depth at least \(t/10\), and their joining polygons and
+endpoint neighborhoods are inside their smaller comparison
+regions. The deep-join estimate gives actual depth at least
+\(t/20\) for the joins, since \(4\theta\le\alpha\).
+Here the halfplane models from the anchored graph have
+the stated two-sided error in the whole needed region,
+including the Borel closure of the winner sets.
+
+The last cut is joined to the launch tripod cut through
+\(q+R\tau\) of half-length \(R/10\), with \(\tau\) the
+outgoing ray for the pair. All corresponding endpoints
+and joins are in \(B_{8R}(p)\). The last local cut has
+intrinsic endpoint depth \(T/10\). The deep-join estimate
+gives actual depth at least \(R/(2\cdot10^5)\) on these
+last joins, since \(T/10-2\alpha R-\alpha T\) is larger
+than this quantity. The combined length of the two joins
+is at most \(14R\). In (JD4) the last comparison can use
+the noise-coordinate ball about \(p\) with radius \(8R\).
+
+Let \(F^*\) be the force on the canonical launch cut, and orient
+all cuts consistently by the pair. From (JD4) the sum of force
+errors along the chain and the last comparison is bounded by
+\[
+ 10^5eR+2\cdot10^{11}/(10H)^3+2\cdot10^{27}/R^3 .
+\]
+For this estimate sum \(et+e\|\beta\|_2t^2+\|\beta\|_2t\)
+geometrically and use \(eR<1\). Bound the exponential terms
+by \(2/x^2\) for the exponent \(x\) in (JD4), first with
+depth \(t/20\) and on the last comparison with depth
+\(R/(2\cdot10^5)\).
+For the initial force use (JD5). The area difference from the
+anchored halfplane in \(B_{3H}\) is at most \(18\theta H^2\)
+by graph integration. The remaining (JD5) terms are
+\(20eH^2+4H e+50H\exp(-H^2/16)\).
+By (CB3) and \(H<S\), the total with the chain error is at most
+\(10^{-8}\Lambda\). Thus each \(n_x\) has unit direction within
+\(2\cdot10^{-6}\Lambda\) of the orientation determined by \(F^*\),
+since the multiplier
+\(\sqrt{2/\pi}\phi_a^{(2)}(x_{\rm physical})\) in (JD5)
+is greater than \(1/100\) on \(B_2\).
+
+Let \(n_*\) denote this common oriented normal and \(n_0\)
+the oriented normal of the launch ray. If \(|n_*-n_0|\ge\Lambda/4\),
+use the unit vector \(v=(n_*-n_0)/|n_*-n_0|\).
+Along the segment of half-length \(R/50\) in direction \(v\)
+centered at \(q+R\tau\), the endpoint model pair labels are first
+and then second, and each endpoint has depth at least
+\(\Lambda R/400>\alpha R\) in its own sector. The actual
+endpoints thus have those labels. The spectator is absent
+throughout this segment by the launch winner-set bound.
+Every zero has positive directional derivative, since each
+actual normal there is close to \(n_*\) and
+\(v\cdot n_*\ge\Lambda/8\). The prescribed descending sign change
+is impossible. Hence \(|n_x-n_0|<\Lambda/3\) on the whole
+measured arm. On each normal segment of the graph rectangle
+the spectator is absent and the two endpoints have opposite
+strict labels, by the same model depth bound. All zeros are
+upward, so there is exactly one. The implicit differentiation
+formula for its slope gives absolute value at most \(\Lambda\).
+The normal distance bound gives the height.
+Within this collar the radial coordinate from \(p\) is strictly
+increasing on the graph: its squared derivative in the ray
+parameter is \(2(s+O(\alpha R))+2(g(s)+O(\alpha R))g'(s)>0\).
+The two endpoint radii bracket \([R/4,4R]\).
+Every active tie in that annulus was already confined to its
+corresponding narrow outgoing tube, which proves the assertion
+about circular slices.
+
 ### Affine fits, flux apex and annular error
 
 For a circle in the measured annulus, take a fixed
@@ -257,7 +421,233 @@ measured radius range about \(p\), and the ordered labels
 and the outgoing monotone graph intersections ensure
 agreement away from the three strips as in (AF16).
 
-### Parameter order and the actual central fit
+### A numerical annular tripod estimate
+
+Work in noise coordinates about a physical point \(x_0\in B_1\) and
+write \(p=0\) for the pivot in those coordinates. Assume
+\(R\ge10^7,\ eR\le10^{-20},\ |\beta|\le e\), and the hypotheses of
+(SL4). Suppose the following collar conditions hold.
+
+* A launch tripod has apex \(q_0\) with \(|q_0|\le2\cdot10^{-6}R\).
+  In \(B_{5R+1}\) each actual winner is within \(10^{-6}R\)
+  of its own corresponding closed model sector.
+* About each launch ray, in coordinates relative to \(q_0\), on
+  \(R/5\le s\le21R/5,\ |t|\le R/32\), the two incident labels
+  occupy the two sides of one stationary graph, with Lipschitz
+  constant at most \(\Lambda\le1/100\) in these frame coordinates.
+  Its labels agree with the corresponding model sides. There is
+  no spectator in this rectangle.
+
+Set
+\[
+ d=R/10^6,\quad q_R=\exp(-d^2/2),\quad
+ E=\frac{200\Lambda^2}{R}+\Lambda(eR+R^2q_R),\qquad
+ B_R^{\mathrm{err}}=\sqrt E+RE+eR^2+R^4q_R .
+\]
+If \(\Lambda+B_R^{\mathrm{err}}\le10^{-10}\), there is a regular
+tripod of apex \(v\), \(|v|\le R/8\), such that all actual
+labels agree with it on \(B_{3R}(v)\setminus B_{R/2}(v)\)
+outside the reference-line strips of half-width
+\[
+ H_R\le10^{10} B_R^{\mathrm{err}}.
+ \tag{NC1}
+\]
+In particular, for target \(0<h\le1\), the scalar assumptions imply
+\(H_R\le h\) if
+\[
+ \Lambda\le h/10^{20},\quad R\ge10^{17}/h,\quad
+ 0<e\le h^2/(10^{30}R^2).
+ \tag{NC2}
+\]
+The graph and winner hypotheses remain as specified above.
+
+### Choice of the cuts
+
+On each measured circle centered at \(p\) of radius \(r\in[R/4,4R]\)
+take the arc of angle \(|\theta|\le10^{-3}\) about its outgoing parallel
+to the corresponding launch ray. These angles refer to \(p\), whereas
+the model graph is expressed relative to \(q_0\). A graph point
+has normal displacement at most \(10^{-6}R\) from its supporting
+launch line, by the winner inclusions for its two incident labels.
+Thus its absolute normal coordinate in the pivot frame is at most
+\(3\cdot10^{-6}R\). All points of an arc and its \(d\)-neighborhood
+lie in their collar rectangle. For the tangential coordinate this
+uses
+\(r\cos(10^{-3})-2\cdot10^{-6}R\ge0.249 R\) and
+\(r+2\cdot10^{-6}R\le4.001R\) on the arc.
+For the normal coordinate the bound is
+\(4R\sin(10^{-3})+2\cdot10^{-6}R<0.005R\).
+The margins to the ends and sides of the rectangle exceed \(d\).
+
+The arc endpoints are in the corresponding two strict phases,
+since their margins to their model sectors' complements are greater
+than \(2\cdot10^{-4}R\) even after subtracting \(|q_0|\).
+Every point outside the three arcs on such a circle is also this
+deep in its own model sector, since both boundary-angle margins
+lie in \([10^{-3},2\pi/3-10^{-3}]\).
+Within the corridor the radial distance from \(p\) of the
+graph point is strictly increasing with its tangential coordinate:
+the derivative of half its squared distance is
+\(s+q_0\cdot\tau+(f(s)+q_0\cdot n)f'(s)>0\).
+There is therefore one active crossing \(x_i(r)\) on each arc.
+The three arc transitions follow the model's cyclic label order.
+
+Recenter the local binary graph at \(x_i(r)\), retaining the
+launch axes, and extend its height by constants outside the
+given tangential interval. Take \(R_g=R/200\) for (AF2) and
+straight-cut normal half-length \(D=R/10^5\) for (AF14).
+The graph through the anchor is available on \([-2R_g,2R_g]\)
+and in \(d\)-balls about these evaluated points.
+The whole \(d\)-neighborhood of the fitted normal cut through
+\(x_i(r)\) also lies in the same graph rectangle.
+The fitted slope of (BW1) has magnitude at most \(\Lambda\).
+On the circular arc, its signed normal coordinate has
+arclength derivative of magnitude at least \(1/2\), from
+\(|\theta|\le10^{-3}\) and \(|a|\le\Lambda\).
+Each arc endpoint has fitted normal depth at least \(D\).
+For this, the absolute tangential difference from \(x_i(r)\)
+is at most \(2\cdot10^{-6}R\), while the absolute normal
+difference is at least \(r\sin(10^{-3})-3\cdot10^{-6}R\).
+Also \(d\le R_g/20\), as required in (BW3), and arc length
+is below \(R\).
+
+Join corresponding endpoints of the straight and circular cuts
+by straight segments. The straight-cut endpoints are in the
+respective model sectors at depth at least \(8\cdot10^{-6}R\):
+their displacement across the launch normal is at least
+\(D/\sqrt{1+\Lambda^2}\) and the anchor is within \(10^{-6}R\)
+of that launch line. The other boundary of the sector is
+farther because all cuts stay near its outward ray.
+Both sets of endpoints therefore lie in one corresponding
+convex sector at depth exceeding \(2d\). So does each joining
+segment, by convexity using the two signed supporting distances.
+The actual single-phase depth is at least \(d\) by the
+one-sided winner estimate. The lengths and region are bounded
+by \(16R\) and \(B_{5R}\). Corresponding arc endpoints for
+different radii are on the same rays from \(p\), so use their
+radial joins, also in \(B_{5R}\) with depth \(d\) and total
+length at most \(16R\). These join regions are simple.
+In the straight-to-arc transfer, a signed boundary suffices.
+Its winding multiplicity is at most five, as a generic
+auxiliary ray intersects the three segments and one circular
+arc in at most five points. This factor need be charged
+only in the source integral of (AF15).
+
+The flux identities here use the signed oriented stress on the
+arcs and segments. To justify raw traces, one may mollify the
+distributional identities and pass to the limit at the cuts.
+The terms integrating \(q(x-tz,x+(1-t)z)\) are continuous in
+\(x\), by restricting \(t\) away from zero and one and \(|z|\)
+to bounded ranges, using local \(L^1\) continuity of translates
+of the labels and then charging the discarded tails. The first
+stress term uses \(q(x,x+z)\) and is continuous on each open
+strict phase by the same translation estimate. The cuts meet
+the local interface in a set of arclength zero. Gaussian moment
+bounds then permit dominated convergence on the cuts and joins.
+For torque use mollification of the vector field in (AF7);
+its raw limit on the arcs is (AF9).
+
+### Error budget
+
+Write \(\epsilon_1\) for the tangent slope forcing.
+By (AF5), the physical center used at a recentered anchor has
+norm at most \(2\), and the recentered height bound
+\(H\le2R_g\Lambda\) gives \(\epsilon_1\le 3e+4R q_R\).
+Inserting it in (AF2) gives the energy upper bound \(E\) above.
+
+On \(B_{5R}\) use \(\min W\ge1/100\), \(W_{\max},\gamma_{\max}\le1\),
+and \(\sup|\nabla W|\le e\).
+For the force source use
+\[
+ \int_{B_{5R}}|f^0+2b\nabla\gamma|\le300eR ,
+\]
+by \(\Xi_s\le40s\) from (JD4) and \(|\beta|\le e\).
+For the torque source use
+\[
+ \int_{B_{5R}} |g_0|\le3000eR^2 .
+\]
+In fact (AF8) at radius \(5R\), with \(W_{\max}/a^2\le2\),
+gives at most \(2e(40+3)(5R)^2+2\pi e^2(5R)^3\).
+Put \(A=\sqrt{2/\pi}\,W(0)\ge1/200\).
+Write \(\tau_i^0\) for the oriented tangent of the launch ray.
+The uniform bounds are
+\[
+\begin{array}{ll}
+ \delta_F,\eta_F &\le10^3(eR+R^3q_R),\\
+ \delta_M,\eta_M &\le10^4(eR^2+R^4q_R),\\
+ a_M &\le10^6\sqrt E+5000e+100R^4q_R,\\
+ \Delta=\max_i\big|\,|F_i|-A\,\big|
+     &\le26000E+10^4(eR+R^3q_R),\\
+ V_*=\max_i |F_i-A\tau_i^0|
+     &\le10^5\sqrt E+2000eR+100R^3q_R+\Lambda .
+\end{array}                                                       \tag{NC3}
+\]
+The first two lines use (AF10) and the transport bounds preceding
+(AF16), \(R_*\le2R\), and \(L\le16R\).
+For example the transport pressure cost is at most
+\(2e(16\pi R+16R)\) for force and \(160eR^2\) for torque.
+The \(Q_d\) term is at most \((R^2+4)q_R\).
+The third and fifth lines use (BW3) with \(\nu\ge1/2\) and
+\(\ell\le R\). The fitted direction changes by at most
+\(\Lambda\) from its launch direction and \(|W(x_i)-W(0)|\le4eR\).
+
+For the fourth line apply (BW2), whose full-line contribution
+is at most \(26000E+100R^3q_R\), since \(R_g/4=R/800>d\).
+For the weighted finite straight cut the remaining terms of
+(AF14) are at most \(66e+100R^3q_R\), using
+\(D/\sqrt{1+9\Lambda^2}>d\).
+The transfer (AF15) adds no more than
+\(5(300eR)+64eR+100R^3q_R\) by the source and length bounds,
+where five handles the possible signed region.
+Differences of \(W(x_i)\) from \(W(0)\) cost at most \(4eR\).
+Thus the fourth line holds with the stated slack. This line
+uses the quadratic-in-slope-excess rather than the vector
+error in the subsequent regular-angle estimate.
+
+At a reference circle \(R_*\in[R,2R]\), the hypothesis
+\(\Lambda+B_R^{\mathrm{err}}\le10^{-10}\) gives
+\(V_*\le A/100\) and \(a_M\le AR/100\).
+The two rows of launch directions scaled by \(A\) have smallest
+singular value \(A/\sqrt2\). Perturbing them by \(V_*\) in each
+row yields a smallest singular value above \(A/2\). Similarly
+\(\min_i |F_i^*|\ge A/2\).
+The moment of each cut satisfies
+\[
+ |M_i^*|
+ \le a_M+3\cdot10^{-6}AR+2RV_* .
+\]
+Here the first geometric term is the bound on the anchor's
+signed distance to the line parallel to the launch ray
+through \(p\). Hence (AF11) gives \(|v|\le R/8\).
+Also \(\omega=(3\Delta+\delta_F)/A\le1/8\), by (NC3).
+Use \(F_*\ge1/400\), \(|v|\le R/8\), \(\eta_{\mathrm{loc}}=0\)
+in (AF16) to obtain
+\[
+ H_R\le400(a_M+4R\eta_F+\eta_M+\delta_M+R\delta_F/8)
+                     +13R(3\Delta+\delta_F)/A
+      \le10^{10} B_R^{\mathrm{err}} .
+\]
+In particular \(H_R\le1<R/32\).
+The same numerical bounds give
+\(\omega<1/300\). Each synchronized regular ray direction
+is within \(2V_*/A+3\omega\le 3/100\) of its launch direction.
+Every measured crossing therefore lies on the outgoing side
+of its fitted line: its projection on the fitted direction
+from \(v\) is at least
+\(r\cos(10^{-3})-R/8-(3/100)(r+R/8)>R/12\).
+Thus the cyclic outgoing label condition of (AF16) holds,
+and its conclusion gives agreement outside the indicated
+strips on the shifted annulus.
+
+Lastly \(R^4q_R\le 5!(2\cdot10^{12})^5/R^6\) by
+\(\exp(-x)\le 5!/x^5\). Under (NC2) it is at most \(h^2/10^{30}\).
+Then \(\sqrt E\le 15\Lambda+\sqrt{eR^2}+\sqrt{R^4q_R}\) and
+\(RE\le 200\Lambda^2+\Lambda(eR^2+R^4q_R)\)
+show \(B_R^{\mathrm{err}}\le3h/10^{15}\).
+This proves (NC1) at half-width at most \(h\) and verifies all its
+scalar hypotheses.
+
+## Parameter order and the actual central fit
 
 Fix a microscopic observation radius \(M_0\) and target
 absolute mismatch \(\epsilon_0>0\). Choose the target

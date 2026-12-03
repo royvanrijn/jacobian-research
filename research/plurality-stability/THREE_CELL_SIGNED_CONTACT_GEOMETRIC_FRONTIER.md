@@ -2555,15 +2555,15 @@ Add one shared variable \(w=W_1\) and the existing three variables \(z_j=x_j^2+y
 \]
 Numerical optimization proposes multipliers. Every accepted terminal strictly separates the directed necessary lower bound using this rational estimate.
 
-The centroid-coupled receipt excludes 430 additional whole original-root
-representatives throughout \([749/1000,751/1000]\), using 8,278 joint LP
-terminals and 7,061 inherited directed terminals. On the first 160
+The centroid-coupled receipt excludes 613 additional whole original-root
+representatives throughout \([749/1000,751/1000]\), using 12,766 joint LP
+terminals and 10,188 inherited directed terminals. On the first 160
 selected parents, the previous projected LP closed 37 with the same
-split policy and depth caps. Five further disjoint ranked batches of
-48, 80, 96, 96 and 96 additional parents yielded 48, 55, 55, 60 and
-52 complete replays, respectively, with depth at most thirteen.
-The completed trees leave 1,460 representatives on the wide band and
-1,458 on the common narrower signed replay interval.
+split policy and depth caps. Across the next five ranked batches,
+the joint search closed 270 parents. Four further disjoint batches of
+96 parents yielded 48, 52, 49 and 34 complete replays.
+The completed trees leave 1,277 representatives on the wide band and
+1,275 on the common narrower signed replay interval.
 
     OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_signed_contact_centroid_lp.py --verify --workers 6
 
@@ -2612,3 +2612,44 @@ and unit multiplier on this projected row. The minimum separation
 exceeds \(0.00014645\). All original broad survivors were screened
 at whole-parent resolution, and this test produced exactly these
 eight further closures. It relies on moment geometry alone.
+
+### A monotone contact floor on the lower part of the broad band
+
+Write \(C(r)=3(S_r(T)-1/3)-rS'_r(T)\) for the contact head floor.
+The Hermite series of the balanced simplex gives
+\[
+  \left(\frac{C(r)}r\right)'
+    = W_2(T)-\sum_{m\ge4}(m-1)(m-3)r^{m-2}W_m(T).
+\]
+The right side is nonincreasing because all \(W_m(T)\) are
+nonnegative. The series can be differentiated on compact
+subintervals of \((0,1)\) since \(\sum_m W_m(T)<\infty\).
+At \(r=1/2\), the directed enclosure of \(rC'(r)-C(r)\)
+lies in
+\([-0.00264547357518,-0.00264547357516]\).
+It follows that \(C(r)/r\) is strictly decreasing throughout
+\([1/2,1)\). For a hypothetical right contact with \(l\le r\le u\),
+\(l\ge1/2\), divide the quadratic head constraint by \(r\).
+Since \(W_2(A)\ge0\), this gives the single usable band cut
+\[
+         2uW_1(A)+u^2W_2(A)\ge C(u).
+\]
+The verifier evaluates both the strict sign at \(1/2\) and
+the endpoint floor by Arb, using the existing simplex value
+and derivative evaluator.
+
+On \([79/100,41/50]\), the resulting endpoint floor has lower bound
+\(C(41/50)>0.53134231\). Using this floor and the existing
+centroid-coupled constraints closes 179 further original-root
+representatives from among the 2,471 open on the broad band.
+The replay checks 1,171 joint and 575 inherited directed terminals,
+with exact parent lineage, disjointness and both children retained
+at each split. The root pass screened all 2,471, followed by
+subdivision through depth nine on 180 ranked roots.
+There are 2,292 open representatives on this subinterval with the
+listed overlays. These exclusions apply on the subinterval only.
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_signed_contact_lower_band_centroid_lp.py --verify --workers 6
+
+[Lower-band verifier](check_three_cell_signed_contact_lower_band_centroid_lp.py)
+· [Lower-band receipt](three_cell_signed_contact_lower_band_centroid_lp_verification.json.xz)
