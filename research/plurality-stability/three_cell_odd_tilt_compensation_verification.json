@@ -1,0 +1,54 @@
+{
+  "arb_precision_bits": 100,
+  "interior_panels": 2048,
+  "odd_bounds": [
+    {
+      "order": 1,
+      "deficit_coefficient": "0",
+      "left_curvature_lower": "[1.8658994296480684724154524893 +/- 2.41e-29]",
+      "right_curvature_lower": "[5.7561280095590902775076575190 +/- 3.63e-29]",
+      "interior_margin": "[5.6301059806403389920016835936e-5 +/- 3.23e-34]"
+    },
+    {
+      "order": 3,
+      "deficit_coefficient": "0",
+      "left_curvature_lower": "[3.6378962115604217842869844587 +/- 1.28e-29]",
+      "right_curvature_lower": "[2.2837430084097036620160387737 +/- 3.60e-29]",
+      "interior_margin": "[7.5017652327860525265477516350e-5 +/- 2.98e-34]"
+    },
+    {
+      "order": 5,
+      "deficit_coefficient": "0",
+      "left_curvature_lower": "[4.5564833251361104243032463463 +/- 1.35e-29]",
+      "right_curvature_lower": "[0.47810279933379080381337191610 +/- 1.02e-30]",
+      "interior_margin": "[1.9117608852373790202609243586e-5 +/- 9.75e-36]"
+    },
+    {
+      "order": 7,
+      "deficit_coefficient": "1/20",
+      "left_curvature_lower": "[6.1299291831269628352454953066 +/- 2.32e-30]",
+      "right_curvature_lower": "[0.30452298899549465539195955394 +/- 3.69e-30]",
+      "interior_margin": "[1.3321648947617111036249000604e-5 +/- 3.71e-34]"
+    },
+    {
+      "order": 9,
+      "deficit_coefficient": "9/100",
+      "left_curvature_lower": "[7.3365723104641223765664724615 +/- 4.01e-29]",
+      "right_curvature_lower": "[0.26512210095579763459915499572 +/- 1.5e-33]",
+      "interior_margin": "[1.1771813999035557607616191566e-5 +/- 7.36e-35]"
+    }
+  ],
+  "adjacent_squared_margins": [
+    "1991/6553600",
+    "163323/81920000"
+  ],
+  "even_spending": {
+    "6": "1/8",
+    "8": "3/8",
+    "10": "1/4"
+  },
+  "uncompensated_upper_at_four_fifths": [
+    "[-0.0089191721933064744614257962096 +/- 7.2e-34]",
+    "[-0.015240953127810413042704586204 +/- 1.28e-31]"
+  ]
+}

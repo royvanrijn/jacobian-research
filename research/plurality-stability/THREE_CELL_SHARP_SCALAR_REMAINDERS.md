@@ -108,6 +108,128 @@ from (GH3) gives a global sharper comparison for all $0<\rho<1$.
 Controlling the sign for every feasible amplitude beyond the scalar
 spectral range remains open.
 
+
+## Simultaneous tilted quartic reserves
+
+Let \(G_j\) be the second primitive of \(\cos^j(\pi u)\) with
+zero value and derivative at zero, and put \(M_j=2G_j(1)\).
+For odd \(j\) expand
+\[
+ c_{jm}=2^{1-j}\binom{j}{(j-m)/2},\qquad
+ A_j(u)=\pi^2G_j(u)=\sum_{m=1,3,\ldots,j}
+                 \frac{c_{jm}}{m^2}(1-\cos(m\pi u)).
+\]
+The full exponential inequality (SR2) does not give its quartic
+bound coefficientwise. The directed checker certifies
+\[
+ A_j(u)-A_j(1)u^2(2-u^2)\ \ge\ -d_j\sin^2(\pi u)
+ \quad(0\le u\le1),\qquad
+ (d_1,d_3,d_5,d_7,d_9)=(0,0,0,1/20,9/100).
+ \tag{SR21}
+\]
+When \(u=4/5\), the left side is below \(-0.00891\) at \(j=7\)
+and below \(-0.01524\) at \(j=9\).
+For a directed proof of (SR21), add \(d_j\sin^2(\pi u)\) to the
+left side. The resulting function and its first derivative vanish
+at both endpoints. Its second derivative is
+\(\pi^2\cos^j(\pi u)+(12u^2-4)A_j(1)+2d_j\pi^2\cos(2\pi u)\).
+The checker proves positive second derivative on the two endpoint
+intervals of length \(1/128\). On the intervening interval it
+encloses all 2,049 endpoint values and subtracts a uniform second
+derivative bound times one eighth of the squared panel width.
+
+For even \(l\) the exact slack
+\(\pi^2(G_l(u)-G_l(1)u^2)\) is a positive sum of
+\(1-\cos(m\pi u)\) over positive even \(m\). Its frequency-two part
+is \(e_l\sin^2(\pi u)\), with \(e_l=c_{l,2}/2\).
+Use fraction \(s_7=1/8\) of each of degrees six and eight
+for the seventh-order shortfall. Use fraction \(s_9=1/4\)
+of each of degrees eight and ten for the ninth-order shortfall.
+For \(j=7,9\), arithmetic–geometric mean gives
+\[
+ s_j\left(e_{j-1}\frac{a^{j-1}}{(j-1)!}
+       +e_{j+1}\frac{a^{j+1}}{(j+1)!}\right)
+ \ \ge\ 2s_j\sqrt{\frac{j}{j+1}e_{j-1}e_{j+1}}\frac{a^j}{j!}
+ \ \ge\ d_j\frac{a^j}{j!}.
+ \tag{SR22}
+\]
+The last comparison follows by squaring positive rational numbers.
+The fractions spent at degrees six, eight and ten are respectively
+\(1/8,3/8,1/4\). Degrees two and four are untouched. All other
+negative Taylor orders are nonnegative after subtracting their
+quadratic baselines. For odd orders this follows by monotonicity of
+\(\cos^j(\pi v)\) on \([0,1]\) in the normalized second primitive.
+For even orders it follows from the cosine expansion.
+
+Equations (SR21)–(SR22) justify retaining the full quartic term
+at all five odd degrees \(1,3,5,7,9\) simultaneously. The same
+pointwise comparison retains any independently bounded reserve
+from the unspent fractions of the even degrees. These allocations
+apply before radial integration, so the existing tilted coefficients
+and their replay data are unchanged. The separate positive
+Taylor remainder and the actual angular rearrangement loss do
+not use these allocations.
+
+~~~sh
+.venv/bin/python research/plurality-stability/check_three_cell_odd_tilt_compensation.py --verify
+~~~
+
+[Checker](check_three_cell_odd_tilt_compensation.py)
+· [Directed receipt](three_cell_odd_tilt_compensation_verification.json)
+
+
+## Exact phase gains from a quartic bound
+
+For independent \(p,q\) under a common radial tilt, write
+\(D=|p-q|^2\), \(u_i=p_i-q_i\) and
+\(V=\operatorname{Var}(p)\). Suppose
+\(\mathbb E[D(1-D/2)]\ge q_0 V\), where \(q_0\in[0,2]\).
+If \(V>0\), give each coordinate difference weight \(u_i^2\)
+under the pair measure, with total weight \(2V\).
+The weighted mean of \(u_i^2\) is at most \(1-q_0/2\):
+use \(\sum_i u_i^4=D^2/2\).
+At \(V=0\) the comparisons proportional to \(V\) are immediate.
+
+The scalar functions
+\(F_\beta(x)=\sin^2(\beta\sqrt{x})/x\), for \(\beta=\pi/2,\pi\),
+are nonincreasing and convex on \([0,1]\), with the continuous
+value at zero. Euler's sine product gives
+\[
+ F_\beta(x)=\beta^2
+       \prod_{n=1}^{\infty}
+        \left(1-\frac{\beta^2}{\pi^2 n^2}x\right)^2 .
+\]
+Each finite product has alternating derivative signs on \([0,1]\)
+by the product rule. The products converge locally uniformly in
+the complex plane, so the derivative signs pass to the limits.
+Jensen's inequality therefore gives
+\[
+\begin{split}
+ \mathbb E\sum_i[\tfrac12(1-\cos(\pi u_i))-u_i^2]
+    &\ge 2 V\big[F_{\pi/2}(1-q_0/2)-1\big],\\
+ \mathbb E\sum_i(1-\cos(2\pi u_i))
+    &\ge 4 V F_\pi(1-q_0/2).
+\end{split}
+ \tag{SR23}
+\]
+The second inequality applies to the frequency-two part of
+any retained even order.
+
+For a separate additive first-order reserve put
+\(c=1-\pi^2/16\). Since \(F_{\pi/2}(1)=1\),
+\(F'_{\pi/2}(1)=-1\), and \(F''_{\pi/2}(1)=2c\), the sign
+of the third derivative gives
+\(F_{\pi/2}(x)\ge 1+(1-x)+c(1-x)^2\).
+Consequently the exact first-order term exceeds its quartic
+estimate by at least \(c q_0^2 V/2\).
+This bound can be added to a coupled first-tilt bound that
+has used only the quartic estimate and the separate positive
+Taylor remainder. An unnormalized raw moment cap \(R\) gives
+a usable \(q_0=\max(0,2/3-R,1-3R)\) by (CC7), with the last
+term obtained by completing the square in the tilted mean.
+The first-order reserve and the even-order phase bounds spend
+different Taylor coefficients.
+
 ## Retaining the first angular moment as well
 
 The sharp positive Taylor estimate applies to any angular kernel

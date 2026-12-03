@@ -384,10 +384,13 @@ units of \(C=\rho(1-\rho^2)/(2\pi)\) is
 \]
 The bound from this coefficient is \(c_j(2/3-R_j)V_j\).
 The four gains and the original first-tilt gain are valid for
-the same hypothetical profile. They spend distinct angular
-Taylor orders, apart from the positive remainder already
-allocated to the first tilt. Consequently the iteration can
-update them simultaneously, rounding every lower bound down.
+the same hypothetical profile. The third and fifth negative orders
+supply their quartic terms directly. For the seventh and ninth
+use (SR21)–(SR22), including the displayed fractions of the sixth,
+eighth and tenth negative Taylor orders. The positive remainder
+allocated to the first tilt is separate. The iteration can
+update the five gains simultaneously, rounding every lower bound down.
+[Simultaneous tilted quartic reserves](THREE_CELL_SHARP_SCALAR_REMAINDERS.md#simultaneous-tilted-quartic-reserves)
 
 ### Common-profile support for several tilts
 

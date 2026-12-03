@@ -507,6 +507,8 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Unrestricted three-cell Gaussian simplex inequality through correlation 29/50 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_POSITIVE_ARC_ENVELOPE.md) |
 | Balanced low-influence three-candidate Plurality Is Stablest through correlation 29/50 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_POSITIVE_ARC_ENVELOPE.md) |
 | Quantitative sharp scalar remainders and a compatible first angular mode loss | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_SCALAR_REMAINDERS.md) |
+| Unspent adjacent even Taylor terms compensate the seventh and ninth quartic losses | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_SCALAR_REMAINDERS.md) |
+| A quartic variance gain forces stronger first and even phase losses | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_SCALAR_REMAINDERS.md) |
 | An all-amplitude one-mode criterion using tilted variance and label purity | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_SCALAR_REMAINDERS.md) |
 | Mass and covariance coercivity for possible negative voting improvers | Internal result | proved | [Source](../plurality-stability/NEGATIVE_VOTING_INTERVAL.md) |
 | Unrestricted balanced three-cell Gaussian simplex inequality through 3/5 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_QUARTIC_EXTENSION_THROUGH_THREE_FIFTHS.md) |
@@ -1197,7 +1199,13 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | The full-row comparison crosses 1/sqrt(2) and certifies three-cell optimality through 442/625 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md) |
 | Directional triangle support sharpens the higher tilted moments | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md) |
 | Ordinary-balance modal bounds extend unrestricted three-cell optimality through 7087/10000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md) |
+| Joint balance and mode clipping with four even phase gains certifies 143/200 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_SHIFTED_PHASE_TILTS.md) |
+| Exact first-order and even phase reserves certify additional correlation bands | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_SHIFTED_PHASE_TILTS.md) |
+| The adjoining direct comparison proves unrestricted three-cell optimality through 18/25 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_SHIFTED_PHASE_TILTS.md) |
 | A two-mode centered radial projection is subcritical at three quarters | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md) |
+| A flat exterior sharp row yields one-mode comparisons at three higher correlation ranges | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FLAT_ROW_SPECTRAL.md) |
+| The full radial residual ellipsoid bounds every adverse leading amplitude at 29/40 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ELLIPSOIDAL_MODAL_CLIPPING.md) |
+| A projected reference gives a strict exact-arc comparison on a modal sector at three quarters | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CLIPPED_REFERENCE_COMPARISON.md) |
 | Joint balance and triangle support improve the full-row comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.

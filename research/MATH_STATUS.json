@@ -11569,6 +11569,45 @@
           "verification_note": "Written proof and internal audit."
         },
         {
+          "state": "proved",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "checker": "plurality-stability/check_three_cell_odd_tilt_compensation.py",
+          "artifact_hash": "sha256:5bdc1968fc492bc230e9cb311af907b6cf86d5ead249c9feff962445800f8503",
+          "evidence": [
+            "plurality-stability/three_cell_odd_tilt_compensation_verification.json"
+          ],
+          "proof_type": "analytic positive reserve allocation and directed scalar replay",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_odd_tilt_compensation.py --verify"
+          ],
+          "id": "PIS-THREE-CELL-COMPENSATED-ODD-TAYLOR-RESERVES",
+          "canonical_source": "plurality-stability/THREE_CELL_SHARP_SCALAR_REMAINDERS.md",
+          "title": "Unspent adjacent even Taylor terms compensate the seventh and ninth quartic losses",
+          "scope": "For every exponential arc parameter a>=0 and each scalar mass difference |u|<=1, the full combined odd quartic reserves at orders 1,3,5,7,9 are valid after allocating fractions 1/8,3/8,1/4 of even orders 6,8,10. The isolated seventh and ninth comparisons are false. Degrees 2 and 4 and the positive Taylor and actual angular remainders remain available.",
+          "verification_note": "Directed endpoint convexity, a 2048-panel interior, two rational AM-GM comparisons and explicit counterexamples to the separate odd claims."
+        },
+        {
+          "state": "proved",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written analytic proof",
+          "id": "PIS-THREE-CELL-JENSEN-PHASE-FROM-QUARTIC",
+          "canonical_source": "plurality-stability/THREE_CELL_SHARP_SCALAR_REMAINDERS.md",
+          "title": "A quartic variance gain forces stronger first and even phase losses",
+          "scope": "For any probability law on three-label circular mass vectors, the normalized quartic gain pays for full first and frequency-two phase losses via the convex functions sin(beta sqrt(x))^2/x. The first quartic gain is improved by at least (1-pi^2/16) q^2 V/2 and the even comparison uses its own Taylor degree.",
+          "verification_note": "Written weighted Jensen and sine-product proof. Numeric comparison requires separate modal and spectral evidence."
+        },
+        {
           "id": "PIS-THREE-CELL-QUARTIC-ONE-MODE-AMPLITUDE-CRITERION",
           "title": "An all-amplitude one-mode criterion using tilted variance and label purity",
           "scope": "A positive adverse coefficient can be outweighed by the quartic penalty using an explicit bound on the trial's amplitude and tilted variance. The quadratic residual controls loss from the reference profile, and the pole estimate SR12 caps the amplitude on all feasible profiles. SR13–SR20 add residual-dependent feasibility, variance and transverse purity estimates, and complementary control by the cosine loss.",
@@ -24621,6 +24660,79 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
+          "checker": "plurality-stability/check_three_cell_joint_shifted_phase_tilts.py",
+          "artifact_hash": "sha256:fffa88de9e4d332ad53b962bce062ffa47fe810d89aab51f7b1fa5d149ac69a2",
+          "evidence": [
+            "plurality-stability/three_cell_joint_shifted_phase_tilts_verification.json.xz"
+          ],
+          "proof_type": "analytic modal clipping and directed phase replay",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_joint_shifted_phase_tilts.py --verify --workers 2"
+          ],
+          "id": "PIS-THREE-CELL-JOINT-SHIFTED-PHASE-AT-143-200",
+          "canonical_source": "plurality-stability/THREE_CELL_JOINT_SHIFTED_PHASE_TILTS.md",
+          "title": "Joint balance and mode clipping with four even phase gains certifies 143/200",
+          "scope": "At 143/200, all ordinary balanced three-cell Gaussian partitions have simplex optimality and unique simplex equality in d>=2. Full label vector prices control the clipped modal amplitude. Weakened separate odd gains leave every even order available.",
+          "verification_note": "The original seed completes in 29 updates. Directed comparison norm below 1.965948. The degree-seven and degree-nine scalar factors are checked separately."
+        },
+        {
+          "state": "proved",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "checker": "plurality-stability/check_three_cell_exact_first_phase_tilts.py",
+          "artifact_hash": "sha256:54ae237171886643ee78cd79f0340c1ba4e6c3938027e12025325119c47cc186",
+          "evidence": [
+            "plurality-stability/three_cell_exact_first_phase_tilts_verification.json.xz"
+          ],
+          "proof_type": "analytic phase gains and directed slab replay",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_exact_first_phase_tilts.py --verify --workers 8"
+          ],
+          "id": "PIS-THREE-CELL-EXACT-PHASE-CORRELATION-COVER",
+          "canonical_source": "plurality-stability/THREE_CELL_JOINT_SHIFTED_PHASE_TILTS.md",
+          "title": "Exact first-order and even phase reserves certify additional correlation bands",
+          "scope": "Every ordinary balanced measurable Gaussian three-cell partition in d>=2 has simplex optimality and simplex-unique equality throughout the exact cover [7087/10000,18/25].",
+          "verification_note": "The retained cover has 70 slabs starting at the original seed. Largest directed upper comparison bound 1.99402666305756. Continuity of the coverage is checked with exact rational endpoints."
+        },
+        {
+          "state": "proved",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written analytic proof",
+          "id": "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-18-25",
+          "canonical_source": "plurality-stability/THREE_CELL_JOINT_SHIFTED_PHASE_TILTS.md",
+          "title": "The adjoining direct comparison proves unrestricted three-cell optimality through 18/25",
+          "scope": "All ordinary balanced measurable Gaussian three-cell partitions in d>=2, with unique simplex equality for 0<rho<=18/25.",
+          "verification_note": "Written union of exactly adjoining directed scope intervals, with the earlier lower interval as the initial cover.",
+          "bounds": [
+            {
+              "quantity": "Global balanced three-cell Gaussian simplex positive-correlation cutoff",
+              "sense": "lower",
+              "expression": "18/25",
+              "domain": "Every ordinary balanced measurable Gaussian three-cell partition in d>=2",
+              "parameters": {
+                "k": 3
+              },
+              "units": "correlation"
+            }
+          ]
+        },
+        {
+          "state": "proved",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
           "checker": "plurality-stability/check_three_cell_full_row_two_modes.py",
           "artifact_hash": "sha256:7d58be392f7f2dcad69bef46015588ee1eec88b9ef76f85d20c9be8adc85206e",
           "evidence": [
@@ -24635,6 +24747,72 @@
           "title": "A two-mode centered radial projection is subcritical at three quarters",
           "scope": "At rho=3/4 with initial first gain 12/25, the initial full-row majorant has a two-dimensional section bounded below by 2.53, and the leading-trial complement alone contains a Rayleigh quotient above 2.538. A two-mode compression has norm below 1.69 including the omitted positive tail, and the finite cross block has norm below 0.00343. This fixes the spectral dimension for a possible conditional gain iteration, without a global comparison at that rate.",
           "verification_note": "Directed hybrid quadrature, exact retained dyadic trials and positive Arb LDL pivots."
+        },
+        {
+          "state": "proved",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "checker": "plurality-stability/check_three_cell_flat_row_spectral.py",
+          "artifact_hash": "sha256:bc424626d896e94f2d70732ac14bc0a049596e7e94caf569230b7514c18f15fa",
+          "evidence": [
+            "plurality-stability/three_cell_flat_row_spectral_verification.json"
+          ],
+          "proof_type": "analytic Gaussian integral, directed quadrature and spectral replay",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_flat_row_spectral.py --verify"
+          ],
+          "id": "PIS-THREE-CELL-FLAT-EXTERIOR-AND-SPECTRAL-TAIL",
+          "canonical_source": "plurality-stability/THREE_CELL_FLAT_ROW_SPECTRAL.md",
+          "title": "A flat exterior sharp row yields one-mode comparisons at three higher correlation ranges",
+          "scope": "The sharp row tends to 1/2 and admits uniform positive exterior floors. With 225 kernel features, the initial centered radial majorant has a subcritical complement after one mode throughout [749/1000,751/1000], [799/1000,801/1000], and at 41/50. The complementary bounds including the omitted trace are respectively below 1.650120, 1.756923 and 1.998179.",
+          "verification_note": "Directed folded-row constants, exact dyadic trial bases and Arb positive LDL pivots. These are complementary norm bounds, with the remaining adverse mode unresolved."
+        },
+        {
+          "state": "proved",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "checker": "plurality-stability/check_three_cell_ellipsoidal_clipping.py",
+          "artifact_hash": "sha256:73645b2a8b608707f02a6071806624ee4e17d7c5de83ba9eeda5001341bda7e5",
+          "evidence": [
+            "plurality-stability/three_cell_ellipsoidal_clipping_verification.json.xz"
+          ],
+          "proof_type": "analytic residual ellipsoid and directed polar replay",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_ellipsoidal_clipping.py --verify --workers 6"
+          ],
+          "id": "PIS-THREE-CELL-ELLIPSOIDAL-CLIPPING-AT-29-40",
+          "canonical_source": "plurality-stability/THREE_CELL_ELLIPSOIDAL_MODAL_CLIPPING.md",
+          "title": "The full radial residual ellipsoid bounds every adverse leading amplitude at 29/40",
+          "scope": "At 29/40, for the exact flat-row trial in the receipt, every adverse width profile has amplitude below 101/400. Directions within 1/200 of (2,-1,-1)/sqrt(6) have amplitude below 43/200; those within 1/200 of (1,0,-1)/sqrt(2) have amplitude below 1/4. These are geometric exclusions and do not determine the sign below the caps.",
+          "verification_note": "Exact panel fields and dyadic spectral and resolvent trials. Sixteen exact angle intervals certify all directions with directed margins above 0.000159. Two stronger local caps are also replayed."
+        },
+        {
+          "state": "proved",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "checker": "plurality-stability/check_three_cell_clipped_reference_comparison.py",
+          "artifact_hash": "sha256:8034a3299484aed5b9e3ec284756c7152b87ecc88875ea652d5ac6c582a55eda",
+          "evidence": [
+            "plurality-stability/three_cell_clipped_reference_comparison_verification.json.xz"
+          ],
+          "proof_type": "analytic conditional exact-arc comparison and directed replay",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_clipped_reference_comparison.py --verify"
+          ],
+          "id": "PIS-THREE-CELL-CLIPPED-REFERENCE-ARC-SECTOR-AT-3-4",
+          "canonical_source": "plurality-stability/THREE_CELL_CLIPPED_REFERENCE_COMPARISON.md",
+          "title": "A projected reference gives a strict exact-arc comparison on a modal sector at three quarters",
+          "scope": "At rho=3/4, the independently aligned-arc stability is at least 0.000462 below the simplex throughout the exact modal sector A in [305/2000,311/2000], direction within 3/500 of (1,-1,0)/sqrt(2), and residual norm at most (9/25)A for the retained trial and row measure.",
+          "verification_note": "The exact-width proof uses projection onto the label triangle, a positive polar tail enclosure and an absolute mixed-kernel norm below 1753/250. The retained dyadic and rational data replay internally."
         },
         {
           "state": "proved",
@@ -338221,7 +338399,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SHARP_SCALAR_REMAINDERS.md",
-            "sha256": "9a96087656376a5ea520efee6deb3d35e7b685dba811da734985982785b2dad0",
+            "sha256": "15444b8f6184c2023363385ea31bf109ccdaab99c04764f6d932ad8fa770637d",
             "locator": "A quantitative positive remainder through Rank-one bounds for the quartic penalty, SR1–SR7"
           },
           {
@@ -341050,7 +341228,7 @@
         "id": "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
         "kind": "gap",
         "title": "Direct global three-cell quadratic-versus-regret inequality",
-        "scope": "For every d>=2, every0<rho<1 and every ordinary balanced Gaussian three-cell partition A, prove Qtilde_rho(1_A-1_T)<=2L_rho(A;T). This is global three-cell Gaussian simplex optimality. The independent same-label reserve proof SLV1-SLV8, adopted in DG21, gives0<rho<=61/100; stronger current scalar/feasibility bootstrap intervals are recorded in THREE_CELL_SHARP_VARIANCE_ABSORPTION.md and the registered endpoint results. The full all-positive-correlation target remains open. The original finite-amplitude comparison begins with the interval 0<rho<=221/500: DG17/FA1-FA7 certify a global finite-amplitude radial/angular comparison on[11/25,221/500], extending DG10 and DG4. Equal circular masses are settled at every positive correlation. The separate near-one result proves a qualitative interval adjacent to1, but no certified overlap closing the intermediate range is established. In the polar route the exact remaining comparison is R_rho<=D_rho+C_rho. DG5 excludes the scalar all-rho sufficient estimate at1/2. DG6-DG9 retain closure and exact arc interactions and prove restricted profile comparisons, but their sufficient all-profile criteria fail at explicit certified profiles. The complete all-positive-correlation target remains open. The adopted joint-angular theorem now proves the comparison whenever the squared circular-mass deviation is small on a fixed annulus, uniformly on any compact positive correlation interval, with arbitrary angular shapes and arbitrary inner and outer profiles. DG11 combines it with the direct lower and qualitative near-one intervals: any strict failure in any dimension has a planar global maximizer with a definite annular discrepancy in one fixed intermediate correlation range. Excluding those separated profiles remains open. DG12 adds an exact all-reflection cut condition preserving every circular mass. It proves a monotone sorting step for at most two pair types, and falsifies the universal type-constant step with all three types by an explicit balanced construction; it does not close the global inequality. DG13 shows that any nonsimplex actual maximizer must exhibit all three reflected pair types for some reflection. Combined with annular localization and a proved strong compactness argument, every strict failure has a planar maximizing representative detected by a finite fixed family of reflections with uniformly positive masses of all three types. These necessary witnesses and their positive scalar polarization defect are not yet excluded. DG14 proves that even a single ordinary balanced global partition cannot always be replaced nondecreasingly by consecutive arcs at fixed circular masses, for every fixed positive correlation and even uniformly interior mass profiles. It controls radial self-interactions and all measurable rotations, strengthening the earlier bilinear-pair obstruction. A classification restricted to actual global maximizers is not falsified. The current direct lower interval is qualitatively stronger than the explicit11/25 cutoff: ST1-ST6, adopted in DG15, prove comparison for all0<rho<rho_s+epsilon, where11/25<rho_s<1/2 is the first separated scalar obstruction above the certified range and epsilon>0. Strict angular loss of every nonzero scalar null profile and annular coercivity cross that obstruction directly. That qualitative argument alone supplies no numerical endpoint or overlap with the near-one interval. RMA1-RMA4 now isolate a uniformly finite adverse scalar radial space at every compact positive correlation interval, including above1/2. Polynomial angular moment losses give a stronger global upper bound. Some finite angular order dominates the complete radial quadratic space on each compact interval; ordertwo explicitly dominates the old positive direction in span{f,g} at99/100. This is directional domination, not the all-feasible-amplitude nonlinear inequality. FA1-FA7 now realize the nonlinear amplitude program on[11/25,221/500]: feasibility bounds the adverse one-mode amplitude below27/1000 and an annular angular penalty absorbs its positive scalar contribution plus the trial residual. This proves the all-partition direct cutoff221/500; the remaining all-correlation nonlinear comparison is still open. GAC1-GAC9 now retain the same first moment slices across radii via an exact global rank-one optimization. A sharp three-type half-mass loss is positive even when every independently optimized pair deficit vanishes, and remains positive under sufficiently small integrated mass errors. GAC10-GAC13 give a global finite-angular-order envelope with an explicit all-amplitude error uniform over all profiles on each compact correlation range. These results strengthen the global comparison but do not establish the missing scalar-versus-angular sign. The projected FA18-FA21 extension now certifies the explicit cutoff 8859/20000, with equality rigidity on the added slab. The remaining all-correlation problem is open. The all-amplitude GH comparison now proves the explicit cutoff 29/50 with equality rigidity on the added interval. FA9–FA10 now certify 0<rho<=447/1000 using projected residuals and radius-weighted angular errors. FA11 supplies a uniform planar score margin and an unevaluated right neighborhood. FA12 retains the first angular deficit in the separate scalar comparison through 53/100 and proves a uniform score margin with a positive unevaluated right neighborhood. The adjoining scalar slab through 107/200 is directed-certified, with the FA12 relative margin continuing beyond this explicit endpoint. TME1-TME11 now give the sharp all-mass first/second energy tradeoff, global two-mode matrix-field certificates and an extra nonnegative shared polynomial loss. A complete cube certificate makes the angular losses outweigh the positive scalar contribution at3/5 for every centered unit label direction and all|epsilon|<=1/40 of the explicit bounded radial profile. TME6 proves that exact sharing of first moments alone cannot fix DG39 on its equal-pair99/100 witness. The full finite-space/all-amplitude domination remains open. FA13 extends the relative score margin through the independent sharp scalar cutoff 29/50 and yields a positive unevaluated right neighborhood. The sharp quartic finite-amplitude extension reaches 3/5, with equality rigidity on the new interval. SV1–SV5 use the same-label sharp Taylor slack to improve the exact centered linear scalar norm. Full directed covers give 0<rho<=623/1000 and the retained angular reserve continues the result to an unevaluated right neighborhood. The reserved SV6–SV9 bootstrap gives a complete extension through 0.630, and the score margin continues to a positive unevaluated right neighborhood. The reserved two-stage tilted second-moment test now certifies 0<rho<=641/1000, with an unevaluated strict continuation. BC1–BC9 address the separate restricted near-one junction problem. The excess-purity comparison extends the unrestricted cutoff to 513/800. SV10–SV11 now give a directed reserved extension through 129/200 and the same right-neighborhood conclusion. Adaptive reserved tilted-mean stages with exact complementary compression now cover 0<rho<=81/125 and an unevaluated right neighborhood. The restricted two-block tetrahedral comparison does not settle the unrestricted near-one problem. The full-radius trial comparison certifies the unrestricted interval through 2611/4000. The projected-moment proofs certify 0<rho<=329/500 and an unevaluated strict right neighborhood. The proposed signed-axis and graded central higher covers had an invalid clipping-origin bound and fail corrected replay. The independent signed projected-moment method certifies the unrestricted interval through 2661/4000 and an unevaluated right neighborhood, using a different feasibility inequality from the earlier invalidated graded cover. The adjoining signed projected-moment cover raises the current explicit unrestricted cutoff to 167/250 and retains a strict right neighborhood. The signed shifted-clipping bootstrap certifies the unrestricted interval through 671/1000. The signed central-reserve cover extends the current unrestricted pure-correlation comparison through 84/125 and gives an unevaluated positive right neighborhood. The central shifted-clipping bootstrap certifies the unrestricted interval through 339/500. The conditional central-shift bootstrap extends the explicit cutoff to 69/100. Near-equal circular profiles have incompatible preferred pair rotations in general. A quantitative circulation loss improves the independently optimized pair envelope, and comparison with the full radial gain remains open. The exact all-harmonic annular joint optimum is known for uniformly near-equal prescribed widths. A leading weighted phase projection gives strict quartic pair-envelope loss for every bounded globally balanced rank-two width direction. The finite-amplitude radial comparison remains open. The ordinary simplicial posterior lift strictly contracts the first-moment deficit and gives a conditional first-auxiliary-chaos comparison in a sharp moving metric. An unweighted full-noise monotonicity comparison for this lift would suffice for the three-cell theorem and remains open. The rotation-averaged range, balance and triangle relaxation has an exact circle certificate but is strictly larger than the true simplex value near one. The witness fails both positive semidefiniteness and four-point consistency. Finite label consistency has a convergent hierarchy, while exactness of a fixed stronger relaxation in the remaining range is open. The PSD mixed-radius identity proves the global simplex bound on the constant angular mean face, and vanishing same-radius overlap at 2π/3 is a sufficient condition for this face. Controlling the zeroth angular mode gain under stronger consistency remains open. The Mehler derivative excludes a positive independent-radius representation past π/2. Four-point constraints prune common-slope finite-shell tangents near one. Fixed finite label consistency levels do not characterize global consistency, even with PSD. The signed variable-slope finite-shell tangent class has a strict leading near-one comparison. A compact single facet admits a quantitative local PSD triangle comparison. Across three facets the PSD plus full level-four relaxation strictly beats the simplex near one. A level-five test excludes the unaveraged witness. Whether a higher fixed level gives the needed comparison remains open. Compatible local label laws force an ordinary balanced mixture within the constant-direction ribbon model. Label-indexed pair positivity recovers the signed compact-facet local comparison across all rays. Unanchored label-indexed pair positivity is equivalent to scalar PSD. Its bare relaxed objective strictly exceeds the simplex in the plane at every positive correlation. A bounded thin tubular support gives a strict comparison even at the junction. Compatible four-point or separate five-point laws control the full variable-direction compact noise-scale ribbon model via a positive Mehler triple lift. Every fixed coherent level still has an anchored nonrepresentation example. Finite Brownian posterior histories have a strict supermartingale gap, whereas a geometric accumulating history identifies the endpoint. Exact equality rigidity makes even one nondecreasing posterior lift at an actual maximizer sufficient. For every rho>(sqrt(7)-1)/3 a balanced polygonal partition has strict full-noise loss near the identity lift. The perimeter strictly decreases for fixed nonsimplicial input, giving near-one improvement at each fixed scale. Small-scale score regret contraction and simplex-unique-band comparison are dimension independent. At correlation 3/4, the joint radial comparison is certified for circular masses within 11/40 of 1/3 and in an ordinary radial L2 neighborhood of the constant profile. The first-tilt quartic envelope has an exact feasible obstruction, and the complete joint radial cover remains open. At 3/4, retaining radial degrees two and four and angular parity excludes E<=73/500 or M<=11/50, including for the independently centered-arc envelope. The signed finite-degree right-contact route has a directed local degree-two certificate at 3/4. Through 3/4, every right-contact maximizer in the plane has both radial mixing and impurity above 61/200. Transport stationarity and second variation give further finite Hermite constraints on actual maximizers. No distant signed comparison is yet certified. The mixed two-tilt reserve and directed comparison close the full initial interval through 3503/5000. The inverse-radius full-row certificate and weighted odd tilts cross 1/sqrt(2) on an adjoining direct comparison and extend the initial interval through 442/625. The same proof also gives the isolated anchor 177/250. A full positive aligned-arc violation is now directed at 97/100 and 49/50. The compatible comparison excludes both corresponding actual profile classes. Ordinary-balance modal caps extend the adjoining lower interval through 7087/10000. Exact directional triangle supports and two-positive-mode angular losses are proved, but the general angular reserve through the limiting amplitude bins is open. Every ordinary balanced Gaussian three-cell partition in d>=2 has simplex optimality and unique equality on [70999/100000,71/100]. The directed comparison combines exact triangle support, ordinary-balance amplitude caps and the unspent even phase variance.",
+        "scope": "For every d>=2, every0<rho<1 and every ordinary balanced Gaussian three-cell partition A, prove Qtilde_rho(1_A-1_T)<=2L_rho(A;T). This is global three-cell Gaussian simplex optimality. The independent same-label reserve proof SLV1-SLV8, adopted in DG21, gives0<rho<=61/100; stronger current scalar/feasibility bootstrap intervals are recorded in THREE_CELL_SHARP_VARIANCE_ABSORPTION.md and the registered endpoint results. The full all-positive-correlation target remains open. The original finite-amplitude comparison begins with the interval 0<rho<=221/500: DG17/FA1-FA7 certify a global finite-amplitude radial/angular comparison on[11/25,221/500], extending DG10 and DG4. Equal circular masses are settled at every positive correlation. The separate near-one result proves a qualitative interval adjacent to1, but no certified overlap closing the intermediate range is established. In the polar route the exact remaining comparison is R_rho<=D_rho+C_rho. DG5 excludes the scalar all-rho sufficient estimate at1/2. DG6-DG9 retain closure and exact arc interactions and prove restricted profile comparisons, but their sufficient all-profile criteria fail at explicit certified profiles. The complete all-positive-correlation target remains open. The adopted joint-angular theorem now proves the comparison whenever the squared circular-mass deviation is small on a fixed annulus, uniformly on any compact positive correlation interval, with arbitrary angular shapes and arbitrary inner and outer profiles. DG11 combines it with the direct lower and qualitative near-one intervals: any strict failure in any dimension has a planar global maximizer with a definite annular discrepancy in one fixed intermediate correlation range. Excluding those separated profiles remains open. DG12 adds an exact all-reflection cut condition preserving every circular mass. It proves a monotone sorting step for at most two pair types, and falsifies the universal type-constant step with all three types by an explicit balanced construction; it does not close the global inequality. DG13 shows that any nonsimplex actual maximizer must exhibit all three reflected pair types for some reflection. Combined with annular localization and a proved strong compactness argument, every strict failure has a planar maximizing representative detected by a finite fixed family of reflections with uniformly positive masses of all three types. These necessary witnesses and their positive scalar polarization defect are not yet excluded. DG14 proves that even a single ordinary balanced global partition cannot always be replaced nondecreasingly by consecutive arcs at fixed circular masses, for every fixed positive correlation and even uniformly interior mass profiles. It controls radial self-interactions and all measurable rotations, strengthening the earlier bilinear-pair obstruction. A classification restricted to actual global maximizers is not falsified. The current direct lower interval is qualitatively stronger than the explicit11/25 cutoff: ST1-ST6, adopted in DG15, prove comparison for all0<rho<rho_s+epsilon, where11/25<rho_s<1/2 is the first separated scalar obstruction above the certified range and epsilon>0. Strict angular loss of every nonzero scalar null profile and annular coercivity cross that obstruction directly. That qualitative argument alone supplies no numerical endpoint or overlap with the near-one interval. RMA1-RMA4 now isolate a uniformly finite adverse scalar radial space at every compact positive correlation interval, including above1/2. Polynomial angular moment losses give a stronger global upper bound. Some finite angular order dominates the complete radial quadratic space on each compact interval; ordertwo explicitly dominates the old positive direction in span{f,g} at99/100. This is directional domination, not the all-feasible-amplitude nonlinear inequality. FA1-FA7 now realize the nonlinear amplitude program on[11/25,221/500]: feasibility bounds the adverse one-mode amplitude below27/1000 and an annular angular penalty absorbs its positive scalar contribution plus the trial residual. This proves the all-partition direct cutoff221/500; the remaining all-correlation nonlinear comparison is still open. GAC1-GAC9 now retain the same first moment slices across radii via an exact global rank-one optimization. A sharp three-type half-mass loss is positive even when every independently optimized pair deficit vanishes, and remains positive under sufficiently small integrated mass errors. GAC10-GAC13 give a global finite-angular-order envelope with an explicit all-amplitude error uniform over all profiles on each compact correlation range. These results strengthen the global comparison but do not establish the missing scalar-versus-angular sign. The projected FA18-FA21 extension now certifies the explicit cutoff 8859/20000, with equality rigidity on the added slab. The remaining all-correlation problem is open. The all-amplitude GH comparison now proves the explicit cutoff 29/50 with equality rigidity on the added interval. FA9–FA10 now certify 0<rho<=447/1000 using projected residuals and radius-weighted angular errors. FA11 supplies a uniform planar score margin and an unevaluated right neighborhood. FA12 retains the first angular deficit in the separate scalar comparison through 53/100 and proves a uniform score margin with a positive unevaluated right neighborhood. The adjoining scalar slab through 107/200 is directed-certified, with the FA12 relative margin continuing beyond this explicit endpoint. TME1-TME11 now give the sharp all-mass first/second energy tradeoff, global two-mode matrix-field certificates and an extra nonnegative shared polynomial loss. A complete cube certificate makes the angular losses outweigh the positive scalar contribution at3/5 for every centered unit label direction and all|epsilon|<=1/40 of the explicit bounded radial profile. TME6 proves that exact sharing of first moments alone cannot fix DG39 on its equal-pair99/100 witness. The full finite-space/all-amplitude domination remains open. FA13 extends the relative score margin through the independent sharp scalar cutoff 29/50 and yields a positive unevaluated right neighborhood. The sharp quartic finite-amplitude extension reaches 3/5, with equality rigidity on the new interval. SV1–SV5 use the same-label sharp Taylor slack to improve the exact centered linear scalar norm. Full directed covers give 0<rho<=623/1000 and the retained angular reserve continues the result to an unevaluated right neighborhood. The reserved SV6–SV9 bootstrap gives a complete extension through 0.630, and the score margin continues to a positive unevaluated right neighborhood. The reserved two-stage tilted second-moment test now certifies 0<rho<=641/1000, with an unevaluated strict continuation. BC1–BC9 address the separate restricted near-one junction problem. The excess-purity comparison extends the unrestricted cutoff to 513/800. SV10–SV11 now give a directed reserved extension through 129/200 and the same right-neighborhood conclusion. Adaptive reserved tilted-mean stages with exact complementary compression now cover 0<rho<=81/125 and an unevaluated right neighborhood. The restricted two-block tetrahedral comparison does not settle the unrestricted near-one problem. The full-radius trial comparison certifies the unrestricted interval through 2611/4000. The projected-moment proofs certify 0<rho<=329/500 and an unevaluated strict right neighborhood. The proposed signed-axis and graded central higher covers had an invalid clipping-origin bound and fail corrected replay. The independent signed projected-moment method certifies the unrestricted interval through 2661/4000 and an unevaluated right neighborhood, using a different feasibility inequality from the earlier invalidated graded cover. The adjoining signed projected-moment cover raises the current explicit unrestricted cutoff to 167/250 and retains a strict right neighborhood. The signed shifted-clipping bootstrap certifies the unrestricted interval through 671/1000. The signed central-reserve cover extends the current unrestricted pure-correlation comparison through 84/125 and gives an unevaluated positive right neighborhood. The central shifted-clipping bootstrap certifies the unrestricted interval through 339/500. The conditional central-shift bootstrap extends the explicit cutoff to 69/100. Near-equal circular profiles have incompatible preferred pair rotations in general. A quantitative circulation loss improves the independently optimized pair envelope, and comparison with the full radial gain remains open. The exact all-harmonic annular joint optimum is known for uniformly near-equal prescribed widths. A leading weighted phase projection gives strict quartic pair-envelope loss for every bounded globally balanced rank-two width direction. The finite-amplitude radial comparison remains open. The ordinary simplicial posterior lift strictly contracts the first-moment deficit and gives a conditional first-auxiliary-chaos comparison in a sharp moving metric. An unweighted full-noise monotonicity comparison for this lift would suffice for the three-cell theorem and remains open. The rotation-averaged range, balance and triangle relaxation has an exact circle certificate but is strictly larger than the true simplex value near one. The witness fails both positive semidefiniteness and four-point consistency. Finite label consistency has a convergent hierarchy, while exactness of a fixed stronger relaxation in the remaining range is open. The PSD mixed-radius identity proves the global simplex bound on the constant angular mean face, and vanishing same-radius overlap at 2π/3 is a sufficient condition for this face. Controlling the zeroth angular mode gain under stronger consistency remains open. The Mehler derivative excludes a positive independent-radius representation past π/2. Four-point constraints prune common-slope finite-shell tangents near one. Fixed finite label consistency levels do not characterize global consistency, even with PSD. The signed variable-slope finite-shell tangent class has a strict leading near-one comparison. A compact single facet admits a quantitative local PSD triangle comparison. Across three facets the PSD plus full level-four relaxation strictly beats the simplex near one. A level-five test excludes the unaveraged witness. Whether a higher fixed level gives the needed comparison remains open. Compatible local label laws force an ordinary balanced mixture within the constant-direction ribbon model. Label-indexed pair positivity recovers the signed compact-facet local comparison across all rays. Unanchored label-indexed pair positivity is equivalent to scalar PSD. Its bare relaxed objective strictly exceeds the simplex in the plane at every positive correlation. A bounded thin tubular support gives a strict comparison even at the junction. Compatible four-point or separate five-point laws control the full variable-direction compact noise-scale ribbon model via a positive Mehler triple lift. Every fixed coherent level still has an anchored nonrepresentation example. Finite Brownian posterior histories have a strict supermartingale gap, whereas a geometric accumulating history identifies the endpoint. Exact equality rigidity makes even one nondecreasing posterior lift at an actual maximizer sufficient. For every rho>(sqrt(7)-1)/3 a balanced polygonal partition has strict full-noise loss near the identity lift. The perimeter strictly decreases for fixed nonsimplicial input, giving near-one improvement at each fixed scale. Small-scale score regret contraction and simplex-unique-band comparison are dimension independent. At correlation 3/4, the joint radial comparison is certified for circular masses within 11/40 of 1/3 and in an ordinary radial L2 neighborhood of the constant profile. The first-tilt quartic envelope has an exact feasible obstruction, and the complete joint radial cover remains open. At 3/4, retaining radial degrees two and four and angular parity excludes E<=73/500 or M<=11/50, including for the independently centered-arc envelope. The signed finite-degree right-contact route has a directed local degree-two certificate at 3/4. Through 3/4, every right-contact maximizer in the plane has both radial mixing and impurity above 61/200. Transport stationarity and second variation give further finite Hermite constraints on actual maximizers. No distant signed comparison is yet certified. The mixed two-tilt reserve and directed comparison close the full initial interval through 3503/5000. The inverse-radius full-row certificate and weighted odd tilts cross 1/sqrt(2) on an adjoining direct comparison and extend the initial interval through 442/625. The same proof also gives the isolated anchor 177/250. A full positive aligned-arc violation is now directed at 97/100 and 49/50. The compatible comparison excludes both corresponding actual profile classes. Ordinary-balance modal caps extend the adjoining lower interval through 7087/10000. Exact directional triangle supports and two-positive-mode angular losses are proved, but the general angular reserve through the limiting amplitude bins is open. Every ordinary balanced Gaussian three-cell partition in d>=2 has simplex optimality and unique equality on [70999/100000,71/100]. The directed comparison combines exact triangle support, ordinary-balance amplitude caps and the unspent even phase variance. The adjoining direct interval now reaches 18/25. Adjacent even Taylor terms rigorously compensate the seventh and ninth odd losses in the earlier weighted bootstrap. The flat exterior sharp row isolates one adverse mode in three higher-rate tests.",
         "status": "open",
         "topic": "moments",
         "origin": "internal",
@@ -341223,12 +341401,12 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SHARP_SCALAR_REMAINDERS.md",
-            "sha256": "9a96087656376a5ea520efee6deb3d35e7b685dba811da734985982785b2dad0",
+            "sha256": "15444b8f6184c2023363385ea31bf109ccdaab99c04764f6d932ad8fa770637d",
             "locator": "A quantitative positive remainder through Rank-one bounds for the quartic penalty, SR1–SR7"
           },
           {
             "path": "plurality-stability/THREE_CELL_SHARP_SCALAR_REMAINDERS.md",
-            "sha256": "9a96087656376a5ea520efee6deb3d35e7b685dba811da734985982785b2dad0",
+            "sha256": "15444b8f6184c2023363385ea31bf109ccdaab99c04764f6d932ad8fa770637d",
             "locator": "A one-mode amplitude criterion using the quartic bound, SR8–SR20"
           },
           {
@@ -341668,17 +341846,17 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_HIGHER_ORDER_CONDITIONAL_SHIFT.md",
-            "sha256": "82d248e532fa4e4cdbc1ed6c822ed102d1acfe667d9194668dd2031029bc185d",
+            "sha256": "bbfe0eb667dd34f37c1a765f3ea5ec1fbe521e13dfdb5bbbdd7fd734eb72559e",
             "locator": "Mixing two radial tilts; Limits of the two-tilt bound"
           },
           {
             "path": "plurality-stability/THREE_CELL_HIGHER_ORDER_CONDITIONAL_SHIFT.md",
-            "sha256": "82d248e532fa4e4cdbc1ed6c822ed102d1acfe667d9194668dd2031029bc185d",
+            "sha256": "bbfe0eb667dd34f37c1a765f3ea5ec1fbe521e13dfdb5bbbdd7fd734eb72559e",
             "locator": "Weighted odd-tilt extension through 1763/2500; Directed extension with the capped moments"
           },
           {
             "path": "plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md",
-            "sha256": "f74d8a19475060e499a3c666aef798daf1708ab879f73e34baacfa525b29d1b0",
+            "sha256": "da51de73723b0ecc7ca0b1f73a1e6d8237c722f576604a489dea9843ce130cb8",
             "locator": "An inverse-radius row; Centering in the full row norm; First-tilt gain without the normalized-mean bound; Higher-tilt bounds with balance and the modal trial"
           },
           {
@@ -341688,17 +341866,17 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md",
-            "sha256": "f74d8a19475060e499a3c666aef798daf1708ab879f73e34baacfa525b29d1b0",
+            "sha256": "da51de73723b0ecc7ca0b1f73a1e6d8237c722f576604a489dea9843ce130cb8",
             "locator": "Direction-dependent support on the triangle"
           },
           {
             "path": "plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md",
-            "sha256": "f74d8a19475060e499a3c666aef798daf1708ab879f73e34baacfa525b29d1b0",
+            "sha256": "da51de73723b0ecc7ca0b1f73a1e6d8237c722f576604a489dea9843ce130cb8",
             "locator": "A degree-two phase gain for small modal amplitudes"
           },
           {
             "path": "plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md",
-            "sha256": "f74d8a19475060e499a3c666aef798daf1708ab879f73e34baacfa525b29d1b0",
+            "sha256": "da51de73723b0ecc7ca0b1f73a1e6d8237c722f576604a489dea9843ce130cb8",
             "locator": "Two-mode projection at three quarters"
           },
           {
@@ -341708,13 +341886,48 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md",
-            "sha256": "f74d8a19475060e499a3c666aef798daf1708ab879f73e34baacfa525b29d1b0",
+            "sha256": "da51de73723b0ecc7ca0b1f73a1e6d8237c722f576604a489dea9843ce130cb8",
             "locator": "The optimized angular reserve in modal coordinates"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SHARP_SCALAR_REMAINDERS.md",
+            "sha256": "15444b8f6184c2023363385ea31bf109ccdaab99c04764f6d932ad8fa770637d",
+            "locator": "Simultaneous tilted quartic reserves, SR21–SR22"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SHARP_SCALAR_REMAINDERS.md",
+            "sha256": "15444b8f6184c2023363385ea31bf109ccdaab99c04764f6d932ad8fa770637d",
+            "locator": "Exact phase gains from a quartic bound, SR23"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_FLAT_ROW_SPECTRAL.md",
+            "sha256": "ac9ca00583f17827ffe4d3fe95a467b3a7e19df9de512cdd0c0c7c6b16311af2",
+            "locator": "Exact folded row through A single adverse direction at larger correlations, FS1–FS3"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_JOINT_SHIFTED_PHASE_TILTS.md",
+            "sha256": "c405bfdd3dca5c794bdf2479639034654112f25704f6a2d9056140b2d70d3cd8",
+            "locator": "Directed comparison at 143/200"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_JOINT_SHIFTED_PHASE_TILTS.md",
+            "sha256": "c405bfdd3dca5c794bdf2479639034654112f25704f6a2d9056140b2d70d3cd8",
+            "locator": "A further first-tilt reserve; Directed correlation cover"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_ELLIPSOIDAL_MODAL_CLIPPING.md",
+            "sha256": "9f64d1f776c40979bf987dd7178a735da9a8303d893552e1950984a142efca9d",
+            "locator": "The residual quadratic form through Directed amplitude exclusions at 29/40, EC1–EC2"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CLIPPED_REFERENCE_COMPARISON.md",
+            "sha256": "aff330bf9487ae105a9e5596301e49dd8caa7209e3a1af8b0d690d2765996fc3",
+            "locator": "Exact residual contraction in the moment slice through Directed sector at three quarters"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Optimize common-profile clipping and the two-mode loss across mass domains, and certify an adjoining interval beyond the current lower bound."
+        "next_action": "Use the exact phase and clipped-profile comparisons to certify intermediate-rate modal amplitudes beyond the adjoining cover, and retain actual angular compatibility toward the near-one interval."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -341798,7 +342011,7 @@
         "id": "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
         "kind": "goal",
         "title": "Balanced three-cell Standard Simplex Conjecture at every positive correlation",
-        "scope": "Prove global Gaussian simplex optimality and equality rigidity for balanced measurable three-cell partitions in every d>=2 at every 0<rho<1, then obtain the balanced low-influence three-candidate plurality corollary. The explicit lower interval reaches 442/625, and NT1 gives a numerical interval adjacent to one with width 10^(-750000)/2. Closing the remaining intermediate range requires excluding a nonsimplex maximizer tied at a transition correlation. The unrestricted optimal value equals the supremum over balanced conical partitions across finite dimensions. Every adjacent conical plateau has the simplex value. Plateaus in arbitrarily large dimensions would force the unrestricted simplex value. This remains open at general correlations. Axial conical optimizers are excluded and the radial spectator class has an exact asymptotic value loss. Neither result gives a plateau for unrestricted conical values. Near-maximizers are compact modulo embeddings in arbitrary ambient dimensions. Unrestricted conical optima have the same first-order loss as radial spectator optima. Any sequence approaching a nonsimplex planar maximizer pays its strictly positive radial dilation coefficient at order 1/n, without assumptions on angular slice masses. This yields the asymptotic rate for a suboptimal simplex. The dimension-independent global comparison remains open. Measurable local growth is uniform over all ambient dimensions on compact interior bands. Combined with first-order conical comparison it gives the exact scaled delay of a possible conical transition behind a planar one. A planar nonsimplex tie is still possible under these restrictions. The ordinary centroid condition together with every sharp two-time posterior perimeter inequality still permits an incompatible adaptive rule beating simplex agreement. A valid argument must retain the common endpoint restriction or use actual score geometry. The triangle-only agreement relaxation is false as a global proof route. The fractional obstruction is outside the class of ordinary partitions. Even imposing PSD and every four-point three-label convex-hull test leaves a strict relaxed objective gap above the simplex near one. The three-ribbon witness is fractional and fails finite label consistency at level five before rotation averaging. Bare unanchored label-pair positivity strictly overestimates the simplex at every positive correlation. This is a relaxation obstruction even in the plane, not a new ordinary correlation interval. The posterior lift can tie an actual maximizer at one nontrivial scale only when the input is a simplex. Establishing such a step at general correlations requires new global control on actual maximizers. Nontrivial balanced complementary patches of actual co-maximizers in distinct planes are strictly suboptimal. At a right contact, generic appropriately labeled simplex orientations give the same strictness for cuts in the common plane. These restrictions concern recombination and leave the existence of nonsimplex ties open. Stationary winner tails cannot have persistent fixed-period oscillations; their score derivatives are logarithmically integrable in fixed strips. A distant pocket requires exterior interaction near its contracted center. If no centered circle contains all three strict winners, a noncollinear triple forces an exact circular wall and a radial moat, and collinear cusps match the circle to low order. Reflected affine wedges are strictly optimized at the simplex, and a reflected maximizing graph with an affine asymptote of slope at most one is simplicial. Global maximizers have no bounded whole labels by translation degree. Connected strict winners therefore give one proper tripod. The unrestricted regularity and rigidity of its ends and the possibility of disconnected winners remain open. The full discrete outward limit of every balanced three-cell maximizing partition is now ordinary and its scaled essential-interface distances converge to a closed null set. In the connected proper-tripod branch local C1 sheet convergence to a regular limit rules out coalescing layers. Arbitrary limiting-interface regularity, possible winding or curvature, and disconnected maximizing partitions remain unresolved. The constrained adaptive calibration holds near the simplex orbit. A fixed maximizing shape has an exact quadratic adaptive correlation response and, if nonsimplex, has isolated normal saturation and a balanced radial shape probe. These constraints leave strict adaptive comparison between different tied shapes unresolved. At correlation 3/4, the joint radial comparison is certified for circular masses within 11/40 of 1/3 and in an ordinary radial L2 neighborhood of the constant profile. The first-tilt quartic envelope has an exact feasible obstruction, and the complete joint radial cover remains open. At 3/4, retaining radial degrees two and four and angular parity excludes E<=73/500 or M<=11/50, including for the independently centered-arc envelope. The signed finite-degree right-contact route has a directed local degree-two certificate at 3/4. Through 3/4, every right-contact maximizer in the plane has both radial mixing and impurity above 61/200. Transport stationarity and second variation give further finite Hermite constraints on actual maximizers. No distant signed comparison is yet certified. Rescaled Gaussian windows give a strict shape gain and an exact correlation and price budget, while scalar simultaneous balance near unit variance fails for nonsimplex maximizers. A rightmost nonsimplex equality contact gives conditional strict upper anchors. Coarse near-one localization has an effective finite test, while the noise-scale chart needs additional rigidity. Shared-spectrum cone inequalities exclude specified boxes uniformly on [37/50,19/25] and [79/100,91/100]. Complete interval covers remain open. Microscopic and mesoscopic model tests now give a terminating multiscale route to a computable near-one threshold. Complete middle-band coverage remains open. A directed subdivision now covers the original moment root throughout [749/1000,751/1000] with 19227 unresolved leaves. Quantitative recoloring and explicit near-one comparison constants are available under the stated local and chart hypotheses. Neighboring-fiber propagation gives polynomial pinned tripod coercivity. A complete explicit relative comparison budget is available conditional on quantitative chart and confinement inputs. A signed conic overlay removes three original-root leaves on [749999/10^6,750001/10^6]. A volume-neutral microscopic model comparison gives a linear fit bound conditional on compatible local masses and annular fit. Wider inner tubes give an explicit positive relative chart comparison at cutoff radius nine under stated geometric assumptions. Distributed microscopic volume repair keeps the central pose and has quadratic length cost. Pose-relative local coercivity removes the exterior radius from the central Euclidean fit constant. Directed actual-head tests and prior overlays leave 2248 representative boxes on [.749,.751]. Averaged annular gluing, broad binary score-level repairs and a local variance estimate on actual binary graphs  sharpen the conditional localization route. A complete principal-parent proof leaves 2247 representatives on [.749,.751]. Corrected rotational flux and local affine slope estimates give conditional near-one annular synchronization.  Directed shared-head batches and a broad higher-rate original-root replay reduce three nonempty band frontiers. Weighted binary sliding supplies actual microscopic graph collars in two-label windows and weighted slope energy calibrates the long-arm force magnitude.  Compact directed head certificates and wider shared-head cones reduce three nonempty band frontiers. Explicit mesoscopic area-fit radii are available before the collar and confinement steps. Directed centroid-coupled LP and spatial conic overlays reduce the intermediate band frontiers without closing a band. There is now an explicit coarse Gaussian localization rate for actual maximizers and an unconditional numerical exterior bound. Complete middle-band exclusion remains open. NT1 now gives a numerical near-one endpoint with exact equality classification in all dimensions d>=2. This leaves a compact middle interval above 7087/10000 for the two-ended architecture. A Schur-complement inequality strengthens necessary matrix constraints on actual contacts, and a full-root lower-gap cover leaves 1343 open representatives. The three perimeter lengths and the rotational mode supply further necessary matrix constraints at an actual right contact. The whole-band Schur witnesses leave 1278 representatives on [1731/2500,749/1000], and the exact joint overlays leave 1071 on the prefix through 73/100. The first gap through 7/10 now closes by the direct two-tilt comparison, which reaches 3503/5000. The whole near-one argument retains its separate scope. The inverse-radius full-row certificate and weighted odd tilts cross 1/sqrt(2) on an adjoining direct comparison and extend the initial interval through 442/625. The same proof also gives the isolated anchor 177/250. The compatible polar hierarchy has a uniform error, and its first two harmonics exclude two explicit profiles that beat the simplex in the aligned relaxation. The exact binary core bound reduces chart losses conditionally. Ordinary-balance modal caps extend the adjoining lower interval through 7087/10000. Optimized angular extraction gives stronger scoped high-correlation profile exclusions. Pressure-based anchoring strengthens the conditional fitted-chart comparison.",
+        "scope": "Prove global Gaussian simplex optimality and equality rigidity for balanced measurable three-cell partitions in every d>=2 at every 0<rho<1, then obtain the balanced low-influence three-candidate plurality corollary. The explicit lower interval reaches 442/625, and NT1 gives a numerical interval adjacent to one with width 10^(-750000)/2. Closing the remaining intermediate range requires excluding a nonsimplex maximizer tied at a transition correlation. The unrestricted optimal value equals the supremum over balanced conical partitions across finite dimensions. Every adjacent conical plateau has the simplex value. Plateaus in arbitrarily large dimensions would force the unrestricted simplex value. This remains open at general correlations. Axial conical optimizers are excluded and the radial spectator class has an exact asymptotic value loss. Neither result gives a plateau for unrestricted conical values. Near-maximizers are compact modulo embeddings in arbitrary ambient dimensions. Unrestricted conical optima have the same first-order loss as radial spectator optima. Any sequence approaching a nonsimplex planar maximizer pays its strictly positive radial dilation coefficient at order 1/n, without assumptions on angular slice masses. This yields the asymptotic rate for a suboptimal simplex. The dimension-independent global comparison remains open. Measurable local growth is uniform over all ambient dimensions on compact interior bands. Combined with first-order conical comparison it gives the exact scaled delay of a possible conical transition behind a planar one. A planar nonsimplex tie is still possible under these restrictions. The ordinary centroid condition together with every sharp two-time posterior perimeter inequality still permits an incompatible adaptive rule beating simplex agreement. A valid argument must retain the common endpoint restriction or use actual score geometry. The triangle-only agreement relaxation is false as a global proof route. The fractional obstruction is outside the class of ordinary partitions. Even imposing PSD and every four-point three-label convex-hull test leaves a strict relaxed objective gap above the simplex near one. The three-ribbon witness is fractional and fails finite label consistency at level five before rotation averaging. Bare unanchored label-pair positivity strictly overestimates the simplex at every positive correlation. This is a relaxation obstruction even in the plane, not a new ordinary correlation interval. The posterior lift can tie an actual maximizer at one nontrivial scale only when the input is a simplex. Establishing such a step at general correlations requires new global control on actual maximizers. Nontrivial balanced complementary patches of actual co-maximizers in distinct planes are strictly suboptimal. At a right contact, generic appropriately labeled simplex orientations give the same strictness for cuts in the common plane. These restrictions concern recombination and leave the existence of nonsimplex ties open. Stationary winner tails cannot have persistent fixed-period oscillations; their score derivatives are logarithmically integrable in fixed strips. A distant pocket requires exterior interaction near its contracted center. If no centered circle contains all three strict winners, a noncollinear triple forces an exact circular wall and a radial moat, and collinear cusps match the circle to low order. Reflected affine wedges are strictly optimized at the simplex, and a reflected maximizing graph with an affine asymptote of slope at most one is simplicial. Global maximizers have no bounded whole labels by translation degree. Connected strict winners therefore give one proper tripod. The unrestricted regularity and rigidity of its ends and the possibility of disconnected winners remain open. The full discrete outward limit of every balanced three-cell maximizing partition is now ordinary and its scaled essential-interface distances converge to a closed null set. In the connected proper-tripod branch local C1 sheet convergence to a regular limit rules out coalescing layers. Arbitrary limiting-interface regularity, possible winding or curvature, and disconnected maximizing partitions remain unresolved. The constrained adaptive calibration holds near the simplex orbit. A fixed maximizing shape has an exact quadratic adaptive correlation response and, if nonsimplex, has isolated normal saturation and a balanced radial shape probe. These constraints leave strict adaptive comparison between different tied shapes unresolved. At correlation 3/4, the joint radial comparison is certified for circular masses within 11/40 of 1/3 and in an ordinary radial L2 neighborhood of the constant profile. The first-tilt quartic envelope has an exact feasible obstruction, and the complete joint radial cover remains open. At 3/4, retaining radial degrees two and four and angular parity excludes E<=73/500 or M<=11/50, including for the independently centered-arc envelope. The signed finite-degree right-contact route has a directed local degree-two certificate at 3/4. Through 3/4, every right-contact maximizer in the plane has both radial mixing and impurity above 61/200. Transport stationarity and second variation give further finite Hermite constraints on actual maximizers. No distant signed comparison is yet certified. Rescaled Gaussian windows give a strict shape gain and an exact correlation and price budget, while scalar simultaneous balance near unit variance fails for nonsimplex maximizers. A rightmost nonsimplex equality contact gives conditional strict upper anchors. Coarse near-one localization has an effective finite test, while the noise-scale chart needs additional rigidity. Shared-spectrum cone inequalities exclude specified boxes uniformly on [37/50,19/25] and [79/100,91/100]. Complete interval covers remain open. Microscopic and mesoscopic model tests now give a terminating multiscale route to a computable near-one threshold. Complete middle-band coverage remains open. A directed subdivision now covers the original moment root throughout [749/1000,751/1000] with 19227 unresolved leaves. Quantitative recoloring and explicit near-one comparison constants are available under the stated local and chart hypotheses. Neighboring-fiber propagation gives polynomial pinned tripod coercivity. A complete explicit relative comparison budget is available conditional on quantitative chart and confinement inputs. A signed conic overlay removes three original-root leaves on [749999/10^6,750001/10^6]. A volume-neutral microscopic model comparison gives a linear fit bound conditional on compatible local masses and annular fit. Wider inner tubes give an explicit positive relative chart comparison at cutoff radius nine under stated geometric assumptions. Distributed microscopic volume repair keeps the central pose and has quadratic length cost. Pose-relative local coercivity removes the exterior radius from the central Euclidean fit constant. Directed actual-head tests and prior overlays leave 2248 representative boxes on [.749,.751]. Averaged annular gluing, broad binary score-level repairs and a local variance estimate on actual binary graphs  sharpen the conditional localization route. A complete principal-parent proof leaves 2247 representatives on [.749,.751]. Corrected rotational flux and local affine slope estimates give conditional near-one annular synchronization.  Directed shared-head batches and a broad higher-rate original-root replay reduce three nonempty band frontiers. Weighted binary sliding supplies actual microscopic graph collars in two-label windows and weighted slope energy calibrates the long-arm force magnitude.  Compact directed head certificates and wider shared-head cones reduce three nonempty band frontiers. Explicit mesoscopic area-fit radii are available before the collar and confinement steps. Directed centroid-coupled LP and spatial conic overlays reduce the intermediate band frontiers without closing a band. There is now an explicit coarse Gaussian localization rate for actual maximizers and an unconditional numerical exterior bound. Complete middle-band exclusion remains open. NT1 now gives a numerical near-one endpoint with exact equality classification in all dimensions d>=2. This leaves a compact middle interval above 18/25 for the two-ended architecture. A Schur-complement inequality strengthens necessary matrix constraints on actual contacts, and a full-root lower-gap cover leaves 1343 open representatives. The three perimeter lengths and the rotational mode supply further necessary matrix constraints at an actual right contact. The whole-band Schur witnesses leave 1278 representatives on [1731/2500,749/1000], and the exact joint overlays leave 1071 on the prefix through 73/100. The first gap through 7/10 now closes by the direct two-tilt comparison, which reaches 3503/5000. The whole near-one argument retains its separate scope. The inverse-radius full-row certificate and weighted odd tilts cross 1/sqrt(2) on an adjoining direct comparison and extend the initial interval through 442/625. The same proof also gives the isolated anchor 177/250. The compatible polar hierarchy has a uniform error, and its first two harmonics exclude two explicit profiles that beat the simplex in the aligned relaxation. The exact binary core bound reduces chart losses conditionally. Ordinary-balance modal caps extend the adjoining lower interval through 7087/10000. Optimized angular extraction gives stronger scoped high-correlation profile exclusions. Pressure-based anchoring strengthens the conditional fitted-chart comparison. The adjoining direct interval now reaches 18/25. Adjacent even Taylor terms rigorously compensate the seventh and ninth odd losses in the earlier weighted bootstrap. The flat exterior sharp row isolates one adverse mode in three higher-rate tests.",
         "status": "open",
         "topic": "moments",
         "origin": "internal",
@@ -342023,12 +342236,12 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SHARP_SCALAR_REMAINDERS.md",
-            "sha256": "9a96087656376a5ea520efee6deb3d35e7b685dba811da734985982785b2dad0",
+            "sha256": "15444b8f6184c2023363385ea31bf109ccdaab99c04764f6d932ad8fa770637d",
             "locator": "A quantitative positive remainder through Rank-one bounds for the quartic penalty, SR1–SR7"
           },
           {
             "path": "plurality-stability/THREE_CELL_SHARP_SCALAR_REMAINDERS.md",
-            "sha256": "9a96087656376a5ea520efee6deb3d35e7b685dba811da734985982785b2dad0",
+            "sha256": "15444b8f6184c2023363385ea31bf109ccdaab99c04764f6d932ad8fa770637d",
             "locator": "A one-mode amplitude criterion using the quartic bound, SR8–SR20"
           },
           {
@@ -344023,7 +344236,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_HIGHER_ORDER_CONDITIONAL_SHIFT.md",
-            "sha256": "82d248e532fa4e4cdbc1ed6c822ed102d1acfe667d9194668dd2031029bc185d",
+            "sha256": "bbfe0eb667dd34f37c1a765f3ea5ec1fbe521e13dfdb5bbbdd7fd734eb72559e",
             "locator": "Six additional slabs"
           },
           {
@@ -344033,17 +344246,17 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_HIGHER_ORDER_CONDITIONAL_SHIFT.md",
-            "sha256": "82d248e532fa4e4cdbc1ed6c822ed102d1acfe667d9194668dd2031029bc185d",
+            "sha256": "bbfe0eb667dd34f37c1a765f3ea5ec1fbe521e13dfdb5bbbdd7fd734eb72559e",
             "locator": "Six additional slabs"
           },
           {
             "path": "plurality-stability/THREE_CELL_HIGHER_ORDER_CONDITIONAL_SHIFT.md",
-            "sha256": "82d248e532fa4e4cdbc1ed6c822ed102d1acfe667d9194668dd2031029bc185d",
+            "sha256": "bbfe0eb667dd34f37c1a765f3ea5ec1fbe521e13dfdb5bbbdd7fd734eb72559e",
             "locator": "Mixing two radial tilts; Mixed endpoints in scaled radial coordinates"
           },
           {
             "path": "plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md",
-            "sha256": "f74d8a19475060e499a3c666aef798daf1708ab879f73e34baacfa525b29d1b0",
+            "sha256": "da51de73723b0ecc7ca0b1f73a1e6d8237c722f576604a489dea9843ce130cb8",
             "locator": "Directed comparison through"
           },
           {
@@ -344058,7 +344271,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md",
-            "sha256": "f74d8a19475060e499a3c666aef798daf1708ab879f73e34baacfa525b29d1b0",
+            "sha256": "da51de73723b0ecc7ca0b1f73a1e6d8237c722f576604a489dea9843ce130cb8",
             "locator": "An ordinary-balance bound on the leading mode; Directed cover through 7087/10000"
           },
           {
@@ -344070,9 +344283,14 @@
             "path": "plurality-stability/THREE_CELL_NEAR_ONE_WIDE_CHART.md",
             "sha256": "dcc3bb57f3c0862dadbb8c3b12147d79ead5eae3153c7b48deb83badc615210c",
             "locator": "Pressure-based anchoring of the junction"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_JOINT_SHIFTED_PHASE_TILTS.md",
+            "sha256": "c405bfdd3dca5c794bdf2479639034654112f25704f6a2d9056140b2d70d3cd8",
+            "locator": "Directed correlation cover"
           }
         ],
-        "next_action": "Use compatible angular losses in a full profile comparison beyond the direct range, and quantify fitted-chart entry at usable noise lengths."
+        "next_action": "Use the exact phase and clipped-profile comparisons to certify intermediate-rate modal amplitudes beyond the adjoining cover, and retain actual angular compatibility toward the near-one interval."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -551947,7 +552165,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SHARP_SCALAR_REMAINDERS.md",
-          "sha256": "9a96087656376a5ea520efee6deb3d35e7b685dba811da734985982785b2dad0",
+          "sha256": "15444b8f6184c2023363385ea31bf109ccdaab99c04764f6d932ad8fa770637d",
           "locator": "A quantitative positive remainder through Rank-one bounds for the quartic penalty, SR1–SR7"
         }
       },
@@ -551962,7 +552180,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SHARP_SCALAR_REMAINDERS.md",
-          "sha256": "9a96087656376a5ea520efee6deb3d35e7b685dba811da734985982785b2dad0",
+          "sha256": "15444b8f6184c2023363385ea31bf109ccdaab99c04764f6d932ad8fa770637d",
           "locator": "A one-mode amplitude criterion using the quartic bound, SR8–SR20"
         }
       },
@@ -564831,7 +565049,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_HIGHER_ORDER_CONDITIONAL_SHIFT.md",
-          "sha256": "82d248e532fa4e4cdbc1ed6c822ed102d1acfe667d9194668dd2031029bc185d",
+          "sha256": "bbfe0eb667dd34f37c1a765f3ea5ec1fbe521e13dfdb5bbbdd7fd734eb72559e",
           "locator": "The directed higher-order CC9–CC10 extension and transfer by dimension reduction"
         }
       },
@@ -567154,7 +567372,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_HIGHER_ORDER_CONDITIONAL_SHIFT.md",
-          "sha256": "82d248e532fa4e4cdbc1ed6c822ed102d1acfe667d9194668dd2031029bc185d",
+          "sha256": "bbfe0eb667dd34f37c1a765f3ea5ec1fbe521e13dfdb5bbbdd7fd734eb72559e",
           "locator": "Six additional slabs"
         }
       },
@@ -567229,7 +567447,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_HIGHER_ORDER_CONDITIONAL_SHIFT.md",
-          "sha256": "82d248e532fa4e4cdbc1ed6c822ed102d1acfe667d9194668dd2031029bc185d",
+          "sha256": "bbfe0eb667dd34f37c1a765f3ea5ec1fbe521e13dfdb5bbbdd7fd734eb72559e",
           "locator": "Mixing two radial tilts; Mixed endpoints in scaled radial coordinates"
         }
       },
@@ -567388,14 +567606,15 @@
       {
         "id": "PROOF-PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1763-2500",
         "premises": [
-          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-3503-5000"
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-3503-5000",
+          "PIS-THREE-CELL-COMPENSATED-ODD-TAYLOR-RESERVES"
         ],
         "conclusion": "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1763-2500",
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_HIGHER_ORDER_CONDITIONAL_SHIFT.md",
-          "sha256": "82d248e532fa4e4cdbc1ed6c822ed102d1acfe667d9194668dd2031029bc185d",
+          "sha256": "bbfe0eb667dd34f37c1a765f3ea5ec1fbe521e13dfdb5bbbdd7fd734eb72559e",
           "locator": "Weighted odd-tilt extension through 1763/2500; Directed extension with the capped moments"
         }
       },
@@ -567409,7 +567628,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md",
-          "sha256": "f74d8a19475060e499a3c666aef798daf1708ab879f73e34baacfa525b29d1b0",
+          "sha256": "da51de73723b0ecc7ca0b1f73a1e6d8237c722f576604a489dea9843ce130cb8",
           "locator": "An inverse-radius row; Centering in the full row norm; First-tilt gain without the normalized-mean bound; Higher-tilt bounds with balance and the modal trial"
         }
       },
@@ -567417,14 +567636,15 @@
         "id": "PROOF-PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-442-625",
         "premises": [
           "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1763-2500",
-          "PIS-THREE-CELL-FULL-RADIAL-ROW-BALANCE"
+          "PIS-THREE-CELL-FULL-RADIAL-ROW-BALANCE",
+          "PIS-THREE-CELL-COMPENSATED-ODD-TAYLOR-RESERVES"
         ],
         "conclusion": "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-442-625",
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md",
-          "sha256": "f74d8a19475060e499a3c666aef798daf1708ab879f73e34baacfa525b29d1b0",
+          "sha256": "da51de73723b0ecc7ca0b1f73a1e6d8237c722f576604a489dea9843ce130cb8",
           "locator": "Directed comparison through"
         }
       },
@@ -567542,7 +567762,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md",
-          "sha256": "f74d8a19475060e499a3c666aef798daf1708ab879f73e34baacfa525b29d1b0",
+          "sha256": "da51de73723b0ecc7ca0b1f73a1e6d8237c722f576604a489dea9843ce130cb8",
           "locator": "Direction-dependent support on the triangle"
         }
       },
@@ -567557,7 +567777,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md",
-          "sha256": "f74d8a19475060e499a3c666aef798daf1708ab879f73e34baacfa525b29d1b0",
+          "sha256": "da51de73723b0ecc7ca0b1f73a1e6d8237c722f576604a489dea9843ce130cb8",
           "locator": "An ordinary-balance bound on the leading mode; Directed cover through 7087/10000"
         }
       },
@@ -567572,7 +567792,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md",
-          "sha256": "f74d8a19475060e499a3c666aef798daf1708ab879f73e34baacfa525b29d1b0",
+          "sha256": "da51de73723b0ecc7ca0b1f73a1e6d8237c722f576604a489dea9843ce130cb8",
           "locator": "A degree-two phase gain for small modal amplitudes"
         }
       },
@@ -567586,7 +567806,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md",
-          "sha256": "f74d8a19475060e499a3c666aef798daf1708ab879f73e34baacfa525b29d1b0",
+          "sha256": "da51de73723b0ecc7ca0b1f73a1e6d8237c722f576604a489dea9843ce130cb8",
           "locator": "Two-mode projection at three quarters"
         }
       },
@@ -567647,7 +567867,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md",
-          "sha256": "f74d8a19475060e499a3c666aef798daf1708ab879f73e34baacfa525b29d1b0",
+          "sha256": "da51de73723b0ecc7ca0b1f73a1e6d8237c722f576604a489dea9843ce130cb8",
           "locator": "The optimized angular reserve in modal coordinates"
         }
       },
@@ -567720,6 +567940,126 @@
           "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
           "sha256": "d7aa062b4b663ef67581769c2e4880c1310abfd5cb627d78da11deca6d2bf46a",
           "locator": "Proposition (Operator-norm limit for promoted centered power rows)."
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-COMPENSATED-ODD-TAYLOR-RESERVES",
+        "premises": [
+          "PIS-THREE-CELL-SHARP-ARC-QUARTIC-AND-FIRST-MOMENT-DEFICIT"
+        ],
+        "conclusion": "PIS-THREE-CELL-COMPENSATED-ODD-TAYLOR-RESERVES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SHARP_SCALAR_REMAINDERS.md",
+          "sha256": "15444b8f6184c2023363385ea31bf109ccdaab99c04764f6d932ad8fa770637d",
+          "locator": "Simultaneous tilted quartic reserves, SR21–SR22"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-JENSEN-PHASE-FROM-QUARTIC",
+        "premises": [
+          "PIS-THREE-CELL-SHARP-ARC-QUARTIC-AND-FIRST-MOMENT-DEFICIT"
+        ],
+        "conclusion": "PIS-THREE-CELL-JENSEN-PHASE-FROM-QUARTIC",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SHARP_SCALAR_REMAINDERS.md",
+          "sha256": "15444b8f6184c2023363385ea31bf109ccdaab99c04764f6d932ad8fa770637d",
+          "locator": "Exact phase gains from a quartic bound, SR23"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-FLAT-EXTERIOR-AND-SPECTRAL-TAIL",
+        "premises": [
+          "PIS-THREE-CELL-FULL-RADIAL-ROW-BALANCE"
+        ],
+        "conclusion": "PIS-THREE-CELL-FLAT-EXTERIOR-AND-SPECTRAL-TAIL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_FLAT_ROW_SPECTRAL.md",
+          "sha256": "ac9ca00583f17827ffe4d3fe95a467b3a7e19df9de512cdd0c0c7c6b16311af2",
+          "locator": "Exact folded row through A single adverse direction at larger correlations, FS1–FS3"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-JOINT-SHIFTED-PHASE-AT-143-200",
+        "premises": [
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-7087-10000",
+          "PIS-THREE-CELL-JENSEN-PHASE-FROM-QUARTIC",
+          "PIS-THREE-CELL-DIRECTIONAL-TRIANGLE-TILT-SUPPORT"
+        ],
+        "conclusion": "PIS-THREE-CELL-JOINT-SHIFTED-PHASE-AT-143-200",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_JOINT_SHIFTED_PHASE_TILTS.md",
+          "sha256": "c405bfdd3dca5c794bdf2479639034654112f25704f6a2d9056140b2d70d3cd8",
+          "locator": "Directed comparison at 143/200"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-EXACT-PHASE-CORRELATION-COVER",
+        "premises": [
+          "PIS-THREE-CELL-JOINT-SHIFTED-PHASE-AT-143-200",
+          "PIS-THREE-CELL-JENSEN-PHASE-FROM-QUARTIC",
+          "PIS-THREE-CELL-OPTIMIZED-ANGULAR-TERMINAL-MODAL-COMPARISON"
+        ],
+        "conclusion": "PIS-THREE-CELL-EXACT-PHASE-CORRELATION-COVER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_JOINT_SHIFTED_PHASE_TILTS.md",
+          "sha256": "c405bfdd3dca5c794bdf2479639034654112f25704f6a2d9056140b2d70d3cd8",
+          "locator": "A further first-tilt reserve; Directed correlation cover"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-18-25",
+        "premises": [
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-7087-10000",
+          "PIS-THREE-CELL-EXACT-PHASE-CORRELATION-COVER",
+          "PIS-THREE-CELL-OPTIMIZED-ANGULAR-TERMINAL-MODAL-COMPARISON",
+          "PIS-THREE-CELL-DIRECTIONAL-TRIANGLE-TILT-SUPPORT"
+        ],
+        "conclusion": "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-18-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_JOINT_SHIFTED_PHASE_TILTS.md",
+          "sha256": "c405bfdd3dca5c794bdf2479639034654112f25704f6a2d9056140b2d70d3cd8",
+          "locator": "Directed correlation cover"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-ELLIPSOIDAL-CLIPPING-AT-29-40",
+        "premises": [
+          "PIS-THREE-CELL-FLAT-EXTERIOR-AND-SPECTRAL-TAIL"
+        ],
+        "conclusion": "PIS-THREE-CELL-ELLIPSOIDAL-CLIPPING-AT-29-40",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_ELLIPSOIDAL_MODAL_CLIPPING.md",
+          "sha256": "9f64d1f776c40979bf987dd7178a735da9a8303d893552e1950984a142efca9d",
+          "locator": "The residual quadratic form through Directed amplitude exclusions at 29/40, EC1–EC2"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-CLIPPED-REFERENCE-ARC-SECTOR-AT-3-4",
+        "premises": [
+          "PIS-THREE-CELL-FLAT-EXTERIOR-AND-SPECTRAL-TAIL",
+          "PIS-THREE-CELL-EXACT-POLAR-MOMENT-HIERARCHY"
+        ],
+        "conclusion": "PIS-THREE-CELL-CLIPPED-REFERENCE-ARC-SECTOR-AT-3-4",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_CLIPPED_REFERENCE_COMPARISON.md",
+          "sha256": "aff330bf9487ae105a9e5596301e49dd8caa7209e3a1af8b0d690d2765996fc3",
+          "locator": "Exact residual contraction in the moment slice through Directed sector at three quarters"
         }
       }
     ],
@@ -588333,7 +588673,8 @@
             "https://dlmf.nist.gov/5.15",
             "https://dlmf.nist.gov/5.9.E10_2",
             "https://dlmf.nist.gov/13.2.E1",
-            "https://dlmf.nist.gov/13.2"
+            "https://dlmf.nist.gov/13.2",
+            "https://dlmf.nist.gov/4.22.E1"
           ],
           "local_sources": [
             {
@@ -588825,6 +589166,15 @@
               "nodes": [
                 "SOURCE-FACTORIAL-SFC-ODD-GAUSSIAN-MIDDLE-31-DIGIT-PROOF",
                 "FACTORIAL-SFC-ODD-GAUSSIAN-MIDDLE-31-COMPATIBILITY"
+              ]
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_JOINT_SHIFTED_PHASE_TILTS.md",
+              "locator": "An even phase reserve from the quartic estimate, NIST equation 4.22.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "PIS-THREE-CELL-JENSEN-PHASE-FROM-QUARTIC",
+                "PIS-THREE-CELL-JOINT-SHIFTED-PHASE-AT-143-200"
               ]
             }
           ],
@@ -893476,11 +893826,13 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_SHARP_SCALAR_REMAINDERS.md",
-          "sha256": "9a96087656376a5ea520efee6deb3d35e7b685dba811da734985982785b2dad0",
+          "sha256": "15444b8f6184c2023363385ea31bf109ccdaab99c04764f6d932ad8fa770637d",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-SHARP-ARC-QUARTIC-AND-FIRST-MOMENT-DEFICIT",
-            "PIS-THREE-CELL-QUARTIC-ONE-MODE-AMPLITUDE-CRITERION"
+            "PIS-THREE-CELL-QUARTIC-ONE-MODE-AMPLITUDE-CRITERION",
+            "PIS-THREE-CELL-COMPENSATED-ODD-TAYLOR-RESERVES",
+            "PIS-THREE-CELL-JENSEN-PHASE-FROM-QUARTIC"
           ],
           "dependencies": [
             "PIS-THREE-CELL-SHARP-POSITIVE-CIRCULAR-TAYLOR-COEFFICIENT",
@@ -893503,6 +893855,18 @@
               "locator": "A one-mode amplitude criterion using the quartic bound, SR8–SR20",
               "nodes": [
                 "PIS-THREE-CELL-QUARTIC-ONE-MODE-AMPLITUDE-CRITERION"
+              ]
+            },
+            {
+              "locator": "Simultaneous tilted quartic reserves, SR21–SR22",
+              "nodes": [
+                "PIS-THREE-CELL-COMPENSATED-ODD-TAYLOR-RESERVES"
+              ]
+            },
+            {
+              "locator": "Exact phase gains from a quartic bound, SR23",
+              "nodes": [
+                "PIS-THREE-CELL-JENSEN-PHASE-FROM-QUARTIC"
               ]
             }
           ],
@@ -907356,7 +907720,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_HIGHER_ORDER_CONDITIONAL_SHIFT.md",
-          "sha256": "82d248e532fa4e4cdbc1ed6c822ed102d1acfe667d9194668dd2031029bc185d",
+          "sha256": "bbfe0eb667dd34f37c1a765f3ea5ec1fbe521e13dfdb5bbbdd7fd734eb72559e",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1731-2500",
@@ -907368,7 +907732,8 @@
             "SRC-PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1731-2500",
             "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-69-100",
             "PIS-THREE-CELL-CIRCULAR-BALANCE-RIGIDITY",
-            "EXT-PIS-HEILMAN-TARTER-MAXIMIZER-DIMENSION-REDUCTION"
+            "EXT-PIS-HEILMAN-TARTER-MAXIMIZER-DIMENSION-REDUCTION",
+            "PIS-THREE-CELL-COMPENSATED-ODD-TAYLOR-RESERVES"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
@@ -911369,7 +911734,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md",
-          "sha256": "f74d8a19475060e499a3c666aef798daf1708ab879f73e34baacfa525b29d1b0",
+          "sha256": "da51de73723b0ecc7ca0b1f73a1e6d8237c722f576604a489dea9843ce130cb8",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-FULL-RADIAL-ROW-BALANCE",
@@ -911382,7 +911747,8 @@
           ],
           "dependencies": [
             "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1763-2500",
-            "PIS-THREE-CELL-OPTIMIZED-ANGULAR-REMAINDER"
+            "PIS-THREE-CELL-OPTIMIZED-ANGULAR-REMAINDER",
+            "PIS-THREE-CELL-COMPENSATED-ODD-TAYLOR-RESERVES"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
@@ -911822,6 +912188,318 @@
           "gaps": [],
           "statements": [],
           "explanation": "4,168 rational quadratic inequalities, trace and exponent comparisons"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_odd_tilt_compensation.py",
+          "sha256": "5bdc1968fc492bc230e9cb311af907b6cf86d5ead249c9feff962445800f8503",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-COMPENSATED-ODD-TAYLOR-RESERVES"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SHARP-ARC-QUARTIC-AND-FIRST-MOMENT-DEFICIT"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Checker or retained replay evidence for the scoped comparison."
+        },
+        {
+          "path": "plurality-stability/three_cell_odd_tilt_compensation_verification.json",
+          "sha256": "93f45133e6281f790bca75bd33c4ad6af2dd2bba909cfdeb367434fe73b5f961",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-COMPENSATED-ODD-TAYLOR-RESERVES"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SHARP-ARC-QUARTIC-AND-FIRST-MOMENT-DEFICIT"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Checker or retained replay evidence for the scoped comparison."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_FLAT_ROW_SPECTRAL.md",
+          "sha256": "ac9ca00583f17827ffe4d3fe95a467b3a7e19df9de512cdd0c0c7c6b16311af2",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-FLAT-EXTERIOR-AND-SPECTRAL-TAIL"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-FULL-RADIAL-ROW-BALANCE"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [
+            {
+              "locator": "Exact folded row through A single adverse direction at larger correlations, FS1–FS3",
+              "nodes": [
+                "PIS-THREE-CELL-FLAT-EXTERIOR-AND-SPECTRAL-TAIL"
+              ]
+            }
+          ],
+          "explanation": "Written proof and retained directed scope."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_flat_row_spectral.py",
+          "sha256": "bc424626d896e94f2d70732ac14bc0a049596e7e94caf569230b7514c18f15fa",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-FLAT-EXTERIOR-AND-SPECTRAL-TAIL"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-FULL-RADIAL-ROW-BALANCE"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Checker or retained replay evidence for the scoped comparison."
+        },
+        {
+          "path": "plurality-stability/three_cell_flat_row_spectral_verification.json",
+          "sha256": "f38f82b84c18bd31a7101bae5b9b538fa6bcd01e308ae643b0b75ea657cdd498",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-FLAT-EXTERIOR-AND-SPECTRAL-TAIL"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-FULL-RADIAL-ROW-BALANCE"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Checker or retained replay evidence for the scoped comparison."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_JOINT_SHIFTED_PHASE_TILTS.md",
+          "sha256": "c405bfdd3dca5c794bdf2479639034654112f25704f6a2d9056140b2d70d3cd8",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-JOINT-SHIFTED-PHASE-AT-143-200",
+            "PIS-THREE-CELL-EXACT-PHASE-CORRELATION-COVER",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-18-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-7087-10000",
+            "PIS-THREE-CELL-JENSEN-PHASE-FROM-QUARTIC",
+            "PIS-THREE-CELL-DIRECTIONAL-TRIANGLE-TILT-SUPPORT",
+            "PIS-THREE-CELL-OPTIMIZED-ANGULAR-TERMINAL-MODAL-COMPARISON"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [
+            {
+              "locator": "Directed comparison at 143/200",
+              "nodes": [
+                "PIS-THREE-CELL-JOINT-SHIFTED-PHASE-AT-143-200"
+              ]
+            },
+            {
+              "locator": "A further first-tilt reserve; Directed correlation cover",
+              "nodes": [
+                "PIS-THREE-CELL-EXACT-PHASE-CORRELATION-COVER"
+              ]
+            },
+            {
+              "locator": "Directed correlation cover",
+              "nodes": [
+                "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-18-25"
+              ]
+            }
+          ],
+          "explanation": "Written proof and retained directed scope."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_joint_shifted_phase_tilts.py",
+          "sha256": "fffa88de9e4d332ad53b962bce062ffa47fe810d89aab51f7b1fa5d149ac69a2",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-JOINT-SHIFTED-PHASE-AT-143-200"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-7087-10000",
+            "PIS-THREE-CELL-JENSEN-PHASE-FROM-QUARTIC",
+            "PIS-THREE-CELL-DIRECTIONAL-TRIANGLE-TILT-SUPPORT"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Checker or retained replay evidence for the scoped comparison."
+        },
+        {
+          "path": "plurality-stability/three_cell_joint_shifted_phase_tilts_verification.json.xz",
+          "sha256": "1c11639821686bf5ada5555d7c73be49df4b6be50309c0707593ca63c073c0a0",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-JOINT-SHIFTED-PHASE-AT-143-200"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-7087-10000",
+            "PIS-THREE-CELL-JENSEN-PHASE-FROM-QUARTIC",
+            "PIS-THREE-CELL-DIRECTIONAL-TRIANGLE-TILT-SUPPORT"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Checker or retained replay evidence for the scoped comparison."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_exact_first_phase_tilts.py",
+          "sha256": "54ae237171886643ee78cd79f0340c1ba4e6c3938027e12025325119c47cc186",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-EXACT-PHASE-CORRELATION-COVER"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-JOINT-SHIFTED-PHASE-AT-143-200",
+            "PIS-THREE-CELL-JENSEN-PHASE-FROM-QUARTIC",
+            "PIS-THREE-CELL-OPTIMIZED-ANGULAR-TERMINAL-MODAL-COMPARISON"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Checker or retained replay evidence for the scoped comparison."
+        },
+        {
+          "path": "plurality-stability/three_cell_exact_first_phase_tilts_verification.json.xz",
+          "sha256": "908dfa2e3286b562d2894321cfb1b9d4b9855a39986816fd1e7d49ec604a6a7a",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-EXACT-PHASE-CORRELATION-COVER"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-JOINT-SHIFTED-PHASE-AT-143-200",
+            "PIS-THREE-CELL-JENSEN-PHASE-FROM-QUARTIC",
+            "PIS-THREE-CELL-OPTIMIZED-ANGULAR-TERMINAL-MODAL-COMPARISON"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Checker or retained replay evidence for the scoped comparison."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_ELLIPSOIDAL_MODAL_CLIPPING.md",
+          "sha256": "9f64d1f776c40979bf987dd7178a735da9a8303d893552e1950984a142efca9d",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-ELLIPSOIDAL-CLIPPING-AT-29-40"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-FLAT-EXTERIOR-AND-SPECTRAL-TAIL"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [
+            {
+              "locator": "The residual quadratic form through Directed amplitude exclusions at 29/40, EC1–EC2",
+              "nodes": [
+                "PIS-THREE-CELL-ELLIPSOIDAL-CLIPPING-AT-29-40"
+              ]
+            }
+          ],
+          "explanation": "Written proof and retained directed scope."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_ellipsoidal_clipping.py",
+          "sha256": "73645b2a8b608707f02a6071806624ee4e17d7c5de83ba9eeda5001341bda7e5",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-ELLIPSOIDAL-CLIPPING-AT-29-40"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-FLAT-EXTERIOR-AND-SPECTRAL-TAIL"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Checker or retained replay evidence for the scoped comparison."
+        },
+        {
+          "path": "plurality-stability/three_cell_ellipsoidal_clipping_verification.json.xz",
+          "sha256": "f2556cd28a2fd7d26c4ab1bcd9df50bf3c7b118903d805c33376bf433adcd6fd",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-ELLIPSOIDAL-CLIPPING-AT-29-40"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-FLAT-EXTERIOR-AND-SPECTRAL-TAIL"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Checker or retained replay evidence for the scoped comparison."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_CLIPPED_REFERENCE_COMPARISON.md",
+          "sha256": "aff330bf9487ae105a9e5596301e49dd8caa7209e3a1af8b0d690d2765996fc3",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-CLIPPED-REFERENCE-ARC-SECTOR-AT-3-4"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-FLAT-EXTERIOR-AND-SPECTRAL-TAIL",
+            "PIS-THREE-CELL-EXACT-POLAR-MOMENT-HIERARCHY"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [
+            {
+              "locator": "Exact residual contraction in the moment slice through Directed sector at three quarters",
+              "nodes": [
+                "PIS-THREE-CELL-CLIPPED-REFERENCE-ARC-SECTOR-AT-3-4"
+              ]
+            }
+          ],
+          "explanation": "Written proof and retained directed scope."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_clipped_reference_comparison.py",
+          "sha256": "8034a3299484aed5b9e3ec284756c7152b87ecc88875ea652d5ac6c582a55eda",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-CLIPPED-REFERENCE-ARC-SECTOR-AT-3-4"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-FLAT-EXTERIOR-AND-SPECTRAL-TAIL",
+            "PIS-THREE-CELL-EXACT-POLAR-MOMENT-HIERARCHY"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Checker or retained replay evidence for the scoped comparison."
+        },
+        {
+          "path": "plurality-stability/three_cell_clipped_reference_comparison_verification.json.xz",
+          "sha256": "de56b4de82ef89936a1110ccbaa4063380d853efb70a83524044b9bd622a89e3",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-CLIPPED-REFERENCE-ARC-SECTOR-AT-3-4"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-FLAT-EXTERIOR-AND-SPECTRAL-TAIL",
+            "PIS-THREE-CELL-EXACT-POLAR-MOMENT-HIERARCHY"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Checker or retained replay evidence for the scoped comparison."
         }
       ]
     },

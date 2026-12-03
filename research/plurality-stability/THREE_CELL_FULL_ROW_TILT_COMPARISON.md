@@ -229,9 +229,11 @@ The optimizer proposing the three prices is only used to
 choose rational numbers. The replay uses the retained
 rational prices and directed upper bounds.
 
-The odd powers of the negative remainder (SR2) have
-nonnegative coefficients. For odd \(j\ge3\), the integrated
-coefficient in units \(C=\rho d/(2\pi)\) is
+Use the simultaneous quartic comparison (SR21)–(SR22). It
+retains the odd quartic terms at degrees \(1,3,5,7,9\) by
+allocating parts of degrees six, eight and ten to the seventh
+and ninth terms. For each of these odd orders \(j\ge3\), the
+integrated coefficient in units \(C=\rho d/(2\pi)\) is
 \[
  g_j^{\rm scale}
  =
@@ -244,6 +246,8 @@ The degree-\(j\) term pays for
 \(C g_j^{\rm scale}(2/3-R_j)\operatorname{Var}_{\mu_j}(p)\).
 These terms for \(j=3,5,7,9\) are disjoint from the
 linear negative and positive reserves in the first-tilt gain.
+They leave degree two available for its separate phase variance.
+[Simultaneous tilted quartic reserves](THREE_CELL_SHARP_SCALAR_REMAINDERS.md#simultaneous-tilted-quartic-reserves)
 Each update retains the larger of its previous gain and
 the rounded directed lower gain. The terminal norm
 test for each correlation in a retained slab is strict.
@@ -769,9 +773,9 @@ coefficient used is greater than \(0.032718\). The same
 comparison holds throughout \([0.70999,0.710]\) after 72
 updates, with normalized upper bound \(1.990182\) and angular
 coefficient greater than \(0.0126337\).
-These runs use the odd Taylor reserves and the optimized angular
-loss. They supply a second comparison on the band covered by
-the degree-two phase route. A matched calculation on the terminal
+These runs use the compensated odd Taylor reserves and the
+optimized angular loss. They supply a second comparison on the
+band covered by the degree-two phase route. A matched calculation on the terminal
 band row changes only \(K_0\) to \(4\) and recomputes the radial
 tilt and the associated missing-mass penalty. This first-mode-only
 reserve is about \(0.00007386\), giving a comparison bound above
