@@ -213,6 +213,14 @@ coincident thresholds to preserve the sharp coefficient there.
 
 ## A terminating finite test for coarse localization
 
+For actual balanced maximizers, the [sharp patch rounding bound
+(UR5)](THREE_CELL_NEAR_ONE_UNIFORM_VOLUME_REPAIR.md#sharp-coarse-localization-by-patching-local-models)
+gives explicit noise lengths at any prescribed coarse label tolerance.
+It constructs local volume directions from the candidate itself, then
+patches mesoscopic fits and uses quantitative perimeter stability.
+The finite test below applies also to arbitrary balanced partitions
+at least as stable as the simplex.
+
 Write \(d(A)=d_3(A,T)/2\) and fix a rational target \(\delta>0\).
 The following test computes some \(r_\delta<1\) such that
 every balanced ordinary planar partition with \(r>r_\delta\)

@@ -22,6 +22,13 @@ The wider angular aperture below applies only to the inner
 deformation. The exterior comparison uses the narrower
 geometric confinement.
 
+For actual maximizers, the [effective exterior
+argument](THREE_CELL_NEAR_ONE_EFFECTIVE_EXTERIOR.md)
+obtains this confinement directly from sufficiently small coarse
+distance and the winner equations. The [coarse localization
+bound](THREE_CELL_NEAR_ONE_UNIFORM_VOLUME_REPAIR.md)
+supplies an explicit noise length for that distance.
+
 ## Wide angular tubes and Taylor bound
 
 Use pure tube \(|t|/r\le1/2\) and outer tube \(|t|/r\le1\)

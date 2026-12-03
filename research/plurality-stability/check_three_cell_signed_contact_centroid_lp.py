@@ -110,7 +110,7 @@ def coupled_supports(centroid):
     return tuple(rows)
 
 
-def rows_and_box(bounded, totals):
+def rows_and_box(bounded, totals, *, spectral=True):
     existing, old_box = prior.affine_rows(bounded,totals)
     w1,_ = exact.weight_bounds(bounded,totals)
     box = bounded[:3]+old_box+(w1,)
@@ -139,8 +139,9 @@ def rows_and_box(bounded, totals):
         rows.append((prior.row(OBJ_SIZE,((j+3,4*x+2*y),(j+6,2*x+4*y),(j+9,-1))),
                      2*(x*x+x*y+y*y)))
     rows.append(((0,)*9+(1,)*4,Fraction(2,3)))
-    for a,b,_,floor in subtree.BANK:
-        rows.append(((0,)*9+(-b,-b,-b,-a),-floor))
+    if spectral:
+        for a,b,_,floor in subtree.BANK:
+            rows.append(((0,)*9+(-b,-b,-b,-a),-floor))
     return rows,box
 
 
@@ -149,8 +150,8 @@ def objective():
     return (0,)*9+(u*u,)*3+(2*u,)
 
 
-def bound(rows,box,witness):
-    residual = list(objective())
+def bound(rows,box,witness,*,target=None):
+    residual = list(objective() if target is None else target)
     result = Fraction(0)
     last = -1
     for i,y in witness:
@@ -246,12 +247,15 @@ def replay(box,proof,counts):
             raise ValueError("Invalid centroid proof split")
         for child,node in zip(children(bounded,axis),sub,strict=True):
             replay(child,node,counts)
-    elif action=="joint":
+    elif action in ("joint", "geometry"):
         if reason is not None:
             raise ValueError("Centroid dual used after an exact terminal")
         contracted,totals = exact.contract(box)
-        rows,limits = rows_and_box(contracted,totals)
-        if not bound(rows,limits,value)<subtree.LOWER:
+        spectral = action == "joint"
+        rows,limits = rows_and_box(contracted,totals,spectral=spectral)
+        target = None if spectral else (0,)*OBJ_SIZE
+        threshold = subtree.LOWER if spectral else 0
+        if not bound(rows,limits,value,target=target)<threshold:
             raise ValueError("Centroid-head dual does not exclude")
         counts[action]+=1
     else:

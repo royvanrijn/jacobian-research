@@ -2555,7 +2555,15 @@ Add one shared variable \(w=W_1\) and the existing three variables \(z_j=x_j^2+y
 \]
 Numerical optimization proposes multipliers. Every accepted terminal strictly separates the directed necessary lower bound using this rational estimate.
 
-Two targeted waves exclude 160 additional original-root representatives throughout \([749/1000,751/1000]\). Exact replay checks 2,874 coupled LP leaves and 2,452 inherited directed leaves. The previous projected LP, run on the same selected parents with the same split policy and depth caps, closes 37. The further reduction leaves 1,730 representatives across the wide band and 1,728 across the narrower common signed-replay interval. The completed trees are proof for their respective parent boxes. These counts leave open boxes throughout the band.
+The centroid-coupled receipt excludes 430 additional whole original-root
+representatives throughout \([749/1000,751/1000]\), using 8,278 joint LP
+terminals and 7,061 inherited directed terminals. On the first 160
+selected parents, the previous projected LP closed 37 with the same
+split policy and depth caps. Five further disjoint ranked batches of
+48, 80, 96, 96 and 96 additional parents yielded 48, 55, 55, 60 and
+52 complete replays, respectively, with depth at most thirteen.
+The completed trees leave 1,460 representatives on the wide band and
+1,458 on the common narrower signed replay interval.
 
     OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_signed_contact_centroid_lp.py --verify --workers 6
 
@@ -2563,10 +2571,44 @@ Two targeted waves exclude 160 additional original-root representatives througho
 
 ### Coupled centroid replay on the wider band
 
-The same centroid-coupled rows close 21 new original-root parents throughout \([79/100,91/100]\). Their compact receipt retains 1,949 LP terminals and 205 inherited directed terminals. The replay starts from the independent broad archive, checks the exact parent boxes, and checks disjointness from the earlier broad overlay. Three of these paths are already covered by the earlier narrow replay near \(0.85\). The two new spatial and 21 new centroid-coupled broad paths are disjoint. With the older overlays, their union leaves 2,479 representatives on \([0.79,0.91]\), 2,477 on \([0.849,0.851]\), and 2,474 on \([0.8995,0.9005]\). The replay uses the broad band's existing spectral rows and no frozen spatial quadratures.
+The same centroid-coupled rows close 21 independent original-root
+parents throughout \([79/100,91/100]\), using 1,949 LP terminals and
+205 inherited directed terminals. Eight more whole parents fail a
+single projected-centroid row at the root. This gives 29 independent
+closures in the broad centroid receipt. Exact replay starts from the
+independent broad archive and checks parent boxes and disjointness
+from the broad spatial overlay. Three centroid paths overlap with
+the earlier narrow replay near \(0.85\). The combined counts are
+2,471 open representatives on \([0.79,0.91]\), 2,469 on
+\([0.849,0.851]\), and 2,466 on \([0.8995,0.9005]\).
 
 The unsplit broad derivative bound loses most of the available margin. Put \(C(r)=3(S_r(T)-1/3)-rS'_r(T)\). Since \(W_2\ge0\), monotonic decrease of \(C(r)/r\) on a band \([l,u]\) would imply the single band inequality \(2uW_1+u^2W_2\ge C(u)\). In a directed diagnostic on 16 equal subintervals of \([79/100,91/100]\), the largest upper bound for \(rC'(r)-C(r)\) was below \(-0.415\). This raises the broad threshold from about \(0.1040\) to \(0.41359\). A further run at the stronger threshold closed none of the next 96 ranked parents through depth ten. Four independently tested rate subdivisions closed none of 32 other ranked parents through depth nine. The recorded 21-parent replay uses the unsplit threshold; these diagnostics give no additional frontier exclusions.
 
     OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_signed_contact_high_centroid_lp.py --verify --workers 6
 
 [Wider-band verifier](check_three_cell_signed_contact_high_centroid_lp.py) · [Wider-band receipt](three_cell_signed_contact_high_centroid_lp_verification.json.xz)
+
+### Pure projected feasibility on the broad band
+
+A numerical full absolute-spectrum test at \(r=0.91\) flagged eight of
+48 selected open parents, and those same eight flags persisted at each
+hundredth from 0.79 to 0.91. Five conditional upper-anchor rows at
+0.92, 0.94, 0.96, 0.98 and 0.99 changed none of the outcomes, nor the
+optimized first Hermite weight on the 40 numerically feasible boxes.
+All eight flags admit a certificate using the same single projected
+support inequality, with no spectral multiplier. For the first label
+in the first coordinate direction, the row is
+\[
+ v\ge(87/32)m+b,
+\]
+where \(m\) and \(v\) are the first and raw second Gaussian moments,
+and \(b\) is the directed support intercept for mass \(1/3\).
+For each of the eight parents the outward box upper bounds on
+\(v-(87/32)m-b\) after contraction are strictly negative.
+
+The verifier uses the zero-objective instance of the rational
+box-plus-LP bound above, with the spectral-bank constraints omitted
+and unit multiplier on this projected row. The minimum separation
+exceeds \(0.00014645\). All original broad survivors were screened
+at whole-parent resolution, and this test produced exactly these
+eight further closures. It relies on moment geometry alone.

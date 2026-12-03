@@ -211,6 +211,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Quantitative smoothing with the sharp perimeter coefficient near one | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_EFFECTIVE_LOCALIZATION.md) |
 | Three-label coarea rounding preserves the sharp binary contribution | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_EFFECTIVE_LOCALIZATION.md) |
 | A terminating finite test makes fixed-distance near-one localization effective | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_EFFECTIVE_LOCALIZATION.md) |
+| Smooth label contrasts give universal volume repairs and an explicit coarse localization rate | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_UNIFORM_VOLUME_REPAIR.md) |
 | Near-one score prices and a local occupancy criterion for the bounded chart | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_EFFECTIVE_LOCALIZATION.md) |
 | Directional Gaussian cut convergence and price decay are quantitative near a simplex | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_EFFECTIVE_LOCALIZATION.md) |
 | Approximate local minimizers have quantitative window purification bounds | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_EFFECTIVE_LOCALIZATION.md) |
@@ -218,6 +219,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Noise-scale Euclidean junction obstruction and small-support rigidity | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE.md) |
 | Noise-length blow-ups of maximizers minimize the Euclidean Gaussian cut | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE.md) |
 | Uniform phase density and open-ray halfplane blow-ups near one | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE.md) |
+| Explicit winner density separates triple ties and controls bounded graph continuation | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_BOUNDED_JUNCTION.md) |
 | Every fixed-cell active interface gap lifts uniformly in ambient dimension | Internal result | proved | [Source](../plurality-stability/SIMPLEX_INTERFACE_SYMMETRY.md) |
 | The reflected higher-cell sign kernel is a positive ordered-chamber determinant | Internal result | proved | [Source](../plurality-stability/SIMPLEX_INTERFACE_SYMMETRY.md) |
 | A positive scalar permanent kernel for every higher-cell standard block | Internal result | proved | [Source](../plurality-stability/SIMPLEX_INTERFACE_SYMMETRY.md) |
@@ -296,6 +298,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Radial amplitude must concentrate in any nonsimplex near-one sequence | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_MASS_CONCENTRATION.md) |
 | Every simplex symmetry block has a nonnegative compressed-immanant kernel | Internal result | proved | [Source](../plurality-stability/SIMPLEX_INTERFACE_SYMMETRY.md) |
 | Exact exterior angular confinement of actual near-one maximizers | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE.md) |
+| Coarse distance suffices for exact confinement to the R17 exterior tubes | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_EFFECTIVE_EXTERIOR.md) |
 | A uniform near-one quadratic penalty for unequal three-cell masses | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_EXACT.md) |
 | Exponential fourth-score localization of near-one simplex defects | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXTERIOR_TUBES.md) |
 | Near-one relative exterior comparison through triple junctions | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXTERIOR_TUBES.md) |

@@ -10,7 +10,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 
 ## Classical background and novelty limits
 
-252 scoped comparisons name 603 DAG nodes, including 186 of 5360 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+252 scoped comparisons name 603 DAG nodes, including 186 of 5363 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -270,7 +270,6 @@ Citation identity, reading a source, verifying a particular application, and pro
 ## Reference issues
 
 - unmapped external URL: plurality-stability/THREE_CELL_EXACT_ALIGNED_HESSIAN.md :: https://arxiv.org/html/2608.00333v1#A1
-- unmapped external URL: plurality-stability/THREE_CELL_NEAR_ONE_EFFECTIVE_LOCALIZATION.md :: https://arxiv.org/html/1901.03934
 - unmapped external URL: plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md :: https://arxiv.org/abs/1911.10292
 - unmapped external URL: plurality-stability/THREE_CELL_NEAR_ONE_VOLUME_NEUTRAL_JUNCTION.md :: https://arxiv.org/abs/1603.05579
 
@@ -1962,7 +1961,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Squarefree values of quartics and power-free values of polynomials](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Squarefree-values-of-quartics-and-power-free-values-of-polynomials-September-24-2026/manuscript.pdf) | paper | source_read | [arithmetic/sources/openai-polynomial-powerfree-values-2026-excerpt.pdf](arithmetic/sources/openai-polynomial-powerfree-values-2026-excerpt.pdf) :: Proposition 1.4 and Section 11 | 1 uses; ARITH-QUARTIC-PELL-LARGE-PRIME-DISTINCT-RANK-THREE-CONDUCTORS, EXT-ARITH-OPENAI-POLYNOMIAL-LARGE-PRIME-POWER-FREE-2026 |
 | [Squarefull numbers in arithmetic progression II](https://arxiv.org/pdf/1407.0054) | paper | source_read | [arithmetic/sources/chan-squarefull-progressions-1407.0054.pdf](arithmetic/sources/chan-squarefull-progressions-1407.0054.pdf) :: Theorem 4 and Lemma 4 | 2 uses; ARITH-ERDOS943-2026-LITERATURE-TRANSFER-BOUNDARIES, ARITH-ERDOS943-UNIT-CUBE-MODULUS-PRODUCT-BOUND |
 | [Squares and twisted energy in the exceptional set of the abc conjecture](https://rstation.ai/problems/math/papers/28/v3) | preprint | citation_only | not retained; citation/application boundary recorded | 7 uses; ARITH-ABC-BALANCED-SAME-TARGET-COLLISION-DIAGONAL-FLOOR, ARITH-ABC-HYBRID-PRIMITIVE-CROSS-SPLICES-ESCAPE-FIXED-RADICAL-CAPS, ARITH-ABC-MOVING-EXTERNAL-VALUATION-ROWS-NARROW-PRIME-PROFILE-OBSTRUCTION, ARITH-ABC-ORDERED-TALL-EXCEPTIONAL-COUNTS, ARITH-ABC-SHIFT-DICTIONARY-DUAL-WEIGHTED-DIFFERENCE-CODEGREES, ARITH-ABC-ZHANG-ALL-DEPTH-ARITHMETIC-TRANSFER-AUDIT, EXT-ABC-FIXED-DEGREE-WEIGHTED-POWER-DIFFERENCE, GAP-ARITH-ABC-RSTATION-V4-ADOPTION-AUDIT |
-| [Stable Gaussian minimal bubbles](https://link.springer.com/article/10.1007/s00526-026-03408-z) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; EXT-PIS-HEILMAN-BALANCED-PERIMETER-DEFICIT, GAP-PIS-FOUR-CELL-GLOBAL-FIRST-HERMITE, PIS-BALANCED-PERIMETER-PARTITION-STABILITY, PIS-HIGH-VALUE-STATIONARY-BOUNDARY-EXCLUSION |
+| [Stable Gaussian minimal bubbles](https://link.springer.com/article/10.1007/s00526-026-03408-z) | paper | source_read | not retained; citation/application boundary recorded | 5 uses; EXT-PIS-HEILMAN-BALANCED-PERIMETER-DEFICIT, GAP-PIS-FOUR-CELL-GLOBAL-FIRST-HERMITE, PIS-BALANCED-PERIMETER-PARTITION-STABILITY, PIS-HIGH-VALUE-STATIONARY-BOUNDARY-EXCLUSION, PIS-THREE-CELL-NEAR-ONE-UNIFORM-VOLUME-REPAIR-AND-COARSE-POWER |
 | [Stacks Project Lemma58.3.8,Tag0BN2](https://stacks.math.columbia.edu/tag/0BN2) | reference | source_read | [foundations/extended-geometry/sources/stacks-0BN2.html](foundations/extended-geometry/sources/stacks-0BN2.html) :: Lemma58.3.8 Tag0BN2 complete proof; finite-etale interpretation Section58.7 Tag03SF | 1 uses; RHT-FINITE-ETALE-CONNECTED-GALOIS-DOMINATOR, SRC-RHT-STACKS-FINITE-ETALE-GALOIS-DOMINATION |
 | [Stacks Project Section58.7,Tag03SF](https://stacks.math.columbia.edu/tag/03SF) | reference | source_read | [foundations/extended-geometry/sources/stacks-03SF.html](foundations/extended-geometry/sources/stacks-03SF.html) :: Section58.7 Tag03SF | 1 uses; RHT-FINITE-ETALE-CONNECTED-GALOIS-DOMINATOR, SRC-RHT-STACKS-GALOIS-COVERS-INTERPRETATION |
 | [Stacks Project, Lemma 31.31.4](https://stacks.math.columbia.edu/tag/0800) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
