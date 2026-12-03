@@ -218,7 +218,7 @@ Consequently a sharp rounding estimate must exploit an
 integrated allowance for the three-phase region, or choose
 marginals different from both \(u\) and normalized \(F(u)\).
 
-### Directed fixed-rate evaluation
+## Directed fixed-rate evaluation
 
 The checker evaluates (CSP4) with \(\eta_0=1/4\) at \(r=9/10\)
 and \(r=19/20\). It uses the exact simplex stability and a
@@ -229,3 +229,298 @@ or a score-winner basin requires a rounding or a direct
 geometric step.
 
 [Directed fixed-rate evaluation](check_three_cell_smoothed_score_penalty.py)
+
+## An integrated obstruction for both natural marginal choices
+
+The pointwise barycenter comparison can be strengthened to an
+integrated obstruction for the smoothed regular simplex. Let
+\(T\) be the regular planar simplex and take \(c_i\) to be its
+unit sector bisectors divided by \(\sqrt3\). Then
+\(|c_i-c_j|=1\), and \(c_j-c_i\) is the outward normal from
+\(T_i\) to \(T_j\) on their interface. Gaussian divergence
+gives, for every ordinary Gaussian partition \(B\) of finite
+perimeter,
+\[
+                 \mathcal P_\gamma(B)\ge
+                     \sum_i\int (c_i\cdot x)1_{B_i}\,d\gamma .
+                                                                  \tag{CSP6}
+\]
+Indeed the boundary contribution across a pair interface
+is \((c_j-c_i)\cdot N_{ij}\), at most one. This is an equality
+for \(T\) and for every common translate of \(T\).
+The estimate is independent of the volumes of \(B\).
+
+For random ordinary rounds with the raw marginals
+\(u_i=T_s1_{T_i}\), integration of (CSP6) and
+\(T_s(c_i\cdot x)=s(c_i\cdot x)\) give
+\[
+ \mathbb E\mathcal P_\gamma(B)\ \ge\ s\mathcal P_\gamma(T).
+                                                                  \tag{CSP7}
+\]
+This bound is attained by choosing the label of \(sx+hZ\)
+using the same standard Gaussian \(Z\) at every \(x\).
+Each sample is a translate of \(T\) and attains (CSP6).
+
+The same lower bound holds for the normalized \(F\) marginals
+\(q_i=F(u_i)/\sum_j F(u_j)\). To see this, order the labels by
+\(c_i\cdot x\). The raw scores \(u_i\) have that order by
+reflection across each reference pair line. For the pair \(i,j\),
+compare the conditional Gaussian kernel at a point of \(T_i\)
+and at its reflection into \(T_j\). The sign of the kernel
+difference is the sign of \((c_i-c_j)\cdot x\).
+The ratios \(F(u_i)/u_i\) are also in that order. On
+\([0,1/2]\) this follows from convexity and \(F(0)=0\).
+If one score exceeds \(1/2\), its ratio is at least one
+by complement symmetry and the others have ratio at most one.
+Writing \(q_i=u_i a_i/\sum_j u_j a_j\) with these ordered
+ratios \(a_i\), the covariance identity
+\[
+ \sum_i\bigl(q_i-u_i\bigr)(c_i\cdot x)
+ =\frac{\sum_{i,j}u_i u_j(a_i-a_j)
+             ((c_i-c_j)\cdot x)}{2\sum_i u_i a_i}\ge0
+\]
+proves the comparison in (CSP6) pointwise in \(x\).
+
+For every \(9/10\le r<1\), the sharp budget in (CSP1)
+is strictly below (CSP7). In fact with \(h=\sqrt{1-r}\),
+\[
+ N_r(T)\le \frac{3h}{\sqrt2\pi}-\frac{3h^2}{8\pi^2},
+ \qquad
+ s\mathcal P_\gamma(T)-\frac{s\sqrt\pi}{2h}N_r(T)
+       \ge \frac{3 s h}{16\pi^{3/2}} .                           \tag{CSP8}
+\]
+For the noise bound set \(\theta=\arccos r=2\arcsin(h/\sqrt2)\)
+and \(b=\arccos(r/2)\). The simplex formula yields
+\[
+ N_r(T)=\frac3{4\pi^2}
+       \big[2\pi\theta-\theta^2+b^2-\pi^2/9\big].
+\]
+The bounds
+\(\theta^2\ge2h^2\),
+\(b-\pi/3\le h^2/\sqrt3\), and
+\[
+  0\le\theta-\sqrt2h\le
+         \frac{h^3}{6\sqrt2(1-h^2/2)^{3/2}}
+\]
+follow from the derivative of \(\arccos\) and integration of
+the bound \((1-z^2)^{-1/2}-1\le z^2/[2(1-z^2)^{3/2}]\).
+After factoring \(h^2\), the improvement in the square bracket
+over \(2\pi\sqrt2 h\) is at least
+\[
+  2-\frac{2\pi}{3\sqrt3}
+     -\frac{h^2}{3}
+     -\frac{2\pi h}{6\sqrt2(1-h^2/2)^{3/2}} .
+\]
+This decreases in \(h\) and its value at \(h=1/\sqrt{10}\)
+is strictly greater than \(1/2\), as checked below.
+The perimeter of \(T\) is \(3/(2\sqrt{2\pi})\), proving
+the second bound in (CSP8). Thus the integrated rounding
+excess is at least of order the noise length for these
+marginals, even on the reference simplex.
+
+### Altering the strongly blended core alone cannot remove the excess
+
+There is a fixed-rate refinement. Suppose a random rounding
+of the smoothed simplex preserves either of these marginal
+maps outside \(\{\min_i u_i\ge1/4\}\). It may prescribe arbitrary
+marginals on that set. For any \(x\), at least one sector is
+at Euclidean distance at least \((\sqrt3/2)|x|\). Indeed its
+angle to the vector \(x\) is at least \(\pi/3\) and the minimum
+distance to its cone is then at least \((\sqrt3/2)|x|\).
+The supporting halfspace separating \(sx\) from that sector
+bounds its conditional mass by
+\(\Phi(-(\sqrt3/2)s|x|/h)\).
+Thus the strongly blended set lies inside a disk of radius
+\[
+ R_0=\frac{2 h}{\sqrt3 s}\Phi^{-1}(3/4).
+\]
+Changing any label marginals within this disk can decrease the
+calibrated lower bound in (CSP6) by at most
+\(\int_{B_{R_0}} |x|d\gamma_2\le R_0^3/3\).
+The first inequality uses \(|c_i-c_j|=1\), and the second uses
+\(d\gamma_2=R e^{-R^2/2}dR\) after angular integration.
+The checker compares this last bound to the exact excess
+in (CSP7) at \(r=9/10,19/20\), using
+\(\Phi^{-1}(3/4)<27/40\).
+
+At each rate altering only the strongly blended core still
+leaves a strictly positive integrated excess above the sharp
+smoothed-score budget. This rules out a particular exact
+rounding strategy. It permits an explicit integrated rounding
+allowance of order the noise length or changes on less strongly
+blended slices.
+
+
+A related consequence of (CSP8) is an asymptotic obstruction
+to modifying these marginals only inside a shrinking centered
+disk. Its radius must be at least
+\[
+       \left(\frac{9s h}{16\pi^{3/2}}\right)^{1/3}
+\]
+to have any chance of removing the entire integrated excess,
+since the calibrated change is at most \(R^3/3\).
+In particular no disk of radius
+\(O(h\sqrt{\log(1/h)})\) can remove that excess as \(r\uparrow1\).
+This concerns an exact zero-allowance target. It is consistent
+with a rounding estimate that keeps a quantified additive
+order-\(h\) error.
+
+
+## A quantitative rounding allowance and a balance repair
+
+Put \(L=\pi/(2\sqrt2)\), \(C_0=\sqrt{2/e}\log(2)/2\), and
+\(\eta=\min_i u_i\). The expected perimeter in (CSP5) satisfies
+the pointwise density bound
+\[
+  \frac12\sum_i|\nabla v_i|+\frac{s}{h}\mathcal R(\eta),
+                                                                  \tag{CSP9}
+\]
+where
+\[
+ \begin{split}
+ \mathcal R(\eta)={}&
+ L\phi(0)\left[\frac1{1-L\eta}
+              +\frac{\eta}{(1-L\eta)^2}-1\right]\\
+ &+\left[\frac1{1-L\eta}-\tfrac12\right]
+                      \sqrt\pi\,\eta(1-\eta)
+   +\frac{C_0\eta+L I(\eta)}{2(1-L\eta)} .
+ \end{split}
+\]
+In particular the allowance is \(O(I(\eta)+\eta)\) as \(\eta\)
+tends to zero. This uses no uniform modulus for \(F'\) at zero.
+For an elementary explicit upper bound on the Mills function,
+use \(I(p)\le p(\sqrt{2\log(1/p)}+\sqrt{\pi/2})\) when
+\(p\le1/2\). Indeed for \(z=-\Phi^{-1}(p)\ge0\),
+\(\phi(z)=zp+\int_0^\infty\Pr(Z\ge z+t)\,dt\) and
+\(\Pr(Z\ge z+t)\le p e^{-t^2/2}\), while \(z\le\sqrt{2\log(1/p)}\).
+
+For the proof label the scores as \(u_k=\eta\le u_j\le u_i\).
+Put \(\sigma=\sum_\ell v_\ell\). Complement symmetry and
+the Lipschitz bound give \(v_i+v_j\ge1-L\eta\), hence
+\(\sigma\ge1-L\eta\). Also \(v_k\le\eta\).
+Differentiating the integral formula for \(F'\) gives
+\[
+              |I(p)F''(p)|\le C_0 .
+\]
+Indeed \(|z|t e^{-|z|^2t^2/2}\le e^{-1/2}\), and the remaining
+integral is \(\sqrt{2/e}\int_0^1 t/(1+t^2)\,dt\).
+Now \(F'(u_i)=F'(u_j+\eta)\), and \(I(v)\ge I(u_j)\) between
+\(u_j\) and \(u_j+\eta=1-u_i\). This last property uses
+\(u_j\le u_i\) and symmetry and unimodality of \(I\).
+Consequently
+\[
+ \begin{split}
+ |\nabla(v_i+v_j)| &\le (s/h)(C_0\eta+L I(\eta)),\\
+ |\nabla v_k| &\le (s/h)\sqrt\pi\,\eta(1-\eta),\\
+ |\nabla v_i|+|\nabla v_j| &\le (s/h)2L\phi(0).
+ \end{split}
+\]
+For the first line use \(\nabla u_i+\nabla u_j=-\nabla u_k\)
+and \(|\nabla u_\ell|\le(s/h)I(u_\ell)\).
+For the second, apply the latter bound directly to the formula
+for \(F'\).
+
+For the pair \((i,j)\), averaging the two representations of
+its clock numerator using \(\nabla v_i\) and \(\nabla v_j\)
+bounds it by
+\[
+ \tfrac12(v_i+v_j)
+  (|\nabla v_i|+|\nabla v_j|+|\nabla(v_i+v_j)|).
+\]
+The remaining two numerators sum to at most
+\(v_k(|\nabla v_i|+|\nabla v_j|)+(v_i+v_j)|\nabla v_k|\).
+Divide by \(\sigma^2\), subtract
+\(\tfrac12\sum_\ell|\nabla v_\ell|\), and insert the preceding
+bounds to get (CSP9).
+Together with (CSP1) the full rounding allowance above the
+sharp binary budget is
+\((s/h)\int[\mathcal R(\eta)-(\sqrt\pi/2)E(x)]\,d\gamma(x)\).
+The term \(E(x)\) can be bounded below using (CSP2) or (CSP3).
+In using a separate measure estimate for \(\{\eta\ge\eta_0\}\)
+one may cap \(\mathcal R\) by the uniform upper bound
+\[
+      C_*=\frac{2\sqrt\pi}{3(1-L/3)}
+\]
+on the clock density in units of \(s/h\).
+This bound follows by estimating the clock numerators by
+\(\sigma\sum|\nabla v_i|\) and then using
+\(\sum u_i(1-u_i)\le2/3\).
+
+The expected label mismatch of the clocks from the original
+partition has a direct bound
+\[
+       D:=\mathbb E\,\gamma(B\ne A)\le L N_s(A).
+                                                                  \tag{CSP10}
+\]
+Indeed \(q_i\ge F(u_i)\) and \(1-F(u_i)\le L(1-u_i)\).
+The ordinary Gaussian average of \(1-u_{A(x)}(x)\) is
+exactly \(N_s(A)\).
+
+### Exact balance by translation under coarse localization
+
+Suppose \(d(A,T)\le1/200\) for an aligned simplex \(T\),
+where \(d\) is Gaussian label mismatch. If an ordinary
+realization \(B\) has \(\gamma(B\ne A)=\delta\le1/200\),
+it admits an exactly balanced common translate \(B+z\)
+with \(|z|\le10\delta\).
+
+For this, the derivative of the Gaussian mass map of \(B+z\)
+at zero is the negative centroid matrix of \(B\).
+Its distance in operator norm from the simplex centroid
+matrix is at most \(\sqrt{2d(B,T)}\le\sqrt{1/50}\), by the
+linear Hermite projection bound. The smallest singular
+value of the simplex centroid map is \(3/(4\sqrt\pi)\).
+Thus the inverse mass derivative, between the plane and
+the centered label space, has norm less than \(4\).
+The mass map has Hessian norm at most \(\sqrt2\) everywhere.
+Indeed each Hessian component on a pair of unit directions
+is the integral of a centered quadratic Gaussian monomial
+over a translated cell. Its square is bounded by twice that
+cell's mass by Cauchy–Schwarz. Sum over the disjoint cells.
+The difference of the original masses from \(1/3\)
+has label Euclidean norm at most \(\sqrt2\delta\).
+Subtracting the mass error times the inverse derivative at
+zero from the identity is a contraction on \(B_{1/16}\),
+with Lipschitz factor at most \(\sqrt2/4\) and center
+displacement at most \(4\sqrt2\delta\).
+It maps this ball into itself and its fixed point satisfies
+\(|z|\le10\delta\).
+
+For this translate the perimeter increase is bounded by
+\[
+  10\delta \int (|x|+1/16)e^{|x|/16}\,d\mathcal P_\gamma(B)(x).
+                                                                  \tag{CSP11}
+\]
+This follows by differentiating the Gaussian surface-density
+factor \(e^{-t z\cdot x-t^2|z|^2/2}\) along the translation.
+The additional label mismatch has the analogous bound
+with integrand \(e^{|x|/16}\), by integrating the interface
+sweep. Both bounds concern actual finite-perimeter
+realizations. Finite expected perimeter follows from (CSP5).
+
+For any \(0<u\le1/200\), perform this correction on clock
+realizations of mismatch at most \(u\) and use \(T\) on
+the remainder. The latter event has probability at most
+\(D/u\) by (CSP10). If an upper bound \(Q\) on the uncorrected
+expected perimeter is available, the weight \(W(x)=
+(|x|+1/16)e^{|x|/16}\) satisfies, for every \(R>0\),
+\[
+ \mathbb E\int W\,d\mathcal P_\gamma(B)
+       \le W(R)Q+(s/h)C_*\int_{|x|>R}W(x)\,d\gamma .
+\]
+This follows from the uniform clock density bound after
+truncating the weighted integral to a disk. These estimates
+give a fully quantitative expected perimeter and mismatch
+for the balanced rounding, conditional on the coarse
+localization and the actual triple-region allowance. The
+translation is a measurable function of the clock sample
+by contraction iteration. In particular with
+\(Q_W=W(R)Q+(s/h)C_*\int_{|x|>R}W\,d\gamma\) the balanced
+expected perimeter is at most \(Q+10u Q_W+
+\mathcal P_\gamma(T)D/u\), and its expected mismatch to \(A\)
+is at most \(D+10u Q_W/(1/16)+D/(200u)\).
+The coarsely localized near-one setting can keep these errors
+small by choosing the truncation and the accepted mismatch
+together. These inequalities alone do not control the
+blended-region allowance for an arbitrary winner at \(9/10\)
+or \(19/20\).

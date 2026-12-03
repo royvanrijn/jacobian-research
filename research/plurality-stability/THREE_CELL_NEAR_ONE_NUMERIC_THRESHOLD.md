@@ -16,6 +16,12 @@ The prescribed-tolerance comparison below enlarges this interval to
            1-\tfrac12\,10^{-155702}\le\rho<1.                   \tag{NT3}
 \]
 
+Packing the three-score region and fitting on a single annular shell
+give the stronger unrestricted interval
+\[
+           1-\tfrac12\,10^{-23500}\le\rho<1.                    \tag{NT4}
+\]
+
 ## Cutoff and order of choices
 
 Write \(e=\sqrt{2(1-\rho)}\) and define
@@ -207,6 +213,34 @@ reduction as in (NT1).
 · [Zero energy](THREE_CELL_NEAR_ONE_EXACT.md#exact-comparison-and-equality)
 · [Composed scalar budgets](check_three_cell_composed_near_one.py)
 
+## Composition with packed-score localization and one good shell
+
+Suppose \(0<e\le10^{-11750}\), and take any balanced planar
+maximizer. The packed-score bound (PSR1), with the exact Mehler
+scores at smoothing parameter \(\sqrt\rho\), aligns it to a
+centered simplex with mismatch at most
+\(10^4(10^{-11750})^{1/8}<10^{-1383}\).
+Use (BC1) at target normal tolerance parameter
+\(\theta=6\cdot10^{-12}\), observation radius \(10^{1696}\) and
+microscopic area tolerance \(10^{-33}\).
+The localized force and torque construction (GS1)–(GS4), with
+\(\Lambda=10^{-137}\) and launch radius \(10^{3320}\), gives
+this microscopic fit at the designated actual triple. Its launch,
+gluing and bounded-chart noise guards hold uniformly throughout
+\(0<e\le10^{-11750}\) by the exact scalar inequalities in the
+good-shell checker.
+
+The chart displacement and slopes are at most \(6\cdot10^{-9}\)
+after the gauge, below the certified \(6.4\cdot10^{-9}\) in
+(R23). The exterior estimates (CF2) and (CF5) apply as in (NT3).
+Thus the same relative deficit is at least \((E_C+E_O)/512\).
+Both energies vanish for a maximizer, so the simplex is the only
+maximizer up to the stated equivalences. The conversion
+\(\rho=1-e^2/2\) gives (NT4), including its lower endpoint.
+[Packed-score localization](THREE_CELL_NEAR_ONE_PACKED_SCORE_ROUNDING.md)
+· [Annular shell fitting and chart guards](THREE_CELL_NEAR_ONE_GOOD_SHELL.md)
+· [Exact relative comparison](THREE_CELL_NEAR_ONE_EXPLICIT_BINARY_COMPARISON.md)
+
 ## Ambient dimension and the voting consequence
 
 Existence and dimension reduction follow from Heilman–Tarter,
@@ -214,10 +248,10 @@ Lemma 2.3 and Theorem 1.9, with three positive prescribed masses
 at positive correlation. Every optimizer is cylindrical over a
 planar optimizer after rotation and null changes. Its planar
 partition is balanced and satisfies the previous proof. This gives
-the stated Gaussian optimum and equality throughout (NT3).
+the stated Gaussian optimum and equality throughout (NT4).
 [Heilman–Tarter](https://arxiv.org/abs/2011.05583)
 
-For any fixed \(\rho\) in (NT3) and any \(\epsilon>0\), there
+For any fixed \(\rho\) in (NT4) and any \(\epsilon>0\), there
 are \(D\) and \(\tau>0\) such that every balanced
 \(f:[3]^m\to\Delta_3\) under the uniform product measure with every
 degree-\(D\) influence at most \(\tau\) has
@@ -230,7 +264,7 @@ The product noise retains each vote with probability \(\rho\)
 and resamples it uniformly otherwise. Isaksson–Mossel,
 Theorem 7.1, gives an ordinary Gaussian partition of the same
 masses whose stability differs by at most \(\epsilon\).
-Apply (NT3) and their Lemma 7.3, which identifies the plurality
+Apply (NT4) and their Lemma 7.3, which identifies the plurality
 limit with the regular simplex stability. The condition on
 ordinary influences implies the stated degree-\(D\) condition.
 [Isaksson–Mossel](https://arxiv.org/pdf/0903.3362)
@@ -240,6 +274,7 @@ radius and inverse slope tolerance. The force estimates in the bounded chart use
 density, so they do not carry a minimum-density loss over the
 whole bounded region. In (NT3) the coarse localization budget fixes the cutoff.
 The microscopic launch and the final geometric comparison have
-slack at that noise length. The middle range from the lower
+slack at that noise length. In (NT4), the observation radius for the microscopic chart drives the launch
+scale and the flattened replacement budget. The middle range from the lower
 certificate to the near-one interval remains open.
 [Exact scalar margins](check_three_cell_numeric_near_one.py)

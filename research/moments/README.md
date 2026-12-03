@@ -1237,6 +1237,10 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | The repaired priced phase proof covers twenty more adjoining slabs | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
 | The direct balanced three-cell comparison reaches 3043/4000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
 | Balanced low-influence three-candidate plurality attains the limiting optimum through 3043/4000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PRICED_PHASE_COMPARISON.md) |
+| The smoothed perimeter budget has a positive integrated marginal rounding cost | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md) |
+| Three-score packing sharpens coarse localization for actual maximizers | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_PACKED_SCORE_ROUNDING.md) |
+| One low-energy shell supplies the microscopic fit and compatible arm forces | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_GOOD_SHELL.md) |
+| The balanced three-cell near-one theorem holds on a wider explicit interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_NUMERIC_THRESHOLD.md) |
 | Suspended comparison: Balanced low-influence three-candidate plurality attains the limiting optimum on the extended range | Partial result | open | [Source](../plurality-stability/THREE_CELL_ELLIPSOIDAL_PHASE_COVER.md) |
 | A two-mode centered radial projection is subcritical at three quarters | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md) |
 | A flat exterior sharp row yields one-mode comparisons at three higher correlation ranges | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FLAT_ROW_SPECTRAL.md) |
