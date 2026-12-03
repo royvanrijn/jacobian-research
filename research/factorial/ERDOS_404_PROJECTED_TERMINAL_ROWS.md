@@ -1955,6 +1955,114 @@ cannot establish the required uniform spectral
 bound. The argument allows separated auxiliary
 sites with a large total span.
 
+**Proposition (Separated auxiliary blocks give no edges between actual carry labels).**
+Let \(p^r\mid N\) and \(A=N-W\ge2\), with \(W<p^r\).
+In units of \(A!\) write the weights as
+\[
+ F_i(N)=\prod_{j=1}^i(N-W+j),\qquad F=J(W-1)+r.
+\]
+The buffer ends at \(C=A+B\), with \(0\le B<W\).
+Put \(D=v_p(F_B(N))\)
+and \(U=F_B(N)/p^D\).
+Write \(S_I\) for the value of a buffer mask \(I\) on
+offsets \(0,\ldots,B-1\). Compatible buffer masks have
+\(S_I\equiv X_0\bmod p^D\) for the given target \(X_0\).
+Their carry is \(y_I=U^{-1}(X_0-S_I)/p^D\bmod p^{F-D}\).
+Use middle modulus \(K=p^{F-D-h}\), where \(1\le h<F-D\).
+
+Allow auxiliaries on offsets \(B,\ldots,m\) and at
+any later offsets of valuation at least \(g\) in
+units of \(A!\), with \(B-1\le m<W\) and \(1\le g\le F-h\).
+Suppose \(N_0\equiv N\bmod p^g\) is an integer with
+\[
+       3\le |N_0-W+i|\le R \quad(1\le i\le m),
+                  \qquad 4R^m<p^g .
+\]
+The compatible buffer masks give distinct middle
+labels. No difference between two distinct such labels
+can be an auxiliary difference modulo \(K\).
+An auxiliary difference with middle label zero
+must use identical masks on offsets \(B,\ldots,m\).
+
+Multiply a proposed difference equality by \(p^D U\).
+With a suitable sign convention it requires
+\[
+ S_I-S_{I'}-\sum_{i\ge B}\delta_i F_i(N)
+              \equiv0\pmod{p^{F-h}},
+          \qquad \delta_i\in\{-1,0,1\}.
+\]
+Reduce modulo \(p^g\). The later terms vanish and
+the early terms specialize at \(N_0\). The signed
+coefficient vector on offsets through \(m\) is
+ternary because the buffer and auxiliary sites are
+disjoint. In fact distinct ternary vectors on
+these offsets have distinct values modulo \(p^g\).
+Their difference has coefficients of magnitude at
+most two, so growth by a factor at least three
+gives strict dominance of the last nonzero term,
+and absolute value less than \(4R^m\).
+The proposed equality therefore forces agreement
+of the buffer and early auxiliary masks.
+
+If \(t\) additional sites are allowed in the intervening
+interval, the graph on the actual carry labels with
+these auxiliary directions has degree at most \(3^t-1\).
+For a fixed buffer mask and fixed signed vector on the
+extra sites, reduction modulo \(p^g\) prescribes the
+early signed vector uniquely. It determines at most one
+other buffer mask. The all-zero intervening vector gives
+no edges. An independent set contains at least a
+fraction \(3^{-t}\) of the actual compatible labels.
+A direction with middle label zero may still give
+a fine correction.
+
+At the first boundary \(N=p^r\), take \(N_0=N\) and
+\(R=p^r\) for an exponential width \(W=o(p^r)\).
+At a boundary divisible by \(p^g\), take \(N_0=0\)
+and \(R=W\) when \(m\le W-3\).
+For either choice, \(B=O_p(r)\), fixed \(h\), and any
+fixed \(0<\eta<1\), one may include early auxiliary
+sites through \(m=\lfloor\eta W/[4(p-1)r]\rfloor\)
+and arbitrary later sites from \(\lceil\eta W\rceil\).
+Take \(g=\lfloor\eta W/(2(p-1))\rfloor\).
+The late sites have valuations at least
+\(\eta W/(p-1)+O_p(r)\) by Legendre's formula and
+the valuation identity \(v_p(N-i)=v_p(i)\).
+The height inequality holds for all sufficiently
+large \(r\). Thus this obstruction permits many
+auxiliary masks and retains the actual buffer labels.
+
+**Proposition (A primitive Fourier outlier suppressed by an independent layer).**
+At \(p=257\) and \(W=10p=2570\), use \(r=16\) and
+\(N=p^{16}u\), where \(u=77845938229076950718\)
+is a unit. The depth-sixteen modulus in units of
+\((N-W)!\) is \(Q=p^{25}\), with coarse cutoff \(K=p^{24}\).
+Let \(\nu_0,\nu_1\) be independent fair-bit laws on
+the 248 nonanchor sites of the first and second
+ordinary layers. Both allocations are disjoint from
+the nine anchors in each layer and the trailing
+depth-fifteen cover. At the primitive numerator
+\[
+ a=1720785906052565905912263808544637873656532594042593490031954
+\]
+the certified bounds are
+\[
+ 767<K(p-1)^2|\widehat\nu_0(a)|^2<768,\qquad
+ K(p-1)^2|\widehat\nu_0(a)\widehat\nu_1(a)|^2<10^{-150}.
+\]
+The first-layer law fails the one-digit sufficient
+test based on the maximum coefficient with defect
+budget one. The second layer suppresses this
+particular exception. The two-layer assertion
+concerns the displayed frequency.
+
+The [fixed-point verifier](verify_erdos404_prime257_depth16_high_conductor.py)
+forms the actual factorial products at the stated
+boundary and encloses each squared Bernoulli
+factor as in the six-layer comparison. It multiplies
+the intervals for the two layers before rounding
+to retain the bound at the smaller scale.
+
 ## Independent early-layer corrections at 257
 
 **Proposition (A repaired two-digit palette in the 1799-term window).**

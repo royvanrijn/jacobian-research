@@ -1169,3 +1169,399 @@ divisibility by \(p^{D+r-h}\) directly. By Stirling's
 formula, for fixed \(p,h\) a nontrivial uniform palette
 within such a terminal interval needs
 \(L\ge(\log p-o(1))r/\log r\).
+
+## What exact integer roots can supply
+
+**Proposition (Complete classification of ternary multiple integer roots).**
+Write \(W_j(X)=\prod_{i=1}^j(X+i)\) and let
+\(P(X)=\sum_j c_j W_j(X)\) be a nonzero finite signed difference
+with \(c_j\in\{-1,0,1\}\). Every multiple integer root is negative.
+At \(-m\), with \(t=X+m\), the possible polynomials up to sign are
+\[
+\begin{array}{c|l|c}
+ & P(X)&\text{multiplicity at }-m\\ \hline
+m\ge1 & W_m(X)t & 2\\
+m\ge1 & W_m(X)t(t+2)&2\\
+m\ge2 & W_{m-2}(X)t^2 &2\\
+m\ge2 & W_{m-2}(X)t^3 &3\\
+m\ge2 & W_{m-2}(X)t^2(t^2+2t-2)&2\\
+m\ge2 & W_{m-2}(X)t^2(t^2+t-1)&2.
+\end{array}
+\]
+Each form has only one multiple integer root.
+
+At positive integers each successive factorial weight grows by
+a factor at least two, so the last nonzero term dominates. At
+zero, \(n!>1+\sum_{j<n}j!\) for \(n\ge3\), by induction from
+\(n=3\). A signed sum equal to \(0\) or \(1\) thus uses only
+\(0!,1!,2!\). The nonzero zero sums give
+\(W_0-W_1=-X\) and \(W_2-W_1-W_0=X(X+2)\), up to sign.
+They have simple roots at zero.
+
+At \(-m\), terms with index at least \(m\) vanish. The
+others, read from index \(m-1\) backwards, are proportional
+to \((-1)^d/d!\) for \(0\le d<m\). For \(d\ge1\),
+\(\sum_{i>d}1/i!<1/d!\). Thus a nonempty cancellation must
+use the first two terms with equal signs, with no later
+reciprocal term. This is \(W_{m-2}+W_{m-1}\), up to sign,
+and is only possible when \(m\ge2\).
+
+If there is no such initial pair, factor out \(W_m\).
+The remaining polynomial is \(\sum_n\eta_n W_n(t)\).
+A multiple root requires its constant to vanish, giving
+the first two rows by the computation at zero. With
+the initial pair normalized to sign \(+1\), the polynomial
+has the form
+\[
+ W_{m-2}(X)t\left(1+(t-1)\sum_n\eta_n W_n(t)\right).
+\]
+Its multiple-root condition is \(\sum_n\eta_n n!=1\).
+The four coefficient triples on \(0!,1!,2!\) are
+\((1,0,0),(0,1,0),(-1,0,1),(0,-1,1)\). Substituting
+gives the four remaining rows. Their displayed factors
+determine the multiplicities and uniqueness.
+
+**Corollary (A two-digit limit at 257 for ternary multiple-root switches).**
+Let \(p=257\), \(p^r\mid N\), \(W<p^r\), and normalize
+the window by \((N-W)!\). If the signed difference of
+two masks in the window has an exact multiple integer
+root as a polynomial of the normalization index, its
+value at the actual boundary has valuation at most
+\(J(W-1)+2\). The cubic switch attains this bound when
+its centre is \(N-p\) and its three sites fit.
+
+Put \(A=N-W\) and \(d=W-m\), so the root centre
+in absolute index is \(Y=A+m=N-d\). The two
+first rows above have gain
+\[
+     v_p(d)+v_p(G(N-d))-J(d-1),
+          \qquad G\in\{1,t+2\},
+\]
+above the terminal valuation \(J(W-1)\). The last four
+rows have gain
+\[
+     2v_p(d)+v_p(G(N-d))-J(d+1),
+          \qquad G\in\{1,t,t^2+2t-2,t^2+t-1\}.
+\]
+Indeed the common factorials are \(Y!\) and
+\((Y-2)!\), respectively, and \(v_p(N-i)=v_p(i)\)
+for \(0<i<W\). The two quadratics have discriminants
+\(12\) and \(5\), both nonsquares modulo \(257\),
+as is verified by raising each to the power \(128\)
+and obtaining \(-1\). They contribute zero valuation.
+For \(g=v_p(d)\ge1\), one has
+\(J(d+1)\ge J(p^g)\ge3g-2\). Thus the early rows
+have gain at most two and the cubic gives equality
+at \(d=p\). At \(g=0\) the early gains are
+nonpositive. For the late rows, the \(t+2\) option
+uses the site \(Y+2\), so \(d\ge3\) and
+\(v_p(N-d+2)=v_p(d-2)\). If \(p\nmid d\) this
+is absorbed by \(J(d-1)\). If \(p\mid d\), it is
+zero and \(g-J(d-1)\le1\). The cubic is the
+identity
+\[
+     (Y-2)!+(Y-1)!+(Y+1)!=Y^3(Y-2)! .
+\]
+The bound concerns switches built from exact multiple
+integer roots. Modular coincidences at high precision
+can occur without such a root.
+
+**Proposition (Sharp coefficient cost of a high integer root).**
+For coefficients \(c_j\in\mathbb Z\) with \(|c_j|\le B\),
+the largest multiplicity of an integer root of a
+nonzero finite \(\sum_j c_j W_j(X)\) is
+\[
+                (1+o(1))\frac{\log B}{\log\log B}
+                    \qquad (B\longrightarrow\infty),
+\]
+uniformly over the location of the root and the degree.
+More precisely, if \(B_h\) is the smallest coefficient
+bound allowing multiplicity at least \(h\), then
+\[
+                \log B_h=h\log h-h\log\log h+O(h).
+\]
+
+Let \(\ell\) be the earliest nonzero coefficient at a
+root \(X=-m\), where \(m\) is now any integer. Set
+\(t=X+m\), \(D=m-\ell-1\), and
+\(Q(t)=P(t-m)/W_\ell(t-m)\). In the residual basis
+the first factor is \(t-D\), so \(Q(D)=c_\ell\ne0\).
+The removed prefix has only simple roots. If the
+residual order is \(h\) and \(|D|\ge K\ge2\),
+integer divisibility gives \(|D|^h\mid c_\ell\),
+hence \(h\le\log B/\log K\).
+
+For \(|D|<K\), take the first integer \(k\ge K\)
+with \(Q(-k)\ne0\). The roots at \(0\) and
+\(-K,\ldots,-(k-1)\) give
+\(k^h(k-K)!\mid Q(-k)\).
+The positive integer \(k+D\) bounds the number
+of nonvanishing specialized factors, whose absolute
+values decrease from \(k+D\) down to one. Hence
+\[
+  |Q(-k)|<3B(k+D)!,
+  \qquad k^h\le3B(2k)^{2K}.
+\]
+Write \(h_0\) for the desired total multiplicity
+and take \(K=\lceil h_0/\log h_0\rceil\) for large
+\(h_0\).
+In either case above, \(h\ge h_0-1\) gives
+\[
+  \log(3B)\ \ge\ (h_0-1-2K)\log K-2K\log2
+       =h_0\log h_0-h_0\log\log h_0-O(h_0).
+\]
+For the matching upper bound on \(\log B_{h_0}\),
+use \((X+1)^{h_0}\). Its coefficients in the
+\(W_j\) basis are the Stirling numbers of the second
+kind with signs, by expanding powers in the falling
+factorial basis at \(-X-1\). They are bounded by the
+Bell number \(\mathcal B_{h_0}\). The generating
+function \(\exp(e^z-1)=\sum_{n\ge0}\mathcal B_n z^n/n!\)
+counts labelled partitions by their blocks. Its
+coefficients are nonnegative, so with
+\(z=\log h_0-\log\log h_0>0\) it gives
+\[
+ \log\mathcal B_{h_0}\le
+   \log(h_0!)+e^z-1-h_0\log z
+   \le h_0\log h_0-h_0\log\log h_0+O(h_0).
+\]
+This proves the refined estimate and the claimed
+asymptotic for the maximal multiplicity.
+
+## Weighted bounds for centered recurrence powers
+
+**Proposition (Operator-norm limit for promoted centered power rows).**
+
+Fix \(p=257\), \(p^r\mid N\), \(1\le W<p^r\), and put
+\(F=J_p(W-1)+r\). Write
+\[
+  w_d=(N-1-d)!/(N-W)!,\qquad 0\le d<W .
+\]
+The following bound concerns weighted matrices whose individual rows come from
+one centered recurrence power. It allows arbitrary overlap between those rows.
+
+### Exact coefficients
+
+For any integers \(c,d\), with \(0\le d<W\), and \(k\ge1\), let
+\(\delta=d-c\). In the rising-factorial basis, the coefficient of degree \(j\) in
+\((Y+\delta)^k\) is
+\[
+       a_j(k,\delta)=\frac1{j!}\sum_{i=0}^j(-1)^i
+                            {j\choose i}(\delta-i)^k.
+\]
+Indeed, substitute \(Y=-i\) into the rising-factorial basis and use ordinary
+binomial inversion. The coefficients are integers, for example by
+multiplication by \(Y+\delta\) from degree zero. At \(Y=N-d\), the \(j\)-th
+rising factorial times \(w_d\) equals \(w_{d-j}\). For \(j>d\), extend the
+factorial definition to negative reverse indices. Those weights have valuation
+at least \(F\), since their factorial products contain \(N\). Thus the row
+\(C_{c,d,k}\) with coefficient \(a_j\) on site \(d-j\) for
+\(0\le j\le\min(k,d)\) realizes \((N-c)^k w_d\pmod{p^F}\).
+Only \(c\equiv0\bmod p\) is considered, so the scalar multiplier is promoted.
+
+Fix any finite set of such rows and nonnegative weights \(\omega_C\).
+Merge duplicate rows with the same virtual value by adding their weights.
+Let \(A\ne0\) have rows \(\sqrt{\omega_C}C\). For any numerator \(b\), the
+operator bound on the physical centered-square phase energy is
+\[
+ \sum_d\|b w_d/p^F\|^2
+  \ \ge\ \frac{1}{\|A\|_{\rm op}^2}
+          \sum_C \omega_C\|b(Cw)/p^F\|^2 .
+\]
+Here \(\|\cdot\|\) in a phase denotes distance to the nearest integer.
+Apply \(A\) to centered physical representatives to prove this bound.
+We show that its right side is at most
+\[
+                 \frac{2.2523}{4p}W+O(\log(W+2)).
+\]
+
+### Overlap across adjacent rows
+
+Take \(-128,\ldots,128\) as representatives of one period. Define rational
+\(x_j\) in that period as follows.
+On the negative side set \(x_{-128}=-1/128\), \(x_{-1}=1\), and for
+\(j=-127,\ldots,-2\) set
+\[
+ x_j=(-1)^{j+1}(1-|x_{j-1}|)/(-j).
+\]
+On the positive side set \(x_0=23/50\) and
+\(x_j=(1-x_{j-1})/j\) for \(1\le j\le127\).
+Set \(x_{128}=(1+x_{127})/129\).
+The three vectors \(v_1,v_2,v_3\) on physical indices \(d\) are the periodic
+sequence \(x_d\) restricted respectively to the zones with residues
+\([-128,-2]\), \(\{-1\}\), and \([0,128]\), zero elsewhere. Define
+\(B=\sum_{i=1}^3 v_i v_i^\top\). The exact finite checker establishes
+\[
+ \sum_{j=-128}^{128} x_j^2<2.252,\qquad
+ 1/130<|x_j|\le1.
+\]
+Consequently \(\operatorname{tr} B\le 2.252 W/p+O(1)\).
+
+For every \(1\le k\le8,\ |\delta|\le260,\ d\ge k\), the exact checker
+verifies \(C B C^\top\ge1\). This only depends on \(k\) and \(\delta\),
+since \(d-\delta=c\equiv0\bmod p\). For \(k=1,\ |\delta|\ge261,\ d\ge1\),
+the two terms are in orthogonal zones or have magnitude at least
+\(|\delta|/130-1>1\) after subtraction. Thus \(C B C^\top\ge1\) also there.
+
+For these rows the total weight is bounded by
+\[
+ \sum_{C\ {\rm tested}}\omega_C
+ \le \operatorname{tr}(B A^\top A)
+ \le \|A\|_{\rm op}^2\operatorname{tr}B .
+\]
+Dividing by \(\|A\|_{\rm op}^2\) and using centered squared phases at most
+\(1/4\) gives the asserted main contribution. This calculation directly
+allows rows from different centers to overlap on any physical index.
+
+### Remaining rows and the product exponent
+
+Every row separately contributes at most \(1/(4\|C\|_2^2)\), since
+\(\omega_C\|C\|_2^2\le\|A\|_{\rm op}^2\).
+Use \(a_0=\delta^k\) for \(|\delta|\ge2\). For the three remaining offsets,
+use
+\[
+ \begin{array}{c|c|c}
+ \delta & \text{coefficient} & \text{magnitude}\\ \hline
+ -1 & a_1 & 2^k-1\\
+ 0 & a_2 & 2^{k-1}-1\\
+ 1 & a_3 & \ge(2^k-4)/6 .
+ \end{array}
+\]
+For \(k\ge9\), these give a tail reciprocal squared-norm sum per center at most
+\[
+ \frac{8}{3\cdot2^{18}}\left(1+\frac{2}{17}\right)
+   +\frac{4}{3\cdot511^2}+\frac{4}{3\cdot255^2}
+   +\frac{12}{254^2}.
+\]
+The first term follows by geometric summation over \(k\) and an integral
+bound over \(|\delta|\ge2\). Each remaining one is a geometric sum, starting
+at the stated value when \(k=9\).
+For \(2\le k\le8,\ |\delta|\ge261\), use \(a_0\) again. Extending the
+sum to all \(k\ge2\) gives reciprocal squared-norm mass at most
+\(4/(3\cdot260^3)\) per center. The two displayed tail bounds add to
+less than \(0.0003\).
+
+For terminal truncation in the finite tests, the exceptional sites have
+\(d<8\). If \(c=0\), their virtual phase vanishes since \(J_p(d)=0\).
+If \(c\ne0\), one has \(|\delta|\ge249\), and summing the bound from
+\(a_0\) over those finitely many \(d\), all \(c\ne0\), and all \(k\ge1\)
+costs \(O(1)\). For \(k\ge9\), the only stated bounds lost to truncation
+would have \(d<3\) and \(|\delta|\le1\); these force \(c=0\), so their
+virtual phases also vanish.
+
+There are \(W/p+O(1)\) promoted centers within the physical interval.
+Centers outside have tail mass \(O(\log(W+2))\) altogether. For
+\(|\delta|\ge2\) sum over powers using \(1/(\delta^2-1)\) and then sum
+\((1+|\delta|)^{-2}\) over pairs of an inside site and an outside center.
+There are at most \(2\min(W,h)\) pairs at distance \(h\) even if all
+outside integers are counted. The offsets \(\delta=-1,0,1\) add only
+\(O(1)\) across outside centers. This proves the claimed total upper bound.
+
+For fair physical bits, the decay inequality with centered square energy is
+\(\log \Phi\le-\pi^2\sum_d\|b w_d/p^F\|^2\).
+Even with that larger conversion constant, these particular weighted
+operator certificates can give an exponent of at most
+\[
+        \frac{\pi^2\,2.2523}{4p}W+O(\log W),
+        \qquad
+        \frac{\pi^2\,2.2523}{4p}<\frac{\log p}{p-1}.
+\]
+The final strict inequality follows from \(\pi<22/7\) and the first four
+positive terms of the series for \(\log 2\) about \(1/3\), since \(p>2^8\).
+The first term in the
+[wide-window pointwise target](ERDOS_404_PROJECTED_TERMINAL_ROWS.md#a-one-digit-lift-without-a-separate-fine-palette)
+is \((\log p)W/(p-1)\) with error \(O_p(r)\).
+The direct power rows fall short of that target.
+
+The fixed-anchor allocation also permits a bound on
+the exact Jensen exponent obtained from this aggregate
+energy. For \(p\mid W\) the nine reserved offsets
+correspond to residues \(-1-j\bmod p\) in the reverse
+coordinate. Restrict \(B\) to the available sites.
+Its trace is below \(2.211W/p+O(1)\), by the same
+finite check, and its quadratic forms on the legal
+rows are unchanged. Including the same tails gives a
+bound \(E\le 2.2113W/(4p)+O(\log(W+2))\) for the
+centered-square energy certified by these rows.
+For \(n\ge0.9W\) available sites, the convex function
+\(f(x)=-2\log\cos(\pi\sqrt{x})\) on \(0\le x<1/4\)
+gives the Jensen exponent \(nf(E/n)\) from this
+aggregate energy. Convexity follows since
+\(\tan y/y\) is increasing. Using \(\cos y\ge1-y^2/2\)
+and \(-\log(1-z)\le z/(1-z)\), the exponent given
+by the certificate is at most
+\[
+   \frac{\pi^2 E}{1-\pi^2 E/(2n)}.
+\]
+Substituting the bounds on \(E\) and \(n\) gives
+a leading coefficient still below \(\log(257)/256\),
+as checked with rational upper and lower bounds.
+This limits the exponents obtained from the direct
+power rows and their aggregate norm estimate.
+
+Run the exact finite check with
+
+~~~sh
+python3 research/factorial/verify_erdos404_centered_power_dual.py
+~~~
+
+**Proposition (Large coefficients for centered powers reaching short phase orders).**
+Fix \(p\) and \(0<\epsilon<1/2\), and use the same
+notation for direct power rows at \(p^r\mid N\).
+Take \(W<p^r\). Among the promoted rows with
+nonzero centre \(0<c<W\), restrict to those whose
+virtual phase at a primitive numerator has order
+\(p^j\) with \(1\le j\le h\le(1/2-\epsilon)r\).
+The total centered squared phase energy that any
+weighted operator certificate obtains from these
+rows is at most \(p^{-2\epsilon r+o(r)}\), uniformly
+in the boundary and the width.
+
+Write \(s=v_p(c)\ge1\). The exact phase order gives
+\(ks=r+J(d)-j\). To bound the coefficient norm
+evaluate \((Y+\delta)^k\) at \(Y=0\) and at \(Y=-m\),
+for \(0\le m\le d\). The latter evaluation in the
+rising factorial basis uses only degrees at most
+\(m\), so truncating at \(d\) leaves it unchanged.
+Its functional has Euclidean norm less than \(2m!\)
+by the sum of the squares of the reciprocal factorials.
+Thus, for \(M_0=\max(|\delta|,|\delta-m|)\),
+\[
+        \|C_{c,d,k}\|_2\ \ge\ M_0^k/(2m!).
+\]
+We show \(\log_p\|C_{c,d,k}\|_2\ge
+ks-o(r+J(d))\) uniformly. Set \(s_0=\sqrt{\log_p r}\).
+
+For \(s\ge s_0\) and \(d\le p^s/2\), the constant
+coefficient \(\delta^k\) already gives the estimate,
+since \(c\ge p^s\). Otherwise for \(s\ge s_0\) take
+\(m=\min(d,\lfloor k/\log(k+2)\rfloor)\).
+Then \(\log m!=O(k)\). If \(m=d\), we have
+\(M_0\ge c\ge p^s\). If \(m<d\), the inequality
+\(ks\ge J(d)\ge\lfloor d/p\rfloor\) and \(d>p^s/2\)
+give \(k\gg_p p^s/s\). Now \(M_0\ge m/2\) and
+\(\log_p m\ge s-O_p(\log(s+2))\). In both cases
+the loss is \(o(ks)\).
+
+For \(s<s_0\) and \(\max(c,d)\le p^{2s_0}\), take
+\(m=d\), so \(\log d!=o(r)\) and \(M_0\ge p^s\).
+Otherwise take the same minimum as above.
+If \(m=d\) then \(M_0\ge\max(c,d)/2>p^{2s_0}/2\).
+If \(m<d\) then \(m\gg_p r/(s_0\log r)\) since
+\(ks\ge r-h\), so \(M_0\ge m/2\gg_p p^{2s_0}\).
+The loss \(O(k)\) from \(m!\) in these last cases
+is absorbed by the stronger bound on \(M_0\).
+This proves the uniform coefficient estimate.
+
+For each \(c,d\) at most \(h\) exponents \(k\) yield
+the prescribed short orders. A row contributes
+at most \(1/(4\|C_{c,d,k}\|_2^2)\) after operator
+normalization. There are fewer than \(p^r\) centres,
+and \(\sum_{d\ge0}p^{-(2-o(1))J(d)}=O_p(1)\).
+Consequently their total gives at most
+\[
+        p^{r-2(r-h)+o(r)}\le p^{-2\epsilon r+o(r)}.
+\]
+The estimate includes overlapping rows. The
+centre \(c=0\) has exact-zero specialization and
+belongs to the earlier exact-relation bound.

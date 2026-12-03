@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Certify a terminal Fourier witness and compare two 104-site laws."""
+"""Certify depth-sixteen Fourier witnesses and compare several allocations."""
 
 import argparse
 from decimal import Decimal, ROUND_CEILING, ROUND_FLOOR, localcontext
@@ -21,12 +21,12 @@ ROOT_ERROR = 2 * TERMS + 4
 AVERAGE_ERROR = 2 * P * (ROOT_ERROR + 3)
 
 
-def factorial_products(parameter):
-    """Global normalization by (N-W)! at N=p^16 times the parameter."""
+def factorial_products(parameter, width=WIDTH, order=ORDER):
+    """Normalize the factorial weights by (N-width)! at N=p^16*parameter."""
     boundary = P**16 * parameter
     result = [1]
-    for j in range(1, WIDTH):
-        result.append(result[-1] * (boundary + j - WIDTH) % ORDER)
+    for j in range(1, width):
+        result.append(result[-1] * (boundary + j - width) % order)
     return result
 
 
@@ -160,6 +160,35 @@ def calibrate(pi_scaled, weights):
         raise ValueError("the 248-site law missed the one-digit pointwise threshold on the tested row")
 
 
+def check_wide_witness(pi_scaled):
+    width = 10*P
+    order = P**25
+    parameter = 77_845_938_229_076_950_718
+    numerator = 1720785906052565905912263808544637873656532594042593490031954
+    if not 0 < numerator < order or numerator % P == 0 or parameter % P == 0:
+        raise ValueError("the wide witness is not primitive at an exact depth-sixteen boundary")
+    weights = factorial_products(parameter, width, order)
+    layers = []
+    for layer in (0, 1):
+        first = layer*P
+        sites = [weights[first+j] for j in range(P) if j not in ANCHORS]
+        if len(sites) != 248 or gcd(order, *sites) != P**layer:
+            raise ValueError("incorrect wide witness valuation or allocation")
+        layers.append([root(numerator*w % order, order, pi_scaled) for w in sites])
+    factor = P**24 * (P-1)**2
+    lo, hi = fair_squared(layers[0])
+    if not 767*SCALE < factor*lo <= factor*hi < 768*SCALE:
+        raise ValueError("the wide witness missed the asserted one-layer bounds")
+    print("Width 2570, first layer, squared amplitude times threshold factor", interval(factor*lo, factor*hi))
+    _, second_hi = fair_squared(layers[1])
+    if second_hi * 10**153 >= SCALE:
+        raise ValueError("the independent second layer missed the asserted upper bound")
+    # Multiply the scaled intervals before rounding to keep the extra precision.
+    if hi * second_hi * factor * 10**150 >= SCALE**2:
+        raise ValueError("the second layer did not suppress the matched frequency")
+    print("First two layers, scaled squared amplitude < 1e-150 at the same frequency.")
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--parameter", type=int, default=0,
@@ -169,5 +198,6 @@ if __name__ == "__main__":
     pi_scaled = pi_midpoint()
     weights = factorial_products(args.parameter)
     check_terminal(pi_scaled, args.parameter, weights)
+    check_wide_witness(pi_scaled)
     if args.calibrate:
         calibrate(pi_scaled, weights)
