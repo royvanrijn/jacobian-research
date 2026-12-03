@@ -1307,7 +1307,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Unrestricted balanced three-cell simplex optimality and uniqueness through 3081/4000 | Internal result | open | [Source](../plurality-stability/THREE_CELL_MEAN_CAPPED_SINE_FLOOR.md) |
 | Suspended replay: The mean-capped interval comparison reaches 1541/2000 | Partial result | open | [Source](../plurality-stability/THREE_CELL_MEAN_CAPPED_SINE_FLOOR.md) |
 | Unrestricted balanced three-cell simplex optimality and uniqueness through 1541/2000 | Internal result | open | [Source](../plurality-stability/THREE_CELL_MEAN_CAPPED_SINE_FLOOR.md) |
-| Suspended replay: The coupled sine comparison proves simplex optimality and uniqueness at 31/40 | Partial result | open | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_775.md) |
+| Suspended replay: The coupled sine comparison proves simplex optimality and uniqueness at 31/40 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_LARGER_RESERVE.md) |
 | Explicit endpoint reserves suffice for two adjacent correlation joins | Internal result | open | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_COMPARISON.md) |
 | Suspended replay: Both endpoint profile comparisons retain the relative reserve 1/500 | Partial result | open | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_LARGER_RESERVE.md) |
 | The enlarged endpoint reserves certify the entire intervening band | Internal result | open | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_LARGER_RESERVE.md) |
@@ -1324,7 +1324,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | The actual annular crossing tolerance permits a shorter launch and widens the exact near-one interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_LAUNCH_FORCE_MARGIN.md) |
 | Joint Gaussian score-cycle bounds exclude neighborhoods of all nonsimplex two-annulus grid colorings | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BALANCED_COMPRESSED_WINNERS.md) |
 | A joint conditional centroid penalty reduces the compatible compact-core Hermite cutoffs | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONDITIONAL_CENTROID_PENALTY.md) |
-| The balanced tilted resolvent bounds the first raw moment and vector mean jointly | Internal result | open | [Source](../plurality-stability/THREE_CELL_BALANCED_TILTED_RESOLVENT.md) |
+| The balanced tilted resolvent bounds the first raw moment and vector mean jointly | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BALANCED_TILTED_RESOLVENT.md) |
 | The Euclidean translation mode determines the inverse-gap order of pairwise angular compensation | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ANGULAR_TRANSLATION_OBSTRUCTION.md) |
 | Compressed scores give rigorous balance-price estimates and price-free spatial cuts | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BALANCED_COMPRESSED_WINNERS.md) |
 | Area-based orientation and shorter force collars enlarge the near-one interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_AREA_ALIGNMENT.md) |
@@ -1367,6 +1367,9 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Common winner prices and shared transport support exclude two high-rate masked families | Internal result | open | [Source](../plurality-stability/THREE_CELL_SQ1_COMMON_PRICE_MASKS.md) |
 | Tapered shell gluing widens the fully composed near-one simplex interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_TAPERED_SHELL.md) |
 | The reflected-curvature join proves unrestricted simplex optimality through 19/25 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_REFLECTED_JOIN_76.md) |
+| The live mean-cap and reflected-curvature comparison prove global simplex optimality through 1527/2000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_REFLECTED_JOIN_7635.md) |
+| The exact reflected score floor improves the fully composed near-one simplex interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_TAPERED_SHELL.md) |
+| Corrected relative radial reserve 1/500 at 31/40 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_LARGER_RESERVE.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 

@@ -2,19 +2,16 @@
 """Replay the exact scalar budget for tapered near-one annular gluing."""
 from fractions import Fraction as F
 from inspect import getsource
+from math import factorial
 from unittest.mock import patch
 
 import check_three_cell_near_one_area_alignment as aa
 from check_three_cell_near_one_launch_force_margin import revise_once
 
-def main():
-    """Check every new scalar guard at the largest noise length."""
+def check_composition(n, mismatch, root, far_patch, selection, kernel_coefficient):
+    """Check the localized launch, gluing and pinning at one noise length."""
     ten=aa.ten
-    n=818
     e=ten(-n)
-    mismatch=F(31,10)*ten(-276)
-    root=F(177,100)*ten(-138)
-    far_patch=ten(-62)
     assert (3*ten(133))**2*e<mismatch**2
     assert root**2>mismatch
 
@@ -52,7 +49,6 @@ def main():
     assert F(21, 5)-3*alpha > 4
     assert alpha < F(1, 32) and 4*ten(-27) < aa.BINARY_ALPHA
 
-    selection=ten(130)
     W=selection/10
     taper=selection/100
     D=ten(3)
@@ -68,7 +64,7 @@ def main():
     assert 3*R*e<ten(-17) and pivot+e*R/8<F(1,2)
     assert nu*Q+eta*Q**2<F(1,4)
     regret_factor=628560*Q**2+36*ten(5)*Q+640
-    pinning_loss=regret_factor*(20000*(nu+2*eta*Q)+20*eta)
+    pinning_loss=regret_factor*(kernel_coefficient*(nu+2*eta*Q)+20*eta)
     assert pinning_loss < F(499,1000) < F(1,2)
     excitation=e*(pivot+e*R)+price
     slope=aa.LAUNCH_SLOPE
@@ -115,8 +111,35 @@ def main():
     assert 1460*ten(16)*target<ten(-33)
     assert root_pin<target/2
     assert 16*A<target**2
-    print("Inherited localization, longer shell and tapered pinning pass at e <= 10^-818.")
+    print(f"Inherited localization, the longer shell and tapered pinning pass at e <= 10^-{n}.")
     print("The pinned-cut square root is below 51*10^-54.")
+
+
+def check_weighted_interaction():
+    """Verify the rational constants in the Euclidean interaction estimate."""
+    x = F(3, 2)
+    assert 2 * F(199, 500)**2 * F(22, 7) < 1
+    gaussian_integral = sum(
+        (-1)**j * x**(2*j+1) / (2**j * factorial(j) * (2*j+1))
+        for j in range(6)
+    )
+    assert F(199, 500) * gaussian_integral > F(43, 100)
+    exp_one_lower = sum(F(1, factorial(j)) for j in range(4))
+    assert 27 / (4 * exp_one_lower) < F(8, 5)**2
+    threshold = F(3, 4)
+    margin = F(43, 200)
+    thin = 4 * threshold / (3 * margin)
+    deep = 1 / margin
+    assert 4 * F(8, 5) * (thin + deep) == F(2560, 43) < 60
+
+
+def main():
+    ten = aa.ten
+    check_composition(818, F(31, 10)*ten(-276), F(177, 100)*ten(-138),
+                      ten(-62), ten(130), 20000)
+    check_weighted_interaction()
+    check_composition(816, F(31, 10)*ten(-275), F(557, 100)*ten(-138),
+                      ten(-61), ten(136), 60)
 
 
 if __name__=="__main__":

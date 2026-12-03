@@ -11,8 +11,10 @@ Gaussian simplex optimality and uniqueness for
                    1-\tfrac12\,10^{-1636}\le\rho<1 .
                                                                \tag{TG1}
 \]
-The sharp asymptotic balanced low-influence voting bound
-holds throughout this interval.
+The exact reflected score estimate in (TG6)–(TG8) extends this
+interval to \(1-\tfrac12\,10^{-1632}\le\rho<1\). The sharp
+asymptotic balanced low-influence voting bound holds throughout
+the larger interval.
 
 [Previous numerical composition](THREE_CELL_NEAR_ONE_LAUNCH_FORCE_MARGIN.md)
 · [Weighted shell and pinning, WP2–WP5](THREE_CELL_NEAR_ONE_WEIGHTED_TRIPOD_PINNING.md)
@@ -354,6 +356,98 @@ The absorption coefficient in (TG5) is less than
 \(0.499\) at \(e=10^{-818}\). With these same scales,
 the next decade requires a stronger weighted pinning
 estimate or a smaller support radius.
+
+
+## Sharper weighted pinning and the larger composed interval
+
+The factor \(20000\) in (TG5) can be replaced by \(60\). With the
+same launch radius and a longer taper, the complete comparison gives
+unrestricted optimality and uniqueness of the regular balanced
+three-cell simplex in every dimension \(d\ge2\) for
+\[
+                       1-\tfrac12\,10^{-1632}\le \rho<1 .
+                       \tag{TG6}
+\]
+The low-influence balanced voting transfer applies throughout this
+interval with the same hypotheses as in (TG1).
+
+Let \(Y\) denote the comparison tripod, \(U\) the compactly
+perturbed partition, \(d=1_U-1_Y\), and \(L_{\rm reg}\) the
+Euclidean simplex score regret. Fix a transfer from \(i\) to \(j\)
+and use normal and tangential coordinates \((t,s)\) with \(t\ge0\)
+in \(Y_i\). Then \(s\ge-t/\sqrt3\). Reflect the kernel in the
+pair line and restrict its normal integral to target coordinate
+\(u\ge t\). On that range the tangential Gaussian probability
+of \(Y_i\) is at least \(1/2\), since \(s\ge-u/\sqrt3\).
+Integrating the difference of the two normal densities from
+\(t\) to infinity gives the regret floor
+\(\frac12[\Phi(2t)-1/2]\). In particular,
+\[
+ \ell_{ij}(t,s)\ge \frac{43}{200}\min(4t/3,1).
+ \tag{TG7}
+\]
+Use concavity of \(\Phi\) on the positive half-line and
+\(\Phi(3/2)-1/2>43/100\). The latter follows by integrating the
+degree-five Taylor lower bound for \(\exp(-x^2/2)\) in the variable
+\(x^2/2\), with \(\phi(0)>199/500\).
+
+For each unordered pair \(e\), let \(F_e\) be the indicator of
+transfers in either direction across that pair. Split it at
+normal depth \(H=3/4\). Write \(L_{e,s}\) and \(L_{e,d}\) for the
+thin and deep loss and \(\alpha_0=43/200\).
+If the thin portion of a fiber has length \(a\), its integral of
+absolute normal depth is at least \(a^2/4\), by filling an
+interval centered at the pair line. By (TG7) this bounds the squared
+fiber-length integral by \(4H L_{e,s}/\alpha_0\).
+Let \(K\) be the planar Gaussian kernel of covariance \(3I/2\).
+The normal factor of \(K\) is bounded by \(1/\sqrt{3\pi}<1/3\).
+Tangential \(L^2\) contraction bounds the squared \(K\)-energy norm
+of the thin part by \(4H L_{e,s}/(3\alpha_0)\).
+Planar \(L^2\) contraction bounds the squared \(K\)-energy norm of
+the deep part by \(L_{e,d}/\alpha_0\).
+Cauchy–Schwarz after adding the two energy norms gives
+\[
+   \langle F_e,K*F_e\rangle
+   \le \frac{1+4H/3}{\alpha_0}(L_{e,s}+L_{e,d}).
+\]
+
+In the layer-cake comparison, use
+\(|d(x)\cdot d(y)|\le \sum_i |d_i(x)||d_i(y)|\) to bound the
+quadratic correction. The pointwise bound
+\(|z|G(z)\le(8/5)K(z)\) follows by maximizing the ratio in \(|z|\).
+For each label \(i\), \(|d_i|=\sum_{e\ni i}F_e\).
+Apply convolution by the Gaussian square root of \(K\) to each
+\(F_e\). The sum of the three squared sums of incident values
+is at most four times the sum of their squares, by the
+two terms at each vertex and two vertices per edge. Consequently
+\[
+ \iint |x-y|G(x-y)|d(x)\cdot d(y)|\,dx\,dy
+ \le \frac{2560}{43}L_{\rm reg}<60 L_{\rm reg}.
+ \tag{TG8}
+\]
+The estimate covers transfers to the spectator label. The linear
+part of (WP2) and the score-regret conversion in (TG5) still apply.
+
+To compose (TG6), use the same \(R=(401/100)10^{469}\) and
+\(Q=21R/80\). At \(e=10^{-816}\) the coarse bound is
+\(d\le3.1\cdot10^{-275}\), with \(\sqrt d<5.57\cdot10^{-138}\).
+The far binary patch length is \(10^{-61}\). Its phase-depth and
+orientation bounds hold with the same density floor.
+In the selection of the good shell use intervals of length
+\(4\cdot10^{136}\) and half-width \(W_{\rm sh}=10^{135}\).
+The disjoint interval count \(R/(800\cdot10^{136})\) and local
+energy budget \(48000\cdot10^{136}E/R\) follow as before on
+\([R/4,13R/50]\). The taper length is \(10^{134}\).
+The arm and taper inclusion estimates give the same support
+radius \(Q\). The larger shell meets the same separation bounds.
+The checker verifies the modified absorption bound with left side
+below \(0.499\), the launch and force bounds, and
+\(\sqrt{\mathcal J(U)}<51\cdot10^{-54}\).
+The physical chart and exterior conditions thus hold with the
+same tolerances as in (TG1), and (R23) concludes the proof.
+For noise lengths below \(10^{-1023}\) the previously composed
+interval applies. The decade checks and remaining inequalities
+on the intervening range have the same monotonicity as in (TG1).
 
 ~~~sh
 python3 research/plurality-stability/check_three_cell_near_one_tapered_shell.py

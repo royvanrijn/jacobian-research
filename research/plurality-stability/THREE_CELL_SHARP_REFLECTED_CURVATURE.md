@@ -1,11 +1,9 @@
-# Reflected Hermite curvature for the join to \(39/50\)
-
-**Replay status.** The radial endpoint reserves and interval claims using the projected clipping or higher-tilt mean bank are pending corrected replay. [Finite arithmetic audit](THREE_CELL_RADIAL_INTERVAL_ARITHMETIC_AUDIT.md)
-
+# Reflected Hermite curvature on \([31/40,39/50]\)
 
 Balanced three-cell simplex optimality and uniqueness hold
-for all \(0<\rho\le39/50\). The join from \(31/40\) uses the
-proved endpoint reserves \(1/500\) and \(10^{-5}\).
+throughout \([31/40,39/50]\). The join uses the corrected
+[reserve \(1/500\) at \(31/40\)](THREE_CELL_PROFILE_SINE_LARGER_RESERVE.md)
+and [reserve \(10^{-5}\) at \(39/50\)](THREE_CELL_PROFILE_SINE_78.md).
 The curvature estimate retains the sign of the ray flux,
 reflection of the aligned arcs, and a single joint angular
 estimate across the first five Hermite degrees.
@@ -161,14 +159,14 @@ where the actual directed curvature bound used for the chord
 is \(C<8.819094\).
 The chord coefficient \(4\cdot0.000446\) is strictly
 less than \((\sqrt{1/500}+\sqrt{10^{-5}})^2\).
-Consequently the endpoint archives give strict deficit throughout
-\([31/40,39/50]\) for every nonconstant balanced width profile.
-The constant-width angular equality case, planar dimension reduction
-and the adjoining lower interval yield unrestricted simplex
-optimality and uniqueness up to rotations, relabelling and null sets
-for every \(0<\rho\le39/50\) in every \(d\ge2\).
-Gaussian-to-discrete transfer gives the sharp asymptotic
-balanced low-influence voting bound throughout the joined range.
+Consequently the corrected endpoint comparisons give strict deficit
+throughout \([31/40,39/50]\) for every nonconstant balanced width
+profile. The constant-width angular equality case and planar
+dimension reduction give unrestricted simplex optimality and
+uniqueness up to rotations, relabelling and null sets on this band
+in every \(d\ge2\). Gaussian-to-discrete transfer gives the sharp
+asymptotic balanced low-influence voting bound for the same
+correlations.
 
 [Directed reflected-curvature checker](check_three_cell_sharp_reflected_curvature.py)
 
