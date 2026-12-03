@@ -103,3 +103,160 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-sta
 
 [Checker](check_three_cell_adverse_modal_slice.py)
 · [Directed receipt](three_cell_adverse_modal_slice_verification.json.xz)
+
+
+## Keeping the modal coefficient in the signed matrix
+
+In the same normalization and with the same balanced reference, let
+\(\pi\) be the retained dyadic modal price from the tangent check
+above and set \(a_*=a_q-3\pi/14\). Every balanced width profile with
+\[
+           |\langle p-b,\varphi\rangle_H-a_*|\le 24/1000
+\]
+has aligned-arc stability below the simplex value by more than
+\(1/100000\) throughout \([7799/10000,7801/10000]\).
+Under the additional condition (AM1), the deficit exceeds \(1/2000\)
+at \(r=39/50\) and \(1/3000\) throughout the band.
+The shifted ball contains the radius-\(1/100\) ball about the original
+center \(a_q\). At the single rate \(39/50\), the larger concentric
+ball of radius \(7/250\) has deficit greater than \(1/100000\) with
+only ordinary balance. By independent circular rearrangement the
+same bounds apply to actual partitions with these widths.
+
+In the proof of (AM4), allow the modal moment \(a\) of a scalar
+variation \(h\) to be nonzero. Its ordinary mean remains zero.
+For the cell coefficient vector \(v\), the two probe moments of the
+component off the cell span now equal \((0,a)-B^\mathsf T v\).
+Thus the norm bound in \(H'\) gives
+\[
+ \|h\|_{H'}^2-\langle v,Mv\rangle
+ \ \ge\
+ v^\mathsf T(I-M)v+
+ \big((0,a)-B^\mathsf T v\big)^\mathsf T D^{-1}
+                         \big((0,a)-B^\mathsf T v\big).
+                                                               \tag{AM5}
+\]
+Here \(D\) is the same positive diagonal upper bound on the two-probe
+defect used in the replay of (AM4). In particular (AM5) also applies
+if the actual two-probe defect is singular. One can see this by
+testing the residual against all linear combinations of the two
+probes and maximizing the resulting quadratic lower bound on
+its squared norm.
+
+Use the same point matrices and interval-error charges in (AM4).
+Write \(Z\) for the matrix checked there, \(m_0\) for the point
+vector of overlaps of the modal probe with the cell span,
+\(d_1\) for its defect bound, and \(\delta=1/20\) for the
+rounding loss. The inequality for the perturbed square now has
+\(x=a-m_0^\mathsf T v\), while its error remains a linear form in
+\(v\). Consequently the same diagonal error suffices. The resulting
+test matrix, including a modal charge \(c_i\) for the corresponding label, is
+\[
+ \begin{pmatrix}
+ Z & -(1-\delta)m_0/d_1\\
+ -(1-\delta)m_0^\mathsf T/d_1 & (1-\delta)/d_1+c_i
+ \end{pmatrix}\succeq0 .
+                                                               \tag{AM6}
+\]
+Its directed LDL pivots are positive for
+\(c=(15/16,11/16,11/16)\). Combining with the original absolute
+part of the Hessian bound gives an upper Taylor coefficient
+\(\kappa_i\|h_i\|_H^2+c_i|a_i|^2\) for each label.
+All outside radial errors and the diagonal charges from (AM3)
+retain their original bounds.
+
+The variations satisfy \(\sum_i h_i=0\) at each radius, so the
+modal coefficients sum to zero as well. If a diagonal weight
+has entries \(d_i\), its largest eigenvalue on the centered label
+plane is
+\(\bar d+\sqrt{\sum_i(d_i-\bar d)^2/6}\), as follows from the
+trace and determinant of its compression. Use this formula
+on the \(\kappa_i\) and on the \(c_i\) separately. Their
+directed centered bounds are below \(0.606\) and \(0.855\),
+respectively.
+
+The positive radial head also has a small exact cross coefficient.
+For its finite feature operator \(C\), put \(G=C^*C\), and use
+the retained trial vector \(u\) giving
+\(\varphi=C u/\sqrt{u^\mathsf T G u}\). Writing \(v_0=G u\),
+\[
+ q_\varphi=\frac{|v_0|^2}{u^\mathsf T G u},\qquad
+ \eta=\frac{v_0^\mathsf T G v_0}{u^\mathsf T G u}-q_\varphi^2
+       =\|CC^*\varphi-q_\varphi\varphi\|_H^2 .
+\]
+On the balanced, modal-zero complement use the bound \(6/5\)
+for \(CC^*\). Absorb the mixed term by
+\(2\sqrt\eta\,|a|\|h-a\varphi\|_H
+\le (3/100)\|h-a\varphi\|_H^2+(\eta/(3/100))|a|^2\).
+The resulting radial head bound is
+\[
+ Q(h)\le \tfrac{123}{100}\|h\|_H^2
+                  +\bigl(q_\varphi-\tfrac{123}{100}
+                            +\eta/(3/100)\bigr)|a|^2 .
+\]
+The replay bounds the final coefficient by \(22/15\).
+The three Hessian estimates and the adverse subtraction therefore
+retain the negative quadratic of the priced tangent while charging
+the modal deviation directly:
+\[
+ F(p)-F(q)-dF(q)[p-q]
+       \le -\tfrac1{10}\|p-q\|_H^2
+                      +\tfrac73\,|\langle p-q,\varphi\rangle_H|^2.
+                                                               \tag{AM7}
+\]
+In particular the coefficient \(7/3\) uses the same modal probe in
+the signed kernel and the positive radial head.
+
+Replay the original priced triangle support with penalty \(3/20\).
+Write \(b_0\) for its upper bound after subtracting \(S_{\rm arc}(b)\).
+Keeping the signed modal price, the resulting upper bound for
+\(a=\langle p-b,\varphi\rangle_H\) is
+\[
+ b_0+\pi\cdot(a-a_q)+\tfrac73 |a-a_q|^2
+       =b_0-\tfrac3{28}|\pi|^2+\tfrac73|a-a_*|^2 .
+\]
+The replay bounds this by less than \(-1/2000\) on the radius-\(24/1000\)
+ball. It also checks \(3|\pi|/14+1/100<24/1000\).
+Since (AM1) makes \(F(p)\ge S_{\rm arc}(p)\), this proves the
+larger conditional deficit at the center rate.
+
+To transfer the result to arbitrary balanced profiles in the
+modal ball, put \(X=S_{\rm arc}(p)-S_{\rm arc}(b)\) at the
+center rate and \(Y=Q(p-b)-\mu\|p-b\|_H^2\) with \(\mu=999/500\).
+The full-row upper bound used for (AM1) gives
+\[
+ X\le d\bigl[Q(p-b)-(2-\tau)\|p-b\|_H^2\bigr]\le dY,
+ \qquad d=1-r^2,
+\]
+where \(\tau\) is the original omitted positive trace bound.
+The common factor \(d\) comes from scaling both radial measures
+\(d\nu=d\,dn\) and the original Mehler row's factor \(1/d\).
+In particular this inequality holds for the aligned-arc objective
+before making any assumption about its sign.
+The priced bound is \(X+Y<-1/2000\), so
+\((1+1/d)X<-1/2000\). This gives the center-rate deficit
+\(d/(2000(1+d))\) on the whole modal ball.
+[Signed scalar upper form (GH4)](THREE_CELL_GLOBAL_SCALAR_THROUGH_HALF.md)
+· [Full-row bound on the positive trace](THREE_CELL_FULL_ROW_TILT_COMPARISON.md#centering-in-the-full-row-norm)
+
+For a fixed balanced profile the sum of the nonconstant Hermite
+weights of the aligned-arc indicators is \(2/3\), as for the
+simplex, whether or not those indicators overlap. For
+\(r\le781/1000\) each slope is in
+\([0,(8/3)(781/1000)^3]\), by maximizing \(m r^{m-1}\).
+The absolute difference of the slopes is at most the length
+of that interval. In particular the entire radial-width comparison is
+bounded above by
+\[
+ \frac{d}{1+d}\left[b_0-\frac3{28}|\pi|^2
+                      +\frac73|a-a_*|^2\right]
+              +\frac83(781/1000)^3|r-39/50|
+\]
+for \(r\le781/1000\). The replay verifies the stated strict
+deficits on the band and on the larger center-rate ball.
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_adverse_modal_schur.py
+~~~
+
+[Modal Schur checker](check_three_cell_adverse_modal_schur.py)

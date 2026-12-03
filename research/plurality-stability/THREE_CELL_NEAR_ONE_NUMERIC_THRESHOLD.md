@@ -25,9 +25,13 @@ Accounting for how close the physical junction lies to zero further gives
 \[
            1-\tfrac12\,10^{-21000}\le\rho<1.                    \tag{NT5}
 \]
-The local chart and weighted balance repair give the current interval
+The local chart and weighted balance repair give
 \[
            1-\tfrac12\,10^{-6720}\le\rho<1.                     \tag{NT6}
+\]
+A shorter physical chart gives the current interval
+\[
+           1-\tfrac12\,10^{-5980}\le\rho<1.                     \tag{NT7}
 \]
 
 ## Cutoff and order of choices
@@ -288,6 +292,24 @@ endpoint. Substituting \(e=\sqrt{2(1-\rho)}\) gives (NT6).
 · [Local chart calibration (LC1)–(LC2)](THREE_CELL_NEAR_ONE_LOCAL_CHART_FIT.md)
 · [Short collar and composed budgets (SC1)–(SC2)](THREE_CELL_NEAR_ONE_SHORT_COLLAR.md)
 
+## Composition on the shorter physical chart
+
+At \(0<e\le10^{-2990}\), (PSR4) gives mismatch at most
+\(10^{-1200}\). This supplies the physical \(B_{24}\) chart
+entrance in (SP1)–(SP2) and the separate exterior confinement.
+The same bound and phase density place the actual physical
+junction within \(10^{-592}\) of zero. The recomputed launch at
+noise-coordinate radius \(10^{1174}\) uses that junction bound
+in the midpoint-density estimate, and the local fit gives the
+prescribed score and stress inputs.
+
+The shortened annulus retains the buffer at each end of the
+cutoff transition, so the relative comparison keeps the two
+positive coefficients in (R23). For a maximizing partition its
+core and exterior energies vanish. This gives (NT7) at the
+endpoint and at every larger rate.
+[Short physical chart and composition (SP1)–(SP2)](THREE_CELL_NEAR_ONE_SHORT_PHYSICAL_CHART.md)
+
 ## Ambient dimension and the voting consequence
 
 Existence and dimension reduction follow from Heilman–Tarter,
@@ -295,10 +317,10 @@ Lemma 2.3 and Theorem 1.9, with three positive prescribed masses
 at positive correlation. Every optimizer is cylindrical over a
 planar optimizer after rotation and null changes. Its planar
 partition is balanced and satisfies the previous proof. This gives
-the stated Gaussian optimum and equality throughout (NT6).
+the stated Gaussian optimum and equality throughout (NT7).
 [Heilman–Tarter](https://arxiv.org/abs/2011.05583)
 
-For any fixed \(\rho\) in (NT6) and any \(\epsilon>0\), there
+For any fixed \(\rho\) in (NT7) and any \(\epsilon>0\), there
 are \(D\) and \(\tau>0\) such that every balanced
 \(f:[3]^m\to\Delta_3\) under the uniform product measure with every
 degree-\(D\) influence at most \(\tau\) has
@@ -311,7 +333,7 @@ The product noise retains each vote with probability \(\rho\)
 and resamples it uniformly otherwise. Isaksson–Mossel,
 Theorem 7.1, gives an ordinary Gaussian partition of the same
 masses whose stability differs by at most \(\epsilon\).
-Apply (NT6) and their Lemma 7.3, which identifies the plurality
+Apply (NT7) and their Lemma 7.3, which identifies the plurality
 limit with the regular simplex stability. The condition on
 ordinary influences implies the stated degree-\(D\) condition.
 [Isaksson–Mossel](https://arxiv.org/pdf/0903.3362)
@@ -322,7 +344,9 @@ density, so they do not carry a minimum-density loss over the
 whole bounded region. In (NT3) the coarse localization budget fixes the cutoff.
 The microscopic launch and the final geometric comparison have
 slack at that noise length. In (NT4), the observation radius for the microscopic chart drives the launch
-scale and the flattened replacement budget. In (NT6) the coarse fit is
-again the limiting budget. The middle range from the lower certificate
-to the near-one interval remains open.
+scale and the flattened replacement budget. In (NT7) the coarse fit is
+again the limiting budget. In (NT7) the physical chart has less density loss.
+The microscopic launch and its force and replacement errors now determine the
+cutoff. The middle range from the lower certificate to the near-one interval
+remains open.
 [Exact scalar margins](check_three_cell_numeric_near_one.py)

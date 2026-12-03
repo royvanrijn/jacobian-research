@@ -307,3 +307,148 @@ at both ends of the rate interval used in the proof.
 Thus the fixed probe certifies a full stability improvement greater than \(1/4000\) over the independent split at \(A=T\). A sign comparison for distant partitions remains open.
 
 [Directed scalar checks](check_three_cell_fixed_adaptive_split_probe.py)
+
+## The noise Gram matrix underlying layer probes
+
+Let $C$ range over a measurable partition of the base space. For fixed
+$q_C\in[0,1]$ satisfying $\sum_C\gamma(C)q_C=1/3$, the auxiliary layers
+$B=\bigcup_C C\times[-z_C,z_C]$, with $2\Phi(z_C)-1=q_C$, give a probe
+using the common spatial variables alone. Put
+$U_C=\langle 1_C,T_r1_E\rangle$ and
+$\kappa(q)=\int_{-\Phi^{-1}((1+q)/2)}^{\Phi^{-1}((1+q)/2)} W\,d\gamma_1$.
+Then $\langle 1_E,T_rk_B\rangle=\sum_C\kappa(q_C)U_C$. Thus the linear
+score test at an incumbent has a minimizing layer probe by selecting the
+lowest third of $W(Z)U_C/\gamma(C)$ under the panel probabilities. The
+layer masses can be rounded to feasible rationals and frozen. This cuts
+using integrated scores from the same spatial assignment rather than
+estimating each spectator independently.
+
+The strength of such fixed probes has an exact limitation. Let $V$ be
+the span of the panel indicators and all base Hermites through degree
+$N$, including the constant. Write $P$ for the scalar projection onto
+$V$ in the Gaussian noise quadratic form, and let
+$\widetilde g_0=(Pa,(1-Pa)1_{\{z>0\}},(1-Pa)1_{\{z<0\}})$ in the same
+label coordinates as $g_0$. For any layer probe this is the projection
+of $g_0$ onto the product subspace containing $g_B$ and all Hermites
+through total degree $N$. The full discrepancy decomposes as
+\[
+ \|g_B-g_0\|_r^2=\|g_B-\widetilde g_0\|_r^2
+                          +(1+h)(p_k-\|Pa\|_r^2).
+\]
+The factor $1+h$ counts the spectator and the two auxiliary sign weights.
+The second term is orthogonal to the product-space Hermite head.
+Substituting in (AS1) gives
+\[
+\begin{split}
+ S_r(g_0)+2\langle g_B-g_0,T_rg_0\rangle
+    +\sum_{n=1}^N r^n\|\Pi_n(g_B-g_0)\|_2^2
+ &\le S_r(g_B)-(1+h)(p_k-\|Pa\|_r^2).               \tag{AS8}
+\end{split}
+\]
+The degree-zero discrepancy vanishes by balance. In particular every
+fixed layer-probe cut (AS2) follows from the individual Bessel inequality
+$p_k\ge \|Pa\|_r^2$ and the fixed competitor's upper bound. Even in a
+relaxation with a positive Bessel deficit $\|Pa\|_r^2-p_k$, a probe with
+$U_r-S_r(g_B)\ge(1+h)(\|Pa\|_r^2-p_k)$ supplies no exclusion.
+
+The common Bessel inequality can be imposed without optimizing a probe.
+Let $Q_C$ be the panel indicator with its Hermite head through degree
+two removed, and let $K_{CD}=\langle Q_C,T_rQ_D\rangle$. For each label
+retain the common residual measurements $Z_{Ck}=\langle Q_C,T_rf_k\rangle$,
+and the residual label Gram matrix $G_{k\ell}=\langle Qf_k,T_rQf_\ell\rangle$,
+where $Q$ projects away the head. Then
+\[
+ G\succeq Z^{\mathsf T}K^\dagger Z .                  \tag{AS9}
+\]
+This is the simultaneous Bessel inequality in the noise norm.
+The individual diagonal inequalities imply (AS8) for $N\le2$, using
+the same head weights throughout. For a finite directional relaxation,
+each chosen label vector $v$ gives the second-order cone
+$\|K^{\dagger/2}Zv\|_2^2\le v^{\mathsf T}Gv$. At a fixed kernel, $K$ uses
+the same panel-pair Gaussian integrals as the spatial model. The probe
+bound therefore diagnoses a missing label-resolved energy constraint.
+Replacing the fixed output $g_B$ by one that varies with the actual
+partition is needed for additional contact information once this common
+projection is exact.
+
+## Shape-dependent layer exchanges
+
+The layer construction can instead preserve the spectator outside two
+auxiliary windows. Let $H,L$ be disjoint sign-symmetric auxiliary sets
+with the same Gaussian mass. Fix a partial matching from high-window
+panels $C$ to low-window panels $D$ of the same base Gaussian mass.
+Write $q_C=\int_C a/\gamma(C)$. Replace the spectator assignment on
+$C\times H$ by $q_D$ and on its matched $D\times L$ by $q_C$, leaving it
+equal to $a$ elsewhere. Split the complementary assignment by the sign
+of $z$ as in $g_0$, and call the resulting fractional competitor $g'$.
+Each pair preserves spectator mass. Sign reflection then gives both
+other labels mass $1/3$. The choice of matching can be made from an
+incumbent and held fixed, with $q_C$ still given by the candidate's
+individual panel masses.
+
+The ordinary optimum also bounds this fractional competitor. The
+balanced fractional set is weakly compact, and compactness of $T_r$
+makes its energy weakly continuous. If a fractional maximizer has two
+labels bounded below on a set of positive mass, split a subset into
+two equal-mass pieces, then vary those two label fractions with opposite
+signs on the pieces. Both signs of a sufficiently small variation are
+feasible. Strict positive definiteness increases the average of their
+energies, so a fractional maximizer is ordinary.
+
+Define $A_C=\langle 1_C a,T_r1_E\rangle$ and $w_J=\int_J W\,d\gamma_1$
+for $J=H,L$. Using the scores of $g_0$ and exact mass preservation as in
+(AS1) gives
+\[
+ S_r(g')-S_r(g_0)
+ =2\sum_{(C,D)}\bigl[w_H(A_C-q_D U_C)+w_L(A_D-q_C U_D)\bigr]
+                          +\|g'-g_0\|_r^2.             \tag{AS10}
+\]
+The coefficients $A_C$ use the assigned slice's score integral from the
+same labelled variables. This gain involves products of the shared
+panel masses and score integrals. The construction retains candidate
+information outside the matched panels, so (AS8)'s fixed-output
+argument does not apply.
+
+For a base Hermite $H_\alpha$, let $b_{J,\alpha}$ be the integral against
+$H_\alpha$ of the base spectator change in window $J$. For example,
+$b_{H,\alpha}=\sum_{(C,D)}(q_D\int_C H_\alpha-\int_C aH_\alpha)$.
+Put $\chi_J=1_J(e_k-1_{\{z>0\}}e_j-1_{\{z<0\}}e_\ell)$ and
+$M_{I,J}=\langle\chi_I,T_r\chi_J\rangle$ in the auxiliary space. Then
+\[
+ \|g'-g_0\|_r^2\ge
+    \sum_{|\alpha|\le2}r^{|\alpha|}b_{\alpha}^{\mathsf T} M b_{\alpha}.
+                                                              \tag{AS11}
+\]
+This keeps all auxiliary degrees for each base Hermite. The retained
+norm uses only the existing local Hermite assignments and bivariate
+one-dimensional Gaussian probabilities. Its contribution is a convex
+quadratic in the local masses and moments after freezing the matching.
+
+### Matched floating-point screening
+
+Eight representative boxes were selected from the original-root broad
+frontier, half by shallow depth and half by fixed seed. At both $0.85$
+and $0.90$ the unsigned spatial cone with actual-rate pair transport
+was feasible in all 16 cases. Adding the diagonal cap (AS4) and then
+the individual and pair probes of (AS9) preserved feasibility. The
+score-quantile layer probes at the default capped solutions and the
+shape-dependent tests (AS10)–(AS11) produced no positive margins.
+For the shape-dependent test the best retained score-plus-norm margin
+was about $-0.00039$. The matching was chosen by the linear score gain
+with optional unmatched panels, before evaluating the norm term.
+
+An adversarial check froze the default layer probe for each label and
+maximized the tangent affine violation over the same capped cone.
+Fourteen of sixteen cases then exhibited positive numerical violations,
+up to about $0.099$. This diagnoses feasible extreme states that the
+kernel consistency tests missed. Every tested box retained feasible points.
+The common projected-energy inequality explains why these fixed-output
+probes cannot supply independent contact restrictions once their tested
+energy subspace is enforced. Four matched solves with the signed
+regression rows also kept feasible default states and supplied no
+positive score-quantile violation.
+
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python research/plurality-stability/three_cell_adaptive_split_cone_pilot.py --unsigned --samples 8 --workers 4
+
+[Floating-point matched pilot](three_cell_adaptive_split_cone_pilot.py) ·
+[Matched point results and input archive hashes](three_cell_adaptive_split_cone_experiment.json)

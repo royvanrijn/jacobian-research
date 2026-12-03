@@ -91,20 +91,19 @@ every admissible dimension.
 
 ## Replayed correlation interval
 
-Nine rational slabs cover
-\([763/1000,6113/8000]=[0.763,0.764125]\).
+Twenty-five rational slabs cover
+\([763/1000,6121/8000]=[0.763,0.765125]\).
 The fixed-field replays verify the exact adjoining endpoints
 and bound the largest comparison norm by \(1.995761340<1.999\).
-The preceding adjoining comparisons extend unrestricted
-balanced three-cell simplex optimality and uniqueness to
-every \(0<\rho\le6113/8000\).
+Together with the preceding adjoining comparisons, this gives
+unrestricted balanced three-cell simplex optimality and
+uniqueness for every \(0<\rho\le6121/8000\).
 
-A separate slab verifies the same comparison and equality
-conclusion at the isolated rate \(\rho=153/200=0.765\),
-with norm at most \(1.974683031\) after 55 gain updates.
+A separate point calculation at \(\rho=153/200\) uses 55
+gain updates and reaches norm at most \(1.974683031\).
 Using the same continuous first bound and supplementary
 moment rows without (AV2) stalls at this rate after
-87 updates. The intervening open interval remains unresolved.
+87 updates.
 
 [Directed rate checker](check_three_cell_ellipsoidal_additive_phase.py)
 · [Supplementary moment receipt](three_cell_additive_phase_moments.json)

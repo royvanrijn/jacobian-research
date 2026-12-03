@@ -1,0 +1,286 @@
+{
+  "scope": "Floating-point screening at point correlations on representative original-root boxes",
+  "solver": "Clarabel 0.11.1",
+  "adversarial_iterations": 1,
+  "maximum_probe_rounds": 4,
+  "unsigned": true,
+  "seed": 20261203,
+  "archive_sha256": {
+    "three_cell_signed_contact_band_frontier_broad_verification.json.xz": "0ce59e7d6aefe7c57537acfa906161a2e4e4ea5ca6986725dfb82f46062f430d",
+    "three_cell_signed_contact_signed_transfer_verification.json.xz": "2f7125f11777cfbbf4b40845dd6664e5fffb1e45521e0420d3333a13a91b5c52"
+  },
+  "results": [
+    {
+      "path": "0010200011",
+      "rate": 0.85,
+      "baseline": "Solved",
+      "initial_stability_cap_excess": -0.005054703428868046,
+      "cap": "AlmostSolved",
+      "rounds": [
+        {
+          "violation": -0.16732007567648502,
+          "cuts": 0
+        }
+      ],
+      "stateful_swap_margin": -0.01225799393098409,
+      "adversarial_probe_margin": -0.030931398591174712,
+      "gram_violation": -0.0071767080228558565,
+      "gram": "AlmostSolved"
+    },
+    {
+      "path": "0010200011",
+      "rate": 0.9,
+      "baseline": "AlmostSolved",
+      "initial_stability_cap_excess": -0.006193577991877641,
+      "cap": "AlmostSolved",
+      "rounds": [
+        {
+          "violation": -0.24060508891552848,
+          "cuts": 0
+        }
+      ],
+      "stateful_swap_margin": -0.012085106273933499,
+      "adversarial_probe_margin": 0.023673944795914233,
+      "gram_violation": -0.04264058062615147,
+      "gram": "Solved"
+    },
+    {
+      "path": "0010200111",
+      "rate": 0.85,
+      "baseline": "Solved",
+      "initial_stability_cap_excess": -0.004073765265679152,
+      "cap": "AlmostSolved",
+      "rounds": [
+        {
+          "violation": -0.14528407851839753,
+          "cuts": 0
+        }
+      ],
+      "stateful_swap_margin": -0.01042236055327006,
+      "adversarial_probe_margin": 0.02070411314982889,
+      "gram_violation": -0.01650891899730094,
+      "gram": "Solved"
+    },
+    {
+      "path": "0010200111",
+      "rate": 0.9,
+      "baseline": "Solved",
+      "initial_stability_cap_excess": -0.0060404863979783285,
+      "cap": "Solved",
+      "rounds": [
+        {
+          "violation": -0.23338516996886569,
+          "cuts": 0
+        }
+      ],
+      "stateful_swap_margin": -0.011700866815438804,
+      "adversarial_probe_margin": 0.06097440216228068,
+      "gram_violation": -0.053427013738358994,
+      "gram": "Solved"
+    },
+    {
+      "path": "0011200010",
+      "rate": 0.85,
+      "baseline": "Solved",
+      "initial_stability_cap_excess": -0.005085474016760905,
+      "cap": "AlmostSolved",
+      "rounds": [
+        {
+          "violation": -0.16821816650004437,
+          "cuts": 0
+        }
+      ],
+      "stateful_swap_margin": -0.00965565206381764,
+      "adversarial_probe_margin": -0.031175437855158243,
+      "gram_violation": -0.006971610872025867,
+      "gram": "AlmostSolved"
+    },
+    {
+      "path": "0011200010",
+      "rate": 0.9,
+      "baseline": "AlmostSolved",
+      "initial_stability_cap_excess": -0.006343000914580732,
+      "cap": "AlmostSolved",
+      "rounds": [
+        {
+          "violation": -0.24037778310089686,
+          "cuts": 0
+        }
+      ],
+      "stateful_swap_margin": -0.01237459467129065,
+      "adversarial_probe_margin": 0.02367222497824797,
+      "gram_violation": -0.04270282578137997,
+      "gram": "Solved"
+    },
+    {
+      "path": "0011200110",
+      "rate": 0.85,
+      "baseline": "Solved",
+      "initial_stability_cap_excess": -0.004078853667585591,
+      "cap": "Solved",
+      "rounds": [
+        {
+          "violation": -0.14521542340085095,
+          "cuts": 0
+        }
+      ],
+      "stateful_swap_margin": -0.010519464086362174,
+      "adversarial_probe_margin": 0.020701610033788637,
+      "gram_violation": -0.01638474804326436,
+      "gram": "Solved"
+    },
+    {
+      "path": "0011200110",
+      "rate": 0.9,
+      "baseline": "Solved",
+      "initial_stability_cap_excess": -0.0060426014225758995,
+      "cap": "Solved",
+      "rounds": [
+        {
+          "violation": -0.23469338881306548,
+          "cuts": 0
+        }
+      ],
+      "stateful_swap_margin": -0.011723595553807586,
+      "adversarial_probe_margin": 0.061046913542775014,
+      "gram_violation": -0.05332545473757734,
+      "gram": "Solved"
+    },
+    {
+      "path": "011021011120513170300111210111210011210011",
+      "rate": 0.85,
+      "baseline": "Solved",
+      "initial_stability_cap_excess": -0.006167408528239826,
+      "cap": "Solved",
+      "rounds": [
+        {
+          "violation": -0.08108727879951783,
+          "cuts": 0
+        }
+      ],
+      "stateful_swap_margin": -0.011880534844745105,
+      "adversarial_probe_margin": 0.05872620757603777,
+      "gram_violation": -0.01755920957364987,
+      "gram": "Solved"
+    },
+    {
+      "path": "011021011120513170300111210111210011210011",
+      "rate": 0.9,
+      "baseline": "Solved",
+      "initial_stability_cap_excess": -0.00504123329186662,
+      "cap": "AlmostSolved",
+      "rounds": [
+        {
+          "violation": -0.11073813433998526,
+          "cuts": 0
+        }
+      ],
+      "stateful_swap_margin": -0.009998316734178891,
+      "adversarial_probe_margin": 0.08539688263887207,
+      "gram_violation": -0.026357522593090488,
+      "gram": "AlmostSolved"
+    },
+    {
+      "path": "0111210110205031700110210010210011200010",
+      "rate": 0.85,
+      "baseline": "Solved",
+      "initial_stability_cap_excess": -0.007898115445754111,
+      "cap": "Solved",
+      "rounds": [
+        {
+          "violation": -0.09955611810425105,
+          "cuts": 0
+        }
+      ],
+      "stateful_swap_margin": -0.014956624695891596,
+      "adversarial_probe_margin": 0.07019503948925322,
+      "gram_violation": -0.025033672160199014,
+      "gram": "Solved"
+    },
+    {
+      "path": "0111210110205031700110210010210011200010",
+      "rate": 0.9,
+      "baseline": "Solved",
+      "initial_stability_cap_excess": -0.007144831061270396,
+      "cap": "Solved",
+      "rounds": [
+        {
+          "violation": -0.12292027982941928,
+          "cuts": 0
+        }
+      ],
+      "stateful_swap_margin": -0.013465666953729138,
+      "adversarial_probe_margin": 0.09876789189691024,
+      "gram_violation": -0.03140406451644523,
+      "gram": "Solved"
+    },
+    {
+      "path": "011120011121513140600110210010200110210010",
+      "rate": 0.85,
+      "baseline": "Solved",
+      "initial_stability_cap_excess": 0.0030293850670203293,
+      "cap": "Solved",
+      "rounds": [
+        {
+          "violation": -0.0805441097710301,
+          "cuts": 0
+        }
+      ],
+      "stateful_swap_margin": -0.00038799977798487095,
+      "adversarial_probe_margin": 0.03309189243953818,
+      "gram_violation": -0.004336400810909934,
+      "gram": "Solved"
+    },
+    {
+      "path": "011120011121513140600110210010200110210010",
+      "rate": 0.9,
+      "baseline": "Solved",
+      "initial_stability_cap_excess": 0.003198880170745766,
+      "cap": "Solved",
+      "rounds": [
+        {
+          "violation": -0.1022529980346332,
+          "cuts": 0
+        }
+      ],
+      "stateful_swap_margin": -0.0005808044935210477,
+      "adversarial_probe_margin": 0.06298583549510302,
+      "gram_violation": -0.008048724264581898,
+      "gram": "AlmostSolved"
+    },
+    {
+      "path": "011021011120503171300111200011210111210111",
+      "rate": 0.85,
+      "baseline": "Solved",
+      "initial_stability_cap_excess": -0.0046229764796762995,
+      "cap": "AlmostSolved",
+      "rounds": [
+        {
+          "violation": -0.09635560288180199,
+          "cuts": 0
+        }
+      ],
+      "stateful_swap_margin": -0.01096228461126919,
+      "adversarial_probe_margin": 0.053260562990169735,
+      "gram_violation": -0.015046461536587175,
+      "gram": "Solved"
+    },
+    {
+      "path": "011021011120503171300111200011210111210111",
+      "rate": 0.9,
+      "baseline": "Solved",
+      "initial_stability_cap_excess": -0.004437782069013518,
+      "cap": "AlmostSolved",
+      "rounds": [
+        {
+          "violation": -0.12546246609010772,
+          "cuts": 0
+        }
+      ],
+      "stateful_swap_margin": -0.009816484663022929,
+      "adversarial_probe_margin": 0.07881941982358927,
+      "gram_violation": -0.02162630939272389,
+      "gram": "Solved"
+    }
+  ]
+}

@@ -1258,6 +1258,14 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | The additive angular reserve extends the balanced direct comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADDITIVE_PHASE_COMPARISON.md) |
 | The direct balanced three-cell comparison reaches 6113/8000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADDITIVE_PHASE_COMPARISON.md) |
 | Balanced low-influence three-candidate plurality attains the limiting optimum through 6113/8000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADDITIVE_PHASE_COMPARISON.md) |
+| The additive angular reserve closes the interval through the former isolated anchor | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADDITIVE_PHASE_COMPARISON.md) |
+| The direct balanced three-cell comparison reaches 6121/8000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADDITIVE_PHASE_COMPARISON.md) |
+| Balanced low-influence three-candidate plurality attains the limiting optimum through 6121/8000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADDITIVE_PHASE_COMPARISON.md) |
+| The signed Schur comparison excludes a larger modal ball across a correlation band | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADVERSE_MODAL_SLICE.md) |
+| A shorter physical chart preserves the relative comparison with less density loss | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_SHORT_PHYSICAL_CHART.md) |
+| The balanced three-cell near-one theorem holds on a wider explicit interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_NUMERIC_THRESHOLD.md) |
+| The linear midpoint error for a binary graph is controlled by its relative cut and signed volume | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_SHORT_PHYSICAL_CHART.md) |
+| A common noise Gram bound subsumes the fixed layer cuts | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADAPTIVE_PAIR_SPLIT.md) |
 | An adaptive spectator reassignment strengthens the independent split cut | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADAPTIVE_PAIR_SPLIT.md) |
 | A fixed reflected-strip probe combines three explicit Mehler scores | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADAPTIVE_PAIR_SPLIT.md) |
 | The planar centroid deficit gives an explicit quadratic perimeter stability bound | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_PACKED_SCORE_ROUNDING.md) |
