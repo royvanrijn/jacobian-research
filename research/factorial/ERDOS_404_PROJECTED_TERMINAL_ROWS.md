@@ -1248,6 +1248,109 @@ which signed differences can be counted. Obtaining
 the needed high-digit diversity among those differences
 remains open.
 
+### Ordinary-layer doubled differences under deletions
+
+**Proposition (Singleton differences double every ordinary direction after deletions).**
+
+Let \(p=257\). Take any \(A\equiv0\bmod p\) and its ordinary
+\(p\)-site valuation layer \([A,A+p)\). Normalize by \(A!\).
+After deletion of any 51 sites, let \(X\) consist of the empty
+mask and every remaining singleton mask. For every nonzero
+residue \(d\bmod p\), \(X-X\) contains at least two residues
+modulo \(p^2\) above \(d\).
+
+The weight at offset \(j\) is \(P_j(A)\) for
+\(P_j(X)=\prod_{\ell=1}^{j}(X+\ell)\).
+With \(u=A/p\bmod p\), Taylor expansion gives
+\[
+           P_j(A)\equiv w_j+p u s_j\bmod p^2,
+           \qquad w_j=P_j(0),\quad s_j=P'_j(0).
+\]
+Use the recurrences \(w_j=jw_{j-1}\) and
+\(s_j=w_{j-1}+j s_{j-1}\), with moduli \(p^2,p\),
+respectively. The empty option has both values zero.
+
+Fix a nonzero coarse difference \(d\). The ordered edges are all
+pairs of vertices with coarse values \(x+d,x\). This is the
+blow-up of the directed \(p\)-cycle of coarse step \(d\), where
+\(m_x\) is the multiplicity of \(x\) in the undeleted choices.
+For any starting coarse class \(x_0\), match sites between each
+of these disjoint pairs of coarse classes:
+\[
+      (x_0+2kd,\,x_0+(2k+1)d),\qquad 0\le k<(p-1)/2.
+\]
+There are \(\min(m_{x_0+2kd},m_{x_0+(2k+1)d})\) matching
+edges in each pair. The best starting class gives a matching
+of size \(M_d\) in the full graph, with all edges disjoint
+at actual mask vertices.
+
+At the actual \(u\), label each edge by the high digit of
+its difference modulo \(p^2\). If its constant difference is
+\(d+p c\bmod p^2\) and its slope difference is \(s\bmod p\),
+its high color is exactly \(c+us\bmod p\).
+Let \(D_{d,u}\) be the largest size of a high color class among
+all full-graph edges. Deleting any one color removes at most
+\(D_{d,u}\) edges of the matching. For all \(d=1,\ldots,p-1\)
+and \(u=0,\ldots,p-1\), the exact replay gives
+\[
+             M_d\ge60,\qquad M_d-D_{d,u}\ge52.
+\]
+Thus at least one of the matching's edges of an alternative
+color survives any 51-site deletion. Because this holds for
+every designated color, the surviving graph cannot have only
+one color. Treating the empty choice as a deletable vertex in
+the bound only weakens the guarantee.
+
+The replay also certifies finer quantitative counts. If \(E_d\)
+is the full edge count and \(\Delta_d\) the maximum degree,
+then deletion of \(k\) sites leaves at least
+\[
+                  \max(E_d-k\Delta_d,M_d-k)
+\]
+edges. Dividing by \(D_{d,u}\) and rounding up gives the
+following uniform lower bounds for the number of distinct
+high colors:
+\[
+\begin{array}{c|rrrrrrrrrrr}
+k&0&4&8&12&16&20&24&32&40&48&51\\ \hline
+\#\text{colors}&23&21&18&15&12&9&6&4&3&2&2 .
+\end{array}
+\]
+
+The [replay](verify_erdos404_ordinary_affine_doubled.py) uses CPython 3.12.3.
+
+~~~sh
+python3 research/factorial/verify_erdos404_ordinary_affine_doubled.py
+~~~
+The script checks all 65,792 ordered choices of \((d,u)\).
+
+#### Combining ordinary layers
+
+The result propagates through any consecutive chain of ordinary
+layers, even with separate allowed deletions in the different
+layers. Use at most one auxiliary site per layer, or none.
+If the chain has \(L\) layers with successive valuation
+increments one, write their relative multipliers as \(p^j v_j\)
+with units \(v_j\), \(0\le j<L\). For any nonzero coarse
+direction modulo \(p^L\), process its difference
+from the low layer to the high. When the current residual
+has zero low digit, take the zero difference until the
+first nonzero low digit. When the current residual has a
+nonzero low digit, two local lifts differ by \(p\) times
+a unit. Subtracting these choices and dividing by \(p\)
+gives distinct next residuals modulo \(p\), so at least one
+remains nonzero. Continue that branch and retain the two
+lifts at the last layer. The unit \(v_j\) only permutes
+coarse digits and does not change the nonzero difference
+of the next options. Both physical masks use at most one
+site per layer because the layers are disjoint.
+
+The boundary parameters \(u\) need not match across layers.
+The coarse weights can be arbitrarily rescaled by the
+different units \(v_j\), and the sets of high colors can vary. The construction uses consecutive
+occupied valuations. Larger jumps still require a transfer
+through their missing valuations.
+
 ### Inherited deletions with one earlier terminal cover
 
 **Proposition (Pairwise terminal witnesses with bounded inherited deletions).**
@@ -1345,6 +1448,164 @@ therefore complete the strengthened inductive step.
 It must use legal auxiliary masks and a compatible
 palette, or provide a direct support test under the same
 allocations.
+
+### Shared budgets for blocks of depths
+
+**Proposition (Block-aged deletion budgets for multi-digit lifting).**
+Partition the depths beyond the certified base into successive
+intervals \([R_i,R_{i+1})\), with \(R_0=R+1\).
+At depth \(r\in[R_i,R_{i+1})\) always call the earlier
+cover at depth \(s=R_i-1\) at the same endpoint.
+Give the whole interval one site budget \(d_i(\ell)\) per
+reverse layer, with \(\sup_\ell\sum_i d_i(\ell)<a_0\) and
+zero budget in the frozen base tail. Inherited deletions
+have budget \(b_i(\ell)=\sum_{j>i}d_j(\ell)\).
+For a group of auxiliary choices, require that the union
+of their sites with the palette uses at most \(d_i(\ell)\)
+in each layer and misses the protected interior windows.
+Then all of those choices can share a coarse witness through
+depth \(s\). The unresolved fine group has order \(p^{r-s}\).
+
+For \(i=0\) the earlier terminal call uses the frozen base,
+where no sites may be deleted. For \(i>0\), its depth
+belongs to the preceding interval, with budget
+\(b_{i-1}=b_i+d_i\). Its protected smaller interior windows
+are also protected by the current call. At another endpoint,
+the corresponding reserved interval avoids the deleted sites
+and one calls the cover with empty inherited deletion. Strong
+induction in the numerical depth still handles interior
+boundaries from the current interval. In the prefix before
+the selected earlier terminal window, unreserved ordinary
+layers supply their digit after the allowed deletions.
+The window starts and carry cut are safe as in the
+one-digit schedule.
+
+At logarithmic interval lengths, \(r-s=O(\log r)\).
+In the carry argument the comparison exponent
+\(F-1\) becomes \(F-(r-s)\), still a positive constant
+fraction of \(U_r\) in the two width envelopes.
+The resultant comparison and guarded prefix masks
+therefore supply \(\exp(\Omega_p(\sqrt{U_r/r}))\)
+distinct compatible coarse carries. The high moment
+bound on full carry frequencies continues to hold.
+
+### Limits on a short terminal palette
+
+**Proposition (Sparse signed changes cannot supply a fine shift in a short tail).**
+Fix \(p\), \(1\le B<p\), \(A>0\), \(0<\alpha\le1\) and
+\(\epsilon>0\).
+At a positive boundary with \(p^r\mid N\), a signed
+combination of factorials using coefficients of magnitude
+at most \(B\) in the last \(r^A\) sites cannot be zero modulo
+\(p^{J(N-1)+s}\) and nonzero modulo \(p^{J(N-1)+r}\)
+for \(r^\alpha\le s<r\), unless it has at least
+\[
+                (\alpha-\epsilon)\frac{\log r}{\log\log r}
+\]
+changed sites, for all sufficiently large \(r\).
+The bound is uniform in the actual boundary parameter.
+
+Write the reverse distances from \(N-1\) as
+\(m=d_1>\cdots>d_k\ge0\), with nonzero coefficients \(c_i\).
+Normalize by \((N-1-m)!\) and specialize at \(N=0\).
+The signed values then are
+\[
+                   c_i(-1)^{m-d_i}\frac{m!}{d_i!}.
+\]
+The assumed coarse vanishing implies their sum is zero
+modulo \(p^s\): the actual valuation above the normalizing
+factorial is at least \(J(m)+s\), and the integer polynomial
+values agree modulo \(p^r\).
+If \(m\le B<p\) the specialized sum has bounded height, so
+it must be zero as an integer. In that case the normalized
+polynomial has factor \(N\) and \(J(m)=0\), so its actual
+value also vanishes through full precision.
+
+For \(m>B\), every nonempty specialized prefix is
+nonzero. All terms except the first are multiples of
+\(m\), and the first coefficient has magnitude at most
+\(B\). For the prefix \(S_t\) through \(d_t\), write
+\(L_t=m-d_t\). The integer height bound gives
+\[
+ v_p(S_t)\le L_t\log_p m+\log_p(Bk).
+\]
+Every subsequent term has valuation at least
+\(J(m)-J(d_{t+1})\ge L_{t+1}/p-1\).
+While the prefix bound is below \(s\), the assumed
+vanishing of the full specialized sum forces
+\[
+ L_{t+1}\le p\bigl(L_t\log_p m+\log_p(Bk)+1\bigr).
+\]
+Otherwise that prefix has strictly smaller valuation
+than every subsequent term.
+Starting at \(L_1=0\), the resulting prefix valuation
+bounds are \(O_{p,B}\bigl((1+\log k)(p\log_p m)^{k-1}\bigr)\).
+With \(m\le r^A\) and
+\(k\le(\alpha-\epsilon)\log r/\log\log r\), all are
+\(r^{\alpha-\epsilon+o(1)}<s\). The recurrence applies
+through the final prefix, contradicting its divisibility.
+
+**Corollary (A site-budget obstruction to palettes built from independent switches).**
+Suppose the bounded inherited schedule has total budget
+at most \(a_0\) per layer. With a one-depth schedule,
+at only \(o(R)\) of the depths in \([R,2R]\) can a
+nontrivial fine palette fit inside the last
+\(L(r)=o(r\log r/\log\log r)\) sites, for nondecreasing
+\(L\). The same statement holds for producing a doubled
+coarse difference using auxiliaries supported entirely in
+that tail, for \(p\ge3\).
+
+Indeed the sum of all the charged tail sites over
+\([R,2R]\) is at most \(a_0\lceil L(2R)/p\rceil\).
+A palette needs a difference with coefficients in
+\([-1,1]\) surviving above the coarse guard.
+Two distinct lifts of a difference give one with
+coefficients in \([-2,2]\), using at most twice the
+pairwise charged site count. Apply the sparse bound
+with \(s=r-1\) and \(\alpha=1/2\) in both cases.
+
+There is also a block-aged version. Let the block
+length \(h_i=R_{i+1}-R_i\) be \(o(R_i)\), with
+\(r_i=R_{i+1}-1\). Suppose a palette of at least
+\(p^{\theta h_i}\) fine shifts, for fixed \(\theta>0\),
+comes from adding independent, disjoint menus of at
+most a fixed \(B_0\ge2\) options each, in a single
+coarse fibre, at the deepest request \(r_i\) of each
+block. At least \(\theta h_i\log_{B_0}p\) menus must
+contribute two or more distinct fine options. Holding
+the other choices fixed shows that each such menu has
+a fine difference preserving the coarse guard at
+\(s_i=R_i-1\). If its sites lie in the polynomial
+terminal radius \(L(r_i)\), it needs
+\(\Omega(\log r_i/\log\log r_i)\) distinct sites
+by the sparse bound with \(\alpha=1/2\).
+The disjoint menus therefore charge
+\(\Omega(h_i\log r_i/\log\log r_i)\) sites to the block.
+Complete blocks with \(r_i\in[R,2R]\) have lengths
+summing to \(R+o(R)\). Charging by reverse layer shows
+that a uniform such schedule requires
+\(L(2R)=\Omega(R\log R/\log\log R)\).
+
+For \(p\ge3\), the same sparse bound gives a restriction
+on correlated palettes. Choose one witness mask per distinct fine shift
+in a fixed coarse fibre at \(r_i\). On \(n_i\) charged
+sites, these masks have Hamming distance at least
+\(D_i=\Omega(\log r_i/\log\log r_i)\) from one another.
+If the palette omits at most one fine shift, then disjoint
+Hamming balls give
+\[
+ (p^{h_i}-1)\sum_{j=0}^{\lfloor(D_i-1)/2\rfloor}\binom{n_i}{j}
+       \le 2^{n_i}.
+\]
+For \(L(r)\le Cr\), even correlated one-hole palettes
+require \(C>p\log_2(p)/a_0\). To see this, sum the
+logarithmic inequality over complete blocks up to a block
+endpoint \(r\). The binary lengths total at most
+\(a_0\lceil Cr/p\rceil\), while the terms
+\(h_i\log_2 p\) total \(r\log_2 p-O(1)\).
+The ball term eventually grows without bound in each
+block, while \(\log_2(1-p^{-h_i})\) is bounded below.
+The cumulative packing penalty excludes equality as well.
 
 ## Spectral bounds for missing targets
 
@@ -1495,6 +1756,59 @@ the current epoch the retained unit precision is
 \(r\) digits, while only \(O_p(r^2)\) recurrence
 edges fail. The estimate for the actual factorial
 coefficients needs information beyond those two controls.
+
+### Simultaneous witnesses with a smaller fine palette
+
+**Proposition (A fine-fibre collision bound with multiple compatible auxiliaries).**
+Work in the group of order \(Q=qM\) with fine subgroup
+\(H\) of order \(M\). Let \(S\subset H\) be a palette
+of size \(M-t\), \(1\le t<M\), on independent sites.
+Suppose any \(t+1\) auxiliary masks share a coarse
+witness at every coarse label after excluding those masks
+and the palette. Let \(\nu\) be a probability law on those
+masks. If every target in the support of a carry law
+\(\eta\) is missing, then
+\[
+ \sum_{\chi|_H\ne1}|\widehat\eta(\chi)\widehat\nu(\chi)|^2
+  \ \ge\ \left(\frac Mt-1\right)
+          \sum_{\chi|_H=1}|\widehat\eta(\chi)\widehat\nu(\chi)|^2.
+\]
+
+In fact the support of \(\theta=\eta*\widetilde\nu\)
+has at most \(t\) distinct lifts over each coarse label.
+Given \(t+1\) values \(z_i=x_i-a_i\) over one label,
+choose a common witness \(w\) for that label avoiding
+the auxiliary masks \(a_i\) and the palette. If
+\(z_i-w\in S\), then \(w+a_i+(z_i-w)\) represents the
+missing \(x_i\). Thus the \(t+1\) distinct shifts
+\(z_i-w\) would lie in \(H\setminus S\), which has only
+\(t\) points. This proves the support bound.
+By Cauchy–Schwarz in each fibre, the full collision of
+\(\theta\) is at least \(1/t\) times the collision of its
+coarse projection. Parseval gives the displayed inequality.
+
+For example, if \(E\) is the set of incomplete coarse
+labels, take \(\eta\) uniform on one missing target per
+label. The principal term on the right is one and
+twisted Parseval bounds the unweighted fine sum of
+\(\eta\) by \((M-1)q/|E|\). Therefore
+\[
+ |E|\le
+  \frac{t(M-1)}{M-t}\,q
+  \max_{\chi|_H\ne1}|\widehat\nu(\chi)|^2 .
+\]
+Alternatively use the actual carry law and its
+[frequency-prefix moments](ERDOS_404_RESULTANT_BRIDGE.md#high-fourier-moments-on-frequency-prefix-classes)
+to seek a weighted upper bound below \(M/t-1\).
+
+For \(S=\{0\}\) the palette uses zero sites and \(t=M-1\).
+The common witness then has to avoid \(M\) auxiliaries.
+A fixed auxiliary site pool within the deletion budget
+satisfies this availability requirement, since all the
+masks can be excluded simultaneously. A sufficient
+Fourier upper bound for the actual carry law is
+\(1/(M-1)\) on the sum on the left. The estimate on the
+actual factorial mask laws is still needed.
 
 ### The size of an edge set needed for a cycle argument
 

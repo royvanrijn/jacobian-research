@@ -1866,3 +1866,58 @@ The attenuation applies to each primitive numerator on an
 allocation compatible with one earlier cover. The remaining
 Fourier mass can still be large, and this estimate does not
 apply to arbitrarily overdivisible boundaries.
+
+**Corollary (A compatible loss on every fine shell with logarithmic depth blocks).**
+At \(257\), use the block-aged schedule with
+\(R_{i+1}-R_i=\lceil\log_p R_i\rceil\). Write
+\(h=r-(R_i-1)\) for the number of unresolved digits
+at a request in block \(i\).
+For large \(r\), there is an auxiliary layer at reverse
+distance \(d_r=\Theta_p(r/\log r)\) and a legal
+three-choice singleton law \(\nu\) on that layer with
+\[
+           \max_{\chi|_H\ne1}|\widehat\nu(\chi)|^2
+                     \le 1-p^{-C_p r/\log r}
+\]
+for a constant \(C_p>0\). Here \(|H|=p^h\) and this
+holds if \(v_p(N)=r+b\) with \(0\le b\le J(d_r)-h\).
+It includes exact jumps of every sufficiently large
+depth.
+
+Reuse the ordered unprotected reverse layers from
+the one-digit estimate. Give one such layer deletion
+budget two for each of 104 consecutive blocks, then
+move to the next layer. The total is at most 208 at
+any layer. The block index at depth \(r\) is
+\(\Theta(r/\log r)\): below \(\sqrt r\) there are
+at most \(\sqrt r\) blocks and above it the lengths
+are comparable to \(\log r\). The unprotected reverse
+layers have positive lower density, so the assigned
+distance has the asserted order. The proof of the
+one-digit estimate provides two sites and a quotient
+polynomial \(R_0(N)=w_k/w_i\) with \(R_0'(0)\) a unit.
+These sites depend on the deletion set and the boundary.
+
+Write \(F=e_*+r\) for the full exponent in the
+suffix. A character in fine shell \(j\), \(1\le j\le h\),
+has conductor \(p^{F-h+j}\). Since the two sites have
+valuation \(e_*-J(d_r)\), the virtual row
+\[
+   p^{J(d_r)-b-h+j-1}
+            \bigl(w_k-R_0(0)w_i\bigr)
+\]
+has valuation \(F-h+j-1\).
+The multiplier is integral by the bound on \(b\).
+Apply the sine inequality at that conductor and use
+the same law on the empty mask and two singleton
+masks for all shells. The squared-amplitude loss is
+at least
+\[
+ \frac{4\sin^2(\pi/p)}
+      {9p^{2J(d_r)}\bigl(1+R_0(0)^2\bigr)}.
+\]
+The bound \(\lvert R_0(0)\rvert\le(d_r+p)^{p-1}\)
+and \(J(d_r)\le d_r/(p-1)\) yield the stated exponent.
+The estimate controls the maximum on all fine shells
+in this boundary range. A bound on their aggregated
+weight is still required.
