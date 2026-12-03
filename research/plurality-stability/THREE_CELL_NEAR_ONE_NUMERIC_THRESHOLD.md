@@ -37,6 +37,11 @@ Weighted tripod pinning and the actual local Gaussian force scale give
 \[
            1-\tfrac12\,10^{-5080}\le\rho<1.                     \tag{NT8}
 \]
+Local fits of one orientation reduce the required microscopic
+fit accuracy and enlarge the interval to
+\[
+           1-\tfrac12\,10^{-4140}\le\rho<1.                     \tag{NT9}
+\]
 
 ## Cutoff and order of choices
 
@@ -330,6 +335,28 @@ annulus and (R23), with exterior confinement as in (NT7),
 to obtain (NT8) including equality at the lower endpoint.
 [Weighted pinning and centered force estimates](THREE_CELL_NEAR_ONE_WEIGHTED_TRIPOD_PINNING.md)
 
+## Composition with local tripod fits
+
+At \(0<e\le10^{-2070}\), the packed-score bound gives mismatch
+at most \(10^{-744}\). The triple lies within \(10^{-364}\) of
+the origin and the centered prices have norm at most
+\(10^{-353}e\). Weighted pinning bounds the Euclidean cut of
+the pinned launch partition by \((17\cdot10^{-55})^2\).
+The off-center pose estimate then gives a local \(10^{-33}\)
+area fit on every radius-\(10^8\) noise-coordinate disk used
+by the chart. These fits share an orientation and may have
+different apexes. The common orientation makes the oriented
+score determinant have the same sign at every triple. The
+mesoscopic fan has degree of magnitude one on its boundary
+circle, giving uniqueness of the junction in the chart.
+The short stress cuts transfer the local pair directions
+to the bounded chart of (SP1) and the existing exterior
+confinement supplies the remaining hypotheses of (R23).
+Its two positive relative coefficients yield (NT9), including
+equality at the lower rate endpoint.
+[Local orientation chart and launch (OL1)–(OL2)](THREE_CELL_NEAR_ONE_ORIENTED_LOCAL_CHART.md)
+· [Exact budget replay](check_three_cell_near_one_oriented_local_chart.py)
+
 ## Ambient dimension and the voting consequence
 
 Existence and dimension reduction follow from Heilman–Tarter,
@@ -337,7 +364,7 @@ Lemma 2.3 and Theorem 1.9, with three positive prescribed masses
 at positive correlation. Every optimizer is cylindrical over a
 planar optimizer after rotation and null changes. Its planar
 partition is balanced and satisfies the previous proof. This gives
-the stated Gaussian optimum and equality throughout (NT8).
+the stated Gaussian optimum and equality throughout (NT9).
 [Heilman–Tarter](https://arxiv.org/abs/2011.05583)
 
 For any fixed \(\rho\) in (NT8) and any \(\epsilon>0\), there
@@ -353,7 +380,7 @@ The product noise retains each vote with probability \(\rho\)
 and resamples it uniformly otherwise. Isaksson–Mossel,
 Theorem 7.1, gives an ordinary Gaussian partition of the same
 masses whose stability differs by at most \(\epsilon\).
-Apply (NT8) and their Lemma 7.3, which identifies the plurality
+Apply (NT9) and their Lemma 7.3, which identifies the plurality
 limit with the regular simplex stability. The condition on
 ordinary influences implies the stated degree-\(D\) condition.
 [Isaksson–Mossel](https://arxiv.org/pdf/0903.3362)

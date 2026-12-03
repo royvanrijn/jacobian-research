@@ -1274,6 +1274,8 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | The 77/100 anchor supplies an explicit left-hand simplex interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_COMPARISON.md) |
 | Gaussian midpoint weighting preserves a relative estimate for pinned tripod loss | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_WEIGHTED_TRIPOD_PINNING.md) |
 | Weighted pinning and centered force estimates enlarge the final interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_NUMERIC_THRESHOLD.md) |
+| Translated local tripods with a common orientation supply the bounded chart | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_ORIENTED_LOCAL_CHART.md) |
+| An explicit near-one interval from a common-orientation local chart | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_NUMERIC_THRESHOLD.md) |
 | Three-cell posterior regret has an exact price-and-mismatch support formula | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md) |
 | Affine score regret bounds the entire signed transfer spectrum | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md) |
 | The affine-regret spectral row excludes five additional whole broad-band heads | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SMOOTHED_SCORE_PENALTY.md) |
