@@ -707,3 +707,168 @@ Their projected holes therefore contain that
 translate and number more than \(W^2\). The exact
 terminal digits must enter any proof of the new
 projected estimate.
+
+## Collision bounds for mixed Taylor buffers
+
+**Proposition (Large compatible carry supports from movable mixed Taylor buffers).**
+Let \(p=257\), \(r\ge1024\), and \(p^r\mid N>0\). Put
+\[
+ a=\lfloor9r/10\rfloor,\qquad
+ b=\left\lfloor\frac{(p-1)a}{2p}\right\rfloor,\qquad
+ B=pb,\qquad D=J_p(B).
+\]
+Let \(p^s\) be the least power strictly above \(B\).
+Suppose the exact size-\(j\) jumps for \(2\le j<s\)
+have uniform covers in windows of widths \(W_j\)
+that are multiples of \(p\) and satisfy
+\[
+ W_j\le p^j,\qquad \sum_{j=2}^{s-1}W_j/p^j\le1/100 .
+\]
+For at least half of the distances
+\(W=p^s,2p^s,\ldots,p^a\), the \(B\)-site buffer
+starting at \(A=N-W\) supplies, for every target,
+at least \(p^{2r/5}\) compatible carries at \(C=A+B\)
+with distinct projections modulo \(p^{r-D}\) in units
+of \(C!\). The good distances and the shape of the
+projected carry set up to translation are independent
+of \(N\) among the positive multiples of \(p^r\).
+
+Here a carry is compatible if a buffer mask has first
+matched the target modulo \(p^D\) in units of \(A!\),
+so the remaining target can be passed to \(C\).
+The construction uses a linear-size buffer at an
+exponentially varying distance from the boundary.
+
+### A collision has a simple root in the start variable
+
+Use the same relative reservation of all smaller carry
+windows and untouched ordinary anchors as above. Write
+\(l\) for the number of unprotected ordinary layers and
+\(G=D-l\). The protected layers occupy at most
+\(b\sum W_j/p^j\) blocks of \(p\) sites. The extra valuation
+increments beyond one per layer total at most \(b/(p-1)\).
+Thus \(G\le D/64\). The reserved sites supply every
+residue modulo \(p^D\). Each untouched layer ends in an
+ordinary carry and has a free
+[mixed Taylor template](ERDOS_404_BOUNDARY_AVERAGING.md#two-taylor-labels-on-an-ordinary-layer)
+disjoint from the ordinary anchors.
+
+For the free mask law, independently in each unprotected
+layer choose uniform labels \(x,d\bmod p\) and take one
+witness with value \(x\bmod p^2\) and derivative \(d\bmod p\)
+at the relative layer start when \(A=0\). Thus the second
+value digit is fixed at zero. These labels remain valid at
+every \(A\equiv0\bmod p^s\). Protected layers contribute
+nothing to this law. The reservation and the physical
+choices of witnesses use the same relative sites at all
+candidate distances.
+
+Take two independently chosen free masks. Suppose their
+difference vanishes modulo \(p^r\) at some candidate start.
+If their label vectors differ, let \(j\) be the first
+unprotected layer at which they differ, numbering those
+layers from zero. Let \(e_j\) be the valuation at the
+start of that layer. Factor out the polynomial product
+up to its start. At each candidate the removed factor has
+valuation \(e_j\). Write \(P(X)\in\mathbb Z[X]\) for the
+remaining signed polynomial at variable start \(X\).
+
+Since \(P(A)\equiv0\bmod p^{r-e_j}\) and \(r-e_j\ge2\),
+the two \(x\) digits at layer \(j\) agree. Their local
+value difference is a multiple of \(p^2\) and their
+derivative digits differ. The next physical layer starts
+one valuation higher. Its local values must also agree
+modulo \(p\), by the vanishing modulo \(p^2\) of \(P(A)\).
+An absent next layer contributes zero. In \(P'(0)\) its
+contribution therefore vanishes modulo \(p\), even after
+the multiplier is differentiated. Every farther layer
+has a multiplier containing at least two factors
+divisible by \(p\) at zero, so both the multiplier and
+its derivative vanish there modulo \(p\). Consequently
+\(P'(0)\) is a unit.
+
+If a fixed mask pair never collides, its collision
+probability on the grid is zero. Otherwise the preceding
+argument shows \(P'(0)\) is a unit for that pair. For any
+distinct \(X,Y\in p\mathbb Z_p\), the difference quotient
+of an integer polynomial \(P\) is \(P'(0)\bmod p\).
+Thus \(P(X)-P(Y)\) has exactly the valuation of \(X-Y\).
+The roots of \(P\bmod p^{r-e_j}\) in this start class
+occupy at most one class modulo \(p^{r-e_j}\).
+Among the aligned candidates the fraction of these
+roots is at most \(p^{s-\min(a,r-e_j)}\).
+
+### From averaged collisions to compatible carries
+
+Let \(C_W(k)\) count collisions as a probability for
+two independent choices from the free law modulo \(p^k\).
+The diagonal pairs have probability \(p^{-2l}\).
+For a distinct pair that can collide with first difference
+at layer \(j\), the first \(j\) label pairs agree, then
+\(x\) agrees and \(d\) differs. Their probability is at
+most \(p^{-2j-1}(1-1/p)\). Moreover \(e_j\le j+G\)
+and \(r-G\ge a\), so
+\(\min(a,r-e_j)\ge a-j\). Summing the root bound gives
+\[
+ \mathbb E_W C_W(r)
+ \le p^{-2l}+\frac{p-1}{p^2}\sum_{j=0}^{l-1}
+            p^{-2j+s-\min(a,r-e_j)}
+ \le p^{-2l}+p^{s-1-a}.
+\]
+Since \(2l\le2D\le a\), at least half the widths have
+\(C_W(r)\le4p^{s-2l}\).
+
+Fix one such width. The ratio \(C_W(r)/C_W(D)\) is an
+average of the conditional collision probabilities in
+the classes modulo \(p^D\), with weights proportional
+to the squares of their probabilities. Since
+\(C_W(D)\ge p^{-D}\), one common lower class has at least
+\[
+                  \tfrac14 p^{2l-D-s}
+\]
+distinct residues modulo \(p^r\), by Cauchy–Schwarz.
+These masks stay in the same class. Use a single reserved
+mask to correct that class to the desired lower residue.
+For the resulting sums \(S\) and target \(X_0\) in units of
+\(A!\), the terminal targets are
+\[
+ \left(\frac{C!}{p^D A!}\right)^{-1}
+           \frac{X_0-S}{p^D}\pmod{p^{r-D}} .
+\]
+They are distinct because the \(S\) are distinct
+modulo \(p^r\). Legendre's formula gives
+\(D\ge a/2-2-s\), and \(s\le2+\log_p r\). Using
+\(G\le D/64\) and \(a=\lfloor9r/10\rfloor\) gives
+\(2l-D-s-\log_p4\ge2r/5\) for \(r\ge1024\), using \(\log_p r\le r/100\)
+in that range.
+The buffer polynomials modulo \(p^r\) and the displayed
+unit modulo \(p^{r-D}\) depend only on \(W\) for the
+claimed boundaries. This proves the uniformity of the
+good distances and the carry shape.
+
+### What the terminal estimate must supply
+
+For any of these good widths, a sufficient estimate is
+that fewer than \(p^{2r/5}\) rows under projection
+modulo \(p^{r-D}\) contain a hole in the terminal support
+of \(C!,\ldots,(N-1)!\) modulo \(p^{J(N)-J(C)}\),
+in units of \(C!\). Then some compatible carry lies
+in a wholly filled row. It also suffices to exclude a
+translate of the particular projected carry set from
+the bad rows. The larger lookback can give this terminal
+modulus a much longer valuation span than \(r\).
+
+The smaller-window assumption can be made compatible
+with a large-width induction. For depths through 15
+one can use the existing width bounds \(W_j\le pj\).
+For \(j\ge16\), allowing widths up to
+\(\max(pj,p^{\lfloor9j/10\rfloor})\) still gives a total
+reservation budget below \(1/100\), since
+\[
+ \sum_{j\ge2}pj/p^j+\sum_{j\ge16}p^{-j/10}
+   =\frac{2p-1}{(p-1)^2}
+       +\frac{p^{-16/10}}{1-p^{-1/10}}<\frac1{100}.
+\]
+The final inequality follows from \(p^{-1/10}<3/5\).
+A finite bridge and the stated terminal estimate
+remain necessary.
