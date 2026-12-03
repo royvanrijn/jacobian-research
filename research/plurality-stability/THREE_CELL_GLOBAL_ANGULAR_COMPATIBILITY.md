@@ -547,3 +547,349 @@ which can be added to (GAC7) without double counting. On the certified
 mass cube the two mode penalties pay for the bounded radial obstruction
 at \(3/5\) throughout an explicit amplitude interval. They do not yet
 dominate the complete adverse radial space at every feasible amplitude.
+
+
+## GAC6. Positive polar features with an explicit compatibility hierarchy
+
+Let \(f_i(t,\theta)=1_{A_i(t)}(\theta)\) and
+\[
+ a_{i,m}(t)=\int e^{-im\theta}f_i(t,\theta)\,d\sigma(\theta),
+ \qquad d\mu_n(t)=
+ \frac{t^{n/2}e^{-(\kappa+1)t}\,dt}{\Gamma(1+n/2)d^{1+n/2}} .
+\]
+The following features use the same label functions at every
+degree and keep their complex phases:
+\[
+ S_\rho(A)=d\sum_{n\ge0}\rho^n
+ \sum_{\substack{|m|\le n\\m\equiv n\ (2)}}
+ \frac{\Gamma(1+n/2)^2}{((n-m)/2)!((n+m)/2)!}
+              \sum_i|\mathbb E_{\mu_n}a_{i,m}|^2 .             \tag{GAC14}
+\]
+To derive the identity, expand the product of the two scalar
+exponentials in
+\[
+ e^{2\rho\sqrt{ts}\cos(\theta-\varphi)/d}
+   =\exp(\rho\sqrt{ts}\,e^{i(\theta-\varphi)}/d)
+      \exp(\rho\sqrt{ts}\,e^{-i(\theta-\varphi)}/d).
+\]
+With exponents \(j,k\), take \(n=j+k\) and \(m=k-j\).
+The jointly integrated majorant is the same kernel at
+zero angle difference, with radial exponential
+\(e^{-(t+s)/d}\). It is integrable since
+\(2\rho\sqrt{ts}\le\rho(t+s)\) and \(\rho<1\).
+Integrating each term gives (GAC14), including the same
+positive expansion for any real simplex-valued assignment.
+Independently centered arc indicators also satisfy the
+identity, with separate fixed phases per label.
+
+Write \(b_{n,m}\) for the factorial ratio in (GAC14).
+Log-convexity of the gamma function gives \(b_{n,m}\le1\).
+For an actual partition, angular Parseval gives
+\(\sum_{i,m}|a_{i,m}(t)|^2=1\). For a fractional partition
+the same sum is at most one. For independent arcs with
+widths summing to one it is again one, since each
+indicator squares to itself. Jensen's inequality under
+each \(\mu_n\) therefore bounds the positive tail beyond
+\(N\) by
+\[
+                 \mathcal T_N=(1+\rho)\rho^{N+1}.              \tag{GAC15}
+\]
+If both remainders lie in \([0,\mathcal T_N]\), their
+difference has absolute value at most \(\mathcal T_N\).
+
+There is also a matrix version for ordinary partitions.
+For \(a_m=(a_{1,m},a_{2,m},a_{3,m})^{\mathsf T}\), disjointness
+and Parseval give
+\[
+ \operatorname{diag}(p)=pp^{\mathsf T}
+            +2\operatorname{Re}\sum_{m\ge1}a_ma_m^*,\qquad
+ \mathbf1^{\mathsf T}a_m=0\quad(m\ne0).
+\]
+For fractional partitions the matrix identity is replaced by
+positive semidefinite domination because
+\(\operatorname{diag}(f)-ff^{\mathsf T}\succeq0\) pointwise.
+Both give a valid upper cap on the matrix of a truncated list.
+
+A further necessary condition uses the trigonometric
+moment matrices. Retain coefficients up to \(L\ge N\), with
+\(a_{i,-m}=\overline{a_{i,m}}\). At almost every \(t\), impose
+\[
+          M_i(t)=(a_{i,j-k}(t))_{0\le j,k\le L}\succeq0,
+          \qquad \sum_i M_i(t)=I_{L+1}.                        \tag{GAC16}
+\]
+The conditions follow by integrating each squared
+trigonometric test polynomial against \(f_i\).
+Retain ordinary radial balance of \(a_{i,0}\) and the matrix
+Parseval upper cap for the first \(N\) harmonics. The
+latter is a convex quadratic constraint in the retained
+coefficients.
+
+The relaxation (GAC16) has a uniform finite realization
+error, including for arbitrary prescribed circular masses.
+For \(0\le j\le L\) put
+\[
+ q_j=\sqrt{\frac2{L+2}}\sin\frac{(j+1)\pi}{L+2},\qquad
+ q(\theta)=(q_j e^{-ij\theta})_{j=0}^L .
+\]
+The densities \(q(\theta)^* M_i(t) q(\theta)\) are nonnegative
+and sum to one. They preserve
+\(a_{i,0}\), and their \(m\)-th coefficients are
+\(\alpha_{|m|}a_{i,m}\) with
+\(\alpha_m=\sum_{j=0}^{L-m}q_jq_{j+m}\).
+Indeed \(\sum_j q_j^2=1\).
+Extend the vector \(q_j\) by zero to the integers. With
+\(U\) the unit shift, \(2(1-\alpha_m)=\|q-U^mq\|_2^2\).
+The triangle inequality gives
+\(1-\alpha_m\le m^2(1-\alpha_1)\).
+The sine recurrence for \(q\) gives
+\(\alpha_1=\cos(\pi/(L+2))\). In particular
+\[
+ 0\le1-\alpha_m^2\le \frac{\pi^2m^2}{(L+2)^2}.
+\]
+Approximate these fractional densities by ordinary circular
+assignments with the same \(p(t)\). In each angular panel
+allocate consecutive subintervals of lengths equal to
+the three integrated densities. These lengths are measurable
+in \(t\), and the approximation error for each coefficient
+tends uniformly to zero with the panel diameter. Thus the
+attenuated head value is approached by ordinary assignments
+with the same radial profile, and is at most their full
+stability supremum.
+
+For a sharper estimate of the resulting error, for even
+\(n=2s\), \(m=2j\ge0\), use
+\[
+ \log b_{n,m}
+ =\sum_{i=1}^j\log\frac{s-i+1}{s+i}
+ \le-\frac{j^2}{s+j}.
+\]
+For odd \(n=2s+1\), \(m=2j+1\ge1\), the same comparison
+to \(b_{n,1}\le1\) bounds the logarithm by
+\(-j(j+1)/(s+j+1)\). Hence uniformly
+\(b_{n,m}\le \exp(-(m^2-1)/(4(n+1)))\), with \(m=0\)
+using the bound one. Maximizing \(m^2\) times this
+Gaussian gives \(m^2b_{n,m}\le2(n+1)\).
+The matrix Parseval cap has trace at most one after
+including the zero mode. Jensen and summation of the
+geometric derivative series now show that, for each
+prescribed profile, the supremum of the relaxed positive
+head plus \(\mathcal T_N\) is a valid upper bound on the
+actual supremum with error at most
+\[
+     \mathcal T_N+
+     \frac{2\pi^2(1+\rho)}{(L+2)^2(1-\rho)}.                    \tag{GAC17}
+\]
+This construction gives an explicit error from angular
+compatibility as well as truncation. Maximizing the
+resulting positive quadratic head over the convex
+moment constraints is still a nonconvex optimization.
+
+### Priced support on a distant moment body
+
+Let \(\Phi\) be the finite weighted complex feature map of
+(GAC14), with Euclidean norm interpreted on real and
+imaginary parts. For an arbitrary real linear functional
+of \(\Phi\), its coefficient scores \(G_i(t,\theta)\)
+are finite trigonometric polynomials with explicit radial
+coefficients. The exact support of its balanced moment
+body is
+\[
+ \inf_{\beta\in\mathbb R^3}
+ \left[\frac13\sum_i\beta_i+
+            \iint\max_i(G_i-\beta_i)\,d\sigma\,d\nu\right].
+                                                                  \tag{GAC18}
+\]
+The support of the fixed-profile body instead uses
+a separate finite linear price problem at each radius.
+Both formulations follow from the finite-dimensional
+supporting-hyperplane theorem for the linear assignment value as
+a function of its prescribed masses. The balanced vector is interior.
+For a fixed profile, at each radius use the relative interior
+among the active labels. The integral of the slice support is
+measurably attainable up to an arbitrarily small error. Approximate
+the scores by angular panel constants, solve the finite transportation
+problem with the given slice masses, and choose a lexicographic
+optimizer among its finitely many basis solutions. Assign angular
+subintervals to attain those panel masses and pass to the limit
+in the integral of the scores.
+
+For a distant proof, one may impose finitely many inequalities
+\(\int\langle f,T^\ell\rangle\,d\gamma_2\le1-\delta\) from a net of
+simplex rotations and label permutations. The constant fractional
+assignment is a strictly feasible point for \(\delta<2/3\).
+Thus the same exact dual adds nonnegative prices for these bounds,
+subtracts the corresponding simplex scores, and adds \(1-\delta\)
+times the sum of the prices. The angular support can be integrated
+by splitting at the simplex sector boundaries and at pairwise
+score crossings on each resulting interval. For any proposed
+prices, an upper enclosure of the integral gives a valid bound.
+
+Allowing fractional assignments does not enlarge the finite
+moment body, even when imposing these overlap tests. To see
+this, fix all the finite moments including masses and overlap
+values of a fractional profile. Take an extreme point of
+the weak-star compact fiber. If two label densities are
+positive on a set of positive measure, they are bounded below
+by a common positive number on a smaller set. Divide this
+set into more disjoint positive-measure pieces than there are
+real linear constraints. A nonzero opposite transfer between
+the two labels on those pieces can be chosen to annihilate
+all constraints by linear algebra. Both sufficiently small
+signs remain feasible, contradicting extremality.
+
+For a rotational net with angular covering radius \(h\) and all
+relabelings, the mismatch between adjacent reference tripods is
+at most \(3h/(2\pi)\). Hence if the net test distance is at least
+\(\delta\), the actual orbit distance is at least
+\(\delta-3h/(2\pi)\), using mismatch mass as distance. In particular
+one can apply an absolute polar tail only on this separated class,
+while the strict local inequality treats the smaller orbit tube.
+On a compact interior band, if simplex uniqueness holds, compactness
+of maximizing sequences gives a uniform strict stability margin
+on every such separated class. For example, take a weak limit
+of a hypothetical near-maximizing sequence, allowing a fractional
+assignment. The Mehler operator is compact uniformly on such a
+band. The limit therefore maximizes. Positivity on nonzero
+transfers makes an interior fractional perturbation strictly
+improvable in one sign, so a maximizer is ordinary. Uniqueness
+makes the limit a simplex. Its indicator norm equals that of the
+approximants, hence the convergence is strong and contradicts
+the distance bound. The finite support comparison and
+(GAC15) can then detect this margin with sufficiently fine features,
+angular nets and moment directions. This is a completeness property
+of the comparison architecture. The sign of the distant bound
+still requires a certificate on each specified band.
+
+
+## GAC7. First- and second-harmonic bounds on aligned-arc obstructions
+
+Two exactly balanced step profiles give a positive value of the
+full independently aligned-arc objective at \(0.97\) and \(0.98\).
+The following angular losses prove that every ordinary partition
+with either specified profile has stability strictly below the
+simplex at its corresponding rate. The profiles are
+\(p=(1/3+v,1/3-v,1/3)\) on the rational survival-coordinate
+annuli in the retained input.
+
+To obtain a shared first-mode loss, normalize \(h_\rho\,d\nu\)
+from (GAC3) to a probability measure. Let \(u_i\) be the actual
+first moment, \(a_i=\sin(\pi p_i)/\pi\), \(A_i=\mathbb E a_i\),
+and \(U_i=\mathbb E u_i\) in that measure. Choose unit
+directions \(v_i\) parallel to \(U_i\) when nonzero and put
+\(D=\sum_i(A_i^2-|U_i|^2)\).
+Take \(K=\min_i A_i^2/100\). If \(D<K\), then
+\(|U_i|\ge\sqrt{A_i^2-K}\). Also
+\[
+ |a_i v_i-u_i|^2\le2a_i(a_i-v_i\cdot u_i),
+ \qquad \sum_i u_i=0.
+\]
+Use weighted Cauchy--Schwarz on the sum of these errors. It
+gives
+\[
+ D\ge \min\!\left\{K,\,
+ \frac{\inf_{|v_i|=1}\mathbb E|\sum_i a_i v_i|^2}
+   {2\sum_i \|a_i\|_\infty/(A_i+\sqrt{A_i^2-K})}\right\}.       \tag{GAC19}
+\]
+Indeed \(D=\mathbb E\sum_i(A_i+|U_i|)(a_i-v_i\cdot u_i)\);
+the factor above bounds the Cauchy--Schwarz denominator at
+every radius when \(D<K\).
+
+For the retained profiles, \(a_3=a_*\) is constant. Put
+\(a=(a_1+a_2)/2\), \(b=(a_1-a_2)/2\), and
+\(x=|v_1-v_2|^2\in[0,4]\). Orthogonality of \(v_1+v_2\) and
+\(v_1-v_2\) lets us take the best direction of \(v_3\) exactly.
+The expectation in (GAC19) minimized over \(v_3\) is
+\[
+ (4-x)\mathbb E a^2+x\mathbb E b^2+a_*^2
+       -2a_*\sqrt{(4-x)(\mathbb E a)^2+x(\mathbb E b)^2}.
+\]
+An upper tangent \(\sqrt y\le(q+y/q)/2\), \(q>0\), gives a
+lower affine function whose minimum uses \(x=0\) or \(4\).
+The checker takes \(q\) to cancel the affine slope and
+verifies its positivity. The normalization from (GAC3)
+multiplies (GAC19) by \(\pi\rho(1-\rho)/(2(1+\rho)^2)\).
+For the remaining part of the linear Taylor loss use
+\[
+ V_\rho=c_\rho h_\rho(t)h_\rho(s)
+                 e^{(\rho/d)(\sqrt t-\sqrt s)^2}.
+\]
+A positive separation between two nonadjacent panels bounds
+the excess factor \(e^{(\rho/d)(\sqrt t-\sqrt s)^2}-1\) from
+below. Multiply it by the sharp first-moment pair penalty
+(DG34), and integrate both panel masses against the same
+normalized weight. This does not reuse the rank-one term.
+[The exact first-mode caps and sharp pair penalty](THREE_CELL_DIRECT_GLOBAL_INEQUALITY.md#an-explicit-correction-for-angular-moment-closure)
+
+The quadratic term of the shifted Taylor series gives a separate
+loss. For a pair of interior mass vectors \(p,q\) with all
+entries below \(1/2\), write \(c_i=\cos(\pi p_i)>0\) and
+\(d_i=\cos(\pi q_i)>0\). Let \(E_i,F_i\) be the two
+first-moment squared cap deficits. For the cap ratio
+\(r_i=\sin(\pi q_i)/\sin(\pi p_i)\), (DG27) gives
+\(2\Delta_1\ge\sum_i(r_iE_i+F_i/r_i)\).
+The arc second moments have magnitudes equal to their
+first caps times \(c_i,d_i\). By (TME2), their squared
+second-moment deficits can be negative, but their excesses
+are at most \((1-c_i^2)E_i,(1-d_i^2)F_i\).
+The weighted AM--GM inequality for the product of the
+two actual second-moment magnitudes therefore gives a bound
+on their pairing excess above the arc pairing by
+\[
+ \frac12\sum_i\left[
+    r_i(d_i/c_i)(1-c_i^2)E_i+
+    r_i^{-1}(c_i/d_i)(1-d_i^2)F_i\right].
+\]
+The two nonconstant coefficients of \((1+\cos\theta)^2\)
+are \(2\) and \(1/2\). Thus its aligned-arc deficit is at least
+\[
+ \left[2-\frac12\max_i\{(d_i/c_i)(1-c_i^2),
+                          (c_i/d_i)(1-d_i^2)\}\right]_+
+                \Gamma_{\rm sharp}(p,q).                       \tag{GAC20}
+\]
+If the coefficient before the positive part is negative,
+the rearrangement inequality gives zero. We likewise use zero
+outside the checked mass domain. Integrate (GAC20) with the
+rank-one lower kernel from (TME6). Its normalized probability
+weight is \(\operatorname{Gamma}(2,1-\rho)\) in \(t\), and the
+coefficient is \(2\rho^2(1-\rho)/(1+\rho)^3\). The first and
+second losses are extracted from different nonnegative
+monotone terms of the shifted Taylor series.
+[Two-mode moment tradeoff and Taylor extraction](THREE_CELL_SHARP_TWO_MODE_ENERGY.md)
+
+The directed positive polar head and (GAC15) give the following
+scoped comparisons. Each first- or two-mode bound applies to
+all ordinary partitions with the listed profile. The columns
+give upper bounds on their excess stability over the simplex.
+
+| Correlation | Enclosed aligned-arc excess | First mode | Two modes |
+| --- | ---: | ---: | ---: |
+| \(0.97\) | \([1.3578,1.3622]10^{-8}\) | \(-3.7474\,10^{-8}\) | \(-4.9351\,10^{-8}\) |
+| \(0.98\) | \([1.046305,1.046495]10^{-7}\) | \(7.9200\,10^{-9}\) | \(-1.6519\,10^{-8}\) |
+
+The receipt also measures the accumulated harmonic loss for
+one ordinary consecutive-arc assignment at each profile.
+The slice rotations subtract the average center change
+so the three angular phase shifts are
+\((\pi v/3,\pi v/3,-2\pi v/3)\).
+At \(0.98\), the losses from retaining harmonics through
+\(1,2,4,8,16\) are respectively about
+\(4.001,5.191,5.440,5.661,5.697\) times \(10^{-7}\).
+These losses pertain to this specific assignment, while
+(GAC19)--(GAC20) give the uniform comparisons.
+On the earlier 28-annulus first-tilt obstruction, the full
+independent-arc objective is below the simplex at
+\(0.72,0.75,0.80,0.85,0.90,0.95\), with excess between
+\(-0.01977\) and \(-0.00953\) in these tests. The earlier
+positive bound concerned a Taylor majorant. The new
+positive examples locate failures of the full aligned
+relaxation at two exact points, leaving the first such
+correlation unresolved.
+[Earlier first-tilt obstruction](THREE_CELL_JOINT_RADIAL_DUAL.md#the-first-tilt-obstruction)
+
+~~~sh
+.venv/bin/python research/plurality-stability/check_three_cell_compatible_polar.py --verify
+~~~
+
+[Directed checker](check_three_cell_compatible_polar.py)
+· [Exact annular inputs](three_cell_compatible_polar_inputs.json)
+· [Directed receipt](three_cell_compatible_polar_verification.json)

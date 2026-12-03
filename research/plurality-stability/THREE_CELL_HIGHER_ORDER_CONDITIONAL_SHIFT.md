@@ -298,3 +298,170 @@ at \(0.705\), so it supplied no usable fifth-tilt coefficient.
 The weighted moment bound (CC8) or the signed clipping
 reserve (CC9) can incorporate the radial variation of this
 density ratio.
+
+
+## Weighted odd-tilt extension through 1763/2500
+
+### Capped weighted odd moments
+
+Work in the scaled radius \(y=\sqrt{t/(1-\rho^2)}\) and use the same
+mixed-endpoint row \(dJ^\#=y^2Q(y)e^{-y^2}dy/2\) as in the two-tilt
+comparison. The coefficients of \(Q\) are nonnegative. Put
+\[
+ dm_j(y)=\frac{2y^{j+1}e^{-y^2}}{\Gamma(1+j/2)}\,dy,\qquad
+ W_j=\frac{dm_j}{dJ^\#}.
+\]
+An adverse profile \(z=p-p_*\) with amplitude \(A\le A_{\max}\) and
+orthogonal modal residual bounded by \(AH\) obeys
+\(\int |z|^2dJ^\#\le E=A_{\max}^2(1+H^2)\).
+For every \(\lambda\ge0\), the simplex constraint \(|z|^2\le2/3\) gives
+\[
+ \int |z|^2dm_j
+ \le \lambda E + \frac23\int (W_j-\lambda)_+\,dJ^\# .
+\]
+This follows by subtracting \(\lambda\int|z|^2dJ^\#\) from the objective
+and maximizing its remaining integrand pointwise over \([0,2/3]\).
+The same inequality applies to a nonnegative linear combination of
+the tilted densities.
+
+For the single-tilt bound, replace each coefficient of \(Q\) in the
+positive part by a directed lower endpoint \(q_k\), giving a lower
+row \(Q_-\). The support of the positive part is one interval
+because \(Q_-(e^s)e^{-(j-1)s}=\sum_k q_k e^{(k-j+1)s}\) is convex
+in \(s=\log y\). For a selected rational \(\lambda>0\), a certified
+positive sample brackets the two roots against zero and a
+certified negative exterior sample. Let \([a_-,a_+]\) and
+\([b_-,b_+]\) be the resulting root enclosures. An explicit upper
+bound for the residual integral is
+\[
+ m_j([a_-,b_+])-\lambda
+ \int_{a_+}^{b_-}\frac12 y^2 Q_-(y)e^{-y^2}\,dy .
+\]
+Every integral is a finite sum of incomplete gamma evaluations,
+with the row integrand terms carrying factor \(q_k/4\) and shape
+\((k+3)/2\). The numerical proposal of \(\lambda\) determines only
+the rational witness. Each replay uses directed positive and
+negative root signs and the directed gamma integral. If the
+bracket is unavailable, the universal bound \(R_j\le2/3\) suffices.
+
+The optional cubic resolver uses (CC8) above with the exact modal
+orthogonality. For \(B\ge\sup W_3\) and \(\Lambda>B\), write
+\[
+ R_3\le A_{\max}^2\left[
+   \Lambda(1+H^2)-\frac{\Lambda}
+   {1+\int \phi^2(\Lambda-W_3)^{-1}dm_3}\right].
+\]
+Here \(\phi\) is the same normalized trial in the modal proof.
+The checker obtains \(B\) by bracketing the unique minimum of
+\(Q_-(e^s)e^{-2s}\) and evaluating all monomials at the minimizing
+endpoint of that bracket. It bounds the integral on \([0,6]\) by
+interval Riemann sums. On \([6,\infty)\), use
+\(W_3\le B_{\mathrm{out}}\) obtained by retaining any row monomial
+of degree at least three. Since \(\int \phi^2dJ^\#=1\),
+the exterior cost is at most
+\(B_{\mathrm{out}}/(\Lambda-B_{\mathrm{out}})\). Different
+\(\Lambda\) values all give valid bounds and the checker takes the
+smallest. It also retains the orthogonal spectral-cap estimate
+\((\sqrt{M}+H\sqrt{B-M})^2A_{\max}^2\) when the upper bound
+\(M\) on \(\int\phi^2\,dm_3\) is below \(B/(1+H^2)\).
+
+To obtain all four odd gains in one iteration, the degree \(j\)
+coefficient of \(M-I_0\) in (SR2) has
+\[
+ M_j-I_{0,j}
+  = \frac{2^{3-j}}{\pi^2}
+      \sum_{a=0}^{(j-1)/2}\frac{\binom ja}{(j-2a)^2},
+ \qquad j=3,5,7,9.
+\]
+Indeed the binomial cosine expansion and
+\(\int_0^1(1-2v)\cos(m\pi v)\,dv=4/(m\pi)^2\) for odd \(m\)
+give the formula. Thus the independent retained coefficient in
+units of \(C=\rho(1-\rho^2)/(2\pi)\) is
+\[
+ c_j(\rho)
+ = \frac{4\rho^{j-1}\Gamma(1+j/2)^2}{\pi j!}
+      \sum_{a=0}^{(j-1)/2}\frac{\binom ja}{(j-2a)^2}.
+\]
+The bound from this coefficient is \(c_j(2/3-R_j)V_j\).
+The four gains and the original first-tilt gain are valid for
+the same hypothetical profile. They spend distinct angular
+Taylor orders, apart from the positive remainder already
+allocated to the first tilt. Consequently the iteration can
+update them simultaneously, rounding every lower bound down.
+
+### Common-profile support for several tilts
+
+Let \(w=\sum_j c_j\,dm_j/d\nu\), with \(c_j\ge0\), and write
+\(J=dJ^\#/d\nu\). For any centered \(\xi\), \(\lambda\ge0\),
+and \(\beta\in\mathbb R\), the ordinary balance and exact modal
+orthogonality give
+\[
+ \sum_j c_j R_j\le
+ \lambda A^2H^2+\beta A+
+ \int\max_{z\in\Delta_3-p_*}
+ [ w|z|^2-\lambda J|z-A\phi v|^2
+       -\xi\cdot z-\beta J\phi v\cdot z]\,d\nu .
+\]
+Indeed the residual in the penalty is bounded by \(A H\), while
+\(\int z\,d\nu=0\) and \(\int J\phi v\cdot z\,d\nu=A\).
+For a fixed radius put \(a=w-\lambda J\) and
+\(b=(2\lambda A-\beta)J\phi v-\xi\). The variable part of the
+integrand is \(a|z|^2+b\cdot z\). If \(a\ge0\), its maximum
+is attained at a vertex. If \(a<0\), it is attained at the
+Euclidean projection of \(-b/(2a)\) onto the triangle.
+This optimization is finite for every \(\lambda\ge0\).
+
+For retention of \(\sum_j c_j(2/3-R_j)V_j\), the profile also
+couples its tilted variances. Put \(\Gamma_j=\Gamma(1+j/2)\)
+and \(d\eta(y)=2y e^{-y^2}dy\). Then
+\[
+ \Gamma_j^2 V_j=\tfrac12\iint |z(y)-z(y')|^2
+       (yy')^j\,d\eta(y)d\eta(y').
+\]
+Hence \(\Gamma_{2n+1}^2V_{2n+1}\) is the sequence of moments
+of \((yy')^2\) for the nonnegative weight
+\((yy')|z(y)-z(y')|^2/2\) against \(d\eta(y)d\eta(y')\).
+Likewise \(\Gamma_{2n+1}R_{2n+1}\) is the sequence of moments
+of \(y^2\) for the weight \(y|z(y)|^2\,d\eta(y)\).
+The Hankel and shifted Hankel matrices built from these
+sequences are positive semidefinite. In particular the
+variance coefficients in a combined raw-moment loss cannot
+be varied independently of the profile. The retained
+computations evaluate the earlier separate tilted bounds.
+
+
+For independent copies \(P,Q\) under one tilt, let
+\(X=P-\mathbb EP\), \(V=\mathbb E|X|^2\), and
+\(\Sigma=\mathbb E XX^{\mathsf T}\). The exact quartic reserve is
+\[
+ \mathbb E[|P-Q|^2(1-|P-Q|^2/2)]
+   =2V-\mathbb E|X|^4-V^2-2\operatorname{tr}(\Sigma^2).
+\]
+Expanding \(|X-X'|^4\) gives the formula since the two
+mixed cubic-linear terms vanish by centering and independence.
+The odd gains below use the lower bound in (SR7).
+[Exact phase variances and radial feasibility](THREE_CELL_JOINT_RADIAL_DUAL.md)
+
+### Directed extension with the capped moments
+
+At \(141/200=0.705\) the initial capped estimates give
+\(R_3<0.494197\), \(R_5<0.575942\), \(R_7<0.635504\), and
+\(R_9<0.657912\). The fifth gain rounds down to \(0.0278\).
+The cheap bound alone certifies this point, with centered norm
+upper \(1.991731194263\).
+
+The adjoining cover also uses the cubic resolvent.
+Its 32 directed slabs extend the unrestricted interval
+from \(3503/5000\) to \(1763/2500=0.7052\). The largest
+full centered norm upper is below \(1.997415\).
+The proof uses the same aligned comparison, circular
+equality, planar reduction and fixed-rate voting transfer.
+Replay checks exact adjacency and the same strict norm bound
+including the positive trace tail on every slab.
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_weighted_tilt_comparison.py --verify --workers 9
+~~~
+
+[Weighted-tilt checker](check_three_cell_weighted_tilt_comparison.py)
+· [Directed receipt](three_cell_weighted_tilt_comparison_verification.json.xz)

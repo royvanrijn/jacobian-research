@@ -314,6 +314,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | The near-one core and exterior energies have explicit coercivity constants | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md) |
 | Explicit relative comparison is positive with fitted near-one chart inputs | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_RELATIVE_ERROR_BUDGET.md) |
 | Wide inner tubes give a positive fitted near-one comparison at cutoff radius nine | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_WIDE_CHART.md) |
+| Exact binary energies control the fitted tripod core and stationary prices | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_WIDE_CHART.md) |
 | A terminating multiscale construction gives an effective near-one three-cell threshold in principle | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_MULTISCALE_RIGIDITY.md) |
 | A numerical near-one interval has exact balanced three-cell simplex optimality and uniqueness | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_NUMERIC_THRESHOLD.md) |
 | Balanced low-influence three-candidate plurality is stablest near correlation one | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_EXACT.md) |
@@ -431,6 +432,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | The negative tetrahedral pair locally minimizes over nearby measurable matched-mass pairs | Internal result | proved | [Source](../plurality-stability/TETRAHEDRAL_NEGATIVE_PAIRED_LOCAL.md) |
 | Global first angular moment compatibility across radii | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) |
 | Global angular hierarchy with a uniform error at every amplitude | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) |
+| Compatible polar moments have an explicit positive tail and Toeplitz realization error | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) |
 | Highest antisymmetry detects every height and gives closed scalar spectral images | Internal result | proved | [Source](../plurality-stability/SIMPLEX_INTERFACE_SYMMETRY.md) |
 | A maximizer saturating its exact circular pairing envelope is a simplex | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXACT_ANGULAR_SATURATION_RIGIDITY.md) |
 | Exact shared first angular interaction when two circular masses agree | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EQUAL_PAIR_ANGULAR_MOMENTS.md) |
@@ -463,6 +465,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Relative quadratic Hermite bounds for simplex transfers at the voting scale | Internal result | proved | [Source](../plurality-stability/NEGATIVE_VOTING_RELATIVE_TAIL.md) |
 | Sharp first/second angular moment energy at every mass | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_TWO_MODE_ENERGY.md) |
 | Global two-mode matrix certificates and an additional polar loss | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_TWO_MODE_ENERGY.md) |
+| Two positive aligned-arc profiles are excluded by compatible harmonic comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) |
 | Certified two-mode mass cube and finite-amplitude domination at3/5 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_TWO_MODE_ENERGY.md) |
 | Fully shared first moments do not repair the DG39 witness at99/100 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_TWO_MODE_ENERGY.md) |
 | The sharp positive scalar coefficient of the three-cell aligned-arc envelope | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_POSITIVE_ARC_ENVELOPE.md) |
@@ -1185,6 +1188,9 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Unrestricted balanced three-cell Gaussian simplex comparison through 1731/2500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGHER_ORDER_CONDITIONAL_SHIFT.md) |
 | Unrestricted balanced three-cell Gaussian simplex comparison through 4329/6250 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGHER_ORDER_CONDITIONAL_SHIFT.md) |
 | Two radial tilts certify balanced three-cell simplex optimality through 3503/5000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGHER_ORDER_CONDITIONAL_SHIFT.md) |
+| Capped odd-tilt moments extend unrestricted three-cell optimality through 1763/2500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGHER_ORDER_CONDITIONAL_SHIFT.md) |
+| The full radial row and balance prices remove the 1/sqrt(2) integrability restriction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md) |
+| The full-row comparison crosses 1/sqrt(2) and certifies three-cell optimality through 442/625 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 

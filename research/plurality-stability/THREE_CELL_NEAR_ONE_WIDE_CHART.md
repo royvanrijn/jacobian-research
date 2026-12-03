@@ -356,3 +356,241 @@ alignment of the fitted axes and the exterior chart still
 have to be verified uniformly for arbitrary maximizers.
 
 [Directed scalar checks](check_three_cell_wide_chart.py)
+
+## Exact binary splitting for the relative tripod comparison
+
+A binary graph has an exact disagreement formula with a diagonal
+term and a positive rectangle integral. This controls the nonlinear
+cost on each pure arm. The terms involving the other two arms are
+localized to the junction by Gaussian separation. The same
+decomposition controls the price through the translation derivative.
+
+Let \(1/2\le\rho<1\), \(e=\sqrt{2(1-\rho)}\), \(\sigma^2=1-\rho^2\),
+and \(a^2=(1+\rho)/2\). Write \(p_\rho\) for the joint density of a
+pair of correlated standard scalar Gaussians and \(K_\rho\) for the
+corresponding joint planar density. Normalize
+\(\mathcal D_\rho(g)=\langle g,(I-T_\rho)g\rangle_{\gamma_1}\).
+The reference \(T\) is the central planar tripod. Use the signed-strip
+chart of [(R1)](THREE_CELL_NEAR_ONE_EXACT.md#relative-taylor-remainder-for-a-clipped-moving-tripod),
+with translated apex \(p\) and ray graphs
+\(p+r\tau_k+h_k(r)n_k\), \(r\ge0\). Assume \(h_k(0)=0\),
+\(\operatorname{Lip}(h_k)\le L\le 1/10\), and \(h_k\) is constant
+for \(r\ge R\). The three \(\tau_k\) are the outward rays and the
+normals \(n_k\) are cyclic. Put \(H=\max_k\|h_k\|_\infty\), assume
+\(H,|p|\le1/10\), and suppose \(R\ge1,\ eR\le1,\ |p|R\le1\).
+Extend each \(h_k\) by zero to \(r<0\).
+
+### The exact graph identity
+
+Set
+\[
+ F_\rho(b,c)=\Phi(b)+\Phi(c)-2\Phi_\rho(b,c),
+ \qquad G_\rho(b)=F_\rho(b,b).
+\]
+For the binary graph of height \(g(s)\) over the tangential coordinate,
+\[
+ N_\rho(\{t<g(s)\})-N_\rho(\{t<0\})
+ =\int [G_\rho(g(s))-G_\rho(0)]d\gamma_1(s)
+ +\iint p_\rho(s,t)\int_{I(s,t)^2}p_\rho(u,v)\,du\,dv\,ds\,dt,
+\]
+where \(I(s,t)\) is the unoriented interval between \(g(s)\) and \(g(t)\). Indeed the mixed derivative of \(F_\rho\) is \(-2p_\rho(b,c)\), and \(F_\rho(b,c)=F_\rho(c,b)\). Integrating it over \([b,c]^2\) gives
+\(F_\rho(b,c)-(G_\rho(b)+G_\rho(c))/2=\int_{[b,c]^2}p_\rho\).
+The marginal integral then gives the first term. Also
+\[
+ G_\rho'(b)=-4\phi(b)\big[\Phi((1-\rho)b/\sigma)-1/2\big].
+\]
+The bound \(|\Phi(u)-1/2|\le\phi(0)|u|\) gives
+\(G_\rho(b)-G_\rho(0)\ge -\phi(0)^2e^2 b^2/\sigma\).
+This is its quadratic term at zero. The difference of the quartic remainders between \(b+c\) and \(b\) is bounded by \(C e (|b|+|c|)^2(|b|\,|c|+c^2)\) for \(|b|+|c|\le1\). This follows by the same derivative formula, \(|e^{-x^2/2}-1|\le x^2/2\), and \((1-\rho)/\sigma\le e\).
+
+In the centered case \(g=h^0\), let
+\[
+ \eta=\frac{\exp[-H^2/(1+\rho)-(8/9)e^2L^2R^2]}{(1+2L^2)^{3/2}} .
+\]
+Then the second displayed term in the graph identity is at least \(2p_\rho(0,0)\eta\mathcal D_\rho(h^0)\). For \(u,v\in I(s,t)\), the normal density is at least \(p_\rho(0,0)\exp[-H^2/(1+\rho)-L^2(s-t)^2/(2e^2)]\). Set \(\rho'=1-(1-\rho)/(1+2L^2)\). Wherever \(h^0(s)\ne h^0(t)\), \((s+t)^2\le8R^2+2(s-t)^2\) since one variable has norm at most \(R\) or the signs differ. The coefficient by which the midpoint exponent increases when comparing \(p_\rho\) to \(p_{\rho'}\) is
+\((\rho'-\rho)/(4(1+\rho)(1+\rho'))\le e^2L^2/9\).
+This is absorbed using the displayed inequality and the increased difference exponent in \(p_{\rho'}\), because \(2e^2/9\le1/(2e^2)\). The ratio of normalization factors is at least \((1+2L^2)^{-1/2}\). On each Hermite degree \(j\ge1\),
+\((1-(\rho')^j)/(1-\rho^j)\ge1/(1+2L^2)\).
+Integration gives the assertion.
+
+For a shifted graph \(g(s)=p_n+h^0(s-p_\tau)\), compare against the constant graph \(p_n\). The same proof, after shifting tangential variables, gives
+\[
+ N_\rho(g)-N_\rho(p_n)
+ \ge \mathcal B_2(h,p_n)
+ -C\epsilon\, e^{-1}\mathcal D_\rho(h^0)
+ -C\epsilon\,e(\|h^0\|_{\gamma_1}^2+|p|^2),
+\]
+where
+\[
+ \epsilon=(|p|+H)^2+|p|(R+e)+L^2(1+e^2 R^2),
+ \qquad
+ \mathcal B_2(h,p_n)=2p_\rho(0,0)\mathcal D_\rho(h^0)
+ -\frac{\phi(0)^2e^2}{\sigma}\int_{0}^{\infty}
+            [h^2+2p_n h]\,d\gamma_1 .
+\]
+Here the extra tangential factor is
+\(\exp[-(p_\tau(s+t)+p_\tau^2)/(1+\rho)]\).
+On differing heights, use \(|s+t|\le2R+|s-t|\), then
+\[
+ |p_\tau||s-t|\le \frac{|p|e}{2}(1+(s-t)^2/e^2).
+\]
+In the preceding kernel argument choose instead \(\rho'=1-(1-\rho)/(1+2L^2+2|p|e)\). Now the midpoint exponent change is bounded by \(e^2(L^2+|p|e)/9\) and the difference exponent absorbs it in the same way. The extra midpoint constant \(e^3 |p|R^2\) is \(O(|p|R)\) when \(eR\le1\), as in (R17). For the diagonal term use the derivative estimate above and compare shifted tangential marginal to the original. The factor \(|\phi(s+p_\tau)-\phi(s)|\) is bounded by \(C |p|(1+|s|)\exp(|p||s|)\phi(s)\). Integrating against \(|h|^2+|p||h|\) on \([0,R]\) costs \(C|p|(1+R)(\|h\|_{\gamma_1}^2+|p|^2)\). On \([R,\infty)\) the height is constant, and the same comparison follows from the Gaussian tail quotient, bounded by \(C|p|(1+R)\) when \(|p|R\le1\). This proves the claimed variant with \(\epsilon+|p|\) in place of \(\epsilon\), even at \(R<1\). Throughout one may assume \(R\ge1\).
+
+### Splitting into rays
+
+Let \(U\) have the stated graph chart globally. Use \(T_p=p+T\) as intermediate reference. In ray coordinates relative to \(p\), write \(f_k=1_{\{t<h_k^0(r)\}}-1_{\{t<0\}}\), and \(v_k=e_{i(k)}-e_{j(k)}\) with \(i(k)\) on the negative normal side. The support of \(f_k\) is a signed strip between normals \(0\) and \(h_k(r)\), with \(r>0\). The supports are disjoint, since \(|h_k(r)|\le Lr\) and the angle between rays is \(120^\circ\). Therefore \(1_U-1_{T_p}=\sum_k v_k f_k\). Let \(d_k^p\) be the contrast of the two flat halfspaces through \(p\) minus the contrast of the two corresponding cells of \(T_p\). It is \(\pm1\) on the spectator wedge and zero elsewhere. The wedge is in \(r\le0\), and \(d_k^p\) is odd under reflection in the full pair line. The exact feature expansion gives
+\[
+ \begin{split}
+ N_\rho(U)-N_\rho(T)
+ ={}&N_\rho(T_p)-N_\rho(T)+\sum_k[N_\rho(g_k)-N_\rho(p\cdot n_k)]\\
+ &+2\sum_k\langle f_k,T_\rho d_k^p\rangle_{\gamma_2}
+ -\sum_{k\ne j}\langle v_k,v_j\rangle
+                 \langle f_k,T_\rho f_j\rangle_{\gamma_2}.
+ \end{split}
+\]
+The last sum is ordered. This uses the exact stability expansion in the signed transfer \(1_U-1_{T_p}\), and cancellation of the self-ray term with the binary graph identity.
+
+Use \(Z=e^{-1}\sum_k\int_0^\infty e^{-r^2/(50000e^2)}h_k(r)^2\,dr\)
+as in (R16), and write \(G=e(|p|^2+\sum_k\|h_k^0\|_{\gamma_1}^2)\).
+The squared norms of the positive-ray heights differ from the
+normalizations in (R16) by the fixed factor \(\phi(0)\). The spectator score in the local coordinates is
+\[
+ D_p(r,t)=D_0\left(r-\frac{1-\rho}{\rho}p_\tau,\ t-\frac{1-\rho}{\rho}p_n\right),
+ \qquad
+ D_0=T_\rho d_k^0 .
+\]
+For \(r\ge0\), \(|p|\le1/10\), and up to third order, every normal derivative of \(D_0\) at the displayed shifted radial coordinate is bounded by \(C_j e^{-j}\exp(-c r^2/e^2)\). This follows from the conditional Gaussian derivative formula. The event that the spectator is possible requires the independent tangential innovation to be at most \(-\rho r/\sigma+(1-\rho)p_\tau/\sigma\). Mixed radial and normal derivatives have the same type of bound at
+the sum of their orders, by Cauchy–Schwarz against the Gaussian tail
+in the tangential innovation. The threshold of this innovation in
+absolute value is bounded below by
+\((r/(2e)-1/10)_+\) whenever the bound is positive. Its squared value
+is at least \(r^2/(8e^2)-1/100\), so the exponent \(1/32\) is
+available before absorbing polynomial factors. This leaves ample
+room for the weight in \(Z\). Since \(D_0(\cdot,0)=\partial_{tt}D_0(\cdot,0)=0\), subtracting
+\(\partial_tD_0(r,0)[t-(1-\rho)p_n/\rho]\) costs at most
+\[
+ C e^{-c r^2/e^2}\left[
+ |p|(|t|+e^2|p|)+e^{-3}(|t|+e^2|p|)^3
+ \right].
+\]
+Integrate this for the oriented strip \(0<t<h(r)\), allowing negative heights, using \(|h(r)|\le Lr\). Terms \(|p|h^2\) and \(e^{-3}h^4\) cost \(C(e|p|+L^2)Z\). Terms linear in \(|h|\) are bounded by Cauchy–Schwarz, using \(\int \exp(-c r^2/e^2)|h|\,dr\le Ce Z^{1/2}\), and charged to \(Z+G\). Replacing \(\phi(r+p_\tau)\phi(t+p_n)\) in the linear score term by \(\phi(r)\phi(0)\) costs an additional \(C[(|p|+H)^2+e|p|](Z+G)\), by the Gaussian density formula and the same localization. Thus the spectator term is its quadratic part up to \(C[(|p|+H)^2+e|p|+L^2](Z+G)\). At \(p=0\) its error is \(CL^2Z\).
+
+For different rays, \(|r\tau_k-s\tau_j|^2\ge r^2+s^2\). On the two signed strips the length of the difference stays at least \((1-\sqrt2L)(r^2+s^2)^{1/2}\). Interpolating from the two reference rays to the two shifted strip points, the absolute kernel difference is bounded by
+\[
+ C e^{-2}(L+|p|^2+e|p|)\exp[-c(r^2+s^2)/e^2].
+\]
+Indeed the difference exponent only sees the strip displacements. The midpoint exponent additionally sees \(p\), and its resulting polynomial factor is controlled by \(|p|^2+e|p|+L\) after using part of the Gaussian separation. Integrate over the two normal coordinates and apply the same weighted Cauchy–Schwarz bound. The cross-terms therefore differ from their quadratic parts by at most \(C(L+|p|^2+e|p|)Z\).
+
+For the translation contribution \(N_\rho(T_p)-N_\rho(T)\), translating both endpoints changes only the independent midpoint density, never the displacement density. Its derivative at \(p=0\) vanishes by the tripod rotations. For fixed displacement \(ez\), differing reference labels confine the midpoint to the union of three strips of widths at most \(e|z|\). Integrating the midpoint third derivative by Gaussian domination therefore costs \(Ce|p|^3\). All quadratic terms in the decomposition sum to \(\rho\mathfrak q_\rho(h+p\cdot n)\), either by differentiation of the displayed formula or the existing smooth-approximation argument for (R1).
+
+It follows that for \(R\ge1,\ eR\le1,\ |p|R\le1\), the nonlinear core relative lower bound holds with an absolute constant:
+\[
+ N_\rho(U)-N_\rho(T)
+ \ge \rho\mathfrak q_\rho(h+p\cdot n)
+ -C\left[
+   \epsilon e^{-1}\sum_k\mathcal D_\rho(h_k^0)
+   +(\epsilon+|p|)G
+   +(\epsilon+L)Z\right].                                      \tag{R18}
+\]
+The pure binary term has quadratic errors in height and slope when \(p=0\). A term linear in the slope remains in the localized junction error. The radius now enters through \(\epsilon\), through the product \(|p|R\) and the bounded factor \(1+e^2 R^2\).
+
+### Prices from the midpoint derivative
+
+For a balanced stationary partition \(A\), use prices \(\beta_i\)
+in the functional \(S_\rho-2\sum_i\beta_i\gamma_2(A_i)\) and
+normalize \(\sum_i\beta_i=0\). Put
+\(\mathbf C v=(\int_{A_i}x\cdot v\,d\gamma_2)_i\).
+The translation mass derivative is \(-\mathbf C v\). The
+independent Gaussian midpoint and displacement therefore give
+\[
+ 2\beta\cdot\mathbf C v
+ =\left.\frac{d}{d\lambda}N_\rho(A+\lambda v)\right|_{\lambda=0}
+ =-a^{-2}\iint(q_A-q_T)(x,y)\,v\cdot\frac{x+y}{2}\,
+        d\Gamma_\rho(x,y).                                     \tag{R19}
+\]
+The term for the reference is zero by its rotational symmetry.
+Here \(\Gamma_\rho\) denotes the joint planar Gaussian law.
+To use the stationarity equation for this noncompact vector field,
+multiply \(v\) by smooth cutoffs on balls increasing to the plane.
+The first variations converge by Gaussian domination, since the
+vector fields and their derivatives are uniformly bounded and the
+derivative of the fixed-\(\rho\) joint Gaussian is polynomial
+times the density.
+
+For a fitted chart \(U\), the absolute translation derivative is at most
+\[
+ C\left[e|p|+(e+L)\sum_k\|h_k^0\|_{\gamma_1}\right].
+\]
+In each exact binary term the diagonal contributions use
+\(G_\rho'\) and \(G_\rho''\), which are respectively \(O(e|b|)\)
+and \(O(e)\) at the small chart heights. A tangential
+derivative of its positive interaction integral inserts
+\(-(s+t+2p_\tau)/(1+\rho)\) after shifting the coordinates.
+A normal derivative moves the whole rectangle, inserting
+\(-(u+v+2p_n)/(1+\rho)\) in its density when \(u,v\) range
+over the unshifted rectangle. Bound the rectangular density
+by \(p_\rho(0,0)\le C/e\). Use one factor
+\(|h^0(s)-h^0(t)|\le L|s-t|\), and bound the other by
+\(|h^0(s)|+|h^0(t)|\). Cauchy–Schwarz against the tangential
+Gaussian law gives the claimed \(CL\|h_k^0\|_{\gamma_1}\) bound,
+since the centered tangential midpoint has bounded second
+moment and is independent of the difference, whose second
+moment is \(e^2\). The shifted \(L^2\) norms are bounded by the
+unshifted ones using \(|p|R\le1\) and constancy on the tails.
+
+For the spectator term the price derivative of \(D_p\) costs
+\(Ce\exp(-c r^2/e^2)\), since \((1-\rho)/\rho\) multiplies the
+conditional score derivative. Keep the shifted tangential
+Gaussian density in integrating against \(|h|\). For the
+density derivative use
+\(|D_p(r,t)|\le Ce^{-1}(|t|+e^2|p|)\exp(-c r^2/e^2)\)
+and \(|h(r)|\le Lr\); the density contributes an additional
+factor \(C(r+|p|)\). Both costs are within
+\(C(e+L)\|h^0\|_{\gamma_1}\) by Gaussian Cauchy–Schwarz.
+
+For the derivative of a cross-strip term, insert the
+midpoint and retain the first endpoint's marginal Gaussian
+density. The conditional kernel has bound
+\(Ce^{-2}\exp(-c(r^2+s^2)/e^2)\) because
+\[
+ |s\tau_j-\rho r\tau_k|^2\ge s^2+\rho^2r^2
+\]
+on distinct rays. The normal perturbations cost at most
+\(\sqrt2 L(s^2+\rho^2r^2)^{1/2}\) in this distance, and the
+shift \((1-\rho)p\) costs only an absolute factor in the
+Gaussian bound. The midpoint insertion costs \(C(e+|p|)\)
+after using part of this exponential. Integrate with
+\(|h_j(s)|\le Ls\) on the other ray and use Cauchy–Schwarz
+with the retained marginal density on the first. The result
+is at most \(CL(e+|p|)\sqrt e\|h_k^0\|_{\gamma_1}\).
+The reference translation derivative is \(O(e|p|)\) by the
+midpoint-strip argument. This proves the chart derivative bound.
+
+For \(A\) and a clipped core \(U\) of (R7), the difference
+between their translation derivatives has absolute value at most
+\[
+ C\int_{\{A\ne U\}}(1+|x|)\,d\gamma_2(x).
+\]
+A disagreement pair can change only when an endpoint lies in this set. The conditional Gaussian first moment has linear growth, which gives the claim. In the actual clipping setup this error can be charged to \(E_O\). In the transition annulus, each \(A\)-to-\(U\) strip has length \((1-\chi)|g|\le\psi |g|\), and since \(|g|\le1/10\) its normal Gaussian mass is at most twice that of the corresponding \(O\)-to-\(T\) strip. Beyond the transition the two defect sets coincide. The tubes satisfy \(|x|\le C(1+r)\) for \(r\ge R\). For a normal fiber set of Gaussian mass \(m(r)\) on which \(O\ne T\), the simplex score margin bound of (P14) gives regret at least \(c\,m(r)^2\) after integrating in the normal coordinate. Indeed
+\(\min(|t|/\sigma,1)\ge\min(|t|,1)\), and a sublevel set \(\{|t|\le u\}\) has mass at most \(2\phi(0)u\) for \(0\le u<1\). Integrate its complementary mass over, for instance, \(0\le u\le m(r)/2\). The score kernel bound applies to each changed label including the spectator, because (P14) bounds the gap between the winning label and the largest of the other scores. Weighted Cauchy–Schwarz now gives the exterior estimate
+\[
+ \left(\int_{\{A\ne U\}}(1+|x|)\,d\gamma_2(x)\right)^2
+ \le C\left(\int_R^\infty(1+r)^2\,d\gamma_1(r)\right)L_O .
+\]
+If \(E_O\) is defined as in (R7), this contributes at most
+\(C R^{-2}\int_R^\infty(1+r)^2d\gamma_1(r)\,E_O\) to \(e^2|\beta|^2\).
+
+Finally the centroid map of the central tripod has both singular values equal to \(3/(4\sqrt\pi)\), by directly integrating its sector centroids. If \(d=\gamma_2\{A\ne T\}\), its translation mass derivative differs from that map by at most \(\sqrt{2d}\) in operator norm. For every unit \(v\), use
+\[
+ \left|\int (1_A-1_T)(x\cdot v)\,d\gamma_2\right|
+ \le\sqrt{\int|1_A-1_T|^2d\gamma_2}\sqrt{\int(x\cdot v)^2d\gamma_2}
+ =\sqrt{2d}.
+\]
+Thus the condition \(d\le10^{-8}\) in the existing chart theorem is ample for the pressure identity. In combination, at a balanced stationary comparison with the clipped chart and \(G=e(|p|^2+\sum\|h_k\|_{\gamma_1}^2)\),
+\[
+ e^2|\beta|^2
+ \le C\bigl[e(e^2+L^2)G
+ +R^{-2}\Big(\int_R^\infty(1+r)^2d\gamma_1(r)\Big)E_O\bigr].
+                                                               \tag{R20}
+\]
+Equations (R18) and (R20) replace the core Taylor bound and the bump-based price bound in the relative comparison. The junction mean estimate still has to turn \(G+Z\) into a bound by the sector and exterior energies, with coefficients that allow absorption. Establishing the fitted graph and exterior confinement inputs at a useful noise length remains a separate geometric requirement.
