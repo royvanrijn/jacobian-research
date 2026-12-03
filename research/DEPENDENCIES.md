@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 16650 claim/source nodes, 13418 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 678; proved: 15898.
+The graph contains 16655 claim/source nodes, 13418 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 679; proved: 15902.
 
-The complete endpoint inventory contains 748 records. Curated topic obligation lists omit 103 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 749 records. Curated topic obligation lists omit 104 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -5193,6 +5193,7 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | GAP-FACT-ERDOS404-CONSTANT-DERIVATIVE-EXPONENTIAL-COLLISIONS | mathematical | open | partial | Find a cutoff r0 such that the aligned constant–derivative construction (or its wide variant) has R_1^(-1)+R_2^(-1)>41^(r-6) for every r>=r0, and cover the finitely many remaining smaller jumps with local widths at most 41j. The proved uniform 2^(-c r/log r) decay leaves a logarithmic loss in the exponent. | GAP-FACT-ERDOS404-CONSTANT-DERIVATIVE-EXPONENTIAL-COLLISIONS (open) |
 | GAP-FACT-ERDOS404-F-ONE-FIVE-INFINITE | mathematical | open | partial | Prove f(1,5)=infinity, where f is the supremum of v_5 of finite sums of distinct factorials whose smallest index is 1. A uniform carry invariant is one proposed route, not a known equivalence. | GAP-FACT-ERDOS404-F-ONE-FIVE-INFINITE (open) |
 | GAP-FACT-ERDOS404-LARGER-PRIME-MANY-RESERVOIRS | mathematical | open | partial | At some fixed p in {101,257}, prove compatible coarse and fine complementary Fourier or support bounds at every sufficiently large actual boundary and supply the finite bridge. At 257 depths through fourteen hold uniformly. | GAP-FACT-ERDOS404-LARGER-PRIME-MANY-RESERVOIRS (open) |
+| GAP-FACT-ERDOS404-PRIME257-AVERAGE-EXCEPTIONAL-BOUNDARIES | mathematical | open | partial | At p=257, certify every remaining actual exact-boundary class in the local lifting induction, or the actual anchored target at those classes. Boundary-digit averaging supplies full local cover outside a proportion at most p^(−2r) under earlier interior covers, but permits exceptions including N=p^r. An all-depth proof also needs compatible smaller covers and the finite bridge. | GAP-FACT-ERDOS404-PRIME257-AVERAGE-EXCEPTIONAL-BOUNDARIES (open) |
 | GAP-FACT-ERDOS404-RESTRICTED-COARSE-HIGH-COMPLETION | mathematical | open | partial | In the same disjoint allocation at every sufficiently large actual boundary, obtain coarse coverage modulo 41^(D+r-h) or its good-class variant, and cover the high group of order 41^h, h=ceil(log_41(16W)). Supply compatible covers at smaller depths. | GAP-FACT-ERDOS404-RESTRICTED-COARSE-HIGH-COMPLETION (open) |
 | GAP-FACT-ERDOS404-REUSABLE-PRIMARY-PROJECTED-HOLES | mathematical | open | partial | At every sufficiently large prime-41 boundary with p^r dividing N, construct primary masks in one lower class whose holes projected modulo p^h are fewer than the projected shifts of a disjoint terminal menu in the linear layout. Supply compatible local covers for the finite initial depths. | GAP-FACT-ERDOS404-REUSABLE-PRIMARY-PROJECTED-HOLES (open) |
 | GAP-FACT-ERDOS404-SCALAR-COMPLEMENTARY-HIGH-FREQUENCIES | mathematical | open | partial | Obtain a scalar complementary overlap below one uniformly over every actual boundary of jump size r, in the prescribed exponential windows with s=9, for all r above a fixed cutoff. Supply compatible covers for the finitely many remaining smaller sizes. A suitable carry-weighted bound could instead prove the anchored cancellation if the compatible carry supports are controlled at every boundary. | GAP-FACT-ERDOS404-SCALAR-COMPLEMENTARY-HIGH-FREQUENCIES (open) |
@@ -5785,7 +5786,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 85 routes (3538 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 85 routes (3543 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

@@ -308803,6 +308803,11 @@
             "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
             "sha256": "6db583005e23f1eda993c18a5da733e74917524e1a7c582116ed8acc635d1038",
             "locator": "Proposition (Shared Taylor classes give a narrower exponential buffer)."
+          },
+          {
+            "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
+            "sha256": "bffab2b24139454d07f1cf47f342dfbf81ced57018355d140349b19142668f91",
+            "locator": "Theorem (Exponential density of local lifting at 257 under interior covers)."
           }
         ],
         "next_action": "Find an all-precision cancellation at any fixed prime and positive starting index. The periodic alphabet estimates bound the density of finite-precision witnesses from below, leaving a fixed positive integer identity to be proved."
@@ -319974,6 +319979,126 @@
         "external_review": false
       },
       {
+        "id": "CERT-FACT-ERDOS404-PRIME257-MIXED-TAYLOR-TEMPLATES",
+        "title": "Eight disjoint ordinary-layer mixed Taylor covers at 257",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_computation",
+        "scope": "At p=257 each of eight fixed disjoint 29-site templates outside the nine ordinary anchors covers (P mod p²,P' mod p) for every layer start divisible by p. Integer replay checks all 16,974,593 labels per template at zero; a Taylor shear supplies every start.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
+            "sha256": "bffab2b24139454d07f1cf47f342dfbf81ced57018355d140349b19142668f91",
+            "locator": "Proposition (Mixed Taylor coverage on disjoint ordinary-layer sites)."
+          },
+          {
+            "path": "factorial/verify_erdos404_mixed_taylor_layers.py",
+            "sha256": "c81c52bf28c116a5375ca34b27865819e78b8b2e8b52426c25e3c5affaf29cc9",
+            "locator": "Exact integer replay of mixed Taylor label coverage"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-SUFFIX-FIXED-BOUNDARY-DIGIT-TRANSFER",
+        "title": "Fourier transfer integrating one genuine boundary digit",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "For two disjoint mixed Taylor laws in an ordinary layer, fix a primitive normalized suffix frequency and vary the top digit of the actual start at the remaining conductor p^b, b>=3. Exact frequency recentering preserves the suffix. Orthogonality in the boundary digit and the p numerator lifts bounds their average absolute child mass by 1/p.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
+            "sha256": "bffab2b24139454d07f1cf47f342dfbf81ced57018355d140349b19142668f91",
+            "locator": "Proposition (Ordinary-layer Fourier transfer averaged over an actual boundary digit)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-MIXED-TAYLOR-DETERMINANT-LOSS",
+        "title": "Pointwise boundary loss from a mixed Taylor determinant",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "At a prescribed exact-depth boundary with n=n0+p^r u and remaining conductor b=r+k≤2r, the mixed Taylor law has a unit determinant between two differences in the same lower row. Their phase relation gives the explicit squared-child Parseval loss (2). In the layer N−2p at the highest conductor this yields a fixed loss independent of r. A cumulative bound on all exceptional paths is open.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
+            "sha256": "bffab2b24139454d07f1cf47f342dfbf81ced57018355d140349b19142668f91",
+            "locator": "Proposition (Deterministic loss from two mixed Taylor differences)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-PRIME257-AVERAGED-LOCAL-LIFT",
+        "title": "Exponential density of full local lifting at 257",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "For exact carry r>=15, p=257, W=p^a with 2<=a<r, and the stated smaller interior covers and reservation budget, put D=J_p(W−1) and G equal to the protected valuation increments. The bad Fourier parameter fraction among units u mod p^D is at most p/(p−1)·r·p^(r−D+2G), and every good parameter yields full local coverage modulo p^(D+r). G<=(D+1)/64. The least power W>=4pr makes the fraction at most p^(−2r). This bound does not certify individual prescribed boundary classes.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
+            "sha256": "bffab2b24139454d07f1cf47f342dfbf81ced57018355d140349b19142668f91",
+            "locator": "Theorem (Exponential density of local lifting at 257 under interior covers)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "GAP-FACT-ERDOS404-PRIME257-AVERAGE-EXCEPTIONAL-BOUNDARIES",
+        "title": "Repair exceptional prime-257 boundary parameters",
+        "kind": "gap",
+        "status": "open",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "evidence_type": "mathematical_obligation",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "scope": "At p=257, certify every remaining actual exact-boundary class in the local lifting induction, or the actual anchored target at those classes. Boundary-digit averaging supplies full local cover outside a proportion at most p^(−2r) under earlier interior covers, but permits exceptions including N=p^r. An all-depth proof also needs compatible smaller covers and the finite bridge.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
+            "sha256": "bffab2b24139454d07f1cf47f342dfbf81ced57018355d140349b19142668f91",
+            "locator": "Theorem (Exponential density of local lifting at 257 under interior covers)."
+          },
+          {
+            "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
+            "sha256": "bffab2b24139454d07f1cf47f342dfbf81ced57018355d140349b19142668f91",
+            "locator": "Proposition (Ordinary-layer Fourier transfer averaged over an actual boundary digit)."
+          },
+          {
+            "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
+            "sha256": "bffab2b24139454d07f1cf47f342dfbf81ced57018355d140349b19142668f91",
+            "locator": "Proposition (Deterministic loss from two mixed Taylor differences)."
+          }
+        ],
+        "next_action": "Use the exact recentered suffix transfer to obtain a loss at prescribed boundary digits, or repair its exceptional residue classes with genuine terminal shifts and the compatible carry set."
+      },
+      {
         "id": "CERT-FACT-ERDOS404-PRIME257-SUCCESSIVE-ANCHOR-MERGERS",
         "title": "Exact two-layer anchor merger replay at 257",
         "kind": "claim",
@@ -320180,6 +320305,11 @@
             "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
             "sha256": "6db583005e23f1eda993c18a5da733e74917524e1a7c582116ed8acc635d1038",
             "locator": "Proposition (Resilient two-digit covers in translated layers at prime 257)."
+          },
+          {
+            "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
+            "sha256": "bffab2b24139454d07f1cf47f342dfbf81ced57018355d140349b19142668f91",
+            "locator": "Theorem (Exponential density of local lifting at 257 under interior covers)."
           }
         ],
         "next_action": "Bound the projected missing rows of the actual terminal sumset at the movable cut, or prove that those rows cannot contain a translate of the buffer set. A uniform bound on compatible-history phase losses is a possible route. Supply the smaller uniform covers up to the asymptotic threshold."
@@ -321302,6 +321432,11 @@
             "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
             "sha256": "6db583005e23f1eda993c18a5da733e74917524e1a7c582116ed8acc635d1038",
             "locator": "Proposition (Single-anchor Fourier transfer)."
+          },
+          {
+            "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
+            "sha256": "bffab2b24139454d07f1cf47f342dfbf81ced57018355d140349b19142668f91",
+            "locator": "Theorem (Exponential density of local lifting at 257 under interior covers)."
           }
         ],
         "next_action": "At p=257 prioritize the buffered terminal-hole estimate, which can accept exact exceptions instead of requiring full terminal coverage. The first depth-fifteen calibration verifies global cross-row mixing and complementary slopes on selected projected classes. Uniform terminal contraction remains an alternative route."
@@ -855872,6 +856007,76 @@
             }
           ],
           "explanation": "Short and movable compatible carry buffers, an adaptive anchor transfer, sparse translated-hole incidence and limited depth-fifteen calibration."
+        },
+        {
+          "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
+          "sha256": "bffab2b24139454d07f1cf47f342dfbf81ced57018355d140349b19142668f91",
+          "role": "proof",
+          "claims": [
+            "CERT-FACT-ERDOS404-PRIME257-MIXED-TAYLOR-TEMPLATES",
+            "FACT-ERDOS404-SUFFIX-FIXED-BOUNDARY-DIGIT-TRANSFER",
+            "FACT-ERDOS404-PRIME257-AVERAGED-LOCAL-LIFT",
+            "FACT-ERDOS404-MIXED-TAYLOR-DETERMINANT-LOSS"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-FACT-ERDOS404-PRIME257-AVERAGE-EXCEPTIONAL-BOUNDARIES"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition (Mixed Taylor coverage on disjoint ordinary-layer sites).",
+              "kind": "proposition",
+              "line": 21,
+              "title": "Proposition (Mixed Taylor coverage on disjoint ordinary-layer sites).",
+              "nodes": [
+                "CERT-FACT-ERDOS404-PRIME257-MIXED-TAYLOR-TEMPLATES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Ordinary-layer Fourier transfer averaged over an actual boundary digit).",
+              "kind": "proposition",
+              "line": 60,
+              "title": "Proposition (Ordinary-layer Fourier transfer averaged over an actual boundary digit).",
+              "nodes": [
+                "FACT-ERDOS404-SUFFIX-FIXED-BOUNDARY-DIGIT-TRANSFER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Deterministic loss from two mixed Taylor differences).",
+              "kind": "proposition",
+              "line": 123,
+              "title": "Proposition (Deterministic loss from two mixed Taylor differences).",
+              "nodes": [
+                "FACT-ERDOS404-MIXED-TAYLOR-DETERMINANT-LOSS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Exponential density of local lifting at 257 under interior covers).",
+              "kind": "theorem",
+              "line": 180,
+              "title": "Theorem (Exponential density of local lifting at 257 under interior covers).",
+              "nodes": [
+                "FACT-ERDOS404-PRIME257-AVERAGED-LOCAL-LIFT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Genuine boundary-digit Fourier contraction and the resulting density estimate, with the mixed Taylor template certificate."
+        },
+        {
+          "path": "factorial/verify_erdos404_mixed_taylor_layers.py",
+          "sha256": "c81c52bf28c116a5375ca34b27865819e78b8b2e8b52426c25e3c5affaf29cc9",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-PRIME257-MIXED-TAYLOR-TEMPLATES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact replay of eight disjoint mixed Taylor covers in the ordinary layer."
         },
         {
           "path": "factorial/verify_erdos404_anchor_mergers.py",
