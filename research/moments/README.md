@@ -1508,6 +1508,8 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | The full averaged stack value can reverse twice at every positive correlation | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STACK_VALUE_REVERSAL.md) |
 | Three centered interface arms exclude a nonsimplex right contact | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md) |
 | Balanced radial twists lower the optimized normal stress at 393/500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ABSOLUTE_INTERFACE_SIGN_COMPARISON.md) |
+| Contracted source recurrence excludes long terminating arms at a centered right contact | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md) |
+| Stopped Gaussian reveals preserve an endpoint compatibility obstruction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STOPPED_REVEAL_COMPATIBILITY.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

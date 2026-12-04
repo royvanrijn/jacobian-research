@@ -554,6 +554,149 @@ by taking \(p\) small and \(L\) large. This supplies
 finite-arm and apex bounds for any band with a supplied
 local radius (LO10).
 
+## Long arms and contraction of phases
+
+Fix a compact correlation band \(J=[l,u]\subset(0,1)\)
+and a ball radius \(D>0\). Suppose a planar partition has
+\(\mathcal L_r(A)\le\mathcal L_r(T)\) at \(r\in J\)
+and three disjoint fixed-tag arcs of length at least \(L\)
+from the origin, as in (LO6). There is a radius \(M\),
+depending on \(D,J\), such that
+\[
+  \sup_{M\le |z|\le rL}\min_i |A_i\cap B_D(z)|\longrightarrow0
+                    \qquad(L\to\infty) .                  \tag{LO12}
+\]
+The inner measure is ordinary planar area. Convergence is
+uniform over the partitions and rates with the given
+hypotheses.
+
+For actual balanced maximizers, (PP2) puts uniformly
+positive area of all three labels in \(B_D(rx)\) at
+each genuine triple junction \(x\), for one fixed \(D\)
+on the band. Thus sufficiently long selected arms at a
+right contact leave no genuine triple junction with
+\(M/r\le |x|\le L\). If the shortest of three centered
+arms terminates at a genuine junction at length \(L\),
+its endpoint has radius at most \(L\), and the estimates
+below make its radius grow with \(L\).
+Consequently such a terminating arm has bounded length at
+a right contact. The bound uses the source area recurrence
+and the stress inequality directly.
+[Contracted source windows at triple points (PP2)](THREE_CELL_PRESSURE_CONTRACTION_PROPAGATION.md#contractive-recentering-and-isolated-ends)
+
+It suffices first to work on a subband with
+\(u<\sqrt{(1+l)/2}\), and then to use finitely many such subbands.
+Choose \(q\) strictly between \(\max(u,1/2)\) and
+\(\sqrt{(1+l)/2}\). Write \(G_r\)
+for the Gaussian joint density on the pair of physical endpoints.
+Discard interfaces outside the three selected arcs but retain
+their contribution as a nonnegative error \(E_{\rm ext}\).
+The comparison on the square \([0,L]^2\) in (LO6) and (LO7)
+gives the budget
+\[
+  E_{\rm self}+E_{\rm cross}+E_{\rm ext}
+        \le B_L:=18(2\pi\sqrt{1-u^2})^{-1}[1-\Phi(L)].       \tag{LO13}
+\]
+Here \(E_{\rm self}\) is twice the integral of each arc's
+self density minus the matching straight-ray density,
+\(E_{\rm cross}\) is the corresponding summed cross-ray
+excess, and \(E_{\rm ext}\) contains all terms with at least
+one unselected endpoint. Each term is nonnegative. Repeated
+tags, if present, only add nonnegative energy. All estimates
+below are uniform on the chosen subband.
+
+The prefixes \(0\le t\le qL\) lie within \(o(1)\) of three
+unit-speed rays with angles \(120^\circ+o(1)\). For details,
+put \(\delta_i=qL-|X_i(qL)|\). The radial defect \(t-|X_i(t)|\)
+is nondecreasing. On \([qL,qL+1]^2\) the reference density
+is bounded below by \(c\exp[-(qL+1)^2/(1+r)]\) with \(c>0\)
+uniform, since \(|t-s|\le1\). Retaining the radial defect
+in the exponential as in (LO9) gives
+\[
+   \delta_i\le \frac{C B_L}{qL}
+                       \exp\left(\frac{(qL+1)^2}{1+r}\right).
+\]
+Since \(q^2/(1+l)<1/2\), this tends to zero exponentially in
+\(L^2\). Put \(\tau_i=X_i(qL)/|X_i(qL)|\), well-defined for
+large \(L\). The function \(t-X_i(t)\cdot\tau_i\) is
+nondecreasing and equals \(\delta_i\) at \(qL\), so
+\[
+ \sup_{0\le t\le qL}|X_i(t)-t\tau_i|
+               \le (2qL\delta_i)^{1/2}=:\eta_i .
+\]
+On the fixed rectangle \([1,3/2]\times[2,3]\), retain the
+nonnegative mean-position defect from (LO7), as in (LO9).
+Since the reference cross density has a positive uniform
+lower bound on this rectangle, there is a \(t\in[1,3/2]\)
+with \(|\sum_i X_i(t)|\le C\sqrt{B_L}\).
+Hence \(|\sum_i\tau_i|\le C\sqrt{B_L}+\sum_i\eta_i=o(1)\).
+For any distinct \(i,j\), the identity
+\(\tau_i+\tau_j=-\tau_k+\sum_h\tau_h\) then gives
+\(\tau_i\cdot\tau_j=-1/2+o(1)\).
+
+For a possible endpoint \(p=X_1(L)\), the Lipschitz bound
+gives
+\[
+ |p|\ge |X_1(qL)|-(1-q)L\ge (2q-1)L-\delta_1 .
+\]
+This diverges uniformly as \(L\to\infty\).
+
+Take any \(z\) with \(M\le |z|\le rL\), and put \(B=B_D(z)\).
+For large \(L\) the ray angles are bounded below by
+\(\pi/2\), and each prefix is within distance one of
+its ray. If the ball meets two of the ray neighborhoods
+of width one, points on the two rays lie in \(B_{D+1}(z)\).
+Their squared distance is at least the sum of their
+squared radii, since their angle is obtuse. Thus their
+distance is at least \(\sqrt2(|z|-D-1)\) and at most
+\(2(D+1)\), which is impossible if \(M=4(D+1)\).
+For \(x,y\in B\) the actual density satisfies
+\[
+       G_r(x,y)\ge c_D
+          \exp\left(-\frac{(rL+D)^2}{1+r}\right)=:g_L,
+\]
+because \(|z|\le rL\) and \(|x-y|\le2D\). Let \(m\) be the total
+unselected length in \(B\). The weights on all pair products
+are at least \(1/2\), so \(g_L m^2/2\le E_{\rm ext}\le B_L\).
+Also for returning portions of a selected arc, define
+\[
+ S_i=\{t\in[qL,L]:X_i(t)\in B\}.
+\]
+On \(S_i\times S_i\) the actual self density is again at least
+\(g_L\). The reference self density is at most
+\(C\exp[-q^2L^2/(1+r)]\), which is at most \(g_L/2\) for
+large \(L\) since \(q>u\). Integrating the self excess shows
+\(g_L|S_i|^2\le B_L\). Both \(m\) and the three returning
+lengths tend to zero uniformly, since
+\(r^2/(1+r)<1/2\) uniformly on the compact band.
+
+If no selected prefix reaches \(B\), its total interface length
+tends to zero. Otherwise the selected prefixes in \(B\) lie in
+a strip of width \(2\max_i\eta_i\) around the supporting line of
+one ray. The removed strip area is at most \(4D\max_i\eta_i\).
+The two open caps left by removing the strip are convex, and
+only returning or unselected interface portions meet their
+interiors. On a bounded convex set \(\Omega\), integration along
+segments gives
+\(\int |f-f_\Omega|\le4\operatorname{diam}(\Omega)|Df|(\Omega)\);
+the same inequality applies to finite-perimeter indicators
+by approximation, as in (LO11). Thus within each cap a
+single majority label occupies all but at most \(8D\) times
+its internal interface length. At least one of the three labels
+has area in \(B\) at most
+\[
+        4D\max_i\eta_i
+            +8D\left(m+\sum_i|S_i|\right)=o(1).
+\]
+The case with no prefix follows by using the whole ball as one
+convex piece. This proves (LO12).
+
+All constants here can be taken from explicit Gaussian density
+bounds, the normal tail, and the prescribed \(D\) and source area lower bound. The
+argument only needs pointwise recurrence of incident label
+area at contracted centers. It does not impose connectedness
+on any label or require that source wall tags agree in advance.
+
 ## Common-endpoint restriction for the surface interaction
 
 Write \(\vartheta=\sqrt\rho\) and \(d_0=1-\rho\).
