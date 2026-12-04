@@ -168,6 +168,40 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_live_directional_786.py --workers 6 --through 150
 ~~~
 
+## The complete stage-150 gain
+
+The direct low-amplitude branch supplies the lower cutoff
+\(A=37/500\) for the gain \(7/2\) at the same relative
+reserve \(1/4000\). To reuse the stage-125 prices, first
+convert the earlier normalized amplitudes to physical
+modal amplitudes. Intersect each interval with the new
+amplitude range and renormalize it for the stage-150
+comparison. This changes the proposal partition for the
+new modal coordinate. Every retained price is checked
+again at the actual stage-150 state.
+
+The 379 remapped parents consist of 70 ordinary and 309
+signed directional cells. The inherited prices certify
+all ordinary cells and 299 signed cells. The remaining
+ten parents are covered by 12 repriced directional cells.
+The exact rational high-amplitude cover therefore has
+70 ordinary and 311 directional cells. Thirty-two use
+positive tilted ellipse prices. The largest inherited
+ordinary upper bound is less than \(2.24993949<9/4\).
+The full exact cover matches the live stage and activates
+the gain \(7/2\).
+
+The terminal comparison at \(393/500\) still requires
+exclusion of the entire reserved adverse cone after the
+gain updates.
+
+[Fixed stage-150 gain checker](check_three_cell_stage150_directional_786.py)
+and [exact receipt](three_cell_stage150_directional_786_verification.json.xz).
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_stage150_directional_786.py --workers 6
+~~~
+
 [Joint ellipse and stage 100](THREE_CELL_786_HIGH_ELLIPSE_PRICE.md)
 · [Terminal small-amplitude branch](THREE_CELL_786_SHAPED_TERMINAL_BRANCH.md)
 · [Conditional reflected join](THREE_CELL_REFLECTED_CHORD_TO_786.md)

@@ -1502,6 +1502,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Raw-conditional shaped comparisons exclude amplitudes through .060 at stage 125 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_786_STAGE112.md) |
 | Raw-conditional exclusions and ellipse prices activate the stage-125 gain at 393/500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_786_STAGE112.md) |
 | The actual stage-150 raw-conditional comparison excludes amplitudes through .074 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_786_STAGE112.md) |
+| Physical-amplitude remapping activates the full stage-150 gain at 393/500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_786_STAGE112.md) |
 | A localized shape comparison saturates at the simplex and gives an angle rigidity criterion | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md) |
 | All-axis infinitesimal rotations miss an explicit full-rank nonsimplex partition | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONDITIONAL_FIBER_ROTATIONS.md) |
 | The full averaged stack value can reverse twice at every positive correlation | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STACK_VALUE_REVERSAL.md) |

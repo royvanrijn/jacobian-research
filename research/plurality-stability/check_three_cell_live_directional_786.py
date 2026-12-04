@@ -17,13 +17,13 @@ import check_three_cell_stage88_directional_786 as stage88
 import check_three_cell_stage100_directional_786 as stage100
 import check_three_cell_stage112_directional_786 as stage112
 import check_three_cell_stage125_directional_786 as stage125
-import check_three_cell_stage150_raw_conditional_terminal as terminal150
+import check_three_cell_stage150_directional_786 as stage150
 import check_three_cell_stage112_shaped_terminal as terminal112
 
 
-STAGES = (6, 11, 15, 20, 26, 31, 41, 47, 57, 64, 72, 80, 88, 100, 112, 125)
+STAGES = (6, 11, 15, 20, 26, 31, 41, 47, 57, 64, 72, 80, 88, 100, 112, 125, 150)
 EXPECTED_GAINS = ("3/2", "9/5", "2", "11/5", "12/5", "13/5", "14/5",
-                  "59/20", "31/10", "16/5", "33/10", "67/20", "169/50", "17/5", "171/50", "69/20")
+                  "59/20", "31/10", "16/5", "33/10", "67/20", "169/50", "17/5", "171/50", "69/20", "7/2")
 
 
 def dispatch(state, tape, pool, workers):
@@ -37,6 +37,8 @@ def dispatch(state, tape, pool, workers):
         stage112.replay(tape, pool, workers)
     elif index == 125:
         stage125.replay(tape, pool, workers)
+    elif index == 150:
+        stage150.replay(tape, pool, workers)
     else:
         scope = {47: stage47, 57: stage57, 64: stage64, 72: stage72, 80: stage80, 88: stage88, 100: stage100}
         scope[index].replay(tape, pool, workers)
@@ -48,17 +50,12 @@ verify = early.proof.phase.base.rescale(early.verify, "<live .786 directional pr
     "if stage_index==26:\n                    hybrid(state,tape,pool,workers)":
         "if stage_index>=26:\n                    dispatch(state,tape,pool,workers)",
     "if stage_index==26:\n            raise CheckpointReached":
-        ("if stage_index==STOP_STAGE:\n"
-         "            if stage_index==150:\n"
-         "                state={key:stage[key] for key in interval.STATE_FIELDS}\n"
-         "                state.update(bank=captured['bank'], spectrum=captured['spectrum'])\n"
-         "                terminal150.matched_replay(state,workers=workers)\n"
-         "            raise CheckpointReached"),
+        "if stage_index==STOP_STAGE:\n            raise CheckpointReached",
     "high.singleton.stage_limit(28)": "high.singleton.stage_limit(STOP_STAGE+2)",
     "if consumed!=[record[0] for record in SCOPES]:": "if tuple(consumed)!=STAGES:",
     "Complete directed .786 prefix through stage26": "Complete directed .786 prefix through stage",
 })
-verify.__globals__.update(dispatch=dispatch, terminal150=terminal150)
+verify.__globals__["dispatch"] = dispatch
 
 
 def read_receipt(checker):
@@ -76,8 +73,8 @@ def main():
     if args.workers < 1:
         parser.error("Choose at least one support worker")
     records = read_receipt(early)["records"] + read_receipt(later)["records"]
-    sources = (stage47, stage57, stage64, stage72, stage80, stage88, stage100, stage112, stage125)
-    sources = sources[:(64, 72, 80, 88, 100, 112, 125).index(min(args.through,112))+3]
+    sources = (stage47, stage57, stage64, stage72, stage80, stage88, stage100, stage112, stage125, stage150)
+    sources = sources[:(64, 72, 80, 88, 100, 112, 125, 150).index(min(args.through,112))+3]
     records.extend(read_receipt(source)["record"] for source in sources)
     count = len(records)
     expected = tuple(zip(STAGES[:count], EXPECTED_GAINS[:count]))
