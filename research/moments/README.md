@@ -1572,6 +1572,9 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | The first-mode cap-Gram fidelity is exact on a wider circular width cube | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) |
 | Strict balanced planar exchange gains persist in distinct Gaussian planes | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMPLEMENTARY_EXCHANGE_FINITE_AMPLITUDE.md) |
 | Exact discrete exterior dilation forces a simplex exterior | Internal result | proved | [Source](../plurality-stability/THREE_CELL_DISCRETE_EXTERIOR_DILATION.md) |
+| Polynomial angular rigidity from the von Mises self deficit | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NOISE_SCALE_ANGULAR_COHERENCE.md) |
+| Near-optimal partitions synchronize full angular labels at the noise length | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NOISE_SCALE_ANGULAR_COHERENCE.md) |
+| Balanced finite simplex transplants can reverse at any two positive rates | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FINITE_TRANSPLANT_RATE_REVERSAL.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
