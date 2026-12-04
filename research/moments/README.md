@@ -1523,6 +1523,13 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | The matched live stage 30 at 197/250 admits gain 13/5 | Internal result | open | [Source](../plurality-stability/THREE_CELL_EARLY_DIRECTIONAL_788.md) |
 | Small centroid inversion forces approximation by a balanced affine fan | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SPATIALLY_SELECTIVE_BLOCK_EXCHANGE.md) |
 | Complementary spatial exchanges with a tied simplex have strict equality rigidity | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SPATIALLY_SELECTIVE_BLOCK_EXCHANGE.md) |
+| All binary grouped transverse exterior charts are excluded through 0.947 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ORDERED_STRIP_EXTERIOR_EXCLUSION.md) |
+| Exact initial Borell charge and conditional perimeter–centroid connection | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BORELL_ENDPOINT_CHARGES.md) |
+| Small complementary copy exchanges strictly lose at winner-stationary inputs | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMPLEMENTARY_EXCHANGE_FINITE_AMPLITUDE.md) |
+| Correlated complementary exchanges preserve the exact transfer spectrum | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CORRELATED_AND_SHARED_COPY_EXCHANGE.md) |
+| The simplex auxiliary margin integrates exactly in a complementary exchange | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXCHANGE_EXACT_PROJECTION_PENALTY.md) |
+| Balanced changes on one thin simplex facet have strict relative loss | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXCHANGE_THIN_SINGLE_WALL.md) |
+| The complete live stage 37 at 197/250 admits gain 14/5 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE37_DIRECTIONAL_788.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

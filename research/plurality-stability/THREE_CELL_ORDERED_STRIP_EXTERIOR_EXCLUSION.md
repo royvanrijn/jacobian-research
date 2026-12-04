@@ -197,6 +197,165 @@ contradicting (TD8). A single uniform group containing all
 three labels is already a balanced fractional reference and
 satisfies the same exclusion.
 
+## Repeated ordinary orders need a different argument
+
+The convexity calculation does not extend to every repeated
+ordinary word. At \(r=4/5\), use the order \(0,1,0,2,0\)
+and finite boundaries \((-13/10,-6/5,-11/10,1/10)\).
+In general the half Hessian in boundary quantiles is
+\[
+ B_{jk}
+   =(d_j\cdot d_k)M_{jk}
+       -\mathbf 1_{j=k}\,r\sum_l
+                   (d_j\cdot d_l)M_{jl}\frac{\phi(a_l)}{\phi(a_j)}.
+\]
+This follows by differentiating the same first-variation
+formula as for (OS1), with the score evaluation point and
+the boundary positions differentiated together.
+For the direction \((-2,-2,0,-1)\), the directed checker
+gives \(v^{\mathsf T}Bv<-4/25\). Affine price terms have
+zero Hessian and cannot restore convexity. This example
+tests the unconstrained ordered quantile family. It gives
+no stationary escaping chart.
+
+## Arbitrary one-dimensional binary grouped profiles on \([3/4,947/1000]\)
+
+Fix \(3/4\le r\le947/1000\) and an actual balanced planar
+maximizer \(A\). No stationary one-dimensional exterior chart
+with all three labels present can consist of a uniformly
+shared pair against the third label. The two phases may each
+occupy infinitely many intervals. In particular, a common
+support continuum in the degree-one reduction at these
+correlations must produce an ordinary stationary profile.
+[Continuum reduction and the fractional alternative](THREE_CELL_SCORE_DEGREE_AND_JUNCTION_ORIENTATION.md#a-common-support-continuum-forces-a-one-dimensional-stationary-chart)
+
+After relabeling write the proposed chart as
+\(B=(g/2,g/2,1-g)\), with \(g\) an indicator on the line and
+both phases of positive measure. The two shared labels
+have identical scores and tie on the shared set, so that
+the centered prices are \((b,b,-2b)\). Set
+\(\theta=2/3+2b\) and \(\sigma=\sqrt{1-r^2}\).
+Stationarity says \(T_rg\ge\theta\) on \(\{g=1\}\) and
+\(T_rg\le\theta\) on \(\{g=0\}\). As the kernel is strictly
+positive, both phases imply \(0<\theta<1\).
+
+Write \(p(q)=\int g(q+x)\,d\gamma_1(x)\), and let
+\(P_\sigma g(q)=\int g(q+\sigma x)\,d\gamma_1(x)\).
+Among sets with a given unit-width Gaussian mass about \(q\),
+the centered interval maximizes the mass at width \(\sigma\).
+The ratio of the two centered Gaussian densities decreases
+with distance from \(q\); subtract its value at the interval's
+edge and compare the integrals on each side of the edge.
+Thus \(P_\sigma g(q)\ge\theta\) forces
+\[
+              p(q)\ge a_r(\theta),\qquad
+       a_r(z)=2\Phi\!\left(\sigma\Phi^{-1}\big((1+z)/2\big)\right)-1.
+                                                               \tag{OS4}
+\]
+Use \(T_rg(x)=P_\sigma g(rx)\) at a point in the shared
+phase. At a point in the other phase the same bound on \(1-g\)
+gives \(p(q)\le1-a_r(1-\theta)\). The two witness points
+may be different. Since \(p\) is continuous and
+\(a_r(z)\le z\), some translate has
+\[
+                         a_r(\theta)\le p(q)\le1-a_r(1-\theta).
+\]
+
+Put \(J_r(p,p)=\mathbb P(X\le\Phi^{-1}(p),Y\le\Phi^{-1}(p))\)
+for a scalar Gaussian pair of correlation \(r\).
+The priced energy of the translate with mass \(p=p(q)\)
+is \(2\theta-1/3+\tfrac32(\langle g_q,T_rg_q\rangle-2\theta p)\),
+where \(g_q=g(q+\cdot)\). Expanding the label vector gives
+this equality. Borell's inequality bounds the energy above by
+\[
+          F_{r,\theta}(p)=2\theta-\tfrac13
+                         +\tfrac32\big(J_r(p,p)-2\theta p\big).
+                                                               \tag{OS5}
+\]
+The function \(J_r(p,p)\) is convex in \(p\) since its
+derivative is \(2\Phi(\sqrt{(1-r)/(1+r)}\,\Phi^{-1}(p))\).
+Therefore the maximum of (OS5) on the mass interval in
+(OS4) is attained at one of its two endpoints.
+[Borell's inequality in Mossel–Neeman, Theorem 1.1](https://arxiv.org/abs/1210.4126)
+
+To restrict \(\theta\), use the global supporting bound
+(VV8) from the balanced mass vector. The bound extends
+to boundary targets by continuity: relabeling an arbitrarily
+small Gaussian mass changes the energy by at most twice
+that mass, and this supplies approximation of partitions
+between approaching quota vectors. Comparing first with
+the all-singleton quota and then with the two equal masses
+on the shared labels gives
+\[
+ \begin{split}
+ \theta&\ge\tfrac23-\tfrac12\big(1-S_r(T)-2(1-r)/3\big),\\
+ \theta&\le\tfrac23+\tfrac12+\arcsin(r)/\pi-S_r(T)-(1-r)/6 .
+ \end{split}                                                    \tag{OS6}
+\]
+Here \(S_r(A)\ge S_r(T)\), where \(T\) is the simplex, and
+the two-mass optimum is the binary halfspace value.
+For a tighter upper price bound let \(w=7/8\) and compare
+with quota \((w/2,w/2,1-w)\). Borell separately on its three
+labels supplies an upper bound at this quota. The resulting
+third constraint is
+\[
+ \theta\le \tfrac23+
+ \frac{2J_r(w/2,w/2)+J_r(1-w,1-w)-S_r(T)
+             -\tfrac32(1-r)(w-2/3)^2}{3(w-2/3)} .               \tag{OS7}
+\]
+[Supporting bound for the volume value, VV8](THREE_CELL_VOLUME_VALUE_DERIVATIVES.md#strong-convexity-across-positive-masses)
+
+The directed checker establishes that the two endpoint values
+of (OS5) are each smaller than \(S_r(T)-1/1000\) on the band
+for all prices allowed by (OS6) and (OS7). It bisects closed
+rectangles in \((r,\theta)\), discards those separated from
+the allowed price range, and bounds both endpoint values on
+each remaining rectangle. The exact diagonal Gaussian formula is
+\[
+ J_r(p,p)=p^2+\frac1{2\pi}\int_0^{\arcsin r}
+       \exp\!\left(-\frac{\Phi^{-1}(p)^2}{1+\sin t}\right)dt .
+\]
+This follows by integrating the bivariate Gaussian density
+derivative in correlation. For \(\Phi^{-1}(p)^2\le2\) the
+function of \(\sin t\) in the integrand is concave, so Jensen
+gives an upper bound using the mean
+\((1-\sqrt{1-r^2})/\arcsin r\). The checker uses monotone
+right-endpoint sums with 256 exact panels for the quota
+bound and where a sharper endpoint bound is needed. It
+proves 379 price exclusions and 1221 energy rectangles.
+The certified translate contradicts the escaping-window
+floor (TD8), which holds in every fixed translate of \(B\).
+
+[Directed grouped exterior checker](check_three_cell_grouped_exterior.py)
+
+    .venv/bin/python -B research/plurality-stability/check_three_cell_grouped_exterior.py
+
+The exclusion also separates sufficiently late charts of
+an inward chain from the entire one-dimensional grouped class.
+Assume all labels are present in one chart. The recurrence
+below gives a uniform positive lower bound on their masses in
+subsequent charts. If a sequence of late charts approached
+the grouped class in \(L^1(\gamma_2)\), pass to a subsequence
+with the same grouping and convergent axis directions.
+After aligning the axes, the local weak limits of the
+approximate profiles are of the form \((g/2,g/2,1-g)\) for
+a simplex-valued scalar \(0\le g\le1\) on a line. To justify
+the axis alignment, the rotations tend to the identity and
+act continuously on each \(L^1\) test function. Boundedness
+of the profiles suffices for convergence against those tests.
+
+The summable energy drops in (OS3) make the consecutive
+weak limits equal. Thus the limit satisfies its stationary
+winner equation and inherits the floor (TD8) in every fixed
+translate. If the set \(0<g<1\) has positive measure,
+the threshold equation makes \(T_rg=\theta\) on a set
+of positive measure. Analyticity and Mehler injectivity
+then give \(g\equiv\theta\). Its priced energy is
+\(1/3-\tfrac32(\theta-2/3)^2\), below the escaping floor.
+Otherwise \(g\) is ordinary and the preceding comparison
+applies. This proves positive separation from the grouped
+class even when there is no bound on the number of intervals.
+
 ## Scale-linked chains and approximate strips
 
 Let \(B_k(u)\), \(k\ge0\), be a simultaneous local weak-*
