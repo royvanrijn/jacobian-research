@@ -468,6 +468,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Global two-mode matrix certificates and an additional polar loss | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_TWO_MODE_ENERGY.md) |
 | Two positive aligned-arc profiles are excluded by compatible harmonic comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) |
 | Finite-amplitude aligned-arc failure at 0.963 is excluded by angular compatibility | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FINITE_AMPLITUDE_ALIGNED_OBSTRUCTION.md) |
+| Fixed angular extractions cannot repair independent alignment near one | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGH_RATE_ANGULAR_MODE_OBSTRUCTION.md) |
 | Optimized angular extraction gives a wider radial weight and a two-positive-mode comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) |
 | Optimized angular comparison excludes the retained profiles at 0.97, 0.98 and 0.99 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) |
 | The wider optimized angular tilt gives a terminal full-row comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md) |
