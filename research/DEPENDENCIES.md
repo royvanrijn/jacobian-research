@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 17184 claim/source nodes, 13889 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 761; proved: 16249; stale: 98; unmapped: 2.
+The graph contains 17185 claim/source nodes, 13890 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 761; proved: 16250; stale: 98; unmapped: 2.
 
 The complete endpoint inventory contains 752 records. Curated topic obligation lists omit 103 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -841,6 +841,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | [PIS-THREE-CELL-SHARP-FIRST-SECOND-ANGULAR-ENERGY](plurality-stability/THREE_CELL_SHARP_TWO_MODE_ENERGY.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-GLOBAL-TWO-MODE-MATRIX-AND-POLAR-BOUND](plurality-stability/THREE_CELL_SHARP_TWO_MODE_ENERGY.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-DIRECTED-ALIGNED-ARC-OBSTRUCTIONS-AND-ANGULAR-LOSS](plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION](plurality-stability/THREE_CELL_FINITE_AMPLITUDE_ALIGNED_OBSTRUCTION.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-OPTIMIZED-ANGULAR-REMAINDER](plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-OPTIMIZED-ANGULAR-PROFILE-EXCLUSIONS](plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-OPTIMIZED-ANGULAR-TERMINAL-MODAL-COMPARISON](plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md) | proved | partial | none in declared routes |
@@ -2463,7 +2464,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 83 routes (4721 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 83 routes (4722 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

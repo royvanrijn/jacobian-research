@@ -10647,6 +10647,29 @@
           "verification_note": "Arb incomplete gamma integrals, exact rational radial masses, positive polar expansion and directed tail; first-mode loss alone suffices at 0.97. The harmonic values for a consecutive-arc control describe that assignment alone."
         },
         {
+          "id": "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION",
+          "state": "proved",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "canonical_source": "plurality-stability/THREE_CELL_FINITE_AMPLITUDE_ALIGNED_OBSTRUCTION.md",
+          "checker": "plurality-stability/check_three_cell_equal_pair_aligned.py",
+          "artifact_hash": "sha256:c24697ee776ec7aadd8e29d55e728a8edd06d3dd5f4b48bf6e78f01652430e70",
+          "evidence": [
+            "plurality-stability/three_cell_equal_pair_aligned_inputs.json",
+            "plurality-stability/three_cell_equal_pair_aligned_verification.json"
+          ],
+          "proof_type": "exact balanced annular witness with directed polar integrals and analytic pairwise angular loss",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_equal_pair_aligned.py --verify"
+          ],
+          "title": "Finite-amplitude aligned-arc failure at 0.963 is excluded by angular compatibility",
+          "scope": "At exactly rho=963/1000 an exactly balanced 54-annulus profile with two equal circular masses has independently aligned excess in [1.6110119,1.6110319]e-7. The quadratic coefficient on the ray toward that profile is below -3.36e-6 at equal widths. Every ordinary planar partition realizing precisely the retained profile has excess below -9.69e-6. Neither the first failing rate for the relaxation nor the unrestricted comparison is determined.",
+          "verification_note": "Exact quota check, degree-750 Arb polar expansion with a uniform tail, negative directed ray curvature and a separate directed EP2 plus GAC22 pair loss. The 62-annulus multistart optimization supplies numerical trial values only."
+        },
+        {
           "state": "proved",
           "dependency_coverage": "partial",
           "independent_replay": false,
@@ -587726,6 +587749,22 @@
           "sha256": "d5c2927a66be6d6aefe5e26df1b18205f193c6c60f9961170fa62de7294c55c5",
           "locator": "Exact first-mode pairing on a wider mass cube, GAC24–GAC25"
         }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION",
+        "premises": [
+          "PIS-THREE-CELL-EXACT-POLAR-MOMENT-HIERARCHY",
+          "PIS-THREE-CELL-EXACT-SHARED-FIRST-MOMENT-WITH-TWO-EQUAL-CIRCULAR-MASSES",
+          "PIS-THREE-CELL-OPTIMIZED-ANGULAR-REMAINDER"
+        ],
+        "conclusion": "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_FINITE_AMPLITUDE_ALIGNED_OBSTRUCTION.md",
+          "locator": "Directed witness and angular exclusion",
+          "sha256": "eec93c76ced2b71c228a8f18c3a6323c17f3f2b9bc09db446a30a351fb131cba"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -946407,6 +946446,106 @@
           ],
           "statements": [],
           "explanation": "Exact pinned witness cover."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_FINITE_AMPLITUDE_ALIGNED_OBSTRUCTION.md",
+          "sha256": "eec93c76ced2b71c228a8f18c3a6323c17f3f2b9bc09db446a30a351fb131cba",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-EXACT-POLAR-MOMENT-HIERARCHY",
+            "PIS-THREE-CELL-EXACT-SHARED-FIRST-MOMENT-WITH-TWO-EQUAL-CIRCULAR-MASSES",
+            "PIS-THREE-CELL-OPTIMIZED-ANGULAR-REMAINDER"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [
+            {
+              "locator": "Directed witness and angular exclusion",
+              "nodes": [
+                "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION"
+              ]
+            }
+          ],
+          "explanation": "Canonical finite-amplitude counterexample to the independent aligned-arc relaxation and its profile-specific angular exclusion."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_equal_pair_aligned.py",
+          "sha256": "c24697ee776ec7aadd8e29d55e728a8edd06d3dd5f4b48bf6e78f01652430e70",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-EXACT-POLAR-MOMENT-HIERARCHY",
+            "PIS-THREE-CELL-EXACT-SHARED-FIRST-MOMENT-WITH-TWO-EQUAL-CIRCULAR-MASSES",
+            "PIS-THREE-CELL-OPTIMIZED-ANGULAR-REMAINDER"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [],
+          "explanation": "Directed checker of the exact profile, ray curvature and the compatible upper bound."
+        },
+        {
+          "path": "plurality-stability/three_cell_equal_pair_aligned_inputs.json",
+          "sha256": "c039690d3e1268f79dfdf6ade6b3a0806c175bcd1cb512b89b618acaeaa3d9b3",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-EXACT-POLAR-MOMENT-HIERARCHY",
+            "PIS-THREE-CELL-EXACT-SHARED-FIRST-MOMENT-WITH-TWO-EQUAL-CIRCULAR-MASSES",
+            "PIS-THREE-CELL-OPTIMIZED-ANGULAR-REMAINDER"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [],
+          "explanation": "Exact balanced equal-pair profile for the directed comparison."
+        },
+        {
+          "path": "plurality-stability/three_cell_equal_pair_aligned_verification.json",
+          "sha256": "b341e84611e9c26a29c29d4afaa887e13c213fdbb845a7d2eab5f1c1b1a8abc4",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-EXACT-POLAR-MOMENT-HIERARCHY",
+            "PIS-THREE-CELL-EXACT-SHARED-FIRST-MOMENT-WITH-TWO-EQUAL-CIRCULAR-MASSES",
+            "PIS-THREE-CELL-OPTIMIZED-ANGULAR-REMAINDER"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [],
+          "explanation": "Retained directed polar and compatible pair integrals with signed margins."
+        },
+        {
+          "path": "plurality-stability/scan_three_cell_aligned_arc_objective.py",
+          "sha256": "59c645049f893c60fc6e4a5041ba78df2fddb98002554ce8f8b4856ea3e03871",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "PIS-THREE-CELL-EXACT-POLAR-MOMENT-HIERARCHY",
+            "PIS-THREE-CELL-EXACT-SHARED-FIRST-MOMENT-WITH-TWO-EQUAL-CIRCULAR-MASSES",
+            "PIS-THREE-CELL-OPTIMIZED-ANGULAR-REMAINDER"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [],
+          "explanation": "Bounded floating-point multistart diagnostic of the actual aligned-arc objective. Numerical trials only."
         }
       ]
     },

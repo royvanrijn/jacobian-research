@@ -6646,6 +6646,20 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Arb incomplete gamma integrals, exact rational radial masses, positive polar expansion and directed tail; first-mode loss alone suffices at 0.97. The harmonic values for a consecutive-arc control describe that assignment alone.
 
+### PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION
+
+[Finite-amplitude aligned-arc failure at 0.963 is excluded by angular compatibility](plurality-stability/THREE_CELL_FINITE_AMPLITUDE_ALIGNED_OBSTRUCTION.md)
+
+**Exact scope:** At exactly rho=963/1000 an exactly balanced 54-annulus profile with two equal circular masses has independently aligned excess in [1.6110119,1.6110319]e-7. The quadratic coefficient on the ray toward that profile is below -3.36e-6 at equal widths. Every ordinary planar partition realizing precisely the retained profile has excess below -9.69e-6. Neither the first failing rate for the relaxation nor the unrestricted comparison is determined.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Exact quota check, degree-750 Arb polar expansion with a uniform tail, negative directed ray curvature and a separate directed EP2 plus GAC22 pair loss. The 62-annulus multistart optimization supplies numerical trial values only.
+
 ### PIS-THREE-CELL-OPTIMIZED-ANGULAR-REMAINDER
 
 [Optimized angular extraction gives a wider radial weight and a two-positive-mode comparison](plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md)
