@@ -1547,6 +1547,9 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | The complete live stage 58 at 197/250 admits gain 329/100 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE58_DIRECTIONAL_788.md) |
 | One angular loss can be carried through the conditional join to 197/250 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STAGE66_CARRIED_ANGULAR_TERMINAL.md) |
 | The adjusted zero-reserve terminal comparison at 197/250 covers modal amplitude through 127/2000 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE66_CARRIED_ANGULAR_TERMINAL.md) |
+| The complete live stage 66 at 197/250 admits gain 339/100 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE66_DIRECTIONAL_788.md) |
+| Raw-conditioned angular comparison at 197/250 covers modal amplitude through 3/40 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE66_RAW_BINNED_ANGULAR_TERMINAL.md) |
+| The first-mode cap-Gram fidelity is exact on a wider circular width cube | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

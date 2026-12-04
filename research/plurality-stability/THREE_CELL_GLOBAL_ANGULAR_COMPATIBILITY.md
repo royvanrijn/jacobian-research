@@ -1201,3 +1201,96 @@ On the cube of half-width \(1/1000\) the checker bounds
 This yields a directed improvement for unequal mass vectors
 as well. The third term uses the shared derivative budget and
 does not add to a separately optimized two-positive-mode loss.
+
+
+## Exact first-mode pairing on a wider mass cube
+
+Let \(a=1/3-\epsilon\), \(b=1/3+\epsilon\), where
+\(0<\epsilon<1/6\) and
+\[
+           4-5\cos(\pi a)+3\sin(\pi a)\cot(\pi b)>0.
+                                                               \tag{GAC24}
+\]
+If both width vectors are in \([a,b]^3\), the maximum first-mode
+pairing is the cap-Gram fidelity \(F_1\) of the two consecutive
+arc triples. In particular the first-mode deficit is at least
+\[
+ \frac{\sin^2(\pi a)\,[1-\cos(2\pi\epsilon)]}
+                   {12\pi^2\epsilon^2}\,|p-q|^2.            \tag{GAC25}
+\]
+Condition (GAC24) holds throughout \(0<\epsilon\le7/50\).
+The estimate requires only the first harmonic and holds at every
+positive correlation when used with its monotone angular remainder.
+
+To prove the pairing statement, write \(a_i=\sin(\pi p_i)/\pi\),
+\(b_i=\sin(\pi q_i)/\pi\), and \(K_p,K_q\) for the corresponding
+cap Grams on the centered label plane \(H\).
+Use the positive definite operator
+\[
+ X=\frac{K_q+\sqrt{\det_H K_q\,\det_H K_p}\,K_p^{-1}}{F_1},
+      \qquad XK_pX=K_q.
+\]
+Let \(\lambda_i(Y)=2Y_{ii}+Y_{jk}\) for the complementary
+indices \(j,k\), with matrices extended by zero on the constant
+label vector. The off-diagonal entries of \(K_p\) are
+\((a_k^2-a_i^2-a_j^2)/2\), and
+\(\det_H K_p=3\pi^2(a_1a_2a_3)^2\).
+The inverse on \(H\) is
+\((\operatorname{tr}(K_p)P_H-K_p)/\det_H K_p\).
+Substituting these identities gives
+\[
+ \frac{F_1\lambda_i(X)}{b_j b_k}
+   =\frac{2b_i^2}{b_j b_k}-\cos(\pi q_i)
+                       +3\sin(\pi q_i)\cot(\pi p_i).
+\]
+Since \(b_j b_k\le\cos^2(\pi q_i/2)/\pi^2\) by sine log-concavity,
+the right side is at least
+\(4-5\cos(\pi q_i)+3\sin(\pi q_i)\cot(\pi p_i)\).
+The cube bounds this below by (GAC24). Swapping the two mass
+vectors proves positivity of the coefficients of \(X^{-1}\).
+The trace comparison in (TME3), with the first mode alone,
+therefore bounds the actual pairing by \(F_1\). Two consecutive
+arc triples of the same cyclic order attain this value after
+optimizing their common relative rotation.
+
+For \(w_i=a_i b_i\), the cosine identity (TME10) gives
+\[
+ \sum_i w_i-F_1\ge
+  \sum_k\frac{w_iw_j}{\sum_\ell w_\ell}
+                      [1-\cos(\pi(p_k-q_k))].
+\]
+The two coordinates \(p_i,p_j\) have sum at least
+\(1-b=a+1/3\). On the mass cube, sine increases with the
+coordinate. At a fixed sum the product of the two sines
+is minimized by taking one coordinate as small as possible,
+by sine log-concavity. Thus
+\(\sin(\pi p_i)\sin(\pi p_j)\ge\sin(\pi a)\sqrt3/2\),
+and the same holds for \(q\).
+Also \(\sum_\ell w_\ell\le9/(4\pi^2)\) by Cauchy–Schwarz
+and \(\sum_i\sin^2(\pi p_i)=2+2\prod_i\cos(\pi p_i)\le9/4\).
+The product bound follows by cosine log-concavity here.
+Finally \((1-\cos \pi z)/z^2\) decreases for \(0<z\le 2\epsilon\).
+These estimates yield (GAC25).
+
+The left side of (GAC24) decreases as \(\epsilon\) increases
+on this range. At \(\epsilon=7/50\), the angles \(\pi a,\pi b\)
+are \(29\pi/150,71\pi/150\).
+The elementary bounds
+\(\cos(29\pi/150)<823/1000\),
+\(\sin(29\pi/150)>569/1000\), and
+\(\cot(71\pi/150)>2/25\) give a positive lower bound.
+For the first two, use \(29\pi/150>607/1000\), the quartic
+upper Taylor bound for cosine and cubic lower Taylor bound
+for sine at \(607/1000\). For the third, use
+\(\cot(71\pi/150)=\tan(2\pi/75)>2\pi/75\).
+
+At the intermediate width \(\epsilon=7/100\), the scalar
+two-mode extraction in (GAC21) can use \(K_0=21/10\)
+together with (GAC25).
+Indeed \(\cos(79\pi/300)<68/100\) and
+\(\cos(121\pi/300)>298/1000\), from the fourth-order upper
+and sixth-order lower cosine bounds evaluated with
+\(157/50<\pi<22/7\). Substituting these rational bounds in
+\(c_+(1-c_-^2)/c_-\) gives a number less than \(21/10\).
+
+[Pair Gram and arc cosine identities (TME3, TME10)](THREE_CELL_SHARP_TWO_MODE_ENERGY.md)
