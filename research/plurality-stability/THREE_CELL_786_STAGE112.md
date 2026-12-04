@@ -100,6 +100,44 @@ stage-125 inputs.
 .venv/bin/python -B research/plurality-stability/check_three_cell_stage125_raw_conditional_terminal.py --workers 4
 ~~~
 
+## The complete stage-125 gain
+
+At the matched stage-125 state, the full comparison establishes
+the larger sine gain \(69/20\) at the same relative reserve
+\(1/4000\). The direct branch through \(A=3/50\) supplies the
+low-amplitude exclusion and removes every retained normalized
+cell whose amplitude interval ends within that branch.
+
+On the remaining cells, use the signed residual comparison
+with complementary constant \(179/200\) and first coefficient
+bounded by \(275121/100000\). The tilted resolvent uses price 3
+and 1400 radial panels. The signed prices include both the
+residual-corrected inverse and joint tilted ellipse. They use
+the same modal amplitude, balanced profile and tilt moments.
+The checker evaluates each retained price at the five vertices
+of its enclosing polar cell.
+
+The normalized cover has 72 ordinary priced cells, 539
+signed directional cells and 158 cells inside the exact
+raw-conditional branch. Thirty-nine signed cells use a
+positive whole-ellipse price. The ordinary upper bound is
+less than \(2.24985364<9/4\). The checked tree has no remaining
+cells. At the live stage, the exact row, trial and moment
+caps must match the receipt before the algorithm applies the
+gain.
+
+The gain advances the reserved comparison at \(393/500\).
+The full terminal comparison remains open. The conditional
+reflected chord still requires the endpoint inequality at
+reserve \(1/4000\).
+
+[Fixed stage-125 checker](check_three_cell_stage125_directional_786.py)
+and [exact receipt](three_cell_stage125_directional_786_verification.json.xz).
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_stage125_directional_786.py --workers 8
+~~~
+
 [Joint ellipse and stage 100](THREE_CELL_786_HIGH_ELLIPSE_PRICE.md)
 · [Terminal small-amplitude branch](THREE_CELL_786_SHAPED_TERMINAL_BRANCH.md)
 · [Conditional reflected join](THREE_CELL_REFLECTED_CHORD_TO_786.md)
