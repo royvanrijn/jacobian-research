@@ -20452,6 +20452,20 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Directed Arb and exact rational replay checks both clock rounds, refined packing, local transfer, binary phase and orientation, shortened launch, and the two positive relative comparison constants.
 
+### PIS-THREE-CELL-AFFINE-WIDTH-INTERPOLATION-OBSTRUCTION
+
+[Affine inward width interpolation can strictly decrease the best stability](plurality-stability/THREE_CELL_EXCEPTIONAL_WIDTH_COMPARISON.md)
+
+**Exact scope:** For any fixed r in (0,1) and any balanced three-cell partition B with a single label per centered circle, affine interpolation of its circular masses toward equal thirds forces strictly smaller stability than B for all sufficiently small positive steps, even allowing arbitrary angular sets at every radius. The obstruction concerns a proposed monotone comparison on arbitrary profiles.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Exact radial projection and a uniform positive-polar bound on all angular terms.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

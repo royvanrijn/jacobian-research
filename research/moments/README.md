@@ -1461,6 +1461,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Separate concavity allows arbitrary outer widths and sparse inner exceptions | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXCEPTIONAL_WIDTH_COMPARISON.md) |
 | Normal tilt controls reversed label pairs and square-root translated-tripod fit | Internal result | open | [Source](../plurality-stability/THREE_CELL_TILT_INVERSION_COMPARISON.md) |
 | Tilt-controlled rounding and local tripod fit improve exact near-one optimality | Internal result | open | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_TILT_CLOCK.md) |
+| Affine inward width interpolation can strictly decrease the best stability | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXCEPTIONAL_WIDTH_COMPARISON.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 

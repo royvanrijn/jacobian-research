@@ -30720,6 +30720,25 @@
               "units": "correlation"
             }
           ]
+        },
+        {
+          "id": "PIS-THREE-CELL-AFFINE-WIDTH-INTERPOLATION-OBSTRUCTION",
+          "title": "Affine inward width interpolation can strictly decrease the best stability",
+          "scope": "For any fixed r in (0,1) and any balanced three-cell partition B with a single label per centered circle, affine interpolation of its circular masses toward equal thirds forces strictly smaller stability than B for all sufficiently small positive steps, even allowing arbitrary angular sets at every radius. The obstruction concerns a proposed monotone comparison on arbitrary profiles.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_EXCEPTIONAL_WIDTH_COMPARISON.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Exact radial projection and a uniform positive-polar bound on all angular terms.",
+          "replay_commands": [],
+          "bounds": []
         }
       ],
       "open_questions": [
@@ -352276,7 +352295,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_EXCEPTIONAL_WIDTH_COMPARISON.md",
-            "sha256": "67c8a4657571b39e76ebf9a396854a363e1690ec6bf5c5906f9bb847b0252141",
+            "sha256": "a751d464fc2d837d80d33634f3f86b8ddc2fd5522b2972ba38d64e0b88bccc8a",
             "locator": "EW1–EW3, stronger good row, arbitrary outer tail, and relative Gaussian width balance"
           },
           {
@@ -352288,6 +352307,11 @@
             "path": "plurality-stability/THREE_CELL_NEAR_ONE_TILT_CLOCK.md",
             "sha256": "f531d189f0b64c559c26862e818d415c603f526af570eb11f7b2619c8efe9b86",
             "locator": "TC1–TC6 and exact composition at e=10^-244"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_EXCEPTIONAL_WIDTH_COMPARISON.md",
+            "sha256": "a751d464fc2d837d80d33634f3f86b8ddc2fd5522b2972ba38d64e0b88bccc8a",
+            "locator": "EW4, exact radial head and uniform angular second-order cost"
           }
         ],
         "next_action": "Continue the lower comparison with verified live supports and apply SX1 to complete endpoint reserves. For the middle band, use the affine trace sorting cut and cubic score-controlled support comparison on the same assignment as the signed ray energy, including nonhemispheric candidates. For the high-rate comparison, use the first angular compatibility deficit and negative centered mass correction to address unequal radial widths."
@@ -583312,7 +583336,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_EXCEPTIONAL_WIDTH_COMPARISON.md",
-          "sha256": "67c8a4657571b39e76ebf9a396854a363e1690ec6bf5c5906f9bb847b0252141",
+          "sha256": "a751d464fc2d837d80d33634f3f86b8ddc2fd5522b2972ba38d64e0b88bccc8a",
           "locator": "EW1–EW3, stronger good row, arbitrary outer tail, and relative Gaussian width balance"
         }
       },
@@ -583349,6 +583373,20 @@
           "path": "plurality-stability/THREE_CELL_NEAR_ONE_TILT_CLOCK.md",
           "sha256": "f531d189f0b64c559c26862e818d415c603f526af570eb11f7b2619c8efe9b86",
           "locator": "TC1–TC6 and exact composition at e=10^-244"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-AFFINE-WIDTH-INTERPOLATION-OBSTRUCTION",
+        "premises": [
+          "PIS-THREE-CELL-EXACT-POLAR-MOMENT-HIERARCHY"
+        ],
+        "conclusion": "PIS-THREE-CELL-AFFINE-WIDTH-INTERPOLATION-OBSTRUCTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_EXCEPTIONAL_WIDTH_COMPARISON.md",
+          "sha256": "a751d464fc2d837d80d33634f3f86b8ddc2fd5522b2972ba38d64e0b88bccc8a",
+          "locator": "EW4, exact radial head and uniform angular second-order cost"
         }
       }
     ],
@@ -938012,14 +938050,16 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_EXCEPTIONAL_WIDTH_COMPARISON.md",
-          "sha256": "67c8a4657571b39e76ebf9a396854a363e1690ec6bf5c5906f9bb847b0252141",
+          "sha256": "a751d464fc2d837d80d33634f3f86b8ddc2fd5522b2972ba38d64e0b88bccc8a",
           "role": "proof",
           "claims": [
-            "PIS-THREE-CELL-EXCEPTIONAL-WIDTH-COMPARISON"
+            "PIS-THREE-CELL-EXCEPTIONAL-WIDTH-COMPARISON",
+            "PIS-THREE-CELL-AFFINE-WIDTH-INTERPOLATION-OBSTRUCTION"
           ],
           "dependencies": [
             "PIS-THREE-CELL-INTERIOR-CIRCULAR-MASS-BAND",
-            "PIS-THREE-CELL-EQUAL-MASS-EXTERIOR-CIRCLES"
+            "PIS-THREE-CELL-EQUAL-MASS-EXTERIOR-CIRCLES",
+            "PIS-THREE-CELL-EXACT-POLAR-MOMENT-HIERARCHY"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
@@ -938029,6 +938069,12 @@
               "locator": "EW1–EW3, stronger good row, arbitrary outer tail, and relative Gaussian width balance",
               "nodes": [
                 "PIS-THREE-CELL-EXCEPTIONAL-WIDTH-COMPARISON"
+              ]
+            },
+            {
+              "locator": "EW4, exact radial head and uniform angular second-order cost",
+              "nodes": [
+                "PIS-THREE-CELL-AFFINE-WIDTH-INTERPOLATION-OBSTRUCTION"
               ]
             }
           ],

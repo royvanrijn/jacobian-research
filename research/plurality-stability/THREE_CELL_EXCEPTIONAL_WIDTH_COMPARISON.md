@@ -328,6 +328,58 @@ when \(L=0.015,\ \chi_B\le1/2500\) or when
 This permits arbitrary widths throughout the corresponding inner
 exceptional region subject to the stated relative balance.
 
+## Affine width interpolation can lower the best possible stability
+
+Let \(B\) be any balanced planar partition whose label is constant
+on almost every centered circle. In particular \(p^B(x)\) is a
+simplex vertex at almost every radius. For \(0<\lambda<1\) prescribe
+the circular masses
+\[
+             p^\lambda=(1-\lambda)p_*+\lambda p^B .
+\]
+For every fixed \(0<r<1\), every ordinary partition \(A\) with these
+masses has strictly smaller stability than \(B\) when \(\lambda\)
+is sufficiently close to one. The choice of angular sets is
+unrestricted, including when it depends on \(\lambda\).
+
+Put \(q=S_r(B)-1/3>0\). Positivity is strict since the
+Ornstein–Uhlenbeck operator is strictly positive on every
+nonzero mean-zero indicator difference. Radial Gaussian
+projection commutes with the noise operator. Thus the
+\(m=0\) term of the exact polar expansion (GAC14) for \(A\)
+is \(1/3+\lambda^2 q\), because the radial projection is
+exactly \(p^\lambda\).
+For \(m\ne0\), the absolute angular coefficient of a set of
+circular mass \(p_i^\lambda\) is at most
+\(\min(p_i^\lambda,1-p_i^\lambda)\). This follows by integrating
+over the set or its complement, since the nonzero mode has
+zero full-circle integral. At each radius the majority label
+therefore has coefficient of absolute value at most
+\(2(1-\lambda)/3\), and each of the two others at most
+\((1-\lambda)/3\). Jensen bounds the squared sum of the three
+coefficients after expectation in each polar tilt by
+\(2(1-\lambda)^2/3\).
+For degree \(n\), (GAC14) has at most \(n+1\) angular modes
+and each factorial ratio is at most one. Hence all nonradial
+terms are bounded above by
+\[
+ \frac23(1-\lambda)^2(1-r^2)\sum_{n\ge0}(n+1)r^n
+           = \frac{2(1+r)}{3(1-r)}(1-\lambda)^2 .
+\]
+It follows uniformly over all angular arrangements that
+\[
+  S_r(A)-S_r(B)\le
+   -2q(1-\lambda)+\left(q+\frac{2(1+r)}{3(1-r)}\right)(1-\lambda)^2 .
+ \tag{EW4}
+\]
+The right side is strictly negative for all small positive
+\(1-\lambda\). This obstructs a comparison that requires
+monotonicity of the best stability under affine interpolation
+of arbitrary circular widths toward \(p_*\). A comparison for
+actual maximizing partitions would need additional hypotheses.
+
+[Exact polar expansion and normalization](THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md#gac6-positive-polar-features-with-an-explicit-compatibility-hierarchy)
+
 ## Scalar replay
 
 From the canonical checkout
