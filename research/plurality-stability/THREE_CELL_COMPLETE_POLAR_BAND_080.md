@@ -187,12 +187,15 @@ in Lemma 7.3.
 · [Heilman–Tarter, Theorem 1.9](https://doi.org/10.1017/fms.2021.56)
 · [Isaksson–Mossel, Theorem 1.10](https://arxiv.org/abs/0903.3362)
 
-Beyond \(0.880\), the sharp angular diagonal
-gives a two-coordinate radial reduction through \(0.91\) and a
-four-coordinate reduction through \(0.95\). These comparisons
-still leave distant profiles with nonzero radial moments in the
-unresolved interval.
+On \([.880,.950]\), a single fixed pair of radial probes gives a
+four-coordinate comparison and a joint moment domain that is
+independent of the rate. A signed Hermite calculation gives strict
+comparison near equal widths on the same interval. Together these
+exclude a uniform neighborhood of small joint moments with arbitrary
+pointwise widths. The global angular comparison outside this
+neighborhood remains open.
 
 [Amplitude comparison through \(0.82\)](THREE_CELL_DV6_BRIDGE_082.md)
 · [Local comparison through \(0.85\)](THREE_CELL_HIGH_RATE_RADIAL_COMPRESSION.md)
 · [Sharp angular diagonal and radial reduction](THREE_CELL_SHARP_ANGULAR_DIAGONAL.md)
+· [Fixed probes and local comparison through 0.95](THREE_CELL_HIGH_ALIGNED_HERMITE.md)

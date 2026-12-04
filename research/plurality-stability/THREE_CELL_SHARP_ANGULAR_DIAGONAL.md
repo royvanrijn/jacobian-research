@@ -2,6 +2,11 @@
 
 The exact angular diagonal loss per unit of squared width deviation is minimized by widths \((0,1/2,1/2)\), up to label permutations. The minimizing widths are independent of radius and correlation. This gives a scalar diagonal weight for every radius and every positive correlation. With this weight, a directed radial comparison retains two scalar coordinates through \(0.91\) and four through \(0.95\). The radial comparison leaves angular variances and the deviation from the sharp diagonal available for use on these coordinates.
 
+A single fixed pair on \([.88,.95]\), its directed joint moment
+domain, and the rank-one obstruction for the exact sharp diagonal
+at \(.95\) are recorded in the
+[high-rate fixed-pair comparison](THREE_CELL_HIGH_ALIGNED_HERMITE.md).
+
 [Exact diagonal and radial variance (DV1)–(DV3)](THREE_CELL_EXACT_DIAGONAL_VARIANCE.md)
 · [Sharp circular first harmonic (JA7)](THREE_CELL_JOINT_ANGULAR_ENVELOPE.md#sharp-circular-mass-penalty-for-the-first-moment)
 · [Circular comparison, Heilman, Lemma 6.1](https://www.stevenheilman.org/~heilman/papers/corthreev3.pdf#page=30)

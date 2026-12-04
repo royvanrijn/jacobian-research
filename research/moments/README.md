@@ -1626,6 +1626,14 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Balanced three-cell Plurality Is Stablest through correlation 22/25 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMPLETE_POLAR_BAND_080.md) |
 | Directed pooled two-probe projection at correlation 9/10 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_ANGULAR_DIAGONAL.md) |
 | Directed D900 projected angular comparison throughout [0.8899,0.900] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_ANGULAR_DIAGONAL.md) |
+| Fixed two-probe radial compression and joint moment support through 19/20 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md) |
+| Rank-one radial absorption fails for the exact sharp diagonal at 19/20 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md) |
+| Signed Hermite local width comparison on [22/25,19/20] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md) |
+| Uniform small joint-moment neighborhood with arbitrary widths through 19/20 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md) |
+| Two-harmonic variance domination with a sharp first-mode cleanup | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md) |
+| Angular Mehler variances control row-weighted variance at every positive rate | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGH_ANGULAR_VARIANCE.md) |
+| Exact obstruction to linear phase pricing with a fixed rank-two radial row at 19/20 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGH_ANGULAR_VARIANCE.md) |
+| Directed arbitrary-width two-probe local comparison at 19/20 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D950_MATRIX_PRESSURE.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
