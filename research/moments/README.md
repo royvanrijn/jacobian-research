@@ -1390,7 +1390,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Spectator halfspaces and a unique triple for nearby balanced score winners | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SPECTATOR_HALFSPACE.md) |
 | Nearby global Gaussian maximizers have connected cells and one polar tripod | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_POLAR_CHART.md) |
 | Balanced stationary binary exteriors can lack a limiting direction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BINARY_TAIL_DIRECTION_OBSTRUCTION.md) |
-| Four complete late sine gain covers at 0.7805 and 0.784 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LATE_SIGNED_SINE_GAINS.md) |
+| Five complete late sine gain covers at 0.7805 and 0.784 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LATE_SIGNED_SINE_GAINS.md) |
 | Directed polar interface comparison excludes every nearby nonsimplex maximizer | Internal result | proved | [Source](../plurality-stability/THREE_CELL_POLAR_INTERFACE_COMPARISON.md) |
 | Translation pressure and a shorter binary seed widen unrestricted near-one optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_TRANSLATED_PRESSURE.md) |
 | A radial partition of unity localizes the exact transfer comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RELATIVE_RADIAL_CUTOFF.md) |
@@ -1398,6 +1398,10 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | The Gaussian energy of exterior label transfers is controlled by their score regret | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXACT_KERNEL_CORE_PILOT.md) |
 | Corrected live radial replay proves the 1561/2000 singleton | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_REFLECTED_JOIN_7805.md) |
 | A reflected chord extends global three-cell simplex optimality through 1561/2000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_REFLECTED_JOIN_7805.md) |
+| Unpriced score rounding localizes actual near-one maximizers before coarse alignment | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_UNPRICED_ENTRANCE.md) |
+| Unpriced entrance and weighted score rounding widen unrestricted near-one optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_UNPRICED_ENTRANCE.md) |
+| An exact comparison excludes wide three-arc polar competitors across the middle band | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WIDE_POLAR_COMPARISON.md) |
+| Sharp posterior bounds enlarge the certified actual-maximizer basin on the middle band | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LARGER_WINNER_BASIN.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 

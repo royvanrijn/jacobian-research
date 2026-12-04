@@ -26,8 +26,34 @@ def certify(b, inner, start):
     tail=conjugated_weight(start,start)*(6*exponential/(outer_shallow*normal)+2/outer_deep)
     return overlap,separated,tail,2-overlap-separated-tail
 
+def certify_core_transfer_budget():
+    r = arb(9) / 10
+    threshold = arb(1) / 1000
+    phi0 = 1 / (2 * arb.pi()).sqrt()
+    depth_factor = arb(82) / 100
+    capacity = arb(6) / 5
+    k = (arb(2) / 3).sqrt() * threshold / 2
+    normal_depth_cap = 6 * phi0 * (1 + k.erf()) / 2
+    assert normal_depth_cap < capacity
+    sigma = (1 - r * r).sqrt()
+    score_at_threshold = ((arb(2).sqrt() * r / sigma) * threshold).erf() / 4
+    assert score_at_threshold > depth_factor * threshold
+
+    minimum_mismatch = arb(1) / 2500
+    core_mismatch = minimum_mismatch - (-arb(49) / 2).exp()
+    assert 0 < core_mismatch < capacity * threshold
+    loss = depth_factor * core_mismatch**2 / (2 * capacity)
+    assert loss > arb("5.46e-8")
+    assert arb("1.9988") * loss > arb("1.09e-7")
+    assert 2 * minimum_mismatch / loss < 14650
+    assert 14650 * (arb(91) / 100)**161 < arb(4) / 1000
+    print("B7 score-loss lower bound", loss,
+          "relative Hermite tail after degree 160", 14650 * (arb(91) / 100)**161)
+
+
 if __name__=="__main__":
     ctx.prec=128
+    certify_core_transfer_budget()
     a = arb(9)/10
     height = arb(2)/5
     score_at_height = (arb(2).sqrt()*a*height/(1-a*a).sqrt()).erf()/4

@@ -181,11 +181,11 @@ optimization has to be proved separately.
 
 ## The remaining candidate body on \([.90,.91]\)
 
-By the [directed polar comparison](THREE_CELL_POLAR_INTERFACE_COMPARISON.md),
+By the [larger winner chart](THREE_CELL_LARGER_WINNER_BASIN.md),
 a nonsimplex maximizer at any rate in the band must have mismatch
-greater than \(3/200000\) with every centered simplex. Choose a
+greater than \(D_*=1/2500\) with every centered simplex. Choose a
 centroid-aligned reference and restrict its transfers to \(B_{12}\).
-The restriction has mismatch greater than \(3/200000-e^{-72}\).
+The restriction has mismatch greater than \(D_*-e^{-72}\).
 Each core cell mass is at most \(1/3\), and the three nonnegative
 mass deficits sum to \(e^{-72}\).
 
@@ -204,6 +204,38 @@ probability, or bounded above by
 \(\exp[-(12-r|x|)^2/(2(1-r^2))]\) on the core.
 The other score constraints can be retained together with this
 same assignment and the same centered prices.
+
+## A positive core score-loss bound and a shorter Hermite tail
+
+Write \(D=\gamma_2(A\ne T)\) and let \(L_7\) be the unweighted
+simplex score loss on \(B_7\). The mass of transfers in this disk is
+at least \(D-e^{-49/2}\). For each ordered transfer use coordinates
+\(t\ge0\) for the inward depth and \(z\) along the reference ray.
+The reference cell is contained in \(z\ge-t/\sqrt3\).
+For \(0\le s\le\tau=1/1000\), the Gaussian mass of all six
+shallow transfer strips at depth at most \(s\) is at most
+\(6\phi(0)\Phi(\tau/\sqrt3)s<1.2s\). The reference score gap
+\(g_a(t)=[\Phi(2at/\sqrt{1-a^2})-1/2]/2\) at \(a=.90\)
+satisfies \(g_a(t)\ge .82\min(t,\tau)\) by concavity and
+monotonicity. Layer cake therefore gives
+\[
+          L_7\ \ge\ F(D):=.82\int_0^\tau
+                               (D-e^{-49/2}-1.2s)_+\,ds.        \tag{IC5}
+\]
+The ratio \(F(D)/D\) is nondecreasing for \(D>0\), by dividing
+the integrand by \(D\). At \(D_*\), the directed bounds give
+\[
+            F(D_*)>5.46\cdot10^{-8},\qquad
+            2D_*/F(D_*)<14650 .
+\]
+Since \(\chi=1\) on \(B_7\), a candidate of stability at least
+the simplex must have \(Q_r(\chi f)\ge1.9988L_7>1.09\cdot10^{-7}\)
+by (IC4). Parseval also bounds the Hermite tail after degree \(N\)
+in the exact compact interaction by \(2D(.91)^{N+1}\).
+Throughout the remaining range \(D>D_*\), this is at most
+\(14650(.91)^{N+1}L_7\). Degree 160 thus retains the entire
+interaction with an additional regret charge below \(.004L_7\).
+The degree-zero term is still required.
 
 Consequently any remaining candidate satisfies the adverse sign of
 the weighted core comparison in (IC4), its exact core mass and
