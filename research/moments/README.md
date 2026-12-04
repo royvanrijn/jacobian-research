@@ -1459,9 +1459,20 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Five adverse-width gain activations at correlation 393/500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EARLY_HYBRID_786.md) |
 | The two later 393/500 states admit full signed-modal activations | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LATER_HYBRID_786.md) |
 | Separate concavity allows arbitrary outer widths and sparse inner exceptions | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXCEPTIONAL_WIDTH_COMPARISON.md) |
-| Normal tilt controls reversed label pairs and square-root translated-tripod fit | Internal result | open | [Source](../plurality-stability/THREE_CELL_TILT_INVERSION_COMPARISON.md) |
-| Tilt-controlled rounding and local tripod fit improve exact near-one optimality | Internal result | open | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_TILT_CLOCK.md) |
+| Normal tilt controls reversed label pairs and square-root translated-tripod fit | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TILT_INVERSION_COMPARISON.md) |
+| Tilt-controlled rounding and local tripod fit improve exact near-one optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_TILT_CLOCK.md) |
 | Affine inward width interpolation can strictly decrease the best stability | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXCEPTIONAL_WIDTH_COMPARISON.md) |
+| Joint Laguerre-head bounds exclude nearly radial competitors near 0.90 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_RADIAL_HEAD_COMPARISON.md) |
+| The wider circular-mass comparison reduces the sufficient width floor to .235 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WIDER_WIDTH_CUBE.md) |
+| The stage-47 signed-angular gain at 393/500 covers all amplitudes | Internal result | proved | [Source](../plurality-stability/THREE_CELL_786_STAGE47_HYBRID.md) |
+| Directional residual prices close the complete stage-57 sine gain | Internal result | proved | [Source](../plurality-stability/THREE_CELL_DIRECTIONAL_RESIDUAL_SINE.md) |
+| Quadratic pressure and cubic pivot extend exact near-one simplex optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_QUADRATIC_PRESSURE_230.md) |
+| Nested tilt fits control the physical pivot and certify exterior seeds | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_DYADIC_PIVOT.md) |
+| Nested tripod fits and inverted exterior seeds extend exact near-one simplex optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_NESTED_PIVOT_219.md) |
+| Phase compatibility reduces the exterior width floor when two label widths agree | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EQUAL_PAIR_PHASE_WIDTH_COMPARISON.md) |
+| Directional residual prices certify the complete stage-64 sine gain | Internal result | proved | [Source](../plurality-stability/THREE_CELL_DIRECTIONAL_RESIDUAL_SINE.md) |
+| Balanced radial partitions and parallel slabs can obey the full priced score-winner equation | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_RADIAL_HEAD_COMPARISON.md) |
+| Pointwise negative-sine curvature closes the full stage-72 gain | Internal result | proved | [Source](../plurality-stability/THREE_CELL_POINTWISE_NEGATIVE_SINE_CORRECTION.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 
