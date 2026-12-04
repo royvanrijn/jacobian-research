@@ -10,7 +10,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 
 ## Classical background and novelty limits
 
-253 scoped comparisons name 604 DAG nodes, including 187 of 5747 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+253 scoped comparisons name 604 DAG nodes, including 187 of 5749 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -280,6 +280,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 - unmapped external URL: plurality-stability/THREE_CELL_NEAR_ONE_EQUAL_MASS_RADII.md :: https://doi.org/10.1215/S0012-7094-76-04322-2
 - unmapped external URL: plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md :: https://arxiv.org/abs/1911.10292
 - unmapped external URL: plurality-stability/THREE_CELL_NEAR_ONE_VOLUME_NEUTRAL_JUNCTION.md :: https://arxiv.org/abs/1603.05579
+- unmapped external URL: plurality-stability/THREE_CELL_POLAR_PERIMETER_FLOW.md :: https://link.springer.com/article/10.1007/s00526-020-01786-6
 - unmapped external URL: plurality-stability/THREE_CELL_STACK_VALUE_REVERSAL.md :: https://www.kerce.net/papers/on_cases_of_equality_in_bobkovs_inequlaity.pdf#page=3
 - unmapped external URL: plurality-stability/THREE_CELL_TILT_INVERSION_COMPARISON.md :: https://djvu.online/file/YKj4359XUuIAE
 

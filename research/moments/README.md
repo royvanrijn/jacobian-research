@@ -469,6 +469,8 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Two positive aligned-arc profiles are excluded by compatible harmonic comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) |
 | Finite-amplitude aligned-arc failure at 0.963 is excluded by angular compatibility | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FINITE_AMPLITUDE_ALIGNED_OBSTRUCTION.md) |
 | Fixed angular extractions cannot repair independent alignment near one | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGH_RATE_ANGULAR_MODE_OBSTRUCTION.md) |
+| Polar slice flux gives a sharp constrained perimeter and near-one stability limit | Internal result | proved | [Source](../plurality-stability/THREE_CELL_POLAR_PERIMETER_FLOW.md) |
+| The exact full-angular two-circle envelope fails near one | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FULL_ANGULAR_PAIR_LIMIT.md) |
 | Optimized angular extraction gives a wider radial weight and a two-positive-mode comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) |
 | Optimized angular comparison excludes the retained profiles at 0.97, 0.98 and 0.99 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) |
 | The wider optimized angular tilt gives a terminal full-row comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FULL_ROW_TILT_COMPARISON.md) |
