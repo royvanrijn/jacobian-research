@@ -74,7 +74,7 @@ def main():
         parser.error("Choose at least one support worker")
     records = read_receipt(early)["records"] + read_receipt(later)["records"]
     sources = (stage47, stage57, stage64, stage72, stage80, stage88, stage100, stage112, stage125, stage150)
-    sources = sources[:(64, 72, 80, 88, 100, 112, 125, 150).index(min(args.through,112))+3]
+    sources = sources[:(64, 72, 80, 88, 100, 112, 125, 150).index(args.through)+3]
     records.extend(read_receipt(source)["record"] for source in sources)
     count = len(records)
     expected = tuple(zip(STAGES[:count], EXPECTED_GAINS[:count]))

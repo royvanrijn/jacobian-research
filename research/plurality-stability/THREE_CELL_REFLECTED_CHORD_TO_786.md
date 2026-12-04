@@ -10,9 +10,9 @@ If every nonconstant balanced width profile satisfies
 \]
 then the regular simplex is the unique balanced three-cell
 Gaussian maximizer throughout that interval, up to orthogonal
-maps, relabeling and null sets. The resulting unrestricted lower
-interval would be \(0<r\le393/500\). The right terminal reserve is
-a proof obligation.
+maps, relabeling and null sets. The [stage-180 terminal proof](THREE_CELL_PROFILE_REFLECTED_JOIN_786.md)
+verifies the right reserve. The resulting unrestricted lower
+interval is \(0<r\le393/500\).
 
 Use \(u=r/\sqrt{1-r^2}\) and put
 \(B_*=\min(B_{98/125},B_{393/500})\) for the same physical
@@ -40,7 +40,7 @@ reduction have their established scope.
 
 The checker authenticates the existing left terminal receipt
 and replays the chord arithmetic. It uses the separate left
-terminal verification and the stipulated right reserve.
+terminal verification and the separately verified right reserve.
 
 [Left terminal and join normalization](THREE_CELL_PROFILE_REFLECTED_JOIN_784.md)
 · [Reflected curvature](THREE_CELL_SHARP_REFLECTED_CURVATURE.md)

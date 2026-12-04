@@ -1,5 +1,8 @@
 # The complete stage-112 radial gain at \(393/500\)
 
+These intermediate comparisons feed the [complete stage-180 terminal proof](THREE_CELL_PROFILE_REFLECTED_JOIN_786.md)
+at the same joining reserve \(1/4000\).
+
 At \(r=393/500\) and relative reserve \(1/4000\), the actual
 live stage 112 admits the sine gain \(171/50\) on the full
 adverse cone. It follows the gain \(17/5\) at stage 100
