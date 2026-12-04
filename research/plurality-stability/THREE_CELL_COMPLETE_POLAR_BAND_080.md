@@ -1,6 +1,6 @@
-# Balanced three-cell simplex optimality through correlation \(4/5\)
+# Balanced three-cell simplex optimality through correlation \(41/50\)
 
-For every \(d\ge2\) and \(0<r\le4/5\), the regular three-cell
+For every \(d\ge2\) and \(0<r\le41/50\), the regular three-cell
 Gaussian simplex maximizes \(r\)-noise stability among ordinary balanced
 measurable partitions of \(\mathbb R^d\).
 Equality holds only up to orthogonal transformations, label
@@ -8,7 +8,7 @@ permutations and null sets. The corresponding asymptotic
 low-influence Plurality Is Stablest bound holds for three choices
 at every such fixed correlation.
 
-The new band is \(197/250\le r\le4/5\).
+First consider \(197/250\le r\le4/5\).
 For a balanced width profile \(p(t)\) on that band, let \(X_r(p)\)
 be the independently aligned-arc gain over the constant widths,
 and set \(z=p-(1,1,1)/3\) and \(E=\int\min(\sqrt t,1)|z|^2\,d\nu\).
@@ -36,7 +36,7 @@ since every angular variance is nonnegative and
 \(d_*(t)\ge(6/25)\min(\sqrt t,1)\).
 A convex combination of these two bounds cancels \(|\beta|^2\).
 The resulting coefficient of \(E\) is at most \(-1/200\).
-Indeed \((69/1000)(141/2500)/(6781/10000+69/1000)>1/200\).
+Indeed \((69/1000)(141/2500)/(67163/20000+69/1000)>1/200\).
 
 For \(|\beta|>1/125\), the directed outer cover (RP8) gives
 \(X_r<-3/10^8\). The replay verifies this absolute margin at the
@@ -52,6 +52,42 @@ cover every profile, including their boundaries.
 
 [Directed outer cover](check_three_cell_radial_angular_price_band.py)
 · [Directed relative basin](check_three_cell_radial_angular_price_inner.py)
+
+## Joining the next closed rate slab
+
+On \([4/5,401/500]\) the extended outer replay uses the same probe,
+the same enclosing moment polygon and the same balance prices.
+It covers 109 triangles with absolute deficit greater than
+\(4.45\cdot10^{-6}\). The four other triangles lie in
+\(|\beta|\le3/200\), the ball in (HRP2) for the entire slab.
+The inner estimate there is \(X_r\le-(11/1000)|\beta|^2\).
+The radial and diagonal comparisons also give, on the same slab,
+
+\[
+ X_r\le \frac{801}{1000}|\beta|^2
+       -\left(1-\frac{881}{1000}\right)\frac6{25}E.
+\]
+Combining both bounds as in (PB1) gives a coefficient of \(E\)
+below \(-3/10000\) on the near-origin triangles. The absolute
+outer deficit and \(E\le2/3\) cover the other triangles. Thus
+(PB1) holds through \(401/500\) with both endpoints included.
+
+[Extended outer cover](THREE_CELL_RADIAL_ANGULAR_PRICES.md#extension-to-401500)
+· [Inner comparison on the same slab (HRP2)](THREE_CELL_HIGH_RATE_RADIAL_COMPRESSION.md#strict-local-comparison-throughout-the-higher-rate-bands)
+
+## Joining the endpoint comparisons through \(41/50\)
+
+The convex rate chords (RC1) give \(X_r<-10^{-6}\) on
+\([401/500,41/50]\) for every balanced width profile with
+\(|\beta|>3/200\). The same fixed probe applies across these chords.
+The directed anchors are \(161/200\), \(81/100\), \(163/200\) and \(41/50\). The
+leftmost reserve comes from the complete \(401/500\) comparison.
+The inner estimate (HRP2) and its radial comparison are valid
+through \(41/50\) with the same projection. They retain the
+relative reserve for \(|\beta|\le3/200\). Since \(E\le2/3\), the
+outer margin also pays the reserve in (PB1) through \(41/50\).
+
+[Exact endpoint covers and convex rate interpolation (RC1)](THREE_CELL_RADIAL_ANGULAR_CHORDS.md)
 
 ## Gaussian and voting consequences
 
@@ -78,10 +114,10 @@ to the fixed positive rates under consideration and to every
 balanced three-cell maximizer. They reduce the Gaussian inequality
 and equality in every \(d\ge2\) to the planar statements.
 The established lower interval reaches \(197/250\), so its union
-with the new band includes every \(0<r\le4/5\).
+with the new band includes every \(0<r\le41/50\).
 
 The Isaksson–Mossel transfer applies pointwise at a fixed correlation.
-For every \(0<r\le4/5\) and every additive error \(\varepsilon>0\),
+For every \(0<r\le41/50\) and every additive error \(\varepsilon>0\),
 a balanced three-choice rule on uniform independent votes whose
 per-voter influences are below a threshold depending on \(r\) and
 \(\varepsilon\) has stability at most the limiting plurality
@@ -94,10 +130,12 @@ in Lemma 7.3.
 · [Heilman–Tarter, Theorem 1.9](https://doi.org/10.1017/fms.2021.56)
 · [Isaksson–Mossel, Theorem 1.10](https://arxiv.org/abs/0903.3362)
 
-The results past \(4/5\) include a restricted moment-amplitude
-comparison through \(0.82\) and a two-coordinate radial reduction
-through \(0.85\). The unrestricted intermediate interval above
-\(4/5\) remains open.
+The local comparison reaches \(0.85\). The sharp angular diagonal
+gives a two-coordinate radial reduction through \(0.91\) and a
+four-coordinate reduction through \(0.95\). These comparisons
+still leave distant profiles with nonzero radial moments in the
+unresolved interval.
 
 [Amplitude comparison through \(0.82\)](THREE_CELL_DV6_BRIDGE_082.md)
-· [Radial reduction through \(0.85\)](THREE_CELL_HIGH_RATE_RADIAL_COMPRESSION.md)
+· [Local comparison through \(0.85\)](THREE_CELL_HIGH_RATE_RADIAL_COMPRESSION.md)
+· [Sharp angular diagonal and radial reduction](THREE_CELL_SHARP_ANGULAR_DIAGONAL.md)

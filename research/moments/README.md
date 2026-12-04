@@ -1597,6 +1597,15 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Joint angular prices exclude the entire outer moment region through 0.80 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_ANGULAR_PRICES.md) |
 | A relative angular comparison closes the inner moment ball through 0.80 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_ANGULAR_PRICES.md) |
 | Balanced three-cell Plurality Is Stablest through correlation 4/5 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMPLETE_POLAR_BAND_080.md) |
+| The binary equal-width profile gives the sharp angular diagonal for every radius | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_ANGULAR_DIAGONAL.md) |
+| Sharp radial compression uses two coordinates through 0.91 and four through 0.95 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_ANGULAR_DIAGONAL.md) |
+| Even optimal signed two-mode extraction leaves a positive relaxed gain at 0.995 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_TWO_MODE_NO_GO_995.md) |
+| Consecutive arcs incur full-kernel phase loss when their widths vary at the noise scale | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONSECUTIVE_ARC_PHASE_LOSS.md) |
+| The directed relative inner comparison reaches correlation 0.85 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGH_RATE_RADIAL_COMPRESSION.md) |
+| The joint angular outer cover excludes the entire distant region through 0.802 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_ANGULAR_PRICES.md) |
+| Balanced three-cell Plurality Is Stablest through correlation 401/500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMPLETE_POLAR_BAND_080.md) |
+| Directed sharp-row endpoint prices and convex rate chords exclude the outer moment region through 0.82 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_ANGULAR_CHORDS.md) |
+| Balanced three-cell Plurality Is Stablest through correlation 41/50 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMPLETE_POLAR_BAND_080.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

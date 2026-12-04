@@ -15,7 +15,9 @@ from flint import arb, ctx
 from check_three_cell_radial_angular_price_cell import (
     bound_diag, dot_upper, dyad, gamma_strip, poly_at_range, q,
 )
-from check_three_cell_radial_angular_prices import FIRST, RATIO_ROWS, enclose
+from check_three_cell_radial_angular_prices import (
+    FIRST, RATIO_ROWS, enclose, laguerre_gram, verify,
+)
 
 
 WIDTH = 144
@@ -34,20 +36,20 @@ TABLE_SCALE = 2**26
 
 
 @cache
-def width_table(radius):
+def width_table(radius, count=WIDTH):
     center = arb(1) / 3
     if radius is None:
-        widths = [arb(j) / WIDTH for j in range(WIDTH + 1)]
-        grid = [(i, j, WIDTH-i-j) for i in range(WIDTH + 1) for j in range(WIDTH-i+1)]
-        mesh = arb(1) / WIDTH
+        widths = [arb(j) / count for j in range(count + 1)]
+        grid = [(i, j, count-i-j) for i in range(count + 1) for j in range(count-i+1)]
+        mesh = arb(1) / count
     else:
-        half_width = WIDTH // 2
+        half_width = count // 2
         mesh = enclose(radius / half_width)
         widths = [center + j * mesh for j in range(-half_width, half_width + 1)]
         grid = [
             (i, j, 3*half_width-i-j)
-            for i in range(WIDTH + 1)
-            for j in range(max(0, half_width-i), min(WIDTH, 3*half_width-i) + 1)
+            for i in range(count + 1)
+            for j in range(max(0, half_width-i), min(count, 3*half_width-i) + 1)
         ]
     response = [[dyad(u-center) for u in widths],
                 [dyad((u-center)*(u-center)) for u in widths]]
@@ -90,7 +92,7 @@ def width_radius(row, radial_price, angular_price):
 
 
 @cache
-def prepare_band(rate_lower, rate_upper, edges):
+def prepare_band(rate_lower, rate_upper, edges, row_weight, row_scale, sharp=False, fine=False):
     rlo, rhi = map(enclose, (rate_lower, rate_upper))
     dmin, dmax = 1-rhi**2, 1-rlo**2
     ends = [arb(0)] + [-enclose(edge).log() for edge in edges[1:-1]] + [None]
@@ -104,8 +106,18 @@ def prepare_band(rate_lower, rate_upper, edges):
     integrals = [end.gamma_upper(arb(k+1)) for k in range(2*len(phi_coeff)-1)]
     tail_phi = (sum(a*b*integrals[j+k] for j, a in enumerate(phi_coeff)
                     for k, b in enumerate(phi_coeff))*(-end).exp()).sqrt()
-    rational_nodes = {Q(k*k, PANEL_ORDER**2): -1 for k in range(1, 4*PANEL_ORDER + 1)}
-    rational_nodes.update({lower: i for i, (lower, _, _) in enumerate(RATIO_ROWS)})
+    if sharp:
+        from check_three_cell_sharp_angular_diagonal import sharp_rows
+        lower_rows = [(left, value, near_origin)
+                      for left, _, value, near_origin in sharp_rows(rate_lower, fine)]
+    else:
+        lower_rows = [(Q(0), enclose(Q(6, 25))*enclose(row_scale).sqrt(), True)]
+        lower_rows.extend((left/row_scale, enclose(value), False)
+                          for left, _, value in RATIO_ROWS)
+    panel_order = 2500 if fine else PANEL_ORDER
+    rational_nodes = {Q(k*k, panel_order**2): -1 for k in range(1, 4*panel_order + 1)}
+    rational_nodes.update({left: i for i, (left, _, _) in enumerate(lower_rows)
+                           if 0 < left < END})
     merged = [(t, -1, i) for i, t in enumerate(ends[:-1])]
     merged.extend((enclose(t), row, -1) for t, row in rational_nodes.items())
     merged.sort(key=lambda t: float(t[0]))
@@ -124,19 +136,20 @@ def prepare_band(rate_lower, rate_upper, edges):
         )
 
     panels = []
-    row_factor = enclose(ROW_COEFFICIENT*(rate_upper/RATE)**2)
-    row_index, step_index = -1, -1
+    row_factor = enclose(row_weight)
+    row_index, step_index = 0, -1
     for (left, row, step), (right, _, _) in zip(merged, merged[1:]):
         if row >= 0:
             row_index = row
         if step >= 0:
             step_index = step
         assert step_index >= 0
-        if row_index >= 0:
-            row_lower = row_upper = enclose(RATIO_ROWS[row_index][2])
+        _, coefficient, near_origin = lower_rows[row_index]
+        if near_origin:
+            row_lower = coefficient*left.sqrt()
+            row_upper = coefficient*right.sqrt()
         else:
-            row_lower = enclose(Q(6, 25))*left.sqrt()
-            row_upper = enclose(Q(6, 25))*right.sqrt()
+            row_lower = row_upper = coefficient
         row_cost = row_factor*row_upper
         guard = (1-row_factor)*row_lower
         radial = poly_at_range(phi_coeff, left, right)
@@ -152,7 +165,11 @@ def prepare_band(rate_lower, rate_upper, edges):
 
 
 def certify_price(args):
-    lower, upper, edges, ind, price = args
+    lower, upper, edges, ind, price, row_weight, row_scale, *options = args
+    sharp = options[0] if options else False
+    fine = options[1] if len(options) > 1 else False
+    assert not fine or sharp
+    width_count = 216 if fine else WIDTH
     ctx.prec = 120
     assert len(price["eta"]) == len(price["balance"]) == 3
     assert len(price["probes"]) == ANGLE_ORDER
@@ -161,7 +178,7 @@ def certify_price(args):
     eta = [arb(x)/SCALE for x in price["eta"]]
     xi = [arb(x)/SCALE for x in price["balance"]]
     psi = [[[arb(x)/SCALE for x in row] for row in table] for table in price["probes"]]
-    panels, weights, tails, gamma_weights, tail_phi = prepare_band(lower, upper, edges)
+    panels, weights, tails, gamma_weights, tail_phi = prepare_band(lower, upper, edges, row_weight, row_scale, sharp, fine)
     total = (tail_phi*sum(abs(a) for a in eta)
              + (-enclose(END)).exp()*sum(abs(a) for a in xi))*arb(2)/3
     moments = []
@@ -194,7 +211,7 @@ def certify_price(args):
                 response[i].append(coefficient)
                 bend[i] += (m*arb.pi())**2 * abs(coefficient)
         radius = width_radius(guard, radial_price, angular_price)
-        widths, grid, mesh = width_table(radius)
+        widths, grid, mesh = width_table(radius, width_count)
         heights = [dot_upper(a, widths) for a in response]
         maximum = arb(int(np.max(sum(a[b] for a, b in zip(heights, grid))))) / TABLE_SCALE**2
         total += (mass*(maximum+sum(bend)*mesh**2/8)).upper()
@@ -215,7 +232,7 @@ def subdivide(triangle):
     return (a, u, w), (u, b, v), (w, v, c), (u, v, w)
 
 
-def verify_tree(slab, upper, prices, results):
+def verify_tree(slab, prices, results, tau, outer_radius):
     accepted = {path: str(ind) for path, ind in slab["accepted"]}
     near = set(slab["local"])
     assert len(accepted) == len(slab["accepted"])
@@ -224,7 +241,6 @@ def verify_tree(slab, upper, prices, results):
     all_leaves = near.union(accepted)
     prefixes = {leaf[:i] for leaf in all_leaves for i in range(1, len(leaf))}
     assert not prefixes.intersection(all_leaves)
-    tau = RANK_COEFFICIENT*(upper/RATE)**2
     seen = set()
     worst = Q(-1)
     def visit(path, triangle):
@@ -242,7 +258,7 @@ def verify_tree(slab, upper, prices, results):
             worst = max(worst, upper_bound)
         elif path in near:
             seen.add(path)
-            assert max(map(energy, triangle)) <= OUTER_RADIUS**2
+            assert max(map(energy, triangle)) <= outer_radius**2
         else:
             assert path in prefixes, path
             for k, child in enumerate(subdivide(triangle)):
@@ -269,20 +285,35 @@ def main():
     previous = Q(197, 250)
     for slab in data["slabs"]:
         lower, upper = Q(slab["lo"]), Q(slab["hi"])
-        assert lower == previous and lower < upper <= RATE
+        assert lower == previous and lower < upper <= Q(401, 500)
+        if upper <= RATE:
+            row_scale = Q(1)
+            row_weight = ROW_COEFFICIENT*(upper/RATE)**2
+            tau = RANK_COEFFICIENT*(upper/RATE)**2
+            outer_radius = OUTER_RADIUS
+        else:
+            assert lower == RATE and upper == Q(401, 500)
+            ctx.prec = 220
+            row_scale = (lower/RATE)**2*(1-RATE**2)/(1-lower**2)
+            row_weight = Q(7633, 10000)
+            tau = Q(139, 200)
+            outer_radius = Q(3, 200)
+            gram = laguerre_gram(24, upper, row_scale)
+            verify(gram, [(tau, FIRST)], Q(763, 1000), row_weight, upper)
         required = sorted({str(ind) for _, ind in slab["accepted"]})
-        jobs = [(lower, upper, edges, ind, prices[ind]) for ind in required]
+        jobs = [(lower, upper, edges, ind, prices[ind], row_weight, row_scale) for ind in required]
         if args.workers == 1:
             results = dict(map(certify_price, jobs))
         else:
             with ProcessPoolExecutor(args.workers) as pool:
                 results = dict(pool.map(certify_price, jobs))
-        bound = verify_tree(slab, upper, prices, results)
-        assert bound < -Q(3, 10**8), (lower, upper, bound)
+        bound = verify_tree(slab, prices, results, tau, outer_radius)
+        reserve = Q(3, 10**8) if upper <= RATE else Q(445, 10**8)
+        assert bound < -reserve, (lower, upper, bound)
         print(f"[{lower}, {upper}] {len(slab['accepted'])} excluded triangles, "
               f"{len(slab['local'])} near triangles, margin {float(-bound):.9g}", flush=True)
         previous = upper
-    assert previous == RATE
+    assert previous == Q(401, 500)
 
 
 if __name__ == "__main__":

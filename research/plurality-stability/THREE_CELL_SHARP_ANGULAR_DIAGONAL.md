@@ -1,0 +1,181 @@
+# Sharp angular diagonal and radial compression through correlation 0.95
+
+The exact angular diagonal loss per unit of squared width deviation is minimized by widths \((0,1/2,1/2)\), up to label permutations. The minimizing widths are independent of radius and correlation. This gives a scalar diagonal weight for every radius and every positive correlation. With this weight, a directed radial comparison retains two scalar coordinates through \(0.91\) and four through \(0.95\). The radial comparison leaves angular variances and the deviation from the sharp diagonal available for use on these coordinates.
+
+[Exact diagonal and radial variance (DV1)–(DV3)](THREE_CELL_EXACT_DIAGONAL_VARIANCE.md)
+· [Sharp circular first harmonic (JA7)](THREE_CELL_JOINT_ANGULAR_ENVELOPE.md#sharp-circular-mass-penalty-for-the-first-moment)
+· [Circular comparison, Heilman, Lemma 6.1](https://www.stevenheilman.org/~heilman/papers/corthreev3.pdf#page=30)
+
+## A sharp comparison for increasing convex angular kernels
+
+Let \(b=(1,1,1)/3\), \(B(p)=|p-b|^2\), and \(p^\dagger=(0,1/2,1/2)\), so \(B(p^\dagger)=1/6\). Use \(u\in[0,1/2]\) for angular distance in turns, with uniform probability measure \(d\omega(u)=2\,du\). The gain in same-arc overlap over the equal widths, at fixed separation \(u\), is
+
+\[
+ G_p(u)=\sum_{i=1}^3[(p_i-u)_++(p_i+u-1)_+]-3(1/3-u)_+ .
+\]
+
+An arc of width \(p_i\) overlaps its translate in the two terms shown. The reference gain is \(G_\dagger(u)=u\) up to \(1/3\), and \(G_\dagger(u)=1-2u\) after \(1/3\). For any finite nondecreasing convex \(k\) on \([-1,1]\),
+
+\[
+ \int G_p(u)\,k(\cos(2\pi u))\,d\omega(u)
+ \ \le\ 6B(p)\int G_\dagger(u)\,k(\cos(2\pi u))\,d\omega(u).
+ \tag{SD1}
+\]
+
+Here \(p=b\) gives equality directly. For \(p\ne b\), define \(H=G_p/B(p)-6G_\dagger\). Integration against \(1\) gives \(\int H\,d\omega=0\) because the uniform-shift average of one overlap is \(p_i^2\). Integration against \(c(u)=\cos(2\pi u)\) gives \(\int H c\,d\omega\le0\) by (JA7). Indeed the first cosine moment of an arc overlap is \(\sin^2(\pi p_i)/\pi^2\), and (JA7) is sharp at \(p^\dagger\).
+
+If all \(p_i\le1/2\), the sign of \(H\) is determined by the ratio \(G_p/G_\dagger\) and the threshold \(6B(p)\). On \(0<u\le1/3\) the ratio is nondecreasing, since
+
+\[
+ \frac{G_p(u)}u
+ =\sum_i[(1-p_i/u)_++(1-(1-p_i)/u)_+].
+\]
+
+On \(1/3\le u<1/2\) it is nonincreasing, since the ratio is the sum of \(\frac12(1-(1/2-p_i)/(1/2-u))_+\). Thus the positive set of \(H\) is an interval. If it has positive measure, take the chord \(L\) of \(k\) at the cosine values of the two ends of that interval. Convexity gives \(H(k(c)-L(c))\le0\) on the whole half-circle, and the slope of \(L\) is nonnegative. It follows that \(\int Hk(c)\le\int HL(c)\le0\). If the positive set has measure zero, \(\int H=0\) gives the result directly.
+
+If \(p_3>1/2\) and the other widths are at most \(1/3\), only \(p_3\) enters the overlap on \(1/3\le u<1/2\). Put \(a=p_3-1/2>0\) and \(v=1/2-u\). The ratio on this interval is \((v+a+(a-v)_+)/(2v)\), which increases with \(u\). The sign test below \(1/3\) is unchanged. Hence \(H\) is nonpositive up to a crossing and nonnegative after it, with zero mean. Subtract the value of \(k(c(u))\) at the crossing to conclude.
+
+In the last case write \(p=(p_1,p_2,p_3)\) with \(p_2>1/3\) and \(p_3>1/2\), and let \(q=(p_1,1/2-p_1,1/2)\). The pair \(p_2,p_3\) spreads the pair \(q_2,q_3\) at the same sum, so \(G_p-G_q\ge0\) by convexity of the overlap as a function of width. This difference is zero for \(u\le1/3\), where all four widths of the two pairs lie in \([1/3,2/3]\), and the overlap is linear on that range. Its integral against \(k(c)\) is therefore at most \(k(-1/2)(B(p)-B(q))\). The probability measure \(6G_\dagger\,d\omega\) has cosine mean \(-3/(2\pi^2)>-1/2\), so Jensen's inequality gives \(6\int G_\dagger k(c)\,d\omega\ge k(-1/2)\). Apply the first case to \(q\) and add the two comparisons.
+
+For strictly increasing strictly convex \(k\), the inequality is strict except at \(b\) and permutations of \(p^\dagger\). In the first case (JA7) is strict away from these widths and the chord has positive slope. In the second case the zero-mean functions with one crossing have strict comparison unless \(H=0\) almost everywhere, which is impossible since \(G_p(1/2)=2p_3-1>0\). The last case has a strict Jensen comparison to \(k(-1/2)\) and \(B(p)>B(q)\).
+
+## The sharp Gaussian row increases with radius
+
+Use \(x=r^2t/(1-r^2)\) and the angular kernel \(K_x\) of (DV1), which is a positive mixture of \(e^{a c}\), \(a\ge0\). It is increasing and convex in \(c\), strictly for \(x>0\). Since \(g_x(p)=\int G_p K_x(c)\,d\omega\), (SD1) gives
+
+\[
+ \mathscr D_r(t,p)\ge D_*(x)|p-b|^2,\qquad
+ D_*(x)=1-6\int G_\dagger(u)K_x(\cos(2\pi u))\,d\omega(u).
+ \tag{SD2}
+\]
+
+This coefficient is sharp for each \(x\). It increases from zero to one. To see the monotonicity, set \(a=\sqrt{2x}\) and write \(\Theta\in[0,\pi]\) for the absolute angle of \(Z+(a,0)\), with \(Z\) standard Gaussian in two dimensions. The integral is \(\mathbb E[G_\dagger(\Theta/(2\pi))]\). Away from the origin and the axis, the derivative of the absolute angle with respect to the first coordinate equals \(-\sin\Theta/R\), with \(R\) the Euclidean radius. This locally integrable weak derivative can be convolved against the Gaussian. In polar coordinates the factor \(1/R\) cancels the Jacobian. At each \(R\), the sign in the negative derivative of the expectation is the sign of
+
+\[
+ \int_0^{2\pi/3}\sin\theta\,e^{aR\cos\theta}\,d\theta
+ -2\int_{2\pi/3}^{\pi}\sin\theta\,e^{aR\cos\theta}\,d\theta.
+\]
+
+It is positive. Bound the exponential by its value at the split, from below in the first integral and from above in the second. The unweighted difference is \(1/2\). At \(x=0\) the angle is uniform, and as \(x\to\infty\) the angle converges to zero almost surely under the same Gaussian draw. These limits give the two endpoint values.
+
+## An additional loss away from the minimizing widths
+
+The sharp row leaves a pointwise reserve if the first harmonic penalty
+is strictly above its minimum. Let \(m_x=K'_x(-1)\). The kernel
+\(K_x(c)-m_xc\) is nondecreasing and convex. Applying (SD1) to it yields
+
+\[
+ \mathscr D_r(t,p)-D_*(x)B(p)
+ \ge \frac{m_x}{\pi^2}
+       \left[\frac94-\sum_i\sin^2(\pi p_i)-\frac32B(p)\right].
+ \tag{SD4}
+\]
+
+The factor in brackets is nonnegative by (JA7). For widths at most
+\(1/2\), the slope of the chord used in (SD1) can replace \(m_x\).
+That slope incorporates the two crossings of the normalized overlap
+difference. Either comparison accounts for part of the exact
+diagonal reserve in (RS1).
+
+## Directed radial compression with the sharp row
+
+For \(r\in[\ell,u]\), define a lower step weight \(d_\ell(t)\) for \(D_*(\ell^2 t/(1-\ell^2))\). On each positive \(x\)-interval use the value of the degree-200 diagonal sum at its left endpoint, rounded down, and use the same rule for the unbounded last interval. This is valid by monotonicity of the **full** row and nonnegativity of the individual diagonal losses (DV7). At \(x<1/50\) use \((13/50)\sqrt{x}\); the degree-one loss alone gives \(3e^{-x}\sqrt{x}/(2\pi^{3/2})\).
+
+For each \(n\ge1\), the coefficient multiplying \(a_n(x)=e^{-x}(2\sqrt{x})^n\Gamma(1+n/2)/n!\) in \(D_*\) is
+
+\[
+ \frac1{\pi^2}
+ \sum_{\substack{1\le m\le n\\m\equiv n\ (2)}}
+ \frac{2^{1-n}\binom{n}{(n-m)/2}}{m^2}
+ \left(\frac{27}2 1_{3\nmid m}-12\,1_{2\nmid m}\right).
+\]
+
+This is the loss at \(p^\dagger\) normalized by \(B(p^\dagger)\). The checker computes these sums rationally and checks their signs for the retained terms. It computes the \(a_n\) by the recurrence \(a_{n+2}=2x\,a_n/(n+1)\).
+
+Let \(Q_r\) be the entire positive radial energy of (RS1). For each rate slab the verifier proves
+
+\[
+ Q_r\le c\int d_\ell(t)|p(t)-b|^2\,d\nu(t)
+       +\sum_{h=1}^j\tau_h\left|\int\varphi_h(t)(p(t)-b)\,d\nu(t)\right|^2 ,
+ \qquad c<1.                                                    \tag{SD3}
+\]
+
+Here \(j\) counts scalar probes, each with a two-dimensional centered label moment. On each slab let \(y_h\) be the coefficient vector of \(\varphi_h\) in the upper-rate basis \(u^mL_m(t)\). Balance permits centering every basis function against \(d\nu/d_\ell\). Form its exact centered Gram matrix \(G\). Each matrix entry uses only half-integer moments of \(e^{-t}\) on the known step intervals. The verifier checks
+
+\[
+ P=I-\sum_h\tau_h y_hy_h^{\mathsf T}\succ0,\qquad
+ kP^{-1}-G\succ0 .
+\]
+
+For each label the first \(J\) radial moments then satisfy the quadratic estimate with coefficient \(k\) by Cauchy–Schwarz in \(L^2(d_\ell\,d\nu)\), as in (RP1). Decreasing the correlation reduces the undiscounted radial energy. Add the weighted radial tail (DV5), using the explicit supremum of \(\min(\sqrt t,1)/d_\ell(t)\) over the same step intervals.
+
+| Rate slab | Laguerre degree \(J\) | Probes \(j\) | \(c\) |
+| --- | ---: | ---: | ---: |
+| \([.80,.82]\) | 32 | 1 | .756 |
+| \([.82,.835]\) | 32 | 1 | .785 |
+| \([.835,.85]\) | 32 | 1 | .822 |
+| \([.85,.87]\) | 32 | 1 | .879 |
+| \([.87,.89]\) | 32 | 1 | .936 |
+| \([.89,.91]\) | 52 | 1 | .983 |
+| \([.91,.925]\) | 52 | 2 | .825 |
+| \([.925,.94]\) | 52 | 2 | .905 |
+| \([.94,.95]\) | 52 | 2 | .994 |
+
+The optional replay with the fixed probe of (RP1) on \([.80,.82]\) gives \(c=.759\), \(\tau=.8\). It preserves the same two radial coordinates and their exact hexagonal feasible domain. The sharp weight is larger than the previous step weight, so comparing only the scalar coefficients does not compare the two integrated support costs pointwise.
+
+In particular, at every rate in the table, a nonconstant balanced width profile with all indicated probe moments zero has strictly negative aligned gain. Away from this zero-moment slice, the remaining task is to verify the sign with the nonzero moment terms. Equations (SD2)–(SD3) leave the angular variance terms of (RS1) intact.
+
+## Annulus-dependent weights in the radial bound
+
+A separate coefficient on each radial interval can preserve the
+diagonal reserve in the radii where the priced profile deviates
+most. Write \(\mathcal L(t)=(u^j L_j(t))_{j=1}^J\) and fix any vector
+\(b_L\), for example the mean of \(\mathcal L\) in \(d\nu/d_\ell\).
+On disjoint intervals \(I_a\) covering the radial axis set
+
+\[
+ G_a=\int_{I_a}
+       \frac{(\mathcal L-b_L)(\mathcal L-b_L)^{\mathsf T}}{d_\ell}
+       \,d\nu .
+\]
+
+Given positive numbers \(v_a\), the condition
+\(\sum_a v_aG_a\preceq P^{-1}\) is affine in the reciprocals \(v_a\)
+of the proposed radial coefficients. Weighted Cauchy–Schwarz
+with weight \(d_\ell/v_a\) on \(I_a\) gives the finite radial
+bound with that weight. Balance removes \(b_L\). If the weight
+is fixed, recomputing the center against its own reciprocal
+measure can only decrease the Gram matrix. Let
+\(\epsilon\) bound the tail coefficient relative to the original
+weight \(d_\ell\) as in (SD3). Adding that tail gives
+
+\[
+ Q_r\le
+ \sum_a(v_a^{-1}+\epsilon)\int_{I_a}d_\ell|p-b|^2\,d\nu
+       +\sum_h\tau_h|\beta_h|^2.                                 \tag{SD5}
+\]
+
+The same priced angular comparison (RP5) can use this weighted
+integrand. Optimizing \(v_a\) jointly with the prices is convex
+on the positive vectors satisfying the Gram constraint: each
+term \(v_a^{-1}\) is convex, and its coefficient at each trial
+width is nonnegative. Taking the maximum over the simplex and
+integrating preserve convexity.
+
+At \(r=167/200\) the directed example uses 13 intervals and the
+probe \(\mathrm{DIRECTION}_{835}\) from (HRP1). It verifies
+\(\tau=33/50\) and every \(v_a^{-1}+\epsilon<1\). With this
+nonuniform row, a floating-point support fit near moment
+\((0.30,0.018)\) changed from \(+0.0054\) with the uniform
+\(0.7839\) coefficient to \(-0.01149\). The replay certifies the
+radial bound. The fitted angular support at this moment remains
+a numerical test.
+
+[Rank-one radial comparison (RP1)](THREE_CELL_RADIAL_ANGULAR_PRICES.md#two-radial-moment-coordinates)
+· [Previous transported comparison (HRP1)](THREE_CELL_HIGH_RATE_RADIAL_COMPRESSION.md)
+· [Directed checker](check_three_cell_sharp_angular_diagonal.py)
+· [Exact probe coefficients](three_cell_sharp_angular_diagonal.json)
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_sharp_angular_diagonal.py
+~~~

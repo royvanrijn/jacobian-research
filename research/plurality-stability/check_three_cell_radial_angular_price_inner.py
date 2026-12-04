@@ -2,20 +2,24 @@
 from fractions import Fraction
 from math import comb, factorial
 from pathlib import Path
+import argparse
 import json
 import numpy as np
 from flint import arb, arb_mat, ctx
-from check_three_cell_radial_angular_prices import FIRST
+from check_three_cell_radial_angular_prices import (
+    FIRST, DIRECTION_835, DIRECTION_850, laguerre_gram, verify,
+)
 from check_three_cell_radial_support_pressure import RATIO_ROWS
-from check_three_cell_weighted_dv6_local_basin import enclose, moments
+from check_three_cell_weighted_dv6_local_basin import enclose, moments, tail_bound as diagonal_tail
 
-ctx.prec=100
+ctx.prec=140
 N=16
 ND=32
 M=240
 WIDTH=arb(1)/20
 C=arb(153)/200
 TAU=arb(6781)/10000
+Q=arb(1)
 GAMMA=arb(8)/5
 XI=arb(17)/50
 ETA=arb(1)/3
@@ -26,16 +30,35 @@ ONE=arb(1)
 D_FREQ=[arb([1,.5,-.5,-1,-.5,.5][j%6]) for j in range(1,N+1)]
 SHP=[ONE+arb(j)/2 for j in range(1,max(N,ND)+1)]
 PAT=[[(m-1,arb(comb(n,(n-m)//2))*arb(2)**(1-n)) for m in range(1+(n%2==0),n+1,2)] for n in range(1,max(N,ND)+1)]
-PHI_POLY=[sum(arb(FIRST[j-1])/2**24*(arb(4)/5)**j*(-1)**k*comb(j,k)/factorial(k) for j in range(max(1,k),17)) for k in range(17)]
-WITNESS=json.loads(Path(__file__).with_name("three_cell_radial_angular_price_inner.json").read_text())
-CUTS=WITNESS["cuts_numerator"]
-assert CUTS[0]==0 and CUTS[-1]==400 and 100 in CUTS and CORE in CUTS
-assert all(type(x) is int for x in CUTS)
-assert all(a<b for a,b in zip(CUTS,CUTS[1:]))
-assert type(WITNESS["steps_denominator"]) is int and WITNESS["steps_denominator"]>0
-assert len(WITNESS["steps_numerator"])==len(CUTS)-1
-assert all(type(x) is int for x in WITNESS["steps_numerator"])
-STEPS=[arb(j)/WITNESS["steps_denominator"] for j in WITNESS["steps_numerator"]]
+
+
+def load_case(lo, hi, data):
+    global C,TAU,GAMMA,XI,ETA,Q,PHI_POLY,CUTS,STEPS,CORE
+    C,TAU,GAMMA,XI,ETA=(enclose(Fraction(data[key])) for key in ("c","tau","gamma","xi","eta"))
+    assert 0<ETA<1
+    probes={Fraction(".788"): (FIRST,Fraction(4,5)),
+            Fraction(".8"): (FIRST,Fraction(4,5)),
+            Fraction(".82"): (DIRECTION_835,hi),
+            Fraction(".835"): (DIRECTION_850,hi)}
+    direction,probe_rate=probes[lo]
+    Q=ONE if lo<Fraction(4,5) else enclose(Fraction(9,16)*lo**2/(1-lo**2))
+    rate=enclose(probe_rate)
+    degree=len(direction)
+    PHI_POLY=[
+        sum(arb(direction[j-1])/2**24*rate**j*(-1)**k*comb(j,k)/factorial(k)
+            for j in range(max(1,k),degree+1))
+        for k in range(degree+1)
+    ]
+    CUTS=data["cuts_numerator"]
+    CORE=data.get("core_numerator",23)
+    assert CUTS[0]==0 and CUTS[-1]==400 and 100 in CUTS and CORE in CUTS
+    assert all(type(x) is int for x in CUTS)
+    assert all(a<b for a,b in zip(CUTS,CUTS[1:]))
+    assert type(data["steps_denominator"]) is int and data["steps_denominator"]>0
+    assert len(data["steps_numerator"])==len(CUTS)-1
+    assert all(type(x) is int for x in data["steps_numerator"])
+    STEPS=[arb(j)/data["steps_denominator"] for j in data["steps_numerator"]]
+
 GRID_Z=[arb(j)/M-ONE/3 for j in range(M+1)]
 GRID_ARC=[[((m+1)*PI*j/M).sin()/((m+1)*PI) for j in range(M+1)] for m in range(ND)]
 GRID_DELTA=[[val-row[M//3] for val in row] for row in GRID_ARC]
@@ -98,12 +121,18 @@ def gram_data(rlo,rhi):
         def surv(x):
             return incomplete_shp(n,x/dmin).union(incomplete_shp(n,x/dmax))
         survs=[surv((arb(u)/100)**2) for u in CUTS]
-        weights=[s-t for s,t in zip(survs[:-1],survs[1:])]
-        moments_1=sum(a*z for a,z in zip(weights,STEPS))
-        moment_2=sum(a*z*z for a,z in zip(weights,STEPS))
+
+        def step_integral(heights):
+            # Summation by parts avoids counting the width of each
+            # survival enclosure twice at every internal endpoint.
+            variation=[z-u for u,z in zip(heights[:-1], heights[1:])]
+            return heights[0]+sum(ds*sv for ds,sv in zip(variation,survs[1:]))-heights[-1]*survs[-1]
+        z_squared=[z*z for z in STEPS]
         c=1-survs[CUTS.index(CORE)]
-        means.append(moments_1); second.append(moment_2); core.append(c)
-        squares.append(sum(a*z*z for a,z,ul in zip(weights,STEPS,CUTS) if ul<CORE))
+        means.append(step_integral(STEPS))
+        second.append(step_integral(z_squared))
+        core.append(c)
+        squares.append(step_integral([z if ul<CORE else ZERO for z,ul in zip(z_squared,CUTS)]))
         factors.append(sum(q*D_FREQ[m]**2 for m,q in PAT[n]))
     base=TAU-GAMMA+sum(b*f*(s-u*u) for b,f,s,u in zip(bb,factors,second,means))
     weight_in=(1-ETA)*(1-core[0]); weight_out=-(1/ETA-1)*core[0]
@@ -112,7 +141,7 @@ def gram_data(rlo,rhi):
 
 D_SCALE=[arb(2)**n*SHP[n-1].gamma()/factorial(n) for n in range(1,ND+1)]
 
-def point_quantities(r_data, ulo,uhi,Z,core,need_diagonal=True,upper_phase=False):
+def point_quantities(r_data, ulo,uhi,Z,core,need_diagonal=True,upper_phase=False,R=None):
     kmin,kmax,means,_,WI,WO=r_data
     xlo=(kmin*ulo*ulo).lower()
     xhi=(kmax*uhi*uhi).upper()
@@ -128,9 +157,9 @@ def point_quantities(r_data, ulo,uhi,Z,core,need_diagonal=True,upper_phase=False
         zero_harm=c0.union(kmax*uhi if ulo==0 else (1-(-xhi).exp())/ulo)
     else:
         zero_harm=1-(-x).exp()
-    dstar=arb(6)/25 if is_origin else arb(6)/25*v
+    dstar=(arb(6)/25*Q.sqrt()) if is_origin else (arb(6)/25*Q.sqrt()*v)
     for t,_,c in RATIO_ROWS:
-        if not uhi**2 < enclose(t):
+        if not Q*uhi**2 < enclose(t):
             dstar=max(dstar.upper(), (enclose(c)/(ulo if is_origin else ONE)).upper())
     radial_zero=zero_harm-C*dstar
     coeffs=[ZERO]*ND
@@ -160,29 +189,71 @@ def point_quantities(r_data, ulo,uhi,Z,core,need_diagonal=True,upper_phase=False
     base_coeff=[-2*d*g*v for d,g in zip(D_FREQ,phase_g)]
     tangent=phase_linear+sum(d*g for d,g in zip(D_FREQ,base_coeff))
     D0=radial_zero+(PI*kmin).sqrt()*(ONE if is_origin else ulo)/2*(-3*xhi/4).exp()*(xhi.sqrt()/2).erfc()
-    D0-=(2*PI/3)*(PI*kmax).sqrt()*(ONE if is_origin else uhi)*(-xlo).exp()*WIDTH*(arb(2)/3).sqrt()
-    dlo=(arb(1)/2-PI/2*WIDTH*(arb(2)/3).sqrt()).lower()
-    dhi=(arb(1)/2+PI/2*WIDTH*(arb(2)/3).sqrt()).upper()
-    W_lo=W.lower()
-    D0+=(W_lo*dlo*dlo if W_lo>=0 else W_lo*dhi*dhi)
-    assert D0.lower()>0,(ulo,uhi,D0)
-    err=sum(abs(c)*(PI*m/2*WIDTH/arb(2).sqrt() if m%3 else (PI*m)**2*WIDTH**2/(6*arb(3).sqrt()))
-            for m,c in enumerate(base_coeff,1))
-    bound_small=((abs(tangent)+err)**2/(4*D0.lower())).upper()
+
+    bound_small=ZERO
+    if R is not None:
+        loss_per_width=(2*PI/3)*(PI*kmax).sqrt()*(ONE if is_origin else uhi)*(-xlo).exp()*(arb(2)/3).sqrt()
+        phase_err2=sum(abs(c)*PI*m/(2*arb(2).sqrt()) for m,c in enumerate(base_coeff,1) if m%3)
+        phase_err3=sum(abs(c)*(PI*m)**2/(6*arb(3).sqrt()) for m,c in enumerate(base_coeff,1) if m%3==0)
+        W_lo=W.lower()
+        for i in range(10):
+            alpha=WIDTH*i/10
+            beta=WIDTH*(i+1)/10
+            d1=arb(1)/2+(-1 if W_lo>=0 else 1)*PI/2*beta*(arb(2)/3).sqrt()
+            Cp=(D0-loss_per_width*beta+W_lo*d1*d1).lower()
+            assert Cp>0,(ulo,uhi,Cp)
+            Pp=(abs(tangent)+phase_err2*beta+phase_err3*beta*beta).upper()
+            min_y=(alpha*min(ulo.lower(),ONE)/R).lower()
+            vertex=Pp/(2*Cp)
+            if min_y>vertex:
+                supremum=Pp*min_y-Cp*min_y*min_y
+            else:
+                supremum=Pp*Pp/(4*Cp)
+            bound_small=max(bound_small,supremum.upper())
     return bound_small,phase_linear,base_coeff,-C*dstar,W,coeffs
 
 def panel_bound(r_data,ulo,uhi,Z,core,R):
-    small,l,phase_coeff,radial_zero,W,coeffs=point_quantities(r_data,ulo,uhi,Z,core)
+    small,l,phase_coeff,radial_zero,W,coeffs=point_quantities(r_data,ulo,uhi,Z,core,R=R)
     cost=arb_mat(1,ND+2,[radial_zero,W,*coeffs])*GRID_COST_MAT
     response=arb_mat(1,N+1,[l,*phase_coeff])*GRID_PRICE_MAT
-    cerr=(3*(2*abs(radial_zero)+6*abs(W)+2*sum(coeffs))/(8*M**2)).upper()
+
+    kmin,kmax=r_data[:2]
+    left_x=(kmin*ulo*ulo).lower()
+    right_x=(kmax*uhi*uhi).upper()
+    if uhi<=1 and Q*uhi*uhi < enclose(Fraction(19,100)):
+        row=(arb(6)/25*Q.sqrt()).lower()
+    else:
+        row=(arb(6)/25).lower()
+        for left,_,cap in RATIO_ROWS:
+            if Q*ulo*ulo >= enclose(left):
+                row=max(row,(enclose(cap)/min(uhi.upper(),ONE)).lower())
+    fallback_cost=((1-C)*row).lower()
+    if left_x>=6:
+        assert ulo>=1
+        fallback_cost=max(fallback_cost,(1-diagonal_tail(left_x)+radial_zero).lower())
+
+    # Round the actual cost rather than one particular lower approximation
+    # to it. Its angular scalar curvature is 2-2K_x(c) <=2(1-K_x(-1)).
+    # Curvature control of the true cost lets nodes independently use
+    # either the exact lower diagonal row or the truncated positive series.
+    Kbound=ONE if ulo>=1 else min(
+        (kmax*uhi+(PI*kmax).sqrt()*left_x.sqrt().erfc()).upper(),
+        (ONE/ulo).upper() if ulo>0 else kmax*uhi+(PI*kmax).sqrt(),
+    )
+    cerr=(3*(2*Kbound+6*abs(W))/(8*M**2)).upper()
     perr=((sum(abs(g)*m*PI for m,g in enumerate(phase_coeff,1)))/(8*M**2)).upper()*arb(3).sqrt()
+    row_cost=[fallback_cost*z+W*v for z,v in zip(GRID_SQUARE,GRID_VAR)]
+    # For the auxiliary row, build complete triples before taking the max:
+    # its lower bound for the sum only holds on the centered label plane.
     c_lo=np.array([arb_down(cost[0,j]) for j in range(M+1)])
+    row_lo=np.array([arb_down(x) for x in row_cost])
     p_lo=np.array([arb_down(response[0,j]) for j in range(M+1)])
     p_hi=np.array([arb_up(response[0,j]) for j in range(M+1)])
-    Cbig=down(down(down(c_lo[I]+c_lo[J])+c_lo[K])-arb_up(cerr))
+    alt1=down(down(c_lo[I]+c_lo[J])+c_lo[K])
+    alt2=down(down(row_lo[I]+row_lo[J])+row_lo[K])
+    Cbig=down(np.maximum(alt1,alt2)-arb_up(cerr))
     if np.min(Cbig)<=0:
-        fallback_cost=(1-C)*(arb(6)/25)+min(arb(0),W.lower())
+        fallback_cost+=min(arb(0),W.lower())
         assert fallback_cost>0,(ulo,uhi,np.min(Cbig),fallback_cost)
         return ((abs(l)+sum(abs(a) for a in phase_coeff))**2/(4*fallback_cost)).upper()
     sqdiff=[]
@@ -203,18 +274,55 @@ def tail_bound(r_data):
     # The bounded step profile vanishes for u>=4.
     ulo=uhi=arb(4)
     _,_,phase,_,W,_=point_quantities(r_data,ulo,uhi,arb(0),False,False,True)
-    Cmin=(1-C)*enclose(Fraction(39,50))-abs(W)
-    assert Cmin>arb(9)/50,Cmin
+    assert 16*Q>6 and 16*kmin>6
+    Cmin=1-diagonal_tail(16*kmin)-C*enclose(Fraction(39,50))-abs(W)
+    assert Cmin>0,Cmin
     and_phase=sum(abs(a) for a in phase)
     poly=[GAMMA*c-(XI if k==0 else 0) for k,c in enumerate(PHI_POLY)]
-    gaussian_mom=moments(ONE, arb(4), None,65)
+    gaussian_mom=moments(ONE, arb(4), None,4*len(PHI_POLY)-3)
     exact=sum(a*b*gaussian_mom[2*(i+j)+1] for i,a in enumerate(poly) for j,b in enumerate(poly))
     return (exact.sqrt()+and_phase*arb(-8).exp())**2/(4*Cmin)
 
-def main():
-    for i in range(1576,1600):
-        run_test(arb(i)/2000,arb(i+1)/2000,arb(1)/50,200)
 
+
+def main():
+    parser=argparse.ArgumentParser()
+    parser.add_argument("--high",action="store_true",help="verify the high-rate local extension")
+    args=parser.parse_args()
+    if args.high:
+        precision=ctx.prec
+        ctx.prec=192
+        upper_rate=Fraction(41,50)
+        verify(laguerre_gram(24,upper_rate),[(Fraction(801,1000),FIRST)],
+               Fraction(22,25),Fraction(881,1000),upper_rate,Fraction(4,5))
+        ctx.prec=precision
+        path=Path(__file__).with_name("three_cell_radial_angular_price_inner_high.json")
+        data=json.loads(path.read_text())
+        assert [(d["lower_rate"],d["upper_rate"]) for d in data]==[
+            ("0.8","0.82"),("0.82","0.835"),("0.835","0.85")]
+        constants=[(".881",".801",".015",".011"),(".866",".681",".015",".090"),
+                   (".909",".682",".008",".080")]
+        for case, (c,tau,radius,reserve) in zip(data,constants):
+            assert tuple(Fraction(case[key]) for key in ("c","tau","radius","reserve")) == tuple(map(Fraction,(c,tau,radius,reserve)))
+            lo,hi=(Fraction(case[key]) for key in ("lower_rate","upper_rate"))
+            verify_case(lo,hi,Fraction(1,1000),300,case)
+    else:
+        path=Path(__file__).with_name("three_cell_radial_angular_price_inner.json")
+        case=json.loads(path.read_text())
+        case.update(c="153/200",tau="6781/10000",gamma="8/5",xi="17/50",eta="1/3",
+                    radius="1/50",reserve="69/1000")
+        verify_case(Fraction(197,250),Fraction(4,5),Fraction(1,2000),200,case)
+
+
+def verify_case(lo,hi,step,density,case):
+    load_case(lo,hi,case)
+    radius=enclose(Fraction(case["radius"]))
+    reserve=enclose(Fraction(case["reserve"]))
+    while lo<hi:
+        up=min(lo+step,hi)
+        upper=run_test(enclose(lo),enclose(up),radius,density)
+        assert upper < -reserve,(lo,up,radius,upper)
+        lo=up
 
 def run_test(lo,hi,radius,density):
     R=arb(radius)
@@ -230,7 +338,7 @@ def run_test(lo,hi,radius,density):
             integ+=bound*weight
     upper=(data[3]+integ).upper()
     print(lo,hi,radius,"upper",upper,flush=True)
-    assert upper < -arb(69)/1000, (lo,hi,radius,upper)
+    return upper
 
 if __name__=="__main__":
     main()

@@ -504,3 +504,23 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-
 
 [Relative basin checker](check_three_cell_radial_angular_price_inner.py)
 · [Exact step probe](three_cell_radial_angular_price_inner.json)
+
+## Extension to \(401/500\)
+
+On \(4/5\le r\le401/500\), the same radial probe satisfies
+\[
+  Q_r\le \frac{7633}{10000}\int d_*|z|^2\,d\nu
+             +\frac{139}{200}|\beta_1|^2 .
+\]
+Use the monotone row transport in (HRP1). The degree-24
+balanced Gram test at \(r=401/500\) uses the finite coefficient
+\(763/1000\) and supplies the displayed bound after the (DV5) tail.
+The local width and angular price enclosures are those of (RP8).
+The same price bank gives 109 directed outer leaves on this slab,
+with the other four leaves wholly inside \(|\beta_1|\le3/200\).
+The quantile caps and the ordinary-balance prices use the same
+\(4/5\) probe throughout. By (HRP2) the inner ball has strictly
+negative gain except at the equal widths. Together these comparisons
+give strict aligned-arc comparison on the entire slab for every
+nonconstant balanced width profile.
+[Transported radial row and inner comparison (HRP1)–(HRP2)](THREE_CELL_HIGH_RATE_RADIAL_COMPRESSION.md)
