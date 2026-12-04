@@ -1578,6 +1578,8 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Exact polar diagonal and weighted radial variance bound the aligned-arc gain | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXACT_DIAGONAL_VARIANCE.md) |
 | Finite directional calibration bounds full radial mismatch quantitatively | Internal result | proved | [Source](../plurality-stability/THREE_CELL_QUANTITATIVE_RADIAL_COHERENCE.md) |
 | Integrated coherence gives exact stationary collars and a common macroscopic gauge | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_COLLAR_PROPAGATION.md) |
+| Homogeneous dilation fails across the wide balanced polar comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HOMOGENEOUS_DILATION.md) |
+| An explicit weighted local basin holds across 0.788–0.80 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WEIGHTED_DV6_LOCAL_BASIN.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
