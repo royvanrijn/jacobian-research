@@ -296,3 +296,147 @@ nonconstant balanced width profile on the closed interval.
 [Directed probe-transition checker](check_three_cell_radial_angular_probe_transition.py)
 · [Exact annular price and cover inputs](three_cell_radial_angular_price_annuli.json.xz)
 · [Relative comparison (HRP2)](THREE_CELL_HIGH_RATE_RADIAL_COMPRESSION.md#strict-local-comparison-throughout-the-higher-rate-bands)
+
+## D875 endpoint covers through \(0.865\)
+
+The D875 probe is the fixed physical polynomial
+\(\varphi_{875}(t)=\sum_{j=1}^{48}y_j(7/8)^j L_j(t)\) with the
+dyadic coordinates in the sharp radial witness. Write
+\(\beta=\int\varphi_{875}(p-b)\,d\nu\).
+At \(r=.855\) use the ordered moment polygon with caps
+\((.3046,.2328)\), and at \(r=.860\) use \((.3044,.2326)\).
+The directed tercile test gives the second pair of caps, which
+also fits inside the first. At each rate verify (SD5) for every
+annular row, using the sharp fine diagonal and Laguerre degree 48.
+The two directed (RP5) covers give the following bounds.
+
+| Rate | Cover radius | Outer triangles | Inner triangles | Outer deficit lower bound |
+| --- | ---: | ---: | ---: | ---: |
+| \(.855\) | \(.025\) | 123 | 20 | \(9.4\cdot10^{-6}\) |
+| \(.860\) | \(.025\) | 143 | 12 | \(10.4\cdot10^{-6}\) |
+
+Extend these endpoint reserves to \(|\beta|\ge .0092\) by using
+the lower row transported from \(.835\) and two fixed D875 phase
+witnesses. The directed degree-48 radial compression is
+\((c,\tau,k)=(.930,.62,.9295)\) at \(.855\) and
+\((.953,.62,.9525)\) at \(.860\). Both endpoints of each
+amplitude bin are retained in the support for (RP11). The
+checker multiplies the strict negative upper coefficient by the
+squared lower radius of the bin to pay the absolute reserve.
+
+| Rate | Moment bins | Smallest deficit lower bound |
+| --- | --- | ---: |
+| \(.855\) | \([.0092,.012]\), \([.012,.020]\), \([.018,.025]\) | \(10.70\cdot10^{-6}\) |
+| \(.860\) | \([.0092,.0115]\), \([.0115,.016]\), \([.016,.021]\), \([.020,.025]\) | \(10.55\cdot10^{-6}\) |
+
+On the first slab \([.850,.855]\), the two-sided probe
+comparison and transferred D850 prices give strictness when
+\(|\beta|\le.0092\). For larger moments, the left endpoint
+reserve is at least \(9.4\cdot10^{-6}\) by (RC3) and the
+verified old endpoint estimates. The right endpoint reserve
+is given above. The curvature cap \(3\) and (RC4) then pay the
+whole chord.
+
+The same D875 probe applies throughout \([.855,.860]\).
+The transferred row with \(c=.953\) is valid there.
+With the first phase witness the relative upper coefficient
+is below \(-.08\) at radius \(.0092\) on each of the five
+successive \(.001\) slabs. A zero moment is strict for a
+nonconstant profile by the radial compression. For larger
+moments the endpoint reserves \(9.4\cdot10^{-6}\) and
+\(10.4\cdot10^{-6}\) pay (RC4) with curvature cap \(3.15\).
+Thus the strict width comparison holds throughout
+\([.850,.860]\).
+
+[Directed D875 checker](check_three_cell_radial_angular_d875.py)
+· [Endpoint prices and covers](three_cell_radial_angular_d875.json.xz)
+· [Sharp transport and two-sided probe comparison](THREE_CELL_SHARP_ANGULAR_DIAGONAL.md#sharp-radial-transport-from-0850-to-0900)
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_radial_angular_d875.py --workers 7
+
+### Relative joining through \(0.865\)
+
+The endpoint \(0.865\) uses the same D875 probe and \(0.025\)
+cover radius. Its directed cover consists of 110 outer and 15
+inner triangles, with outer deficit exceeding \(16\cdot10^{-6}\).
+The \(0.86\) outer reserve \(10.4\cdot10^{-6}\) and the
+curvature cap \(3.34\) pay (RC4) when \(|\beta|\ge.025\).
+
+For smaller moments use curvature proportional to the squared
+width deviation. Let \(F_i\) be the difference of the centered
+arc of width \(p_i(t)\) and the centered reference arc \(f_0\)
+of width \(1/3\), viewed as indicator functions. Positivity of
+the Hermite coefficients of \(T_r''\) gives
+\(X_r''\ge2\sum_i\langle F_i,T_r'' f_0\rangle\).
+The angular derivative of \(T_r f_0\) is the difference of the
+angular densities at the two reference arc endpoints, divided
+by \(2\pi\). For \(x=r^2t/(1-r^2)\), set \(s=\sqrt x\),
+\(H(s,c)=K_{s^2}(c)\), \(a=1-c^2\), \(y=s\sqrt a\), and \(z=sc\).
+Differentiating (DV1) gives
+\[
+\begin{aligned}
+ H_s&=\sqrt\pi\,c(1-2y^2)e^{-y^2}(1+\operatorname{erf}z)
+                 -2as e^{-s^2},\\
+ sH_{ss}&=\sqrt\pi\,c(4y^4-6y^2)e^{-y^2}(1+\operatorname{erf}z)
+                    +2s e^{-s^2}\big[(2c^2-1)+2a^2s^2\big].
+\end{aligned}
+\]
+Maximizing the elementary exponential factors gives
+\[
+ |H_s|\le B_1=2\sqrt\pi+\sqrt{2/e},
+ \qquad
+ |sH_{ss}|\le B_2=4\sqrt\pi e^{-1/2}+\sqrt{2/e}
+                         +4(3/2)^{3/2}e^{-3/2}.
+\]
+On \([\ell,u]\), the chain rule gives
+\(\lvert\partial_r^2 K_x(c)\rvert
+ \le (3uB_1+B_2/\ell)(1-u^2)^{-5/2}\sqrt t=L\sqrt t\).
+The second derivative in the width of the angular integral of
+\(T_r''f_0\) is \(\pi\partial_\theta T_r''f_0(\pi p_i)\), with
+absolute value at most \(L\sqrt t\). The first-order width
+terms cancel by the label sum. The integral Taylor remainder
+therefore gives
+\[
+ X_r'' \ge -L\int \sqrt t\,|p-b|^2\,d\nu .
+\]
+The derivative bounds are integrable, and \(T_r''\) is a bounded
+operator on every compact subinterval of positive rates.
+
+If \(X_r\ge0\) at some \(r\in[.860,.865]\), the transported sharp
+radial bound gives \(\int d_\ell|p-b|^2\,d\nu
+\le\tau|\beta|^2/(1-c)\). For \(t\le20\) charge the directed
+maximum of \(\sqrt t/d_\ell(t)\). For \(t>20\) use the bound
+\(|p-b|^2\le2/3\). On \(|\beta|\ge.0092\) this gives
+\(X_r''\ge-11759|\beta|^2\) throughout the slab. The \(0.860\)
+endpoint has relative deficit \(0.0746|\beta|^2\) through
+radius \(0.025\). A right endpoint reserve \(0.0188|\beta|^2\)
+suffices by (RC4) after division by \(|\beta|^2\).
+
+At \(0.865\), the transported \(.835\) row with
+\((c,\tau,k)=(.983,.66,.9825)\) and the first phase witness
+give a relative deficit at least \(0.0553\) on
+\([.0092,.0115]\). They also give strictness throughout
+\([.860,.865]\) on the ball of radius \(.0092\), using five
+\(.001\) slabs. The zero moment follows from radial absorption.
+
+For the other annuli, use the old lower row below \(t=.20\)
+and the sharp \(.860\) row above. The Gram verifies
+\((c,\tau,k)=(.864,.66,.8637)\). Write \(g\) for the
+first-harmonic phase residual and \(\mu=\mu_1\) for its
+tilted radial measure. Weighted Cauchy–Schwarz gives
+\(\operatorname{Var}_{\mu}(g)\ge\int(1-F)|g|^2\,d\mu\) if
+\(F>0\) and \(\int F^{-1}\,d\mu\le1\). On disjoint core and
+tail regions \(I,J\), use \(F=\eta\) on \(I\), \(F=1\)
+in the middle, and
+\[
+ F=1+\frac{\mu(I)(1/\eta-1)}{\mu(J)-\mu(I)(1/\eta-1)}
+ \quad\text{on }J .
+\]
+The denominator is positive in the directed test. The core
+variance cost and the tail charge enter the same phase support.
+
+The directed relative deficit exceeds \(0.0188\) on
+\([.0115,.0165]\), \([.016,.021]\), \([.020,.0235]\), and
+\([.023,.025]\), with price scale \(0.92\) on the last bin.
+The absolute outer chord, the relative middle chord and the
+common inner estimate exhaust all moments.

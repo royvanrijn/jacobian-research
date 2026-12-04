@@ -1611,6 +1611,9 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Directed annular prices and the third physical probe close the width comparison through 0.85 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_ANGULAR_CHORDS.md) |
 | Balanced three-cell Plurality Is Stablest through correlation 17/20 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMPLETE_POLAR_BAND_080.md) |
 | Transported sharp rank-one radial comparisons through 9/10 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_ANGULAR_DIAGONAL.md) |
+| Directed D875 angular prices and chords through correlation 0.865 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_ANGULAR_CHORDS.md) |
+| Balanced three-cell Plurality Is Stablest through correlation 173/200 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMPLETE_POLAR_BAND_080.md) |
+| Directed rank-two radial bound at correlation 9/10 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_ANGULAR_DIAGONAL.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

@@ -1,6 +1,6 @@
-# Balanced three-cell simplex optimality through correlation \(17/20\)
+# Balanced three-cell simplex optimality through correlation \(173/200\)
 
-For every \(d\ge2\) and \(0<r\le17/20\), the regular three-cell
+For every \(d\ge2\) and \(0<r\le173/200\), the regular three-cell
 Gaussian simplex maximizes \(r\)-noise stability among ordinary balanced
 measurable partitions of \(\mathbb R^d\).
 Equality holds only up to orthogonal transformations, label
@@ -113,6 +113,21 @@ curvature bound and the three directed chord inequalities close
 
 [Annular covers and the second probe change](THREE_CELL_RADIAL_ANGULAR_CHORDS.md#continuous-comparison-through-085-with-the-third-probe)
 
+## The next three chords through \(173/200\)
+
+The transported D850 inner witness excludes the complementary
+small D875 moments throughout \([.850,.855]\). On the second
+slab \([.855,.860]\), the same D875 probe applies at both
+endpoints, and a D875 phase witness gives the inner comparison.
+Exact outer triangles and annular phase prices cover all
+remaining endpoint moments. The two directed chord estimates
+join the comparisons to \(0.86\). A hybrid diagonal row and
+weighted angular residual give the phase reserve at \(0.865\).
+The final join uses the moment-dependent curvature estimate
+below the outer radius and the absolute chord above it.
+
+[Complete D875 endpoint covers and chords](THREE_CELL_RADIAL_ANGULAR_CHORDS.md#d875-endpoint-covers-through-0865)
+
 ## Gaussian and voting consequences
 
 For a balanced planar partition, circular rearrangement of each
@@ -138,10 +153,10 @@ to the fixed positive rates under consideration and to every
 balanced three-cell maximizer. They reduce the Gaussian inequality
 and equality in every \(d\ge2\) to the planar statements.
 The established lower interval reaches \(197/250\), so its union
-with the new band includes every \(0<r\le17/20\).
+with the new band includes every \(0<r\le173/200\).
 
 The Isaksson–Mossel transfer applies pointwise at a fixed correlation.
-For every \(0<r\le17/20\) and every additive error \(\varepsilon>0\),
+For every \(0<r\le173/200\) and every additive error \(\varepsilon>0\),
 a balanced three-choice rule on uniform independent votes whose
 per-voter influences are below a threshold depending on \(r\) and
 \(\varepsilon\) has stability at most the limiting plurality
@@ -154,7 +169,7 @@ in Lemma 7.3.
 · [Heilman–Tarter, Theorem 1.9](https://doi.org/10.1017/fms.2021.56)
 · [Isaksson–Mossel, Theorem 1.10](https://arxiv.org/abs/0903.3362)
 
-Beyond \(0.85\), the sharp angular diagonal
+Beyond \(0.865\), the sharp angular diagonal
 gives a two-coordinate radial reduction through \(0.91\) and a
 four-coordinate reduction through \(0.95\). These comparisons
 still leave distant profiles with nonzero radial moments in the

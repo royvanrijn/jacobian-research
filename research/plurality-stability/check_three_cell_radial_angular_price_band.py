@@ -190,7 +190,9 @@ def certify_price(args):
     )
     assert width_count > 0 and width_count % 6 == 0 and panel_order > 0
     assert 0 < diagonal_order <= polar_order and 0 < angle_order <= polar_order
-    ctx.prec = 120
+    # Higher Laguerre degrees need extra precision for the tail square,
+    # whose power-basis moment expansion has alternating large terms.
+    ctx.prec = 260 if len(direction) > 36 else 120
     assert len(price["eta"]) == len(price["balance"]) == 3
     assert len(price["probes"]) == angle_order
     assert all(len(table) == len(edges)-1 and all(len(row) == 3 for row in table)

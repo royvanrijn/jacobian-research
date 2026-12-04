@@ -202,7 +202,7 @@ def verify_annular_gram(rate, degree, vector, tau, weights, tail_cap, fine):
     return positive_pivots(precision.inv() - gram)
 
 
-def verify_endpoint(record, expected, edges, workers):
+def verify_endpoint(record, expected, edges, workers, physical_probe=None):
     r, probe, local_radius, deficit = expected
     rate, tau, tail = (Fraction(record[k]) for k in ("rate", "tau", "tail"))
     radius, reserve = Fraction(local_radius), Fraction(deficit)
@@ -210,7 +210,7 @@ def verify_endpoint(record, expected, edges, workers):
     assert Fraction(record["radius"]) == radius and Fraction(record["reserve"]) == reserve
     assert 0 < tau < 1 and tail > 0
     degree = record["degree"]
-    probe_rate, direction, caps = PROBES[probe]
+    probe_rate, direction, caps = PROBES[probe] if physical_probe is None else physical_probe
     assert len(direction) <= degree
     vector = probe_vector(direction, degree, rate, probe_rate)
     schedules = [tuple((Fraction(t), Fraction(c)) for t, c in table)

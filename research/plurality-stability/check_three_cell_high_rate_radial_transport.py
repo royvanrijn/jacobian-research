@@ -76,6 +76,33 @@ def verify_rows():
     assert previous == Fraction(".900")
 
 
+
+def verify_two_probes():
+    ctx.prec = 384
+    data = json.loads(WITNESSES.read_text())
+    row = data["point_rank_two"]
+    rate = Fraction(row["rate"])
+    assert rate == Fraction(9, 10) and row["degree"] == DEGREE
+    first, = [rec["direction"] for rec in data["point_rank_one"]
+              if Fraction(rec["rate"]) == rate]
+    second = row["second_direction"]
+    assert len(first) == len(second) == DEGREE
+    first_tau, second_tau = map(Fraction, row["tau"])
+    finite, cap, coefficient = (Fraction(row[k]) for k in ("finite", "tail", "coefficient"))
+    assert first_tau > 0 and second_tau > 0 and 0 < finite < coefficient < 1
+    assert finite + cap == coefficient
+    gram, tail = sharp_gram(sharp_rows(rate, fine=True), rate, DEGREE)
+    assert tail < enclose(cap)
+    precision = arb_mat([[int(i == j) for j in range(DEGREE)] for i in range(DEGREE)])
+    for tau, direction in [(first_tau, first), (second_tau, second)]:
+        vector = probe_vector(direction, DEGREE, rate, rate)
+        precision -= enclose(tau) * vector * vector.transpose()
+    p = positive_pivots(precision)
+    q = positive_pivots(enclose(finite) * precision.inv() - gram)
+    print("two-probe", rate, "radial coefficient", coefficient,
+          "minimum pivots", float(p), float(q), flush=True)
+
+
 def verify_conditional_bridge():
     """Check the inner comparison and the exact missing exterior reserve."""
     lo, hi = Fraction(".850"), Fraction(".855")
@@ -125,4 +152,5 @@ def verify_conditional_bridge():
 
 if __name__ == "__main__":
     verify_rows()
+    verify_two_probes()
     verify_conditional_bridge()

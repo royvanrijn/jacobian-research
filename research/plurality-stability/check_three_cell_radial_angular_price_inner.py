@@ -5,7 +5,7 @@ from pathlib import Path
 import argparse
 import json
 import numpy as np
-from flint import arb, arb_mat, ctx
+from flint import arb, arb_mat, arb_poly, ctx
 from check_three_cell_radial_angular_prices import (
     FIRST, DIRECTION_835, DIRECTION_850, laguerre_gram, verify,
 )
@@ -15,8 +15,6 @@ from check_three_cell_weighted_dv6_local_basin import enclose, moments, tail_bou
 ctx.prec=140
 N=16
 ND=32
-M=240
-WIDTH=arb(1)/20
 C=arb(153)/200
 TAU=arb(6781)/10000
 Q=arb(1)
@@ -24,6 +22,8 @@ GAMMA=arb(8)/5
 XI=arb(17)/50
 ETA=arb(1)/3
 CORE=23
+RADIAL_ROW = None
+GAP_TAIL = None
 PI=arb.pi()
 ZERO=arb(0)
 ONE=arb(1)
@@ -32,15 +32,15 @@ SHP=[ONE+arb(j)/2 for j in range(1,max(N,ND)+1)]
 PAT=[[(m-1,arb(comb(n,(n-m)//2))*arb(2)**(1-n)) for m in range(1+(n%2==0),n+1,2)] for n in range(1,max(N,ND)+1)]
 
 
-def load_case(lo, hi, data):
-    global C,TAU,GAMMA,XI,ETA,Q,PHI_POLY,CUTS,STEPS,CORE
+def load_case(lo, hi, data, probe=None, radial_row=None):
+    global C,TAU,GAMMA,XI,ETA,Q,PHI_POLY,CUTS,STEPS,CORE,RADIAL_ROW,GAP_TAIL
     C,TAU,GAMMA,XI,ETA=(enclose(Fraction(data[key])) for key in ("c","tau","gamma","xi","eta"))
     assert 0<ETA<1
     probes={Fraction(".788"): (FIRST,Fraction(4,5)),
             Fraction(".8"): (FIRST,Fraction(4,5)),
             Fraction(".82"): (DIRECTION_835,hi),
             Fraction(".835"): (DIRECTION_850,hi)}
-    direction,probe_rate=probes[lo]
+    direction,probe_rate=probes[lo] if probe is None else probe
     Q=ONE if lo<Fraction(4,5) else enclose(Fraction(9,16)*lo**2/(1-lo**2))
     rate=enclose(probe_rate)
     degree=len(direction)
@@ -51,6 +51,18 @@ def load_case(lo, hi, data):
     ]
     CUTS=data["cuts_numerator"]
     CORE=data.get("core_numerator",23)
+    RADIAL_ROW = None
+    GAP_TAIL = data.get("tail_numerator")
+    if radial_row is not None:
+        assert radial_row[0][0] == 0 and radial_row[-1][1] is None
+        assert all(left < right for left, right, _, _ in radial_row[:-1])
+        assert all(a[1] == b[0] for a, b in zip(radial_row, radial_row[1:]))
+        RADIAL_ROW = [(enclose(left).sqrt(), None if right is None else enclose(right).sqrt(),
+                       value, origin) for left, right, value, origin in radial_row]
+        assert all(value > 0 and (not origin or right < 1)
+                   for _, right, value, origin in RADIAL_ROW)
+    if GAP_TAIL is not None:
+        assert GAP_TAIL in CUTS and CORE <= GAP_TAIL
     assert CUTS[0]==0 and CUTS[-1]==400 and 100 in CUTS and CORE in CUTS
     assert all(type(x) is int for x in CUTS)
     assert all(a<b for a,b in zip(CUTS,CUTS[1:]))
@@ -59,19 +71,28 @@ def load_case(lo, hi, data):
     assert all(type(x) is int for x in data["steps_numerator"])
     STEPS=[arb(j)/data["steps_denominator"] for j in data["steps_numerator"]]
 
-GRID_Z=[arb(j)/M-ONE/3 for j in range(M+1)]
-GRID_ARC=[[((m+1)*PI*j/M).sin()/((m+1)*PI) for j in range(M+1)] for m in range(ND)]
-GRID_DELTA=[[val-row[M//3] for val in row] for row in GRID_ARC]
-GRID_DIAG=[[row[M//3]*row[M//3]-val*val+2*row[M//3]*arb([1,.5,-.5,-1,-.5,.5][m%6])*z
-            for val,z in zip(row,GRID_Z)] for m,row in enumerate(GRID_ARC,1)]
-GRID_SQUARE=[z*z for z in GRID_Z]
-GRID_VAR=[value*value for value in GRID_DELTA[0]]
-GRID_COST_MAT=arb_mat(2+ND,M+1,[*GRID_SQUARE,*GRID_VAR,*[f for row in GRID_DIAG for f in row]])
-GRID_PRICE_MAT=arb_mat(N+1,M+1,[*GRID_Z,*[f for row in GRID_DELTA[:N] for f in row]])
-MIN_WIDTH_NODE=(WIDTH-(arb(3).sqrt()/M)).lower()
-NODES=np.asarray([(i,j,M-i-j) for i in range(M//3+1) for j in range(i,(M-i)//2+1)
-                  if not arb(sum((k-M//3)**2 for k in (i,j,M-i-j)))/M**2 < MIN_WIDTH_NODE*MIN_WIDTH_NODE],dtype=int)
-I,J,K=NODES.T
+def configure_width_grid(count, half_width):
+    global M, WIDTH, GRID_COST_MAT, GRID_PRICE_MAT, GRID_SQUARE, GRID_VAR, I, J, K
+    assert count > 0 and count % 6 == 0 and 0 < half_width < Fraction(1, 3)
+    M = count
+    WIDTH = enclose(half_width)
+    GRID_Z=[arb(j)/M-ONE/3 for j in range(M+1)]
+    GRID_ARC=[[((m+1)*PI*j/M).sin()/((m+1)*PI) for j in range(M+1)] for m in range(ND)]
+    GRID_DELTA=[[val-row[M//3] for val in row] for row in GRID_ARC]
+    GRID_DIAG=[[row[M//3]*row[M//3]-val*val+2*row[M//3]*arb([1,.5,-.5,-1,-.5,.5][m%6])*z
+                for val,z in zip(row,GRID_Z)] for m,row in enumerate(GRID_ARC,1)]
+    GRID_SQUARE=[z*z for z in GRID_Z]
+    GRID_VAR=[value*value for value in GRID_DELTA[0]]
+    GRID_COST_MAT=arb_mat(2+ND,M+1,[*GRID_SQUARE,*GRID_VAR,*[f for row in GRID_DIAG for f in row]])
+    GRID_PRICE_MAT=arb_mat(N+1,M+1,[*GRID_Z,*[f for row in GRID_DELTA[:N] for f in row]])
+    MIN_WIDTH_NODE=(WIDTH-(arb(3).sqrt()/M)).lower()
+    NODES=np.asarray([(i,j,M-i-j) for i in range(M//3+1) for j in range(i,(M-i)//2+1)
+                      if not arb(sum((k-M//3)**2 for k in (i,j,M-i-j)))/M**2 < MIN_WIDTH_NODE*MIN_WIDTH_NODE],dtype=int)
+    I,J,K=NODES.T
+
+
+configure_width_grid(240, Fraction(1, 20))
+
 
 def up(x):
     return np.nextafter(x,np.inf)
@@ -100,9 +121,26 @@ def sqrt_upper(z):
 def univ_phi(lo,hi):
     mid=(lo+hi)/2
     r=(hi-lo)/2
+    if RADIAL_ROW is not None:
+        shifted = arb_poly(PHI_POLY)(arb_poly([mid, ONE]))
+        return shifted((-r).union(r))
     shifted=[sum(c*comb(j,k)*mid**(j-k) for j,c in enumerate(PHI_POLY) if j>=k) for k in range(len(PHI_POLY))]
     error=sum(abs(v)*r**k for k,v in enumerate(shifted) if k)
     return shifted[0]+arb(0,error.upper())
+
+def normalized_row(lo, hi):
+    bounds = []
+    for left, right, coefficient, near_origin in RADIAL_ROW:
+        if left > hi or (right is not None and right < lo):
+            continue
+        if near_origin:
+            bounds.append(coefficient)
+            continue
+        a = min(max(lo.lower(), left.lower()), ONE)
+        b = min(hi.upper() if right is None else min(hi.upper(), right.upper()), ONE)
+        bounds.append(coefficient / a.union(b))
+    return min(q.lower() for q in bounds).union(max(q.upper() for q in bounds))
+
 
 def incomplete_shp(n,x):
     return x.gamma_upper(SHP[n],1)
@@ -116,6 +154,8 @@ def gram_data(rlo,rhi):
     kmax=(rhi*rhi/(1-rhi*rhi)).upper()
     bb=[d*(2*r)**(n+1)*SHP[n].gamma()**2/factorial(n+1) for n in range(N)]
     means=[]; second=[]; core=[]; squares=[]; factors=[]
+    gap_survival = None
+    gap_square = None
     for n in range(N):
         # Survival values increase with the Gamma scale.
         def surv(x):
@@ -134,9 +174,22 @@ def gram_data(rlo,rhi):
         core.append(c)
         squares.append(step_integral([z if ul<CORE else ZERO for z,ul in zip(z_squared,CUTS)]))
         factors.append(sum(q*D_FREQ[m]**2 for m,q in PAT[n]))
+        if n == 0 and GAP_TAIL is not None:
+            gap_survival = survs[CUTS.index(GAP_TAIL)]
+            gap_square = step_integral([z if ul >= GAP_TAIL else ZERO
+                                        for z, ul in zip(z_squared, CUTS)])
     base=TAU-GAMMA+sum(b*f*(s-u*u) for b,f,s,u in zip(bb,factors,second,means))
-    weight_in=(1-ETA)*(1-core[0]); weight_out=-(1/ETA-1)*core[0]
-    base-=bb[0]*D_FREQ[0]**2*(weight_in*squares[0]+weight_out*(second[0]-squares[0]))
+    charge = (1/ETA - 1) * core[0]
+    if GAP_TAIL is None:
+        weight_in, weight_out = (1-ETA)*(1-core[0]), -charge
+        outside_square = second[0]-squares[0]
+    else:
+        # Weighted Cauchy–Schwarz places the negative coefficient
+        # on the designated tail, with zero charge in the middle.
+        assert gap_survival > charge
+        weight_in, weight_out = 1-ETA, -charge/(gap_survival-charge)
+        outside_square = gap_square
+    base -= bb[0]*D_FREQ[0]**2*(weight_in*squares[0]+weight_out*outside_square)
     return kmin,kmax,means,base,weight_in,weight_out
 
 D_SCALE=[arb(2)**n*SHP[n-1].gamma()/factorial(n) for n in range(1,ND+1)]
@@ -157,10 +210,13 @@ def point_quantities(r_data, ulo,uhi,Z,core,need_diagonal=True,upper_phase=False
         zero_harm=c0.union(kmax*uhi if ulo==0 else (1-(-xhi).exp())/ulo)
     else:
         zero_harm=1-(-x).exp()
-    dstar=(arb(6)/25*Q.sqrt()) if is_origin else (arb(6)/25*Q.sqrt()*v)
-    for t,_,c in RATIO_ROWS:
-        if not Q*uhi**2 < enclose(t):
-            dstar=max(dstar.upper(), (enclose(c)/(ulo if is_origin else ONE)).upper())
+    if RADIAL_ROW is not None:
+        dstar = normalized_row(ulo, uhi)
+    else:
+        dstar=(arb(6)/25*Q.sqrt()) if is_origin else (arb(6)/25*Q.sqrt()*v)
+        for t,_,c in RATIO_ROWS:
+            if not Q*uhi**2 < enclose(t):
+                dstar=max(dstar.upper(), (enclose(c)/(ulo if is_origin else ONE)).upper())
     radial_zero=zero_harm-C*dstar
     coeffs=[ZERO]*ND
     phase_g=[ZERO]*N
@@ -182,7 +238,7 @@ def point_quantities(r_data, ulo,uhi,Z,core,need_diagonal=True,upper_phase=False
                 increment=Z-means[n-1]
                 phase_g[m]+=q*a_n*(abs(increment) if upper_phase else increment)
         if n==1:
-            W=a_n*(WI if core else WO)
+            W=a_n*(WI if core == 1 else WO if core == -1 or GAP_TAIL is None else ZERO)
     phase_g[0]-=W*Z
     phase_linear=GAMMA*univ_phi(ulo**2,uhi**2)-XI
     # The unnormalized response and its exact tangent.
@@ -225,7 +281,9 @@ def panel_bound(r_data,ulo,uhi,Z,core,R,lower_radius=None):
     kmin,kmax=r_data[:2]
     left_x=(kmin*ulo*ulo).lower()
     right_x=(kmax*uhi*uhi).upper()
-    if uhi<=1 and Q*uhi*uhi < enclose(Fraction(19,100)):
+    if RADIAL_ROW is not None:
+        row = normalized_row(ulo, uhi).lower()
+    elif uhi<=1 and Q*uhi*uhi < enclose(Fraction(19,100)):
         row=(arb(6)/25*Q.sqrt()).lower()
     else:
         row=(arb(6)/25).lower()
@@ -284,9 +342,15 @@ def tail_bound(r_data):
     kmin,kmax,_,_,_,_=r_data
     # The bounded step profile vanishes for u>=4.
     ulo=uhi=arb(4)
-    _,_,phase,_,W,_=point_quantities(r_data,ulo,uhi,arb(0),False,False,True)
-    assert 16*Q>6 and 16*kmin>6
-    Cmin=1-diagonal_tail(16*kmin)-C*enclose(Fraction(39,50))-abs(W)
+    _,_,phase,_,W,_=point_quantities(r_data,ulo,uhi,arb(0),-1,False,True)
+    assert 16*kmin>6
+    if RADIAL_ROW is None:
+        assert 16*Q>6
+        row = enclose(Fraction(39,50))
+    else:
+        left, right, row, origin = RADIAL_ROW[-1]
+        assert left < 4 and right is None and not origin
+    Cmin=1-diagonal_tail(16*kmin)-C*row-abs(W)
     assert Cmin>0,Cmin
     and_phase=sum(abs(a) for a in phase)
     poly=[GAMMA*c-(XI if k==0 else 0) for k,c in enumerate(PHI_POLY)]
@@ -347,7 +411,8 @@ def run_test(lo,hi,radius,density,lower_radius=None):
         for i in range(count):
             ulo=(arb(ul)+arb(uh-ul)*i/count)/100
             uhi=(arb(ul)+arb(uh-ul)*(i+1)/count)/100
-            bound=panel_bound(data,ulo,uhi,Z,uh<=CORE,R,lower_radius)
+            region = 1 if uh <= CORE else -1 if GAP_TAIL is None or ul >= GAP_TAIL else 0
+            bound=panel_bound(data,ulo,uhi,Z,region,R,lower_radius)
             weight=((uhi.erf()-ulo.erf())*PI.sqrt() if uh<=100 else (-ulo**2).exp()-(-uhi**2).exp())
             integ+=bound*weight
     upper=(data[3]+integ).upper()

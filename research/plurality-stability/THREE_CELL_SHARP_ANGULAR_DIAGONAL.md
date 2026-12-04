@@ -259,11 +259,31 @@ endpoint comparisons supply the same reserve when the old moment
 exceeds .008. The directed curvature cap is \(S_r''(T)<3\) for
 \(r\le.855\). With reserves \(9.4\cdot10^{-6}\) at both endpoints,
 (RC4) then gives a positive chord surplus \(10^{-7}\).
-The remaining input for the first complete slab is therefore a
+The directed D875 endpoint comparison supplies the
 \(9.4\cdot10^{-6}\) reserve at \(.855\) for
-\(|\beta_{875}|>.0092\).
+\(|\beta_{875}|>.0092\). The same endpoint comparison method
+joins the next slab through \(.860\).
+[Complete D875 endpoint covers and chords](THREE_CELL_RADIAL_ANGULAR_CHORDS.md#d875-endpoint-covers-through-0865)
 
 [Directed transported-slab checker](check_three_cell_high_rate_radial_transport.py)
 · [Endpoint reserves and probe transfer (RC3)–(RC4)](THREE_CELL_RADIAL_ANGULAR_CHORDS.md#continuous-comparison-through-085-with-the-third-probe)
 
     OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_high_rate_radial_transport.py
+
+### Two radial probes at \(r=0.90\)
+
+At \(r=9/10\), retain D900 and the second dyadic degree-48 probe
+in the same Laguerre basis. The directed Gram verifies (SD3) with
+the fine sharp row, \(k=.76837\), tail cap \(.000495\), and
+\[
+  Q_{9/10}\le .768865\,E_{9/10}
+       +.68|\beta_1|^2+.20|\beta_2|^2.
+\]
+The two moments use the same balanced profile and centered label
+plane. Retaining both lowers the coefficient of the width energy
+from \(.9101\) for the corresponding rank-one point comparison.
+The sign of the angular price bound still requires a joint cover
+in the four moment coordinates.
+
+[Directed two-probe Gram](check_three_cell_high_rate_radial_transport.py)
+· [Dyadic second direction](three_cell_sharp_angular_diagonal.json)
