@@ -1541,6 +1541,12 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | The complete live stage 43 at 197/250 admits gain 59/20 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE43_DIRECTIONAL_788.md) |
 | The complete live stage 50 at 197/250 admits gain 31/10 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE50_DIRECTIONAL_788.md) |
 | The zero-reserve terminal comparison at 197/250 covers modal amplitude through 31/1000 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE58_ZERO_RESERVE_LOW.md) |
+| The joint reveal deficit excludes arbitrary near-balanced scalar exterior windows | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SCALAR_CONDITIONAL_DEFICIT.md) |
+| A stationary binary two-wall exterior chart requires a strictly positive omitted price | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BINARY_TWO_WALL_EXTERIOR_EXCLUSION.md) |
+| Reflection-odd binary three-wall charts are excluded throughout [39/50,1) | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BINARY_TWO_WALL_EXTERIOR_EXCLUSION.md) |
+| The complete live stage 58 at 197/250 admits gain 329/100 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE58_DIRECTIONAL_788.md) |
+| One angular loss can be carried through the conditional join to 197/250 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STAGE66_CARRIED_ANGULAR_TERMINAL.md) |
+| The adjusted zero-reserve terminal comparison at 197/250 covers modal amplitude through 127/2000 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE66_CARRIED_ANGULAR_TERMINAL.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

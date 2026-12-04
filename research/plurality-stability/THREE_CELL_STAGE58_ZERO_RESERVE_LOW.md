@@ -7,7 +7,7 @@ recurrence keeps reserve \(1/200000\). Its candidate bounds apply here
 by inclusion of the zero-reserve adverse cone.
 
 The terminal checker retains the ordinary balance equation and the
-modal equation during the low-amplitude minimization. Let \(d\omega=W\,d\nu\)
+modal equation during the low-amplitude minimization. Let \(d\omega=W\,dn\)
 be the modal inner product measure. Let \(\varphi\) be the unit
 balanced modal vector, \(b=1/W\) represent ordinary balance, and
 \(\langle f,\varphi\rangle=e\) for the normalized width defect

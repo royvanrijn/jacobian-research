@@ -25,8 +25,8 @@ number of walls and uses no winner equation for \(B\).
 
 ## Scalar conditional centroid polytope
 
-Let I(p)=phi(Phi^{-1}(p)). For a scalar partition with masses p and
-centroids b, its centroid vector is in the convex hull of the six
+Write \(I(p)=\phi(\Phi^{-1}(p))\). For a scalar partition with
+masses \(p\) and centroids \(b\), the centroid vector lies in the convex hull of the six
 ordered interval centroid vectors with those same masses. Indeed,
 for each linear functional lambda.b, rearrange the function taking
 the value lambda_i on label i to be nondecreasing. This preserves
@@ -34,17 +34,19 @@ its distribution and maximizes its pairing against the scalar normal
 variable. Hence the support function is attained at one of the
 six orderings. Separation gives the claim.
 
-The conditional cost in BR2 is
-
-    D(p,b)=sum_i exp(c*Phi^{-1}(p_i)^2)[I(p_i)^2-b_i^2],
-
-where c=(r-t)/(1+r-2t). At fixed p its minimum over the centroid
+The conditional cost in (BR2) is
+\[
+  D(p,b)=\sum_i e^{c\,\Phi^{-1}(p_i)^2}\big(I(p_i)^2-b_i^2\big),
+  \qquad c=\frac{r-t}{1+r-2t}.
+\] At fixed p its minimum over the centroid
 polytope is attained at an ordered interval vector, since the
 negative weighted squares are concave. The endpoint cells in an
 ordered interval partition are half-lines and have zero deficit.
 With middle quota m and endpoint quotas a,1-m-a, the deficit is
 
-    exp(c*Phi^{-1}(m)^2)[I(m)^2-(I(a+m)-I(a))^2].
+\[
+      e^{c\,\Phi^{-1}(m)^2}\big[I(m)^2-(I(a+m)-I(a))^2\big].
+\]
 
 One may take the smaller endpoint quota for a. On
 0<a<=(1-m)/2 the difference I(a+m)-I(a) is nonnegative by
@@ -57,8 +59,10 @@ endpoint quota is at most h, the smaller endpoint quota is at
 least a0. The expression in square brackets is therefore at least
 A(m)B(m), where
 
-    A(m)=I(m)+I(a0)-I(m+a0),
-    B(m)=I(m)+I(m+a0)-I(a0).
+\[
+    A(m)=I(m)+I(a_0)-I(m+a_0),\qquad
+    B(m)=I(m)+I(m+a_0)-I(a_0).
+\]
 
 On the bracket, A is nondecreasing and B is concave. Both factors
 are nonnegative on the admissible middle quotas. Thus the product
@@ -80,14 +84,18 @@ where z is standard normal. For 0<t<1 define L_m(t,z) as the least
 mass of such a window over sets having standard Gaussian mass m.
 For t>0 and z>=0 set d=z/sqrt(t), and choose R by
 
-    Phi(d-R)+Phi(-d-R)=m.
+\[
+     \Phi(d-R)+\Phi(-d-R)=m .
+\]
 
 The density ratio of N(sqrt(t)z,1-t) to N(0,1) decreases
 strictly with the distance to d. Therefore the minimum is
 attained by the two tails outside [d-R,d+R] and is
 
-    L_m(t,z) = Phi((d-R-sqrt(t)z)/sqrt(1-t))
-             + Phi((sqrt(t)z-d-R)/sqrt(1-t)).
+\[
+    L_m(t,z)=\Phi\!\left(\frac{d-R-\sqrt t z}{\sqrt{1-t}}\right)
+             +\Phi\!\left(\frac{\sqrt t z-d-R}{\sqrt{1-t}}\right).
+\]
 
 A fractional assignment cannot improve this extremum, by the
 same density-ratio comparison. The function L_m is nonincreasing
@@ -102,7 +110,10 @@ b=d+R. The boundary-motion terms cancel because these endpoints
 have equal likelihood ratio and the total reference mass is
 fixed. The remaining derivative is
 
-    [phi((b-mu)/sqrt(1-t))-phi((a-mu)/sqrt(1-t))]/sqrt(1-t)<=0,
+\[
+  \frac{\phi((b-\mu)/\sqrt{1-t})-\phi((a-\mu)/\sqrt{1-t})}
+       {\sqrt{1-t}}\le0,
+\]
 
 since d=mu/t>=mu. The case z<0 follows by reflection.
 
@@ -131,7 +142,9 @@ terms gives S_r(B), by taking two independent increments after
 the common reveal W_r. Its integrated lower deficit is obtained
 by multiplying the expected D above by
 
-    K(r,t)=sqrt(1-r)/[(1-t)*sqrt(1+r-2t)]
+\[
+        K(r,t)=\frac{\sqrt{1-r}}{(1-t)\sqrt{1+r-2t}}
+\]
 
 and integrating in t from 0 to r. This factor is decreasing in r
 and increasing in t. The weight exponent c=(r-t)/(1+r-2t)
@@ -160,8 +173,10 @@ is at most 2(1-3c0) max(0,-min_i beta_i). Bound the latter
 price using PE2 and S_r(A)>=S_r(T). Thus the amount which our
 integrated lower deficit needs to exceed is
 
-    3 J_r(1/3,1/3)-S_r(T) + 3(1/3-c0)^2
-    + 2(1-3c0) max(0, 1-acos(r)/pi-S_r(T)-(1-r)/6).
+\[
+  3J_r(1/3,1/3)-S_r(T)+3(1/3-c_0)^2
+    +2(1-3c_0)\bigl(1-\arccos(r)/\pi-S_r(T)-(1-r)/6\bigr)_+.
+\]
 
 Take an upper enclosure on each small correlation subinterval.
 The J term is upper bounded by a right-endpoint rule in

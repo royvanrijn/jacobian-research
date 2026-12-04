@@ -230,3 +230,10 @@ The endpoint comparison remains open.
 [Reflected curvature and Hermite estimates (SC1–SC5)](THREE_CELL_SHARP_REFLECTED_CURVATURE.md)
 
 [Directed signed chord checker](check_three_cell_reflected_chord_to_788.py)
+
+
+A second endpoint criterion compares \(X_r(p)-D(p)\) with one
+fixed angular loss \(D(p)\) valid throughout the chord. The
+curvature constant stays the same. The stage-66 comparison
+uses this criterion on the stated small-amplitude branch.
+[Band-wide angular deficit](THREE_CELL_STAGE66_CARRIED_ANGULAR_TERMINAL.md)

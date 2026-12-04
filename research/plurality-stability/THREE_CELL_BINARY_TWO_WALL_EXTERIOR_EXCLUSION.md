@@ -137,9 +137,8 @@ correlation band, a sufficiently wide centered binary
 guard with a nonpositive omitted price violates the
 escaping energy floor. Other intervals or a third label
 may occur beyond the guard. Centering here refers to
-the stationary chart's center. An arbitrary translate
-need not retain the same winner equation, so this claim
-does not apply just by centering any remote interval.
+the stationary chart's center. The original stationary winner equation is used at the
+centered guard.
 
 A positive omitted price must exceed the explicit gap in (BWX1).
 The proof uses the stationary ties and exterior energy floor.
@@ -156,7 +155,7 @@ relabelling its plus label is on \((-a,0)\cup(a,\infty)\),
 its minus label elsewhere, and the third label is omitted.
 This rules out the explicit stationary fixture of (IE)
 as an exterior chart with the actual energy floor.
-It makes no assertion about asymmetric three-wall charts.
+General asymmetric three-wall charts remain open.
 [Odd three-wall stationary fixture](THREE_CELL_ISOLATED_END_RIGIDITY.md#a-binary-stationary-strip-with-three-walls)
 
 For such a chart the tie at zero, together with the
@@ -201,7 +200,7 @@ The pure-label quota estimate (VV8), together with
 The remaining strict gap can be checked on fixed
 profiles. Put \(\theta=\arccos r\) and
 \(N_O(\theta)=1-S_{\cos\theta}(O_*)\).
-Price differentiation at the three walls gives
+Differentiating in correlation at the three walls gives
 \[
  N'_O(\theta)=\frac1\pi\left[
   1+2e^{-a_*^2/(1+r)}+2e^{-a_*^2/(1-r)}
@@ -218,8 +217,7 @@ The relevant margin is
  G(r)= S_r(T)-S_r(O_*)-B(r)
     =N_O(\theta)-\frac32 N_T(\theta)+(1-r)/3 .
 \]
-On \([.78,.93]\), the directed checker
-\(research/plurality-stability/check_three_cell_odd_binary_three_wall_exterior.py\)
+On \([.78,.93]\), the [directed checker](check_three_cell_odd_binary_three_wall_exterior.py)
 encloses the fixed-profile integral with 512 panels
 and verifies \(G(r)>1/1000\) on 512 correlation slabs.
 Here the upper endpoint of a slab is used for
