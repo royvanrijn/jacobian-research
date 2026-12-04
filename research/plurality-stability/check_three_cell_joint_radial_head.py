@@ -149,7 +149,15 @@ def simplex_value(r):
     return arb(1) / 3 + 3 * ((-r).acos()**2 - (r / 2).acos()**2) / (4 * arb.pi()**2)
 
 
-def compare(rate_lower, rate_upper, mixing):
+def angular_operator_upper(rate):
+    """Semicircle covariance operator bound with a geometric tail."""
+    tail_start = 83
+    head = sum(rate**m / m**2 for m in range(1, tail_start, 2))
+    tail = rate**tail_start / (tail_start**2 * (1 - rate**2))
+    return (8 * (head + tail) / arb.pi()**2).upper()
+
+
+def compare(rate_lower, rate_upper, mixing, *, angular=False):
     # Decreasing positive weights on the two radial head energies.
     l = enclosed(rate_lower)
     assert l**4 > arb(1) / 3 and l**2 > arb(2) / 3
@@ -162,7 +170,12 @@ def compare(rate_lower, rate_upper, mixing):
     r = enclosed(rate_upper)
     c = 8 / arb.pi()**2
     assert 0 < c < 1 and 0 <= M <= arb(2) / 3
-    upper = arb(1) / 3 + enclosed(HEAD) + (arb(2) / 3 - M) * r**6 + M*(c*r+(1-c)*r**2)
+    if angular:
+        assert enclosed(HI)**5 < c
+        nonradial = angular_operator_upper(r)
+    else:
+        nonradial = c*r+(1-c)*r**2
+    upper = arb(1) / 3 + enclosed(HEAD) + (arb(2) / 3 - M) * r**6 + M*nonradial
     lower = simplex_value(rate_lower)
     assert lower > upper,(rate_lower, rate_upper, upper, lower)
     return (lower - upper).lower()
@@ -187,6 +200,12 @@ def main():
     print("Full width-band strict stability margin at M<=2/25:", slack)
     centered = Q(9, 10)
     print("Single rate M<=9/100 margin:", compare(centered, centered, Q(9, 100)))
+    slack = min(compare(LO+j*(HI-LO)/intervals, LO+(j+1)*(HI-LO)/intervals,
+                        Q(12, 125), angular=True)
+                for j in range(intervals))
+    print("Semicircle covariance full-band margin at M<=12/125:", slack)
+    print("Semicircle covariance r=.90 margin at M<=107/1000:",
+          compare(centered, centered, Q(107, 1000), angular=True))
 
 
 PRICE_DENOM = 2**27

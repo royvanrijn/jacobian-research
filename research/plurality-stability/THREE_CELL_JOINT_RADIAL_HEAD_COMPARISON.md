@@ -5,13 +5,14 @@ with circular masses \(p_i(t)\) and mixing statistic
 \[
            M=1-\int\sum_i p_i(t)^2\,d\nu(t)\le 2/25
 \]
-has strictly smaller stability than the simplex. Here \(t=|x|^2/2\)
-and \(d\nu=e^{-t}dt\). At \(r=9/10\), the improved cutoff is
-\(M\le9/100\). These comparisons also bound the independently
-aligned arc envelope at the same profile. A sufficient condition
-on the entire band is \(\int(1-\max_i p_i)\,d\nu\le1/25\).
-The comparison excludes nearly radial competitors. The profiles
-with larger mixing require other bounds.
+has strictly smaller stability than the simplex. The angular
+covariance bound below raises this cutoff to \(M\le12/125\) on
+the full band and to \(M\le107/1000\) at \(r=9/10\). Here
+\(t=|x|^2/2\) and \(d\nu=e^{-t}dt\). These comparisons also
+bound the independently aligned arc envelope at the same
+profile. A sufficient condition on the entire band is
+\(\int(1-\max_i p_i)\,d\nu\le49/1000\). The profiles with
+larger mixing require other bounds.
 
 ## Joint support of the radial head
 
@@ -130,6 +131,90 @@ Consequently \(M\le 2\int q-(3/2)(\int q)^2\), giving the
 stated impurity condition.
 
     .venv/bin/python -B research/plurality-stability/check_three_cell_joint_radial_head.py
+
+## Semicircle covariance bounds the angular energy
+
+For two fixed radii, let \(k_\kappa=e^{\kappa\cos\theta}/I_0(\kappa)\)
+be their conditional angular kernel with respect to circular
+probability measure. Define \(G_\kappa(p)\) as the centered
+self-pairing of an arc of mass \(p\). If \(D\in[0,1/2]\) is
+the geodesic distance of the angular displacement divided by
+\(2\pi\), its density is decreasing and
+\[
+ G_\kappa(p)=p(1-p)-\mathbb E\min(\min(p,1-p),D).
+\]
+Indeed the overlap of a shorter arc with its translate is
+\(p-\min(p,D)\) for \(p\le1/2\). Complementing the indicator
+gives the centered variance for \(p>1/2\). Set
+\(a_\kappa=G_\kappa(1/2)=1/4-\mathbb ED\).
+
+For \(0\le p\le1/2\), the function \(\min(p,D)/D\) is
+nonincreasing. Relative to the law with density \(8D\) on
+\([0,1/2]\), the size-weighted law of \(D\), with density
+proportional to \(Dk_\kappa(2\pi D)\), has a nonincreasing
+density ratio. Two nonincreasing functions have nonnegative
+covariance under any probability law, by integrating their
+product of pairwise differences. Therefore
+\[
+ \mathbb E\min(p,D)\ge 4p(1-p)\mathbb ED,\qquad
+ G_\kappa(p)\le4a_\kappa p(1-p).                              \tag{JRH4}
+\]
+The ratio at \(D=0\) is immaterial. The factor \(4p(1-p)\)
+is the exact size-weighted expectation of the ratio under the
+uniform displacement law. The conclusion for \(p>1/2\) follows
+from the complement identity.
+
+At two radii with a label's widths \(p,q\), take the centered
+label indicators. The angular pairing is bounded above by
+the geometric mean of their two centered self-pairings, by
+positivity of the angular Fourier eigenvalues \(I_m/I_0\).
+Circular rearrangement bounds each self-pairing by that of
+an arc of the same width, before subtracting the constant
+mean term. Thus the pairing is at most
+\[
+         4a_\kappa\sqrt{p(1-p)}\sqrt{q(1-q)}.                \tag{JRH5}
+\]
+This holds for the actual angular sets of a partition and
+for the arc envelope. [Baernstein's circle rearrangement theorem](https://doi.org/10.1080/17476938908814351)
+
+The Fourier coefficients of a semicircle have squared
+modulus \(1/(\pi^2m^2)\) for odd \(m\), and zero for even
+\(m\ne0\). Hence if \(W_r\) denotes the joint radial density
+relative to two independent radii, then
+\[
+ 4 W_r a_\kappa=\frac8{\pi^2}
+             \sum_{\substack{m\ge1\\m\ {\rm odd}}}
+          \frac{W_r I_m(\kappa)}{m^2 I_0(\kappa)}
+\]
+as nonnegative kernels. The radial operator of
+\(W_r I_m/I_0\) is the planar OU operator on
+angular frequency \(m\), after removing the unit phase
+\(e^{im\theta}\). Its operator norm is \(r^m\) because
+the first Hermite level of that frequency is \(m\).
+The integrated angular part in (JRH5), for all labels
+together, is consequently at most
+\[
+ \Lambda(r) M,\qquad
+ \Lambda(r)=\frac8{\pi^2}\sum_{\substack{m\ge1\\m\ {\rm odd}}}
+                                \frac{r^m}{m^2}.              \tag{JRH6}
+\]
+Here the sum of the squared radial norms of the functions
+\(\sqrt{p_i(1-p_i)}\) is exactly \(M\).
+Keeping the same radial head as in (JRH3) gives
+\[
+ S_r(A)\le\tfrac13+\tfrac23 r^6+\tfrac{71}{1000}
+                                  +(\Lambda(r)-r^6)M.        \tag{JRH7}
+\]
+Only the stated band is used in (JRH7), since the assigned
+head weights bound the radial coefficients there. The
+angular bound (JRH6) holds on all \(0<r<1\). The replay
+compares 43 closed slabs using the lower endpoint simplex
+value and the upper endpoint of the positive expression
+\((2/3-M)r^6+\Lambda(r)M\) at the declared mixing cutoff.
+On the band, \(\Lambda(r)>r^6\). The odd tail starting at
+\(m_0\) is at most \(r^{m_0}/[m_0^2(1-r^2)]\), before
+multiplication by \(8/\pi^2\). This gives directed upper
+bounds with no additional angular quadrature.
 
 ## Score-winner stationarity alone allows fully radial partitions
 
