@@ -50,10 +50,34 @@ def certify_core_transfer_budget():
     print("B7 score-loss lower bound", loss,
           "relative Hermite tail after degree 160", 14650 * (arb(91) / 100)**161)
 
+    minimum_mismatch = arb(1) / 20000
+    core_mismatch = minimum_mismatch - (-arb(49) / 2).exp()
+    assert 0 < core_mismatch < capacity * threshold
+    loss = depth_factor * core_mismatch**2 / (2 * capacity)
+    assert loss > arb("8.54e-10")
+    assert arb("1.9988") * loss > arb("1.70e-9")
+    assert 2 * minimum_mismatch / loss < 117100
+    high_tail = 117100 * (arb(19) / 20)**341
+    assert high_tail < arb(4) / 1000
+    print("High-band B7 score-loss lower bound", loss,
+          "relative Hermite tail after degree 340", high_tail)
+
+
+def certify_affine_panel_error():
+    b = arb(91) / 100
+    lam = ((1 - b*b) / b).sqrt()
+    scale = 10 * (-arb(57)/50).exp()
+    convolution = 24 * (arb(1)/25).exp() / (arb.pi().sqrt()*lam) + 10
+    coefficient = 2*scale*convolution/(1 - b*b)
+    assert coefficient < arb("1578.66")
+    assert coefficient * (arb(3)/2000)**2 < arb(36)/10000
+    print("Relative affine interaction error factor", coefficient)
+
 
 if __name__=="__main__":
     ctx.prec=128
     certify_core_transfer_budget()
+    certify_affine_panel_error()
     a = arb(9)/10
     height = arb(2)/5
     score_at_height = (arb(2).sqrt()*a*height/(1-a*a).sqrt()).erf()/4

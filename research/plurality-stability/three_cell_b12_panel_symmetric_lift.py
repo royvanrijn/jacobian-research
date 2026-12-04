@@ -185,7 +185,7 @@ def d3_blocks(data, affine, price_basis):
     return [[plus],[minus],[first,second]]
 
 def solve(data,gauge,winner,conditional,mismatch,seconds,solver='CLARABEL',use_psd=True,
-          competitor='none',witness=None,d3=False):
+          competitor='none',witness=None,d3=False,continuous_bank=None):
     p=len(data.mass)
     size=3*p
     refmat=np.eye(3)[data.reference]
@@ -271,6 +271,17 @@ def solve(data,gauge,winner,conditional,mismatch,seconds,solver='CLARABEL',use_p
                     w=np.tile(np.eye(3)[i],p)*flag*np.repeat(data.mass,3)
                     a=w@g[0][0]; b=w@g[1][1]; c=w@g[0][1]
                     add(cp.SOC(a+b,cp.hstack([a-b,2*c])),"aggregated conditional gauge")
+
+    if continuous_bank is not None:
+        if ((continuous_bank["panels"],continuous_bank["sectors"],continuous_bank["annuli"])
+            !=(p,data.sectors,data.rings)):
+            raise ValueError("The transported gauge bank has a different panel grid")
+        denom=continuous_bank["denominator"]
+        for row in continuous_bank["rows"]:
+            k=row["target_index"]
+            coefficients=np.array(row["coefficients"],dtype=float)/denom
+            add(coefficients[0]*q[k]+coefficients[1:]@U[k,:]>=0,
+                "transported continuous gauge")
     for i,j in [(0,1),(0,2),(1,2)]:
         d=price[i]-price[j]
         add([d@pressure_var@d<=1,YB@d<=q,-YB@d<=q],"price box")
@@ -385,8 +396,11 @@ def main():
     parser.add_argument("--no-psd",action="store_true")
     parser.add_argument("--competitor",choices=['none','swaps','ring','all'],default='none')
     parser.add_argument("--witness")
+    parser.add_argument("--continuous-bank",type=Path)
     parser.add_argument("--d3",action="store_true")
     args=parser.parse_args()
+    bank=(json.loads(args.continuous_bank.read_text())
+          if args.continuous_bank is not None else None)
     data=build_data(args.rate,args.rings,args.sectors,args.degree)
     print("kernel panel mass max residual",np.max(np.abs(data.kernel.sum(axis=1)-data.mass)),
           "probe sum max residual",np.max(np.abs(data.probe_kernel.sum(axis=1)-1)),flush=True)
@@ -399,7 +413,7 @@ def main():
         g,w,c=mode.split(":")
         name=None if args.witness is None else args.witness+'-'+mode.replace(':','-')+'.npz'
         output.append(solve(data,int(g),w,int(c),mismatch,args.seconds,
-                            use_psd=not args.no_psd,competitor=args.competitor,witness=name,d3=args.d3))
+                            use_psd=not args.no_psd,competitor=args.competitor,witness=name,d3=args.d3,continuous_bank=bank))
         if args.output is not None:
             args.output.write_text(json.dumps(output, indent=2))
 

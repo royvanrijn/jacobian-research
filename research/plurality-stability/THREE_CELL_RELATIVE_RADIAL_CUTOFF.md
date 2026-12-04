@@ -244,6 +244,33 @@ must rule out their intersection, including every moment box beyond
 the local radius. This reduction leaves no exterior-only branch.
 
 
+
+## A finite core obstruction through .95
+
+The [composed winner basin](THREE_CELL_NESTED_CONE_GEOMETRY.md)
+on \([.91,.95]\) requires \(D>1/20000\) for any remaining
+nonsimplex maximizer. In (IC4) use the \(B_{16}\) core.
+Its mismatch exceeds \(1/20000-e^{-128}\), and its three mass
+deficits sum to \(e^{-128}\). In the winner restriction use
+\(\pi_r(x)=T_r1_{B_{16}^c}(x)\) with the same core assignments
+and common prices.
+
+Since \(\chi=1\) on \(B_7\) and this disk is inside the inner
+regret range of (IC4), the same \(F(D)\) in (IC5) applies.
+The directed bounds at \(D_*=1/20000\) give
+\[
+  F(D_*)>8.54\cdot10^{-10},\qquad 2D_*/F(D_*)<117100 .
+\]
+A candidate at least as stable as the simplex has
+\(Q_r(\chi f)\ge1.9988 L_7>1.70\cdot10^{-9}\).
+Parseval bounds the tail after degree 340 by
+\(117100(.95)^{341} L_7<.004L_7\) throughout
+\([.91,.95]\). Thus the remaining high-band comparison
+uses one compact assignment with its exact score, retained
+degree-zero and higher moments, imbalance tolerances, and
+relative exterior residual. Its strict sign remains open.
+
+
 ## A centroid alignment obstruction for pair-moment relaxations
 
 A relaxation that imposes centroid alignment only on averaged moments
@@ -343,3 +370,116 @@ require a complete cover.
 ~~~sh
 .venv/bin/python -B research/plurality-stability/check_three_cell_relative_radial_cutoff.py
 ~~~
+
+## Continuous weighted panel moments for the compact interaction
+
+For the three-sector reference \(T\), let \(f=1_A-1_T\) as a label vector. Let
+\(L[\omega]\) denote simplex score regret weighted by \(\omega\). A balanced
+partition is needed only when applying (IC4). Everything below about
+approximating the interaction holds for all simplex-valued assignments.
+The Gaussian core cutoff is \(\chi\) from IC4, with \(\chi^2+\eta^2=1\).
+Use (IC1)–(IC4). For \(a=9/10\le r\le b=91/100\), set \(d=1-r^2\),
+\(\lambda^2=d/r\), and \(\lambda_{\min}^2=(1-b^2)/b\). The planar Gaussian
+density with covariance \(\lambda^2 I\) is \(K_\lambda\).
+
+Use Lebesgue measure and define
+\[
+ b_r(x)=(2\pi)^{-1/2}\exp(-|x|^2/[2(1+r)]),
+ \qquad g(x)=\chi(x)b_r(x)f(x).
+\]
+The conjugated Mehler kernel in ECP3 gives the exact identity
+\[
+ Q_r(\chi f)=r^{-1}\iint K_\lambda(x-y)g(x)\cdot g(y)\,dx\,dy.
+\]
+Partition the compact core into finitely many measurable panels \(C\)
+with chosen centers \(c_C\) and \(|x-c_C|\le h_C\) on the panel. Keep
+the common label-vector features, for \(j=1,2\),
+\[
+ m_C=\int_C g(x)\,dx,\qquad
+ v_{Cj}=\int_C(x_j-c_{Cj})g(x)\,dx.
+\]
+They are linear in the actual assignment. Put
+\[
+ {\cal Q}_{\rm lin}=
+ r^{-1}\sum_{C,D}\left[
+ K_\lambda(c_C-c_D)m_C\cdot m_D+
+ \sum_{j=1}^2\partial_j K_\lambda(c_C-c_D)
+       (v_{Cj}\cdot m_D-m_C\cdot v_{Dj})
+ \right].
+\]
+The sums use both orders including the diagonal. The same formula applies to arbitrary intra-panel assignments.
+
+### Uniform relative error
+
+Suppose \(h=\max_C h_C\le\lambda_{\min}/10\). For any pair
+\(x\in C,y\in D\), let \(z'\) run along the segment from \(c_C-c_D\)
+to \(x-y\). Put \(u=|z'|/\lambda\) and \(v=|x-y|/\lambda\), so
+\(v\le u+1/5\). The two eigenvalues of \(D^2 K_\lambda(z')\)
+in radial and orthogonal directions have absolute values at most
+\(\lambda^{-2} K_\lambda(z')\max(1,|u^2-1|)\).
+Since
+\[
+ -u^2/2+v^2/4\le -u^2/5+3/50,\qquad
+ \max_{u\ge0}\max(1,|u^2-1|)e^{-u^2/5}=5e^{-6/5},
+\]
+division by \(K_{\sqrt2\lambda}(x-y)\) bounds the Hessian by
+\[
+ \|D^2K_\lambda(z')\|
+ \le \frac{10e^{-57/50}}{\lambda^2}K_{\sqrt2\lambda}(x-y).
+\]
+Taylor's theorem, with the factor \(1/2\) in its remainder and
+\(|(x-c_C)-(y-c_D)|\le 2h\), gives
+\[
+ |Q_r(\chi f)-{\cal Q}_{\rm lin}|
+ \le \frac{20e^{-57/50}h^2}{1-b^2}
+       \langle |g|,K_{\sqrt2\lambda}*|g|\rangle
+ \le 1600 h^2 L[1].
+\]
+For the last inequality, \(|g|\le\sqrt{\phi_2}|f|\), so by positivity
+and IC3 the convolution is at most
+\(C(1/2,1/5)L[1]\). The scalar check is included below.
+A mesh radius \(h=3/2000\) charges less than \(.0036 L[1]\).
+Since \(L[1]=L[\chi^2]+L[\eta^2]\), subtract this coefficient from
+both IC4 regret channels using the same assignment. No cutoff derivatives
+enter the interaction approximation. Main limitations are the large
+uniform mesh count and the indefinite finite quadratic dependence on
+the centered moments, which require a separate global optimization.
+
+### Local error aggregation for adaptive panels
+
+The sharper valid remainder uses one fixed majorant \(H_{CD}\) on
+\(\|D^2K_\lambda(z')\|\) over all segments above. Define the linear
+absolute transfer features
+\[
+ D_C=\int_C \chi(x)b_r(x)
+         \sum_{j\ne T(x)}1_{A_j}(x)\,dx .
+\]
+For fractional assignments, replace the label indicators inside that
+sum by their probabilities. At each point, \(|f|\) is at most
+\(\sqrt2\) times the outgoing transfer probability. Thus
+\(\int_C|g|\le\sqrt2 D_C\). Taylor's theorem gives the alternative
+\[
+ |Q_r(\chi f)-{\cal Q}_{\rm lin}|
+  \le \frac1r\sum_{C,D} (h_C+h_D)^2 H_{CD} D_C D_D .
+\]
+For an explicit distance-decaying choice let
+\(s_{CD}=(|c_C-c_D|-h_C-h_D)_+\) and \(u_0=s_{CD}/\lambda\).
+The above derivative formula gives
+\[
+ H_{CD}\le \frac1{2\pi\lambda^4}
+ \max\left(e^{-u_0^2/2}, (w^2-1)e^{-w^2/2}\right),
+ \qquad w=\max(u_0,\sqrt3).
+\]
+Indeed \(e^{-u^2/2}\) decreases on the positive half-line and
+\((u^2-1)e^{-u^2/2}\) increases to \(\sqrt3\) and then decreases.
+This retains weighted joint transfer products, so a pure panel costs
+zero and separated coarse panels interact with an explicit Gaussian
+factor. Use this estimate alone or take its minimum with the previous
+relative bound. Boxes for the candidate moment vector and the rate can
+enclose the right side directly. Panel moments, winner rows and prices
+must continue to describe one assignment. This is a relative enclosure
+for the interaction, with no numerical exclusion of the complete B12
+candidate body yet.
+
+The [directed scalar replay](check_three_cell_relative_radial_cutoff.py)
+encloses the coefficient of \(h^2 L[1]\) by \(1578.66\).

@@ -1390,7 +1390,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Spectator halfspaces and a unique triple for nearby balanced score winners | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SPECTATOR_HALFSPACE.md) |
 | Nearby global Gaussian maximizers have connected cells and one polar tripod | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_POLAR_CHART.md) |
 | Balanced stationary binary exteriors can lack a limiting direction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BINARY_TAIL_DIRECTION_OBSTRUCTION.md) |
-| Five complete late sine gain covers at 0.7805 and 0.784 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LATE_SIGNED_SINE_GAINS.md) |
+| Six complete late sine gain covers at 0.7805 and 0.784 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LATE_SIGNED_SINE_GAINS.md) |
 | Directed polar interface comparison excludes every nearby nonsimplex maximizer | Internal result | proved | [Source](../plurality-stability/THREE_CELL_POLAR_INTERFACE_COMPARISON.md) |
 | Translation pressure and a shorter binary seed widen unrestricted near-one optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_TRANSLATED_PRESSURE.md) |
 | A radial partition of unity localizes the exact transfer comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RELATIVE_RADIAL_CUTOFF.md) |
@@ -1414,6 +1414,14 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Stationarity and local moments control replacement loss while panel averaging can inflate regret | Internal result | proved | [Source](../plurality-stability/THREE_CELL_B12_PANEL_LIFT_EXPERIMENT.md) |
 | The live radial replay proves the 781/1000 singleton with a relative reserve | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_REFLECTED_JOIN_781.md) |
 | An unequal-reserve reflected chord extends three-cell simplex optimality through 781/1000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_REFLECTED_JOIN_781.md) |
+| An exact polar interface comparison holds through correlation 19/20 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGH_POLAR_COMPARISON.md) |
+| Nested pure cones give the global polar winner chart through 19/20 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NESTED_CONE_GEOMETRY.md) |
+| A complete local winner basin extends across the band from 0.90 to 0.95 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NESTED_CONE_GEOMETRY.md) |
+| Conditional centroid support excludes a continuous core moment neighborhood | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONTINUOUS_CONDITIONAL_GAUGE.md) |
+| The exact polar Hessian controls annular oscillation without a slope condition | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGH_POLAR_COMPARISON.md) |
+| Sharp independent core envelopes fail on one exact aligned mass table | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONTINUOUS_CONDITIONAL_GAUGE.md) |
+| Compact score fields and prices suffice for polar winner rigidity | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NESTED_CONE_GEOMETRY.md) |
+| Weighted panel first moments enclose the compact transfer interaction with relative error | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RELATIVE_RADIAL_CUTOFF.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 
