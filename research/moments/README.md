@@ -1575,6 +1575,9 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Polynomial angular rigidity from the von Mises self deficit | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NOISE_SCALE_ANGULAR_COHERENCE.md) |
 | Near-optimal partitions synchronize full angular labels at the noise length | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NOISE_SCALE_ANGULAR_COHERENCE.md) |
 | Balanced finite simplex transplants can reverse at any two positive rates | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FINITE_TRANSPLANT_RATE_REVERSAL.md) |
+| Exact polar diagonal and weighted radial variance bound the aligned-arc gain | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXACT_DIAGONAL_VARIANCE.md) |
+| Finite directional calibration bounds full radial mismatch quantitatively | Internal result | proved | [Source](../plurality-stability/THREE_CELL_QUANTITATIVE_RADIAL_COHERENCE.md) |
+| Integrated coherence gives exact stationary collars and a common macroscopic gauge | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_COLLAR_PROPAGATION.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
