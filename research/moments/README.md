@@ -1382,6 +1382,9 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | A narrower annular chart and quadratic tangential weights widen unrestricted near-one optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_NARROW_ANNULUS.md) |
 | Cyclic winner tests rule out forward-corridor sources | Internal result | open | [Source](../plurality-stability/THREE_CELL_CYCLIC_SOURCE_RIGIDITY.md) |
 | A tripod through the actual shell crossings and earlier exterior cutoff widen near-one optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_THROUGH_CROSSINGS.md) |
+| A disk cut comparison strengthens winner density and weighted localization | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_DENSITY_PACKING.md) |
+| An affine seed inside a rough collar reduces the near-one launch radius | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_AFFINE_SEED_LAUNCH.md) |
+| Stronger phase density and price bounds widen the unrestricted near-one interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_DENSITY_CUTOFF.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 

@@ -150,6 +150,68 @@ def verify_pressure_normalized_row(b, s, pressure, junction_depth, low_depth, co
               "centroid contradiction gap over D",gap.str(12,radius=False))
 
 
+def verify_unbounded_reverse_depth():
+    b = arb(19)/20
+    db = 1-b*b
+    sb = db.sqrt()
+    s = arb(5)
+    core_tangent = arb(3)
+    cross_cut = arb(57)/20
+    pressure = arb(26)
+    h = arb(1)/200
+    phi_zero = phi(arb(0))
+
+    # First shrink the own depth at any source with tangent at most one.
+    def upper_gap(radius_squared):
+        return (pressure+(radius_squared/2).exp()/db)*D
+
+    def depth_gap(depth):
+        return (Phi(2*a*depth/sa)-arb(1)/2)/2
+
+    assert upper_gap(4*cross_cut**2/3) < depth_gap(arb(1)/10)
+    assert upper_gap(arb(1)/75) < depth_gap(h)
+    assert upper_gap(1+(1+2*cross_cut)**2/3) < Phi(a/sa)-arb(1)/2
+    assert upper_gap(arb(2)) < depth_gap(h)
+    junction_depth, low_depth = arb(45), arb(53)
+    gap_ratio = depth_gap(h)/h
+    assert pressure+(2*h*h/3).exp()/db < junction_depth*gap_ratio
+    assert pressure+((1+h*h)/2).exp()/db < low_depth*gap_ratio
+
+    k = Phi(a*s/sa)*(2*Phi(a*H/sa)-1)/H
+    coercive = k/phi_zero*(1-arb(930)/1000)
+    direct = 2*(H*H/2).exp()/sb
+    assert a*a*s>b*cross_cut and a*a*s>b*core_tangent
+    cross = 2/(3*db)*((s*s+H*H)/2-(s-b*cross_cut)**2/(2*da)).exp()
+    pointwise = (s*s/2-(s-b*core_tangent)**2/(2*da)).exp()/sb
+    mixed = ((core_tangent**2*b*b/(1+b*b)).exp()/(1-b**4).sqrt()
+             *tail((s-2*b*core_tangent/(1+b*b))/(da/(1+a*a)).sqrt())).sqrt()
+    tail_mass = tail(s)
+    tail_m2 = s*phi(s)+tail_mass
+    common_charge = pressure+3*cross
+    absolute_core = arb(1)/160
+    absolute_energy = (common_charge+direct*pointwise*absolute_core)/coercive
+    relative_cap = arb(150)
+    net = coercive-direct*mixed*relative_cap*tail_mass.sqrt()
+    assert net>0
+    relative_energy = common_charge/net
+    relative_core = relative_cap*tail_mass*relative_energy
+    negative_mass = 3*junction_depth**2*D/(4*pi*arb(3).sqrt())
+    negative_moment = 3*junction_depth**3*D*D/(36*pi)
+    cap = 3*low_depth/(2*pi)
+    assert cap>1
+
+    for source,energy,core,margin in (
+        ("absolute",absolute_energy,absolute_core,arb(4)/10000),
+        ("relative",relative_energy,relative_core,arb(3)/1000),
+    ):
+        positive_mass = 1-core-tail_mass*energy-negative_mass
+        assert positive_mass>0
+        forward_moment = core_tangent*core+(tail_m2*tail_mass).sqrt()*energy
+        gap = positive_mass**2/(2*cap)-forward_moment-negative_moment
+        assert gap>margin
+        print("Unbounded reverse",source,"centroid moment gap over D",gap.str(12, radius=False))
+
+
 def main():
     verify_row(arb(91)/100,arb(3),arb(1)/200,16,27,32,
                arb(951)/1000,arb(1)/100,arb(18)/1000,
@@ -163,6 +225,7 @@ def main():
     verify_pressure_normalized_row(arb(19)/20,arb(5),26,45,53,
                arb(930)/1000,arb(1)/125,arb(26)/100,
                {"relative":arb(19)/1000,"absolute":arb(3)/1000})
+    verify_unbounded_reverse_depth()
 
 
 if __name__ == "__main__":

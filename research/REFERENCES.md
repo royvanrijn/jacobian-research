@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2090 cited resources; 627 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2091 cited resources; 627 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-253 scoped comparisons name 604 DAG nodes, including 187 of 5577 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+253 scoped comparisons name 604 DAG nodes, including 187 of 5580 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -318,6 +318,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [A Finitary Version of Gromov’s Polynomial Growth Theorem](https://doi.org/10.1007/s00039-010-0096-1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; MRC-ORBI-TRIPLE-AUTOMATIC-FINITE-NILPOTENT-LIFTS, MRC-T4522-PROPER-PAIR-NILPOTENT-DENSE-FIBRE |
 | [A function related to the Mordell–Weil rank of elliptic curves](https://www.imsc.res.in/~anupdixit/rankproblem.pdf) | paper | source_read | [arithmetic/sources/dixit-murty-pathak-mordell-weil-rank.pdf](arithmetic/sources/dixit-murty-pathak-mordell-weil-rank.pdf) :: Section 2, Tate isogeny rank formula and quartic (1) | 3 uses; ARITH-ABC-CUBIC-TANGENT-FIELD-MULTIPLICITY-VIA-HEIGHT, ARITH-ABC-CUBIC-TANGENT-FIXED-ELLIPTIC-TRACE-COSET, ARITH-ABC-WEIGHTED-TANGENT-RANK-ONE-FULL-CYCLOTOMIC-COSET-COUNT, ARITH-QUARTIC-PELL-REFLECTED-PENCIL-OCTIC-IRREDUCIBILITY, EXT-ARITH-TATE-TWO-ISOGENY-RANK-FORMULA |
 | [A further improvement of the Quantitative Subspace Theorem](https://annals.math.princeton.edu/wp-content/uploads/annals-v177-n2-p04-p.pdf#page=11) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-ABC-BALANCED-ADAPTIVE-COMMON-POWER-THIRD-LETTER-LOCK-SAVING, ARITH-ABC-WEIGHTED-COMMON-POWER-LOCAL-PRIME-POOL-SUBSPACE-BOUND, ARITH-ABC-WEIGHTED-COMMON-POWER-MOVING-FULL-DIVISOR-PRICE, EXT-ABC-EVERTSE-FERRETTI-BOUNDED-ALGEBRAIC-FORMS-THRESHOLD |
+| [A General Rearrangement Inequality for Multiple Integrals](https://doi.org/10.1016/0022-1236(74)90013-5) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; PIS-THREE-CELL-NEAR-ONE-DISK-DENSITY-AND-PACKING |
 | [A generalised Skolem-Mahler-Lech theorem for affine varieties](https://doi.org/10.1112/S002461070602268X) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACT-PHYSICAL-PRIME-ANALYTIC-INTERPOLATION-COR-FULL-RESIDUE, FACT-PHYSICAL-PRIME-ANALYTIC-INTERPOLATION-THM-LOCAL-SET |
 | [A generalization of a third irreducibility theorem of I. Schur](https://www.impan.pl/shop/publication/transaction/download/product/83056) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; EXT-ALLEN-FILASETA-EVEN-HERMITE-IRREDUCIBILITY, FACTORIAL-MULTIVARIATE-FIXED-TERMINAL-HERMITE-SEPARATION, FACTORIAL-MULTIVARIATE-FIXED-TERMINAL-SMALL-CURVATURE |
 | [A generalization of an irreducibility theorem of I. Schur](https://people.math.sc.edu/filaseta/papers/schurpaper.pdf) | paper | source_read | [factorial/image-rigidity/sources/filaseta-schur-generalization-author.pdf](factorial/image-rigidity/sources/filaseta-schur-generalization-author.pdf) :: Theorem 1; supplied deduction through PDF page 7 | 1 uses; EXT-SCHUR-TRUNCATED-EXPONENTIAL-IRREDUCIBILITY, FACTORIAL-INDEPENDENT-AFFINE-POWERS-STRONG-FACTORIAL, IAP-PAIRWISE-TRUNCATED-EXPONENTIAL-COPRIMALITY |

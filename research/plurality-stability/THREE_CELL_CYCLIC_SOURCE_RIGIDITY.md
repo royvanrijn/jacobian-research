@@ -488,11 +488,112 @@ Subtract the forward moment and the negative reverse moment
 from this bound. Directed arithmetic yields the stated gaps,
 contradicting the exact centroid-gauge identity in CY4.
 
-The comparisons leave open actual winners with sizable
-intermediate forward transfers in both cyclic orientations,
-or reverse sources escaping the stated bounds. These
-conditions do not cover the full annulus outside the existing
-[score-winner basin](THREE_CELL_SHALLOW_WINNER_ENVELOPE.md).
+## CY7. Unbounded reverse depths and a longer forward core
+
+There is a different price estimate that only needs the reverse
+angular constraint. It applies throughout \([.90,.95]\). Retain
+the setup \(0<D\le3/200000\) and orient the transfers along
+either cycle. Assume each reverse source satisfies
+\[
+           -u/2+\sqrt3\,v/2\le d_*,
+           \qquad d_*=\tfrac{57}{20}.
+\]
+The reverse depths may be unbounded. Split each forward slice
+into an inner part \(z\le3\), with arbitrary depth, and a
+corridor part \(z\ge5,\ t\le7/20\). Assume these two regions
+contain all forward transfers. Put \(m_{0,e}\) and \(m_e\)
+equal to their respective masses on edge \(e\).
+If \(\sum_e m_{0,e}\le D/160\), or if \(m_{0,e}\le150 m_e\)
+for every \(e\), then the winner must have \(D=0\).
+
+To see this, use the mass-normalized argument of (CY6) and
+sum the price contrasts on the edges with \(m_e>0\). The three
+contrasts sum to zero. Any proper nonempty subset sum is a
+single contrast or its negative, so its upper bound is \(26D\)
+by (BW2), regardless of the signs on absent edges. The positive
+spectator sources have tangential projection at most \(d_*\)
+in the queried frame. Their combined mass is at most \(2D/3\).
+Thus the bound of (CY6) holds with
+\[
+ C_{\rm x}=\frac2{3d_b}
+      \exp\left[\frac{s^2+H^2}{2}
+                    -\frac{(s-bd_*)^2}{2d_a}\right],
+ \qquad (s,H,b)=(5,7/20,19/20),
+\]
+and the term \(3C_{\rm x}D\) in the \(E\) bound becomes
+\((3C_{\rm x}+26)D\). The query normal variable is at most
+\(H\) and the relative Mehler maximum in its source variable
+is \(e^{H^2/2}/\sigma\), so the arbitrary depths of the inner
+forward sources preserve the same \(\Gamma\).
+
+For query \(z\ge5\), the one-dimensional Mehler kernel
+\(K_r^1(z,u)\) increases in the source coordinate \(u\le3\).
+Its derivative in \(u\) has the sign of \(z-ru>0\).
+Hence both the pointwise and mixed norm bounds of (CY6) apply
+with the extremal source \(u=3\), even if inner locations have
+unbounded negative \(u\). Explicitly, with \(v_*=3\),
+\[
+\begin{aligned}
+ C_\infty &=d_b^{-1/2}
+       \exp\!\left[\tfrac{s^2}{2}-\tfrac{(s-bv_*)^2}{2d_a}\right],\\
+ C_{\rm mix}^2
+ &\le \frac{\exp(v_*^2 b^2/(1+b^2))}{\sqrt{1-b^4}}
+   \ \overline\Phi\!\left(
+      \frac{s-2bv_* /(1+b^2)}{\sqrt{d_a/(1+a^2)}}\right).
+\end{aligned}
+\]
+Here \(C_{\rm mix}\) is the uniform \(L^2(\gamma_1)\) bound of
+the restricted kernel. In the relative alternative use
+\(m_0\le150 QE\) and
+\(150 C_{\rm mix}\sqrt Q E\) for the corresponding core term.
+In both alternatives the inner forward moment is at most
+\(3m_0\).
+
+It remains to justify the same reverse density caps as in (CY6).
+The reverse source cone \(u\ge-v/\sqrt3\) and the new angular
+constraint give \(u\ge-d_*/2\) and
+\(v\le(u+2d_*)/\sqrt3\). On \(u\in[-d_*/2,0]\) convexity of
+\(u^2+(u+2d_*)^2/3\) bounds \(|y|^2\) by \(4d_*^2/3\).
+At that radius (BW1) and (BW2) give an upper gap smaller than
+the (DT1) lower gap at \(v=1/10\). Hence \(v<1/10\).
+The source cone then gives \(|y|\le2/(10\sqrt3)\),
+and the same comparison at \(1/200\) gives \(v<1/200\).
+For \(0\le u\le1\), first use
+\(|y|^2\le1+(1+2d_*)^2/3\).
+The reflected score formula bounds the gap at \(v\ge1\)
+below by \((2\Phi(a/\sigma_a)-1)/2\), using
+\(\Phi(ru/\sigma)\ge1/2\). The upper gap is strictly smaller,
+so \(v<1\). Now \(|y|^2\le2\) makes the upper gap smaller
+than the lower gap at \(1/200\), giving \(v<1/200\) here
+as well. The original \(c_J=45,c_0=53\) then apply using
+(BW1), (BW2) and (DT1).
+
+The checker verifies these comparisons and strict centroid
+moment margins greater than \(.0004D\) and \(.003D\), for the
+absolute and relative inner mass bounds respectively.
+
+## Remaining geometric branches near \(0.90\)
+
+The [score-winner basin](THREE_CELL_SHALLOW_WINNER_ENVELOPE.md),
+[shallow-transfer comparison](THREE_CELL_SHALLOW_TRANSFER_RIGIDITY.md)
+and the cyclic tests can be imposed simultaneously. On
+\([.90,.91]\), an actual nonsimplex maximizer must either have
+\(D>3/200000\), or have
+\[
+  10^{-42}<D\le3/200000,\qquad
+  L_{19,\,t>1/200}>3\cdot10^{-8} L_{19}.
+\]
+Here \(L_{19}\) is all simplex score regret in \(B_{19}\).
+The restricted regret in the numerator lies outside \(B_2\)
+by (BW2). In the second branch, in each cyclic orientation
+at least one (CY7) hypothesis fails. A reverse angular bound
+can fail, forward transfers can leave the union of the
+inner region and corridor, or both inner-mass tests can fail.
+The shorter (CY1) and (CY5) comparisons also apply when their
+hypotheses hold. For the larger branch the
+[relative exterior comparison](THREE_CELL_EXACT_KERNEL_CORE_PILOT.md)
+compresses the required compact core, whose strict comparison
+is still open.
 
 Replay with
 
