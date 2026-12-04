@@ -1,6 +1,6 @@
-# Balanced three-cell simplex optimality through correlation \(41/50\)
+# Balanced three-cell simplex optimality through correlation \(167/200\)
 
-For every \(d\ge2\) and \(0<r\le41/50\), the regular three-cell
+For every \(d\ge2\) and \(0<r\le167/200\), the regular three-cell
 Gaussian simplex maximizes \(r\)-noise stability among ordinary balanced
 measurable partitions of \(\mathbb R^d\).
 Equality holds only up to orthogonal transformations, label
@@ -89,6 +89,18 @@ outer margin also pays the reserve in (PB1) through \(41/50\).
 
 [Exact endpoint covers and convex rate interpolation (RC1)](THREE_CELL_RADIAL_ANGULAR_CHORDS.md)
 
+## Joining the change of probe through \(167/200\)
+
+The outer covers at \(0.825,0.830,0.835\) use the fixed physical
+probe \(\varphi_{835}\), with annulus-dependent radial weights.
+A two-probe Gram bound joins the \(0.82\) FIRST comparison to the
+first new endpoint. The remaining endpoint chords use the same
+probe at both ends. The directed inner comparison covers every
+profile left by these chords. The resulting width comparison is
+strict for nonconstant widths throughout \([0.82,0.835]\).
+
+[Annular covers and change of probe (RC3)–(RC4)](THREE_CELL_RADIAL_ANGULAR_CHORDS.md#continuous-comparison-through-0835-with-the-second-probe)
+
 ## Gaussian and voting consequences
 
 For a balanced planar partition, circular rearrangement of each
@@ -114,10 +126,10 @@ to the fixed positive rates under consideration and to every
 balanced three-cell maximizer. They reduce the Gaussian inequality
 and equality in every \(d\ge2\) to the planar statements.
 The established lower interval reaches \(197/250\), so its union
-with the new band includes every \(0<r\le41/50\).
+with the new band includes every \(0<r\le167/200\).
 
 The Isaksson–Mossel transfer applies pointwise at a fixed correlation.
-For every \(0<r\le41/50\) and every additive error \(\varepsilon>0\),
+For every \(0<r\le167/200\) and every additive error \(\varepsilon>0\),
 a balanced three-choice rule on uniform independent votes whose
 per-voter influences are below a threshold depending on \(r\) and
 \(\varepsilon\) has stability at most the limiting plurality

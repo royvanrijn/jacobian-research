@@ -100,3 +100,121 @@ result in each admissible dimension.
 
 [Directed endpoint and chord checker](check_three_cell_radial_angular_price_chords.py)
 · [Dyadic prices and rational covers](three_cell_radial_angular_price_chords.json.xz)
+
+## Continuous comparison through \(0.835\) with the second probe
+
+Use \(\varphi_{835}\) from (HRP1) on \([0.82,0.835]\), and write
+\(\beta_{835}=\int\varphi_{835}(p-b)\,d\nu\).
+At the three rates below, the directed outer cover uses (SD5).
+Its annular coefficient can depend on the price witness. For
+each such coefficient function \(c(t)\), subtract a rational
+relative tail bound from \(c(t)\), then check the reciprocal
+Gram of the resulting finite-head weight. The checker verifies
+every coefficient, step boundary, and positive matrix pivot.
+The angular comparison uses the full width simplex and the
+same priced harmonic responses as (RP5). The ordered moment
+polygon has upper and lower caps \(0.2854\) and \(-0.2369\),
+respectively, from the exact tercile comparison for this probe.
+
+| Rate | Cover radius | Outer triangles | Inner triangles | Deficit beyond \(|\beta_{835}|=0.015\) |
+| --- | ---: | ---: | ---: | ---: |
+| \(0.825\) | \(0.031\) | 126 | 8 | \(6\cdot10^{-6}\) |
+| \(0.830\) | \(0.034\) | 105 | 20 | \(11.9\cdot10^{-6}\) |
+| \(0.835\) | \(0.034\) | 105 | 17 | \(8.3\cdot10^{-6}\) |
+
+The listed reserves also apply between \(0.015\) and the cover
+radius. To see this, hold the core and its weight \(\eta\) in
+(RP10) fixed, and multiply the prices \(\gamma,\xi,Z\) by a
+common \(k>0\). The response \(L\) scales by \(k\), its
+constant quadratic price term scales by \(k^2\), and the cost
+\(C(t,p)\) is unchanged. For the normalized pointwise support,
+\[
+ \sup_{0<s\le R}\frac{-C+s k P}{s^2}
+   = k^2\sup_{0<q\le kR}\frac{-C+qP}{q^2}.
+\]
+Thus an upper coefficient \(U(kR)\) verified using the original
+witness gives an upper coefficient
+\(\tau-k\gamma+k^2(U(kR)+\gamma-\tau)\) at the larger radius \(R\).
+The replay multiplies the strictly negative coefficient by
+the squared lower moment radius in each of the following
+intervals.
+
+| Rate | Lower radius | Upper radius | Scale \(k\) |
+| --- | ---: | ---: | ---: |
+| \(0.825\) | \(0.015\) | \(0.021\) | \(1\) |
+| \(0.825\) | \(0.021\) | \(0.030\) | \(0.70\) |
+| \(0.825\) | \(0.030\) | \(0.031\) | \(0.70\) |
+| \(0.830\) | \(0.015\) | \(0.022\) | \(1\) |
+| \(0.830\) | \(0.022\) | \(0.032\) | \(0.72\) |
+| \(0.830\) | \(0.032\) | \(0.034\) | \(0.72\) |
+| \(0.835\) | \(0.015\) | \(0.026\) | \(1\) |
+| \(0.835\) | \(0.026\) | \(0.038\) | \(0.72\) |
+
+[Annular radial comparison (SD5)](THREE_CELL_SHARP_ANGULAR_DIAGONAL.md#annulus-dependent-weights-in-the-radial-bound)
+· [Relative comparison (HRP2)](THREE_CELL_HIGH_RATE_RADIAL_COMPRESSION.md#strict-local-comparison-throughout-the-higher-rate-bands)
+
+### Joining a chord across the change of probe
+
+Let \(\beta_L,\beta_R\) be the moments of two physical probes
+for the same balanced profile. Suppose the right radial
+compression at an intervening rate \(r\) has parameters \(c,\tau\)
+and lower diagonal row \(w(t)\). With
+\(E=\int w|p-b|^2\,d\nu\), an adverse profile \(X_r\ge0\) satisfies
+\(E\le\tau|\beta_R|^2/(1-c)\) by (RS1).
+Center both probes against \(d\nu/w\), and write \(G\) for their
+two-by-two Gram. In \(L^2(w\,d\nu)\), the two representers are the
+centered probes divided by \(w\). Project each label's displacement
+onto the right representer. The left moment then differs from
+\((G_{LR}/G_{RR})\beta_R\) by a vector with norm at most
+\[
+ \sqrt{G_{LL}-G_{LR}^2/G_{RR}}\,
+ \sqrt{E-|\beta_R|^2/G_{RR}}.
+\]
+Balance permits both centerings and the projection removes
+the right component exactly. Therefore
+\[
+ |\beta_L|\ge
+ \left(\frac{G_{LR}}{G_{RR}}
+     -\sqrt{\left(G_{LL}-G_{LR}^2/G_{RR}\right)
+              \left(\frac{\tau}{1-c}-\frac1{G_{RR}}\right)}
+ \right)|\beta_R|.
+ \tag{RC3}
+\]
+The replay verifies the positive denominators and nonnegative
+radicands on the Gram used below.
+
+For FIRST and \(\varphi_{835}\) the transported row on
+\([0.82,0.835]\), with \(c=0.866\) and \(\tau=0.681\), verifies
+the factor in (RC3) exceeds \(0.62\).
+By (HRP2), an adverse nonconstant profile between \(0.82\) and
+\(0.825\) has \(|\beta_{835}|>0.015\). At the left endpoint its
+FIRST moment is either above \(0.015\), where (RC1) gives a
+reserve of \(10.8\cdot10^{-6}\), or within the left inner ball,
+where its squared moment pays at least
+\(0.139(0.62\cdot0.015)^2>10.8\cdot10^{-6}\).
+The \(0.139\) coefficient is verified by replaying the last
+\(0.001\) slab through \(0.82\) with the original relative witness.
+
+For left and right endpoint reserves \(\delta_L,\delta_R\)
+and curvature cap \(K\), (RC2) gives strict negativity at
+interior correlation whenever
+\[
+ \frac{K(u-\ell)^2}{2}<(\sqrt{\delta_L}+\sqrt{\delta_R})^2.
+ \tag{RC4}
+\]
+This follows by dividing the endpoint reserve terms by
+\(\lambda(1-\lambda)\) and minimizing the result.
+For the first chord use \(K=9/4\) and the two reserves
+\(10.8\cdot10^{-6}\) and \(6\cdot10^{-6}\). The two remaining
+chords use \(K=5/2\) and the reserves in the endpoint table.
+The same probe \(\varphi_{835}\) applies at both ends of those
+two chords, and (HRP2) controls the complementary ball throughout.
+This proves the strict width comparison for every nonconstant
+balanced profile on the connected interval \([0.82,0.835]\).
+The equality and voting transfer are the same as for the original
+band.
+
+    .venv/bin/python -B research/plurality-stability/check_three_cell_radial_angular_probe_transition.py --workers 5
+
+[Directed probe-transition checker](check_three_cell_radial_angular_probe_transition.py)
+· [Exact annular price and cover inputs](three_cell_radial_angular_price_annuli.json.xz)

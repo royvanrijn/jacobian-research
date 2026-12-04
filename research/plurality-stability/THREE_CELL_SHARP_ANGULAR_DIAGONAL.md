@@ -125,6 +125,16 @@ The optional replay with the fixed probe of (RP1) on \([.80,.82]\) gives \(c=.75
 
 In particular, at every rate in the table, a nonconstant balanced width profile with all indicated probe moments zero has strictly negative aligned gain. Away from this zero-moment slice, the remaining task is to verify the sign with the nonzero moment terms. Equations (SD2)–(SD3) leave the angular variance terms of (RS1) intact.
 
+At the single rates \(7/8\) and \(9/10\), a degree-48 radial
+head improves the rank-one coefficients to \(c=0.8509\),
+\(	au=0.6187\) and \(c=0.9101\), \(	au=0.6214\),
+respectively. The stored probe directions are physical
+Laguerre polynomials at these rates. Their directed moment
+caps are \([-0.2326,0.3044]\) at \(7/8\) and
+\([-0.2123,0.3076]\) at \(9/10\). Together with balance these
+caps enclose the moment hexagons needed by the angular price
+checker. The endpoint angular covers at those rates remain open.
+
 ## Annulus-dependent weights in the radial bound
 
 A separate coefficient on each radial interval can preserve the

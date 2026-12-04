@@ -23,8 +23,17 @@ The positive radial energy \(Q_r\) in (RS1) satisfies
 | \([161/200,81/100]\) | The same probe as in (RP1) | \(0.797\) | \(0.751\) | \(0.796567\) | \([-0.24846,0.27147]\) |
 | \([81/100,163/200]\) | The same probe as in (RP1) | \(0.815\) | \(0.793\) | \(0.814401\) | \([-0.24846,0.27147]\) |
 | \([163/200,41/50]\) | The same probe as in (RP1) | \(0.833\) | \(0.842\) | \(0.832171\) | \([-0.24846,0.27147]\) |
-| \([41/50,167/200]\) | Upper-rate Laguerres with \(\mathrm{DIRECTION}_{835}\) | \(0.866\) | \(0.681\) | \(0.863\) | \([-0.2369,0.2854]\) |
-| \([167/200,17/20]\) | Upper-rate Laguerres with \(\mathrm{DIRECTION}_{850}\) | \(0.909\) | \(0.682\) | \(0.903\) | \([-0.2300,0.2905]\) |
+| \([41/50,33/40]\) | Upper-rate Laguerres with \(\mathrm{DIRECTION}_{835}\) | \(0.8394\) | \(0.668\) | \(0.8381\) | \([-0.2369,0.2854]\) |
+| \([33/40,83/100]\) | Upper-rate Laguerres with \(\mathrm{DIRECTION}_{835}\) | \(0.8451\) | \(0.675\) | \(0.8434\) | \([-0.2369,0.2854]\) |
+| \([83/100,167/200]\) | Upper-rate Laguerres with \(\mathrm{DIRECTION}_{835}\) | \(0.8516\) | \(0.681\) | \(0.8493\) | \([-0.2369,0.2854]\) |
+| \([167/200,21/25]\) | Upper-rate Laguerres with \(\mathrm{DIRECTION}_{850}\) | \(0.8811\) | \(0.668\) | \(0.8780\) | \([-0.2300,0.2905]\) |
+| \([21/25,169/200]\) | Upper-rate Laguerres with \(\mathrm{DIRECTION}_{850}\) | \(0.8881\) | \(0.674\) | \(0.8838\) | \([-0.2300,0.2905]\) |
+| \([169/200,17/20]\) | Upper-rate Laguerres with \(\mathrm{DIRECTION}_{850}\) | \(0.8949\) | \(0.682\) | \(0.8891\) | \([-0.2300,0.2905]\) |
+
+The first three slabs above \(0.82\) use the fixed physical probe at
+\(0.835\), and the last three use the fixed physical probe at \(0.85\).
+Only the enclosing row, compression coefficients and Laguerre basis
+change within each group.
 
 The two new probes use the named dyadic coefficient arrays in the
 checker against \(u^jL_j(t)\) for \(1\le j\le24\).
@@ -116,7 +125,9 @@ The first line uses a second valid radial comparison with the same
 probe as (HRP1). The degree-24 Gram test with \(\tau=801/1000\) and
 \(k=22/25\) gives the coefficient \(c=881/1000\), after adding
 the tail. The lower pivots exceed \(0.6332\) and \(0.2258\).
-The remaining two radial comparisons are exactly those in (HRP1).
+For these two wider inner comparisons the checker also replays
+the transported rows on the entire probe groups, with finite
+coefficients \(0.863\) and \(0.903\), respectively.
 
 Use (RP10) with \(d_*(q_\ell t)\) in place of \(d_*(t)\). On each
 wide rate band, the step witness fixes \(Z,\gamma,\xi,\eta\) and the

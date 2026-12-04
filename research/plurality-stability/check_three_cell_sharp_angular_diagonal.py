@@ -7,7 +7,9 @@ from pathlib import Path
 
 from flint import arb, arb_mat, ctx
 
-from check_three_cell_radial_angular_prices import DIRECTION_835, FIRST, enclose, moments, positive_pivots
+from check_three_cell_radial_angular_prices import (
+    DIRECTION_835, FIRST, enclose, moments, positive_pivots, verify_quantile_caps,
+)
 
 
 CUTS = tuple(sorted({
@@ -126,6 +128,24 @@ def verify_case(entry):
     )
 
 
+def verify_point_rank_one(entry):
+    """Check a sharp diagonal compression at a single rate."""
+    rate, tau, finite, total = (
+        Fraction(entry[key]) for key in ("rate", "tau", "finite", "total")
+    )
+    degree = entry["degree"]
+    assert 0 < tau < 1 and len(entry["direction"]) == degree
+    gram, tail = sharp_gram(sharp_rows(rate, fine=True), rate, degree)
+    vector = arb_mat([[enclose(Fraction(q, 2**24))] for q in entry["direction"]])
+    matrix = arb_mat([[int(i == j) for j in range(degree)] for i in range(degree)])
+    matrix -= enclose(tau)*vector*vector.transpose()
+    positive_pivots(matrix)
+    pivot = positive_pivots(enclose(finite)*matrix.inv() - gram)
+    assert enclose(finite) + tail < enclose(total) < 1
+    print(f"Sharp point row at {rate}: c < {total}, pivot {pivot}", flush=True)
+    verify_quantile_caps(entry["direction"], rate, *map(Fraction, entry["thresholds"] + entry["caps"]))
+
+
 def verify_annular_example(entry):
     """Check one frozen annular compression against the sharp row."""
     rate = Fraction(entry["rate"])
@@ -160,6 +180,7 @@ def main():
     ctx.prec = 384
     inputs = json.loads(WITNESSES.read_text())
     annular = inputs["annular"]
+    point_rank_one = inputs["point_rank_one"]
     inputs = inputs["uniform"]
     slabs = (
         (".80", ".82"), (".82", ".835"), (".835", ".85"), (".85", ".87"),
@@ -179,6 +200,9 @@ def main():
     assert fixed["probes"] == [[".8", list(FIRST)]]
     verify_case(fixed)
     verify_annular_example(annular)
+    assert [Fraction(row["rate"]) for row in point_rank_one] == [Fraction(7, 8), Fraction(9, 10)]
+    for row in point_rank_one:
+        verify_point_rank_one(row)
 
 
 if __name__ == "__main__":

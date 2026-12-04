@@ -1606,6 +1606,8 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Balanced three-cell Plurality Is Stablest through correlation 401/500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMPLETE_POLAR_BAND_080.md) |
 | Directed sharp-row endpoint prices and convex rate chords exclude the outer moment region through 0.82 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_ANGULAR_CHORDS.md) |
 | Balanced three-cell Plurality Is Stablest through correlation 41/50 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMPLETE_POLAR_BAND_080.md) |
+| Annular prices and the physical probe transition close the width comparison through 0.835 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_ANGULAR_CHORDS.md) |
+| Balanced three-cell Plurality Is Stablest through correlation 167/200 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMPLETE_POLAR_BAND_080.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
