@@ -1428,6 +1428,13 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Integrated angular seams and common clocks widen unrestricted near-one optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_CLOCK_REBUDGET.md) |
 | Directed live signed-sine comparison at 489/625 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_REFLECTED_JOIN_7824.md) |
 | The corrected three-cell global interval reaches 489/625 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_REFLECTED_JOIN_7824.md) |
+| Uniform reflected curvature control including the adverse sixth degree | Internal result | proved | [Source](../plurality-stability/THREE_CELL_REFLECTED_SIXTH_CURVATURE.md) |
+| Even transfer energy and reflected capacity give continuous Gaussian exclusions | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MIRROR_TRANSFER_ENERGY.md) |
+| A shorter binary trace and wider unpriced localization widen near-one optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_WIDER_ENTRANCE.md) |
+| Directed continuous core exclusions for reciprocal transfers with mixed leakage | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RECIPROCAL_TRANSFER_LEAKAGE.md) |
+| Weighted repairs improve the input distance for exterior confinement | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WEIGHTED_EXTERIOR_SEED.md) |
+| Apex-centered weighted localization and wider binary cuts widen near-one optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_ACROSS_BINARY_CUT.md) |
+| Weighted Schur bounds exclude full-depth reciprocal transfers on a wider continuous region | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RECIPROCAL_TRANSFER_WEIGHTED_SCHUR.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 

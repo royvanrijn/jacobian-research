@@ -1,0 +1,2019 @@
+[
+  {
+    "degree": 5,
+    "leakage_per_side_relative_to_m": 0.0,
+    "radius": 1.65,
+    "atoms": 28,
+    "modes": {
+      "stability": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -8.347078467584642e-06,
+        "adverse": -8.347078467584642e-06,
+        "flow": 2.811713840446194e-08,
+        "loss": 8.347823444901444e-06,
+        "interaction": 7.449773168035674e-10
+      },
+      "winner_pure": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -8.347078467584642e-06,
+        "adverse": -8.347078467584642e-06,
+        "flow": 2.811713840446194e-08,
+        "loss": 8.347823444901444e-06,
+        "interaction": 7.449773168035674e-10
+      },
+      "winner": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "flow": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "winner_flow": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "winner_more_ties": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "separated_Q": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 3.312033321088653e-06,
+        "adverse": -0.0007318729292381801,
+        "flow": 1.2196484612627533e-06,
+        "loss": 0.0007351849625592687,
+        "interaction": 3.312033321088653e-06
+      },
+      "separated_L": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -8.347823444901444e-06,
+        "adverse": -8.347078467584642e-06,
+        "flow": 2.811713840446194e-08,
+        "loss": 8.347823444901444e-06,
+        "interaction": 7.449773168036216e-10
+      },
+      "continuous_ranges": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -3.1415393752359873e-06,
+        "adverse": -8.347078467584642e-06,
+        "flow": 2.8117138404461945e-08,
+        "loss": 8.347823444901444e-06,
+        "interaction": 7.449773168033641e-10
+      },
+      "continuous_caps": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -3.6226788994560572e-06,
+        "largest_positive_pair": [
+          2,
+          9
+        ],
+        "largest_positive_pair_radii": [
+          [
+            1.1774100225154747,
+            1.4
+          ],
+          [
+            1.4,
+            1.65
+          ]
+        ],
+        "largest_positive_pair_value": 1.5795460466179738e-07
+      },
+      "continuous_caps_conditional": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -3.628698313181001e-06,
+        "largest_positive_pair": [
+          2,
+          9
+        ],
+        "largest_positive_pair_radii": [
+          [
+            1.1774100225154747,
+            1.4
+          ],
+          [
+            1.4,
+            1.65
+          ]
+        ],
+        "largest_positive_pair_value": 1.5795460466179738e-07
+      }
+    }
+  },
+  {
+    "degree": 5,
+    "leakage_per_side_relative_to_m": 0.0,
+    "radius": 2.4,
+    "atoms": 42,
+    "modes": {
+      "stability": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.9098450531351134e-06,
+        "adverse": -4.9098450531351134e-06,
+        "flow": 1.2024440223125662e-08,
+        "loss": 4.9101151344764415e-06,
+        "interaction": 2.700813413279832e-10
+      },
+      "winner_pure": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.9098450531351134e-06,
+        "adverse": -4.9098450531351134e-06,
+        "flow": 1.2024440223125662e-08,
+        "loss": 4.9101151344764415e-06,
+        "interaction": 2.700813413279832e-10
+      },
+      "winner": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "flow": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "winner_flow": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "winner_more_ties": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "separated_Q": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 7.678365295856388e-06,
+        "adverse": -0.0008490084769376696,
+        "flow": 3.8517344092284693e-08,
+        "loss": 0.0008566868422335261,
+        "interaction": 7.678365295856388e-06
+      },
+      "separated_L": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.9101151344764415e-06,
+        "adverse": -4.909845053135114e-06,
+        "flow": 1.2024440223125666e-08,
+        "loss": 4.910115134476442e-06,
+        "interaction": 2.7008134132830843e-10
+      },
+      "continuous_ranges": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 4.824001739059272e-06,
+        "adverse": -1.589494597576533e-05,
+        "flow": 1.2452690638308133e-09,
+        "loss": 1.658643636181929e-05,
+        "interaction": 6.914903860539639e-07
+      },
+      "continuous_caps": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 4.37010963484104e-06,
+        "largest_positive_pair": [
+          37,
+          38
+        ],
+        "largest_positive_pair_radii": [
+          [
+            1.8,
+            2.4
+          ],
+          [
+            1.8,
+            2.4
+          ]
+        ],
+        "largest_positive_pair_value": 1.3172977806122855e-06
+      },
+      "continuous_caps_conditional": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 3.287387144329171e-06,
+        "largest_positive_pair": [
+          38,
+          38
+        ],
+        "largest_positive_pair_radii": [
+          [
+            1.8,
+            2.4
+          ],
+          [
+            1.8,
+            2.4
+          ]
+        ],
+        "largest_positive_pair_value": 2.047687855313068e-06
+      }
+    }
+  },
+  {
+    "degree": 5,
+    "leakage_per_side_relative_to_m": 0.0,
+    "radius": 6.0,
+    "atoms": 84,
+    "modes": {
+      "stability": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.583146460313919e-06,
+        "adverse": -4.583146460313919e-06,
+        "flow": 7.993364802275117e-09,
+        "loss": 4.666719441209388e-06,
+        "interaction": 8.357298089546917e-08
+      },
+      "winner_pure": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.5831464603139246e-06,
+        "adverse": -4.5831464603139246e-06,
+        "flow": 7.993364802275481e-09,
+        "loss": 4.666719441209423e-06,
+        "interaction": 8.357298089549783e-08
+      },
+      "winner": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "flow": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "winner_flow": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "winner_more_ties": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "separated_Q": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 0.0002743506430148607,
+        "adverse": -0.0007013769843454501,
+        "flow": 6.706666237182267e-15,
+        "loss": 0.0009757276273603107,
+        "interaction": 0.00027435064301486073
+      },
+      "separated_L": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.6061707059039315e-06,
+        "adverse": -4.605854922154236e-06,
+        "flow": 7.266950541221291e-09,
+        "loss": 4.6061707059039315e-06,
+        "interaction": 3.1578374969513434e-10
+      },
+      "continuous_ranges": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 0.07364185026788578,
+        "adverse": -0.0006022541494122543,
+        "flow": 3.2933571629286304e-15,
+        "loss": 0.0008198545357712911,
+        "interaction": 0.0002176003863590369
+      },
+      "continuous_caps": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 0.0007656011480699408,
+        "largest_positive_pair": [
+          34,
+          34
+        ],
+        "largest_positive_pair_radii": [
+          [
+            3.2,
+            4.2
+          ],
+          [
+            3.2,
+            4.2
+          ]
+        ],
+        "largest_positive_pair_value": 0.00015429361068565808
+      },
+      "continuous_caps_conditional": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 0.00036867093584500504,
+        "largest_positive_pair": [
+          33,
+          34
+        ],
+        "largest_positive_pair_radii": [
+          [
+            3.2,
+            4.2
+          ],
+          [
+            3.2,
+            4.2
+          ]
+        ],
+        "largest_positive_pair_value": 7.023382159434708e-05
+      }
+    }
+  },
+  {
+    "degree": 5,
+    "leakage_per_side_relative_to_m": 0.0001,
+    "radius": 1.65,
+    "atoms": 52,
+    "modes": {
+      "stability": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -8.347238903512695e-06,
+        "adverse": -8.347238903512695e-06,
+        "flow": 2.8106672865978827e-08,
+        "loss": 8.347983880855524e-06,
+        "interaction": 7.44977342829705e-10
+      },
+      "winner_pure": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -8.347238903512699e-06,
+        "adverse": -8.347238903512699e-06,
+        "flow": 2.8106672865978824e-08,
+        "loss": 8.347983880855526e-06,
+        "interaction": 7.449773428266828e-10
+      },
+      "winner": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "flow": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -8.347238905267881e-06,
+        "adverse": -8.347238905267881e-06,
+        "flow": 1.5651696311289625e-18,
+        "loss": 8.347983882615804e-06,
+        "interaction": 7.449773479218503e-10
+      },
+      "winner_flow": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "winner_more_ties": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "separated_Q": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 3.312033464928617e-06,
+        "adverse": -0.0007318817884017688,
+        "flow": -3.914556365221439e-06,
+        "loss": 0.0007351938218666974,
+        "interaction": 3.312033464928617e-06
+      },
+      "separated_L": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -8.347983880855524e-06,
+        "adverse": -8.347238903512699e-06,
+        "flow": 2.8106672865982285e-08,
+        "loss": 8.347983880855524e-06,
+        "interaction": 7.449773428260052e-10
+      },
+      "continuous_ranges": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -3.1415386820102523e-06,
+        "adverse": -8.347238903512697e-06,
+        "flow": 2.810667286597624e-08,
+        "loss": 8.347983880855524e-06,
+        "interaction": 7.449773428257342e-10
+      },
+      "continuous_caps": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -3.6226781828141332e-06,
+        "largest_positive_pair": [
+          2,
+          9
+        ],
+        "largest_positive_pair_radii": [
+          [
+            1.1774100225154747,
+            1.4
+          ],
+          [
+            1.4,
+            1.65
+          ]
+        ],
+        "largest_positive_pair_value": 1.5795460466179738e-07
+      },
+      "continuous_caps_conditional": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -3.628697871753243e-06,
+        "largest_positive_pair": [
+          2,
+          9
+        ],
+        "largest_positive_pair_radii": [
+          [
+            1.1774100225154747,
+            1.4
+          ],
+          [
+            1.4,
+            1.65
+          ]
+        ],
+        "largest_positive_pair_value": 1.5795460466179738e-07
+      }
+    }
+  },
+  {
+    "degree": 5,
+    "leakage_per_side_relative_to_m": 0.0001,
+    "radius": 2.4,
+    "atoms": 66,
+    "modes": {
+      "stability": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.91000548907804e-06,
+        "adverse": -4.91000548907804e-06,
+        "flow": 1.2014012420328619e-08,
+        "loss": 4.910275570430523e-06,
+        "interaction": 2.700813524824584e-10
+      },
+      "winner_pure": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.910005489078041e-06,
+        "adverse": -4.910005489078041e-06,
+        "flow": 1.2014012420328609e-08,
+        "loss": 4.910275570430523e-06,
+        "interaction": 2.7008135248138775e-10
+      },
+      "winner": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "flow": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.9100054898290685e-06,
+        "adverse": -4.9100054898290685e-06,
+        "flow": 6.703283219298972e-19,
+        "loss": 4.910275571182936e-06,
+        "interaction": 2.7008135386777064e-10
+      },
+      "winner_flow": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "winner_more_ties": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "separated_Q": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 7.678365301904337e-06,
+        "adverse": -0.0008490173362390505,
+        "flow": -5.0956772224178735e-06,
+        "loss": 0.0008566957015409548,
+        "interaction": 7.678365301904337e-06
+      },
+      "separated_L": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.910275570430524e-06,
+        "adverse": -4.910005489078038e-06,
+        "flow": 1.2014012420307785e-08,
+        "loss": 4.910275570430524e-06,
+        "interaction": 2.7008135248572456e-10
+      },
+      "continuous_ranges": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 4.8240018494144e-06,
+        "adverse": -1.5895107188473154e-05,
+        "flow": 1.247353629815328e-09,
+        "loss": 1.6586597590414646e-05,
+        "interaction": 6.914904019414956e-07
+      },
+      "continuous_caps": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 4.3701098630758295e-06,
+        "largest_positive_pair": [
+          16,
+          17
+        ],
+        "largest_positive_pair_radii": [
+          [
+            1.8,
+            2.4
+          ],
+          [
+            1.8,
+            2.4
+          ]
+        ],
+        "largest_positive_pair_value": 1.3172977806128113e-06
+      },
+      "continuous_caps_conditional": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 3.2873873425157013e-06,
+        "largest_positive_pair": [
+          17,
+          17
+        ],
+        "largest_positive_pair_radii": [
+          [
+            1.8,
+            2.4
+          ],
+          [
+            1.8,
+            2.4
+          ]
+        ],
+        "largest_positive_pair_value": 2.0476878553130756e-06
+      }
+    }
+  },
+  {
+    "degree": 5,
+    "leakage_per_side_relative_to_m": 0.0001,
+    "radius": 6.0,
+    "atoms": 108,
+    "modes": {
+      "stability": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.583303607466461e-06,
+        "adverse": -4.583303607466461e-06,
+        "flow": 7.982417014136297e-09,
+        "loss": 4.666876515918192e-06,
+        "interaction": 8.357290845173082e-08
+      },
+      "winner_pure": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.5833035762861515e-06,
+        "adverse": -4.5833035762861515e-06,
+        "flow": 7.982669896666871e-09,
+        "loss": 4.666881942278956e-06,
+        "interaction": 8.357836599280312e-08
+      },
+      "winner": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "flow": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.583303576683189e-06,
+        "adverse": -4.583303576683189e-06,
+        "flow": 2.36415002182122e-15,
+        "loss": 4.666881800556522e-06,
+        "interaction": 8.35782238733326e-08
+      },
+      "winner_flow": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "winner_more_ties": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "separated_Q": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 0.00027435064301482615,
+        "adverse": -0.0007013818474577383,
+        "flow": -1.0225823909248575e-06,
+        "loss": 0.000975732490472564,
+        "interaction": 0.00027435064301482615
+      },
+      "separated_L": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.606331141858013e-06,
+        "adverse": -4.606015358101524e-06,
+        "flow": 7.256533897884646e-09,
+        "loss": 4.606331141858013e-06,
+        "interaction": 3.157837564898429e-10
+      },
+      "continuous_ranges": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 0.07364185026789043,
+        "adverse": -0.0006022543106577921,
+        "flow": -1.2940086085007725e-05,
+        "loss": 0.0008198546970176644,
+        "interaction": 0.00021760038635987216
+      },
+      "continuous_caps": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 0.0007656011480745344,
+        "largest_positive_pair": [
+          34,
+          34
+        ],
+        "largest_positive_pair_radii": [
+          [
+            3.2,
+            4.2
+          ],
+          [
+            3.2,
+            4.2
+          ]
+        ],
+        "largest_positive_pair_value": 0.00015429361068565808
+      },
+      "continuous_caps_conditional": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 0.0003686709358496384,
+        "largest_positive_pair": [
+          33,
+          34
+        ],
+        "largest_positive_pair_radii": [
+          [
+            3.2,
+            4.2
+          ],
+          [
+            3.2,
+            4.2
+          ]
+        ],
+        "largest_positive_pair_value": 7.023382159434708e-05
+      }
+    }
+  },
+  {
+    "degree": 5,
+    "leakage_per_side_relative_to_m": 0.01,
+    "radius": 1.65,
+    "atoms": 52,
+    "modes": {
+      "stability": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -8.363122059601886e-06,
+        "adverse": -8.363122059601886e-06,
+        "flow": 2.707082484755144e-08,
+        "loss": 8.363867040309628e-06,
+        "interaction": 7.449807077419357e-10
+      },
+      "winner_pure": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -8.363122059601886e-06,
+        "adverse": -8.363122059601886e-06,
+        "flow": 2.7070824847107352e-08,
+        "loss": 8.363867040309628e-06,
+        "interaction": 7.449807077419221e-10
+      },
+      "winner": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "flow": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -8.363122061119375e-06,
+        "adverse": -8.363122061119375e-06,
+        "flow": -8.571939658496873e-20,
+        "loss": 8.363867042005036e-06,
+        "interaction": 7.44980885659946e-10
+      },
+      "winner_flow": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "winner_more_ties": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "separated_Q": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 3.312058077778189e-06,
+        "adverse": -0.0007327588352243665,
+        "flow": -0.0005122111251279031,
+        "loss": 0.0007360708933021447,
+        "interaction": 3.312058077778189e-06
+      },
+      "separated_L": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -8.363867040309623e-06,
+        "adverse": -8.363122059601883e-06,
+        "flow": 2.7070825198755813e-08,
+        "loss": 8.363867040309623e-06,
+        "interaction": 7.449807077400383e-10
+      },
+      "continuous_ranges": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -3.14143847341949e-06,
+        "adverse": -8.363194596848155e-06,
+        "flow": -0.0012939813122855228,
+        "loss": 8.363948082198938e-06,
+        "interaction": 7.534853507826467e-10
+      },
+      "continuous_caps": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -3.6225755471564662e-06,
+        "largest_positive_pair": [
+          2,
+          9
+        ],
+        "largest_positive_pair_radii": [
+          [
+            1.1774100225154747,
+            1.4
+          ],
+          [
+            1.4,
+            1.65
+          ]
+        ],
+        "largest_positive_pair_value": 1.5795460466179738e-07
+      },
+      "continuous_caps_conditional": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -3.6286164360942673e-06,
+        "largest_positive_pair": [
+          2,
+          9
+        ],
+        "largest_positive_pair_radii": [
+          [
+            1.1774100225154747,
+            1.4
+          ],
+          [
+            1.4,
+            1.65
+          ]
+        ],
+        "largest_positive_pair_value": 1.5795460466179738e-07
+      }
+    }
+  },
+  {
+    "degree": 5,
+    "leakage_per_side_relative_to_m": 0.01,
+    "radius": 2.4,
+    "atoms": 66,
+    "modes": {
+      "stability": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.925888646639273e-06,
+        "adverse": -4.925888646639273e-06,
+        "flow": 1.09819002502927e-08,
+        "loss": 4.9261587298846235e-06,
+        "interaction": 2.700832453507668e-10
+      },
+      "winner_pure": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.925888646639272e-06,
+        "adverse": -4.925888646639272e-06,
+        "flow": 1.0981900252624175e-08,
+        "loss": 4.9261587298846235e-06,
+        "interaction": 2.700832453508752e-10
+      },
+      "winner": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "flow": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.925888647255702e-06,
+        "adverse": -4.925888647255702e-06,
+        "flow": 8.576780338189187e-20,
+        "loss": 4.926158730572327e-06,
+        "interaction": 2.7008331662471326e-10
+      },
+      "winner_flow": {
+        "status": 4,
+        "message": "(HiGHS Status 0: Error)"
+      },
+      "winner_more_ties": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "separated_Q": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 7.678376361190077e-06,
+        "adverse": -0.0008498943966152119,
+        "flow": 0.0005133722776910685,
+        "loss": 0.000857572772976402,
+        "interaction": 7.678376361190077e-06
+      },
+      "separated_L": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.9261587298846235e-06,
+        "adverse": -4.92588864663927e-06,
+        "flow": 1.0981900153148057e-08,
+        "loss": 4.9261587298846235e-06,
+        "interaction": 2.7008324535174257e-10
+      },
+      "continuous_ranges": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 4.8240585116010055e-06,
+        "adverse": -1.591106074923104e-05,
+        "flow": -2.8384729129452945e-05,
+        "loss": 1.6602560999116788e-05,
+        "interaction": 6.915002498857472e-07
+      },
+      "continuous_caps": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 4.370178264374013e-06,
+        "largest_positive_pair": [
+          16,
+          17
+        ],
+        "largest_positive_pair_radii": [
+          [
+            1.8,
+            2.4
+          ],
+          [
+            1.8,
+            2.4
+          ]
+        ],
+        "largest_positive_pair_value": 1.3172977806118952e-06
+      },
+      "continuous_caps_conditional": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 3.287449743604525e-06,
+        "largest_positive_pair": [
+          38,
+          38
+        ],
+        "largest_positive_pair_radii": [
+          [
+            1.8,
+            2.4
+          ],
+          [
+            1.8,
+            2.4
+          ]
+        ],
+        "largest_positive_pair_value": 2.0476878553130786e-06
+      }
+    }
+  },
+  {
+    "degree": 5,
+    "leakage_per_side_relative_to_m": 0.01,
+    "radius": 6.0,
+    "atoms": 108,
+    "modes": {
+      "stability": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.598845316816074e-06,
+        "adverse": -4.598845316816074e-06,
+        "flow": 7.02759401615204e-09,
+        "loss": 4.682941543340485e-06,
+        "interaction": 8.409622652441043e-08
+      },
+      "winner_pure": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.598845316816072e-06,
+        "adverse": -4.598845316816072e-06,
+        "flow": 7.0275939488586344e-09,
+        "loss": 4.682941543340498e-06,
+        "interaction": 8.409622652442649e-08
+      },
+      "winner": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "flow": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.598845316962686e-06,
+        "adverse": -4.598845316962686e-06,
+        "flow": 1.765176467610249e-14,
+        "loss": 4.682941542909848e-06,
+        "interaction": 8.40962259471637e-08
+      },
+      "winner_flow": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "winner_more_ties": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "separated_Q": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 0.00027435065401696165,
+        "adverse": -0.0007022629040862373,
+        "flow": 0.0005133340881398386,
+        "loss": 0.0009766135581031994,
+        "interaction": 0.0002743506540169617
+      },
+      "separated_L": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.622214301312113e-06,
+        "adverse": -4.621898516094283e-06,
+        "flow": 6.225526511555173e-09,
+        "loss": 4.622214301312113e-06,
+        "interaction": 3.1578521783030454e-10
+      },
+      "continuous_ranges": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 0.07364185031417222,
+        "adverse": -0.0006022702656880595,
+        "flow": 0.0012940070875692648,
+        "loss": 0.0008198706604085887,
+        "interaction": 0.00021760039472052935
+      },
+      "continuous_caps": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 0.0007656011943574323,
+        "largest_positive_pair": [
+          34,
+          34
+        ],
+        "largest_positive_pair_radii": [
+          [
+            3.2,
+            4.2
+          ],
+          [
+            3.2,
+            4.2
+          ]
+        ],
+        "largest_positive_pair_value": 0.00015429361068565808
+      },
+      "continuous_caps_conditional": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 0.0003686709821320098,
+        "largest_positive_pair": [
+          33,
+          34
+        ],
+        "largest_positive_pair_radii": [
+          [
+            3.2,
+            4.2
+          ],
+          [
+            3.2,
+            4.2
+          ]
+        ],
+        "largest_positive_pair_value": 7.023382159434708e-05
+      }
+    }
+  },
+  {
+    "degree": 9,
+    "leakage_per_side_relative_to_m": 0.0,
+    "radius": 1.65,
+    "atoms": 28,
+    "modes": {
+      "stability": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -8.347078467592202e-06,
+        "adverse": -8.347078467592202e-06,
+        "flow": 2.8117138404447655e-08,
+        "loss": 8.347823444909009e-06,
+        "interaction": 7.449773168060204e-10
+      },
+      "winner_pure": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -8.347078467592202e-06,
+        "adverse": -8.347078467592202e-06,
+        "flow": 2.8117138404447655e-08,
+        "loss": 8.347823444909009e-06,
+        "interaction": 7.449773168060204e-10
+      },
+      "winner": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "flow": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "winner_flow": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "winner_more_ties": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "separated_Q": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 3.312033319446977e-06,
+        "adverse": -0.0007318729293046113,
+        "flow": 1.2196484613216373e-06,
+        "loss": 0.0007351849626240582,
+        "interaction": 3.312033319446977e-06
+      },
+      "separated_L": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -8.347823444909009e-06,
+        "adverse": -8.347078467592202e-06,
+        "flow": 2.8117138404447655e-08,
+        "loss": 8.347823444909009e-06,
+        "interaction": 7.449773168058849e-10
+      },
+      "continuous_ranges": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -3.1415393752359873e-06,
+        "adverse": -8.347078467592202e-06,
+        "flow": 2.8117138404447655e-08,
+        "loss": 8.347823444909009e-06,
+        "interaction": 7.449773168058984e-10
+      },
+      "continuous_caps": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -3.62267889944936e-06,
+        "largest_positive_pair": [
+          2,
+          9
+        ],
+        "largest_positive_pair_radii": [
+          [
+            1.1774100225154747,
+            1.4
+          ],
+          [
+            1.4,
+            1.65
+          ]
+        ],
+        "largest_positive_pair_value": 1.5795460466206835e-07
+      },
+      "continuous_caps_conditional": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -3.6286983131742764e-06,
+        "largest_positive_pair": [
+          2,
+          9
+        ],
+        "largest_positive_pair_radii": [
+          [
+            1.1774100225154747,
+            1.4
+          ],
+          [
+            1.4,
+            1.65
+          ]
+        ],
+        "largest_positive_pair_value": 1.5795460466206835e-07
+      }
+    }
+  },
+  {
+    "degree": 9,
+    "leakage_per_side_relative_to_m": 0.0,
+    "radius": 2.4,
+    "atoms": 42,
+    "modes": {
+      "stability": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.909845249524104e-06,
+        "adverse": -4.909845249524104e-06,
+        "flow": 1.2024440223091662e-08,
+        "loss": 4.910115330770716e-06,
+        "interaction": 2.700812466119594e-10
+      },
+      "winner_pure": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.909845249524103e-06,
+        "adverse": -4.909845249524103e-06,
+        "flow": 1.2024440223091669e-08,
+        "loss": 4.910115330770718e-06,
+        "interaction": 2.700812466139787e-10
+      },
+      "winner": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "flow": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "winner_flow": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "winner_more_ties": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "separated_Q": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 7.67835904394014e-06,
+        "adverse": -0.0008490084929560207,
+        "flow": 3.8517344071593505e-08,
+        "loss": 0.0008566868519999608,
+        "interaction": 7.67835904394014e-06
+      },
+      "separated_L": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.910115330770718e-06,
+        "adverse": -4.9098452495241034e-06,
+        "flow": 1.2024440223091682e-08,
+        "loss": 4.910115330770719e-06,
+        "interaction": 2.7008124661510357e-10
+      },
+      "continuous_ranges": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 4.824001739059272e-06,
+        "adverse": -1.5894949210121014e-05,
+        "flow": 1.2452690636608794e-09,
+        "loss": 1.65864385910197e-05,
+        "interaction": 6.914893808986904e-07
+      },
+      "continuous_caps": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 4.370108734602833e-06,
+        "largest_positive_pair": [
+          37,
+          38
+        ],
+        "largest_positive_pair_radii": [
+          [
+            1.8,
+            2.4
+          ],
+          [
+            1.8,
+            2.4
+          ]
+        ],
+        "largest_positive_pair_value": 1.3172981626523164e-06
+      },
+      "continuous_caps_conditional": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 3.287387105642537e-06,
+        "largest_positive_pair": [
+          38,
+          38
+        ],
+        "largest_positive_pair_radii": [
+          [
+            1.8,
+            2.4
+          ],
+          [
+            1.8,
+            2.4
+          ]
+        ],
+        "largest_positive_pair_value": 2.0476878618615877e-06
+      }
+    }
+  },
+  {
+    "degree": 9,
+    "leakage_per_side_relative_to_m": 0.0,
+    "radius": 6.0,
+    "atoms": 84,
+    "modes": {
+      "stability": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.583065363525329e-06,
+        "adverse": -4.583065363525329e-06,
+        "flow": 8.005396539007112e-09,
+        "loss": 4.6700466327486415e-06,
+        "interaction": 8.69812692233131e-08
+      },
+      "winner_pure": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.583065363525322e-06,
+        "adverse": -4.583065363525322e-06,
+        "flow": 8.005396539007126e-09,
+        "loss": 4.670046632748643e-06,
+        "interaction": 8.69812692233208e-08
+      },
+      "winner": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "flow": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "winner_flow": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "winner_more_ties": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "separated_Q": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 0.00027467834799328966,
+        "adverse": -0.000701056861420897,
+        "flow": 6.706665038554282e-15,
+        "loss": 0.0009757352094141868,
+        "interaction": 0.00027467834799328966
+      },
+      "separated_L": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.6061815804300265e-06,
+        "adverse": -4.605865805226949e-06,
+        "flow": 7.2669505411894526e-09,
+        "loss": 4.6061815804300265e-06,
+        "interaction": 3.157752030767788e-10
+      },
+      "continuous_ranges": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 0.07364185026788578,
+        "adverse": -0.0006018461233323056,
+        "flow": 3.293356600707996e-15,
+        "loss": 0.0008198946268727521,
+        "interaction": 0.0002180485035404466
+      },
+      "continuous_caps": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 0.0007658522074615511,
+        "largest_positive_pair": [
+          34,
+          34
+        ],
+        "largest_positive_pair_radii": [
+          [
+            3.2,
+            4.2
+          ],
+          [
+            3.2,
+            4.2
+          ]
+        ],
+        "largest_positive_pair_value": 0.0001539598326402937
+      },
+      "continuous_caps_conditional": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 0.00036880820834112683,
+        "largest_positive_pair": [
+          33,
+          34
+        ],
+        "largest_positive_pair_radii": [
+          [
+            3.2,
+            4.2
+          ],
+          [
+            3.2,
+            4.2
+          ]
+        ],
+        "largest_positive_pair_value": 7.007022780150124e-05
+      }
+    }
+  },
+  {
+    "degree": 9,
+    "leakage_per_side_relative_to_m": 0.0001,
+    "radius": 1.65,
+    "atoms": 52,
+    "modes": {
+      "stability": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -8.347238903520261e-06,
+        "adverse": -8.347238903520261e-06,
+        "flow": 2.8106672865967965e-08,
+        "loss": 8.347983880863091e-06,
+        "interaction": 7.449773428293391e-10
+      },
+      "winner_pure": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -8.347238903520257e-06,
+        "adverse": -8.347238903520257e-06,
+        "flow": 2.8106672865967905e-08,
+        "loss": 8.347983880863088e-06,
+        "interaction": 7.449773428301251e-10
+      },
+      "winner": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "flow": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -8.3472389052753e-06,
+        "adverse": -8.3472389052753e-06,
+        "flow": 1.5657225458286852e-18,
+        "loss": 8.347983882623161e-06,
+        "interaction": 7.449773478639403e-10
+      },
+      "winner_flow": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "winner_more_ties": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "separated_Q": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 3.312033463286941e-06,
+        "adverse": -0.0007318817884682002,
+        "flow": -3.9145563706131465e-06,
+        "loss": 0.0007351938219314869,
+        "interaction": 3.3120334632869415e-06
+      },
+      "separated_L": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -8.347983880863091e-06,
+        "adverse": -8.34723890352026e-06,
+        "flow": 2.8106672847726015e-08,
+        "loss": 8.347983880863091e-06,
+        "interaction": 7.449773428302472e-10
+      },
+      "continuous_ranges": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -3.1415386820102523e-06,
+        "adverse": -8.34723890352026e-06,
+        "flow": 2.8106672865966244e-08,
+        "loss": 8.347983880863086e-06,
+        "interaction": 7.449773428282278e-10
+      },
+      "continuous_caps": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -3.6226781828074353e-06,
+        "largest_positive_pair": [
+          2,
+          9
+        ],
+        "largest_positive_pair_radii": [
+          [
+            1.1774100225154747,
+            1.4
+          ],
+          [
+            1.4,
+            1.65
+          ]
+        ],
+        "largest_positive_pair_value": 1.5795460466206835e-07
+      },
+      "continuous_caps_conditional": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -3.6286978717465203e-06,
+        "largest_positive_pair": [
+          2,
+          9
+        ],
+        "largest_positive_pair_radii": [
+          [
+            1.1774100225154747,
+            1.4
+          ],
+          [
+            1.4,
+            1.65
+          ]
+        ],
+        "largest_positive_pair_value": 1.5795460466206835e-07
+      }
+    }
+  },
+  {
+    "degree": 9,
+    "leakage_per_side_relative_to_m": 0.0001,
+    "radius": 2.4,
+    "atoms": 66,
+    "modes": {
+      "stability": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.910005685467031e-06,
+        "adverse": -4.910005685467031e-06,
+        "flow": 1.2014012420298445e-08,
+        "loss": 4.910275766724798e-06,
+        "interaction": 2.700812577664211e-10
+      },
+      "winner_pure": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.910005685467031e-06,
+        "adverse": -4.910005685467031e-06,
+        "flow": 1.2014012420298266e-08,
+        "loss": 4.910275766724798e-06,
+        "interaction": 2.700812577676544e-10
+      },
+      "winner": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "flow": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.910005686218076e-06,
+        "adverse": -4.910005686218076e-06,
+        "flow": 6.689070006444045e-19,
+        "loss": 4.910275767477236e-06,
+        "interaction": 2.700812591593905e-10
+      },
+      "winner_flow": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "winner_more_ties": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "separated_Q": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 7.678359049988089e-06,
+        "adverse": -0.0008490173522574015,
+        "flow": -5.095677227889107e-06,
+        "loss": 0.0008566957113073896,
+        "interaction": 7.678359049988087e-06
+      },
+      "separated_L": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.910275766724797e-06,
+        "adverse": -4.9100056854670275e-06,
+        "flow": 1.2014012547105506e-08,
+        "loss": 4.910275766724797e-06,
+        "interaction": 2.700812577697957e-10
+      },
+      "continuous_ranges": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 4.8240018494144e-06,
+        "adverse": -1.5895110422828836e-05,
+        "flow": 1.2473536296422893e-09,
+        "loss": 1.658659981961506e-05,
+        "interaction": 6.914893967862216e-07
+      },
+      "continuous_caps": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 4.370108962837429e-06,
+        "largest_positive_pair": [
+          16,
+          17
+        ],
+        "largest_positive_pair_radii": [
+          [
+            1.8,
+            2.4
+          ],
+          [
+            1.8,
+            2.4
+          ]
+        ],
+        "largest_positive_pair_value": 1.3172981626534825e-06
+      },
+      "continuous_caps_conditional": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 3.2873873038290694e-06,
+        "largest_positive_pair": [
+          38,
+          38
+        ],
+        "largest_positive_pair_radii": [
+          [
+            1.8,
+            2.4
+          ],
+          [
+            1.8,
+            2.4
+          ]
+        ],
+        "largest_positive_pair_value": 2.0476878618615958e-06
+      }
+    }
+  },
+  {
+    "degree": 9,
+    "leakage_per_side_relative_to_m": 0.0001,
+    "radius": 6.0,
+    "atoms": 108,
+    "modes": {
+      "stability": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.5832224097006156e-06,
+        "adverse": -4.5832224097006156e-06,
+        "flow": 7.99467449420845e-09,
+        "loss": 4.670208293246052e-06,
+        "interaction": 8.698588354543695e-08
+      },
+      "winner_pure": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.583222409709123e-06,
+        "adverse": -4.583222409709123e-06,
+        "flow": 7.994674521384848e-09,
+        "loss": 4.670208293304049e-06,
+        "interaction": 8.698588359492747e-08
+      },
+      "winner": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "flow": {
+        "status": 4,
+        "message": "(HiGHS Status 4: Error)"
+      },
+      "winner_flow": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "winner_more_ties": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "separated_Q": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 0.00027467834799336,
+        "adverse": -0.0007010609427578081,
+        "flow": -3.04624211711741e-06,
+        "loss": 0.0009757392907511681,
+        "interaction": 0.0002746783479933601
+      },
+      "separated_L": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.6063420163841136e-06,
+        "adverse": -4.606026241174245e-06,
+        "flow": 7.2565337238048505e-09,
+        "loss": 4.6063420163841136e-06,
+        "interaction": 3.1577520986941386e-10
+      },
+      "continuous_ranges": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 0.07364185026789043,
+        "adverse": -0.0006018462845778433,
+        "flow": -1.2940086098695976e-05,
+        "loss": 0.0008198947881191252,
+        "interaction": 0.00021804850354128182
+      },
+      "continuous_caps": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 0.0007658522074661872,
+        "largest_positive_pair": [
+          34,
+          34
+        ],
+        "largest_positive_pair_radii": [
+          [
+            3.2,
+            4.2
+          ],
+          [
+            3.2,
+            4.2
+          ]
+        ],
+        "largest_positive_pair_value": 0.0001539598326402937
+      },
+      "continuous_caps_conditional": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 0.0003688082083457281,
+        "largest_positive_pair": [
+          33,
+          34
+        ],
+        "largest_positive_pair_radii": [
+          [
+            3.2,
+            4.2
+          ],
+          [
+            3.2,
+            4.2
+          ]
+        ],
+        "largest_positive_pair_value": 7.007022780150124e-05
+      }
+    }
+  },
+  {
+    "degree": 9,
+    "leakage_per_side_relative_to_m": 0.01,
+    "radius": 1.65,
+    "atoms": 52,
+    "modes": {
+      "stability": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -8.363122059609447e-06,
+        "adverse": -8.363122059609447e-06,
+        "flow": 2.707082486135308e-08,
+        "loss": 8.36386704031719e-06,
+        "interaction": 7.449807077440092e-10
+      },
+      "winner_pure": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -8.363122059609447e-06,
+        "adverse": -8.363122059609447e-06,
+        "flow": 2.707082486135308e-08,
+        "loss": 8.36386704031719e-06,
+        "interaction": 7.449807077440092e-10
+      },
+      "winner": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "flow": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -8.363122061126934e-06,
+        "adverse": -8.363122061126934e-06,
+        "flow": 1.3138891630718595e-19,
+        "loss": 8.3638670420126e-06,
+        "interaction": 7.449808856625344e-10
+      },
+      "winner_flow": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "winner_more_ties": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "separated_Q": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 3.3120580761365133e-06,
+        "adverse": -0.0007327588352907977,
+        "flow": -0.000512211125673018,
+        "loss": 0.0007360708933669344,
+        "interaction": 3.3120580761365137e-06
+      },
+      "separated_L": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -8.36386704031719e-06,
+        "adverse": -8.363122059609447e-06,
+        "flow": 2.7070825181763472e-08,
+        "loss": 8.36386704031719e-06,
+        "interaction": 7.449807077451205e-10
+      },
+      "continuous_ranges": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -3.14143847341949e-06,
+        "adverse": -8.363194596855717e-06,
+        "flow": -0.0012939813136543538,
+        "loss": 8.363948082206502e-06,
+        "interaction": 7.534853507849777e-10
+      },
+      "continuous_caps": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -3.622575547149768e-06,
+        "largest_positive_pair": [
+          2,
+          9
+        ],
+        "largest_positive_pair_radii": [
+          [
+            1.1774100225154747,
+            1.4
+          ],
+          [
+            1.4,
+            1.65
+          ]
+        ],
+        "largest_positive_pair_value": 1.5795460466206835e-07
+      },
+      "continuous_caps_conditional": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -3.6286164360875453e-06,
+        "largest_positive_pair": [
+          2,
+          9
+        ],
+        "largest_positive_pair_radii": [
+          [
+            1.1774100225154747,
+            1.4
+          ],
+          [
+            1.4,
+            1.65
+          ]
+        ],
+        "largest_positive_pair_value": 1.5795460466206835e-07
+      }
+    }
+  },
+  {
+    "degree": 9,
+    "leakage_per_side_relative_to_m": 0.01,
+    "radius": 2.4,
+    "atoms": 66,
+    "modes": {
+      "stability": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.925888843028263e-06,
+        "adverse": -4.925888843028263e-06,
+        "flow": 1.0981900217703895e-08,
+        "loss": 4.926158926178901e-06,
+        "interaction": 2.7008315063848353e-10
+      },
+      "winner_pure": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.925888843028267e-06,
+        "adverse": -4.925888843028267e-06,
+        "flow": 1.0981900526791164e-08,
+        "loss": 4.9261589261789025e-06,
+        "interaction": 2.700831506364778e-10
+      },
+      "winner": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "flow": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.9258888436508305e-06,
+        "adverse": -4.9258888436508305e-06,
+        "flow": 8.380713386723499e-20,
+        "loss": 4.926158926866381e-06,
+        "interaction": 2.7008321554958626e-10
+      },
+      "winner_flow": {
+        "status": 4,
+        "message": "(HiGHS Status 0: Error)"
+      },
+      "winner_more_ties": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "separated_Q": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 7.678370109273827e-06,
+        "adverse": -0.0008498944126335631,
+        "flow": 0.0005133722782362172,
+        "loss": 0.0008575727827428368,
+        "interaction": 7.678370109273827e-06
+      },
+      "separated_L": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.9261589261789025e-06,
+        "adverse": -4.925888843028267e-06,
+        "flow": 1.0981900269440365e-08,
+        "loss": 4.9261589261789025e-06,
+        "interaction": 2.700831506368979e-10
+      },
+      "continuous_ranges": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 4.8240585116010055e-06,
+        "adverse": -1.5911063983586726e-05,
+        "flow": -2.8384729159480592e-05,
+        "loss": 1.66025632283172e-05,
+        "interaction": 6.914992447304732e-07
+      },
+      "continuous_caps": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 4.37017736413607e-06,
+        "largest_positive_pair": [
+          16,
+          17
+        ],
+        "largest_positive_pair_radii": [
+          [
+            1.8,
+            2.4
+          ],
+          [
+            1.8,
+            2.4
+          ]
+        ],
+        "largest_positive_pair_value": 1.3172981626525669e-06
+      },
+      "continuous_caps_conditional": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 3.2874497049179164e-06,
+        "largest_positive_pair": [
+          38,
+          38
+        ],
+        "largest_positive_pair_radii": [
+          [
+            1.8,
+            2.4
+          ],
+          [
+            1.8,
+            2.4
+          ]
+        ],
+        "largest_positive_pair_value": 2.0476878618615975e-06
+      }
+    }
+  },
+  {
+    "degree": 9,
+    "leakage_per_side_relative_to_m": 0.01,
+    "radius": 6.0,
+    "atoms": 108,
+    "modes": {
+      "stability": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.598757508583144e-06,
+        "adverse": -4.598757508583144e-06,
+        "flow": 7.037850010170329e-09,
+        "loss": 4.686187039339924e-06,
+        "interaction": 8.742953075677828e-08
+      },
+      "winner_pure": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.598757508583145e-06,
+        "adverse": -4.598757508583145e-06,
+        "flow": 7.037850010864226e-09,
+        "loss": 4.686187039339928e-06,
+        "interaction": 8.742953075678229e-08
+      },
+      "winner": {
+        "status": 2,
+        "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"
+      },
+      "flow": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.5987575088849745e-06,
+        "adverse": -4.5987575088849745e-06,
+        "flow": 1.7622917951695567e-14,
+        "loss": 4.686187039127442e-06,
+        "interaction": 8.742953024246821e-08
+      },
+      "winner_flow": {
+        "status": 4,
+        "message": "(HiGHS Status 0: Error)"
+      },
+      "winner_more_ties": {
+        "status": 4,
+        "message": "(HiGHS Status 0: Error)"
+      },
+      "separated_Q": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 0.000274678358995391,
+        "adverse": -0.0007019427811616702,
+        "flow": 0.0005133340886767071,
+        "loss": 0.0009766211401570613,
+        "interaction": 0.000274678358995391
+      },
+      "separated_L": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": -4.62222517583821e-06,
+        "adverse": -4.621909399166997e-06,
+        "flow": 6.22552651180288e-09,
+        "loss": 4.62222517583821e-06,
+        "interaction": 3.1577667121342626e-10
+      },
+      "continuous_ranges": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 0.07364185031417222,
+        "adverse": -0.0006018622396081107,
+        "flow": 0.0012940070889380956,
+        "loss": 0.0008199107515100496,
+        "interaction": 0.00021804851190193898
+      },
+      "continuous_caps": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 0.0007658522537490424,
+        "largest_positive_pair": [
+          34,
+          34
+        ],
+        "largest_positive_pair_radii": [
+          [
+            3.2,
+            4.2
+          ],
+          [
+            3.2,
+            4.2
+          ]
+        ],
+        "largest_positive_pair_value": 0.0001539598326402937
+      },
+      "continuous_caps_conditional": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "value": 0.00036880825462813106,
+        "largest_positive_pair": [
+          33,
+          34
+        ],
+        "largest_positive_pair_radii": [
+          [
+            3.2,
+            4.2
+          ],
+          [
+            3.2,
+            4.2
+          ]
+        ],
+        "largest_positive_pair_value": 7.007022780150124e-05
+      }
+    }
+  }
+]
