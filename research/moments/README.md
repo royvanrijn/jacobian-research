@@ -1619,6 +1619,9 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Balanced three-cell Plurality Is Stablest through correlation 7/8 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMPLETE_POLAR_BAND_080.md) |
 | Retaining a single physical D875 probe through 9/10 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_ANGULAR_DIAGONAL.md) |
 | Directed four-coordinate two-probe angular comparison at 9/10 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_ANGULAR_DIAGONAL.md) |
+| Directed sixth D875 angular chord through correlation 351/400 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_ANGULAR_CHORDS.md) |
+| Balanced three-cell Plurality Is Stablest through correlation 351/400 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMPLETE_POLAR_BAND_080.md) |
+| Directed projected two-probe D875 comparison at correlation 22/25 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_ANGULAR_DIAGONAL.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

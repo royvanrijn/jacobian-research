@@ -179,7 +179,8 @@ def verify_d850_intermediate_reserves():
                        for rate, probe, radius, _ in ENDPOINTS if probe == "850"}
 
 
-def verify_annular_gram(rate, degree, vector, tau, weights, tail_cap, fine):
+def verify_annular_gram(rate, degree, vector, tau, weights, tail_cap, fine,
+                        additional_penalties=()):
     assert weights[0][0] == 0
     assert all(lo < hi for (lo, _), (hi, _) in zip(weights, weights[1:]))
     assert all(tail_cap < c <= 1 for _, c in weights)
@@ -198,6 +199,9 @@ def verify_annular_gram(rate, degree, vector, tau, weights, tail_cap, fine):
     gram, _ = sharp_gram(weighted, rate, degree)
     precision = arb_mat([[int(i == j) for j in range(degree)] for i in range(degree)])
     precision -= enclose(tau) * vector * vector.transpose()
+    for penalty, probe in additional_penalties:
+        assert penalty >= 0
+        precision -= enclose(penalty) * probe * probe.transpose()
     positive_pivots(precision)
     return positive_pivots(precision.inv() - gram)
 

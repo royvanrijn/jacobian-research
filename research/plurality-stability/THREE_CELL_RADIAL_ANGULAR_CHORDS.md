@@ -734,3 +734,51 @@ the full closed slab for every nonconstant width profile.
 · [Endpoint and phase inputs](three_cell_radial_angular_d875_fifth.json.xz)
 
     OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_radial_angular_d875_fifth.py --workers 8
+
+## The sixth D875 slab through \(0.8775\)
+
+The D875 probe is held fixed on \([.875,.8775]\). The
+point cover at \(.8775\) has 318 exterior triangles and 17
+inner leaves, with handoff radius \(.020\) and a directed
+exterior deficit greater than \(10^{-5}\). The cover uses
+47 angular prices and 11 annular sharp-row schedules. The
+Dirichlet price uses 13 angular frequencies, and the radial
+secant evaluation uses polar degree 84 and diagonal degree 72
+on each exterior triangle. For the width interpolation,
+split the dyadic curvature multiply into quotient and remainder
+before rounding upward. This keeps the same upper bound and
+permits larger oscillations of the phase prices.
+
+For the local comparison use the signed expansion and the
+weighted Gamma residuals of the fifth slab. The inner checker
+retains 56 diagonal polar degrees, uses a width lattice of
+mesh \(1/420\), and applies the small-width Taylor estimate on
+the centered label ball of radius \(7/200\). Across the whole
+slab the \(.875\) sharp row allows \((c,\tau)=(.865,.64)\).
+Five slabs of length \(.0005\) verify strict negativity up to
+\(|\beta|=.008\), with the zero moment handled by the radial
+bound. At the endpoint \(.8775\), the fine sharp row gives
+\((c,\tau)=(.8579,.66)\). The six overlapping local comparisons
+verify relative deficits greater than \(.020\) on
+\(.008\le|\beta|\le.018\) and \(.0124\) on
+\(.018\le|\beta|\le.020\).
+
+The subtracted \(.875\) row uses coefficient \(.06\) on
+\(t\le18\). Its degree-48 Gram verifies a rank-one bound with
+\(\tau=.6168\) and a finite coefficient of \(.9999516\).
+The tail is below \(.00004834\). For any adverse profile with
+\(|\beta|\ge.008\), the resulting relative curvature bound is
+\(X_r''\ge-5094|\beta|^2\). The chord charge is therefore
+\(.01591875\) in units of \(|\beta|^2\). On \([.008,.016]\),
+the left relative deficit is \(.009\). On \([.016,.020]\),
+the left absolute deficit \(14.1\cdot10^{-6}\) supplies the
+relative deficit \(14.1\cdot10^{-6}/.020^2\). Both join the
+right relative deficit by the square-root reserve criterion. The absolute chord with curvature cap \(3.86\)
+joins the two exterior covers beyond \(.020\). Hence the
+strict width comparison holds throughout the closed sixth
+slab, except for the constant balanced width profile.
+
+[Sixth-slab checker](check_three_cell_radial_angular_d875_sixth.py)
+· [Endpoint and phase inputs](three_cell_radial_angular_d875_sixth.json.xz)
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_radial_angular_d875_sixth.py --workers 8

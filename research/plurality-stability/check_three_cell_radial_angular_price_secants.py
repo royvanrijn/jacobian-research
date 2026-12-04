@@ -239,11 +239,14 @@ def certify_price(args):
             dual_scale=2**24
             mesh_scale=int(((mesh*mesh/8)*dual_scale).upper().ceil().unique_fmpz())
             B=[]
+            assert 0 < mesh_scale < dual_scale
             for row in curvature_coeffs:
-                assert sum(abs(x).upper() for x in row) < arb(2)**10
                 maxbend=np.maximum(dot_upper(row,curvatures),0)
-                assert int(maxbend.max())*mesh_scale+dual_scale < 2**61
-                B.append((maxbend*mesh_scale+(dual_scale-1))//dual_scale)
+                # The quotient product is bounded by maxbend and the
+                # remainder product is bounded by dual_scale squared.
+                quotient,remainder=np.divmod(maxbend,dual_scale)
+                B.append(quotient*mesh_scale+
+                         (remainder*mesh_scale+(dual_scale-1))//dual_scale)
             assert all(max(abs(int(x.min())),abs(int(x.max())))+int(y.max()) < 2**61
                        for x,y in zip(H,B))
             maximum=arb(int(np.max(sum((a+b)[v] for a,b,v in zip(H,B,grid)))))/TABLE_SCALE**2

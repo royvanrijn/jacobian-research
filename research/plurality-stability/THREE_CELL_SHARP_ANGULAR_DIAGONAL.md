@@ -344,3 +344,72 @@ annular weight, with both squared-moment terms retained.
 · [Exact box and prices](three_cell_radial_angular_d900_two_probe.json.xz)
 
     OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_radial_angular_d900_two_probe.py
+
+### Eliminating a projected D875 box at \(0.880\)
+
+At \(r=22/25\), take the physical D875 probe \(\varphi_1\) and a second
+physical probe \(\varphi_2\). Both use the reference rate \(7/8\); the
+directed verifier transports their coefficient vectors into the
+\(r\)-weighted Laguerre basis. Write
+\[
+ b_j=\int\varphi_j(t)(p(t)-p_*)\,d\nu(t)=(x_j,y_j-x_j,-y_j).
+\]
+The usual Gaussian balance condition is included in every priced
+comparison. The conclusion holds for every second moment arising from the same
+balanced profile.
+
+Fix a rectangle \(B\) for the first two label coordinates \((x_1,y_1)\)
+and a desired absolute gain reserve \(\epsilon>0\). For any candidate
+profile having gain at least \(-\epsilon\), apply a price using an
+annular rank-one radial bound with coefficient \(\tau_1\). Retain a
+second-probe price \(q\) while its radial quadratic coefficient is
+zero. This gives
+\[
+ -\epsilon\le X\le
+ C(q)+\tau_1|b_1|^2+\eta_1\cdot b_1+\eta_2\cdot b_2.
+\]
+Use either \(\eta_2=(k,0,0)\), which gives \(kx_2\), or
+\(\eta_2=(0,0,-k)\), which gives \(ky_2\). Directed integration gives
+an upper enclosure \(C(q)\). The upper bound \(U(q;B)\) for the first
+three terms follows by evaluating the convex quadratic at the four
+vertices of \(B\).
+
+For each coordinate, positive \(k\) gives the lower bound
+\((-\epsilon-U(q;B))/k\), and negative \(k\) gives the upper bound
+with the same expression. Intersect the two signed bounds for each
+coordinate. This yields a second-moment rectangle \(D(B,\epsilon)\)
+for every candidate with gain at least \(-\epsilon\). These
+conditional bounds are sharper than projecting the balanced width
+simplex alone because the same angular price remains inside the test.
+
+For the separate final price retain the radial correction
+\[
+ \tau|b_1|^2+\delta|b_2-\alpha b_1|^2,\qquad
+ \tau,\delta>0.
+\]
+If \(u_1,u_2\) are the transported Laguerre probe vectors, its
+precision matrix is
+\[
+ I-\tau u_1u_1^{\mathsf T}
+    -\delta(u_2-\alpha u_1)(u_2-\alpha u_1)^{\mathsf T}.
+\]
+The same exact annular Gram test applies using this positive definite
+matrix. The upper angular price includes the original two linear
+terms \(\eta_j\cdot b_j\). As the joint quadratic is convex in
+\((x_1,y_1,x_2,y_2)\), evaluating all sixteen vertices of
+\(B\times D(B,\epsilon)\) suffices. If every vertex bound is below
+\(-\epsilon\), no candidate in the projected rectangle \(B\) can
+have gain at least \(-\epsilon\).
+
+At \(r=22/25\) the directed proof closes
+\[
+ \left|(x_1,y_1)-(0.253666667,0.140233332)\right|_\infty
+ \le 419/20000
+\]
+with absolute deficit greater than \(26\cdot10^{-6}\). The calculation uses four signed strip prices and one joint price.
+
+
+[Directed projected checker](check_three_cell_radial_angular_d875_projected_088.py)
+· [Prices, probes and rectangle](three_cell_radial_angular_d875_projected_088.json.xz)
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_radial_angular_d875_projected_088.py --workers 3

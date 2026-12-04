@@ -14,7 +14,6 @@ from check_three_cell_weighted_dv6_local_basin import enclose, moments, tail_bou
 
 ctx.prec=140
 N=16
-ND=32
 C=arb(153)/200
 TAU=arb(6781)/10000
 Q=arb(1)
@@ -31,8 +30,6 @@ PI=arb.pi()
 ZERO=arb(0)
 ONE=arb(1)
 D_FREQ=[arb([1,.5,-.5,-1,-.5,.5][j%6]) for j in range(1,N+1)]
-SHP=[ONE+arb(j)/2 for j in range(1,max(N,ND)+1)]
-PAT=[[(m-1,arb(comb(n,(n-m)//2))*arb(2)**(1-n)) for m in range(1+(n%2==0),n+1,2)] for n in range(1,max(N,ND)+1)]
 
 
 def load_case(lo, hi, data, probe=None, radial_row=None, signed_remainder=False):
@@ -80,9 +77,19 @@ def load_case(lo, hi, data, probe=None, radial_row=None, signed_remainder=False)
     assert all(type(x) is int for x in data["steps_numerator"])
     STEPS=[arb(j)/data["steps_denominator"] for j in data["steps_numerator"]]
 
-def configure_width_grid(count, half_width):
+def configure_width_grid(count, half_width, diagonal_degrees=32):
+    global ND, SHP, PAT, D_SCALE
     global M, WIDTH, GRID_COST_MAT, GRID_PRICE_MAT, GRID_SQUARE, GRID_VAR, I, J, K
     assert count > 0 and count % 6 == 0 and 0 < half_width < Fraction(1, 3)
+    assert diagonal_degrees >= N
+    ND = diagonal_degrees
+    SHP = [ONE+arb(j)/2 for j in range(1,ND+1)]
+    PAT = [
+        [(m-1,arb(comb(n,(n-m)//2))*arb(2)**(1-n))
+         for m in range(1+(n%2==0),n+1,2)]
+        for n in range(1,ND+1)
+    ]
+    D_SCALE = [arb(2)**n*SHP[n-1].gamma()/factorial(n) for n in range(1,ND+1)]
     M = count
     WIDTH = enclose(half_width)
     GRID_Z=[arb(j)/M-ONE/3 for j in range(M+1)]
@@ -202,9 +209,6 @@ def gram_data(rlo,rhi):
         WO.append(wo)
     base=TAU-GAMMA+sum(b*f*(s-u*u) for b,f,s,u in zip(bb,factors,second,means))-residual
     return kmin,kmax,means,base,WI,WO
-
-D_SCALE=[arb(2)**n*SHP[n-1].gamma()/factorial(n) for n in range(1,ND+1)]
-
 
 def signed_small_width_terms(x, xlo, xhi, ulo, uhi, is_origin, kmin, kmax, phase, W, tangent, diagonal):
     """Lower cost and upper response for centered widths of norm at most WIDTH."""

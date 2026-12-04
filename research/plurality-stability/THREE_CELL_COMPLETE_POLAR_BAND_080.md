@@ -1,6 +1,6 @@
-# Balanced three-cell simplex optimality through correlation \(7/8\)
+# Balanced three-cell simplex optimality through correlation \(351/400\)
 
-For every \(d\ge2\) and \(0<r\le7/8\), the regular three-cell
+For every \(d\ge2\) and \(0<r\le351/400\), the regular three-cell
 Gaussian simplex maximizes \(r\)-noise stability among ordinary balanced
 measurable partitions of \(\mathbb R^d\).
 Equality holds only up to orthogonal transformations, label
@@ -113,7 +113,7 @@ curvature bound and the three directed chord inequalities close
 
 [Annular covers and the second probe change](THREE_CELL_RADIAL_ANGULAR_CHORDS.md#continuous-comparison-through-085-with-the-third-probe)
 
-## The next five chords through \(7/8\)
+## The next six chords through \(351/400\)
 
 The transported D850 inner witness excludes the complementary
 small D875 moments throughout \([.850,.855]\). On the second
@@ -130,11 +130,16 @@ the two directed outer covers at \(0.870\). The fifth join
 uses a weighted residual for several angular variances and
 two inner interpolation points. Together with the directed
 outer cover at \(0.875\), these comparisons exhaust the
-remaining slab and give the endpoint \(7/8\).
+fifth slab. The sixth chord retains the D875 probe and uses
+the finer signed-width comparison on \([.875,.8775]\). The
+inner, relative and absolute comparisons cover the full slab
+with the exterior reserve beyond moment radius \(.020\) at
+\(.8775\).
 
 [Complete D875 endpoint covers and chords](THREE_CELL_RADIAL_ANGULAR_CHORDS.md#d875-endpoint-covers-through-0865)
 · [The fourth slab](THREE_CELL_RADIAL_ANGULAR_CHORDS.md#the-fourth-d875-slab-through-0870)
 · [The fifth slab](THREE_CELL_RADIAL_ANGULAR_CHORDS.md#the-fifth-d875-slab-through-0875)
+· [The sixth slab](THREE_CELL_RADIAL_ANGULAR_CHORDS.md#the-sixth-d875-slab-through-08775)
 
 ## Gaussian and voting consequences
 
@@ -161,10 +166,10 @@ to the fixed positive rates under consideration and to every
 balanced three-cell maximizer. They reduce the Gaussian inequality
 and equality in every \(d\ge2\) to the planar statements.
 The established lower interval reaches \(197/250\), so its union
-with the new band includes every \(0<r\le7/8\).
+with the new band includes every \(0<r\le351/400\).
 
 The Isaksson–Mossel transfer applies pointwise at a fixed correlation.
-For every \(0<r\le7/8\) and every additive error \(\varepsilon>0\),
+For every \(0<r\le351/400\) and every additive error \(\varepsilon>0\),
 a balanced three-choice rule on uniform independent votes whose
 per-voter influences are below a threshold depending on \(r\) and
 \(\varepsilon\) has stability at most the limiting plurality
@@ -177,7 +182,7 @@ in Lemma 7.3.
 · [Heilman–Tarter, Theorem 1.9](https://doi.org/10.1017/fms.2021.56)
 · [Isaksson–Mossel, Theorem 1.10](https://arxiv.org/abs/0903.3362)
 
-Beyond \(0.875\), the sharp angular diagonal
+Beyond \(0.8775\), the sharp angular diagonal
 gives a two-coordinate radial reduction through \(0.91\) and a
 four-coordinate reduction through \(0.95\). These comparisons
 still leave distant profiles with nonzero radial moments in the
