@@ -202,7 +202,16 @@ def verify_annular_gram(rate, degree, vector, tau, weights, tail_cap, fine):
     return positive_pivots(precision.inv() - gram)
 
 
-def verify_endpoint(record, expected, edges, workers, physical_probe=None):
+
+def evaluate_price(job):
+    secant, args = job
+    if secant:
+        from check_three_cell_radial_angular_price_secants import certify_price as certify_secant
+        return certify_secant(args)
+    return certify_price(args)
+
+
+def verify_endpoint(record, expected, edges, workers, physical_probe=None, extra_covers=()):
     r, probe, local_radius, deficit = expected
     rate, tau, tail = (Fraction(record[k]) for k in ("rate", "tau", "tail"))
     radius, reserve = Fraction(local_radius), Fraction(deficit)
@@ -219,25 +228,29 @@ def verify_endpoint(record, expected, edges, workers, physical_probe=None):
     pivots = [verify_annular_gram(rate, degree, vector, tau, schedule, tail, fine)
               for schedule in schedules]
     prices = record["prices"]
-    needed = sorted({str(idx) for _, idx in record["accepted"]})
+    covers = ((record, radius, reserve), *extra_covers)
+    needed = sorted({str(idx) for cover, _, _ in covers for _, idx in cover["accepted"]})
     jobs = []
     for idx in needed:
         price = prices[idx]
         args = (rate, rate, edges, idx, price, schedules[price["row"]],
                 Fraction(1), True, fine, (probe_rate, direction))
-        if "resolution" in price:
-            args += (tuple(price["resolution"]),)
-        jobs.append(args)
+        resolution = price.get("resolution")
+        secant = bool(resolution and resolution[0] == "secant")
+        if resolution is not None:
+            args += (tuple(resolution[1] if secant else resolution),)
+        jobs.append((secant, args))
     if workers == 1:
-        bounds = dict(map(certify_price, jobs))
+        bounds = dict(map(evaluate_price, jobs))
     else:
         with ProcessPoolExecutor(workers) as pool:
-            bounds = dict(pool.map(certify_price, jobs))
-    bound = verify_tree(record, prices, bounds, tau, radius, caps)
-    assert bound < -reserve, (rate, bound, reserve)
-    print("endpoint", rate, "margin", float(-bound),
-          "radial pivot", float(min(pivots)), "outer leaves", len(record["accepted"]),
-          "local leaves", len(record["local"]), flush=True)
+            bounds = dict(pool.map(evaluate_price, jobs))
+    for cover, radius, reserve in covers:
+        bound = verify_tree(cover, prices, bounds, tau, radius, caps)
+        assert bound < -reserve, (rate, radius, bound, reserve)
+        print("endpoint", rate, "radius", radius, "margin", float(-bound),
+              "radial pivot", float(min(pivots)), "outer leaves", len(cover["accepted"]),
+              "local leaves", len(cover["local"]), flush=True)
 
 
 def verify_connected_chords():

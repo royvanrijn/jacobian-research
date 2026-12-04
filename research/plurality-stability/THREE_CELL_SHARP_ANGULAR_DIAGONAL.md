@@ -287,3 +287,60 @@ in the four moment coordinates.
 
 [Directed two-probe Gram](check_three_cell_high_rate_radial_transport.py)
 · [Dyadic second direction](three_cell_sharp_angular_diagonal.json)
+
+### Keeping D875 above \(0.875\)
+
+The original D875 physical probe also gives directed rank-one
+comparisons on the five slabs from \(.875\) to \(.900\).
+This permits a fixed probe across the slab \([.875,.880]\)
+and delays the transition to D900 when advantageous. In
+particular, the adverse energy bound \(\tau/(1-c)\) on that
+first slab is below \(5.470\) with D875 and above \(5.87\)
+with the stated D900 coefficients.
+
+| Rate slab | \(\tau\) | \(c\) |
+| --- | ---: | ---: |
+| \([.875,.880]\) | .6746 | .87665418 |
+| \([.880,.885]\) | .735 | .894085149 |
+| \([.885,.890]\) | .8148 | .911236737 |
+| \([.890,.895]\) | .9252 | .928071594 |
+| \([.895,.900]\) | 1.0895 | .944558987 |
+
+The finite coefficient and absolute radial tail cap for
+each slab are in the exact input. The angular comparison
+still requires the endpoint prices and the relative region.
+
+[Directed D875 transport](check_three_cell_high_rate_radial_transport.py)
+· [Exact slab inputs](three_cell_sharp_angular_diagonal.json)
+
+### A two-probe angular comparison at \(0.90\)
+
+For the two physical probes at \(r=9/10\), write each
+centered label vector as \(\beta_j=(x_j,y_j-x_j,-y_j)\).
+The following box was selected from a difficult sample of
+the angular price optimization. Each of the four coordinates
+has half-width \(1011/100000\) around its own center.
+
+| Coordinate | Center |
+| --- | ---: |
+| \(x_1\) | \(29598001/125000000\) |
+| \(y_1\) | \(165768159/10^9\) |
+| \(x_2\) | \(101775203/10^9\) |
+| \(y_2\) | \(94776117/10^9\) |
+
+An annular weight and two moment prices retain both probes
+in (RP5). The label-specific radial response polynomial
+has dyadic coefficients obtained by summing the products of
+the two dyadic probe vectors with their two label prices.
+Use this combined polynomial in the radial secants and in
+the Gaussian tail of the support integral. The resulting
+bound is convex in the four moment coordinates. The
+checker verifies it at the vertices of the full box and
+gives \(X_{9/10}<-3\cdot10^{-6}\) throughout.
+It checks the weighted degree-48 radial Gram for this same
+annular weight, with both squared-moment terms retained.
+
+[Directed two-probe angular checker](check_three_cell_radial_angular_d900_two_probe.py)
+· [Exact box and prices](three_cell_radial_angular_d900_two_probe.json.xz)
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_radial_angular_d900_two_probe.py

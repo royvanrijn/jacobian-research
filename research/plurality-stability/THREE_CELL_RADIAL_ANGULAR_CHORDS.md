@@ -440,3 +440,297 @@ The directed relative deficit exceeds \(0.0188\) on
 \([.023,.025]\), with price scale \(0.92\) on the last bin.
 The absolute outer chord, the relative middle chord and the
 common inner estimate exhaust all moments.
+
+## The fourth D875 slab through \(0.870\)
+
+At \(r=.870\), verify the sharp fine row with Laguerre degree
+48 and the same D875 physical probe. The annular prices give
+two complete covers of the ordered moment polygon.
+
+| Radius of the inner triangles | Outer triangles | Inner triangles | Outer deficit lower bound |
+| --- | ---: | ---: | ---: |
+| \(.025\) | 281 | 48 | \(12.5\cdot10^{-6}\) |
+| \(.023\) | 269 | 57 | \(5.9\cdot10^{-6}\) |
+
+Above radius \(0.025\), the absolute chord with cap \(3.53\)
+and left reserve \(16\cdot10^{-6}\) applies throughout
+\([.865,.870]\). The second cover extends strictness at the
+right endpoint below radius \(0.025\).
+
+### The smaller relative curvature charge
+
+For \(t\le18\), subtract \(.06\sqrt t\) from the sharp
+\(.865\) diagonal row \(d_\ell(t)\). Leave the row intact
+for \(t>18\). On each constant piece below the cutoff use
+a piecewise constant lower enclosure of the subtracted row,
+splitting the piece in \(1+\lfloor 8(b-a)\rfloor\) parts
+and using the right endpoint for \(\sqrt t\). On the origin
+piece subtract \(.06\) from the coefficient of \(\sqrt t\).
+The directed radial bound with finite coefficient \(.999978\),
+total coefficient \(1\), and \(\tau=.5957\) shows that a profile
+adverse on the slab satisfies
+\[
+  .06\int_{t\le18}\sqrt t\,|p-b|^2\,d\nu
+       \le .5957|\beta|^2 .
+\]
+The remaining integral is at most \((2/3)\Gamma(3/2,18)\).
+
+Use the same curvature derivation as for the third slab,
+keeping the signs when combining \(H_s\) and \(sH_{ss}\).
+In units of \(\sqrt t/(1-r^2)^{5/2}\), the derivative is
+\(3rH_s+sH_{ss}/r\). Its first term contains
+\[
+ \bigl(3r-6(r+1/r)y^2+4y^4/r\bigr)e^{-y^2}.
+\]
+The absolute extrema are bounded by the value at zero and the
+two positive critical points of this quadratic times the
+exponential in \(y^2\). The second term is
+\[
+ 2s e^{-s^2}\bigl[(1-2a)/r-3ra+2a^2s^2/r\bigr].
+\]
+The bracket is convex in \(a\in[0,1]\), so its upper bound
+follows from the endpoints and its lower bound is
+\(-1/r-3r\). This gives a directed angular coefficient below
+\(428.202\) on the slab. Combining it with the subtracted
+row and the cutoff tail gives
+\(X_s''\ge-4252|\beta|^2\) for any adverse profile with
+\(|\beta|\ge.0092\), for all \(s\) on this slab.
+
+### Signed small-width phase bounds
+
+For \(\sum_i z_i=0\) in the three-label plane, let \(P\)
+denote orthogonal projection onto that plane and take powers
+componentwise. The identities
+\[
+ P(z^3)=|z|^2z/2,\qquad
+ |P(z^2)|=|z|^2/\sqrt6,\qquad
+ \sum_i z_i^4=|z|^4/2
+\]
+follow from the cubic polynomial with roots \(z_1,z_2,z_3\).
+In the small-width part of the phase-price support, use
+Taylor expansion of \(\sin(m\pi p_i)/(m\pi)\) through the
+cubic. The centered cubic adds to the linear term as a
+multiple of \(z\), and the quadratic response is bounded
+using the displayed norm. The sum of the fourth-order
+remainders is bounded using \(\|z^4\|_2\le |z|^4/2\).
+
+In the diagonal cost, keep its cubic coefficient
+\(\pi\sqrt3 K'_x(-1/2)/3\) and add the cubic from the
+first-harmonic residual \(W\). The quadratic and cubic
+coefficients of that residual are \(W/4\) and
+\(-W\pi\sqrt3/4\). For the fourth-order error, use
+\(|K'_x|\le\sqrt{\pi x}e^{-x}\) and
+\(|K''_x|\le4xe^{-x}\) for nonpositive cosine. The sine
+remainder in the residual has norm at most
+\(\pi^2|z|^3/(6\sqrt3)\) by
+\(\sum_i z_i^6\le |z|^6/3\).
+These estimates bound the remainder on the small-width region
+\(|z|\le.04\), where all intermediate cosines are nonpositive.
+The directed width grid covers the complementary region.
+
+The two exact phase witnesses with weighted first-harmonic
+residual use the hybrid lower row with old prefix \(t<.20\).
+The band, midpoint and right-endpoint radial coefficients
+are respectively \(.891,.863,.882\), all with \(\tau=.70\).
+The common small radius \(.0092\) directs a relative deficit
+above \(.012\) on five successive \(.001\) slabs.
+At \(r=.8675\) the directed annuli pay relative deficit
+\(.022\) from \(.0092\) to \(.025\). At \(r=.870\) they pay
+relative deficit \(.001\) through radius \(.023\), and the
+second outer cover supplies a strict bound through \(.025\).
+Each half-length chord on this intermediate region charges
+less than \(.01329|\beta|^2\), so the midpoint reserve alone
+suffices. The small-radius, relative and absolute comparisons
+therefore join the entire fourth slab.
+
+### Directed pointwise radial secants
+
+At a fixed rate, a second directed enclosure integrates the local
+price support from (RP5) using radial secants. It uses the same radial
+compression (SD5) and angular Dirichlet form (RP4).
+
+Let t=u², so dν(t)=2u exp(−u²)du. Split the radial integration interval
+at the original step probes, the sharp radial row boundaries, and all
+annular weight boundaries. Add a uniform u grid. On each resulting
+interval [a,b], let V(u,p) be the local expression with the diagonal
+sum truncated by (DV7); write p_i=1/3+z_i. The truncation discards
+nonpositive terms, so V is an upper bound on the local expression.
+A width bound for points where the **full** local expression is positive
+can still use the full sharp lower diagonal row. In particular use the
+canonical width-radius bound with any interval enclosure of the local
+linear price and angular scores and with the interval lower bound on
+(1-c)d*. The truncated score may then be maximized over that width box.
+It vanishes at balanced widths, so its restricted maximum is
+nonnegative.
+
+For all retained p suppose \partial_u² V(u,p) ≥ −L. Subtracting the
+quadratic \(L(u-a)(b-u)/2\) gives a convex function of u, so
+\[
+ V(u,p)\le
+ \frac{b-u}{b-a}\sup_{p'} V(a,p')
+ +\frac{u-a}{b-a}\sup_{p'}V(b,p')
+ +\frac{L}{2}(u-a)(b-u).
+\]
+Its integral is bounded by the endpoint support bounds weighted by the
+exact integrals of the linear interpolation weights. The last term
+costs at most \(L(b-a)^2\nu([a²,b²])/8\). The weight computation uses
+\(\int 2u²e^{-u²}du=-u e^{-u²}+\sqrt{\pi}\operatorname{erf}(u)/2\).
+
+The radial energy term contributes no curvature on a panel, because
+the sharp-row minorant is either affine in u or constant on each of
+its prescribed pieces. The residue from the radial moment price
+uses the second derivative of the polynomial \(\varphi(u²)\).
+The diagonal weights and angular price densities use
+\[
+ g_n(u)=\Gamma(1+n/2)(2\sqrt\kappa\,u)^n e^{-\kappa u²}/n! .
+\]
+They obey \(g_{n+2}=2\kappa u² g_n/(n+1)\) and
+\[
+ g_n''=2\kappa\{ n g_{n-2}-(2n+1)g_n+(n+1)g_{n+2}\},
+\]
+where the first term is zero at n=1. Use interval bounds obtained
+from the endpoints and unimodal peak at \(\kappa u²=n/2\).
+A bound on \(\sum |z_i|\) is min(4/3,3R) when the local width radius R
+is finite. The mean-value bounds on the variation of \(\sin²(mπp_i)\)
+and \(\sin(mπp_i)\) from balanced width are respectively capped by 1
+and 2 and linear in \(|z_i|\) with constant mπ. These establish
+the implemented bound L for the full retained width set.
+The tail beyond t=16 and the exact Dirichlet variance charges are
+taken from the existing checker.
+
+#### Signed width interpolation
+
+At a fixed radial boundary, use the canonical dyadic grid on the
+width simplex, intersected with a symmetric width cube if required.
+For a grid vertex p, coordinate i, let L_i(p_i) be the positive part
+of an upper bound on minus the width second derivative on the
+union of its two neighboring width intervals. Both derivatives are
+computed from the actual local objective. In particular the positive
+radial second derivative 2c d* enters with a minus sign. Cosine and
+sine extrema are enclosed at endpoints and periodic turning points.
+
+Every usual grid triangle is supported on one grid interval in each
+label coordinate. The interpolation error of a scalar twice
+differentiable function with second derivative at least −L is bounded
+by \(L \,\mathrm{mesh}^2/8\) on such an interval. Each vertex of
+the grid triangle uses a bound L_i at least as large as the
+supremum of the negative curvature across that common interval.
+Adding the interpolation inequalities in all three labels and
+taking the barycentric average therefore bounds the objective at
+any width by
+\[
+ \max_v\left[V(u,v)+\frac{\mathrm{mesh}^2}{8}
+                         \sum_i L_i(v_i)\right].
+\]
+The support stays joint in all three labels. The implementation uses
+outward dyadic rounding when multiplying the vertex penalty by
+the squared mesh and explicitly checks the intermediate integer
+bounds before multiplication. It visits both one-sided endpoints at
+a breakpoint with discontinuous annular weights or angular probes.
+
+
+[Fourth-slab checker](check_three_cell_radial_angular_d875_fourth.py)
+· [Two outer covers and phase inputs](three_cell_radial_angular_d875_fourth.json.xz)
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_radial_angular_d875_fourth.py --workers 7
+
+## The fifth D875 slab through \(0.875\)
+
+The right endpoint cover at \(\rho=7/8\) consists of 304
+outer and 28 inner triangles with handoff radius \(.016\).
+The directed outer deficit exceeds \(14.1\cdot10^{-6}\).
+The comparison on \([.870,.875]\) keeps the D875 probe and
+uses the fine sharp radial rows at \(.870,.8725,.8718\),
+and \(.875\). Their verified pairs \((c,\tau)\) are
+\((.8591,.6272)\), \((.848,.62)\), \((.8468,.62)\), and
+\((.8509,.6186)\). The first is valid on the entire slab.
+The other rows are used at their corresponding points.
+Each check includes the degree-48 radial tail.
+
+### Weighted residuals for several Gamma measures
+
+In (RP10), keep the same Dirichlet square decomposition and
+step witness \(Z\). For each kept polar degree \(n\), choose
+a core \(I_n\) and a common disjoint tail \(J\). Apply the
+weighted variance bound with measure \(\mu_n\), core \(I_n\),
+and tail \(J\). Thus \(F_n=\eta\) on \(I_n\), \(F_n=1\)
+in the middle, and
+\[
+  F_n=\frac{\mu_n(J)}{\mu_n(J)-\mu_n(I_n)(1/\eta-1)}
+  \quad\text{on }J .
+\]
+Each denominator is strictly positive in the directed test.
+These bounds are applied to the residual
+\(g=h_{mi}-s d_m e_i Z\) with the appropriate measure \(\mu_n\).
+In the notation of (DV7), the resulting weight for frequency
+\(m\) is
+\[
+ W_m(t)=\sum_{n} q^\oplus_{n,m}a_n(x)(1-F_n(t)).
+\]
+Here \(a_n\) is the local polar density coefficient and the
+sum uses only the degrees included in the weighted extraction.
+In (RP10), the cost acquires \(\sum_{m,i}W_m h_{mi}^2\),
+the angular response uses \(g_m-W_m Z\), and the fixed
+phase coefficient subtracts \(\sum_m d_m^2\int W_m Z^2\,d\nu\).
+The eight or ten weighted degrees depend on the exact witness.
+The original Dirichlet test still retains degrees through 16.
+
+In the signed small-width expansion for frequency \(m\),
+let \(d_m=\cos(m\pi/3)\),
+\(q_m=-m\pi\sin(m\pi/3)/2\), and
+\(R_m=(m\pi)^2/(6\sqrt3)\).
+The new terms add \(W_m d_m^2\) to the quadratic coefficient
+and \(2W_m d_m q_m\) to the cubic. The remaining error in
+the cost is at most \(|z|^4\) times
+\[
+ \sum_m \left(
+  2|W_m d_m|R_m+
+  \max(0,-W_m)\bigl(|q_m|/\sqrt2+R_m|z|\bigr)^2
+ \right).
+\]
+This follows from the centered power identities and the bound
+\(R_m|z|^3\) on the norm of the third-order sine remainder.
+The width rounding uses extra curvature \(6\sum_m|W_m|\)
+because each squared sine departure is divided by
+\((m\pi)^2\). The radial tail charges the same residual
+weights using the decreasing polar coefficients there.
+
+### Joining the whole slab
+
+The subtracted row on \(t\le18\) with coefficient \(.06\)
+now starts with the \(.870\) sharp row. Its degree-48
+Gram bound has \(\tau=.6107\) and finite level \(.999962\).
+The radial tail is below \(.000037044\). The signed kernel
+curvature coefficient is below \(471.445\). For any
+adverse profile with \(|\beta|\ge.008\), this gives
+\[
+ X_r''\ge-4800|\beta|^2
+       \qquad (.870\le r\le.875).
+\]
+Ten subslabs of length \(.0005\) give relative deficit
+\(.006\) up to radius \(.008\). The radial bound covers the
+zero moment. At \(r=.875\) the directed inner estimate pays
+relative deficit \(.009\) on \([.008,.016]\) and the outer
+cover pays absolute deficit \(14.1\cdot10^{-6}\) thereafter.
+At \(r=.870\), the proven estimates give relative deficit
+at least \(.001\) on \([.008,.023]\) and absolute deficit
+\(5.9\cdot10^{-6}\) for larger moments.
+
+For \(|\beta|\in[.008,.0214]\), use the relative reserve
+\(.010\) at \(.8725\), with two chord charges of \(.015\).
+On \([.0208,.023]\), use the earlier anchor \(.8718\)
+with relative reserve \(.006\). Its chord charges are
+\(.007776\) and \(.024576\). In the second chord use the
+\(.875\) outer reserve divided by \(.023^2\) as a lower
+bound on the relative reserve. On \([.023,.025]\), use
+the full relative chord with both endpoint reserves divided
+by \(.025^2\). For \(|\beta|\ge.025\), use the absolute
+chord with curvature cap \(3.74\) and endpoint reserves
+\(12.5\cdot10^{-6}\) and \(14.1\cdot10^{-6}\).
+The directed square-root reserve checks give strictness on
+the full closed slab for every nonconstant width profile.
+
+[Fifth-slab checker](check_three_cell_radial_angular_d875_fifth.py)
+· [Endpoint and phase inputs](three_cell_radial_angular_d875_fifth.json.xz)
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_radial_angular_d875_fifth.py --workers 8

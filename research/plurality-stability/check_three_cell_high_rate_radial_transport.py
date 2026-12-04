@@ -77,6 +77,30 @@ def verify_rows():
 
 
 
+
+def verify_extended_d875():
+    ctx.prec = 384
+    source = Fraction(7, 8)
+    data = json.loads(WITNESSES.read_text())
+    direction, = [rec["direction"] for rec in data["point_rank_one"]
+                  if Fraction(rec["rate"]) == source]
+    previous = source
+    for row in data["d875_extended_slabs"]:
+        lo, hi, tau, finite, tail_cap, c = (Fraction(row[k]) for k in
+                                            ("lo", "hi", "tau", "finite", "tail", "c"))
+        assert lo == previous and hi-lo == Fraction(1, 200) and finite+tail_cap == c < 1
+        previous = hi
+        gram, tail = sharp_gram(sharp_rows(lo, fine=True), hi, DEGREE)
+        assert tail < enclose(tail_cap)
+        vector = probe_vector(direction, DEGREE, hi, source)
+        precision = arb_mat([[int(i == j) for j in range(DEGREE)] for i in range(DEGREE)])
+        precision -= enclose(tau)*vector*vector.transpose()
+        first = positive_pivots(precision)
+        second = positive_pivots(enclose(finite)*precision.inv()-gram)
+        print("D875 retained", lo, hi, "c", c, "pivots", float(first), float(second), flush=True)
+    assert previous == Fraction(9, 10)
+
+
 def verify_two_probes():
     ctx.prec = 384
     data = json.loads(WITNESSES.read_text())
@@ -152,5 +176,6 @@ def verify_conditional_bridge():
 
 if __name__ == "__main__":
     verify_rows()
+    verify_extended_d875()
     verify_two_probes()
     verify_conditional_bridge()

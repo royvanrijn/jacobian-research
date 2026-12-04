@@ -1,0 +1,261 @@
+"""Directed radial-secant bounds for exact-rate angular moment prices."""
+
+from functools import cache
+from fractions import Fraction as Q
+from math import comb, factorial
+import numpy as np
+from flint import arb, ctx
+
+from check_three_cell_radial_angular_price_band import (
+    END, SCALE, TABLE_SCALE, width_radius, width_table,
+)
+from check_three_cell_radial_angular_price_cell import (
+    dyad, gamma_strip, poly_at_range, q,
+)
+from check_three_cell_radial_angular_prices import enclose
+from check_three_cell_sharp_angular_diagonal import sharp_rows
+
+
+
+def dot_upper(coefficients, responses):
+    bounds = [dyad(x) for x in coefficients]
+    assert all(max(abs(a), abs(b)) < 2**63 for a,b in bounds)
+    assert int(responses.min()) > -2**63
+    response_caps = np.max(np.abs(responses), axis=(1,2))
+    cap = sum(max(abs(a), abs(b))*int(r) for (a,b),r in zip(bounds,response_caps,strict=True))
+    assert cap < 2**61
+    ranges = np.asarray(bounds,dtype=np.int64)
+    cl,cu = ranges[:,0,None],ranges[:,1,None]
+    rl,ru = responses[:,0,:],responses[:,1,:]
+    return np.sum(np.maximum(np.maximum(cl*rl,cl*ru),np.maximum(cu*rl,cu*ru)),axis=0)
+
+
+@cache
+def prepare(rate, ref, directions, denominator, edges, schedule, N, polar, diag):
+    r=enclose(rate)
+    d=1-r*r
+    k=r*r/d
+    ends=[arb(0)]+[-enclose(e).log() for e in edges[1:-1]]+[None]
+    end=enclose(END)
+    rv=enclose(ref)
+    polynomials=[]
+    for direction in directions:
+        tmp=[enclose(Q(v,denominator))*rv**i for i,v in enumerate(direction,1)]
+        phi=[sum(tmp[i-1]*arb((-1)**j*comb(i,j))/factorial(j)
+                 for i in range(max(j,1),len(tmp)+1)) for j in range(len(tmp)+1)]
+        polynomials.append(phi)
+    second=[[arb(2*j*(2*j-1))*phi[j] for j in range(1,len(phi))]
+            for phi in polynomials]
+    tailmom=[end.gamma_upper(arb(i+1)) for i in range(2*len(phi)-1)]
+    tail_phi=[(sum(a*b*tailmom[i+j] for i,a in enumerate(phi) for j,b in enumerate(phi))
+               *(-end).exp()).sqrt() for phi in polynomials]
+    sharp=sharp_rows(rate,fine=True)
+    locs={Q(i*i,N*N) for i in range(4*N+1)}
+    locs.update(lo for lo,_,_,_ in sharp if lo<END)
+    locs.update(lo for lo,_ in schedule if lo<END)
+    row_at={lo:i for i,(lo,_,_,_) in enumerate(sharp)}
+    sch_at={lo:i for i,(lo,_) in enumerate(schedule)}
+    panels=sorted([(enclose(t),None,row_at.get(t),sch_at.get(t)) for t in locs if t]+
+                  [(a,i,None,None) for i,a in enumerate(ends[:-1])],
+                  key=lambda p:float(p[0]))
+    assert all(a[0]<b[0] for a,b in zip(panels,panels[1:]))
+    quad=[]
+    for n in range(1,polar+1):
+        alpha=1+arb(n)/2
+        gm=[gamma_strip(alpha,a,b,d,d) for a,b in zip(ends,ends[1:])]
+        tail=(end/d).gamma_upper(alpha,1)
+        w=d*(2*r)**n*alpha.gamma()**2/factorial(n)
+        quad.append((gm,tail,w))
+    pi=arb.pi()
+    factors=[[q(n,m)/(m*pi)**2 for n in range(m,polar+1,2)] for m in range(1,diag+1)]
+    def endpoint(t):
+        s=t.sqrt()
+        e=(-t).exp()
+        X=k*t
+        g=[(-X).exp(),2*X.sqrt()*(-X).exp()*(arb(3)/2).gamma()]
+        for n in range(2,polar+3):
+            g.append(g[n-2]*2*X/(n-1))
+        diag0=[(m*pi)**2*sum(f*g[n] for n,f in zip(range(m,diag+1,2),factors[m-1]))
+               for m in range(1,diag+1)]
+        fitted=[]
+        for phi in polynomials:
+            value=arb(0)
+            for c in reversed(phi):
+                value=value*t+c
+            fitted.append(value)
+        return s,e,-s*e+pi.sqrt()*s.erf()/2,fitted,g,diag0
+    gpeak=[arb(1)]
+    for n in range(1,polar+3):
+        at=arb(n)/2
+        gpeak.append((2*at.sqrt())**n*(-at).exp()*(1+at).gamma()/factorial(n))
+    data=[]
+    prv=endpoint(panels[0][0])
+    idx=-1
+    rowidx=schidx=0
+    for (a,ste,ri,ci),(b,_,_,_) in zip(panels,panels[1:]):
+        if ste is not None:
+            idx=ste
+        if ri is not None:
+            rowidx=ri
+        if ci is not None:
+            schidx=ci
+        assert idx>=0
+        nex=endpoint(b)
+        s0,e0,j0,F0,G0,H0=prv
+        s1,e1,j1,F1,G1,H1=nex
+        dlt=s1-s0
+        w=e0-e1
+        right=(j1-j0-s0*w)/dlt
+        left=w-right
+        taper=sharp[rowidx][2]
+        row0=taper*(s0 if sharp[rowidx][3] else 1)
+        row1=taper*(s1 if sharp[rowidx][3] else 1)
+        rowbound=enclose(schedule[schidx][1])
+        # Every g_n lies in the unimodal bound copied from the original point checker.
+        xs=(k*a,k*b)
+        dens=[g0.union(g1) for g0,g1 in zip(G0,G1)]
+        for n in range(1,polar+3):
+            cutoff=arb(n)/2
+            if not (xs[0]>cutoff or xs[1]<cutoff):
+                dens[n]=dens[n].union(gpeak[n])
+        gpp=[None]+[2*k*((n*dens[n-2] if n>1 else arb(0))
+                        -(2*n+1)*dens[n]+(n+1)*dens[n+2]) for n in range(1,polar+1)]
+        hpp=[sum(f*gpp[n] for n,f in zip(range(m,diag+1,2),factors[m-1]))
+                    for m in range(1,diag+1)]
+        F=[poly_at_range(phi,a,b) for phi in polynomials]
+        Fpp=[poly_at_range(phi2,a,b) for phi2 in second]
+        data.append((idx,left,right,w*dlt*dlt/8,row0*rowbound,row1*rowbound,
+                     row0*(1-rowbound),F,Fpp,dens,gpp,hpp,
+                     F0,F1,G0,G1,H0,H1,rowidx,schidx))
+        prv=nex
+    return data,quad,tail_phi,factors,pi
+
+@cache
+def width_curvatures(radius,count,diag,angle):
+    if radius is None:
+        widths=[Q(j,count) for j in range(count+1)]
+    else:
+        mid=count//2
+        widths=[Q(1,3)+Q(j-mid,mid)*radius for j in range(count+1)]
+    segments=[(widths[max(0,j-1)],widths[min(count,j+1)]) for j in range(count+1)]
+    def cos_bounds(a,b):
+        aa=enclose(a*2).cos_pi()
+        bb=enclose(b*2).cos_pi()
+        out=aa.union(bb)
+        if -(-a//1)<=b:
+            out=out.union(arb(1))
+        if -(-(a-Q(1,2))//1)+Q(1,2)<=b:
+            out=out.union(arb(-1))
+        return out
+    data=[[(TABLE_SCALE,TABLE_SCALE)]*(count+1)]
+    data.extend([dyad(cos_bounds(m*a,m*b)) for a,b in segments] for m in range(1,diag+1))
+    data.extend([dyad(cos_bounds(m*a/2-Q(1,4),m*b/2-Q(1,4))) for a,b in segments]
+                for m in range(1,angle+1))
+    return np.array(data,dtype=np.int64).transpose(0,2,1)
+
+def certify_price(args):
+    """Match the rectangle checker's point-price calling convention."""
+    rate, upper, edges, idx, price, schedule, row_scale, sharp, fine, probe, params = args
+    ref, direction = probe
+    assert rate == upper and sharp and fine and row_scale == 1
+    assert edges[0] == 1 and edges[-1] == 0
+    assert all(a > b for a,b in zip(edges,edges[1:]))
+    assert schedule[0][0] == 0 and all(0 < c < 1 for _,c in schedule)
+    assert all(a < b for (a,_),(b,_) in zip(schedule,schedule[1:]))
+
+    width,N,polar,diag,angle=params
+    assert width > 0 and width % 6 == 0 and N > 0
+    assert 0 < angle == len(price["probes"]) <= diag <= polar
+    assert len(price["balance"]) == 3
+    assert all(len(table) == len(edges)-1 and all(len(row) == 3 for row in table)
+               for table in price["probes"])
+    multiple = isinstance(price["eta"][0], (list, tuple))
+    if multiple:
+        # Combine the dyadic probe prices label by label before evaluating.
+        assert len(price["eta"]) == len(direction)
+        assert all(len(row) == 3 for row in price["eta"])
+        assert len({len(terms) for terms in direction}) == 1
+        directions = tuple(
+            tuple(sum(price["eta"][j][i]*terms[k] for j,terms in enumerate(direction))
+                  for k in range(len(direction[0]))) for i in range(3)
+        )
+        denominator = SCALE**2
+    else:
+        assert len(price["eta"]) == 3
+        directions, denominator = (tuple(direction),), SCALE
+    ctx.prec = 300 if multiple else 260
+    eta = None if multiple else [arb(x)/SCALE for x in price["eta"]]
+    xi = [arb(x)/SCALE for x in price["balance"]]
+    psi = [[[arb(x)/SCALE for x in row] for row in table] for table in price["probes"]]
+    panels,quad,tail_phi,factors,pi=prepare(rate,ref,directions,denominator,edges,schedule,N,polar,diag)
+    radial_tail = sum(tail_phi) if multiple else tail_phi[0]*sum(abs(a) for a in eta)
+    total=(radial_tail+(-enclose(END)).exp()*sum(map(abs,xi)))*arb(2)/3
+
+    def radial_prices(values):
+        response = values if multiple else [values[0]*a for a in eta]
+        return [r+b for r,b in zip(response,xi,strict=True)]
+
+    moments=[]
+    for m,table in enumerate(psi,1):
+        terms=[]
+        for n,f in zip(range(m,polar+1,2),factors[m-1],strict=True):
+            masses,tail,aa=quad[n-1]
+            mean=[sum(a*b for a,b in zip(masses,column)) for column in zip(*table)]
+            var=sum(sum(a*(b-mu.mid())**2 for a,b in zip(masses,column))
+                    for column,mu in zip(zip(*table),mean))
+            total+=aa*f*var+4*aa*tail*f*sum(abs(c-u) for c,u in zip(table[-1],mean))
+            terms.append((n,mean,-2*f))
+        moments.append(terms)
+    memo=None
+    for ste,w0,w1,rw,c0,c1,guard,F,Fpp,g,gpp,hpp,F0,F1,g0,g1,h0,h1,ri,ci in panels:
+        def ang(g):
+            out=[]
+            for m,terms in enumerate(moments):
+                out.append([sum(f*(psi[m][ste][i]-u[i])*g[n] for n,u,f in terms)
+                           for i in range(3)])
+            return out
+        AA=ang(g)
+        radius=width_radius(guard,radial_prices(F),AA)
+        U=enclose(min(3*radius,Q(4,3)) if radius else Q(4,3))
+        V=enclose(min(radius,Q(2,3)) if radius else Q(2,3))
+        # Fixed feasible width p on the panel: the row term is affine in sqrt(t).
+        # Therefore L below bounds |d²F/du²|, using the same width radius.
+        L=U*(max(abs(v).upper() for v in Fpp) if multiple else abs(Fpp[0])*max(abs(e).upper() for e in eta))
+        L+=sum(abs(h)*min(arb(3),(m*pi*U).upper())
+               for m,h in enumerate(hpp,1))
+        L+=sum(sum(abs(x) for x in h)*min(arb(2),(m*pi*V).upper())
+               for m,h in enumerate(ang(gpp),1))
+        widths,grid,mesh=width_table(radius,width,diag,angle)
+        def support(C,D,F,G):
+            co=ang(G)
+            rr=[[-price,C,*D] for price in radial_prices(F)]
+            for m,L in enumerate(co,1):
+                for i,p in enumerate(L):
+                    rr[i].append(p)
+            H=[dot_upper(a,widths) for a in rr]
+            curvatures=width_curvatures(radius,width,diag,angle)
+            curvature_coeffs=[[-2*C,*[-2*x for x in D],
+                               *[(m*pi)**2*v[i] for m,v in enumerate(co,1)]] for i in range(3)]
+            dual_scale=2**24
+            mesh_scale=int(((mesh*mesh/8)*dual_scale).upper().ceil().unique_fmpz())
+            B=[]
+            for row in curvature_coeffs:
+                assert sum(abs(x).upper() for x in row) < arb(2)**10
+                maxbend=np.maximum(dot_upper(row,curvatures),0)
+                assert int(maxbend.max())*mesh_scale+dual_scale < 2**61
+                B.append((maxbend*mesh_scale+(dual_scale-1))//dual_scale)
+            assert all(max(abs(int(x.min())),abs(int(x.max())))+int(y.max()) < 2**61
+                       for x,y in zip(H,B))
+            maximum=arb(int(np.max(sum((a+b)[v] for a,b,v in zip(H,B,grid)))))/TABLE_SCALE**2
+            return maximum
+        key0=(ste,radius,ri,ci)
+        key1=(ste,radius,ri,ci)
+        if memo is not None and memo[0]==key0:
+            s0=memo[1]
+        else:
+            s0=support(c0,h0,F0,g0)
+        s1=support(c1,h1,F1,g1)
+        memo=(key1,s1)
+        total+=(w0*s0+w1*s1+rw*L).upper()
+    num,ex=total.upper().man_exp()
+    return idx, Q(int(num))*Q(2)**int(ex)

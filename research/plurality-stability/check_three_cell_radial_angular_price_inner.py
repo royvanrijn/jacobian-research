@@ -22,8 +22,11 @@ GAMMA=arb(8)/5
 XI=arb(17)/50
 ETA=arb(1)/3
 CORE=23
+CORE_STEPS = [CORE]*N
+VARIANCE_DEGREES = 1
 RADIAL_ROW = None
 GAP_TAIL = None
+SIGNED_REMAINDER = False
 PI=arb.pi()
 ZERO=arb(0)
 ONE=arb(1)
@@ -32,8 +35,8 @@ SHP=[ONE+arb(j)/2 for j in range(1,max(N,ND)+1)]
 PAT=[[(m-1,arb(comb(n,(n-m)//2))*arb(2)**(1-n)) for m in range(1+(n%2==0),n+1,2)] for n in range(1,max(N,ND)+1)]
 
 
-def load_case(lo, hi, data, probe=None, radial_row=None):
-    global C,TAU,GAMMA,XI,ETA,Q,PHI_POLY,CUTS,STEPS,CORE,RADIAL_ROW,GAP_TAIL
+def load_case(lo, hi, data, probe=None, radial_row=None, signed_remainder=False):
+    global C,TAU,GAMMA,XI,ETA,Q,PHI_POLY,CUTS,STEPS,CORE,RADIAL_ROW,GAP_TAIL,SIGNED_REMAINDER,CORE_STEPS,VARIANCE_DEGREES
     C,TAU,GAMMA,XI,ETA=(enclose(Fraction(data[key])) for key in ("c","tau","gamma","xi","eta"))
     assert 0<ETA<1
     probes={Fraction(".788"): (FIRST,Fraction(4,5)),
@@ -53,6 +56,12 @@ def load_case(lo, hi, data, probe=None, radial_row=None):
     CORE=data.get("core_numerator",23)
     RADIAL_ROW = None
     GAP_TAIL = data.get("tail_numerator")
+    SIGNED_REMAINDER = signed_remainder
+    CORE_STEPS = data.get("core_steps", [CORE]*N)
+    VARIANCE_DEGREES = data.get("degrees",1)
+    assert len(CORE_STEPS)==N and 1<=VARIANCE_DEGREES<=N
+    assert all(c in CUTS and c > 0 for c in CORE_STEPS)
+    assert VARIANCE_DEGREES == 1 or (SIGNED_REMAINDER and GAP_TAIL is not None)
     if radial_row is not None:
         assert radial_row[0][0] == 0 and radial_row[-1][1] is None
         assert all(left < right for left, right, _, _ in radial_row[:-1])
@@ -62,7 +71,7 @@ def load_case(lo, hi, data, probe=None, radial_row=None):
         assert all(value > 0 and (not origin or right < 1)
                    for _, right, value, origin in RADIAL_ROW)
     if GAP_TAIL is not None:
-        assert GAP_TAIL in CUTS and CORE <= GAP_TAIL
+        assert GAP_TAIL in CUTS and max(CORE_STEPS) <= GAP_TAIL
     assert CUTS[0]==0 and CUTS[-1]==400 and 100 in CUTS and CORE in CUTS
     assert all(type(x) is int for x in CUTS)
     assert all(a<b for a,b in zip(CUTS,CUTS[1:]))
@@ -82,8 +91,9 @@ def configure_width_grid(count, half_width):
     GRID_DIAG=[[row[M//3]*row[M//3]-val*val+2*row[M//3]*arb([1,.5,-.5,-1,-.5,.5][m%6])*z
                 for val,z in zip(row,GRID_Z)] for m,row in enumerate(GRID_ARC,1)]
     GRID_SQUARE=[z*z for z in GRID_Z]
-    GRID_VAR=[value*value for value in GRID_DELTA[0]]
-    GRID_COST_MAT=arb_mat(2+ND,M+1,[*GRID_SQUARE,*GRID_VAR,*[f for row in GRID_DIAG for f in row]])
+    GRID_VAR=[[value*value for value in row] for row in GRID_DELTA[:N]]
+    GRID_COST_MAT=arb_mat(1+N+ND,M+1,[*GRID_SQUARE,*[f for row in GRID_VAR for f in row],
+                                       *[f for row in GRID_DIAG for f in row]])
     GRID_PRICE_MAT=arb_mat(N+1,M+1,[*GRID_Z,*[f for row in GRID_DELTA[:N] for f in row]])
     MIN_WIDTH_NODE=(WIDTH-(arb(3).sqrt()/M)).lower()
     NODES=np.asarray([(i,j,M-i-j) for i in range(M//3+1) for j in range(i,(M-i)//2+1)
@@ -153,9 +163,7 @@ def gram_data(rlo,rhi):
     kmin=(rlo*rlo/(1-rlo*rlo)).lower()
     kmax=(rhi*rhi/(1-rhi*rhi)).upper()
     bb=[d*(2*r)**(n+1)*SHP[n].gamma()**2/factorial(n+1) for n in range(N)]
-    means=[]; second=[]; core=[]; squares=[]; factors=[]
-    gap_survival = None
-    gap_square = None
+    means=[]; second=[]; factors=[]; WI=[]; WO=[]; residual=ZERO
     for n in range(N):
         # Survival values increase with the Gamma scale.
         def surv(x):
@@ -164,35 +172,69 @@ def gram_data(rlo,rhi):
 
         def step_integral(heights):
             # Summation by parts avoids counting the width of each
-            # survival enclosure twice at every internal endpoint.
+            # survival enclosure twice at each internal endpoint.
             variation=[z-u for u,z in zip(heights[:-1], heights[1:])]
             return heights[0]+sum(ds*sv for ds,sv in zip(variation,survs[1:]))-heights[-1]*survs[-1]
         z_squared=[z*z for z in STEPS]
-        c=1-survs[CUTS.index(CORE)]
         means.append(step_integral(STEPS))
         second.append(step_integral(z_squared))
-        core.append(c)
-        squares.append(step_integral([z if ul<CORE else ZERO for z,ul in zip(z_squared,CUTS)]))
-        factors.append(sum(q*D_FREQ[m]**2 for m,q in PAT[n]))
-        if n == 0 and GAP_TAIL is not None:
-            gap_survival = survs[CUTS.index(GAP_TAIL)]
-            gap_square = step_integral([z if ul >= GAP_TAIL else ZERO
-                                        for z, ul in zip(z_squared, CUTS)])
-    base=TAU-GAMMA+sum(b*f*(s-u*u) for b,f,s,u in zip(bb,factors,second,means))
-    charge = (1/ETA - 1) * core[0]
-    if GAP_TAIL is None:
-        weight_in, weight_out = (1-ETA)*(1-core[0]), -charge
-        outside_square = second[0]-squares[0]
-    else:
-        # Weighted Cauchy–Schwarz places the negative coefficient
-        # on the designated tail, with zero charge in the middle.
-        assert gap_survival > charge
-        weight_in, weight_out = 1-ETA, -charge/(gap_survival-charge)
-        outside_square = gap_square
-    base -= bb[0]*D_FREQ[0]**2*(weight_in*squares[0]+weight_out*outside_square)
-    return kmin,kmax,means,base,weight_in,weight_out
+        factor=sum(q*D_FREQ[m]**2 for m,q in PAT[n])
+        factors.append(factor)
+        wi=wo=ZERO
+        if n<VARIANCE_DEGREES:
+            core_mass=ONE-survs[CUTS.index(CORE_STEPS[n])]
+            charge=core_mass*(1/ETA-1)
+            squares=step_integral([z if ul<CORE_STEPS[n] else ZERO
+                                  for z,ul in zip(z_squared,CUTS)])
+            if GAP_TAIL is None:
+                wi,wo=(1-ETA)*(1-core_mass),-charge
+                outside=second[-1]-squares
+            else:
+                # The weighted variance retains a positive core term and
+                # places its negative coefficient on the designated tail.
+                gap_tail=survs[CUTS.index(GAP_TAIL)]
+                assert gap_tail>charge
+                wi,wo=1-ETA,-charge/(gap_tail-charge)
+                outside=step_integral([z if ul>=GAP_TAIL else ZERO
+                                       for z,ul in zip(z_squared,CUTS)])
+            residual+=bb[n]*factor*(wi*squares+wo*outside)
+        WI.append(wi)
+        WO.append(wo)
+    base=TAU-GAMMA+sum(b*f*(s-u*u) for b,f,s,u in zip(bb,factors,second,means))-residual
+    return kmin,kmax,means,base,WI,WO
 
 D_SCALE=[arb(2)**n*SHP[n-1].gamma()/factorial(n) for n in range(1,ND+1)]
+
+
+def signed_small_width_terms(x, xlo, xhi, ulo, uhi, is_origin, kmin, kmax, phase, W, tangent, diagonal):
+    """Lower cost and upper response for centered widths of norm at most WIDTH."""
+    assert WIDTH < enclose(Fraction(1, 12))
+    r = PI * arb(3).sqrt()
+    u = ulo.union(uhi)
+    scale = (PI*kmin.union(kmax)).sqrt() * (ONE if is_origin else u)
+    first_bound = scale*(-x).exp()
+    first_at_center = (
+        scale*(1+x/2)*(-3*x/4).exp()*(xlo.sqrt().union(xhi.sqrt())/2).erfc()
+        - (-x).exp()*kmin.union(kmax)*(u if is_origin else u*u)
+    )
+    second_bound = (4*kmax*(uhi if is_origin else uhi**2)*(-xlo).exp()).upper()
+    sine2 = [-m*PI*(m*PI/3).sin()/2 for m in range(1,N+1)]
+    sine3 = [(m*PI)**2/(6*arb(3).sqrt()) for m in range(1,N+1)]
+    quadratic = diagonal+sum(w*d*d for w,d in zip(W,D_FREQ))
+    cubic = r*first_at_center/3+sum(2*w*d*q for w,d,q in zip(W,D_FREQ,sine2))
+    quartic = PI**2/6 * (first_bound.upper()+second_bound)
+    cross = sum(2*abs(w)*abs(d)*rm for w,d,rm in zip(W,D_FREQ,sine3))
+    common_error = sum(abs(c)*(m*PI)**3/48 for m,c in enumerate(phase,1))
+    response2 = sum(c*(-m*PI*(m*PI/3).sin()/2) for m,c in enumerate(phase,1))
+    response3 = sum(c*(-(m*PI)**2*D_FREQ[m-1]/6) for m,c in enumerate(phase,1))
+    for i in range(10):
+        a,b = WIDTH*i/10, WIDTH*(i+1)/10
+        quartic_error = cross+sum(max(ZERO,-w.lower())*(abs(q)/arb(2).sqrt()+rm*b)**2
+                                  for w,q,rm in zip(W,sine2,sine3))
+        cost = (quadratic-abs(cubic)*b/arb(6).sqrt()-(quartic+quartic_error)*b**2).lower()
+        response = (abs(tangent+response3*(a*a).union(b*b)/2)
+                    +abs(response2)*b/arb(6).sqrt()+common_error*b**3).upper()
+        yield a,b,cost,response
 
 def point_quantities(r_data, ulo,uhi,Z,core,need_diagonal=True,upper_phase=False,R=None,lower_radius=None):
     kmin,kmax,means,_,WI,WO=r_data
@@ -220,6 +262,7 @@ def point_quantities(r_data, ulo,uhi,Z,core,need_diagonal=True,upper_phase=False
     radial_zero=zero_harm-C*dstar
     coeffs=[ZERO]*ND
     phase_g=[ZERO]*N
+    W=[ZERO]*N
     weights=[ZERO]*(N+1)
     for n in range(1,ND+1 if need_diagonal else N+1):
         pow2=n-int(is_origin)
@@ -237,9 +280,9 @@ def point_quantities(r_data, ulo,uhi,Z,core,need_diagonal=True,upper_phase=False
             if n<=N:
                 increment=Z-means[n-1]
                 phase_g[m]+=q*a_n*(abs(increment) if upper_phase else increment)
-        if n==1:
-            W=a_n*(WI if core == 1 else WO if core == -1 or GAP_TAIL is None else ZERO)
-    phase_g[0]-=W*Z
+                region=core[n-1]
+                W[m]+=q*a_n*(WI[n-1] if region==1 else WO[n-1] if region==-1 else ZERO)
+    phase_g=[g-w*Z for g,w in zip(phase_g,W)]
     phase_linear=GAMMA*univ_phi(ulo**2,uhi**2)-XI
     # The unnormalized response and its exact tangent.
     base_coeff=[-2*d*g*v for d,g in zip(D_FREQ,phase_g)]
@@ -248,17 +291,25 @@ def point_quantities(r_data, ulo,uhi,Z,core,need_diagonal=True,upper_phase=False
 
     bound_small=ZERO
     if R is not None:
-        loss_per_width=(2*PI/3)*(PI*kmax).sqrt()*(ONE if is_origin else uhi)*(-xlo).exp()*(arb(2)/3).sqrt()
-        phase_err2=sum(abs(c)*PI*m/(2*arb(2).sqrt()) for m,c in enumerate(base_coeff,1) if m%3)
-        phase_err3=sum(abs(c)*(PI*m)**2/(6*arb(3).sqrt()) for m,c in enumerate(base_coeff,1) if m%3==0)
-        W_lo=W.lower()
-        for i in range(10):
-            alpha=WIDTH*i/10
-            beta=WIDTH*(i+1)/10
-            d1=arb(1)/2+(-1 if W_lo>=0 else 1)*PI/2*beta*(arb(2)/3).sqrt()
-            Cp=(D0-loss_per_width*beta+W_lo*d1*d1).lower()
+        if SIGNED_REMAINDER:
+            terms = signed_small_width_terms(x, xlo, xhi, ulo, uhi, is_origin,
+                                            kmin, kmax, base_coeff, W, tangent, D0)
+        else:
+            loss_per_width=(2*PI/3)*(PI*kmax).sqrt()*(ONE if is_origin else uhi)*(-xlo).exp()*(arb(2)/3).sqrt()
+            phase_err2=sum(abs(c)*PI*m/(2*arb(2).sqrt()) for m,c in enumerate(base_coeff,1) if m%3)
+            phase_err3=sum(abs(c)*(PI*m)**2/(6*arb(3).sqrt()) for m,c in enumerate(base_coeff,1) if m%3==0)
+            assert all(w==0 for w in W[1:])
+            W_lo=W[0].lower()
+            terms = []
+            for i in range(10):
+                alpha=WIDTH*i/10
+                beta=WIDTH*(i+1)/10
+                d1=arb(1)/2+(-1 if W_lo>=0 else 1)*PI/2*beta*(arb(2)/3).sqrt()
+                Cp=(D0-loss_per_width*beta+W_lo*d1*d1).lower()
+                Pp=(abs(tangent)+phase_err2*beta+phase_err3*beta*beta).upper()
+                terms.append((alpha,beta,Cp,Pp))
+        for alpha,beta,Cp,Pp in terms:
             assert Cp>0,(ulo,uhi,Cp)
-            Pp=(abs(tangent)+phase_err2*beta+phase_err3*beta*beta).upper()
             min_y=(alpha*min(ulo.lower(),ONE)/R).lower()
             vertex=Pp/(2*Cp)
             max_y = None if lower_radius is None else (
@@ -275,7 +326,7 @@ def point_quantities(r_data, ulo,uhi,Z,core,need_diagonal=True,upper_phase=False
 
 def panel_bound(r_data,ulo,uhi,Z,core,R,lower_radius=None):
     small,l,phase_coeff,radial_zero,W,coeffs=point_quantities(r_data,ulo,uhi,Z,core,R=R,lower_radius=lower_radius)
-    cost=arb_mat(1,ND+2,[radial_zero,W,*coeffs])*GRID_COST_MAT
+    cost=arb_mat(1,ND+N+1,[radial_zero,*W,*coeffs])*GRID_COST_MAT
     response=arb_mat(1,N+1,[l,*phase_coeff])*GRID_PRICE_MAT
 
     kmin,kmax=r_data[:2]
@@ -303,20 +354,20 @@ def panel_bound(r_data,ulo,uhi,Z,core,R,lower_radius=None):
         (kmax*uhi+(PI*kmax).sqrt()*left_x.sqrt().erfc()).upper(),
         (ONE/ulo).upper() if ulo>0 else kmax*uhi+(PI*kmax).sqrt(),
     )
-    cerr=(3*(2*Kbound+6*abs(W))/(8*M**2)).upper()
+    cerr=(3*(2*Kbound+6*sum(map(abs,W)))/(8*M**2)).upper()
     perr=((sum(abs(g)*m*PI for m,g in enumerate(phase_coeff,1)))/(8*M**2)).upper()*arb(3).sqrt()
-    row_cost=[fallback_cost*z+W*v for z,v in zip(GRID_SQUARE,GRID_VAR)]
+    row_cost=arb_mat(1,ND+N+1,[fallback_cost,*W,*([ZERO]*ND)])*GRID_COST_MAT
     # For the auxiliary row, build complete triples before taking the max:
     # its lower bound for the sum only holds on the centered label plane.
     c_lo=np.array([arb_down(cost[0,j]) for j in range(M+1)])
-    row_lo=np.array([arb_down(x) for x in row_cost])
+    row_lo=np.array([arb_down(row_cost[0,j]) for j in range(M+1)])
     p_lo=np.array([arb_down(response[0,j]) for j in range(M+1)])
     p_hi=np.array([arb_up(response[0,j]) for j in range(M+1)])
     alt1=down(down(c_lo[I]+c_lo[J])+c_lo[K])
     alt2=down(down(row_lo[I]+row_lo[J])+row_lo[K])
     Cbig=down(np.maximum(alt1,alt2)-arb_up(cerr))
     if np.min(Cbig)<=0:
-        fallback_cost+=min(arb(0),W.lower())
+        fallback_cost+=sum(min(arb(0),w.lower()) for w in W)
         assert fallback_cost>0,(ulo,uhi,np.min(Cbig),fallback_cost)
         return ((abs(l)+sum(abs(a) for a in phase_coeff))**2/(4*fallback_cost)).upper()
     sqdiff=[]
@@ -342,7 +393,7 @@ def tail_bound(r_data):
     kmin,kmax,_,_,_,_=r_data
     # The bounded step profile vanishes for u>=4.
     ulo=uhi=arb(4)
-    _,_,phase,_,W,_=point_quantities(r_data,ulo,uhi,arb(0),-1,False,True)
+    _,_,phase,_,W,_=point_quantities(r_data,ulo,uhi,arb(0),[-1]*N,False,True)
     assert 16*kmin>6
     if RADIAL_ROW is None:
         assert 16*Q>6
@@ -350,7 +401,7 @@ def tail_bound(r_data):
     else:
         left, right, row, origin = RADIAL_ROW[-1]
         assert left < 4 and right is None and not origin
-    Cmin=1-diagonal_tail(16*kmin)-C*row-abs(W)
+    Cmin=1-diagonal_tail(16*kmin)-C*row-sum(map(abs,W))
     assert Cmin>0,Cmin
     and_phase=sum(abs(a) for a in phase)
     poly=[GAMMA*c-(XI if k==0 else 0) for k,c in enumerate(PHI_POLY)]
@@ -411,7 +462,8 @@ def run_test(lo,hi,radius,density,lower_radius=None):
         for i in range(count):
             ulo=(arb(ul)+arb(uh-ul)*i/count)/100
             uhi=(arb(ul)+arb(uh-ul)*(i+1)/count)/100
-            region = 1 if uh <= CORE else -1 if GAP_TAIL is None or ul >= GAP_TAIL else 0
+            region = [1 if uh <= core else -1 if GAP_TAIL is None or ul >= GAP_TAIL else 0
+                      for core in CORE_STEPS]
             bound=panel_bound(data,ulo,uhi,Z,region,R,lower_radius)
             weight=((uhi.erf()-ulo.erf())*PI.sqrt() if uh<=100 else (-ulo**2).exp()-(-uhi**2).exp())
             integ+=bound*weight
