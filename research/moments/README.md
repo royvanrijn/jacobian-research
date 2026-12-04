@@ -1445,6 +1445,8 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Hemispheric support admits strict three-cell simplex comparison throughout [.90,.91] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HEMISPHERIC_COMPARISON.md) |
 | Two forward score probes exclude conditional continuous mass boxes on [.90,.91] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONTINUOUS_TWO_FORWARD_PROBES.md) |
 | The first signed angular gain absorbs the live modal excess on explicit amplitude branches | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_MODAL_TERMINAL.md) |
+| Directed live signed-sine comparison at 98/125 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_REFLECTED_JOIN_784.md) |
+| The corrected three-cell global interval reaches 98/125 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_REFLECTED_JOIN_784.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 
