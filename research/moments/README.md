@@ -1512,6 +1512,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Balanced radial twists lower the optimized normal stress at 393/500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ABSOLUTE_INTERFACE_SIGN_COMPARISON.md) |
 | Contracted source recurrence excludes long terminating arms at a centered right contact | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md) |
 | Stopped Gaussian reveals preserve an endpoint compatibility obstruction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STOPPED_REVEAL_COMPATIBILITY.md) |
+| A fixed relative slope bound extends the certified interval beyond 393/500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FIXED_ANCHOR_CONTINUATION_786.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
