@@ -20666,7 +20666,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 [Mixed equal and half-binary widths lose on explicit inner and outer radial supports](plurality-stability/THREE_CELL_MIXED_WIDTH_PALETTE.md)
 
-**Exact scope:** On [.8985,.9028], allow widths p_* or arbitrary radial permutations of (0,1/2,1/2). Strict simplex improvement holds if the set B of half-binary radii has positive measure and lies in [0,2/5], in [3/2,infinity), or in [0,2/5] union [3,infinity). Intervals use physical radii. Arbitrary angular assignments and ordinary global balance suffice.
+**Exact scope:** On [.8985,.9028], allow widths p_* or arbitrary radial permutations of (0,1/2,1/2). Strict simplex improvement holds if the set B of half-binary radii has positive measure and lies in [0,69/50], in [3/2,infinity), or in [0,21/50] union [27/10,infinity). Intervals use physical radii. Arbitrary angular assignments and ordinary global balance suffice.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -20674,7 +20674,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** The directed bound verifies an inner normalized norm below .57, outer centered margin above .0006 and combined disconnected support norm below .90. Only global balance enters the combined support argument.
+**Verification limits:** The directed 86-slab centered trace bound is below .986 on the larger inner support. The outer centered margin exceeds .0006 and the combined support norm is below .98. Only global balance enters the combined support argument.
 
 ### PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-382
 
@@ -20731,6 +20731,20 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Directed replay covers 1100 angular intervals, including 203 direct mixed-polynomial certificates. PT5 bounds the remaining angular tail.
+
+### PIS-THREE-CELL-CORRECTED-RESIDUAL-DIRECTION-AND-STAGE88
+
+[Certified solve residuals and amplitude budgets close the full stage-88 gain](plurality-stability/THREE_CELL_786_CORRECTED_RESIDUAL_DIRECTION.md)
+
+**Exact scope:** At r=393/500 and reserve 1/4000 the complete gain 169/50 passes on the exact stage-88 modal state. The checker uses a directed variational bound for the directional inverse and local raw and mean caps from the same tilted residual metric. The low branch covers A<=19/250 and the high branch has 94 inherited prices and 149 signed cells. The terminal 393/500 comparison remains open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** All cells passed directed fixed-state support. The exact live chain activated 169/50 and reached stage 100.
 
 ### Supporting statements and targets
 

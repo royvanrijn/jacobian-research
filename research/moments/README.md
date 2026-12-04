@@ -1481,6 +1481,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Directional and pointwise sine prices certify the complete stage-80 gain | Internal result | proved | [Source](../plurality-stability/THREE_CELL_POINTWISE_NEGATIVE_SINE_CORRECTION.md) |
 | Central mass pairs permit a positive-slack extraction of 23/25 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SENSITIVE_POSITIVE_SLACK.md) |
 | Two angular modes improve the global positive-slack extraction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TWO_HARMONIC_EXTRACTION.md) |
+| Certified solve residuals and amplitude budgets close the full stage-88 gain | Internal result | proved | [Source](../plurality-stability/THREE_CELL_786_CORRECTED_RESIDUAL_DIRECTION.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 

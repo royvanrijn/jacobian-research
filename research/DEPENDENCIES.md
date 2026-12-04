@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 17112 claim/source nodes, 13821 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 748; proved: 16191; stale: 98; unmapped: 1.
+The graph contains 17113 claim/source nodes, 13822 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 748; proved: 16192; stale: 98; unmapped: 1.
 
 The complete endpoint inventory contains 749 records. Curated topic obligation lists omit 103 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -1855,6 +1855,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | [PIS-THREE-CELL-POINTWISE-NEGATIVE-SINE-AND-STAGE80](plurality-stability/THREE_CELL_POINTWISE_NEGATIVE_SINE_CORRECTION.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-CENTRAL-23-25-POSITIVE-SLACK](plurality-stability/THREE_CELL_PROFILE_SENSITIVE_POSITIVE_SLACK.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-DIRECTED-TWO-HARMONIC-POSITIVE-SLACK](plurality-stability/THREE_CELL_TWO_HARMONIC_EXTRACTION.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-CORRECTED-RESIDUAL-DIRECTION-AND-STAGE88](plurality-stability/THREE_CELL_786_CORRECTED_RESIDUAL_DIRECTION.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -2391,7 +2392,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 83 routes (4649 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 83 routes (4650 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

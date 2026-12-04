@@ -30969,7 +30969,7 @@
           "additional_checkers": [
             {
               "path": "plurality-stability/check_three_cell_live_directional_786.py",
-              "sha256": "08927bd80d83f0785c288202e6dc036b23700b49ba9b161ff53a7a545fa139fc"
+              "sha256": "feef3da2739fdf8bf3d0bb82dcdc68f8eedcb1ab1a3527d21ee9f772b6850a58"
             }
           ]
         },
@@ -31015,7 +31015,7 @@
           "additional_checkers": [
             {
               "path": "plurality-stability/check_three_cell_live_directional_786.py",
-              "sha256": "08927bd80d83f0785c288202e6dc036b23700b49ba9b161ff53a7a545fa139fc"
+              "sha256": "feef3da2739fdf8bf3d0bb82dcdc68f8eedcb1ab1a3527d21ee9f772b6850a58"
             }
           ]
         },
@@ -31104,11 +31104,11 @@
         {
           "id": "PIS-THREE-CELL-MIXED-WIDTH-PALETTE-INNER-AND-OUTER",
           "title": "Mixed equal and half-binary widths lose on explicit inner and outer radial supports",
-          "scope": "On [.8985,.9028], allow widths p_* or arbitrary radial permutations of (0,1/2,1/2). Strict simplex improvement holds if the set B of half-binary radii has positive measure and lies in [0,2/5], in [3/2,infinity), or in [0,2/5] union [3,infinity). Intervals use physical radii. Arbitrary angular assignments and ordinary global balance suffice.",
+          "scope": "On [.8985,.9028], allow widths p_* or arbitrary radial permutations of (0,1/2,1/2). Strict simplex improvement holds if the set B of half-binary radii has positive measure and lies in [0,69/50], in [3/2,infinity), or in [0,21/50] union [27/10,infinity). Intervals use physical radii. Arbitrary angular assignments and ordinary global balance suffice.",
           "state": "proved",
           "canonical_source": "plurality-stability/THREE_CELL_MIXED_WIDTH_PALETTE.md",
           "checker": "plurality-stability/check_three_cell_mixed_width_palette.py",
-          "artifact_hash": "sha256:90eddd583211f4f4a70131a1e42f3aa3de65d23e18f3ca13d4cffb240a13e829",
+          "artifact_hash": "sha256:7ed684d3971102b97a6ad3f1053ab1e386dcb3be0a8cda95b08247493ff49147",
           "evidence": [],
           "proof_type": "written proof and directed replay",
           "dependency_coverage": "partial",
@@ -31116,7 +31116,7 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "The directed bound verifies an inner normalized norm below .57, outer centered margin above .0006 and combined disconnected support norm below .90. Only global balance enters the combined support argument.",
+          "verification_note": "The directed 86-slab centered trace bound is below .986 on the larger inner support. The outer centered margin exceeds .0006 and the combined support norm is below .98. Only global balance enters the combined support argument.",
           "replay_commands": [
             ".venv/bin/python -B research/plurality-stability/check_three_cell_mixed_width_palette.py"
           ],
@@ -31178,7 +31178,7 @@
           "additional_checkers": [
             {
               "path": "plurality-stability/check_three_cell_live_directional_786.py",
-              "sha256": "08927bd80d83f0785c288202e6dc036b23700b49ba9b161ff53a7a545fa139fc"
+              "sha256": "feef3da2739fdf8bf3d0bb82dcdc68f8eedcb1ab1a3527d21ee9f772b6850a58"
             }
           ]
         },
@@ -31225,6 +31225,36 @@
           ],
           "verification_note": "Directed replay covers 1100 angular intervals, including 203 direct mixed-polynomial certificates. PT5 bounds the remaining angular tail.",
           "bounds": []
+        },
+        {
+          "id": "PIS-THREE-CELL-CORRECTED-RESIDUAL-DIRECTION-AND-STAGE88",
+          "title": "Certified solve residuals and amplitude budgets close the full stage-88 gain",
+          "scope": "At r=393/500 and reserve 1/4000 the complete gain 169/50 passes on the exact stage-88 modal state. The checker uses a directed variational bound for the directional inverse and local raw and mean caps from the same tilted residual metric. The low branch covers A<=19/250 and the high branch has 94 inherited prices and 149 signed cells. The terminal 393/500 comparison remains open.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_786_CORRECTED_RESIDUAL_DIRECTION.md",
+          "checker": "plurality-stability/check_three_cell_stage88_directional_786.py",
+          "artifact_hash": "sha256:286c1218ff5641b1c7a07171eb886a0ec764fe1900cc02d75239452a0dff6194",
+          "evidence": [
+            "plurality-stability/three_cell_stage88_directional_786_verification.json.xz"
+          ],
+          "proof_type": "written proof and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "All cells passed directed fixed-state support. The exact live chain activated 169/50 and reached stage 100.",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_stage88_directional_786.py --workers 3",
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_live_directional_786.py --workers 3 --through 88"
+          ],
+          "bounds": [],
+          "additional_checkers": [
+            {
+              "path": "plurality-stability/check_three_cell_live_directional_786.py",
+              "sha256": "feef3da2739fdf8bf3d0bb82dcdc68f8eedcb1ab1a3527d21ee9f772b6850a58"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -349171,7 +349201,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_MIXED_WIDTH_PALETTE.md",
-            "sha256": "615dc0d1e695d6234ebc0310ab6f37e57cc306d294ccb7ff5c499a0d14e1f04a",
+            "sha256": "39c62d46ad3d110f2661cadbe6066996b3788c6fb0a68074a0c80531108e4eb5",
             "locator": "MW1–MW3 and directed inner, outer and split support comparison"
           },
           {
@@ -349188,6 +349218,11 @@
             "path": "plurality-stability/THREE_CELL_TWO_HARMONIC_EXTRACTION.md",
             "sha256": "c7f912ec325f4ee112123ff6ae0f00f8a2ae72706538cf27d26c9b5b8d4fc87d",
             "locator": "SPT1–SPT2 and mixed shifted-power enclosure"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_786_CORRECTED_RESIDUAL_DIRECTION.md",
+            "sha256": "18add81a6cb2dec90b913d02bc1c1eeba2cfd5c1c093a4ee835afad5fa624f7b",
+            "locator": "Residual-corrected inverse, conditioned amplitude budget and complete stage-88 comparison"
           }
         ],
         "gap_kind": "mathematical",
@@ -352936,7 +352971,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_MIXED_WIDTH_PALETTE.md",
-            "sha256": "615dc0d1e695d6234ebc0310ab6f37e57cc306d294ccb7ff5c499a0d14e1f04a",
+            "sha256": "39c62d46ad3d110f2661cadbe6066996b3788c6fb0a68074a0c80531108e4eb5",
             "locator": "MW1–MW3 and directed inner, outer and split support comparison"
           },
           {
@@ -352958,6 +352993,11 @@
             "path": "plurality-stability/THREE_CELL_TWO_HARMONIC_EXTRACTION.md",
             "sha256": "c7f912ec325f4ee112123ff6ae0f00f8a2ae72706538cf27d26c9b5b8d4fc87d",
             "locator": "SPT1–SPT2 and mixed shifted-power enclosure"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_786_CORRECTED_RESIDUAL_DIRECTION.md",
+            "sha256": "18add81a6cb2dec90b913d02bc1c1eeba2cfd5c1c093a4ee835afad5fa624f7b",
+            "locator": "Residual-corrected inverse, conditioned amplitude budget and complete stage-88 comparison"
           }
         ],
         "next_action": "Continue the lower comparison with verified live supports and apply SX1 to complete endpoint reserves. For the middle band, use the affine trace sorting cut and cubic score-controlled support comparison on the same assignment as the signed ray energy, including nonhemispheric candidates. For the high-rate comparison, use the first angular compatibility deficit and negative centered mass correction to address unequal radial widths."
@@ -584283,7 +584323,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_MIXED_WIDTH_PALETTE.md",
-          "sha256": "615dc0d1e695d6234ebc0310ab6f37e57cc306d294ccb7ff5c499a0d14e1f04a",
+          "sha256": "39c62d46ad3d110f2661cadbe6066996b3788c6fb0a68074a0c80531108e4eb5",
           "locator": "MW1–MW3 and directed inner, outer and split support comparison"
         }
       },
@@ -584345,6 +584385,22 @@
           "path": "plurality-stability/THREE_CELL_TWO_HARMONIC_EXTRACTION.md",
           "sha256": "c7f912ec325f4ee112123ff6ae0f00f8a2ae72706538cf27d26c9b5b8d4fc87d",
           "locator": "SPT1–SPT2 and mixed shifted-power enclosure"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-CORRECTED-RESIDUAL-DIRECTION-AND-STAGE88",
+        "premises": [
+          "PIS-THREE-CELL-POINTWISE-NEGATIVE-SINE-AND-STAGE80",
+          "PIS-THREE-CELL-FULL-TILTED-RESIDUAL-METRIC",
+          "PIS-THREE-CELL-DIRECTIONAL-RESIDUAL-SINE-AND-STAGE57"
+        ],
+        "conclusion": "PIS-THREE-CELL-CORRECTED-RESIDUAL-DIRECTION-AND-STAGE88",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_786_CORRECTED_RESIDUAL_DIRECTION.md",
+          "sha256": "18add81a6cb2dec90b913d02bc1c1eeba2cfd5c1c093a4ee835afad5fa624f7b",
+          "locator": "Residual-corrected inverse, conditioned amplitude budget and complete stage-88 comparison"
         }
       }
     ],
@@ -939645,26 +939701,28 @@
         },
         {
           "path": "plurality-stability/check_three_cell_live_directional_786.py",
-          "sha256": "08927bd80d83f0785c288202e6dc036b23700b49ba9b161ff53a7a545fa139fc",
+          "sha256": "feef3da2739fdf8bf3d0bb82dcdc68f8eedcb1ab1a3527d21ee9f772b6850a58",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-STAGE64-DIRECTIONAL-BOOTSTRAP-393-500",
             "PIS-THREE-CELL-POINTWISE-NEGATIVE-SINE-AND-STAGE72",
-            "PIS-THREE-CELL-POINTWISE-NEGATIVE-SINE-AND-STAGE80"
+            "PIS-THREE-CELL-POINTWISE-NEGATIVE-SINE-AND-STAGE80",
+            "PIS-THREE-CELL-CORRECTED-RESIDUAL-DIRECTION-AND-STAGE88"
           ],
           "dependencies": [
             "PIS-THREE-CELL-DIRECTIONAL-RESIDUAL-SINE-AND-STAGE57",
             "PIS-THREE-CELL-FULL-TILTED-RESIDUAL-METRIC",
             "PIS-THREE-CELL-SIGNED-MODAL-TERMINAL-ABSORPTION",
             "PIS-THREE-CELL-STAGE64-DIRECTIONAL-BOOTSTRAP-393-500",
-            "PIS-THREE-CELL-POINTWISE-NEGATIVE-SINE-AND-STAGE72"
+            "PIS-THREE-CELL-POINTWISE-NEGATIVE-SINE-AND-STAGE72",
+            "PIS-THREE-CELL-POINTWISE-NEGATIVE-SINE-AND-STAGE80"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
             "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
           ],
           "statements": [],
-          "explanation": "Portable verification of exact live matches and gain activations through stages 64, 72 and 80."
+          "explanation": "Portable verification of exact live matches and gain activations through stages 64, 72, 80 and 88."
         },
         {
           "path": "plurality-stability/THREE_CELL_POINTWISE_NEGATIVE_SINE_CORRECTION.md",
@@ -939791,7 +939849,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_MIXED_WIDTH_PALETTE.md",
-          "sha256": "615dc0d1e695d6234ebc0310ab6f37e57cc306d294ccb7ff5c499a0d14e1f04a",
+          "sha256": "39c62d46ad3d110f2661cadbe6066996b3788c6fb0a68074a0c80531108e4eb5",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-MIXED-WIDTH-PALETTE-INNER-AND-OUTER"
@@ -939812,11 +939870,11 @@
               ]
             }
           ],
-          "explanation": "On [.8985,.9028], allow widths p_* or arbitrary radial permutations of (0,1/2,1/2). Strict simplex improvement holds if the set B of half-binary radii has positive measure and lies in [0,2/5], in [3/2,infinity), or in [0,2/5] union [3,infinity). Intervals use physical radii. Arbitrary angular assignments and ordinary global balance suffice."
+          "explanation": "On [.8985,.9028], allow widths p_* or arbitrary radial permutations of (0,1/2,1/2). Strict simplex improvement holds if the set B of half-binary radii has positive measure and lies in [0,69/50], in [3/2,infinity), or in [0,21/50] union [27/10,infinity). Intervals use physical radii. Arbitrary angular assignments and ordinary global balance suffice."
         },
         {
           "path": "plurality-stability/check_three_cell_mixed_width_palette.py",
-          "sha256": "90eddd583211f4f4a70131a1e42f3aa3de65d23e18f3ca13d4cffb240a13e829",
+          "sha256": "7ed684d3971102b97a6ad3f1053ab1e386dcb3be0a8cda95b08247493ff49147",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-MIXED-WIDTH-PALETTE-INNER-AND-OUTER"
@@ -939830,7 +939888,7 @@
             "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
           ],
           "statements": [],
-          "explanation": "The directed bound verifies an inner normalized norm below .57, outer centered margin above .0006 and combined disconnected support norm below .90. Only global balance enters the combined support argument."
+          "explanation": "The directed 86-slab centered trace bound is below .986 on the larger inner support. The outer centered margin exceeds .0006 and the combined support norm is below .98. Only global balance enters the combined support argument."
         },
         {
           "path": "plurality-stability/THREE_CELL_NEAR_ONE_SHORT_LAUNCH_191.md",
@@ -940013,6 +940071,70 @@
           ],
           "statements": [],
           "explanation": "Retained exact inputs for the corresponding directed replay."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_786_CORRECTED_RESIDUAL_DIRECTION.md",
+          "sha256": "18add81a6cb2dec90b913d02bc1c1eeba2cfd5c1c093a4ee835afad5fa624f7b",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-CORRECTED-RESIDUAL-DIRECTION-AND-STAGE88"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-POINTWISE-NEGATIVE-SINE-AND-STAGE80",
+            "PIS-THREE-CELL-FULL-TILTED-RESIDUAL-METRIC",
+            "PIS-THREE-CELL-DIRECTIONAL-RESIDUAL-SINE-AND-STAGE57"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [
+            {
+              "locator": "Residual-corrected inverse, conditioned amplitude budget and complete stage-88 comparison",
+              "nodes": [
+                "PIS-THREE-CELL-CORRECTED-RESIDUAL-DIRECTION-AND-STAGE88"
+              ]
+            }
+          ],
+          "explanation": "A dyadic trial and its directed solve residual bound the inverse quadratic charge. The same tilted metric bounds the raw and mean on the actual amplitude cell."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_stage88_directional_786.py",
+          "sha256": "286c1218ff5641b1c7a07171eb886a0ec764fe1900cc02d75239452a0dff6194",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-CORRECTED-RESIDUAL-DIRECTION-AND-STAGE88"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-POINTWISE-NEGATIVE-SINE-AND-STAGE80",
+            "PIS-THREE-CELL-FULL-TILTED-RESIDUAL-METRIC",
+            "PIS-THREE-CELL-DIRECTIONAL-RESIDUAL-SINE-AND-STAGE57"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "A dyadic trial and its directed solve residual bound the inverse quadratic charge. The same tilted metric bounds the raw and mean on the actual amplitude cell."
+        },
+        {
+          "path": "plurality-stability/three_cell_stage88_directional_786_verification.json.xz",
+          "sha256": "5d08e38953b434fe709c623cb58da17c5b422d2ee4351ac665731b5e7fbaa8ed",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-CORRECTED-RESIDUAL-DIRECTION-AND-STAGE88"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-POINTWISE-NEGATIVE-SINE-AND-STAGE80",
+            "PIS-THREE-CELL-FULL-TILTED-RESIDUAL-METRIC",
+            "PIS-THREE-CELL-DIRECTIONAL-RESIDUAL-SINE-AND-STAGE57"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "A dyadic trial and its directed solve residual bound the inverse quadratic charge. The same tilted metric bounds the raw and mean on the actual amplitude cell."
         }
       ]
     },
