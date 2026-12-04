@@ -1,10 +1,17 @@
 # Joint pricing in the signed radial residual metric
 
-At the supplied stage-51 comparison for \(r=98/125\), two batches of twelve outer boxes satisfy the first sine gain \(F\ge(59/20)V\). The checks use its centered adverse-profile ellipsoid with relative reserve \(10^{-5}\). The two batches use five and twelve radial feature coordinates, respectively. Their upper bounds for the sine support objective are below \(1.115455054\) and \(2.232217998\), where the required bound is \(9/4\). Neither batch covers the full outer root.
+The supplied stage-51 comparison for \(r=98/125\), with relative
+reserve \(10^{-5}\), admits the first sine gain \(F\ge(59/20)V\)
+throughout its entire amplitude domain. The full cover has
+765 ordinary priced boxes, 165 boxes with a signed field, and
+four analytic boxes. Its largest directed priced upper bound
+is below \(2.249694787<9/4\). The independent low-amplitude test
+covers \(A\le173/1000\) at resolvent price \(393/100\).
+The result supplies one fixed stage of the bootstrap.
 
 [Signed spectral sine support](THREE_CELL_SIGNED_SPECTRAL_SINE_SUPPORT.md)
-· [Directed checker](check_three_cell_joint_signed_sine_pricing.py)
-· [Fixed-stage receipt](three_cell_joint_signed_sine_pricing_verification.json.xz)
+· [Full-cover checker](check_three_cell_signed_sine_gain_784.py)
+· [Full-cover receipt](three_cell_signed_sine_gain_784_verification.json.xz)
 
 ## A common metric for the signed fields
 
@@ -35,10 +42,34 @@ If \(C_0\) is a symmetric midpoint matrix and the symmetric nonnegative matrix \
 \]
 The inequality follows from \(2|\alpha_i\alpha_j|\le\alpha_i^2+\alpha_j^2\). The twelve-feature price proposals use this upper matrix to account for the enclosure margin during optimization. The verifier applies the original directed matrix identity to the resulting exact field. All twelve of these boxes had failed the directed check when the price proposals used the midpoint metric. The robust proposals passed without subdividing a box or refining the quadrature.
 
-## Replay
+## Complete support and replay
+
+The proposal search retained the common upper metric to price each
+box jointly in its amplitude and angle, with adaptive refinement
+where a price could not be reused. For the proof the resulting
+ordinary, signed, and analytic boxes are verified to form the
+entire rational outer root. The directed oracle checks every box
+with its fixed dyadic price. The ordinary branch uses the same
+score, balance and residual constraints with a zero signed field.
+The analytic boxes use the already certified sine curvature
+bound. The separate low-amplitude proof uses the full resolvent.
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_signed_sine_gain_784.py --workers 4
+~~~
+
+The live dispatch checks that the current state exactly matches
+the receipt before using this gain. The terminal comparison at
+\(98/125\) remains open.
+
+The earlier matched pilots had twelve boxes each. Their upper
+bounds were below \(1.115455054\) and \(2.232217998\) with five
+and twelve radial feature coordinates. Their separately replayable
+receipt retains the same stage for both:
 
 ~~~sh
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_joint_signed_sine_pricing.py
 ~~~
 
-The receipt retains the exact stage and the two partial collections of signed prices. The verification proves these conditional box inequalities and the low-amplitude inequality. A full cover at this stage and a terminal global comparison at \(98/125\) remain separate obligations.
+[Matched-pilot checker](check_three_cell_joint_signed_sine_pricing.py)
+· [Matched-pilot receipt](three_cell_joint_signed_sine_pricing_verification.json.xz)
