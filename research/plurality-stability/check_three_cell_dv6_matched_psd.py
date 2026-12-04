@@ -83,17 +83,25 @@ def verify(*, rows=ROWS, projection=PROJECTION, mesh=144, workers=6,
                          mesh=mesh,workers=workers,kappa=kappa,
                          multiplier=multiplier,norm=norm,exact_rate=exact_rate)
     if a.exact_rate is not None:
-        assert a.exact_rate in ("197/250","797/1000","4/5","801/1000","41/50")
+        assert a.exact_rate in ("197/250","797/1000","4/5","801/1000","807/1000",
+                                "813/1000","817/1000","41/50")
     with lzma.open(a.rows, "rt", encoding="utf-8") as file:
         base = json.load(file)
     source_rate=base['r']
-    assert source_rate in ("197/250","4/5","41/50")
-    cutoff,diag,count = {"197/250":(7,144,656),"4/5":(7,144,697),"41/50":(8,224,912)}[source_rate]
+    assert source_rate in ("197/250","4/5","403/500","41/50")
+    cutoff,diag,count = {"197/250":(7,144,656),"4/5":(7,144,697),
+                         "403/500":(8,224,874),"41/50":(8,224,912)}[source_rate]
     assert (base['alpha'],base['J'],base['N'],base['diagonal'],base['den']) == ('3/10',14,12,diag,2**40)
     bank=base.pop('rows')
     assert len(bank)==count
     if a.exact_rate is not None:
-        assert (source_rate == "41/50") == (a.exact_rate == "41/50")
+        permitted = {
+            "197/250": ("197/250","797/1000","4/5","801/1000"),
+            "4/5": ("197/250","797/1000","4/5","801/1000"),
+            "403/500": ("801/1000","807/1000"),
+            "41/50": ("813/1000","817/1000","41/50"),
+        }
+        assert a.exact_rate in permitted[source_rate]
         base['r']=a.exact_rate
     print("verified exact rate",base['r'],"from factor bank at",source_rate,flush=True)
     assert all(type(v) is int for v in base['balance'])
@@ -180,7 +188,8 @@ def main():
     parser.add_argument('--kappa',default='7/10')
     parser.add_argument('--multiplier',default='251/250')
     parser.add_argument('--norm',default='39/40')
-    parser.add_argument("--exact-rate", choices=("197/250","797/1000","4/5","801/1000","41/50"),
+    parser.add_argument("--exact-rate", choices=("197/250","797/1000","4/5","801/1000","807/1000",
+                                                 "813/1000","817/1000","41/50"),
                         help="Replay the stored shape factors at an exact rate.")
     parser.add_argument('--gamma-trivial')
     parser.add_argument('--gamma-standard')

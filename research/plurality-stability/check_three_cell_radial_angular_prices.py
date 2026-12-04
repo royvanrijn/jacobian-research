@@ -20,23 +20,39 @@ SECOND = (
 )
 
 
-def laguerre_gram():
-    """Gram matrix of the upper-rate probes centered in dnu/d_*."""
-    intervals = [(Fraction(0), Fraction(19, 100), Fraction(6, 25), True)]
-    intervals.extend((left, right, cap, False) for left, right, cap in RATIO_ROWS)
-    powers = [arb(0) for _ in range(4 * DEGREE + 1)]
+DIRECTION_835 = (
+    10608996, 8319195, 6350839, 4848882, 3729715, 2892728, 2259548, 1774841,
+    1400203, 1108584, 880427, 701223, 560001, 448363, 359836, 289415,
+    233225, 188261, 152182, 123166, 99784, 80911, 65658, 53318,
+)
+DIRECTION_850 = (
+    10167372, 8212792, 6447638, 5046223, 3969328, 3144064, 2506712, 2009372,
+    1617575, 1306582, 1058343, 859381, 699414, 570460, 466251, 381835,
+    313283, 257477, 211935, 174684, 144149, 119071, 98441, 81445,
+)
+
+
+def laguerre_gram(degree=DEGREE, rate=RATE, row_scale=Fraction(1)):
+    """Gram matrix of the upper-rate probes centered in dnu/d_*(row_scale*t)."""
+    intervals = [(Fraction(0), Fraction(19, 100) / row_scale,
+                  enclose(Fraction(6, 25)) * enclose(row_scale).sqrt(), True)]
+    intervals.extend(
+        (left / row_scale, None if right is None else right / row_scale, enclose(cap), False)
+        for left, right, cap in RATIO_ROWS
+    )
+    powers = [arb(0) for _ in range(4 * degree + 1)]
     for left, right, lower, near_origin in intervals:
         endpoints = (enclose(left).sqrt(), None if right is None else enclose(right).sqrt())
-        integrals = moments(arb(1), *endpoints, 4 * DEGREE + 1)
+        integrals = moments(arb(1), *endpoints, 4 * degree + 1)
         for k in range(len(powers)):
-            powers[k] += integrals[k + int(not near_origin)] / enclose(lower)
+            powers[k] += integrals[k + int(not near_origin)] / lower
 
     polynomials = [
         tuple(
-            (2 * k, enclose(RATE)**j * arb((-1)**k * comb(j, k)) / factorial(k))
+            (2 * k, enclose(rate)**j * arb((-1)**k * comb(j, k)) / factorial(k))
             for k in range(j + 1)
         )
-        for j in range(1, DEGREE + 1)
+        for j in range(1, degree + 1)
     ]
     means = [sum(a * powers[k] for k, a in p) / powers[0] for p in polynomials]
     return arb_mat([
@@ -63,10 +79,14 @@ def positive_pivots(matrix):
     return least_pivot
 
 
-def verify(gram, probes, finite, total):
-    precision_matrix = arb_mat([[int(i == j) for j in range(DEGREE)] for i in range(DEGREE)])
+def verify(gram, probes, finite, total, rate=RATE, probe_rate=RATE):
+    degree = gram.nrows()
+    precision_matrix = arb_mat([[int(i == j) for j in range(degree)] for i in range(degree)])
     for tau, direction in probes:
-        vec = arb_mat([[enclose(Fraction(x, 2**24))] for x in direction])
+        assert len(direction) <= degree
+        v = [enclose(Fraction(x, 2**24) * (probe_rate / rate)**j)
+             for j, x in enumerate(direction, 1)]
+        vec = arb_mat([[x] for x in v + [arb(0)] * (degree - len(direction))])
         precision_matrix -= enclose(tau) * vec * vec.transpose()
     first_pivot = positive_pivots(precision_matrix)
     second_pivot = positive_pivots(enclose(finite) * precision_matrix.inv() - gram)
@@ -75,7 +95,7 @@ def verify(gram, probes, finite, total):
         (cap * lower)**2 >= right if right is not None and right < 1 else cap * lower >= 1
         for _, right, lower in RATIO_ROWS
     )
-    tail = RATE**(2 * DEGREE + 2) * (1 + 1 / (1 - RATE**2)) * cap
+    tail = rate**(2 * degree + 2) * (1 + 1 / (1 - rate**2)) * cap
     assert finite + tail < total < 1
     print(
         f"rank={len(probes)} finite={finite} total<{total} "
@@ -123,10 +143,13 @@ def positive_integral(coefficients, threshold):
     return upper
 
 
-def verify_quantile_caps():
-    rate = enclose(RATE)
-    directions = [enclose(Fraction(x, 2**24)) for x in FIRST]
-    coefficients = [arb(0) for _ in range(DEGREE + 1)]
+def verify_quantile_caps(
+    direction=FIRST, rate=RATE, upper_price=Fraction(343,1000), lower_price=Fraction(448,1000),
+    upper_cap=Fraction(27147,100000), lower_cap=Fraction(24846,100000),
+):
+    rate = enclose(rate)
+    directions = [enclose(Fraction(x, 2**24)) for x in direction]
+    coefficients = [arb(0) for _ in range(len(direction) + 1)]
     for j, direction in enumerate(directions, 1):
         for k in range(j + 1):
             coefficients[k] += direction * rate**j * ((-1)**k * comb(j, k)) / factorial(k)
@@ -134,13 +157,37 @@ def verify_quantile_caps():
     tail = 2 * (-arb(20)).exp() * sum(
         abs(direction) * rate**j for j, direction in enumerate(directions, 1)
     )
-    for sign, threshold, upper in [(1, Fraction(343,1000), Fraction(27147,100000)),
-                                   (-1, Fraction(448,1000), Fraction(24846,100000))]:
+    for sign, threshold, upper in [(1, upper_price, upper_cap), (-1, lower_price, lower_cap)]:
         bound = (enclose(threshold / 3) + tail
                  + enclose(threshold) * (-arb(40)).exp()
                  + positive_integral([sign*c for c in coefficients], threshold))
         assert bound < enclose(upper)
         print("tercile endpoint upper",sign,bound.upper(),flush=True)
+
+
+def verify_transported_rows():
+    # The lower row is increasing, including its jump at 19/100.
+    assert RATIO_ROWS[0][2]**2 >= Fraction(6, 25)**2 * Fraction(19, 100)
+    assert all(a[2] <= b[2] for a, b in zip(RATIO_ROWS, RATIO_ROWS[1:]))
+    cases = (
+        ("4/5", "41/50", FIRST, "4/5", "9/10", "853/1000", "427/500"),
+        ("41/50", "167/200", DIRECTION_835, "167/200", "681/1000", "863/1000", "433/500"),
+        ("167/200", "17/20", DIRECTION_850, "17/20", "341/500", "903/1000", "909/1000"),
+    )
+    for lo, hi, direction, probe_rate, tau, finite, total in cases:
+        lower, upper = Fraction(lo), Fraction(hi)
+        row_scale = Fraction(9, 16) * lower**2 / (1 - lower**2)
+        assert row_scale >= 1
+        gram = laguerre_gram(24, upper, row_scale)
+        print(f"transported row [{lo},{hi}]", flush=True)
+        verify(gram, [(Fraction(tau), direction)], Fraction(finite), Fraction(total),
+               upper, Fraction(probe_rate))
+    verify_quantile_caps(DIRECTION_835, Fraction(167, 200),
+                         Fraction(143, 500), Fraction(253, 500),
+                         Fraction(1427, 5000), Fraction(2369, 10000))
+    verify_quantile_caps(DIRECTION_850, Fraction(17, 20),
+                         Fraction(251, 1000), Fraction(21, 40),
+                         Fraction(581, 2000), Fraction(23, 100))
 
 
 if __name__ == "__main__":
@@ -154,3 +201,4 @@ if __name__ == "__main__":
         Fraction(467, 1000),
     )
     verify_quantile_caps()
+    verify_transported_rows()

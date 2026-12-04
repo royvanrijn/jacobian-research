@@ -1,0 +1,103 @@
+# Balanced three-cell simplex optimality through correlation \(4/5\)
+
+For every \(d\ge2\) and \(0<r\le4/5\), the regular three-cell
+Gaussian simplex maximizes \(r\)-noise stability among ordinary balanced
+measurable partitions of \(\mathbb R^d\).
+Equality holds only up to orthogonal transformations, label
+permutations and null sets. The corresponding asymptotic
+low-influence Plurality Is Stablest bound holds for three choices
+at every such fixed correlation.
+
+The new band is \(197/250\le r\le4/5\).
+For a balanced width profile \(p(t)\) on that band, let \(X_r(p)\)
+be the independently aligned-arc gain over the constant widths,
+and set \(z=p-(1,1,1)/3\) and \(E=\int\min(\sqrt t,1)|z|^2\,d\nu\).
+The following stronger width comparison holds throughout the band.
+\[
+                              X_r(p)\le-\frac{3}{10^8}E.          \tag{PB1}
+\]
+It combines the two-coordinate radial reduction with two overlapping
+directed angular comparisons.
+
+[Exact polar gains and variances](THREE_CELL_EXACT_DIAGONAL_VARIANCE.md)
+· [The two-coordinate comparison](THREE_CELL_RADIAL_ANGULAR_PRICES.md)
+
+## Exhausting the feasible moment domain
+
+Let \(\beta=\int\varphi z\,d\nu\) be the probe in (RP1).
+Ordinary balance puts it in the feasible domain of (RP6).
+For \(|\beta|\le1/50\) the directed relative bound (RP9) gives
+\(X_r\le-(69/1000)|\beta|^2\), including \(\beta=0\) by (RP1) and (RS2).
+The latter inequalities also give
+\[
+ X_r\le\frac{6781}{10000}|\beta|^2-\frac{141}{2500}E
+\]
+since every angular variance is nonnegative and
+\(d_*(t)\ge(6/25)\min(\sqrt t,1)\).
+A convex combination of these two bounds cancels \(|\beta|^2\).
+The resulting coefficient of \(E\) is at most \(-1/200\).
+Indeed \((69/1000)(141/2500)/(6781/10000+69/1000)>1/200\).
+
+For \(|\beta|>1/125\), the directed outer cover (RP8) gives
+\(X_r<-3/10^8\). The replay verifies this absolute margin at the
+vertices of all outer triangles in each of four closed rate slabs.
+The bound extends to each triangle by convexity of the priced
+quadratic score. All 631 outer triangles together with the recorded
+near-origin triangles cover the enclosing moment polygon in one
+label ordering, and the near-origin triangles lie entirely within
+\(|\beta|\le1/125\). Relabeling covers the other orderings.
+Since \(E\le2/3<1\), this proves (PB1) in the outer region.
+The inner radius \(1/50\) exceeds \(1/125\), so the two cases
+cover every profile, including their boundaries.
+
+[Directed outer cover](check_three_cell_radial_angular_price_band.py)
+· [Directed relative basin](check_three_cell_radial_angular_price_inner.py)
+
+## Gaussian and voting consequences
+
+For a balanced planar partition, circular rearrangement of each
+label separately bounds its gain by \(X_r\) of its width profile.
+By (PB1) a maximizing partition on the new band has constant circular
+widths \(1/3\). To check equality, for each positive angular
+Mehler parameter \(a\), write its kernel as
+\(a e^{-a}\cos\theta\) plus the remainder. The remainder is
+nondecreasing in \(\cos\theta\), as its derivative in
+\(\cos\theta\) is \(a(e^{a\cos\theta}-e^{-a})\ge0\).
+Circular rearrangement therefore bounds the remainder by the
+aligned arc value. The first Fourier harmonic has modulus at most
+\(\sin(\pi/3)/\pi\) for each circular section of measure \(1/3\).
+Strict ordering by the cosine gives equality only on an arc.
+In the pairing of the harmonics at two radii, equality also
+requires their centers to agree. Each pair of positive radii has
+positive kernel density. Equality in the integrated bound therefore
+gives a radius-independent arc for each label almost everywhere.
+Three disjoint arcs of measure \(1/3\) yield the regular tripod.
+
+Existence and the Heilman–Tarter dimension reduction theorem apply
+to the fixed positive rates under consideration and to every
+balanced three-cell maximizer. They reduce the Gaussian inequality
+and equality in every \(d\ge2\) to the planar statements.
+The established lower interval reaches \(197/250\), so its union
+with the new band includes every \(0<r\le4/5\).
+
+The Isaksson–Mossel transfer applies pointwise at a fixed correlation.
+For every \(0<r\le4/5\) and every additive error \(\varepsilon>0\),
+a balanced three-choice rule on uniform independent votes whose
+per-voter influences are below a threshold depending on \(r\) and
+\(\varepsilon\) has stability at most the limiting plurality
+stability plus \(\varepsilon\).
+This is the positive-correlation implication of their Theorem 1.10,
+using the Gaussian transfer in Theorem 7.1 and the plurality limit
+in Lemma 7.3.
+
+[Previously joined interval and equality](THREE_CELL_PROFILE_REFLECTED_JOIN_788.md#reflected-chord-and-equality)
+· [Heilman–Tarter, Theorem 1.9](https://doi.org/10.1017/fms.2021.56)
+· [Isaksson–Mossel, Theorem 1.10](https://arxiv.org/abs/0903.3362)
+
+The results past \(4/5\) include a restricted moment-amplitude
+comparison through \(0.82\) and a two-coordinate radial reduction
+through \(0.85\). The unrestricted intermediate interval above
+\(4/5\) remains open.
+
+[Amplitude comparison through \(0.82\)](THREE_CELL_DV6_BRIDGE_082.md)
+· [Radial reduction through \(0.85\)](THREE_CELL_HIGH_RATE_RADIAL_COMPRESSION.md)

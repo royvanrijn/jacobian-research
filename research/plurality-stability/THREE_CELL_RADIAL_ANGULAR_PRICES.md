@@ -189,9 +189,8 @@ With prices fixed, the right side is convex in
 moment polytope, it suffices to check its vertices. In the rank-one
 case each fixed price gives a disk in the centered label plane,
 by completing the square in the terms involving \(\widehat\beta_1\).
-The remaining verification is a directed upper enclosure of the integral in
-(RP5) over enough moment polytopes to exhaust the admissible region
-outside (RP3). The radial replay itself does not verify that cover.
+The outer cover (RP8) and relative comparison (RP9) use this
+framework to exhaust the admissible moment domain.
 [Common angular response (CM5)](THREE_CELL_COMMON_MOMENT_SLICES.md)
 · [Band bound on the common response (AS5)](THREE_CELL_COMMON_MOMENT_ANGULAR_SCHUR.md#a-scalar-price-accounts-for-the-radial-head)
 
@@ -255,9 +254,253 @@ tail masses for the angular terms, with sine increments bounded
 by 2. Finally the directed comparison takes the maximum of the
 four vertex bounds from (RP5). The cell is a test of the
 joint price construction with a strictly positive margin.
-The directed cover of the rest of (RP6) remains open.
+The next two comparisons cover the rest of (RP6).
 [Diagonal Taylor coefficients (DV7)](THREE_CELL_EXACT_DIAGONAL_VARIANCE.md#every-angular-diagonal-degree-favors-equal-widths)
 · [Cell checker](check_three_cell_radial_angular_price_cell.py)
 · [Dyadic cell witness](three_cell_radial_angular_price_cell.json)
 
     .venv/bin/python -B research/plurality-stability/check_three_cell_radial_angular_price_cell.py
+
+## Directed outer cover throughout the band
+
+The rank-one comparison excludes every balanced profile with
+\[
+ 197/250\le r\le4/5,\qquad |\beta_1|>1/125.                       \tag{RP8}
+\]
+The replay uses (RP5) with \(\zeta=0\) in all four rate slabs.
+The radial coefficient \(153/200\) and squared-moment coefficient
+\(6781/10000\) can each be multiplied by \((r/(4/5))^2\), because
+each degree in \(Q_r\) is at least two and the probe defining
+\(\beta_1\) stays fixed. Use the slab upper endpoint for this factor.
+
+Let \(a=\beta_{1,1}\) and \(b'=-\beta_{1,3}\) after sorting the three
+label coordinates in decreasing order. Then
+\(\beta_1=(a,b'-a,-b')\) and its squared norm is
+\(a^2+(b'-a)^2+b'^2\). The directed caps in (RP6) give the rational
+polygon
+\[
+ 0\le a\le U_+,\quad 0\le b'\le L_+,\quad
+ a\le2b',\quad b'\le2a,\qquad
+ U_+=27147/100000,\quad L_+=12423/50000 .
+\]
+Its vertices are the origin,
+\((U_+,U_+/2)\), \((U_+,L_+)\), and \((L_+/2,L_+)\).
+Split along the segment from the origin to \((U_+,L_+)\).
+Each refinement splits a triangle at its three edge midpoints.
+Each leaf either has all vertices in the closed ball
+\(|\beta_1|\le1/125\), or has a strictly negative (RP5) bound,
+checked at all three vertices with one common price. The squared
+norm and fixed-price bound are convex on the triangle.
+The replay follows all four children of every nonterminal node.
+
+The support computation for an outer price uses the same positive
+polar degrees and joint width constraints as (RP7), with the
+following sharper control. Put \(v=q-b\), set \(c\) to the
+slab-scaled radial coefficient, write \(g(t)=\xi+\varphi(t)\eta\),
+and let \(A_{mi}(t)\) be the coefficient multiplying the sine
+increment of label \(i\) at frequency \(m\). The true local
+expression is bounded by
+\[
+ -(1-c)d_*|v|^2+L|v|,\qquad
+ L^2=\sum_i\left(|g_i|+\sum_m m\pi |A_{mi}|\right)^2 .
+\]
+This follows from the width Lipschitz bounds for the sine functions.
+For a second bound put
+\[
+ l_i=g_i-\sum_m m\pi\cos(m\pi/3)A_{mi},\qquad
+ H=\tfrac12\sum_m(m\pi)^2\max_i|A_{mi}|.
+\]
+Taylor expansion at \(b\) gives the upper bound
+\[
+ -((1-c)d_*-H)|v|^2+|l-\bar l\mathbf1|\,|v|,\qquad
+ \bar l=\tfrac13\sum_i l_i .
+\]
+The checker uses both bounds to constrain every width with
+positive local score to a centered cube. When there is a dyadic
+cube of radius at most \(1/4\) containing these widths, use its
+denominator-144 width lattice and dependent rounding on the
+intersection with the plane \(\sum_i q_i=1\). On all other panels
+use the full denominator-144 triangle. This restriction applies
+to the true expression before dropping the higher positive
+diagonal degrees.
+
+For the Laguerre price above \(t=16\), use Cauchy–Schwarz and the
+exact integral of the squared Laguerre polynomial, computed from
+incomplete Gamma moments. The angular price fields use their true
+last constant probe values in the tail. The diagonal contribution
+combined with the lower radial row is nonpositive there.
+The angular energy constants, width coefficient enclosures and
+dependent rounding errors are directed as in (RP7).
+The proof uses rational dyadic price data throughout.
+
+    .venv/bin/python -B research/plurality-stability/check_three_cell_radial_angular_price_band.py --workers 6
+
+[Outer band checker](check_three_cell_radial_angular_price_band.py)
+· [Dyadic prices and complete trees](three_cell_radial_angular_price_band.json.xz)
+
+## A relative angular-price basin
+
+Let \(p(t)\) be a balanced width profile and let \(\beta=\beta_1\) be
+the centered label moment in (RP1). For \(197/250\le r\le4/5\),
+\[
+ X_r(p)<-\frac{69}{1000}|\beta|^2
+ \qquad\left(0<|\beta|\le\frac1{50}\right).                       \tag{RP9}
+\]
+If \(\beta=0\) and \(p\) is nonconstant, (RP1), (RS1), and (RS2)
+give \(X_r(p)\le-(1-c)\int d_*|z|^2\,d\nu<0\).
+
+Write \(s=|\beta|>0\), \(e=\beta/s\), \(c=153/200\),
+\(\tau=6781/10000\) and \(\varphi=y_1^{\mathsf T}\mathbf L\).
+Use the normalized Fourier amplitudes
+\[
+ a_m(q)=\frac{\sin(m\pi q)}{m\pi},\quad
+ d_m=a_m^{\prime}(1/3)=\cos(m\pi/3),\quad
+ h_{mi}=a_m(p_i)-a_m(1/3).
+\]
+For \(n\ge1\) let \(a_n^{\rm row}=b_n\,d\mu_n/d\nu\). For each
+\(1\le m\le16\) use the positive operator
+\[
+ A_mZ(t)=\sum_{\substack{n\le16\n\sim m}}
+        a_n^{\rm row}(t)q^\oplus_{n,m}(Z(t)-\mathbb E_{\mu_n}Z),
+ \qquad g_m=A_mZ,\qquad
+ B=\sum_m d_m^2\langle Z,A_m Z\rangle_\nu.
+\]
+Here \(Z\) is the same rational step function for all label components
+and all frequencies, supported in \(0\le \sqrt t<4\). Its exact
+heights and endpoints are in the witness file.
+
+In the identity for the quadratic energy of \(h_{mi}\), retain the
+energy of \(h_{mi}-sd_m e_i Z\) after testing with \(sd_m e_i Z\).
+For \(n=m=1\), put \(A=\{\sqrt t\le23/100\}\),
+\(A^c=\{\sqrt t>23/100\}\), and \(\eta=1/3\).
+For every scalar \(g\), restriction of the variance identity to mixed
+pairs and the weighted square inequality give
+\[
+ \operatorname{Var}_{\mu_1}(g)\ge
+ (1-\eta)\mu_1(A^c)\int_A g^2\,d\mu_1
+ -(\eta^{-1}-1)\mu_1(A)\int_{A^c}g^2\,d\mu_1.
+\]
+Define
+\[
+ W(t)=a_1^{\rm row}(t)
+ \left((1-\eta)\mu_1(A^c)1_A(t)
+             -(\eta^{-1}-1)\mu_1(A)1_{A^c}(t)\right).
+\]
+Insert the variance lower bound with \(g=h_{1i}-s d_1 e_i Z\).
+Discard the remaining positive energies of the residuals. After also
+using ordinary balance, \(\int \varphi z\,d\nu=se\), and (RP1),
+the result is
+\[
+ \begin{split}
+ X_r(p)&\le s^2\left(\tau-\gamma+B
+                  -d_1^2\int WZ^2\,d\nu\right)
+                 +\int(-C(t,p)+s\,e\cdot L(t,p))\,d\nu(t),\
+ C(t,p)&=\mathscr D_r(t,p)-c d_*|z|^2+W\sum_i h_{1i}^2,\
+ L_i(t,p)&=(\gamma\varphi(t)-\xi)z_i
+       -2\sum_{m=1}^{16} d_m(g_m(t)-1_{\{m=1\}}W(t)Z(t))h_{mi},
+ \qquad \gamma=\frac85,\quad \xi=\frac{17}{50}.
+ \end{split}                                                     \tag{RP10}
+\]
+There is no pointwise smallness assumption on the widths.
+
+Set \(u=\sqrt t\), \(v=\min(u,1)\), and let \(P(t,p)\) be the Euclidean
+norm of the centered projection of \(L(t,p)\). In each \(u\) panel with
+left endpoint \(u_l\), an upper bound for
+\(v(-C+sP)/s^2\) is
+\[
+ \sup_{y\ge \min(u_l,1)/R}\{-\widetilde C y^2+P y\},
+ \qquad \widetilde C=C/v,\quad R=1/50.                           \tag{RP11}
+\]
+Indeed \(y=v/s\) lies in the enlarged domain. For
+\(\widetilde C>0\), the maximum is evaluated at
+\(\max\{\min(u_l,1)/R,P/(2\widetilde C)\}\). The supremum is convex
+in \((\widetilde C,P)\) because it is a supremum of affine functions.
+
+For \(|z|\le1/20\), use the exact tangent coefficient
+\[
+ D_0=\frac{1-K_x(-1/2)-cd_*}{v},\qquad x=\frac{r^2t}{1-r^2}.
+\]
+The diagonal lower loss from nonlinearity is at most
+\((2\pi/(3v))\sqrt{\pi x}e^{-x}\sqrt{2/3}\,|z|\); this is the cubic
+Taylor remainder using the negative cosine interval of the width
+path. For the residual term the bounds
+\[
+ \frac12-\frac{\pi}{2}\sqrt{2/3}|z|
+ \ \le\ \frac{h_{1i}}{z_i} \le\ \frac12+\frac{\pi}{2}\sqrt{2/3}|z|
+\]
+hold by Taylor when \(z_i\ne0\), with the corresponding derivative
+when \(z_i=0\). Multiply the appropriate squared endpoint by a lower
+bound on \(W/v\), with the upper endpoint used for negative weight.
+The resulting lower bound for \(\widetilde C/|z|^2\) is positive.
+For the response, use its exact tangent in \(z\). The error satisfies
+\[
+ \|h_m-d_m z\|\le
+ \begin{cases}
+  (m\pi)|z|^2/(2\sqrt2), &3\nmid m,\
+  (m\pi)^2|z|^3/(6\sqrt3), &3\mid m.
+ \end{cases}
+\]
+These estimates use \(\sum_i z_i^4=|z|^4/2\) for the centered label
+plane and \(\sum_i z_i^6\le |z|^6/3\). The second derivative of \(a_m\)
+vanishes at \(1/3\) for \(3\mid m\). These estimates and the unconstrained
+quadratic maximum in (RP11) bound this width region.
+
+For \(|z|>1/20\), truncate the positive diagonal losses of (DV7) at
+\(n=32\). There is no zeroth-harmonic addition to this truncated cost.
+The coefficients \(a_n^{\rm row}/v\) are enclosable by endpoints and
+the single possible interior critical point. The cost and response
+are each sums of one-width terms. Round dependently to adjacent
+denominator-240 widths, retaining the coordinate means and the sum.
+Such rounding exists as the convex combination of vertices of the
+intersection of the coordinate box with the unit-sum plane. Every
+vertex has width entries on the grid, since the total and the
+coordinate endpoints are multiples of \(1/240\). Each coordinate
+variance is at most \(1/(4\cdot240^2)\), and every rounded triple
+has distance at least \(1/20-\sqrt3/240\) from \(b\).
+
+If \(U_C\) is an upper bound on the scalar second derivative of
+the normalized truncated cost, its value at the original widths
+is at least the averaged nodal cost minus \(3U_C/(8\cdot240^2)\).
+The proof uses \(|(a_m^2)^{\prime\prime}|\le2\) and
+\(|((a_1-a_1(1/3))^2)^{\prime\prime}|\le6\). The nodal cost uses the
+cancellation of its linear term in the sum of widths before enclosing
+coefficients. Each coordinate of the response has second derivative
+with absolute value at most
+\(U_P=\sum_m 2|d_m(g_m-1_{\{m=1\}}WZ)|\,m\pi\).
+The norm of the centered response is bounded by the averaged nodal
+norm plus \(\sqrt3\,U_P/(8\cdot240^2)\), using the contraction of the
+centered projection and convexity of the norm. Deduct and add the
+two errors to each node, respectively. By convexity in (RP11), the
+maximum over the adjusted nodes bounds the original widths. Where
+the adjusted nodal cost fails the positivity test, (RS2) gives
+\(\widetilde C\ge ((1-c)(6/25)+\min(0,W/v))|z|^2\). Use
+\(|h_{mi}|\le |z_i|\) for the accompanying response bound.
+
+For \(u\ge4\), \(Z=0\) and \(d_*=39/50\). Bound
+\(C/|z|^2\) below by \((1-c)(39/50)-|W(4^2)|\). All the
+\(a_n^{\rm row}\) with \(n\le16\) are decreasing on this tail,
+so each \(|g_m|\) is bounded by the sum of the absolutes of its
+individual degree terms at the left endpoint. Use the Gaussian moment
+recurrence for the exact polynomial tail norm of
+\(\gamma\varphi-\xi\) and the triangle inequality for the remaining
+response norm in \(L^2(\nu|_{u\ge4})\).
+
+The directed replay splits the rates into 24 intervals of length
+\(1/2000\). It computes the angular step moments by incomplete
+Gamma functions and integrates panelwise constants against
+\(d\nu/v\). The largest upper bound for the coefficient of \(s^2\)
+in (RP10) is below \(-0.06999\).
+
+The default replay checks every rate slab at radius \(1/50\).
+The rounded-width calculation encloses the Arb endpoints in binary64
+and checks both conversion directions. Binary64 arithmetic is rounded
+outward with the adjacent representable numbers. For square roots
+the candidate upper is also checked after squaring with downward
+rounding.
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_radial_angular_price_inner.py
+~~~
+
+[Relative basin checker](check_three_cell_radial_angular_price_inner.py)
+· [Exact step probe](three_cell_radial_angular_price_inner.json)

@@ -1,0 +1,289 @@
+"""Replay a full-band outer cover for the two-coordinate radial price bound."""
+
+import json
+import lzma
+from argparse import ArgumentParser
+from concurrent.futures import ProcessPoolExecutor
+from fractions import Fraction as Q
+from functools import cache
+from math import comb, factorial
+from pathlib import Path
+
+import numpy as np
+from flint import arb, ctx
+
+from check_three_cell_radial_angular_price_cell import (
+    bound_diag, dot_upper, dyad, gamma_strip, poly_at_range, q,
+)
+from check_three_cell_radial_angular_prices import FIRST, RATIO_ROWS, enclose
+
+
+WIDTH = 144
+PANEL_ORDER = 1000
+OUTER_RADIUS = Q(1, 125)
+ANGLE_ORDER = 9
+DIAGONAL_ORDER = 50
+POLAR_ORDER = 60
+END = Q(16)
+RATE = Q(4, 5)
+RANK_COEFFICIENT = Q(6781, 10000)
+ROW_COEFFICIENT = Q(153, 200)
+INPUT = Path(__file__).with_name("three_cell_radial_angular_price_band.json.xz")
+SCALE = 2**24
+TABLE_SCALE = 2**26
+
+
+@cache
+def width_table(radius):
+    center = arb(1) / 3
+    if radius is None:
+        widths = [arb(j) / WIDTH for j in range(WIDTH + 1)]
+        grid = [(i, j, WIDTH-i-j) for i in range(WIDTH + 1) for j in range(WIDTH-i+1)]
+        mesh = arb(1) / WIDTH
+    else:
+        half_width = WIDTH // 2
+        mesh = enclose(radius / half_width)
+        widths = [center + j * mesh for j in range(-half_width, half_width + 1)]
+        grid = [
+            (i, j, 3*half_width-i-j)
+            for i in range(WIDTH + 1)
+            for j in range(max(0, half_width-i), min(WIDTH, 3*half_width-i) + 1)
+        ]
+    response = [[dyad(u-center) for u in widths],
+                [dyad((u-center)*(u-center)) for u in widths]]
+    for m in range(1, DIAGONAL_ORDER + 1):
+        sb = (m*center).sin_pi()
+        den = (m*arb.pi())**2
+        response.append([dyad(((m*u).sin_pi()*(m*u).sin_pi()-sb*sb)/den)
+                         for u in widths])
+    for m in range(1, ANGLE_ORDER + 1):
+        sb = (m*center).sin_pi()
+        response.append([dyad((m*u).sin_pi()-sb) for u in widths])
+    return np.array(response, dtype=np.int64).transpose(0, 2, 1), np.array(grid).T, mesh
+
+
+def width_radius(row, radial_price, angular_price):
+    """Enclose all width triples at which the true local support is positive."""
+    if not row > 0:
+        return None
+    pi = arb.pi()
+    slope = list(radial_price)
+    lipschitz = [abs(x) for x in slope]
+    quadratic = arb(0)
+    for m, scores in enumerate(angular_price, 1):
+        for i, score in enumerate(scores):
+            lipschitz[i] += m*pi*abs(score)
+            slope[i] -= m*pi*(arb(m)/3).cos_pi()*score
+        quadratic += (m*pi)**2 * max(abs(a).upper() for a in scores) / 2
+    norm = sum(a*a for a in lipschitz).sqrt()
+    ub = (norm / row).upper()
+    if row > quadratic:
+        common = sum(slope) / 3
+        norm = sum((a-common)*(a-common) for a in slope).nonnegative_part().sqrt()
+        ub = min(ub, (norm/(row-quadratic)).upper())
+    if not ub <= arb(1)/4:
+        return None
+    radius = Q(1, 4)
+    while radius > Q(1, 2**14) and ub <= enclose(radius/2):
+        radius /= 2
+    return radius
+
+
+@cache
+def prepare_band(rate_lower, rate_upper, edges):
+    rlo, rhi = map(enclose, (rate_lower, rate_upper))
+    dmin, dmax = 1-rhi**2, 1-rlo**2
+    ends = [arb(0)] + [-enclose(edge).log() for edge in edges[1:-1]] + [None]
+    end = enclose(END)
+    assert ends[-2] < end
+    phi_coeff = [
+        sum(enclose(Q(FIRST[j-1], SCALE))*enclose(RATE)**j
+            * arb((-1)**k*comb(j, k))/factorial(k) for j in range(max(k, 1), 17))
+        for k in range(17)
+    ]
+    integrals = [end.gamma_upper(arb(k+1)) for k in range(2*len(phi_coeff)-1)]
+    tail_phi = (sum(a*b*integrals[j+k] for j, a in enumerate(phi_coeff)
+                    for k, b in enumerate(phi_coeff))*(-end).exp()).sqrt()
+    rational_nodes = {Q(k*k, PANEL_ORDER**2): -1 for k in range(1, 4*PANEL_ORDER + 1)}
+    rational_nodes.update({lower: i for i, (lower, _, _) in enumerate(RATIO_ROWS)})
+    merged = [(t, -1, i) for i, t in enumerate(ends[:-1])]
+    merged.extend((enclose(t), row, -1) for t, row in rational_nodes.items())
+    merged.sort(key=lambda t: float(t[0]))
+    assert all(a[0] < b[0] for a, b in zip(merged, merged[1:]))
+
+    gamma_masses = [None]
+    gamma_tails = [None]
+    gamma_weights = [None]
+    for n in range(1, POLAR_ORDER + 1):
+        shape = 1 + arb(n)/2
+        gamma_masses.append([gamma_strip(shape, a, b, dmin, dmax)
+                             for a, b in zip(ends, ends[1:])])
+        gamma_tails.append((end/dmax).gamma_upper(shape, 1))
+        gamma_weights.append(
+            (dmin*(2*rlo)**n).union(dmax*(2*rhi)**n)*shape.gamma()**2/factorial(n)
+        )
+
+    panels = []
+    row_factor = enclose(ROW_COEFFICIENT*(rate_upper/RATE)**2)
+    row_index, step_index = -1, -1
+    for (left, row, step), (right, _, _) in zip(merged, merged[1:]):
+        if row >= 0:
+            row_index = row
+        if step >= 0:
+            step_index = step
+        assert step_index >= 0
+        if row_index >= 0:
+            row_lower = row_upper = enclose(RATIO_ROWS[row_index][2])
+        else:
+            row_lower = enclose(Q(6, 25))*left.sqrt()
+            row_upper = enclose(Q(6, 25))*right.sqrt()
+        row_cost = row_factor*row_upper
+        guard = (1-row_factor)*row_lower
+        radial = poly_at_range(phi_coeff, left, right)
+        d_bounds = [None] + [bound_diag(n, left, right, rlo, rhi)
+                             for n in range(1, POLAR_ORDER + 1)]
+        diagonal = [arb(0)]*DIAGONAL_ORDER
+        for n in range(1, DIAGONAL_ORDER + 1):
+            for m in range(1+(n%2 == 0), n+1, 2):
+                diagonal[m-1] += q(n, m)*d_bounds[n][0]
+        panels.append((step_index, (-left).exp()-(-right).exp(), guard,
+                       radial, row_cost, diagonal, [h[1] for h in d_bounds[1:]]))
+    return panels, gamma_masses, gamma_tails, gamma_weights, tail_phi
+
+
+def certify_price(args):
+    lower, upper, edges, ind, price = args
+    ctx.prec = 120
+    assert len(price["eta"]) == len(price["balance"]) == 3
+    assert len(price["probes"]) == ANGLE_ORDER
+    assert all(len(table) == len(edges)-1 and all(len(row) == 3 for row in table)
+               for table in price["probes"])
+    eta = [arb(x)/SCALE for x in price["eta"]]
+    xi = [arb(x)/SCALE for x in price["balance"]]
+    psi = [[[arb(x)/SCALE for x in row] for row in table] for table in price["probes"]]
+    panels, weights, tails, gamma_weights, tail_phi = prepare_band(lower, upper, edges)
+    total = (tail_phi*sum(abs(a) for a in eta)
+             + (-enclose(END)).exp()*sum(abs(a) for a in xi))*arb(2)/3
+    moments = []
+    for m, table in enumerate(psi, 1):
+        moment = []
+        for n in range(m, POLAR_ORDER + 1, 2):
+            mean = [sum(w*a for w, a in zip(weights[n], column)) for column in zip(*table)]
+            variance = sum(
+                sum(w*(a-mu.mid())*(a-mu.mid()) for w, a in zip(weights[n], column))
+                for column, mu in zip(zip(*table), mean)
+            )
+            factor = q(n, m)/(m*arb.pi())**2
+            coefficient = gamma_weights[n]*factor
+            total += coefficient*variance
+            total += 4*coefficient*tails[n]*sum(abs(a-b) for a, b in zip(table[-1], mean))
+            moment.append((n-1, mean, -2*factor))
+        moments.append(moment)
+    for step, mass, guard, radial, row_cost, diagonal, radial_angles in panels:
+        radial_price = [radial*a+b for a, b in zip(eta, xi)]
+        response = [[-a, row_cost]+diagonal[:] for a in radial_price]
+        bend = [2*row_cost+2*sum(diagonal)]*3
+        angular_price = []
+        for m, (table, parts) in enumerate(zip(psi, moments), 1):
+            angular = [arb(0)]*3
+            for n, mean, factor in parts:
+                for i, (a, b) in enumerate(zip(table[step], mean)):
+                    angular[i] += factor*(a-b)*radial_angles[n]
+            angular_price.append(angular)
+            for i, coefficient in enumerate(angular):
+                response[i].append(coefficient)
+                bend[i] += (m*arb.pi())**2 * abs(coefficient)
+        radius = width_radius(guard, radial_price, angular_price)
+        widths, grid, mesh = width_table(radius)
+        heights = [dot_upper(a, widths) for a in response]
+        maximum = arb(int(np.max(sum(a[b] for a, b in zip(heights, grid))))) / TABLE_SCALE**2
+        total += (mass*(maximum+sum(bend)*mesh**2/8)).upper()
+    num, exp = total.upper().man_exp()
+    return ind, Q(int(num))*Q(2)**int(exp)
+
+
+def energy(vertex):
+    x, y = vertex
+    return x*x+(y-x)**2+y*y
+
+
+def subdivide(triangle):
+    def midpoint(p, q):
+        return tuple((a+b)/2 for a, b in zip(p, q))
+    a, b, c = triangle
+    u, v, w = midpoint(a, b), midpoint(b, c), midpoint(a, c)
+    return (a, u, w), (u, b, v), (w, v, c), (u, v, w)
+
+
+def verify_tree(slab, upper, prices, results):
+    accepted = {path: str(ind) for path, ind in slab["accepted"]}
+    near = set(slab["local"])
+    assert len(accepted) == len(slab["accepted"])
+    assert len(near) == len(slab["local"])
+    assert not near.intersection(accepted)
+    all_leaves = near.union(accepted)
+    prefixes = {leaf[:i] for leaf in all_leaves for i in range(1, len(leaf))}
+    assert not prefixes.intersection(all_leaves)
+    tau = RANK_COEFFICIENT*(upper/RATE)**2
+    seen = set()
+    worst = Q(-1)
+    def visit(path, triangle):
+        nonlocal worst
+        if path in accepted:
+            seen.add(path)
+            ind = accepted[path]
+            a, b, c = prices[ind]["eta"]
+            coeff = [Q(a-b, SCALE), Q(b-c, SCALE)]
+            upper_bound = max(
+                results[ind]+tau*energy(v)+sum(x*y for x, y in zip(v, coeff))
+                for v in triangle
+            )
+            assert upper_bound < 0, (path, upper_bound)
+            worst = max(worst, upper_bound)
+        elif path in near:
+            seen.add(path)
+            assert max(map(energy, triangle)) <= OUTER_RADIUS**2
+        else:
+            assert path in prefixes, path
+            for k, child in enumerate(subdivide(triangle)):
+                visit(path+str(k), child)
+    origin = (Q(0), Q(0))
+    upper_cap, lower_cap = Q(27147, 100000), Q(12423, 50000)
+    edge = (upper_cap, lower_cap)
+    visit("0", (origin, (upper_cap, upper_cap/2), edge))
+    visit("1", (origin, edge, (lower_cap/2, lower_cap)))
+    assert seen == all_leaves
+    return worst
+
+
+def main():
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("--workers", type=int, default=1)
+    args = parser.parse_args()
+    with lzma.open(INPUT, "rt") as source:
+        data = json.load(source)
+    edges = tuple(map(Q, data["edges"]))
+    assert edges[0] == 1 and edges[-1] == 0
+    assert all(a > b for a, b in zip(edges, edges[1:]))
+    prices = data["prices"]
+    previous = Q(197, 250)
+    for slab in data["slabs"]:
+        lower, upper = Q(slab["lo"]), Q(slab["hi"])
+        assert lower == previous and lower < upper <= RATE
+        required = sorted({str(ind) for _, ind in slab["accepted"]})
+        jobs = [(lower, upper, edges, ind, prices[ind]) for ind in required]
+        if args.workers == 1:
+            results = dict(map(certify_price, jobs))
+        else:
+            with ProcessPoolExecutor(args.workers) as pool:
+                results = dict(pool.map(certify_price, jobs))
+        bound = verify_tree(slab, upper, prices, results)
+        assert bound < -Q(3, 10**8), (lower, upper, bound)
+        print(f"[{lower}, {upper}] {len(slab['accepted'])} excluded triangles, "
+              f"{len(slab['local'])} near triangles, margin {float(-bound):.9g}", flush=True)
+        previous = upper
+    assert previous == RATE
+
+
+if __name__ == "__main__":
+    main()

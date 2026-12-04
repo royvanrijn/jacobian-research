@@ -1592,6 +1592,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Adverse profiles must carry energy in three separated radial regions | Internal result | proved | [Source](../plurality-stability/THREE_CELL_THREE_REGION_PRESSURE.md) |
 | A two-coordinate radial reduction with exact balanced feasible domain | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_ANGULAR_PRICES.md) |
 | A shared three-label radial-angular price excludes a full-band moment cell | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_ANGULAR_PRICES.md) |
+| A continuous polar amplitude strip from 0.788 through 0.82 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_DV6_BRIDGE_082.md) |
+| A two-coordinate radial reduction for the entire band from 0.80 to 0.85 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGH_RATE_RADIAL_COMPRESSION.md) |
+| Joint angular prices exclude the entire outer moment region through 0.80 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_ANGULAR_PRICES.md) |
+| A relative angular comparison closes the inner moment ball through 0.80 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_ANGULAR_PRICES.md) |
+| Balanced three-cell Plurality Is Stablest through correlation 4/5 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMPLETE_POLAR_BAND_080.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
