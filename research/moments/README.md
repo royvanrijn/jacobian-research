@@ -1450,6 +1450,14 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | An affine mass bisector with zero Gaussian pair trace forces separation | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MEDIAN_LINE_SORTING.md) |
 | The exact angular kernel controls the common polar mode at the noise scale | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_COMMON_POLAR_HARDY.md) |
 | Equal angular masses outside a central disk suffice for three-cell simplex optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_EQUAL_MASS_RADII.md) |
+| Radial width variation concentrated beyond two noise lengths is strictly suboptimal | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_EQUAL_MASS_RADII.md) |
+| A directed continuous comparison for interior circular masses near 0.90 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WIDTH_CUBE_COMPARISON.md) |
+| The width-cube entrance requires control of adjusted center scores | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WIDTH_CUBE_LOCALIZATION_BRIDGE.md) |
+| Phase variance excludes neighborhoods of arbitrary radial rotations and label orders | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ANGULAR_PHASE_VARIANCE.md) |
+| Gaussian perimeter controls radial widths and detects a sorting obstruction | Internal result | unmapped | [Source](../plurality-stability/THREE_CELL_PERIMETER_WIDTH_PROJECTION.md) |
+| A balanced radial diffusion contracts a Gaussian perimeter width budget | Internal result | open | [Source](../plurality-stability/THREE_CELL_RADIAL_WIDTH_DIFFUSION.md) |
+| Five adverse-width gain activations at correlation 393/500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EARLY_HYBRID_786.md) |
+| The two later 393/500 states admit full signed-modal activations | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LATER_HYBRID_786.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 

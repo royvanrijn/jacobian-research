@@ -243,11 +243,138 @@ at the prescribed masses. Thus the comparison yields
        +h^{-2}\|a\|^2-2a\cdot b_\nu\\
  &-\left(\frac{r}{4q_0}-(273800+6)r q_0^2\right)\frac{m^2}{h^2}.
  \end{split}
+\tag{ER4}\]
+## Width variation concentrated beyond two noise lengths
+
+Let \(9/10\le r<1\) and \(0<q_0\le9/1000\). Suppose
+\[
+  p_i(x)\ge1/4\qquad (i=1,2,3,\ x\ge q_0\text{ almost everywhere}).
 \]
-This keeps the label-shape loss, the width cost, and the
-signed center mass correction in one inequality. Proving
-that its radial excess is paid by the compatibility
-defect is the remaining obligation for variable widths.
+Extend \(z(x)\) by zero for \(x<q_0\), as in the envelope, and set
+\[
+  d\nu(x)=x e^{-x^2/2}\,dx,\qquad
+  Z_-=\int_0^2\|z(x)\|^2\,d\nu(x),\qquad
+  Z_+=\int_2^\infty\|z(x)\|^2\,d\nu(x).
+\]
+If \(Z_-\le Z_+/20\), then the regular simplex has strictly greater
+stability unless the partition is a simplex up to rotations,
+relabeling, and null sets. The angular sets and the assignment in
+the core \(B_{q_0h}\) are unrestricted.
+
+To prove this, take the even function \(F_\kappa\) with
+\(F_\kappa''(u)=e^{\kappa\cos u}\) and \(F_\kappa(0)=F_\kappa'(0)=0\).
+Integrating the angular kernel over two aligned arcs of masses
+\(p_i(x),p_i(y)\) gives exactly
+\[
+ \frac{F_\kappa(\pi(p_i(x)+p_i(y)))-
+       F_\kappa(\pi(p_i(x)-p_i(y)))}{2\pi^2},
+ \qquad \kappa=rxy.
+\]
+Use \(p_i=1/3\) in the core for this formula. Since the three masses
+sum to one and \(1/4\le p_i\le1/2\), the curvature of \(F_\kappa\)
+on the interval from \(2\pi/3\) to \(\pi(p_i(x)+p_i(y))\) is at
+most one. Taylor expansion around \(2\pi/3\) bounds the
+excess from the sum arguments by
+\(\frac14\|z(x)+z(y)\|^2\), after the linear terms cancel.
+The difference arguments always give a nonnegative debit.
+In the region \(x\ge2,\ 1/4\le y<2\), put \(v=\pi|z_i(x)-z_i(y)|\le\pi/4\).
+Integration over \(0\le u\le v/2\) gives
+\[
+ F_\kappa(v)
+ \ge \tfrac38 v^2 e^{\kappa\cos(\pi/8)}
+ \ge \tfrac38 v^2 e^{(207/125)y}.
+\]
+The last step uses \(\cos(\pi/8)>23/25\) and \(rx\ge9/5\).
+Retaining this debit on both orders of the pair and integrating
+with the exact radial factor \(h^2\,d\nu(x)d\nu(y)\) gives
+\[
+ \frac{\mathscr R_r[p]}{h^2}\le Z_-+Z_+
+    -\int_{[2,\infty)\times[1/4,2)}
+                  |z(x)-z(y)|^2\,d\nu(x)\,d\eta(y),
+ \qquad d\eta(y)=\tfrac38 e^{(207/125)y}\,d\nu(y).
+ \tag{ER5}
+\]
+The anchor mass \(\eta([1/4,2))\) exceeds \(5/2\).
+For a rational verification put \(a_0=207/125\), split
+\([1/4,2]\) into 16 intervals \([l_j,u_j]\) of length \(7/64\),
+and set \(d_j=\min(a_0l_j-l_j^2/2,a_0u_j-u_j^2/2)\).
+Concavity bounds the exponent below by \(d_j\) on each
+interval. All \(d_j\) are positive. The degree-five positive
+Taylor polynomial of the exponential gives the following
+exact rational comparison.
+\[
+ \frac{3}{16}\sum_{j=0}^{15}(u_j^2-l_j^2)
+      \sum_{n=0}^5\frac{d_j^n}{n!}>\frac52 .
+\]
+It can be replayed with
+
+    from fractions import Fraction as Q
+    from math import factorial
+
+    a = Q(207, 125)
+    bound = Q(0)
+    for j in range(16):
+        l = Q(1, 4) + j * Q(7, 64)
+        u = l + Q(7, 64)
+        d = min(a*l - l*l/2, a*u - u*u/2)
+        assert d > 0
+        bound += Q(3, 16) * (u*u - l*l) * sum(d**n / factorial(n) for n in range(6))
+    assert bound > Q(5, 2)
+
+The other marginal satisfies
+\[
+ \nu([2,\infty))\sup_{[1/4,2)}d\eta/d\nu
+ =\tfrac38e^{2a_0-2}<\tfrac32 .
+\]
+Here \(2a_0-2<4/3<\log 4\), where the second inequality follows
+from the positive series for \(\log 2\) in powers of \(1/3\).
+The reverse triangle inequality on the product measure in
+(ER5) now bounds the debit below by
+\[
+ \left(\sqrt{\tfrac52 Z_+}-\sqrt{\tfrac32 Z_-}\right)_+^2
+ \ \ge\ \frac{68121}{40000} Z_+ .
+\]
+For the last bound, \(Z_-\le Z_+/20\), \(\sqrt{5/2}>79/50\),
+and \(\sqrt{3/40}<11/40\).
+
+The remaining terms in (ER4) fit within this debit. The kernel
+\(V\) relative to \(d\nu(x)d\nu(y)\) is \(rxy e^{-rxy}\le1/e<3/8\),
+so \(E_z/2\le(3/8)(Z_-+Z_+)\). Here the \(e\) in \(1/e\)
+denotes the base of natural logarithms. By Cauchy–Schwarz on the
+two radial regions,
+\[
+ \|b_\nu\|\le\sqrt{Z_-}+\sqrt{Z_+/7}
+         \le \tfrac{61}{100}\sqrt{Z_+},
+ \qquad \nu([2,\infty))=e^{-2}<1/7 .
+\]
+For the last bound one can use \(1/\sqrt{20}<9/40\) and
+\(1/\sqrt7<19/50\). The identity \(-a=\int q\,d\gamma_2\)
+implies \(\|a\|\le\sqrt2\,m\). Consequently
+\[
+ h^{-2}\|a\|^2-2a\cdot b_\nu
+ \le 5m^2/h^2+\tfrac23h^2\|b_\nu\|^2 .
+\]
+For the stated ranges of \(r,q_0\), the central coefficient in
+(ER4) is at least \(5+1/30\), by evaluation at \(r=9/10\)
+and \(q_0=9/1000\). Finally
+\[
+ \frac{68121}{40000}
+   -\frac{11}{8}\frac{21}{20}
+   -\frac23\left(\frac{61}{100}\right)^2>\frac1{100}.
+\]
+Combining (ER4) and (ER5) proves the relative estimate
+\[
+ S_r(A)-S_r(Y)
+ \le -\frac{h^2}{100}Z_+-\frac{h^2}{2}E_G-\frac{m^2}{30h^2}.
+ \tag{ER6}
+\]
+When all three terms vanish, \(Z_-=Z_+=0\). The equal-mass
+anchor comparison then identifies \(A=Y\) almost everywhere.
+This excludes profiles with nonzero width variation
+concentrated sufficiently far from the vertex. It leaves open
+whether actual maximizers satisfy the lower mass bound and
+the inner-to-outer estimate, or can be excluded directly
+when either hypothesis fails.
 
 [Exact angular kernel and center interaction](THREE_CELL_POLAR_INTERFACE_COMPARISON.md)
 · [Fixed-envelope obstruction and nonlinear Hardy comparison](THREE_CELL_NEAR_ONE_COMMON_POLAR_HARDY.md)

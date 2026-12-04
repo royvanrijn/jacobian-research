@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 17081 claim/source nodes, 13791 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 747; proved: 16162; stale: 98.
+The graph contains 17089 claim/source nodes, 13798 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 748; proved: 16168; stale: 98; unmapped: 1.
 
 The complete endpoint inventory contains 749 records. Curated topic obligation lists omit 103 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -1824,6 +1824,14 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | [PIS-THREE-CELL-MEDIAN-LINE-TRACE-SORTING](plurality-stability/THREE_CELL_MEDIAN_LINE_SORTING.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-NEAR-ONE-COMMON-POLAR-HARDY](plurality-stability/THREE_CELL_NEAR_ONE_COMMON_POLAR_HARDY.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-EQUAL-MASS-EXTERIOR-CIRCLES](plurality-stability/THREE_CELL_NEAR_ONE_EQUAL_MASS_RADII.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-EXTERIOR-WIDTH-CONCENTRATION](plurality-stability/THREE_CELL_NEAR_ONE_EQUAL_MASS_RADII.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-INTERIOR-CIRCULAR-MASS-BAND](plurality-stability/THREE_CELL_WIDTH_CUBE_COMPARISON.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-WIDTH-CUBE-ENTRANCE](plurality-stability/THREE_CELL_WIDTH_CUBE_LOCALIZATION_BRIDGE.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-ANGULAR-PHASE-VARIANCE](plurality-stability/THREE_CELL_ANGULAR_PHASE_VARIANCE.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-PERIMETER-RADIAL-WIDTH-CONTROL](plurality-stability/THREE_CELL_PERIMETER_WIDTH_PROJECTION.md) | unmapped | partial | PIS-THREE-CELL-PERIMETER-RADIAL-WIDTH-CONTROL (unmapped) |
+| [PIS-THREE-CELL-BALANCED-RADIAL-WIDTH-DIFFUSION](plurality-stability/THREE_CELL_RADIAL_WIDTH_DIFFUSION.md) | open | partial | PIS-THREE-CELL-PERIMETER-RADIAL-WIDTH-CONTROL (unmapped) |
+| [PIS-THREE-CELL-EARLY-LIVE-BOOTSTRAP-393-500](plurality-stability/THREE_CELL_EARLY_HYBRID_786.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-LATER-LIVE-BOOTSTRAP-393-500](plurality-stability/THREE_CELL_LATER_HYBRID_786.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -2360,7 +2368,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 83 routes (4618 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 83 routes (4626 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

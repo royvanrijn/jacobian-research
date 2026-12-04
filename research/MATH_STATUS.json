@@ -30460,6 +30460,187 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written argument with the circular rearrangement hypotheses checked and the cap loss and anchor constants checked in directed Arb arithmetic."
+        },
+        {
+          "id": "PIS-THREE-CELL-EXTERIOR-WIDTH-CONCENTRATION",
+          "title": "Radial width variation concentrated beyond two noise lengths is strictly suboptimal",
+          "scope": "For r in [.90,1), suppose all exterior circular masses are at least 1/4 outside an arbitrary core of radius .009 sqrt(1-r^2) or smaller. Extend width deviations by zero on the core. If their squared Rayleigh norm below two noise lengths is at most 1/20 of its tail value, aligned-envelope drift and the angular compatibility loss imply strict simplex comparison unless the partition is a simplex. Angular sets are arbitrary.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_NEAR_ONE_EQUAL_MASS_RADII.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written derivation and internal proof audit.",
+          "bounds": [
+            {
+              "quantity": "Sufficient inner-to-tail circular width energy ratio",
+              "sense": "lower",
+              "expression": "1/20",
+              "domain": "Balanced planar partitions with the stated circular mass lower bound and core radius at most .009 sqrt(1-r^2), on [.90,1)",
+              "parameters": {
+                "k": 3
+              }
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-INTERIOR-CIRCULAR-MASS-BAND",
+          "title": "A directed continuous comparison for interior circular masses near 0.90",
+          "scope": "For every r in [.8985,.9028], the simplex strictly improves every balanced ordinary planar partition with circular masses at least 1/4 outside B_(4e-6 sqrt(1-r^2)), with equality only on the simplex orbit. Arbitrary angular shapes and core assignments are allowed. The same comparison allows bad radii if their weighted squared width moment is at most 1/400000 of the normalized full width energy. The remaining candidates require additional winner or flow control.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_WIDTH_CUBE_COMPARISON.md",
+          "checker": "plurality-stability/check_three_cell_width_cube_comparison.py",
+          "artifact_hash": "sha256:788a3f1f6420db4d4f11fc60794a137cd77ed1105fee74f49b9792a41aee0bae",
+          "evidence": [],
+          "proof_type": "written proof with directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Eleven closed slabs. Arb panel moments and kernel tail bounds with a checked finite factor residual. The proof and all enclosure directions received a second internal read-only audit.",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_width_cube_comparison.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Continuous strict comparison band",
+              "sense": "exact",
+              "expression": "[8985/10000,2257/2500]",
+              "domain": "Balanced planar partitions with circular masses at least 1/4 outside B_(4e-6 sqrt(1-r^2)), or satisfying the stated weighted bad-radii criterion",
+              "parameters": {
+                "k": 3
+              }
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-WIDTH-CUBE-ENTRANCE",
+          "title": "The width-cube entrance requires control of adjusted center scores",
+          "scope": "On [.90,.91], exact balanced annular swaps violate the width cube at arbitrarily small Gaussian label distance D, even with strictly positive stability deficit at most 2.4e-5 D. For actual adjusted winners, a necessary bound for positive label masses down to the core radius is |H_ij(0)|<=r sqrt(2/pi) q0. With q0=4e-6, D<=4e-4 and all |H_ij(0)|<=3.4e-7, exact Mehler derivative comparisons give circular masses at least 1/4 in q0 sqrt(1-r^2)<=R<=.02. The conditional score bound lies within the known proximity basin.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_WIDTH_CUBE_LOCALIZATION_BRIDGE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written derivation and internal proof audit."
+        },
+        {
+          "id": "PIS-THREE-CELL-ANGULAR-PHASE-VARIANCE",
+          "title": "Phase variance excludes neighborhoods of arbitrary radial rotations and label orders",
+          "scope": "On [.90,.91], any measurable field of equal-width tripods with arbitrary radial rotations or changes of cyclic label order has simplex deficit strictly greater than 2V^2/263 if its phase variance V is positive. For 0<V<=2/25 the deficit exceeds V^(3/2)/210. The sharp small-variance power follows by reversing the tripod in a vanishing central disk. Half either deficit gives an exclusion radius for arbitrary balanced assignments.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_ANGULAR_PHASE_VARIANCE.md",
+          "checker": "plurality-stability/check_pis_angular_phase_variance.py",
+          "artifact_hash": "sha256:08288e129edaa246f26eaebf51ca4c80f2eccbc0de5a44c41a7a844c17553971",
+          "evidence": [],
+          "proof_type": "written proof with directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written polar Fourier proof with directed checks of the Bessel ratio and scalar Gaussian constants.",
+          "replay_commands": [
+            ".venv/bin/python -B research/plurality-stability/check_pis_angular_phase_variance.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Sufficient Gaussian mismatch from a field of radial equal-width tripods",
+              "sense": "lower",
+              "expression": "V^2/263",
+              "domain": "Balanced ordinary planar partitions on [.90,.91] with positive template phase variance V",
+              "parameters": {
+                "k": 3
+              }
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-PERIMETER-RADIAL-WIDTH-CONTROL",
+          "title": "Gaussian perimeter controls radial widths and detects a sorting obstruction",
+          "scope": "For finite-perimeter planar three-cell partitions the polar flux bound controls the number of angular switches and the absolutely continuous and singular parts of radial width variation. With positive widths and ordinary balance, R|p(R)-p_*|^2 is at most 84 pi times the perimeter deficit for almost every R<=1. If some labels can be absent, add 42 times the radial weighted count of missing switches. A balanced thin-annulus construction shows every exact-width one-arc replacement can increase Gaussian perimeter even arbitrarily close to the simplex.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_PERIMETER_WIDTH_PROJECTION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written derivation and internal proof audit."
+        },
+        {
+          "id": "PIS-THREE-CELL-BALANCED-RADIAL-WIDTH-DIFFUSION",
+          "title": "A balanced radial diffusion contracts a Gaussian perimeter width budget",
+          "scope": "A reversible diffusion in log radius preserves exact Gaussian balance, controls the smoothed width slopes, and contracts the weighted width derivative cost, including a singular-width allowance. It also contracts the optimal cyclic triangle-flow perimeter cost for locally absolutely continuous widths. The pointwise price of restricting to cyclic layouts is at most one extra interface unit at fast-width radii with a missing pair. The relative noise-stability transfer and chart entry remain open.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_RADIAL_WIDTH_DIFFUSION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written derivation and internal proof audit."
+        },
+        {
+          "id": "PIS-THREE-CELL-EARLY-LIVE-BOOTSTRAP-393-500",
+          "title": "Five adverse-width gain activations at correlation 393/500",
+          "scope": "At r=393/500 and relative reserve 1/4000, matched corrected finite states admit gains 3/2, 9/5, 2, 11/5 and 12/5 at stages 6, 11, 15, 20 and 26 respectively. The stage-26 root includes 209 ordinary priced, 19 analytic and 37 jointly blended angular cells, and the low amplitude branch also replays. These are live bootstrap gains on the entire amplitude domain at the stated stages. The terminal 393/500 comparison remains open.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_EARLY_HYBRID_786.md",
+          "checker": "plurality-stability/check_three_cell_early_hybrid_786.py",
+          "artifact_hash": "sha256:28f08bb48d881c1392263d05e0c3e9f9a91860bb82153ab1874e2ce465e99dae",
+          "evidence": [],
+          "proof_type": "written proof with directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Cold replay reconstructs the complete preceding live spectrum and checks all retained branches with fixed directed prices.",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_early_hybrid_786.py --workers 3"
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-LATER-LIVE-BOOTSTRAP-393-500",
+          "title": "The two later 393/500 states admit full signed-modal activations",
+          "scope": "At r=393/500 and relative reserve 1/4000 the supplied stage-31 and stage-41 states admit gains 13/5 and 14/5 over all amplitudes. Both low branches use the full projected residual metric. The high branches use rational covers with 236 ordinary, 19 analytic and 54 joint signed cells at stage 31, and 460 ordinary, 23 analytic and 102 joint signed cells at stage 41. The live continuation matched both states and reached .169237419 for the tilted raw cap by stage 46. Terminal comparison remains open.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_LATER_HYBRID_786.md",
+          "checker": "plurality-stability/check_three_cell_later_hybrid_786.py",
+          "artifact_hash": "sha256:5feca1251f6309f4d50c811390f7ad2e6b47d8fd8d526b7ed063c33729a22ef4",
+          "evidence": [],
+          "proof_type": "written proof with directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Directed replay on the supplied exact states; stage gains were also activated in the matching live history.",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_later_hybrid_786.py --workers 3"
+          ]
         }
       ],
       "open_questions": [
@@ -348348,6 +348529,16 @@
             "path": "plurality-stability/THREE_CELL_PROFILE_REFLECTED_JOIN_784.md",
             "sha256": "c7134ff848db6c7d77b6852dd13e0e08369ca232cf2f7cffcb75e1217b622c48",
             "locator": "The correlation join: directed unequal-reserve reflected chord from 489/625 to 98/125"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_EARLY_HYBRID_786.md",
+            "sha256": "e8b574f578e05d2c775c09622705b5cdf2118c5ac194fe7ddfd87b6715b214c3",
+            "locator": "Five cold-replayed live activations and signed support on the 37 outer boxes"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_LATER_HYBRID_786.md",
+            "sha256": "0d714812cec06093693c9cee67be64c0670d502a4133b19f311234e472d99872",
+            "locator": "Exact supplied stage-31 and stage-41 covers with projected tilted residual and signed angular prices"
           }
         ],
         "gap_kind": "mathematical",
@@ -351961,8 +352152,48 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_NEAR_ONE_EQUAL_MASS_RADII.md",
-            "sha256": "47ed46dda6640033e06bc9737a6f45fb61cc37dade6b892d91bb2b47d0451702",
+            "sha256": "79c5c3c4acf87875275fed1602a4f3fd229036ac69716eccaaa4073745a3fb55",
             "locator": "ER1–ER3, all-rate central absorption, and signed variable-width remainder"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_NEAR_ONE_EQUAL_MASS_RADII.md",
+            "sha256": "79c5c3c4acf87875275fed1602a4f3fd229036ac69716eccaaa4073745a3fb55",
+            "locator": "ER4–ER6, exact angular primitive, weighted cross-radius drift and signed core comparison"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_WIDTH_CUBE_COMPARISON.md",
+            "sha256": "f5e8248255821cdab9f9a2cd255b916ded8581586404eadd7be2eefaeaa558be",
+            "locator": "WC1–WC3 and the weighted exceptional-radii criterion"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_WIDTH_CUBE_LOCALIZATION_BRIDGE.md",
+            "sha256": "e359d565d9c8d28f2bc4b02d49cafc56402e23fceb8b21479a867757fd9b940e",
+            "locator": "Balanced annular-swap obstruction and CBW1–CBW3"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_ANGULAR_PHASE_VARIANCE.md",
+            "sha256": "e8459c39a208b1fd7ff96e5d74a6e446ab14207e9595c72e1062e6e29de3e90f",
+            "locator": "PV1–PV2, chirality cancellation, weighted radial energy, and sharp central scaling"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_PERIMETER_WIDTH_PROJECTION.md",
+            "sha256": "4b7287bb9a3b861be0029ba12efd2abe0f2a318eb2772618e820689406b264bc",
+            "locator": "PW1–PW2, polar BV flux, Hardy comparison, and thin-annulus counterexample"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_WIDTH_DIFFUSION.md",
+            "sha256": "fb462c8d1503db88f027ba68bbbd646928b0c461d61d175ecba615a52b4a318a",
+            "locator": "WD1–WD3, diffusion derivative intertwining, weighted contraction and optimized cyclic flow"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_EARLY_HYBRID_786.md",
+            "sha256": "e8b574f578e05d2c775c09622705b5cdf2118c5ac194fe7ddfd87b6715b214c3",
+            "locator": "Five cold-replayed live activations and signed support on the 37 outer boxes"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_LATER_HYBRID_786.md",
+            "sha256": "0d714812cec06093693c9cee67be64c0670d502a4133b19f311234e472d99872",
+            "locator": "Exact supplied stage-31 and stage-41 covers with projected tilted residual and signed angular prices"
           }
         ],
         "next_action": "Continue the lower comparison with verified live supports and apply SX1 to complete endpoint reserves. For the middle band, use the affine trace sorting cut and cubic score-controlled support comparison on the same assignment as the signed ray energy, including nonhemispheric candidates. For the high-rate comparison, use the first angular compatibility deficit and negative centered mass correction to address unequal radial widths."
@@ -364597,6 +364828,16 @@
             "path": "plurality-stability/THREE_CELL_NEAR_ONE_WIDE_PHASE_262.md",
             "sha256": "dd0c3cb9161b42cc9b5b3319a62059df47cd091142681abf98711d95ecc30954",
             "locator": "Disagreement-weighted rounding, wide binary phase and orientation tests, and the complete comparison at e=10^-262"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_PERIMETER_WIDTH_PROJECTION.md",
+            "sha256": "4b7287bb9a3b861be0029ba12efd2abe0f2a318eb2772618e820689406b264bc",
+            "locator": "PW1–PW2, polar BV flux, Hardy comparison, and thin-annulus counterexample"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_WIDTH_DIFFUSION.md",
+            "sha256": "fb462c8d1503db88f027ba68bbbd646928b0c461d61d175ecba615a52b4a318a",
+            "locator": "WD1–WD3, diffusion derivative intertwining, weighted contraction and optimized cyclic flow"
           }
         ]
       },
@@ -582850,8 +583091,110 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_NEAR_ONE_EQUAL_MASS_RADII.md",
-          "sha256": "47ed46dda6640033e06bc9737a6f45fb61cc37dade6b892d91bb2b47d0451702",
+          "sha256": "79c5c3c4acf87875275fed1602a4f3fd229036ac69716eccaaa4073745a3fb55",
           "locator": "ER1–ER3, all-rate central absorption, and signed variable-width remainder"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-EXTERIOR-WIDTH-CONCENTRATION",
+        "premises": [
+          "PIS-THREE-CELL-EQUAL-MASS-EXTERIOR-CIRCLES"
+        ],
+        "conclusion": "PIS-THREE-CELL-EXTERIOR-WIDTH-CONCENTRATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_NEAR_ONE_EQUAL_MASS_RADII.md",
+          "sha256": "79c5c3c4acf87875275fed1602a4f3fd229036ac69716eccaaa4073745a3fb55",
+          "locator": "ER4–ER6, exact angular primitive, weighted cross-radius drift and signed core comparison"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-INTERIOR-CIRCULAR-MASS-BAND",
+        "premises": [
+          "PIS-THREE-CELL-EQUAL-MASS-EXTERIOR-CIRCLES",
+          "PIS-THREE-CELL-EXTERIOR-WIDTH-CONCENTRATION"
+        ],
+        "conclusion": "PIS-THREE-CELL-INTERIOR-CIRCULAR-MASS-BAND",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_WIDTH_CUBE_COMPARISON.md",
+          "sha256": "f5e8248255821cdab9f9a2cd255b916ded8581586404eadd7be2eefaeaa558be",
+          "locator": "WC1–WC3 and the weighted exceptional-radii criterion"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-WIDTH-CUBE-ENTRANCE",
+        "premises": [
+          "PIS-THREE-CELL-INTERIOR-CIRCULAR-MASS-BAND"
+        ],
+        "conclusion": "PIS-THREE-CELL-WIDTH-CUBE-ENTRANCE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_WIDTH_CUBE_LOCALIZATION_BRIDGE.md",
+          "sha256": "e359d565d9c8d28f2bc4b02d49cafc56402e23fceb8b21479a867757fd9b940e",
+          "locator": "Balanced annular-swap obstruction and CBW1–CBW3"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-ANGULAR-PHASE-VARIANCE",
+        "premises": [
+          "PIS-THREE-CELL-CIRCULAR-BALANCE-COMPARISON"
+        ],
+        "conclusion": "PIS-THREE-CELL-ANGULAR-PHASE-VARIANCE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_ANGULAR_PHASE_VARIANCE.md",
+          "sha256": "e8459c39a208b1fd7ff96e5d74a6e446ab14207e9595c72e1062e6e29de3e90f",
+          "locator": "PV1–PV2, chirality cancellation, weighted radial energy, and sharp central scaling"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-BALANCED-RADIAL-WIDTH-DIFFUSION",
+        "premises": [
+          "PIS-THREE-CELL-PERIMETER-RADIAL-WIDTH-CONTROL"
+        ],
+        "conclusion": "PIS-THREE-CELL-BALANCED-RADIAL-WIDTH-DIFFUSION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_RADIAL_WIDTH_DIFFUSION.md",
+          "sha256": "fb462c8d1503db88f027ba68bbbd646928b0c461d61d175ecba615a52b4a318a",
+          "locator": "WD1–WD3, diffusion derivative intertwining, weighted contraction and optimized cyclic flow"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-EARLY-LIVE-BOOTSTRAP-393-500",
+        "premises": [
+          "PIS-THREE-CELL-RADIAL-RESOLVENT-INTERVAL-SQUARE-CORRECTION",
+          "PIS-THREE-CELL-BALANCED-TILTED-MOMENT-ELLIPSE",
+          "PIS-THREE-CELL-SIGNED-MODAL-TERMINAL-ABSORPTION"
+        ],
+        "conclusion": "PIS-THREE-CELL-EARLY-LIVE-BOOTSTRAP-393-500",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_EARLY_HYBRID_786.md",
+          "sha256": "e8b574f578e05d2c775c09622705b5cdf2118c5ac194fe7ddfd87b6715b214c3",
+          "locator": "Five cold-replayed live activations and signed support on the 37 outer boxes"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-LATER-LIVE-BOOTSTRAP-393-500",
+        "premises": [
+          "PIS-THREE-CELL-EARLY-LIVE-BOOTSTRAP-393-500",
+          "PIS-THREE-CELL-FULL-TILTED-RESIDUAL-METRIC"
+        ],
+        "conclusion": "PIS-THREE-CELL-LATER-LIVE-BOOTSTRAP-393-500",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_LATER_HYBRID_786.md",
+          "sha256": "0d714812cec06093693c9cee67be64c0670d502a4133b19f311234e472d99872",
+          "locator": "Exact supplied stage-31 and stage-41 covers with projected tilted residual and signed angular prices"
         }
       }
     ],
@@ -937191,15 +937534,17 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_NEAR_ONE_EQUAL_MASS_RADII.md",
-          "sha256": "47ed46dda6640033e06bc9737a6f45fb61cc37dade6b892d91bb2b47d0451702",
+          "sha256": "79c5c3c4acf87875275fed1602a4f3fd229036ac69716eccaaa4073745a3fb55",
           "role": "proof",
           "claims": [
-            "PIS-THREE-CELL-EQUAL-MASS-EXTERIOR-CIRCLES"
+            "PIS-THREE-CELL-EQUAL-MASS-EXTERIOR-CIRCLES",
+            "PIS-THREE-CELL-EXTERIOR-WIDTH-CONCENTRATION"
           ],
           "dependencies": [
             "PIS-THREE-CELL-CIRCULAR-BALANCE-RIGIDITY",
             "PIS-THREE-CELL-CENTER-COUPLED-POLAR-INTERFACE-COMPARISON",
-            "PIS-THREE-CELL-INDEPENDENT-ARC-RELAXATION-FAILURE"
+            "PIS-THREE-CELL-INDEPENDENT-ARC-RELAXATION-FAILURE",
+            "PIS-THREE-CELL-EQUAL-MASS-EXTERIOR-CIRCLES"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
@@ -937210,9 +937555,306 @@
               "nodes": [
                 "PIS-THREE-CELL-EQUAL-MASS-EXTERIOR-CIRCLES"
               ]
+            },
+            {
+              "locator": "ER4–ER6, exact angular primitive, weighted cross-radius drift and signed core comparison",
+              "nodes": [
+                "PIS-THREE-CELL-EXTERIOR-WIDTH-CONCENTRATION"
+              ]
             }
           ],
           "explanation": "For all 0<rho<1, any balanced planar three-cell partition with angular mass 1/3 for each label on almost every exterior circle outside B_((9/200) sqrt(1-rho^2)) has stability at most that of the regular simplex, with equality only on its orbit. Angular shapes on all exterior circles and the ordinary balanced central assignment may be arbitrary. The variable-width version for a core of radius at most .009 sqrt(1-rho^2) retains the angular compatibility deficit and the signed central mass correction relative to the aligned radial envelope. The bound for variable widths does not give unrestricted optimality."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_WIDTH_CUBE_COMPARISON.md",
+          "sha256": "f5e8248255821cdab9f9a2cd255b916ded8581586404eadd7be2eefaeaa558be",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-INTERIOR-CIRCULAR-MASS-BAND"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-EQUAL-MASS-EXTERIOR-CIRCLES",
+            "PIS-THREE-CELL-EXTERIOR-WIDTH-CONCENTRATION"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [
+            {
+              "locator": "WC1–WC3 and the weighted exceptional-radii criterion",
+              "nodes": [
+                "PIS-THREE-CELL-INTERIOR-CIRCULAR-MASS-BAND"
+              ]
+            }
+          ],
+          "explanation": "For every r in [.8985,.9028], the simplex strictly improves every balanced ordinary planar partition with circular masses at least 1/4 outside B_(4e-6 sqrt(1-r^2)), with equality only on the simplex orbit. Arbitrary angular shapes and core assignments are allowed. The same comparison allows bad radii if their weighted squared width moment is at most 1/400000 of the normalized full width energy. The remaining candidates require additional winner or flow control."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_width_cube_comparison.py",
+          "sha256": "788a3f1f6420db4d4f11fc60794a137cd77ed1105fee74f49b9792a41aee0bae",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-INTERIOR-CIRCULAR-MASS-BAND"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-EQUAL-MASS-EXTERIOR-CIRCLES",
+            "PIS-THREE-CELL-EXTERIOR-WIDTH-CONCENTRATION"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [],
+          "explanation": "A directed continuous comparison for interior circular masses near 0.90"
+        },
+        {
+          "path": "plurality-stability/three_cell_width_cube_verification.txt",
+          "sha256": "0d02c3d432b181f1c15d99ba91598edeaad88e0ac14eabe5356799b3f019de21",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-INTERIOR-CIRCULAR-MASS-BAND"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-EQUAL-MASS-EXTERIOR-CIRCLES",
+            "PIS-THREE-CELL-EXTERIOR-WIDTH-CONCENTRATION"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [],
+          "explanation": "A directed continuous comparison for interior circular masses near 0.90"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_WIDTH_CUBE_LOCALIZATION_BRIDGE.md",
+          "sha256": "e359d565d9c8d28f2bc4b02d49cafc56402e23fceb8b21479a867757fd9b940e",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-WIDTH-CUBE-ENTRANCE"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-INTERIOR-CIRCULAR-MASS-BAND"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [
+            {
+              "locator": "Balanced annular-swap obstruction and CBW1–CBW3",
+              "nodes": [
+                "PIS-THREE-CELL-WIDTH-CUBE-ENTRANCE"
+              ]
+            }
+          ],
+          "explanation": "On [.90,.91], exact balanced annular swaps violate the width cube at arbitrarily small Gaussian label distance D, even with strictly positive stability deficit at most 2.4e-5 D. For actual adjusted winners, a necessary bound for positive label masses down to the core radius is |H_ij(0)|<=r sqrt(2/pi) q0. With q0=4e-6, D<=4e-4 and all |H_ij(0)|<=3.4e-7, exact Mehler derivative comparisons give circular masses at least 1/4 in q0 sqrt(1-r^2)<=R<=.02. The conditional score bound lies within the known proximity basin."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_ANGULAR_PHASE_VARIANCE.md",
+          "sha256": "e8459c39a208b1fd7ff96e5d74a6e446ab14207e9595c72e1062e6e29de3e90f",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-ANGULAR-PHASE-VARIANCE"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-CIRCULAR-BALANCE-COMPARISON"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [
+            {
+              "locator": "PV1–PV2, chirality cancellation, weighted radial energy, and sharp central scaling",
+              "nodes": [
+                "PIS-THREE-CELL-ANGULAR-PHASE-VARIANCE"
+              ]
+            }
+          ],
+          "explanation": "On [.90,.91], any measurable field of equal-width tripods with arbitrary radial rotations or changes of cyclic label order has simplex deficit strictly greater than 2V^2/263 if its phase variance V is positive. For 0<V<=2/25 the deficit exceeds V^(3/2)/210. The sharp small-variance power follows by reversing the tripod in a vanishing central disk. Half either deficit gives an exclusion radius for arbitrary balanced assignments."
+        },
+        {
+          "path": "plurality-stability/check_pis_angular_phase_variance.py",
+          "sha256": "08288e129edaa246f26eaebf51ca4c80f2eccbc0de5a44c41a7a844c17553971",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-ANGULAR-PHASE-VARIANCE"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-CIRCULAR-BALANCE-COMPARISON"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [],
+          "explanation": "Phase variance excludes neighborhoods of arbitrary radial rotations and label orders"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_PERIMETER_WIDTH_PROJECTION.md",
+          "sha256": "4b7287bb9a3b861be0029ba12efd2abe0f2a318eb2772618e820689406b264bc",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-PERIMETER-RADIAL-WIDTH-CONTROL"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-NEAR-ONE-EFFECTIVE-JUNCTION"
+          ],
+          "statements": [
+            {
+              "locator": "PW1–PW3, polar BV flux, Hardy comparison, and thin-annulus counterexample",
+              "nodes": [
+                "PIS-THREE-CELL-PERIMETER-RADIAL-WIDTH-CONTROL"
+              ]
+            }
+          ],
+          "explanation": "For finite-perimeter planar three-cell partitions the polar flux bound controls the number of angular switches and the absolutely continuous and singular parts of radial width variation. With positive widths and ordinary balance, R|p(R)-p_*|^2 is at most 168 pi times the perimeter deficit for almost every R<=1. A balanced thin-annulus construction shows every exact-width one-arc replacement can increase Gaussian perimeter even arbitrarily close to the simplex."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_RADIAL_WIDTH_DIFFUSION.md",
+          "sha256": "fb462c8d1503db88f027ba68bbbd646928b0c461d61d175ecba615a52b4a318a",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-BALANCED-RADIAL-WIDTH-DIFFUSION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-PERIMETER-RADIAL-WIDTH-CONTROL"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-NEAR-ONE-EFFECTIVE-JUNCTION"
+          ],
+          "statements": [
+            {
+              "locator": "WD1–WD3, diffusion derivative intertwining, weighted contraction and optimized cyclic flow",
+              "nodes": [
+                "PIS-THREE-CELL-BALANCED-RADIAL-WIDTH-DIFFUSION"
+              ]
+            }
+          ],
+          "explanation": "A reversible diffusion in log radius preserves exact Gaussian balance, controls the smoothed width slopes, and contracts the weighted width derivative cost, including a singular-width allowance. It also contracts the optimal cyclic triangle-flow perimeter cost for locally absolutely continuous widths. The pointwise price of restricting to cyclic layouts is at most one extra interface unit at fast-width radii with a missing pair. The relative noise-stability transfer and chart entry remain open."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_EARLY_HYBRID_786.md",
+          "sha256": "e8b574f578e05d2c775c09622705b5cdf2118c5ac194fe7ddfd87b6715b214c3",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-EARLY-LIVE-BOOTSTRAP-393-500"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-RADIAL-RESOLVENT-INTERVAL-SQUARE-CORRECTION",
+            "PIS-THREE-CELL-BALANCED-TILTED-MOMENT-ELLIPSE",
+            "PIS-THREE-CELL-SIGNED-MODAL-TERMINAL-ABSORPTION"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [
+            {
+              "locator": "Five cold-replayed live activations and signed support on the 37 outer boxes",
+              "nodes": [
+                "PIS-THREE-CELL-EARLY-LIVE-BOOTSTRAP-393-500"
+              ]
+            }
+          ],
+          "explanation": "At r=393/500 and relative reserve 1/4000, matched corrected finite states admit gains 3/2, 9/5, 2, 11/5 and 12/5 at stages 6, 11, 15, 20 and 26 respectively. The stage-26 root includes 209 ordinary priced, 19 analytic and 37 jointly blended angular cells, and the low amplitude branch also replays. These are live bootstrap gains on the entire amplitude domain at the stated stages. The terminal 393/500 comparison remains open."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_early_hybrid_786.py",
+          "sha256": "28f08bb48d881c1392263d05e0c3e9f9a91860bb82153ab1874e2ce465e99dae",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-EARLY-LIVE-BOOTSTRAP-393-500"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-RADIAL-RESOLVENT-INTERVAL-SQUARE-CORRECTION",
+            "PIS-THREE-CELL-BALANCED-TILTED-MOMENT-ELLIPSE",
+            "PIS-THREE-CELL-SIGNED-MODAL-TERMINAL-ABSORPTION"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Five adverse-width gain activations at correlation 393/500"
+        },
+        {
+          "path": "plurality-stability/three_cell_early_hybrid_786_verification.json.xz",
+          "sha256": "7f6b1ebcc0d78678856e5a7c683cbfbbde5c127d715e0a0de0126d4c4eb54dd1",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-EARLY-LIVE-BOOTSTRAP-393-500"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-RADIAL-RESOLVENT-INTERVAL-SQUARE-CORRECTION",
+            "PIS-THREE-CELL-BALANCED-TILTED-MOMENT-ELLIPSE",
+            "PIS-THREE-CELL-SIGNED-MODAL-TERMINAL-ABSORPTION"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Five adverse-width gain activations at correlation 393/500"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_LATER_HYBRID_786.md",
+          "sha256": "0d714812cec06093693c9cee67be64c0670d502a4133b19f311234e472d99872",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-LATER-LIVE-BOOTSTRAP-393-500"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-EARLY-LIVE-BOOTSTRAP-393-500",
+            "PIS-THREE-CELL-FULL-TILTED-RESIDUAL-METRIC"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [
+            {
+              "locator": "Exact supplied stage-31 and stage-41 covers with projected tilted residual and signed angular prices",
+              "nodes": [
+                "PIS-THREE-CELL-LATER-LIVE-BOOTSTRAP-393-500"
+              ]
+            }
+          ],
+          "explanation": "At r=393/500 and relative reserve 1/4000 the supplied stage-31 and stage-41 states admit gains 13/5 and 14/5 over all amplitudes. Both low branches use the full projected residual metric. The high branches use rational covers with 236 ordinary, 19 analytic and 54 joint signed cells at stage 31, and 460 ordinary, 23 analytic and 102 joint signed cells at stage 41. The live continuation matched both states and reached .169237419 for the tilted raw cap by stage 46. Terminal comparison remains open."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_later_hybrid_786.py",
+          "sha256": "5feca1251f6309f4d50c811390f7ad2e6b47d8fd8d526b7ed063c33729a22ef4",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-LATER-LIVE-BOOTSTRAP-393-500"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-EARLY-LIVE-BOOTSTRAP-393-500",
+            "PIS-THREE-CELL-FULL-TILTED-RESIDUAL-METRIC"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "At r=393/500 and relative reserve 1/4000 the supplied stage-31 and stage-41 states admit gains 13/5 and 14/5 over all amplitudes. Both low branches use the full projected residual metric. The high branches use rational covers with 236 ordinary, 19 analytic and 54 joint signed cells at stage 31, and 460 ordinary, 23 analytic and 102 joint signed cells at stage 41. The live continuation matched both states and reached .169237419 for the tilted raw cap by stage 46. Terminal comparison remains open."
+        },
+        {
+          "path": "plurality-stability/three_cell_later_hybrid_786_verification.json.xz",
+          "sha256": "4b261c83c5ef5ef1593428bcc7183fc6b033e669db180cd5e879e8cfa0c0ad93",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-LATER-LIVE-BOOTSTRAP-393-500"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-EARLY-LIVE-BOOTSTRAP-393-500",
+            "PIS-THREE-CELL-FULL-TILTED-RESIDUAL-METRIC"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "At r=393/500 and relative reserve 1/4000 the supplied stage-31 and stage-41 states admit gains 13/5 and 14/5 over all amplitudes. Both low branches use the full projected residual metric. The high branches use rational covers with 236 ordinary, 19 analytic and 54 joint signed cells at stage 31, and 460 ordinary, 23 analytic and 102 joint signed cells at stage 41. The live continuation matched both states and reached .169237419 for the tilted raw cap by stage 46. Terminal comparison remains open."
         }
       ]
     },
