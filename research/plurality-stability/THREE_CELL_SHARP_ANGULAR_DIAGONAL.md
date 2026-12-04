@@ -127,7 +127,7 @@ In particular, at every rate in the table, a nonconstant balanced width profile 
 
 At the single rates \(7/8\) and \(9/10\), a degree-48 radial
 head improves the rank-one coefficients to \(c=0.8509\),
-\(	au=0.6187\) and \(c=0.9101\), \(	au=0.6214\),
+\(\tau=0.6187\) and \(c=0.9101\), \(\tau=0.6214\),
 respectively. The stored probe directions are physical
 Laguerre polynomials at these rates. Their directed moment
 caps are \([-0.2326,0.3044]\) at \(7/8\) and
@@ -189,3 +189,81 @@ a numerical test.
 ~~~sh
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_sharp_angular_diagonal.py
 ~~~
+
+## Sharp radial transport from \(0.850\) to \(0.900\)
+
+For \(s=0.875,0.900\), use the fixed physical probe
+\[
+  \varphi_s(t)=\sum_{j=1}^{48} y_{s,j}s^j L_j(t),\qquad
+  \beta_s=\int\varphi_s(t)(p(t)-b)\,d\nu(t),
+\]
+with dyadic vectors from the verified sharp point witnesses. On each
+slab \([\ell,u]\), let \(w_\ell(t)\) be the fine lower diagonal row in
+(SD3), and set \(E_\ell=\int w_\ell|p-b|^2\,d\nu\). In the
+upper-rate Laguerre basis the fixed physical probe has vector
+\(v_j=y_{s,j}(s/u)^j\). This formula also applies when the reference
+rate exceeds \(u\). The directed finite-head test certifies
+\(P=I-\tau vv^{\mathsf T}\succ0\) and \(kP^{-1}-G\succ0\), where \(G\)
+is the balance-centered Gram in the reciprocal weight
+\(w_\ell^{-1}d\nu\). All radial Hermite squares are nonnegative, so
+replacing each power \(r^{2j}\) by \(u^{2j}\) bounds the head
+throughout the slab. The complete radial tail costs at most
+\(\epsilon E_\ell\) by (DV5). Thus for every \(r\in[\ell,u]\),
+\[
+  Q_r\le c E_\ell+\tau|\beta_s|^2,\qquad c=k+\epsilon .
+\]
+
+| Slab | Probe rate \(s\) | \(\tau\) | \(k\) | Tail cap \(\epsilon\) | Total \(c\) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| \([.850,.855]\) | .875 | .6187 | .8311 | .0000033 | .8311033 |
+| \([.855,.860]\) | .875 | .6130 | .8388 | .0000057 | .8388057 |
+| \([.860,.865]\) | .875 | .6156 | .8444 | .0000100 | .8444100 |
+| \([.865,.870]\) | .875 | .6173 | .8503 | .0000176 | .8503176 |
+| \([.870,.875]\) | .875 | .6272 | .8590 | .0000309 | .8590309 |
+| \([.875,.880]\) | .900 | .6364 | .8916 | .0000543 | .8916543 |
+| \([.880,.885]\) | .900 | .6352 | .8975 | .0000953 | .8975953 |
+| \([.885,.890]\) | .900 | .6322 | .9036 | .0001669 | .9037669 |
+| \([.890,.895]\) | .900 | .6269 | .9099 | .0002917 | .9101917 |
+| \([.895,.900]\) | .900 | .6341 | .9189 | .0005091 | .9194091 |
+
+The same Gram yields the (RC3) overlap on the two transition slabs.
+An adverse profile satisfies \(|\beta_{850}|>.816|\beta_{875}|\)
+on \([.850,.855]\) and \(|\beta_{875}|>.594|\beta_{900}|\)
+on \([.875,.880]\) when its right probe moment is nonzero.
+The transfer follows by using the orthogonal residual after
+projection onto the right representer together with
+\(E_\ell\le\tau|\beta_s|^2/(1-c)\).
+
+
+The upper side of the same (RC3) residual estimate gives
+\(|\beta_{850}|<1.03|\beta_{875}|\) for an adverse profile with
+nonzero right moment throughout \([.850,.855]\).
+Transport the old row based at \(.835\) and its D850 probe to
+this slab. With degree 40, \(c=.929,\tau=.74,k=.9285\), the
+existing D850 relative price gives \(X_r\le-.05|\beta_{850}|^2\)
+for \(|\beta_{850}|\le.0095\), verified on all five .001 slabs.
+Since \(1.03\cdot.0092<.0095\), a nonconstant adverse profile
+cannot have \(0<|\beta_{875}|\le.0092\).
+A zero old moment in this ball is also strict by the old
+radial bound. A zero new moment is strict by the new radial
+bound.
+
+At \(r=.850\) the directed relative witness gives
+\(X_{.850}<-.168|\beta_{850}|^2\) for \(0<|\beta_{850}|\le.008\).
+It uses the transported row from .835, the degree-32 radial
+comparison with \(k=.9055,c=.906,\tau=.68\), and the .850 phase witness.
+If the new moment exceeds .0092, the projected floor
+\(.816\cdot.0092=.0075072\) gives a left endpoint reserve exceeding
+\(9.4\cdot10^{-6}\) through that local radius. The existing .850
+endpoint comparisons supply the same reserve when the old moment
+exceeds .008. The directed curvature cap is \(S_r''(T)<3\) for
+\(r\le.855\). With reserves \(9.4\cdot10^{-6}\) at both endpoints,
+(RC4) then gives a positive chord surplus \(10^{-7}\).
+The remaining input for the first complete slab is therefore a
+\(9.4\cdot10^{-6}\) reserve at \(.855\) for
+\(|\beta_{875}|>.0092\).
+
+[Directed transported-slab checker](check_three_cell_high_rate_radial_transport.py)
+· [Endpoint reserves and probe transfer (RC3)–(RC4)](THREE_CELL_RADIAL_ANGULAR_CHORDS.md#continuous-comparison-through-085-with-the-third-probe)
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_high_rate_radial_transport.py

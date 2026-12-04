@@ -141,7 +141,7 @@ def gram_data(rlo,rhi):
 
 D_SCALE=[arb(2)**n*SHP[n-1].gamma()/factorial(n) for n in range(1,ND+1)]
 
-def point_quantities(r_data, ulo,uhi,Z,core,need_diagonal=True,upper_phase=False,R=None):
+def point_quantities(r_data, ulo,uhi,Z,core,need_diagonal=True,upper_phase=False,R=None,lower_radius=None):
     kmin,kmax,means,_,WI,WO=r_data
     xlo=(kmin*ulo*ulo).lower()
     xhi=(kmax*uhi*uhi).upper()
@@ -205,15 +205,20 @@ def point_quantities(r_data, ulo,uhi,Z,core,need_diagonal=True,upper_phase=False
             Pp=(abs(tangent)+phase_err2*beta+phase_err3*beta*beta).upper()
             min_y=(alpha*min(ulo.lower(),ONE)/R).lower()
             vertex=Pp/(2*Cp)
+            max_y = None if lower_radius is None else (
+                beta*min(uhi.upper(),ONE)/lower_radius
+            ).upper()
             if min_y>vertex:
                 supremum=Pp*min_y-Cp*min_y*min_y
+            elif max_y is not None and max_y<vertex:
+                supremum=Pp*max_y-Cp*max_y*max_y
             else:
                 supremum=Pp*Pp/(4*Cp)
             bound_small=max(bound_small,supremum.upper())
     return bound_small,phase_linear,base_coeff,-C*dstar,W,coeffs
 
-def panel_bound(r_data,ulo,uhi,Z,core,R):
-    small,l,phase_coeff,radial_zero,W,coeffs=point_quantities(r_data,ulo,uhi,Z,core,R=R)
+def panel_bound(r_data,ulo,uhi,Z,core,R,lower_radius=None):
+    small,l,phase_coeff,radial_zero,W,coeffs=point_quantities(r_data,ulo,uhi,Z,core,R=R,lower_radius=lower_radius)
     cost=arb_mat(1,ND+2,[radial_zero,W,*coeffs])*GRID_COST_MAT
     response=arb_mat(1,N+1,[l,*phase_coeff])*GRID_PRICE_MAT
 
@@ -266,7 +271,13 @@ def panel_bound(r_data,ulo,uhi,Z,core,R):
     vertex=up(Pbig/down(2*Cbig))
     peak=up(up(Pbig*Pbig)/down(4*Cbig))
     clipped=up(up(Pbig*y0)-down(Cbig*down(y0*y0))) if y0>0 else peak
-    maximum=np.max(np.where(vertex<y0,clipped,peak))
+    candidates=np.where(vertex<y0,clipped,peak)
+    if lower_radius is not None:
+        y1=arb_up(min(uhi.upper(),ONE)/lower_radius)
+        vertex_lower=down(Pbig/up(2*Cbig))
+        clipped_at_upper=up(up(Pbig*y1)-down(Cbig*down(y1*y1)))
+        candidates=np.where(vertex_lower>y1,clipped_at_upper,candidates)
+    maximum=np.max(candidates)
     return max(small,arb(float(maximum)))
 
 def tail_bound(r_data):
@@ -324,8 +335,11 @@ def verify_case(lo,hi,step,density,case):
         assert upper < -reserve,(lo,up,radius,upper)
         lo=up
 
-def run_test(lo,hi,radius,density):
+def run_test(lo,hi,radius,density,lower_radius=None):
     R=arb(radius)
+    if lower_radius is not None:
+        lower_radius=arb(lower_radius)
+        assert 0<lower_radius<R
     data=gram_data(arb(lo),arb(hi))
     integ=tail_bound(data)
     for ul,uh,Z in zip(CUTS[:-1],CUTS[1:],STEPS):
@@ -333,7 +347,7 @@ def run_test(lo,hi,radius,density):
         for i in range(count):
             ulo=(arb(ul)+arb(uh-ul)*i/count)/100
             uhi=(arb(ul)+arb(uh-ul)*(i+1)/count)/100
-            bound=panel_bound(data,ulo,uhi,Z,uh<=CORE,R)
+            bound=panel_bound(data,ulo,uhi,Z,uh<=CORE,R,lower_radius)
             weight=((uhi.erf()-ulo.erf())*PI.sqrt() if uh<=100 else (-ulo**2).exp()-(-uhi**2).exp())
             integ+=bound*weight
     upper=(data[3]+integ).upper()

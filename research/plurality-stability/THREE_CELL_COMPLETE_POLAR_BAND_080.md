@@ -1,6 +1,6 @@
-# Balanced three-cell simplex optimality through correlation \(167/200\)
+# Balanced three-cell simplex optimality through correlation \(17/20\)
 
-For every \(d\ge2\) and \(0<r\le167/200\), the regular three-cell
+For every \(d\ge2\) and \(0<r\le17/20\), the regular three-cell
 Gaussian simplex maximizes \(r\)-noise stability among ordinary balanced
 measurable partitions of \(\mathbb R^d\).
 Equality holds only up to orthogonal transformations, label
@@ -101,11 +101,23 @@ strict for nonconstant widths throughout \([0.82,0.835]\).
 
 [Annular covers and change of probe (RC3)–(RC4)](THREE_CELL_RADIAL_ANGULAR_CHORDS.md#continuous-comparison-through-0835-with-the-second-probe)
 
+## Joining the final three slabs through \(17/20\)
+
+The DIRECTION_850 annular price covers and their inner amplitude
+comparisons give definite endpoint reserves outside the common
+HRP2 inner radius \(0.008\) at \(0.840,0.845,0.850\).
+A second two-probe Gram bound supplies the left reserve at
+\(0.835\) on the adverse profiles for the first chord. The
+curvature bound and the three directed chord inequalities close
+\([0.835,0.850]\) with both endpoints included.
+
+[Annular covers and the second probe change](THREE_CELL_RADIAL_ANGULAR_CHORDS.md#continuous-comparison-through-085-with-the-third-probe)
+
 ## Gaussian and voting consequences
 
 For a balanced planar partition, circular rearrangement of each
 label separately bounds its gain by \(X_r\) of its width profile.
-By (PB1) a maximizing partition on the new band has constant circular
+The strict width comparisons imply that a maximizing partition has constant circular
 widths \(1/3\). To check equality, for each positive angular
 Mehler parameter \(a\), write its kernel as
 \(a e^{-a}\cos\theta\) plus the remainder. The remainder is
@@ -126,10 +138,10 @@ to the fixed positive rates under consideration and to every
 balanced three-cell maximizer. They reduce the Gaussian inequality
 and equality in every \(d\ge2\) to the planar statements.
 The established lower interval reaches \(197/250\), so its union
-with the new band includes every \(0<r\le167/200\).
+with the new band includes every \(0<r\le17/20\).
 
 The Isaksson–Mossel transfer applies pointwise at a fixed correlation.
-For every \(0<r\le167/200\) and every additive error \(\varepsilon>0\),
+For every \(0<r\le17/20\) and every additive error \(\varepsilon>0\),
 a balanced three-choice rule on uniform independent votes whose
 per-voter influences are below a threshold depending on \(r\) and
 \(\varepsilon\) has stability at most the limiting plurality
@@ -142,7 +154,7 @@ in Lemma 7.3.
 · [Heilman–Tarter, Theorem 1.9](https://doi.org/10.1017/fms.2021.56)
 · [Isaksson–Mossel, Theorem 1.10](https://arxiv.org/abs/0903.3362)
 
-The local comparison reaches \(0.85\). The sharp angular diagonal
+Beyond \(0.85\), the sharp angular diagonal
 gives a two-coordinate radial reduction through \(0.91\) and a
 four-coordinate reduction through \(0.95\). These comparisons
 still leave distant profiles with nonzero radial moments in the

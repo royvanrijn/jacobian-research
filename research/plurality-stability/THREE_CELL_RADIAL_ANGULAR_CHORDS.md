@@ -218,3 +218,81 @@ band.
 
 [Directed probe-transition checker](check_three_cell_radial_angular_probe_transition.py)
 · [Exact annular price and cover inputs](three_cell_radial_angular_price_annuli.json.xz)
+
+## Continuous comparison through \(0.85\) with the third probe
+
+On \([0.835,0.85]\), use \(\varphi_{850}\) from (HRP1) and write
+\(\beta_{850}=\int\varphi_{850}(p-b)\,d\nu\).
+The directed moment caps \([-0.2300,0.2905]\) and the label sum
+enclose the feasible ordered moment polygon. The outer replay
+uses the sharp fine diagonal row at each endpoint, with Laguerre
+degree 36, \(\tau=13/20\), and a uniform relative tail upper
+bound \(91155/2^{30}\). It checks (SD5) for every annular
+coefficient used by a witness before applying (RP5).
+Each outer triangle has deficit larger than \(9.4\cdot10^{-6}\).
+
+| Rate | Cover radius | Outer triangles | Inner triangles |
+| --- | ---: | ---: | ---: |
+| \(0.840\) | \(0.025\) | 167 | 12 |
+| \(0.845\) | \(0.023\) | 198 | 62 |
+| \(0.850\) | \(0.0293\) | 100 | 10 |
+
+The same absolute reserve holds from \(|\beta_{850}|=0.008\)
+to the inner cover radii. Use the scaled relative prices as
+above, with pointwise radial compressions on the row transported
+from \(0.835\) and Laguerre degree 32. The intervals in the last
+column are contiguous at each rate. The checker verifies the
+scale and reserve on every bin.
+
+| Rate | \(c\) | \(\tau\) | Finite coefficient | Balance price before scaling | Covered moment range |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| \(0.840\) | \(0.875\) | \(0.68\) | \(0.8746\) | \(0.195149\) | \([0.008,0.023]\) |
+| \(0.840\) | \(0.890\) | \(0.65\) | \(0.8895\) | \(0.195149\) | \([0.023,0.025]\) |
+| \(0.845\) | \(0.888\) | \(0.68\) | \(0.8875\) | \(0.195149\) | \([0.008,0.023]\) |
+| \(0.850\) | \(0.906\) | \(0.68\) | \(0.9055\) | \(0.195149\) | \([0.008,0.027]\) |
+| \(0.850\) | \(0.902\) | \(0.682\) | \(0.9015\) | \(0.315149\) | \([0.027,0.0293]\) |
+
+The last two bins at \(0.840\) and last three at \(0.850\) use
+both endpoints of the amplitude range in (RP11). For
+\(0<L\le s\le R\) and a radial panel \([u_l,u_h]\) in \(u=\sqrt t\),
+the variable \(y=\min(u,1)/s\) lies in
+\[
+  \left[\frac{\min(u_l,1)}{R},\frac{\min(u_h,1)}{L}\right].
+\]
+The support of \(-\widetilde C y^2+Py\) over that interval
+is convex in the two coefficients used for dependent rounding.
+When the critical point lies outside the interval, the maximum
+occurs at the nearer endpoint. On the small-width Taylor pieces
+\(\alpha\le|z|\le b_0\le0.05\), the variable is \(y|z|\), with
+bounds \([\alpha\min(u_l,1)/R,\ b_0\min(u_h,1)/L]\).
+The tail may still use the unconstrained maximum. Scaling the
+prices by \(k\) replaces \([L,R]\) by \([kL,kR]\) in the
+normalized support estimate. Each negative upper coefficient
+is multiplied by \(L^2\) to obtain the absolute reserve.
+The balance price is free because \(\int(p-b)\,d\nu=0\).
+
+For the first chord between \(0.835\) and \(0.840\), use (RC3)
+with both probes centered in the reciprocal sharp row based at
+\(0.835\). The right-probe compression on \([0.835,0.85]\)
+uses \(c=0.833\), \(\tau=0.67\), and finite coefficient \(0.8325\).
+The directed Gram gives \(|\beta_{835}|>0.844|\beta_{850}|\)
+when \(\beta_{850}\ne0\) on the adverse class. By (HRP2) such a
+nonconstant profile has \(|\beta_{850}|>0.008\).
+At \(0.835\), if \(|\beta_{835}|\le0.015\), the last
+\(0.001\) slab of the old inner comparison gives a deficit of
+at least \(0.156|\beta_{835}|^2>7\cdot10^{-6}\).
+Larger old moments have the established \(8.3\cdot10^{-6}\)
+endpoint reserve. Apply (RC4) with \(K=2.57\) to the first
+chord and reserves \(7\cdot10^{-6}\), \(9.4\cdot10^{-6}\).
+For the other two chords use \(K=2.84\) and
+\(9.4\cdot10^{-6}\) at both ends. The same physical probe is
+used at both endpoints of these two chords.
+
+The directed inner comparison (HRP2) applies whenever
+\(|\beta_{850}|\le0.008\) throughout \([0.835,0.85]\).
+Together the three chords and that inner ball exhaust every
+nonconstant balanced width profile on the closed interval.
+
+[Directed probe-transition checker](check_three_cell_radial_angular_probe_transition.py)
+· [Exact annular price and cover inputs](three_cell_radial_angular_price_annuli.json.xz)
+· [Relative comparison (HRP2)](THREE_CELL_HIGH_RATE_RADIAL_COMPRESSION.md#strict-local-comparison-throughout-the-higher-rate-bands)

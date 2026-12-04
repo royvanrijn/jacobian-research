@@ -12,7 +12,7 @@ from flint import arb, arb_mat, ctx
 import check_three_cell_radial_angular_price_inner as inner
 from check_three_cell_radial_angular_prices import (
     DIRECTION_835, DIRECTION_850, FIRST, enclose, laguerre_gram,
-    positive_pivots, verify_quantile_caps,
+    positive_pivots, verify, verify_quantile_caps,
 )
 from check_three_cell_sharp_angular_diagonal import sharp_gram, sharp_rows
 from check_three_cell_radial_angular_price_band import certify_price, verify_tree
@@ -27,6 +27,9 @@ ENDPOINTS = (
     (".825", "835", ".031", ".000006"),
     (".83", "835", ".034", ".0000119"),
     (".835", "835", ".034", ".0000083"),
+    (".84", "850", ".025", ".0000094"),
+    (".845", "850", ".023", ".0000094"),
+    (".85", "850", ".0293", ".0000094"),
 )
 
 
@@ -115,6 +118,67 @@ def verify_intermediate_reserves():
               "absolute reserve lower",actual,flush=True)
 
 
+def verify_d850_intermediate_reserves():
+    directory = Path(inner.__file__).parent
+    records = json.loads((directory / "three_cell_radial_angular_price_inner_high.json").read_text())
+    lower, upper = Fraction(".835"), Fraction(".85")
+    scale = Fraction(9, 16) * lower**2 / (1 - lower**2)
+    # Rate, radial c, tau, finite Gram coefficient, balance price,
+    # then contiguous (lower moment, upper moment, price scale, two-sided clip) bins.
+    cases = (
+        (".840", ".875", ".68", ".8746", ".195149", (
+            (".008", ".011", "1", False), (".011", ".013", "1", False),
+            (".013", ".016", ".80", False), (".016", ".018", ".76", False),
+            (".018", ".020", ".73", False), (".020", ".0215", ".75", False),
+            (".0215", ".023", ".73", True),
+        )),
+        (".840", ".890", ".65", ".8895", ".195149", (
+            (".023", ".025", ".73", True),
+        )),
+        (".845", ".888", ".68", ".8875", ".195149", (
+            (".008", ".012", "1", False), (".012", ".016", ".85", False),
+            (".016", ".020", ".78", False), (".020", ".023", ".75", False),
+        )),
+        (".850", ".906", ".68", ".9055", ".195149", (
+            (".008", ".012", "1", False), (".012", ".014", "1", False),
+            (".014", ".019", ".85", False), (".019", ".023", ".78", False),
+            (".023", ".025", ".76", True), (".025", ".027", ".75", True),
+        )),
+        (".850", ".902", ".682", ".9015", ".315149", (
+            (".027", ".0293", ".76", True),
+        )),
+    )
+    covered = {}
+    for rate, total, rank, finite, balance, ranges in cases:
+        endpoint, c, tau, k = map(Fraction, (rate, total, rank, finite))
+        ctx.prec = 384
+        gram = laguerre_gram(32, endpoint, scale)
+        verify(gram, [(tau, DIRECTION_850)], k, c, endpoint, upper)
+        ctx.prec = 140
+        case = dict(records[2], c=total, tau=rank, xi=balance)
+        inner.load_case(lower, upper, case)
+        previous = covered.get(endpoint, Fraction(".008"))
+        for low, high, pressure, clip in ranges:
+            a, b, price_scale = map(Fraction, (low, high, pressure))
+            assert a == previous and b > a
+            previous = b
+            rho = enclose(endpoint)
+            lower_radius = enclose(a * price_scale) if clip else None
+            coefficient = inner.run_test(rho, rho, enclose(b * price_scale), 250,
+                                         lower_radius=lower_radius)
+            kk = enclose(price_scale)
+            bound = (inner.TAU - kk * inner.GAMMA
+                      + kk * kk * (coefficient + inner.GAMMA - inner.TAU)).upper()
+            assert bound < 0, (rate, low, high, bound)
+            reserve = (-bound * enclose(a * a)).lower()
+            assert reserve > enclose(Fraction(".0000094")), (rate, low, high, reserve)
+            print("D850", rate, a, b, "scale", price_scale, "absolute reserve lower", reserve,
+                  flush=True)
+        covered[endpoint] = previous
+    assert covered == {Fraction(rate): Fraction(radius)
+                       for rate, probe, radius, _ in ENDPOINTS if probe == "850"}
+
+
 def verify_annular_gram(rate, degree, vector, tau, weights, tail_cap, fine):
     assert weights[0][0] == 0
     assert all(lo < hi for (lo, _), (hi, _) in zip(weights, weights[1:]))
@@ -192,6 +256,25 @@ def verify_connected_chords():
                  Fraction(".000006"), Fraction(".0000119"))
     verify_chord(Fraction(".83"), hi, Fraction("2.5"),
                  Fraction(".0000119"), Fraction(".0000083"))
+    lo, hi = Fraction(".835"), Fraction(".85")
+    degree = 32
+    gram, tail = sharp_gram(sharp_rows(lo), hi, degree)
+    left = probe_vector(DIRECTION_835, degree, hi, lo)
+    right = probe_vector(DIRECTION_850, degree, hi, hi)
+    c, tau, finite = Fraction(".833"), Fraction(".67"), Fraction(".8325")
+    precision = arb_mat([[int(i == j) for j in range(degree)] for i in range(degree)])
+    precision -= enclose(tau) * right * right.transpose()
+    positive_pivots(precision)
+    positive_pivots(enclose(finite) * precision.inv() - gram)
+    assert enclose(finite) + tail < enclose(c)
+    ratio = Fraction(".844")
+    gamma = overlap(gram, left, right, c, tau, ratio)
+    print("DIRECTION_835 to DIRECTION_850 ratio", gamma, flush=True)
+    left_reserve, right_reserve = Fraction(".000007"), Fraction(".0000094")
+    assert Fraction(".156") * (ratio * Fraction(".008"))**2 > left_reserve
+    verify_chord(lo, Fraction(".84"), Fraction("2.57"), left_reserve, right_reserve)
+    verify_chord(Fraction(".84"), Fraction(".845"), Fraction("2.84"), right_reserve, right_reserve)
+    verify_chord(Fraction(".845"), hi, Fraction("2.84"), right_reserve, right_reserve)
 
 
 def main():
@@ -208,6 +291,8 @@ def main():
     verify_quantile_caps(DIRECTION_835, Fraction(".835"),
                          Fraction(143, 500), Fraction(253, 500),
                          *PROBES["835"][2])
+    verify_quantile_caps(DIRECTION_850, Fraction(".85"), Fraction(".251"),
+                         Fraction(".525"), *PROBES["850"][2])
     for record, expected in zip(data["endpoints"], ENDPOINTS):
         ctx.prec = 384
         verify_endpoint(record, expected, edges, args.workers)
@@ -216,6 +301,7 @@ def main():
     ctx.prec = 140
     left_endpoint_local_rates()
     verify_intermediate_reserves()
+    verify_d850_intermediate_reserves()
 
 
 if __name__ == "__main__":
