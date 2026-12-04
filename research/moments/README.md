@@ -1380,6 +1380,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Directed shallow envelopes enlarge the local basin for balanced score winners | Internal result | open | [Source](../plurality-stability/THREE_CELL_SHALLOW_WINNER_ENVELOPE.md) |
 | Same-label contraction and signed forcing at the first deep transfer | Internal result | open | [Source](../plurality-stability/THREE_CELL_FIRST_DEPTH_CORRIDOR.md) |
 | A narrower annular chart and quadratic tangential weights widen unrestricted near-one optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_NARROW_ANNULUS.md) |
+| Cyclic winner tests rule out forward-corridor sources | Internal result | open | [Source](../plurality-stability/THREE_CELL_CYCLIC_SOURCE_RIGIDITY.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 
