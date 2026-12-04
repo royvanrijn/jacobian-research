@@ -1554,6 +1554,9 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | The adjusted zero-reserve terminal comparison at 197/250 covers modal amplitude through 127/2000 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE66_CARRIED_ANGULAR_TERMINAL.md) |
 | The complete live stage 66 at 197/250 admits gain 339/100 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE66_DIRECTIONAL_788.md) |
 | Raw-conditioned angular comparison at 197/250 covers modal amplitude through 3/40 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE66_RAW_BINNED_ANGULAR_TERMINAL.md) |
+| A wide-cube certificate excludes stage-74 amplitudes from 3/40 through 2/25 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE74_WIDE_ANGULAR_TERMINAL.md) |
+| Directed modal transport joins the low endpoint branch through 2/25 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE74_MODAL_TRANSFER.md) |
+| Shared finite-circle bounds converge at a uniform rate for measurable profiles | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EMPIRICAL_ANGULAR_BOUNDS.md) |
 | The first-mode cap-Gram fidelity is exact on a wider circular width cube | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
