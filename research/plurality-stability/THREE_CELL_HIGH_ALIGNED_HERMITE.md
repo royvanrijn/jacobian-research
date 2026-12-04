@@ -10,7 +10,10 @@ width profile with
 has strictly negative aligned-arc gain unless its widths equal \(1/3\).
 A second consequence is strictness on a uniform neighborhood of zero
 in the fixed joint moment space, with arbitrary pointwise widths.
-The common radius is qualitative. At \(.95\), a separate pair
+The common radius on the full band is qualitative.
+On \([.88,.90]\), a directed comparison gives an explicit
+radius \(1/4000\) for the same two probes.
+[Local comparison across the lower band](THREE_CELL_D950_WIDE_SMALL_PRESSURE.md) At \(.95\), a separate pair
 has a directed arbitrary-width moment radius \(1/10000\).
 [Endpoint local comparison](THREE_CELL_D950_MATRIX_PRESSURE.md)
 
