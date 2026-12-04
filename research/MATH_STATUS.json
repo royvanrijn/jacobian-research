@@ -29328,6 +29328,23 @@
               "units": "Gaussian probability"
             }
           ]
+        },
+        {
+          "id": "PIS-THREE-CELL-PAIR-MOMENT-GAUGE-OBSTRUCTION",
+          "title": "Two rotated simplexes survive centroid alignment on averaged pair moments",
+          "scope": "For the three-cell planar Gaussian compact-body comparison, a fair mixture of rotated simplexes at angles ±pi/60 satisfies averaged centroid alignment and every shared-price affine pair-moment constraint valid on the individual unaligned simplexes. Its averaged mismatch is at least 1/40 to every fixed reference. Two quadratic centroid and weighted-mismatch localizers are valid under exact alignment and exclude all nontrivial mixtures supported on orthogonal images of the simplex. The exact truncated B12 localizers have explicit Gaussian exterior tolerances and reject the displayed example. General lifted candidates remain open.",
+          "state": "proved",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written analytic proof",
+          "canonical_source": "plurality-stability/THREE_CELL_RELATIVE_RADIAL_CUTOFF.md",
+          "verification_note": "Exact rotation, centroid and weighted mismatch identities. No numerical solver is used."
         }
       ],
       "open_questions": [
@@ -337458,7 +337475,7 @@
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
         "dependency_coverage": "partial",
-        "scope": "For each fixed k>=2 and each positive orbit-distance cutoff eta within the L1 local neighborhood, find R>=2, theta>0 and K>=0 certifying (14) on the compact active-space body of fractional core transfers at the recorded label-change, mass and positive-semidefinite moment tolerances. Require the quantitative absorption condition of (13)-(14). A strict absolute core bound is sufficient. Zhang's qualitative theorem implies existence for large R; the goal is a proof or certified bound independent of that global comparison. LW6 gives a direct energy comparison at aligned mismatch 10^-260 throughout [9/10,19/20] and 10^-135 on [9/10,91/100]. LW7 reduces the core radius and degree budget. LW9–LW11 give a ray-adapted exact-kernel compression, and NS1–NS13 give a joint priced test with a logarithmic price grid. TR7 bounds the actual transfer interaction using the sign sets. The strict comparison on the remaining core moment body is open. NS14–NS15 improve the measurable energy basin to mismatch 10^-111 on [9/10,91/100] and 10^-223 on [9/10,19/20]. BW1–BW6 give explicit pointwise score masks and price-free spatial cuts. CP5 reduces the directed B17 core Hermite cutoffs to 212 through 0.91 and to 403 through 0.95. BW11–BW13 add price-free convex restrictions on the joint head and local assignments. DT3 shortens the exact price cover to 2300 and 4470 intervals on the two stated bands. RN1–RN3 give directed continuous balls about all nonsimplex polar grid orbits. The SQ1 common-price decomposition and label-aware transport comparison exclude two continuous masked families across [44999/50000,19/20]. The intervening annulus outside the existing local basin and unrestricted distant stationary heads remain open.",
+        "scope": "For each fixed k>=2 and each positive orbit-distance cutoff eta within the L1 local neighborhood, find R>=2, theta>0 and K>=0 certifying (14) on the compact active-space body of fractional core transfers at the recorded label-change, mass and positive-semidefinite moment tolerances. Require the quantitative absorption condition of (13)-(14). A strict absolute core bound is sufficient. Zhang's qualitative theorem implies existence for large R; the goal is a proof or certified bound independent of that global comparison. LW6 gives a direct energy comparison at aligned mismatch 10^-260 throughout [9/10,19/20] and 10^-135 on [9/10,91/100]. LW7 reduces the core radius and degree budget. LW9–LW11 give a ray-adapted exact-kernel compression, and NS1–NS13 give a joint priced test with a logarithmic price grid. TR7 bounds the actual transfer interaction using the sign sets. The strict comparison on the remaining core moment body is open. NS14–NS15 improve the measurable energy basin to mismatch 10^-111 on [9/10,91/100] and 10^-223 on [9/10,19/20]. BW1–BW6 give explicit pointwise score masks and price-free spatial cuts. CP5 reduces the directed B17 core Hermite cutoffs to 212 through 0.91 and to 403 through 0.95. BW11–BW13 add price-free convex restrictions on the joint head and local assignments. DT3 shortens the exact price cover to 2300 and 4470 intervals on the two stated bands. RN1–RN3 give directed continuous balls about all nonsimplex polar grid orbits. The SQ1 common-price decomposition and label-aware transport comparison exclude two continuous masked families across [44999/50000,19/20]. The intervening annulus outside the existing local basin and unrestricted distant stationary heads remain open. The pair-moment lift with centroid alignment in expectation has an exact rotated simplex mixture obstruction. Two coupled quadratic gauge tests remove this family before resuming the distant search.",
         "sources": [
           {
             "path": "plurality-stability/RELATIVE_HERMITE_TAIL_OBSTRUCTION.md",
@@ -337539,6 +337556,11 @@
             "path": "plurality-stability/THREE_CELL_SQ1_COMMON_PRICE_MASKS.md",
             "sha256": "5f84a6e93e6237ac592b78856437eb7fe4794a5ce59836be933d1e0be0376e60",
             "locator": "Uniform contrasts through directed comparison for two polar mask families"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RELATIVE_RADIAL_CUTOFF.md",
+            "sha256": "52a20da880db3049cd01d62b5c82144ef8023deb4d7f6129475040b1766e805f",
+            "locator": "A centroid alignment obstruction for pair-moment relaxations"
           }
         ],
         "next_action": "For k=4, obtain effective near-orbit and tail constants and test the compact moment body by bounds on its pointwise-max support integrals. Retain the slack for the mixed interaction and allow the balance and moment-alignment defects from the exterior."
@@ -350424,7 +350446,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_RELATIVE_RADIAL_CUTOFF.md",
-            "sha256": "834edb9d8b444616eb974408cef052c35119a54dacb0457dce7a3e80b742d834",
+            "sha256": "52a20da880db3049cd01d62b5c82144ef8023deb4d7f6129475040b1766e805f",
             "locator": "IC1–IC5, including the remaining [.90,.91] core assignment, positive regret and Hermite tail"
           },
           {
@@ -350461,6 +350483,11 @@
             "path": "plurality-stability/THREE_CELL_LARGER_WINNER_BASIN.md",
             "sha256": "d36d568e911e1092be35de7d6e76eb35f299855db4172bbf6e30394ac7bee4ba",
             "locator": "Sharp posterior source masks, four propagated cones and global binary polarization at mismatch 1/2500"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RELATIVE_RADIAL_CUTOFF.md",
+            "sha256": "52a20da880db3049cd01d62b5c82144ef8023deb4d7f6129475040b1766e805f",
+            "locator": "A centroid alignment obstruction for pair-moment relaxations"
           }
         ],
         "next_action": "Resolve the remaining larger-mismatch B12 weighted core sign on [.90,.91] using one assignment in the winner, volume, depth and retained energy constraints. Extend the lower finite-gain proof on adjoining bands and extend or connect the middle and near-one comparisons."
@@ -580359,7 +580386,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_RELATIVE_RADIAL_CUTOFF.md",
-          "sha256": "834edb9d8b444616eb974408cef052c35119a54dacb0457dce7a3e80b742d834",
+          "sha256": "52a20da880db3049cd01d62b5c82144ef8023deb4d7f6129475040b1766e805f",
           "locator": "IC1–IC5, including the remaining [.90,.91] core assignment, positive regret and Hermite tail"
         }
       },
@@ -580498,6 +580525,20 @@
           "path": "plurality-stability/THREE_CELL_LARGER_WINNER_BASIN.md",
           "sha256": "d36d568e911e1092be35de7d6e76eb35f299855db4172bbf6e30394ac7bee4ba",
           "locator": "Sharp posterior source masks, four propagated cones and global binary polarization at mismatch 1/2500"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-PAIR-MOMENT-GAUGE-OBSTRUCTION",
+        "premises": [
+          "PIS-THREE-CELL-RELATIVE-RADIAL-PARTITION-OF-UNITY"
+        ],
+        "conclusion": "PIS-THREE-CELL-PAIR-MOMENT-GAUGE-OBSTRUCTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_RELATIVE_RADIAL_CUTOFF.md",
+          "sha256": "52a20da880db3049cd01d62b5c82144ef8023deb4d7f6129475040b1766e805f",
+          "locator": "A centroid alignment obstruction for pair-moment relaxations"
         }
       }
     ],
@@ -932522,15 +932563,17 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_RELATIVE_RADIAL_CUTOFF.md",
-          "sha256": "834edb9d8b444616eb974408cef052c35119a54dacb0457dce7a3e80b742d834",
+          "sha256": "52a20da880db3049cd01d62b5c82144ef8023deb4d7f6129475040b1766e805f",
           "role": "proof",
           "claims": [
-            "PIS-THREE-CELL-RELATIVE-RADIAL-PARTITION-OF-UNITY"
+            "PIS-THREE-CELL-RELATIVE-RADIAL-PARTITION-OF-UNITY",
+            "PIS-THREE-CELL-PAIR-MOMENT-GAUGE-OBSTRUCTION"
           ],
           "dependencies": [
             "PIS-THREE-CELL-RELATIVE-EXTERIOR-TRANSFER-INEQUALITY",
             "PIS-COMPACT-CORRELATION-BAND-DISTANT-CORE-TEST",
-            "PIS-THREE-CELL-LARGER-WINNER-BASIN-90-91"
+            "PIS-THREE-CELL-LARGER-WINNER-BASIN-90-91",
+            "PIS-THREE-CELL-RELATIVE-RADIAL-PARTITION-OF-UNITY"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
@@ -932540,6 +932583,12 @@
               "locator": "IC1–IC5, including the remaining [.90,.91] core assignment, positive regret and Hermite tail",
               "nodes": [
                 "PIS-THREE-CELL-RELATIVE-RADIAL-PARTITION-OF-UNITY"
+              ]
+            },
+            {
+              "locator": "A centroid alignment obstruction for pair-moment relaxations",
+              "nodes": [
+                "PIS-THREE-CELL-PAIR-MOMENT-GAUGE-OBSTRUCTION"
               ]
             }
           ],

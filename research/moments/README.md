@@ -1402,6 +1402,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Unpriced entrance and weighted score rounding widen unrestricted near-one optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_UNPRICED_ENTRANCE.md) |
 | An exact comparison excludes wide three-arc polar competitors across the middle band | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WIDE_POLAR_COMPARISON.md) |
 | Sharp posterior bounds enlarge the certified actual-maximizer basin on the middle band | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LARGER_WINNER_BASIN.md) |
+| Two rotated simplexes survive centroid alignment on averaged pair moments | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RELATIVE_RADIAL_CUTOFF.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 

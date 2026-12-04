@@ -243,6 +243,99 @@ mismatch tests, and these winner restrictions. A full core exclusion
 must rule out their intersection, including every moment box beyond
 the local radius. This reduction leaves no exterior-only branch.
 
+
+## A centroid alignment obstruction for pair-moment relaxations
+
+A relaxation that imposes centroid alignment only on averaged moments
+can admit a distant feasible point even when it uses the exact Mehler
+kernel, common prices and a single system of pair-assignment moments.
+
+Fix the reference \(T\), and let \(T_\alpha\) denote its rotation by
+\(\alpha\) with labels carried along. Put \(\theta=\pi/60\). Use one
+latent fair coin to pick \(T_\theta\) or \(T_{-\theta}\) across the entire
+plane. For the lifted variables use the average of their indicators
+and the average of their pair products, with the **same** coin at both
+endpoints. Each sample has zero centered winner prices. Each is
+balanced and attains \(S_r(T)\) at every rate. Thus every affine
+constraint in those first and pair moments that holds for these
+assignments before imposing a gauge also holds for their average.
+In particular the common assignment pair moments realize the exact
+kernel energy, satisfy the lifted core winner inequalities, and
+give the adverse sign of (IC4). This remains true for joint Gram
+constraints valid for each sample before imposing alignment.
+
+To check the gauge, let
+\[
+ b_i=\int x1_{T_i}(x)\,d\gamma_2(x),\qquad
+ G(A)=\sum_i \left(\int x1_{A_i}(x)\,d\gamma_2(x)\right)b_i^{\mathsf T},
+ \qquad
+ \sum_i b_i b_i^{\mathsf T}=\lambda I_2.
+\]
+Here \(\lambda=9/(16\pi)>0\). For the two samples,
+\(G(T_{\pm\theta})=\lambda R_{\pm\theta}\), so
+\(\mathbb E G=\lambda\cos(\theta) I_2\succeq0\). The two rotated
+simplexes differ on Gaussian mass \(3\theta/\pi=1/20\).
+The triangle inequality gives average mismatch at least \(1/40\)
+to every fixed labeled simplex, including any relabelled reference.
+The example lies far beyond the basin \(1/2500\) in these lifted
+distance tests. In the actual aligned assignment problem each sample
+rotates back to its own simplex and has zero orbit distance.
+The fractional assignment given by the pointwise mean alone
+has stability \(S_r(T)-Q_r(1_{T_\theta}-1_{T_{-\theta}})/4\),
+strictly less than \(S_r(T)\) by positivity of all OU eigenvalues.
+The lifted agreement uses the mean of the products, which supplies
+precisely the missing quadratic term.
+
+### Lift the gauge along with the energy
+
+Perform the orbit alignment before forming any pair products.
+Its exact consequences include \(G=G^{\mathsf T}\) and \(G\succeq0\).
+Define the weighted mismatch feature and a constant by
+\[
+ J(A)=\int |x|1_{\{A\ne T\}}(x)\,d\gamma_2(x),\qquad
+ c=\max_{i,j}|b_i-b_j|.
+\]
+The representation \(G(A)-\lambda I_2=\int
+x(b_{A(x)}-b_{T(x)})^{\mathsf T}\,d\gamma_2(x)\) gives
+\(\|G-\lambda I_2\|_{\rm op}\le cJ\). Consequently every eigenvalue
+\(g\) of an aligned moment matrix satisfies
+\(0\le g\le\lambda+cJ\), hence \(g^2\le(\lambda+cJ)g\).
+The resulting two tests are affine in the lifted pair moments:
+\[
+ \mathbb E(G_{12}-G_{21})^2=0,\qquad
+ \mathbb E\big[(\lambda+cJ)\operatorname{tr}G-\|G\|_F^2\big]\ge0 .
+\]
+Indeed \(J\) and each entry of \(G\) are linear assignment features,
+and the products use the same pair moments as the energy.
+For the compact version, denote their restrictions to \(B_{12}\)
+by \(J_c,G_c\). With \(m=\max_i|b_i|\) and
+\(\Lambda=(12+1/12)e^{-72}\), integration by parts in the radial
+Gaussian density gives \(0\le J-J_c\le\Lambda\) and
+\(\|G-G_c\|_F\le m\Lambda\).
+Thus the two directed tolerances can use
+\[
+  \mathbb E(G_{c,12}-G_{c,21})^2\le2m^2\Lambda^2,\qquad
+  \mathbb E[(\lambda+cJ_c)\operatorname{tr}G_c-\|G_c\|_F^2]\ge-9\Lambda.
+\]
+For the second, use \(|\operatorname{tr}B|\le\sqrt2\|B\|_F\),
+\(m<1/2,\ c<1,\ \lambda<1/4,\ \int |x|d\gamma_2<2\).
+In particular \(\|G\|_F,\|G_c\|_F<1\). These estimates on each
+linear feature bound the change of the second quadratic by less
+than \(9\Lambda\). The restriction of each explicit rotated
+sample has \(G_c=\alpha\lambda R_{\pm\theta}\) with \(\alpha>1/2\)
+by radial integration. Its squared skew exceeds
+\(\lambda^2\sin^2\theta\), so the core tolerance still rejects
+the lift of that example.
+
+On a mixture of orthogonal images of \(T\), the first test leaves
+only the identity, the half turn and reflections.
+The second term is zero at the identity, strictly negative at
+the half turn, and equals \(-2\lambda^2\) for each reflection.
+The combined tests therefore force the mixture to be supported
+on the reference simplex. Both tests concern alignment before
+averaging. General pair-moment candidates that pass them still
+require a complete cover.
+
 [Exact transfer and exterior score estimates](THREE_CELL_EXACT_KERNEL_CORE_PILOT.md)
 · [Finite comparison (B17)](POSITIVE_CORRELATION_CONTINUATION.md)
 · [Directed constants](check_three_cell_relative_radial_cutoff.py)
