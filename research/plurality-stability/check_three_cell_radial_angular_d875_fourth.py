@@ -31,8 +31,7 @@ def verify_radial(rows, rate, direction, tau, finite, total):
     print("radial", rate, total, float(first), float(second), float(tail.upper()), flush=True)
 
 
-def tilted_row(lower=LOW):
-    cutoff, penalty = Q(18), Q(".06")
+def tilted_row(lower=LOW, cutoff=Q(18), penalty=Q(".06")):
     for a,b,w,near in sharp_rows(lower, fine=True):
         if a >= cutoff:
             yield a,b,w,near

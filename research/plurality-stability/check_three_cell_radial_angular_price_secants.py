@@ -31,10 +31,14 @@ def dot_upper(coefficients, responses):
 
 
 @cache
-def prepare(rate, ref, directions, denominator, edges, schedule, N, polar, diag):
-    r=enclose(rate)
-    d=1-r*r
-    k=r*r/d
+def prepare(rate, upper, ref, directions, denominator, edges, schedule, N, polar, diag):
+    rlo, rhi = map(enclose,(rate,upper))
+    dlo, dhi = 1-rhi*rhi, 1-rlo*rlo
+    kl, kh = rlo*rlo/dhi, rhi*rhi/dlo
+    r, d, k = rlo.union(rhi), dlo.union(dhi), kl.union(kh)
+    point = rate == upper
+    if point:
+        r, d, k = rlo, dlo, kl
     ends=[arb(0)]+[-enclose(e).log() for e in edges[1:-1]]+[None]
     end=enclose(END)
     rv=enclose(ref)
@@ -62,19 +66,33 @@ def prepare(rate, ref, directions, denominator, edges, schedule, N, polar, diag)
     quad=[]
     for n in range(1,polar+1):
         alpha=1+arb(n)/2
-        gm=[gamma_strip(alpha,a,b,d,d) for a,b in zip(ends,ends[1:])]
-        tail=(end/d).gamma_upper(alpha,1)
+        gm=[gamma_strip(alpha,a,b,dlo,dhi) for a,b in zip(ends,ends[1:])]
+        tail=(end/dhi).gamma_upper(alpha,1)
         w=d*(2*r)**n*alpha.gamma()**2/factorial(n)
         quad.append((gm,tail,w))
     pi=arb.pi()
     factors=[[q(n,m)/(m*pi)**2 for n in range(m,polar+1,2)] for m in range(1,diag+1)]
+    scale=[(1+arb(n)/2).gamma()/factorial(n) for n in range(polar+3)]
+    def density(n, x):
+        return scale[n]*(2*x.sqrt())**n*(-x).exp() if n else (-x).exp()
+    gpeak=[density(n,arb(n)/2) for n in range(polar+3)]
     def endpoint(t):
         s=t.sqrt()
         e=(-t).exp()
-        X=k*t
-        g=[(-X).exp(),2*X.sqrt()*(-X).exp()*(arb(3)/2).gamma()]
-        for n in range(2,polar+3):
-            g.append(g[n-2]*2*X/(n-1))
+        if point:
+            X=kl*t
+            g=[(-X).exp(),2*X.sqrt()*(-X).exp()*(arb(3)/2).gamma()]
+            for n in range(2,polar+3):
+                g.append(g[n-2]*2*X/(n-1))
+        else:
+            tlo,thi=kl*t,kh*t
+            g=[]
+            for n in range(polar+3):
+                level=arb(n)/2
+                bound=density(n,tlo).union(density(n,thi))
+                if not (tlo>level or thi<level):
+                    bound=bound.union(gpeak[n])
+                g.append(bound)
         diag0=[(m*pi)**2*sum(f*g[n] for n,f in zip(range(m,diag+1,2),factors[m-1]))
                for m in range(1,diag+1)]
         fitted=[]
@@ -84,10 +102,6 @@ def prepare(rate, ref, directions, denominator, edges, schedule, N, polar, diag)
                 value=value*t+c
             fitted.append(value)
         return s,e,-s*e+pi.sqrt()*s.erf()/2,fitted,g,diag0
-    gpeak=[arb(1)]
-    for n in range(1,polar+3):
-        at=arb(n)/2
-        gpeak.append((2*at.sqrt())**n*(-at).exp()*(1+at).gamma()/factorial(n))
     data=[]
     prv=endpoint(panels[0][0])
     idx=-1
@@ -112,7 +126,7 @@ def prepare(rate, ref, directions, denominator, edges, schedule, N, polar, diag)
         row1=taper*(s1 if sharp[rowidx][3] else 1)
         rowbound=enclose(schedule[schidx][1])
         # Every g_n lies in the unimodal bound copied from the original point checker.
-        xs=(k*a,k*b)
+        xs=(kl*a,kh*b)
         dens=[g0.union(g1) for g0,g1 in zip(G0,G1)]
         for n in range(1,polar+3):
             cutoff=arb(n)/2
@@ -157,7 +171,7 @@ def certify_price(args):
     """Match the rectangle checker's point-price calling convention."""
     rate, upper, edges, idx, price, schedule, row_scale, sharp, fine, probe, params = args
     ref, direction = probe
-    assert rate == upper and sharp and fine and row_scale == 1
+    assert 0 < rate <= upper < 1 and sharp and fine and row_scale == 1
     assert edges[0] == 1 and edges[-1] == 0
     assert all(a > b for a,b in zip(edges,edges[1:]))
     assert schedule[0][0] == 0 and all(0 < c < 1 for _,c in schedule)
@@ -187,7 +201,7 @@ def certify_price(args):
     eta = None if multiple else [arb(x)/SCALE for x in price["eta"]]
     xi = [arb(x)/SCALE for x in price["balance"]]
     psi = [[[arb(x)/SCALE for x in row] for row in table] for table in price["probes"]]
-    panels,quad,tail_phi,factors,pi=prepare(rate,ref,directions,denominator,edges,schedule,N,polar,diag)
+    panels,quad,tail_phi,factors,pi=prepare(rate,upper,ref,directions,denominator,edges,schedule,N,polar,diag)
     radial_tail = sum(tail_phi) if multiple else tail_phi[0]*sum(abs(a) for a in eta)
     total=(radial_tail+(-enclose(END)).exp()*sum(map(abs,xi)))*arb(2)/3
 

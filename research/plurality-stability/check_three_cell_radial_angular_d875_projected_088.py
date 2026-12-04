@@ -30,32 +30,30 @@ def squared(vector):
 
 
 def verify_price(arguments):
-    index, price, edges, directions, resolution = arguments
+    index, price, edges, directions, resolution, rate, reference, *rest = arguments
+    upper, = rest if rest else (rate,)
+    assert 0 < rate <= upper < 1
     ctx.prec = 384
     degree = len(directions[0])
-    vector, other = (probe_vector(d, degree, RATE, REFERENCE) for d in directions)
+    vector, other = (probe_vector(d, degree, upper, reference) for d in directions)
     tau1,tau2 = map(Q, price["tau"])
     rotation, tail = Q(price["rotation"]), Q(price["tail"])
     weights = tuple((Q(t), 1/Q(reciprocal)+tail) for t,reciprocal in price["annuli"])
     assert tau1 > 0 and tau2 >= 0 and tail > 0
     assert all(c < 1 for _,c in weights)
     second = other-enclose(rotation)*vector
-    pivot = verify_annular_gram(RATE, degree, vector, tau1, weights, tail, True,
-                                additional_penalties=((tau2,second),))
-    _, constant = certify_price((RATE, RATE, edges, index, price, weights, Q(1),
-                                True, True, (REFERENCE,directions),resolution))
+    pivot = verify_annular_gram(upper, degree, vector, tau1, weights, tail, True,
+                                additional_penalties=((tau2,second),),row_rate=rate)
+    _, constant = certify_price((rate, upper, edges, index, price, weights, Q(1),
+                                True, True, (reference,directions),resolution))
     print("price", index, "radial pivot", float(pivot), "constant", float(constant), flush=True)
     return constant
 
 
-def combine(data, constants):
-    center = tuple(map(Q, data["center"]))
-    halfwidth, reserve = Q(data["halfwidth"]), Q(data["reserve"])
-    assert center == (Q("253666667/1000000000"), Q("35058333/250000000"))
-    assert halfwidth == Q("419/20000") and reserve == Q(".000026")
-    corners = label_corners([(u-halfwidth,u+halfwidth) for u in center])
+def adverse_intervals(strips, constants, corners, reserve):
+    """Necessary second-moment intervals on the class with gain at least -reserve."""
     directions = {}
-    for strip, constant in zip(data["strips"], constants[1:], strict=True):
+    for strip, constant in zip(strips, constants, strict=True):
         tau1,tau2 = map(Q, strip["tau"])
         assert tau2 == 0 and Q(strip["rotation"]) == 0
         e1,e2 = strip["eta"]
@@ -67,19 +65,47 @@ def combine(data, constants):
         bound = constant+max(tau1*squared(x)+sum(Q(v,SCALE)*u for v,u in zip(e1,x,strict=True))
                              for x in corners)
         directions[axis,sign] = (-reserve-bound)/coefficient
-    second_intervals = [(directions[i,1],directions[i,-1]) for i in range(2)]
-    assert all(lo < hi for lo,hi in second_intervals)
-    main = data["main"]
-    tau1,tau2 = map(Q, main["tau"])
-    rotation = Q(main["rotation"])
-    e1,e2 = [[Q(v,SCALE) for v in vector] for vector in main["eta"]]
-    result = constants[0]+max(
+    return [(directions[i,1],directions[i,-1]) for i in range(2)]
+
+
+def adverse_vertices(strips, constants, corners, reserve):
+    """Affine strip bounds at the first-moment vertices and their paired corners."""
+    vertices=[]
+    for x in corners:
+        second=adverse_intervals(strips,constants,[x],reserve)
+        assert all(lo <= hi for lo,hi in second)
+        vertices.extend((x,y) for y in label_corners(second))
+    return vertices
+
+
+def joint_vertex_upper(price, constant, vertices):
+    tau1,tau2 = map(Q, price["tau"])
+    rotation = Q(price["rotation"])
+    assert tau1 >= 0 and tau2 >= 0
+    e1,e2 = [[Q(v,SCALE) for v in vector] for vector in price["eta"]]
+    return constant+max(
         tau1*squared(x)+tau2*squared(tuple(v-rotation*u for u,v in zip(x,y,strict=True)))
         +sum(a*u+b*v for a,u,b,v in zip(e1,x,e2,y,strict=True))
-        for x,y in product(corners,label_corners(second_intervals))
+        for x,y in vertices
     )
+
+
+def joint_upper(price, constant, corners, second_intervals):
+    return joint_vertex_upper(price,constant,product(corners,label_corners(second_intervals)))
+
+
+def combine(data, constants):
+    center = tuple(map(Q, data["center"]))
+    halfwidth, reserve = Q(data["halfwidth"]), Q(data["reserve"])
+    assert center == (Q("253666667/1000000000"), Q("35058333/250000000"))
+    assert halfwidth == Q("419/20000") and reserve == Q(".000026")
+    corners = label_corners([(u-halfwidth,u+halfwidth) for u in center])
+    second_intervals = adverse_intervals(data["strips"],constants[1:],corners,reserve)
+    assert all(lo < hi for lo,hi in second_intervals)
+    result = joint_upper(data["main"],constants[0],corners,second_intervals)
     assert result < -reserve, result
-    print("projected D875 cell", RATE, center, "halfwidth", halfwidth, "margin", float(-result),
+    print("projected D875 cell", RATE, center, "halfwidth", halfwidth, "proved margin", float(reserve),
+          "conditional upper", float(result),
           "conditional second moments", [(float(a),float(b)) for a,b in second_intervals], flush=True)
 
 
@@ -99,7 +125,8 @@ def main():
     edges = tuple(map(Q,data["edges"]))
     assert edges[0] == 1 and edges[-1] == 0 and all(a > b for a,b in zip(edges,edges[1:]))
     resolution = tuple(data["resolution"])
-    jobs = [(i,p,edges,directions,resolution) for i,p in enumerate([data["main"],*data["strips"]])]
+    jobs = [(i,p,edges,directions,resolution,RATE,REFERENCE)
+            for i,p in enumerate([data["main"],*data["strips"]])]
     if args.workers == 1:
         constants = list(map(verify_price, jobs))
     else:

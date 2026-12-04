@@ -180,11 +180,13 @@ def verify_d850_intermediate_reserves():
 
 
 def verify_annular_gram(rate, degree, vector, tau, weights, tail_cap, fine,
-                        additional_penalties=()):
+                        additional_penalties=(), row_rate=None):
     assert weights[0][0] == 0
     assert all(lo < hi for (lo, _), (hi, _) in zip(weights, weights[1:]))
     assert all(tail_cap < c <= 1 for _, c in weights)
-    base = sharp_rows(rate, fine)
+    row_rate = rate if row_rate is None else row_rate
+    assert row_rate <= rate
+    base = sharp_rows(row_rate, fine)
     _, tail = sharp_gram(base, rate, degree)
     assert tail < enclose(tail_cap)
     weighted = []

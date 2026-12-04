@@ -413,3 +413,50 @@ with absolute deficit greater than \(26\cdot10^{-6}\). The calculation uses four
 · [Prices, probes and rectangle](three_cell_radial_angular_d875_projected_088.json.xz)
 
     OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_radial_angular_d875_projected_088.py --workers 3
+
+### Eliminating a projected D900 box at \(0.90\)
+
+The signed strip argument also proves absolute deficit
+greater than \(26\cdot10^{-6}\) at \(r=9/10\) throughout
+the D900 first-moment rectangle centered at
+\((29598001/125000000,165768159/10^9)\) with half-width
+\(119/20000\) in each of its two coordinates. The second
+moment may be any moment of the same balanced profile.
+
+Four signed prices and two rotated two-probe prices
+are used. Divide the first-moment rectangle into two
+triangles. On each, interpolate the strip intervals
+affinely at its vertices as in the seventh D875 slab.
+This gives a joint convex hull. Intersect it with each
+of the halfspaces \(y_2\le.09\) and \(y_2\ge.09\).
+Every vertex of the intersection is a retained vertex or
+a crossing of the split plane with an edge. It suffices
+to include all crossings of segments between the original
+vertex pairs. Each of the two prices bounds its entire
+half by the convex quadratic comparison at these points.
+The common Gram bounds and all six price constants
+are recomputed in directed arithmetic.
+
+The same six prices establish a continuous projected comparison
+on \([.8899,.900]\). Its first-moment rectangle is centered at
+\((.239,.206)\) and has half-width \(.0086\) in each
+coordinate. The second moment remains unrestricted within the
+balanced profile. The directed deficit exceeds \(26\cdot10^{-6}\)
+throughout this product of a rate interval and a rectangle.
+
+For the direct replay on \([.8899,.8901]\), use the sharp row
+at the left endpoint and enclose the radial Gram at the right
+endpoint, retaining the physical D900 probes. The angular
+Gamma panel masses and polar densities are enclosed uniformly
+on the rate interval, including their interior maxima. The
+same rectangle at \(.900\) pays a deficit greater than \(.001\).
+The simplex curvature cap \(5.25\) gives chord charge
+\(.00026777625\) on \([.8899,.900]\), less than the right
+reserve after subtracting the common \(26\cdot10^{-6}\).
+Therefore the absolute chord preserves the claimed deficit
+across the entire rate interval.
+
+[Directed D900 projection](check_three_cell_radial_angular_d900_projected_090.py)
+· [Pooled prices and rectangle](three_cell_radial_angular_d900_projected_090.json.xz)
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_radial_angular_d900_projected_090.py --workers 4

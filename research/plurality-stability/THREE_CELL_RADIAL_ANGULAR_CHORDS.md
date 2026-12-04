@@ -782,3 +782,69 @@ slab, except for the constant balanced width profile.
 · [Endpoint and phase inputs](three_cell_radial_angular_d875_sixth.json.xz)
 
     OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_radial_angular_d875_sixth.py --workers 8
+
+## The seventh D875 slab through \(0.880\)
+
+Keep the D875 probe through \([.8775,.880]\). At \(.880\)
+the directed exterior cover beyond \(|\beta|=.020\) has
+304 one-probe price triangles and 36 projected two-probe
+triangles. Another 10 triangles lie inside the endpoint
+inner radius. The cover proves an unconditional exterior
+deficit greater than \(6\cdot10^{-7}\).
+
+Each one-probe price has its own annular radial weight and
+nonnegative \(\tau\), both checked with the same physical
+probe. The two-probe triangles all use the same four signed
+strip prices and one joint price. For a profile whose gain
+is at least \(-\epsilon\), each signed strip is a lower or
+upper bound on one second-moment coordinate. The price
+before that coordinate is a convex quadratic of the first
+moment. On a given first-moment triangle it is at most the
+affine interpolation of its vertex values.
+
+Thus the lower and upper second-moment bounds may be
+interpolated affinely from the triangle vertices. The
+resulting joint set lies in the convex hull of the pairs
+consisting of a triangle vertex and a corner of its
+second-moment rectangle. Indeed, the same barycentric
+weights give the interpolated intervals. To represent a
+second coordinate inside one such interval, choose the
+same interpolation fraction in that coordinate at each
+vertex. The joint rotated quadratic is convex in both
+moment vectors, so it suffices to check these 12 pairs.
+Their bounds are below \(-\epsilon\) at
+\(\epsilon=6\cdot10^{-7}\).
+
+### The inner comparison and join
+
+The inner checker uses the sixth slab's width lattice,
+small-width Taylor radius and signed Gamma residuals.
+The \(.8775\) sharp row with \((c,\tau)=(.8635,.66)\)
+covers the small moment ball in the first two subslabs,
+and the same sharp row with \((c,\tau)=(.871,.68)\)
+covers the last three. All five subslabs have length
+\(.0005\) and cover \(|\beta|\le.008\). At the \(.880\)
+endpoint use its fine sharp row with \(c=.86816\) and
+\(\tau=.6627\). The eight overlapping annuli throughout
+\(.008\le|\beta|\le.020\) have strictly positive relative
+deficits. The last three directed deficits are at least
+\(.00203,.00322,.00073\).
+
+For relative interpolation use the subtracted \(.8775\)
+row with coefficient \(.055\) up to \(t=18\) and
+\(\tau=.6292\). The degree-48 tail is below \(.000062922\).
+The weighted width bound and the angular curvature
+estimate give \(X_r''\ge-5963|\beta|^2\) on adverse
+profiles above radius \(.008\). The relative chord charge
+is \(.018634375\). Use the sixth endpoint deficit \(.020\)
+through \(.018\) and \(.0124\) through \(.020\),
+together with the respective right relative deficits.
+Above radius \(.020\), the absolute chord with cap \(3.98\)
+joins the \(.8775\) reserve \(10^{-5}\) to the \(.880\)
+reserve \(6\cdot10^{-7}\).
+
+[Seventh-slab checker](check_three_cell_radial_angular_d875_seventh.py)
+· [Exterior prices and cover](three_cell_radial_angular_d875_seventh_outer.json.xz)
+· [Inner phase inputs](three_cell_d875_seventh_angular_inner.json)
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_radial_angular_d875_seventh.py --workers 8
