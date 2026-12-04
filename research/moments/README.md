@@ -1530,6 +1530,17 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | The simplex auxiliary margin integrates exactly in a complementary exchange | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXCHANGE_EXACT_PROJECTION_PENALTY.md) |
 | Balanced changes on one thin simplex facet have strict relative loss | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXCHANGE_THIN_SINGLE_WALL.md) |
 | The complete live stage 37 at 197/250 admits gain 14/5 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE37_DIRECTIONAL_788.md) |
+| The conditional 197/250 join needs no positive right reserve | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FIXED_ANCHOR_CONTINUATION_786.md) |
+| The outward stability drift is a joint Gaussian derivative charge | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXTERIOR_LOGARITHMIC_MIXING.md) |
+| Mixed exterior windows and maximizing interface tubes have summable logarithmic measure | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXTERIOR_LOGARITHMIC_MIXING.md) |
+| Uniform local wall count in stationary three-label scalar exterior charts | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXTERIOR_LOGARITHMIC_MIXING.md) |
+| Mirror minority islands are excluded as exterior charts through 19/20 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SYMMETRIC_ISLAND_EXTERIOR_EXCLUSION.md) |
+| Ordinary scalar exterior charts with at most one disconnected label are excluded on [.78,.90] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_REPEATED_ORDINARY_EXTERIOR_EXCLUSION.md) |
+| Reflection-even scalar three-layer exterior charts are excluded through sqrt(15)/4 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_REPEATED_ORDINARY_EXTERIOR_EXCLUSION.md) |
+| Unrestricted proportional quota convexity and stationary balancing translations each fail | Internal result | proved | [Source](../plurality-stability/THREE_CELL_REPEATED_ORDINARY_EXTERIOR_EXCLUSION.md) |
+| The complete live stage 43 at 197/250 admits gain 59/20 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE43_DIRECTIONAL_788.md) |
+| The complete live stage 50 at 197/250 admits gain 31/10 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE50_DIRECTIONAL_788.md) |
+| The zero-reserve terminal comparison at 197/250 covers modal amplitude through 31/1000 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE58_ZERO_RESERVE_LOW.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
