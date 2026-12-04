@@ -225,7 +225,8 @@ all terms to evaluate the net signed curvature.
 
     OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_reflected_chord_to_788.py
 
-The endpoint comparison remains open.
+The [complete endpoint comparison](THREE_CELL_PROFILE_REFLECTED_JOIN_788.md)
+verifies the right premise in its band-wide angular form.
 
 [Reflected curvature and Hermite estimates (SC1–SC5)](THREE_CELL_SHARP_REFLECTED_CURVATURE.md)
 

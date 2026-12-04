@@ -155,7 +155,8 @@ Both use the full raw range \([0,71/40]\).
 These comparisons use the existing pinned fixture.
 The modal directions use the centered-label basis
 \((2,-1,-1)/\sqrt6\) and \((0,1,-1)/\sqrt2\).
-Other amplitude and angular regions remain open.
+The [complete Stage 74 cover](THREE_CELL_PROFILE_REFLECTED_JOIN_788.md)
+uses the same signed support on the full remaining amplitude range.
 
 ## Low-dimensional numerical control
 

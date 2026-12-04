@@ -1524,9 +1524,9 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Surface convergence of actual maximizers detects only calibrated dormant splits | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MAXIMIZER_TAGGED_SURFACE_COMPACTNESS.md) |
 | Spatial exchanges of Gaussian copies give joint Hermite inversion tests | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SPATIALLY_SELECTIVE_BLOCK_EXCHANGE.md) |
 | Varying the Borell observation correlation has a sharp fixed-input scale | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BORELL_OBSERVATION_SCHEDULE.md) |
-| The simplex probability vector has a sharp summed sine loss | Internal result | unmapped | [Source](../plurality-stability/THREE_CELL_EARLY_DIRECTIONAL_788.md) |
-| Five complete live gain activations at correlation 197/250 | Internal result | open | [Source](../plurality-stability/THREE_CELL_EARLY_DIRECTIONAL_788.md) |
-| The matched live stage 30 at 197/250 admits gain 13/5 | Internal result | open | [Source](../plurality-stability/THREE_CELL_EARLY_DIRECTIONAL_788.md) |
+| The simplex probability vector has a sharp summed sine loss | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EARLY_DIRECTIONAL_788.md) |
+| Five complete live gain activations at correlation 197/250 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EARLY_DIRECTIONAL_788.md) |
+| The matched live stage 30 at 197/250 admits gain 13/5 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EARLY_DIRECTIONAL_788.md) |
 | Small centroid inversion forces approximation by a balanced affine fan | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SPATIALLY_SELECTIVE_BLOCK_EXCHANGE.md) |
 | Complementary spatial exchanges with a tied simplex have strict equality rigidity | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SPATIALLY_SELECTIVE_BLOCK_EXCHANGE.md) |
 | All binary grouped transverse exterior charts are excluded through 0.947 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ORDERED_STRIP_EXTERIOR_EXCLUSION.md) |
@@ -1535,7 +1535,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Correlated complementary exchanges preserve the exact transfer spectrum | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CORRELATED_AND_SHARED_COPY_EXCHANGE.md) |
 | The simplex auxiliary margin integrates exactly in a complementary exchange | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXCHANGE_EXACT_PROJECTION_PENALTY.md) |
 | Balanced changes on one thin simplex facet have strict relative loss | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXCHANGE_THIN_SINGLE_WALL.md) |
-| The complete live stage 37 at 197/250 admits gain 14/5 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE37_DIRECTIONAL_788.md) |
+| The complete live stage 37 at 197/250 admits gain 14/5 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STAGE37_DIRECTIONAL_788.md) |
 | The conditional 197/250 join needs no positive right reserve | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FIXED_ANCHOR_CONTINUATION_786.md) |
 | The outward stability drift is a joint Gaussian derivative charge | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXTERIOR_LOGARITHMIC_MIXING.md) |
 | Mixed exterior windows and maximizing interface tubes have summable logarithmic measure | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXTERIOR_LOGARITHMIC_MIXING.md) |
@@ -1544,23 +1544,25 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Ordinary scalar exterior charts with at most one disconnected label are excluded on [.78,.90] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_REPEATED_ORDINARY_EXTERIOR_EXCLUSION.md) |
 | Reflection-even scalar three-layer exterior charts are excluded through sqrt(15)/4 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_REPEATED_ORDINARY_EXTERIOR_EXCLUSION.md) |
 | Unrestricted proportional quota convexity and stationary balancing translations each fail | Internal result | proved | [Source](../plurality-stability/THREE_CELL_REPEATED_ORDINARY_EXTERIOR_EXCLUSION.md) |
-| The complete live stage 43 at 197/250 admits gain 59/20 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE43_DIRECTIONAL_788.md) |
-| The complete live stage 50 at 197/250 admits gain 31/10 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE50_DIRECTIONAL_788.md) |
-| The zero-reserve terminal comparison at 197/250 covers modal amplitude through 31/1000 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE58_ZERO_RESERVE_LOW.md) |
+| The complete live stage 43 at 197/250 admits gain 59/20 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STAGE43_DIRECTIONAL_788.md) |
+| The complete live stage 50 at 197/250 admits gain 31/10 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STAGE50_DIRECTIONAL_788.md) |
+| The zero-reserve terminal comparison at 197/250 covers modal amplitude through 31/1000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STAGE58_ZERO_RESERVE_LOW.md) |
 | The joint reveal deficit excludes arbitrary near-balanced scalar exterior windows | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SCALAR_CONDITIONAL_DEFICIT.md) |
 | A stationary binary two-wall exterior chart requires a strictly positive omitted price | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BINARY_TWO_WALL_EXTERIOR_EXCLUSION.md) |
 | Reflection-odd binary three-wall charts are excluded throughout [39/50,1) | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BINARY_TWO_WALL_EXTERIOR_EXCLUSION.md) |
-| The complete live stage 58 at 197/250 admits gain 329/100 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE58_DIRECTIONAL_788.md) |
+| The complete live stage 58 at 197/250 admits gain 329/100 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STAGE58_DIRECTIONAL_788.md) |
 | One angular loss can be carried through the conditional join to 197/250 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STAGE66_CARRIED_ANGULAR_TERMINAL.md) |
-| The adjusted zero-reserve terminal comparison at 197/250 covers modal amplitude through 127/2000 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE66_CARRIED_ANGULAR_TERMINAL.md) |
-| The complete live stage 66 at 197/250 admits gain 339/100 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE66_DIRECTIONAL_788.md) |
-| Raw-conditioned angular comparison at 197/250 covers modal amplitude through 3/40 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE66_RAW_BINNED_ANGULAR_TERMINAL.md) |
-| A wide-cube certificate excludes stage-74 amplitudes from 3/40 through 2/25 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE74_WIDE_ANGULAR_TERMINAL.md) |
-| Directed modal transport joins the low endpoint branch through 2/25 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE74_MODAL_TRANSFER.md) |
-| The stage-74 endpoint comparison extends through amplitude 21/250 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE74_WIDE_ANGULAR_EXTENSION.md) |
-| Joint raw feasibility and centered remainder tighten the Stage-74 endpoint comparison | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE74_FRONTIER_SWEEP.md) |
-| The Stage 74 endpoint comparison covers all amplitudes through 12/125 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE74_SIGNED_FEATURES.md) |
-| Signed tilted feature support excludes two high-amplitude Stage 74 rectangles | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE74_SIGNED_FEATURES.md) |
+| The adjusted zero-reserve terminal comparison at 197/250 covers modal amplitude through 127/2000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STAGE66_CARRIED_ANGULAR_TERMINAL.md) |
+| The complete live stage 66 at 197/250 admits gain 339/100 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STAGE66_DIRECTIONAL_788.md) |
+| Raw-conditioned angular comparison at 197/250 covers modal amplitude through 3/40 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STAGE66_RAW_BINNED_ANGULAR_TERMINAL.md) |
+| A wide-cube certificate excludes stage-74 amplitudes from 3/40 through 2/25 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STAGE74_WIDE_ANGULAR_TERMINAL.md) |
+| Directed modal transport joins the low endpoint branch through 2/25 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STAGE74_MODAL_TRANSFER.md) |
+| The stage-74 endpoint comparison extends through amplitude 21/250 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STAGE74_WIDE_ANGULAR_EXTENSION.md) |
+| Joint raw feasibility and centered remainder tighten the Stage-74 endpoint comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STAGE74_FRONTIER_SWEEP.md) |
+| The Stage 74 endpoint comparison covers all amplitudes through 12/125 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STAGE74_SIGNED_FEATURES.md) |
+| Signed tilted feature support excludes two high-amplitude Stage 74 rectangles | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STAGE74_SIGNED_FEATURES.md) |
+| The complete Stage 74 endpoint comparison at 197/250 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_REFLECTED_JOIN_788.md) |
+| The contiguous balanced three-cell simplex interval reaches 197/250 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_REFLECTED_JOIN_788.md) |
 | Three-arm right contacts obey a quadratic apex-displacement bound | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RIGHT_CONTACT_APEX_STRESS.md) |
 | Shared finite-circle bounds converge at a uniform rate for measurable profiles | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EMPIRICAL_ANGULAR_BOUNDS.md) |
 | Shared finite-circle transfer bounds have relative error in simplex score regret | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RELATIVE_EMPIRICAL_TRANSFER.md) |

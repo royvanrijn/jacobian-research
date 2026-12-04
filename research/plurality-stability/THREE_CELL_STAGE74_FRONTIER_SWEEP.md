@@ -6,7 +6,9 @@ comparison. A separate centered-label calculation reduces the
 first-tilt quadratic remainder from \(24R^2\) to \(16R^2\).
 With the original carried angular correction, the new coefficient
 closes the first box that stalled in the numerical pass.
-These are fixed-state comparisons. The full endpoint remains open.
+These are fixed-state comparisons. The subsequent
+[complete endpoint cover](THREE_CELL_PROFILE_REFLECTED_JOIN_788.md)
+uses signed features to avoid the scalar raw-square loss.
 
 [Stage-74 state and carried angular penalty](THREE_CELL_STAGE74_WIDE_ANGULAR_TERMINAL.md)
 · [Previously certified amplitude strip through \(21/250\)](THREE_CELL_STAGE74_WIDE_ANGULAR_EXTENSION.md)
