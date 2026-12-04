@@ -1584,6 +1584,9 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | A label-common angular axis has positive slice cost through 0.85 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMMON_MOMENT_SLICES.md) |
 | A priced perpendicular cone is excluded on common-moment slices from 0.39 to 0.41 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMMON_MOMENT_SLICES.md) |
 | An exact three-dimensional adverse-moment projection contracts on a box around 0.80 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_DV6_PROJECTED_NET.md) |
+| Matching polar matrix and projection exclude every direction in an amplitude cell near 0.80 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_DV6_MATCHED_PSD.md) |
+| Tilted angular Schur rows exclude large common moments through 0.85 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMMON_MOMENT_ANGULAR_SCHUR.md) |
+| Adverse width deviations must reach both a central and an outer disk | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_SUPPORT_PRESSURE.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
