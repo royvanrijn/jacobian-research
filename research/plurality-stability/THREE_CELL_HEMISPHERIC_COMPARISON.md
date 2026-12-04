@@ -88,18 +88,20 @@ whose boundary angles have displacements in
 \([-\pi/6,\pi/6]\). The total spread is at most \(\pi/3\).
 No regularity of the initial cells was used.
 
-## A spread of \(\pi/3\) in the angular energy comparison
+## The angular comparison at the widened spread
 
 Use the exact balanced polar interpolation of (PH1) and the
 arbitrary central assignment of (WP2), with standardized radius
 \(q_0=3/250\). For any balanced three-arc partition off this disk
-with a common range of angle displacements of length
-\(W=\pi/3\), these identities apply after the common rotation
-gauge. Transferred angular intervals have disjoint interiors
-since \(2W=2\pi/3\). Angular differences in the same-ray term
-are at most \(W\tau\), and angles in the different-ray term
-are at least \(2\pi/3-W\tau\) in circular distance. Put
-\(a=.90,\ b=.91,\ k=axy\) in standardized radii. Use
+with a common range of angle displacements of length at most
+\(W=\pi/3+46/10^6\), these identities apply after the common rotation
+gauge. Transferred angular intervals have disjoint interiors.
+Indeed each shift has magnitude at most \(W<2\pi/3\), and two
+neighboring shifts pointing toward each other have total length
+at most \(W\) by the common spread bound. Angular differences in
+the same-ray term are at most \(W\tau\), and angles in the
+different-ray term are at least \(2\pi/3-W\tau\) in circular
+distance. Put \(a=.90,\ b=.91,\ k=axy\) in standardized radii. Use
 \[
  A(x,y)=\int_0^1(1-\tau)e^{k(1-W^2\tau^2/2)}\,d\tau .
 \]
@@ -109,18 +111,20 @@ negative, and \(bxy\cos(2\pi/3-W\tau)\) when it is positive.
 This applies both to two exterior radii and to the interactions
 with the central reference assignment, which has displacement
 zero during the interpolation.
-Weighted Jensen gives \(A\ge \tfrac12\exp(k(1-W^2/12))\).
-Also \(B\le\tfrac12\exp(kb/(2a))\), since the cosine is at most
-\(1/2\). Thus \(A-B\) is positive for positive radii.
+Weighted Jensen gives \(A\ge\tfrac12\exp(k(1-W^2/12))\).
+Also \(B\le\tfrac12\exp(k(b/a)\cos(2\pi/3-W))\).
+The checker verifies \(1-W^2/12>(b/a)\cos(2\pi/3-W)\),
+so \(A-B\) is positive for positive radii.
 
 On a product panel with endpoint products \(k_-=a x_-y_-\) and
 \(k_+=b x_+y_+\), use \(A(k_-)\) and the following upper bound
-for \(B\). Divide \([0,1]\) into four intervals of length
-\(1/4\). On each let \(u\) be the chord of the cosine function.
-On the first two intervals this is an upper bound by convexity.
-On the last two add \(W^2/(8\cdot 4^2)\), the interpolation error
-bound from the uniform second derivative. With \(u_1\) the
-upper endpoint of the resulting affine function,
+for \(B\). Divide each side of the inflection at
+\(\tau=\pi/(6W)\) into two equal parts. On each interval let \(u\)
+be the chord of the cosine function. On the first two intervals
+this is an upper bound by convexity. On each of the last two
+intervals of length \(\Delta\tau\), add \(W^2(\Delta\tau)^2/8\),
+the interpolation error bound from the uniform second derivative.
+With \(u_1\) the upper endpoint of the resulting affine function,
 \[
    \rho xy\cos(2\pi/3-W\tau)
        \le k_-u(\tau)+(k_+-k_-)(u_1)_+
@@ -145,7 +149,7 @@ guards. For \(x>70\), keep the continuous \(A,B\).
 On \(y\in[ax-1,ax+1]\), the bounds
 \[
  A\ge (3/8)e^{k(1-W^2/8)},\qquad
- B\le \tfrac12e^{kb/(2a)}
+ B\le \tfrac12e^{k(b/a)\cos(2\pi/3-W)}
 \]
 give \(B/A\le e^{-3k/10}\). This uses the checked
 scalar guard at \(k\ge a70(a70-1)\). Factoring out \(e^k\),
@@ -275,6 +279,176 @@ In particular \(A\) lies within \(3\cdot10^{-4}\) of the
 centered simplex orbit. The
 [directed maximizer basin](THREE_CELL_LARGER_WINNER_BASIN.md)
 on \([.90,.91]\) therefore identifies \(A\) with a simplex.
+
+## Widen the allowed label supports for actual maximizers
+
+On the same correlation band, an actual balanced maximizer
+is a simplex if each label stays within angle
+\(\pi/2+\varepsilon\) of its reference bisector, for
+\(0\le\varepsilon\le23/10^6\) in radians. This permits an
+ordinary assignment to depart from the reference hemispheres.
+The proof sorts only the short intervals containing inversions
+and uses the widened angular comparison to keep the sorting
+balanced without moving the new switches.
+
+Put \(w_0=\pi/6\) and \(w=w_0+\varepsilon\). In angular
+coordinates about a reference ray with label \(i\) clockwise
+and \(j\) counterclockwise, the allowed supports of \(i,j,k\)
+are
+\[
+ [-5\pi/6-\varepsilon,w],\quad
+ [-w,5\pi/6+\varepsilon],\quad
+ [\pi/2-\varepsilon,3\pi/2+\varepsilon],
+\]
+read modulo \(2\pi\). Thus the overlap for \(i,j\) is
+\([-w,w]\). Outside the three disjoint overlaps, the
+reference label is forced.
+
+Use reflections about angles \(|\theta|<w_0-\varepsilon\).
+For a reflected orbit write its angles as
+\(\theta+\psi,\theta-\psi\), \(0<\psi<\pi\). If its
+second point has label \(j\), then the unwrapped angle
+\(\theta-\psi\ge-w\), and \(\theta+\psi\le2\theta+w<
+\pi/2-\varepsilon\), so the first cannot be spectator.
+Likewise if the first point has label \(i\), then its angle
+is at most \(w\), and the second angle is greater than
+\(-\pi/2+\varepsilon\), so the second cannot be spectator.
+The chosen range of \(\theta\) also excludes the other
+periodic copy of the active label in each argument.
+Consequently every reversed reflected orbit for
+\(h=1_{A_j}-1_{A_i}\) is an exchange of \(i,j\) and both
+endpoints lie in \([-w,w]\). The simultaneous swap of all
+reversed orbits is allowed and preserves the masses.
+
+The strict positivity argument of HC1 applies. As an
+explicit retained witness, take \(70^\circ<\psi<75^\circ\).
+The positive endpoint excludes \(i\), the negative excludes
+\(j\), and at least one excludes \(k\) because
+\(\min(\theta+\psi,\psi-\theta)\le75^\circ<90^\circ-\varepsilon\).
+Their contrast difference is at least one. All other
+unswapped contrast differences are nonnegative, and the
+reflected Mehler kernel difference is strictly positive.
+Thus an actual maximizer has no reversed orbit for these
+mirror angles.
+
+After Fubini, on almost every radius any inverted pair
+\(-w<\alpha<\beta<w\) must have midpoint outside
+\((-w_0+\varepsilon,w_0-\varepsilon)\), apart from a null
+set of angular pairs. Its two angles are therefore in one
+common endpoint interval
+\[
+    J_-=[-w,-w_0+3\varepsilon],\qquad
+    J_+=[w_0-3\varepsilon,w]
+\]
+of width \(4\varepsilon\).
+
+## Control the sorting by the adjusted score
+
+For every overlap on each radius, replace the binary labels
+by their increasing single switch with the same angular masses.
+The mistakes on the two sides of the switch have equal angular
+measure, and their product consists of inverted pairs. Thus if
+there are any mistakes, both sets lie in the same one of the
+endpoint intervals of width \(4\varepsilon\).
+The sorted partition is exactly balanced. Its shifts lie in
+\([-w,w]\), so their spread is at most \(2w=\pi/3+2\varepsilon\).
+This is covered by the enlarged angular energy comparison.
+
+For almost every radius \(R\), if a binary angular fiber has a
+nontrivial mistake set relative to its own-mass sort, it contains
+a strict inversion inside its one endpoint interval \(J\) of width
+\(4\varepsilon\). The adjusted score difference of the two incident
+labels is continuous, and cannot vanish on an angular interval
+unless it vanishes on the whole circle. In the latter case its
+score gap is already zero. Otherwise the ordinary winner labels
+at positive-measure positions give strict opposite signs at
+some inverted pair. Beyond the upper endpoint of the overlap
+the counterclockwise label is forced in a pure angular interval,
+and before the lower endpoint the clockwise label is forced.
+Thus the actual adjusted score contrast has at least two zeros
+in the closure of \(J\). Rolle's theorem gives a zero of the
+angular derivative between them.
+
+The directional Hessian norm of the pair score in physical
+coordinates is at most \(4\phi(1)r^2/(1-r^2)<4.67\), by the
+one-dimensional second Gaussian derivative. Its gradient is
+bounded by \(1.76\). The angular Hessian on radius \(R\) is
+therefore at most \(M(R)=4.67R^2+1.76R\). With a zero of
+the score and its derivative both in \(J\), the absolute score
+gap throughout \(J\) is at most
+\[
+                            16\varepsilon^2 M(R).
+\]
+The three mass-preserving sort motions change at most
+\(12\varepsilon/(2\pi)\) label mass fraction on any radius,
+and preserve the exact ordinary balance. The energy-expansion
+and price cancellation give
+\[
+ S_r(A)-S_r(B_{\mathrm{sort}})
+ \le \frac{32\cdot12}{2\pi}(4.67\cdot 2+1.76\sqrt{\pi/2})
+             \varepsilon^3
+ <750\varepsilon^3 .
+\]
+## Sharpening the arc distance estimate without a new matrix replay
+
+The hemispheric arc comparison in its common rotation
+gauge supplies
+\[
+ S_r(T)-S_r(B)\ge .001192\,Q + m^2/100,\qquad
+ d(B,\operatorname{Orb}T)\le m+\sqrt3\|\mathfrak a\|_2\sqrt Q.
+\]
+Here \(Q\), \(m\), and the ordinary-mass probe
+\(\mathfrak a\) are the arc energy, central mismatch, and
+normalized probe in HC3. The same probe is controlled
+within its existing directed matrix replay.
+
+In the finite probe decomposition in
+\(\texttt{check_three_cell_high_polar_comparison.compare}\)
+used by the hemispheric checker, let \(A_0\) be the Euclidean
+norm of the centered finite mass-probe coefficients, let
+\(e_a\) be their interval radius, and let \(t_{\max}\) be the
+orthogonal within-panel residual. The replay has
+\(A_0<2\), \(t_{\max}<.08\). The common-mode matrix error
+contains \(e_2=38e_a^2\), from its literal
+\(\eta=1/20\). Its final diagonal is set to zero.
+Thus in its factorization check the scalar
+\(\texttt{level}+n\,\texttt{residual}+\texttt{rounding}\)
+is nonnegative: the last diagonal of the positive
+factorized matrix is nonnegative and this sum bounds it
+above by the checked residual allowance. In particular
+the verified upper level \(<.9988\) implies \(38e_a^2<1\).
+This gives, with the negligible existing tail probe
+enclosure,
+\[
+   \|\mathfrak a\|_2^2
+       \le (2+1/\sqrt{38})^2+.08^2+10^{-30}<5.
+\]
+The finite denominator and the mass probe here are precisely
+the step row denominator and projection in the original
+distance formula. Orthogonality gives the squared-norm
+addition of the panel complement. This check uses the
+proved numerical replay guard, not a numerically guessed
+distance constant.
+
+Cauchy–Schwarz now gives the sharper distance comparison
+\[
+ d(B,\operatorname{Orb}T)^2
+ \le (100+15/.001192)(S_r(T)-S_r(B))
+ <13000 (S_r(T)-S_r(B)).
+\]
+
+Applying the sharper distance to the sorted partition and adding
+the sorting mismatch gives
+\[
+ d(A,\operatorname{Orb}T)
+   \le \frac{12}{2\pi}\varepsilon+
+             \sqrt{13000\cdot750}\,\varepsilon^{3/2}
+   <\frac1{2500}
+       \qquad(0<\varepsilon\le23/10^6).
+\]
+The directed maximizer basin therefore proves the enlarged
+support assertion. For \(\varepsilon=0\) the original
+hemispheric comparison already applies.
 
 [Wide comparison and central remainder](THREE_CELL_WIDE_POLAR_COMPARISON.md)
 · [Directed checker](check_three_cell_hemispheric_comparison.py)

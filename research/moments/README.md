@@ -1447,6 +1447,9 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | The first signed angular gain absorbs the live modal excess on explicit amplitude branches | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_MODAL_TERMINAL.md) |
 | Directed live signed-sine comparison at 98/125 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_REFLECTED_JOIN_784.md) |
 | The corrected three-cell global interval reaches 98/125 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_REFLECTED_JOIN_784.md) |
+| An affine mass bisector with zero Gaussian pair trace forces separation | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MEDIAN_LINE_SORTING.md) |
+| The exact angular kernel controls the common polar mode at the noise scale | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_COMMON_POLAR_HARDY.md) |
+| Equal angular masses outside a central disk suffice for three-cell simplex optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_EQUAL_MASS_RADII.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 

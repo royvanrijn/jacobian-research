@@ -1,4 +1,4 @@
-'''Directed angular energy comparison for displacements of spread pi/3.'''
+"""Directed angular comparison for spread pi/3 plus 46 microradians."""
 
 from inspect import getsource
 from unittest.mock import patch
@@ -12,7 +12,8 @@ from check_three_cell_polar_interface_comparison import continuous_lower_factor
 ctx.prec = 128
 RATE_LO, RATE_HI = arb(9) / 10, arb(91) / 100
 TAIL = 70
-SPREAD = arb.pi() / 3
+REFERENCE_ANGLE = 2 * arb.pi() / 3
+SPREAD = arb.pi() / 3 + arb(46) / 10**6
 CHART = wide.Chart(12, SPREAD, arb(".9988"), arb(".0012"))
 
 
@@ -24,22 +25,23 @@ def edges(_):
         pts.append(hi)
     return [arb(edge)/1000 for edge in pts]
 
-NSLAB=4
-nodes=[arb(j)/NSLAB for j in range(NSLAB+1)]
-cosines=[(2*SPREAD-SPREAD*s).cos() for s in nodes]
-COSERR=SPREAD**2/(8*NSLAB**2)
-# cos(2*pi/3 - pi*t/3) is convex for t<=1/2.
-coeff=[]
-for j,(lo,hi) in enumerate(zip(nodes[:-1],nodes[1:])):
-    start,end=cosines[j:j+2]
-    error=arb(0) if j < NSLAB//2 else COSERR
-    coeff.append((lo,hi,start+error,end+error,(end-start)/(hi-lo)))
+INFLECTION = arb.pi() / (6 * SPREAD)
+NODES = [arb(0), INFLECTION / 2, INFLECTION,
+         (1 + INFLECTION) / 2, arb(1)]
+COSINES = [(REFERENCE_ANGLE - SPREAD * t).cos() for t in NODES]
+CHORDS = []
+for j, (lo, hi) in enumerate(zip(NODES[:-1], NODES[1:])):
+    start, end = COSINES[j:j + 2]
+    # The cosine is convex up to the inflection. On the concave
+    # part use the uniform second derivative interpolation error.
+    error = arb(0) if j < 2 else SPREAD**2 * (hi - lo)**2 / 8
+    CHORDS.append((lo, hi, start + error, end + error, (end - start) / (hi - lo)))
 
 def bounds(chart, x, X, y, Y):
     k, K=RATE_LO*x*y, RATE_HI*X*Y
     lower=continuous_lower_factor(k*chart.spread**2/2)
     upper=arb(0)
-    for left,right,c0,c1,slope in coeff:
+    for left,right,c0,c1,slope in CHORDS:
         length=right-left
         v=k*slope
         z=v*length
@@ -55,8 +57,11 @@ def check_tail_bounds():
     assert a*x+1<=x
     u=arb(71)/100
     assert (SPREAD**2*a/2).sqrt()<u
-    # A >= (3/8) exp(k (1-W^2/8)); B <= (1/2) exp(k b/(2a)).
-    gap=1-SPREAD**2/8-b/(2*a)-arb(3)/10
+    # A >= (3/8) exp(k (1-W^2/8)); B <= (1/2) exp(k * cross_max).
+    cross_max = (b / a) * (REFERENCE_ANGLE - SPREAD).cos()
+    assert INFLECTION > 0 and INFLECTION < 1 and SPREAD < REFERENCE_ANGLE
+    assert cross_max < 1 - SPREAD**2 / 12
+    gap = 1 - SPREAD**2 / 8 - cross_max - arb(3) / 10
     k=a*x*(a*x-1)
     assert gap>0 and (arb(4)/3)*(-gap*k).exp()<1
     assert (-arb(3)/10*k).exp()<arb(1)/100
