@@ -1580,6 +1580,10 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Integrated coherence gives exact stationary collars and a common macroscopic gauge | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_COLLAR_PROPAGATION.md) |
 | Homogeneous dilation fails across the wide balanced polar comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HOMOGENEOUS_DILATION.md) |
 | An explicit weighted local basin holds across 0.788–0.80 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WEIGHTED_DV6_LOCAL_BASIN.md) |
+| Adaptive polar support contracts every moment of norm at most 0.006 across 0.788–0.80 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADAPTIVE_DV6_MOMENT_BALL.md) |
+| A label-common angular axis has positive slice cost through 0.85 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMMON_MOMENT_SLICES.md) |
+| A priced perpendicular cone is excluded on common-moment slices from 0.39 to 0.41 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMMON_MOMENT_SLICES.md) |
+| An exact three-dimensional adverse-moment projection contracts on a box around 0.80 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_DV6_PROJECTED_NET.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
