@@ -345,6 +345,13 @@ positive length: the cell indicators have zero distributional
 derivative there. The three distinct interface pairs then
 identify the three different labels.
 
+The same comparison holds if some tags repeat, provided
+the three arcs are pairwise disjoint up to sets of zero
+length and each lies in one fixed tag. Treat them as
+distinct in the lower bound. If a tag repeats, the
+true cross coefficient for that pair of arcs is larger,
+and the excess is strict by positivity of the kernel.
+
 This comparison covers centered polar graphs with arbitrary
 slopes and angles and allows the arms themselves to backtrack.
 An origin away from the three arms, or the absence of one
@@ -402,76 +409,150 @@ the two squared radii in the exponent. This gives
 exclusions with a finite apex tolerance when the centered
 test has a strict positive margin.
 
-## Three long arms with a nearby common apex
+## Effective proximity from three long arms
 
-Fix a compact correlation band \(J\subset(0,1)\). There
-are \(R_J<\infty\) and \(a_J>0\) such that no nonsimplex
-right contact at a correlation in \(J\) can have three
-injective arcs of length at least \(R_J\), one of each
-interface pair, issuing from a common apex in \(B_{a_J}\).
-Other interfaces are allowed. We call this the finite-arm exclusion (LO10).
+Let \(J=[l,u]\subset(0,1)\), \(D=1-u^2\), and \(R\ge2\).
+Suppose \(A\) is balanced with \(\mathcal L_\rho(A)\le
+\mathcal L_\rho(T)\) for \(\rho\in J\). It contains three injective fixed-tag arcs of length
+at least \(L\) from a common apex \(a\), with \(p=|a|\le1\).
+The arcs are pairwise disjoint up to sets of zero length.
+Set
+\[
+ \Delta=\frac{D}{R+1},\qquad c=\frac{\Delta e^{-(R+p+\Delta)^2/(2D)}}{(2\pi)^2},\qquad
+ c_*=\frac{e^{-(R+1)^2/(1+l)-u/(2D)}}{(2\pi)^2},\qquad
+ B=\frac{18}{2\pi\sqrt D}\big(p+1-\Phi(L)\big).
+\]
+Choose \(Q\ge3\) such that
+\((2\pi)^{-2}D^{-1}e^{-(Q-1)^2/(1+u)}\le c_*/2\)
+and assume \(L\ge Q+1\). Put
+\[
+ \begin{split}
+ b_0&=(2\pi)^{-2}e^{-2Q-3-1/(2D)-(Q+1)^2/(1+l)},\\
+ b_1&=(2\pi)^{-2}e^{-6-8/D},\\
+ v&=2\sqrt{B/b_0},\qquad
+ \xi=3\left(v+2\sqrt{B/(9lb_1)}\right),\\
+ w&=p+v+8Q\xi,\qquad
+ E=4Rw+\frac{8RB}{\min(c,c_*)}.
+ \end{split}
+\]
+If \(\xi\le1/100\) and \(E<(1-e^{-R^2/2})/3-1/6\),
+then the label distance to some rotated and relabeled
+simplex satisfies
+\[
+                     d_3(A)\le E+e^{-R^2/2}.                 \tag{LO11}
+\]
 
-Suppose otherwise. Take contacts \(A_n\) at rates
-\(\rho_n\in J\), with three such arcs of lengths at least
-\(n\), whose common apex tends to zero. Pass to a
-subsequence with \(\rho_n\to\rho\). The length
-parameterizations converge locally uniformly, along a
-further subsequence, to three \(1\)-Lipschitz curves on
-\([0,\infty)\) from zero. Restrict the \(\mathcal L_{\rho_n}\)
-integrals to these three arms, first truncating their
-parameter lengths and then increasing the truncation.
-The kernels are positive and converge on every bounded
-parameter square. The total interaction of the limit
-curves in parameter measure is therefore at most
-\(\mathcal L_\rho(T)\), by (LO5), the right-contact slope
-inequality, and continuity of \(S'_\rho(T)\).
-The proof of (LO6) applies to these limit curves with this
-measure because it uses only their \(1\)-Lipschitz bound.
-Equality forces the three curves to be the regular
-tripod rays. For the individual equality step a
-\(1\)-Lipschitz path with \(|X(t)|=t\) is straight by
-equality in the triangle inequality between times \(0,t,s\).
+Write \(X_i(t)=a+V_i(t)\) for the chosen length
+parameterizations up to time \(L\). The planar Gaussian
+surface kernel \(K(x,y)\) satisfies
+\[
+ K(X_i(t),X_j(s))\ge
+             e^{-p(p+t+s)/(1+\rho)}K(V_i(t),V_j(s)).
+\]
+The distance term in the exponent is unchanged, and the
+radial bound follows from \(|V_i(t)|\le t\).
+Apply (LO6) and (LO7) to the \(V_i\), using the
+coefficient for distinct tags between arcs. Use as reference the
+centered tripod on \([0,L]^2\) with the exponential factor
+on the right. Every self comparison and every summed
+cross comparison has nonnegative excess over that
+reference. All other interactions have positive
+coefficients. The part of the unweighted reference
+discarded beyond \([0,L]^2\) contributes at most
+\(18(2\pi\sqrt D)^{-1}[1-\Phi(L)]\).
+On the retained reference, the loss from the exponential
+factor is at most \(18(2\pi\sqrt D)^{-1}p\). Indeed
+\(1-e^{-p(p+t+s)/(1+\rho)}\le p(1+t+s)\), and the
+bivariate Gaussian integral of \(1+t+s\) in the positive
+quadrant is less than two, for either reference kernel
+after removing its common factor. Thus the sum of all
+the excesses and extra interactions is at most \(B\).
 
-We next control additional walls and returns to a compact
-physical ball \(B_M\) by the chosen arms at long parameter
-times. For each fixed truncation \(K\ge1\), the retained
-interactions of the three arcs on the square \([0,K]^2\)
-converge to the corresponding truncated regular tripod
-interaction. Every extra wall in \(B_M\), and every part
-of a chosen arm inside \(B_M\) at time greater than \(K\),
-interacts with the first unit-length segment of its own
-tag. These interactions were omitted from the square.
-The Gaussian surface kernel has a positive minimum on
-these bounded physical pairs uniformly in \(J\), because the
-first segments stay within distance two of the origin.
-Thus the limsup of the length of the extra and
-returning pieces in \(B_M\) is bounded by the missing
-tripod interaction beyond \([0,K]^2\) divided by a fixed
-positive constant depending only on \(M,J\). This tends
-to zero as \(K\to\infty\).
+On \([Q,Q+1]^2\) the exponent cost of the aligned
+reference, before translation, is
+\((t-s)^2/(2(1-\rho^2))+ts/(1+\rho)\). The weighted
+density is therefore at least \(b_0\). Retain the term
+\(t^2-|V_i(t)|^2\) in the exponent, with coefficient
+\(1/(2(1+\rho))\), and use the self-kernel weight two.
+The excess is at least
+\(\frac{b_0}{2}\int_Q^{Q+1}[t^2-|V_i(t)|^2]\,dt\).
+The function \(t-|V_i(t)|\) is nonnegative and
+nondecreasing by the Lipschitz bound. Hence
+\(\delta_i=Q-|V_i(Q)|\le2B/(b_0Q)\).
+For \(\tau_i=V_i(Q)/|V_i(Q)|\),
+projection onto \(\tau_i\) gives
+\[
+         |V_i(t)-t\tau_i|^2\le2t\delta_i\le v^2
+                      \qquad(0\le t\le Q).
+\]
+Here the smallness hypothesis on \(\xi\) ensures
+\(\delta_i<Q\). The weighted reference cross density on
+\([1,3/2]\times[2,3]\) is at least \(b_1\) by its
+explicit exponent. The cross excess there bounds
+\((9lb_1/2)\int_1^{3/2}|\bar V(t)|^2dt\) as in
+(LO9). There is a time \(t_0\) in that interval with
+\(|\bar V(t_0)|\le2\sqrt{B/(9lb_1)}\). Thus
+\(|\sum_i\tau_i|\le\xi\).
+The three directions are within distance \(8\xi\)
+of a regular triple in a common rotation: the pair dot
+products differ from \(-1/2\) by at most
+\(\xi+\xi^2/2\). The inverse cosine has derivative
+bounded by two on these intervals, and the second and
+third directions must occupy opposite choices of side
+from the first. The portions of the actual arcs with
+\(t\le Q\) lie within distance \(w\) of the three
+reference rays.
 
-The partitions have uniformly bounded perimeter in each
-\(B_M\): the terms for equal tags in the stress control
-the sum of squares of the three interface lengths there,
-since the Gaussian surface kernel has a positive
-minimum on \(B_M\times B_M\) uniformly in \(J\).
-Take an \(L^1_{\rm loc}\) limit by compactness of
-bounded-variation indicators. Gaussian tails imply
-convergence in Gaussian label distance and preserve
-balance. On any compact subset disjoint from the three
-limit rays, all early arc pieces are absent for large
-\(n\), for each fixed \(K\), by their uniform
-convergence on \([0,K]\). The bound on extra walls and
-late returns then makes the limiting perimeter zero
-there. The limit has constant label in each of the
-three sectors, and balance makes the three labels
-distinct. Thus \(A_n\) approaches the simplex orbit,
-contradicting the
-[uniform local growth (DL1)](GAUSSIAN_SIMPLEX_DIMENSION_FREE_LOCAL_GROWTH.md)
-on \(J\).
+For a return \(X_i(t)\in B_R\) at \(Q\le t\le L\), pair
+it with \(s\in[t-1,t]\) on its own arc. The actual
+density is at least \(c_*\), since both radii are at
+most \(R+1\) and the points are within distance one.
+The weighted reference density is at most \(c_*/2\)
+by the choice of \(Q\), using the term \(ts/(1+\rho)\)
+in its exponent. The total returning length costs
+at least \(c_*\) times its length using the self
+coefficient two. Unselected length in \(B_R\) costs
+at least \(c\) times its length in interactions with the
+first length-\(\Delta\) segment of any chosen arc, using both orders of the pair. The factor
+\(\Delta\) is the segment length, and its points lie in
+\(B_{p+\Delta}\). Their sum is bounded by
+\(2B/\min(c,c_*)\).
 
-The thresholds \(a_J\) and \(R_J\) in this compact-band
-comparison are existential.
+Intersect each regular reference sector with \(B_R\) and
+the two halfplanes obtained by shifting its supporting
+lines inward by \(2w\). The omitted Gaussian mass is
+at most \(4Rw\) in total. The three resulting convex
+sets avoid the early arcs. The two bounding rays are
+at least \(2w\) away, and the distance from the third
+ray to a point in the sector is its radius. Only the
+return and unselected interfaces can contribute perimeter
+in these subsets. On each convex subset \(\Omega\),
+\(\int_\Omega |g-g_\Omega|\le4\operatorname{diam}(\Omega)
+|Dg|(\Omega)\) for a bounded-variation function \(g\).
+For smooth functions integrate along segments between
+two independently uniform points of \(\Omega\). On the
+first half use the first endpoint for change of variables
+and on the second half use the second. Both Jacobians
+are at least \(1/4\). Approximation proves the inequality
+for indicators. Sum over labels, use
+\(\sum_i m_i^2\le(\max_i m_i)|\Omega|\) for the Lebesgue
+label masses \(m_i\), and bound the Gaussian density
+by \((2\pi)^{-1}\). The Gaussian mass not assigned
+to the Lebesgue majority in its subset is at most
+\(8RB/\min(c,c_*)\) in total. Every majority label therefore
+occupies Gaussian mass at least
+\((1-e^{-R^2/2})/3-E>1/6\).
+Balance forces the majorities to be distinct.
+Add the Gaussian mass outside \(B_R\) to prove (LO11).
+
+For a right contact (LO5) yields the stress hypothesis.
+Given the
+[local label-distance radius (DL1)](GAUSSIAN_SIMPLEX_DIMENSION_FREE_LOCAL_GROWTH.md), take
+\(R\) so the exterior Gaussian mass is smaller than
+half that radius, then enforce the explicit tests above
+by taking \(p\) small and \(L\) large. This supplies
+finite-arm and apex bounds for any band with a supplied
+local radius (LO10).
 
 ## Common-endpoint restriction for the surface interaction
 

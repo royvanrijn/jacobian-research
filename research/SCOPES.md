@@ -21086,7 +21086,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 [Three centered interface arms exclude a nonsimplex right contact](plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md)
 
-**Exact scope:** At an actual balanced three-cell maximizer the label-plane surface interaction lies below the correlation derivative, with equality at the simplex. Three locally rectifiable unbounded arms of distinct interface pairs issuing from the origin force the surface interaction to be strictly larger than the simplex unless the partition is the simplex. This excludes every nonsimplex right contact with those three arms, including partitions with additional components. Finite arms give an explicit deficit estimate. Together with uniform local rigidity, compactness excludes sufficiently long tagged arcs from a sufficiently near apex on every compact correlation band. Pointwise minimization at fixed posterior masses fails because translated tripods have unequal effective tensions.
+**Exact scope:** At an actual balanced three-cell maximizer the label-plane surface interaction lies below the correlation derivative, with equality at the simplex. Three disjoint locally rectifiable unbounded fixed-tag arms issuing from the origin force the surface interaction to be strictly larger than the simplex unless the partition is the simplex. This excludes every nonsimplex right contact with those three arms, including partitions with additional components. Finite arms give an explicit deficit estimate. The effective label-distance bound uses only apex displacement, arm length, and the compact correlation band. Together with uniform local rigidity it excludes sufficiently long tagged arcs from a sufficiently near apex. Pointwise minimization at fixed posterior masses fails because translated tripods have unequal effective tensions.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -21094,7 +21094,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Arc length bounds self-pair distances. A common-origin three-path distance inequality and Jensen bound cross pairs jointly. Gaussian tails and retained radial and mean defects give the finite-length version. A compactness argument controls possible backtracks and extra walls and passes to uniform measurable local growth. The common-window weighted first variation shows failure of independent posterior minimization.
+**Verification limits:** Arc length bounds self-pair distances. A common-origin three-path distance inequality and Jensen bound cross pairs jointly. Gaussian tails and retained radial and mean defects give the finite-length version. A translated-reference stress budget explicitly controls backtracks, extra walls and the Gaussian label distance, which can be compared with the uniform local radius. The common-window weighted first variation shows failure of independent posterior minimization.
 
 ### PIS-THREE-CELL-OPTIMIZED-NORMAL-STRESS-GEOMETRIC-OBSTRUCTION
 
