@@ -21810,6 +21810,20 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Fixed-fixture replay checks all sixteen raw bins with weakest margin above 0.0003779793028. The earlier stage-74 proof supplies the live-state reconstruction.
 
+### PIS-THREE-CELL-STAGE74-JOINT-RAW-CAP-AND-CENTERED-REMAINDER
+
+[Joint raw feasibility and centered remainder tighten the Stage-74 endpoint comparison](plurality-stability/THREE_CELL_STAGE74_FRONTIER_SWEEP.md)
+
+**Exact scope:** At rho=197/250 on the pinned stage-74 state, the actual mean-zero width defects and a common live norm give theta upper bounds 1.752, 1.680, 1.628, and 1.591 for A74 at least .17, .20, .225, and .245 respectively. The signed first-tilt remainder is at most 16R^2 using the centered label projection, replacing 24R^2. The old carried angular correction closes the single rectangle [.087,.090] x [1,1.03] with margin greater than .00352186. The full endpoint and every further global correlation extension remain open.
+
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** PIS-ALL-CELL-SHARP-SUMMED-SINE-LOSS (unmapped).
+
+**Verification limits:** Pinned-state Arb replay. The 246-row floating-point sweep, reweighted diagnostic, and finite three-ring tests have experimental scope. No cold stage reconstruction.
+
 ### PIS-THREE-CELL-FINITE-SAMPLE-SHARED-ANGULAR-BOUNDS
 
 [Shared finite-circle bounds converge at a uniform rate for measurable profiles](plurality-stability/THREE_CELL_EMPIRICAL_ANGULAR_BOUNDS.md)

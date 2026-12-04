@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 17197 claim/source nodes, 13902 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 764; proved: 16259; stale: 98; unmapped: 2.
+The graph contains 17198 claim/source nodes, 13903 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 765; proved: 16259; stale: 98; unmapped: 2.
 
 The complete endpoint inventory contains 752 records. Curated topic obligation lists omit 103 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -1932,6 +1932,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | [PIS-THREE-CELL-STAGE74-WIDE-ANGULAR-197-250](plurality-stability/THREE_CELL_STAGE74_WIDE_ANGULAR_TERMINAL.md) | open | partial | PIS-ALL-CELL-SHARP-SUMMED-SINE-LOSS (unmapped) |
 | [PIS-THREE-CELL-STAGE74-JOINED-LOW-197-250](plurality-stability/THREE_CELL_STAGE74_MODAL_TRANSFER.md) | open | partial | PIS-ALL-CELL-SHARP-SUMMED-SINE-LOSS (unmapped) |
 | [PIS-THREE-CELL-STAGE74-WIDE-ANGULAR-EXTENSION-197-250](plurality-stability/THREE_CELL_STAGE74_WIDE_ANGULAR_EXTENSION.md) | open | partial | PIS-ALL-CELL-SHARP-SUMMED-SINE-LOSS (unmapped) |
+| [PIS-THREE-CELL-STAGE74-JOINT-RAW-CAP-AND-CENTERED-REMAINDER](plurality-stability/THREE_CELL_STAGE74_FRONTIER_SWEEP.md) | open | partial | PIS-ALL-CELL-SHARP-SUMMED-SINE-LOSS (unmapped) |
 | [PIS-THREE-CELL-FINITE-SAMPLE-SHARED-ANGULAR-BOUNDS](plurality-stability/THREE_CELL_EMPIRICAL_ANGULAR_BOUNDS.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-EMPIRICAL-TRANSFER-RELATIVE-REGRET](plurality-stability/THREE_CELL_RELATIVE_EMPIRICAL_TRANSFER.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-WIDE-CUBE-EXACT-FIRST-MODE-PAIRING](plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) | proved | partial | none in declared routes |
@@ -2476,7 +2477,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 83 routes (4734 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 83 routes (4735 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

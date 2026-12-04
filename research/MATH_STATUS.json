@@ -32987,6 +32987,29 @@
           ]
         },
         {
+          "id": "PIS-THREE-CELL-STAGE74-JOINT-RAW-CAP-AND-CENTERED-REMAINDER",
+          "title": "Joint raw feasibility and centered remainder tighten the Stage-74 endpoint comparison",
+          "scope": "At rho=197/250 on the pinned stage-74 state, the actual mean-zero width defects and a common live norm give theta upper bounds 1.752, 1.680, 1.628, and 1.591 for A74 at least .17, .20, .225, and .245 respectively. The signed first-tilt remainder is at most 16R^2 using the centered label projection, replacing 24R^2. The old carried angular correction closes the single rectangle [.087,.090] x [1,1.03] with margin greater than .00352186. The full endpoint and every further global correlation extension remain open.",
+          "state": "proved",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "canonical_source": "plurality-stability/THREE_CELL_STAGE74_FRONTIER_SWEEP.md",
+          "checker": "plurality-stability/check_three_cell_stage74_joint_raw.py",
+          "artifact_hash": "sha256:3a44ccb6efbbd40f010479294df4ce4ec02c85db5fbbef92e1b259a7aad36eef",
+          "evidence": [
+            "plurality-stability/three_cell_stage74_wide_angular_verification.json.xz",
+            "plurality-stability/three_cell_stage74_frontier_sweep.json.xz"
+          ],
+          "proof_type": "capped modal support, centered signed feature completion, directed Arb quadrature",
+          "verification_note": "Pinned-state Arb replay. The 246-row floating-point sweep, reweighted diagnostic, and finite three-ring tests have experimental scope. No cold stage reconstruction.",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_stage74_joint_raw.py"
+          ]
+        },
+        {
           "id": "PIS-THREE-CELL-FINITE-SAMPLE-SHARED-ANGULAR-BOUNDS",
           "state": "proved",
           "dependency_coverage": "partial",
@@ -351250,11 +351273,16 @@
             "path": "plurality-stability/THREE_CELL_RELATIVE_EMPIRICAL_TRANSFER.md",
             "sha256": "404b8644050e2e9cc8f5b198dd1023f8b26752a2f5ae61bead3ef544be3b1ab3",
             "locator": "Angular score regret controls squared mismatch; A relative error for transfer optimization, ER1–ER3"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_STAGE74_FRONTIER_SWEEP.md",
+            "sha256": "a7c1ba6c1008e5f41e7a8fcf7169af397fb03656c67e6965ad1d25e3e75e877d",
+            "locator": "A directed joint cap on the raw ratio, JRT1; Centering the signed remainder square, JRT2"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Certify the remaining A74>21/250 endpoint branch at 197/250 with a band-wide angular charge to use the reflected chord from 393/500. EA1–EA3 also give a uniform finite shared-circle route to the complete angular optimum."
+        "next_action": "Use JRT1 and JRT2 on the remaining Stage-74 raw and modal boxes. The former worst box is empty, the first old stalled raw bin is excluded, and the full high branch remains open. Retain the tilted mean and exact signed remainders with the same live norm before stronger angular optimization. Certify the remaining A74>21/250 endpoint branch at 197/250 with a band-wide angular charge to use the reflected chord from 393/500. EA1–EA3 also give a uniform finite shared-circle route to the complete angular optimum."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -355390,9 +355418,14 @@
             "path": "plurality-stability/THREE_CELL_DISCRETE_EXTERIOR_DILATION.md",
             "sha256": "8f6927f92882b4361aa5949865265581fbbad0181ee765846d7ecc5b21c57468",
             "locator": "Stationarity of the fixed model, DC1–DC4; Dilation rigidity; Exact tails and the angular word"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_STAGE74_FRONTIER_SWEEP.md",
+            "sha256": "a7c1ba6c1008e5f41e7a8fcf7169af397fb03656c67e6965ad1d25e3e75e877d",
+            "locator": "A directed joint cap on the raw ratio, JRT1; Centering the signed remainder square, JRT2"
           }
         ],
-        "next_action": "Close the remaining A74>21/250 endpoint branch at 197/250 after modal transfer MT1 and apply SX1 to complete endpoint reserves. For the middle band, use the affine trace sorting cut and cubic score-controlled support comparison on the same assignment as the signed ray energy, including nonhemispheric candidates. For the high-rate comparison, use the common angular transfer bound and the exact-kernel three-radius correction SA1–SA5, or a geometric comparison on actual maximizers. AK1–AK3 require joint radii and PF1–PF4 supply a sharp constrained perimeter benchmark. EA1–EA3 and ER1–ER3 give quantitative finite shared-circle comparisons, including error relative to score regret. The directed 0.9613 width witness requires angular compatibility before the upper interval. Finite exchanges gain for opposite turns and for paired alternating-width annuli. A gain on the adverse untwisted profile or on general actual contacts remains open. The discrete exterior theorem identifies exact repeating tails. For general maximizers, the missing exterior input is quantitative control of the rescaled interface and its score traces."
+        "next_action": "Use JRT1 and JRT2 on the remaining Stage-74 raw and modal boxes. The former worst box is empty, the first old stalled raw bin is excluded, and the full high branch remains open. Retain the tilted mean and exact signed remainders with the same live norm before stronger angular optimization. Close the remaining A74>21/250 endpoint branch at 197/250 after modal transfer MT1 and apply SX1 to complete endpoint reserves. For the middle band, use the affine trace sorting cut and cubic score-controlled support comparison on the same assignment as the signed ray energy, including nonhemispheric candidates. For the high-rate comparison, use the common angular transfer bound and the exact-kernel three-radius correction SA1–SA5, or a geometric comparison on actual maximizers. AK1–AK3 require joint radii and PF1–PF4 supply a sharp constrained perimeter benchmark. EA1–EA3 and ER1–ER3 give quantitative finite shared-circle comparisons, including error relative to score regret. The directed 0.9613 width witness requires angular compatibility before the upper interval. Finite exchanges gain for opposite turns and for paired alternating-width annuli. A gain on the adverse untwisted profile or on general actual contacts remains open. The discrete exterior theorem identifies exact repeating tails. For general maximizers, the missing exterior input is quantitative control of the rescaled interface and its score traces."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -588290,6 +588323,21 @@
           "path": "plurality-stability/THREE_CELL_DISCRETE_EXTERIOR_DILATION.md",
           "sha256": "8f6927f92882b4361aa5949865265581fbbad0181ee765846d7ecc5b21c57468",
           "locator": "Stationarity of the fixed model, DC1–DC4; Dilation rigidity; Exact tails and the angular word"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-STAGE74-JOINT-RAW-CAP-AND-CENTERED-REMAINDER",
+        "premises": [
+          "PIS-THREE-CELL-STAGE74-WIDE-ANGULAR-197-250",
+          "PIS-THREE-CELL-STAGE112-SHAPED-TERMINAL-SMALL-AMPLITUDE"
+        ],
+        "conclusion": "PIS-THREE-CELL-STAGE74-JOINT-RAW-CAP-AND-CENTERED-REMAINDER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_STAGE74_FRONTIER_SWEEP.md",
+          "sha256": "a7c1ba6c1008e5f41e7a8fcf7169af397fb03656c67e6965ad1d25e3e75e877d",
+          "locator": "A directed joint cap on the raw ratio, JRT1; Centering the signed remainder square, JRT2"
         }
       }
     ],
@@ -947504,6 +947552,85 @@
           ],
           "statements": [],
           "explanation": "Exact input and directed verification of the refined 0.9613 profile."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_STAGE74_FRONTIER_SWEEP.md",
+          "sha256": "a7c1ba6c1008e5f41e7a8fcf7169af397fb03656c67e6965ad1d25e3e75e877d",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-STAGE74-JOINT-RAW-CAP-AND-CENTERED-REMAINDER"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-STAGE74-WIDE-ANGULAR-197-250",
+            "PIS-THREE-CELL-STAGE112-SHAPED-TERMINAL-SMALL-AMPLITUDE"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [
+            {
+              "locator": "A directed joint cap on the raw ratio, JRT1; Centering the signed remainder square, JRT2",
+              "nodes": [
+                "PIS-THREE-CELL-STAGE74-JOINT-RAW-CAP-AND-CENTERED-REMAINDER"
+              ]
+            }
+          ],
+          "explanation": "Directed joint raw feasibility and centered completion plus fixed-state diagnostic."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_stage74_joint_raw.py",
+          "sha256": "3a44ccb6efbbd40f010479294df4ce4ec02c85db5fbbef92e1b259a7aad36eef",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-STAGE74-JOINT-RAW-CAP-AND-CENTERED-REMAINDER"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-STAGE74-WIDE-ANGULAR-197-250",
+            "PIS-THREE-CELL-STAGE112-SHAPED-TERMINAL-SMALL-AMPLITUDE"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Replays four raw ratio caps, the centered remainder bound, and the first stalled box."
+        },
+        {
+          "path": "plurality-stability/scan_three_cell_stage74_frontier.py",
+          "sha256": "49df0d320fd09f8684d557dda87374df22fdc4ed95c94b2828ef25ae0de0b917",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-STAGE74-JOINT-RAW-CAP-AND-CENTERED-REMAINDER"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-STAGE74-WIDE-ANGULAR-197-250",
+            "PIS-THREE-CELL-STAGE112-SHAPED-TERMINAL-SMALL-AMPLITUDE"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Single floating-point pass over the 246 amplitude and raw rectangles."
+        },
+        {
+          "path": "plurality-stability/three_cell_stage74_frontier_sweep.json.xz",
+          "sha256": "0e4b02224be493ff60ad9d21e6b24a95afa5f09ace164a880ce0d87bfa605e19",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-STAGE74-JOINT-RAW-CAP-AND-CENTERED-REMAINDER"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-STAGE74-WIDE-ANGULAR-197-250",
+            "PIS-THREE-CELL-STAGE112-SHAPED-TERMINAL-SMALL-AMPLITUDE"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Numerical sweep, fixed profile controls, and three-ring comparisons."
         }
       ]
     },

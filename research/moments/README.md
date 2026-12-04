@@ -1558,6 +1558,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | A wide-cube certificate excludes stage-74 amplitudes from 3/40 through 2/25 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE74_WIDE_ANGULAR_TERMINAL.md) |
 | Directed modal transport joins the low endpoint branch through 2/25 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE74_MODAL_TRANSFER.md) |
 | The stage-74 endpoint comparison extends through amplitude 21/250 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE74_WIDE_ANGULAR_EXTENSION.md) |
+| Joint raw feasibility and centered remainder tighten the Stage-74 endpoint comparison | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE74_FRONTIER_SWEEP.md) |
 | Shared finite-circle bounds converge at a uniform rate for measurable profiles | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EMPIRICAL_ANGULAR_BOUNDS.md) |
 | Shared finite-circle transfer bounds have relative error in simplex score regret | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RELATIVE_EMPIRICAL_TRANSFER.md) |
 | The first-mode cap-Gram fidelity is exact on a wider circular width cube | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) |
