@@ -1495,8 +1495,12 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | A shared signed support cut isolates the three-level radial and angular comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_THREE_LEVEL_PALETTE.md) |
 | A signed support comparison excludes the quarter-width ternary palette around .90 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_025_PALETTE_CERTIFICATE.md) |
 | Joint ellipse prices activate the full stage-112 gain at 393/500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_786_STAGE112.md) |
+| Conditional and compact auxiliary rotations give strict resampling tests | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONDITIONAL_FIBER_ROTATIONS.md) |
+| Ordinary twists reverse the late-time joint Borell comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_BORELL_STACKING.md) |
+| Ordinary quantile stacks give exact joint dissipation and improve one-dimensional partitions | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_BORELL_STACKING.md) |
+| Two-correlation Borell paths isolate a weighted posterior obstruction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BORELL_REVEAL_INTERPOLATION.md) |
 
-**Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
+**Computed obligations:** 50 unresolved; 32 resolved within their exact scope.
 
 **Assessment update needed:** GAP-PIS-FULL-RANK-STATIONARY-STABILITY now has a resolved graph state. Read the computed states below when the authored assessment still uses open-problem wording.
 
@@ -1624,5 +1628,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [For every fixed k>=2 and every 0<rho<1, establish or refute nonnegativity of the full Gaussian simplex interface form on balanced L2 facet speeds with exactly the geometric rotational kernel. The assertion is proved with dimension-independent gaps for k=3,4,5 at every positive correlation, and is vacuous in the active k=2 space. The four- and five-cell proofs use reflection-chamber comparisons and initial spectral certificates. For k>=6 S83 proves the full form on the explicit initial interval rho<=1/(6*sqrt(3)*k*(k-1)); the standard sector is also proved near one at every fixed k, with the remaining higher-cell blocks still to be controlled. A positive spectral answer still does not rule out a nonsimplex tied global maximizer.](../plurality-stability/POSITIVE_CORRELATION_CONTINUATION.md) — GAP-PIS-ALL-CELL-POSITIVE-CORRELATION-INTERFACE-KERNEL
 - **mathematical / open:** [Can the finite reflection certificate FR4 or a direct global inequality force small spanning-tree defects for four- and five-cell maximizers in the unresolved positive range?](../plurality-stability/FINITE_REFLECTION_TEST_FOR_MAXIMIZERS.md) — GAP-PIS-FOUR-FIVE-CELL-FINITE-REFLECTION-COMPARISON
 - **mathematical / open:** [Can the exact aligned radial objective be certified on every remaining balanced profile through 3/4 and then 17/20?](../plurality-stability/THREE_CELL_EXACT_ALIGNED_HESSIAN.md) — GAP-PIS-THREE-CELL-EXACT-ALIGNED-COVER-THROUGH-17-20
+- **mathematical / open:** [Selective Gaussian lifts at nonsimplex maximizers](../plurality-stability/THREE_CELL_CONDITIONAL_FIBER_ROTATIONS.md) — GAP-PIS-THREE-CELL-COMPACT-SELECTIVE-RESAMPLING-RIGIDITY
+- **mathematical / open:** [Sharp integrated three-cell Borell comparison on a common history](../plurality-stability/THREE_CELL_JOINT_BORELL_STACKING.md) — GAP-PIS-THREE-CELL-JOINT-BORELL-INTEGRATED-COMPARISON
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
