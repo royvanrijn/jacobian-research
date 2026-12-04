@@ -4552,7 +4552,10 @@ fine difference qualifies. At the staircase cutoff
 \(r-1\) the required residual count is \(p-1=256\).
 Those residuals must come from matching the actual
 carries, or from extra available lifts of the earlier
-cover in their matched labels.
+cover in their matched labels. The
+[matched-residual collision replays](ERDOS_404_MATCHED_RESIDUALS.md)
+test these distributions directly with one or several
+compatible witness banks.
 
 More generally suppose \(D\) covers through the next
 \(j\) digits above the coarse cutoff, so
