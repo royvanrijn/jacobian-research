@@ -1473,6 +1473,14 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Directional residual prices certify the complete stage-64 sine gain | Internal result | proved | [Source](../plurality-stability/THREE_CELL_DIRECTIONAL_RESIDUAL_SINE.md) |
 | Balanced radial partitions and parallel slabs can obey the full priced score-winner equation | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_RADIAL_HEAD_COMPARISON.md) |
 | Pointwise negative-sine curvature closes the full stage-72 gain | Internal result | proved | [Source](../plurality-stability/THREE_CELL_POINTWISE_NEGATIVE_SINE_CORRECTION.md) |
+| Balance gives scalar radial Hermite caps through degree eight | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HALF_BINARY_RADIAL_COMPARISON.md) |
+| Arbitrary radial permutations of any fixed unequal three-label width palette lose to the simplex near .90 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HALF_BINARY_RADIAL_COMPARISON.md) |
+| Semicircle covariance and the degree-six radial cap exclude a larger nearly radial region | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_RADIAL_HEAD_COMPARISON.md) |
+| Mixed equal and half-binary widths lose on explicit inner and outer radial supports | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MIXED_WIDTH_PALETTE.md) |
+| Coarea packing and a shorter binary launch extend exact near-one simplex optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_SHORT_LAUNCH_191.md) |
+| Directional and pointwise sine prices certify the complete stage-80 gain | Internal result | proved | [Source](../plurality-stability/THREE_CELL_POINTWISE_NEGATIVE_SINE_CORRECTION.md) |
+| Central mass pairs permit a positive-slack extraction of 23/25 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SENSITIVE_POSITIVE_SLACK.md) |
+| Two angular modes improve the global positive-slack extraction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TWO_HARMONIC_EXTRACTION.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 

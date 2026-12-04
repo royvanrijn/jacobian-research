@@ -5,14 +5,14 @@ with circular masses \(p_i(t)\) and mixing statistic
 \[
            M=1-\int\sum_i p_i(t)^2\,d\nu(t)\le 2/25
 \]
-has strictly smaller stability than the simplex. The angular
-covariance bound below raises this cutoff to \(M\le12/125\) on
-the full band and to \(M\le107/1000\) at \(r=9/10\). Here
-\(t=|x|^2/2\) and \(d\nu=e^{-t}dt\). These comparisons also
-bound the independently aligned arc envelope at the same
-profile. A sufficient condition on the entire band is
-\(\int(1-\max_i p_i)\,d\nu\le49/1000\). The profiles with
-larger mixing require other bounds.
+has strictly smaller stability than the simplex. The joint
+angular and radial bound below raises this cutoff to
+\(M\le259/2000\) on the full band and to \(M\le67/500\)
+at \(r=9/10\). Here \(t=|x|^2/2\) and \(d\nu=e^{-t}dt\).
+These comparisons also bound the independently aligned arc
+envelope at the same profile. A sufficient condition on the
+entire band is \(\int(1-\max_i p_i)\,d\nu\le17/250\).
+The profiles with larger mixing require other bounds.
 
 ## Joint support of the radial head
 
@@ -215,6 +215,42 @@ On the band, \(\Lambda(r)>r^6\). The odd tail starting at
 \(m_0\) is at most \(r^{m_0}/[m_0^2(1-r^2)]\), before
 multiplication by \(8/\pi^2\). This gives directed upper
 bounds with no additional angular quadrature.
+
+## Retain the degree-six radial cap in the same comparison
+
+The [scalar radial head bounds](THREE_CELL_HALF_BINARY_RADIAL_COMPARISON.md)
+supply \(W_4^{\rm rad}<153/1000\) and
+\(W_6^{\rm rad}<124/1000\) from the degree-count enclosures
+of the Laguerre roots and the same ordinary balance used in
+(JRH1). To retain these jointly with (JRH1), start the
+radial tail at degree eight. Write \(w_4=153/1000\),
+\(w_6=124/1000\) and \(\widetilde w_2=(.071-b^2 w_4)/a^2\).
+Use
+\[
+\begin{split}
+ &(r^2-r^8)W_2^{\rm rad}+(r^4-r^8)W_4^{\rm rad}\\
+ &\quad\le (.071/a^2)(r^2-r^8)
+        +\big[(r^4-r^8)-(b^2/a^2)(r^2-r^8)\big]w_4\\
+ &\quad=(r^2-r^8)\widetilde w_2+(r^4-r^8)w_4.
+\end{split}
+\]
+The replay checks that the coefficient of \(w_4\) is
+positive over every rate slab. This is a joint allocation
+of the tilted head budget. It does not impose an individual
+cap of \(\widetilde w_2\) on the degree-two energy.
+Inserting these quantities and the cap \(w_6\) gives the bound
+\[
+ \tfrac13+r^2\widetilde w_2+r^4w_4+r^6w_6
+       +r^8(2/3-M-\widetilde w_2-w_4-w_6)+\Lambda(r)M .
+ \tag{JRH8}
+\]
+The coefficient of \(M\) after grouping the last two terms
+is positive. At the declared mixing cutoff all individual
+power coefficients are nonnegative, so the upper-rate
+endpoint is valid. The 172-slab replay checks the full band
+at \(M=259/2000\) and the singleton \(9/10\) at \(M=67/500\).
+
+    .venv/bin/python -B research/plurality-stability/check_three_cell_joint_radial_head.py
 
 ## Score-winner stationarity alone allows fully radial partitions
 

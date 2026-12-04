@@ -92,5 +92,23 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-sta
 To check the exact match with the preceding live states, run
 
 ~~~sh
-OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_live_directional_786.py --workers 3
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_live_directional_786.py --workers 3 --through 72
+~~~
+
+## Directed stage 80 at \(\rho=393/500\)
+
+At the same reserve \(1/4000\), the exact stage-80 state
+certifies first-sine gain \(67/20\). The full tilted price-3
+low branch gives \(R<.014085\) through \(A=89/1000\).
+The directed high branch covers all amplitudes above that
+cutoff with 79 inherited prices and 136 signed cells.
+The signed cells use DRS1 and PN1. The inherited upper is
+below \(2.249927\) and the signed upper is below
+\(-.0000890759\). The live bootstrap matched this state,
+activated the gain and reached stage 88. The terminal
+\(393/500\) comparison is still open.
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_stage80_directional_786.py --workers 3
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_live_directional_786.py --workers 3 --through 80
 ~~~

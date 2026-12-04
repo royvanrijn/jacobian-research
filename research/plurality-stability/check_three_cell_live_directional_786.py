@@ -1,4 +1,4 @@
-"""Authenticate and replay every live radial gain through .786 stage 64 or 72."""
+"""Authenticate and replay every live radial gain through .786 stage 64, 72 or 80."""
 
 from argparse import ArgumentParser
 import json
@@ -12,11 +12,12 @@ import check_three_cell_stage47_hybrid_786 as stage47
 import check_three_cell_stage57_directional_786 as stage57
 import check_three_cell_stage64_directional_786 as stage64
 import check_three_cell_stage72_directional_786 as stage72
+import check_three_cell_stage80_directional_786 as stage80
 
 
-STAGES = (6, 11, 15, 20, 26, 31, 41, 47, 57, 64, 72)
+STAGES = (6, 11, 15, 20, 26, 31, 41, 47, 57, 64, 72, 80)
 EXPECTED_GAINS = ("3/2", "9/5", "2", "11/5", "12/5", "13/5", "14/5",
-                  "59/20", "31/10", "16/5", "33/10")
+                  "59/20", "31/10", "16/5", "33/10", "67/20")
 
 
 def dispatch(state, tape, pool, workers):
@@ -26,7 +27,7 @@ def dispatch(state, tape, pool, workers):
     elif index in (31, 41):
         later.replay(tape, index, pool, workers)
     else:
-        scope = {47: stage47, 57: stage57, 64: stage64, 72: stage72}
+        scope = {47: stage47, 57: stage57, 64: stage64, 72: stage72, 80: stage80}
         scope[index].replay(tape, pool, workers)
 
 
@@ -54,12 +55,12 @@ def read_receipt(checker):
 def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--workers", type=int, default=3)
-    parser.add_argument("--through", type=int, choices=(64,72), default=72)
+    parser.add_argument("--through", type=int, choices=(64,72,80), default=80)
     args = parser.parse_args()
     if args.workers < 1:
         parser.error("Choose at least one support worker")
     records = read_receipt(early)["records"] + read_receipt(later)["records"]
-    sources = (stage47, stage57, stage64) if args.through == 64 else (stage47, stage57, stage64, stage72)
+    sources = (stage47, stage57, stage64, stage72, stage80)[:(64,72,80).index(args.through)+3]
     records.extend(read_receipt(source)["record"] for source in sources)
     count = len(records)
     expected = tuple(zip(STAGES[:count], EXPECTED_GAINS[:count]))

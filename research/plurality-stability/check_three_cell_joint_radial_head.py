@@ -181,6 +181,24 @@ def compare(rate_lower, rate_upper, mixing, *, angular=False):
     return (lower - upper).lower()
 
 
+def compare_through_six(rate_lower, rate_upper, mixing, cap4, cap6):
+    """Use the joint degree-two/four budget with separate caps at four and six."""
+    low, high = map(enclosed, (rate_lower, rate_upper))
+    # (r^4-r^8)/(r^2-r^8) = r^2(1+r^2)/(1+r^2+r^4).
+    ratio_lower = low**2*(1+low**2)/(1+high**2+high**4)
+    assert ratio_lower > enclosed(B**2/A**2)
+    assert high**5 < 8/arb.pi()**2
+    cap2 = (HEAD-B**2*cap4)/A**2
+    tail = Q(2, 3)-mixing-cap2-cap4-cap6
+    assert min(tail, cap2, cap4, cap6, mixing) >= 0
+    upper = (arb(1)/3+enclosed(cap2)*high**2+enclosed(cap4)*high**4
+             +enclosed(cap6)*high**6+enclosed(tail)*high**8
+             +enclosed(mixing)*angular_operator_upper(high))
+    lower = simplex_value(rate_lower)
+    assert lower > upper,(rate_lower, rate_upper, upper, lower)
+    return (lower-upper).lower()
+
+
 def main():
     ctx.prec = 100
     tape = json.loads(lzma.decompress(RECEIPT.read_bytes()))
@@ -206,6 +224,17 @@ def main():
     print("Semicircle covariance full-band margin at M<=12/125:", slack)
     print("Semicircle covariance r=.90 margin at M<=107/1000:",
           compare(centered, centered, Q(107, 1000), angular=True))
+
+    from check_three_cell_half_binary_radial_comparison import verify_radial_caps
+    _, cap4, cap6, _ = map(lambda q: Q(str(q)), verify_radial_caps())
+    intervals = 172
+    slack = min(compare_through_six(LO+j*(HI-LO)/intervals,
+                                   LO+(j+1)*(HI-LO)/intervals,
+                                   Q(259, 2000), cap4, cap6)
+                for j in range(intervals))
+    print("Joint angular and radial margin on the full band at M<=259/2000:", slack)
+    print("Joint angular and radial r=.90 margin at M<=67/500:",
+          compare_through_six(centered, centered, Q(67, 500), cap4, cap6))
 
 
 PRICE_DENOM = 2**27
