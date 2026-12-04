@@ -1,4 +1,4 @@
-"""Replay the two fixed later stage signed sine gains."""
+"""Replay the fixed later stage signed sine gains."""
 
 from argparse import ArgumentParser
 from fractions import Fraction as Q
@@ -21,6 +21,8 @@ BASIS = 12
 SCOPES = (
     (Q(98, 125), 65, Q(31, 10), Q(3, 20), Q(19, 5), "scalar", 130),
     (Q(1561, 2000), 55, Q(63, 20), Q(77, 500), Q(14, 5), "full", 102),
+    (Q(98, 125), 79, Q(16, 5), Q(13, 100), Q(393, 100), "scalar", 148),
+    (Q(1561, 2000), 87, Q(33, 10), Q(109, 1000), Q(393, 100), "scalar", 140),
 )
 RECEIPT = Path(__file__).with_name("three_cell_late_signed_sine_gains_verification.json.xz")
 
@@ -88,7 +90,7 @@ def main():
     if tape["source_sha256"] != proof_pins():
         raise ValueError("Changed proof dependencies")
     if [r["scope"] for r in tape["records"]] != [serialized_scope(s) for s in SCOPES]:
-        raise ValueError("Both fixed support records are required")
+        raise ValueError("The four fixed support records are required")
     high.mean_cap.floor.certify_pointwise()
     high.mean_cap.floor.certify_gains()
     for spec, record in zip(SCOPES, tape["records"], strict=True):

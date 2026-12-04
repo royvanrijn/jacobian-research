@@ -1,0 +1,220 @@
+# Relative radial cutoff for the exact Gaussian transfer energy
+
+A smooth radial partition of unity retains the exact Mehler
+kernel and reduces the compact assignment comparison to
+\(B_{12}\) on \([.90,.91]\) and \(B_{16}\) on \([.90,.95]\).
+The exterior keeps a strict positive score-regret coefficient.
+The proof applies to ordinary and fractional balanced
+partitions in the plane.
+
+Let \(f=1_A-1_T\) denote the label transfer, with the
+simplex indicators fixed in the definition of \(f\).
+Write
+\[
+ Q_r(g)=\langle g,T_rg\rangle,\qquad
+ L[h]=-\langle h f,T_r1_T\rangle\quad(h\ge0).
+\]
+Here \(L[h]\) is nonnegative for a nonnegative weighting,
+by the winner rule of \(T\). The exact deficit is
+\(2L[1]-Q_r(f)\).
+For fractional competitors use \(f=A-1_T\) for the corresponding
+simplex-valued assignment.
+
+## Exact cutoff identity
+
+Fix a start radius \(R_0\) and a transition of length three.
+Take \(\theta(x)\) to be zero on \(B_{R_0}\), equal to
+\(\pi/2\) beyond \(B_{R_0+3}\), and affine in the radius in between.
+Set \(\chi=\cos\theta\), \(\eta=\sin\theta\).
+Then
+\[
+\begin{split}
+ S_r(T)-S_r(A)
+ &=2L[\chi^2]-Q_r(\chi f)+2L[\eta^2]-Q_r(\eta f)-E,\\
+ E&=\iint f(x)\cdot f(y)\,[1-\cos(\theta(x)-\theta(y))]
+                  M_r(x,y)\,d\gamma_2(x)d\gamma_2(y).
+\end{split}                                                     \tag{IC1}
+\]
+The two energy terms retain their original common assignment.
+This identity follows by expanding the two cut-off energies and
+using \(\cos(\theta(x)-\theta(y))=\chi(x)\chi(y)+\eta(x)\eta(y)\).
+
+The (ECP3) estimate gives \(Q_r(\eta f)\le k_b(R_0)L[\eta^2]\)
+on the band \([.90,b]\). To check the weighting, on each ordered
+transfer fiber in its reference pair coordinates let the depth
+be \(t\ge0\). The weight \(\eta(\sqrt{s^2+t^2})\) is
+nondecreasing in \(t\). Hence for \(0\le u<t\le2/5\) its value
+at \(u\) is at most its value at \(t\). Apply the one-sided
+fiber estimate of (ECP3) to the transfer times \(\eta\),
+placing \(\eta(t)^2\) on the charge at \(t\). For fractional
+transfers the product of the two assigned probabilities is at most
+the assigned probability at \(t\). The deep \(L^2\) estimate
+uses the same \(\eta^2\) weight. The signed edge grouping is
+unchanged.
+
+## A relative bound on the cutoff error
+
+Conjugate \(M_r\) to Lebesgue measure, as in (ECP3).
+Let \(K_\lambda\) be the isotropic two-dimensional Gaussian
+density with variance \(\lambda^2=(1-r^2)/r\). The conjugated
+kernel is \(K_\lambda(x-y)\) times
+\[
+          r^{-1}\exp\left(-\frac{1-r}{4(1+r)}
+                                        (|x|^2+|y|^2)\right).
+\]
+Put \(a=9/10\), \(\lambda_{\max}^2=(1-a^2)/a\),
+\(\lambda_{\min}^2=(1-b^2)/b\), and define
+\[
+ W(u,v)=a^{-1}\exp\left(-\frac{1-b}{4(1+b)}(u^2+v^2)\right).
+\]
+If the two radii are at least \(u,v\), this bounds the multiplier
+from above. Write \(\ell=\pi/6\) for the cutoff Lipschitz bound.
+For \(s=|x-y|\) the elementary widening bound is
+\[
+ [1-\cos(\theta(x)-\theta(y))]K_\lambda(x-y)
+ \ \le\ \frac{4\ell^2\lambda_{\max}^2}{\exp(1)}
+                                   K_{\sqrt2\lambda}(x-y).
+                                                               \tag{IC2}
+\]
+Indeed the cosine difference is at most \(\ell^2s^2/2\).
+Divide \(K_\lambda\) by \(K_{\sqrt2\lambda}\), obtaining
+\(2e^{-s^2/(4\lambda^2)}\), and maximize the resulting
+quadratic times exponential.
+
+Here are two relative bounds for convolution of
+\(g=|f|\sqrt{\phi_2}\) with \(K_{\sqrt2\lambda}\).
+For support outside \(B_u\) with \(u\ge4\), the (ECP3) score
+bounds give shallow cost at least \(c_s t\) and deep cost at
+least \(c_d\), where \(c_s=29/20,c_d=49/100\) and the split
+depth is \(H=2/5\).
+For unrestricted support take \(c_s=1/2,c_d=1/5\):
+the lower score bound from (ECP2) is concave in the depth,
+increasing, and at \(H\) is greater than \(1/5\).
+In either case, after restriction to the support of \(g\),
+\[
+ \langle g,K_{\sqrt2\lambda}*g\rangle\le C(c_s,c_d)L[1_{\rm supp}],
+ \qquad
+ C(c_s,c_d)=\frac{24 e^{H^2/4}}
+      {c_s \sqrt{2\pi}\sqrt2\,\lambda_{\min}}+\frac2{c_d}.       \tag{IC3}
+\]
+To see this, apply the one-sided fiber estimate of (ECP3) to
+each of the six shallow ordered transfers. Positivity and the
+triangle inequality for the convolution form bound the
+energy of \(\sqrt2\) times their sum by twelve times the sum
+of their individual energies. On the deep transfers,
+convolution contracts \(L^2\), and the sum of assigned
+probabilities is at most one. Sum the shallow and deep
+norm bounds by Cauchy–Schwarz against the two regret shares.
+For fractional transfers, \(|f|\) is bounded by \(\sqrt2\)
+times the total transfer probability, and its square is
+bounded by twice that total. The same proof applies.
+
+Set \(R_1=R_0-2\). A nonzero cutoff difference has some
+endpoint at radius at least \(R_0\). For both endpoints
+outside \(B_{R_1}\) apply (IC2) using \(W(R_1,R_0)\), and
+then (IC3) with the exterior cost constants. This part of
+\(E\) is bounded by \(c_1 L[1_{B_{R_1}^c}]\), where
+\[
+ c_1= \frac{4\ell^2\lambda_{\max}^2}{\exp(1)}
+                     W(R_1,R_0) C(29/20,49/100).
+\]
+For the remaining pairs just one endpoint is in \(B_{R_1}\).
+Then \(s\ge2\) and the cutoff angle difference is at most
+\(\ell(s-2)\). Write \(s=2+t\). The bound obtained by dividing
+by \(K_{\sqrt2\lambda}\) is at most
+\[
+ \ell^2 e^{-1/\lambda^2}
+       \max_{t\ge0} t^2 e^{-t/\lambda^2}
+       =4\ell^2\lambda^4\exp(-2-1/\lambda^2).
+\]
+Use \(W(0,R_0)\), absorb both orders together into the full
+convolution, and use (IC3) with the unrestricted constants.
+Thus \(E\le c_1 L[1_{B_{R_1}^c}]+c_0 L[1]\) with
+\[
+             c_0=4\ell^2\lambda_{\max}^4
+            \exp(-2-1/\lambda_{\max}^2)W(0,R_0)C(1/2,1/5).
+\]
+
+## Compact comparison and finite exact features
+
+Both bands have \(c_0<.0012\).
+Substitute the bounds into (IC1), using that \(\eta=0\) on
+\(B_{R_1}\) and \(2-k_b(R_0)-c_0-c_1>m_o\).
+This gives
+\[
+\begin{split}
+ S_r(T)-S_r(A)\ \ge{}&
+ 1.9988L[\chi^2\,1_{B_{R_1}}]
+ +(1.9988-\bar c_1)L[\chi^2\,1_{B_{R_1}^c}]
+ -Q_r(\chi f)+m_o L[\eta^2],\\
+ &\begin{array}{c|c|c|c|c|c}
+ b&R_1&R_0&\text{core radius}&\bar c_1&m_o\\\hline
+ .91&7&9&12&.313&.360\\
+ .95&11&13&16&.285&.510
+ \end{array}
+\end{split}                                                     \tag{IC4}
+\]
+All core features use the same pointwise label probabilities.
+The smaller core reduces the region on which the joint
+priced assignment must be optimized in the B17 strategy.
+
+One may truncate \(Q_r(\chi f)\) to Hermite degree \(N\),
+including its constant term. At any fixed \(r_*>b\), every
+omitted interaction is at most
+\[
+ (b/r_*)^{N+1}Q_{r_*}(\chi f)
+ \ \le\ (b/r_*)^{N+1}C_* L[1_{B_{R_0+3}}],
+\]
+where \(C_*\) is (IC3) with unrestricted score constants,
+\(\sqrt2\,\lambda_{\min}\) replaced by
+\(\sqrt{(1-r_*^2)/r_*}\), and the entire constant multiplied
+by \(1/r_*\). For the last estimate use the unrestricted
+conjugated kernel multiplier \(1/r_*\), the bound
+\(|\chi f|\le |f|1_{B_{R_0+3}}\), and the actual-rate
+score lower bounds. The weighted stability coefficients,
+weighted regret, ordinary core masses and first moments
+are linear features of a single assignment. Thus the
+finite support calculation retains exact common prices,
+ordinary balance with its exterior tolerance, and one shared
+label vector. A strict sign for this remaining joint core
+optimization has to be proved separately.
+
+## The remaining candidate body on \([.90,.91]\)
+
+By the [directed polar comparison](THREE_CELL_POLAR_INTERFACE_COMPARISON.md),
+a nonsimplex maximizer at any rate in the band must have mismatch
+greater than \(3/200000\) with every centered simplex. Choose a
+centroid-aligned reference and restrict its transfers to \(B_{12}\).
+The restriction has mismatch greater than \(3/200000-e^{-72}\).
+Each core cell mass is at most \(1/3\), and the three nonnegative
+mass deficits sum to \(e^{-72}\).
+
+Let \(g_i=1_{A_i\cap B_{12}}\) and
+\(\pi_r(x)=T_r1_{B_{12}^c}(x)\).
+Each core point of \(A_i\) satisfies the necessary adjusted-score
+comparison
+\[
+        T_rg_i(x)-T_rg_j(x)-(\beta_i-\beta_j)\ge-\pi_r(x)
+                       \qquad (j\ne i).
+\]
+Indeed the omitted ordinary exterior label contrast takes values
+between \(-1\) and \(1\), with support outside the core.
+The tolerance can be computed as the conditional radial Gaussian
+probability, or bounded above by
+\(\exp[-(12-r|x|)^2/(2(1-r^2))]\) on the core.
+The other score constraints can be retained together with this
+same assignment and the same centered prices.
+
+Consequently any remaining candidate satisfies the adverse sign of
+the weighted core comparison in (IC4), its exact core mass and
+mismatch tests, and these winner restrictions. A full core exclusion
+must rule out their intersection, including every moment box beyond
+the local radius. This reduction leaves no exterior-only branch.
+
+[Exact transfer and exterior score estimates](THREE_CELL_EXACT_KERNEL_CORE_PILOT.md)
+· [Finite comparison (B17)](POSITIVE_CORRELATION_CONTINUATION.md)
+· [Directed constants](check_three_cell_relative_radial_cutoff.py)
+
+~~~sh
+.venv/bin/python -B research/plurality-stability/check_three_cell_relative_radial_cutoff.py
+~~~
