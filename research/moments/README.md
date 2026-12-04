@@ -1494,6 +1494,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | A signed centroid pivot bound extends exact near-one simplex optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_SHORT_LAUNCH_187.md) |
 | A shared signed support cut isolates the three-level radial and angular comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_THREE_LEVEL_PALETTE.md) |
 | A signed support comparison excludes the quarter-width ternary palette around .90 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_025_PALETTE_CERTIFICATE.md) |
+| Joint ellipse prices activate the full stage-112 gain at 393/500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_786_STAGE112.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 
