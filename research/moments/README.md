@@ -1458,6 +1458,9 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | A balanced radial diffusion contracts a Gaussian perimeter width budget | Internal result | open | [Source](../plurality-stability/THREE_CELL_RADIAL_WIDTH_DIFFUSION.md) |
 | Five adverse-width gain activations at correlation 393/500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EARLY_HYBRID_786.md) |
 | The two later 393/500 states admit full signed-modal activations | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LATER_HYBRID_786.md) |
+| Separate concavity allows arbitrary outer widths and sparse inner exceptions | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXCEPTIONAL_WIDTH_COMPARISON.md) |
+| Normal tilt controls reversed label pairs and square-root translated-tripod fit | Internal result | open | [Source](../plurality-stability/THREE_CELL_TILT_INVERSION_COMPARISON.md) |
+| Tilt-controlled rounding and local tripod fit improve exact near-one optimality | Internal result | open | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_TILT_CLOCK.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 
