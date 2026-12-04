@@ -1,4 +1,4 @@
-"""Authenticate and replay every live radial gain through stage 125, including the small-amplitude terminal tests."""
+"""Authenticate and replay every live radial gain through stage 150, including the small-amplitude terminal tests."""
 
 from argparse import ArgumentParser
 import json
@@ -17,6 +17,7 @@ import check_three_cell_stage88_directional_786 as stage88
 import check_three_cell_stage100_directional_786 as stage100
 import check_three_cell_stage112_directional_786 as stage112
 import check_three_cell_stage125_directional_786 as stage125
+import check_three_cell_stage150_raw_conditional_terminal as terminal150
 import check_three_cell_stage112_shaped_terminal as terminal112
 
 
@@ -47,12 +48,17 @@ verify = early.proof.phase.base.rescale(early.verify, "<live .786 directional pr
     "if stage_index==26:\n                    hybrid(state,tape,pool,workers)":
         "if stage_index>=26:\n                    dispatch(state,tape,pool,workers)",
     "if stage_index==26:\n            raise CheckpointReached":
-        "if stage_index==STOP_STAGE:\n            raise CheckpointReached",
+        ("if stage_index==STOP_STAGE:\n"
+         "            if stage_index==150:\n"
+         "                state={key:stage[key] for key in interval.STATE_FIELDS}\n"
+         "                state.update(bank=captured['bank'], spectrum=captured['spectrum'])\n"
+         "                terminal150.matched_replay(state,workers=workers)\n"
+         "            raise CheckpointReached"),
     "high.singleton.stage_limit(28)": "high.singleton.stage_limit(STOP_STAGE+2)",
     "if consumed!=[record[0] for record in SCOPES]:": "if tuple(consumed)!=STAGES:",
     "Complete directed .786 prefix through stage26": "Complete directed .786 prefix through stage",
 })
-verify.__globals__["dispatch"] = dispatch
+verify.__globals__.update(dispatch=dispatch, terminal150=terminal150)
 
 
 def read_receipt(checker):
@@ -65,7 +71,7 @@ def read_receipt(checker):
 def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--workers", type=int, default=3)
-    parser.add_argument("--through", type=int, choices=(64,72,80,88,100,112,125), default=100)
+    parser.add_argument("--through", type=int, choices=(64,72,80,88,100,112,125,150), default=100)
     args = parser.parse_args()
     if args.workers < 1:
         parser.error("Choose at least one support worker")

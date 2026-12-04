@@ -138,6 +138,36 @@ and [exact receipt](three_cell_stage125_directional_786_verification.json.xz).
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_stage125_directional_786.py --workers 8
 ~~~
 
+## The stage-150 raw-conditional comparison
+
+With the gain \(69/20\) active, the live comparison reaches
+stage 150 at the same rate and reserve. The first-tilt raw
+and mean caps are below .072334 and .085946. The centered norm
+with the tail is below \(2.100733\), above the required
+terminal threshold \(1.99975\).
+
+The profile-sensitive test uses the same 17 raw ratio bins
+covering \([0,41/25]\). The current first angular coefficient
+is bounded above by \(278561/100000\). The complementary
+constant is \(897/1000\). The second-tilt variance correction
+uses \(R_2/A^2<9/10\). The pointwise floor \(61/10\) and Taylor
+coefficient \(1143/50\) apply at the updated first coefficient.
+At \(A_0=37/500\) all 17 exact bins pass. The smallest directed
+margin exceeds .00086528403.
+
+This excludes the small-amplitude part of the actual
+stage-150 adverse cone at relative reserve \(1/4000\).
+The larger amplitudes still require a reserved terminal
+comparison at \(393/500\).
+
+[Fixed stage-150 checker](check_three_cell_stage150_raw_conditional_terminal.py)
+and [exact receipt](three_cell_stage150_raw_conditional_terminal_verification.json.xz).
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_stage150_raw_conditional_terminal.py --workers 4
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_live_directional_786.py --workers 6 --through 150
+~~~
+
 [Joint ellipse and stage 100](THREE_CELL_786_HIGH_ELLIPSE_PRICE.md)
 · [Terminal small-amplitude branch](THREE_CELL_786_SHAPED_TERMINAL_BRANCH.md)
 · [Conditional reflected join](THREE_CELL_REFLECTED_CHORD_TO_786.md)
