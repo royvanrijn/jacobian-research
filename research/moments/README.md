@@ -1440,6 +1440,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Comparing short cuts across longer collars widens near-one optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_LONG_FORCE_COLLAR_324.md) |
 | Shorter centered launch lowers the pinning amplification | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_SHORT_LAUNCH_317.md) |
 | Local binary fits at far ties give sharper phase-depth and near-one optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_BINARY_PHASE_312.md) |
+| Local disagreement in score-clock rounding and wider binary fits improve near-one optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_WIDE_PHASE_262.md) |
+| Tilted score projections constrain the three third-label transfers and their mutual flanks | Internal result | proved | [Source](../plurality-stability/THREE_CELL_THIRD_LABEL_PROJECTION_BALANCE.md) |
+| Hemispheric support admits strict three-cell simplex comparison throughout [.90,.91] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HEMISPHERIC_COMPARISON.md) |
+| Two forward score probes exclude conditional continuous mass boxes on [.90,.91] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONTINUOUS_TWO_FORWARD_PROBES.md) |
+| The first signed angular gain absorbs the live modal excess on explicit amplitude branches | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_MODAL_TERMINAL.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 
