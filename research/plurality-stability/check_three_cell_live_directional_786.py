@@ -1,4 +1,4 @@
-"""Authenticate and replay every live radial gain through stage 112, including the small-amplitude terminal test."""
+"""Authenticate and replay every live radial gain through stage 125, including the small-amplitude terminal tests."""
 
 from argparse import ArgumentParser
 import json
@@ -17,6 +17,7 @@ import check_three_cell_stage88_directional_786 as stage88
 import check_three_cell_stage100_directional_786 as stage100
 import check_three_cell_stage112_directional_786 as stage112
 import check_three_cell_stage112_shaped_terminal as terminal112
+import check_three_cell_stage125_raw_conditional_terminal as terminal125
 
 
 STAGES = (6, 11, 15, 20, 26, 31, 41, 47, 57, 64, 72, 80, 88, 100, 112)
@@ -44,12 +45,17 @@ verify = early.proof.phase.base.rescale(early.verify, "<live .786 directional pr
     "if stage_index==26:\n                    hybrid(state,tape,pool,workers)":
         "if stage_index>=26:\n                    dispatch(state,tape,pool,workers)",
     "if stage_index==26:\n            raise CheckpointReached":
-        "if stage_index==STOP_STAGE:\n            raise CheckpointReached",
+        ("if stage_index==STOP_STAGE:\n"
+         "            if stage_index==125:\n"
+         "                state={key:stage[key] for key in interval.STATE_FIELDS}\n"
+         "                state.update(bank=captured['bank'], spectrum=captured['spectrum'])\n"
+         "                terminal125.matched_replay(state,workers=workers)\n"
+         "            raise CheckpointReached"),
     "high.singleton.stage_limit(28)": "high.singleton.stage_limit(STOP_STAGE+2)",
     "if consumed!=[record[0] for record in SCOPES]:": "if tuple(consumed)!=STAGES:",
     "Complete directed .786 prefix through stage26": "Complete directed .786 prefix through stage",
 })
-verify.__globals__["dispatch"] = dispatch
+verify.__globals__.update(dispatch=dispatch, terminal125=terminal125)
 
 
 def read_receipt(checker):
@@ -62,13 +68,13 @@ def read_receipt(checker):
 def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--workers", type=int, default=3)
-    parser.add_argument("--through", type=int, choices=(64,72,80,88,100,112), default=100)
+    parser.add_argument("--through", type=int, choices=(64,72,80,88,100,112,125), default=100)
     args = parser.parse_args()
     if args.workers < 1:
         parser.error("Choose at least one support worker")
     records = read_receipt(early)["records"] + read_receipt(later)["records"]
     sources = (stage47, stage57, stage64, stage72, stage80, stage88, stage100, stage112)
-    sources = sources[:(64, 72, 80, 88, 100, 112).index(args.through)+3]
+    sources = sources[:(64, 72, 80, 88, 100, 112).index(min(args.through,112))+3]
     records.extend(read_receipt(source)["record"] for source in sources)
     count = len(records)
     expected = tuple(zip(STAGES[:count], EXPECTED_GAINS[:count]))

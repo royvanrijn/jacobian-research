@@ -283,7 +283,7 @@ unrestricted rigidity proof needs information from the
 available axes jointly, or from the score equations and
 conditional support.
 
-## Two axes and a stationary fixture
+## The two perpendicular axes
 
 Take the middle cell to be the centered Gaussian disk of
 mass \(1/3\), and split its exterior into the two signs of
@@ -304,6 +304,154 @@ maximizes each fiber pairing on this second axis as well.
 A global rigidity argument needs an all-axis implication
 or constraints beyond these two directions.
 
+## An all-axis obstruction to infinitesimal rotations
+
+The disk-and-split-exterior example passes the
+infinitesimal rotation test on **every** axis at
+all \(3/4\le\rho<1\). On the same rates it also passes
+every finite rotation with \(\rho n(u)\cdot n(u')\ge3/4\)
+almost everywhere. The infinitesimal conclusion applies to bounded measurable
+angle fields, and in the second
+case arbitrary finite-dimensional common direction
+fields.
+
+By reflection and relabeling, on a nonvertical axis
+the disk remains \(u^2+v^2\le R_0^2\) and its exterior
+is split by the sign of \(v+k u\), with \(0\le k<\infty\).
+At a fixed \(u\) put \(b=\sqrt{(R_0^2-u^2)_+}\) and
+\(B=\max(b,k|u|)\). The middle indicator \(M\) is the
+centered interval of halfwidth \(b\); the difference
+\(D\) of the other indicators is
+\[
+  D(v)=\operatorname{sgn}(v)1_{\{|v|>B\}}
+      +\operatorname{sgn}(u)1_{\{b<|v|\le B\}} .
+\]
+The two terms are respectively odd and even. Use
+primes for the analogous quantities on a second
+fiber. Their agreement at fiber cross rate \(s\)
+is an additive constant in \(s\), plus
+\(3\langle M,T_sM'\rangle/2 + \langle D,T_sD'\rangle/2\).
+Odd-even terms vanish by simultaneous reflection.
+Define \(\varphi_s\) to be the bivariate Gaussian
+density at correlation \(s\), and set
+\[
+ \begin{split}
+ \Delta(x,y)&=\varphi_s(x,y)-\varphi_s(x,-y),\qquad
+ A=\Delta(b,b'),\\
+ L_1&=\Delta(b,B'),\qquad L_2=\Delta(B,b'),\qquad
+ C=\varphi_s(B,B').
+ \end{split}
+\]
+All these differences are nonnegative for \(s\ge0\).
+The corner derivative of the middle pairing is
+\(2A\). That of the odd pairing is
+\(2(\varphi_s(B,B')+\varphi_s(B,-B'))\), since both
+jumps have the same sign. The even pairing gives
+\(2\operatorname{sgn}(uu')(A-L_1-L_2+\Delta(B,B'))\).
+If either annulus is empty, the even term vanishes
+and the other derivatives yield strict positivity.
+This includes both empty annuli and \(k=0\).
+With opposite signs and both annuli nonempty
+the combined derivative is
+\[
+              2A+2\varphi_s(B,-B')+L_1+L_2>0.
+\]
+With the same sign and both annuli nonempty it is
+\[
+                           4A+2C-L_1-L_2.                   \tag{SR6}
+\]
+
+In (SR6) interchange the slices if needed to
+ensure \(|u|\ge|u'|\), so \(b\le b'\le B'\le B\).
+For \(s\ge3/4\), the Gaussian ratio satisfies
+\[
+ \log\frac{\varphi_s(B,b')}{C}
+   =\frac{(B'-b')(B'+b'-2sB)}{2(1-s^2)}
+   \le \frac{b'^2(1-s)}{2(1+s)(2s-1)}
+   \le \frac17 .
+\]
+For the middle inequality first put \(B=B'\) to
+maximize the numerator, then complete the quadratic
+square in \(B'\). The last inequality uses \(R_0^2<1\).
+Consequently \(L_2<2C\).
+
+If \(b=0\), then \(L_1=0\) and this proves positivity.
+Otherwise \(b'>0\). Put \(t=B'/b'\). The Gaussian
+ratio and \(1-e^{-t x}\le t(1-e^{-x})\) for \(t\ge1\)
+give
+\[
+ \frac{L_1}{A}\le
+ t\exp\!\left[-\frac{(t-1)(t+1-2s)b'^2}{2(1-s^2)}\right].
+                                                                  \tag{SR7}
+\]
+Thus \(t\le4\) suffices. For \(t>4\), the ordering
+\(2sB\ge(3/2)B'>B'+b'\) gives the sharper \(L_2<C\).
+If also \(b'\le R_0/2\), the two fibers are inside
+the disk and \(B/B'=|u|/|u'|\le2/\sqrt3\), whereas
+\(b/B'<1/4\). It follows that \(B+b\le2sB'\), hence
+\(\varphi_s(b,B')\le C\) by comparing the conditional
+normal distances from \(sB'\). This gives \(L_1\le C\).
+If \(b'>R_0/2\), then \(b'^2>1/6\) since
+\(R_0^2=2\int_1^{3/2} x^{-1}\,dx>2/3\).
+The logarithmic derivative in \(t\) of the right
+side of (SR7) is
+\[
+                      \frac1t-\frac{(t-s)b'^2}{1-s^2}<0
+                      \qquad(t\ge4,\ s\ge3/4).
+\]
+Its value before taking the logarithm is at most
+four at \(t=4\), so \(L_1\le4A\) in this last case.
+All cases prove \(H'(s)>0\) for \(3/4\le s<1\)
+at finite \(k\). The omitted vertical axis uses
+two-label absolute-interval fibers as in the
+perpendicular test, with nonnegative derivative.
+Therefore \(K_\rho=\rho H'(\rho)\) is nonnegative
+on every axis and (SR4) gives the infinitesimal
+obstruction. Integration over \(3/4\le s\le\rho\)
+gives the restricted finite comparison.
+
+## Failure of pairwise finite comparison on oblique axes
+
+The disk example's nonnegative derivative near
+the original rate does not extend to an optimal
+cross pairing over the entire interval.
+For any fixed \(0<\rho<1\) choose
+\(u>R_0>u'>0\) with \(u'/u>\rho\). Let
+\(b'=\sqrt{R_0^2-u'^2}\) and take \(k\) large.
+The first fiber is pure exterior with one transition
+at \(-ku\). In the second fiber the transition at
+\(-ku'\) precedes the middle interval.
+Their jump vectors give the cross-rate derivative
+\[
+       H'(s)=2\varphi_s(ku,ku')
+                       -\varphi_s(ku,b')+\varphi_s(ku,-b').
+                                                                  \tag{SR8}
+\]
+On \(0\le s\le\rho\), the positive term is bounded
+by a constant times
+\(\exp[-k^2(u^2+(u'-\rho u)^2)/2]\).
+Indeed its exponent comes from
+\(u^2+(u'-su)^2/(1-s^2)\).
+The negative difference has integral at least a
+positive constant times \(k^{-1}\exp(-k^2u^2/2)\)
+over \(1/k\le s\le2/k\), contained in \([0,\rho]\)
+for large \(k\). On that interval the density
+difference is exactly
+\[
+ \frac{\exp[-(k^2u^2+b'^2)/(2(1-s^2))]}{\pi\sqrt{1-s^2}}
+             \sinh\!\left(\frac{s k u b'}{1-s^2}\right);
+\]
+the additional exponent remains bounded and the
+hyperbolic sine is bounded below by
+\(\sinh(u b')>0\). The integral of (SR8) is
+therefore negative for sufficiently large \(k\).
+This gives a true pointwise gain \(H(0)>H(\rho)\)
+on oblique fiber pairs. The integrated gain from
+any actual cut also includes the other crossing
+pairs. Its sign remains open for this example.
+
+## A stationary six-sector fixture
+
 An antipodal six-sector partition gives a source with
 interface stationarity that the compact lift improves.
 Order the labels as \(0,1,2\) along the \(v\) fibers for
@@ -321,6 +469,20 @@ the rotation outside a sufficiently large auxiliary
 radius keeps the gain by the changed-mass bound.
 This tests the construction on a stationary geometry
 already covered by the conical classification.
+
+## Numerical probe of full oblique cuts
+
+At eleven axes from two to 88 degrees, four correlations
+\(.60,.786,.90,.95\), and seven choices of cross factor, the
+finite numerical search found pair gains and retained no
+positive integrated cut beyond floating-point noise.
+It uses exact fiber jump locations, 420 retained Hermite
+degrees, piecewise Gaussian quadrature, and spectral and
+random cut proposals. The omitted conditional Hermite
+pair difference is at most \(2\rho^{421}\).
+The base quadrature and the cut search are exploratory.
+
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python -Bu research/plurality-stability/explore_three_cell_oblique_disk_resampling.py
 
 ~~~sh
 .venv/bin/python -B research/plurality-stability/check_three_cell_conditional_fiber_rotation.py

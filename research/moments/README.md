@@ -1499,8 +1499,14 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Ordinary twists reverse the late-time joint Borell comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_BORELL_STACKING.md) |
 | Ordinary quantile stacks give exact joint dissipation and improve one-dimensional partitions | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_BORELL_STACKING.md) |
 | Two-correlation Borell paths isolate a weighted posterior obstruction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BORELL_REVEAL_INTERPOLATION.md) |
+| Raw-conditional shaped comparisons exclude amplitudes through .060 at stage 125 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_786_STAGE112.md) |
+| A localized shape comparison saturates at the simplex and gives an angle rigidity criterion | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md) |
+| All-axis infinitesimal rotations miss an explicit full-rank nonsimplex partition | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONDITIONAL_FIBER_ROTATIONS.md) |
+| Compact annular twists reverse the full averaged stack value twice near one | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STACK_VALUE_REVERSAL.md) |
+| The simplex-calibrated length stress excludes right contacts in a shallow polar chart | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md) |
+| Balanced radial twists lower the optimized normal stress at 393/500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ABSOLUTE_INTERFACE_SIGN_COMPARISON.md) |
 
-**Computed obligations:** 50 unresolved; 32 resolved within their exact scope.
+**Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
 **Assessment update needed:** GAP-PIS-FULL-RANK-STATIONARY-STABILITY now has a resolved graph state. Read the computed states below when the authored assessment still uses open-problem wording.
 
@@ -1630,5 +1636,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Can the exact aligned radial objective be certified on every remaining balanced profile through 3/4 and then 17/20?](../plurality-stability/THREE_CELL_EXACT_ALIGNED_HESSIAN.md) — GAP-PIS-THREE-CELL-EXACT-ALIGNED-COVER-THROUGH-17-20
 - **mathematical / open:** [Selective Gaussian lifts at nonsimplex maximizers](../plurality-stability/THREE_CELL_CONDITIONAL_FIBER_ROTATIONS.md) — GAP-PIS-THREE-CELL-COMPACT-SELECTIVE-RESAMPLING-RIGIDITY
 - **mathematical / open:** [Sharp integrated three-cell Borell comparison on a common history](../plurality-stability/THREE_CELL_JOINT_BORELL_STACKING.md) — GAP-PIS-THREE-CELL-JOINT-BORELL-INTEGRATED-COMPARISON
+- **mathematical / open:** [Sharp label-plane surface interaction at an unrestricted right contact](../plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md) — GAP-PIS-THREE-CELL-SHARP-LABEL-PLANE-SURFACE-STRESS
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

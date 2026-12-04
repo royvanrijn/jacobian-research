@@ -64,10 +64,40 @@ trial polynomial coefficients. This verifies that
 The larger amplitude region is still needed for a terminal
 proof.
 
-The diagnostic replays on the recorded stage-125 input.
+A direct shaped comparison gives a larger terminal branch
+at this same stage. Use (ST1)–(ST2) with the inherited first
+coefficient bounded by \(275121/100000\), complementary
+constant \(179/200\), shape floor \(61/10\) and Taylor
+coefficient \(1143/50\). The full tilted resolvent gives
+\(R_2/A^2<9/10\) for the shared second-tilt correction,
+and \(R/A^2<41/25\).
+
+The terminal comparison keeps the correlation between the
+first tilted raw moment \(R\) and the shape bound. Partition
+\(R/A^2\) into 17 closed rational bins \([l,u]\) covering
+\([0,41/25]\). In a bin and for \(A\le A_0\),
+replace \(CR^2\) in (ST2) by \(C u A_0^2 R\).
+For a rational price \(p\ge0\), add the nonnegative
+slack \(p(R-l A^2)\); for \(p<0\), add \(p(R-u A^2)\).
+This shifts the coefficient of \(R\) by \(p\) and
+the normalized modal growth by the corresponding
+opposite endpoint charge. All constraints use the same
+profile. The exact pointwise shape minimum and radial
+integral of (ST2) apply in that bin with these two
+shifted coefficients.
+
+At \(A_0=3/50\) every bin passes the directed comparison,
+and the weakest margin exceeds \(.00103608896\).
+This excludes the full small-amplitude branch with
+relative reserve \(1/4000\). Its exact inputs match the
+stage-125 live checkpoint.
+
+The diagnostic and terminal branch replay on the recorded
+stage-125 inputs.
 
 ~~~sh
 .venv/bin/python -B research/plurality-stability/check_three_cell_stage125_split_diagnostic.py
+.venv/bin/python -B research/plurality-stability/check_three_cell_stage125_raw_conditional_terminal.py --workers 4
 ~~~
 
 [Joint ellipse and stage 100](THREE_CELL_786_HIGH_ELLIPSE_PRICE.md)
@@ -76,5 +106,5 @@ The diagnostic replays on the recorded stage-125 input.
 
 ~~~sh
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_stage112_directional_786.py --workers 3
-OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_live_directional_786.py --workers 3 --through 112
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_live_directional_786.py --workers 3 --through 125
 ~~~
