@@ -1403,6 +1403,17 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | An exact comparison excludes wide three-arc polar competitors across the middle band | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WIDE_POLAR_COMPARISON.md) |
 | Sharp posterior bounds enlarge the certified actual-maximizer basin on the middle band | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LARGER_WINNER_BASIN.md) |
 | Two rotated simplexes survive centroid alignment on averaged pair moments | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RELATIVE_RADIAL_CUTOFF.md) |
+| Averaged translation interactions give quadratic binary collar support | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_QUADRATIC_BINARY_SUPPORT.md) |
+| Quadratic binary support shortens the launch and widens near-one optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_QUADRATIC_BINARY_SUPPORT.md) |
+| Midpoint flattening retains the physical center in the mesoscopic comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_CENTERED_CHART_TRANSFER.md) |
+| Centered chart transfer widens unrestricted near-one optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_CENTERED_CHART_TRANSFER.md) |
+| Transverse and one-sided comparisons allow a wider mesoscopic seam | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_TRANSVERSE_MESOSCOPIC_SEAM.md) |
+| The transverse mesoscopic seam widens unrestricted near-one optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_TRANSVERSE_MESOSCOPIC_SEAM.md) |
+| Mesoscopic energy controls the defect in the observation disk directly | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_LOCAL_MESOSCOPIC_DEFECT.md) |
+| Localized mesoscopic fitting widens unrestricted near-one optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_LOCAL_MESOSCOPIC_DEFECT.md) |
+| Stationarity and local moments control replacement loss while panel averaging can inflate regret | Internal result | proved | [Source](../plurality-stability/THREE_CELL_B12_PANEL_LIFT_EXPERIMENT.md) |
+| The live radial replay proves the 781/1000 singleton with a relative reserve | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_REFLECTED_JOIN_781.md) |
+| An unequal-reserve reflected chord extends three-cell simplex optimality through 781/1000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_REFLECTED_JOIN_781.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 
