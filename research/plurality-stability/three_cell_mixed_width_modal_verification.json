@@ -1,0 +1,73 @@
+{
+  "operator_complement": "837/1000",
+  "rank_coefficient": "43/100",
+  "modal_fraction": "28/75",
+  "rows": [
+    {
+      "low": "0.8985",
+      "high": "0.8989",
+      "operator": "Certified weighted complement [0.83650592941424349667439687 +/- 6.29e-27] rank coefficient 43/100",
+      "modal": "Modal directional cap 7/25 worst interval ratio [0.98908279473118628077074740960 +/- 4.07e-30] cases 135"
+    },
+    {
+      "low": "0.8989",
+      "high": "0.8993",
+      "operator": "Certified weighted complement [0.83650592941401021218977986 +/- 6.09e-27] rank coefficient 43/100",
+      "modal": "Modal directional cap 7/25 worst interval ratio [0.98831820095749322455997920833 +/- 7.59e-31] cases 135"
+    },
+    {
+      "low": "0.8993",
+      "high": "0.8997",
+      "operator": "Certified weighted complement [0.83650592941424343475988563 +/- 3.92e-27] rank coefficient 43/100",
+      "modal": "Modal directional cap 7/25 worst interval ratio [0.98755218433935284286315710774 +/- 2.85e-30] cases 135"
+    },
+    {
+      "low": "0.8997",
+      "high": "0.9001",
+      "operator": "Certified weighted complement [0.83650592941401021725516392 +/- 7.45e-27] rank coefficient 43/100",
+      "modal": "Modal directional cap 7/25 worst interval ratio [0.98678475297591879631167476866 +/- 4.05e-30] cases 135"
+    },
+    {
+      "low": "0.9001",
+      "high": "0.9005",
+      "operator": "Certified weighted complement [0.83650592941424342240449107 +/- 3.88e-27] rank coefficient 43/100",
+      "modal": "Modal directional cap 7/25 worst interval ratio [0.98601589797954294073334039497 +/- 2.02e-30] cases 135"
+    },
+    {
+      "low": "0.9005",
+      "high": "0.9009",
+      "operator": "Certified weighted complement [0.83650592941424344370440535 +/- 4.44e-27] rank coefficient 43/100",
+      "modal": "Modal directional cap 7/25 worst interval ratio [0.98524270352227670018852065039 +/- 4.84e-31] cases 135"
+    },
+    {
+      "low": "0.9009",
+      "high": "0.9013",
+      "operator": "Certified weighted complement [0.83650592941424348822979856 +/- 6.76e-27] rank coefficient 43/100",
+      "modal": "Modal directional cap 7/25 worst interval ratio [0.98446067440291210120817880153 +/- 5.72e-31] cases 135"
+    },
+    {
+      "low": "0.9013",
+      "high": "0.9017",
+      "operator": "Certified weighted complement [0.83650592941424351389764411 +/- 6.01e-27] rank coefficient 43/100",
+      "modal": "Modal directional cap 7/25 worst interval ratio [0.98367714523519192109286591407 +/- 6.96e-31] cases 135"
+    },
+    {
+      "low": "0.9017",
+      "high": "0.9021",
+      "operator": "Certified weighted complement [0.83650592941424349780574386 +/- 5.29e-27] rank coefficient 43/100",
+      "modal": "Modal directional cap 7/25 worst interval ratio [0.98289212924111534365820689125 +/- 4.64e-30] cases 135"
+    },
+    {
+      "low": "0.9021",
+      "high": "0.9025",
+      "operator": "Certified weighted complement [0.83650592941424342123934855 +/- 6.81e-27] rank coefficient 43/100",
+      "modal": "Modal directional cap 7/25 worst interval ratio [0.98210562436647218205106428400 +/- 1.21e-30] cases 135"
+    },
+    {
+      "low": "0.9025",
+      "high": "0.9028",
+      "operator": "Certified weighted complement [0.83650592941424342200377572 +/- 5.82e-27] rank coefficient 43/100",
+      "modal": "Modal directional cap 7/25 worst interval ratio [0.98001046247218478316515293983 +/- 4.20e-30] cases 135"
+    }
+  ]
+}

@@ -48,6 +48,10 @@ def verify(low, high, panels, tail, width, pieces):
     mass_sine=(PI*m).sin()
     assert Q(9,160)*mass_sine/(1+mass_sine)>gamma
     num, pos = coefficient_mixtures(m,pieces)
+    return verify_phase_mixtures(lo, hi, panels, tail, num, pos, gamma)
+
+
+def verify_phase_mixtures(lo, hi, panels, tail, num, pos, gamma, measure_cap=2):
     nlow = [(w,c*lo) for w,c in num]
     plow = [(w,c*(lo if c<0 else hi)) for w,c in pos]
     a, ahi = nlow[0][1], num[0][1]*hi
@@ -62,7 +66,7 @@ def verify(low, high, panels, tail, width, pieces):
     assert 8*hi*hi/(ee*tau)+4*hi/ee+tau/ee+4*tau/(ee*ee)<6
     assert 2*(2+4*gamma/ee)**2<9
     all_upper = [(w,c*hi) for w,c in num]+plow
-    coef = arb(2)
+    coef = arb(measure_cap)
     L = arb(tail)
     delta = L/panels
     q = A/2 - 2*ahi*ahi/A

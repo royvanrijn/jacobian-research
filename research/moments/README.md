@@ -1482,6 +1482,18 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Central mass pairs permit a positive-slack extraction of 23/25 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SENSITIVE_POSITIVE_SLACK.md) |
 | Two angular modes improve the global positive-slack extraction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TWO_HARMONIC_EXTRACTION.md) |
 | Certified solve residuals and amplitude budgets close the full stage-88 gain | Internal result | proved | [Source](../plurality-stability/THREE_CELL_786_CORRECTED_RESIDUAL_DIRECTION.md) |
+| Angular phase and radial curvature compare opposite width deviations through .17 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEUTRAL_WIDTH_PHASE_BAND.md) |
+| All fixed opposite-width amplitudes admit a strict joint sign-switch comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEUTRAL_WIDTH_PHASE_BAND.md) |
+| Gaussian midpoint curvature and fitted-apex drift are absorbed by the pinned tripod gap | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_RELATIVE_CURVATURE.md) |
+| The reflected join to .786 is certified conditional on the right endpoint reserve | Internal result | proved | [Source](../plurality-stability/THREE_CELL_REFLECTED_CHORD_TO_786.md) |
+| Joint tilted ellipse prices close the complete stage-100 gain at 393/500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_786_HIGH_ELLIPSE_PRICE.md) |
+| A weighted mode excludes the mixed equal-third and half-binary palette at arbitrary radii | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MIXED_WIDTH_MODAL_CERTIFICATE.md) |
+| Expanded coarea windows extend exact near-one simplex optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_SHORT_LAUNCH_190.md) |
+| Centroid score alignment and relative curvature extend exact near-one simplex optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_SHORT_LAUNCH_188.md) |
+| The common angular budget gives a terminal small-amplitude exclusion at 393/500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_786_SHAPED_TERMINAL_BRANCH.md) |
+| A signed centroid pivot bound extends exact near-one simplex optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_SHORT_LAUNCH_187.md) |
+| A shared signed support cut isolates the three-level radial and angular comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_THREE_LEVEL_PALETTE.md) |
+| A signed support comparison excludes the quarter-width ternary palette around .90 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_025_PALETTE_CERTIFICATE.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 

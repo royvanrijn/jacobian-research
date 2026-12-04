@@ -1,4 +1,4 @@
-"""Authenticate and replay every live radial gain through .786 stage 64, 72, 80 or 88."""
+"""Authenticate and replay every live radial gain through stage 100 and the stage-112 small-amplitude test."""
 
 from argparse import ArgumentParser
 import json
@@ -14,11 +14,13 @@ import check_three_cell_stage64_directional_786 as stage64
 import check_three_cell_stage72_directional_786 as stage72
 import check_three_cell_stage80_directional_786 as stage80
 import check_three_cell_stage88_directional_786 as stage88
+import check_three_cell_stage100_directional_786 as stage100
+import check_three_cell_stage112_shaped_terminal as terminal112
 
 
-STAGES = (6, 11, 15, 20, 26, 31, 41, 47, 57, 64, 72, 80, 88)
+STAGES = (6, 11, 15, 20, 26, 31, 41, 47, 57, 64, 72, 80, 88, 100)
 EXPECTED_GAINS = ("3/2", "9/5", "2", "11/5", "12/5", "13/5", "14/5",
-                  "59/20", "31/10", "16/5", "33/10", "67/20", "169/50")
+                  "59/20", "31/10", "16/5", "33/10", "67/20", "169/50", "17/5")
 
 
 def dispatch(state, tape, pool, workers):
@@ -28,7 +30,7 @@ def dispatch(state, tape, pool, workers):
     elif index in (31, 41):
         later.replay(tape, index, pool, workers)
     else:
-        scope = {47: stage47, 57: stage57, 64: stage64, 72: stage72, 80: stage80, 88: stage88}
+        scope = {47: stage47, 57: stage57, 64: stage64, 72: stage72, 80: stage80, 88: stage88, 100: stage100}
         scope[index].replay(tape, pool, workers)
 
 
@@ -39,11 +41,18 @@ verify = early.proof.phase.base.rescale(early.verify, "<live .786 directional pr
         "if stage_index>=26:\n                    dispatch(state,tape,pool,workers)",
     "if stage_index==26:\n            raise CheckpointReached":
         "if stage_index==STOP_STAGE:\n            raise CheckpointReached",
+    "        claim=(str(Q.from_float(stage": (
+        "        if stage_index==112 and STOP_STAGE==112:\n"
+        "            checkpoint={key:stage[key] for key in interval.STATE_FIELDS}\n"
+        "            checkpoint.update(bank=captured['bank'], spectrum=captured['spectrum'])\n"
+        "            terminal112.matched_replay(checkpoint)\n"
+        "            raise CheckpointReached\n"
+        "        claim=(str(Q.from_float(stage"),
     "high.singleton.stage_limit(28)": "high.singleton.stage_limit(STOP_STAGE+2)",
     "if consumed!=[record[0] for record in SCOPES]:": "if tuple(consumed)!=STAGES:",
     "Complete directed .786 prefix through stage26": "Complete directed .786 prefix through stage",
 })
-verify.__globals__["dispatch"] = dispatch
+verify.__globals__.update(dispatch=dispatch, terminal112=terminal112)
 
 
 def read_receipt(checker):
@@ -56,12 +65,12 @@ def read_receipt(checker):
 def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--workers", type=int, default=3)
-    parser.add_argument("--through", type=int, choices=(64,72,80,88), default=88)
+    parser.add_argument("--through", type=int, choices=(64,72,80,88,100,112), default=100)
     args = parser.parse_args()
     if args.workers < 1:
         parser.error("Choose at least one support worker")
     records = read_receipt(early)["records"] + read_receipt(later)["records"]
-    sources = (stage47, stage57, stage64, stage72, stage80, stage88)[:(64,72,80,88).index(args.through)+3]
+    sources = (stage47, stage57, stage64, stage72, stage80, stage88, stage100)[:(64,72,80,88,100).index(min(args.through,100))+3]
     records.extend(read_receipt(source)["record"] for source in sources)
     count = len(records)
     expected = tuple(zip(STAGES[:count], EXPECTED_GAINS[:count]))
