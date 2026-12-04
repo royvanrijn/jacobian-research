@@ -32121,6 +32121,58 @@
           "review_status": "internal_only",
           "verification_note": "Exact calibration by the smoothed normal tensor, positive measure identities, rank and directed-flow classification, and an adaptive energy estimate on artificial compatible splits.",
           "replay_commands": []
+        },
+        {
+          "id": "PIS-THREE-CELL-SPATIALLY-SELECTIVE-COPY-EXCHANGE",
+          "title": "Spatial exchanges of Gaussian copies give joint Hermite inversion tests",
+          "scope": "A swap of two independent copies on a symmetric spatial event preserves each label mass and gives an exact antisymmetric Mehler-wedge comparison. Every actual balanced three-cell maximizer satisfies the finite Hermite inversion and squared head constraints. Centroid sorting strictly improves W1 at every nonsimplex maximizer with a common positive margin on each compact band, with a possible cost in higher Hermite degrees. At 3/4 a compact ranked swap improves an explicit balanced winner-stationary three-ring source by more than 57/100000.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_SPATIALLY_SELECTIVE_BLOCK_EXCHANGE.md",
+          "checker": "plurality-stability/check_three_cell_selective_block_exchange.py",
+          "artifact_hash": "sha256:fb08be4f4420be7d2041c093a80f1e1985eff11f4cb4505742a83a3a368649d5",
+          "evidence": [],
+          "proof_type": "written proof and directed Arb scalar replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Exact antisymmetric decomposition and compact active-rank rigidity; directed Gaussian Hermite and Laguerre interval quadrature on the stationary fixture.",
+          "replay_commands": [
+            ".venv/bin/python research/plurality-stability/check_three_cell_selective_block_exchange.py"
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-BORELL-OBSERVATION-SCHEDULE-OBSTRUCTION",
+          "title": "Varying the Borell observation correlation has a sharp fixed-input scale",
+          "scope": "The joint two-correlation Borell value has an exact observation derivative and an exact dissipation along a variable observation path. With t=exp(-2s), the late simplex value ordering eventually holds for every fixed nonsimplex input precisely if (lambda-rho)/t tends to infinity. A compact equal-width radial twist gives the reverse ordering on any bounded-ratio sequence. For actual nonsimplex maximizers on any compact correlation band, a sufficiently large bounded multiple of t restores uniform late strict value and derivative ordering. For uniformity over all inputs, a moving compact twist reverses the order along any late sequence with observation limit below the explicit scaled-cone threshold Lambda_*(rho)>rho. Directed scalar bounds show Lambda_*(rho)>rho+(1-rho)/20 for rho in [39/50,1).",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_BORELL_OBSERVATION_SCHEDULE.md",
+          "checker": "plurality-stability/check_three_cell_borell_scaled_ray.py",
+          "artifact_hash": "sha256:aae20c0e062e02b726968fcb6f0e892aa51687a1186d3902064f243d4e79fac8",
+          "evidence": [],
+          "proof_type": "written proof and directed Arb scalar replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Exact Price derivative, first- and second-Hermite asymptotics, and radial twist realized by ordinary partitions. The directed scalar bounds certify the positive margin on the indicated band.",
+          "replay_commands": [
+            ".venv/bin/python research/plurality-stability/check_three_cell_borell_scaled_ray.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Width of the scaled-ray late-observation reversal band",
+              "sense": "lower",
+              "expression": "(1-rho)/20",
+              "domain": "Late uniform Borell comparison of balanced ordinary planar three-cell partitions",
+              "parameters": {
+                "rho": "[39/50,1)"
+              },
+              "units": "correlation"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -354105,6 +354157,16 @@
             "path": "plurality-stability/THREE_CELL_MAXIMIZER_TAGGED_SURFACE_COMPACTNESS.md",
             "sha256": "a5d83c76272e1efc36e5fc83733df9c5eb5fcc099ae143833951646316ad3d01",
             "locator": "Calibrated surface limits, quantitative tag tests and sharpness on a dormant wall, TS1–TS7, TQ1–TQ3 and TW1–TW4"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SPATIALLY_SELECTIVE_BLOCK_EXCHANGE.md",
+            "sha256": "f3ac61060a5abf4810f73d4b4f15c22c9e3decfc738b7d83cefb4640977d61c0",
+            "locator": "Symmetric copy exchange and exact filtered and centroid inversions, SX1–SX3; compact directed fixture at 3/4"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_BORELL_OBSERVATION_SCHEDULE.md",
+            "sha256": "fdf169667f8e6b7ecb465d64a0f875c62b5f6a46cfd83d6617cf4d38bed91a0a",
+            "locator": "Exact observation derivative, fixed-input critical scale, and moving radial twists"
           }
         ],
         "next_action": "Continue the lower comparison with verified live supports and apply SX1 to complete endpoint reserves. For the middle band, use the affine trace sorting cut and cubic score-controlled support comparison on the same assignment as the signed ray energy, including nonhemispheric candidates. For the high-rate comparison, use the first angular compatibility deficit and negative centered mass correction to address unequal radial widths."
@@ -369124,7 +369186,7 @@
         "id": "GAP-PIS-THREE-CELL-COMPACT-SELECTIVE-RESAMPLING-RIGIDITY",
         "kind": "gap",
         "title": "Selective Gaussian lifts at nonsimplex maximizers",
-        "scope": "Find for each hypothetical nonsimplex balanced planar maximizer at an unresolved positive correlation a genuine compact balanced auxiliary edit with stability at least its input stability. Full active rank would contradict global optimality in dimension three. Fiberwise and common-Gram cuts hold for maximizers, and the two-axis disk fixture passes all those directional cuts on both axes. The disk counterexample passes the infinitesimal tests on every axis for rho>=3/4, although some oblique fiber pairs gain at a finite angle. A localized exact second-variation comparison forces a nonsimplex maximizer to have cross-interface oriented normal correlation above 1/2 on a positive product surface set.",
+        "scope": "Find for each hypothetical nonsimplex balanced planar maximizer at an unresolved positive correlation a genuine compact balanced auxiliary edit with stability at least its input stability. Full active rank would contradict global optimality in dimension three. Fiberwise and common-Gram cuts hold for maximizers, and the two-axis disk fixture passes all those directional cuts on both axes. The disk counterexample passes the infinitesimal tests on every axis for rho>=3/4, although some oblique fiber pairs gain at a finite angle. A localized exact second-variation comparison forces a nonsimplex maximizer to have cross-interface oriented normal correlation above 1/2 on a positive product surface set. Symmetric two-copy swaps force finite Hermite inversion inequalities and strictly improve the centroid energy of any actual nonsimplex maximizer. The higher-degree comparison remains open. A compact swap has strictly positive total gain on the directed stationary ring fixture at rate 3/4.",
         "status": "open",
         "topic": "moments",
         "origin": "internal",
@@ -369151,6 +369213,11 @@
             "path": "plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md",
             "sha256": "576a8d98b47dca842312b746802f2301350f904891f3e289ae812b758d1668f0",
             "locator": "Label-plane surface interaction, centered and effective finite-arm comparisons, and common-endpoint restriction, LO5–LO11"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SPATIALLY_SELECTIVE_BLOCK_EXCHANGE.md",
+            "sha256": "f3ac61060a5abf4810f73d4b4f15c22c9e3decfc738b7d83cefb4640977d61c0",
+            "locator": "Symmetric copy exchange and exact filtered and centroid inversions, SX1–SX3; compact directed fixture at 3/4"
           }
         ],
         "next_action": "Use actual maximizer geometry together with multiple directions or spatially supported recombinations to force a nondecreasing lift. Test proposed all-axis implications on concrete ordinary partitions."
@@ -369159,7 +369226,7 @@
         "id": "GAP-PIS-THREE-CELL-JOINT-BORELL-INTEGRATED-COMPARISON",
         "kind": "gap",
         "title": "Sharp integrated three-cell Borell comparison on a common history",
-        "scope": "Compare the joint Borell path integrals sharply with the simplex, or force an interior violation of the exact averaged stack inequality at every hypothetical nonsimplex rightmost contact. Timewise dissipation, a late-tail comparison, and independent posterior mass minimization have ordinary or conditional obstructions. The full averaged stack value can reverse twice at every interior correlation for ordinary compact facet perturbations arbitrarily near the simplex. Both smoothed values can increase throughout any compact positive-time window while true stability decreases, and nonnegative finite-horizon time averaging still fails for ordinary inputs under the integrability hypothesis of FH1–FH3. The open comparison must use actual maximizing hypotheses. Conditional-mass optimization at an adaptive common stopping time has a strict gap at the tripod, and endpoint averaging can amplify or suppress centered conditional energy.",
+        "scope": "Compare the joint Borell path integrals sharply with the simplex, or force an interior violation of the exact averaged stack inequality at every hypothetical nonsimplex rightmost contact. Timewise dissipation, a late-tail comparison, and independent posterior mass minimization have ordinary or conditional obstructions. The full averaged stack value can reverse twice at every interior correlation for ordinary compact facet perturbations arbitrarily near the simplex. Both smoothed values can increase throughout any compact positive-time window while true stability decreases, and nonnegative finite-horizon time averaging still fails for ordinary inputs under the integrability hypothesis of FH1–FH3. The open comparison must use actual maximizing hypotheses. Conditional-mass optimization at an adaptive common stopping time has a strict gap at the tripod, and endpoint averaging can amplify or suppress centered conditional energy. An observation offset smaller than a divergent multiple of exp(-2s) cannot give the correct late order for all fixed inputs. Moving twists rule out uniform late ordering for any observation path tending to rho.",
         "status": "open",
         "topic": "moments",
         "origin": "internal",
@@ -369191,6 +369258,11 @@
             "path": "plurality-stability/THREE_CELL_STOPPED_REVEAL_COMPATIBILITY.md",
             "sha256": "22e6fa13d18327d3bc1010f6adcc3fa9c59e7750c34c14e02e39c94d0d66b601",
             "locator": "Stopped Brownian reveals, endpoint consistency and the Hermite projection ratio, SR1–SR9"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_BORELL_OBSERVATION_SCHEDULE.md",
+            "sha256": "fdf169667f8e6b7ecb465d64a0f875c62b5f6a46cfd83d6617cf4d38bed91a0a",
+            "locator": "Exact observation derivative, fixed-input critical scale, and moving radial twists"
           }
         ],
         "next_action": "Use one endpoint partition to relate earlier and later time contributions or characterize the possible interior crossing of the full three-order stack trajectories."
@@ -586183,6 +586255,41 @@
           "path": "plurality-stability/THREE_CELL_MAXIMIZER_TAGGED_SURFACE_COMPACTNESS.md",
           "sha256": "a5d83c76272e1efc36e5fc83733df9c5eb5fcc099ae143833951646316ad3d01",
           "locator": "Calibrated surface limits, quantitative tag tests and sharpness on a dormant wall, TS1–TS7, TQ1–TQ3 and TW1–TW4"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-SPATIALLY-SELECTIVE-COPY-EXCHANGE",
+        "premises": [
+          "PIS-THREE-CELL-MAXIMIZER-FULL-ACTIVE-RANK",
+          "PIS-THREE-CELL-CONVEX-OR-CONICAL-MAXIMIZER-RIGIDITY",
+          "PIS-THREE-CELL-FINITE-RECTANGULAR-RECOMBINATION-STRICTNESS",
+          "PIS-INTERFACE-KERNEL-IMPLIES-MEASURABLE-LOCAL-GROWTH",
+          "PIS-THREE-CELL-ALL-CORRELATION-INTERFACE-GAP"
+        ],
+        "conclusion": "PIS-THREE-CELL-SPATIALLY-SELECTIVE-COPY-EXCHANGE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SPATIALLY_SELECTIVE_BLOCK_EXCHANGE.md",
+          "sha256": "f3ac61060a5abf4810f73d4b4f15c22c9e3decfc738b7d83cefb4640977d61c0",
+          "locator": "Symmetric copy exchange and exact filtered and centroid inversions, SX1–SX3; compact directed fixture at 3/4"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-BORELL-OBSERVATION-SCHEDULE-OBSTRUCTION",
+        "premises": [
+          "PIS-THREE-CELL-TWO-CORRELATION-BORELL-REVEAL",
+          "PIS-THREE-CELL-BORELL-LATE-DISSIPATION-REVERSAL",
+          "PIS-INTERFACE-KERNEL-IMPLIES-MEASURABLE-LOCAL-GROWTH",
+          "PIS-THREE-CELL-ALL-CORRELATION-INTERFACE-GAP"
+        ],
+        "conclusion": "PIS-THREE-CELL-BORELL-OBSERVATION-SCHEDULE-OBSTRUCTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_BORELL_OBSERVATION_SCHEDULE.md",
+          "sha256": "fdf169667f8e6b7ecb465d64a0f875c62b5f6a46cfd83d6617cf4d38bed91a0a",
+          "locator": "Exact observation derivative, fixed-input critical scale, and moving radial twists"
         }
       }
     ],
@@ -943595,6 +943702,128 @@
             }
           ],
           "explanation": "For actual balanced planar maximizers converging strongly with correlations in an interior compact band, weak tagged-surface limits have no excess off the true interfaces and no within-tag normal cancellation. Excess consists solely of splitting a true interface through a dormant third label with strictly intermediate collinear score gradient. Hence tags converge locally off dormant walls and in the central disk where dormant arcs are excluded. Angle penalties relative to a finite-perimeter comparison are bounded by half the correlation derivative energy of the labelled mismatch. On abstract compatible dormant splits the adaptive energy can stay unchanged."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_SPATIALLY_SELECTIVE_BLOCK_EXCHANGE.md",
+          "sha256": "f3ac61060a5abf4810f73d4b4f15c22c9e3decfc738b7d83cefb4640977d61c0",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-SPATIALLY-SELECTIVE-COPY-EXCHANGE"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-MAXIMIZER-FULL-ACTIVE-RANK",
+            "PIS-THREE-CELL-CONVEX-OR-CONICAL-MAXIMIZER-RIGIDITY",
+            "PIS-THREE-CELL-FINITE-RECTANGULAR-RECOMBINATION-STRICTNESS",
+            "PIS-INTERFACE-KERNEL-IMPLIES-MEASURABLE-LOCAL-GROWTH",
+            "PIS-THREE-CELL-ALL-CORRELATION-INTERFACE-GAP"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-COMPACT-SELECTIVE-RESAMPLING-RIGIDITY",
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [
+            {
+              "locator": "Symmetric copy exchange and exact filtered and centroid inversions, SX1–SX3; compact directed fixture at 3/4",
+              "nodes": [
+                "PIS-THREE-CELL-SPATIALLY-SELECTIVE-COPY-EXCHANGE"
+              ]
+            }
+          ],
+          "explanation": "A swap of two independent copies on a symmetric spatial event preserves each label mass and gives an exact antisymmetric Mehler-wedge comparison. Every actual balanced three-cell maximizer satisfies the finite Hermite inversion and squared head constraints. Centroid sorting strictly improves W1 at every nonsimplex maximizer with a common positive margin on each compact band, with a possible cost in higher Hermite degrees. At 3/4 a compact ranked swap improves an explicit balanced winner-stationary three-ring source by more than 57/100000."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_selective_block_exchange.py",
+          "sha256": "fb08be4f4420be7d2041c093a80f1e1985eff11f4cb4505742a83a3a368649d5",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SPATIALLY-SELECTIVE-COPY-EXCHANGE"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-MAXIMIZER-FULL-ACTIVE-RANK",
+            "PIS-THREE-CELL-CONVEX-OR-CONICAL-MAXIMIZER-RIGIDITY",
+            "PIS-THREE-CELL-FINITE-RECTANGULAR-RECOMBINATION-STRICTNESS",
+            "PIS-INTERFACE-KERNEL-IMPLIES-MEASURABLE-LOCAL-GROWTH",
+            "PIS-THREE-CELL-ALL-CORRELATION-INTERFACE-GAP"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-COMPACT-SELECTIVE-RESAMPLING-RIGIDITY"
+          ],
+          "statements": [],
+          "explanation": "Arb verification of the priced winner equations and the positive exchanged Hermite head margin at rate 3/4."
+        },
+        {
+          "path": "plurality-stability/explore_three_cell_selective_block_exchange.py",
+          "sha256": "3554fb057c58b9f32c3118783781bcf946101dbd0afe4e5d4fd977f8e612bd0f",
+          "role": "exploration",
+          "claims": [
+            "PIS-THREE-CELL-SPATIALLY-SELECTIVE-COPY-EXCHANGE"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-COMPACT-SELECTIVE-RESAMPLING-RIGIDITY"
+          ],
+          "statements": [],
+          "explanation": "Exploratory paired scrambled Sobol scan of fixed copy exchange choices on four planar partitions."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_BORELL_OBSERVATION_SCHEDULE.md",
+          "sha256": "fdf169667f8e6b7ecb465d64a0f875c62b5f6a46cfd83d6617cf4d38bed91a0a",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-BORELL-OBSERVATION-SCHEDULE-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-TWO-CORRELATION-BORELL-REVEAL",
+            "PIS-THREE-CELL-BORELL-LATE-DISSIPATION-REVERSAL",
+            "PIS-INTERFACE-KERNEL-IMPLIES-MEASURABLE-LOCAL-GROWTH",
+            "PIS-THREE-CELL-ALL-CORRELATION-INTERFACE-GAP"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-JOINT-BORELL-INTEGRATED-COMPARISON",
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [
+            {
+              "locator": "Exact observation derivative, fixed-input critical scale, and moving radial twists",
+              "nodes": [
+                "PIS-THREE-CELL-BORELL-OBSERVATION-SCHEDULE-OBSTRUCTION"
+              ]
+            }
+          ],
+          "explanation": "The joint two-correlation Borell value has an exact observation derivative and an exact dissipation along a variable observation path. With t=exp(-2s), the late simplex value ordering eventually holds for every fixed nonsimplex input precisely if (lambda-rho)/t tends to infinity. A compact equal-width radial twist gives the reverse ordering on any bounded-ratio sequence. For actual nonsimplex maximizers on any compact correlation band, a sufficiently large bounded multiple of t restores uniform late strict value and derivative ordering. For uniformity over all inputs, a moving compact twist reverses the order along any late sequence with observation limit below the explicit scaled-cone threshold Lambda_*(rho)>rho. Directed scalar bounds show Lambda_*(rho)>rho+(1-rho)/20 for rho in [39/50,1)."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_borell_scaled_ray.py",
+          "sha256": "aae20c0e062e02b726968fcb6f0e892aa51687a1186d3902064f243d4e79fac8",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-BORELL-OBSERVATION-SCHEDULE-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-TWO-CORRELATION-BORELL-REVEAL",
+            "PIS-THREE-CELL-BORELL-LATE-DISSIPATION-REVERSAL",
+            "PIS-INTERFACE-KERNEL-IMPLIES-MEASURABLE-LOCAL-GROWTH",
+            "PIS-THREE-CELL-ALL-CORRELATION-INTERFACE-GAP"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-JOINT-BORELL-INTEGRATED-COMPARISON"
+          ],
+          "statements": [],
+          "explanation": "Six directed Gaussian integrals and rational inequalities prove the uniform scaled-ray reversal margin on rho in [39/50,1)."
+        },
+        {
+          "path": "plurality-stability/explore_three_cell_borell_scaled_ray.py",
+          "sha256": "5567dec31a21a32998ba3f84aa2940ccd02c82fee1c861cc80fda554e1e70ac4",
+          "role": "exploration",
+          "claims": [
+            "PIS-THREE-CELL-BORELL-OBSERVATION-SCHEDULE-OBSTRUCTION"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-JOINT-BORELL-INTEGRATED-COMPARISON"
+          ],
+          "statements": [],
+          "explanation": "Floating-point one-dimensional scaled-ray threshold screen."
         }
       ]
     },

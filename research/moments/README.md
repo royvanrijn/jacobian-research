@@ -1516,6 +1516,8 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Nearby triples force a small bounded component and a separate source | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEARBY_JUNCTION_LENS.md) |
 | First-moment control of finite Hermite gains has a sharp parity condition | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HERMITE_MULTIPLIER_FIRST_MOMENT.md) |
 | Surface convergence of actual maximizers detects only calibrated dormant splits | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MAXIMIZER_TAGGED_SURFACE_COMPACTNESS.md) |
+| Spatial exchanges of Gaussian copies give joint Hermite inversion tests | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SPATIALLY_SELECTIVE_BLOCK_EXCHANGE.md) |
+| Varying the Borell observation correlation has a sharp fixed-input scale | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BORELL_OBSERVATION_SCHEDULE.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
