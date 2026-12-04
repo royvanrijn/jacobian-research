@@ -76,8 +76,8 @@ For the reference score contrast, use three lower bounds:
  U_{ij}^T(z,t)&\ge\tfrac12-2\overline\Phi(at/\sigma_a).
  \end{split}
 \]
-The first two use the reflected pair integral, as in
-(ECP2) and (FD4). The last follows from the two
+The first two use the reflected pair integral displayed
+in the [balanced winner estimate](THREE_CELL_BALANCED_WINNER_DEPTH.md). The last follows from the two
 halfspace descriptions of \(T_i\), with its other signed
 distance nonnegative, and the opposite halfspace for
 \(T_j\).
@@ -111,8 +111,11 @@ For example the reference sector centroid length is
 \(\sqrt3/(2\sqrt{2\pi})\), and the two differences
 of the centroid columns form an angle of \(60^\circ\).
 The reference pair-map Hessian norm is at most
-\(2b^2/\sigma_b^2\), by the Gaussian second derivative
-estimate in (ECP2).
+\(2b^2/\sigma_b^2\). In unit directions \(v,w\), each
+contrast inserts the conditional Gaussian multiplier
+\(Z\cdot v\,Z\cdot w-v\cdot w\), of squared expectation
+at most two. The two contrast coordinates together cost
+the stated factor two.
 
 On \(B_{.01}\), (BC4a) and this Hessian bound give
 \(\|I-J_0^{-1}DF\|<.12\).

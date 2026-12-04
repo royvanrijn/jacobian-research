@@ -19,4 +19,4 @@ Each upper bound is strictly below \(9/4\). The high-amplitude proof uses the tw
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_late_signed_sine_gains.py
 ~~~
 
-The statements are conditional on the supplied live stage data. A bootstrap dispatch can check that data against the receipt before applying the respective gain. These checks do not establish a terminal norm comparison.
+The statements are conditional on the supplied live stage data. A bootstrap dispatch can check that data against the receipt before applying the respective gain. The terminal comparison at \(1561/2000\) uses the [full live history](THREE_CELL_PROFILE_REFLECTED_JOIN_7805.md).

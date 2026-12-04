@@ -1288,7 +1288,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Suspended replay: The full profile-sensitive interval comparison extends the adjoining three-cell cover | Partial result | open | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_INTERVAL.md) |
 | The unrestricted direct three-cell comparison reaches 3069/4000 | Internal result | open | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_INTERVAL.md) |
 | Balanced low-influence three-candidate plurality attains the limiting optimum through 3069/4000 | Internal result | open | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_INTERVAL.md) |
-| A uniform curvature bound joins nearby relative aligned-arc certificates | Internal result | open | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_COMPARISON.md) |
+| A uniform curvature bound joins nearby relative aligned-arc certificates | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_COMPARISON.md) |
 | Exact normal projection gives a larger local energy basin | Internal result | proved | [Source](../plurality-stability/LOCAL_GAUSSIAN_SCORE_WINNER_RIGIDITY.md) |
 | Exact Mehler norms reduce the relative compact-core cutoff | Internal result | proved | [Source](../plurality-stability/LOCAL_GAUSSIAN_SCORE_WINNER_RIGIDITY.md) |
 | Gaussian-weighted blended centers give a stronger explicit near-one localization bound | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_SHARP_WEIGHTED_BLEND_PACKING.md) |
@@ -1307,7 +1307,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Suspended replay: The mean-capped interval comparison reaches 1541/2000 | Partial result | open | [Source](../plurality-stability/THREE_CELL_MEAN_CAPPED_SINE_FLOOR.md) |
 | Unrestricted balanced three-cell simplex optimality and uniqueness through 1541/2000 | Internal result | open | [Source](../plurality-stability/THREE_CELL_MEAN_CAPPED_SINE_FLOOR.md) |
 | Suspended replay: The coupled sine comparison proves simplex optimality and uniqueness at 31/40 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_LARGER_RESERVE.md) |
-| Explicit endpoint reserves suffice for two adjacent correlation joins | Internal result | open | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_COMPARISON.md) |
+| Explicit endpoint reserves suffice for two adjacent correlation joins | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_COMPARISON.md) |
 | Suspended replay: Both endpoint profile comparisons retain the relative reserve 1/500 | Partial result | open | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_LARGER_RESERVE.md) |
 | The enlarged endpoint reserves certify the entire intervening band | Internal result | open | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_LARGER_RESERVE.md) |
 | Unrestricted balanced three-cell simplex optimality and uniqueness through 31/40 | Internal result | open | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_LARGER_RESERVE.md) |
@@ -1318,8 +1318,8 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Suspended replay: The stronger priced comparison gives a relative radial reserve of 1/400 at 39/50 | Partial result | open | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_78_STRONG_RESERVE.md) |
 | The strong 39/50 reserve pays the curvature cost of a possible join to 157/200 | Internal result | open | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_78_STRONG_RESERVE.md) |
 | The corrected full priced comparison proves simplex optimality at 39/50 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_78.md) |
-| A signed and reflected curvature bound joins the two relative anchors through 39/50 | Internal result | open | [Source](../plurality-stability/THREE_CELL_SHARP_REFLECTED_CURVATURE.md) |
-| Corrected global balanced three-cell simplex optimality through 39/50 | Internal result | open | [Source](../plurality-stability/THREE_CELL_PROFILE_REFLECTED_JOIN_775.md) |
+| A signed and reflected curvature bound joins the two relative anchors through 39/50 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_REFLECTED_CURVATURE.md) |
+| Corrected global balanced three-cell simplex optimality through 39/50 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_REFLECTED_JOIN_775.md) |
 | The actual annular crossing tolerance permits a shorter launch and widens the exact near-one interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_LAUNCH_FORCE_MARGIN.md) |
 | Joint Gaussian score-cycle bounds exclude neighborhoods of all nonsimplex two-annulus grid colorings | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BALANCED_COMPRESSED_WINNERS.md) |
 | A joint conditional centroid penalty reduces the compatible compact-core Hermite cutoffs | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONDITIONAL_CENTROID_PENALTY.md) |
@@ -1370,7 +1370,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | The exact reflected score floor improves the fully composed near-one simplex interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_TAPERED_SHELL.md) |
 | Corrected relative radial reserve 1/500 at 31/40 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_SINE_LARGER_RESERVE.md) |
 | Corrected reflected continuation proves global simplex optimality through 1531/2000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_REFLECTED_JOIN_7655.md) |
-| Balanced score winners have sharper core depth and a very-far contraction | Internal result | open | [Source](../plurality-stability/THREE_CELL_BALANCED_WINNER_DEPTH.md) |
+| Balanced score winners have sharper core depth and a very-far contraction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BALANCED_WINNER_DEPTH.md) |
 | Relative exterior control reduces the finite core at intermediate correlations | Internal result | open | [Source](../plurality-stability/THREE_CELL_EXACT_KERNEL_CORE_PILOT.md) |
 | Shallow core transfers strictly lose at correlations from 0.90 to 0.91 | Internal result | open | [Source](../plurality-stability/THREE_CELL_SHALLOW_TRANSFER_RIGIDITY.md) |
 | Exact adjusted line traces preclude nearby exterior defects | Internal result | open | [Source](../plurality-stability/THREE_CELL_SIGNED_EXTERIOR_SUPPORT_TRACE.md) |
@@ -1386,15 +1386,18 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | An affine seed inside a rough collar reduces the near-one launch radius | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_AFFINE_SEED_LAUNCH.md) |
 | Stronger phase density and price bounds widen the unrestricted near-one interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_DENSITY_CUTOFF.md) |
 | Joint spectral pricing closes the supplied stage-51 radial comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_SIGNED_SINE_PRICING.md) |
-| Exact Gaussian scores give a complete three-arm winner chart in B4 | Internal result | open | [Source](../plurality-stability/THREE_CELL_COMPACT_WINNER_CHART.md) |
-| Spectator halfspaces and a unique triple for nearby balanced score winners | Internal result | open | [Source](../plurality-stability/THREE_CELL_SPECTATOR_HALFSPACE.md) |
-| Nearby global Gaussian maximizers have connected cells and one polar tripod | Internal result | open | [Source](../plurality-stability/THREE_CELL_GLOBAL_POLAR_CHART.md) |
+| Exact Gaussian scores give a complete three-arm winner chart in B4 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMPACT_WINNER_CHART.md) |
+| Spectator halfspaces and a unique triple for nearby balanced score winners | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SPECTATOR_HALFSPACE.md) |
+| Nearby global Gaussian maximizers have connected cells and one polar tripod | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_POLAR_CHART.md) |
 | Balanced stationary binary exteriors can lack a limiting direction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BINARY_TAIL_DIRECTION_OBSTRUCTION.md) |
 | Four complete late sine gain covers at 0.7805 and 0.784 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LATE_SIGNED_SINE_GAINS.md) |
-| Directed polar interface comparison excludes every nearby nonsimplex maximizer | Internal result | open | [Source](../plurality-stability/THREE_CELL_POLAR_INTERFACE_COMPARISON.md) |
+| Directed polar interface comparison excludes every nearby nonsimplex maximizer | Internal result | proved | [Source](../plurality-stability/THREE_CELL_POLAR_INTERFACE_COMPARISON.md) |
 | Translation pressure and a shorter binary seed widen unrestricted near-one optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_TRANSLATED_PRESSURE.md) |
-| A radial partition of unity localizes the exact transfer comparison | Internal result | open | [Source](../plurality-stability/THREE_CELL_RELATIVE_RADIAL_CUTOFF.md) |
+| A radial partition of unity localizes the exact transfer comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RELATIVE_RADIAL_CUTOFF.md) |
 | Factoring the binary support estimate widens unrestricted near-one optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_FACTORED_BINARY_SUPPORT.md) |
+| The Gaussian energy of exterior label transfers is controlled by their score regret | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXACT_KERNEL_CORE_PILOT.md) |
+| Corrected live radial replay proves the 1561/2000 singleton | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_REFLECTED_JOIN_7805.md) |
+| A reflected chord extends global three-cell simplex optimality through 1561/2000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_REFLECTED_JOIN_7805.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 

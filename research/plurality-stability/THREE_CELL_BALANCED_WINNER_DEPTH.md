@@ -60,14 +60,32 @@ this gives
 The three directed pressure constants in the table are strict
 upper bounds for this bracket.
 
-For a misassigned point \(x\in T_i\cap A_j\), use the exact
-reference gap lower bound \(c_{1/10}\min(t,1/10)\) from
-[(DT1)](THREE_CELL_LAYERED_TRANSFER_BASIN.md), uniformly for
-\(r\ge9/10\). On \(B_2\), the actual winner rule bounds the gap
+For \(x=(z,t)\in T_i\), the two scores of the reflected
+reference pair admit the exact contrast
+\[
+ U_i^T(z,t)-U_j^T(z,t)=
+ \int_0^\infty [p_{\sigma}(u-rt)-p_{\sigma}(u+rt)]
+                     \Phi((rz+u/\sqrt3)/\sigma)\,du ,
+ \qquad \sigma=\sqrt{1-r^2}.
+\]
+Here \(p_\sigma\) is the centered normal density of variance
+\(\sigma^2\). The source sector is \(u\ge0,\ z\ge-u/\sqrt3\),
+and reflection negates its normal coordinate. For \(u\ge rt\)
+the factor \(\Phi\) is at least \(1/2\), since \(z\ge-t/\sqrt3\).
+The density difference is nonnegative, so the resulting lower
+bound is \(g_r(t)=[\Phi(2rt/\sigma)-1/2]/2\).
+When \(z\ge0\), keep the full integral and instead use
+the factor lower bound \(\Phi(rz/\sigma)\). This gives
+\(\Phi(rz/\sigma)[2\Phi(rt/\sigma)-1]\).
+
+For a misassigned point \(x\in T_i\cap A_j\) with \(r\ge9/10\),
+concavity and monotonicity of \(g_{9/10}\) give the depth
+bound \(10g_{9/10}(1/10)\min(t,1/10)\).
+On \(B_2\), the actual winner rule bounds the gap
 from above by \([P+\exp(2)/(1-b^2)]D\), where \(P\) is the corresponding
 pressure coefficient in the table. At \(D\le3/200000\), this
 quantity is below the lower gap at \(t=1/10\). Dividing by
-\(c_{1/10}\) yields the listed depths. For example, on
+\(10g_{9/10}(1/10)\) yields the listed depths. For example, on
 \([9/10,91/100]\) and \(D\le7/75000000\), every transfer in
 \(B_2\) lies in the shallow strip of depth \(7/10^6\) used by
 the layered comparison. The bound gives additional assignment masks
