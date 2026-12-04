@@ -1518,6 +1518,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | The arm stress bound and contracted phase recurrence exclude distant genuine junctions | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md) |
 | Stopped Gaussian reveals preserve an endpoint compatibility obstruction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STOPPED_REVEAL_COMPATIBILITY.md) |
 | A fixed relative slope bound extends the certified interval beyond 393/500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FIXED_ANCHOR_CONTINUATION_786.md) |
+| A two-strip slope bound extends the balanced simplex interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_STRIP_SLOPE_786.md) |
 | Nearby triples force a small bounded component and a separate source | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEARBY_JUNCTION_LENS.md) |
 | First-moment control of finite Hermite gains has a sharp parity condition | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HERMITE_MULTIPLIER_FIRST_MOMENT.md) |
 | Surface convergence of actual maximizers detects only calibrated dormant splits | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MAXIMIZER_TAGGED_SURFACE_COMPACTNESS.md) |
@@ -1556,7 +1557,9 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Raw-conditioned angular comparison at 197/250 covers modal amplitude through 3/40 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE66_RAW_BINNED_ANGULAR_TERMINAL.md) |
 | A wide-cube certificate excludes stage-74 amplitudes from 3/40 through 2/25 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE74_WIDE_ANGULAR_TERMINAL.md) |
 | Directed modal transport joins the low endpoint branch through 2/25 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE74_MODAL_TRANSFER.md) |
+| The stage-74 endpoint comparison extends through amplitude 21/250 | Internal result | open | [Source](../plurality-stability/THREE_CELL_STAGE74_WIDE_ANGULAR_EXTENSION.md) |
 | Shared finite-circle bounds converge at a uniform rate for measurable profiles | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EMPIRICAL_ANGULAR_BOUNDS.md) |
+| Shared finite-circle transfer bounds have relative error in simplex score regret | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RELATIVE_EMPIRICAL_TRANSFER.md) |
 | The first-mode cap-Gram fidelity is exact on a wider circular width cube | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
