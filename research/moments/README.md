@@ -1386,6 +1386,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | An affine seed inside a rough collar reduces the near-one launch radius | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_AFFINE_SEED_LAUNCH.md) |
 | Stronger phase density and price bounds widen the unrestricted near-one interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_DENSITY_CUTOFF.md) |
 | Joint spectral pricing verifies signed radial branches using one residual metric | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_SIGNED_SINE_PRICING.md) |
+| Exact Gaussian scores give a complete three-arm winner chart in B4 | Internal result | open | [Source](../plurality-stability/THREE_CELL_COMPACT_WINNER_CHART.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 
