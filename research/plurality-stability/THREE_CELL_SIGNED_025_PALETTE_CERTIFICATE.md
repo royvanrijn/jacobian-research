@@ -163,6 +163,80 @@ Gaussian changed mass at most \(2\delta\). The stability cost
 is at most \(4\delta\) by coupling the two observations.
 Strict comparison follows for \(4\delta<(2/625)\int_B D_*d\nu\).
 
+## A relative width neighborhood
+
+The same certificate controls perturbations concentrated at
+small radii, where its lower row can vanish linearly.
+For a balanced width profile \(p\), write \(F_i\) for the
+concentric centered arc indicators with widths \(p_i(R)\).
+The arc envelope is \(\mathcal S_r(p)=\sum_i\langle F_i,T_rF_i\rangle\).
+Let \(\Pi\) be radial projection and
+\(\|p\|_*^2=\int D_*|p|^2\,d\nu\).
+For arbitrary balanced widths \(p,q\) one has
+\[
+ \left|\mathcal S_r(p)-\mathcal S_r(q)\right|
+ \le 26\|p-q\|_*\|p+q-2p_*\|_*
+                  +48\int D_*\sum_i|p_i-q_i|\,d\nu.        \tag{SQ3}
+\]
+To see the radial bound, \(K_H\succeq 2(1/4)^2T_r^{\rm rad}\)
+by the nonnegative Bessel power coefficients in (SL1).
+The certificate checks \(D_*(R)\ge R/[6(1+R)]\) for \(R<4\)
+and \(D_*\ge1/6\) for \(R\ge4\). Thus
+\(\int D_*^{-1}d\nu\le6(1+\sqrt{\pi/2})<14\).
+With \(|\psi|\le7/10\), (SQ1) implies
+\[
+ \langle h,T_r^{\rm rad}h\rangle_\nu
+ \le 8\left(\frac{97}{125}+\frac{69}{200}
+                  \frac{49}{100}14\right)\|h\|_*^2
+ <26\|h\|_*^2\qquad\left(\int h\,d\nu=0\right).
+\]
+The two radial differences \(p-q\) and \(p+q-2p_*\) have
+ordinary mean zero in each label. Use Cauchy–Schwarz in the
+positive energy form, then sum over labels.
+
+For the angular difference write \(F_i'\) for the arcs of
+\(q_i\). Since \(\Pi\) commutes with the self-adjoint
+\(T_r\), the difference is
+\(\sum_i\langle F_i-F_i',T_r(I-\Pi)(F_i+F_i')\rangle\).
+The angular-mean-zero function in the last factor lies in
+\([-2,2]\) and integrates to zero against the centered
+Gaussian with covariance \((1-r^2)I\). The displaced
+Gaussian has total variation at most
+\(rR/\sqrt{2\pi(1-r^2)}\le R\) from that Gaussian, by the
+halfspace likelihood ratio and the bound \(\phi\le1/\sqrt{2\pi}\).
+Consequently its score is bounded by \(4\min(1,R)\).
+The width difference equals the angular measure of the arc
+difference, and \(\min(1,R)\le12D_*(R)\).
+This proves the second term of (SQ3).
+
+For the certified quarter-width template \(q\) and
+\(E_B=\int_B D_*\,d\nu>0\), it follows that any balanced
+widths \(p\) satisfying both
+\[
+ \|p-q\|_*\le\frac{\sqrt{E_B}}{25000},\qquad
+ \int D_*\sum_i|p_i-q_i|\,d\nu\le\frac{E_B}{25000}
+\]
+have strict simplex advantage. In fact
+\(\|q-p_*\|_*=\sqrt{E_B/8}\), and the right side of
+(SQ3) divided by \(E_B\) is at most
+\([26(1/\sqrt2+1/25000)+48]/25000<2/625\).
+
+If \(z\) and its support are fixed and \(\int z\,d\nu=0\),
+varying the magnitude \(b\) has a sharper radial cost.
+Relative to \(b_0=1/4\) the radial change is
+\(2(b^2-b_0^2)\langle z,T_r^{\rm rad}z\rangle\).
+The spectral bound
+\(2b_0^2\langle z,T_r^{\rm rad}z\rangle\le
+\langle z,K_Hz\rangle\le E_B\) and (SQ3)'s angular bound
+give an absolute total cost at most
+\[
+ |b-b_0|\left((b+b_0)/b_0^2+96\right)E_B
+ \le 106 |b-b_0|E_B\qquad(0<b\le1/3).
+\]
+Thus every ternary palette with
+\(|b-1/4|\le1/40000\) has strict comparison over the
+same full correlation band.
+
 ## Replay
 
 From the canonical checkout
