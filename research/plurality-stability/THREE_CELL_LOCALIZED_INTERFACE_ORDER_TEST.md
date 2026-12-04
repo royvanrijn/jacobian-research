@@ -557,145 +557,168 @@ local radius (LO10).
 ## Long arms and contraction of phases
 
 Fix a compact correlation band \(J=[l,u]\subset(0,1)\)
-and a ball radius \(D>0\). Suppose a planar partition has
-\(\mathcal L_r(A)\le\mathcal L_r(T)\) at \(r\in J\)
-and three disjoint fixed-tag arcs of length at least \(L\)
-from the origin, as in (LO6). There is a radius \(M\),
-depending on \(D,J\), such that
+and \(D>0\). Suppose a planar partition has
+\(\mathcal L_r(A)\le\mathcal L_r(T)\) for \(r\in J\)
+and three disjoint injective fixed-tag interface arcs of length
+at least \(L\ge3\), starting at \(a_i\). Let \(a\in\mathbb R^2\)
+satisfy \(|a|\le1\) and put
 \[
-  \sup_{M\le |z|\le rL}\min_i |A_i\cap B_D(z)|\longrightarrow0
-                    \qquad(L\to\infty) .                  \tag{LO12}
+ b=\max_i|a_i-a|,\qquad
+ \xi=|a|^2+b,\qquad
+ R_{\rm eff}=\min\{L,\sqrt{2\log(1/\xi)}\}.
 \]
-The inner measure is ordinary planar area. Convergence is
-uniform over the partitions and rates with the given
-hypotheses.
-
-For actual balanced maximizers, (PP2) puts uniformly
-positive area of all three labels in \(B_D(rx)\) at
-each genuine triple junction \(x\), for one fixed \(D\)
-on the band. Thus sufficiently long selected arms at a
-right contact leave no genuine triple junction with
-\(M/r\le |x|\le L\). If the shortest of three centered
-arms terminates at a genuine junction at length \(L\),
-its endpoint has radius at most \(L\), and the estimates
-below make its radius grow with \(L\).
-Consequently such a terminating arm has bounded length at
-a right contact. The bound uses the source area recurrence
-and the stress inequality directly.
-[Contracted source windows at triple points (PP2)](THREE_CELL_PRESSURE_CONTRACTION_PROPAGATION.md#contractive-recentering-and-isolated-ends)
-
-It suffices first to work on a subband with
-\(u<\sqrt{(1+l)/2}\), and then to use finitely many such subbands.
-Choose \(q\) strictly between \(\max(u,1/2)\) and
-\(\sqrt{(1+l)/2}\). Write \(G_r\)
-for the Gaussian joint density on the pair of physical endpoints.
-Discard interfaces outside the three selected arcs but retain
-their contribution as a nonnegative error \(E_{\rm ext}\).
-The comparison on the square \([0,L]^2\) in (LO6) and (LO7)
-gives the budget
+Interpret the logarithmic cutoff as infinite when \(\xi=0\),
+and assume \(\xi<1\). There is \(M=M(D)\) for which
 \[
-  E_{\rm self}+E_{\rm cross}+E_{\rm ext}
-        \le B_L:=18(2\pi\sqrt{1-u^2})^{-1}[1-\Phi(L)].       \tag{LO13}
+ \sup_{M\le |z|\le rR_{\rm eff}}\min_i |A_i\cap B_D(z)|
+               \longrightarrow0\quad(R_{\rm eff}\to\infty),
+                                                               \tag{LO12}
 \]
-Here \(E_{\rm self}\) is twice the integral of each arc's
-self density minus the matching straight-ray density,
-\(E_{\rm cross}\) is the corresponding summed cross-ray
-excess, and \(E_{\rm ext}\) contains all terms with at least
-one unselected endpoint. Each term is nonnegative. Repeated
-tags, if present, only add nonnegative energy. All estimates
-below are uniform on the chosen subband.
+uniformly on the band and over all such partitions. In particular
+for a common displaced apex \(a\) the available radius is
+\(\min(L,2\sqrt{\log(1/|a|)})\). The limit in (LO12) applies
+also when \(a\ne0\) at every stage and when the starting points
+differ.
 
-The prefixes \(0\le t\le qL\) lie within \(o(1)\) of three
-unit-speed rays with angles \(120^\circ+o(1)\). For details,
-put \(\delta_i=qL-|X_i(qL)|\). The radial defect \(t-|X_i(t)|\)
-is nondecreasing. On \([qL,qL+1]^2\) the reference density
-is bounded below by \(c\exp[-(qL+1)^2/(1+r)]\) with \(c>0\)
-uniform, since \(|t-s|\le1\). Retaining the radial defect
-in the exponential as in (LO9) gives
-\[
-   \delta_i\le \frac{C B_L}{qL}
-                       \exp\left(\frac{(qL+1)^2}{1+r}\right).
-\]
-Since \(q^2/(1+l)<1/2\), this tends to zero exponentially in
-\(L^2\). Put \(\tau_i=X_i(qL)/|X_i(qL)|\), well-defined for
-large \(L\). The function \(t-X_i(t)\cdot\tau_i\) is
-nondecreasing and equals \(\delta_i\) at \(qL\), so
-\[
- \sup_{0\le t\le qL}|X_i(t)-t\tau_i|
-               \le (2qL\delta_i)^{1/2}=:\eta_i .
-\]
-On the fixed rectangle \([1,3/2]\times[2,3]\), retain the
-nonnegative mean-position defect from (LO7), as in (LO9).
-Since the reference cross density has a positive uniform
-lower bound on this rectangle, there is a \(t\in[1,3/2]\)
-with \(|\sum_i X_i(t)|\le C\sqrt{B_L}\).
-Hence \(|\sum_i\tau_i|\le C\sqrt{B_L}+\sum_i\eta_i=o(1)\).
-For any distinct \(i,j\), the identity
-\(\tau_i+\tau_j=-\tau_k+\sum_h\tau_h\) then gives
-\(\tau_i\cdot\tau_j=-1/2+o(1)\).
+Combined with source recurrence (PP2), sufficiently large
+\(R_{\rm eff}\) excludes all genuine triple points in
+\(M/r\le|x|\le R_{\rm eff}\) at an actual right contact.
+Equivalently, a sequence with \(L\to\infty\), \(\xi\to0\)
+and distant genuine junctions \(x\) of radius \(|x|\le L\)
+must eventually have \(\xi>e^{-|x|^2/2}\).
+The conclusion concerns this annulus and does not give a
+small apex or long initial arms for an arbitrary maximizer.
+[Source recurrence at a triple point, PP2](THREE_CELL_PRESSURE_CONTRACTION_PROPAGATION.md#contractive-recentering-and-isolated-ends)
 
-For a possible endpoint \(p=X_1(L)\), the Lipschitz bound
+### The positive remainder budget
+
+Parametrize the selected arcs on \([0,L]\) by \(X_i\).
+Put \(V_i(t)=X_i(t)-a_i\), and let \(K^0_{ij}(s,t)\)
+be the centered-tripod joint Gaussian surface density at these
+parameters, with common diagonal and off-diagonal kernels
+\(J_d,J_o\). In the selected arc products use weights \(w_{ii}=2\)
+and \(w_{ij}=1/2\) otherwise. Repeated tags only add positive
+surplus, which can be included with the unselected interaction
+\(E_{\rm ext}\). Define
+\[
+ \zeta_{ij}(s,t)=\log\frac{G_r(X_i(s),X_j(t))}{K^0_{ij}(s,t)},\qquad
+ E_{\exp}=\sum_{i,j}w_{ij}\iint_{[0,L]^2}
+       K^0_{ij}\bigl(e^{\zeta_{ij}}-1-\zeta_{ij}\bigr)\,ds\,dt.
+\]
+Every integrand is nonnegative. Subtract the centered reference
+energy on \([0,L]^2\) and expand the exact identity
+\(e^\zeta-1=\zeta+(e^\zeta-1-\zeta)\). The discarded centered
+tail costs \(O_J(1-\Phi(L))\), since the cross density is at most
+the diagonal ray density and the latter is a constant multiple
+of a bivariate Gaussian probability density.
+
+Write \(S(t)=\sum_i V_i(t)\), \(D_0(t)=\sum_i(t^2-|V_i(t)|^2)\),
+and
+\[
+ w_L(t)=\int_0^L[2J_d(t,s)+J_o(t,s)]\,ds,\qquad
+ \mathcal D=\int_0^L w_L(t)D_0(t)\,dt+\int_1^2 |S(t)|^2\,dt.
+\]
+The tangent calculation of (OA9) lower-bounds
+\(\sum w_{ij}\int K^0_{ij}\zeta_{ij}\)
+by \(c_J\mathcal D-C_J|a|\sqrt{\mathcal D}-C_J|a|^2\)
+when the positions are \(a+V_i\). In detail the straight-reference
+radial defects give \((1+r)^{-1}\int w_L D_0\).
+The positive cross squares in (OA10) bound
+\(\int_1^2|S(t)|^2dt\) below by a uniform positive multiple in
+the tangent gain. The common shift \(a\) contributes exactly
+\[
+   -(1+r)^{-1}\left(3|a|^2\int_0^L w_L
+                                 +2 a\cdot\int_0^L w_L S\right).
+\]
+The chord estimate in (OA10) gives
+\(\int_0^L w_L|S|\le C_J\sqrt{\mathcal D}\) by the same
+integration over the seed interval \([1,2]\) and its uniform
+positive weight. These calculations are uniform for \(L\ge3\).
+[Quadratic common-apex translation estimate, OA9–OA10](THREE_CELL_ORIGIN_ARM_SURFACE_COMPARISON.md#quadratic-loss-at-a-common-displaced-junction)
+
+For the true positions \(a_i+V_i\), the logarithm differs from
+that for \(a+V_i\) by at most \(C_J b(1+s+t)\), by direct expansion
+of the joint quadratic exponent and \(|V_i(t)|\le t\).
+Its integral against the reference densities costs \(O_J(b)\).
+The exact remainder \(E_{\exp}\) is still computed at the true
+positions, so retains pointwise nonnegativity. Complete a square
+in the displacement term. The stress hypothesis yields
+\[
+ E_{\exp}+E_{\rm ext}+\tfrac12 c_J\mathcal D
+  \le C_J\bigl(\xi+1-\Phi(L)\bigr)
+  \le C'_J e^{-R_{\rm eff}^2/2}.                             \tag{LO13}
+\]
+This bound keeps the common-apex cost quadratic.
+
+### Moving the observation ball
+
+Fix \(\max(u,1/2)<q<1\) and write \(h=R_{\rm eff}\).
+For \(t\in[qh,qh+1]\) and large \(h\), integrating the diagonal
+reference density over
+\(s\in[rt-\sqrt{1-r^2},rt+\sqrt{1-r^2}]\subset[0,L]\)
+gives \(w_L(t)\ge c_J e^{-t^2/2}\). The reference exponent
+there is \(t^2/2+(s-rt)^2/(2(1-r^2))\).
+Let \(\delta_i=qh-|V_i(qh)|\).
+The radial deficit \(t-|V_i(t)|\) is nondecreasing by the
+length bound. It follows that
+\[
+   \mathcal D\ge c_J qh\,e^{-(qh+1)^2/2}\delta_i .
+\]
+Thus \(\delta_i\to0\) exponentially in \(h^2\), and
+\(\tau_i=V_i(qh)/|V_i(qh)|\) is well-defined for large \(h\).
+The monotonicity of \(t-V_i(t)\cdot\tau_i\) yields
+\[
+       \sup_{0\le t\le qh}|X_i(t)-a_i-t\tau_i|
+                    \le (2qh\delta_i)^{1/2}=:\eta_i\to0.
+\]
+The second term of \(\mathcal D\), evaluated at a point in
+\([1,2]\) where \(|S|\le\sqrt{\mathcal D}\), gives
+\(|\sum_i\tau_i|\le \sqrt{\mathcal D}+\sum_i\eta_i=o(1)\).
+The pair angles of the three directions therefore tend to
+\(120^\circ\).
+
+Take a ball \(B=B_D(z)\) with \(M\le|z|\le rh\).
+For \(M=4(D+3)\) and large \(h\), at most one selected
+prefix can meet \(B\). Indeed \(|a_i|\le2\) and \(\eta_i\le1\);
+two such prefixes would give points on two origin rays in
+\(B_{D+3}(z)\), whose angles exceed \(\pi/2\) and whose
+separation is at least \(\sqrt2(|z|-D-3)>2(D+3)\).
+For \(x,y\in B\) the actual density is at least
+\[
+      g_h=c_{D,J}\exp[-(rh+D)^2/(1+r)] .
+\]
+The unselected length \(m\) in \(B\) incurs at least
+\(g_hm^2/2\) in \(E_{\rm ext}\). For the selected returning
+part \(S_i=\{t\in[qh,L]:X_i(t)\in B\}\), its diagonal
+reference density is at most \(C_J e^{-q^2h^2/(1+r)}\).
+Since \(q>u\), the ratios of actual to reference densities
+on \(S_i^2\) eventually exceed \(e^3\), uniformly.
+There \(e^\zeta-1-\zeta\ge e^\zeta/2\), so this selected
+part incurs at least \(g_h |S_i|^2\) in \(E_{\exp}\).
+Since \(u^2/(1+u)<1/2\), (LO13) gives \(m+\sum_i|S_i|=o(1)\).
+
+In \(B\) the only remaining prefix lies in a strip of width
+\(2\eta\) about one supporting line, where \(\eta=\max_i\eta_i\).
+The removed strip has area at most \(4D\eta\); the complementary
+two convex caps have combined interior interface length at most
+\(m+\sum_i|S_i|\). Applying the indicator BV Poincaré
+inequality from (LO11) on each cap bounds the area outside its
+majority label by \(8D\) times its internal interface length.
+If there is no prefix, use the whole ball as one convex piece.
+Thus some label occupies at most
+\(4D\eta+8D(m+\sum_i|S_i|)=o(1)\) of the ball, proving (LO12).
+
+
+For origin-based starts \(R_{\rm eff}=L\). If the shortest
+of the three centered arms terminates at a genuine junction
+at \(p=X_1(L)\), then \(|p|\le L\), while the prefix bound above
 gives
 \[
  |p|\ge |X_1(qL)|-(1-q)L\ge (2q-1)L-\delta_1 .
 \]
-This diverges uniformly as \(L\to\infty\).
-
-Take any \(z\) with \(M\le |z|\le rL\), and put \(B=B_D(z)\).
-For large \(L\) the ray angles are bounded below by
-\(\pi/2\), and each prefix is within distance one of
-its ray. If the ball meets two of the ray neighborhoods
-of width one, points on the two rays lie in \(B_{D+1}(z)\).
-Their squared distance is at least the sum of their
-squared radii, since their angle is obtuse. Thus their
-distance is at least \(\sqrt2(|z|-D-1)\) and at most
-\(2(D+1)\), which is impossible if \(M=4(D+1)\).
-For \(x,y\in B\) the actual density satisfies
-\[
-       G_r(x,y)\ge c_D
-          \exp\left(-\frac{(rL+D)^2}{1+r}\right)=:g_L,
-\]
-because \(|z|\le rL\) and \(|x-y|\le2D\). Let \(m\) be the total
-unselected length in \(B\). The weights on all pair products
-are at least \(1/2\), so \(g_L m^2/2\le E_{\rm ext}\le B_L\).
-Also for returning portions of a selected arc, define
-\[
- S_i=\{t\in[qL,L]:X_i(t)\in B\}.
-\]
-On \(S_i\times S_i\) the actual self density is again at least
-\(g_L\). The reference self density is at most
-\(C\exp[-q^2L^2/(1+r)]\), which is at most \(g_L/2\) for
-large \(L\) since \(q>u\). Integrating the self excess shows
-\(g_L|S_i|^2\le B_L\). Both \(m\) and the three returning
-lengths tend to zero uniformly, since
-\(r^2/(1+r)<1/2\) uniformly on the compact band.
-
-If no selected prefix reaches \(B\), its total interface length
-tends to zero. Otherwise the selected prefixes in \(B\) lie in
-a strip of width \(2\max_i\eta_i\) around the supporting line of
-one ray. The removed strip area is at most \(4D\max_i\eta_i\).
-The two open caps left by removing the strip are convex, and
-only returning or unselected interface portions meet their
-interiors. On a bounded convex set \(\Omega\), integration along
-segments gives
-\(\int |f-f_\Omega|\le4\operatorname{diam}(\Omega)|Df|(\Omega)\);
-the same inequality applies to finite-perimeter indicators
-by approximation, as in (LO11). Thus within each cap a
-single majority label occupies all but at most \(8D\) times
-its internal interface length. At least one of the three labels
-has area in \(B\) at most
-\[
-        4D\max_i\eta_i
-            +8D\left(m+\sum_i|S_i|\right)=o(1).
-\]
-The case with no prefix follows by using the whole ball as one
-convex piece. This proves (LO12).
-
-All constants here can be taken from explicit Gaussian density
-bounds, the normal tail, and the prescribed \(D\) and source area lower bound. The
-argument only needs pointwise recurrence of incident label
-area at contracted centers. It does not impose connectedness
-on any label or require that source wall tags agree in advance.
+Thus for large \(L\) the endpoint is in the excluded annulus.
+In particular that shortest terminating arm has bounded
+length at a centered right contact.
 
 ## Common-endpoint restriction for the surface interaction
 

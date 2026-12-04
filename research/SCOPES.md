@@ -21140,9 +21140,9 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 ### PIS-THREE-CELL-CONTRACTION-EXCLUDES-LONG-TERMINAL-ARMS
 
-[Contracted source recurrence excludes long terminating arms at a centered right contact](plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md)
+[The arm stress bound and contracted phase recurrence exclude distant genuine junctions](plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md)
 
-**Exact scope:** On any compact interior correlation band, a partition satisfying the simplex stress upper bound and containing three fixed-tag arcs of length L from the origin has a vanishing minimum of the three label areas in each fixed-radius moving source ball in an annulus from a fixed radius to rL. Contracted phase recurrence excludes a sufficiently long selected arm ending at a genuine junction of an actual right-contact maximizer. The conclusion allows extra interfaces and backtracking. The length threshold uses the contracted source phase constants.
+**Exact scope:** On any compact interior correlation band, an upper simplex stress bound and three disjoint fixed-tag arcs of length L with starts a_i give annular exclusion of simultaneous positive phase area. For common comparison start a and spread b=max|a_i-a| the effective length is min(L,sqrt(2 log(1/(|a|^2+b)))). Actual phase recurrence excludes genuine junctions in the resulting annulus. In particular it excludes a sufficiently long shortest terminating centered arm at a right contact. The length threshold depends on the compact band and source phase constants.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -21150,7 +21150,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Exact arclength excess, moving Gaussian density bounds and source area recurrence. The length threshold depends on the compact band and source phase constants.
+**Verification limits:** Quadratic common-apex translation estimate, positive exponential remainder, moving source windows and contracted phase recurrence.
 
 ### PIS-THREE-CELL-STOPPED-REVEAL-ENDPOINT-CONSISTENCY
 
@@ -21179,6 +21179,48 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Directed physical-rate Mehler norm and one-sided angular score estimates give the explicit forward step. The chord to 197/250 is conditional on its separate right anchor.
+
+### PIS-THREE-CELL-NEARBY-JUNCTION-LENS-RESTRICTION
+
+[Nearby triples force a small bounded component and a separate source](plurality-stability/THREE_CELL_NEARBY_JUNCTION_LENS.md)
+
+**Exact scope:** For three C^2 score fields, sufficiently close genuine triples at distance scale delta force a bounded middle-label component of planar area at most H delta^3/(3c), where H is the pair Hessian bound and c is the endpoint gradient lower bound. This holds for three genuine triples within diameter delta or two transverse triples of the same index. For actual balanced maximizers, contracted phase recurrence forces additional material of the same label outside a sufficiently small lens.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Pair equality graphs with quantitative transverse monotonicity and strict-winner component separation.
+
+### PIS-THREE-CELL-FINITE-HERMITE-GAIN-FIRST-MOMENT-CONTROL
+
+[First-moment control of finite Hermite gains has a sharp parity condition](plurality-stability/THREE_CELL_HERMITE_MULTIPLIER_FIRST_MOMENT.md)
+
+**Exact scope:** A finite signed chaos multiplier gain over the simplex admits a finite upper bound proportional to the first-moment deficit exactly when its highest nonconstant degree is at most one or is odd with favorable signed halfspace coefficient. Constants are dimension independent. For individual weights this means m=1 mod 4. In particular the simplex is uniquely optimal for W1+W5/3000, but not for the plain degree-two or degree-five head. All comparison failures are realized by ordinary balanced swaps.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Elementary three-site moment geometry, Gaussian fiber estimates and exact polynomial score comparisons.
+
+### PIS-THREE-CELL-ACTUAL-MAXIMIZER-TAGGED-SURFACE-COMPACTNESS
+
+[Surface convergence of actual maximizers detects only calibrated dormant splits](plurality-stability/THREE_CELL_MAXIMIZER_TAGGED_SURFACE_COMPACTNESS.md)
+
+**Exact scope:** For actual balanced planar maximizers converging strongly with correlations in an interior compact band, weak tagged-surface limits have no excess off the true interfaces and no within-tag normal cancellation. Excess consists solely of splitting a true interface through a dormant third label with strictly intermediate collinear score gradient. Hence tags converge locally off dormant walls and in the central disk where dormant arcs are excluded. Angle penalties relative to a finite-perimeter comparison are bounded by half the correlation derivative energy of the labelled mismatch. On abstract compatible dormant splits the adaptive energy can stay unchanged.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Exact calibration by the smoothed normal tensor, positive measure identities, rank and directed-flow classification, and an adaptive energy estimate on artificial compatible splits.
 
 ### Supporting statements and targets
 
@@ -21241,7 +21283,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 | GAP-PIS-THREE-CELL-POSTERIOR-LIFT-MONOTONICITY-ON-MAXIMIZERS | gap | open / partial | At each positive rho, prove that every actual balanced three-cell maximizer has at least one nondecreasing ordinary posterior lift at a scale s in (0,1). A simultaneous rigidity theorem shows even one such step forces simplex equality, so this is equivalent to the full comparison and equality theorem at that rho. Existing small-scale and fixed-input near-one comparisons do not cover an unknown maximizer in the unresolved interval. | [plurality-stability/GAUSSIAN_POSTERIOR_LIFT_STABILITY.md](plurality-stability/GAUSSIAN_POSTERIOR_LIFT_STABILITY.md): Equality at one lift scale, PL1 |
 | GAP-PIS-THREE-CELL-PSD-LEVEL-FOUR-AGREEMENT-EXACTNESS | gap | falsified / complete | The proposed all-positive-correlation equality of the balanced planar Gaussian PSD level-four agreement value with the simplex value is false. An exactly balanced three-ribbon PSD kernel passes every four-point three-label consistency test and strictly exceeds the simplex near one, even after common rotation averaging. | [plurality-stability/GAUSSIAN_AGREEMENT_MULTI_FACET_COUNTEREXAMPLE.md](plurality-stability/GAUSSIAN_AGREEMENT_MULTI_FACET_COUNTEREXAMPLE.md): An exactly balanced feature perturbation through A negative direction on the noise scale, MW1–MW4 |
 | GAP-PIS-THREE-CELL-RESCALED-WINDOW-GLOBAL-COMPARISON | gap | open / partial | For actual balanced planar three-cell maximizers, turn the strict fixed-correlation rescaled-window shape costs into a global comparison with the simplex after changing correlation. The exact telescope isolates the relative correlation increment and terminal price-weighted mass drift. Paired scalar windows of a nonsimplex maximizer cannot remain balanced near unit variance. Equal quotas cancel prices at a step, while their common quotas drift. | [plurality-stability/GAUSSIAN_RESCALED_WINDOW_ENERGY.md](plurality-stability/GAUSSIAN_RESCALED_WINDOW_ENERGY.md): A telescope with an explicit correlation term, RW2–RW3; Balanced centers and equal window masses, RW4–RW5; A local gain at the shifted correlation, RW6 |
-| GAP-PIS-THREE-CELL-SCORE-DEGREE-AND-JUNCTION-ORIENTATION | gap | open / partial | For actual balanced planar three-cell maximizers, prove the adjusted-score degree-one exhaustion without a spectator-omission hypothesis, and exclude negative transverse junctions and negative odd cusps. A common-support continuum forces a one-dimensional stationary exterior chart satisfying a strict translated energy floor. Shrinking junction perturbations strictly lose priced energy for either orientation. Even uniqueness of a positive junction leaves possible additional binary walls and control of the junction position. CT1–CT11 give exact circle obstructions for finite templates, fast conical tails, affine ends and fixed-sign angular modes. The conditions needed for arbitrary stationary interfaces remain open. | [plurality-stability/THREE_CELL_SCORE_DEGREE_AND_JUNCTION_ORIENTATION.md](plurality-stability/THREE_CELL_SCORE_DEGREE_AND_JUNCTION_ORIENTATION.md): Transfer on a curve through A common-support continuum; The signed count and local relabeling; [plurality-stability/THREE_CELL_CIRCULAR_SCORE_RIGIDITY.md](plurality-stability/THREE_CELL_CIRCULAR_SCORE_RIGIDITY.md): Exact circle traces, radial template rigidity, tilted affine end limits and radial sign zero count, CT1–CT11 |
+| GAP-PIS-THREE-CELL-SCORE-DEGREE-AND-JUNCTION-ORIENTATION | gap | open / partial | For actual balanced planar three-cell maximizers, prove the adjusted-score degree-one exhaustion without a spectator-omission hypothesis, and exclude negative transverse junctions and negative odd cusps. A common-support continuum forces a one-dimensional stationary exterior chart satisfying a strict translated energy floor. Shrinking junction perturbations strictly lose priced energy for either orientation. Even uniqueness of a positive junction leaves possible additional binary walls and control of the junction position. CT1–CT11 give exact circle obstructions for finite templates, fast conical tails, affine ends and fixed-sign angular modes. The conditions needed for arbitrary stationary interfaces remain open. | [plurality-stability/THREE_CELL_SCORE_DEGREE_AND_JUNCTION_ORIENTATION.md](plurality-stability/THREE_CELL_SCORE_DEGREE_AND_JUNCTION_ORIENTATION.md): Transfer on a curve through A common-support continuum; The signed count and local relabeling; [plurality-stability/THREE_CELL_CIRCULAR_SCORE_RIGIDITY.md](plurality-stability/THREE_CELL_CIRCULAR_SCORE_RIGIDITY.md): Exact circle traces, radial template rigidity, tilted affine end limits and radial sign zero count, CT1–CT11; [plurality-stability/THREE_CELL_NEARBY_JUNCTION_LENS.md](plurality-stability/THREE_CELL_NEARBY_JUNCTION_LENS.md): A bounded middle-label lens and a separate contracted source, JL1–JL2; [plurality-stability/THREE_CELL_MAXIMIZER_TAGGED_SURFACE_COMPACTNESS.md](plurality-stability/THREE_CELL_MAXIMIZER_TAGGED_SURFACE_COMPACTNESS.md): Calibrated surface limits, quantitative tag tests and sharpness on a dormant wall, TS1–TS7, TQ1–TQ3 and TW1–TW4 |
 | GAP-PIS-THREE-CELL-TRIANGLE-RELAXATION-EXACTNESS | gap | falsified / complete | The universal proposed equality between the planar Gaussian range, row-balance and triangle relaxation and the actual three-cell simplex value for all positive correlations is false. The median radial-cut fractional witness has strictly larger true Mehler value on [9999/10000,1), even with a unit pointwise diagonal. | [plurality-stability/GAUSSIAN_AGREEMENT_TRIANGLE_RELAXATION.md](plurality-stability/GAUSSIAN_AGREEMENT_TRIANGLE_RELAXATION.md): A balanced mixed-radius counterexample and A strict gain on an explicit correlation band, AT4–AT6 |
 | GAP-PIS-THREE-CELL-UNANCHORED-LABEL-PAIR-PSD-EXACTNESS | gap | falsified / complete | The bare planar balanced label-indexed PSD relaxation has a strictly larger objective than the regular simplex at every positive correlation below one. Arbitrarily small improving kernels exist by convex dilution, also with hard marginals outside a sufficiently large disk. The angular construction does not satisfy the triangle constraints. The separate level-four counterexample shows insufficiency of the unanchored pair PSD and separate level-four tests together near one. | [plurality-stability/GAUSSIAN_LABEL_PAIR_PSD_GLOBAL_OBSTRUCTION.md](plurality-stability/GAUSSIAN_LABEL_PAIR_PSD_GLOBAL_OBSTRUCTION.md): An angular improvement at every positive correlation; Local consequences of convexity, LU2–LU3 |
 | GAUSSIAN-ANGULAR-MOMENT-OPERATOR-SQUARE-ROOT-DISPLACEMENT | claim | proved / complete | For the normalized even angular moments of W(1+sqrt(s)Z+Z^2)*product Yi^ki, a common-vector bounded self-adjoint realization has displacement at most 4*sqrt(s)+s from s=0. Every such realization has displacement at least 3*sqrt(s)/(32*e) for 0<s<=1/4. The Holder exponent 1/2 is sharp. | [moments/vanishing/GAUSSIAN_ANGULAR_MOMENT_OPERATOR_DISPLACEMENT.md](moments/vanishing/GAUSSIAN_ANGULAR_MOMENT_OPERATOR_DISPLACEMENT.md): Equations (1)–(3), arcsine multiplication upper bound and common-vector telescoping lower bound |
@@ -23918,7 +23960,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 - **GAP-PIS-THREE-CELL-EXACT-ALIGNED-COVER-THROUGH-17-20** (mathematical; open): For every 69/100<=rho<=17/20, certify the simplex value as the maximum of the exact independently centered-arc objective over all ordinary balanced measurable three-label radial profiles. Strict comparison is known near constant masses and in the explicit purity regions. Cover profiles outside those classes, or give an exact witness that exceeds the simplex value.
 - **GAP-PIS-THREE-CELL-COMPACT-SELECTIVE-RESAMPLING-RIGIDITY** (mathematical; open): Find for each hypothetical nonsimplex balanced planar maximizer at an unresolved positive correlation a genuine compact balanced auxiliary edit with stability at least its input stability. Full active rank would contradict global optimality in dimension three. Fiberwise and common-Gram cuts hold for maximizers, and the two-axis disk fixture passes all those directional cuts on both axes. The disk counterexample passes the infinitesimal tests on every axis for rho>=3/4, although some oblique fiber pairs gain at a finite angle. A localized exact second-variation comparison forces a nonsimplex maximizer to have cross-interface oriented normal correlation above 1/2 on a positive product surface set.
 - **GAP-PIS-THREE-CELL-JOINT-BORELL-INTEGRATED-COMPARISON** (mathematical; open): Compare the joint Borell path integrals sharply with the simplex, or force an interior violation of the exact averaged stack inequality at every hypothetical nonsimplex rightmost contact. Timewise dissipation, a late-tail comparison, and independent posterior mass minimization have ordinary or conditional obstructions. The full averaged stack value can reverse twice at every interior correlation for ordinary compact facet perturbations arbitrarily near the simplex. Both smoothed values can increase throughout any compact positive-time window while true stability decreases, and nonnegative finite-horizon time averaging still fails for ordinary inputs under the integrability hypothesis of FH1–FH3. The open comparison must use actual maximizing hypotheses. Conditional-mass optimization at an adaptive common stopping time has a strict gap at the tripod, and endpoint averaging can amplify or suppress centered conditional energy.
-- **GAP-PIS-THREE-CELL-SHARP-LABEL-PLANE-SURFACE-STRESS** (mathematical; open): Show that every nonsimplex actual right-contact maximizer has label-plane surface interaction strictly larger than the simplex. The centered three-arm theorem establishes strictness with no slope, angle, or connectivity hypothesis once those three tagged arms exist. A displaced apex or a missing long arm still requires separate control. Separately minimizing fixed-posterior-mass windows cannot give sharpness. Long terminating centered arms are now excluded by moving source windows and phase recurrence. Short arms and a general displaced apex remain.
+- **GAP-PIS-THREE-CELL-SHARP-LABEL-PLANE-SURFACE-STRESS** (mathematical; open): Show that every nonsimplex actual right-contact maximizer has label-plane surface interaction strictly larger than the simplex. The centered three-arm theorem establishes strictness with no slope, angle, or connectivity hypothesis once those three tagged arms exist. A displaced apex or a missing long arm still requires separate control. Separately minimizing fixed-posterior-mass windows cannot give sharpness. Moving source windows and phase recurrence exclude long terminating centered arms and give a displaced-start annulus with a quadratic common-apex budget. Short arms and a general displaced apex remain. Weak limits of actual tagged surfaces can split a tag only on a compatible dormant wall.
 
 Tracked obligations from the catalogue:
 

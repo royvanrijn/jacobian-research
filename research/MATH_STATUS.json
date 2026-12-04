@@ -32002,8 +32002,8 @@
         },
         {
           "id": "PIS-THREE-CELL-CONTRACTION-EXCLUDES-LONG-TERMINAL-ARMS",
-          "title": "Contracted source recurrence excludes long terminating arms at a centered right contact",
-          "scope": "On any compact interior correlation band, a partition satisfying the simplex stress upper bound and containing three fixed-tag arcs of length L from the origin has a vanishing minimum of the three label areas in each fixed-radius moving source ball in an annulus from a fixed radius to rL. Contracted phase recurrence excludes a sufficiently long selected arm ending at a genuine junction of an actual right-contact maximizer. The conclusion allows extra interfaces and backtracking. The length threshold uses the contracted source phase constants.",
+          "title": "The arm stress bound and contracted phase recurrence exclude distant genuine junctions",
+          "scope": "On any compact interior correlation band, an upper simplex stress bound and three disjoint fixed-tag arcs of length L with starts a_i give annular exclusion of simultaneous positive phase area. For common comparison start a and spread b=max|a_i-a| the effective length is min(L,sqrt(2 log(1/(|a|^2+b)))). Actual phase recurrence excludes genuine junctions in the resulting annulus. In particular it excludes a sufficiently long shortest terminating centered arm at a right contact. The length threshold depends on the compact band and source phase constants.",
           "state": "proved",
           "canonical_source": "plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md",
           "checker": null,
@@ -32015,7 +32015,7 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Exact arclength excess, moving Gaussian density bounds and source area recurrence. The length threshold depends on the compact band and source phase constants.",
+          "verification_note": "Quadratic common-apex translation estimate, positive exponential remainder, moving source windows and contracted phase recurrence.",
           "replay_commands": []
         },
         {
@@ -32067,6 +32067,60 @@
               "units": "correlation"
             }
           ]
+        },
+        {
+          "id": "PIS-THREE-CELL-NEARBY-JUNCTION-LENS-RESTRICTION",
+          "title": "Nearby triples force a small bounded component and a separate source",
+          "scope": "For three C^2 score fields, sufficiently close genuine triples at distance scale delta force a bounded middle-label component of planar area at most H delta^3/(3c), where H is the pair Hessian bound and c is the endpoint gradient lower bound. This holds for three genuine triples within diameter delta or two transverse triples of the same index. For actual balanced maximizers, contracted phase recurrence forces additional material of the same label outside a sufficiently small lens.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_NEARBY_JUNCTION_LENS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written analytic proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Pair equality graphs with quantitative transverse monotonicity and strict-winner component separation.",
+          "replay_commands": []
+        },
+        {
+          "id": "PIS-THREE-CELL-FINITE-HERMITE-GAIN-FIRST-MOMENT-CONTROL",
+          "title": "First-moment control of finite Hermite gains has a sharp parity condition",
+          "scope": "A finite signed chaos multiplier gain over the simplex admits a finite upper bound proportional to the first-moment deficit exactly when its highest nonconstant degree is at most one or is odd with favorable signed halfspace coefficient. Constants are dimension independent. For individual weights this means m=1 mod 4. In particular the simplex is uniquely optimal for W1+W5/3000, but not for the plain degree-two or degree-five head. All comparison failures are realized by ordinary balanced swaps.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_HERMITE_MULTIPLIER_FIRST_MOMENT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written analytic proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Elementary three-site moment geometry, Gaussian fiber estimates and exact polynomial score comparisons.",
+          "replay_commands": []
+        },
+        {
+          "id": "PIS-THREE-CELL-ACTUAL-MAXIMIZER-TAGGED-SURFACE-COMPACTNESS",
+          "title": "Surface convergence of actual maximizers detects only calibrated dormant splits",
+          "scope": "For actual balanced planar maximizers converging strongly with correlations in an interior compact band, weak tagged-surface limits have no excess off the true interfaces and no within-tag normal cancellation. Excess consists solely of splitting a true interface through a dormant third label with strictly intermediate collinear score gradient. Hence tags converge locally off dormant walls and in the central disk where dormant arcs are excluded. Angle penalties relative to a finite-perimeter comparison are bounded by half the correlation derivative energy of the labelled mismatch. On abstract compatible dormant splits the adaptive energy can stay unchanged.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_MAXIMIZER_TAGGED_SURFACE_COMPACTNESS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written analytic proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Exact calibration by the smoothed normal tensor, positive measure identities, rank and directed-flow classification, and an adaptive energy estimate on artificial compatible splits.",
+          "replay_commands": []
         }
       ],
       "open_questions": [
@@ -345909,6 +345963,11 @@
             "path": "plurality-stability/THREE_CELL_SCORE_DEGREE_AND_JUNCTION_ORIENTATION.md",
             "sha256": "e13263e8e745671d87798f0e508c6c269bd8ed72356d9eeb14e269e675297417",
             "locator": "Exterior degree transfer, common-support reduction and local index count, SD1–SD6"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_NEARBY_JUNCTION_LENS.md",
+            "sha256": "7cd31c474c4457ef8f148cfe3b1cd7893d503dd05b91841f6c53eae6fdfb93e1",
+            "locator": "A bounded middle-label lens and a separate contracted source, JL1–JL2"
           }
         ],
         "next_action": "For a general single-label pocket, control the exterior trace and translation projection in IC9, or extend the first extra-block circle test beyond thin annuli. A two-label pocket retains signed interactions across its internal interface and needs a separate estimate."
@@ -353989,7 +354048,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md",
-            "sha256": "0316a845f3f184c253516d49776f0bd18a1abd98045022c8c0ee8d32cb5c0dd3",
+            "sha256": "576a8d98b47dca842312b746802f2301350f904891f3e289ae812b758d1668f0",
             "locator": "Near-axis rotation identity, shape-localized label-plane and sign tests, sharp angle condition, and compact flows, LO1–LO4"
           },
           {
@@ -354004,7 +354063,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md",
-            "sha256": "0316a845f3f184c253516d49776f0bd18a1abd98045022c8c0ee8d32cb5c0dd3",
+            "sha256": "576a8d98b47dca842312b746802f2301350f904891f3e289ae812b758d1668f0",
             "locator": "Label-plane surface interaction, centered and effective finite-arm comparisons, and common-endpoint restriction, LO5–LO11"
           },
           {
@@ -354014,8 +354073,8 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md",
-            "sha256": "0316a845f3f184c253516d49776f0bd18a1abd98045022c8c0ee8d32cb5c0dd3",
-            "locator": "A moving annulus without simultaneous phase area and the exclusion of a long terminal arm, LO12–LO13"
+            "sha256": "576a8d98b47dca842312b746802f2301350f904891f3e289ae812b758d1668f0",
+            "locator": "Moving annular source windows with a quadratic shift cost, LO12–LO13"
           },
           {
             "path": "plurality-stability/THREE_CELL_PROFILE_REFLECTED_JOIN_786.md",
@@ -354031,6 +354090,21 @@
             "path": "plurality-stability/THREE_CELL_FIXED_ANCHOR_CONTINUATION_786.md",
             "sha256": "9350bf7fd9e4f801deac5f3c78b8439162a77265e2d297c18462e8ef228b0064",
             "locator": "A relative first-derivative comparison and the conditional reflected chord to .788, ASL1–ASL2"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_NEARBY_JUNCTION_LENS.md",
+            "sha256": "7cd31c474c4457ef8f148cfe3b1cd7893d503dd05b91841f6c53eae6fdfb93e1",
+            "locator": "A bounded middle-label lens and a separate contracted source, JL1–JL2"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_HERMITE_MULTIPLIER_FIRST_MOMENT.md",
+            "sha256": "699c7cb4fc04327bb3fc4636383105459c115dfebf3959ae7f8d07f81d8c9a54",
+            "locator": "Linear control and its failure, monotone odd polynomials, and a balanced far-radius test, HM1–HM5"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_MAXIMIZER_TAGGED_SURFACE_COMPACTNESS.md",
+            "sha256": "a5d83c76272e1efc36e5fc83733df9c5eb5fcc099ae143833951646316ad3d01",
+            "locator": "Calibrated surface limits, quantitative tag tests and sharpness on a dormant wall, TS1–TS7, TQ1–TQ3 and TW1–TW4"
           }
         ],
         "next_action": "Continue the lower comparison with verified live supports and apply SX1 to complete endpoint reserves. For the middle band, use the affine trace sorting cut and cubic score-controlled support comparison on the same assignment as the signed ray energy, including nonhemispheric candidates. For the high-rate comparison, use the first angular compatibility deficit and negative centered mass correction to address unequal radial widths."
@@ -366324,6 +366398,16 @@
             "path": "plurality-stability/THREE_CELL_CIRCULAR_SCORE_RIGIDITY.md",
             "sha256": "30168736a6f9f725fae2925de08fda986193755d565a977517913d1da706a07e",
             "locator": "Exact circle traces, radial template rigidity, tilted affine end limits and radial sign zero count, CT1–CT11"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_NEARBY_JUNCTION_LENS.md",
+            "sha256": "7cd31c474c4457ef8f148cfe3b1cd7893d503dd05b91841f6c53eae6fdfb93e1",
+            "locator": "A bounded middle-label lens and a separate contracted source, JL1–JL2"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_MAXIMIZER_TAGGED_SURFACE_COMPACTNESS.md",
+            "sha256": "a5d83c76272e1efc36e5fc83733df9c5eb5fcc099ae143833951646316ad3d01",
+            "locator": "Calibrated surface limits, quantitative tag tests and sharpness on a dormant wall, TS1–TS7, TQ1–TQ3 and TW1–TW4"
           }
         ],
         "next_action": "Exclude the remaining one-dimensional full-label stationary profiles with repeated ordinary or grouped intervals and the strict translated energy floor. For the sign, use the actual geometry and nonlocal interactions along extended interfaces to constrain reversals of the tilted centroid triangle. Then exclude extra binary walls and locate the surviving junction."
@@ -369055,7 +369139,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md",
-            "sha256": "0316a845f3f184c253516d49776f0bd18a1abd98045022c8c0ee8d32cb5c0dd3",
+            "sha256": "576a8d98b47dca842312b746802f2301350f904891f3e289ae812b758d1668f0",
             "locator": "Near-axis rotation identity, shape-localized label-plane and sign tests, sharp angle condition, and compact flows, LO1–LO4"
           },
           {
@@ -369065,7 +369149,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md",
-            "sha256": "0316a845f3f184c253516d49776f0bd18a1abd98045022c8c0ee8d32cb5c0dd3",
+            "sha256": "576a8d98b47dca842312b746802f2301350f904891f3e289ae812b758d1668f0",
             "locator": "Label-plane surface interaction, centered and effective finite-arm comparisons, and common-endpoint restriction, LO5–LO11"
           }
         ],
@@ -369095,7 +369179,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md",
-            "sha256": "0316a845f3f184c253516d49776f0bd18a1abd98045022c8c0ee8d32cb5c0dd3",
+            "sha256": "576a8d98b47dca842312b746802f2301350f904891f3e289ae812b758d1668f0",
             "locator": "Near-axis rotation identity, shape-localized label-plane and sign tests, sharp angle condition, and compact flows, LO1–LO4"
           },
           {
@@ -369115,7 +369199,7 @@
         "id": "GAP-PIS-THREE-CELL-SHARP-LABEL-PLANE-SURFACE-STRESS",
         "kind": "gap",
         "title": "Sharp label-plane surface interaction at an unrestricted right contact",
-        "scope": "Show that every nonsimplex actual right-contact maximizer has label-plane surface interaction strictly larger than the simplex. The centered three-arm theorem establishes strictness with no slope, angle, or connectivity hypothesis once those three tagged arms exist. A displaced apex or a missing long arm still requires separate control. Separately minimizing fixed-posterior-mass windows cannot give sharpness. Long terminating centered arms are now excluded by moving source windows and phase recurrence. Short arms and a general displaced apex remain.",
+        "scope": "Show that every nonsimplex actual right-contact maximizer has label-plane surface interaction strictly larger than the simplex. The centered three-arm theorem establishes strictness with no slope, angle, or connectivity hypothesis once those three tagged arms exist. A displaced apex or a missing long arm still requires separate control. Separately minimizing fixed-posterior-mass windows cannot give sharpness. Moving source windows and phase recurrence exclude long terminating centered arms and give a displaced-start annulus with a quadratic common-apex budget. Short arms and a general displaced apex remain. Weak limits of actual tagged surfaces can split a tag only on a compatible dormant wall.",
         "status": "open",
         "topic": "moments",
         "origin": "internal",
@@ -369125,7 +369209,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md",
-            "sha256": "0316a845f3f184c253516d49776f0bd18a1abd98045022c8c0ee8d32cb5c0dd3",
+            "sha256": "576a8d98b47dca842312b746802f2301350f904891f3e289ae812b758d1668f0",
             "locator": "Label-plane surface interaction, centered and effective finite-arm comparisons, and common-endpoint restriction, LO5–LO11"
           },
           {
@@ -369135,8 +369219,13 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md",
-            "sha256": "0316a845f3f184c253516d49776f0bd18a1abd98045022c8c0ee8d32cb5c0dd3",
-            "locator": "A moving annulus without simultaneous phase area and the exclusion of a long terminal arm, LO12–LO13"
+            "sha256": "576a8d98b47dca842312b746802f2301350f904891f3e289ae812b758d1668f0",
+            "locator": "Moving annular source windows with a quadratic shift cost, LO12–LO13"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_MAXIMIZER_TAGGED_SURFACE_COMPACTNESS.md",
+            "sha256": "a5d83c76272e1efc36e5fc83733df9c5eb5fcc099ae143833951646316ad3d01",
+            "locator": "Calibrated surface limits, quantitative tag tests and sharpness on a dormant wall, TS1–TS7, TQ1–TQ3 and TW1–TW4"
           }
         ],
         "next_action": "Use source recurrence and the stress deficit to control short or noncentral tagged paths and obtain a geometric contradiction for unrestricted actual right contacts."
@@ -585904,7 +585993,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md",
-          "sha256": "0316a845f3f184c253516d49776f0bd18a1abd98045022c8c0ee8d32cb5c0dd3",
+          "sha256": "576a8d98b47dca842312b746802f2301350f904891f3e289ae812b758d1668f0",
           "locator": "Near-axis rotation identity, shape-localized label-plane and sign tests, sharp angle condition, and compact flows, LO1–LO4"
         }
       },
@@ -585951,7 +586040,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md",
-          "sha256": "0316a845f3f184c253516d49776f0bd18a1abd98045022c8c0ee8d32cb5c0dd3",
+          "sha256": "576a8d98b47dca842312b746802f2301350f904891f3e289ae812b758d1668f0",
           "locator": "Label-plane surface interaction, centered and effective finite-arm comparisons, and common-endpoint restriction, LO5–LO11"
         }
       },
@@ -585975,15 +586064,16 @@
         "premises": [
           "PIS-THREE-CELL-LABEL-PLANE-STRESS-POLAR-CHART-COMPARISON",
           "PIS-THREE-CELL-CONTRACTED-SOURCE-PHASE-RECURRENCE",
-          "PIS-THREE-CELL-RIGHTMOST-EQUALITY-CONTACT"
+          "PIS-THREE-CELL-RIGHTMOST-EQUALITY-CONTACT",
+          "PIS-THREE-CELL-COMMON-JUNCTION-QUADRATIC-ARM-COMPARISON"
         ],
         "conclusion": "PIS-THREE-CELL-CONTRACTION-EXCLUDES-LONG-TERMINAL-ARMS",
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md",
-          "sha256": "0316a845f3f184c253516d49776f0bd18a1abd98045022c8c0ee8d32cb5c0dd3",
-          "locator": "A moving annulus without simultaneous phase area and the exclusion of a long terminal arm, LO12–LO13"
+          "sha256": "576a8d98b47dca842312b746802f2301350f904891f3e289ae812b758d1668f0",
+          "locator": "Moving annular source windows with a quadratic shift cost, LO12–LO13"
         }
       },
       {
@@ -586048,6 +586138,51 @@
           "path": "plurality-stability/THREE_CELL_FIXED_ANCHOR_CONTINUATION_786.md",
           "sha256": "9350bf7fd9e4f801deac5f3c78b8439162a77265e2d297c18462e8ef228b0064",
           "locator": "A relative first-derivative comparison and the conditional reflected chord to .788, ASL1–ASL2"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-NEARBY-JUNCTION-LENS-RESTRICTION",
+        "premises": [
+          "PIS-THREE-CELL-MAXIMAL-TIE-GRADIENT-SEPARATION",
+          "PIS-THREE-CELL-CONTRACTED-SOURCE-PHASE-RECURRENCE"
+        ],
+        "conclusion": "PIS-THREE-CELL-NEARBY-JUNCTION-LENS-RESTRICTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_NEARBY_JUNCTION_LENS.md",
+          "sha256": "7cd31c474c4457ef8f148cfe3b1cd7893d503dd05b91841f6c53eae6fdfb93e1",
+          "locator": "A bounded middle-label lens and a separate contracted source, JL1–JL2"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-FINITE-HERMITE-GAIN-FIRST-MOMENT-CONTROL",
+        "premises": [
+          "PIS-THREE-CELL-LAST-TIE-FIRST-MOMENT-LOSS-BOUND"
+        ],
+        "conclusion": "PIS-THREE-CELL-FINITE-HERMITE-GAIN-FIRST-MOMENT-CONTROL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_HERMITE_MULTIPLIER_FIRST_MOMENT.md",
+          "sha256": "699c7cb4fc04327bb3fc4636383105459c115dfebf3959ae7f8d07f81d8c9a54",
+          "locator": "Linear control and its failure, monotone odd polynomials, and a balanced far-radius test, HM1–HM5"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-ACTUAL-MAXIMIZER-TAGGED-SURFACE-COMPACTNESS",
+        "premises": [
+          "PIS-THREE-CELL-ADAPTIVE-NORMAL-SATURATION",
+          "PIS-THREE-CELL-CENTRAL-DORMANT-WALL-EXCLUSION",
+          "PIS-THREE-CELL-ORIENTED-SURFACE-CALIBRATION-GAP"
+        ],
+        "conclusion": "PIS-THREE-CELL-ACTUAL-MAXIMIZER-TAGGED-SURFACE-COMPACTNESS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_MAXIMIZER_TAGGED_SURFACE_COMPACTNESS.md",
+          "sha256": "a5d83c76272e1efc36e5fc83733df9c5eb5fcc099ae143833951646316ad3d01",
+          "locator": "Calibrated surface limits, quantitative tag tests and sharpness on a dormant wall, TS1–TS7, TQ1–TQ3 and TW1–TW4"
         }
       }
     ],
@@ -942895,7 +943030,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md",
-          "sha256": "0316a845f3f184c253516d49776f0bd18a1abd98045022c8c0ee8d32cb5c0dd3",
+          "sha256": "576a8d98b47dca842312b746802f2301350f904891f3e289ae812b758d1668f0",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-LOCALIZED-LABEL-PLANE-ANGLE-RIGIDITY",
@@ -942912,7 +943047,8 @@
             "PIS-THREE-CELL-DIMENSION-FREE-MEASURABLE-LOCAL-GROWTH",
             "PIS-THREE-CELL-RIGHTMOST-EQUALITY-CONTACT",
             "PIS-THREE-CELL-LABEL-PLANE-STRESS-POLAR-CHART-COMPARISON",
-            "PIS-THREE-CELL-CONTRACTED-SOURCE-PHASE-RECURRENCE"
+            "PIS-THREE-CELL-CONTRACTED-SOURCE-PHASE-RECURRENCE",
+            "PIS-THREE-CELL-COMMON-JUNCTION-QUADRATIC-ARM-COMPARISON"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -942934,7 +943070,7 @@
               ]
             },
             {
-              "locator": "A moving annulus without simultaneous phase area and the exclusion of a long terminal arm, LO12–LO13",
+              "locator": "Moving annular source windows with a quadratic shift cost, LO12–LO13",
               "nodes": [
                 "PIS-THREE-CELL-CONTRACTION-EXCLUDES-LONG-TERMINAL-ARMS"
               ]
@@ -943383,6 +943519,82 @@
           ],
           "statements": [],
           "explanation": "Directed flat-row slope norm and conditional next chord."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_NEARBY_JUNCTION_LENS.md",
+          "sha256": "7cd31c474c4457ef8f148cfe3b1cd7893d503dd05b91841f6c53eae6fdfb93e1",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-NEARBY-JUNCTION-LENS-RESTRICTION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-MAXIMAL-TIE-GRADIENT-SEPARATION",
+            "PIS-THREE-CELL-CONTRACTED-SOURCE-PHASE-RECURRENCE"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-SCORE-DEGREE-AND-JUNCTION-ORIENTATION",
+            "GAP-PIS-THREE-CELL-ENCLOSED-COMPONENT-INDEX",
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [
+            {
+              "locator": "A bounded middle-label lens and a separate contracted source, JL1–JL2",
+              "nodes": [
+                "PIS-THREE-CELL-NEARBY-JUNCTION-LENS-RESTRICTION"
+              ]
+            }
+          ],
+          "explanation": "For three C^2 score fields, sufficiently close genuine triples at distance scale delta force a bounded middle-label component of planar area at most H delta^3/(3c), where H is the pair Hessian bound and c is the endpoint gradient lower bound. This holds for three genuine triples within diameter delta or two transverse triples of the same index. For actual balanced maximizers, contracted phase recurrence forces additional material of the same label outside a sufficiently small lens."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_HERMITE_MULTIPLIER_FIRST_MOMENT.md",
+          "sha256": "699c7cb4fc04327bb3fc4636383105459c115dfebf3959ae7f8d07f81d8c9a54",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-FINITE-HERMITE-GAIN-FIRST-MOMENT-CONTROL"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-LAST-TIE-FIRST-MOMENT-LOSS-BOUND"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [
+            {
+              "locator": "Linear control and its failure, monotone odd polynomials, and a balanced far-radius test, HM1–HM5",
+              "nodes": [
+                "PIS-THREE-CELL-FINITE-HERMITE-GAIN-FIRST-MOMENT-CONTROL"
+              ]
+            }
+          ],
+          "explanation": "A finite signed chaos multiplier gain over the simplex admits a finite upper bound proportional to the first-moment deficit exactly when its highest nonconstant degree is at most one or is odd with favorable signed halfspace coefficient. Constants are dimension independent. For individual weights this means m=1 mod 4. In particular the simplex is uniquely optimal for W1+W5/3000, but not for the plain degree-two or degree-five head. All comparison failures are realized by ordinary balanced swaps."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_MAXIMIZER_TAGGED_SURFACE_COMPACTNESS.md",
+          "sha256": "a5d83c76272e1efc36e5fc83733df9c5eb5fcc099ae143833951646316ad3d01",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-ACTUAL-MAXIMIZER-TAGGED-SURFACE-COMPACTNESS"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-ADAPTIVE-NORMAL-SATURATION",
+            "PIS-THREE-CELL-CENTRAL-DORMANT-WALL-EXCLUSION",
+            "PIS-THREE-CELL-ORIENTED-SURFACE-CALIBRATION-GAP"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-SHARP-LABEL-PLANE-SURFACE-STRESS",
+            "GAP-PIS-THREE-CELL-SCORE-DEGREE-AND-JUNCTION-ORIENTATION",
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [
+            {
+              "locator": "Calibrated surface limits, quantitative tag tests and sharpness on a dormant wall, TS1–TS7, TQ1–TQ3 and TW1–TW4",
+              "nodes": [
+                "PIS-THREE-CELL-ACTUAL-MAXIMIZER-TAGGED-SURFACE-COMPACTNESS"
+              ]
+            }
+          ],
+          "explanation": "For actual balanced planar maximizers converging strongly with correlations in an interior compact band, weak tagged-surface limits have no excess off the true interfaces and no within-tag normal cancellation. Excess consists solely of splitting a true interface through a dormant third label with strictly intermediate collinear score gradient. Hence tags converge locally off dormant walls and in the central disk where dormant arcs are excluded. Angle penalties relative to a finite-perimeter comparison are bounded by half the correlation derivative energy of the labelled mismatch. On abstract compatible dormant splits the adaptive energy can stay unchanged."
         }
       ]
     },
