@@ -1518,6 +1518,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Surface convergence of actual maximizers detects only calibrated dormant splits | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MAXIMIZER_TAGGED_SURFACE_COMPACTNESS.md) |
 | Spatial exchanges of Gaussian copies give joint Hermite inversion tests | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SPATIALLY_SELECTIVE_BLOCK_EXCHANGE.md) |
 | Varying the Borell observation correlation has a sharp fixed-input scale | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BORELL_OBSERVATION_SCHEDULE.md) |
+| The simplex probability vector has a sharp summed sine loss | Internal result | unmapped | [Source](../plurality-stability/THREE_CELL_EARLY_DIRECTIONAL_788.md) |
+| Five complete live gain activations at correlation 197/250 | Internal result | open | [Source](../plurality-stability/THREE_CELL_EARLY_DIRECTIONAL_788.md) |
+| The matched live stage 30 at 197/250 admits gain 13/5 | Internal result | open | [Source](../plurality-stability/THREE_CELL_EARLY_DIRECTIONAL_788.md) |
+| Small centroid inversion forces approximation by a balanced affine fan | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SPATIALLY_SELECTIVE_BLOCK_EXCHANGE.md) |
+| Complementary spatial exchanges with a tied simplex have strict equality rigidity | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SPATIALLY_SELECTIVE_BLOCK_EXCHANGE.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

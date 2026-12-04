@@ -73,6 +73,17 @@ its shared squared increment by half of the discarded tail.
 This is one necessary condition with flexible exact spatial
 probes. It does not assert that this tail can always be overcome.
 
+At a rightmost contact the derivative bound
+\(r S'_r(A)\le r S'_r(T)\) supplies a second cap on the
+same tail. For instance (SX2) gives the necessary inequality
+\[
+ 2(N+1)I_N
+ +\frac{N+1}{2}\|T_{\sqrt r}\Pi_{\le N}[(h_N-1)D]\|_2^2
+ +\sum_{m=1}^N m r^m W_m(A)\le r S'_r(T).
+\]
+Use the Hermite derivative and \(m\ge N+1\) on the tail.
+[Rightmost contact derivative](THREE_CELL_CONTACT_CORRELATION_ANCHORS.md)
+
 ## Centroid inversion and convexity
 
 Write \(B\) for the matrix of row centroids \(b_i=\int x\,1_{A_i}\,d\gamma\).
@@ -129,6 +140,188 @@ gives a uniform first-degree saving on the actual class, whose
 size still has to be compared with the possible higher-degree
 loss.
 [Strong compactness and uniform local comparison](POSITIVE_CORRELATION_CONTINUATION.md)
+
+## Small inversion implies proximity to a balanced affine fan
+
+Assume the centered row centroid matrix \(B\) has rank two.
+Orient its edges cyclically and write \(d_{ij}=b_i-b_j\).
+Let \(I_{ij}\) be the contribution to the inversion in (SX3)
+from the ordered label pair \(i,j\), and set
+\[
+ \varepsilon_{ij}=\left(\frac{I_{ij}}
+                            {\sqrt{2\pi}|d_{ij}|}\right)^{1/3}.
+\]
+This notation uses just one orientation of each pair. The
+opposite orientation has the same value.
+
+Choose a threshold \(c_{ij}\) so the masses of
+\(A_i\cap\{d_{ij}\cdot x<c_{ij}\}\) and
+\(A_j\cap\{d_{ij}\cdot x>c_{ij}\}\) agree. Continuity and
+the endpoint masses \(1/3\) give such a threshold.
+Write \(e\) for the common error mass on this edge.
+The one-dimensional projected density is bounded by
+\(1/(\sqrt{2\pi}|d_{ij}|)\). Among all measures with this
+density cap and mass \(e\) on a half-line, the smallest
+first moment about its edge is \(\sqrt{2\pi}|d_{ij}|e^2/2\),
+by packing at the edge. Restrict the inversion integral
+to the product of the two error sets. Its cost is at least
+\(\sqrt{2\pi}|d_{ij}|e^3\), so \(e\le\varepsilon_{ij}\).
+At the threshold the projected union of \(A_i,A_j\) on
+the lower side has mass \(1/3\). Adding the third label
+shows that \(|c_{ij}|\le a|d_{ij}|\) for \(a=\Phi^{-1}(2/3)\).
+
+Put \(C=c_{12}+c_{23}+c_{31}\). Take \(L\) to be the map
+on the centroid plane with rows \(d_{12},d_{23}\), let
+\(s_{\min}\) be its least singular value, and put
+\[
+ R_0=\frac{a}{s_{\min}}
+        \left(\sqrt{|d_{12}|^2+|d_{23}|^2}+
+                      \sum_{ij}|d_{ij}|\right).
+\]
+Here and below the sums are over the three cyclic edges.
+If \(C>0\), the region where all three adjusted oriented
+differences \(d_{ij}\cdot x-c_{ij}\) are negative is a triangle
+in the projected variables of area \(C^2/2\). Equivalently
+its first two negative differences have absolute values
+whose sum is less than \(C\). If \(C<0\), the same assertion
+holds with all signs reversed and \(|C|\) in place of \(C\).
+At every point of this region at least one of the chosen
+halfspace comparisons is violated by the assigned label.
+The region therefore has mass at most \(2\sum_{ij}\varepsilon_{ij}\).
+Its inverse image in the centroid plane has radius at most
+\(R_0\) and area \(C^2/(2|\det L|)\). The Gaussian density
+lower bound on that ball gives
+\[
+ |C|\le
+  \left(8\pi|\det L| e^{R_0^2/2}
+                        \sum_{ij}\varepsilon_{ij}\right)^{1/2}.
+                                                               \tag{SX4}
+\]
+
+Change only \(c_{31}\) by subtracting \(C\). The three thresholds
+now sum to zero, so they are differences of three prices, and
+the pointwise winner of the affine scores \(b_i\cdot x-\beta_i\)
+defines a convex fan \(Y\). It differs from \(A\) only in the
+original comparison error sets or the adjusted strip on the
+third edge. Writing \(\gamma(A\ne Y)\) for label disagreement,
+\[
+ \gamma(A\ne Y)\le
+       2\sum_{ij}\varepsilon_{ij}
+                   +\frac{|C|}{\sqrt{2\pi}|d_{31}|}.
+\]
+The three prices can be adjusted to give exact measure \(1/3\)
+for each label. Minimize
+\(\mathbb E\max_i (b_i\cdot X-\beta_i)+\sum_i\beta_i/3\)
+on the centered price plane. This continuous convex objective
+is coercive since it is at least \(-\min_i\beta_i\), and it
+is differentiable because all tie planes are Gaussian null.
+The minimizing prices give the required masses.
+
+Under any such price adjustment a genuine transfer of a
+point from one label to another goes strictly from higher to
+lower price increment. The mass flows between the three
+labels therefore have no directed cycle. Decompose them into
+paths from net sources to net sinks. Each path uses at most
+two edges, so their total flow is at most twice the total
+positive excess mass of \(Y\). This is at most
+\(2\gamma(A\ne Y)\), since \(A\) is balanced. Thus the
+rebalanced fan differs from \(A\) on mass at most
+\[
+    3\left(2\sum_{ij}\varepsilon_{ij}
+                   +\frac{|C|}{\sqrt{2\pi}|d_{31}|}\right).
+\]
+Together with (SX2), this relates a finite-degree exchange
+test at a maximizing partition to an explicit affine
+approximation, using its actual centroid geometry.
+
+## Complementary exchanges with the simplex at a tie
+
+Suppose \(A\) and \(T\) are both balanced planar global maximizers
+at \(r\), with \(T\) the simplex. Take independent Gaussian
+blocks \(x,z\), put \(a=1_A(x)\), \(b=1_T(z)\), \(D=a-b\), and
+take any measurable sign \(h(x,z)\) satisfying
+\(\mathbb E[hD]=0\). The complementary ordinary outputs
+\[
+ c_+=\frac{a+b+hD}{2},\qquad c_-=\frac{a+b-hD}{2}
+\]
+are both exactly balanced. Their combined stability changes by
+\[
+ S_r(c_+)+S_r(c_-)-S_r(A)-S_r(T)
+       =\tfrac12\big[Q_r(hD)-Q_r(D)\big].                   \tag{SX5}
+\]
+This follows by expanding the two squares so the mixed terms
+cancel. In this construction the sign can depend asymmetrically
+on the two sources.
+
+The change in (SX5) is strictly negative unless the two outputs
+are the original two source labels in a fixed order, up to null
+sets. Indeed, equality would make both outputs global maximizers
+by dimension reduction and feasibility. Each would have a
+two-dimensional active subspace. Call these \(U,V\), and let
+\(E,F\) denote the two original planes, with the simplex on \(F\).
+View the bounded indicator vectors as tempered distributions.
+The Fourier transform of the sum \(a+b=c_++c_-\) is supported
+on \(U\cup V\), since each summand on the right is invariant
+in the directions perpendicular to its active plane.
+
+A planar simplex cell is an invertible linear image of the
+positive quadrant. Its indicator has full distributional
+Fourier support on the plane. For the quadrant, applying the
+two coordinate derivatives gives the point mass at zero.
+After Fourier transform this says that multiplying the
+transform by the product of the two linear frequency
+coordinates gives a nonzero constant, which has full support.
+Consequently the Fourier support of \(a+b\) contains \(F\):
+at every nonzero frequency on \(F\) the contribution from
+\(a\) is absent and the lifted simplex has full support there.
+Thus \(F\) lies in \(U\cup V\), which forces it to equal one
+of \(U,V\). After exchanging outputs assume \(U=F\).
+
+It follows that \(c_-(x,z)=a(x)+b(z)-c_+(z)\).
+An invariant translation \((u,w)\) of \(c_-\) makes
+\(a(x+u)-a(x)\) constant almost everywhere in \(x\), by Fubini
+and the displayed separation. Iteration and boundedness
+force the constant to vanish. Applying the same argument
+for every multiple of the translation shows that \(u\)
+belongs to the invariant directions of \(A\), hence \(u=0\)
+by full active rank. The two-dimensional invariant subspace of
+\(c_-\) therefore equals \(F\), so \(c_-\) depends only on
+\(x\). The separated sums then show \(c_-=a+\kappa\) and
+\(c_+=b-\kappa\) for a constant vector \(\kappa\). Balance
+gives \(\kappa=0\). This proves strictness for every genuine
+complementary exchange.
+
+A finite priced test follows without a restriction on geometric
+support. Put \(s_N=D\cdot T_r\Pi_{\le N}D\), with the projection
+on the two-block space, and define
+\[
+ I_N^{A,T}=\min_{p\in\mathbf1^\perp}
+                       \mathbb E[-s_N+p\cdot D]_+ .
+\]
+Equivalently minimize \(\mathbb E|s_N-p\cdot D|\), because
+\(\mathbb E D=0\). This objective is coercive on the
+centered price plane since each ordered label pair in the two
+independent sources has probability \(1/9\).
+At a minimizing price, the convex subgradient equation gives
+a sign \(h\) equal to \(\operatorname{sgn}(s_N-p\cdot D)\)
+at all nonzero values with \(\mathbb E[hD]=0\).
+On its zero set the subgradient initially takes values in
+\([-1,1]\). For each of the finitely many values of \(D\),
+preserve its mean on that set by choosing a subset of the
+required measure and replacing the value by a sign. This
+uses atomlessness and preserves the subgradient condition.
+The head cross term is then \(4I_N^{A,T}\) in the difference
+of the squared norms in (SX5). Dropping the new tail and
+using that the two inputs occupy independent coordinate blocks
+gives the necessary condition
+\[
+ I_N^{A,T}
+ +\tfrac14\|T_{\sqrt r}\Pi_{\le N}[(h-1)D]\|_2^2
+       \le \tfrac14\sum_{m>N}r^m[W_m(A)+W_m(T)].              \tag{SX6}
+\]
+The right side now uses one completely known spectrum.
+A strict violation tests two balanced ordinary competitors
+at once.
 
 ## A winner-stationary fixture with an improving swap
 
