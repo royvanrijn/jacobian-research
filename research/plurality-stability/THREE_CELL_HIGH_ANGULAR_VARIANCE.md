@@ -246,3 +246,107 @@ gamma survival integrals at the exact crossings from (HV4).
 · [Rational mixture, probes and radial row](three_cell_phase_price_obstruction.json)
 
     OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_phase_price_obstruction.py
+
+
+## Stronger variance with two shared means
+
+In this section use \(h(t)=\sin(\pi p(t))\) componentwise.
+The first-harmonic loss in the gain is \(2V_1(h/\pi)\).
+For a nonempty finite group \(J\) of latent indices, let
+\[
+ u_j=\ell^{2j}\frac{\Gamma(j+3/2)^2}{j!(j+1)!},\qquad
+ g_j(x)=\frac{e^{-x}x^{j+1/2}}{\Gamma(j+3/2)},\qquad
+ w_J(x)=\sum_{j\in J}u_jg_j(x).
+\]
+Here \(\ell\) is a fixed lower correlation anchor and \(x=t/d\).
+Put \(M_J=\sum_{j\in J}u_j\). Write \(G_{jk}\) for the Gram matrix
+\[
+ G_{jk}=\sqrt{u_ju_k}\int_0^\infty \frac{g_j(x)g_k(x)}{w_J(x)}\,dx,
+ \qquad e_j=\sqrt{u_j/M_J}.
+\]
+It satisfies \(Ge=e\). The functions
+\(\sqrt{u_j}\,g_j/w_J\) have matrix \(G\) in \(L^2(w_J\,dx)\).
+Their projections off constants have matrix \(G-ee^{\mathsf T}\).
+Thus if \(G-ee^{\mathsf T}\preceq(1-\gamma_J)I\), Bessel's
+inequality for this finite family gives
+\[
+ \sum_{j\in J} u_j\operatorname{Var}_{g_j\,dx}(f)
+ \ \ge\ \gamma_J\inf_b\int_0^\infty w_J(x)|f(x)-b|^2\,dx .
+\]
+For \(r\ge\ell\), coefficientwise monotonicity of \(r^{2j}\)
+in the exact gamma mixture implies
+\[
+ 2V_1(h/\pi)
+ \ \ge\ \frac{2dr}{\pi^2}\sum_J \gamma_J
+     \inf_b\int_0^\infty w_J(x)|h(dx)-b|^2\,dx .                 \tag{HV5}
+\]
+The groups in the sum must be disjoint.
+The same reasoning applies to just the first 12 latent
+components of the original variance. A finite phase expansion
+that contains polar degrees through 23 can therefore use (HV5)
+in its residual variance.
+
+The directed Gram evaluation gives the following choices both
+for \(\ell=22/25\) and for \(\ell=19/20\).
+The second anchor gives the stronger row at \(r=19/20\).
+
+| Choice | Latent indices | Certified \(\gamma_J\) |
+| --- | --- | ---: |
+| One mean | \(0,\ldots,5\) | \(1/2\) |
+| Two means, first group | \(0,\ldots,3\) | \(16/25\) |
+| Two means, second group | \(4,\ldots,11\) | \(3/5\) |
+
+Only one vector of three label means per group is required.
+At \(r=19/20\), the two groups give more variance than the
+four minimum-density groups on both rational test mixtures.
+The directed upper bounds on their priced functionals become
+\(-.0189\) and \(-.0098\). The single group gives upper bounds
+\(-.0094\) and \(-.0039\) on the same fixtures.
+
+To verify a Gram entry, factor \(w_J\) as
+\(e^{-x}x^{\min J+1/2}P(x)\).
+The polynomial \(P\) has strictly positive coefficients and
+positive constant term. On each interval of width \(1/256\)
+up to \(x=32\), bound \(1/P(x)\) using its two endpoint values.
+The numerator integral is a gamma moment and uses half-integer
+survival values. Beyond 32 use \(1/P(32)\) for the upper tail.
+The checker encloses \(G-ee^{\mathsf T}\) and verifies the
+positive pivots of the difference from \((1-\gamma_J)I\).
+
+[Directed spectral variance checker](check_three_cell_phase_spectral_reserve.py)
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_phase_spectral_reserve.py
+
+## The joint label domain of one sine mean
+
+Each normalized mean \(b\) of \((\sin(\pi p_i))_{i=1}^3\)
+under any common radial probability lies in the exact body
+\[
+ \mathcal C=\left\{b\in[0,1]^3:\ b_i\le\sum_{j\ne i}b_j,\
+                         \sum_i\arcsin b_i\le\pi\right\}.        \tag{HV6}
+\]
+This is the convex hull of all pointwise sine vectors.
+The triangle inequalities hold because widths \(p_i\) are
+angles in units of \(\pi\), so their sines are proportional
+to the lengths of the sides of a triangle, including degenerate
+limits. Also \(\arcsin(\sin(\pi p_i))\le\pi p_i\).
+Convexity of \(\arcsin\) on \([0,1]\) gives the convex hull inclusion.
+
+For the other direction, the cube cut by the three triangle
+inequalities has vertices \(0\), \((1,1,1)\), and permutations
+of \((1,1,0)\). Indeed a vector with coordinate sum at most two
+is a convex combination of the origin and the three pair
+vertices, with coefficients \((b_i+b_j-b_k)/2\) on
+the pair \(ij\). If its sum \(s\) exceeds two, subtract
+\(s-2\) from every coordinate and divide by \(3-s\) to reach
+the face of sum two. Each resulting coordinate is in \([0,1]\)
+and the triangle inequalities follow from the sum and the upper
+coordinate bound. The case \(s=3\) is the triple-one vertex.
+An extreme point of \(\mathcal C\) with slack in the
+\(\arcsin\) bound must be a vertex of this polytope.
+The triple-one vertex is outside \(\mathcal C\). All the
+remaining polytope vertices in \(\mathcal C\) are sine vectors.
+At an active \(\arcsin\) constraint the inverse angles
+\(p_i=\arcsin b_i/\pi\) already give a width vector.
+This proves the claim. Different normalized radial means are
+further constrained by their common width profile.

@@ -98,8 +98,16 @@ small s.
 
 For larger widths, round dependently to grid widths of sum one.
 Lower the cost and raise each projected response norm by its
-interpolation error. For any fixed B/s the supremum of the
-supporting quadratic over y>=y_min is convex in these three
+interpolation error. The diagonal lattice retains harmonics through
+80 within the first 100 polar degrees. Those omitted harmonics need
+a correction because their individual signs can differ. The squared
+amplitude has second derivative bounded by two, and balance of the
+three widths cancels its first derivative at equal widths. Thus the
+absolute sum of each omitted harmonic is bounded by the squared
+width deviation. Maximizing the normalized Gaussian monomials gives
+a total coefficient below \(9.712\cdot10^{-18}\), which the checker
+subtracts from the lattice cost. For any fixed B/s the supremum of
+the supporting quadratic over y>=y_min is convex in these three
 scalar arguments. Hence the same panel matrix bounds the
 interpolated support. Simplex faces are included.
 

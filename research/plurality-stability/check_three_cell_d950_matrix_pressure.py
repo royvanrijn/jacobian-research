@@ -53,6 +53,24 @@ h2=[-m*pi*(arb(m)/3).sin_pi()/2 for m in range(1,M+1)]
 h3=[(m*pi)**2/(6*arb(3).sqrt()) for m in range(1,M+1)]
 fac=[arb(2)**n*(1+arb(n)/2).gamma()/factorial(n) for n in range(1,N+1)]
 P=[[f(n,m) for m in range(1,max(M,ND)+1)] for n in range(1,N+1)]
+# Whole polar degrees may be discarded, but individual harmonics in a
+# retained degree can have either sign. Taylor at balance gives
+# |sum_i (a_m(b)^2-a_m(p_i)^2)| <= sum_i |p_i-b|^2.
+def peaked_gaussian_monomial(power):
+    if power == 0:
+        return one
+    center=arb(power)/2
+    return (center**center*(-center).exp()).upper()
+
+
+omitted_angular=sum(
+    fac[n-1]*max(peaked_gaussian_monomial(n),
+                 (K.sqrt()*peaked_gaussian_monomial(n-1)).upper())
+    *sum(f(n,m) for m in range(ND+1,n+1))
+    for n in range(ND+1,N+1)
+).upper()
+assert omitted_angular < enclose(Q(1,10**11))
+print("omitted normalized angular coefficient",omitted_angular,flush=True)
 const=arb_mat(2,2,[enclose(Q(".69"))-gamma[0][0],-(gamma[0][1]+gamma[1][0])/2,
                    -(gamma[0][1]+gamma[1][0])/2,enclose(Q(".126"))-gamma[1][1]])
 means=[];inw=[];outw=[]
@@ -175,7 +193,7 @@ def panel(a,b,idx,row):
         mix=4*X0*(1-X0) if X0>.5 else one
         loss=max(loss,theta(mix*amp[0]**2/(4*cc),mix*amp[1]**2/(4*cc),lam))
     # For larger widths use paired dependent rounding of the exact cost and response.
-    cmat=arb_mat(1,1+M+ND,[-c*row,*w,*di])*Mdiag
+    cmat=arb_mat(1,1+M+ND,[-c*row-omitted_angular,*w,*di])*Mdiag
     Kbound=one if not near else min((K*b+(pi*K).sqrt()*xa.sqrt().erfc()).upper(),(one/a).upper() if a>0 else arb(10))
     cerr=(3*(2*Kbound+6*sum(map(abs,w)))/(8*WID**2)).upper()
     C=np.array([abd(cmat[0,i]) for i in range(WID+1)])

@@ -199,3 +199,10 @@ neighborhood remains open.
 · [Local comparison through \(0.85\)](THREE_CELL_HIGH_RATE_RADIAL_COMPRESSION.md)
 · [Sharp angular diagonal and radial reduction](THREE_CELL_SHARP_ANGULAR_DIAGONAL.md)
 · [Fixed probes and local comparison through 0.95](THREE_CELL_HIGH_ALIGNED_HERMITE.md)
+
+
+A separate directed comparison excludes a frozen joint radial
+and angular moment region on \([.88,.959]\). It uses the aligned
+comparison at \(.88\) as a spectral anchor. The moment hypotheses
+and the two additional regions near \(.95\) are specified in the
+[directed moment-region comparison](THREE_CELL_PHASE_MOMENT_REGIONS.md).

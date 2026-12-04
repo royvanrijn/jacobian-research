@@ -1634,6 +1634,9 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Angular Mehler variances control row-weighted variance at every positive rate | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGH_ANGULAR_VARIANCE.md) |
 | Exact obstruction to linear phase pricing with a fixed rank-two radial row at 19/20 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGH_ANGULAR_VARIANCE.md) |
 | Directed arbitrary-width two-probe local comparison at 19/20 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D950_MATRIX_PRESSURE.md) |
+| Finite gamma spectral grouping retains angular variance with two shared means | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGH_ANGULAR_VARIANCE.md) |
+| Directed joint radial and angular moment regions through .959 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PHASE_MOMENT_REGIONS.md) |
+| Coupled radial and angular compression with a quadratic cap-violation charge | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TWO_HARMONIC_RADIAL_COUPLING.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
