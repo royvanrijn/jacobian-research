@@ -1387,6 +1387,9 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Stronger phase density and price bounds widen the unrestricted near-one interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_DENSITY_CUTOFF.md) |
 | Joint spectral pricing closes the supplied stage-51 radial comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_SIGNED_SINE_PRICING.md) |
 | Exact Gaussian scores give a complete three-arm winner chart in B4 | Internal result | open | [Source](../plurality-stability/THREE_CELL_COMPACT_WINNER_CHART.md) |
+| Spectator halfspaces and a unique triple for nearby balanced score winners | Internal result | open | [Source](../plurality-stability/THREE_CELL_SPECTATOR_HALFSPACE.md) |
+| Nearby global Gaussian maximizers have connected cells and one polar tripod | Internal result | open | [Source](../plurality-stability/THREE_CELL_GLOBAL_POLAR_CHART.md) |
+| Balanced stationary binary exteriors can lack a limiting direction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BINARY_TAIL_DIRECTION_OBSTRUCTION.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 
