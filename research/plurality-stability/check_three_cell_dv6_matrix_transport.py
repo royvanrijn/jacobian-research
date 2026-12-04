@@ -5,14 +5,14 @@ from math import comb, factorial
 from flint import arb, ctx
 
 
-def verify():
+def derivative_components(r=None, order=144):
     ctx.prec=100
-    r=(arb(3199)/4000).union(arb(3201)/4000)
+    if r is None:
+        r=(arb(3199)/4000).union(arb(3201)/4000)
     d=1-r*r
-    K=144
     costs=[arb(0),arb(0)]
     angular=arb(0)
-    for n in range(1,K+1):
+    for n in range(1,order+1):
         shape = 1+arb(n)/2
         weight=d*(2*r)**n*shape.gamma()**2/factorial(n)
         scale=2*r/d
@@ -41,9 +41,14 @@ def verify():
     epsd=30*r**29*(1+1/d)+2*r**31/d**2
     moment=(radial+angular).sqrt()
 
+    return moment,costs[0],costs[1]+epsd*2/3
+
+
+def verify():
+    moment,cost_up,cost_down=derivative_components()
     amplitude = arb(3)/10
-    left_bound = 2*moment/amplitude+costs[0]/amplitude**2
-    right_bound = 2*moment/amplitude+(costs[1]+epsd*2/3)/amplitude**2
+    left_bound = 2*moment/amplitude+cost_up/amplitude**2
+    right_bound = 2*moment/amplitude+cost_down/amplitude**2
     assert left_bound < 138 and right_bound < 124
 
     # PN1 and the centered-matrix replay supply these two input constants.

@@ -1587,6 +1587,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Matching polar matrix and projection exclude every direction in an amplitude cell near 0.80 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_DV6_MATCHED_PSD.md) |
 | Tilted angular Schur rows exclude large common moments through 0.85 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMMON_MOMENT_ANGULAR_SCHUR.md) |
 | Adverse width deviations must reach both a central and an outer disk | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_SUPPORT_PRESSURE.md) |
+| Four exact polar matrices exclude the principal amplitude band from 0.788 to 0.801 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_DV6_RATE_CHORD.md) |
+| Joint polar amplitude exclusions from 0.788 to 0.801 and around 0.82 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_DV6_JOINT_CELLS.md) |
+| Adverse profiles must carry energy in three separated radial regions | Internal result | proved | [Source](../plurality-stability/THREE_CELL_THREE_REGION_PRESSURE.md) |
+| A two-coordinate radial reduction with exact balanced feasible domain | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_ANGULAR_PRICES.md) |
+| A shared three-label radial-angular price excludes a full-band moment cell | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_ANGULAR_PRICES.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

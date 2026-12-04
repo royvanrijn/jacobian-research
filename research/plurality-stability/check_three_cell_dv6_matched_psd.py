@@ -20,7 +20,7 @@ def factor(data,d):
     return arb_mat([[arb(v)/d for v in row] for row in data])
 
 
-def verify(row,base,mesh):
+def verify_nodal_row(row,base,mesh):
     ctx.prec=100
     c=Fraction(row['s'])
     t=c*c
@@ -54,7 +54,7 @@ def verify_chunk(inp,base,mesh):
     N=base['J']+sum((j+1)//2 for j in range(1,base['N']+1))
     C0=arb_mat(N,N);C1=arb_mat(N,N);e=arb(0);et=arb(0)
     for row,weight in inp:
-        _,U,V,E,eta=verify(row,base,mesh)
+        _,U,V,E,eta=verify_nodal_row(row,base,mesh)
         w0=rat(weight)
         C0+=U*w0;C1+=V*w0;e+=E*w0
         et=max(et,eta)
@@ -75,25 +75,30 @@ def interval_ldl(mat):
     return True,n,min(d.lower() for d in diag)
 
 
-def main():
-    parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--rows", type=Path, default=ROWS)
-    parser.add_argument("--projection", type=Path, default=PROJECTION)
-    parser.add_argument('--mesh',type=int,default=144)
-    parser.add_argument('--workers',type=int,default=6)
-    parser.add_argument('--kappa',default='7/10')
-    parser.add_argument('--multiplier',default='251/250')
-    parser.add_argument('--norm',default='39/40')
-    a=parser.parse_args()
+def verify(*, rows=ROWS, projection=PROJECTION, mesh=144, workers=6,
+           kappa="7/10", multiplier="251/250", norm="39/40", exact_rate=None,
+           gamma_trivial=None,gamma_standard=None):
+    """Return exact audited matrix-curve inputs for the selected rate anchor."""
+    a=argparse.Namespace(rows=Path(rows),projection=Path(projection),
+                         mesh=mesh,workers=workers,kappa=kappa,
+                         multiplier=multiplier,norm=norm,exact_rate=exact_rate)
+    if a.exact_rate is not None:
+        assert a.exact_rate in ("197/250","797/1000","4/5","801/1000","41/50")
     with lzma.open(a.rows, "rt", encoding="utf-8") as file:
         base = json.load(file)
-    assert (base['r'], base['alpha'], base['J'], base['N'], base['diagonal'], base['den']) == (
-        '4/5', '3/10', 14, 12, 144, 2**40
-    )
+    source_rate=base['r']
+    assert source_rate in ("197/250","4/5","41/50")
+    cutoff,diag,count = {"197/250":(7,144,656),"4/5":(7,144,697),"41/50":(8,224,912)}[source_rate]
+    assert (base['alpha'],base['J'],base['N'],base['diagonal'],base['den']) == ('3/10',14,12,diag,2**40)
     bank=base.pop('rows')
+    assert len(bank)==count
+    if a.exact_rate is not None:
+        assert (source_rate == "41/50") == (a.exact_rate == "41/50")
+        base['r']=a.exact_rate
+    print("verified exact rate",base['r'],"from factor bank at",source_rate,flush=True)
     assert all(type(v) is int for v in base['balance'])
     points=[Fraction(0)]+[Fraction(s['s']) for s in bank]
-    assert len(bank)==697 and points==sorted(set(points)) and Fraction(1) in points and points[-1] == 7
+    assert points==sorted(set(points)) and Fraction(1) in points and points[-1] == cutoff
     N=base['J']+sum((j+1)//2 for j in range(1,base['N']+1))
     w=arb(0)
     radial=arb(0)
@@ -133,21 +138,54 @@ def main():
     ks,z=rat(a.kappa),rat(a.multiplier)
     lm=rat(a.norm)
     assert 0<ks<1 and 0<z and 0<lm
-    print("verified matrix target uses kappa, projection multiplier, spectral ratio:",
-          ks,z,lm,flush=True)
+    schur = gamma_trivial is not None or gamma_standard is not None
+    if schur:
+        assert gamma_trivial is not None and gamma_standard is not None
+        gammas = dict(trivial=rat(gamma_trivial),standard=rat(gamma_standard))
+        assert all(gamma>=0 for gamma in gammas.values())
+        print("verified matrix target uses diagonal level",ks,"and unscaled projection weights",
+              gammas,flush=True)
+    else:
+        print("verified matrix target uses kappa, projection multiplier, spectral ratio:",
+              ks,z,lm,flush=True)
+    pivots={}
     for key,mat in [('trivial',C0),('standard',C1)]:
         Q=arb_mat(N,N)
-        ps=[arb(v)*z/p['den'] for v in p[key]]
+        ps=[arb(v)/p['den'] for v in p[key]] if schur else [arb(v)*z/p['den'] for v in p[key]]
         for i in range(N):
             for j in range(N):
-                Q[i,j]=lm*((ks if j==i else arb(0))+(1-ks)*ps[i]*ps[j])-mat[i,j]
+                if schur:
+                    Q[i,j]=(ks if j==i else arb(0))+gammas[key]*ps[i]*ps[j]-mat[i,j]
+                else:
+                    Q[i,j]=lm*((ks if j==i else arb(0))+(1-ks)*ps[i]*ps[j])-mat[i,j]
                 if i==j:
                     Q[i,j]-=(w+radial+tail)
         chk=interval_ldl(Q)
         print(key,"LDL",chk,flush=True)
         if not chk[0]:
-            raise SystemExit("Matching PSD did not verify at requested spectral level")
+            raise ArithmeticError("Matching PSD did not verify at requested spectral level")
+        pivots[key]=chk[2]
+    return dict(rate=base["r"],count=count,width=w.upper(),radial=radial.upper(),
+                exterior=tail.upper(),interpolation=(w+radial).upper(),
+                total=(w+radial+tail).upper(),min_pivots=pivots)
 
+
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--rows", type=Path, default=ROWS)
+    parser.add_argument("--projection", type=Path, default=PROJECTION)
+    parser.add_argument('--mesh',type=int,default=144)
+    parser.add_argument('--workers',type=int,default=6)
+    parser.add_argument('--kappa',default='7/10')
+    parser.add_argument('--multiplier',default='251/250')
+    parser.add_argument('--norm',default='39/40')
+    parser.add_argument("--exact-rate", choices=("197/250","797/1000","4/5","801/1000","41/50"),
+                        help="Replay the stored shape factors at an exact rate.")
+    parser.add_argument('--gamma-trivial')
+    parser.add_argument('--gamma-standard')
+    a=parser.parse_args()
+    verify(**vars(a))
 
 if __name__=="__main__":
     main()
