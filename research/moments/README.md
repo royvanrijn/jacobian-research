@@ -1390,7 +1390,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Spectator halfspaces and a unique triple for nearby balanced score winners | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SPECTATOR_HALFSPACE.md) |
 | Nearby global Gaussian maximizers have connected cells and one polar tripod | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_POLAR_CHART.md) |
 | Balanced stationary binary exteriors can lack a limiting direction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BINARY_TAIL_DIRECTION_OBSTRUCTION.md) |
-| Six complete late sine gain covers at 0.7805 and 0.784 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LATE_SIGNED_SINE_GAINS.md) |
+| Seven complete late sine gain covers at 0.7805 and 0.784 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LATE_SIGNED_SINE_GAINS.md) |
 | Directed polar interface comparison excludes every nearby nonsimplex maximizer | Internal result | proved | [Source](../plurality-stability/THREE_CELL_POLAR_INTERFACE_COMPARISON.md) |
 | Translation pressure and a shorter binary seed widen unrestricted near-one optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_TRANSLATED_PRESSURE.md) |
 | A radial partition of unity localizes the exact transfer comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RELATIVE_RADIAL_CUTOFF.md) |
@@ -1422,6 +1422,12 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Sharp independent core envelopes fail on one exact aligned mass table | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONTINUOUS_CONDITIONAL_GAUGE.md) |
 | Compact score fields and prices suffice for polar winner rigidity | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NESTED_CONE_GEOMETRY.md) |
 | Weighted panel first moments enclose the compact transfer interaction with relative error | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RELATIVE_RADIAL_CUTOFF.md) |
+| Positive shared panel probes approximate the weighted Mehler interaction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROJECTED_PANEL_INTERACTION.md) |
+| Price-free flow tests for actual maximizers with shared score and interaction moments | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FLOW_WINNER_CUT.md) |
+| Arbitrary pinned microscopic vertex defects strictly lose stability | Internal result | proved | [Source](../plurality-stability/THREE_CELL_VERTEX_BALANCE.md) |
+| Integrated angular seams and common clocks widen unrestricted near-one optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_CLOCK_REBUDGET.md) |
+| Directed live signed-sine comparison at 489/625 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_REFLECTED_JOIN_7824.md) |
+| The corrected three-cell global interval reaches 489/625 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_REFLECTED_JOIN_7824.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 

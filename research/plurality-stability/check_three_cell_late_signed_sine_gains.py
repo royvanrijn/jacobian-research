@@ -25,6 +25,7 @@ SCOPES = (
     (Q(1561, 2000), 87, Q(33, 10), Q(109, 1000), Q(393, 100), "scalar", 140),
     (Q(98, 125), 92, Q(33, 10), Q(13, 125), Q(393, 100), "scalar", 154),
     (Q(98, 125), 112, Q(67, 20), Q(89, 1000), Q(393, 100), "scalar", 149),
+    (Q(98, 125), 128, Q(169, 50), Q(19, 250), Q(393, 100), "scalar", 163),
 )
 RECEIPT = Path(__file__).with_name("three_cell_late_signed_sine_gains_verification.json.xz")
 
@@ -92,7 +93,7 @@ def main():
     if tape["source_sha256"] != proof_pins():
         raise ValueError("Changed proof dependencies")
     if [r["scope"] for r in tape["records"]] != [serialized_scope(s) for s in SCOPES]:
-        raise ValueError("The six fixed support records are required")
+        raise ValueError("The seven fixed support records are required")
     high.mean_cap.floor.certify_pointwise()
     high.mean_cap.floor.certify_gains()
     for spec, record in zip(SCOPES, tape["records"], strict=True):
