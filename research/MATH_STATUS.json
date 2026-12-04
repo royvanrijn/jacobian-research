@@ -10656,18 +10656,21 @@
           "review_status": "internal_only",
           "canonical_source": "plurality-stability/THREE_CELL_FINITE_AMPLITUDE_ALIGNED_OBSTRUCTION.md",
           "checker": "plurality-stability/check_three_cell_equal_pair_aligned.py",
-          "artifact_hash": "sha256:c24697ee776ec7aadd8e29d55e728a8edd06d3dd5f4b48bf6e78f01652430e70",
+          "artifact_hash": "sha256:5d0631178aa92a5228712e46dc26d7b33c41090f45b1556722f22a8e4e9a3956",
           "evidence": [
             "plurality-stability/three_cell_equal_pair_aligned_inputs.json",
-            "plurality-stability/three_cell_equal_pair_aligned_verification.json"
+            "plurality-stability/three_cell_equal_pair_aligned_verification.json",
+            "plurality-stability/three_cell_equal_pair_aligned_refined_inputs.json",
+            "plurality-stability/three_cell_equal_pair_aligned_refined_verification.json"
           ],
-          "proof_type": "exact balanced annular witness with directed polar integrals and analytic pairwise angular loss",
+          "proof_type": "exact balanced annular witnesses, directed polar integrals, analytic pairwise and shared angular losses",
           "replay_commands": [
-            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_equal_pair_aligned.py --verify"
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_equal_pair_aligned.py --verify",
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_equal_pair_aligned.py --verify --refined"
           ],
-          "title": "Finite-amplitude aligned-arc failure at 0.963 is excluded by angular compatibility",
-          "scope": "At exactly rho=963/1000 an exactly balanced 54-annulus profile with two equal circular masses has independently aligned excess in [1.6110119,1.6110319]e-7. The quadratic coefficient on the ray toward that profile is below -3.36e-6 at equal widths. Every ordinary planar partition realizing precisely the retained profile has excess below -9.69e-6. Neither the first failing rate for the relaxation nor the unrestricted comparison is determined.",
-          "verification_note": "Exact quota check, degree-750 Arb polar expansion with a uniform tail, negative directed ray curvature and a separate directed EP2 plus GAC22 pair loss. The 62-annulus multistart optimization supplies numerical trial values only."
+          "title": "The independent aligned-arc relaxation fails at 0.9613 and 0.963",
+          "scope": "At rho=9613/10000 an exactly balanced 140-annulus equal-pair profile has aligned excess in [1.54724844,1.54908218]e-8, ray quadratic coefficient below -1.50e-6, and compatible excess below -6.0052e-6. A shared rank-one first-harmonic loss alone gives compatible excess below -2.1960e-6. The original 54-annulus witness at 963/1000 remains positive in the independent relaxation and strictly suboptimal under compatible pairing. The earliest failure of the relaxation remains undetermined.",
+          "verification_note": "Exact quota checks, degree-660 and degree-750 Arb expansions with uniform tails, directed ray curvature and EP2 plus GAC22 pair loss. EP5 supplies the separate rank-one margin at 0.9613. The multistart and refined-mesh continuations supply numerical trial values only."
         },
         {
           "id": "PIS-THREE-CELL-HIGH-RATE-ANGULAR-MODE-OBSTRUCTION",
@@ -33034,6 +33037,40 @@
           "review_status": "internal_only",
           "verification_note": "Analytic positivity of both calibrating trace coefficients and sine log-concavity give a uniform explicit coefficient without a mass-pair grid.",
           "replay_commands": []
+        },
+        {
+          "id": "PIS-THREE-CELL-BALANCED-PLANAR-EXCHANGE-LIFT",
+          "canonical_source": "plurality-stability/THREE_CELL_COMPLEMENTARY_EXCHANGE_FINITE_AMPLITUDE.md",
+          "title": "Strict balanced planar exchange gains persist in distinct Gaussian planes",
+          "scope": "Any balanced measurable complementary planar swap with strict positive combined gain persists on sufficiently close distinct Gaussian planes with exact quotas. At every positive correlation there is a strict sign-split gain for equal-width simplex slices twisted in both directions by at most pi/6, and a strict width-only gain on sufficiently narrow paired annuli with alternating width perturbations. Numerical screens on the untwisted adverse width fixture gave no gain.",
+          "proof_type": "exact quadratic exchange identity, Gaussian continuity, and atomless quota trims",
+          "verification_note": "Analytic transfer, equal-width phase sign, and paired-annulus width sign. The fixed numerical amplitudes and the adverse-width screens are floating-point diagnostics.",
+          "state": "proved",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": []
+        },
+        {
+          "id": "PIS-THREE-CELL-DISCRETE-EXTERIOR-DILATION-RIGIDITY",
+          "canonical_source": "plurality-stability/THREE_CELL_DISCRETE_EXTERIOR_DILATION.md",
+          "title": "Exact discrete exterior dilation forces a simplex exterior",
+          "scope": "At any fixed positive correlation r, a balanced planar maximizer with 1_A(rx)=1_A(x) almost everywhere outside a disk has a centered regular simplex exterior. For ordinary local finite-perimeter winners, a discrete r-invariant local finite-perimeter model is conical under the stated o(h_n^2) local L1 convergence. The latter rate and perimeter hypothesis are open for general outward limits. The conclusion leaves compact defects open.",
+          "proof_type": "Gaussian first-variation limit, log-periodic radial rigidity, line reflection, and score degree",
+          "verification_note": "Analytic proof. Unequal-gap cones illustrate the insufficiency of polynomially accurate line traces.",
+          "state": "proved",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": []
         }
       ],
       "open_questions": [
@@ -348986,6 +349023,11 @@
             "path": "plurality-stability/THREE_CELL_SCORE_DEGREE_AND_JUNCTION_ORIENTATION.md",
             "sha256": "e13263e8e745671d87798f0e508c6c269bd8ed72356d9eeb14e269e675297417",
             "locator": "Exterior degree transfer, common-support reduction and local index count, SD1–SD6"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_DISCRETE_EXTERIOR_DILATION.md",
+            "sha256": "8f6927f92882b4361aa5949865265581fbbad0181ee765846d7ecc5b21c57468",
+            "locator": "Stationarity of the fixed model, DC1–DC4; Dilation rigidity; Exact tails and the angular word"
           }
         ],
         "next_action": "Exclude a nonsimplex tie in the unresolved intermediate range. The tied shape must have a uniformly positive dilation residual and annular mass error. At tangential endpoint contact, balanced dilation provides a curvature or radial-moment obstruction. Exact simultaneous circular saturation now forces the simplex. The remaining candidate has positive integrated angular envelope slack, uniformly on compact correlation intervals. Prove that this or another structural deficit exceeds any positive relaxed gain for a nonsimplex tied competitor. For a compact discrepancy, try to establish the cumulative tilted spectator order by a mass-preserving transfer coupled across actual winning regions. Source identities and individual score-ray tests do not imply the needed ordering. In the compact branch either force circular connectivity of actual winners or use the uniform disconnected-slice witness in a comparison that changes shapes and retains the mass constraints. Determine whether actual maximality rules out the thick radial recurrence in the exact-line branch, or produces a clean annulus and then excludes the remaining disconnected compact competitors. Control a moving nonsimplex branch or derive finite approximate tripod geometry from unrestricted global maximality. The fixed-shape witness does not bound the number of moving contacts. A right tie at r<=73/100 has quantitative simultaneous three-label angular mass. The constant-direction surface criterion fails on ordinary balanced partitions, while the adaptive surface functional is lower semicontinuous, attains its infimum and retains tagged interfaces at a simplex energy limit. Its global minimizer classification is open. The simplex adaptive surface energy has a coercive smooth three-arm Hessian, including moving junctions; rough and topologically distinct adaptive minimizers are still uncontrolled. Normal saturation is equivalent to componentwise score stationarity and nonnegative first extra-coordinate form, and forces complete adjacency. A fixed finite family of dual tests cannot certify the sharp adaptive minimum near one. Regular compact ties admit finite analytic charts and one-sided power-law improvement under strict accumulation. If all nonsimplex ties at a correlation are regular compact the global gap has exact convergent Puiseux germs on both sides. A pure-exterior right tie has a strict minimum enclosing radius where the truncated first-moment threshold is positive. General adaptive minimizers obey a two-pressure stationarity law for a mixture of attaining tests, with strictly positive tensions at regular junctions and analytic regularity of already two-phase open regions. Controlling third-phase incursions and classifying the global adaptive minimizers remain open. Adaptive minimizers have positive support density, line or tripod tangents, exact tagged convergence at tripods, and isolated tripod points. At line tangents any tag excess is a collapsed third phase and requires collinearity for every sharp frozen test. A reflection of a single actual maximizing cell now rules out all disk cells and forces noncollinear mirror corners in the bounded convex case. For actual balanced maximizers, bounded winner components have zero signed posterior degree and paired transverse triple orientations. Any two triple points force all labels across their contracted bisector. Equal-radius triples select a specific three-type reflection witness. The rank-unrestricted adaptive surface problem still agrees with the maximizer correlation derivative and has a unique scalar diagonal certificate, with quantitative comparison at points of full tagged density. A stationary pressure mixture can be selected from sharp tests at common-scale tangents and gives higher-order constraints on smooth collapsed layers. Degenerate weighted Euclidean examples show why local geometry alone cannot exclude a layer. For actual maximizers, bounded reflected cells force same-label complement defects at both parallel infinities, even a bisected cell cannot have a one-sided binary exterior when bounded, and the odd Schur comparison gives an explicit mismatch spread condition for equal posteriors. Duplicated posteriors also require all pairs to share positive-measure families of slices. The adaptive problem has a sharp near-one perimeter limit in every rank and the sharp initial slope in rank at least two. A balanced alternating film shows sharp endpoint energy and Gaussian label convergence do not imply strict perimeter convergence. At actual noise maximizers the adaptive optimizer is an isometric normal frame, and mixed shape-correlation stationarity is equivalent to adaptive stationarity; equal radial second moments then force the simplex. Bounded spectators with a straight pair wall force two exterior straight arms and a disconnected exterior label, while uniform local asymptotic binary separation straightens exactly. Equal posteriors and critical posterior directions require at least five directed slice types, and compact simplex discrepancies have a degree-one proper posterior map. At a centroid mirror, actual candidates must have positive mismatch of the other two labels. A regular moving compact-exterior stationary branch must also solve the fixed-variance X-ray and Jacobi equations. Isolated ties remain open. The directional cut forces at least two uniformly nonflat tags on a nonsimplex compact-band candidate. A parallel pair and a straight different arc already force the simplex. Compact defects require large angular spread and have restricted support faces and spectator caps. Tilted centroid mirrors force directional crossover on their actual interfaces. These exclusions leave general curved or disconnected ties open. Compact defect hulls now have a forced exposed gap along a reference center ray, so every strictly convex hull and every convex defect support are excluded. Forward face contact orders and the weighted half-strip compensation constrain the remaining thick defects. Exact score lines force uniform full normal rank on all tags. The noncompact case and compact cases with bridged faces remain open. For continuation from below, test joint contact and slope feasibility on [69/100,7/10] for three cells using (6)–(7), or prove the upper comparison using the pressure-corrected radial identity."
@@ -355176,7 +355218,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COMPLEMENTARY_EXCHANGE_FINITE_AMPLITUDE.md",
-            "sha256": "c2d31a983871ad330bfc3b2a6e94a2a04ef01967a4da402fb66990a2d0e6b077",
+            "sha256": "51ffbc3e3b2d594f9ccba547969d2142e95fd0fd01a6753c090c42eb35c8118b",
             "locator": "Uniform simplex normal margin, global small-amplitude estimate and score truncations, FX1–FX3"
           },
           {
@@ -355343,9 +355385,14 @@
             "path": "plurality-stability/THREE_CELL_RELATIVE_EMPIRICAL_TRANSFER.md",
             "sha256": "404b8644050e2e9cc8f5b198dd1023f8b26752a2f5ae61bead3ef544be3b1ab3",
             "locator": "Angular score regret controls squared mismatch; A relative error for transfer optimization, ER1–ER3"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_DISCRETE_EXTERIOR_DILATION.md",
+            "sha256": "8f6927f92882b4361aa5949865265581fbbad0181ee765846d7ecc5b21c57468",
+            "locator": "Stationarity of the fixed model, DC1–DC4; Dilation rigidity; Exact tails and the angular word"
           }
         ],
-        "next_action": "Close the remaining A74>21/250 endpoint branch at 197/250 after modal transfer MT1 and apply SX1 to complete endpoint reserves. For the middle band, use the affine trace sorting cut and cubic score-controlled support comparison on the same assignment as the signed ray energy, including nonhemispheric candidates. For the high-rate comparison, use the common angular transfer bound and the exact-kernel three-radius correction SA1–SA5, or a geometric comparison on actual maximizers. AK1–AK3 require joint radii and PF1–PF4 supply a sharp constrained perimeter benchmark. EA1–EA3 and ER1–ER3 give quantitative finite shared-circle comparisons, including error relative to score regret."
+        "next_action": "Close the remaining A74>21/250 endpoint branch at 197/250 after modal transfer MT1 and apply SX1 to complete endpoint reserves. For the middle band, use the affine trace sorting cut and cubic score-controlled support comparison on the same assignment as the signed ray energy, including nonhemispheric candidates. For the high-rate comparison, use the common angular transfer bound and the exact-kernel three-radius correction SA1–SA5, or a geometric comparison on actual maximizers. AK1–AK3 require joint radii and PF1–PF4 supply a sharp constrained perimeter benchmark. EA1–EA3 and ER1–ER3 give quantitative finite shared-circle comparisons, including error relative to score regret. The directed 0.9613 width witness requires angular compatibility before the upper interval. Finite exchanges gain for opposite turns and for paired alternating-width annuli. A gain on the adverse untwisted profile or on general actual contacts remains open. The discrete exterior theorem identifies exact repeating tails. For general maximizers, the missing exterior input is quantitative control of the rescaled interface and its score traces."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -370462,7 +370509,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COMPLEMENTARY_EXCHANGE_FINITE_AMPLITUDE.md",
-            "sha256": "c2d31a983871ad330bfc3b2a6e94a2a04ef01967a4da402fb66990a2d0e6b077",
+            "sha256": "51ffbc3e3b2d594f9ccba547969d2142e95fd0fd01a6753c090c42eb35c8118b",
             "locator": "Uniform simplex normal margin, global small-amplitude estimate and score truncations, FX1–FX3"
           },
           {
@@ -587673,7 +587720,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COMPLEMENTARY_EXCHANGE_FINITE_AMPLITUDE.md",
-          "sha256": "c2d31a983871ad330bfc3b2a6e94a2a04ef01967a4da402fb66990a2d0e6b077",
+          "sha256": "51ffbc3e3b2d594f9ccba547969d2142e95fd0fd01a6753c090c42eb35c8118b",
           "locator": "Uniform simplex normal margin, global small-amplitude estimate and score truncations, FX1–FX3"
         }
       },
@@ -588058,8 +588105,8 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_FINITE_AMPLITUDE_ALIGNED_OBSTRUCTION.md",
-          "locator": "Directed witness and angular exclusion",
-          "sha256": "eec93c76ced2b71c228a8f18c3a6323c17f3f2b9bc09db446a30a351fb131cba"
+          "locator": "Directed witnesses and angular exclusion; The refined witness and a shared radial correction",
+          "sha256": "7f0a8da1c5062f6026b78980554510159090813531a96d545dd70bf99604401d"
         }
       },
       {
@@ -588213,6 +588260,36 @@
           "path": "plurality-stability/THREE_CELL_RELATIVE_EMPIRICAL_TRANSFER.md",
           "locator": "Angular score regret controls squared mismatch; A relative error for transfer optimization, ER1–ER3",
           "sha256": "404b8644050e2e9cc8f5b198dd1023f8b26752a2f5ae61bead3ef544be3b1ab3"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-BALANCED-PLANAR-EXCHANGE-LIFT",
+        "premises": [
+          "PIS-THREE-CELL-COMPLEMENTARY-EXCHANGES-WITH-TIED-SIMPLEX"
+        ],
+        "conclusion": "PIS-THREE-CELL-BALANCED-PLANAR-EXCHANGE-LIFT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_COMPLEMENTARY_EXCHANGE_FINITE_AMPLITUDE.md",
+          "sha256": "51ffbc3e3b2d594f9ccba547969d2142e95fd0fd01a6753c090c42eb35c8118b",
+          "locator": "Finite radial masks and close active planes, FX4; A phase test; An untwisted width test"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-DISCRETE-EXTERIOR-DILATION-RIGIDITY",
+        "premises": [
+          "PIS-THREE-CELL-GLOBAL-INTERFACE-LENGTH",
+          "PIS-THREE-CELL-SCORE-DEGREE-EXTERIOR-TRANSFER",
+          "PIS-THREE-CELL-TRANSLATION-DEGREE-EVERY-LABEL-UNBOUNDED"
+        ],
+        "conclusion": "PIS-THREE-CELL-DISCRETE-EXTERIOR-DILATION-RIGIDITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_DISCRETE_EXTERIOR_DILATION.md",
+          "sha256": "8f6927f92882b4361aa5949865265581fbbad0181ee765846d7ecc5b21c57468",
+          "locator": "Stationarity of the fixed model, DC1–DC4; Dilation rigidity; Exact tails and the angular word"
         }
       }
     ],
@@ -945968,10 +946045,11 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COMPLEMENTARY_EXCHANGE_FINITE_AMPLITUDE.md",
-          "sha256": "c2d31a983871ad330bfc3b2a6e94a2a04ef01967a4da402fb66990a2d0e6b077",
+          "sha256": "51ffbc3e3b2d594f9ccba547969d2142e95fd0fd01a6753c090c42eb35c8118b",
           "role": "proof",
           "claims": [
-            "PIS-THREE-CELL-COMPLEMENTARY-EXCHANGE-FINITE-AMPLITUDE"
+            "PIS-THREE-CELL-COMPLEMENTARY-EXCHANGE-FINITE-AMPLITUDE",
+            "PIS-THREE-CELL-BALANCED-PLANAR-EXCHANGE-LIFT"
           ],
           "dependencies": [
             "PIS-THREE-CELL-COMPLEMENTARY-EXCHANGES-WITH-TIED-SIMPLEX"
@@ -945985,6 +946063,12 @@
               "locator": "Uniform simplex normal margin, global small-amplitude estimate and score truncations, FX1–FX3",
               "nodes": [
                 "PIS-THREE-CELL-COMPLEMENTARY-EXCHANGE-FINITE-AMPLITUDE"
+              ]
+            },
+            {
+              "locator": "Finite radial masks and close active planes, FX4; A phase test; An untwisted width test",
+              "nodes": [
+                "PIS-THREE-CELL-BALANCED-PLANAR-EXCHANGE-LIFT"
               ]
             }
           ],
@@ -946898,7 +946982,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_FINITE_AMPLITUDE_ALIGNED_OBSTRUCTION.md",
-          "sha256": "eec93c76ced2b71c228a8f18c3a6323c17f3f2b9bc09db446a30a351fb131cba",
+          "sha256": "7f0a8da1c5062f6026b78980554510159090813531a96d545dd70bf99604401d",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION"
@@ -946914,7 +946998,7 @@
           ],
           "statements": [
             {
-              "locator": "Directed witness and angular exclusion",
+              "locator": "Directed witnesses and angular exclusion; The refined witness and a shared radial correction",
               "nodes": [
                 "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION"
               ]
@@ -946924,7 +947008,7 @@
         },
         {
           "path": "plurality-stability/check_three_cell_equal_pair_aligned.py",
-          "sha256": "c24697ee776ec7aadd8e29d55e728a8edd06d3dd5f4b48bf6e78f01652430e70",
+          "sha256": "5d0631178aa92a5228712e46dc26d7b33c41090f45b1556722f22a8e4e9a3956",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION"
@@ -947356,6 +947440,70 @@
             }
           ],
           "explanation": "Shared finite-circle transfer bounds have relative error in simplex score regret."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_DISCRETE_EXTERIOR_DILATION.md",
+          "sha256": "8f6927f92882b4361aa5949865265581fbbad0181ee765846d7ecc5b21c57468",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-DISCRETE-EXTERIOR-DILATION-RIGIDITY"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-GLOBAL-INTERFACE-LENGTH",
+            "PIS-THREE-CELL-SCORE-DEGREE-EXTERIOR-TRANSFER",
+            "PIS-THREE-CELL-TRANSLATION-DEGREE-EVERY-LABEL-UNBOUNDED"
+          ],
+          "gaps": [
+            "GAP-PIS-NONSIMPLEX-TIED-MAXIMIZER",
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [
+            {
+              "locator": "Stationarity of the fixed model, DC1–DC4; Dilation rigidity; Exact tails and the angular word",
+              "nodes": [
+                "PIS-THREE-CELL-DISCRETE-EXTERIOR-DILATION-RIGIDITY"
+              ]
+            }
+          ],
+          "explanation": "At any fixed positive correlation r, a balanced planar maximizer with 1_A(rx)=1_A(x) almost everywhere outside a disk has a centered regular simplex exterior. For ordinary local finite-perimeter winners, a discrete r-invariant local finite-perimeter model is conical under the stated o(h_n^2) local L1 convergence. The latter rate and perimeter hypothesis are open for general outward limits. The conclusion leaves compact defects open."
+        },
+        {
+          "path": "plurality-stability/three_cell_equal_pair_aligned_refined_inputs.json",
+          "sha256": "17c5e1cfc7fe542e8a941c64f87d61b6106dd68d2698712f0cc404db92034ccb",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-EXACT-POLAR-MOMENT-HIERARCHY",
+            "PIS-THREE-CELL-EXACT-SHARED-FIRST-MOMENT-WITH-TWO-EQUAL-CIRCULAR-MASSES",
+            "PIS-THREE-CELL-OPTIMIZED-ANGULAR-REMAINDER"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [],
+          "explanation": "Exact input and directed verification of the refined 0.9613 profile."
+        },
+        {
+          "path": "plurality-stability/three_cell_equal_pair_aligned_refined_verification.json",
+          "sha256": "c67687329b8c0ee8347e35ff486cb48422129f1de6d6e588a237965f8cc3bdab",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-EXACT-POLAR-MOMENT-HIERARCHY",
+            "PIS-THREE-CELL-EXACT-SHARED-FIRST-MOMENT-WITH-TWO-EQUAL-CIRCULAR-MASSES",
+            "PIS-THREE-CELL-OPTIMIZED-ANGULAR-REMAINDER"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [],
+          "explanation": "Exact input and directed verification of the refined 0.9613 profile."
         }
       ]
     },

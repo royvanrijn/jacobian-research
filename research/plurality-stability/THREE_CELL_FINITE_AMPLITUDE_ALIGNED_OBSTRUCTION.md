@@ -1,12 +1,14 @@
 # Finite-amplitude failure of the independent aligned-arc relaxation
 
-At \(\rho=963/1000\), an exactly balanced planar circular-mass profile
-\(p=(x,(1-x)/2,(1-x)/2)\) beats the simplex in the independent
-aligned-arc objective by more than \(1.6110\cdot10^{-7}\). The
-objective decreases along the same profile direction at small nonzero
-amplitudes from equal masses. Every ordinary planar partition with
-the specified profile has noise stability below the simplex by more
-than \(9.69\cdot10^{-6}\).
+At \(\rho=9613/10000\), an exactly balanced planar circular-mass
+profile \(p=(x,(1-x)/2,(1-x)/2)\) beats the simplex in the independent
+aligned-arc objective by more than \(1.5472\cdot10^{-8}\).
+The objective decreases along the same ray near equal widths.
+Every ordinary planar partition with these widths loses to the
+simplex by more than \(6.0052\cdot10^{-6}\). A shared first-harmonic
+comparison alone gives a loss greater than \(2.1960\cdot10^{-6}\).
+The original witness at \(\rho=963/1000\) gives a larger aligned gain
+and also loses after the angular correction.
 
 ## Search of the actual objective
 
@@ -68,9 +70,43 @@ and the earliest failing correlation open.
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/scan_three_cell_aligned_arc_objective.py
 ~~~
 
-## Directed witness and angular exclusion
+### Refined finite-amplitude search
 
-Equalizing the two other labels in the \(0.963\) trial, rounding the
+A second search placed additional annular boundaries near the
+origin, where the singled-out label first disappears. Use the
+survival coordinate \(e^{-t}\), add boundaries \(1-j/10^6\) for
+\[
+ j\in\{4,8,16,32,64,100,150,225,300,400,500,700,850,1050,1250,
+       1500,2000,3000,3500,4000,5000,6500,8000\},
+\]
+and start from the original profile on the subdivided annuli.
+Optimize over the singled-out masses \(x_j\in[0,1]\), with the
+annulus-weighted mean fixed at \(1/3\), using the exact-head value
+and its gradient. Warm starts follow decreasing correlation.
+The 77-annulus continuation gave positive trials at \(0.9618\)
+and \(0.961775\) and a negative trial at \(0.96175\) on the same
+nonconstant branch. Bisecting the near-origin panels and the
+coarsest remaining interior panels gave 140 annuli. Continuation
+on that mesh gave positive trials down to \(0.9613\), the lowest
+rate tested on the finer mesh. The rationalized last trial is
+the retained exact witness. A negative trial even on a closely
+related mesh cannot locate the first failure rate.
+
+At \(0.788,0.8,0.85,0.9,0.925,0.95\), a separate three-label search
+refined the uniform survival grid and the original witness grid
+by the boundaries \(1-2^j/2^{18}\) for \(0\le j\le15\).
+The starts included the original adverse profile, a balanced
+Hessian direction, and a nearly pure or two-label core or tail.
+The search also tested nonzero competitors by constraining their
+projection on the starting displacement to retain at least
+40 percent of its original value, and by optimizing the gain
+relative to the squared radial displacement. None gave positive
+gain. Some solves reached the iteration cap and the search
+supplies no upper bound for these rates.
+
+## Directed witnesses and angular exclusion
+
+For the first witness, equalizing the two other labels in the \(0.963\) trial, rounding the
 singled-label masses and restoring their exact quota gives the retained
 54-annulus input. The first label is absent on the innermost disk,
 which has Gaussian mass \(0.000576002\). The exact balance
@@ -127,6 +163,44 @@ times the aligned gain. This calculation covers every angular
 assignment realizing the specified profile, with no numerical
 angular maximization.
 
+### The refined witness and a shared radial correction
+
+The degree-660 replay for the 140-annulus witness at \(0.9613\)
+encloses its aligned gain in
+\[
+ [1.54724844,1.54908218]\cdot10^{-8}.
+\]
+It bounds the ray quadratic coefficient above by \(-1.50\cdot10^{-6}\)
+and the compatible excess above by \(-6.0052\cdot10^{-6}\)
+using the same blockwise extraction.
+
+There is also a separate comparison using a single shared
+moment configuration across all radii. Apply (GAC2) with the
+ordinary first-harmonic extraction \(V_\rho\). Its separable
+minorant is
+\[
+ V_\rho\,d\nu(t)d\nu(s)\ \ge\
+ c_\rho\,d\mu(t)d\mu(s),\qquad
+ c_\rho=\frac{\pi\rho(1-\rho)}{2(1+\rho)^2},\qquad
+ \mu=\operatorname{Gamma}(3/2,1-\rho).
+\]
+This follows from \(2\sqrt{ts}\le t+s\). The first-mode
+deficit in (GAC1) is nonnegative, so replacing \(V_\rho\)
+by this minorant preserves the lower bound on the loss.
+
+Put \(\theta(t)=\pi x(t)/2\), \(\beta(t)=\cos\theta(t)/\pi\),
+and set \(B=\mathbb E_\mu\beta\), \(U=\mathbb E_\mu[\beta\sin\theta]\),
+\(V=\mathbb E_\mu[\beta\cos\theta]\). The aligned rank-one pairing
+is \(4U^2+2B^2\). The directed checker proves
+\(3U/V-\max_{0<x<1}\tan\theta>1.0282\). By (EP5) the shared
+optimum of (EP1) then uses the boundary parameter
+\(y(t)=\sin^2\theta(t)\) on every radius. Its value is
+\(6U^2+2V^2\), so the loss is at least
+\(2c_\rho(B^2-U^2-V^2)>2.21155\cdot10^{-6}\).
+This is sufficient independently of the blockwise extraction.
+Both comparisons use part of the same kernel and their losses
+are used separately.
+
 The numerical search diagnoses the independent relaxation at
 high correlation. The directed witness rules out an argument
 that needs this relaxation to hold through the entire middle
@@ -137,9 +211,12 @@ over all feasible profiles remains open.
 
 ~~~sh
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_equal_pair_aligned.py --verify
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_equal_pair_aligned.py --refined --verify
 ~~~
 
-[Exact profile](three_cell_equal_pair_aligned_inputs.json)
-· [Directed receipt](three_cell_equal_pair_aligned_verification.json)
+[Original exact profile](three_cell_equal_pair_aligned_inputs.json)
+· [Original directed receipt](three_cell_equal_pair_aligned_verification.json)
+· [Refined exact profile](three_cell_equal_pair_aligned_refined_inputs.json)
+· [Refined directed receipt](three_cell_equal_pair_aligned_refined_verification.json)
 · [Exact first-harmonic pair envelope, EP2](THREE_CELL_EQUAL_PAIR_ANGULAR_MOMENTS.md#when-the-pair-bounds-can-be-attained-simultaneously)
 · [Optimized angular extraction, GAC21–GAC22](THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md#gac8-optimized-monotone-angular-remainder)

@@ -165,3 +165,128 @@ loses for all sufficiently large \(N\), by (FX3).
 This conclusion concerns the movements selected by convergence
 to the original winner scores. It does not rule out a finite
 exchange selected by genuinely different probes.
+
+## Finite radial masks and close active planes
+
+Take two ordinary balanced partitions \(a,b\) on the same Gaussian
+plane. Put \(D=a-b\), and let \(B\) be any measurable set with
+\(\int_B D\,d\gamma_2=0\). The complementary replacements
+\(a-1_BD\) and \(b+1_BD\) are ordinary and balanced. Quadratic
+expansion gives their combined gain over \(a,b\),
+\[
+ -2\langle 1_BD,T_r(1_{B^c}D)\rangle .
+ \tag{FX4}
+\]
+A strictly improving planar mask also gives a strictly improving
+mask on two distinct active planes. To see this, take independent
+planar \(x,w\), put \(z_\kappa=\kappa x+\sqrt{1-\kappa^2}w\), and
+write \(D_\kappa=a(x)-b(z_\kappa)\), \(D_0=a(x)-b(x)\). Both projections
+have correlation \(r\) with their own noisy counterparts in the
+four-dimensional Gaussian space. As \(\kappa\uparrow1\),
+\(D_\kappa\to D_0\) in probability by \(L^1\) continuity of
+Gaussian smoothing of the indicators. For each nonzero transfer
+vector \(v\) with \(m_v=\Pr(x\in B,D_0=v)>0\), keep only points
+of \(\{x\in B,D_0=D_\kappa=v\}\). Trim the finitely many sets
+to masses \(\tau_\kappa m_v\), where \(\tau_\kappa\) is the smallest
+untrimmed mass ratio among these sets. Atomlessness supplies the
+trims and \(\tau_\kappa\to1\). The resulting union \(B_\kappa\)
+has exact zero net transfer and
+\(1_{B_\kappa}D_\kappa\to1_BD_0\) in Gaussian \(L^2\).
+The complementary gain in the product space is again (FX4) with
+\(B_\kappa,D_\kappa\), and it converges to the planar gain by
+\(L^2\) boundedness of \(T_r\).
+
+### A phase test
+
+Suppose \(b\) is the simplex and \(a\) is the simplex at each
+radius turned through an angle \(\alpha(t)\) with
+\(|\alpha(t)|\le\pi/6\). If positive and negative shifts each
+have positive radial measure, (FX4) strictly improves the
+combined energy with \(B=\{\alpha(t)>0\}\). The mask is balanced
+because both slices have all three widths equal to \(1/3\).
+For a fixed radial pair let \(F(u)\) be the total agreement
+of two simplex sectors at relative turn \(u\) under the
+von Mises kernel \(k(\theta)=e^{a\cos\theta}\), \(a>0\).
+With angular probability measure \(d\theta/(2\pi)\), two
+derivatives of the arc integrals give
+\[
+  F''(u)=\frac{3}{(2\pi)^2}
+       \bigl[k(u+2\pi/3)+k(u-2\pi/3)-2k(u)\bigr]<0
+       \quad (|u|\le\pi/3).
+\]
+Here the cosines at both shifted arguments are at most
+\(\cos u\) and at least one is strictly less. For shifts \(s>0\)
+and \(-t<0\), the integrand in the mixed quadratic
+term of (FX4) is \(F(s+t)-F(s)-F(t)+F(0)\). This is
+strictly negative by integrating \(F''\) over
+\([0,s]\times[0,t]\), and pairs with a zero shift contribute
+zero.
+
+For a finite-amplitude numerical control with variable widths,
+use the original \(0.963\) exact equal-pair width profile, realizing
+it as consecutive arcs with centers \(0,\pm\pi(1+x)/2\) before
+the turns. Use the radial mask with survival coordinate between
+\(502187566139559/966431000000000\) and \(7/8\). The signed
+width integral on this mask is exactly zero in rational arithmetic.
+On the untwisted realization this mask gives combined loss
+\(0.00002288\), and the bounded radial and angular searches
+found no mask with positive combined gain. With turns \(+0.03\)
+inside and \(-0.03\) outside, the same mask gives combined gain
+\(0.00020946\). The better output improves on the twisted input
+by \(0.00036359\) and stays \(0.00012879\) below the simplex.
+These figures use floating-point polar Mehler sums and concern
+the specified test sources. The positive test isolates phase
+misalignment as a source of gain. The untwisted tests leave open
+whether a different mask can address width imbalance.
+[Exact widths and polar expansion](THREE_CELL_FINITE_AMPLITUDE_ALIGNED_OBSTRUCTION.md)
+
+### An untwisted width test
+
+An opposite-sign pattern in the widths can also give a strict
+gain with no angular turns. Fix two distinct positive radii.
+Choose two consecutive annuli of Gaussian mass \(\delta\) near
+each radius. In order of increasing radius, give label 1 widths
+\(1/3+a,1/3-a,1/3+a,1/3-a\) in these four annuli. Keep the
+other two widths equal everywhere, and use centered consecutive
+arcs with no common turn. Use width \(1/3\) outside the four
+annuli. Let \(B\) consist of the first and fourth annuli.
+Both complementary replacements with the simplex are exactly
+balanced because each retained group contains an equal-mass
+increase and decrease.
+
+At each fixed \(r\in(0,1)\) this mask gains for all sufficiently
+small \(a>0\) and then all sufficiently small \(\delta>0\).
+To prove the sign, divide each signed defect measure by
+\(a\delta\), let \(\delta\downarrow0\) at fixed \(a\), and then
+let \(a\downarrow0\). The radial limit puts each annulus
+measure on its specified circle. The angular derivative of
+the consecutive partition at width \(1/3\) is
+\[
+  \frac12(e_1-e_2)\delta_{\pi/3}
+     +\frac12(e_1-e_3)\delta_{-\pi/3}.
+\]
+Thus the two normalized defect measures tend to \(\mu\) and
+\(-\mu\) in this iterated limit, with \(\mu\ne0\) supported on
+the two circles. These weak limits pass through the double
+Mehler pairing because the kernel is continuous on a common
+compact support and the total variations are uniformly
+bounded. The Mehler quadratic energy of any nonzero
+compactly supported finite signed vector measure is strictly
+positive. Indeed, after absorbing the positive Gaussian
+factors into the measure, expand the kernel
+\(e^{r x\cdot y/(1-r^2)}\) into homogeneous degrees. The energy
+is a positive-coefficient sum of squared tensor moments.
+Its vanishing would force all polynomial moments of the
+weighted measure to vanish and hence the measure to be zero.
+The limiting mixed pairing is therefore strictly negative,
+as required by (FX4).
+
+For a numerical test at \(r=0.9\), take the four survival
+intervals with endpoints \(0.751,0.750,0.749\) and
+\(0.251,0.250,0.249\), and \(a=1/10\). The gain in combined
+energy is approximately \(2.6693\cdot10^{-7}\). The better
+output is still below the simplex by \(1.1553\cdot10^{-4}\).
+The experiment used the same polar sums as the phase test.
+The analytic sign argument concerns the specified limit of
+narrow paired annuli. It does not show that the untwisted
+adverse width profile admits an improving mask.

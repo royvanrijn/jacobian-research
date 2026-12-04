@@ -467,7 +467,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Sharp first/second angular moment energy at every mass | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_TWO_MODE_ENERGY.md) |
 | Global two-mode matrix certificates and an additional polar loss | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_TWO_MODE_ENERGY.md) |
 | Two positive aligned-arc profiles are excluded by compatible harmonic comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) |
-| Finite-amplitude aligned-arc failure at 0.963 is excluded by angular compatibility | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FINITE_AMPLITUDE_ALIGNED_OBSTRUCTION.md) |
+| The independent aligned-arc relaxation fails at 0.9613 and 0.963 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FINITE_AMPLITUDE_ALIGNED_OBSTRUCTION.md) |
 | Fixed angular extractions cannot repair independent alignment near one | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGH_RATE_ANGULAR_MODE_OBSTRUCTION.md) |
 | Polar slice flux gives a sharp constrained perimeter and near-one stability limit | Internal result | proved | [Source](../plurality-stability/THREE_CELL_POLAR_PERIMETER_FLOW.md) |
 | The exact full-angular two-circle envelope fails near one | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FULL_ANGULAR_PAIR_LIMIT.md) |
@@ -1561,6 +1561,8 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Shared finite-circle bounds converge at a uniform rate for measurable profiles | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EMPIRICAL_ANGULAR_BOUNDS.md) |
 | Shared finite-circle transfer bounds have relative error in simplex score regret | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RELATIVE_EMPIRICAL_TRANSFER.md) |
 | The first-mode cap-Gram fidelity is exact on a wider circular width cube | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) |
+| Strict balanced planar exchange gains persist in distinct Gaussian planes | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMPLEMENTARY_EXCHANGE_FINITE_AMPLITUDE.md) |
+| Exact discrete exterior dilation forces a simplex exterior | Internal result | proved | [Source](../plurality-stability/THREE_CELL_DISCRETE_EXTERIOR_DILATION.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

@@ -1,0 +1,12 @@
+{
+  "input_sha256": "17c5e1cfc7fe542e8a941c64f87d61b6106dd68d2698712f0cc404db92034ccb",
+  "rate": "9613/10000",
+  "aligned_excess_lower": "[1.5472484421133381266724544994e-8 +/- 4.20e-37]",
+  "aligned_excess_upper": "[1.5490821700175599632412311373e-8 +/- 9.61e-38]",
+  "extracted_angular_loss_lower": "[6.0207138901379446525491941166e-6 +/- 1.81e-35]",
+  "compatible_excess_upper": "[-6.0052230684377555003896257364e-6 +/- 8.08e-37]",
+  "ray_quadratic_coefficient": "[-1.51e-6 +/- 2.99e-9]",
+  "rank_one_EP5_margin": "[1.0282644039440304758217543837 +/- 4.78e-29]",
+  "rank_one_first_mode_loss_lower": "[2.2115598125214585023248493154e-6 +/- 1.54e-35]",
+  "compatible_excess_using_only_rank_one_upper": "[-2.1960689908212693501652809352e-6 +/- 3.43e-35]"
+}

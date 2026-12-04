@@ -13,6 +13,8 @@ from check_three_cell_optimized_angular import upper_k
 
 INPUT = Path(__file__).with_name("three_cell_equal_pair_aligned_inputs.json")
 RECEIPT = INPUT.with_name("three_cell_equal_pair_aligned_verification.json")
+REFINED_INPUT = INPUT.with_name("three_cell_equal_pair_aligned_refined_inputs.json")
+REFINED_RECEIPT = INPUT.with_name("three_cell_equal_pair_aligned_refined_verification.json")
 
 
 def first_mode_loss(rho, survival, singled):
@@ -93,7 +95,26 @@ def ray_curvature(rho, order, survival, singled):
     return (3 * (curvature + (-tail).union(tail)) / 2)
 
 
-def evaluate(path):
+def shared_first_mode_loss(rho, survival, singled):
+    """Use the rank-one GAC2 minorant and the EP5 shared optimizer."""
+    weight = polar.shell_masses(survival, 1, 1 - rho)
+    angles = [polar.original.enclose(x / 2) for x in singled]
+    sine = [x.sin_pi() for x in angles]
+    cosine = [x.cos_pi() for x in angles]
+    beta = [c / arb.pi() for c in cosine]
+    b = polar.weighted(weight, beta)
+    u = polar.weighted(weight, [a * s for a, s in zip(beta, sine, strict=True)])
+    v = polar.weighted(weight, [a * c for a, c in zip(beta, cosine, strict=True)])
+    max_tangent = max((s / c).upper() for x, s, c in
+                      zip(singled, sine, cosine, strict=True) if 0 < x < 1)
+    margin = 3 * u / v - max_tangent
+    loss = arb.pi() * rho * (1 - rho) / (1 + rho)**2 * (b**2 - u**2 - v**2)
+    if not (margin > 0 and loss > 0):
+        raise ValueError(f"Unverified shared first-mode condition: {margin}, {loss}")
+    return margin.lower(), loss.lower()
+
+
+def evaluate(path, *, shared=False):
     ctx.prec = polar.PRECISION
     record = json.loads(path.read_text())
     survival = tuple(map(Fraction, record["survival"]))
@@ -109,22 +130,34 @@ def evaluate(path):
     curvature = ray_curvature(rho, record["order"], survival, singled)
     if not (upper < 0 and curvature < 0):
         raise ValueError(f"Unverified sign: compatible upper {upper}, curvature {curvature}")
-    return {"input_sha256": sha256(path.read_bytes()).hexdigest(),
-            "rate": record["rate"],
-            "aligned_excess_lower": str(excess.lower()),
-            "aligned_excess_upper": str(excess.upper()),
-            "extracted_angular_loss_lower": str(loss),
-            "compatible_excess_upper": str(upper),
-            "ray_quadratic_coefficient": str(curvature)}
+    report = {"input_sha256": sha256(path.read_bytes()).hexdigest(),
+              "rate": record["rate"],
+              "aligned_excess_lower": str(excess.lower()),
+              "aligned_excess_upper": str(excess.upper()),
+              "extracted_angular_loss_lower": str(loss),
+              "compatible_excess_upper": str(upper),
+              "ray_quadratic_coefficient": str(curvature)}
+    if shared:
+        margin, shared_loss = shared_first_mode_loss(rho, survival, singled)
+        shared_upper = (excess - shared_loss).upper()
+        if not shared_upper < 0:
+            raise ValueError(f"Unverified shared first-mode comparison: {shared_upper}")
+        report.update(rank_one_EP5_margin=str(margin),
+                      rank_one_first_mode_loss_lower=str(shared_loss),
+                      compatible_excess_using_only_rank_one_upper=str(shared_upper))
+    return report
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--inputs", type=Path, default=INPUT)
+    inputs = parser.add_mutually_exclusive_group()
+    inputs.add_argument("--inputs", type=Path, default=INPUT)
+    inputs.add_argument("--refined", action="store_true")
     parser.add_argument("--verify", action="store_true")
     args = parser.parse_args()
-    observed = evaluate(args.inputs)
-    if args.verify and observed != json.loads(RECEIPT.read_text()):
+    observed = evaluate(REFINED_INPUT if args.refined else args.inputs, shared=args.refined)
+    receipt = REFINED_RECEIPT if args.refined else RECEIPT
+    if args.verify and observed != json.loads(receipt.read_text()):
         raise ValueError("Directed equal-pair replay differs from the retained receipt")
     print(json.dumps(observed, indent=2))
 

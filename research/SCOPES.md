@@ -6648,9 +6648,9 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 ### PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION
 
-[Finite-amplitude aligned-arc failure at 0.963 is excluded by angular compatibility](plurality-stability/THREE_CELL_FINITE_AMPLITUDE_ALIGNED_OBSTRUCTION.md)
+[The independent aligned-arc relaxation fails at 0.9613 and 0.963](plurality-stability/THREE_CELL_FINITE_AMPLITUDE_ALIGNED_OBSTRUCTION.md)
 
-**Exact scope:** At exactly rho=963/1000 an exactly balanced 54-annulus profile with two equal circular masses has independently aligned excess in [1.6110119,1.6110319]e-7. The quadratic coefficient on the ray toward that profile is below -3.36e-6 at equal widths. Every ordinary planar partition realizing precisely the retained profile has excess below -9.69e-6. Neither the first failing rate for the relaxation nor the unrestricted comparison is determined.
+**Exact scope:** At rho=9613/10000 an exactly balanced 140-annulus equal-pair profile has aligned excess in [1.54724844,1.54908218]e-8, ray quadratic coefficient below -1.50e-6, and compatible excess below -6.0052e-6. A shared rank-one first-harmonic loss alone gives compatible excess below -2.1960e-6. The original 54-annulus witness at 963/1000 remains positive in the independent relaxation and strictly suboptimal under compatible pairing. The earliest failure of the relaxation remains undetermined.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -6658,7 +6658,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Exact quota check, degree-750 Arb polar expansion with a uniform tail, negative directed ray curvature and a separate directed EP2 plus GAC22 pair loss. The 62-annulus multistart optimization supplies numerical trial values only.
+**Verification limits:** Exact quota checks, degree-660 and degree-750 Arb expansions with uniform tails, directed ray curvature and EP2 plus GAC22 pair loss. EP5 supplies the separate rank-one margin at 0.9613. The multistart and refined-mesh continuations supply numerical trial values only.
 
 ### PIS-THREE-CELL-HIGH-RATE-ANGULAR-MODE-OBSTRUCTION
 
@@ -21851,6 +21851,34 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Analytic positivity of both calibrating trace coefficients and sine log-concavity give a uniform explicit coefficient without a mass-pair grid.
+
+### PIS-THREE-CELL-BALANCED-PLANAR-EXCHANGE-LIFT
+
+[Strict balanced planar exchange gains persist in distinct Gaussian planes](plurality-stability/THREE_CELL_COMPLEMENTARY_EXCHANGE_FINITE_AMPLITUDE.md)
+
+**Exact scope:** Any balanced measurable complementary planar swap with strict positive combined gain persists on sufficiently close distinct Gaussian planes with exact quotas. At every positive correlation there is a strict sign-split gain for equal-width simplex slices twisted in both directions by at most pi/6, and a strict width-only gain on sufficiently narrow paired annuli with alternating width perturbations. Numerical screens on the untwisted adverse width fixture gave no gain.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Analytic transfer, equal-width phase sign, and paired-annulus width sign. The fixed numerical amplitudes and the adverse-width screens are floating-point diagnostics.
+
+### PIS-THREE-CELL-DISCRETE-EXTERIOR-DILATION-RIGIDITY
+
+[Exact discrete exterior dilation forces a simplex exterior](plurality-stability/THREE_CELL_DISCRETE_EXTERIOR_DILATION.md)
+
+**Exact scope:** At any fixed positive correlation r, a balanced planar maximizer with 1_A(rx)=1_A(x) almost everywhere outside a disk has a centered regular simplex exterior. For ordinary local finite-perimeter winners, a discrete r-invariant local finite-perimeter model is conical under the stated o(h_n^2) local L1 convergence. The latter rate and perimeter hypothesis are open for general outward limits. The conclusion leaves compact defects open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Analytic proof. Unequal-gap cones illustrate the insufficiency of polynomially accurate line traces.
 
 ### Supporting statements and targets
 
