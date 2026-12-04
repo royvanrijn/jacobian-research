@@ -193,7 +193,6 @@ envelope itself exceeds the simplex.
 
     OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/scan_three_cell_stage74_shared_coloring.py
 
-Further extension needs a positive relative endpoint reserve
-on all amplitudes or a band-wide repetition of the joint
-priced comparison. The present chord uses its right endpoint
-with zero relative reserve.
+The [relative-reserve comparison](THREE_CELL_PROFILE_REFLECTED_CONTINUATION_788.md)
+retains a positive margin on the full amplitude domain and
+carries the same angular correction onto the next band.

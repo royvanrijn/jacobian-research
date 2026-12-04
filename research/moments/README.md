@@ -1563,6 +1563,9 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Signed tilted feature support excludes two high-amplitude Stage 74 rectangles | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STAGE74_SIGNED_FEATURES.md) |
 | The complete Stage 74 endpoint comparison at 197/250 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_REFLECTED_JOIN_788.md) |
 | The contiguous balanced three-cell simplex interval reaches 197/250 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_REFLECTED_JOIN_788.md) |
+| The terminal Stage 74 comparison retains relative reserve 1/200000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_REFLECTED_CONTINUATION_788.md) |
+| The frozen angular loss and the reflected comparison extend to 3941/5000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_REFLECTED_CONTINUATION_788.md) |
+| The contiguous three-cell simplex interval extends through 0.78800005 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROFILE_REFLECTED_CONTINUATION_788.md) |
 | Three-arm right contacts obey a quadratic apex-displacement bound | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RIGHT_CONTACT_APEX_STRESS.md) |
 | Shared finite-circle bounds converge at a uniform rate for measurable profiles | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EMPIRICAL_ANGULAR_BOUNDS.md) |
 | Shared finite-circle transfer bounds have relative error in simplex score regret | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RELATIVE_EMPIRICAL_TRANSFER.md) |
