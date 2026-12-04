@@ -28993,8 +28993,8 @@
         },
         {
           "id": "PIS-THREE-CELL-COMPLETE-LIVE-LATE-SINE-GAINS",
-          "title": "Seven complete late sine gain covers at 0.7805 and 0.784",
-          "scope": "For the supplied exact adverse-profile states, first sine gains at least 31/10, 16/5, 33/10, 67/20 and 169/50 hold at correlation 98/125 and stages 65, 79, 92, 112 and 128. Gains 63/20 and 33/10 hold at correlation 1561/2000 and stages 55 and 87. All seven covers use reserve 1/100000 and retain the full amplitude domain. The stage-55 low-amplitude branch uses the full residual metric. The full live history separately gives the terminal comparison at 1561/2000. The terminal comparison at 98/125 remains open.",
+          "title": "Eight complete late sine gain covers at 0.7805 and 0.784",
+          "scope": "For the supplied exact adverse-profile states, first sine gains at least 31/10, 16/5, 33/10, 67/20, 169/50 and 171/50 hold at correlation 98/125 and stages 65, 79, 92, 112, 128 and 184. Gains 63/20 and 33/10 hold at correlation 1561/2000 and stages 55 and 87. All eight covers use reserve 1/100000 and retain the full amplitude domain. The stage-55 low-amplitude branch uses the full residual metric. Stage 184 uses 276 high-amplitude cells, including one finer directed mesh. The live terminal comparison at 98/125 remains open.",
           "state": "proved",
           "dependency_coverage": "partial",
           "independent_replay": false,
@@ -29002,7 +29002,7 @@
           "external_review": false,
           "review_status": "internal_only",
           "checker": "plurality-stability/check_three_cell_late_signed_sine_gains.py",
-          "artifact_hash": "sha256:a9eeedede715b82aa1a3145e89a5dd7419b26c7713ef07b65288c731ad7d2d95",
+          "artifact_hash": "sha256:7fffec8bff949777e4fcc0558fbc62890fdbf6262acd3c5f6b2323067b31d188",
           "evidence": [
             "plurality-stability/three_cell_late_signed_sine_gains_verification.json.xz"
           ],
@@ -29011,7 +29011,7 @@
           "replay_commands": [
             "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three_cell_late_signed_sine_gains.py"
           ],
-          "verification_note": "Directed replay checks the seven exact fixed inputs, full outer covers and low amplitude branches."
+          "verification_note": "Directed replay checks the eight exact fixed inputs, full outer covers and low amplitude branches."
         },
         {
           "id": "PIS-THREE-CELL-CENTER-COUPLED-POLAR-INTERFACE-COMPARISON",
@@ -30117,6 +30117,130 @@
           "verification_note": "Directed Arb bounds on Gaussian interval transition probabilities, exact dyadic Schur weights and slab-by-slab full deficit margins.",
           "replay_commands": [
             ".venv/bin/python -Bu research/plurality-stability/check_three_cell_reciprocal_transfer_weighted_schur.py"
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-RAY-CENTERED-BINARY-TRANSFER-ENERGY",
+          "title": "Ray-centered Mehler energy excludes every compact nearest-ray binary defect",
+          "scope": "For every planar ordinary or fractional three-cell assignment and every 0<r<1, projection of each nearest-ray binary transfer's even normal measure onto that ray gives (RC1)–(RC6), a strict centered Gaussian energy bound with an exact common score-trace correction and remaining third-label terms. With ordinary balance the pressure correction on the binary part reduces to a second normal moment and a third-label mass term. In particular every nonzero compact deviation from a centered simplex with transfers only to the other label across the nearest reference ray is strictly suboptimal if it obeys the actual Gaussian adjusted winner equations. No reflection symmetry or bound on the defect's compact support radius is required.",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_RAY_CENTERED_TRANSFER_ENERGY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written analytic proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal audit of the centered hyperbolic blocks, measure normalization and strict reserve."
+        },
+        {
+          "id": "PIS-THREE-CELL-NONCOMPACT-PROJECTION-SEPARATION",
+          "title": "Tilted score projections separate a full reciprocal-transfer branch with mixed leakage",
+          "scope": "For an actual adjusted Gaussian winner at every 0<r<1, suppose all transfers apart from the binary 1,2 main cone lie in the two spectator projected halfspaces p_+,p_- >= -xi. Then the main transfers satisfy z+sqrt(3)|t|<=2xi, with no global compactness assumption. For the matched numerical collar branch the hypothesis has xi=9/20, and all main transfers at radius at least sqrt(2 log 2) are excluded. Arbitrary leakage of mass at most 10^(-5) inside B1 localizes main transfers to B2. With the two main masses in [6/25000,13/50000] at radii at least sqrt(2 log 2), the independently directed Schur comparison then excludes the entire class of these balanced maximizers on [.90,.95].",
+          "state": "proved",
+          "canonical_source": "plurality-stability/THREE_CELL_NONCOMPACT_PROJECTION_SEPARATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written analytic proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof of clean-ray ties, backward limits, Gaussian projection identities and monotone hinge separation."
+        },
+        {
+          "id": "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-648",
+          "title": "Comparing short cuts across longer collars widens near-one optimality",
+          "scope": "For every d>=2 and 1-10^(-648)/2<=rho<1, the balanced three-cell regular simplex uniquely maximizes Gaussian noise stability up to orthogonal maps, relabeling and null sets. The sharp asymptotic voting bound follows there. The added noise range over clock rebudget is 10^-368<e<=10^-324. Long far stress comparisons between short binary cuts recover chart orientation over a longer physical collar. Enlarged weighted packing and the original launch and exterior estimates give the composed endpoint.",
+          "state": "proved",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "checker": "plurality-stability/check_three_cell_near_one_long_force_collar_324.py",
+          "artifact_hash": "sha256:07588f8379b0919d5e400769c37b0452a52a83d6cd7e2f9336258942e071ee91",
+          "evidence": [],
+          "proof_type": "written proof and directed scalar replay",
+          "canonical_source": "plurality-stability/THREE_CELL_NEAR_ONE_LONG_FORCE_COLLAR_324.md",
+          "replay_commands": [
+            ".venv/bin/python -Bu research/plurality-stability/check_three_cell_near_one_long_force_collar_324.py"
+          ],
+          "verification_note": "Directed and exact replay checks the updated physical chart and the complete final comparison at the stated endpoint.",
+          "bounds": [
+            {
+              "quantity": "Sufficient width of the exact three-cell interval adjacent to one",
+              "sense": "lower",
+              "expression": "10^(-648)/2",
+              "domain": "Balanced three-cell partitions and uniqueness in every d>=2",
+              "parameters": {},
+              "units": "correlation"
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-634",
+          "title": "Shorter centered launch lowers the pinning amplification",
+          "scope": "For every d>=2 and 1-10^(-634)/2<=rho<1, the balanced three-cell regular simplex uniquely maximizes Gaussian noise stability up to orthogonal maps, relabeling and null sets. The sharp asymptotic voting bound follows there. The added noise range over clock rebudget is 10^-368<e<=10^-317. The long far force comparison is retained. The centered ternary onset and observation window shorten the common launch to 4.01*10^175; the new area-to-energy coefficient closes the pressure and pinning budgets.",
+          "state": "proved",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "checker": "plurality-stability/check_three_cell_near_one_short_launch_317.py",
+          "artifact_hash": "sha256:14df47d7b53ea7fb1e0212b07b19a0b64ab2e7099a23a1c574ba21f9c1d82322",
+          "evidence": [],
+          "proof_type": "written proof and directed scalar replay",
+          "canonical_source": "plurality-stability/THREE_CELL_NEAR_ONE_SHORT_LAUNCH_317.md",
+          "replay_commands": [
+            ".venv/bin/python -Bu research/plurality-stability/check_three_cell_near_one_short_launch_317.py"
+          ],
+          "verification_note": "Directed and exact replay checks the updated physical chart and the complete final comparison at the stated endpoint.",
+          "bounds": [
+            {
+              "quantity": "Sufficient width of the exact three-cell interval adjacent to one",
+              "sense": "lower",
+              "expression": "10^(-634)/2",
+              "domain": "Balanced three-cell partitions and uniqueness in every d>=2",
+              "parameters": {},
+              "units": "correlation"
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-624",
+          "title": "Local binary fits at far ties give sharper phase-depth and near-one optimality",
+          "scope": "For every d>=2 and 1-10^(-624)/2<=rho<1, the balanced three-cell regular simplex uniquely maximizes Gaussian noise stability up to orthogonal maps, relabeling and null sets. The sharp asymptotic voting bound follows there. The added noise range over clock rebudget is 10^-368<e<=10^-312. A local binary fit at each far tie certifies an actual phase area greater than (7/5)d_f^2. The larger input mismatch allowance, long far force comparisons, shorter launch and weighted exterior seeds complete the proof.",
+          "state": "proved",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "checker": "plurality-stability/check_three_cell_near_one_binary_phase_312.py",
+          "artifact_hash": "sha256:e8437be54707785113cbcb42248bca20f7f76d45f561495999941e56dd64701f",
+          "evidence": [],
+          "proof_type": "written proof and directed scalar replay",
+          "canonical_source": "plurality-stability/THREE_CELL_NEAR_ONE_BINARY_PHASE_312.md",
+          "replay_commands": [
+            ".venv/bin/python -Bu research/plurality-stability/check_three_cell_near_one_binary_phase_312.py"
+          ],
+          "verification_note": "Directed and exact replay checks the updated physical chart and the complete final comparison at the stated endpoint.",
+          "bounds": [
+            {
+              "quantity": "Sufficient width of the exact three-cell interval adjacent to one",
+              "sense": "lower",
+              "expression": "10^(-624)/2",
+              "domain": "Balanced three-cell partitions and uniqueness in every d>=2",
+              "parameters": {},
+              "units": "correlation"
+            }
           ]
         }
       ],
@@ -338248,7 +338372,7 @@
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
         "dependency_coverage": "partial",
-        "scope": "For each fixed k>=2 and each positive orbit-distance cutoff eta within the L1 local neighborhood, find R>=2, theta>0 and K>=0 certifying (14) on the compact active-space body of fractional core transfers at the recorded label-change, mass and positive-semidefinite moment tolerances. Require the quantitative absorption condition of (13)-(14). A strict absolute core bound is sufficient. Zhang's qualitative theorem implies existence for large R; the goal is a proof or certified bound independent of that global comparison. LW6 gives a direct energy comparison at aligned mismatch 10^-260 throughout [9/10,19/20] and 10^-135 on [9/10,91/100]. LW7 reduces the core radius and degree budget. LW9–LW11 give a ray-adapted exact-kernel compression, and NS1–NS13 give a joint priced test with a logarithmic price grid. TR7 bounds the actual transfer interaction using the sign sets. The strict comparison on the remaining core moment body is open. NS14–NS15 improve the measurable energy basin to mismatch 10^-111 on [9/10,91/100] and 10^-223 on [9/10,19/20]. BW1–BW6 give explicit pointwise score masks and price-free spatial cuts. CP5 reduces the directed B17 core Hermite cutoffs to 212 through 0.91 and to 403 through 0.95. BW11–BW13 add price-free convex restrictions on the joint head and local assignments. DT3 shortens the exact price cover to 2300 and 4470 intervals on the two stated bands. RN1–RN3 give directed continuous balls about all nonsimplex polar grid orbits. The SQ1 common-price decomposition and label-aware transport comparison exclude two continuous masked families across [44999/50000,19/20]. The intervening annulus outside the existing local basin and unrestricted distant stationary heads remain open. The pair-moment lift with centroid alignment in expectation has an exact rotated simplex mixture obstruction. Two coupled quadratic gauge tests remove this family before resuming the distant search. The 24-panel numerical model retains a positive incumbent after the two scalar gauge cuts and winner rows; panel-label conditional gauge PSD rejects it. A directed strip example proves that generic panel averaging can inflate regret by order D. Exact local first-moment reconstruction gives a relative stability charge of order h^2 D_C. The continuous conditional centroid bound excludes a whole radius 1/100 coordinate neighborhood of the tested conditioned mass row even after allowing arbitrary within-panel labels and the Gaussian exterior tail. The full core cover remains open. Even one exact deterministic mass table can have adverse separated envelopes from different aligned realizations. A joint objective model must retain the shared within-panel assignment. A common weighted zeroth/first moment head gives a relative interaction enclosure, and the compact score-field basin can remove regions whose total mismatch is unresolved. PF1 gives a positive shared panel projection with error below .004 times regret on the stated radii. FW1 excludes a continuous low-leakage binary-transfer family; FQ1–FQ3 couple the actual score with the same compact interaction moments. No complete distant cover has been established. ME1 couples common even and spectator probes to an odd capacity reserve. ME2 excludes specified continuous simultaneous binary-transfer regions with nonzero unpaired mass. A complete cover using the enlarged constraints is open. The weighted Schur comparison covers the full R=2.4 reciprocal-transfer branch with mixed collar leakage, and the continuous range model at R=6 still has adverse numerical points.",
+        "scope": "For each fixed k>=2 and each positive orbit-distance cutoff eta within the L1 local neighborhood, find R>=2, theta>0 and K>=0 certifying (14) on the compact active-space body of fractional core transfers at the recorded label-change, mass and positive-semidefinite moment tolerances. Require the quantitative absorption condition of (13)-(14). A strict absolute core bound is sufficient. Zhang's qualitative theorem implies existence for large R; the goal is a proof or certified bound independent of that global comparison. LW6 gives a direct energy comparison at aligned mismatch 10^-260 throughout [9/10,19/20] and 10^-135 on [9/10,91/100]. LW7 reduces the core radius and degree budget. LW9–LW11 give a ray-adapted exact-kernel compression, and NS1–NS13 give a joint priced test with a logarithmic price grid. TR7 bounds the actual transfer interaction using the sign sets. The strict comparison on the remaining core moment body is open. NS14–NS15 improve the measurable energy basin to mismatch 10^-111 on [9/10,91/100] and 10^-223 on [9/10,19/20]. BW1–BW6 give explicit pointwise score masks and price-free spatial cuts. CP5 reduces the directed B17 core Hermite cutoffs to 212 through 0.91 and to 403 through 0.95. BW11–BW13 add price-free convex restrictions on the joint head and local assignments. DT3 shortens the exact price cover to 2300 and 4470 intervals on the two stated bands. RN1–RN3 give directed continuous balls about all nonsimplex polar grid orbits. The SQ1 common-price decomposition and label-aware transport comparison exclude two continuous masked families across [44999/50000,19/20]. The intervening annulus outside the existing local basin and unrestricted distant stationary heads remain open. The pair-moment lift with centroid alignment in expectation has an exact rotated simplex mixture obstruction. Two coupled quadratic gauge tests remove this family before resuming the distant search. The 24-panel numerical model retains a positive incumbent after the two scalar gauge cuts and winner rows; panel-label conditional gauge PSD rejects it. A directed strip example proves that generic panel averaging can inflate regret by order D. Exact local first-moment reconstruction gives a relative stability charge of order h^2 D_C. The continuous conditional centroid bound excludes a whole radius 1/100 coordinate neighborhood of the tested conditioned mass row even after allowing arbitrary within-panel labels and the Gaussian exterior tail. The full core cover remains open. Even one exact deterministic mass table can have adverse separated envelopes from different aligned realizations. A joint objective model must retain the shared within-panel assignment. A common weighted zeroth/first moment head gives a relative interaction enclosure, and the compact score-field basin can remove regions whose total mismatch is unresolved. PF1 gives a positive shared panel projection with error below .004 times regret on the stated radii. FW1 excludes a continuous low-leakage binary-transfer family; FQ1–FQ3 couple the actual score with the same compact interaction moments. No complete distant cover has been established. ME1 couples common even and spectator probes to an odd capacity reserve. ME2 excludes specified continuous simultaneous binary-transfer regions with nonzero unpaired mass. A complete cover using the enlarged constraints is open. The weighted Schur comparison covers the full R=2.4 reciprocal-transfer branch with mixed collar leakage, and the continuous range model at R=6 still has adverse numerical points. RC1–RC6 use actual score traces and the joint binary and third-label energy. Zero traces rule out every compact nearest-ray-only defect of a stationary winner. PSL1–PSL2 exclude the full specified reciprocal collar branch at radius six. The unrestricted continuous core with arbitrary third-label transfers and unknown score traces remains open.",
         "sources": [
           {
             "path": "plurality-stability/RELATIVE_HERMITE_TAIL_OBSTRUCTION.md",
@@ -338404,6 +338528,16 @@
             "path": "plurality-stability/THREE_CELL_RECIPROCAL_TRANSFER_WEIGHTED_SCHUR.md",
             "sha256": "89967754f0861187bb9374ce13be827528d86c5ba9002239e998c933481989c0",
             "locator": "Positive weighted tangential Schur test, full-depth interaction and directed continuous leakage bounds"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RAY_CENTERED_TRANSFER_ENERGY.md",
+            "sha256": "d6459940130f67d04ddd422129267c1a277240fb3c3dffe9be3fcf81b599dbb3",
+            "locator": "Centered binary energy, exact line-score correction and quantitative reserve (RC1–RC6)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_NONCOMPACT_PROJECTION_SEPARATION.md",
+            "sha256": "ccd7b653b9fc6e0bfc2761e0e4cea4dc1934c347e1ee20c3a183870e861a05af",
+            "locator": "Noncompact clean-ray tie and signed projected hinge separation (PSL1–PSL2)"
           }
         ],
         "next_action": "For k=4, obtain effective near-orbit and tail constants and test the compact moment body by bounds on its pointwise-max support integrals. Retain the slack for the mixed interaction and allow the balance and moment-alignment defects from the exterior."
@@ -347944,8 +348078,8 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_LATE_SIGNED_SINE_GAINS.md",
-            "sha256": "522e17aa2092655706f0c3a0baa9493ab93bec0e6e9a5caf7998d39bb081dd2d",
-            "locator": "Complete low and high amplitude covers for the seven fixed later stage ellipsoids"
+            "sha256": "e2e85f347f7d678b70b03fffdd700e4aa4a2151e5e89c8bafc9c095cb1294575",
+            "locator": "Complete low and high amplitude covers for the eight fixed later stage ellipsoids"
           },
           {
             "path": "plurality-stability/THREE_CELL_PROFILE_REFLECTED_JOIN_7805.md",
@@ -348069,7 +348203,7 @@
         "id": "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
         "kind": "goal",
         "title": "Balanced three-cell Standard Simplex Conjecture at every positive correlation",
-        "scope": "Prove global Gaussian simplex optimality and equality rigidity for balanced measurable three-cell partitions in every d>=2 and every 0<rho<1, then deduce the balanced low-influence voting consequence. The corrected verified contiguous lower interval reaches 489/625. Seven complete gain activations verify the singleton reserve 1/8000 with the full late residual metric. A directed unequal-reserve reflected curvature bound joins it to 781/1000. The strong 1/780 reserve at 1531/2000 and the 1/500 reserve at 31/40 join the formerly separate bands. Larger weighted packing, apex-centered transfer, wider binary stress cuts and density-weighted exterior seeds give a fully composed final interval of width 10^(-664)/2. The remaining open range is (489/625,1-10^(-664)/2). The former endpoint 7601/10000 depended on an invalid full positive Taylor extraction. The repaired priced gains use a directed fraction of that slack and keep the higher negative Taylor reserves separate. The signed Schur comparison excludes every balanced width profile in the enlarged modal ball near 39/50 and on a stated band. A compatible head cover excludes width-lattice proximity through 7/8 at hypothetical right contacts. LW3 gives an exact-kernel winner basin at aligned mismatch 10^-1157 throughout [9/10,19/20]. LW6 gives a direct energy comparison at aligned mismatch 10^-260 throughout [9/10,19/20] and 10^-135 on [9/10,91/100]. LW7 reduces the core radius and degree budget. LW9–LW11 give a ray-adapted exact-kernel compression, and NS1–NS13 give a joint priced test with a logarithmic price grid. TR7 bounds the actual transfer interaction using the sign sets. The strict comparison on the remaining core moment body is open. Weighted translated-clock localization gives 10^280 e^(99/200) mismatch for actual maximizers at e<=10^-1200. Local chart calibration and a shorter binary collar give the terminal application at e<=10^-3360. The directed tests at 0.9 and 0.95 rule out sharp rounding with raw or normalized score marginals from the smoothed perimeter budget alone. The adaptive spectator split gives uniform diagonal improvement and joint spatial and Hermite cuts for actual maximizers. Fixed panel layer probes are dominated by a common labelled noise Gram constraint; a matched test at .85 and .90 retained feasible points in every tested box. Candidate-dependent layer exchanges preserve assignment data outside the exchanged panels. A full middle cover and the sign of the joint distant core comparison remain open. The unrestricted optimal value equals the supremum over balanced conical partitions across finite dimensions. Every adjacent conical plateau has the simplex value. Plateaus in arbitrarily large dimensions would force the unrestricted simplex value. This remains open at general correlations. Axial conical optimizers are excluded and the radial spectator class has an exact asymptotic value loss. Neither result gives a plateau for unrestricted conical values. Near-maximizers are compact modulo embeddings in arbitrary ambient dimensions. Unrestricted conical optima have the same first-order loss as radial spectator optima. Any sequence approaching a nonsimplex planar maximizer pays its strictly positive radial dilation coefficient at order 1/n, without assumptions on angular slice masses. This yields the asymptotic rate for a suboptimal simplex. The dimension-independent global comparison remains open. Measurable local growth is uniform over all ambient dimensions on compact interior bands. Combined with first-order conical comparison it gives the exact scaled delay of a possible conical transition behind a planar one. A planar nonsimplex tie is still possible under these restrictions. The ordinary centroid condition together with every sharp two-time posterior perimeter inequality still permits an incompatible adaptive rule beating simplex agreement. A valid argument must retain the common endpoint restriction or use actual score geometry. The triangle-only agreement relaxation is false as a global proof route. The fractional obstruction is outside the class of ordinary partitions. Even imposing PSD and every four-point three-label convex-hull test leaves a strict relaxed objective gap above the simplex near one. The three-ribbon witness is fractional and fails finite label consistency at level five before rotation averaging. Bare unanchored label-pair positivity strictly overestimates the simplex at every positive correlation. This is a relaxation obstruction even in the plane, not a new ordinary correlation interval. The posterior lift can tie an actual maximizer at one nontrivial scale only when the input is a simplex. Establishing such a step at general correlations requires new global control on actual maximizers. Nontrivial balanced complementary patches of actual co-maximizers in distinct planes are strictly suboptimal. At a right contact, generic appropriately labeled simplex orientations give the same strictness for cuts in the common plane. These restrictions concern recombination and leave the existence of nonsimplex ties open. Stationary winner tails cannot have persistent fixed-period oscillations; their score derivatives are logarithmically integrable in fixed strips. A distant pocket requires exterior interaction near its contracted center. If no centered circle contains all three strict winners, a noncollinear triple forces an exact circular wall and a radial moat, and collinear cusps match the circle to low order. Reflected affine wedges are strictly optimized at the simplex, and a reflected maximizing graph with an affine asymptote of slope at most one is simplicial. Global maximizers have no bounded whole labels by translation degree. Connected strict winners therefore give one proper tripod. The unrestricted regularity and rigidity of its ends and the possibility of disconnected winners remain open. The full discrete outward limit of every balanced three-cell maximizing partition is now ordinary and its scaled essential-interface distances converge to a closed null set. In the connected proper-tripod branch local C1 sheet convergence to a regular limit rules out coalescing layers. Arbitrary limiting-interface regularity, possible winding or curvature, and disconnected maximizing partitions remain unresolved. The constrained adaptive calibration holds near the simplex orbit. A fixed maximizing shape has an exact quadratic adaptive correlation response and, if nonsimplex, has isolated normal saturation and a balanced radial shape probe. These constraints leave strict adaptive comparison between different tied shapes unresolved. At correlation 3/4, the joint radial comparison is certified for circular masses within 11/40 of 1/3 and in an ordinary radial L2 neighborhood of the constant profile. The first-tilt quartic envelope has an exact feasible obstruction, and the complete joint radial cover remains open. At 3/4, retaining radial degrees two and four and angular parity excludes E<=73/500 or M<=11/50, including for the independently centered-arc envelope. The signed finite-degree right-contact route has a directed local degree-two certificate at 3/4. Through 3/4, every right-contact maximizer in the plane has both radial mixing and impurity above 61/200. Transport stationarity and second variation give further finite Hermite constraints on actual maximizers. No distant signed comparison is yet certified. Rescaled Gaussian windows give a strict shape gain and an exact correlation and price budget, while scalar simultaneous balance near unit variance fails for nonsimplex maximizers. A rightmost nonsimplex equality contact gives conditional strict upper anchors. Coarse near-one localization has an effective finite test, while the noise-scale chart needs additional rigidity. Shared-spectrum cone inequalities exclude specified boxes uniformly on [37/50,19/25] and [79/100,91/100]. Complete interval covers remain open. Microscopic and mesoscopic model tests now give a terminating multiscale route to a computable near-one threshold. Complete middle-band coverage remains open. A directed subdivision now covers the original moment root throughout [749/1000,751/1000] with 19227 unresolved leaves. Quantitative recoloring and explicit near-one comparison constants are available under the stated local and chart hypotheses. Neighboring-fiber propagation gives polynomial pinned tripod coercivity. A complete explicit relative comparison budget is available conditional on quantitative chart and confinement inputs. A signed conic overlay removes three original-root leaves on [749999/10^6,750001/10^6]. A volume-neutral microscopic model comparison gives a linear fit bound conditional on compatible local masses and annular fit. Wider inner tubes give an explicit positive relative chart comparison at cutoff radius nine under stated geometric assumptions. Distributed microscopic volume repair keeps the central pose and has quadratic length cost. Pose-relative local coercivity removes the exterior radius from the central Euclidean fit constant. Directed actual-head tests and prior overlays leave 2248 representative boxes on [.749,.751]. Averaged annular gluing, broad binary score-level repairs and a local variance estimate on actual binary graphs  sharpen the conditional localization route. A complete principal-parent proof leaves 2247 representatives on [.749,.751]. Corrected rotational flux and local affine slope estimates give conditional near-one annular synchronization.  Directed shared-head batches and a broad higher-rate original-root replay reduce three nonempty band frontiers. Weighted binary sliding supplies actual microscopic graph collars in two-label windows and weighted slope energy calibrates the long-arm force magnitude.  Compact directed head certificates and wider shared-head cones reduce three nonempty band frontiers. Explicit mesoscopic area-fit radii are available before the collar and confinement steps. Directed centroid-coupled LP and spatial conic overlays reduce the intermediate band frontiers without closing a band. There is now an explicit coarse Gaussian localization rate for actual maximizers and an unconditional numerical exterior bound. Complete middle-band exclusion remains open. NT1 now gives a numerical near-one endpoint with exact equality classification in all dimensions d>=2. This leaves an intermediate range for the two-ended architecture. A Schur-complement inequality strengthens necessary matrix constraints on actual contacts, and a full-root lower-gap cover leaves 1343 open representatives. The three perimeter lengths and the rotational mode supply further necessary matrix constraints at an actual right contact. The whole-band Schur witnesses leave 1278 representatives on [1731/2500,749/1000], and the exact joint overlays leave 1071 on the prefix through 73/100. The first gap through 7/10 now closes by the direct two-tilt comparison, which reaches 3503/5000. The whole near-one argument retains its separate scope. The inverse-radius full-row certificate and weighted odd tilts cross 1/sqrt(2) on an adjoining direct comparison and extend the initial interval through 442/625. The same proof also gives the isolated anchor 177/250. The compatible polar hierarchy has a uniform error, and its first two harmonics exclude two explicit profiles that beat the simplex in the aligned relaxation. The exact binary core bound reduces chart losses conditionally. Ordinary-balance modal caps extend the adjoining lower interval through 7087/10000. Optimized angular extraction gives stronger scoped high-correlation profile exclusions. Pressure-based anchoring strengthens the conditional fitted-chart comparison. Exact sine moments and updated residual ellipsoid probes strengthen the radial comparison. The supplied 98/125 stage-51 metric has a complete directed support cover for gain 59/20, with 765 ordinary priced, 165 signed priced and four analytic boxes, plus the full low-amplitude branch. Full later-stage covers yield sine gain 33/10 at 98/125 and stage 92 and at 1561/2000 and stage 87, conditional on their exact states. The terminal comparison at 1561/2000 closes through stage 96; the terminal comparison at 98/125 remains open. The profile-dependent Hessian comparison near 39/50 has an explicit modal domain. The sharp antipodal centroid bound gives a quantified geometric exclusion for right contacts. Adjacent even Taylor terms rigorously compensate the seventh and ninth odd losses in the earlier weighted bootstrap. The flat exterior sharp row isolates one adverse mode in three higher-rate tests. DT1–DT3 enlarge the measurable energy basin to mismatch 10^-53 on [9/10,91/100] and 10^-108 on [9/10,19/20], and shorten the finite price ranges. TR1 improves radial support costs. AT1–AT6 give the near-one inverse-gap order for pairwise Hessian correction, and BW1–BW6 give price-free spatial cuts for balanced winners. CP1–CP6 strengthen the joint conditional penalty and reduce the high-rate compact head. RN1–RN3 enlarge the excluded nonsimplex coarse-grid neighborhoods to 10^-4 near 0.90 and 2*10^-5 near 0.95. CT1–CT11 exclude nonsimplex finite concentric layer maximizers and circular ties under the stated exterior hypotheses. PC1–PC2 retain the two-center covariance missing from a separate matched-posterior estimate. The reflected curvature comparisons remain conditional on valid relative endpoint reserves. SQ1 retains actual stationary winner support during balanced core rounding and computes a second-order core objective cost on [9/10,19/20]. The required distant grid inequalities remain open. The fully composed tapered-shell threshold is 1-rho<=10^(-1636)/2. This separate endpoint does not overlap the corrected lower interval. At .90 the price cap 15D and depth cap 68D on B2 apply to actual winners with D<=3/200000. The separate very-far incoming mass contraction does not reach the intermediate layer; the pointwise joint score and scalar mass-only test admits a witness there. ECP3–ECP5 reduce the finite core to 22.5 on [.90,.91] and to 31 on [.90,.95]. ES4 gives exact trace rigidity and excludes compact defects, exterior-only defects and clean rings at small mismatch. STP1 excludes shallow-core assignments and assignments with sparse thick regret at small mismatch on [.90,.91] and [.90,.95]. SWE2 raises the local entrance for actual balanced score winners to D<=1e-42 on [.90,.91] and to D<=1e-98 on [.91,.95]. FD1–FD4 retain signed first-crossing source restrictions and identify a pointwise winner obstruction. CY1–CY7 use actual source winner inequalities and the centroid gauge to exclude cyclic forward-corridor branches, including branches without overlapping or fully occupied forward supports under the respective reverse-tail conditions. CY7 also permits unbounded reverse depths in its stated angular cone and a longer forward inner region. The compact winner chart gives a unique rank-two triple, three analytic active arcs in B4, and depth below .005 in B3 on [.90,.91] at D<=3/200000. At D<=3/200000 the global spectator halfspaces on [.90,.95] force the CY7 reverse-cone condition and confine every triple to the central chart. On [.90,.91] balanced polarization gives connected strict winners, a single proper polar tripod and pairwise obtuse exterior corridors. Exact stationarity of an isolated binary graph does not by itself give a limiting direction, even with Gaussian balance and arbitrarily small slopes. WP1–WP2 allow larger unrestricted central disks and greater spread of angular displacements, without a total mismatch hypothesis on three-arc polar partitions. The larger polar chart proves actual-maximizer rigidity on [.90,.91] for centered simplex mismatch at most 1/2500. IC4–IC5 contain the remaining exact weighted assignment comparison in B12 on [.90,.91], with a strict exterior reserve and an explicit B7 score-regret lower bound. At degree 160 the omitted interaction in this comparison costs less than .004 times the B7 regret. The general B16 relative comparison on [.90,.95] remains available. The nested-cone chart and completed-square polar comparison additionally exclude all actual planar maximizers at mismatch at most 1/20000 throughout [.90,.95]. A directed conditional centroid inequality excludes the continuous radius 1/100 neighborhood of the selected conditioned panel row of the previous feasible numerical lift. The exact high-band core comparison supports degree 340 with a relative tail below .004. Separate score and quadratic envelopes can fail at identical balanced aligned mass tables; the exact matched objective needs local geometry or shared within-panel moments. The extended high-band local test can also use compact score and derivative bounds instead of label mismatch. Weighted local first moments give a certified Taylor quadratic for the compact transfer interaction with O(h^2) relative regret error. Positive projected panel features give order h^(2m) relative interaction error, with a directed .004 regret allowance. The exact price-free flow equation shares the core assignment and its weighted products. The projection residual also couples the compact score basin to the same features. A directed one-cone family is excluded, while the general shared core cover remains open. VB1 excludes arbitrary balanced defects confined to the vertex disk of radius .55 sqrt(1-r^2) at all rates from .90 to 1. SX1 provides degree-six curvature control through 4/5 for joins with independently checked endpoint reserves. ME1 retains the shared even and spectator interaction. ME2 excludes continuous multi-ray binary transfer regions with an explicit unpaired-mass allowance. Five directed reciprocal-transfer branches with arbitrary controlled mixed leakage are excluded on bands up to [.90,.95], at positive mismatch outside the known .90 local basin. A complete global band is open. Weighted Schur certificates extend the reciprocal-transfer exclusions to full-depth R=2.60 through .95 with mixed supported leakage, and R=2.80 through .91 at the same leakage.",
+        "scope": "Prove global Gaussian simplex optimality and equality rigidity for balanced measurable three-cell partitions in every d>=2 and every 0<rho<1, then deduce the balanced low-influence voting consequence. The corrected verified contiguous lower interval reaches 489/625. Seven complete gain activations verify the singleton reserve 1/8000 with the full late residual metric. A directed unequal-reserve reflected curvature bound joins it to 781/1000. The strong 1/780 reserve at 1531/2000 and the 1/500 reserve at 31/40 join the formerly separate bands. Long far stress comparisons, sharper local binary phase-density tests, and a shorter centered launch and weighted exterior seeds give a fully composed final interval of width 10^(-624)/2. The remaining open range is (489/625,1-10^(-624)/2). The former endpoint 7601/10000 depended on an invalid full positive Taylor extraction. The repaired priced gains use a directed fraction of that slack and keep the higher negative Taylor reserves separate. The signed Schur comparison excludes every balanced width profile in the enlarged modal ball near 39/50 and on a stated band. A compatible head cover excludes width-lattice proximity through 7/8 at hypothetical right contacts. LW3 gives an exact-kernel winner basin at aligned mismatch 10^-1157 throughout [9/10,19/20]. LW6 gives a direct energy comparison at aligned mismatch 10^-260 throughout [9/10,19/20] and 10^-135 on [9/10,91/100]. LW7 reduces the core radius and degree budget. LW9–LW11 give a ray-adapted exact-kernel compression, and NS1–NS13 give a joint priced test with a logarithmic price grid. TR7 bounds the actual transfer interaction using the sign sets. The strict comparison on the remaining core moment body is open. Weighted translated-clock localization gives 10^280 e^(99/200) mismatch for actual maximizers at e<=10^-1200. Local chart calibration and a shorter binary collar give the terminal application at e<=10^-3360. The directed tests at 0.9 and 0.95 rule out sharp rounding with raw or normalized score marginals from the smoothed perimeter budget alone. The adaptive spectator split gives uniform diagonal improvement and joint spatial and Hermite cuts for actual maximizers. Fixed panel layer probes are dominated by a common labelled noise Gram constraint; a matched test at .85 and .90 retained feasible points in every tested box. Candidate-dependent layer exchanges preserve assignment data outside the exchanged panels. A full middle cover and the sign of the joint distant core comparison remain open. The unrestricted optimal value equals the supremum over balanced conical partitions across finite dimensions. Every adjacent conical plateau has the simplex value. Plateaus in arbitrarily large dimensions would force the unrestricted simplex value. This remains open at general correlations. Axial conical optimizers are excluded and the radial spectator class has an exact asymptotic value loss. Neither result gives a plateau for unrestricted conical values. Near-maximizers are compact modulo embeddings in arbitrary ambient dimensions. Unrestricted conical optima have the same first-order loss as radial spectator optima. Any sequence approaching a nonsimplex planar maximizer pays its strictly positive radial dilation coefficient at order 1/n, without assumptions on angular slice masses. This yields the asymptotic rate for a suboptimal simplex. The dimension-independent global comparison remains open. Measurable local growth is uniform over all ambient dimensions on compact interior bands. Combined with first-order conical comparison it gives the exact scaled delay of a possible conical transition behind a planar one. A planar nonsimplex tie is still possible under these restrictions. The ordinary centroid condition together with every sharp two-time posterior perimeter inequality still permits an incompatible adaptive rule beating simplex agreement. A valid argument must retain the common endpoint restriction or use actual score geometry. The triangle-only agreement relaxation is false as a global proof route. The fractional obstruction is outside the class of ordinary partitions. Even imposing PSD and every four-point three-label convex-hull test leaves a strict relaxed objective gap above the simplex near one. The three-ribbon witness is fractional and fails finite label consistency at level five before rotation averaging. Bare unanchored label-pair positivity strictly overestimates the simplex at every positive correlation. This is a relaxation obstruction even in the plane, not a new ordinary correlation interval. The posterior lift can tie an actual maximizer at one nontrivial scale only when the input is a simplex. Establishing such a step at general correlations requires new global control on actual maximizers. Nontrivial balanced complementary patches of actual co-maximizers in distinct planes are strictly suboptimal. At a right contact, generic appropriately labeled simplex orientations give the same strictness for cuts in the common plane. These restrictions concern recombination and leave the existence of nonsimplex ties open. Stationary winner tails cannot have persistent fixed-period oscillations; their score derivatives are logarithmically integrable in fixed strips. A distant pocket requires exterior interaction near its contracted center. If no centered circle contains all three strict winners, a noncollinear triple forces an exact circular wall and a radial moat, and collinear cusps match the circle to low order. Reflected affine wedges are strictly optimized at the simplex, and a reflected maximizing graph with an affine asymptote of slope at most one is simplicial. Global maximizers have no bounded whole labels by translation degree. Connected strict winners therefore give one proper tripod. The unrestricted regularity and rigidity of its ends and the possibility of disconnected winners remain open. The full discrete outward limit of every balanced three-cell maximizing partition is now ordinary and its scaled essential-interface distances converge to a closed null set. In the connected proper-tripod branch local C1 sheet convergence to a regular limit rules out coalescing layers. Arbitrary limiting-interface regularity, possible winding or curvature, and disconnected maximizing partitions remain unresolved. The constrained adaptive calibration holds near the simplex orbit. A fixed maximizing shape has an exact quadratic adaptive correlation response and, if nonsimplex, has isolated normal saturation and a balanced radial shape probe. These constraints leave strict adaptive comparison between different tied shapes unresolved. At correlation 3/4, the joint radial comparison is certified for circular masses within 11/40 of 1/3 and in an ordinary radial L2 neighborhood of the constant profile. The first-tilt quartic envelope has an exact feasible obstruction, and the complete joint radial cover remains open. At 3/4, retaining radial degrees two and four and angular parity excludes E<=73/500 or M<=11/50, including for the independently centered-arc envelope. The signed finite-degree right-contact route has a directed local degree-two certificate at 3/4. Through 3/4, every right-contact maximizer in the plane has both radial mixing and impurity above 61/200. Transport stationarity and second variation give further finite Hermite constraints on actual maximizers. No distant signed comparison is yet certified. Rescaled Gaussian windows give a strict shape gain and an exact correlation and price budget, while scalar simultaneous balance near unit variance fails for nonsimplex maximizers. A rightmost nonsimplex equality contact gives conditional strict upper anchors. Coarse near-one localization has an effective finite test, while the noise-scale chart needs additional rigidity. Shared-spectrum cone inequalities exclude specified boxes uniformly on [37/50,19/25] and [79/100,91/100]. Complete interval covers remain open. Microscopic and mesoscopic model tests now give a terminating multiscale route to a computable near-one threshold. Complete middle-band coverage remains open. A directed subdivision now covers the original moment root throughout [749/1000,751/1000] with 19227 unresolved leaves. Quantitative recoloring and explicit near-one comparison constants are available under the stated local and chart hypotheses. Neighboring-fiber propagation gives polynomial pinned tripod coercivity. A complete explicit relative comparison budget is available conditional on quantitative chart and confinement inputs. A signed conic overlay removes three original-root leaves on [749999/10^6,750001/10^6]. A volume-neutral microscopic model comparison gives a linear fit bound conditional on compatible local masses and annular fit. Wider inner tubes give an explicit positive relative chart comparison at cutoff radius nine under stated geometric assumptions. Distributed microscopic volume repair keeps the central pose and has quadratic length cost. Pose-relative local coercivity removes the exterior radius from the central Euclidean fit constant. Directed actual-head tests and prior overlays leave 2248 representative boxes on [.749,.751]. Averaged annular gluing, broad binary score-level repairs and a local variance estimate on actual binary graphs  sharpen the conditional localization route. A complete principal-parent proof leaves 2247 representatives on [.749,.751]. Corrected rotational flux and local affine slope estimates give conditional near-one annular synchronization.  Directed shared-head batches and a broad higher-rate original-root replay reduce three nonempty band frontiers. Weighted binary sliding supplies actual microscopic graph collars in two-label windows and weighted slope energy calibrates the long-arm force magnitude.  Compact directed head certificates and wider shared-head cones reduce three nonempty band frontiers. Explicit mesoscopic area-fit radii are available before the collar and confinement steps. Directed centroid-coupled LP and spatial conic overlays reduce the intermediate band frontiers without closing a band. There is now an explicit coarse Gaussian localization rate for actual maximizers and an unconditional numerical exterior bound. Complete middle-band exclusion remains open. NT1 now gives a numerical near-one endpoint with exact equality classification in all dimensions d>=2. This leaves an intermediate range for the two-ended architecture. A Schur-complement inequality strengthens necessary matrix constraints on actual contacts, and a full-root lower-gap cover leaves 1343 open representatives. The three perimeter lengths and the rotational mode supply further necessary matrix constraints at an actual right contact. The whole-band Schur witnesses leave 1278 representatives on [1731/2500,749/1000], and the exact joint overlays leave 1071 on the prefix through 73/100. The first gap through 7/10 now closes by the direct two-tilt comparison, which reaches 3503/5000. The whole near-one argument retains its separate scope. The inverse-radius full-row certificate and weighted odd tilts cross 1/sqrt(2) on an adjoining direct comparison and extend the initial interval through 442/625. The same proof also gives the isolated anchor 177/250. The compatible polar hierarchy has a uniform error, and its first two harmonics exclude two explicit profiles that beat the simplex in the aligned relaxation. The exact binary core bound reduces chart losses conditionally. Ordinary-balance modal caps extend the adjoining lower interval through 7087/10000. Optimized angular extraction gives stronger scoped high-correlation profile exclusions. Pressure-based anchoring strengthens the conditional fitted-chart comparison. Exact sine moments and updated residual ellipsoid probes strengthen the radial comparison. The supplied 98/125 stage-51 metric has a complete directed support cover for gain 59/20, with 765 ordinary priced, 165 signed priced and four analytic boxes, plus the full low-amplitude branch. Full later-stage covers yield sine gain 33/10 at 98/125 and stage 92 and at 1561/2000 and stage 87, conditional on their exact states. The terminal comparison at 1561/2000 closes through stage 96; the terminal comparison at 98/125 remains open. The profile-dependent Hessian comparison near 39/50 has an explicit modal domain. The sharp antipodal centroid bound gives a quantified geometric exclusion for right contacts. Adjacent even Taylor terms rigorously compensate the seventh and ninth odd losses in the earlier weighted bootstrap. The flat exterior sharp row isolates one adverse mode in three higher-rate tests. DT1–DT3 enlarge the measurable energy basin to mismatch 10^-53 on [9/10,91/100] and 10^-108 on [9/10,19/20], and shorten the finite price ranges. TR1 improves radial support costs. AT1–AT6 give the near-one inverse-gap order for pairwise Hessian correction, and BW1–BW6 give price-free spatial cuts for balanced winners. CP1–CP6 strengthen the joint conditional penalty and reduce the high-rate compact head. RN1–RN3 enlarge the excluded nonsimplex coarse-grid neighborhoods to 10^-4 near 0.90 and 2*10^-5 near 0.95. CT1–CT11 exclude nonsimplex finite concentric layer maximizers and circular ties under the stated exterior hypotheses. PC1–PC2 retain the two-center covariance missing from a separate matched-posterior estimate. The reflected curvature comparisons remain conditional on valid relative endpoint reserves. SQ1 retains actual stationary winner support during balanced core rounding and computes a second-order core objective cost on [9/10,19/20]. The required distant grid inequalities remain open. The fully composed tapered-shell threshold is 1-rho<=10^(-1636)/2. This separate endpoint does not overlap the corrected lower interval. At .90 the price cap 15D and depth cap 68D on B2 apply to actual winners with D<=3/200000. The separate very-far incoming mass contraction does not reach the intermediate layer; the pointwise joint score and scalar mass-only test admits a witness there. ECP3–ECP5 reduce the finite core to 22.5 on [.90,.91] and to 31 on [.90,.95]. ES4 gives exact trace rigidity and excludes compact defects, exterior-only defects and clean rings at small mismatch. STP1 excludes shallow-core assignments and assignments with sparse thick regret at small mismatch on [.90,.91] and [.90,.95]. SWE2 raises the local entrance for actual balanced score winners to D<=1e-42 on [.90,.91] and to D<=1e-98 on [.91,.95]. FD1–FD4 retain signed first-crossing source restrictions and identify a pointwise winner obstruction. CY1–CY7 use actual source winner inequalities and the centroid gauge to exclude cyclic forward-corridor branches, including branches without overlapping or fully occupied forward supports under the respective reverse-tail conditions. CY7 also permits unbounded reverse depths in its stated angular cone and a longer forward inner region. The compact winner chart gives a unique rank-two triple, three analytic active arcs in B4, and depth below .005 in B3 on [.90,.91] at D<=3/200000. At D<=3/200000 the global spectator halfspaces on [.90,.95] force the CY7 reverse-cone condition and confine every triple to the central chart. On [.90,.91] balanced polarization gives connected strict winners, a single proper polar tripod and pairwise obtuse exterior corridors. Exact stationarity of an isolated binary graph does not by itself give a limiting direction, even with Gaussian balance and arbitrarily small slopes. WP1–WP2 allow larger unrestricted central disks and greater spread of angular displacements, without a total mismatch hypothesis on three-arc polar partitions. The larger polar chart proves actual-maximizer rigidity on [.90,.91] for centered simplex mismatch at most 1/2500. IC4–IC5 contain the remaining exact weighted assignment comparison in B12 on [.90,.91], with a strict exterior reserve and an explicit B7 score-regret lower bound. At degree 160 the omitted interaction in this comparison costs less than .004 times the B7 regret. The general B16 relative comparison on [.90,.95] remains available. The nested-cone chart and completed-square polar comparison additionally exclude all actual planar maximizers at mismatch at most 1/20000 throughout [.90,.95]. A directed conditional centroid inequality excludes the continuous radius 1/100 neighborhood of the selected conditioned panel row of the previous feasible numerical lift. The exact high-band core comparison supports degree 340 with a relative tail below .004. Separate score and quadratic envelopes can fail at identical balanced aligned mass tables; the exact matched objective needs local geometry or shared within-panel moments. The extended high-band local test can also use compact score and derivative bounds instead of label mismatch. Weighted local first moments give a certified Taylor quadratic for the compact transfer interaction with O(h^2) relative regret error. Positive projected panel features give order h^(2m) relative interaction error, with a directed .004 regret allowance. The exact price-free flow equation shares the core assignment and its weighted products. The projection residual also couples the compact score basin to the same features. A directed one-cone family is excluded, while the general shared core cover remains open. VB1 excludes arbitrary balanced defects confined to the vertex disk of radius .55 sqrt(1-r^2) at all rates from .90 to 1. SX1 provides degree-six curvature control through 4/5 for joins with independently checked endpoint reserves. ME1 retains the shared even and spectator interaction. ME2 excludes continuous multi-ray binary transfer regions with an explicit unpaired-mass allowance. Five directed reciprocal-transfer branches with arbitrary controlled mixed leakage are excluded on bands up to [.90,.95], at positive mismatch outside the known .90 local basin. A complete global band is open. Weighted Schur certificates extend the reciprocal-transfer exclusions to full-depth R=2.60 through .95 with mixed supported leakage, and R=2.80 through .91 at the same leakage. RC1–RC6 exclude compact nearest-ray-only stationary discrepancies by projecting the even transfer onto each reference ray. PSL1–PSL2 eliminate the entire specified radius-six reciprocal collar branch, including unbounded main supports, by exact projected score separation. At rho=.784 the fixed stage 184 signed support proves gain 171/50 with a complete directed 276-cell high-amplitude cover and the scalar low branch. This does not supply a terminal endpoint.",
         "status": "open",
         "topic": "moments",
         "origin": "internal",
@@ -351299,8 +351433,8 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_LATE_SIGNED_SINE_GAINS.md",
-            "sha256": "522e17aa2092655706f0c3a0baa9493ab93bec0e6e9a5caf7998d39bb081dd2d",
-            "locator": "Complete low and high amplitude covers for the seven fixed later stage ellipsoids"
+            "sha256": "e2e85f347f7d678b70b03fffdd700e4aa4a2151e5e89c8bafc9c095cb1294575",
+            "locator": "Complete low and high amplitude covers for the eight fixed later stage ellipsoids"
           },
           {
             "path": "plurality-stability/THREE_CELL_POLAR_INTERFACE_COMPARISON.md",
@@ -351521,9 +351655,34 @@
             "path": "plurality-stability/THREE_CELL_RECIPROCAL_TRANSFER_WEIGHTED_SCHUR.md",
             "sha256": "89967754f0861187bb9374ce13be827528d86c5ba9002239e998c933481989c0",
             "locator": "Positive weighted tangential Schur test, full-depth interaction and directed continuous leakage bounds"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RAY_CENTERED_TRANSFER_ENERGY.md",
+            "sha256": "d6459940130f67d04ddd422129267c1a277240fb3c3dffe9be3fcf81b599dbb3",
+            "locator": "Centered binary energy, exact line-score correction and quantitative reserve (RC1–RC6)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_NONCOMPACT_PROJECTION_SEPARATION.md",
+            "sha256": "ccd7b653b9fc6e0bfc2761e0e4cea4dc1934c347e1ee20c3a183870e861a05af",
+            "locator": "Noncompact clean-ray tie and signed projected hinge separation (PSL1–PSL2)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_NEAR_ONE_LONG_FORCE_COLLAR_324.md",
+            "sha256": "8dadca896dceb7a510047543b67e9bef81ca7826de1bebacdc0ffaf12ef11b6d",
+            "locator": "Long far comparison of short binary cuts and complete composition at e=10^-324"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_NEAR_ONE_SHORT_LAUNCH_317.md",
+            "sha256": "05e8ea7b223f9828e2d352d8b180c8e963ad1597603064eb4fd11cc80a11c214",
+            "locator": "Shorter centered onset and launch, and the complete comparison at e=10^-317"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_NEAR_ONE_BINARY_PHASE_312.md",
+            "sha256": "d1ab3d8a811f16298e08d514a0465f9afd6ad5561de0664a6fa3fb237cdb20ef",
+            "locator": "Refined far phase density, short launch, and the complete comparison at e=10^-312"
           }
         ],
-        "next_action": "Complete stage-updated radial endpoint proofs and use SX1 to join new verified reserves. Apply shared energy, winner, flow and normal-moment tests to a full continuous core cover near .90. Strengthen the weighted alignment and physical orientation bounds entering the near-one chart."
+        "next_action": "Complete stage-updated radial proofs and apply SX1 to join new reserves. Use the ray-centered trace and third-label terms in a full continuous core cover near .90, including branches lacking exact exterior agreement. Improve the weighted rounding input to the far orientation and phase-depth chart."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -363848,7 +364007,7 @@
         "id": "GAP-PIS-THREE-CELL-NEAR-ONE-EFFECTIVE-JUNCTION",
         "kind": "gap",
         "title": "Resolved: a numerical R17 chart for all balanced planar near-one maximizers",
-        "scope": "Unpriced phase density and balanced score rounding first give coarse alignment. Transverse seams and localized defect estimates shorten the weighted packing, and quadratic binary support and centered midpoint transfer give the bounded chart with the exact relative comparison. Larger weighted packing, apex-centered transfer, wider binary stress cuts and weighted exterior seeds compose unrestricted optimality and uniqueness for 1-rho<=10^(-664)/2. The main quantitative restriction remains localization for the physical chart. VB1 controls arbitrary balanced changes in a small vertex disk. RP1 controls larger pinned disks at a polynomial noise threshold even without balance. The signed coupling to a general exterior and replacement of the full chart launch remain unresolved. Exterior confinement now follows from d<=10^(-85) for the stated small noise because weighted repair supports larger exterior seed balls.",
+        "scope": "Unpriced phase density and balanced score rounding first give coarse alignment. Transverse seams and localized defect estimates shorten the weighted packing, and quadratic binary support and centered midpoint transfer give the bounded chart with the exact relative comparison. Long far stress comparisons, sharper local phase-depth from binary fits, the shorter centered launch and weighted exterior seeds compose unrestricted optimality and uniqueness for 1-rho<=10^(-624)/2. The remaining quantitative restriction is weighted rounding into the physical chart. VB1 controls arbitrary balanced changes in a small vertex disk. RP1 controls larger pinned disks at a polynomial noise threshold even without balance. The signed coupling to a general exterior and replacement of the full chart launch remain unresolved. Exterior confinement now follows from d<=10^(-85) for the stated small noise because weighted repair supports larger exterior seed balls.",
         "status": "proved",
         "topic": "moments",
         "origin": "internal",
@@ -364135,6 +364294,21 @@
             "path": "plurality-stability/THREE_CELL_NEAR_ONE_ACROSS_BINARY_CUT.md",
             "sha256": "d75c94912e88d539f8eb996a6f329746fc326d94352efabd4913a1e0e610e0a8",
             "locator": "Apex-centered weighted launch, 57t/100 binary cuts and complete exterior and near-one comparison"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_NEAR_ONE_LONG_FORCE_COLLAR_324.md",
+            "sha256": "8dadca896dceb7a510047543b67e9bef81ca7826de1bebacdc0ffaf12ef11b6d",
+            "locator": "Long far comparison of short binary cuts and complete composition at e=10^-324"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_NEAR_ONE_SHORT_LAUNCH_317.md",
+            "sha256": "05e8ea7b223f9828e2d352d8b180c8e963ad1597603064eb4fd11cc80a11c214",
+            "locator": "Shorter centered onset and launch, and the complete comparison at e=10^-317"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_NEAR_ONE_BINARY_PHASE_312.md",
+            "sha256": "d1ab3d8a811f16298e08d514a0465f9afd6ad5561de0664a6fa3fb237cdb20ef",
+            "locator": "Refined far phase density, short launch, and the complete comparison at e=10^-312"
           }
         ]
       },
@@ -581434,8 +581608,8 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_LATE_SIGNED_SINE_GAINS.md",
-          "sha256": "522e17aa2092655706f0c3a0baa9493ab93bec0e6e9a5caf7998d39bb081dd2d",
-          "locator": "Complete low and high amplitude covers for the seven fixed later stage ellipsoids"
+          "sha256": "e2e85f347f7d678b70b03fffdd700e4aa4a2151e5e89c8bafc9c095cb1294575",
+          "locator": "Complete low and high amplitude covers for the eight fixed later stage ellipsoids"
         }
       },
       {
@@ -582148,6 +582322,86 @@
           "path": "plurality-stability/THREE_CELL_RECIPROCAL_TRANSFER_WEIGHTED_SCHUR.md",
           "sha256": "89967754f0861187bb9374ce13be827528d86c5ba9002239e998c933481989c0",
           "locator": "Positive weighted tangential Schur test, full-depth interaction and directed continuous leakage bounds"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-RAY-CENTERED-BINARY-TRANSFER-ENERGY",
+        "premises": [
+          "PIS-THREE-CELL-COMPACT-SIMPLEX-DISCREPANCY-BOUNDED-LABELS",
+          "PIS-THREE-CELL-MIRROR-TRANSFER-ENERGY"
+        ],
+        "conclusion": "PIS-THREE-CELL-RAY-CENTERED-BINARY-TRANSFER-ENERGY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_RAY_CENTERED_TRANSFER_ENERGY.md",
+          "sha256": "d6459940130f67d04ddd422129267c1a277240fb3c3dffe9be3fcf81b599dbb3",
+          "locator": "Centered binary energy, exact line-score correction and quantitative reserve (RC1–RC6)"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-NONCOMPACT-PROJECTION-SEPARATION",
+        "premises": [
+          "PIS-THREE-CELL-COMPACT-SIMPLEX-DISCREPANCY-BOUNDED-LABELS",
+          "PIS-THREE-CELL-PRICE-FREE-FLOW-WINNER-CUT",
+          "PIS-THREE-CELL-WEIGHTED-SCHUR-RECIPROCAL-TRANSFERS"
+        ],
+        "conclusion": "PIS-THREE-CELL-NONCOMPACT-PROJECTION-SEPARATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_NONCOMPACT_PROJECTION_SEPARATION.md",
+          "sha256": "ccd7b653b9fc6e0bfc2761e0e4cea4dc1934c347e1ee20c3a183870e861a05af",
+          "locator": "Noncompact clean-ray tie and signed projected hinge separation (PSL1–PSL2)"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-648",
+        "premises": [
+          "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-664",
+          "PIS-THREE-CELL-WEIGHTED-EXTERIOR-SEED",
+          "PIS-ALL-CELL-EXACT-BALANCED-PLURALITY-VALUE-TRANSFER"
+        ],
+        "conclusion": "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-648",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_NEAR_ONE_LONG_FORCE_COLLAR_324.md",
+          "sha256": "8dadca896dceb7a510047543b67e9bef81ca7826de1bebacdc0ffaf12ef11b6d",
+          "locator": "Long far comparison of short binary cuts and complete composition at e=10^-324"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-634",
+        "premises": [
+          "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-648",
+          "PIS-THREE-CELL-WEIGHTED-EXTERIOR-SEED",
+          "PIS-ALL-CELL-EXACT-BALANCED-PLURALITY-VALUE-TRANSFER"
+        ],
+        "conclusion": "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-634",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_NEAR_ONE_SHORT_LAUNCH_317.md",
+          "sha256": "05e8ea7b223f9828e2d352d8b180c8e963ad1597603064eb4fd11cc80a11c214",
+          "locator": "Shorter centered onset and launch, and the complete comparison at e=10^-317"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-624",
+        "premises": [
+          "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-634",
+          "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-648",
+          "PIS-THREE-CELL-WEIGHTED-EXTERIOR-SEED",
+          "PIS-ALL-CELL-EXACT-BALANCED-PLURALITY-VALUE-TRANSFER"
+        ],
+        "conclusion": "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-624",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_NEAR_ONE_BINARY_PHASE_312.md",
+          "sha256": "d1ab3d8a811f16298e08d514a0465f9afd6ad5561de0664a6fa3fb237cdb20ef",
+          "locator": "Refined far phase density, short launch, and the complete comparison at e=10^-312"
         }
       }
     ],
@@ -934032,7 +934286,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_LATE_SIGNED_SINE_GAINS.md",
-          "sha256": "522e17aa2092655706f0c3a0baa9493ab93bec0e6e9a5caf7998d39bb081dd2d",
+          "sha256": "e2e85f347f7d678b70b03fffdd700e4aa4a2151e5e89c8bafc9c095cb1294575",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-COMPLETE-LIVE-LATE-SINE-GAINS"
@@ -934048,7 +934302,7 @@
           ],
           "statements": [
             {
-              "locator": "Complete low and high amplitude covers for the seven fixed later stage ellipsoids",
+              "locator": "Complete low and high amplitude covers for the eight fixed later stage ellipsoids",
               "nodes": [
                 "PIS-THREE-CELL-COMPLETE-LIVE-LATE-SINE-GAINS"
               ]
@@ -934058,7 +934312,7 @@
         },
         {
           "path": "plurality-stability/check_three_cell_late_signed_sine_gains.py",
-          "sha256": "a9eeedede715b82aa1a3145e89a5dd7419b26c7713ef07b65288c731ad7d2d95",
+          "sha256": "7fffec8bff949777e4fcc0558fbc62890fdbf6262acd3c5f6b2323067b31d188",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-COMPLETE-LIVE-LATE-SINE-GAINS"
@@ -934077,7 +934331,7 @@
         },
         {
           "path": "plurality-stability/three_cell_late_signed_sine_gains_verification.json.xz",
-          "sha256": "a8e46627eafc5e764c4b72198dcd879c9a25fccbe0ae4d1f70cba9478971144e",
+          "sha256": "c5f47e518625a1bdd11c12249a6bd0eb197118dfe8d7f118628e8b30376f3c8a",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-COMPLETE-LIVE-LATE-SINE-GAINS"
@@ -935903,6 +936157,194 @@
           ],
           "statements": [],
           "explanation": "Directed Arb bounds on Gaussian interval transition probabilities, exact dyadic Schur weights and slab-by-slab full deficit margins."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_RAY_CENTERED_TRANSFER_ENERGY.md",
+          "sha256": "d6459940130f67d04ddd422129267c1a277240fb3c3dffe9be3fcf81b599dbb3",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-RAY-CENTERED-BINARY-TRANSFER-ENERGY"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-COMPACT-SIMPLEX-DISCREPANCY-BOUNDED-LABELS",
+            "PIS-THREE-CELL-MIRROR-TRANSFER-ENERGY"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-DISTANT-COMPACT-CORE-COERCIVITY"
+          ],
+          "statements": [
+            {
+              "locator": "Centered binary energy, exact line-score correction and quantitative reserve (RC1–RC6)",
+              "nodes": [
+                "PIS-THREE-CELL-RAY-CENTERED-BINARY-TRANSFER-ENERGY"
+              ]
+            }
+          ],
+          "explanation": "Written proof and internal audit of the centered hyperbolic blocks, measure normalization and strict reserve."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_NONCOMPACT_PROJECTION_SEPARATION.md",
+          "sha256": "ccd7b653b9fc6e0bfc2761e0e4cea4dc1934c347e1ee20c3a183870e861a05af",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-NONCOMPACT-PROJECTION-SEPARATION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-COMPACT-SIMPLEX-DISCREPANCY-BOUNDED-LABELS",
+            "PIS-THREE-CELL-PRICE-FREE-FLOW-WINNER-CUT",
+            "PIS-THREE-CELL-WEIGHTED-SCHUR-RECIPROCAL-TRANSFERS"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-DISTANT-COMPACT-CORE-COERCIVITY"
+          ],
+          "statements": [
+            {
+              "locator": "Noncompact clean-ray tie and signed projected hinge separation (PSL1–PSL2)",
+              "nodes": [
+                "PIS-THREE-CELL-NONCOMPACT-PROJECTION-SEPARATION"
+              ]
+            }
+          ],
+          "explanation": "Written proof of clean-ray ties, backward limits, Gaussian projection identities and monotone hinge separation."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_NEAR_ONE_LONG_FORCE_COLLAR_324.md",
+          "sha256": "8dadca896dceb7a510047543b67e9bef81ca7826de1bebacdc0ffaf12ef11b6d",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-648"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-664",
+            "PIS-THREE-CELL-WEIGHTED-EXTERIOR-SEED",
+            "PIS-ALL-CELL-EXACT-BALANCED-PLURALITY-VALUE-TRANSFER"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-NEAR-ONE-EFFECTIVE-JUNCTION"
+          ],
+          "statements": [
+            {
+              "locator": "Long far comparison of short binary cuts and complete composition at e=10^-324",
+              "nodes": [
+                "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-648"
+              ]
+            }
+          ],
+          "explanation": "Long far stress comparisons between short binary cuts recover chart orientation over a longer physical collar. Enlarged weighted packing and the original launch and exterior estimates give the composed endpoint."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_near_one_long_force_collar_324.py",
+          "sha256": "07588f8379b0919d5e400769c37b0452a52a83d6cd7e2f9336258942e071ee91",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-648"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-664",
+            "PIS-THREE-CELL-WEIGHTED-EXTERIOR-SEED",
+            "PIS-ALL-CELL-EXACT-BALANCED-PLURALITY-VALUE-TRANSFER"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-NEAR-ONE-EFFECTIVE-JUNCTION"
+          ],
+          "statements": [],
+          "explanation": "Directed and exact replay checks the updated physical chart and the complete final comparison at the stated endpoint."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_NEAR_ONE_SHORT_LAUNCH_317.md",
+          "sha256": "05e8ea7b223f9828e2d352d8b180c8e963ad1597603064eb4fd11cc80a11c214",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-634"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-648",
+            "PIS-THREE-CELL-WEIGHTED-EXTERIOR-SEED",
+            "PIS-ALL-CELL-EXACT-BALANCED-PLURALITY-VALUE-TRANSFER"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-NEAR-ONE-EFFECTIVE-JUNCTION"
+          ],
+          "statements": [
+            {
+              "locator": "Shorter centered onset and launch, and the complete comparison at e=10^-317",
+              "nodes": [
+                "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-634"
+              ]
+            }
+          ],
+          "explanation": "The long far force comparison is retained. The centered ternary onset and observation window shorten the common launch to 4.01*10^175; the new area-to-energy coefficient closes the pressure and pinning budgets."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_near_one_short_launch_317.py",
+          "sha256": "14df47d7b53ea7fb1e0212b07b19a0b64ab2e7099a23a1c574ba21f9c1d82322",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-634"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-648",
+            "PIS-THREE-CELL-WEIGHTED-EXTERIOR-SEED",
+            "PIS-ALL-CELL-EXACT-BALANCED-PLURALITY-VALUE-TRANSFER"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-NEAR-ONE-EFFECTIVE-JUNCTION"
+          ],
+          "statements": [],
+          "explanation": "Directed and exact replay checks the updated physical chart and the complete final comparison at the stated endpoint."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_NEAR_ONE_BINARY_PHASE_312.md",
+          "sha256": "d1ab3d8a811f16298e08d514a0465f9afd6ad5561de0664a6fa3fb237cdb20ef",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-624"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-634",
+            "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-648",
+            "PIS-THREE-CELL-WEIGHTED-EXTERIOR-SEED",
+            "PIS-ALL-CELL-EXACT-BALANCED-PLURALITY-VALUE-TRANSFER"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-NEAR-ONE-EFFECTIVE-JUNCTION"
+          ],
+          "statements": [
+            {
+              "locator": "Refined far phase density, short launch, and the complete comparison at e=10^-312",
+              "nodes": [
+                "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-624"
+              ]
+            }
+          ],
+          "explanation": "A local binary fit at each far tie certifies an actual phase area greater than (7/5)d_f^2. The larger input mismatch allowance, long far force comparisons, shorter launch and weighted exterior seeds complete the proof."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_near_one_binary_phase_312.py",
+          "sha256": "e8437be54707785113cbcb42248bca20f7f76d45f561495999941e56dd64701f",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-624"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-634",
+            "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-648",
+            "PIS-THREE-CELL-WEIGHTED-EXTERIOR-SEED",
+            "PIS-ALL-CELL-EXACT-BALANCED-PLURALITY-VALUE-TRANSFER"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-NEAR-ONE-EFFECTIVE-JUNCTION"
+          ],
+          "statements": [],
+          "explanation": "Directed and exact replay checks the updated physical chart and the complete final comparison at the stated endpoint."
         }
       ]
     },

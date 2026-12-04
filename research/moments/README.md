@@ -1390,7 +1390,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Spectator halfspaces and a unique triple for nearby balanced score winners | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SPECTATOR_HALFSPACE.md) |
 | Nearby global Gaussian maximizers have connected cells and one polar tripod | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_POLAR_CHART.md) |
 | Balanced stationary binary exteriors can lack a limiting direction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BINARY_TAIL_DIRECTION_OBSTRUCTION.md) |
-| Seven complete late sine gain covers at 0.7805 and 0.784 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LATE_SIGNED_SINE_GAINS.md) |
+| Eight complete late sine gain covers at 0.7805 and 0.784 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LATE_SIGNED_SINE_GAINS.md) |
 | Directed polar interface comparison excludes every nearby nonsimplex maximizer | Internal result | proved | [Source](../plurality-stability/THREE_CELL_POLAR_INTERFACE_COMPARISON.md) |
 | Translation pressure and a shorter binary seed widen unrestricted near-one optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_TRANSLATED_PRESSURE.md) |
 | A radial partition of unity localizes the exact transfer comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RELATIVE_RADIAL_CUTOFF.md) |
@@ -1435,6 +1435,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Weighted repairs improve the input distance for exterior confinement | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WEIGHTED_EXTERIOR_SEED.md) |
 | Apex-centered weighted localization and wider binary cuts widen near-one optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_ACROSS_BINARY_CUT.md) |
 | Weighted Schur bounds exclude full-depth reciprocal transfers on a wider continuous region | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RECIPROCAL_TRANSFER_WEIGHTED_SCHUR.md) |
+| Ray-centered Mehler energy excludes every compact nearest-ray binary defect | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RAY_CENTERED_TRANSFER_ENERGY.md) |
+| Tilted score projections separate a full reciprocal-transfer branch with mixed leakage | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NONCOMPACT_PROJECTION_SEPARATION.md) |
+| Comparing short cuts across longer collars widens near-one optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_LONG_FORCE_COLLAR_324.md) |
+| Shorter centered launch lowers the pinning amplification | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_SHORT_LAUNCH_317.md) |
+| Local binary fits at far ties give sharper phase-depth and near-one optimality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_BINARY_PHASE_312.md) |
 
 **Computed obligations:** 48 unresolved; 32 resolved within their exact scope.
 
