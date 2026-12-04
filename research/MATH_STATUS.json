@@ -31818,8 +31818,8 @@
         },
         {
           "id": "PIS-THREE-CELL-FULL-AVERAGED-STACK-VALUE-REVERSAL",
-          "title": "Compact annular twists reverse the full averaged stack value twice near one",
-          "scope": "Arbitrarily close to the regular three-cell simplex there are balanced ordinary compact annular twists whose full three-order-averaged stack value is strictly higher at a finite positive heat time and every sufficiently large rho<1. The comparison is strictly lower at time zero and at sufficiently late heat time for each such rho. The threshold may depend on the twist and time. The sign of an averaged stack comparison for actual nonsimplex maximizers remains open.",
+          "title": "The full averaged stack value can reverse twice at every positive correlation",
+          "scope": "For any compact positive heat-time band and compact interior positive-correlation band, an ordinary balanced compact facet perturbation arbitrarily close to the simplex raises both the summed Borell value and the full averaged stack value throughout those bands and decreases true stability throughout the rate band. The late averaged stack value is again lower than the simplex at each fixed rate. Nonnegative finite-horizon value averaging also fails at each fixed rate, for weights on positive times with finite integral of (1-exp(-2s))^(-1/2), including bounded densities extending to time zero. The ordering for actual nonsimplex maximizers remains open.",
           "state": "proved",
           "canonical_source": "plurality-stability/THREE_CELL_STACK_VALUE_REVERSAL.md",
           "checker": null,
@@ -31831,13 +31831,13 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Written Bobkov area expansion and direct midpoint small-noise limit give two crossings. Numerical probes are illustrative and supply no numerical rate threshold.",
+          "verification_note": "Exact Gaussian far-facet score derivative signs follow from separated exponential decay rates and reflection. Balanced oscillatory graph transfers raise both smoothed values. The earlier Bobkov-area mechanism proves a separate crossing for compact radial twists near one.",
           "replay_commands": []
         },
         {
           "id": "PIS-THREE-CELL-LABEL-PLANE-STRESS-POLAR-CHART-COMPARISON",
-          "title": "The simplex-calibrated length stress excludes right contacts in a shallow polar chart",
-          "scope": "At an actual balanced three-cell maximizer the label-plane surface interaction lies below the correlation derivative, with equality at the simplex. In the centered polar graph class LO6 with explicit shallow logarithmic slopes and sector tubes, the regular simplex strictly minimizes this surface interaction. Thus no nonsimplex right contact has that polar chart. Sharp pointwise minimization at fixed posterior masses fails for the same functional because translated tripods have unequal effective tensions.",
+          "title": "Three centered interface arms exclude a nonsimplex right contact",
+          "scope": "At an actual balanced three-cell maximizer the label-plane surface interaction lies below the correlation derivative, with equality at the simplex. Three locally rectifiable unbounded arms of distinct interface pairs issuing from the origin force the surface interaction to be strictly larger than the simplex unless the partition is the simplex. This excludes every nonsimplex right contact with those three arms, including partitions with additional components. Finite arms give an explicit deficit estimate. Together with uniform local rigidity, compactness excludes sufficiently long tagged arcs from a sufficiently near apex on every compact correlation band. Pointwise minimization at fixed posterior masses fails because translated tripods have unequal effective tensions.",
           "state": "proved",
           "canonical_source": "plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md",
           "checker": null,
@@ -31849,7 +31849,7 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Exact density derivative controls single-ray angle loss, and convexity controls different rays jointly. The common-window weighted first variation shows failure of independent posterior minimization.",
+          "verification_note": "Arc length bounds self-pair distances. A common-origin three-path distance inequality and Jensen bound cross pairs jointly. Gaussian tails and retained radial and mean defects give the finite-length version. A compactness argument controls possible backtracks and extra walls and passes to uniform measurable local growth. The common-window weighted first variation shows failure of independent posterior minimization.",
           "replay_commands": []
         },
         {
@@ -353778,7 +353778,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md",
-            "sha256": "92f0204b3cdda47cd1712dcde78ee702de63cb7521af5ba15d6472861b963fdf",
+            "sha256": "496b86fac90c10499261d7c1f558a619e6926581ac9fd7fa632ddc883bd848b7",
             "locator": "Near-axis rotation identity, shape-localized label-plane and sign tests, sharp angle condition, and compact flows, LO1–LO4"
           },
           {
@@ -353788,13 +353788,13 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_STACK_VALUE_REVERSAL.md",
-            "sha256": "d450d5259d8126b45b612ac5d5c4d16d02cf2d680481cb6e8730e7072cd20f38",
-            "locator": "Gaussian stack graph areas, late tensor, exact near-one crossing and endpoint order, SV1–SV4"
+            "sha256": "8de87147cdbfd51e539f5475086914e012538b58d9a45d874d6d6c9dba5a0a9e",
+            "locator": "Gaussian stack graph areas, uniform far-facet reversals and finite-horizon averages, SV1–SV4, SF1–SF8 and FH1–FH3"
           },
           {
             "path": "plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md",
-            "sha256": "92f0204b3cdda47cd1712dcde78ee702de63cb7521af5ba15d6472861b963fdf",
-            "locator": "Label-plane surface interaction, centered polar chart, and common-endpoint restriction, LO5–LO8"
+            "sha256": "496b86fac90c10499261d7c1f558a619e6926581ac9fd7fa632ddc883bd848b7",
+            "locator": "Label-plane surface interaction, centered and finite-arm comparisons, and common-endpoint restriction, LO5–LO10"
           },
           {
             "path": "plurality-stability/THREE_CELL_ABSOLUTE_INTERFACE_SIGN_COMPARISON.md",
@@ -368824,7 +368824,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md",
-            "sha256": "92f0204b3cdda47cd1712dcde78ee702de63cb7521af5ba15d6472861b963fdf",
+            "sha256": "496b86fac90c10499261d7c1f558a619e6926581ac9fd7fa632ddc883bd848b7",
             "locator": "Near-axis rotation identity, shape-localized label-plane and sign tests, sharp angle condition, and compact flows, LO1–LO4"
           },
           {
@@ -368834,8 +368834,8 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md",
-            "sha256": "92f0204b3cdda47cd1712dcde78ee702de63cb7521af5ba15d6472861b963fdf",
-            "locator": "Label-plane surface interaction, centered polar chart, and common-endpoint restriction, LO5–LO8"
+            "sha256": "496b86fac90c10499261d7c1f558a619e6926581ac9fd7fa632ddc883bd848b7",
+            "locator": "Label-plane surface interaction, centered and finite-arm comparisons, and common-endpoint restriction, LO5–LO10"
           }
         ],
         "next_action": "Use actual maximizer geometry together with multiple directions or spatially supported recombinations to force a nondecreasing lift. Test proposed all-axis implications on concrete ordinary partitions."
@@ -368844,7 +368844,7 @@
         "id": "GAP-PIS-THREE-CELL-JOINT-BORELL-INTEGRATED-COMPARISON",
         "kind": "gap",
         "title": "Sharp integrated three-cell Borell comparison on a common history",
-        "scope": "Compare the joint Borell path integrals sharply with the simplex, or force an interior violation of the exact averaged stack inequality at every hypothetical nonsimplex rightmost contact. Timewise dissipation, a late-tail comparison, and independent posterior mass minimization have ordinary or conditional obstructions. Even the full three-order-averaged stack value can reverse twice for ordinary compact annular twists arbitrarily near the simplex. The open comparison must use actual maximizing hypotheses.",
+        "scope": "Compare the joint Borell path integrals sharply with the simplex, or force an interior violation of the exact averaged stack inequality at every hypothetical nonsimplex rightmost contact. Timewise dissipation, a late-tail comparison, and independent posterior mass minimization have ordinary or conditional obstructions. The full averaged stack value can reverse twice at every interior correlation for ordinary compact facet perturbations arbitrarily near the simplex. Both smoothed values can increase throughout any compact positive-time window while true stability decreases, and nonnegative finite-horizon time averaging still fails for ordinary inputs under the integrability hypothesis of FH1–FH3. The open comparison must use actual maximizing hypotheses.",
         "status": "open",
         "topic": "moments",
         "origin": "internal",
@@ -368864,13 +368864,13 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md",
-            "sha256": "92f0204b3cdda47cd1712dcde78ee702de63cb7521af5ba15d6472861b963fdf",
+            "sha256": "496b86fac90c10499261d7c1f558a619e6926581ac9fd7fa632ddc883bd848b7",
             "locator": "Near-axis rotation identity, shape-localized label-plane and sign tests, sharp angle condition, and compact flows, LO1–LO4"
           },
           {
             "path": "plurality-stability/THREE_CELL_STACK_VALUE_REVERSAL.md",
-            "sha256": "d450d5259d8126b45b612ac5d5c4d16d02cf2d680481cb6e8730e7072cd20f38",
-            "locator": "Gaussian stack graph areas, late tensor, exact near-one crossing and endpoint order, SV1–SV4"
+            "sha256": "8de87147cdbfd51e539f5475086914e012538b58d9a45d874d6d6c9dba5a0a9e",
+            "locator": "Gaussian stack graph areas, uniform far-facet reversals and finite-horizon averages, SV1–SV4, SF1–SF8 and FH1–FH3"
           }
         ],
         "next_action": "Use one endpoint partition to relate earlier and later time contributions or characterize the possible interior crossing of the full three-order stack trajectories."
@@ -368879,7 +368879,7 @@
         "id": "GAP-PIS-THREE-CELL-SHARP-LABEL-PLANE-SURFACE-STRESS",
         "kind": "gap",
         "title": "Sharp label-plane surface interaction at an unrestricted right contact",
-        "scope": "Show that a nonsimplex actual right-contact maximizer has calibrated label-plane surface interaction strictly larger than the simplex, or force such a maximizer into the polar class LO6. The known sharp chart is conditional. Separately minimizing over fixed-posterior-mass windows cannot give sharpness.",
+        "scope": "Show that every nonsimplex actual right-contact maximizer has label-plane surface interaction strictly larger than the simplex. The centered three-arm theorem establishes strictness with no slope, angle, or connectivity hypothesis once those three tagged arms exist. A displaced apex or a missing long arm still requires separate control. Separately minimizing fixed-posterior-mass windows cannot give sharpness.",
         "status": "open",
         "topic": "moments",
         "origin": "internal",
@@ -368889,8 +368889,8 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md",
-            "sha256": "92f0204b3cdda47cd1712dcde78ee702de63cb7521af5ba15d6472861b963fdf",
-            "locator": "Label-plane surface interaction, centered polar chart, and common-endpoint restriction, LO5–LO8"
+            "sha256": "496b86fac90c10499261d7c1f558a619e6926581ac9fd7fa632ddc883bd848b7",
+            "locator": "Label-plane surface interaction, centered and finite-arm comparisons, and common-endpoint restriction, LO5–LO10"
           },
           {
             "path": "plurality-stability/THREE_CELL_ABSOLUTE_INTERFACE_SIGN_COMPARISON.md",
@@ -368898,7 +368898,7 @@
             "locator": "Optimized normal signs, weak-edge cancellation, and directed twisted-sector derivative sign, AS1–AS4"
           }
         ],
-        "next_action": "Derive the global surface stress comparison using one common endpoint partition, or supply actual-maximizer entry into the centered polar chart from localized normal energy."
+        "next_action": "Control displaced junctions and networks without three long tagged arms from the origin, or derive the global surface comparison using one common endpoint partition."
       }
     ],
     "implications": [
@@ -585631,7 +585631,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md",
-          "sha256": "92f0204b3cdda47cd1712dcde78ee702de63cb7521af5ba15d6472861b963fdf",
+          "sha256": "496b86fac90c10499261d7c1f558a619e6926581ac9fd7fa632ddc883bd848b7",
           "locator": "Near-axis rotation identity, shape-localized label-plane and sign tests, sharp angle condition, and compact flows, LO1–LO4"
         }
       },
@@ -585660,8 +585660,8 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_STACK_VALUE_REVERSAL.md",
-          "sha256": "d450d5259d8126b45b612ac5d5c4d16d02cf2d680481cb6e8730e7072cd20f38",
-          "locator": "Gaussian stack graph areas, late tensor, exact near-one crossing and endpoint order, SV1–SV4"
+          "sha256": "8de87147cdbfd51e539f5475086914e012538b58d9a45d874d6d6c9dba5a0a9e",
+          "locator": "Gaussian stack graph areas, uniform far-facet reversals and finite-horizon averages, SV1–SV4, SF1–SF8 and FH1–FH3"
         }
       },
       {
@@ -585670,6 +585670,7 @@
           "PIS-THREE-CELL-LOCALIZED-LABEL-PLANE-ANGLE-RIGIDITY",
           "PIS-THREE-CELL-MAXIMIZER-FULL-ACTIVE-RANK",
           "PIS-MAXIMIZER-CROSS-INTERFACE-CUT",
+          "PIS-THREE-CELL-DIMENSION-FREE-MEASURABLE-LOCAL-GROWTH",
           "PIS-THREE-CELL-RIGHTMOST-EQUALITY-CONTACT"
         ],
         "conclusion": "PIS-THREE-CELL-LABEL-PLANE-STRESS-POLAR-CHART-COMPARISON",
@@ -585677,8 +585678,8 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md",
-          "sha256": "92f0204b3cdda47cd1712dcde78ee702de63cb7521af5ba15d6472861b963fdf",
-          "locator": "Label-plane surface interaction, centered polar chart, and common-endpoint restriction, LO5–LO8"
+          "sha256": "496b86fac90c10499261d7c1f558a619e6926581ac9fd7fa632ddc883bd848b7",
+          "locator": "Label-plane surface interaction, centered and finite-arm comparisons, and common-endpoint restriction, LO5–LO10"
         }
       },
       {
@@ -942533,7 +942534,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md",
-          "sha256": "92f0204b3cdda47cd1712dcde78ee702de63cb7521af5ba15d6472861b963fdf",
+          "sha256": "496b86fac90c10499261d7c1f558a619e6926581ac9fd7fa632ddc883bd848b7",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-LOCALIZED-LABEL-PLANE-ANGLE-RIGIDITY",
@@ -942546,6 +942547,7 @@
             "PIS-THREE-CELL-MAXIMIZER-COMPLETE-ADJACENCY",
             "PIS-MAXIMIZER-CROSS-INTERFACE-CUT",
             "PIS-THREE-CELL-LOCALIZED-LABEL-PLANE-ANGLE-RIGIDITY",
+            "PIS-THREE-CELL-DIMENSION-FREE-MEASURABLE-LOCAL-GROWTH",
             "PIS-THREE-CELL-RIGHTMOST-EQUALITY-CONTACT"
           ],
           "gaps": [
@@ -942562,7 +942564,7 @@
               ]
             },
             {
-              "locator": "Label-plane surface interaction, centered polar chart, and common-endpoint restriction, LO5–LO8",
+              "locator": "Label-plane surface interaction, centered and finite-arm comparisons, and common-endpoint restriction, LO5–LO10",
               "nodes": [
                 "PIS-THREE-CELL-LABEL-PLANE-STRESS-POLAR-CHART-COMPARISON"
               ]
@@ -942587,7 +942589,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_STACK_VALUE_REVERSAL.md",
-          "sha256": "d450d5259d8126b45b612ac5d5c4d16d02cf2d680481cb6e8730e7072cd20f38",
+          "sha256": "8de87147cdbfd51e539f5475086914e012538b58d9a45d874d6d6c9dba5a0a9e",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-FULL-AVERAGED-STACK-VALUE-REVERSAL"
@@ -942602,13 +942604,13 @@
           ],
           "statements": [
             {
-              "locator": "Gaussian stack graph areas, late tensor, exact near-one crossing and endpoint order, SV1–SV4",
+              "locator": "Gaussian stack graph areas, uniform far-facet reversals and finite-horizon averages, SV1–SV4, SF1–SF8 and FH1–FH3",
               "nodes": [
                 "PIS-THREE-CELL-FULL-AVERAGED-STACK-VALUE-REVERSAL"
               ]
             }
           ],
-          "explanation": "Arbitrarily close to the regular three-cell simplex there are balanced ordinary compact annular twists whose full three-order-averaged stack value is strictly higher at a finite positive heat time and every sufficiently large rho<1. The comparison is strictly lower at time zero and at sufficiently late heat time for each such rho. The threshold may depend on the twist and time. The sign of an averaged stack comparison for actual nonsimplex maximizers remains open."
+          "explanation": "For any compact positive heat-time band and compact interior positive-correlation band, an ordinary balanced compact facet perturbation arbitrarily close to the simplex raises both the summed Borell value and the full averaged stack value throughout those bands and decreases true stability throughout the rate band. The late averaged stack value is again lower than the simplex at each fixed rate. Nonnegative finite-horizon value averaging also fails at each fixed rate, for weights on positive times with finite integral of (1-exp(-2s))^(-1/2), including bounded densities extending to time zero. The ordering for actual nonsimplex maximizers remains open."
         },
         {
           "path": "plurality-stability/explore_three_cell_borell_stack_high_correlation.py",

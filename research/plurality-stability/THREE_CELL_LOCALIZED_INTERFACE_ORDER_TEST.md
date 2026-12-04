@@ -249,7 +249,7 @@ nonzero. At the simplex (LO4) is saturated for every \(v\):
 its three cyclic normal projections sum to zero, and its
 cross-interface kernel integrals are equal by symmetry.
 
-## A positive stress comparison in a centered polar chart
+## The label-plane surface interaction
 
 For an ordinary planar three-cell partition with pair
 interface measures \(\nu_e\), define its label-plane
@@ -269,88 +269,209 @@ the [interface derivative identity](THREE_CELL_ADAPTIVE_AT_NOISE_MAXIMIZERS.md).
 The weighted interaction in the test is \(\mathcal L_\rho\),
 and the test is saturated by the simplex translation modes.
 
-Suppose the three interfaces are radial graphs with
-angles \(2\pi j/3+h_j(r)\), \(0<r<\infty\), in one fixed
-orientation. After choosing it, assume
-\[
- |h_j(r)|\le\pi/12,\qquad
- \sup_{j,r}|r h_j'(r)|\le A,\qquad
-             (1+A^2)^{3/2}<\frac{1+\rho}{2\rho},             \tag{LO6}
-\]
-where the functions are locally continuously differentiable.
-Then \(\mathcal L_\rho(A)\ge\mathcal L_\rho(T)\), with
-equality only for the regular centered tripod.
-The angular bound in (LO6) can be omitted if the three
-functions \(h_j\) coincide. In particular a nonsimplex
-right contact cannot have this polar geometry: (LO5) would
-give \(S'_\rho(A)>S'_\rho(T)\), contrary to the necessary
-right-contact derivative inequality.
+## Comparison for three centered interface arms
 
-For the proof put \(d=1-\rho^2\) and
-\(\kappa=\rho rs/d\). After including the two Gaussian
-surface weights, the kernel for two aligned radial
-coordinates is a positive common multiple of the
-one-dimensional joint density \(K_\rho(r,s)\).
-On a single graph with angle correction \(h\) its multiplier
-is
+Suppose each of the three different unordered interface pairs
+contains an injective arc starting at the origin and extending
+to infinity. Each arc must be locally rectifiable and agree
+with the corresponding tagged interface up to a set of zero
+length. Additional interface components are allowed. Then
 \[
-    \ell(r)\ell(s)\exp\big(-\kappa[1-\cos(h(r)-h(s))]\big),
-              \qquad \ell(r)=\sqrt{1+r^2 h'(r)^2}.
+             \mathcal L_\rho(A)\ge\mathcal L_\rho(T)
+                    \quad(0<\rho<1),                              \tag{LO6}
 \]
-Write \(b(r)=r^2h'(r)^2\) and \(B=1+A^2\).
-The multiplier minus one is bounded below by
-\[
-           \frac{b(r)+b(s)}{2\sqrt B}
-                    -\frac{B\kappa}{2}(h(r)-h(s))^2.         \tag{LO7}
-\]
-Use the length lower bound
-\(\ell(r)-1\ge b(r)/(2\sqrt B)\), the bound
-\(\ell(r)\ell(s)\le B\), and \(1-e^{-x}\le x\).
-For \(r<s\), Cauchy–Schwarz with weight \(t^2\) gives
-\[
- rs\,|h(r)-h(s)|^2\le (s-r)\int_r^s b(t)\,dt .
-\]
-Also
-\[
- \int_{-\infty}^t\int_t^\infty (s-r)K_\rho(r,s)\,ds\,dr
-                           =(1-\rho)\phi(t).
-\]
-To see this integrate
-\((s-r)K_\rho=(1-\rho)(\partial_r-\partial_s)K_\rho\);
-the two terms on the boundary at \(t\) add to \(\phi(t)\).
-Over \(0<r<t<s\) the integral is at most that value.
-Meanwhile the positive-ray row is
-\(\int_0^\infty K_\rho(t,s)\,ds
-=\phi(t)\Phi(\rho t/\sqrt d)\ge\phi(t)/2\).
-After integrating (LO7), the single-ray contribution minus
-its reference value is at least the common positive
-kernel constant times
-\[
- \left(\frac1{2\sqrt B}-\frac{B\rho}{1+\rho}\right)
-                      \int_0^\infty b(t)\phi(t)\,dt .
-\]
-It is positive for every nonconstant \(h\).
+with equality only for the regular centered tripod as a
+partition, up to rotation, relabeling and null sets. In
+particular no nonsimplex right contact has these three arms,
+by (LO5) and the right-contact derivative inequality.
 
-For the different-interface terms fix \(r,s\) and sum over
-all ordered different pairs. The six angles can be written
-as the three cyclic forward gaps from radius \(r\) to \(s\)
-and those from \(s\) to \(r\), since cosine is even.
-Including the wraparound, their sum is \(4\pi\).
-Under the angular bound in (LO6) all six angles are in
-\([\pi/2,5\pi/6]\). The function \(z\mapsto e^{\kappa\cos z}\)
-is convex there. Jensen bounds the sum below by
-\(6e^{-\kappa/2}\), the reference value.
-The length factors are all at least one.
-For a common angle correction \(h\), the same comparison
-follows without angular bounds by summing
-\(e^{\kappa\cos(2\pi/3+\delta)}+e^{\kappa\cos(2\pi/3-\delta)}
-=2e^{-\kappa\cos(\delta)/2}\cosh(\sqrt3\kappa\sin(\delta)/2)\)
-with \(\delta=h(r)-h(s)\).
-The different-interface stress therefore never pays
-for a decrease of the single-ray term.
-If all \(h_j\) are constant, strict convexity in the
-cyclic gaps gives strict excess unless their differences
-are zero. This proves the claimed rigidity in the chart.
+Parameterize the chosen arcs by length, as \(X_i(t)\) for
+\(t\ge0\), \(1\le i\le3\). All pair contributions are
+nonnegative, so discarding the other components gives a
+lower bound. The Gaussian kernel times the two Gaussian
+surface densities, at points \(x,y\), is
+\[
+ \frac1{(2\pi)^2(1-\rho^2)}
+ \exp\left(-\frac{(1-\rho)(|x|^2+|y|^2)+\rho|x-y|^2}
+                   {2(1-\rho^2)}\right).
+\]
+On each individual arc, \(|X_i(t)|\le t\) and
+\(|X_i(t)-X_i(s)|\le |s-t|\). Thus its self interaction
+is at least that of a straight ray. Equality forces
+\(|X_i(t)|=t\) almost everywhere, hence everywhere by
+continuity. Since the curve has unit speed, equality in
+the length bound on \([0,t]\) forces the arc there to be
+a straight segment. Therefore each equality arc is a ray.
+
+For \(0<t<s\) put \(a_i=X_i(t)/t\),
+\(k=s-t\), \(b_i=(X_i(s)-X_i(t))/k\), and
+\(\bar a=\tfrac13\sum_i a_i\). All \(a_i,b_i\) have norm
+at most one. Let \(\mathbb E_{i\ne j}\) be the uniform
+average over the six ordered different pairs. The
+different-arc squared distances satisfy
+\[
+ \begin{split}
+ \mathbb E_{i\ne j}|X_i(t)-X_j(s)|^2
+  &=t^2\mathbb E_{i\ne j}|a_i-a_j|^2
+    +k^2\mathbb E_j |b_j|^2
+    -2tk\mathbb E_{i\ne j}(a_i-a_j)\cdot b_j\\
+  &\le 3t^2+k^2+3tk=t^2+s^2+ts.                                 \tag{LO7}
+ \end{split}
+\]
+Here \(\mathbb E_{i\ne j}|a_i-a_j|^2
+=3(\mathbb E_i|a_i|^2-|\bar a|^2)\le3\).
+For a fixed \(j\) the mean of \(a_i-a_j\) over \(i\ne j\)
+is \(3(\bar a-a_j)/2\). Cauchy–Schwarz gives
+\(\mathbb E_j|a_j-\bar a|\le1\), proving the estimate for
+the mixed term. The limiting cases \(t=s\) or \(t=0\)
+also hold.
+
+The bound in (LO7) is the common squared distance for
+different rays of a regular tripod. The mean sum of the
+two squared radii is at most \(t^2+s^2\). Jensen's
+inequality for the exponential therefore bounds the sum
+of the six different-arc kernels below by the regular
+tripod sum at \((t,s)\). Exchange \(t,s\) for the other
+half of the integration domain. This proves (LO6).
+
+For equality the self comparisons already give three rays.
+When their unit directions have nonzero sum, the first
+term of (LO7) is strict for \(t>0\). Three unit directions
+summing to zero are the regular tripod. Every positive-length
+extra interface strictly increases the interaction since the
+kernel is positive. The labels are constant almost everywhere
+in each open sector when there are no other interfaces of
+positive length: the cell indicators have zero distributional
+derivative there. The three distinct interface pairs then
+identify the three different labels.
+
+This comparison covers centered polar graphs with arbitrary
+slopes and angles and allows the arms themselves to backtrack.
+An origin away from the three arms, or the absence of one
+unbounded arm of its own label pair, falls outside (LO6).
+Controlling these possibilities for an arbitrary actual
+right-contact maximizer remains open.
+
+### Finite-arm form
+
+The same argument tests arcs that terminate. Suppose each
+tagged interface contains such an arc of length at least \(R\)
+from the origin. Put \(u_i(t)=t^2-|X_i(t)|^2\) and
+\(\bar X(t)=\tfrac13\sum_i X_i(t)\). Write \(c_0=(2\pi
+\sqrt{1-\rho^2})^{-1}\), let \(K_\rho\) be the bivariate
+standard Gaussian density, and set
+\(K_\times(t,s)=K_\rho(t,s)\exp[-3\rho ts/(2(1-\rho^2))]\).
+Then
+\[
+\begin{split}
+ \mathcal L_\rho(A)-\mathcal L_\rho(T)\ \ge{}&
+ -18c_0[1-\Phi(R)]\\
+ &+\frac{2c_0}{1+\rho}\sum_i
+      \int_0^R u_i(t)\int_0^R K_\rho(t,s)\,ds\,dt\\
+ &+\frac{9c_0\rho}{2(1-\rho^2)}
+       \int_{[0,R]^2}K_\times(t,s)|\bar X(\min(t,s))|^2\,dt\,ds .
+                                                                  \tag{LO9}
+\end{split}
+\]
+To obtain the second term, retain the two nonnegative
+radial defects in the self comparison and use
+\(e^z\ge1+z\). For the third term the first summand in
+(LO7) saves at least \(3|\bar X(t)|^2\) for \(t\le s\);
+use this in Jensen's inequality for the different-arc
+kernels, again followed by \(e^z\ge1+z\).
+The missing reference tail consists of six copies of
+the self-ray integral and three copies of the smaller
+cross-ray integral outside \([0,R]^2\) in the positive
+quadrant. Each is at most \(2c_0[1-\Phi(R)]\), by the
+union bound on the two Gaussian radial variables.
+This proves (LO9). In particular terminating arms can
+serve as a strict right-contact exclusion when their
+measured stress gain exceeds the explicit tail.
+
+There is also a test for a displaced common apex \(a\).
+Define the defects in (LO9) using \(X_i(t)-a\) in
+place of \(X_i(t)\). Add \(\mathcal L_\rho(T)\) to the
+right-hand side of (LO9), then multiply the resulting
+lower bound on \(\mathcal L_\rho(A)\) by
+\[
+             \exp\left(-\frac{|a|^2+2|a|R}{1+\rho}\right).
+\]
+Indeed the two arc coordinates relative to \(a\) have
+norms at most \(R\); the common translation changes only
+the two squared radii in the exponent. This gives
+exclusions with a finite apex tolerance when the centered
+test has a strict positive margin.
+
+## Three long arms with a nearby common apex
+
+Fix a compact correlation band \(J\subset(0,1)\). There
+are \(R_J<\infty\) and \(a_J>0\) such that no nonsimplex
+right contact at a correlation in \(J\) can have three
+injective arcs of length at least \(R_J\), one of each
+interface pair, issuing from a common apex in \(B_{a_J}\).
+Other interfaces are allowed. We call this the finite-arm exclusion (LO10).
+
+Suppose otherwise. Take contacts \(A_n\) at rates
+\(\rho_n\in J\), with three such arcs of lengths at least
+\(n\), whose common apex tends to zero. Pass to a
+subsequence with \(\rho_n\to\rho\). The length
+parameterizations converge locally uniformly, along a
+further subsequence, to three \(1\)-Lipschitz curves on
+\([0,\infty)\) from zero. Restrict the \(\mathcal L_{\rho_n}\)
+integrals to these three arms, first truncating their
+parameter lengths and then increasing the truncation.
+The kernels are positive and converge on every bounded
+parameter square. The total interaction of the limit
+curves in parameter measure is therefore at most
+\(\mathcal L_\rho(T)\), by (LO5), the right-contact slope
+inequality, and continuity of \(S'_\rho(T)\).
+The proof of (LO6) applies to these limit curves with this
+measure because it uses only their \(1\)-Lipschitz bound.
+Equality forces the three curves to be the regular
+tripod rays. For the individual equality step a
+\(1\)-Lipschitz path with \(|X(t)|=t\) is straight by
+equality in the triangle inequality between times \(0,t,s\).
+
+We next control additional walls and returns to a compact
+physical ball \(B_M\) by the chosen arms at long parameter
+times. For each fixed truncation \(K\ge1\), the retained
+interactions of the three arcs on the square \([0,K]^2\)
+converge to the corresponding truncated regular tripod
+interaction. Every extra wall in \(B_M\), and every part
+of a chosen arm inside \(B_M\) at time greater than \(K\),
+interacts with the first unit-length segment of its own
+tag. These interactions were omitted from the square.
+The Gaussian surface kernel has a positive minimum on
+these bounded physical pairs uniformly in \(J\), because the
+first segments stay within distance two of the origin.
+Thus the limsup of the length of the extra and
+returning pieces in \(B_M\) is bounded by the missing
+tripod interaction beyond \([0,K]^2\) divided by a fixed
+positive constant depending only on \(M,J\). This tends
+to zero as \(K\to\infty\).
+
+The partitions have uniformly bounded perimeter in each
+\(B_M\): the terms for equal tags in the stress control
+the sum of squares of the three interface lengths there,
+since the Gaussian surface kernel has a positive
+minimum on \(B_M\times B_M\) uniformly in \(J\).
+Take an \(L^1_{\rm loc}\) limit by compactness of
+bounded-variation indicators. Gaussian tails imply
+convergence in Gaussian label distance and preserve
+balance. On any compact subset disjoint from the three
+limit rays, all early arc pieces are absent for large
+\(n\), for each fixed \(K\), by their uniform
+convergence on \([0,K]\). The bound on extra walls and
+late returns then makes the limiting perimeter zero
+there. The limit has constant label in each of the
+three sectors, and balance makes the three labels
+distinct. Thus \(A_n\) approaches the simplex orbit,
+contradicting the
+[uniform local growth (DL1)](GAUSSIAN_SIMPLEX_DIMENSION_FREE_LOCAL_GROWTH.md)
+on \(J\).
+
+The thresholds \(a_J\) and \(R_J\) in this compact-band
+comparison are existential.
 
 ## Common-endpoint restriction for the surface interaction
 

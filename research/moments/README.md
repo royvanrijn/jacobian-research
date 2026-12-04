@@ -1500,10 +1500,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Ordinary quantile stacks give exact joint dissipation and improve one-dimensional partitions | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_BORELL_STACKING.md) |
 | Two-correlation Borell paths isolate a weighted posterior obstruction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BORELL_REVEAL_INTERPOLATION.md) |
 | Raw-conditional shaped comparisons exclude amplitudes through .060 at stage 125 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_786_STAGE112.md) |
+| Raw-conditional exclusions and ellipse prices activate the stage-125 gain at 393/500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_786_STAGE112.md) |
 | A localized shape comparison saturates at the simplex and gives an angle rigidity criterion | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md) |
 | All-axis infinitesimal rotations miss an explicit full-rank nonsimplex partition | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONDITIONAL_FIBER_ROTATIONS.md) |
-| Compact annular twists reverse the full averaged stack value twice near one | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STACK_VALUE_REVERSAL.md) |
-| The simplex-calibrated length stress excludes right contacts in a shallow polar chart | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md) |
+| The full averaged stack value can reverse twice at every positive correlation | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STACK_VALUE_REVERSAL.md) |
+| Three centered interface arms exclude a nonsimplex right contact | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md) |
 | Balanced radial twists lower the optimized normal stress at 393/500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ABSOLUTE_INTERFACE_SIGN_COMPARISON.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
