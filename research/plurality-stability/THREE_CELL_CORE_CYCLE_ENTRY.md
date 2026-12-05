@@ -324,3 +324,48 @@ linear term in \(a\). This version pays the main interaction
 without assuming a common interior junction. The difference
 between actual interior and radial-fill locations, including
 the exit-angle imbalance, accounts for the remaining charge.
+
+### Missing outer tags and compact extra defects
+
+More generally retain the same centered chart \(B\), with a
+constant-angle fill on the core, and let
+\(\ell_{\rm out}\le h\) be the length of its outer unmatched
+tags. Let \(q_\partial\) be the arclength on the core circle
+where the exterior trace of \(A\) differs from \(B\). The
+right side of (CT4) then increases by at most
+\[
+                            5.12\,\ell_{\rm out}+1.2q_\partial .
+                                                                  \tag{CT5}
+\]
+Use the actual total mismatch \(m=\gamma_2(A\ne B)\)
+throughout, including any compact defects outside the disk.
+
+Indeed the length calibration loses at most \(q_\partial\),
+since swapping two labels changes the calibration vector by a
+unit vector. Apply the flux identity with the exterior trace,
+counting the actual interfaces on the circle as part of the core.
+The length budget becomes
+\(P_A\ge 3a-a D_{\rm exit}/2-q_\partial\).
+For a core point of tag \(e\), its interaction with the
+kept exterior chart can be bounded below using the same full
+rows \(H_f\), minus at most
+\(4(2\pi h)^{-2}\ell_{\rm out}\). The new lower row divided by
+\(c_h\) is at least
+\[
+ 6H_0/c_h-2.1 a/h-\frac{4}{2\pi h}\ell_{\rm out}>0
+\]
+for \(a/h\le1/100\) and \(\ell_{\rm out}\le h\).
+Use the preceding lower length bound. Compared to (CT4),
+the row and flux losses cost at most
+\((12/(2\pi))(a/h)\ell_{\rm out}+1.2q_\partial\).
+The missing exterior-exterior interaction costs at most
+\(5.1\ell_{\rm out}\) by the same Gaussian row bound as (CT2).
+All other interactions of actual interfaces are nonnegative.
+
+If a prospective cut has an entire annulus of possible radii,
+one can choose a cut with small \(q_\partial\) by coarea.
+For example, on \([a,2a]\) there is a cut where the mismatch
+arclength is at most the mismatch area in the annulus divided
+by \(a\), or arbitrarily close to this bound from above.
+The statement uses the chart before its constant-angle fill,
+with the fill starting at the selected cut.

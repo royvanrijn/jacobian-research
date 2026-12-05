@@ -24250,7 +24250,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 [Small bounded faces and explicit centered truncated-arm entry](plurality-stability/THREE_CELL_CORE_CYCLE_ENTRY.md)
 
-**Exact scope:** A finite cyclic trivalent three-exit labeled component has a two-sided or four-sided face, and both alternatives must be treated. At any positive correlation a right contact with an auxiliary centered radial chart satisfying angle 3/50 and slope 8/25 has explicit distance control in its missing tagged arclength and mismatch. An arbitrary core of radius at most 1/250000000 is allowed on [0.90,0.91] if all three tagged graphs hold outside that core.
+**Exact scope:** A finite cyclic trivalent three-exit labeled component has a two-sided or four-sided face, and both alternatives must be treated. At any positive correlation a right contact with an auxiliary centered radial chart satisfying angle 3/50 and slope 8/25 has explicit distance control in its missing tagged arclength and mismatch. A length calibration from the three cut traces pays the leading missing core interaction. An arbitrary core of radius at most 1/150000 is allowed on [0.90,0.91] if the full exterior is the stated radial chart. Radius 1/32000 suffices when the exit phases are a common rotation.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -24258,7 +24258,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Euler count and cube example, centered same-arm and cross-arm Hermite surface comparison with missing tags, and exact weighted angular Poincare estimate. No new unconditional global-optimality range is implied.
+**Verification limits:** Euler count and cube example, centered same-arm and cross-arm Hermite surface comparison with missing tags, and exact weighted angular Poincare estimate. No new unconditional global-optimality range is implied. The core trace flux pays the common leading part of the three conditional exterior surface rows, leaving a quadratic core-size error and a signed exit-phase charge in CT4. Missing outer tags and a nonmatching circle trace are charged explicitly in CT5.
 
 ### PIS-THREE-CELL-WIDE-DOMINANT-WIDTH-PALETTE-088-090
 
