@@ -1795,6 +1795,8 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Linear exterior surface rows give cubic core error at a right contact | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LINEAR_CORE_ROW_CALIBRATION.md) |
 | Physical orbit comparisons exclude mixed chirality and bound the dilation probe | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PHYSICAL_ORBIT_ANGULAR_MIXING.md) |
 | Positive pair-square calibration and balanced conditional radial competitors | Internal result | proved | [Source](../plurality-stability/THREE_CELL_POSITIVE_DILATION_PAIR_CALIBRATION.md) |
+| Connected adaptive D875 inner comparison through .8835 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D875_INNER_08835.md) |
+| Unrestricted balanced three-cell stability and uniqueness through .8835 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D875_EXTERIOR_08835.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

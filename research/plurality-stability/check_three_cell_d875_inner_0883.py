@@ -26,41 +26,47 @@ LEFT_RESERVE = Q("8e-7")
 INPUT = Path(__file__).with_name("three_cell_d875_inner_0883.json")
 
 
+def verify_inner_join(left, right, radius, left_reserve, input_file, old_input,
+                      old_radius, old_exterior_reserve, workers):
+    point, = [entry for entry in json.loads(WITNESSES.read_text())["point_rank_one"]
+              if Q(entry["rate"]) == PROBE]
+    direction = tuple(point["direction"])
+    data = json.loads(input_file.read_text())
+
+    intervals = verify_ball((direction, data["band"]))
+    require_cover(left, right, intervals)
+    jobs = [(direction, record) for record in data["point"]]
+    evaluate = partial(verify_point, rate=right)
+    if workers == 1:
+        bounds = list(map(evaluate, jobs))
+    else:
+        with ProcessPoolExecutor(workers) as pool:
+            bounds = list(pool.map(evaluate, jobs))
+    require_cover(NEAR, radius, [(lo, hi) for lo, hi, reserve in bounds if reserve > 0])
+
+    # Inherited exact pointwise reserves at the previous endpoint.
+    old = json.loads(old_input.read_text())
+    sufficient = []
+    for record in old["point"]:
+        lo, hi = map(Q, record["bounds"])
+        if Q(record["reserve"]) * max(lo, NEAR)**2 > left_reserve:
+            sufficient.append((lo, hi))
+    require_cover(NEAR, old_radius, sufficient)
+    assert old_exterior_reserve > left_reserve
+    ctx.prec = 100
+    cap = Q("1.04")
+    verify_quadratic_cap()
+    verify_curvature(left, right, cap)
+    print("annular join surplus", verify_scaled_chord(left, right, left_reserve, Q(0), cap))
+    print("strict inner comparison through", right, "at moment norm <=", radius)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--workers", type=int, default=1)
     args = parser.parse_args()
-    point, = [entry for entry in json.loads(WITNESSES.read_text())["point_rank_one"]
-              if Q(entry["rate"]) == PROBE]
-    direction = tuple(point["direction"])
-    data = json.loads(INPUT.read_text())
-
-    intervals = verify_ball((direction, data["band"]))
-    require_cover(LEFT, RIGHT, intervals)
-    jobs = [(direction, record) for record in data["point"]]
-    evaluate = partial(verify_point, rate=RIGHT)
-    if args.workers == 1:
-        bounds = list(map(evaluate, jobs))
-    else:
-        with ProcessPoolExecutor(args.workers) as pool:
-            bounds = list(pool.map(evaluate, jobs))
-    require_cover(NEAR, RADIUS, [(lo, hi) for lo, hi, reserve in bounds if reserve > 0])
-
-    # Inherited exact pointwise endpoint reserves from the .8825 proof.
-    old = json.loads(OLD_INPUT.read_text())
-    sufficient = []
-    for record in old["point"]:
-        lo, hi = map(Q, record["bounds"])
-        if Q(record["reserve"]) * max(lo, NEAR)**2 > LEFT_RESERVE:
-            sufficient.append((lo, hi))
-    require_cover(NEAR, OLD_INNER_RADIUS, sufficient)
-    assert OLD_EXTERIOR_RESERVE > LEFT_RESERVE
-    ctx.prec = 100
-    cap = Q("1.04")
-    verify_quadratic_cap()
-    verify_curvature(LEFT, RIGHT, cap)
-    print("annular join surplus", verify_scaled_chord(LEFT, RIGHT, LEFT_RESERVE, Q(0), cap))
-    print("strict inner comparison through", RIGHT, "at moment norm <=", RADIUS)
+    verify_inner_join(LEFT, RIGHT, RADIUS, LEFT_RESERVE, INPUT, OLD_INPUT,
+                      OLD_INNER_RADIUS, OLD_EXTERIOR_RESERVE, args.workers)
 
 
 if __name__ == "__main__":
