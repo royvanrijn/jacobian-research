@@ -30,7 +30,7 @@ subregion of the second-moment space. The statement covers all
 measurable width profiles in that product, without requiring the
 profile to be piecewise constant or to realize an ordinary angular
 assignment. The same joint region is strictly suboptimal throughout \([.892,.920]\), with a uniform deficit greater than \(.00020\) by the chord below. The full conditional second-moment region of the
-first triangle remains open.
+first triangle remains open. Two additional regions are covered by the [conditional head comparison](THREE_CELL_D900_CORNER_WINGS_0920.md).
 
 ## Joint inverse Gram and exact residual completion
 

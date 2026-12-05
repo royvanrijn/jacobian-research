@@ -1,0 +1,44 @@
+[
+  {
+    "name": "three_cell_equal_pair_aligned_refined_inputs.json",
+    "rate": 0.97,
+    "n_angles": 512,
+    "triple_loss": 1.5456929912284814e-07,
+    "max_gap": 0.028511268738784068
+  },
+  {
+    "name": "three_cell_equal_pair_aligned_refined_inputs.json",
+    "rate": 0.98,
+    "n_angles": 512,
+    "triple_loss": 1.8260386025200816e-07,
+    "max_gap": 0.028013888674044196
+  },
+  {
+    "name": "three_cell_equal_pair_aligned_inputs.json",
+    "rate": 0.97,
+    "n_angles": 512,
+    "triple_loss": 3.4505224775277023e-07,
+    "max_gap": 0.027107562388921203
+  },
+  {
+    "name": "three_cell_equal_pair_aligned_inputs.json",
+    "rate": 0.98,
+    "n_angles": 512,
+    "triple_loss": 4.0355267539527025e-07,
+    "max_gap": 0.02647491793159995
+  },
+  {
+    "name": "opposite-transfer",
+    "rate": 0.97,
+    "n_angles": 512,
+    "triple_loss": 8.296837542618957e-17,
+    "max_gap": 4.553891192582427e-06
+  },
+  {
+    "name": "opposite-transfer",
+    "rate": 0.98,
+    "n_angles": 512,
+    "triple_loss": 4.046625808749811e-16,
+    "max_gap": 5.3108951376668045e-06
+  }
+]

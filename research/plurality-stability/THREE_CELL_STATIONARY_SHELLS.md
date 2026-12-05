@@ -142,3 +142,26 @@ partitions.
 Replay from the repository root.
 
     OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_stationary_shells.py
+
+## A stationary shell throughout [.892,.920]
+
+For every \(r\in[223/250,23/25]=[.892,.920]\), the three concentric balanced shells with cutoffs \(a=\log(3/2)\), \(b=\log 3\) in \(t=|x|^2/2\) obey the adjusted-score winner condition almost everywhere. Their circular widths are vertices on almost every radius. Consequently stationary score ordering and exact balance alone do not imply entry into an annular width basin anywhere in this band.
+
+Use the contrasts from (SH1)–(SH2) above. Let \(D=U_1-U_2-c\), \(E=U_2-U_3-h\), with \(c=U_1(a)-U_2(a)\) and \(h=U_2(b)-U_3(b)\). The sufficient signs for the present range are
+\[
+ |c|,|h|<1,\quad D(0)>0,\quad D(b)<0,\quad E(a)>0,
+      \quad D'(a)<0,\quad E'(b)<0.
+\]
+There are at most two distinct positive zeros of each contrast, by strict total positivity of the radial \(I_0\) kernel applied to its three constant source values on the shells. The indicated crossing derivative fixes the signs in small neighborhoods of its corresponding tie. If \(D<0\) somewhere below \(a\), \(D(0)>0\) and its positive sign just below \(a\) would force two extra zeros. If \(D>0\) between \(a,b\), the negative signs just above \(a\) and at \(b\) would also force two extra zeros. Thus \(D\) is nonnegative before \(a\) and nonpositive between \(a,b\), with equality only on a null set. The same argument for \(E\) uses \(E(a)>0\) and \(E(\infty)=-1-h<0\); it is nonnegative between \(a,b\) and nonpositive beyond \(b\). Finally \(D+E=U_1-U_3-c-h\) is strictly decreasing because disk probability decreases with observation radius and exterior disk probability increases. Its signs at \(a,b\) settle the two remaining nonadjacent comparisons.
+
+Write \(F(r,x,t)\) for the conditional disk probability with observation coordinate \(x=|X|^2/2\), cutoff \(t\), and set \(d=1-r^2,\ \lambda=r^2x/d,\ z=t/d\). Its exact derivative in the observation coordinate is
+\[
+ \partial_xF(r,x,t)
+   =-\frac{r^2}{d}e^{-\lambda-z}
+                 \sum_{n\ge0}\frac{\lambda^n z^{n+1}}{n!(n+1)!}.
+\]
+Differentiate the Poisson mixture of integer Gamma CDFs in (SH2), then use the difference between adjacent Gamma CDFs. The checker uses 129 nonnegative terms and a geometric upper tail. It checks all signs with minimum directed margin greater than \(.29780\) on 560 slabs of width \(.00005\).
+
+These shells do not maximize stability. The old degree-2/4/6 radial cap already gives a gap above \(.02239\) for completely pure radial profiles throughout this band, independent of stationarity. Adding the first angular moment estimate (EA5) excludes \(M\le1/16\) with gap above \(2.01\cdot10^{-5}\). The improved comparison below covers larger \(M\).
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_stationary_shells_0920.py

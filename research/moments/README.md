@@ -1839,6 +1839,12 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Two-probe same-profile exclusion in the D900 far corner through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_JOINT_MOMENT_0920.md) |
 | A mixed radial-width comparison with measured tilt throughout [.892,.920] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MIXED_WIDTH_TILT.md) |
 | Explicit near-one obstruction to jointly optimized two-mode extraction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TWO_MODE_LOCAL_OBSTRUCTION.md) |
+| Mode-resolved binary-cap comparison connecting four bands through .975 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_BINARY_CAP.md) |
+| Conditional head and width-price comparison in two D900 corner regions | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_CORNER_WINGS_0920.md) |
+| Stationary concentric shells throughout [.892,.920] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STATIONARY_SHELLS.md) |
+| Near-pure radial comparison throughout [.892,.950] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_PURE_RADIAL_BAND.md) |
+| Quantitative separation of every maximizing cell from radial sets | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_PURE_RADIAL_BAND.md) |
+| A full-kernel angular loss from three slices of the same coloring | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LATENT_TRIPLE_ANGULAR.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

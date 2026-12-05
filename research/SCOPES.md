@@ -25700,7 +25700,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Binary contrast and radial-tail label defect share the same width. Directed angular-frequency 0 and 1 reciprocal Gram tests and the derivative lower integral yield three strict endpoints. Absolute convexity chords have uniform deficit greater than .00351 and .000617 on the respective intervals.
+**Verification limits:** The strengthened five-anchor spectral and price replay covers both earlier cutoffs, using separate angular-frequency weights without changing the physical D900 probe.
 
 ### PIS-THREE-CELL-D900-JOINT-MOMENT-CORNER-BAND-23-25
 
@@ -25743,6 +25743,90 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 **Current blockers:** none in declared routes.
 
 **Verification limits:** The common zero-sum gauge has the same leading pairing coefficient in both modes. The derivative condition at z=1/4 bounds their total loss. The directed singular-direction coefficient margin exceeds .00474 for all stated rates. This conclusion concerns the extracted comparison.
+
+### PIS-THREE-CELL-D900-HARMONIC-OUTER-CAP-THROUGH-39-40
+
+[Mode-resolved binary-cap comparison connecting four bands through .975](plurality-stability/THREE_CELL_D900_BINARY_CAP.md)
+
+**Exact scope:** Strict aligned-arc comparison for all balanced measurable width profiles with negative smallest D900 label moment y at least .21035 on [.892,.920], .21180 on [.920,.950], .21201 on [.950,.970], or .21204 on [.970,.975]. Other label widths are arbitrary.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Separate frequency weights use exact circle masses of the spectator defect and the first harmonic cap of the antipodal binary contrast. The improved Poisson score enclosure, width and radial secants, five inverse-weight Gram endpoints and four direct same-profile chords all replay. Their respective interval deficits exceed .00117, .00204, .00536 and .00294.
+
+### PIS-THREE-CELL-D900-CORNER-WINGS-BAND-23-25
+
+[Conditional head and width-price comparison in two D900 corner regions](plurality-stability/THREE_CELL_D900_CORNER_WINGS_0920.md)
+
+**Exact scope:** For all balanced measurable width profiles on the first-moment triangle T of the .920 transport test, strict aligned-arc loss holds throughout [.892,.920] when the second coordinate y2<=.196 or when y2 is at least the affine line through (-.002136,.276), (.156596,.300) in the same-label-order second moment coordinates.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The binary cap covers y1>=.21175. On the remainder, conditional polynomial support gives exact shared moment caps. The upper region reuses the canonical angular price and the lower region uses a new directed price with a complete 15-cell Taylor-support cover. The same-profile [.892,.920] chord has respective deficits above .00088 and .00015.
+
+### PIS-THREE-CELL-STATIONARY-SHELL-WIDTH-ENTRY-OBSTRUCTION-0892-0920
+
+[Stationary concentric shells throughout \[.892,.920\]](plurality-stability/THREE_CELL_STATIONARY_SHELLS.md)
+
+**Exact scope:** At every r in [.892,.920], the balanced concentric shell partition with radial cutoffs log(3/2),log 3 satisfies the adjusted-score winner condition and has pure circular widths almost everywhere. Stationarity and balance therefore allow profiles outside the mixed-width annular basin on this whole band.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Crossing derivatives fix local signs and the radial total-positivity zero count propagates the signs to every radius. A directed 560-slab replay checks the needed signs with margin above .29780. The comparison to the simplex is strictly negative for these shells.
+
+### PIS-THREE-CELL-NEAR-PURE-RADIAL-WIDTH-BAND-19-20
+
+[Near-pure radial comparison throughout \[.892,.950\]](plurality-stability/THREE_CELL_NEAR_PURE_RADIAL_BAND.md)
+
+**Exact scope:** For balanced width profiles, strict aligned-arc loss holds for radial mixing M up to .1218,.1083,.0926,.0738,.0505,.0365,.0202 on the consecutive bands [.892,.900],[.900,.910],[.910,.920],[.920,.930],[.930,.940],[.940,.945],[.945,.950] respectively.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Directed eighth-degree radial cap below .107268, joint degree-two/four weighted budget and the first angular moment cap give a strictly positive stability deficit on every subdivided rate slab. The resulting effective degree-two coefficient is used only in the weighted objective bound.
+
+### PIS-THREE-CELL-EVERY-CELL-RADIAL-DISTANCE-0892-0920
+
+[Quantitative separation of every maximizing cell from radial sets](plurality-stability/THREE_CELL_NEAR_PURE_RADIAL_BAND.md)
+
+**Exact scope:** For actual balanced planar global maximizers, the Gaussian symmetric-difference distance of each individual cell from any radial set exceeds .0075 throughout [.892,.900] and .005 throughout [.900,.920].
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** A directed lower bound for the minimum eigenvalue of the planar centroid Gram gives the individual centroid lower bound. Restricting to the unpaired antipodal mass gives the matching sharp halfspace upper bound in terms of radial mismatch.
+
+### PIS-THREE-CELL-LATENT-TRIPLE-FULL-KERNEL-LOSS
+
+[A full-kernel angular loss from three slices of the same coloring](plurality-stability/THREE_CELL_LATENT_TRIPLE_ANGULAR.md)
+
+**Exact scope:** For every positive r and every ordinary planar three-partition, the latent Gaussian decomposition and LT1–LT2 lower bound the aligned-arc envelope loss by a joint three-slice categorical comparison. LT5 gives an explicit positive penalty on the stated separated equal-pair branch for r>=.96. For fixed short kernels under the overlap hypotheses, opposite transfers cancel exactly and the near-balanced comparison has no quadratic penalty.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Analytic proof uses circle Riesz majorization, the exact three-label agreement identity and common-latent kernel allocation. The retained .97 and .98 experiments are floating-point diagnostics only and do not give exclusions of the tested profiles.
 
 ### Supporting statements and targets
 
