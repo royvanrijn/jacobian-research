@@ -1809,6 +1809,13 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Angular quota exchanges strengthen the calibrated contact regret | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CALIBRATION_ANGULAR_QUOTA.md) |
 | Quadratic tagged-arm surface comparison from signed annular crossings | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FINITE_PORT_FLUX_CANCELLATION.md) |
 | Conditioned shared alignment and projected calibration corrections | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CPQ_BALANCED_COMPETITOR_PILOT.md) |
+| Three ordinary cyclic competitors retaining the actual polar coefficients | Internal result | proved | [Source](../plurality-stability/THREE_CELL_THREE_WAY_CYCLIC_PURIFICATIONS.md) |
+| Joint D875–D900 heads and the cyclic trace | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CYCLIC_RADIAL_HEAD.md) |
+| Conditional vector scores and exact integrated dilation calibration | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONDITIONAL_VECTOR_CALIBRATION.md) |
+| Continuous D900 inner comparison through .888 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_INNER_0888.md) |
+| Directed D900 exterior comparison on 659 leaves through .888 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_PARTIAL_0888_BRIDGE.md) |
+| D875 detached endpoint margin at .884 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D875_RESERVE_0884.md) |
+| Unrestricted balanced three-cell stability and uniqueness through .888 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_FULL_0888.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
