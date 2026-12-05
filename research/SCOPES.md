@@ -25688,6 +25688,62 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** A common first-mode budget on each of two rate bands pays both the rank-one shared loss and pairwise loss. A directed same-profile noise-coordinate chord covers all 16 closed slabs for each profile. Exact circlewise mass repair extends the anchor comparison to its stated width neighborhood.
 
+### PIS-THREE-CELL-D900-OUTER-CAP-THROUGH-19-20
+
+[Continuous binary-contrast exclusion at the outer D900 cap](plurality-stability/THREE_CELL_D900_BINARY_CAP.md)
+
+**Exact scope:** For every balanced measurable width profile, the independently aligned-arc gain is strictly negative on [.892,.920] whenever the negative smallest D900 label moment is at least .21175, and on [.920,.950] whenever this moment is at least .21196. The other radial widths are unrestricted.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Binary contrast and radial-tail label defect share the same width. Directed angular-frequency 0 and 1 reciprocal Gram tests and the derivative lower integral yield three strict endpoints. Absolute convexity chords have uniform deficit greater than .00351 and .000617 on the respective intervals.
+
+### PIS-THREE-CELL-D900-JOINT-MOMENT-CORNER-BAND-23-25
+
+[Two-probe same-profile exclusion in the D900 far corner through .920](plurality-stability/THREE_CELL_D900_JOINT_MOMENT_0920.md)
+
+**Exact scope:** On the full band [.892,.920], the aligned-arc gain of every balanced measurable width profile is at most -6107/29400000 if its first D900 moment coordinates lie in the worst .920 transport triangle and the second physical Laguerre moment lies in the same-label-order rectangle of halfwidth .006 centered at (.136922,.303606).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** A signed two-by-two radial inverse Gram, exact radial-residual test and directed angular secants exclude the twelve vertices at .920. The canonical .892 raw price 13 gives a reserve above .00278 on the entire first triangle. A rational curvature chord using the same profile proves the band.
+
+### PIS-THREE-CELL-MIXED-WIDTH-MEASURED-TILT-23-25
+
+[A mixed radial-width comparison with measured tilt throughout \[.892,.920\]](plurality-stability/THREE_CELL_MIXED_WIDTH_TILT.md)
+
+**Exact scope:** Let I=[1/4,4] in t=|x|^2/2. For all balanced width profiles within .08 of 1/3 on I, with arbitrary widths outside I, the exact aligned gain is at most (5/4)|beta_.906|^2-.03 E_r throughout [.892,.920], with the exact frozen exponential tilt and mixed-row energy in MT3. At .920 the same class has upper bound |beta_.920|^2-.07 E_.920.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Fourteen directed signed-Gram slabs retain the same frozen probe, with uniform positive pivot above .36997 and combined transport and tail below .065999. The separate .920 point block retains a pivot above .41324. The exact reciprocal lower row gives the joint measured moment sufficient condition.
+
+### PIS-THREE-CELL-EXPLICIT-JOINT-TWO-MODE-LOCAL-OBSTRUCTION
+
+[Explicit near-one obstruction to jointly optimized two-mode extraction](plurality-stability/THREE_CELL_TWO_MODE_LOCAL_OBSTRUCTION.md)
+
+**Exact scope:** For each r in [.995,1), arbitrarily small balanced widths give positive gain in the relaxation that jointly optimizes any two nonnegative extracted harmonics with derivative minorant lambda+4mu z<=a e^(az), and independently aligns the monotone remainder. Coefficients may depend on the radial pair and the profile. A single ordinary cyclic coloring provides the upper bound on the loss deducted by the extracted terms.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The common zero-sum gauge has the same leading pairing coefficient in both modes. The derivative condition at z=1/4 bounds their total loss. The directed singular-direction coefficient margin exceeds .00474 for all stated rates. This conclusion concerns the extracted comparison.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

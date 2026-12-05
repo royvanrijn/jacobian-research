@@ -1835,6 +1835,10 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Continuous aligned-arc width basin through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md) |
 | Two-harmonic angular compatibility through the half-width boundary | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) |
 | Continuous ordinary-partition exclusion around both high-rate aligned profiles | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) |
+| Continuous binary-contrast exclusion at the outer D900 cap | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_BINARY_CAP.md) |
+| Two-probe same-profile exclusion in the D900 far corner through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_JOINT_MOMENT_0920.md) |
+| A mixed radial-width comparison with measured tilt throughout [.892,.920] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MIXED_WIDTH_TILT.md) |
+| Explicit near-one obstruction to jointly optimized two-mode extraction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TWO_MODE_LOCAL_OBSTRUCTION.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

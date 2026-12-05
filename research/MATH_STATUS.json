@@ -40121,6 +40121,103 @@
           "replay_commands": [
             "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_boundary_angular_fixed_bands.py"
           ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-OUTER-CAP-THROUGH-19-20",
+          "title": "Continuous binary-contrast exclusion at the outer D900 cap",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_BINARY_CAP.md",
+          "scope": "For every balanced measurable width profile, the independently aligned-arc gain is strictly negative on [.892,.920] whenever the negative smallest D900 label moment is at least .21175, and on [.920,.950] whenever this moment is at least .21196. The other radial widths are unrestricted.",
+          "verification_note": "Binary contrast and radial-tail label defect share the same width. Directed angular-frequency 0 and 1 reciprocal Gram tests and the derivative lower integral yield three strict endpoints. Absolute convexity chords have uniform deficit greater than .00351 and .000617 on the respective intervals.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_binary_cap.py",
+          "artifact_hash": "sha256:9f7e6cfe4401a0333666fc7f763daa6891d4485f94b4ec4096920e20e6943d3f",
+          "evidence": [
+            "plurality-stability/three_cell_d900_binary_cap.json",
+            "plurality-stability/check_three_cell_sharp_angular_diagonal.py",
+            "plurality-stability/three_cell_sharp_angular_diagonal.json"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_binary_cap.py"
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-JOINT-MOMENT-CORNER-BAND-23-25",
+          "title": "Two-probe same-profile exclusion in the D900 far corner through .920",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_JOINT_MOMENT_0920.md",
+          "scope": "On the full band [.892,.920], the aligned-arc gain of every balanced measurable width profile is at most -6107/29400000 if its first D900 moment coordinates lie in the worst .920 transport triangle and the second physical Laguerre moment lies in the same-label-order rectangle of halfwidth .006 centered at (.136922,.303606).",
+          "verification_note": "A signed two-by-two radial inverse Gram, exact radial-residual test and directed angular secants exclude the twelve vertices at .920. The canonical .892 raw price 13 gives a reserve above .00278 on the entire first triangle. A rational curvature chord using the same profile proves the band.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_joint_moment_band.py",
+          "artifact_hash": "sha256:40352ff3d196470168a4a5df34d8dc5fadf70031a973fbbc9eda47e60ac5add0",
+          "evidence": [
+            "plurality-stability/check_three_cell_d900_joint_moment_0920.py",
+            "plurality-stability/three_cell_d900_joint_moment_0920.json",
+            "plurality-stability/three_cell_d900_exterior_0892.json.xz",
+            "plurality-stability/three_cell_wide_radial_rank.json",
+            "plurality-stability/check_three_cell_d900_exterior_0890.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_joint_moment_0920.py",
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_joint_moment_band.py --full-left"
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-MIXED-WIDTH-MEASURED-TILT-23-25",
+          "title": "A mixed radial-width comparison with measured tilt throughout [.892,.920]",
+          "canonical_source": "plurality-stability/THREE_CELL_MIXED_WIDTH_TILT.md",
+          "scope": "Let I=[1/4,4] in t=|x|^2/2. For all balanced width profiles within .08 of 1/3 on I, with arbitrary widths outside I, the exact aligned gain is at most (5/4)|beta_.906|^2-.03 E_r throughout [.892,.920], with the exact frozen exponential tilt and mixed-row energy in MT3. At .920 the same class has upper bound |beta_.920|^2-.07 E_.920.",
+          "verification_note": "Fourteen directed signed-Gram slabs retain the same frozen probe, with uniform positive pivot above .36997 and combined transport and tail below .065999. The separate .920 point block retains a pivot above .41324. The exact reciprocal lower row gives the joint measured moment sufficient condition.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_mixed_width_tilt.py",
+          "artifact_hash": "sha256:0738aa8e20b767f8f40e3d2edc82299483bb9c8054d0305ecdec31100ed36b8d",
+          "evidence": [
+            "plurality-stability/check_three_cell_signed_taylor_width_basin.py",
+            "plurality-stability/check_three_cell_sharp_aligned_pair.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_mixed_width_tilt.py --penalty 1 --cap .93 --precision 960 --N 60 --M 60 --J 94 --mesh 160",
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_mixed_width_tilt.py --band --workers 2 --cap .97 --precision 960 --N 60 --M 60 --J 94 --mesh 160"
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-EXPLICIT-JOINT-TWO-MODE-LOCAL-OBSTRUCTION",
+          "title": "Explicit near-one obstruction to jointly optimized two-mode extraction",
+          "canonical_source": "plurality-stability/THREE_CELL_TWO_MODE_LOCAL_OBSTRUCTION.md",
+          "scope": "For each r in [.995,1), arbitrarily small balanced widths give positive gain in the relaxation that jointly optimizes any two nonnegative extracted harmonics with derivative minorant lambda+4mu z<=a e^(az), and independently aligns the monotone remainder. Coefficients may depend on the radial pair and the profile. A single ordinary cyclic coloring provides the upper bound on the loss deducted by the extracted terms.",
+          "verification_note": "The common zero-sum gauge has the same leading pairing coefficient in both modes. The derivative condition at z=1/4 bounds their total loss. The directed singular-direction coefficient margin exceeds .00474 for all stated rates. This conclusion concerns the extracted comparison.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_two_mode_local_obstruction.py",
+          "artifact_hash": "sha256:ea803d03152d7c74619b46d159f61a35fd99cd1e501d0219d2e6ac9044936cf7",
+          "evidence": [
+            "plurality-stability/check_three_cell_local_aligned_obstruction.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_two_mode_local_obstruction.py"
+          ]
         }
       ],
       "open_questions": [
@@ -358738,27 +358835,27 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-            "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
+            "sha256": "2c071855618fa699ed4c4db7d76a35b88910ba9ff6276359d2155016c38c64aa",
             "locator": "A fixed two-probe radial comparison"
           },
           {
             "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-            "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
+            "sha256": "2c071855618fa699ed4c4db7d76a35b88910ba9ff6276359d2155016c38c64aa",
             "locator": "The exact sharp row requires more than one probe"
           },
           {
             "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-            "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
+            "sha256": "2c071855618fa699ed4c4db7d76a35b88910ba9ff6276359d2155016c38c64aa",
             "locator": "Signed Hermite comparison near equal widths"
           },
           {
             "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-            "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
+            "sha256": "2c071855618fa699ed4c4db7d76a35b88910ba9ff6276359d2155016c38c64aa",
             "locator": "Uniform local comparison with arbitrary widths"
           },
           {
             "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-            "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
+            "sha256": "2c071855618fa699ed4c4db7d76a35b88910ba9ff6276359d2155016c38c64aa",
             "locator": "Coupling two angular variances to the radial variance"
           },
           {
@@ -364133,27 +364230,27 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-            "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
+            "sha256": "2c071855618fa699ed4c4db7d76a35b88910ba9ff6276359d2155016c38c64aa",
             "locator": "A fixed two-probe radial comparison"
           },
           {
             "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-            "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
+            "sha256": "2c071855618fa699ed4c4db7d76a35b88910ba9ff6276359d2155016c38c64aa",
             "locator": "The exact sharp row requires more than one probe"
           },
           {
             "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-            "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
+            "sha256": "2c071855618fa699ed4c4db7d76a35b88910ba9ff6276359d2155016c38c64aa",
             "locator": "Signed Hermite comparison near equal widths"
           },
           {
             "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-            "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
+            "sha256": "2c071855618fa699ed4c4db7d76a35b88910ba9ff6276359d2155016c38c64aa",
             "locator": "Uniform local comparison with arbitrary widths"
           },
           {
             "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-            "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
+            "sha256": "2c071855618fa699ed4c4db7d76a35b88910ba9ff6276359d2155016c38c64aa",
             "locator": "Coupling two angular variances to the radial variance"
           },
           {
@@ -599808,7 +599905,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-          "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
+          "sha256": "2c071855618fa699ed4c4db7d76a35b88910ba9ff6276359d2155016c38c64aa",
           "locator": "A fixed two-probe radial comparison"
         }
       },
@@ -599822,7 +599919,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-          "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
+          "sha256": "2c071855618fa699ed4c4db7d76a35b88910ba9ff6276359d2155016c38c64aa",
           "locator": "The exact sharp row requires more than one probe"
         }
       },
@@ -599836,7 +599933,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-          "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
+          "sha256": "2c071855618fa699ed4c4db7d76a35b88910ba9ff6276359d2155016c38c64aa",
           "locator": "Signed Hermite comparison near equal widths"
         }
       },
@@ -599852,7 +599949,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-          "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
+          "sha256": "2c071855618fa699ed4c4db7d76a35b88910ba9ff6276359d2155016c38c64aa",
           "locator": "Uniform local comparison with arbitrary widths"
         }
       },
@@ -599866,7 +599963,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-          "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
+          "sha256": "2c071855618fa699ed4c4db7d76a35b88910ba9ff6276359d2155016c38c64aa",
           "locator": "Coupling two angular variances to the radial variance"
         }
       },
@@ -603237,7 +603334,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-          "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
+          "sha256": "2c071855618fa699ed4c4db7d76a35b88910ba9ff6276359d2155016c38c64aa",
           "locator": "HR1 and the fixed probes on the three wide bands"
         }
       },
@@ -603252,7 +603349,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-          "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
+          "sha256": "2c071855618fa699ed4c4db7d76a35b88910ba9ff6276359d2155016c38c64aa",
           "locator": "Retaining the D900 price coordinate and its inverse-Gram test"
         }
       },
@@ -603297,7 +603394,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-          "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
+          "sha256": "2c071855618fa699ed4c4db7d76a35b88910ba9ff6276359d2155016c38c64aa",
           "locator": "The radial rank must grow towards one"
         }
       },
@@ -603311,7 +603408,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-          "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
+          "sha256": "2c071855618fa699ed4c4db7d76a35b88910ba9ff6276359d2155016c38c64aa",
           "locator": "Wider pointwise-width basins through .92, signed Taylor mixture"
         }
       },
@@ -603344,6 +603441,66 @@
           "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
           "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
           "locator": "Continuous comparison of the two stored adverse width profiles and the L1 neighborhoods"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-OUTER-CAP-THROUGH-19-20",
+        "premises": [
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250",
+          "PIS-THREE-CELL-FIXED-D900-RADIAL-THROUGH-23-25"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-OUTER-CAP-THROUGH-19-20",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_BINARY_CAP.md",
+          "sha256": "365bebe1dbc371856a490308a16a672b607518c680c1d349d0fe40714cc17d43",
+          "locator": "Binary contrast identity, radial price, and endpoint and chord table"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-JOINT-MOMENT-CORNER-BAND-23-25",
+        "premises": [
+          "PIS-THREE-CELL-WIDE-SHARP-RADIAL-COMPRESSION",
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-JOINT-MOMENT-CORNER-BAND-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_JOINT_MOMENT_0920.md",
+          "sha256": "f2d1d94c713cbf675fa202e2236b389479ed4968a363740f1ae239b3d6142917",
+          "locator": "First triangle and second rectangle, exact radial residual, and same-profile interval join"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-MIXED-WIDTH-MEASURED-TILT-23-25",
+        "premises": [
+          "PIS-THREE-CELL-SIGNED-TAYLOR-WIDTH-BASIN-23-25",
+          "PIS-THREE-CELL-ALIGNED-PAIR-ONE-PROBE-088-095"
+        ],
+        "conclusion": "PIS-THREE-CELL-MIXED-WIDTH-MEASURED-TILT-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_MIXED_WIDTH_TILT.md",
+          "sha256": "e3ee564739dd77c7cd5a41eae3dd9891166380a5544a2c76fbc74e0b4308797a",
+          "locator": "MT1–MT3, frozen measured tilt, and all 14 slabs"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-EXPLICIT-JOINT-TWO-MODE-LOCAL-OBSTRUCTION",
+        "premises": [
+          "PIS-THREE-CELL-INFINITESIMAL-ALIGNED-ARC-OBSTRUCTION",
+          "PIS-THREE-CELL-HALF-WIDTH-ANGULAR-COMPATIBILITY"
+        ],
+        "conclusion": "PIS-THREE-CELL-EXPLICIT-JOINT-TWO-MODE-LOCAL-OBSTRUCTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_TWO_MODE_LOCAL_OBSTRUCTION.md",
+          "sha256": "f7b7b5a94a6be2a35169282f00c568f0c16e260e977c0d6b06a877af15f9bf7c",
+          "locator": "Coherent first/second-mode loss and explicit r>=199/200 endpoint bound"
         }
       }
     ],
@@ -965004,7 +965161,8 @@
             "PIS-THREE-CELL-DIRECTED-JOINT-GRAM-LOCAL-BALL-088-090",
             "PIS-THREE-CELL-NORMALIZED-SINE-PRICE-REGIONS-090",
             "PIS-THREE-CELL-WIDE-SHARP-RADIAL-COMPRESSION",
-            "PIS-THREE-CELL-FIXED-D900-RADIAL-THROUGH-23-25"
+            "PIS-THREE-CELL-FIXED-D900-RADIAL-THROUGH-23-25",
+            "PIS-THREE-CELL-D900-OUTER-CAP-THROUGH-19-20"
           ],
           "dependencies": [
             "PIS-THREE-CELL-SHARP-ANGULAR-DIAGONAL",
@@ -965040,7 +965198,8 @@
             "PIS-THREE-CELL-SHARP-ALIGNED-PAIR-DIFFERENCE",
             "PIS-THREE-CELL-DIRECTED-FIXED-PAIR-LOCAL-BALL-088-090",
             "PIS-THREE-CELL-DIRECTED-HIGH-RATE-JOINT-PHASE-MOMENT-REGIONS",
-            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250",
+            "PIS-THREE-CELL-FIXED-D900-RADIAL-THROUGH-23-25"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -965075,7 +965234,8 @@
             "PIS-THREE-CELL-D875-RELATIVE-INNER-JOIN-0881",
             "PIS-THREE-CELL-FIXED-D900-RADIAL-THROUGH-23-25",
             "PIS-THREE-CELL-D900-NULL-AP4-OBSTRUCTION-19-20",
-            "PIS-THREE-CELL-PURITY-ADJUSTED-PAIRED-D900-19-20"
+            "PIS-THREE-CELL-PURITY-ADJUSTED-PAIRED-D900-19-20",
+            "PIS-THREE-CELL-D900-OUTER-CAP-THROUGH-19-20"
           ],
           "dependencies": [
             "PIS-THREE-CELL-SHARP-ANGULAR-DIAGONAL",
@@ -965105,7 +965265,8 @@
             "PIS-THREE-CELL-D875-MULTIPHASE-INNER-0881",
             "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250",
             "PIS-THREE-CELL-SHARP-ALIGNED-PAIR-DIFFERENCE",
-            "PIS-THREE-CELL-ALIGNED-PAIR-ONE-PROBE-088-095"
+            "PIS-THREE-CELL-ALIGNED-PAIR-ONE-PROBE-088-095",
+            "PIS-THREE-CELL-FIXED-D900-RADIAL-THROUGH-23-25"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -965889,7 +966050,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-          "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
+          "sha256": "2c071855618fa699ed4c4db7d76a35b88910ba9ff6276359d2155016c38c64aa",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-FIXED-TWO-PROBE-RADIAL-088-095",
@@ -966520,7 +966681,8 @@
             "PIS-THREE-CELL-FRECHET-WIDTH-COHERENCE",
             "PIS-THREE-CELL-COMPATIBLE-SPARSE-CORE-096",
             "PIS-THREE-CELL-COMPATIBLE-SPARSE-CORE-097",
-            "PIS-THREE-CELL-PURITY-ADJUSTED-PAIRED-D900-19-20"
+            "PIS-THREE-CELL-PURITY-ADJUSTED-PAIRED-D900-19-20",
+            "PIS-THREE-CELL-MIXED-WIDTH-MEASURED-TILT-23-25"
           ],
           "dependencies": [
             "PIS-THREE-CELL-SHARP-ALIGNED-PAIR-DIFFERENCE",
@@ -966536,7 +966698,8 @@
             "PIS-THREE-CELL-CAP-ACTION-COMPATIBILITY",
             "PIS-THREE-CELL-COMPATIBLE-SPARSE-CORE-096",
             "PIS-THREE-CELL-EXPLICIT-ANGULAR-MOMENT-COMPATIBILITY",
-            "PIS-THREE-CELL-OPTIMIZED-ANGULAR-REMAINDER"
+            "PIS-THREE-CELL-OPTIMIZED-ANGULAR-REMAINDER",
+            "PIS-THREE-CELL-SIGNED-TAYLOR-WIDTH-BASIN-23-25"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -966934,11 +967097,14 @@
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-INFINITESIMAL-ALIGNED-ARC-OBSTRUCTION",
-            "PIS-THREE-CELL-CAP-ACTION-COMPATIBILITY"
+            "PIS-THREE-CELL-CAP-ACTION-COMPATIBILITY",
+            "PIS-THREE-CELL-EXPLICIT-JOINT-TWO-MODE-LOCAL-OBSTRUCTION"
           ],
           "dependencies": [
             "PIS-THREE-CELL-EXACT-DIAGONAL-VARIANCE",
-            "PIS-THREE-CELL-SHARP-ALIGNED-PAIR-DIFFERENCE"
+            "PIS-THREE-CELL-SHARP-ALIGNED-PAIR-DIFFERENCE",
+            "PIS-THREE-CELL-INFINITESIMAL-ALIGNED-ARC-OBSTRUCTION",
+            "PIS-THREE-CELL-HALF-WIDTH-ANGULAR-COMPATIBILITY"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -973174,13 +973340,16 @@
           "sha256": "77dddf9cf037c26eeb1c362c5966a3425587185bafa58d302916e585ea48c962",
           "role": "evidence",
           "claims": [
-            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-89-100"
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-89-100",
+            "PIS-THREE-CELL-D900-JOINT-MOMENT-CORNER-BAND-23-25"
           ],
           "dependencies": [
             "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-111-125",
             "PIS-THREE-CELL-D900-CONTINUOUS-INNER-0890",
             "PIS-THREE-CELL-SQUARED-RATE-HERMITE-CHORD",
-            "PIS-THREE-CELL-D875-RADIAL-RESIDUAL-PRICES"
+            "PIS-THREE-CELL-D875-RADIAL-RESIDUAL-PRICES",
+            "PIS-THREE-CELL-WIDE-SHARP-RADIAL-COMPRESSION",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -973363,13 +973532,16 @@
           "sha256": "982f819e65c220e8bd27a52711ee92bae4679b7400d13baf2bcf62224f58e6c2",
           "role": "evidence",
           "claims": [
-            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250",
+            "PIS-THREE-CELL-D900-JOINT-MOMENT-CORNER-BAND-23-25"
           ],
           "dependencies": [
             "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-89-100",
             "PIS-THREE-CELL-D900-PARTIAL-INNER-0892",
             "PIS-THREE-CELL-SQUARED-RATE-HERMITE-CHORD",
-            "PIS-THREE-CELL-D875-RADIAL-RESIDUAL-PRICES"
+            "PIS-THREE-CELL-D875-RADIAL-RESIDUAL-PRICES",
+            "PIS-THREE-CELL-WIDE-SHARP-RADIAL-COMPRESSION",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -973400,10 +973572,13 @@
           "sha256": "58f8f90b0a307e138a5f3da87d61041d5043bb2802134246c55e47d8604d5f0f",
           "role": "evidence",
           "claims": [
-            "PIS-THREE-CELL-SIGNED-TAYLOR-WIDTH-BASIN-23-25"
+            "PIS-THREE-CELL-SIGNED-TAYLOR-WIDTH-BASIN-23-25",
+            "PIS-THREE-CELL-MIXED-WIDTH-MEASURED-TILT-23-25"
           ],
           "dependencies": [
-            "PIS-THREE-CELL-SIGNED-HERMITE-WIDTH-COMPARISON-088-095"
+            "PIS-THREE-CELL-SIGNED-HERMITE-WIDTH-COMPARISON-088-095",
+            "PIS-THREE-CELL-SIGNED-TAYLOR-WIDTH-BASIN-23-25",
+            "PIS-THREE-CELL-ALIGNED-PAIR-ONE-PROBE-088-095"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -973489,10 +973664,13 @@
           "sha256": "4546528b39a8569e16efc2792e1165c4379e8174c40e5f52c9b71a53f8fe1ac8",
           "role": "evidence",
           "claims": [
-            "PIS-THREE-CELL-WIDE-SHARP-RADIAL-COMPRESSION"
+            "PIS-THREE-CELL-WIDE-SHARP-RADIAL-COMPRESSION",
+            "PIS-THREE-CELL-D900-JOINT-MOMENT-CORNER-BAND-23-25"
           ],
           "dependencies": [
-            "PIS-THREE-CELL-SHARP-ANGULAR-DIAGONAL"
+            "PIS-THREE-CELL-SHARP-ANGULAR-DIAGONAL",
+            "PIS-THREE-CELL-WIDE-SHARP-RADIAL-COMPRESSION",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -973517,6 +973695,204 @@
           ],
           "statements": [],
           "explanation": "Directed continuous comparison of both adverse width neighborhoods on [.95,.97]."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_D900_BINARY_CAP.md",
+          "sha256": "365bebe1dbc371856a490308a16a672b607518c680c1d349d0fe40714cc17d43",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-D900-OUTER-CAP-THROUGH-19-20"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250",
+            "PIS-THREE-CELL-FIXED-D900-RADIAL-THROUGH-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Binary contrast identity, radial price, and endpoint and chord table"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_binary_cap.py",
+          "sha256": "9f7e6cfe4401a0333666fc7f763daa6891d4485f94b4ec4096920e20e6943d3f",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-OUTER-CAP-THROUGH-19-20"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250",
+            "PIS-THREE-CELL-FIXED-D900-RADIAL-THROUGH-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Binary contrast and radial-tail label defect share the same width. Directed angular-frequency 0 and 1 reciprocal Gram tests and the derivative lower integral yield three strict endpoints. Absolute convexity chords have uniform deficit greater than .00351 and .000617 on the respective intervals."
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_binary_cap.json",
+          "sha256": "f928f6909c57ac3c0b6a939ccc13d484428d1d6873439c7ca45e4e1361a9f92e",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-OUTER-CAP-THROUGH-19-20"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250",
+            "PIS-THREE-CELL-FIXED-D900-RADIAL-THROUGH-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Binary contrast and radial-tail label defect share the same width. Directed angular-frequency 0 and 1 reciprocal Gram tests and the derivative lower integral yield three strict endpoints. Absolute convexity chords have uniform deficit greater than .00351 and .000617 on the respective intervals."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_D900_JOINT_MOMENT_0920.md",
+          "sha256": "f2d1d94c713cbf675fa202e2236b389479ed4968a363740f1ae239b3d6142917",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-D900-JOINT-MOMENT-CORNER-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-WIDE-SHARP-RADIAL-COMPRESSION",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "First triangle and second rectangle, exact radial residual, and same-profile interval join"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_joint_moment_band.py",
+          "sha256": "40352ff3d196470168a4a5df34d8dc5fadf70031a973fbbc9eda47e60ac5add0",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-JOINT-MOMENT-CORNER-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-WIDE-SHARP-RADIAL-COMPRESSION",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "A signed two-by-two radial inverse Gram, exact radial-residual test and directed angular secants exclude the twelve vertices at .920. The canonical .892 raw price 13 gives a reserve above .00278 on the entire first triangle. A rational curvature chord using the same profile proves the band."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_joint_moment_0920.py",
+          "sha256": "633b29ae2d6cd5c11a0538a902b69d7f2db52a527d59ce6dcf22355801c0aeae",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-JOINT-MOMENT-CORNER-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-WIDE-SHARP-RADIAL-COMPRESSION",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "A signed two-by-two radial inverse Gram, exact radial-residual test and directed angular secants exclude the twelve vertices at .920. The canonical .892 raw price 13 gives a reserve above .00278 on the entire first triangle. A rational curvature chord using the same profile proves the band."
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_joint_moment_0920.json",
+          "sha256": "64887ed16494db12ad2be7fd649ffde639fa7e3e59f27371e3a74fca1d2e499f",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-JOINT-MOMENT-CORNER-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-WIDE-SHARP-RADIAL-COMPRESSION",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "A signed two-by-two radial inverse Gram, exact radial-residual test and directed angular secants exclude the twelve vertices at .920. The canonical .892 raw price 13 gives a reserve above .00278 on the entire first triangle. A rational curvature chord using the same profile proves the band."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_MIXED_WIDTH_TILT.md",
+          "sha256": "e3ee564739dd77c7cd5a41eae3dd9891166380a5544a2c76fbc74e0b4308797a",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-MIXED-WIDTH-MEASURED-TILT-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-TAYLOR-WIDTH-BASIN-23-25",
+            "PIS-THREE-CELL-ALIGNED-PAIR-ONE-PROBE-088-095"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "MT1–MT3, frozen measured tilt, and all 14 slabs"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_mixed_width_tilt.py",
+          "sha256": "0738aa8e20b767f8f40e3d2edc82299483bb9c8054d0305ecdec31100ed36b8d",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-MIXED-WIDTH-MEASURED-TILT-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-TAYLOR-WIDTH-BASIN-23-25",
+            "PIS-THREE-CELL-ALIGNED-PAIR-ONE-PROBE-088-095"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Fourteen directed signed-Gram slabs retain the same frozen probe, with uniform positive pivot above .36997 and combined transport and tail below .065999. The separate .920 point block retains a pivot above .41324. The exact reciprocal lower row gives the joint measured moment sufficient condition."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_TWO_MODE_LOCAL_OBSTRUCTION.md",
+          "sha256": "f7b7b5a94a6be2a35169282f00c568f0c16e260e977c0d6b06a877af15f9bf7c",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-EXPLICIT-JOINT-TWO-MODE-LOCAL-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-INFINITESIMAL-ALIGNED-ARC-OBSTRUCTION",
+            "PIS-THREE-CELL-HALF-WIDTH-ANGULAR-COMPATIBILITY"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Coherent first/second-mode loss and explicit r>=199/200 endpoint bound"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_two_mode_local_obstruction.py",
+          "sha256": "ea803d03152d7c74619b46d159f61a35fd99cd1e501d0219d2e6ac9044936cf7",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-EXPLICIT-JOINT-TWO-MODE-LOCAL-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-INFINITESIMAL-ALIGNED-ARC-OBSTRUCTION",
+            "PIS-THREE-CELL-HALF-WIDTH-ANGULAR-COMPATIBILITY"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "The common zero-sum gauge has the same leading pairing coefficient in both modes. The derivative condition at z=1/4 bounds their total loss. The directed singular-direction coefficient margin exceeds .00474 for all stated rates. This conclusion concerns the extracted comparison."
         }
       ]
     },

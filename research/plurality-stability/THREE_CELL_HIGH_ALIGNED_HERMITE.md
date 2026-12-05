@@ -605,8 +605,7 @@ This numerical search gives no upper bound for the actual objective.
 The surviving obligation is an arbitrary-width comparison outside
 the signed width basin, using genuinely refitted angular prices on
 the fixed D900 polygon or joint prices in the wider probe space.
-A working endpoint comparison would still need a full same-profile
-band join to \(.892\). At \(.950\), the verified D900-null positive
+The [joint two-probe corner comparison](THREE_CELL_D900_JOINT_MOMENT_0920.md) covers a product region on the same-profile band through \(.920\). The [binary contrast cap](THREE_CELL_D900_BINARY_CAP.md) covers a separate one-sided moment region through \(.950\). The [mixed width comparison](THREE_CELL_MIXED_WIDTH_TILT.md) allows arbitrary core and tail widths under a measured tilt constraint. At \(.950\), the verified D900-null positive
 direction is for the unmodified (AP4) upper quadratic. The sharper
 (AP8) comparison retains a cross-label purity pressure, and has
 strict coercivity at D900 moment zero when that pressure vanishes.
