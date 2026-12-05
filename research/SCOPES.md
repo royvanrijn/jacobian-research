@@ -24260,6 +24260,20 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Euler count and cube example, centered same-arm and cross-arm Hermite surface comparison with missing tags, and exact weighted angular Poincare estimate. No new unconditional global-optimality range is implied.
 
+### PIS-THREE-CELL-WIDE-DOMINANT-WIDTH-PALETTE-088-090
+
+[A joint width chord for dominant circular palettes on 0.88–0.90](plurality-stability/THREE_CELL_WIDE_DOMINANT_PALETTE.md)
+
+**Exact scope:** For any fixed m in [9/50,11/50], for all r in [22/25,9/10], the simplex maximizes the stability of balanced planar partitions whose widths can be equal thirds or any permutation of (1-2m,m,m) on each circle. The angular geometry and radial assignments are arbitrary. A positive relative deficit holds if the dominant-width profile is used on a set of positive radial measure.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Freeze the weighted kernels and diagonal rows on the entire rate band at the two width endpoints. Directed modal and weighted operator tests at the endpoints and a common exact radial-row curvature bound retain the coupling across the width chord.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

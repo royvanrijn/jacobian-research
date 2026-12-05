@@ -223,3 +223,104 @@ control is present through the finite overlap, the
 [exterior continuation](THREE_CELL_EXTERIOR_FINITE_ANNULUS.md#explicit-radial-overlap)
 supplies the tails. The estimate makes the core topology immaterial
 only at the stated quantitative scale.
+
+## Pay the core interaction using the three exit traces
+
+When the full partition outside the centered core is the
+ordered tagged chart, its actual total Euclidean interface
+length \(P_A\) inside the closed core pays the leading
+missing interaction. Put
+\[
+ \delta_e=\theta_e(a)-\frac13\sum_f\theta_f(a),\qquad
+ D_{\rm exit}=\sum_e\delta_e^2,\qquad 0<a\le h/100 .
+\]
+Then every right contact as in (CT3) satisfies the sharper budget
+\[
+ \left(\frac{2}{1+\sqrt{1+(8/25)^2}}
+ -(1+(8/25)^2)\frac{r}{1+r}
+ -.413712\,r(2-r)-1.2\,a/h\right)E
+ \le 175hm^2+15a^2/h+.6aD_{\rm exit}.                           \tag{CT4}
+\]
+As before \(B\) extends the three angles constantly inside \(a\)
+and \(m\le a^2/2\). This budget applies to arbitrary interfaces
+inside the core.
+
+To see the length payment, use three constant calibration
+vectors whose pair differences are the unit reference inward
+normals, with the regular tripod rotated by the mean exit
+angle. The sum of the boundary fluxes depends only on the
+three exit traces. On \(B\) the flux is
+\(a\sum_e\cos\delta_e\), by the constant-angle radial fill.
+For \(A\) it is at most \(P_A\), since each jump coefficient
+has norm one. The divergence theorem for sets of finite
+perimeter gives
+\[
+                     P_A\ge 3a-\tfrac a2D_{\rm exit}.
+\]
+One can apply it on circles of radius tending to \(a\) from
+above to include any actual interface lying on the circle
+of radius \(a\). The extra chart length between those circles
+and \(a\) tends to zero.
+
+Write \(H_e(x)=\int_{\Sigma_e(B)\setminus\overline B_a}
+\pi_r(x,y)\,d\mathcal H^1(y)\) for the exterior surface row and
+\(H_0=(2\pi)^{-2}h^{-2}\int_a^\infty e^{-s^2/(2h^2)}ds\).
+The \(e\)-tag row at zero has \(H_e(0)\ge H_0\). Also
+\[
+ \frac{H_e(0)-H_0}{c_h}\le \frac{E_e}{2\sqrt{2\pi}h}
+                       < .2 E_e/h,\qquad
+                    .19<H_0/c_h<.2.
+\]
+Use \(J_e-1\le |s\theta'_e(s)|^2/2\) and \(h\le1\) for the
+first inequality. For the lower bound on \(H_0/c_h\), subtract
+at most \(a/(2\pi h)\) from \(1/(2\sqrt{2\pi})\).
+
+For \(|x|\le a\), the Gaussian derivative gives
+\[
+ \frac{|H_e(x)-H_e(0)|}{c_h}
+ \le \frac{(21/20)e^{a^2/(2h^2)}}{2\pi}
+            \left(2+\sqrt{\pi}\,a/h\right)\frac{a}{h}
+ < .35\,a/h .
+\]
+Indeed \(|\nabla_x\pi_r(x,y)|\le (a+s)\pi_r(x,y)/h^2\) for
+\(|y|=s\), and replacing the exponent by
+\(a^2/(2h^2)-s^2/(4h^2)\) makes the integral explicit.
+
+In \(\mathcal L_r\) the cross interaction of an \(e\)-tag
+core point with the exterior has row
+\(4H_e+\sum_{f\ne e}H_f\), by the same-tag coefficient two
+and symmetry of the kernel. Thus the cross interaction of
+\(A\), divided by \(c_h\), is at least
+\((6H_0/c_h-2.1a/h)P_A\), whose prefactor is positive.
+For \(B\) the corresponding upper bound is
+\(18aH_0/c_h+1.2a E/h+6.3a^2/h\). Combining with the lower
+bound on \(P_A\) puts the possible advantage of \(B\) in
+the cross interaction at most
+\(1.2aE/h+12.6a^2/h+.6aD_{\rm exit}\).
+The \(B\) core-core interaction divided by \(c_h\) is at
+most \(9a^2/(2\pi h)\), since each of its arms there has length
+\(a\) and \(\pi_r\le(2\pi h)^{-2}\). The \(A\) core-core
+interaction is nonnegative. Off the closed core the
+interfaces agree. Combining these estimates with the centered
+slope-budget lower bound for \(\mathcal L_r(B)-\mathcal L_r(T)\)
+proves (CT4).
+
+In particular, on \([.90,.91]\) the left coefficient in (CT4)
+is greater than \(.025\). Thus
+\[
+                 E\le 7000hm^2+600a^2/h+24aD_{\rm exit}.
+\]
+Use \(D_{\rm exit}\le(8/3)(3/50)^2=.0096\), \(h>2/5\),
+and the distance estimate in (CT2). This puts every such
+chart with \(a\le 1/150000\) in the \(4\cdot10^{-4}\)
+local basin. Indeed the distance is at most
+\[
+ \tfrac54 a^2+.31\sqrt{1750a^4+1500a^2+.2304a}
+ < 4\cdot10^{-4}.
+\]
+If the three exit angles are a common rotation, \(D_{\rm exit}=0\)
+and \(a\le1/32000\) suffices by the same bound without its
+linear term in \(a\). This version pays the main interaction
+without assuming a common interior junction. The difference
+between actual interior and radial-fill locations, including
+the exit-angle imbalance, accounts for the remaining charge.

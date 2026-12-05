@@ -235,7 +235,7 @@ def check_operator(low,high):
 
 
 def check_modal(low):
-    ctx.prec=100
+    ctx.prec=120
     lo=arb(low)
     table,tail_d=row_table(lo,400,Q(1,100))
     rcap=4
