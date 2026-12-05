@@ -19,14 +19,18 @@ from check_three_cell_radial_angular_price_secants import SCALE
 
 ANCHOR=Q(".88")
 REF=Q(".875")
-END=Q(".8801")
+END=Q(".8802")
 LEFT_MARGIN=Q(".0000006")
 RIGHT_MARGIN=Q(".00000001")
-TAIL=Q(".000053453")
-RADIAL_MIX=tuple(map(Q,(".006","0",".006",".004","0","0","0",".004",".003",".004")))
-PROJECTED_MIX=tuple(map(Q,(".001",".006",".006",".006",".006")))
-INNER_END=Q(".8801")
-RATE_INNER=(Q(".8685962"),Q(".8685425"))
+TAIL=Q(".000054059")
+RADIAL_MIX=tuple(map(Q,(".01",".00075",".02",".008","0","0","0",".01",".01",".01")))
+PROJECTED_MIX=tuple(map(Q,(".003",".01",".01",".01",".01")))
+INNER_END=Q(".8802")
+INNER_ROWS=(
+    tuple(map(Q,(".8691576",".8691033",".6627"))),
+    tuple(map(Q,(".8698176",".8697633",".660"))),
+    tuple(map(Q,(".8707107",".8706564",".657"))),
+)
 WINDOWS=(
     ("small", ".008",  ".0105","1",   680),
     ("middle",".0103", ".012", "1",   680),
@@ -39,7 +43,8 @@ WINDOWS=(
     ("large", ".018",  ".0192",".95", 800),
     ("large", ".019",  ".0194",".98",850),
     ("large", ".0194", ".0197",".98",850),
-    ("large", ".0197", ".020",".975",850),
+    ("large", ".0197", ".01985",".97",850),
+    ("large", ".01985", ".020",".9625",850),
 )
 
 
@@ -140,22 +145,22 @@ def verify_cover(data,proj,bounds,pconstants,caps):
     for g,p,k,t in sorted(holes,reverse=True)[:12]:
         print(float(g),p,k,[list(map(float,x)) for x in t],flush=True)
     assert not holes
-    assert counts==[10,331,42]
+    assert counts==[10,369,52]
 
 def verify_inner(direction):
     ctx.prec=384
     source=Path(inner.__file__).with_name("three_cell_d875_seventh_angular_inner.json")
     records=json.loads(source.read_text())
     row=sharp_rows(INNER_END,fine=True)
-    total,finite=RATE_INNER
-    tau=Q(".6627")
-    verify_radial(row,INNER_END,direction,tau,finite,total)
+    for total,finite,tau in INNER_ROWS:
+        verify_radial(row,INNER_END,direction,tau,finite,total)
     inner.configure_width_grid(420,Q(7,200),diagonal_degrees=56)
     rate=enclose(INNER_END)
     previous=Q(".008")
     for record,lower,upper,knob,density in WINDOWS:
         lo,hi,k=map(Q,(lower,upper,knob))
         assert lo<=previous<hi
+        total,finite,tau=INNER_ROWS[2 if lo>=Q(".01985") else 1 if lo>=Q(".0197") else 0]
         inner.load_case(INNER_END,INNER_END,dict(records[record],c=str(total),tau=str(tau)),
                         probe=(direction,REF),radial_row=row,signed_remainder=True)
         s=enclose(k)
@@ -169,14 +174,14 @@ def verify_inner(direction):
     right=INNER_END
     assert END==right
     row=sharp_rows(ANCHOR,fine=True)
-    total,finite,tau=map(Q,(".8664891",".8664354",".68"))
+    total,finite,tau=map(Q,(".8671087",".8670543",".68"))
     verify_radial(row,right,direction,tau,finite,total)
     inner.load_case(ANCHOR,right,dict(records["second_band"],c=str(total),tau=str(tau)),
                     probe=(direction,REF),radial_row=row,signed_remainder=True)
     mid=(ANCHOR+right)/2
     for a,b in [(ANCHOR,mid),(mid,right)]:
         upper=inner.run_test(enclose(a),enclose(b),enclose(Q(".008")),620)
-        assert upper<-enclose(Q(".048")),(a,b,upper)
+        assert upper<-enclose(Q(".020")),(a,b,upper)
         print("whole inner ball",a,b,"relative upper",float(upper.upper()),flush=True)
     # Minimum left absolute reserve on the unchanged annuli is
     # .019^2*.00073. At the right use the uniform .0001 relative cap.

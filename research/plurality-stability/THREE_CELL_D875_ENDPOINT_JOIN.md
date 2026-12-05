@@ -1,13 +1,13 @@
-# A direct endpoint join through \(8801/10000\)
+# A direct endpoint join through \(4401/5000\)
 
 The [complete aligned-arc comparison](THREE_CELL_COMPLETE_POLAR_BAND_080.md)
 and [the refined strict overlap](THREE_CELL_STRATIFIED_088_OVERLAP.md)
-extend to \(8801/10000=.8801\). On the new closed slab
-\([.88,.8801]\), every nonconstant balanced width profile has
+extend to \(4401/5000=.8802\). On the new closed slab
+\([.88,.8802]\), every nonconstant balanced width profile has
 strictly lower aligned-arc stability than the simplex.
 Consequently the balanced three-cell Gaussian simplex is the
 unique maximizer, up to its orbit and null sets, for every
-\(0<r\le .8801\) in each dimension \(d\ge2\).
+\(0<r\le .8802\) in each dimension \(d\ge2\).
 The balanced low-influence voting transfer applies at every
 fixed correlation in this interval.
 
@@ -21,41 +21,48 @@ replace the rank-one row coefficients \(c\) by
 \(c+(1-c)\eta\), with exact row-specific \(\eta\) in the checker.
 For the projected rows, if the old entry, including its
 old tail, is \(c+t_0\), use \(c+(1-c-t_0)\eta+t_1\) with
-\(t_1=.000053453\). Both the unprojected and the projected
+\(t_1=.000054059\). Both the unprojected and the projected
 radial Gram inequalities are replayed with the new tail.
 These changes do not alter any signed angular or balance prices.
 
 The checker evaluates every resulting angular price intercept
-at the exact correlation \(.8801\) with the original secant
+at the exact correlation \(.8802\) with the original secant
 resolution. It covers the same two ordered moment triangles
 using the inherited subdivisions as a starting partition.
 At each outside leaf it tries every rank-one price on the three
 vertices, then the joint two-probe price. A failed leaf may
-be subdivided twice. The signed projected strips bound
-each second-moment coordinate at each first-moment vertex
-on the putatively adverse class. Their affine interpolation
-bounds the joint domain by the convex hull of those vertices
-with the four corresponding rectangle corners. This makes
-the joint quadratic test valid on the whole closed triangle.
-The completed cover has 10 leaves inside radius .020,
-331 rank-one leaves and 42 rank-two leaves, with an absolute
-outside deficit exceeding \(10^{-8}\).
+be subdivided twice.
+
+The signed projected strips bound each second-moment coordinate
+at each first-moment vertex on the putatively adverse class.
+Their affine interpolation bounds the joint domain by the
+convex hull of those vertices with the four corresponding
+rectangle corners. This makes the joint quadratic test valid
+on the whole closed triangle.
+
+The completed exterior cover has 10 leaves inside radius
+\(.020\), 369 rank-one leaves and 52 rank-two leaves, with an
+absolute outside deficit exceeding \(10^{-8}\).
 
 For \(.008\le|\beta|\le.020\), the same signed Gamma
 phase prices and exact angular width lattice at the right
-endpoint cover twelve overlapping annuli. Their relative
-deficit exceeds \(10^{-4}|\beta|^2\) uniformly. The new
-degree-48 radial coefficients there are
+endpoint cover thirteen overlapping annuli. Their relative
+deficit exceeds \(10^{-4}|\beta|^2\) uniformly. Most of the
+annuli use the degree-48 radial coefficients
+\((c,\tau)=(.8691576,.6627)\). The last two annuli
+\([.0197,.01985]\) and \([.01985,.020]\) use the
+same phase price with, respectively,
 \[
-             (c,\tau)=(.8685962,.6627).
+            (c,\tau)=(.8698176,.660),\qquad
+            (c,\tau)=(.8707107,.657).
 \]
 For \(|\beta|\le.008\), apply the retained second-band price
-on \([.88,.88005]\) and \([.88005,.8801]\).
+on \([.88,.8801]\) and \([.8801,.8802]\).
 The fine row at \(.88\) and coefficients
-\((c,\tau)=(.8664891,.68)\) suffice at every rate of these
+\((c,\tau)=(.8671087,.68)\) suffice at every rate of these
 two closed intervals. This gives strict comparison for
 all nonconstant width profiles inside the moment ball,
-with a relative bound below \(-.048\) in the small-moment
+with a relative bound below \(-.020\) in the small-moment
 checker. If \(\beta=0\), the radial compression alone gives
 strictness for every nonconstant profile since \(c<1\) and
 the sharp row energy is positive.

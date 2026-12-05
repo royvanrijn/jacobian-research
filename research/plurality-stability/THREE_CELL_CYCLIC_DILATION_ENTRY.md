@@ -245,3 +245,7 @@ intermediate gap containing \([.90,.91]\).
 [Directed constant check](check_three_cell_cyclic_dilation_entry.py)
 
     .venv/bin/python -B research/plurality-stability/check_three_cell_cyclic_dilation_entry.py
+
+The [pair-displacement estimate](THREE_CELL_DILATION_PAIR_DISPLACEMENT.md)
+retains the Gaussian angular-loss measure and uses balanced half-transfers
+to give larger sufficient entry thresholds on this band.

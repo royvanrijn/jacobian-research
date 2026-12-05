@@ -312,3 +312,7 @@ orientation is absent or its complex overlap is small. A
 middle-band exclusion would require a further condition on the
 energies of the all-equal and two-equal types or an argument making
 some opposite-orientation overlap compulsory.
+
+The [common-price seam comparison](THREE_CELL_CYCLIC_MONO_PURE_GLUING.md)
+proves simplex rigidity for radial all-equal support and excludes
+rotation-invariant type seams under its stated regularity conditions.

@@ -1762,6 +1762,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Lower-anchor score jets sharpen the conditional cyclic dilation entry | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FINITE_LOWER_ANCHOR_DILATION_CAP.md) |
 | Finite cyclic orbit exchanges constrain actual balanced Gaussian maximizers | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CYCLIC_ORBIT_EXCHANGES.md) |
 | Unrestricted balanced three-cell simplex optimality through 8801/10000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D875_ENDPOINT_JOIN.md) |
+| Pair displacement and finite balanced cuts sharpen cyclic dilation entry | Internal result | proved | [Source](../plurality-stability/THREE_CELL_DILATION_PAIR_DISPLACEMENT.md) |
+| Finite weighted anchor budgets control the original noncyclic spectral moment conditionally | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WEIGHTED_ANCHOR_ORIGINAL_Y.md) |
+| Rotation-invariant orbit-type seams are impossible at balanced three-cell maximizers | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CYCLIC_MONO_PURE_GLUING.md) |
+| Unrestricted balanced three-cell simplex optimality through 4401/5000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D875_ENDPOINT_JOIN.md) |
+| Cyclic orbit-type seams continue analytically at actual maximizers | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CYCLIC_TYPE_SEAM_CONTINUATION.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
