@@ -1654,6 +1654,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Directed linked midpoint comparison on the adverse 0.95 width profile | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHIFTED_MIDPOINT.md) |
 | Equal-pair consecutive arcs untwist and fragmented slices can beat them | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EQUAL_PAIR_UNTWISTING.md) |
 | Equal-pair splitting obstruction with a directed open neighborhood near .95 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FIXED_AXIS_SPLIT.md) |
+| Sharp cap agreement for fragmented slices with nearby widths | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CAP_ACTION.md) |
+| Positive radial interpolation with exact widths and angular compatibility | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_JENSEN_INTERPOLATION.md) |
+| Sparse-core radial basin at correlation .95 with no exterior width restriction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SPARSE_CORE_WIDTH_BASIN.md) |
+| Individual phase stability and a shared-label outer projection bound at .95 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_INDIVIDUAL_PHASE_BOUNDS.md) |
+| Exact individual aligned energy excludes a moderate width neighborhood on [.88,.99] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_INDIVIDUAL_PHASE_BOUNDS.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
