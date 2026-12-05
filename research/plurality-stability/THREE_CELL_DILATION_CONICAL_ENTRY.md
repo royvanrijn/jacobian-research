@@ -154,7 +154,7 @@ boundary. This yields the displayed loss, and any other
 choices have at least this loss by monotonicity of cosine
 with angular distance from the arc center.
 
-If \(|p_i-1/3|\le1/27400\) and \(S\le3/100\), then
+If \(|p_i-1/3|\le1/8000\) and \(S\le1/18\), then
 \[
  \inf_{\text{rotation and cyclic order}} d(B,B^p)\le2S.
                                                                \tag{DC4}
@@ -375,3 +375,203 @@ the stability and correlation derivative. An upper
 estimate for it on arbitrary actual maximizers is still
 needed to cover the full correlation band by (DC5).
 [Volume divergence identity](THREE_CELL_GLOBAL_OBSTRUCTIONS.md#a-uniform-gap-from-conical-geometry)
+
+## Retaining the angular density in the score comparison
+
+On \([.90,.91]\) the chart-free cap in (DC5) can be increased to
+\[
+                        {\cal A}_b\le \frac{1}{40000000}.
+                                                                  \tag{DC7}
+\]
+The entry uses the same strict simplex basin. For the intermediate
+score test we treat the median cone's angular error by its exact
+conditional angular kernel.
+
+Put \(\kappa=121/10^6\). The median copy \(B\) from (DC1) satisfies
+\(d(A,B)<\kappa\) at the stated cap. Use (DC2)–(DC4) with
+\(|p_i-1/3|\le\kappa\). The directed angular bound is \(>.4\)
+on this larger quota cube. Since \(S_r(A)\ge S_r(T)\),
+\[
+ \sum_i(q_i^2-|m_i|^2)\le(2\kappa+.38\kappa^2)/.4.
+\]
+The uniform lower bound \(.67s_i^2\) now gives \(s_i<.031\)
+and \(\sum_i s_i<.053\). On \(s_i<.031\), the same Taylor
+bound used for (DC5) gives \(q_i^2-|m_i|^2\ge 1.49s_i^2\).
+The three-offset argument (DC4) applies on this larger range:
+the pair center distance is greater than
+\(\pi(2/3-2\kappa-2\sum_i s_i)>\pi/2\).
+Align \(B\) with the regular tripod \(T\) given by this argument
+and the quota correction. Their angular label distance obeys
+\[
+ d_1=d(B,T)\le
+ \kappa+2\sqrt{\frac{3(2\kappa+.38\kappa^2)}{.4(1.49)}}<.07.
+\]
+
+Take the observation radius \(c=93/100\) and put \(b=rc/h\).
+Under the conditional Gaussian distribution \(N(rx,h^2I)\),
+the density of the angular variable relative to circular probability is
+\[
+ {\cal K}_b(z)=e^{-b^2/2}
+   \bigl[1+\sqrt{2\pi}\,bz\,e^{(bz)^2/2}\Phi(bz)\bigr],
+ \qquad z=\cos(\theta-\arg x).
+\]
+Indeed, integrate \(u\exp[-(u^2+b^2-2buz)/2]\) over
+\(0<u<\infty\), after scaling the radial coordinate by \(h\).
+The density increases with \(z\), and its maximum is increasing in
+\(b\), since
+\({\cal K}_b(1)=e^{-b^2/2}+\sqrt{2\pi}\,b\Phi(b)\).
+The proof uses the bounds
+\[
+  \sup_z {\cal K}_b(z)<5.136,\qquad
+  \sup_z\sqrt{1-z^2}\,{\cal K}'_b(z)<6.61 .
+\]
+For the second supremum it suffices to use \(z\ge0\), since
+\({\cal K}'_b\) is nonnegative and increasing.
+Both bounds are enclosed over the full interval of \(b\)
+in the scalar replay.
+
+Use \(M_0=e^{c^2/2}/h^2\) and
+\(M_1=ce^{(c^2-1)/2}/h^3\) for the supremum of the conditional
+density and the absolute angular derivative over arbitrary sources.
+These follow by centering the relative Mehler kernel at \(x/r\).
+The error in a pair score from replacing \(A\) by \(B\) is at
+most \(2M_0\kappa\). Its angular derivative error is at most
+\(2M_1\kappa\). A single positive score change is at most \(M_0\kappa\).
+For \(B-T\), the pair score error is at most \(5.136(d_1+\kappa)\).
+Indeed its signed integral on the circle has magnitude at most
+\(2\kappa\) by the quotas, and its total variation is at most
+\(2d_1\). Similarly a single positive score error is at most
+\(5.136(d_1+\kappa)/2\), and the pair angular derivative error is
+at most \(13.22d_1\). This keeps the conical error separate from
+the much smaller nonconical error.
+
+Use windows \(|\sin(\theta-\arg u)|\le2/5\) on the outgoing side
+of each reference ray \(u\). Set \(t_0=2/5\) and
+\(s_0=\sqrt{1-t_0^2}\). The reference spectator has score at most
+\(\overline\Phi(b_-s_0)\), where \(b_-\) is the smallest \(b\)
+on the band. With the single-score error it is still below \(1/4\).
+Outside the windows the reference winning gain is at least
+\(2\Phi(b_-t_0)-1-\overline\Phi(b_-\sqrt3/2)\).
+It exceeds the pair score error plus the price bound \(P_*\)
+from the radius-one proof. In each window, the same differentiation
+in the two source coordinates now bounds the angular derivative
+below by
+\[
+             2s_0 b_-\phi(b_-t_0)\Phi(b_-s_0)
+                    -t_0 b_+\phi(b_-s_0).
+\]
+Here \(b_+ t_0<1\). The directed check verifies this exceeds
+the total pair derivative error. Thus the active winner switches
+once in each window and nowhere else. Strictness of the
+inequalities again allows a regular circular trace with radius
+arbitrarily close to \(c\) from above. Its coefficient in (DC1)
+is bounded by \(c^{-2}\). The resulting distance to the simplex is
+at most
+\[
+                 2c^{-2}\sqrt{\frac{1}{40000000\cdot .90}}
+                      < .000386 < 4\cdot10^{-4}.
+\]
+This proves (DC7) by the measurable simplex basin. The spectral or
+geometric step supplying an upper estimate of \({\cal A}_b\)
+for arbitrary maximizing candidates remains open.
+
+## Quadratic Mehler control of the median-cut error
+
+Let \(B\) be the conical copy of \(A\)'s exterior trace at the
+median Gaussian radius \(a=\sqrt{2\log2}\), as in (DC1).
+Let \(f=1_A-1_B\) denote the vector indicator difference,
+and \(Q_r(f)=\sum_i\langle f_i,T_r f_i\rangle\).
+On \(r\in[.90,.91]\) there is the quadratic estimate
+\[
+                            Q_r(f)\le1050{\cal A}_b .        \tag{DC8}
+\]
+This does not require the cone to be balanced or its angular
+sets to be consecutive.
+
+For \(x\) fixed, write the conditional conical error
+\(T_{\sqrt r}f(x)\) using signed radial jump telescoping.
+A jump at \(y=t\omega\) contributes its label vector of
+norm \(\sqrt2\) multiplied by
+\[
+ \Lambda_x(t,\omega)=
+       \int_{I_t} s\,\phi_2(s\omega)M_{\sqrt r}(x,s\omega)\,ds,
+ \qquad
+ I_t=\begin{cases}[0,t],&t\le a,\\ [t,\infty),&t>a.\end{cases}
+\]
+The inner and outer terms have their respective telescoping
+signs. Angular coarea converts the signed jump into the
+surface density \(b_e/(t^2\phi_2(t\omega))\) against
+\(d\nu_e\), using the chosen tagged normal; the sign is
+irrelevant to the bound. Applying Cauchy–Schwarz with
+\(a_e\) and then integrating the squared norm in \(x\) gives
+\[
+ Q_r(f)\le
+  2{\cal A}_b\sum_e\int
+       \frac{\|\Lambda_{\cdot}(t,\omega)\|_{L^2(\gamma_2)}^2}
+                   {t^4\phi_2(t\omega)^2}\,a_e^{-1}\,d\nu_e.
+                                                               \tag{DC9}
+\]
+The norm in the numerator is exactly
+\(\int_{I_t^2}ss'\pi_r(s\omega,s'\omega)\,ds\,ds'\)
+by the Mehler semigroup.
+
+For \(t\le a\), the joint density is at most \((2\pi h)^{-2}\)
+and \(e^{a^2}=4\). The quotient in (DC9) is therefore at
+most \(h^{-2}\). For \(t>a\), bound the density by
+\((2\pi h)^{-2}\exp(-(s^2+s'^2)/(2(1+r)))\). Integrating
+the two one-dimensional tails gives the quotient bound
+\[
+    \frac{(1+r)^2}{h^2}\,t^{-4}\exp\left(\frac{r t^2}{1+r}\right).
+\]
+Use the conjugated reciprocal-gradient measure
+\(d\lambda_e=e^{r t^2/(1+r)}a_e^{-1}d\nu_e\) from (EI2).
+Its sum over the three tags has mass at most
+\(h^2e^r/r<2.8h^2\) on a square of side \(h\).
+Indeed test the first extra-coordinate form on that square
+with speeds \(a_e^{-1}e^{r|x|^2/(2(1+r))}(d_e\cdot u)\)
+for the two elements \(u\) of an orthonormal basis of the
+centered label plane. If \(\ell_e\) are the three masses and
+\(\ell=\sum_e\ell_e\), the two local terms sum to \(2\ell\).
+After factoring the Mehler kernel and summing the interaction
+terms, the coefficient of \(\ell_e\ell_f\) is at least
+\(h^{-2}e^{-r}(d_e\cdot d_f)^2\). The resulting mass quadratic
+is \(\ell^2+3\sum_e\ell_e^2\ge2\ell^2\).
+Stability gives the stated simultaneous mass bound.
+[Conjugated kernel factorization](THREE_CELL_EXTERIOR_INDEX_AND_DILATION_CHAIN.md)
+
+Tile the plane by these squares and use the radial
+nonincreasing weight \(\varphi(t)=\min(a^{-4},t^{-4})\).
+The supremum of \(\varphi\) on a given square is at most
+\(\varphi((|x|-\sqrt2h)_+)\) for each point \(x\) of
+that square. Therefore the sum of the three outer
+\(\lambda_e\) integrals of \(t^{-4}\) is at most
+\[
+  2.8\,2\pi\left(\frac{(a+d)^2}{2a^4}
+                       +\frac1{2a^2}+\frac{d}{3a^3}\right)<24,
+                       \qquad d=\sqrt2h .
+\]
+This is the explicit integral of the shifted weight,
+using \(a>1.17\), \(d<.62\), \(\pi<22/7\) for the upper
+bound. The inner reciprocal mass is at most \(1/r\)
+by (IB1). The coefficient in (DC9) is consequently
+at most \(2[(rh^2)^{-1}+24(1+r)^2/h^2]<1050\)
+on the stated band. The calculation applies first on
+bounded radial annuli; its finite weighted sum and the
+coarea formula justify passing to the full telescoping
+integral by dominated convergence in \(L^2(\gamma_2)\).
+
+In particular, for any conical \(C\) and this median cone
+\(B\), the exact transfer identity can retain the
+quadratic residual:
+\[
+ S_r(A)-S_r(B)
+    =2\langle f,T_r1_C\rangle
+       +2\langle f,T_r(1_B-1_C)\rangle+Q_r(f),\qquad
+ |\langle f,T_r(1_B-1_C)\rangle|
+     \le\sqrt{1050}\sqrt{{\cal A}_b Q_r(1_B-1_C)}.
+\]
+Only the first signed comparison term can still be linear
+in the label distance to the median cone. For \(C=T\),
+it can be positive only where \(B\) is assigned a wrong
+simplex label and \(A\) differs from \(B\).
+The [joint affine and finite-flow tests](THREE_CELL_DILATION_SHARED_AFFINE_TEST.md)\nuse the same volume probe as (DC6). A [relaxed Hermite witness](THREE_CELL_RELAXED_DILATION_OBSTRUCTION.md)\nsatisfies the scalar anchors and affine tests with energy above (DC7).\n
