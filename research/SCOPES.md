@@ -24218,6 +24218,48 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Represent the centered label palette exactly after circular rearrangement. Stochastic ordering of the positive diagonal row and Loewner ordering of the radial kernel give a whole-band comparison. The directed operator and projected label modal tests have explicit reserves.
 
+### PIS-THREE-CELL-EXTERIOR-FINITE-ANNULUS-SPLICE
+
+[Finite-annulus confinement and orientation of the exterior](plurality-stability/THREE_CELL_EXTERIOR_FINITE_ANNULUS.md)
+
+**Exact scope:** At 0.88 <= r < 1 an actual balanced planar maximizer with conical confinement and a clean annulus [R/2,R] has binary tubes to infinity for R >= 2 sqrt(1-r^2)/(3(1-r)). A clean narrower annulus can instead supply confinement via shifted halfspaces. With aperture 1/17 and oriented normals in [R,6R], the binary tails have slope at most 1/4 and splice with a chart through radius 7R. A 2 percent pose-relative conditional halfplane fit supplies the oriented normal at a tie.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** First-occurrence winner tests, single-tag stability on compact noise balls, direct shell estimates for the sign flip, and comparison of the two score derivatives with a translated halfplane.
+
+### PIS-THREE-CELL-SHORT-LENS-SOURCE-CORRIDORS
+
+[Same-label source requirement and simultaneous balanced clearing of lens clusters](plurality-stability/THREE_CELL_SHORT_LENS_SOURCE_CORRIDORS.md)
+
+**Exact scope:** For actual balanced planar maximizers at r >= 4/5, short-lens clusters satisfying LX7 in source corridors require extra same-label mass if their convex and laterally separated sources cannot supply the needed posterior and negative curvature. An exact balanced joint recoloring excludes a captured measurable subset with the stated mass, moment rank, self retention, and exterior own-label interaction.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use a one-dimensional bound on the normal-tail curvature and the explicit winner posterior floor for CB1–CB2. For CB3 recolor the whole captured subset and repair balance by the exact small translation with nonnegative price-adjusted translation Hessian.
+
+### PIS-THREE-CELL-CENTERED-TRUNCATED-ARM-ENTRY
+
+[Small bounded faces and explicit centered truncated-arm entry](plurality-stability/THREE_CELL_CORE_CYCLE_ENTRY.md)
+
+**Exact scope:** A finite cyclic trivalent three-exit labeled component has a two-sided or four-sided face, and both alternatives must be treated. At any positive correlation a right contact with an auxiliary centered radial chart satisfying angle 3/50 and slope 8/25 has explicit distance control in its missing tagged arclength and mismatch. An arbitrary core of radius at most 1/250000000 is allowed on [0.90,0.91] if all three tagged graphs hold outside that core.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Euler count and cube example, centered same-arm and cross-arm Hermite surface comparison with missing tags, and exact weighted angular Poincare estimate. No new unconditional global-optimality range is implied.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

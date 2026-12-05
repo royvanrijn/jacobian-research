@@ -1730,6 +1730,9 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Exterior spectator curvature needed by a short lens | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHORT_LENS_EXTERIOR_CURVATURE.md) |
 | Balanced arbitrarily short lens clusters resist window-local edits | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BALANCED_SHORT_LENS_CLUSTER_OBSTRUCTION.md) |
 | A dominant-width palette comparison throughout 0.88–0.90 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_DOMINANT_WIDTH_PALETTE.md) |
+| Finite-annulus confinement and orientation of the exterior | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXTERIOR_FINITE_ANNULUS.md) |
+| Same-label source requirement and simultaneous balanced clearing of lens clusters | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHORT_LENS_SOURCE_CORRIDORS.md) |
+| Small bounded faces and explicit centered truncated-arm entry | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CORE_CYCLE_ENTRY.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
