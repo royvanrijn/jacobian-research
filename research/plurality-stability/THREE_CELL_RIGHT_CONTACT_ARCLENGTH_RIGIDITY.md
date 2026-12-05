@@ -431,3 +431,87 @@ constants in (ARL1)–(ARL5) and the adjoint absorption.
 The [balanced lens test](THREE_CELL_BALANCED_LENS_REMOVAL.md)
 identifies a competing route to bounded topology and the term
 still needed to rule out short lenses.
+
+## Right-contact bound with a missing tagged length
+
+The derivative comparison also gives an estimate when a candidate
+has only truncated arms. Fix \(M\), let \(A\) be an actual right
+contact, and consider an auxiliary radial graph partition \(B\)
+about \(p\) with angles at most \(.06\) and slopes at most \(.32\)
+as in [the compact-extra-interface comparison](THREE_CELL_RIGHT_CONTACT_EXTRA_INTERFACES.md).
+Allow the pair traces of \(A\) and \(B\) to disagree along a
+set of the auxiliary arms of total arclength \(\ell\). Assume the
+two partitions agree outside \(B_M(0)\), and let
+\(m=\gamma_2(A\ne B)\). For sufficiently small \(\ell,|p|,m,h\),
+there are constants \(C_M\) and \(\alpha>0\) such that
+\[
+ \begin{split}
+ |p|&\le C_M\big(\ell^{(1+\alpha)/2}
+                     +\ell^{2/3}+\sqrt{h\ell}\big),\\
+ E(B)&\le C_M\ell,\qquad
+ m\le C_M(\sqrt{h\ell}+\ell),\qquad
+ \inf_{\widehat T}\gamma_2(A\ne\widehat T)\le C_M\sqrt\ell .
+ \end{split}                                                \tag{ARL6}
+\]
+Here \(E(B)\) is the Gaussian-weighted slope energy and
+\(\widehat T\) ranges over centered labeled regular tripods.
+Thus any quantitative local simplex basin of Gaussian label
+radius \(d_0\) excludes a nonsimplex right contact with
+\(\ell<(d_0/C_M)^2\) in the regime of this estimate.
+
+For the proof, let \(\mu_K\) be the kept arclength with matching
+oriented traces, \(\mu_L\) the remaining arclength of \(B\),
+and \(\mu_E\) the remaining actual arclength of \(A\).
+Since the radial chart has linear disk arclength growth,
+\[
+           h\iint \pi_r\,d\mu_Ld\mu_B\le C\ell .
+\]
+This is the charge for the missing tags, independent of \(m\).
+Comparing the positive surface sums for \(A\) and \(B\) leaves
+the self interactions of \(\mu_E\) and its mixed interactions
+with \(\mu_K\) as positive reserves. The geometric comparison
+in (RI1), with the same unbalanced mass error, gives
+\[
+ E(B)+h\iint\pi_r\,d\mu_Ed\mu_E+
+       h\iint\pi_r\,d\mu_Ed\mu_K
+                         \le C_M(p^2+m^2+\ell),
+\]
+where \(p^2=|p|^2\). Cauchy–Schwarz bounds the remaining
+\(\mu_E,\mu_L\) interaction by the geometric mean of their
+self interactions. Thus for \(\mu_*=\mu_E+\mu_L\),
+\[
+ h\iint\pi_r\,d\mu_*d\mu_*+
+ h\iint\pi_r\,d\mu_*d\mu_B\le C_M(p^2+m^2+\ell).
+\]
+Matching oriented traces imply
+\(|D(f_A-f_B)|\le C\mu_*\). The Gaussian isoperimetric bound
+(RI2) for the mismatch set absorbs \(C_Mm^2\), giving
+\(m\le C_M(\sqrt h\,b+b^2)\) with \(b=(p^2+\ell)^{1/2}\).
+The preceding surface and slope budgets are now \(O_M(b^2)\)
+in their normalized units.
+
+The signed stress estimate (RI4)–(RI6) applied to these
+budgets costs
+\(O_M(b^2+b^{1+\alpha}+h^{-3/2}e^{-c/h^2}b)\).
+The proof uses the disk arclength bound of \(B\) for the mixed
+interaction and the compact support of \(\mu_*\). The same
+angular interpolation yields a nonlinear error
+\(O_M(p^2+b^{4/3})\). Its linear mass error is
+\(O_M(m+p^2+|p|b)\), from the translated angular Jacobian
+formula in (SL5). The two microscopic adjoint responses
+test \(p\) with error \(O_M(\sqrt h\,b)\).
+Since both actual endpoint \(A\) and reference \(T\) are
+stationary, the combined inequality is
+\[
+          |p|\le C_M(b^2+b^{1+\alpha}+b^{4/3}+\sqrt h\,b).
+\]
+The exponentially decaying term has been absorbed into
+\(\sqrt h\,b\). Use \(b\le |p|+\sqrt\ell\) and absorb the
+\(|p|\)-terms for small parameters to obtain the first bound
+of (ARL6). This gives \(b\le C_M\sqrt\ell\).
+The remaining bounds follow from the slope and mismatch
+estimates and the Gaussian phase alignment after balance.
+The estimate thus pays a small total missing length using
+a local basin. A geometric bound placing the aggregate trace
+loss of arbitrary short lenses below that basin threshold
+is still needed.

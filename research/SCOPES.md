@@ -24110,7 +24110,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 [Right-contact rigidity for tagged arms with arbitrary core slopes](plurality-stability/THREE_CELL_RIGHT_CONTACT_ARCLENGTH_RIGIDITY.md)
 
-**Exact scope:** At a sufficiently high right contact, three proper correctly oriented tagged arms from a small common apex and with the stated radial tails force the simplex despite arbitrary bounded backtracking and compact additional interfaces. The exterior sign-flip overlap at aperture 1/17 works at h<=.001 under its explicit annular input. Bounded-topology and full correlation entry thresholds remain qualitative.
+**Exact scope:** At a sufficiently high right contact, three proper correctly oriented tagged arms from a small common apex and with the stated radial tails force the simplex despite arbitrary bounded backtracking and compact additional interfaces. A truncated comparison also bounds the distance from the simplex by C_M times the square root of the total missing tagged length, so a quantitative local basin pays sufficiently small gaps. The exterior sign-flip overlap at aperture 1/17 works at h<=.001 under its explicit annular input. Bounded-topology and full correlation entry thresholds remain qualitative.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -24118,7 +24118,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Retain the exponential remainders in the arclength surface comparison. Replace only a short set selected by a maximal average bound for the tangent deviations. The surface reserve bounds all interactions of the replaced pieces, permitting the adjoint stress test with no core slope hypothesis.
+**Verification limits:** Retain the exponential remainders in the arclength surface comparison. Replace only a short set selected by a maximal average bound for the tangent deviations. The surface reserve bounds all interactions of the replaced pieces, permitting the adjoint stress test with no core slope hypothesis. For missing tags, charge the removed arclength against the auxiliary radial graph and reuse the signed stress bound to control the apex and the full mismatch.
 
 ### PIS-THREE-CELL-EXACT-PRICED-CORE-GLUING
 
