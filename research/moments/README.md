@@ -1758,6 +1758,10 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | A small cyclic score defect gives chart-free dilation entry on [.90,.91] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CYCLIC_DILATION_ENTRY.md) |
 | Refined density at Gaussian winners on near-one comparison disks | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LARGE_WINDOW_PHASE_DENSITY.md) |
 | Unrestricted balanced three-cell near-one interval with width 10^(-344)/2 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_SHORT_LAUNCH_172.md) |
+| Exact balance and winner-score transport in angular-matched correlation tests | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BALANCED_ANGULAR_ANCHOR.md) |
+| Lower-anchor score jets sharpen the conditional cyclic dilation entry | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FINITE_LOWER_ANCHOR_DILATION_CAP.md) |
+| Finite cyclic orbit exchanges constrain actual balanced Gaussian maximizers | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CYCLIC_ORBIT_EXCHANGES.md) |
+| Unrestricted balanced three-cell simplex optimality through 8801/10000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D875_ENDPOINT_JOIN.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
