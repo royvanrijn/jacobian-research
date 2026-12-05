@@ -228,6 +228,12 @@ starting points are sufficiently central and the arcs are long.
 This conclusion places no restriction on the network beyond the
 specified three arcs.
 
+For separate starts on a transverse inner circle, a signed flux
+comparison also gives a quadratic displacement loss under
+nonzero score winding on the outer circle and absence of genuine
+junctions in the annulus. The inner trace and core topology are arbitrary.
+[Quadratic finite-arm comparison](THREE_CELL_FINITE_PORT_FLUX_CANCELLATION.md)
+
 ## Quadratic loss at a common displaced junction
 
 If all three arms start at the same point \(p\), the loss in

@@ -6,9 +6,10 @@ import numpy as np
 from scipy.optimize import linprog
 from scipy.sparse import csr_matrix
 
+import experiment_three_cell_cpq_polar_panels as polar
 from experiment_three_cell_cpq_polar_panels import REFERENCE, RHO, tables
 
-def run(mass, radial, angular):
+def run(mass, radial, angular, value_slack, branch):
     kernels = tables(radial, angular, 9.0, mass)
     k, slope, j, sq, dil, cs, sn = kernels[:7]
     n = len(REFERENCE)
@@ -28,6 +29,18 @@ def run(mass, radial, angular):
     joint = np.arange(4*points, size).reshape(len(pairs), points, points)
     w = np.repeat([mass/6, (1-mass)/6], 6)
     eye = np.eye(3)
+    # The norm of the off-diagonal operator block is obtained from the
+    # r² kernel without building a basis outside the cell projection.
+    polar.RHO = RHO**2
+    try:
+        composed = tables(radial, angular, 9.0, mass)[0]
+    finally:
+        polar.RHO = RHO
+    normalize = np.sqrt(np.outer(w, w))
+    step = (k+k.T)/(2*normalize)
+    cross_gram = (composed+composed.T)/(2*normalize)-step@step
+    cross_norm = np.sqrt(max(np.linalg.eigvalsh(cross_gram)))
+    print('projection cross-block norm', cross_norm, flush=True)
     moment = np.zeros((n, 3, size))
     pair = np.zeros((n, n, 3, 3, size))
     for i, a in enumerate(orbit_of):
@@ -121,8 +134,13 @@ def run(mass, radial, angular):
     Hfloor = H+r*(4*r*r-3)*Sp-r*r/100*C
     Hfull += r*(4*r*r-3)*Sp
     off += r*(4*r*r-3)*np.sum(slope*F)
-    add_eq(S,np.sum(k*F))
-    add_ge(-Sp,-np.sum(slope*F))
+    reference_value = np.sum(k*F)
+    if value_slack > 0:
+        add_ge(S, reference_value - value_slack)
+        add_ge(-S, -reference_value - value_slack)
+    else:
+        add_eq(S, reference_value)
+    add_ge(-Sp, -np.sum(slope*F))
     perms = []
     for a,b in combinations(range(n),2):
         if w[a]==w[b]:
@@ -138,14 +156,17 @@ def run(mass, radial, angular):
     cases = [('unconditioned + competitors', transpositions),
              ('conditioned alignment', conditioned),
              ('conditioned alignment + competitors', conditioned + transpositions)]
+    if branch != 'all':
+        cases = cases[:1] if branch == 'unconditioned' else cases[1:]
     delta_obj = np.einsum('c,ci,ciw->w',w,1-ref,moment)
+    agreement = np.einsum('c,ccw->w', w, G)
     for name,rows in cases:
         mat = csr_matrix(-np.asarray(ge + rows))
         bound = -np.r_[lower, np.zeros(len(rows))]
         print(name, flush=True)
         for label,obj in [('calibrated minus floors',Hfloor),('exact regret',Hfull),('orbit distance',delta_obj)]:
             sol = linprog(-obj,A_ub=mat,b_ub=bound,A_eq=A,b_eq=b,bounds=(0,1),
-                          method='highs',options={'dual_feasibility_tolerance':1e-8,
+                          method='highs-ipm',options={'dual_feasibility_tolerance':1e-8,
                                                    'primal_feasibility_tolerance':1e-8})
             if not sol.success:
                 print(label,sol.message,flush=True)
@@ -156,6 +177,7 @@ def run(mass, radial, angular):
             orbit_sum = [sum(x[m[a,c]] for c in range(points) if len(set(t[c]))==2)
                          for a in range(4)]
             print(label,'upper',obj@x-(0 if label=='orbit distance' else off),'delta',delta,'tau',np.sum(slope*F)-Sp@x,
+                  'value deficit',reference_value-S@x,'spread',1-agreement@x,
                   'cost',C@x,'regret',r*r/(2*d*d)*((P-Pg)@x),'max tested gain',gain,
                   'orbit mixed',orbit_sum, flush=True)
 
@@ -164,5 +186,7 @@ if __name__ == '__main__':
     parser.add_argument('--mass',type=float,default=.5)
     parser.add_argument('--radial',type=int,default=35)
     parser.add_argument('--angular',type=int,default=22)
+    parser.add_argument('--branch', choices=('all', 'unconditioned', 'conditioned'), default='all')
+    parser.add_argument('--value-slack', type=float, default=0.0)
     o = parser.parse_args()
-    run(o.mass,o.radial,o.angular)
+    run(o.mass, o.radial, o.angular, o.value_slack, o.branch)

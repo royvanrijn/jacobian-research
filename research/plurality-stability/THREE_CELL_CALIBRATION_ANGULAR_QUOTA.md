@@ -131,6 +131,70 @@ at \(p_0\) and use (AQ2) to get (AQ1).
 If \(C=0\) there are no wrong sites and the statement
 has both sides zero.
 
+If the centered prices are retained as variables, the tangent
+argument adds
+\[
+  \Psi'(p_0)\sum_i(\beta_i+.06)
+          \int_{A_i\setminus T_i}c_i\,d\gamma_2
+\]
+to the right side of (AQ1). This expression is nonnegative by
+the price bound. It uses the actual same prices that multiply
+the dilation mass flux in (CPQ2). Indeed the exact initial
+term in the weighted posterior bound is
+\(\sum_i(1/3+\beta_i)\int_{A_i\setminus T_i}c_i\,d\gamma_2\),
+by (CV4). The remaining layer contribution is unchanged.
+
+
+## Approximate angular balance still gives an exact competitor
+
+Write \(a_i=\mathbb E[f_i\mid\mathcal A_q]\) and
+\[
+  D_q=\frac12\int\sum_i|a_i-1/3|\,d\gamma_2,\qquad
+  E_T=S_r(t-f).
+\]
+The conditional quotas of \(t\) are all \(1/3\), because \(q\) is a
+multiple of three. There is an ordinary \(g\) satisfying the
+hypotheses of (AQ1) with \(\gamma_2(g\ne t)=D_q\). To construct
+it on an angular quotient fiber, start with \(t\). For each \(i\)
+with \(a_i<1/3\), remove mass \(1/3-a_i\) from the sites having
+\(t_i=1\) and \(f_i=0\). There is enough mass since the sites on
+which both assignments have label \(i\) have quota at most
+\(a_i\). Allocate the removed sites to the labels with \(a_i>1/3\)
+in their exact deficit amounts. The conditional fiber is a finite
+set of angular rays with an atomless radial probability on each
+ray. Selecting in ray order and then by radial quantile gives a
+measurable choice. The construction fixes every site where
+\(f=t\), and achieves the minimum possible change from \(t\) at
+the prescribed quotas.
+
+The residual \(g-t\) has zero ordinary mean and squared Gaussian
+norm \(2D_q\). Consequently
+\[
+  S_r(g-f)^{1/2}
+  \ \ge\ \big(\sqrt{E_T}-\sqrt{2rD_q}\big)_+ .                 \tag{AQ3}
+\]
+This follows from the triangle inequality after smoothing and
+the mean-zero Ornstein–Uhlenbeck operator norm. A localized
+alternative for the same repair is
+\[
+  S_r(g-t)\le 2\Pr_r(X,Y\in W),
+\]
+where \(W\) is the union of the actually repaired sites, a subset
+of the original wrong-label sites. The map
+\(E\mapsto\int_0^{\lambda_0}(\sqrt E-\sqrt K\,\lambda)_+^2d\lambda\)
+is nondecreasing. Thus (AQ1) can use the squared lower bound in
+(AQ3), the energy of the actual constructed \(g\), or a stronger
+lower bound from direct shared projections.
+
+For \(q=3\), the exact quotient quota error \(D_3\) is at most
+\((\gamma_2(D)+2\gamma_2(E_0))/3\) in the physical orbit notation
+of (CPQ12). The two-equal and all-equal tuples have conditional
+half-\(\ell^1\) quota errors \(1/3\) and \(2/3\) before radial
+averaging, and all-distinct tuples have zero error. Averaging the
+signed label quotas before taking absolute values can make
+\(D_3\) much smaller. Formula (AQ3) uses this smaller value
+directly.
+
 ## Joint categorical and angular uses at \(r=181/200\)
 
 For \(q=3\) one may choose \(g\) on each physical orbit by a

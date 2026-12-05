@@ -280,3 +280,13 @@ weighted arm test (OA11) when its hypothesis holds. The score
 degree and parity tests reduce geometry entry to the specified
 bounded disk and annulus. A bound for those score tests and the
 relative loss in (FE2) on arbitrary contacts is still needed.
+
+The signed annular test also supplies a sharper finite-arm
+comparison. On a triple-free annulus, every nonzero outer score
+winding gives three throughgoing tags with consistently oriented
+crossings. The inner trace may have other crossings. Short
+prefixes of the unselected arcs pay their signed flux in the
+surface comparison. On \([.90,.91]\) the resulting loss is at
+most \(410a^2+5e^{-L^2/4}\) for inner radius \(a\le .04\) and
+available radial span at least \(L\ge2\).
+[Quadratic finite-arm comparison (FP4)](THREE_CELL_FINITE_PORT_FLUX_CANCELLATION.md)

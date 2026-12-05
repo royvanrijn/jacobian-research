@@ -154,8 +154,14 @@ The outgoing terms in the regret are nonnegative, so
  \ \le H_{\rm cal}.
 \tag{CPQ11}
 \]
-These estimates hold for any labeled centered \(T\), including
-a best alignment.
+In particular, at the best alignment the proposed contact test holds in
+its stated normalization,
+\[
+ \mathcal A_b+r(4r^2-3)\tau+\frac{r^2}{256}\delta^2
+       \le H_{\rm cal}.
+\]
+The factor \(h^4\) in the regret cancels the \(h^{-4}\) in (CPQ9).
+The stronger penalty in (CPQ11) holds for every labeled centered \(T\).
 
 ### Keeping the same categorical orbit across tests
 
@@ -355,3 +361,5 @@ The competitor conditions require an anchor and a proposed transformation or mea
 [Shared-assignment competitor experiments at .905](THREE_CELL_CPQ_BALANCED_COMPETITOR_PILOT.md)
 
 [Centered conditional variance and balanced swaps in the same regret budget](THREE_CELL_CALIBRATION_VARIANCE_AND_SWAPS.md)
+
+[Balanced angular quota corrections and their regret gain](THREE_CELL_CALIBRATION_ANGULAR_QUOTA.md)

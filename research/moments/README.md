@@ -1806,6 +1806,9 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Centered calibration variance and exact balanced swaps | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CALIBRATION_VARIANCE_AND_SWAPS.md) |
 | Directed transfer of the D875 and D900 adverse moments | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D875_D900_ADVERSE_OVERLAP.md) |
 | Continuous D900 moment rectangle comparison from .884 to .888 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_RECTANGULAR_0888_BRIDGE.md) |
+| Angular quota exchanges strengthen the calibrated contact regret | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CALIBRATION_ANGULAR_QUOTA.md) |
+| Quadratic tagged-arm surface comparison from signed annular crossings | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FINITE_PORT_FLUX_CANCELLATION.md) |
+| Conditioned shared alignment and projected calibration corrections | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CPQ_BALANCED_COMPETITOR_PILOT.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
