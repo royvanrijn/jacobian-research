@@ -490,3 +490,152 @@ Choosing \(y_{0i}=G a_i\) makes the coefficient
 \(P y_{0i}=k a_i-H G a_i+\tau v(v^{\mathsf T}G a_i)\), so a verifier
 can use the Gram directly. The affine term restores the exact
 finite slack at the reference moments.
+
+### The fixed D900 direction at \(r=19/20\)
+
+The signed quadratic upper comparison (AP4) has a positive
+direction in the kernel of the physical D900 moment. The direction
+is a bounded scalar step function \(f\) on the stored intervals.
+Two heights are defined by the exact linear equations
+\[
+  \int f\,d\nu=0,\qquad \int \varphi_{\rm D900}f\,d\nu=0 .
+\]
+The replay encloses the unique solution and verifies \(|f|\le2\).
+The panel integrals of the probe use the primitive
+\(\int_0^t L_j(s)e^{-s}ds=e^{-t}(L_{j-1}(t)-L_j(t))\), \(j\ge1\).
+Thus balance and probe cancellation hold exactly.
+
+For the signed quadratic evaluate the first 565 terms
+of its polar power expansion, using the incomplete Gamma
+recurrence on each step. The sum of the absolute row and
+pairing coefficients at each power is below \(4\):
+the absolute angular coefficients before division by \(\pi^2\)
+are bounded by \(8\) in the pairing and by \(27/4\) in the row,
+with total folded binomial weight at most one. The radial
+coefficient is bounded by \((1-r^2)r^n(n+1)\). This yields an
+absolute tail cap by multiplying its geometric sum by
+\(4\|f\|_\infty^2\). The directed lower bound for
+\[
+  \langle f,(K_0+K_\xi)f\rangle-\int (D_*+R_\xi)f^2\,d\nu
+\]
+is greater than \(1.45\cdot10^{-7}\). Taking
+\(p=p_*+\varepsilon(f,-f,0)\), \(0<\varepsilon\le1/6\),
+gives balanced width profiles in the simplex and makes the
+quadratic positive after scaling. This rules out absorption of
+(AP4) by any penalty in just the fixed D900 moment. The exact
+aligned-arc objective still contains the angular reserves
+that were discarded in this quadratic comparison.
+
+[Directed checker](check_three_cell_ap4_d900_null_095.py)
+· [Step-function parameters](three_cell_ap4_d900_null_095.json)
+
+    .venv/bin/python -B research/plurality-stability/check_three_cell_ap4_d900_null_095.py
+
+### Retaining the quartic reserve by maximal label
+
+Put \(P=|p|^2\), \(Q=|q|^2\), and \(D=|p-q|^2\) for two
+widths \(p,q\) in the simplex. Here \(P,Q\le1\)
+and \(D\le2\). For \(0<\alpha\le2/3\), pick one maximal
+label \(i(p)\) of \(p\) by a fixed measurable tie rule, and set
+\[
+ v_i(p)= (P-1+2\alpha)_+\,1_{i(p)=i}.
+\]
+Define \(K_\sigma=WI_0(a)\sigma_a\) as in AP3 and let
+\(R_\sigma(t)=\int K_\sigma(t,s)d\nu(s)\).
+The exact aligned excess satisfies
+\[
+\begin{aligned}
+X_r(p)\le {}&
+ \langle z,(K_0+K_\xi+\alpha K_\sigma)z\rangle_\nu
+ -\int(D_*+R_\xi+\alpha R_\sigma)|z|^2\,d\nu\\
+ &+\frac{1}{4\alpha}
+    \sum_{i\ne j}\langle v_i(p),K_\sigma v_j(p)\rangle_\nu .
+\end{aligned}
+\tag{AP8}
+\]
+It is valid over the full width simplex with no cap on individual
+widths. The correction vanishes when only one label is maximal
+on the entire set \(|p|^2>1-2\alpha\), including profiles with pure
+shells of that label. It retains the radial separation of pure
+regions with different labels.
+
+The proof uses the quartic reserve of (AP3).
+
+Since \(p\cdot q\ge0\), \(D\le P+Q\). Write
+\(x=(P-1+2\alpha)_+\) and \(y=(Q-1+2\alpha)_+\). Both belong
+to \([0,2\alpha]\). If \(P+Q>2-2\alpha\), then both \(x,y>0\),
+and
+\[
+ 2(\alpha-1+D/2)_+
+ \le (x+y-2\alpha)_+
+ \le \frac{xy}{2\alpha}.
+\]
+The bound also holds when \(P+Q\le2-2\alpha\), because the
+left side is then zero. The last inequality follows from
+\((2\alpha-x)(2\alpha-y)\ge0\). The chamber in which a fixed
+label is maximal has vertices consisting of its pure vector,
+the two adjacent half-half edge points, and the balanced
+point. Its squared diameter is \(2/3\). Consequently
+\((\alpha-1+D/2)_+=0\) when the chosen maximal labels coincide.
+Altogether
+\[
+ (\alpha-1+D/2)_+
+ \le \frac{1}{4\alpha}\sum_{i\ne j} v_i(p)v_j(q).
+\]
+The AP3 reserve for this pair is
+\(\sigma_a D(1-D/2)/2\).
+Use \(D/2\le1\) to retain
+\(\alpha\sigma_a D/2-\sigma_a(\alpha-1+D/2)_+\).
+Integrating this lower reserve and modifying AP4 proves (AP8).
+The other AP2 reserve can still be retained separately. The
+discarded part of the AP3 reserve cannot be charged again.
+
+The penalty in (AP8) has the same positive Gamma-tilt kernel
+as the original AP3 term. In particular it can be bounded using
+a bank of shared tilted pure-label means. The signed version
+\[
+ \sum_{i\ne j}\langle v_i,K_\sigma v_j\rangle
+ =\Big\langle\sum_i v_i,K_\sigma\sum_i v_i\Big\rangle
+   -\sum_i\langle v_i,K_\sigma v_i\rangle
+\]
+preserves the benefit of having mostly one nearly-pure label at
+the relevant radii.
+
+At \(r=19/20\), \(\alpha=3/10\), the sign-adjusted first two
+terms of (AP8) obey
+\[
+ \langle z,(K_0+K_\xi+\alpha K_\sigma)z\rangle_\nu
+ -\int(D_*+R_\xi+\alpha R_\sigma)|z|^2\,d\nu
+ \le 8|\beta_{\mathrm{D900}}|^2-\frac1{1000}\int d_{\rm low}|z|^2\,d\nu,
+\]
+where \(d_{\rm low}\) is the explicit lower row used by the
+checker. This is a continuum proof for every balanced width
+displacement. Its combination with (AP8), in particular, gives
+strict comparison for every nonconstant exactly D900-null
+profile with at most one maximally labeled phase on its
+shells \(\{|p|^2>2/5\}\).
+
+The canonical signed AP7 Gram machinery applies with
+\(2\alpha\,1_{m\,{\rm odd}}\) added to each angular coefficient
+in both the quadratic operator and its row. The additional
+row is the expectation of \(1/2-2v\) under the displaced-Gaussian
+angle law at distance \(v\in[0,1/2]\), so it increases with the
+outward displacement. The original origin bound and
+positive-series finite lower row remain valid. For the upper tail
+multiply the angular part of the AP7 tail bound by
+\(1+\alpha/4\), since each omitted positive odd mode has
+coefficient at most \(8+2\alpha\). Omitted negative angular
+terms are discarded in the upper bound. The physical D900
+coefficients in the .95 basis are the original dyadic coefficients
+times \((.9/.95)^j\), with exact zero padding.
+
+Use \(N=108\), \(M=96\), refinement 4, and 2,600-bit Arb.
+The reciprocal tail is less than .000201952, and the shifted
+finite Gram with coefficient .998 and penalty 8 has positive
+minimum pivot greater than \(2.47\cdot10^{-138}\).
+The comparison states the conservative combined coefficient .999.
+This removes the operator-level obstruction for this class, and
+does not price the remaining D900 moment term or the cross-label
+pure pressure for arbitrary profiles.
+
+    .venv/bin/python -B research/plurality-stability/check_three_cell_sharp_aligned_pair.py --purity-repair

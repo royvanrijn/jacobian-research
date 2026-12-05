@@ -25552,7 +25552,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 [Retained pair-square calibration with shared cyclic posterior transport](plurality-stability/THREE_CELL_ORBIT_POSTERIOR_CALIBRATION.md)
 
-**Exact scope:** For an ordinary planar three-partition, incoming and outgoing calibration regret are jointly bounded below by a convex function of the actual transported posterior table. The trace of the table uses the same cyclic residual score as the localized masks. At a stationary winner the score variations also obey the transported price inequalities. For binary palettes the constrained table minimum is explicit.
+**Exact scope:** For an ordinary planar three-partition, incoming and outgoing calibration regret are jointly bounded below by a convex function of the actual transported posterior table. The trace of the table uses the same cyclic residual score as the localized masks. At a stationary winner the score variations also obey the transported price inequalities. For binary palettes the constrained table minimum is explicit. A local Gaussian shell-density bound further sharpens the second partial-mass quantile.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -25560,7 +25560,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** OP1–OP5, exact score trace and row and column quotas, conditional quantile bound and convex transportation minimum. The matched .905 test is numerical.
+**Verification limits:** OP1–OP6, exact score trace and row and column quotas, conditional quantile bound, shell-density refinement and convex transportation minimum. The matched .905 test is numerical.
 
 ### PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250
 
@@ -25575,6 +25575,118 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Complete exact root tree with 1652 priced leaves and 78 inside the inner radius. Oriented mixtures preserve the radial test, angular test and recentered probe penalty. Squared-rate chords and one joint fourth-power logarithmic chord certify the entire band.
+
+### PIS-THREE-CELL-WIDE-SHARP-RADIAL-COMPRESSION
+
+[Wide-band sharp radial compression with diagonal coefficient .9](plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md)
+
+**Exact scope:** For every balanced three-cell width profile, the positive radial pairing is bounded by .9 times the prescribed lower sharp angular row norm plus the positive quadratic charges in fixed physical probes. The exact bands [.892,.92], [.892,.95], [.95,.98] have respectively two, three and seven probes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Three directed reciprocal-row Gram tests include the entire radial tail. This is a linear reduction of the upper comparison. The nonlinear angular comparison and complete moment cover remain open.
+
+### PIS-THREE-CELL-FIXED-D900-RADIAL-THROUGH-23-25
+
+[Retained D900 radial compression on \[.910,.920\]](plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md)
+
+**Exact scope:** For every balanced width profile on each of [.910,.920], [.915,.920], [.918,.920], and at .920, the directed Q_r bound has the documented coefficient c<1 and tau|beta_D900|^2, with the same physical D900 probe as the full .892 proof.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The inverse-Gram test allows a probe penalty greater than one. The four directed finite pivots exceed .17. The bounded floating-point price-transport scout leaves every exterior triangle open at .920.
+
+### PIS-THREE-CELL-D900-NULL-AP4-OBSTRUCTION-19-20
+
+[Fixed-D900 obstruction to the AP4 upper quadratic at .95](plurality-stability/THREE_CELL_SHARP_ALIGNED_PAIR.md)
+
+**Exact scope:** At r=19/20 there is a bounded balanced scalar step direction with exactly zero physical D900 moment and strictly positive unmodified AP4 signed upper quadratic. It can be scaled into the width simplex.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Two heights are defined by the exact linear balance and probe constraints. The 564-degree polar head and absolute tail enclosure give a scalar lower bound above 1.45e-7. The witness concerns the upper quadratic and makes no assertion of positive exact aligned-arc gain.
+
+### PIS-THREE-CELL-PURITY-ADJUSTED-PAIRED-D900-19-20
+
+[Quartic cross-label repair of the fixed-D900 upper comparison](plurality-stability/THREE_CELL_SHARP_ALIGNED_PAIR.md)
+
+**Exact scope:** The AP8 purity-sensitive comparison applies to all balanced width profiles and all positive correlations. At r=19/20 and alpha=3/10, the directed signed quadratic bound has a reserve of .001 of the lower row and cost 8 times the squared D900 moment. Thus every nonconstant D900-null profile with zero cross-label purity pressure has strict aligned-arc loss.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Degree 108, harmonic limit 96, 2600-bit reciprocal-row Gram. The entire omitted tail is below .000201952, with positive finite pivot. The cross-label penalty counts only panels whose maximal labels differ.
+
+### PIS-THREE-CELL-DIVERGENT-SHARP-RADIAL-RANK
+
+[Unbounded radial probe rank near one for the quadratic upper comparisons](plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md)
+
+**Exact scope:** For r>=.9, d=1-r^2, and 2<=N<=d^(-1/4)/256, the exact sharp diagonal comparison and its AP4 and AP8 signed quadratic extensions have a balanced positive subspace of dimension at least N-1. Thus no fixed number of possibly rate-dependent radial probes can absorb these quadratic forms with diagonal coefficient at most one as r tends to one.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** On the annulus [1,2], the Gaussian-angle row loss is greater than sqrt(d)/256. The first N Dirichlet sines have Laguerre dissipation bounded by 55dN^2. The added AP4 and AP8 pair costs have a controlled Dirichlet form.
+
+### PIS-THREE-CELL-SIGNED-TAYLOR-WIDTH-BASIN-23-25
+
+[Continuous aligned-arc width basin through .920](plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md)
+
+**Exact scope:** The exact aligned-arc gain is strictly negative unless the widths are constant equal, for every ordinary balanced width profile satisfying essential sup_{t,i}|p_i-1/3|<=.08 on the whole [.892,.920] band. The width cap is .10 at .920 and .04 at .950 in separate point tests.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** All 56 directed correlation slabs and both points replay with total signed operator cap .999. This establishes a pointwise width basin. No implication from small moments to the width hypothesis is used.
+
+### PIS-THREE-CELL-HALF-WIDTH-ANGULAR-COMPATIBILITY
+
+[Two-harmonic angular compatibility through the half-width boundary](plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md)
+
+**Exact scope:** For actual angular slices, GAC28 controls the complex second harmonic by the first moment deficit. When the two widths of every matched label stay on the same side of one half, the two-mode extraction uses K<=8/3, including absent labels and exact half-widths. A phase-sensitive bound also covers selected crossing pairs. For all widths at most one half, one common extracted radial kernel pays both the shared block cost and the remaining pair loss.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Directed joint first-mode replay on the matched positive aligned-arc profiles at .9613 and .963 gives ordinary stability deficits above 6.57e-6 and 1.10e-5, respectively. These are exclusions of the two specified profiles and every angular realization.
+
+### PIS-THREE-CELL-COMPATIBLE-ADVERSE-PROFILE-BANDS-095-097
+
+[Continuous ordinary-partition exclusion around both high-rate aligned profiles](plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md)
+
+**Exact scope:** For every r in [.95,.97], every balanced ordinary three-cell partition whose radial width profile is within integrated label L1 distance 6e-7 of either stored adverse aligned-arc profile is strictly suboptimal. Includes all exact angular realizations of the two anchor profiles with ordinary deficit above 6.1e-7.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** A common first-mode budget on each of two rate bands pays both the rank-one shared loss and pairwise loss. A directed same-profile noise-coordinate chord covers all 16 closed slabs for each profile. Exact circlewise mass repair extends the anchor comparison to its stated width neighborhood.
 
 ### Supporting statements and targets
 

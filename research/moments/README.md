@@ -1827,6 +1827,14 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Exact shared prices for balanced cyclic masks | Internal result | proved | [Source](../plurality-stability/THREE_CELL_THREE_WAY_CYCLIC_PURIFICATIONS.md) |
 | Retained pair-square calibration with shared cyclic posterior transport | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ORBIT_POSTERIOR_CALIBRATION.md) |
 | Unrestricted balanced three-cell stability and uniqueness through .892 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_EXTERIOR_0892.md) |
+| Wide-band sharp radial compression with diagonal coefficient .9 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md) |
+| Retained D900 radial compression on [.910,.920] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md) |
+| Fixed-D900 obstruction to the AP4 upper quadratic at .95 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_ALIGNED_PAIR.md) |
+| Quartic cross-label repair of the fixed-D900 upper comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_ALIGNED_PAIR.md) |
+| Unbounded radial probe rank near one for the quadratic upper comparisons | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md) |
+| Continuous aligned-arc width basin through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md) |
+| Two-harmonic angular compatibility through the half-width boundary | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) |
+| Continuous ordinary-partition exclusion around both high-rate aligned profiles | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

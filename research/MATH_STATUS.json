@@ -10656,7 +10656,7 @@
           "review_status": "internal_only",
           "canonical_source": "plurality-stability/THREE_CELL_FINITE_AMPLITUDE_ALIGNED_OBSTRUCTION.md",
           "checker": "plurality-stability/check_three_cell_equal_pair_aligned.py",
-          "artifact_hash": "sha256:5d0631178aa92a5228712e46dc26d7b33c41090f45b1556722f22a8e4e9a3956",
+          "artifact_hash": "sha256:69ed01dbb7ecaaba3753f727891fd64f17254b09402a095109100252613013e9",
           "evidence": [
             "plurality-stability/three_cell_equal_pair_aligned_inputs.json",
             "plurality-stability/three_cell_equal_pair_aligned_verification.json",
@@ -35085,7 +35085,7 @@
           "scope": "For every rate in [.88,.95], one fixed physical radial probe on its containing slab and c<1 give the homogeneous bound AP7 on every ordinary balanced width profile. The 18 adjoining slabs impose no pointwise width hypothesis. On the zero-probe slice every nonconstant profile has strictly negative aligned gain. Additional tighter certificates cover [.88,.90], [.89,.90], and the .90 and .95 points.",
           "verification_note": "Directed finite Gram comparisons retain the signed associated-Laguerre kernel in common even and odd bases, with the appropriate rate endpoint for each sign. Recursive gamma integration bounds the lower row and the positive discarded tails.",
           "state": "proved",
-          "artifact_hash": "sha256:b1870c4fa936bf173a3e49abe61b5ef3181ed3c10472bf5008df1e7af690a335",
+          "artifact_hash": "sha256:9dfcc57d35375c6e0fbcedacc2a6cbac32bd7af0d3404ac692a9debfcde9718e",
           "proof_type": "Analytic comparison and directed Arb replay",
           "dependency_coverage": "partial",
           "independent_replay": false,
@@ -39840,7 +39840,7 @@
             "plurality-stability/three_cell_equal_pair_aligned_refined_inputs.json"
           ],
           "checker": "plurality-stability/check_three_cell_block_angular_caps.py",
-          "artifact_hash": "sha256:8c29eb1a952f8eb120d15fd6e981f563aab539a0e788a7971bb47da0b36076cd",
+          "artifact_hash": "sha256:909509032dcdde33a9ae5f2068bbb326c34266084d36dd9e8aa1bade65a79ec0",
           "replay_commands": [
             ".venv/bin/python -B research/plurality-stability/check_three_cell_block_angular_caps.py"
           ],
@@ -39881,8 +39881,8 @@
           "id": "PIS-THREE-CELL-CYCLIC-ORBIT-POSTERIOR-CALIBRATION",
           "title": "Retained pair-square calibration with shared cyclic posterior transport",
           "canonical_source": "plurality-stability/THREE_CELL_ORBIT_POSTERIOR_CALIBRATION.md",
-          "scope": "For an ordinary planar three-partition, incoming and outgoing calibration regret are jointly bounded below by a convex function of the actual transported posterior table. The trace of the table uses the same cyclic residual score as the localized masks. At a stationary winner the score variations also obey the transported price inequalities. For binary palettes the constrained table minimum is explicit.",
-          "verification_note": "OP1–OP5, exact score trace and row and column quotas, conditional quantile bound and convex transportation minimum. The matched .905 test is numerical.",
+          "scope": "For an ordinary planar three-partition, incoming and outgoing calibration regret are jointly bounded below by a convex function of the actual transported posterior table. The trace of the table uses the same cyclic residual score as the localized masks. At a stationary winner the score variations also obey the transported price inequalities. For binary palettes the constrained table minimum is explicit. A local Gaussian shell-density bound further sharpens the second partial-mass quantile.",
+          "verification_note": "OP1–OP6, exact score trace and row and column quotas, conditional quantile bound, shell-density refinement and convex transportation minimum. The matched .905 test is numerical.",
           "state": "proved",
           "proof_type": "Analytic",
           "dependency_coverage": "partial",
@@ -39927,6 +39927,199 @@
           "artifact_hash": "sha256:e5027c3ba2f9c8e9f9841ba6775634afc93bfe8eca0b165913785dbce56abe04",
           "replay_commands": [
             "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_exterior_0892.py --workers 7"
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-WIDE-SHARP-RADIAL-COMPRESSION",
+          "title": "Wide-band sharp radial compression with diagonal coefficient .9",
+          "canonical_source": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
+          "scope": "For every balanced three-cell width profile, the positive radial pairing is bounded by .9 times the prescribed lower sharp angular row norm plus the positive quadratic charges in fixed physical probes. The exact bands [.892,.92], [.892,.95], [.95,.98] have respectively two, three and seven probes.",
+          "verification_note": "Three directed reciprocal-row Gram tests include the entire radial tail. This is a linear reduction of the upper comparison. The nonlinear angular comparison and complete moment cover remain open.",
+          "state": "proved",
+          "proof_type": "Analytic comparison and directed Arb replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "evidence": [
+            "plurality-stability/three_cell_wide_radial_rank.json",
+            "plurality-stability/check_three_cell_sharp_angular_diagonal.py"
+          ],
+          "checker": "plurality-stability/check_three_cell_wide_radial_rank.py",
+          "artifact_hash": "sha256:996d606e8a18e6c45269c6d3695d02d5ca10323d2a9eee6d1f248fcf880d9dca",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_wide_radial_rank.py"
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-FIXED-D900-RADIAL-THROUGH-23-25",
+          "title": "Retained D900 radial compression on [.910,.920]",
+          "canonical_source": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
+          "scope": "For every balanced width profile on each of [.910,.920], [.915,.920], [.918,.920], and at .920, the directed Q_r bound has the documented coefficient c<1 and tau|beta_D900|^2, with the same physical D900 probe as the full .892 proof.",
+          "verification_note": "The inverse-Gram test allows a probe penalty greater than one. The four directed finite pivots exceed .17. The bounded floating-point price-transport scout leaves every exterior triangle open at .920.",
+          "state": "proved",
+          "proof_type": "Analytic comparison and directed Arb replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "evidence": [
+            "plurality-stability/check_three_cell_d900_inner_0888.py",
+            "plurality-stability/check_three_cell_sharp_angular_diagonal.py",
+            "plurality-stability/three_cell_sharp_angular_diagonal.json",
+            "plurality-stability/experiment_three_cell_d900_actual_head.py",
+            "plurality-stability/experiment_three_cell_d900_price_transport.py"
+          ],
+          "checker": "plurality-stability/check_three_cell_wide_radial_rank.py",
+          "artifact_hash": "sha256:996d606e8a18e6c45269c6d3695d02d5ca10323d2a9eee6d1f248fcf880d9dca",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_wide_radial_rank.py"
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-NULL-AP4-OBSTRUCTION-19-20",
+          "title": "Fixed-D900 obstruction to the AP4 upper quadratic at .95",
+          "canonical_source": "plurality-stability/THREE_CELL_SHARP_ALIGNED_PAIR.md",
+          "scope": "At r=19/20 there is a bounded balanced scalar step direction with exactly zero physical D900 moment and strictly positive unmodified AP4 signed upper quadratic. It can be scaled into the width simplex.",
+          "verification_note": "Two heights are defined by the exact linear balance and probe constraints. The 564-degree polar head and absolute tail enclosure give a scalar lower bound above 1.45e-7. The witness concerns the upper quadratic and makes no assertion of positive exact aligned-arc gain.",
+          "state": "proved",
+          "proof_type": "Analytic comparison and directed Arb replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "evidence": [
+            "plurality-stability/three_cell_ap4_d900_null_095.json",
+            "plurality-stability/three_cell_sharp_angular_diagonal.json"
+          ],
+          "checker": "plurality-stability/check_three_cell_ap4_d900_null_095.py",
+          "artifact_hash": "sha256:904d3ab470f0febf952e081a12b07705c55526b9b264daa7c7d0d48d3ad6443e",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_ap4_d900_null_095.py"
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-PURITY-ADJUSTED-PAIRED-D900-19-20",
+          "title": "Quartic cross-label repair of the fixed-D900 upper comparison",
+          "canonical_source": "plurality-stability/THREE_CELL_SHARP_ALIGNED_PAIR.md",
+          "scope": "The AP8 purity-sensitive comparison applies to all balanced width profiles and all positive correlations. At r=19/20 and alpha=3/10, the directed signed quadratic bound has a reserve of .001 of the lower row and cost 8 times the squared D900 moment. Thus every nonconstant D900-null profile with zero cross-label purity pressure has strict aligned-arc loss.",
+          "verification_note": "Degree 108, harmonic limit 96, 2600-bit reciprocal-row Gram. The entire omitted tail is below .000201952, with positive finite pivot. The cross-label penalty counts only panels whose maximal labels differ.",
+          "state": "proved",
+          "proof_type": "Analytic comparison and directed Arb replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "evidence": [
+            "plurality-stability/check_three_cell_d900_inner_0888.py",
+            "plurality-stability/three_cell_sharp_angular_diagonal.json"
+          ],
+          "checker": "plurality-stability/check_three_cell_sharp_aligned_pair.py",
+          "artifact_hash": "sha256:9dfcc57d35375c6e0fbcedacc2a6cbac32bd7af0d3404ac692a9debfcde9718e",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_sharp_aligned_pair.py --purity-repair"
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-DIVERGENT-SHARP-RADIAL-RANK",
+          "title": "Unbounded radial probe rank near one for the quadratic upper comparisons",
+          "canonical_source": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
+          "scope": "For r>=.9, d=1-r^2, and 2<=N<=d^(-1/4)/256, the exact sharp diagonal comparison and its AP4 and AP8 signed quadratic extensions have a balanced positive subspace of dimension at least N-1. Thus no fixed number of possibly rate-dependent radial probes can absorb these quadratic forms with diagonal coefficient at most one as r tends to one.",
+          "verification_note": "On the annulus [1,2], the Gaussian-angle row loss is greater than sqrt(d)/256. The first N Dirichlet sines have Laguerre dissipation bounded by 55dN^2. The added AP4 and AP8 pair costs have a controlled Dirichlet form.",
+          "state": "proved",
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "evidence": [],
+          "checker": null,
+          "artifact_hash": null
+        },
+        {
+          "id": "PIS-THREE-CELL-SIGNED-TAYLOR-WIDTH-BASIN-23-25",
+          "title": "Continuous aligned-arc width basin through .920",
+          "canonical_source": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
+          "scope": "The exact aligned-arc gain is strictly negative unless the widths are constant equal, for every ordinary balanced width profile satisfying essential sup_{t,i}|p_i-1/3|<=.08 on the whole [.892,.920] band. The width cap is .10 at .920 and .04 at .950 in separate point tests.",
+          "verification_note": "All 56 directed correlation slabs and both points replay with total signed operator cap .999. This establishes a pointwise width basin. No implication from small moments to the width hypothesis is used.",
+          "state": "proved",
+          "proof_type": "Analytic comparison and directed Arb replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "evidence": [
+            "plurality-stability/check_three_cell_high_aligned_hermite.py"
+          ],
+          "checker": "plurality-stability/check_three_cell_signed_taylor_width_basin.py",
+          "artifact_hash": "sha256:58f8f90b0a307e138a5f3da87d61041d5043bb2802134246c55e47d8604d5f0f",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_signed_taylor_width_basin.py --workers 2"
+          ],
+          "bounds": [
+            {
+              "quantity": "Uniform pointwise circular-width radius for strict aligned comparison",
+              "sense": "lower",
+              "expression": "2/25",
+              "domain": "Balanced three-cell widths at every r in [223/250,23/25]."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-HALF-WIDTH-ANGULAR-COMPATIBILITY",
+          "title": "Two-harmonic angular compatibility through the half-width boundary",
+          "canonical_source": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
+          "scope": "For actual angular slices, GAC28 controls the complex second harmonic by the first moment deficit. When the two widths of every matched label stay on the same side of one half, the two-mode extraction uses K<=8/3, including absent labels and exact half-widths. A phase-sensitive bound also covers selected crossing pairs. For all widths at most one half, one common extracted radial kernel pays both the shared block cost and the remaining pair loss.",
+          "verification_note": "Directed joint first-mode replay on the matched positive aligned-arc profiles at .9613 and .963 gives ordinary stability deficits above 6.57e-6 and 1.10e-5, respectively. These are exclusions of the two specified profiles and every angular realization.",
+          "state": "proved",
+          "proof_type": "Analytic comparison and directed Arb replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "evidence": [
+            "plurality-stability/check_three_cell_equal_pair_aligned.py",
+            "plurality-stability/three_cell_equal_pair_aligned_inputs.json",
+            "plurality-stability/three_cell_equal_pair_aligned_refined_inputs.json"
+          ],
+          "checker": "plurality-stability/check_three_cell_block_angular_caps.py",
+          "artifact_hash": "sha256:909509032dcdde33a9ae5f2068bbb326c34266084d36dd9e8aa1bade65a79ec0",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_block_angular_caps.py --boundary-safe",
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_equal_pair_aligned.py --boundary-safe --refined",
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_equal_pair_aligned.py --boundary-safe"
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-COMPATIBLE-ADVERSE-PROFILE-BANDS-095-097",
+          "title": "Continuous ordinary-partition exclusion around both high-rate aligned profiles",
+          "canonical_source": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
+          "scope": "For every r in [.95,.97], every balanced ordinary three-cell partition whose radial width profile is within integrated label L1 distance 6e-7 of either stored adverse aligned-arc profile is strictly suboptimal. Includes all exact angular realizations of the two anchor profiles with ordinary deficit above 6.1e-7.",
+          "verification_note": "A common first-mode budget on each of two rate bands pays both the rank-one shared loss and pairwise loss. A directed same-profile noise-coordinate chord covers all 16 closed slabs for each profile. Exact circlewise mass repair extends the anchor comparison to its stated width neighborhood.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_boundary_angular_fixed_bands.py",
+          "artifact_hash": "sha256:f2cd1e90999419552fef6130aeecf76be9e150b9abc9039f41e6e4e03876650f",
+          "evidence": [
+            "plurality-stability/check_three_cell_equal_pair_aligned.py",
+            "plurality-stability/check_three_cell_compatible_polar.py",
+            "plurality-stability/three_cell_equal_pair_aligned_inputs.json",
+            "plurality-stability/three_cell_equal_pair_aligned_refined_inputs.json"
+          ],
+          "proof_type": "Analytic comparison and directed Arb replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_boundary_angular_fixed_bands.py"
           ]
         }
       ],
@@ -357120,7 +357313,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-            "sha256": "12e8665b231e9cc3e62b6095d5e0502365a3f4dbc98c5c88b5303195df9a2fb0",
+            "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
             "locator": "GAC1-GAC13: exact shared-radius angular loss and a global hierarchy with uniform all-amplitude error; final sign remains open"
           },
           {
@@ -357675,7 +357868,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-            "sha256": "12e8665b231e9cc3e62b6095d5e0502365a3f4dbc98c5c88b5303195df9a2fb0",
+            "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
             "locator": "GAC7. First- and second-harmonic bounds on aligned-arc obstructions"
           },
           {
@@ -357695,7 +357888,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-            "sha256": "12e8665b231e9cc3e62b6095d5e0502365a3f4dbc98c5c88b5303195df9a2fb0",
+            "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
             "locator": "GAC8. Optimized monotone angular remainder"
           },
           {
@@ -358200,7 +358393,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-            "sha256": "12e8665b231e9cc3e62b6095d5e0502365a3f4dbc98c5c88b5303195df9a2fb0",
+            "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
             "locator": "Exact first-mode pairing on a wider mass cube, GAC24–GAC25"
           },
           {
@@ -358545,27 +358738,27 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-            "sha256": "fcec5f4aca8d083df84132558fc6ed739dc560807e3dc7df57b8ffe1f7c8cee2",
+            "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
             "locator": "A fixed two-probe radial comparison"
           },
           {
             "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-            "sha256": "fcec5f4aca8d083df84132558fc6ed739dc560807e3dc7df57b8ffe1f7c8cee2",
+            "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
             "locator": "The exact sharp row requires more than one probe"
           },
           {
             "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-            "sha256": "fcec5f4aca8d083df84132558fc6ed739dc560807e3dc7df57b8ffe1f7c8cee2",
+            "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
             "locator": "Signed Hermite comparison near equal widths"
           },
           {
             "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-            "sha256": "fcec5f4aca8d083df84132558fc6ed739dc560807e3dc7df57b8ffe1f7c8cee2",
+            "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
             "locator": "Uniform local comparison with arbitrary widths"
           },
           {
             "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-            "sha256": "fcec5f4aca8d083df84132558fc6ed739dc560807e3dc7df57b8ffe1f7c8cee2",
+            "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
             "locator": "Coupling two angular variances to the radial variance"
           },
           {
@@ -358605,17 +358798,17 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SHARP_ALIGNED_PAIR.md",
-            "sha256": "4a3212b8b6a7b4695006d058f1100c82dc99601f96ed7ceaa52134902f9b0d48",
+            "sha256": "bdb358b92b3026f718972427b7b2ee743f1795fc7073cbd17c8c3df56d483781",
             "locator": "Separate the midpoint and the difference"
           },
           {
             "path": "plurality-stability/THREE_CELL_SHARP_ALIGNED_PAIR.md",
-            "sha256": "4a3212b8b6a7b4695006d058f1100c82dc99601f96ed7ceaa52134902f9b0d48",
+            "sha256": "bdb358b92b3026f718972427b7b2ee743f1795fc7073cbd17c8c3df56d483781",
             "locator": "A midpoint reserve from an angular tangent"
           },
           {
             "path": "plurality-stability/THREE_CELL_SHARP_ALIGNED_PAIR.md",
-            "sha256": "4a3212b8b6a7b4695006d058f1100c82dc99601f96ed7ceaa52134902f9b0d48",
+            "sha256": "bdb358b92b3026f718972427b7b2ee743f1795fc7073cbd17c8c3df56d483781",
             "locator": "Directed reduction to one radial probe"
           },
           {
@@ -361840,7 +362033,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-            "sha256": "12e8665b231e9cc3e62b6095d5e0502365a3f4dbc98c5c88b5303195df9a2fb0",
+            "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
             "locator": "GAC6. Positive polar features with an explicit compatibility hierarchy; Priced support on a distant moment body"
           },
           {
@@ -361855,7 +362048,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-            "sha256": "12e8665b231e9cc3e62b6095d5e0502365a3f4dbc98c5c88b5303195df9a2fb0",
+            "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
             "locator": "A wider radial weight and the two retained shell profiles; Retaining two positive mode deficits near equal widths"
           },
           {
@@ -363585,7 +363778,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-            "sha256": "12e8665b231e9cc3e62b6095d5e0502365a3f4dbc98c5c88b5303195df9a2fb0",
+            "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
             "locator": "Exact first-mode pairing on a wider mass cube, GAC24–GAC25"
           },
           {
@@ -363940,27 +364133,27 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-            "sha256": "fcec5f4aca8d083df84132558fc6ed739dc560807e3dc7df57b8ffe1f7c8cee2",
+            "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
             "locator": "A fixed two-probe radial comparison"
           },
           {
             "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-            "sha256": "fcec5f4aca8d083df84132558fc6ed739dc560807e3dc7df57b8ffe1f7c8cee2",
+            "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
             "locator": "The exact sharp row requires more than one probe"
           },
           {
             "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-            "sha256": "fcec5f4aca8d083df84132558fc6ed739dc560807e3dc7df57b8ffe1f7c8cee2",
+            "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
             "locator": "Signed Hermite comparison near equal widths"
           },
           {
             "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-            "sha256": "fcec5f4aca8d083df84132558fc6ed739dc560807e3dc7df57b8ffe1f7c8cee2",
+            "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
             "locator": "Uniform local comparison with arbitrary widths"
           },
           {
             "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-            "sha256": "fcec5f4aca8d083df84132558fc6ed739dc560807e3dc7df57b8ffe1f7c8cee2",
+            "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
             "locator": "Coupling two angular variances to the radial variance"
           },
           {
@@ -364000,17 +364193,17 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SHARP_ALIGNED_PAIR.md",
-            "sha256": "4a3212b8b6a7b4695006d058f1100c82dc99601f96ed7ceaa52134902f9b0d48",
+            "sha256": "bdb358b92b3026f718972427b7b2ee743f1795fc7073cbd17c8c3df56d483781",
             "locator": "Separate the midpoint and the difference"
           },
           {
             "path": "plurality-stability/THREE_CELL_SHARP_ALIGNED_PAIR.md",
-            "sha256": "4a3212b8b6a7b4695006d058f1100c82dc99601f96ed7ceaa52134902f9b0d48",
+            "sha256": "bdb358b92b3026f718972427b7b2ee743f1795fc7073cbd17c8c3df56d483781",
             "locator": "A midpoint reserve from an angular tangent"
           },
           {
             "path": "plurality-stability/THREE_CELL_SHARP_ALIGNED_PAIR.md",
-            "sha256": "4a3212b8b6a7b4695006d058f1100c82dc99601f96ed7ceaa52134902f9b0d48",
+            "sha256": "bdb358b92b3026f718972427b7b2ee743f1795fc7073cbd17c8c3df56d483781",
             "locator": "Directed reduction to one radial probe"
           },
           {
@@ -574449,7 +574642,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-          "sha256": "12e8665b231e9cc3e62b6095d5e0502365a3f4dbc98c5c88b5303195df9a2fb0",
+          "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
           "locator": "GAC1-GAC9: shared rank-one loss, realizable cap supports, exact disk optimization, strict three-type loss and robust all-amplitude extension"
         },
         "dependency_coverage": "partial"
@@ -574464,7 +574657,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-          "sha256": "12e8665b231e9cc3e62b6095d5e0502365a3f4dbc98c5c88b5303195df9a2fb0",
+          "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
           "locator": "GAC10-GAC13 and GAC5: global two-field envelope, uniform all-profile remainder estimate and finite angular slice complexity"
         },
         "dependency_coverage": "partial"
@@ -591558,7 +591751,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-          "sha256": "12e8665b231e9cc3e62b6095d5e0502365a3f4dbc98c5c88b5303195df9a2fb0",
+          "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
           "locator": "GAC6. Positive polar features with an explicit compatibility hierarchy; Priced support on a distant moment body"
         }
       },
@@ -591574,7 +591767,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-          "sha256": "12e8665b231e9cc3e62b6095d5e0502365a3f4dbc98c5c88b5303195df9a2fb0",
+          "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
           "locator": "GAC7. First- and second-harmonic bounds on aligned-arc obstructions"
         }
       },
@@ -591721,7 +591914,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-          "sha256": "12e8665b231e9cc3e62b6095d5e0502365a3f4dbc98c5c88b5303195df9a2fb0",
+          "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
           "locator": "GAC8. Optimized monotone angular remainder"
         }
       },
@@ -591736,7 +591929,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-          "sha256": "12e8665b231e9cc3e62b6095d5e0502365a3f4dbc98c5c88b5303195df9a2fb0",
+          "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
           "locator": "A wider radial weight and the two retained shell profiles; Retaining two positive mode deficits near equal widths"
         }
       },
@@ -598356,7 +598549,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-          "sha256": "12e8665b231e9cc3e62b6095d5e0502365a3f4dbc98c5c88b5303195df9a2fb0",
+          "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
           "locator": "Exact first-mode pairing on a wider mass cube, GAC24–GAC25"
         }
       },
@@ -599615,7 +599808,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-          "sha256": "fcec5f4aca8d083df84132558fc6ed739dc560807e3dc7df57b8ffe1f7c8cee2",
+          "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
           "locator": "A fixed two-probe radial comparison"
         }
       },
@@ -599629,7 +599822,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-          "sha256": "fcec5f4aca8d083df84132558fc6ed739dc560807e3dc7df57b8ffe1f7c8cee2",
+          "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
           "locator": "The exact sharp row requires more than one probe"
         }
       },
@@ -599643,7 +599836,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-          "sha256": "fcec5f4aca8d083df84132558fc6ed739dc560807e3dc7df57b8ffe1f7c8cee2",
+          "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
           "locator": "Signed Hermite comparison near equal widths"
         }
       },
@@ -599659,7 +599852,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-          "sha256": "fcec5f4aca8d083df84132558fc6ed739dc560807e3dc7df57b8ffe1f7c8cee2",
+          "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
           "locator": "Uniform local comparison with arbitrary widths"
         }
       },
@@ -599673,7 +599866,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-          "sha256": "fcec5f4aca8d083df84132558fc6ed739dc560807e3dc7df57b8ffe1f7c8cee2",
+          "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
           "locator": "Coupling two angular variances to the radial variance"
         }
       },
@@ -599792,7 +599985,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SHARP_ALIGNED_PAIR.md",
-          "sha256": "4a3212b8b6a7b4695006d058f1100c82dc99601f96ed7ceaa52134902f9b0d48",
+          "sha256": "bdb358b92b3026f718972427b7b2ee743f1795fc7073cbd17c8c3df56d483781",
           "locator": "Separate the midpoint and the difference"
         }
       },
@@ -599806,7 +599999,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SHARP_ALIGNED_PAIR.md",
-          "sha256": "4a3212b8b6a7b4695006d058f1100c82dc99601f96ed7ceaa52134902f9b0d48",
+          "sha256": "bdb358b92b3026f718972427b7b2ee743f1795fc7073cbd17c8c3df56d483781",
           "locator": "A midpoint reserve from an angular tangent"
         }
       },
@@ -599820,7 +600013,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SHARP_ALIGNED_PAIR.md",
-          "sha256": "4a3212b8b6a7b4695006d058f1100c82dc99601f96ed7ceaa52134902f9b0d48",
+          "sha256": "bdb358b92b3026f718972427b7b2ee743f1795fc7073cbd17c8c3df56d483781",
           "locator": "Directed reduction to one radial probe"
         }
       },
@@ -602984,7 +603177,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-          "sha256": "12e8665b231e9cc3e62b6095d5e0502365a3f4dbc98c5c88b5303195df9a2fb0",
+          "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
           "locator": "GAC26–GAC27, covariance and one-cut replay for both retained obstructions"
         }
       },
@@ -603013,8 +603206,8 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_ORBIT_POSTERIOR_CALIBRATION.md",
-          "sha256": "151aec4bb6b362cbda5cd73ca7368a92cb9651ccb7234c8ed88421ce44f217e1",
-          "locator": "OP1–OP5, posterior transportation with the same cyclic trace and two signed regret terms"
+          "sha256": "eb96d8d5121a89727538eb9dc9b7f8dd23176f09709a34d63b77ad40d23bf9b9",
+          "locator": "OP1–OP6, shared trace, signed regret and the Gaussian-shell density bound"
         }
       },
       {
@@ -603032,6 +603225,125 @@
           "path": "plurality-stability/THREE_CELL_D900_EXTERIOR_0892.md",
           "sha256": "d470a1ae75dc2e89eef1a0dd3d07b29e9415c882117bb0e37138aa156d637c71",
           "locator": "Exact full-tree cover with oriented mixed endpoint prices, squared-rate chords, a joint logarithmic chord and the matching inner ball"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-WIDE-SHARP-RADIAL-COMPRESSION",
+        "premises": [
+          "PIS-THREE-CELL-SHARP-ANGULAR-DIAGONAL"
+        ],
+        "conclusion": "PIS-THREE-CELL-WIDE-SHARP-RADIAL-COMPRESSION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
+          "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
+          "locator": "HR1 and the fixed probes on the three wide bands"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-FIXED-D900-RADIAL-THROUGH-23-25",
+        "premises": [
+          "PIS-THREE-CELL-SHARP-ANGULAR-DIAGONAL",
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+        ],
+        "conclusion": "PIS-THREE-CELL-FIXED-D900-RADIAL-THROUGH-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
+          "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
+          "locator": "Retaining the D900 price coordinate and its inverse-Gram test"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-NULL-AP4-OBSTRUCTION-19-20",
+        "premises": [
+          "PIS-THREE-CELL-SHARP-ALIGNED-PAIR-DIFFERENCE"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-NULL-AP4-OBSTRUCTION-19-20",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SHARP_ALIGNED_PAIR.md",
+          "sha256": "bdb358b92b3026f718972427b7b2ee743f1795fc7073cbd17c8c3df56d483781",
+          "locator": "The fixed D900 direction at r=19/20"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-PURITY-ADJUSTED-PAIRED-D900-19-20",
+        "premises": [
+          "PIS-THREE-CELL-ALIGNED-PAIR-ONE-PROBE-088-095",
+          "PIS-THREE-CELL-SHARP-ALIGNED-PAIR-DIFFERENCE"
+        ],
+        "conclusion": "PIS-THREE-CELL-PURITY-ADJUSTED-PAIRED-D900-19-20",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SHARP_ALIGNED_PAIR.md",
+          "sha256": "bdb358b92b3026f718972427b7b2ee743f1795fc7073cbd17c8c3df56d483781",
+          "locator": "AP8 and directed fixed-D900 coercivity at alpha=3/10"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-DIVERGENT-SHARP-RADIAL-RANK",
+        "premises": [
+          "PIS-THREE-CELL-SHARP-ANGULAR-DIAGONAL",
+          "PIS-THREE-CELL-SHARP-ALIGNED-PAIR-DIFFERENCE",
+          "PIS-THREE-CELL-PURITY-ADJUSTED-PAIRED-D900-19-20"
+        ],
+        "conclusion": "PIS-THREE-CELL-DIVERGENT-SHARP-RADIAL-RANK",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
+          "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
+          "locator": "The radial rank must grow towards one"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-SIGNED-TAYLOR-WIDTH-BASIN-23-25",
+        "premises": [
+          "PIS-THREE-CELL-SIGNED-HERMITE-WIDTH-COMPARISON-088-095"
+        ],
+        "conclusion": "PIS-THREE-CELL-SIGNED-TAYLOR-WIDTH-BASIN-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
+          "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
+          "locator": "Wider pointwise-width basins through .92, signed Taylor mixture"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-HALF-WIDTH-ANGULAR-COMPATIBILITY",
+        "premises": [
+          "PIS-THREE-CELL-BLOCK-COVARIANCE-ANGULAR-LOSS",
+          "PIS-THREE-CELL-OPTIMIZED-ANGULAR-REMAINDER",
+          "PIS-THREE-CELL-GLOBAL-TWO-MODE-MATRIX-AND-POLAR-BOUND"
+        ],
+        "conclusion": "PIS-THREE-CELL-HALF-WIDTH-ANGULAR-COMPATIBILITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
+          "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
+          "locator": "GAC28--GAC30 and the common radial block budget"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-COMPATIBLE-ADVERSE-PROFILE-BANDS-095-097",
+        "premises": [
+          "PIS-THREE-CELL-HALF-WIDTH-ANGULAR-COMPATIBILITY",
+          "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION"
+        ],
+        "conclusion": "PIS-THREE-CELL-COMPATIBLE-ADVERSE-PROFILE-BANDS-095-097",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
+          "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
+          "locator": "Continuous comparison of the two stored adverse width profiles and the L1 neighborhoods"
         }
       }
     ],
@@ -928960,7 +929272,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-          "sha256": "12e8665b231e9cc3e62b6095d5e0502365a3f4dbc98c5c88b5303195df9a2fb0",
+          "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-GLOBAL-FIRST-MOMENT-COMPATIBILITY",
@@ -928970,7 +929282,9 @@
             "PIS-THREE-CELL-OPTIMIZED-ANGULAR-REMAINDER",
             "PIS-THREE-CELL-OPTIMIZED-ANGULAR-PROFILE-EXCLUSIONS",
             "PIS-THREE-CELL-WIDE-CUBE-EXACT-FIRST-MODE-PAIRING",
-            "PIS-THREE-CELL-BLOCK-COVARIANCE-ANGULAR-LOSS"
+            "PIS-THREE-CELL-BLOCK-COVARIANCE-ANGULAR-LOSS",
+            "PIS-THREE-CELL-HALF-WIDTH-ANGULAR-COMPATIBILITY",
+            "PIS-THREE-CELL-COMPATIBLE-ADVERSE-PROFILE-BANDS-095-097"
           ],
           "dependencies": [
             "EXT-PIS-CIRCULAR-REARRANGEMENT",
@@ -928981,7 +929295,10 @@
             "PIS-THREE-CELL-GLOBAL-TWO-MODE-MATRIX-AND-POLAR-BOUND",
             "PIS-THREE-CELL-CERTIFIED-TWO-MODE-CUBE-AND-AMPLITUDE-AT-THREE-FIFTHS",
             "PIS-THREE-CELL-SHARED-FIRST-MOMENT-CRITERION-FAILURE-AT-99-100",
-            "PIS-THREE-CELL-OPTIMIZED-ANGULAR-REMAINDER"
+            "PIS-THREE-CELL-OPTIMIZED-ANGULAR-REMAINDER",
+            "PIS-THREE-CELL-BLOCK-COVARIANCE-ANGULAR-LOSS",
+            "PIS-THREE-CELL-HALF-WIDTH-ANGULAR-COMPATIBILITY",
+            "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
@@ -948305,12 +948622,15 @@
           "sha256": "cb11c56ad087831d06e2676e9dfd0d1a9d50e60e1ad16f0a5e3d302de5528c12",
           "role": "evidence",
           "claims": [
-            "PIS-THREE-CELL-DIRECTED-ALIGNED-ARC-OBSTRUCTIONS-AND-ANGULAR-LOSS"
+            "PIS-THREE-CELL-DIRECTED-ALIGNED-ARC-OBSTRUCTIONS-AND-ANGULAR-LOSS",
+            "PIS-THREE-CELL-COMPATIBLE-ADVERSE-PROFILE-BANDS-095-097"
           ],
           "dependencies": [
             "PIS-THREE-CELL-EXACT-POLAR-MOMENT-HIERARCHY",
             "PIS-THREE-CELL-GLOBAL-FIRST-MOMENT-COMPATIBILITY",
-            "PIS-THREE-CELL-GLOBAL-TWO-MODE-MATRIX-AND-POLAR-BOUND"
+            "PIS-THREE-CELL-GLOBAL-TWO-MODE-MATRIX-AND-POLAR-BOUND",
+            "PIS-THREE-CELL-HALF-WIDTH-ANGULAR-COMPATIBILITY",
+            "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
@@ -962254,15 +962574,21 @@
         },
         {
           "path": "plurality-stability/check_three_cell_equal_pair_aligned.py",
-          "sha256": "5d0631178aa92a5228712e46dc26d7b33c41090f45b1556722f22a8e4e9a3956",
+          "sha256": "69ed01dbb7ecaaba3753f727891fd64f17254b09402a095109100252613013e9",
           "role": "evidence",
           "claims": [
-            "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION"
+            "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION",
+            "PIS-THREE-CELL-HALF-WIDTH-ANGULAR-COMPATIBILITY",
+            "PIS-THREE-CELL-COMPATIBLE-ADVERSE-PROFILE-BANDS-095-097"
           ],
           "dependencies": [
             "PIS-THREE-CELL-EXACT-POLAR-MOMENT-HIERARCHY",
             "PIS-THREE-CELL-EXACT-SHARED-FIRST-MOMENT-WITH-TWO-EQUAL-CIRCULAR-MASSES",
-            "PIS-THREE-CELL-OPTIMIZED-ANGULAR-REMAINDER"
+            "PIS-THREE-CELL-OPTIMIZED-ANGULAR-REMAINDER",
+            "PIS-THREE-CELL-BLOCK-COVARIANCE-ANGULAR-LOSS",
+            "PIS-THREE-CELL-GLOBAL-TWO-MODE-MATRIX-AND-POLAR-BOUND",
+            "PIS-THREE-CELL-HALF-WIDTH-ANGULAR-COMPATIBILITY",
+            "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
@@ -962276,12 +962602,18 @@
           "sha256": "c039690d3e1268f79dfdf6ade6b3a0806c175bcd1cb512b89b618acaeaa3d9b3",
           "role": "evidence",
           "claims": [
-            "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION"
+            "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION",
+            "PIS-THREE-CELL-HALF-WIDTH-ANGULAR-COMPATIBILITY",
+            "PIS-THREE-CELL-COMPATIBLE-ADVERSE-PROFILE-BANDS-095-097"
           ],
           "dependencies": [
             "PIS-THREE-CELL-EXACT-POLAR-MOMENT-HIERARCHY",
             "PIS-THREE-CELL-EXACT-SHARED-FIRST-MOMENT-WITH-TWO-EQUAL-CIRCULAR-MASSES",
-            "PIS-THREE-CELL-OPTIMIZED-ANGULAR-REMAINDER"
+            "PIS-THREE-CELL-OPTIMIZED-ANGULAR-REMAINDER",
+            "PIS-THREE-CELL-BLOCK-COVARIANCE-ANGULAR-LOSS",
+            "PIS-THREE-CELL-GLOBAL-TWO-MODE-MATRIX-AND-POLAR-BOUND",
+            "PIS-THREE-CELL-HALF-WIDTH-ANGULAR-COMPATIBILITY",
+            "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
@@ -962718,12 +963050,18 @@
           "sha256": "17c5e1cfc7fe542e8a941c64f87d61b6106dd68d2698712f0cc404db92034ccb",
           "role": "evidence",
           "claims": [
-            "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION"
+            "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION",
+            "PIS-THREE-CELL-HALF-WIDTH-ANGULAR-COMPATIBILITY",
+            "PIS-THREE-CELL-COMPATIBLE-ADVERSE-PROFILE-BANDS-095-097"
           ],
           "dependencies": [
             "PIS-THREE-CELL-EXACT-POLAR-MOMENT-HIERARCHY",
             "PIS-THREE-CELL-EXACT-SHARED-FIRST-MOMENT-WITH-TWO-EQUAL-CIRCULAR-MASSES",
-            "PIS-THREE-CELL-OPTIMIZED-ANGULAR-REMAINDER"
+            "PIS-THREE-CELL-OPTIMIZED-ANGULAR-REMAINDER",
+            "PIS-THREE-CELL-BLOCK-COVARIANCE-ANGULAR-LOSS",
+            "PIS-THREE-CELL-GLOBAL-TWO-MODE-MATRIX-AND-POLAR-BOUND",
+            "PIS-THREE-CELL-HALF-WIDTH-ANGULAR-COMPATIBILITY",
+            "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
@@ -964664,7 +965002,9 @@
             "PIS-THREE-CELL-DIRECTED-FIXED-PAIR-LOCAL-BALL-088-090",
             "PIS-THREE-CELL-ALIGNED-PAIR-ONE-PROBE-088-095",
             "PIS-THREE-CELL-DIRECTED-JOINT-GRAM-LOCAL-BALL-088-090",
-            "PIS-THREE-CELL-NORMALIZED-SINE-PRICE-REGIONS-090"
+            "PIS-THREE-CELL-NORMALIZED-SINE-PRICE-REGIONS-090",
+            "PIS-THREE-CELL-WIDE-SHARP-RADIAL-COMPRESSION",
+            "PIS-THREE-CELL-FIXED-D900-RADIAL-THROUGH-23-25"
           ],
           "dependencies": [
             "PIS-THREE-CELL-SHARP-ANGULAR-DIAGONAL",
@@ -964699,7 +965039,8 @@
             "PIS-THREE-CELL-DIRECTED-JOINT-MOMENT-BALL-095",
             "PIS-THREE-CELL-SHARP-ALIGNED-PAIR-DIFFERENCE",
             "PIS-THREE-CELL-DIRECTED-FIXED-PAIR-LOCAL-BALL-088-090",
-            "PIS-THREE-CELL-DIRECTED-HIGH-RATE-JOINT-PHASE-MOMENT-REGIONS"
+            "PIS-THREE-CELL-DIRECTED-HIGH-RATE-JOINT-PHASE-MOMENT-REGIONS",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -964731,7 +965072,10 @@
             "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-4401-5000",
             "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-8803-10000",
             "PIS-THREE-CELL-D875-MULTIPHASE-INNER-0881",
-            "PIS-THREE-CELL-D875-RELATIVE-INNER-JOIN-0881"
+            "PIS-THREE-CELL-D875-RELATIVE-INNER-JOIN-0881",
+            "PIS-THREE-CELL-FIXED-D900-RADIAL-THROUGH-23-25",
+            "PIS-THREE-CELL-D900-NULL-AP4-OBSTRUCTION-19-20",
+            "PIS-THREE-CELL-PURITY-ADJUSTED-PAIRED-D900-19-20"
           ],
           "dependencies": [
             "PIS-THREE-CELL-SHARP-ANGULAR-DIAGONAL",
@@ -964758,7 +965102,10 @@
             "PIS-THREE-CELL-D875-ANGULAR-CHORD-088",
             "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-8803-10000",
             "PIS-THREE-CELL-RADIAL-ANGULAR-PRICE-RELATIVE-INNER-BAND",
-            "PIS-THREE-CELL-D875-MULTIPHASE-INNER-0881"
+            "PIS-THREE-CELL-D875-MULTIPHASE-INNER-0881",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250",
+            "PIS-THREE-CELL-SHARP-ALIGNED-PAIR-DIFFERENCE",
+            "PIS-THREE-CELL-ALIGNED-PAIR-ONE-PROBE-088-095"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -965542,20 +965889,27 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
-          "sha256": "fcec5f4aca8d083df84132558fc6ed739dc560807e3dc7df57b8ffe1f7c8cee2",
+          "sha256": "c347dc51764cf53f70dfdf4e16f0073834e8a466c3fe5bca84f237669bf3d9ee",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-FIXED-TWO-PROBE-RADIAL-088-095",
             "PIS-THREE-CELL-SHARP-DIAGONAL-RANK-ONE-OBSTRUCTION-095",
             "PIS-THREE-CELL-SIGNED-HERMITE-WIDTH-COMPARISON-088-095",
             "PIS-THREE-CELL-FIXED-PAIR-LOCAL-NEIGHBORHOOD-088-095",
-            "PIS-THREE-CELL-TWO-HARMONIC-RADIAL-VARIANCE-COUPLING"
+            "PIS-THREE-CELL-TWO-HARMONIC-RADIAL-VARIANCE-COUPLING",
+            "PIS-THREE-CELL-WIDE-SHARP-RADIAL-COMPRESSION",
+            "PIS-THREE-CELL-FIXED-D900-RADIAL-THROUGH-23-25",
+            "PIS-THREE-CELL-DIVERGENT-SHARP-RADIAL-RANK",
+            "PIS-THREE-CELL-SIGNED-TAYLOR-WIDTH-BASIN-23-25"
           ],
           "dependencies": [
             "PIS-THREE-CELL-SHARP-ANGULAR-DIAGONAL",
             "PIS-THREE-CELL-EXACT-ALIGNED-LOCAL-THROUGH-17-20",
             "PIS-THREE-CELL-FIXED-TWO-PROBE-RADIAL-088-095",
-            "PIS-THREE-CELL-SIGNED-HERMITE-WIDTH-COMPARISON-088-095"
+            "PIS-THREE-CELL-SIGNED-HERMITE-WIDTH-COMPARISON-088-095",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250",
+            "PIS-THREE-CELL-SHARP-ALIGNED-PAIR-DIFFERENCE",
+            "PIS-THREE-CELL-PURITY-ADJUSTED-PAIRED-D900-19-20"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -965654,7 +966008,8 @@
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-SIGNED-HERMITE-WIDTH-COMPARISON-088-095",
-            "PIS-THREE-CELL-FIXED-PAIR-LOCAL-NEIGHBORHOOD-088-095"
+            "PIS-THREE-CELL-FIXED-PAIR-LOCAL-NEIGHBORHOOD-088-095",
+            "PIS-THREE-CELL-SIGNED-TAYLOR-WIDTH-BASIN-23-25"
           ],
           "dependencies": [
             "PIS-THREE-CELL-EXACT-ALIGNED-LOCAL-THROUGH-17-20",
@@ -966072,16 +966427,19 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_SHARP_ALIGNED_PAIR.md",
-          "sha256": "4a3212b8b6a7b4695006d058f1100c82dc99601f96ed7ceaa52134902f9b0d48",
+          "sha256": "bdb358b92b3026f718972427b7b2ee743f1795fc7073cbd17c8c3df56d483781",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-SHARP-ALIGNED-PAIR-DIFFERENCE",
             "PIS-THREE-CELL-ALIGNED-PAIR-MIDPOINT-TANGENT-RESERVE",
-            "PIS-THREE-CELL-ALIGNED-PAIR-ONE-PROBE-088-095"
+            "PIS-THREE-CELL-ALIGNED-PAIR-ONE-PROBE-088-095",
+            "PIS-THREE-CELL-D900-NULL-AP4-OBSTRUCTION-19-20",
+            "PIS-THREE-CELL-PURITY-ADJUSTED-PAIRED-D900-19-20"
           ],
           "dependencies": [
             "PIS-THREE-CELL-SHARP-ANGULAR-DIAGONAL",
-            "PIS-THREE-CELL-SHARP-ALIGNED-PAIR-DIFFERENCE"
+            "PIS-THREE-CELL-SHARP-ALIGNED-PAIR-DIFFERENCE",
+            "PIS-THREE-CELL-ALIGNED-PAIR-ONE-PROBE-088-095"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -966148,7 +966506,7 @@
         },
         {
           "path": "plurality-stability/check_three_cell_sharp_aligned_pair.py",
-          "sha256": "b1870c4fa936bf173a3e49abe61b5ef3181ed3c10472bf5008df1e7af690a335",
+          "sha256": "9dfcc57d35375c6e0fbcedacc2a6cbac32bd7af0d3404ac692a9debfcde9718e",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-ALIGNED-PAIR-ONE-PROBE-088-095",
@@ -966161,7 +966519,8 @@
             "PIS-THREE-CELL-MODERATE-RADIAL-MOMENT-TUBE",
             "PIS-THREE-CELL-FRECHET-WIDTH-COHERENCE",
             "PIS-THREE-CELL-COMPATIBLE-SPARSE-CORE-096",
-            "PIS-THREE-CELL-COMPATIBLE-SPARSE-CORE-097"
+            "PIS-THREE-CELL-COMPATIBLE-SPARSE-CORE-097",
+            "PIS-THREE-CELL-PURITY-ADJUSTED-PAIRED-D900-19-20"
           ],
           "dependencies": [
             "PIS-THREE-CELL-SHARP-ALIGNED-PAIR-DIFFERENCE",
@@ -972388,12 +972747,18 @@
           "sha256": "41b66fe006887ec93da29cf58bfe97158e4cebc4870c86939085732e121c12a6",
           "role": "evidence",
           "claims": [
-            "PIS-THREE-CELL-D900-CONTINUOUS-INNER-0888"
+            "PIS-THREE-CELL-D900-CONTINUOUS-INNER-0888",
+            "PIS-THREE-CELL-FIXED-D900-RADIAL-THROUGH-23-25",
+            "PIS-THREE-CELL-PURITY-ADJUSTED-PAIRED-D900-19-20"
           ],
           "dependencies": [
             "PIS-THREE-CELL-D875-D900-ADVERSE-OVERLAP",
             "PIS-THREE-CELL-D875-ADAPTIVE-INNER-0884",
-            "PIS-THREE-CELL-SQUARED-RATE-HERMITE-CHORD"
+            "PIS-THREE-CELL-SQUARED-RATE-HERMITE-CHORD",
+            "PIS-THREE-CELL-SHARP-ANGULAR-DIAGONAL",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250",
+            "PIS-THREE-CELL-ALIGNED-PAIR-ONE-PROBE-088-095",
+            "PIS-THREE-CELL-SHARP-ALIGNED-PAIR-DIFFERENCE"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -972900,7 +973265,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_ORBIT_POSTERIOR_CALIBRATION.md",
-          "sha256": "151aec4bb6b362cbda5cd73ca7368a92cb9651ccb7234c8ed88421ce44f217e1",
+          "sha256": "eb96d8d5121a89727538eb9dc9b7f8dd23176f09709a34d63b77ad40d23bf9b9",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-CYCLIC-ORBIT-POSTERIOR-CALIBRATION"
@@ -972913,18 +973278,22 @@
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
           ],
           "statements": [],
-          "explanation": "OP1–OP5, common posterior matrix, exact trace and the binary transport formula."
+          "explanation": "OP1–OP6, exact score trace and row and column quotas, conditional quantile bound, shell-density refinement and convex transportation minimum. The matched .905 test is numerical."
         },
         {
           "path": "plurality-stability/check_three_cell_block_angular_caps.py",
-          "sha256": "8c29eb1a952f8eb120d15fd6e981f563aab539a0e788a7971bb47da0b36076cd",
+          "sha256": "909509032dcdde33a9ae5f2068bbb326c34266084d36dd9e8aa1bade65a79ec0",
           "role": "evidence",
           "claims": [
-            "PIS-THREE-CELL-BLOCK-COVARIANCE-ANGULAR-LOSS"
+            "PIS-THREE-CELL-BLOCK-COVARIANCE-ANGULAR-LOSS",
+            "PIS-THREE-CELL-HALF-WIDTH-ANGULAR-COMPATIBILITY"
           ],
           "dependencies": [
             "PIS-THREE-CELL-GLOBAL-FIRST-MOMENT-COMPATIBILITY",
-            "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION"
+            "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION",
+            "PIS-THREE-CELL-BLOCK-COVARIANCE-ANGULAR-LOSS",
+            "PIS-THREE-CELL-OPTIMIZED-ANGULAR-REMAINDER",
+            "PIS-THREE-CELL-GLOBAL-TWO-MODE-MATRIX-AND-POLAR-BOUND"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
@@ -972934,7 +973303,7 @@
         },
         {
           "path": "plurality-stability/experiment_three_cell_orbit_posterior_calibration.py",
-          "sha256": "7af723d0edf69e98a2eea4e8c50f53c5a1d386b370a095174ad9b39ad3cf65fe",
+          "sha256": "5c248fc43fc8a3f23205da7809111219458bf36c90b2a4d7673457d8f7910f57",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-CYCLIC-ORBIT-POSTERIOR-CALIBRATION"
@@ -973008,6 +973377,146 @@
           ],
           "statements": [],
           "explanation": "Complete directed .892 moment tree and composition with the inner comparison."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_ap4_d900_null_095.py",
+          "sha256": "904d3ab470f0febf952e081a12b07705c55526b9b264daa7c7d0d48d3ad6443e",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-NULL-AP4-OBSTRUCTION-19-20"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SHARP-ALIGNED-PAIR-DIFFERENCE"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Two heights are defined by the exact linear balance and probe constraints. The 564-degree polar head and absolute tail enclosure give a scalar lower bound above 1.45e-7. The witness concerns the upper quadratic and makes no assertion of positive exact aligned-arc gain."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_signed_taylor_width_basin.py",
+          "sha256": "58f8f90b0a307e138a5f3da87d61041d5043bb2802134246c55e47d8604d5f0f",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-TAYLOR-WIDTH-BASIN-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-HERMITE-WIDTH-COMPARISON-088-095"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "All 56 directed correlation slabs and both points replay with total signed operator cap .999. This establishes a pointwise width basin. No implication from small moments to the width hypothesis is used."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_wide_radial_rank.py",
+          "sha256": "996d606e8a18e6c45269c6d3695d02d5ca10323d2a9eee6d1f248fcf880d9dca",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-WIDE-SHARP-RADIAL-COMPRESSION",
+            "PIS-THREE-CELL-FIXED-D900-RADIAL-THROUGH-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SHARP-ANGULAR-DIAGONAL",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Three directed reciprocal-row Gram tests include the entire radial tail. This is a linear reduction of the upper comparison. The nonlinear angular comparison and complete moment cover remain open."
+        },
+        {
+          "path": "plurality-stability/experiment_three_cell_d900_actual_head.py",
+          "sha256": "09c58a734d4b6cfcd9c1e743e0f3f9d31c4c294ad98a56d200355ea02f4a82b7",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-FIXED-D900-RADIAL-THROUGH-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SHARP-ANGULAR-DIAGONAL",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "The inverse-Gram test allows a probe penalty greater than one. The four directed finite pivots exceed .17. The bounded floating-point price-transport scout leaves every exterior triangle open at .920."
+        },
+        {
+          "path": "plurality-stability/experiment_three_cell_d900_price_transport.py",
+          "sha256": "92a2503c1897631cbddf2de3cbcac5fb865abab93e6964e4781a281bae98f7ca",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-FIXED-D900-RADIAL-THROUGH-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SHARP-ANGULAR-DIAGONAL",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "The inverse-Gram test allows a probe penalty greater than one. The four directed finite pivots exceed .17. The bounded floating-point price-transport scout leaves every exterior triangle open at .920."
+        },
+        {
+          "path": "plurality-stability/three_cell_ap4_d900_null_095.json",
+          "sha256": "998c80b6e7b4ebc8f2371e75754872597758f187c0ca69f3303867a93dd154f4",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-NULL-AP4-OBSTRUCTION-19-20"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SHARP-ALIGNED-PAIR-DIFFERENCE"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Two heights are defined by the exact linear balance and probe constraints. The 564-degree polar head and absolute tail enclosure give a scalar lower bound above 1.45e-7. The witness concerns the upper quadratic and makes no assertion of positive exact aligned-arc gain."
+        },
+        {
+          "path": "plurality-stability/three_cell_wide_radial_rank.json",
+          "sha256": "4546528b39a8569e16efc2792e1165c4379e8174c40e5f52c9b71a53f8fe1ac8",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-WIDE-SHARP-RADIAL-COMPRESSION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SHARP-ANGULAR-DIAGONAL"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Three directed reciprocal-row Gram tests include the entire radial tail. This is a linear reduction of the upper comparison. The nonlinear angular comparison and complete moment cover remain open."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_boundary_angular_fixed_bands.py",
+          "sha256": "f2cd1e90999419552fef6130aeecf76be9e150b9abc9039f41e6e4e03876650f",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-COMPATIBLE-ADVERSE-PROFILE-BANDS-095-097"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-HALF-WIDTH-ANGULAR-COMPATIBILITY",
+            "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [],
+          "explanation": "Directed continuous comparison of both adverse width neighborhoods on [.95,.97]."
         }
       ]
     },

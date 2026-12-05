@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 17489 claim/source nodes, 14192 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 750; proved: 16665.
+The graph contains 17497 claim/source nodes, 14200 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 750; proved: 16673.
 
 The complete endpoint inventory contains 752 records. Curated topic obligation lists omit 103 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -2201,6 +2201,14 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | [PIS-THREE-CELL-PRICED-BALANCED-CYCLIC-MASKS](plurality-stability/THREE_CELL_THREE_WAY_CYCLIC_PURIFICATIONS.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-CYCLIC-ORBIT-POSTERIOR-CALIBRATION](plurality-stability/THREE_CELL_ORBIT_POSTERIOR_CALIBRATION.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250](plurality-stability/THREE_CELL_D900_EXTERIOR_0892.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-WIDE-SHARP-RADIAL-COMPRESSION](plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-FIXED-D900-RADIAL-THROUGH-23-25](plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-D900-NULL-AP4-OBSTRUCTION-19-20](plurality-stability/THREE_CELL_SHARP_ALIGNED_PAIR.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-PURITY-ADJUSTED-PAIRED-D900-19-20](plurality-stability/THREE_CELL_SHARP_ALIGNED_PAIR.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-DIVERGENT-SHARP-RADIAL-RANK](plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-SIGNED-TAYLOR-WIDTH-BASIN-23-25](plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-HALF-WIDTH-ANGULAR-COMPATIBILITY](plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-COMPATIBLE-ADVERSE-PROFILE-BANDS-095-097](plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -2740,7 +2748,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 83 routes (5000 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 83 routes (5008 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

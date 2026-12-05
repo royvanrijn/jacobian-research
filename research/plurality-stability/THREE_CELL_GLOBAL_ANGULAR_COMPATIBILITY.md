@@ -1417,3 +1417,112 @@ and sixth-order lower cosine bounds evaluated with
 \(c_+(1-c_-^2)/c_-\) gives a number less than \(21/10\).
 
 [Pair Gram and arc cosine identities (TME3, TME10)](THREE_CELL_SHARP_TWO_MODE_ENERGY.md)
+
+## A two-mode comparison at the half-width boundary
+
+For one label of width \(p\), put \(A=\sin(\pi p)/\pi\), \(c=\cos(\pi p)\), and write its first two Fourier moments as \(u_1,u_2\). Rotate its first moment to be real and nonnegative. If \(A>0\), set \(x=1-|u_1|/A\). Then
+\[
+        |u_2-cA|\le 2(1+|c|)Ax.                              \tag{GAC28}
+\]
+To prove this, compare the set to the centered interval of width \(p\). Their signed difference has zero mean and zero first sine moment. In the integral of \(e^{2i\theta}\), subtract its boundary cosine value \(2c^2-1\) and the function \(2ic\sin\theta\). The remaining factor divided by \(\cos\theta-c\) is \(2[(\cos\theta+c)+i\sin\theta]\), of modulus at most \(2(1+|c|)\). The weighted integral of the absolute difference against \(|\cos\theta-c|\) is exactly \(A-|u_1|\), by the sign of the interval comparison. This proves (GAC28) for any phase choice when \(u_1=0\) as well.
+
+For \(C=|c|<1\) define
+\[
+ \alpha_C=\min\{2(1+C),(1-C^2)/C\},\qquad
+ s_C=\max\left\{\frac{1-C}{2(1+C)},\frac C{1+C}\right\},
+\]
+with the second entry in the minimum omitted at zero. Then \(s_C=(1-C)/\alpha_C\). Combining (GAC28) with (TME2) gives
+\[
+ |u_2|/A\le f_C(x):=\min\{1,C+\alpha_Cx\}.
+\]
+Indeed (TME2) bounds the square of this ratio by \(C^2+(1-C^2)(2x-x^2)\), whose square root is at most \(C+((1-C^2)/C)x\) when \(C>0\).
+
+Consider one label across two slices with widths \(p,q\) and cosine parameters \(c,d\). Let \(C=|c|\), \(D=|d|\). If the cap at either endpoint vanishes, both deficits are zero for that label. Otherwise suppose \(cd\ge0\), so the aligned second pairing is \(A_p A_q CD\). If the second slice has normalized first moment loss \(y\), then its pair of deficits satisfies \(\Delta_2\ge-K_*(C,D)\Delta_1\), where
+\[
+ K_*(C,D)=\max\left\{\alpha_CD,\alpha_DC,
+                   \frac{1-CD}{s_C+s_D-s_Cs_D}\right\}
+                \le\frac83 .                                  \tag{GAC29}
+\]
+For the ratio proof, the first pairing deficit divided by its cap product is at least \(x+y-xy\), and the second pairing excess divided by that same product is at most \(f_C(x)f_D(y)-CD\). Their ratio is separately linear-fractional on each linear or constant segment of the numerator. In the saturated segment increasing either loss only increases the denominator. The maximum is therefore at \((0,s_D),(s_C,0),(s_C,s_D)\), or the corresponding limits approaching \((0,0)\). Their ratios are bounded by the displayed maximum. Here \(\alpha_C\le8/3\) and \(s_C\ge1/4\), by splitting at \(C=1/3\), so the third term is at most \(16/7\). This includes width exactly \(1/2\) and arbitrarily small positive widths. The estimate applies simultaneously to all labels whenever each pair of widths lies on the same side of one half, including the boundary. In particular it applies when all six widths are at most one half. In the interior one can use the minimum of the bounds of (GAC20) and (GAC29) label by label before taking their maximum.
+
+For a label crossing one half, an explicit bound retaining the relative first-moment phase is also available. Set \(D_0=x+y-xy\), \(t=1-\cos\vartheta\), with \(\vartheta\) the angle between the first moments. The normalized first pairing deficit equals \(D_0+(1-D_0)t\). Writing \(L_C=2(1+C)\) and \(L_D=2(1+D)\), (GAC28) bounds the normalized second pairing excess by
+\[
+ 4CDt+\max(L_CD,L_DC)(x+y)+L_CL_Dxy .
+\]
+The phase term uses \(1-\cos(2\vartheta)\le4(1-\cos\vartheta)\). The same excess is also at most \(f_C(x)f_D(y)+CD\). Put \(k(s)=(1-\sqrt{1-s})/(1+\sqrt{1-s})\). For \(D_0\le s\), one has \(xy\le k(s)D_0\) by maximizing the product at equal \(x,y\) with \((1-x)(1-y)\) fixed, and \(x+y=D_0+xy\). Splitting into \(D_0\le1/4\), \(1/4\le D_0\le1/2\), and \(D_0\ge1/2\) gives the valid crossing-label coefficient
+\[
+\max\left\{
+ \tfrac{16}{3}CD,
+ \max(L_CD,L_DC)(1+k(1/4))+L_CL_D k(1/4),
+ 8CD+\max(\alpha_CD,\alpha_DC)(1+k(1/2))+\alpha_C\alpha_D k(1/2),
+ 2(1+CD)\right\}.                                            \tag{GAC30}
+\]
+For the first range use the signed phase estimate and its two denominator terms. For the middle range expand the modulus bound using \(f_C(x)\le C+\alpha_Cx\) and retain \(2CD/D_0\le8CD\). For the last range use the cap one for each normalized moment. If the bound exceeds four, use the pure first-mode extraction on that pair.
+
+For every pair with a joint coefficient \(K\le4\) supplied by these estimates, (GAC21) gives a full von Mises loss at least \(a e^{-Ka/4}\Delta_1\). This replaces the earlier two-mode extraction. Its derivative budget can be split with a shared first-mode witness such as (GAC26) only by assigning disjoint portions of the same coefficient. The estimates concern arbitrary ordinary angular realizations of the widths.
+
+### A common radial block budget on all widths at most one half
+
+On this width class the uniform constant \(K=8/3\) in (GAC29) gives the pointwise separable lower kernel
+\[
+ \frac{2\rho}{d^2}\sqrt{ts}\,
+       \exp\!\left[-\frac{\rho^2+2\rho/3}{d}(t+s)\right],
+ \qquad d=1-\rho^2 .
+\]
+Indeed \(2\sqrt{ts}\le t+s\) in the negative angular exponential. Normalize its radial weights to \(\operatorname{Gamma}(3/2,\sigma)\), where \(\sigma=d/(1+2\rho/3)\). Its total factor for either the block comparison (GAC26) or the exact rank-one comparison (GAC5) is \(\pi\rho\sigma^3/(2d^2)\). On a closed band \([l,u]\), use \(\sigma=(1-u^2)/(1+2u/3)\) and replace the total factor by \(\pi l\sigma^3/(2(1-l^2)^2)\). The reciprocal-kernel prefactor is increasing and the exponential coefficient is increasing, which makes the mixed endpoint comparison valid. Thus the same radial block moments apply at every rate in the band.
+
+One may allocate this kernel to the common-radius comparison first. For the remaining first-mode budget, use the pairwise lower bound on \(\Delta_1\). On each annulus product subtract the allocated separable kernel from the stronger pointwise angular kernel before integrating the pair bound. The difference is nonnegative. It is also legitimate to subtract the exact allocated product integral from a lower enclosure of the stronger product integral and replace a negative answer by zero. No angular mode is charged twice.
+
+On the two matched finite-amplitude witnesses, (GAC26) with the same two radial blocks as before now charges more than \(5.75\cdot10^{-7}\) at \(.9613\) and \(1.10\cdot10^{-6}\) at \(.963\). The previous block charges were \(3.5873\cdot10^{-7}\) and \(6.8860\cdot10^{-7}\). The equal-pair replay uses the stronger joint rank-one support (EP5) on the allocated kernel and the exact pair bound (EP2) on the remainder. These comparisons concern the specified balanced width profiles and all their ordinary angular realizations.
+
+    .venv/bin/python -B research/plurality-stability/check_three_cell_block_angular_caps.py --boundary-safe
+    .venv/bin/python -B research/plurality-stability/check_three_cell_equal_pair_aligned.py --boundary-safe --refined
+    .venv/bin/python -B research/plurality-stability/check_three_cell_equal_pair_aligned.py --boundary-safe
+
+## A continuous comparison of the two stored adverse width profiles
+
+Fix either balanced width profile in the directed equal-pair comparison at \(.9613\) and \(.963\). Use that same physical profile at every rate. The directed replay compares all ordinary angular realizations over the closed interval \([.95,.97]\). The following chord argument retains the actual angular calibration and uses no rate-specific refitted price.
+
+Let \(f_i\) be the independent centered arcs at the prescribed widths and \(T\) the reference simplex with the same centers. Set \(D_r=S_r(T)-S_r(f)\) and \(u=\sqrt{1-r^2}/r\). For a real width deviation vector \(z(t)=p(t)-p_*\), use the exact identity
+\[
+ uD_r=2u\langle 1_T-f,T_r1_T\rangle
+               -\sum_{n\ge1}u r^n\|\Pi_n(f-1_T)\|_2^2 .
+\]
+All constituents are ordinary label indicators. Their possible overlaps do not change this algebra. The \(n\)-th spectral term can contribute positively to the second derivative in \(u\) only through the coefficient
+\[
+ w_n(u)=n u(1+u^2)^{-n/2-2}[3-(n-1)u^2]_+ .
+\]
+The sum of its unweighted squared errors is \(\int\sum_i|z_i|\,d\nu\), because each witness arc shares the center of the corresponding reference arc. Hence a directed upper bound on the largest positive \(w_n\) times this integral bounds the full spectral contribution. The cutoff is justified by \(60u(.97)^2>3\). The checker evaluates the finite weights on subintervals of \(u\).
+
+For the score regret at a physical radius \(R\), use polar angle \(\theta\in[0,\pi]\) from the sector bisector and put \(A=R/u\). The near halfspace has same frozen upper boundary angle \(\pi/3\). Its regret integrand is \(u[\Phi(|s|/u)-1/2]\), where \(|s|=R|\sin(\theta-\pi/3)|\). Its second derivative is \(-|s|^3\phi(|s|/u)/u^4\le0\). At each radius one subtracts the common reference boundary score from the three label scores, using \(\sum_i z_i=0\). For the spectator correction to the negative angular derivative of the score multiplied by \(u\), the two terms are
+\[
+ -R c\,\phi(A\sqrt{1-c^2})\Phi(y),
+ \qquad c=\cos(\theta\pm\pi/3),\quad
+ y=\pm A c,
+\]
+with the plus sign on the lower ray \(c=\cos(\theta+\pi/3)\) and the minus sign on the upper ray. This follows by differentiating the Gaussian wedge probability along its two rays. For \(x_0^2=A^2(1-c^2)\), the \(u\) second derivative of the positive product \(\phi(x_0)\Phi(y)\), times \(u^2\), is
+\[
+ \phi(x_0)\left[(x_0^4-3x_0^2)\Phi(y)
+                       +(2-2x_0^2-y^2)y\phi(y)\right].
+\]
+Here \(A\partial_A\) is the scale derivative and the second derivative in \(u\) is \(u^{-2}[(A\partial_A)^2+A\partial_A]\). If \(y\ge0\), the allowed angular interval forces \(x_0^2\ge3A^2/4\). If \(y<0\), use \(\Phi(y)\le e^{-y^2/2}\) and \(x_0^2+y^2=A^2\). Also the sum of the two absolute cosines is at most \(\sqrt3\). The bound on the absolute second derivative of the two spectator contributions is therefore
+\[
+ \frac{\sqrt3 A}{u}\left[\phi(0)(A^4+3A^2)e^{-3A^2/8}
+                  +\phi(0)^2 A(2+2A^2)e^{-A^2/2}\right].
+\]
+Each monomial has an explicit maximum on the entire half-axis. The weight when integrating the angular derivative in the doubled regret is \(\pi z_i(t)^2\): the two triangular integrations have prefactor \(2/\pi\) and length \(\pi |z_i(t)|\). Thus the spectator bound times \(\pi\int |z|^2\,d\nu\) bounds the remaining second derivative. There is no radial truncation.
+
+Fix any rate band \([l,v]\) in the cover. The whole boundary-safe first-mode kernel is, up to its factor \(2r\sqrt{ts}/(1-r^2)^2\), an exponential with exponent
+\[
+ -\frac{r^2}{1-r^2}(t+s)-\frac{Kr\sqrt{ts}}{2(1-r^2)}.
+\]
+The fixed width pairs determine \(K\ge0\) by (GAC29) and the interior refinement. The two exponent coefficients increase with rate. The positive prefactor is increasing. Consequently the verified shared EP5 plus pair EP2 loss at \(v\), multiplied by \((l/v)((1-v^2)/(1-l^2))^2\), is a uniform lower angular loss \(\Gamma\) on this band. This transports the full joint kernel comparison with no new allocation.
+
+For an upper bound \(M\) on the second derivative of \(uD_r\), the function \(u(D_r+\Gamma)\) has the same upper curvature. On any subinterval with endpoint values bounded below by \(m_a,m_b\), it is at least their linear interpolation minus \(M(\Delta u)^2/8\). The directed checker uses exact endpoint polar sums with their uniform absolute tails, then verifies positivity on each adjoining closed tile. The smallest directed lower value of \(u(S_r(T)-S_r(A))\) exceeds \(2.0065\cdot10^{-7}\). Dividing by \(u(.95)\), the largest value of \(u\) on the band, gives a uniform ordinary deficit above \(6.1\cdot10^{-7}\).
+
+For any actual partition with circular widths \(q(t)\), the widths can be repaired to the anchor \(p(t)\) at changed Gaussian mass exactly \(\frac12\int\sum_i|q_i-p_i|\,d\nu\). At each radius choose the requisite portions of the original donor labels by angular quantiles, then assign to the receiving labels in order of their label indices. The cumulative angular masses and their quantile functions make this assignment measurable. Agreement can change only if an endpoint was relabeled, so stability changes by at most twice the changed mass. Consequently the entire radial L1 neighborhood of radius \(6\cdot10^{-7}\) about either anchor is strictly excluded throughout the same closed correlation band.
+
+[Exact stored width profiles](THREE_CELL_FINITE_AMPLITUDE_ALIGNED_OBSTRUCTION.md)
+· [Directed interval checker](check_three_cell_boundary_angular_fixed_bands.py)
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_boundary_angular_fixed_bands.py

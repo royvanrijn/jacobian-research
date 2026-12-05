@@ -15,18 +15,18 @@ SCALE=2**24
 
 
 @cache
-def width_coef(diagonal_terms):
+def width_coef(diagonal_terms, alpha=Q(0)):
     cc=[]
     for n in range(1,diagonal_terms+1):
         vv=sum(Q(comb(n,(n-m)//2),2**(n-1)*m*m)*
-               (Q(27,4)*(m%3!=0)-4*(m%2==1))
+               (Q(27,4)*(m%3!=0)+(2*alpha-4)*(m%2==1))
                for m in range(1+(n%2==0),n+1,2))
         assert vv>0
         cc.append(vv)
     return cc
 
 
-def lower_rows(rate, refinement):
+def lower_rows(rate, refinement, alpha=Q(0)):
     scale=rate*rate/(1-rate*rate)
     assert refinement in (1,4)
     origin=Q(49,100) if refinement==1 else Q(123,250)
@@ -35,23 +35,23 @@ def lower_rows(rate, refinement):
     yield Q(0),FINE_CUTS[0]/scale,enclose(origin)*enclose(scale).sqrt(),True
     if refinement==1:
         cuts=FINE_CUTS
-        coefficients=tuple(map(enclose,width_coef(200)))
+        coefficients=tuple(map(enclose,width_coef(200, alpha)))
     else:
         raw=(*FINE_CUTS,Q(45),Q(50),Q(55),Q(60),Q(65),Q(70))
         cuts=tuple(a+(b-a)*Q(j,refinement)
                    for a,b in zip(raw,raw[1:]) for j in range(refinement))+(raw[-1],)
-        coefficients=tuple(map(enclose,width_coef(270)))
+        coefficients=tuple(map(enclose,width_coef(270, alpha)))
     for left,right in zip(cuts,(*cuts[1:],None)):
         bound=row_endpoint(enclose(left),coefficients)
         assert bound>0
         yield left/scale,None if right is None else right/scale,bound,False
 
 
-def gram(lo,hi,n,refinement,tail_kind):
+def gram(lo, hi, n, refinement, tail_kind, alpha=Q(0)):
     powers=[arb(0) for _ in range(4*n+1)]
     tail_ratio=arb(0)
     excess=arb(0)
-    for a,b,c,origin in lower_rows(lo,refinement):
+    for a,b,c,origin in lower_rows(lo, refinement, alpha):
         l=enclose(a).sqrt()
         h=None if b is None else enclose(b).sqrt()
         pp=moments(arb(1),l,h,4*n+1)
@@ -102,13 +102,13 @@ def assoc_to_radial(m,p):
     return d
 
 
-def energy(lo,hi,N,M):
+def energy(lo, hi, N, M, alpha=Q(0)):
     r=enclose(hi)
     ratio=enclose(lo/hi)
     terms={0:[],1:[]}
     for m in range(1,M+1):
         odd=m%2
-        w=8*odd-Q(27,4)*(m%3!=0)
+        w=(8+2*alpha)*odd-Q(27,4)*(m%3!=0)
         if not w:
             continue
         sign=int(w>0)-int(w<0)
@@ -135,13 +135,13 @@ def energy(lo,hi,N,M):
                     for j in range(2*N)] for i in range(2*N)])
 
 
-def tail(rate,N,M,cap):
+def tail(rate, N, M, cap, alpha=Q(0)):
     r=enclose(rate)
     m=M+1 if M%2==0 else M+2
     angular_tail=r**(2*N+1)
     if m<2*N+1:
         angular_tail+=8*r**m/(m*m*arb.pi()**2*(1-r*r))
-    return cap*(r**(2*N+2)+2*angular_tail)
+    return cap*(r**(2*N+2)+2*(1+enclose(alpha)/4)*angular_tail)
 
 
 def verify(entry):
@@ -169,12 +169,35 @@ def verify(entry):
           flush=True)
 
 
+def verify_purity_repair():
+    from check_three_cell_d900_inner_0888 import probe, probe_vector
+
+    rate, alpha = Q(".95"), Q(".30")
+    degree, harmonics = 108, 96
+    ctx.prec = 2600
+    gram_matrix, factor = gram(rate, rate, degree, 4, "reciprocal", alpha)
+    head = energy(rate, rate, degree, harmonics, alpha)
+    error = tail(rate, degree, harmonics, factor, alpha)
+    assert error < enclose(Q(".000201952"))
+    physical_probe = probe_vector(probe(), 2*degree, rate, Q(".90"))
+    response = gram_matrix * physical_probe
+    test = enclose(Q(".998")) * gram_matrix - gram_matrix * head * gram_matrix
+    test += 8 * response * response.transpose()
+    pivot = positive_pivots(test)
+    print("purity repair at .95, c < .999, tau = 8, tail",
+          error.upper(), "pivot", pivot, flush=True)
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input",type=Path,default=WITNESSES)
     parser.add_argument("--only",type=int)
+    parser.add_argument("--purity-repair", action="store_true")
     parser.add_argument("--workers",type=int,default=1)
     args=parser.parse_args()
+    if args.purity_repair:
+        verify_purity_repair()
+        return
     bank=json.loads(args.input.read_text())
     assert bank["cover"] and bank["checks"]
     cover=[bank["checks"][i] for i in bank["cover"]]

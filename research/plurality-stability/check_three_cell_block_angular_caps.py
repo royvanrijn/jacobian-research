@@ -1,5 +1,6 @@
 """Directed two-block angular compatibility checks on aligned-arc obstructions."""
 
+import argparse
 from fractions import Fraction
 import json
 
@@ -58,7 +59,7 @@ def angular_loss(scale, rho, blocks):
     return (factor * numerator / (1 + max(x.upper() for x in lam))).lower()
 
 
-def verify(path, loss_floor, deficit_floor):
+def verify(path, loss_floor, deficit_floor, *, boundary_safe=False):
     record = json.loads(path.read_text())
     rate = Fraction(record["rate"])
     rho = enclose(rate)
@@ -67,7 +68,11 @@ def verify(path, loss_floor, deficit_floor):
     widths = [(x, (1 - x) / 2, (1 - x) / 2) for x in singled]
     validate_profile(survival, widths)
     excess, _ = polar_head(rho, record["order"], survival, widths)
-    loss = angular_loss(1 - rho, rho, block_caps(survival, widths, (1, rate, 0), 1 - rho))
+    scale = 1 - rho
+    if boundary_safe:
+        assert all(max(row) <= Fraction(1, 2) for row in widths)
+        scale = (1 - rho**2) / (1 + 2 * rho / 3)
+    loss = angular_loss(scale, rho, block_caps(survival, widths, (1, rate, 0), scale))
     assert excess > 0
     assert loss > enclose(loss_floor)
     assert loss - excess > enclose(deficit_floor)
@@ -77,5 +82,11 @@ def verify(path, loss_floor, deficit_floor):
 
 if __name__ == "__main__":
     ctx.prec = PRECISION
-    verify(REFINED_INPUT, Fraction("3.58e-7"), Fraction("3.43e-7"))
-    verify(INPUT, Fraction("6.88e-7"), Fraction("5.27e-7"))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--boundary-safe", action="store_true")
+    if parser.parse_args().boundary_safe:
+        verify(REFINED_INPUT, Fraction("5.75e-7"), Fraction("5.59e-7"), boundary_safe=True)
+        verify(INPUT, Fraction("1.10e-6"), Fraction("9.43e-7"), boundary_safe=True)
+    else:
+        verify(REFINED_INPUT, Fraction("3.58e-7"), Fraction("3.43e-7"))
+        verify(INPUT, Fraction("6.88e-7"), Fraction("5.27e-7"))
