@@ -200,6 +200,12 @@ finite replacement involving both fields. Lower and upper
 anchors, slope, the density cap and the endpoint masses
 alone cannot bound the defect by (UA1).
 
+The localized radial trace and the exact low-degree restrictions
+exclude this specific product law for ordinary partitions. They also
+identify which additional joint feasibility conditions remain open.
+[Radial trace and shared spectrum](THREE_CELL_CYCLIC_RADIAL_TRACE.md)
+· [Quantized residual head](THREE_CELL_CYCLIC_RESIDUAL_LATTICE.md)
+
 ## Replay
 
     .venv/bin/python -B research/plurality-stability/check_three_cell_upper_anchor_dilation.py

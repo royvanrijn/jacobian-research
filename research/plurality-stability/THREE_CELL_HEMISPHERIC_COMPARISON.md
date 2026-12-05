@@ -195,8 +195,11 @@ For an actual balanced maximizer on the band it suffices to have
            \delta=\sum_i\gamma_2(A_i\cap\{c_i\cdot x<0\})
                      \le10^{-220}.                            \tag{HC2}
 \]
-This very small explicit tolerance gives one way to combine the
-hemispheric comparison with the directed winner basin.
+This tolerance combines the hemispheric comparison with the
+directed winner basin. A weighted reflection estimate and
+overlap-preserving sorting below the same basin improve the
+admissible spill to \(7\cdot10^{-25}\).
+[Weighted sorting estimate](THREE_CELL_WEIGHTED_HEMISPHERIC_SORT.md)
 
 First change each forbidden label to its reference label. This
 changes mass \(\delta\). The three uniquely allowed angular

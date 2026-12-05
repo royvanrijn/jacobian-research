@@ -1773,6 +1773,13 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Second variation bounds closed seams and exact finite orbit-type exchanges | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CYCLIC_CLOSED_SEAM_ENERGY.md) |
 | Independent frequency prices cover the D875 inner moment ball at .881 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D875_MULTIPHASE_INNER.md) |
 | A relative curvature chord joins the entire D875 inner region through .881 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D875_RELATIVE_INNER_JOIN.md) |
+| Directed squared-rate interpolation with a uniform second-degree cap | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SCALED_HERMITE_CHORD.md) |
+| Unrestricted balanced three-cell stability and uniqueness through .8806 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D875_EXTERIOR_08806.md) |
+| Weighted reflection sorting and effective hemispheric entry | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WEIGHTED_HEMISPHERIC_SORT.md) |
+| Radial endpoint trace and shared low-degree concentration of cyclic residuals | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CYCLIC_RADIAL_TRACE.md) |
+| Quantized cyclic residual heads and radial trace coupling | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CYCLIC_RESIDUAL_LATTICE.md) |
+| Continuous D875 seam comparison up to .0212 through .881 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D875_SEAM_JOIN.md) |
+| Unrestricted balanced three-cell stability and uniqueness through .881 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D875_EXTERIOR_0881.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
