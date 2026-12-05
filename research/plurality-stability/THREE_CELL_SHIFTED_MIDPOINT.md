@@ -6,7 +6,7 @@ expansion below keeps every term nonnegative before integrating it
 against the original radial pair measure. A separate finite expansion
 handles the two width hinges. At \(r=.95\) the resulting comparison
 removes a positive trial value of the coarser comparison on a balanced
-48-annulus profile. The computation is a floating-point test.
+48-annulus profile, as verified in directed arithmetic.
 
 ## Angular caps at negative cosine
 
@@ -122,23 +122,40 @@ Differentiate \(\sin(\pi u)\cos^{2n-1}(\pi u)\) and integrate by
 parts to obtain the recurrence. This removes angular quadrature
 from a directed fixed-profile replay with absolute clip thresholds.
 
-## Matched numerical test at \(0.95\)
+## Directed and numerical tests at \(0.95\)
 
-In the retained exactly balanced 48-annulus profile, keeping up to
-\(j=2\) and one width interval gave a comparison value
-\(+8.52\cdot10^{-5}\). With \(j\le6\) and three intervals the same
-profile gave \(-7.22\cdot10^{-5}\). The independently aligned-arc gain
-was \(-.00134377\). Ten fixed width intervals give \(+4.97\cdot10^{-5}\)
-with order two and \(-7.68\cdot10^{-5}\) with order six. The finite
-search restarts the refined comparison
-from the adverse profile, a radial shift of it, a pure profile,
-and a fixed random profile. Three of the four numerical restarts reached a
-solver failure code with negative trial values. The test uses floating-point Gaussian integrals
-and angular quadrature. Its values do not enclose the supremum for all
-widths, and this test supplies no new unconditional correlation interval.
+The retained profile has 48 equal-mass annuli and exactly balanced
+rational widths. Keeping ten fixed hinge intervals, the directed
+checker gives the following bounds at \(r=19/20\).
+
+| Quantity | Certified bound |
+| --- | ---: |
+| Independently aligned gain | \(<-0.0013\) |
+| Midpoint comparison through radial-link order two | \(>0.000049\) |
+| Midpoint comparison through radial-link order six | \(<-0.000068\) |
+
+Both midpoint comparisons use cap degrees through 180. The
+checker expands each clipped product as four quadratic pieces,
+then applies the \(I_{n,k}\) recurrence at their exact endpoints.
+It evaluates the nonnegative-kernel radial polynomial by its
+finite gamma moment matrices. It combines all signed monomials
+at each radial order. The common difference cost uses (AP6) through
+degree 440 with an absolute two-sided tail. The midpoint reserve
+beyond the retained indices can be discarded because each exact
+cap reserve before hinge approximation is nonnegative.
+
+For comparison, the floating-point test using relative intervals
+gives \(+8.52\cdot10^{-5}\) at order two with one width interval
+and \(-7.22\cdot10^{-5}\) at order six with three intervals.
+The finite search uses four starts in the refined comparison.
+Three terminated with a solver failure code and negative trial
+values. These tests are evidence about the specified width
+profile and the reported finite search.
 
 [Balanced input](three_cell_shifted_midpoint_trial.json)
+· [Directed checker](check_three_cell_shifted_midpoint.py)
 · [Numerical test](scan_three_cell_shifted_midpoint.py)
 · [Sharp diagonal bound (SD1)](THREE_CELL_SHARP_ANGULAR_DIAGONAL.md)
 
+    .venv/bin/python -B research/plurality-stability/check_three_cell_shifted_midpoint.py
     OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/scan_three_cell_shifted_midpoint.py

@@ -1648,6 +1648,12 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | A balanced inner-disk width neighborhood is suboptimal throughout [.88,.95] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_INNER_DISK_WIDTH.md) |
 | Negative-cosine midpoint caps with positive linked radial powers | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHIFTED_MIDPOINT.md) |
 | A balanced outer-annulus width neighborhood is suboptimal throughout [.88,.98] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_OUTER_ANNULUS_WIDTH.md) |
+| Infinitesimal aligned-arc obstruction and compatible ground-state coercivity | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LOCAL_ALIGNED_OBSTRUCTION.md) |
+| Sharp angular cap compatibility and actual radial-width local growth | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_CAP_COMPATIBILITY.md) |
+| Translation stability forces individual mixing and shared radial width constraints | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_FLUX_IMPURITY.md) |
+| Directed linked midpoint comparison on the adverse 0.95 width profile | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHIFTED_MIDPOINT.md) |
+| Equal-pair consecutive arcs untwist and fragmented slices can beat them | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EQUAL_PAIR_UNTWISTING.md) |
+| Equal-pair splitting obstruction with a directed open neighborhood near .95 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FIXED_AXIS_SPLIT.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
