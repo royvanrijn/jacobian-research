@@ -59,7 +59,239 @@ Let \(c_i\) be the unit bisectors of \(T\), and put \(w_i(x)=2c_i\cdot x/|x|\) a
        \big[\langle t_i,V_i\rangle+\langle w_i(f_i-t_i),V_i\rangle\big].
  \end{split}                                                    \tag{CPQ5}
 \]
-This calibration is exact at \(T\). The dropped regret is positive for any ordinary partition differing from \(T\) in positive mass: at a transferred point in the interior of a reference sector the relevant factor \(1-w_i\) or its negative is strictly positive, and \(V_i>0\) almost everywhere for nonnull labels. Indeed \(Q(x,y)\) is a nonzero polynomial in \(y\) for every fixed \(x\), so it vanishes on a Lebesgue null set. The right side in (CPQ5) is a known reference-score test plus a weighted actual pair feature. The radial score weighting is bounded on each angular panel, and all pair terms can share the same label assignment. Inserting (CPQ5) into (CPQ3) gives an explicit upper probe with no loss at the simplex. An upper bound of that probe over the remaining realizable moment region is still needed.
+This calibration is exact at \(T\). Denote its right side by
+\(\widetilde P_r(f;T)\) and the last sum by \(\mathcal R\). The right
+side is a known reference-score test plus a weighted actual pair
+feature. Both terms use the same assignment \(f\).
+
+### Retaining the calibration regret
+
+Suppose \(f\) is an actual right-contact maximizer on \([.90,.91]\).
+Write \(\tau=S'_r(T)-S'_r(A)\ge0\), \(h^2=d=1-r^2\), and
+\[
+H_{\rm cal}
+=-\frac{r^2(2r^2-1)}d\Lambda
++\frac{r}{2(1+r)^2}\bigl(J_r(f)-J_r(t)\bigr)
+-\frac{r^2}{2d^2}\bigl(\widetilde P_r(f;T)-P_r(t)\bigr).
+\]
+Subtract the conical identity in (CPQ2), retaining the slope term and
+\(P_r(f)=\widetilde P_r(f;T)+\mathcal R\), to obtain
+\[
+H_{\rm cal}
+=\mathcal A_b+r(4r^2-3)\tau+\frac{r^2}{2h^4}\mathcal R .
+\tag{CPQ9}
+\]
+
+Here is a lower bound for the positive row \(V_i\). For fixed \(x\)
+write \(p_i(x)=T_r1_{A_i}(x)\) and \(Y=rx+hZ\), where \(Z\) is standard
+planar Gaussian. The identity
+\[
+ Q(x,Y)=\tfrac12|Y-x|^4+\tfrac12(|Y|^2-|x|^2)^2
+\]
+allows each term to be estimated on the same event \(Y\in A_i\). The
+Gaussian mass of a disk of radius \(s\) is at most that of the disk
+of radius \(s\) centered at the conditional mean. Indeed the
+superlevel sets of the conditional density are disks about the
+mean, and intersection with another disk is bounded by the smaller
+of the two areas. Thus the conditional mass of
+\(\{|Y-x|^2/h^2\le u\}\) is at most \(1-e^{-u/2}\). In addition
+\(|Y|^2/h^2\) has density bounded by \(1/2\): an annulus defined by a
+squared-radius interval of length \(u\) has area \(\pi h^2u\), and
+the planar conditional density is at most \(1/(2\pi h^2)\).
+Consequently
+\(\Pr(\big||Y|^2-|x|^2\big|/h^2\le u\mid X=x)\le u\).
+Integrating the two resulting lower quantiles on the event of mass
+\(p_i(x)\) gives
+\[
+ \frac{V_i(x)}{h^4}\ge
+ \Psi(p_i(x)),\qquad
+ \Psi(p)=2\int_0^p[-\log(1-v)]^2\,dv+\frac{p^3}6 .
+\tag{CPQ10}
+\]
+For the quantile step, if \(\Pr(B\le u)\le F(u)\) for \(B\ge0\) then
+\(\Pr(E,\ B>u)\ge(\Pr(E)-F(u))_+\). Integration against \(2u\,du\)
+gives the claimed bound for the squared observable. In particular
+\(V_i(x)\ge(2/3)h^4p_i(x)^3\ge h^4/96\) when \(p_i(x)\ge1/4\).
+
+The winning posterior bound in
+[the finite-annulus comparison](THREE_CELL_EXTERIOR_FINITE_ANNULUS.md#first-longitudinal-occurrence-in-a-confined-exterior)
+follows from the centered price bound and the winner rule. It gives
+\(p_i(x)\ge41/150\) almost everywhere on \(A_i\), independently of
+exterior confinement. From \(-\log(1-v)\ge v+v^2/2+v^3/3\), we have
+\[
+ \Psi(41/150)
+ \ \ge\ \frac56(41/150)^3+\frac12(41/150)^4+
+              \frac{11}{30}(41/150)^5\ >\ \frac1{50}.
+\]
+Define the incoming angular regret
+\(\mathscr C(A,T)=\sum_i\int_{A_i\setminus T_i}(1-w_i)\,d\gamma_2\)
+and \(\delta_i=\gamma_2(A_i\setminus T_i)\),
+\(\delta=\sum_i\delta_i\). For fixed \(\delta_i\), the integral is
+smallest when the angular strip of width \(\pi\delta_i\) immediately
+outside each of the two boundaries of \(T_i\) is included at every
+radius. This follows by thresholding \(1-w_i=1-2\cos\alpha\),
+where \(\alpha\in[\pi/3,\pi]\) is distance in angle from the sector
+bisector. The minimum at mass \(s\) is
+\[
+ I(s)=s-\frac2\pi
+      \bigl(\sin(\pi/3+\pi s)-\sin(\pi/3)\bigr).
+\]
+Since \(0\le\delta_i\le1/3\), \(I(0)=I'(0)=0\) and
+\(I''(s)\ge\sqrt3\pi\) on the relevant interval. Hence
+\[
+ \mathscr C(A,T)\ \ge\ \sum_i I(\delta_i)
+ \ \ge\ \frac{\sqrt3\pi}{6}\delta^2
+ \ >\ \frac9{10}\delta^2\qquad(\delta>0).
+\]
+The outgoing terms in the regret are nonnegative, so
+\(\mathcal R\ge h^4\mathscr C(A,T)/50\). This verifies in particular
+\(\mathcal R\ge h^4\delta^2/128\) and the requested penalty
+\(r^2\delta^2/256\). A stronger candidate bound is
+\[
+ \mathcal A_b+r(4r^2-3)\tau+\frac{9r^2}{1000}\delta^2
+ \ \le\
+ \mathcal A_b+r(4r^2-3)\tau+\frac{r^2}{100}\mathscr C(A,T)
+ \ \le H_{\rm cal}.
+\tag{CPQ11}
+\]
+These estimates hold for any labeled centered \(T\), including
+a best alignment.
+
+### Keeping the same categorical orbit across tests
+
+Use the quotient by rotation through \(2\pi/3\) from
+[the physical orbit comparison](THREE_CELL_PHYSICAL_ORBIT_ANGULAR_MIXING.md#pa3-full-physical-permutations-fix-the-invariant-component).
+On its fundamental wedge take the three reference labels in order,
+and let \(\alpha\in[-\pi/3,\pi/3]\) be the signed angle to the wedge
+bisector. For a categorical tuple \(o=(o_0,o_1,o_2)\), its incoming
+cost is the mean of \(1-w_{o_j}\) at its three points. This cost
+is affine in masses assigned to the 27 categorical tuples. It is
+at least \((2+2\cos\alpha)/3\) on an all-equal tuple or an
+all-distinct tuple of opposite orientation. In either case one
+label is correct and the other two have oriented shifts
+\(2\pi/3\) and \(-2\pi/3\), so this is in fact their exact cost.
+A two-equal tuple has at least one error, whose least possible cost
+is \(1+\cos\alpha-\sqrt3|\sin\alpha|\). Thus for the physical
+orbit types \(E_0,E_-,D\) in the aligned orientation,
+\[
+ \mathscr C(A,T)\ \ge\
+ \gamma_2(E_0\cup E_-)
+ +\frac13\int_D(1+\cos\alpha-\sqrt3|\sin\alpha|)\,d\gamma_2 .
+\tag{CPQ12}
+\]
+Here \(\alpha\) is extended by the rotation to all points in the
+orbit. Favorable-orientation tuples with a nontrivial cyclic phase
+also have positive cost, recorded by the exact tuple expression.
+Use the larger of the angular quadratic bound and the tuple bound
+when only those summaries are retained. The value, slope, pair
+moments and balanced permutation tests must use the same assignment
+and the same tuple choice at each orbit. Their necessary conditions
+follow from exact balanced competitors (PA6), together with (CPQ7)
+and (CPQ8) below. From
+[the chart-free entry (DC7)](THREE_CELL_DILATION_CONICAL_ENTRY.md#retaining-the-angular-density-in-the-score-comparison),
+a sufficient exclusion is a uniform upper bound
+\(H_{\rm cal}\le 2.5\cdot10^{-8}+r(4r^2-3)\tau+
+(r^2/100)\mathscr C(A,T)\) on the surviving contacts.
+
+There is a convex envelope retaining the disjoint categorical types
+at every radius. Let \(m\) and \(n\) be the circular masses of
+\(D\) and \(E_0\cup E_-\), and put \(x=\pi m/3\), \(y=\pi(m+n)/3\).
+The distance \(\zeta\) in angle from the reference sector edge is
+uniform on \([0,\pi/3]\). In (CPQ12) before weakening the
+\(E_0,E_-\) cost, the two cost functions are
+\[
+ u(\zeta)=\frac{1-\cos\zeta+\sqrt3\sin\zeta}{3},\qquad
+ v(\zeta)=\frac{2+\cos\zeta+\sqrt3\sin\zeta}{3}.
+\]
+Both increase, so in the mass-only minimization the union of the
+two types fills \([0,y]\). Indeed exchanging an occupied angle with
+a smaller unoccupied angle decreases its cost irrespective of its
+type. Since \(v-u=(1+2\cos\zeta)/3\) decreases, the cheaper type
+occupies \([0,x]\) and the other occupies \([x,y]\). The resulting
+circle lower bound on \(\mathscr C\) is
+\[
+ C(m,n)=
+ \frac{2y+\sin y+\sqrt3(1-\cos y)-x-2\sin x}{\pi}.
+\tag{CPQ13}
+\]
+It is convex: the primitive of \(v\) is convex, and the primitive
+of \(u-v\) is convex. Both arguments are affine in \((m,n)\).
+Hence tangents to \(C\) give valid linear penalties on the same
+categorical moments, including after integrating over any radial
+bin with the Gaussian radial law.
+
+Write \(P\) for the orthogonal average under combined rotation and
+label cycling in the selected orientation, and \(B=S_r(f-Pf)\)
+for its discarded stability, with \(S_r\) interpreted as a
+quadratic form. The squared label norm discarded on the circle is
+\(M=(4/9)m+(2/3)n\). Indeed the sum of the three rotation
+characters in the complex label code has norm one on each orbit,
+and its favorable character has squared norm \(1/3\) on \(D\)
+and zero on \(E_0\cup E_-\). Conversion to squared real label
+norm multiplies this complex norm by \(2/3\).
+For a fixed \(M\), the derivative of \(C\) as \(m\) increases
+along \(n=(3/2)M-(2/3)m\) is
+\(v(y)/3-(v(x)-u(x))\le4/9-2/3<0\).
+The minimizer therefore takes \(m=9M/4,n=0\) for \(M\le4/9\),
+and \(m=3-9M/2,n=9M/2-2\) for \(4/9\le M\le2/3\).
+In the first case \(u'(\zeta)\ge\sqrt3/3\) gives
+\(C(m,0)\ge(\sqrt3\pi/18)m^2\).
+In the second case the derivative of the minimum with respect to
+\(M\) is \((9/2)(v(x)-u(x))\ge3\), larger than the derivative of
+\((9\sqrt3\pi/32)M^2\) on this interval. This proves the
+pointwise bound \(C\ge(9\sqrt3\pi/32)M^2\).
+Balance gives \(f-Pf\) mean zero, so the OU norm on the
+mean-zero space implies \(B\le r\int M\,d\nu\), where
+\(d\nu(t)=e^{-t}dt\) at \(t=|x|^2/2\). Jensen then yields
+\[
+ H_{\rm cal}\ \ge\
+ \mathcal A_b+r(4r^2-3)\tau+\frac{9\sqrt3\pi}{3200}B^2.
+\tag{CPQ14}
+\]
+The bound via (CPQ13) retains the full categorical types and their
+radial localization. The coarser quadratic in \(B\) is a
+consequence of the same penalty budget in (CPQ11).
+
+### A shared score-moment lower bound on the same regret
+
+For a measurable receiving panel \(C\) and label \(i\), set
+\(\xi_i=(1-w_i)(f_i-t_i)\ge0\). For the conditional law \(Y=rx+hZ\)
+put
+\[
+ g_i(x)=\mathbb E[(a-c,b-c)1_{A_i}(Y)\mid X=x].
+\]
+The three probes \(\xi_i p_i,\xi_i g_{i,1},\xi_i g_{i,2}\) on \(C\)
+use the same assigned \(x\) and the same conditional labels of \(Y\)
+as \(H_{\rm cal}\). Cauchy–Schwarz against the measure
+\(1_C(x)\xi_i(x)1_{A_i}(y)\,d\Pr_r(x,y)\) gives
+\[
+ \int_C \xi_i V_i\,d\gamma_2
+ \ \ge\ \frac{|\int_C \xi_i g_i\,d\gamma_2|^2}
+                   {\int_C \xi_i p_i\,d\gamma_2} .
+\tag{CPQ15}
+\]
+Use zero when the denominator vanishes. Summing over any panel
+partition and all labels bounds the full regret, including the
+outgoing term. The ratios are convex quadratic perspectives
+of the three panel probes. The probes can use direct pair kernels
+or the same actual score jets:
+\[
+ \begin{split}
+ g_{i,1}&=(1-r)|x|^2p_i-\frac{h^2}r x\cdot\nabla p_i,\\
+ g_{i,2}&=(r^2-r)|x|^2p_i+2h^2p_i+
+     \bigl(2-\tfrac1r\bigr)h^2 x\cdot\nabla p_i+
+                 \frac{h^4}{r^2}\Delta p_i .
+ \end{split}
+\]
+These identities follow by differentiating the conditional Gaussian
+kernel to express the conditional first moment of \(Y-rx\) and
+the conditional second moment of \(|Y-rx|\) with the label indicator
+present. Take the stronger of (CPQ15) and the angular bound on the same
+regret budget, or apply them on disjoint test panels. For the small-bin
+categorical example in the pilot, the numerical weighted row-moment
+bound retains about half of the full regret term. A positive remainder
+in the calibration comparison is still present on that off-contact
+example.
 
 A similar sharp lower bound for the original hidden square \(\mathbb E_r[G(a-b)^2]\) follows from the latent conditional representation. Use \(X=\sqrt r Z+\sqrt{1-r}W\) and \(Y=\sqrt r Z+\sqrt{1-r}W'\) for independent Gaussian \(Z,W,W'\), distinct from the midpoint-displacement variables used in (DC6). For each \(z\) put \(v_i=\mathbb E[f_i(X)\mid Z=z]\), \(u_i=\mathbb E[a f_i(X)\mid Z=z]\), and \(s_i=\mathbb E[a^2 f_i(X)\mid Z=z]\). Then
 \[
@@ -119,3 +351,5 @@ Write \(\Delta f=f^\pi-f(X)\) in four dimensions. Then the exact quadratic expan
 Indeed \(T_q^{(4)}f(X)= (T_q^{(2)}f)(X)\) because \(X\) is an orthogonal Gaussian projection. The linear part is the conditional score integral shown. Thus a reversal of the two label scores on different radial regions provides a positive candidate-specific witness, with the same actual assignment determining both the swapped slices and the score. More generally one may maximize the linear improvement by keeping the three conditional quotas and solving a two-price assignment problem on the ray. Replacing the quadratic term by any finite Hermite head preserves the inequality.
 
 The competitor conditions require an anchor and a proposed transformation or measurable swapped slices. They do not by themselves prove radial score reversal for an arbitrary nonsimplex maximizer. The unresolved comparison is to derive sufficient positive gain, or sufficiently strong bounds in (CPQ3)–(CPQ5), across every remaining right-contact configuration.
+
+[Shared-assignment competitor experiments at .905](THREE_CELL_CPQ_BALANCED_COMPETITOR_PILOT.md)

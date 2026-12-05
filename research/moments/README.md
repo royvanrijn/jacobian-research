@@ -1794,9 +1794,13 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Unrestricted balanced three-cell stability and uniqueness through .883 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D875_EXTERIOR_0883.md) |
 | Linear exterior surface rows give cubic core error at a right contact | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LINEAR_CORE_ROW_CALIBRATION.md) |
 | Physical orbit comparisons exclude mixed chirality and bound the dilation probe | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PHYSICAL_ORBIT_ANGULAR_MIXING.md) |
-| Positive pair-square calibration and balanced conditional radial competitors | Internal result | proved | [Source](../plurality-stability/THREE_CELL_POSITIVE_DILATION_PAIR_CALIBRATION.md) |
+| Retained positive pair-square calibration and balanced competitors | Internal result | proved | [Source](../plurality-stability/THREE_CELL_POSITIVE_DILATION_PAIR_CALIBRATION.md) |
 | Connected adaptive D875 inner comparison through .8835 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D875_INNER_08835.md) |
 | Unrestricted balanced three-cell stability and uniqueness through .8835 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D875_EXTERIOR_08835.md) |
+| Finite tagged-arm entry from score winding and junction location | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FINITE_TAGGED_ARM_ENTRY.md) |
+| Weighted first angular loss gives a central three-tag chart | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ANGULAR_FIRST_LOSS_CORE.md) |
+| Connected adaptive D875 inner comparison through .884 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D875_INNER_0884.md) |
+| Unrestricted balanced three-cell stability and uniqueness through .884 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D875_EXTERIOR_0884.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
