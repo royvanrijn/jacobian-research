@@ -1715,6 +1715,10 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Finite-rate adjoint detects junction displacement independently of exterior deformation | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADJOINT_JUNCTION_PROBE.md) |
 | Right-contact rigidity for full coarse radial graphs | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RIGHT_CONTACT_RADIAL_SLOPE_BUDGET.md) |
 | Signed binary collar cancellation sharpens exterior stress pinning | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BINARY_ANNULAR_STRESS_CANCELLATION.md) |
+| Right-contact rigidity with compact additional interfaces | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RIGHT_CONTACT_EXTRA_INTERFACES.md) |
+| One central interface network joins the three cleared binary collars | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BINARY_COLLAR_NETWORK.md) |
+| Higher-rate radial mixing at a left contact | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LEFT_CONTACT_RADIAL_MIXING.md) |
+| Exterior pair purity and graph propagation from a finite annulus | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXTERIOR_BINARY_GRAPH_PROPAGATION.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

@@ -24008,6 +24008,62 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Phase density bounds the defective points into binary ray collars. There the cutoff flux and one-endpoint reference gluing combine into an odd part and a positive part. Only the mixed defect interaction remains. A local cut bound provides a quadratic midpoint-density allowance, and choosing the comparison radius balances the remaining terms.
 
+### PIS-THREE-CELL-RIGHT-CONTACT-COMPACT-EXTRA-INTERFACES
+
+[Right-contact rigidity with compact additional interfaces](plurality-stability/THREE_CELL_RIGHT_CONTACT_EXTRA_INTERFACES.md)
+
+**Exact scope:** For each fixed defect radius M and sufficiently high r, an actual balanced planar right-contact maximizer with three complete tagged radial arms at a small common apex, angle at most .06, radial slope at most .32 and matching oriented traces is the regular simplex, even with arbitrary additional interfaces and sufficiently small disagreement inside B_M. The auxiliary three-arm partition can be unbalanced.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Retain both positive extra surface pairings in the radial slope budget. Conditional Gaussian isoperimetry and coarea yield a lower bound that absorbs the mass error. Planar BV Sobolev-Poincare and Gaussian bandwidth interpolation show that extra interfaces have superlinear signed stress cost in the apex displacement.
+
+### PIS-THREE-CELL-BINARY-COLLAR-TAGGED-NETWORK
+
+[One central interface network joins the three cleared binary collars](plurality-stability/THREE_CELL_BINARY_COLLAR_NETWORK.md)
+
+**Exact scope:** Under the explicit proximity and small noise length assumptions, each physical binary corridor has exactly one throughgoing arc and no isolated loop. Returning arcs have penetration below 10^8 ell. A common equilateral cut meets each pair interface once. All three cuts belong to a single connected central interface component with a genuine triple junction, also on the stated shrinking central scale.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The signed local cut charges reverse section crossings; parity proves the through-arc count and the three-tag connectivity. A loop is ruled out by the microscopic binary graph and the auxiliary balanced island comparison.
+
+### PIS-THREE-CELL-LEFT-CONTACT-RADIAL-MIXING
+
+[Higher-rate radial mixing at a left contact](plurality-stability/THREE_CELL_LEFT_CONTACT_RADIAL_MIXING.md)
+
+**Exact scope:** A balanced planar partition tying the simplex value with at least the simplex slope anywhere on [22/25,9/10] has radial width cut strictly below .1098 at probe rate .999. This excludes every realization of the explicit balanced three-type widths for n>=10^8. The class passes earlier one-step, two-step and same-rate independent-endpoint tests on the stated ranges.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The integer secant of (s/r)^j yields a Hermite lower bound at s>r. Monotonicity of the extrapolated simplex tangent gives uniform coverage from an endpoint. Gaussian quantile jitter and directed Arb calculations verify the separation.
+
+### PIS-THREE-CELL-EXTERIOR-BINARY-GRAPH-PROPAGATION
+
+[Exterior pair purity and graph propagation from a finite annulus](plurality-stability/THREE_CELL_EXTERIOR_BINARY_GRAPH_PROPAGATION.md)
+
+**Exact scope:** Conically confined actual balanced planar maximizers with small prices, a binary annulus and the stated central repair admit only the two correct labels in each whole exterior tube. When the confinement aperture is at most lambda/1000 and the oriented pair normals have the slope-lambda bound on 2R through 4R, the far interfaces are analytic graphs of slope at most lambda for sufficiently high r. The existing aperture 1/17 works with slope 1/4 using a longer annulus, and yields tails within the tolerances of the compact-extra-interface comparison. There is no sign hypothesis on central normals.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** A wholesale foreign tail recoloring, the Gaussian halfspace exit bound and exact second-order compact mass repair force exterior pair purity. The translation kernel and a sign flip on a bad exterior tag force all slopes into the desired normal cone. Coarea and one-variable analytic score zero counts control other tags and the unflipped core.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
