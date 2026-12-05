@@ -10,7 +10,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 
 ## Classical background and novelty limits
 
-253 scoped comparisons name 604 DAG nodes, including 187 of 5897 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+253 scoped comparisons name 604 DAG nodes, including 187 of 5901 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -280,6 +280,8 @@ Citation identity, reading a source, verifying a particular application, and pro
 - unmapped external URL: plurality-stability/THREE_CELL_EFFECTIVE_CAP_COMPATIBILITY.md :: https://preprint.press.jhu.edu/ajm/sites/default/files/AJM-christ-iliop.pdf#page=38
 - unmapped external URL: plurality-stability/THREE_CELL_EMPIRICAL_ANGULAR_BOUNDS.md :: https://arxiv.org/abs/math/0510424
 - unmapped external URL: plurality-stability/THREE_CELL_EXACT_ALIGNED_HESSIAN.md :: https://arxiv.org/html/2608.00333v1#A1
+- unmapped external URL: plurality-stability/THREE_CELL_FINITE_LABEL_ISLAND.md :: https://people.dm.unipi.it/novaga/papers/annalisa/fractionalper.pdf
+- unmapped external URL: plurality-stability/THREE_CELL_FINITE_LABEL_ISLAND.md :: https://www.cambridge.org/core/journals/forum-of-mathematics-sigma/article/three-candidate-plurality-is-stablest-for-small-correlations/2C2143844EB4F92A49B36C33002F4631#sec1-4
 - unmapped external URL: plurality-stability/THREE_CELL_HERMITE_MULTIPLIER_FIRST_MOMENT.md :: https://cs.nyu.edu/~khot/papers/kernel.pdf#page=5
 - unmapped external URL: plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md :: https://arxiv.org/html/2608.00333v1#A1
 - unmapped external URL: plurality-stability/THREE_CELL_HIGH_ANGULAR_VARIANCE.md :: https://arxiv.org/abs/math/0701886

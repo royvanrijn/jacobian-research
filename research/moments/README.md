@@ -1702,6 +1702,10 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Labelwise exterior pressure with thin missing-label regions and an arbitrary tail | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LABEL_PRESENCE_PRESSURE.md) |
 | Instability of nearly full oriented circular interfaces and separation of width extremes | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ACTIVE_CIRCULAR_WALLS.md) |
 | Exactly balanced stationary shells obstruct stationarity-only width entry | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STATIONARY_SHELLS.md) |
+| Quantitative three-phase annular width and orientation from a Steiner trace | Internal result | open | [Source](../plurality-stability/THREE_CELL_STEINER_ANNULAR_ENTRY.md) |
+| Pose-relative interior mismatch from a three-arc boundary trace | Internal result | open | [Source](../plurality-stability/THREE_CELL_STEINER_TRACE_TRANSFER.md) |
+| Balanced displaced tripod obstruction and signed pinning tests | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BALANCED_DISPLACEMENT_ENTRY_OBSTRUCTION.md) |
+| Auxiliary Gaussian gate excludes nearly empty annular shells of actual maximizers | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FINITE_LABEL_ISLAND.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
