@@ -1668,6 +1668,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Directed Fréchet coherence and a concave upper bound on radial means | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FRECHET_WIDTH_COHERENCE.md) |
 | Angular-compatible sparse-core comparison at correlation .96 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGH_RATE_COMPATIBLE_CORE_BASIN.md) |
 | Joint cap and angular-mode sparse-core comparison at correlation .97 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGH_RATE_COMPATIBLE_CORE_BASIN.md) |
+| Cubic radial transport with a compatible angular finite-feature comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_QUADRATIC_RADIAL_INTERPOLATION.md) |
+| Continuum radial cut pressure excludes large fixed 0.95 projections | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_MINIMUM_PRESSURE.md) |
+| Directed one-percent compatible core at 0.97 with regional exceptions | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TANGENTIAL_CORE_BASIN.md) |
+| Compatible width basin at 0.97 with an unrestricted central disk | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MIXED_CORE_ANNULUS_BASIN.md) |
+| Directed continuum conditioned-pair projection bounds across 0.95 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONTINUUM_WIDTH_PROJECTION.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

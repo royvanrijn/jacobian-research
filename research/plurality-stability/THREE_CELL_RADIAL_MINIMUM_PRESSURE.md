@@ -1,0 +1,322 @@
+# A radial cut bound for the fixed 0.95 AP7 projection
+
+For a balanced planar three-cell partition \(A\), let \(p_i(t)\) be the
+circular mass of cell \(i\) at squared radius \(2t\), and set
+\(d\nu(t)=e^{-t}\,dt\). Write \(T\) for the regular three-sector simplex.
+Use the fixed first physical AP7 probe \(\varphi\) at \(r_0=19/20\)
+from [the aligned-pair comparison](THREE_CELL_SHARP_ALIGNED_PAIR.md), in the
+normalization implemented by the individual projection checker. Thus
+\(\beta_i=\int\varphi(t)(p_i(t)-1/3)\,d\nu(t)\), and \(\sum_i\beta_i=0\).
+
+**RM1.** For every \(r\in[47499/50000,47501/50000]\), if
+\(S_r(A)\ge S_r(T)\), then
+\[
+  -\frac{239}{2000}<\beta_i<\frac{43}{250}
+  \quad(i=1,2,3),\qquad |\beta|<\frac{27}{125}.
+\]
+This excludes whole projection sectors without requiring radial profile
+proximity, shape assumptions on the angular slices, or a right-contact
+slope inequality. The region inside these bounds remains to be compared.
+
+## Radial cut budget
+
+Let \(K_r\) be the radial Markov kernel, symmetric with respect to \(\nu\),
+and write \(d=1-r^2\) and \(\kappa=r^2/d\). Then
+\[
+ K_r(t,s)=d^{-1}e^{-\kappa(t+s)}
+ I_0(2r\sqrt{ts}/d).
+\]
+At each pair of radii, the angular conditional kernel has uniform marginals,
+so the agreement probability of a fixed label is at most \(\min(p(t),p(s))\).
+Consequently, for a balanced cell with width \(p\),
+\[
+ S_r(A_i)\le \mathcal S_r^{\min}(p)
+ :=\iint K_r(t,s)\min(p(t),p(s))\,d\nu(t)d\nu(s)
+ =\tfrac13-D_r(p),
+\qquad
+ D_r(p):=\tfrac12\iint K_r(t,s)|p(t)-p(s)|\,d\nu(t)d\nu(s).
+\]
+The Borell halfspace bound on the other two labels implies
+\(S_r(A_i)\ge\ell_r:=S_r(T)-2S_r(H)\), where \(H\) is a Gaussian halfspace
+of mass \(1/3\). The existing radial flux checker proves
+\(\ell_{r_0}>1/9+16563/100000\).
+
+To transport the budget, set \(\Delta=1/50000\) and
+\(\bar r=r_0+\Delta\). The derivative bound \(S_{\bar r}'(T)<2\)
+is checked by the simplex slope formula. The halfspace derivative
+satisfies \(2S_s'(H)\le 1/(\pi\sqrt{1-s^2})<2\) for \(0<s\le\bar r\).
+Both derivatives are nonnegative, so \(|\ell_s'|\le2\) on the slab.
+The layer-cake representation is
+\[
+ \mathcal S_s^{\min}(p)=\int_0^1 S_s(1_{\{p\ge u\}})\,du.
+\]
+For \(m_u=\nu\{p\ge u\}\), the Hermite series bounds the derivative
+of the integrand by \(m_u(1-m_u)/(1-\bar r)\). Indeed,
+\(n s^{n-1}\le\sum_{j=0}^{n-1}s^j\le(1-s)^{-1}\). Since
+\(\int_0^1 m_u\,du=1/3\), integrating and applying Jensen yields
+\[
+ D_{r_0}(p)
+ <
+ C:=\frac13-\frac19-\frac{16563}{100000}
+   +\Delta\left(2+\frac{2}{9(1-\bar r)}\right).
+\]
+
+The use of \(\min(p,q)\) can also be understood as the exact concave
+envelope of the normalized, aligned single-label arc agreement on the full
+width square. It is concave, majorizes agreement, and agrees with it at
+the four corners. Each \((p,q)\) is a convex combination of those corners
+with weight \(\min(p,q)\) at \((1,1)\). The other nonzero weights can be
+\(|p-q|\) on the appropriate adjacent corner and \(1-\max(p,q)\) at
+\((0,0)\). Every concave majorant must therefore dominate \(\min(p,q)\).
+The proof below retains the radial coupling in this envelope.
+
+The same obstruction holds with shared label widths. For \(p,q\in\Delta_3\)
+and nonnegative label weights \(\lambda_i\), the concave envelope of weighted
+normalized pair agreement is \(\sum_i\lambda_i\min(p_i,q_i)\), including when
+agreement is optimized over the two angular assignments. This expression is
+a concave majorant by the uniform angular marginals. To see the reverse
+inequality, couple two pure labels with marginals \(p,q\) and put
+\(\min(p_i,q_i)\) on each diagonal entry \(i,i\). The leftover row and column
+masses have disjoint label supports, so they can be coupled off the diagonal.
+At every pure pair the agreement is exactly its diagonal reward. Concavity
+therefore forces any majorant to dominate the displayed value.
+
+### A common coupling can saturate every pair
+
+Suppose the range of a measurable width profile can be ordered so that
+\(p_2\) and \(p_3\) are both nondecreasing. Then \(p_1=1-p_2-p_3\)
+is nonincreasing in the same order. Take one uniform \(U\) on \([0,1]\)
+and at every radius assign label 2 on \([0,p_2]\), label 3 on
+\([1-p_3,1]\), and label 1 on the interval between them. Endpoint
+choices have no effect. Every label interval is nested along the
+order. Thus the probability that any pair of radii both has label
+\(i\) is exactly \(\min(p_i(t),p_i(s))\). The coupling simultaneously
+attains all diagonal bounds for every finite subset of radii and for
+the full measurable profile.
+
+Consequently, a relaxation that only adds common-coupling consistency
+to the diagonal bounds has no additional loss on such profiles. This
+conclusion applies when Gaussian balance is imposed on the given
+marginals. The coupling requires no condition on the balance of a
+realized pure radial assignment.
+
+The [balanced 48-annulus trial at \(r=19/20\)](three_cell_shifted_midpoint_trial.json)
+from [the shifted-midpoint comparison](THREE_CELL_SHIFTED_MIDPOINT.md)
+has this nesting exactly. Sorting its integer rows by decreasing first
+coordinate makes the second and third coordinates nondecreasing. The
+checker verifies the order and all three balances in integer arithmetic.
+
+## Antisymmetric flow certificate
+
+Choose a bounded antisymmetric function \(A(t,s)=-A(s,t)\) with
+\(|A|\le\lambda\), where \(\lambda\ge0\), and let
+\(b(t)=\int K_{r_0}(t,s) A(t,s)\,d\nu(s)\).
+The symmetry identity gives
+\[
+ \int b(t)(p(t)-1/3)\,d\nu(t)
+ =\tfrac12\iint K_{r_0}(t,s)A(t,s)(p(t)-p(s))\,d\nu(t)d\nu(s)
+ \le\lambda D_{r_0}(p).
+\]
+For a sign \(\sigma\in\{-1,1\}\) and constant price \(\xi\), put
+\(R(t)=\sigma\varphi(t)-\xi-b(t)\). Balance and \(0\le p\le1\) give the
+following bound on the entire admissible continuum.
+\[
+ \sigma\beta_i\le \lambda C+
+ \int\max(2R(t)/3,-R(t)/3)\,d\nu(t).                 \tag{RM2}
+\]
+The flow charges differences of one underlying profile. Its divergence is
+subtracted from the pointwise price before integrating.
+
+## Directed replay
+
+The [input](three_cell_radial_minimum_pressure.json) specifies two flows,
+one for each sign. In \(x=\sqrt t\), use the piecewise-linear nonnegative
+hat functions \(\psi_a(x)\) on the listed rational knots in \([0,5]\).
+Extend the last hat as \(1\) and the other hats as \(0\) for \(x>5\).
+For a rational antisymmetric matrix \((A_{ab})\), take
+\[
+ A(t,s)=\sum_{a,b}A_{ab}\psi_a(\sqrt t)\psi_b(\sqrt s).
+\]
+The hats form a partition of unity, so the entrywise capacity bound on
+the matrix proves the required bound on \(A\).
+
+Given \(t=x^2\), the \(K_{r_0}\) conditional law of \(s\) is a
+Poisson mixture of \(\operatorname{Gamma}(n+1,d)\) with mean index
+\(\kappa x^2\). This follows by expanding \(I_0\) in the radial kernel
+and multiplying by \(d\nu(s)\). If \(N_x\) has that Poisson law and
+\[
+ c_{a,n}=\sum_b A_{ab}\mathbb E_{\operatorname{Gamma}(n+1,d)}
+                              \psi_b(\sqrt s),
+\]
+then \(b(x^2)=\sum_a\psi_a(x)U_a(x)\) with
+\(U_a(x)=\mathbb E[c_{a,N_x}]\). The gamma expectations require only
+incomplete gamma differences at integer and half-integer shapes. In
+particular, the first moment of \(\sqrt s\) on any segment is
+\(d^{1/2}\Gamma(n+3/2)/\Gamma(n+1)\) times the corresponding probability
+under \(\operatorname{Gamma}(n+3/2,d)\).
+
+The [checker](check_three_cell_radial_minimum_pressure.py) encloses these
+coefficients and the integrated price with Arb. For a sequence \(c\) with
+forward differences \(\Delta c_n=c_{n+1}-c_n\), differentiation gives
+\[
+ U'_a(x)=2\kappa x\,\mathbb E[\Delta c_{a,N_x}],
+ \qquad
+ U''_a(x)=2\kappa\mathbb E[\Delta c_{a,N_x}]
+       +4\kappa^2x^2\mathbb E[\Delta^2c_{a,N_x}].
+\]
+Interpolation of the neighboring \(U_a\) on each knot interval also
+contributes the cross term \(2(U'_{a+1}-U'_a)/(x_{a+1}-x_a)\).
+All three bounds use forward differences through the retained head and
+the entrywise capacity for the tail. The common Poisson tail for
+\(n\ge339\), \(x\le5\), is bounded by the mass at 339 with mean
+\(25\kappa\), divided by \(1-25\kappa/340\).
+
+On a subinterval of length \(h\) within a knot interval, suppose
+\(|(R(x^2))''|\le M\). In the \(x\) variable the residual differs from
+its linear interpolant by at most \(Mh^2/8\). The residual support
+function \(y\mapsto\max(2y/3,-y/3)\) is convex and \(2/3\)-Lipschitz.
+Thus its endpoints interpolate to an upper bound after adding \(Mh^2/12\).
+The checker integrates the affine upper bound against \(2xe^{-x^2}\,dx\)
+using its mass and first moment. On \(x>5\), Cauchy–Schwarz bounds the
+probe integral by \(\|\varphi\|_2e^{-25/2}\), and capacity bounds the flow
+integral by \(\lambda e^{-25}\).
+
+Replay the following command from the repository root.
+
+    .venv/bin/python -B research/plurality-stability/check_three_cell_radial_minimum_pressure.py
+
+The upper endpoints of RM2 are below \(0.171772\) for \(\sigma=1\)
+and \(0.119270\) for \(\sigma=-1\). The checker verifies the exact
+rational bounds in RM1. Finally, the centered box with coordinate
+bounds \([-0.1195,0.172]\) has vertices given by permutations of
+\((-0.1195,-0.0525,0.172)\). Its squared norm is bounded by
+\(0.0466205<0.216^2\), giving the final projection bound.
+
+## A common-angular correction on three radii
+
+Let \(p^1,p^2,p^3\in\Delta_3\) and \(w_{ab,i}\ge0\). For each label \(i\),
+let \(m_i\) be the smallest of its three widths, and let \(a_i,b_i\) be
+the two indices with the largest widths. Set \(v_i\) equal to the second
+largest width minus \(m_i\), and \(T=\sum_i m_i\). The maximum reward of a
+common coupling of three categorical labels \(X_a\) with these marginals is
+\[
+ V_w=\sum_i m_i\sum_{a<b}w_{ab,i}
+  +\max_{\substack{0\le y_i\le v_i\\\sum_i y_i\le 1-T}}
+                  \sum_i w_{a_i b_i,i}y_i .
+\]
+The remaining linear problem fills capacities in decreasing order of
+reward.
+
+For the upper bound, let \(\pi_{ab,i}\) be any pair diagonal mass.
+Pairs containing an index where the minimum width is attained have
+\(\pi_{ab,i}\le m_i\). Set \(y_i=(\pi_{a_i b_i,i}-m_i)_+\), so \(y_i\le
+v_i\). With at most two positive entries, their selected pairs share a
+radius. At that radius each \(y_i\le p_i^a-m_i\), giving the sum bound.
+With three positive entries, the three selected pair events for distinct
+labels are disjoint since every two selected pairs share a radius.
+Their total mass is at most one, so subtracting \(T\) gives the sum bound.
+For the lower bound, assign mass \(m_i\) to \(X_1=X_2=X_3=i\). The
+residual marginals have mass \(1-T\) each. Make disjoint events of mass
+\(y_i\), fixing \(X_{a_i}=X_{b_i}=i\) on each. At every radius this uses
+at most the available residual mass of each label, and the unspecified
+events can be filled from the remaining margins. This attains at least
+the displayed reward. A pair-coupling bound therefore loses
+\(\max(0,\sum_i v_i-(1-T))\) for equal unit weights. In particular,
+if one selected label has \(v_i=0\), the bound cannot gain anything
+since the other two selected pairs share a radius.
+
+### Transfer to angular Mehler pairs
+
+Set \(x_a=\sqrt{t_a}>0\), and assume the three \(x_a\) obey the triangle
+inequalities. Then
+\[
+ v_a^{\rm phase}=\tfrac12(a_{ab}^{-1}+a_{ac}^{-1}-a_{bc}^{-1})\ge0,
+ \qquad a_{ab}=\frac{2r x_a x_b}{1-r^2}.
+\]
+Take one uniform common phase and add independent real Gaussian jitters
+of variances \(v_a^{\rm phase}\), reducing angles modulo \(2\pi\).
+The \(a,b\) pair phase difference is wrapped \(N(0,1/a_{ab})\),
+whose density relative to uniform circle measure is
+\(\sqrt{2\pi a}\sum_{k\in\mathbb Z}e^{-a(\theta+2\pi k)^2/2}\).
+
+For \(-\pi\le\theta\le\pi\) the \(k=0\) term is at most
+\(e^{-a(1-\cos\theta)}\). The wrapped tail is at most
+\(2e^{-a\pi^2/2}/(1-e^{-4\pi^2a})\). Since the von Mises unnormalized
+density normalized at its peak is at least \(e^{-2a}\), its normalized
+angular law dominates \(\delta_a\) times the wrapped law where
+\[
+ \delta_a=\left[\sqrt{2\pi a}\,e^{-a}I_0(a)
+ \left(1+\frac{2e^{-a(\pi^2/2-2)}}{1-e^{-4\pi^2a}}\right)\right]^{-1}.
+\]
+For \(\delta=\min_{a<b}\delta_{a_{ab}}\), subtracting this common angular
+coupling from all three normalized Mehler laws leaves nonnegative
+remainders of mass \(1-\delta\) with uniform marginals after normalization.
+On that part use the independent pair diagonal bound. Thus the loss
+in the summed Mehler pair agreements compared to their individual
+diagonal bound is at least
+\[
+ \delta\left[\sum_{a<b}\sum_i w_{ab,i}\min(p_i^a,p_i^b)-V_w\right].
+\]
+This loss can be substantial on cyclic widths. It vanishes identically
+on the common-order annuli of the existing shifted-midpoint trial.
+
+For equal rewards the frequently used cyclic example is the
+one in [Angel and Spinka, Section 1](https://arxiv.org/abs/1903.00632).
+On these widths \((1/2,1/2,0),(0,1/2,1/2),(1/2,0,1/2)\),
+with \(r=.95\), \(x=(.9,1,1.1)\), and \(w_{ab,i}=K_r(t_a,t_b)\),
+the checker verifies a common-coupling loss above \(.8433\).
+For each pair its single common label is a half-circle in both
+slices, so the independently aligned deficit from the diagonal
+bound is \(\mathbb E|\theta|/(2\pi)\).
+Expanding \(|\theta|\) in cosines and retaining odd orders through
+43 gives an upper bound on the weighted sum of these pair deficits
+below \(.1815\). Both numbers refer to the three fixed pairs,
+with radial kernel weights and no radial probability factors.
+
+For a measurable profile one can apply the bound to a triple
+of independent radii, setting its loss to zero when the radius
+triangle condition fails. Dividing the integrated bound by
+three gives a valid contribution to the radial agreement
+comparison. One may take the pointwise maximum of the
+three independent angular losses summed together and this
+new common-coupling bound before integrating. The two
+bounds charge the same agreements, so they cannot be added.
+On the nested trial above, even the common-angular correction
+relative to the diagonal envelope vanishes.
+
+### Common Gaussian phase for more than three radii
+
+For \(N\ge2\) radii \(x_a>0\), the same angular transfer can use
+correlated rather than independent Gaussian jitters. Put
+\(D_{ab}=(1-r^2)/(2r x_ax_b)\) for \(a\ne b\), and \(D_{aa}=0\).
+A real Gaussian vector has these increment variances exactly when
+\[
+             \Big(\sum_a x_a\Big)^2
+                 \ \ge\ (N-1)\sum_a x_a^2 .                 \tag{RM3}
+\]
+To see this, its increment matrix must be conditionally negative
+semidefinite. Conversely, if it is, the centered
+matrix \(-PDP/2\), \(P=I-\mathbf1\mathbf1^{\mathsf T}/N\),
+is positive semidefinite and supplies a covariance with the
+required increments. For \(\sum_a c_a=0\) the quadratic form
+of \(D\) is a positive constant times
+\[
+ \left(\sum_a c_a/x_a\right)^2-\sum_a(c_a/x_a)^2.
+\]
+Writing \(z_a=c_a/x_a\), the largest value of
+\((\mathbf1\cdot z)^2/|z|^2\) on \(x^\perp\) is
+\(N-(\sum_a x_a)^2/\sum_a x_a^2\) by orthogonal projection.
+This proves (RM3), including equality where the covariance
+may be singular.
+
+Adding one independent uniform angle again yields uniform
+marginals and the same wrapped-normal pair densities. With
+\(\delta\) the minimum subcoupling coefficient over all pairs,
+the common \(N\)-label coupling optimum supplies the loss
+from the sum of pairwise diagonal bounds. It is the finite
+linear program on the \(3^N\) joint label states with the
+given width marginals. The ordered trial still saturates
+this diagonal comparison even if all its rings can share a
+categorical coupling at once. The Gaussian phase construction
+gives a way to impose actual common angular probes for nearby
+radii satisfying (RM3).

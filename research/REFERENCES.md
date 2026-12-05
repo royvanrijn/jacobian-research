@@ -10,7 +10,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 
 ## Classical background and novelty limits
 
-253 scoped comparisons name 604 DAG nodes, including 187 of 5863 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+253 scoped comparisons name 604 DAG nodes, including 187 of 5868 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -274,6 +274,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 - unmapped external URL: plurality-stability/THREE_CELL_BORELL_ENDPOINT_CHARGES.md :: https://arxiv.org/abs/1805.10961
 - unmapped external URL: plurality-stability/THREE_CELL_BORELL_REVEAL_INTERPOLATION.md :: https://arxiv.org/html/1210.4126
 - unmapped external URL: plurality-stability/THREE_CELL_COMPLETE_POLAR_BAND_080.md :: https://arxiv.org/abs/0903.3362
+- unmapped external URL: plurality-stability/THREE_CELL_CONTINUUM_WIDTH_PROJECTION.md :: https://doi.org/10.1215/S0012-7094-76-04322-2
 - unmapped external URL: plurality-stability/THREE_CELL_EFFECTIVE_CAP_COMPATIBILITY.md :: https://preprint.press.jhu.edu/ajm/sites/default/files/AJM-christ-iliop.pdf#page=38
 - unmapped external URL: plurality-stability/THREE_CELL_EMPIRICAL_ANGULAR_BOUNDS.md :: https://arxiv.org/abs/math/0510424
 - unmapped external URL: plurality-stability/THREE_CELL_EXACT_ALIGNED_HESSIAN.md :: https://arxiv.org/html/2608.00333v1#A1
@@ -286,6 +287,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 - unmapped external URL: plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md :: https://arxiv.org/abs/1911.10292
 - unmapped external URL: plurality-stability/THREE_CELL_NEAR_ONE_VOLUME_NEUTRAL_JUNCTION.md :: https://arxiv.org/abs/1603.05579
 - unmapped external URL: plurality-stability/THREE_CELL_POLAR_PERIMETER_FLOW.md :: https://link.springer.com/article/10.1007/s00526-020-01786-6
+- unmapped external URL: plurality-stability/THREE_CELL_RADIAL_MINIMUM_PRESSURE.md :: https://arxiv.org/abs/1903.00632
 - unmapped external URL: plurality-stability/THREE_CELL_SHARP_ALIGNED_PAIR.md :: https://arxiv.org/html/2608.00333v1#A1
 - unmapped external URL: plurality-stability/THREE_CELL_SHARP_ANGULAR_DIAGONAL.md :: https://www.stevenheilman.org/~heilman/papers/corthreev3.pdf#page=30
 - unmapped external URL: plurality-stability/THREE_CELL_SHARP_CAP_COMPATIBILITY.md :: https://preprint.press.jhu.edu/ajm/sites/default/files/AJM-christ-iliop.pdf#page=38
