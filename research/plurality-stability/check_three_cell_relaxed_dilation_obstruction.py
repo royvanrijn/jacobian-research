@@ -460,3 +460,45 @@ for angle, start, step, tau, amplitude in (
                 assert score > arb(1)/10000,(j,k,theta,score)
                 minimum=min(minimum,float(score.lower()))
 print("Six-point midpoint scalar score lower bound:", minimum)
+
+
+def tilted_polynomials(anchor):
+    rate = arb_poly([arb(9)/10, 1])
+    inverse_scale_squared = (1-rate)*(1/(1-anchor))
+    template = [arb_poly([0]) for _ in range(12)]
+    for n in range(1,12):
+        term = weights[n]*anchor**n*inverse_scale_squared**(n//2)
+        rising = arb(1)
+        for k in range((11-n)//2+1):
+            template[n+2*k] += term*rising*(1-inverse_scale_squared)**k
+            rising *= (arb(n)/2+k)/(k+1)
+    linear = [[arb_poly([0]) for _ in range(2)] for _ in range(2)]
+    for n in range(1,12):
+        for j, coeffs in enumerate(coefficient_polynomials(n)):
+            poly = sum((as_arb(coefficient)*rate**power for power,coefficient in coeffs),arb_poly([0]))
+            linear[n%2][j] += poly*template[n]*(1/weights[n])
+    return template, linear
+
+def tilted_gain_lower(r, tau, anchor, amp, data):
+    template, linear = data
+    x = r-arb(9)/10
+    f = ((1-r)/(1-anchor)).sqrt()
+    _, beta, alpha, _, _ = deformed(r, tau, amp)
+    ell = amp*(linear[0][0](x)+tau*linear[0][1](x)+f*(linear[1][0](x)+tau*linear[1][1](x)))
+    debit = sum((amp*beta[n])**2*template[n](x)*(f if n%2 else 1)/(1+alpha[n])**2 for n in range(1,12))
+    return ell-debit
+
+anchors=[arb(22)/25, arb(17)/20]
+banks=[tilted_polynomials(anchor) for anchor in anchors]
+minimums=[float("inf"),float("inf")]
+for j in range(128):
+    left=arb(9)/10+arb(j)/(100*128)
+    r=left.union(left+arb(1)/(100*128))
+    for k, (tau, anchor, amp, data, target) in enumerate((
+        (arb(0),anchors[0],budget,banks[0],arb(4)/10**7),
+        (arb(7).union(arb(8)),anchors[1],eps,banks[1],arb(4)/10**8),
+    )):
+        out=tilted_gain_lower(r,tau,anchor,amp,data)
+        assert out>target,(j,k,out)
+        minimums[k]=min(minimums[k],float(out.lower()))
+print("Directed anchored rescaling gains (lower bounds):", minimums)

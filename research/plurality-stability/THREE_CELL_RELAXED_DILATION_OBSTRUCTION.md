@@ -472,6 +472,15 @@ separated by parity, and encloses the exact correction
 \(\sqrt{1+d}-1-d/2=-d^2/[2(1+\sqrt{1+d})^2]\) for
 \(d=\varepsilon c_n/W_n\).
 
+## Exact finite dilation at certified lower anchors
+
+The same coefficient profiles fail an
+[exact finite-anchor tilt test](THREE_CELL_FINITE_ANCHOR_DENSITY_TILT.md).
+Matching difference variance and expanding the polynomial part of
+the centered dilation gives certified gains above the simplex
+value at \(s=.88\) for RW1 and \(s=.85\) for RW5. The same replay
+checks both bands without differentiating at the base rate.
+
 ## Directed replay
 
 Run the following command at the repository root.

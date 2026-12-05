@@ -24370,7 +24370,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Finite reweightings of the simplex chaoses preserve the affine symmetries coefficientwise. The positive shear and dilation margins and weighted-norm residuals are enclosed by directed Arb. An interval-bracketed scalar parameter sets the quadratic residual exactly to zero. The test makes no exclusion of an actual right contact. The uniform witnesses separately fail a cubic Gaussian stream equation and individual score range at the contact rate. Six-observation score Gram tests inside radius 1.5 also reject them, with every label score at every tested midpoint in its scalar admissible range.
+**Verification limits:** Finite reweightings of the simplex chaoses preserve the affine symmetries coefficientwise. The positive shear and dilation margins and weighted-norm residuals are enclosed by directed Arb. An interval-bracketed scalar parameter sets the quadratic residual exactly to zero. The test makes no exclusion of an actual right contact. The uniform witnesses separately fail a cubic Gaussian stream equation and individual score range at the contact rate. Six-observation score Gram tests inside radius 1.5 also reject them, with every label score at every tested midpoint in its scalar admissible range. Difference-variance-matched centered expansions separately violate the certified lower anchors at .88 and .85, with an exact Laguerre scaling check.
 
 ### PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-22000007-25000000
 
@@ -24427,6 +24427,62 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Translate both Gaussian endpoints and evaluate the moved midpoint. Apply Gaussian commutation and bound the quadratic transfer pressure term by entropy. The trace corollary uses the conjugate reciprocal-gradient estimate and radial coarea.
+
+### PIS-THREE-CELL-FINITE-ANCHOR-DENSITY-TILT
+
+[Exact finite Gaussian tilts with matched difference variance at correlation anchors](plurality-stability/THREE_CELL_FINITE_ANCHOR_DENSITY_TILT.md)
+
+**Exact scope:** For arbitrary ordinary balanced planar partitions, exact affine likelihood ratios and ordinary quota repair give finite tests at every known simplex-optimal anchor. Matching the difference variance reduces the pair tilt to a single Gaussian midpoint coordinate; displaced radial moments give exact omitted mass bounds. Full centroid rank allows an exactly balanced local choice of shift. Both retained formal Hermite families separately fail the fixed unconditional lower anchors .88 and .85 across their parameter bands.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Change of variables in the correlated Gaussian measure, positive dominated exponential polynomials, exact total Gaussian moment errors, rank-based analytic quota repair, and directed Laguerre transport of the two prior relaxed families.
+
+### PIS-THREE-CELL-ANTIPODAL-TANGENT-CAP
+
+[Antipodal first and harmonic second moments constrain the tangential dilation cap](plurality-stability/THREE_CELL_ANTIPODAL_TANGENT_CAP.md)
+
+**Exact scope:** Every ordinary planar three-cell partition satisfies a joint first-weight and harmonic second-weight bound obtained by pairing antipodal labels. On [0.90,0.91] it gives W2<27/125 at zero-flux right contacts, also at zero-flux tangential left contacts, and dilation energy below 12/125 at tangential zero-flux contacts with accumulating simplex-optimal anchors.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Antipodal support, a sharp centered three-vector perimeter bound, the finite-anchor curvature condition and 1024 directed rate slabs using the exact simplex derivatives.
+
+### PIS-THREE-CELL-DILATION-TURNING-BUDGET
+
+[Local dilation turning and thin-layer multiplicity bounds](plurality-stability/THREE_CELL_DILATION_TURNING_BUDGET.md)
+
+**Exact scope:** For actual planar maximizers, a one-tag critical reciprocal-mass estimate bounds local total curvature, excludes small closed curves, and gives cubic energy cost for radial inclination on two-sided regular arcs. On [0.90,1) the bound is uniform on the stated physical radius bands. A separate projected multiplicity inequality excludes prolonged thin layers even with variable tags and, in one band, five percent missing fibers. Triple-near turns and entry into a clean collar remain open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Jensen in the conjugated Gaussian surface kernel, curvature and arclength bounds, projected coarea with a prescribed trial density, and directed uniform rate and radius bounds.
+
+### PIS-THREE-CELL-WINNER-GRAM-PALETTE-STATIONARITY
+
+[Winner-localizing score Grams and finite priced stationarity for a Hermite palette](plurality-stability/THREE_CELL_WINNER_GRAM_PALETTE_STATIONARITY.md)
+
+**Exact scope:** Joint winner score Grams and full label rank reconstruct ordinary deterministic winners in the all-probe limit. Full compact priced stationarity excludes every finite polynomial perturbation of a simplex with fixed label sum and balance. A directed 17-observation test rejects the entire nonzero scalar Hermite palette through degree eleven with coefficient norm at most 1/50 on [0.90,0.91]. The weak-probe extension bounds the head by its smoothed residual for actual stationary assignments satisfying the stated profile hypotheses.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Mehler Gram density, common translation prices, analytic continuation on the reference sectors, directed finite row preconditioning, and a polynomial weak formulation with finite Hermite bands.
 
 ### Supporting statements and targets
 

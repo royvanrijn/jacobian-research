@@ -1745,6 +1745,10 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Unrestricted balanced three-cell near-one interval with width 10^(-370)/2 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_SHORT_LAUNCH_185.md) |
 | Finite shape–correlation comparison for balanced dilation | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FINITE_ANCHOR_DILATION.md) |
 | Translation determines stationary pressure from the same score assignment | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARED_TRANSLATION_PRESSURE.md) |
+| Exact finite Gaussian tilts with matched difference variance at correlation anchors | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FINITE_ANCHOR_DENSITY_TILT.md) |
+| Antipodal first and harmonic second moments constrain the tangential dilation cap | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ANTIPODAL_TANGENT_CAP.md) |
+| Local dilation turning and thin-layer multiplicity bounds | Internal result | proved | [Source](../plurality-stability/THREE_CELL_DILATION_TURNING_BUDGET.md) |
+| Winner-localizing score Grams and finite priced stationarity for a Hermite palette | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WINNER_GRAM_PALETTE_STATIONARITY.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
