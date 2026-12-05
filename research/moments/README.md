@@ -1673,6 +1673,13 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Directed one-percent compatible core at 0.97 with regional exceptions | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TANGENTIAL_CORE_BASIN.md) |
 | Compatible width basin at 0.97 with an unrestricted central disk | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MIXED_CORE_ANNULUS_BASIN.md) |
 | Directed continuum conditioned-pair projection bounds across 0.95 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONTINUUM_WIDTH_PROJECTION.md) |
+| Exact consecutive-arc optimizers for two coupled angular harmonics | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONSECUTIVE_TWO_HARMONICS.md) |
+| Full local two-circle optimum and a Gaussian width basin on compact bands | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONSECUTIVE_TWO_HARMONICS.md) |
+| Directed shifted-Gaussian width-floor comparison through 0.97 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHIFTED_GAUSSIAN_WIDTH_BAND.md) |
+| Directed width-floor band through 0.97 with an unrestricted central disk | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHIFTED_GAUSSIAN_WIDTH_BAND.md) |
+| Width-floor comparison is robust to exceptional radii throughout 0.88 to 0.97 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHIFTED_GAUSSIAN_WIDTH_BAND.md) |
+| Signed cosine midpoint reserve and exact surviving controls near 0.95 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADDITIONAL_MIDPOINT_RESERVE.md) |
+| Cross-label Fourier Gram reserves on three inner radial regions around 0.95 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_INNER_ANGULAR_GRAM.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

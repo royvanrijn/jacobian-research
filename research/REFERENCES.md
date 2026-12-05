@@ -10,7 +10,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 
 ## Classical background and novelty limits
 
-253 scoped comparisons name 604 DAG nodes, including 187 of 5868 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+253 scoped comparisons name 604 DAG nodes, including 187 of 5875 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -270,6 +270,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 
 ## Reference issues
 
+- unmapped external URL: plurality-stability/THREE_CELL_ADDITIONAL_MIDPOINT_RESERVE.md :: https://ems.press/journals/jems/articles/11976
 - unmapped external URL: plurality-stability/THREE_CELL_BINARY_TAIL_DIRECTION_OBSTRUCTION.md :: https://doi.org/10.1007/BF01472256
 - unmapped external URL: plurality-stability/THREE_CELL_BORELL_ENDPOINT_CHARGES.md :: https://arxiv.org/abs/1805.10961
 - unmapped external URL: plurality-stability/THREE_CELL_BORELL_REVEAL_INTERPOLATION.md :: https://arxiv.org/html/1210.4126
@@ -281,6 +282,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 - unmapped external URL: plurality-stability/THREE_CELL_HERMITE_MULTIPLIER_FIRST_MOMENT.md :: https://cs.nyu.edu/~khot/papers/kernel.pdf#page=5
 - unmapped external URL: plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md :: https://arxiv.org/html/2608.00333v1#A1
 - unmapped external URL: plurality-stability/THREE_CELL_HIGH_ANGULAR_VARIANCE.md :: https://arxiv.org/abs/math/0701886
+- unmapped external URL: plurality-stability/THREE_CELL_INNER_ANGULAR_GRAM.md :: https://preprint.press.jhu.edu/ajm/sites/default/files/AJM-christ-iliop.pdf#page=2
 - unmapped external URL: plurality-stability/THREE_CELL_JOINT_RADIAL_HEAD_COMPARISON.md :: https://doi.org/10.1080/17476938908814351
 - unmapped external URL: plurality-stability/THREE_CELL_NEAR_ONE_EQUAL_MASS_RADII.md :: https://diposit.ub.edu/server/api/core/bitstreams/fa0ea67a-b70f-4f37-a66a-56b057fcb41b/content#page=22
 - unmapped external URL: plurality-stability/THREE_CELL_NEAR_ONE_EQUAL_MASS_RADII.md :: https://doi.org/10.1215/S0012-7094-76-04322-2
