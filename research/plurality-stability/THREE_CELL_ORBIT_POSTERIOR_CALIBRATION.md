@@ -73,9 +73,47 @@ A trace-free bound follows from row \(i\) and column \(j\): \(Y_{ij}\le p-Y_{ii}
 \]
 This is useful on neighboring-ray defects where the unassigned spectator posterior is small. It comes from (OP4) by a single Jensen inequality.
 
+## Radial strengthening of the posterior cost
+
+The shell term in (OP3) can use the actual radius of the
+observation. Set \(a=r|x|/h\) and, for \(a>0\), put
+\[
+ \Lambda(a)=\min\left(1,\
+ \min_{\xi\in\{1/3,\,1/2,\,2/3\}}
+   \max\left(e^{-(1-\xi)^2a^2/2},
+                     \frac{\sqrt{\pi/(8\xi)}}{a}\right)\right).
+\]
+Use \(\Lambda(0)=1\). Then (OP3)–(OP5) hold with
+\[
+ \Psi_a(p)=2\int_0^p[-\log(1-v)]^2\,dv+
+                        \frac{p^3}{6\Lambda(a)^2}.
+ \tag{OP6}
+\]
+In fact the conditional density of \(s=|Z_x|^2/h^2\) is
+\(\frac12 e^{-(s+a^2)/2}I_0(a\sqrt s)\), by planar
+polar integration. For \(z>0\),
+\[
+ I_0(z)\le e^z\min\bigl(1,\sqrt{\pi/(8z)}\bigr).
+\]
+The second bound follows by integrating
+\(e^{-2z\theta^2/\pi^2}\) in the angular integral, since
+\(1-\cos\theta\ge2\theta^2/\pi^2\) on \([0,\pi]\).
+If \(\sqrt s\le\xi a\), the exponential factor remaining
+after extracting \(e^{a\sqrt s}\) is at most
+\(e^{-(1-\xi)^2a^2/2}\). Otherwise the inverse square-root
+factor is at most \(\sqrt{\pi/(8\xi)}/a\). Thus the density
+is at most \(\Lambda(a)/2\), and the shell of scaled width
+\(2t\) has probability at most \(\Lambda(a)t\). The lower
+quantile for the second observable in (OP3) is now
+\(v/\Lambda(a)\), giving (OP6). The same \(a\) occurs on
+all three rotated points, so the perspective and transport
+arguments are unchanged.
+
 ## Matched numerical diagnostic
 
-At \(r=.905\) on the amplitude-.15 inner-wide ring partition of (VM9), the measured debit \(r^2\mathcal R/(2h^4)\) is about \(.221438\). The previous constant incoming benchmark is \(.0002660\), and the unpriced posterior Jensen bound (OP4) is \(.003974\). Minimizing over the transportation interval while retaining the actual pointwise score and trace gives \(.003025\), and (OP5) alone gives \(.002273\). These values are floating-point diagnostics on the same off-contact, nonstationary template. For the nominal choice \(\beta=0\), \(\int b=S_r(H)\simeq.0285783\), \(\int(\max_j w_j-F\cdot w)\simeq.0211095\), and \(\int(\max_j w_j-F\cdot w-b)_+\simeq.0053265\). In particular the averaged winner rule is violated on this test. These numerical values concern just the specified template.
+At \(r=.905\) on the amplitude-.15 inner-wide ring partition of (VM9), the measured debit \(r^2\mathcal R/(2h^4)\) is about \(.221438\). The previous constant incoming benchmark is \(.0002660\), and the unpriced posterior Jensen bound (OP4) is \(.003974\). Minimizing over the transportation interval while retaining the actual pointwise score and trace gives \(.003025\), and (OP5) alone gives \(.002273\). These values are floating-point diagnostics on the same off-contact, nonstationary template. For the nominal choice \(\beta=0\), \(\int b=S_r(H)\simeq.0285783\), \(\int(\max_j w_j-F\cdot w)\simeq.0211095\), and \(\int(\max_j w_j-F\cdot w-b)_+\simeq.0053265\). In particular the averaged winner rule is violated on this test. With the radial shell bound (OP6), the three bounds become
+\(.007519\), \(.006511\), and \(.004832\), respectively.
+These numerical values concern just the specified template.
 
 [Retained regret (CPQ5), (CPQ9)–(CPQ11)](THREE_CELL_POSITIVE_DILATION_PAIR_CALIBRATION.md)
 · [Actual orbit scores and masks (PG10)–(PG12)](THREE_CELL_THREE_WAY_CYCLIC_PURIFICATIONS.md)

@@ -54,17 +54,29 @@ angles = np.concatenate([(b+a)/2+x*(b-a)/2 for a,b in zip(breaks[:-1],breaks[1:]
 angular_weight = np.concatenate([w*(b-a)/2/period for a,b in zip(breaks[:-1],breaks[1:])])
 
 
-def psi(p):
-    p = np.clip(p,0,1-1e-14)
+def psi(p, shell_cap):
+    p = np.clip(p, 0, 1-1e-14)
     L = -np.log1p(-p)
-    return 2*(2-(1-p)*(L*L+2*L+2))+p**3/6
+    return 2*(2-(1-p)*(L*L+2*L+2))+p**3/(6*shell_cap**2)
+
+
+def noncentral_shell_cap(center):
+    bounds = [max(np.exp(-(1-z)**2*center**2/2),
+                  np.sqrt(pi/(8*z))/center) for z in (1/3, 1/2, 2/3)]
+    return min(1., *bounds)
 
 
 def divide(a,b):
     return np.divide(a,b,out=np.zeros_like(a),where=b>1e-9)
 
 
-columns = ("B", "int max score - F score", "int positive PG10 violation", "exact CPQ debit", "constant floor incoming benchmark", "actual orbit-Jensen debit", "least trace-matched transport debit", "binary spectator-only debit")
+columns = (
+    "B", "int max score - F score", "int positive PG10 violation",
+    "exact CPQ debit", "constant floor incoming benchmark",
+    "actual orbit-Jensen debit", "least trace-matched transport debit",
+    "binary spectator-only debit", "radial orbit-Jensen debit",
+    "radial trace-matched transport debit", "radial binary spectator-only debit",
+)
 values = np.zeros(len(columns))
 b_range = [np.inf,-np.inf]
 for k,R0 in enumerate(t):
@@ -95,9 +107,6 @@ for k,R0 in enumerate(t):
     regret = a[:,None,:]*(onehot-ref[:,None,:])
     exact = r*r/(2*d*d)*np.mean(np.sum(regret*vs,axis=2),axis=1)
     old = r*r/100*np.sum(a*(1-ref)*F,axis=1)
-    incoming = a*(1-ref)*F*psi(divide(diag,F))
-    outgoing = -a*ref*(1-F)*psi(divide(W-diag,1-F))
-    jensen = r*r/2*np.sum(incoming+outgoing,axis=1)
     m_mask = np.count_nonzero(F>1e-9,axis=1)==2
     idx = np.nonzero(m_mask)[0]
     j = np.argmax((1-ref)*F,axis=1)[idx]
@@ -107,11 +116,19 @@ for k,R0 in enumerate(t):
     assert np.min(p)>0
     spec = W[idx,3-i-j]
     xmax = np.minimum.reduce([W[idx,i],K[idx],(p-W[idx,j]+K[idx])/2])
-    transport = np.zeros_like(angles)
-    transport[idx] = r*r/2*m*(a[idx,j]*psi((K[idx]-xmax)/m)-a[idx,i]*psi((W[idx,i]-xmax)/m))
-    binary = np.zeros_like(angles)
-    binary[idx] = r*r*m*np.minimum(a[idx,j],-a[idx,i])*psi(np.maximum(1-spec/m,0)/2)
-    moments = [b,loss,np.maximum(loss-b,0),exact,old,jensen,transport,binary]
+
+    moments = [b,loss,np.maximum(loss-b,0),exact,old]
+    for cap in (1., noncentral_shell_cap(r*np.sqrt(2*R0/d))):
+        incoming = a*(1-ref)*F*psi(divide(diag,F),cap)
+        outgoing = -a*ref*(1-F)*psi(divide(W-diag,1-F),cap)
+        jensen = r*r/2*np.sum(incoming+outgoing,axis=1)
+        transport = np.zeros_like(angles)
+        transport[idx] = r*r/2*m*(a[idx,j]*psi((K[idx]-xmax)/m,cap)
+                                  -a[idx,i]*psi((W[idx,i]-xmax)/m,cap))
+        binary = np.zeros_like(angles)
+        binary[idx] = (r*r*m*np.minimum(a[idx,j],-a[idx,i])
+                       *psi(np.maximum(1-spec/m,0)/2,cap))
+        moments.extend((jensen,transport,binary))
     values += radial_weight[k]*np.stack(moments)@angular_weight
 for key,val in zip(columns,values,strict=True):
     print(key, f"{val:.12g}")
