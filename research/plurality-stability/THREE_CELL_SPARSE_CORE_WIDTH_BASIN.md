@@ -134,10 +134,13 @@ which omits the local Taylor tail altogether.
 
 Put \(I=\int d\nu/d_C\) and
 \(\bar F=I^{-1}\int F\,d\nu/d_C\).
-The same finite metric bounds the squared mean of \(F\).
-Restore the AP constant coefficient, which was absent in the
-balanced comparison, and add the AP tail bound divided by \(I\).
-The replay gives \(\|\bar F\|^2<3.157\).
+For the uncentered mean energy restore the AP radial constant
+coefficient and drop the whole negative even angular correction.
+Its truncation in the balanced pairing omits the constant coordinate
+inside a squared term, so it is used only on the balanced subspace.
+The remaining nonnegative matrix is an upper bound on the mean
+energy after adding the AP tail bound divided by \(I\).
+The replay gives \(\|\bar F\|^2<3.231\).
 
 On \(G\) lower-bound \(D_G\) by \((1-\eta)d_C\).
 Indeed both raw diagonal factors vanish at \(a=0\) and have
@@ -178,7 +181,7 @@ On the interval \([1/100,4]\), the maximum of
 Use the AP lower step row on both pieces and
 \(\int_B t^{-1/2}d\nu\le2\sqrt{\nu(B)}\), which follows by
 \(u=1-e^{-t}\) and \(t\ge u\).
-The replay bounds (SCB2) by \(0.000787019\).
+The replay bounds (SCB2) by \(0.000790454\).
 
 For the remaining local Taylor tail, the angular coefficient
 difference in any degree has modulus at most two. If
@@ -198,7 +201,7 @@ tail charge below \(0.000256950\).
 
 Together, the spectral bound divided by \(1-\eta\),
 the sparse charge in (SCB2), and this tail charge sum to less
-than \(0.999556\). With the remaining negative diagonal
+than \(0.99956\). With the remaining negative diagonal
 in (SCB1) this proves strict negativity for every nonzero
 balanced \(z\) in the stated basin. The numerical comparison is at the
 single stated rate.

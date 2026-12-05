@@ -126,7 +126,7 @@ def verify():
                    for a,b,w,near,core in row_point(Q(19,20),Q(4),150,A,M)
                    if core)
     assert core_floor*(1-enclose(Q(1204,10**8)))>enclose(Q(4,5))
-    assert (1-Q('0.999556'))*Q(4,5)>Q(1,3000)
+    assert (1-Q('0.99956'))*Q(4,5)>Q(1,3000)
     # Ordinary core means, not nodal interpolation values.
     h=Q(1,600000)
     mu=Q(1,3000)

@@ -174,11 +174,14 @@ def matrix_check(rate,T,delta,N,M,J,mesh,cap,prec):
     first=positive_pivots(G)
     second=positive_pivots(target*G-G*P*G)
     print('directed point',rate,T,delta,cap,'Gram',float(first),'test',float(second),flush=True)
-    # The AP pairing and all retained local correction terms are positive
-    # polar feature covariances. Bound the exact mean in the reference row.
+    # The signed even correction in H dropped the constant coordinate
+    # on the balanced subspace. For the uncentered mean, discard the
+    # entire negative correction and include the radial constant term.
     mean=arb_mat([[means[i][j,0]/aa] for i,j in indexing])
-    mean_energy=(1+(mean.transpose()*P*mean)[0,0]+ap_tail/aa).upper()
-    assert mean_energy>0
+    P_nonnegative=arb_mat([[arb(int(i==j)) if i<N and j<N else P[i,j]
+                            for j in range(len(indexing))] for i in range(len(indexing))])
+    mean_energy=(1+(mean.transpose()*P_nonnegative*mean)[0,0]+ap_tail/aa).upper()
+    assert 0<mean_energy<enclose(Q("3.231"))
     occupancy=Q(1,10**9)
     origin=Q(1,100)
     ap_rows=list(lower_rows(rate,4))
@@ -218,7 +221,7 @@ def matrix_check(rate,T,delta,N,M,J,mesh,cap,prec):
     reciprocal_cap=(1+arb.pi().sqrt())/uniform
     rem_tail=2*relative_tail/d*(rate_exponent*x_cap).exp()*reciprocal_cap
     total_upper=enclose(cap)/(1-rel_loss)+smallset+rem_tail
-    assert total_upper<1
+    assert total_upper<enclose(Q('.99956'))
     print('occupancy',occupancy,'unconditional width energy',
           occupancy*delta**2,'mean',float(mean_energy),
           'sparse loss',float(smallset),'row loss',float(rel_loss),

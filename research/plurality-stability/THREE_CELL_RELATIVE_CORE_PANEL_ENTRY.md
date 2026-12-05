@@ -38,7 +38,7 @@ The [directed sparse-core comparison](THREE_CELL_SPARSE_CORE_WIDTH_BASIN.md) the
 \[
  X_r(u)\le -E_u/3000 .
 \]
-Indeed its relative upper coefficient is less than \(0.999556\)
+Indeed its relative upper coefficient is less than \(0.99956\)
 and the comparison row is uniformly greater than \(4w/5\)
 for those masks. This last row constant is also checked in the
 panel replay.

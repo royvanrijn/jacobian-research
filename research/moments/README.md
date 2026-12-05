@@ -1663,6 +1663,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Relative entry from finite core means at correlation .95 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RELATIVE_CORE_PANEL_ENTRY.md) |
 | Unrestricted width secants fail on an AP7 disk at correlation .95 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_UNRESTRICTED_SECANT_OBSTRUCTION.md) |
 | Local phase covariance passes the individual stability floors at .95 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LOCAL_PHASE_COVARIANCE_OBSTRUCTION.md) |
+| Conditioned pair balance excludes annular width families near .95 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONDITIONED_PAIR_WIDTHS.md) |
+| A continuum moderate radial-moment exclusion near .95 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MODERATE_RADIAL_MOMENT_TUBE.md) |
+| Directed Fréchet coherence and a concave upper bound on radial means | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FRECHET_WIDTH_COHERENCE.md) |
+| Angular-compatible sparse-core comparison at correlation .96 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGH_RATE_COMPATIBLE_CORE_BASIN.md) |
+| Joint cap and angular-mode sparse-core comparison at correlation .97 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGH_RATE_COMPATIBLE_CORE_BASIN.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
