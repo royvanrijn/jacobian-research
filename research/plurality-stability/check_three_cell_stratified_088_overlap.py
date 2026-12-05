@@ -1,7 +1,9 @@
 """Directed relative correlation slope from the sharp .88 radial row."""
 from fractions import Fraction as Q
+from pathlib import Path
 import json
 from flint import arb, ctx
+import check_three_cell_radial_angular_price_inner as inner
 from check_three_cell_sharp_angular_diagonal import sharp_rows,WITNESSES
 from check_three_cell_radial_angular_prices import enclose
 from check_three_cell_radial_angular_d875_fourth import verify_radial
@@ -9,8 +11,8 @@ from check_three_cell_phase_rate_transport import simplex,slope
 
 LEFT=Q(".88")
 HIGH=Q(".880001")
-RIGHT=Q(".88000028")
-CLASSIFIED=Q(".8800008")
+RIGHT=Q(".88000087")
+SLOPE_CAP=Q(".689")
 
 def strip_quadrature(rows,q,step=Q(1,40),outer=Q(12)):
     # Opposite-side strip average is bounded by min(1,9/(4A)), as in
@@ -68,6 +70,27 @@ def strip_quadrature(rows,q,step=Q(1,40),outer=Q(12)):
     bound=max(bound,(distant+exterior(sep)).upper())
     return (bound/d/(arb(1).exp()*enclose(LEFT)*(q/enclose(HIGH)).log())).upper()
 
+def verify_refined_weak_annulus(rows,direction):
+    retained = Path(__file__).with_name("three_cell_d875_seventh_angular_inner.json")
+    record = json.loads(retained.read_text())["large"]
+    inner.configure_width_grid(420,Q(7,200),diagonal_degrees=56)
+    inner.load_case(LEFT,LEFT,dict(record,c=".86816",tau=".6627"),
+                    probe=(direction,Q(".875")),radial_row=rows,signed_remainder=True)
+    windows = (
+        (".0158",".01620",".93",".0013"),
+        (".01620",".01660",".9325",".0017"),
+        (".01660",".017",".935",".0021"),
+    )
+    rate = enclose(LEFT)
+    for lower,upper,scale,reserve in windows:
+        a,b,k,margin = map(Q,(lower,upper,scale,reserve))
+        kk = enclose(k)
+        value = inner.run_test(rate,rate,enclose(k*b),740,enclose(k*a))
+        upper_gain = inner.TAU-kk*inner.GAMMA+kk**2*(value+inner.GAMMA-inner.TAU)
+        assert upper_gain < -enclose(margin), (lower,upper,upper_gain)
+        print("refined weak annulus",lower,upper,"relative upper",upper_gain.upper(),flush=True)
+
+
 def main():
     ctx.prec=120
     rows=sharp_rows(LEFT,fine=True)
@@ -80,28 +103,30 @@ def main():
     print("relative upper slope",signed_bound,flush=True)
     ctx.prec=384
     pt,=[v for v in json.loads(WITNESSES.read_text())["point_rank_one"] if Q(v["rate"])==Q(".875")]
-    verify_radial(rows,HIGH,tuple(pt["direction"]),Q(".6627"),Q(".8682"),Q(".869"))
+    direction = tuple(pt["direction"])
+    verify_radial(rows,HIGH,direction,Q(".6627"),Q(".8682"),Q(".869"))
+    verify_refined_weak_annulus(rows,direction)
     small_relative=Q(".13184")*Q(".032")/(Q(".6627")+Q(".032"))
-    assert small_relative>130*(CLASSIFIED-LEFT)
+    assert small_relative>130*(RIGHT-LEFT)
     mid_relative=130*Q(".6627")/Q(".131")
-    assert Q(".00019")>mid_relative*(RIGHT-LEFT)
     annuli=((Q(".008"),Q(".0515")),(Q(".0103"),Q(".0464")),
             (Q(".0117"),Q(".0442")),(Q(".0138"),Q(".0316")),
-            (Q(".0158"),Q(".00019")),(Q(".017"),Q(".00203")),
+            (Q(".0158"),Q(".0013")),(Q(".017"),Q(".00203")),
             (Q(".018"),Q(".00322")),(Q(".019"),Q(".00073")))
     def absolute_slope(reserve):
         lo,hi=map(enclose,(LEFT,HIGH))
         mass=arb(2)/3
         centered=simplex(lo)-arb(1)/3-enclose(reserve)
-        alpha=(centered/mass).log()/lo.log()
-        assert 1<alpha and 0<centered<mass
-        return mass*alpha*hi**(alpha-1)-slope(lo)
-    for index,(radius,reserve) in enumerate(annuli):
-        assert absolute_slope(radius**2*reserve)<enclose(Q(".7"))
-        paid=reserve>mid_relative*(CLASSIFIED-LEFT) or radius**2*reserve>Q(".7")*(CLASSIFIED-LEFT)
-        assert paid==(index!=4)
-    assert absolute_slope(Q(".0000006"))<enclose(Q(".7"))
-    assert Q(".0000006")>Q(".7")*(CLASSIFIED-LEFT)
-    print("strict through",RIGHT, "possible branches through",CLASSIFIED, "0.0158–0.017")
+        # For rates above LEFT the concave power envelope on the
+        # discrete Hermite points has its affine segment at degrees 3, 4.
+        assert mass*lo**4 < centered < mass*lo**3
+        fraction = (centered/mass-lo**4)/(lo**3-lo**4)
+        return mass*(3*fraction*hi**2+4*(1-fraction)*hi**3)-slope(lo)
+    for radius,reserve in annuli:
+        assert absolute_slope(radius**2*reserve)<enclose(SLOPE_CAP)
+        assert reserve>mid_relative*(RIGHT-LEFT) or radius**2*reserve>SLOPE_CAP*(RIGHT-LEFT)
+    assert absolute_slope(Q(".0000006"))<enclose(SLOPE_CAP)
+    assert Q(".0000006")>SLOPE_CAP*(RIGHT-LEFT)
+    print("strict through",RIGHT,flush=True)
 if __name__=="__main__":
     main()

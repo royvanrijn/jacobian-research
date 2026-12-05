@@ -1749,6 +1749,10 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Antipodal first and harmonic second moments constrain the tangential dilation cap | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ANTIPODAL_TANGENT_CAP.md) |
 | Local dilation turning and thin-layer multiplicity bounds | Internal result | proved | [Source](../plurality-stability/THREE_CELL_DILATION_TURNING_BUDGET.md) |
 | Winner-localizing score Grams and finite priced stationarity for a Hermite palette | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WINNER_GRAM_PALETTE_STATIONARITY.md) |
+| Unrestricted balanced three-cell stability and uniqueness through .88000087 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STRATIFIED_088_OVERLAP.md) |
+| Unrestricted balanced three-cell near-one interval with width 10^(-354)/2 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_SHORT_LAUNCH_177.md) |
+| Joint radial flux, harmonic quadratic energy and conditional score constraints | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_ANGULAR_QUADRATIC_CONTACT.md) |
+| Cyclic latent tilts exclude projected score neighborhoods of two relaxed families | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CYCLIC_LATENT_ANCHOR_OVERLAP.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

@@ -1,10 +1,17 @@
 # Stratified strict continuation above .880
 
-The sharp diagonal row and the existing point reserves prove strict comparison for all nonconstant balanced width profiles throughout
+The sharp diagonal row, a refined width-price test and
+a discrete Hermite envelope give strict comparison for all
+nonconstant balanced width profiles throughout
 \[
-  [.88, .88000028]=[22/25,22000007/25000000].
+  [.88,.88000087]=[22/25,88000087/100000000].
 \]
-Combined with the existing result below .88 and the equal-width equality argument, this extends the unconditional Gaussian simplex optimality and uniqueness interval through .88000028. Through .8800008 the same calculation leaves only profiles with D875 probe amplitude in \([.0158,.017]\), outside the fixed-pair D950 basin, as possible nonnegative aligned gains. This is a local continuation at .88.
+Combined with the existing result below .88 and the equal-width
+equality argument, this extends the unconditional Gaussian simplex
+optimality and uniqueness interval through .88000087. The balanced
+low-influence voting transfer applies at every fixed rate in the
+extended interval.
+[Full polar comparison and equality](THREE_CELL_COMPLETE_POLAR_BAND_080.md)
 
 ## Relative angular slope
 
@@ -26,14 +33,75 @@ At the origin \(d_{.88}(y^2)\) is a positive multiple of \(y\). Elsewhere it has
 
 ## Cover of width moments
 
-For the fixed physical D875 probe \(\beta\), the degree-48 radial checker at .880001 against \(d_{.88}\) gives \(Q_r^{\rm rad}\le .869 E+.6627|\beta|^2\) on the same slab. The sharp diagonal deficit is at least \(E\). In particular only \(E\le(.6627/.131)|\beta|^2\) can be competitive. The fixed-pair D950 basin independently handles its full small-moment neighborhood. For \(|\beta|\le.008\) the established relative reserve at .88 is \(.13184\cdot.032E/(.6627+.032)\), more than the slope charge through .8800008. For the other eight annuli, use the larger of the relative reserve and the corresponding absolute reserve formed using the annulus left radius. The right-end improvement from the relative slope is at most \(130(\!.6627/.131)|\beta|^2(r-.88)\) for a competitive profile. For every absolute reserve used, the checker evaluates the Hölder envelope corresponding to that actual reserve and verifies slope debit below .7; it does not reuse the envelope derivative from a different reserve. The outer region \(|\beta|\ge.020\) has absolute reserve greater than \(6\cdot10^{-7}\). These tests pay all branches through .88000028 and all branches other than \(.0158\le|\beta|\le.017\) through .8800008.
+For the fixed physical D875 probe \(\beta\), the degree-48 radial checker at .880001 against \(d_{.88}\) gives \(Q_r^{\rm rad}\le .869 E+.6627|\beta|^2\) on the same slab. The sharp diagonal deficit is at least \(E\). In particular only \(E\le(.6627/.131)|\beta|^2\) can be competitive. The fixed-pair D950 basin independently handles its full
+small-moment neighborhood. For \(|\beta|\le.008\) the established
+relative reserve at .88 is \(.13184\cdot.032E/(.6627+.032)\),
+more than the slope charge through .88000087.
 
-The weak annulus has certified relative reserve only \(.00019|\beta|^2\). This slope proof cannot push it significantly farther. Beyond .8800008 the outer absolute reserve needs replacement or stronger profile-sensitive comparison. Neither limitation is evidence of a true radial-envelope obstruction.
+On the annulus \(.0158\le|\beta|\le.017\), refine the original
+D875 endpoint comparison. Use the same signed price and endpoint
+coefficients \((c,\tau)=(.86816,.6627)\). The three normalization
+scales and their directed relative reserves are as follows.
+
+| Moment interval | Normalization scale | Relative reserve greater than |
+|---|---:|---:|
+| \([.0158,.01620]\) | .9300 | .0013 |
+| \([.01620,.01660]\) | .9325 | .0017 |
+| \([.01660,.017]\) | .9350 | .0021 |
+
+The checker applies the same amplitude rescaling as in the
+seventh D875 slab to each window, together with the original
+signed Gamma variance bounds, 420 subdivisions in the width lattice and
+radial density 740. The full weak annulus now has relative
+reserve \(.0013|\beta|^2\). The other endpoint annuli and
+the exterior keep their previous reserves.
+[Seventh D875 slab and signed amplitude bound](THREE_CELL_RADIAL_ANGULAR_CHORDS.md#the-seventh-d875-slab-through-0880)
+
+For each annulus at a competitive profile the upper relative
+slope is \(130(.6627/.131)|\beta|^2\). It pays all of the
+endpoint relative reserves through .88000087. The absolute
+reserve \(6\cdot10^{-7}\) outside \(|\beta|<.020\) uses the
+following sharper interpolation at its fixed left anchor.
+It also gives an absolute alternative to each annular bound.
+
+## Integer Hermite interpolation for the exterior
+
+Put \(a=.88\), let \(M=2/3\), and write \(B_a\) for the
+sum of the positive-degree centered Hermite terms at \(a\).
+For a proved absolute reserve \(\epsilon>0\), we have
+\(B_a\le S_a(T)-1/3-\epsilon\). The total positive-degree
+Hermite mass of the aligned arc indicators is \(M\),
+even when these arcs overlap, because each label is
+ordinary and their integrals sum to one.
+Define \(c=(S_a(T)-1/3-\epsilon)/M\). Here each \(c\)
+for the retained reserves is between \(a^4\) and \(a^3\)
+by directed arithmetic. Let \(u=(c-a^4)/(a^3-a^4)\).
+
+For \(r\ge a\), the map \(x\mapsto x^{\log(r)/\log(a)}\)
+is concave. The line through the adjacent Hermite points
+\((a^4,r^4)\) and \((a^3,r^3)\) is a majorant at every
+point \(x=a^j,\ j\ge1\). There are no integer-degree
+points strictly between these endpoints, and outside
+them the extended chord is above the concave function.
+The line has positive slope. Averaging over the normalized
+Hermite masses and using \(B_a/M\le c\) therefore bounds
+the centered aligned stability by
+\[
+ H_\epsilon(r)=M[ur^3+(1-u)r^4].
+\]
+Both \(H_\epsilon'\) and \(S_r'(T)\) are increasing, so
+\(H_\epsilon'(r)-S_r'(T)\le H_\epsilon'(.880001)-S_a'(T)\).
+The directed bound for this last quantity is
+\(689/1000\) for each retained reserve.
+In particular
+\((689/1000)(.88000087-.88)<6\cdot10^{-7}\).
+This pays the exterior reserve and joins the entire
+point comparison to the right endpoint.
 
 ## Replay
 
-From the repository root, use the unchanged .88 endpoint and D950 basin receipts and run the attached stand-alone script.
+The replay uses the retained .88 endpoint and D950 basin receipts.
 
     .venv/bin/python -B research/plurality-stability/check_three_cell_stratified_088_overlap.py
 
-It reads the canonical sharp radial rows and the exact D875 coefficient vector from the existing point witness at \(r=.875\). There are no new optimized input files. The existing reserves are the premises in THREE_CELL_COMPLETE_POLAR_BAND_080.md and check_three_cell_polar_088_overlap.py.
+It reads the canonical sharp radial rows and the exact D875 coefficient vector from the existing point witness at \(r=.875\). There are no new optimized input files. The original point reserves and relative bounds remain the premises in the full polar comparison.
