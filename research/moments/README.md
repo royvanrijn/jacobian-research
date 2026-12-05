@@ -1710,6 +1710,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Exactly balanced auxiliary exchanges exclude nearly empty label moats | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BALANCED_AUXILIARY_ISLAND_EXCLUSION.md) |
 | Three-point calibration gives a quantitative nonlocal tripod fit | Internal result | open | [Source](../plurality-stability/THREE_CELL_TRIANGLE_NONLOCAL_TRIPOD.md) |
 | Signed stress transfer pins a displaced tripod from relative exterior fit | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_STRESS_TRANSFER.md) |
+| Independent endpoint paths constrain radial label variation | Internal result | proved | [Source](../plurality-stability/THREE_CELL_INDEPENDENT_ENDPOINT_PATH.md) |
+| Chart-free local phase clearing and exclusion of binary-collar spectators | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LOCAL_PHASE_CLEARING.md) |
+| Finite-rate adjoint detects junction displacement independently of exterior deformation | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADJOINT_JUNCTION_PROBE.md) |
+| Right-contact rigidity for full coarse radial graphs | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RIGHT_CONTACT_RADIAL_SLOPE_BUDGET.md) |
+| Signed binary collar cancellation sharpens exterior stress pinning | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BINARY_ANNULAR_STRESS_CANCELLATION.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
