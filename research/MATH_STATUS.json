@@ -699716,7 +699716,7 @@
           "statements": [],
           "role": "documentation",
           "explanation": "Retained collection/tooling information; it asserts no independent mathematical result.",
-          "sha256": "f493bf1a2d76ece193d0432a519c4dd924003e7970185d82bed7f1fc26ab9f47"
+          "sha256": "f1f4634ead32b6834f787cf65b023f11937a7051c5866d8e9913998433bf9872"
         },
         {
           "path": "../results/eisenstein-pointwise-counts/README.md",
@@ -705180,7 +705180,7 @@
           "statements": [],
           "role": "documentation",
           "explanation": "Manuscript or supplement information and reproducibility instructions.",
-          "sha256": "14af1329b8c3eed6f5e73a63c9d77a2804d4924f51838cd39f46fafcd83f3dcc"
+          "sha256": "58b21f8a36e6e7c9b1f96a153ccc03f72ebe22b1b022d992bb9861fee12e825d"
         },
         {
           "path": "../results/strong-factorial-binomials/arithmetic.tex",
@@ -705302,7 +705302,7 @@
           "statements": [],
           "role": "documentation",
           "explanation": "Manuscript or supplement information and reproducibility instructions.",
-          "sha256": "bd68b1d8fd7ee4b23b1fec1a9d0a8dc01eb62297dde363d46cbe24d60e65e661"
+          "sha256": "9f70c6270355dc5aa530d4bb0bd9c57cc5daa2fa2a2a88514d6a64dca6ac2248"
         },
         {
           "path": "../results/strong-factorial-binomials/pade.tex",
@@ -915107,7 +915107,7 @@
         },
         {
           "path": "../results/genus-three-rational-three-torsion/README.md",
-          "sha256": "0f3cca1af43d892fe0ed8b4d6c15db4bea345dac75feda979fd1137d6bac976d",
+          "sha256": "4139825be72736bb26b5574b25cc130d5ef91a1c0ce724ffd6bac1bb62393159",
           "claims": [],
           "dependencies": [],
           "gaps": [],
@@ -915117,7 +915117,7 @@
         },
         {
           "path": "../results/genus-three-rational-three-torsion/SHA256SUMS.txt",
-          "sha256": "cd2db79906cce1bd758dca76fbbb74bc495d116f83a342655211f9cbd12bc908",
+          "sha256": "4f9759115420c346a7dbd35057c6e3755c49912790a2dc8a6f012cae02c2d837",
           "claims": [],
           "dependencies": [],
           "gaps": [],
@@ -915212,7 +915212,7 @@
         },
         {
           "path": "../results/genus-three-rational-three-torsion/metadata.json",
-          "sha256": "422936c7878600a16bcf75fc27711fbe5da8df125bbcf3ab51415cfe45977a0c",
+          "sha256": "5fbbe0c73a81873792ee442a365397f1a21dfcfbceff18f123c77798f4675f34",
           "claims": [],
           "dependencies": [],
           "gaps": [],
@@ -915222,7 +915222,7 @@
         },
         {
           "path": "../results/genus-three-rational-three-torsion/verification.json",
-          "sha256": "614b7ffbc67780dea5c47db427e3bbdf6fd706ab1a6a1adcbab5906d9abe2588",
+          "sha256": "54661374ebeeb360dedba8255ad993dc8931a438b88406dbdec530430a9fb624",
           "claims": [],
           "dependencies": [],
           "gaps": [],
@@ -916503,7 +916503,7 @@
         },
         {
           "path": "../results/plurality-small-positive-correlations/README.md",
-          "sha256": "224178ef487f53e2354b24c8774888d3bbd7bf4beb3d85e4beb0632bcf2abf19",
+          "sha256": "44dcce01814eb9f6caae17457248b3302037dbdc9efb218dd16f69097860563a",
           "role": "documentation",
           "claims": [
             "PIS-ALL-CELL-SMALL-CORRELATION-QUADRATIC-GAP"
@@ -916515,7 +916515,7 @@
         },
         {
           "path": "../results/plurality-small-positive-correlations/metadata.json",
-          "sha256": "c6871966c67336576a5b11dd299ca86bd1aca6394910504989975c658b13e717",
+          "sha256": "345002e70a1a8c55c1280337a05f0b37d26e414b27e74fb98128d037d52cce81",
           "role": "evidence",
           "claims": [
             "PIS-ALL-CELL-SMALL-CORRELATION-QUADRATIC-GAP"
@@ -916527,7 +916527,7 @@
         },
         {
           "path": "../results/plurality-small-positive-correlations/verification.json",
-          "sha256": "d5afcc56c5900f3aff14db281b0b7c07232b6248a9a7afebc26f0377c8a8d39e",
+          "sha256": "a2aad365d82ccb4ac983c4d534e1193fc4eb2399884540d5b1dabbcf559ea3da",
           "role": "evidence",
           "claims": [
             "PIS-ALL-CELL-SMALL-CORRELATION-QUADRATIC-GAP"
@@ -932642,7 +932642,7 @@
         },
         {
           "path": "../results/gaussian-many-sample-agreement/README.md",
-          "sha256": "53a1e44f716cd06bff1f6c25547b15d2d09c98bc2d266adc93672936da0b66bb",
+          "sha256": "d472a32b5760974fcdaf1b33c4dff6a4dec186a86ab769ed039bd75672b5c1b3",
           "role": "documentation",
           "claims": [
             "PIS-ALL-CELL-SHARP-MANY-SAMPLE-AGREEMENT",
@@ -932684,7 +932684,7 @@
         },
         {
           "path": "../results/gaussian-many-sample-agreement/metadata.json",
-          "sha256": "3e8608f2965accc6a9aeb97429ba789c3db2055195193df45246aedd90954b03",
+          "sha256": "cb41de12e73bc68fb5f0337d7163100d7d9d3209c3aa266662e35e813bb53c52",
           "role": "evidence",
           "claims": [
             "PIS-ALL-CELL-SHARP-MANY-SAMPLE-AGREEMENT",
@@ -932712,7 +932712,7 @@
         },
         {
           "path": "../results/gaussian-many-sample-agreement/verification.json",
-          "sha256": "a02caf223408cc4761e0d1c8cfa8abc1382e943ad4f0f56a88eaa224aa525164",
+          "sha256": "e6dbb38d6eba83b5e51415f151e80435f38fb67069e8d254db08cc458f52a25b",
           "role": "evidence",
           "claims": [
             "PIS-ALL-CELL-SHARP-MANY-SAMPLE-AGREEMENT",
@@ -935993,7 +935993,7 @@
         },
         {
           "path": "../results/genus-three-rational-three-torsion/REVIEW.md",
-          "sha256": "5a0092a2de06262385d4a3d6a70984ff9c9b57375782c9708516ad64212052e3",
+          "sha256": "2bb14c25ecadea1d54b15fda9c7aae8c8e11dab76e80c9be78370304fffb1cb0",
           "role": "documentation",
           "claims": [],
           "dependencies": [

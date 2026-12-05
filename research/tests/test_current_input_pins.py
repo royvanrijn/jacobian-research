@@ -57,6 +57,13 @@ class CurrentInputTests(unittest.TestCase):
         with self.assertRaisesRegex(AssertionError, "changed current input"):
             research.check_current_inputs([record])
 
+    def test_result_table_does_not_prevent_current_pin_validation(self):
+        table = self.record("table_verification.json", [{"mean": "93/500", "boxes": 33205}])
+        manifest = self.record("context.json", {
+            "retained_sha256": {"result/PROOF.md": self.digest},
+        })
+        self.assertEqual(research.check_current_inputs([table, manifest]), 1)
+
     def test_non_markdown_primary_mirror_is_still_checksum_checked(self):
         primary = self.directory / "primary.pdf"
         primary.write_bytes(b"%PDF-1.4\noriginal primary source\n")

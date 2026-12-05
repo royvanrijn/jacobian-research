@@ -467,6 +467,10 @@ def check_current_inputs(documents: list[Path] | None = None) -> int:
                 ("context.json", "verification.json", "receipt.json"))):
             continue
         data = json.loads(document.read_text())
+        # Some verification receipts retain a table of results as a JSON array.
+        if isinstance(data, list):
+            continue
+        assert isinstance(data, dict), f"expected a JSON object or array: {document}"
         declarations = []
         for key in ("retained_sha256", "retained_proof_and_source_sha256"):
             for value, digest in data.get(key, {}).items():

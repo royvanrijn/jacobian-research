@@ -6,26 +6,9 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 8479/8479 documents; 8976 explicit source declarations indexed. 14 coverage issues.
+**Inventory:** 8479/8479 documents; 8976 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
-
-## Coverage issues
-
-- changed coverage source: ../results/README.md
-- changed coverage source: ../results/gaussian-many-sample-agreement/README.md
-- changed coverage source: ../results/gaussian-many-sample-agreement/metadata.json
-- changed coverage source: ../results/gaussian-many-sample-agreement/verification.json
-- changed coverage source: ../results/genus-three-rational-three-torsion/README.md
-- changed coverage source: ../results/genus-three-rational-three-torsion/REVIEW.md
-- changed coverage source: ../results/genus-three-rational-three-torsion/SHA256SUMS.txt
-- changed coverage source: ../results/genus-three-rational-three-torsion/metadata.json
-- changed coverage source: ../results/genus-three-rational-three-torsion/verification.json
-- changed coverage source: ../results/plurality-small-positive-correlations/README.md
-- changed coverage source: ../results/plurality-small-positive-correlations/metadata.json
-- changed coverage source: ../results/plurality-small-positive-correlations/verification.json
-- changed coverage source: ../results/strong-factorial-binomials/README.md
-- changed coverage source: ../results/strong-factorial-binomials/metadata.json
 
 | Source | Role | Statements | Mapped claims / gaps | Assessment |
 |---|---|---|---|---|
