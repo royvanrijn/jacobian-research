@@ -1706,6 +1706,10 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Pose-relative interior mismatch from a three-arc boundary trace | Internal result | open | [Source](../plurality-stability/THREE_CELL_STEINER_TRACE_TRANSFER.md) |
 | Balanced displaced tripod obstruction and signed pinning tests | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BALANCED_DISPLACEMENT_ENTRY_OBSTRUCTION.md) |
 | Auxiliary Gaussian gate excludes nearly empty annular shells of actual maximizers | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FINITE_LABEL_ISLAND.md) |
+| Anchored Gaussian three-point cuts and an exact radial marginal obstruction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ANCHORED_ROTATION_TRIPLES.md) |
+| Exactly balanced auxiliary exchanges exclude nearly empty label moats | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BALANCED_AUXILIARY_ISLAND_EXCLUSION.md) |
+| Three-point calibration gives a quantitative nonlocal tripod fit | Internal result | open | [Source](../plurality-stability/THREE_CELL_TRIANGLE_NONLOCAL_TRIPOD.md) |
+| Signed stress transfer pins a displaced tripod from relative exterior fit | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_STRESS_TRANSFER.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
