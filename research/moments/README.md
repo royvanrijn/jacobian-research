@@ -1685,6 +1685,12 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Uniform exclusion of one-dimensional competitors on [.88,.97] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ONE_DIMENSIONAL_BAND.md) |
 | Explicit exceptional-radius budgets for the shifted Gaussian width comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHIFTED_GAUSSIAN_WIDTH_BAND.md) |
 | Averaged angular prefix comparison with arbitrary slices near .95 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_AVERAGED_ANGULAR_PREFIX_TUBE.md) |
+| Scale-uniform sharp cap compatibility for arbitrary three-label circles | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SCALE_UNIFORM_CAP_COMPATIBILITY.md) |
+| An explicit compatible width neighborhood at every rate above .97 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXPLICIT_HIGH_WIDTH_NEIGHBORHOOD.md) |
+| A logarithmic obstruction to frozen width curvature near one | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FIXED_WIDTH_CURVATURE_NEAR_ONE_OBSTRUCTION.md) |
+| Every maximizing label enters the middle annulus and pure circular cuts are unstable | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MIDDLE_ANNULUS_MIXING.md) |
+| Quantitative exclusion of every individual cylindrical cell on [.88,.97] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CYLINDRICAL_CELL_EXCLUSION.md) |
+| A directed .008 deficit near the binary end of the common-wedge width laws | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMMON_WEDGE_DEFICIT.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
