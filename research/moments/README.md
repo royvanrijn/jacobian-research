@@ -1659,6 +1659,10 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Sparse-core radial basin at correlation .95 with no exterior width restriction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SPARSE_CORE_WIDTH_BASIN.md) |
 | Individual phase stability and a shared-label outer projection bound at .95 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_INDIVIDUAL_PHASE_BOUNDS.md) |
 | Exact individual aligned energy excludes a moderate width neighborhood on [.88,.99] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_INDIVIDUAL_PHASE_BOUNDS.md) |
+| Effective sharp cap compatibility and a relative width comparison through .999 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EFFECTIVE_CAP_COMPATIBILITY.md) |
+| Relative entry from finite core means at correlation .95 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RELATIVE_CORE_PANEL_ENTRY.md) |
+| Unrestricted width secants fail on an AP7 disk at correlation .95 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_UNRESTRICTED_SECANT_OBSTRUCTION.md) |
+| Local phase covariance passes the individual stability floors at .95 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LOCAL_PHASE_COVARIANCE_OBSTRUCTION.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
