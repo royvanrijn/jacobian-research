@@ -1459,8 +1459,8 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | A directed continuous comparison for interior circular masses near 0.90 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WIDTH_CUBE_COMPARISON.md) |
 | The width-cube entrance requires control of adjusted center scores | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WIDTH_CUBE_LOCALIZATION_BRIDGE.md) |
 | Phase variance excludes neighborhoods of arbitrary radial rotations and label orders | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ANGULAR_PHASE_VARIANCE.md) |
-| Gaussian perimeter controls radial widths and detects a sorting obstruction | Internal result | unmapped | [Source](../plurality-stability/THREE_CELL_PERIMETER_WIDTH_PROJECTION.md) |
-| A balanced radial diffusion contracts a Gaussian perimeter width budget | Internal result | open | [Source](../plurality-stability/THREE_CELL_RADIAL_WIDTH_DIFFUSION.md) |
+| Gaussian perimeter controls radial widths and detects a sorting obstruction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PERIMETER_WIDTH_PROJECTION.md) |
+| A balanced radial diffusion contracts a Gaussian perimeter width budget | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_WIDTH_DIFFUSION.md) |
 | Five adverse-width gain activations at correlation 393/500 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EARLY_HYBRID_786.md) |
 | The two later 393/500 states admit full signed-modal activations | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LATER_HYBRID_786.md) |
 | Separate concavity allows arbitrary outer widths and sparse inner exceptions | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXCEPTIONAL_WIDTH_COMPARISON.md) |
@@ -1698,17 +1698,17 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Quantitative radial-width and angular concentration from a noise-scale exterior comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NONLINEAR_ANNULAR_CONCENTRATION.md) |
 | Finite balanced instability of almost pure circular collars | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ROBUST_CIRCULAR_COLLARS.md) |
 | Acyclic radial transitions and a unique critical disk radius | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_TRANSITION_CYCLES.md) |
-| Sharp radial Steiner calibration for fragmented three-phase traces | Internal result | open | [Source](../plurality-stability/THREE_CELL_RADIAL_STEINER_CALIBRATION.md) |
+| Sharp radial Steiner calibration for fragmented three-phase traces | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_STEINER_CALIBRATION.md) |
 | Labelwise exterior pressure with thin missing-label regions and an arbitrary tail | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LABEL_PRESENCE_PRESSURE.md) |
 | Instability of nearly full oriented circular interfaces and separation of width extremes | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ACTIVE_CIRCULAR_WALLS.md) |
 | Exactly balanced stationary shells obstruct stationarity-only width entry | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STATIONARY_SHELLS.md) |
-| Quantitative three-phase annular width and orientation from a Steiner trace | Internal result | open | [Source](../plurality-stability/THREE_CELL_STEINER_ANNULAR_ENTRY.md) |
-| Pose-relative interior mismatch from a three-arc boundary trace | Internal result | open | [Source](../plurality-stability/THREE_CELL_STEINER_TRACE_TRANSFER.md) |
+| Quantitative three-phase annular width and orientation from a Steiner trace | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STEINER_ANNULAR_ENTRY.md) |
+| Pose-relative interior mismatch from a three-arc boundary trace | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STEINER_TRACE_TRANSFER.md) |
 | Balanced displaced tripod obstruction and signed pinning tests | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BALANCED_DISPLACEMENT_ENTRY_OBSTRUCTION.md) |
 | Auxiliary Gaussian gate excludes nearly empty annular shells of actual maximizers | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FINITE_LABEL_ISLAND.md) |
 | Anchored Gaussian three-point cuts and an exact radial marginal obstruction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ANCHORED_ROTATION_TRIPLES.md) |
 | Exactly balanced auxiliary exchanges exclude nearly empty label moats | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BALANCED_AUXILIARY_ISLAND_EXCLUSION.md) |
-| Three-point calibration gives a quantitative nonlocal tripod fit | Internal result | open | [Source](../plurality-stability/THREE_CELL_TRIANGLE_NONLOCAL_TRIPOD.md) |
+| Three-point calibration gives a quantitative nonlocal tripod fit | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TRIANGLE_NONLOCAL_TRIPOD.md) |
 | Signed stress transfer pins a displaced tripod from relative exterior fit | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_STRESS_TRANSFER.md) |
 | Independent endpoint paths constrain radial label variation | Internal result | proved | [Source](../plurality-stability/THREE_CELL_INDEPENDENT_ENDPOINT_PATH.md) |
 | Chart-free local phase clearing and exclusion of binary-collar spectators | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LOCAL_PHASE_CLEARING.md) |
@@ -1725,6 +1725,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Right-contact rigidity for tagged arms with arbitrary core slopes | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RIGHT_CONTACT_ARCLENGTH_RIGIDITY.md) |
 | Exact signed score gluing controls arbitrary microscopic cores | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXACT_PRICED_CORE_GLUING.md) |
 | Radial curvature extends a projected D900 comparison to the full 0.88–0.90 interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_SECTOR_CHORD.md) |
+| Adaptive surface cost of spectator and tilted arcs in a thin corridor | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADAPTIVE_CORRIDOR_MISSING_TAGS.md) |
+| Aggregate tagged graph selection and relative clearing of spectator islands | Internal result | proved | [Source](../plurality-stability/THREE_CELL_AGGREGATE_TAGGED_GRAPH.md) |
+| Exterior spectator curvature needed by a short lens | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHORT_LENS_EXTERIOR_CURVATURE.md) |
+| Balanced arbitrarily short lens clusters resist window-local edits | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BALANCED_SHORT_LENS_CLUSTER_OBSTRUCTION.md) |
+| A dominant-width palette comparison throughout 0.88–0.90 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_DOMINANT_WIDTH_PALETTE.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

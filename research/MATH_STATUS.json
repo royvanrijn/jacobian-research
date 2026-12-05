@@ -37187,6 +37187,106 @@
           "replay_commands": [
             "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_radial_sector_chord.py"
           ]
+        },
+        {
+          "id": "PIS-THREE-CELL-ADAPTIVE-CORRIDOR-BAD-ARCLENGTH",
+          "title": "Adaptive surface cost of spectator and tilted arcs in a thin corridor",
+          "canonical_source": "plurality-stability/THREE_CELL_ADAPTIVE_CORRIDOR_MISSING_TAGS.md",
+          "checker": null,
+          "scope": "For any right contact and disjoint thin reference corridors with the stated lateral traces, the sum of all spectator and tilted primary arclength is bounded by the signed exterior weighted-perimeter deficit and a quadratic binary displacement moment. At R=2 and tilt arctan(1/8), aperture b<=h/19200 suffices. The inequalities include all cycles regardless of multiplicity.",
+          "verification_note": "Reference gradient pairs have strict triangle slack on the ray. A projected vector calibration preserves the primary row and charges both spectator weights and full arclength of tilted primary arcs. Its trace loss on good binary sections is quadratic in the displacement.",
+          "state": "proved",
+          "artifact_hash": null,
+          "proof_type": "Written analytic proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [],
+          "evidence": []
+        },
+        {
+          "id": "PIS-THREE-CELL-AGGREGATE-TAGGED-GRAPH",
+          "title": "Aggregate tagged graph selection and relative clearing of spectator islands",
+          "canonical_source": "plurality-stability/THREE_CELL_AGGREGATE_TAGGED_GRAPH.md",
+          "checker": null,
+          "scope": "A protected corridor network admits a slope-49/320 graph with at most 240 times the total bad arclength unmatched, plus arbitrarily small allowance. An explicit local signed cut also bounds this loss under the given pair gradient and margin hypotheses. Side seams can be charged by side mismatch area. For actual maximizers, the adaptive quadratic comparison excludes aggregate spectator mass below an explicit threshold when the relative comparison score margins and cutoff signs hold.",
+          "verification_note": "Contract each connected bad component and balance the incoming and outgoing phase-boundary ports. Directed paths and a one-dimensional maximal inequality give graph selection. The spectator score calibration replaces linear mismatch by a quadratic Hermite derivative and a signed launch term, also against the comparator formed by filling all the spectator islands.",
+          "state": "proved",
+          "artifact_hash": null,
+          "proof_type": "Written analytic proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [],
+          "evidence": []
+        },
+        {
+          "id": "PIS-THREE-CELL-SHORT-LENS-EXTERIOR-CURVATURE",
+          "title": "Exterior spectator curvature needed by a short lens",
+          "canonical_source": "plurality-stability/THREE_CELL_SHORT_LENS_EXTERIOR_CURVATURE.md",
+          "checker": null,
+          "scope": "For actual planar maximizers with the stated short-lens charts and moment bound, the same-label exterior score must have quantitatively negative curvature along the rival wall. With radius .1h and r>=.8 convexity excludes a short lens; with radius .01h the exclusion reaches r>=.7. For an interacting family at r>=.8, convexity of the remaining background forces squared noise-coordinate lens spans to sum to at least 6/41. The geometry and background entry assumptions are explicit. A balanced cyclic cluster comparison also holds at all interior rates.",
+          "verification_note": "Remove the lens while keeping its self-curvature separate from exterior curvature. Translate the replacement to exact balance and use stationarity and the nonnegative translation Hessian to sharpen the cost. Sum the Gaussian kernel curvature inequalities over all selected lenses.",
+          "state": "proved",
+          "artifact_hash": null,
+          "proof_type": "Written analytic proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [],
+          "evidence": []
+        },
+        {
+          "id": "PIS-THREE-CELL-BALANCED-SHORT-LENS-CLUSTER-OBSTRUCTION",
+          "title": "Balanced arbitrarily short lens clusters resist window-local edits",
+          "canonical_source": "plurality-stability/THREE_CELL_BALANCED_SHORT_LENS_CLUSTER_OBSTRUCTION.md",
+          "checker": null,
+          "scope": "For every r>=.9999 below one there are exactly balanced full-moment-rank planar profiles with three arbitrarily short nondegenerate two-junction lenses. They are strict maximizers against arbitrary edits restricted to their three small prescribed windows. A larger balanced edit including the supporting stripes strictly improves them. They are not global maxima.",
+          "verification_note": "Tune the exterior spectator stripes in three symmetry-related windows. Normal score transversality beats the transfer quadratic uniformly over all window edits, yielding uniqueness and balance. A larger cyclic replacement removes the seed spectators.",
+          "state": "proved",
+          "artifact_hash": null,
+          "proof_type": "Written analytic proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [],
+          "evidence": []
+        },
+        {
+          "id": "PIS-THREE-CELL-DOMINANT-WIDTH-PALETTE-088-090",
+          "title": "A dominant-width palette comparison throughout 0.88–0.90",
+          "canonical_source": "plurality-stability/THREE_CELL_DOMINANT_WIDTH_PALETTE.md",
+          "checker": "plurality-stability/check_three_cell_dominant_width_palette.py",
+          "scope": "Throughout [22/25,9/10], all balanced planar three-cell partitions whose circular width vectors are equal thirds or arbitrary permutations of (3/5,1/5,1/5) have a strict simplex deficit given by the relative reserve when the latter type has positive radial measure. Small fixed and radius-dependent width variations and ordinary L1 neighborhoods are covered by explicit Lipschitz bounds.",
+          "verification_note": "Represent the centered label palette exactly after circular rearrangement. Stochastic ordering of the positive diagonal row and Loewner ordering of the radial kernel give a whole-band comparison. The directed operator and projected label modal tests have explicit reserves.",
+          "bounds": [
+            {
+              "quantity": "dominant-width relative simplex deficit reserve",
+              "sense": "lower",
+              "expression": "37/625",
+              "domain": "Exact palette on [22/25,9/10], multiplied by the lower radial row integral on the dominant-width radii"
+            }
+          ],
+          "state": "proved",
+          "artifact_hash": "sha256:8269fa2eb58339e1d48427c0717d5b8e3336cec12d973150ea96d724eed315a4",
+          "proof_type": "Analytic comparison and directed Arb replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_dominant_width_palette.py"
+          ],
+          "evidence": []
         }
       ],
       "open_questions": [
@@ -356296,11 +356396,36 @@
             "path": "plurality-stability/THREE_CELL_RADIAL_SECTOR_CHORD.md",
             "sha256": "1215cfce5b07cacc8d3e08cfdbc27813dd2f4bfde7e28444b1cfcc6c2b376fb0",
             "locator": "Directed radial curvature chord and radial left-contact extrapolation, RCC1–RCC3"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_ADAPTIVE_CORRIDOR_MISSING_TAGS.md",
+            "sha256": "5e2efcb444d41edd03a41070feff90c9e6fcff64d927aa6f2dbacee43e05e4ee",
+            "locator": "Reference ray triangle slack and full bad arclength bound, ACM1–ACM3"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_AGGREGATE_TAGGED_GRAPH.md",
+            "sha256": "bcab00b5cfed3fe5ade388f905c224e1f8156d70b60d71d1740e048ca10c3804",
+            "locator": "Collective charges, directed boundary transport, side seams and quadratic clearing, AT1–AT8"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SHORT_LENS_EXTERIOR_CURVATURE.md",
+            "sha256": "79eebe7f1283c669a69dd361ad287a2b5955f9724b7a296bf18fd6ce8d0fc275",
+            "locator": "Exterior curvature test, cyclic competitor, exact repair and aggregate bound, LX1–LX7"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_BALANCED_SHORT_LENS_CLUSTER_OBSTRUCTION.md",
+            "sha256": "9975701633dbcd8fa10a2cabab471e53552dbd909129c9be9988c0a5a5c237c6",
+            "locator": "Balanced three-window construction, strict local support comparison and larger improving edit"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_DOMINANT_WIDTH_PALETTE.md",
+            "sha256": "2716cae5ff59071a9d32386be01d064ff2d9931b4283897ce4f314fea0c1663f",
+            "locator": "One-slab dominant width comparison and quantitative palette neighborhoods, DP1–DP5"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Use the chart-free binary collars and standalone cut density lower bound to derive one radial arm per pair and quantitative control of the central junction for arbitrary contacts. Connect the exact radial graph comparison and long-path variation bounds to the unrestricted intermediate range. Combine the anchored return budget and the exactly balanced gate test with a proof of relative exterior fit for arbitrary tied maximizers. Use signed gluing and the three-point calibration to pay geometry from the annular cut rather than requiring overlap of microscopic interfaces. Prove a mesoscopic excess bound and a relative signed stress comparison for actual maximizers to synchronize the Steiner fit and its global Gaussian pose. Use the auxiliary-coordinate label floor to cover nearly empty exterior shells beyond the microscopic core. Use the quadratic trace allowance in the mesoscopic gluing comparison and the independent final anchors to remove assumptions about far-tail labels. Connect these to the noise-scale core using actual balanced replacement or stability, which excludes the stationary-shell obstruction. Combine the saturated radial and angular pressure estimates with robust circular collar instability and radial score order to control exceptional radii of actual maximizers. Use the localized-pressure basin where the exterior increments are diffuse, and retain finite competitor exclusions where the pressure concentrates. Turn integrated annular entry and the instability of pure circles into simultaneous width and scaled-increment entry for actual maximizers. Use the adaptive angular loss on narrow increments and the exact saturated Taylor factor on the others. Use the uniform centroid rank bound as a geometric input and couple explicit exceptional-width budgets to a global width-entry proof. Extend the profile-sensitive angular-prefix and joint midpoint-difference comparisons to a full outer cover. Prove width entry for arbitrary competing maximizers, or cover nonentry regions by the joint angular Gram and signed midpoint bounds. Apply the full local curvature where angular concentration is bounded, preserving the arbitrary central disk and exterior comparison. Use the quadratic polar controls or an exact width-weighted radial transport inside the surviving AP7 region. Keep the label angles joint when comparing central profiles, and establish actual entry into the stronger .97 compatible basin. Use the conditioned pair constraints and the concave Fréchet mean-width price on a refined continuum radial mesh. Control the radial and width interpolation errors uniformly, and join the resulting outer cover to the compatible inner comparison. Use contracted width domains or linked sum-width majorants for the moderate AP7 region, where the full-box secants fail even under exact individual floors. Join the complete outer cover to the relative core panel criterion at .95 and to the effective compatible width comparison at higher rates. Complete an outer cover of the surviving AP7 polygon using the finite radial width comparison with shared label phase floors and node-level angular penalties. Join that cover to the relative sparse-core or compatible local comparison on the same correlation bands. Above the explicit cap-only obstruction use the full small-width-difference cap range where available and strengthen the moderate-width comparison. Price the joint radial-flux and individual stability constraints together with the linked midpoint reserve across the surviving AP7 moments. Retain the sharp angular incompatibility penalty for close-width radial pairs, especially on the bands where independent alignment is locally false. Use the full shifted midpoint reserve with linked radial powers and shared clipped width moments on the nonzero AP7 probe domain, applying the low-mixing and inner-disk exclusions before the priced comparison. Preserve the relative join to the fixed-pair basin. Use the sharp paired comparison and its midpoint tangent reserve to cover the remaining two-coordinate radial moment domains. Retain the complex angular variances and joint width constraints in the finite support comparison, then join the distant branches to the verified local ball. Cover the full nonlocal moment domain above .88 using the exported quadratic price regions and exact shared angular mean constraints. Reuse directed high-rate deficit margins through the proved .88 lower anchor and Parseval upper anchor; use the quadratic cap-violation charge where it controls exceptional radial widths. Target the full unresolved band through .950 with the common two-probe geometry. Retain the analytic row-weighted angular variance reserve, which removes the directed obstruction to linear phase pricing for a fixed annular row at .950. Cover distant joint-moment regions uniformly while keeping the exact diagonal in radial tails. Couple complete angular covers to the local Hermite comparison. Continue past .950 with full common-partition angular compatibility where independent alignment fails. Use the joint amplitude cover and the three-region energy floors to constrain the surviving amplitudes and small common moments. Join the explicit 2e-12 weighted basin on [197/250,4/5] to a directed distant cover using HD5–HD8 and actual common-label moment slices. The homogeneous priced test fails across [197/250,17/20], so retain the nonlinear amplitudes. Recheck all remaining scalar or projected directional cells before claiming the band. Target a complete comparison on [0.788,0.80] with the exact diagonal, full radial variance and weighted finite angular head in DV1-DV8; use 0.82 and 0.85 as direct strength controls. Certify the distant priced moment region and match it to the small-profile comparison. Use the directional annular test and the polynomial angular inverse estimate NC1–NC9 to obtain an effective simultaneous chart for actual maximizers. Use shared geometric information in the finite band comparison; the sign of a fixed transplant at a lower anchor can reverse. Use compatible angular comparisons where the independent-pair envelope can exceed the simplex. EA1–EA3 give a finite shared-circle route to the complete angular optimum. The integer Hermite secant at a left contact imposes higher-rate width and multi-step bounds on [22/25,9/10], eliminating fast three-type radial oscillations. Slowly varying profiles and unrestricted comparison across the middle interval are still open. Radial curvature transports a projected D900 rectangle with arbitrary second moments over [22/25,9/10]. The rest of the projected domain and the unrestricted middle interval remain open."
+        "next_action": "Use the chart-free binary collars and standalone cut density lower bound to derive one radial arm per pair and quantitative control of the central junction for arbitrary contacts. Connect the exact radial graph comparison and long-path variation bounds to the unrestricted intermediate range. Combine the anchored return budget and the exactly balanced gate test with a proof of relative exterior fit for arbitrary tied maximizers. Use signed gluing and the three-point calibration to pay geometry from the annular cut rather than requiring overlap of microscopic interfaces. Prove a mesoscopic excess bound and a relative signed stress comparison for actual maximizers to synchronize the Steiner fit and its global Gaussian pose. Use the auxiliary-coordinate label floor to cover nearly empty exterior shells beyond the microscopic core. Use the quadratic trace allowance in the mesoscopic gluing comparison and the independent final anchors to remove assumptions about far-tail labels. Connect these to the noise-scale core using actual balanced replacement or stability, which excludes the stationary-shell obstruction. Combine the saturated radial and angular pressure estimates with robust circular collar instability and radial score order to control exceptional radii of actual maximizers. Use the localized-pressure basin where the exterior increments are diffuse, and retain finite competitor exclusions where the pressure concentrates. Turn integrated annular entry and the instability of pure circles into simultaneous width and scaled-increment entry for actual maximizers. Use the adaptive angular loss on narrow increments and the exact saturated Taylor factor on the others. Use the uniform centroid rank bound as a geometric input and couple explicit exceptional-width budgets to a global width-entry proof. Extend the profile-sensitive angular-prefix and joint midpoint-difference comparisons to a full outer cover. Prove width entry for arbitrary competing maximizers, or cover nonentry regions by the joint angular Gram and signed midpoint bounds. Apply the full local curvature where angular concentration is bounded, preserving the arbitrary central disk and exterior comparison. Use the quadratic polar controls or an exact width-weighted radial transport inside the surviving AP7 region. Keep the label angles joint when comparing central profiles, and establish actual entry into the stronger .97 compatible basin. Use the conditioned pair constraints and the concave Fréchet mean-width price on a refined continuum radial mesh. Control the radial and width interpolation errors uniformly, and join the resulting outer cover to the compatible inner comparison. Use contracted width domains or linked sum-width majorants for the moderate AP7 region, where the full-box secants fail even under exact individual floors. Join the complete outer cover to the relative core panel criterion at .95 and to the effective compatible width comparison at higher rates. Complete an outer cover of the surviving AP7 polygon using the finite radial width comparison with shared label phase floors and node-level angular penalties. Join that cover to the relative sparse-core or compatible local comparison on the same correlation bands. Above the explicit cap-only obstruction use the full small-width-difference cap range where available and strengthen the moderate-width comparison. Price the joint radial-flux and individual stability constraints together with the linked midpoint reserve across the surviving AP7 moments. Retain the sharp angular incompatibility penalty for close-width radial pairs, especially on the bands where independent alignment is locally false. Use the full shifted midpoint reserve with linked radial powers and shared clipped width moments on the nonzero AP7 probe domain, applying the low-mixing and inner-disk exclusions before the priced comparison. Preserve the relative join to the fixed-pair basin. Use the sharp paired comparison and its midpoint tangent reserve to cover the remaining two-coordinate radial moment domains. Retain the complex angular variances and joint width constraints in the finite support comparison, then join the distant branches to the verified local ball. Cover the full nonlocal moment domain above .88 using the exported quadratic price regions and exact shared angular mean constraints. Reuse directed high-rate deficit margins through the proved .88 lower anchor and Parseval upper anchor; use the quadratic cap-violation charge where it controls exceptional radial widths. Target the full unresolved band through .950 with the common two-probe geometry. Retain the analytic row-weighted angular variance reserve, which removes the directed obstruction to linear phase pricing for a fixed annular row at .950. Cover distant joint-moment regions uniformly while keeping the exact diagonal in radial tails. Couple complete angular covers to the local Hermite comparison. Continue past .950 with full common-partition angular compatibility where independent alignment fails. Use the joint amplitude cover and the three-region energy floors to constrain the surviving amplitudes and small common moments. Join the explicit 2e-12 weighted basin on [197/250,4/5] to a directed distant cover using HD5–HD8 and actual common-label moment slices. The homogeneous priced test fails across [197/250,17/20], so retain the nonlinear amplitudes. Recheck all remaining scalar or projected directional cells before claiming the band. Target a complete comparison on [0.788,0.80] with the exact diagonal, full radial variance and weighted finite angular head in DV1-DV8; use 0.82 and 0.85 as direct strength controls. Certify the distant priced moment region and match it to the small-profile comparison. Use the directional annular test and the polynomial angular inverse estimate NC1–NC9 to obtain an effective simultaneous chart for actual maximizers. Use shared geometric information in the finite band comparison; the sign of a fixed transplant at a lower anchor can reverse. Use compatible angular comparisons where the independent-pair envelope can exceed the simplex. EA1–EA3 give a finite shared-circle route to the complete angular optimum. The integer Hermite secant at a left contact imposes higher-rate width and multi-step bounds on [22/25,9/10], eliminating fast three-type radial oscillations. Slowly varying profiles and unrestricted comparison across the middle interval are still open. Radial curvature transports a projected D900 rectangle with arbitrary second moments over [22/25,9/10]. The rest of the projected domain and the unrestricted middle interval remain open. A whole-band D900-range palette theorem covers arbitrary radial mixing of equal thirds and dominant widths on [22/25,9/10], with a robust positive reserve. General profiles outside the palette neighborhoods remain open."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -361226,9 +361351,34 @@
             "path": "plurality-stability/THREE_CELL_RADIAL_SECTOR_CHORD.md",
             "sha256": "1215cfce5b07cacc8d3e08cfdbc27813dd2f4bfde7e28444b1cfcc6c2b376fb0",
             "locator": "Directed radial curvature chord and radial left-contact extrapolation, RCC1–RCC3"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_ADAPTIVE_CORRIDOR_MISSING_TAGS.md",
+            "sha256": "5e2efcb444d41edd03a41070feff90c9e6fcff64d927aa6f2dbacee43e05e4ee",
+            "locator": "Reference ray triangle slack and full bad arclength bound, ACM1–ACM3"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_AGGREGATE_TAGGED_GRAPH.md",
+            "sha256": "bcab00b5cfed3fe5ade388f905c224e1f8156d70b60d71d1740e048ca10c3804",
+            "locator": "Collective charges, directed boundary transport, side seams and quadratic clearing, AT1–AT8"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SHORT_LENS_EXTERIOR_CURVATURE.md",
+            "sha256": "79eebe7f1283c669a69dd361ad287a2b5955f9724b7a296bf18fd6ce8d0fc275",
+            "locator": "Exterior curvature test, cyclic competitor, exact repair and aggregate bound, LX1–LX7"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_BALANCED_SHORT_LENS_CLUSTER_OBSTRUCTION.md",
+            "sha256": "9975701633dbcd8fa10a2cabab471e53552dbd909129c9be9988c0a5a5c237c6",
+            "locator": "Balanced three-window construction, strict local support comparison and larger improving edit"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_DOMINANT_WIDTH_PALETTE.md",
+            "sha256": "2716cae5ff59071a9d32386be01d064ff2d9931b4283897ce4f314fea0c1663f",
+            "locator": "One-slab dominant width comparison and quantitative palette neighborhoods, DP1–DP5"
           }
         ],
-        "next_action": "Use the chart-free binary collars and standalone cut density lower bound to derive one radial arm per pair and quantitative control of the central junction for arbitrary contacts. Connect the exact radial graph comparison and long-path variation bounds to the unrestricted intermediate range. Combine the anchored return budget and the exactly balanced gate test with a proof of relative exterior fit for arbitrary tied maximizers. Use signed gluing and the three-point calibration to pay geometry from the annular cut rather than requiring overlap of microscopic interfaces. Prove a mesoscopic excess bound and a relative signed stress comparison for actual maximizers to synchronize the Steiner fit and its global Gaussian pose. Use the auxiliary-coordinate label floor to cover nearly empty exterior shells beyond the microscopic core. Use the quadratic trace allowance in the mesoscopic gluing comparison and the independent final anchors to remove assumptions about far-tail labels. Connect these to the noise-scale core using actual balanced replacement or stability, which excludes the stationary-shell obstruction. Combine the saturated radial and angular pressure estimates with robust circular collar instability and radial score order to control exceptional radii of actual maximizers. Use the localized-pressure basin where the exterior increments are diffuse, and retain finite competitor exclusions where the pressure concentrates. Turn integrated annular entry and the instability of pure circles into simultaneous width and scaled-increment entry for actual maximizers. Use the adaptive angular loss on narrow increments and the exact saturated Taylor factor on the others. Use the uniform centroid rank bound as a geometric input and couple explicit exceptional-width budgets to a global width-entry proof. Extend the profile-sensitive angular-prefix and joint midpoint-difference comparisons to a full outer cover. Prove width entry for arbitrary competing maximizers, or cover nonentry regions by the joint angular Gram and signed midpoint bounds. Apply the full local curvature where angular concentration is bounded, preserving the arbitrary central disk and exterior comparison. Use the quadratic polar controls or an exact width-weighted radial transport inside the surviving AP7 region. Keep the label angles joint when comparing central profiles, and establish actual entry into the stronger .97 compatible basin. Use the conditioned pair constraints and the concave Fréchet mean-width price on a refined continuum radial mesh. Control the radial and width interpolation errors uniformly, and join the resulting outer cover to the compatible inner comparison. Use contracted width domains or linked sum-width majorants for the moderate AP7 region, where the full-box secants fail even under exact individual floors. Join the complete outer cover to the relative core panel criterion at .95 and to the effective compatible width comparison at higher rates. Complete an outer cover of the surviving AP7 polygon using the finite radial width comparison with shared label phase floors and node-level angular penalties. Join that cover to the relative sparse-core or compatible local comparison on the same correlation bands. Above the explicit cap-only obstruction use the full small-width-difference cap range where available and strengthen the moderate-width comparison. Price the joint radial-flux and individual stability constraints together with the linked midpoint reserve across the surviving AP7 moments. Retain the sharp angular incompatibility penalty for close-width radial pairs, especially on the bands where independent alignment is locally false. Use the full shifted midpoint reserve with linked radial powers and shared clipped width moments on the nonzero AP7 probe domain, applying the low-mixing and inner-disk exclusions before the priced comparison. Preserve the relative join to the fixed-pair basin. Use the sharp paired comparison and its midpoint tangent reserve to cover the remaining two-coordinate radial moment domains. Retain the complex angular variances and joint width constraints in the finite support comparison, then join the distant branches to the verified local ball. Cover the full nonlocal moment domain above .88 using the exported quadratic price regions and exact shared angular mean constraints. Reuse directed high-rate deficit margins through the proved .88 lower anchor and Parseval upper anchor; use the quadratic cap-violation charge where it controls exceptional radial widths. Target the full unresolved band through .950 with the common two-probe geometry. Retain the analytic row-weighted angular variance reserve, which removes the directed obstruction to linear phase pricing for a fixed annular row at .950. Cover distant joint-moment regions uniformly while keeping the exact diagonal in radial tails. Couple complete angular covers to the local Hermite comparison. Continue past .950 with full common-partition angular compatibility where independent alignment fails. Use the joint amplitude cover and the three-region energy floors to constrain the surviving amplitudes and small common moments. Join the explicit 2e-12 weighted basin on [197/250,4/5] to a directed distant cover using HD5–HD8 and actual common-label moment slices. The homogeneous priced test fails across [197/250,17/20], so retain the nonlinear amplitudes. Recheck all remaining scalar or projected directional cells before claiming the band. Target a complete comparison on [0.788,0.80] with the exact diagonal, full radial variance and weighted finite angular head in DV1-DV8; use 0.82 and 0.85 as direct strength controls. Certify the distant priced moment region and match it to the small-profile comparison. Use the directional annular test and the polynomial angular inverse estimate NC1–NC9 to obtain an effective simultaneous chart for actual maximizers. Use shared geometric information in the finite band comparison; the sign of a fixed transplant at a lower anchor can reverse. For the middle band, use the affine trace sorting cut and cubic score-controlled support comparison on the same assignment as the signed ray energy, including nonhemispheric candidates. For the high-rate comparison, use the common angular transfer bound and the exact-kernel three-radius correction SA1–SA5, or a geometric comparison on actual maximizers. AK1–AK3 require joint radii and PF1–PF4 supply a sharp constrained perimeter benchmark. EA1–EA3 and ER1–ER3 give quantitative finite shared-circle comparisons, including error relative to score regret. The directed 0.9613 width witness requires angular compatibility before the upper interval. Finite exchanges gain for opposite turns and for paired alternating-width annuli. A gain on the adverse untwisted profile or on general actual contacts remains open. The discrete exterior theorem identifies exact repeating tails. For general maximizers, the missing exterior input is quantitative control of the rescaled interface and its score traces. The paired compact-extra-interface and annular propagation results reduce this geometric route to a finite-region tagged chart with a common apex, conical support of matching aperture, and entry of arbitrary contenders into that regime. The central network parity result does not supply same-tag arms through its internal junctions. The bounded common-apex proof and the arclength comparison now allow arbitrary slopes on the compact tagged arms. The explicit exterior sign test works at the existing aperture once the annular normal and purity inputs hold. The short-lens obstruction leaves a signed winning-score gap and missing-tag surface interaction to pay. Obtain a usable bounded topology and annular threshold for actual middle-range right contacts. The truncated-arm estimate pays the missing tagged length up to the square of a local basin radius. Bound the total loss of short-lens or multi-junction configurations in that scale."
+        "next_action": "Use the chart-free binary collars and standalone cut density lower bound to derive one radial arm per pair and quantitative control of the central junction for arbitrary contacts. Connect the exact radial graph comparison and long-path variation bounds to the unrestricted intermediate range. Combine the anchored return budget and the exactly balanced gate test with a proof of relative exterior fit for arbitrary tied maximizers. Use signed gluing and the three-point calibration to pay geometry from the annular cut rather than requiring overlap of microscopic interfaces. Prove a mesoscopic excess bound and a relative signed stress comparison for actual maximizers to synchronize the Steiner fit and its global Gaussian pose. Use the auxiliary-coordinate label floor to cover nearly empty exterior shells beyond the microscopic core. Use the quadratic trace allowance in the mesoscopic gluing comparison and the independent final anchors to remove assumptions about far-tail labels. Connect these to the noise-scale core using actual balanced replacement or stability, which excludes the stationary-shell obstruction. Combine the saturated radial and angular pressure estimates with robust circular collar instability and radial score order to control exceptional radii of actual maximizers. Use the localized-pressure basin where the exterior increments are diffuse, and retain finite competitor exclusions where the pressure concentrates. Turn integrated annular entry and the instability of pure circles into simultaneous width and scaled-increment entry for actual maximizers. Use the adaptive angular loss on narrow increments and the exact saturated Taylor factor on the others. Use the uniform centroid rank bound as a geometric input and couple explicit exceptional-width budgets to a global width-entry proof. Extend the profile-sensitive angular-prefix and joint midpoint-difference comparisons to a full outer cover. Prove width entry for arbitrary competing maximizers, or cover nonentry regions by the joint angular Gram and signed midpoint bounds. Apply the full local curvature where angular concentration is bounded, preserving the arbitrary central disk and exterior comparison. Use the quadratic polar controls or an exact width-weighted radial transport inside the surviving AP7 region. Keep the label angles joint when comparing central profiles, and establish actual entry into the stronger .97 compatible basin. Use the conditioned pair constraints and the concave Fréchet mean-width price on a refined continuum radial mesh. Control the radial and width interpolation errors uniformly, and join the resulting outer cover to the compatible inner comparison. Use contracted width domains or linked sum-width majorants for the moderate AP7 region, where the full-box secants fail even under exact individual floors. Join the complete outer cover to the relative core panel criterion at .95 and to the effective compatible width comparison at higher rates. Complete an outer cover of the surviving AP7 polygon using the finite radial width comparison with shared label phase floors and node-level angular penalties. Join that cover to the relative sparse-core or compatible local comparison on the same correlation bands. Above the explicit cap-only obstruction use the full small-width-difference cap range where available and strengthen the moderate-width comparison. Price the joint radial-flux and individual stability constraints together with the linked midpoint reserve across the surviving AP7 moments. Retain the sharp angular incompatibility penalty for close-width radial pairs, especially on the bands where independent alignment is locally false. Use the full shifted midpoint reserve with linked radial powers and shared clipped width moments on the nonzero AP7 probe domain, applying the low-mixing and inner-disk exclusions before the priced comparison. Preserve the relative join to the fixed-pair basin. Use the sharp paired comparison and its midpoint tangent reserve to cover the remaining two-coordinate radial moment domains. Retain the complex angular variances and joint width constraints in the finite support comparison, then join the distant branches to the verified local ball. Cover the full nonlocal moment domain above .88 using the exported quadratic price regions and exact shared angular mean constraints. Reuse directed high-rate deficit margins through the proved .88 lower anchor and Parseval upper anchor; use the quadratic cap-violation charge where it controls exceptional radial widths. Target the full unresolved band through .950 with the common two-probe geometry. Retain the analytic row-weighted angular variance reserve, which removes the directed obstruction to linear phase pricing for a fixed annular row at .950. Cover distant joint-moment regions uniformly while keeping the exact diagonal in radial tails. Couple complete angular covers to the local Hermite comparison. Continue past .950 with full common-partition angular compatibility where independent alignment fails. Use the joint amplitude cover and the three-region energy floors to constrain the surviving amplitudes and small common moments. Join the explicit 2e-12 weighted basin on [197/250,4/5] to a directed distant cover using HD5–HD8 and actual common-label moment slices. The homogeneous priced test fails across [197/250,17/20], so retain the nonlinear amplitudes. Recheck all remaining scalar or projected directional cells before claiming the band. Target a complete comparison on [0.788,0.80] with the exact diagonal, full radial variance and weighted finite angular head in DV1-DV8; use 0.82 and 0.85 as direct strength controls. Certify the distant priced moment region and match it to the small-profile comparison. Use the directional annular test and the polynomial angular inverse estimate NC1–NC9 to obtain an effective simultaneous chart for actual maximizers. Use shared geometric information in the finite band comparison; the sign of a fixed transplant at a lower anchor can reverse. For the middle band, use the affine trace sorting cut and cubic score-controlled support comparison on the same assignment as the signed ray energy, including nonhemispheric candidates. For the high-rate comparison, use the common angular transfer bound and the exact-kernel three-radius correction SA1–SA5, or a geometric comparison on actual maximizers. AK1–AK3 require joint radii and PF1–PF4 supply a sharp constrained perimeter benchmark. EA1–EA3 and ER1–ER3 give quantitative finite shared-circle comparisons, including error relative to score regret. The directed 0.9613 width witness requires angular compatibility before the upper interval. Finite exchanges gain for opposite turns and for paired alternating-width annuli. A gain on the adverse untwisted profile or on general actual contacts remains open. The discrete exterior theorem identifies exact repeating tails. For general maximizers, the missing exterior input is quantitative control of the rescaled interface and its score traces. The paired compact-extra-interface and annular propagation results reduce this geometric route to a finite-region tagged chart with a common apex, conical support of matching aperture, and entry of arbitrary contenders into that regime. The central network parity result does not supply same-tag arms through its internal junctions. The bounded common-apex proof and the arclength comparison now allow arbitrary slopes on the compact tagged arms. The explicit exterior sign test works at the existing aperture once the annular normal and purity inputs hold. The short-lens obstruction leaves a signed winning-score gap and missing-tag surface interaction to pay. Obtain a usable bounded topology and annular threshold for actual middle-range right contacts. The truncated-arm estimate pays the missing tagged length up to the square of a local basin radius. Bound the total loss of short-lens or multi-junction configurations in that scale. The adaptive corridor and aggregate graph estimates charge all bad arcs at once, with a quadratic clean-ramp comparison and a local mass threshold for clusters. A localized balanced short-lens counterexample forces use of exterior score information. The exterior curvature test identifies a quantitative same-label condition, and splicing these corridor bounds into a usable uniform basin remains open."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -377158,6 +377308,23 @@
         "independent_replay": false,
         "formal_verification": false,
         "external_review": false
+      },
+      {
+        "id": "SRC-PIS-THREE-CELL-PERIMETER-RADIAL-WIDTH-CONTROL",
+        "kind": "source",
+        "title": "Polar flux and radial variation proof",
+        "scope": "The polar BV flux estimate, radial width comparison and balanced thin-annulus sorting obstruction are proved in PW1–PW3 and their subsequent construction.",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_PERIMETER_WIDTH_PROJECTION.md",
+            "sha256": "4b7287bb9a3b861be0029ba12efd2abe0f2a318eb2772618e820689406b264bc",
+            "locator": "PW1–PW3 and exact-width sorting counterexample"
+          }
+        ]
       }
     ],
     "implications": [
@@ -597680,6 +597847,94 @@
           "path": "plurality-stability/THREE_CELL_RADIAL_SECTOR_CHORD.md",
           "sha256": "1215cfce5b07cacc8d3e08cfdbc27813dd2f4bfde7e28444b1cfcc6c2b376fb0",
           "locator": "Directed radial curvature chord and radial left-contact extrapolation, RCC1–RCC3"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-ADAPTIVE-CORRIDOR-BAD-ARCLENGTH",
+        "premises": [
+          "PIS-THREE-CELL-SIMPLEX-WEIGHTED-PERIMETER-RIGHT-CONTACT"
+        ],
+        "conclusion": "PIS-THREE-CELL-ADAPTIVE-CORRIDOR-BAD-ARCLENGTH",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_ADAPTIVE_CORRIDOR_MISSING_TAGS.md",
+          "sha256": "5e2efcb444d41edd03a41070feff90c9e6fcff64d927aa6f2dbacee43e05e4ee",
+          "locator": "Reference ray triangle slack and full bad arclength bound, ACM1–ACM3"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-AGGREGATE-TAGGED-GRAPH",
+        "premises": [
+          "PIS-THREE-CELL-ADAPTIVE-CORRIDOR-BAD-ARCLENGTH",
+          "PIS-THREE-CELL-LOCAL-PHASE-CLEARING",
+          "PIS-THREE-CELL-ACTUAL-MAXIMIZER-TAGGED-SURFACE-COMPACTNESS",
+          "PIS-THREE-CELL-RIGHT-CONTACT-ARCLENGTH-RIGIDITY"
+        ],
+        "conclusion": "PIS-THREE-CELL-AGGREGATE-TAGGED-GRAPH",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_AGGREGATE_TAGGED_GRAPH.md",
+          "sha256": "bcab00b5cfed3fe5ade388f905c224e1f8156d70b60d71d1740e048ca10c3804",
+          "locator": "Collective charges, directed boundary transport, side seams and quadratic clearing, AT1–AT8"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-SHORT-LENS-EXTERIOR-CURVATURE",
+        "premises": [
+          "PIS-THREE-CELL-BALANCED-LENS-REMOVAL",
+          "PIS-THREE-CELL-MAXIMIZER-TRANSLATION-CUTS"
+        ],
+        "conclusion": "PIS-THREE-CELL-SHORT-LENS-EXTERIOR-CURVATURE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SHORT_LENS_EXTERIOR_CURVATURE.md",
+          "sha256": "79eebe7f1283c669a69dd361ad287a2b5955f9724b7a296bf18fd6ce8d0fc275",
+          "locator": "Exterior curvature test, cyclic competitor, exact repair and aggregate bound, LX1–LX7"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-BALANCED-SHORT-LENS-CLUSTER-OBSTRUCTION",
+        "premises": [
+          "PIS-THREE-CELL-NEAR-ONE-LOCAL-RANK-ONE-OBSTRUCTION"
+        ],
+        "conclusion": "PIS-THREE-CELL-BALANCED-SHORT-LENS-CLUSTER-OBSTRUCTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_BALANCED_SHORT_LENS_CLUSTER_OBSTRUCTION.md",
+          "sha256": "9975701633dbcd8fa10a2cabab471e53552dbd909129c9be9988c0a5a5c237c6",
+          "locator": "Balanced three-window construction, strict local support comparison and larger improving edit"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-DOMINANT-WIDTH-PALETTE-088-090",
+        "premises": [
+          "PIS-THREE-CELL-MIXED-WIDTH-MODAL-FULL-SUPPORT-BAND"
+        ],
+        "conclusion": "PIS-THREE-CELL-DOMINANT-WIDTH-PALETTE-088-090",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_DOMINANT_WIDTH_PALETTE.md",
+          "sha256": "2716cae5ff59071a9d32386be01d064ff2d9931b4283897ce4f314fea0c1663f",
+          "locator": "One-slab dominant width comparison and quantitative palette neighborhoods, DP1–DP5"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-PERIMETER-RADIAL-WIDTH-CONTROL",
+        "premises": [
+          "SRC-PIS-THREE-CELL-PERIMETER-RADIAL-WIDTH-CONTROL"
+        ],
+        "conclusion": "PIS-THREE-CELL-PERIMETER-RADIAL-WIDTH-CONTROL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_PERIMETER_WIDTH_PROJECTION.md",
+          "sha256": "4b7287bb9a3b861be0029ba12efd2abe0f2a318eb2772618e820689406b264bc",
+          "locator": "PW1–PW3 and exact-width sorting counterexample"
         }
       }
     ],
@@ -952689,7 +952944,9 @@
           "claims": [
             "PIS-THREE-CELL-PERIMETER-RADIAL-WIDTH-CONTROL"
           ],
-          "dependencies": [],
+          "dependencies": [
+            "SRC-PIS-THREE-CELL-PERIMETER-RADIAL-WIDTH-CONTROL"
+          ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
             "GAP-PIS-THREE-CELL-NEAR-ONE-EFFECTIVE-JUNCTION"
@@ -952702,7 +952959,7 @@
               ]
             }
           ],
-          "explanation": "For finite-perimeter planar three-cell partitions the polar flux bound controls the number of angular switches and the absolutely continuous and singular parts of radial width variation. With positive widths and ordinary balance, R|p(R)-p_*|^2 is at most 168 pi times the perimeter deficit for almost every R<=1. A balanced thin-annulus construction shows every exact-width one-arc replacement can increase Gaussian perimeter even arbitrarily close to the simplex."
+          "explanation": "For finite-perimeter planar three-cell partitions the polar flux bound controls the number of angular switches and the absolutely continuous and singular parts of radial width variation. With positive widths and ordinary balance, R|p(R)-p_*|^2 is at most 84 pi times the perimeter deficit for almost every R<=1. A balanced thin-annulus construction shows every exact-width one-arc replacement can increase Gaussian perimeter even arbitrarily close to the simplex."
         },
         {
           "path": "plurality-stability/THREE_CELL_RADIAL_WIDTH_DIFFUSION.md",
@@ -963780,6 +964037,112 @@
           ],
           "statements": [],
           "explanation": "Directed radial curvature chord and radial left-contact extrapolation, RCC1–RCC3."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_ADAPTIVE_CORRIDOR_MISSING_TAGS.md",
+          "sha256": "5e2efcb444d41edd03a41070feff90c9e6fcff64d927aa6f2dbacee43e05e4ee",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-ADAPTIVE-CORRIDOR-BAD-ARCLENGTH"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIMPLEX-WEIGHTED-PERIMETER-RIGHT-CONTACT"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Reference ray triangle slack and full bad arclength bound, ACM1–ACM3."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_AGGREGATE_TAGGED_GRAPH.md",
+          "sha256": "bcab00b5cfed3fe5ade388f905c224e1f8156d70b60d71d1740e048ca10c3804",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-AGGREGATE-TAGGED-GRAPH"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-ADAPTIVE-CORRIDOR-BAD-ARCLENGTH",
+            "PIS-THREE-CELL-LOCAL-PHASE-CLEARING",
+            "PIS-THREE-CELL-ACTUAL-MAXIMIZER-TAGGED-SURFACE-COMPACTNESS",
+            "PIS-THREE-CELL-RIGHT-CONTACT-ARCLENGTH-RIGIDITY"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Collective charges, directed boundary transport, side seams and quadratic clearing, AT1–AT8."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_SHORT_LENS_EXTERIOR_CURVATURE.md",
+          "sha256": "79eebe7f1283c669a69dd361ad287a2b5955f9724b7a296bf18fd6ce8d0fc275",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-SHORT-LENS-EXTERIOR-CURVATURE"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-BALANCED-LENS-REMOVAL",
+            "PIS-THREE-CELL-MAXIMIZER-TRANSLATION-CUTS"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Exterior curvature test, cyclic competitor, exact repair and aggregate bound, LX1–LX7."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_BALANCED_SHORT_LENS_CLUSTER_OBSTRUCTION.md",
+          "sha256": "9975701633dbcd8fa10a2cabab471e53552dbd909129c9be9988c0a5a5c237c6",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-BALANCED-SHORT-LENS-CLUSTER-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-NEAR-ONE-LOCAL-RANK-ONE-OBSTRUCTION"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Balanced three-window construction, strict local support comparison and larger improving edit."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_DOMINANT_WIDTH_PALETTE.md",
+          "sha256": "2716cae5ff59071a9d32386be01d064ff2d9931b4283897ce4f314fea0c1663f",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-DOMINANT-WIDTH-PALETTE-088-090"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-MIXED-WIDTH-MODAL-FULL-SUPPORT-BAND"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "One-slab dominant width comparison and quantitative palette neighborhoods, DP1–DP5."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_dominant_width_palette.py",
+          "sha256": "8269fa2eb58339e1d48427c0717d5b8e3336cec12d973150ea96d724eed315a4",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-DOMINANT-WIDTH-PALETTE-088-090"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-MIXED-WIDTH-MODAL-FULL-SUPPORT-BAND"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "One-slab dominant width comparison and quantitative palette neighborhoods, DP1–DP5."
         }
       ]
     },

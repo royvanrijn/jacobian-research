@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 17386 claim/source nodes, 14089 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 755; proved: 16556; unmapped: 1.
+The graph contains 17392 claim/source nodes, 14095 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 750; proved: 16568.
 
 The complete endpoint inventory contains 752 records. Curated topic obligation lists omit 103 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -1833,8 +1833,8 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | [PIS-THREE-CELL-INTERIOR-CIRCULAR-MASS-BAND](plurality-stability/THREE_CELL_WIDTH_CUBE_COMPARISON.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-WIDTH-CUBE-ENTRANCE](plurality-stability/THREE_CELL_WIDTH_CUBE_LOCALIZATION_BRIDGE.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-ANGULAR-PHASE-VARIANCE](plurality-stability/THREE_CELL_ANGULAR_PHASE_VARIANCE.md) | proved | partial | none in declared routes |
-| [PIS-THREE-CELL-PERIMETER-RADIAL-WIDTH-CONTROL](plurality-stability/THREE_CELL_PERIMETER_WIDTH_PROJECTION.md) | unmapped | partial | PIS-THREE-CELL-PERIMETER-RADIAL-WIDTH-CONTROL (unmapped) |
-| [PIS-THREE-CELL-BALANCED-RADIAL-WIDTH-DIFFUSION](plurality-stability/THREE_CELL_RADIAL_WIDTH_DIFFUSION.md) | open | partial | PIS-THREE-CELL-PERIMETER-RADIAL-WIDTH-CONTROL (unmapped) |
+| [PIS-THREE-CELL-PERIMETER-RADIAL-WIDTH-CONTROL](plurality-stability/THREE_CELL_PERIMETER_WIDTH_PROJECTION.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-BALANCED-RADIAL-WIDTH-DIFFUSION](plurality-stability/THREE_CELL_RADIAL_WIDTH_DIFFUSION.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-EARLY-LIVE-BOOTSTRAP-393-500](plurality-stability/THREE_CELL_EARLY_HYBRID_786.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-LATER-LIVE-BOOTSTRAP-393-500](plurality-stability/THREE_CELL_LATER_HYBRID_786.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-EXCEPTIONAL-WIDTH-COMPARISON](plurality-stability/THREE_CELL_EXCEPTIONAL_WIDTH_COMPARISON.md) | proved | partial | none in declared routes |
@@ -2072,17 +2072,17 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | [PIS-THREE-CELL-NONLINEAR-ANNULAR-CONCENTRATION](plurality-stability/THREE_CELL_NONLINEAR_ANNULAR_CONCENTRATION.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-ROBUST-CIRCULAR-COLLAR-INSTABILITY](plurality-stability/THREE_CELL_ROBUST_CIRCULAR_COLLARS.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-ACYCLIC-RADIAL-TRANSITIONS](plurality-stability/THREE_CELL_RADIAL_TRANSITION_CYCLES.md) | proved | partial | none in declared routes |
-| [PIS-THREE-CELL-RADIAL-STEINER-TRACE-CALIBRATION](plurality-stability/THREE_CELL_RADIAL_STEINER_CALIBRATION.md) | open | partial | PIS-THREE-CELL-PERIMETER-RADIAL-WIDTH-CONTROL (unmapped) |
+| [PIS-THREE-CELL-RADIAL-STEINER-TRACE-CALIBRATION](plurality-stability/THREE_CELL_RADIAL_STEINER_CALIBRATION.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-LABELWISE-EXTERIOR-PRESENCE-PRESSURE](plurality-stability/THREE_CELL_LABEL_PRESENCE_PRESSURE.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-NEARLY-FULL-ACTIVE-CIRCLE-INSTABILITY](plurality-stability/THREE_CELL_ACTIVE_CIRCULAR_WALLS.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-STATIONARY-SHELL-WIDTH-ENTRY-OBSTRUCTION](plurality-stability/THREE_CELL_STATIONARY_SHELLS.md) | proved | partial | none in declared routes |
-| [PIS-THREE-CELL-STEINER-ANNULAR-ENTRY](plurality-stability/THREE_CELL_STEINER_ANNULAR_ENTRY.md) | open | partial | PIS-THREE-CELL-PERIMETER-RADIAL-WIDTH-CONTROL (unmapped) |
-| [PIS-THREE-CELL-STEINER-TRACE-TRANSFER](plurality-stability/THREE_CELL_STEINER_TRACE_TRANSFER.md) | open | partial | PIS-THREE-CELL-PERIMETER-RADIAL-WIDTH-CONTROL (unmapped) |
+| [PIS-THREE-CELL-STEINER-ANNULAR-ENTRY](plurality-stability/THREE_CELL_STEINER_ANNULAR_ENTRY.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-STEINER-TRACE-TRANSFER](plurality-stability/THREE_CELL_STEINER_TRACE_TRANSFER.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-BALANCED-DISPLACEMENT-STRESS](plurality-stability/THREE_CELL_BALANCED_DISPLACEMENT_ENTRY_OBSTRUCTION.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-AUXILIARY-GAUSSIAN-ISLAND-EXCLUSION](plurality-stability/THREE_CELL_FINITE_LABEL_ISLAND.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-ANCHORED-ROTATION-TRIPLE-RADIAL-CUT](plurality-stability/THREE_CELL_ANCHORED_ROTATION_TRIPLES.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-BALANCED-AUXILIARY-ISLAND-EXCLUSION](plurality-stability/THREE_CELL_BALANCED_AUXILIARY_ISLAND_EXCLUSION.md) | proved | partial | none in declared routes |
-| [PIS-THREE-CELL-TRIANGLE-NONLOCAL-TRIPOD-COERCIVITY](plurality-stability/THREE_CELL_TRIANGLE_NONLOCAL_TRIPOD.md) | open | partial | PIS-THREE-CELL-PERIMETER-RADIAL-WIDTH-CONTROL (unmapped) |
+| [PIS-THREE-CELL-TRIANGLE-NONLOCAL-TRIPOD-COERCIVITY](plurality-stability/THREE_CELL_TRIANGLE_NONLOCAL_TRIPOD.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-RIGHT-CONTACT-SIGNED-STRESS-TRANSFER](plurality-stability/THREE_CELL_SIGNED_STRESS_TRANSFER.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-INDEPENDENT-ENDPOINT-PATH](plurality-stability/THREE_CELL_INDEPENDENT_ENDPOINT_PATH.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-LOCAL-PHASE-CLEARING](plurality-stability/THREE_CELL_LOCAL_PHASE_CLEARING.md) | proved | partial | none in declared routes |
@@ -2099,6 +2099,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | [PIS-THREE-CELL-RIGHT-CONTACT-ARCLENGTH-RIGIDITY](plurality-stability/THREE_CELL_RIGHT_CONTACT_ARCLENGTH_RIGIDITY.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-EXACT-PRICED-CORE-GLUING](plurality-stability/THREE_CELL_EXACT_PRICED_CORE_GLUING.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-RADIAL-SECTOR-CHORD-D900](plurality-stability/THREE_CELL_RADIAL_SECTOR_CHORD.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-ADAPTIVE-CORRIDOR-BAD-ARCLENGTH](plurality-stability/THREE_CELL_ADAPTIVE_CORRIDOR_MISSING_TAGS.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-AGGREGATE-TAGGED-GRAPH](plurality-stability/THREE_CELL_AGGREGATE_TAGGED_GRAPH.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-SHORT-LENS-EXTERIOR-CURVATURE](plurality-stability/THREE_CELL_SHORT_LENS_EXTERIOR_CURVATURE.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-BALANCED-SHORT-LENS-CLUSTER-OBSTRUCTION](plurality-stability/THREE_CELL_BALANCED_SHORT_LENS_CLUSTER_OBSTRUCTION.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-DOMINANT-WIDTH-PALETTE-088-090](plurality-stability/THREE_CELL_DOMINANT_WIDTH_PALETTE.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -2638,7 +2643,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 83 routes (4897 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 83 routes (4903 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

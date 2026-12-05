@@ -20430,11 +20430,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** For finite-perimeter planar three-cell partitions the polar flux bound controls the number of angular switches and the absolutely continuous and singular parts of radial width variation. With positive widths and ordinary balance, R|p(R)-p_*|^2 is at most 84 pi times the perimeter deficit for almost every R<=1. If some labels can be absent, add 42 times the radial weighted count of missing switches. A balanced thin-annulus construction shows every exact-width one-arc replacement can increase Gaussian perimeter even arbitrarily close to the simplex.
 
-**Authored state:** proved. **Graph state:** unmapped. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** PIS-THREE-CELL-PERIMETER-RADIAL-WIDTH-CONTROL (unmapped).
+**Current blockers:** none in declared routes.
 
 **Verification limits:** Written derivation and internal proof audit.
 
@@ -20444,11 +20444,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** A reversible diffusion in log radius preserves exact Gaussian balance, controls the smoothed width slopes, and contracts the weighted width derivative cost, including a singular-width allowance. It also contracts the optimal cyclic triangle-flow perimeter cost for locally absolutely continuous widths. The pointwise price of restricting to cyclic layouts is at most one extra interface unit at fast-width radii with a missing pair. The relative noise-stability transfer and chart entry remain open.
 
-**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** PIS-THREE-CELL-PERIMETER-RADIAL-WIDTH-CONTROL (unmapped).
+**Current blockers:** none in declared routes.
 
 **Verification limits:** Written derivation and internal proof audit.
 
@@ -23776,11 +23776,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** For any finite-perimeter planar three-phase partition, the radial interface measure dominates D(R G(p(R))) for the explicit Steiner length G of its width vector. The sharp Euclidean disk perimeter with trace widths p is R G(p), without fixing the angular trace. Equal thirds force the centered tripod at equality, and the loss from trace width errors is at most 18R|p-b|^2. The Gaussian pressure identity retains the same calibration; the older total-switch-count lower functional has an explicit balanced family taking values below the simplex perimeter.
 
-**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** PIS-THREE-CELL-PERIMETER-RADIAL-WIDTH-CONTROL (unmapped).
+**Current blockers:** none in declared routes.
 
 **Verification limits:** Charge each pair type by an angular Legendre bound from the active Steiner forces. The complete graph and both-edge path cases fit the same coefficients even if the labels are fragmented. BV flux controls singular radii. Near balance, strict jump contraction and the calibrated width ODE prove equality rigidity.
 
@@ -23832,11 +23832,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** For any finite-perimeter Euclidean disk partition, small Steiner excess on an annulus and near-balanced outer trace widths force all three widths near balance throughout the annulus. At most 25Be/18 radii fail to have three consecutive arcs. A single centered orientation fits the slices with the explicit SA2 bound. Neither a chart nor incoming connectivity is required.
 
-**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** PIS-THREE-CELL-PERIMETER-RADIAL-WIDTH-CONTROL (unmapped).
+**Current blockers:** none in declared routes.
 
 **Verification limits:** Track the physical Steiner branch using exact tagged angular velocities. The ideal velocities leave the branch fixed, so its displacement is bounded by the positive Legendre errors. A BV first-exit jump bound prevents loss of the three-phase width box.
 
@@ -23846,11 +23846,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** For a finite-perimeter planar partition with a three-arc trace of strictly positive widths less than 2/3, a single translated and rotated Steiner tripod fits every subdisk of radius m with mismatch at most 4m sqrt(2P_A times the relative perimeter excess). The comparison also permits a fragmented or perturbed trace with the stated signed boundary charge.
 
-**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** PIS-THREE-CELL-PERIMETER-RADIAL-WIDTH-CONTROL (unmapped).
+**Current blockers:** none in declared routes.
 
 **Verification limits:** Constant paired calibration expresses squared normal error as twice the perimeter excess. In each forbidden halfplane, slice along its bounding reference ray and charge an outgoing crossing or a mismatched exit trace. The two ray vectors of each phase have sum of length one.
 
@@ -23916,11 +23916,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Exact scope:** For arbitrary ordinary planar labels, a triangle calibration controls nonlocal Gaussian-cut mismatch from a fixed tripod with the exact reference vertex debit b_* delta, where b_*=sqrt(3)/3-3/(2pi). Averaged comparison radii charge the two-endpoint annular mismatch. For actual Gaussian maximizers with stated coarse proximity, 100h<=R<=4*10^(-13), and a given annular tripod fit, the Lebesgue replacement tolerance is at most 1700R^2. No normal graph or BV hypothesis is used.
 
-**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** PIS-THREE-CELL-PERIMETER-RADIAL-WIDTH-CONTROL (unmapped).
+**Current blockers:** none in declared routes.
 
 **Verification limits:** The three unoriented sides yield the isotropic kernel. The pointwise triangle slack controls actual label exits in six near-tangent direction cones. Integrating their depths bounds mismatch, and comparing localized cut energies of order R controls midpoint flattening at order R^2.
 
@@ -24147,6 +24147,76 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 **Current blockers:** none in declared routes.
 
 **Verification limits:** The radial Laguerre sector gives a lower bound for candidate curvature from the physical probes. The exact rational denominator and directed simplex cap lower the chord charge to .000922 against the known .001 endpoint reserve. Radial excess secant weights give the additional left-contact constraints.
+
+### PIS-THREE-CELL-ADAPTIVE-CORRIDOR-BAD-ARCLENGTH
+
+[Adaptive surface cost of spectator and tilted arcs in a thin corridor](plurality-stability/THREE_CELL_ADAPTIVE_CORRIDOR_MISSING_TAGS.md)
+
+**Exact scope:** For any right contact and disjoint thin reference corridors with the stated lateral traces, the sum of all spectator and tilted primary arclength is bounded by the signed exterior weighted-perimeter deficit and a quadratic binary displacement moment. At R=2 and tilt arctan(1/8), aperture b<=h/19200 suffices. The inequalities include all cycles regardless of multiplicity.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Reference gradient pairs have strict triangle slack on the ray. A projected vector calibration preserves the primary row and charges both spectator weights and full arclength of tilted primary arcs. Its trace loss on good binary sections is quadratic in the displacement.
+
+### PIS-THREE-CELL-AGGREGATE-TAGGED-GRAPH
+
+[Aggregate tagged graph selection and relative clearing of spectator islands](plurality-stability/THREE_CELL_AGGREGATE_TAGGED_GRAPH.md)
+
+**Exact scope:** A protected corridor network admits a slope-49/320 graph with at most 240 times the total bad arclength unmatched, plus arbitrarily small allowance. An explicit local signed cut also bounds this loss under the given pair gradient and margin hypotheses. Side seams can be charged by side mismatch area. For actual maximizers, the adaptive quadratic comparison excludes aggregate spectator mass below an explicit threshold when the relative comparison score margins and cutoff signs hold.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Contract each connected bad component and balance the incoming and outgoing phase-boundary ports. Directed paths and a one-dimensional maximal inequality give graph selection. The spectator score calibration replaces linear mismatch by a quadratic Hermite derivative and a signed launch term, also against the comparator formed by filling all the spectator islands.
+
+### PIS-THREE-CELL-SHORT-LENS-EXTERIOR-CURVATURE
+
+[Exterior spectator curvature needed by a short lens](plurality-stability/THREE_CELL_SHORT_LENS_EXTERIOR_CURVATURE.md)
+
+**Exact scope:** For actual planar maximizers with the stated short-lens charts and moment bound, the same-label exterior score must have quantitatively negative curvature along the rival wall. With radius .1h and r>=.8 convexity excludes a short lens; with radius .01h the exclusion reaches r>=.7. For an interacting family at r>=.8, convexity of the remaining background forces squared noise-coordinate lens spans to sum to at least 6/41. The geometry and background entry assumptions are explicit. A balanced cyclic cluster comparison also holds at all interior rates.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Remove the lens while keeping its self-curvature separate from exterior curvature. Translate the replacement to exact balance and use stationarity and the nonnegative translation Hessian to sharpen the cost. Sum the Gaussian kernel curvature inequalities over all selected lenses.
+
+### PIS-THREE-CELL-BALANCED-SHORT-LENS-CLUSTER-OBSTRUCTION
+
+[Balanced arbitrarily short lens clusters resist window-local edits](plurality-stability/THREE_CELL_BALANCED_SHORT_LENS_CLUSTER_OBSTRUCTION.md)
+
+**Exact scope:** For every r>=.9999 below one there are exactly balanced full-moment-rank planar profiles with three arbitrarily short nondegenerate two-junction lenses. They are strict maximizers against arbitrary edits restricted to their three small prescribed windows. A larger balanced edit including the supporting stripes strictly improves them. They are not global maxima.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Tune the exterior spectator stripes in three symmetry-related windows. Normal score transversality beats the transfer quadratic uniformly over all window edits, yielding uniqueness and balance. A larger cyclic replacement removes the seed spectators.
+
+### PIS-THREE-CELL-DOMINANT-WIDTH-PALETTE-088-090
+
+[A dominant-width palette comparison throughout 0.88–0.90](plurality-stability/THREE_CELL_DOMINANT_WIDTH_PALETTE.md)
+
+**Exact scope:** Throughout [22/25,9/10], all balanced planar three-cell partitions whose circular width vectors are equal thirds or arbitrary permutations of (3/5,1/5,1/5) have a strict simplex deficit given by the relative reserve when the latter type has positive radial measure. Small fixed and radius-dependent width variations and ordinary L1 neighborhoods are covered by explicit Lipschitz bounds.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Represent the centered label palette exactly after circular rearrangement. Stochastic ordering of the positive diagonal row and Loewner ordering of the radial kernel give a whole-band comparison. The directed operator and projected label modal tests have explicit reserves.
 
 ### Supporting statements and targets
 
