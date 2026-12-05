@@ -1719,6 +1719,12 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | One central interface network joins the three cleared binary collars | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BINARY_COLLAR_NETWORK.md) |
 | Higher-rate radial mixing at a left contact | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LEFT_CONTACT_RADIAL_MIXING.md) |
 | Exterior pair purity and graph propagation from a finite annulus | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXTERIOR_BINARY_GRAPH_PROPAGATION.md) |
+| One transverse tagged apex on every fixed bounded region near one | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_COMMON_APEX.md) |
+| Thin balanced spectator lenses obstruct a topology-free surface lower bound | Internal result | proved | [Source](../plurality-stability/THREE_CELL_THIN_SPECTATOR_SURFACE_OBSTRUCTION.md) |
+| Balanced removal and the unpaid score regret of short lenses | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BALANCED_LENS_REMOVAL.md) |
+| Right-contact rigidity for tagged arms with arbitrary core slopes | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RIGHT_CONTACT_ARCLENGTH_RIGIDITY.md) |
+| Exact signed score gluing controls arbitrary microscopic cores | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXACT_PRICED_CORE_GLUING.md) |
+| Radial curvature extends a projected D900 comparison to the full 0.88–0.90 interval | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_SECTOR_CHORD.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

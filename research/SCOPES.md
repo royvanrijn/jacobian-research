@@ -24064,6 +24064,90 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** A wholesale foreign tail recoloring, the Gaussian halfspace exit bound and exact second-order compact mass repair force exterior pair purity. The translation kernel and a sign flip on a bad exterior tag force all slopes into the desired normal cone. Coarea and one-variable analytic score zero counts control other tags and the unflipped core.
 
+### PIS-THREE-CELL-NEAR-ONE-FIXED-REGION-COMMON-APEX
+
+[One transverse tagged apex on every fixed bounded region near one](plurality-stability/THREE_CELL_NEAR_ONE_COMMON_APEX.md)
+
+**Exact scope:** For any fixed physical radius and all sufficiently high correlations, an actual balanced planar maximizer has a unique transverse genuine triple on the bounded region and no contained binary loops. A bounded triangular transversal joins all three tags to the apex. All bounded rescaling windows at it approach tripods with the same apex and a possibly scale-dependent orientation.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Prove local energy convergence by averaging a one-endpoint gluing error. A generalized clearing estimate transfers absence of a model phase to the actual winning sets at mesoscopic scales. Combine this persistence with microscopic score convergence to exclude a second junction at every scale. The localized signed residual rules out loops.
+
+### PIS-THREE-CELL-THIN-SPECTATOR-SURFACE-OBSTRUCTION
+
+[Thin balanced spectator lenses obstruct a topology-free surface lower bound](plurality-stability/THREE_CELL_THIN_SPECTATOR_SURFACE_OBSTRUCTION.md)
+
+**Exact scope:** At every fixed 4/5<r<1 there are balanced compact perturbations converging to the simplex in Gaussian label distance and agreeing exactly outside B_{4 sqrt(1-r^2)}. Their unsigned surface functional and fixed-shape stability slope are both strictly below the simplex, and they are strictly suboptimal in stability.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The tagged surface increment has an exact weak arclength limit with one removed tag and two added tags. Direct Gaussian row integrals give the strict unsigned surface loss. The reference spectator score on the removed ray decreases with rate, so the first-order score regret dominates the quadratic transfer slope.
+
+### PIS-THREE-CELL-BALANCED-LENS-REMOVAL
+
+[Balanced removal and the unpaid score regret of short lenses](plurality-stability/THREE_CELL_BALANCED_LENS_REMOVAL.md)
+
+**Exact scope:** An actual maximizer close to a simplex under the stated local repair size admits no two-rival lens satisfying the explicit score-gap and self-interaction comparison. In a thin centered slab this includes parabolic and tent widths of length at least ten noise lengths with the stated repair tolerance. An exact translation repair gives a separate explicit lens test on every interior rate when the lens mass is small relative to the first-moment singular value. The tests leave sufficiently short lenses unresolved.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Recolor each part of the lens to its better adjusted rival. The joint quadratic gain is at least three halves of the lens self pairing. Exact local balance repair leaves the one-sided score regret and a quadratic mass cost. Thin-fiber integration gives a width-overlap test and a Schur upper bound for short lenses.
+
+### PIS-THREE-CELL-RIGHT-CONTACT-ARCLENGTH-RIGIDITY
+
+[Right-contact rigidity for tagged arms with arbitrary core slopes](plurality-stability/THREE_CELL_RIGHT_CONTACT_ARCLENGTH_RIGIDITY.md)
+
+**Exact scope:** At a sufficiently high right contact, three proper correctly oriented tagged arms from a small common apex and with the stated radial tails force the simplex despite arbitrary bounded backtracking and compact additional interfaces. The exterior sign-flip overlap at aperture 1/17 works at h<=.001 under its explicit annular input. Bounded-topology and full correlation entry thresholds remain qualitative.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Retain the exponential remainders in the arclength surface comparison. Replace only a short set selected by a maximal average bound for the tangent deviations. The surface reserve bounds all interactions of the replaced pieces, permitting the adjoint stress test with no core slope hypothesis.
+
+### PIS-THREE-CELL-EXACT-PRICED-CORE-GLUING
+
+[Exact signed score gluing controls arbitrary microscopic cores](plurality-stability/THREE_CELL_EXACT_PRICED_CORE_GLUING.md)
+
+**Exact scope:** For actual close maximizers under the explicit noise and repair conditions, a one-sided signed exterior score bias bounds Euclidean gluing energy and local label error without prescribing the central topology. Exterior tie anchors remove the price term at a fixed separation. The resulting fit relies on the stated exterior score entry.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Keep the exact Gaussian weighted pinned comparison and the signed price from balance repair. Expanding the quadratic stability isolates the exterior score interaction before taking bounds. At a remote tie the compact core's score is bounded by the conditional Gaussian tail.
+
+### PIS-THREE-CELL-RADIAL-SECTOR-CHORD-D900
+
+[Radial curvature extends a projected D900 comparison to the full 0.88–0.90 interval](plurality-stability/THREE_CELL_RADIAL_SECTOR_CHORD.md)
+
+**Exact scope:** All balanced partitions in the D900 first-coordinate rectangle centered at (.239,.206) with halfwidth .0086 have strict simplex deficit throughout [22/25,9/10], with arbitrary second probe coordinates and angular slices. A separate exact radial correction strengthens higher-rate extrapolation at a left contact.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The radial Laguerre sector gives a lower bound for candidate curvature from the physical probes. The exact rational denominator and directed simplex cap lower the chord charge to .000922 against the known .001 endpoint reserve. Radial excess secant weights give the additional left-contact constraints.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
