@@ -141,17 +141,27 @@ def read_record(index):
     order=tuple(sorted(range(3),key=lambda j:eta[j]))
     return raw,order,tuple(eta[j] for j in order)
 
+
+def oriented_record(index, swap):
+    raw, order, eta = read_record(index)
+    if swap is None:
+        return raw, order, eta
+    assert swap in ((0, 1), (1, 2))
+    j, k = swap
+    permutation = list(range(3))
+    permutation[j], permutation[k] = k, j
+    return raw, tuple(order[i] for i in permutation), tuple(eta[i] for i in permutation)
+
+
 def gvals(raw,order):
     if "radial_test" not in raw:
         return [(Q(0),)*3]*(len(edges)-1)
     return [tuple(Q(row[j]) for j in order) for row in raw["radial_test"]]
 
 @cache
-def common_moments(A,B):
-    ra,oa,_=read_record(A)
-    rb,ob,_=read_record(B)
-    tau=Q(ra["tau"])
-    assert Q(rb["tau"])==tau
+def common_moments(A,B,tau,swap_a=None,swap_b=None):
+    ra,oa,_=oriented_record(A,swap_a)
+    rb,ob,_=oriented_record(B,swap_b)
     ga,gb=gvals(ra,oa),gvals(rb,ob)
     inf=arb(0)
     na,nb=ra["resolution"][2],rb["resolution"][2]
@@ -183,11 +193,18 @@ def schedule(raw):
 def choose(row,t):
     return next(v for u,v in reversed(row) if u<=t)
 
-def pair(A,B,lam):
-    ra,oa,ua=read_record(A)
-    rb,ob,ub=read_record(B)
-    tau=Q(ra["tau"])
-    assert Q(rb["tau"])==tau
+def template_probe(g):
+    return [sum(enclose(q)*sum(enclose(v)*f for v,f in zip(col,row,strict=True))
+                for q,row in zip(directions,zip(*laguerre_masses,strict=True),strict=True))
+            for col in zip(*g,strict=True)]
+
+
+def pair(A,B,lam,swap_a=None,swap_b=None):
+    ra,oa,ua=oriented_record(A,swap_a)
+    rb,ob,ub=oriented_record(B,swap_b)
+    tau_a,tau_b=Q(ra["tau"]),Q(rb["tau"])
+    tau=lam*tau_a+(1-lam)*tau_b
+    gamma=lam*(1-lam)
     p,q=schedule(ra),schedule(rb)
     ts=sorted({t for t,_ in p+q})
     tau_tail=lam*Q(ra["tail"])+(1-lam)*Q(rb["tail"])
@@ -211,11 +228,26 @@ def pair(A,B,lam):
                 m=(lam*vp+(1-lam)*vq)*vp*vq
                 h=tuple(vq*x-vp*y for x,y in zip(a,b,strict=True))
                 r+=(mass*c*enclose(dist(h,vq-vp)/m)).lower()
-    discount=(common_moments(A,B)+r).lower()
-    delta=Q(int((discount*10**13).floor().unique_fmpz()),10**13)
-    U=lam*CONSTANTS[A]+(1-lam)*CONSTANTS[B]-lam*(1-lam)*delta
+    discount=common_moments(A,B,tau,swap_a,swap_b)+r
     eta=tuple(lam*x+(1-lam)*y for x,y in zip(ua,ub,strict=True))
-    return U,tau,eta
+    rounding=Q(0)
+    if tau_a!=tau_b:
+        # Recenter the differing probe charges at the two test moments.
+        ba,bb=template_probe(ga),template_probe(gb)
+        shift=enclose(tau_a-tau_b)
+        discount+=shift*(sum(x*x for x in ba)-sum(x*x for x in bb))
+        eta_exact=[enclose(z)+2*enclose(gamma)*shift*(a-b)
+                   for z,a,b in zip(eta,ba,bb,strict=True)]
+        den=2**50
+        eta=tuple(Q(int((z.mid()*den).floor().unique_fmpz()),den) for z in eta_exact)
+        # Each coordinate of the physical D900 moment has absolute value < .31.
+        error=enclose(Q(".31"))*sum(abs(enclose(x)-v).upper()
+                                    for x,v in zip(eta,eta_exact,strict=True))
+        mantissa,exponent=error.upper().man_exp()
+        rounding=Q(int(mantissa))*Q(2)**int(exponent)
+    delta=Q(int((discount.lower()*10**13).floor().unique_fmpz()),10**13)
+    upper=lam*CONSTANTS[A]+(1-lam)*CONSTANTS[B]-gamma*delta+rounding
+    return upper,tau,tuple(sorted(eta))
 
 
 BANK=[]
@@ -341,10 +373,16 @@ def build_price(recipe):
     if method=="raw":
         assert not args
         return C,tau,eta
-    if method=="mix":
-        second,weight=args
+    if method in ("mix","mix_tau","mix_tau_perm"):
+        second,weight,*swaps=args
         lam=Q(weight)
         assert 0<lam<1
+        if method=="mix":
+            assert Q(RECORDS[second]["tau"])==tau and not swaps
+        if method=="mix_tau_perm":
+            assert len(swaps)==2
+            return pair(index,second,lam,*(tuple(s) if s else None for s in swaps))
+        assert not swaps
         return pair(index,second,lam)
     assert method=="swap"
     placement,weight=args

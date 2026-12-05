@@ -34,8 +34,18 @@ ONE=arb(1)
 D_FREQ=[arb([1,.5,-.5,-1,-.5,.5][j%6]) for j in range(1,N+1)]
 
 
+RADIAL_PRICE_POLY = None
+RADIAL_TEST = ()
+RADIAL_TAIL = None
+RADIAL_CONSTANT = ZERO
+RADIAL_PHYSICAL_ROW = False
+
+
 def load_case(lo, hi, data, probe=None, radial_row=None, signed_remainder=False):
     global MODE_STEPS,RADIAL_SCHEDULE
+    global RADIAL_PRICE_POLY, RADIAL_TEST, RADIAL_TAIL, RADIAL_CONSTANT, RADIAL_PHYSICAL_ROW
+    RADIAL_PRICE_POLY, RADIAL_TEST, RADIAL_TAIL, RADIAL_CONSTANT = None, (), None, ZERO
+    RADIAL_PHYSICAL_ROW = False
     global C,TAU,GAMMA,XI,ETA,Q,PHI_POLY,CUTS,STEPS,CORE,RADIAL_ROW,GAP_TAIL,SIGNED_REMAINDER,CORE_STEPS,VARIANCE_DEGREES
     C,TAU,GAMMA,XI,ETA=(enclose(Fraction(data[key])) for key in ("c","tau","gamma","xi","eta"))
     assert 0<ETA<1
@@ -97,6 +107,62 @@ def load_case(lo, hi, data, probe=None, radial_row=None, signed_remainder=False)
                    for shape in mode_steps)
         MODE_STEPS=[[arb(j)/data["steps_denominator"] for j in shape] for shape in mode_steps]
 
+def configure_radial_residual(data, rate, direction, probe_rate, tail, row, physical=False):
+    """Retain the balanced test against the certified radial residual."""
+    from check_three_cell_radial_residual_price import laguerre_values
+
+    global RADIAL_PRICE_POLY, RADIAL_TEST, RADIAL_TAIL, RADIAL_CONSTANT, RADIAL_PHYSICAL_ROW
+    assert RADIAL_SCHEDULE is not None and RADIAL_ROW is not None
+    assert CUTS[0]==0 and CUTS[-1]==400
+    depth=len(direction)
+    assert depth==len(PHI_POLY)-1
+    denominator=data["radial_steps_denominator"]
+    assert type(denominator) is int and denominator>0
+    nums=data["radial_steps_numerator"]
+    assert len(nums)==len(CUTS)-1 and all(type(j) is int for j in nums)
+    steps=[arb(j)/denominator for j in nums]
+    ends=[Fraction(n,100)**2 for n in CUTS]
+    survs=[(-enclose(u)).exp() for u in ends]
+    masses=[a-b for a,b in zip(survs[:-1],survs[1:],strict=True)]
+    center=sum(w*h for w,h in zip(masses,steps,strict=True))/(survs[0]-survs[-1])
+    template=[h-center for h in steps]
+    observed=[laguerre_values(enclose(t),depth) for t in ends]
+    primitives=[[e*(L[j-1]-L[j]) for j in range(1,depth+1)]
+                for e,L in zip(survs,observed,strict=True)]
+    head=[sum(g*(b[j]-a[j]) for g,a,b in zip(template,primitives[:-1],primitives[1:],strict=True))
+          for j in range(depth)]
+    phi= [enclose(Fraction(d,2**24)*probe_rate**j) for j,d in enumerate(direction,1)]
+    beta=sum(w*y for w,y in zip(phi,head,strict=True))
+    weighted=[enclose(rate**(2*j))*h for j,h in enumerate(head,1)]
+    polynomial=[sum(w*enclose(Fraction((-1)**k*comb(j,k),factorial(k)))
+                    for j,w in enumerate(weighted,1) if j>=k) for k in range(depth+1)]
+    schedule=[(Fraction(l,100)**2,Fraction(c)) for l,c in data["schedule"]]
+    schedule_end=[a for a,_ in schedule[1:]]+[ends[-1]]
+    fixed=ZERO
+    for a,b,g in zip(ends[:-1],ends[1:],template,strict=True):
+        for lo,hi,c,origin in row:
+            low=max(a,lo)
+            high=min(b,hi) if hi is not None else b
+            if low>=high:
+                continue
+            for (p,value),q in zip(schedule,schedule_end,strict=True):
+                x=max(p,low)
+                y=min(q,high)
+                if x>=y:
+                    continue
+                assert tail<value
+                order=arb(3)/2 if origin else ONE
+                weight=enclose(x).gamma_upper(order)-enclose(y).gamma_upper(order)
+                fixed+=enclose(value-tail)*c*weight*g*g
+    RADIAL_PRICE_POLY=[GAMMA*a+2*b-(XI if k==0 else ZERO)
+                       for k,(a,b) in enumerate(zip(PHI_POLY,polynomial,strict=True))]
+    RADIAL_TEST=tuple(template)
+    RADIAL_PHYSICAL_ROW=physical
+    RADIAL_TAIL=enclose(tail)
+    RADIAL_CONSTANT=fixed-sum(a*b for a,b in zip(head,weighted,strict=True))
+    RADIAL_CONSTANT+=TAU*((1-beta)**2-1)
+
+
 def configure_width_grid(count, half_width, diagonal_degrees=32):
     global ND, SHP, PAT, D_SCALE
     global M, WIDTH, GRID_COST_MAT, GRID_PRICE_MAT, GRID_SQUARE, GRID_VAR, I, J, K, PRICE_ROW_INTERVALS
@@ -156,11 +222,11 @@ def sqrt_upper(z):
     return upper
 
 
-def univ_phi(lo,hi):
+def univ_phi(lo,hi,poly=None):
     mid=(lo+hi)/2
     r=(hi-lo)/2
     if RADIAL_ROW is not None:
-        shifted = arb_poly(PHI_POLY)(arb_poly([mid, ONE]))
+        shifted = arb_poly(PHI_POLY if poly is None else poly)(arb_poly([mid, ONE]))
         return shifted((-r).union(r))
     shifted=[sum(c*comb(j,k)*mid**(j-k) for j,c in enumerate(PHI_POLY) if j>=k) for k in range(len(PHI_POLY))]
     error=sum(abs(v)*r**k for k,v in enumerate(shifted) if k)
@@ -178,6 +244,17 @@ def normalized_row(lo, hi):
         b = min(hi.upper() if right is None else min(hi.upper(), right.upper()), ONE)
         bounds.append(coefficient / a.union(b))
     return min(q.lower() for q in bounds).union(max(q.upper() for q in bounds))
+
+
+def physical_row(lo,hi):
+    """Enclose the radial row without dividing and remultiplying by u."""
+    values=[]
+    for lower,upper,coefficient,origin in RADIAL_ROW:
+        if lower>hi or (upper is not None and upper<lo):
+            continue
+        values.append(coefficient*lo.union(hi) if origin else coefficient)
+    assert values
+    return min(a.lower() for a in values).union(max(a.upper() for a in values))
 
 
 def incomplete_shp(n,x):
@@ -257,7 +334,7 @@ def gram_data(rlo,rhi):
         base=TAU-GAMMA+mode_cost
     else:
         base=TAU-GAMMA+sum(b*f*(s-u*u) for b,f,s,u in zip(bb,factors,second,means))-residual
-    return kmin,kmax,means,base,WI,WO
+    return kmin,kmax,means,base+RADIAL_CONSTANT,WI,WO
 
 def signed_small_width_terms(x, xlo, xhi, ulo, uhi, is_origin, kmin, kmax, phase, W, tangent, diagonal):
     """Lower cost and upper response for centered widths of norm at most WIDTH."""
@@ -290,7 +367,7 @@ def signed_small_width_terms(x, xlo, xhi, ulo, uhi, is_origin, kmin, kmax, phase
         yield a,b,cost,response
 
 def point_quantities(r_data, ulo,uhi,Z,core,need_diagonal=True,upper_phase=False,
-                     R=None,lower_radius=None,coefficient=None):
+                     R=None,lower_radius=None,coefficient=None,radial_step=None):
     if coefficient is None:
         coefficient = C
     kmin,kmax,means,_,WI,WO=r_data
@@ -345,7 +422,13 @@ def point_quantities(r_data, ulo,uhi,Z,core,need_diagonal=True,upper_phase=False
                 W[m]+=q*a_n*(WI[n-1] if region==1 else WO[n-1] if region==-1 else ZERO)
     heights=[Z]*N if MODE_STEPS is None else Z
     phase_g=[g-w*z for g,w,z in zip(phase_g,W,heights)]
-    phase_linear=GAMMA*univ_phi(ulo**2,uhi**2)-XI
+    if RADIAL_PRICE_POLY is None:
+        phase_linear=GAMMA*univ_phi(ulo**2,uhi**2)-XI
+    else:
+        phase_linear=univ_phi(ulo**2,uhi**2,RADIAL_PRICE_POLY)
+        if radial_step is not None:
+            radial_value=physical_row(ulo,uhi) if RADIAL_PHYSICAL_ROW else v*dstar
+            phase_linear-=2*radial_step*(coefficient-RADIAL_TAIL)*radial_value
     # The unnormalized response and its exact tangent.
     base_coeff=[-2*d*g*v for d,g in zip(D_FREQ,phase_g)]
     tangent=phase_linear+sum(d*g for d,g in zip(D_FREQ,base_coeff))
@@ -396,10 +479,11 @@ PRICE_ROW_INTERVALS = None
 
 def configure_comparison(group_diagonal=False, common_contrasts=False, moment_arcs=0):
     """Select directed dependence bounds for the same width support problem."""
-    global GROUP_DIAGONAL, COMMON_CONTRASTS, MOMENT_ARCS
+    global GROUP_DIAGONAL, COMMON_CONTRASTS, MOMENT_ARCS, MOMENT_TANGENTS
     GROUP_DIAGONAL = group_diagonal
     COMMON_CONTRASTS = common_contrasts
     MOMENT_ARCS = []
+    MOMENT_TANGENTS = ()
     count = moment_arcs
     if not count:
         return
@@ -411,26 +495,61 @@ def configure_comparison(group_diagonal=False, common_contrasts=False, moment_ar
     coeffs = [[(arb_down(v),arb_up(v)) for v in table] for table in dirs]
     MOMENT_ARCS = coeffs,arb_up(ONE/(PI/(6*count)).cos())
 
+
+MOMENT_TANGENTS = ()
+
+def configure_moment_arc_bounds(lower, upper):
+    """Use a single closed ordered moment sector, as fractions of pi/3."""
+    global MOMENT_ARCS, MOMENT_TANGENTS
+    assert 0<=lower<upper<=1 and not COMMON_CONTRASTS
+    e1=[arb(2)/arb(6).sqrt(),-ONE/arb(6).sqrt(),-ONE/arb(6).sqrt()]
+    e2=[ZERO,ONE/arb(2).sqrt(),-ONE/arb(2).sqrt()]
+    angles=[PI*enclose(a)/3 for a in (lower,upper)]
+    vertices=[[x*t.cos()+y*t.sin() for x,y in zip(e1,e2,strict=True)]
+              for t in angles]
+    tangents=[[-x*t.sin()+y*t.cos() for x,y in zip(e1,e2,strict=True)]
+              for t in angles]
+    width=PI*enclose(upper-lower)/3
+    MOMENT_ARCS=(
+        [[(arb_down(v),arb_up(v)) for v in table] for table in vertices],
+        arb_up(ONE/(width/2).cos())
+    )
+    MOMENT_TANGENTS=[[(arb_down(v),arb_up(v)) for v in table] for table in tangents]
+
+
 def width_direction_responses(lo,hi):
     coeffs,cap=MOMENT_ARCS
     low_sorted=np.sort(np.stack([lo[I],lo[J],lo[K]]),axis=0)[::-1]
     high_sorted=np.sort(np.stack([hi[I],hi[J],hi[K]]),axis=0)[::-1]
-    endpoints=[]
-    for terms in coeffs:
-        total=np.zeros(len(I))
-        for (lower,upper),lo_j,hi_j in zip(terms,low_sorted,high_sorted,strict=True):
-            product=np.maximum(np.maximum(up(lower*lo_j),up(lower*hi_j)),
-                               np.maximum(up(upper*lo_j),up(upper*hi_j)))
-            total=up(total+product)
-        endpoints.append(total)
-    return [up(np.maximum(np.maximum(a,b),0.)*cap)
-            for a,b in zip(endpoints[:-1],endpoints[1:],strict=True)]
 
-def panel_bound(r_data,ulo,uhi,Z,core,R,lower_radius=None,coefficient=None):
+    def product(terms,lower):
+        total=np.zeros(len(I))
+        direction=np.minimum if lower else np.maximum
+        outward=down if lower else up
+        for (u,v),lo_j,hi_j in zip(terms,low_sorted,high_sorted,strict=True):
+            term=direction(direction(outward(u*lo_j),outward(u*hi_j)),
+                           direction(outward(v*lo_j),outward(v*hi_j)))
+            total=outward(total+term)
+        return total
+
+    endpoints=[product(terms,False) for terms in coeffs]
+    result=[up(np.maximum(np.maximum(a,b),0.)*cap)
+            for a,b in zip(endpoints[:-1],endpoints[1:],strict=True)]
+    if not MOMENT_TANGENTS:
+        return result
+    assert len(result)==1
+    lower_derivative_upper=product(MOMENT_TANGENTS[0],False)
+    upper_derivative_lower=product(MOMENT_TANGENTS[1],True)
+    bound=np.where(lower_derivative_upper<=0,np.maximum(endpoints[0],0.),
+                   np.where(upper_derivative_lower>=0,np.maximum(endpoints[1],0.),result[0]))
+    return [bound]
+
+
+def panel_bound(r_data,ulo,uhi,Z,core,R,lower_radius=None,coefficient=None,radial_step=None):
     if coefficient is None:
         coefficient = C
     small,l,phase_coeff,radial_zero,W,coeffs=point_quantities(
-        r_data,ulo,uhi,Z,core,R=R,lower_radius=lower_radius,coefficient=coefficient,
+        r_data,ulo,uhi,Z,core,R=R,lower_radius=lower_radius,coefficient=coefficient,radial_step=radial_step,
     )
     cost=arb_mat(1,ND+N+1,[radial_zero,*W,*coeffs])*GRID_COST_MAT
     if COMMON_CONTRASTS:
@@ -539,7 +658,7 @@ def tail_bound(r_data):
     Cmin=1-diagonal_tail(16*kmin)-tail_coefficient*row-sum(map(abs,W))
     assert Cmin>0,Cmin
     and_phase=sum(abs(a) for a in phase)
-    poly=[GAMMA*c-(XI if k==0 else 0) for k,c in enumerate(PHI_POLY)]
+    poly=RADIAL_PRICE_POLY if RADIAL_PRICE_POLY is not None else [GAMMA*c-(XI if k==0 else 0) for k,c in enumerate(PHI_POLY)]
     gaussian_mom=moments(ONE, arb(4), None,4*len(PHI_POLY)-3)
     exact=sum(a*b*gaussian_mom[2*(i+j)+1] for i,a in enumerate(poly) for j,b in enumerate(poly))
     return (exact.sqrt()+and_phase*arb(-8).exp())**2/(4*Cmin)
@@ -596,7 +715,7 @@ def run_test(lo,hi,radius,density,lower_radius=None):
         integ=[integ]*(len(MOMENT_ARCS[0])-1)
     heights=STEPS if MODE_STEPS is None else zip(*MODE_STEPS)
     coefficient = C
-    for ul,uh,Z in zip(CUTS[:-1],CUTS[1:],heights):
+    for step,(ul,uh,Z) in enumerate(zip(CUTS[:-1],CUTS[1:],heights)):
         if RADIAL_SCHEDULE is not None:
             coefficient = RADIAL_SCHEDULE.get(ul, coefficient)
         count=max(1,(density*(uh-ul)+99)//100)
@@ -605,7 +724,8 @@ def run_test(lo,hi,radius,density,lower_radius=None):
             uhi=(arb(ul)+arb(uh-ul)*(i+1)/count)/100
             region = [1 if uh <= core else -1 if GAP_TAIL is None or ul >= GAP_TAIL else 0
                       for core in CORE_STEPS]
-            bound=panel_bound(data,ulo,uhi,Z,region,R,lower_radius,coefficient=coefficient)
+            radial_step=RADIAL_TEST[step] if RADIAL_TEST else None
+            bound=panel_bound(data,ulo,uhi,Z,region,R,lower_radius,coefficient=coefficient,radial_step=radial_step)
             weight=((uhi.erf()-ulo.erf())*PI.sqrt() if uh<=100 else (-ulo**2).exp()-(-uhi**2).exp())
             if MOMENT_ARCS:
                 integ=[a+b*weight for a,b in zip(integ,bound,strict=True)]

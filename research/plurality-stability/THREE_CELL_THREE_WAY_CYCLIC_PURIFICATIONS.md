@@ -287,6 +287,69 @@ Thus the linear score term, cyclic residual and local
 moment cost all describe the same partition.
 [Physical moment Gram (CH1)](THREE_CELL_CYCLIC_RADIAL_HEAD.md#a-shared-radial-energy-ellipsoid)
 
+### A common price for all balanced masks
+
+Let \(q=P_{\mathrm{sc}}H\) be the physical orbit average of
+the residual. It is the physical label histogram minus \(p_*\),
+so that \(\int q\,d\gamma=0\). For any
+\(v_-\in(I-P)L^2\) and \(v_+\in PL^2\) write
+\(Q_\pm=T_{\sqrt r}v_\pm\) and define the rotation-invariant
+scalar function
+\[
+ \ell=
+ 2P_{\mathrm{sc}}[H\cdot Q_-]
+ +2\big[\max_{i\text{ available}}(w_i+Q_{+,i})-F\cdot(w+Q_+)\big]
+ -2b.
+\]
+Every actual balanced maximizer satisfies
+\[
+ \boxed{
+ \min_{\lambda\in\operatorname{span}_{\rm ess}q}
+        \int (\ell-\lambda\cdot q)_+\,d\gamma
+       \le \|v_-\|_2^2+\|v_+\|_2^2.
+ }
+ \tag{PG13}
+\]
+It uses the same \(b\) as in the
+[posterior transport bound](THREE_CELL_ORBIT_POSTERIOR_CALIBRATION.md#retained-calibration-regret).
+
+To derive it, complete both squared norms in (PG11) using
+the indicated \(v_-\) and \(v_+\), and choose the cyclic
+palette output maximizing \(w+Q_+\). For each balanced mask
+this bounds \(\int\eta\ell\) by the sum of the two squared
+norms. Its supremum over masks equals the minimum on the
+left in (PG13). In fact the set of attainable
+\((\int\eta q,\int\eta\ell)\) is compact and convex by weak-star
+compactness of \(0\le\eta\le1\) on the orbit space. The
+origin is relatively interior in the mass projection.
+The test masks \(\eta=1/2+a\cdot q\) for small \(a\) realize
+a neighborhood there, since \(\int qq^{\mathsf T}\) is
+positive definite on \(\operatorname{span}_{\rm ess}q\).
+A supporting hyperplane at the maximal value over the zero
+mass moment yields the two mass prices. For a fixed price,
+maximizing over unrestricted masks gives exactly the
+positive-part integral.
+
+Conversely, if (PG13) holds for all test fields, fix a
+balanced mask and a cyclic palette output \(g=F+a\).
+Use \(v_-=T_{\sqrt r}(\eta H)\) and
+\(v_+=T_{\sqrt r}(\eta a)\). The positive-part integral is
+at least \(\int\eta\ell\) for every price. The maximum in
+\(\ell\) is at least the score of \(g\), so the resulting
+inequality is (PG11). Thus both statements retain the
+same family of masked competitor constraints.
+
+The price space has dimension at most two. If it is
+nonzero, put \(s=\inf_{|\lambda|=1,\ \lambda\in
+\operatorname{span}_{\rm ess}q}\int|\lambda\cdot q|>0\).
+The positive-part integral is at least
+\(|\lambda|s/2-\|\ell\|_1\) by \(\int q=0\), so
+\(|\lambda|\le4\|\ell\|_1/s\) suffices in the minimum.
+The ten physical histogram values of \(q\) make the
+price constant on each of ten classes. Within a class
+the optimal mask fills an upper level set of \(\ell\),
+with fractional filling allowed at a tied level.
+
 A score-only comparison of the full palette may saturate.
 Take the fixed cyclic field \(F=(T+T_{-\vartheta}+T_\vartheta)/3\)
 for \(0<\vartheta<\pi/6\), where \(T_\theta\) rotates the reference

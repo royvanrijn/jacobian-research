@@ -1821,8 +1821,12 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Continuous D900 inner comparison through .890 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_INNER_0890.md) |
 | Relative D900 chord in the noise-to-signal coordinate | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_RELATIVE_NOISE_CHORD.md) |
 | Unrestricted balanced three-cell stability and uniqueness through .890 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_EXTERIOR_0890.md) |
-| Continuous D900 inner region through moment .020 on [.890,.892] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_PARTIAL_INNER_0892.md) |
+| Continuous D900 inner comparison through .892 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_PARTIAL_INNER_0892.md) |
 | Localized cyclic purification with a shared score and radial head | Internal result | proved | [Source](../plurality-stability/THREE_CELL_THREE_WAY_CYCLIC_PURIFICATIONS.md) |
+| Angular compatibility from radial block moments | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) |
+| Exact shared prices for balanced cyclic masks | Internal result | proved | [Source](../plurality-stability/THREE_CELL_THREE_WAY_CYCLIC_PURIFICATIONS.md) |
+| Retained pair-square calibration with shared cyclic posterior transport | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ORBIT_POSTERIOR_CALIBRATION.md) |
+| Unrestricted balanced three-cell stability and uniqueness through .892 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_EXTERIOR_0892.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

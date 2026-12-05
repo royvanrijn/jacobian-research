@@ -85,17 +85,20 @@ def banks(ledger,base,full,cost):
         right[r]=old_full.make_price_bank(Q(r),rec,cost[r],recipes)
     return {'base':left0,'full':left1},right
 
-def validate(data,leftbank,rightbank):
+def validate(data,leftbank,rightbank,target=TARGET,log_charges=None):
     ctx.prec=220
-    assert tuple(map(Q,(data['left'],data['target'],data['later'])))==(LEFT,TARGET,LATER)
+    assert tuple(map(Q,(data['left'],data['target'],data['later'])))==(LEFT,target,LATER)
     assert Q(data['inner_radius'])==RAD
     rad2=RAD**2
     old_full.R2=rad2
     verify_quadratic_cap()
     verify_quantile_caps(DIRECTION,REF,*map(Q,[*old_full.E['thresholds'],*old_full.E['caps']]))
-    q2={r:(verify_curvature(LEFT,r,Q(2))*enclose((r*r-LEFT*LEFT)**2/2)).upper() for r in (TARGET,LATER)}
+    @cache
+    def debit(right):
+        return (verify_curvature(LEFT,right,Q(2))*enclose((right*right-LEFT*LEFT)**2/2)).upper()
+
     local=set(data['inner'])
-    outer={path:(left,right,method) for path,left,right,method,_ in data['outer']}
+    outer={path:(left,right,method) for path,left,right,method,*_ in data['outer']}
     assert local.isdisjoint(outer)
     assert len(outer)==len(data['outer']) and len(local)==len(data['inner'])
     leaves=local|outer.keys()
@@ -139,19 +142,28 @@ def validate(data,leftbank,rightbank):
         left,right,method=outer[path]
         pts=geometry(T)
         A=max(Q(0),-upper(leftbank[left[0]][left[1]],pts)) if left else Q(0)
-        r,k=right
+        r,k=(str(LATER),right) if isinstance(right,int) else right
         q=Q(r)
+        assert LEFT<target<=q and q in (TARGET,LATER)
         U=upper(rightbank[r][k],pts)
-        e=q2[q]
+        e=debit(q)
         left_coeff=enclose(A/LEFT)
         right_coeff=-enclose(U/q)
         if method in ('full','direct'):
-            assert q==(LATER if method=='full' else TARGET)
+            assert q==(LATER if method=='full' else target)
             assert U<0
             slack=((left_coeff.sqrt()+right_coeff.sqrt())**2-e).lower()
+            if slack<=0 and log_charges is not None and q==LATER:
+                high=max(map(energy,T))
+                for limit,charge in log_charges():
+                    if high<=limit:
+                        slack=((enclose(A/LEFT**4).sqrt()+enclose(-U/q**4).sqrt())**2-charge).lower()
+                        if slack>0:
+                            counts['log join']+=1
+                        break
         else:
-            assert method=='cut' and q==LATER
-            t=enclose((TARGET*TARGET-LEFT*LEFT)/(q*q-LEFT*LEFT))
+            assert method=='cut' and target<q==LATER
+            t=enclose((target*target-LEFT*LEFT)/(q*q-LEFT*LEFT))
             val=left_coeff*(1-t)+right_coeff*t-e*t*(1-t)
             if U>=0 or (right_coeff-left_coeff-e+2*e*t).upper()<=0:
                 slack=val.lower()
@@ -167,7 +179,7 @@ def validate(data,leftbank,rightbank):
     visit('0',(z,(U,U/2),(U,V)))
     visit('1',(z,(U,V),(V/2,V)))
     assert seen==leaves
-    print('strict D900 exterior',LEFT,TARGET,'norm cutoff',RAD,
+    print('strict D900 exterior',LEFT,target,'norm cutoff',RAD,
           'complete root-tree leaves',dict(counts),'minimum directed slack',margin,flush=True)
 
 def main():

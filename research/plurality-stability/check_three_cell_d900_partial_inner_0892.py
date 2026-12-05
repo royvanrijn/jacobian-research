@@ -1,4 +1,4 @@
-"""Replay the directed .892 D900 point comparison through norm .020."""
+"""Replay fixed D900 point prices and their continuous inner chord."""
 from concurrent.futures import ProcessPoolExecutor
 from fractions import Fraction as Q
 import json
@@ -12,82 +12,89 @@ from check_three_cell_d900_relative_noise_chord import noise, verify_chord_const
 
 DATA=Path(__file__).with_name("three_cell_d900_inner_0892_partial.json")
 RATE=Q(".892")
-RADIUS=Q(".020")
+RADIUS=Q(".0259")
 PROBE=Q(".9")
 
 
 def evaluate(record):
-    ctx.prec=384
-    direction=probe()
-    witness=record["witness"]
-    lower,upper=map(Q,record["bounds"])
-    contrast=record.get("grouped_contrasts",False)
-    arcs=record.get("moment_arcs",0)
-    inner.configure_comparison(group_diagonal=contrast or arcs>0,
-                               common_contrasts=contrast,moment_arcs=arcs)
-    inner.configure_width_grid(record["width"],Q(7,200),diagonal_degrees=56)
-    tau=Q(witness["tau"])
-    tail=Q(record["tail"])
-    if lower==0:
-        floor=Q(record["row_rate"])
-        row=verify_scalar(direction,floor,RATE,Q(witness["c"]),tau,tail)
-        cap=None
+    ctx.prec = 384
+    direction = probe()
+    witness = record["witness"]
+    lower, upper = map(Q, record["bounds"])
+    assert Q(record.get("rate", RATE)) == RATE
+    sector = tuple(map(Q, record["sector"])) if record.get("sector") else None
+    contrast = record.get("grouped_contrasts", False)
+    arcs = record.get("moment_arcs", 0)
+    grouped = record.get("grouped_diagonal", contrast or arcs > 0 or sector is not None)
+    inner.configure_comparison(group_diagonal=grouped,
+                               common_contrasts=contrast, moment_arcs=arcs)
+    if sector is not None:
+        inner.configure_moment_arc_bounds(*sector)
+    inner.configure_width_grid(record["width"], Q(7, 200), diagonal_degrees=56)
+    tau = Q(witness["tau"])
+    tail = Q(record["tail"])
+    if lower == 0:
+        floor = Q(record["row_rate"])
+        row = verify_scalar(direction, floor, RATE, Q(witness["c"]), tau, tail)
+        cap = None
     else:
-        floor=RATE
-        row=sharp_rows(floor,fine=True)
-        schedule=[(Q(u,100)**2,Q(c)) for u,c in witness["schedule"]]
-        verify_annular_gram(RATE,len(direction),probe_vector(direction,len(direction),RATE,PROBE),
-                            tau,schedule,tail,True)
-        cap=enclose(lower)
-    inner.load_case(floor,RATE,witness,probe=(direction,PROBE),radial_row=row,signed_remainder=True)
-    value=inner.run_test(enclose(RATE),enclose(RATE),enclose(upper),record["density"],cap)
-    assert value < -enclose(Q(record["reserve"])),(lower,upper,value)
-    return lower,upper,Q(record["reserve"])
+        floor = RATE
+        row = sharp_rows(floor, fine=True)
+        schedule = [(Q(u, 100)**2, Q(c)) for u, c in witness["schedule"]]
+        verify_annular_gram(RATE, len(direction), probe_vector(direction, len(direction), RATE, PROBE),
+                            tau, schedule, tail, True)
+        cap = enclose(lower)
+    inner.load_case(floor, RATE, witness, probe=(direction, PROBE), radial_row=row,
+                    signed_remainder=True)
+    if "radial_steps_numerator" in witness:
+        assert lower > 0
+        inner.configure_radial_residual(witness, RATE, direction, PROBE, tail, row,
+                                        physical=record.get("physical_row", False))
+    value = inner.run_test(enclose(RATE), enclose(RATE), enclose(upper), record["density"], cap)
+    reserve = Q(record["reserve"])
+    assert reserve > 0 and value < -enclose(reserve), (lower, upper, sector, value)
+    return lower, upper, sector or (Q(0), Q(1)), reserve
+
+
+def left_reserves(left):
+    data = json.loads(LEFT_INPUT.read_text())
+    prices = [
+        (Q(0), Q(item["radius"]), Q(reserve))
+        for item in data["ball"] for a, b, reserve in item["panels"]
+        if Q(a) <= left <= Q(b)
+    ]
+    prices.extend(
+        (Q(item["bounds"][0]), Q(item["bounds"][1]), Q(item["reserve"]))
+        for item in data["point"]
+    )
+    return prices
+
 
 
 def verify_inner_join(point):
     from flint import arb
-    left=Q(".890")
-    data=json.loads(LEFT_INPUT.read_text())
-    left_prices=[
-        (Q(0), Q(item["radius"]), Q(reserve))
-        for item in data["ball"] for a,b,reserve in item["panels"]
-        if Q(a)<=left<=Q(b)
-    ]
-    left_prices.extend(
-        (Q(item["bounds"][0]),Q(item["bounds"][1]),Q(item["reserve"]))
-        for item in data["point"]
-    )
-    debit=verify_chord_constants(RATE)
-    u_left,u_right=noise(left),noise(RATE)
-    end=RADIUS
-    cuts=sorted({Q(0),end}|{p for a,b,_ in left_prices+point for p in (a,b) if Q(0)<p<end})
-    minimum=arb(1)
-    for lower,upper in zip(cuts[:-1],cuts[1:],strict=True):
-        a=max(reserve for lo,hi,reserve in left_prices if lo<=lower<upper<=hi)
-        b=max(reserve for lo,hi,reserve in point if lo<=lower<upper<=hi)
-        paid=((u_left*enclose(a)).sqrt()+(u_right*enclose(b)).sqrt())**2
-        surplus=(paid-debit).lower()
-        assert surplus>0,(lower,upper,surplus)
-        minimum=min(minimum,surplus)
-    print("relative u chord joins .890–.892 through norm .020",
-          "scaled surplus",minimum,flush=True)
-    verify_larger_norm_targets(left_prices,debit,u_left,u_right)
-
-
-def verify_larger_norm_targets(left_prices,debit,u_left,u_right):
-    """Check sufficient right reserves for extending the inner radius."""
-    begin,end=RADIUS,Q(".0259")
-    exceptional=(Q(".02425"),Q(".02505"))
-    edges=sorted({begin,end,*exceptional}|
-                 {x for lo,hi,_ in left_prices for x in (lo,hi) if begin<x<end})
-    for lower,upper in zip(edges[:-1],edges[1:],strict=True):
-        left=max(v for lo,hi,v in left_prices if lo<=lower<upper<=hi)
-        right=Q(".0001") if exceptional[0]<=lower<upper<=exceptional[1] else Q(0)
-        paid=((u_left*enclose(left)).sqrt()+(u_right*enclose(right)).sqrt())**2
-        assert paid>debit,(lower,upper,paid,debit)
-    print("Any strict .892 point reserve suffices from .020 to .0259",
-          "except [.02425,.02505] where .0001 relative reserve suffices",flush=True)
+    left = Q(".890")
+    left_prices = left_reserves(left)
+    debit = verify_chord_constants(RATE)
+    u_left, u_rate = noise(left), noise(RATE)
+    cuts = {Q(0), RADIUS}
+    for lo, hi, *_ in [*left_prices, *point]:
+        cuts.update(p for p in (lo, hi) if 0 < p < RADIUS)
+    cuts = sorted(cuts)
+    minimum = arb(1)
+    for lower, upper in zip(cuts[:-1], cuts[1:], strict=True):
+        a = u_left*enclose(max(v for lo, hi, v in left_prices if lo <= lower < upper <= hi))
+        eligible = [(sector, reserve) for lo, hi, sector, reserve in point
+                    if lo <= lower < upper <= hi]
+        angles = sorted({Q(0), Q(1)} | {p for sector, _ in eligible for p in sector})
+        for l_angle, h_angle in zip(angles[:-1], angles[1:], strict=True):
+            right = max(reserve for (lo, hi), reserve in eligible if lo <= l_angle < h_angle <= hi)
+            b = u_rate*enclose(right)
+            slack = ((a.sqrt() + b.sqrt())**2 - debit).lower()
+            assert slack > 0, (lower, upper, l_angle, h_angle, slack)
+            minimum = min(minimum, slack)
+    print("relative u chord joins", left, RATE, "through norm", RADIUS,
+          "scaled surplus", minimum, flush=True)
 
 
 if __name__=="__main__":

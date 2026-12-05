@@ -309,6 +309,129 @@ at every feasible amplitude. For a localized version, replace
 \(h_\rho\) by its restriction to any measurable radial set in
 (GAC3)--(GAC7). There is no stationarity or angular-shape hypothesis.
 
+## First angular loss from radial block moments
+
+The full rank-one optimization in (GAC5) can be bounded using
+only integrals of the three sine caps on a finite radial partition.
+This gives a direct compatibility term for a comparison already
+tracking angular moments.
+
+Use \(d\mu=w\,d\nu\), \(A_i=\int a_i\,d\mu\) and a finite
+measurable partition \(\{E_j\}\) of the radial domain. Assume
+first that \(A_i>0\) for each label. Put
+\[
+ b_{ji}=\int_{E_j}a_i\,d\mu,\qquad
+ s_{ji}=\frac{b_{ji}}{A_i},\qquad S_j=\sum_i s_{ji},
+ \qquad M=\sum_{j:S_j>0}\frac{s_js_j^{\mathsf T}}{S_j}.
+\]
+Define \(K(A^2)\) to be the centered Gram matrix with diagonal
+\(A_i^2\). Its off-diagonal entry \(ij\) equals
+\((A_k^2-A_i^2-A_j^2)/2\) for the third label \(k\).
+The \(a_i\) satisfy the triangle inequalities at each radius, so
+the \(A_i\) do too and \(K(A^2)\) is positive semidefinite.
+
+For \(i,j,k\) distinct set
+\(\lambda_i=M_{ii}-M_{ij}-M_{ik}+M_{jk}\). Then the full
+compatibility loss satisfies
+\[
+ \boxed{
+ \mathfrak D_w(p)\ \ge\
+ \frac{\operatorname{tr}(M K(A^2))}{1+\max_i\lambda_i}
+ \ \ge\ \frac25\operatorname{tr}(M K(A^2)).
+ }
+ \tag{GAC26}
+\]
+If one averaged cap vanishes the loss is zero. Indeed only
+two labels can have nonzero caps and these agree pointwise.
+Opposite first-moment directions for these labels realize
+the independently centered first-mode value.
+
+To prove (GAC26), write \(v_{ji}=\int_{E_j}u_i\,d\mu\),
+\(v_i=\sum_j v_{ji}\), and \(d_i=A_i^2-|v_i|^2\ge0\).
+The circular norm caps imply \(|v_{ji}|\le b_{ji}\), and
+\(\sum_i v_{ji}=0\) holds on every block. Expanding the centered
+squares gives
+\[
+ \sum_{j:s_{ji}>0}\frac{|v_{ji}-s_{ji}v_i|^2}{s_{ji}}
+     =\sum_{j:s_{ji}>0}\frac{|v_{ji}|^2}{s_{ji}}-|v_i|^2
+     \le d_i .
+\]
+Weighted Cauchy–Schwarz on each block therefore gives
+\[
+ \sum_i d_i\ \ge\ \sum_{j:S_j>0}
+     \frac{\left|\sum_i s_{ji}v_i\right|^2}{S_j}
+     =\operatorname{tr}\big(M K((|v_i|^2)_i)\big).
+\]
+For a centered Gram matrix with diagonal \(h\) the trace
+against \(M\) is \(\sum_i\lambda_i h_i\), by the same
+off-diagonal formula. It follows that
+\(\sum_i(1+\lambda_i)d_i\ge\operatorname{tr}(M K(A^2))\).
+Also \(0\preceq M\preceq I_3\) and \(M\mathbf1=\mathbf1\),
+by \(\sum_j s_{ji}=1\) and weighted Cauchy–Schwarz.
+Thus \(\max_i\lambda_i\ge0\), since their sum is
+\(\tfrac32(\operatorname{tr}M-1)\).
+The expression \(\lambda_i=(e_i-e_j)^{\mathsf T}M(e_i-e_k)\)
+is at most \(3/2\) by polarization and \(0\preceq M\preceq I_3\).
+These facts give both bounds uniformly over the actual first
+moments and hence over the supremum in (GAC4).
+
+The matrix \(M\) increases in the positive semidefinite order
+under block refinement, again by Cauchy–Schwarz. The version
+with the fixed factor \(2/5\) therefore strengthens monotonically.
+For any proposed vectors \(z_j\in\mathbb R^3\) a useful
+linear minorant of its numerator is
+\[
+ \operatorname{tr}(M K(A^2))
+     \ \ge\ \sum_{j,i}\frac{b_{ji}}{A_i}
+          \bigl(2[K(A^2)z_j]_i-z_j^{\mathsf T}K(A^2)z_j\bigr).
+ \tag{GAC27}
+\]
+This follows by completing the square with \(s_j/S_j-z_j\)
+in the positive semidefinite matrix \(K(A^2)\). Once the
+three \(A_i\) are fixed or enclosed away from zero, the right
+side gives a linear price on the block sine moments. A single
+set of block moments must be used for every coefficient.
+[GAC4–GAC5](#gac2-exact-global-rank-one-moment-loss)
+
+For a Gaussian application take the rank-one minorant (GAC3)
+and normalize \(d\mu\) to \(\operatorname{Gamma}(3/2,1-\rho)\).
+The resulting factor multiplying (GAC26) is
+\(\pi\rho(1-\rho)^3/[2(1-\rho^2)^2]\).
+The first angular term can be separated from the full
+independently aligned-arc objective, because
+\(e^{a\cos\theta}-a e^{-a}\cos\theta\) is nonincreasing with
+angular distance on \([0,\pi]\).
+The circular rearrangement bound applies to this remainder.
+It follows that the displayed multiple of (GAC26) can be
+subtracted directly from the independently aligned value.
+[Monotone remainder in Corollary A.3](https://arxiv.org/html/2608.00333v1)
+
+A common version holds on every \(0<\alpha\le\rho\le\beta<1\).
+Use the same probability law
+\(\mu_\beta=\operatorname{Gamma}(3/2,1-\beta)\) and the same
+blocks at all rates. The factor may be replaced by
+\[
+             \frac{\pi\alpha(1-\beta)^3}{2(1-\alpha^2)^2}.
+\]
+Indeed \(2\rho/(1-\rho^2)^2\) is increasing and
+\(\sqrt t\,e^{-\rho t/(1-\rho)}\) is decreasing in \(\rho\)
+for \(t>0\). This allows the same block penalty to be
+charged throughout an interval comparison.
+
+The cut \(e^{-t}=\rho\) gives two radial blocks.
+With only these two block moments, a directed check excludes
+the two known aligned-arc obstructions at \(.9613\) and
+\(.963\). The respective ordinary stability deficits exceed
+\(3.43\cdot10^{-7}\) and \(5.27\cdot10^{-7}\).
+The replay uses the same fixed profiles, the exact polar tail,
+and incomplete gamma block masses including the unbounded block.
+These conclusions apply to all angular realizations of the two
+width profiles.
+[Exact profiles and comparison](THREE_CELL_FINITE_AMPLITUDE_ALIGNED_OBSTRUCTION.md)
+· [Two-block checker](check_three_cell_block_angular_caps.py)
+
+    .venv/bin/python -B research/plurality-stability/check_three_cell_block_angular_caps.py
+
 ## GAC3. A sharp loss invisible to every pair envelope
 
 Suppose each circular mass vector is one of
