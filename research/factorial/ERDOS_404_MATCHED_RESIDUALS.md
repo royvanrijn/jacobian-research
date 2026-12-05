@@ -231,3 +231,257 @@ must have matching binomial counts. Their
 probability is \(\binom{2k_j}{k_j}/4^{k_j}\)
 per bit. This proves the bound, allowing
 different moment orders on different strips.
+
+## Choosing predecessor witnesses at the requested labels
+
+**Proposition (A transport bound for target-matched witness choices).**
+Fix a target coarse label \(b\bmod q\). Give each legal
+carry \(x\) mass \(a_x>0\), with \(\sum_x a_x=1\).
+Let \(D_x\subset\mathbb F_p\) be the attainable final digits
+after matching \(x\) to a legal predecessor at \(b-\pi(x)\).
+The digit includes the coarse overflow. Allow each carry
+its own conditional law on \(D_x\), and assume \(D_x\ne
+\varnothing\). Define
+\[
+ e=\max_{Z\subseteq\mathbb F_p}
+       \left(\frac{|Z|}{p}-\sum_{x:\,D_x\cap Z\ne\varnothing}a_x\right).
+\]
+There is a choice of witnesses with \(C_b=\sum_z\mu_b(z)^2
+\le 1/p+2e^2\). In particular \(e=0\) is equivalent to the
+existence of an exactly uniform mixture, and
+\[
+                         e<\frac{1}{\sqrt{2p(p-1)}}
+\]
+suffices for the one-digit collision test.
+
+To see this, send \(a_x\) units from the source to carry
+\(x\), allow an edge \(x\to z\) of capacity 2 for each
+\(z\in D_x\), and give each digit capacity \(1/p\) to the
+sink. The minimum cut has capacity \(1-e\).
+Indeed if \(Z\) is the set of digits on its sink side, all
+carries incident to \(Z\) must lie on that side in any cut of
+capacity at most one. Taking exactly those carries on the
+sink side minimizes the cost at that \(Z\).
+A maximum flow gives digit submasses \(u_z\le1/p\) totaling
+\(1-e\). Assign each carry's unused mass to any allowed digit,
+giving increments \(v_z\ge0\) with \(\sum v_z=e\).
+The positive and negative parts of \(u_z+v_z-1/p\) each
+have total at most \(e\), so
+\(\sum_z(u_z+v_z-1/p)^2\le2e^2\). For any selection,
+\(\mu_b(Z)\) is at most the total mass of carries
+incident to \(Z\), so its total variation distance
+from uniform is at least \(e\). Hence \(e\) is the
+exact minimum total variation distance.
+Each edge uses a single legal witness for the associated carry. Edges not
+chosen in that representation impose no mutual site
+exclusions. At uniform carry mass on \(n\) carries one may
+certify \(e=0\) by integer transport with row sums \(p\)
+and column sums \(n\).
+
+**Proposition (Nearly full predecessor fibres can miss one prescribed digit with a small primitive spectrum).**
+Let \(G=\mathbb Z/(pq)\mathbb Z\) and let \(X\) be any
+carry support on which reduction modulo \(q\) is injective.
+Fix \(B\in G\) above coarse label \(b\). In the abstract
+group let the allowed predecessor support be
+\(D=G\setminus(B-X)\). Take the law \(\lambda\) uniform
+on coarse labels and conditionally uniform on their
+available witnesses. Every coarse label has at least
+\(p-1\) available lifts and
+\[
+     \max_{p\nmid a}|\widehat\lambda(a)|
+                  \ \le\ \frac{|X|}{q(p-1)}.
+\]
+At \(b\), for every carry law supported on \(X\), the
+matched distribution is exactly uniform on the \(p-1\)
+digits other than \(B\)'s digit. Its collision is
+\(1/(p-1)\). Even the mean normalized collision excess
+over all coarse targets is at most \(|X|/[q(p-1)]\).
+
+For a primitive character a full coarse fibre contributes
+zero, and each modified fibre contributes minus the phase
+of its omitted point, divided by \(q(p-1)\). At \(b\) the
+omitted point \(B-x\) omits exactly the requested digit
+for every \(x\). For another target \(b'\), write
+\(\alpha_{b'}=\Pr(b'-\pi(x)\in b-\pi(X))\).
+The nonprincipal digit amplitudes have magnitude at most
+\(\alpha_{b'}/(p-1)\), by the same cancellation on each
+complete fibre. Since \(0\le\alpha_{b'}\le1\) and
+\(\sum_{b'}\alpha_{b'}=|X|\), Parseval gives the asserted
+mean excess. This construction is a group comparison,
+with no assertion that \(D\) is a factorial support. It
+shows why a small global primitive spectrum or a mean
+excess bound cannot by itself control the witnesses on
+the actual requested labels.
+
+For the uniform carry law on \(X\) the alignment is
+explicit. Put \(s=|X|\). At every primitive \(a\),
+\[
+ \widehat\lambda(a)=-\frac{s}{q(p-1)}
+             e^{-2\pi i aB/(pq)}\overline{\widehat\eta(a)}.
+\]
+At \(b\) the phase in the matched trace is therefore
+constant within each primitive alias block. Coarse
+injectivity gives
+\(\sum_{a\equiv t\bmod p}|\widehat\eta(a)|^2=q/s\).
+The trace gives \(|\widehat\mu_b(t)|=1/(p-1)\)
+for each \(t\ne0\), regardless of the higher moments
+of the carry law. For instance, for \(s=2^\ell\) and
+the carry fourth moment bounded by \((3/8)^\ell\),
+the sum of squared overlaps on all primitive characters
+is at most \(p(3/2)^\ell/[q(p-1)^2]\). This follows by
+substitution and the fourth moment over all \(pq\)
+characters. Thus even a strong mean bound from actual
+carry moments needs an additional restriction on the
+predecessor witnesses to yield a prescribed-target bound.
+
+## Which predecessor sites can link different carries?
+
+**Proposition (The old terminal window cannot connect distinct requested carry labels).**
+Use the [exponential width schedule](ERDOS_404_PROJECTED_TERMINAL_ROWS.md#a-staircase-width-schedule-for-a-one-digit-terminal-step)
+at \(p=257\). Assume the earlier all-divisible covers with
+the inherited deletion budgets of that construction.
+Let \(A=N-W\) be the successful aligned start, \(E\) the
+resultant carry cut and \(B=N-U_{r-1}\) the start of the
+largest old terminal window. At every \(N\) divisible
+by \(p^r\) with \(r\ge16\), no two distinct resultant
+carries can have their requested labels linked by a
+signed combination of factorials supported entirely
+at or after \(B\). The coefficients of the combination
+may be arbitrary integers.
+
+In units of \(A!\) the nonzero difference of two masked
+prefixes before \(E\) has valuation less than
+\[
+              g=\left\lceil
+               \frac{\min_i(J(W_i-1)+r)}2
+                          \right\rceil
+\]
+by the signed-box comparison. This remains a distinction
+modulo \(p^{g-D}\) after division by \(E!/A!\). Here
+\(D=J(E)-J(A)=J(E-A)<g\), since \(A\) is aligned
+modulo \(P_0>m>E-A\) and \(J(E-A)\le m/(p-1)\). The requested labels differ by the
+negative of that carry difference. On the other hand
+the first old-window site has valuation
+\(D_B=J(B)-J(A)=J(W-1)-J(U_{r-1}-1)\) in units of \(A!\).
+This identity holds also at higher boundary valuations
+since each positive reverse distance in the window is
+less than \(p^r\). All subsequent sites have valuation
+at least \(D_B\).
+
+For the width inequalities, let \(U=U_r\) and use
+\(U_{r-1}\le U/4\) and \(W>U(1-1/(8m))\), since the
+two widths are within \(2P_0<8prm\) of \(U\) and
+\(U\ge64prm^2\). Legendre's formula gives
+\[
+ D_B-g
+ \ \ge\ \frac{W/2-U_{r-1}}{p-1}-\frac{3r+1}{2}
+ \ >\ 0 .
+\]
+Here \(J(W-1)\ge (W-1)/(p-1)-r\), because \(W<p^r\),
+and \(g\le (W-1)/(2(p-1))+(r+1)/2\).
+Also \(W/2-U_{r-1}>U/5\) for the schedule's \(m\ge8192\).
+Thus every change wholly inside the old window vanishes
+modulo \(p^{g-D}\) in units of \(E!\). The coarse
+precision at the carry cut is at least \(g-D\), proving
+the claim. In particular any two complete predecessor
+witnesses for distinct requested labels must differ on
+intervening sites of valuation less than \(g\) in
+the original units. The argument leaves open how the
+choices on those sites govern the final digit.
+
+
+There is a corresponding equality on the spectrum. In
+units of \(E!\) put \(Q=p^{J(W-1)+r-D}\) and
+\(H=p^{J(W-1)+r-D_B}\). The old terminal support is in
+the ideal of size \(H\), so its transform is constant
+on frequency classes modulo \(H\). On each such class
+\[
+ \sum_{a\equiv t\bmod H}|\widehat\eta(a)|^2
+                     =\frac{Q}{H}\sum_x\eta(x)^2 .
+\]
+Orthogonality requires equality of carries modulo
+\(Q/H=p^{D_B-D}\), and earlier injectivity then forces
+equality of the carries themselves. More generally, for a
+moment order within the chosen signed-dissociation bound,
+the normalized \(2k\)-th moment on each class equals the
+probability of full physical site-count agreement among
+two independent \(k\)-tuples of prefix masks. The same
+orthogonality now applies to the \(k\)-fold difference,
+which forces identical site counts modulo the comparison
+precision. Its surviving phases are all one.
+
+In particular, for a uniform carry support of size \(s\)
+and a uniform old transversal to its own \(H/p\) coarse
+labels, the full sum of squared overlaps on primitive
+frequencies, with only this old factor, is exactly
+\((Q/H)(p-1)/s\). The factor \(p-1\) is the old
+transversal's squared mass on primitive characters in
+its local group. The raw alias multiplicity \(Q/H\)
+is retained in this identity. The intervening
+witnesses are needed to supply the other coarse
+labels and can change that squared sum.
+
+## Literal depth-sixteen transport
+
+**Proposition (Exact matched transport for two depth-sixteen targets).**
+Take \(p=257\), \(W=6p\) and
+\(N\equiv p^{16}\) or \(0\bmod p^{21}\), with \(N>0\).
+Work modulo \(p^{21}\) in units of \((N-6p)!\) and put
+\[
+        U=\frac{(N-3p)!}{p^3(N-6p)!}.
+\]
+For each of \(T=0,10^{10}\), take the coarse target
+\(p^{13}UT\bmod p^{20}\). The uniform law on the
+369 retained auxiliary carries admits a compatible
+choice of matched predecessor witnesses with exactly
+uniform remaining digit in each of the two boundary
+classes. The \(0\bmod p^{21}\) class consists of
+overdivisible boundaries.
+
+The [certificate](erdos404_prime257_depth16_matched_transport.txt)
+gives 625 weighted pairs for each boundary and target
+combination, evaluated at \(N=p^{16}\) and \(N=p^{21}\). Its rows
+are the physical [first-layer masks](erdos404_prime257_depth16_auxiliary_masks.txt).
+Each row has fixed witnesses in layers two and three
+that match the target through \(p^{17}\). An edge
+adds one mask from each of layers four and five.
+The [checker](verify_erdos404_depth16_matched_transport.py)
+multiplies literal consecutive factors, verifies all
+allowed sites and checks that every edge labeled \(z\)
+has total value \(p^{13}UT+p^{20}Uz\bmod p^{21}\).
+These five layers are disjoint. The integer row totals
+are all 257 and the column totals are all 369.
+The resulting collision is \(1/257<1/256\).
+A deterministic witness for each of the 369 equally
+weighted carries could never pass the collision test.
+Its counts have sum of squares at least
+\(112\cdot4+145=593\), the minimum from filling the
+257 digits as evenly as possible. This gives
+\(593/369^2>1/256\). Polynomial evaluation modulo
+\(p^{21}\) gives the
+boundary progression claim. These are two prescribed
+coarse targets, and the known uniform base remains
+depth fifteen.
+
+The two lists at \(N=p^{16}\) fail to cover the fine
+digits at \(N=p^{16}(1+p^4 h)\) with \(1\le h<p\). All stored
+pairs still match their coarse target modulo \(p^{20}\).
+The literal derivative recurrence gives their new fine
+digit \(z+h\,U^{-1}S'_I(N)\bmod p\), where \(S_I\)
+is the normalized total polynomial of that edge and
+the derivative is evaluated modulo \(p\). The unit in
+the target stays fixed at all required digits, since
+the variation of its numerator is divisible by \(p^{20}\)
+and division by \(p^3\) loses just three digits.
+The deformed support has between 222 and 246 digits
+at \(T=0\) and between 223 and 244 at \(T=10^{10}\).
+Thus even reweighting all these retained edges cannot
+extend the certificate to any of these 256 classes
+without introducing new witnesses. This is a statement
+about the compact lists of pairs.
+
+Replay with
+
+~~~sh
+python3 research/factorial/verify_erdos404_depth16_matched_transport.py
+~~~
