@@ -1,6 +1,6 @@
-# Balanced three-cell simplex optimality through correlation \(22/25\)
+# Balanced three-cell simplex optimality through correlation \(176000007/200000000\)
 
-For every \(d\ge2\) and \(0<r\le22/25\), the regular three-cell
+For every \(d\ge2\) and \(0<r\le176000007/200000000\), the regular three-cell
 Gaussian simplex maximizes \(r\)-noise stability among ordinary balanced
 measurable partitions of \(\mathbb R^d\).
 Equality holds only up to orthogonal transformations, label
@@ -146,6 +146,57 @@ the inner comparison, this proves strictness through \(.880\).
 · [The sixth slab](THREE_CELL_RADIAL_ANGULAR_CHORDS.md#the-sixth-d875-slab-through-08775)
 · [The seventh slab](THREE_CELL_RADIAL_ANGULAR_CHORDS.md#the-seventh-d875-slab-through-0880)
 
+## A strict overlap above \(0.880\)
+
+Let \(s\) be the Frobenius norm of the fixed D950 radial moment pair.
+Its uniform directed comparison excludes every nonconstant profile
+with \(s\le1/200\) on \([.88,.90]\). At \(r_0=.88\), let
+\(E=\int d_{.88}(t)|p(t)-p_*|^2\,d\nu(t)\), with the fine sharp row.
+The trace of the two centered radial probe functions' Gram matrix
+in the reciprocal weight is below six, so \(s^2\le6E\).
+Consequently \(s>1/200\) implies \(E>1/240000\).
+
+For the D875 moment \(\beta\), the \(.88\) radial bound is
+\(X_{.88}\le-.13184 E+.6627|\beta|^2\).
+A directed replay of the small-moment comparison on the final
+seventh-strip subslab gives \(X_{.88}\le-.032|\beta|^2\)
+for \(|\beta|\le.008\). Eliminating \(|\beta|^2\) between
+these two bounds gives
+\[
+  X_{.88}\le -\frac{.13184\cdot.032}{.6627+.032}E .
+\]
+This is strictly below \(-1/40000000\) when \(s>1/200\).
+For \(.008\le|\beta|\le.020\), the eight-annulus endpoint
+cover in the seventh-slab comparison gives the same absolute
+reserve by multiplying each relative deficit by its smallest
+squared radius. The exterior comparison gives a reserve exceeding
+\(6\cdot10^{-7}\) above that interval.
+
+Put \(\eta=1/40000000\) and \(H(r)=(2/3)r^\alpha\), where
+\[
+ \alpha=\frac{\log[(S_{r_0}(T)-1/3-\eta)/(2/3)]}{\log r_0}>1 .
+\]
+For \(s>1/200\) and \(r\ge r_0\), the centered aligned stability
+is at most \(H(r)\). This follows by Hölder interpolation between
+the centered Hermite series at \(r_0\) and its total mass \(2/3\)
+at one. The aligned arc indicators have this mass by Parseval
+even when the arcs overlap. On \([.88,.881]\), monotonicity of
+\(H'\) and \(S_r'(T)\), together with the directed endpoint
+evaluation, gives \(H'(r)-S'_r(T)<.7\). The initial reserve
+\(\eta\) therefore pays for the interpolation through
+\[
+ r=\frac{176000007}{200000000}=0.880000035 .
+\]
+The inner comparison handles the complementary moment ball, so
+the strict comparison holds for every nonconstant balanced width
+profile throughout this overlap.
+
+[Fixed-pair basin](THREE_CELL_D950_JOINT_GRAM_PRESSURE.md)
+· [Endpoint reserves](THREE_CELL_RADIAL_ANGULAR_CHORDS.md#the-seventh-d875-slab-through-0880)
+· [Directed overlap checker](check_three_cell_polar_088_overlap.py)
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_polar_088_overlap.py
+
 ## Gaussian and voting consequences
 
 For a balanced planar partition, circular rearrangement of each
@@ -171,10 +222,10 @@ to the fixed positive rates under consideration and to every
 balanced three-cell maximizer. They reduce the Gaussian inequality
 and equality in every \(d\ge2\) to the planar statements.
 The established lower interval reaches \(197/250\), so its union
-with the new band includes every \(0<r\le22/25\).
+with the new band includes every \(0<r\le176000007/200000000\).
 
 The Isaksson–Mossel transfer applies pointwise at a fixed correlation.
-For every \(0<r\le22/25\) and every additive error \(\varepsilon>0\),
+For every \(0<r\le176000007/200000000\) and every additive error \(\varepsilon>0\),
 a balanced three-choice rule on uniform independent votes whose
 per-voter influences are below a threshold depending on \(r\) and
 \(\varepsilon\) has stability at most the limiting plurality

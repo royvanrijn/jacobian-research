@@ -1643,6 +1643,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | One radial probe suffices for the sharp aligned pair comparison throughout [.88,.95] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_ALIGNED_PAIR.md) |
 | Joint probe Gram enlarges the fixed-pair local ball through .90 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D950_JOINT_GRAM_PRESSURE.md) |
 | Directed amplitude-uniform normalized sine regions near .90 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RELATIVE_SINE_REGION_090.md) |
+| Balanced three-cell Plurality Is Stablest through correlation 0.880000035 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMPLETE_POLAR_BAND_080.md) |
+| Joint radial level caps exclude low-mixing width profiles through 0.955 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGH_RATE_JOINT_LOW_MIXING.md) |
+| A balanced inner-disk width neighborhood is suboptimal throughout [.88,.95] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_INNER_DISK_WIDTH.md) |
+| Negative-cosine midpoint caps with positive linked radial powers | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHIFTED_MIDPOINT.md) |
+| A balanced outer-annulus width neighborhood is suboptimal throughout [.88,.98] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_OUTER_ANNULUS_WIDTH.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
