@@ -25494,9 +25494,9 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 ### PIS-THREE-CELL-D900-PARTIAL-INNER-0892
 
-[Continuous D900 inner region through moment .019 on \[.890,.892\]](plurality-stability/THREE_CELL_D900_PARTIAL_INNER_0892.md)
+[Continuous D900 inner region through moment .020 on \[.890,.892\]](plurality-stability/THREE_CELL_D900_PARTIAL_INNER_0892.md)
 
-**Exact scope:** Strict aligned-arc comparison for every nonconstant ordinary balanced width profile with fixed D900 moment norm at most .019 throughout [.890,.892]. Larger moments are outside the proved inner region.
+**Exact scope:** Strict aligned-arc comparison for every nonconstant ordinary balanced width profile with fixed D900 moment norm at most .020 throughout [.890,.892]. Larger moments are outside the proved inner region.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -25504,7 +25504,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Four directed point comparisons and exact tail-free relative chord on the common physical D900 head.
+**Verification limits:** Five directed point comparisons, including a common direction split into 12 sectors, and an exact tail-free chord on the physical D900 head.
 
 ### PIS-THREE-CELL-LOCALIZED-CYCLIC-SCORE-PURIFICATION
 

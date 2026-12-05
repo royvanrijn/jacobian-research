@@ -2,7 +2,7 @@
 
 The independently centered-arc envelope is strictly smaller than the
 simplex value for every nonconstant balanced width profile of fixed
-D900 moment norm at most \(.019\) throughout \([.890,.892]\).
+D900 moment norm at most \(.020\) throughout \([.890,.892]\).
 The left reserves come from the full inner comparison at \(.890\).
 The right endpoint reserves are:
 
@@ -12,6 +12,7 @@ The right endpoint reserves are:
 | \([.006,.012]\) | .027 |
 | \([.012,.01675]\) | .00507 |
 | \([.0167,.019]\) | .000185 |
+| \([.01895,.020]\) | .0012 |
 
 The tail-free noise-coordinate chord keeps the \(D_{.888}\) radial row
 and verifies the width budget with \(c=.90367763\) and \(\tau=.64\).
@@ -22,14 +23,16 @@ strictness follows from the same strict radial coefficient when the
 widths are nonconstant.
 
 The checker reconstructs the left reserves directly from the
-\(.890\) inner receipt and verifies the four right endpoint
+\(.890\) inner receipt and verifies the five right endpoint
 bounds before composing the chord.
-A test of \([.019,.0215]\) still has positive upper bound
+The last cell uses 12 angular sectors of the common moment direction.
+The largest directed upper value across them is below \(-.0012201\).
+A test of \([.019,.0215]\) with one common price had positive upper bound
 \(.0161069\) at \(.892\). The tested outer annulus \([.0225,.024]\)
 has positive upper bound \(.0242472\).
 Comparison at larger moments on this slab remains open. The same
 chord gives exact targets for extending the inner radius from
-\(.019\) to \(.0259\). The left reserves already pay the curvature
+\(.020\) to \(.0259\). The left reserves already pay the curvature
 charge wherever the moment norm is outside \([.02425,.02505]\),
 so a strict point comparison at \(.892\) suffices on those cells.
 Inside \([.02425,.02505]\), a right relative reserve of \(10^{-4}\)
