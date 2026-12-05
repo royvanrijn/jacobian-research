@@ -574,4 +574,15 @@ Only the first signed comparison term can still be linear
 in the label distance to the median cone. For \(C=T\),
 it can be positive only where \(B\) is assigned a wrong
 simplex label and \(A\) differs from \(B\).
-The [joint affine and finite-flow tests](THREE_CELL_DILATION_SHARED_AFFINE_TEST.md)\nuse the same volume probe as (DC6). A [relaxed Hermite witness](THREE_CELL_RELAXED_DILATION_OBSTRUCTION.md)\nsatisfies the scalar anchors and affine tests with energy above (DC7).\n
+The [Joint affine and finite-flow tests](THREE_CELL_DILATION_SHARED_AFFINE_TEST.md)
+use the same volume probe as (DC6). The
+[relaxed Hermite witnesses](THREE_CELL_RELAXED_DILATION_OBSTRUCTION.md)
+satisfy scalar anchors and affine tests with energy above (DC7).
+
+The [cyclic decomposition of DC6](THREE_CELL_CYCLIC_DILATION_ENTRY.md)
+bounds the energy inside (DC7) for any actual maximizer on this band
+whose cyclic smoothed-score defect is at most \(1.6\cdot10^{-7}\).
+It also records the signed slope condition at a right contact,
+using the two moments of the same conditional angular loss.
+Larger cyclic defects still require an upper bound on the joint
+radial and Hermite contribution.
