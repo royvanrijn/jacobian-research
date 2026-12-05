@@ -1691,6 +1691,13 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Every maximizing label enters the middle annulus and pure circular cuts are unstable | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MIDDLE_ANNULUS_MIXING.md) |
 | Quantitative exclusion of every individual cylindrical cell on [.88,.97] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CYLINDRICAL_CELL_EXCLUSION.md) |
 | A directed .008 deficit near the binary end of the common-wedge width laws | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMMON_WEDGE_DEFICIT.md) |
+| Exact nonlinear exterior width comparison on the noise scale | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NONLINEAR_EXTERIOR_WIDTH_COMPARISON.md) |
+| Noise-scale exterior width comparison with an arbitrary center or sparse exceptions | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NONLINEAR_WIDTH_EXCEPTIONS.md) |
+| Nonlinear even-OU width basin with localized reflected pressure | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LOCALIZED_PRESSURE_WIDTH_BASIN.md) |
+| A sharp cap width penalty with a simultaneous phase and fragmentation reserve | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COHERENT_CAP_AND_RADIAL_ALIGNMENT.md) |
+| Quantitative radial-width and angular concentration from a noise-scale exterior comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NONLINEAR_ANNULAR_CONCENTRATION.md) |
+| Finite balanced instability of almost pure circular collars | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ROBUST_CIRCULAR_COLLARS.md) |
+| Acyclic radial transitions and a unique critical disk radius | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_TRANSITION_CYCLES.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
