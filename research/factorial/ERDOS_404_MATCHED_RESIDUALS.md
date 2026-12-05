@@ -485,3 +485,247 @@ Replay with
 ~~~sh
 python3 research/factorial/verify_erdos404_depth16_matched_transport.py
 ~~~
+
+## Adaptive witnesses across the final boundary digit
+
+**Proposition (A fixed witness law has an affine collision cost across boundary shifts).**
+For normalized factorial weights in a width-\(W\)
+window write \(F_j(X)=\prod_{i=1}^j(X-W+i)\).
+At precision \(p^F\) with \(F\ge2\), change the boundary
+from \(N_0\) to \(N_0+p^{F-1}h\), with \(h\bmod p\).
+Each stored pair that matches a prescribed coarse
+target at \(N_0\) still matches its coarse target if
+the target is kept fixed modulo \(p^{F-1}\).
+At a fixed affine normalization of the fine digit, its
+fine value is \(a+hb\bmod p\). The derivative of a
+weight beyond the second factor divisible by \(p\)
+vanishes modulo \(p\). Consequently all choices after
+that factor, including alternate predecessor masks,
+leave the slope unchanged for a fixed choice on the
+earlier sites.
+
+Indeed the displacement kills all Taylor terms of
+order at least two modulo \(p^F\). In the derivative
+of a product at most one factor can be omitted from
+each summand. Once two factors are divisible by \(p\),
+every derivative summand therefore vanishes modulo
+\(p\). A common affine change of the fine digits
+only permutes each evaluated support.
+
+Let \(\rho(a,b)\) be a probability law on a finite
+set of affine pairs, fixed at every \(h\), and let
+\(\mu_h\) be its law under \(a+hb\). Write
+\(\rho_b=\sum_a\rho(a,b)\). There is an exact identity
+\[
+  \sum_{h\bmod p}\left(\sum_z\mu_h(z)^2-\frac1p\right)
+     =p\sum_{a,b}\rho(a,b)^2-\sum_b\rho_b^2 .
+\]
+Two pairs with unequal slopes agree at exactly one
+parameter, identical pairs agree at every parameter,
+and distinct intercepts with equal slope never agree.
+This counts their contributions to the pooled collisions.
+In particular, exact uniformity at every parameter
+requires every used slope's intercept law to be uniform
+on all \(p\) intercepts. If the menu has \(M\) distinct
+pairs and at most \(d\) intercepts per slope, then
+Cauchy--Schwarz in each slope gives pooled excess
+at least \((p-d)\sum_{a,b}\rho(a,b)^2\ge(p-d)/M\).
+A pooled lower bound at least \(1/(p-1)\) precludes the
+strict collision test at every parameter with one
+fixed weighting. Witness weights selected separately
+at each parameter are permitted in the lifting step.
+
+**Proposition (Adaptive matched transport across the final depth-sixteen boundary digit).**
+Use the depth-sixteen normalization and targets
+\(T=0,10^{10}\) of the preceding literal certificate.
+For each of \(N_0=p^{16},p^{21}\), all positive
+\[
+                   N\equiv N_0+p^{20}h\bmod p^{21},
+             \qquad h\in\mathbb F_p,
+\]
+admit exact uniform matched transport for these targets
+on the same 369 equally weighted carries. The
+predecessor probabilities can be selected at the actual
+boundary. For each of the four menus, no single fixed
+probability law on its pairs can meet the strict
+collision threshold at every \(h\).
+
+The compact [exact-depth menu](erdos404_prime257_depth16_matched_transport_sweep.txt.xz)
+and [overdivisible menu](erdos404_prime257_depth16_matched_transport_overdivisible_sweep.txt.xz)
+store the physical masks. The [replay](verify_erdos404_depth16_matched_transport_sweep.py)
+checks literal products, derivatives, reserved site
+exclusions and all coarse matches. Each row has a fixed
+choice of the two outer masks, and the two core masks
+vary along the edges. All four later masks contributing
+to a row have derivative zero modulo \(p\), as checked
+for the stored masks. The unit \(U\) in the target can
+change only by a multiple of \(p^{17}\) under a shift
+by \(p^{20}h\), so its contribution to \(p^{13}UT\)
+and to the fine normalization is unchanged. The replay
+translates each row's intercept set by its slope times
+\(h\bmod p\). At each parameter the integer transport
+has row totals 257 and column totals 369, giving
+collision exactly \(1/257\).
+
+| Base \(N_0\) | Target \(T\) | Legal edges | Distinct affine pairs \(M\) | Maximal slope size \(d\) | Fixed-law excess lower bound |
+|---:|---:|---:|---:|---:|---:|
+| \(p^{16}\) | \(0\) | 2,280 | 2,252 | 43 | \(107/1126\) |
+| \(p^{16}\) | \(10^{10}\) | 2,305 | 2,280 | 37 | \(11/114\) |
+| \(p^{21}\) | \(0\) | 2,275 | 2,253 | 42 | \(215/2253\) |
+| \(p^{21}\) | \(10^{10}\) | 2,257 | 2,235 | 33 | \(224/2235\) |
+
+All four lower bounds exceed \(1/256\). The
+obstruction allows arbitrary weights on the menu's
+affine pairs, so applies in particular with the
+carry marginal fixed. These classes already belong
+to the earlier all-target depth-sixteen progressions.
+Here the fixed two-target tests quantify the role of
+adaptive witness selection inside those progressions.
+Replay with
+
+~~~sh
+python3 research/factorial/verify_erdos404_depth16_matched_transport_sweep.py
+~~~
+
+## Removing upper boundary digits with a safe prefix cut
+
+**Proposition (Trimming a safe prefix preserves exponential carry supply and shortens the boundary period).**
+Use the exponential width construction at \(p=257\)
+with the earlier all-divisible covers and inherited
+deletion budgets and with aggregate per-layer charge
+at most 112. For sufficiently large \(r\), choose the
+resultant-good width \(W\) of the two aligned widths.
+Put \(A=N-W\), \(F=J(W-1)+r\), and use the square-root
+prefix length \(m\) and its safe carry cut \(E\).
+There is an earlier safe cut \(C=A+c\), with
+\(m/5\le c\le m/3\), with the following properties.
+
+* For any target, fix one mask before \(C\) to pay
+  its first \(d=J(C)-J(A)=J(c)\) digits. There remain
+  \(\exp(\Omega_p(m))\) distinct compatible coarse
+  carries at \(E\). In \(C!\) units the full and
+  signed-box comparison precisions each lose \(d\)
+  digits, preserving the range of frequency prefixes
+  for the moment estimate.
+* In those units the entire matched problem on
+  \([C,N)\) has boundary period \(p^{F-d}\).
+  Two positive boundaries congruent modulo this
+  period have identical legal carry and witness sums
+  when their relative deletion patterns and normalized
+  targets agree. A matched law at one boundary
+  applies at the other with the same collision and
+  physical offsets. This removes \(d=\Theta_p(m)\)
+  boundary digits for this allocation.
+
+The protected-length bound in the width proof is
+\(L/100+0.024m\) in an interval of length \(L\) in
+the first \(m\) sites. In \([A+m/5,A+m/3]\) there
+remain full unprotected layers and a safe point on
+the \(p\)-grid for sufficiently large \(m\). The cut
+\(E\) is in the last \(m/20\) sites. The segment
+\([C,E)\) thus contains a positive fraction of \(m\)
+in unprotected ordinary layers. At each such layer
+make 97 undeleted sites available as free bits, using
+the theorem allowing up to 209 sites to be excluded
+from ordinary digit correction. The smaller reserved
+covers serve the intervening jumps.
+
+The earlier local cover induction up to \(C\) gives
+a fixed prefix mask for the target modulo \(p^d\).
+In \([C,E)\), choose the free bits and finish the
+remaining low digits through \(J(E)-J(A)\) using
+the available anchors. All subsequent weights are
+divisible by \(p^d\) in \(A!\) units. Two distinct
+choices of free bits give distinct masks in the first
+\(m\) sites. The signed-box comparison gives distinct
+values modulo \(p^g\) in \(A!\) units, where
+\(g=\lceil\min_i(J(W_i-1)+r)/2\rceil\).
+Every signed difference on \([C,E)\) has the factor
+\(C!/A!\), of valuation \(d\). Dissociation holds
+modulo \(p^{g-d}\) after normalizing at \(C\), with
+the same coefficient range for high moments. The
+full exponent is now \(F-d\); the difference between
+full and comparison exponents is still \(F-g\).
+Alignment of \(A\) modulo \(P_0>m\) gives \(d=J(c)\).
+Legendre's formula gives \(d=\Theta_p(m)\). In this
+width range \(F-d\ge r\) and \(F-d\ge d\).
+
+In \(C!\) units every weight at offset \(j\ge0\)
+from \(C\) is the polynomial
+\(\prod_{i=1}^{j}(N-W+c+i)\) in \(N\).
+All these weights are unchanged modulo \(p^{F-d}\)
+when \(N\) changes by a multiple of \(p^{F-d}\).
+The relative valuations, safe cuts and reserved
+windows are unchanged because both boundaries are
+divisible by \(p^r\) and \(W<p^r\). The signed-box
+certificate stays valid for the variable masks by
+the same congruence in \(C!\) units. To relate targets
+in the original units, subtract the value of the
+fixed prefix mask, divide by \(p^d\) and multiply by
+the inverse of \((C!/A!)/p^d\) modulo \(p^{F-d}\).
+This is a bijection of the corresponding low row
+onto the suffix target group at each boundary.
+Identical suffix targets use identical physical
+offset masks, and returning to the original units
+permutes the final digit. The earlier finite base
+is unchanged. The shortened period still requires
+a matched support estimate on its remaining classes.
+
+## Alignment on the initial intervening sites
+
+**Proposition (Every old primitive alias has an aligned lift through the early intervening sites).**
+Use an exponential-schedule width at \(p=257\),
+with \(A=N-W\), resultant cut \(E\), old-window start
+\(B=N-U_{r-1}\), \(D=J(E)-J(A)\),
+\(D_B=J(B)-J(A)\), and \(F=J(W-1)+r\).
+Write \(E!/A!=p^D V\) with \(V\) a unit.
+Suppose \(N\equiv N_0\bmod p^F\) with either
+\(N_0=0\) or \(N_0=p^r\). For any fixed
+\(0<\epsilon<1\), put
+\[
+  L=\left\lfloor
+       \frac{(1-\epsilon)D_B}{\log_p(|N_0|+W)}
+     \right\rfloor .
+\]
+For every primitive \(t\bmod p^{F-D_B}\) there is
+a lift \(a\bmod p^{F-D}\) such that at \(a\) the
+squared Fourier modulus of any actual guarded carry
+law at \(E\) is \(1-O(W^2p^{-2\epsilon D_B})\).
+The same bound holds simultaneously for any mask
+law supported in \([E,A+L]\), including laws
+selected with inherited exclusions. Here
+\(L=\Theta_p(W/r)\) at fixed \(\epsilon\), for large
+\(r\), much longer than the square-root prefix.
+
+Take \(a'\) to be the centered representative of
+\(V^{-1}t\bmod p^{F-D_B}\) and put
+\(a=Va'\bmod p^{F-D}\).
+Every weight through position \(L\) in \(A!\) units
+is congruent modulo \(p^F\) to its integer value
+at \(N_0\). The product formula bounds the absolute
+value of the \(j\)-th such weight at \(N_0\) by
+\((|N_0|+W)^j\). A sum \(S\) of their specialized
+values therefore satisfies
+\[
+            |a'S|/p^F
+               \le (L+1)p^{-\epsilon D_B}/2 .
+\]
+In \(E!\) units the character at \(a\) gives the
+same phases for all allowed intervening masks.
+The factor \(V\) cancels and the \(p^D\) accounts
+for the denominator change. In the guarded carry
+law the fixed target contributes a common phase
+and the sign is reversed. For large \(r\),
+\(D_B=\Theta_p(W)\) and the carry region lies
+within these \(L\) positions. The phases of each
+law lie in a centered arc after its common
+translation. The real part after that translation
+is at least the cosine of the arc's angular radius,
+which proves the squared modulus bound.
+
+The lift may depend on the alias, while it works
+simultaneously for all laws on the stated sites.
+Pointwise contraction on that entire early interval
+cannot give a strict uniform loss on every lift.
+The weight the later witnesses assign to these
+aligned lifts remains an open estimate.

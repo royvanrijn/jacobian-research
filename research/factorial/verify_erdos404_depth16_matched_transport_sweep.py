@@ -19,15 +19,15 @@ from verify_erdos404_depth16_matched_transport import (
 )
 
 CARRIES = 369
-START = P**16 - WIDTH
 ALLOWED = ((1 << P) - 1) ^ ANCHORS
 
 
-def weights_at_base():
+def weights_at_base(boundary):
+    start = boundary - WIDTH
     weights = [1]
     derivatives = [0]
     for j in range(1, WIDTH):
-        step = START + j
+        step = start + j
         derivatives.append((derivatives[-1] * step + weights[-1]) % P)
         weights.append(weights[-1] * step % MODULUS)
     return weights, derivatives
@@ -155,12 +155,17 @@ def main():
     carry_file = here / "erdos404_prime257_depth16_auxiliary_masks.txt"
     carry_masks = [int(line.split()[-1], 16) for line in carry_file.read_text().splitlines()]
     assert len(carry_masks) == len(set(carry_masks)) == CARRIES
-    weights, derivatives = weights_at_base()
-    certificate = here / "erdos404_prime257_depth16_matched_transport_sweep.txt.xz"
-    with lzma.open(certificate, "rt") as records:
-        for target in TARGETS:
-            verify_target(records, target, weights, derivatives, carry_masks)
-        assert next(records, None) is None
+    cases = (
+        (P**16, "erdos404_prime257_depth16_matched_transport_sweep.txt.xz"),
+        (P**21, "erdos404_prime257_depth16_matched_transport_overdivisible_sweep.txt.xz"),
+    )
+    for boundary, name in cases:
+        weights, derivatives = weights_at_base(boundary)
+        print(f"N={boundary} modulo p^20")
+        with lzma.open(here / name, "rt") as records:
+            for target in TARGETS:
+                verify_target(records, target, weights, derivatives, carry_masks)
+            assert next(records, None) is None
 
 
 if __name__ == "__main__":
