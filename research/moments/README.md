@@ -1698,6 +1698,10 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Quantitative radial-width and angular concentration from a noise-scale exterior comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NONLINEAR_ANNULAR_CONCENTRATION.md) |
 | Finite balanced instability of almost pure circular collars | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ROBUST_CIRCULAR_COLLARS.md) |
 | Acyclic radial transitions and a unique critical disk radius | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_TRANSITION_CYCLES.md) |
+| Sharp radial Steiner calibration for fragmented three-phase traces | Internal result | open | [Source](../plurality-stability/THREE_CELL_RADIAL_STEINER_CALIBRATION.md) |
+| Labelwise exterior pressure with thin missing-label regions and an arbitrary tail | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LABEL_PRESENCE_PRESSURE.md) |
+| Instability of nearly full oriented circular interfaces and separation of width extremes | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ACTIVE_CIRCULAR_WALLS.md) |
+| Exactly balanced stationary shells obstruct stationarity-only width entry | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STATIONARY_SHELLS.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
