@@ -333380,7 +333380,7 @@
         "topic": "factorial",
         "origin": "internal",
         "dependency_coverage": "partial",
-        "scope": "At p=257 and every sufficiently large actual exact carry depth r, bound the terminal holes against the compatible projected carry supply at a selected cut, with a finite bridge and compatible earlier widths. For the shared Taylor buffer one sufficient estimate is at most W² bad rows modulo p^(r-J(B)) at W<=p^(r/1000). For the larger mixed Taylor family it suffices to find one good W<=p^floor(9r/10) with fewer than p^(2r/5) projected bad rows. Excluding a translate of the corresponding carry set also suffices. Safe cut selection now supplies disjoint low and middle anchors with exact projected smoothing. The remaining estimate on this allocation is the fine collision or support budget at every prescribed boundary, plus the finite bridge. A polynomial-size projection now tolerates a bad-row fraction r^(−1/64−o(1)) at compatible safe cuts. Under the tighter half-depth width envelope, disjoint scalar packets improve the tolerated fraction to r^(−1/80000000000−o(1)); this remains a pointwise terminal estimate. The all-divisible two-digit route allows a polynomial bad-label count per low row, or the corresponding global budget. Kneser cardinality or doubled signed differences can certify the budget with one middle cover. No growing-precision estimate on the actual disjoint factorial supports is proved. Pairwise available anchor witnesses allow auxiliary masks to share ordinary-layer sites, with a 209-site union allowance at 257. Growing-precision diversity remains open. Shorter scalar buffers now allow an exponential bad-label count Pp^(βr) for β<597/1330 in the nine-tenths width envelope. The spectral graph bound requires either a pointwise factorial amplitude estimate or control of weighted exceptions. The one-digit unrounded width schedule and increasing scalar digits permit up to Pp^(βr) defects for β<0.513 in the 0.9 envelope or β<0.57 in the wider envelope. A single uniform fine product Fourier bound suffices with disjoint sites and no independent palette. The actual factorial estimate and finite all-divisible bridge remain open. At exact depth sixteen a primitive first-layer coefficient exceeds the one-defect threshold, and a disjoint second layer suppresses that frequency. Exact multiple integer roots and direct centered power rows have quantitative ceilings. Separated auxiliary blocks cannot supply edges between actual carry labels under the stated height inequalities. Actual compatible carries give exact alias damping with a complementary spread or no-match property. A two-frequency model shows that a bound on the number of exceptional lifts alone cannot guarantee a hit. Positive recurrence corrections give a near-logarithmic multiplicity bound and a thin complement to a large binary support. Replacing those corrections by distinct factorials remains open. The uniform resultant bridge gives exp(Ω(sqrt(U_r/r))) actual distinct binary coarse carries under the same smaller-cover hypothesis, with exp(Ω(U_r/r)) when the boundary has a small representative. The terminal Fourier estimate remains open at this larger defect allowance. Bounded-coefficient resultants control higher Fourier moments of binary carries within each frequency-prefix class. The missing-target test isolates the negative terminal weights on these classes. Harmonic virtual pairs bound low-energy exceptions on any auxiliary allocation with seven available sites per valuation layer. Thin-fibre estimates provide a second route using one full and near-complete independent coarse projections, together with a partial fine palette. At depth four, a disjoint factorial replay supplies all nonzero doubled directions and repairs the at-most-one defective row with an unused site. The growing-depth obligation remains open. A bounded depth-indexed deletion schedule allows pairwise witnesses to reuse one earlier terminal cover. The overlapping two-site template validates the mechanism at depth four. A moving compatible layer gives a uniform weak primitive loss at exact and moderately overdivisible jumps. The required aggregate weighted estimate at growing conductors remains open. Block-aged budgets permit several unresolved digits per same-endpoint step and give a weak loss on all fine shells. Multiple-mask common witnesses allow a palette-free weighted test. The square-root bridge remains available. Short independent-switch palettes fail the inherited site budget even with block ageing, and correlated palettes satisfy a packing bound. An exact robust singleton difference certificate covers ordinary layers; its transfer through genuine large jumps and the aggregate weighted bound remain open. The finite p-adic uncertainty trial supplies actual porous carries and a reflected weighted-block bound. Two exceptional primitive modes saturate the relative scale at special actual boundaries. An exact compatible sparse suffix law gives all-boundary normalized weighted escape, with unnormalized mass still too large. The robust singleton transfer now composes across actual two-digit jumps as well. Geometric width blocks make the earlier same-endpoint terminal width smaller than the square-root carry buffer and admit safe cuts from the end of the verified base. A moving compatible factorial chain gives a pointwise loss uniformly on every fine shell even at arbitrarily overdivisible boundaries. Positive local alphabets and the spare-bit cocycle give exact unnormalized alias mass and attenuation on individual blocks. A legal coarse-uniform prefix law with the needed relative weighted escape would suffice under the plateau. Its construction through growing interior jump sizes remains open. A mass-one complex auxiliary measure on legal masks can remove any fixed number of fine aliases using compatible actual factorial spares. Its subexponential cost is uniform, including all overdivisible boundaries, and the two aligned obstruction modes are removable. The absolute overlap on the remaining aliases is unresolved. Compatible signed interpolation now removes growing sets of prescribed aliases. A promoted catalogue supplies wider harmonic aliases with boundary-independent relative values. The unweighted fine-mass minimum and the exact weighted calibration of the promoted catalogue alone show why a substantial earlier coarse allocation and a bound on the actual residual weighted spectrum are still needed. An exact depth-three two-layer replay verifies the absolute weighted test in every boundary class with a compatible 18-site suffix and no complete auxiliary fine fibre. The actual early suffix law localizes the weighted overlap in exponentially rare lifts even though the exact conditional second moment stays at the collision scale. Even correlated early and late choices across a sufficiently large gap leave the collision test to the conditional late fibres, so the intermediate actual sites remain necessary for this route. Plünnecke iteration raises the allowable total deficit of a nearly saturated compatible auxiliary to exp(Omega(rm)). The auxiliary construction and uniform overlap on the remaining actual spectrum are open. Real intervals in genuine subsequent-cut frequency coordinates now have quantitative carry moments on the small-representative boundary classes. A guard-compressed replay confirms the actual weighted overlap through depth four. The iterated-carry criterion can be applied on one earlier coarse coset with exponentially fewer labels. The actual terminal weight in the rare lifts and the nearly saturated compatible auxiliary on the reduced coset remain open. Compatible aligned intermediate strips now supply joint moments with exp(−Omega(m log r)) conditional suppression at all divisible boundaries under an explicit density bound. Relative variation controls a short actual late law inside the small-representative frequency bins but does not restore coarse normalization. In the one-omission setting a single nearly complete auxiliary coset can control all singleton defects via pairwise witnesses. Neither a coarse-normalized actual factor meeting the density budget nor the required coset and palette at growing depth is proved. Pairwise-compatible witnesses suffice for larger omission sets when their difference-clique cap is small, with an exact cap of 1,731 in the actual 204-hole truncated calibration at the second depth-sixteen boundary. The localized singleton cycle bound also permits gaps in witness availability. Separate parity pools give exact local three-digit normalization after 38 deletions per pool. Short independent blocks cannot exactly normalize the growing terminal quotient at sufficiently overdivisible boundaries, by root counting on the actual specialized weights. Comparing auxiliaries after cancelling their shared sites permits a weighted incompatibility error on actual coarse collisions. A spare with balanced unit cycle differences contracts branching frequency digits, and a quadratic representation choice gives a uniform primitive-alias contraction in two actual layers with a shallow certified guard. A probability bound on paths with too few branching pairs is still needed at growing precision. Overdivisible boundaries give primitive aliases on which incomplete short tiles retain excess mass and complete short tiles can closely concentrate. A reserved near-tail factorial now raises the defect allowance of a compatible near-saturated auxiliary to the scale of its coarse group times p^(−O(r)). An exact colored reserve supplies a primitive fine translation at the original cutoff for every divisible boundary, reducing the near-saturation requirement to a coarse coset of order p^O(r). Truncated mixed-radix words also support adaptive cutoffs. With one spare per selected layer a primitive closed walk can be chosen with at most 66,048 steps at a sufficiently early adaptive cutoff. With 16 spares per selected layer it is a genuine two-mask switch, reducing the support requirement to one compatible capped fibre. The necessary fibre and independent palette at growing depths are not established. Staircase caps allow the immediately preceding depth at every divisible boundary, leaving one fine digit. An actual auxiliary bank supplies a fibre of size p^floor(X_0/(8p)) at an early adaptive cutoff, and two banks add a compatible switch at the same cutoff. The matching residuals from the earlier cover itself can avoid a second auxiliary cover. At depth sixteen an exact 86-site reserve gives a three-step uniform walk without touching the old terminal cover. Its necessary 256-point fibres, the uniform asymptotic one-digit residual estimate, and a suitable adaptive palette remain open. A reserve combined with the coarse-uniform predecessor needs constant weighted Fourier smoothing to give at least one full fine fibre. Backward phase rounding rules out the pointwise sufficient bound on a single short band at every divisible boundary, including exact valuation, and the fresh staircase strip alone has insufficient integer height for a fixed-cutoff switch at small representatives. A two-layer exact promotion in the 1799-site normalization gives every p^14 z modulo p^16 for all divisible boundaries. Its precision does not close the p^22 step. The retained two-layer banks have at most 13 distinct physical pairs in any class modulo p^16. Exact matched-residual experiments at 101, 257 and 521 show finite benefits from pooling disjoint predecessor laws. The depth-three 521 gain largely accompanies sixteen versus twelve available banks; at twelve the scaled excess is close to 257. A depth-uniform guarded carry product admits separate moment orders on its actual strips. The matched overlap with the actual earlier-cover phases remains unproved. Weighted Hall measures the deficit of legal target-specific witness choices. At depth sixteen two actual targets have exactly uniform matched fine digits on an exact-depth and an overdivisible class. Deformation of the first class to 256 neighbours preserves the stored pairs’ coarse matches but loses fine support. Under the exponential width schedule the old terminal window alone cannot connect distinct carry requests, and its spectral factor separates on exact carry alias classes. A uniform estimate needs the intervening predecessor choices. The larger compatible menus give exact adaptive transport at two targets across 1028 depth-sixteen boundary-target cases, including all final-digit shifts of an overdivisible boundary. A fixed weighting on each tested menu necessarily fails the strict simultaneous threshold. A safe early trim preserves the exponential carry supply and removes Theta_p(m) boundary digits for the corresponding suffix problem. The first Theta_p(W/r) actual sites can still admit almost unattenuated lifts at every primitive old alias at the first or sufficiently overdivisible boundaries.",
+        "scope": "At p=257 and every sufficiently large actual exact carry depth r, bound the terminal holes against the compatible projected carry supply at a selected cut, with a finite bridge and compatible earlier widths. For the shared Taylor buffer one sufficient estimate is at most W² bad rows modulo p^(r-J(B)) at W<=p^(r/1000). For the larger mixed Taylor family it suffices to find one good W<=p^floor(9r/10) with fewer than p^(2r/5) projected bad rows. Excluding a translate of the corresponding carry set also suffices. Safe cut selection now supplies disjoint low and middle anchors with exact projected smoothing. The remaining estimate on this allocation is the fine collision or support budget at every prescribed boundary, plus the finite bridge. A polynomial-size projection now tolerates a bad-row fraction r^(−1/64−o(1)) at compatible safe cuts. Under the tighter half-depth width envelope, disjoint scalar packets improve the tolerated fraction to r^(−1/80000000000−o(1)); this remains a pointwise terminal estimate. The all-divisible two-digit route allows a polynomial bad-label count per low row, or the corresponding global budget. Kneser cardinality or doubled signed differences can certify the budget with one middle cover. No growing-precision estimate on the actual disjoint factorial supports is proved. Pairwise available anchor witnesses allow auxiliary masks to share ordinary-layer sites, with a 209-site union allowance at 257. Growing-precision diversity remains open. Shorter scalar buffers now allow an exponential bad-label count Pp^(βr) for β<597/1330 in the nine-tenths width envelope. The spectral graph bound requires either a pointwise factorial amplitude estimate or control of weighted exceptions. The one-digit unrounded width schedule and increasing scalar digits permit up to Pp^(βr) defects for β<0.513 in the 0.9 envelope or β<0.57 in the wider envelope. A single uniform fine product Fourier bound suffices with disjoint sites and no independent palette. The actual factorial estimate and finite all-divisible bridge remain open. At exact depth sixteen a primitive first-layer coefficient exceeds the one-defect threshold, and a disjoint second layer suppresses that frequency. Exact multiple integer roots and direct centered power rows have quantitative ceilings. Separated auxiliary blocks cannot supply edges between actual carry labels under the stated height inequalities. Actual compatible carries give exact alias damping with a complementary spread or no-match property. A two-frequency model shows that a bound on the number of exceptional lifts alone cannot guarantee a hit. Positive recurrence corrections give a near-logarithmic multiplicity bound and a thin complement to a large binary support. Replacing those corrections by distinct factorials remains open. The uniform resultant bridge gives exp(Ω(sqrt(U_r/r))) actual distinct binary coarse carries under the same smaller-cover hypothesis, with exp(Ω(U_r/r)) when the boundary has a small representative. The terminal Fourier estimate remains open at this larger defect allowance. Bounded-coefficient resultants control higher Fourier moments of binary carries within each frequency-prefix class. The missing-target test isolates the negative terminal weights on these classes. Harmonic virtual pairs bound low-energy exceptions on any auxiliary allocation with seven available sites per valuation layer. Thin-fibre estimates provide a second route using one full and near-complete independent coarse projections, together with a partial fine palette. At depth four, a disjoint factorial replay supplies all nonzero doubled directions and repairs the at-most-one defective row with an unused site. The growing-depth obligation remains open. A bounded depth-indexed deletion schedule allows pairwise witnesses to reuse one earlier terminal cover. The overlapping two-site template validates the mechanism at depth four. A moving compatible layer gives a uniform weak primitive loss at exact and moderately overdivisible jumps. The required aggregate weighted estimate at growing conductors remains open. Block-aged budgets permit several unresolved digits per same-endpoint step and give a weak loss on all fine shells. Multiple-mask common witnesses allow a palette-free weighted test. The square-root bridge remains available. Short independent-switch palettes fail the inherited site budget even with block ageing, and correlated palettes satisfy a packing bound. An exact robust singleton difference certificate covers ordinary layers; its transfer through genuine large jumps and the aggregate weighted bound remain open. The finite p-adic uncertainty trial supplies actual porous carries and a reflected weighted-block bound. Two exceptional primitive modes saturate the relative scale at special actual boundaries. An exact compatible sparse suffix law gives all-boundary normalized weighted escape, with unnormalized mass still too large. The robust singleton transfer now composes across actual two-digit jumps as well. Geometric width blocks make the earlier same-endpoint terminal width smaller than the square-root carry buffer and admit safe cuts from the end of the verified base. A moving compatible factorial chain gives a pointwise loss uniformly on every fine shell even at arbitrarily overdivisible boundaries. Positive local alphabets and the spare-bit cocycle give exact unnormalized alias mass and attenuation on individual blocks. A legal coarse-uniform prefix law with the needed relative weighted escape would suffice under the plateau. Its construction through growing interior jump sizes remains open. A mass-one complex auxiliary measure on legal masks can remove any fixed number of fine aliases using compatible actual factorial spares. Its subexponential cost is uniform, including all overdivisible boundaries, and the two aligned obstruction modes are removable. The absolute overlap on the remaining aliases is unresolved. Compatible signed interpolation now removes growing sets of prescribed aliases. A promoted catalogue supplies wider harmonic aliases with boundary-independent relative values. The unweighted fine-mass minimum and the exact weighted calibration of the promoted catalogue alone show why a substantial earlier coarse allocation and a bound on the actual residual weighted spectrum are still needed. An exact depth-three two-layer replay verifies the absolute weighted test in every boundary class with a compatible 18-site suffix and no complete auxiliary fine fibre. The actual early suffix law localizes the weighted overlap in exponentially rare lifts even though the exact conditional second moment stays at the collision scale. Even correlated early and late choices across a sufficiently large gap leave the collision test to the conditional late fibres, so the intermediate actual sites remain necessary for this route. Plünnecke iteration raises the allowable total deficit of a nearly saturated compatible auxiliary to exp(Omega(rm)). The auxiliary construction and uniform overlap on the remaining actual spectrum are open. Real intervals in genuine subsequent-cut frequency coordinates now have quantitative carry moments on the small-representative boundary classes. A guard-compressed replay confirms the actual weighted overlap through depth four. The iterated-carry criterion can be applied on one earlier coarse coset with exponentially fewer labels. The actual terminal weight in the rare lifts and the nearly saturated compatible auxiliary on the reduced coset remain open. Compatible aligned intermediate strips now supply joint moments with exp(−Omega(m log r)) conditional suppression at all divisible boundaries under an explicit density bound. Relative variation controls a short actual late law inside the small-representative frequency bins but does not restore coarse normalization. In the one-omission setting a single nearly complete auxiliary coset can control all singleton defects via pairwise witnesses. Neither a coarse-normalized actual factor meeting the density budget nor the required coset and palette at growing depth is proved. Pairwise-compatible witnesses suffice for larger omission sets when their difference-clique cap is small, with an exact cap of 1,731 in the actual 204-hole truncated calibration at the second depth-sixteen boundary. The localized singleton cycle bound also permits gaps in witness availability. Separate parity pools give exact local three-digit normalization after 38 deletions per pool. Short independent blocks cannot exactly normalize the growing terminal quotient at sufficiently overdivisible boundaries, by root counting on the actual specialized weights. Comparing auxiliaries after cancelling their shared sites permits a weighted incompatibility error on actual coarse collisions. A spare with balanced unit cycle differences contracts branching frequency digits, and a quadratic representation choice gives a uniform primitive-alias contraction in two actual layers with a shallow certified guard. A probability bound on paths with too few branching pairs is still needed at growing precision. Overdivisible boundaries give primitive aliases on which incomplete short tiles retain excess mass and complete short tiles can closely concentrate. A reserved near-tail factorial now raises the defect allowance of a compatible near-saturated auxiliary to the scale of its coarse group times p^(−O(r)). An exact colored reserve supplies a primitive fine translation at the original cutoff for every divisible boundary, reducing the near-saturation requirement to a coarse coset of order p^O(r). Truncated mixed-radix words also support adaptive cutoffs. With one spare per selected layer a primitive closed walk can be chosen with at most 66,048 steps at a sufficiently early adaptive cutoff. With 16 spares per selected layer it is a genuine two-mask switch, reducing the support requirement to one compatible capped fibre. The necessary fibre and independent palette at growing depths are not established. Staircase caps allow the immediately preceding depth at every divisible boundary, leaving one fine digit. An actual auxiliary bank supplies a fibre of size p^floor(X_0/(8p)) at an early adaptive cutoff, and two banks add a compatible switch at the same cutoff. The matching residuals from the earlier cover itself can avoid a second auxiliary cover. At depth sixteen an exact 86-site reserve gives a three-step uniform walk without touching the old terminal cover. Its necessary 256-point fibres, the uniform asymptotic one-digit residual estimate, and a suitable adaptive palette remain open. A reserve combined with the coarse-uniform predecessor needs constant weighted Fourier smoothing to give at least one full fine fibre. Backward phase rounding rules out the pointwise sufficient bound on a single short band at every divisible boundary, including exact valuation, and the fresh staircase strip alone has insufficient integer height for a fixed-cutoff switch at small representatives. A two-layer exact promotion in the 1799-site normalization gives every p^14 z modulo p^16 for all divisible boundaries. Its precision does not close the p^22 step. The retained two-layer banks have at most 13 distinct physical pairs in any class modulo p^16. Exact matched-residual experiments at 101, 257 and 521 show finite benefits from pooling disjoint predecessor laws. The depth-three 521 gain largely accompanies sixteen versus twelve available banks; at twelve the scaled excess is close to 257. A depth-uniform guarded carry product admits separate moment orders on its actual strips. The matched overlap with the actual earlier-cover phases remains unproved. Weighted Hall measures the deficit of legal target-specific witness choices. At depth sixteen two actual targets have exactly uniform matched fine digits on an exact-depth and an overdivisible class. Deformation of the first class to 256 neighbours preserves the stored pairs’ coarse matches but loses fine support. Under the exponential width schedule the old terminal window alone cannot connect distinct carry requests, and its spectral factor separates on exact carry alias classes. A uniform estimate needs the intervening predecessor choices. The larger compatible menus give exact adaptive transport at two targets across 1028 depth-sixteen boundary-target cases, including all final-digit shifts of an overdivisible boundary. A fixed weighting on each tested menu necessarily fails the strict simultaneous threshold. A safe early trim preserves the exponential carry supply and removes Theta_p(m) boundary digits for the corresponding suffix problem. The first Theta_p(W/r) actual sites can still admit almost unattenuated lifts at every primitive old alias at the first or sufficiently overdivisible boundaries. Exact depth-sixteen Hall slack and a verified two-witness moment certificate now quantify the stored graph expansion. A primitive degree-indexed reserve word of length below 257^(0.03r) forces additional actual predecessor lifts averaged in every reserve coset. Polynomial widths with an unproved depth-sixteen seed put the carries in the same old-start coset, and their matched restrictions on both sides of a later cut are injective at the zero specialization. Actual requested-label fine digit expansion is still unproved.",
         "sources": [
           {
             "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
@@ -333970,17 +333970,17 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Exact collision and coarse-coset averaging for matched residuals).",
-            "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec"
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Exact two-layer matched residual calibrations).",
-            "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec"
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Guarded carry strips have joint prefix moments).",
-            "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec"
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
           },
           {
             "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
@@ -333990,45 +333990,80 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (A transport bound for target-matched witness choices).",
-            "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec"
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Nearly full predecessor fibres can miss one prescribed digit with a small primitive spectrum).",
-            "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec"
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (The old terminal window cannot connect distinct requested carry labels).",
-            "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec"
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Exact matched transport for two depth-sixteen targets).",
-            "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec"
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (A fixed witness law has an affine collision cost across boundary shifts).",
-            "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec"
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Adaptive matched transport across the final depth-sixteen boundary digit).",
-            "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec"
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Trimming a safe prefix preserves exponential carry supply and shortens the boundary period).",
-            "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec"
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Every old primitive alias has an aligned lift through the early intervening sites).",
-            "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec"
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
+          },
+          {
+            "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
+            "locator": "Proposition (The exact depth-sixteen Hall margin is 11/31611).",
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
+          },
+          {
+            "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
+            "locator": "Proposition (Within-carry witness variance bounds every Hall cut).",
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
+          },
+          {
+            "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
+            "locator": "Proposition (Two witness moments certify the middle Hall cuts in every depth-sixteen graph).",
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
+          },
+          {
+            "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
+            "locator": "Proposition (A bounded change of the carry law preserves the resultant moment bounds).",
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
+          },
+          {
+            "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
+            "locator": "Proposition (A short factorial word forces additional predecessor lifts in every reserve coset).",
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
+          },
+          {
+            "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
+            "locator": "Proposition (A polynomial width schedule puts the actual carries in one old start coset).",
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
+          },
+          {
+            "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
+            "locator": "Proposition (At the zero specialization both parts of the matched predecessor distinguish the actual carries).",
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
           }
         ],
-        "next_action": "At growing depth control the late intervening witness choices and their mass on the aligned lifts for an actual matched target. Allow witness weights to depend on the boundary and coarse request, and use the exact shorter boundary period if a prefix is fixed. Respect the inherited site exclusions and all p^r-divisible boundaries. Certify the finite bridge after the verified depth-fifteen base before using any asymptotic cutoff."
+        "next_action": "Use the shared old-start coset and the compatible intervening sites to bound actual digit neighborhood masses at prescribed targets. A growing two-witness gap with a controlled reference column profile or a quantitative singleton bound would suffice. Prove the depth-sixteen seed under inherited exclusions and retain the all-divisible quantifier."
       },
       {
         "id": "FACT-ERDOS404-VIRTUAL-PHASE-ENERGY-TRANSFER",
@@ -374082,7 +374117,7 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Exact collision and coarse-coset averaging for matched residuals).",
-            "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec"
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
           }
         ],
         "independent_replay": false,
@@ -374103,7 +374138,7 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Exact two-layer matched residual calibrations).",
-            "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec"
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
           },
           {
             "path": "factorial/verify_erdos404_matched_residuals.cpp",
@@ -374129,7 +374164,7 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Guarded carry strips have joint prefix moments).",
-            "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec"
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
           }
         ],
         "independent_replay": false,
@@ -374188,7 +374223,7 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (A transport bound for target-matched witness choices).",
-            "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec"
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
           }
         ],
         "independent_replay": false,
@@ -374209,7 +374244,7 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Nearly full predecessor fibres can miss one prescribed digit with a small primitive spectrum).",
-            "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec"
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
           }
         ],
         "independent_replay": false,
@@ -374230,7 +374265,7 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (The old terminal window cannot connect distinct requested carry labels).",
-            "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec"
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
           }
         ],
         "independent_replay": false,
@@ -374251,7 +374286,7 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Exact matched transport for two depth-sixteen targets).",
-            "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec"
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
           },
           {
             "path": "factorial/verify_erdos404_depth16_matched_transport.py",
@@ -374287,7 +374322,7 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (A fixed witness law has an affine collision cost across boundary shifts).",
-            "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec"
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
           }
         ],
         "independent_replay": false,
@@ -374308,12 +374343,12 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Adaptive matched transport across the final depth-sixteen boundary digit).",
-            "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec"
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
           },
           {
             "path": "factorial/verify_erdos404_depth16_matched_transport_sweep.py",
             "locator": "Literal factorial products, site exclusions, affine digits and exact maximum transport",
-            "sha256": "6fd8bec957d12a95cdcf99dae6a32671b64cf9c0de4f4d539abb7ca774456446"
+            "sha256": "d8fd73cd273f35f75c9465b36e8c00c9766fe7b6daa261812e425d7157dd6e2a"
           },
           {
             "path": "factorial/erdos404_prime257_depth16_matched_transport_sweep.txt.xz",
@@ -374354,7 +374389,7 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Trimming a safe prefix preserves exponential carry supply and shortens the boundary period).",
-            "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec"
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
           }
         ],
         "independent_replay": false,
@@ -374375,7 +374410,214 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Every old primitive alias has an aligned lift through the early intervening sites).",
-            "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec"
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "CERT-FACT-ERDOS404-DEPTH16-EXACT-HALL-MARGIN",
+        "title": "Exact Hall margin and single-edge sensitivity of depth-sixteen factorial graphs",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_computation",
+        "scope": "Across all 1028 physical graphs of the depth-sixteen sweep the minimum nontrivial integer Hall slack is 33 (probability 11/31611), attained at the documented two-digit cut. Removing a stored edge can destroy Hall while retaining every digit. Disjoint anchors and the verified 58-step terminal word transfer exact matched transport to at least 2p^13+2ceil(p^13/58) coarse labels at each of the 514 tested boundary classes.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
+            "locator": "Proposition (The exact depth-sixteen Hall margin is 11/31611).",
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
+          },
+          {
+            "path": "factorial/verify_erdos404_depth16_hall_margin.py",
+            "locator": "Exact Hall replay",
+            "sha256": "c22ac129c0a96292a20ce4fe0e8db30f36c3dfec7161a3832dc9a9e6a36a05d0"
+          },
+          {
+            "path": "factorial/verify_erdos404_depth16_matched_transport_sweep.py",
+            "locator": "Literal physical masks and affine shift graph decoder",
+            "sha256": "d8fd73cd273f35f75c9465b36e8c00c9766fe7b6daa261812e425d7157dd6e2a"
+          },
+          {
+            "path": "factorial/erdos404_prime257_depth16_matched_transport_sweep.txt.xz",
+            "locator": "Exact-depth physical mask alternatives",
+            "sha256": "7b6d676276f08c2314735895a149198804e7f87db7df8a60b32690e7718a51ef"
+          },
+          {
+            "path": "factorial/erdos404_prime257_depth16_matched_transport_overdivisible_sweep.txt.xz",
+            "locator": "Overdivisible physical mask alternatives",
+            "sha256": "2561ddd47b8a2f58dd145f9be32fb7ae271e8f2c8c794b26c37cbae32bc2d59a"
+          },
+          {
+            "path": "factorial/verify_erdos404_depth16_matched_transport.py",
+            "locator": "Shared literal mask and derivative evaluator",
+            "sha256": "41e6e368ba9570b4ccd256dda52438efb628cc6cb2c466562c299117de877057"
+          },
+          {
+            "path": "factorial/erdos404_prime257_depth16_auxiliary_masks.txt",
+            "locator": "369 first-layer carry masks",
+            "sha256": "fcb6ad08ae69a7d37e2837162236e58c0d261d89b05a18bdad158c50a7932610"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-MATCHED-HALL-TWO-WITNESS-MOMENT",
+        "title": "Two compatible witnesses per carry give a moment bound on every Hall cut",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "A row law with common digit marginal v and centered two-witness quadratic norm at most theta bounds the mass of rows wholly contained in U by v(U)^2+theta v(U)(1-v(U)). Sorted column masses suffice for a fixed cut size. This is a sufficient estimate on actual row laws, not a growing-depth bound for them.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
+            "locator": "Proposition (Within-carry witness variance bounds every Hall cut).",
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "CERT-FACT-ERDOS404-DEPTH16-HALL-SPECTRAL",
+        "title": "Exact two-witness moment Hall replay for depth sixteen",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_computation",
+        "scope": "On all 1028 stored actual graphs three fixed column rescalings with row normalization yield a certified two-step spectral gap at least 205/1024. The resulting integer minimum middle-cut slack is at least 66 when the complement size is 3 through 254. Direct extreme cuts complete Hall without maxflow. Positive definiteness is certified by an exact integer diagonally dominant remainder.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
+            "locator": "Proposition (Two witness moments certify the middle Hall cuts in every depth-sixteen graph).",
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
+          },
+          {
+            "path": "factorial/verify_erdos404_depth16_hall_spectral.cpp",
+            "locator": "Exact Hall replay",
+            "sha256": "b7e130d7ec22c33c2a82653bf195ddbfab6a1418af05e768675e3308170308cb"
+          },
+          {
+            "path": "factorial/verify_erdos404_depth16_matched_transport_sweep.py",
+            "locator": "Literal physical masks and affine shift graph decoder",
+            "sha256": "d8fd73cd273f35f75c9465b36e8c00c9766fe7b6daa261812e425d7157dd6e2a"
+          },
+          {
+            "path": "factorial/erdos404_prime257_depth16_matched_transport_sweep.txt.xz",
+            "locator": "Exact-depth physical mask alternatives",
+            "sha256": "7b6d676276f08c2314735895a149198804e7f87db7df8a60b32690e7718a51ef"
+          },
+          {
+            "path": "factorial/erdos404_prime257_depth16_matched_transport_overdivisible_sweep.txt.xz",
+            "locator": "Overdivisible physical mask alternatives",
+            "sha256": "2561ddd47b8a2f58dd145f9be32fb7ae271e8f2c8c794b26c37cbae32bc2d59a"
+          },
+          {
+            "path": "factorial/verify_erdos404_depth16_matched_transport.py",
+            "locator": "Shared literal mask and derivative evaluator",
+            "sha256": "41e6e368ba9570b4ccd256dda52438efb628cc6cb2c466562c299117de877057"
+          },
+          {
+            "path": "factorial/erdos404_prime257_depth16_auxiliary_masks.txt",
+            "locator": "369 first-layer carry masks",
+            "sha256": "fcb6ad08ae69a7d37e2837162236e58c0d261d89b05a18bdad158c50a7932610"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-DOMINATED-MATCHED-CARRY-LAW",
+        "title": "Dominated carry reweighting retains the resultant moment scale",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "A new carry law at most Lambda times a fixed carry law can be matched uniformly precisely when every digit collection Z has original neighborhood mass at least |Z|/(p Lambda). A singleton lower bound delta suffices with Lambda=1/delta. The signed-box moment of order 2k incurs at most Lambda^(2k) loss, so p^(-O(r)) singleton mass would still preserve the first moment exponential scale of the exponential-width carry supply.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
+            "locator": "Proposition (A bounded change of the carry law preserves the resultant moment bounds).",
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-FACTORIAL-RESERVE-COSET-GROWTH",
+        "title": "A primitive factorial word forces coarse-fibre growth at all divisible boundaries",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "In the exponential schedule at 257 under the earlier robust covers, a depth-indexed 107-site reserve with cumulative charge at most 110 per layer gives a primitive fixed-cutoff word of length K<p^(0.03r) at sufficiently large r. Adjacent factors cancel the derivative, so the word works at all p^r-divisible boundaries. The disjoint legal singleton menu forces at least q_C/K labels with multiple predecessor lifts in every reserve coset of q_C coarse labels, and gives quantitative fibre growth. These are coset-averaged estimates.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
+            "locator": "Proposition (A short factorial word forces additional predecessor lifts in every reserve coset).",
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-POLYNOMIAL-WIDTH-SHARED-OLD-COSET",
+        "title": "Quadratic width caps place actual carry requests in one predecessor-start coset",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "Conditional on the width-specific earlier all-divisible and inherited-deletion covers including the unresolved depth-sixteen seed, at every r>=17 use admissible widths of order O_p(r^2). Resultant dissociation and a common guard yield at least 2^(0.08m) distinct compatible carries for m growing at least as r/log r, in the same old-start valuation coset, with a legal fixed low witness and retained prefix moments. There is no assertion of a directed witness edge or growing Hall bound.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
+            "locator": "Proposition (A polynomial width schedule puts the actual carries in one old start coset).",
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-TWO-PART-OLD-WITNESS-INJECTIVITY",
+        "title": "Two disjoint regions of actual predecessor witnesses distinguish all guarded carries",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "For polynomial widths, a fixed predecessor start and target, and positive sufficiently overdivisible boundaries with N=0 modulo p^F, every chosen matched witness law distinguishes distinct guarded carries even after restriction to either side of the stated cut at length Theta_p(W/log W). At exponential carry count both sides shatter Omega_p(m/log r) sites. This does not assert independent choices or last-digit support.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
+            "locator": "Proposition (At the zero specialization both parts of the matched predecessor distinguish the actual carries).",
+            "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
           }
         ],
         "independent_replay": false,
@@ -592075,7 +592317,7 @@
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
           "locator": "Proposition (Exact collision and coarse-coset averaging for matched residuals).",
-          "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec"
+          "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
         }
       },
       {
@@ -592089,7 +592331,7 @@
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
           "locator": "Proposition (Exact two-layer matched residual calibrations).",
-          "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec"
+          "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
         }
       },
       {
@@ -592105,7 +592347,7 @@
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
           "locator": "Proposition (Guarded carry strips have joint prefix moments).",
-          "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec"
+          "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
         }
       },
       {
@@ -593429,7 +593671,7 @@
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
           "locator": "Proposition (A transport bound for target-matched witness choices).",
-          "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec"
+          "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
         }
       },
       {
@@ -593443,7 +593685,7 @@
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
           "locator": "Proposition (Nearly full predecessor fibres can miss one prescribed digit with a small primitive spectrum).",
-          "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec"
+          "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
         }
       },
       {
@@ -593458,7 +593700,7 @@
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
           "locator": "Proposition (The old terminal window cannot connect distinct requested carry labels).",
-          "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec"
+          "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
         }
       },
       {
@@ -593472,7 +593714,7 @@
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
           "locator": "Proposition (Exact matched transport for two depth-sixteen targets).",
-          "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec"
+          "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
         }
       },
       {
@@ -593577,7 +593819,7 @@
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
           "locator": "Proposition (Adaptive matched transport across the final depth-sixteen boundary digit).",
-          "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec"
+          "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
         }
       },
       {
@@ -593593,7 +593835,7 @@
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
           "locator": "Proposition (Trimming a safe prefix preserves exponential carry supply and shortens the boundary period).",
-          "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec"
+          "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
         }
       },
       {
@@ -593608,7 +593850,7 @@
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
           "locator": "Proposition (Every old primitive alias has an aligned lift through the early intervening sites).",
-          "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec"
+          "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
         }
       },
       {
@@ -593689,6 +593931,112 @@
           "path": "plurality-stability/THREE_CELL_INDIVIDUAL_PHASE_BOUNDS.md",
           "sha256": "d8251d5a94ffe412f4f9e0239a786383d416a185daad8ce80bb4a3659a1c8fbe",
           "locator": "Exact angular phase exclusion with an adjoining six-slab receipt"
+        }
+      },
+      {
+        "id": "CERT-FACT-ERDOS404-DEPTH16-EXACT-HALL-MARGIN-ROUTE",
+        "premises": [
+          "FACT-ERDOS404-MATCHED-WITNESS-TRANSPORT",
+          "CERT-FACT-ERDOS404-DEPTH16-ADAPTIVE-WITNESS-SWEEP",
+          "CERT-FACT-ERDOS404-PRIME257-UNIFORM-EIGHT"
+        ],
+        "conclusion": "CERT-FACT-ERDOS404-DEPTH16-EXACT-HALL-MARGIN",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
+          "locator": "Proposition (The exact depth-sixteen Hall margin is 11/31611).",
+          "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
+        }
+      },
+      {
+        "id": "FACT-ERDOS404-MATCHED-HALL-TWO-WITNESS-MOMENT-ROUTE",
+        "premises": [
+          "FACT-ERDOS404-MATCHED-WITNESS-TRANSPORT"
+        ],
+        "conclusion": "FACT-ERDOS404-MATCHED-HALL-TWO-WITNESS-MOMENT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
+          "locator": "Proposition (Within-carry witness variance bounds every Hall cut).",
+          "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
+        }
+      },
+      {
+        "id": "CERT-FACT-ERDOS404-DEPTH16-HALL-SPECTRAL-ROUTE",
+        "premises": [
+          "FACT-ERDOS404-MATCHED-HALL-TWO-WITNESS-MOMENT",
+          "CERT-FACT-ERDOS404-DEPTH16-ADAPTIVE-WITNESS-SWEEP"
+        ],
+        "conclusion": "CERT-FACT-ERDOS404-DEPTH16-HALL-SPECTRAL",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
+          "locator": "Proposition (Two witness moments certify the middle Hall cuts in every depth-sixteen graph).",
+          "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
+        }
+      },
+      {
+        "id": "FACT-ERDOS404-DOMINATED-MATCHED-CARRY-LAW-ROUTE",
+        "premises": [
+          "FACT-ERDOS404-MATCHED-WITNESS-TRANSPORT",
+          "FACT-ERDOS404-RESULTANT-BRIDGE-HIGH-MOMENTS"
+        ],
+        "conclusion": "FACT-ERDOS404-DOMINATED-MATCHED-CARRY-LAW",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
+          "locator": "Proposition (A bounded change of the carry law preserves the resultant moment bounds).",
+          "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
+        }
+      },
+      {
+        "id": "FACT-ERDOS404-FACTORIAL-RESERVE-COSET-GROWTH-ROUTE",
+        "premises": [
+          "FACT-ERDOS404-EXPONENTIAL-FRESH-STRIP-COVER-WIDTHS",
+          "FACT-ERDOS404-INHERITED-TERMINAL-DELETION-BUDGET",
+          "FACT-ERDOS404-ORDINARY-ANCHOR-DELETIONS"
+        ],
+        "conclusion": "FACT-ERDOS404-FACTORIAL-RESERVE-COSET-GROWTH",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
+          "locator": "Proposition (A short factorial word forces additional predecessor lifts in every reserve coset).",
+          "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
+        }
+      },
+      {
+        "id": "FACT-ERDOS404-POLYNOMIAL-WIDTH-SHARED-OLD-COSET-ROUTE",
+        "premises": [
+          "FACT-ERDOS404-RESULTANT-BRIDGE-HIGH-MOMENTS",
+          "FACT-ERDOS404-INHERITED-TERMINAL-DELETION-BUDGET",
+          "FACT-ERDOS404-ORDINARY-ANCHOR-DELETIONS"
+        ],
+        "conclusion": "FACT-ERDOS404-POLYNOMIAL-WIDTH-SHARED-OLD-COSET",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
+          "locator": "Proposition (A polynomial width schedule puts the actual carries in one old start coset).",
+          "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
+        }
+      },
+      {
+        "id": "FACT-ERDOS404-TWO-PART-OLD-WITNESS-INJECTIVITY-ROUTE",
+        "premises": [
+          "FACT-ERDOS404-POLYNOMIAL-WIDTH-SHARED-OLD-COSET"
+        ],
+        "conclusion": "FACT-ERDOS404-TWO-PART-OLD-WITNESS-INJECTIVITY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
+          "locator": "Proposition (At the zero specialization both parts of the matched predecessor distinguish the actual carries).",
+          "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e"
         }
       }
     ],
@@ -938010,7 +938358,9 @@
           "role": "evidence",
           "claims": [
             "CERT-FACT-ERDOS404-DEPTH16-MATCHED-WITNESS-TRANSPORT",
-            "CERT-FACT-ERDOS404-DEPTH16-ADAPTIVE-WITNESS-SWEEP"
+            "CERT-FACT-ERDOS404-DEPTH16-ADAPTIVE-WITNESS-SWEEP",
+            "CERT-FACT-ERDOS404-DEPTH16-EXACT-HALL-MARGIN",
+            "CERT-FACT-ERDOS404-DEPTH16-HALL-SPECTRAL"
           ],
           "dependencies": [
             "CERT-FACT-ERDOS404-PRIME257-FIRST-SIXTEEN"
@@ -953003,7 +953353,7 @@
         },
         {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-          "sha256": "b00445e2ea70b811c8fee21cc251095636d11eb54024fd9aebb0c1cc0ed4fdec",
+          "sha256": "40a2f262ac4677b198dcbc1f1802e16fdfabcf143f2b6277b63d5c1bbcb5209e",
           "role": "proof",
           "claims": [
             "FACT-ERDOS404-MATCHED-RESIDUAL-COLLISION-COSET",
@@ -953016,7 +953366,14 @@
             "FACT-ERDOS404-FIXED-LAW-AFFINE-COLLISION-COST",
             "CERT-FACT-ERDOS404-DEPTH16-ADAPTIVE-WITNESS-SWEEP",
             "FACT-ERDOS404-SAFE-PREFIX-SHORTENED-BOUNDARY-PERIOD",
-            "FACT-ERDOS404-ALIGNED-EARLY-INTERVENING-LIFTS"
+            "FACT-ERDOS404-ALIGNED-EARLY-INTERVENING-LIFTS",
+            "CERT-FACT-ERDOS404-DEPTH16-EXACT-HALL-MARGIN",
+            "FACT-ERDOS404-MATCHED-HALL-TWO-WITNESS-MOMENT",
+            "CERT-FACT-ERDOS404-DEPTH16-HALL-SPECTRAL",
+            "FACT-ERDOS404-DOMINATED-MATCHED-CARRY-LAW",
+            "FACT-ERDOS404-FACTORIAL-RESERVE-COSET-GROWTH",
+            "FACT-ERDOS404-POLYNOMIAL-WIDTH-SHARED-OLD-COSET",
+            "FACT-ERDOS404-TWO-PART-OLD-WITNESS-INJECTIVITY"
           ],
           "dependencies": [],
           "gaps": [
@@ -953132,9 +953489,79 @@
                 "FACT-ERDOS404-ALIGNED-EARLY-INTERVENING-LIFTS"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (The exact depth-sixteen Hall margin is 11/31611).",
+              "kind": "proposition",
+              "line": 734,
+              "title": "Proposition (The exact depth-sixteen Hall margin is 11/31611).",
+              "nodes": [
+                "CERT-FACT-ERDOS404-DEPTH16-EXACT-HALL-MARGIN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Within-carry witness variance bounds every Hall cut).",
+              "kind": "proposition",
+              "line": 877,
+              "title": "Proposition (Within-carry witness variance bounds every Hall cut).",
+              "nodes": [
+                "FACT-ERDOS404-MATCHED-HALL-TWO-WITNESS-MOMENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Two witness moments certify the middle Hall cuts in every depth-sixteen graph).",
+              "kind": "proposition",
+              "line": 908,
+              "title": "Proposition (Two witness moments certify the middle Hall cuts in every depth-sixteen graph).",
+              "nodes": [
+                "CERT-FACT-ERDOS404-DEPTH16-HALL-SPECTRAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A bounded change of the carry law preserves the resultant moment bounds).",
+              "kind": "proposition",
+              "line": 963,
+              "title": "Proposition (A bounded change of the carry law preserves the resultant moment bounds).",
+              "nodes": [
+                "FACT-ERDOS404-DOMINATED-MATCHED-CARRY-LAW"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A short factorial word forces additional predecessor lifts in every reserve coset).",
+              "kind": "proposition",
+              "line": 1009,
+              "title": "Proposition (A short factorial word forces additional predecessor lifts in every reserve coset).",
+              "nodes": [
+                "FACT-ERDOS404-FACTORIAL-RESERVE-COSET-GROWTH"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A polynomial width schedule puts the actual carries in one old start coset).",
+              "kind": "proposition",
+              "line": 1208,
+              "title": "Proposition (A polynomial width schedule puts the actual carries in one old start coset).",
+              "nodes": [
+                "FACT-ERDOS404-POLYNOMIAL-WIDTH-SHARED-OLD-COSET"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (At the zero specialization both parts of the matched predecessor distinguish the actual carries).",
+              "kind": "proposition",
+              "line": 1475,
+              "title": "Proposition (At the zero specialization both parts of the matched predecessor distinguish the actual carries).",
+              "nodes": [
+                "FACT-ERDOS404-TWO-PART-OLD-WITNESS-INJECTIVITY"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "Carry and predecessor matching, conditional Fourier identities, adaptive physical witness transport, and exact limits on intervening mask laws."
+          "explanation": "Carry and predecessor matching, conditional Fourier identities, exact finite Hall replays and structural growing-depth support estimates."
         },
         {
           "path": "factorial/verify_erdos404_matched_residuals.cpp",
@@ -956462,7 +956889,9 @@
           "role": "evidence",
           "claims": [
             "CERT-FACT-ERDOS404-DEPTH16-MATCHED-WITNESS-TRANSPORT",
-            "CERT-FACT-ERDOS404-DEPTH16-ADAPTIVE-WITNESS-SWEEP"
+            "CERT-FACT-ERDOS404-DEPTH16-ADAPTIVE-WITNESS-SWEEP",
+            "CERT-FACT-ERDOS404-DEPTH16-EXACT-HALL-MARGIN",
+            "CERT-FACT-ERDOS404-DEPTH16-HALL-SPECTRAL"
           ],
           "dependencies": [],
           "gaps": [],
@@ -956711,22 +957140,26 @@
         },
         {
           "path": "factorial/verify_erdos404_depth16_matched_transport_sweep.py",
-          "sha256": "6fd8bec957d12a95cdcf99dae6a32671b64cf9c0de4f4d539abb7ca774456446",
+          "sha256": "d8fd73cd273f35f75c9465b36e8c00c9766fe7b6daa261812e425d7157dd6e2a",
           "role": "evidence",
           "claims": [
-            "CERT-FACT-ERDOS404-DEPTH16-ADAPTIVE-WITNESS-SWEEP"
+            "CERT-FACT-ERDOS404-DEPTH16-ADAPTIVE-WITNESS-SWEEP",
+            "CERT-FACT-ERDOS404-DEPTH16-EXACT-HALL-MARGIN",
+            "CERT-FACT-ERDOS404-DEPTH16-HALL-SPECTRAL"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
-          "explanation": "Literal factorial and affine-shift replay with exact integer transport and checked fixed-law lower bounds."
+          "explanation": "Literal factorial, affine-shift and compatible graph reconstruction with integer transport."
         },
         {
           "path": "factorial/erdos404_prime257_depth16_matched_transport_sweep.txt.xz",
           "sha256": "7b6d676276f08c2314735895a149198804e7f87db7df8a60b32690e7718a51ef",
           "role": "evidence",
           "claims": [
-            "CERT-FACT-ERDOS404-DEPTH16-ADAPTIVE-WITNESS-SWEEP"
+            "CERT-FACT-ERDOS404-DEPTH16-ADAPTIVE-WITNESS-SWEEP",
+            "CERT-FACT-ERDOS404-DEPTH16-EXACT-HALL-MARGIN",
+            "CERT-FACT-ERDOS404-DEPTH16-HALL-SPECTRAL"
           ],
           "dependencies": [],
           "gaps": [],
@@ -956738,7 +957171,9 @@
           "sha256": "2561ddd47b8a2f58dd145f9be32fb7ae271e8f2c8c794b26c37cbae32bc2d59a",
           "role": "evidence",
           "claims": [
-            "CERT-FACT-ERDOS404-DEPTH16-ADAPTIVE-WITNESS-SWEEP"
+            "CERT-FACT-ERDOS404-DEPTH16-ADAPTIVE-WITNESS-SWEEP",
+            "CERT-FACT-ERDOS404-DEPTH16-EXACT-HALL-MARGIN",
+            "CERT-FACT-ERDOS404-DEPTH16-HALL-SPECTRAL"
           ],
           "dependencies": [],
           "gaps": [],
@@ -956952,6 +957387,30 @@
           ],
           "statements": [],
           "explanation": "Exact angular phase exclusion with an adjoining six-slab receipt."
+        },
+        {
+          "path": "factorial/verify_erdos404_depth16_hall_margin.py",
+          "sha256": "c22ac129c0a96292a20ce4fe0e8db30f36c3dfec7161a3832dc9a9e6a36a05d0",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-DEPTH16-EXACT-HALL-MARGIN"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact residual-connectivity margins, edge sensitivity, and literal signed terminal word arithmetic."
+        },
+        {
+          "path": "factorial/verify_erdos404_depth16_hall_spectral.cpp",
+          "sha256": "b7e130d7ec22c33c2a82653bf195ddbfab6a1418af05e768675e3308170308cb",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-DEPTH16-HALL-SPECTRAL"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact integer matrix and all-cardinality Hall test on decoded physical witness graphs."
         }
       ]
     },

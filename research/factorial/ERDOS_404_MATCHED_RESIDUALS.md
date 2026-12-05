@@ -729,3 +729,806 @@ Pointwise contraction on that entire early interval
 cannot give a strict uniform loss on every lift.
 The weight the later witnesses assign to these
 aligned lifts remains an open estimate.
+
+## Hall margins of actual depth-sixteen graphs
+
+**Proposition (The exact depth-sixteen Hall margin is 11/31611).**
+In the 1,028 graphs of the adaptive sweep above,
+let \(X\) be the 369 physical carry rows and
+let \(\Gamma(Z)\) be the rows incident to at
+least one digit in \(Z\). For every nonempty
+proper \(Z\subset\mathbb F_{257}\),
+\[
+                   257|\Gamma(Z)|-369|Z|\ge33 .
+\]
+Equality occurs at \(N=257^{16}+140\cdot257^{20}\),
+normalized target \(T=0\), for digits \(224,237\).
+Their neighborhoods, with rows indexed from zero,
+are \(\{284,358\}\) and \(\{145,284\}\).
+Thus for the specified uniform marginals the
+minimum probability margin is \(33/(257\cdot369)
+=11/31611\).
+
+The [exact replay](verify_erdos404_depth16_hall_margin.py)
+reconstructs the legal edges from the physical
+mask decoder. Use one saturated integer transport
+with row totals \(p\) and digit totals \(n=369\).
+In its internal residual graph keep all forward
+row-to-digit support edges. Keep each reverse
+digit-to-row edge carrying at least 33 units.
+The replay checks that all digits can reach one
+another. For any cut specified by \(Z\), place
+its neighboring rows on the side of \(Z\).
+There is no forward support edge entering that
+side from a row outside \(\Gamma(Z)\).
+An entering path from a digit outside \(Z\) to
+one inside must therefore enter on a reverse
+edge of capacity at least 33. The sum of the
+entering reverse capacities is exactly
+\(p|\Gamma(Z)|-n|Z|\), by conservation of the
+saturated transport. The checked equality cut
+establishes sharpness.
+
+On these unchanged graphs any combined
+total-variation perturbation of the original
+carry and digit marginals of at most \(11/31611\)
+preserves Hall. The perturbation changes the
+slack of each cut by at most that amount.
+Support deletions can have a larger effect.
+At the equality case, deleting the edge from
+row 358 to digit 224 leaves every row and
+digit represented but gives slack \(-224\).
+Across the full sweep the replay finds
+2,396 single-edge deletions in 708 graphs
+that violate a singleton Hall cut while keeping
+every vertex represented. These are deletions
+of allowed pairs from the stored graphs.
+
+The same marginals and margins transfer to
+\(2p^{13}\) coarse labels at each of the 514
+tested boundary classes by independent low
+anchors. In the first five layers the nine
+ordinary anchor sites per layer fill the first
+five digits. The unused final layer supplies
+the independent [eight-digit cover](ERDOS_404_DENSE_PRIMARY_FIBRES.md#one-layer-tests-at-other-primes),
+in units of valuation five. Hence one can
+choose a fixed anchor mask for each low label
+modulo \(p^{13}\). Adding it translates both
+verified coarse labels and uniformly permutes
+their fine digits, leaving the transport graph
+unchanged up to that permutation. The two
+labels are distinct modulo \(p^{20}\), since
+their difference is \(p^{13}U10^{10}\) in
+the stored units. These labels constitute
+a specified collection of matched graphs
+within the earlier covered progressions.
+
+The unused terminal sites \(N-20,\ldots,N-1\)
+give a further finite amplification. Write
+\(w_d=(N-d)!/(N-6p)!\) for their weights. The
+ratios \(w_{20-i}/w_{20}\) are congruent to
+\((-1)^i19!/(19-i)!\) modulo \(p^{16}\).
+The integer identity
+\[
+  p^8=\sum_{i=0}^{19} b_i\,\frac{19!}{(19-i)!}
+\]
+holds with
+\[
+ (b_i)=(-40,-43,-47,-58,-44,-51,-48,-55,-53,-55,
+          -53,-53,-58,-58,-55,56,58,58,58,58).
+\]
+Put \(c_i=(-1)^ib_i\). For \(1\le j\le58\) let
+\(A_j\) be the spare mask on sites \(c_i\ge j\)
+and \(B_j\) the mask on sites \(c_i\le-j\).
+The 58 steps \(A_j-B_j\), interpreted as
+differences of values, form a closed walk on
+the low labels modulo \(p^{13}\), with full
+increment \(p^8w_{20}\bmod p^{20}\).
+Each \(A_j,B_j\) is a legal alternative and the
+walk is used only in the proof.
+
+For each low label \(b\), let \(L(b)\) be its
+fixed anchor witness as above. Write \(D_b\)
+for its coarse lifts modulo \(p^{20}\) available
+as \(L(b-s)+s\) for the spare masks \(s\)
+including zero. Put \(\delta=p^{13}U10^{10}\),
+the difference between the two primary fibres.
+If \(D_b\cup(D_b+\delta)\) has at most three
+points, then \(D_b\) is a singleton or two
+\(\delta\)-adjacent points. Indeed \(\delta\)
+has order \(p^7>3\), so a nonempty support
+of at most three points cannot be invariant.
+For a step from \(b\) to \(b+A_j-B_j\), the
+same low witness \(L(b-B_j)\), lifted by
+\(B_j\) or \(A_j\), gives lifts in both rows
+with relative difference \(A_j-B_j\).
+If the two rows each give at most three
+coarse fibres, these lifts differ from their
+respective \(L\) values by \(0,\delta\) or
+\(-\delta\). Telescoping along a translate of
+the walk confined to such rows gives
+\(p^8w_{20}=k\delta\bmod p^{20}\) with
+\(|k|\le116\). But the ratio after division
+by \(p^{13}\) is
+\[
+ \frac{\prod_{d=20}^{3p-1}(-d)}{p^2}\,
+          (10^{10})^{-1}
+       \equiv 22631234867143585 \pmod{p^7}.
+\]
+It is farther than 116 from zero modulo
+\(p^7\). The ratio agrees at every actual
+\(p^{16}\)-divisible boundary by reducing
+the product before division by \(p^2\).
+Every translate of the walk therefore
+visits a low row yielding at least four
+complete coarse fibres. Counting translates
+gives at least \(\lceil p^{13}/58\rceil\)
+such rows. Thus the stored matched laws
+and the independent low anchors and
+spares certify at least
+\(2p^{13}+2\lceil p^{13}/58\rceil\) coarse
+fibres in each tested boundary class.
+
+~~~sh
+python3 research/factorial/verify_erdos404_depth16_hall_margin.py
+~~~
+
+## Certifying Hall from two witness moments
+
+**Proposition (Within-carry witness variance bounds every Hall cut).**
+Take a reference law \(P_x\) with full support on
+the legal digit neighbors of each carry \(x\) of mass
+\(\eta(x)\). Write \(v=\sum_x\eta(x)P_x\) for the digit
+marginal and \(C=\sum_x\eta(x)P_xP_x^{\mathsf T}\)
+for the joint law of two independent digits conditional
+on the same carry. Suppose \(0\le\theta<1\) and for every
+real \(f\) with \(v^{\mathsf T} f=0\),
+\[
+         f^{\mathsf T}C f\ \le\
+                \theta\sum_z v_z f(z)^2.
+\]
+For a set \(U\) of digits the carry mass all of whose
+neighbors lie in \(U\) is at most
+\[
+             v(U)^2+\theta v(U)(1-v(U)).
+\]
+Indeed that carry mass is at most
+\(\sum_x\eta(x)P_x(U)^2\); apply the quadratic
+bound to \(f=1_U-v(U)\). The right side
+increases with \(v(U)\). It can be bounded for
+all \(U\) of any size by the sum of that many
+largest column masses. To certify Hall, bound the
+mass wholly contained in \(U\) by \(|U|/p\) and
+take complements. For \(n\) equally weighted
+carries it suffices to obtain a strict upper
+bound less than \((\lfloor n|U|/p\rfloor+1)/n\).
+The estimate uses the two compatible witnesses
+on each individual carry, without requiring the
+reference law to have uniform marginal.
+
+**Proposition (Two witness moments certify the middle Hall cuts in every depth-sixteen graph).**
+For the 1,028 graphs of the depth-sixteen sweep,
+three column rescalings with row normalization
+give a legal reference law with
+\(\theta=819/1024\) in the preceding inequality.
+The sorted-column bound certifies integer cut
+slack at least 66 when the complement of the
+tested digit set has size 3 through 254.
+Direct neighborhood counts certify the four
+extreme sizes, yielding a Hall verification
+without constructing a transport.
+
+The [exact replay](verify_erdos404_depth16_hall_spectral.cpp)
+takes the physical graph from the shared factorial
+decoder. Write \(n=369\), \(L=2^{20}\), and use
+nonnegative integer row weights \(A_{xz}\) of
+sum \(L\) on their legal edges. Start with equal
+rounded weights. Three times divide the weights
+in each column by its column mass using a
+\(2^{32}\) numerator scale and rounding down,
+then restore each row to \(L\) by floor division
+and distributing its remainder in digit order.
+All tested legal weights stay positive.
+If \(d\) is the vector of final integer column
+masses, the replay verifies positive definiteness
+of
+\[
+       K=819 n L\,\operatorname{diag}(d)
+                  +1024(dd^{\mathsf T}-n A^{\mathsf T}A).
+\]
+Dividing by \(1024(nL)^2\) gives
+\(\theta\operatorname{diag}(v)-C+vv^{\mathsf T}\),
+which proves the required bound on the centered
+subspace. The approximate Cholesky step only
+proposes a matrix \(T/2^{23}\) with integral \(T\)
+for a scaled matrix \(2^{-e}K\).
+The exact residual after subtracting
+\(TT^{\mathsf T}/2^{46}\) is strictly diagonally
+dominant with positive diagonal. This proves
+positivity by the quadratic form, irrespective
+of floating-point rounding in the proposal.
+The cut bounds use integer comparisons of the
+sorted column sums. For the extremes, the
+minimum row degree is two, every pair of digits
+contains at most two complete row supports,
+and singleton and pair digit neighborhoods have
+sizes at least two and three respectively.
+
+~~~sh
+g++ -std=c++20 -O3 -fopenmp research/factorial/verify_erdos404_depth16_hall_spectral.cpp -o /tmp/erdos404-hall-spectral
+python3 research/factorial/verify_erdos404_depth16_matched_transport_sweep.py --graphs | /tmp/erdos404-hall-spectral
+~~~
+
+## Retaining matched carries with bounded loss of mass
+
+**Proposition (A bounded change of the carry law preserves the resultant moment bounds).**
+For the target-matched graph let \(\eta\) be the original
+law on physical carries. Fix \(\Lambda\ge1\). There is
+a carry law \(\widetilde\eta\le\Lambda\eta\) and a legal
+matched law with uniform fine digit if and only if
+\[
+           \eta(\{x:D_x\cap Z\ne\varnothing\})
+                     \ \ge\ |Z|/(p\Lambda)
+                   \qquad(Z\subseteq\mathbb F_p).
+\]
+In particular a lower bound \(\delta>0\) on the carry
+mass incident to every individual digit suffices with
+\(\Lambda=1/\delta\).
+
+Use the transport network above with source
+capacities \(\Lambda\eta(x)\) and digit capacities
+\(1/p\). Every digit capacity is filled exactly
+when each cut with digit set \(Z\) on the sink
+side has capacity at least one, which gives
+the stated inequality. The masses used on the
+source edges form \(\widetilde\eta\). For the
+singleton version, every nonempty \(Z\) has
+neighborhood mass at least \(\delta\), and
+\(|Z|/p\le1\).
+
+Under the signed-box dissociation hypotheses,
+the bound on the \(2k\)-th carry moment on
+each valid frequency-prefix class increases by
+at most \(\Lambda^{2k}\) under this change.
+Indeed orthogonality leaves only pairs of
+\(k\)-tuples with identical physical site
+counts. Each surviving phase is one, and
+the mass of each pair of tuples increases
+by at most \(\Lambda^{2k}\). On the exponential
+width schedule, if the original law uses \(\ell=\Omega_p(m)\)
+independent guarded bits, the first squared
+moment bound \(2^{-\ell}\) remains
+\(\exp(-\Omega_p(m))\) for
+\(\Lambda=p^{O(r)}\). Thus a singleton
+neighborhood estimate on the scale \(p^{-O(r)}\)
+would suffice for balancing without giving up
+the resultant first-moment scale. This does
+not supply that estimate for actual witnesses.
+
+## Extra lifts from actual reserve sites
+
+**Proposition (A short factorial word forces additional predecessor lifts in every reserve coset).**
+At \(p=257\) use the exponential width schedule,
+the safe carry cut \(E\) and the earlier
+all-divisible covers with inherited deletions.
+For all sufficiently large \(r\) there is a
+depth-indexed reserve of 107 actual sites,
+at most two per ordinary layer at each depth,
+with cumulative charge at most 110 per layer
+over the depths. They avoid the frozen base tail,
+the protected interior windows and the inherited
+deletions. In \(E!\) units put
+\[
+ e_*=J(N-1)-J(E),\qquad q=p^{e_*+r-1},
+ \qquad G=\mathbb Z/(pq)\mathbb Z .
+\]
+An integer word of length \(K<p^{0.03r}\)
+on their weights generates the fine kernel
+\(qG\), uniformly at every \(p^r\)-divisible
+boundary. The legal reserve menu uses zero
+or one site. The integer word serves in the
+proof of growth.
+
+Let \(A_{\rm old}\) be any legal predecessor
+support on the complement of the pool that
+covers modulo \(q\). In each coset of the
+subgroup containing the reserve weights and
+specified below, adjoining the menu increases
+its size by at least the number of incomplete
+fibres in that coset divided by \(K\).
+The number of singleton fibres is multiplied
+by at most \(1-1/K\). In particular, if the
+coset contains \(q_C\) coarse labels, the enlarged
+support has at least \(q_C/K\) labels with two
+or more predecessor lifts there.
+
+Enumerate the ordinary \(p\)-site layers in
+increasing reverse distance, omitting the frozen
+depth-fifteen tail and all reserved interior
+windows. These exclusions are fixed by the
+reverse endpoint valuations for endpoints at
+positive distance less than \(p^r\). For each
+depth \(r\) and \(0\le j\le70\) set the ideal
+layer index
+\[
+       I_{r,j}=\left\lfloor
+         0.982r+\frac{2jr}{70p\log_p r}
+                    \right\rfloor .
+\]
+For \(35\le j\le70\) the request has charge two
+for adjacent sites. The other requests have
+charge one. Start the schedule above an absolute
+threshold. Assign the requests in order of ideal
+index to available layers, processing at most
+110 units of charge per layer and preserving
+this order. Each request is assigned to its
+ideal layer or the next. To prove this, fix any
+interval of \(u\) ideal layers. The function
+inside the floor increases by at least \(0.982\)
+per depth at fixed \(j\), so the total weight
+of requests in that interval is at most
+\((107/0.982)u+107\). If a request at ideal
+layer \(\ell\) remains after processing
+\(\ell+1\), consider the uninterrupted queue
+ending there, starting at layer \(a\).
+Every layer from \(a\) to \(\ell+1\) processes
+at least 109 units of charge before the
+request could be placed, since a pending
+request has weight at most two. All those
+processed requests have ideal indices in
+\([a,\ell]\). With \(u=\ell-a+1\) this
+contradicts
+\[
+                   109(u+1)>(107/0.982)u+107 .
+\]
+For sufficiently large \(r\) the ideal gaps
+within each depth tend to infinity. Thus no
+actual layer is used for two different
+requests of the same depth. At a paired
+layer there are at least 145 surviving
+sites under the 112 deletion budget.
+An adjacent-free subset of 257 sites has
+at most 129, so two adjacent survivors
+can be chosen. Use the earlier site of a
+pair as the principal site. The predecessor
+call excludes the entire reserve, with unit
+or double charge in each selected layer.
+The 110 cumulative charges leave two
+further charges within the 112 budget for
+the carry construction.
+
+The omitted length in any aligned interval
+of length \(u\) in \([0,2pr]\) at reverse
+distance is \(u/100+O_p(r^{\log_p4}+1)\)
+as an upper bound. Count the endpoints
+whose reserved windows meet that interval.
+At depth \(j\) there are at most \(u/p^j+3\),
+and only \(j\le\log_p(2pr)\) occur. The
+density sum is less than \(1/100\), and the
+sum of the relevant caps gives the error
+term. The error is \(o(r/\log_p r)\) and
+the frozen tail contributes only \(15p\).
+Consequently all selected sites have reverse
+distance \(O_p(r)\), lie after \(E\) and
+inside the prior maximum width for large \(r\).
+Write \(d_0>\cdots>d_{70}\) for the reverse
+distances of the principal sites, using
+index \(N-1-d_j\). With \(d=J(d_0)\), the
+count just proved gives \(d<0.998r\), since
+\[
+                d_0\le
+                   \left(\frac{0.982p}{0.99}+o(1)\right)r .
+\]
+All \(d_j\) exceed \(r\). Each consecutive
+gap is at most
+\((2/(70\cdot0.99)+o(1))r/\log_p r\),
+using the ideal gap, the one-layer scheduling
+error and the omitted-length estimate.
+The first 35 gaps have total at least
+\(r/\log_p r-O(p)\), and all 70 have
+total at least \(2r/\log_p r-O(p)\).
+
+Normalize at the earliest principal site.
+Let \(P_j(N)\) be the principal weight in
+these units, so its negative specialization
+has absolute value \(a_j=d_0!/d_j!\), with
+\(a_0=1\). Each integer radix \(a_{j+1}/a_j\)
+has base \(p\) logarithm at most \(0.0293r\)
+for sufficiently large \(r\), by the upper gap
+bound and \(d_0=O_p(r)\). The lower gap
+sums and \(d_j>r\) give
+\[
+                          a_{35}>p^d,\qquad
+                          a_{70}>p^{d+r-1}.
+\]
+Expand \(p^{d+r-1}\) in the full radices
+and insert the specialization signs. This
+gives a word in the \(P_j\) with that
+constant value and all coefficients of
+magnitude at most \(p^{0.0293r}\).
+Let \(b\) be its derivative at zero.
+Expand the centered representative of
+\(-b\bmod p^d\), with signs, in the first
+35 radices. The resulting coefficients
+express it as a sum of the \(P_j(0)\)
+for \(j<35\). For each such \(j\), the
+adjacent partner of \(P_j\) has weight
+\((N-d_j)P_j\). That weight plus
+\(d_jP_j\) is exactly \(NP_j\), with
+constant zero and derivative \(P_j(0)\).
+Use the derivative coefficients on these
+adjacent words. The corrected word has
+constant \(p^{d+r-1}\) and derivative
+divisible by \(p^d\). Terms of order
+at least two vanish modulo \(p^{d+r}\)
+at every \(p^r\)-divisible \(N\) since
+\(d<r\). Thus the valuation after returning
+to \(E!\) units is \(e_*+r-1\).
+The total absolute coefficient sum, including
+the multiplication by \(d_j=O_p(r)\), is
+\(O_p(rp^{0.0293r})<p^{0.03r}\).
+This argument includes overdivisible boundaries.
+
+For the growth proof take the subgroup
+\(G_0=p^{e_*-J(d_0)}G\); each coset has
+\(q_C=p^{r-1+J(d_0)}\) coarse labels.
+Write \(S\) for the legal menu, \(D=A_{\rm old}+S\),
+and \(\Delta=|D\cap C|-|A_{\rm old}\cap C|\) in a
+coset \(C\) of \(G_0\).
+Both \(A_{\rm old}\cap C\) and its translate
+by any reserve weight are in \(D\cap C\);
+their symmetric difference has size at most
+\(2\Delta\). The same bound holds for
+translation by the negative weight. The
+triangle inequality along the word bounds
+the difference after translation by \(g\)
+by \(2K\Delta\). Each incomplete fibre was
+nonempty and is a proper subset of a
+\(p\)-cycle under \(g\), so contributes at
+least two to that difference.
+
+For singleton fibres let \(L_A,L_D\) be
+the sets of their sole elements in \(C\) for
+\(A_{\rm old},D\) respectively.
+Since \(A_{\rm old}\) covers every coarse
+label, \(L_D\subset L_A\cap(L_A+w)\) for
+each reserve weight \(w\). The same
+triangle argument now gives
+\(|L_A\mathbin{\triangle}(L_A+g)|
+ \le2K(|L_A|-|L_D|)\).
+The left side is \(2|L_A|\), since \(g\)
+preserves each coarse label and changes
+its fine digit. This proves the claimed
+singleton contraction. The resulting
+counts average over entire reserve cosets,
+and do not bound the carry mass incident
+to a prescribed digit.
+
+## Polynomial widths with carries in the old start coset
+
+**Proposition (A polynomial width schedule puts the actual carries in one old start coset).**
+Set \(p=257\). Keep \(U_j=pj\) for
+\(j\le15\), put \(U_{16}=p^6\), and for \(r\ge17\) set
+\[
+ \begin{split}
+ s_r&=\max\{s\ge1: 4p(s+2)p^{2s}\le U_{r-1}\},\\
+ P_r&=p^{s_r},\qquad m_r=\lfloor P_r/2\rfloor,\\
+ W^-_r&=(\lceil U_{r-1}/P_r\rceil+1)P_r,\qquad
+ W^+_r=W^-_r+P_r,\qquad U_r=W^+_r .
+ \end{split}
+\]
+Assume the earlier all-divisible local covers with
+these width caps, at the same-endpoint depth under the
+inherited deletion guarantee and at smaller exact interior
+depths with empty inherited deletions. The earlier local cover at this endpoint may
+choose either of its admissible widths for the given
+boundary and inherited exclusions, with coverage at
+that width for every target.
+For each \(r\ge17\) and every \(N>0\)
+with \(p^r\mid N\), the two candidate starts are safe
+with respect to all smaller interior reservations.
+One of the candidate widths has a family of at least
+\(2^{0.08m_r}\) legal prefix masks with the following
+properties.
+
+Let \(A=N-W\) be the chosen start, let \(E\) be a safe
+grid cut in the last \(m_r/20\) sites of its first
+\(m_r\) sites, and let \(B'\) be either admissible start
+of the depth-\((r-1)\) window at the same \(N\) when
+\(r\ge18\). At \(r=17\) use the base start \(B'=N-p^6\)
+for the assumed full support in the depth-sixteen cap.
+The variable parts of the prefix masks are before \(E\)
+and have one common normalized residue modulo
+\(p^{J(B')-J(A)}\). For any target, a single additional
+anchor mask in \([A,B')\), disjoint from all the variable
+sites, pays the remaining low digits to that precision.
+The distinct resulting carries in \(B'!\) units have
+distinct labels through the coarse precision of the
+depth-\((r-1)\) step, and an earlier witness supported
+on \([B',N)\) can be selected independently of the
+prefix sites. The same guard class works at either
+admissible \(B'\), with the fixed anchor adjusted to
+the selected cut and target. One can further retain
+\(\Omega(m_r)\) independent shattered bits and the
+signed-box prefix moments described below.
+The cumulative inherited and current charge on each
+ordinary layer is assumed at most 112, and all charged
+sites avoid the protected interior windows.
+The depth-sixteen inherited-deletion cover in
+the seed width is a hypothesis.
+
+**Growth of the widths.**
+The set defining \(s_r\) contains 2 at the seed and
+thereafter, since \(16p^5<p^6\).
+The \(P_r\) are nondecreasing. Write \(U=U_{r-1}\),
+\(P=P_r\), and \(m=m_r\). Both widths are aligned
+modulo \(P\), and
+\[
+    P\le W^-_r-U<2P,\qquad 2P\le U_r-U<3P .
+\]
+Since \(P\le\sqrt U\),
+\(\sqrt{U_r}\le\sqrt U+3/2\), so \(U_r=O_p(r^2)\).
+Maximality of \(s_r\) gives
+\(P\gg_p\sqrt{U/(1+\log r)}\).
+The increments of \(\sqrt U\) are therefore
+\(\gg_p1/\sqrt{\log r}\), giving
+\(U_r\gg_p r^2/\log r\) and \(m_r\gg_p r/\log r\).
+The explicit upper bound \(U_j\le(p^3+1.5j)^2\le2p^6j^2\)
+for \(j\ge16\) gives \(U_r<p^{r-1}\) for every \(r\ge17\)
+by comparison at 17 and monotonicity of \(p^{r-1}/r^2\).
+It also gives \(U_j<p^j/j^4\) for every \(j\ge16\), by
+comparison at 16 and monotonicity of \(p^j/j^6\). Hence
+\[
+  \sum_{j\ge2}U_j/p^j
+  \le \sum_{j=2}^{15}j/p^{j-1}+\sum_{j=16}^\infty j^{-4}<1/100.
+\]
+
+**Safe starts and cuts.**
+For either candidate \(A=N-W\), alignment
+\(p^{s_r}\mid A\) holds since \(P\mid W\) and
+\(s_r<r\). An interior endpoint \(Y=N-d\),
+\(0<d<W<p^{r-1}\), has exact depth \(v_p(d)\),
+even when \(v_p(N)>r\). Reserve \([Y-U_j,Y)\)
+at each such exact depth \(j\ge2\).
+A reservation ending strictly after \(A\) at depth
+\(j<s_r\) cannot cross \(A\), because the endpoint
+distance from \(A\) is at least \(p^j>U_j\).
+For \(j\ge s_r\) the endpoint distance is at least
+\(P\). In every case \(U_j<P/2\), as follows. Put
+\(a=\lfloor\log_p W\rfloor\), so \(j\le a\), and
+\(U\ge p^a/2\) since \(W\le U+3\sqrt U\le2U\).
+If \(a\le15\) then \(U_a\le15p<P/2\), using
+\(P\ge p^2\). If \(16\le a\le63\) then
+\(s_r\ge\lfloor a/2\rfloor-1\), because its
+threshold inequality follows from
+\(8(\lfloor a/2\rfloor+1)\le p\). Here \(P\ge p^7\)
+and \(U_a\le(p^3+95)^2<P/2\). If \(a\ge64\),
+put \(k=\lfloor a/3\rfloor\ge21\). Since
+\(8(k+2)\le p^{k-1}\le p^{a-2k-1}\), we have
+\(s_r\ge k\). Also \(U_a\le2p^6a^2<p^k/2\), by
+\(a\le3k+2\) and comparison at \(k=21\).
+This proves the high-depth reservations miss the
+first \(m\) sites and do not cross \(A\).
+The same argument at depth \(r-1\) makes its two
+candidate starts safe for their own smaller interior
+windows. For the seed start \(N-p^6\), the interior
+depths are at most five, and their endpoint distances
+from that aligned start are at least \(p^j>U_j\).
+
+Only depths \(2\le j<s_r\) can protect sites in the
+first \(m\) positions. Their caps sum to less than
+\(0.001m\). At \(s_r=2\) the sum is empty.
+For \(3\le s_r\le16\) its ratio to \(m\) is at most
+\(ps_r^2/(p^{s_r}-1)\), decreasing from less than
+\(0.001\) at three. For \(s_r\ge17\) use
+\(119p+2p^6s_r^3\), again giving the ratio below
+\(0.001\). In any interval of length \(u\) in the
+first \(m\) sites the total protected length is at
+most
+\[
+        u/100+2\sum_{2\le j<s_r}U_j < u/100+0.002m
+\]
+by counting possible endpoints within distance
+\(u+U_j\) at each depth. Protected starts and ends
+are on the \(p\)-grid. Since \(m\ge33024\), the
+last \(m/20\) positions have a safe grid cut \(E\)
+and more than \(0.938m\) sites before \(E\) lie in
+unprotected whole ordinary layers. Both widths
+exceed \(U+m\), so \(E<N-U\le B'\).
+
+**Two-width signed-box comparison.**
+Put \(H_0=\lfloor P/16\rfloor\),
+\(F_i=J(W_i-1)+r\) and
+\(g=\lceil\min_i F_i/2\rceil\).
+If both candidates have nonzero signed relations at
+degree \(<m\) modulo \(p^g\), with coefficient
+magnitudes at most \(H_0\), use their difference
+polynomials
+\[
+       Q_i(X)=\sum_{j<m} c_{ij}
+                   \prod_{l=1}^j(X-W_i+l).
+\]
+Nonzero constants cannot be relations.
+Every complex root is within \(H_0+1\) of some
+\(W_i-l\), by dividing by the largest product
+and geometric dominance. The two root regions
+are disjoint because
+\(m+2(H_0+1)<P\).
+The integer resultant is nonzero and is divisible
+by \(p^g\) since both polynomials vanish modulo
+\(p^g\) at \(N\). At a root of one polynomial each
+factor of the other is bounded by \(2P\).
+The evaluation of that other polynomial is at most
+\(2H_0(2P)^{m-1}\). With the leading coefficient
+also at most \(H_0\),
+\[
+ \log_p |\operatorname{Res}|
+   \le (m^2+2m)(s_r+1) \le P^2(s_r+2)
+   \le U/(4p) < g .
+\]
+The last comparison follows already from counting
+multiples of \(p\) up to \(W_i-1\ge U\). This
+contradiction selects a good width for the actual
+boundary and the whole signed box.
+
+**A common guard and one filling mask.**
+In each unprotected layer before \(E\) reserve 97
+undeleted sites for free bits. With up to 112
+charged sites there are at least 48 other sites
+for ordinary digit correction, by the established
+209-deletion cover. Write \(n\) for the free bit
+count, so \(n\ge0.34m\). Since the earlier
+smaller width differs from \(U\) by \(P_{r-1}\le P\)
+when \(r\ge18\), both old starts satisfy \(0<B'-A\le4P\).
+This bound also holds at the fixed seed start.
+Let \(B_*\) be the later of them and
+\(D_*=J(B_*)-J(A)\). The reverse valuation identity
+and Legendre give
+\[
+ D_*\le4P/(p-1)+a+1.
+\]
+Maximality of \(s_r\) gives \(W<5p(s_r+3)p^{2s_r+2}\), so
+\(a+1\le3s_r+6\). With \(s_r\ge2\), \(m=(P-1)/2\),
+and \(\log_2p<8.01\), the preceding bound gives
+\(D_*\log_2p\le0.26m\).
+Among the \(2^n\) free masks choose a largest
+common residue class modulo \(p^{D_*}\) in
+\(A!\) units. It has at least \(2^{0.08m}\)
+masks, or at least \(2^{0.23n}\) by
+\(D_*\log_2p/n\le0.26/0.34\).
+It fixes their contribution modulo
+\(p^{d'}\) for either \(d'=J(B')-J(A)\).
+
+The low cover in \([A,B')\) after excluding all
+the free bits and the inherited sites follows
+by the usual strong induction along valuation
+endpoints. At an ordinary outgoing digit at least 48 sites
+survive. A layer reserved for a later endpoint
+has all its sites available if used at such an
+ordinary step. At a
+larger outgoing jump of exact depth \(j\)
+use its full earlier cover in its protected
+interval inside \([A,B')\), paying the lower
+digits up to its actual start first. These
+intervals do not cross \(A\); the free site
+and inherited exclusions miss them. For the
+endpoint \(B'\) itself any outgoing jump ends
+at \(B'\), and its entire protected interval
+likewise lies before \(B'\). No site at \(B'\)
+or later is required for this low cover.
+Thus choose one fixed anchor mask filling
+the target minus the common free residue
+through \(d'\). This can be done after the
+actual earlier start \(B'\) and any exclusions
+in its window have been selected.
+
+Distinct free masks differ only in the first
+\(m\) sites, so their differences have
+valuation below \(g\) in \(A!\) units.
+They are all divisible by \(p^{d'}\).
+After paying \(d'\) and dividing by \(B'!/A!\),
+they remain distinct modulo \(p^{g-d'}\) in
+\(B'!\) units. Here \(d'=O(P)=o(g)\) and
+\(g-d'\le F-d'-1\), the old coarse exponent.
+An earlier witness on the chosen \([B',N)\)
+is disjoint from all the active prefix
+masks, and can be found for every requested
+coarse label using the earlier all-divisible
+depth and the assumed exclusions.
+
+The class has a shattered set of at least
+\(\lfloor n/50\rfloor\) coordinates, by
+Sauer--Shelah since the binary entropy at
+\(1/50\) is less than \(0.23\).
+Choose one witness mask per assignment to that set
+and use independent fair assignments. For
+\(1\le k\le H_0\) the squared \(k\)-th
+carry Fourier moment on every frequency
+prefix class modulo \(p^b\), \(0\le b\le F-g\),
+is at most
+\[
+           \left(\frac{\binom{2k}{k}}{4^k}\right)^{\lfloor n/50\rfloor}
+\]
+in \(B'!\) units. Indeed prefix orthogonality
+requires the signed count sum in original units
+to vanish modulo \(p^{F-b}\), so all physical site
+counts must coincide. The fixed anchor cancels.
+In particular the independent shattered
+counts must coincide, giving the bound.
+
+In the exponential-width construction the predecessor
+starts above the comparison valuation, so distinct
+carry requests are separated below every old weight.
+Here \(J(B')-J(A)=O(P)\) and the guarded family lies
+in one coset at that valuation. The intervening
+part of the old window can participate in matching
+distinct requested labels. An estimate on its
+actual witness edges is still required. The very
+late reserve sites of the preceding proposition
+have valuation at least \(J(N-1)-J(B')-O_p(r)\)
+in old-window units, above \(g-d'\) for large \(r\).
+Their reserve cosets still separate the distinct
+carry requests. The tested all-divisible base
+ends at depth fifteen.
+
+## Both portions of the old witness must vary
+
+**Proposition (At the zero specialization both parts of the matched predecessor distinguish the actual carries).**
+Use the polynomial-width construction and a fixed
+permitted predecessor start \(B'\) and fixed coarse
+target. Let \(F=J(W-1)+r\). Suppose the positive
+boundary is divisible by \(p^F\). Fix
+\(0<\epsilon<1\) and put
+\[
+ L=\left\lfloor
+             (1-\epsilon)(F-1)/\log_p W
+       \right\rfloor .
+\]
+For sufficiently large \(r\), choose any compatible
+predecessor witness per carry. Restrict its sites
+to \([B',A+L)\) or to \([A+L,N)\). Either
+restriction distinguishes all the distinct
+carries. In particular any class of exponentially
+many carries in \(m\), including a fixed
+positive-mass subset under uniform carry choices,
+has \(\Omega_p(m/\log r)\) shattered physical
+sites in each of the two regions.
+
+For two carries subtract their full coarse
+matching equations in \(A!\) units. The fixed
+anchor cancels. All relative weights may be
+evaluated at zero modulo \(p^F\). Let \(C\)
+be the nonzero integer difference of their
+free prefix sums at zero. Nonvanishing follows
+from signed-box dissociation, and the product
+formula gives \(|C|\le2W^m\).
+The old witness difference must cancel \(C\)
+modulo \(p^{F-1}\).
+If the two early restrictions agree, that
+difference starts at valuation
+\(J(A+L)-J(A)\). This exceeds
+\(m\log_p W+\log_p 2\) for large \(r\):
+\(L=\Theta_p(W/\log W)\), while
+\(m=O_p(\sqrt{W/\log W})\), and the
+valuation equals \(L/(p-1)+O(\log_p W)\).
+It cannot cancel the actual valuation of \(C\)
+through the required precision.
+
+If the late restrictions agree, the old
+difference uses only offsets less than \(L\)
+and has integer magnitude at most \(2W^L\).
+The combined magnitude is below \(p^{F-1}\),
+so the congruence would be an integer
+equality. Every old term is an integer
+multiple of the zero-specialized weight
+at offset \(t=B'-A\). Its magnitude is at
+least \((W-t)^t>2W^m\) for large \(r\),
+since \(2m<t\le4P\) and \(P=o(W)\).
+This contradicts \(0<|C|\le2W^m\).
+The shatter count applied on at most
+\(W=O_p(r^2)\) sites then gives the
+stated dimensions in both regions.
+The conclusion constrains the physical
+choices that can create a Hall deficit
+at these boundaries. It does not bound
+their joint fine digits.

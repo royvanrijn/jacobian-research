@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Replay adaptive matched factorial witnesses on the 257 neighboring classes."""
 
+import argparse
 from collections import Counter, deque
 from fractions import Fraction
 import lzma
@@ -20,6 +21,10 @@ from verify_erdos404_depth16_matched_transport import (
 
 CARRIES = 369
 ALLOWED = ((1 << P) - 1) ^ ANCHORS
+CASES = (
+    (P**16, "erdos404_prime257_depth16_matched_transport_sweep.txt.xz"),
+    (P**21, "erdos404_prime257_depth16_matched_transport_overdivisible_sweep.txt.xz"),
+)
 
 
 def weights_at_base(boundary):
@@ -33,7 +38,7 @@ def weights_at_base(boundary):
     return weights, derivatives
 
 
-def maximum_transport(row_supports):
+def exact_transport(row_supports):
     source = CARRIES + P
     sink = source + 1
     graph = [[] for _ in range(sink + 1)]
@@ -82,10 +87,14 @@ def maximum_transport(row_supports):
         cursors = [0] * len(graph)
         while routed := send(source, P * CARRIES):
             flow += routed
-    return flow
+    return flow, graph
 
 
-def verify_target(records, target, weights, derivatives, carry_masks):
+def maximum_transport(row_supports):
+    return exact_transport(row_supports)[0]
+
+
+def decode_target(records, target, weights, derivatives, carry_masks):
     label, target_text = next(records).split()
     assert label == "target" and int(target_text) == target
     unit, rem = divmod(weights[3 * P], P**3)
@@ -126,14 +135,25 @@ def verify_target(records, target, weights, derivatives, carry_masks):
                 - COARSE * unit * digit) % MODULUS == 0
         row_intercepts[row].add(digit)
         affine_pairs.add((digit, row_slopes[row]))
+    return row_intercepts, row_slopes, affine_pairs
+
+
+def shifted_supports(row_intercepts, row_slopes, h):
+    return [{(a + h * b) % P for a in intercepts}
+            for intercepts, b in zip(row_intercepts, row_slopes, strict=True)]
+
+
+def verify_target(records, target, weights, derivatives, carry_masks):
+    row_intercepts, row_slopes, affine_pairs = decode_target(
+        records, target, weights, derivatives, carry_masks
+    )
 
     # Adding h*p^20 to N leaves the matched coarse labels fixed. The
     # derivative terms add h times the row slope to each fine digit.
     # The core unit changes by a multiple of p^17, which vanishes
     # modulo p^21 after multiplication by the target guard.
     for h in range(P):
-        supports = [{(a + h * b) % P for a in intercepts}
-                    for intercepts, b in zip(row_intercepts, row_slopes)]
+        supports = shifted_supports(row_intercepts, row_slopes, h)
         assert maximum_transport(supports) == P * CARRIES, (target, h)
 
     # For any probability law on these affine points, the sum of the
@@ -142,24 +162,48 @@ def verify_target(records, target, weights, derivatives, carry_masks):
     _, top = Counter(b for _, b in affine_pairs).most_common(1)[0]
     pooled_lower = Fraction(P - top, len(affine_pairs))
     assert pooled_lower > Fraction(1, P - 1)
-    print(f"target {target} verified {P} classes via {count} physical edges")
+    edge_count = sum(map(len, row_intercepts))
+    print(f"target {target} verified {P} classes via {edge_count} physical edges")
     print(f"{len(affine_pairs)} affine points, max slope class {top}, "
           f"fixed-law total collision excess at least {pooled_lower}")
+
+
+def read_carry_masks(here):
+    carry_file = here / "erdos404_prime257_depth16_auxiliary_masks.txt"
+    carry_masks = [int(line.split()[-1], 16) for line in carry_file.read_text().splitlines()]
+    assert len(carry_masks) == len(set(carry_masks)) == CARRIES
+    return carry_masks
+
+
+def emit_graphs(here, carry_masks):
+    for boundary, name in CASES:
+        weights, derivatives = weights_at_base(boundary)
+        with lzma.open(here / name, "rt") as records:
+            for target in TARGETS:
+                intercepts, slopes, _ = decode_target(
+                    records, target, weights, derivatives, carry_masks
+                )
+                for h in range(P):
+                    rows = shifted_supports(intercepts, slopes, h)
+                    print("\n".join(f"{len(row)} " + " ".join(map(str, sorted(row)))
+                                    for row in rows))
+            assert next(records, None) is None
 
 
 def main():
     if not __debug__:
         raise RuntimeError("Run without Python optimization to keep the arithmetic checks")
 
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--graphs", action="store_true",
+                        help="emit literal-checked graph rows for the spectral replay")
+    args = parser.parse_args()
     here = Path(__file__).parent
-    carry_file = here / "erdos404_prime257_depth16_auxiliary_masks.txt"
-    carry_masks = [int(line.split()[-1], 16) for line in carry_file.read_text().splitlines()]
-    assert len(carry_masks) == len(set(carry_masks)) == CARRIES
-    cases = (
-        (P**16, "erdos404_prime257_depth16_matched_transport_sweep.txt.xz"),
-        (P**21, "erdos404_prime257_depth16_matched_transport_overdivisible_sweep.txt.xz"),
-    )
-    for boundary, name in cases:
+    carry_masks = read_carry_masks(here)
+    if args.graphs:
+        emit_graphs(here, carry_masks)
+        return
+    for boundary, name in CASES:
         weights, derivatives = weights_at_base(boundary)
         print(f"N={boundary} modulo p^20")
         with lzma.open(here / name, "rt") as records:
