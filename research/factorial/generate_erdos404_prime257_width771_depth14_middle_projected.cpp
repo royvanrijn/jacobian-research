@@ -16,6 +16,7 @@
 // In that build, ERDOS404_DEPTH15_AFFINE=1 retains the derivative.
 // ERDOS404_FIRST_DEPTH16_CORE=1 with EXTRA_DIGIT=2 evaluates at N=257^16*u.
 // ERDOS404_DEPTH16_PARAMETER selects u and defaults to 1.
+// ERDOS404_DEPTH16_STABLE_MIDS=1 keeps capped physical mask order independent of u.
 
 namespace {
 using Word = std::uint64_t;
@@ -43,7 +44,12 @@ constexpr bool affine=ERDOS404_DEPTH15_AFFINE;
 #endif
 constexpr unsigned depth16_parameter=ERDOS404_DEPTH16_PARAMETER;
 static_assert(depth16_parameter < 257*257);
+#ifndef ERDOS404_DEPTH16_STABLE_MIDS
+#define ERDOS404_DEPTH16_STABLE_MIDS 0
+#endif
+constexpr bool stable_mids=ERDOS404_DEPTH16_STABLE_MIDS;
 constexpr bool depth16=ERDOS404_FIRST_DEPTH16_CORE;
+static_assert(!stable_mids || depth16);
 constexpr bool expanded_core=first_depth15_core||depth16;
 static_assert(!affine || first_depth15_core);
 static_assert(!first_depth15_core || extra==1);
@@ -128,6 +134,13 @@ struct Entry {
     unsigned derivative;
     Index left, right;
     bool operator<(const Entry& other) const {
+        if constexpr (stable_mids) {
+            // The depth-sixteen join guards use precision at most p^9.
+            // Their keys are unchanged by shifts in p^16. Physical child
+            // indices break ties before the cap, preserving the mask order.
+            return std::tie(key, left, right) <
+                   std::tie(other.key, other.left, other.right);
+        }
         return std::tie(key, high, derivative, left, right) <
                std::tie(other.key, other.high, other.derivative, other.left, other.right);
     }

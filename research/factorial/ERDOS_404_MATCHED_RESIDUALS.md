@@ -1532,3 +1532,341 @@ The conclusion constrains the physical
 choices that can create a Hall deficit
 at these boundaries. It does not bound
 their joint fine digits.
+
+## Changes within one coarse fibre
+
+**Proposition (Short separated factorial bands cannot change the final digit).**
+Let \(p^r\mid N\), \(W<p^r\),
+\(A=N-W\) and \(F=J(W-1)+r\). Work
+in \(A!\) units. Suppose two binary masks
+agree outside bands of consecutive sites
+in the window, ordered from earliest to
+latest. Write \(e_i\) for the normalized
+valuation of the first site in band \(i\),
+and \(\ell_i\) for its length. Assume
+\[
+  2W^{\ell_i-1}<p^{r-1},\qquad
+  2W^{\ell_i-1}<p^{e_{i+1}-e_i}
+                   \quad\text{for each consecutive pair of bands}.
+\]
+The second inequality is needed only for a
+band with a successor. If the two masks
+agree modulo \(p^{F-1}\), they agree
+modulo \(p^F\). In particular a single
+changed interval of length at most
+\((1-\epsilon)r/\log_p W\), at fixed
+\(\epsilon>0\) and large \(r\), cannot
+change the fine lift at its coarse label.
+The assertion holds also at the first
+exact-depth and all overdivisible boundaries.
+
+Normalize a signed difference in one band
+by its first factorial. Its specialization
+at \(N=0\) is an integer of absolute value
+at most \(2W^{\ell_i-1}\), since each
+factor has absolute value at most \(W\).
+The actual normalized difference agrees
+with it modulo \(p^r\). The specialized
+absolute weights increase by integer
+ratios at least two, except that the
+last two physical sites of the window
+have ratio one and opposite signs.
+With binary differences, an absolute
+weight strictly dominates the sum of
+all earlier weights wherever the ratios
+are at least two. Thus a specialized
+zero forces the changed sites to be
+empty except for the possible cancellation
+of those last two opposite weights. That
+exception in the actual coefficients is
+\(\pm((N-2)!+(N-1)!)=\pm N(N-2)!\).
+It vanishes at full precision because
+\(J(N-2)=J(N-1)\) and \(p^r\mid N\).
+
+Discard every band of zero specialization,
+which changes no full value. If any band
+remains, take the earliest. Its nonzero
+specialization has valuation strictly below
+\(r-1\) and below the gap to the next band,
+if one remains. In \(A!\) units its actual
+valuation is therefore below \(e_i+r-1\)
+and below every later term. Since
+\(e_i+r-1\le F-1\), the total difference
+cannot vanish modulo \(p^{F-1}\).
+This proves the claim. Consequently chains
+of coarse-preserving short edits stay in
+one fine lift, even when each edit can
+choose its allowed sites adaptively.
+
+**Proposition (Sparse coarse witnesses with two erasures give two lifts at every target).**
+Let \(\pi:G\to Q\) be the quotient from
+\(\mathbb Z/p^{k+1}\) to \(\mathbb Z/p^k\),
+with \(k\ge1\). Suppose every coarse label
+has a legal sparse mask, with the same
+availability after excluding the union of
+any two sparse masks. Then each coarse
+label has at least two distinct full lifts
+from masks which are unions of at most
+three disjoint sparse masks.
+
+Indeed, fix a target \(b\) and suppose
+such unions gave just one full value
+there. Any two sparse masks at the same
+coarse \(u\) can be combined separately
+with one sparse mask at \(b-u\) avoiding
+both. Their values must equal, giving
+a unique full value \(s(u)\) for sparse
+witnesses at each coarse label.
+For every \(u,v\) choose disjoint sparse
+masks at \(u,v\) and then a third at
+\(b-u-v\) avoiding both. Their sum and a
+disjoint two-mask representation using
+labels \(u+v,b-u-v\) both give the unique
+value at \(b\). Hence
+\(s(u)+s(v)=s(u+v)\). A cyclic group of
+order \(p^{k+1}\) admits no additive
+section of the quotient onto the cyclic
+group of order \(p^k\): a lift of a
+generator always has order \(p^{k+1}\).
+This contradiction works at each \(b\).
+
+At \(p=257\) the certified [sparse depth-two alphabet](ERDOS_404_PROJECTED_TERMINAL_ROWS.md#positive-local-alphabets-for-two-and-three-digits)
+uses at most four sites per mask after
+47 deletions. Thus in the last \(p\) sites
+of every \(p^2\)-divisible boundary,
+even after 39 deletions, every label
+modulo \(p^2\) has at least two lifts
+modulo \(p^3\) using at most twelve sites
+each. Its depth-three five-site counterpart
+survives 23 deletions. It gives the same
+two-lift conclusion modulo \(p^4\) after
+13 deletions for every \(p^3\)-divisible
+boundary, using at most fifteen sites.
+Only the coarse cover hypotheses are
+used at these precisions.
+
+**Proposition (A sparse nonzero subgroup of reserve shifts suffices for two lifts with the same protected suffix).**
+Keep the cyclic quotient \(\pi:G\to Q\).
+Fix a target \(b\in Q\) and a nonzero
+subgroup \(H_0\le Q\). Let the sparse reserve
+masks, outside the protected suffix, supply
+every label in \(H_0\) after excluding
+any one sparse reserve mask. Suppose the
+predecessor supplies every label in the
+coset \(b-H_0\) after exclusion of the
+union of any three sparse reserve masks.
+Then there are two different full values
+over \(b\), each from one predecessor mask
+and at most two disjoint reserve masks.
+
+If the legal sums at \(b\) were singleton,
+a common predecessor at \(b-u\) avoiding
+two reserve alternatives at \(u\) would
+force both reserves to have the same value.
+Write this value as \(s(u)\), for \(u\in H_0\).
+Choose disjoint reserve witnesses for \(u,v\)
+and choose an alternative for \(u+v\).
+A common predecessor at \(b-u-v\) can
+avoid all three masks. The two combined
+values at \(b\) force
+\(s(u)+s(v)=s(u+v)\). The preimage of
+a nonzero \(H_0\) under \(\pi\) is again
+a nonsplit cyclic prime-power extension,
+giving a contradiction. Only the predecessor
+uses the protected suffix, once per actual
+representation. This condition can use a
+reserve covering just a subgroup of order
+\(p\) in the coarse quotient. Constructing
+such reserve masks with the required growing
+valuation and deletion cost remains open.
+
+**Proposition (Two disjoint coarse sections and one spare give two lifts at every label).**
+In the same cyclic quotient suppose two
+disjoint pools each supply every coarse
+label. Choose one lift \(a(x)\) and \(c(x)\)
+from each pool for each label \(x\).
+At most one coarse target has singleton
+support from the sums \(a(x)+c(b-x)\).
+Indeed, if both \(b,b'\) were singleton,
+\(c(y+b'-b)-c(y)\) would be the same full
+difference for every \(y\). Summing over
+the cycle of translation by \(b'-b\) is
+impossible: if its coarse order is \(d>1\),
+every lift of that difference has order
+\(pd\), so \(d\) times the constant is
+nonzero. With one spare site of nonzero
+coarse value, both \(b\) and its translate
+by the negative spare value cannot be this
+exception. Use the nonexceptional target
+and add the spare when needed.
+
+In any ordinary layer at \(257\),
+even after six arbitrary deletions, every
+label modulo \(p^2\) therefore has two lifts
+modulo \(p^3\) in the layer's own units.
+The certified result that [any 125 sites give two digits](ERDOS_404_PROJECTED_TERMINAL_ROWS.md#any-125-sites-in-an-ordinary-layer-cover-two-digits-at-257)
+gives the two disjoint pools. At least one
+further site remains and all sites are
+units modulo \(p\) in these units. This
+applies at all ordinary starts, including
+ones with any upper boundary parameter.
+
+## Sparse prefix choices in the polynomial width schedule
+
+**Proposition (Sparse guarded carries survive in the polynomial width schedule).**
+Use the polynomial-width shared-old-coset
+placement at \(p=257\), with seed cap \(U_{16}=p^6\), and
+assume its earlier all-divisible and inherited-deletion
+covers. At every \(r\ge17\), every \(p^r\)-divisible
+boundary, and every prescribed target, retain at least
+\(2^{m_r/400}\) of its distinct legal same-coset prefix
+carries such that each prefix mask uses at most 35 sites
+in any unprotected ordinary layer. In fact all these masks
+can use one common anchor mask of at most 13 sites in each
+unprotected ordinary layer, with the remaining variable
+masks using at most 22 sites per such layer. Protected
+windows use their earlier covering masks without a new
+sparsity assertion. The separate one-erasure
+condition for full predecessors remains open.
+
+**A 13-site ordinary alphabet from any 87 sites.**
+At a \(p\)-aligned ordinary layer start the residues of
+its normalized factorials modulo \(p\) are
+\(0!,1!,\ldots,256!\bmod p\). Their exact multiplicity
+histogram is \((95,53,13,3,1)\), indexed by nonzero
+multiplicity \(1,\ldots,5\). The sum of the 32 largest
+multiplicities is
+\[
+                        5+3\cdot4+13\cdot3+15\cdot2=86.
+\]
+Thus any 87 surviving sites yield 33 distinct residues;
+choose one site per residue. A 13-element subset of those
+sites supplies any requested residue modulo 257. This is
+the Dias da Silva--Hamidoune restricted sumset bound,
+since \(13(33-13)+1=261\). For this specific instance a
+short self-contained argument is available. If a target
+\(v\in\mathbb F_{257}\) is missing on 13 distinct residues,
+the polynomial
+\[
+ \prod_{c\in\mathbb F_{257}\setminus\{v\}}
+       \left(\sum_{i=1}^{13}x_i-c\right)
+       \prod_{i<j}(x_j-x_i)
+\]
+vanishes on the 13-fold grid from those 33 residues.
+Its degree is \(334\). Use distinct exponents
+\(t_i\) given by \(16,21,22,\ldots,32\), summing to
+334. The coefficient of their monomial, by Vandermonde
+expansion of the top homogeneous term, is
+\[
+  256!\det\!\left[\frac1{(t_i-(j-1))!}\right]_{i,j=1}^{13}
+   =\frac{256!\prod_{i<j}(t_j-t_i)}{\prod_{i=1}^{13}t_i!}
+   \ne0 \quad\text{in }\mathbb F_{257}.
+\]
+Choose subsets of the 33-residue set of sizes \(t_i+1\)
+in the coordinates. Interpolation gives this coefficient
+as the sum of evaluations on the smaller grid divided
+by the products of the Lagrange denominators. Indeed
+the product of those univariate functionals vanishes on
+any monomial with one exponent below \(t_i\), and at
+total degree at most \(\sum_i t_i\) the only monomial with
+none below is the indicated monomial. All evaluations
+are zero, a contradiction.
+
+**The sharper guard cost.**
+Write \(P=P_r\), \(m=(P-1)/2\), \(U=U_{r-1}\), and
+\(s=\log_pP\). The current candidate widths exceed
+\(U\) by less than \(3P\). If \(r=17\), take the assumed
+seed start \(N-U_{16}\) directly, so the gap to the old
+start is less than \(3P\). If \(r\ge18\) and
+\(P_{r-1}=P\), then \(U\) is itself a multiple of \(P\).
+The current upper candidate exceeds \(U\) by \(2P\),
+and the prior lower candidate is \(U-P\), so the gap
+from the current start to either prior start is at most
+\(3P\). If \(r\ge18\) and \(P_{r-1}<P\), then both are
+powers of \(p\), so \(P_{r-1}\le P/p\) and the maximum
+gap is less than \((3+1/p)P\). Thus the valuation of
+the guard up to the latest possible old start satisfies
+\[
+  D_*\le (3+1/p)P/(p-1)+a+1,\qquad
+  a=\lfloor\log_p W\rfloor.
+\]
+The width estimate \(a+1\le3s+6\) in the polynomial
+placement still holds. With \(\log_2p<801/100\),
+the bound on guard bits per \(m\) is at most
+\[
+   2\gamma+\frac{\gamma+(801/100)(3s+6)}{(p^s-1)/2}
+   <\frac{192}{1000},\qquad
+   \gamma=\frac{(801/100)(3+1/p)}{p-1}.
+\]
+The fraction with the denominator \((p^s-1)/2\)
+decreases with \(s\ge2\), and the inequality holds at
+\(s=2\) by a rational comparison.
+
+**Counting sparse choices.**
+At least \(0.938m/p\) unprotected whole layers
+lie before \(E\). In each of them choose 58 of
+the at least 145 surviving sites for variable masks;
+allow all subsets of size at most 22. Leave the other
+at least 87 sites for the ordinary correction just
+proved. Any other unprotected ordinary layer of the
+low anchor region admits the same 13-site bound;
+protected regions use the assumed earlier covers with
+no variable sites in them.
+
+There are exactly
+\[
+ M=\sum_{i=0}^{22}\binom{58}{i}
+       =12530657037564856
+\]
+variable masks in each such layer, and \(M^5>2^{267}\).
+Consequently the free entropy before fixing guard is
+larger than \((938/1000)(267/5)m/257\) bits.
+A largest common guard class modulo \(p^{D_*}\)
+preserves at least
+\[
+  2^{\,[(938/1000)(267/5)/257-192/1000]\,m}
+          \ \ge\ 2^{m/400}
+\]
+masks, since the exponent coefficient is
+\(1863/642500>1/400\).
+A single fixed anchor mask in the complementary sites
+matches the remaining low digits through the selected
+earlier start, using the same valuation induction
+and protection checks as in the polynomial-width
+proof. The chosen guard supplies a common residue through
+either old start. Distinct changing masks remain
+distinct by the same signed-box resultant, since
+they differ only in the initial \(m\) sites. The
+combined occupancy is at most \(22+13=35\) on
+any unprotected ordinary layer. As before a shattered
+set of \(\Omega(m)\) positions can also be retained
+if needed for moment bounds: the number of possible
+variable positions is at most \(m\) and at least
+\((58\cdot0.938/p)m\), and the class contains
+\(2^{m/400}\) masks.
+
+The finite arithmetic checks require only an integer
+loop for the residues and exact binomial coefficients:
+
+~~~python
+from collections import Counter
+from fractions import Fraction
+from math import comb
+
+p = 257
+x = 1
+values = Counter()
+for j in range(p):
+    if j:
+        x = x*j % p
+    values[x] += 1
+assert Counter(values.values()) == {1: 95, 2: 53, 3: 13, 4: 3, 5: 1}
+assert sum(sorted(values.values(), reverse=True)[:32]) == 86
+assert p**100 < 2**801
+gamma = Fraction(801,100) * (3+Fraction(1,p)) / (p-1)
+assert 2*gamma + (gamma+12*Fraction(801,100))/((p*p-1)//2) < Fraction(192,1000)
+M = sum(comb(58,i) for i in range(23))
+assert M == 12530657037564856 and M**5 > 2**267
+gain = Fraction(938,1000)*Fraction(267,5)/p-Fraction(192,1000)
+assert gain == Fraction(1863,642500) > Fraction(1,400)
+~~~

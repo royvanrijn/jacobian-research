@@ -427,6 +427,136 @@ done
 | Evaluated shifts | 3 | 8be933130ba4a0d2726d74a7a16b3de8d64c4af54788e76176d074fbf13fed98 |
 | Completed high bitmap | 0 and 3 | 9c80c46ded6d51a2ff51a6ad29697eb64c180bde664147d58dc6aa7518031c73 |
 
+## A paired middle catalogue for reuse across the depth-sixteen progressions
+
+**Theorem (Depth-sixteen lifting on the fifth boundary progression at 257).**
+For \(p=257\) and every \(N=p^{16}u>0\) with
+\(u\equiv4\bmod p^2\), the \(1542\)-site window before
+\(N\) covers modulo \(p^{21}\) in units of \((N-1542)!\).
+
+Use the same disjoint physical allocation as the
+earlier progression replays. In the middle layer
+the local guard is \(p^9\) and the evaluation
+modulus is \(p^{17}\). All four stages of the
+capped middle join test congruence keys below
+\(p^{16}\) in the original local units, so the
+keys are independent of \(u\). In the opt-in
+paired generator, resolve ties by the ordered
+pair of physical child indices, without using
+the higher limbs. Its leaf order enumerates the
+same binary masks at \(u=0\) and \(u=1\).
+Inductively both streams visit the same candidate
+child pairs in the same order, since their keys,
+tie-break indices and numerical caps agree. The
+capped retained masks therefore agree at every
+stream index, including repeated low labels.
+The quotient of each middle mask at guard
+precision is affine in \(u\) modulo \(p^8\),
+with slope divisible by \(p^7\). The embedding
+unit is constant at that precision. The two
+evaluated streams consequently determine the
+middle mask values at any parameter without
+rerunning the joins for that parameter. This
+pairing uses physical provenance even when the
+coarse keys repeat.
+
+For \(u=4\), the paired streams contain
+\(544\,797\,645\) middle records. The verifier
+checks the common low record data and the single
+varying base-\(p\) digit as it evaluates the
+records at the new parameter. The early records
+come from the earlier interpolation at unique
+low-six-digit keys. The compensated auxiliary
+menu contains 387 shifts on its disjoint sites.
+The exact sort and join marks all \(p^4
+=4\,362\,470\,401\) high ranks. The uncovered
+counts after the successive early tiles are
+\[
+  261252886,\ 15645296,\ 937043,\ 56346,\ 3404,\
+                   195,\ 14,\ 2,\ 0 .
+\]
+The host then checks every rank bit. A separate
+literal product audit checks the joint physical
+mask indices and values for the same 5,452
+middle masks at \(u=0,1,4\). The low anchors
+and the two outer palettes fill the remaining
+digits exactly as in the previous progression
+proof. The same evaluated records and
+compensated shifts are valid for every
+\(u\equiv4\bmod p^2\) by their affine
+guard precisions.
+
+**Corollary (The anchored lower bound after four depth-sixteen lifts at 257).**
+\[
+ f(1,257)\ge J_{257}(5\cdot257^{16})-1
+ =7{,}073{,}917{,}855{,}131{,}269{,}152{,}610{,}512{,}042{,}401{,}617{,}999 .
+\]
+The four boundaries \(p^{16},2p^{16},3p^{16},4p^{16}\)
+are covered by the progression certificates.
+Every intervening jump has depth at most fifteen.
+Apply the all-divisible depth-fifteen cover to
+the first fifteen digits of the jump at \(5p^{16}\)
+and apply Legendre's formula.
+
+### Stable paired replay
+
+Here \(src\) is the factorial source directory and
+\(work\) contains the depth-sixteen inputs from the
+earlier replays, including the early directories
+at \(u=1,2\) and the pre-cancellation bitmap.
+Use a fresh scratch directory for the FIFOs.
+The two middle streams can instead be retained
+once as ordinary files for repeated parameter
+checks. The replay used GCC 13.3.0, CUDA 13.3,
+Python 3.12.3, and an RTX 5080.
+
+~~~sh
+set -euo pipefail
+run=$(mktemp -d "$work/paired4.XXXXXX")
+for u in 0 1; do
+  g++ -std=c++20 -O3 -march=native -Wall -Wextra -fopenmp \
+    -DERDOS404_FIRST_DEPTH16_CORE=1 -DERDOS404_PROJECTED_EXTRA_DIGIT=2 \
+    -DERDOS404_DEPTH16_STABLE_MIDS=1 -DERDOS404_DEPTH16_PARAMETER="$u" \
+    "$src/generate_erdos404_prime257_width771_depth14_middle_projected.cpp" \
+    -o "$run/middle$u"
+done
+nvcc -arch=sm_120 -std=c++20 -O3 -Xcompiler=-fopenmp \
+  "$src/verify_erdos404_prime257_depth16_first_core.cu" -o "$run/core"
+python3 "$src/verify_erdos404_prime257_depth16_mixed_auxiliary.py" \
+  "$work/pre-cancel.bin" "$run/shifts4.bin" --parameter 4
+mkfifo "$run/m0" "$run/m1"
+"$run/middle0" 34000000 8 > "$run/m0" 2> "$run/u0.log" &
+pid0=$!
+"$run/middle1" 34000000 8 > "$run/m1" 2> "$run/u1.log" &
+pid1=$!
+trap 'kill "$pid0" "$pid1" 2>/dev/null || true' EXIT
+OMP_NUM_THREADS=12 "$run/core" --affine "$run/m0" "$run/m1" \
+  "$work/early" "$work/u2/early" "$run/shifts4.bin" /dev/null 4
+wait "$pid0"
+wait "$pid1"
+trap - EXIT
+python3 "$src/verify_erdos404_depth16_stable_middle.py" \
+  "$run/u0.log" "$run/u1.log" --parameter 4
+~~~
+
+The evaluated shift stream has SHA-256
+`f3b49edbb3522df2050e8f02e12ec1b05e530731ddaf3f62886f160d81c46609`.
+The [literal auditor](verify_erdos404_depth16_stable_middle.py)
+checks the same logged mask at each sampled index,
+its guard, its derivative and its three literal
+evaluations. The CUDA paired mode checks every
+packed middle pair before joining. With output
+set to an ordinary file, the completed rank
+bitmap can be retained for later use.
+
+The completed replay from these sources returned
+zero missing ranks and the literal audit passed.
+Its paired middle sample logs had SHA-256 values
+c675a205a1c803776c2845432f8b4d962bd8da188dc0da46f044d1f6ec1486e4
+and
+6b1350066d6f018fb64ac56cad6dab970abee540a0dad796d146d8898d8b4a3c,
+respectively.
+
 ## An adaptive switch at the two-digit cutoff
 
 **Theorem (A uniform adaptive depth-sixteen switch at 257).**

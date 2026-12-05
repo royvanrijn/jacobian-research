@@ -66,6 +66,47 @@ std::vector<Point> read_points(const std::filesystem::path& path) {
     return points;
 }
 
+
+Point evaluate_middle_pair(Point zero, Point one, Word parameter) {
+    constexpr Word step=p*p*p;
+    if (zero.bits>3 || one.bits>3 || zero.low()!=one.low()
+        || zero.low()>=order || zero.high()>=order || one.high()>=order)
+        throw std::runtime_error("Stable middle point has invalid low data");
+    const Word delta=(one.high()+order-zero.high())%order;
+    if (delta%step) throw std::runtime_error("Middle slope is not a last digit");
+    return encode(zero.low(),(zero.high()+parameter*delta)%order);
+}
+
+void self_test_middle_interpolation() {
+    constexpr Word step=p*p*p;
+    const auto point=evaluate_middle_pair(encode(19,order-step),encode(19,0),4);
+    if (point.low()!=19 || point.high()!=3*step)
+        throw std::runtime_error("Affine middle interpolation self-test failed");
+}
+
+std::vector<Point> read_middle_pair(const std::filesystem::path& zero,
+                                  const std::filesystem::path& one, Word parameter) {
+    std::ifstream input_zero(zero,std::ios::binary);
+    std::ifstream input_one(one,std::ios::binary);
+    if (!input_zero || !input_one) throw std::runtime_error("Missing stable middle input");
+    constexpr unsigned batch=1U<<20;
+    std::vector<Point> a(batch),b(batch),middle;
+    middle.reserve(550'000'000);
+    while(true) {
+        input_zero.read(reinterpret_cast<char*>(a.data()),batch*sizeof(Point));
+        input_one.read(reinterpret_cast<char*>(b.data()),batch*sizeof(Point));
+        std::streamsize n=input_zero.gcount();
+        if (n!=input_one.gcount() || n%sizeof(Point))
+            throw std::runtime_error("Unmatched stable middle streams");
+        for (std::size_t j=0;j<static_cast<std::size_t>(n)/sizeof(Point);++j)
+            middle.push_back(evaluate_middle_pair(a[j],b[j],parameter));
+        if (input_zero.eof() && input_one.eof()) break;
+        if (!input_zero || !input_one) throw std::runtime_error("Stable middle read failed");
+    }
+    if(middle.empty())throw std::runtime_error("Empty stable middle input");
+    return middle;
+}
+
 void sort_middle(std::vector<Point>& points) {
     std::array<std::size_t,tile_count+1> starts{};
     for (Point point : points) ++starts[point.low()/tile_size+1];
@@ -321,12 +362,16 @@ void self_test(Device<Word>& bitmap, Device<unsigned>& counts) {
 } // namespace
 
 int main(int argc, char** argv) try {
-    const bool interpolate=argc==8 && std::string(argv[5])=="--interpolate";
+    const bool affine_stream=argc==9 && std::string(argv[1])=="--affine";
+    const bool interpolate=affine_stream || (argc==8 && std::string(argv[5])=="--interpolate");
     if (argc!=2 && argc!=5 && argc!=6 && !interpolate)
         throw std::runtime_error("usage: checker self-test | MIDDLE EARLY_DIR SHIFTS OUTPUT "
-                                 "[MAX_TILES | --interpolate EARLY_U2_DIR PARAMETER]");
+                                 "[MAX_TILES | --interpolate EARLY_U2_DIR PARAMETER] | "
+                                 "--affine MIDDLE_U0 MIDDLE_U1 EARLY_U1_DIR EARLY_U2_DIR "
+                                 "SHIFTS OUTPUT PARAMETER");
     self_test_interpolation();
-    const auto parameter=interpolate ? std::stoul(argv[7]) : 0;
+    self_test_middle_interpolation();
+    const auto parameter=interpolate ? std::stoul(argv[affine_stream?8:7]) : 0;
     if (parameter>=parameter_order) throw std::runtime_error("Invalid interpolation parameter");
     Device<Word> bitmap(bitmap_words);
     Device<unsigned> counts(scan_blocks);
@@ -340,9 +385,10 @@ int main(int argc, char** argv) try {
     const unsigned limit=argc==6 ? std::stoul(argv[5]) : tile_count;
     if (limit==0 || limit>tile_count) throw std::runtime_error("Invalid number of tiles");
     const auto begin=std::chrono::steady_clock::now();
-    auto middle=read_points(argv[1]);
+    auto middle=affine_stream ? read_middle_pair(argv[2],argv[3],parameter)
+                              : read_points(argv[1]);
     sort_middle(middle);
-    auto shifts=read_points(argv[3]);
+    auto shifts=read_points(argv[affine_stream?6:3]);
     if (middle.size() > UINT32_MAX) throw std::runtime_error("Middle list exceeds index range");
     std::array<std::vector<Range>,tile_count> queries;
     for (unsigned tile=0; tile<limit; ++tile) {
@@ -356,11 +402,11 @@ int main(int argc, char** argv) try {
     Word found=0;
     for (unsigned tile=0; tile<limit && found<order; ++tile) {
         const auto name="tile_"+std::to_string(tile)+".bin";
-        const auto path=std::filesystem::path(argv[2])/name;
+        const auto path=std::filesystem::path(argv[affine_stream?4:2])/name;
         const Word left=Word(tile)*tile_size, right=std::min(order,left+tile_size);
         const auto early=interpolate
             ? interpolate_early(read_interpolation_ranks(path,left,right),
-                read_interpolation_ranks(std::filesystem::path(argv[6])/name,left,right),
+                read_interpolation_ranks(std::filesystem::path(argv[affine_stream?5:6])/name,left,right),
                 left,right,parameter)
             : pack_early(read_points(path),left,right);
         run_queries(queries[tile],dev_middle,left,early,bitmap);
@@ -374,7 +420,14 @@ int main(int argc, char** argv) try {
     Word host_count=0;
     for (Word word : host) host_count+=std::popcount(word);
     if (host_count!=found) throw std::runtime_error("Host bitmap count differs from CUDA");
-    std::ofstream output(argv[4],std::ios::binary);
+    if (affine_stream && found==order) {
+        for (std::size_t j=0;j+1<host.size();++j)
+            if (host[j]!=~Word{0}) throw std::runtime_error("A completed bitmap has an empty bit");
+        const auto last_bits=order%64;
+        if (host.back()!=(last_bits?(Word{1}<<last_bits)-1:~Word{0}))
+            throw std::runtime_error("The final bitmap word is not exact");
+    }
+    std::ofstream output(argv[affine_stream?7:4],std::ios::binary);
     output.write(reinterpret_cast<const char*>(host.data()),host.size()*sizeof(Word));
     if (!output) throw std::runtime_error("Could not write result bitmap");
     return found==order ? 0 : 1;
