@@ -92,23 +92,28 @@ class RetainedDependencyTests(unittest.TestCase):
         external = "EXT-PIS-ZHANG-ALL-CELL-COVARIANCE-ARGUMENT"
         # Lower-valued stationary tuples are not an obligation of the global route.
         # Withdraw the new independent external route when testing this fallback.
+        # These assertions use states and assumptions, so one path per blocker is enough.
         restricted = self.graph.evaluate({
-            external: "stale", stronger: "stale", high_value: "proved"})
+            external: "stale", stronger: "stale", high_value: "proved"},
+            distinct_blockers=True)
         self.assertEqual(restricted[global_bound]["state"], "conditional")
         self.assertEqual(restricted[planar]["state"], "conditional")
         self.assertNotIn(stronger, restricted[global_bound]["assumptions"])
         # A planar equality would become a forbidden rank-deficient maximizer.
         reverse = self.graph.evaluate({
-            external: "stale", global_bound: "proved", high_value: "stale"})
+            external: "stale", global_bound: "proved", high_value: "stale"},
+            distinct_blockers=True)
         self.assertEqual(reverse[planar]["state"], "conditional")
         withdrawn = self.graph.evaluate({
-            external: "stale", global_bound: "proved", boundary: "stale"})
+            external: "stale", global_bound: "proved", boundary: "stale"},
+            distinct_blockers=True)
         self.assertEqual(withdrawn[planar]["state"], "stale")
         # The preprint also proves strict lower-dimensional comparison directly.
         # With it available, neither the optional classification nor the old
         # boundary argument is required for the global or planar endpoint.
         imported = self.graph.evaluate({
-            stronger: "stale", high_value: "stale", boundary: "stale"})
+            stronger: "stale", high_value: "stale", boundary: "stale"},
+            distinct_blockers=True)
         self.assertEqual(imported[global_bound]["state"], "proved")
         self.assertEqual(imported[planar]["state"], "proved")
 
