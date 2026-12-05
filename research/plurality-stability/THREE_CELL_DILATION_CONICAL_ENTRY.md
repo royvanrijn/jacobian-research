@@ -586,3 +586,35 @@ It also records the signed slope condition at a right contact,
 using the two moments of the same conditional angular loss.
 Larger cyclic defects still require an upper bound on the joint
 radial and Hermite contribution.
+
+## Joint DC6 entry test on the middle band
+
+At a right contact, the isotropic part of the dilation probe is
+a mixed correlation derivative of a single radial-weighted
+agreement. The signed angular transfer in (DP5) gives a lower
+bound on the opposing rotation term with favorable unretained
+Hermite degrees. The same assignment must pass the finite
+Gram-compatible radial-rotation tests (DP4) and the exactly
+balanced six-choice orbit comparisons (OBA1).
+[Signed rotation and shared moments](THREE_CELL_DILATION_PAIR_MOMENT_OBSTRUCTION.md) ·
+[Balanced orbit anchor](THREE_CELL_BALANCED_ORBIT_ANCHOR.md)
+
+Two different relaxations retain larger energies. The balanced
+pair kernel in (DP1) has the simplex's exact scalar and centered
+dilation data at every rate yet has formal energy above
+\(6.9\cdot10^{-8}\) on the full band. Its conditional angular
+overlap and a signed angular Gram reject it. A directed
+Hermite witness at \(r=.905\) passes the recorded score
+Grams, affine forms, radial identities through degree ten,
+and 74 centered tilts through \(.97\), with energy above
+\(1.1072\cdot10^{-7}\). The same field fails the upper tilt
+at \(.985\) and the degree-twelve radial indicator identity.
+[Finite stacked witness and replay](THREE_CELL_REWEIGHT_STACKED_PROBE.md)
+
+Excluding the large-energy branch for actual assignments
+requires control of the signed isotropic score and angular
+curvature together, or a balanced improving competitor
+on that branch. Right-contact exclusion throughout a band
+must also be joined to the known intervals or a continuation
+cover. The current connected lower interval reaches \(.8825\).
+[Verified lower join](THREE_CELL_D875_EXTERIOR_08825.md)

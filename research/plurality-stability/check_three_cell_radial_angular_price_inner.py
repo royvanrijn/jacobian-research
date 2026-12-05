@@ -24,6 +24,7 @@ CORE=23
 CORE_STEPS = [CORE]*N
 VARIANCE_DEGREES = 1
 RADIAL_ROW = None
+RADIAL_SCHEDULE = None
 GAP_TAIL = None
 SIGNED_REMAINDER = False
 MODE_STEPS = None
@@ -34,7 +35,7 @@ D_FREQ=[arb([1,.5,-.5,-1,-.5,.5][j%6]) for j in range(1,N+1)]
 
 
 def load_case(lo, hi, data, probe=None, radial_row=None, signed_remainder=False):
-    global MODE_STEPS
+    global MODE_STEPS,RADIAL_SCHEDULE
     global C,TAU,GAMMA,XI,ETA,Q,PHI_POLY,CUTS,STEPS,CORE,RADIAL_ROW,GAP_TAIL,SIGNED_REMAINDER,CORE_STEPS,VARIANCE_DEGREES
     C,TAU,GAMMA,XI,ETA=(enclose(Fraction(data[key])) for key in ("c","tau","gamma","xi","eta"))
     assert 0<ETA<1
@@ -74,6 +75,16 @@ def load_case(lo, hi, data, probe=None, radial_row=None, signed_remainder=False)
     assert CUTS[0]==0 and CUTS[-1]==400 and 100 in CUTS and CORE in CUTS
     assert all(type(x) is int for x in CUTS)
     assert all(a<b for a,b in zip(CUTS,CUTS[1:]))
+    RADIAL_SCHEDULE = None
+    if "schedule" in data:
+        raw = data["schedule"]
+        origins = [ul for ul, _ in raw]
+        assert origins and origins[0] == 0
+        assert all(type(ul) is int and ul in CUTS[:-1] for ul in origins)
+        assert all(a < b for a, b in zip(origins, origins[1:]))
+        values = [enclose(Fraction(c)) for _, c in raw]
+        assert all(0 < c < 1 for c in values)
+        RADIAL_SCHEDULE = dict(zip(origins, values, strict=True))
     assert type(data["steps_denominator"]) is int and data["steps_denominator"]>0
     assert len(data["steps_numerator"])==len(CUTS)-1
     assert all(type(x) is int for x in data["steps_numerator"])
@@ -277,7 +288,10 @@ def signed_small_width_terms(x, xlo, xhi, ulo, uhi, is_origin, kmin, kmax, phase
                     +abs(response2)*b/arb(6).sqrt()+common_error*b**3).upper()
         yield a,b,cost,response
 
-def point_quantities(r_data, ulo,uhi,Z,core,need_diagonal=True,upper_phase=False,R=None,lower_radius=None):
+def point_quantities(r_data, ulo,uhi,Z,core,need_diagonal=True,upper_phase=False,
+                     R=None,lower_radius=None,coefficient=None):
+    if coefficient is None:
+        coefficient = C
     kmin,kmax,means,_,WI,WO=r_data
     xlo=(kmin*ulo*ulo).lower()
     xhi=(kmax*uhi*uhi).upper()
@@ -300,7 +314,7 @@ def point_quantities(r_data, ulo,uhi,Z,core,need_diagonal=True,upper_phase=False
         for t,_,c in RATIO_ROWS:
             if not Q*uhi**2 < enclose(t):
                 dstar=max(dstar.upper(), (enclose(c)/(ulo if is_origin else ONE)).upper())
-    radial_zero=zero_harm-C*dstar
+    radial_zero=zero_harm-coefficient*dstar
     coeffs=[ZERO]*ND
     phase_g=[ZERO]*N
     W=[ZERO]*N
@@ -351,12 +365,15 @@ def point_quantities(r_data, ulo,uhi,Z,core,need_diagonal=True,upper_phase=False
                 Pp=(abs(tangent)+phase_err2*beta+phase_err3*beta*beta).upper()
                 terms.append((alpha,beta,Cp,Pp))
         for alpha,beta,Cp,Pp in terms:
-            assert Cp>0,(ulo,uhi,Cp)
             min_y=(alpha*min(ulo.lower(),ONE)/R).lower()
-            vertex=Pp/(2*Cp)
             max_y = None if lower_radius is None else (
                 beta*min(uhi.upper(),ONE)/lower_radius
             ).upper()
+            if Cp <= 0:
+                assert max_y is not None and RADIAL_SCHEDULE is not None, (ulo, uhi, Cp)
+                bound_small=max(bound_small,(Pp*max_y-Cp*max_y*max_y).upper())
+                continue
+            vertex=Pp/(2*Cp)
             if min_y>vertex:
                 supremum=Pp*min_y-Cp*min_y*min_y
             elif max_y is not None and max_y<vertex:
@@ -364,10 +381,14 @@ def point_quantities(r_data, ulo,uhi,Z,core,need_diagonal=True,upper_phase=False
             else:
                 supremum=Pp*Pp/(4*Cp)
             bound_small=max(bound_small,supremum.upper())
-    return bound_small,phase_linear,base_coeff,-C*dstar,W,coeffs
+    return bound_small,phase_linear,base_coeff,-coefficient*dstar,W,coeffs
 
-def panel_bound(r_data,ulo,uhi,Z,core,R,lower_radius=None):
-    small,l,phase_coeff,radial_zero,W,coeffs=point_quantities(r_data,ulo,uhi,Z,core,R=R,lower_radius=lower_radius)
+def panel_bound(r_data,ulo,uhi,Z,core,R,lower_radius=None,coefficient=None):
+    if coefficient is None:
+        coefficient = C
+    small,l,phase_coeff,radial_zero,W,coeffs=point_quantities(
+        r_data,ulo,uhi,Z,core,R=R,lower_radius=lower_radius,coefficient=coefficient,
+    )
     cost=arb_mat(1,ND+N+1,[radial_zero,*W,*coeffs])*GRID_COST_MAT
     response=arb_mat(1,N+1,[l,*phase_coeff])*GRID_PRICE_MAT
 
@@ -383,7 +404,7 @@ def panel_bound(r_data,ulo,uhi,Z,core,R,lower_radius=None):
         for left,_,cap in RATIO_ROWS:
             if Q*ulo*ulo >= enclose(left):
                 row=max(row,(enclose(cap)/min(uhi.upper(),ONE)).lower())
-    fallback_cost=((1-C)*row).lower()
+    fallback_cost=((1-coefficient)*row).lower()
     if left_x>=6:
         assert ulo>=1
         fallback_cost=max(fallback_cost,(1-diagonal_tail(left_x)+radial_zero).lower())
@@ -408,7 +429,7 @@ def panel_bound(r_data,ulo,uhi,Z,core,R,lower_radius=None):
     alt1=down(down(c_lo[I]+c_lo[J])+c_lo[K])
     alt2=down(down(row_lo[I]+row_lo[J])+row_lo[K])
     Cbig=down(np.maximum(alt1,alt2)-arb_up(cerr))
-    if np.min(Cbig)<=0:
+    if np.min(Cbig)<=0 and (lower_radius is None or RADIAL_SCHEDULE is None):
         fallback_cost+=sum(min(arb(0),w.lower()) for w in W)
         assert fallback_cost>0,(ulo,uhi,np.min(Cbig),fallback_cost)
         return ((abs(l)+sum(abs(a) for a in phase_coeff))**2/(4*fallback_cost)).upper()
@@ -419,15 +440,18 @@ def panel_bound(r_data,ulo,uhi,Z,core,R,lower_radius=None):
     norm_squared=up(up(up(sqdiff[0]+sqdiff[1])+sqdiff[2])/3)
     Pbig=up(sqrt_upper(norm_squared)+arb_up(perr))
     y0=arb_down(min(ulo.lower(),ONE)/R)
-    vertex=up(Pbig/down(2*Cbig))
-    peak=up(up(Pbig*Pbig)/down(4*Cbig))
-    clipped=up(up(Pbig*y0)-down(Cbig*down(y0*y0))) if y0>0 else peak
+    positive = Cbig > 0
+    denominator = np.where(positive, Cbig, 1.)
+    vertex=up(Pbig/down(2*denominator))
+    peak=up(up(Pbig*Pbig)/down(4*denominator))
+    clipped=up(up(Pbig*y0)-down(denominator*down(y0*y0))) if y0>0 else peak
     candidates=np.where(vertex<y0,clipped,peak)
     if lower_radius is not None:
         y1=arb_up(min(uhi.upper(),ONE)/lower_radius)
-        vertex_lower=down(Pbig/up(2*Cbig))
-        clipped_at_upper=up(up(Pbig*y1)-down(Cbig*down(y1*y1)))
-        candidates=np.where(vertex_lower>y1,clipped_at_upper,candidates)
+        vertex_lower=down(Pbig/up(2*denominator))
+        square=np.where(positive,down(y1*y1),up(y1*y1))
+        clipped_at_upper=up(up(Pbig*y1)-down(Cbig*square))
+        candidates=np.where((vertex_lower>y1)|(~positive),clipped_at_upper,candidates)
     maximum=np.max(candidates)
     return max(small,arb(float(maximum)))
 
@@ -444,7 +468,8 @@ def tail_bound(r_data):
     else:
         left, right, row, origin = RADIAL_ROW[-1]
         assert left < 4 and right is None and not origin
-    Cmin=1-diagonal_tail(16*kmin)-C*row-sum(map(abs,W))
+    tail_coefficient = C if RADIAL_SCHEDULE is None else RADIAL_SCHEDULE[max(RADIAL_SCHEDULE)]
+    Cmin=1-diagonal_tail(16*kmin)-tail_coefficient*row-sum(map(abs,W))
     assert Cmin>0,Cmin
     and_phase=sum(abs(a) for a in phase)
     poly=[GAMMA*c-(XI if k==0 else 0) for k,c in enumerate(PHI_POLY)]
@@ -501,14 +526,17 @@ def run_test(lo,hi,radius,density,lower_radius=None):
     data=gram_data(arb(lo),arb(hi))
     integ=tail_bound(data)
     heights=STEPS if MODE_STEPS is None else zip(*MODE_STEPS)
+    coefficient = C
     for ul,uh,Z in zip(CUTS[:-1],CUTS[1:],heights):
+        if RADIAL_SCHEDULE is not None:
+            coefficient = RADIAL_SCHEDULE.get(ul, coefficient)
         count=max(1,(density*(uh-ul)+99)//100)
         for i in range(count):
             ulo=(arb(ul)+arb(uh-ul)*i/count)/100
             uhi=(arb(ul)+arb(uh-ul)*(i+1)/count)/100
             region = [1 if uh <= core else -1 if GAP_TAIL is None or ul >= GAP_TAIL else 0
                       for core in CORE_STEPS]
-            bound=panel_bound(data,ulo,uhi,Z,region,R,lower_radius)
+            bound=panel_bound(data,ulo,uhi,Z,region,R,lower_radius,coefficient=coefficient)
             weight=((uhi.erf()-ulo.erf())*PI.sqrt() if uh<=100 else (-ulo**2).exp()-(-uhi**2).exp())
             integ+=bound*weight
     upper=(data[3]+integ).upper()

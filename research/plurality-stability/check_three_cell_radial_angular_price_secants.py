@@ -167,7 +167,7 @@ def width_curvatures(radius,count,diag,angle):
                 for m in range(1,angle+1))
     return np.array(data,dtype=np.int64).transpose(0,2,1)
 
-def certify_price(args):
+def certify_price(args, radial_residual=None):
     """Match the rectangle checker's point-price calling convention."""
     rate, upper, edges, idx, price, schedule, row_scale, sharp, fine, probe, params = args
     ref, direction = probe
@@ -183,8 +183,18 @@ def certify_price(args):
     assert len(price["balance"]) == 3
     assert all(len(table) == len(edges)-1 and all(len(row) == 3 for row in table)
                for table in price["probes"])
-    multiple = isinstance(price["eta"][0], (list, tuple))
-    if multiple:
+    multiple = radial_residual is not None or isinstance(price["eta"][0], (list, tuple))
+    if radial_residual is not None:
+        assert rate==upper and sharp and fine and row_scale==1
+        assert radial_residual.scope == (
+            rate, ref, tuple(direction), tuple(schedule), tuple(edges), tuple(price["eta"]),
+        )
+        assert all(c>radial_residual.tail for _,c in schedule)
+        directions,denominator=radial_residual.directions,radial_residual.denominator
+        integration_probe_rate=Q(1)
+    else:
+        integration_probe_rate=ref
+    if multiple and radial_residual is None:
         # Combine the dyadic probe prices label by label before evaluating.
         assert len(price["eta"]) == len(direction)
         assert all(len(row) == 3 for row in price["eta"])
@@ -194,20 +204,28 @@ def certify_price(args):
                   for k in range(len(direction[0]))) for i in range(3)
         )
         denominator = SCALE**2
-    else:
+    elif not multiple:
         assert len(price["eta"]) == 3
         directions, denominator = (tuple(direction),), SCALE
-    ctx.prec = 300 if multiple else 260
+    ctx.prec = 350 if radial_residual is not None else (300 if multiple else 260)
     eta = None if multiple else [arb(x)/SCALE for x in price["eta"]]
     xi = [arb(x)/SCALE for x in price["balance"]]
     psi = [[[arb(x)/SCALE for x in row] for row in table] for table in price["probes"]]
-    panels,quad,tail_phi,factors,pi=prepare(rate,upper,ref,directions,denominator,edges,schedule,N,polar,diag)
+    panels,quad,tail_phi,factors,pi=prepare(rate,upper,integration_probe_rate,directions,denominator,edges,schedule,N,polar,diag)
     radial_tail = sum(tail_phi) if multiple else tail_phi[0]*sum(abs(a) for a in eta)
     total=(radial_tail+(-enclose(END)).exp()*sum(map(abs,xi)))*arb(2)/3
 
-    def radial_prices(values):
+    if radial_residual is not None:
+        total+=radial_residual.fixed_cost+radial_residual.coefficient_error
+        template=[tuple(map(enclose,r)) for r in radial_residual.template]
+
+    def radial_prices(values,row=None):
         response = values if multiple else [values[0]*a for a in eta]
-        return [r+b for r,b in zip(response,xi,strict=True)]
+        priced=[r+b for r,b in zip(response,xi,strict=True)]
+        if radial_residual is None:
+            return priced
+        factor=2*row*enclose(1-radial_residual.tail/schedule[ci][1])
+        return [p+factor*g for p,g in zip(priced,template[ste],strict=True)]
 
     moments=[]
     for m,table in enumerate(psi,1):
@@ -229,7 +247,7 @@ def certify_price(args):
                            for i in range(3)])
             return out
         AA=ang(g)
-        radius=width_radius(guard,radial_prices(F),AA)
+        radius=width_radius(guard,radial_prices(F,c0.union(c1)),AA)
         U=enclose(min(3*radius,Q(4,3)) if radius else Q(4,3))
         V=enclose(min(radius,Q(2,3)) if radius else Q(2,3))
         # Fixed feasible width p on the panel: the row term is affine in sqrt(t).
@@ -242,7 +260,7 @@ def certify_price(args):
         widths,grid,mesh=width_table(radius,width,diag,angle)
         def support(C,D,F,G):
             co=ang(G)
-            rr=[[-price,C,*D] for price in radial_prices(F)]
+            rr=[[-price,C,*D] for price in radial_prices(F,C)]
             for m,L in enumerate(co,1):
                 for i,p in enumerate(L):
                     rr[i].append(p)

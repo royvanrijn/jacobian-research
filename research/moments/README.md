@@ -1780,6 +1780,16 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Quantized cyclic residual heads and radial trace coupling | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CYCLIC_RESIDUAL_LATTICE.md) |
 | Continuous D875 seam comparison up to .0212 through .881 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D875_SEAM_JOIN.md) |
 | Unrestricted balanced three-cell stability and uniqueness through .881 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D875_EXTERIOR_0881.md) |
+| Adaptive radial shells close the D875 inner region through .8825 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D875_INNER_08825.md) |
+| Radial Gram residual strengthens directed D875 prices | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D875_RADIAL_RESIDUAL_PRICES.md) |
+| Finite reflection swaps constrain actual inversion and spill jointly | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FOLD_SPILL.md) |
+| Uniform relative arclength stress bounds for three displaced arms | Internal result | proved | [Source](../plurality-stability/THREE_CELL_UNIFORM_ARCLENGTH_STRESS_BALANCE.md) |
+| Signed balance forces a small three-arm apex to be centered near one | Internal result | proved | [Source](../plurality-stability/THREE_CELL_UNIFORM_ARCLENGTH_APEX_CANCELLATION.md) |
+| Uniform small-apex right-contact rigidity with disjoint compact extra graphs | Internal result | proved | [Source](../plurality-stability/THREE_CELL_COMPACT_EXTRA_INTERFACE_DELETION.md) |
+| Unrestricted balanced three-cell stability and uniqueness through .8825 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D875_EXTERIOR_08825.md) |
+| Angular curvature controls the dilation probe and detects an invisible scalar-pair defect | Internal result | proved | [Source](../plurality-stability/THREE_CELL_DILATION_PAIR_MOMENT_OBSTRUCTION.md) |
+| Balanced six-choice cyclic-orbit assignments strengthen the matched angular anchor | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BALANCED_ORBIT_ANCHOR.md) |
+| Degree-ten radial identities and 74 finite tilts leave a large-energy DC6 witness | Internal result | proved | [Source](../plurality-stability/THREE_CELL_REWEIGHT_STACKED_PROBE.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
