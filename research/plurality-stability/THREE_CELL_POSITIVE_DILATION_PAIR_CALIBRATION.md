@@ -353,3 +353,5 @@ Indeed \(T_q^{(4)}f(X)= (T_q^{(2)}f)(X)\) because \(X\) is an orthogonal Gaussia
 The competitor conditions require an anchor and a proposed transformation or measurable swapped slices. They do not by themselves prove radial score reversal for an arbitrary nonsimplex maximizer. The unresolved comparison is to derive sufficient positive gain, or sufficiently strong bounds in (CPQ3)–(CPQ5), across every remaining right-contact configuration.
 
 [Shared-assignment competitor experiments at .905](THREE_CELL_CPQ_BALANCED_COMPETITOR_PILOT.md)
+
+[Centered conditional variance and balanced swaps in the same regret budget](THREE_CELL_CALIBRATION_VARIANCE_AND_SWAPS.md)

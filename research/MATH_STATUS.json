@@ -39146,6 +39146,137 @@
           "replay_commands": [
             "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d875_exterior_0884.py --workers 6"
           ]
+        },
+        {
+          "id": "PIS-THREE-CELL-CYCLIC-PURIFICATION-GAIN",
+          "title": "Shared radial purification and exclusion of core-confined noncyclic defects",
+          "canonical_source": "plurality-stability/THREE_CELL_CYCLIC_PURIFICATION_GAIN.md",
+          "checker": "plurality-stability/check_three_cell_cyclic_purification_gain.py",
+          "scope": "For an ordinary balanced planar partition, purification of its cyclic projection gives the positive all-harmonic estimate (CG2) in its actual radial trace. On [.90,.91], any partition with stability at least the simplex and noncyclic part confined inside radius .457 is the simplex. If B>0 the projected weighted radial trace outside .30 exceeds sqrt(B)/4.",
+          "verification_note": "Written Fourier and orbital covariance proof, projected Mehler feature estimate, and directed radial integrals.",
+          "bounds": [
+            {
+              "quantity": "Radius through which support of the noncyclic part forces simplex rigidity",
+              "sense": "lower",
+              "expression": "457/1000",
+              "domain": "Balanced planar challengers on [.90,.91] with noncyclic part vanishing outside this radius"
+            }
+          ],
+          "state": "proved",
+          "artifact_hash": "sha256:e77cbfb6c1bb70c5c06268f34f7e885f7e39168994b765845f7c4221dafb6431",
+          "proof_type": "Analytic comparison and directed Arb replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            ".venv/bin/python -B research/plurality-stability/check_three_cell_cyclic_purification_gain.py"
+          ],
+          "evidence": []
+        },
+        {
+          "id": "PIS-THREE-CELL-RADIAL-PHASE-PROPAGATION-90-91",
+          "title": "Radial propagation of the phase and a chart-free simplex entry",
+          "canonical_source": "plurality-stability/THREE_CELL_RADIAL_PHASE_PROPAGATION.md",
+          "checker": "plurality-stability/check_three_cell_radial_phase_propagation.py",
+          "scope": "On every compact interior rate interval the equal-width cyclic deficit bounds squared ordinary Gaussian label distance to an aligned simplex. On [.90,.91], any ordinary balanced S_r(A)>=S_r(T) challenger has distance at most 35 b + 170000 b^2 + 1.2e-9 in terms of its noncyclic norm. Actual maximizers with b<=1.08e-5 are simplex by the strict winner basin, without an anchor, slope, or incoming chart.",
+          "verification_note": "Written full angular-kernel phase propagation, summable general compact rate estimate and directed panel-flow comparison with exact rational routing.",
+          "bounds": [
+            {
+              "quantity": "Sufficient noncyclic smoothed-score norm for actual-maximizer simplex rigidity",
+              "sense": "lower",
+              "expression": "27/2500000",
+              "domain": "Actual balanced planar maximizers on [.90,.91]"
+            }
+          ],
+          "state": "proved",
+          "artifact_hash": "sha256:dc34ed527f780e78464caa87c5bad7a973d4b1f41c8fb43197514a1b6f89faf5",
+          "proof_type": "Analytic comparison and directed Arb replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            ".venv/bin/python -B research/plurality-stability/check_three_cell_radial_phase_propagation.py"
+          ],
+          "evidence": [
+            "plurality-stability/three_cell_radial_phase_flow.json"
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-CALIBRATION-VARIANCE-AND-SWAPS",
+          "title": "Centered calibration variance and exact balanced swaps",
+          "canonical_source": "plurality-stability/THREE_CELL_CALIBRATION_VARIANCE_AND_SWAPS.md",
+          "checker": null,
+          "scope": "For arbitrary planar assignments the centered conditional variance is bounded below using separate or joint small-ball bounds, and adds to the shared panel mean-square term. For actual maximizers on [.90,.91], balanced level-wise swaps force additional incoming posterior mass and the full-transfer regret term (CV7).",
+          "verification_note": "Analytic conditional density and balanced circulation argument. Floating-point matched polar replay measures the variance contribution on off-contact candidates.",
+          "bounds": [],
+          "state": "proved",
+          "artifact_hash": null,
+          "proof_type": "Written analytic proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [],
+          "evidence": []
+        },
+        {
+          "id": "PIS-THREE-CELL-D875-D900-ADVERSE-OVERLAP",
+          "title": "Directed transfer of the D875 and D900 adverse moments",
+          "canonical_source": "plurality-stability/THREE_CELL_D875_D900_ADVERSE_OVERLAP.md",
+          "checker": "plurality-stability/check_three_cell_d875_d900_adverse_overlap.py",
+          "scope": "For nonconstant balanced width profiles with nonnegative aligned-arc gain anywhere on [.884,.890], the fixed D900 moment is nonzero and satisfies directed norm and orientation constraints with D875. The signed AP4 estimate gives c=.89412 and tau=.75; the sharp diagonal estimate gives c=.90399 and tau=.64. Both estimates have stronger bounds on the shorter slabs.",
+          "verification_note": "Written shared reciprocal-row Gram and directed positive-definite certificates for the ordinary diagonal and signed AP4 comparisons. The nonzero moment region requires further coverage.",
+          "bounds": [],
+          "state": "proved",
+          "artifact_hash": "sha256:8df71a812effa0d4efd73357a6b15c144e292dd622c661bb655d88a99f9c5358",
+          "proof_type": "Analytic comparison and directed Arb replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            ".venv/bin/python -B research/plurality-stability/check_three_cell_d875_d900_adverse_overlap.py",
+            ".venv/bin/python -B research/plurality-stability/check_three_cell_ap4_d875_d900_overlap.py"
+          ],
+          "evidence": [
+            "plurality-stability/check_three_cell_ap4_d875_d900_overlap.py"
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-RECTANGULAR-BRIDGE-0888",
+          "title": "Continuous D900 moment rectangle comparison from .884 to .888",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_RECTANGULAR_0888_BRIDGE.md",
+          "checker": "plurality-stability/check_three_cell_d900_rectangular_0888_bridge.py",
+          "evidence": [
+            "plurality-stability/three_cell_d900_rectangular_0888_bridge.json.xz"
+          ],
+          "scope": "All balanced measurable width profiles with the fixed ordered D900 moment (x,y-x,-y), x in [.025,.035] and y in [.040,.054], have strict aligned-arc deficit throughout [.884,.888]. This claim is regional.",
+          "verification_note": "One exact priced bound at .888 is checked at the five ordered rectangle vertices and joined to the known .884 endpoint by a directed squared-rate chord.",
+          "bounds": [
+            {
+              "quantity": "Absolute aligned-arc deficit at rate .888",
+              "sense": "lower",
+              "expression": "46/1000000",
+              "domain": "Balanced width profiles in the stated ordered D900 rectangle"
+            }
+          ],
+          "state": "proved",
+          "artifact_hash": "sha256:148ad988dfaa943dbbf82cb3fa73c2b4836806120a76b22ead8716935e6a06c1",
+          "proof_type": "Analytic comparison and directed Arb replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            ".venv/bin/python -B research/plurality-stability/check_three_cell_d900_rectangular_0888_bridge.py"
+          ]
         }
       ],
       "open_questions": [
@@ -358603,7 +358734,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_POSITIVE_DILATION_PAIR_CALIBRATION.md",
-            "sha256": "f866a3e2acd4ed71a5e9e82805e0cf4ae1d05420ed2ef29c2cad5051e57c8134",
+            "sha256": "5cb8f8e7f6d158a838d8d4f38b61c09393f8dee1165ff47b23cd5f4da1e70218",
             "locator": "CPQ1–CPQ15, positive pair-square calibration, quantitative incoming and physical-orbit regret, and balanced competitors"
           },
           {
@@ -358630,11 +358761,36 @@
             "path": "plurality-stability/THREE_CELL_CPQ_BALANCED_COMPETITOR_PILOT.md",
             "sha256": "2249c64b393bfaa123007b8d7b82eab00fc85af8b9e3fc6569ba15f768ebd29a",
             "locator": "At .905 shared categorical polar experiments test finite equal-mass swaps. Numerical scope only."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CYCLIC_PURIFICATION_GAIN.md",
+            "sha256": "196624a40b143a9c6dbe14055123dda5225d0540a207e0614518b9897f8f8f49",
+            "locator": "CG1–CG7, cyclic purification on one shared radial trace and directed exclusion of a core-confined defect"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_PHASE_PROPAGATION.md",
+            "sha256": "c3a91af272fd516c016933c3dd5994985e0df26e0d49de5a04ba052e2b32d0a0",
+            "locator": "RP1–RP11, quadratic cyclic deficit control and directed all-pair phase propagation"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CALIBRATION_VARIANCE_AND_SWAPS.md",
+            "sha256": "8c9aec71331071f6ba64207eb23b98732f84ca33e32ed6ae3560552f2b458025",
+            "locator": "CV1–CV7, conditional centered variance and exact balanced cross-angle transfers in one regret budget"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_D875_D900_ADVERSE_OVERLAP.md",
+            "sha256": "4848e2d9f3c5e83b278e87ec35b483111f0899bef72785141744128732e336f2",
+            "locator": "Directed D875 and D900 adverse Gram and ellipse transfer with the sharp diagonal and signed AP4 energy"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_D900_RECTANGULAR_0888_BRIDGE.md",
+            "sha256": "a3cfacd3513df9a806f542b5fc21ca33f5e695a496775a30929de07bee6a166d",
+            "locator": "Directed D900 regional residual price at .888 and continuous chord from .884"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Use the chart-free binary collars and standalone cut density lower bound to derive one radial arm per pair and quantitative control of the central junction for arbitrary contacts. Connect the exact radial graph comparison and long-path variation bounds to the unrestricted intermediate range. Combine the anchored return budget and the exactly balanced gate test with a proof of relative exterior fit for arbitrary tied maximizers. Use signed gluing and the three-point calibration to pay geometry from the annular cut rather than requiring overlap of microscopic interfaces. Prove a mesoscopic excess bound and a relative signed stress comparison for actual maximizers to synchronize the Steiner fit and its global Gaussian pose. Use the auxiliary-coordinate label floor to cover nearly empty exterior shells beyond the microscopic core. Use the quadratic trace allowance in the mesoscopic gluing comparison and the independent final anchors to remove assumptions about far-tail labels. Connect these to the noise-scale core using actual balanced replacement or stability, which excludes the stationary-shell obstruction. Combine the saturated radial and angular pressure estimates with robust circular collar instability and radial score order to control exceptional radii of actual maximizers. Use the localized-pressure basin where the exterior increments are diffuse, and retain finite competitor exclusions where the pressure concentrates. Turn integrated annular entry and the instability of pure circles into simultaneous width and scaled-increment entry for actual maximizers. Use the adaptive angular loss on narrow increments and the exact saturated Taylor factor on the others. Use the uniform centroid rank bound as a geometric input and couple explicit exceptional-width budgets to a global width-entry proof. Extend the profile-sensitive angular-prefix and joint midpoint-difference comparisons to a full outer cover. Prove width entry for arbitrary competing maximizers, or cover nonentry regions by the joint angular Gram and signed midpoint bounds. Apply the full local curvature where angular concentration is bounded, preserving the arbitrary central disk and exterior comparison. Use the quadratic polar controls or an exact width-weighted radial transport inside the surviving AP7 region. Keep the label angles joint when comparing central profiles, and establish actual entry into the stronger .97 compatible basin. Use the conditioned pair constraints and the concave Fréchet mean-width price on a refined continuum radial mesh. Control the radial and width interpolation errors uniformly, and join the resulting outer cover to the compatible inner comparison. Use contracted width domains or linked sum-width majorants for the moderate AP7 region, where the full-box secants fail even under exact individual floors. Join the complete outer cover to the relative core panel criterion at .95 and to the effective compatible width comparison at higher rates. Complete an outer cover of the surviving AP7 polygon using the finite radial width comparison with shared label phase floors and node-level angular penalties. Join that cover to the relative sparse-core or compatible local comparison on the same correlation bands. Above the explicit cap-only obstruction use the full small-width-difference cap range where available and strengthen the moderate-width comparison. Price the joint radial-flux and individual stability constraints together with the linked midpoint reserve across the surviving AP7 moments. Retain the sharp angular incompatibility penalty for close-width radial pairs, especially on the bands where independent alignment is locally false. Use the full shifted midpoint reserve with linked radial powers and shared clipped width moments on the nonzero AP7 probe domain, applying the low-mixing and inner-disk exclusions before the priced comparison. Preserve the relative join to the fixed-pair basin. Use the sharp paired comparison and its midpoint tangent reserve to cover the remaining two-coordinate radial moment domains. Retain the complex angular variances and joint width constraints in the finite support comparison, then join the distant branches to the verified local ball. Cover the full nonlocal moment domain above .88 using the exported quadratic price regions and exact shared angular mean constraints. Reuse directed high-rate deficit margins through the proved .88 lower anchor and Parseval upper anchor; use the quadratic cap-violation charge where it controls exceptional radial widths. Target the full unresolved band through .950 with the common two-probe geometry. Retain the analytic row-weighted angular variance reserve, which removes the directed obstruction to linear phase pricing for a fixed annular row at .950. Cover distant joint-moment regions uniformly while keeping the exact diagonal in radial tails. Couple complete angular covers to the local Hermite comparison. Continue past .950 with full common-partition angular compatibility where independent alignment fails. Use the joint amplitude cover and the three-region energy floors to constrain the surviving amplitudes and small common moments. Join the explicit 2e-12 weighted basin on [197/250,4/5] to a directed distant cover using HD5–HD8 and actual common-label moment slices. The homogeneous priced test fails across [197/250,17/20], so retain the nonlinear amplitudes. Recheck all remaining scalar or projected directional cells before claiming the band. Target a complete comparison on [0.788,0.80] with the exact diagonal, full radial variance and weighted finite angular head in DV1-DV8; use 0.82 and 0.85 as direct strength controls. Certify the distant priced moment region and match it to the small-profile comparison. Use the directional annular test and the polynomial angular inverse estimate NC1–NC9 to obtain an effective simultaneous chart for actual maximizers. Use shared geometric information in the finite band comparison; the sign of a fixed transplant at a lower anchor can reverse. Use compatible angular comparisons where the independent-pair envelope can exceed the simplex. EA1–EA3 give a finite shared-circle route to the complete angular optimum. The integer Hermite secant at a left contact imposes higher-rate width and multi-step bounds on [22/25,9/10], eliminating fast three-type radial oscillations. Slowly varying profiles and unrestricted comparison across the middle interval are still open. Radial curvature transports a projected D900 rectangle with arbitrary second moments over [22/25,9/10]. The rest of the projected domain and the unrestricted middle interval remain open. A whole-band D900-range palette theorem covers arbitrary radial mixing of equal thirds and dominant widths on [22/25,9/10], with a robust positive reserve. General profiles outside the palette neighborhoods remain open. A width chord covers the full fixed subordinate-width interval [0.18,0.22] throughout [0.88,0.90] with two directed endpoint comparisons. The remaining comparison must address simultaneously radius-varying amplitudes and general angular compatibility. The signed amplitude-aware comparison certifies arbitrary radius-variable subordinate widths in [0.1975,0.2025] on [0.88,0.90]. The wider variable-amplitude and unrestricted classes remain open. On [0.90,0.91], DC7 supplies chart-free entry at dilation energy at most 1/40000000. The two known large-energy Hermite witnesses fail non-affine stationarity and six-observation same-rate score Grams. Use those score Grams with the shared translation prices and actual winner regions, and impose the finite balanced affine anchor comparison using the joint curvature and slope. The latter bounds tangential zero-radial-flux contacts, with a large remaining difference from the entry cap. The general large-energy branch and continuation links remain open. The matched-difference density tilt supplies exact lower or upper anchor comparisons using shared moments. The winner-localizing score Gram and priced weak tests use the same assignment, with a directed exclusion for the degree-eleven palette. The antipodal head bound improves the zero-flux tangential dilation cap to 12/125. The uniform turning budget and strip multiplicity bound exclude thin layers and control clean collars. Arbitrary contenders still need entry into those geometric and small-energy regimes. The lower join now reaches .8803 and the near-one width is 10^(-354)/2. Cyclic latent tilts reject the two old templates in projected score neighborhoods regardless of the orthogonal residual. Harmonic quadratic mass is below .217 for right contacts on [.90,.91], with arbitrary radial flux, and joint normal and tangential score observations have explicit new feasibility constraints. The remaining compact intermediate band still needs arbitrary-contender entry or a global comparison. The explicit near-one width is now 10^(-344)/2. For [.90,.91], a nonsimplex maximizer must have cyclic score defect above 1.6e-7 and circular mixing above .140. At a right contact use AM1 jointly with the DC6 probe on the same scores. The missing estimate is a bound on the fourth radial moment of the cyclic angular loss and the second Hermite moment of the symmetry-breaking residual, or a balanced competitor contradiction in this large-energy branch. The conditional exclusions do not complete a continuation band. The lower angular anchor now uses exactly balanced cyclic mixtures and an exactly transported winner-score probe. Combined fourth-moment and slope bounds are available on the stated measured score classes, with the remaining large-energy branch requiring a bound on the retained score or a direct competitor. Finite cyclic orbit exchanges tie the opposite orientations to the two-equal orbit sector; unrestricted compact-band entry remains open. The lower endpoint transports the exact .88 price bank to .8803 with an empty exterior frontier and a joined absolute chord. Unrestricted coverage through the remaining intermediate compact rates is still needed. Complementary half-transfers and exact pair displacement sharpen the chart-free cyclic cutoff to 3.4e-7 for actual maximizers and to 3.17e-6 in the measured small-Y lower-anchor class. Lower-anchor budgets require a nonlinear transfer to control the original spectral moment; a finite linear bank fails already on ordinary balanced partitions. Without two-equal orbits the radial and invariant Lipschitz-seam cases are rigid, leaving the nonradially mixed orbit types and arbitrary large-defect contacts. The joined lower interval now reaches .8803 by retuning the last two directed inner rows and transporting the full exterior price bank. In the no-two-equal branch analytic continuation rules out simple closed type seams enclosing the origin; off-origin closed and noncompact seams are still not excluded. Directed refitting of five signed prices and a new endpoint join extend the lower interval to .8803. At a rightmost contact the same positive angular-loss measure couples both dilation terms and enters DC7 for b<=2.18e-6, while the moderate-defect marginal example keeps every unchanged-scale anchor feasible. The remaining branch needs a geometric or angular realization argument tying the measure and spectrum to one actual assignment. Balanced cyclic replacement and closed-seam energy exclude explicit additional configurations without two-equal orbits. Frequency-specific angular prices replace the common phase ansatz in the inner region at .881. The complete inner moment ball is now covered at that rate, leaving the exterior and the interval join. A relative curvature chord now joins the full D875 inner region |beta|<=.020 continuously on [.8803,.881]. The joined lower interval now reaches .881 by adaptive radial schedules, the relative inner seam comparison and a directed squared-rate exterior chord. Extend the joint angular and radial comparison across the remaining intermediate rates. The new .881 exterior reserve pays the interior chord to .8825 once its right exterior comparison is nonpositive; the right and inner comparisons still need proof. On [.90,.91] weighted hemispheric sorting gives an effective spill criterion, and the localized radial trace and cyclic head constraints reject the earlier moderate product model. General large-defect contacts need the joint orbit support and angular loss imposed on the same assignment, with either a global energy comparison or a balanced replacement. The joined lower interval reaches .8825 by adaptive inner shells and a finite exterior cover using the retained radial Gram residual. Extend the joint comparison to higher rates, with the signed exterior chords on the same fixed moments. Near one the signed arclength balance eliminates a small apex for the stated three proper arms, even with disjoint locally finite compact extra graphs. The required tagged skeleton, including connected or unbounded extra interfaces, remains a separate entry problem. On [.90,.91], enforce DP3-DP5 on the same angular transfer and radial-weighted agreement, and insert OBA1 in the matched finite-anchor constraints. The scalar-pair no-go preserves all isotropic and centered-affine probes while failing angular realization. The finite scored Hermite witness survives radial indicator norms through degree ten and 74 finite tilts through .97 with energy over DC7. The .985 upper centered tilt and degree-twelve indicator identity reject it. A bound for actual maximizers or complete right-contact exclusion is still needed, with a valid continuation join to the existing coverage. The complete D875 interval reaches .8835 with a closed continuous join. The west-seam reserves at .8835 improved primarily by higher directed angular cutoffs at fixed radial and width meshes. On [.90,.91] the linear exterior-row calibration pays the core interaction to cubic order, but entry into its exterior chart remains open. Physical orbit comparisons and the conical calibration of the positive DC6 pair square restrict genuine candidates; the sizable mixed/invariant branch and the continuation links remain open. The continuous D875 join reaches .884. On [.90,.91], CPQ9–CPQ14 keep the slope and a positive angular regret, strengthened by the shared categorical orbit data. The .905 pilot favors competitors that change angular label quotas; a bound at exact contact on the same assignment remains open."
+        "next_action": "Use the chart-free binary collars and standalone cut density lower bound to derive one radial arm per pair and quantitative control of the central junction for arbitrary contacts. Connect the exact radial graph comparison and long-path variation bounds to the unrestricted intermediate range. Combine the anchored return budget and the exactly balanced gate test with a proof of relative exterior fit for arbitrary tied maximizers. Use signed gluing and the three-point calibration to pay geometry from the annular cut rather than requiring overlap of microscopic interfaces. Prove a mesoscopic excess bound and a relative signed stress comparison for actual maximizers to synchronize the Steiner fit and its global Gaussian pose. Use the auxiliary-coordinate label floor to cover nearly empty exterior shells beyond the microscopic core. Use the quadratic trace allowance in the mesoscopic gluing comparison and the independent final anchors to remove assumptions about far-tail labels. Connect these to the noise-scale core using actual balanced replacement or stability, which excludes the stationary-shell obstruction. Combine the saturated radial and angular pressure estimates with robust circular collar instability and radial score order to control exceptional radii of actual maximizers. Use the localized-pressure basin where the exterior increments are diffuse, and retain finite competitor exclusions where the pressure concentrates. Turn integrated annular entry and the instability of pure circles into simultaneous width and scaled-increment entry for actual maximizers. Use the adaptive angular loss on narrow increments and the exact saturated Taylor factor on the others. Use the uniform centroid rank bound as a geometric input and couple explicit exceptional-width budgets to a global width-entry proof. Extend the profile-sensitive angular-prefix and joint midpoint-difference comparisons to a full outer cover. Prove width entry for arbitrary competing maximizers, or cover nonentry regions by the joint angular Gram and signed midpoint bounds. Apply the full local curvature where angular concentration is bounded, preserving the arbitrary central disk and exterior comparison. Use the quadratic polar controls or an exact width-weighted radial transport inside the surviving AP7 region. Keep the label angles joint when comparing central profiles, and establish actual entry into the stronger .97 compatible basin. Use the conditioned pair constraints and the concave Fréchet mean-width price on a refined continuum radial mesh. Control the radial and width interpolation errors uniformly, and join the resulting outer cover to the compatible inner comparison. Use contracted width domains or linked sum-width majorants for the moderate AP7 region, where the full-box secants fail even under exact individual floors. Join the complete outer cover to the relative core panel criterion at .95 and to the effective compatible width comparison at higher rates. Complete an outer cover of the surviving AP7 polygon using the finite radial width comparison with shared label phase floors and node-level angular penalties. Join that cover to the relative sparse-core or compatible local comparison on the same correlation bands. Above the explicit cap-only obstruction use the full small-width-difference cap range where available and strengthen the moderate-width comparison. Price the joint radial-flux and individual stability constraints together with the linked midpoint reserve across the surviving AP7 moments. Retain the sharp angular incompatibility penalty for close-width radial pairs, especially on the bands where independent alignment is locally false. Use the full shifted midpoint reserve with linked radial powers and shared clipped width moments on the nonzero AP7 probe domain, applying the low-mixing and inner-disk exclusions before the priced comparison. Preserve the relative join to the fixed-pair basin. Use the sharp paired comparison and its midpoint tangent reserve to cover the remaining two-coordinate radial moment domains. Retain the complex angular variances and joint width constraints in the finite support comparison, then join the distant branches to the verified local ball. Cover the full nonlocal moment domain above .88 using the exported quadratic price regions and exact shared angular mean constraints. Reuse directed high-rate deficit margins through the proved .88 lower anchor and Parseval upper anchor; use the quadratic cap-violation charge where it controls exceptional radial widths. Target the full unresolved band through .950 with the common two-probe geometry. Retain the analytic row-weighted angular variance reserve, which removes the directed obstruction to linear phase pricing for a fixed annular row at .950. Cover distant joint-moment regions uniformly while keeping the exact diagonal in radial tails. Couple complete angular covers to the local Hermite comparison. Continue past .950 with full common-partition angular compatibility where independent alignment fails. Use the joint amplitude cover and the three-region energy floors to constrain the surviving amplitudes and small common moments. Join the explicit 2e-12 weighted basin on [197/250,4/5] to a directed distant cover using HD5–HD8 and actual common-label moment slices. The homogeneous priced test fails across [197/250,17/20], so retain the nonlinear amplitudes. Recheck all remaining scalar or projected directional cells before claiming the band. Target a complete comparison on [0.788,0.80] with the exact diagonal, full radial variance and weighted finite angular head in DV1-DV8; use 0.82 and 0.85 as direct strength controls. Certify the distant priced moment region and match it to the small-profile comparison. Use the directional annular test and the polynomial angular inverse estimate NC1–NC9 to obtain an effective simultaneous chart for actual maximizers. Use shared geometric information in the finite band comparison; the sign of a fixed transplant at a lower anchor can reverse. Use compatible angular comparisons where the independent-pair envelope can exceed the simplex. EA1–EA3 give a finite shared-circle route to the complete angular optimum. The integer Hermite secant at a left contact imposes higher-rate width and multi-step bounds on [22/25,9/10], eliminating fast three-type radial oscillations. Slowly varying profiles and unrestricted comparison across the middle interval are still open. Radial curvature transports a projected D900 rectangle with arbitrary second moments over [22/25,9/10]. The rest of the projected domain and the unrestricted middle interval remain open. A whole-band D900-range palette theorem covers arbitrary radial mixing of equal thirds and dominant widths on [22/25,9/10], with a robust positive reserve. General profiles outside the palette neighborhoods remain open. A width chord covers the full fixed subordinate-width interval [0.18,0.22] throughout [0.88,0.90] with two directed endpoint comparisons. The remaining comparison must address simultaneously radius-varying amplitudes and general angular compatibility. The signed amplitude-aware comparison certifies arbitrary radius-variable subordinate widths in [0.1975,0.2025] on [0.88,0.90]. The wider variable-amplitude and unrestricted classes remain open. On [0.90,0.91], DC7 supplies chart-free entry at dilation energy at most 1/40000000. The two known large-energy Hermite witnesses fail non-affine stationarity and six-observation same-rate score Grams. Use those score Grams with the shared translation prices and actual winner regions, and impose the finite balanced affine anchor comparison using the joint curvature and slope. The latter bounds tangential zero-radial-flux contacts, with a large remaining difference from the entry cap. The general large-energy branch and continuation links remain open. The matched-difference density tilt supplies exact lower or upper anchor comparisons using shared moments. The winner-localizing score Gram and priced weak tests use the same assignment, with a directed exclusion for the degree-eleven palette. The antipodal head bound improves the zero-flux tangential dilation cap to 12/125. The uniform turning budget and strip multiplicity bound exclude thin layers and control clean collars. Arbitrary contenders still need entry into those geometric and small-energy regimes. The lower join now reaches .8803 and the near-one width is 10^(-354)/2. Cyclic latent tilts reject the two old templates in projected score neighborhoods regardless of the orthogonal residual. Harmonic quadratic mass is below .217 for right contacts on [.90,.91], with arbitrary radial flux, and joint normal and tangential score observations have explicit new feasibility constraints. The remaining compact intermediate band still needs arbitrary-contender entry or a global comparison. The explicit near-one width is now 10^(-344)/2. For [.90,.91], a nonsimplex maximizer must have cyclic score defect above 1.6e-7 and circular mixing above .140. At a right contact use AM1 jointly with the DC6 probe on the same scores. The missing estimate is a bound on the fourth radial moment of the cyclic angular loss and the second Hermite moment of the symmetry-breaking residual, or a balanced competitor contradiction in this large-energy branch. The conditional exclusions do not complete a continuation band. The lower angular anchor now uses exactly balanced cyclic mixtures and an exactly transported winner-score probe. Combined fourth-moment and slope bounds are available on the stated measured score classes, with the remaining large-energy branch requiring a bound on the retained score or a direct competitor. Finite cyclic orbit exchanges tie the opposite orientations to the two-equal orbit sector; unrestricted compact-band entry remains open. The lower endpoint transports the exact .88 price bank to .8803 with an empty exterior frontier and a joined absolute chord. Unrestricted coverage through the remaining intermediate compact rates is still needed. Complementary half-transfers and exact pair displacement sharpen the chart-free cyclic cutoff to 3.4e-7 for actual maximizers and to 3.17e-6 in the measured small-Y lower-anchor class. Lower-anchor budgets require a nonlinear transfer to control the original spectral moment; a finite linear bank fails already on ordinary balanced partitions. Without two-equal orbits the radial and invariant Lipschitz-seam cases are rigid, leaving the nonradially mixed orbit types and arbitrary large-defect contacts. The joined lower interval now reaches .8803 by retuning the last two directed inner rows and transporting the full exterior price bank. In the no-two-equal branch analytic continuation rules out simple closed type seams enclosing the origin; off-origin closed and noncompact seams are still not excluded. Directed refitting of five signed prices and a new endpoint join extend the lower interval to .8803. At a rightmost contact the same positive angular-loss measure couples both dilation terms and enters DC7 for b<=2.18e-6, while the moderate-defect marginal example keeps every unchanged-scale anchor feasible. The remaining branch needs a geometric or angular realization argument tying the measure and spectrum to one actual assignment. Balanced cyclic replacement and closed-seam energy exclude explicit additional configurations without two-equal orbits. Frequency-specific angular prices replace the common phase ansatz in the inner region at .881. The complete inner moment ball is now covered at that rate, leaving the exterior and the interval join. A relative curvature chord now joins the full D875 inner region |beta|<=.020 continuously on [.8803,.881]. The joined lower interval now reaches .881 by adaptive radial schedules, the relative inner seam comparison and a directed squared-rate exterior chord. Extend the joint angular and radial comparison across the remaining intermediate rates. The new .881 exterior reserve pays the interior chord to .8825 once its right exterior comparison is nonpositive; the right and inner comparisons still need proof. On [.90,.91] weighted hemispheric sorting gives an effective spill criterion, and the localized radial trace and cyclic head constraints reject the earlier moderate product model. General large-defect contacts need the joint orbit support and angular loss imposed on the same assignment, with either a global energy comparison or a balanced replacement. The joined lower interval reaches .8825 by adaptive inner shells and a finite exterior cover using the retained radial Gram residual. Extend the joint comparison to higher rates, with the signed exterior chords on the same fixed moments. Near one the signed arclength balance eliminates a small apex for the stated three proper arms, even with disjoint locally finite compact extra graphs. The required tagged skeleton, including connected or unbounded extra interfaces, remains a separate entry problem. On [.90,.91], enforce DP3-DP5 on the same angular transfer and radial-weighted agreement, and insert OBA1 in the matched finite-anchor constraints. The scalar-pair no-go preserves all isotropic and centered-affine probes while failing angular realization. The finite scored Hermite witness survives radial indicator norms through degree ten and 74 finite tilts through .97 with energy over DC7. The .985 upper centered tilt and degree-twelve indicator identity reject it. A bound for actual maximizers or complete right-contact exclusion is still needed, with a valid continuation join to the existing coverage. The complete D875 interval reaches .8835 with a closed continuous join. The west-seam reserves at .8835 improved primarily by higher directed angular cutoffs at fixed radial and width meshes. On [.90,.91] the linear exterior-row calibration pays the core interaction to cubic order, but entry into its exterior chart remains open. Physical orbit comparisons and the conical calibration of the positive DC6 pair square restrict genuine candidates; the sizable mixed/invariant branch and the continuation links remain open. The continuous D875 join reaches .884. On [.90,.91], CPQ9–CPQ14 keep the slope and a positive angular regret, strengthened by the shared categorical orbit data. The .905 pilot favors competitors that change angular label quotas; a bound at exact contact on the same assignment remains open. The phase propagation comparison gives chart-free entry on [.90,.91] for b<=1.08e-5. A separate cyclic purification test controls the shared radial trace and excludes core-confined noncyclic defects. CV1–CV7 retain conditional variance and balanced swaps in the same regret budget. The directed D875–D900 ellipse transports the two moment geometries on [.884,.890]; the remaining D900 moment region still needs a complete sign comparison. The signed AP4 overlap is stronger than the diagonal transfer. A D900 moment rectangle has strict comparison on [.884,.888], with other moments on the slab still open."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -363908,7 +364064,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_POSITIVE_DILATION_PAIR_CALIBRATION.md",
-            "sha256": "f866a3e2acd4ed71a5e9e82805e0cf4ae1d05420ed2ef29c2cad5051e57c8134",
+            "sha256": "5cb8f8e7f6d158a838d8d4f38b61c09393f8dee1165ff47b23cd5f4da1e70218",
             "locator": "CPQ1–CPQ15, positive pair-square calibration, quantitative incoming and physical-orbit regret, and balanced competitors"
           },
           {
@@ -363945,9 +364101,34 @@
             "path": "plurality-stability/THREE_CELL_ANGULAR_FIRST_LOSS_CORE.md",
             "sha256": "27e599fb130e8242cce02d39aef2f9fbd2c2bb8bb8b69208553b8c589fe6f0c4",
             "locator": "ACQ1 and the directed score core, finite tagged arms and consecutive traces on [.07,.12]"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CYCLIC_PURIFICATION_GAIN.md",
+            "sha256": "196624a40b143a9c6dbe14055123dda5225d0540a207e0614518b9897f8f8f49",
+            "locator": "CG1–CG7, cyclic purification on one shared radial trace and directed exclusion of a core-confined defect"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_PHASE_PROPAGATION.md",
+            "sha256": "c3a91af272fd516c016933c3dd5994985e0df26e0d49de5a04ba052e2b32d0a0",
+            "locator": "RP1–RP11, quadratic cyclic deficit control and directed all-pair phase propagation"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CALIBRATION_VARIANCE_AND_SWAPS.md",
+            "sha256": "8c9aec71331071f6ba64207eb23b98732f84ca33e32ed6ae3560552f2b458025",
+            "locator": "CV1–CV7, conditional centered variance and exact balanced cross-angle transfers in one regret budget"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_D875_D900_ADVERSE_OVERLAP.md",
+            "sha256": "4848e2d9f3c5e83b278e87ec35b483111f0899bef72785141744128732e336f2",
+            "locator": "Directed D875 and D900 adverse Gram and ellipse transfer with the sharp diagonal and signed AP4 energy"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_D900_RECTANGULAR_0888_BRIDGE.md",
+            "sha256": "a3cfacd3513df9a806f542b5fc21ca33f5e695a496775a30929de07bee6a166d",
+            "locator": "Directed D900 regional residual price at .888 and continuous chord from .884"
           }
         ],
-        "next_action": "Use the chart-free binary collars and standalone cut density lower bound to derive one radial arm per pair and quantitative control of the central junction for arbitrary contacts. Connect the exact radial graph comparison and long-path variation bounds to the unrestricted intermediate range. Combine the anchored return budget and the exactly balanced gate test with a proof of relative exterior fit for arbitrary tied maximizers. Use signed gluing and the three-point calibration to pay geometry from the annular cut rather than requiring overlap of microscopic interfaces. Prove a mesoscopic excess bound and a relative signed stress comparison for actual maximizers to synchronize the Steiner fit and its global Gaussian pose. Use the auxiliary-coordinate label floor to cover nearly empty exterior shells beyond the microscopic core. Use the quadratic trace allowance in the mesoscopic gluing comparison and the independent final anchors to remove assumptions about far-tail labels. Connect these to the noise-scale core using actual balanced replacement or stability, which excludes the stationary-shell obstruction. Combine the saturated radial and angular pressure estimates with robust circular collar instability and radial score order to control exceptional radii of actual maximizers. Use the localized-pressure basin where the exterior increments are diffuse, and retain finite competitor exclusions where the pressure concentrates. Turn integrated annular entry and the instability of pure circles into simultaneous width and scaled-increment entry for actual maximizers. Use the adaptive angular loss on narrow increments and the exact saturated Taylor factor on the others. Use the uniform centroid rank bound as a geometric input and couple explicit exceptional-width budgets to a global width-entry proof. Extend the profile-sensitive angular-prefix and joint midpoint-difference comparisons to a full outer cover. Prove width entry for arbitrary competing maximizers, or cover nonentry regions by the joint angular Gram and signed midpoint bounds. Apply the full local curvature where angular concentration is bounded, preserving the arbitrary central disk and exterior comparison. Use the quadratic polar controls or an exact width-weighted radial transport inside the surviving AP7 region. Keep the label angles joint when comparing central profiles, and establish actual entry into the stronger .97 compatible basin. Use the conditioned pair constraints and the concave Fréchet mean-width price on a refined continuum radial mesh. Control the radial and width interpolation errors uniformly, and join the resulting outer cover to the compatible inner comparison. Use contracted width domains or linked sum-width majorants for the moderate AP7 region, where the full-box secants fail even under exact individual floors. Join the complete outer cover to the relative core panel criterion at .95 and to the effective compatible width comparison at higher rates. Complete an outer cover of the surviving AP7 polygon using the finite radial width comparison with shared label phase floors and node-level angular penalties. Join that cover to the relative sparse-core or compatible local comparison on the same correlation bands. Above the explicit cap-only obstruction use the full small-width-difference cap range where available and strengthen the moderate-width comparison. Price the joint radial-flux and individual stability constraints together with the linked midpoint reserve across the surviving AP7 moments. Retain the sharp angular incompatibility penalty for close-width radial pairs, especially on the bands where independent alignment is locally false. Use the full shifted midpoint reserve with linked radial powers and shared clipped width moments on the nonzero AP7 probe domain, applying the low-mixing and inner-disk exclusions before the priced comparison. Preserve the relative join to the fixed-pair basin. Use the sharp paired comparison and its midpoint tangent reserve to cover the remaining two-coordinate radial moment domains. Retain the complex angular variances and joint width constraints in the finite support comparison, then join the distant branches to the verified local ball. Cover the full nonlocal moment domain above .88 using the exported quadratic price regions and exact shared angular mean constraints. Reuse directed high-rate deficit margins through the proved .88 lower anchor and Parseval upper anchor; use the quadratic cap-violation charge where it controls exceptional radial widths. Target the full unresolved band through .950 with the common two-probe geometry. Retain the analytic row-weighted angular variance reserve, which removes the directed obstruction to linear phase pricing for a fixed annular row at .950. Cover distant joint-moment regions uniformly while keeping the exact diagonal in radial tails. Couple complete angular covers to the local Hermite comparison. Continue past .950 with full common-partition angular compatibility where independent alignment fails. Use the joint amplitude cover and the three-region energy floors to constrain the surviving amplitudes and small common moments. Join the explicit 2e-12 weighted basin on [197/250,4/5] to a directed distant cover using HD5–HD8 and actual common-label moment slices. The homogeneous priced test fails across [197/250,17/20], so retain the nonlinear amplitudes. Recheck all remaining scalar or projected directional cells before claiming the band. Target a complete comparison on [0.788,0.80] with the exact diagonal, full radial variance and weighted finite angular head in DV1-DV8; use 0.82 and 0.85 as direct strength controls. Certify the distant priced moment region and match it to the small-profile comparison. Use the directional annular test and the polynomial angular inverse estimate NC1–NC9 to obtain an effective simultaneous chart for actual maximizers. Use shared geometric information in the finite band comparison; the sign of a fixed transplant at a lower anchor can reverse. For the middle band, use the affine trace sorting cut and cubic score-controlled support comparison on the same assignment as the signed ray energy, including nonhemispheric candidates. For the high-rate comparison, use the common angular transfer bound and the exact-kernel three-radius correction SA1–SA5, or a geometric comparison on actual maximizers. AK1–AK3 require joint radii and PF1–PF4 supply a sharp constrained perimeter benchmark. EA1–EA3 and ER1–ER3 give quantitative finite shared-circle comparisons, including error relative to score regret. The directed 0.9613 width witness requires angular compatibility before the upper interval. Finite exchanges gain for opposite turns and for paired alternating-width annuli. A gain on the adverse untwisted profile or on general actual contacts remains open. The discrete exterior theorem identifies exact repeating tails. For general maximizers, the missing exterior input is quantitative control of the rescaled interface and its score traces. The paired compact-extra-interface and annular propagation results reduce this geometric route to a finite-region tagged chart with a common apex, conical support of matching aperture, and entry of arbitrary contenders into that regime. The central network parity result does not supply same-tag arms through its internal junctions. The bounded common-apex proof and the arclength comparison now allow arbitrary slopes on the compact tagged arms. The explicit exterior sign test works at the existing aperture once the annular normal and purity inputs hold. The short-lens obstruction leaves a signed winning-score gap and missing-tag surface interaction to pay. Obtain a usable bounded topology and annular threshold for actual middle-range right contacts. The truncated-arm estimate pays the missing tagged length up to the square of a local basin radius. Bound the total loss of short-lens or multi-junction configurations in that scale. The adaptive corridor and aggregate graph estimates charge all bad arcs at once, with a quadratic clean-ramp comparison and a local mass threshold for clusters. A localized balanced short-lens counterexample forces use of exterior score information. The exterior curvature test identifies a quantitative same-label condition, and splicing these corridor bounds into a usable uniform basin remains open. At a right contact the finite network can support quadrilateral faces as well as two-junction lenses. The exact lens-source test charges the extra same-label posterior and curvature. The centered truncated-arm entry bypasses core topology if the cutoff and missing tagged length are sufficiently small. The exterior continuation now needs only finite annular source and orientation inputs; establishing these and the intervening radial chart for arbitrary contacts remains open. Paying the leading missing interaction by the fixed boundary traces now allows a core radius of 1/150000 on [0.90,0.91] with a complete exterior chart, or 1/32000 for aligned exits. An explicit chart-free dilation cap now enters the strict basin on [0.90,0.91], via coarse conical approximation followed by a directly certified three-arc trace. Compute the signed fourth-degree agreement probe on surviving candidates to bound the dilation energy or exclude its larger values. The local signed collar criterion requires density-normalized reversal loss. The far-collar example excludes replacement by an absolute loss and small-window optimality. The two unconditional optimality ranges have not joined. On [0.90,0.91], DC7 supplies chart-free entry at dilation energy at most 1/40000000. The two known large-energy Hermite witnesses fail non-affine stationarity and six-observation same-rate score Grams. Use those score Grams with the shared translation prices and actual winner regions, and impose the finite balanced affine anchor comparison using the joint curvature and slope. The latter bounds tangential zero-radial-flux contacts, with a large remaining difference from the entry cap. The general large-energy branch and continuation links remain open. The matched-difference density tilt supplies exact lower or upper anchor comparisons using shared moments. The winner-localizing score Gram and priced weak tests use the same assignment, with a directed exclusion for the degree-eleven palette. The antipodal head bound improves the zero-flux tangential dilation cap to 12/125. The uniform turning budget and strip multiplicity bound exclude thin layers and control clean collars. Arbitrary contenders still need entry into those geometric and small-energy regimes. The lower join now reaches .8803 and the near-one width is 10^(-354)/2. Cyclic latent tilts reject the two old templates in projected score neighborhoods regardless of the orthogonal residual. Harmonic quadratic mass is below .217 for right contacts on [.90,.91], with arbitrary radial flux, and joint normal and tangential score observations have explicit new feasibility constraints. The remaining compact intermediate band still needs arbitrary-contender entry or a global comparison. The explicit near-one width is now 10^(-344)/2. For [.90,.91], a nonsimplex maximizer must have cyclic score defect above 1.6e-7 and circular mixing above .140. At a right contact use AM1 jointly with the DC6 probe on the same scores. The missing estimate is a bound on the fourth radial moment of the cyclic angular loss and the second Hermite moment of the symmetry-breaking residual, or a balanced competitor contradiction in this large-energy branch. The conditional exclusions do not complete a continuation band. The lower angular anchor now uses exactly balanced cyclic mixtures and an exactly transported winner-score probe. Combined fourth-moment and slope bounds are available on the stated measured score classes, with the remaining large-energy branch requiring a bound on the retained score or a direct competitor. Finite cyclic orbit exchanges tie the opposite orientations to the two-equal orbit sector; unrestricted compact-band entry remains open. The lower endpoint transports the exact .88 price bank to .8803 with an empty exterior frontier and a joined absolute chord. Unrestricted coverage through the remaining intermediate compact rates is still needed. Complementary half-transfers and exact pair displacement sharpen the chart-free cyclic cutoff to 3.4e-7 for actual maximizers and to 3.17e-6 in the measured small-Y lower-anchor class. Lower-anchor budgets require a nonlinear transfer to control the original spectral moment; a finite linear bank fails already on ordinary balanced partitions. Without two-equal orbits the radial and invariant Lipschitz-seam cases are rigid, leaving the nonradially mixed orbit types and arbitrary large-defect contacts. The joined lower interval now reaches .8803 by retuning the last two directed inner rows and transporting the full exterior price bank. In the no-two-equal branch analytic continuation rules out simple closed type seams enclosing the origin; off-origin closed and noncompact seams are still not excluded. Directed refitting of five signed prices and a new endpoint join extend the lower interval to .8803. At a rightmost contact the same positive angular-loss measure couples both dilation terms and enters DC7 for b<=2.18e-6, while the moderate-defect marginal example keeps every unchanged-scale anchor feasible. The remaining branch needs a geometric or angular realization argument tying the measure and spectrum to one actual assignment. Balanced cyclic replacement and closed-seam energy exclude explicit additional configurations without two-equal orbits. Frequency-specific angular prices replace the common phase ansatz in the inner region at .881. The complete inner moment ball is now covered at that rate, leaving the exterior and the interval join. A relative curvature chord now joins the full D875 inner region |beta|<=.020 continuously on [.8803,.881]. The joined lower interval now reaches .881 by adaptive radial schedules, the relative inner seam comparison and a directed squared-rate exterior chord. Extend the joint angular and radial comparison across the remaining intermediate rates. The new .881 exterior reserve pays the interior chord to .8825 once its right exterior comparison is nonpositive; the right and inner comparisons still need proof. On [.90,.91] weighted hemispheric sorting gives an effective spill criterion, and the localized radial trace and cyclic head constraints reject the earlier moderate product model. General large-defect contacts need the joint orbit support and angular loss imposed on the same assignment, with either a global energy comparison or a balanced replacement. The joined lower interval reaches .8825 by adaptive inner shells and a finite exterior cover using the retained radial Gram residual. Extend the joint comparison to higher rates, with the signed exterior chords on the same fixed moments. Near one the signed arclength balance eliminates a small apex for the stated three proper arms, even with disjoint locally finite compact extra graphs. The required tagged skeleton, including connected or unbounded extra interfaces, remains a separate entry problem. On [.90,.91], enforce DP3-DP5 on the same angular transfer and radial-weighted agreement, and insert OBA1 in the matched finite-anchor constraints. The scalar-pair no-go preserves all isotropic and centered-affine probes while failing angular realization. The finite scored Hermite witness survives radial indicator norms through degree ten and 74 finite tilts through .97 with energy over DC7. The .985 upper centered tilt and degree-twelve indicator identity reject it. A bound for actual maximizers or complete right-contact exclusion is still needed, with a valid continuation join to the existing coverage. The complete D875 interval reaches .8835 with a closed continuous join. The west-seam reserves at .8835 improved primarily by higher directed angular cutoffs at fixed radial and width meshes. On [.90,.91] the linear exterior-row calibration pays the core interaction to cubic order, but entry into its exterior chart remains open. Physical orbit comparisons and the conical calibration of the positive DC6 pair square restrict genuine candidates; the sizable mixed/invariant branch and the continuation links remain open. The continuous D875 join reaches .884. On [.90,.91], CPQ9–CPQ14 keep the slope and a positive angular regret, strengthened by the shared categorical orbit data. The .905 pilot favors competitors that change angular label quotas; a bound at exact contact on the same assignment remains open. For the finite-arm route, certify score winding and genuine-junction confinement at radii paying the explicit truncation loss. The small noncyclic-energy case gives a core tagged chart through radius .12."
+        "next_action": "Use the chart-free binary collars and standalone cut density lower bound to derive one radial arm per pair and quantitative control of the central junction for arbitrary contacts. Connect the exact radial graph comparison and long-path variation bounds to the unrestricted intermediate range. Combine the anchored return budget and the exactly balanced gate test with a proof of relative exterior fit for arbitrary tied maximizers. Use signed gluing and the three-point calibration to pay geometry from the annular cut rather than requiring overlap of microscopic interfaces. Prove a mesoscopic excess bound and a relative signed stress comparison for actual maximizers to synchronize the Steiner fit and its global Gaussian pose. Use the auxiliary-coordinate label floor to cover nearly empty exterior shells beyond the microscopic core. Use the quadratic trace allowance in the mesoscopic gluing comparison and the independent final anchors to remove assumptions about far-tail labels. Connect these to the noise-scale core using actual balanced replacement or stability, which excludes the stationary-shell obstruction. Combine the saturated radial and angular pressure estimates with robust circular collar instability and radial score order to control exceptional radii of actual maximizers. Use the localized-pressure basin where the exterior increments are diffuse, and retain finite competitor exclusions where the pressure concentrates. Turn integrated annular entry and the instability of pure circles into simultaneous width and scaled-increment entry for actual maximizers. Use the adaptive angular loss on narrow increments and the exact saturated Taylor factor on the others. Use the uniform centroid rank bound as a geometric input and couple explicit exceptional-width budgets to a global width-entry proof. Extend the profile-sensitive angular-prefix and joint midpoint-difference comparisons to a full outer cover. Prove width entry for arbitrary competing maximizers, or cover nonentry regions by the joint angular Gram and signed midpoint bounds. Apply the full local curvature where angular concentration is bounded, preserving the arbitrary central disk and exterior comparison. Use the quadratic polar controls or an exact width-weighted radial transport inside the surviving AP7 region. Keep the label angles joint when comparing central profiles, and establish actual entry into the stronger .97 compatible basin. Use the conditioned pair constraints and the concave Fréchet mean-width price on a refined continuum radial mesh. Control the radial and width interpolation errors uniformly, and join the resulting outer cover to the compatible inner comparison. Use contracted width domains or linked sum-width majorants for the moderate AP7 region, where the full-box secants fail even under exact individual floors. Join the complete outer cover to the relative core panel criterion at .95 and to the effective compatible width comparison at higher rates. Complete an outer cover of the surviving AP7 polygon using the finite radial width comparison with shared label phase floors and node-level angular penalties. Join that cover to the relative sparse-core or compatible local comparison on the same correlation bands. Above the explicit cap-only obstruction use the full small-width-difference cap range where available and strengthen the moderate-width comparison. Price the joint radial-flux and individual stability constraints together with the linked midpoint reserve across the surviving AP7 moments. Retain the sharp angular incompatibility penalty for close-width radial pairs, especially on the bands where independent alignment is locally false. Use the full shifted midpoint reserve with linked radial powers and shared clipped width moments on the nonzero AP7 probe domain, applying the low-mixing and inner-disk exclusions before the priced comparison. Preserve the relative join to the fixed-pair basin. Use the sharp paired comparison and its midpoint tangent reserve to cover the remaining two-coordinate radial moment domains. Retain the complex angular variances and joint width constraints in the finite support comparison, then join the distant branches to the verified local ball. Cover the full nonlocal moment domain above .88 using the exported quadratic price regions and exact shared angular mean constraints. Reuse directed high-rate deficit margins through the proved .88 lower anchor and Parseval upper anchor; use the quadratic cap-violation charge where it controls exceptional radial widths. Target the full unresolved band through .950 with the common two-probe geometry. Retain the analytic row-weighted angular variance reserve, which removes the directed obstruction to linear phase pricing for a fixed annular row at .950. Cover distant joint-moment regions uniformly while keeping the exact diagonal in radial tails. Couple complete angular covers to the local Hermite comparison. Continue past .950 with full common-partition angular compatibility where independent alignment fails. Use the joint amplitude cover and the three-region energy floors to constrain the surviving amplitudes and small common moments. Join the explicit 2e-12 weighted basin on [197/250,4/5] to a directed distant cover using HD5–HD8 and actual common-label moment slices. The homogeneous priced test fails across [197/250,17/20], so retain the nonlinear amplitudes. Recheck all remaining scalar or projected directional cells before claiming the band. Target a complete comparison on [0.788,0.80] with the exact diagonal, full radial variance and weighted finite angular head in DV1-DV8; use 0.82 and 0.85 as direct strength controls. Certify the distant priced moment region and match it to the small-profile comparison. Use the directional annular test and the polynomial angular inverse estimate NC1–NC9 to obtain an effective simultaneous chart for actual maximizers. Use shared geometric information in the finite band comparison; the sign of a fixed transplant at a lower anchor can reverse. For the middle band, use the affine trace sorting cut and cubic score-controlled support comparison on the same assignment as the signed ray energy, including nonhemispheric candidates. For the high-rate comparison, use the common angular transfer bound and the exact-kernel three-radius correction SA1–SA5, or a geometric comparison on actual maximizers. AK1–AK3 require joint radii and PF1–PF4 supply a sharp constrained perimeter benchmark. EA1–EA3 and ER1–ER3 give quantitative finite shared-circle comparisons, including error relative to score regret. The directed 0.9613 width witness requires angular compatibility before the upper interval. Finite exchanges gain for opposite turns and for paired alternating-width annuli. A gain on the adverse untwisted profile or on general actual contacts remains open. The discrete exterior theorem identifies exact repeating tails. For general maximizers, the missing exterior input is quantitative control of the rescaled interface and its score traces. The paired compact-extra-interface and annular propagation results reduce this geometric route to a finite-region tagged chart with a common apex, conical support of matching aperture, and entry of arbitrary contenders into that regime. The central network parity result does not supply same-tag arms through its internal junctions. The bounded common-apex proof and the arclength comparison now allow arbitrary slopes on the compact tagged arms. The explicit exterior sign test works at the existing aperture once the annular normal and purity inputs hold. The short-lens obstruction leaves a signed winning-score gap and missing-tag surface interaction to pay. Obtain a usable bounded topology and annular threshold for actual middle-range right contacts. The truncated-arm estimate pays the missing tagged length up to the square of a local basin radius. Bound the total loss of short-lens or multi-junction configurations in that scale. The adaptive corridor and aggregate graph estimates charge all bad arcs at once, with a quadratic clean-ramp comparison and a local mass threshold for clusters. A localized balanced short-lens counterexample forces use of exterior score information. The exterior curvature test identifies a quantitative same-label condition, and splicing these corridor bounds into a usable uniform basin remains open. At a right contact the finite network can support quadrilateral faces as well as two-junction lenses. The exact lens-source test charges the extra same-label posterior and curvature. The centered truncated-arm entry bypasses core topology if the cutoff and missing tagged length are sufficiently small. The exterior continuation now needs only finite annular source and orientation inputs; establishing these and the intervening radial chart for arbitrary contacts remains open. Paying the leading missing interaction by the fixed boundary traces now allows a core radius of 1/150000 on [0.90,0.91] with a complete exterior chart, or 1/32000 for aligned exits. An explicit chart-free dilation cap now enters the strict basin on [0.90,0.91], via coarse conical approximation followed by a directly certified three-arc trace. Compute the signed fourth-degree agreement probe on surviving candidates to bound the dilation energy or exclude its larger values. The local signed collar criterion requires density-normalized reversal loss. The far-collar example excludes replacement by an absolute loss and small-window optimality. The two unconditional optimality ranges have not joined. On [0.90,0.91], DC7 supplies chart-free entry at dilation energy at most 1/40000000. The two known large-energy Hermite witnesses fail non-affine stationarity and six-observation same-rate score Grams. Use those score Grams with the shared translation prices and actual winner regions, and impose the finite balanced affine anchor comparison using the joint curvature and slope. The latter bounds tangential zero-radial-flux contacts, with a large remaining difference from the entry cap. The general large-energy branch and continuation links remain open. The matched-difference density tilt supplies exact lower or upper anchor comparisons using shared moments. The winner-localizing score Gram and priced weak tests use the same assignment, with a directed exclusion for the degree-eleven palette. The antipodal head bound improves the zero-flux tangential dilation cap to 12/125. The uniform turning budget and strip multiplicity bound exclude thin layers and control clean collars. Arbitrary contenders still need entry into those geometric and small-energy regimes. The lower join now reaches .8803 and the near-one width is 10^(-354)/2. Cyclic latent tilts reject the two old templates in projected score neighborhoods regardless of the orthogonal residual. Harmonic quadratic mass is below .217 for right contacts on [.90,.91], with arbitrary radial flux, and joint normal and tangential score observations have explicit new feasibility constraints. The remaining compact intermediate band still needs arbitrary-contender entry or a global comparison. The explicit near-one width is now 10^(-344)/2. For [.90,.91], a nonsimplex maximizer must have cyclic score defect above 1.6e-7 and circular mixing above .140. At a right contact use AM1 jointly with the DC6 probe on the same scores. The missing estimate is a bound on the fourth radial moment of the cyclic angular loss and the second Hermite moment of the symmetry-breaking residual, or a balanced competitor contradiction in this large-energy branch. The conditional exclusions do not complete a continuation band. The lower angular anchor now uses exactly balanced cyclic mixtures and an exactly transported winner-score probe. Combined fourth-moment and slope bounds are available on the stated measured score classes, with the remaining large-energy branch requiring a bound on the retained score or a direct competitor. Finite cyclic orbit exchanges tie the opposite orientations to the two-equal orbit sector; unrestricted compact-band entry remains open. The lower endpoint transports the exact .88 price bank to .8803 with an empty exterior frontier and a joined absolute chord. Unrestricted coverage through the remaining intermediate compact rates is still needed. Complementary half-transfers and exact pair displacement sharpen the chart-free cyclic cutoff to 3.4e-7 for actual maximizers and to 3.17e-6 in the measured small-Y lower-anchor class. Lower-anchor budgets require a nonlinear transfer to control the original spectral moment; a finite linear bank fails already on ordinary balanced partitions. Without two-equal orbits the radial and invariant Lipschitz-seam cases are rigid, leaving the nonradially mixed orbit types and arbitrary large-defect contacts. The joined lower interval now reaches .8803 by retuning the last two directed inner rows and transporting the full exterior price bank. In the no-two-equal branch analytic continuation rules out simple closed type seams enclosing the origin; off-origin closed and noncompact seams are still not excluded. Directed refitting of five signed prices and a new endpoint join extend the lower interval to .8803. At a rightmost contact the same positive angular-loss measure couples both dilation terms and enters DC7 for b<=2.18e-6, while the moderate-defect marginal example keeps every unchanged-scale anchor feasible. The remaining branch needs a geometric or angular realization argument tying the measure and spectrum to one actual assignment. Balanced cyclic replacement and closed-seam energy exclude explicit additional configurations without two-equal orbits. Frequency-specific angular prices replace the common phase ansatz in the inner region at .881. The complete inner moment ball is now covered at that rate, leaving the exterior and the interval join. A relative curvature chord now joins the full D875 inner region |beta|<=.020 continuously on [.8803,.881]. The joined lower interval now reaches .881 by adaptive radial schedules, the relative inner seam comparison and a directed squared-rate exterior chord. Extend the joint angular and radial comparison across the remaining intermediate rates. The new .881 exterior reserve pays the interior chord to .8825 once its right exterior comparison is nonpositive; the right and inner comparisons still need proof. On [.90,.91] weighted hemispheric sorting gives an effective spill criterion, and the localized radial trace and cyclic head constraints reject the earlier moderate product model. General large-defect contacts need the joint orbit support and angular loss imposed on the same assignment, with either a global energy comparison or a balanced replacement. The joined lower interval reaches .8825 by adaptive inner shells and a finite exterior cover using the retained radial Gram residual. Extend the joint comparison to higher rates, with the signed exterior chords on the same fixed moments. Near one the signed arclength balance eliminates a small apex for the stated three proper arms, even with disjoint locally finite compact extra graphs. The required tagged skeleton, including connected or unbounded extra interfaces, remains a separate entry problem. On [.90,.91], enforce DP3-DP5 on the same angular transfer and radial-weighted agreement, and insert OBA1 in the matched finite-anchor constraints. The scalar-pair no-go preserves all isotropic and centered-affine probes while failing angular realization. The finite scored Hermite witness survives radial indicator norms through degree ten and 74 finite tilts through .97 with energy over DC7. The .985 upper centered tilt and degree-twelve indicator identity reject it. A bound for actual maximizers or complete right-contact exclusion is still needed, with a valid continuation join to the existing coverage. The complete D875 interval reaches .8835 with a closed continuous join. The west-seam reserves at .8835 improved primarily by higher directed angular cutoffs at fixed radial and width meshes. On [.90,.91] the linear exterior-row calibration pays the core interaction to cubic order, but entry into its exterior chart remains open. Physical orbit comparisons and the conical calibration of the positive DC6 pair square restrict genuine candidates; the sizable mixed/invariant branch and the continuation links remain open. The continuous D875 join reaches .884. On [.90,.91], CPQ9–CPQ14 keep the slope and a positive angular regret, strengthened by the shared categorical orbit data. The .905 pilot favors competitors that change angular label quotas; a bound at exact contact on the same assignment remains open. For the finite-arm route, certify score winding and genuine-junction confinement at radii paying the explicit truncation loss. The small noncyclic-energy case gives a core tagged chart through radius .12. The phase propagation comparison gives chart-free entry on [.90,.91] for b<=1.08e-5. A separate cyclic purification test controls the shared radial trace and excludes core-confined noncyclic defects. CV1–CV7 retain conditional variance and balanced swaps in the same regret budget. The directed D875–D900 ellipse transports the two moment geometries on [.884,.890]; the remaining D900 moment region still needs a complete sign comparison. The signed AP4 overlap is stronger than the diagonal transfer. A D900 moment rectangle has strict comparison on [.884,.888], with other moments on the slab still open."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -374257,9 +374438,14 @@
             "path": "plurality-stability/THREE_CELL_ANGULAR_FIRST_LOSS_CORE.md",
             "sha256": "27e599fb130e8242cce02d39aef2f9fbd2c2bb8bb8b69208553b8c589fe6f0c4",
             "locator": "ACQ1 and the directed score core, finite tagged arms and consecutive traces on [.07,.12]"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_PHASE_PROPAGATION.md",
+            "sha256": "c3a91af272fd516c016933c3dd5994985e0df26e0d49de5a04ba052e2b32d0a0",
+            "locator": "RP1–RP11, quadratic cyclic deficit control and directed all-pair phase propagation"
           }
         ],
-        "next_action": "Obtain a lower bound for the adaptive energy on distant actual maximizing partitions with the exact simplex stability. The compensated value secant and radial probes control responses, while the slope comparison at the base tie is unresolved. For the finite-arm route, certify score winding and genuine-junction confinement at radii paying the explicit truncation loss. The small noncyclic-energy case gives a core tagged chart through radius .12."
+        "next_action": "Obtain a lower bound for the adaptive energy on distant actual maximizing partitions with the exact simplex stability. The compensated value secant and radial probes control responses, while the slope comparison at the base tie is unresolved. For the finite-arm route, certify score winding and genuine-junction confinement at radii paying the explicit truncation loss. The small noncyclic-energy case gives a core tagged chart through radius .12. The full-angular-kernel propagation bypasses the finite-arm test when b<=1.08e-5. Geometric entry for larger noncyclic norm still needs proof."
       },
       {
         "id": "FACT-FURTER-TWO-FACTOR-RIGIDITY",
@@ -601533,7 +601719,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_POSITIVE_DILATION_PAIR_CALIBRATION.md",
-          "sha256": "f866a3e2acd4ed71a5e9e82805e0cf4ae1d05420ed2ef29c2cad5051e57c8134",
+          "sha256": "5cb8f8e7f6d158a838d8d4f38b61c09393f8dee1165ff47b23cd5f4da1e70218",
           "locator": "CPQ1–CPQ15, positive pair-square calibration, quantitative incoming and physical-orbit regret, and balanced competitors"
         }
       },
@@ -601632,6 +601818,86 @@
           "path": "plurality-stability/THREE_CELL_D875_EXTERIOR_0884.md",
           "sha256": "3b82ba376d8c3c8db3a8c70dec55a49b37673e77aad6650d994fbf1761765cb0",
           "locator": "Complete adaptive radial-residual width comparison and continuous joins through .884"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-CYCLIC-PURIFICATION-GAIN",
+        "premises": [
+          "PIS-THREE-CELL-CYCLIC-RADIAL-TRACE",
+          "PIS-THREE-CELL-PHYSICAL-ORBIT-ANGULAR-MIXING"
+        ],
+        "conclusion": "PIS-THREE-CELL-CYCLIC-PURIFICATION-GAIN",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_CYCLIC_PURIFICATION_GAIN.md",
+          "sha256": "196624a40b143a9c6dbe14055123dda5225d0540a207e0614518b9897f8f8f49",
+          "locator": "CG1–CG7, cyclic purification on one shared radial trace and directed exclusion of a core-confined defect"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-RADIAL-PHASE-PROPAGATION-90-91",
+        "premises": [
+          "PIS-THREE-CELL-PHYSICAL-ORBIT-ANGULAR-MIXING",
+          "PIS-THREE-CELL-SHARP-FIRST-SECOND-ANGULAR-ENERGY",
+          "PIS-THREE-CELL-LARGER-WINNER-BASIN-90-91"
+        ],
+        "conclusion": "PIS-THREE-CELL-RADIAL-PHASE-PROPAGATION-90-91",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_RADIAL_PHASE_PROPAGATION.md",
+          "sha256": "c3a91af272fd516c016933c3dd5994985e0df26e0d49de5a04ba052e2b32d0a0",
+          "locator": "RP1–RP11, quadratic cyclic deficit control and directed all-pair phase propagation"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-CALIBRATION-VARIANCE-AND-SWAPS",
+        "premises": [
+          "PIS-THREE-CELL-POSITIVE-DILATION-PAIR-CALIBRATION",
+          "PIS-THREE-CELL-CYCLIC-DILATION-PAIR-DISPLACEMENT",
+          "PIS-THREE-CELL-EXTERIOR-FINITE-ANNULUS-SPLICE"
+        ],
+        "conclusion": "PIS-THREE-CELL-CALIBRATION-VARIANCE-AND-SWAPS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_CALIBRATION_VARIANCE_AND_SWAPS.md",
+          "sha256": "8c9aec71331071f6ba64207eb23b98732f84ca33e32ed6ae3560552f2b458025",
+          "locator": "CV1–CV7, conditional centered variance and exact balanced cross-angle transfers in one regret budget"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D875-D900-ADVERSE-OVERLAP",
+        "premises": [
+          "PIS-THREE-CELL-SHARP-ANGULAR-DIAGONAL",
+          "PIS-THREE-CELL-TRANSPORTED-RADIAL-COMPRESSION-090",
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-221-250",
+          "PIS-THREE-CELL-ALIGNED-PAIR-ONE-PROBE-088-095"
+        ],
+        "conclusion": "PIS-THREE-CELL-D875-D900-ADVERSE-OVERLAP",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D875_D900_ADVERSE_OVERLAP.md",
+          "sha256": "4848e2d9f3c5e83b278e87ec35b483111f0899bef72785141744128732e336f2",
+          "locator": "Directed D875 and D900 adverse Gram and ellipse transfer with the sharp diagonal and signed AP4 energy"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-RECTANGULAR-BRIDGE-0888",
+        "premises": [
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-221-250",
+          "PIS-THREE-CELL-SQUARED-RATE-HERMITE-CHORD",
+          "PIS-THREE-CELL-D875-RADIAL-RESIDUAL-PRICES"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-RECTANGULAR-BRIDGE-0888",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_RECTANGULAR_0888_BRIDGE.md",
+          "sha256": "a3cfacd3513df9a806f542b5fc21ca33f5e695a496775a30929de07bee6a166d",
+          "locator": "Directed D900 regional residual price at .888 and continuous chord from .884"
         }
       }
     ],
@@ -970140,7 +970406,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_POSITIVE_DILATION_PAIR_CALIBRATION.md",
-          "sha256": "f866a3e2acd4ed71a5e9e82805e0cf4ae1d05420ed2ef29c2cad5051e57c8134",
+          "sha256": "5cb8f8e7f6d158a838d8d4f38b61c09393f8dee1165ff47b23cd5f4da1e70218",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-POSITIVE-DILATION-PAIR-CALIBRATION"
@@ -970294,19 +970560,20 @@
         },
         {
           "path": "plurality-stability/experiment_three_cell_cpq_polar_panels.py",
-          "sha256": "119fca55555b6720c1213b0c514619e8edf3249ec5c892f707f904e8b94497e6",
+          "sha256": "9c1db0dee97cd55ff957f4c82759652ecbc6bb48b15ce52f480aeb8ff495bff7",
           "role": "evidence",
           "claims": [],
           "dependencies": [
             "PIS-THREE-CELL-POSITIVE-DILATION-PAIR-CALIBRATION",
-            "PIS-THREE-CELL-PHYSICAL-ORBIT-ANGULAR-MIXING"
+            "PIS-THREE-CELL-PHYSICAL-ORBIT-ANGULAR-MIXING",
+            "PIS-THREE-CELL-CALIBRATION-VARIANCE-AND-SWAPS"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
             "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
           ],
           "statements": [],
-          "explanation": "At .905 shared categorical polar experiments test finite equal-mass swaps. Numerical scope only."
+          "explanation": "Floating-point shared-label pilot for the CPQ balanced rearrangements and the CV3 variance reserve."
         },
         {
           "path": "plurality-stability/experiment_three_cell_cpq_balanced_swaps.py",
@@ -970495,6 +970762,234 @@
           ],
           "statements": [],
           "explanation": "Complete adaptive radial-residual width comparison and continuous joins through .884"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_CYCLIC_PURIFICATION_GAIN.md",
+          "sha256": "196624a40b143a9c6dbe14055123dda5225d0540a207e0614518b9897f8f8f49",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-CYCLIC-PURIFICATION-GAIN"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-CYCLIC-RADIAL-TRACE",
+            "PIS-THREE-CELL-PHYSICAL-ORBIT-ANGULAR-MIXING"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "CG1–CG7, cyclic purification on one shared radial trace and directed exclusion of a core-confined defect"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_cyclic_purification_gain.py",
+          "sha256": "e77cbfb6c1bb70c5c06268f34f7e885f7e39168994b765845f7c4221dafb6431",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-CYCLIC-PURIFICATION-GAIN"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-CYCLIC-RADIAL-TRACE",
+            "PIS-THREE-CELL-PHYSICAL-ORBIT-ANGULAR-MIXING"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "CG1–CG7, cyclic purification on one shared radial trace and directed exclusion of a core-confined defect"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_RADIAL_PHASE_PROPAGATION.md",
+          "sha256": "c3a91af272fd516c016933c3dd5994985e0df26e0d49de5a04ba052e2b32d0a0",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-RADIAL-PHASE-PROPAGATION-90-91"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-PHYSICAL-ORBIT-ANGULAR-MIXING",
+            "PIS-THREE-CELL-SHARP-FIRST-SECOND-ANGULAR-ENERGY",
+            "PIS-THREE-CELL-LARGER-WINNER-BASIN-90-91"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "RP1–RP11, quadratic cyclic deficit control and directed all-pair phase propagation"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_radial_phase_propagation.py",
+          "sha256": "dc34ed527f780e78464caa87c5bad7a973d4b1f41c8fb43197514a1b6f89faf5",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-RADIAL-PHASE-PROPAGATION-90-91"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-PHYSICAL-ORBIT-ANGULAR-MIXING",
+            "PIS-THREE-CELL-SHARP-FIRST-SECOND-ANGULAR-ENERGY",
+            "PIS-THREE-CELL-LARGER-WINNER-BASIN-90-91"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Directed all-pair radial flow, with the same phase defect and exact routing proportions"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_CALIBRATION_VARIANCE_AND_SWAPS.md",
+          "sha256": "8c9aec71331071f6ba64207eb23b98732f84ca33e32ed6ae3560552f2b458025",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-CALIBRATION-VARIANCE-AND-SWAPS"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-POSITIVE-DILATION-PAIR-CALIBRATION",
+            "PIS-THREE-CELL-CYCLIC-DILATION-PAIR-DISPLACEMENT",
+            "PIS-THREE-CELL-EXTERIOR-FINITE-ANNULUS-SPLICE"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "CV1–CV7, conditional centered variance and exact balanced cross-angle transfers in one regret budget"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_D875_D900_ADVERSE_OVERLAP.md",
+          "sha256": "4848e2d9f3c5e83b278e87ec35b483111f0899bef72785141744128732e336f2",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-D875-D900-ADVERSE-OVERLAP"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SHARP-ANGULAR-DIAGONAL",
+            "PIS-THREE-CELL-TRANSPORTED-RADIAL-COMPRESSION-090",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-221-250",
+            "PIS-THREE-CELL-ALIGNED-PAIR-ONE-PROBE-088-095"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Directed D875 and D900 adverse Gram and ellipse transfer with the sharp diagonal and signed AP4 energy"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d875_d900_adverse_overlap.py",
+          "sha256": "8df71a812effa0d4efd73357a6b15c144e292dd622c661bb655d88a99f9c5358",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D875-D900-ADVERSE-OVERLAP"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SHARP-ANGULAR-DIAGONAL",
+            "PIS-THREE-CELL-TRANSPORTED-RADIAL-COMPRESSION-090",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-221-250"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Full adverse Gram cone, directed D900 radial row and ellipse transfer on [.884,.890]"
+        },
+        {
+          "path": "plurality-stability/three_cell_radial_phase_flow.json",
+          "sha256": "1fb11361b12eb1a2161c3b1c945a46aacfe8da0a8616f8df9794fddbe86efbc6",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-RADIAL-PHASE-PROPAGATION-90-91"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-PHYSICAL-ORBIT-ANGULAR-MIXING",
+            "PIS-THREE-CELL-SHARP-FIRST-SECOND-ANGULAR-ENERGY",
+            "PIS-THREE-CELL-LARGER-WINNER-BASIN-90-91"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Exact rational radial routing proportions for RP11."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_ap4_d875_d900_overlap.py",
+          "sha256": "492e34a7980d34569acf245f39f25711b08355fbbd5c92f9f4de2bf977294691",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D875-D900-ADVERSE-OVERLAP"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SHARP-ANGULAR-DIAGONAL",
+            "PIS-THREE-CELL-TRANSPORTED-RADIAL-COMPRESSION-090",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-221-250",
+            "PIS-THREE-CELL-ALIGNED-PAIR-ONE-PROBE-088-095"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Directed signed AP4 cone and ellipse comparison."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_D900_RECTANGULAR_0888_BRIDGE.md",
+          "sha256": "a3cfacd3513df9a806f542b5fc21ca33f5e695a496775a30929de07bee6a166d",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-D900-RECTANGULAR-BRIDGE-0888"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-221-250",
+            "PIS-THREE-CELL-SQUARED-RATE-HERMITE-CHORD",
+            "PIS-THREE-CELL-D875-RADIAL-RESIDUAL-PRICES"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Directed D900 regional residual price at .888 and continuous chord from .884"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_rectangular_0888_bridge.py",
+          "sha256": "148ad988dfaa943dbbf82cb3fa73c2b4836806120a76b22ead8716935e6a06c1",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-RECTANGULAR-BRIDGE-0888"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-221-250",
+            "PIS-THREE-CELL-SQUARED-RATE-HERMITE-CHORD",
+            "PIS-THREE-CELL-D875-RADIAL-RESIDUAL-PRICES"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Directed D900 regional residual price at .888 and continuous chord from .884"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_rectangular_0888_bridge.json.xz",
+          "sha256": "98b81b8f77fb8b2123d279df0681b8691fe966d2d8af2ca006fc44d0eb801e7f",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-RECTANGULAR-BRIDGE-0888"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-221-250",
+            "PIS-THREE-CELL-SQUARED-RATE-HERMITE-CHORD",
+            "PIS-THREE-CELL-D875-RADIAL-RESIDUAL-PRICES"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Directed D900 regional residual price at .888 and continuous chord from .884"
         }
       ]
     },

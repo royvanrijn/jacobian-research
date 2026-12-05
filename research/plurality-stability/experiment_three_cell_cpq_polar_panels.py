@@ -3,6 +3,7 @@ import argparse
 from itertools import combinations, permutations
 import numpy as np
 from numpy.polynomial.legendre import leggauss
+from scipy.special import beta, gamma, gammainc, gammaincc
 
 RHO = 181/200
 N = 12
@@ -17,7 +18,7 @@ def tables(n_r, n_a, radius, mass):
     d = 1-r*r
     t, wt = quadrature(0, np.pi/3, n_a)
     wp = wt[:, None]*wt[None, :]/(2*np.pi)**2
-    table = np.empty((2,2,6,15))
+    table = np.empty((2,2,6,21))
     cut = np.sqrt(-2*np.log1p(-mass))
     radial = [quadrature(0, cut, n_r), quadrature(cut, radius, n_r)]
     for i, (sx, wx) in enumerate(radial):
@@ -48,6 +49,12 @@ def tables(n_r, n_a, radius, mass):
                     (density*(b-c)).sum(),
                     (density*(b-c)*2*np.cos(t[:,None])).sum(),
                     (density*(b-c)*2*np.sin(t[:,None])).sum(),
+                    (density*a).sum(),
+                    (density*a*2*np.cos(t[:,None])).sum(),
+                    (density*a*2*np.sin(t[:,None])).sum(),
+                    (density*a**(2/3)).sum(),
+                    (density*a**(2/3)*2*np.cos(t[:,None])).sum(),
+                    (density*a**(2/3)*2*np.sin(t[:,None])).sum(),
                 ]
     l=np.arange(N)
     whole=table[l[:,None]//6,l[None,:]//6,(l[None,:]-l[:,None])%6]
@@ -123,10 +130,43 @@ def main():
         return f_minus_t*(plain_row-cosine*cos_row+sine*sin_row)
     row_mass=transfer_integral(k,cos_agreement,sin_agreement)
     pair_first=transfer_integral(*row_moments[:3])
-    pair_second=transfer_integral(*row_moments[3:])
+    pair_second=transfer_integral(*row_moments[3:6])
     perspective=np.divide(pair_first**2+pair_second**2,row_mass,
                           out=np.zeros_like(row_mass),where=row_mass>1e-14)
     jet_penalty=r*r/(2*d*d)*perspective.sum(axis=(1,2))
+    cut_time=-np.log1p(-mass)
+    mean_t=np.repeat([(mass-(1-mass)*cut_time)/mass,1+cut_time],6)
+    angular_mass=f_minus_t*(1-w_mean)*weight[None,:,None]
+    radial_row=transfer_integral(*row_moments[6:9])
+    weighted_row=row_mass/3+np.pi/(6*d)*radial_row
+    norm_mass=angular_mass*(1/3+np.pi/(3*d)*mean_t[:,None])
+    variance=np.divide(weighted_row**3,norm_mass**2,
+                       out=np.zeros_like(row_mass),where=norm_mass>1e-14)
+    cap=np.sqrt(2)/np.pi*beta(1/2,5/4)
+    joint_scale=(3/7)*cap**(-4/3)*d**(-2/3)
+    mean_a_two_thirds=np.repeat(2**(2/3)*gamma(5/3)*np.array([
+        gammainc(5/3,cut_time)/mass,gammaincc(5/3,cut_time)/(1-mass)]),6)
+    joint_weighted_row=joint_scale*transfer_integral(*row_moments[9:12])
+    joint_norm_mass=joint_scale*angular_mass*mean_a_two_thirds[:,None]
+    joint_variance=np.divide(np.maximum(joint_weighted_row,0)**(7/3),joint_norm_mass**(4/3),
+                             out=np.zeros_like(row_mass),where=joint_norm_mass>1e-14)
+    variance_penalty=r*r/2*variance.sum(axis=(1,2))
+    joint_delta=r*r/2*np.maximum(joint_variance-variance,0).sum(axis=(1,2))
+    lower=jet_penalty+variance_penalty+joint_delta
+    assert np.min(exact_penalty-lower)>-1e-7
+    non_ref=delta>0
+    q=np.argmin(np.where(non_ref,value_defect,np.inf))
+    print("Closest candidate: value deficit, jet, variance, extra joint, combined, full:",
+          [v[q] for v in (value_defect,jet_penalty,variance_penalty,joint_delta,lower,exact_penalty)])
+    eligible=non_ref&(tau >= -1e-8)
+    if np.any(eligible):
+        q=np.argmin(np.where(eligible,value_defect,np.inf))
+        print("Closest one-sided-slope candidate: value deficit, jet, variance, extra joint, combined, full:",
+              [v[q] for v in (value_defect,jet_penalty,variance_penalty,joint_delta,lower,exact_penalty)])
+    mask=exact_penalty>1e-10
+    print("Ratios vs exact, jet median, extra separate median, extra joint median, combined median:",
+          [np.median(v[mask]/exact_penalty[mask]) for v in (jet_penalty,variance_penalty,joint_delta,lower)])
+
     # All symmetry and calibration statistics use the same common ordinary labeling.
     # A finite competitor permutes the same labels inside a physical rotation orbit;
     # every such map preserves Gaussian measure exactly.
