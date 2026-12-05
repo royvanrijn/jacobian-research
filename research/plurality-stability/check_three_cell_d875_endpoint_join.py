@@ -3,6 +3,7 @@ import argparse
 from concurrent.futures import ProcessPoolExecutor
 from fractions import Fraction as Q
 import json
+import lzma
 from pathlib import Path
 
 from flint import ctx
@@ -19,17 +20,17 @@ from check_three_cell_radial_angular_price_secants import SCALE
 
 ANCHOR=Q(".88")
 REF=Q(".875")
-END=Q(".8802")
+END=Q(".8803")
 LEFT_MARGIN=Q(".0000006")
 RIGHT_MARGIN=Q(".00000001")
-TAIL=Q(".000054059")
-RADIAL_MIX=tuple(map(Q,(".01",".00075",".02",".008","0","0","0",".01",".01",".01")))
-PROJECTED_MIX=tuple(map(Q,(".003",".01",".01",".01",".01")))
-INNER_END=Q(".8802")
+TAIL=Q(".000054671")
+RADIAL_MIX=tuple(map(Q,(".02",".003",".02",".02","0","0","0",".02",".02",".02")))
+PROJECTED_MIX=tuple(map(Q,(".006",".02",".02",".02",".02")))
+INNER_END=Q(".8803")
 INNER_ROWS=(
-    tuple(map(Q,(".8691576",".8691033",".6627"))),
-    tuple(map(Q,(".8698176",".8697633",".660"))),
-    tuple(map(Q,(".8707107",".8706564",".657"))),
+    tuple(map(Q,(".8697311",".8696762",".6627"))),
+    tuple(map(Q,(".8704298",".8703749",".660"))),
+    tuple(map(Q,(".8713743",".8713194",".657"))),
 )
 WINDOWS=(
     ("small", ".008",  ".0105","1",   680),
@@ -43,8 +44,8 @@ WINDOWS=(
     ("large", ".018",  ".0192",".95", 800),
     ("large", ".019",  ".0194",".98",850),
     ("large", ".0194", ".0197",".98",850),
-    ("large", ".0197", ".01985",".97",850),
-    ("large", ".01985", ".020",".9625",850),
+    ("large", ".0197", ".01985",".965",850),
+    ("large", ".01985", ".020",".9575",850),
 )
 
 
@@ -72,7 +73,18 @@ def verify_outer(workers,direction,caps):
     edges=tuple(map(Q,data["edges"]))
     jobs=[(END,END,edges,i,p,radial[p["row"]][0],Q(1),True,True,
             (REF,direction),tuple(p["resolution"])) for i,p in enumerate(data["prices"])]
-    assert {i for _,i in data["accepted"]}==set(range(len(jobs)))
+    base_count=len(jobs)
+    assert {i for _,i in data["accepted"]}==set(range(base_count))
+    refits=Path(__file__).with_name("three_cell_radial_angular_d875_8803_refits.json.xz")
+    with lzma.open(refits,"rt") as source:
+        extra_prices=json.load(source)
+    assert [entry["source"] for entry in extra_prices]==[35,36,36,22,29]
+    for i,entry in enumerate(extra_prices,base_count):
+        original=data["prices"][entry["source"]]
+        price=dict(entry["price"],row=original["row"])
+        data["prices"].append(price)
+        jobs.append((END,END,edges,i,price,radial[price["row"]][0],Q(1),True,True,
+                     (REF,direction),tuple(original["resolution"])))
     other=tuple(proj["direction"])
     pjobs=[]
     for i,(p,mix) in enumerate(zip((proj["main"],*proj["strips"]),PROJECTED_MIX,strict=True)):
@@ -94,7 +106,7 @@ def verify_outer(workers,direction,caps):
 def verify_cover(data,proj,bounds,pconstants,caps):
     """Cover both compact moment triangles using valid rational prices."""
     reserve=RIGHT_MARGIN
-    depth=2
+    depth=4
     R=Q(".020")
     prices=[]
     for j,p in enumerate(data["prices"]):
@@ -145,7 +157,7 @@ def verify_cover(data,proj,bounds,pconstants,caps):
     for g,p,k,t in sorted(holes,reverse=True)[:12]:
         print(float(g),p,k,[list(map(float,x)) for x in t],flush=True)
     assert not holes
-    assert counts==[10,369,52]
+    assert counts==[10,445,69]
 
 def verify_inner(direction):
     ctx.prec=384
@@ -174,7 +186,7 @@ def verify_inner(direction):
     right=INNER_END
     assert END==right
     row=sharp_rows(ANCHOR,fine=True)
-    total,finite,tau=map(Q,(".8671087",".8670543",".68"))
+    total,finite,tau=map(Q,(".8677384",".8676834",".68"))
     verify_radial(row,right,direction,tau,finite,total)
     inner.load_case(ANCHOR,right,dict(records["second_band"],c=str(total),tau=str(tau)),
                     probe=(direction,REF),radial_row=row,signed_remainder=True)

@@ -1767,6 +1767,12 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Rotation-invariant orbit-type seams are impossible at balanced three-cell maximizers | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CYCLIC_MONO_PURE_GLUING.md) |
 | Unrestricted balanced three-cell simplex optimality through 4401/5000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D875_ENDPOINT_JOIN.md) |
 | Cyclic orbit-type seams continue analytically at actual maximizers | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CYCLIC_TYPE_SEAM_CONTINUATION.md) |
+| Unrestricted balanced three-cell simplex optimality through 8803/10000 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D875_ENDPOINT_JOIN.md) |
+| One strict upper anchor controls both dilation terms at a rightmost simplex contact | Internal result | proved | [Source](../plurality-stability/THREE_CELL_UPPER_ANCHOR_DILATION.md) |
+| Balanced cyclic replacement excludes centered and separated off-center all-equal orbit support | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CYCLIC_CORE_PURIFICATION.md) |
+| Second variation bounds closed seams and exact finite orbit-type exchanges | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CYCLIC_CLOSED_SEAM_ENERGY.md) |
+| Independent frequency prices cover the D875 inner moment ball at .881 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D875_MULTIPHASE_INNER.md) |
+| A relative curvature chord joins the entire D875 inner region through .881 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D875_RELATIVE_INNER_JOIN.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

@@ -218,3 +218,9 @@ circular widths equal \(1/3\), which gives the simplex by the
 strict circular balance comparison. Any remaining mixed-type maximizer therefore has a disconnected
 type support. Each closed regular type-seam branch lies off the
 origin and bounds a region that excludes the origin.
+
+The [closed-interface energy estimates](THREE_CELL_CYCLIC_CLOSED_SEAM_ENERGY.md)
+further constrain closed branches through the second variation.
+The [cyclic core replacement](THREE_CELL_CYCLIC_CORE_PURIFICATION.md)
+excludes centered and separated off-center bounded orbit supports
+under its explicit geometric conditions.

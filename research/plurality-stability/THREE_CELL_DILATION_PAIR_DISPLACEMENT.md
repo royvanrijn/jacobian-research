@@ -214,3 +214,7 @@ applies.
     .venv/bin/python -B research/plurality-stability/check_three_cell_dilation_pair_displacement.py
 
 [Directed numerical checks](check_three_cell_dilation_pair_displacement.py)
+
+At a rightmost contact an [upper-anchor comparison](THREE_CELL_UPPER_ANCHOR_DILATION.md)
+retains both dilation terms in this same positive angular measure
+and gives a larger entry threshold without measured spectral data.

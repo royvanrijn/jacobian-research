@@ -26,6 +26,7 @@ VARIANCE_DEGREES = 1
 RADIAL_ROW = None
 GAP_TAIL = None
 SIGNED_REMAINDER = False
+MODE_STEPS = None
 PI=arb.pi()
 ZERO=arb(0)
 ONE=arb(1)
@@ -33,6 +34,7 @@ D_FREQ=[arb([1,.5,-.5,-1,-.5,.5][j%6]) for j in range(1,N+1)]
 
 
 def load_case(lo, hi, data, probe=None, radial_row=None, signed_remainder=False):
+    global MODE_STEPS
     global C,TAU,GAMMA,XI,ETA,Q,PHI_POLY,CUTS,STEPS,CORE,RADIAL_ROW,GAP_TAIL,SIGNED_REMAINDER,CORE_STEPS,VARIANCE_DEGREES
     C,TAU,GAMMA,XI,ETA=(enclose(Fraction(data[key])) for key in ("c","tau","gamma","xi","eta"))
     assert 0<ETA<1
@@ -76,6 +78,13 @@ def load_case(lo, hi, data, probe=None, radial_row=None, signed_remainder=False)
     assert len(data["steps_numerator"])==len(CUTS)-1
     assert all(type(x) is int for x in data["steps_numerator"])
     STEPS=[arb(j)/data["steps_denominator"] for j in data["steps_numerator"]]
+    mode_steps=data.get("mode_steps_numerator")
+    MODE_STEPS=None
+    if mode_steps is not None:
+        assert len(mode_steps)==N
+        assert all(len(shape)==len(STEPS) and all(type(j) is int for j in shape)
+                   for shape in mode_steps)
+        MODE_STEPS=[[arb(j)/data["steps_denominator"] for j in shape] for shape in mode_steps]
 
 def configure_width_grid(count, half_width, diagonal_degrees=32):
     global ND, SHP, PAT, D_SCALE
@@ -170,7 +179,7 @@ def gram_data(rlo,rhi):
     kmin=(rlo*rlo/(1-rlo*rlo)).lower()
     kmax=(rhi*rhi/(1-rhi*rhi)).upper()
     bb=[d*(2*r)**(n+1)*SHP[n].gamma()**2/factorial(n+1) for n in range(N)]
-    means=[]; second=[]; factors=[]; WI=[]; WO=[]; residual=ZERO
+    means=[]; second=[]; factors=[]; WI=[]; WO=[]; residual=ZERO; mode_cost=ZERO
     for n in range(N):
         # Survival values increase with the Gamma scale.
         def surv(x):
@@ -182,32 +191,60 @@ def gram_data(rlo,rhi):
             # survival enclosure twice at each internal endpoint.
             variation=[z-u for u,z in zip(heights[:-1], heights[1:])]
             return heights[0]+sum(ds*sv for ds,sv in zip(variation,survs[1:]))-heights[-1]*survs[-1]
-        z_squared=[z*z for z in STEPS]
-        means.append(step_integral(STEPS))
-        second.append(step_integral(z_squared))
-        factor=sum(q*D_FREQ[m]**2 for m,q in PAT[n])
-        factors.append(factor)
-        wi=wo=ZERO
-        if n<VARIANCE_DEGREES:
-            core_mass=ONE-survs[CUTS.index(CORE_STEPS[n])]
-            charge=core_mass*(1/ETA-1)
-            squares=step_integral([z if ul<CORE_STEPS[n] else ZERO
-                                  for z,ul in zip(z_squared,CUTS)])
-            if GAP_TAIL is None:
-                wi,wo=(1-ETA)*(1-core_mass),-charge
-                outside=second[-1]-squares
-            else:
-                # The weighted variance retains a positive core term and
-                # places its negative coefficient on the designated tail.
-                gap_tail=survs[CUTS.index(GAP_TAIL)]
-                assert gap_tail>charge
-                wi,wo=1-ETA,-charge/(gap_tail-charge)
-                outside=step_integral([z if ul>=GAP_TAIL else ZERO
-                                       for z,ul in zip(z_squared,CUTS)])
-            residual+=bb[n]*factor*(wi*squares+wo*outside)
+        if MODE_STEPS is not None:
+            means.append([step_integral(shape) for shape in MODE_STEPS])
+            wi=wo=ZERO
+            if n<VARIANCE_DEGREES:
+                core_mass=ONE-survs[CUTS.index(CORE_STEPS[n])]
+                charge=core_mass*(1/ETA-1)
+                if GAP_TAIL is None:
+                    wi,wo=(1-ETA)*(1-core_mass),-charge
+                else:
+                    gap_tail=survs[CUTS.index(GAP_TAIL)]
+                    assert gap_tail>charge
+                    wi,wo=1-ETA,-charge/(gap_tail-charge)
+            for m,q in PAT[n]:
+                squared=[z*z for z in MODE_STEPS[m]]
+                inside=step_integral([z if ul<CORE_STEPS[n] else ZERO
+                                      for z,ul in zip(squared,CUTS)])
+                whole=step_integral(squared)
+                if GAP_TAIL is None:
+                    outside=whole-inside
+                else:
+                    outside=step_integral([z if ul>=GAP_TAIL else ZERO
+                                           for z,ul in zip(squared,CUTS)])
+                cost=whole-means[n][m]**2-wi*inside-wo*outside
+                mode_cost+=bb[n]*q*D_FREQ[m]**2*cost
+        else:
+            z_squared=[z*z for z in STEPS]
+            means.append(step_integral(STEPS))
+            second.append(step_integral(z_squared))
+            factor=sum(q*D_FREQ[m]**2 for m,q in PAT[n])
+            factors.append(factor)
+            wi=wo=ZERO
+            if n<VARIANCE_DEGREES:
+                core_mass=ONE-survs[CUTS.index(CORE_STEPS[n])]
+                charge=core_mass*(1/ETA-1)
+                squares=step_integral([z if ul<CORE_STEPS[n] else ZERO
+                                      for z,ul in zip(z_squared,CUTS)])
+                if GAP_TAIL is None:
+                    wi,wo=(1-ETA)*(1-core_mass),-charge
+                    outside=second[-1]-squares
+                else:
+                    # The weighted variance retains a positive core term and
+                    # places its negative coefficient on the designated tail.
+                    gap_tail=survs[CUTS.index(GAP_TAIL)]
+                    assert gap_tail>charge
+                    wi,wo=1-ETA,-charge/(gap_tail-charge)
+                    outside=step_integral([z if ul>=GAP_TAIL else ZERO
+                                           for z,ul in zip(z_squared,CUTS)])
+                residual+=bb[n]*factor*(wi*squares+wo*outside)
         WI.append(wi)
         WO.append(wo)
-    base=TAU-GAMMA+sum(b*f*(s-u*u) for b,f,s,u in zip(bb,factors,second,means))-residual
+    if MODE_STEPS is not None:
+        base=TAU-GAMMA+mode_cost
+    else:
+        base=TAU-GAMMA+sum(b*f*(s-u*u) for b,f,s,u in zip(bb,factors,second,means))-residual
     return kmin,kmax,means,base,WI,WO
 
 def signed_small_width_terms(x, xlo, xhi, ulo, uhi, is_origin, kmin, kmax, phase, W, tangent, diagonal):
@@ -282,11 +319,12 @@ def point_quantities(r_data, ulo,uhi,Z,core,need_diagonal=True,upper_phase=False
         for m,q in PAT[n-1]:
             coeffs[m]+=q*a_n
             if n<=N:
-                increment=Z-means[n-1]
+                increment=Z-means[n-1] if MODE_STEPS is None else Z[m]-means[n-1][m]
                 phase_g[m]+=q*a_n*(abs(increment) if upper_phase else increment)
                 region=core[n-1]
                 W[m]+=q*a_n*(WI[n-1] if region==1 else WO[n-1] if region==-1 else ZERO)
-    phase_g=[g-w*Z for g,w in zip(phase_g,W)]
+    heights=[Z]*N if MODE_STEPS is None else Z
+    phase_g=[g-w*z for g,w,z in zip(phase_g,W,heights)]
     phase_linear=GAMMA*univ_phi(ulo**2,uhi**2)-XI
     # The unnormalized response and its exact tangent.
     base_coeff=[-2*d*g*v for d,g in zip(D_FREQ,phase_g)]
@@ -397,7 +435,8 @@ def tail_bound(r_data):
     kmin,kmax,_,_,_,_=r_data
     # The bounded step profile vanishes for u>=4.
     ulo=uhi=arb(4)
-    _,_,phase,_,W,_=point_quantities(r_data,ulo,uhi,arb(0),[-1]*N,False,True)
+    heights=ZERO if MODE_STEPS is None else [ZERO]*N
+    _,_,phase,_,W,_=point_quantities(r_data,ulo,uhi,heights,[-1]*N,False,True)
     assert 16*kmin>6
     if RADIAL_ROW is None:
         assert 16*Q>6
@@ -461,7 +500,8 @@ def run_test(lo,hi,radius,density,lower_radius=None):
         assert 0<lower_radius<R
     data=gram_data(arb(lo),arb(hi))
     integ=tail_bound(data)
-    for ul,uh,Z in zip(CUTS[:-1],CUTS[1:],STEPS):
+    heights=STEPS if MODE_STEPS is None else zip(*MODE_STEPS)
+    for ul,uh,Z in zip(CUTS[:-1],CUTS[1:],heights):
         count=max(1,(density*(uh-ul)+99)//100)
         for i in range(count):
             ulo=(arb(ul)+arb(uh-ul)*i/count)/100
