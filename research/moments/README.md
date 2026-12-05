@@ -1638,6 +1638,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Directed joint radial and angular moment regions through .959 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PHASE_MOMENT_REGIONS.md) |
 | Coupled radial and angular compression with a quadratic cap-violation charge | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TWO_HARMONIC_RADIAL_COUPLING.md) |
 | Directed arbitrary-width local comparison on [.88,.90] with a fixed probe pair | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D950_WIDE_SMALL_PRESSURE.md) |
+| Sharp difference cost and exact reserves for two aligned triples of arcs | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_ALIGNED_PAIR.md) |
+| A convex tangent midpoint reserve and an exact obstruction at .90 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_ALIGNED_PAIR.md) |
+| One radial probe suffices for the sharp aligned pair comparison throughout [.88,.95] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_ALIGNED_PAIR.md) |
+| Joint probe Gram enlarges the fixed-pair local ball through .90 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D950_JOINT_GRAM_PRESSURE.md) |
+| Directed amplitude-uniform normalized sine regions near .90 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RELATIVE_SINE_REGION_090.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
