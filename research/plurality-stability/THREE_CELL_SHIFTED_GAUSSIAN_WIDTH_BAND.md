@@ -422,3 +422,183 @@ inequality. In particular any
 is permitted. Then the only competitive partition is a regular
 simplex, up to its orbit. Taking the minimum of the four positive
 allowances gives a common one on \([.88,.97]\).
+
+## Explicit relative exception allowances
+
+The same width floors, unrestricted central disks and equality conclusions
+hold when the floors fail on an additional measurable set \(B\) of radii
+with the following quotas. The six successive ranges in \(t=|x|^2/2\)
+have endpoints \(0,1/16,1/4,1,2,4,6\).
+Measure the first part of \(B\) using \(t^{-1/2}d\nu(t)\), and
+the others using \(d\nu(t)\). Require \(B\subset[0,6]\) outside the
+already unrestricted central disk. If \(b_j\) is the corresponding
+mass in range \(j\), and \(q_j\) the entry in its correlation row,
+the requirement is the joint inequality \(\sum_j b_j/q_j\le1\).
+
+| Correlation band | \(0\)–\(1/16\) | \(1/16\)–\(1/4\) | \(1/4\)–\(1\) | \(1\)–\(2\) | \(2\)–\(4\) | \(4\)–\(6\) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| \([.88,.913]\) | \(3\cdot10^{-6}\) | \(8\cdot10^{-6}\) | \(2\cdot10^{-5}\) | \(10^{-5}\) | \(10^{-6}\) | \(1.4\cdot10^{-7}\) |
+| \([.913,.937]\) | \(2.5\cdot10^{-6}\) | \(6\cdot10^{-6}\) | \(1.5\cdot10^{-5}\) | \(6\cdot10^{-6}\) | \(7\cdot10^{-7}\) | \(8\cdot10^{-8}\) |
+| \([.937,.955]\) | \(2\cdot10^{-6}\) | \(4\cdot10^{-6}\) | \(9\cdot10^{-6}\) | \(3\cdot10^{-6}\) | \(4\cdot10^{-7}\) | \(5\cdot10^{-8}\) |
+| \([.955,.97]\) | \(1.5\cdot10^{-6}\) | \(3\cdot10^{-6}\) | \(4.5\cdot10^{-6}\) | \(1.7\cdot10^{-6}\) | \(2\cdot10^{-7}\) | \(3\cdot10^{-8}\) |
+
+### The clipped profile and the balance penalty
+
+Decompose \(p-b=u+v\), where \(v=1_B(p-b)\), \(u=1_{B^c}(p-b)\)
+and \(b=(1/3,1/3,1/3)\) in this subsection. In the ground-state
+weights write \(b_{\rm sh}=(1-c^2)/d\), \(h=1-b_{\rm sh}\)
+and \(w_G(t)=\sqrt t\,e^{-b_{\rm sh}t}\).
+Apply the quadratic comparison with the unrestricted central disk
+to \(u\). Its width envelope \(b+u\) meets the floors at the required
+radii. It need not be balanced.
+
+The proof of (SG2) before the balance projection applies to arbitrary
+\(u\), using the patched upper potential \(V_*(y)\) in the central-disk
+argument. Write the transformed function as \(f=f_0+f_\perp\)
+in the probability half Gaussian \(2e^{-y^2}dy/\sqrt\pi\).
+The centered comparison gives
+\[
+ \int V_* f_\perp^2-\sum_{j\ge1}\lambda_j
+               |\langle f_\perp,H_{2j}^{\rm norm}\rangle|^2
+       \le -\frac{\lambda_1}{200}\|f_\perp\|_2^2.
+\]
+Let \(L\) bound \(\|V_*\|_2^2\) on the rate slab.
+The additional potential terms cost at most
+\(2\sqrt L\,|f_0|\|f_\perp\|_2+\sqrt L f_0^2\).
+Use one fifth of the reserve on the mixed term by Young's
+inequality, then include the constant mode in the remaining
+width energy. This gives
+\[
+ \mathcal Q_{\rm SG}(u)
+ \le -C\int w_G|u|^2\,d\nu+\Pi\left|\int u\,d\nu\right|^2,\quad
+ C=\frac{\sqrt\pi}{\sqrt d}\frac{\lambda_1}{250},\quad
+ \Pi=\sqrt{\frac hd}
+       \left(\sqrt L+\frac{1000 L}{\lambda_1}
+                            +\frac{\lambda_1}{250}\right).
+\]
+Here \(f_0=\sqrt{h/\pi}\int u\,d\nu\) in each label.
+The replay bounds \(L\) on \([0,6]\) by the same directed
+potential enclosures as the centered proof, with exact Gaussian
+masses. Beyond \(y=6\) use \(|V_*|\le5e^{\xi y^2}\),
+where \(\xi=(1-c^2)/h\). For the leading term of (SG4) the
+bound is \(1/c+rc\,e^{\xi y^2}\). The \(P\) terms have magnitude
+at most \((1/c+1/2)/2\) since \(1-u^2-(1-c^2)/r^2>0\)
+for its two exponents. The \(Q\) terms are bounded using
+\(F'_{-\beta/c}\le(2w/\sqrt\pi)e^{-w^2}\) and
+\[
+ 0\le (1+2\beta^2w^2)F^b_{-\beta}
+             -2\beta w e^{((1-c^2)/r^2-1)w^2}/\sqrt\pi
+ \le (1+2\beta^2w^2)
+             e^{-(1-\beta^2-(1-c^2)/r^2)w^2}.
+\]
+The lower sign follows from the positive angular row derivative.
+The replay checks the constants \(c>.9\), \(\beta\le.6\),
+\(1-\beta^2-(1-c^2)/r^2>1/2\), and \(2\xi<1\).
+Together with \(2\Gamma_m\le1/4\) and patched charge \(<.1\)
+these justify the bound at infinity.
+
+### A relative mixed block for the exceptional radii
+
+At a pair of radii use the exact centered-arc rectangular
+increment (EW1). With one endpoint width \(p\) on \(B\),
+the one-sided term \(A_a(p)\) pays the diagonal bound in
+(EW2), and the other endpoint's anchor contribution remains.
+In particular, on pairs between \(B\) and a good radius
+outside the central disk, the SG quadratic of \(u\) already
+bounds this other anchor using the \(M,P\) Taylor factors.
+The only debit is the angular Dirichlet term that appeared
+when the bad width was replaced by \(b\). Its ordinary
+diagonal charge on the good radii is
+\(\int_B WQ(a)\,d\nu\).
+If the other endpoint is in the unrestricted central disk,
+the mixed Taylor comparison already uses zero angular
+reserve, so there is no angular debit on that pair.
+
+On a good–bad pair outside the central disk the rectangular
+term is at most \((e^a+e^{a\cos(\pi m)})|u||v|/2\).
+This follows from the mixed derivative of the arc primitive:
+one interpolated width is in \([m,1-2m]\) and the other
+is in \([0,1]\). For pairs touching the arbitrary center
+use \(e^a|u||v|\), and for two bad endpoints use \(e^a|v||v'|\).
+The one-sided loss on every bad endpoint supplies the row
+\[
+ D_B(s)\ \ge\ {\sf D}(s)=
+      \frac16\int W\frac{e^a-1}{\sqrt{1+a}}\,d\nu(t).
+\]
+All these comparisons apply to actual slices by rearrangement,
+without treating the independently aligned arcs as one partition.
+
+Write \(H_G^2=\int w_G|u|^2d\nu\), \(H_B^2=\int {\sf D}|v|^2d\nu\).
+For a fixed bad radius \(s\), use \(q=2r/d\),
+\(\kappa=r^2/d\), \(H=1+2\kappa-b_{\rm sh}=(r^2+c^2)/d\),
+and put \(l=\cos(\pi m)\).
+An upper bound on the squared mixed kernel integrated in
+\(t\) against \(d\nu(t)/w_G(t)\) is
+\[
+ J(s)=\frac{2\sqrt\pi}{4d^2\sqrt H}
+          \sum_{\theta\in\{1,(1+l)/2,l\}}a_\theta
+                \exp[(-2\kappa+\theta^2q^2/H)s]
+     +\frac{2x_0}{d^2}e^{-2\kappa s+2q x_0\sqrt{s}},
+ \qquad (a_1,a_{(1+l)/2},a_l)=(1,2,1).
+\]
+This follows by completing the square in \(x=\sqrt t\);
+the last term charges the original central disk.
+Other coefficient bounds per bad radius are
+\[
+ L(s)=\frac{2\Gamma_m q\sqrt s}{d}e^{-\kappa s},\qquad
+ N(s)=d^{-1}e^{2rs/(1+r)}.
+\]
+The first bounds the phase debit relative to \(w_G(t)\),
+using \(b_{\rm sh}<\kappa\).
+The second is the diagonal of the positive kernel \(W e^a\),
+whose trace bounds the bad–bad operator.
+
+Since the full widths are balanced, \(\int u=-\int v\).
+Cauchy–Schwarz bounds the balance penalty using
+\(\int_B {\sf D}^{-1}d\nu\) and \(H_B^2\).
+Collect the three nonnegative quantities
+\[
+ E_B=\int_B L\,d\nu,\qquad
+ A_B^2=\int_B J/{\sf D}\,d\nu,\qquad
+ R_B=\int_B (N+\Pi)/{\sf D}\,d\nu.
+\]
+The complete excess satisfies
+\[
+ S_r(A)-S_r(T)
+   \le -(C-E_B)H_G^2+2 A_B H_GH_B-(1-R_B)H_B^2.
+\]
+It is enough that \(A_B^2+E_B+C R_B<C\), by the two-by-two
+determinant identity. This also gives a weighted criterion
+for sets anywhere the displayed integrals converge.
+
+For the quota replay one can lower-bound \({\sf D}(s)\) at
+small \(s\) by \((r\sqrt{\pi/d}/6)e^{-\kappa s}\sqrt s\),
+since \((e^a-1)/\sqrt{1+a}\ge a\). This explains the
+reciprocal-square-root measure on the first bin.
+For other bins use \(v=r\sqrt{s/d}\) and change variables
+\(\sqrt t=\sqrt d(v+z)\) in the row:
+\[
+ {\sf D}(s)=\frac13\int_{-v}^\infty
+       \frac{(v+z)(1-e^{-2v(v+z)})}{\sqrt{1+2v(v+z)}}\,e^{-z^2}dz .
+\]
+For \(v\ge v_0\) and \(z\ge-v_0\), the ratio
+\((v+z)/\sqrt{1+2v(v+z)}\) is at least the smaller of its
+value at \(v_0\) and \(1/\sqrt2\): its derivative in \(v\)
+has sign \(1-z(v+z)\). The other factor
+\(1-e^{-2v(v+z)}\) increases with \(v\).
+At \(v=v_0\) both lower factors increase with \(z\).
+Left-endpoint evaluation and exact Gaussian panel masses on
+\([-v_0,4]\) therefore give the directed lower row.
+
+The replay uses the 45 adjoining central-disk rate slabs.
+It bounds the normalized cost of filling any one quota by
+\(0.936\); the joint quota inequality keeps the total below
+that value. In particular the rescaled negative quadratic
+has determinant at least \(0.064\) and trace at most two,
+so it dominates \(0.03(C H_G^2+H_B^2)\).
+Strictness follows unless both width terms vanish, and the
+equal-width equality argument then forces a regular simplex.
+
+[Directed exception checker](check_three_cell_shifted_gaussian_width_exceptions.py)
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_shifted_gaussian_width_exceptions.py

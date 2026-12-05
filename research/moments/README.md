@@ -1680,6 +1680,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Width-floor comparison is robust to exceptional radii throughout 0.88 to 0.97 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHIFTED_GAUSSIAN_WIDTH_BAND.md) |
 | Signed cosine midpoint reserve and exact surviving controls near 0.95 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ADDITIONAL_MIDPOINT_RESERVE.md) |
 | Cross-label Fourier Gram reserves on three inner radial regions around 0.95 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_INNER_ANGULAR_GRAM.md) |
+| Exact aligned arc envelope retaining midpoint size and width distance | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TWO_STATISTIC_ARC_ENVELOPE.md) |
+| Rigidity of the separate scalar arc envelopes at equality | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TWO_STATISTIC_ARC_ENVELOPE.md) |
+| Uniform exclusion of one-dimensional competitors on [.88,.97] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ONE_DIMENSIONAL_BAND.md) |
+| Explicit exceptional-radius budgets for the shifted Gaussian width comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHIFTED_GAUSSIAN_WIDTH_BAND.md) |
+| Averaged angular prefix comparison with arbitrary slices near .95 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_AVERAGED_ANGULAR_PREFIX_TUBE.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
