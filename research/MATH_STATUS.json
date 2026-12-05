@@ -618020,7 +618020,8 @@
             "https://dlmf.nist.gov/5.9.E10_2",
             "https://dlmf.nist.gov/13.2.E1",
             "https://dlmf.nist.gov/13.2",
-            "https://dlmf.nist.gov/4.22.E1"
+            "https://dlmf.nist.gov/4.22.E1",
+            "https://dlmf.nist.gov/3.5#v"
           ],
           "local_sources": [
             {
@@ -618522,6 +618523,12 @@
                 "PIS-THREE-CELL-JENSEN-PHASE-FROM-QUARTIC",
                 "PIS-THREE-CELL-JOINT-SHIFTED-PHASE-AT-143-200"
               ]
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_SIGNED_TWO_MODE_NO_GO_995.md",
+              "locator": "The exact extraction problem for prescribed slices",
+              "role": "context",
+              "application_locator": "§3.5(v), Gauss quadrature"
             }
           ],
           "verification": "source_read",
@@ -661083,7 +661090,8 @@
             "https://arxiv.org/pdf/0903.3362#page=2",
             "https://arxiv.org/pdf/0903.3362#page=26",
             "https://doi.org/10.1007/s11856-011-0181-7",
-            "https://arxiv.org/abs/0903.3362v3"
+            "https://arxiv.org/abs/0903.3362v3",
+            "https://arxiv.org/abs/0903.3362"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -661241,6 +661249,12 @@
               "nodes": [
                 "PIS-THREE-CELL-NEAR-ONE-EXPLICIT-OPTIMALITY-THRESHOLD"
               ]
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_COMPLETE_POLAR_BAND_080.md",
+              "locator": "Gaussian and voting consequences",
+              "role": "application_unverified",
+              "application_locator": "Theorem 1.10"
             }
           ],
           "verification": "source_read",
@@ -661254,7 +661268,8 @@
           "urls": [
             "https://arxiv.org/pdf/2306.03312v3",
             "https://arxiv.org/html/2306.03312v3",
-            "https://arxiv.org/abs/2306.03312v3"
+            "https://arxiv.org/abs/2306.03312v3",
+            "https://www.stevenheilman.org/~heilman/papers/corthreev3.pdf#page=30"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -661327,6 +661342,12 @@
               "nodes": [
                 "EXT-PIS-HEILMAN-NEGATIVE-THREE-CELL-PLANAR-PROFILES"
               ]
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_SHARP_ANGULAR_DIAGONAL.md",
+              "locator": "Sharp angular diagonal and radial compression through correlation 0.95",
+              "role": "context",
+              "application_locator": "Lemma 6.1, author PDF p. 30"
             }
           ],
           "verification": "source_read",
@@ -661967,7 +661988,8 @@
           "title_status": "source_title",
           "citation": "Jun Kitagawa, Quentin Merigot and Boris Thibert, arXiv:1603.05579v2, Theorem 1.3, equation (1.8), and Theorem 1.5.",
           "urls": [
-            "https://arxiv.org/pdf/1603.05579"
+            "https://arxiv.org/pdf/1603.05579",
+            "https://arxiv.org/abs/1603.05579"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -661988,6 +662010,12 @@
               "nodes": [
                 "PIS-BALANCED-AFFINE-SECOND-VARIATION"
               ]
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_NEAR_ONE_VOLUME_NEUTRAL_JUNCTION.md",
+              "locator": "The tripod mass map",
+              "role": "context",
+              "application_locator": "Theorem 1.1 and the mass derivative"
             }
           ],
           "verification": "source_read",
@@ -681718,7 +681746,8 @@
           "title_status": "source_title",
           "citation": "Subhash Khot and Assaf Naor, Corollary 3.4 and Lemma 3.7, primary author PDF.",
           "urls": [
-            "https://cs.nyu.edu/~khot/papers/kernel.pdf"
+            "https://cs.nyu.edu/~khot/papers/kernel.pdf",
+            "https://cs.nyu.edu/~khot/papers/kernel.pdf#page=5"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -681731,6 +681760,12 @@
               "nodes": [
                 "PIS-NONEXTREME-CENTROID-FIRST-HERMITE-BOUND"
               ]
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_HERMITE_MULTIPLIER_FIRST_MOMENT.md",
+              "locator": "Regret from the first moment",
+              "role": "context",
+              "application_locator": "Three-cell propeller, p. 5"
             }
           ],
           "verification": "source_read",
@@ -683382,7 +683417,8 @@
           "urls": [
             "https://arxiv.org/html/1805.10961v3",
             "https://doi.org/10.4007/annals.2022.195.1.2",
-            "https://annals.math.princeton.edu/2022/195-1/p02"
+            "https://annals.math.princeton.edu/2022/195-1/p02",
+            "https://arxiv.org/abs/1805.10961"
           ],
           "local_sources": [],
           "identifiers": {
@@ -683526,6 +683562,12 @@
                 "EXT-PIS-MILMAN-NEEMAN-GAUSSIAN-MULTIBUBBLE",
                 "PIS-THREE-CELL-DIFFUSE-TRANSFER-ROTATION-SPECTRAL-OBSTRUCTION"
               ]
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_BORELL_ENDPOINT_CHARGES.md",
+              "locator": "Conditional perimeter and an actual-maximizer constraint",
+              "role": "context",
+              "application_locator": "Gaussian multi-bubble theorem"
             }
           ]
         },
@@ -683543,7 +683585,8 @@
             "https://arxiv.org/html/2011.05583#S4",
             "https://arxiv.org/html/2011.05583#S5",
             "https://arxiv.org/html/2011.05583#S6",
-            "https://arxiv.org/abs/2011.05583"
+            "https://arxiv.org/abs/2011.05583",
+            "https://www.cambridge.org/core/journals/forum-of-mathematics-sigma/article/three-candidate-plurality-is-stablest-for-small-correlations/2C2143844EB4F92A49B36C33002F4631#sec1-4"
           ],
           "local_sources": [],
           "identifiers": {
@@ -683794,6 +683837,12 @@
               "nodes": [
                 "PIS-THREE-CELL-CENTROID-FLUX-SCHUR-COMPLEMENT"
               ]
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_FINITE_LABEL_ISLAND.md",
+              "locator": "Auxiliary-coordinate thinning permits a larger island",
+              "role": "application_unverified",
+              "application_locator": "Theorem 1.9"
             }
           ]
         },
@@ -685060,7 +685109,8 @@
             "https://arxiv.org/html/2608.00333v1",
             "https://arxiv.org/abs/2608.00333v1",
             "https://raw.githubusercontent.com/sheilman77/cut_bounds/6b720fe57bfe/certify_quantum_cut.py",
-            "https://raw.githubusercontent.com/sheilman77/cut_bounds/6b720fe57bfe/certify_rank_k_cut.py"
+            "https://raw.githubusercontent.com/sheilman77/cut_bounds/6b720fe57bfe/certify_rank_k_cut.py",
+            "https://arxiv.org/html/2608.00333v1#A1"
           ],
           "local_sources": [
             {
@@ -685208,6 +685258,30 @@
                 "PIS-HEILMAN-FULL-QUANTUM-MAX-CUT-HARDNESS",
                 "PIS-HEILMAN-PRODUCT-STATE-QUANTUM-CUT-SDP-GAP"
               ]
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_EXACT_ALIGNED_HESSIAN.md",
+              "locator": "Restricted comparisons for the exact aligned radial objective",
+              "role": "context",
+              "application_locator": "Appendix A"
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md",
+              "locator": "Fixed radial moments and local aligned-arc comparison through \\(19/20\\)",
+              "role": "context",
+              "application_locator": "Appendix A"
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_SHARP_ALIGNED_PAIR.md",
+              "locator": "Sharp difference cost for two aligned triples of arcs",
+              "role": "context",
+              "application_locator": "Appendix A"
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_THREE_REGION_PRESSURE.md",
+              "locator": "Three radial regions required by an adverse arc profile",
+              "role": "context",
+              "application_locator": "Appendix A"
             }
           ],
           "verification": "source_read",
@@ -685562,7 +685636,10 @@
             "https://arxiv.org/pdf/1210.4126",
             "https://ems.press/content/serial-article-files/32017",
             "https://arxiv.org/pdf/1210.4126v3",
-            "https://arxiv.org/abs/1210.4126"
+            "https://arxiv.org/abs/1210.4126",
+            "https://arxiv.org/html/1210.4126",
+            "https://ems.press/content/serial-article-files/32017#page=3",
+            "https://ems.press/journals/jems/articles/11976"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -685667,6 +685744,24 @@
                 "EXT-PIS-BORELL-TWO-SET-GAUSSIAN-COMPARISON",
                 "PIS-THREE-CELL-ADAPTIVE-PAIR-SPLIT"
               ]
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_BORELL_REVEAL_INTERPOLATION.md",
+              "locator": "An exact family of full-history comparisons",
+              "role": "context",
+              "application_locator": "Lemma 2.2"
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_BALANCED_AUXILIARY_ISLAND_EXCLUSION.md",
+              "locator": "Directed evaluation throughout the band",
+              "role": "application_unverified",
+              "application_locator": "Theorem 1.1"
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_ADDITIONAL_MIDPOINT_RESERVE.md",
+              "locator": "Polar second-order coefficients",
+              "role": "context",
+              "application_locator": "Robust optimality theorem"
             }
           ],
           "verification": "source_read",
@@ -685803,7 +685898,9 @@
           },
           "urls": [
             "https://preprint.press.jhu.edu/ajm/sites/default/files/AJM-christ-iliop.pdf",
-            "https://arxiv.org/abs/1808.08368"
+            "https://arxiv.org/abs/1808.08368",
+            "https://preprint.press.jhu.edu/ajm/sites/default/files/AJM-christ-iliop.pdf#page=2",
+            "https://preprint.press.jhu.edu/ajm/sites/default/files/AJM-christ-iliop.pdf#page=38"
           ],
           "local_sources": [],
           "resource_type": "paper",
@@ -685815,6 +685912,24 @@
               "nodes": [
                 "PIS-THREE-CELL-EXPLICIT-ANGULAR-MOMENT-COMPATIBILITY"
               ]
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_INNER_ANGULAR_GRAM.md",
+              "locator": "Monotone extraction",
+              "role": "application_unverified",
+              "application_locator": "Theorem 1.1"
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_EFFECTIVE_CAP_COMPATIBILITY.md",
+              "locator": "Effective sharp cap comparison from sliding intervals",
+              "role": "context",
+              "application_locator": "Proposition 11.1"
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_SHARP_CAP_COMPATIBILITY.md",
+              "locator": "A sharp penalty for a circular cap",
+              "role": "application_unverified",
+              "application_locator": "Proposition 11.1"
             }
           ],
           "verification": "source_read",
@@ -690927,6 +691042,341 @@
               "nodes": [
                 "PIS-THREE-CELL-NEAR-ONE-DISK-DENSITY-AND-PACKING"
               ]
+            }
+          ]
+        },
+        {
+          "id": "REF-PIS-ANGEL-SPINKA-PAIRWISE-COUPLING",
+          "title": "Pairwise optimal coupling of multiple random variables",
+          "title_status": "source_title",
+          "citation": "Omer Angel and Yinon Spinka, arXiv:1903.00632.",
+          "urls": [
+            "https://arxiv.org/abs/1903.00632"
+          ],
+          "local_sources": [],
+          "identifiers": {
+            "arxiv": "1903.00632"
+          },
+          "resource_type": "paper",
+          "verification": "citation_only",
+          "uses": [
+            {
+              "path": "plurality-stability/THREE_CELL_RADIAL_MINIMUM_PRESSURE.md",
+              "locator": "Transfer to angular Mehler pairs",
+              "role": "context",
+              "application_locator": "Section 1"
+            }
+          ]
+        },
+        {
+          "id": "REF-PIS-FOSS-NONLOCAL-POINCARE",
+          "title": "Nonlocal Poincaré Inequalities for Integral Operators with Integrable Nonhomogeneous Kernels",
+          "title_status": "source_title",
+          "citation": "Mikil Foss, arXiv:1911.10292.",
+          "urls": [
+            "https://arxiv.org/abs/1911.10292"
+          ],
+          "local_sources": [],
+          "identifiers": {
+            "arxiv": "1911.10292"
+          },
+          "resource_type": "paper",
+          "verification": "citation_only",
+          "uses": [
+            {
+              "path": "plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md",
+              "locator": "The interval chain",
+              "role": "context",
+              "application_locator": "Theorem 5.2"
+            }
+          ]
+        },
+        {
+          "id": "REF-PIS-CHATTERJEE-SUDAKOV-FERNIQUE",
+          "title": "An error bound in the Sudakov–Fernique inequality",
+          "title_status": "source_title",
+          "citation": "Sourav Chatterjee, arXiv:math/0510424.",
+          "urls": [
+            "https://arxiv.org/abs/math/0510424"
+          ],
+          "local_sources": [],
+          "identifiers": {
+            "arxiv": "math/0510424"
+          },
+          "resource_type": "paper",
+          "verification": "citation_only",
+          "uses": [
+            {
+              "path": "plurality-stability/THREE_CELL_EMPIRICAL_ANGULAR_BOUNDS.md",
+              "locator": "Hilbert-space representation and a uniform rate",
+              "role": "application_unverified",
+              "application_locator": "Gaussian increment comparison"
+            }
+          ]
+        },
+        {
+          "id": "REF-PIS-OLLIVIER-RICCI-MARKOV-CHAINS",
+          "title": "Ricci curvature of Markov chains on metric spaces",
+          "title_status": "source_title",
+          "citation": "Yann Ollivier, arXiv:math/0701886.",
+          "urls": [
+            "https://arxiv.org/abs/math/0701886"
+          ],
+          "local_sources": [],
+          "identifiers": {
+            "arxiv": "math/0701886"
+          },
+          "resource_type": "paper",
+          "verification": "citation_only",
+          "uses": [
+            {
+              "path": "plurality-stability/THREE_CELL_HIGH_ANGULAR_VARIANCE.md",
+              "locator": "Angular variance and phase prices at high correlations",
+              "role": "context",
+              "application_locator": "Wasserstein contraction and L² spectral gaps"
+            }
+          ]
+        },
+        {
+          "id": "REF-PIS-CABRE-CSATO-MAS-PERIODIC-SOLUTIONS",
+          "title": "Periodic solutions to integro-differential equations: variational formulation, symmetry, and regularity",
+          "title_status": "source_title",
+          "citation": "Xavier Cabré, Gyula Csató and Albert Mas, arXiv:2404.06462.",
+          "urls": [
+            "https://arxiv.org/abs/2404.06462",
+            "https://diposit.ub.edu/server/api/core/bitstreams/fa0ea67a-b70f-4f37-a66a-56b057fcb41b/content#page=22"
+          ],
+          "local_sources": [],
+          "identifiers": {
+            "arxiv": "2404.06462"
+          },
+          "resource_type": "paper",
+          "verification": "citation_only",
+          "uses": [
+            {
+              "path": "plurality-stability/THREE_CELL_NEAR_ONE_EQUAL_MASS_RADII.md",
+              "locator": "One angular mode and an anchor simplex",
+              "role": "application_unverified",
+              "application_locator": "Theorem 4.1"
+            }
+          ]
+        },
+        {
+          "id": "REF-PIS-AMBROSIO-FUSCO-PALLARA-BV",
+          "title": "Functions of Bounded Variation and Free Discontinuity Problems",
+          "title_status": "source_title",
+          "citation": "Luigi Ambrosio, Nicola Fusco and Diego Pallara, Oxford University Press (2000).",
+          "urls": [
+            "https://doi.org/10.1093/oso/9780198502456.001.0001",
+            "https://djvu.online/file/YKj4359XUuIAE"
+          ],
+          "local_sources": [],
+          "identifiers": {
+            "doi": "10.1093/oso/9780198502456.001.0001"
+          },
+          "resource_type": "book",
+          "verification": "citation_only",
+          "uses": [
+            {
+              "path": "plurality-stability/THREE_CELL_TILT_INVERSION_COMPARISON.md",
+              "locator": "Counting reversed pairs along lines",
+              "role": "application_unverified",
+              "application_locator": "Theorems 3.107–3.108"
+            }
+          ]
+        },
+        {
+          "id": "REF-PIS-TYCHONOFF-FIXED-POINT",
+          "title": "Ein Fixpunktsatz",
+          "title_status": "source_title",
+          "citation": "A. Tychonoff, Math. Ann. 111 (1935), 767–776.",
+          "urls": [
+            "https://doi.org/10.1007/BF01472256"
+          ],
+          "local_sources": [],
+          "identifiers": {
+            "doi": "10.1007/BF01472256"
+          },
+          "resource_type": "paper",
+          "verification": "citation_only",
+          "uses": [
+            {
+              "path": "plurality-stability/THREE_CELL_BINARY_TAIL_DIRECTION_OBSTRUCTION.md",
+              "locator": "A fixed point for the slope equation",
+              "role": "application_unverified",
+              "application_locator": "Fixed point theorem"
+            }
+          ]
+        },
+        {
+          "id": "REF-PIS-BAERNSTEIN-CIRCLE-REARRANGEMENT",
+          "title": "Convolution and rearrangement on circle",
+          "title_status": "source_title",
+          "citation": "Albert Baernstein II, Complex Variables Theory Appl. 12 (1989), 33–37.",
+          "urls": [
+            "https://doi.org/10.1080/17476938908814351"
+          ],
+          "local_sources": [],
+          "identifiers": {
+            "doi": "10.1080/17476938908814351"
+          },
+          "resource_type": "paper",
+          "verification": "citation_only",
+          "uses": [
+            {
+              "path": "plurality-stability/THREE_CELL_JOINT_RADIAL_HEAD_COMPARISON.md",
+              "locator": "Semicircle covariance bounds the angular energy",
+              "role": "application_unverified",
+              "application_locator": "Circle rearrangement theorem"
+            }
+          ]
+        },
+        {
+          "id": "REF-PIS-BAERNSTEIN-TAYLOR-SPHERICAL-REARRANGEMENT",
+          "title": "Spherical rearrangements, subharmonic functions, and ∗-functions in n-space",
+          "title_status": "source_title",
+          "citation": "Albert Baernstein II and B. A. Taylor, Duke Math. J. 43 (1976), 245–268.",
+          "urls": [
+            "https://doi.org/10.1215/S0012-7094-76-04322-2"
+          ],
+          "local_sources": [],
+          "identifiers": {
+            "doi": "10.1215/S0012-7094-76-04322-2"
+          },
+          "resource_type": "paper",
+          "verification": "citation_only",
+          "uses": [
+            {
+              "path": "plurality-stability/THREE_CELL_CONTINUUM_WIDTH_PROJECTION.md",
+              "locator": "Positive radial interpolation",
+              "role": "application_unverified",
+              "application_locator": "Theorem 2, spherical rearrangement"
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_NEAR_ONE_EQUAL_MASS_RADII.md",
+              "locator": "One angular mode and an anchor simplex",
+              "role": "application_unverified",
+              "application_locator": "Theorem 2, spherical rearrangement"
+            }
+          ]
+        },
+        {
+          "id": "REF-PIS-CAGNETTI-PERUGINI-STOGER-SPHERICAL-SYMMETRISATION",
+          "title": "Rigidity for perimeter inequality under spherical symmetrisation",
+          "title_status": "source_title",
+          "citation": "F. Cagnetti, M. Perugini and D. Stöger, Calc. Var. Partial Differential Equations 59 (2020), article 139.",
+          "urls": [
+            "https://doi.org/10.1007/s00526-020-01786-6",
+            "https://link.springer.com/article/10.1007/s00526-020-01786-6"
+          ],
+          "local_sources": [],
+          "identifiers": {
+            "doi": "10.1007/s00526-020-01786-6"
+          },
+          "resource_type": "paper",
+          "verification": "citation_only",
+          "uses": [
+            {
+              "path": "plurality-stability/THREE_CELL_POLAR_PERIMETER_FLOW.md",
+              "locator": "Polar flux and a perimeter lower bound",
+              "role": "application_unverified",
+              "application_locator": "Theorem 3.7 and preceding coarea formula"
+            }
+          ]
+        },
+        {
+          "id": "REF-PIS-GIUSTI-MINIMAL-SURFACES-BV",
+          "title": "Minimal Surfaces and Functions of Bounded Variation",
+          "title_status": "source_title",
+          "citation": "Enrico Giusti, Birkhäuser (1984).",
+          "urls": [
+            "https://doi.org/10.1007/978-1-4684-9486-0",
+            "https://link.springer.com/book/10.1007/978-1-4684-9486-0"
+          ],
+          "local_sources": [],
+          "identifiers": {
+            "doi": "10.1007/978-1-4684-9486-0"
+          },
+          "resource_type": "book",
+          "verification": "citation_only",
+          "uses": [
+            {
+              "path": "plurality-stability/THREE_CELL_RIGHT_CONTACT_EXTRA_INTERFACES.md",
+              "locator": "Stress of the additional interfaces",
+              "role": "application_unverified",
+              "application_locator": "Theorem 1.1.9"
+            }
+          ]
+        },
+        {
+          "id": "REF-PIS-CESARONI-NOVAGA-NONLOCAL-PERIMETERS",
+          "title": "The isoperimetric problem for nonlocal perimeters",
+          "title_status": "source_title",
+          "citation": "Annalisa Cesaroni and Matteo Novaga, Discrete Contin. Dyn. Syst. Ser. S 11 (2018), 425–440.",
+          "urls": [
+            "https://doi.org/10.3934/dcdss.2018023",
+            "https://people.dm.unipi.it/novaga/papers/annalisa/fractionalper.pdf"
+          ],
+          "local_sources": [],
+          "identifiers": {
+            "doi": "10.3934/dcdss.2018023"
+          },
+          "resource_type": "paper",
+          "verification": "citation_only",
+          "uses": [
+            {
+              "path": "plurality-stability/THREE_CELL_FINITE_LABEL_ISLAND.md",
+              "locator": "Noisy perimeter floor and the relative budget",
+              "role": "application_unverified",
+              "application_locator": "Proposition 3.1"
+            }
+          ]
+        },
+        {
+          "id": "REF-PIS-HORNIK-GRUN-AMOS-BOUNDS",
+          "title": "Amos-type bounds for modified Bessel function ratios",
+          "title_status": "source_title",
+          "citation": "Kurt Hornik and Bettina Grün, J. Math. Anal. Appl. 408 (2013), 91–101.",
+          "urls": [
+            "https://doi.org/10.1016/j.jmaa.2013.05.070",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC4047631"
+          ],
+          "local_sources": [],
+          "identifiers": {
+            "doi": "10.1016/j.jmaa.2013.05.070"
+          },
+          "resource_type": "paper",
+          "verification": "citation_only",
+          "uses": [
+            {
+              "path": "plurality-stability/THREE_CELL_ACTIVE_CIRCULAR_WALLS.md",
+              "locator": "An analytic extension up to correlation one",
+              "role": "application_unverified",
+              "application_locator": "Theorem 3 and the final bounds before Section 4"
+            }
+          ]
+        },
+        {
+          "id": "REF-PIS-CARLEN-KERCE-BOBKOV-EQUALITY",
+          "title": "On the cases of equality in Bobkov’s inequality and Gaussian rearrangement",
+          "title_status": "source_title",
+          "citation": "E. A. Carlen and C. Kerce, Calc. Var. Partial Differential Equations 13 (2001), 1–18.",
+          "urls": [
+            "https://doi.org/10.1007/PL00009921",
+            "https://www.kerce.net/papers/on_cases_of_equality_in_bobkovs_inequlaity.pdf#page=3"
+          ],
+          "local_sources": [],
+          "identifiers": {
+            "doi": "10.1007/PL00009921"
+          },
+          "resource_type": "paper",
+          "verification": "citation_only",
+          "uses": [
+            {
+              "path": "plurality-stability/THREE_CELL_STACK_VALUE_REVERSAL.md",
+              "locator": "The Gaussian areas of smoothed graphs",
+              "role": "application_unverified",
+              "application_locator": "Equation (1.7)"
             }
           ]
         }
