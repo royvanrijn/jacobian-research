@@ -185,3 +185,218 @@ the [directed relaxed obstruction](THREE_CELL_RELAXED_DILATION_OBSTRUCTION.md).
 The finite balanced-flow inequalities and the conditional norm
 constraints are additional requirements on the actual candidate.
 No complete exclusion of the large-energy branch follows here.
+
+
+## Stationarity under Gaussian stream flows
+
+For any compact smooth scalar \(p\) in the plane, set
+\[
+ X_p=(\partial_2p-x_2p,\ x_1p-\partial_1p),\qquad D_p=X_p\cdot\nabla .
+\]
+This has zero Gaussian divergence because
+\(\partial_1-x_1\) and \(\partial_2-x_2\) commute. Its compact
+flow preserves every label mass exactly. At an actual maximizing
+assignment \(f\), differentiating its stability along both signs of
+the flow and using the skew-adjointness of \(D_p\) gives
+\[
+ \mathcal K_p(f)=\sum_i\langle f_i,D_p T_r f_i\rangle_\gamma=0 .
+                                                               \tag{AH6}
+\]
+The weak derivative for a measurable partition follows by changing
+variables in the correlated Gaussian kernel. On the flow's compact
+support the kernel derivatives admit Gaussian domination. Equivalently,
+(AH6) is the distributional identity
+\(\sum_i(\partial_1 f_i\,\partial_2 T_r f_i
+-\partial_2 f_i\,\partial_1 T_r f_i)=0\), tested against \(p\,d\gamma\).
+In particular, this stationarity condition needs no topology or
+interface chart.
+
+The same identity holds for any polynomial \(p\) by approximating
+it by compact cutoffs. The polynomially weighted derivatives of
+\(T_r f\) lie in Gaussian \(L^2\) because Hermite lowering and multiplication
+by coordinates have polynomial growth in degree and \(r<1\).
+This also gives domination for the cutoff derivative term.
+In the shared Hermite basis the skew-adjoint identity is
+\[
+ \mathcal K_p(f)=
+ \sum_{n<m}(r^m-r^n)\sum_i\langle f_{i,n},D_p f_{i,m}\rangle .
+                                                               \tag{AH7}
+\]
+For \(p=\operatorname{Im}(x_1+\mathrm i x_2)^3/(2\sqrt2)\),
+only gaps \(m-n=1,3\) occur. Indeed \(D_p=p\,\partial_\theta-\{p,\cdot\}\),
+where \(\partial_\theta=x_1\partial_2-x_2\partial_1\) preserves the
+chaoses and \(\{u,v\}=\partial_1 u\,\partial_2 v-\partial_2 u\,\partial_1 v\).
+The diagonal gap is excluded by odd parity. For a finite head
+through degree \(N\ge3\), the absolute part of (AH7) with \(m>N\)
+is bounded by
+\[
+ 36(1-r^3)\sup_{m>N}\big[(m+3)^{5/2}r^{m-3}\big]
+                   \sum_{n\ge N-2}\|f_n\|_2^2 .                \tag{AH8}
+\]
+To see this, multiplication by \(x_j\) on degrees through \(d\)
+has operator norm at most \(2\sqrt{d+1}\) into all degrees, by
+creation and annihilation. The coefficient sum of \(p\) is
+\(\sqrt2\), those of \(\partial_1p,\partial_2p\) are
+\(3/\sqrt2\), and \(\|\partial_\theta f_m\|_2\le m\|f_m\|_2\)
+in the circular creation basis. Together these give
+\(\|D_p f_m\|_2\le18(m+3)^{5/2}\|f_m\|_2\).
+Use \(r^n-r^m\le r^{m-3}(1-r^3)\) on retained pairs. Each
+degree occurs in at most four pairs, and
+\(2\|f_n\|_2\|f_m\|_2\le\|f_n\|_2^2+\|f_m\|_2^2\).
+Thus the finite quadratic terms use the same coefficient
+products as the dilation and norm probes, with an explicit tail.
+The cubic test separates both
+[directed affine witnesses](THREE_CELL_RELAXED_DILATION_OBSTRUCTION.md).
+
+## Rigidity of polynomial perturbations under the full stream equations
+
+Let \(F=1_T+P\) for the labeled centered simplex \(T\) and a vector
+of real polynomials \(P_i\) with \(\sum_iP_i=0\) and \(\int P_i=0\).
+If \(F\) satisfies (AH6) for every compact smooth \(p\) at any one
+\(r\in(0,1)\), then \(P_i\) is a common multiple of \(\Pi_1 1_{T_i}\).
+In particular, positive finite-chaos reweightings with the simplex
+Parseval mass can satisfy all the stream equations only at the simplex.
+Here (AH6) is imposed on the relaxed vector \(F\).
+
+Write \(U_i=T_r1_{T_i}\). Restrict the curl identity to the
+complement of the three reference rays, where \(1_T\) is locally
+constant. The smooth function
+\[
+       B(x)+\sum_i\{P_i,U_i\}(x),\qquad
+       B(x)=\sum_i\{P_i,T_rP_i\}(x)
+\]
+vanishes there, and hence everywhere by continuity. The function
+\(B\) is a polynomial. Along every ray in an open angular subcone
+inside a reference sector, the gradients of \(U_i\) decay
+at a Gaussian rate at infinity. Indeed a Gaussian of fixed variance
+centered at \(rx\) differs from its constant interior reference
+label only on crossing a line at distance increasing linearly
+in \(|x|\). Differentiating the convolution and using
+Cauchy–Schwarz bounds the derivative error by a fixed multiple
+of the square root of that tail probability. Thus \(B\) tends
+to zero on each such ray. Each homogeneous part of \(B\)
+vanishes on an open set of angles, so \(B=0\).
+
+On an outgoing reference \(i,j\) ray use tangent-normal
+coordinates \((s,y)\), with \(y\) pointing toward \(T_i\).
+For \(s\to+\infty\) and any fixed \(y\), the score gradients
+are those of the binary halfplane pair
+\(\Phi(ry/\sqrt{1-r^2})\) and \(1-\Phi(ry/\sqrt{1-r^2})\),
+up to derivatives of the error that decay at a Gaussian rate.
+The same Gaussian tail proof applies to the two sector
+lines away from the outgoing ray and the absent spectator
+at these points. Since \(\sum_i\{P_i,U_i\}=0\), the
+polynomial in \(s\) given by
+\(\partial_s(P_i-P_j)(s,y)\) tends to zero, after division by
+the positive binary normal derivative. It vanishes identically.
+This holds for every \(y\), so each pair difference depends
+only on its normal coordinate. The three pair differences
+sum to zero. Use the independent normal coordinates of two
+pairs and take a mixed derivative. The third normal is a
+linear combination with both coefficients nonzero, so its
+univariate difference has zero second derivative. Cycling
+through the pairs shows that all are affine. Balance and
+label sum give zero constants. The only relation between
+the three cyclic normals is their sum, so the three linear
+coefficients are equal. The simplex centroids are proportional
+to the sector bisectors, giving \(P_i=\lambda\Pi_1 1_{T_i}\)
+with common \(\lambda\). If the reweighting is positive in
+degree one and preserves the total Parseval mass, then
+\(1+\lambda=1\).
+
+## Exact label feasibility from a single smoothing rate
+
+Write \(M_q(x,y)\) for the Gaussian-relative Mehler density
+of \(T_q\), and fix \(q\in(0,1)\). For a real \(F=(F_i)\) in
+Gaussian \(L^2\) let \(u_i=T_qF_i\). For any finite observed points
+\(x_a\), define the symmetric matrix
+\[
+ [\mathsf K_i]_{ab}=
+ \exp\left(-\frac{q^2|x_a-x_b|^2}{8(1-q^2)}\right)
+ u_i\left(\frac{x_a+x_b}{2}\right).                            \tag{AH9}
+\]
+These entries are affine in the same score values. Completion of
+the square gives
+\([\mathsf K_i]_{ab}=\int F_i(y)\sqrt{M_q(x_a,y)M_q(x_b,y)}\,d\gamma(y)\).
+Consequently \(F_i\ge0\) implies \(\mathsf K_i\succeq0\).
+If the labels sum to one, their matrices sum to the same
+Gaussian matrix with \(u_i\) replaced by \(1\).
+
+Conversely, if every such matrix is positive semidefinite,
+even with all \(x_a\) restricted to any fixed nonempty open
+observation set, then \(F_i\ge0\) almost everywhere.
+In fact \(\sqrt{M_q(x,y)/M_q(0,y)}\) is a positive constant
+times an exponential \(e^{(q x/(2(1-q^2)))\cdot y}\).
+Its span over the observation set is dense in
+\(L^2(\nu_i)\), with \(d\nu_i=|F_i|M_q(0,\cdot)\,d\gamma\).
+To prove density, orthogonality of \(g\in L^2(\nu_i)\)
+to the exponentials means its Laplace transform against
+\(\nu_i\) vanishes on an open real set. All exponential
+moments with \(|g|\) are finite by Cauchy–Schwarz and the
+Gaussian density. The transform is therefore entire and
+vanishes on the imaginary directions, by one-variable
+analytic continuation applied in each coordinate on a
+rectangle in the open set. Uniqueness of the Fourier transform
+of the finite measure \(g\nu_i\) gives \(g=0\).
+Positive semidefiniteness bounds the integral of each
+squared exponential combination against \(F_i M_q(0,\cdot)\).
+By density the bound holds on every squared \(L^2(\nu_i)\)
+function, including the indicator of \(F_i<0\), proving
+the converse. With \(\sum_i F_i=1\) and
+\(\sum_i\|F_i\|_2^2=1\), nonnegativity forces an ordinary
+partition via \(\sum_i(F_i-F_i^2)\ge0\) and its zero integral.
+
+For finite replay, each fixed rational \(v\) gives the affine
+cut \(v^{\mathsf T}\mathsf K_i v\ge0\). One may couple probes
+at several rates in the same Gram matrix. For rates \(q_a,q_b\),
+put \(h_a^2=1-q_a^2\), \(h_b^2=1-q_b^2\),
+\(h_*^{-2}=(h_a^{-2}+h_b^{-2})/2\),
+\(\mu_*=\tfrac12 h_*^2(q_a x_a/h_a^2+q_b x_b/h_b^2)\)
+and \(q_*=\sqrt{1-h_*^2}\). Completion of the square gives
+the cross entry
+\[
+  \frac{h_*^2}{h_a h_b}
+  \exp\left(-\frac{|q_a x_a-q_b x_b|^2}{4(h_a^2+h_b^2)}\right)
+  (T_{q_*}F_i)(\mu_*/q_*),
+\]
+in the plane. Thus the cross terms still use ordinary
+Gaussian score probes. For a head of degrees through \(N\),
+at any \(\zeta\in(q,1)\) the error on a \(q\)-score is
+bounded by
+\[
+ \left(\frac q\zeta\right)^{N+1}
+ \sqrt{M_{\zeta^2}(x,x)}\,\|\Pi_{>N}F_i\|_2 ,
+\]
+using Cauchy–Schwarz and the diagonal Mehler expansion.
+The exact converse concerns the entire family of probe
+matrices. Each finite test is a necessary condition on
+the actual assignment. At the simplex, any matrix for a finite
+set of distinct points is positive definite for each label because
+a nonzero exponential polynomial cannot vanish on that label's
+open sector. To verify the linear independence, restrict to a
+line in a direction separating the exponent vectors and apply
+the one-variable exponential identities. Thus arbitrarily
+small finite perturbations of the simplex scores pass any fixed
+finite bank of these inequalities. The exact converse needs
+the full family.
+
+
+Winner information can be added to the same matrices. If
+certified adjusted scores guarantee label \(i\) on \(C_i\)
+and rule it out outside \(E_i\), then
+\[
+ \left[\int_{C_i}\sqrt{M_q(x_a,y)M_q(x_b,y)}\,d\gamma(y)\right]_{ab}
+ \ \preceq\ \mathsf K_i\ \preceq\
+ \left[\int_{E_i}\sqrt{M_q(x_a,y)M_q(x_b,y)}\,d\gamma(y)\right]_{ab}.
+                                                               \tag{AH10}
+\]
+Indeed \(1_{C_i}\le F_i\le1_{E_i}\) for the actual winner, and the
+quadratic form of the integrand is a square. Thus these
+bounds attach the winner geometry to the one-rate score
+Gram without adding a separate residual field for each
+observation. The
+[shared translation equations](THREE_CELL_SHARED_TRANSLATION_PRESSURE.md)
+give the matching prices from the same score assignment.
+The six-point checks in the
+[directed affine obstruction replay](THREE_CELL_RELAXED_DILATION_OBSTRUCTION.md)
+test (AH9) with observation radii at most \(1.5\) and \(q=r\).

@@ -24346,9 +24346,9 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 ### PIS-THREE-CELL-DILATION-SHARED-AFFINE-TEST
 
-[Shared affine Hermite and finite balanced-dilation restrictions](plurality-stability/THREE_CELL_DILATION_SHARED_AFFINE_TEST.md)
+[Shared affine Hermite, Gaussian stream and one-rate score Gram restrictions](plurality-stability/THREE_CELL_DILATION_SHARED_AFFINE_TEST.md)
 
-**Exact scope:** For actual balanced planar global maximizers, the same Hermite profile must satisfy exact affine matrix symmetries, the first extra-coordinate affine PSD form, the ordinary PSD form on the balanced affine subspace, a signed axial trace bound, and conditional label-norm constraints. At a simplex contact, exactly balanced three-dimensional Gaussian-preserving flows provide convex finite projected competitor bounds.
+**Exact scope:** Actual balanced planar maximizing assignments satisfy the same affine Gram, signed axial trace, Gaussian volume-preserving stream and finite balanced-dilation competitor restrictions. The full square-root Mehler score Gram family at a single rate, even on an open bounded observation set, characterizes nonnegativity and gives ordinary labels with label sum and exact Parseval. Full stream stationarity also reduces any balanced finite polynomial perturbation of a simplex to a common affine first-chaos perturbation.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -24356,7 +24356,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Gaussian Hermite conjugation, the volume-interface variation identities, a complete auxiliary divergence-free flow, and conditional matrix Parseval for actual disjoint labels.
+**Verification limits:** Hermite conjugation, Gaussian stream variations with an explicit cubic-probe Hermite tail, asymptotics along reference rays, and Laplace transform uniqueness for translated square-root Mehler probes. Certified winner regions supply matrix bounds with the same score variables.
 
 ### PIS-THREE-CELL-RELAXED-DILATION-WEIGHTED-NORM-OBSTRUCTION
 
@@ -24370,7 +24370,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Finite reweightings of the simplex chaoses preserve the affine symmetries coefficientwise. The positive shear and dilation margins and weighted-norm residuals are enclosed by directed Arb. An interval-bracketed scalar parameter sets the quadratic residual exactly to zero. The test makes no exclusion of an actual right contact.
+**Verification limits:** Finite reweightings of the simplex chaoses preserve the affine symmetries coefficientwise. The positive shear and dilation margins and weighted-norm residuals are enclosed by directed Arb. An interval-bracketed scalar parameter sets the quadratic residual exactly to zero. The test makes no exclusion of an actual right contact. The uniform witnesses separately fail a cubic Gaussian stream equation and individual score range at the contact rate. Six-observation score Gram tests inside radius 1.5 also reject them, with every label score at every tested midpoint in its scalar admissible range.
 
 ### PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-22000007-25000000
 
@@ -24399,6 +24399,34 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Directed composed replay with a sharper one-endpoint cut bound, direct pressure bound, shorter weighted shell and pinned chart, and the full exterior propagations. The branch for smaller noise lengths uses the preceding composed interval.
+
+### PIS-THREE-CELL-FINITE-ANCHOR-DILATION
+
+[Finite shape–correlation comparison for balanced dilation](plurality-stability/THREE_CELL_FINITE_ANCHOR_DILATION.md)
+
+**Exact scope:** For actual planar simplex contacts, an exactly volume-repaired affine path supplies a finite comparison at every simplex-optimal anchor. The nearby anchor comparison cancels the unknown dilation Hessian and gives a corrected dilation bound with explicit dependence on slope, curvature and radial mass flux. For tangential zero-flux contacts with accumulating optimality anchors it gives dilation energy below 51/500 on [0.90,0.91].
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Gaussian density Taylor bounds and ordinary mass repair, the balanced dilation mixed-derivative identity, an integer Hermite curvature floor and 1024 directed rate slabs using the exact simplex stability derivatives.
+
+### PIS-THREE-CELL-SHARED-TRANSLATION-PRESSURE
+
+[Translation determines stationary pressure from the same score assignment](plurality-stability/THREE_CELL_SHARED_TRANSLATION_PRESSURE.md)
+
+**Exact scope:** For actual balanced planar maximizers, the centered prices are determined by the common translation identity and the full-rank centroid map. It yields pressure-corrected signed score probes with a regret-controlled remainder, and a shared finite adjacent-Hermite row with a value–slope tail. A consecutive three-arc trace at radius in [.93,sqrt(2)] on [.90,.91] bounds the aligned Mehler error by 2400 times the dilation energy.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Translate both Gaussian endpoints and evaluate the moved midpoint. Apply Gaussian commutation and bound the quadratic transfer pressure term by entropy. The trace corollary uses the conjugate reciprocal-gradient estimate and radial coarea.
 
 ### Supporting statements and targets
 

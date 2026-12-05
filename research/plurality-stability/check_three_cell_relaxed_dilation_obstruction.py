@@ -1,6 +1,7 @@
-from math import factorial
+from functools import lru_cache
+from math import comb, factorial
 from fractions import Fraction
-from flint import arb, ctx
+from flint import arb, arb_poly, ctx
 
 ctx.prec = 100
 pi = arb.pi()
@@ -37,14 +38,26 @@ max_a2 = 0.0
 eps = arb(3)/10**7
 budget = arb(1)/10**5
 
+def as_arb(value):
+    ratio = Fraction(value)
+    return arb(ratio.numerator)/ratio.denominator
+
+
+def coefficient_polynomials(n):
+    base = {
+        2: ((4,-1),), 4: ((4,1),(2,2)), 6: ((0,-1),(2,-2)), 8: ((0,1),),
+    }
+    small = {1: ((2,-1),), 2: ((2,1),(1,2)), 3: ((0,-1),(1,-2)), 4: ((0,1),)}
+    fixed = (*base.get(n, ()), *((power, Fraction(c, 1000)) for power, c in small.get(n, ())))
+    return fixed, base.get(n-3, ())
+
+
 def deformed(r, q, eps):
-    c = {n:arb(0) for n in weights}
-    base = [-r**4,r**4+2*r**2,-(1+2*r**2),arb(1)]
-    for j in range(4):
-        c[2+2*j] += base[j]
-        c[5+2*j] += q*base[j]
-    for n, value in [(1, -r**2), (2, r**2+2*r), (3, -1-2*r), (4, arb(1))]:
-        c[n] += value/1000
+    c = {}
+    for n in weights:
+        fixed, tau = coefficient_polynomials(n)
+        c[n] = sum(as_arb(value)*(r**power if power else 1) for power,value in fixed)
+        c[n] += q*sum(as_arb(value)*(r**power if power else 1) for power,value in tau)
     assert c[1] < 0
     beta = {n:c[n]/weights[n] for n in weights}
     radicand = {n:1+eps*beta[n] for n in beta}
@@ -152,3 +165,298 @@ print("Dilation lower bounds (display only):", min_base_ab, min_ab)
 print("quartic weighted Parseval bounds:", min_quartic,max_quartic)
 print("max head perturbation:",max_dev,max_a2)
 print("ordinary and extra margins:",gap0,err0,gap1,err1)
+
+
+@lru_cache(maxsize=None)
+def sector_mode(degree, frequency):
+    ell = abs(frequency)
+    if ell == 0 or ell > degree or (degree - ell) % 2 or ell % 3 == 0:
+        return ()
+    k = (degree - ell) // 2
+    sign = 1 if ell % 6 in (1, 2) else -1
+    pochhammer = Fraction(1)
+    for j in range(k):
+        pochhammer *= Fraction(ell, 2) + j
+    if ell % 2:
+        b = (ell + 1) // 2
+        gamma = Fraction(factorial(2*b), (4**b)*factorial(b))
+    else:
+        gamma = factorial(ell // 2)
+    prefactor = sign * pochhammer * gamma / (ell * factorial(k + ell))
+    return tuple(
+        (-1)**j * Fraction(comb(k + ell, k - j), factorial(j)) * prefactor
+        for j in range(k + 1)
+    )
+
+def scaled_pairing(lower, upper):
+    entry = Fraction(0)
+    half_power = Fraction(3, 2)
+    for m in range(-upper, upper + 1, 2):
+        for sign in (-1, 1):
+            ell = m + sign * 3
+            for j, a in enumerate(sector_mode(lower, ell)):
+                for k, b in enumerate(sector_mode(upper, m)):
+                    deg_m = Fraction(abs(m), 2) + k
+                    power = Fraction(abs(ell), 2) + j + half_power + deg_m
+                    assert power.denominator == 1
+                    k1 = power.numerator
+                    k0 = k1 - 1
+                    entry += a*b*(
+                        sign*m*Fraction(factorial(k1), 2)
+                        + ((-sign*m*half_power + 3*deg_m)/2) * factorial(k0)
+                    )
+    return Fraction(9,4)*entry
+
+skew_pairs = {}
+for m in range(1, 15):
+    for n in range(max(1, m-3), m, 2):
+        pairing = scaled_pairing(n, m)
+        if pairing:
+            skew_pairs[n,m] = arb(pairing.numerator)/(pairing.denominator*pi*pi.sqrt())
+
+
+def linear_polynomials():
+    polys = [[arb(0) for i in range(19)] for j in range(2)]
+    for (n,m),pair in skew_pairs.items():
+        for k in (n,m):
+            for degree_tau, coef in enumerate(coefficient_polynomials(k)):
+                for j,q in coef:
+                    a = Fraction(q)
+                    weight = (2*weights[k])**(-1)
+                    d = pair * weight * arb(a.numerator)/a.denominator
+                    polys[degree_tau][j+m] += d
+                    polys[degree_tau][j+n] -= d
+    r0 = arb(9)/10
+    return [[sum(comb(j,k)*row[j]*r0**(j-k) for j in range(k,len(row)))
+             for k in range(len(row))] for row in polys]
+
+skew_linear = linear_polynomials()
+def horner(coefficients, x):
+    result = arb(0)
+    for coefficient in reversed(coefficients):
+        result = result*x + coefficient
+    return result
+
+
+def stream_residual(r, q, eps):
+    _, beta, al, _, _ = deformed(r, q, eps)
+    x = r-arb(9)/10
+    lin = horner(skew_linear[0], x) + q*horner(skew_linear[1], x)
+    # The linear part is evaluated after collecting all polynomial cancellations.
+    # The arithmetic-geometric mean difference leaves this exact second-order remainder.
+    rem = arb(0)
+    for (n,m),pair in skew_pairs.items():
+        mean = 1+eps*(beta[n]+beta[m])/2
+        diff = eps*(beta[n]-beta[m])
+        rem -= pair*r**n*(r-1)*sum(r**k for k in range(m-n))*diff**2/(4*(mean+al[n]*al[m]))
+    return eps*lin+rem
+
+
+base_lo=float("inf")
+weight_lo=float("inf")
+for j in range(32):
+    lo = arb(9)/10 + arb(j)/(100*32)
+    hi = lo + arb(1)/(100*32)
+    r=lo.union(hi)
+    jj=stream_residual(r,arb(0),budget)
+    assert jj < -arb(2)/10**6, (j,jj)
+    base_lo=min(base_lo,float((-jj).lower()))
+    for u in range(4):
+        q=(arb(7)+arb(u)/4).union(arb(7)+arb(u+1)/4)
+        jj=stream_residual(r,q,eps)
+        assert jj < -arb(2)/10**7, (j,u,jj)
+        weight_lo=min(weight_lo,float((-jj).lower()))
+print("Cubic stationarity residual magnitudes (lower bounds):", base_lo, weight_lo)
+
+
+def sector_chaos_at(n, radial, angle_over_pi):
+    if radial.is_zero():
+        return arb(0)
+    angle = pi*as_arb(angle_over_pi)
+    total = arb(0)
+    for m in range(1 if n % 2 else 2, n+1, 2):
+        if m % 3 == 0:
+            continue
+        radial_polynomial = [as_arb(c) for c in sector_mode(n, m)]
+        total += radial**(arb(m)/2)*horner(radial_polynomial, radial)*(m*angle).cos()
+    factor = arb(3).sqrt()/(pi.sqrt() if n % 2 else pi)
+    return factor*total
+
+
+@lru_cache(maxsize=None)
+def sector_value(n, radial_text, angle_over_pi):
+    return sector_chaos_at(n, arb(radial_text), angle_over_pi)
+
+
+def score_change(r, tau, smoothing, radial_text, angle, amplitude):
+    _, beta, alpha, _, _ = deformed(r, tau, amplitude)
+    return sum(
+        amplitude*beta[n]/(alpha[n]+1)*smoothing**n*sector_value(n, radial_text, angle)
+        for n in range(1,12)
+    )
+
+
+def gaussian_halfspace_tail(q, distance_squared):
+    return (q*(distance_squared/(2*(1-q*q))).sqrt()).erfc()/2
+
+
+upper_excess = float("inf")
+lower_excess = float("inf")
+for j in range(256):
+    left = arb(9)/10 + arb(j)/(100*256)
+    r = left.union(left+arb(1)/(100*256))
+    excess = score_change(r, arb(0), r, "3.25", Fraction(0), budget)
+    excess -= 2*gaussian_halfspace_tail(r, arb(39)/8)
+    assert excess > arb(9)/10**6, (j,excess)
+    upper_excess = min(upper_excess, float(excess.lower()))
+    for k in range(32):
+        tau = (7+arb(k)/32).union(7+arb(k+1)/32)
+        excess = -score_change(r, tau, r, "4", Fraction(5,6), eps)
+        excess -= gaussian_halfspace_tail(r, arb(8))
+        assert excess > arb(1)/10**6, (j,k,excess)
+        lower_excess = min(lower_excess, float(excess.lower()))
+print("Contact score range violations (lower bounds):", upper_excess, lower_excess)
+
+
+def Phi(x):
+    return (-x/arb(2).sqrt()).erfc()/2
+
+
+def biv_cdf(a,b):
+    # Three-node Gauss on 64 panels, paired with a uniform analytic remainder.
+    h=arb(1)/128
+    theta=(arb(3)/5).sqrt()
+    shift=h*theta/2
+    total=arb(0)
+    for j in range(64):
+        mid=(arb(j)+arb(1)/2)*h
+        for z,w in ((mid-shift,arb(5)/9),(mid,arb(8)/9),(mid+shift,arb(5)/9)):
+            expo=-(a+b)**2/(4*(1+z))-(a-b)**2/(4*(1-z))
+            total+=w*expo.exp()/(1-z*z).sqrt()
+    # Complex disks of radius 1/5 around panel centers give
+    # |exp(expo)/(2*pi*sqrt(1-z*z))|<1/4. The first six Taylor
+    # terms are integrated exactly by Gauss. The unsigned difference
+    # is bounded by the mass of both integrals times the remaining
+    # geometric coefficient bound.
+    ratio=5*h/2
+    residual=ratio**6/(4*(1-ratio))
+    assert residual<arb(15)/10**12
+    enclosure=(-residual.upper()).union(residual.upper())
+    return Phi(a)*Phi(b)+total*h/(4*pi)+enclosure
+
+
+@lru_cache(maxsize=None)
+def base_core_score(location,angle):
+    r=arb(9)/10
+    d=1-r*r
+    label_angle=pi*arb(angle.numerator)/angle.denominator
+    cos_p=(label_angle+pi/6).cos()
+    cos_m=(label_angle-pi/6).cos()
+    scalar=r*arb(location.numerator)/location.denominator/d.sqrt()
+    return biv_cdf(scalar*cos_p,scalar*cos_m)
+
+
+
+def probe_polynomial(angle, start, step, vector):
+    anchor = arb(9)/10
+    variance = 1-anchor**2
+    points = [start+j*step for j in range(len(vector))]
+    assert all(abs(point) <= Fraction(3,2) for point in points)
+    base_score = arb(0)
+    weights_by_degree = {n: [arb(0) for _ in range(n+1)] for n in range(1,12)}
+    for i, x in enumerate(points):
+        for j, y in enumerate(points):
+            weight = arb(vector[i])*vector[j]/10**12
+            weight *= (-anchor**2*as_arb((x-y)**2)/(8*variance)).exp()
+            location = (x+y)/2
+            radial = as_arb(location**2/2)
+            theta = pi*as_arb(angle+(1 if location < 0 else 0))
+            base_score += weight*base_core_score(location,angle)
+            for n in range(1,12):
+                factor = arb(3).sqrt()/(pi.sqrt() if n % 2 else pi)
+                for m in range(1 if n % 2 else 2,n+1,2):
+                    for k, coefficient in enumerate(sector_mode(n,m)):
+                        h = m+2*k
+                        weights_by_degree[n][h] += (
+                            weight*factor*(m*theta).cos()*as_arb(coefficient)*radial**(arb(h)/2)
+                        )
+
+    # The scaled observations retain the same Gaussian wedge score and
+    # Hellinger factor at every rate. Only the finite Hermite head changes.
+    rate = arb_poly([anchor,1])
+    variance_poly = 1-rate**2
+    ratio = anchor/variance.sqrt()
+    shift_poly = {
+        n: sum((coef*ratio**k*rate**(n-k)*variance_poly**(k//2)
+                for k,coef in enumerate(weights_by_degree[n]) if k % 2 == n % 2), arb_poly([0]))
+        for n in range(1,12)
+    }
+    linear = [[arb_poly([0]) for _ in range(2)] for _ in range(2)]
+    for n, response in shift_poly.items():
+        for tau_order, coeffs in enumerate(coefficient_polynomials(n)):
+            radial_poly = sum((as_arb(value)*rate**power for power,value in coeffs),arb_poly([0]))
+            linear[n % 2][tau_order] += radial_poly*response*(1/weights[n])
+    return base_score, shift_poly, linear
+
+
+def gram_quadratic(r, tau, amplitude, probe):
+    base_score, responses, linear = probe
+    x = r-arb(9)/10
+    sigma = (1-r*r).sqrt()
+    _, beta, alpha, _, _ = deformed(r, tau, amplitude)
+    change = amplitude/2*(
+        linear[0][0](x) + tau*linear[0][1](x) + sigma*(linear[1][0](x) + tau*linear[1][1](x))
+    )
+    correction = sum(
+        (amplitude*beta[n])**2*responses[n](x)*(sigma if n % 2 else 1)/(2*(1+alpha[n])**2)
+        for n in range(1,12)
+    )
+    return base_score + change - correction
+
+
+first_geometry = (Fraction(3,4), Fraction("-.95"), Fraction(".49"))
+second_geometry = (Fraction(1), Fraction("-1.225"), Fraction(".545"))
+first_probe = probe_polynomial(
+    *first_geometry, [-3822,26010,-100796,283735,-592125,747015],
+)
+second_probe = probe_polynomial(
+    *second_geometry, [-1624,10996,-46705,160103,-454651,874846],
+)
+first_upper = -1.0
+second_upper = -1.0
+for slab in range(256):
+    left = arb(9)/10 + arb(slab)/(100*256)
+    r = left.union(left+arb(1)/(100*256))
+    first = gram_quadratic(r, arb(0), budget, first_probe)
+    second = gram_quadratic(r, arb(7).union(arb(8)), eps, second_probe)
+    assert first < -arb(12)/10**8, (slab,first)
+    assert second < -arb(1)/10**8, (slab,second)
+    first_upper = max(first_upper, float(first.upper()))
+    second_upper = max(second_upper, float(second.upper()))
+print("Six-point score Gram quadratic upper bounds:", first_upper, second_upper)
+
+
+minimum=float("inf")
+for angle, start, step, tau, amplitude in (
+    (*first_geometry, arb(0), budget),
+    (*second_geometry, arb(7).union(arb(8)), eps),
+):
+    for j in range(11):
+        location=start+j*step/2
+        for label in range(3):
+            theta=angle-Fraction(2*label,3)
+            reference=base_core_score(location,theta)
+            for k in range(16):
+                left=arb(9)/10+arb(k)/1600
+                r=left.union(left+arb(1)/1600)
+                scale2=(arb(9)/(10*r))**2*(1-r*r)/(arb(19)/100)
+                _,beta,al,_,_=deformed(r,tau,amplitude)
+                radial = as_arb(location**2/2)*scale2
+                source_angle = theta + (1 if location < 0 else 0)
+                score = reference + sum(
+                    amplitude*beta[n]/(al[n]+1)*r**n*sector_chaos_at(n, radial, source_angle)
+                    for n in range(1,12)
+                )
+                assert score > arb(1)/10000,(j,k,theta,score)
+                minimum=min(minimum,float(score.lower()))
+print("Six-point midpoint scalar score lower bound:", minimum)

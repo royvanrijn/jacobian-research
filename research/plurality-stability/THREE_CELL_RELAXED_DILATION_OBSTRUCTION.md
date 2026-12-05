@@ -344,6 +344,134 @@ a finite Hermite polynomial. An estimate for actual contact
 maximizers must impose further spatial assignment or maximality
 constraints.
 
+## Score tests and non-affine stationarity reject both witnesses
+
+Use the cubic stream function \(p=t^{3/2}\sin(3\theta)\) with
+\(t=|x|^2/2\), and place label \(0\) on the reference sector
+centered at angle zero. The [Gaussian stream identity and
+score Gram](THREE_CELL_DILATION_SHARED_AFFINE_TEST.md) give
+necessary conditions that use the same coefficient profiles.
+The directed bounds are
+\[
+\begin{array}{c|c|c}
+  &\mathcal K_p(F)&\text{contact score}\\ \hline
+  \text{RW1}&<-2\cdot10^{-6}
+      &T_r F_0(\sqrt{13/2},0)>1+9\cdot10^{-6}\\
+  \text{RW5}&<-2\cdot10^{-7}
+      &T_r F_0(\sqrt8\,(\cos(5\pi/6),\sin(5\pi/6)))<-10^{-6}.
+\end{array}
+\]
+They hold at every \(r\in[.90,.91]\) and, for RW5, every
+\(\tau\in[7,8]\), including the exact weighted Parseval root.
+The score inequalities use only diagonal entries in the
+score Gram and the common label sum. The entire Gram family
+characterizes ordinary label feasibility when the norm is exact.
+
+Here is the finite calculation underlying the replay.
+The Fourier mode \(m\ne0\) in a degree-\(n\) reference
+sector projection is
+\[
+  \frac{\sin(|m|\pi/3)}{\pi|m|}
+  \frac{\Gamma(1+|m|/2)(|m|/2)_k}{(k+|m|)!}
+        t^{|m|/2} L_k^{|m|}(t)e^{\mathrm im\theta},
+  \qquad 2k+|m|=n .
+\]
+This is (RW2) before squaring the expansion coefficients.
+In \(D_p=(p-\partial_t p)\partial_\theta+
+(\partial_\theta p)\partial_t\), the two terms send \(m\) to \(m\pm3\).
+For a radial monomial \(t^u\), their combined coefficient at
+\(m+3\sigma\), \(\sigma=\pm1\), is
+\[
+       \tfrac12\sigma m\,t^{u+3/2}
+                +\tfrac12(3u-\tfrac32\sigma m)t^{u+1/2}.
+\]
+Thus all required matrix elements in (AH7) are rational
+multiples of \(\pi^{-3/2}\) obtained by integrating integer
+monomials against \(e^{-t}dt\). All three labels contribute
+equally by the \(120^\circ\) rotation, which leaves \(p\)
+invariant. Subtract the simplex value of (AH7), zero by
+stationarity, before inserting the changed coefficient
+products. Only changed degrees or their neighbors at gaps
+one and three remain. The replay collects the part linear
+in \(\varepsilon\) as a polynomial centered at \(r=.90\).
+It then encloses the exact correction from the
+arithmetic-geometric mean identity for \(\alpha_n\alpha_m\).
+This preserves the cancellations in the signed probe.
+
+For the score bounds, evaluate the same finite projection
+at the two displayed points with multiplier
+\(r^n(\alpha_n-1)\). On the bisector point the unperturbed
+reference's deficit from one is at most twice the Gaussian
+tail with squared normal distance \(39/8\) in observation
+coordinates. This follows by the union bound on the two
+wedge halfspaces. At the second point the reference score
+is at most the tail for squared distance \(8\), since the
+point is perpendicular to the outgoing boundary at angle
+\(\pi/3\) and lies in the opposite halfspace.
+The standard deviation in both tails is
+\(\sqrt{1-r^2}\), and the distances are multiplied by \(r\).
+The replay uses directed enclosures of these finite
+perturbations and one-dimensional tails.
+
+## Six core observations suffice at the contact rate
+
+The score Gram test also separates both families using
+only points of radius at most \(3/2\). At the rate
+\(r_0=.90\), take six points on a line of angle \(\theta\),
+at signed distances \(a+jb\), \(j=0,\ldots,5\).
+For \(r\in[.90,.91]\) multiply each observation by
+\[
+ \lambda(r)=\frac{r_0}{r}\sqrt{\frac{1-r^2}{1-r_0^2}}\le1 .
+\]
+The exponentially decaying factor in (AH9) and the reference
+sector's score at each scaled midpoint are then invariant
+in \(r\). The latter holds because a cone sees only the
+normalized conditional mean \(r x/\sqrt{1-r^2}\).
+Use these exact line and vector data for label \(0\).
+The displayed integer vectors are divided by \(10^6\).
+\[
+\begin{array}{c|c|c|c|rrrrrr}
+ &\theta&a&b&\multicolumn{6}{c}{10^6 v}\\ \hline
+ \text{RW1}&3\pi/4&-.95&.49&
+ -3822&26010&-100796&283735&-592125&747015\\
+ \text{RW5}&\pi&-1.225&.545&
+ -1624&10996&-46705&160103&-454651&874846
+\end{array}
+\]
+Directed arithmetic proves \(v^{\mathsf T}\mathsf K_0 v<
+-1.2\cdot10^{-7}\) for RW1 and \(<-10^{-8}\) for RW5
+uniformly on the rate band, also uniformly over
+\(\tau\in[7,8]\) in the second case. The same replay verifies
+that all three label scores at all observed midpoints exceed
+\(10^{-4}\). As their sum is one, they individually satisfy the
+scalar probability bounds there. The separation uses the
+joint Gram inequality.
+
+For the reference score, the two inward normals of the
+sector have dot product \(1/2\). The score is therefore
+the bivariate standard Gaussian CDF at the corresponding
+two normalized mean projections. The value for covariance
+parameter \(z=1/2\) is the independent CDF plus the integral
+in \(z\) from \(0\) to \(1/2\) of the bivariate density at
+those projections. This follows by checking
+\(\partial_z\phi_z=\partial_{a}\partial_b\phi_z\) and integrating
+in both Gaussian coordinates. On each of 64 panels, use the
+three-point Gaussian rule. On the complex disk of radius
+\(1/5\) about a panel center, the density at fixed real
+projections has absolute value below \(1/4\). Indeed
+\(|z|\le.7\) and the real parts of \(1/(1\pm z)\) are
+positive in its exponential representation. The first six
+Taylor terms integrate exactly. With panel width \(\ell=1/128\),
+the total error is at most
+\((5\ell/2)^6/[4(1-5\ell/2)]<1.5\cdot10^{-11}\) by
+Cauchy's estimate and the masses of the integral and rule.
+The remaining score terms are the finite polar polynomials
+already used above, evaluated at the scaled midpoints.
+One collects the part linear in \(\varepsilon\) as polynomials
+separated by parity, and encloses the exact correction
+\(\sqrt{1+d}-1-d/2=-d^2/[2(1+\sqrt{1+d})^2]\) for
+\(d=\varepsilon c_n/W_n\).
+
 ## Directed replay
 
 Run the following command at the repository root.
@@ -352,7 +480,8 @@ Run the following command at the repository root.
 .venv/bin/python -B research/plurality-stability/check_three_cell_relaxed_dilation_obstruction.py
 ~~~
 
-Both constructions are enclosed over 512 full rate slabs using
-100-bit Arb arithmetic. The second uses bisection with directed
+The affine and norm margins are enclosed over 512 full rate slabs using
+100-bit Arb arithmetic. The cubic stream and score range tests use
+independent covers of the full rate and parameter rectangles. The second uses bisection with directed
 sign tests and covers the entire retained parameter bracket.
 The contact, balance and affine symmetry identities are exact.

@@ -1739,10 +1739,12 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Localized projected-surface test for a singular posterior direction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROJECTED_SURFACE_SCHUR_TEST.md) |
 | Explicit chart-free entry to the strict simplex basin through dilation energy | Internal result | proved | [Source](../plurality-stability/THREE_CELL_DILATION_CONICAL_ENTRY.md) |
 | A radius-variable dominant-width comparison on 0.88–0.90 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_VARIABLE_DOMINANT_PALETTE.md) |
-| Shared affine Hermite and finite balanced-dilation restrictions | Internal result | proved | [Source](../plurality-stability/THREE_CELL_DILATION_SHARED_AFFINE_TEST.md) |
+| Shared affine Hermite, Gaussian stream and one-rate score Gram restrictions | Internal result | proved | [Source](../plurality-stability/THREE_CELL_DILATION_SHARED_AFFINE_TEST.md) |
 | All scalar anchors and affine stability permit large formal dilation energy | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RELAXED_DILATION_OBSTRUCTION.md) |
 | Unrestricted balanced three-cell stability and uniqueness through .88000028 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_STRATIFIED_088_OVERLAP.md) |
 | Unrestricted balanced three-cell near-one interval with width 10^(-370)/2 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_SHORT_LAUNCH_185.md) |
+| Finite shape–correlation comparison for balanced dilation | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FINITE_ANCHOR_DILATION.md) |
+| Translation determines stationary pressure from the same score assignment | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARED_TRANSLATION_PRESSURE.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
