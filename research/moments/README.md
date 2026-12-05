@@ -1790,6 +1790,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Angular curvature controls the dilation probe and detects an invisible scalar-pair defect | Internal result | proved | [Source](../plurality-stability/THREE_CELL_DILATION_PAIR_MOMENT_OBSTRUCTION.md) |
 | Balanced six-choice cyclic-orbit assignments strengthen the matched angular anchor | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BALANCED_ORBIT_ANCHOR.md) |
 | Degree-ten radial identities and 74 finite tilts leave a large-energy DC6 witness | Internal result | proved | [Source](../plurality-stability/THREE_CELL_REWEIGHT_STACKED_PROBE.md) |
+| Connected adaptive D875 inner comparison through .883 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D875_INNER_0883.md) |
+| Unrestricted balanced three-cell stability and uniqueness through .883 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D875_EXTERIOR_0883.md) |
+| Linear exterior surface rows give cubic core error at a right contact | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LINEAR_CORE_ROW_CALIBRATION.md) |
+| Physical orbit comparisons exclude mixed chirality and bound the dilation probe | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PHYSICAL_ORBIT_ANGULAR_MIXING.md) |
+| Positive pair-square calibration and balanced conditional radial competitors | Internal result | proved | [Source](../plurality-stability/THREE_CELL_POSITIVE_DILATION_PAIR_CALIBRATION.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

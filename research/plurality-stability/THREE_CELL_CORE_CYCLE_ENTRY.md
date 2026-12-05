@@ -369,3 +369,9 @@ arclength is at most the mismatch area in the annulus divided
 by \(a\), or arbitrarily close to this bound from above.
 The statement uses the chart before its constant-angle fill,
 with the fill starting at the selected cut.
+
+The [linear surface-row calibration](THREE_CELL_LINEAR_CORE_ROW_CALIBRATION.md)
+uses the same exterior chart and allows an arbitrary core.
+Its cubic core remainder admits radius \(1/1500\) on
+\([.90,.91]\) at a common exit angle, or \(1/2000\) with
+exit squared error at most \(1/25000\).

@@ -47,28 +47,28 @@ def verify_ball(job):
     return [tuple(map(Q, endpoints)) for endpoints in record["window_rates"]]
 
 
-def verify_point(job):
+def verify_point(job, rate=RIGHT):
     direction, record = job
     ctx.prec = 384
-    row = sharp_rows(RIGHT, fine=True)
+    row = sharp_rows(rate, fine=True)
     witness = record["witness"]
     tau = Q(witness["tau"])
     if record["case"] == "scalar":
         c = Q(witness["c"])
-        verify_radial(row, RIGHT, direction, tau, c-Q(".000106"), c)
+        verify_radial(row, rate, direction, tau, c-Q(".000106"), c)
         grid = 420
     else:
         assert record["case"] == "annular"
         schedule = [(Q(ul, 100)**2, Q(c)) for ul, c in witness["schedule"]]
-        vector = probe_vector(direction, 48, RIGHT, PROBE)
-        verify_annular_gram(RIGHT, 48, vector, tau, schedule, Q(".00012"), True)
+        vector = probe_vector(direction, 48, rate, PROBE)
+        verify_annular_gram(rate, 48, vector, tau, schedule, Q(".00012"), True)
         grid = record.get("width", 600)
     inner.configure_width_grid(grid, Q(7, 200), diagonal_degrees=DIAGONAL_DEGREE)
-    inner.load_case(RIGHT, RIGHT, witness, probe=(direction, PROBE), radial_row=row,
+    inner.load_case(rate, rate, witness, probe=(direction, PROBE), radial_row=row,
                     signed_remainder=True)
     lo, hi = map(Q, record["bounds"])
-    rate = enclose(RIGHT)
-    upper = inner.run_test(rate, rate, enclose(hi), record["density"], enclose(lo))
+    rate_ball = enclose(rate)
+    upper = inner.run_test(rate_ball, rate_ball, enclose(hi), record["density"], enclose(lo))
     reserve = Q(record["reserve"])
     assert upper < -enclose(reserve), (lo, hi, upper)
     return lo, hi, reserve

@@ -618,3 +618,14 @@ on that branch. Right-contact exclusion throughout a band
 must also be joined to the known intervals or a continuation
 cover. The current connected lower interval reaches \(.8825\).
 [Verified lower join](THREE_CELL_D875_EXTERIOR_08825.md)
+
+The [positive pair-square calibration](THREE_CELL_POSITIVE_DILATION_PAIR_CALIBRATION.md)
+uses stationary dilation and the one-sided slope to bound the same
+probe by the price term, a mixed moment with coefficient
+\(r/(2(1+r)^2)\), and a negative nonnegative-pair-square moment.
+Its angular score lower bound is exact at the simplex.
+The [physical orbit exchanges](THREE_CELL_PHYSICAL_ORBIT_ANGULAR_MIXING.md)
+give additional exclusions on \([.90,.91]\) for low mixed-orbit
+mass, and a DC7 entry independent of the two pure-orientation
+energies. The actual branch with appreciable mixed or invariant
+energy remains open.
