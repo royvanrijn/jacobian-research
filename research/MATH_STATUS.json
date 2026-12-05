@@ -39799,6 +39799,28 @@
               "domain": "Balanced width profiles throughout [.890,.892]"
             }
           ]
+        },
+        {
+          "id": "PIS-THREE-CELL-LOCALIZED-CYCLIC-SCORE-PURIFICATION",
+          "title": "Localized cyclic purification with a shared score and radial head",
+          "canonical_source": "plurality-stability/THREE_CELL_THREE_WAY_CYCLIC_PURIFICATIONS.md",
+          "scope": "For an actual ordinary balanced planar three-cell maximizer at every positive correlation, a rotation-invariant mask with zero mass flux permits exact localized purification. The pointwise averaged winner identity and the balanced competitor energy control the same masked noncyclic defect, pair of radial heads and individual palette score. The full score-only comparison can saturate on the stated rotated-sector mixture. No correlation endpoint is changed.",
+          "verification_note": "PG10–PG12, exact stationary score averaging, balance, cyclic orthogonality and completion of the square. Refined-grid score-guided tests are floating-point diagnostics.",
+          "state": "proved",
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "evidence": [
+            "plurality-stability/experiment_three_cell_cyclic_winner_iterates.py"
+          ],
+          "checker": null,
+          "artifact_hash": null,
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/experiment_three_cell_cyclic_winner_iterates.py --rings 60 --angles 360 --modes 36 --iterations 30 --phases 12 --score-guided"
+          ]
         }
       ],
       "open_questions": [
@@ -359316,7 +359338,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_THREE_WAY_CYCLIC_PURIFICATIONS.md",
-            "sha256": "59a23619eb075754b7a3ca1a5286b8add35c2dc827e57034ba2d6e87a55504fb",
+            "sha256": "f2a2e298801f7f1e8976787274b4444c74ec5af34ac3b03fd30cd75b1d06f570",
             "locator": "PG1–PG9, sorted and slot-optimized competitors, common sector gauges, type-rich compact bounds and a matched numerical test"
           },
           {
@@ -364726,7 +364748,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_THREE_WAY_CYCLIC_PURIFICATIONS.md",
-            "sha256": "59a23619eb075754b7a3ca1a5286b8add35c2dc827e57034ba2d6e87a55504fb",
+            "sha256": "f2a2e298801f7f1e8976787274b4444c74ec5af34ac3b03fd30cd75b1d06f570",
             "locator": "PG1–PG9, sorted and slot-optimized competitors, common sector gauges, type-rich compact bounds and a matched numerical test"
           },
           {
@@ -602629,7 +602651,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_THREE_WAY_CYCLIC_PURIFICATIONS.md",
-          "sha256": "59a23619eb075754b7a3ca1a5286b8add35c2dc827e57034ba2d6e87a55504fb",
+          "sha256": "f2a2e298801f7f1e8976787274b4444c74ec5af34ac3b03fd30cd75b1d06f570",
           "locator": "PG1–PG9, sorted and slot-optimized competitors, common sector gauges, type-rich compact bounds and a matched numerical test"
         }
       },
@@ -602827,6 +602849,21 @@
           "path": "plurality-stability/THREE_CELL_D900_PARTIAL_INNER_0892.md",
           "sha256": "31e643755cb9b8154bb3b1ff849a2598f3d96b8b9614d01d739f0acd914ed2ff",
           "locator": "Four directed point comparisons and exact tail-free relative chord on the common physical D900 head."
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-LOCALIZED-CYCLIC-SCORE-PURIFICATION",
+        "premises": [
+          "PIS-THREE-CELL-THREE-WAY-ORDINARY-CYCLIC-PURIFICATIONS",
+          "PIS-THREE-CELL-CYCLIC-RADIAL-HEAD-COUPLING"
+        ],
+        "conclusion": "PIS-THREE-CELL-LOCALIZED-CYCLIC-SCORE-PURIFICATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_THREE_WAY_CYCLIC_PURIFICATIONS.md",
+          "sha256": "f2a2e298801f7f1e8976787274b4444c74ec5af34ac3b03fd30cd75b1d06f570",
+          "locator": "PG10–PG12, score averaging and a balanced masked comparison using the joint radial Gram"
         }
       }
     ],
@@ -972016,7 +972053,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_THREE_WAY_CYCLIC_PURIFICATIONS.md",
-          "sha256": "59a23619eb075754b7a3ca1a5286b8add35c2dc827e57034ba2d6e87a55504fb",
+          "sha256": "f2a2e298801f7f1e8976787274b4444c74ec5af34ac3b03fd30cd75b1d06f570",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-THREE-WAY-ORDINARY-CYCLIC-PURIFICATIONS"
@@ -972203,7 +972240,7 @@
         },
         {
           "path": "plurality-stability/experiment_three_cell_cyclic_winner_iterates.py",
-          "sha256": "30b8d6355312baedf53299a1f0e073df157c853318941d4575993258cef5825f",
+          "sha256": "6ad9bdf8f76f07140cf57a8fb08b750c81c38131d402b590d8bfeaefbd5fb8cd",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-THREE-WAY-ORDINARY-CYCLIC-PURIFICATIONS"

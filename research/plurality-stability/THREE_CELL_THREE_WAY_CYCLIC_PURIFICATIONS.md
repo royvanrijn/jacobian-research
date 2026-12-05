@@ -217,6 +217,90 @@ The triangle inequality for the two contributions proves
 (PG9). The same radial trace bounds the tail since
 \(\sqrt{2/3}|h_0|=|z|\le\sqrt{3/2}\,M\) by (CH5).
 
+## Localized score-guided purification
+
+Suppose now that \(f\) is an actual balanced maximizer. For a
+scalar test let \(P_{\mathrm{sc}}\) average the three physical
+rotations. Write \(w=T_rF\), let \(\beta\) be the stationary
+mass prices, and define the scalar field
+\[
+ b=P_{\mathrm{sc}}\big[H\cdot(T_rH-\beta)\big].
+\]
+The three rotated winner equations give the pointwise identity
+\[
+ F\cdot w+b=\frac13\sum_{j=0}^2\max_i(T_r G^j f-G^j\beta)_i
+                 \ \ge\ \max_i w_i.
+ \tag{PG10}
+\]
+Indeed the three price vectors average to zero after centering,
+and averaging the selected score gives the two displayed
+terms on the left. Also \(\int b\,d\gamma=B\) by ordinary
+balance. On an orbit with pure transported palette, \(H=0\)
+on the entire orbit and \(F\) chooses a winner of \(w\).
+
+Let \(0\le\eta\le1\) be invariant under the physical rotation and
+satisfy \(\int\eta H\,d\gamma=0\). For any cyclic ordinary
+palette purification \(g\), put \(a=g-F\). The fractional
+replacement \(f+\eta(g-f)\) preserves the three Gaussian
+masses since \(\int\eta a\,d\gamma=0\) by equivariance.
+An ordinary maximizer also maximizes over balanced fractional
+assignments by weak approximation and compactness of \(T_r\).
+For an indicator mask this competitor is already ordinary.
+The same mask is used for both terms of the replacement.
+Cyclic orthogonality survives multiplication by \(\eta\), so
+exact expansion of the agreement gives
+\[
+ 2\int\eta(b-a\cdot w)\,d\gamma
+       \ \ge\ S_r(\eta H)+S_r(\eta a).
+ \tag{PG11}
+\]
+A mask supported on physical orbits containing all three
+labels satisfies the balance assumption automatically, since
+the physical orbit means of \(f\) and \(F\) are both \(p_*\)
+there. General masks require the two independent balance
+equations.
+
+For any cyclic square-integrable \(v\), set \(q=T_{\sqrt r}v\).
+On each orbit choose an available label maximizing \(w_i+q_i\),
+and complete the other two slots with the remaining palette.
+Use the same masked moments
+\(\beta_i^\eta=\int\varphi_i(|x|^2/2)\eta H(x)\,d\gamma(x)\)
+for the physical D875 and D900 probes from (CH1).
+Completing the square in \(S_r(\eta a)\) and applying (CH1)
+to the radial projection of \(\eta H\) yields
+\[
+ \boxed{
+ C(r,\beta^\eta)
+ +2\int\eta\big[\max_{i\text{ available}}(w_i+q_i)
+                         -F\cdot(w+q)\big]\,d\gamma
+ \ \le\ 2\int\eta b\,d\gamma+\|v\|_2^2 .
+ }
+ \tag{PG12}
+\]
+The full \(S_r(\eta H)\) can replace \(C(r,\beta^\eta)\).
+With that choice, taking the supremum of the left score
+term minus \(\|v\|_2^2\) gives the best individual masked
+palette comparison exactly. Indeed for any fixed \(g\)
+the best \(v\) is \(T_{\sqrt r}(\eta a)\), and optimization
+over \(v\) and \(g\) commutes as a supremum.
+Thus the linear score term, cyclic residual and local
+moment cost all describe the same partition.
+[Physical moment Gram (CH1)](THREE_CELL_CYCLIC_RADIAL_HEAD.md#a-shared-radial-energy-ellipsoid)
+
+A score-only comparison of the full palette may saturate.
+Take the fixed cyclic field \(F=(T+T_{-\vartheta}+T_\vartheta)/3\)
+for \(0<\vartheta<\pi/6\), where \(T_\theta\) rotates the reference
+sectors by \(\theta\). Each circular label field is symmetric
+decreasing about its reference bisector. Circular convolution
+preserves this order by layer cake over centered arcs, and
+so does radial integration in \(T_r\). The reference label is
+therefore a score-guided winner in the available palette.
+It attains the full individual gain \(\mathcal L\) in (PG1).
+This calculation concerns the cyclic field and palette.
+A strict exclusion for that field must use information on
+the realizing residual \(H\), such as the localized budget
+in (PG11).
+
 ## Balanced winner iterates on refined rings
 
 An additional test starts from radial bands, parallel strips,
@@ -250,6 +334,33 @@ of stationarity or optimality for the Gaussian continuum.
     OPENBLAS_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/experiment_three_cell_cyclic_winner_iterates.py --rings 60 --angles 360 --modes 36 --iterations 36 --phases 12
 
 [Balanced response experiment](experiment_three_cell_cyclic_winner_iterates.py)
+
+The score-guided test selects a palette permutation on one
+fundamental wedge and extends the three slots equivariantly.
+It alternates exact linear support selections with smoothing.
+The individual selection maximizes the score of one slot.
+The joint selection maximizes the sum of the three slot scores
+under the same permutation constraint. On the radial-band
+and parallel-strip fixed points the optimized average increases
+from \(.416768\) to \(.463750\) and from \(.215047\) to
+\(.229034\), respectively. The second average still lies below
+\(B=.242177\). The individual test attains the full cyclic loss
+on both fixed points.
+
+Five balanced quadratic initial assignments were also followed
+for 30 winner iterations on the same grid. The iterates were
+still changing. On the largest-defect iterate the cyclic loss
+was \(.049416\), \(B=.042222\), the best phase-sorted individual
+gain was \(.048135\), and the score-guided individual gain was
+\(.049416\). Its optimized average was only \(.036385\).
+On all five sampled iterates the individual search attained
+the full cyclic loss to the displayed precision. These are
+floating-point comparisons on the discretized model. They
+probe the strength of the individual inequalities and do not
+certify a uniform bound for actual maximizers.
+
+    OPENBLAS_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/experiment_three_cell_cyclic_winner_iterates.py --rings 60 --angles 360 --modes 36 --iterations 30 --phases 12 --score-guided
+
 
 The zero radial phase in (PG5) also charges the actual radial head
 in the same inequality as the shifted angular modes.

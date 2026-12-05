@@ -25506,6 +25506,20 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Four directed point comparisons and exact tail-free relative chord on the common physical D900 head.
 
+### PIS-THREE-CELL-LOCALIZED-CYCLIC-SCORE-PURIFICATION
+
+[Localized cyclic purification with a shared score and radial head](plurality-stability/THREE_CELL_THREE_WAY_CYCLIC_PURIFICATIONS.md)
+
+**Exact scope:** For an actual ordinary balanced planar three-cell maximizer at every positive correlation, a rotation-invariant mask with zero mass flux permits exact localized purification. The pointwise averaged winner identity and the balanced competitor energy control the same masked noncyclic defect, pair of radial heads and individual palette score. The full score-only comparison can saturate on the stated rotated-sector mixture. No correlation endpoint is changed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** PG10–PG12, exact stationary score averaging, balance, cyclic orthogonality and completion of the square. Refined-grid score-guided tests are floating-point diagnostics.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

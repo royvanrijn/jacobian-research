@@ -1,5 +1,6 @@
 """Floating-point test of three cyclic competitors on balanced winner iterates."""
 import argparse
+from itertools import permutations
 
 import numpy as np
 from scipy.optimize import linprog
@@ -116,6 +117,49 @@ class PolarGrid:
 
 
 
+    def guided_purifications(self, labels):
+        """Optimize an individual or all three slots using the same palette."""
+        t, orientation = self.best_pose(labels)
+        if orientation == -1:
+            labels, t = (-labels) % 3, (-t) % 3
+        z = self.palette[labels]
+        wedge = self.angles//3
+        codes = np.array([self.omega**j*np.roll(z, j*wedge, axis=-1)
+                          for j in range(3)])
+        cyclic = codes.mean(axis=0)
+        forms = np.array([codes[list(order)] for order in permutations(range(3))])
+
+        def choose(profit):
+            # Select on one fundamental wedge and extend even at score ties.
+            best = profit[..., :wedge].argmax(axis=0)
+            values = np.take_along_axis(forms[..., :wedge],
+                                        best[None, None, :, :], axis=0)[0]
+            return np.concatenate([self.omega**j*values for j in range(3)], axis=-1)
+
+        initial = []
+        for phase in np.linspace(0, 1, 12, endpoint=False):
+            target = self.palette[np.roll(t, round(self.angles*phase), axis=-1)]
+            initial.append(choose((forms[:, 0].conj()*self.smooth(target)).real))
+
+        best_individual = 0.0
+        best_average = 0.0
+        base = self.energy(cyclic)
+        for source in [self.smooth(cyclic)]+[self.smooth(g[0]) for g in initial[:6]]:
+            g = choose((forms[:, 0].conj()*source).real)
+            for _ in range(12):
+                g = choose((forms[:, 0].conj()*self.smooth(g[0])).real)
+            assert np.allclose(g.mean(axis=0), cyclic)
+            best_individual = max(best_individual, np.max(self.energy(g)-base))
+
+        for g in initial:
+            for _ in range(12):
+                g = choose((forms.conj()*self.smooth(g)).real.sum(axis=1))
+            assert np.allclose(g.mean(axis=0), cyclic)
+            best_average = max(best_average, np.mean(self.energy(g-cyclic)))
+            best_individual = max(best_individual, np.max(self.energy(g)-base))
+        return best_average, best_individual
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--rings", type=int, default=36)
@@ -123,6 +167,7 @@ def main():
     parser.add_argument("--modes", type=int, default=25)
     parser.add_argument("--iterations", type=int, default=30)
     parser.add_argument("--phases", type=int, default=12)
+    parser.add_argument("--score-guided", action="store_true")
     args = parser.parse_args()
     grid = PolarGrid(.905, args.rings, args.angles, args.modes)
     radial = np.repeat(np.arange(3), grid.rings//3)[:, None]
@@ -137,12 +182,28 @@ def main():
         "radial twist": grid.angular_labels(grid.theta+drift),
         "parallel strips": stripe,
     }
+    if args.score_guided:
+        x = grid.radius[:, None]*np.cos(grid.theta)
+        y = grid.radius[:, None]*np.sin(grid.theta)
+        probes = np.stack([x, y, x*x-1, x*y, y*y-1])
+        rng = np.random.default_rng(42)
+        seeds = {name: seeds[name] for name in ("radial bands", "parallel strips")}
+        for j in range(5):
+            linear = rng.normal(size=(3, 2))
+            quadratic = (j+1)/7*rng.normal(size=(3, 3))
+            weights = np.column_stack([linear, quadratic])
+            seeds[f"quadratic seed {j}"] = grid.response(
+                np.einsum("ic,crs->irs", weights, probes))
     for name, assigned in seeds.items():
         labels, steps, fixed = grid.run(assigned, args.iterations)
         distance, loss, residual, trace, average, gain = grid.diagnostics(labels, args.phases)
         print(name, "steps", steps, "fixed", fixed, "mismatch", distance,
               "cyclic loss", loss, "residual", residual, "trace comparison", trace,
               "best average", average, "best individual", gain, flush=True)
+        if args.score_guided:
+            guided_average, guided_individual = grid.guided_purifications(labels)
+            print("  score-guided average", guided_average,
+                  "score-guided individual", guided_individual, flush=True)
 
 
 if __name__ == "__main__":
