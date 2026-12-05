@@ -1734,6 +1734,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Same-label source requirement and simultaneous balanced clearing of lens clusters | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHORT_LENS_SOURCE_CORRIDORS.md) |
 | Small bounded faces and explicit centered truncated-arm entry | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CORE_CYCLE_ENTRY.md) |
 | A joint width chord for dominant circular palettes on 0.88–0.90 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WIDE_DOMINANT_PALETTE.md) |
+| Local signed reversal loss supplies annular orientation | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_REVERSAL_TO_COLLAR.md) |
+| Small absolute signed loss allows a misoriented far collar | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FAR_COLLAR_ABSOLUTE_LOSS_OBSTRUCTION.md) |
+| Localized projected-surface test for a singular posterior direction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROJECTED_SURFACE_SCHUR_TEST.md) |
+| Explicit chart-free entry to the strict simplex basin through dilation energy | Internal result | proved | [Source](../plurality-stability/THREE_CELL_DILATION_CONICAL_ENTRY.md) |
+| A radius-variable dominant-width comparison on 0.88–0.90 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_VARIABLE_DOMINANT_PALETTE.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

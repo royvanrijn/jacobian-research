@@ -24274,6 +24274,76 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Freeze the weighted kernels and diagonal rows on the entire rate band at the two width endpoints. Directed modal and weighted operator tests at the endpoints and a common exact radial-row curvature bound retain the coupling across the width chord.
 
+### PIS-THREE-CELL-SIGNED-REVERSAL-COLLAR-ENTRY
+
+[Local signed reversal loss supplies annular orientation](plurality-stability/THREE_CELL_SIGNED_REVERSAL_TO_COLLAR.md)
+
+**Exact scope:** For actual balanced planar maximizers at 0.88 <= r < 1, the signed reversal loss in a convex conditional source window controls the halfplane fit and the oriented pair-score derivatives at an active tie. A signed loss at most h^2 exp(-.501|x|^2)/45000 suffices on a window containing B_{5h}(rx), and a factor four more is allowed in a binary window. The averaged estimate bounds exceptional observation mass.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** A reversal on an independent conditional pair forces one on a pair ending at its midpoint. Direct covariance comparison bounds its density by Mehler. Matching upper label mass and the quota pressure range retains margin in both oriented score derivatives.
+
+### PIS-THREE-CELL-FAR-COLLAR-ABSOLUTE-LOSS-OBSTRUCTION
+
+[Small absolute signed loss allows a misoriented far collar](plurality-stability/THREE_CELL_FAR_COLLAR_ABSOLUTE_LOSS_OBSTRUCTION.md)
+
+**Exact scope:** Balanced ordinary planar partitions at r >= 0.9999 can be strictly optimal inside three frozen small windows and exponentially close in absolute signed losses and stability to the simplex, yet have genuine far-collar ties where every near-reference halfplane fit has conditional error exceeding 0.13. The partitions are not claimed to be global maximizers.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Cyclic tilted binary prescriptions, conditional uniform slope, strict fixed-window comparison and a local angle lower bound. The Gaussian mass and signed loss are exponentially small because the prescriptions occur in the far collar.
+
+### PIS-THREE-CELL-PROJECTED-SURFACE-SCHUR-TEST
+
+[Localized projected-surface test for a singular posterior direction](plurality-stability/THREE_CELL_PROJECTED_SURFACE_SCHUR_TEST.md)
+
+**Exact scope:** For actual balanced planar maximizers at any positive correlation, a local packet of projected tagged arclength bounds the norm of the directional posterior derivative, with an explicit signed exterior correction and a positive-kernel residual. A singular direction in a bounded strict-winner component must pass that test. The mixed kernel can be truncated with a signed finite tensor head.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use translations as first-extra-coordinate zero modes and optimize signs only inside the window. An explicit one-anchor Schur factorization keeps the full derivative and the exterior source vector in the same comparison.
+
+### PIS-THREE-CELL-DILATION-CONICAL-BASIN-ENTRY
+
+[Explicit chart-free entry to the strict simplex basin through dilation energy](plurality-stability/THREE_CELL_DILATION_CONICAL_ENTRY.md)
+
+**Exact scope:** Across [0.90,0.91], every actual balanced planar maximizer with weighted dilation energy at most 2.3e-9 is the simplex. An arbitrary median circular trace gives a coarse conical fit, then a quantitative score test supplies a three-arc trace and enters the strict measurable basin. The result requires no initial common apex, conical support or angular chart.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Weighted BV radial slicing, exact angular one-mode extraction and circular offset alignment. Directed Gaussian score margins give the three-arc trace at radius one. The admissible energy is a fourth-degree signed volume agreement probe.
+
+### PIS-THREE-CELL-VARIABLE-DOMINANT-WIDTH-PALETTE-088-090
+
+[A radius-variable dominant-width comparison on 0.88–0.90](plurality-stability/THREE_CELL_VARIABLE_DOMINANT_PALETTE.md)
+
+**Exact scope:** Throughout [22/25,9/10], the regular simplex wins for ordinary balanced planar partitions whose width vectors on each circle are either equal thirds or a permutation of (1-2m,m,m), for an arbitrary measurable radius-dependent m in [79/400,81/400]. The labels and the angular realizations are unrestricted subject to those widths.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The normalized first-order cross term is a difference of two positive operators, the same centered field enforces true ordinary balance, and a directed amplitude support and explicit second-order Schur bound give a relative margin.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

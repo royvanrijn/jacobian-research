@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 17396 claim/source nodes, 14099 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 750; proved: 16572.
+The graph contains 17401 claim/source nodes, 14104 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 750; proved: 16577.
 
 The complete endpoint inventory contains 752 records. Curated topic obligation lists omit 103 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -2108,6 +2108,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | [PIS-THREE-CELL-SHORT-LENS-SOURCE-CORRIDORS](plurality-stability/THREE_CELL_SHORT_LENS_SOURCE_CORRIDORS.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-CENTERED-TRUNCATED-ARM-ENTRY](plurality-stability/THREE_CELL_CORE_CYCLE_ENTRY.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-WIDE-DOMINANT-WIDTH-PALETTE-088-090](plurality-stability/THREE_CELL_WIDE_DOMINANT_PALETTE.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-SIGNED-REVERSAL-COLLAR-ENTRY](plurality-stability/THREE_CELL_SIGNED_REVERSAL_TO_COLLAR.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-FAR-COLLAR-ABSOLUTE-LOSS-OBSTRUCTION](plurality-stability/THREE_CELL_FAR_COLLAR_ABSOLUTE_LOSS_OBSTRUCTION.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-PROJECTED-SURFACE-SCHUR-TEST](plurality-stability/THREE_CELL_PROJECTED_SURFACE_SCHUR_TEST.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-DILATION-CONICAL-BASIN-ENTRY](plurality-stability/THREE_CELL_DILATION_CONICAL_ENTRY.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-VARIABLE-DOMINANT-WIDTH-PALETTE-088-090](plurality-stability/THREE_CELL_VARIABLE_DOMINANT_PALETTE.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -2647,7 +2652,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 83 routes (4907 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 83 routes (4912 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
