@@ -34,16 +34,32 @@ cuts=tuple(-enclose(s).log() for s in edges[:-1])
 E=[z for z in json.loads(WITNESSES.read_text())["point_rank_one"] if Q(z["rate"])==REF][0]
 directions=[Q(j,SCALE)*REF**n for n,j in enumerate(E["direction"],1)]
 N=len(directions)
-rr=enclose(RATE);d=1-rr*rr
 PI=arb.pi()
-sharp=sharp_rows(RATE,True)
+PRICE_RATE=RATE
 nmax=132
 mu={}
 bb={}
-for n in range(1,nmax+1):
-    alpha=1+arb(n)/2
-    mu[n]=[gamma_strip(alpha,a,b,d,d) for a,b in zip(cuts,(*cuts[1:],None))]
-    bb[n]=d*(2*rr)**n*alpha.gamma()**2/factorial(n)
+sharp=[]
+
+
+def configure_price_rate(rate, maximum_degree):
+    """Regenerate the radial and angular price-mixture data at rate."""
+    global PRICE_RATE, nmax, sharp, mu, bb
+    assert 0<rate<1 and maximum_degree>0
+    PRICE_RATE=rate
+    nmax=maximum_degree
+    rr=enclose(rate)
+    d=1-rr*rr
+    sharp=sharp_rows(rate,True)
+    mu={}
+    bb={}
+    for n in range(1,nmax+1):
+        alpha=1+arb(n)/2
+        mu[n]=[gamma_strip(alpha,a,b,d,d) for a,b in zip(cuts,(*cuts[1:],None))]
+        bb[n]=d*(2*rr)**n*alpha.gamma()**2/factorial(n)
+
+
+configure_price_rate(RATE, nmax)
 primitives=[]
 for edge,u in zip(edges[:-1],cuts,strict=True):
     a=laguerre_values(u,N)
@@ -64,7 +80,7 @@ def radial_discount(record,j,k):
     tail=Q(record["tail"]);tau=Q(record["tau"])
     moments=[sum(enclose(a)*b for a,b in zip(delta,col,strict=True))
              for col in zip(*laguerre_masses,strict=True)]
-    q_head=sum(enclose(RATE**(2*n))*m*m for n,m in enumerate(moments,1))
+    q_head=sum(enclose(PRICE_RATE**(2*n))*m*m for n,m in enumerate(moments,1))
     probe=sum(enclose(v)*m for v,m in zip(directions,moments,strict=True))
     penalty=arb(0)
     for i,di in enumerate(delta[:-1]):
@@ -157,7 +173,7 @@ def common_moments(A,B):
         moments=[sum(enclose(a)*b for a,b in zip(delta,col,strict=True))
                  for col in zip(*laguerre_masses,strict=True)]
         beta=sum(enclose(a)*b for a,b in zip(directions,moments,strict=True))
-        q_head+=sum(enclose(RATE**(2*n))*m*m for n,m in enumerate(moments,1))-enclose(tau)*beta*beta
+        q_head+=sum(enclose(PRICE_RATE**(2*n))*m*m for n,m in enumerate(moments,1))-enclose(tau)*beta*beta
     return (inf-q_head).lower()
 
 def schedule(raw):
@@ -177,7 +193,7 @@ def pair(A,B,lam):
     tau_tail=lam*Q(ra["tail"])+(1-lam)*Q(rb["tail"])
     nodes=[(t,choose(p,t),choose(q,t)) for t in ts]
     mixed=[(t,1/(lam*vp+(1-lam)*vq)+tau_tail) for t,vp,vq in nodes]
-    verify_annular_gram(RATE,N,probe_vector(E["direction"],N,RATE,REF),
+    verify_annular_gram(PRICE_RATE,N,probe_vector(E["direction"],N,PRICE_RATE,REF),
                         tau,mixed,tau_tail,True)
     ga,gb=gvals(ra,oa),gvals(rb,ob)
     r=arb(0)
@@ -345,6 +361,19 @@ def build_price(recipe):
     eta[j],eta[k]=(1-lam)*eta[j]+lam*eta[k],(1-lam)*eta[k]+lam*eta[j]
     assert eta==sorted(eta)
     return C-lam*(1-lam)*discount,tau,tuple(eta)
+
+
+
+def make_price_bank(rate, records, constants, recipes):
+    """Replay the same exact price-mixture algebra for a new endpoint."""
+    global RECORDS, CONSTANTS
+    RECORDS=list(records)
+    CONSTANTS=list(constants)
+    assert len(RECORDS)==len(CONSTANTS)
+    read_record.cache_clear()
+    common_moments.cache_clear()
+    configure_price_rate(rate, max(record["resolution"][2] for record in RECORDS))
+    return [build_price(recipe) for recipe in recipes]
 
 
 def verify_cover(data,baseline):

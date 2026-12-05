@@ -1816,6 +1816,12 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Directed D900 exterior comparison on 659 leaves through .888 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_PARTIAL_0888_BRIDGE.md) |
 | D875 detached endpoint margin at .884 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D875_RESERVE_0884.md) |
 | Unrestricted balanced three-cell stability and uniqueness through .888 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_FULL_0888.md) |
+| Angular loss at the noise length for fragmented three-colorings | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FRAGMENTED_ANGULAR_NOISE_SCALE.md) |
+| Measured radial and translated dilation floors for the shared contact comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CALIBRATION_RADIAL_FLOOR.md) |
+| Continuous D900 inner comparison through .890 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_INNER_0890.md) |
+| Relative D900 chord in the noise-to-signal coordinate | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_RELATIVE_NOISE_CHORD.md) |
+| Unrestricted balanced three-cell stability and uniqueness through .890 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_EXTERIOR_0890.md) |
+| Continuous D900 inner region through moment .019 on [.890,.892] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_PARTIAL_INNER_0892.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

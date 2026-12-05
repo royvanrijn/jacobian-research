@@ -99,7 +99,8 @@ def load_case(lo, hi, data, probe=None, radial_row=None, signed_remainder=False)
 
 def configure_width_grid(count, half_width, diagonal_degrees=32):
     global ND, SHP, PAT, D_SCALE
-    global M, WIDTH, GRID_COST_MAT, GRID_PRICE_MAT, GRID_SQUARE, GRID_VAR, I, J, K
+    global M, WIDTH, GRID_COST_MAT, GRID_PRICE_MAT, GRID_SQUARE, GRID_VAR, I, J, K, PRICE_ROW_INTERVALS
+    PRICE_ROW_INTERVALS = None
     assert count > 0 and count % 6 == 0 and 0 < half_width < Fraction(1, 3)
     assert diagonal_degrees >= N
     ND = diagonal_degrees
@@ -330,8 +331,13 @@ def point_quantities(r_data, ulo,uhi,Z,core,need_diagonal=True,upper_phase=False
         a_n=D_SCALE[n-1]*min(lo.lower(),hi.lower()).union(upper)
         if is_origin:
             a_n*=kmin.union(kmax).sqrt()
+        # DV7 gives a nonnegative same-degree diagonal loss on the
+        # whole centered label triangle. Use the same lower scalar for
+        # every harmonic of this degree before collecting coefficients.
+        # The full signed interval of a_n remains in the phase and the
+        # retained covariance terms.
         for m,q in PAT[n-1]:
-            coeffs[m]+=q*a_n
+            coeffs[m]+=q*(a_n.lower() if GROUP_DIAGONAL else a_n)
             if n<=N:
                 increment=Z-means[n-1] if MODE_STEPS is None else Z[m]-means[n-1][m]
                 phase_g[m]+=q*a_n*(abs(increment) if upper_phase else increment)
@@ -383,6 +389,43 @@ def point_quantities(r_data, ulo,uhi,Z,core,need_diagonal=True,upper_phase=False
             bound_small=max(bound_small,supremum.upper())
     return bound_small,phase_linear,base_coeff,-coefficient*dstar,W,coeffs
 
+GROUP_DIAGONAL = False
+COMMON_CONTRASTS = False
+MOMENT_ARCS = []
+PRICE_ROW_INTERVALS = None
+
+def configure_comparison(group_diagonal=False, common_contrasts=False, moment_arcs=0):
+    """Select directed dependence bounds for the same width support problem."""
+    global GROUP_DIAGONAL, COMMON_CONTRASTS, MOMENT_ARCS
+    GROUP_DIAGONAL = group_diagonal
+    COMMON_CONTRASTS = common_contrasts
+    MOMENT_ARCS = []
+    count = moment_arcs
+    if not count:
+        return
+    assert type(count) is int and count > 0 and not common_contrasts
+    e1=[arb(2)/arb(6).sqrt(),-ONE/arb(6).sqrt(),-ONE/arb(6).sqrt()]
+    e2=[ZERO,ONE/arb(2).sqrt(),-ONE/arb(2).sqrt()]
+    angles = [PI*j/(3*count) for j in range(count+1)]
+    dirs = [[x*t.cos()+y*t.sin() for x,y in zip(e1,e2,strict=True)] for t in angles]
+    coeffs = [[(arb_down(v),arb_up(v)) for v in table] for table in dirs]
+    MOMENT_ARCS = coeffs,arb_up(ONE/(PI/(6*count)).cos())
+
+def width_direction_responses(lo,hi):
+    coeffs,cap=MOMENT_ARCS
+    low_sorted=np.sort(np.stack([lo[I],lo[J],lo[K]]),axis=0)[::-1]
+    high_sorted=np.sort(np.stack([hi[I],hi[J],hi[K]]),axis=0)[::-1]
+    endpoints=[]
+    for terms in coeffs:
+        total=np.zeros(len(I))
+        for (lower,upper),lo_j,hi_j in zip(terms,low_sorted,high_sorted,strict=True):
+            product=np.maximum(np.maximum(up(lower*lo_j),up(lower*hi_j)),
+                               np.maximum(up(upper*lo_j),up(upper*hi_j)))
+            total=up(total+product)
+        endpoints.append(total)
+    return [up(np.maximum(np.maximum(a,b),0.)*cap)
+            for a,b in zip(endpoints[:-1],endpoints[1:],strict=True)]
+
 def panel_bound(r_data,ulo,uhi,Z,core,R,lower_radius=None,coefficient=None):
     if coefficient is None:
         coefficient = C
@@ -390,7 +433,14 @@ def panel_bound(r_data,ulo,uhi,Z,core,R,lower_radius=None,coefficient=None):
         r_data,ulo,uhi,Z,core,R=R,lower_radius=lower_radius,coefficient=coefficient,
     )
     cost=arb_mat(1,ND+N+1,[radial_zero,*W,*coeffs])*GRID_COST_MAT
-    response=arb_mat(1,N+1,[l,*phase_coeff])*GRID_PRICE_MAT
+    if COMMON_CONTRASTS:
+        # Keep a common coefficient interval on both entries of a contrast.
+        common = [l,*phase_coeff[:4]]
+        point = [x.mid() for x in common]
+        radius = [arb_up(abs(a-b)) for a,b in zip(common,point,strict=True)]
+        response=arb_mat(1,N+1,[*point,*phase_coeff[4:]])*GRID_PRICE_MAT
+    else:
+        response=arb_mat(1,N+1,[l,*phase_coeff])*GRID_PRICE_MAT
 
     kmin,kmax=r_data[:2]
     left_x=(kmin*ulo*ulo).lower()
@@ -432,28 +482,45 @@ def panel_bound(r_data,ulo,uhi,Z,core,R,lower_radius=None,coefficient=None):
     if np.min(Cbig)<=0 and (lower_radius is None or RADIAL_SCHEDULE is None):
         fallback_cost+=sum(min(arb(0),w.lower()) for w in W)
         assert fallback_cost>0,(ulo,uhi,np.min(Cbig),fallback_cost)
-        return ((abs(l)+sum(abs(a) for a in phase_coeff))**2/(4*fallback_cost)).upper()
+        bound=((abs(l)+sum(abs(a) for a in phase_coeff))**2/(4*fallback_cost)).upper()
+        return [bound]*(len(MOMENT_ARCS[0])-1) if MOMENT_ARCS else bound
+    global PRICE_ROW_INTERVALS
+    if COMMON_CONTRASTS and PRICE_ROW_INTERVALS is None:
+        PRICE_ROW_INTERVALS = [
+            (np.array([arb_down(GRID_PRICE_MAT[k,j]) for j in range(M+1)]),
+             np.array([arb_up(GRID_PRICE_MAT[k,j]) for j in range(M+1)]))
+            for k in range(len(common))
+        ]
     sqdiff=[]
     for i,j in [(I,J),(I,K),(J,K)]:
         u=np.maximum(up(p_hi[i]-p_lo[j]),up(p_hi[j]-p_lo[i]))
+        if COMMON_CONTRASTS:
+            for delta,(lo_row,hi_row) in zip(radius,PRICE_ROW_INTERVALS,strict=True):
+                f=np.maximum(up(hi_row[i]-lo_row[j]),up(hi_row[j]-lo_row[i]))
+                u=up(u+up(delta*f))
         sqdiff.append(up(u*u))
     norm_squared=up(up(up(sqdiff[0]+sqdiff[1])+sqdiff[2])/3)
-    Pbig=up(sqrt_upper(norm_squared)+arb_up(perr))
-    y0=arb_down(min(ulo.lower(),ONE)/R)
-    positive = Cbig > 0
-    denominator = np.where(positive, Cbig, 1.)
-    vertex=up(Pbig/down(2*denominator))
-    peak=up(up(Pbig*Pbig)/down(4*denominator))
-    clipped=up(up(Pbig*y0)-down(denominator*down(y0*y0))) if y0>0 else peak
-    candidates=np.where(vertex<y0,clipped,peak)
-    if lower_radius is not None:
-        y1=arb_up(min(uhi.upper(),ONE)/lower_radius)
-        vertex_lower=down(Pbig/up(2*denominator))
-        square=np.where(positive,down(y1*y1),up(y1*y1))
-        clipped_at_upper=up(up(Pbig*y1)-down(Cbig*square))
-        candidates=np.where((vertex_lower>y1)|(~positive),clipped_at_upper,candidates)
-    maximum=np.max(candidates)
-    return max(small,arb(float(maximum)))
+    base_response=sqrt_upper(norm_squared)
+    directional = width_direction_responses(p_lo,p_hi) if MOMENT_ARCS else [base_response]
+    results = []
+    for direction_response in directional:
+        Pbig=up(np.minimum(base_response,direction_response)+arb_up(perr))
+        y0=arb_down(min(ulo.lower(),ONE)/R)
+        positive = Cbig > 0
+        denominator = np.where(positive, Cbig, 1.)
+        vertex=up(Pbig/down(2*denominator))
+        peak=up(up(Pbig*Pbig)/down(4*denominator))
+        clipped=up(up(Pbig*y0)-down(denominator*down(y0*y0))) if y0>0 else peak
+        candidates=np.where(vertex<y0,clipped,peak)
+        if lower_radius is not None:
+            y1=arb_up(min(uhi.upper(),ONE)/lower_radius)
+            vertex_lower=down(Pbig/up(2*denominator))
+            square=np.where(positive,down(y1*y1),up(y1*y1))
+            clipped_at_upper=up(up(Pbig*y1)-down(Cbig*square))
+            candidates=np.where((vertex_lower>y1)|(~positive),clipped_at_upper,candidates)
+        maximum=np.max(candidates)
+        results.append(max(small,arb(float(maximum))))
+    return results if MOMENT_ARCS else results[0]
 
 def tail_bound(r_data):
     kmin,kmax,_,_,_,_=r_data
@@ -525,6 +592,8 @@ def run_test(lo,hi,radius,density,lower_radius=None):
         assert 0<lower_radius<R
     data=gram_data(arb(lo),arb(hi))
     integ=tail_bound(data)
+    if MOMENT_ARCS:
+        integ=[integ]*(len(MOMENT_ARCS[0])-1)
     heights=STEPS if MODE_STEPS is None else zip(*MODE_STEPS)
     coefficient = C
     for ul,uh,Z in zip(CUTS[:-1],CUTS[1:],heights):
@@ -538,10 +607,17 @@ def run_test(lo,hi,radius,density,lower_radius=None):
                       for core in CORE_STEPS]
             bound=panel_bound(data,ulo,uhi,Z,region,R,lower_radius,coefficient=coefficient)
             weight=((uhi.erf()-ulo.erf())*PI.sqrt() if uh<=100 else (-ulo**2).exp()-(-uhi**2).exp())
-            integ+=bound*weight
-    upper=(data[3]+integ).upper()
-    print(lo,hi,radius,"upper",upper,flush=True)
-    return upper
+            if MOMENT_ARCS:
+                integ=[a+b*weight for a,b in zip(integ,bound,strict=True)]
+            else:
+                integ+=bound*weight
+    if not MOMENT_ARCS:
+        upper=(data[3]+integ).upper()
+        print(lo,hi,radius,"upper",upper,flush=True)
+        return upper
+    upper=[(data[3]+v).upper() for v in integ]
+    print(lo,hi,radius,"upper",[float(x) for x in upper],flush=True)
+    return max(upper)
 
 if __name__=="__main__":
     main()
