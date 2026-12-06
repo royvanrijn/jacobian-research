@@ -173,16 +173,29 @@ on the final infinite piece. Exact Gaussian moments against
 Gram matrix. The high-degree tail is bounded exactly as for
 (SF2), using the new reciprocal row in the same tail bound.
 
-The directed comparison covers \([.9199,.920]\) with
-\(N=94\), row refinement sixteen and finite cap \(.9998\).
-The positive tail is below \(.000072\).
+The directed comparison covers the entire band \([.892,.920]\).
+On \([.900,.9199]\) retain the signed head at both endpoints of
+each listed slab. In the fixed upper-rate basis, write its exact
+scalar comparison as \(F(r)=\sum_j c_j r^{d_j}|b_j|^2\), where
+the \(b_j\) are the same projections at every rate. Then
+\[
+ F''(r)\ge -\sum_{c_j<0}(-c_j)d_j(d_j-1)u^{d_j-2}|b_j|^2
+             =-B_u
+ \qquad (\ell\le r\le u).
+\]
+The upper chord adds at most \((u-\ell)^2B_u/8\).
+Evaluate the two endpoint heads plus that same positive correction
+against the same lower row and the single angular tilt.
+The positive tail is bounded at the upper rate. The checker uses
+\(N=94\), row refinement sixteen and finite cap \(.9998\) on these
+slabs and on \([.9199,.920]\). The positive tail is below \(.000072\).
 If all widths are at least \(1/4\) almost everywhere,
 every ordinary balanced planar partition with nonconstant
 widths therefore loses at least
 \[
             .00012\int W_{\rm lo}(t)|z(t)|^2\,d\nu(t)           \tag{QF4}
 \]
-to the simplex throughout this band. Here \(W_{\rm lo}\) is
+to the simplex throughout the band. Here \(W_{\rm lo}\) is
 the corrected lower row. The same coefficient and the
 twelve-step quadrature cover \([.892,.900]\) with \(N=93\)
 and refinement twelve, using exponent \(32/63\).
@@ -190,7 +203,7 @@ For this earlier band, \(128/63\) alone bounds the
 coefficient of (GAC29): for \(C,D\le1/3\) the last term
 increases in each parameter, and decreasing larger parameters
 to \(1/3\) increases it. Constant widths are covered by
-the strict equal-width angular comparison on both bands.
+the strict equal-width angular comparison on the full band.
 The calculation applies to every physical head.
 
 This comparison also permits width excursions. For any balanced

@@ -9,7 +9,10 @@ width law has a representative continuous on \(0<R<\infty\),
 and no label has purely zero-or-one widths. The maximizing
 widths obey a priced pointwise concave response equation.
 There is an explicit uniform Hölder bound on each compact
-physical annulus throughout \([.892,.920]\).
+physical annulus throughout \([.892,.920]\). Each extremizer on this band
+extends analytically to the origin and has finitely many active-support
+changes on compact annuli. Maximizing sequences at an interior rate
+are strongly precompact in the width norm.
 
 This reduces the search for an adverse aligned-arc maximizer
 to continuous and quantitatively equicontinuous widths. A
@@ -208,3 +211,159 @@ row can replace the uniform \(c_*\) where those moments are
 available. The bound controls the variation of widths near
 the origin only after fixing a positive lower observation
 radius; the explicit constant degenerates as \(R_-\downarrow0\).
+
+## Compactness of maximizing profiles
+
+At one fixed rate, consider the centered indicator arcs \(g_i^n\) of
+any balanced maximizing sequence. Along a weakly convergent
+subsequence, let \(G_i\) denote the fractional limits and \(W_{i,R}\)
+the widths of their superlevel arcs at a uniformly random layer.
+Let \(q_i(R)=\mathbb E W_{i,R}\). The compactness and layer argument
+in (AR1) yields the correct balance for \(q\). In the pairwise Jensen
+inequality, average the source layer first:
+\[
+ {\mathbb E}L_a(W_{i,R},W_{i,S})
+ \le {\mathbb E}L_a(W_{i,R},q_i(S))
+ \le L_a(q_i(R),q_i(S)).
+\]
+If \(G_i\) is fractional on positive Gaussian measure, there is a
+positive radial measure set \(E\) on which \(W_{i,R}\) has a
+nonconstant law. On \(E\), \(q_i(R)\) lies strictly inside \([0,1]\).
+The second Jensen step is then strict on \(E\times E\) by (AR1).
+The radial joint density is positive on this set, so its integrated
+gain would exceed the supremum. Thus all \(G_i\) are indicator arcs.
+Equal \(L^2\) norms turn weak convergence into strong convergence of
+the arcs, and angular averaging gives strong \(L^2(d\nu)\)
+convergence of the widths. The same proof applies when the rates
+converge to an interior rate. Indeed the operator norm of the
+difference of the OU operators tends to zero by the Hermite
+eigenvalues, uniformly on compact interior bands.
+
+## Response at the origin
+
+Let \(p\) be an attained maximizing profile on the band of (AR4).
+The response scores \(V_i(R,w)\) are real analytic in both variables
+on a neighborhood of each compact rectangle in the real variables.
+This follows directly by complexifying the conditional Gaussian
+kernel in the observation point and using local dominated
+holomorphic integration against bounded \(g_i^p\). Reflection
+about the common arc axis gives
+\[
+ V_i(R,w)=V_i(0,0)+R a_i\cos(\pi w)+O_r(R^2),\qquad
+ a_i=\frac{2r}{\pi d^2}\int S e^{-r^2S^2/(2d)}
+                                  \sin(\pi p_i(S))\,d\nu(S)>0.
+\]
+Here \(d=1-r^2\). Positivity uses that each label mixes on a
+positive set, as shown in (AR3). This expansion is uniform over
+\(0\le w\le1\), by the conditional Gaussian derivative formula
+or local compact real analyticity.
+
+Let \(I_0\) be the highest adjusted origin scores. The strict gap
+to any other label removes that label on a sufficiently small
+interval by the existing origin entry. On the simplex face of
+\(I_0\), subtract the common origin constant from the pointwise
+objective and divide by \(R\). Its uniform limit is
+\(\sum_{i\in I_0}a_i\sin(\pi w_i)/\pi\). Thus \(p(R)\) tends
+to its unique maximizer as \(R\downarrow0\). One active label
+gives its vertex. Two active labels give exact limiting widths
+\(1/2,1/2\), because the two sines are then identical. For three
+active labels, the boundary cannot maximize: if only one
+label is active a transfer from it to an empty label increases
+the first-order payoff, and if exactly two are active the
+best two-label solution has widths \(1/2,1/2\) and adjusted
+marginals zero, below the positive marginal of the empty label.
+The three limiting widths lie in \((0,1/2)\) because the
+\(a_i\cos(\pi w_i)\) agree and at least one width is at most \(1/3\).
+For a two- or three-label limit, those active widths remain positive
+near zero, and the analytic implicit function theorem applied to
+the divided scores produces an analytic profile on the supported
+face extending through zero. The diagonal derivatives of the
+divided scores there are \(-\pi a_i\sin(\pi w_i)<0\).
+
+## Finite support changes and pure transition shape
+
+At any \(R_0>0\) with at least two active widths, those
+coordinates stay positive near \(R_0\) by continuity. There are
+only two possible active sets there, the two-label face and its
+full extension if a third width vanishes at \(R_0\). The
+equal-marginal equations extend each applicable case
+analytically through \(R_0\) by the implicit function theorem.
+On the three-label plane, the diagonal curvature at \(R_0\)
+may vanish in the new label but is strictly negative in the
+two original labels, so the restriction is nonsingular.
+If the third adjusted score is strictly smaller at \(R_0\),
+only the two-label face occurs nearby. The signs of the finite
+analytic coordinate and inactive-score tests cannot switch
+infinitely often at \(R_0\), including tests identically zero.
+
+Suppose instead \(p(R_0)=e_i\). Set
+\[
+ B_j(R)=V_j(R,0)-\beta_j-V_i(R,1)+\beta_i,\qquad j\ne i.
+\]
+The response is pure \(e_i\) exactly when \(\max_j B_j\le0\),
+by (AR3). Each \(B_j\) is analytic. Reflection makes each
+score even about \(w=0\) or \(w=1\). The exact kernel derivatives
+in (AR1), or the difference of the two exponentials in the
+display before (AR4), give
+\(\alpha_j(R)=-\partial_w^2V_j(R,0)/2>0\) for \(j\ne i\)
+and \(\alpha_i(R)=\partial_w^2V_i(R,1)/2>0\).
+For example at zero the derivative of
+\(e^{a\cos\pi(w+q)}-e^{a\cos\pi(w-q)}\)
+is \(-2a\pi\sin(\pi q)e^{a\cos(\pi q)}<0\) for mixed source widths.
+At one the analogous derivative is strictly positive.
+Let \(t_j=p_j(R)\) and \(s=\sum_{j\ne i}t_j=1-p_i(R)\).
+For active \(j\ne i\), equality of adjusted scores gives
+\[
+ B_j(R)=\alpha_i(R)s^2+\alpha_j(R)t_j^2+O(s^4).
+\]
+For an inactive \(j\) the upper inequality
+\(B_j(R)\le\alpha_i(R)s^2+O(s^4)\) follows from the same
+score comparison. This proves \(s^2\) comparable to
+\(\max_j(B_j(R))_+\) and each active \(j\) has strictly positive
+\(B_j(R)\) comparable to this maximum, on a sufficiently
+small punctured neighborhood of \(R_0\).
+
+On either side of \(R_0\), the signs of the \(B_j\) are fixed
+for all sufficiently close radii. If any \(B_j\) is positive,
+let \(m\) be the smallest order of vanishing of the positive
+\(B_j\) there. Only labels with this order can be active
+on the punctured side by the comparability just proved.
+Put \(u=|R-R_0|^{1/2}\) and write their widths as \(t_j=u^m x_j\).
+For every possible nonempty active set \(J\), the response
+equalities divide by \(u^{2m}\) to analytic equations through
+\(u=0\), because the score Taylor series are even in the
+endpoint deviations. The bounded \(x_j\) have a positive sum
+bounded away from zero. At \(u=0\), the equations become
+\[
+ b_j=\alpha_i(R_0)\biggl(\sum_{k\in J}x_k\biggr)^2
+                  +\alpha_j(R_0)x_j^2,\qquad j\in J,
+\]
+with fixed \(b_j>0\). On the nonnegative orthant the map
+on the right is strictly monotone: pair the difference
+at \(x,y\) with \(x-y\) and use strict increase of \(v^2\)
+for \(v\ge0\), term by term. There is at most one nonnegative
+solution for each possible \(J\). Its Jacobian is the positive
+rank-one all-ones matrix with coefficient
+\(2\alpha_i(R_0)\sum x_j\), plus the diagonal with entries
+\(2\alpha_j(R_0)x_j\). As \(|J|\le2\), this is positive
+definite even when one limiting coordinate is zero.
+Thus any \(J\) occurring arbitrarily close to \(R_0\) extends
+to an analytic branch in \(u\). More precisely, every sequence
+with that support has a subsequential normalized limit,
+the limit must be the unique nonnegative solution above,
+and hence the sequence eventually lies in the IFT neighborhood.
+Its positivity and inactive-score tests are analytic in \(u\),
+so they have constant signs for small positive \(u\).
+If no \(B_j\) is positive, the whole side is pure.
+The active support therefore switches only finitely often on
+a compact annulus, with an analytic profile on each branch
+and a convergent expansion in \(\sqrt{|R-R_0|}\) at pure
+transition points. In particular its total variation on
+each compact annulus is finite.
+
+The identity theorem also excludes all nonconstant maximizing
+profiles that assume a single fixed interior width vector \(w\)
+at infinitely many radii accumulating in \((0,\infty)\).
+The equal-adjusted-score equations evaluated at the fixed
+\(w\) would extend to every radius. By response uniqueness,
+\(p\equiv w\), and balance then gives \(w=(1/3,1/3,1/3)\).

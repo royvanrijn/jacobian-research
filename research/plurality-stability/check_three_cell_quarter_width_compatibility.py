@@ -8,7 +8,7 @@ from math import comb, factorial
 
 from flint import arb, arb_mat, ctx
 
-from check_three_cell_sharp_aligned_pair import gram, moments
+from check_three_cell_sharp_aligned_pair import assoc_to_radial, gram, moments
 from check_three_cell_signed_width_floor import (
     enclose,
     energy,
@@ -24,6 +24,8 @@ AMPLITUDE = 1 - 3*FLOOR
 GAMMA = Q(23, 2000)
 BANDS = ((".892", ".900", 93, 12, 12, Q(32, 63)),
          (".9199", ".920", 94, 16, 32, Q(19, 40)))
+CHORD_EDGES = (".900", ".9035", ".907", ".909", ".911", ".913",
+               ".915", ".917", ".918", ".919", ".9199")
 FINITE_CAP = Q(".9998")
 RESERVE = Q(".00012")
 
@@ -126,8 +128,60 @@ def append_exponential(G, rows, rate, n, decay):
     return arb_mat(matrix)
 
 
+def negative_curvature(upper, n, atoms):
+    """Upper bound for minus the second rate derivative, in the upper-rate basis."""
+    r = enclose(upper)
+    pi = arb.pi()
+    terms = [[], []]
+    for m in range(1, 2*n+1):
+        coefficient = sum(enclose(w)*(enclose(c).acos()*m).cos() for w, c in atoms)
+        phase = pi*m*enclose(AMPLITUDE)
+        coefficient += 2*(1-phase.cos())/phase**2
+        if coefficient.lower() >= 0:
+            continue
+        half, parity = divmod(m, 2)
+        for p in range((2*n-m)//2+1):
+            order = m + 2*p
+            if order < 2:
+                continue
+            weight = (enclose(Q(factorial(p)*order*(order-1), factorial(p+m)))
+                      * (-coefficient.lower())).sqrt()
+            row = [weight*r**(p+half-j)*value for j, value in
+                   enumerate(assoc_to_radial(m, p))]
+            if parity == 0:
+                row = row[1:]
+            terms[parity].append(row + [arb(0)]*(n-len(row)))
+    blocks = []
+    for rows in terms:
+        if rows:
+            vectors = arb_mat(rows)
+            blocks.append(vectors.transpose()*vectors)
+        else:
+            blocks.append(arb_mat(n, n))
+    return arb_mat([
+        [blocks[i//n][i % n, j % n] if i//n == j//n else arb(0)
+         for j in range(2*n)]
+        for i in range(2*n)
+    ])
+
+
+def head_comparisons(lo, hi, n, atoms, use_chord):
+    if not use_chord:
+        yield hi, energy(lo, hi, n, atoms, radius=AMPLITUDE)
+        return
+    curvature = enclose((hi-lo)**2/(8*hi**2))*negative_curvature(hi, n, atoms)
+    ratio = enclose(lo/hi)
+    scale = [ratio**j for j in range(1, n+1)]
+    scale += [ratio.sqrt()*ratio**j for j in range(n)]
+    lower = energy(lo, lo, n, atoms, radius=AMPLITUDE)
+    lower = arb_mat([[lower[i,j]*scale[i]*scale[j] for j in range(2*n)]
+                     for i in range(2*n)])
+    yield lo, lower + curvature
+    yield hi, energy(hi, hi, n, atoms, radius=AMPLITUDE) + curvature
+
+
 def verify_band(job):
-    lo, hi, n, refinement, beta, atoms = job
+    lo, hi, n, refinement, beta, atoms, use_chord = job
     ctx.prec = 2500
     rlo, rhi = enclose(lo), enclose(hi)
     decay = (rhi*rhi+enclose(beta)*rhi)/(1-rhi*rhi)
@@ -138,18 +192,20 @@ def verify_band(job):
     g, factor = gram(lo,hi,n,refinement,'reciprocal',row_builder=rows)
     g = append_exponential(g,rows(lo,refinement,Q(0)),hi,n,decay)
 
-    h = energy(lo,hi,n,atoms,radius=AMPLITUDE)
-    matrix = [[h[i,j] for j in range(2*n)] + [arb(0)] for i in range(2*n)]
-    matrix.append([arb(0)]*(2*n) + [tau])
-    operator = arb_mat(matrix)
     tail_loss = tail(hi,n,factor,radius=AMPLITUDE)
     assert enclose(FINITE_CAP + RESERVE)+tail_loss<1
-    try:
-        pivot = positive_pivots(enclose(FINITE_CAP)*g-g*operator*g)
-    except AssertionError as error:
-        raise AssertionError(f"Quarter-floor verification failed on [{lo}, {hi}]: {error}") from None
-    print("Quarter-floor directed slab", lo, hi, "tail", tail_loss.upper().str(7),
-          "pivot", pivot.lower().str(7), flush=True)
+    for endpoint, head in head_comparisons(lo, hi, n, atoms, use_chord):
+        matrix = [[head[i,j] for j in range(2*n)] + [arb(0)] for i in range(2*n)]
+        matrix.append([arb(0)]*(2*n) + [tau])
+        operator = arb_mat(matrix)
+        try:
+            pivot = positive_pivots(enclose(FINITE_CAP)*g-g*operator*g)
+        except AssertionError as error:
+            raise AssertionError(
+                f"Quarter-floor verification failed on [{lo}, {hi}] at {endpoint}: {error}"
+            ) from None
+        print("Quarter-floor directed slab", lo, hi, "endpoint", endpoint,
+              "tail", tail_loss.upper().str(7), "pivot", pivot.lower().str(7), flush=True)
 
 
 def main():
@@ -158,8 +214,11 @@ def main():
     args = parser.parse_args()
     verify_angular()
     verify_second_mode()
-    jobs = [(Q(lo),Q(hi),n,ref,beta,sharp_midpoint_atoms(FLOOR,steps))
+    jobs = [(Q(lo),Q(hi),n,ref,beta,sharp_midpoint_atoms(FLOOR,steps),False)
             for lo,hi,n,ref,steps,beta in BANDS]
+    atoms = sharp_midpoint_atoms(FLOOR, 32)
+    jobs.extend((Q(lo), Q(hi), 94, 16, Q(19, 40), atoms, True)
+                for lo, hi in zip(CHORD_EDGES[:-1], CHORD_EDGES[1:], strict=True))
     if args.workers == 1:
         for job in jobs:
             verify_band(job)

@@ -2050,6 +2050,9 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | A width-conditioned mixed angular derivative at an annular winner switch | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_TWO_ANNULUS_SWITCH_0920.md) |
 | A reciprocal score-gradient cutoff for a four-fifths mixed collar | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md) |
 | Relative seam comparison and pose selection at three fitted ray crossings | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_PRICED_MOVING_POSE_PINNING.md) |
+| Joint polar interpolation of the energy, rate derivative and winner tests | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_POLAR_INTERPOLATION.md) |
+| Mixed equal thirds and varying equal-pair widths on the full .920 band | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MIXED_EQUAL_PAIR.md) |
+| A quadratic allowance for changing slopes at three observed seam crossings | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_PRICED_MOVING_POSE_PINNING.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

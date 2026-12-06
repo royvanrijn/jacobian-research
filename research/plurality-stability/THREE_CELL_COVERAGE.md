@@ -54,6 +54,13 @@ complement.
 | First pair in \([.172,.201]\times[.166,.196]\) | **Proved**, for every second head and every angular arrangement. The vertical, wedge, top and low-sine comparisons and six directed trees exhaust this rectangle. [Complete central first rectangle](THREE_CELL_D900_CENTRAL_PHASE_PRICE_0920.md) |
 | Any first pair outside these cases | **Unresolved after applicable direct and maximizing tests.** Some such families are covered, including the guarded binary annulus and the signed width-floor family below. A complete cover of the rest, or a theorem reducing actual maximizers to the proved cases, is missing. [Guarded binary region](THREE_CELL_D900_BINARY_ANNULUS.md) |
 
+In either unresolved case, a candidate at or above the simplex value
+must have a width below \(1/4\) on a set of positive radial measure.
+Its quarter-width exception debit must reach the right side of (QF4).
+It must also evade the two-end .28 debit comparison and the direct
+mixed palette comparisons below. These restrictions apply to the
+same width law before imposing stationary winner or slope conditions.
+
 ### Tests on the same candidate
 
 These conditions can be imposed on any applicable remaining branch.
@@ -73,8 +80,9 @@ cover their stated families throughout those intervals.
 | [Signed width floor with exceptions](THREE_CELL_SIGNED_WIDTH_FLOOR.md) | \([.892,.930]\) | Each width is at least .28 almost everywhere, or the two-end debit \({\cal C}_r(p)\) fits the stated slab reserve. The sharper midpoint (SF2) yields the full extension from .920 to .930. All physical heads and angular realizations are included. |
 | [Rotation-chain comparison near the half-binary palette](THREE_CELL_HALF_BINARY_ROTATION_CHAIN.md) | \([.892,1)\) | At each radius one width is at most \(\epsilon\), the other two are within \(\eta\) of \(1/2\), for the three stated pairs \((\eta,\epsilon)\). HR1 allows marginal error \(1/4000\) and covers a total variation neighborhood of radius \(\arccos(r)/2000\) for balanced laws. The small label can vary arbitrarily with radius. |
 | [Rotation-chain comparison for a dominant width](THREE_CELL_HALF_BINARY_ROTATION_CHAIN.md#narrow-bands-of-dominant-widths) | \([.892,1)\) | The largest width lies in one of the specified overlapping bands starting at .80. The largest label and both smaller widths may vary with radius. HR4 allows marginal error \(1/4000\) and includes zero smaller widths. |
-| [Quarter-width comparison with common angular moments](THREE_CELL_QUARTER_WIDTH_COMPATIBILITY.md) | \([.892,.900]\) and \([.9199,.920]\) | Every width is at least \(1/4\) almost everywhere, or the extended relative excursion debit fits (QF4). The comparison uses the same labelled angular assignment in the width and moment bounds. |
+| [Quarter-width comparison with common angular moments](THREE_CELL_QUARTER_WIDTH_COMPATIBILITY.md) | \([.892,.920]\) | Every width is at least \(1/4\) almost everywhere, or the extended relative excursion debit fits (QF4). The comparison uses the same labelled angular assignment in the width and moment bounds. |
 | [Mixed equal-thirds and half-binary palette](THREE_CELL_D900_MIXED_WIDTH_CONTINUATION.md) | \([.892,.920]\) | Each circle can use either equal thirds or any permutation of \((0,1/2,1/2)\). The radii using each palette and the missing label can vary arbitrarily. MHP1 includes a width total variation neighborhood of such laws. |
+| [Mixed equal-thirds and variable equal-pair widths](THREE_CELL_MIXED_EQUAL_PAIR.md) | \([.892,.920]\) for the variable family, \(r=.920\) for the wider fixed-parameter test | At each radius choose equal thirds or any permutation of \((c,(1-c)/2,(1-c)/2)\) with \(c\in[.24965,.24985]\) varying by radius. At .920 one common \(c\in[.220,.221]\) can be used on all nonequal radii. Every ordinary angular arrangement is covered. |
 | [Local relative comparison](LOCAL_GAUSSIAN_SCORE_WINNER_RIGIDITY.md) | \([.90,.95]\) | \(\gamma_2(A\ne T)\le10^{-260}\) in the B12 moment alignment. The radius is \(10^{-135}\) on \([.90,.91]\). |
 | [Oriented winner and annular price](THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md) | \([.918,.922]\) for the first oriented winner test, \([.91999,.92001]\) for the annular test | An actual score winner with the measured oriented probes and the corresponding local label occupancies. The annular test couples the same labelled centroid and damped dipole to one stationary price. AW2 also bounds the shared first-residue Gram entry whenever the radial predicates hold, without imposing a centroid orientation. |
 | [Radial mean winner test](THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md#radial-mean-separation-forces-a-pure-core) | \([.892,.922]\) for AW4–AW5 | Excludes all angular realizations when a label has positive core mass, another label has annular occupancy at least .78, and their mean score drop exceeds .087. In a strict score-drop region AW5 is an affine restriction on these same mass variables. |
@@ -100,7 +108,16 @@ comparison. On the checkpoint band its extremizers have continuous
 widths, a common three-price response equation, and an explicit
 Hölder modulus on compact annuli. This permits testing the
 unrestricted aligned maximum in a smaller class of radial laws.
-The sign of that maximum still requires a proof.
+The extremizer has an analytic origin profile and finitely many
+active-support changes on any compact annulus. The sign of the
+maximum still requires a proof.
+
+[The joint polar comparison](THREE_CELL_JOINT_POLAR_INTERPOLATION.md)
+uses one ordinary assignment for energy, slope, integrated winner
+tests and the original physical observations throughout the band.
+Its uniform errors are below \(10^{-6}\) in the deficit and each
+winner test and below \(10^{-4}\) in the slope comparison.
+A complete exclusion over either unresolved root is still missing.
 
 ## Three missing implications
 
@@ -120,7 +137,10 @@ The sign of that maximum still requires a proof.
    test also excludes a predominantly one-label mixed core.
    Broad monotone width profiles can evade both conditions.
    The width-floor reserves and the mixed-width certificate
-   control further regions. One possible reduction for the rest
+   control further regions. The joint polar approximation now supplies
+   the value, slope and score-winner rows on one ordinary moment body.
+   A complete upper bound on this body over the residual roots is missing.
+   One possible reduction for the rest
    is to certify all continuous priced responses (AR3) of
    the aligned-arc relaxation. This would settle the remaining branch
    of the ordered first rectangle.

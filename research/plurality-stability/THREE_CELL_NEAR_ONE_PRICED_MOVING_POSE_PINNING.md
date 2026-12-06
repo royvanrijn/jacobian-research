@@ -1272,3 +1272,177 @@ the two labels, and use the same price correction as in (MR5),
 less than \(.01kM_\circ\). This leaves at least \(.17kM_\circ\).
 The approximate gauge costs at most another \(.09kM_\circ\).
 These estimates give (MG7).
+
+### A quadratic seam allowance from slope oscillation
+
+Retain the hypothesis of (MG3) through the definition of the fitted
+pose, except for its sign assumption on the derivatives. Retain the
+applicable profile and gauge hypotheses of (MG2) in this pose. Use
+\(\Delta=8e\sqrt{\log(1/e)}\) and the hard sections \(s_j=b_j\) through
+the three fitted crossings. Suppose that the essential oscillation
+of \(f'_j\) on every old tangent interval of length at most \(2e\)
+in the graph collar is at most \(D_j\). Then
+\[
+ S_r(T)-S_r(A)\ge
+ 8\cdot10^{-6}e|p|^2+\tfrac25 J_{\rm ph}
+       +10^{-11}(1-r)L_{\rm out}
+       -\tfrac1{20} e^2\sum_j D_j^2.                         \tag{MG8}
+\]
+The right side additionally retains \(kM_\circ/200\) in the high
+branch using (MR5), including its approximate gauge in (MG2).
+With (MG7) it retains \(.08kM_\circ\).
+For example, the seam allowance can be paid from half the
+translation reserve when \(e\sum_jD_j^2\le
+8\cdot 10^{-5}|p|^2\). In the high branch using (MR5) it can also
+be paid from half the profile reserve when
+\(e^2\sum_jD_j^2\le k M_\circ/20\).
+
+The proof uses the crossing rather than the orientations of the
+two transfers. The statement allows an arbitrary number of local
+changes of sign in \(f'_j-\tan\vartheta\).
+
+Indeed the pose fit and cone geometry of (MG3) do not use its
+derivative-sign condition. In the fitted coordinates each binary
+interface is an ordinary graph \(v=g(s)\) with \(g(b_j)=0\) on
+\(|s-b_j|<\Delta\). The graph exists by the strictly monotone
+normal test in (MG3) and the pure lateral regions. Equivalently,
+project the old graph onto the new tangent. Its derivative in
+the old tangent is \(\cos\vartheta+f'_j\sin\vartheta>0\);
+the two endpoints of the old interval of radius \(2\Delta+H\)
+project to both sides of the new interval of radius \(\Delta\).
+In the new graph,
+\[
+  g'(s)=\frac{f'_j(t)-\tan\vartheta}{1+f'_j(t)\tan\vartheta},
+  \qquad
+  \frac{dt}{ds}=(\cos\vartheta+f'_j(t)\sin\vartheta)^{-1}.
+\]
+The second expression has absolute value less than \(1.001\).
+The fractional linear map in the first expression has derivative
+at most \(1.001\) on \([-1/10,1/10]\), using
+\(|\tan\vartheta|<1/5000\). Denote by \(A_-(x)\) and \(A_+(y)\)
+the mean fitted slopes on \([b_j-ex,b_j]\) and
+\([b_j,b_j+ey]\), respectively, for \(0<x,y<\Delta/e\).
+Between any two points in those intervals the distance in the
+old tangent is at most \(1.001e(x+y)\). By chaining subintervals
+of old length at most \(2e\), and then averaging their slope
+differences,
+\[
+ |A_-(x)-A_+(y)|\le 1.001D_j(1+.501(x+y)).
+\]
+For Lipschitz graphs this argument can use only Lebesgue points
+of the old slope, subdividing into intervals with strict length
+less than \(2e\). Take the limit for the exceptional distances
+where the upper bound is an integer.
+
+The signed physical strip heights on the two fibers are
+\(-ex A_-(x)\) and \(ey A_+(y)\). After division by \(e\), the
+product of the two unsigned strip lengths, restricted to pairs
+with the same transfer arrow, is exactly
+\[
+ xy[-A_-(x)A_+(y)]_+
+          \le\tfrac14 xy(A_-(x)-A_+(y))^2.
+\]
+Use the kernel in (MG1) and \(w_p\le1\), and bound the normal
+Gaussian exponential by one. The label dot product on a
+same-arrow pair is two, and the quadratic expansion counts
+both endpoint orders. The full positive cross loss in this
+collar is therefore at most
+\[
+ \frac{e^2 C_e}{2\pi b_0^2}
+ \iint_{(0,\Delta/e)^2}
+     xy e^{-(x+y)^2/(2b_0^2)}
+             (A_-(x)-A_+(y))^2\,dx\,dy.
+\]
+Here \(C_e=(2\pi r)^{-1}\) and \(b_0^2=a_0^2/r\),
+\(a_0^2=(1+r)/2\). For the numerical bound extend the integral
+to the positive quadrant. With \(z=x+y\) its moment factor
+becomes
+\[
+ \tfrac16\int_0^\infty z^3 (1+.501z)^2
+                    e^{-z^2/(2b_0^2)}\,dz .
+\]
+This is at most \(1.34\), using \(b_0^2\le1.01\) and the
+moments \(2b_0^4,3\sqrt{\pi/2}b_0^5,8b_0^6\) in orders
+three, four and five. Since \(C_e/(2\pi b_0^2)<.026\),
+the coefficient is at most \(1.34(.026)(1.001)^2<1/20\).
+Cross pairs on different rays or with an endpoint outside
+the collar still satisfy the distance estimates of (MG2).
+The latter assertion uses \(|s-t|\ge\Delta\) for a pair on
+opposite sides of the hard section with one endpoint
+outside its collar. These facts give (MG8) by the same
+quadratic expansion.
+
+In the high-profile branch all the terms of (MR5) used in
+(MG2) are unchanged. Its coefficient \(k/100\) on \(M_\circ\)
+was dropped there. Even with the allowed rotation gauge
+\(\mathfrak g^2\le M_\circ/6000\), its associated extra loss
+\(30k\mathfrak g^2\) leaves \(kM_\circ/200\). The coefficient
+in (MG7) similarly remains after the other terms are accounted
+for. The two displayed absorption tests leave positive reserve
+in each of their stated cases.
+
+An explicit \(D_j\) comes from (AF17) or (AF23) when a price
+tie admits a Lipschitz binary graph extension of slope
+\(\Lambda\le1/100\) and forcing bounds \(\epsilon_1,\epsilon_0\)
+in the convention of those statements. If the forcing interval
+in noise coordinates extends \(L\ge4\Delta/e\) on either side
+of the crossing, apply (AF23) to the old graph centered at its
+crossing. Only the part within \(2\Delta/e\) of zero is needed
+for the slope estimate on the paired points. It gives
+\[
+ D_j=46\left[
+ \frac{\Lambda}{1+L/2}
+ +\frac{\min((1+L)\epsilon_1,\epsilon_1+2\epsilon_0)}{\phi(0)}
+ \right]
+\]
+for the proof above. The same proof allows distinct collars
+and forcing data on the three rays. This use of (AF23)
+requires lower bounds on the observed binary graph window
+and its agreement radius in the score comparison. It does
+not infer them from the global sheet topology.
+
+The sign-free estimate remains conditional. For actual
+maximizers (CB1)–(CB5) furnish quantitative collars at a
+regret-dependent radius. As stated they do not put those
+collars in the section interval of (MG3), or establish the
+confinement and gauge of the same fitted pose. A bound on
+\(D_j\) independent of \(p,J_{\rm ph},M_\circ\) also cannot
+give relative absorption uniformly as all these quantities
+tend to zero. This last distinction persists even if a
+coarse collar is supplied at the correct radius.
+
+### Hard sections in the observed collar
+
+The same bound (MG8) holds if the observed binary graph in (MG3)
+is available only on \(|t_j-B_j|\le\Delta\), with the same normal
+window, height at \(B_j\), slope and oscillation bounds. Fit the
+pose by (MG3) and make the hard sections at the old coordinates
+\(t_j=B_j\). Keep the profile and gauge hypotheses on the exterior
+parts of this split. In particular any use of (MG7) requires its
+Lipschitz bound for the actual sorted outer thresholds.
+
+The new reference line in the old coordinates is
+\(u_j=h_j+\tan\vartheta(t_j-B_j)\). Outside the small core
+the proof of (MG3) puts every defect in both the old cone of
+aperture \(1/16\) and its new cone of aperture \(1/8\), with the
+same incident labels. For \(t_j\ge B_j\) the new tangent is at
+least \(.99 B_j>q/2\). For \(t_j<B_j\) the defect's distance
+from \(p\) is at most \(B_j\sqrt{1+1/256}+3H<q\).
+Thus the split has the support properties used in (MG2).
+
+In the observed collar all defects are between the actual graph
+and the new reference line. Their signed heights vanish at
+\(t_j=B_j\). Apply the strip proof of (MG8) directly in these
+old orthonormal coordinates, with slopes \(f'_j-\tan\vartheta\).
+The old slope oscillation controls differences of mean slopes
+without the change-of-coordinates factors. The pointwise bound on
+the midpoint weight remains \(w_p\le1\) in these coordinates.
+If a same-ray pair crosses the section and lies outside that
+collar at either endpoint, the old tangent separation is at least
+\(\Delta\), so the far-pair bound still applies. Distinct rays and
+the inner core have the same separation as in (MG2). This proves
+(MG8) for the shortened graph requirement. It permits using a
+section at an observed crossing without asking the graph to
+extend by the height of that crossing. A common observed collar,
+the confinement, and the relative absorption of the positive
+cross term remain necessary for this application.

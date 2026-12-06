@@ -644,6 +644,11 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | PIS-THREE-CELL-D900-WIDTH-AWARE-ANNULAR-SWITCH-0922 | proved | Score-order exclusion margin | The exact .79 width fixture, every r in [.892,.922]. | lower: .0068 |  |
 | PIS-THREE-CELL-D900-FOUR-FIFTHS-LINKED-COLLAR-0922 | proved | Logarithmic measure of linked mixed radii | The centered four-fifths companion condition on [.892,.922]. | upper: 4.77 |  |
 | PIS-THREE-CELL-NEAR-ONE-OPPOSITE-ARROW-SEAM-POSE | proved | Signed-seam simplex deficit | The fitted pose, profile and local arrow hypotheses of MG2. | lower: 8e-6 e \|p\|^2 + (2/5) J_ph + 1e-11 (1-r) L_out |  |
+| PIS-THREE-CELL-JOINT-POLAR-INTERPOLATION-0920 | proved | Absolute energy or integrated winner error | The stated finite polar moments on [.892,.920]. | upper: 10^-6 |  |
+| PIS-THREE-CELL-JOINT-POLAR-INTERPOLATION-0920 | proved | Absolute deficit-derivative error | The same polar moments on [.892,.920]. | upper: 10^-4 |  |
+| PIS-THREE-CELL-MIXED-VARIABLE-EQUAL-PAIR-0920 | proved | Full family weighted operator cap | Variable small width in [.24965,.24985] over [.892,.920]. | upper: .997350 |  |
+| PIS-THREE-CELL-MIXED-VARIABLE-EQUAL-PAIR-0920 | proved | Fixed-palette weighted operator cap | A single common c in [.220,.221] at .920. | upper: .998084 |  |
+| PIS-THREE-CELL-NEAR-ONE-QUADRATIC-SLOPE-SEAM | proved | Same-arrow seam debit | Fitted binary seam hypotheses, e<=10^-60. | upper: e^2 sum(D_j^2)/20 |  |
 | JAC-CUBIC-CUBE-ZERO-SHARP29 | proved | least witness dimension | Least dimension of a rational homogeneous cubic map H with exact Jacobian nilpotency index 3 such that I-H is a polynomial automorphism and its inverse has degree 29 | upper: 195 |  |
 | JAC-PLANE-SIX-SHEET-SMOOTH-EXCEPTIONAL-FOLD-DEGREE48 | proved | exceptional-polar-fold-transverse-polynomial-degree | actual complex six-sheet plane Keller pair with a sole transposition branch and an exceptional (2,1,5) fold in its original normalized (a,b) chart | lower: 48 |  |
 | JAC-PLANE-SIX-SHEET-IMMERSED-TRANSPOSITION-FOLD-DEGREE54 | proved | exceptional-polar-fold-transverse-polynomial-degree | actual complex six-sheet plane Keller pair with an immersed sole transposition branch and an exceptional (2,1,5) fold in its original normalized (a,b) chart | lower: 54 |  |

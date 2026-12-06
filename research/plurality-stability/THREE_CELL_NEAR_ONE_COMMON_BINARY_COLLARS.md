@@ -19,7 +19,7 @@ fixed centered labeled simplex used for the regret. Take
  \ell=\max\{L_1^{1/3}+\sigma\sqrt{24\log(1/\sigma)},\sigma^{1/3}\}
         \le 10^{-21},\qquad R=5\cdot10^6\ell.
 \]
-Let \(K=10^{19}\), \(w=4R+2\ell\), and
+Choose \(5\cdot10^{11}\le K\le10^{19}\), set \(w=4R+2\ell\), and take
 \[
                     b=\sigma^{11/12}/3000 .
 \]
@@ -65,49 +65,68 @@ points therefore have \(|N-n|>1/20\).
 
 ### Ordered-pair cost of a long bad branch
 
-At any of those branch points \(y\), put \(\delta=|N(y)-n|>1/20\)
-and \(v=(N(y)-n)/\delta\). Then \(N(y)\cdot v=\delta/2\) and
-\(n\cdot v=-\delta/2\).
+Write \(\alpha\) for the threshold defining a bad tie, initially
+\(1/10\). The test below needs the deviation
+\(\delta=|N(y)-n|\ge\alpha/2\) at its center \(y\) on the branch,
+and \(\epsilon_N\le\alpha/1000\). Both bounds hold here.
+They will also hold under the smaller-slope guards below.
 
-First use (LC3) in the coordinates at \(y\) with normal \(N(y)\).
-Every active tie in the square of half-width \(\sigma/4\) has
-normal within \(\epsilon_N\) of \(N(y)\). This holds for other arcs
-as well, since the entire square lies within distance \(\sigma\)
-of \(y\), and every point concerned remains inside the observation
-ball for (LC3) about \(q\). The graph through \(y\) has slope
-at most \(2\epsilon_N\) up to each tangent side of the square.
-The slope bound prevents an exit at a normal side, while (LC1)
-gives continuation at any interior endpoint. Any other active
-crossing of the same normal fiber would have the same orientation,
-which contradicts alternation because there are only two phases.
-Consequently the square is exactly binary above and below that
-graph, with graph heights of magnitude at most \(\epsilon_N\sigma/2\).
+Use (LC3) in the coordinates at \(y\) with normal \(N(y)\).
+Every active tie in the square of half-width \(\sigma/2\) has
+normal within \(\epsilon_N\) of \(N(y)\). Indeed the square is
+within distance \(\sigma\) of \(y\), and lies in the inner
+comparison ball \(B_{R/2-\sigma}(q)\) about the initial bad tie,
+since \(b<R/8\) and \(R\ge8\sigma\). The graph through \(y\) has
+slope at most \(2\epsilon_N\) up to each tangent side of the
+square. The slope bound prevents an exit at a normal side, while
+(LC1) gives continuation at any interior endpoint. Any other
+active crossing of the same normal fiber would have the same
+orientation, which contradicts alternation because there are only
+two phases. The square is therefore exactly binary above and
+below that graph, whose heights have magnitude at most
+\(\epsilon_N\sigma\).
 
-Use balls of radius \(\delta\sigma/64\) centered at
-\(y\pm(\sigma/8)v\). Both balls lie within the square, and their
-signed actual-normal projections have magnitude at least
-\(3\delta\sigma/64>\epsilon_N\sigma/2\) with opposite signs.
-Thus they carry opposite actual labels. Their reference normal
-ordering is reversed, by the same projection calculation using
-\(n\cdot v=-\delta/2\). The matching signed term in (NCW2) has
-the wrong sign. The support disjointness of the cutoffs and the
-other tags' contrast factors at most \(1/2\) give signed residual
-at least \(1/2\) on their product, in both endpoint orders.
-
-Each ball is within \(5\sigma/32\) of \(y\). The joint density
-on their product is greater than \(1/(64\sigma^2)\), since the
-points lie in \(B_{1/2}\), their separation is at most \(5\sigma/16\),
-and \(|Y-rX|\le\sigma/2\). Their radii exceed \(\sigma/1280\).
-Counting both orders, each test therefore charges more than
-\(10^{-14}\sigma^2\) to the nonnegative residual \(\mathcal E\)
-of (LR1).
-Along the arclength \(b\) piece, take test centers spaced \(\sigma\)
-in arclength. The tangent projection bound gives separation greater
-than \(99\sigma/100\), so the test supports are disjoint. Since
-\(b/\sigma\ge2\), there are at least \(b/(2\sigma)\) of the tests.
-The total cost per bad starting tie is greater than
+Choose the displacement \(z=Y-X\) with length between
+\(\sigma/4\) and \(\sigma/2\) and angle at most \(\delta/4\)
+from \(v=(N(y)-n)/\delta\). Since \(N(y)\cdot v=\delta/2\)
+and \(n\cdot v=-\delta/2\), this gives
 \[
-                  10^{-14}\sigma b/2.                        \tag{CB2}
+             N(y)\cdot z\ge \delta|z|/4,\qquad
+             n\cdot z\le-\delta|z|/4 .
+\]
+Choose the two endpoints' midpoint within tangential distance
+\(\sigma/4\) and normal distance \(\delta\sigma/64\) of \(y\)
+in the coordinates with normal \(N(y)\). The endpoints belong
+to the local square. Their normal projections about \(y\) have
+opposite signs and magnitude at least \(\delta\sigma/64>
+\epsilon_N\sigma\). They therefore carry opposite actual labels,
+in the reverse order of the reference normal projection. The reference cutoffs in (NCW2) have disjoint support. If the
+matching term is active, it has the wrong sign. If a different
+term is active, its contrast factor is at most \(1/2\).
+In both cases the signed residual is at least \(1/2\).
+
+The midpoint rectangle has area \(\delta\sigma^2/64\), and the
+displacement sector has area \(3\delta\sigma^2/64\).
+The change from the midpoint and displacement to the two
+endpoints has absolute Jacobian one. For each such ordered
+pair the joint density exceeds \(1/(64\sigma^2)\).
+Indeed the endpoints lie in \(B_{1/2}\) and
+\(|Y-rX|\le\sigma/2+(1-r)/2\le.52\sigma\).
+The density bound follows from
+\((2\pi)^2<40\) and
+\(\exp[-(1/8+.52^2/2)]>.73\).
+Counting both endpoint orders, each test therefore charges more
+than \(3\delta^2\sigma^2/2^{18}\), hence more than
+\(2\cdot10^{-6}\alpha^2\sigma^2\), to \(\mathcal E\).
+
+Along the arclength \(b\) piece, take test centers spaced
+\(\sigma\) in arclength. The tangent projection bound gives
+separation greater than \(99\sigma/100\), so their midpoint
+rectangles are disjoint: each lies within \(.26\sigma\) of its
+center. Since \(b/\sigma\ge2\), there are at least \(b/(2\sigma)\)
+of the tests. The total cost per bad starting tie is greater than
+\[
+          10^{-6}\alpha^2\sigma b.                             \tag{CB2}
 \]
 All endpoint tangent coordinates of these tests lie within \(2b\)
 of the starting tie's tangent coordinate.
@@ -122,12 +141,12 @@ The endpoint supports of tests from distinct chosen ties of one ray
 are disjoint because each has tangent extent at most \(2b\).
 Together (CB2) and (LR1) bound the number \(N\) per ray by
 \[
-                       N b\le2.2\cdot10^{16}\ell .
+                       N b\le1.1\cdot10^8\alpha^{-2}\ell .
 \]
 Remove the closed \(6b\)-neighborhoods of all selected coordinates
 of all three rays, and the \(b\)-neighborhoods of the two ends of the
 original tangent interval. The excluded length is at most
-\(7.92\cdot10^{17}\ell+2b<K\ell\). Any remaining \(s_0\) gives
+\(3.96\cdot10^9\alpha^{-2}\ell+2b<K\ell\). Any remaining \(s_0\) gives
 an entire interval \((s_0-b,s_0+b)\) with no bad active tie.
 
 Every regular active tie in (CB1) now has \(N\cdot n>199/200\)
@@ -171,13 +190,11 @@ tripod within a small absolute noise-coordinate tolerance.
 
 For a prescribed threshold \(\alpha\in[1/200,1/10]\), the same
 proof works with bad ties defined by \(|N-n|\ge\alpha\),
-\(K=10^{15}\alpha^{-4}\), and \(\ell\le1/(100K)\).
+\(K\ge5\cdot10^9\alpha^{-2}\), and \(\ell\le1/(100K)\).
 The arc normal variation stays below \(1/500\le\alpha/2\),
-so each branch test has \(\delta\ge\alpha/2\). Its two balls now
-have radii at least \(\alpha\sigma/128\) and its cost exceeds
-\(10^{-10}\alpha^4\sigma^2\), because \(9/(64\cdot128^4)>10^{-10}\).
-The total excluded length over the three rays is at most
-\(7.92\cdot10^{13}\alpha^{-4}\ell+2b<K\ell\).
+and \(\epsilon_N\le\alpha/1000\) holds throughout this range.
+Thus (CB2) gives the same excluded-length estimate
+\(3.96\cdot10^9\alpha^{-2}\ell+2b<K\ell\).
 The tangent slope in the reference ray coordinates is at most
 \(\alpha/(1-\alpha^2/2)\). In particular \(\alpha=1/200\)
 gives slope less than \(1/100\), as used in the inverse-radius
@@ -227,7 +244,7 @@ without first estimating each extrapolated line offset. Retain the
 right-contact and \(\ell\) hypotheses, now with any
 \(0<\alpha\le1/10\) and with
 \[
- K=10^{15}\alpha^{-4},\qquad \ell\le1/(100K),\qquad
+ K\ge5\cdot10^9\alpha^{-2},\qquad \ell\le1/(100K),\qquad
  \sigma\le\min\{10^{-120},(\alpha/10^6)^{12}\},\qquad
  b_\alpha=\alpha\sigma^{11/12}/30 .
 \]
@@ -235,11 +252,11 @@ Repeat the circular selection with \(b_\alpha\) in place of \(b\).
 In the initial branch argument its angular variation is at most
 \(\alpha/10+3\sigma^{1/12}<\alpha/2\), and
 \(b_\alpha/\sigma\ge10^6/30\). The normal boxes in the pair
-tests use the same \(\epsilon_N\le 3\sigma^{1/12}\), now at most
-\(3\alpha/10^6\), so their two ball assignments still follow
-for \(\delta\ge\alpha/2\). The charges, excluded fraction, and
-slope bound with this \(\alpha\) are the same as before. In
-particular some \(s_0\in[K\ell,2K\ell]\) has three full binary
+tests use \(\epsilon_N\le3\sigma^{1/12}\le3\alpha/10^6\).
+The midpoint and displacement test therefore applies with
+\(\delta\ge\alpha/2\), giving the charge in (CB2) and the same
+excluded-length and slope bounds. Some \(s_0\in[K\ell,2K\ell]\)
+has three full binary
 graphs on \(s_0-b_\alpha<|x|<s_0+b_\alpha\).
 
 Let \(t_i\) be the three outgoing reference ray directions and
@@ -258,7 +275,7 @@ Write \(c_i=n_i'\cdot q_i\) and set
 The identities \(n_i'\cdot n_j'=-1/2\) for distinct indices
 give \(n_i'\cdot p=c_i\). Also
 \(|\vartheta|\le2w/s_0\), \(|c_i|\le3w\), and \(|p|\le6w\).
-Since \(w/s_0<3\cdot10^{-8}\alpha^4\), the angles satisfy
+Since \(w/s_0<.0041\alpha^2\), the angles satisfy
 \(|\vartheta|<\alpha/100\), the apex satisfies \(|p|<s_0/8\),
 and each \(q_i-p\) points along the outgoing direction \(t_i'\).
 The resulting regular tripod \(Y\) has all three specified
@@ -331,7 +348,10 @@ is at most \(\alpha/100+\epsilon<\alpha/2\), and
 \(b_\alpha/\ell=\alpha\sigma^{3/4}/(100\,80^{1/4}\sqrt{\ell})\)
 and \(\ell\ge\sigma^{2/5}\).
 These inequalities give all the branch, pair-test and packing
-guards of (CB4) with the new \(b_\alpha\).
+guards of (CB4) with the new \(b_\alpha\). They also give the
+longitudinal version (CB1) with this same \(b_\alpha\) and
+slope at most \(\alpha/(1-\alpha^2/2)\), by selecting the bad
+tangent coordinates in place of the bad radii.
 The interpolation and finite weighted taper continue to apply
 under \(eW\le b_\alpha/2\) and \(3\alpha W\le1/10\).
 For a fixed \(\alpha\), its available shell half-width in
@@ -363,7 +383,7 @@ The common observation collar has physical tangent length
 The isolated clean sections of (LR2) and the separate local
 graph pieces of (LC8) are replaced here by a full common interval
 of clean sections with a slope bound in the fixed simplex frame.
-The enlargement of the search annulus requires the smaller
+The search annulus permits \(K=5\cdot10^9\alpha^{-2}\) under the
 explicit guard on the coarse scale \(\ell\). The common pose
 in (CB4) fits the crossings on a narrower shell without
 extrapolating the individual affine poses of (CB3).
