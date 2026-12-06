@@ -214,3 +214,318 @@ are outside the scope of this obstruction.
 
 [Directed obstruction](check_three_cell_signed_two_mode_no_go_995.py)
 · [Exact .995 fixture](three_cell_signed_two_mode_no_go_995.json)
+
+## Shape constraints from actual directed angular shifts
+
+This note concerns the fixed balanced profile in
+[three_cell_signed_two_mode_no_go_995.json](three_cell_signed_two_mode_no_go_995.json)
+at \(\rho=199/200\). The comparison applies to arbitrary measurable
+angular slices. Its numerical consequence is an obstruction to a
+specified transport extraction, with an ordinary consecutive-arc trial.
+
+### Actual binary self curvature
+
+Parametrize the circle by turns with normalized Haar measure. For a set
+\(F\) of width \(p\), write \(F_s=F+s\),
+\(h=\min(p,1-p)\), and let \(A_F\) denote any arc of width \(p\).
+For \(s\in[0,1/2]\), set
+\[
+E_F(s)=|F\setminus F_s|-\min(s,h),\qquad
+G_F(s)=\int_0^s E_F(t)\,dt .
+\]
+Circular rearrangement for the angular box kernel
+\(1_{\{\operatorname{dist}\le s\}}\) yields \(G_F(s)\ge0\), since the
+deficit for the matching arc is \(2G_F(s)\). If \(h=0\) the set is
+constant and all deficits vanish.
+
+The directed triangle inequality implies subadditivity of
+\(|F\setminus F_s|\) for real lifts of shifts. For \(0<s\le h\) its arc
+baseline is linear, so
+\(E_F(s)\le E_F(t)+E_F(s-t)\) for \(0\le t\le s\). Averaging \(t\) gives
+\[
+E_F(s)\le 2G_F(s)/s,\qquad
+\left(G_F(s)/s^2\right)'\le0
+\quad(0<s<h).
+\tag{ST1}
+\]
+For \(s\ge h\), the maximum possible directed miss is \(h\) and its
+arc benchmark is exactly \(h\), so \(G_F\) is nonincreasing there.
+Thus \(G_F(s)/\min(s,h)^2\) is nonincreasing on the entire half-circle.
+
+For \(a>0\), define \(k_a(s)=e^{a\cos(2\pi s)}\),
+\(w_1(s)=2\pi\sin(2\pi s)\), and
+\(\varphi_a(s)=a e^{a\cos(2\pi s)}\) so \(-k'_a=w_1\varphi_a\).
+Write \(L_a(F,G)\) for the aligned-arc minus actual angular pairing
+at \(k_a\) and \(\Delta_1(F,G)\) for the same deficit at \(\cos(2\pi s)\).
+The layer-cake identities are
+\[
+L_a(F,F)=2\int_0^{1/2} w_1(s)\varphi_a(s)G_F(s)\,ds,
+\qquad
+\Delta_1(F,F)=2\int_0^{1/2} w_1(s)G_F(s)\,ds.
+\]
+Use the nonnegative covariance of the two decreasing functions
+\(\varphi_a\) and \(G_F(s)/\min(s,h)^2\) under the measure with density
+\(w_1(s)\min(s,h)^2\) to obtain
+\[
+L_a(F,F)\ge
+\frac{\int_0^{1/2} w_1(s)\varphi_a(s)\min(s,h)^2\,ds}
+     {\int_0^{1/2} w_1(s)\min(s,h)^2\,ds}\,\Delta_1(F,F).
+\tag{ST2}
+\]
+All integrands are measurable and the weighted products are integrable.
+For fixed \(h>0\), the numerator is asymptotic to \(e^a/(2\pi^2a)\)
+as \(a\to\infty\), by the quadratic expansion at zero. For example, set
+\(u=s\sqrt a\), dominate \(e^{a(\cos(2\pi s)-1)}\) by a Gaussian on
+\([0,1/2]\), and use
+\(a^{3/2}w_1(u/\sqrt a)\min(u/\sqrt a,h)^2\to4\pi^2u^3\).
+Thus the factor in (ST2) is of order \(e^a/a\).
+This is a self-pair statement about the same actual angular set.
+
+### Transport between actual binary slices
+
+Let \(F,G\) have widths \(p\le q\), put
+\[
+\ell=(q-p)/2,\qquad h=\min(p+q,2-p-q)/2,\qquad b(s)=\min(s,h)-\ell
+\quad(s\ge\ell),
+\]
+and suppose \(h>\ell\). The aligned miss
+\(m_*(s)=|A_F\setminus(A_G+s)|\) is zero for \(s\le\ell\), equals
+\(s-\ell\) for \(\ell\le s\le h\), and is constant \(h-\ell\) thereafter.
+This follows by subtracting the short-arc overlap for \(p+q\le1\) or
+using complements for \(p+q>1\).
+Evenize the actual miss
+\[
+m_{F,G}(s)=\bigl(|F\setminus(G+s)|+|F\setminus(G-s)|\bigr)/2
+\]
+and set \(E_{F,G}=m_{F,G}-m_*\), \(G_{F,G}(s)=\int_0^s E_{F,G}(v)\,dv\).
+Circular rearrangement gives \(G_{F,G}\ge0\) and its angular box loss
+is \(2G_{F,G}\). The pointwise maximum of the actual miss is
+\(\min(p,1-q)=h-\ell\), so \(G_{F,G}\) is nonincreasing after \(h\).
+If \(h=\ell\) then \(p=0\) or \(q=1\) and both angular deficits vanish.
+
+For any signed shifts \(\theta,\tau\), use the inclusion
+\[
+F\setminus(G+\theta+\tau)
+  \subset (F\setminus(G+\theta))
+    \cup \bigl((G+\theta)\setminus(G+\theta+\tau)\bigr).
+\]
+There is also a version that first moves \(F\) by \(\tau\), leaving the
+second miss unchanged by common translation. Applying the same
+bounds to negative shifts and subtracting the linear arc baselines gives
+\[
+E_{F,G}(\ell+t+s)\le E_{F,G}(\ell+t)+E_H(s),
+\qquad t,s\ge0,\quad t+s\le h-\ell,\quad H\in\{F,G\}.
+\tag{ST3}
+\]
+Indeed \(h-\ell=\min(p,1-q)\le\min(p,1-p,q,1-q)\), so the self
+baseline in this interval is \(s\). Integrate (ST3) over every split
+\(u=t+s\) to get
+\[
+E_{F,G}(\ell+u)\le
+\frac{G_{F,G}(\ell+u)-G_{F,G}(\ell)+G_H(u)}{u}.
+\tag{ST4}
+\]
+For \(R(s)=G_{F,G}(s)/b(s)\), (ST4) and tail monotonicity imply
+\[
+R(v)-R(u)\le
+\int_{\min(u,h)-\ell}^{\min(v,h)-\ell}\frac{G_H(s)}{s^2}\,ds
+\qquad (\ell<u<v\le1/2).
+\tag{ST5}
+\]
+Dropping \(-G_{F,G}(\ell)/s^2\) in the derivative of \(R\) is allowed
+since the arc rearrangement inequality gives \(G_{F,G}(\ell)\ge0\).
+No equality of the sets or unproved triangle inequality for their
+rearrangement losses is used.
+
+Fix \(0<\eta<h-\ell\), set \(y=\ell+\eta\), and define
+\[
+d\mu(s)=b(s)w_1(s)1_{[y,\,1/2]}(s)\,ds,\qquad
+W_\eta=\frac{\int\varphi_a\,d\mu}{\int d\mu},
+\quad
+A(z)=\int_y^z(\varphi_a-W_\eta)\,d\mu .
+\]
+Since \(\varphi_a\) is nonincreasing, \(A(z)\ge0\) and
+\(\varphi_a(s)\ge W_\eta\) for \(s\le y\). For any integrable \(R\)
+with bounded support away from \(\ell\), write \(M=\int d\mu\) and use
+\[
+\int(\varphi_a-W_\eta)R\,d\mu
+ =\frac1M\int_{u<v}
+ (\varphi_a(u)-\varphi_a(v))(R(u)-R(v))\,d\mu(u)d\mu(v).
+\]
+Using (ST5) and reversing the integrals yields
+\[
+\boxed{L_a(F,G)\ge
+W_\eta\Delta_1(F,G)
+ -2\int_\eta^{h-\ell}\frac{G_H(s)}{s^2} A(\ell+s)\,ds .}
+\tag{ST6}
+\]
+In fact the integral over \(u<z<v\) of
+\((\varphi_a(u)-\varphi_a(v))\,d\mu(u)d\mu(v)/M\) is \(A(z)\), and
+the omitted part before \(y\) has favorable sign. The identity
+\(\Delta_1(F,G)=2\int w_1G_{F,G}\), and similarly for \(L_a\),
+supplies the factor two. For any auxiliary concentration \(c>0\),
+one can pay the debit using
+\[
+\sup_{\eta\le s\le h-\ell}
+ \frac{A(\ell+s)}{s^2 w_1(s)\varphi_c(s)}\,L_c(H,H)
+\]
+when this supremum is finite. At the endpoint \(h-\ell=1/2\),
+this ratio can be read by a limit, since \(A(1/2)=0\).
+The self-loss budget must be proved from available angular pair losses
+before using (ST6) in an integrated norm argument.
+
+### Directed ceiling of the ideal first-mode route at .995
+
+To assess this mechanism, forgive all self charges and allow
+\(\eta=0\), the largest possible weight in (ST6) because only positive
+early mass is restored and \(\varphi_a\) is decreasing. Integration by
+parts gives its explicit value
+\[
+W_0(a,\ell,h)=
+\frac{\int_\ell^h(e^{a\cos(2\pi s)}-e^{-a})\,ds}
+ {h-\ell+(\sin(2\pi h)-\sin(2\pi\ell))/(2\pi)} .
+\tag{ST7}
+\]
+This hypothetical ceiling is for the single first-mode route (ST6),
+including optimally choosing the cutoff and bounding the weighted
+first-mode loss using any legitimate structural constraints.
+
+For the .995 fixture archived with the earlier [signed two-mode obstruction](THREE_CELL_SIGNED_TWO_MODE_NO_GO_995.md), write circular widths as \((x_i,b_i,b_i)\) on annulus
+\(i\), with \(b_i=(1-x_i)/2\). Choose the ordinary consecutive-arc
+partition at every radius with common center for label 1 and spectator
+centers at \(\pm(1+x_i)/4\) turns. The first-mode loss for the leading
+label is identically zero. The two spectator first-mode losses for the
+ordered pair \(i,j\) add up to
+\[
+4\frac{\sin(\pi b_i)\sin(\pi b_j)}{\pi^2}
+ \sin^2\bigl(\pi(x_i-x_j)/4\bigr).
+\]
+Every coefficient is nonnegative. Minimizing the proposed weighted
+first-mode loss over all ordinary assignments can only lower this trial
+value.
+
+The checker evaluates a rigorous upper for the trial by splitting every
+finite radial annulus at its midpoint in \(t=|x|^2/2\). For a radial
+rectangle \(I\times J\), use the kernel
+\[
+d^{-1}\exp\left(-\frac{t+u}{d}+
+   \frac{2\rho z\sqrt{tu}}{d}\right),\qquad d=1-\rho^2 ,
+\]
+against \(dt\,du\), since the radial Gaussian density is already
+absorbed. For angular secants partition \([\ell,h]\) at fractions
+\(j^2/16^2\). Convexity of \(e^{az}\) gives the chord upper in \(z\)
+on each interval. Integrate its weights against \(ds\) using the exact
+average of \(z=\cos(2\pi s)\). For \(z\ge0\), the two radial product
+upper estimates are from
+\[
+2\sqrt{tu}\le t+u-\operatorname{dist}(\sqrt I,\sqrt J)^2,\qquad
+2\sqrt{tu}\le ct+u/c \quad(c>0).
+\]
+The second is used for finite rectangles and \(c\) is the square root
+of the ratio of radial midpoint coordinates. For \(z<0\), use either
+\(e^{2\rho z\sqrt{tu}/d}\le1\) or the bound
+\(2\sqrt{tu}\ge t+u-\operatorname{diam}(\sqrt I\cup\sqrt J)^2\)
+for finite rectangles. For subtracting the constant-in-angle \(e^{-a}\)
+use the first positive-\(z\) product estimate for \(2\sqrt{tu}\),
+which gives a lower radial integral when \(z=-1\).
+All product integrals are exact elementary exponential formulas with
+directed Arb arithmetic. The infinite radial tail belongs to the last
+rectangle and is included.
+
+Replay from the canonical checkout:
+~~~sh
+.venv/bin/python -Bu research/plurality-stability/check_three_cell_box_shape_transport_995.py
+~~~
+The upper expression before one-sided rounding is enclosed as
+\(0.0000741148113156517357\) with radius below \(7\cdot10^{-30}\);
+the checker claims only \(<7.43\cdot10^{-5}\), over 47,438 radial pairs.
+[The directed checker](check_three_cell_box_shape_transport_995.py) reads the exact fixture.
+The earlier directed aligned excess is \(>7.52277205616\cdot10^{-5}\).
+Thus this ideal single first-mode transport extraction cannot pay the
+fixture's aligned excess even with no debit for the actual self losses.
+The ceiling concerns this particular transport coefficient. Additional
+compatibility charges require separate bounds and a compatible allocation.
+
+A floating-point test of a stronger sampled cumulative two-mode
+minorant assuming free monotonicity of \(R\) gave
+\(7.18317\cdot10^{-5}\), still below that excess. The resulting degree-two comparison remains numerical. The
+true Bessel first harmonic loss of the same ordinary trial was
+\(1.30383027\cdot10^{-4}\), and the entire true loss was
+\(2.07256738\cdot10^{-4}\). Those are floating-point trial energies
+of this one assignment.
+The gap points to the need for a sharper inequality tying specific
+early box shape or transferable self loss to a common three-label
+assignment.
+
+### Three-way joint early anchor for equal-pair widths
+
+For \(F=(F_1,F_2,F_3)\) and \(G=(G_1,G_2,G_3)\) ordinary angular
+assignments with width vectors
+\((x,(1-x)/2,(1-x)/2)\) and \((y,(1-y)/2,(1-y)/2)\), respectively,
+assume \(0\le y\le x\le1/2\). Put \(\ell=(x-y)/4\).
+The spectators \(F_2,F_3\) are the narrower sets in their pair
+comparisons. For any \(0\le s\le\ell\), disjointness of \(G_2,G_3\)
+implies
+\[
+ |(F_2+s)\cap(F_3-s)|
+ \le |(F_2+s)\setminus G_2|+|(F_3-s)\setminus G_3|.
+\]
+Apply the same inequality with \(s\) replaced by \(-s\) and then
+average. The spectator cross arc baselines are zero on this interval.
+For \(N_j(t)=|F_j\setminus(F_j+t)|\), disjointness and
+\(F_1=(F_2\cup F_3)^c\) give
+\[
+ |F_2\cap(F_3+t)|+|F_3\cap(F_2+t)|=N_2(t)+N_3(t)-N_1(t).
+\]
+For \(0\le t\le2\ell\) the three self arc baselines are all \(t\):
+\(2\ell\le x/2\le x\) and \(2\ell\le1/4\le(1-x)/2\).
+Integration in \(s\) therefore gives the exact common anchor
+\[
+\boxed{G_{F_2,G_2}(\ell)+G_{F_3,G_3}(\ell)
+ \ge \frac{\ell^2}{2}
+ +\frac{G_{F_2}(2\ell)+G_{F_3}(2\ell)-G_{F_1}(2\ell)}{4}.}
+\tag{ST8}
+\]
+The bound is attained by the common-center consecutive arcs used above.
+The case \(\ell=0\) holds with every term zero.
+
+The proof of (ST6) can retain the dropped term from (ST4). With
+\(C_\eta=\int_\eta^{h-\ell}A(\ell+s)/s^2\,ds\) this adds
+\(2C_\eta G_{F,G}(\ell)\) to its right side. Substituting
+\(A'(z)=(\varphi_a(z)-W_\eta)b(z)w_1(z)\) on \([y,h]\)
+and integrating by parts, combine \(A(y)=A(1/2)=0\) and the
+constant value \(b(z)=h-\ell\) on the tail to obtain
+\[
+C_\eta=e^{a\cos(2\pi y)}-e^{-a}-W_\eta(1+\cos(2\pi y))\ge0 .
+\tag{ST9}
+\]
+Thus using the narrower spectator self in (ST6) for both labels,
+with \(A,W_\eta,C_\eta\) the common spectator coefficients, gives
+\[
+\begin{aligned}
+\sum_{j=2,3}L_a(F_j,G_j)\ \ge{}&
+ W_\eta\sum_{j=2,3}\Delta_1(F_j,G_j)+ C_\eta\ell^2\\
+ &+\frac{C_\eta}{2}
+    (G_{F_2}(2\ell)+G_{F_3}(2\ell)-G_{F_1}(2\ell))
+ -2\sum_{j=2,3}\int_\eta^{h-\ell}
+       \frac{G_{F_j}(s)}{s^2} A(\ell+s)\,ds .
+\end{aligned}
+\tag{ST10}
+\]
+For \(\eta=0\) the boundary term at \(s=0\) vanishes because
+\(A(\ell+s)=O(s^2)\). The truncated integrals converge as
+\(\eta\downarrow0\) for the actual sets because \(G_{F_j}(s)=O(s)\)
+near zero and the weights \(A(\ell+s)/s^2\) are bounded uniformly in
+that limit. The older ceiling on (ST7) concerns the unanchored term
+only.
+
+On the .995 fixture, numerical radial quadrature of
+\(C_0\ell^2\) adds about \(6.54446\cdot10^{-5}\) to the sampled
+\(7.17282\cdot10^{-5}\) from the ideal first-mode cap. The sum is
+about \(1.37173\cdot10^{-4}\), against the sampled aligned gain
+\(7.60308\cdot10^{-5}\). Choosing \(\eta=(h-\ell)/20\) gives a
+sampled sum about \(1.22693\cdot10^{-4}\).
+These are ideal sums that omit the new same-slice costs in (ST10).
+The numerical headroom identifies a concrete target for paying those
+costs. There is no certified gain comparison from (ST10) on the full
+fixture yet.

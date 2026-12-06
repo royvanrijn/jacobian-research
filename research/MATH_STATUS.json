@@ -42722,6 +42722,144 @@
           "replay_commands": [
             "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_local_variance_price_0920.py --audit-old"
           ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-ANNULUS-FRAGMENTED-COMPLEMENT-BAND-19-20",
+          "title": "The complete far D900 triangle through .950",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_BINARY_ANNULUS.md",
+          "scope": "For every balanced measurable width profile with first D900 moment in the stated far triangle, aligned-arc gain is strictly negative throughout [.892,.950], with deficit greater than .00095. The second radial probe and all other moments are unrestricted. A larger intersection of the two priced halfspaces has deficit greater than .00015 throughout [.920,.950].",
+          "verification_note": "Use the exact binary identity with the actual fragmented complement. Check the mode-zero through mode-seven weighted Laguerre rows and the finite radial tail. Exact low Fourier masses give a common width-triangle price. Directed secants and centered balance prices yield the .950 endpoint reserve and pay the stated same-profile joins.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_binary_annulus_0950.py",
+          "artifact_hash": "sha256:8d55a527ba25591af30b88d0aabfeb6cb9fe01866ae6198e18e6f152478eacef",
+          "evidence": [
+            "plurality-stability/three_cell_d900_binary_annulus_0950.json",
+            "plurality-stability/three_cell_d900_binary_annulus.json",
+            "plurality-stability/check_three_cell_d900_binary_annulus.py",
+            "plurality-stability/check_three_cell_d900_binary_cap.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_binary_annulus_0950.py --full-left"
+          ],
+          "bounds": [
+            {
+              "quantity": "Uniform aligned-arc deficit on the complete far D900 triangle",
+              "sense": "lower",
+              "expression": "19/20000",
+              "domain": "Every balanced measurable width profile with first D900 moment in the far triangle, [.892,.950]."
+            },
+            {
+              "quantity": "Uniform aligned-arc deficit on the common relaxed price region",
+              "sense": "lower",
+              "expression": "3/20000",
+              "domain": "Every balanced measurable width profile satisfying both relaxed endpoint halfspaces, [.920,.950]."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-CENTRAL-MIDDLE-WEST-ELLIPSOID-23-25",
+          "title": "A second complete central D900 ellipsoid",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_CENTRAL_RECENTERED_PRICE_0920.md",
+          "scope": "Every balanced measurable width profile with the first physical head in [.172,.201] times [.166,.196] and its ten-coordinate head in the stated second shifted Q-metric ellipsoid of radius .068 is strictly suboptimal throughout [.892,.920]. Exact balanced width laws have heads in the intersection with the earlier ellipsoid and strictly outside it.",
+          "verification_note": "An exact joint width price on refined radial support is combined with the nonnegative prices of all four first-rectangle facets. Directed arithmetic bounds the complete shifted ellipsoid, verifies the same-profile chord, and evaluates the two attained heads.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_central_middle_west_0920.py",
+          "artifact_hash": "sha256:1f4113b32b2d0ec3d409d4d13eca2ff2dbda7d91514c6f4bbadd6d8098861ea4",
+          "evidence": [
+            "plurality-stability/three_cell_d900_central_middle_west_0920.json.xz",
+            "plurality-stability/three_cell_d900_central_recentered_price_0920.json.xz",
+            "plurality-stability/three_cell_d900_central_template_hull_0920.json",
+            "plurality-stability/three_cell_d900_central_shared_caps_0920.json.xz",
+            "plurality-stability/three_cell_d900_angular_rank_one_0920.json"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_central_middle_west_0920.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Aligned-arc gain upper in the new central ellipsoid at .920",
+              "sense": "upper",
+              "expression": "-34549/100000000",
+              "domain": "Central first rectangle and the stated second shifted Q-metric head ball of radius .068."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-BOX-SHAPE-SPECTATOR-TRANSPORT-995",
+          "title": "Directed-miss transport and a joint early spectator anchor",
+          "canonical_source": "plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md",
+          "scope": "The directed-miss triangle inequality bounds the growth of the cumulative cross deficit in terms of actual same-slice box deficits. On the exact .995 width fixture the unanchored ideal first-mode weight of this method admits an ordinary trial loss below 7.43e-5, even before paying the same-slice debits. When two slices have equal-pair widths, disjointness of the wider spectators yields the stated sharp early anchor and signed self-debit inequality.",
+          "verification_note": "Integrate the directed-miss triangle inequality in the circular shift, use the covariance representation of the angular price, and retain the early term through a common three-label comparison. The directed ceiling is evaluated on one ordinary consecutive-arc trial. The augmented anchor purchase on the .995 fixture remains a numerical target.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_box_shape_transport_995.py",
+          "artifact_hash": "sha256:524e4c407993425e20510677ffb5245089169c0ceee241de37be3f4615da0432",
+          "evidence": [
+            "plurality-stability/three_cell_signed_two_mode_no_go_995.json",
+            "plurality-stability/check_three_cell_signed_two_mode_no_go_995.py",
+            "plurality-stability/check_three_cell_box_shape_two_mode_995.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_box_shape_transport_995.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Ordinary trial weighted first-mode loss for the ideal unanchored transport coefficient",
+              "sense": "upper",
+              "expression": "743/10000000",
+              "domain": "Consecutive arcs on the exact balanced .995 fixture using the maximal free-self ST7 coefficient."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-ANNULUS-SIGNED-KERNEL-RESIDUAL-BAND-97-100",
+          "title": "The complete far D900 triangle through .970",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_BINARY_ANNULUS.md",
+          "scope": "Every balanced measurable width profile with first D900 moment in the stated far triangle is strictly suboptimal for the aligned-arc comparison throughout [.892,.970], with deficit greater than .00038. No second-moment or angular restrictions are needed inside this triangle. Optimality for all radial moment regions remains open.",
+          "verification_note": "Retain centered finite kernel residuals of the contrast and the two defects against an exact annular reference. The applied Laguerre coefficients are evaluated by directed incomplete Gamma primitives. Exact volume removes the radial constant from the linear price. Directed support over all widths on each radial panel proves the .970 endpoint and an explicit simplex-value chord joins it to .950.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_binary_annulus_0970.py",
+          "artifact_hash": "sha256:5c7dca7914b9ee3621783a1e992837874f60bde9e9bcb0f85e1b658d4316c8ed",
+          "evidence": [
+            "plurality-stability/three_cell_d900_binary_annulus_0970.json.xz",
+            "plurality-stability/three_cell_d900_binary_annulus_0950.json",
+            "plurality-stability/check_three_cell_d900_binary_annulus_0950.py",
+            "plurality-stability/check_three_cell_d900_binary_cap.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_binary_annulus_0970.py --full-left"
+          ],
+          "bounds": [
+            {
+              "quantity": "Uniform aligned-arc deficit on the complete far D900 triangle",
+              "sense": "lower",
+              "expression": "19/50000",
+              "domain": "Every balanced measurable width profile with first D900 moment in the far triangle, [.892,.970]."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -606107,7 +606245,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_BINARY_ANNULUS.md",
-          "sha256": "73f1fa8a2f335159a51faacbbd6eb6b1431aae3802f5aa0c2915ce05357657a4",
+          "sha256": "d9b3663d6b538679d2d471d3801bddbf1aec4817ba046447766cf7c80dc608c2",
           "locator": "Exact binary first harmonic, directed support, interval join"
         }
       },
@@ -607258,7 +607396,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_CENTRAL_RECENTERED_PRICE_0920.md",
-          "sha256": "983e1c6b4463f9e23bbab5af59c730744adbf28576805fddfdb5a3aa5800769e",
+          "sha256": "4f9a05fbe9afa6c983eb5bbca5cf90db70011f366946d8fd6b8b29fb4ace537a",
           "locator": "Fresh pointwise price, full head ellipsoid and same-profile correlation join"
         }
       },
@@ -607275,7 +607413,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_CENTRAL_RECENTERED_PRICE_0920.md",
-          "sha256": "983e1c6b4463f9e23bbab5af59c730744adbf28576805fddfdb5a3aa5800769e",
+          "sha256": "4f9a05fbe9afa6c983eb5bbca5cf90db70011f366946d8fd6b8b29fb4ace537a",
           "locator": "Fresh pointwise price, complete shifted ellipsoid, and attained heads"
         }
       },
@@ -607325,7 +607463,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md",
-          "sha256": "cb0947527ac387190d64e72341c1413c89b309a49bcf81df682e4d893367603d",
+          "sha256": "96cbe602e75e3401bfd072c68237b3b098cb48c4f9569165c778c70b7ba24b2d",
           "locator": "BS1–BS3, directed .995 comparison and the enlarged signed extraction obstruction"
         }
       },
@@ -607343,6 +607481,67 @@
           "path": "plurality-stability/THREE_CELL_LOCAL_ANGULAR_VARIANCE.md",
           "sha256": "b5bdccf070f4b853b6f3617cde98909df1855518fb8beca30563648a7b9186cf",
           "locator": "LV3 and a directed repair of the frozen central price"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-ANNULUS-FRAGMENTED-COMPLEMENT-BAND-19-20",
+        "premises": [
+          "PIS-THREE-CELL-D900-ANNULUS-SIGNED-CONTRAST-BAND-23-25",
+          "PIS-THREE-CELL-D900-JOINT-MOMENT-CORNER-BAND-23-25"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-ANNULUS-FRAGMENTED-COMPLEMENT-BAND-19-20",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_BINARY_ANNULUS.md",
+          "sha256": "d9b3663d6b538679d2d471d3801bddbf1aec4817ba046447766cf7c80dc608c2",
+          "locator": "BA1–BA3, fragmented complement Fourier masses and the .892–.950 join"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-CENTRAL-MIDDLE-WEST-ELLIPSOID-23-25",
+        "premises": [
+          "PIS-THREE-CELL-D900-CENTRAL-RECENTERED-SHIFTED-ELLIPSOID-23-25",
+          "PIS-THREE-CELL-D900-CENTRAL-SHARED-PRICE-CAPS-23-25",
+          "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-CENTRAL-MIDDLE-WEST-ELLIPSOID-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_CENTRAL_RECENTERED_PRICE_0920.md",
+          "sha256": "4f9a05fbe9afa6c983eb5bbca5cf90db70011f366946d8fd6b8b29fb4ace537a",
+          "locator": "A second complete ellipsoid with exact overlap and extension witnesses"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-BOX-SHAPE-SPECTATOR-TRANSPORT-995",
+        "premises": [
+          "PIS-THREE-CELL-BOX-SHAPE-SIGNED-ANGULAR-EXTRACTION-995",
+          "PIS-THREE-CELL-SIGNED-TWO-MODE-OBSTRUCTION-995"
+        ],
+        "conclusion": "PIS-THREE-CELL-BOX-SHAPE-SPECTATOR-TRANSPORT-995",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md",
+          "sha256": "96cbe602e75e3401bfd072c68237b3b098cb48c4f9569165c778c70b7ba24b2d",
+          "locator": "ST1–ST10, directed first-mode ceiling and exact joint early anchor"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-ANNULUS-SIGNED-KERNEL-RESIDUAL-BAND-97-100",
+        "premises": [
+          "PIS-THREE-CELL-D900-ANNULUS-FRAGMENTED-COMPLEMENT-BAND-19-20",
+          "PIS-THREE-CELL-D900-ANNULUS-SIGNED-CONTRAST-BAND-23-25"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-ANNULUS-SIGNED-KERNEL-RESIDUAL-BAND-97-100",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_BINARY_ANNULUS.md",
+          "sha256": "d9b3663d6b538679d2d471d3801bddbf1aec4817ba046447766cf7c80dc608c2",
+          "locator": "BA4, simultaneous finite residuals for one width profile, and the .950–.970 solid interval join"
         }
       }
     ],
@@ -978132,7 +978331,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_D900_BINARY_ANNULUS.md",
-          "sha256": "73f1fa8a2f335159a51faacbbd6eb6b1431aae3802f5aa0c2915ce05357657a4",
+          "sha256": "d9b3663d6b538679d2d471d3801bddbf1aec4817ba046447766cf7c80dc608c2",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-D900-ANNULUS-SIGNED-CONTRAST-BAND-23-25"
@@ -980927,7 +981126,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_D900_CENTRAL_RECENTERED_PRICE_0920.md",
-          "sha256": "983e1c6b4463f9e23bbab5af59c730744adbf28576805fddfdb5a3aa5800769e",
+          "sha256": "4f9a05fbe9afa6c983eb5bbca5cf90db70011f366946d8fd6b8b29fb4ace537a",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-D900-CENTRAL-RECENTERED-HEAD-ELLIPSOID-23-25"
@@ -980990,7 +981189,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md",
-          "sha256": "cb0947527ac387190d64e72341c1413c89b309a49bcf81df682e4d893367603d",
+          "sha256": "96cbe602e75e3401bfd072c68237b3b098cb48c4f9569165c778c70b7ba24b2d",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-BOX-SHAPE-SIGNED-ANGULAR-EXTRACTION-995"
@@ -981131,6 +981330,138 @@
           ],
           "statements": [],
           "explanation": "LV3 and a directed repair of the frozen central price"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_box_shape_transport_995.py",
+          "sha256": "524e4c407993425e20510677ffb5245089169c0ceee241de37be3f4615da0432",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-BOX-SHAPE-SPECTATOR-TRANSPORT-995"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-BOX-SHAPE-SIGNED-ANGULAR-EXTRACTION-995",
+            "PIS-THREE-CELL-SIGNED-TWO-MODE-OBSTRUCTION-995"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "ST1–ST10, directed first-mode ceiling and exact joint early anchor"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_binary_annulus_0950.py",
+          "sha256": "8d55a527ba25591af30b88d0aabfeb6cb9fe01866ae6198e18e6f152478eacef",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-ANNULUS-FRAGMENTED-COMPLEMENT-BAND-19-20",
+            "PIS-THREE-CELL-D900-ANNULUS-SIGNED-KERNEL-RESIDUAL-BAND-97-100"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-ANNULUS-SIGNED-CONTRAST-BAND-23-25",
+            "PIS-THREE-CELL-D900-JOINT-MOMENT-CORNER-BAND-23-25",
+            "PIS-THREE-CELL-D900-ANNULUS-FRAGMENTED-COMPLEMENT-BAND-19-20"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "BA1–BA3, fragmented complement Fourier masses and the .892–.950 join"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_binary_annulus_0970.py",
+          "sha256": "5c7dca7914b9ee3621783a1e992837874f60bde9e9bcb0f85e1b658d4316c8ed",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-ANNULUS-SIGNED-KERNEL-RESIDUAL-BAND-97-100"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-ANNULUS-FRAGMENTED-COMPLEMENT-BAND-19-20",
+            "PIS-THREE-CELL-D900-ANNULUS-SIGNED-CONTRAST-BAND-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "BA4, simultaneous finite residuals for one width profile, and the .950–.970 solid interval join"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_central_middle_west_0920.py",
+          "sha256": "1f4113b32b2d0ec3d409d4d13eca2ff2dbda7d91514c6f4bbadd6d8098861ea4",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-CENTRAL-MIDDLE-WEST-ELLIPSOID-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-CENTRAL-RECENTERED-SHIFTED-ELLIPSOID-23-25",
+            "PIS-THREE-CELL-D900-CENTRAL-SHARED-PRICE-CAPS-23-25",
+            "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "A second complete ellipsoid with exact overlap and extension witnesses"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_binary_annulus_0950.json",
+          "sha256": "0a93694bb3fe25649fa14487bb79f1a37a15855b496aa30ad60181458bba8891",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-ANNULUS-FRAGMENTED-COMPLEMENT-BAND-19-20",
+            "PIS-THREE-CELL-D900-ANNULUS-SIGNED-KERNEL-RESIDUAL-BAND-97-100"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-ANNULUS-SIGNED-CONTRAST-BAND-23-25",
+            "PIS-THREE-CELL-D900-JOINT-MOMENT-CORNER-BAND-23-25",
+            "PIS-THREE-CELL-D900-ANNULUS-FRAGMENTED-COMPLEMENT-BAND-19-20"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "BA1–BA3, fragmented complement Fourier masses and the .892–.950 join"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_binary_annulus_0970.json.xz",
+          "sha256": "dc49582ce66858c716e16762d9b83924d52c80529b3f1ec4f0f578536a454d6c",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-ANNULUS-SIGNED-KERNEL-RESIDUAL-BAND-97-100"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-ANNULUS-FRAGMENTED-COMPLEMENT-BAND-19-20",
+            "PIS-THREE-CELL-D900-ANNULUS-SIGNED-CONTRAST-BAND-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "BA4, simultaneous finite residuals for one width profile, and the .950–.970 solid interval join"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_central_middle_west_0920.json.xz",
+          "sha256": "f97314e54b091b332d474e1b5b7f9c913bb41a9e84cdca923da61441b4b98c91",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-CENTRAL-MIDDLE-WEST-ELLIPSOID-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-CENTRAL-RECENTERED-SHIFTED-ELLIPSOID-23-25",
+            "PIS-THREE-CELL-D900-CENTRAL-SHARED-PRICE-CAPS-23-25",
+            "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "A second complete ellipsoid with exact overlap and extension witnesses"
         }
       ]
     },

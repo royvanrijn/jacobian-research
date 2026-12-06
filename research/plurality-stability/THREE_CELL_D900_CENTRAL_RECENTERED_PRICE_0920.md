@@ -154,3 +154,56 @@ The unsmoothed finite upper for this trial at radius .035 is
 by less than .000337, and the same exact price gives the radius
 \(.058\) comparison above. The proof uses the complete directed
 pointwise envelope on the width triangle.
+
+
+## A second complete ellipsoid
+
+The [second exact price](three_cell_d900_central_middle_west_0920.json.xz)
+gives strict aligned-arc comparison for all balanced width profiles
+throughout \([.892,.920]\) in the same first rectangle with
+\[
+  \sum_{i=1}^{10}d_i\big((Th)_i-(\widetilde z_\star)_i\big)^2
+    \le (.068)^2.
+\]
+Use the same \(T\), \(D\) and angular normalization. For the new price
+\(C+\ell\cdot z+\|z\|_D^2\), let \(Ah\le b\) be the four
+first-rectangle conditions and let \(\lambda\) be the nonnegative
+rational multipliers in the input. Adding
+\(\lambda^{\mathsf T}(b-AT^{-1}z)\) and completing the square gives
+\[
+  \widetilde z_\star=-\tfrac12D^{-1}
+             (\ell-T^{-\mathsf T}A^\mathsf T\lambda),\qquad
+  \widetilde V_\star=C+\lambda^\mathsf T b-\|\widetilde z_\star\|_D^2.
+\]
+The physical part of \(T^{-1}\widetilde z_\star\) is approximately
+\((.20099998,.16600000,.08971675,.14710373)\).
+The directed intercept is at most \(.075824277854\), and
+\(\widetilde V_\star+(.068)^2<-.00034549\).
+The same .892 and .920 reserves \(.0006994055,.00023\) give the
+preceding positive same-profile chord.
+
+The input includes an exactly balanced finite width law. Its mixture
+with the upper-shoulder law, with weight \(1/1024\) on the latter, has
+physical head approximately
+\((.20097169,.16600013,.08980493,.14717305)\).
+Its distances from the old and new shifted centers exceed \(.1670492\)
+and fall below \(.00016575\), respectively. The head lies strictly
+outside the three earlier physical branches and the previous stretched
+sine boxes and rank-one product box. Its equal mixture with the
+original attained law lies inside both shifted ellipsoids, with
+distances below \(.12266\) and \(.04853\). All these laws realize
+ordinary balanced profiles by sufficiently fine interlacing.
+
+The fitting scout used one common width law and the minimum of the
+old prices on each attained head. The largest sampled old-price
+upper was \(+.007785\) near the new attained head. The new price
+was fitted using four radial subpanels per panel from the start on
+width mesh 20. The directed proof uses the complete width triangle
+and a continuous radial enclosure.
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_central_middle_west_0920.py
+
+The [checker](check_three_cell_d900_central_middle_west_0920.py)
+replays the exact price, the ellipsoid bound, the correlation chord
+and both attained-head tests. The \(\texttt{--cached-price}\) option
+uses the stored intercept.

@@ -8,7 +8,7 @@ At \(r=.920\), the independently aligned-arc gain is strictly less than \(-.0028
 \[
   y\ge .205665625,\qquad 2x-y\ge .339946875.
 \]
-In particular every vertex of the [D900 far-corner triangle](THREE_CELL_D900_JOINT_MOMENT_0920.md) satisfies both conditions. On this entire triangle, the deficit is greater than \(.002045\) throughout \([.892,.920]\). This covers the full range of the second probe in that triangle and allows arbitrary measurable widths.
+In particular every vertex of the [D900 far-corner triangle](THREE_CELL_D900_JOINT_MOMENT_0920.md) satisfies both conditions. On this entire triangle, the deficit is greater than \(.002045\) throughout \([.892,.920]\). This covers the full range of the second probe in that triangle and allows arbitrary measurable widths. Retaining the exact Fourier coefficients of the fragmented complement and the signed kernel residuals gives a deficit greater than \(.00038\) on the same triangle throughout \([.892,.970]\).
 
 ## The exact binary first harmonic
 
@@ -58,3 +58,218 @@ The directed upper bound at .920 is below \(-.00283921\). At .892 the existing p
 At .920, sampled refits for this method with the spectator width alone gave positive upper prices. Retaining \(v\) lowered the sampled upper price below zero in the full triangle with the small exterior complement \(e^{-b}=1/2000\). The enclosure above verifies that the improvement survives continuous width and radial support, directed Gram tests and the infinite tails.
 
 At .950, three bounded sampled refits with 82 Laguerre degrees and 170 iterations ended with positive prices from \(+.00567\) to \(+.01781\). The whole triangle had the highest of these prices. These runs stopped at their iteration limit. They supply neither a directed exclusion nor a positive trial for the actual aligned objective. Their spectral truncation scale is below \(.00022\), smaller than the sampled failures. The full aligned relaxation has a separate verified positive witness at .9613. [Aligned objective and angular repairs](THREE_CELL_HIGH_ALIGNED_HERMITE.md#d900-exterior-comparison-at-920)
+
+
+## The exact fragmented complement through .950
+
+The union of the two antipodal arcs is an ordinary binary subset
+on every circle. Write \(B=1-f_1-f_2\) for its complement and
+\(g_B=B-1_E\). Ordinary balance gives \(\int B\,d\gamma=1/3\).
+The separate label pairings give the exact identity
+\[
+ S_r^{\rm arc}(p)
+ =\tfrac16+\tfrac32 S_r(1_E)
+   +3\int se\,U\,d\nu+S_r(g)+\tfrac12 S_r(g_B)+\tfrac12 S_r(H).
+ \tag{BA1}
+\]
+Indeed \(S_r(f_1)+S_r(f_2)=
+\tfrac12[S_r(H)+S_r(1-B)]\) and \(S_r(1-B)=\tfrac13+S_r(B)\).
+The two defect functions \(g\) and \(g_B\) have the same radial
+projection \(se\) and the same conditional squared norm \(e\).
+The contrast \(H\) has radial projection \(v=p_1-p_2\) and
+conditional squared norm \(w=1-p_3\). All three functions have
+ordinary Gaussian mean zero.
+
+Let \(a_i=\sin(m\pi p_i)/(m\pi)\) at a nonzero frequency \(m\).
+The combined contributions of the two signs to the squared norm
+of \(H\) are \(2(a_1-(-1)^m a_2)^2\). The corresponding
+contributions of \(g\) and \(g_B\) are \(2a_3^2\) and
+\(2(a_1+(-1)^m a_2)^2\). These identities follow from the
+antipodal centers and hold at each radius for the same three
+widths. Choose \(M=7\). For the contrast, the piecewise constant
+rows \(h_m\) majorize the energy in mode \(m\), with \(h_M\)
+used for every \(m\ge M\). For both defects use the same second
+family \(g_m\) of rows. The [binary spectral check](THREE_CELL_D900_BINARY_CAP.md#directed-spectral-and-price-checks)
+verifies the mode \(m\) reciprocal-weight Gram at each
+\(0\le m\le M\) and adds the common omitted radial tail
+\(q=r^{2N+1}\) to each row. Here \(N=82\).
+Pointwise domination of \(I_m\) by \(I_M\) handles
+\(m\ge M\) by applying the mode \(M\) estimate to the absolute
+value of the radial input.
+
+By Parseval the total quadratic cost in (BA1) is bounded by the
+integral of
+\[
+\begin{aligned}
+ P_E(p)={}&\tfrac12(h_M+q)w+\tfrac32(g_M+q)e\\
+ &+\tfrac12(h_0-h_M)v^2+\tfrac32(g_0-g_M)e^2\\
+ &+\sum_{m=1}^{M-1}
+ \left[(h_m-h_M)(a_1-(-1)^m a_2)^2+
+ (g_m-g_M)\bigl(2a_3^2+(a_1+(-1)^m a_2)^2\bigr)\right].
+\end{aligned}
+\tag{BA2}
+\]
+The cost uses the exact low Fourier masses of the split
+complement and retains the signs of both row differences.
+
+For the price multipliers \(\lambda,\xi\ge0\), \(\mu,\eta\in\mathbb R\),
+the resulting upper price on the old moment rectangle
+\(y\ge L=.205665625,\ 2x-y\ge V=.339946875\) is
+\[
+\begin{aligned}
+ &\tfrac16+\tfrac32 S_r(1_E)-S_r(T)
+    +\lambda(y_E-L)-\xi V\\
+ &\quad+\int\max_{p\in\Delta_3}
+    \left\{P_E(p)+[3(U-U(a))-\lambda\phi+\mu]se
+                      +(\xi\phi+\eta)v\right\}\,d\nu .
+\end{aligned}
+\tag{BA3}
+\]
+The same price for an arbitrary moment subtracts
+\(\lambda(y-L)+\xi((2x-y)-V)\) from this upper bound. The
+reference mass and both balance identities are exact.
+
+The checker evaluates the full sum-preserving triangular
+width grid. The cost apart from its affine terms has Hessian
+norm bounded by
+\[
+  2|h_0-h_M|+3|g_0-g_M|
+  +\sum_{m=1}^{M-1}\bigl(8|h_m-h_M|+12|g_m-g_M|\bigr).
+\]
+For \(A=a_1\pm a_2\) one has \(|A|\le2/(m\pi)\),
+\(|\nabla A|^2\le2\) and \(\|D^2 A\|\le m\pi\).
+The second derivative of \(2a_3^2\) has absolute value at
+most four. These estimates give the stated bound. Every point
+of the width triangle is a mean of mesh points with sum one and
+each coordinate taking its two adjacent grid values. The sum of
+the three coordinate variances is at most \(3/(4J^2)\), where
+\(J=140\). Taylor expansion at the mean gives the width error.
+The radial secants, score derivative bounds and explicit tail
+use the construction above. All inversions and supports are
+verified in directed arithmetic.
+
+The .950 upper price in (BA3) is below \(-.00275368\).
+For \(r\in[.920,.950]\), the derivative of the simplex formula
+gives \(S_r''(T)<16\). With \(A=\arccos(-r)\) and
+\(B=\arccos(r/2)\), bound \(A\le\pi-\sqrt{2(1-r)}\) and
+\(B\le\pi/2\), and discard the nonpositive term \(-B'^2\).
+The exact rational calculation uses lower bounds .312 for
+\(\sqrt{1-r^2}\), .316 for \(\sqrt{2(1-r)}\) and .879 for
+\(\sqrt{1-r^2/4}\). Thus the same-profile chord pays at most
+\(16(.950-.920)^2/8=.0018\).
+The verified endpoint reserves .00283 and .00275 give the
+deficit greater than .00095 throughout \([.920,.950]\).
+Combining with the .892–.920 join proves this lower bound on
+the entire far triangle for \([.892,.950]\), with the second
+radial probe unrestricted.
+
+The two endpoint certificates also apply to any width profile
+satisfying both affine inequalities
+\[
+  \lambda_j(y-L)+\xi_j((2x-y)-V)\ \ge\ -.0008,
+    \qquad j\in\{.920,.950\},
+\]
+using the stored endpoint prices. On this intersection the
+deficit exceeds .00015 throughout \([.920,.950]\).
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_binary_annulus_0950.py --full-left
+
+[Directed comparison and chord](check_three_cell_d900_binary_annulus_0950.py)
+· [Exact .950 input](three_cell_d900_binary_annulus_0950.json)
+
+The floating-point comparison with the same three width variables
+and the split complement yielded upper prices \(+.01297\),
+\(+.00628\), \(-.00161\), and \(-.00448\) when the tail starts
+at \(M=2,3,5,7\), respectively. The directed margin uses \(M=7\).
+The analogous bounded fits at .970 and .975 gave positive
+sampled upper prices \(+.01515\) and \(+.02055\), respectively.
+The fits stopped at their iteration limits. The positive values
+leave the price bound unresolved and do not supply a positive
+aligned objective.
+
+
+## Signed residuals on the same three binary functions
+
+Let \(K_m^{(N)}\) be the finite radial Hermite operator in angular
+mode \(m\). Write \(V_m\) for the corresponding stored step weight
+from (BA2), with no tail addition. On mean-zero inputs at \(m=0\),
+and all inputs at \(m\ge1\), the directed Gram test gives
+\[
+  C_m=V_m-K_m^{(N)}\succeq 0 .
+\]
+At \(m=0\), this denotes the compression of the operator to the
+mean-zero subspace. Let \(\psi\) be any fixed real test function
+in the relevant space. Retaining the square at \(\psi\) gives
+\[
+ S_{r,m}(f)
+ \le \int(V_m+q)|f|^2\,d\nu
+       +\langle\psi,C_m\psi\rangle-2\langle C_m\psi,f\rangle .
+ \tag{BA4}
+\]
+The term \(q\) covers the entire omitted radial energy. The signed
+correction uses the finite operator and incurs no further
+spectral tail. Each test applies to a coefficient of one of
+\(H,g,g_B\) in (BA1). Their linear corrections are evaluated on a
+single width triangle. At mode zero the tests have their ordinary
+Gaussian means subtracted, and the output \(V_0\psi\) also has its
+ordinary mean subtracted in the linear price. The latter is
+permitted by balance and keeps the pointwise price in the
+centering used to fit its two free multipliers.
+
+At .970 use \(N=125\) and a separate dyadic test for each of the
+two mode-zero coefficients and the fifteen nonzero coefficients
+through mode five. For each of the latter modes use the three
+real responses \(a_1-(-1)^m a_2,\ a_3,\ -a_1-(-1)^m a_2\).
+Their energy multiplicities in (BA1) are \(1,2,1\).
+The contrast and common defect at mode zero have multiplicities
+\(1/2,3/2\). The replay evaluates the fixed costs and the
+normalized Laguerre coefficients by incomplete Gamma primitives
+on the stored radial steps.
+
+In the coordinate \(u=\sqrt t\), every retained Laguerre score
+is a polynomial. The radial interpolation uses interval
+enclosures of its second derivative and exact masses and
+first moments of \(2u e^{-u^2}\,du\). The derivative bound for
+\(U(t)\) follows from the same Poisson formula as its second
+derivative. For \(U(u^2)\), use
+\[
+ |(U(u^2))''|\le 4u^2\sup|U''(t)|+2\sup|U'(t)|.
+\]
+The width grid has denominator 200. Its quadratic error uses
+the Hessian bound for (BA2) and the upper bounds \(m\pi\) for
+the norms of the Hessians of the sine responses
+\(\sin(m\pi p_i)/(m\pi)\) and their separated two-label sums.
+The lattice pressure is evaluated using dyadic coefficients
+and a directed error for their products. The explicit radial
+tail uses Cauchy–Schwarz and the \(L^2(\nu)\) contraction of
+each finite Hermite operator.
+
+The .970 price on the original halfspace intersection is below
+\(-.00075981\). The simplex second derivative is less than
+34 on \([.950,.970]\) by the same elementary arccosine bound.
+For the interval proof evaluate
+\[
+ S_r(T)-(1-v)[S_{.950}(T)-.00275]
+          -v[S_{.970}(T)-.00075],
+ \qquad v=\frac{r-.950}{.020}.
+\]
+It lower bounds the deficit by convexity of the aligned
+stability for each fixed profile. The checker uses 32
+adjacent chords for this explicit scalar expression and deducts
+\(34(.020/32)^2/8\) in each interval. Its minimum is greater
+than .00038. This joins the complete triangle proof through
+.970 while retaining the same physical radial probe and every
+profile throughout.
+
+A matched numerical comparison at .970 gave \(+.01515\) for
+the unsigned weight fit and \(-.00458\) after fitting the
+signed residuals. The directed price pays for the actual
+radial steps and continuum width and radial support. At .975,
+a higher-mode signed fit gave a positive sampled upper near
+\(+.00017\), so that test leaves the bound unresolved. These
+computations do not address the other radial moment regions.
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_binary_annulus_0970.py --full-left
+
+[Directed signed comparison and all three joins](check_three_cell_d900_binary_annulus_0970.py)
+· [Exact .970 input](three_cell_d900_binary_annulus_0970.json.xz)

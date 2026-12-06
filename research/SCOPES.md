@@ -26948,6 +26948,62 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Keep the original radial and angular templates and all head prices. Retain the localized first-mode variance on the 46 original radial panels and price its affine tangent on a four-way subdivision. The replay verifies the projected-resolvent inequality, the common width-triangle support, the ellipsoid inclusion, and the same-profile chord.
 
+### PIS-THREE-CELL-D900-ANNULUS-FRAGMENTED-COMPLEMENT-BAND-19-20
+
+[The complete far D900 triangle through .950](plurality-stability/THREE_CELL_D900_BINARY_ANNULUS.md)
+
+**Exact scope:** For every balanced measurable width profile with first D900 moment in the stated far triangle, aligned-arc gain is strictly negative throughout [.892,.950], with deficit greater than .00095. The second radial probe and all other moments are unrestricted. A larger intersection of the two priced halfspaces has deficit greater than .00015 throughout [.920,.950].
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use the exact binary identity with the actual fragmented complement. Check the mode-zero through mode-seven weighted Laguerre rows and the finite radial tail. Exact low Fourier masses give a common width-triangle price. Directed secants and centered balance prices yield the .950 endpoint reserve and pay the stated same-profile joins.
+
+### PIS-THREE-CELL-D900-CENTRAL-MIDDLE-WEST-ELLIPSOID-23-25
+
+[A second complete central D900 ellipsoid](plurality-stability/THREE_CELL_D900_CENTRAL_RECENTERED_PRICE_0920.md)
+
+**Exact scope:** Every balanced measurable width profile with the first physical head in [.172,.201] times [.166,.196] and its ten-coordinate head in the stated second shifted Q-metric ellipsoid of radius .068 is strictly suboptimal throughout [.892,.920]. Exact balanced width laws have heads in the intersection with the earlier ellipsoid and strictly outside it.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** An exact joint width price on refined radial support is combined with the nonnegative prices of all four first-rectangle facets. Directed arithmetic bounds the complete shifted ellipsoid, verifies the same-profile chord, and evaluates the two attained heads.
+
+### PIS-THREE-CELL-BOX-SHAPE-SPECTATOR-TRANSPORT-995
+
+[Directed-miss transport and a joint early spectator anchor](plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md)
+
+**Exact scope:** The directed-miss triangle inequality bounds the growth of the cumulative cross deficit in terms of actual same-slice box deficits. On the exact .995 width fixture the unanchored ideal first-mode weight of this method admits an ordinary trial loss below 7.43e-5, even before paying the same-slice debits. When two slices have equal-pair widths, disjointness of the wider spectators yields the stated sharp early anchor and signed self-debit inequality.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Integrate the directed-miss triangle inequality in the circular shift, use the covariance representation of the angular price, and retain the early term through a common three-label comparison. The directed ceiling is evaluated on one ordinary consecutive-arc trial. The augmented anchor purchase on the .995 fixture remains a numerical target.
+
+### PIS-THREE-CELL-D900-ANNULUS-SIGNED-KERNEL-RESIDUAL-BAND-97-100
+
+[The complete far D900 triangle through .970](plurality-stability/THREE_CELL_D900_BINARY_ANNULUS.md)
+
+**Exact scope:** Every balanced measurable width profile with first D900 moment in the stated far triangle is strictly suboptimal for the aligned-arc comparison throughout [.892,.970], with deficit greater than .00038. No second-moment or angular restrictions are needed inside this triangle. Optimality for all radial moment regions remains open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Retain centered finite kernel residuals of the contrast and the two defects against an exact annular reference. The applied Laguerre coefficients are evaluated by directed incomplete Gamma primitives. Exact volume removes the radial constant from the linear price. Directed support over all widths on each radial panel proves the .970 endpoint and an explicit simplex-value chord joins it to .950.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

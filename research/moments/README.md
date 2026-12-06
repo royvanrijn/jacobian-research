@@ -1925,6 +1925,10 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Simultaneous global and within-panel angular variance | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LOCAL_ANGULAR_VARIANCE.md) |
 | Box-deficit tail shape improves individual angular extraction and preserves the signed quadratic obstruction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md) |
 | A localized angular-variance repair of a frozen D900 price | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LOCAL_ANGULAR_VARIANCE.md) |
+| The complete far D900 triangle through .950 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_BINARY_ANNULUS.md) |
+| A second complete central D900 ellipsoid | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_CENTRAL_RECENTERED_PRICE_0920.md) |
+| Directed-miss transport and a joint early spectator anchor | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md) |
+| The complete far D900 triangle through .970 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_BINARY_ANNULUS.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
