@@ -367,3 +367,71 @@ at infinitely many radii accumulating in \((0,\infty)\).
 The equal-adjusted-score equations evaluated at the fixed
 \(w\) would extend to every radius. By response uniqueness,
 \(p\equiv w\), and balance then gives \(w=(1/3,1/3,1/3)\).
+
+
+## One locally certified finite response
+
+A bounded Krawczyk test uses the finite midpoint model with
+20 equally weighted survival nodes \(y_j=(2j+1)/40\), physical
+radii \(R_j=\sqrt{-2\log y_j}\), and rate \(r=.920\).
+It fixes ordinary balance in the midpoint rule and fixes
+the two labelled radial observations of labels 1 and 3 to
+\((.211992,-.107733;.100846,-.052398)\), using the exact D900
+polynomials at these nodes. These are exact inputs of this finite
+model, close to the numerical low-ray test. The midpoint model
+does not enclose the continuum profile equations.
+
+The model has a strict constrained local maximizer in the box of
+radius \(10^{-8}\) around the supplied rational point, in the
+independent active widths and six dual prices. The exact KKT
+equations of the supplied face have a unique root in that box.
+Its aligned gain relative to the exact Gaussian simplex value
+is below \(-.0119\). The test covers one root box.
+
+For the proof use one reference label per node and a matrix \(E\)
+whose columns add to an active width and subtract from that
+reference width. Put \(p=p_{\rm fix}+Ex\) and write \(Ap=b\)
+for the six quota and probe equations. The tested equations are
+\[
+  F(x,\lambda)=
+  \begin{pmatrix}E^{\mathsf T}\nabla U(p)+(AE)^{\mathsf T}\lambda\ Ap-b\end{pmatrix}
+  =0 .
+\]
+In this model \(U\) is the paired circular objective evaluated
+on every midpoint pair against the raw planar angular kernel.
+With \(k(\theta)=d^{-1}\exp[-\kappa(R^2+S^2)/2+
+rRS\cos\theta/d]\), the two second derivatives of a paired term
+are
+\[
+ L_{pp}=\tfrac12[k(\pi(p+q))-k(\pi(p-q))],\qquad
+ L_{pq}=\tfrac12[k(\pi(p+q))+k(\pi(p-q))].
+\]
+The replay builds the Jacobian on the full box with these
+formulas. Its center residual uses the first 100 harmonics and
+bounds the Bessel tail by the positive generating function at
+argument \(e\).
+
+Take the exact dyadic midpoint \(R\) of the inverse of the
+enclosed Jacobian at the center \(z_0\). The directed bounds are
+\(\|RF(z_0)\|_\infty<8\cdot10^{-16}\) and
+\(\sup_z\|I-RF'(z)\|_\infty<2\cdot10^{-5}\) on the box.
+Thus \(z\mapsto z-RF(z)\) maps it strictly into itself and is
+contractive. This also proves \(R\) is nonsingular. The checked
+strict inactive inequalities and negative Hessian on the exact
+null space of \(AE\) yield a strict local maximum. Indeed a
+variation on the active face has the negative quadratic loss,
+and a variation toward inactive labels has a linear loss by
+strict complementarity. The linear loss absorbs the mixed
+quadratic errors for sufficiently small variations.
+
+A complete use of interval Newton on actual extremizers would
+need a uniform enclosure of the continuum response and a cover
+of all possible supports and price boxes. The one-root proof
+gives neither of these global conclusions.
+
+[Directed finite root replay](check_three_cell_aligned_finite_root.py)
+· [Rational root box](three_cell_aligned_finite_root.json).
+
+~~~sh
+.venv/bin/python -B research/plurality-stability/check_three_cell_aligned_finite_root.py
+~~~

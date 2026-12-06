@@ -276,3 +276,72 @@ claim for this fibre or its neighboring heads.
 ~~~sh
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/explore_three_cell_joint_polar_interpolation.py
 ~~~
+
+
+## An exact angular sampling upper bound
+
+There is a finite alternative to bounding the angular tail in (JP2).
+Keep the same radial stencils and use an even integer \(L\ge2\).
+For \(a\) modulo \(L\), measure agreement at the exact shift
+\(a\cdot 2\pi/L\), averaging over one common uniform initial angle.
+More precisely let \(g_{ji}(\theta)=\int B_j(R)f_i(R,\theta)d\nu(R)\).
+For each label set
+\[
+ C^i(a)_{jk}=\int g_{ji}(\theta)g_{ki}(\theta+2\pi a/L)\,d\sigma(\theta),
+ \qquad
+ D^i_{jk}=w_{ji,0}w_{ki,0}.
+\]
+Write \(M_m\) for the radial matrix of Fourier coefficients
+\(\widehat K_{r,jk}(m)\) and let \(\widehat C^i(b)\) be the discrete
+Fourier transform of \(C^i\), with normalization \(1/L\) and
+negative sign in the exponent. Set \(s(b)=\min(b,L-b)\).
+For \(b=0\) the independent-angle matrix \(D^i\) is retained
+separately. A direct upper on the interpolated energy is
+\[
+ {\cal P}_r^\mathrm{orbit}(C,D)=
+ \sum_i\left[
+   \operatorname{tr}(M_0 D^i)
+  +\operatorname{tr}\big(M_L(\widehat C^i(0)-D^i)\big)
+  +\sum_{b=1}^{L-1}\operatorname{tr}\big(M_{s(b)}\widehat C^i(b)\big)
+ \right].                                                       \tag{JP6}
+\]
+It bounds the full angular energy with only the radial interpolation
+error in (JP3). Thus there is no additive angular truncation error
+in (JP6). Replacing a higher frequency by the lowest one in its
+residue class can increase the bound.
+
+For the proof the raw radial Fourier kernels have the expansion
+\[
+ \frac{e^{-\kappa(R^2+S^2)/2}}{d}I_m(rRS/d)
+ = \sum_{n\ge m,\ n\equiv m\ (2)}
+       \frac{(r/(2d))^n}{d\,((n-m)/2)!((n+m)/2)!}
+          v_n(R)v_n(S),
+ \qquad v_n(R)=R^n e^{-\kappa R^2/2}.
+\]
+For \(l\ge m\) of the same parity the coefficient of every
+shared order is no larger for \(l\) than for \(m\), by factorial
+log-convexity. Applying the same stencil to both radial variables
+preserves this order term by term in the positive Gram matrices.
+Thus \(0\preceq M_l\preceq M_m\). Fourier expansion of the
+angular agreement yields
+\(\widehat C^i(b)=\sum_{m\equiv b\ (L)} \overline{w_{i,m}}w_{i,m}^{\mathsf T}\),
+where \(w_{i,m}\) is the column of the node moments from (JP2).
+The series converges absolutely by Parseval and Cauchy–Schwarz.
+With \(L\) even the angular aliases all have the same parity.
+For the nonzero residues use \(M_{s(b)}\) to dominate every
+member, and at zero use \(M_L\) to dominate all members except
+the constant. This gives (JP6).
+
+The same construction retains the full table of cross-label
+agreements, with one common reference angle. Its marginals and
+categorical triangle inequalities follow by drawing one label
+at each node and angle conditional on the common angle. Add
+an independent-angle node copy when testing the continuous
+angular mean. In particular exact physical probe equations
+are linear in the tables for those independent-angle copies,
+by including the positive and negative parts of the probes as
+additional radial states of zero kernel weight. In general the
+discrete mean \(\widehat C^i(0)\) is different from \(D^i\).
+The positive difference is precisely the sum of the nonzero
+aliases of zero. Exact head equations using independent angles
+cannot be imposed on the discrete mean.

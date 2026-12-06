@@ -649,6 +649,11 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | PIS-THREE-CELL-MIXED-VARIABLE-EQUAL-PAIR-0920 | proved | Full family weighted operator cap | Variable small width in [.24965,.24985] over [.892,.920]. | upper: .997350 |  |
 | PIS-THREE-CELL-MIXED-VARIABLE-EQUAL-PAIR-0920 | proved | Fixed-palette weighted operator cap | A single common c in [.220,.221] at .920. | upper: .998084 |  |
 | PIS-THREE-CELL-NEAR-ONE-QUADRATIC-SLOPE-SEAM | proved | Same-arrow seam debit | Fitted binary seam hypotheses, e<=10^-60. | upper: e^2 sum(D_j^2)/20 |  |
+| PIS-THREE-CELL-D900-ADAPTIVE-PILOT-FIBRE-0920 | proved | Aligned simplex deficit | The explicit box and .016 ball at r=.920. | lower: .00045 |  |
+| PIS-THREE-CELL-D900-ADAPTIVE-PILOT-FIBRE-0920 | proved | Joint polar compressed deficit | The larger transported head box at r=.920. | lower: .00089748 |  |
+| PIS-THREE-CELL-D900-ADAPTIVE-PILOT-FIBRE-0920 | proved | Sublevel ball radius | The transported joint four-head quadratic sublevel at reserve .000300. | lower: .03131 |  |
+| PIS-THREE-CELL-QUARTER-WIDTH-CROSS-REGIME-RESERVE | proved | Cross-regime angular reserves in units I1(a)/I0(a) | Regular/binary, regular/dominant and wide binary/dominant, respectively. | lower: .025, .08, .025 |  |
+| PIS-THREE-CELL-ALIGNED-PRICED-FINITE-ROOT-0920 | proved | Krawczyk derivative norm | The given finite face box at .920. | upper: 2e-5 |  |
 | JAC-CUBIC-CUBE-ZERO-SHARP29 | proved | least witness dimension | Least dimension of a rational homogeneous cubic map H with exact Jacobian nilpotency index 3 such that I-H is a polynomial automorphism and its inverse has degree 29 | upper: 195 |  |
 | JAC-PLANE-SIX-SHEET-SMOOTH-EXCEPTIONAL-FOLD-DEGREE48 | proved | exceptional-polar-fold-transverse-polynomial-degree | actual complex six-sheet plane Keller pair with a sole transposition branch and an exceptional (2,1,5) fold in its original normalized (a,b) chart | lower: 48 |  |
 | JAC-PLANE-SIX-SHEET-IMMERSED-TRANSPOSITION-FOLD-DEGREE54 | proved | exceptional-polar-fold-transverse-polynomial-degree | actual complex six-sheet plane Keller pair with an immersed sole transposition branch and an exceptional (2,1,5) fold in its original normalized (a,b) chart | lower: 54 |  |

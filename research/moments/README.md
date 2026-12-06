@@ -2053,6 +2053,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Joint polar interpolation of the energy, rate derivative and winner tests | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_POLAR_INTERPOLATION.md) |
 | Mixed equal thirds and varying equal-pair widths on the full .920 band | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MIXED_EQUAL_PAIR.md) |
 | A quadratic allowance for changing slopes at three observed seam crossings | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_PRICED_MOVING_POSE_PINNING.md) |
+| Direct value comparison on the complete .920 pilot fibre and larger two-probe regions | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ADAPTIVE_PILOT_PRICE_0920.md) |
+| Cross-regime angular reserves for the quarter-width exception debit | Internal result | proved | [Source](../plurality-stability/THREE_CELL_QUARTER_WIDTH_SWITCHES.md) |
+| One interval-certified local maximizer of the finite priced width response | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ALIGNED_ARC_MAXIMIZERS.md) |
+| An exact angular-sampling upper bound over the common polar assignment | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_POLAR_INTERPOLATION.md) |
+| Binary confinement and finite height entry through physical tangent 20 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_LINEAR_REGRET_EXTERIOR.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

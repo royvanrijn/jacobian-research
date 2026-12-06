@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2113 cited resources; 627 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2114 cited resources; 627 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-253 scoped comparisons name 604 DAG nodes, including 187 of 6248 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+253 scoped comparisons name 604 DAG nodes, including 187 of 6253 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -1369,6 +1369,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [NIST Digital Library of Mathematical Functions: Laguerre identities](https://dlmf.nist.gov/18.5.E12) | web_reference | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-SHARED-UNIT-GAP-GAMMA-NUMERICAL-RANGE |
 | [NIST DLMF 4.36.1, hyperbolic sine product](https://dlmf.nist.gov/4.36.E1) | reference_work | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-GAUSSIAN-EXACT-SADDLE-PHASE |
 | [NIST DLMF modified Bessel equation, integral and fixed-order asymptotics](https://dlmf.nist.gov/10.25) | reference_work | source_read | [factorial/image-rigidity/sources/dlmf-10-25-bpc.html](factorial/image-rigidity/sources/dlmf-10-25-bpc.html) :: 10.25.1: modified Bessel equation; [factorial/image-rigidity/sources/dlmf-10-32-bpc.html](factorial/image-rigidity/sources/dlmf-10-32-bpc.html) :: 10.32.9: K integral, fixed integer order and positive real argument; [factorial/image-rigidity/sources/dlmf-10-40-bpc.html](factorial/image-rigidity/sources/dlmf-10-40-bpc.html) :: 10.40.2 and 10.40.4: fixed-order K and K-prime large-positive-argument decay | 1 uses; BPC-REAL-CROSS-RESONANT-DOUBLE-ROOT-EXCLUSION, EXT-BPC-DLMF-MODIFIED-BESSEL-EQUATION-POSITIVITY-AND-DECAY |
+| [NIST DLMF modified Bessel recurrence and real integral](https://dlmf.nist.gov/10.29.E1) | reference_work | source_read | not retained; citation/application boundary recorded | 1 uses; PIS-THREE-CELL-QUARTER-WIDTH-CROSS-REGIME-RESERVE |
 | [NIST DLMF Section1.10(iv): Rouche theorem](https://dlmf.nist.gov/1.10.iv) | reference_work | source_read | [factorial/image-rigidity/sources/dlmf-1-10-rouche.html](factorial/image-rigidity/sources/dlmf-1-10-rouche.html) :: Section1.10(iv), Rouche theorem: strict boundary dominance and interior zero count with multiplicity | 5 uses; EXT-ROUCHE-DLMF, FACT-ARITHMETIC-FRONTIER-TERMINAL-ORDERS-THM-RESULTANT-HURWITZ-COUNTEREXAMPLE, FACT-GAP-TWO-CERTIFIED-PHYSICAL-ENDPOINT-LOCATIONS, FACT-LOWER-EXPONENT-INITIAL-AND-BOUNDARY-THM-LOWERBOUND, FACTORIAL-GAP-TWO-FULL-WINDOW-CUBIC-INVERSE |
 | [NIST DLMF Section36.12(ii): Uniform approximation of integrals, special case](https://dlmf.nist.gov/36.12#ii) | reference_work | source_read | [factorial/image-rigidity/sources/dlmf-36-12-large-thermal.html](factorial/image-rigidity/sources/dlmf-36-12-large-thermal.html) :: Actual cached section36.12(ii), equations11--12, retained as framework context only | 4 uses; FACT-GLOBAL-BINOMIAL-L-FOLDCLASS, FACT-GLOBAL-BINOMIAL-S-FOLD, FACT-ORDINARY-EVENTUAL-BOUNDED, FACT-ORDINARY-EVENTUAL-CAUCHY, FACTORIAL-COALESCING-LOCAL-GEOMETRY-AND-HERMITE-BULK |
 | [NIST DLMF Section36.12: Uniform Approximation of Integrals](https://dlmf.nist.gov/36.12) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACT-QUARTIC-NF |

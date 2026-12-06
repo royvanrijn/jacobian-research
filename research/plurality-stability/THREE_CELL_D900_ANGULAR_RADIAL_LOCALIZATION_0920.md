@@ -1129,6 +1129,11 @@ one width law. They do not impose the full oriented centroid
 and phase constraints on the same latent angular columns or
 exclude an additional moment region.
 
+The [adaptive two-probe price (PA1)](THREE_CELL_D900_ADAPTIVE_PILOT_PRICE_0920.md)
+now gives a direct exclusion of the complete fibre of this trial and
+a larger quadratic head region. Its proof covers all widths and
+angular assignments represented by those four probes.
+
 ## Scope of the .920 continuation comparison
 
 [Unrestricted frontier and exhaustive checkpoint split](THREE_CELL_COVERAGE.md).
@@ -1149,7 +1154,11 @@ rectangle within the inherited ray support lies in
  x_2>0,\quad y_2<.14,\quad y_2-5x_2/9\ge-.230,\qquad
  R-2C+R_q>1/40000.
 \]
-Within these inequalities, also remove the complete
+Within these inequalities, first remove the complete
+[adaptive price sublevel](THREE_CELL_D900_ADAPTIVE_PILOT_PRICE_0920.md)
+and all profiles meeting the
+[cross-width exception reserve](THREE_CELL_QUARTER_WIDTH_SWITCHES.md).
+Also remove the complete
 [positive price corridors](THREE_CELL_D900_POSITIVE_CORRIDOR_0920.md),
 [signed axial caps](THREE_CELL_D900_SIGNED_MIDDLE_0920.md),
 [observer gates](THREE_CELL_D900_OBSERVER_GATE_INCLUSION_0920.md),

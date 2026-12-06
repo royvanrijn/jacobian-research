@@ -72,6 +72,7 @@ cover their stated families throughout those intervals.
 
 | Comparison | Rates | Exact sufficient condition |
 | --- | --- | --- |
+| [Adaptive pilot price (PA1)](THREE_CELL_D900_ADAPTIVE_PILOT_PRICE_0920.md) | \([.892,.920]\) on the first rectangle, \(.920\) for the stated quadratic sublevel without the rectangle | The entire four-head pilot fibre, the specified box around it, and the negative sublevel of the adaptive price. The radius-\(.016\) ball uses the joint norm of the two centered label vectors. All radial laws and angular arrangements with those heads are included. |
 | [Width hulls](THREE_CELL_D900_WIDTH_HULLS_0920.md) and [anchor AL17](THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md#a-complete-radial-moment-neighborhood-of-the-low-ray-anchor) | \([.892,.925]\) | Membership in a rational hull, applicable width neighborhood, or the AL17 trace and anchor test. The additional weighted winner tubes have the separate stated hypotheses. |
 | [TT1–TT2](THREE_CELL_D900_TILTED_TRACE_0920.md) | \([.892,.920]\) | \(G(p)\le0\) or distance at most .13 in ordinary width \(L^1\) from the exact high-trace law. |
 | [TE1](THREE_CELL_D900_TWO_END_TRACE_0920.md) | \([.892,.920]\) | At least one of the three exact prices satisfies \(G_j(p)-N_j(p)\le.0009\), with the radial covariance \(N_j\) on the same candidate widths. |
@@ -81,6 +82,7 @@ cover their stated families throughout those intervals.
 | [Rotation-chain comparison near the half-binary palette](THREE_CELL_HALF_BINARY_ROTATION_CHAIN.md) | \([.892,1)\) | At each radius one width is at most \(\epsilon\), the other two are within \(\eta\) of \(1/2\), for the three stated pairs \((\eta,\epsilon)\). HR1 allows marginal error \(1/4000\) and covers a total variation neighborhood of radius \(\arccos(r)/2000\) for balanced laws. The small label can vary arbitrarily with radius. |
 | [Rotation-chain comparison for a dominant width](THREE_CELL_HALF_BINARY_ROTATION_CHAIN.md#narrow-bands-of-dominant-widths) | \([.892,1)\) | The largest width lies in one of the specified overlapping bands starting at .80. The largest label and both smaller widths may vary with radius. HR4 allows marginal error \(1/4000\) and includes zero smaller widths. |
 | [Quarter-width comparison with common angular moments](THREE_CELL_QUARTER_WIDTH_COMPATIBILITY.md) | \([.892,.920]\) | Every width is at least \(1/4\) almost everywhere, or the extended relative excursion debit fits (QF4). The comparison uses the same labelled angular assignment in the width and moment bounds. |
+| [Quarter-width cross-regime exception comparison](THREE_CELL_QUARTER_WIDTH_SWITCHES.md) | \([.892,.920]\) for the composed debit test | The QF4 exception debit after subtracting the QX5 reserves is below its comparison margin. The reserves use the same regular, nearly binary and dominant widths and the same missing-label distribution. Arbitrary widths outside those three regions are allowed. |
 | [Mixed equal-thirds and half-binary palette](THREE_CELL_D900_MIXED_WIDTH_CONTINUATION.md) | \([.892,.920]\) | Each circle can use either equal thirds or any permutation of \((0,1/2,1/2)\). The radii using each palette and the missing label can vary arbitrarily. MHP1 includes a width total variation neighborhood of such laws. |
 | [Mixed equal-thirds and variable equal-pair widths](THREE_CELL_MIXED_EQUAL_PAIR.md) | \([.892,.920]\) for the variable family, \(r=.920\) for the wider fixed-parameter test | At each radius choose equal thirds or any permutation of \((c,(1-c)/2,(1-c)/2)\) with \(c\in[.24965,.24985]\) varying by radius. At .920 one common \(c\in[.220,.221]\) can be used on all nonequal radii. Every ordinary angular arrangement is covered. |
 | [Local relative comparison](LOCAL_GAUSSIAN_SCORE_WINNER_RIGIDITY.md) | \([.90,.95]\) | \(\gamma_2(A\ne T)\le10^{-260}\) in the B12 moment alignment. The radius is \(10^{-135}\) on \([.90,.91]\). |
@@ -117,7 +119,13 @@ uses one ordinary assignment for energy, slope, integrated winner
 tests and the original physical observations throughout the band.
 Its uniform errors are below \(10^{-6}\) in the deficit and each
 winner test and below \(10^{-4}\) in the slope comparison.
-A complete exclusion over either unresolved root is still missing.
+The entire pilot fibre and a neighborhood are now strictly
+excluded on this body by (PA1), which pays the \(10^{-6}\) value
+error on each exact realized moment vector. The finite angular
+sampling comparison (JP6) gives an alternative upper based on
+shared label agreements and no additive angular truncation.
+The rest of the low-positive-ray root and the unclassified
+first heads still require a complete upper comparison.
 
 ## Three missing implications
 
@@ -135,35 +143,25 @@ A complete exclusion over either unresolved root is still missing.
    moments. WA1–WA2 narrow that region using the same source
    widths in the annular score derivative budget. The linked-collar
    test also excludes a predominantly one-label mixed core.
-   Broad monotone width profiles can evade both conditions.
-   The width-floor reserves and the mixed-width certificate
-   control further regions. The joint polar approximation now supplies
-   the value, slope and score-winner rows on one ordinary moment body.
-   A complete upper bound on this body over the residual roots is missing.
-   One possible reduction for the rest
-   is to certify all continuous priced responses (AR3) of
-   the aligned-arc relaxation. This would settle the remaining branch
-   of the ordered first rectangle.
-3. **Prove automatic thin-exterior entry.** For every actual maximizer
-   at an explicit rate interval, obtain the thin binary exterior
-   about a single centered simplex required by XT1, or prove a
-   compatible energy comparison in a fitted pose. Existing EP1 and
-   the normal-mass taper control relative weight and seam terms on
-   their hypotheses. The centered translation example MO1 shows
-   that global balance and rotation alignment alone give insufficient
-   seam control. MP1–MP4 pay the fitted translation for compact
-   graph-free cores. MR3–MR5 control unbounded normal tails of the
-   binary self terms. MG2 composes them with the compact comparison
-   in the same prices when the near-seam transfers point in opposite
-   directions, or when the relative same-arrow debit is sufficiently
-   small. MG3 fits the comparison pose to a class of three affine or
-   controlled graph segments. Uniform entry from actual maximizing
-   geometry remains open. The high-profile estimate uses a finite
-   height guard or the slope condition in MG7.
-   [Thin-exterior propagation](THREE_CELL_THIN_EXTERIOR_PROPAGATION.md)
-   · [Relative weight and pinning](THREE_CELL_NEAR_ONE_EXACT_GAUSSIAN_PINNING.md)
-   · [Taper and translation obstruction](THREE_CELL_NEAR_ONE_RELATIVE_GAUSSIAN_TAPER.md)
-   · [Translation reserve and compact comparison](THREE_CELL_NEAR_ONE_PRICED_MOVING_POSE_PINNING.md)
+   The direct variable-row price closes the full pilot fibre and the
+   stated larger quadratic region. The remaining candidates must also
+   fail the quarter-width debit with all QX5 cross-regime reserves.
+   The rest of the low-positive-ray root still needs a complete direct
+   bound. A bounded interval-Newton proof certifies one local
+   maximizer of the finite midpoint model. A proof via priced
+   extremizers would also need a continuum response enclosure and
+   coverage of every active support and price region.
+3. **Complete the near-one entry and gluing.** The linear-regret
+   comparison derives global binary cone confinement and the fitted
+   height guard through physical tangent 20 for actual right contacts
+   under its stated clock. The shortened binary comparison retains a
+   positive exterior reserve under a relative rotation-gauge bound.
+   The next composition needs the clock on the intended interval, the
+   fitted gauge, and same-arrow seam absorption on the same candidate.
+   A bound on the absolute slope oscillation alone leaves the relative
+   seam test open as the profile and translation reserves tend to zero.
+   [Linear-regret exterior entry](THREE_CELL_NEAR_ONE_LINEAR_REGRET_EXTERIOR.md)
+   · [Fitted seam comparison](THREE_CELL_NEAR_ONE_PRICED_MOVING_POSE_PINNING.md)
 
 No conditional interval in this ledger fills the unrestricted gap
 without its missing implication. Once the first band closes, the
