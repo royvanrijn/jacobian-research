@@ -167,3 +167,200 @@ feasible matrix for the complete four-state relaxation.
 
 [Checker](check_three_cell_d900_triangle_obstruction_0920.py)
 · [Exact input](three_cell_d900_triangle_obstruction_0920.json).
+
+
+## Full four-state and angular PSD obstruction
+
+A second exact matrix satisfies the complete four-state same-label
+constraints and every discrete angular PSD block, as well as the
+balance, triangle, range, diagonal and total variation rows above.
+Its projected signed head is greater than \(2.98449\) at \(r=.920\),
+with excess greater than \(0.21333\) over the contact threshold.
+Thus those two strengthenings together leave a feasible adverse
+matrix.
+
+For four endpoints, represent the pair agreements by six entries
+in lexicographic edge order. The convex hull of their possible
+values with three labels is given by the six nonnegativity
+inequalities, twelve triangle inequalities, four centered-star
+inequalities and the three-label clique inequality. The star
+at endpoint \(i\) reads
+\[
+  \sum_{j\ne i}F_{ij}-\sum_{\substack{j<k\\j,k\ne i}}F_{jk}\le1,
+\]
+and the clique inequality requires the sum over all six edges to
+be at least one. The checker verifies the hull description exactly.
+It enumerates the independent choices of six active constraints
+from the 23 halfspaces by fraction-free integer elimination and
+checks that the feasible vertices are the 14 permitted partitions
+of four endpoints. The halfspaces give a bounded polytope because
+nonnegativity and the triangles imply that each edge is at most
+one.
+
+Use the same 14 grouped radial states, with probability vector
+\(\lambda\). The [second packet](three_cell_d900_psd_quartet_obstruction_0920.json)
+gives the 945 independent dyadic entries of an even array
+\(A_{ab,k}=A_{ba,k}=A_{ab,-k}\), with denominator \(2^{34}\).
+Set \(P=I-\lambda\lambda^{\mathsf T}/|\lambda|^2\) and define
+the balanced neutral array
+\[
+ H_{ab,k}=\frac13+\frac1{16}
+  \left[P_{ab}+\mathbf1_{\{a=b\}}
+    \left(\mathbf1_{\{k=0\}}-\frac1{16}\right)\right].
+\]
+The replay mixes \(99/100\) of \(A\) with \(1/100\) of \(H\)
+and corrects the row balance by the same formula as above.
+The exact correction has absolute value less than \(10^{-7}\)
+at every entry. The checker exhausts the radial indices and
+relative shifts for all triangles, stars and cliques of the
+dyadic array. Repeated endpoint states are included. Each neutral
+entry differs from \(1/3\) by at most \(1/8\), giving uniform
+strict slack of at least \(1/4\) in these inequalities before
+mixing. After the balance correction, the verified shape slack
+exceeds \(.0024\), and the smallest tested total variation
+slack exceeds \(.00198\).
+
+The nine angular Fourier matrices are real by evenness, and
+the matrices at the remaining frequencies are their conjugates.
+The centered zero block has \(\lambda\) as an exact null
+vector. A strictly positive principal submatrix obtained by
+deleting one coordinate with positive \(\lambda_a\) therefore
+proves positive semidefiniteness on the whole group space.
+Directed Cholesky verifies this principal submatrix and the
+eight complete nonzero blocks. The least verified pivot in any
+block exceeds \(7.17\cdot10^{-6}\).
+
+The projected Gram is represented by coordinates approximately
+\((.2117755215,.113;.0188524279,.0381076082)\), inside the
+same low-positive D900 region. The same coefficient and radial
+transfer rules apply. The stated positive excess is already
+present before any radial transfer charge.
+
+There is still a failure of joint three-label realization.
+Let \(C\) be the centered zero-frequency matrix, \(V\) the
+matrix of the two grouped probe vectors and \(D=\operatorname{diag}
+(\lambda)\). The replay proves a strictly positive weighted
+Schur residual
+\[
+  \operatorname{tr}\left[D\left(C-CV
+       (V^{\mathsf T}CV)^{-1}V^{\mathsf T}C\right)\right]
+      >.00667 .
+\]
+An actual three-label radial field gives a centered Gram of
+rank at most two. If the two probe columns have nonsingular
+Gram, its Schur residual vanishes. The shared label-frame
+constraints therefore reject the second matrix.
+[Common three-label frame and angular alias budget](THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md#a-common-three-label-frame-and-an-angular-alias-budget).
+
+The nonzero-frequency alias budget independently rejects this
+matrix. Write
+\[
+  B_1=\Lambda^{1/2}\widehat F_1\Lambda^{1/2}/
+             \operatorname{sinc}^2(\pi/16).
+\]
+On zero-based group indices \(1,2,4\), the replay verifies
+that the principal submatrix of \(B_1\) minus \(.002I\) is
+positive definite. Interlacing gives
+\(\tau_2(B_1)>.002\), where \(\tau_2\) sums the eigenvalues
+other than the two largest. For \(J=16\) and frequency one,
+the alias factor in (AL10) is \(15^2-1=224\). The replay proves
+\[
+ \operatorname{tr}(\Lambda\widehat F_0)
+   +2\bigl(\operatorname{tr}B_1+224\cdot .002\bigr)>1.7 .
+\]
+This violates (AL10) using this single sector and the zero
+mode. [Shared angular alias budget (AL10)](THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md#charge-higher-angular-rank-to-the-shared-alias-mass).
+
+The directed check reads the fixed dyadic packet and does not
+require a conic solver.
+
+~~~sh
+.venv/bin/python -Bu research/plurality-stability/check_three_cell_d900_psd_quartet_obstruction_0920.py
+~~~
+
+[Checker](check_three_cell_d900_psd_quartet_obstruction_0920.py)
+· [Exact input](three_cell_d900_psd_quartet_obstruction_0920.json).
+
+
+## Rank-two obstruction with the full alias budget
+
+A third exact matrix satisfies the preceding four-state and spatial
+conditions, has rank at most two in every centered Fourier block,
+and has a total de-aliased Parseval budget less than \(0.99667\).
+Its signed head still exceeds the contact threshold by more than
+\(0.20805\). The rank equalities and the angular alias inequalities
+can therefore hold simultaneously in the low-positive physical
+region while the signed objective remains adverse.
+
+The [packet](three_cell_d900_rank_two_obstruction_0920.json) supplies
+a \(14\times2\) factor \(U_\ell\) and a symmetric \(2\times2\)
+matrix \(S_\ell\) in each of the nine frequency blocks. The entries
+are dyadic with denominator \(2^{38}\). The checker subtracts the
+exact \(\lambda\)-weighted mean from each column of \(U_0\).
+It replaces each \(S_\ell\) by
+\((999/1000)(S_\ell+2^{-30}I)\) and checks positive definiteness by
+directed Cholesky. It forms the centered blocks
+\(C_\ell=U_\ell S_\ell U_\ell^{\mathsf T}\), using the corrected
+factors. This preserves rank at most two and makes \(C_0\lambda=0\)
+exactly. Inverting the discrete Fourier transform after restoring
+the constant \(1/3\) gives the finite kernel. The replay verifies
+exact balance, the range bounds and the lower diagonal bound,
+and checks all four-point hull inequalities with slack
+\(>.00066\). The tested total variation rows have slack \(>.00365\).
+
+For every \(1\le\ell\le7\), the rank tail \(\tau_2(B_\ell)\)
+in (AL10) vanishes. The checker verifies the stronger total trace
+bound
+\[
+  \frac13+\operatorname{tr}(\Lambda C_0)
+    +\sum_{\ell=1}^{8}
+       \frac{b_\ell\operatorname{tr}(\Lambda C_\ell)}
+                    {\operatorname{sinc}^2(\pi\ell/16)}
+       <.99667,\qquad
+  b_\ell=\begin{cases}2&1\le\ell\le7,\\1&\ell=8.\end{cases}
+\]
+This covers all subsets of sectors entering (AL10), including
+slack for the Nyquist mode. The radial Schur equality in (AL8)
+holds by rank two and the nonsingular projected probe Gram.
+The projected four-coordinate head is approximately
+\((.2142616887,.113;.0194170811,.0313920076)\).
+The replay encloses \(G_{11}>.06893\) and the signed head
+\(>2.97920\).
+
+The common label-simplex requirement in (AL8) rejects this matrix.
+Let \(S_0=L_0L_0^{\mathsf T}\) be the Cholesky factorization after
+the stated correction. The centered rows \(z_a=(U_0L_0)_a\) give
+coordinates for the rank-two Gram \(C_0\).
+Every realization of this Gram in the centered three-label plane
+is an orthogonal image of these rows. The three coordinates in
+any such label frame, up to relabelling, take the form
+\[
+  p_{ai}(\theta)=\frac13+\sqrt{\frac23}\,
+       z_a\cdot
+       \bigl(\cos(\theta+2\pi i/3),\sin(\theta+2\pi i/3)\bigr),
+  \qquad 0\le\theta\le2\pi/3 .
+\]
+Reflection of a label frame adds only a relabelling, since the
+three coordinate directions form a regular triangle. For the
+first two radial states, all these coordinate functions have
+derivatives of magnitude at most one. Divide the angle interval
+into 256 equal parts. At each midpoint choose the smallest
+directed upper for the six coordinate functions and add the
+half-length of the part. The largest of the resulting bounds
+is below \(-.02899\). Every frame therefore gives a negative
+mass in one of the first two states. The two permissible
+orientation arcs also have a strict gap by the geometric
+criterion (AL12). The replay verifies that their center distance
+modulo \(2\pi/3\) exceeds the sum of their radii by more than
+\(0.20226\) radians. A shared measurable width law, which would
+also have to satisfy (AL9), cannot realize this matrix.
+
+The directed check reads the fixed dyadic packet and uses no
+linear-program solver.
+
+~~~sh
+.venv/bin/python -Bu research/plurality-stability/check_three_cell_d900_rank_two_obstruction_0920.py
+~~~
+
+[Checker](check_three_cell_d900_rank_two_obstruction_0920.py)
+· [Exact input](three_cell_d900_rank_two_obstruction_0920.json).

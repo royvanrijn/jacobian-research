@@ -533,3 +533,203 @@ all triangles after exact balance correction and exceeds the
 signed-head threshold by more than \(.18735\). It violates
 a four-state three-label inequality and the angular Gram guard.
 [Directed grouped obstruction](THREE_CELL_D900_TRIANGLE_OBSTRUCTION_0920.md).
+
+## A common three-label frame and an angular alias budget
+
+Positive semidefinite Fourier blocks retain pairwise compatibility.
+A centered three-label assignment has only two label directions.
+This adds a rank constraint at frequency zero and a joint trace
+constraint at the nonzero frequencies. Neither condition needs
+the value-contact or slope hypotheses.
+
+### Recover the radial Gram from two labelled probes
+
+Let \(p_a\) be the vector of the three conditional masses on
+radial state \(a\), and set \(z_a=p_a-\mathbf1/3\).
+Put \(C=\widehat F_0-\mathbf1\mathbf1^{\mathsf T}/3\), so
+\(C_{ab}=z_a\cdot z_b\) by (AL5). Let \(B\) have two columns
+\((\lambda_a c^{(j)}_a)_a\) representing any two approximated
+radial probes, and let \(U\) have columns
+\(u_j=\sum_a B_{aj}z_a\). The projected probe Gram is
+\(G=B^{\mathsf T}CB=U^{\mathsf T}U\). If \(G\succ0\), put
+\(b_a=(CB)_{a,\cdot}^{\mathsf T}\). Then the exact identities are
+\[
+  C=CB\,G^{-1}B^{\mathsf T}C,\qquad
+  p_a=\mathbf1/3+UG^{-1}b_a.                                 \tag{AL8}
+\]
+Indeed \(u_1,u_2\) span the centered label plane, so the
+first identity is equality in the Gram projection onto
+those two columns. The second follows from
+\(b_a=U^{\mathsf T}z_a\).
+
+For prescribed actual projected head coordinates \(U\),
+(AL8) also characterizes the compatibility of the
+**state-level** width table. If \(G=U^{\mathsf T}U\succ0\)
+and \(C\lambda=0\), an exact factorization by these labelled
+state masses exists precisely when the first identity holds
+and each \(b_a\) belongs to the same triangle with vertices
+\(U^{\mathsf T}\mathbf e_i\), \(1\le i\le3\).
+The three masses in the displayed formula sum to one.
+They are nonnegative by the triangle constraint, their mean
+under \(\lambda\) is balanced, and their centered Gram
+and two probes are exactly \(C,U\). In the absence of
+a prescribed label frame, one common placement of the
+two probe vectors must work for all states.
+
+For overlapping radial states, also require the recovered
+\(p_a\) to be the averages of a shared measurable width law.
+The exact support in any collection of three-label prices
+\(\omega_a\) is
+\[
+ \sum_a\omega_a\cdot p_a\le
+ \int \max_{1\le i\le3}\ \sum_a
+                  \omega_{ai} w_a(t)/\lambda_a\,d\nu(t).      \tag{AL9}
+\]
+All these inequalities together characterize the image of
+pointwise simplex-valued widths. This follows by separation
+of the compact convex moment image; its support value is
+attained by selecting a measurable maximizing label at each
+radius. Imposing the balanced mean on the state table gives
+exact ordinary balance because the state weights sum to
+one. The support at a specified price does not, by itself,
+supply a joint angular realization.
+
+For example, one can retain the diagonal constraints
+\(C_{aa}=b_a^{\mathsf T}G^{-1}b_a\) when subdividing a
+moment region. For a fixed \(G_-\succ0\) with \(G_-\preceq G\),
+an affine upper secant of \(b_a^{\mathsf T}G_-^{-1}b_a\)
+on the current two-dimensional row box supplies a valid
+LP cut. A nonzero diagonal Schur residual rejects a
+candidate regardless of its positive-semidefinite test.
+A singular probe Gram does not weaken the rank restriction:
+all three-by-three principal minors of \(C\) still vanish,
+or one can switch to a nonsingular pair of probe columns
+if the radial width Gram has rank two.
+
+
+### Charge higher angular rank to the shared alias mass
+
+Let \(\Lambda=\operatorname{diag}(\lambda_a)\), and let
+\(L\subset\{1,\ldots,\lfloor(J-1)/2\rfloor\}\).
+For \(\ell\in L\) define
+\[
+ \begin{split}
+   B_\ell &=
+     \Lambda^{1/2}\widehat F_\ell\Lambda^{1/2}
+                       /\operatorname{sinc}^2(\pi\ell/J),\\
+   A_\ell &=\Lambda^{1/2}Z_\ell Z_\ell^*\Lambda^{1/2},
+   \qquad
+   \beta_\ell=\left(\frac{\ell}{J-\ell}\right)^2 .
+ \end{split}
+\]
+Here \(A_\ell\) has rank at most two because the three
+nonconstant Fourier coefficients sum to zero. Using (AL5)
+gives \(E_\ell=B_\ell-A_\ell\succeq0\), and
+\[
+   \operatorname{tr}E_\ell
+    \le \beta_\ell\!\!
+       \sum_{\substack{m\equiv\ell\ (J)\\m\ne\ell}}
+            \operatorname{tr}(\Lambda Z_mZ_m^*).
+\]
+Indeed every ratio of squared sinc factors is
+\(\ell^2/m^2\), with \(|m|\ge J-\ell\) in the sum.
+Let \(\tau_2(B)\) be the sum of all but the two largest
+eigenvalues of a positive semidefinite matrix \(B\).
+Then \(\operatorname{tr}E_\ell\ge\tau_2(B_\ell)\).
+To see this compress \(E_\ell\) to the orthogonal
+complement of the range of \(A_\ell\) and use the
+variational characterization of the sum of the smallest
+eigenvalues of \(B_\ell\).
+
+Circular Parseval, followed by Jensen on each radial state,
+gives \(\sum_m\operatorname{tr}(\Lambda Z_mZ_m^*)\le1\).
+The residue classes \(\pm\ell\), \(\ell\in L\), are disjoint,
+and conjugate classes have the same energy. Their combined
+true energy is therefore bounded below by the sum of the
+observed energies plus their alias debits. Explicitly,
+\[
+   \operatorname{tr}(\Lambda\widehat F_0)
+     +2\sum_{\ell\in L}
+       \left[\operatorname{tr} B_\ell+
+            (\beta_\ell^{-1}-1)\tau_2(B_\ell)\right]\le1.       \tag{AL10}
+\]
+This shares the same ordinary-assignment Parseval budget
+across the different Fourier blocks. If a matrix uses a
+third angular color direction in a small residue class, that
+direction must come from the distant aliases and costs at
+least the corresponding factor \(\beta_\ell^{-1}-1\).
+The debit can also distinguish the successive aliases.
+Order the integers \(m_j\equiv\ell\pmod J\) by increasing
+\(|m_j|\), starting with \(m_1=\ell\), and set
+\(c_j=(\ell/m_j)^2\).
+Every partial sum of the first \(k\) positive matrices
+in \(B_\ell\) has rank at most \(2k\).
+Writing \(T_k(B_\ell)=\sum_{i>2k}\lambda_i(B_\ell)\) for
+the ordered spectral tail, the remaining matrices must
+have trace at least \(T_k(B_\ell)\).
+If \(n\) is the state count, this gives the stronger debit
+\[
+  \operatorname{tr} B_\ell+
+    \sum_{k=1}^{\lfloor(n-1)/2\rfloor}
+           (c_{k+1}^{-1}-c_k^{-1})T_k(B_\ell)                 \tag{AL11}
+\]
+in place of each bracket of (AL10).
+To verify it, let \(d_j\) be the trace of the \(j\)-th
+matrix in the alias sum, including its factor \(c_j\).
+The unattenuated mass is \(\sum_j d_j/c_j\). Write
+\(c_j^{-1}=1+\sum_{k<j}(c_{k+1}^{-1}-c_k^{-1})\) and use
+\(\sum_{j>k}d_j\ge T_k(B_\ell)\). All coefficients have
+the lower-bound sign. The expression is sharp for a
+generic positive semidefinite decomposition into rank-two
+terms: assign the largest two eigenvalues to the first
+alias, the next two to the second, and so on. Actual
+conditional labels impose further constraints.
+
+The spectral lower bounds can also be taken on any fixed
+orthonormal compression in the weighted radial state space.
+Eigenvalue interlacing gives lower bounds on the spectral
+tails of the full block. In particular a three-dimensional
+compression with minimum eigenvalue \(b>0\) certifies
+\(T_1(B_\ell)\ge b\). This allows directed tests within
+the span of selected physical probes. The global low-ray
+comparison remains to be established.
+
+### Check the common placement in the label simplex
+
+Even a rank-two, exactly balanced radial Gram may fail to
+give nonnegative label masses. This can be checked without
+introducing a new field of label variables. Factor the
+centered radial Gram into planar row vectors \(z_a\) and
+write \(r_a=|z_a|\). The centered label triangle has inradius
+\(h=1/\sqrt6\) and circumradius \(2h\).
+If \(r_a\le h\), state \(a\) puts no restriction on the
+rotation. If \(r_a>2h\), no placement is possible.
+For \(h<r_a\le2h\), its permissible angular deviation
+from the nearest vertex direction is at most
+\[
+           \vartheta_a=\frac\pi3-\arccos(h/r_a).
+\]
+Indeed the closest side normal makes angle
+\(\pi/3-|\vartheta|\) with a vector at deviation
+\(\vartheta\) from a vertex direction. Its projection
+must be at most \(h\).
+
+Write \(\phi_a\) for the angle of \(z_a\) in the chosen
+factorization. A common rotation exists exactly when the
+arcs centered at \(-\phi_a\) with radii \(\vartheta_a\)
+intersect on the circle of length \(2\pi/3\), omitting
+the states with \(r_a\le h\). Reflection just reflects
+the entire chosen frame and preserves this existence test.
+Consequently any two states with \(r_a,r_b>h\) must satisfy
+\[
+ \operatorname{dist}\left(
+   \arccos\!\left(\frac{C_{ab}}{\sqrt{C_{aa}C_{bb}}}\right),
+                          \frac{2\pi}{3}\mathbb Z\right)
+                    \ \le\ \vartheta_a+\vartheta_b .           \tag{AL12}
+\]
+This test uses only three Gram entries and is reversible for
+a two-state table. For larger tables use the intersection
+with all states in one rotation. A prescribed physical
+head can further restrict that rotation, and the recovered
+masses must still satisfy the shared radial support (AL9)
+before testing their angular realizability.

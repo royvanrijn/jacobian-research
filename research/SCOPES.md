@@ -28082,6 +28082,76 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Reconstruct all finite entries and triangles from the exact integer packet, bound Bernstein masses and total variations by Arb and evaluate the interpolated Hermite head with exact angular aliases. A two-dimensional label factorization places the projected Gram in the specified low ray. The quantified obstruction concerns only the represented finite relaxation.
 
+### PIS-THREE-CELL-D900-COMMON-LABEL-FRAME-ALIAS-BUDGET
+
+[Rank-two radial and angular alias constraints for a common three-label partition](plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md)
+
+**Exact scope:** For every ordinary balanced planar partition, the AL4 finite covariance arrays satisfy AL8–AL12. The centered radial block is recovered exactly from any nonsingular two-probe Gram. Its state masses use a single labelled simplex frame; overlapping mass tables satisfy the exact common radial support. At nonzero frequencies all rank beyond the leading two must be funded by the suppressed aliases using a shared Parseval budget.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use the two centered label directions and exact zero-frequency de-aliasing. Support functions characterize the common measurable width law. For the nonzero alias budget, the first k terms have rank at most 2k; eigenvalue interlacing and telescoping inverse sinc-square coefficients charge the successive weighted spectral tails.
+
+### PIS-THREE-CELL-D900-PSD-QUARTET-OBSTRUCTION-0920
+
+[A directed adverse finite matrix even with the complete four-state and PSD conditions](plurality-stability/THREE_CELL_D900_TRIANGLE_OBSTRUCTION_0920.md)
+
+**Exact scope:** At .920 a dyadic grouped matrix with exact Gaussian balance satisfies range, diagonal, all tested total-variation rows, all finite triangles, complete four-state three-label hull constraints and all angular PSD blocks, with projected two-probe Gram in the physical low-positive ray. Its finite signed objective exceeds the threshold by more than .21333. Both the exact radial rank equation AL8 and the first-sector alias budget AL10 reject it.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Reconstruct the exact grouped input after mixing and balance correction. Exhaustively enumerate the four-point hull, check the inequalities over all tuples, and use interval Cholesky for the angular blocks. Evaluate the signed projection and locate its Gram with a two-dimensional label factorization. The weighted radial Schur residual is positive, and a three-coordinate first-frequency compression proves an alias budget above one.
+
+### PIS-THREE-CELL-REGRET-PHASE-CLEARING-AND-CUTS
+
+[Actual linear-regret phase clearing and simultaneous single-crossing collar cuts](plurality-stability/THREE_CELL_REGRET_PHASE_CLEARING_AND_CUTS.md)
+
+**Exact scope:** For balanced planar actual maximizers and rho>=39/40, LR1 bounds the signed cut residual by 110 sigma ell at ell=L1^(1/3)+sigma sqrt(24 log(1/sigma))<=1. It gives exact spectator clearing under the local Gaussian guards. At ell<=10^(-14), there are two simultaneous regular sections in one simplex frame with one crossing per ray and a common central component in the corresponding triangles.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Separate the conditional normal and tangent cutoffs. The linear score regret pays transfers off each reference pair and the remaining small-normal region keeps the signed Gaussian cancellation. A reverse crossing costs a quantitatively bounded portion of residual by the actual local gradient bound; packing their longitudinal positions leaves two clean sections.
+
+### PIS-THREE-CELL-INDEPENDENT-TAIL-MEANS-995
+
+[A whole adverse aligned family with independent balanced leading means on the tail](plurality-stability/THREE_CELL_ASYMMETRIC_995_FAMILY.md)
+
+**Exact scope:** Throughout [.99488,.995016], TA15 allows independent leading means on all 53 tail rings with one exact balance relation, panel-balanced measurable oscillations, and the specified arbitrary spectator tail envelope. All ordinary angular realizations are strictly suboptimal, and the whole subfamily with |g|<=.0001 has positive independently aligned-arc excess. The core retains the original fixture.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** A rational balanced sign profile and its full box of mean perturbations retain greater linear credit than the three earlier prescribed directions. A directed polar price chord, Gaussian tails and panel-price oscillations certify that credit. The existing fixed-core angular reserve pays the aligned excess and the lower aligned witness is also uniform.
+
+### PIS-THREE-CELL-D900-RANK-TWO-OBSTRUCTION-0920
+
+[A directed rank-two finite obstruction rejected by the common label simplex](plurality-stability/THREE_CELL_D900_TRIANGLE_OBSTRUCTION_0920.md)
+
+**Exact scope:** At .920 an exact dyadic factor matrix satisfies the complete four-state and PSD conditions, all checked total-variation rows, radial rank two, and the full rank-two angular alias budget. Its projected physical Gram lies in the low-positive ray and the signed objective exceeds the threshold by more than .20805. No common orientation can place the first two state widths in the three-label simplex.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use exact weighted balance centering on the two zero-mode columns and a positive two-by-two factor in every frequency. Verify every four-state tuple and exact state weights. AL12 gives disjoint permissible label-frame arcs, and a separate directed angle cover bounds the best possible minimum state mass below zero.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

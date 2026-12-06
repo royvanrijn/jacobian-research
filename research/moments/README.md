@@ -2006,6 +2006,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Noise-scale curvature and local graphs of actual maximizing interfaces | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LOCAL_CURVATURE_FROM_STABILITY.md) |
 | Independent width means throughout the complete .995 core | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md) |
 | A directed adverse finite triangle matrix on the .920 low-positive ray | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_TRIANGLE_OBSTRUCTION_0920.md) |
+| Rank-two radial and angular alias constraints for a common three-label partition | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md) |
+| A directed adverse finite matrix even with the complete four-state and PSD conditions | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_TRIANGLE_OBSTRUCTION_0920.md) |
+| Actual linear-regret phase clearing and simultaneous single-crossing collar cuts | Internal result | proved | [Source](../plurality-stability/THREE_CELL_REGRET_PHASE_CLEARING_AND_CUTS.md) |
+| A whole adverse aligned family with independent balanced leading means on the tail | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ASYMMETRIC_995_FAMILY.md) |
+| A directed rank-two finite obstruction rejected by the common label simplex | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_TRIANGLE_OBSTRUCTION_0920.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

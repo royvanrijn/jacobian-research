@@ -559,3 +559,150 @@ perimeter bound.
 [Quadratic radial averaging (FW4)](THREE_CELL_D900_CYCLIC_FIXTURE_WIDTH_FAMILY.md#quadratic-radial-averaging-for-the-asymmetric-995-family)
 · [Core width transfer (ST30)](THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md#combining-the-core-and-tail-perturbations)
 · [Perimeter bound (IB2)](THREE_CELL_GLOBAL_INTERFACE_BOUNDS.md#a-global-matrix-bound-on-volume-flux).
+
+
+## Independent mean perturbations on the entire tail
+
+Keep the original core widths up to annulus 105 and the tail spectator
+envelope \(\eta=.212\) on annuli 105 through 146 and \(\eta=.278\)
+thereafter. Let \(I_j\), \(105\le j\le157\), be the 53 original tail
+annuli, \(m_j=\nu(I_j)\), and let \(v_j\) be the following rational
+balanced sign profile. Its positive set is
+\[
+ \{105,106,107,108,112,113,114,122,123,124,126,127,128,
+   130,131,134,135,137,139,141,142,143,146,147,150,151,152,156\}.
+\]
+It equals \(1\) on this set and \(-1\) on the other tail annuli
+except for annulus 154. Define \(v_{154}\) by
+\(\sum_j m_jv_j=0\). The replay verifies \(|v_{154}|\le1\).
+
+Write \(H^0(t)=.0012\,v_j\) on \(I_j\). Choose independent real
+means \(h_j\in[-.0002,.0002]\) with \(\sum_jm_jh_j=0\).
+The leading perturbation can be \(H=H^0+h_j\) on \(I_j\).
+It can also be any measurable \(H\) with the same bound
+\(|H-H^0|\le.0002\) and mean \(H^0+h_j\) on each panel of a
+subdivision of \(I_j\) of physical radial lengths at most
+\(10^{-5}\). Take any measurable radial \(g\) with
+\(\int g\,d\nu=0\) and \(|g|+|H|/2\le\eta\) in the tail.
+Set both perturbations zero on the core. The widths are
+\[
+ (x+H,\ b-H/2+g,\ b-H/2-g).
+\]
+Throughout the band \([.99488,.995016]\) every ordinary angular
+realization \(A\) of these widths has
+\[
+ S_\rho(T)-S_\rho(A)>1.4\cdot10^{-6}.
+\]
+For the subfamily \(|g|\le.0001\), the independently centered
+arc objective nevertheless satisfies
+\[
+ U_\rho(p)-S_\rho(T)>1.2\cdot10^{-5}.
+ \tag{TA15}
+\]
+There are 52 independent balanced leading means, including means
+on the outermost annuli. The three leading directions of (TA10)
+are no longer imposed. The adverse aligned subfamily includes
+independent measurable spectator asymmetry.
+
+### Directed linear price and angular comparison
+
+At the equal-spectator fixture the first variation in \(g\)
+vanishes. Denote the pointwise leading price at rate \(r\) by
+\(P_r(t)=2(U_1(R,\pi x(t))-U_2(R,\pi b(t)))\) with
+\(R=\sqrt{2t}\), where the \(U_i\) are the conditional scores
+of the individually centered reference arcs. Write
+\(P_{r,j}=\int_{I_j}P_r\,d\nu\). Formula (JR8) gives the finite
+derivative computation described in (ST34). It remains valid for
+all tail radii, including the unbounded final annulus.
+
+Use 4100 degrees and 240 harmonics. In the retained degrees,
+if \(m_0\) is the first omitted admissible positive harmonic,
+the coefficient ratio
+\(b_{n,m+2}/b_{n,m}=(n-m)/(n+m+2)\) decreases in \(m\).
+The omitted angular part of a single-label price without its
+outer factor \(2(1-r^2)r^n\mu_n(I_j)\) is at most
+\[
+ \frac{2b_{n,m_0}}
+ {\pi m_0(1-(n-m_0)/(n+m_0+2))}.
+\]
+Here the factor two counts signed harmonics and
+\(|c_m(w)|\le1/(\pi m)\). For the omitted degrees, the angular
+sum is at most \(2+\log(n+1)\), using \(b_{n,m}\le1\) and
+the harmonic series bound. A linear upper bound on this logarithm
+at the first omitted degree gives an explicit geometric tail.
+The combined error is below \(2\cdot10^{-7}\) in each
+integrated annular price. This uses only \(\mu_n(I_j)\le1\)
+in the error bounds.
+
+For the annular means the first variation at either endpoint
+is bounded above by
+\[
+ .0012\sum_j P_{r,j}v_j+
+ .0002\sum_j\big|P_{r,j}+.0044m_j\big|.
+\]
+The common price in the second term multiplies the exact
+balance equation on the \(h_j\). Between endpoints use the
+absolute second derivative of the conditional Gaussian score.
+From the logarithmic derivatives in (TA12), the pointwise
+bound on \(P_r''\) is
+\[
+ 2\left[
+ \frac{2R^2}{d_u}
+ +\frac{4u\sqrt{2/\pi}\,R}{d_u^{3/2}}
+ +\frac{8u^2+4(1+u^2)/\mathrm e}{d_u^2}
+ \right],
+\]
+where \(u=.995016\) and \(d_u=1-u^2\). The indicators are
+centered by \(1/2\) inside each second derivative. With
+\(L=\log(4/3)\), integrate \(R^2=2t\) exactly on the tail
+and use \(R\le t+1\) for the term linear in \(R\). Multiplying
+by \(.0014(u-l)^2/8\) bounds the rate chord error for every
+annular mean vector in the box. On each refined panel subtract
+\(P_r\) at the physical midpoint. The radial Lipschitz bound
+is \(4u/\sqrt{2\pi d_u}<16\), so the panel debit is at most
+\(8\cdot10^{-5}\cdot .0014\cdot(3/4)\).
+
+The positive leading Taylor term in (TA2) uses the global
+cosine cap \(.52\) when the perturbed endpoint is in the tail.
+With the tilt \(.36\), the resulting Gaussian bound on this
+term is the same one as in (TA12) with \(|H|\le.0014\).
+The uniform leading credit after this term and the chord and
+panel debits exceeds \(5.6544\cdot10^{-6}\).
+The five original spectator rectangles contribute less than
+\(8.30\cdot10^{-8}\) by (TA12). The angular reserve on the
+unchanged core is \(76523/10^9\) at \(.995\). Apply (TA6) on
+the left and (TA7) at cutoff 15 on the right, and use the exact
+aligned upper heads and the relative simplex curvature bound
+500 for the base profile on the two slabs. The directed join
+gives ordinary deficit above \(1.4145\cdot10^{-6}\).
+
+### Positive aligned excess on the subfamily
+
+At the nominal law \(x+H^0\) with equal spectators, the four
+directed aligned lower heads and the curvature bound 25000
+from (TA12) give a continuous lower bound for the aligned
+excess. Compare any prescribed \(h,g\) to this nominal law.
+The nominal leading score prices at \(.995\) are computed by
+the same polar derivative. Their total absolute contribution
+is bounded by the amplitude \(.0002\) times the sum of their
+absolute integrated prices. Add the absolute first rate
+derivative bound
+\(2(\sqrt{2/\pi}\,R/\sqrt{d_u}+4u/(\mathrm e d_u))\)
+and the analogous fine-panel debit. The nominal spectator
+first variation again cancels. In (TA2) discard the positive
+term and bound the negative term by the row at cosine one.
+The sum of squared width deviations from the nominal law
+is \(\tfrac32(H-H^0)^2+2g^2\). The row bound integrates
+against \(2+2u\sqrt{\pi t/d_u}\), using
+\(2\sqrt t\le t+1\) on the tail. These debits leave a directed
+aligned excess greater than \(1.6349\cdot10^{-5}\) for the
+whole subfamily.
+
+~~~sh
+.venv/bin/python -Bu research/plurality-stability/check_three_cell_independent_tail_995.py
+~~~
+
+[Exact fixture](three_cell_signed_two_mode_no_go_995.json)
+· [Directed tail replay](check_three_cell_independent_tail_995.py)
+· [Polar expansion (JR8)](THREE_CELL_JOINT_RADIAL_DUAL.md#exact-finite-joint-feasibility)
+· [Core price formula (ST34)](THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md#independent-core-mean-directions-without-a-sign-condition).

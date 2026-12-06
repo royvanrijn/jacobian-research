@@ -45238,6 +45238,161 @@
               "domain": "The stated four-state tuple for the same matrix at .920."
             }
           ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-COMMON-LABEL-FRAME-ALIAS-BUDGET",
+          "title": "Rank-two radial and angular alias constraints for a common three-label partition",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md",
+          "scope": "For every ordinary balanced planar partition, the AL4 finite covariance arrays satisfy AL8–AL12. The centered radial block is recovered exactly from any nonsingular two-probe Gram. Its state masses use a single labelled simplex frame; overlapping mass tables satisfy the exact common radial support. At nonzero frequencies all rank beyond the leading two must be funded by the suppressed aliases using a shared Parseval budget.",
+          "verification_note": "Use the two centered label directions and exact zero-frequency de-aliasing. Support functions characterize the common measurable width law. For the nonzero alias budget, the first k terms have rank at most 2k; eigenvalue interlacing and telescoping inverse sinc-square coefficients charge the successive weighted spectral tails.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": []
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-PSD-QUARTET-OBSTRUCTION-0920",
+          "title": "A directed adverse finite matrix even with the complete four-state and PSD conditions",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_TRIANGLE_OBSTRUCTION_0920.md",
+          "scope": "At .920 a dyadic grouped matrix with exact Gaussian balance satisfies range, diagonal, all tested total-variation rows, all finite triangles, complete four-state three-label hull constraints and all angular PSD blocks, with projected two-probe Gram in the physical low-positive ray. Its finite signed objective exceeds the threshold by more than .21333. Both the exact radial rank equation AL8 and the first-sector alias budget AL10 reject it.",
+          "verification_note": "Reconstruct the exact grouped input after mixing and balance correction. Exhaustively enumerate the four-point hull, check the inequalities over all tuples, and use interval Cholesky for the angular blocks. Evaluate the signed projection and locate its Gram with a two-dimensional label factorization. The weighted radial Schur residual is positive, and a three-coordinate first-frequency compression proves an alias budget above one.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_psd_quartet_obstruction_0920.py",
+          "artifact_hash": "sha256:45fa3bbff54e8ee6f1f8e22c20ada51d94b762c690f35f72192b94fb52af88e6",
+          "evidence": [
+            "plurality-stability/three_cell_d900_psd_quartet_obstruction_0920.json",
+            "plurality-stability/three_cell_d900_triangle_obstruction_0920.json"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_psd_quartet_obstruction_0920.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Strengthened finite relaxation excess",
+              "sense": "lower",
+              "expression": ".21333",
+              "domain": "Specified grouped obstruction at rho=.920."
+            },
+            {
+              "quantity": "Single-sector required Parseval budget",
+              "sense": "lower",
+              "expression": "1.72272",
+              "domain": "Same matrix, using its first angular block and the ordinary three-label rank limit."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-REGRET-PHASE-CLEARING-AND-CUTS",
+          "title": "Actual linear-regret phase clearing and simultaneous single-crossing collar cuts",
+          "canonical_source": "plurality-stability/THREE_CELL_REGRET_PHASE_CLEARING_AND_CUTS.md",
+          "scope": "For balanced planar actual maximizers and rho>=39/40, LR1 bounds the signed cut residual by 110 sigma ell at ell=L1^(1/3)+sigma sqrt(24 log(1/sigma))<=1. It gives exact spectator clearing under the local Gaussian guards. At ell<=10^(-14), there are two simultaneous regular sections in one simplex frame with one crossing per ray and a common central component in the corresponding triangles.",
+          "verification_note": "Separate the conditional normal and tangent cutoffs. The linear score regret pays transfers off each reference pair and the remaining small-normal region keeps the signed Gaussian cancellation. A reverse crossing costs a quantitatively bounded portion of residual by the actual local gradient bound; packing their longitudinal positions leaves two clean sections.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [],
+          "bounds": [
+            {
+              "quantity": "Signed cut residual",
+              "sense": "upper",
+              "expression": "110*sigma*ell",
+              "domain": "LR1 for positive maximizing correlation in the stated interval and ell<=1."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-INDEPENDENT-TAIL-MEANS-995",
+          "title": "A whole adverse aligned family with independent balanced leading means on the tail",
+          "canonical_source": "plurality-stability/THREE_CELL_ASYMMETRIC_995_FAMILY.md",
+          "scope": "Throughout [.99488,.995016], TA15 allows independent leading means on all 53 tail rings with one exact balance relation, panel-balanced measurable oscillations, and the specified arbitrary spectator tail envelope. All ordinary angular realizations are strictly suboptimal, and the whole subfamily with |g|<=.0001 has positive independently aligned-arc excess. The core retains the original fixture.",
+          "verification_note": "A rational balanced sign profile and its full box of mean perturbations retain greater linear credit than the three earlier prescribed directions. A directed polar price chord, Gaussian tails and panel-price oscillations certify that credit. The existing fixed-core angular reserve pays the aligned excess and the lower aligned witness is also uniform.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_independent_tail_995.py",
+          "artifact_hash": "sha256:c25e873ec0f1345d87717273180ab17d32d4e4710a72023728ca8923c911aabb",
+          "evidence": [
+            "plurality-stability/three_cell_signed_two_mode_no_go_995.json"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_independent_tail_995.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Ordinary stability deficit",
+              "sense": "lower",
+              "expression": "1.4e-6",
+              "domain": "All ordinary realizations of TA15 on [.99488,.995016]."
+            },
+            {
+              "quantity": "Independently aligned excess",
+              "sense": "lower",
+              "expression": "1.2e-5",
+              "domain": "Subfamily of TA15 with |g|<=.0001 on the same interval."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-RANK-TWO-OBSTRUCTION-0920",
+          "title": "A directed rank-two finite obstruction rejected by the common label simplex",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_TRIANGLE_OBSTRUCTION_0920.md",
+          "scope": "At .920 an exact dyadic factor matrix satisfies the complete four-state and PSD conditions, all checked total-variation rows, radial rank two, and the full rank-two angular alias budget. Its projected physical Gram lies in the low-positive ray and the signed objective exceeds the threshold by more than .20805. No common orientation can place the first two state widths in the three-label simplex.",
+          "verification_note": "Use exact weighted balance centering on the two zero-mode columns and a positive two-by-two factor in every frequency. Verify every four-state tuple and exact state weights. AL12 gives disjoint permissible label-frame arcs, and a separate directed angle cover bounds the best possible minimum state mass below zero.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_rank_two_obstruction_0920.py",
+          "artifact_hash": "sha256:daf1110b128a1bba3e490861c32b86dcc5cf875ea06dea891309cc1dc6d1114d",
+          "evidence": [
+            "plurality-stability/three_cell_d900_rank_two_obstruction_0920.json",
+            "plurality-stability/check_three_cell_d900_psd_quartet_obstruction_0920.py",
+            "plurality-stability/three_cell_d900_triangle_obstruction_0920.json"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_rank_two_obstruction_0920.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Rank-two finite relaxation excess",
+              "sense": "lower",
+              "expression": ".20805",
+              "domain": "Specified exact grouped obstruction at rho=.920."
+            },
+            {
+              "quantity": "Missing common rotation arc gap",
+              "sense": "lower",
+              "expression": ".20226",
+              "domain": "First two radial states of the same matrix, in radians."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -610260,7 +610415,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_ASYMMETRIC_995_FAMILY.md",
-          "sha256": "23133e5bf0f482ee76a7bd5383f48c1b29adf4570493507dc74d2e94cb5fd53e",
+          "sha256": "75731b5a7714e9ac3c1be8a1c7ac0cd666ce178c9f8cd9f920f3f9404cad5d08",
           "locator": "TA1–TA9, in particular Asymmetry on three quarters of the radial mass"
         }
       },
@@ -610351,7 +610506,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_ASYMMETRIC_995_FAMILY.md",
-          "sha256": "23133e5bf0f482ee76a7bd5383f48c1b29adf4570493507dc74d2e94cb5fd53e",
+          "sha256": "75731b5a7714e9ac3c1be8a1c7ac0cd666ce178c9f8cd9f920f3f9404cad5d08",
           "locator": "Three independent leading-width directions and wider band, TA10–TA12"
         }
       },
@@ -610717,7 +610872,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_ASYMMETRIC_995_FAMILY.md",
-          "sha256": "23133e5bf0f482ee76a7bd5383f48c1b29adf4570493507dc74d2e94cb5fd53e",
+          "sha256": "75731b5a7714e9ac3c1be8a1c7ac0cd666ce178c9f8cd9f920f3f9404cad5d08",
           "locator": "Independently changed leading widths and arbitrary core variation, TA13–TA14"
         }
       },
@@ -610918,7 +611073,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md",
-          "sha256": "175215f003f20fb157bdca18362b48e2c92c4fd1938d6da6f842063d03d5d6b6",
+          "sha256": "a9734de2e417b0dad65409dc59dd1ddd3f456aaf05a9822dc6d589609b9c8140",
           "locator": "Formal full-covariance completion and all rate anchors"
         }
       },
@@ -610933,7 +611088,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md",
-          "sha256": "175215f003f20fb157bdca18362b48e2c92c4fd1938d6da6f842063d03d5d6b6",
+          "sha256": "a9734de2e417b0dad65409dc59dd1ddd3f456aaf05a9822dc6d589609b9c8140",
           "locator": "Radial localization and joint clipped-frequency bound, AL1–AL2"
         }
       },
@@ -611052,7 +611207,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md",
-          "sha256": "175215f003f20fb157bdca18362b48e2c92c4fd1938d6da6f842063d03d5d6b6",
+          "sha256": "a9734de2e417b0dad65409dc59dd1ddd3f456aaf05a9822dc6d589609b9c8140",
           "locator": "Finite triangle comparison with exact angular discretization, AL3–AL7"
         }
       },
@@ -611111,8 +611266,84 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_TRIANGLE_OBSTRUCTION_0920.md",
-          "sha256": "3c0f88e80a3120871e6a3be7dbc715cdeb6133fb9fee229c93b6486456553f59",
+          "sha256": "10bf4467ba39308ab99565280335af7873cb39cf46f443a431c6b8dc53c01db2",
           "locator": "Exact balance, full finite triangles, projected Gram and rejected angular constraints"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-COMMON-LABEL-FRAME-ALIAS-BUDGET",
+        "premises": [
+          "PIS-THREE-CELL-D900-POSITIVE-STATES-TRIANGLE-TRANSFER"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-COMMON-LABEL-FRAME-ALIAS-BUDGET",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md",
+          "sha256": "a9734de2e417b0dad65409dc59dd1ddd3f456aaf05a9822dc6d589609b9c8140",
+          "locator": "Common three-label frame and stratified alias mass budget and common orientation arcs, AL8–AL12"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-PSD-QUARTET-OBSTRUCTION-0920",
+        "premises": [
+          "PIS-THREE-CELL-D900-TRIANGLE-RELAXATION-OBSTRUCTION-0920",
+          "PIS-THREE-CELL-D900-COMMON-LABEL-FRAME-ALIAS-BUDGET"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-PSD-QUARTET-OBSTRUCTION-0920",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_TRIANGLE_OBSTRUCTION_0920.md",
+          "sha256": "10bf4467ba39308ab99565280335af7873cb39cf46f443a431c6b8dc53c01db2",
+          "locator": "Complete four-state and Fourier PSD obstruction, plus the two exact rank-based failures"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-REGRET-PHASE-CLEARING-AND-CUTS",
+        "premises": [
+          "PIS-THREE-CELL-LOCAL-PHASE-CLEARING",
+          "PIS-THREE-CELL-LOCAL-CURVATURE-FROM-STABILITY",
+          "PIS-THREE-CELL-BINARY-COLLAR-TAGGED-NETWORK"
+        ],
+        "conclusion": "PIS-THREE-CELL-REGRET-PHASE-CLEARING-AND-CUTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_REGRET_PHASE_CLEARING_AND_CUTS.md",
+          "sha256": "90b862e5f3969fa5012a2cffa94eb93434c22ba5015e0095d22c9cc7babf0762",
+          "locator": "Actual linear-regret residual, phase clearing and synchronized common cuts, LR1–LR2"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-INDEPENDENT-TAIL-MEANS-995",
+        "premises": [
+          "PIS-THREE-CELL-ASYMMETRIC-LEADING-TAIL-DIRECTIONS-995",
+          "PIS-THREE-CELL-ASYMMETRIC-FINE-LEADING-FAMILY-995",
+          "PIS-THREE-CELL-SHARED-UNSIGNED-CORE-MEAN-ANGULAR-995"
+        ],
+        "conclusion": "PIS-THREE-CELL-INDEPENDENT-TAIL-MEANS-995",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_ASYMMETRIC_995_FAMILY.md",
+          "sha256": "75731b5a7714e9ac3c1be8a1c7ac0cd666ce178c9f8cd9f920f3f9404cad5d08",
+          "locator": "Independent mean perturbations on the entire tail and uniform adverse aligned subfamily, TA15"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-RANK-TWO-OBSTRUCTION-0920",
+        "premises": [
+          "PIS-THREE-CELL-D900-PSD-QUARTET-OBSTRUCTION-0920",
+          "PIS-THREE-CELL-D900-COMMON-LABEL-FRAME-ALIAS-BUDGET"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-RANK-TWO-OBSTRUCTION-0920",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_TRIANGLE_OBSTRUCTION_0920.md",
+          "sha256": "10bf4467ba39308ab99565280335af7873cb39cf46f443a431c6b8dc53c01db2",
+          "locator": "Rank-two obstruction with the full alias budget and impossible common simplex orientation"
         }
       }
     ],
@@ -973133,14 +973364,17 @@
           "claims": [
             "PIS-THREE-CELL-SIGNED-TWO-MODE-OBSTRUCTION-995",
             "PIS-THREE-CELL-SHARED-UNSIGNED-CORE-MEAN-ANGULAR-995",
-            "PIS-THREE-CELL-SHARED-WHOLE-CORE-MEAN-ANGULAR-995"
+            "PIS-THREE-CELL-SHARED-WHOLE-CORE-MEAN-ANGULAR-995",
+            "PIS-THREE-CELL-INDEPENDENT-TAIL-MEANS-995"
           ],
           "dependencies": [
             "PIS-THREE-CELL-EXACT-DIAGONAL-VARIANCE",
             "PIS-THREE-CELL-HIGH-RATE-ANGULAR-MODE-OBSTRUCTION",
             "PIS-THREE-CELL-SHARED-CORE-MEAN-ANGULAR-995",
             "PIS-THREE-CELL-SHARED-HEAD-ANGULAR-ALLOCATION",
-            "PIS-THREE-CELL-SHARED-UNSIGNED-CORE-MEAN-ANGULAR-995"
+            "PIS-THREE-CELL-SHARED-UNSIGNED-CORE-MEAN-ANGULAR-995",
+            "PIS-THREE-CELL-ASYMMETRIC-LEADING-TAIL-DIRECTIONS-995",
+            "PIS-THREE-CELL-ASYMMETRIC-FINE-LEADING-FAMILY-995"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -985682,16 +985916,20 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_ASYMMETRIC_995_FAMILY.md",
-          "sha256": "23133e5bf0f482ee76a7bd5383f48c1b29adf4570493507dc74d2e94cb5fd53e",
+          "sha256": "75731b5a7714e9ac3c1be8a1c7ac0cd666ce178c9f8cd9f920f3f9404cad5d08",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-ASYMMETRIC-THREE-QUARTER-TAIL-995",
-            "PIS-THREE-CELL-ARBITRARY-FINE-PANEL-WIDTH-FAMILIES-995"
+            "PIS-THREE-CELL-ARBITRARY-FINE-PANEL-WIDTH-FAMILIES-995",
+            "PIS-THREE-CELL-INDEPENDENT-TAIL-MEANS-995"
           ],
           "dependencies": [
             "PIS-THREE-CELL-ANGULAR-EQUAL-WIDTH-RESERVOIR-FIXTURE-995",
             "PIS-THREE-CELL-ANGULAR-EQUAL-WIDTH-RESERVOIR-AND-ALIGNED-UPPER-995",
-            "PIS-THREE-CELL-ASYMMETRIC-THREE-QUARTER-TAIL-995"
+            "PIS-THREE-CELL-ASYMMETRIC-THREE-QUARTER-TAIL-995",
+            "PIS-THREE-CELL-ASYMMETRIC-LEADING-TAIL-DIRECTIONS-995",
+            "PIS-THREE-CELL-ASYMMETRIC-FINE-LEADING-FAMILY-995",
+            "PIS-THREE-CELL-SHARED-UNSIGNED-CORE-MEAN-ANGULAR-995"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -986574,18 +986812,20 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md",
-          "sha256": "175215f003f20fb157bdca18362b48e2c92c4fd1938d6da6f842063d03d5d6b6",
+          "sha256": "a9734de2e417b0dad65409dc59dd1ddd3f456aaf05a9822dc6d589609b9c8140",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-D900-FULL-COVARIANCE-FORMAL-OBSTRUCTION-0920",
             "PIS-THREE-CELL-D900-JOINT-CLIPPED-FREQUENCY-LOCALIZATION",
-            "PIS-THREE-CELL-D900-POSITIVE-STATES-TRIANGLE-TRANSFER"
+            "PIS-THREE-CELL-D900-POSITIVE-STATES-TRIANGLE-TRANSFER",
+            "PIS-THREE-CELL-D900-COMMON-LABEL-FRAME-ALIAS-BUDGET"
           ],
           "dependencies": [
             "PIS-THREE-CELL-D900-CYCLIC-FREQUENCY-OBSTRUCTION-0920",
             "PIS-THREE-CELL-D900-COHERENT-RADIAL-COVARIANCE-0918-0922",
             "PIS-THREE-CELL-D900-FULL-COVARIANCE-FORMAL-OBSTRUCTION-0920",
-            "PIS-THREE-CELL-D900-JOINT-CLIPPED-FREQUENCY-LOCALIZATION"
+            "PIS-THREE-CELL-D900-JOINT-CLIPPED-FREQUENCY-LOCALIZATION",
+            "PIS-THREE-CELL-D900-POSITIVE-STATES-TRIANGLE-TRANSFER"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -986694,13 +986934,18 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_D900_TRIANGLE_OBSTRUCTION_0920.md",
-          "sha256": "3c0f88e80a3120871e6a3be7dbc715cdeb6133fb9fee229c93b6486456553f59",
+          "sha256": "10bf4467ba39308ab99565280335af7873cb39cf46f443a431c6b8dc53c01db2",
           "role": "proof",
           "claims": [
-            "PIS-THREE-CELL-D900-TRIANGLE-RELAXATION-OBSTRUCTION-0920"
+            "PIS-THREE-CELL-D900-TRIANGLE-RELAXATION-OBSTRUCTION-0920",
+            "PIS-THREE-CELL-D900-PSD-QUARTET-OBSTRUCTION-0920",
+            "PIS-THREE-CELL-D900-RANK-TWO-OBSTRUCTION-0920"
           ],
           "dependencies": [
-            "PIS-THREE-CELL-D900-POSITIVE-STATES-TRIANGLE-TRANSFER"
+            "PIS-THREE-CELL-D900-POSITIVE-STATES-TRIANGLE-TRANSFER",
+            "PIS-THREE-CELL-D900-TRIANGLE-RELAXATION-OBSTRUCTION-0920",
+            "PIS-THREE-CELL-D900-COMMON-LABEL-FRAME-ALIAS-BUDGET",
+            "PIS-THREE-CELL-D900-PSD-QUARTET-OBSTRUCTION-0920"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -986749,10 +986994,15 @@
           "sha256": "e1a5190fad6afadfaeeb4a7d138843352a7690273c50e6cffdf1d927fd44f999",
           "role": "evidence",
           "claims": [
-            "PIS-THREE-CELL-D900-TRIANGLE-RELAXATION-OBSTRUCTION-0920"
+            "PIS-THREE-CELL-D900-TRIANGLE-RELAXATION-OBSTRUCTION-0920",
+            "PIS-THREE-CELL-D900-PSD-QUARTET-OBSTRUCTION-0920",
+            "PIS-THREE-CELL-D900-RANK-TWO-OBSTRUCTION-0920"
           ],
           "dependencies": [
-            "PIS-THREE-CELL-D900-POSITIVE-STATES-TRIANGLE-TRANSFER"
+            "PIS-THREE-CELL-D900-POSITIVE-STATES-TRIANGLE-TRANSFER",
+            "PIS-THREE-CELL-D900-TRIANGLE-RELAXATION-OBSTRUCTION-0920",
+            "PIS-THREE-CELL-D900-COMMON-LABEL-FRAME-ALIAS-BUDGET",
+            "PIS-THREE-CELL-D900-PSD-QUARTET-OBSTRUCTION-0920"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -986760,6 +987010,118 @@
           ],
           "statements": [],
           "explanation": "Exact balance, full finite triangles, projected Gram and rejected angular constraints"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_REGRET_PHASE_CLEARING_AND_CUTS.md",
+          "sha256": "90b862e5f3969fa5012a2cffa94eb93434c22ba5015e0095d22c9cc7babf0762",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-REGRET-PHASE-CLEARING-AND-CUTS"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-LOCAL-PHASE-CLEARING",
+            "PIS-THREE-CELL-LOCAL-CURVATURE-FROM-STABILITY",
+            "PIS-THREE-CELL-BINARY-COLLAR-TAGGED-NETWORK"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Actual linear-regret residual, phase clearing and synchronized common cuts, LR1–LR2"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_psd_quartet_obstruction_0920.py",
+          "sha256": "45fa3bbff54e8ee6f1f8e22c20ada51d94b762c690f35f72192b94fb52af88e6",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-PSD-QUARTET-OBSTRUCTION-0920",
+            "PIS-THREE-CELL-D900-RANK-TWO-OBSTRUCTION-0920"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-TRIANGLE-RELAXATION-OBSTRUCTION-0920",
+            "PIS-THREE-CELL-D900-COMMON-LABEL-FRAME-ALIAS-BUDGET",
+            "PIS-THREE-CELL-D900-PSD-QUARTET-OBSTRUCTION-0920"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Complete four-state and Fourier PSD obstruction, plus the two exact rank-based failures"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_rank_two_obstruction_0920.py",
+          "sha256": "daf1110b128a1bba3e490861c32b86dcc5cf875ea06dea891309cc1dc6d1114d",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-RANK-TWO-OBSTRUCTION-0920"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-PSD-QUARTET-OBSTRUCTION-0920",
+            "PIS-THREE-CELL-D900-COMMON-LABEL-FRAME-ALIAS-BUDGET"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Rank-two obstruction with the full alias budget and impossible common simplex orientation"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_independent_tail_995.py",
+          "sha256": "c25e873ec0f1345d87717273180ab17d32d4e4710a72023728ca8923c911aabb",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-INDEPENDENT-TAIL-MEANS-995"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-ASYMMETRIC-LEADING-TAIL-DIRECTIONS-995",
+            "PIS-THREE-CELL-ASYMMETRIC-FINE-LEADING-FAMILY-995",
+            "PIS-THREE-CELL-SHARED-UNSIGNED-CORE-MEAN-ANGULAR-995"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Independent mean perturbations on the entire tail and uniform adverse aligned subfamily, TA15"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_psd_quartet_obstruction_0920.json",
+          "sha256": "168cf227c7ab70198d09b93528c8566deb6cded2de3ef15808b27bde2efdb66a",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-PSD-QUARTET-OBSTRUCTION-0920"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-TRIANGLE-RELAXATION-OBSTRUCTION-0920",
+            "PIS-THREE-CELL-D900-COMMON-LABEL-FRAME-ALIAS-BUDGET"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Complete four-state and Fourier PSD obstruction, plus the two exact rank-based failures"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_rank_two_obstruction_0920.json",
+          "sha256": "4eb7a1cbfced5c2083f7547a171c3266a2ff09da365174a94a2f1f73b6fe6d0c",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-RANK-TWO-OBSTRUCTION-0920"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-PSD-QUARTET-OBSTRUCTION-0920",
+            "PIS-THREE-CELL-D900-COMMON-LABEL-FRAME-ALIAS-BUDGET"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Rank-two obstruction with the full alias budget and impossible common simplex orientation"
         }
       ]
     },

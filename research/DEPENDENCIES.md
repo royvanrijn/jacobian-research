@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 17668 claim/source nodes, 14371 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 750; proved: 16844.
+The graph contains 17673 claim/source nodes, 14376 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 750; proved: 16849.
 
 The complete endpoint inventory contains 752 records. Curated topic obligation lists omit 103 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -2380,6 +2380,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | [PIS-THREE-CELL-LOCAL-CURVATURE-FROM-STABILITY](plurality-stability/THREE_CELL_LOCAL_CURVATURE_FROM_STABILITY.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-SHARED-WHOLE-CORE-MEAN-ANGULAR-995](plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-D900-TRIANGLE-RELAXATION-OBSTRUCTION-0920](plurality-stability/THREE_CELL_D900_TRIANGLE_OBSTRUCTION_0920.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-D900-COMMON-LABEL-FRAME-ALIAS-BUDGET](plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-D900-PSD-QUARTET-OBSTRUCTION-0920](plurality-stability/THREE_CELL_D900_TRIANGLE_OBSTRUCTION_0920.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-REGRET-PHASE-CLEARING-AND-CUTS](plurality-stability/THREE_CELL_REGRET_PHASE_CLEARING_AND_CUTS.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-INDEPENDENT-TAIL-MEANS-995](plurality-stability/THREE_CELL_ASYMMETRIC_995_FAMILY.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-D900-RANK-TWO-OBSTRUCTION-0920](plurality-stability/THREE_CELL_D900_TRIANGLE_OBSTRUCTION_0920.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -2919,7 +2924,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 83 routes (5179 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 83 routes (5184 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

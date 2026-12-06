@@ -584,6 +584,13 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | PIS-THREE-CELL-SHARED-WHOLE-CORE-MEAN-ANGULAR-995 | proved | Second full-core ordinary stability deficit | Second bounded full-core and specified tail family, rho in [.994988,.9950016]. | lower: 1.9e-7 |  |
 | PIS-THREE-CELL-D900-TRIANGLE-RELAXATION-OBSTRUCTION-0920 | proved | Finite relaxation excess above contact threshold | The exact grouped model at rho=.920. | lower: .18735 |  |
 | PIS-THREE-CELL-D900-TRIANGLE-RELAXATION-OBSTRUCTION-0920 | proved | Three-label quartet violation | The stated four-state tuple for the same matrix at .920. | lower: .17453 |  |
+| PIS-THREE-CELL-D900-PSD-QUARTET-OBSTRUCTION-0920 | proved | Strengthened finite relaxation excess | Specified grouped obstruction at rho=.920. | lower: .21333 |  |
+| PIS-THREE-CELL-D900-PSD-QUARTET-OBSTRUCTION-0920 | proved | Single-sector required Parseval budget | Same matrix, using its first angular block and the ordinary three-label rank limit. | lower: 1.72272 |  |
+| PIS-THREE-CELL-REGRET-PHASE-CLEARING-AND-CUTS | proved | Signed cut residual | LR1 for positive maximizing correlation in the stated interval and ell<=1. | upper: 110*sigma*ell |  |
+| PIS-THREE-CELL-INDEPENDENT-TAIL-MEANS-995 | proved | Ordinary stability deficit | All ordinary realizations of TA15 on [.99488,.995016]. | lower: 1.4e-6 |  |
+| PIS-THREE-CELL-INDEPENDENT-TAIL-MEANS-995 | proved | Independently aligned excess | Subfamily of TA15 with \|g\|<=.0001 on the same interval. | lower: 1.2e-5 |  |
+| PIS-THREE-CELL-D900-RANK-TWO-OBSTRUCTION-0920 | proved | Rank-two finite relaxation excess | Specified exact grouped obstruction at rho=.920. | lower: .20805 |  |
+| PIS-THREE-CELL-D900-RANK-TWO-OBSTRUCTION-0920 | proved | Missing common rotation arc gap | First two radial states of the same matrix, in radians. | lower: .20226 |  |
 | JAC-CUBIC-CUBE-ZERO-SHARP29 | proved | least witness dimension | Least dimension of a rational homogeneous cubic map H with exact Jacobian nilpotency index 3 such that I-H is a polynomial automorphism and its inverse has degree 29 | upper: 195 |  |
 | JAC-PLANE-SIX-SHEET-SMOOTH-EXCEPTIONAL-FOLD-DEGREE48 | proved | exceptional-polar-fold-transverse-polynomial-degree | actual complex six-sheet plane Keller pair with a sole transposition branch and an exceptional (2,1,5) fold in its original normalized (a,b) chart | lower: 48 |  |
 | JAC-PLANE-SIX-SHEET-IMMERSED-TRANSPOSITION-FOLD-DEGREE54 | proved | exceptional-polar-fold-transverse-polynomial-degree | actual complex six-sheet plane Keller pair with an immersed sole transposition branch and an exceptional (2,1,5) fold in its original normalized (a,b) chart | lower: 54 |  |
