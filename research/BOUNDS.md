@@ -603,6 +603,13 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | PIS-THREE-CELL-NEAR-ONE-COMMON-BINARY-COLLARS | proved | Normal strip half-width | Finite shell in noise coordinates under CB4 or CB5. | upper: 3*alpha*W |  |
 | PIS-THREE-CELL-NEAR-ONE-SIGNED-NORMAL-TAPER-FLATTENING | proved | Normal midpoint weight debit | Geometry and scalar guards of GT4. | upper: 6*H^2*(17*A*H+2*A^2+4*eta)*(L+2*D) |  |
 | PIS-THREE-CELL-D900-ANCHORED-WIDTH-NEIGHBORHOOD-0920 | proved | Simplex stability deficit | Ordinary balanced planar partition with R-2C+R_q<=1/40000 on [.892,.925]. | lower: .001 |  |
+| PIS-THREE-CELL-D900-MIXED-LABELLED-ANGULAR-MARGINALS-0920 | proved | Mixed-label marginal violation | The finite four-state table AL20. | lower: .044 |  |
+| PIS-THREE-CELL-D900-LABELLED-FITTED-LAW-DUAL-0920 | proved | Signed positive head | Exact width law fit208 at .920. | upper: 2.76832 |  |
+| PIS-THREE-CELL-D900-LABELLED-FITTED-LAW-DUAL-0920 | proved | Right-contact head margin | Rate [.91999,.92001] and half-L1 width distance <=1e-8 from fit208. | lower: .0012 |  |
+| PIS-THREE-CELL-D900-CONNECTED-ORDINARY-WIDTH-HULLS-0920 | proved | Simplex deficit | Main ordinary width hull on [.892,.925]. | lower: .00812 |  |
+| PIS-THREE-CELL-D900-CONNECTED-ORDINARY-WIDTH-HULLS-0920 | proved | Simplex deficit | Large x2 ordinary width hull on [.892,.925]. | lower: .00618 |  |
+| PIS-THREE-CELL-D900-CONNECTED-ORDINARY-WIDTH-HULLS-0920 | proved | Simplex deficit | Large y2 ordinary width hull on [.892,.925]. | lower: .00189 |  |
+| PIS-THREE-CELL-NEAR-ONE-LAYER-CAKE-CUBIC-SCALE-OBSTRUCTION | proved | Relative midpoint-to-layer-cake interaction | The exactly balanced thin binary bump family of LO1. | lower: eta*R^3/8500 |  |
 | JAC-CUBIC-CUBE-ZERO-SHARP29 | proved | least witness dimension | Least dimension of a rational homogeneous cubic map H with exact Jacobian nilpotency index 3 such that I-H is a polynomial automorphism and its inverse has degree 29 | upper: 195 |  |
 | JAC-PLANE-SIX-SHEET-SMOOTH-EXCEPTIONAL-FOLD-DEGREE48 | proved | exceptional-polar-fold-transverse-polynomial-degree | actual complex six-sheet plane Keller pair with a sole transposition branch and an exceptional (2,1,5) fold in its original normalized (a,b) chart | lower: 48 |  |
 | JAC-PLANE-SIX-SHEET-IMMERSED-TRANSPOSITION-FOLD-DEGREE54 | proved | exceptional-polar-fold-transverse-polynomial-degree | actual complex six-sheet plane Keller pair with an immersed sole transposition branch and an exceptional (2,1,5) fold in its original normalized (a,b) chart | lower: 54 |  |

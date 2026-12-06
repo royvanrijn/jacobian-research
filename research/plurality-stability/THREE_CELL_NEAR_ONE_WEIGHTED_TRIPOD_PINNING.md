@@ -365,3 +365,138 @@ unrestricted optimality and uniqueness for every admissible dimension at
 · [Short physical chart](THREE_CELL_NEAR_ONE_SHORT_PHYSICAL_CHART.md)
 · [Final relative comparison](THREE_CELL_NEAR_ONE_EXPLICIT_BINARY_COMPARISON.md)
 · [Scalar replay](check_three_cell_near_one_weighted_tripod_pinning.py)
+
+
+## Sharp scale of the layer-cake interaction term
+
+Even for a centered Gaussian weight, thin binary graphs with exact
+Gaussian balance can charge an interaction of order \(\eta R^3 J\)
+when the midpoint kernel is replaced by the layer-cake kernel of
+(WP2). The example concerns that intermediate error. The exact
+binary comparison below retains a smaller relative scale.
+
+Let \(\mathcal R\ge 10^4\), \(h\in(0,1/100]\), and
+\[
+ e^{-\mathcal R^2/4}\le\eta\le\frac{1}{100\mathcal R^2},\qquad
+ e^2=\frac{2\eta}{1+\eta/2},\qquad r=1-e^2/2 .
+\]
+Then \(\eta=e^2/(1+r)\) is the true Gaussian midpoint coefficient
+in noise coordinates with centered physical apex. Put
+\(w(x)=e^{-\eta|x|^2}\). There exists an exactly Gaussian-balanced
+ordinary partition \(U\) supported relative to the centered
+regular tripod \(Y\) in \(B_{5\mathcal R}\), with just two
+opposite binary graph bumps on one outgoing arm, such that
+\[
+ \begin{split}
+ J(U)&\le17h^2/\mathcal R,\\
+ E_{\min}(U)
+ :=\iint G(x-y)\left[w((x+y)/2)-\min(w(x),w(y))\right]
+                 d(x)\cdot d(y)\,dx\,dy
+ &\ge\eta\mathcal R^2h^2/500,\qquad d=1_U-1_Y .
+ \end{split}                                                   \tag{LO1}
+\]
+In particular \(E_{\min}/J\ge\eta\mathcal R^3/8500\).
+For \(\eta=\mathcal R^{-5/2}\) this ratio diverges while
+\(\eta\mathcal R^2\to0\).
+
+### A balanced pair of graph bumps
+
+Let \(\psi\) be the piecewise-linear bump supported on \([1,2]\)
+which rises to one on \([1,5/4]\), stays one on
+\([5/4,7/4]\), and falls to zero on \([7/4,2]\). Use tangent
+and normal coordinates \(s,u\) on one tripod ray.
+Set
+\[
+            g(s)=h\psi(s/\mathcal R)-a h\psi(s/\mathcal R-2).
+\]
+Move the boundary between the two incident labels from \(u=0\)
+to \(u=g(s)\). All changed points have \(s>0\), where the reference is
+binary. The third label is unchanged. Choose \(a\in[1/2,2]\)
+to match the positive and negative signed Gaussian volumes.
+Indeed, in noise coordinates the Gaussian area factors equal
+\(e^{-e^2(s^2+u^2)/2}\) up to a common factor. On both strips this
+factor is in \([4/5,1]\), since \(s\le4\mathcal R\),
+\(|u|\le2h\) and \(e^2\le2\eta\).
+The unweighted positive change is \(h\mathcal R\int\psi\);
+the two trial negative changes have respectively one half
+and twice this area. Continuity and monotonicity in \(a\)
+give exact Gaussian balance.
+
+### Relative cut and discarded interaction
+
+Let \(J_{\rm bin}\) be the Euclidean ordered relative binary cut of
+the same normal graph against binary halfplanes. The exact binary
+graph energy formula gives
+\[
+ J_{\rm bin}\le\phi(0)\int |g'|^2
+       \le 16h^2/\mathcal R
+\]
+since \(\int|\psi'|^2=8\) and \(1+a^2\le5\).
+For the tripod comparison the correction is in the linear
+score regret only, since the transfer vector is the same in
+the two problems. Both pair score contrasts vanish on \(u=0\)
+by reflection. Their difference in the normal derivative is
+bounded by \(2e^{-\mathcal R^2/2}\) on \(s\ge\mathcal R\):
+the unsmoothed contrast difference is bounded by two and
+supported in \(s\le0\), and the differentiated normal Gaussian
+has \(L^1\) norm \(\sqrt{2/\pi}<1\).
+Thus the absolute cut correction is at most
+\(4e^{-\mathcal R^2/2}\int_{\text{changed set}}|u|\,ds\,du
+\le10 h^2\mathcal R e^{-\mathcal R^2/2}\).
+This gives the first line of (LO1).
+
+For the second, restrict pairs to the first positive plateau
+with \(s\in[13\mathcal R/10,8\mathcal R/5]\),
+\(x=(s,u)\), \(y=(s+\lambda,v)\), \(\lambda\in[1/2,1]\) and
+\(u,v\in[0,h]\). These are both changed points and have
+\(d(x)\cdot d(y)=2\). Also
+\(|y|^2-|x|^2\ge\mathcal R\),
+\(w(y)\ge1/2\), and
+\[
+ w((x+y)/2)-w(y)
+ \ge w(y)\eta(|y|^2-|x|^2)/2\ge\eta\mathcal R/4 .
+\]
+The Gaussian density on this pair set exceeds \(1/16\).
+Integration therefore gives a positive contribution of at least
+\(3\eta\mathcal R^2h^2/640\). All same-sign pair contributions
+are nonnegative. Pairs of opposite sign have tangent separation
+at least \(\mathcal R\), and the two areas are at most
+\(h\mathcal R\) and \(2h\mathcal R\). In both endpoint orders their
+absolute contribution is less than
+\(2h^2\mathcal R^2e^{-\mathcal R^2/2}
+ \le\eta\mathcal R^2h^2/1000\).
+This gives the second line of (LO1).
+
+### Exact diagonal and difference terms for a binary graph
+
+For a fixed tangential pair, define
+\[
+ K(u,v)=\phi(u-v)e^{-\eta((u+v)/2)^2},\qquad
+ N(p,q)=\iint K(u,v)
+          |1_{\{u>p\}}-1_{\{v>q\}}|\,du\,dv.
+\]
+For \(\eta>0\) the integrals are finite. The mixed derivative of
+\(N\) equals \(-2K(p,q)\), so
+\[
+ N(p,q)-\tfrac12(N(p,p)+N(q,q)) =
+           \iint_{[\min(p,q),\max(p,q)]^2}K(u,v)\,du\,dv .
+\]
+For a diagonal normal threshold the derivative is
+\(2\int K(p,v)(1_{\{v>p\}}-1_{\{v<p\}})\,dv\). At this fixed \(p\),
+the completed-square mean in \(v\) is
+\((1-\eta/2)p/(1+\eta/2)\), and its standard deviation is
+\((1+\eta/2)^{-1/2}\). Hence the diagonal shift costs no more
+than zero relative to threshold zero and has absolute cost
+at most \(2\eta p^2\) for \(0<\eta\le1\), by the normal density
+bound and \(\int K(p,v)\,dv\le1\).
+For the small normal heights in the construction the positive
+square integral is at least \(\frac14(p-q)^2\).
+Consequently the weighted binary comparison has a
+positive kinetic term at scale \(\int\phi(s-t)(g(s)-g(t))^2dsdt\)
+with the tangential midpoint weight retained. The curvature
+correction is bounded by \(2\eta\int g(s)^2ds\). For the two
+bumps this is \(O(\eta\mathcal R h^2)\), against kinetic scale
+\(h^2/\mathcal R\). Its relative size is \(\eta\mathcal R^2\),
+not \(\eta\mathcal R^3\).
+A proof for unrestricted compact three-label cores must derive an
+appropriate exact cancellation before charging the weight error.

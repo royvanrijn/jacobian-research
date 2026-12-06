@@ -1160,6 +1160,11 @@ four-coordinate physical head alone would remove unproved cases.
 The separate first rectangle \([.172,.201]\times[.166,.196]\)
 has its own [central region comparison](THREE_CELL_D900_CENTRAL_SHARED_CAPS_0920.md)
 and [transport and annulus regions](THREE_CELL_D900_CENTRAL_TRANSPORT_0920.md).
+Also remove the three connected families of actual width laws and
+their neighborhoods in the [width hull comparison](THREE_CELL_D900_WIDTH_HULLS_0920.md).
+The [mixed marginal comparison](THREE_CELL_D900_LABELLED_MARGINALS_0920.md)
+gives an independent directed spectral exclusion on the fitted-law
+tube throughout \([.91999,.92001]\).
 A full continuation needs a cover of the ensuing complement and
 of the other feasible first heads, or a stronger reduction to
 covered geometry. The fixed anchor and its tube are now complete

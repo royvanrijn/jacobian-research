@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2111 cited resources; 627 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2112 cited resources; 627 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-253 scoped comparisons name 604 DAG nodes, including 187 of 6217 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+253 scoped comparisons name 604 DAG nodes, including 187 of 6221 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -1354,6 +1354,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Narrow progressions in the primes](https://arxiv.org/abs/1409.1327) | paper | source_read | [arithmetic/sources/tao-ziegler-narrow-progressions-primes.pdf](arithmetic/sources/tao-ziegler-narrow-progressions-primes.pdf) :: Author version v2, Theorem 5 | 2 uses; ARITH-EVEN-NORM-CURVE-TWO-NONISOGENOUS-TWISTS-COMMON-CONDUCTOR, ARITH-ODD-PRIME-POWER-NORM-CROSS-ISOGENY-FIELDS-AND-MINIMUM-DEGREE, EXT-ARITH-TAO-ZIEGLER-RELATIVE-POLYNOMIAL-PRIME-PROGRESSIONS |
 | [New classes and applications of hash functions](https://doi.org/10.1016/0022-0000(81)90033-7) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-HAAR-AFFINE-PAIRWISE-INDEPENDENT-INTEGER-EVALUATIONS, ARITH-ABC-RANDOMIZED-EQUALITY-TEST-SEPARATION-RANK-NOISE-LOWER |
 | [New Geometric Splittings of Classical Knots and the Classification and Symmetries of Arborescent Knots](https://dornsife.usc.edu/francis-bonahon/wp-content/uploads/sites/205/2023/06/BonSieb-compressed.pdf) | book | source_read | [meridional-rank/representations/sources/bonahon-siebenmann-2016.pdf](meridional-rank/representations/sources/bonahon-siebenmann-2016.pdf) :: Exact theorem/quotient statement and scope in cited note | 2 uses; EXT-ARBORESCENT-COVER-GRAPH |
+| [New Outer Bounds on the Marginal Polytope](https://proceedings.neurips.cc/paper_files/paper/2007/file/2b323d6eb28422cef49b266557dd31ad-Paper.pdf) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; PIS-THREE-CELL-D900-MIXED-LABELLED-ANGULAR-MARGINALS-0920 |
 | [New Proofs of Plünnecke-type Estimates for Product Sets in Groups](https://arxiv.org/pdf/1101.3507v3) | paper | source_read | [arithmetic/sources/petridis-plunnecke-1101.3507v3.pdf](arithmetic/sources/petridis-plunnecke-1101.3507v3.pdf) :: Theorem 3.1 | 7 uses; ARITH-ABC-AFFORDABLE-RECORD-ALL-PROFILE-ADDITIVE-DOUBLING-OBSTRUCTION, ARITH-ABC-COMPLETE-LETTER-NEAR-CAPACITY-ADDITIVE-ENERGY, ARITH-ABC-GLOBAL-COMPLETE-LETTER-BOUNDED-DOUBLING-EXCLUSION, ARITH-ABC-WHOLLY-DIFFUSE-TARGET-GROWING-ADDITIVE-DOUBLING, EXT-ABC-PETRIDIS-SUMSET-ITERATION, FACT-ERDOS404-AUXILIARY-DEFECT-ITERATED-CARRY-SUMSETS |
 | [Newman, Theorem 2](https://www.math.northwestern.edu/~auffing/papers/Newman.pdf) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Newton polygons and p-divisible groups: a conjecture by Grothendieck](https://www.numdam.org/item/AST_2005__298__255_0/) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-CM-NEWTON-OORT-INTEGRAL-VERTICES |

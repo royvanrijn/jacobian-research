@@ -2022,6 +2022,10 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Common binary collars and thin-shell entry without an incoming chart | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_COMMON_BINARY_COLLARS.md) |
 | Signed quadratic flattening for the normal Gaussian taper | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GRAPH_FREE_BINARY_TAPER.md) |
 | A complete ordinary width neighborhood of the low-positive D900 anchor | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md) |
+| Mixed label projections retain common angular marginals | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_LABELLED_MARGINALS_0920.md) |
+| Directed signed-head certificate with mixed angular marginals | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_LABELLED_MARGINALS_0920.md) |
+| Three connected ordinary width hulls on the D900 low ray | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_WIDTH_HULLS_0920.md) |
+| Exactly balanced binary bumps realize the cubic layer-cake loss | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_WEIGHTED_TRIPOD_PINNING.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
