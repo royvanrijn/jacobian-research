@@ -56,7 +56,7 @@ row by \(.006w_\ell\) and applies the same directed signed-matrix
 criterion as in (CI2), with both omitted remainders below
 \(.001 w_\ell\) in total. Restoring those remainders gives \(.005\).
 On undoing the scaling the mean price is \(320d_\ell/d_r<324\).
-All 56 closed slabs of width \(.0005\) are checked.
+All 56 closed slabs of width \(.0005\) are checked. The smallest certified positive-block pivot exceeds \(.3612\).
 
 ## Bound the bad-set pairing by the same weighted energy
 

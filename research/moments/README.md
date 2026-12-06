@@ -2132,9 +2132,16 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Three complete upper residual D900 slices through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_HIGH_X_ROOT_SLICES_0920.md) |
 | Complete lower slice of the last western D900 root | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_RESIDUAL_ROOT250_FLOOR_0920.md) |
 | Relative compact-core inner basin throughout the D900 band | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_COMPACT_CORE_INNER_0920.md) |
-| Exact 34-root active D900 frontier | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md) |
+| Exact 22-root active D900 frontier | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md) |
 | One obtuse spectator exterior forces the complete regular simplex exterior | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SINGLE_CELL_EXTERIOR.md) |
 | Two microscopic incident arms suffice under tagged cone confinement | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SINGLE_CELL_EXTERIOR.md) |
+| Direct coverage of the .130 D900 upper strip | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_FAR_WEST_130_0920.md) |
+| Direct coverage of the .125 D900 upper strip | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_FAR_WEST_125_0920.md) |
+| Direct coverage of the upper part of residual D900 root 249 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_RESIDUAL_ROOT249_UPPER_0920.md) |
+| Origin-centered relative inner comparison throughout the D900 band | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ORIGIN_CENTERED_INNER_0920.md) |
+| Noise-scale slope propagation under one exact reflection | Internal result | proved | [Source](../plurality-stability/THREE_CELL_REFLECTED_SLOPE_PROPAGATION.md) |
+| Fixed common-price obstruction on the .120–.125 western scout | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_FAR_WEST_120_JOINT_BENCHMARK_0920.md) |
+| Joint .892 endpoint prices in residual root 249 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_RESIDUAL_ROOT249_JOINT_LEFT_0892.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

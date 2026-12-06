@@ -123,6 +123,7 @@ cover their stated families throughout those intervals.
 | [Binary product pinning](THREE_CELL_BINARY_PRODUCT_PINNING.md) | \(0<r<1\) subject to the stated geometric and scale guards | Ordinary binary transfers and separated ray-pair transfers admit a fixed-physical-radius comparison. The mixed-tag core is still open, and soft quadratic tapering fails even for binary transfers. |
 | [Mixed-tag product pinning](THREE_CELL_MIXED_TAG_PRODUCT_PINNING.md) | \([.892,1)\) with compact radius \(10^{-8}\), \([1/(1+10^{-9}),1)\) with radius \(1/40000\) | An actual maximizer with one exact simplex exterior is the simplex. At the higher rates, exact spectator-cell agreement plus one bounded binary end also suffices. No topological hypothesis is imposed. |
 | [Single-cell exterior](THREE_CELL_SINGLE_CELL_EXTERIOR.md) | \([.892,1)\) with spectator radius \(1/(2\cdot10^8)\), and \([1/(1+10^{-9}),1)\) with spectator radius \(1/80000\) | One actual maximizing cell agreeing with a centered obtuse wedge outside the disk determines the full simplex. Under tagged cone confinement, thinness of the two arms incident to one label suffices with the stated radius and noise bounds. |
+| [Reflected slope propagation](THREE_CELL_REFLECTED_SLOPE_PROPAGATION.md) | \(r\ge.9\) with the stated stationary pressure and positional guards | On an exactly reflected graph, one intrinsic collar bounds the slope on the full exterior. RP8 has explicit noise-scale constants and only requires coarse positional confinement on the unobserved tail. |
 | [Acute interface corners](THREE_CELL_ACUTE_INTERFACE_CORNER.md) | \(0<r<1\) | Two incident, distinct-tag arcs in the specified physical disk violate stability if they have long fixed-tag collars and retain the acute secant comparison over the first four noise scales. |
 | [Finite local auxiliary swaps](THREE_CELL_LOCAL_AUXILIARY_SWAP.md) | \(0<r<1\) | XS1–XS3 give an affine score and occupancy inequality for actual maximizers. Directed replay of two specific ordinary reconstructions gives improving swaps throughout [.892,.920]. |
 | [Reciprocal angular impurity](THREE_CELL_RECIPROCAL_ANGULAR_IMPURITY.md) | \(0<r<1\); a directed physical annulus on \([.892,.920]\) | Actual maximizing widths and angular gaps satisfy the positive radial operator bound RIc. On \([.4,.5]\) physical radius it excludes \(.996\le p_i<1\) almost everywhere. In a certified binary disk, positive inner minority mass also forces mean minority width \(>.02038\) on the stated noise-scale annulus. |
@@ -169,10 +170,12 @@ The [uncovered roots](THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md) still require a
 ## Three missing implications
 
 1. **Cover the unclassified first heads at .920.** The direct comparisons
-   cover every feasible first head with \(x_1\ge.138\) or \(y_1\ge.1355\).
-   The 34 remaining roots still require a direct upper or a proof
+   cover every feasible first head with \(x_1\ge.138\) or \(y_1\ge.125\).
+   The 22 remaining roots still require a direct upper or a proof
    that actual maximizers satisfy one of the existing exclusion tests. Such a proof
-   would finish the .920 checkpoint.
+   would finish the .920 checkpoint. A matched joint-head benchmark
+   below \(y_1=.125\) shows where the frozen prices need refitting.
+   [The worst tested western product](THREE_CELL_D900_FAR_WEST_120_JOINT_BENCHMARK_0920.md)
 2. **Control angular compatibility beyond the aligned comparison.**
    The aligned-arc upper has a positive witness at .9613. The common
    polar body retains one ordinary partition across all probes.
@@ -194,8 +197,12 @@ The [uncovered roots](THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md) still require a
    using three cyclic price differences. To extend this approach to
    larger noise lengths, the packing clock and binary collar estimates
    would need to remain valid there. The single-cell comparison drops
-   the thinness requirement on one of the three arms.
-   [Composed upper interval](THREE_CELL_NEAR_ONE_CLOCK_165.md)
+   the thinness requirement on one of the three arms. Under exact
+   reflection, (RP8) propagates slope from a short intrinsic collar
+   without a launch at length \(\sigma/(1-r)\). Automatic entry for
+   arbitrary maximizers and a height or energy comparison remain open.
+   [Reflected slope propagation](THREE_CELL_REFLECTED_SLOPE_PROPAGATION.md)
+   · [Composed upper interval](THREE_CELL_NEAR_ONE_CLOCK_165.md)
    · [Relative slope current](THREE_CELL_NEAR_ONE_ROTATION_GAUGE.md)
 
 No conditional interval in this ledger fills the unrestricted gap

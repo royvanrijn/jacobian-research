@@ -1,12 +1,12 @@
 # Fixed noise-scale propagation of slope in the reflected branch
 
-Let \(A\) be an actual balanced planar Gaussian noise-stability maximizer, invariant under one centered reflection combined with exchange of labels \(1,2\). Use the graph coordinates and conclusions of the single-reflection reduction (RF1)–(RF3). Thus label \(3\) lies above the reflected graph \(y=h(|x|)\), and labels \(1,2\) lie below it on their respective sides of the axis. The function \(h\) is finite and analytic for \(x\ge0\), with positive derivative. Let \(\sigma=\sqrt{1-r^2}\), \(9/10\le r<1\). Suppose
+Let \(A\) be an actual balanced planar Gaussian noise-stability maximizer, invariant under one centered reflection combined with exchange of labels \(1,2\). Use the graph coordinates and conclusions of the single-reflection reduction (RF1)–(RF3). [Single-reflection reduction](THREE_CELL_REFLECTION_REDUCTION.md) Thus label \(3\) lies above the reflected graph \(y=h(|x|)\), and labels \(1,2\) lie below it on their respective sides of the axis. The function \(h\) is finite and analytic for \(x\ge0\), with positive derivative. Let \(\sigma=\sqrt{1-r^2}\), \(9/10\le r<1\). Suppose
 \[
  |\beta_3-\beta_1|\le1/10,\qquad
  x_0\ge60\sigma,\qquad
  h'(x)\le 1\quad \text{for }x\ge r x_0-2\sigma.                     \tag{RP1}
 \]
-The last assumption is an upper slope bound outside a finite initial segment; it demands no precision relative to the reference slope. A slope bound of \(1/4\) in coordinates tangent to the reference
+The last assumption is an upper slope bound outside a finite initial segment. The allowed slopes there range from zero to one. A slope bound of \(1/4\) in coordinates tangent to the reference
 arm gives \(h'\le1\) on that portion of the reflected graph. The
 reference arm has angle \(30^\circ\) in the reflected coordinates
 and \(\arctan(1/4)<15^\circ\).
@@ -101,7 +101,7 @@ To apply this barrier globally, let \(\widehat P\) be the Markov kernel with the
 \]
 where \(c\) normalizes the mass. Indeed \(2M-M_R\) is symmetric in the two graph points by reflection invariance of \(M_r\). Finiteness follows from \(0<D_-\le3\phi(0)/\sigma\) and \(w\,d\nu=\phi(x)\phi(h(x))\,dx\). The transition density is strictly positive on \(s>0\), and \(\widehat P(x,\cdot)\) is absolutely continuous with respect to \(\pi\) for every \(x>0\).
 
-For completeness let \(B=(0,x_0]\) and define \(v(x)\) to be the \(\widehat P\)-probability of never hitting \(B\), counting time zero. It is zero on \(B\), and \(v=\widehat Pv\) off \(B\); thus \(\widehat P v\ge v\) everywhere. Invariance makes the nonnegative difference vanish \(\pi\)-almost everywhere. Since \(\pi(B)>0\), there is an \(x\in B\) with \(\widehat Pv(x)=0\), which by strict positivity implies \(v=0\) \(\pi\)-almost everywhere. Absolute continuity and the equality off \(B\) then imply \(v=0\) for every state. No uniform hitting time is asserted or used.
+For completeness let \(B=(0,x_0]\) and define \(v(x)\) to be the \(\widehat P\)-probability of never hitting \(B\), counting time zero. It is zero on \(B\), and \(v=\widehat Pv\) off \(B\). Thus \(\widehat P v\ge v\) everywhere. Invariance makes the nonnegative difference vanish \(\pi\)-almost everywhere. Since \(\pi(B)>0\), there is an \(x\in B\) with \(\widehat Pv(x)=0\), which by strict positivity implies \(v=0\) \(\pi\)-almost everywhere. Absolute continuity and the equality off \(B\) then imply \(v=0\) for every state. No uniform hitting time is asserted or used.
 
 Apply this to the bounded positive parts of \(\pm(z-k)-H\), which vanish on \(B\) and are subsolutions of \(P\) off \(B\) by (RP3). Iterating the inequality on the complementary states and using \(P\le\widehat P\) bounds their value at \(x\) by their supremum times the probability of avoiding \(B\) through step \(n\). This tends to zero at every \(x\), proving RP2 along with continuity at zero.
 
@@ -120,7 +120,7 @@ Then the same conclusion restricted to the exterior strengthens to
  \le m_{\rm col}+\varepsilon+
        50000e^{-L^2/2}\frac{M_{\rm core}}{\sigma},                \tag{RP4}
 \]
-where \(\varepsilon=50000\exp(-31 x_0^2/(200\sigma^2))\). In particular there is no need to observe the slope below the collar. The core contribution is proportional to the total height variation there, not the supremum of its slope. For \(L=12\) its coefficient, before \(M_{\rm core}/\sigma\), is below \(10^{-26}\).
+where \(\varepsilon=50000\exp(-31 x_0^2/(200\sigma^2))\). In particular there is no need to observe the slope below the collar. The core contribution depends on its total height variation. For \(L=12\) its coefficient, before \(M_{\rm core}/\sigma\), is below \(10^{-26}\).
 
 Here is the weighted first-hit estimate. At a state \(x>x_0\), write
 \[
@@ -159,7 +159,7 @@ and the same pressure and correlation guards. Use the bounded slope ratio
        +10^{21}\exp\!\left(-\frac{41x_0^2}{200\sigma^2}\right).
                                                                     \tag{RP7}
 \]
-This needs only positive slope from RF1, not a coarse upper bound on the derivative. The wedge guard in RP6 is satisfied if the upper graph is within a fixed angular tube about the reference \(30^\circ\) arm.
+The slope hypothesis is the positivity supplied by RF1. The wedge guard in RP6 is satisfied if the upper graph is within a fixed angular tube about the reference \(30^\circ\) arm.
 
 Use \(a(p)\) for the interface derivative from RF3, and \(f=N_x,w=-N_y\) for the positive horizontal and vertical normal components. Add its two equations, and put \(D=a(p)(f+w)(p)/r\). The numerator kernel now uses \((2M-M_R)(f+w)\,d\nu\), so
 \[
@@ -200,3 +200,59 @@ Since \(\lambda(x)\ge x\ge400\sigma\), the exponent exceeds \(59\), and \(10^{-2
 Use the barrier \(m_0+\eta(1-g)\), with \(m_0=\sup_{0\le x\le x_0}|\vartheta(x)-b|\). The Markov normalization of \(P_1\)'s positive numerator is reversible with a finite invariant measure, exactly as for \(P\), now with base measure
 \((f+w)d\nu=\phi_2(x,h(x))(dx+dh(x))\).
 Its finiteness follows by integrating Gaussian density in \(x\) or \(h\) for its two terms. The numerator row is bounded above by \(4\phi(0)/\sigma\), and the transition density is strictly positive and absolutely continuous relative to the invariant measure. Thus hitting \(B=(0,x_0]\) holds for every positive state by the earlier argument. The bounded comparison proves RP7.
+
+### An intrinsic collar and explicit entry hypotheses
+
+In RP6–RP7, choose any \(L\ge4\), \(\lambda_0=x_0+h(x_0)\), and let
+\[
+ m_{\rm col}=\sup_{\substack{0\le x\le x_0\\
+                          \lambda(x)\ge r\lambda_0-L\sigma}}
+                      |\vartheta(x)-b|.
+\]
+Then the slope-free exterior bound is
+\[
+ \sup_{x\ge x_0}|\vartheta(x)-b|
+ \le m_{\rm col}+\eta+\frac8L e^{169/4-L^2/4},
+ \qquad
+ \eta=10^{21}\exp[-41 x_0^2/(200\sigma^2)].                      \tag{RP8}
+\]
+At \(L=20\) the last term is below \(4\cdot10^{-26}\), and at \(L=24\) it is below \(10^{-44}\). The required collar length in intrinsic coordinates is \((1-r)\lambda_0+L\sigma\).
+
+In the RP7 construction at the base observation \(x_0\), the good graph segment has \(\lambda\)-values at least \(r\lambda_0-4\sigma\) and at most \(\lambda_0-\sigma\). It is therefore contained in the collar, and its conditional-kernel integral against \(ds+dh\) is at least \(\phi(6.5)^2/(2\sigma)\). For the deep core use \(ds+dh=d\lambda\) exactly. Since the sum of the two squared source coordinate displacements is at least \((\lambda-r\lambda_0)^2/2\), the product conditional density is at most \(\phi(0)^2 e^{-(\lambda-r\lambda_0)^2/(4\sigma^2)}/\sigma^2\). Hence its deep integral against \(d\lambda\) is at most
+\[
+  \frac{\phi(0)^2}{\sigma}\int_L^\infty e^{-u^2/4}\,du
+  \le \frac{2\phi(0)^2}{L\sigma}e^{-L^2/4}.
+\]
+
+Now apply the monotone likelihood-ratio comparison of RP5 with the two sets just identified and with the base measure \(ds+dh\). That proof uses only monotonicity of the likelihood ratio and that the deeper set is to the left of the good segment, so this change of base measure preserves the inequality. The Markov mass of the deep core at any pre-hit state \(x>x_0\) is at most \((8/L)e^{169/4-L^2/4}\) times its mass on the good segment, using the bracket factor two and \(\phi(6.5)^2=\phi(0)^2e^{-169/4}\). Sum on the first-hit steps as in RP5. Since \(\vartheta\) and \(b\) lie in \([0,1]\), the positive part of the unguarded boundary discrepancy is at most one. Repeating the barrier proof with \(m_{\rm col}\) in place of \(m_0\) therefore gives RP8.
+
+Here are concrete entry implications for the hypotheses. If a centered reference simplex has tagged cone confinement \(|v_j|\le s_j/10\) outside \(B_S\) and the partition has the exact reflection under discussion, the right \(3/1\) graph for \(x\ge S\) must be in its corresponding cone. Indeed a reference-cone complement contains no changed labels and no interface, and the other cones in that right half-plane cannot carry a \(3/1\) interface, by their tags and angles. The reference right arm lies at \(30^\circ\) above the horizontal in these reflected coordinates. Its cone aperture \(\arctan(1/10)<15^\circ\) gives \(0\le h(x)\le x\) for \(x\ge S\), so use \(x_0\ge S\).
+
+For the pressure guard under that same tagged confinement and \(S\le1/2\), let \(B_A\) and \(B_T\) be the actual and reference centroid matrices of size \(3\) by \(2\). A changed point yields a rank-one centroid discrepancy with Frobenius norm \(\sqrt2 |x|\). The three cones occupy angular fraction \(3\arctan(1/10)/\pi\), and \(\mathbb E|X|=\sqrt{\pi/2}\) in the plane. On \(B_S\), \(\int |x|d\gamma_2\le S^3/3\). Consequently
+\[
+ \|B_A-B_T\|_{\rm op}
+ \le \frac{3\arctan(1/10)}{\sqrt\pi}+\frac{\sqrt2\,S^3}{3}
+ <.233 .
+\]
+The two nonzero singular values of \(B_T\) are \(3/(4\sqrt\pi)>.42\). The inverse for \(B_A^{\mathsf T}\) on the centered price plane has norm below six. The common translation price identity (TP1), together with Cauchy–Schwarz on the disagreement event and the centered Gaussian midpoint, gives
+\[
+ |B_A^{\mathsf T}\boldsymbol\beta|
+      \le \sqrt{\frac{1-S_r(A)}{1+r}} .
+\]
+For \(u=\arccos r\), change of simplex label implies that the
+noisy endpoints are on opposite sides of at least one of the
+three supporting lines. Thus its disagreement is at most
+\(3u/\pi\le 2\sin(u/2)=e\) for \(r\ge.9\). The inequality
+follows from \(u\le\pi/6\) and
+\(\sin(u/2)\ge(u/2)-(u/2)^3/6\).
+Since \(A\) is a maximizer, the price oscillation is below
+\(9\sqrt e\). In particular when \(e\le10^{-4}\), this is below
+\(1/10\), as required. The pressure and coarse envelope use
+the exact monotone-graph structure from RF1.
+[Common translation price identity](THREE_CELL_SHARED_TRANSLATION_PRESSURE.md).
+
+Uniform thin-arm entry still calls for this reflected geometry
+or another propagation argument applicable without exact
+reflection. (RP8) controls slopes. Applying a width-based
+rigidity theorem also requires height or a relative comparison
+that can accommodate the resulting slope error.

@@ -172,7 +172,7 @@ def main():
     upper = 2*max(x*x+(y-x)**2+y*y for root in boxes for x,y in root["first"])
     assert upper == Q(".077296")
     print("first bands", len(tuple(first_bands())), "joint roots", len(boxes),
-          "inner overlap roots", certified, "unresolved", len(boxes)-certified)
+          "original inner marker", certified, "outside original inner marker", len(boxes)-certified)
     print("FB1 uniform gain ceiling on these roots", upper, flush=True)
     active = tuple(active_roots())
     assert tuple(root["index"] for root in active) == tuple(range(228, 250))

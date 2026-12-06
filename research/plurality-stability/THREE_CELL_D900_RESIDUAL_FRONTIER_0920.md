@@ -140,6 +140,23 @@ The checker emits the active four-dimensional H-representations with
 `--active-json`. The positive anchor ceiling and the need for a
 complete comparison on these roots remain.
 
+A matched benchmark replays all 18 flagged products from a scout
+immediately below \(y_1=.125\). Every stored joint support
+halfspace is redundant on those products. The largest charged
+upper is below \(.001747493\) in tile 2880, where an exactly
+realizable shared head still gives a positive fixed-price
+expression before charging the band join. Its width law has
+all widths below \(.735\), so the (AS9) purity gate is inactive.
+[Exact matched benchmark](THREE_CELL_D900_FAR_WEST_120_JOINT_BENCHMARK_0920.md).
+
+
+In the low part of root 249, six directed joint endpoint prices
+at \(.892\) tighten the band join on their stated head products.
+For example, the broad lower triangle reduces the uniform join
+debit from \(.001568\) to \(.000294281\) on its second-head window.
+The missing comparison on these products is the matching \(.920\)
+price. [Joint left endpoint](THREE_CELL_D900_RESIDUAL_ROOT249_JOINT_LEFT_0892.md).
+
 ## A uniform upper from the left anchor
 
 For an independently aligned profile let \(W_n\) be its Hermite
@@ -180,6 +197,10 @@ lower western domain fails this condition for every pair.
 It certifies no exclusion of that region. A shell cut on a
 candidate whose two labels approach purity can still be tested
 using its exact signed pressure and its own panel occupancies.
+A numerical screen of the three most adverse sampled root-249
+profiles found only one label approaching purity. The largest
+sum of two upper widths was below 1.492 for the sampled profiles,
+so the alternating-shell test did not yield a cut there.
 [AS9](THREE_CELL_AUXILIARY_SHELL_BACKTRACKING.md#a-linear-width-constraint-for-actual-maximizers)
 · [Exact residual profile](THREE_CELL_AS9_WESTERN_RESIDUAL_PROFILE_0920.md).
 
