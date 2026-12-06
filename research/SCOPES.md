@@ -26668,6 +26668,104 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** One fitted rational balanced residual direction gives the initial full-width gain comparison. Two rounds of conditional continuum support retain its affine residual moment and the full head, with an exact diagonalization for the secants. The endpoint and same-profile chord replay with a strictly attained law below both prior observer gates.
 
+### PIS-THREE-CELL-EXACT-WEIGHTED-FIRST-ANGULAR-MOMENT-ENVELOPE
+
+[Exact label-weighted first angular pairing and a stronger two-mode extraction](plurality-stability/THREE_CELL_EXACT_ANGULAR_MOMENT_ENVELOPE.md)
+
+**Exact scope:** For every pair of three-label circular mass vectors and nonnegative label weights, the exact first-harmonic pairing maximum over ordinary circular partitions is the two-by-two Gram primal and dual in WAM1. The weight-specific von Mises extraction WAM3 gives a loss more than 2.2739 times the common-weight exact first-mode loss at the specified cross-ring pair of a balanced profile at .920.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Transport the cap Gram by the centered weight matrix and apply the finite Gram support construction to the two positive normals. Compact approximation covers singular cases. The directed test verifies full-cap optimality in both compared problems.
+
+### PIS-THREE-CELL-EXACT-WEIGHTED-FIRST-ANGULAR-FOREST-ENVELOPE
+
+[One ordinary circular partition per vertex of a weighted first-harmonic forest](plurality-stability/THREE_CELL_EXACT_ANGULAR_MOMENT_ENVELOPE.md)
+
+**Exact scope:** The WAM4 common Gram dual is an upper bound for any finite graph of weighted first-harmonic circular cross pairings, and is attained by ordinary circular partitions for every forest. The stated three-vertex path has joint optimum at least .0008958 below the sum of independent pairwise optima.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Apply the Gram variational identity on each edge. Support normals add at the shared vertices. On a forest the cap support realizers can be oriented from each root to attain all edge fidelity values. The directed example verifies the joint full-cap normals and a feasible independent edge improvement.
+
+### PIS-THREE-CELL-D900-CENTRAL-TWO-HARMONIC-TRANSPORT-23-25
+
+[Transported complete .920 west and top moment regions](plurality-stability/THREE_CELL_D900_CENTRAL_TRANSPORT_0920.md)
+
+**Exact scope:** Throughout [.892,.920] all balanced width profiles with first physical head in [.172,.201] times [.166,.196] are strictly suboptimal if x2<=.0075 or if x2>=0 and y2>=.254. Every compatible angular head is included.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Transport the old complete rational trees by the affected root-coordinate support multipliers, preserve the split planes and verify the corresponding leaf secant changes. The 181 and 161 directed leaf bounds give the shared .00023 right reserve and continuous same-profile chord.
+
+### PIS-THREE-CELL-D900-ANNULUS-FULL-AFFINE-CAP-23-25
+
+[Full affine cap from the .920 signed annulus price](plurality-stability/THREE_CELL_D900_CENTRAL_TRANSPORT_0920.md)
+
+**Exact scope:** All balanced width profiles with ordered physical first head x1<=.3076 and .470668962 x1+4.874259388 y1>=4520716151839/4000000000000 are strictly suboptimal throughout [.892,.920]. No second-head or angular restriction is needed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Retain the exact old signed price slope before evaluating the two moments at their guard thresholds. The cap reserves more than .00214 at .920, lies in the .892 exterior comparison and satisfies the scaled squared-rate chord. An exactly balanced step law attains the enlarged region.
+
+### PIS-THREE-CELL-SIGNED-ANGULAR-EXACT-SCHUR-COMPLETION-0920-0950
+
+[Exact signed angular Gamma completion with the full negative complement](plurality-stability/THREE_CELL_SIGNED_ANGULAR_GAMMA_SPLIT.md)
+
+**Exact scope:** For both finite polar harmonics at .920 and .950 and the actual price threshold, SA4 retains the exact signed form with one centered positive scalar and a shifted full negative complement. The directed spectral gap on that complement is at least .004 at .920 and .012 at .950.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use the scalar Schur projection of the directed Gamma Gram upper to enclose the complement. The positive coefficient uses the normalized finite column residual and the complementary resolvent. No negative directions are discarded.
+
+### PIS-THREE-CELL-LABEL-WEIGHTED-ANGULAR-EXTRACTION-0920
+
+[Label-specific two-mode angular extraction on matched .920 annuli](plurality-stability/THREE_CELL_WEIGHTED_ANGULAR_EXTRACTION.md)
+
+**Exact scope:** The weighted moment-defect inequalities WE1–WE3 apply to ordinary circular partitions with arbitrary masses under the stated label-wise tradeoff rules. On the two specified annulus pairs at .920, their integrated loss adds more than 3.5e-7 to the earlier common-weight penalty.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Apply the monotone derivative extraction separately by label. The weighted closure identity retains the two moment cap losses jointly. A directed replay verifies the fixed radial annulus integrals and both normalized old and new bounds.
+
+### PIS-THREE-CELL-FULL-ANGULAR-PAIR-NEAR-DIAGONAL-ALL-INTERIOR
+
+[Exact full angular optimum for nearby interior widths with quartic error](plurality-stability/THREE_CELL_NEAR_DIAGONAL_FULL_ANGULAR.md)
+
+**Exact scope:** For every positive width floor m and finite concentration cap A, the explicit ND3 tolerance forces consecutive-arc optimizers for nearby three-label width vectors with p_i,q_i>=m and 0<a<=A. The full angular deficit has the actual-pair quadratic ND2 with explicit quartic error and a nonzero fourth-order term on the stated path.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The first-harmonic caps localize actual maximizers, the reference scores recover adjusted price contrasts and yield a single winner crossing at each boundary, and the even arc energy gives an exact fourth-order remainder. The rearrangement hypothesis is supplied by the circle specialization of Christ–Iliopoulou.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

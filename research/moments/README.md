@@ -1905,6 +1905,13 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Complete second-observer superlevels on the .920 positive-low ray | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_SOUTHERN_OBSERVER_0920.md) |
 | Three complete southern axial tubes for the .920 positive-low ray | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_SOUTHERN_CAP_TUBE_0920.md) |
 | Complete far southern cap of the .920 positive-low ray | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_FAR_SOUTHERN_CAP_0920.md) |
+| Exact label-weighted first angular pairing and a stronger two-mode extraction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXACT_ANGULAR_MOMENT_ENVELOPE.md) |
+| One ordinary circular partition per vertex of a weighted first-harmonic forest | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXACT_ANGULAR_MOMENT_ENVELOPE.md) |
+| Transported complete .920 west and top moment regions | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_CENTRAL_TRANSPORT_0920.md) |
+| Full affine cap from the .920 signed annulus price | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_CENTRAL_TRANSPORT_0920.md) |
+| Exact signed angular Gamma completion with the full negative complement | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_ANGULAR_GAMMA_SPLIT.md) |
+| Label-specific two-mode angular extraction on matched .920 annuli | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WEIGHTED_ANGULAR_EXTRACTION.md) |
+| Exact full angular optimum for nearby interior widths with quartic error | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_DIAGONAL_FULL_ANGULAR.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

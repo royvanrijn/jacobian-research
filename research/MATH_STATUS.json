@@ -42113,6 +42113,201 @@
               "domain": "Full first rectangle of the inherited positive-low ray and axial coordinate at least .096."
             }
           ]
+        },
+        {
+          "id": "PIS-THREE-CELL-EXACT-WEIGHTED-FIRST-ANGULAR-MOMENT-ENVELOPE",
+          "title": "Exact label-weighted first angular pairing and a stronger two-mode extraction",
+          "canonical_source": "plurality-stability/THREE_CELL_EXACT_ANGULAR_MOMENT_ENVELOPE.md",
+          "scope": "For every pair of three-label circular mass vectors and nonnegative label weights, the exact first-harmonic pairing maximum over ordinary circular partitions is the two-by-two Gram primal and dual in WAM1. The weight-specific von Mises extraction WAM3 gives a loss more than 2.2739 times the common-weight exact first-mode loss at the specified cross-ring pair of a balanced profile at .920.",
+          "verification_note": "Transport the cap Gram by the centered weight matrix and apply the finite Gram support construction to the two positive normals. Compact approximation covers singular cases. The directed test verifies full-cap optimality in both compared problems.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_weighted_angular_envelope.py",
+          "artifact_hash": "sha256:9ab7da93498f8638838b8b3714a5ce29875cc3bddd35873cbe54574a9936431f",
+          "evidence": [
+            "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_weighted_angular_envelope.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Ratio of label-specific to common-weight angular loss",
+              "sense": "lower",
+              "expression": "22739/10000",
+              "domain": "The stated cross-ring pair of the balanced two-width profile at .920."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-EXACT-WEIGHTED-FIRST-ANGULAR-FOREST-ENVELOPE",
+          "title": "One ordinary circular partition per vertex of a weighted first-harmonic forest",
+          "canonical_source": "plurality-stability/THREE_CELL_EXACT_ANGULAR_MOMENT_ENVELOPE.md",
+          "scope": "The WAM4 common Gram dual is an upper bound for any finite graph of weighted first-harmonic circular cross pairings, and is attained by ordinary circular partitions for every forest. The stated three-vertex path has joint optimum at least .0008958 below the sum of independent pairwise optima.",
+          "verification_note": "Apply the Gram variational identity on each edge. Support normals add at the shared vertices. On a forest the cap support realizers can be oriented from each root to attain all edge fidelity values. The directed example verifies the joint full-cap normals and a feasible independent edge improvement.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_weighted_angular_envelope.py",
+          "artifact_hash": "sha256:9ab7da93498f8638838b8b3714a5ce29875cc3bddd35873cbe54574a9936431f",
+          "evidence": [],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_weighted_angular_envelope.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Independent-pair sum minus the common three-slice optimum",
+              "sense": "lower",
+              "expression": "4479/5000000",
+              "domain": "The stated three-slice path with unit weights."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-CENTRAL-TWO-HARMONIC-TRANSPORT-23-25",
+          "title": "Transported complete .920 west and top moment regions",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_CENTRAL_TRANSPORT_0920.md",
+          "scope": "Throughout [.892,.920] all balanced width profiles with first physical head in [.172,.201] times [.166,.196] are strictly suboptimal if x2<=.0075 or if x2>=0 and y2>=.254. Every compatible angular head is included.",
+          "verification_note": "Transport the old complete rational trees by the affected root-coordinate support multipliers, preserve the split planes and verify the corresponding leaf secant changes. The 181 and 161 directed leaf bounds give the shared .00023 right reserve and continuous same-profile chord.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_central_transport_0920.py",
+          "artifact_hash": "sha256:3ccff8a2d476e089ec161ee1f809f3e36461ce77c787aa9d5750218cd49bc500",
+          "evidence": [
+            "plurality-stability/three_cell_d900_two_phase_west_head_0920.json",
+            "plurality-stability/three_cell_d900_two_phase_top_head_0920.json",
+            "plurality-stability/three_cell_d900_two_phase_west_price_0920.json",
+            "plurality-stability/three_cell_d900_two_phase_top_price_0920.json",
+            "plurality-stability/check_three_cell_d900_two_phase_west_head_0920.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_central_transport_0920.py"
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-ANNULUS-FULL-AFFINE-CAP-23-25",
+          "title": "Full affine cap from the .920 signed annulus price",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_CENTRAL_TRANSPORT_0920.md",
+          "scope": "All balanced width profiles with ordered physical first head x1<=.3076 and .470668962 x1+4.874259388 y1>=4520716151839/4000000000000 are strictly suboptimal throughout [.892,.920]. No second-head or angular restriction is needed.",
+          "verification_note": "Retain the exact old signed price slope before evaluating the two moments at their guard thresholds. The cap reserves more than .00214 at .920, lies in the .892 exterior comparison and satisfies the scaled squared-rate chord. An exactly balanced step law attains the enlarged region.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_central_transport_0920.py",
+          "artifact_hash": "sha256:3ccff8a2d476e089ec161ee1f809f3e36461ce77c787aa9d5750218cd49bc500",
+          "evidence": [
+            "plurality-stability/three_cell_d900_binary_annulus.json",
+            "plurality-stability/check_three_cell_d900_binary_annulus.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_central_transport_0920.py --case annulus --full-annulus"
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-SIGNED-ANGULAR-EXACT-SCHUR-COMPLETION-0920-0950",
+          "title": "Exact signed angular Gamma completion with the full negative complement",
+          "canonical_source": "plurality-stability/THREE_CELL_SIGNED_ANGULAR_GAMMA_SPLIT.md",
+          "scope": "For both finite polar harmonics at .920 and .950 and the actual price threshold, SA4 retains the exact signed form with one centered positive scalar and a shifted full negative complement. The directed spectral gap on that complement is at least .004 at .920 and .012 at .950.",
+          "verification_note": "Use the scalar Schur projection of the directed Gamma Gram upper to enclose the complement. The positive coefficient uses the normalized finite column residual and the complementary resolvent. No negative directions are discarded.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_exact_signed_angular_completion.py",
+          "artifact_hash": "sha256:7414b98be61d55e0ae392ec1a5e241f61740ac928c55bbbf7be13fddf28e7f28",
+          "evidence": [
+            "plurality-stability/three_cell_signed_angular_gamma_split.json",
+            "plurality-stability/check_three_cell_signed_angular_gamma_split.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_exact_signed_angular_completion.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Gap on the centered negative complement",
+              "sense": "lower",
+              "expression": "1/250",
+              "domain": "Both finite angular forms at .920."
+            },
+            {
+              "quantity": "Gap on the centered negative complement",
+              "sense": "lower",
+              "expression": "3/250",
+              "domain": "Both finite angular forms at .950."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-LABEL-WEIGHTED-ANGULAR-EXTRACTION-0920",
+          "title": "Label-specific two-mode angular extraction on matched .920 annuli",
+          "canonical_source": "plurality-stability/THREE_CELL_WEIGHTED_ANGULAR_EXTRACTION.md",
+          "scope": "The weighted moment-defect inequalities WE1–WE3 apply to ordinary circular partitions with arbitrary masses under the stated label-wise tradeoff rules. On the two specified annulus pairs at .920, their integrated loss adds more than 3.5e-7 to the earlier common-weight penalty.",
+          "verification_note": "Apply the monotone derivative extraction separately by label. The weighted closure identity retains the two moment cap losses jointly. A directed replay verifies the fixed radial annulus integrals and both normalized old and new bounds.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_weighted_angular_extraction.py",
+          "artifact_hash": "sha256:4950e24308438ef3bcf4da16b4a6dfd197089d0af874ed491ee3458a29c8d48e",
+          "evidence": [
+            "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_weighted_angular_extraction.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Additional directed angular loss on the matched annulus pairs",
+              "sense": "lower",
+              "expression": "7/20000000",
+              "domain": "The stated two annular products, both orders, at .920."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-FULL-ANGULAR-PAIR-NEAR-DIAGONAL-ALL-INTERIOR",
+          "title": "Exact full angular optimum for nearby interior widths with quartic error",
+          "canonical_source": "plurality-stability/THREE_CELL_NEAR_DIAGONAL_FULL_ANGULAR.md",
+          "scope": "For every positive width floor m and finite concentration cap A, the explicit ND3 tolerance forces consecutive-arc optimizers for nearby three-label width vectors with p_i,q_i>=m and 0<a<=A. The full angular deficit has the actual-pair quadratic ND2 with explicit quartic error and a nonzero fourth-order term on the stated path.",
+          "verification_note": "The first-harmonic caps localize actual maximizers, the reference scores recover adjusted price contrasts and yield a single winner crossing at each boundary, and the even arc energy gives an exact fourth-order remainder. The rearrangement hypothesis is supplied by the circle specialization of Christ–Iliopoulou.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "plurality-stability/THREE_CELL_CONSECUTIVE_TWO_HARMONICS.md",
+            "plurality-stability/THREE_CELL_EXACT_ANGULAR_MOMENT_ENVELOPE.md"
+          ],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": []
         }
       ],
       "open_questions": [
@@ -356343,12 +356538,12 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_MOMENT_ENVELOPE.md",
-            "sha256": "6899aae565fdf485ae343b7f294eb810e2d8f1a9db6e68843efc4b4e503a187c",
+            "sha256": "da829e2ff56e6fd025f09831d8e9e66308cbe6de3a7c04865b8ac274897f833a",
             "locator": "Exact support functions through The exact angular maximum, AM1–AM3"
           },
           {
             "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_MOMENT_ENVELOPE.md",
-            "sha256": "6899aae565fdf485ae343b7f294eb810e2d8f1a9db6e68843efc4b4e503a187c",
+            "sha256": "da829e2ff56e6fd025f09831d8e9e66308cbe6de3a7c04865b8ac274897f833a",
             "locator": "An exact degree-one budget at ties, AM8"
           },
           {
@@ -359265,27 +359460,27 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_MOMENT_ENVELOPE.md",
-            "sha256": "6899aae565fdf485ae343b7f294eb810e2d8f1a9db6e68843efc4b4e503a187c",
+            "sha256": "da829e2ff56e6fd025f09831d8e9e66308cbe6de3a7c04865b8ac274897f833a",
             "locator": "Exact support functions through The exact angular maximum, AM1–AM3"
           },
           {
             "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_MOMENT_ENVELOPE.md",
-            "sha256": "6899aae565fdf485ae343b7f294eb810e2d8f1a9db6e68843efc4b4e503a187c",
+            "sha256": "da829e2ff56e6fd025f09831d8e9e66308cbe6de3a7c04865b8ac274897f833a",
             "locator": "An interior range with a closed cap formula, AM5"
           },
           {
             "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_MOMENT_ENVELOPE.md",
-            "sha256": "6899aae565fdf485ae343b7f294eb810e2d8f1a9db6e68843efc4b4e503a187c",
+            "sha256": "da829e2ff56e6fd025f09831d8e9e66308cbe6de3a7c04865b8ac274897f833a",
             "locator": "Compatibility among three radii, AM4"
           },
           {
             "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_MOMENT_ENVELOPE.md",
-            "sha256": "6899aae565fdf485ae343b7f294eb810e2d8f1a9db6e68843efc4b4e503a187c",
+            "sha256": "da829e2ff56e6fd025f09831d8e9e66308cbe6de3a7c04865b8ac274897f833a",
             "locator": "Linear control of the higher angular moments, AM6–AM9"
           },
           {
             "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_MOMENT_ENVELOPE.md",
-            "sha256": "6899aae565fdf485ae343b7f294eb810e2d8f1a9db6e68843efc4b4e503a187c",
+            "sha256": "da829e2ff56e6fd025f09831d8e9e66308cbe6de3a7c04865b8ac274897f833a",
             "locator": "An exact degree-one budget at ties, AM8"
           },
           {
@@ -361900,7 +362095,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_MOMENT_ENVELOPE.md",
-            "sha256": "6899aae565fdf485ae343b7f294eb810e2d8f1a9db6e68843efc4b4e503a187c",
+            "sha256": "da829e2ff56e6fd025f09831d8e9e66308cbe6de3a7c04865b8ac274897f833a",
             "locator": "Exact support functions through The exact angular maximum, AM1–AM3"
           },
           {
@@ -576441,7 +576636,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_MOMENT_ENVELOPE.md",
-          "sha256": "6899aae565fdf485ae343b7f294eb810e2d8f1a9db6e68843efc4b4e503a187c",
+          "sha256": "da829e2ff56e6fd025f09831d8e9e66308cbe6de3a7c04865b8ac274897f833a",
           "locator": "Exact support functions through The exact angular maximum, AM1–AM3"
         }
       },
@@ -576456,7 +576651,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_MOMENT_ENVELOPE.md",
-          "sha256": "6899aae565fdf485ae343b7f294eb810e2d8f1a9db6e68843efc4b4e503a187c",
+          "sha256": "da829e2ff56e6fd025f09831d8e9e66308cbe6de3a7c04865b8ac274897f833a",
           "locator": "An interior range with a closed cap formula, AM5"
         }
       },
@@ -576470,7 +576665,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_MOMENT_ENVELOPE.md",
-          "sha256": "6899aae565fdf485ae343b7f294eb810e2d8f1a9db6e68843efc4b4e503a187c",
+          "sha256": "da829e2ff56e6fd025f09831d8e9e66308cbe6de3a7c04865b8ac274897f833a",
           "locator": "Compatibility among three radii, AM4"
         }
       },
@@ -576485,7 +576680,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_MOMENT_ENVELOPE.md",
-          "sha256": "6899aae565fdf485ae343b7f294eb810e2d8f1a9db6e68843efc4b4e503a187c",
+          "sha256": "da829e2ff56e6fd025f09831d8e9e66308cbe6de3a7c04865b8ac274897f833a",
           "locator": "Linear control of the higher angular moments, AM6–AM9"
         }
       },
@@ -576500,7 +576695,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_MOMENT_ENVELOPE.md",
-          "sha256": "6899aae565fdf485ae343b7f294eb810e2d8f1a9db6e68843efc4b4e503a187c",
+          "sha256": "da829e2ff56e6fd025f09831d8e9e66308cbe6de3a7c04865b8ac274897f833a",
           "locator": "An exact degree-one budget at ties, AM8"
         }
       },
@@ -605558,7 +605753,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "fac5675d16f9efb4da2fc5809d458adffa0fb5aa3bd48e0764a1e9813edcf390",
+          "sha256": "19a4c05728105bbe86ff158a078b6a7a8cf517f3c3c3ca5b28fff886be5ac63e",
           "locator": "Continuous regional comparison and directed replay"
         }
       },
@@ -605940,7 +606135,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "fac5675d16f9efb4da2fc5809d458adffa0fb5aa3bd48e0764a1e9813edcf390",
+          "sha256": "19a4c05728105bbe86ff158a078b6a7a8cf517f3c3c3ca5b28fff886be5ac63e",
           "locator": "Clipped left reserves for the full first rectangles"
         }
       },
@@ -606152,7 +606347,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "fac5675d16f9efb4da2fc5809d458adffa0fb5aa3bd48e0764a1e9813edcf390",
+          "sha256": "19a4c05728105bbe86ff158a078b6a7a8cf517f3c3c3ca5b28fff886be5ac63e",
           "locator": "Clipped left reserves and the two subrectangle joins"
         }
       },
@@ -606215,7 +606410,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "fac5675d16f9efb4da2fc5809d458adffa0fb5aa3bd48e0764a1e9813edcf390",
+          "sha256": "19a4c05728105bbe86ff158a078b6a7a8cf517f3c3c3ca5b28fff886be5ac63e",
           "locator": "A single .892 price strengthens the whole ray join"
         }
       },
@@ -606307,7 +606502,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SIGNED_ANGULAR_GAMMA_SPLIT.md",
-          "sha256": "260a8c6889155c1a04429253e69652fac582a8fc2e19d22add6500a151ef4385",
+          "sha256": "b15f5b099eafec667a02203b119d71c32894465995a407459f8990c7f33e0195",
           "locator": "Finite polar Gram, signed split and coupled mean roof"
         }
       },
@@ -606408,6 +606603,116 @@
           "path": "plurality-stability/THREE_CELL_D900_FAR_SOUTHERN_CAP_0920.md",
           "sha256": "65c1478195c33c972a941c71346734003863ecec0025facb4c200bf94d774bb6",
           "locator": "Endpoint comparison, adaptive shared support and fixed-profile chord"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-EXACT-WEIGHTED-FIRST-ANGULAR-MOMENT-ENVELOPE",
+        "premises": [
+          "PIS-THREE-CELL-EXACT-FIRST-ANGULAR-MOMENT-ENVELOPE",
+          "PIS-THREE-CELL-OPTIMIZED-ANGULAR-REMAINDER",
+          "PIS-THREE-CELL-HALF-WIDTH-ANGULAR-COMPATIBILITY"
+        ],
+        "conclusion": "PIS-THREE-CELL-EXACT-WEIGHTED-FIRST-ANGULAR-MOMENT-ENVELOPE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_MOMENT_ENVELOPE.md",
+          "sha256": "da829e2ff56e6fd025f09831d8e9e66308cbe6de3a7c04865b8ac274897f833a",
+          "locator": "WAM1–WAM3, weighted optimum, labels and directed cross-ring test"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-EXACT-WEIGHTED-FIRST-ANGULAR-FOREST-ENVELOPE",
+        "premises": [
+          "PIS-THREE-CELL-EXACT-WEIGHTED-FIRST-ANGULAR-MOMENT-ENVELOPE",
+          "PIS-THREE-CELL-TRIPLE-RADIUS-MOMENT-COMPATIBILITY"
+        ],
+        "conclusion": "PIS-THREE-CELL-EXACT-WEIGHTED-FIRST-ANGULAR-FOREST-ENVELOPE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_MOMENT_ENVELOPE.md",
+          "sha256": "da829e2ff56e6fd025f09831d8e9e66308cbe6de3a7c04865b8ac274897f833a",
+          "locator": "WAM4 and the strictly separated three-slice example"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-CENTRAL-TWO-HARMONIC-TRANSPORT-23-25",
+        "premises": [
+          "PIS-THREE-CELL-D900-WEST-FULL-JOINT-REGION-BAND-23-25",
+          "PIS-THREE-CELL-D900-TOP-FULL-JOINT-REGION-BAND-23-25",
+          "PIS-THREE-CELL-D900-CLIPPED-LEFT-RESERVES-0892",
+          "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-CENTRAL-TWO-HARMONIC-TRANSPORT-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_CENTRAL_TRANSPORT_0920.md",
+          "sha256": "023465bdc95502e604904d604eaa6b5f49b72480616521e6dc4c065515e8ef14",
+          "locator": "Moving a physical halfspace in a complete price tree"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-ANNULUS-FULL-AFFINE-CAP-23-25",
+        "premises": [
+          "PIS-THREE-CELL-D900-ANNULUS-SIGNED-CONTRAST-BAND-23-25",
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250",
+          "PIS-THREE-CELL-SQUARED-RATE-HERMITE-CHORD"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-ANNULUS-FULL-AFFINE-CAP-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_CENTRAL_TRANSPORT_0920.md",
+          "sha256": "023465bdc95502e604904d604eaa6b5f49b72480616521e6dc4c065515e8ef14",
+          "locator": "Full signed annulus cap and exactly balanced law"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-SIGNED-ANGULAR-EXACT-SCHUR-COMPLETION-0920-0950",
+        "premises": [
+          "PIS-THREE-CELL-SIGNED-ANGULAR-GAMMA-SPLIT-0920-0950"
+        ],
+        "conclusion": "PIS-THREE-CELL-SIGNED-ANGULAR-EXACT-SCHUR-COMPLETION-0920-0950",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SIGNED_ANGULAR_GAMMA_SPLIT.md",
+          "sha256": "b15f5b099eafec667a02203b119d71c32894465995a407459f8990c7f33e0195",
+          "locator": "SA4, exact signed completion and directed coefficient table"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-LABEL-WEIGHTED-ANGULAR-EXTRACTION-0920",
+        "premises": [
+          "PIS-THREE-CELL-EXACT-WEIGHTED-FIRST-ANGULAR-MOMENT-ENVELOPE",
+          "PIS-THREE-CELL-HALF-WIDTH-ANGULAR-COMPATIBILITY",
+          "PIS-THREE-CELL-OPTIMIZED-ANGULAR-REMAINDER"
+        ],
+        "conclusion": "PIS-THREE-CELL-LABEL-WEIGHTED-ANGULAR-EXTRACTION-0920",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_WEIGHTED_ANGULAR_EXTRACTION.md",
+          "sha256": "0bfb75b6cec7f1c81a8caf82266649980e4a2af9f77c3aa1c7344fe2e9b2488a",
+          "locator": "WE1–WE3 and directed comparison on .920 annuli"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-FULL-ANGULAR-PAIR-NEAR-DIAGONAL-ALL-INTERIOR",
+        "premises": [
+          "PIS-THREE-CELL-FULL-ANGULAR-PAIR-LOCAL-BASIN",
+          "PIS-THREE-CELL-EXACT-FIRST-ANGULAR-MOMENT-ENVELOPE",
+          "PIS-THREE-CELL-OPTIMIZED-ANGULAR-REMAINDER"
+        ],
+        "conclusion": "PIS-THREE-CELL-FULL-ANGULAR-PAIR-NEAR-DIAGONAL-ALL-INTERIOR",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_NEAR_DIAGONAL_FULL_ANGULAR.md",
+          "sha256": "be3547ec3bb8d30f6375d5036a366abc299e47635efffd43dddc2f031b0c9474",
+          "locator": "ND1–ND5, full-kernel maximizers and sharp quartic remainder"
         }
       }
     ],
@@ -932276,7 +932581,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_MOMENT_ENVELOPE.md",
-          "sha256": "6899aae565fdf485ae343b7f294eb810e2d8f1a9db6e68843efc4b4e503a187c",
+          "sha256": "da829e2ff56e6fd025f09831d8e9e66308cbe6de3a7c04865b8ac274897f833a",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-EXACT-FIRST-ANGULAR-MOMENT-ENVELOPE",
@@ -977370,7 +977675,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "fac5675d16f9efb4da2fc5809d458adffa0fb5aa3bd48e0764a1e9813edcf390",
+          "sha256": "19a4c05728105bbe86ff158a078b6a7a8cf517f3c3c3ca5b28fff886be5ac63e",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-D900-RECENTERED-RAY-BALANCED-BAND-23-25"
@@ -979184,7 +979489,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_SIGNED_ANGULAR_GAMMA_SPLIT.md",
-          "sha256": "260a8c6889155c1a04429253e69652fac582a8fc2e19d22add6500a151ef4385",
+          "sha256": "b15f5b099eafec667a02203b119d71c32894465995a407459f8990c7f33e0195",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-SIGNED-ANGULAR-GAMMA-SPLIT-0920-0950"
@@ -979550,6 +979855,165 @@
           ],
           "statements": [],
           "explanation": "Finite-row weights and strict same-label hybrid exclusion"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_D900_CENTRAL_TRANSPORT_0920.md",
+          "sha256": "023465bdc95502e604904d604eaa6b5f49b72480616521e6dc4c065515e8ef14",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-D900-CENTRAL-TWO-HARMONIC-TRANSPORT-23-25",
+            "PIS-THREE-CELL-D900-ANNULUS-FULL-AFFINE-CAP-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-WEST-FULL-JOINT-REGION-BAND-23-25",
+            "PIS-THREE-CELL-D900-TOP-FULL-JOINT-REGION-BAND-23-25",
+            "PIS-THREE-CELL-D900-CLIPPED-LEFT-RESERVES-0892",
+            "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25",
+            "PIS-THREE-CELL-D900-ANNULUS-SIGNED-CONTRAST-BAND-23-25",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250",
+            "PIS-THREE-CELL-SQUARED-RATE-HERMITE-CHORD"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Moving a physical halfspace in a complete price tree"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_NEAR_DIAGONAL_FULL_ANGULAR.md",
+          "sha256": "be3547ec3bb8d30f6375d5036a366abc299e47635efffd43dddc2f031b0c9474",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-FULL-ANGULAR-PAIR-NEAR-DIAGONAL-ALL-INTERIOR"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-FULL-ANGULAR-PAIR-LOCAL-BASIN",
+            "PIS-THREE-CELL-EXACT-FIRST-ANGULAR-MOMENT-ENVELOPE",
+            "PIS-THREE-CELL-OPTIMIZED-ANGULAR-REMAINDER"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "ND1–ND5, full-kernel maximizers and sharp quartic remainder"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_WEIGHTED_ANGULAR_EXTRACTION.md",
+          "sha256": "0bfb75b6cec7f1c81a8caf82266649980e4a2af9f77c3aa1c7344fe2e9b2488a",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-LABEL-WEIGHTED-ANGULAR-EXTRACTION-0920"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-EXACT-WEIGHTED-FIRST-ANGULAR-MOMENT-ENVELOPE",
+            "PIS-THREE-CELL-HALF-WIDTH-ANGULAR-COMPATIBILITY",
+            "PIS-THREE-CELL-OPTIMIZED-ANGULAR-REMAINDER"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "WE1–WE3 and directed comparison on .920 annuli"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_central_transport_0920.py",
+          "sha256": "3ccff8a2d476e089ec161ee1f809f3e36461ce77c787aa9d5750218cd49bc500",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-CENTRAL-TWO-HARMONIC-TRANSPORT-23-25",
+            "PIS-THREE-CELL-D900-ANNULUS-FULL-AFFINE-CAP-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-WEST-FULL-JOINT-REGION-BAND-23-25",
+            "PIS-THREE-CELL-D900-TOP-FULL-JOINT-REGION-BAND-23-25",
+            "PIS-THREE-CELL-D900-CLIPPED-LEFT-RESERVES-0892",
+            "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25",
+            "PIS-THREE-CELL-D900-ANNULUS-SIGNED-CONTRAST-BAND-23-25",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250",
+            "PIS-THREE-CELL-SQUARED-RATE-HERMITE-CHORD"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Moving a physical halfspace in a complete price tree"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_exact_signed_angular_completion.py",
+          "sha256": "7414b98be61d55e0ae392ec1a5e241f61740ac928c55bbbf7be13fddf28e7f28",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-ANGULAR-EXACT-SCHUR-COMPLETION-0920-0950"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-ANGULAR-GAMMA-SPLIT-0920-0950"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "SA4, exact signed completion and directed coefficient table"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_weighted_angular_envelope.py",
+          "sha256": "9ab7da93498f8638838b8b3714a5ce29875cc3bddd35873cbe54574a9936431f",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-EXACT-WEIGHTED-FIRST-ANGULAR-MOMENT-ENVELOPE",
+            "PIS-THREE-CELL-EXACT-WEIGHTED-FIRST-ANGULAR-FOREST-ENVELOPE"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-EXACT-FIRST-ANGULAR-MOMENT-ENVELOPE",
+            "PIS-THREE-CELL-OPTIMIZED-ANGULAR-REMAINDER",
+            "PIS-THREE-CELL-HALF-WIDTH-ANGULAR-COMPATIBILITY",
+            "PIS-THREE-CELL-EXACT-WEIGHTED-FIRST-ANGULAR-MOMENT-ENVELOPE",
+            "PIS-THREE-CELL-TRIPLE-RADIUS-MOMENT-COMPATIBILITY"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "WAM1–WAM3, weighted optimum, labels and directed cross-ring test"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_weighted_angular_extraction.py",
+          "sha256": "4950e24308438ef3bcf4da16b4a6dfd197089d0af874ed491ee3458a29c8d48e",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-LABEL-WEIGHTED-ANGULAR-EXTRACTION-0920"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-EXACT-WEIGHTED-FIRST-ANGULAR-MOMENT-ENVELOPE",
+            "PIS-THREE-CELL-HALF-WIDTH-ANGULAR-COMPATIBILITY",
+            "PIS-THREE-CELL-OPTIMIZED-ANGULAR-REMAINDER"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "WE1–WE3 and directed comparison on .920 annuli"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_middle_signed_roof_proposal_0920.json.xz",
+          "sha256": "8b17586dbf19c6b4f1721029e539c879866c5ac4f17169adb761933e2558e872",
+          "role": "documentation",
+          "claims": [],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-ANGULAR-EXACT-SCHUR-COMPLETION-0920-0950"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Floating-point proposal for the unverified .920 middle-strip support and roof comparisons."
         }
       ]
     },

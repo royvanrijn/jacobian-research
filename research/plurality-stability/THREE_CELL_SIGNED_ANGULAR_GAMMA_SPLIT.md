@@ -196,3 +196,117 @@ retains the two witness columns and the signed coefficients.
 This comparison verifies the angular operators and the paired
 roof. A joint negative price on the remaining head region is
 still required for a complete ray cover.
+
+
+## Exact completion on the negative complement
+
+The finite Gamma Gram also gives a signed completion that
+keeps the full negative complement used in the price.
+Work in the weighted mean-zero space and write \(G=G_\circ\).
+For a finite column \(v\) with \(v^{\mathsf T}Gv>0\), let
+\[
+ q=\frac{A_\circ v}{\sqrt{v^{\mathsf T}Gv}},\qquad
+ b=A_\circ^*q,\qquad C=(I-qq^*)A_\circ,\qquad
+ J=C^*C=G-bb^{\mathsf T}.
+\]
+Here \(q\) is a unit vector in the weighted space. For the
+actual price threshold \(\sigma=1-\alpha_m\), the directed
+replay verifies \(J\prec(\sigma-\gamma)I\) for both
+harmonics, with \(\gamma=.004\) at .920 and \(\gamma=.012\) at .950. On \(q^\perp\) put \(B=\sigma I-CC^*\).
+For \(u^\circ=yq+x\) with \(x\perp q\), direct completion
+gives
+\[
+\begin{aligned}
+ \langle u,Ku\rangle_\nu-\sigma\|u\|_{\mathcal H}^2
+  &=(1-\sigma) Z(u)^2
+    +\sigma\big[b^\mathsf{T}(\sigma I-J)^{-1}b-1\big]\,y^2\\
+  &\quad-\left\|x-yC(\sigma I-J)^{-1}b\right\|_{B}^{\,2}.
+\end{aligned}                                                    \tag{SA4}
+\]
+Indeed the centered form is
+\((\|b\|^2-\sigma)y^2+2y\langle Cb,x\rangle-\|x\|_B^2\).
+Use \(B^{-1}C=C(\sigma I-J)^{-1}\) and
+\(I+J(\sigma I-J)^{-1}=\sigma(\sigma I-J)^{-1}\).
+This is an equality with the same finite kernel as in
+(SA1). The replay also encloses the centered positive
+coefficient in (SA4). The weighted row norm, the centered
+finite columns and this one shifted complement can be
+retained in a single price on the same profile.
+
+### Directed conditioning of the column projection
+
+Let \(G^+\) be the directed Loewner upper for \(G\).
+For any finite column \(z\),
+\[
+ z^{\mathsf T}Jz=\min_{\lambda\in\mathbb R}
+      (z-\lambda v)^{\mathsf T}G(z-\lambda v).
+\]
+Replacing \(G\) inside this minimum by \(G^+\) gives
+an upper matrix \(J^+\) by a single scalar Schur
+complement. The checker verifies
+\(\sigma I-J^+\succ\gamma I\). The uncentered Gram
+is a contraction because the finite Gaussian kernel
+normalized by its positive row is symmetric Markov.
+If \(S\) is the Gram of the reciprocal-polynomial
+secant integral and its relative error is \(\epsilon\),
+then \((1-\epsilon)S\preceq I\).
+The norm error from the centered secant Gram to \(G\)
+is consequently at most
+\(\epsilon/(1-\epsilon)\) plus the directed tail trace.
+This bounds the normalized eigenvector residual from any
+chosen Rayleigh approximation \(\lambda_0\).
+Indeed \(Cv=0\), so
+\[
+ \|Cb\|^2
+ \le(\sigma-\gamma)\,
+     \frac{\|Gv-\lambda_0v\|^2}{v^\mathsf{T}Gv}.
+\]
+Multiply by \(1/\gamma\) to bound the complementary
+inverse term in the positive coefficient. For the other
+term \(\|b\|^2\), split \(Gv\) orthogonally into its
+projection on \(v\) and its residual. The projection
+contributes exactly \(v^\mathsf{T}Gv/\|v\|^2\) and its
+residual has norm at most \(\|Gv-\lambda_0v\|\).
+
+
+| Rate | Harmonic | Complement gap | Positive coefficient enclosure |
+| --- | ---: | ---: | ---: |
+| .920 | 1 | .004 | [.12692,.12817] |
+| .920 | 2 | .004 | [.12901,.13025] |
+| .950 | 1 | .012 | [.08356,.08501] |
+| .950 | 2 | .012 | [.08493,.08637] |
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_exact_signed_angular_completion.py
+
+
+### Numerical price on the remaining .920 middle strip
+
+Test the positive-low D900 ray in
+\([.208,.229]\times[.114,.125]\) for the first physical
+head, with axial height between \(.086\) and \(.096\)
+and both observer complements. The axial coordinate
+is the one from the [far-cap comparison](THREE_CELL_D900_FAR_SOUTHERN_CAP_0920.md).
+On 77 radial panels and a common width-triangle mesh of
+order 10, the previous (SA1) comparison gave numerical
+upper \(+.00524557\). At its maximizing sampled law,
+using the full finite kernel instead of (SA1) changed
+the upper before the secants and roofs from \(+.00084554\)
+to \(-.00700238\). Thus the discarded angular debit
+there exceeds the combined secant and roof slack.
+
+Keeping the full Gamma complement with a small Young
+allowance gave numerical dual value \(-.00105010\)
+at axial height \(.086\). At \(.090\) the corresponding
+value was \(-.00271237\). The proposal uses one width
+law for the four positive angular observations of each
+label, keeps the full radial debit and retains the
+shared negative angular forms in the final tangent.
+The [numerical dual packet](three_cell_d900_middle_signed_roof_proposal_0920.json.xz)
+stores the three four-dimensional affine roofs, the
+213 conditional support prices and the final tangent
+for the test starting at \(.086\).
+For a continuum proof, the support prices must be
+verified with directed arithmetic and the three roofs
+must be checked over the resulting enlarged polytopes.
+A right reserve of \(.000300\) there would pay the
+same-profile join from \(.892\).

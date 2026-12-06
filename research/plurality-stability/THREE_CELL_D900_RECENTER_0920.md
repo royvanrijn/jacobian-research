@@ -277,3 +277,9 @@ The remaining low-positive region includes profiles below both
 observer gates and outside the transverse tubes with axial height
 below .096. The [.950 sampled prices](THREE_CELL_D900_BINARY_ANNULUS.md)
 remain positive upper estimates at the iteration limit. Positive actual aligned gain at .950 remains unverified.
+
+
+The [transported central trees](THREE_CELL_D900_CENTRAL_TRANSPORT_0920.md)
+extend each of the two complete central regions by shifting a
+physical head constraint. The same proof gives a full affine
+annulus cap in the first physical head.

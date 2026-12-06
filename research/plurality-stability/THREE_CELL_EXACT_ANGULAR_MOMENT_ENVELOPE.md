@@ -475,3 +475,183 @@ the sharper derivative budget from
 also bounds the sum in (AM8). These budgets constrain
 circular imbalance, cap loss within each circle, and
 failure of alignment across radii simultaneously.
+
+
+## WAM1. Exact comparison with a separate weight for each label
+
+For nonnegative weights \(w_i\), let
+\(\mathfrak F_w(p,q)\) be the largest weighted pairing
+\(\sum_i w_i u_i\cdot v_i\) of actual first angular moments
+at circular masses \(p,q\). On \(H=\mathbf1^\perp\) put
+\(W=P_H\operatorname{diag}(w)P_H|_H\).
+Keep the support functions \(s_a,s_b\) of (AM1). Then
+\[
+\begin{aligned}
+ \mathfrak F_w(p,q)
+ &=\max_{A\in\mathcal G_a,\,B\in\mathcal G_b}F(A,WBW)\\
+ &=\tfrac12\inf_{X\succ0}
+     [s_a(X)+s_b(WX^{-1}W)] .
+\end{aligned}                                                    \tag{WAM1}
+\]
+The support formula (AM1) on semidefinite arguments is
+understood by continuity. In particular for positive weights
+and interior masses the value is
+\[
+ \min_{x^2+y^2<1}
+ \sqrt{\frac{s_a(X)s_b(W\operatorname{adj}(X)W)}{1-x^2-y^2}},
+ \qquad X=\begin{pmatrix}1+x&y\\y&1-x\end{pmatrix}.                 \tag{WAM2}
+\]
+
+The weighted cross moment between two planar closing triples
+at fixed Gram matrices has maximum \(F(A,WBW)\) by orthogonal
+alignment. For positive weights and interior masses, regularize as
+in (AM2) with \(\epsilon(\log\det A+\log\det B)\).
+If \(XAX=WBW\) at the regularized pair, the two positive
+definite support normals are \(X+2\epsilon A^{-1}\) and
+\(WX^{-1}W+2\epsilon B^{-1}\). The arc constructions of
+(AM1) therefore realize both regularized Gram matrices.
+Their limit gives the first equality for actual circular
+partitions. For the dual, the trace of \(A^{-1}\) against
+a feasible Gram matrix is nonnegative, so
+\(s_a(X)-\operatorname{tr}(XA)\le4\epsilon\) at the
+regularized maximizer. The second support gap is at most
+\(4\epsilon\) by the same trace comparison with \(B^{-1}\).
+This proves the second equality. Optimizing over positive
+scalar multiples of \(X\) yields (WAM2).
+
+For boundary masses and zero weights, first mix the mass
+vectors with the uniform vector and add \(\epsilon\) to each
+weight. The mixed caps contain \(1-\epsilon\) times the
+original caps by concavity of sine. Compactness of the
+Gram regions and of the arc realizers gives the first
+equality on passing to the limit.
+
+The dual at a singular endpoint can also be proved directly.
+Maximize \(F(A+\delta I,WBW+\delta I)\) over the original
+compact Gram regions. Both arguments are positive definite.
+The first-order support conditions at a maximizing \(A,B\)
+give \(s_a(X)=\operatorname{tr}(XA)\) and
+\(s_b(WX^{-1}W)=\operatorname{tr}(X^{-1}WBW)\), where
+\(X(A+\delta I)X=WBW+\delta I\). Half the sum of these
+supports is at most \(F(A+\delta I,WBW+\delta I)\), since
+the trace contributions from \(\delta I\) are nonnegative.
+Take \(\delta\downarrow0\) using uniform continuity on the
+compact family of Gram matrices. The variational identity
+gives the other inequality in the dual formula.
+
+For interior masses and positive weights the expression in
+(WAM2) tends to infinity at the unit-circle boundary. Its
+two support functions are both piecewise affine in \(x,y\).
+On each region cut out by their six coefficient sign lines,
+the squared objective is the quotient of a quadratic
+numerator by \(1-x^2-y^2\). It can be minimized by checking
+vertices, stationary points along line segments and stationary
+points in the interiors. In homogeneous coordinates
+\(z=(1,x,y)\), an interior stationary point satisfies the
+\(3\times3\) generalized eigenvalue equation for the symmetric
+numerator matrix and \(\operatorname{diag}(1,-1,-1)\).
+On a line segment the same argument restricts both matrices
+to the corresponding two-dimensional subspace. Feasible
+eigenspaces with multiple roots are tested on the same closed
+region.
+
+### Label-specific two-mode extraction
+
+Use the per-label tradeoff
+\(\Delta_{2,i}\ge-K_i\Delta_{1,i}\) from
+[GAC20 and GAC29–GAC30](THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md#gac8-optimized-monotone-angular-remainder).
+For a label with no verified tradeoff use pure first-mode
+extraction. For each of the other labels apply the derivative
+minorant from (GAC21) to its own angular pairing. This is
+permitted because circular rearrangement applies separately to
+the remainder for each label. The weights are
+\[
+ w_i=a\exp[-a\min(K_i,4)/4]
+\]
+with \(K_i=4\) for the pure first-mode case. Summing and
+using (WAM1) gives an angular loss at least
+\[
+  \sum_i w_i a_i b_i-\mathfrak F_w(p,q).                           \tag{WAM3}
+\]
+For \(w_i\ge w_*\), the bound in (WAM3) is at least the
+optimal first-mode loss multiplied by \(w_*\).
+This follows term by term since each first-mode cap-product
+deficit is nonnegative. At any pair of radii, (WAM3) uses the
+three labels of the same two ordinary circular partitions.
+
+As a directed example, use the balanced profile with widths
+\(p=(.40,.33,.27)\) below \(t=\log 2\) and
+\(q=2\mathbf1/3-p\) above it. At rate .920, take \(t=.60\)
+and the unique \(s>0\) giving von Mises strength \(a=8\).
+This gives \(s>\log 2\). The replay uses the smaller of the
+checked (GAC20) and (GAC29) tradeoff coefficients for each
+label. It verifies that the six support coefficients of the
+full-cap dual are positive, both with common weights and with
+label-specific weights. The respective losses lie in
+\((.00099515,.00099516)\) and \((.00226296,.00226297)\).
+The latter is more than \(2.2739\) times the former.
+This is a loss at the specified pair of radii, before
+the positive Gaussian radial factor is applied.
+
+    .venv/bin/python -B research/plurality-stability/check_three_cell_weighted_angular_envelope.py
+
+
+### A common circular partition at each node of a tree
+
+For finitely many slices with prescribed circular masses
+\(p_s\), choose a graph of retained first-mode pairings.
+Each edge \(s\to t\) carries nonnegative label weights and
+the corresponding centered multiplier \(W_{st}\).
+Write \(s_s\) for the slice support function (AM1).
+The comparison that keeps one Gram matrix for each slice is
+\[
+\begin{aligned}
+ \max_{A_s\in\mathcal G_{a(p_s)}}
+     \sum_{s\to t}F(A_s,W_{st}A_tW_{st})
+   =\tfrac12\inf_{X_{st}\succ0}
+     \sum_s s_s\!\left(\sum_{s\to t}X_{st}
+                 +\sum_{t\to s}W_{ts}X_{ts}^{-1}W_{ts}\right).
+\end{aligned}                                                    \tag{WAM4}
+\]
+It is an upper bound for the actual pairings on an arbitrary
+graph. When the graph is a forest it is the exact optimum among
+ordinary slices, with two single arcs and their complement
+sufficient at every node.
+
+The variational identity for each edge gives the upper bound.
+For equality between the two optimization formulas, add
+\(\delta I\) in each of the two arguments of each \(F\).
+At a maximizer of the perturbed sum, the first-order
+condition at each vertex gives its support maximizer with
+normal equal to half the sum of its edge normals. As in
+(WAM1), the \(\delta I\) trace contributions are nonnegative.
+Pass to the limit to obtain equality.
+
+For realizability, first use positive weights and interior
+masses and regularize with \(\epsilon\sum_s\log\det A_s\).
+The supporting normal at each node is positive definite
+after adding the barrier derivative. The construction in
+(AM1) realizes its Gram matrix. Choose an orientation at one
+root in each tree. Proceed outward, making each child attain
+its optimal orthogonal alignment with its already oriented
+parent. Every edge is attained simultaneously. Limits of
+the arc realizers remove the regularization, and the same
+cap approximation as in (WAM1) removes the interior hypotheses.
+
+The shared-Gram restriction can improve the sum of exact
+pairwise maxima even on a three-node path with unit weights.
+Use masses \((5/12,5/12,1/6)\) at the first leaf and
+\((1/6,1/3,1/2)\) at both the center and the other leaf.
+Let \(A,B\) be the cap Grams from the finite-amplitude example
+above. Use the full-cap transport for the edge \(A\to B\)
+and the identity for the edge \(B\to B\). The replay verifies
+strict positivity of the support coefficients at all three
+vertices, including the sum of the two edge matrices at the
+center. Hence the exact joint maximum is \(F(A,B)+\operatorname{tr}B\).
+The first pair alone admits a larger value. Reduce the third
+squared cap length of \(B\) from \(1/\pi^2\) to \(4/(5\pi^2)\),
+with the other two lengths fixed. This is feasible and
+realizable by the two saturated arcs, whose complement
+supplies the third moment. Its pairing with \(A\) increases
+by more than .0008958. The independent pairwise optima thus
+exceed the jointly attainable sum by more than .0008958.
