@@ -237,3 +237,63 @@ Combining with the pressure error gives
 Since \(J=2d^{3/2}\int w|F|^2\), the lower bound on
 \(\mathcal D\) gives (HW5). Constant widths have the common-pose
 equality condition already used in (HW2).
+
+## Combining small caps and the near-third cap
+
+For every \(19/20\le r<1\), the single bound
+\[
+  \operatorname*{ess\,sup}_{t\ge0}\sqrt{1+t}\,|z(t)|
+                      \le \frac{d^{3/4}}{4\cdot10^{10}}         \tag{HW6}
+\]
+implies \(S_r(T)-S_r(A)\ge\sqrt d\,J/3\).
+Every width law satisfying (HW6) is allowed, including measurable
+profiles with arbitrarily many radial jumps and arbitrary angular
+assignments. Equality of the stabilities forces the regular simplex.
+The admissible weighted amplitude at \(r=.995\) is over 390 times
+that in (HW4). The improvement comes from using the circular score
+path for the caps that carry the leading angular concentration
+term, while requiring the close-width argument only for larger caps.
+
+Use \(b=d^{3/4}/(4\cdot10^{10})\), \(m=1/3-b\),
+\(\tau=\sqrt d/12000\), \(c_*=m-\tau\) and
+\(\kappa=\tau^{3/2}/500\). For two radii write
+\(D=|z(t)-z(s)|\) and let \(c_0=\operatorname{osc}(z(t)-z(s))\),
+the largest coordinate minus the smallest. Take \(c_h=1/30\).
+For \(c\in[c_0,c_h]\), use
+[(CA1)](THREE_CELL_CAP_ACTION.md#an-explicit-two-circle-comparison)
+with its parameters \(b=\theta=1/3\).
+The available width floor is \(m>3/10>(17/2)c_h\).
+The score-path result gives sharp cap loss at least \(D^2/12\).
+For \(c\in[c_h,c_*]\) use [(UC6)](THREE_CELL_SCALE_UNIFORM_CAP_COMPATIBILITY.md#a-cap-reaching-within-a-variable-distance-of-one-third).
+Indeed the coordinate difference is bounded by the norm \(D\le2b\),
+and \(2b\le\kappa c_h\). The latter inequality follows from
+\((15000)^2(12000)^3 < (2\cdot10^{10})^2\).
+Also \(c_0\le \sqrt2 D\le c_h\), and \(c_h<c_*\).
+
+Integrate the two adjacent cap ranges against the layer cake
+of the angular kernel \(e^{a\cos(2\pi x)}\). Both ranges charge
+the same two actual angular slices. The combined loss is at least
+\[
+ \frac{D^2}{12}
+   \bigl[e^{a\cos(2\pi c_0)}-e^{a\cos(2\pi c_*)}\bigr]
+ \ \ge\ \frac{D^2}{12}
+   \bigl[e^a(1-4\pi^2 aD^2)-e^{a\cos(2\pi c_*)}\bigr].
+                                                               \tag{HW7}
+\]
+The right inequality follows from \(c_0^2\le2D^2\),
+\(\cos u\ge1-u^2/2\) and \(e^{-s}\ge1-s\).
+In the comparison with the compatible quadratic form \(Q\),
+the pressure cost in the proof of (HW5) remains at most
+\(576(b+\tau)d\,\mathcal D/\sqrt d<.049d\mathcal D\).
+For the nonlinear cost, combine (HW7) with the aligned Taylor
+factor \(e^a(1-\pi^2 a D^2/12)\). The coefficient of the
+quartic integral is at most \(\pi^2/48+\pi^2/3<4\).
+The radius split in (HW5) pays this integral, divided by \(d\),
+by \(12000b^2\mathcal D/d^{3/2}\).
+Thus the nonlinear cost divided by \(d\) is at most
+\(48000b^2\mathcal D/d^{3/2}<.001\mathcal D\).
+Since \(Q\le-d\mathcal D/5\), the gain is at most
+\(-.15d\mathcal D\). The even-OU gap gives
+\(.15d\mathcal D\ge(9\sqrt\pi/40)\sqrt d\,J>\sqrt d\,J/3\)
+for nonzero widths. Use the same common-pose equality argument
+for constant widths.

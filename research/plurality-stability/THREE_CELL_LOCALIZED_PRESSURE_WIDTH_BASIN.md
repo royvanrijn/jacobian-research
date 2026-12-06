@@ -186,3 +186,62 @@ The conditions (LW1) and (LW4) are sufficient tests for
 actual partitions, with no angular-shape hypothesis.
 Global maximizer entry and an improved unconditional endpoint
 remain open.
+
+## A score-path comparison for much larger increments
+
+Here is a second sufficient condition that accommodates larger radial
+increments and charges widths on a larger noise-scale core.
+For \(r\ge9/10\) and widths at least \(3/10\), set
+\[
+ \beta=\cos(\pi/15),\qquad \lambda=r\beta,\qquad
+ J_{\beta}=\int_0^\infty \sqrt t(1+t/d)
+                      e^{-(1-\lambda^2)t/d}|z(t)|^2\,dt .
+\]
+Use \(E_4=\iint W a e^a D^4\,d\nu(t)d\nu(s)\) as above.
+Then
+\[
+ S_r(A)-S_r(T)\le
+           -\tfrac12\sqrt d\,J+5J_{\beta}/\sqrt d+4E_4.          \tag{LW5}
+\]
+In particular \(J_{\beta}\le dJ/40\) and \(E_4\le\sqrt d\,J/32\)
+give a deficit at least \(\sqrt d\,J/4\). These inequalities
+allow arbitrary angular assignments in each slice.
+
+To see (LW5), use the same circular score-path comparison as in
+[HW7](THREE_CELL_EXPLICIT_HIGH_WIDTH_NEIGHBORHOOD.md#combining-small-caps-and-the-near-third-cap),
+using just \(c_h=1/30\) as the upper cap. The lower cap is
+\(c_0=\operatorname{osc}(p(t)-p(s))\le\sqrt2 D\).
+When \(c_0>c_h\), the bracket
+\(e^a(1-4\pi^2 a D^2)-e^{\beta a}\) is nonpositive:
+\(4\pi^2 D^2>2\pi^2 c_h^2\ge1-\beta\).
+Thus the sharp cap loss followed by this polynomial bound is valid
+on the entire width triangle with the stated floor. The quartic
+coefficient, including the negative Taylor factor, is less than
+\(4\). For the reflected pressure term use
+\(e^{\beta a}-e^{-a/2}\le (3/2)a e^{\beta a}\).
+The weighted radial row in the variables \(x=\sqrt{t/d},y=\sqrt{s/d}\)
+satisfies
+\[
+ \int W a e^{\beta a}\,d\nu(s)
+   =4r x e^{-r^2 x^2}\int_0^\infty y^2 e^{-y^2+2\lambda xy}\,dy
+   \le4r\sqrt\pi\,x(1/2+\lambda^2x^2)e^{-(r^2-\lambda^2)x^2}.
+\]
+The inequality extends the nonnegative Gaussian moment to the
+entire line. Using \(D^2\le2(|z(t)|^2+|z(s)|^2)\), the cost
+of this term, including its prefactor \(1/12\), is at most
+\(2\sqrt\pi\,J_\beta/\sqrt d\). The positive Taylor discrepancy
+from the width floor is bounded by \((\sqrt\pi/5)J_{\rm loc}/\sqrt d\),
+using the width-sum exponent \(-3a/10\). Since \(J_{\rm loc}\le J_\beta\),
+the combined cost is less than \(5J_\beta/\sqrt d\).
+The even-OU gap for the baseline \(Q\) gives (LW5).
+
+For one explicit scale comparison, use \(M=\operatorname*{ess\,sup}|z|\)
+and a Lipschitz bound \(L\) on \(x\mapsto z(x^2)\) in physical
+radial coordinates as in (LW3). Since \(1-\lambda^2\ge
+\sin^2(\pi/15)>1/25\), integrating the row gives
+\(J_\beta\le4500d^{3/2}M^2\), using the moments of orders \(1/2\)
+and \(3/2\). Thus
+\(\sqrt d\le J/(180000M^2)\) and \(L^4\le J/64000\) suffice,
+with the width floor in force. This reduces the restriction on the
+physical radial Lipschitz constant from \(L^4\le10^{-17}J\)
+in (LW4). The new test charges \(J_\beta\) over a wider core.

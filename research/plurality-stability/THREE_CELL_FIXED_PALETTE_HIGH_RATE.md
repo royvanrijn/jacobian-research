@@ -383,3 +383,168 @@ Thus (FP8) is at most \(5\) times the core variance plus
 Together with (FP10) this proves the claimed relative deficit.
 The remaining profiles may carry a larger fraction of their
 width variance in the shrinking core.
+
+## A radial switching bound without a logarithmic loss
+
+Put \(h=\sqrt{1-r^2}\), and assume \(0<h\le1/100\).
+For every measurable width law \(p(R)\in\Delta_3\) let
+\(V_{\rm rad}=\sum_i\operatorname{Var}_{\nu}(p_i)\).
+The switching term in (FP1), also defined for variable palettes
+in (FP8), obeys
+\[
+ \frac12\mathbb E_{R,S}\sum_i
+     \|I_{p_i(R)}-I_{p_i(S)}\|_{k_\kappa}^2
+             \ \ge\ \frac{h}{16000000} V_{\rm rad}.             \tag{FP11}
+\]
+The bound applies to all radial width distributions, with no width
+floor or regularity restriction. Its order \(h\) is sharp for fixed
+nonconstant width profiles. The estimate (FP10) can give a larger
+numerical coefficient at a given rate.
+
+For a scalar function \(u:[0,\infty)\to[0,1]\), put
+\[
+ \begin{split}
+ \eta(R,S)&=\min(1,h/\sqrt{rRS}),\\
+ \mathcal E(u)&=\mathbb E
+ \frac{|u(R)-u(S)|^2}{|u(R)-u(S)|+\eta(R,S)} .
+ \end{split}
+\]
+We prove \(\operatorname{Var}_{\nu}(u)\le700000\mathcal E(u)/h\).
+By (FP9) this implies (FP11), since
+\((9/200)/700000>1/16000000\).
+
+Set \(l=h/2\), \(m=\lfloor2/(hl)\rfloor\) and
+\(I_j=[jl,(j+1)l)\) for \(0\le j<m\).
+Let \(\mu_j=\nu(I_j)\), \(u_j=\mathbb E[u\mid I_j]\),
+and let \(C=[0,ml)\). Conditional on \(R\in I_j\), the radial
+law of \(S\) dominates \(1/500\) times \(\nu\) normalized on
+\(I_j\), and also \(1/500\) times \(\nu\) normalized on \(I_{j+1}\)
+when that interval is in \(C\).
+To check this, the conditional radial density is
+\[
+ \frac{S}{h^2}e^{-(S^2+r^2R^2)/(2h^2)}I_0(rRS/h^2).
+\]
+For \(j\ge1\), use \(I_0(a)\ge e^{a-1/2}/(\pi\sqrt{1+a})\)
+by retaining angular distances at most \(1/\sqrt{1+a}\).
+Here \(RS\ge h^2/4\), \(S/R\ge1/2\), and
+\(|S-rR|/h\le 1+2/(1+r)\le2.001\).
+The density therefore exceeds \(e^{-2.51}/(\pi\sqrt{10}h)>1/(130h)\).
+On either target interval the logarithmic derivative of the
+Rayleigh density lies between \(-2/h\) and \(2/h\). Its conditional
+supremum is thus at most \(1/[l(1-e^{-1})]<1.6/l\), by
+integrating the exponential lower bound about its maximum.
+This proves the claimed minorization. For \(j=0\) the displayed
+density is at least \(S e^{-5/8}/h^2\) by \(I_0\ge1\).
+Both target intervals have Gaussian mass at least \(h^2/9\),
+which proves the same claim there.
+
+The within-cell terms of \(\mathcal E(u)\) pay the conditional
+variances, since the width difference and \(\eta\) are at most
+one. On \(I_j\times I_{j+1}\), we have \(\eta\le3/(j+1)\).
+For \(j\le2\) this follows from \(\eta\le1\); for \(j\ge3\)
+use \(\eta\le2/(j\sqrt r)\).
+For \(b_j=|u_{j+1}-u_j|\) write
+\(\Psi_j(b)=b^2/(b+3/(j+1))\).
+Its even extension is convex, so conditional Jensen gives
+\[
+ 500\mathcal E(u)\ge
+ \sum_{j=0}^{m-1}\mu_j\operatorname{Var}(u\mid I_j)
+       +\sum_{j=0}^{m-2}\mu_j\Psi_j(b_j).                      \tag{FP12}
+\]
+For an increment \(b_j\le1/(j+1)\) the cost \(\Psi_j(b_j)\)
+is at least \((j+1)b_j^2/4\). For larger increments it is
+at least \(b_j/4\).
+
+Anchor the chain at \(j_0=\lfloor1/l\rfloor\).
+The difference \(|u_i-u_{j_0}|\) is at most the sum of the increments
+on the path, and at most one. If \(S_i,B_i\) are the two path sums
+over small and large increments, respectively, then
+\(|u_i-u_{j_0}|^2\le2S_i^2+2B_i\).
+The contribution \(\sum_i\mu_i B_i\) is at most
+\((2/l)\sum_{\rm large}\mu_j b_j\).
+Indeed the cumulative endpoint mass on the left of edge \(j<j_0\)
+is at most \((j+1)^2l^2/2\), and
+\(\mu_j\ge(j+1)l^2/4\).
+On the right the tail mass after edge \(j\) is at most
+\(e^{-((j+1)l)^2/2}\), whereas \(\mu_j\) is at least
+\(j l^2\) times this tail bound. These give the asserted ratio
+\(2/l\) on both sides.
+
+For the contributions of small increments use the positive
+conductances \(c_j=(j+1)\mu_j\). The squared sum of increments on
+each path, averaged over endpoints, is at most \(4B\) times its
+conductance-weighted square sum. Here \(B\) is the maximum over
+edges of the cumulative endpoint mass beyond that edge times the
+resistance from the anchor through it, where resistance of edge
+\(j\) is \(c_j^{-1}\). For completeness, on a one-sided chain
+enumerated outward from the anchor write
+\(V_j=\sum_{i\le j}c_i^{-1}\). Cauchy--Schwarz bounds the squared
+sum of increments through edge \(j\) by
+\(2\sqrt{V_j}\sum_{i\le j}c_i b_i^2\sqrt{V_i}\).
+The cumulative mass \(M_j\) from endpoint \(j\) outward obeys
+\(M_jV_j\le B\). Summation by parts gives
+\(\sum_{j\ge i}\mu_{\rm end,j}\sqrt{V_j}\le2B/\sqrt{V_i}\),
+using \(\int_{\sqrt{V_i}}^\infty x^{-2}dx\) for the residual sum.
+This proves the stated inequality, with large increments set to zero.
+
+For a left edge \(j<j_0\) use
+\(c_k\ge e^{-1/2}(k+1)^2 l^2/2\). The cumulative mass
+times resistance is at most
+\[
+ e^{1/2}\left[1+(j+1)(1-(j+1)/j_0)\right]\le1/l
+\]
+by bounding the decreasing sum of \((k+1)^{-2}\) with its
+integral after the first term. On the right
+\(c_k\ge .99\,((k+1)l)^2 e^{-((k+1)l)^2/2}\).
+Here \((k+1)l\ge1\). Comparing exponents to the last edge,
+the resistance times the endpoint tail mass is at most
+\(1/[.99(1-e^{-l})]\le1.1/l\), by summing a geometric series.
+Combining the two Hardy bounds with the large increment bound
+gives
+\[
+ \sum_i\mu_i|u_i-u_{j_0}|^2
+ \le \frac{36}{l}\sum_j\mu_j\Psi_j(b_j).
+\]
+Thus (FP12) gives
+\(N_C:=\int_C |u-u_{j_0}|^2d\nu\le36000\mathcal E(u)/h\).
+
+Finally the Rayleigh tail \(F=C^c\) admits a direct Gaussian
+Schur bound independent of the width profile. The radial
+Ornstein--Uhlenbeck operator \(T_r\) obeys
+\[
+ \frac{T_r e^{R^2/4}}{e^{R^2/4}}
+ =\frac2{1+r^2}\exp\left(-\frac{h^2R^2}{4(1+r^2)}\right)
+ \le5/8\quad(R\in F),
+\]
+since \(hR\ge2-h^2/2\).
+Consequently the restriction \(1_F T_r1_F\) has norm at most
+\(5/8\), by the Schur test. Put \(v=u-u_{j_0}\) and
+\(N_F=\int_F v^2\,d\nu\). The positive semidefinite OU form
+bounds the cross term between \(v1_C\) and \(v1_F\)
+by \(\sqrt{(5/8)N_C N_F}\). Also
+\(\mathcal E(u)\ge\|v\|_2^2-\langle v,T_r v\rangle\) by
+\(|u(R)-u(S)|+\eta\le2\). Thus
+\(\mathcal E(u)\ge(3/16)N_F-(10/3)N_C\), by Young's inequality.
+It follows that
+\(\operatorname{Var}(u)\le N_C+N_F\le19N_C+6\mathcal E(u)
+\le700000\mathcal E(u)/h\), as claimed.
+
+The order in (FP11) cannot be improved for all width laws.
+For example choose a fixed nonconstant balanced width law
+constant on each side of \(R=1\). The switch integrand is zero
+unless \(R,S\) straddle one, and is bounded by the summed
+absolute width differences by convolution contraction.
+Write the correlated pair as \(X=aZ+bY,\ X'=aZ-bY\)
+with independent planar standard Gaussians \(Z,Y\),
+\(a^2=(1+r)/2,\ b^2=(1-r)/2\).
+Condition on \(Y\). Straddling requires
+\(\bigl|a|Z|-1\bigr|\le b|Y|\), of conditional probability
+at most \(4b|Y|\) by the bounded Rayleigh density.
+Averaging gives an \(O(h)\) upper bound.
+
+In (FP7), for \(\theta\le1/100\) and the same width floor,
+one may instead require core variance at most
+\(hV_p/(2\cdot10^8)\). The positive term is at most five times
+this variance plus \(7\theta^{24}V_p\), as above.
+Together with (FP11) this gives a strict deficit of at least
+\(hV_p/(4\cdot10^7)\) for nonconstant widths.

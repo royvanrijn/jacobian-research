@@ -44258,6 +44258,199 @@
           "external_review": false,
           "review_status": "internal_only",
           "replay_commands": []
+        },
+        {
+          "id": "PIS-THREE-CELL-TWO-CAP-WEIGHTED-WIDTH-BASIN",
+          "title": "Two cap ranges give a larger weighted width basin at high correlation",
+          "canonical_source": "plurality-stability/THREE_CELL_EXPLICIT_HIGH_WIDTH_NEIGHBORHOOD.md",
+          "scope": "For every rho in [.95,1), every balanced ordinary planar partition with weighted width defect ess sup sqrt(1+t)|p(t)-1/3| at most (1-rho^2)^(3/4)/(4*10^10) has simplex deficit at least sqrt(1-rho^2)*J/3. Equality of the stabilities forces a regular simplex. Arbitrary angular shapes and radial jumps are permitted.",
+          "verification_note": "Use the score-path result for the narrow caps that carry the leading angular concentration. Use the close-width argument only for the remaining caps up to a radius near one third. Integrate the disjoint cap ranges before paying the relative radial energy cost.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [],
+          "bounds": [
+            {
+              "quantity": "Sufficient weighted width defect",
+              "sense": "upper",
+              "expression": "(1-rho^2)^(3/4)/(4*10^10)",
+              "domain": "All ordinary balanced planar profiles at rho in [.95,1)."
+            },
+            {
+              "quantity": "Relative simplex stability deficit",
+              "sense": "lower",
+              "expression": "sqrt(1-rho^2)*J/3",
+              "domain": "Under HW6."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-SCORE-PATH-LOCALIZED-WIDTH-BASIN",
+          "title": "A score-path bound allows larger radial width increments",
+          "canonical_source": "plurality-stability/THREE_CELL_LOCALIZED_PRESSURE_WIDTH_BASIN.md",
+          "scope": "For rho>=.90 and widths at least .30, the angle-compatible deficit is bounded below by sqrt(d)*J/2 minus 5*J_beta/sqrt(d) minus 4*E_4. The explicit two-moment sufficient conditions give a deficit at least sqrt(d)*J/4 with arbitrary angular shapes. Sufficient Lipschitz condition L^4<=J/64000 uses the stated enlarged core condition.",
+          "verification_note": "Integrate the small-cap score-path bound and pay the remaining reflected pressure on its actual Gaussian row. The coefficient of the nonlinear change depends on the small cap threshold rather than the close-width entrance for large caps.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [],
+          "bounds": [
+            {
+              "quantity": "Sufficient fourth-order radial change",
+              "sense": "upper",
+              "expression": "sqrt(d)*J/32",
+              "domain": "rho>=.90, minimum width .30, and J_beta<=d*J/40."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-RADIAL-SWITCHING-LINEAR-NOISE-ORDER",
+          "title": "Radial switching has the sharp linear noise-length order",
+          "canonical_source": "plurality-stability/THREE_CELL_FIXED_PALETTE_HIGH_RATE.md",
+          "scope": "For 0<h=sqrt(1-rho^2)<=.01, the centered-arc switching cost is at least h*V_rad/16000000 for every measurable width law with radial variance V_rad. There are fixed nonconstant balanced width profiles with an O(h) upper. This also supplies a comparison for widths supported away from the core under the stated core variance condition.",
+          "verification_note": "Use Gaussian annular minorization and a one-dimensional Hardy inequality for small width increments. Pay large increments by their path flux and the remote tail by a weighted OU Schur bound. The estimate permits arbitrary angular assignment and no width floor for the switching cost.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [],
+          "bounds": [
+            {
+              "quantity": "Centered-arc radial switching cost",
+              "sense": "lower",
+              "expression": "sqrt(1-rho^2)*V_rad/16000000",
+              "domain": "All measurable radial width laws with sqrt(1-rho^2)<=.01."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-MIXED-ORBIT-SHARED-PHASE",
+          "title": "Conditional invariant and reverse channels share the absent-label phase",
+          "canonical_source": "plurality-stability/THREE_CELL_MIXED_ORBIT_PHASE.md",
+          "scope": "Mixed physical orbits impose the pointwise phase relation PH1 and the joint posterior score covariance PH3. The same masked fields give the signed cross terms in the upper-anchor dilation bound and a common balanced support price. Ordinary balanced examples with an identical cyclic palette on [.90,.91] demonstrate a strict incompatibility of separately feasible invariant and reverse scores.",
+          "verification_note": "Use the categorical identity u^2=bar u and decompose on the absent coded-label masks. Purify finite balanced moment tests on the atomless orbit measure. Reuse the conditional Gaussian window to verify a strict covariance violation for separately attainable score channels.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_mixed_orbit_phase.py",
+          "artifact_hash": "sha256:41d5f32edabf5a3f8583795702faf72cb86416252cf5077ea0ba7bbe2a1bfb46",
+          "evidence": [],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_mixed_orbit_phase.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Common-palette magnitude difference",
+              "sense": "upper",
+              "expression": ".03166",
+              "domain": "The stated Gaussian window on [.90,.91] with this ordinary fixed cyclic palette."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-CYCLIC-FREQUENCY-OBSTRUCTION-0920",
+          "title": "Exact formal right contact survives every cyclic-frequency budget",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_CYCLIC_FREQUENCY_OBSTRUCTION_0920.md",
+          "scope": "At .920 an exact formal Hermite completion preserves the ordinary reference's full radial profile, actual first two angular blocks and all labelled frequency Grams. It has exact simplex energy and the required slope, is below the simplex on every upper anchor and the entire proved lower interval, and matches the ordinary perimeter coefficient at one while satisfying the finite-rate perimeter bound. A conditional covariance of the actual first Fourier field rules it out. The fixture's perimeter is below .964.",
+          "verification_note": "Reallocate residual per-frequency Gram in allowable higher radial Hermite modes, preserving every rotation-average mass. Calibrate the high-frequency degrees to the exact ordinary perimeter and verify both anchor covers and the finite-rate perimeter comparison. The ordinary first and third degree coefficients must share a conditional covariance, which the reallocated mass violates.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_cyclic_frequency_obstruction_0920.py",
+          "artifact_hash": "sha256:a3c2d04f24552d8babaedaaa2f05ef3ceeca4c682ac573653978165e423f10ad",
+          "evidence": [
+            "plurality-stability/three_cell_d900_cyclic_frequency_obstruction_0920.json",
+            "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_cyclic_frequency_obstruction_0920.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Upper bound on ordinary degree-three frequency-one mass",
+              "sense": "upper",
+              "expression": ".07468701",
+              "domain": "Exact reference widths and first Hermite block."
+            },
+            {
+              "quantity": "Formal degree-three frequency-one mass",
+              "sense": "lower",
+              "expression": ".09382311",
+              "domain": "The formal cyclic-frequency completion of the reference."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-UNSIGNED-ANNULAR-GLUING-RADIUS-OBSTRUCTION",
+          "title": "Balanced nearly stationary annuli can lose one radius in unsigned gluing",
+          "canonical_source": "plurality-stability/THREE_CELL_UNSIGNED_ANNULAR_GLUING_OBSTRUCTION.md",
+          "scope": "For every sufficiently large comparison radius R and 0<h<=.1 the explicit Euclidean strip bump deformation has exact radial balance, O(h^2/R) pinned cut and small pair-score residual. Its truncated annular regret is at least c*h^2*R relative to every translated or rotated reference tripod. The sharp-order smooth taper is verified in this family.",
+          "verification_note": "Rotate the same compact binary bump on the three outgoing rays. Compare exact ordered binary cut energies and exponentially small spectator interactions. Test the annular height against a function orthogonal to affine graphs, and handle distant poses by annular mismatch area.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": []
+        },
+        {
+          "id": "PIS-THREE-CELL-THIN-SCHUR-EXTERIOR-COMPARISON",
+          "title": "A finite-amplitude thin exterior comparison starts near the junction",
+          "canonical_source": "plurality-stability/THREE_CELL_THIN_EXTERIOR_SCHUR.md",
+          "scope": "The binary comparison applies to arbitrary changes confined to the stated outgoing strip at tangent coordinate a>=3*sqrt(1-rho^2), with no mass assumption. The three-ray comparison composes with arbitrary compact core transfers under explicit separation guards. With balance and a centroid gauge in the same frame the strip depth can be sqrt(1-rho^2)/4. The specified shrinking support scales compose for all noise lengths e<=10^-9.",
+          "verification_note": "A weighted Schur test on the tangential half-line and Gaussian sorting retain the original normal score regret. For wider strips use the odd tangential OU spectrum. Joint mass balance and one rotation gauge control the first modes, with the compact area reserve paying the core errors.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [],
+          "bounds": [
+            {
+              "quantity": "Permitted wider normal strip depth",
+              "sense": "upper",
+              "expression": "sqrt(1-rho^2)/4",
+              "domain": "Balanced separated core/exterior comparisons satisfying the centroid gauge and XS guards."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -363175,7 +363368,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_EXPLICIT_HIGH_WIDTH_NEIGHBORHOOD.md",
-            "sha256": "d89968236403f0ff815f97197aa378df804b7a85952752b85411c6a176056473",
+            "sha256": "6550943ffee88ef540d2e93e3294808770ac4c238d0f19a80e8b67d6da7f788d",
             "locator": "Compatible high-rate relative width comparison, with explicit width and increment tolerances"
           },
           {
@@ -363210,7 +363403,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_LOCALIZED_PRESSURE_WIDTH_BASIN.md",
-            "sha256": "e29b557fd47c5a910a10d788bdf9252e086ae0389d0a11173b54bce1b307ffa9",
+            "sha256": "eb210b270b0391859b5dfa7f37f87d2ec09afe6f77c24336615fb70d7e994f13",
             "locator": "A fixed-amplitude width class and localized nonlinear error budget"
           },
           {
@@ -368570,7 +368763,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_EXPLICIT_HIGH_WIDTH_NEIGHBORHOOD.md",
-            "sha256": "d89968236403f0ff815f97197aa378df804b7a85952752b85411c6a176056473",
+            "sha256": "6550943ffee88ef540d2e93e3294808770ac4c238d0f19a80e8b67d6da7f788d",
             "locator": "Compatible high-rate relative width comparison, with explicit width and increment tolerances"
           },
           {
@@ -368605,7 +368798,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_LOCALIZED_PRESSURE_WIDTH_BASIN.md",
-            "sha256": "e29b557fd47c5a910a10d788bdf9252e086ae0389d0a11173b54bce1b307ffa9",
+            "sha256": "eb210b270b0391859b5dfa7f37f87d2ec09afe6f77c24336615fb70d7e994f13",
             "locator": "A fixed-amplitude width class and localized nonlinear error budget"
           },
           {
@@ -605163,7 +605356,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_EXPLICIT_HIGH_WIDTH_NEIGHBORHOOD.md",
-          "sha256": "d89968236403f0ff815f97197aa378df804b7a85952752b85411c6a176056473",
+          "sha256": "6550943ffee88ef540d2e93e3294808770ac4c238d0f19a80e8b67d6da7f788d",
           "locator": "Compatible high-rate relative width comparison, with explicit width and increment tolerances"
         }
       },
@@ -605270,7 +605463,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_LOCALIZED_PRESSURE_WIDTH_BASIN.md",
-          "sha256": "e29b557fd47c5a910a10d788bdf9252e086ae0389d0a11173b54bce1b307ffa9",
+          "sha256": "eb210b270b0391859b5dfa7f37f87d2ec09afe6f77c24336615fb70d7e994f13",
           "locator": "A fixed-amplitude width class and localized nonlinear error budget"
         }
       },
@@ -609342,7 +609535,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_FIXED_PALETTE_HIGH_RATE.md",
-          "sha256": "838818520e930233dfa57b4abc85517c7e97111470b520c2ca5e7d818de91fdb",
+          "sha256": "2bc5dcef38a8ce234bbf6df7b3d98ef5fe71db6e01c1e90a821e91ee8ff724e1",
           "locator": "Radial switching bounds for arbitrary fixed palettes, FP1–FP6"
         }
       },
@@ -609356,7 +609549,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_FIXED_PALETTE_HIGH_RATE.md",
-          "sha256": "838818520e930233dfa57b4abc85517c7e97111470b520c2ca5e7d818de91fdb",
+          "sha256": "2bc5dcef38a8ce234bbf6df7b3d98ef5fe71db6e01c1e90a821e91ee8ff724e1",
           "locator": "Continuously varying widths away from the origin, FP7–FP10"
         }
       },
@@ -609541,7 +609734,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_EXPLICIT_HIGH_WIDTH_NEIGHBORHOOD.md",
-          "sha256": "d89968236403f0ff815f97197aa378df804b7a85952752b85411c6a176056473",
+          "sha256": "6550943ffee88ef540d2e93e3294808770ac4c238d0f19a80e8b67d6da7f788d",
           "locator": "A larger weighted-width basin from relative radial energy, HW4–HW5"
         }
       },
@@ -609595,6 +609788,118 @@
           "path": "plurality-stability/THREE_CELL_WEIGHTED_AVERAGED_GLUING.md",
           "sha256": "5390e9cf3b42f4b5aa8d24e1988b6263f924bf51896928d61a726816b433c5cc",
           "locator": "Gaussian score-regret control of averaged gluing, WG1–WG5"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-TWO-CAP-WEIGHTED-WIDTH-BASIN",
+        "premises": [
+          "PIS-THREE-CELL-RELATIVE-WEIGHTED-WIDTH-BASIN-95-ONE",
+          "PIS-THREE-CELL-LARGER-SHARP-CAP-COMPATIBILITY",
+          "PIS-THREE-CELL-CAP-ACTION-COMPATIBILITY"
+        ],
+        "conclusion": "PIS-THREE-CELL-TWO-CAP-WEIGHTED-WIDTH-BASIN",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_EXPLICIT_HIGH_WIDTH_NEIGHBORHOOD.md",
+          "sha256": "6550943ffee88ef540d2e93e3294808770ac4c238d0f19a80e8b67d6da7f788d",
+          "locator": "Combining small caps and the near-third cap, HW6–HW7"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-SCORE-PATH-LOCALIZED-WIDTH-BASIN",
+        "premises": [
+          "PIS-THREE-CELL-LOCALIZED-PRESSURE-NONLINEAR-WIDTH-BASIN",
+          "PIS-THREE-CELL-CAP-ACTION-COMPATIBILITY"
+        ],
+        "conclusion": "PIS-THREE-CELL-SCORE-PATH-LOCALIZED-WIDTH-BASIN",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_LOCALIZED_PRESSURE_WIDTH_BASIN.md",
+          "sha256": "eb210b270b0391859b5dfa7f37f87d2ec09afe6f77c24336615fb70d7e994f13",
+          "locator": "A score-path comparison for much larger increments, LW5"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-RADIAL-SWITCHING-LINEAR-NOISE-ORDER",
+        "premises": [
+          "PIS-THREE-CELL-FIXED-PALETTE-ALL-HIGH-CORRELATIONS",
+          "PIS-THREE-CELL-VARYING-WIDTH-ORIGIN-LOCALIZATION"
+        ],
+        "conclusion": "PIS-THREE-CELL-RADIAL-SWITCHING-LINEAR-NOISE-ORDER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_FIXED_PALETTE_HIGH_RATE.md",
+          "sha256": "2bc5dcef38a8ce234bbf6df7b3d98ef5fe71db6e01c1e90a821e91ee8ff724e1",
+          "locator": "A radial switching bound without a logarithmic loss, FP11–FP12"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-MIXED-ORBIT-SHARED-PHASE",
+        "premises": [
+          "PIS-THREE-CELL-CYCLIC-ORBIT-EXCHANGES",
+          "PIS-THREE-CELL-CYCLIC-RADIAL-HEAD-COUPLING",
+          "PIS-THREE-CELL-BALANCED-ORBIT-ANCHOR",
+          "PIS-THREE-CELL-JOINT-ORBIT-UPPER-ANCHOR-DILATION"
+        ],
+        "conclusion": "PIS-THREE-CELL-MIXED-ORBIT-SHARED-PHASE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_MIXED_ORBIT_PHASE.md",
+          "sha256": "ec8c195666612df852d3b1b2750eb7808acc0637fe527a018a5805729bc57f1d",
+          "locator": "Exact conditional phase, signed exchange and directed ordinary example, PH1–PH6"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-CYCLIC-FREQUENCY-OBSTRUCTION-0920",
+        "premises": [
+          "PIS-THREE-CELL-D900-CYCLIC-WIDTH-BAND",
+          "PIS-THREE-CELL-D900-CENTRAL-PERIMETER-COMPATIBILITY-0920",
+          "PIS-THREE-CELL-EXACT-FIRST-ANGULAR-MOMENT-ENVELOPE"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-CYCLIC-FREQUENCY-OBSTRUCTION-0920",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_CYCLIC_FREQUENCY_OBSTRUCTION_0920.md",
+          "sha256": "b25e05ccef0f19648192a07c38e69096cc96786240899287540c7e43c0ef342f",
+          "locator": "Formal completion at .920 and ordinary first-frequency constraint, CF1"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-UNSIGNED-ANNULAR-GLUING-RADIUS-OBSTRUCTION",
+        "premises": [
+          "PIS-THREE-CELL-WEIGHTED-AVERAGED-CORE-GLUING",
+          "PIS-THREE-CELL-NEAR-ONE-DISTRIBUTED-MICROSCOPIC-REPAIR",
+          "PIS-THREE-CELL-NEAR-ONE-PRICE-FREE-AFFINE-SLOPE-DECAY",
+          "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-1636"
+        ],
+        "conclusion": "PIS-THREE-CELL-UNSIGNED-ANNULAR-GLUING-RADIUS-OBSTRUCTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_UNSIGNED_ANNULAR_GLUING_OBSTRUCTION.md",
+          "sha256": "85517c720e5ea0100eb53637624e4f71c19c4508828972147a26892f9b75504e",
+          "locator": "The deformation, optimized annular regret, and smooth taper comparison"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-THIN-SCHUR-EXTERIOR-COMPARISON",
+        "premises": [
+          "PIS-THREE-CELL-WEIGHTED-AVERAGED-CORE-GLUING",
+          "PIS-THREE-CELL-NEAR-ONE-OPEN-RAY-GRAPH-COMPARISON",
+          "PIS-THREE-CELL-NEAR-ONE-CONICAL-TUBE-EXTERIOR-COMPARISON"
+        ],
+        "conclusion": "PIS-THREE-CELL-THIN-SCHUR-EXTERIOR-COMPARISON",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_THIN_EXTERIOR_SCHUR.md",
+          "sha256": "7e0935447644dc987ca882ece77dcdd4f7b2a35b19256a43c76e4f80837c7b77",
+          "locator": "Binary exterior, compact overlap, and centroid-gauged wider comparison, XS1–XS11"
         }
       }
     ],
@@ -699251,6 +699556,14 @@
               "role": "context",
               "nodes": [
                 "PIS-THREE-CELL-EXACT-SIMULTANEOUS-FIRST-MOMENT-BODY"
+              ]
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_MIXED_ORBIT_PHASE.md",
+              "locator": "A balanced support price on the same phase field, PH6",
+              "role": "mathematical_input",
+              "nodes": [
+                "PIS-THREE-CELL-MIXED-ORBIT-SHARED-PHASE"
               ]
             }
           ],
@@ -975064,7 +975377,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_EXPLICIT_HIGH_WIDTH_NEIGHBORHOOD.md",
-          "sha256": "d89968236403f0ff815f97197aa378df804b7a85952752b85411c6a176056473",
+          "sha256": "6550943ffee88ef540d2e93e3294808770ac4c238d0f19a80e8b67d6da7f788d",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-EXPLICIT-HIGH-WIDTH-NEIGHBORHOOD"
@@ -975287,7 +975600,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_LOCALIZED_PRESSURE_WIDTH_BASIN.md",
-          "sha256": "e29b557fd47c5a910a10d788bdf9252e086ae0389d0a11173b54bce1b307ffa9",
+          "sha256": "eb210b270b0391859b5dfa7f37f87d2ec09afe6f77c24336615fb70d7e994f13",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-LOCALIZED-PRESSURE-NONLINEAR-WIDTH-BASIN"
@@ -984278,7 +984591,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_FIXED_PALETTE_HIGH_RATE.md",
-          "sha256": "838818520e930233dfa57b4abc85517c7e97111470b520c2ca5e7d818de91fdb",
+          "sha256": "2bc5dcef38a8ce234bbf6df7b3d98ef5fe71db6e01c1e90a821e91ee8ff724e1",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-FIXED-PALETTE-ALL-HIGH-CORRELATIONS",
@@ -984639,6 +984952,142 @@
           ],
           "statements": [],
           "explanation": "Signed dilation inequality and explicit mixed-mass corollary, OC1–OC5"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_D900_CYCLIC_FREQUENCY_OBSTRUCTION_0920.md",
+          "sha256": "b25e05ccef0f19648192a07c38e69096cc96786240899287540c7e43c0ef342f",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-D900-CYCLIC-FREQUENCY-OBSTRUCTION-0920"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-CYCLIC-WIDTH-BAND",
+            "PIS-THREE-CELL-D900-CENTRAL-PERIMETER-COMPATIBILITY-0920",
+            "PIS-THREE-CELL-EXACT-FIRST-ANGULAR-MOMENT-ENVELOPE"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Formal completion at .920 and ordinary first-frequency constraint, CF1"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_MIXED_ORBIT_PHASE.md",
+          "sha256": "ec8c195666612df852d3b1b2750eb7808acc0637fe527a018a5805729bc57f1d",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-MIXED-ORBIT-SHARED-PHASE"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-CYCLIC-ORBIT-EXCHANGES",
+            "PIS-THREE-CELL-CYCLIC-RADIAL-HEAD-COUPLING",
+            "PIS-THREE-CELL-BALANCED-ORBIT-ANCHOR",
+            "PIS-THREE-CELL-JOINT-ORBIT-UPPER-ANCHOR-DILATION"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Exact conditional phase, signed exchange and directed ordinary example, PH1–PH6"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_THIN_EXTERIOR_SCHUR.md",
+          "sha256": "7e0935447644dc987ca882ece77dcdd4f7b2a35b19256a43c76e4f80837c7b77",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-THIN-SCHUR-EXTERIOR-COMPARISON"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-WEIGHTED-AVERAGED-CORE-GLUING",
+            "PIS-THREE-CELL-NEAR-ONE-OPEN-RAY-GRAPH-COMPARISON",
+            "PIS-THREE-CELL-NEAR-ONE-CONICAL-TUBE-EXTERIOR-COMPARISON"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Binary exterior, compact overlap, and centroid-gauged wider comparison, XS1–XS11"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_UNSIGNED_ANNULAR_GLUING_OBSTRUCTION.md",
+          "sha256": "85517c720e5ea0100eb53637624e4f71c19c4508828972147a26892f9b75504e",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-UNSIGNED-ANNULAR-GLUING-RADIUS-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-WEIGHTED-AVERAGED-CORE-GLUING",
+            "PIS-THREE-CELL-NEAR-ONE-DISTRIBUTED-MICROSCOPIC-REPAIR",
+            "PIS-THREE-CELL-NEAR-ONE-PRICE-FREE-AFFINE-SLOPE-DECAY",
+            "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-1636"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "The deformation, optimized annular regret, and smooth taper comparison"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_cyclic_frequency_obstruction_0920.py",
+          "sha256": "a3c2d04f24552d8babaedaaa2f05ef3ceeca4c682ac573653978165e423f10ad",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-CYCLIC-FREQUENCY-OBSTRUCTION-0920"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-CYCLIC-WIDTH-BAND",
+            "PIS-THREE-CELL-D900-CENTRAL-PERIMETER-COMPATIBILITY-0920",
+            "PIS-THREE-CELL-EXACT-FIRST-ANGULAR-MOMENT-ENVELOPE"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Formal completion at .920 and ordinary first-frequency constraint, CF1"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_mixed_orbit_phase.py",
+          "sha256": "41d5f32edabf5a3f8583795702faf72cb86416252cf5077ea0ba7bbe2a1bfb46",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-MIXED-ORBIT-SHARED-PHASE"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-CYCLIC-ORBIT-EXCHANGES",
+            "PIS-THREE-CELL-CYCLIC-RADIAL-HEAD-COUPLING",
+            "PIS-THREE-CELL-BALANCED-ORBIT-ANCHOR",
+            "PIS-THREE-CELL-JOINT-ORBIT-UPPER-ANCHOR-DILATION"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Exact conditional phase, signed exchange and directed ordinary example, PH1–PH6"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_cyclic_frequency_obstruction_0920.json",
+          "sha256": "b98e5b25cafc70ecee98e45342c1f0e848f1f581115f16ab7c2ca5d22d5a1753",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-CYCLIC-FREQUENCY-OBSTRUCTION-0920"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-CYCLIC-WIDTH-BAND",
+            "PIS-THREE-CELL-D900-CENTRAL-PERIMETER-COMPATIBILITY-0920",
+            "PIS-THREE-CELL-EXACT-FIRST-ANGULAR-MOMENT-ENVELOPE"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Formal completion at .920 and ordinary first-frequency constraint, CF1"
         }
       ]
     },

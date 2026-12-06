@@ -1971,6 +1971,13 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Cyclic label lattices exclude width regions across .892–.995 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_CYCLIC_WIDTH_BAND.md) |
 | A signed dilation bound retains joint orbit-exchange gains at an upper anchor | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_ORBIT_UPPER_ANCHOR.md) |
 | Weighted score regret controls averaged gluing with arbitrary exterior topology | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WEIGHTED_AVERAGED_GLUING.md) |
+| Two cap ranges give a larger weighted width basin at high correlation | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXPLICIT_HIGH_WIDTH_NEIGHBORHOOD.md) |
+| A score-path bound allows larger radial width increments | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LOCALIZED_PRESSURE_WIDTH_BASIN.md) |
+| Radial switching has the sharp linear noise-length order | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FIXED_PALETTE_HIGH_RATE.md) |
+| Conditional invariant and reverse channels share the absent-label phase | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MIXED_ORBIT_PHASE.md) |
+| Exact formal right contact survives every cyclic-frequency budget | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_CYCLIC_FREQUENCY_OBSTRUCTION_0920.md) |
+| Balanced nearly stationary annuli can lose one radius in unsigned gluing | Internal result | proved | [Source](../plurality-stability/THREE_CELL_UNSIGNED_ANNULAR_GLUING_OBSTRUCTION.md) |
+| A finite-amplitude thin exterior comparison starts near the junction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_THIN_EXTERIOR_SCHUR.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

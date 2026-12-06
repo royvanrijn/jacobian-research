@@ -27592,6 +27592,104 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Complete the square in the exact Gaussian score row to pay the tail interaction by weighted regret on both endpoints. Average radii and use compact relative and area coercivity. Exact quadratic repairs leave only the signed scalar projection of the volume prices.
 
+### PIS-THREE-CELL-TWO-CAP-WEIGHTED-WIDTH-BASIN
+
+[Two cap ranges give a larger weighted width basin at high correlation](plurality-stability/THREE_CELL_EXPLICIT_HIGH_WIDTH_NEIGHBORHOOD.md)
+
+**Exact scope:** For every rho in [.95,1), every balanced ordinary planar partition with weighted width defect ess sup sqrt(1+t)|p(t)-1/3| at most (1-rho^2)^(3/4)/(4*10^10) has simplex deficit at least sqrt(1-rho^2)*J/3. Equality of the stabilities forces a regular simplex. Arbitrary angular shapes and radial jumps are permitted.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use the score-path result for the narrow caps that carry the leading angular concentration. Use the close-width argument only for the remaining caps up to a radius near one third. Integrate the disjoint cap ranges before paying the relative radial energy cost.
+
+### PIS-THREE-CELL-SCORE-PATH-LOCALIZED-WIDTH-BASIN
+
+[A score-path bound allows larger radial width increments](plurality-stability/THREE_CELL_LOCALIZED_PRESSURE_WIDTH_BASIN.md)
+
+**Exact scope:** For rho>=.90 and widths at least .30, the angle-compatible deficit is bounded below by sqrt(d)*J/2 minus 5*J_beta/sqrt(d) minus 4*E_4. The explicit two-moment sufficient conditions give a deficit at least sqrt(d)*J/4 with arbitrary angular shapes. Sufficient Lipschitz condition L^4<=J/64000 uses the stated enlarged core condition.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Integrate the small-cap score-path bound and pay the remaining reflected pressure on its actual Gaussian row. The coefficient of the nonlinear change depends on the small cap threshold rather than the close-width entrance for large caps.
+
+### PIS-THREE-CELL-RADIAL-SWITCHING-LINEAR-NOISE-ORDER
+
+[Radial switching has the sharp linear noise-length order](plurality-stability/THREE_CELL_FIXED_PALETTE_HIGH_RATE.md)
+
+**Exact scope:** For 0<h=sqrt(1-rho^2)<=.01, the centered-arc switching cost is at least h*V_rad/16000000 for every measurable width law with radial variance V_rad. There are fixed nonconstant balanced width profiles with an O(h) upper. This also supplies a comparison for widths supported away from the core under the stated core variance condition.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use Gaussian annular minorization and a one-dimensional Hardy inequality for small width increments. Pay large increments by their path flux and the remote tail by a weighted OU Schur bound. The estimate permits arbitrary angular assignment and no width floor for the switching cost.
+
+### PIS-THREE-CELL-MIXED-ORBIT-SHARED-PHASE
+
+[Conditional invariant and reverse channels share the absent-label phase](plurality-stability/THREE_CELL_MIXED_ORBIT_PHASE.md)
+
+**Exact scope:** Mixed physical orbits impose the pointwise phase relation PH1 and the joint posterior score covariance PH3. The same masked fields give the signed cross terms in the upper-anchor dilation bound and a common balanced support price. Ordinary balanced examples with an identical cyclic palette on [.90,.91] demonstrate a strict incompatibility of separately feasible invariant and reverse scores.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use the categorical identity u^2=bar u and decompose on the absent coded-label masks. Purify finite balanced moment tests on the atomless orbit measure. Reuse the conditional Gaussian window to verify a strict covariance violation for separately attainable score channels.
+
+### PIS-THREE-CELL-D900-CYCLIC-FREQUENCY-OBSTRUCTION-0920
+
+[Exact formal right contact survives every cyclic-frequency budget](plurality-stability/THREE_CELL_D900_CYCLIC_FREQUENCY_OBSTRUCTION_0920.md)
+
+**Exact scope:** At .920 an exact formal Hermite completion preserves the ordinary reference's full radial profile, actual first two angular blocks and all labelled frequency Grams. It has exact simplex energy and the required slope, is below the simplex on every upper anchor and the entire proved lower interval, and matches the ordinary perimeter coefficient at one while satisfying the finite-rate perimeter bound. A conditional covariance of the actual first Fourier field rules it out. The fixture's perimeter is below .964.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Reallocate residual per-frequency Gram in allowable higher radial Hermite modes, preserving every rotation-average mass. Calibrate the high-frequency degrees to the exact ordinary perimeter and verify both anchor covers and the finite-rate perimeter comparison. The ordinary first and third degree coefficients must share a conditional covariance, which the reallocated mass violates.
+
+### PIS-THREE-CELL-UNSIGNED-ANNULAR-GLUING-RADIUS-OBSTRUCTION
+
+[Balanced nearly stationary annuli can lose one radius in unsigned gluing](plurality-stability/THREE_CELL_UNSIGNED_ANNULAR_GLUING_OBSTRUCTION.md)
+
+**Exact scope:** For every sufficiently large comparison radius R and 0<h<=.1 the explicit Euclidean strip bump deformation has exact radial balance, O(h^2/R) pinned cut and small pair-score residual. Its truncated annular regret is at least c*h^2*R relative to every translated or rotated reference tripod. The sharp-order smooth taper is verified in this family.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Rotate the same compact binary bump on the three outgoing rays. Compare exact ordered binary cut energies and exponentially small spectator interactions. Test the annular height against a function orthogonal to affine graphs, and handle distant poses by annular mismatch area.
+
+### PIS-THREE-CELL-THIN-SCHUR-EXTERIOR-COMPARISON
+
+[A finite-amplitude thin exterior comparison starts near the junction](plurality-stability/THREE_CELL_THIN_EXTERIOR_SCHUR.md)
+
+**Exact scope:** The binary comparison applies to arbitrary changes confined to the stated outgoing strip at tangent coordinate a>=3*sqrt(1-rho^2), with no mass assumption. The three-ray comparison composes with arbitrary compact core transfers under explicit separation guards. With balance and a centroid gauge in the same frame the strip depth can be sqrt(1-rho^2)/4. The specified shrinking support scales compose for all noise lengths e<=10^-9.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** A weighted Schur test on the tangential half-line and Gaussian sorting retain the original normal score regret. For wider strips use the odd tangential OU spectrum. Joint mass balance and one rotation gauge control the first modes, with the compact area reserve paying the core errors.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
