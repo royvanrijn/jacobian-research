@@ -108,6 +108,8 @@ def radial_data(packets, source, pairs):
         moments.append(m)
         heads.append(beta)
 
+    # A transported moment can straddle zero. Interval multiplication keeps
+    # its square enclosed even when the general power operation is indeterminate.
     radial = {}
     factors = [enclose(R**(2 * j)) for j in range(1, N + 1)]
     for i, j in pairs:
@@ -115,8 +117,8 @@ def radial_data(packets, source, pairs):
         m = moments[i] - moments[j]
         beta = heads[i] - heads[j]
         shift = theta * beta
-        norm = sum(w * sum(g[k, label]**2 for label in range(3)) for k, w in enumerate(mass))
-        norm -= sum(f * sum(m[k, label]**2 for label in range(3)) for k, f in enumerate(factors))
+        norm = sum(w * sum(g[k, label] * g[k, label] for label in range(3)) for k, w in enumerate(mass))
+        norm -= sum(f * sum(m[k, label] * m[k, label] for label in range(3)) for k, f in enumerate(factors))
         norm += sum(beta[k, label] * shift[k, label] for k, label in product(range(2), range(3)))
         radial[i, j] = max(arb(0), norm.lower())
     return transported, radial, ends
@@ -151,8 +153,8 @@ def add_angular_norms(packets, bounds, ends):
         means = [weights * p for p in templates]
         for i, j in bounds:
             u, v = templates[i] - templates[j], means[i] - means[j]
-            term = sum(w * sum(u[k, label]**2 for label in range(3)) for k, w in enumerate(mass))
-            term -= sum(w * sum(v[k, label]**2 for label in range(3)) for k, w in enumerate(factors))
+            term = sum(w * sum(u[k, label] * u[k, label] for label in range(3)) for k, w in enumerate(mass))
+            term -= sum(w * sum(v[k, label] * v[k, label] for label in range(3)) for k, w in enumerate(factors))
             bounds[i, j] += max(arb(0), term.lower())
 
 

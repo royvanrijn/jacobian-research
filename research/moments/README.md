@@ -2079,6 +2079,10 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Projected interface multiplicity of maximizing partitions | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROJECTED_INTERFACE_MULTIPLICITY.md) |
 | Finite balanced relabeling on nearly pure radial sets | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PURE_RADIAL_RELABELING.md) |
 | Common-rotation sector replacement on a pure radial shell | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PURE_SHELL_SECTOR_REPLACEMENT.md) |
+| Direct D900 west comparisons through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_WEST_LINK_0920.md) |
+| Direct D900 lower join through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_LOWER_JOIN_0920.md) |
+| Interface exclusion from shared sliced normal moments | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SLICED_NORMAL_MOMENTS.md) |
+| Auxiliary Gaussian replacement of alternating radial shells | Internal result | proved | [Source](../plurality-stability/THREE_CELL_AUXILIARY_SHELL_BACKTRACKING.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

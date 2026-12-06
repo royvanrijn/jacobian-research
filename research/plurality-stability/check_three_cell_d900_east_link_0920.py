@@ -98,7 +98,7 @@ def left_bank(data, geometry_only, jobs):
     inputs=[]
     for i in sorted(chosen):
         recipe=old["recipes"][i]
-        need=(recipe[1],recipe[2]) if recipe[0]=="mix" else (recipe[1],)
+        need=(recipe[1],recipe[2]) if recipe[0] in ("mix", "mix_tau", "mix_tau_perm") else (recipe[1],)
         assert set(need)<=set(ids)
         inputs.append(recipe)
     if not geometry_only and ids:

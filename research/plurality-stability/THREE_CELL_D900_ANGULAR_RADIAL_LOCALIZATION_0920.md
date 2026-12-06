@@ -1161,6 +1161,12 @@ arrangement on the same correlation band.
 The [intermediate bridge](THREE_CELL_D900_INTERMEDIATE_BRIDGE_0920.md)
 provides the same comparison throughout
 \([.185,.208]\times[.125,.169]\).
+The [lower join](THREE_CELL_D900_LOWER_JOIN_0920.md) extends the
+direct strict comparison across the full rectangle
+\([.181,.208]\times[.080,.140]\). The
+[western link](THREE_CELL_D900_WEST_LINK_0920.md) adds two complete
+first-head rectangles, also with every second head and angular
+arrangement on the same correlation band.
 
 The separate first rectangle \([.172,.201]\times[.166,.196]\)
 is [completely covered](THREE_CELL_D900_CENTRAL_PHASE_PRICE_0920.md)
