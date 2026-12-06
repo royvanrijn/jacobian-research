@@ -47,14 +47,11 @@ complement.
 | --- | --- |
 | All circular masses are \(1/3\) almost everywhere | **Proved.** Circular rearrangement and its strict equality case give the simplex. [Equal-width rigidity](THREE_CELL_D900_EXTERIOR_0892.md#unrestricted-optimality-through-892) |
 | \(y_1\ge.21035\), or the first pair lies in the exact far-corner triangle | **Proved**, for every second head and every angular arrangement. [Binary cap](THREE_CELL_D900_BINARY_CAP.md) · [Complete far corner](THREE_CELL_D900_CORNER_COMPLETE_0920.md) |
-| First pair in \([.208,.229]\times[.106,.125]\), \(x_2\le0\) | **Proved.** The 442-leaf negative-ray tree has empty complement on its own root and covers all partitions represented by it. [Complete negative ray](THREE_CELL_D900_NEGATIVE_RAY_COMPLETE_0920.md) |
-| Same first rectangle, \(x_2>0,\ y_2\ge.14\) | **Proved**, all remaining angular and radial degrees included. [Complete upper positive ray](THREE_CELL_D900_POSITIVE_RAY_HIGH_0920.md) |
-| Same first rectangle, \(x_2>0,\ y_2<.14\), and an applicable test passes | **Proved in the stated candidate class.** Apply the axial caps, prices, observer regions, widths and the joint tests below. [Low-ray tests](THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md#scope-of-the-920-continuation-comparison) |
-| The remaining part of that low positive ray | **Unresolved.** A survivor needs \(y_2-5x_2/9\ge-.230\), \(R-2C+R_q>1/40000\) with the anchor quantities from AL17, and failure of all applicable joint predicates. [Low-ray complement and inherited guards](THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md#scope-of-the-920-continuation-comparison) |
+| First pair in \([.208,.229]\times[.106,.125]\) | **Proved**, all second heads and angular arrangements. The directed adaptive prices cover \([0,.184]\times[-.160,.140]\) in the second head. The exact support bounds \(x_2<.18334957,\ y_2>-.159914654\), the negative ray and the previous high ray exhaust its complement. [Complete first ray](THREE_CELL_D900_ADAPTIVE_PRICE_COVER_0920.md) |
 | First pair in \([.172,.201]\times[.166,.196]\) | **Proved**, for every second head and every angular arrangement. The vertical, wedge, top and low-sine comparisons and six directed trees exhaust this rectangle. [Complete central first rectangle](THREE_CELL_D900_CENTRAL_PHASE_PRICE_0920.md) |
 | Any first pair outside these cases | **Unresolved after applicable direct and maximizing tests.** Some such families are covered, including the guarded binary annulus and the signed width-floor family below. A complete cover of the rest, or a theorem reducing actual maximizers to the proved cases, is missing. [Guarded binary region](THREE_CELL_D900_BINARY_ANNULUS.md) |
 
-In either unresolved case, a candidate at or above the simplex value
+In the unresolved first-head complement, a candidate at or above the simplex value
 must have a width below \(1/4\) on a set of positive radial measure.
 Its quarter-width exception debit must reach the right side of (QF4).
 It must also evade the two-end .28 debit comparison and the direct
@@ -72,7 +69,8 @@ cover their stated families throughout those intervals.
 
 | Comparison | Rates | Exact sufficient condition |
 | --- | --- | --- |
-| [Adaptive pilot price (PA1)](THREE_CELL_D900_ADAPTIVE_PILOT_PRICE_0920.md) | \([.892,.920]\) on the first rectangle, \(.920\) for the stated quadratic sublevel without the rectangle | The entire four-head pilot fibre, the specified box around it, and the negative sublevel of the adaptive price. The radius-\(.016\) ball uses the joint norm of the two centered label vectors. All radial laws and angular arrangements with those heads are included. |
+| [Adaptive pilot price (PA1–PA7)](THREE_CELL_D900_ADAPTIVE_PILOT_PRICE_0920.md) | \([.892,.920]\) on the first rectangle, \(.920\) for the stated quadratic sublevels without the rectangle | Complete pilot fibre and boxes, negative sublevels, and sharp-matrix transport on two full-first-rectangle products. |
+| [Common radial and angular price cover](THREE_CELL_D900_ADAPTIVE_PRICE_COVER_0920.md) | \([.892,.920]\) | The entire first-head ray rectangle, for every second head. Includes arbitrary balanced widths and all ordinary angular arrangements. The endpoint comparison applies to the complete corresponding part of the exact polar moment body with its \(10^{-6}\) value error. |
 | [Width hulls](THREE_CELL_D900_WIDTH_HULLS_0920.md) and [anchor AL17](THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md#a-complete-radial-moment-neighborhood-of-the-low-ray-anchor) | \([.892,.925]\) | Membership in a rational hull, applicable width neighborhood, or the AL17 trace and anchor test. The additional weighted winner tubes have the separate stated hypotheses. |
 | [TT1–TT2](THREE_CELL_D900_TILTED_TRACE_0920.md) | \([.892,.920]\) | \(G(p)\le0\) or distance at most .13 in ordinary width \(L^1\) from the exact high-trace law. |
 | [TE1](THREE_CELL_D900_TWO_END_TRACE_0920.md) | \([.892,.920]\) | At least one of the three exact prices satisfies \(G_j(p)-N_j(p)\le.0009\), with the radial covariance \(N_j\) on the same candidate widths. |
@@ -119,49 +117,42 @@ uses one ordinary assignment for energy, slope, integrated winner
 tests and the original physical observations throughout the band.
 Its uniform errors are below \(10^{-6}\) in the deficit and each
 winner test and below \(10^{-4}\) in the slope comparison.
-The entire pilot fibre and a neighborhood are now strictly
-excluded on this body by (PA1), which pays the \(10^{-6}\) value
-error on each exact realized moment vector. The finite angular
+The entire pilot fibre and the entire first ray are strictly
+excluded on this body by (PA1) and (APC1). Both comparisons pay the
+\(10^{-6}\) value error on each exact realized moment vector.
+The finite angular
 sampling comparison (JP6) gives an alternative upper based on
 shared label agreements and no additive angular truncation.
-The rest of the low-positive-ray root and the unclassified
-first heads still require a complete upper comparison.
+The unclassified first heads still require a complete upper comparison.
 
 ## Three missing implications
 
-1. **Finish the first-head reduction.** Show that an actual candidate
-   for .920 must fall in a covered first-head region or one of a
-   complete collection of residual roots. The original D900 support
-   polygon and the planar maximizing reduction are inputs. This would
-   account for all first heads, including the complement outside both
-   rectangles and the far corner. If the route is by right contact,
-   an independent .920 anchor is also required for the first band.
-2. **Close the low-positive-ray complement.** Turn
-   the measured width, radial residual and oriented score restrictions
-   into a uniform upper on the entire residual region. TE1, MC5,
-   AL13–AL18, AW3–AW5 and AS1–AS2 apply to the same labelled
-   moments. WA1–WA2 narrow that region using the same source
-   widths in the annular score derivative budget. The linked-collar
-   test also excludes a predominantly one-label mixed core.
-   The direct variable-row price closes the full pilot fibre and the
-   stated larger quadratic region. The remaining candidates must also
-   fail the quarter-width debit with all QX5 cross-regime reserves.
-   The rest of the low-positive-ray root still needs a complete direct
-   bound. A bounded interval-Newton proof certifies one local
-   maximizer of the finite midpoint model. A proof via priced
-   extremizers would also need a continuum response enclosure and
-   coverage of every active support and price region.
+1. **Cover the unclassified first heads at .920.** The first ray
+   rectangle, the central rectangle, the far-corner comparison and
+   the binary cap have complete direct comparisons. On the complement
+   in the original ordered support polygon, apply the other proved
+   tests with their actual hypotheses. A direct upper on the rest,
+   or a proof that actual maximizing partitions fall in the covered
+   cases, would finish this checkpoint.
+2. **Control angular compatibility beyond the aligned comparison.**
+   The aligned-arc upper has a positive witness at .9613. The common
+   polar body retains one ordinary partition across all probes.
+   The signed width-row tests QX6–QX8 retain the ordinary balance
+   terms and the width-dependent reserves for nearly pure and
+   nearly binary interactions. The global block sign and its link to
+   the exact polar body are open. A priced extremizer route needs
+   a continuum response enclosure and complete active-set coverage.
 3. **Complete the near-one entry and gluing.** The linear-regret
    comparison derives global binary cone confinement and the fitted
    height guard through physical tangent 20 for actual right contacts
    under its stated clock. The shortened binary comparison retains a
    positive exterior reserve under a relative rotation-gauge bound.
-   The next composition needs the clock on the intended interval, the
-   fitted gauge, and same-arrow seam absorption on the same candidate.
-   A bound on the absolute slope oscillation alone leaves the relative
-   seam test open as the profile and translation reserves tend to zero.
+   The long-collar relative slope comparison absorbs the seam on this
+   clock and excludes the low-profile right-contact branch. The
+   high-profile branch still needs the fitted rotation gauge. The
+   linear-regret clock on the intended larger interval is also open.
    [Linear-regret exterior entry](THREE_CELL_NEAR_ONE_LINEAR_REGRET_EXTERIOR.md)
-   · [Fitted seam comparison](THREE_CELL_NEAR_ONE_PRICED_MOVING_POSE_PINNING.md)
+   · [Relative seam absorption](THREE_CELL_NEAR_ONE_RELATIVE_SEAM.md)
 
 No conditional interval in this ledger fills the unrestricted gap
 without its missing implication. Once the first band closes, the

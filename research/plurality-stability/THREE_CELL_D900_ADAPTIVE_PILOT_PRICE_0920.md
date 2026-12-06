@@ -148,6 +148,70 @@ from the actual rational law that (PA4) gives endpoint deficit
 greater than \(.00142\) at this head. The four numbers in the key
 are only the lookup identifier for this attainment test.
 
+## The sharp two-probe penalty for this row
+
+Set \(D=G^{-1}-I\). Take a right inverse \(V\) of \(B^{\mathsf T}\)
+supported on its first two coordinates. For the other 62 indices use
+the basis vectors \(Z_j=e_j-VB^{\mathsf T}e_j\) of its kernel. Then
+\([Z,V]\) is invertible. In these coordinates the matrix
+\(D+B\Theta B^{\mathsf T}\) has the leading block \(C=Z^{\mathsf T}DZ\),
+cross block \(E=Z^{\mathsf T}DV\), and trailing block
+\(V^{\mathsf T}DV+\Theta\). The replay proves \(C\succ0\) with
+elimination pivots greater than \(.7055\). Completing the square
+in the first block gives the exact monotone test
+\[
+  D+B\Theta B^{\mathsf T}\succeq 0
+  \quad\Longleftrightarrow\quad
+  \Theta\succeq \Theta_*:=E^{\mathsf T}C^{-1}E-V^{\mathsf T}DV .
+  \tag{PA6}
+\]
+Thus \(\Theta_*\) is the smallest admissible matrix for this head and
+tail estimate in positive-semidefinite order. Its entries are enclosed
+within \(3\cdot10^{-14}\) of
+\[
+  \begin{pmatrix}.89571767311451&-.34305656022451\
+               -.34305656022451&2.85338375057265\end{pmatrix}.
+\]
+The rational matrix
+\(\Theta=\left(\begin{smallmatrix}.896&-.343\-.343&2.854\end{smallmatrix}\right)\)
+and the difference \(\Theta-\Theta_*\) are both positive definite.
+
+For a label \(i\) use the ordered pair
+\(\beta^i=(\beta_{1i},\beta_{2i})\) and its template value \(b_g^i\).
+The general version of (PA4) gives
+\[
+  {\cal U}_\Theta(\beta)={\cal U}(\beta)+
+   \sum_i(\beta^i-b_g^i)^{\mathsf T}(\Theta-10I)(\beta^i-b_g^i).
+  \tag{PA7}
+\]
+Indeed the change in \(H\) and the opposite change of the affine price
+leave the support integrand fixed. The same template and ordinarily
+centered radial head are used in each component. This gives another
+exact quadratic sublevel comparison at \(.920\), with the full band
+join on its \(.000300\)-reserve intersection with the first rectangle.
+
+Swapping labels 2 and 3 gives a second valid copy of (PA7). The
+quadratic part is invariant under the swap. Each quadratic is
+convex in the four physical coordinates. Split a box by a fixed
+rational approximation to the affine equality plane of their
+difference. On each side use the selected valid quadratic. This
+rationalization only chooses where to use each bound. Their validity
+does not depend on the exact location of their equality plane.
+The vertices of each clipped box are original corners and
+intersections of original edges with the plane. Directed values
+at those vertices give the following bounds simultaneously on the
+**whole first rectangle** \([.208,.229]\times[.106,.125]\).
+
+| Second-head rectangle | Strict lower deficit at \(.920\) |
+| --- | --- |
+| \([.092,.108]\times[.044,.059]\) | \(.00048614\) |
+| \([.093,.107]\times[.043,.060]\) | \(.00053818\) |
+
+All radial and angular realizations are included. Each rectangle
+joins directly over \([.892,.920]\) by the same-profile chord, and the
+joint polar compressed value pays its \(10^{-6}\) error from the
+listed right deficit.
+
 ## The full width support and the interval join
 
 In the radial-angular pressure the angular Dirichlet tests are

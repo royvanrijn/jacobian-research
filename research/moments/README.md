@@ -2058,6 +2058,10 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | One interval-certified local maximizer of the finite priced width response | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ALIGNED_ARC_MAXIMIZERS.md) |
 | An exact angular-sampling upper bound over the common polar assignment | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_POLAR_INTERPOLATION.md) |
 | Binary confinement and finite height entry through physical tangent 20 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_LINEAR_REGRET_EXTERIOR.md) |
+| Sharp two-probe penalty and complete transported boxes at .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ADAPTIVE_PILOT_PRICE_0920.md) |
+| Signed width-exception block test with near-pure and near-binary rows | Internal result | proved | [Source](../plurality-stability/THREE_CELL_QUARTER_WIDTH_SWITCHES.md) |
+| Complete direct comparison of the full D900 ray rectangle through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ADAPTIVE_PRICE_COVER_0920.md) |
+| Relative seam absorption and low-profile rigidity on the linear-regret clock | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_RELATIVE_SEAM.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

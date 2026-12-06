@@ -4,7 +4,7 @@ import argparse
 import json
 import lzma
 from fractions import Fraction as Q
-from itertools import product
+from itertools import combinations,product
 from flint import arb,arb_mat,ctx
 from check_three_cell_d900_joint_moment_0920 import directions,affine
 from check_three_cell_radial_angular_price_band import END,SCALE
@@ -20,6 +20,8 @@ SOURCE=Path(__file__).resolve().with_name('three_cell_d900_adaptive_pilot_price_
 HEAD=(Q('.21199234'),Q('.10773286'),Q('.10084553'),Q('.05239765'))
 RADII=tuple(map(Q,('.0039','.0017','.005','.005')))
 INTERCEPT=Q('.82985343')
+SCHUR_PENALTY=tuple(tuple(map(Q,row)) for row in ((".896","-.343"),("-.343","2.854")))
+FIRST_BOX=tuple(tuple(map(Q,row)) for row in ((".208",".229"),(".106",".125")))
 
 
 def weighted_rows(rows,schedule,offset):
@@ -37,8 +39,36 @@ def weighted_rows(rows,schedule,offset):
     return out
 
 
-def radial_completion(data):
-    ctx.prec=950
+def minimal_probe_penalty(D,B):
+    # Choose the normalizing rows using the exact rational probe data.
+    coeff=directions()
+    pair=max(combinations(range(N),2),
+             key=lambda ij: abs((coeff[0][ij[0]]*coeff[1][ij[1]]
+                                 -coeff[1][ij[0]]*coeff[0][ij[1]])/R**(sum(ij)+2)))
+    rest=[j for j in range(N) if j not in pair]
+    T=arb_mat([[B[j,k] for j in pair] for k in range(2)]).inv()
+    V=arb_mat([[T[pair.index(j),k] if j in pair else 0 for k in range(2)] for j in range(N)])
+    A=-V*arb_mat([[B[j,k] for j in rest] for k in range(2)])
+    Z=arb_mat([[A[i,k]+int(i==j) for k,j in enumerate(rest)] for i in range(N)])
+    C=Z.transpose()*D*Z
+    E=Z.transpose()*D*V
+    pivot=positive_pivots(C)
+    assert pivot>arb(".7055")
+    minimum=E.transpose()*C.inv()*E-V.transpose()*D*V
+    for i,j,lo,hi in (
+        (0,0,".89571767311450",".89571767311452"),
+        (0,1,"-.34305656022453","-.34305656022450"),
+        (1,1,"2.85338375057263","2.85338375057267"),
+    ):
+        assert arb(lo)<minimum[i,j]<arb(hi)
+    theta=arb_mat([[enclose(x) for x in row] for row in SCHUR_PENALTY])
+    assert positive_pivots(theta-minimum)>arb(".00028")
+    assert positive_pivots(theta)>arb(0)
+    print("Exact Schur minorant rows",pair,"complement pivot",pivot.lower().str(10),flush=True)
+
+
+def radial_completion(data,penalty=10):
+    ctx.prec=1100
     edges=tuple(map(Q,data["survival_edges"]))
     schedule=tuple(tuple(map(Q,row)) for row in data["row_schedule"])
     price=data["price"]
@@ -52,7 +82,9 @@ def radial_completion(data):
     assert len(eta)==2 and all(len(row)==3 for row in eta)
     assert all(type(x) is int for row in eta for x in row)
     price["eta"]=eta
-    theta=((Q(10),Q(0)),(Q(0),Q(10)))
+    theta=tuple(tuple(map(Q,row)) for row in data.get("theta",((penalty,0),(0,penalty))))
+    assert len(theta)==2 and all(len(row)==2 for row in theta)
+    assert theta[0][1]==theta[1][0]
     assert all(sum(a)==0 for a in g)
     assert all(sum((a-b)*row[i]for a,b,row in zip(edges[:-1],edges[1:],g,strict=True))==0 for i in range(3))
     coeff=directions()
@@ -70,12 +102,19 @@ def radial_completion(data):
     G,_=sharp_gram(rows,R,N)
     B=arb_mat([[enclose(col[j]/R**(j+1))for col in coeff]for j in range(N)])
     I=arb_mat([[int(i==j)for j in range(N)]for i in range(N)])
-    pivot=positive_pivots(G.inv()-I+10*B*B.transpose())
-    assert pivot>arb(".66")
-    print("Continuum adaptive inverse-Gram pivot",pivot.lower().str(10),flush=True)
-    smaller=positive_pivots(G.inv()-I+3*B*B.transpose())
+    D=G.inv()-I
+    if penalty==10:
+        pivot=positive_pivots(D+10*B*B.transpose())
+        assert pivot>arb(".66")
+        print("Continuum adaptive inverse-Gram pivot",pivot.lower().str(10),flush=True)
+    smaller=positive_pivots(D+3*B*B.transpose())
     assert smaller>arb(".54")
     print("Transported inverse-Gram pivot at penalty 3",smaller.lower().str(10),flush=True)
+    minimal_probe_penalty(D,B)
+    if theta not in (((10,0),(0,10)),((3,0),(0,3)),SCHUR_PENALTY):
+        matrix=arb_mat([[enclose(x) for x in row] for row in theta])
+        assert positive_pivots(matrix)>0
+        assert positive_pivots(D+B*matrix*B.transpose())>0
     Tp=[[sum(enclose(v)*z for v,z in zip(row,b,strict=True)) for row in theta]for b in p]
     radial=sum(sum(enclose(R**(2*j))*b[j-1]**2 for j in range(1,N+1))for b in moments)
     fixed_cost=-radial+sum(sum(x*y for x,y in zip(a,b,strict=True))for a,b in zip(p,Tp,strict=True))
@@ -193,6 +232,67 @@ def transport_check(price,template_head,old_center):
           (-pressure(beta)).lower().str(10),old_distance.sqrt().lower().str(10),flush=True)
 
 
+def clipped_box(box,plane):
+    # A hyperplane clips an axis box at its original vertices and edge crossings.
+    def value(x):
+        return sum(a*b for a,b in zip(plane,x,strict=True))
+    sides=[[],[]]
+    for v in product(*box):
+        d=value(v)
+        if d<=0:
+            sides[0].append(v)
+        if d>=0:
+            sides[1].append(v)
+    for k in range(len(box)):
+        for v in product(*(a[:1] if j==k else a for j,a in enumerate(box))):
+            w=(*v[:k],box[k][1],*v[k+1:])
+            d0,d1=value(v),value(w)
+            if d0*d1<0:
+                x=(d1*v[k]-d0*w[k])/(d1-d0)
+                shared=(*v[:k],x,*v[k+1:])
+                sides[0].append(shared)
+                sides[1].append(shared)
+    return sides
+
+
+def anisotropic_check(price,template_head):
+    eta=tuple(tuple(enclose(Q(v,SCALE)) for v in row) for row in price["eta"])
+    correction=tuple(tuple(enclose(x-10*(a==b)) for b,x in enumerate(row))
+                     for a,row in enumerate(SCHUR_PENALTY))
+    tilt=[[x-2*sum(c*template_head[b][i] for b,c in enumerate(correction[a]))
+           for i,x in enumerate(row)] for a,row in enumerate(eta)]
+
+    def pressure(point,swap):
+        x1,y1,x2,y2=map(enclose,point)
+        rows=((x1,y1-x1,-y1),(x2,y2-x2,-y2))
+        if swap:
+            rows=tuple((a,c,b) for a,b,c in rows)
+        old=enclose(INTERCEPT)+sum(a*b+10*b*b for row,vec in zip(eta,rows,strict=True)
+                                 for a,b in zip(row,vec,strict=True))
+        delta=[[x-g for x,g in zip(row,ref,strict=True)] for row,ref in zip(rows,template_head,strict=True)]
+        return old+sum(c*delta[a][i]*delta[b][i] for a,row in enumerate(correction)
+                       for b,c in enumerate(row) for i in range(3))
+
+    # The quadratic part is unchanged by swapping labels 2 and 3.
+    # Rationalize the plane to obtain exact clipping vertices. Each lower
+    # pressure is valid everywhere, so the approximated plane needs no error term.
+    den=2**48
+    a,b=(Q(int(((row[1]-row[2]).mid()*den).floor().unique_fmpz()),den) for row in tilt)
+    plane=(-a,2*a,-b,2*b)
+    for bounds,margin in (
+        (((".092",".108"),(".044",".059")),".00048614"),
+        (((".093",".107"),(".043",".060")),".00053818"),
+    ):
+        box=FIRST_BOX+tuple(tuple(map(Q,row)) for row in bounds)
+        left,right=clipped_box(box,plane)
+        assert left and right
+        upper=max(pressure(v,j==1).upper()
+                  for j,vertices in enumerate((left,right)) for v in vertices)
+        assert upper<-arb(margin)
+        print("Full-first-rectangle anisotropic deficit",(-upper).lower().str(10),
+              "on second box",bounds,flush=True)
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input",type=Path,default=SOURCE)
@@ -203,7 +303,7 @@ def main():
     price,theta,schedule,edges,comp,template_head=radial_completion(data)
     if args.gram_only:
         return
-    first_bounds=((Q(".208"),Q(".229")),(Q(".106"),Q(".125")))
+    first_bounds=FIRST_BOX
     assert all(a+d<x<b-d for (a,b),x,d in zip(first_bounds,HEAD[:2],RADII[:2],strict=True))
     vertices=[]
     for x1,y1,x2,y2 in product(*[(x-d,x+d) for x,d in zip(HEAD,RADII,strict=True)]):
@@ -230,6 +330,7 @@ def main():
                center,strict=True) for u,v in zip(row,ref,strict=True))<Q(".015")**2
     print("Complete head ball of radius .016, aligned deficit at .920",float(ball_deficit),flush=True)
     transport_check(price,template_head,center)
+    anisotropic_check(price,template_head)
     from check_three_cell_scaled_hermite_chord import verify_d900_piecewise_chord
     surplus=verify_d900_piecewise_chord(Q(".000607"),Q(".000300"))
     assert surplus>Q(".000010777")

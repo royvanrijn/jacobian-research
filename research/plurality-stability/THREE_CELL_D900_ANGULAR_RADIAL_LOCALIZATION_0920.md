@@ -1143,31 +1143,14 @@ ends at \(.89200002\). The .920 regional comparisons concern a common
 physical frame with the two
 [fixed labelled probes](THREE_CELL_D900_JOINT_MOMENT_0920.md).
 The [far corner](THREE_CELL_D900_CORNER_COMPLETE_0920.md) covers every
-second head over its listed first-head triangle. In the first rectangle
-\([.208,.229]\times[.106,.125]\), the
-[negative ray](THREE_CELL_D900_NEGATIVE_RAY_COMPLETE_0920.md)
-covers \(x_2\le0\), and the
-[upper positive ray](THREE_CELL_D900_POSITIVE_RAY_HIGH_0920.md)
-covers \(x_2\ge0,\ y_2\ge.14\). Thus the unsettled part of this
-rectangle within the inherited ray support lies in
-\[
- x_2>0,\quad y_2<.14,\quad y_2-5x_2/9\ge-.230,\qquad
- R-2C+R_q>1/40000.
-\]
-Within these inequalities, first remove the complete
-[adaptive price sublevel](THREE_CELL_D900_ADAPTIVE_PILOT_PRICE_0920.md)
-and all profiles meeting the
-[cross-width exception reserve](THREE_CELL_QUARTER_WIDTH_SWITCHES.md).
-Also remove the complete
-[positive price corridors](THREE_CELL_D900_POSITIVE_CORRIDOR_0920.md),
-[signed axial caps](THREE_CELL_D900_SIGNED_MIDDLE_0920.md),
-[observer gates](THREE_CELL_D900_OBSERVER_GATE_INCLUSION_0920.md),
-[southern directional regions](THREE_CELL_D900_SOUTHERN_DIRECTIONAL_0920.md),
-and the regions of the
-[oriented winner and shared Gram theorem](THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md)
-when their respective hypotheses hold. These are restrictions on
-augmented data of the same candidate, so taking the complement in the
-four-coordinate physical head alone would remove unproved cases.
+second head over its listed first-head triangle. The
+[complete first-ray comparison](THREE_CELL_D900_ADAPTIVE_PRICE_COVER_0920.md)
+covers the entire first rectangle \([.208,.229]\times[.106,.125]\),
+including all second heads, radial profiles and angular arrangements
+throughout \([.892,.920]\). The signed caps, angular probes and score
+constraints above remain applicable with their own stated hypotheses
+and rates, including where they give larger upper endpoints.
+
 The separate first rectangle \([.172,.201]\times[.166,.196]\)
 is [completely covered](THREE_CELL_D900_CENTRAL_PHASE_PRICE_0920.md)
 for every second head and angular realization throughout the band.

@@ -6,8 +6,11 @@ to propagate pure exterior seeds. A separate two-scale binary
 energy comparison reduces the finite normal-height test to
 physical tangent 20. These two steps supply the exterior
 geometry of a fitted-pose comparison under the stated clock
-and right-contact hypotheses. The fitted rotation gauge
-and relative seam absorption remain open.
+and right-contact hypotheses. The
+[relative seam comparison](THREE_CELL_NEAR_ONE_RELATIVE_SEAM.md)
+uses this geometry to close the low-profile right-contact branch
+under the clock. The fitted rotation gauge remains open in the
+high-profile branch.
 
 ## Entry theorem
 

@@ -91,11 +91,50 @@ def verify(job):
         todo.extend((box[:index]+(s,)+box[index+1:],dep+1) for s in ((lo,cut),(cut,hi)))
     print("verified",job,TARGET[regime],visited,limit,flush=True)
 
+def verify_regular_binary_row():
+    """Verify the uniform ordered reserve in (QX8) by Fourier prefixes."""
+    ctx.prec = 128
+    reserve = epsilon = Q(2, 25)
+    first_weight, active_weight = Q(12, 25), Q(26, 25)
+    baseline_weight = 2 * (1 - reserve) - active_weight
+    pi = arb.pi()
+    limit = 128
+    prefix = arb(0)
+    least = arb(1)
+    for m in range(1, limit + 1):
+        scaled = (
+            enclose(baseline_weight * Q(9, 2)) * (m % 3 != 0)
+            - 2 * enclose(first_weight - active_weight) * (m * pi / 4).sin()**2
+            - 2 * (m * pi * enclose(epsilon)).sin()**2 / enclose(first_weight)
+            - 4 * (m * pi / 2).sin()**2 / enclose(active_weight)
+        )
+        prefix += scaled / (m * pi)**2
+        assert prefix > 0
+        least = min(least, prefix.lower())
+    full_sum = (
+        baseline_weight * Q(2, 3)
+        - (first_weight - active_weight) * Q(3, 16)
+        - epsilon * (1 - epsilon) / first_weight
+        - Q(1, 2) / active_weight
+    )
+    tail = enclose(baseline_weight * Q(9, 2) - 2 * (first_weight - active_weight)) / (pi*pi*limit)
+    assert enclose(full_sum) > tail
+    print("verified QX8 regular-binary row", reserve, "prefix minimum",
+          least.str(12), "full sum", full_sum, "omitted positive tail",
+          tail.upper().str(12), flush=True)
+
+
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--workers",type=int,default=1)
     parser.add_argument("--only",type=int)
+    parser.add_argument("--binary-row-only", action="store_true")
     args=parser.parse_args()
+    if args.binary_row_only:
+        verify_regular_binary_row()
+        return
+    if args.only is None:
+        verify_regular_binary_row()
     jobs=(("RB",0),("RD",0),("BD",0),("BD",1),("BD",2),
           ("bD",0),("bD",1),("bD",2))
     if args.only is not None:
