@@ -1,4 +1,4 @@
-# Curvature excludes short closed Gaussian interfaces
+# Curvature and chords exclude closed binary Gaussian interfaces
 
 Let \(A\) be an actual ordinary balanced planar Gaussian noise
 stability maximizer at \(0<r<1\). Put \(\sigma^2=1-r^2\) and
@@ -156,6 +156,186 @@ This is a restriction on the actual opening angles, since
 there is no prescribed Plateau angle at a Gaussian-score
 junction.
 
+## Binary loops at arbitrary length inside a fixed physical disk
+
+In fact at every positive correlation there is no regular closed
+binary interface contained in the fixed disk \(B_{\sqrt2}\).
+More generally the disk radius can be
+\[
+           R_*(r)=\left[-\frac{1+r}{1-r}\log r\right]^{1/2}.
+                                                               \tag{KC6}
+\]
+This need not be a noise-scale disk.
+
+Let \(L\) be the length of a putative loop \(X(s)\), parametrized
+periodically by arclength modulo \(L\). For any tangent shift \(h\),
+periodic Fourier expansion gives
+\[
+ \frac1L\int_0^L|X(s+h)-X(s)|^2\,ds
+      \le \frac{L^2}{\pi^2}\sin^2(\pi h/L).
+\]
+In each \(n\)th Fourier term use
+\(|\sin(nz)|\le |n|\,|\sin z|\) and then sum the derivative
+norm \(\int |X'|^2/L=1\). Jensen with the positive Gaussian
+kernel consequently shows
+\[
+ \iint_{\Gamma^2}e^{-r|x-y|^2/(2\sigma^2)}\,d\mathcal H^1(x)d\mathcal H^1(y)
+          \ge L^2e^{-x_0}I_0(x_0),\qquad
+                   x_0=\frac{rL^2}{4\pi^2\sigma^2}.
+\]
+Test (FM2) with speed \(\exp[|x|^2/(2(1+r))]\) on the loop.
+Each interaction factor now has constant arclength density
+\(1/(2\pi)\) after conjugation. The local density is at most
+\((2\pi)^{-1}e^{\beta R^2}a_{\max}\), with
+\(a_{\max}=2r\phi(0)/\sigma\). Cancelling the constants
+gives the necessary inequality
+\[
+       r^{-1/2} e^{-\beta R^2}
+                   \sqrt{2\pi x_0}\,e^{-x_0}I_0(x_0)\le1 .
+                                                               \tag{KC7}
+\]
+Before bounding the local gradient by \(a_{\max}\) and its
+radius factor by \(e^{\beta R^2}\), the same calculation
+in fact gives the weighted score-gradient restriction
+\[
+  \frac1L\int_\Gamma
+          \frac{a(x)}{a_{\max}}e^{\beta|x|^2}\,d\mathcal H^1(x)
+       \ge r^{-1/2}\sqrt{2\pi x_0}e^{-x_0}I_0(x_0).
+\]
+Thus a loop that extends beyond the enclosing radius still
+has to pay the same arclength-averaged Gaussian weight and
+normal score derivative. A pointwise exterior excursion
+alone does not remove this integrated test.
+
+For \(x\ge13/50\) the Bessel factor
+\(F(x)=\sqrt{2\pi x}e^{-x}I_0(x)\) is strictly greater than
+one. To see the global range, put \(b=I_1/I_0\) and
+\(D=(\log F)'=1/(2x)-1+b\).
+The Bessel derivative identities give
+\(b'=1-b/x-b^2\) (they also follow directly by differentiating
+the integrals and integrating by parts in the angle).
+At any zero of \(D\) this is \(1/(4x^2)\), so
+\(D'=-1/(4x^2)<0\). Since \(D>0\) for \(x\le1/2\),
+\(F\) increases and can turn to decrease at most once.
+The angular Bessel integral after \(\theta=u/\sqrt x\)
+gives \(F(x)\to1\), by dominated convergence using
+\(1-\cos\theta\ge2\theta^2/\pi^2\) on \([0,\pi]\).
+Finally \(F(13/50)>1\) follows from
+\(I_0(x)\ge1+x^2/4\) and the squared rational check below.
+This proves the claimed strict bound for every finite
+\(x\ge13/50\), and (KC7) is impossible for \(R\le R_*(r)\)
+on this range.
+
+If \(x_0<13/50\), the smallest enclosing disk of the loop
+has radius at most \(L/4\). For a supporting diameter pair
+this is the chord bound \(D\le L/2\). For three support
+points on the enclosing circle, their consecutive central
+angles sum to \(2\pi\) and are at most \(\pi\). Each chord
+is at least \(2R_{\rm enclose}\) times its central angle
+divided by \(\pi\), by concavity of sine. The full loop
+length is at least the perimeter of that contact triangle
+and hence at least \(4R_{\rm enclose}\). Therefore
+\(rV_\omega/\sigma^2\le\pi^2 x_0/4<289/400\).
+Also \(e^{-\beta R^2}\ge\sqrt r>r\) when \(R\le R_*(r)\).
+The one-tag curvature bound (KC1) and
+\(e^{-289/400}>2\phi(1)\) now contradict \(\mathcal K\ge2\pi\).
+This exhausts every length. Finally
+\(-\log r>2(1-r)/(1+r)\) for \(0<r<1\), by the integral or
+series for the inverse hyperbolic tangent. Thus \(R_*(r)>\sqrt2\).
+
+The pure-core/enclosing-spectator-shell consequence above
+now holds up to this fixed physical radius whenever the
+connecting interface is binary.
+
+## Non-strict circles and a persistent minority
+
+Suppose \(B_{R'}\) is binary in the sense that the third
+label is not a winner in a neighborhood of its closed disk.
+Take \(R'\le R_*(r)\). If one of the two labels \(j\) has an
+inner strict win, then it has positive circular strict-winner
+width at every larger radius up to \(R'\). Indeed a strict
+winner is open. If one circle had no strict \(j\) point,
+the connected \(j\) component containing the inner point
+could not cross that circle. Its boundary is compact in
+the closed disk. In the binary neighborhood every score
+zero either separates the two actual labels or is a dormant
+tie in an almost-everywhere pure ball. Dormant ties are
+excluded by (FC5), whose squared radius is larger than
+\(R_*^2(r)\). Every remaining boundary zero is regular
+by (G20). Thus the compact boundary contains a closed
+binary loop, contradicting (KC6). This also covers a
+potential circle on which the adjusted pair score vanishes
+identically. The strict third-score margin in (KC3)
+supplies the closed-disk neighborhood for its stated
+range. The conclusion is invariant under arbitrary
+representatives on a null circle.
+
+The at-most-one nondegenerate triple alternative has the
+same consequence if the opposing label \(i\) wins strictly
+at almost every angle on the chosen circle. Apply the
+hypothesis on the closed disk, so a tangency on the bounding
+circle cannot conceal an additional triple. The essential
+open phase of \(j\) cannot cross a circle on which strict
+\(i\) angles are dense. If its enclosed boundary arc meets
+the unique triple, its other endpoint cannot be that same
+triple, which has only one halfedge of that tag. Thus there
+must be either another triple or a forbidden loop. An
+injective nondegenerate common score chart on a neighborhood
+of the closed disk gives precisely this alternative.
+[Dormant ties and their exclusion radius](THREE_CELL_FIRST_CONTACT_VARIATIONS.md#point-transfers-at-a-dormant-interior-score-tie)
+
+## A full logarithmic impurity charge and automatic pure core
+
+Let \(.892\le r\le.944\), \(R=1/25\), and \(r_0=R/256\).
+Suppose the closed disk \(B_R\) satisfies binary clearance,
+or the at-most-one nondegenerate triple condition above.
+If \(j\ne i\) has any strict win in \(B_{r_0}\), then
+\[
+  \int_{r_0}^R
+       \bigl[(1-p_i(t))+5(1-p_i(2t))\bigr]\,\frac{dt}{t}
+              \ >\ \log256-\frac{99}{20}\ >\ .59 .             \tag{KC8}
+\]
+Here \(p_i(t)\) is the circular width of the same majority label,
+with physical radius \(t\). No pointwise majority or strict
+impurity floor on the intermediate annulus is assumed.
+
+Indeed every circle in \([r_0,R]\) has the opposing strict
+minority in the binary case. With the one-triple condition
+it suffices that none of those circles is almost everywhere
+a strict \(i\) circle, by the preceding topological argument.
+Hence \(p_i(t)<1\) for almost every such radius. In the
+variable-companion reciprocal-gradient bound of (OG5), take
+\(L=2,\ c=4/5\). Then \(K_*=5/2\) and its companion threshold
+\(b_c\) is less than \(4/5\). Since \(p_i(t)<1\), the linked
+radius indicator is bounded below by
+\[
+    1-(1-p_i(t))-5(1-p_i(2t)).
+\]
+To see this directly, failure of \(p_i(t)>0\) is bounded
+by \(1-p_i(t)\), and failure of the companion majority
+is bounded by \(5(1-p_i(2t))\). The (OG5) upper bound
+on linked logarithmic measure is
+\[
+ \frac{20\pi r\phi(1)}3
+      \exp\left[\left(\frac12+\frac{r}{1-r}\right)R^2\right]
+    < 4.95
+\]
+on the full band. Subtracting from \(\log(R/r_0)\)
+gives (KC8).
+[Variable companion reciprocal-gradient bound](THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md#circular-occupancy-with-variable-companions)
+
+For example, \(p_i(t)\ge.99\) almost everywhere on
+\([r_0,2R]\) makes the left side at most
+\(.06\log256<.336\). Therefore the core \(B_{r_0}\)
+must be exactly label \(i\) in the binary case. With the
+single-triple chart the same conclusion follows by applying
+the argument to whichever other label has a strict inner win.
+Thus the test tolerates arbitrarily many exactly pure
+subannuli. It rules out positive minority leakage into
+the core whenever the one integrated width debit fits
+the stated reserve. The binary or single-triple geometric
+input is still required.
+
 ## A circular mean and angular variance cut on one candidate
 
 Fix \(r\in[.892,.944]\), \(R=(17/20)\sigma\), and distinct
@@ -261,6 +441,19 @@ invertible matrix \(G\); integrate along segments for
 injectivity. The admissible observation radius can be
 smaller than \((17/20)\sigma\). No triple-tie assumption is
 needed at the center.
+
+For larger physical observation radii \(R\le\sqrt2\), the
+same proof applies whenever the third label is cleared on
+the closed disk or the single-triple alternative holds
+there. On \([.892,.944]\) the angular Hessian on
+\(s\le\sqrt2\) is bounded by \(20\); the coefficient
+\(8\sqrt2/(15\pi\sqrt{20})\) is greater than \(1/20\).
+Thus the two bounds in (KC4) hold with \(1/20\) in
+place of \(1/5\). The corresponding form of (KC5) simply
+uses \(1/20\) in its scalar objective as well. The mass
+clearance (KC3) is only for the smaller noise-scale disk;
+the physical-radius version requires a separate observed
+clearance or single-triple condition.
 
 ## A two-annulus test with one angular budget
 

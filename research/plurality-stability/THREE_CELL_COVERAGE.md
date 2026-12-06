@@ -47,19 +47,34 @@ complement.
 | --- | --- |
 | All circular masses are \(1/3\) almost everywhere | **Proved.** Circular rearrangement and its strict equality case give the simplex. [Equal-width rigidity](THREE_CELL_D900_EXTERIOR_0892.md#unrestricted-optimality-through-892) |
 | \(y_1\ge.21035\), or the first pair lies in the exact far-corner triangle | **Proved**, for every second head and every angular arrangement. [Binary cap](THREE_CELL_D900_BINARY_CAP.md) · [Complete far corner](THREE_CELL_D900_CORNER_COMPLETE_0920.md) |
+| \(x_1\in[.165,.208]\cup[.212,.229]\cup[.232,.260]\) | **Proved**, every feasible \(y_1\), second head and ordinary angular arrangement. The central seams and lateral joins give complete coverage for this range. [Connected column](THREE_CELL_D900_EAST_UNDER_LINK_0920.md#composition-with-the-other-columns) |
+| First pair in \([.208,.230]\times[.140,.196]\) | **Proved**, every compatible second head and ordinary angular arrangement. Its lower edge joins the first-ray cover and gives the middle complete column. [Central–eastern comparison](THREE_CELL_D900_CENTRAL_EAST_FULL_0920.md) |
+| First pair in \([.124,.138]\times[.170,.196]\), or in \([.138,.157]\times[.145,.196]\) | **Proved**, every compatible second head and ordinary angular arrangement. [West-flank comparison](THREE_CELL_D900_WEST_FLANK_0920.md) |
+| First pair in \([.157,.172]\times[.093,.138]\) | **Proved**, every compatible second head and ordinary angular arrangement. [West-side comparison](THREE_CELL_D900_WEST_SIDE_0920.md) |
 | First pair in \([.208,.229]\times[.106,.140]\) | **Proved**, all second heads and angular arrangements. The lower rectangle uses the positive, negative and high rays. The upper rectangle uses the directed common-head cover and vertex-wise rate join. [Complete first ray](THREE_CELL_D900_ADAPTIVE_PRICE_COVER_0920.md) · [Complete first-ray bridge](THREE_CELL_D900_NORTH_POSITIVE_0920.md) |
 | First pair in \([.181,.208]\times[.080,.140]\) | **Proved**, with every second head and ordinary angular arrangement. Two new products of first-head and second-head regions join the intermediate bridge. Constituent continuum prices can use different label permutations on the same candidate. [Complete lower join](THREE_CELL_D900_LOWER_JOIN_0920.md) |
 | First pair in \([.172,.181]\times[.080,.138]\) | **Proved**, with every second head and ordinary angular arrangement. The ordered products connect the lower join to the western regions and pay the polar value error. [Complete west-low connector](THREE_CELL_D900_WEST_LOW_0920.md) |
 | First pair in \([.172,.185]\times[.138,.166]\), or in \([.157,.172]\times[.138,.196]\) | **Proved**, with every second head and ordinary angular arrangement. The common-price products connect the central rectangle, the intermediate bridge and the upper strip. [Complete western link](THREE_CELL_D900_WEST_LINK_0920.md) |
 | First pair in \([.185,.208]\times[.125,.169]\) | **Proved**, with every second head and ordinary angular arrangement. The directed overlap with the central and first-ray rectangles controls the full interval and pays the polar value error. [Complete intermediate bridge](THREE_CELL_D900_INTERMEDIATE_BRIDGE_0920.md) |
 | First pair in \([.230,.273]\times[.153,.196]\), or in \([.229,.260]\times[.116,.153]\) | **Proved**, for every second head and ordinary angular arrangement. The directed product covers use prices on the joint head and carry the polar value error at both endpoints. [Complete eastern link](THREE_CELL_D900_EAST_LINK_0920.md) |
-| First pair in \([.201,.233]\times[.125,.166]\) and \(x_2\le0\) | **Proved**, all compatible \(y_2\) and angular arrangements. The positive second ray outside the preceding rectangle still needs a complete direct test. [Extended negative ray](THREE_CELL_D900_NORTH_NEGATIVE_0920.md) |
+| First pair in \([.201,.233]\times[.125,.166]\) and \(x_2\le0\) | **Proved**, all compatible \(y_2\) and angular arrangements. This region is included in the connected column above. [Extended negative ray](THREE_CELL_D900_NORTH_NEGATIVE_0920.md) |
 | First pair in \([.172,.201]\times[.166,.196]\) | **Proved**, for every second head and every angular arrangement. The vertical, wedge, top and low-sine comparisons and six directed trees exhaust this rectangle. [Complete central first rectangle](THREE_CELL_D900_CENTRAL_PHASE_PRICE_0920.md) |
 | \(y_1\in[.196,.21035]\) | **Proved**, the entire ordered strip with every second head and angular arrangement. Three directed first rectangles cover the feasible range \(y_1/2\le x_1\le.3076\). [Complete upper strip](THREE_CELL_D900_NORTH_ATLAS_0920.md#the-full-upper-strip) |
 | Any first pair outside these cases | **Unresolved after applicable direct and maximizing tests.** Some such families are covered, including the guarded binary annulus and the signed width-floor family below. A complete cover of the rest, or a theorem reducing actual maximizers to the proved cases, is missing. [Guarded binary region](THREE_CELL_D900_BINARY_ANNULUS.md) |
 
-In the unresolved first-head complement, \(y_1<.196\). A candidate at or above the simplex value
-must have a width below \(1/4\) on a set of positive radial measure.
+Outside the direct first-head covers, a candidate lies in the ordered
+support polygon and in one of the following necessary windows. Apply
+the remaining tests below to the same candidate in each window.
+
+| Remaining \(x_1\) range | Necessary \(y_1\) range |
+| --- | --- |
+| \(x_1<.124\) | \(y_1<.196\) |
+| \(.124\le x_1<.138\) | \(y_1<.170\) |
+| \(.138\le x_1<.157\) | \(y_1<.145\) |
+| \(.273<x_1\le.3076\) | \(y_1<.196\) |
+
+A candidate at or above the simplex value in those windows must have a
+width below \(1/4\) on a set of positive radial measure.
 The [joint affine support](THREE_CELL_D900_NORTH_ATLAS_0920.md#one-affine-support-through-the-unclassified-range)
 also constrains its second head. Its quarter-width exception debit must
 reach the right side of (QF4).
@@ -104,6 +119,10 @@ cover their stated families throughout those intervals.
 | [Finite balanced radial relabeling](THREE_CELL_PURE_RADIAL_RELABELING.md) | \([.892,.944]\) for the explicit two-ring neighborhood | All angular arrangements of balanced width laws at summed radial \(L^1\) distance at most \(10^{-5}\) from the stated family with \(\lambda\in[.04,.08]\). An ordinary balanced competitor improves stability by more than \(5\cdot10^{-5}\). The paired averaged first-order test on those two slices still passes. |
 | [Common-sector replacement of a pure shell](THREE_CELL_PURE_SHELL_SECTOR_REPLACEMENT.md) | \([.892,.944]\) | On any radial set \(H\subset[.5,.7]\) that is pure with equal masses of two labels, the oscillation of the exterior radial score contrast at most \(\nu(H)/4\) suffices to exclude maximality. The result includes every pure tag order and every compatible exterior angle assignment, with a robust summed width \(L^1\) neighborhood of radius \(\nu(H)^2/20\). |
 | [Auxiliary Gaussian shell replacement](THREE_CELL_AUXILIARY_SHELL_BACKTRACKING.md) | \([.892,.920]\) for the adjacent near-pure core, \([.892,.944]\) for four separated core intervals, and the stated scaled families reaching 1 | The alternating tag conditions are on measured radial widths. Balanced ordinary replacements use an auxiliary Gaussian coordinate and cancel signed radial pressure through one or several exact radial moments. The conditions include all angular arrangements. |
+| [Finite local auxiliary swaps](THREE_CELL_LOCAL_AUXILIARY_SWAP.md) | \(0<r<1\) | XS1–XS3 give an affine score and occupancy inequality for actual maximizers. Directed replay of two specific ordinary reconstructions gives improving swaps throughout [.892,.920]. |
+| [Reciprocal angular impurity](THREE_CELL_RECIPROCAL_ANGULAR_IMPURITY.md) | \(0<r<1\); a directed physical annulus on \([.892,.920]\) | Actual maximizing widths and angular gaps satisfy the positive radial operator bound RIc. On \([.4,.5]\) physical radius it excludes \(.996\le p_i<1\) almost everywhere. In a certified binary disk, positive inner minority mass also forces mean minority width \(>.02038\) on the stated noise-scale annulus. |
+| [Curvature, closed interfaces and shared score variance](THREE_CELL_CURVATURE_SHORT_INTERFACE_EXCLUSION.md) | No centered binary loop in \(B_{\sqrt2}\) for \(0<r<1\); additional tests on \([.892,.944]\) | The arbitrary-length loop exclusion uses the same-tag interaction and arclength chord bound. The annular score tests require third-label clearance or the common score chart, and an inner strict winner of the indicated label. |
+| [Centered inball bound](THREE_CELL_SINGLE_TAG_INBALL.md) | \([.892,.920]\) | A balanced planar partition at least as stable as the simplex has more than \(1/4000\) Gaussian mass of other labels in the physical disk \(B_{.84}\), for each prescribed label. |
 | [Sliced normal moments](THREE_CELL_SLICED_NORMAL_MOMENTS.md) | \([.892,.944]\) for FM10–FM11 | Local mass, guard mass and normal second moment of one label can exclude maximality without a graph, fixed tags or pointwise width bounds. The unresolved radial domains do not yet imply these probes. |
 | [Projected interface multiplicity](THREE_CELL_PROJECTED_INTERFACE_MULTIPLICITY.md) | \(r\ge.90\) with the stated collar guards | FM1–FM7 exclude sufficiently extended thin multiple crossings, including a persistent spectator with changing adjoining labels, for actual planar maximizers. Short or thick lenses and automatic entry into the collar remain open. |
 | [Dilation entry DC5](THREE_CELL_DILATION_CONICAL_ENTRY.md) | \([.90,.91]\) | An actual maximizer with \({\cal A}_b\le2.3\cdot10^{-9}\). No topology assumption. |
@@ -134,7 +153,7 @@ tests and the original physical observations throughout the band.
 Its uniform errors are below \(10^{-6}\) in the deficit and each
 winner test and below \(10^{-4}\) in the slope comparison.
 The complete first ray, its upper bridge, the extended negative ray,
-the intermediate bridge, the lower and west-low joins, the western and eastern rectangles and the full upper strip
+the intermediate bridge, the lower and western joins, the two complete first-head columns and the full upper strip
 are strictly excluded on this body. The comparisons pay the \(10^{-6}\) value error on each
 exact realized moment vector.
 The finite angular
@@ -146,8 +165,9 @@ The unclassified first heads still require a complete upper comparison.
 
 1. **Cover the unclassified first heads at .920.** The first ray
    rectangle and its bridge, the central, western and eastern rectangles, the
-   intermediate bridge, the lower and west-low joins and the full upper strip have complete direct comparisons. The
-   larger intermediate rectangle is covered for the negative second ray. On the complement
+   intermediate bridge, the lower and west-low joins and the full upper strip have complete direct comparisons.
+   In particular the column \(x_1\in[.165,.260]\)
+   has no remaining first-head cases. On the complement
    in the original ordered support polygon, apply the other proved
    tests with their actual hypotheses. A direct upper on the rest,
    or a proof that actual maximizing partitions fall in the covered

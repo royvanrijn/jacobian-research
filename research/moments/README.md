@@ -2083,6 +2083,23 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Direct D900 lower join through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_LOWER_JOIN_0920.md) |
 | Interface exclusion from shared sliced normal moments | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SLICED_NORMAL_MOMENTS.md) |
 | Auxiliary Gaussian replacement of alternating radial shells | Internal result | proved | [Source](../plurality-stability/THREE_CELL_AUXILIARY_SHELL_BACKTRACKING.md) |
+| Direct D900 west-low connector through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_WEST_LOW_0920.md) |
+| Direct D900 west-side comparison through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_WEST_SIDE_0920.md) |
+| Direct ordered D900 western foot through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_WEST_ORDERED_0920.md) |
+| Direct D900 west-flank and central-gap comparisons through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_WEST_FLANK_0920.md) |
+| Direct D900 central–eastern comparison through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_CENTRAL_EAST_FULL_0920.md) |
+| Complete first D900 moment columns through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_WEST_FLANK_0920.md) |
+| Complete middle D900 moment column through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_CENTRAL_EAST_FULL_0920.md) |
+| Uniform count of pure-support switches for aligned extremizers | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ALIGNED_PURE_SUPPORT_COUNT.md) |
+| Closed binary interfaces and curvature inequalities at Gaussian maximizers | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CURVATURE_SHORT_INTERFACE_EXCLUSION.md) |
+| Reciprocal angular impurity bound for actual maximizers | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RECIPROCAL_ANGULAR_IMPURITY.md) |
+| Directed obstruction to a large prescribed single-tag centered core | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SINGLE_TAG_INBALL.md) |
+| Balanced auxiliary swaps and affine occupancy constraints | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LOCAL_AUXILIARY_SWAP.md) |
+| Direct D900 ordered seam comparison through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_LOW_SEAMS_0920.md) |
+| Complete connected D900 first-moment column through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_LOW_SEAMS_0920.md) |
+| Direct lower western shoulder through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_WEST_SHOULDER_BOTTOM_0920.md) |
+| Direct lower eastern join through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_EAST_UNDER_LINK_0920.md) |
+| Complete extended D900 first-moment column through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_EAST_UNDER_LINK_0920.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

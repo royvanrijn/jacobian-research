@@ -36,6 +36,20 @@ def main():
     assert 2*pi_lo*Q(243,1000)**2*sum(Q(1)/factorial(k) for k in range(8)) > 1
     assert Q(17,20)*ru*Q(4,5)+4*ru**2*Q(243,1000)*Q(17,20)**2 < Q(127,100)
     assert 128 > 9*Q(22,7)**2*Q(127,100)
+    x0 = Q(13,50)
+    assert 2*pi_lo*x0*(1+x0*x0/4)**2 > exp_upper(2*x0)
+    assert Q(22,7)**2*x0/4 < cutoff
+    assert Q(329,1000)**2 < 1-ru**2
+    assert ru*Q(4,5)*Q(283,200)/Q(329,1000)+8*ru**2*Q(243,1000)/(1-ru**2) < 20
+    assert Q(283,200)**2>2
+    assert 128 > Q(45,4)*Q(22,7)**2
+    R = Q(1,25)
+    og_exponent = (Q(1,2)+ru/(1-ru))*R**2
+    assert (20*Q(22,7)*ru*Q(243,1000)/3)*exp_upper(og_exponent) < Q(99,20)
+    log2_lower = 2*sum(Q(1,3)**(2*j+1)/(2*j+1) for j in range(3))
+    log2_upper = log2_lower + 2*Q(1,3)**7/(7*(1-Q(1,9)))
+    assert 8*log2_lower-Q(99,20)>Q(59,100)
+    assert Q(6,100)*8*log2_upper<Q(336,1000)
     print("Short-interface curvature margins passed in rational arithmetic.")
 
 
