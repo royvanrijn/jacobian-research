@@ -27708,7 +27708,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 [Independent fine leading widths and spectator asymmetry around .995](plurality-stability/THREE_CELL_ASYMMETRIC_995_FAMILY.md)
 
-**Exact scope:** Every ordinary angular realization of TA13 has simplex deficit greater than 5e-7 for rho in [.99488,.995016]. The three signed leading coefficients are independent in [21/2,200], fine leading fluctuations have amplitude at most .01 and zero mean on physical radial panels of length at most 1e-6, and the same measurable spectator asymmetry is allowed.
+**Exact scope:** Every ordinary angular realization of TA13 has simplex deficit greater than 5e-7 for rho in [.99488,.995016]. The three signed leading coefficients are independent in [21/2,200], fine leading fluctuations have amplitude at most .01 and zero mean on physical radial panels of length at most 1e-6, and the same measurable spectator asymmetry is allowed. Under the TA14 panel-mean and perimeter conditions, arbitrary core variation gives deficit above 1.2e-7 on the same band.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -27716,7 +27716,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** The added zero-mean fluctuation pays a Gaussian score oscillation on each panel. Its leading positive curvature is charged jointly with the full coefficient range. Check concave endpoint bounds showing that the new leading credit dominates the entire TA12 credit.
+**Verification limits:** The added zero-mean fluctuation pays a Gaussian score oscillation on each panel. Its leading positive curvature is charged jointly with the full coefficient range. Check concave endpoint bounds showing that the new leading credit dominates the entire TA12 credit. Quadratic radial averaging and exact balanced width transfer pay for arbitrary core variation.
 
 ### PIS-THREE-CELL-SHARED-HEAD-ANGULAR-ALLOCATION
 

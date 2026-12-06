@@ -44487,11 +44487,11 @@
           "id": "PIS-THREE-CELL-ASYMMETRIC-FINE-LEADING-FAMILY-995",
           "title": "Independent fine leading widths and spectator asymmetry around .995",
           "canonical_source": "plurality-stability/THREE_CELL_ASYMMETRIC_995_FAMILY.md",
-          "scope": "Every ordinary angular realization of TA13 has simplex deficit greater than 5e-7 for rho in [.99488,.995016]. The three signed leading coefficients are independent in [21/2,200], fine leading fluctuations have amplitude at most .01 and zero mean on physical radial panels of length at most 1e-6, and the same measurable spectator asymmetry is allowed.",
-          "verification_note": "The added zero-mean fluctuation pays a Gaussian score oscillation on each panel. Its leading positive curvature is charged jointly with the full coefficient range. Check concave endpoint bounds showing that the new leading credit dominates the entire TA12 credit.",
+          "scope": "Every ordinary angular realization of TA13 has simplex deficit greater than 5e-7 for rho in [.99488,.995016]. The three signed leading coefficients are independent in [21/2,200], fine leading fluctuations have amplitude at most .01 and zero mean on physical radial panels of length at most 1e-6, and the same measurable spectator asymmetry is allowed. Under the TA14 panel-mean and perimeter conditions, arbitrary core variation gives deficit above 1.2e-7 on the same band.",
+          "verification_note": "The added zero-mean fluctuation pays a Gaussian score oscillation on each panel. Its leading positive curvature is charged jointly with the full coefficient range. Check concave endpoint bounds showing that the new leading credit dominates the entire TA12 credit. Quadratic radial averaging and exact balanced width transfer pay for arbitrary core variation.",
           "state": "proved",
           "checker": "plurality-stability/check_three_cell_asymmetric_995_fine_leading.py",
-          "artifact_hash": "sha256:3405acd7ae0d42f8f6fab7dc720637a5fbd218e3cd0a461dad11cd0bbf984330",
+          "artifact_hash": "sha256:03564cf8f46a0f61f2a5c9fd06ac20ac398c9450bc53899c22d521fff8677a3a",
           "evidence": [
             "plurality-stability/three_cell_signed_two_mode_no_go_995.json",
             "plurality-stability/check_three_cell_asymmetric_995_leading.py"
@@ -609659,7 +609659,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_ASYMMETRIC_995_FAMILY.md",
-          "sha256": "871a6ec6bbb19e4370026fbe82b8956c996735bc6fd0779b27f61f1460202579",
+          "sha256": "23133e5bf0f482ee76a7bd5383f48c1b29adf4570493507dc74d2e94cb5fd53e",
           "locator": "TA1–TA9, in particular Asymmetry on three quarters of the radial mass"
         }
       },
@@ -609750,7 +609750,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_ASYMMETRIC_995_FAMILY.md",
-          "sha256": "871a6ec6bbb19e4370026fbe82b8956c996735bc6fd0779b27f61f1460202579",
+          "sha256": "23133e5bf0f482ee76a7bd5383f48c1b29adf4570493507dc74d2e94cb5fd53e",
           "locator": "Three independent leading-width directions and wider band, TA10–TA12"
         }
       },
@@ -610108,15 +610108,16 @@
         "id": "PROOF-PIS-THREE-CELL-ASYMMETRIC-FINE-LEADING-FAMILY-995",
         "premises": [
           "PIS-THREE-CELL-ASYMMETRIC-LEADING-TAIL-DIRECTIONS-995",
-          "PIS-THREE-CELL-ASYMMETRIC-THREE-QUARTER-TAIL-995"
+          "PIS-THREE-CELL-ASYMMETRIC-THREE-QUARTER-TAIL-995",
+          "PIS-THREE-CELL-QUADRATIC-RADIAL-AVERAGING-RIGHT-CONTACT"
         ],
         "conclusion": "PIS-THREE-CELL-ASYMMETRIC-FINE-LEADING-FAMILY-995",
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_ASYMMETRIC_995_FAMILY.md",
-          "sha256": "871a6ec6bbb19e4370026fbe82b8956c996735bc6fd0779b27f61f1460202579",
-          "locator": "Independently changed leading widths with fine radial balance, TA13"
+          "sha256": "23133e5bf0f482ee76a7bd5383f48c1b29adf4570493507dc74d2e94cb5fd53e",
+          "locator": "Independently changed leading widths and arbitrary core variation, TA13–TA14"
         }
       },
       {
@@ -610155,7 +610156,7 @@
         "premises": [
           "PIS-THREE-CELL-ASYMMETRIC-THREE-QUARTER-TAIL-995",
           "PIS-THREE-CELL-ARBITRARY-FINE-PANEL-WIDTH-FAMILIES-995",
-          "PIS-THREE-CELL-MAXIMIZER-EXTRINSIC-GAP-AND-FLUX"
+          "PIS-THREE-CELL-GLOBAL-INTERFACE-LENGTH"
         ],
         "conclusion": "PIS-THREE-CELL-QUADRATIC-RADIAL-AVERAGING-RIGHT-CONTACT",
         "status": "proved",
@@ -610171,7 +610172,7 @@
         "premises": [
           "PIS-THREE-CELL-BOUNDED-ISOLATED-END-EXACT-STRAIGHTENING",
           "PIS-THREE-CELL-WEIGHTED-AVERAGED-CORE-GLUING",
-          "PIS-THREE-CELL-MAXIMIZER-TRANSLATION-CUTS",
+          "PIS-THREE-CELL-SHARED-TRANSLATION-PRESSURE",
           "PIS-THREE-CELL-MAXIMIZER-REGULAR-TRIPLE-STRUCTURE"
         ],
         "conclusion": "PIS-THREE-CELL-THIN-EXTERIOR-EXACT-PROPAGATION",
@@ -610180,14 +610181,15 @@
         "proof": {
           "path": "plurality-stability/THREE_CELL_THIN_EXTERIOR_PROPAGATION.md",
           "sha256": "fdf8fb6a934fa49c90d41b48ff465bdcd65f6e7eddcaadacce61e152113172d2",
-          "locator": "Binary end transversality, exact continuation and arbitrary-label corollary, XT1–XT4"
+          "locator": "Binary end transversality, exact continuation and arbitrary-label corollary, XT1–XT2"
         }
       },
       {
         "id": "PROOF-PIS-THREE-CELL-REFLECTED-ORBIT-PHASE-EXCHANGE",
         "premises": [
           "PIS-THREE-CELL-MIXED-ORBIT-SHARED-PHASE",
-          "PIS-THREE-CELL-MAXIMIZER-REGULAR-TRIPLE-STRUCTURE"
+          "PIS-THREE-CELL-MAXIMIZER-REGULAR-TRIPLE-STRUCTURE",
+          "PIS-THREE-CELL-JOINT-ORBIT-UPPER-ANCHOR-DILATION"
         ],
         "conclusion": "PIS-THREE-CELL-REFLECTED-ORBIT-PHASE-EXCHANGE",
         "status": "proved",
@@ -984755,7 +984757,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_ASYMMETRIC_995_FAMILY.md",
-          "sha256": "871a6ec6bbb19e4370026fbe82b8956c996735bc6fd0779b27f61f1460202579",
+          "sha256": "23133e5bf0f482ee76a7bd5383f48c1b29adf4570493507dc74d2e94cb5fd53e",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-ASYMMETRIC-THREE-QUARTER-TAIL-995",
@@ -985398,7 +985400,7 @@
             "PIS-THREE-CELL-EXACT-SIMULTANEOUS-FIRST-MOMENT-BODY",
             "PIS-THREE-CELL-ARBITRARY-FINE-PANEL-WIDTH-FAMILIES-995",
             "PIS-THREE-CELL-ASYMMETRIC-THREE-QUARTER-TAIL-995",
-            "PIS-THREE-CELL-MAXIMIZER-EXTRINSIC-GAP-AND-FLUX"
+            "PIS-THREE-CELL-GLOBAL-INTERFACE-LENGTH"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -985435,7 +985437,8 @@
           ],
           "dependencies": [
             "PIS-THREE-CELL-MIXED-ORBIT-SHARED-PHASE",
-            "PIS-THREE-CELL-MAXIMIZER-REGULAR-TRIPLE-STRUCTURE"
+            "PIS-THREE-CELL-MAXIMIZER-REGULAR-TRIPLE-STRUCTURE",
+            "PIS-THREE-CELL-JOINT-ORBIT-UPPER-ANCHOR-DILATION"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -985454,7 +985457,7 @@
           "dependencies": [
             "PIS-THREE-CELL-BOUNDED-ISOLATED-END-EXACT-STRAIGHTENING",
             "PIS-THREE-CELL-WEIGHTED-AVERAGED-CORE-GLUING",
-            "PIS-THREE-CELL-MAXIMIZER-TRANSLATION-CUTS",
+            "PIS-THREE-CELL-SHARED-TRANSLATION-PRESSURE",
             "PIS-THREE-CELL-MAXIMIZER-REGULAR-TRIPLE-STRUCTURE"
           ],
           "gaps": [
@@ -985462,25 +985465,26 @@
             "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
           ],
           "statements": [],
-          "explanation": "Binary end transversality, exact continuation and arbitrary-label corollary, XT1–XT4"
+          "explanation": "Binary end transversality, exact continuation and arbitrary-label corollary, XT1–XT2"
         },
         {
           "path": "plurality-stability/check_three_cell_asymmetric_995_fine_leading.py",
-          "sha256": "3405acd7ae0d42f8f6fab7dc720637a5fbd218e3cd0a461dad11cd0bbf984330",
+          "sha256": "03564cf8f46a0f61f2a5c9fd06ac20ac398c9450bc53899c22d521fff8677a3a",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-ASYMMETRIC-FINE-LEADING-FAMILY-995"
           ],
           "dependencies": [
             "PIS-THREE-CELL-ASYMMETRIC-LEADING-TAIL-DIRECTIONS-995",
-            "PIS-THREE-CELL-ASYMMETRIC-THREE-QUARTER-TAIL-995"
+            "PIS-THREE-CELL-ASYMMETRIC-THREE-QUARTER-TAIL-995",
+            "PIS-THREE-CELL-QUADRATIC-RADIAL-AVERAGING-RIGHT-CONTACT"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
             "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
           ],
           "statements": [],
-          "explanation": "Independently changed leading widths with fine radial balance, TA13"
+          "explanation": "Independently changed leading widths and arbitrary core variation, TA13–TA14"
         },
         {
           "path": "plurality-stability/check_three_cell_d900_cyclic_fixture_width_family.py",
@@ -985495,7 +985499,7 @@
             "PIS-THREE-CELL-EXACT-SIMULTANEOUS-FIRST-MOMENT-BODY",
             "PIS-THREE-CELL-ARBITRARY-FINE-PANEL-WIDTH-FAMILIES-995",
             "PIS-THREE-CELL-ASYMMETRIC-THREE-QUARTER-TAIL-995",
-            "PIS-THREE-CELL-MAXIMIZER-EXTRINSIC-GAP-AND-FLUX"
+            "PIS-THREE-CELL-GLOBAL-INTERFACE-LENGTH"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -985532,7 +985536,8 @@
           ],
           "dependencies": [
             "PIS-THREE-CELL-MIXED-ORBIT-SHARED-PHASE",
-            "PIS-THREE-CELL-MAXIMIZER-REGULAR-TRIPLE-STRUCTURE"
+            "PIS-THREE-CELL-MAXIMIZER-REGULAR-TRIPLE-STRUCTURE",
+            "PIS-THREE-CELL-JOINT-ORBIT-UPPER-ANCHOR-DILATION"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
