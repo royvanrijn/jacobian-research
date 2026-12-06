@@ -26,17 +26,18 @@ FLOOR = Q(7, 25)
 ORIGINAL_ATOMS = ((Q(7, 9), Q(-1, 2)), (Q(2, 9), Q(-9, 50)))
 
 
-def sharp_midpoint_atoms():
+def sharp_midpoint_atoms(floor=FLOOR, steps=12):
     """Upper rational cosine atoms for the sharp diagonal in (SF2)."""
     atoms = []
-    steps = 12
-    decrement = Q(1, 3) - FLOOR
+    decrement = Q(1, 3) - floor
     for slope, weight, shift in ((-decrement, Q(2, 3), 0),
                                  (decrement / 2, Q(1, 3), 1)):
         for j in range(1, steps + 1):
             t = Q(j - shift, steps)
             radius = Q(1, 3) + slope * t
-            if radius == Q(1, 3):
+            if radius == Q(1, 4):
+                upper = Q(0)
+            elif radius == Q(1, 3):
                 upper = -Q(1, 2)
             else:
                 value = (2 * arb.pi() * enclose(radius)).cos()
@@ -50,10 +51,10 @@ def sharp_midpoint_atoms():
     return tuple(atoms)
 
 @cache
-def coefficients(degree, atoms):
+def coefficients(degree, atoms, radius=M0):
     pi=arb.pi()
     local = [sum(enclose(w) * enclose(c)**n for w, c in atoms) for n in range(1, degree + 1)]
-    cmean=[arb(1)/2]+[(1-(pi*enclose(M0*m)).cos())/(enclose(M0)*pi*m)**2 for m in range(1,degree+1)]
+    cmean=[arb(1)/2]+[(1-(pi*enclose(radius*m)).cos())/(enclose(radius)*pi*m)**2 for m in range(1,degree+1)]
     out=[]
     for n in range(1,degree+1):
         an=sum(enclose(Q(comb(n,(n-m)//2),2**(n-(m!=0))))*cmean[m] for m in range(n%2,n+1,2))-local[n-1]/2
@@ -61,9 +62,9 @@ def coefficients(degree, atoms):
         out.append(an*pi*pi)
     return tuple(out)
 
-def lower_rows(rate, refinement, alpha=Q(0), *, atoms=ORIGINAL_ATOMS):
+def lower_rows(rate, refinement, alpha=Q(0), *, atoms=ORIGINAL_ATOMS, radius=M0):
     scale=rate*rate/(1-rate*rate)
-    values = coefficients(270, atoms)
+    values = coefficients(270, atoms, radius)
     origin=values[0]/arb.pi()**(arb(3)/2)*(-enclose(FINE_CUTS[0])).exp()
     assert origin>0
     yield Q(0),FINE_CUTS[0]/scale,origin.lower()*enclose(scale).sqrt(),True
@@ -74,7 +75,7 @@ def lower_rows(rate, refinement, alpha=Q(0), *, atoms=ORIGINAL_ATOMS):
         assert bound>0
         yield left/scale,None if right is None else right/scale,bound,False
 
-def energy(lo, hi, N, atoms):
+def energy(lo, hi, N, atoms, radius=M0):
     r=enclose(hi)
     ratio=enclose(lo/hi)
     pp=arb.pi()
@@ -82,7 +83,7 @@ def energy(lo, hi, N, atoms):
     for m in range(1,2*N+1):
         odd=m%2
         cc = sum(enclose(w) * (enclose(c).acos() * m).cos() for w, c in atoms)
-        cc+=2*(1-(pp*m*enclose(M0)).cos())/(pp*m*enclose(M0))**2
+        cc+=2*(1-(pp*m*enclose(radius)).cos())/(pp*m*enclose(radius))**2
         if cc<0:
             sign=-1
         else:
@@ -113,11 +114,11 @@ def energy(lo, hi, N, atoms):
     return arb_mat([[heads[0][i,j] if i<N and j<N else heads[1][i-N,j-N] if i>=N and j>=N else arb(0)
                     for j in range(2*N)] for i in range(2*N)])
 
-def tail(rate, N, cap):
+def tail(rate, N, cap, radius=M0):
     r=enclose(rate)
-    # c_m^+ <= 1+4/(m*pi*M0)^2, and each m-block has geometric spectral tail.
+    # c_m^+ <= 1+4/(m*pi*radius)^2, and each m-block has geometric spectral tail.
     # At m<=2N it starts at degree at least 2N+1; at m>2N it starts at m.
-    return cap*(r**(2*N+2)+r**(2*N+1)*(2*N+2/(3*enclose(M0)**2))+r**(2*N+1)/(1-r)*(1+4/(arb.pi()*enclose(M0)*(2*N+1))**2))
+    return cap*(r**(2*N+2)+r**(2*N+1)*(2*N+2/(3*enclose(radius)**2))+r**(2*N+1)/(1-r)*(1+4/(arb.pi()*enclose(radius)*(2*N+1))**2))
 
 def verify(args):
     a, b, n, ref, finite, reserve, atoms = args

@@ -791,3 +791,75 @@ is bounded by \(R\sqrt{2/\pi}/\sqrt{1-r^2}+8r/(e(1-r^2))\).
 The replay applies this bound to each midpoint reserve.
 
 [Directed radial-mean replay](check_three_cell_d900_annular_mean_winner_0920.py).
+
+## Circular occupancy with variable companions
+
+The Taylor and coarea argument in (OG5) has a free geometric parameter.
+Fix \(0<c<1\) and \(L>1/c\), and set
+\[
+ K_*(L,c)=\frac{L^2-1}{2(Lc-1)}\ge1,qquad
+ b_c=1-\frac{\arccos c}{\pi}.
+\]
+At any regular wall between label \(i\) and a spectator at radius \(t\),
+its normal score derivative is at most \(K_*(L,c)Ht\) whenever
+\(p_i(q,Lt)\ge b_c\).
+
+Indeed the Taylor bound above is
+\(-KLc'+(L^2+1)/2+\sqrt{K^2+L^2-2KLc'}\) in direction
+\(c'=-n\cdot\theta\). At \(K=K_*\), \(c'=c\), its norm term equals
+\(K_*-1\) by \(K_*(Lc-1)=(L^2-1)/2\), so the bound is zero.
+It decreases strictly with \(K\ge K_*\) at fixed \(c'\ge c\)
+by the unit Lipschitz bound on the norm. If \(K>K_*\),
+strict negativity extends by continuity to a cap wider than
+\(\arccos(c)/\pi\); the winner condition contradicts the companion
+occupancy. This gives the claimed derivative bound, including equality
+in the occupancy hypothesis. Minimizing over \(L\) gives
+\(L=(1+\sqrt{1-c^2})/c\) and the minimum
+\(K_*=(1-\sqrt{1-c^2})^{-1}\).
+
+Write \(\mathcal E_{i,L,c}(q,R)\) for the radii in \((0,R)\) at which
+\(0<p_i(q,t)<1\) and \(p_i(q,Lt)\ge b_c\). The reciprocal-gradient
+bound from (G1) remains \(w\le 2/(3r\underline M)\) on the two
+incident walls together. Coarea with the new derivative cap gives
+\[
+ \int_{\mathcal E_{i,L,c}(q,R)}\frac{dt}{t}
+ \le \frac{K_* H}{3r\underline\phi\underline M}
+ \le \frac{8\pi K_* r\phi(1)}{3}\exp(A),
+\]
+where \(A\) is the same exponent as in (OG5). This applies to every
+balanced planar global maximizer. For \(c=4/5,L=2\) one has
+\(K_*=5/2\) and \(b_c<4/5\). At \(q=0,R=1/25\), the upper bound is
+less than \(4.77\) for \(r\in[.892,.922]\). In particular no angular
+realization of a balanced law is globally maximizing if
+\[
+ 0<p_i(0,t)<1 \quad\text{for a.e. }1/3200<t<1/25,
+ \qquad
+ p_i(0,u)\ge 4/5 \quad\text{for a.e. }1/1600<u<2/25.
+\]
+The left side is then at least \(\log128>4.85\). More generally it
+suffices that the linked logarithmic measure is greater than \(4.77\).
+The proof gives the affine variant of (OG7) with companion weight
+\((1-b_c)^{-1}\) on any shell with a certified lower core occupancy.
+For every fixed \(b>1/2\), choose \(c\) with \(b_c\le b\). A
+predominant label that stays mixed on linked radii of infinite
+logarithmic measure is excluded. No uniform positive lower bound on
+the minority widths is needed.
+
+An exact balanced width law outside the earlier centered occupancy
+condition is obtained from the oscillatory law \(W\) in the two-annulus
+test. In the survival coordinate \(y=\exp(-|x|^2/2)\), replace the
+widths on \([.9968,1]\) by \((.8,.2,0)\) and on
+\([.92310,.93035]\) by \((.779,.1105,.1105)\).
+Subtract the total change divided by the interval length from the widths
+on \([1/4,1/3]\) to restore the two balance equations. The replay verifies
+the correction leaves widths in the simplex and that the head lies on the
+low-positive ray. It also checks the previous width hull, cyclic
+neighborhood and endpoint trace separations. The core cannot satisfy
+(OG6) and only one spectator occurs there. The second modified interval
+contains the entire physical \([.38,.40]\) annulus and keeps its
+majority below the .78 gate in (AW4). The new test excludes every angular
+realization of this law, with exterior widths arbitrary subject to
+ordinary balance and the displayed occupancy conditions. It places no
+condition on the angular or score moments or on a contact slope.
+
+[Directed replay](check_three_cell_four_fifths_central_collar_0920.py).

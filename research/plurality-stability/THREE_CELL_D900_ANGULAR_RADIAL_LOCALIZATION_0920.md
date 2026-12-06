@@ -1204,6 +1204,16 @@ joint AL15–AL18 covariance model. Its .90 gate excludes every
 angular realization of the measured widths. These gates also
 apply to the pure-core branch.
 
+The [width-aware derivative budget](THREE_CELL_D900_TWO_ANNULUS_SWITCH_0920.md#count-the-angular-derivative-on-the-same-widths)
+also applies when the same fixed probes do not carry sufficient
+odd-energy information. The
+[four-fifths companion cutoff](THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md#circular-occupancy-with-variable-companions)
+gives a separate logarithmic bound on linked mixed central radii.
+The quarter-width and mixed-palette comparisons in the ledger
+give additional direct comparisons through the endpoint for
+the indicated families. Continuous priced width responses
+provide a reduction of the aligned-arc maximization.
+
 On the first rectangle a remaining candidate must satisfy the
 displayed ray and anchor inequalities and evade the listed
 augmented-data restrictions. In particular it lies outside the

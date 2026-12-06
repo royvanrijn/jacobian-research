@@ -73,10 +73,14 @@ cover their stated families throughout those intervals.
 | [Signed width floor with exceptions](THREE_CELL_SIGNED_WIDTH_FLOOR.md) | \([.892,.930]\) | Each width is at least .28 almost everywhere, or the two-end debit \({\cal C}_r(p)\) fits the stated slab reserve. The sharper midpoint (SF2) yields the full extension from .920 to .930. All physical heads and angular realizations are included. |
 | [Rotation-chain comparison near the half-binary palette](THREE_CELL_HALF_BINARY_ROTATION_CHAIN.md) | \([.892,1)\) | At each radius one width is at most \(\epsilon\), the other two are within \(\eta\) of \(1/2\), for the three stated pairs \((\eta,\epsilon)\). HR1 allows marginal error \(1/4000\) and covers a total variation neighborhood of radius \(\arccos(r)/2000\) for balanced laws. The small label can vary arbitrarily with radius. |
 | [Rotation-chain comparison for a dominant width](THREE_CELL_HALF_BINARY_ROTATION_CHAIN.md#narrow-bands-of-dominant-widths) | \([.892,1)\) | The largest width lies in one of the specified overlapping bands starting at .80. The largest label and both smaller widths may vary with radius. HR4 allows marginal error \(1/4000\) and includes zero smaller widths. |
+| [Quarter-width comparison with common angular moments](THREE_CELL_QUARTER_WIDTH_COMPATIBILITY.md) | \([.892,.900]\) and \([.9199,.920]\) | Every width is at least \(1/4\) almost everywhere, or the extended relative excursion debit fits (QF4). The comparison uses the same labelled angular assignment in the width and moment bounds. |
+| [Mixed equal-thirds and half-binary palette](THREE_CELL_D900_MIXED_WIDTH_CONTINUATION.md) | \([.892,.920]\) | Each circle can use either equal thirds or any permutation of \((0,1/2,1/2)\). The radii using each palette and the missing label can vary arbitrarily. MHP1 includes a width total variation neighborhood of such laws. |
 | [Local relative comparison](LOCAL_GAUSSIAN_SCORE_WINNER_RIGIDITY.md) | \([.90,.95]\) | \(\gamma_2(A\ne T)\le10^{-260}\) in the B12 moment alignment. The radius is \(10^{-135}\) on \([.90,.91]\). |
 | [Oriented winner and annular price](THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md) | \([.918,.922]\) for the first oriented winner test, \([.91999,.92001]\) for the annular test | An actual score winner with the measured oriented probes and the corresponding local label occupancies. The annular test couples the same labelled centroid and damped dipole to one stationary price. AW2 also bounds the shared first-residue Gram entry whenever the radial predicates hold, without imposing a centroid orientation. |
 | [Radial mean winner test](THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md#radial-mean-separation-forces-a-pure-core) | \([.892,.922]\) for AW4–AW5 | Excludes all angular realizations when a label has positive core mass, another label has annular occupancy at least .78, and their mean score drop exceeds .087. In a strict score-drop region AW5 is an affine restriction on these same mass variables. |
 | [Same-angle annular switch](THREE_CELL_D900_TWO_ANNULUS_SWITCH_0920.md) | \([.892,.922]\) for the numerical gates | Opposite majority labels in the two annuli and \(-q'(.295)>.35\). At .90 occupancies this excludes all score winners. At .84 it excludes the shared odd Gram diagonal sum \(\le.000445\) on the four stated signed radial probes. |
+| [Width-aware annular winner](THREE_CELL_D900_TWO_ANNULUS_SWITCH_0920.md#count-the-angular-derivative-on-the-same-widths) | \([.892,.922]\) | WA2 couples the annular occupancies and mean score secant with a derivative budget computed from the actual source widths. All angular realizations of the .79 fixture and its \(10^{-6}\) width neighborhood fail the gate. The sharper universal bound also excludes all angular realizations of the earlier .84 fixture. |
+| [Four-fifths linked collar](THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md#circular-occupancy-with-variable-companions) | \([.892,.922]\) | The centered mixed radii in \((0,.04)\) whose doubled-radius occupancy of the same label is at least .8 cannot have linked logarithmic measure above \(4.77\) in a global maximizer. |
 | [Shared spectral and moment exclusions](THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md) · [AL27–AL28](THREE_CELL_D900_PROFILE_MOMENT_FIBRE_0920.md) | AL27–AL28 on \([.892,.92006]\), other regional intervals in the sources | A right-contact spectrum, with its one-sided derivative condition, in the stated measured joint angular-radial region. |
 | [Dilation entry DC5](THREE_CELL_DILATION_CONICAL_ENTRY.md) | \([.90,.91]\) | An actual maximizer with \({\cal A}_b\le2.3\cdot10^{-9}\). No topology assumption. |
 
@@ -89,6 +93,14 @@ simplex. The
 [low-ray spectral obstruction](THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md#a-formal-obstruction-preserving-the-full-covariance)
 keeps the prescribed separate frequency data but violates radial
 realizability. Neither establishes an actual unresolved winner.
+
+[The aligned-arc extremizer reduction](THREE_CELL_ALIGNED_ARC_MAXIMIZERS.md)
+gives an attained balanced maximum of the independently aligned
+comparison. On the checkpoint band its extremizers have continuous
+widths, a common three-price response equation, and an explicit
+Hölder modulus on compact annuli. This permits testing the
+unrestricted aligned maximum in a smaller class of radial laws.
+The sign of that maximum still requires a proof.
 
 ## Three missing implications
 
@@ -103,13 +115,14 @@ realizability. Neither establishes an actual unresolved winner.
    the measured width, radial residual and oriented score restrictions
    into a uniform upper on the entire residual region. TE1, MC5,
    AL13–AL18, AW3–AW5 and AS1–AS2 apply to the same labelled
-   moments. The annular switch comparison couples the radial mean
-   derivative to four signed odd Gram diagonals even with a pure
-   core. A complete comparison must also cover the assignments
-   that meet these angular lower bounds or lack an annular majority.
-   The width-floor reserve pays small weighted excursions and the
-   rotation-chain comparison pays variable half-binary palettes and
-   narrow bands of dominant widths. A joint inequality for the remaining width laws is still needed. This would settle the remaining branch
+   moments. WA1–WA2 narrow that region using the same source
+   widths in the annular score derivative budget. The linked-collar
+   test also excludes a predominantly one-label mixed core.
+   Broad monotone width profiles can evade both conditions.
+   The width-floor reserves and the mixed-width certificate
+   control further regions. One possible reduction for the rest
+   is to certify all continuous priced responses (AR3) of
+   the aligned-arc relaxation. This would settle the remaining branch
    of the ordered first rectangle.
 3. **Prove automatic thin-exterior entry.** For every actual maximizer
    at an explicit rate interval, obtain the thin binary exterior
@@ -120,11 +133,13 @@ realizability. Neither establishes an actual unresolved winner.
    that global balance and rotation alignment alone give insufficient
    seam control. MP1–MP4 pay the fitted translation for compact
    graph-free cores. MR3–MR5 control unbounded normal tails of the
-   binary self terms, and MG1 composes them with the compact
-   comparison in the same prices for separated supports.
-   Uniform entry into the incident-label ray geometry and a relative
-   estimate for a seam with nonzero transfers remain open. A high
-   profile still requires the stated finite-tangent height guard.
+   binary self terms. MG2 composes them with the compact comparison
+   in the same prices when the near-seam transfers point in opposite
+   directions, or when the relative same-arrow debit is sufficiently
+   small. MG3 fits the comparison pose to a class of three affine or
+   controlled graph segments. Uniform entry from actual maximizing
+   geometry remains open. The high-profile estimate uses a finite
+   height guard or the slope condition in MG7.
    [Thin-exterior propagation](THREE_CELL_THIN_EXTERIOR_PROPAGATION.md)
    · [Relative weight and pinning](THREE_CELL_NEAR_ONE_EXACT_GAUSSIAN_PINNING.md)
    · [Taper and translation obstruction](THREE_CELL_NEAR_ONE_RELATIVE_GAUSSIAN_TAPER.md)

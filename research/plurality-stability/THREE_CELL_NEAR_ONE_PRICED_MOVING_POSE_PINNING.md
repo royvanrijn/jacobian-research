@@ -920,3 +920,355 @@ ray domains for arbitrary actual maximizers, remain open.
 
 [Centered relative cross comparison](THREE_CELL_WEIGHTED_AVERAGED_GLUING.md)
 · [Centered scalar and tensor estimates](THREE_CELL_THIN_EXTERIOR_SCHUR.md).
+
+## Relative gluing across a seam with opposite transfers
+
+Keep the quantities and prices of (MG1), and write \(q=e^{1/3}\).
+Assume \(0<e\le10^{-60}\) and \(|p|\le q/4\). In fitted coordinates
+\(x=p+s_j\tau_j+u_j n_j\), set
+\[
+ C_j=\{s_j>0,\ |u_j|\le s_j/8\}.
+\]
+Suppose an ordinary balanced planar partition \(A\) differs from \(T+p\)
+outside \(B_{q/4}(p)\) only in these cones, with only the two incident
+labels allowed to transfer in each cone. Split the transfers measurably
+into an inner part \(D_I\) and three outer parts \(D_j\), with
+\[
+ D_I\subset B_q(p),\qquad
+ D_j\subset C_j\cap\{s_j\ge q/2\}.
+\]
+Assume that for almost every pair from \(D_I\cap C_j\setminus B_{q/4}(p)\)
+and \(D_j\) at physical distance less than \(q/16\), the two transfers
+have opposite arrows. Here a transfer arrow specifies the original and
+new label in order. For the three outer parts use either the low-profile
+hypothesis of (MR4), or the high-profile and gauge hypotheses of (MR5).
+For the latter, the core is the actual inner transfer set \(D_I\), and
+one can use the tangent start \(b=q/4\) in the Gaussian-origin frame.
+The profile tests are computed for the outer parts alone.
+
+Let \(A_I\) retain precisely the inner transfers, and retain the
+quantities \(J_{\rm ph}, L_{\rm out}\) of (MG1) for this split, with
+\(Q=q/e=e^{-2/3}\). Then
+\[
+ S_r(T)-S_r(A)\ge
+ 8\cdot10^{-6}e|p|^2+\tfrac25 J_{\rm ph}
+                         +10^{-11}(1-r)L_{\rm out}.             \tag{MG2}
+\]
+Equality of stability forces \(A=T\) in the chosen centered pose.
+The comparison allows actual changes arbitrarily near both sides of the
+seam and does not require the perturbed interfaces to be graphs.
+
+Two sufficient geometric forms of the sign hypothesis are as follows.
+
+* For each \(j\), split at \(s_j=b_j\) with \(q/2\le b_j\le3q/4\),
+  putting the whole small core in the inner part. In the collar
+  \(|s_j-b_j|<q/16\), assume that the arrows on the two sides are
+  opposite, allowing arbitrary agreement points. The resulting inner
+  part is in \(B_q(p)\), since \((3q/4)\sqrt{1+1/64}<q\).
+* Alternatively, prescribe one of the two arrows on each ray to be the
+  inner one and the other to be the outer one. If all inner-arrow
+  transfers outside the small core lie in \(B_q(p)\), and the outer
+  arrow outside that core occurs only at \(s_j\ge q/2\), use this
+  arrow split. In the overlap the two transfer types can interleave
+  with no ordering by tangent coordinate.
+
+### Proof
+
+The estimates for each of the separated pieces in (MG1) do not require
+separation from the other pieces. (MP3) gives its same bound for \(A_I\)
+with support radius \(Q\). The absolute tangent support of every outer
+piece is at least \(q/2-|p|\ge q/4\), so the reflected tangent guard and
+\(3\sigma\le b\le1\) of (MR4)–(MR5) hold with \(b=q/4\).
+The mass and rotation identities in (MR5) apply because the actual
+inner and outer defect fields sum to the original defect field and
+\(D_I\subset B_1(0)\). For the spectator estimate on an outer piece,
+\((rs_j-(1-r)\tau_j\cdot p)/\sigma\ge q/(4e)\), so the spectral and
+spectator estimates of (MG1) remain valid with
+\(\delta_b=\exp[-q^2/(32e^2)]\).
+
+In the exact quadratic expansion about \(T+p\), the only cross
+contributions that can reduce the deficit are those with positive label
+dot product, since the Mehler density is strictly positive.
+Every inner transfer in the small core is at least \(q/4\) from the
+outer pieces. Outside the small core, any two transfers in different
+cones are separated by at least \(q/4\): their tangent coordinates
+are at least \(q/5\), and the distance is at least
+\((\sqrt3/2-1/8)(s_i+s_j)>q/4\). This also separates the distinct
+outer pieces. The remaining near pairs are on the same ray. The
+arrow condition gives opposite defect vectors there, hence dot product
+\(-2\). Drop these favorable cross terms.
+
+The relative cross estimate in the proof of (MG1) applies to any
+restricted set of pairs with the stated separation, even when the
+individual supports are arbitrarily close. Indeed after the pointwise
+comparison of kernels its positive right hand side is only enlarged by
+restoring the unrestricted scalar integral. Thus the remaining cross
+terms obey the same numerical bounds as in (MG1), because
+\[
+ \exp[-(q/16)^2/(6e^2)]\le e^{10},
+ \qquad \delta_b\le e^{10}.
+\]
+For example \(\exp(-x)\le12!/x^{12}\) at
+\(x=e^{-4/3}/1536\) proves the first inequality directly in the
+stated range. The compact estimate, exterior self estimates, and
+Young inequalities in (MG1) now give (MG2).
+
+There is also a relative bound for sign exceptions in the hard
+section version. For each of its two arrows \(\epsilon\) on ray \(j\),
+let \(I_{j,\epsilon}\), \(O_{j,\epsilon}\) be the actual inner and outer
+transfer sets of that arrow in the collar \(|s_j-b_j|<q/16\), omitting
+inner transfers inside the small core. In the notation
+\(R_E=e^2C_e\mathscr R_E\) from (MG1), subtract
+\[
+ 96\sum_{j,\epsilon}\sqrt{R_{I_{j,\epsilon}}R_{O_{j,\epsilon}}}
+\]
+from the right side of (MG2) and the result holds without the local
+opposite-arrow hypothesis. This is obtained by using zero separation
+in the relative cross estimate on the same-arrow pairs in the collar;
+every other potentially positive pair is still exponentially separated.
+
+### A balanced example with a genuinely nonempty seam
+
+For \(p=0\), use a common section \(b=5q/8\). On each ray put identical
+binary normal graphs, shifted by a positive constant on
+\([b-q/32,b)\) and a negative constant on \([b,b+q/32]\), with zero
+height elsewhere. The heights can be made arbitrarily small. For
+both intervals choose positive height magnitudes so that their
+absolute signed Gaussian fiber masses times their respective integrals
+of \(s\,d\gamma_1(s)\) coincide. Such a choice exists by monotonicity
+and continuity of the one-dimensional Gaussian interval mass, starting
+with a sufficiently small inner height. The three pairs are related
+by cyclic rotation, which gives exact label balance. The chosen moment
+identity gives the centroid rotation gauge, since on an incident
+transfer the infinitesimal reference rotation test is a common signed
+multiple of the tangent coordinate. The height guard of (MR5) holds
+when the two magnitudes are small enough. Thus (MG2) compares a
+balanced partition with no gap between the inner and outer transfers.
+The remaining geometric question is whether every actual maximizing
+partition can be put in a fitted pose with one of these sign controls
+or with a different relative bound for the positive cross terms.
+
+### A quantified error in the rotation gauge
+
+In the high-profile branch define the residual in the chosen centered
+orientation by
+\[
+  \mathfrak g=\sum_i\int (Jc_i)\cdot x\,
+                      (1_{A_i}-1_{T_i})\,d\gamma_2(x).
+\]
+All conclusions of (MG2) still hold if that branch uses
+\(\mathfrak g^2\le M_\circ/6000\) instead of an exact zero gauge.
+Without this bound, the same comparison holds with the additional
+debit \(30k\mathfrak g^2\) in the high-profile branch.
+
+Indeed the first absolute tangent bound of (MR5) changes to
+\(|\sum_j\langle s,m_{a,j}\rangle|\le |\mathfrak g|+\eta+1.4|p|\).
+Using \(\sum_j\|m_{a,j}-m_{0,j}\|_2^2\le9|p|^2M_\circ\), this gives
+\[
+ \big|\sum_j\langle s,m_{0,j}\rangle\big|^2
+  \le 4\mathfrak g^2+4\eta^2+8|p|^2+54|p|^2M_\circ.
+\]
+The centered-mean estimate of (MR5) is unchanged because it comes
+from the exact label masses. Substitution in the first line of (XS9)
+therefore bounds the total first odd Hermite mass by
+\(.4M_\circ+42(|p|^2+\eta^2)+3\mathfrak g^2\).
+Here the extra factor on \(|p|^2M_\circ\) is less than 163,
+still absorbed by \(.4-(11/10)(1-2/\pi)\).
+The cutoff in (XS22) doubles the allowance for \(\mathfrak g^2\),
+so the dual-square cost in the scalar estimate increases by less than
+\((9/10)(19/20)(8/5)^2\cdot6k\mathfrak g^2<14k\mathfrak g^2\).
+Mixing with the tensor estimate and passing to both labels give an
+extra debit less than \(30k\mathfrak g^2\) in (MR5). The claimed guard
+pays it from \(kM_\circ/100\). The low-profile branch uses no gauge.
+
+### Selecting the comparison pose from three seam graphs
+
+Let \(q=e^{1/3}\), \(0<e\le10^{-60}\), and
+\(\Delta=8e\sqrt{\log(1/e)}\). Choose an initial reference
+\(Y_0=T_0+p_0\) with \(|p_0|\le q/8\). Use its ray coordinates
+\((t_j,u_j)\), with \(n_j=J\tau_j\) pointing into the upper incident
+label, where \(J\) is the same quarter turn on all three rays.
+Suppose that outside \(B_{q/8}(p_0)\) all transfers use only the two
+incident labels and are in the old cones \(|u_j|\le t_j/16\).
+
+Suppose that each chosen \(B_j\in[9q/16,11q/16]\) has an ordinary
+binary graph \(u_j=f_j(t_j)\) on
+\[
+        |t_j-B_j|\le2\Delta+H,\qquad |u_j|\le q/8,
+        \qquad 0\le H\le q/10000,
+\]
+with \(|f_j(B_j)|\le H\) and \(|f'_j|\le1/10\). A Lipschitz graph
+and an almost-everywhere derivative bound suffice.
+
+Set \(h_j=f_j(B_j)\). Define \(\vartheta\in(-\pi/2,\pi/2)\) and \(p\)
+by
+\[
+ \tan\vartheta=\frac{\sum_j h_j}{\sum_j B_j},\qquad
+ p=p_0+\frac23\sum_j
+        \cos\vartheta\,(h_j-B_j\tan\vartheta)n_j^{\vartheta},   \tag{MG3}
+\]
+where superscript \(\vartheta\) rotates an entire reference frame by
+that angle. Suppose, for each \(j\), that on the graph interval
+\(f'_j-\tan\vartheta\) has one sign almost everywhere. Then the
+seam sign hypothesis of (MG2) holds for the new pose \(p+T_0^\vartheta\)
+with collar half-width \(\Delta\) in place of \(q/16\). The proof of
+(MG2) with that change retains its constants, since
+\(\exp[-\Delta^2/(6e^2)]\le e^{10}\). In particular the condition
+holds on three exact affine pieces. For affine approximations
+of slopes \(\lambda_j\) and derivative errors at most \(\epsilon_j\),
+the same condition follows from \(|\lambda_j-\tan\vartheta|\ge\epsilon_j\).
+
+The high-branch rotation gauge remains exact if the initial gauge is
+exact and the samples satisfy \(\sum_j f_j(B_j)=0\). If the graph
+hypotheses and monotonicity needed for \(\vartheta=0\) hold uniformly
+for \(B_j\) in respective compact subintervals, such samples exist
+whenever the sum of their three height ranges contains zero. Indeed
+continuity gives an interval as each height range, so their Minkowski
+sum is the set of attainable sums. Without this exact choice, use
+\(\mathfrak g^2\le M_\circ/6000\) in the high branch. If the initial
+gauge is exact then a sufficient explicit guard is
+\(\tan^2\vartheta\le M_\circ/4000\). The quantities of (MR4)–(MR5) are
+always evaluated for the new split in the new pose.
+
+For the finite-tangent guard in the high branch, a sufficient
+initial condition is that old transfers outside the small core, on
+the portion \(t_j\le3R_0\) of each of the three old rays, obey
+\(|u_j|\le w\), with
+\[
+                   w+3H+3R_0(16H/(9q))\le 1/(16D),
+\]
+where \(R_0,D\) are the constants of (MR5). The low branch needs
+neither a rotation gauge nor this finite-tangent guard.
+
+#### Geometry of the fitted pose
+
+Since the three normals sum to zero and their pairwise scalar products
+are \(-1/2\), the centered coefficients in (MG3) give exact normals
+\(n_j^\vartheta\cdot(p-p_0)=\cos\vartheta(h_j-B_j\tan\vartheta)\).
+Thus \(p_0+B_j\tau_j+h_jn_j\) lies on the new ray line.
+Write \(a=(B_1,B_2,B_3)\) and \(h=(h_1,h_2,h_3)\).
+After subtracting the orthogonal projection of \(h\) to constants,
+the Euclidean norm of the centered coefficient vector is at most
+\(\sqrt3 H+|\sum h_j|\|a-\bar a\mathbf1\|/\sum B_j\).
+Using \(\|a-\bar a\mathbf1\|\le\sqrt3 q/8\) and the norm
+\(\sqrt{2/3}\) of the scaled normal map on the centered label plane
+gives \(|p-p_0|\le3H\). Also
+\(|\tan\vartheta|\le16H/(9q)<1/5000\).
+In particular \(|p|\le q/4\). The new longitudinal sample
+coordinates \(b_j\) differ from \(B_j\) by at most \(4H\),
+hence belong to \([q/2,3q/4]\).
+
+Outside \(B_{q/4}(p)\) one is outside the initial small core.
+Every old exterior transfer in an old cone lies at \(t_j>q/5\).
+For each such point its new tangent is at least
+\((\cos\vartheta-|\sin\vartheta|/16)t_j-3H>.99t_j\), and its
+normal absolute value is at most
+\((1/16+|\sin\vartheta|)t_j+3H<.065t_j\). Thus it is in the new
+cone of aperture \(1/8\). A point outside \(B_{q/4}(p)\) where the
+old and new references differ must also lie in an old cone of
+aperture \(1/16\). Indeed, writing \(y=x-p_0\), the direction of
+the rotated-back point \(U_{-\vartheta}(x-p)\) differs from that
+of \(y\) by less than .01 radians, since their vector difference is
+at most \(|\vartheta||y|+3H\) and \(|y|\ge q/4-3H\).
+A changed reference label must be within that angle of a boundary
+ray and only the incident pair can change. Therefore all new exterior
+transfers have the required incidence and cones. For the finite
+height assertion, new outer tangent up to \(2R_0\) in the Gaussian
+origin frame implies old relative tangent below \(3R_0\). On an
+old defect use the assumed \(|u_j|\le w\). On a defect caused only by
+the reference difference, the old and new reference normal signs
+are opposite, so the new normal depth is at most the offset-plus-
+rotation term \(3H+3R_0|\sin\vartheta|\). Normal mass sorting keeps
+its threshold within the resulting depth cap.
+
+For a point at new coordinates \((s,v)\) near the new section,
+its old tangent satisfies
+\(t-B_j=\cos\vartheta(s-b_j)-\sin\vartheta v\).
+Throughout the new cone with \(|s-b_j|<\Delta\), one has
+\(|v|<q/8\), \(|t-B_j|<2\Delta+H\), and the old normal also obeys
+\(|u|<q/8\), by the angle and apex bounds and \(b_j\le3q/4\).
+The actual upper label is exactly the positive sign of
+\(F(v)=u(v)-f_j(t(v))\), whose derivative in \(v\) at fixed \(s\)
+is \(\cos\vartheta+f'_j(t(v))\sin\vartheta>1/2\).
+At the new reference line \(v=0\),
+\[
+ F(0)=h_j+\sin\vartheta(s-b_j)
+                 -f_j(B_j+\cos\vartheta(s-b_j)).
+\]
+The derivative-sign condition shows that \(F(0)\) has opposite
+signs on the two sides. Monotonicity in \(v\) then forces the
+opposite transfer arrows exactly as required in (MG2). Zero
+values of \(F(0)\) give agreement on those fibers.
+
+Finally rotation of the reference through \(\vartheta\) changes the
+exact centered gauge to \(G_0\cos\vartheta-B_A\sin\vartheta\), where
+\(G_0\) is the old gauge and
+\(B_A=\sum_i\int c_i\cdot x\,1_{A_i}\,d\gamma_2(x)\).
+The reference contribution is zero in its own orientation, and
+\(|B_A|\le\sqrt{2/3}\) by Cauchy--Schwarz. This proves the claimed
+approximate gauge guard when \(G_0=0\).
+
+### An alternative slope entry for the shifted high-profile estimate
+
+Keep the geometry, guard \(D=1+\sqrt{2\log(10^6/d_0)}\), and
+large-profile condition \(M_\circ\ge10000|p|^2\) of (MR5). In place of
+its finite height cap, assume the sorted normal shifts \(h_j(s)\),
+extended by zero below the outer support, are \(1/(4D)\)-Lipschitz
+on \(s\le2R_0+D\sigma\). No height bound is required, and no slope
+bound is needed beyond that finite interval. Allow an approximate
+rotation gauge \(\mathfrak g^2\le M_\circ/200\).
+Then the outer binary self terms obey
+\[
+  \sum_j{\cal D}_j^\beta\ge
+          \tfrac{d_0}{5}L_{a,\mathrm{out}}
+                      +.08kM_\circ-238k\eta^2.                \tag{MG7}
+\]
+This suffices in (MG2). In the hard-section chart at an exact
+crossing of the reference ray, the exterior graph has zero height
+at the section. A slope bound on that graph then passes directly
+to the zero-extended threshold for its outer piece.
+
+To prove (MG7), first apply the centered sorted comparison to
+\(m_j=m_{0,j}\). Its derivative is bounded by
+\(\phi(0)/(4D)<1/(10D)\) over the assumed finite interval. Thus
+\(|m_j(s)-m_j(t)|\le\sigma/10\) for the close pairs
+\(|s-t|\le D\sigma\) with one endpoint at most \(2R_0\).
+On these pairs (XS25) bounds the normal kinetic integrand below
+by \(.95(m_j(s)-m_j(t))^2/\sigma\). Use nine tenths of the kinetic
+term for this bound, and one tenth for the global
+\(\Psi_\sigma/10\) bound in the same section. In (XS21) restrict
+\(E_D(m_j)\) to the indicated close pairs for the first cutoff.
+This leaves \(E_D(\chi m_j)\) unchanged, since it vanishes when
+both endpoints exceed \(2R_0\). The cutoff bound (XS20) and
+the distant drift bound for \(\psi m_j\) are unchanged.
+
+The leading odd-mode budget proved for (MR5), with the approximate
+gauge allowance, is
+\(.4 V_\chi+84(|p|^2+\eta^2)+6\mathfrak g^2+10^{-6}M_\circ\).
+Consequently the inner quadratic bound in (XS22) contributes at
+least \((2d_0-\zeta-d_0/250)V_\chi
+       -168d_0(|p|^2+\eta^2)-12d_0\mathfrak g^2
+       -2\cdot10^{-6}d_0 M_\circ\)
+before its cutoff coefficients. The coefficient on \(k V_\chi\)
+after them is at least
+\((.9)(.95)(10/11)(2-1/11520-1/250)>1.55\).
+The distant bound is at least \(24e V_\psi\), including the
+\(\Psi_\sigma\) cutoff loss. Subtract the global diagonal cost
+\((4/\pi)kM_\circ\) and the bounded cutoff errors as in (XS20)–(XS22).
+The centered scalar bound is thus at least
+\(.27kM_\circ-132k(|p|^2+\eta^2)-10k\mathfrak g^2\).
+Use the common version of (MR3) and its high-profile constants
+to reduce the coefficient \(.27\) to \(.26\) for the shifted
+scalar bound. This step needs only the already verified per-ray
+diagonal comparison and measurability of the full threshold.
+
+Mix one tenth of the shifted Schur bound
+\(d_0 L_{a,\mathrm{out}}-1.3kM_\circ\).
+The resulting scalar bound retains \(.104kM_\circ\), and costs
+at most \(119k(|p|^2+\eta^2)+9k\mathfrak g^2\) aside from the
+positive \(d_0 L_{a,\mathrm{out}}/10\).
+Absorb \(119k|p|^2\) by the large-profile condition, double for
+the two labels, and use the same price correction as in (MR5),
+less than \(.01kM_\circ\). This leaves at least \(.17kM_\circ\).
+The approximate gauge costs at most another \(.09kM_\circ\).
+These estimates give (MG7).

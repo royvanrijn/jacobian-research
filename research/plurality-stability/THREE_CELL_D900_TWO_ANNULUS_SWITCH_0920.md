@@ -230,3 +230,157 @@ The radius and annulus data remain fixed by width preservation.
 ~~~sh
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_two_annulus_switch_0920.py
 ~~~
+
+## Count the angular derivative on the same widths
+
+Fix \(d=1-r^2\) and \(\kappa=r/\sqrt d\). All angles have normalized Haar
+measure. For \(F=f_i-f_j\) and \(W=T_rF\), differentiation of the
+conditional Gaussian density in a radial and an orthogonal direction
+gives
+\[
+ \partial_\theta\partial_sW(se_\theta)
+ =\kappa\,\mathbb E\big[Z_2(1+\kappa s Z_1)
+                F(rs e_\theta+\sqrt d(Z_1e_\theta+Z_2e_\theta^\perp))\big].
+\]
+The two coordinates are independent. Using \(|F|\le1\) gives the universal
+angular bound
+\[
+ H_\sharp(s)=\kappa\sqrt{2/\pi}\,\mathbb E|1+\kappa sZ|.
+\]
+It increases in \(\kappa\) and in \(s\) by convexity and symmetry of the
+Gaussian expectation. For \(r\in[.892,.922]\) and \(s\le.301\), the
+checker evaluates \(H_\sharp(.301)<2.001\) at \(r=.922\).
+Averaging this mixed derivative along a radial secant therefore replaces
+\(K\) by \(2.001\) in (AS1). With the old fixed-radius transport this
+gives the angular-free cap \(.339\) when both annular occupancies are
+at least \(.84\). In particular all angular realizations of the existing
+\(.84\) example are excluded.
+
+The kernel measure on source radius \(R=|y|\) in width variables is
+\(d\nu=R e^{-R^2/2}\,dR\). Write
+\[
+ z=\frac{rR}{d},\quad u=sz,\quad w=\frac{r^2s^2}{d},\quad
+ E=\frac1d e^{-r^2(R^2+s^2)/(2d)},\quad
+ \zeta(p)=\min(p_i,1-p_i)+\min(p_j,1-p_j).
+\]
+The polar kernel for the mixed derivative is
+\[
+    E z\sin\psi\,(1-w+u\cos\psi)e^{u\cos\psi}.
+\]
+It is odd in the source angle \(\psi\) relative to \(e_\theta\).
+Let \(B(s,R)\) be its absolute angular mean and \(C(s,R)\) any upper
+bound for its absolute maximum. Since the derivative has zero angular
+mean, subtract either zero or one from a label indicator and use the
+smaller \(L^1\) norm. The resulting width-only upper bound is
+\[
+ |\partial_\theta\partial_sW(se_\theta)|
+ \le {\cal K}(s,p):=\int\min\{B(s,R), C(s,R)\zeta(p(R))\}\,d\nu(R).
+                                                               \tag{WA1}
+\]
+The term \(B\) uses \(|F|\le1\) on each circle. If desired, selecting one
+of the two bounds separately on any fixed radial sets gives an upper
+by a fixed sum of a constant and a linear width functional, after also
+majorizing each \(\min(p_b,1-p_b)\) by either argument.
+
+For \(w\le1\), the replay uses
+\[
+ B(s,R)=\frac{E}{\pi s}\int_{-u}^{u} e^x|1-w+x|\,dx,\qquad
+ C(s,R)=Ez(1-w+u)e^u\min\{1,e^{-1/2}/\sqrt u\}.
+\]
+For \(u=0\) the peak is defined to be zero. The first formula is the
+substitution \(x=u\cos\psi\); the second follows from
+\(\sin\psi\le\sqrt{2(1-\cos\psi)}\) on \([0,\pi]\) and by maximizing
+\(\sqrt{2v}e^{-uv}\) over \(v\ge0\). The absolute integral is increasing
+in \(u\) and convex in \(w\). Its antiderivative before taking the
+absolute value is \(H(x)=e^x(x-w)\); split at \(x=w-1\) if this point
+is inside the integration interval. These facts give the directed
+rectangle bounds used below.
+
+Let \({\cal K}_{\max}(p)=\sup_{s\in[.289,.301]}{\cal K}(s,p)\).
+For either annulus choose a radius at which its stated label has
+occupancy at least its normalized Gaussian annular mass. The common
+angles satisfy the original secant winner inequality. Put
+\(\eta=2-\mu_I-\mu_J\) as in (AS1). On a positive component of angular
+length \(\ell\), the secant function contributes at most
+\({\cal K}_{\max}(p)\ell^2/4\). Thus every score winner must satisfy
+\[
+ \inf_{\substack{a\in I\ b\in J}}\frac{q(a)-q(b)}{b-a}
+       \le \frac{\pi\eta^2}{2}\,{\cal K}_{\max}(p).
+                                                               \tag{WA2}
+\]
+The means, occupancies and width-dependent angular bound all refer to
+the same ordinary assignment. In the fixed radius interval, it is
+useful to choose the exact midpoint of the secant when verifying the
+lower bound on the left. The midpoint lies in \([.294,.296]\), and the
+error from the midpoint derivative is at most
+\((.012)^2\kappa^3\sqrt6/24\), since the normal third Hermite polynomial
+has squared norm \(6\).
+
+For correlation transport of a fixed-radius derivative at the midpoint
+of a rate slab, write \(H_2(x)=x^2-1\) and \(H_3(x)=x^3-3x\).
+Differentiating the conditional Gaussian with respect to \(r\) gives
+\[
+ \partial_r\partial_s W(se_\theta)
+ =d^{-3/2}\mathbb E \left[F(Y)
+ \left(
+       d Z_1-r^2\big(H_3(Z_1)+Z_1 H_2(Z_2)\big)
+                   + r s\sqrt d\, H_2(Z_1)
+ \right)\right],\qquad
+ Y=rs e_\theta+\sqrt d(Z_1 e_\theta+Z_2 e_\theta^\perp).
+\]
+The four displayed Hermite terms are orthogonal. Their squared norms
+give the pointwise upper bound
+\(d^{-3/2}\sqrt{d^2+8r^4+2r^2s^2d}\) for the absolute rate derivative.
+To transfer from \(s_*=.295\) to a secant midpoint, also use the existing
+Hessian bound \(H\) times \(.001\). These estimates avoid interval
+cancellation in the signed radial Bessel integral.
+
+## A weaker-majority fixture and a width neighbourhood
+
+Take the same balanced fixture construction above with target \(.79\)
+on both annuli. Its centre is pure in \(B_{.02}\), the head is still on
+the low positive ray, and its TT1 and three TE1 gates exceed \(.11\) and
+\(.05\). The directed comparison of the two sides of (WA2) gives a positive
+margin greater than \(.0068\) in each of 150 rate slabs covering
+\([.892,.922]\), with the sharper cap \( {\cal K}_{\max}<1.694\) throughout.
+It splits the \(s\) interval into 12 cells to enclose the derivative
+budget and uses a grid of step \(1/1600\) in the survival variable,
+augmented by all width jumps and the survival cutoff \(1/200\).
+For source radius above the cutoff radius \(T=\sqrt{-2\log(1/200)}\),
+the mixed-derivative tail is bounded by
+\[
+  \kappa\sqrt{1+w}\exp\left(-\frac{(T-rs)^2}{4d}\right)
+\]
+using Cauchy--Schwarz and the exact two-dimensional Gaussian norm tail.
+The rate bounds use the derivative at the midpoint of each rate slab
+and the Hermite transport just proved.
+
+The same gate excludes all score winners for every width law at
+ordinary width \(L^1\) distance at most \(10^{-6}\) from this fixture.
+Indeed completing the square in the kernel exponent gives a uniform
+supremum bound of \(70\) for the mixed angular kernel and \(42\) for the
+first radial kernel derivative. Explicitly put \(a=\sqrt{d_{\max}}e^{-1/2}\)
+with \(d_{\max}=1-.892^2\), \(d_{\min}=1-.922^2\), and \(s_+=.301\).
+The respective upper expressions are
+\[
+ \frac{e^{s_+^2/2}}{d_{\min}^2}
+ [s_++a+(s_+/d_{\min})(s_+^2+2s_+a+2d_{\max}e^{-1})],
+ \qquad
+ \frac{e^{s_+^2/2}}{d_{\min}^2}(2s_++a).
+\]
+Both hold by the maxima of \( |z| e^{-z^2/(2d)}\) and
+\( z^2 e^{-z^2/(2d)}\) with \(z=rR-s\), and the checker verifies the
+rounded bounds. For width distance \(\Delta\) the left of (WA2) can
+decrease by at most \(42\Delta\), the derivative budget can increase
+by at most \(70\Delta\), and \(\eta\) can increase by at most
+\(\Delta/.00055\). The last assertion uses disjoint annuli whose
+Gaussian masses both exceed \(.00055\). The sum of the resulting
+debits is less than \(.0042\) for \(\Delta\le10^{-6}\). Thus this is a
+region of full width laws and arbitrary angular assignments, with
+no angular symmetry or angular Gram hypothesis.
+
+[Width-aware annular replay](check_three_cell_width_aware_annular_switch_0920.py).
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_width_aware_annular_switch_0920.py
+~~~

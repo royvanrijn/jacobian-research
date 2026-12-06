@@ -2044,6 +2044,12 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | A uniform rotation-chain debit for narrow bands of dominant widths | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HALF_BINARY_ROTATION_CHAIN.md) |
 | Two-annulus winner order coupled to the odd angular Gram | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_TWO_ANNULUS_SWITCH_0920.md) |
 | All-height binary rays and relative gluing in a fitted tripod pose | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_PRICED_MOVING_POSE_PINNING.md) |
+| Attainment and continuous priced responses for aligned-arc maximizers | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ALIGNED_ARC_MAXIMIZERS.md) |
+| Common angular moment comparison at a quarter width floor | Internal result | proved | [Source](../plurality-stability/THREE_CELL_QUARTER_WIDTH_COMPATIBILITY.md) |
+| Arbitrary radial mixtures of equal-thirds and half-binary widths through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_MIXED_WIDTH_CONTINUATION.md) |
+| A width-conditioned mixed angular derivative at an annular winner switch | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_TWO_ANNULUS_SWITCH_0920.md) |
+| A reciprocal score-gradient cutoff for a four-fifths mixed collar | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md) |
+| Relative seam comparison and pose selection at three fitted ray crossings | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_PRICED_MOVING_POSE_PINNING.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
