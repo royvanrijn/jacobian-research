@@ -1173,12 +1173,15 @@ The [tilted radial trace comparison](THREE_CELL_D900_TILTED_TRACE_0920.md)
 excludes all ordinary balanced partitions with \(G(p)\le0\)
 throughout \([.892,.920]\), with a uniform positive deficit on
 the ordered first physical rectangle. It also applies on the separate
-central branch wherever the same trace inequality holds.
+central branch wherever the same trace inequality holds. The same
+comparison gives the direct high-trace width neighborhood (TT2)
+of radius \(.13\) around an exact adverse-score reference.
 
 On the first rectangle a remaining candidate must therefore satisfy
 the displayed ray and anchor inequalities, lie outside the listed
 ordinary width hulls and their applicable tubes, have \(G(p)>0\),
-and fail both (AL27) and (AL28). It must also evade each applicable
+and be outside (TT2) and both (AL27) and (AL28).
+It must also evade each applicable
 augmented-data restriction listed above. A full continuation still
 needs to cover that complement, the surviving central branch and the
 other feasible first heads, or prove that actual right contacts reduce

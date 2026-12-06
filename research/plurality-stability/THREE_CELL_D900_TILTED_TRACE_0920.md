@@ -193,11 +193,55 @@ The unweighted Cauchy–Schwarz estimate excludes AL17.
 All actual width and physical head claims are checked
 independently of the numerical optimizer that proposed them.
 
-There is no implication from belonging to the projected
-physical rectangle alone. An uncovered competitor can
-have trace above the tilted threshold at its measured head.
-The result supplies an actual width-region comparison and
-does not extend unrestricted .920 optimality.
+## A high-trace width region beyond the tilted gate
+
+The exact law \(q_{\rm h}\) in the same input was selected by
+testing a variation with adverse linear width score for the fixed
+labelled dual. A numerical solve at the proposed variation gave
+a signed-head margin about \(.355\) after reoptimizing the labelled
+angular relaxation. The ordinary aligned-arc gain was about
+\(-.146\). These floating-point values guide the choice of law.
+The proof of its neighborhood uses directed aligned-arc integrals.
+
+The rational law is balanced. Its tilted gate exceeds \(.794\), and
+its physical head lies inside the ordered first rectangle on the
+low positive ray. The directed simplex deficits of its aligned
+arcs exceed \(.13578\) at \(.892\) and \(.14491\) at \(.920\).
+For any balanced law \(p\), define
+\(D(p,q)=\int\sum_i|p_i-q_i|\,d\nu\). For the centered arcs,
+put \(d_i=g_{p,i}-g_{q,i}\). Then \(\int d_i\,d\gamma=0\),
+\(\sum_i\|d_i\|_1=D(p,q)\), and
+\[
+ |U_r(p)-U_r(q)|
+  =\left|\sum_i\langle d_i,T_r(g_{p,i}+g_{q,i})-1\rangle\right|
+  \le D(p,q)
+\]
+because the shifted smoothed indicators lie in \([-1,1]\).
+The simplex curvature bound \(8.4\) gives a maximum chord debit
+\(8.4(.028)^2/8\). The replay thus certifies
+\[
+ S_r(T)-U_r(p)>.0049
+ \quad\text{for }r\in[.892,.920]\text{ and }D(p,q_{\rm h})\le.13.
+ \tag{TT2}
+\]
+Every ordinary angular realization is included. Each exact WH1
+hull has \(D(q_{\rm h},q')>.4\) for every member \(q'\), by the
+same signed tests as above. The whole region in TT2 therefore
+has width separation greater than \(.27\) from those hulls.
+
+The part of TT2 with
+\(\eta\cdot(h(p)-h(q_{\rm h}))\ge-.12\) lies entirely above
+the tilted trace gate. Indeed
+\(|\mathcal R(p)-\mathcal R(q_{\rm h})|\le D(p,q_{\rm h})\)
+by subtracting \(1\) from the sum of the two widths in the
+difference of squares, since their summed difference is zero.
+Thus \(G(p)>.794-5.1807(.13)-.12>0\) on this part.
+In particular TT2 opens a full width neighborhood on the side
+of the comparison that TT1 leaves untreated.
+
+The complementary first-rectangle test now requires
+\(G(p)>0\) and \(D(p,q_{\rm h})>.13\), in addition to the
+other [continuation restrictions](THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md#scope-of-the-920-continuation-comparison).
 
 [Exact trace gate input](three_cell_d900_tilted_trace_0920.json)
 · [Directed checker](check_three_cell_d900_tilted_trace_0920.py)

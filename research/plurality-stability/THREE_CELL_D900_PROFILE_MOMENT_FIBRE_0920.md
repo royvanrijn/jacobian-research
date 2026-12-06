@@ -297,7 +297,7 @@ radial trace at \(s=1/4\) is the trace of \(q\) plus
 \(\int V(q)\,d\nu/16\), by the same moment calculation around
 the constant balanced law. The replay shows \(G(p_s)>.268\)
 at this value of \(s\), so these widths also lie outside the
-[tilted trace comparison](THREE_CELL_D900_TILTED_TRACE_0920.md).
+[tilted trace gate (TT1)](THREE_CELL_D900_TILTED_TRACE_0920.md).
 
 [Atomless vector measure partition lemma, proof of Theorem 4](https://msp.org/pjm/1951/1-1/pjm-v1-n1-p06-s.pdf)
 

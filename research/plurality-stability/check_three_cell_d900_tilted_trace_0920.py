@@ -44,8 +44,10 @@ def check_attained():
           for name,rows in wh["anchors"].items()}
     region={g["name"]:g for g in wh["regions"]}
     points=[]
-    for name,obj in PACKET["attained"].items():
-        e,q=step_profile(obj["law"],True)
+    cases=[*PACKET["attained"].items(),("high trace",PACKET["high_trace"])]
+    for name,obj in cases:
+        high_trace=(name=="high trace")
+        e,q=step_profile(obj["law"],not high_trace)
         rows=[(lo,hi,p,p) for lo,hi,p in zip(e[:-1],e[1:],q,strict=True)]
         trace=sum((hi-lo)*sum((x-Q(1,3))**2 for x in p) for lo,hi,p,_ in rows)
         a,b,c,z=physical(rows)
@@ -55,8 +57,17 @@ def check_attained():
         assert x<2*y and y<2*x
         assert 0<v and w<A(Q(".14")) and w-A(Q(5,9))*v>A(Q("-.230"))
         gate=A(LAMBDA*(trace-GAIN_GATE))+sum(A(k)*(u-A(v0)) for k,u,v0 in zip(ETA,head,H0,strict=True))
-        assert gate<A(Q("-.002")), gate
-        points.append(head)
+        if high_trace:
+            assert gate>A(Q(".794")), gate
+            rate_curvature=Q("8.4")
+            radius=Q(".13")
+            deficits=[simplex(A(v))-aligned(A(v),e,q) for v in (LEFT,R)]
+            assert min(deficits)-A(rate_curvature*(R-LEFT)**2/8+radius)>A(Q(".0049"))
+            assert Q(".794")-LAMBDA*radius-Q(".12")>0
+            print("High-trace center endpoint deficits",[x.lower() for x in deficits],flush=True)
+        else:
+            assert gate<A(Q("-.002")), gate
+            points.append(head)
         assert sorted(rec["hull"] for rec in obj["separation"])==sorted(region)
         smallest_sep=Q(10)
         for rec in obj["separation"]:
@@ -72,7 +83,7 @@ def check_attained():
             separation=score[0]-max(score[1:])
             assert separation==Q(rec["score_lower"])
             smallest_sep=min(smallest_sep,separation)
-        assert smallest_sep>Q(".04")
+        assert smallest_sep>Q(".4" if high_trace else ".04")
         print(name,"radial trace",float(trace),"gate slack",gate.upper(),
               "L1 separation from every WH1 hull",float(smallest_sep),flush=True)
     determinant=max((abs(arb_mat([[a-b for a,b in zip(v,s[0],strict=True)] for v in s[1:]]).det())
