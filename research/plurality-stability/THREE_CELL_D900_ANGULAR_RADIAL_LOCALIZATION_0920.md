@@ -733,3 +733,104 @@ with all states in one rotation. A prescribed physical
 head can further restrict that rotation, and the recovered
 masses must still satisfy the shared radial support (AL9)
 before testing their angular realizability.
+
+## Signed overlap and label closure in the angular blocks
+
+Fix the radial weights and angular jitter of (AL4).
+For arbitrary real coefficients \(v_a\), define the signed
+radial density
+\[
+        h_v(t)=\sum_a v_a w_a(t)/\lambda_a .
+\]
+Then every nonzero residue \(\ell\) satisfies
+\[
+       v^{\mathsf T}\widehat F_\ell v
+           \ \le\ \frac{9}{4\pi^2}
+                      \left(\int|h_v|\,d\nu\right)^2 .        \tag{AL13}
+\]
+This is a linear constraint on the finite kernel for each
+fixed direction \(v\), and retains overlap cancellations
+between the radial states even if none of their pairwise
+total-variation constraints detects the violation.
+
+To prove it, each actual circle of width vector \(p(t)\)
+obeys
+\(\sum_i|a_{i,m}(t)|^2\le\pi^{-2}\sum_i\sin^2(\pi p_i(t))
+\le9/(4\pi^2)\) for \(m\ne0\).
+The first inequality is the circle cap for the projection
+onto the harmonic in its own phase. For the second,
+if \(A+B+C=\pi\), the identity
+\(\sum\sin^2 A=2+2\cos A\cos B\cos C\) gives the bound
+when one cosine is nonpositive. Otherwise concavity of
+\(\log\cos\) gives product at most \(1/8\).
+Minkowski in labelled coefficient space bounds
+\(\|\int h_v a_m\,d\nu\|\) by
+\((3/(2\pi))\int |h_v|\,d\nu\).
+Use (AL5) and
+\(\sum_{m\equiv\ell\ (J)}\operatorname{sinc}^2(\pi m/J)=1\).
+The latter is Parseval for the function equal to
+\(\exp(2\pi i\ell k/J)\) on the \(k\)-th angular bin.
+For specified pointwise widths the right side can also use
+\(\sum_i(\int |h_v|\sin(\pi p_i(t))/\pi\,d\nu)^2\).
+The universal bound in (AL13) needs no such specification.
+
+One useful direction uses the signed Bernstein combination
+\((1,-4,6,-4,1)\) on a degree-four radial panel, multiplied
+entrywise by its state masses. Its signed density is the
+degree-four Legendre polynomial in the normalized panel
+coordinate on \([-1,1]\), zero elsewhere. The exact
+\(L^1\) mass integrates between the roots of that polynomial.
+This uses a direction across an entire panel rather than
+pairwise variations.
+
+For the next constraint, retain the actual conditional
+radial masses \(p_a\) and put
+\(V_a=(1-\|p_a\|^2)/2\).
+Let \(G_\ell=\widehat F_\ell/\operatorname{sinc}^2(\pi\ell/J)\)
+in the unweighted state coordinates.
+For \(1\le\ell<J/2\), write \(G_\ell=Z_\ell Z_\ell^*+E_\ell\)
+as in (AL5), and put \(\beta_\ell=(\ell/(J-\ell))^2\).
+Then
+\[
+ |(G_\ell)_{ab}|
+   \le \mathfrak F(p_a,p_b)
+         +\frac{\beta_\ell}{1-\beta_\ell}
+              \sqrt{(V_a-(G_\ell)_{aa})(V_b-(G_\ell)_{bb})}.
+                                                               \tag{AL14}
+\]
+Here \(\mathfrak F\) is the
+[exact closing-triple pairing envelope (AM2)](THREE_CELL_EXACT_ANGULAR_MOMENT_ENVELOPE.md#the-exact-angular-maximum-and-its-two-dimensional-dual).
+
+For the proof the conditional angular label vector on
+state \(a\) is simplex-valued, with mean \(p_a\) and
+coefficients given by the \(a\)-th rows of the \(Z_m\).
+The bound \(\int\sum_i f_{a,i}(\theta)^2\,d\sigma(\theta)\le1\)
+gives by Parseval the total positive-frequency budget \(V_a\).
+The residue class \(\ell\) takes at most one member of
+each pair of conjugate frequencies. Consequently
+\[
+   (E_\ell)_{aa}\le
+       \beta_\ell(V_a-\|Z_{\ell,a}\|^2)
+       \quad\Longrightarrow\quad
+   (E_\ell)_{aa}\le
+       \frac{\beta_\ell}{1-\beta_\ell}(V_a-(G_\ell)_{aa}).
+\]
+Cauchy--Schwarz in the positive alias remainder gives the
+second term of (AL14). The main frequency vectors have
+the sine caps at the conditional masses and close across
+labels. The upper direction of (AM2) therefore applies,
+including to fractional conditional angular slices and
+nonzero harmonics other than the first.
+
+At a fixed radial width table (AL14) has a second-order
+cone representation. It also gives affine rows for any
+fixed positive \(\tau\) by majorizing the square root
+by \([\tau(V_a-(G_\ell)_{aa})+
+       (V_b-(G_\ell)_{bb})/\tau]/2\), and testing a real
+direction of the off-diagonal entry. For the pairing cap
+one may take any positive \(2\times2\) matrix \(X\) in
+(AM1)–(AM2). Optimizing its scalar scale gives the valid
+upper \(\sqrt{s_{p_a}(X)s_{p_b}(X^{-1})}\), where the
+supports use the corresponding sine caps. Thus these
+rows can be checked with one fixed rational matrix on
+any specified width table.

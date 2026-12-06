@@ -2011,6 +2011,12 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Actual linear-regret phase clearing and simultaneous single-crossing collar cuts | Internal result | proved | [Source](../plurality-stability/THREE_CELL_REGRET_PHASE_CLEARING_AND_CUTS.md) |
 | A whole adverse aligned family with independent balanced leading means on the tail | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ASYMMETRIC_995_FAMILY.md) |
 | A directed rank-two finite obstruction rejected by the common label simplex | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_TRIANGLE_OBSTRUCTION_0920.md) |
+| Nearby oriented normals from the localized absolute translation test | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LOCAL_CURVATURE_FROM_STABILITY.md) |
+| A quadratic cost of changing circular widths at stationary score winners | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WINNER_WIDTH_TRANSPORT.md) |
+| Joint measurable core and independent tail exclusion for score winners near .995 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WINNER_WIDTH_TRANSPORT.md) |
+| Angular constraints from signed radial overlaps and the exact label closing envelope | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md) |
+| A directed adverse angular kernel with the exact ordinary radial table fixed | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_TRIANGLE_OBSTRUCTION_0920.md) |
+| Ordinary gluing through a thin binary shell with fragmented fibers | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GRAPH_FREE_BINARY_TAPER.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

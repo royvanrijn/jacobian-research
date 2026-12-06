@@ -45393,6 +45393,178 @@
               "domain": "First two radial states of the same matrix, in radians."
             }
           ]
+        },
+        {
+          "id": "PIS-THREE-CELL-BINARY-COLLAR-NORMAL-COHERENCE",
+          "title": "Nearby oriented normals from the localized absolute translation test",
+          "canonical_source": "plurality-stability/THREE_CELL_LOCAL_CURVATURE_FROM_STABILITY.md",
+          "scope": "LC4–LC5 bound the joint opposite-normal energy inside any pure binary collar of an actual planar balanced maximizer by the cost of the same cutoff in the cylinder stability form. If the slope is at most the simplex slope, sigma<=1/25 and a pure binary ball of radius L+sigma lies in B_1, LC3 gives an explicit common-normal estimate for any two regular points in its inner part at distance <=sigma. At the common regret-cleared cuts, the same method gives simultaneous actual graphs of length at least sigma^(11/12)/120 on both sides under LC8.",
+          "verification_note": "Localize the exact translation eigenfunction, then take its absolute value on the one-tag support. Gaussian cell-mass bounds control the cutoff row, and the contact slope bounds the collar length. The local curvature estimate turns the resulting integral sign budget into a pointwise estimate, including pairs on distinct arcs.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [],
+          "bounds": [
+            {
+              "quantity": "Fourth power of the oriented normal difference",
+              "sense": "upper",
+              "expression": "2*10^15*sigma/L^2",
+              "domain": "LC3 at sigma<=1/25 in the stated binary ball with contact slope and two ties within sigma."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-WINNER-QUADRATIC-CIRCULAR-WIDTH-TRANSPORT",
+          "title": "A quadratic cost of changing circular widths at stationary score winners",
+          "canonical_source": "plurality-stability/THREE_CELL_WINNER_WIDTH_TRANSPORT.md",
+          "scope": "WT1 applies to any ordinary planar k-label partition satisfying the score-winner condition with fixed prices. For measurable target widths of the same Gaussian masses, each required recipient label must have a winner point on its circle. The target partition can be produced with an explicit stability loss quadratic in the circular width discrepancy and no shape assumptions.",
+          "verification_note": "Enlarge the winner sets by half the width-transfer mass in turns, then use Hall allocation on their finite membership atoms. A minimum-move assignment has acyclic transfer flow, so its changed mass is at most (k-1) times the width discrepancy. The price-corrected score margin and positive OU form pay the quadratic loss.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [],
+          "bounds": [
+            {
+              "quantity": "Stability loss of balanced width transport",
+              "sense": "upper",
+              "expression": "4*pi*(k-1)*L_r*int(sqrt(2t)*Delta(t)^2*dnu)",
+              "domain": "Same total masses and stated recipient winner presence, WT1."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-JOINT-CORE-INDEPENDENT-TAIL-WINNERS-995",
+          "title": "Joint measurable core and independent tail exclusion for score winners near .995",
+          "canonical_source": "plurality-stability/THREE_CELL_WINNER_WIDTH_TRANSPORT.md",
+          "scope": "WT2 joins arbitrary core perturbations |H_c|,|g_c|<=.00022 of zero radial means to the whole TA15 independent tail family on [.99488,.995016], for balanced self-score winners. Their deficit is strictly positive and the indicated smaller joint family still has positive independently aligned-arc excess.",
+          "verification_note": "Transport incumbent widths on the core to the original core with the exact mass-preserving stationary loss. The tail and its independent balanced means remain unchanged. Directed integration of the radial debit stays below the TA15 ordinary margin.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_winner_width_transport.py",
+          "artifact_hash": "sha256:9cbe1ab01b1056ba43f8767142e01e0231ea0ecbb65867aada0d85391e3cebd3",
+          "evidence": [
+            "plurality-stability/three_cell_signed_two_mode_no_go_995.json",
+            "plurality-stability/check_three_cell_independent_tail_995.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_winner_width_transport.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Score-winner stability deficit",
+              "sense": "lower",
+              "expression": "6.2e-8",
+              "domain": "Balanced score winners in the joint family at rho in [.99488,.995016]."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-SIGNED-OVERLAP-AND-CLOSING-PAIR",
+          "title": "Angular constraints from signed radial overlaps and the exact label closing envelope",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md",
+          "scope": "For every ordinary balanced planar partition, AL13–AL14 constrain the angular covariances of the radial state model. Each signed state direction has a universal sine-cap bound in its true Gaussian L1 overlap norm. The de-aliased pair entry at known conditional label masses has the joint closing envelope plus a shared alias remainder controlled by the diagonal budgets.",
+          "verification_note": "Carry the signed radial density before taking Fourier norms. Apply the sine cap and finite angular Parseval to each alias. For a state pair use the exact closing-triple support and Cauchy--Schwarz in the positive alias remainder, retaining the observed diagonals to limit the cost.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": []
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-ANCHORED-WIDTH-OBSTRUCTION-0920",
+          "title": "A directed adverse angular kernel with the exact ordinary radial table fixed",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_TRIANGLE_OBSTRUCTION_0920.md",
+          "scope": "At .920 a dyadic grouped angular matrix retains the exact balanced 13-knot ordinary radial width table and hence the common zeroth label Gram. It verifies all four-state, rank-two, tested total-variation and pair marginal constraints and local angular budgets in the stated model, yet exceeds the finite signed-head threshold by more than .00715. It independently fails both the AL13 overlap inequality and the AL14 first-frequency closing pair.",
+          "verification_note": "Integrate the genuine radial state masses by Gaussian monomial integrals and retain exact balance. Verify all integer shape scans and interval Fourier blocks and budgets. The signed Bernstein polynomial and the exact closing-pair dual both reject the same packet by strict directed comparisons.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_anchored_width_obstruction_0920.py",
+          "artifact_hash": "sha256:be92bf12c398d0289a6f5a427190ed7e5ee41c196764d8e9de0117612269648b",
+          "evidence": [
+            "plurality-stability/three_cell_d900_anchored_width_obstruction_0920.json",
+            "plurality-stability/three_cell_d900_angular_radial_localization_0920.json",
+            "plurality-stability/check_three_cell_d900_psd_quartet_obstruction_0920.py",
+            "plurality-stability/three_cell_d900_triangle_obstruction_0920.json"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_anchored_width_obstruction_0920.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Anchored finite relaxation excess",
+              "sense": "lower",
+              "expression": ".00715",
+              "domain": "Stated exact grouped matrix at rho=.920."
+            },
+            {
+              "quantity": "Universal radial-overlap violation",
+              "sense": "lower",
+              "expression": ".00177",
+              "domain": "The same matrix on the shifted Legendre direction."
+            },
+            {
+              "quantity": "Label closing-pair violation",
+              "sense": "lower",
+              "expression": ".0104",
+              "domain": "Two conditional width states of the same matrix in angular frequency one."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-GRAPH-FREE-BINARY-TAPER",
+          "title": "Ordinary gluing through a thin binary shell with fragmented fibers",
+          "canonical_source": "plurality-stability/THREE_CELL_GRAPH_FREE_BINARY_TAPER.md",
+          "scope": "GT1–GT2 bound the Euclidean gluing error by 13 H^2/L per arm for arbitrary binary fibers equal to the reference halfplane outside normal half-width H<=.1. GT4 gives the weighted Gaussian shell comparison under the stated TG3 geometry, permitting defects at every comparison radius. Uniform thin-shell entry and absorption of the weighted and mass errors remain open.",
+          "verification_note": "Use complementary ordinary normal dilations on each fiber. Separate its mass-matching graph from the sorting slack and use twice-subtracted normal kernels in the cross term. The retained negative sorting margin pays the first-order scale variation. The remaining commutator is quadratic in the tangent taper derivative.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [],
+          "bounds": [
+            {
+              "quantity": "Euclidean gluing cost per arm",
+              "sense": "upper",
+              "expression": "13*H^2/L",
+              "domain": "Arbitrary ordinary binary fibers in fixed normal strip with H<=.1."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -611073,7 +611245,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md",
-          "sha256": "a9734de2e417b0dad65409dc59dd1ddd3f456aaf05a9822dc6d589609b9c8140",
+          "sha256": "c2ec2affd9bc5d92813a41fa26cc8de2d009c3fabc04dba45e0bee6a347a8b6e",
           "locator": "Formal full-covariance completion and all rate anchors"
         }
       },
@@ -611088,7 +611260,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md",
-          "sha256": "a9734de2e417b0dad65409dc59dd1ddd3f456aaf05a9822dc6d589609b9c8140",
+          "sha256": "c2ec2affd9bc5d92813a41fa26cc8de2d009c3fabc04dba45e0bee6a347a8b6e",
           "locator": "Radial localization and joint clipped-frequency bound, AL1–AL2"
         }
       },
@@ -611207,7 +611379,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md",
-          "sha256": "a9734de2e417b0dad65409dc59dd1ddd3f456aaf05a9822dc6d589609b9c8140",
+          "sha256": "c2ec2affd9bc5d92813a41fa26cc8de2d009c3fabc04dba45e0bee6a347a8b6e",
           "locator": "Finite triangle comparison with exact angular discretization, AL3–AL7"
         }
       },
@@ -611237,7 +611409,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_LOCAL_CURVATURE_FROM_STABILITY.md",
-          "sha256": "ec3473aa4fd2438bcec592a944a673d633ac66308323274c8c491487c8a9dcd6",
+          "sha256": "661cc97a15db3aa019b04454c9c17d13ff65bc3ed6a0aa476b52cf7fc8b55830",
           "locator": "Noise-scale curvature, exiting branches, gradient and local graph, LC1–LC2"
         }
       },
@@ -611266,7 +611438,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_TRIANGLE_OBSTRUCTION_0920.md",
-          "sha256": "10bf4467ba39308ab99565280335af7873cb39cf46f443a431c6b8dc53c01db2",
+          "sha256": "c0550d85ce9a897ce571af0ae036b7a6dd78d18b818d357a8c4a7886cee45014",
           "locator": "Exact balance, full finite triangles, projected Gram and rejected angular constraints"
         }
       },
@@ -611280,7 +611452,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md",
-          "sha256": "a9734de2e417b0dad65409dc59dd1ddd3f456aaf05a9822dc6d589609b9c8140",
+          "sha256": "c2ec2affd9bc5d92813a41fa26cc8de2d009c3fabc04dba45e0bee6a347a8b6e",
           "locator": "Common three-label frame and stratified alias mass budget and common orientation arcs, AL8–AL12"
         }
       },
@@ -611295,7 +611467,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_TRIANGLE_OBSTRUCTION_0920.md",
-          "sha256": "10bf4467ba39308ab99565280335af7873cb39cf46f443a431c6b8dc53c01db2",
+          "sha256": "c0550d85ce9a897ce571af0ae036b7a6dd78d18b818d357a8c4a7886cee45014",
           "locator": "Complete four-state and Fourier PSD obstruction, plus the two exact rank-based failures"
         }
       },
@@ -611342,8 +611514,98 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_TRIANGLE_OBSTRUCTION_0920.md",
-          "sha256": "10bf4467ba39308ab99565280335af7873cb39cf46f443a431c6b8dc53c01db2",
+          "sha256": "c0550d85ce9a897ce571af0ae036b7a6dd78d18b818d357a8c4a7886cee45014",
           "locator": "Rank-two obstruction with the full alias budget and impossible common simplex orientation"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-BINARY-COLLAR-NORMAL-COHERENCE",
+        "premises": [
+          "PIS-THREE-CELL-LOCAL-CURVATURE-FROM-STABILITY",
+          "PIS-THREE-CELL-MAXIMIZER-TRANSLATION-CUTS",
+          "PIS-THREE-CELL-REGRET-PHASE-CLEARING-AND-CUTS"
+        ],
+        "conclusion": "PIS-THREE-CELL-BINARY-COLLAR-NORMAL-COHERENCE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_LOCAL_CURVATURE_FROM_STABILITY.md",
+          "sha256": "661cc97a15db3aa019b04454c9c17d13ff65bc3ed6a0aa476b52cf7fc8b55830",
+          "locator": "Localized absolute translation test, nearby orientations and simultaneous long charts, LC3–LC8"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-WINNER-QUADRATIC-CIRCULAR-WIDTH-TRANSPORT",
+        "premises": [
+          "PIS-THREE-CELL-BALANCED-COMPRESSED-SCORE-PRICE-CYCLES"
+        ],
+        "conclusion": "PIS-THREE-CELL-WINNER-QUADRATIC-CIRCULAR-WIDTH-TRANSPORT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_WINNER_WIDTH_TRANSPORT.md",
+          "sha256": "46ae691e31a9b141acf51a8a86d0034333904be69d5459a4f32a83e6d93e9907",
+          "locator": "Circular Hall allocation and stationary score loss, WT1"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-JOINT-CORE-INDEPENDENT-TAIL-WINNERS-995",
+        "premises": [
+          "PIS-THREE-CELL-WINNER-QUADRATIC-CIRCULAR-WIDTH-TRANSPORT",
+          "PIS-THREE-CELL-INDEPENDENT-TAIL-MEANS-995"
+        ],
+        "conclusion": "PIS-THREE-CELL-JOINT-CORE-INDEPENDENT-TAIL-WINNERS-995",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_WINNER_WIDTH_TRANSPORT.md",
+          "sha256": "46ae691e31a9b141acf51a8a86d0034333904be69d5459a4f32a83e6d93e9907",
+          "locator": "Measurable core together with independent adverse tails, WT2"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-SIGNED-OVERLAP-AND-CLOSING-PAIR",
+        "premises": [
+          "PIS-THREE-CELL-D900-COMMON-LABEL-FRAME-ALIAS-BUDGET",
+          "PIS-THREE-CELL-EXACT-FIRST-ANGULAR-MOMENT-ENVELOPE"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-SIGNED-OVERLAP-AND-CLOSING-PAIR",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md",
+          "sha256": "c2ec2affd9bc5d92813a41fa26cc8de2d009c3fabc04dba45e0bee6a347a8b6e",
+          "locator": "Universal signed-overlap bound and labelled closing pair, AL13–AL14"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-ANCHORED-WIDTH-OBSTRUCTION-0920",
+        "premises": [
+          "PIS-THREE-CELL-D900-RANK-TWO-OBSTRUCTION-0920",
+          "PIS-THREE-CELL-D900-SIGNED-OVERLAP-AND-CLOSING-PAIR"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-ANCHORED-WIDTH-OBSTRUCTION-0920",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_TRIANGLE_OBSTRUCTION_0920.md",
+          "sha256": "c0550d85ce9a897ce571af0ae036b7a6dd78d18b818d357a8c4a7886cee45014",
+          "locator": "Rank-two obstruction with the exact ordinary radial table; overlap and closing-pair rejections"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-GRAPH-FREE-BINARY-TAPER",
+        "premises": [
+          "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-1636",
+          "PIS-THREE-CELL-NEAR-ONE-WEIGHTED-TRIPOD-PINNING"
+        ],
+        "conclusion": "PIS-THREE-CELL-GRAPH-FREE-BINARY-TAPER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_GRAPH_FREE_BINARY_TAPER.md",
+          "sha256": "23dd0ed060196077d0f900dd14df66380f327d11d41f4b98a4db1cfafdba817f",
+          "locator": "Graph-free Euclidean and weighted shell taper, GT1–GT4"
         }
       }
     ],
@@ -973365,7 +973627,8 @@
             "PIS-THREE-CELL-SIGNED-TWO-MODE-OBSTRUCTION-995",
             "PIS-THREE-CELL-SHARED-UNSIGNED-CORE-MEAN-ANGULAR-995",
             "PIS-THREE-CELL-SHARED-WHOLE-CORE-MEAN-ANGULAR-995",
-            "PIS-THREE-CELL-INDEPENDENT-TAIL-MEANS-995"
+            "PIS-THREE-CELL-INDEPENDENT-TAIL-MEANS-995",
+            "PIS-THREE-CELL-JOINT-CORE-INDEPENDENT-TAIL-WINNERS-995"
           ],
           "dependencies": [
             "PIS-THREE-CELL-EXACT-DIAGONAL-VARIANCE",
@@ -973374,7 +973637,9 @@
             "PIS-THREE-CELL-SHARED-HEAD-ANGULAR-ALLOCATION",
             "PIS-THREE-CELL-SHARED-UNSIGNED-CORE-MEAN-ANGULAR-995",
             "PIS-THREE-CELL-ASYMMETRIC-LEADING-TAIL-DIRECTIONS-995",
-            "PIS-THREE-CELL-ASYMMETRIC-FINE-LEADING-FAMILY-995"
+            "PIS-THREE-CELL-ASYMMETRIC-FINE-LEADING-FAMILY-995",
+            "PIS-THREE-CELL-WINNER-QUADRATIC-CIRCULAR-WIDTH-TRANSPORT",
+            "PIS-THREE-CELL-INDEPENDENT-TAIL-MEANS-995"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -986812,20 +987077,23 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md",
-          "sha256": "a9734de2e417b0dad65409dc59dd1ddd3f456aaf05a9822dc6d589609b9c8140",
+          "sha256": "c2ec2affd9bc5d92813a41fa26cc8de2d009c3fabc04dba45e0bee6a347a8b6e",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-D900-FULL-COVARIANCE-FORMAL-OBSTRUCTION-0920",
             "PIS-THREE-CELL-D900-JOINT-CLIPPED-FREQUENCY-LOCALIZATION",
             "PIS-THREE-CELL-D900-POSITIVE-STATES-TRIANGLE-TRANSFER",
-            "PIS-THREE-CELL-D900-COMMON-LABEL-FRAME-ALIAS-BUDGET"
+            "PIS-THREE-CELL-D900-COMMON-LABEL-FRAME-ALIAS-BUDGET",
+            "PIS-THREE-CELL-D900-SIGNED-OVERLAP-AND-CLOSING-PAIR"
           ],
           "dependencies": [
             "PIS-THREE-CELL-D900-CYCLIC-FREQUENCY-OBSTRUCTION-0920",
             "PIS-THREE-CELL-D900-COHERENT-RADIAL-COVARIANCE-0918-0922",
             "PIS-THREE-CELL-D900-FULL-COVARIANCE-FORMAL-OBSTRUCTION-0920",
             "PIS-THREE-CELL-D900-JOINT-CLIPPED-FREQUENCY-LOCALIZATION",
-            "PIS-THREE-CELL-D900-POSITIVE-STATES-TRIANGLE-TRANSFER"
+            "PIS-THREE-CELL-D900-POSITIVE-STATES-TRIANGLE-TRANSFER",
+            "PIS-THREE-CELL-D900-COMMON-LABEL-FRAME-ALIAS-BUDGET",
+            "PIS-THREE-CELL-EXACT-FIRST-ANGULAR-MOMENT-ENVELOPE"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -986899,14 +987167,17 @@
           "claims": [
             "PIS-THREE-CELL-D900-FULL-COVARIANCE-FORMAL-OBSTRUCTION-0920",
             "PIS-THREE-CELL-D900-JOINT-CLIPPED-FREQUENCY-LOCALIZATION",
-            "PIS-THREE-CELL-D900-CIRCULAR-OCCUPANCY-0920"
+            "PIS-THREE-CELL-D900-CIRCULAR-OCCUPANCY-0920",
+            "PIS-THREE-CELL-D900-ANCHORED-WIDTH-OBSTRUCTION-0920"
           ],
           "dependencies": [
             "PIS-THREE-CELL-D900-CYCLIC-FREQUENCY-OBSTRUCTION-0920",
             "PIS-THREE-CELL-D900-COHERENT-RADIAL-COVARIANCE-0918-0922",
             "PIS-THREE-CELL-D900-FULL-COVARIANCE-FORMAL-OBSTRUCTION-0920",
             "PIS-THREE-CELL-MAXIMIZER-REGULAR-TRIPLE-STRUCTURE",
-            "PIS-THREE-CELL-MAXIMIZER-TRANSLATION-CUTS"
+            "PIS-THREE-CELL-MAXIMIZER-TRANSLATION-CUTS",
+            "PIS-THREE-CELL-D900-RANK-TWO-OBSTRUCTION-0920",
+            "PIS-THREE-CELL-D900-SIGNED-OVERLAP-AND-CLOSING-PAIR"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -986934,18 +987205,21 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_D900_TRIANGLE_OBSTRUCTION_0920.md",
-          "sha256": "10bf4467ba39308ab99565280335af7873cb39cf46f443a431c6b8dc53c01db2",
+          "sha256": "c0550d85ce9a897ce571af0ae036b7a6dd78d18b818d357a8c4a7886cee45014",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-D900-TRIANGLE-RELAXATION-OBSTRUCTION-0920",
             "PIS-THREE-CELL-D900-PSD-QUARTET-OBSTRUCTION-0920",
-            "PIS-THREE-CELL-D900-RANK-TWO-OBSTRUCTION-0920"
+            "PIS-THREE-CELL-D900-RANK-TWO-OBSTRUCTION-0920",
+            "PIS-THREE-CELL-D900-ANCHORED-WIDTH-OBSTRUCTION-0920"
           ],
           "dependencies": [
             "PIS-THREE-CELL-D900-POSITIVE-STATES-TRIANGLE-TRANSFER",
             "PIS-THREE-CELL-D900-TRIANGLE-RELAXATION-OBSTRUCTION-0920",
             "PIS-THREE-CELL-D900-COMMON-LABEL-FRAME-ALIAS-BUDGET",
-            "PIS-THREE-CELL-D900-PSD-QUARTET-OBSTRUCTION-0920"
+            "PIS-THREE-CELL-D900-PSD-QUARTET-OBSTRUCTION-0920",
+            "PIS-THREE-CELL-D900-RANK-TWO-OBSTRUCTION-0920",
+            "PIS-THREE-CELL-D900-SIGNED-OVERLAP-AND-CLOSING-PAIR"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -986956,14 +987230,18 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_LOCAL_CURVATURE_FROM_STABILITY.md",
-          "sha256": "ec3473aa4fd2438bcec592a944a673d633ac66308323274c8c491487c8a9dcd6",
+          "sha256": "661cc97a15db3aa019b04454c9c17d13ff65bc3ed6a0aa476b52cf7fc8b55830",
           "role": "proof",
           "claims": [
-            "PIS-THREE-CELL-LOCAL-CURVATURE-FROM-STABILITY"
+            "PIS-THREE-CELL-LOCAL-CURVATURE-FROM-STABILITY",
+            "PIS-THREE-CELL-BINARY-COLLAR-NORMAL-COHERENCE"
           ],
           "dependencies": [
             "PIS-THREE-CELL-MAXIMIZER-REGULAR-TRIPLE-STRUCTURE",
-            "PIS-THREE-CELL-D900-CIRCULAR-OCCUPANCY-0920"
+            "PIS-THREE-CELL-D900-CIRCULAR-OCCUPANCY-0920",
+            "PIS-THREE-CELL-LOCAL-CURVATURE-FROM-STABILITY",
+            "PIS-THREE-CELL-MAXIMIZER-TRANSLATION-CUTS",
+            "PIS-THREE-CELL-REGRET-PHASE-CLEARING-AND-CUTS"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -986996,13 +987274,16 @@
           "claims": [
             "PIS-THREE-CELL-D900-TRIANGLE-RELAXATION-OBSTRUCTION-0920",
             "PIS-THREE-CELL-D900-PSD-QUARTET-OBSTRUCTION-0920",
-            "PIS-THREE-CELL-D900-RANK-TWO-OBSTRUCTION-0920"
+            "PIS-THREE-CELL-D900-RANK-TWO-OBSTRUCTION-0920",
+            "PIS-THREE-CELL-D900-ANCHORED-WIDTH-OBSTRUCTION-0920"
           ],
           "dependencies": [
             "PIS-THREE-CELL-D900-POSITIVE-STATES-TRIANGLE-TRANSFER",
             "PIS-THREE-CELL-D900-TRIANGLE-RELAXATION-OBSTRUCTION-0920",
             "PIS-THREE-CELL-D900-COMMON-LABEL-FRAME-ALIAS-BUDGET",
-            "PIS-THREE-CELL-D900-PSD-QUARTET-OBSTRUCTION-0920"
+            "PIS-THREE-CELL-D900-PSD-QUARTET-OBSTRUCTION-0920",
+            "PIS-THREE-CELL-D900-RANK-TWO-OBSTRUCTION-0920",
+            "PIS-THREE-CELL-D900-SIGNED-OVERLAP-AND-CLOSING-PAIR"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -987036,12 +987317,15 @@
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-D900-PSD-QUARTET-OBSTRUCTION-0920",
-            "PIS-THREE-CELL-D900-RANK-TWO-OBSTRUCTION-0920"
+            "PIS-THREE-CELL-D900-RANK-TWO-OBSTRUCTION-0920",
+            "PIS-THREE-CELL-D900-ANCHORED-WIDTH-OBSTRUCTION-0920"
           ],
           "dependencies": [
             "PIS-THREE-CELL-D900-TRIANGLE-RELAXATION-OBSTRUCTION-0920",
             "PIS-THREE-CELL-D900-COMMON-LABEL-FRAME-ALIAS-BUDGET",
-            "PIS-THREE-CELL-D900-PSD-QUARTET-OBSTRUCTION-0920"
+            "PIS-THREE-CELL-D900-PSD-QUARTET-OBSTRUCTION-0920",
+            "PIS-THREE-CELL-D900-RANK-TWO-OBSTRUCTION-0920",
+            "PIS-THREE-CELL-D900-SIGNED-OVERLAP-AND-CLOSING-PAIR"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -987073,12 +987357,15 @@
           "sha256": "c25e873ec0f1345d87717273180ab17d32d4e4710a72023728ca8923c911aabb",
           "role": "evidence",
           "claims": [
-            "PIS-THREE-CELL-INDEPENDENT-TAIL-MEANS-995"
+            "PIS-THREE-CELL-INDEPENDENT-TAIL-MEANS-995",
+            "PIS-THREE-CELL-JOINT-CORE-INDEPENDENT-TAIL-WINNERS-995"
           ],
           "dependencies": [
             "PIS-THREE-CELL-ASYMMETRIC-LEADING-TAIL-DIRECTIONS-995",
             "PIS-THREE-CELL-ASYMMETRIC-FINE-LEADING-FAMILY-995",
-            "PIS-THREE-CELL-SHARED-UNSIGNED-CORE-MEAN-ANGULAR-995"
+            "PIS-THREE-CELL-SHARED-UNSIGNED-CORE-MEAN-ANGULAR-995",
+            "PIS-THREE-CELL-WINNER-QUADRATIC-CIRCULAR-WIDTH-TRANSPORT",
+            "PIS-THREE-CELL-INDEPENDENT-TAIL-MEANS-995"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -987122,6 +987409,98 @@
           ],
           "statements": [],
           "explanation": "Rank-two obstruction with the full alias budget and impossible common simplex orientation"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_GRAPH_FREE_BINARY_TAPER.md",
+          "sha256": "23dd0ed060196077d0f900dd14df66380f327d11d41f4b98a4db1cfafdba817f",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-GRAPH-FREE-BINARY-TAPER"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-1636",
+            "PIS-THREE-CELL-NEAR-ONE-WEIGHTED-TRIPOD-PINNING"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Graph-free Euclidean and weighted shell taper, GT1–GT4"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_WINNER_WIDTH_TRANSPORT.md",
+          "sha256": "46ae691e31a9b141acf51a8a86d0034333904be69d5459a4f32a83e6d93e9907",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-WINNER-QUADRATIC-CIRCULAR-WIDTH-TRANSPORT",
+            "PIS-THREE-CELL-JOINT-CORE-INDEPENDENT-TAIL-WINNERS-995"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-BALANCED-COMPRESSED-SCORE-PRICE-CYCLES",
+            "PIS-THREE-CELL-WINNER-QUADRATIC-CIRCULAR-WIDTH-TRANSPORT",
+            "PIS-THREE-CELL-INDEPENDENT-TAIL-MEANS-995"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Circular Hall allocation and stationary score loss, WT1"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_anchored_width_obstruction_0920.py",
+          "sha256": "be92bf12c398d0289a6f5a427190ed7e5ee41c196764d8e9de0117612269648b",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-ANCHORED-WIDTH-OBSTRUCTION-0920"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-RANK-TWO-OBSTRUCTION-0920",
+            "PIS-THREE-CELL-D900-SIGNED-OVERLAP-AND-CLOSING-PAIR"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Rank-two obstruction with the exact ordinary radial table; overlap and closing-pair rejections"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_winner_width_transport.py",
+          "sha256": "9cbe1ab01b1056ba43f8767142e01e0231ea0ecbb65867aada0d85391e3cebd3",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-JOINT-CORE-INDEPENDENT-TAIL-WINNERS-995"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-WINNER-QUADRATIC-CIRCULAR-WIDTH-TRANSPORT",
+            "PIS-THREE-CELL-INDEPENDENT-TAIL-MEANS-995"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Measurable core together with independent adverse tails, WT2"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_anchored_width_obstruction_0920.json",
+          "sha256": "cd15cd06156bf2c23fdc0fa860ca111dfb83c62aec007bd9ef41447912241e89",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-ANCHORED-WIDTH-OBSTRUCTION-0920"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-RANK-TWO-OBSTRUCTION-0920",
+            "PIS-THREE-CELL-D900-SIGNED-OVERLAP-AND-CLOSING-PAIR"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Rank-two obstruction with the exact ordinary radial table; overlap and closing-pair rejections"
         }
       ]
     },

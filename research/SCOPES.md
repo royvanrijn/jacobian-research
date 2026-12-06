@@ -28152,6 +28152,90 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Use exact weighted balance centering on the two zero-mode columns and a positive two-by-two factor in every frequency. Verify every four-state tuple and exact state weights. AL12 gives disjoint permissible label-frame arcs, and a separate directed angle cover bounds the best possible minimum state mass below zero.
 
+### PIS-THREE-CELL-BINARY-COLLAR-NORMAL-COHERENCE
+
+[Nearby oriented normals from the localized absolute translation test](plurality-stability/THREE_CELL_LOCAL_CURVATURE_FROM_STABILITY.md)
+
+**Exact scope:** LC4–LC5 bound the joint opposite-normal energy inside any pure binary collar of an actual planar balanced maximizer by the cost of the same cutoff in the cylinder stability form. If the slope is at most the simplex slope, sigma<=1/25 and a pure binary ball of radius L+sigma lies in B_1, LC3 gives an explicit common-normal estimate for any two regular points in its inner part at distance <=sigma. At the common regret-cleared cuts, the same method gives simultaneous actual graphs of length at least sigma^(11/12)/120 on both sides under LC8.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Localize the exact translation eigenfunction, then take its absolute value on the one-tag support. Gaussian cell-mass bounds control the cutoff row, and the contact slope bounds the collar length. The local curvature estimate turns the resulting integral sign budget into a pointwise estimate, including pairs on distinct arcs.
+
+### PIS-THREE-CELL-WINNER-QUADRATIC-CIRCULAR-WIDTH-TRANSPORT
+
+[A quadratic cost of changing circular widths at stationary score winners](plurality-stability/THREE_CELL_WINNER_WIDTH_TRANSPORT.md)
+
+**Exact scope:** WT1 applies to any ordinary planar k-label partition satisfying the score-winner condition with fixed prices. For measurable target widths of the same Gaussian masses, each required recipient label must have a winner point on its circle. The target partition can be produced with an explicit stability loss quadratic in the circular width discrepancy and no shape assumptions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Enlarge the winner sets by half the width-transfer mass in turns, then use Hall allocation on their finite membership atoms. A minimum-move assignment has acyclic transfer flow, so its changed mass is at most (k-1) times the width discrepancy. The price-corrected score margin and positive OU form pay the quadratic loss.
+
+### PIS-THREE-CELL-JOINT-CORE-INDEPENDENT-TAIL-WINNERS-995
+
+[Joint measurable core and independent tail exclusion for score winners near .995](plurality-stability/THREE_CELL_WINNER_WIDTH_TRANSPORT.md)
+
+**Exact scope:** WT2 joins arbitrary core perturbations |H_c|,|g_c|<=.00022 of zero radial means to the whole TA15 independent tail family on [.99488,.995016], for balanced self-score winners. Their deficit is strictly positive and the indicated smaller joint family still has positive independently aligned-arc excess.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Transport incumbent widths on the core to the original core with the exact mass-preserving stationary loss. The tail and its independent balanced means remain unchanged. Directed integration of the radial debit stays below the TA15 ordinary margin.
+
+### PIS-THREE-CELL-D900-SIGNED-OVERLAP-AND-CLOSING-PAIR
+
+[Angular constraints from signed radial overlaps and the exact label closing envelope](plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md)
+
+**Exact scope:** For every ordinary balanced planar partition, AL13–AL14 constrain the angular covariances of the radial state model. Each signed state direction has a universal sine-cap bound in its true Gaussian L1 overlap norm. The de-aliased pair entry at known conditional label masses has the joint closing envelope plus a shared alias remainder controlled by the diagonal budgets.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Carry the signed radial density before taking Fourier norms. Apply the sine cap and finite angular Parseval to each alias. For a state pair use the exact closing-triple support and Cauchy--Schwarz in the positive alias remainder, retaining the observed diagonals to limit the cost.
+
+### PIS-THREE-CELL-D900-ANCHORED-WIDTH-OBSTRUCTION-0920
+
+[A directed adverse angular kernel with the exact ordinary radial table fixed](plurality-stability/THREE_CELL_D900_TRIANGLE_OBSTRUCTION_0920.md)
+
+**Exact scope:** At .920 a dyadic grouped angular matrix retains the exact balanced 13-knot ordinary radial width table and hence the common zeroth label Gram. It verifies all four-state, rank-two, tested total-variation and pair marginal constraints and local angular budgets in the stated model, yet exceeds the finite signed-head threshold by more than .00715. It independently fails both the AL13 overlap inequality and the AL14 first-frequency closing pair.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Integrate the genuine radial state masses by Gaussian monomial integrals and retain exact balance. Verify all integer shape scans and interval Fourier blocks and budgets. The signed Bernstein polynomial and the exact closing-pair dual both reject the same packet by strict directed comparisons.
+
+### PIS-THREE-CELL-GRAPH-FREE-BINARY-TAPER
+
+[Ordinary gluing through a thin binary shell with fragmented fibers](plurality-stability/THREE_CELL_GRAPH_FREE_BINARY_TAPER.md)
+
+**Exact scope:** GT1–GT2 bound the Euclidean gluing error by 13 H^2/L per arm for arbitrary binary fibers equal to the reference halfplane outside normal half-width H<=.1. GT4 gives the weighted Gaussian shell comparison under the stated TG3 geometry, permitting defects at every comparison radius. Uniform thin-shell entry and absorption of the weighted and mass errors remain open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use complementary ordinary normal dilations on each fiber. Separate its mass-matching graph from the sorting slack and use twice-subtracted normal kernels in the cross term. The retained negative sorting margin pays the first-order scale variation. The remaining commutator is quadratic in the tangent taper derivative.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

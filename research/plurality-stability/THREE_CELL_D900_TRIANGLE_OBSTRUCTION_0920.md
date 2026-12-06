@@ -364,3 +364,102 @@ linear-program solver.
 
 [Checker](check_three_cell_d900_rank_two_obstruction_0920.py)
 · [Exact input](three_cell_d900_rank_two_obstruction_0920.json).
+
+
+## Rank-two obstruction with the exact ordinary radial table
+
+The same finite relaxation admits an adverse angular matrix even
+when its full zeroth block comes from a fixed actual balanced
+partition. Use the
+[rational 13-knot width profile](three_cell_d900_angular_radial_localization_0920.json)
+and the same grouped Bernstein states. Each state's label vector
+\(p_a\) is the exact Gaussian weighted average of that profile.
+The zeroth block is \(\widehat F_{0,ab}=p_a\cdot p_b\) in its
+ordinary label frame. The signed head exceeds the contact
+threshold by more than \(0.00715\) at \(r=.920\).
+
+The checker integrates the genuine profile on intervals split
+by both the Bernstein endpoints and survival knots. The profile
+is affine in \(e^{-x^2}\) on each such interval, where \(x=\sqrt t\).
+Thus the width averages reduce to Gaussian monomial integrals
+against \(2x e^{-x^2}\,dx\) and \(2x e^{-2x^2}\,dx\).
+The tail integral is an affine-profile integral in the survival
+coordinate. Exact trapezoidal balance and the partition of unity
+of the radial states give exact balance of the fixed zeroth
+block. The directly computed projected head is approximately
+\((.2173277196,.1096623624;.1013082864,.0521556181)\) in the
+physical low-positive D900 ray.
+
+The [anchored packet](three_cell_d900_anchored_width_obstruction_0920.json)
+gives the eight nonzero rank-two factors with dyadic denominator
+\(2^{46}\). The checker adds \(2^{-40}I\) to each
+\(2\times2\) matrix, multiplies it by \(999/1000\), and verifies
+positive definiteness by interval Cholesky. This leaves the
+zeroth block fixed. The same integer shape tests and interval
+total variation comparisons check the reconstructed kernel.
+The minimum verified shape slack exceeds \(0.0004776\).
+
+With known labelled state masses, the replay also verifies the
+pair bounds
+\[
+  \sum_i (p_{ai}+p_{bi}-1)_+\le F_{ab,k}
+       \le\sum_i\min(p_{ai},p_{bi}).
+\]
+They follow by bounding the joint probability of each label from
+the two marginals. Each state satisfies its own de-aliased
+Parseval bound, whose nonconstant coefficients are twice the
+reciprocal squared sinc factor except at angular frequency eight,
+where the coefficient is the reciprocal squared sinc factor.
+These local budgets are valid by angular Parseval on the
+fractional assignment averaged over that radial state. All
+aliases in a residue class have squared sinc factor no larger
+than the lowest-frequency representative. The local budgets
+average to a total below \(0.95616\).
+
+For every state and each nonzero Fourier sector the replay checks
+\[
+  \widehat F_{\ell,aa}\le
+        \sum_i\frac{\sin^2(\pi p_{ai})}{\pi^2}.
+\]
+In each true Fourier mode, maximizing a cosine pairing with a
+fixed mass gives the same cap on the corresponding squared
+coefficient. The squared sinc weights sum to one over each
+residue class, by Parseval on a single angular bin for the
+exponentials of that residue class. Thus the aliased diagonal
+also obeys the cap.
+
+The directed excess is \(0.00715508\ldots\) before the radial
+head transfer charge. This matrix keeps the actual ordinary
+width function for the zeroth block and its averaged label
+constraints, while the nonzero blocks still lack an ordinary
+angular realization. The test therefore separates the
+four-state, rank, alias, and local labelled marginal constraints
+from the joint realization of the angular fields.
+
+
+The universal signed radial-overlap test (AL13) rejects this matrix
+without fixing any pointwise widths. Choose \(v_a\) equal to
+\(\lambda_a\) times \((1,-4,6,-4,1)\) on the first five states
+and zero elsewhere. Its test function is the shifted Legendre
+polynomial \(70x^4-140x^3+90x^2-20x+1\) on \(0\le x\le1\),
+and zero elsewhere. The exact replay integrates its absolute
+value by splitting at its four roots. In angular sector three,
+the left side exceeds \(0.00860368\) and its upper bound is
+less than \(0.00682601\). The excess is greater than \(0.00177\).
+
+The conditional labelled pairing test (AL14) independently rejects
+the matrix. At zero-based states \(a=2,b=5\) use the first frequency,
+so the alias factor is \(1/224\). Take
+\(X=\left(\begin{smallmatrix}1+x&y\\y&1-x\end{smallmatrix}\right)\)
+with \(x=-683/2000\) and \(y=-1901/5000\) in the two-dimensional
+label support formula. The tested entry is greater than \(0.16692165\);
+the upper from its closing-triple cap and alias allowance is less
+than \(0.15648033\). Thus the violation exceeds \(0.0104\).
+Only the conditional width table is needed for this rejection.
+
+~~~sh
+.venv/bin/python -Bu research/plurality-stability/check_three_cell_d900_anchored_width_obstruction_0920.py
+~~~
+
+[Checker](check_three_cell_d900_anchored_width_obstruction_0920.py)
+· [Exact input](three_cell_d900_anchored_width_obstruction_0920.json).
