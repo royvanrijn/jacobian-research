@@ -60,7 +60,7 @@ def scope(name):
     return common+(row(3,-1,"-.23"),(direction,Q(".065")-Q("1.2")*Q(".23")))
 
 
-def prices(T,diag,M,gram):
+def prices(T,diag,M,gram,additional=(),half_grams=()):
     Ti=inverse(T)
     tab={}
     for k in ("west","top","apex"):
@@ -69,6 +69,22 @@ def prices(T,diag,M,gram):
         T0,d0,l,e,M0=verify_quadratic(state,p)
         assert T0==T and diag==d0 and M0==M
         tab[k]=(l,Q(p["intercept"])+e)
+    base_price=p
+    for name,packet in additional:
+        assert tuple(packet["resolution"][2:])==tuple(base_price["resolution"][2:])
+        assert name not in tab
+        for key in ("rate","c","theta","tail","alpha","diagonal_order","modes"):
+            assert packet[key]==base_price[key]
+        eta=packet["price"]["eta"]
+        assert len(eta)==2 and all(len(row)==3 for row in eta)
+        ell=tuple(Q(a-b,2**24)for row in eta for a,b in zip(row[:-1],row[1:],strict=True))
+        phase=packet["phase_price"]
+        assert len(phase)==2 and all(len(row)==3 for row in phase)
+        ell+=tuple(Q(a,2**24)*(lo+hi)/2
+                   for row,(lo,hi) in zip(phase,M,strict=True)for a in row)
+        error=sum(abs(Q(a,2**24))*(hi-lo)
+                  for row,(lo,hi) in zip(phase,M,strict=True)for a in row)
+        tab[name]=(ell,Q(packet["intercept"])+error)
     for a,b,g in gram:
         l0,c0=tab[a]
         l1,c1=tab[b]
@@ -76,6 +92,12 @@ def prices(T,diag,M,gram):
             w=Q(j,8)
             tab[f"{a}-{b}-{j}"]=(tuple(w*u+(1-w)*v for u,v in zip(l0,l1,strict=True)),
                                  w*c0+(1-w)*c1-w*(1-w)*Q(g))
+    for a,b,g in half_grams:
+        l0,c0=tab[a]
+        l1,c1=tab[b]
+        assert Q(g)>0
+        tab[f"{a}-{b}-half"]=(tuple((u+v)/2 for u,v in zip(l0,l1,strict=True)),
+                               (c0+c1)/2-Q(g)/4)
     result=[]
     B=((Q(1),Q(0)),(Q(-1),Q(1)),(Q(0),Q(-1)))
     for k,(ell,c) in tab.items():
@@ -213,16 +235,17 @@ def exact_upper(G,lo,hi,v,receipt):
     return c+affine_box(a,lo,hi)
 
 
-def verify(case,payload,old_support,gram):
+def verify(case,payload,old_support,gram,physical_scope=None,additional=(),half_grams=()):
     clock=perf_counter()
     T=tuple(map(parse,old_support["T"]))
     Ti=inverse(T)
     d=parse(old_support["d"])
     M=tuple(map(parse,old_support["M"]))
     G=tuple((parse(p["z"]),Q(p["hi"]))for p in old_support["planes"])
-    phys=tuple((mat(a,Ti),b)for a,b in scope(case))
+    bounds=scope(case)if physical_scope is None else physical_scope
+    phys=tuple((mat(a,Ti),b)for a,b in bounds)
     G+=phys
-    K=prices(T,d,M,gram)
+    K=prices(T,d,M,gram,additional,half_grams=half_grams)
     assert all(sum(x*x for x in v)<1 for v in directions())
     initial=((Q(-1),Q(1)),)*4+((Q(-2),Q(1)),)*6
     L=tuple(sum(min(v*l,v*u)for v,(l,u)in zip(a,initial,strict=True))for a in T)

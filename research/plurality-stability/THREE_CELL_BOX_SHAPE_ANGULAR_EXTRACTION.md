@@ -1116,3 +1116,267 @@ and width tiles. The rate-chord check above stops at \(.980\).
 ~~~sh
 .venv/bin/python -Bu research/plurality-stability/check_three_cell_angular_profile_family.py --edge-9825
 ~~~
+
+## First-harmonic interpolation and a two-dimensional width family
+
+Let \(\Gamma(x,y)\) be the equal-pair gap in (EP2), namely the
+aligned first angular pairing minus the sharp ordinary two-circle
+upper bound, with distinguished widths \(x,y\).
+Then
+\[
+  (x,y)\longmapsto\Gamma(x,y)-(x-y)^2
+    \quad\text{is concave on }[0,2/5]^2.
+\tag{ST19}
+\]
+The same result with coefficient \(3/4\) in front of \((x-y)^2\)
+holds on \([0,9/25]^2\).
+
+### The angular Hessian
+
+Use \(\theta=\pi x/2,\ \phi=\pi y/2,\ S=\theta+\phi,\ D=\phi-\theta\).
+On the unsaturated branch of EP2, the gap is
+\[
+   \Gamma(x,y)=\frac{(\cos S+\cos D)(1-\cos D)}{\pi^2}.
+\]
+Its Hessian in \(S,D\), before division by \(\pi^2\), has entries
+\[
+  H_{SS}=-\cos S(1-\cos D),\quad
+  H_{SD}=-\sin S\sin D,\quad
+  H_{DD}=2\cos(2D)-(1-\cos S)\cos D .
+\]
+When \(D\ne0\), complete the square in the \(S\) direction to bound
+the directional curvature of \(\Gamma\), for \((x',y')=(h,k)\),
+above by
+\[
+  \frac12\left(1+\frac{\sin^2 S}{\cos S}\right)(h-k)^2.
+\]
+Use \(\sin^2 D=(1-\cos D)(1+\cos D)\) and \(\cos D\ge0\).
+At \(D=0\) the mixed and \(S\) terms vanish and the same bound holds
+directly. If \(x,y\le x_*\), the coefficient is at most
+\((1+1/\cos(\pi x_*)-\cos(\pi x_*))/2\), below \(2\) for \(x_*=2/5\)
+and below \(3/2\) for \(x_*=9/25\). This argument also applies on
+the entire two-width cube to the explicit consecutive-cap loss
+\(4\beta_x\beta_y\sin^2(\pi(x-y)/4)\), including points where that loss
+is larger than the optimized EP2 gap.
+
+On the saturated branch, order \(\theta\le\phi\) and set
+\(R=(1+8\sin^2\theta)^{1/2}\), \(C_0=\cos\theta\cos\phi\).
+The gap is \(2F/\pi^2\), with
+\[
+  F=C_0(1-R)+\tfrac12\sin(2\theta)\sin(2\phi).
+\]
+Here \(R'=8\sin\theta\cos\theta/R\) and
+\(R''=(8\cos(2\theta)-(R')^2)/R\). Write \(A,B,C\) for the
+\(\theta\theta,\theta\phi,\phi\phi\) entries of the Hessian of \(F\).
+With \(D_0=2\sin(2\theta)\sin(2\phi)\), they are
+\[
+\begin{aligned}
+ A&=C_0(R-1-R'')+2\sin\theta\cos\phi\,R'-D_0,\\
+ B&=\sin\theta\sin\phi(1-R)+\cos\theta\sin\phi\,R'
+      +2\cos(2\theta)\cos(2\phi),\\
+ C&=C_0(R-1)-D_0.
+\end{aligned}
+\]
+The \(S,D\) entries are \((A+2B+C)/4,\ (C-A)/4,\ (A-2B+C)/4\).
+The [directed Hessian checker](check_three_cell_ep2_dirichlet_curvature.py)
+covers \(x,y\in[0,2/5]\) by dyadic subdivision. It drops a box only
+when the upper endpoint of \(\tan\phi\) is strictly below the
+lower endpoint of \(3\tan\theta\). All remaining boxes satisfy
+\(F_{SS}<0\) and
+\((-F_{SS})(3/2-F_{DD})-F_{SD}^2>0\). There are 200 terminal boxes,
+of which 155 check the Hessian, and the weakest determinant lower
+bound exceeds \(0.000301\).
+Completing a square, and restoring the \(2/\pi^2\) factor, shows
+\(\Gamma''(h,k)\le 3(h-k)^2/4\) on this branch.
+The optimizers in (EP2) match with equal first derivatives on
+\(\tan\phi=3\tan\theta\), since the constrained angular optimizer
+has vanishing derivative in its second phase at the switch.
+The two curvature bounds thus give (ST19) by integration along
+a line. The cap formula is symmetric across \(x=y\); the only
+point where a saturated branch touches this diagonal is the origin,
+where the gaps and first derivatives have continuous limits.
+
+### Convex mixtures with a fixed angular allocation
+
+Let \(W\ge0\) be a common first-harmonic kernel lower allocation
+for a family of width profiles, as a density in \(dt\,ds\).
+Define \(L_W(x)\) to be the integral of the EP2 gap against \(W\),
+or the integral of the consecutive-cap loss where a joint EP5
+certificate applies. Positive allocations of both types can be
+added without spending the same kernel twice.
+Write
+\[
+   E_W(h)=\iint W(t,s)(h(t)-h(s))^2\,dt\,ds.
+\]
+Then (ST19) and (ST17) show that for
+\(x=\sum_a\omega_a x^a\), any ordinary realization satisfies
+\[
+ S_\rho(A)\le
+ \sum_a\omega_a\bigl(U_\rho(x^a)-L_W(x^a)\bigr)
+  +\sum_a\omega_a
+       \left[\frac38 E_\rho(x^a-x)+\frac{C_*}{2}E_W(x^a-x)\right],
+\tag{ST20}
+\]
+where \(C_*=2\), or \(3/2\) on the smaller cube.
+Both chord debits depend on the differences of the radial width
+directions. The exact quadratic variance identity rewrites their
+weighted sums as sums over pairs of vertices with coefficients
+\(\omega_a\omega_b\) for \(a<b\).
+For a specific profile cell, the signed Hessian in (ST16) can give
+a sharper matrix in place of its Dirichlet bound.
+
+### Smooth physical width directions
+
+Put \(h(t)=g(\sqrt t)\) for a locally absolutely continuous \(g\).
+For \(D=(1-\rho)(2+\rho)\) and \(d=1-\rho^2\), the width-direction
+form satisfies
+\[
+  E_\rho(h)\le
+  \frac{2\sqrt\pi D^{3/2}}{d}
+       \int_0^\infty \left(x^2+\frac D8\right)|g'(x)|^2
+                                    e^{-\rho x^2}\,dx .
+\tag{ST21}
+\]
+The assertion is for finite right-hand side. With physical radial
+midpoint \(m=(\sqrt t+\sqrt s)/2\) and difference
+\(z=\sqrt t-\sqrt s\), the radial density including the Jacobian
+is
+\[
+ \frac4d\left(m^2-\frac{z^2}{4}\right)
+   e^{-2m^2/(1+\rho)-z^2/(2(1-\rho))},\qquad m\ge|z|/2 .
+\]
+Use Cauchy–Schwarz on the interval between \(m-z/2\) and \(m+z/2\).
+For any point \(x\) of this interval,
+\[
+ m^2\ge(1-\epsilon)x^2-(1/\epsilon-1)z^2/4,\qquad
+ \epsilon=(1-\rho)(2+\rho)/2 .
+\]
+Substitution replaces the exponential by
+\(e^{-\rho x^2-z^2/D}\).
+Drop the factor \(-z^2/4\) in the prefactor and integrate \(m^2\)
+over the enlarged \(m\)-interval \([x-|z|/2,x+|z|/2]\).
+This gives \(|z|(x^2+z^2/12)\). The second and fourth Gaussian
+moments in \(z\) yield (ST21).
+The first-harmonic kernel satisfies \(W/K_\rho^*\le1/e\), where
+\(K_\rho^*=d^{-1}e^{-(t+s)/d+a}\) is the upper density in \(E_\rho\).
+Indeed the ratio of the extracted kernel to \(K_\rho^*\) is
+\(a e^{-(1+K/4)a}\) with \(K\ge0\). The combined debit in (ST20)
+has order \(\sqrt{1-\rho}\) for directions with uniformly bounded
+right-hand seminorm in (ST21).
+
+A jump at \(T>0\) has a different limit. For
+\(h=1_{\{t\ge T\}}\), the squared width difference equals one
+when the midpoint \(m\) lies within \(|z|/2\) of \(\sqrt T\),
+subject to \(m\ge|z|/2\). Rescale \(z\) and \(m-\sqrt T\)
+by \(\sqrt{1-\rho}\) in the displayed density. Dominated
+convergence gives \(E_\rho(h)\to 4T e^{-T}\). For finitely many
+distinct jump locations \(T_i>0\) and jump sizes \(\delta_i\),
+the limit is \(4\sum_i T_i e^{-T_i}\delta_i^2\). Terms involving
+more than one jump have Gaussian tails in the rescaled difference
+variable. Subtracting a constant to enforce balance leaves
+the form unchanged.
+
+## Exclusion of the full triangle of three explicit radial laws
+
+Use the full convex hull of the two exact
+[earlier aligned obstructions](THREE_CELL_FINITE_AMPLITUDE_ALIGNED_OBSTRUCTION.md)
+and the [exact .995 radial law](three_cell_signed_two_mode_no_go_995.json).
+The distinguished width is
+\[
+ x=(1-v)((1-u)x^0+ux^1)+v x^2,\qquad 0\le u,v\le1 .
+\]
+The exact width directions are independent and the first and third
+profiles have radial label \(L^1\) distance between \(0.03307\)
+and \(0.03308\). For all profiles in the triangle, all ordinary
+planar angular realizations, and every
+\(\rho\in[783/800,393/400]=[.97875,.9825]\), the directed proof gives
+\[
+  S_\rho(T)-S_\rho(A) > 3.69\cdot10^{-7}.
+\tag{ST22}
+\]
+
+The three laws have a common refinement into 287 annuli.
+On each width rectangle, use the four physical profiles at
+its corners to bound the width-dependent GAC29 coefficient on
+each annular product. For a rate band \([l,r]\), let \(d=1-r^2\),
+and let \(\mu_i\) be the annular probabilities for
+\(\operatorname{Gamma}(3/2,d)\). With \(t_{i,+}\) the squared radial
+coordinate at the upper endpoint of cell \(i\), a nonnegative block
+floor at \(r\) on the full extracted harmonic is the product weight
+\[
+  \frac{\pi r d}{2}\,\mu_i\mu_j
+    \exp\left(-\frac{r K_{ij}}{2d}
+                   \sqrt{t_{i,+}t_{j,+}}\right).
+\]
+Use the common Gamma law within each panel, drop diagonal cells
+and cells with \(t_{i,+}>10d\), and multiply by the usual
+prefactor transport to \([l,r]\).
+For the uniform EP5 test, bound the two radial row integrals of
+\(\beta\sin\theta\) from below and \(\beta\cos\theta\) from above
+using the minimum width in each panel. The maximum width on
+the row gives its upper \(\tan\theta\) requirement.
+The replay proves EP5 on all active cells. The resulting floor
+keeps the complete shared cap loss for this product kernel.
+
+The signed width matrix uses (ST16) on the genuine two-dimensional
+parameter plane. In a width rectangle, the extrema of each
+\(p_i+p_j\) and \(p_i-p_j\) are attained at its physical vertices.
+This bounds the positive Hessian kernel from below using the largest
+width sum and the negative kernel from above using the smallest
+absolute width difference. For each fixed cosine \(z\), the radial
+kernel is
+\[
+  \frac{1}{1-r^2}
+       \exp\left(-q(r,z)(t+s)
+                  -\frac{rz}{1-r^2}(\sqrt t-\sqrt s)^2\right),
+ \qquad q(r,z)=\frac{1-rz}{1-r^2}.
+\]
+The derivative of \(q\) has numerator \(2r-z(1+r^2)\).
+It changes from negative to positive at most once.
+The maximum is at a rate endpoint, and the minimum is either an
+endpoint or the value \((1+\sqrt{1-z^2})/2\) at the critical
+point. Separation and diameter bounds on the last exponential
+leave elementary product integrals, including the unbounded tail.
+Thus an upper matrix for the negative Hessian is obtained by
+summing the upper negative terms and subtracting the lower
+positive terms as rank-one matrices. All three labels contribute.
+In the equal-pair scalar basis, the two spectator contributions
+have combined factor \(1/2\) relative to a single distinguished
+label speed. Off-diagonal radial cells are counted twice,
+and the aligned positive term is also retained on diagonal cells.
+Add the upper angular Hessian in (ST19), with coefficient \(3/2\),
+for the same full-kernel allocation.
+
+For a point in the rectangle, independently choose each of its
+two endpoints with probabilities given by its coordinates in
+that rectangle. The expectation of the four physical profile
+vectors is exactly the desired bilinear physical profile.
+Writing \(M\) for the resulting compensating width matrix, the
+Jensen debit is half the \(M\)-quadratic variance of that
+four-corner distribution. Conditional variance gives the bound
+\((H+V)/8\), where \(H\) is the maximum of zero and the two
+horizontal-edge \(M\) squares. For \(V\), take the maximum of
+zero and the three quadratic Bernstein coefficients of the
+\(M\) square of the interpolated vertical edge. This keeps the
+mixed entries and applies also when \(M\) is indefinite.
+The vertex lower bounds and these shape debits are then joined by
+the existing relative rate chord, using convex bounds on the
+\(L^1,L^2\) profile factors at the four width corners.
+
+The directed replay uses 775 exact polar heads and 60 rate-width
+rectangles. The smallest directed ordinary deficit is above
+\(3.6920785630\cdot10^{-7}\). At the rate \(0.9825\) the three
+vertices separately have independently aligned excess above
+\(5.01\cdot10^{-6}\), from their positive polar heads.
+The conclusion concerns this physically specified width triangle.
+It supplies a reusable certificate for width families rather than
+a uniform bound over all balanced width laws.
+
+[Directed triangle checker](check_three_cell_angular_profile_triangle.py)
+· [Two-width first-moment comparison](THREE_CELL_EQUAL_PAIR_ANGULAR_MOMENTS.md)
+· [Rate curvature and previous width-family checker](check_three_cell_angular_profile_family.py).
+
+~~~sh
+.venv/bin/python -Bu research/plurality-stability/check_three_cell_ep2_dirichlet_curvature.py
+.venv/bin/python -Bu research/plurality-stability/check_three_cell_angular_profile_triangle.py --jobs 8
+~~~

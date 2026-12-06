@@ -27214,6 +27214,76 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Retain the balanced reciprocal-row Gram of the four physical probes and use its inverse to charge the minimum diagonal norm for their actual shared label moments. A directed four-by-four order gives a signed comparison with diagonal (3,3,3,−.13). Exact Laguerre antiderivatives verify the attained witness.
 
+### PIS-THREE-CELL-D900-COMPLETE-CENTRAL-FIRST-RECTANGLE-23-25
+
+[The complete central D900 first-moment rectangle through .920](plurality-stability/THREE_CELL_D900_CENTRAL_PHASE_PRICE_0920.md)
+
+**Exact scope:** For every balanced measurable width profile with first physical head in [.172,.201]×[.166,.196], the aligned-arc gain relative to the simplex is strictly negative throughout [.892,.920]. All second-head and angular coordinates are included.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Six complete rational trees keep the true profile in a joint Gaussian support body and use the same common price residual. The new higher-sine trees join the earlier low-sine face. Four exterior trees join the inherited caps, vertical strip and halfspaces and exhaust all second heads. The left reserve and directed same-profile chord give the continuous band.
+
+### PIS-THREE-CELL-D900-CENTRAL-SHARED-PROFILE-JENSEN-0920
+
+[The .920 central head variance is paid by one shared profile mixture](plurality-stability/THREE_CELL_D900_WIDTH_GRAPH_OBSTRUCTION_0920.md)
+
+**Exact scope:** At .920, for differences of balanced width profiles the central ten-coordinate positive head quadratic is at most two thirds of the full positive polar energy. Averaging one finite mixture of the same profiles loses at least three halves of the head variance. Independently mixed head roofs do not receive that bound.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Verify the two-by-two reciprocal radial Gram inequality with exact rational arithmetic and compare the finite angular normalization masses. Polar Cauchy–Schwarz and the variance identity give WG2–WG3. The pointwise multiplication row also retains local width-law variance in ordinary radial interlacing.
+
+### PIS-THREE-CELL-D900-FOUR-PROBE-CENTRAL-WIDTH-REGION-19-20
+
+[An attained four-probe central width region throughout \[.892,.950\]](plurality-stability/THREE_CELL_D900_FOUR_PROBE_CENTRAL_0950.md)
+
+**Exact scope:** Every balanced width profile in the stated first and second physical boxes and fixed slanted four-probe head region has strict aligned-arc comparison on the entire band [.892,.950]. The larger radius .043 has uniform deficit above .0000575, and the .040 radius has deficit above .0003055. Exact width laws attain the region, including one in the slanted enlargement.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Fit signed radial and eighteen angular templates on one actual width profile at each of four pricing rates. Use the complete four-probe matrix, and pay the enlargement by the slack from the lower y_1 facet. The directed support, exact attained profiles and same-profile squared-rate chord verify the full interval.
+
+### PIS-THREE-CELL-EQUAL-PAIR-DIRICHLET-ANGULAR-INTERPOLATION
+
+[First-harmonic interpolation with a radial Dirichlet debit](plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md)
+
+**Exact scope:** The exact equal-pair gap minus (x−y)^2 is concave on [0,.4]^2. A smaller coefficient 3/4 works on [0,.36]^2. With a fixed positive angular allocation, the upper ordinary energy of a convex width mixture is bounded by the endpoint corrected energies plus the explicit radial Dirichlet variances. The smooth-direction bound and distinct jump limit have the stated separate scopes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Complete a square in the phase Hessian and use 200 directed Hessian cells for the saturated branch. Combine the two angular widths and radial variations using their exact chord formulas. Integrate the midpoint difference kernel to get the smooth estimate and the jump limit.
+
+### PIS-THREE-CELL-THREE-PROFILE-ANGULAR-TRIANGLE-783-800-393-400
+
+[All ordinary realizations of the three-profile width triangle near .98](plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md)
+
+**Exact scope:** For every radial width profile in the full affine triangle of the exact .9613, .963 and .995 laws, every ordinary planar partition is strictly suboptimal throughout [.97875,.9825], by more than 3.69e−7. The directions are independent and the proof covers all profile parameters.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Check the shared phase inequality on the full radial product allocation for each rate-width cell, then bound width interpolation by the common angular Dirichlet form and signed width Hessian. Replay 775 positive polar heads on 60 cells and use the relative rate chord for the whole band.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

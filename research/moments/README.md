@@ -1944,6 +1944,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Ordinary colorings of the affine adverse-profile family through .980 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md) |
 | Both physical D900 heads retained through .950 with coefficients .868 and .768 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md) |
 | A four-probe directional exclusion through .950 at arbitrary amplitudes | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md) |
+| The complete central D900 first-moment rectangle through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_CENTRAL_PHASE_PRICE_0920.md) |
+| The .920 central head variance is paid by one shared profile mixture | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_WIDTH_GRAPH_OBSTRUCTION_0920.md) |
+| An attained four-probe central width region throughout [.892,.950] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_FOUR_PROBE_CENTRAL_0950.md) |
+| First-harmonic interpolation with a radial Dirichlet debit | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md) |
+| All ordinary realizations of the three-profile width triangle near .98 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

@@ -351,4 +351,7 @@ approximately \(-.02450,-.01977,-.01554\) at \(.920,.950,.970\).
 The positive gamma kernel terms were integrated over the step
 panels. The solver reached its iteration limit on these trials,
 so the negative gains are values of feasible profiles and give
-no upper bound over the boxes.
+no upper bound over the boxes. The
+[complete higher-sine tree](THREE_CELL_D900_CENTRAL_PHASE_PRICE_0920.md#the-complete-higher-sine-face)
+subsequently closed both boxes by retaining their same-profile
+support and price constraints on every head subbox.

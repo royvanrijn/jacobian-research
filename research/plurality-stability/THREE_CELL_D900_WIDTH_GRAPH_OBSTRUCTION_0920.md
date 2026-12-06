@@ -132,3 +132,63 @@ augmented moment body remains open.
 
 The checker reads the adjacent
 [rational width law](three_cell_d900_width_graph_obstruction_0920.json).
+
+## Head variance and actual profile variance
+
+For the common .920 radial and angular price, let \(H\) map the
+balanced width and sine fields linearly to their ten head coordinates.
+Let \(Q\) be the positive head quadratic and \(K\) the full
+positive polar energy form. On differences of balanced width
+profiles,
+\[
+                    Q(Hf)\le\tfrac23\|f\|_K^2 .
+\tag{WG2}
+\]
+For the radial block, write \(\phi_{j,n}\) for the Laguerre coefficients
+of the two physical probes. The exact reciprocal spectral Gram
+\(C_{ij}=\sum_n\phi_{i,n}\phi_{j,n}/(.920)^{2n}\) gives
+\(b^{\mathsf T}C^{-1}b\le\|f\|_{K_0}^2\) for the radial head
+\(b\) of each label. The matrix \((2/3)C^{-1}-\Theta\) is
+positive definite by exact rational arithmetic.
+For the angular block, let \(D_m=K_m^{186}1\) and
+\(M_m=\langle 1,D_m\rangle\). Positivity and Cauchy–Schwarz
+for the finite polar head give
+\[
+  \frac{|\langle f,D_m\rangle|^2}{M_m}
+            \le\|f\|_{K_m^{186}}^2\le\|f\|_{K_m}^2.
+\]
+The two positive angular price coefficients are
+\((1-(.920)^2)M_m^+\) on the normalized sine means. Their exact
+upper-to-lower mass ratios give a coefficient below \(2/3\)
+in the corresponding polar forms. Summing proves (WG2).
+
+For a mixture of balanced profiles \(F_i\) with weights \(\lambda_i\),
+let \(F=\sum_i\lambda_i F_i\) denote the mixture of their polar feature
+fields. Bilinearity of the spectral form gives
+\[
+ \|F\|_K^2+\sum_i\lambda_i Q(HF_i)-Q(HF)
+    \le \sum_i\lambda_i\|F_i\|_K^2
+             -\tfrac12\sum_i\lambda_i Q(H(F_i-F)).
+\tag{WG3}
+\]
+Indeed the energy lost by averaging the feature fields is the
+variance in the \(K\) form, which dominates \(3/2\) times the
+variance of \(Q\) by (WG2). The bound uses a single mixture for
+the profiles and all head coordinates. It leaves no positive
+Jensen gain from the head on such a mixture.
+
+A local width law has a separate variance in the multiplication
+row of the residual. If a residual is \(D-B\), with \(D\) a
+multiplication row and \(B\) compact, ordinary radial interlacing
+retains the additional debit \(\int D\,\mathbb E|F-\bar F|^2\)
+over the residual evaluated at the mean field. The compact part
+converges to its value on the mean field. This accounts for a
+large loss in the finite high-sine test. A feasible numerical
+width law with separate positive head roofs and residual on the
+panel means gave upper-model value \(+.0002262\), with aligned
+interlacing value about \(-.13351\) for the same law. The omitted
+within-panel debit was about \(.12637\) and the additional
+head-roof excess about \(.00733\). These numerical values concern
+the specified finite model and law.
+
+[Exact head-energy check and central cover replay](check_three_cell_d900_central_head_cover_0920.py).
