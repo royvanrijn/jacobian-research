@@ -244,3 +244,202 @@ margins. The angular comparison at \(r_0\) uses the separate core replay.
 .venv/bin/python -Bu research/plurality-stability/check_three_cell_asymmetric_995_tail.py
 .venv/bin/python -Bu research/plurality-stability/check_three_cell_equal_width_reserve_995.py --annuli 105 --jobs 10
 ~~~
+
+
+## Three independent leading-width directions
+
+Write \(u_j\) for the fixture's decreasing survival endpoints and
+\(x_j\) for the leading width on \((u_{j+1},u_j]\), with zero-based
+indices. Let
+\[
+ J_1=[105,111),\qquad J_2=[111,120),\qquad J_3=[120,147).
+\]
+For \(j\in J_k\), split \((u_{j+1},u_j]\) into four equal
+intervals. Starting from the larger survival value, put \(h_k\)
+equal to
+\[
+ (-3,-1,1,3)\,\frac{x_{j+1}-x_{j-1}}{16}
+\]
+on the four successive intervals. Set \(h_k=0\) on other annuli.
+The three functions have disjoint support and zero mean on
+each original annulus. Each has absolute value below \(.000586\).
+
+For independent \(\lambda_k\in[0,30]\), write \(H=-\sum_k\lambda_k h_k\).
+Let \(g\) have zero Gaussian radial mean and satisfy
+\[
+ |g|+|H|/2\le \eta(t),\qquad
+ \eta=0,\ .212,\ .278\quad
+ \text{on }[0,L_1),[L_1,L_2),[L_2,\infty)\text{ respectively}.
+\]
+For every ordinary angular realization \(A\) of
+\[
+ (x+H,\ b-H/2+g,\ b-H/2-g),
+\]
+one has
+\[
+ S_\rho(T)-S_\rho(A)>30\cdot10^{-9}
+ \qquad(\rho\in[.994988,.9950016]).
+ \tag{TA10}
+\]
+The width law is balanced and remains in the simplex. Thus the
+leading width can move in three independent directions on the
+same tail that admits arbitrary spectator asymmetry.
+
+For the proof let \(U_\rho(p)\) be the aligned stability at the
+fixture widths and \(d_k=(h_k,-h_k/2,-h_k/2)\). We first prove
+\[
+ D U_\rho(p)[d_k]>3.5\cdot10^{-8}\qquad(k=1,2,3)                 \tag{TA11}
+\]
+throughout the band. Let \(B_i,C_i\) be the fixed centered arc
+indicators for \(p,p+d_k\). Their summed \(L^1(\gamma)\) distance
+is \(m_k=2\int |h_k|\,d\nu\), and they differ only at physical
+radius below two because \(L_2<2\). The rate derivative of the
+difference of the aligned stabilities is the sum of
+\(\langle C_i-B_i,\partial_\rho T_\rho(C_i+B_i)\rangle\).
+At physical point \(z\) with \(|z|<2\), the centered derivative
+of the log of the conditional Gaussian density is
+\[
+ \frac{z\cdot Z}{\sqrt{1-\rho^2}}+
+ \frac{\rho(2-|Z|^2)}{1-\rho^2},
+ \qquad Z\sim N(0,I_2).
+\]
+Subtract one from \(C_i+B_i\) in the score derivative and use its
+resulting bound one. The expected absolute log derivative is
+at most \(2\sqrt{2/\pi}/\sqrt{1-\rho^2}
++4\rho/(\mathrm e(1-\rho^2))<170\) on the band. Thus the
+aligned gain along \(d_k\) changes by at most
+\(170m_k |\rho-.995|\).
+
+Let \(l=.994988,u=.9950016\), \(d_r=1-r^2\), and abbreviate
+\[
+ \mathcal B(c,\alpha)=
+ \frac{d_l}{(1-\alpha)(1-u^2c^2/\alpha)}
+       \exp[-(1-\alpha)L_1/d_l].
+\]
+For \(c>0\) and \(u^2c^2<\alpha<1\) this bounds the integral
+of \(d_\rho^{-1}e^{-(t+s)/d_\rho}e^{2\rho c\sqrt{ts}/d_\rho}\)
+over \(t\ge L_1\), \(s\ge0\), by the split used in (TA4).
+Set \(M=.000586\). Along \(p+\theta d_k\) for
+\(0\le\theta\le1\), the cosine in the positive
+term of (TA2) is at most \(.52\) when either endpoint
+actually moves. For the leading label the sum of the two widths
+is at least \(.330-M\) and at most \(2(.356+M)<1\).
+For the spectators it is at least \(1-.356-M\) and at most one
+after taking the shorter of the sum and its complement from two.
+Therefore (TA2) gives an upper second derivative
+\(C=3M^2\mathcal B(.52,.36)<10^{-14}\). Here
+\((h_k(t)+h_k(s))^2\le 2M^2(1_{t\ge L_1}+1_{s\ge L_1})\)
+and the three squared velocities sum to \(3/2\) times this
+square. Taylor's inequality proves
+\[
+ D U_\rho(p)[d_k]\ge U_{.995}(p+d_k)-U_{.995}(p)
+                  -170m_k |\rho-.995|-C/2.
+\]
+The polar replay gives lower bounds \(6.9872\cdot10^{-8}\),
+\(4.3705\cdot10^{-8}\), and \(3.7058\cdot10^{-8}\) for these
+three differences after the charges. This proves (TA11).
+
+For the full width change in (TA10), the linear term for \(g\)
+vanishes by symmetry of the two spectator scores at the
+reference. The remaining linear term is at most
+\(-3.5\cdot10^{-8}\sum_k\lambda_k\) by (TA11).
+Along this change the spectator positive quadratic term is
+bounded by exactly the same tiered charge used for (TA9),
+because each spectator displacement is bounded by \(\eta(t)\).
+For the leading label, let \(\Lambda=\max_k\lambda_k\).
+Then \(|H|\le\Lambda M<.018\), the relevant width sums
+are at least \(.330-.018\) and at most \(2(.356+.018)<1\),
+and their kernel exponent coefficient is below \(.57\).
+The leading contribution after Taylor integration is at most
+\(\Lambda^2 M^2\mathcal B(.57,.45)<2.937\cdot10^{-15}\Lambda^2\).
+This is absorbed by the negative linear term, since
+\(\Lambda\le30\) and \(\Lambda\le\sum_k\lambda_k\).
+The core of the width profile is unchanged. Apply the same
+nonnegative angular loss comparison and rate join as in (TA9)
+to prove (TA10).
+
+For the forward choice \(p+d_1+d_2+d_3\), all original annulus
+means are preserved, and all width changes have size below
+\(.000586\). At \(\rho=.995\), its independently aligned excess
+lies between \(7.6575\cdot10^{-5}\) and \(7.6579\cdot10^{-5}\).
+In particular it exceeds the lower bound certified in the
+core-only replay. That lower certificate alone gives no
+comparison for this forward profile. The actual angular
+deficit of its ordinary realizations can exceed that bound.
+
+[Directed replay of the leading directions and the forward witness](check_three_cell_asymmetric_995_leading.py).
+
+~~~sh
+.venv/bin/python -Bu research/plurality-stability/check_three_cell_asymmetric_995_leading.py
+~~~
+
+
+### A wider band when the leading coefficient is at least ten
+
+For the width laws of (TA10) with all three \(\lambda_k\in[10,30]\),
+\[
+ S_\rho(T)-S_\rho(A)>5\cdot10^{-7}
+       \qquad(\rho\in[.99488,.995016]).
+ \tag{TA12}
+\]
+At \(\lambda_1=\lambda_2=\lambda_3=10\) and \(g=0\), the aligned
+excess is nevertheless greater than \(7.35\cdot10^{-6}\) on
+this entire band.
+
+Use the same reference profiles and write \(F_k(\rho)=
+U_\rho(p+d_k)-U_\rho(p)\). With \(d=1-\rho^2\), let \(L_1'\)
+and \(L_2'\) denote the first and second rate derivatives of the
+log conditional Gaussian density at fixed physical input \(z\) and
+fixed observation. For the standard conditional variable \(Z\),
+\[
+ L_1'=\frac{z\cdot Z}{\sqrt d}+\frac{\rho(2-|Z|^2)}d,\qquad
+ L_2'=-\frac{|z|^2}{d}+\frac{4\rho z\cdot Z}{d^{3/2}}
+     +\frac{(1+\rho^2)(2-|Z|^2)-2\rho^2|Z|^2}{d^2}.
+\]
+In this computation \(Z'=-z/\sqrt d+\rho Z/d\). Differentiate
+the conditional density twice, use \(C_i+B_i-1\) and the
+identity \(\mathbb E[(L_1')^2+L_2']=0\). For \(|z|\le2\) the
+absolute expectation is bounded by
+\[
+ \mathbb E|(L_1')^2+L_2'|
+ \le \frac8d+\frac{8\rho\sqrt{2/\pi}}{d^{3/2}}
+       +\frac{8\rho^2+4(1+\rho^2)/\mathrm e}{d^2}
+ <125000
+\]
+on the wider band. The two summands in \(L_1'\) have zero
+covariance by oddness, and \(\mathbb E|2-|Z|^2|=4/\mathrm e\).
+It follows that \(|F_k''|\le125000m_k\). Use the two directed
+polar heads at the new endpoints and subtract
+\(125000m_k(.995016-.99488)^2/8\) to bound \(F_k\) from below
+on the entire band. As before, (TA2) pays an upper second
+derivative along the width change. This gives
+\[
+ D U_\rho(p)[d_k]>
+ (1.4998,\ 1.2883,\ 2.0112)_k\,10^{-7}.
+\]
+The remaining leading quadratic coefficient is below
+\(4.186\cdot10^{-15}\). Subtract thirty times that coefficient
+from each directional bound, and multiply their sum by ten.
+This leaves a uniform improvement above \(4.799\cdot10^{-6}\).
+As in (TA9), the spectator cost is bounded over the entire
+band by the five radial rectangles, now below \(8.30\cdot10^{-8}\).
+Apply the angular comparisons (TA6) and (TA7) at the new
+endpoints, with \(K=15\), and the aligned excess chord with
+the wider endpoint heads and the simplex curvature bound 500.
+The two directed margins exceed \(5.5948\cdot10^{-7}\) and
+\(1.3863\cdot10^{-6}\), respectively.
+
+For the positive aligned excess at coefficient ten, use the
+four rate nodes \(.99488,.99494,.995,.995016\). At each node
+compute the lower polar head for the fixed witness.
+On each interval, the upper second derivative of the aligned
+excess is below 25000. Indeed the simplex second derivative
+is nonnegative, the total Hermite mass of the aligned
+indicators is one, and
+\(n(n-1)\rho^{n-2}\le (2/(\mathrm e\rho(1-\rho)))^2<25000\).
+Subtract \(25000(\Delta\rho)^2/8\) from the smaller endpoint
+head. This gives the stated positive excess on the entire band.
+
+~~~sh
+.venv/bin/python -Bu research/plurality-stability/check_three_cell_asymmetric_995_leading.py --wide
+~~~

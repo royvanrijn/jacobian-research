@@ -1954,6 +1954,12 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Width averaging removes exact radial repetition and equal-colour symmetry | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md) |
 | Inverse-radius affine fitting and paired forcing on an existing binary collar | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_AFFINE_TORQUE.md) |
 | A uniform common Hermite-head tube excludes actual maximizers through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_TRANSPORT_WINNER_TUBE_0920.md) |
+| Radial switching comparison for arbitrary permutations of a fixed palette | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FIXED_PALETTE_HIGH_RATE.md) |
+| Relative width comparison with localization away from the origin | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FIXED_PALETTE_HIGH_RATE.md) |
+| Three independent leading-width changes with spectator asymmetry near .995 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ASYMMETRIC_995_FAMILY.md) |
+| Energy-feasible shared Hermite heads can fail the transport stationarity test | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ENERGY_TRANSPORT_TEST.md) |
+| Short-cut force transport gives a long binary collar with smaller support | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_FORCE_TRANSPORT_171.md) |
+| Unrestricted balanced three-cell near-one interval with width 10^(-342)/2 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_FORCE_TRANSPORT_171.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
