@@ -2,7 +2,7 @@
 from fractions import Fraction as Q
 import argparse
 from concurrent.futures import ProcessPoolExecutor
-from itertools import chain
+from itertools import chain, product
 from flint import ctx
 from check_three_cell_d900_exterior_0892 import INPUT, RIGHT, ancestor
 from check_three_cell_d900_corner_head_support import clip
@@ -74,6 +74,22 @@ def main():
             assert leaves and max(leaves)<-Q(left)
             joined=verify_d900_piecewise_chord(Q(left),Q(right))
             print(name,"left reserve",left,"right requirement",right,
+                  "normalized surplus",float(joined),flush=True)
+
+        # Recipe 121 is valid on the entire first-head rectangle. Its
+        # exact Gaussian intercept was already evaluated above.
+        assert data["recipes"][121]==["raw",47] and bank[121][1]>=0
+        for name,xl,yl,left,right in (
+            ("single price on the full ray rectangle",".208",".106",
+             ".000607",".000300"),
+            ("single price on the upper-right ray corner",".227",".124",
+             ".001030",".000100"),
+        ):
+            corners=tuple(product((Q(xl),Q(".229")),(Q(yl),Q(".125"))))
+            value=upper(121,corners)
+            assert value<-Q(left)
+            joined=verify_d900_piecewise_chord(Q(left),Q(right))
+            print(name,"directed upper",float(value),"right requirement",right,
                   "normalized surplus",float(joined),flush=True)
 
 if __name__=="__main__":

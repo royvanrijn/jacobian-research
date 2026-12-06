@@ -26486,6 +26486,34 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Directed Gaussian prices and inverse-Gram angular estimates bound the convex quadratic on both boxes. A Cauchy--Schwarz bound in the exact residual quadratic bounds the ellipsoid. Reuse the clipped .892 reserve and the same-profile squared-rate chord for the interval.
 
+### PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920
+
+[A single .892 price strengthens the whole D900 ray join](plurality-stability/THREE_CELL_D900_RECENTER_0920.md)
+
+**Exact scope:** The first physical head in [.208,.229] times [.106,.125] has .892 aligned-arc deficit at least .000607, with a sufficient .920 deficit .000300. On [.227,.229] times [.124,.125] the respective values are .001030 and .000100.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Replay raw .892 recipe 47 and maximize its convex quadratic at the rectangle vertices. Apply the established piecewise squared-rate chord to the same width profile.
+
+### PIS-THREE-CELL-GLOBAL-FIRST-HARMONIC-EXACT-BLOCK-PRICE
+
+[Exact block prices for the common-label first harmonic](plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md)
+
+**Exact scope:** The exact shared first-harmonic loss of every finite-panel width profile equals the supremum of its block prices. Every fixed block price gives a pointwise width-triangle lower bound on the same angular loss for all measurable profiles, including boundary widths.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use the exact closing-triple cap support and the matrix fidelity variational identity. Sion minimax applies to the compact Gram domains and the convex positive definite price domain. A common scaling gives the product dual, and a tangent to the squared cap mean gives a price under the same pointwise width maximum.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

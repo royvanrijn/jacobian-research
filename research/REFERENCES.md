@@ -10,7 +10,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 
 ## Classical background and novelty limits
 
-253 scoped comparisons name 604 DAG nodes, including 187 of 6087 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+253 scoped comparisons name 604 DAG nodes, including 187 of 6089 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -1444,7 +1444,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [On four-sheeted polynomial mappings of C2. II. The general case](https://doi.org/10.1070/IM2000v064n01ABEH000273) | paper | source_read | [jacobian/monodromy-theory/sources/domrina-four-sheeted-general-2000.pdf](jacobian/monodromy-theory/sources/domrina-four-sheeted-general-2000.pdf) :: Introduction unnumbered main theorem,p1; generic fibre degree definition; PartII allremainingcases; proof concludesp32 | 1 uses; EXT-DOMRINA-GENERAL-FOUR-SHEET |
 | [On Galois extensions of a maximal cyclotomic field](https://www.mathnet.ru/eng/im1682) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-ABC-BELYI-THREE-POINT-DESCENT |
 | [On Galois extensions with prescribed decomposition groups](https://arxiv.org/pdf/1911.08742v3) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-DICKSON-LOCALLY-CYCLIC-AFFINE-GALOIS-EXACT-COUNT, ARITH-DICKSON-PRESCRIBED-NONSPLIT-GLOBAL-EXACT-DISCRIMINANTS-COUNT, ARITH-DICKSON-TAME-DIHEDRAL-FIXED-BASE-AND-ROOT-DISCRIMINANT-LIMIT, GAP-ARITH-DICKSON-PRESCRIBED-NONSPLIT-LOCAL-GLOBAL-REALIZATION |
-| [On general minimax theorems](https://doi.org/10.2140/pjm.1958.8.171) | paper | source_read | not retained; citation/application boundary recorded | 1 uses;  |
+| [On general minimax theorems](https://doi.org/10.2140/pjm.1958.8.171) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; PIS-THREE-CELL-GLOBAL-FIRST-HARMONIC-EXACT-BLOCK-PRICE |
 | [On germs of mappings C^2 → C^2](https://www.math.univ-toulouse.fr/~orevkov/k-en.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; DIX-SMOOTH-RAMIFICATION-MONOMIAL-BRANCH-DEGREE, DIX-SMOOTH-RAMIFICATION-MULTIPLICITY-TWO-NORMAL-FORM |
 | [On Goren–Oort stratification for quaternionic Shimura varieties](https://arxiv.org/html/1308.0790v2#S5.SS1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-RM-SPLIT-GOREN-OORT-DEGREE |
 | [On higher congruences between automorphic forms](https://arxiv.org/abs/1302.2381) | paper | source_read | [arithmetic/sources/berger-klosin-kramer-higher-congruences-2014.pdf](arithmetic/sources/berger-klosin-kramer-higher-congruences-2014.pdf) :: Proposition 4.3 and Example 5.3, comparison with the sum of pairwise depths | 1 uses; ARITH-ABC-FREY-SIGNED-CONGRUENCE-TANGENT-PARTITIONS |

@@ -309,6 +309,69 @@ at every feasible amplitude. For a localized version, replace
 \(h_\rho\) by its restriction to any measurable radial set in
 (GAC3)--(GAC7). There is no stationarity or angular-shape hypothesis.
 
+### Exact block prices for the shared first harmonic
+
+For a width profile constant on finitely many radial panels with
+positive weights \(\mu_j=\int_{E_j}w\,d\nu\), put \(a^j=a(p|_{E_j})\).
+Use the exact cap supports \(s_{a^j}\) in
+[(AM1)](THREE_CELL_EXACT_ANGULAR_MOMENT_ENVELOPE.md#exact-support-functions-for-closing-triples).
+For matrices \(X_j\succ0\) on the centered label plane set
+\[
+  C(X)=\sum_j\mu_j s_{a^j}(X_j),\qquad
+  d(X)=\lambda_{\max}\!\left(\sum_j\mu_j X_j^{-1}\right).
+\]
+The shared harmonic loss in (GAC5) satisfies
+\[
+  \mathfrak D_w(p)
+  =\sum_i A_i^2-\inf_{X_j\succ0} C(X)d(X).
+  \tag{GAC5d}
+\]
+The cap support formula also holds with zero widths.
+
+To prove this, use the fidelity form of (GAC5). Its unsquared
+maximum \(M\) is over one common \(B\succeq0\) with
+\(\operatorname{tr}B=1\) and one \(C_j\in\mathcal G_{a^j}\) per panel.
+The matrix variational identity gives
+\[
+  2M=\sup_{B,(C_j)}\inf_{(X_j\succ0)}
+      \sum_j\mu_j\left[\operatorname{tr}(X_j C_j)
+                       +\operatorname{tr}(X_j^{-1}B)\right].
+\]
+The supremum side is compact and convex and the expression is
+continuous and affine in those variables. It is continuous and
+convex on the product of positive definite cones. For the inverse
+term, the identity
+\(v^{\mathsf T}X^{-1}v=\sup_z(2v\cdot z-z^{\mathsf T}Xz)\)
+gives convexity and the trace with \(B\succeq0\) is a nonnegative
+sum of such terms.
+[Sion's one-compact-set minimax corollary](https://msp.org/pjm/1958/8-1/pjm-v8-n1-p14-p.pdf)
+interchanges the two optimizations. The supremum over the \(C_j\)
+now gives \(C(X)\) and the supremum over the common \(B\) gives
+\(d(X)\). Replacing all \(X_j\) by \(zX_j\), \(z>0\), minimizes
+\(zC(X)+d(X)/z\) to \(2\sqrt{C(X)d(X)}\), with a limiting
+interpretation when the product vanishes. This yields (GAC5d).
+
+A fixed block matrix field \(X\) from this optimization gives a
+pointwise price valid for **every** measurable width profile. Let
+\(b\in\mathbb R^3\) and extend \(X_j\) as a constant on \(E_j\).
+The tangent inequality \(\sum A_i^2\ge 2b\cdot A-|b|^2\)
+and (GAC5a) with the exact cap support give
+\[
+ \mathfrak D_w(p)\ \ge\
+ -|b|^2+\int w(t)
+       \big[2b\cdot a(p(t))-d(X)s_{a(p(t))}(X(t))\big]\,d\nu(t).
+ \tag{GAC5e}
+\]
+At a finite-panel reference choose \(b=A\). The supremum of
+these prices over \(X\) then recovers the exact shared first-harmonic
+loss at that profile. For other widths the same fixed price stays
+valid, including on the boundary of the width triangle. This allows
+the angular charge to enter a priced radial comparison inside
+the same pointwise width maximum, when its kernel share has been
+allocated to the first harmonic. A strict upper bound on the resulting
+combined radial and angular price for a complete head region still
+needs to be verified.
+
 ## First angular loss from radial block moments
 
 The full rank-one optimization in (GAC5) can be bounded using

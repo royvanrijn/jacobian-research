@@ -41251,7 +41251,7 @@
           "verification_note": "Clip the established .892 atlas to each first rectangle. Replay the five respective recipes from exact raw packets, then maximize each convex price over the clipped vertices.",
           "state": "proved",
           "checker": "plurality-stability/check_three_cell_d900_clipped_left_0892.py",
-          "artifact_hash": "sha256:792b7dba6cf30cf3ffa21dcf22e16720f0c682c7ef00ee8826ab8cdeb91ed0a3",
+          "artifact_hash": "sha256:67b33e5ba16a8e134f76ac84f4b43fd5941f415642bcf7f84f4f97ff89acdefe",
           "evidence": [
             "plurality-stability/three_cell_d900_exterior_0892.json.xz",
             "plurality-stability/check_three_cell_d900_exterior_0892.py",
@@ -41603,7 +41603,7 @@
           "verification_note": "Clip the established .892 atlas to each smaller polygon and replay its exact retained Gaussian price packets. The existing piecewise squared-rate curvature pays each stated conditional join.",
           "state": "proved",
           "checker": "plurality-stability/check_three_cell_d900_clipped_left_0892.py",
-          "artifact_hash": "sha256:792b7dba6cf30cf3ffa21dcf22e16720f0c682c7ef00ee8826ab8cdeb91ed0a3",
+          "artifact_hash": "sha256:67b33e5ba16a8e134f76ac84f4b43fd5941f415642bcf7f84f4f97ff89acdefe",
           "evidence": [
             "plurality-stability/three_cell_d900_exterior_0892.json.xz",
             "plurality-stability/check_three_cell_scaled_hermite_chord.py"
@@ -41709,6 +41709,63 @@
               "domain": "The two stated low-ray boxes and the stated phase ellipsoid."
             }
           ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920",
+          "title": "A single .892 price strengthens the whole D900 ray join",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
+          "scope": "The first physical head in [.208,.229] times [.106,.125] has .892 aligned-arc deficit at least .000607, with a sufficient .920 deficit .000300. On [.227,.229] times [.124,.125] the respective values are .001030 and .000100.",
+          "verification_note": "Replay raw .892 recipe 47 and maximize its convex quadratic at the rectangle vertices. Apply the established piecewise squared-rate chord to the same width profile.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_clipped_left_0892.py",
+          "artifact_hash": "sha256:67b33e5ba16a8e134f76ac84f4b43fd5941f415642bcf7f84f4f97ff89acdefe",
+          "evidence": [
+            "plurality-stability/three_cell_d900_exterior_0892.json.xz",
+            "plurality-stability/check_three_cell_scaled_hermite_chord.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_clipped_left_0892.py ray --workers 4"
+          ],
+          "bounds": [
+            {
+              "quantity": "Simplex aligned-arc deficit at rate .892",
+              "sense": "lower",
+              "expression": "607/1000000",
+              "domain": "The complete first-head ray rectangle."
+            },
+            {
+              "quantity": "Sufficient .920 deficit for a strict same-profile comparison on [.892,.920]",
+              "sense": "lower",
+              "expression": "3/10000",
+              "domain": "The complete first-head ray rectangle."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-GLOBAL-FIRST-HARMONIC-EXACT-BLOCK-PRICE",
+          "title": "Exact block prices for the common-label first harmonic",
+          "canonical_source": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
+          "scope": "The exact shared first-harmonic loss of every finite-panel width profile equals the supremum of its block prices. Every fixed block price gives a pointwise width-triangle lower bound on the same angular loss for all measurable profiles, including boundary widths.",
+          "verification_note": "Use the exact closing-triple cap support and the matrix fidelity variational identity. Sion minimax applies to the compact Gram domains and the convex positive definite price domain. A common scaling gives the product dual, and a tangent to the squared cap mean gives a price under the same pointwise width maximum.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "plurality-stability/THREE_CELL_EXACT_ANGULAR_MOMENT_ENVELOPE.md"
+          ],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": []
         }
       ],
       "open_questions": [
@@ -358901,7 +358958,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-            "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
+            "sha256": "e24097333cc5933181e24aec24c6918795a86258cbc6e3f9ee1ad6430a69b3cd",
             "locator": "GAC1-GAC13: exact shared-radius angular loss and a global hierarchy with uniform all-amplitude error; final sign remains open"
           },
           {
@@ -359456,7 +359513,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-            "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
+            "sha256": "e24097333cc5933181e24aec24c6918795a86258cbc6e3f9ee1ad6430a69b3cd",
             "locator": "GAC7. First- and second-harmonic bounds on aligned-arc obstructions"
           },
           {
@@ -359476,7 +359533,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-            "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
+            "sha256": "e24097333cc5933181e24aec24c6918795a86258cbc6e3f9ee1ad6430a69b3cd",
             "locator": "GAC8. Optimized monotone angular remainder"
           },
           {
@@ -359981,7 +360038,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-            "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
+            "sha256": "e24097333cc5933181e24aec24c6918795a86258cbc6e3f9ee1ad6430a69b3cd",
             "locator": "Exact first-mode pairing on a wider mass cube, GAC24–GAC25"
           },
           {
@@ -363621,7 +363678,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-            "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
+            "sha256": "e24097333cc5933181e24aec24c6918795a86258cbc6e3f9ee1ad6430a69b3cd",
             "locator": "GAC6. Positive polar features with an explicit compatibility hierarchy; Priced support on a distant moment body"
           },
           {
@@ -363636,7 +363693,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-            "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
+            "sha256": "e24097333cc5933181e24aec24c6918795a86258cbc6e3f9ee1ad6430a69b3cd",
             "locator": "A wider radial weight and the two retained shell profiles; Retaining two positive mode deficits near equal widths"
           },
           {
@@ -365366,7 +365423,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-            "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
+            "sha256": "e24097333cc5933181e24aec24c6918795a86258cbc6e3f9ee1ad6430a69b3cd",
             "locator": "Exact first-mode pairing on a wider mass cube, GAC24–GAC25"
           },
           {
@@ -576230,7 +576287,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-          "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
+          "sha256": "e24097333cc5933181e24aec24c6918795a86258cbc6e3f9ee1ad6430a69b3cd",
           "locator": "GAC1-GAC9: shared rank-one loss, realizable cap supports, exact disk optimization, strict three-type loss and robust all-amplitude extension"
         },
         "dependency_coverage": "partial"
@@ -576245,7 +576302,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-          "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
+          "sha256": "e24097333cc5933181e24aec24c6918795a86258cbc6e3f9ee1ad6430a69b3cd",
           "locator": "GAC10-GAC13 and GAC5: global two-field envelope, uniform all-profile remainder estimate and finite angular slice complexity"
         },
         "dependency_coverage": "partial"
@@ -593339,7 +593396,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-          "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
+          "sha256": "e24097333cc5933181e24aec24c6918795a86258cbc6e3f9ee1ad6430a69b3cd",
           "locator": "GAC6. Positive polar features with an explicit compatibility hierarchy; Priced support on a distant moment body"
         }
       },
@@ -593355,7 +593412,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-          "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
+          "sha256": "e24097333cc5933181e24aec24c6918795a86258cbc6e3f9ee1ad6430a69b3cd",
           "locator": "GAC7. First- and second-harmonic bounds on aligned-arc obstructions"
         }
       },
@@ -593502,7 +593559,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-          "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
+          "sha256": "e24097333cc5933181e24aec24c6918795a86258cbc6e3f9ee1ad6430a69b3cd",
           "locator": "GAC8. Optimized monotone angular remainder"
         }
       },
@@ -593517,7 +593574,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-          "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
+          "sha256": "e24097333cc5933181e24aec24c6918795a86258cbc6e3f9ee1ad6430a69b3cd",
           "locator": "A wider radial weight and the two retained shell profiles; Retaining two positive mode deficits near equal widths"
         }
       },
@@ -600137,7 +600194,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-          "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
+          "sha256": "e24097333cc5933181e24aec24c6918795a86258cbc6e3f9ee1ad6430a69b3cd",
           "locator": "Exact first-mode pairing on a wider mass cube, GAC24–GAC25"
         }
       },
@@ -604765,7 +604822,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-          "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
+          "sha256": "e24097333cc5933181e24aec24c6918795a86258cbc6e3f9ee1ad6430a69b3cd",
           "locator": "GAC26–GAC27, covariance and one-cut replay for both retained obstructions"
         }
       },
@@ -604915,7 +604972,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-          "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
+          "sha256": "e24097333cc5933181e24aec24c6918795a86258cbc6e3f9ee1ad6430a69b3cd",
           "locator": "GAC28--GAC30 and the common radial block budget"
         }
       },
@@ -604930,7 +604987,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-          "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
+          "sha256": "e24097333cc5933181e24aec24c6918795a86258cbc6e3f9ee1ad6430a69b3cd",
           "locator": "Continuous comparison of the two stored adverse width profiles and the L1 neighborhoods"
         }
       },
@@ -605154,7 +605211,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "5351adbe1980e569ffec5d189edec506eb559abf5f6d2be1dde8272c1cbbff72",
+          "sha256": "70786028eb6035485a210810d3def5aaeb202e3667b7a1c6202f1849bd4ff6e1",
           "locator": "Continuous regional comparison and directed replay"
         }
       },
@@ -605536,7 +605593,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "5351adbe1980e569ffec5d189edec506eb559abf5f6d2be1dde8272c1cbbff72",
+          "sha256": "70786028eb6035485a210810d3def5aaeb202e3667b7a1c6202f1849bd4ff6e1",
           "locator": "Clipped left reserves for the full first rectangles"
         }
       },
@@ -605748,7 +605805,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "5351adbe1980e569ffec5d189edec506eb559abf5f6d2be1dde8272c1cbbff72",
+          "sha256": "70786028eb6035485a210810d3def5aaeb202e3667b7a1c6202f1849bd4ff6e1",
           "locator": "Clipped left reserves and the two subrectangle joins"
         }
       },
@@ -605798,6 +605855,36 @@
           "path": "plurality-stability/THREE_CELL_D900_POSITIVE_CORNER_0920.md",
           "sha256": "b910fcbc7f92256e500e25573c5b7d8aaded3418e98814a50ee0a7279fe2e1d8",
           "locator": "Directed comparison and complete phase boxes and ellipsoid"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920",
+        "premises": [
+          "PIS-THREE-CELL-D900-RAY-LOCAL-LEFT-CHORD-0892-0920",
+          "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
+          "sha256": "70786028eb6035485a210810d3def5aaeb202e3667b7a1c6202f1849bd4ff6e1",
+          "locator": "A single .892 price strengthens the whole ray join"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-GLOBAL-FIRST-HARMONIC-EXACT-BLOCK-PRICE",
+        "premises": [
+          "PIS-THREE-CELL-EXACT-FIRST-ANGULAR-MOMENT-ENVELOPE",
+          "PIS-THREE-CELL-GLOBAL-FIRST-MOMENT-COMPATIBILITY"
+        ],
+        "conclusion": "PIS-THREE-CELL-GLOBAL-FIRST-HARMONIC-EXACT-BLOCK-PRICE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
+          "sha256": "e24097333cc5933181e24aec24c6918795a86258cbc6e3f9ee1ad6430a69b3cd",
+          "locator": "Exact block prices for the shared first harmonic"
         }
       }
     ],
@@ -699807,6 +699894,15 @@
               "locator": "What convexification could prevent",
               "role": "mathematical_input",
               "application_locator": "One-compact-space corollary, p. 174"
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
+              "locator": "Exact block prices for the shared first harmonic",
+              "role": "mathematical_input",
+              "application_locator": "One-compact-space corollary, p. 174",
+              "nodes": [
+                "PIS-THREE-CELL-GLOBAL-FIRST-HARMONIC-EXACT-BLOCK-PRICE"
+              ]
             }
           ]
         },
@@ -931810,7 +931906,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
-          "sha256": "6761383075f044bcc3da95c3da9f6f000ce6138976b3e10c00da8d0a8d3f470b",
+          "sha256": "e24097333cc5933181e24aec24c6918795a86258cbc6e3f9ee1ad6430a69b3cd",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-GLOBAL-FIRST-MOMENT-COMPATIBILITY",
@@ -976751,7 +976847,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "5351adbe1980e569ffec5d189edec506eb559abf5f6d2be1dde8272c1cbbff72",
+          "sha256": "70786028eb6035485a210810d3def5aaeb202e3667b7a1c6202f1849bd4ff6e1",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-D900-RECENTERED-RAY-BALANCED-BAND-23-25"
@@ -977657,7 +977753,7 @@
         },
         {
           "path": "plurality-stability/check_three_cell_d900_clipped_left_0892.py",
-          "sha256": "792b7dba6cf30cf3ffa21dcf22e16720f0c682c7ef00ee8826ab8cdeb91ed0a3",
+          "sha256": "67b33e5ba16a8e134f76ac84f4b43fd5941f415642bcf7f84f4f97ff89acdefe",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-D900-CLIPPED-LEFT-RESERVES-0892"

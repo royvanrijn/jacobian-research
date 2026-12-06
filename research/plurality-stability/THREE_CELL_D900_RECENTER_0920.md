@@ -211,3 +211,23 @@ price table above.
 The [positive-ray corner comparison](THREE_CELL_D900_POSITIVE_CORNER_0920.md)
 closes two phase boxes and one phase ellipsoid in the low positive-ray slice,
 using the stronger clipped left reserve on the upper-left first-head corner.
+
+## A single .892 price strengthens the whole ray join
+
+The original \(.892\) atlas used price recipe 121 on some leaves.
+That recipe comes from raw price 47 and applies on the entire
+first-head ray rectangle. The original price inequality bounds the
+aligned-arc gain at every head in the rectangle.
+The outside quadratic has a nonnegative coefficient, so its
+maximum on either rectangle is at a vertex. The same directed
+intercept serves all the vertices in both rows.
+
+| First physical head at .920 | Directed \(.892\) gain upper | Sufficient \(.920\) deficit | Normalized chord surplus |
+| --- | ---: | ---: | ---: |
+| \([.208,.229]\times[.106,.125]\) | \(-.00060704205\) | \(.000300\) | \(>1.0777\cdot10^{-5}\) |
+| \([.227,.229]\times[.124,.125]\) | \(-.00103135921\) | \(.000100\) | \(>3.0024\cdot10^{-6}\) |
+
+The chord uses the rounded left reserves \(.000607\) and
+\(.001030\), respectively. The previous conditions remain sufficient.
+The new right reserves are still obligations on the unresolved region.
+The existing clipped-left replay checks both rows.
