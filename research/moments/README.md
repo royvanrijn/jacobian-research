@@ -1919,6 +1919,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Complete vertical strip in the central D900 rectangle | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_CENTRAL_SHARED_CAPS_0920.md) |
 | Attained obstruction to the full oriented central price hull | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_CENTRAL_SHARED_CAPS_0920.md) |
 | Five-point consistency separates a balanced metric and Gram relaxation | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PAIR_KERNEL_ONE_HOT_OBSTRUCTION.md) |
+| A recentered D900 ellipsoid in the central .920 rectangle | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_CENTRAL_RECENTERED_PRICE_0920.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

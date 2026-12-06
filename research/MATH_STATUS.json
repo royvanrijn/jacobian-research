@@ -42516,6 +42516,39 @@
               "domain": "Every ordinary three-cell realization of the retained 158-annulus profile at rho=.995."
             }
           ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-CENTRAL-RECENTERED-HEAD-ELLIPSOID-23-25",
+          "title": "A recentered D900 ellipsoid in the central .920 rectangle",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_CENTRAL_RECENTERED_PRICE_0920.md",
+          "scope": "Every balanced width profile in the first physical rectangle [.172,.201] times [.166,.196] whose ten-coordinate physical and sine head lies in the stated fixed-Q ball of radius .0108 is strictly suboptimal throughout [.892,.920]. All other angular and radial degrees are allowed. The previously retained pressure-law head is strictly in this new region.",
+          "verification_note": "Recenter the radial and 18 angular tests and reprice the common pointwise width-triangle intercept with directed arithmetic. The first-rectangle y1 lower bound sharpens the gradient dual norm. A rational ellipsoid enclosure and the same-profile chord pay the entire correlation band.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_central_recentered_price_0920.py",
+          "artifact_hash": "sha256:c891435170765f430dd575fdf51b0477eaf15166a78eec7f9951d62b427cda6b",
+          "evidence": [
+            "plurality-stability/three_cell_d900_central_recentered_price_0920.json.xz",
+            "plurality-stability/three_cell_d900_central_template_hull_0920.json",
+            "plurality-stability/three_cell_d900_two_phase_west_head_0920.json",
+            "plurality-stability/check_three_cell_d900_angular_variance_0920.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_central_recentered_price_0920.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Gain upper at .920 in the recentered central head ellipsoid",
+              "sense": "upper",
+              "expression": "-259/1000000",
+              "domain": "Central first physical rectangle with the stated ten-coordinate head quadratic at most (.0108)^2."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -607037,6 +607070,24 @@
           "sha256": "347e4a0c2b6beca68eaae102b231bdc098b4c468818722bb990c77624f794e0a",
           "locator": "OH1–OH8, finite obstruction and integrated angular box penalty"
         }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-CENTRAL-RECENTERED-HEAD-ELLIPSOID-23-25",
+        "premises": [
+          "PIS-THREE-CELL-D900-WEST-FULL-JOINT-REGION-BAND-23-25",
+          "PIS-THREE-CELL-D900-CENTRAL-TWO-HARMONIC-TRANSPORT-23-25",
+          "PIS-THREE-CELL-D900-CLIPPED-LEFT-RESERVES-0892",
+          "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25",
+          "PIS-THREE-CELL-D900-CENTRAL-FROZEN-TEMPLATE-HULL-OBSTRUCTION-0920"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-CENTRAL-RECENTERED-HEAD-ELLIPSOID-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_CENTRAL_RECENTERED_PRICE_0920.md",
+          "sha256": "ff2ca3a34d9441e78c8629cae0bdba873eb41e04d47c0048303594c57ac5e00b",
+          "locator": "Fresh pointwise price, full head ellipsoid and same-profile correlation join"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -980617,6 +980668,69 @@
           ],
           "statements": [],
           "explanation": "Complete adjacent caps with conditioned angular roofs"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_D900_CENTRAL_RECENTERED_PRICE_0920.md",
+          "sha256": "ff2ca3a34d9441e78c8629cae0bdba873eb41e04d47c0048303594c57ac5e00b",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-D900-CENTRAL-RECENTERED-HEAD-ELLIPSOID-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-WEST-FULL-JOINT-REGION-BAND-23-25",
+            "PIS-THREE-CELL-D900-CENTRAL-TWO-HARMONIC-TRANSPORT-23-25",
+            "PIS-THREE-CELL-D900-CLIPPED-LEFT-RESERVES-0892",
+            "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25",
+            "PIS-THREE-CELL-D900-CENTRAL-FROZEN-TEMPLATE-HULL-OBSTRUCTION-0920"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Fresh pointwise price, full head ellipsoid and same-profile correlation join"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_central_recentered_price_0920.py",
+          "sha256": "c891435170765f430dd575fdf51b0477eaf15166a78eec7f9951d62b427cda6b",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-CENTRAL-RECENTERED-HEAD-ELLIPSOID-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-WEST-FULL-JOINT-REGION-BAND-23-25",
+            "PIS-THREE-CELL-D900-CENTRAL-TWO-HARMONIC-TRANSPORT-23-25",
+            "PIS-THREE-CELL-D900-CLIPPED-LEFT-RESERVES-0892",
+            "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25",
+            "PIS-THREE-CELL-D900-CENTRAL-FROZEN-TEMPLATE-HULL-OBSTRUCTION-0920"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Fresh pointwise price, full head ellipsoid and same-profile correlation join"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_central_recentered_price_0920.json.xz",
+          "sha256": "0216e42f72df517c5684eed1e61389db7e408dffec860dc7c70777b088bd206d",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-CENTRAL-RECENTERED-HEAD-ELLIPSOID-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-WEST-FULL-JOINT-REGION-BAND-23-25",
+            "PIS-THREE-CELL-D900-CENTRAL-TWO-HARMONIC-TRANSPORT-23-25",
+            "PIS-THREE-CELL-D900-CLIPPED-LEFT-RESERVES-0892",
+            "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25",
+            "PIS-THREE-CELL-D900-CENTRAL-FROZEN-TEMPLATE-HULL-OBSTRUCTION-0920"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Fresh pointwise price, full head ellipsoid and same-profile correlation join"
         }
       ]
     },

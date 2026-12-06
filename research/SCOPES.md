@@ -26864,6 +26864,20 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** The rotation average of three Bernoulli Gram kernels produces a fractional cut-cone metric and obeys the integer clique counts. A pointwise at-most-three-label argument proves the five-point constraint. Positive angular box deficits and exact radial pool quadrature yield the directed integrated debit.
 
+### PIS-THREE-CELL-D900-CENTRAL-RECENTERED-HEAD-ELLIPSOID-23-25
+
+[A recentered D900 ellipsoid in the central .920 rectangle](plurality-stability/THREE_CELL_D900_CENTRAL_RECENTERED_PRICE_0920.md)
+
+**Exact scope:** Every balanced width profile in the first physical rectangle [.172,.201] times [.166,.196] whose ten-coordinate physical and sine head lies in the stated fixed-Q ball of radius .0108 is strictly suboptimal throughout [.892,.920]. All other angular and radial degrees are allowed. The previously retained pressure-law head is strictly in this new region.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Recenter the radial and 18 angular tests and reprice the common pointwise width-triangle intercept with directed arithmetic. The first-rectangle y1 lower bound sharpens the gradient dual norm. A rational ellipsoid enclosure and the same-profile chord pay the entire correlation band.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
