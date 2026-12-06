@@ -461,3 +461,190 @@ first width \(6442446649/6442450944\) on
 (OG6). For \(R=\sqrt d/4\) with the stated restriction on \(q\),
 the three terms of \(A\) are bounded by \(1/5000,1/100,1/8\).
 This gives the bound \(7/2\), strictly below \(\log34\).
+
+## Annular price-quantile exclusion past the width hulls
+
+Let \(\rho\in[.91999,.92001]\). Work in the dimension-reduced plane
+with radial coordinate \(t=|x|^2/2\), radial law \(d\nu(t)=e^{-t}dt\) and
+normalized angle. Write \(p_i(t)\) for the circular width and
+\(a_i(t)=\int e^{i\theta} f_i(t,\theta)d\sigma\) for the labelled first
+angular coefficient. For a fixed physical radius \(R=.39\), put
+\[
+  K_\ell(R,t)=(1-\rho^2)^{-1}
+    e^{-\rho^2(R^2/2+t)/(1-\rho^2)}
+    I_\ell\!\left(\rho R\sqrt{2t}/(1-\rho^2)\right),
+\]
+and write \(K_{\rm pk}\) for the same prefactor with the exponential of
+the Bessel argument in place of \(I_\ell\). Set
+\(M(R,t)=K_{\rm pk}(R,t)-K_0(R,t)-2K_1(R,t)\ge0\).
+
+For each actual winner let \(W=T_\rho(f_1-f_3)\) and \(\beta=\beta_1-\beta_3\).
+Its score on radius \(R\) has Fourier mean \(q(R)=\int K_0(R,t)(p_1-p_3)d\nu\).
+Its first harmonic has amplitude \(A(R)=|2\int K_1(R,t)(a_1-a_3)d\nu|\).
+The remainder beyond these two terms is bounded uniformly by
+\[
+ E(R)=\int M(R,t)\,[b(p_1(t))+b(p_3(t))]\,d\nu(t),\qquad
+ b(u)=\sin(\pi u)/\pi.
+\]
+Use the circle cap on every Fourier mode and the positive Bessel expansion.
+
+The following measured conditions exclude a score winner. All angle
+coefficients and vectors use one common physical frame.
+
+* Label three has positive Gaussian mass inside \(B_{.02}\).
+* Label one occupies at least fraction \(.90\) of the physical annulus
+  \(.38\le |x|\le .40\).
+* \(q(0)-q(R)>.13\) and \(E(R)<.23\).
+* In a common unit direction \(v\), the oriented centroid projection
+  \(m_v=\operatorname{Re}\overline v\int\sqrt t(a_1-a_3)d\nu\) is
+  greater than \(.30\), and the labelled damped difference
+  \[
+    \operatorname{Re}\overline v\int [2K_1(R,t)-\sqrt t]\,
+                                 (a_1-a_3)(t)d\nu(t)
+  \]
+  exceeds \(-.02\).
+
+Since \(|\nabla W|\le \rho\sqrt{2/\pi}/\sqrt{1-\rho^2}<2\), label
+three yields \(\beta\ge q(0)-.04\) from a point in the inner ball.
+The annular mass condition provides a radius in the annulus with at
+least \(.90\) label one. Move its test scores to radius \(R\), paying
+at most \(.02\). The essential infimum of \(\cos(\theta-\theta_0)\) on a set of
+circular mass at least \(p\) is at most \(\cos(\pi p)\), by evaluating
+the lengths of the strict superlevel arcs. This gives
+\[
+ \beta\le q(R)+\cos(.90\pi)A(R)+E(R)+.02.
+\]
+The two first-moment observations imply \(A(R)>.28\). The negative
+cosine coefficient therefore gives contradictory price bounds with
+margin \(.13-.23-.28\cos(.90\pi)-.06>.10629\).
+
+This is a finite moment region. In the higher-mode test one can take
+the affine upper tangent to each concave \(b\) about the test profile
+below, since \(M\ge0\). The resulting stronger requirement is a
+linear width probe and has the same value at that profile.
+
+### An exact test profile beyond the width hull neighborhoods
+
+Start with the exact balanced step law fit215 in
+\(\texttt{three_cell_d900_width_hulls_0920.json}\). In survival
+\(y=e^{-t}\), split \([1/12,1/4]\) into 64 half-panels of length
+\(1/384\). Add alternately \(+.09,-.09\) to label two and subtract
+the same increment from label three. Both labels remain positive and
+the ordinary balance stays exact. Keep label one unchanged everywhere.
+At every radius take consecutive arcs with first arc starting at
+\((p_3-p_1)/3\) turns. In the directed replay take
+\(v=((1-z^2)/(1+z^2),2z/(1+z^2))\), \(z=1519/1024\).
+
+For any law \(h\) in any of the three certified hulls let
+\(b_h=(q_2-q_3)-(h_2-h_3)\) on the altered interval, with \(q=\)
+fit215. Compare paired adjacent half-panels at the same offset.
+Since their alternating increments in \(p_2-p_3\) differ by
+\(4(.09)\), the absolute-difference integral is bounded below by
+\[
+  2(.09)(1/4-1/12) - (1/384)\,\operatorname{TV}_{[1/12,1/4]}(b_h).
+\]
+The TV is bounded by the TV of fit215 plus the largest TV of an
+anchor, using convexity. All widths are affine on their listed
+pieces, so their TV on this interval is exact rational. Since
+\(|\delta_2-\delta_3|\le|\delta|_1\) and
+\(|\delta_2-\delta_3|^2\le2|\delta|^2\), the ordinary L1 distance
+from all hulls exceeds .02727644 and the weighted square distance
+exceeds .00371654. These are above every displayed hull neighborhood
+radius. Against the newer cyclic width comparison, the
+directed \(L^2(\nu)\) distance from the cyclic reference is above
+\(.33845161\), and the degree-40 radial projection distance is above
+\(.17677169\). These exceed both the cyclic width-ball radius
+and the finite-predicate threshold on every slab retaining degree
+40 or higher. The degree-40 distance also exceeds the .025 bound
+in the [cyclic moment comparison](THREE_CELL_D900_CYCLIC_MOMENT_FIBRE.md)
+with the same reference. The other reference in that comparison and
+the other low-ray tests have their own measured hypotheses.
+
+The directed checker verifies that the four physical probes are near
+\((.21632976668,.10902136477;.10290767299,.05198619070)\) and
+obey the low-positive-ray ranges. Label three has mass
+\(2.99970002\cdot10^{-11}\) inside the core disk and label one has
+width greater than .90 throughout the outer annulus. At the midpoint
+rate, the zero-score drop, centroid projection, first score
+projection and higher-mode upper are respectively
+\(.13836341,.30381165,.29836412,.22358662\).
+All displayed gate thresholds hold directly over the closed rate band.
+
+For the replay, write \(x=\sqrt t\). On each exact survival
+step, expand \(e^{cx}, I_0(cx), I_1(cx)\) through degree 44,
+with \(c=\rho R\sqrt2/(1-\rho^2)\), and integrate monomials against
+\(2x e^{-x^2/(1-\rho^2)}dx\). The conditional angular Fourier
+moments of the literal arcs are exact sines and cosines. The omitted
+integrated exponential terms are bounded by the complete radial
+Gamma integrals, whose successive ratios for \(n\ge45\) are at
+most \(c\sqrt{1-\rho^2}\sqrt{1+n/2}/(n+1)\), by Gamma
+log-convexity. This bounds the omitted Bessel coefficients as well.
+Incomplete radial Gaussian moments, orientation, proof values and
+the rate interval are evaluated with Arb.
+
+[Directed annular replay](check_three_cell_d900_annular_winner_gate_0920.py).
+
+### Coupling the annular price to the shared first-residue Gram
+
+Keep the first three annular predicates, namely core label-three
+presence, label-one annular occupancy, and the score-mean drop and
+higher-mode cap. The same lower and upper price bounds give the
+orientation-independent necessary inequality
+\[
+ |2\int K_1(R,t)(a_1-a_3)(t)\,d\nu|
+ \le\frac{.23+.06-.13}{-\cos(.90\pi)}<.17 .                    \tag{AW1}
+\]
+It holds for every score winner satisfying these radial predicates,
+independently of its observed centroid. In particular the actual
+damped coefficient is bounded above in modulus.
+
+Use \(w(t)=2K_1(R,t)\) as a radial test in the labelled angular
+block of (AL15), applied to the contrast of labels \(1,3\).
+Sign choices in the Fourier convention leave the following
+quadratic form unchanged. Put
+\[
+ u_m=\int w(t)(a_{1,m}(t)-a_{3,m}(t))\,d\nu,\qquad
+ B_w=\sum_{m\equiv1\ (16)}\frac{|u_m|^2}{m^2}.
+\]
+Thus \(B_w\) is the corresponding quadratic form of the first
+residue of the jittered Gram after dividing out its main-frequency
+sinc square. Every alias in this residue has \(|m|\ge15\), and
+at most one member of each conjugate pair lies in the residue.
+For the same contrast on the same assignment, circular Parseval
+and radial Minkowski give
+\[
+ \sum_{m>0}|u_m|^2\le
+ \frac12\left(\int w(t)
+       \sqrt{p_1(t)+p_3(t)-(p_1(t)-p_3(t))^2}\,d\nu(t)\right)^2
+ =:V_w .
+\]
+The integrand is the angular standard deviation of the
+indicator contrast before averaging in radius. Since that
+contrast takes values in \([-1,1]\), and since
+\(0\le K_1\le K_0\) with \(\int K_0(R,t)\,d\nu(t)=1\), we have
+\(V_w\le2\). Combining this with (AW1) yields the common Gram row
+\[
+ B_w\le \frac{224}{225}|u_1|^2+\frac1{225}V_w
+       \le \frac{224}{225}(.17)^2+\frac2{225}<.038.           \tag{AW2}
+\]
+This is an affine upper on the squared Gram coordinate in the
+signed direction of the actual rate probe. It can be imposed
+together with the other label and overlap rows without estimating
+the damped coefficient and its aliases from separate assignments.
+
+To exhibit an attained region where the earlier oriented
+centroid predicate fails, use the same exact test width law.
+Rotate all circles with survival coordinate \(y\le1/4\) by
+half a turn, leaving the other circles fixed. This preserves
+the radial predicates, including the two occupancy conditions.
+Over the closed rate band the directed replay bounds the
+contrast centroid norm by .120 and the damped projection along the
+fixed rational direction is greater than .285. The partition cannot
+satisfy the old centroid threshold .30 in any direction.
+It has \(B_w\ge|u_1|^2>.081\) and fails (AW2) by more than
+.043. The whole region with the stated radial predicates and
+\(B_w\ge.038\) is excluded for score winners. The exact rotated
+partition provides an attained set of such observations.
+
+[Shared radial covariance and angular alias budgets (AL15)–(AL18)](THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md#a-radial-covariance-budget-shared-by-the-labelled-angular-blocks)
+· [Directed replay](check_three_cell_d900_annular_winner_gate_0920.py).

@@ -1131,6 +1131,8 @@ exclude an additional moment region.
 
 ## Scope of the .920 continuation comparison
 
+[Unrestricted frontier and exhaustive checkpoint split](THREE_CELL_COVERAGE.md).
+
 The unconditional [right continuation](THREE_CELL_D900_RIGHT_CONTINUATION.md)
 ends at \(.89200002\). The .920 regional comparisons concern a common
 physical frame with the two
@@ -1177,13 +1179,29 @@ central branch wherever the same trace inequality holds. The same
 comparison gives the direct high-trace width neighborhood (TT2)
 of radius \(.13\) around an exact adverse-score reference.
 
-On the first rectangle a remaining candidate must therefore satisfy
-the displayed ray and anchor inequalities, lie outside the listed
-ordinary width hulls and their applicable tubes, have \(G(p)>0\),
-and be outside (TT2) and both (AL27) and (AL28).
-It must also evade each applicable
-augmented-data restriction listed above. A full continuation still
-needs to cover that complement, the surviving central branch and the
-other feasible first heads, or prove that actual right contacts reduce
-to the covered geometry. The four physical head coordinates alone
-cannot identify the residual domain.
+The [two-end trace tests](THREE_CELL_D900_TWO_END_TRACE_0920.md)
+add three price regions throughout \([.892,.920]\) by retaining
+both endpoint width floors and a negative covariance debit.
+The [cyclic mean comparison](THREE_CELL_D900_CYCLIC_MOMENT_FIBRE.md)
+covers the entire finite linear moment regions of two more
+reference laws through .995 and .997, respectively. It allows
+arbitrarily large width variation consistent with those
+observations. The [annular score-price test](THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md#annular-price-quantile-exclusion-past-the-width-hulls)
+also excludes a measured winner region throughout
+\([.91999,.92001]\), using the observed labelled dipole in
+the same physical frame.
+
+On the first rectangle a remaining candidate must satisfy the
+displayed ray and anchor inequalities and evade the listed
+augmented-data restrictions. In particular it lies outside the
+width hulls and their applicable tubes, outside (TT2), and
+outside both (AL27) and (AL28). It has \(G(p)>0\) in (TT1),
+\(G_j(p)-N_j(p)>.0009\) for every two-end trace test (TE1),
+and fails at least one applicable linear moment bound (MC1)
+for each cyclic reference. At rates in the annular winner band
+it must also fail the new oriented score-price test and obey its
+shared first-residue bound (AW2) whenever the radial predicates hold. A full
+continuation still needs to cover that complement, the surviving
+central branch and the other feasible first heads, or prove that
+actual right contacts reduce to the covered geometry. The four
+physical head coordinates alone cannot identify the residual domain.

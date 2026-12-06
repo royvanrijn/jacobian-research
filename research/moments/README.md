@@ -2029,6 +2029,12 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Tilted radial trace excludes a full width region through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_TILTED_TRACE_0920.md) |
 | Shared labelled covariance gives a nonlocal width moment region | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_PROFILE_MOMENT_FIBRE_0920.md) |
 | Exact tripod calibration controls Gaussian midpoint curvature relatively | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_EXACT_GAUSSIAN_PINNING.md) |
+| A mean-constrained cyclic variance bound through .997 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_CYCLIC_MOMENT_FIBRE.md) |
+| Two-end width support and radial covariance on the .920 low ray | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_TWO_END_TRACE_0920.md) |
+| An oriented labelled angular probe contradicts a common score price | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md) |
+| Stationary annular prices bound the shared first-residue score Gram | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md) |
+| Exact Gaussian mass taper controls binary collar gluing relatively | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_RELATIVE_GAUSSIAN_TAPER.md) |
+| Exact balance and rotation alignment leave a translation gluing cost | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_RELATIVE_GAUSSIAN_TAPER.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

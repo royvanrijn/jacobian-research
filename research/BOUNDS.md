@@ -615,6 +615,14 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | PIS-THREE-CELL-D900-TILTED-RADIAL-TRACE-0920 | proved | Simplex deficit | The full ordinary width ball TT2 on [.892,.920]. | lower: .0049 |  |
 | PIS-THREE-CELL-D900-SHARED-WIDTH-MOMENT-REGION-0920 | proved | Right-contact head margin | Widths satisfying AL27 or AL28 and rates [.892,.92006]. | lower: .0004 |  |
 | PIS-THREE-CELL-D900-SHARED-WIDTH-MOMENT-REGION-0920 | proved | Radial residual absorption factor | Directed projected trace in AL25. | upper: .052 |  |
+| PIS-THREE-CELL-D900-CYCLIC-MEAN-MOMENT-FIBRE-0997 | proved | Simplex deficit | MC1 at the cyclic reference for [.892,.995]. | lower: .0012 |  |
+| PIS-THREE-CELL-D900-CYCLIC-MEAN-MOMENT-FIBRE-0997 | proved | Simplex deficit | MC1 at the high-trace reference for [.892,.997]. | lower: .0035 |  |
+| PIS-THREE-CELL-D900-CYCLIC-MEAN-MOMENT-FIBRE-0997 | proved | Retained radial curvature | Every rate slab checked for the two references. | lower: .00209 |  |
+| PIS-THREE-CELL-D900-TWO-END-WIDTH-COVARIANCE-0920 | proved | Simplex deficit | Ordered first rectangle, any TE1 gate passes, rates [.892,.920]. | lower: .000126 |  |
+| PIS-THREE-CELL-D900-TWO-END-WIDTH-COVARIANCE-0920 | proved | Covariance-reduced gate | Exact attained mixture with alpha in [.228,.230]. | upper: .00079 |  |
+| PIS-THREE-CELL-D900-ANNULAR-SCORE-PRICE-GATE-0920 | proved | Incompatible score-price margin | All annular price predicates throughout [.91999,.92001]. | lower: .10629 |  |
+| PIS-THREE-CELL-D900-STATIONARY-DAMPED-GRAM-0920 | proved | Shared Gram coordinate B_w | Winner with the core and annular radial predicates, rates [.91999,.92001]. | upper: .038 |  |
+| PIS-THREE-CELL-D900-STATIONARY-DAMPED-GRAM-0920 | proved | Violation of the Gram bound | The exactly rotated ordinary reference throughout the stated band. | lower: .043 |  |
 | JAC-CUBIC-CUBE-ZERO-SHARP29 | proved | least witness dimension | Least dimension of a rational homogeneous cubic map H with exact Jacobian nilpotency index 3 such that I-H is a polynomial automorphism and its inverse has degree 29 | upper: 195 |  |
 | JAC-PLANE-SIX-SHEET-SMOOTH-EXCEPTIONAL-FOLD-DEGREE48 | proved | exceptional-polar-fold-transverse-polynomial-degree | actual complex six-sheet plane Keller pair with a sole transposition branch and an exceptional (2,1,5) fold in its original normalized (a,b) chart | lower: 48 |  |
 | JAC-PLANE-SIX-SHEET-IMMERSED-TRANSPOSITION-FOLD-DEGREE54 | proved | exceptional-polar-fold-transverse-polynomial-degree | actual complex six-sheet plane Keller pair with an immersed sole transposition branch and an exceptional (2,1,5) fold in its original normalized (a,b) chart | lower: 54 |  |
