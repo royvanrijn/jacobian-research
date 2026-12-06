@@ -41838,6 +41838,80 @@
               "domain": "The upper-right rectangle and its corresponding shared half-space."
             }
           ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-POSITIVE-LOW-INTERPOLATED-CORRIDORS-23-25",
+          "title": "Two continuous .920 price corridors through the low positive ray",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_POSITIVE_CORRIDOR_0920.md",
+          "scope": "Balanced width profiles in either stated interpolated head corridor are strictly suboptimal throughout [.892,.920]. The squared transverse radii are .0034 for the upper-right destination and .0029 for the full destination. The replay verifies an attained balanced width-law reference outside the earlier ellipsoid and residual gates.",
+          "verification_note": "Interpolate the two verified price and template packets. Retain the Jensen discount from their common positive radial and angular Gram. Bound the outside quadratic along the four moving corners and verify the same-profile chord. Polarization and Gaussian integrals verify the additional attained scope.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_positive_corridor_0920.py",
+          "artifact_hash": "sha256:f9c7fd6720ca1fcf2bb53d85bbfa78b74ef566380f004e4b0d57d598ee66fa5a",
+          "evidence": [
+            "plurality-stability/three_cell_d900_positive_corridor_left_law_0920.json",
+            "plurality-stability/three_cell_d900_positive_upper_right_0920.json.xz",
+            "plurality-stability/three_cell_d900_positive_corner_prices_0920.json.xz",
+            "plurality-stability/check_three_cell_d900_positive_radial_residual_0920.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_positive_corridor_0920.py --full-prices"
+          ],
+          "bounds": [
+            {
+              "quantity": "Squared transverse radius",
+              "sense": "lower",
+              "expression": "17/5000",
+              "domain": "The interpolated upper-right first-head corridor."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25",
+          "title": "Head-only .920 residual gates from an augmented continuum support",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_SHARED_PRICE_RESIDUAL.md",
+          "scope": "On the stated affine half-space of the original sixteen-coordinate head, the squared ellipsoid radii .0082 and .0095 certify strict comparison throughout [.892,.920] for the full first rectangle and upper-right subrectangle respectively.",
+          "verification_note": "Use two step observers common to ten prices and an exact upper Gram matrix. Price their radial and angular responses on the same continuum triangle. A directed affine support with a negative first-observer coefficient implies the stated positive observation threshold from the head alone. Retain its quadratic charge and apply the existing endpoint and chord checks.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_observer_head_gate_0920.py",
+          "artifact_hash": "sha256:7b4e1e1c5d22633d84536e3ef8b6ff60172816592e50984e607ccc44236266c6",
+          "evidence": [
+            "plurality-stability/check_three_cell_d900_joint_observer_support.py",
+            "plurality-stability/check_three_cell_d900_shared_price_residual.py",
+            "plurality-stability/three_cell_d900_shared_price_residual_inputs.json",
+            "plurality-stability/three_cell_d900_shared_price_residual_enclosures.json",
+            "plurality-stability/three_cell_d900_observer_head_gate_0920.json",
+            "plurality-stability/three_cell_d900_positive_upper_right_0920.json.xz"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_observer_head_gate_0920.py --full-price"
+          ],
+          "bounds": [
+            {
+              "quantity": "Squared tail radius on the verified head half-space",
+              "sense": "lower",
+              "expression": "41/5000",
+              "domain": "The full first rectangle and the stated affine head half-space."
+            },
+            {
+              "quantity": "Squared tail radius on the upper-right head half-space",
+              "sense": "lower",
+              "expression": "19/2000",
+              "domain": "The upper-right rectangle and the stated affine head half-space."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -605283,7 +605357,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "817251c6e63f55631b23269f4426af5d341b4450a1d37e3d9215764d6b49139f",
+          "sha256": "9d3073edc98915cf98010bd964f6f5c4a10ca68e8b6059a830bf2404496b0290",
           "locator": "Continuous regional comparison and directed replay"
         }
       },
@@ -605665,7 +605739,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "817251c6e63f55631b23269f4426af5d341b4450a1d37e3d9215764d6b49139f",
+          "sha256": "9d3073edc98915cf98010bd964f6f5c4a10ca68e8b6059a830bf2404496b0290",
           "locator": "Clipped left reserves for the full first rectangles"
         }
       },
@@ -605877,7 +605951,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "817251c6e63f55631b23269f4426af5d341b4450a1d37e3d9215764d6b49139f",
+          "sha256": "9d3073edc98915cf98010bd964f6f5c4a10ca68e8b6059a830bf2404496b0290",
           "locator": "Clipped left reserves and the two subrectangle joins"
         }
       },
@@ -605940,7 +606014,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "817251c6e63f55631b23269f4426af5d341b4450a1d37e3d9215764d6b49139f",
+          "sha256": "9d3073edc98915cf98010bd964f6f5c4a10ca68e8b6059a830bf2404496b0290",
           "locator": "A single .892 price strengthens the whole ray join"
         }
       },
@@ -605988,6 +606062,38 @@
           "path": "plurality-stability/THREE_CELL_D900_POSITIVE_RADIAL_RESIDUAL_0920.md",
           "sha256": "7a8b7488cec88a77057e2dc54038507c00d61c6abaafcb9b85b88cceba672ae9",
           "locator": "Radial square, shared projection and directed replay"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-POSITIVE-LOW-INTERPOLATED-CORRIDORS-23-25",
+        "premises": [
+          "PIS-THREE-CELL-D900-POSITIVE-LOW-RETAINED-RESIDUAL-23-25",
+          "PIS-THREE-CELL-D900-POSITIVE-LOW-RAY-CORNER-23-25",
+          "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-POSITIVE-LOW-INTERPOLATED-CORRIDORS-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_POSITIVE_CORRIDOR_0920.md",
+          "sha256": "570571426c7f50b54ff782afd002d51fe378ec824518d1f9971235097b5107de",
+          "locator": "Uniform comparison along the corridor and balanced attained scope"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25",
+        "premises": [
+          "PIS-THREE-CELL-D900-POSITIVE-LOW-RETAINED-RESIDUAL-23-25",
+          "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920",
+          "PIS-THREE-CELL-D900-HIGH-POSITIVE-RAY-COMPLETE-BAND-23-25"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_SHARED_PRICE_RESIDUAL.md",
+          "sha256": "133e244c89017066a124264d5d505b8442304cbbf35a4f942902447647a3e81e",
+          "locator": "Augmented width support and two head-only ellipsoid cuts"
         }
       }
     ],
@@ -976950,7 +977056,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "817251c6e63f55631b23269f4426af5d341b4450a1d37e3d9215764d6b49139f",
+          "sha256": "9d3073edc98915cf98010bd964f6f5c4a10ca68e8b6059a830bf2404496b0290",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-D900-RECENTERED-RAY-BALANCED-BAND-23-25"
@@ -978532,6 +978638,196 @@
           ],
           "statements": [],
           "explanation": "Tail ellipsoid comparison and correlation join"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_D900_POSITIVE_CORRIDOR_0920.md",
+          "sha256": "570571426c7f50b54ff782afd002d51fe378ec824518d1f9971235097b5107de",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-INTERPOLATED-CORRIDORS-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-RETAINED-RESIDUAL-23-25",
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-RAY-CORNER-23-25",
+            "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Uniform comparison along the corridor and balanced attained scope"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_D900_SHARED_PRICE_RESIDUAL.md",
+          "sha256": "133e244c89017066a124264d5d505b8442304cbbf35a4f942902447647a3e81e",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-RETAINED-RESIDUAL-23-25",
+            "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920",
+            "PIS-THREE-CELL-D900-HIGH-POSITIVE-RAY-COMPLETE-BAND-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Augmented width support and two head-only ellipsoid cuts"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_joint_observer_support.py",
+          "sha256": "733945fae77375acef4dfc52d506fae2b7a57a67c7a139b85793dc40d0386f3a",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-RETAINED-RESIDUAL-23-25",
+            "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920",
+            "PIS-THREE-CELL-D900-HIGH-POSITIVE-RAY-COMPLETE-BAND-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Augmented width support and two head-only ellipsoid cuts"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_observer_head_gate_0920.py",
+          "sha256": "7b4e1e1c5d22633d84536e3ef8b6ff60172816592e50984e607ccc44236266c6",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-RETAINED-RESIDUAL-23-25",
+            "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920",
+            "PIS-THREE-CELL-D900-HIGH-POSITIVE-RAY-COMPLETE-BAND-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Augmented width support and two head-only ellipsoid cuts"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_positive_corridor_0920.py",
+          "sha256": "f9c7fd6720ca1fcf2bb53d85bbfa78b74ef566380f004e4b0d57d598ee66fa5a",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-INTERPOLATED-CORRIDORS-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-RETAINED-RESIDUAL-23-25",
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-RAY-CORNER-23-25",
+            "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Uniform comparison along the corridor and balanced attained scope"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_shared_price_residual.py",
+          "sha256": "2f02f6c283a3c9b54070d1bfd3d5c086b516bcc38fd376b750dcb02db45eabda",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-RETAINED-RESIDUAL-23-25",
+            "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920",
+            "PIS-THREE-CELL-D900-HIGH-POSITIVE-RAY-COMPLETE-BAND-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Augmented width support and two head-only ellipsoid cuts"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_observer_head_gate_0920.json",
+          "sha256": "59a81683ec3f41319227268072b1171cdee18e54d18342fee46f8ddb1dec8d29",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-RETAINED-RESIDUAL-23-25",
+            "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920",
+            "PIS-THREE-CELL-D900-HIGH-POSITIVE-RAY-COMPLETE-BAND-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Augmented width support and two head-only ellipsoid cuts"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_positive_corridor_left_law_0920.json",
+          "sha256": "27acdeffb4409f07bf90d684a6942f557340d485970c4e07cc8220c9814a54ec",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-INTERPOLATED-CORRIDORS-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-RETAINED-RESIDUAL-23-25",
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-RAY-CORNER-23-25",
+            "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Uniform comparison along the corridor and balanced attained scope"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_shared_price_residual_enclosures.json",
+          "sha256": "4ccacbb6337072d17ca3cdcb4d039081e3842de44a53cca7829c05ac026c1019",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-RETAINED-RESIDUAL-23-25",
+            "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920",
+            "PIS-THREE-CELL-D900-HIGH-POSITIVE-RAY-COMPLETE-BAND-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Augmented width support and two head-only ellipsoid cuts"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_shared_price_residual_inputs.json",
+          "sha256": "222158a1375b869799e424a9527b8432c9654f51c8c57c24fe249b3ff0a9598f",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-RETAINED-RESIDUAL-23-25",
+            "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920",
+            "PIS-THREE-CELL-D900-HIGH-POSITIVE-RAY-COMPLETE-BAND-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Augmented width support and two head-only ellipsoid cuts"
         }
       ]
     },

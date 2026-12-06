@@ -26542,6 +26542,34 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Retain the positive square from completing the price and bound it by a scalar projection onto the difference of the balanced reference and the price template. Verify the radial comparison on the directed row of the price integral. Enclose the radial Gram by incomplete Gamma and Laguerre integrals and lower-bound the angular Gram using the positive polar variance tail. Reuse the ellipsoid and same-profile chord.
 
+### PIS-THREE-CELL-D900-POSITIVE-LOW-INTERPOLATED-CORRIDORS-23-25
+
+[Two continuous .920 price corridors through the low positive ray](plurality-stability/THREE_CELL_D900_POSITIVE_CORRIDOR_0920.md)
+
+**Exact scope:** Balanced width profiles in either stated interpolated head corridor are strictly suboptimal throughout [.892,.920]. The squared transverse radii are .0034 for the upper-right destination and .0029 for the full destination. The replay verifies an attained balanced width-law reference outside the earlier ellipsoid and residual gates.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Interpolate the two verified price and template packets. Retain the Jensen discount from their common positive radial and angular Gram. Bound the outside quadratic along the four moving corners and verify the same-profile chord. Polarization and Gaussian integrals verify the additional attained scope.
+
+### PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25
+
+[Head-only .920 residual gates from an augmented continuum support](plurality-stability/THREE_CELL_D900_SHARED_PRICE_RESIDUAL.md)
+
+**Exact scope:** On the stated affine half-space of the original sixteen-coordinate head, the squared ellipsoid radii .0082 and .0095 certify strict comparison throughout [.892,.920] for the full first rectangle and upper-right subrectangle respectively.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use two step observers common to ten prices and an exact upper Gram matrix. Price their radial and angular responses on the same continuum triangle. A directed affine support with a negative first-observer coefficient implies the stated positive observation threshold from the head alone. Retain its quadratic charge and apply the existing endpoint and chord checks.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

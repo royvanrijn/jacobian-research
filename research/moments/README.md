@@ -1896,6 +1896,8 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Exact block prices for the common-label first harmonic | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) |
 | Two .920 positive-low ellipsoids anchored at the upper-right reference | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_POSITIVE_UPPER_RIGHT_0920.md) |
 | Larger .920 positive-low ellipsoids using retained radial and angular residuals | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_POSITIVE_RADIAL_RESIDUAL_0920.md) |
+| Two continuous .920 price corridors through the low positive ray | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_POSITIVE_CORRIDOR_0920.md) |
+| Head-only .920 residual gates from an augmented continuum support | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_SHARED_PRICE_RESIDUAL.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

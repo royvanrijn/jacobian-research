@@ -236,3 +236,10 @@ The [two upper-right reference ellipsoids](THREE_CELL_D900_POSITIVE_UPPER_RIGHT_
 use the single-price joins above. A [retained radial
 residual](THREE_CELL_D900_POSITIVE_RADIAL_RESIDUAL_0920.md) enlarges
 each ellipsoid on the stated affine half-space of full width profiles.
+
+The [interpolated price corridors](THREE_CELL_D900_POSITIVE_CORRIDOR_0920.md)
+join the upper-left and upper-right reference heads. They use the full
+common residual Gram of the two templates. The
+[directed observer support](THREE_CELL_D900_SHARED_PRICE_RESIDUAL.md)
+also enlarges the upper-right ellipsoid cuts on a half-space of the
+original head coordinates.
