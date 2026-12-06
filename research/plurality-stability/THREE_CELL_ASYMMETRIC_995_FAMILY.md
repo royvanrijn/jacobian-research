@@ -443,3 +443,119 @@ head. This gives the stated positive excess on the entire band.
 ~~~sh
 .venv/bin/python -Bu research/plurality-stability/check_three_cell_asymmetric_995_leading.py --wide
 ~~~
+
+
+## Independently changed leading widths with fine radial balance
+
+Keep (TA12)'s \(h_k\), \(\eta(t)\), and correlation band
+\([.99488,.995016]\). Choose the three coefficients independently
+in \([21/2,200]\). Subdivide annuli 105 through 146 into intervals
+of physical radius \(R=\sqrt{2t}\) of lengths at most \(10^{-6}\).
+Let \(h\) be any measurable function supported on those annuli,
+with \(|h|\le .01\) and mean zero on every such interval for the
+ordinary radial measure. Write \(H=-\sum_k\lambda_k h_k+h\).
+For any mean-zero \(g\) with \(|g|+|H|/2\le\eta(t)\), every
+ordinary angular realization of
+\[
+ (x+H,\ b-H/2+g,\ b-H/2-g)
+\]
+has simplex deficit greater than \(5\cdot10^{-7}\) throughout the
+band.                                                         \(\tag{TA13}\)
+
+The widths stay in the simplex and preserve all three masses.
+The original core angular certificate is unchanged. The two
+spectator directions are charged exactly the tiered cost used
+in (TA12). Their first variation in \(g\) cancels. Put
+\(D_k=DU_\rho(p)[d_k]\) with the same \(U_\rho,p,d_k\) as in (TA12).
+The three stored lower bounds for \(D_k\) hold throughout the band.
+
+For the added leading perturbation, its first variation is
+\(2\int (U_1(R,\pi x)-U_2(R,\pi b)) h\,d\nu\), using each
+label's own centered frame for \(U_i=T_\rho1_{\mathrm{arc}_i}\).
+The angles in this expression are fixed within each original
+annulus. The global Lipschitz bound on these scores in any unit
+direction is \(\rho/\sqrt{2\pi(1-\rho^2)}<5\). On each fine interval
+subtract the coefficient at its midpoint. The bound on its
+oscillation from the midpoint is at most \(10\cdot10^{-6}\).
+The mean-zero property therefore bounds the absolute first
+variation by \(10^{-7}\).
+
+Let \(M=.000586\), \(\Lambda=\max_k\lambda_k\). Disjoint support
+gives \(|H|\le \Lambda M+.01\). The leading width sum of any
+affected pair stays between \(.330-200M-.01\) and
+\(2(.356+200M+.01)<1\) on the width segment. Thus the positive
+cosine coefficient in (TA2) is at most \(.805\).
+As in (TA10), the leading Taylor cost is at most
+\((\Lambda M+.01)^2\mathcal B(.805,.758)\), with \(\mathcal B\)
+now using the endpoints of (TA12). In particular the total
+improvement in the leading term exceeds \(10\sum_k D_k\) by at
+least
+\[
+ \left(\frac{21}2-10\right)\sum_k D_k
+ +\left(\Lambda-\frac{21}2\right)\min_k D_k
+ -10^{-7}-(\Lambda M+.01)^2\mathcal B(.805,.758).
+\]
+Use the directed lower bounds on the \(D_k\) and check the two
+endpoints \(\Lambda=21/2,200\) by concavity. Both values exceed
+\(5\cdot10^{-8}\). This dominates the original leading credit
+in (TA12), so its full angular and radial rate join applies.
+The larger coefficient range and the arbitrary fine \(h\) are
+available simultaneously. A nonzero mean-zero sawtooth in the
+survival variable on each fine interval gives nonconstant
+widths inside those intervals, with \(g\) available to break
+spectator equality independently. The angular assignment need
+not vary smoothly.
+
+~~~sh
+.venv/bin/python -Bu research/plurality-stability/check_three_cell_asymmetric_995_fine_leading.py
+~~~
+
+[Directed incremental guards](check_three_cell_asymmetric_995_fine_leading.py)
+· [Directed TA12 premises](check_three_cell_asymmetric_995_leading.py).
+
+
+## Combine the leading changes with arbitrary core variation
+
+For the same band as (TA13), retain its tail law on
+\(R\ge\sqrt{2\log(4/3)}\). On the complementary core split each
+original fixture annulus into panels of physical radial length
+at most \(10^{-4}\). Suppose the width law \(p\) of an ordinary
+balanced planar partition \(A\), after averaging in radius
+within these panels, satisfies
+\[
+ e_p=\frac12\int_{\mathrm{core}}\sum_i|\bar p_i-p_i^0|\,d\nu
+       \le10^{-8},
+\]
+where \(p^0=(x,b,b)\) is the original core. The widths before
+averaging may break spectator symmetry and vary arbitrarily
+within the core panels. If \(\mathcal P(A)\le11/5\), then
+\[
+ S_\rho(T)-S_\rho(A)>1.2\cdot10^{-7}
+       \qquad(.99488\le\rho\le .995016).                         \tag{TA14}
+\]
+The perimeter condition holds in particular at any actual right contact
+on this band.
+
+Indeed, average the indicator vector on these panels at fixed
+angle, leaving the tail unchanged. The quadratic radial
+averaging inequality (FW4) bounds the stability change by
+\(4L_\rho(11/5)\,10^{-8}<3.52\cdot10^{-7}\).
+Recolor the averaged widths to the fixture widths on the
+core, as in (ST30). The ordinary mass constraints hold before
+and after this operation because the (TA13) tail, together
+with the fixture core, is balanced. Fractional assignments
+with the target widths can be approximated weakly by ordinary
+partitions with those exact widths, by partitioning each circle
+into short intervals and purifying its label masses. The
+stability converges by compactness of \(T_\rho\). The summed
+Gaussian \(L^1\) change in the recoloring is \(2e_p\) and the
+stability change at most \(2e_p\), since the combined scores
+are in \([0,2]\) and the individual differences have zero mean.
+Subtract both costs from the (TA13) reserve. Directed endpoint
+checks give \(L_\rho<4\) and \(S'_\rho(T)<(11/5)^2\)
+throughout this band. Apply (IB2) for the asserted right-contact
+perimeter bound.
+
+[Quadratic radial averaging (FW4)](THREE_CELL_D900_CYCLIC_FIXTURE_WIDTH_FAMILY.md#quadratic-radial-averaging-for-the-asymmetric-995-family)
+· [Core width transfer (ST30)](THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md#combining-the-core-and-tail-perturbations)
+· [Perimeter bound (IB2)](THREE_CELL_GLOBAL_INTERFACE_BOUNDS.md#a-global-matrix-bound-on-volume-flux).

@@ -7,6 +7,7 @@ uses fixed matrix tangents and an outer Gram polytope, but tests
 prefixes at finitely many angles and uses floating-point quadrature.
 Its reserve values do not certify a continuous radial comparison.
 """
+from argparse import ArgumentParser
 from dataclasses import dataclass
 from fractions import Fraction
 from itertools import accumulate
@@ -16,7 +17,7 @@ from pathlib import Path
 import numpy as np
 from numpy.polynomial.legendre import leggauss
 from scipy.optimize import linprog
-from scipy.sparse import lil_matrix
+from scipy.sparse import csr_matrix, hstack, lil_matrix, vstack
 from scipy.spatial import HalfspaceIntersection
 
 FIXTURE = Path(__file__).with_name("three_cell_signed_two_mode_no_go_995.json")
@@ -44,6 +45,7 @@ class Strategy:
     capacities: np.ndarray
     constant: float
     head_cost: np.ndarray
+    head_weight: np.ndarray | None
     prefix_cost: list[tuple[int, int, np.ndarray]]
 
 
@@ -227,7 +229,7 @@ def allocation_strategies(widths, radial_coordinates, masses, angles, first_caps
             for row, label, prefix in prefixes
         ]
         groups.setdefault((source, target), []).append(len(strategies))
-        strategies.append(Strategy(source, target, kind, capacities, constant, head_cost, prefix_costs))
+        strategies.append(Strategy(source, target, kind, capacities, constant, head_cost, head, prefix_costs))
 
     label_weights = np.eye(3)
     for source in range(len(widths)):
@@ -374,7 +376,55 @@ def compare(widths, radial_coordinates, strategies, groups, problem):
         print(f"joint allocation on fixture pair {pair} {used}")
 
 
+def shared_head(strategies, caps, problem, prefix_count):
+    """Fit the shared PSD dual with numerical directional cuts."""
+    n = len(caps)
+    count = len(strategies)
+    operators = np.zeros((count + 6*n, 2*n, 2*n))
+    for j, st in enumerate(strategies):
+        if st.head_weight is None:
+            continue
+        i = slice(2*st.source, 2*st.source+2)
+        k = slice(2*st.target, 2*st.target+2)
+        block = np.einsum("i,ij,ik->jk", st.head_weight, LABEL_VECTORS, LABEL_VECTORS) / 2
+        operators[j, i, k] -= block
+        operators[j, k, i] -= block
+    for j in range(6*n):
+        row, label = divmod(j % (3*n), 3)
+        idx = slice(2*row, 2*row+2)
+        operators[count+j,idx,idx] = np.outer(LABEL_VECTORS[label], LABEL_VECTORS[label])
+    obj, cons, ub, bounds = problem
+    base = cons[:prefix_count,:count+3*n]
+    base = hstack([base, csr_matrix((prefix_count, 3*n))]).tocsr()
+    obj = np.r_[obj[:count+3*n], caps.flatten()**2]
+    bounds = [(0, 1)]*count + [(0,None)]*(6*n)
+    rows = []
+    best = np.inf
+    tolerance = OBJECTIVE_SCALE * 1e-9
+    for it in range(650):
+        matrix = vstack((base, csr_matrix(np.array(rows)))) if rows else base
+        result = linprog(obj, A_ub=matrix, b_ub=np.r_[ub[:prefix_count], np.zeros(len(rows))],
+                         bounds=bounds, method="highs", options={
+                             "dual_feasibility_tolerance": 1e-8,
+                             "primal_feasibility_tolerance": 1e-8})
+        assert result.success, result.message
+        spectral, vectors = np.linalg.eigh(np.einsum("i,ijk->jk", result.x, operators))
+        lower = result.fun
+        upper = lower + max(0, -min(spectral)) * np.sum(caps**2)
+        best = min(best, upper)
+        if it % 50 == 0 or it == 649 or best - lower < tolerance:
+            print("shared",it,len(rows),float(-best/OBJECTIVE_SCALE),float(-lower/OBJECTIVE_SCALE),
+                  "min eigen",min(spectral),flush=True)
+        if best - lower < tolerance:
+            break
+        for direction in vectors[:,spectral < -1e-10].T:
+            rows.append(-np.einsum("j,ijk,k->i", direction, operators, direction))
+
+
 def main():
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("--shared-head", action="store_true", help="Also fit a shared directional PSD dual.")
+    args = parser.parse_args()
     widths, radial_coordinates, masses = fixture_sample()
     first_caps = np.sin(np.pi * widths) / np.pi
     vertices, tangent_points = gram_support(first_caps)
@@ -390,6 +440,9 @@ def main():
     print(f"annuli {ANNULI}, asymmetry {ASYMMETRY}, sampled angles {len(angles)}")
     print(f"constraint rows {problem[1].shape[0]}, variables {problem[1].shape[1]}")
     compare(widths, radial_coordinates, strategies, groups, problem)
+    if args.shared_head:
+        prefix_count = 3 * len(groups) + 3 * len(first_caps) * len(angles)
+        shared_head(strategies, first_caps, problem, prefix_count)
 
 
 if __name__ == "__main__":

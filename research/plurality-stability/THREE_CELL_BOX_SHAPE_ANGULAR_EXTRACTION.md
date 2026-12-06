@@ -1765,3 +1765,53 @@ subtracted from the uniform reserve of (TA9).
 This permits slowly varying asymmetric widths in the tail and
 large mean-matched, asymmetric variation inside the same
 partition's core.
+
+
+## Shared first-moment Gram across the allocated pairs
+
+The same loss allocation and prefix constraints also admit a
+global head bound that uses all cross-radius Gram blocks at once.
+On a finite set of radial samples \(t\), form the vectors \(U_t b_i\)
+in one angular frame, as in (ST26). Let \(G\) be the block Gram
+with \((t,s)\) block \(U_t^{\mathsf T}U_s\). In particular
+\(G\succeq 0\) and \(\operatorname{tr}(B_{ti}G)\le a_i(t)^2\),
+where \(B_{ti}\) has just the block \(b_i b_i^{\mathsf T}\) at \((t,t)\).
+The off-diagonal objective of the allocated head is \(\operatorname{tr}(KG)\).
+The block of \(K\) at \((t,s)\) for \(t\ne s\) is half the allocated
+pair matrix \(\sum_i W_i b_i b_i^{\mathsf T}\), and so is its
+transpose block. All pair weights are included exactly once.
+
+Take the nonnegative remaining prefix prices \(\gamma_{ti}\)
+in the normalization of the allocation script. Their cost is
+\(\sum_{ti}\gamma_{ti}(a_i(t)^2-\operatorname{tr}(B_{ti}G))\).
+If \(q_{ti}\ge0\) and
+\[
+ \sum_{ti}(q_{ti}+\gamma_{ti})B_{ti}-K\succeq0,
+ \tag{ST31}
+\]
+the combined head cost is at most
+\(\sum_{ti}(q_{ti}+\gamma_{ti})a_i(t)^2\).
+This follows by pairing the positive matrix in (ST31) with \(G\)
+and then using the caps. It keeps the common three-label
+assignment in every harmonic pair and drops only the rank of the
+angular Gram. The pair capacity and signed prefix constraints
+are unchanged. Fixed vectors testing (ST31) give affine cuts
+on the allocation, computed without extra angular quadratures.
+A remaining spectral debit \(\varepsilon I\) in (ST31) can
+be paid by increasing all \(q_{ti}\) by \(\varepsilon\), since
+\(\sum_i b_i b_i^{\mathsf T}=I\). A proof would require a
+directed positive matrix check on this corrected dual, as well
+as continuous enclosures of the original radial and prefix rows.
+
+The matched eleven-annulus experiment gives a sampled reserve
+of approximately \(2.3000\cdot10^{-5}\), versus
+\(2.0242\cdot10^{-5}\) with pairwise fixed tangents. The
+directional LP proposes the common dual and uses its
+smallest eigenvalue for the numerical diagonal correction.
+This is a floating-point comparison on sampled rows. The
+active-core width comparison still needs continuous radial
+enclosures and a full cover of the width parameters.
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -Bu research/plurality-stability/experiment_three_cell_joint_angular_allocations.py --shared-head
+~~~
