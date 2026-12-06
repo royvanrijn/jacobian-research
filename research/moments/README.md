@@ -2109,6 +2109,16 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Relative finite radial interpolation with a within-panel variance loss | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RELATIVE_NODAL_COMPARISON.md) |
 | Acute interface corners with long distinct-tag arms are unstable | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ACUTE_INTERFACE_CORNER.md) |
 | Exact product factorization for the Gaussian compact pinning comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXACT_PRODUCT_CORE_PINNING.md) |
+| Complete lower western D900 strip through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_WEST_UNDER_1494_0920.md) |
+| Direct D900 comparison below the upper western shoulders through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_WEST_UNDER_1456_TOP_0920.md) |
+| Five far-western D900 comparisons through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_FAR_WEST_0920.md) |
+| Direct lower far-west D900 floor through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_FAR_WEST_FLOOR_0920.md) |
+| Complete D900 coverage for first coordinate at least .1456 or second coordinate at least .1485 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_FAR_WEST_FLOOR_0920.md) |
+| Joint radial and angular cap for the aligned second Hermite weight | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_SECOND_HERMITE.md) |
+| Perimeter lower anchors and an exact spectral interpolation obstruction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_SECOND_HERMITE.md) |
+| Fixed-radius product pinning for ordinary binary and separated-ray defects | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BINARY_PRODUCT_PINNING.md) |
+| Soft squared amplitudes can reverse binary product pinning | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BINARY_PRODUCT_PINNING.md) |
+| Complete middle western D900 comparison through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_WEST_UNDER_1456_MIDLOW_0920.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
