@@ -605,7 +605,7 @@ This numerical search gives no upper bound for the actual objective.
 The surviving obligation is an arbitrary-width comparison outside
 the signed width basin, using genuinely refitted angular prices on
 the fixed D900 polygon or joint prices in the wider probe space.
-The [joint two-probe corner comparison](THREE_CELL_D900_JOINT_MOMENT_0920.md) covers a product region on the same-profile band through \(.920\). The [binary contrast cap](THREE_CELL_D900_BINARY_CAP.md) covers a separate one-sided moment region through \(.975\). The [mixed width comparison](THREE_CELL_MIXED_WIDTH_TILT.md) allows arbitrary core and tail widths under a measured tilt constraint. At \(.950\), the verified D900-null positive
+The [complete joint two-probe corner comparison](THREE_CELL_D900_CORNER_COMPLETE_0920.md) and the [signed binary contrast](THREE_CELL_D900_BINARY_ANNULUS.md) cover the entire worst triangle of this transport test on the same-profile band through \(.920\). The other triangles still require a complete comparison. The [binary contrast cap](THREE_CELL_D900_BINARY_CAP.md) covers a separate one-sided moment region through \(.975\). The [mixed width comparison](THREE_CELL_MIXED_WIDTH_TILT.md) allows arbitrary core and tail widths under a measured tilt constraint. At \(.950\), the verified D900-null positive
 direction is for the unmodified (AP4) upper quadratic. The sharper
 (AP8) comparison retains a cross-label purity pressure, and has
 strict coercivity at D900 moment zero when that pressure vanishes.

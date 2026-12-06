@@ -1845,6 +1845,10 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Near-pure radial comparison throughout [.892,.950] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_PURE_RADIAL_BAND.md) |
 | Quantitative separation of every maximizing cell from radial sets | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_PURE_RADIAL_BAND.md) |
 | A full-kernel angular loss from three slices of the same coloring | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LATENT_TRIPLE_ANGULAR.md) |
+| One-probe signed binary contrast on the complete .920 corner triangle | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_BINARY_ANNULUS.md) |
+| Joint signed residual certificate on the complete .920 corner triangle | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_CORNER_COMPLETE_0920.md) |
+| Exact angular losses for opposite radial transfers | Internal result | proved | [Source](../plurality-stability/THREE_CELL_OPPOSITE_TRANSFER_ANGULAR_LIMIT.md) |
+| Radial label co-occurrence and finite affine comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_COOCCURRENCE.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

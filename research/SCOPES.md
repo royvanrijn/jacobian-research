@@ -25828,6 +25828,62 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Analytic proof uses circle Riesz majorization, the exact three-label agreement identity and common-latent kernel allocation. The retained .97 and .98 experiments are floating-point diagnostics only and do not give exclusions of the tested profiles.
 
+### PIS-THREE-CELL-D900-ANNULUS-SIGNED-CONTRAST-BAND-23-25
+
+[One-probe signed binary contrast on the complete .920 corner triangle](plurality-stability/THREE_CELL_D900_BINARY_ANNULUS.md)
+
+**Exact scope:** At .920 the exact aligned-arc gain is less than -.00283 for every balanced width profile with physical D900 head y≥.205665625 and 2x-y≥.339946875. On the full former worst D900 triangle, strict comparison holds on [.892,.920] with deficit >.002045.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Directed Laguerre Gram tests, retained signed contrast in the first harmonic, enclosed Poisson score curvature, full width support, and a same-profile chord with a replayable .892 endpoint.
+
+### PIS-THREE-CELL-D900-CORNER-COMPLETE-BAND-23-25
+
+[Joint signed residual certificate on the complete .920 corner triangle](plurality-stability/THREE_CELL_D900_CORNER_COMPLETE_0920.md)
+
+**Exact scope:** Strict aligned-arc comparison on [.892,.920] for every balanced width profile in the former worst D900 triangle, with all conditional second-probe moments.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Fitting retains the complete two leading sampled angular blocks. The directed proof evaluates joint continuum support with the exact balanced inverse-Gram residual, validates the conditional moment rectangle and checks all twelve product vertices. The exact .920 upper bound on the clipped product is below -.01825. The prior binary cap and .892 endpoint complete the triangle.
+
+### PIS-THREE-CELL-OPPOSITE-TRANSFER-ANGULAR-LIMITS
+
+[Exact angular losses for opposite radial transfers](plurality-stability/THREE_CELL_OPPOSITE_TRANSFER_ANGULAR_LIMIT.md)
+
+**Exact scope:** For interior opposite-transfer widths, the full two-circle critical-noise limit is the explicit concave scalar problem OT1. With the stated profile regularity, the exact shared constrained perimeter and alignment loss are OT4–OT5. For uniformly interior Lipschitz profiles, the shared-partition loss beyond optimization over full pairs is positive at each nonzero slope and has sixth-order leading small-slope behavior OT6–OT7.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Analytic reduction of the angular pair dual, polar perimeter and dominated convergence. Oscillatory balanced interior profiles refute a uniform remainder under a Lipschitz bound alone. Finite opposite-transfer step profiles have zero leading compatibility loss.
+
+### PIS-THREE-CELL-RADIAL-COOCCURRENCE-FINITE-AFFINE
+
+[Radial label co-occurrence and finite affine comparison](plurality-stability/THREE_CELL_RADIAL_COOCCURRENCE.md)
+
+**Exact scope:** Every pair of labels co-occurs on a positive radial set in any actual balanced planar maximizer at positive correlation. The co-occurrence mass of each pair exceeds 2.6e-6 on [.892,.90] and 8.0e-7 on [.90,.920]. The finite affine argument also gives invariance of every maximizing partition along directions perpendicular to its centroid span.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** An ordinary reflection-even competitor keeps all widths by correcting each nested-arc overlap. A finite Gaussian affine comparison uses moment matching, exact quota repair and a directed gap to a one-dimensional projection. The rank argument uses cubic quota-repair cost versus quadratic stability gain.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

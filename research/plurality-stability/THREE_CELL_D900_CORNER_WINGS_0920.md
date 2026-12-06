@@ -16,8 +16,7 @@ is strictly suboptimal throughout \([.892,.920]\) in either region:
 The uniform aligned-arc deficits are greater than .00088 and
 .00015 respectively. The [binary cap](THREE_CELL_D900_BINARY_CAP.md) handles the part
 \(y_1\ge.21175\) of each region and currently reaches to \(.21035\). The new price comparisons apply
-on \(T_0=T\cap\{y_1\le.21175\}\). The middle between the two
-wings still requires coverage.
+on \(T_0=T\cap\{y_1\le.21175\}\). The [complete two-probe comparison](THREE_CELL_D900_CORNER_COMPLETE_0920.md) now also covers the middle between the two wings.
 
 ## Directed conditional head support
 
