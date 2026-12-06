@@ -27788,6 +27788,90 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** The exact folded Mehler kernel gives strict positivity in the odd sector. A phase exchange between mirror partners at distinct radii exploits the nonconstant imaginary score along the ray. A separate compensated two-band exchange gives the directed bound and the signed upper-anchor reserve.
 
+### PIS-THREE-CELL-SHARED-CORE-MEAN-ANGULAR-995
+
+[A directed shared angular Gram covers independently varying active-core means](plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md)
+
+**Exact scope:** For every rho in [.994988,.9950016], all ordinary angular realizations in both ST33 core mean boxes are strictly suboptimal. Across eleven active annuli the second box permits independent spectator shifts of amplitude .01 and balance-preserving leading shifts of amplitude .001 with nonpositive reference price. The tail coefficient interval in this box is [163,165]; the first box uses the lower interval [158,162] and amplitudes .004 and .0005. The stated core fine-averaging extension applies under the right-contact perimeter cap or the same assumed cap.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Bound continuous Mehler pair weights and BS3 coefficients below, then check all pivots of two rational 22-by-22 Gram duals. Enclose the signed cap quadratics over the boxes. Jointly pay the aligned Taylor costs, reference score derivative and angular rate transfer.
+
+### PIS-THREE-CELL-D900-ORIENTED-WINNER-LOW-RAY-0918-0922
+
+[A complete oriented low-ray moment region excludes all stationary winners](plurality-stability/THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md)
+
+**Exact scope:** At every rho in [.918,.922], the joint OG1 oriented centroid, radial tangent and four local mass restrictions exclude all actual winners for their own adjusted scores. A common frame is used, and the same ordinary candidate gives all observations. The moment region includes the exact reference and an explicit perturbed low-ray example outside its earlier width neighborhoods.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use the oriented centroid and one width tangent to bound the actual smoothed dipole at the origin. Three positive local masses bind the stationary prices. A directed derivative and Hessian estimate yields angular width strictly less than .9 on the measured annulus.
+
+### PIS-THREE-CELL-D900-COHERENT-RADIAL-COVARIANCE-0918-0922
+
+[A whole low-ray covariance region excludes every coherent right-contact completion](plurality-stability/THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md)
+
+**Exact scope:** At every rho in [.918,.922] the OG2–OG3 observations and the shared labelled frequency Gram and conditional dipole covariance prohibit right contact. The observations include the ordinary reference and the stated perturbed low-ray realization outside the earlier width neighborhoods.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use closure to retain the same label-one conditional radius covariance and residual contrast Gram in the degree-three cap. The exact signed Hermite multiplier m-5 eliminates adverse tail terms. Check the slope lower on all 80 rate slabs.
+
+### PIS-THREE-CELL-THIN-EXTERIOR-BUFFERED-SIGNED-ENTRY
+
+[A local signed winner obstruction to thin-exterior entry](plurality-stability/THREE_CELL_THIN_EXTERIOR_PROPAGATION.md)
+
+**Exact scope:** For e<=1e-9, the buffered local conditional occupancy hypothesis XT3 forces exact thin exterior confinement and then the simplex. A nonsimplex maximizer requires a window with off-tube defect area greater than sigma^2/10. Under the separate small global mismatch guard a transferred exterior label forces the signed Mehler score contribution in XT5 to exceed 1/6 on its contracted window.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Bind the score prices by the ordinary centroid and exact translation identity. A two-half-plane Gaussian depth estimate validates the base winner after removing the off-tube defect. Recover exact confinement or the signed necessary contribution for the same actual assignment.
+
+### PIS-THREE-CELL-LINEARIZED-TUBE-CONFINEMENT-OBSTRUCTION
+
+[The exact exterior linearized equation permits small-slope nonconvergent angles](plurality-stability/THREE_CELL_THIN_EXTERIOR_PROPAGATION.md)
+
+**Exact scope:** For each rho in [.90,1), there are exterior solutions of T_r h=r h with arbitrary small derivative and angular aperture whose ratios h(x)/x have two distinct accumulation values. The conditional construction concerns the linearized equation with prescribed left data.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use a stopped Gaussian autoregression and a positive superharmonic linear-growth bound. Distinct inverse-dilation sequences retain different boundary values at the stopping time, and Mehler telescoping bounds the slope on the exterior.
+
+### PIS-THREE-CELL-REFLECTED-ORBIT-TILTED-PHASE-BALANCE
+
+[A signed reverse tilt excludes an entire connected thin mixed annulus](plurality-stability/THREE_CELL_REFLECTED_ORBIT_PHASES.md)
+
+**Exact scope:** RO6 requires three positive phase weights when the inner reverse field is even and allows arbitrary outer geometry at every rho>=.90. RO7 excludes all actual maxima on [.90,.96] under the stated connected thin mixed-annulus conditions regardless of its phase count and all geometry outside radius 2.9.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Exact reference score lines force zero reverse first tilt. The actual reciprocal-gradient budget restricts where thin-strip phases can switch. Enclose the surviving directional tilt and the largest possible cancellation by arbitrary exterior labels.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

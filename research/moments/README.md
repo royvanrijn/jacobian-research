@@ -1985,6 +1985,12 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Quadratic radial averaging for the asymmetric .995 right-contact comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_CYCLIC_FIXTURE_WIDTH_FAMILY.md) |
 | Exact rigidity for actual maximizers with thin outgoing exterior tubes | Internal result | proved | [Source](../plurality-stability/THREE_CELL_THIN_EXTERIOR_PROPAGATION.md) |
 | Balanced exchanges exclude reflected odd phases and give signed two-band reserves | Internal result | proved | [Source](../plurality-stability/THREE_CELL_REFLECTED_ORBIT_PHASES.md) |
+| A directed shared angular Gram covers independently varying active-core means | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md) |
+| A complete oriented low-ray moment region excludes all stationary winners | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md) |
+| A whole low-ray covariance region excludes every coherent right-contact completion | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md) |
+| A local signed winner obstruction to thin-exterior entry | Internal result | proved | [Source](../plurality-stability/THREE_CELL_THIN_EXTERIOR_PROPAGATION.md) |
+| The exact exterior linearized equation permits small-slope nonconvergent angles | Internal result | proved | [Source](../plurality-stability/THREE_CELL_THIN_EXTERIOR_PROPAGATION.md) |
+| A signed reverse tilt excludes an entire connected thin mixed annulus | Internal result | proved | [Source](../plurality-stability/THREE_CELL_REFLECTED_ORBIT_PHASES.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

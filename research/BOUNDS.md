@@ -560,6 +560,11 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | PIS-THREE-CELL-D900-CYCLIC-FIXTURE-WIDTH-FAMILY-892-950 | proved | Simplex deficit | The balanced FW1 and FW2 classes throughout [.892,.950]. | lower: .001 |  |
 | PIS-THREE-CELL-QUADRATIC-RADIAL-AVERAGING-RIGHT-CONTACT | proved | Permitted core panel length | FW4 right contacts under the stated mean and tail bounds. | upper: 1e-5 |  |
 | PIS-THREE-CELL-REFLECTED-ORBIT-PHASE-EXCHANGE | proved | Scalar mixed phase exchange reserve | RO4 two-band support and equal mixed mass m, rho in [.90,.94]. | lower: 11*m^2/(25*(1-rho^2)) |  |
+| PIS-THREE-CELL-SHARED-CORE-MEAN-ANGULAR-995 | proved | Simplex deficit | The larger ST33 active-core width box throughout [.994988,.9950016]. | lower: 5.1e-7 |  |
+| PIS-THREE-CELL-D900-COHERENT-RADIAL-COVARIANCE-0918-0922 | proved | Necessary excess contact slope scaled by rho | OG2–OG3 at any exact value contact in [.918,.922]. | lower: .0029 |  |
+| PIS-THREE-CELL-THIN-EXTERIOR-BUFFERED-SIGNED-ENTRY | proved | Signed Mehler force | XT5 wrong-label observation and the small global mismatch guard. | lower: 1/6 |  |
+| PIS-THREE-CELL-REFLECTED-ORBIT-TILTED-PHASE-BALANCE | proved | Inner reverse tilt magnitude | RO7 thin annular mixed geometry, rho in [.90,.96]. | lower: 2.22e-9 |  |
+| PIS-THREE-CELL-REFLECTED-ORBIT-TILTED-PHASE-BALANCE | proved | Arbitrary exterior tilt magnitude | Outside radius 2.9 for rho in [.90,.96]. | upper: 7.26e-10 |  |
 | JAC-CUBIC-CUBE-ZERO-SHARP29 | proved | least witness dimension | Least dimension of a rational homogeneous cubic map H with exact Jacobian nilpotency index 3 such that I-H is a polynomial automorphism and its inverse has degree 29 | upper: 195 |  |
 | JAC-PLANE-SIX-SHEET-SMOOTH-EXCEPTIONAL-FOLD-DEGREE48 | proved | exceptional-polar-fold-transverse-polynomial-degree | actual complex six-sheet plane Keller pair with a sole transposition branch and an exceptional (2,1,5) fold in its original normalized (a,b) chart | lower: 48 |  |
 | JAC-PLANE-SIX-SHEET-IMMERSED-TRANSPOSITION-FOLD-DEGREE54 | proved | exceptional-polar-fold-transverse-polynomial-degree | actual complex six-sheet plane Keller pair with an immersed sole transposition branch and an exceptional (2,1,5) fold in its original normalized (a,b) chart | lower: 54 |  |

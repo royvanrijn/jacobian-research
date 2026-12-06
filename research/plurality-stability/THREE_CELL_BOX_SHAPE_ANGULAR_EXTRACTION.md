@@ -1815,3 +1815,184 @@ enclosures and a full cover of the width parameters.
 ~~~sh
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -Bu research/plurality-stability/experiment_three_cell_joint_angular_allocations.py --shared-head
 ~~~
+
+
+## An active-core mean family certified by the shared Gram
+
+Let \(p^0=(x,b,b)\), \(b=(1-x)/2\), be the exact 158-annulus
+fixture in (ST15), and let \(h_1,h_2,h_3\) and \(\eta(t)\) be the
+leading directions and spectator envelopes of (TA10). Use the
+eleven zero-based active-core annuli
+\[
+  I=\{69,72,75,76,77,78,79,80,82,84,86\}.
+\]
+On each of these annuli independently choose constant \(H_c,g_c\)
+in either row below, and set them zero on the other core annuli.
+The last column is a strict lower bound on the simplex deficit
+throughout \([.994988,.9950016]\).
+
+| Bound on \(\lvert H_c\rvert\) | Bound on \(\lvert g_c\rvert\) | Interval for every \(\lambda_k\) | Deficit |
+| ---: | ---: | ---: | ---: |
+| \(.0005\) | \(.004\) | \([158,162]\) | \(3.6\cdot10^{-7}\) |
+| \(.001\) | \(.01\) | \([163,165]\) | \(5.1\cdot10^{-7}\) |
+
+Require \(\int H_c\,d\nu=0\) and
+\[
+  DU_{.995}(p^0)[(H_c,-H_c/2,-H_c/2)]\le0 .                 \tag{ST32}
+\]
+Here \(U_\rho\) is the aligned stability with all arcs independently
+centered. Only the exact linear reference score enters (ST32).
+In the tail choose the \(\lambda_k\) independently in the
+corresponding row and let \(H_t=-\sum_k\lambda_k h_k\). Choose any \(g_t\) supported on the
+tail with \(|g_t|+|H_t|/2\le\eta(t)\) there and
+\(\int(g_c+g_t)\,d\nu=0\).
+For \(H=H_c+H_t\) and \(g=g_c+g_t\), every planar ordinary
+realization of the widths
+\[
+ (x+H,\ b-H/2+g,\ b-H/2-g)
+\]
+satisfies the strict comparison in the table for its row. \(\tag{ST33}\)
+
+The two linear equalities for leading balance and zero reference
+score leave at least nine independent leading directions on \(I\).
+All eleven spectator coordinates have independent signs and
+amplitudes, since their mean can be repaired by a constant spectator
+shift in the outermost tail. That tail has Gaussian mass above .137,
+while \(\int |g_c|\,d\nu<.00056\) even in the larger box. Thus the annular means themselves
+can vary, including directions changing the first label, in
+addition to the earlier within-annulus fluctuations.
+[Leading directions and tail envelope (TA10)–(TA12)](THREE_CELL_ASYMMETRIC_995_FAMILY.md#three-independent-leading-width-directions).
+
+### A uniform directed angular loss on the core box
+
+Write \(d=1-r^2\), \(t=R^2/2\), \(a=2r\sqrt{ts}/d\), where \(r=.995\).
+On \(I_i\times I_j\), let \(a_0\ge a\) be the Arb upper endpoint of
+the concentration. Relative to the product radial probability \(d\nu(t)d\nu(s)\),
+the weight in the angular loss is the Mehler prefactor
+\(d^{-1}e^{-r^2(t+s)/d+a}\) times the angular kernel normalized as
+\(\exp(a(\cos\theta-1))\).
+The cumulative box losses are nonnegative. Their layer weights imply
+that this angular loss dominates \(a/a_0\) times the normalized
+angular loss at \(a_0\): the ratio of the two derivative weights is
+\((a/a_0)\exp((a-a_0)(\cos\theta-1))\ge a/a_0\).
+In the Mehler prefactor use the exponent
+\[
+ \frac r{1+r}(t+s)-\frac r d(\sqrt t-\sqrt s)^2
+\]
+with a lower sum and an upper absolute difference on the paired
+radial rectangle. The exact masses \(\nu(I_i)\nu(I_j)\) then give a
+constant positive kernel weight valid over that whole rectangle.
+
+Within each annulus the widths are constant but unknown in the
+coordinate boxes of (ST33). Bound the BS3 coefficient using the
+lower \(z_b=\cos(\pi(p+q))\) and the upper single-label two-mode
+tradeoff \(K\) of GAC29 and GAC20. All these widths are strictly
+between zero and one half. For fixed \(z_0=-K/4\) the BS3 coefficient
+is nondecreasing in \(z_b\): in its middle regime the secant is the
+symmetric exponential average about \(z_0\), increasing with the
+half-length. The first and last regimes are constant and increasing,
+respectively. For fixed \(z_b\) it is nondecreasing in \(z_0\),
+by its lower secant endpoint in the middle regime. This justifies
+using the directed endpoints of both width-dependent quantities
+simultaneously. The stored rational weights \(w_{ij,k}\) are
+verified below the product of these angular and radial lower
+coefficients.
+
+Let \(a_{ik}=\sin(\pi p_{ik})/\pi\) be the first moment cap for
+annulus \(i\), label \(k\), and let \(u_{ik}\) be the first moment
+of that label averaged on \(I_i\) with \(\nu\). These same vectors
+occur in every pair. They close across labels and satisfy
+\(|u_{ik}|\le a_{ik}\). Averaging the constant allocated kernel
+over each paired rectangle therefore yields angular loss at least
+\[
+ \sum_{i,j,k} w_{ij,k}
+           (a_{ik}a_{jk}-u_{ik}\cdot u_{jk}).
+\]
+Here the sum is ordered, including both orientations of a pair.
+Use the equivalent label vectors \((1,0),(0,1),(-1,-1)\)
+for ST31, since \(u_{i3}=-u_{i1}-u_{i2}\).
+The stored dual prices \(q_{ik}\) are nonnegative. Exact rational
+elimination verifies all 22 positive pivots in the joint matrix
+with blocks
+\(\sum_k(\mathbf1_{\{i=j\}}q_{ik}-w_{ij,k})b_kb_k^{\mathsf T}\).
+Thus the required lower bound is
+\(\sum_k a_k^{\mathsf T} M_k a_k\) for
+\(M_k=(w_{ij,k})_{ij}-\operatorname{diag}(q_{ik})\).
+To bound this signed quadratic across the whole width box,
+expand it at the reference cap vector. Each cap displacement
+has magnitude at most its width displacement. Retaining the
+signed linear gradient and bounding the quadratic remainder
+entrywise gives lower bounds greater than \(1.31105\cdot10^{-6}\)
+and \(8.14697\cdot10^{-7}\), respectively. We use
+\(1.3\cdot10^{-6}\) and \(8.1\cdot10^{-7}\) in the rate join. This is a fixed
+directed Gram dual over continuous radial pairs and all width
+parameters in the box. It allocates only the BS3 first-mode
+part of the loss.
+
+### Aligned cost and the rate join
+
+At the reference \(p^0\) the first variation in \(g\) cancels
+by spectator symmetry. The three leading directions pay a
+credit greater than \(4.7993\cdot10^{-7}\) times the lower
+coefficient in the corresponding row, by (TA12). For \(H_c\) use (ST32) at .995 and the
+conditional score derivative bound of (TA11). Center each
+single-label indicator by \(1/2\) in this derivative, giving
+at most \(85\) in absolute value. The directional price
+\(2(U_1-(U_2+U_3)/2)\) thus changes by at most
+\(340|\rho-.995|\). Multiplying by the radial \(L^1\) mass of
+\(H_c\) bounds its entire linear charge.
+
+Use (TA2) for the positive Taylor remainder and omit the
+negative term. For spectators, apply the three tier bounds
+with \(\eta_0=.00425\) or \(.0105\) on the core and the
+original \(\eta_1,\eta_2\) elsewhere. On the core square the cosine of the width sum is
+nonpositive. The spectator perturbations on that square vanish
+unless at least one endpoint is in \(I\), so use
+\(2\eta_0^2 d_l^2 e^{-t_{\min}/d_l}/d_u\). This follows by
+bounding the sum of the two spectator costs by the sum of
+the squared amplitudes at each endpoint, and integrating the
+decoupled exponential. On the other five rectangles use the
+same exponential split as in (TA9) with tilts
+\(.049,.765,.18,.775,.957\).
+
+For label one the Taylor term is bounded by the ordered integral
+of \(H(t)^2\) times the positive Gaussian kernel with the width-sum
+cosine coefficient. This uses \((H(t)+H(s))^2\le2H(t)^2+2H(s)^2\)
+in (TA2) and symmetry. When \(H_t(t)\ne0\), the perturbed
+width sum is at least \(.330-M(.000586)\) and at most one,
+where \(M\) is the upper coefficient in the row. The cosine caps
+are \(.746,.75\), with respective tilts \(.676,.68\) for the
+tail row. On the core row use cosine at most one and
+complete the square in \(\sqrt s\). The integrated row is at
+most \(e^{-t}(2+2\rho\sqrt{\pi t/(1-\rho^2)})\).
+This gives the core debit using \(t\le\sup I\) and its exact
+radial mass. Together with the unperturbed upper from (TA9)
+and the same simplex curvature bound 500, the aligned excess
+throughout the band is below \(9.286\cdot10^{-7}\) and
+\(2.842\cdot10^{-7}\), respectively.
+
+For the extracted angular loss apply (TA6)–(TA7) on the core
+square, with \(\sup I\) as radial bound and exponent cutoff 16
+in (TA7). The loss measure uses the actual profile and assignment
+at both rates, and the same radial square. The verified reserve
+from ST31 pays the aligned debit and gives (ST33).
+
+Finally, core fine averaging also applies with these variable
+mean targets. For a finite-perimeter partition with the stated
+tail widths and perimeter at most \(11/5\), average on core
+radial panels of physical length at most \(5\cdot10^{-5}\)
+inside their fixture annuli. If the resulting means are within
+half the summed radial \(L^1\) error \(10^{-8}\) of some (ST33)
+target on the core, (FW4) and balanced recoloring as in (TA14)
+cost at most \(1.08\cdot10^{-7}\). The deficit is still
+greater than \(2.5\cdot10^{-7}\) in the first box and \(4\cdot10^{-7}\)
+in the second. The same perimeter ceiling
+holds for an actual right contact in the band.
+[Core transfer (TA14)](THREE_CELL_ASYMMETRIC_995_FAMILY.md#combine-the-leading-changes-with-arbitrary-core-variation).
+
+~~~sh
+.venv/bin/python -Bu research/plurality-stability/check_three_cell_shared_core_gram_995.py
+~~~
+
+[Exact shared-Gram input](three_cell_shared_core_gram_995.json)
+· [Directed checker](check_three_cell_shared_core_gram_995.py).

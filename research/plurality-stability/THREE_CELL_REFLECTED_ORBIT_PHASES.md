@@ -283,6 +283,179 @@ reflection oddness. Arbitrary maximizing mixed regions need
 not have the stated strip geometry, and the full middle
 correlation band is still open.
 
+## An inner tilted-moment exclusion with arbitrary outer fields
+
+Fix \(.90\le r<1\), put \(a=9/4\) and \(\sigma^2=1-r^2\).
+Suppose the mixed strips inside \(B_a\) satisfy the preceding
+reflection-odd geometry, with no restriction outside \(B_a\).
+Suppose \(a(R)\ge\pi/30\) on a radial set
+\(I\subset[1,101/100]\) of standard Gaussian radial mass
+at least \(1/200\).
+If \(U_-\) is even inside \(B_a\), every one of the three
+mixed phases on the positive half-strip must carry more
+than \(1/20\) of the weighted mixed first moment described
+below. In particular, if this half-strip uses at most two
+phases inside \(B_a\), the assignment cannot be a winner
+for its own adjusted Gaussian scores. The all-equal field
+\(W_0\) is arbitrary, and the negative field need not be even
+outside \(B_a\).
+
+Indeed the proof of (RO2) needs only a positive-measure
+radial set of reflected strips, supplied by \(I\), so its
+reverse tilted moment consequence holds with the stated
+inner-only hypotheses. Write \(z=y_1+iy_2\) in the coordinates
+of the ray of \(D^1\). Differentiating at zero gives
+\[
+                        \int z u_2(y)\,d\gamma_{\sigma^2 I_2}(y)=0 .
+\]
+On \(D^1\) use the positive-half phases \(D_0=c\omega^j\),
+with \(|c|=1/\sqrt3\), and define their nonnegative weights
+\[
+ m_j=\int_{\substack{y\in D^1\cap B_a,\;\theta>0\\D_0(y)=c\omega^j}}
+                 |y|\sin\theta\,d\gamma_{\sigma^2 I_2}(y),
+       \qquad M=\sum_{j=0}^2 m_j.
+\]
+Reflection pairs opposite phases at the same radius, and
+\(z D_2\) is invariant under the three physical rotations.
+Using \(D_2=-\overline{D_0}\) on \(D^1\) therefore gives
+\[
+       \int_{B_a} z D_2(y)\,d\gamma_{\sigma^2 I_2}(y)
+                         =-6i\bar c \sum_{j=0}^2\bar\omega^j m_j .
+\]
+The inner contribution of \(U_-\) vanishes by evenness.
+All contributions outside \(B_a\) together have magnitude
+at most \(T_\sigma=(a+\sigma^2/a)e^{-a^2/(2\sigma^2)}\),
+using \(|u_2|\le1\) and integrating the Gaussian radial
+first moment by parts. Hence every such actual winner obeys
+\[
+ \left|\sum_j\bar\omega^j m_j\right|\le \frac{T_\sigma}{2\sqrt3},
+ \qquad
+ \frac{m_j}{M}\ \ge\ \frac{1-T_\sigma/(\sqrt3 M)}3
+                  \quad(j=0,1,2).                              \tag{RO6}
+\]
+The second inequality uses
+\(\operatorname{Re}(\omega^j\sum_k\bar\omega^k m_k)
+ =(3m_j-M)/2\). Without evenness, the outer tail and the
+signed tilt of \(U_-\) inside \(B_a\) must together cancel
+the displayed inner mixed moment.
+
+Set \(b=101/100\) and \(\vartheta=\pi/30\). Integrate
+\(\sin\theta\) from \(0\) to \(\vartheta\) on \(I\).
+The tilted radial density relative to the standard radial
+density is \(\sigma^{-2}e^{-(\sigma^{-2}-1)R^2/2}\).
+Since \(1\le R\le b\) on \(I\), this gives
+\[
+ \sqrt3 M\ \ge\
+ L_\sigma=\frac{\sqrt3(1-\cos\vartheta)}{400\pi\sigma^2}
+                      e^{-(\sigma^{-2}-1)b^2/2}.
+\]
+The ratio \(L_\sigma/T_\sigma\) decreases with \(\sigma^2\).
+Up to a positive constant it is
+\(e^{(a^2-b^2)/(2\sigma^2)}/[\sigma^2(a+\sigma^2/a)]\).
+Its smallest value on the stated range is at \(\sigma^2=.19\).
+The directed ratio exceeds \(1.18\) there, which gives
+\(m_j/M>1/20\) in (RO6).
+This restriction uses ordinary balance and winner consistency
+but no shear chart, cyclic defect cap, or independently proved
+upper anchor.
+
+## A connected thin annulus forces a phase imbalance
+
+For \(.90\le r\le.96\), let \(a=29/10\) and
+\(\alpha=1/1000\). Suppose an actual balanced planar
+maximizer has, inside \(B_a\), the reflected-odd mixed strip
+geometry on the single radial interval \(J=[1/4,3/4]\), with
+half-width in \([\alpha/2,\alpha]\) almost everywhere on \(J\).
+Assume there is no other mixed support in \(B_a\), and that \(U_-\)
+is even there. This is impossible. The mixed phases are
+unrestricted, the all-equal field is arbitrary, and no
+geometric condition is needed outside \(B_a\).
+
+Indeed (RO2) again gives the exact pair lines and the vanishing
+reverse tilted moment. For each of the three slots write \(g_j\)
+for its adjusted difference of the two available scores in the
+original indicator normalization, expressed about the reference ray.
+It vanishes on the line. Its normal derivative there is a
+real-analytic function of radius.
+
+On the open thin wedge with angular distance \(<\alpha/2\) and
+radius in the interior of \(J\), the third label cannot be a
+strict winner. Otherwise an open set would violate the
+prescribed coded palette. Reflection oddness interchanges
+the other two labels across the ray. Wherever the normal
+derivative is nonzero, the line segment is therefore a
+genuine binary interface. If the normal derivative vanished
+identically, take the first transverse Taylor coefficient of
+\(g_j\) that is nonzero on an open subinterval. Such a coefficient
+exists by analyticity and the presence of the two opposite strict
+winners. Opposite labels across the ray force its order to be
+odd. The line would be a genuine jump arc with zero gradient,
+contradicting the reciprocal-gradient bound (IB1). An isolated
+zero of the normal derivative inside \(J\) is impossible as
+well. Along the adjacent regular line segments its absolute
+value would be at most a constant times the distance to the
+zero, making the reciprocal integral infinite. Thus all three
+normal derivative signs are constant throughout \(J\).
+They select the same singleton phase at sufficiently small
+positive angle on each radius.
+[Reciprocal-gradient bound (IB1)](THREE_CELL_GLOBAL_INTERFACE_BOUNDS.md#a-global-matrix-bound-on-volume-flux)
+
+Put \(t=1-r^2\) and \(b=3/4\). The operator norm of the
+Hessian of a pair score is at most \(H=r^2/t\).
+For a unit direction, its second derivative is
+\((r^2/t)\mathbb E[(Z^2-1)\,g(Y)]\), where \(g\) is the
+difference of the two label indicators, \(Y\) is the conditional
+endpoint and \(Z\) its standardized component in that direction.
+Thus \(|g|\le1\) and \(\mathbb E|Z^2-1|=4\phi(1)<1\).
+At radius \(R\in J\) and angle \(0<\theta\le\alpha\), advance
+normally from \((R\cos\theta,0)\), and compare the normal
+derivative with its value at \((R,0)\). The error after
+dividing the pair score by the positive normal displacement
+is at most
+\[
+ A=H b\big(1-\cos\alpha+\tfrac12\sin\alpha\big).
+\]
+Call a radius bad if any of the three normal gradient lengths
+there is at most \(A\). At every other radius, all three slot
+signs persist throughout its strip, so its entire positive
+half has the common near-ray phase. Trace (IB1) gives
+\(\sum_e\int_{\Sigma_e} a_e^{-1}d\nu_e<1/r\).
+The three segments are actual interfaces, hence the bad radial
+set satisfies \(\int_{\rm bad}\phi_2(R)\,dR\le A/r\), where
+\(\phi_2(R)=(2\pi)^{-1}e^{-R^2/2}\).
+
+Let \(I_t=\int_J R\,d\nu_t(R)\), where \(\nu_t\) is the
+radial law of variance \(t\), and use the weights \(m_j,M\)
+from (RO6) on this inner mixed support. Since
+\[
+ \frac{(R^2/t)e^{-R^2/(2t)}}{\phi_2(R)}\le \frac{4\pi}{e r^2},
+\]
+the fraction of tilted paired weight on the bad radii is at most
+\[
+ \frac{1-\cos\alpha}{1-\cos(\alpha/2)}
+                  \frac{4\pi A}{e r^3 I_t}
+ \ \le\ \frac{16\pi b(1-\cos\alpha+\sin\alpha/2)}{e r t I_t}
+ \ <\ .358 .                                                    \tag{RO7}
+\]
+To enclose this ratio, \(tI_t=\int_JR^2e^{-R^2/(2t)}\,dR\)
+increases with \(t\), so use \(t=1-.96^2\) and \(r=.90\)
+in the favorable denominator. The single good phase gives
+\(\left|\sum_j\bar\omega^jm_j\right|\ge(1-2(.358))M\).
+Also \(M\ge(1-\cos(\alpha/2))I_t/(2\pi)\).
+The same directed calculation bounds the resulting inner
+reverse tilt below in magnitude by \(2.22\cdot10^{-9}\).
+The even negative field supplies zero inner tilt. Without
+any exterior assumption, \(|u_2|\le1\) bounds the outer tilt
+above by \((a+t/a)e^{-a^2/(2t)}<7.26\cdot10^{-10}\);
+use \(t=.19\) for the upper bound. This contradicts the
+vanishing reverse tilt.
+
+This is a stationary-geometry exclusion using second-variation
+stability for the gradient budget. It removes the assumed
+phase-count restriction of (RO6) for the stated connected
+thin mixed annulus. It does not impose a corresponding
+annular geometry on arbitrary maxima.
+
 ## Replay
 
 ~~~sh
