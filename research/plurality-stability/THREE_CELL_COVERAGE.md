@@ -47,7 +47,7 @@ complement.
 | --- | --- |
 | All circular masses are \(1/3\) almost everywhere | **Proved.** Circular rearrangement and its strict equality case give the simplex. [Equal-width rigidity](THREE_CELL_D900_EXTERIOR_0892.md#unrestricted-optimality-through-892) |
 | \(y_1\ge.21035\), or the first pair lies in the exact far-corner triangle | **Proved**, for every second head and every angular arrangement. [Binary cap](THREE_CELL_D900_BINARY_CAP.md) · [Complete far corner](THREE_CELL_D900_CORNER_COMPLETE_0920.md) |
-| \(x_1\ge.157\) | **Proved**, every feasible \(y_1\), second head and ordinary angular arrangement. The connected column and eastern comparison exhaust the entire range. [All first heads from .157 upward](THREE_CELL_D900_EAST_OUTER_0920.md#the-whole-first-head-range-from-157-upward) |
+| \(x_1\ge.1494\) | **Proved**, every feasible \(y_1\), second head and ordinary angular arrangement. The western extension meets the connected central and eastern comparisons. [Western extension](THREE_CELL_D900_WESTERN_EXTENSION_0920.md) · [Eastern and central range](THREE_CELL_D900_EAST_OUTER_0920.md#the-whole-first-head-range-from-157-upward) |
 | First pair in \([.208,.230]\times[.140,.196]\) | **Proved**, every compatible second head and ordinary angular arrangement. Its lower edge joins the first-ray cover and gives the middle complete column. [Central–eastern comparison](THREE_CELL_D900_CENTRAL_EAST_FULL_0920.md) |
 | First pair in \([.124,.138]\times[.170,.196]\), or in \([.138,.157]\times[.145,.196]\) | **Proved**, every compatible second head and ordinary angular arrangement. [West-flank comparison](THREE_CELL_D900_WEST_FLANK_0920.md) |
 | First pair in \([.157,.172]\times[.093,.138]\) | **Proved**, every compatible second head and ordinary angular arrangement. [West-side comparison](THREE_CELL_D900_WEST_SIDE_0920.md) |
@@ -70,7 +70,12 @@ the remaining tests below to the same candidate in each window.
 | --- | --- |
 | \(x_1<.124\) | \(y_1<.196\) |
 | \(.124\le x_1<.138\) | \(y_1<.170\) |
-| \(.138\le x_1<.157\) | \(y_1<.145\) |
+| \(.138\le x_1<.1456\) | \(y_1<.1165\) |
+| \(.1456\le x_1<.1494\) | \(y_1<.0975\) |
+
+The [western common moment ball](THREE_CELL_D900_WESTERN_MOMENT_BALL_0920.md)
+excludes all compatible profiles in its exact two-probe neighborhood
+inside these windows.
 
 A candidate at or above the simplex value in those windows must have a
 width below \(1/4\) on a set of positive radial measure.
@@ -118,6 +123,8 @@ cover their stated families throughout those intervals.
 | [Finite balanced radial relabeling](THREE_CELL_PURE_RADIAL_RELABELING.md) | \([.892,.944]\) for the explicit two-ring neighborhood | All angular arrangements of balanced width laws at summed radial \(L^1\) distance at most \(10^{-5}\) from the stated family with \(\lambda\in[.04,.08]\). An ordinary balanced competitor improves stability by more than \(5\cdot10^{-5}\). The paired averaged first-order test on those two slices still passes. |
 | [Common-sector replacement of a pure shell](THREE_CELL_PURE_SHELL_SECTOR_REPLACEMENT.md) | \([.892,.944]\) | On any radial set \(H\subset[.5,.7]\) that is pure with equal masses of two labels, the oscillation of the exterior radial score contrast at most \(\nu(H)/4\) suffices to exclude maximality. The result includes every pure tag order and every compatible exterior angle assignment, with a robust summed width \(L^1\) neighborhood of radius \(\nu(H)^2/20\). |
 | [Auxiliary Gaussian shell replacement](THREE_CELL_AUXILIARY_SHELL_BACKTRACKING.md) | \([.892,.920]\) for the adjacent near-pure core, \([.892,.944]\) for four separated core intervals, and the stated scaled families reaching 1 | The alternating tag conditions are on measured radial widths. Balanced ordinary replacements use an auxiliary Gaussian coordinate and cancel signed radial pressure through one or several exact radial moments. The conditions include all angular arrangements. |
+| [Relative nodal interpolation](THREE_CELL_RELATIVE_NODAL_COMPARISON.md) | \([.88,.95]\) | Arbitrary balanced radial widths admit a finite upper comparison with a within-panel variance loss and an error relative to the width deviation. The finite energy sign remains to be verified. |
+| [Acute interface corners](THREE_CELL_ACUTE_INTERFACE_CORNER.md) | \(0<r<1\) | Two incident, distinct-tag arcs in the specified physical disk violate stability if they have long fixed-tag collars and retain the acute secant comparison over the first four noise scales. |
 | [Finite local auxiliary swaps](THREE_CELL_LOCAL_AUXILIARY_SWAP.md) | \(0<r<1\) | XS1–XS3 give an affine score and occupancy inequality for actual maximizers. Directed replay of two specific ordinary reconstructions gives improving swaps throughout [.892,.920]. |
 | [Reciprocal angular impurity](THREE_CELL_RECIPROCAL_ANGULAR_IMPURITY.md) | \(0<r<1\); a directed physical annulus on \([.892,.920]\) | Actual maximizing widths and angular gaps satisfy the positive radial operator bound RIc. On \([.4,.5]\) physical radius it excludes \(.996\le p_i<1\) almost everywhere. In a certified binary disk, positive inner minority mass also forces mean minority width \(>.02038\) on the stated noise-scale annulus. |
 | [Curvature, closed interfaces and shared score variance](THREE_CELL_CURVATURE_SHORT_INTERFACE_EXCLUSION.md) | No centered binary loop in \(B_{\sqrt2}\) for \(0<r<1\); additional tests on \([.892,.944]\) | The arbitrary-length loop exclusion uses the same-tag interaction and arclength chord bound. The annular score tests require third-label clearance or the common score chart, and an inner strict winner of the indicated label. |
@@ -163,8 +170,8 @@ The unclassified first heads still require a complete upper comparison.
 ## Three missing implications
 
 1. **Cover the unclassified first heads at .920.** The direct comparisons
-   cover every feasible first head with \(x_1\ge.157\). The three windows
-   with \(x_1<.157\) still require a direct upper or a proof that actual
+   cover every feasible first head with \(x_1\ge.1494\). The four windows
+   with \(x_1<.1494\) still require a direct upper or a proof that actual
    maximizers satisfy one of the existing exclusion tests. Such a proof
    would finish the .920 checkpoint.
 2. **Control angular compatibility beyond the aligned comparison.**

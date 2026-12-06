@@ -2102,6 +2102,13 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Complete extended D900 first-moment column through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_EAST_UNDER_LINK_0920.md) |
 | Direct comparison on the remaining eastern D900 first heads through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_EAST_OUTER_0920.md) |
 | Every feasible D900 first head from .157 upward is excluded through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_EAST_OUTER_0920.md) |
+| Direct D900 comparisons on seven western rectangles through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_WESTERN_SLICES_0920.md) |
+| Four further direct western D900 rectangles through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_WESTERN_EXTENSION_0920.md) |
+| Every feasible D900 first head from .1494 upward is excluded through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_WESTERN_EXTENSION_0920.md) |
+| Five western moment ellipsoids through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_WESTERN_MOMENT_BALL_0920.md) |
+| Relative finite radial interpolation with a within-panel variance loss | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RELATIVE_NODAL_COMPARISON.md) |
+| Acute interface corners with long distinct-tag arms are unstable | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ACUTE_INTERFACE_CORNER.md) |
+| Exact product factorization for the Gaussian compact pinning comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXACT_PRODUCT_CORE_PINNING.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
