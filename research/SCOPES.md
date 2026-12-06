@@ -25954,6 +25954,76 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Keep the balanced Gaussian origin probe and the negative even angular terms in the exact AP4 head Gram. Directed rank-one projection with a frozen midpoint and explicit tilted reciprocal-row drift verifies all nine slabs.
 
+### PIS-THREE-CELL-ANGULAR-RADIAL-SPECTRAL-GAP
+
+[Uniform radial spectral gap in every angular harmonic](plurality-stability/THREE_CELL_ANGULAR_RADIAL_SPECTRAL_GAP.md)
+
+**Exact scope:** For every r in (0,1) and every planar angular harmonic, row normalization gives a reversible radial Markov operator with contraction factor at most r² on centered L². Its Dirichlet form dominates (1−r²) times weighted radial variance. AR2 retains the conditional angular variance at fixed weighted mean sines.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The positive Bessel expansion is a gamma mixture with a tilted beta–Poisson count. An ordered coupling gives Lipschitz contraction r², hence the centered L² bound by selfadjointness.
+
+### PIS-THREE-CELL-D900-LOCAL-WIDTH-GRAPH-OBSTRUCTION-23-25
+
+[Directed fixed-head obstruction for independent tangents and its angular repair](plurality-stability/THREE_CELL_D900_WIDTH_GRAPH_OBSTRUCTION_0920.md)
+
+**Exact scope:** At .920 a rational local width law at the stated feasible two-probe head forces positive upper value for the independent radial/angle tangent family with c≥.89, for any admitted probe penalty and even with head-dependent prices. The all-mode spectral-gap charge makes the repaired value of this same law less than −.0061 at fixed weighted mean sines for every c<1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Directed ordinary balance, finite polar gain and angular variance, fine radial variance, and rigorous full positive tails verify the obstruction and the repaired value. The repaired calculation concerns the single rational law.
+
+### PIS-THREE-CELL-ANGULAR-AGGREGATE-TRANSLATION-OBSTRUCTION
+
+[Aggregate angular convolution with exact marginals can miss the radial width constraint](plurality-stability/THREE_CELL_ANGULAR_TRANSLATION_AGGREGATE_OBSTRUCTION.md)
+
+**Exact scope:** For the stated two equally weighted width types and a box angular kernel of length L=1/m, m≥6 divisible by three, one simplex-valued common preimage saturates three aligned marginals and the exact convolution constraints. The radial width support condition excludes that example and separates its first score in L¹ by at least L/72 from every rotated witness. A positive-width interval of box lengths gives the stated near-saturation with exact convex order.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Construct explicit angular ramps and test radial width capacity using a union of box windows. The common extraction uses a positive-width subdensity of the Gaussian layer-cake representation with nonnegative decreasing remainder.
+
+### PIS-THREE-CELL-WEIGHTED-ORIGIN-FLUX-DILATION-LOWER-BOUND
+
+[Weighted origin flux and measurable dilation bounds](plurality-stability/THREE_CELL_WEIGHTED_ORIGIN_FLUX_AND_INDEPENDENT_SHIFTS.md)
+
+**Exact scope:** For every balanced planar maximizer at positive correlation, express the origin score imbalance as weighted normal flux and couple it with the dilation and true second-degree moment channels. Upper bounds on the origin imbalance in terms of the dilation energy allow arbitrary cell connectivity. The origin-score lower bound on [.892,.928] then gives the stated necessary dilation energy for nonsimplex maximizers.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use Gaussian divergence of the radial field, second variation and positive volume-flux bounds. The weighted pair formulas and shifted flux retain the same partition and measured radial moment.
+
+### PIS-THREE-CELL-INDEPENDENT-AFFINE-SHIFT-OBSTRUCTION
+
+[Independent noisy affine shifts of a maximizer lose stability](plurality-stability/THREE_CELL_WEIGHTED_ORIGIN_FLUX_AND_INDEPENDENT_SHIFTS.md)
+
+**Exact scope:** For an actual balanced three-cell maximizing partition in its full active plane, near-identity independent nonlinear Gaussian-auxiliary shifts have the stated strict quadratic stability loss when quota errors are o(q²). At any finite nonzero amplitude, an exactly balanced construction with invertible base affine map can tie only if the independent auxiliary selector is affine almost everywhere.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The perturbative argument compares a Gaussian pair with the same covariance and uses positivity of the Hermite covariance loss. The exact finite comparison combines dimension reduction, uniqueness of the balancing translation, and absence of nonzero periods.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

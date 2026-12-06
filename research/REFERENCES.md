@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2107 cited resources; 627 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2108 cited resources; 627 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-253 scoped comparisons name 604 DAG nodes, including 187 of 6049 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+253 scoped comparisons name 604 DAG nodes, including 187 of 6054 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -561,6 +561,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Belabas, Theorem 1.1 and Lemma 1.6](https://www.math.u-bordeaux.fr/~kbelabas/research/mathcomp97.pdf) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Belyi Maps from Zeroes of Hypergeometric Polynomials](https://www.mdpi.com/2227-7390/13/1/156) | paper | source_read | [factorial/image-rigidity/sources/vidunas-belyi-2025.pdf](factorial/image-rigidity/sources/vidunas-belyi-2025.pdf) :: Actual publisher Eq98 printed15 | 2 uses; FACT-QUARTIC-BELYI |
 | [Bennett–Ghadermarzi, Section 2](https://arxiv.org/abs/1311.7077) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
+| [Berry–Esseen bounds in the Breuer–Major CLT and Gebelein’s inequality](https://doi.org/10.1214/19-ECP241) | paper | source_read | not retained; citation/application boundary recorded | 1 uses;  |
 | [Betti maps, Pell equations in polynomials and almost-Belyi maps](https://doi.org/10.1017/fms.2022.77) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; ARITH-GENUS-THREE-PELL-NORM-EXACT-WILD-VIRTUALITY, ARITH-LYW-NO-POLYNOMIAL-PELL-UNIT, ARITH-PELL-SQUARE-PLUS-ONE-NONCUBE-UNIT, GAP-ARITH-PELL-FIVE-CLASS-NONCUBE-UNIT-FAMILY, HOPF-ODD-START-FIXED-COORDINATE-FIBRE-CLASSIFICATION |
 | [Beweis einer Baudetschen Vermutung](https://cir.nii.ac.jp/crid/1573387449045250304) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; ARITH-ERDOS675-EVEN-QUARTIC-NORM-OBSTRUCTION, EXT-ERDOS675-VAN-DER-WAERDEN-TWO-COLOUR |
 | [Beyond the LSD method for the partial sums of multiplicative functions](https://doi.org/10.1007/s11139-018-0119-3) | paper | source_read | [arithmetic/sources/granville-koukoulopoulos-1710.01389v3.pdf](arithmetic/sources/granville-koukoulopoulos-1710.01389v3.pdf) :: Theorem 1 and equations (1.2), (1.4) and (1.5) | 1 uses; ARITH-COUPLED-MIXED-FIXED-RESIDUE-MEANS, EXT-ARITH-GK-BOUNDED-MULTIPLICATIVE-MEANS |
@@ -1855,7 +1856,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Retained source: saff-varga-1976-sharpness](https://www.math.kent.edu/~varga/pub/paper_98.pdf) | paper | source_read | [factorial/image-rigidity/sources/saff-varga-1976-sharpness.pdf](factorial/image-rigidity/sources/saff-varga-1976-sharpness.pdf) :: Retained primary source; exact use and review scope in source_ledger.json | 1 uses;  |
 | [Revisiting the classification of homogeneous 3-Sasakian and quaternionic Kähler manifolds](https://link.springer.com/content/pdf/10.1007/s40879-023-00601-8.pdf) | paper | source_read | [foundations/extended-geometry/sources/goertsches-roschig-stecker-quaternionic-2023.pdf](foundations/extended-geometry/sources/goertsches-roschig-stecker-quaternionic-2023.pdf) :: Corollary1.3 statement printed3 ONLY;no classification proof imported. | 1 uses; WOLF-CLASSICAL-WOLF-IDENTIFICATION-AND-EXCEPTIONAL-EXAMPLES |
 | [Ricci](https://doi.org/10.1007/BF03017586) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
-| [Ricci curvature of Markov chains on metric spaces](https://arxiv.org/abs/math/0701886) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
+| [Ricci curvature of Markov chains on metric spaces](https://arxiv.org/abs/math/0701886) | paper | citation_only | not retained; citation/application boundary recorded | 2 uses;  |
 | [Riemann-Hurwitz](https://stacks.math.columbia.edu/tag/0C1B) | web | source_read | [dixmier/dixmier-formal-lifting/sources/stacks-0C1B.html](dixmier/dixmier-formal-lifting/sources/stacks-0C1B.html) :: Exact cached version inspected for the scoped theorem application | 4 uses; DIX-COPRIME-SCALAR-ALGEBRAIC-BRANCH-EXCLUSION, DIX-QEP1, DIX-QSO3A-ALGEBRAIC-RATIONALITY, EXT-RIEMANN-HURWITZ-CHAR0-CURVES, HOPF-DZ-LOG-STABLE-FIELD-RIGIDITY |
 | [Riemann–Hilbert analysis for Jacobi polynomials orthogonal on a single contour](https://arxiv.org/abs/math/0410320v1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-LINKED-BETA-INDIVIDUAL-DISCRIMINANT, GAP-FACTORIAL-BINARY-LINKED-BETA-COPRIMALITY |
 | [Rigid irregular connections on P¹](https://arxiv.org/html/0808.0742) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; DIX-EXT-FOURIER-RANK |

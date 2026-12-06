@@ -1854,6 +1854,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Exact interpolation guards for head-dependent signed width prices | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_SINGLE_PRICE_OBSTRUCTION_0920.md) |
 | Exact saturation of a latent angular marginal-score relaxation | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LATENT_MARGINAL_MIXABILITY.md) |
 | Unrestricted-width comparison from the center score through .928 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_AP4_CENTER_PRESSURE.md) |
+| Uniform radial spectral gap in every angular harmonic | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ANGULAR_RADIAL_SPECTRAL_GAP.md) |
+| Directed fixed-head obstruction for independent tangents and its angular repair | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_WIDTH_GRAPH_OBSTRUCTION_0920.md) |
+| Aggregate angular convolution with exact marginals can miss the radial width constraint | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ANGULAR_TRANSLATION_AGGREGATE_OBSTRUCTION.md) |
+| Weighted origin flux and measurable dilation bounds | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WEIGHTED_ORIGIN_FLUX_AND_INDEPENDENT_SHIFTS.md) |
+| Independent noisy affine shifts of a maximizer lose stability | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WEIGHTED_ORIGIN_FLUX_AND_INDEPENDENT_SHIFTS.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

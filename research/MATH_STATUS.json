@@ -40612,6 +40612,116 @@
               "domain": "Every balanced nonconstant profile with nonnegative aligned-arc gain at r∈[.892,.928]."
             }
           ]
+        },
+        {
+          "id": "PIS-THREE-CELL-ANGULAR-RADIAL-SPECTRAL-GAP",
+          "title": "Uniform radial spectral gap in every angular harmonic",
+          "canonical_source": "plurality-stability/THREE_CELL_ANGULAR_RADIAL_SPECTRAL_GAP.md",
+          "scope": "For every r in (0,1) and every planar angular harmonic, row normalization gives a reversible radial Markov operator with contraction factor at most r² on centered L². Its Dirichlet form dominates (1−r²) times weighted radial variance. AR2 retains the conditional angular variance at fixed weighted mean sines.",
+          "verification_note": "The positive Bessel expansion is a gamma mixture with a tilted beta–Poisson count. An ordered coupling gives Lipschitz contraction r², hence the centered L² bound by selfadjointness.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [],
+          "bounds": [
+            {
+              "quantity": "Gap of the row-normalized radial operator in angular harmonic m",
+              "sense": "lower",
+              "expression": "1-r^2",
+              "domain": "Every planar angular harmonic m>=0 and 0<r<1."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-LOCAL-WIDTH-GRAPH-OBSTRUCTION-23-25",
+          "title": "Directed fixed-head obstruction for independent tangents and its angular repair",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_WIDTH_GRAPH_OBSTRUCTION_0920.md",
+          "scope": "At .920 a rational local width law at the stated feasible two-probe head forces positive upper value for the independent radial/angle tangent family with c≥.89, for any admitted probe penalty and even with head-dependent prices. The all-mode spectral-gap charge makes the repaired value of this same law less than −.0061 at fixed weighted mean sines for every c<1.",
+          "verification_note": "Directed ordinary balance, finite polar gain and angular variance, fine radial variance, and rigorous full positive tails verify the obstruction and the repaired value. The repaired calculation concerns the single rational law.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_width_graph_obstruction_0920.py",
+          "artifact_hash": "sha256:50ed968e4c4675e2b21e2d43ab90273afc8e6347b4d0d7ed03c066e2d8493021",
+          "evidence": [
+            "plurality-stability/three_cell_d900_width_graph_obstruction_0920.json"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_width_graph_obstruction_0920.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Fixed-head independent tangent upper value forced by the local width law",
+              "sense": "lower",
+              "expression": "9/50000",
+              "domain": "The stated two-probe head at r=.920 with the full angular diagonal and c≥.89."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-ANGULAR-AGGREGATE-TRANSLATION-OBSTRUCTION",
+          "title": "Aggregate angular convolution with exact marginals can miss the radial width constraint",
+          "canonical_source": "plurality-stability/THREE_CELL_ANGULAR_TRANSLATION_AGGREGATE_OBSTRUCTION.md",
+          "scope": "For the stated two equally weighted width types and a box angular kernel of length L=1/m, m≥6 divisible by three, one simplex-valued common preimage saturates three aligned marginals and the exact convolution constraints. The radial width support condition excludes that example and separates its first score in L¹ by at least L/72 from every rotated witness. A positive-width interval of box lengths gives the stated near-saturation with exact convex order.",
+          "verification_note": "Construct explicit angular ramps and test radial width capacity using a union of box windows. The common extraction uses a positive-width subdensity of the Gaussian layer-cake representation with nonnegative decreasing remainder.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": []
+        },
+        {
+          "id": "PIS-THREE-CELL-WEIGHTED-ORIGIN-FLUX-DILATION-LOWER-BOUND",
+          "title": "Weighted origin flux and measurable dilation bounds",
+          "canonical_source": "plurality-stability/THREE_CELL_WEIGHTED_ORIGIN_FLUX_AND_INDEPENDENT_SHIFTS.md",
+          "scope": "For every balanced planar maximizer at positive correlation, express the origin score imbalance as weighted normal flux and couple it with the dilation and true second-degree moment channels. Upper bounds on the origin imbalance in terms of the dilation energy allow arbitrary cell connectivity. The origin-score lower bound on [.892,.928] then gives the stated necessary dilation energy for nonsimplex maximizers.",
+          "verification_note": "Use Gaussian divergence of the radial field, second variation and positive volume-flux bounds. The weighted pair formulas and shifted flux retain the same partition and measured radial moment.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": []
+        },
+        {
+          "id": "PIS-THREE-CELL-INDEPENDENT-AFFINE-SHIFT-OBSTRUCTION",
+          "title": "Independent noisy affine shifts of a maximizer lose stability",
+          "canonical_source": "plurality-stability/THREE_CELL_WEIGHTED_ORIGIN_FLUX_AND_INDEPENDENT_SHIFTS.md",
+          "scope": "For an actual balanced three-cell maximizing partition in its full active plane, near-identity independent nonlinear Gaussian-auxiliary shifts have the stated strict quadratic stability loss when quota errors are o(q²). At any finite nonzero amplitude, an exactly balanced construction with invertible base affine map can tie only if the independent auxiliary selector is affine almost everywhere.",
+          "verification_note": "The perturbative argument compares a Gaussian pair with the same covariance and uses positivity of the Hermite covariance loss. The exact finite comparison combines dimension reduction, uniqueness of the balancing translation, and absence of nonzero periods.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": []
         }
       ],
       "open_questions": [
@@ -604120,6 +604230,82 @@
           "sha256": "810acbd464e9c1bd6f0cfe817e57e0510744714263e9f95f24468ba1024a4e99",
           "locator": "OP1–OP2, balanced signed Gram and the pressure-or-displacement bound"
         }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-ANGULAR-RADIAL-SPECTRAL-GAP",
+        "premises": [
+          "PIS-THREE-CELL-EXACT-DIAGONAL-VARIANCE"
+        ],
+        "conclusion": "PIS-THREE-CELL-ANGULAR-RADIAL-SPECTRAL-GAP",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_ANGULAR_RADIAL_SPECTRAL_GAP.md",
+          "sha256": "6cb4322d237ff2d4793e7876163258bfa3a4f99237e864e0ef66f259277ce773",
+          "locator": "Conditional radial transition, spectral contraction, and AR1–AR2"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-LOCAL-WIDTH-GRAPH-OBSTRUCTION-23-25",
+        "premises": [
+          "PIS-THREE-CELL-D900-RECENTERED-RAY-BALANCED-BAND-23-25",
+          "PIS-THREE-CELL-ANGULAR-RADIAL-SPECTRAL-GAP"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-LOCAL-WIDTH-GRAPH-OBSTRUCTION-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_WIDTH_GRAPH_OBSTRUCTION_0920.md",
+          "sha256": "c7885d9581b2ea35398df3b56ec1a235b86d6bd3c8657823fb063c3053e1d516",
+          "locator": "Directed fixed-head witness and effect of paying angular variance"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-ANGULAR-AGGREGATE-TRANSLATION-OBSTRUCTION",
+        "premises": [
+          "PIS-THREE-CELL-LATENT-SHORT-SCORE-MARGINAL-OBSTRUCTION",
+          "PIS-THREE-CELL-LATENT-TRIPLE-FULL-KERNEL-LOSS"
+        ],
+        "conclusion": "PIS-THREE-CELL-ANGULAR-AGGREGATE-TRANSLATION-OBSTRUCTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_ANGULAR_TRANSLATION_AGGREGATE_OBSTRUCTION.md",
+          "sha256": "e9280dd650f1c41169033d21e0439f0cc1168f2f4be2ffa8a00b6c72f998b632",
+          "locator": "ATM1–ATM3 and positive-width layer-cake extraction"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-WEIGHTED-ORIGIN-FLUX-DILATION-LOWER-BOUND",
+        "premises": [
+          "PIS-THREE-CELL-GLOBAL-FLUX-MATRIX",
+          "PIS-THREE-CELL-DILATION-CONICAL-BASIN-ENTRY",
+          "PIS-THREE-CELL-ORIGIN-SCORE-PRESSURE-BAND-116-125"
+        ],
+        "conclusion": "PIS-THREE-CELL-WEIGHTED-ORIGIN-FLUX-DILATION-LOWER-BOUND",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_WEIGHTED_ORIGIN_FLUX_AND_INDEPENDENT_SHIFTS.md",
+          "sha256": "e1f8860865f0e068645de34cbe30c6187af7a55738b173723a604cc27267251b",
+          "locator": "OF1–OF6, radial origin flux, weighted pair identities, and dilation bounds"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-INDEPENDENT-AFFINE-SHIFT-OBSTRUCTION",
+        "premises": [
+          "PIS-THREE-CELL-RADIAL-COOCCURRENCE-FINITE-AFFINE",
+          "PIS-THREE-CELL-MAXIMIZER-FULL-ACTIVE-RANK",
+          "PIS-THREE-CELL-UNIQUE-BALANCING-TRANSLATION"
+        ],
+        "conclusion": "PIS-THREE-CELL-INDEPENDENT-AFFINE-SHIFT-OBSTRUCTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_WEIGHTED_ORIGIN_FLUX_AND_INDEPENDENT_SHIFTS.md",
+          "sha256": "e1f8860865f0e068645de34cbe30c6187af7a55738b173723a604cc27267251b",
+          "locator": "OF7–OF8 and exact obstruction at finite amplitude"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -697847,6 +698033,12 @@
               "locator": "Angular variance and phase prices at high correlations",
               "role": "context",
               "application_locator": "Wasserstein contraction and L² spectral gaps"
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_ANGULAR_RADIAL_SPECTRAL_GAP.md",
+              "locator": "From Lipschitz contraction to the quadratic bound",
+              "role": "context",
+              "application_locator": "Proposition 30, the reversible Lipschitz argument"
             }
           ]
         },
@@ -698137,6 +698329,30 @@
               "path": "plurality-stability/THREE_CELL_LATENT_MARGINAL_MIXABILITY.md",
               "locator": "The marginal relaxation",
               "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-PIS-NOURDIN-PECCATI-YANG-GEBELEIN",
+          "title": "Berry–Esseen bounds in the Breuer–Major CLT and Gebelein’s inequality",
+          "title_status": "source_title",
+          "citation": "I. Nourdin, G. Peccati and X. Yang, Electronic Communications in Probability 24 (2019), paper 34, 1–12.",
+          "urls": [
+            "https://doi.org/10.1214/19-ECP241"
+          ],
+          "local_sources": [],
+          "identifiers": {
+            "doi": "10.1214/19-ECP241"
+          },
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Theorem 2.3 gives the Hermite-rank covariance bound for centered square-integrable Gaussian functionals. The present proof obtains the equality condition from the elementary Hermite sum for identical functions at fixed correlation.",
+          "uses": [
+            {
+              "path": "plurality-stability/THREE_CELL_WEIGHTED_ORIGIN_FLUX_AND_INDEPENDENT_SHIFTS.md",
+              "locator": "Obstruction to independent auxiliary shifts",
+              "role": "context",
+              "application_locator": "Theorem 2.3 and Appendix"
             }
           ]
         }
@@ -975196,6 +975412,118 @@
           ],
           "statements": [],
           "explanation": "Jensen loss, directed witness and competing quadratic penalties"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_ANGULAR_RADIAL_SPECTRAL_GAP.md",
+          "sha256": "6cb4322d237ff2d4793e7876163258bfa3a4f99237e864e0ef66f259277ce773",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-ANGULAR-RADIAL-SPECTRAL-GAP"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-EXACT-DIAGONAL-VARIANCE"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Conditional radial transition, spectral contraction, and AR1–AR2"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_ANGULAR_TRANSLATION_AGGREGATE_OBSTRUCTION.md",
+          "sha256": "e9280dd650f1c41169033d21e0439f0cc1168f2f4be2ffa8a00b6c72f998b632",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-ANGULAR-AGGREGATE-TRANSLATION-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-LATENT-SHORT-SCORE-MARGINAL-OBSTRUCTION",
+            "PIS-THREE-CELL-LATENT-TRIPLE-FULL-KERNEL-LOSS"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "ATM1–ATM3 and positive-width layer-cake extraction"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_D900_WIDTH_GRAPH_OBSTRUCTION_0920.md",
+          "sha256": "c7885d9581b2ea35398df3b56ec1a235b86d6bd3c8657823fb063c3053e1d516",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-D900-LOCAL-WIDTH-GRAPH-OBSTRUCTION-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-RECENTERED-RAY-BALANCED-BAND-23-25",
+            "PIS-THREE-CELL-ANGULAR-RADIAL-SPECTRAL-GAP"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Directed fixed-head witness and effect of paying angular variance"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_WEIGHTED_ORIGIN_FLUX_AND_INDEPENDENT_SHIFTS.md",
+          "sha256": "e1f8860865f0e068645de34cbe30c6187af7a55738b173723a604cc27267251b",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-WEIGHTED-ORIGIN-FLUX-DILATION-LOWER-BOUND",
+            "PIS-THREE-CELL-INDEPENDENT-AFFINE-SHIFT-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-GLOBAL-FLUX-MATRIX",
+            "PIS-THREE-CELL-DILATION-CONICAL-BASIN-ENTRY",
+            "PIS-THREE-CELL-ORIGIN-SCORE-PRESSURE-BAND-116-125",
+            "PIS-THREE-CELL-RADIAL-COOCCURRENCE-FINITE-AFFINE",
+            "PIS-THREE-CELL-MAXIMIZER-FULL-ACTIVE-RANK",
+            "PIS-THREE-CELL-UNIQUE-BALANCING-TRANSLATION"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "OF1–OF6, radial origin flux, weighted pair identities, and dilation bounds"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_width_graph_obstruction_0920.py",
+          "sha256": "50ed968e4c4675e2b21e2d43ab90273afc8e6347b4d0d7ed03c066e2d8493021",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-LOCAL-WIDTH-GRAPH-OBSTRUCTION-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-RECENTERED-RAY-BALANCED-BAND-23-25",
+            "PIS-THREE-CELL-ANGULAR-RADIAL-SPECTRAL-GAP"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Directed fixed-head witness and effect of paying angular variance"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_width_graph_obstruction_0920.json",
+          "sha256": "2d747f4f5294b27fa4d134830d9760101b76b2aa81456de6231bff6cd65d7bf6",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-LOCAL-WIDTH-GRAPH-OBSTRUCTION-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-RECENTERED-RAY-BALANCED-BAND-23-25",
+            "PIS-THREE-CELL-ANGULAR-RADIAL-SPECTRAL-GAP"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Directed fixed-head witness and effect of paying angular variance"
         }
       ]
     },

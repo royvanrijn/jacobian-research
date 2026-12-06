@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 17516 claim/source nodes, 14219 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 750; proved: 16692.
+The graph contains 17521 claim/source nodes, 14224 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 750; proved: 16697.
 
 The complete endpoint inventory contains 752 records. Curated topic obligation lists omit 103 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -2228,6 +2228,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | [PIS-THREE-CELL-D900-VERTEX-INTERPOLATED-WIDTH-PRICE](plurality-stability/THREE_CELL_D900_SINGLE_PRICE_OBSTRUCTION_0920.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-LATENT-SHORT-SCORE-MARGINAL-OBSTRUCTION](plurality-stability/THREE_CELL_LATENT_MARGINAL_MIXABILITY.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-ORIGIN-SCORE-PRESSURE-BAND-116-125](plurality-stability/THREE_CELL_AP4_CENTER_PRESSURE.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-ANGULAR-RADIAL-SPECTRAL-GAP](plurality-stability/THREE_CELL_ANGULAR_RADIAL_SPECTRAL_GAP.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-D900-LOCAL-WIDTH-GRAPH-OBSTRUCTION-23-25](plurality-stability/THREE_CELL_D900_WIDTH_GRAPH_OBSTRUCTION_0920.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-ANGULAR-AGGREGATE-TRANSLATION-OBSTRUCTION](plurality-stability/THREE_CELL_ANGULAR_TRANSLATION_AGGREGATE_OBSTRUCTION.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-WEIGHTED-ORIGIN-FLUX-DILATION-LOWER-BOUND](plurality-stability/THREE_CELL_WEIGHTED_ORIGIN_FLUX_AND_INDEPENDENT_SHIFTS.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-INDEPENDENT-AFFINE-SHIFT-OBSTRUCTION](plurality-stability/THREE_CELL_WEIGHTED_ORIGIN_FLUX_AND_INDEPENDENT_SHIFTS.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -2767,7 +2772,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 83 routes (5027 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 83 routes (5032 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
