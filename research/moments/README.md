@@ -2035,6 +2035,10 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Stationary annular prices bound the shared first-residue score Gram | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md) |
 | Exact Gaussian mass taper controls binary collar gluing relatively | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_RELATIVE_GAUSSIAN_TAPER.md) |
 | Exact balance and rotation alignment leave a translation gluing cost | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_RELATIVE_GAUSSIAN_TAPER.md) |
+| Fixed D900 cone and arbitrary-width local comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FIXED_D900_WIDTH_BASIN.md) |
+| An annular mean winner exclusion without angular alignment | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md) |
+| Price-adjusted pinning in a translated tripod pose | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_PRICED_MOVING_POSE_PINNING.md) |
+| All-head signed width floor with a relative exception debit | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_WIDTH_FLOOR.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

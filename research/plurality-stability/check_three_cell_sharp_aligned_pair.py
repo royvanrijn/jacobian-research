@@ -47,11 +47,13 @@ def lower_rows(rate, refinement, alpha=Q(0)):
         yield left/scale,None if right is None else right/scale,bound,False
 
 
-def gram(lo, hi, n, refinement, tail_kind, alpha=Q(0)):
+def gram(lo, hi, n, refinement, tail_kind, alpha=Q(0), *, row_builder=None):
+    if row_builder is None:
+        row_builder = lower_rows
     powers=[arb(0) for _ in range(4*n+1)]
     tail_ratio=arb(0)
     excess=arb(0)
-    for a,b,c,origin in lower_rows(lo, refinement, alpha):
+    for a,b,c,origin in row_builder(lo, refinement, alpha):
         l=enclose(a).sqrt()
         h=None if b is None else enclose(b).sqrt()
         pp=moments(arb(1),l,h,4*n+1)

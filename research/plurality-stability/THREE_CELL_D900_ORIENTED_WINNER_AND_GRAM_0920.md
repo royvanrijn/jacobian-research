@@ -648,3 +648,146 @@ partition provides an attained set of such observations.
 
 [Shared radial covariance and angular alias budgets (AL15)–(AL18)](THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md#a-radial-covariance-budget-shared-by-the-labelled-angular-blocks)
 · [Directed replay](check_three_cell_d900_annular_winner_gate_0920.py).
+
+### Radial mean separation forces a pure core
+
+The first-residue row can be replaced by a radial-only exclusion when
+the outer majority is strong. Write \(W=T_r(f_i-f_j)\), let \(\beta\)
+be the price difference, and write \(q_{ij}(s)\) for the circular mean
+of \(W\) about the origin. Put
+\[
+  L=\frac{r}{\sqrt{1-r^2}}\sqrt{\frac2\pi},\qquad
+  H=\frac{4r^2\phi(1)}{1-r^2}.
+\]
+The usual Gaussian score derivative bounds give
+\(\|\nabla W\|_\infty\le L\) and
+\(\|D^2W\|_{\mathrm{op},\infty}\le H\). Fix
+\(R>\delta>0\), \(\varepsilon>0\), and \(0<p\le 1\). Suppose
+label \(j\) has positive mass in \(B_\varepsilon\) and label \(i\)
+occupies at least fraction \(p\) of the Gaussian annular mass
+on \(R-\delta\le |x|\le R+\delta\). Then every score winner satisfies
+\[
+\begin{aligned}
+ q_{ij}(0)-q_{ij}(R)
+ \ \le\ L(\varepsilon+\delta)
+ +\min\left\{
+   \frac{\pi}{2}L(R+\delta)(1-p)^2,\quad
+   \frac{\pi^2}{3}\big[L(R+\delta)+H(R+\delta)^2\big](1-p)^3
+ \right\}.
+                                                        \tag{AW3}
+\end{aligned}
+\]
+A positive core intersection supplies
+\(\beta\ge q_{ij}(0)-L\varepsilon\). By Fubini there is a good test
+radius \(s\in[R-\delta,R+\delta]\) with circular width at least
+\(p\) and the score winner condition holding for almost every
+assigned angle. On this circle let \(g(\theta)=W(s,\theta)-\beta\).
+Its open negative set has arc lengths \(l_k\) with
+\(\sum_k l_k\le 2\pi(1-p)\). Its endpoints have score zero.
+Within a component, at angular distance \(u\) from its left endpoint,
+\[
+  g_-(u)\le Ls\min(u,l_k-u),\qquad
+  g_-(u)\le \tfrac12(Ls+Hs^2)u(l_k-u).
+\]
+The first bound uses \(|g'|\le Ls\). The second follows by
+concavity of \(g(u)+(Ls+Hs^2)u(l_k-u)/2\), using
+\(g''\le Ls+Hs^2\) by the chain rule.
+Sum the integrals, divide by \(2\pi\), and use
+\(\sum l_k^m\le(\sum l_k)^m\) for \(m=2,3\).
+Since \(q_{ij}(s)-\beta\ge-\int g_-\,d\sigma\) and
+\(|q_{ij}(R)-q_{ij}(s)|\le L\delta\), this proves (AW3).
+
+In particular, at every \(r\in[.892,.922]\), every score winner
+satisfies at least one of the following three *affine radial*
+conditions, with \(R=.39\):
+\[
+\begin{array}{ll}
+ \text{core:}& \gamma(A_j\cap B_{.005})=0,\\
+ \text{annulus:}&
+ \gamma(A_i\cap\{.38\le|x|\le .40\})<.78\,\gamma(\{.38\le|x|\le .40\}),\\
+ \text{mean score:}& q_{ij}(0)-q_{ij}(.39)\le .087 .
+\end{array}                                                    \tag{AW4}
+\]
+The directed check gives the upper bound \(.087\) in (AW3).
+The mean score drop is the single linear probe
+\(\int [K_0(0,t)-K_0(.39,t)](p_i-p_j)\,d\nu(t)\).
+If the last two branches fail for both spectators, the entire
+core ball has label \(i\) almost everywhere. These conclusions
+apply before any value-contact or slope condition.
+
+There is also a shared affine cut on the mass variables. Write \(a\)
+for the fraction of the annulus occupied by \(i\), and \(c_j\)
+for the fraction of the core occupied by \(j\). On a region where
+\(q_{ij}(0)-q_{ij}(.39)>.087\), (AW4) implies
+\[
+                          a+.22c_j\le1.                       \tag{AW5}
+\]
+If both spectators have the strict score margin, one may replace
+\(c_j\) with \(\sum_{j\ne i}c_j\). Indeed, either the sum vanishes,
+or (AW4) for a positive term forces \(a<.78\) and the sum is at most
+one. The mass variables and the linear score probes in this cut
+are evaluated on the same width law.
+For the original (AW1)–(AW2) radial hypotheses with \(p=.90\),
+\(\varepsilon=.02\), and \(L<2\), the quadratic bound alone gives
+a mean drop less than \(.073\), in contradiction with the required
+drop greater than \(.13\). No higher angular cap or measured
+angular moment is needed for those widths.
+
+#### An attained radial region with a mostly pure core
+
+Modify the preceding oscillatory balanced law only on
+\(y=e^{-t}\ge 11/12\), where both spectators have width \(3/20000000\).
+Concentrate each spectator's width in the survival interval
+\[
+ [\,1-10^{-5},\,1-5\cdot10^{-6}\,].
+\]
+Its width on that interval is exactly \((3/20000000)(1/12)/(5\cdot
+10^{-6})=1/400\). Off that interval both spectators have width zero
+for \(y\ge11/12\). The first label is the remainder, so this
+preserves both ordinary balance constraints exactly. The modified
+law gives both spectators positive mass in \(B_{.005}\) and
+the first label occupies the entire annulus \([.38,.40]\).
+The directed replay verifies both radial mean drops exceed
+\(.1019\) and the (AW3) right side is below \(.087\)
+uniformly over the full closed band \([.892,.922]\).
+Thus every angular realization of the measured (AW4) violation
+is excluded, with all exterior widths free subject to the given
+three observations.
+
+The core change has radial \(L^2(\nu)\) norm less than .00002 and
+keeps the physical D900 head near
+\((.2163297584,.1090213606;.1029076789,.0519861936)\).
+The test profile stays outside the three width-hull neighborhoods
+since their earlier separating integral is supported on \([1/12,1/4]\).
+It also stays outside the displayed cyclic reference width ball
+and CB6 head region by contraction of the degree-40 orthogonal
+projection and the triangle inequality. Centered (OG6) fails
+because the core contains pure circles on a set of positive radial
+measure. The linked logarithmic measure in centered (OG5) up
+to radius \(.08\) is less than \(.347\), since mixed radii there
+are confined to the new narrow ring. This comparison concerns
+the centered occupancy tests. If an ordinary angular realization
+is chosen periodic under a half-turn, all of its odd harmonics
+vanish. It then satisfies the numerical Gram upper bound in
+(AW2), including its aliases, but violates (AW4).
+
+For the directed mean score evaluate \(I_0(cx)\) through degree
+32 at the midpoints of sixty slabs of width .0005, where
+\(x=\sqrt t\), \(c=rR\sqrt2/(1-r^2)\), and \(K=(1-r^2)^{-1}\).
+In the normalized Gaussian radial integral the omitted terms
+begin at \(k=17\), with term
+\((c/2)^{2k}/(k!K^{k+1})\) before the common score prefactor.
+This complete radial integral bounds the absolute contribution
+of each omitted term since \(|p_i-p_j|\le1\); the consecutive
+ratio is at most \((c/2)^2/(18K)\).
+To transport the midpoint result to the whole rate slab,
+differentiate the conditional Gaussian density. Its derivative
+divided by the density is
+\(x_0\cdot Z/\sqrt{1-r^2}+r(2-|Z|^2)/(1-r^2)\), with \(Z\)
+a standard planar Gaussian at score location \(x_0\).
+Because \(\mathbb E||Z|^2-2|=4/e\), the absolute rate derivative of the
+score difference between the origin and the circle of radius \(R\)
+is bounded by \(R\sqrt{2/\pi}/\sqrt{1-r^2}+8r/(e(1-r^2))\).
+The replay applies this bound to each midpoint reserve.
+
+[Directed radial-mean replay](check_three_cell_d900_annular_mean_winner_0920.py).

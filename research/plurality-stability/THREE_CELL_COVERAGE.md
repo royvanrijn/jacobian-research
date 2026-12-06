@@ -51,18 +51,16 @@ complement.
 | Same first rectangle, \(x_2>0,\ y_2\ge.14\) | **Proved**, all remaining angular and radial degrees included. [Complete upper positive ray](THREE_CELL_D900_POSITIVE_RAY_HIGH_0920.md) |
 | Same first rectangle, \(x_2>0,\ y_2<.14\), and an applicable test passes | **Proved in the stated candidate class.** Apply the axial caps, prices, observer regions, widths and the joint tests below. [Low-ray tests](THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md#scope-of-the-920-continuation-comparison) |
 | The remaining part of that low positive ray | **Unresolved.** A survivor needs \(y_2-5x_2/9\ge-.230\), \(R-2C+R_q>1/40000\) with the anchor quantities from AL17, and failure of all applicable joint predicates. [Low-ray complement and inherited guards](THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md#scope-of-the-920-continuation-comparison) |
-| First pair in \([.172,.201]\times[.166,.196]\) and either \(x_2\le.019\) or \(y_2\ge.254\) | **Proved.** The west, top and vertical tests cover all angular and higher moments. [Full vertical strip](THREE_CELL_D900_CENTRAL_SHARED_CAPS_0920.md) · [West and top](THREE_CELL_D900_CENTRAL_TRANSPORT_0920.md) |
-| The central middle with an applicable test | **Proved in the stated candidate class.** Apply the wedges, signed annulus, low third sine, recentered ellipsoids and bridges, and the joint tests below. [Wedges](THREE_CELL_D900_CENTRAL_SHARED_CAPS_0920.md) · [Annulus](THREE_CELL_D900_CENTRAL_TRANSPORT_0920.md) · [Low third sine](THREE_CELL_D900_CENTRAL_PHASE_PRICE_0920.md) · [Shared-price regions](THREE_CELL_D900_CENTRAL_RECENTERED_PRICE_0920.md) |
-| Central first rectangle with \(x_2>.019\), \(y_2<.254\), and no applicable exclusion | **Unresolved.** An actual candidate there must evade the entire common central comparison, including the measured sine and residual bounds. |
-| Any first pair outside these cases | **Unresolved after applicable direct and maximizing tests.** Some such families are covered, for instance the guarded binary annulus. A complete cover of the rest, or a theorem reducing actual maximizers to the proved cases, is missing. [Guarded binary region](THREE_CELL_D900_BINARY_ANNULUS.md) |
+| First pair in \([.172,.201]\times[.166,.196]\) | **Proved**, for every second head and every angular arrangement. The vertical, wedge, top and low-sine comparisons and six directed trees exhaust this rectangle. [Complete central first rectangle](THREE_CELL_D900_CENTRAL_PHASE_PRICE_0920.md) |
+| Any first pair outside these cases | **Unresolved after applicable direct and maximizing tests.** Some such families are covered, including the guarded binary annulus and the signed width-floor family below. A complete cover of the rest, or a theorem reducing actual maximizers to the proved cases, is missing. [Guarded binary region](THREE_CELL_D900_BINARY_ANNULUS.md) |
 
 ### Tests on the same candidate
 
 These conditions can be imposed on any applicable remaining branch.
 The direct rows exclude every ordinary angular arrangement of the
 listed balanced widths, except where a measured angular hypothesis
-is explicitly included. The last three rows use the maximizing or
-right-contact hypothesis. Rows with upper endpoints beyond .920
+is explicitly included. The oriented winner, radial mean, shared spectral and dilation rows
+use the maximizing or right-contact hypothesis. Rows with upper endpoints beyond .920
 cover their stated families throughout those intervals.
 
 | Comparison | Rates | Exact sufficient condition |
@@ -71,8 +69,11 @@ cover their stated families throughout those intervals.
 | [TT1–TT2](THREE_CELL_D900_TILTED_TRACE_0920.md) | \([.892,.920]\) | \(G(p)\le0\) or distance at most .13 in ordinary width \(L^1\) from the exact high-trace law. |
 | [TE1](THREE_CELL_D900_TWO_END_TRACE_0920.md) | \([.892,.920]\) | At least one of the three exact prices satisfies \(G_j(p)-N_j(p)\le.0009\), with the radial covariance \(N_j\) on the same candidate widths. |
 | [CB5–CB6](THREE_CELL_D900_CYCLIC_WIDTH_BAND.md) and [MC1–MC5](THREE_CELL_D900_CYCLIC_MOMENT_FIBRE.md) | \([.892,.995]\) for the cyclic law, \([.892,.997]\) for the high-trace MC law | The stated width ball, the shared cyclic finite predicates, or the three bounded linear errors around one of the two exact MC references with the recorded degree schedule. |
+| [Fixed first probe and effective small-width basin](THREE_CELL_FIXED_D900_WIDTH_BASIN.md) | \([.892,.920]\) for the fixed D900 cone and absolute probe ball; \([.88,.95]\) for the weighted small-width basin and the varying-probe balls | Any balanced width law with \(|\beta|^2\le E_\ell/54\) or \(|\beta|\le10^{-360}\) for the fixed probe; FB3 with \(\|p-p_*\|_\omega^2\le10^{-715}\) or the stated slab probe radius for the wider band. |
+| [Signed width floor with exceptions](THREE_CELL_SIGNED_WIDTH_FLOOR.md) | \([.892,.920]\) | Each width is at least .28 almost everywhere, or the two-end debit \({\cal C}_r(p)\) for floor violations is smaller than the directed relative reserve. All physical heads and angular realizations are included. |
 | [Local relative comparison](LOCAL_GAUSSIAN_SCORE_WINNER_RIGIDITY.md) | \([.90,.95]\) | \(\gamma_2(A\ne T)\le10^{-260}\) in the B12 moment alignment. The radius is \(10^{-135}\) on \([.90,.91]\). |
 | [Oriented winner and annular price](THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md) | \([.918,.922]\) for the first oriented winner test, \([.91999,.92001]\) for the annular test | An actual score winner with the measured oriented probes and the corresponding local label occupancies. The annular test couples the same labelled centroid and damped dipole to one stationary price. AW2 also bounds the shared first-residue Gram entry whenever the radial predicates hold, without imposing a centroid orientation. |
+| [Radial mean winner test](THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md#radial-mean-separation-forces-a-pure-core) | \([.892,.922]\) for AW4–AW5 | Excludes all angular realizations when a label has positive core mass, another label has annular occupancy at least .78, and their mean score drop exceeds .087. In a strict score-drop region AW5 is an affine restriction on these same mass variables. |
 | [Shared spectral and moment exclusions](THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md) · [AL27–AL28](THREE_CELL_D900_PROFILE_MOMENT_FIBRE_0920.md) | AL27–AL28 on \([.892,.92006]\), other regional intervals in the sources | A right-contact spectrum, with its one-sided derivative condition, in the stated measured joint angular-radial region. |
 | [Dilation entry DC5](THREE_CELL_DILATION_CONICAL_ENTRY.md) | \([.90,.91]\) | An actual maximizer with \({\cal A}_b\le2.3\cdot10^{-9}\). No topology assumption. |
 
@@ -95,15 +96,17 @@ realizability. Neither establishes an actual unresolved winner.
    account for all first heads, including the complement outside both
    rectangles and the far corner. If the route is by right contact,
    an independent .920 anchor is also required for the first band.
-2. **Close the joint middle and low-positive-ray complements.** Turn
+2. **Close the low-positive-ray complement.** Turn
    the measured width, radial residual and oriented score restrictions
-   into a uniform upper on an entire residual region of one partition.
-   TE1, MC5, AL13–AL18 and the annular price test apply to the same
-   labelled moments; separate feasible solutions for these tests
-   supply no candidate. The useful missing link is to make the
-   winner restrictions constrain the same angular spectral blocks
-   when a direct width upper still exceeds the simplex. This would
-   complete one of the two remaining named middle-band branches.
+   into a uniform upper on the entire residual region. TE1, MC5,
+   AL13–AL18 and AW3–AW5 apply to the same labelled moments.
+   The new radial mean score probe couples actual score winners
+   to core and annular occupancies even where the shared first-residue
+   Gram bound passes. The width-floor reserve pays arbitrary small
+   weighted exceptions. Entry into that reserve is still open. A complete common moment formulation must
+   retain this probe, the oriented angular spectrum and local
+   assignment together. This would settle the remaining branch
+   of the ordered first rectangle.
 3. **Prove automatic thin-exterior entry.** For every actual maximizer
    at an explicit rate interval, obtain the thin binary exterior
    about a single centered simplex required by XT1, or prove a
@@ -111,12 +114,15 @@ realizability. Neither establishes an actual unresolved winner.
    the normal-mass taper control relative weight and seam terms on
    their hypotheses. The centered translation example MO1 shows
    that global balance and rotation alignment alone give insufficient
-   seam control. The missing estimate must pay the local translation
-   using actual maximizing structure and give chart and tail bounds
-   at the same rates. This would enlarge the unrestricted upper
+   seam control. MP1–MP4 pay the fitted translation for compact
+   graph-free cores in a price-adjusted comparison. MR2 pays bounded
+   binary rays of small profile energy in those same prices. Uniform
+   entry, the high-profile and unbounded-normal tails, and the seam
+   between the comparisons remain open. This would enlarge the unrestricted upper
    interval. [Thin-exterior propagation](THREE_CELL_THIN_EXTERIOR_PROPAGATION.md)
    · [Relative weight and pinning](THREE_CELL_NEAR_ONE_EXACT_GAUSSIAN_PINNING.md)
    · [Taper and translation obstruction](THREE_CELL_NEAR_ONE_RELATIVE_GAUSSIAN_TAPER.md)
+   · [Translation reserve and compact comparison](THREE_CELL_NEAR_ONE_PRICED_MOVING_POSE_PINNING.md)
 
 No conditional interval in this ledger fills the unrestricted gap
 without its missing implication. Once the first band closes, the

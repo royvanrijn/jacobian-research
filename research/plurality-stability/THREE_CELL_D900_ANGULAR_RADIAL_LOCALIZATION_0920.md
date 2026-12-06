@@ -1160,8 +1160,8 @@ when their respective hypotheses hold. These are restrictions on
 augmented data of the same candidate, so taking the complement in the
 four-coordinate physical head alone would remove unproved cases.
 The separate first rectangle \([.172,.201]\times[.166,.196]\)
-has its own [central region comparison](THREE_CELL_D900_CENTRAL_SHARED_CAPS_0920.md)
-and [transport and annulus regions](THREE_CELL_D900_CENTRAL_TRANSPORT_0920.md).
+is [completely covered](THREE_CELL_D900_CENTRAL_PHASE_PRICE_0920.md)
+for every second head and angular realization throughout the band.
 Also remove the three connected families of actual width laws and
 their neighborhoods in the [width hull comparison](THREE_CELL_D900_WIDTH_HULLS_0920.md).
 The [mixed marginal comparison](THREE_CELL_D900_LABELLED_MARGINALS_0920.md)
@@ -1189,7 +1189,12 @@ arbitrarily large width variation consistent with those
 observations. The [annular score-price test](THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md#annular-price-quantile-exclusion-past-the-width-hulls)
 also excludes a measured winner region throughout
 \([.91999,.92001]\), using the observed labelled dipole in
-the same physical frame.
+the same physical frame. The [annular mean winner test](THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md#radial-mean-separation-forces-a-pure-core)
+imposes a further joint constraint on core occupancy, annular mass
+and the radial mean score at all rates in \([.892,.922]\).
+The [fixed-probe basin](THREE_CELL_FIXED_D900_WIDTH_BASIN.md) covers
+arbitrary widths when the squared first-probe magnitude is at most
+\(E_\ell/54\), or its magnitude is at most \(10^{-360}\).
 
 On the first rectangle a remaining candidate must satisfy the
 displayed ray and anchor inequalities and evade the listed
@@ -1200,8 +1205,10 @@ outside both (AL27) and (AL28). It has \(G(p)>0\) in (TT1),
 and fails at least one applicable linear moment bound (MC1)
 for each cyclic reference. At rates in the annular winner band
 it must also fail the new oriented score-price test and obey its
-shared first-residue bound (AW2) whenever the radial predicates hold. A full
-continuation still needs to cover that complement, the surviving
-central branch and the other feasible first heads, or prove that
-actual right contacts reduce to the covered geometry. The four
+shared first-residue bound (AW2) whenever the radial predicates hold.
+It must satisfy the radial disjunction (AW4), or its consequence (AW5)
+where applicable, throughout the wider annular mean winner band.
+A full continuation still needs to cover this low-ray complement
+and the unclassified feasible first heads, or prove that actual
+right contacts reduce to the covered geometry. The four
 physical head coordinates alone cannot identify the residual domain.
