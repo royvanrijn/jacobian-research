@@ -41766,6 +41766,78 @@
           "external_review": false,
           "review_status": "internal_only",
           "replay_commands": []
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-POSITIVE-LOW-UPPER-RIGHT-ELLIPSOIDS-23-25",
+          "title": "Two .920 positive-low ellipsoids anchored at the upper-right reference",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_POSITIVE_UPPER_RIGHT_0920.md",
+          "scope": "Every balanced width profile in the stated 14-dimensional head ellipsoid is strictly suboptimal throughout [.892,.920]. The squared radii are .00459 over the whole first rectangle and .0055 over its upper-right corner.",
+          "verification_note": "Fit signed radial and angular templates to the common ellipsoidal support. Enclose two exact Gaussian price intercepts and the four-corner tail bound. Check the balanced reference law and apply the same-profile squared-rate chord.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_positive_upper_right_0920.py",
+          "artifact_hash": "sha256:b94be8b3c4f00e0fcb4a28da365f0cf939c240a40f244ee0253852302a58978c",
+          "evidence": [
+            "plurality-stability/three_cell_d900_positive_upper_right_0920.json.xz",
+            "plurality-stability/check_three_cell_d900_positive_corner_0920.py",
+            "plurality-stability/check_three_cell_d900_angular_rank_one_0920.py",
+            "plurality-stability/check_three_cell_d900_clipped_left_0892.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_positive_upper_right_0920.py --full-price"
+          ],
+          "bounds": [
+            {
+              "quantity": "Squared tail radius of the comparison",
+              "sense": "lower",
+              "expression": "459/100000",
+              "domain": "The complete first-head ray rectangle."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-POSITIVE-LOW-RETAINED-RESIDUAL-23-25",
+          "title": "Larger .920 positive-low ellipsoids using retained radial and angular residuals",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_POSITIVE_RADIAL_RESIDUAL_0920.md",
+          "scope": "Conditional on the stated radial affine moment, squared ellipsoid radii .0088 and .0102 certify strict comparison throughout [.892,.920]. With the stated single shared radial-angular moment, the respective radii are .0129 and .0148.",
+          "verification_note": "Retain the positive square from completing the price and bound it by a scalar projection onto the difference of the balanced reference and the price template. Verify the radial comparison on the directed row of the price integral. Enclose the radial Gram by incomplete Gamma and Laguerre integrals and lower-bound the angular Gram using the positive polar variance tail. Reuse the ellipsoid and same-profile chord.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_positive_radial_residual_0920.py",
+          "artifact_hash": "sha256:73bb49a1b69ee545d35ffaadef153860b3cf877d23cd43db5a2c76459768bad9",
+          "evidence": [
+            "plurality-stability/three_cell_d900_positive_upper_right_0920.json.xz",
+            "plurality-stability/check_three_cell_d900_positive_upper_right_0920.py",
+            "plurality-stability/check_three_cell_d900_angular_rank_one_0920.py",
+            "plurality-stability/check_three_cell_d900_clipped_left_0892.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_positive_radial_residual_0920.py --full-price"
+          ],
+          "bounds": [
+            {
+              "quantity": "Squared tail radius on the shared residual half-space",
+              "sense": "lower",
+              "expression": "129/10000",
+              "domain": "The full first rectangle and the shared radial-angular half-space."
+            },
+            {
+              "quantity": "Squared tail radius on the upper-right shared residual half-space",
+              "sense": "lower",
+              "expression": "37/2500",
+              "domain": "The upper-right rectangle and its corresponding shared half-space."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -605211,7 +605283,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "70786028eb6035485a210810d3def5aaeb202e3667b7a1c6202f1849bd4ff6e1",
+          "sha256": "817251c6e63f55631b23269f4426af5d341b4450a1d37e3d9215764d6b49139f",
           "locator": "Continuous regional comparison and directed replay"
         }
       },
@@ -605593,7 +605665,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "70786028eb6035485a210810d3def5aaeb202e3667b7a1c6202f1849bd4ff6e1",
+          "sha256": "817251c6e63f55631b23269f4426af5d341b4450a1d37e3d9215764d6b49139f",
           "locator": "Clipped left reserves for the full first rectangles"
         }
       },
@@ -605805,7 +605877,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "70786028eb6035485a210810d3def5aaeb202e3667b7a1c6202f1849bd4ff6e1",
+          "sha256": "817251c6e63f55631b23269f4426af5d341b4450a1d37e3d9215764d6b49139f",
           "locator": "Clipped left reserves and the two subrectangle joins"
         }
       },
@@ -605868,7 +605940,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "70786028eb6035485a210810d3def5aaeb202e3667b7a1c6202f1849bd4ff6e1",
+          "sha256": "817251c6e63f55631b23269f4426af5d341b4450a1d37e3d9215764d6b49139f",
           "locator": "A single .892 price strengthens the whole ray join"
         }
       },
@@ -605885,6 +605957,37 @@
           "path": "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md",
           "sha256": "e24097333cc5933181e24aec24c6918795a86258cbc6e3f9ee1ad6430a69b3cd",
           "locator": "Exact block prices for the shared first harmonic"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-POSITIVE-LOW-UPPER-RIGHT-ELLIPSOIDS-23-25",
+        "premises": [
+          "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920",
+          "PIS-THREE-CELL-ANGULAR-INVERSE-GRAM-RANK-CAP"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-POSITIVE-LOW-UPPER-RIGHT-ELLIPSOIDS-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_POSITIVE_UPPER_RIGHT_0920.md",
+          "sha256": "1c704aa7756b90370b99b8947a2b9c96e30674ebe482c50eb0a974b089a4981e",
+          "locator": "Tail ellipsoid comparison and correlation join"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-POSITIVE-LOW-RETAINED-RESIDUAL-23-25",
+        "premises": [
+          "PIS-THREE-CELL-D900-POSITIVE-LOW-UPPER-RIGHT-ELLIPSOIDS-23-25",
+          "PIS-THREE-CELL-ANGULAR-INVERSE-GRAM-RANK-CAP",
+          "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-POSITIVE-LOW-RETAINED-RESIDUAL-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_POSITIVE_RADIAL_RESIDUAL_0920.md",
+          "sha256": "7a8b7488cec88a77057e2dc54038507c00d61c6abaafcb9b85b88cceba672ae9",
+          "locator": "Radial square, shared projection and directed replay"
         }
       }
     ],
@@ -976847,7 +976950,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "70786028eb6035485a210810d3def5aaeb202e3667b7a1c6202f1849bd4ff6e1",
+          "sha256": "817251c6e63f55631b23269f4426af5d341b4450a1d37e3d9215764d6b49139f",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-D900-RECENTERED-RAY-BALANCED-BAND-23-25"
@@ -978333,6 +978436,102 @@
           ],
           "statements": [],
           "explanation": "Repeated adverse-face constraints and initial closed boxes"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_D900_POSITIVE_RADIAL_RESIDUAL_0920.md",
+          "sha256": "7a8b7488cec88a77057e2dc54038507c00d61c6abaafcb9b85b88cceba672ae9",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-RETAINED-RESIDUAL-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-UPPER-RIGHT-ELLIPSOIDS-23-25",
+            "PIS-THREE-CELL-ANGULAR-INVERSE-GRAM-RANK-CAP",
+            "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Radial square, shared projection and directed replay"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_D900_POSITIVE_UPPER_RIGHT_0920.md",
+          "sha256": "1c704aa7756b90370b99b8947a2b9c96e30674ebe482c50eb0a974b089a4981e",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-UPPER-RIGHT-ELLIPSOIDS-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920",
+            "PIS-THREE-CELL-ANGULAR-INVERSE-GRAM-RANK-CAP"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Tail ellipsoid comparison and correlation join"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_positive_radial_residual_0920.py",
+          "sha256": "73bb49a1b69ee545d35ffaadef153860b3cf877d23cd43db5a2c76459768bad9",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-RETAINED-RESIDUAL-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-UPPER-RIGHT-ELLIPSOIDS-23-25",
+            "PIS-THREE-CELL-ANGULAR-INVERSE-GRAM-RANK-CAP",
+            "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Radial square, shared projection and directed replay"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_positive_upper_right_0920.py",
+          "sha256": "b94be8b3c4f00e0fcb4a28da365f0cf939c240a40f244ee0253852302a58978c",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-UPPER-RIGHT-ELLIPSOIDS-23-25",
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-RETAINED-RESIDUAL-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920",
+            "PIS-THREE-CELL-ANGULAR-INVERSE-GRAM-RANK-CAP",
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-UPPER-RIGHT-ELLIPSOIDS-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Tail ellipsoid comparison and correlation join"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_positive_upper_right_0920.json.xz",
+          "sha256": "a7b566a253835bac81e7581ccefd53594ebb1bff96f36a24b3bbb92b47c883b8",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-UPPER-RIGHT-ELLIPSOIDS-23-25",
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-RETAINED-RESIDUAL-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920",
+            "PIS-THREE-CELL-ANGULAR-INVERSE-GRAM-RANK-CAP",
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-UPPER-RIGHT-ELLIPSOIDS-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Tail ellipsoid comparison and correlation join"
         }
       ]
     },

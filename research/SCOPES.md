@@ -26514,6 +26514,34 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Use the exact closing-triple cap support and the matrix fidelity variational identity. Sion minimax applies to the compact Gram domains and the convex positive definite price domain. A common scaling gives the product dual, and a tangent to the squared cap mean gives a price under the same pointwise width maximum.
 
+### PIS-THREE-CELL-D900-POSITIVE-LOW-UPPER-RIGHT-ELLIPSOIDS-23-25
+
+[Two .920 positive-low ellipsoids anchored at the upper-right reference](plurality-stability/THREE_CELL_D900_POSITIVE_UPPER_RIGHT_0920.md)
+
+**Exact scope:** Every balanced width profile in the stated 14-dimensional head ellipsoid is strictly suboptimal throughout [.892,.920]. The squared radii are .00459 over the whole first rectangle and .0055 over its upper-right corner.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Fit signed radial and angular templates to the common ellipsoidal support. Enclose two exact Gaussian price intercepts and the four-corner tail bound. Check the balanced reference law and apply the same-profile squared-rate chord.
+
+### PIS-THREE-CELL-D900-POSITIVE-LOW-RETAINED-RESIDUAL-23-25
+
+[Larger .920 positive-low ellipsoids using retained radial and angular residuals](plurality-stability/THREE_CELL_D900_POSITIVE_RADIAL_RESIDUAL_0920.md)
+
+**Exact scope:** Conditional on the stated radial affine moment, squared ellipsoid radii .0088 and .0102 certify strict comparison throughout [.892,.920]. With the stated single shared radial-angular moment, the respective radii are .0129 and .0148.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Retain the positive square from completing the price and bound it by a scalar projection onto the difference of the balanced reference and the price template. Verify the radial comparison on the directed row of the price integral. Enclose the radial Gram by incomplete Gamma and Laguerre integrals and lower-bound the angular Gram using the positive polar variance tail. Reuse the ellipsoid and same-profile chord.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

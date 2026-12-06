@@ -1894,6 +1894,8 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Low positive D900 ray, two phase boxes and an ellipsoid throughout [.892,.920] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_POSITIVE_CORNER_0920.md) |
 | A single .892 price strengthens the whole D900 ray join | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_RECENTER_0920.md) |
 | Exact block prices for the common-label first harmonic | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md) |
+| Two .920 positive-low ellipsoids anchored at the upper-right reference | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_POSITIVE_UPPER_RIGHT_0920.md) |
+| Larger .920 positive-low ellipsoids using retained radial and angular residuals | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_POSITIVE_RADIAL_RESIDUAL_0920.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

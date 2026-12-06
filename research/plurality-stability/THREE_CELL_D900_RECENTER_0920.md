@@ -231,3 +231,8 @@ The chord uses the rounded left reserves \(.000607\) and
 \(.001030\), respectively. The previous conditions remain sufficient.
 The new right reserves are still obligations on the unresolved region.
 The existing clipped-left replay checks both rows.
+
+The [two upper-right reference ellipsoids](THREE_CELL_D900_POSITIVE_UPPER_RIGHT_0920.md)
+use the single-price joins above. A [retained radial
+residual](THREE_CELL_D900_POSITIVE_RADIAL_RESIDUAL_0920.md) enlarges
+each ellipsoid on the stated affine half-space of full width profiles.
