@@ -81,3 +81,19 @@ The [checker](check_three_cell_d900_central_recentered_price_0920.py)
 replays the pointwise intercept, ellipsoid and membership checks.
 The optional \(\texttt{--cached-price}\) uses the already enclosed
 intercept and replays the remaining checks.
+
+## Radius test with a jointly fitted whole-ball price
+
+A whole-ball minimax fit proposed an excess upper of approximately
+\(-.00150224\) at radius .035. The directed replay of that trial
+instead bounds the excess by \(.00156239\), and the same replayed
+price gives \(.00073589\) at radius .025. When holding the rounded
+price fixed, refining the width mesh from 10 to 40 on the 77 radial
+panels increases the sampled pointwise intercept by about .000715.
+Splitting each radial panel into four at the finer width mesh
+increases it by a further .002233. The remaining distance to the
+directed intercept is .000103, and coefficient rounding and the
+ellipsoid enclosure together account for about \(10^{-8}\) in the
+whole-ball upper. This trial identifies radial resolution of the
+pointwise support during fitting as the largest loss. It leaves the
+larger ellipsoids open.

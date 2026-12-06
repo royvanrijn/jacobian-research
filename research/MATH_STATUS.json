@@ -607085,7 +607085,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_CENTRAL_RECENTERED_PRICE_0920.md",
-          "sha256": "ff2ca3a34d9441e78c8629cae0bdba873eb41e04d47c0048303594c57ac5e00b",
+          "sha256": "07e3d416a131dd623b1a52cd22e4265ca0ff4b9157b3fe72df553c40a3b9b5f3",
           "locator": "Fresh pointwise price, full head ellipsoid and same-profile correlation join"
         }
       }
@@ -980671,7 +980671,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_D900_CENTRAL_RECENTERED_PRICE_0920.md",
-          "sha256": "ff2ca3a34d9441e78c8629cae0bdba873eb41e04d47c0048303594c57ac5e00b",
+          "sha256": "07e3d416a131dd623b1a52cd22e4265ca0ff4b9157b3fe72df553c40a3b9b5f3",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-D900-CENTRAL-RECENTERED-HEAD-ELLIPSOID-23-25"
