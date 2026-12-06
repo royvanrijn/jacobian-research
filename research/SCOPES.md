@@ -26612,6 +26612,62 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Replay 28 conditional head-coordinate support witnesses. Transport their gate right-hand sides affinely to each lower threshold and bound the whole tail norm. The retained observer charge pays both endpoint comparisons, which join by the same-profile chord.
 
+### PIS-THREE-CELL-SIGNED-ANGULAR-JOINT-OBSERVATION-SUPPORT-0920
+
+[Directed same-profile support for joint signed angular observations at .920](plurality-stability/THREE_CELL_SIGNED_ANGULAR_JOINT_SUPPORT_0920.md)
+
+**Exact scope:** Each finite gamma-row observation in the signed split can be priced in the same balanced continuum width triangle as the original head and the shared residual probes. At .920 the stated affine functional of four same-label features is below .20422587, while a hybrid made of separately attained harmonic pairs exceeds .37913570.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Express the centered finite-row observation as a signed gamma-density combination and use the exact derivative, mesh and radial tail support bounds. Two rational step laws have exact ordinary balance and directed incomplete-Gamma observations.
+
+### PIS-THREE-CELL-D900-POSITIVE-LOW-SECOND-OBSERVER-SUPERLEVELS-23-25
+
+[Complete second-observer superlevels on the .920 positive-low ray](plurality-stability/THREE_CELL_D900_SOUTHERN_OBSERVER_0920.md)
+
+**Exact scope:** On the southern first rectangle the complete second-observer head gate .0085 is strictly suboptimal throughout [.892,.920]. On the full first rectangle the complete gate .009 is strictly suboptimal on that same interval. Both have the inherited positive-low geometry.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Replay the second-observer affine support and conditional coordinate bounds. Certify the full secant-affine price on the same conditional width body and subtract the retained observer charge. Verify the actual threshold-specific .920 endpoint reserves and the same-profile chord, together with a balanced law below the first-observer gate.
+
+### PIS-THREE-CELL-D900-SOUTHERN-AXIAL-CAP-TUBE-23-25
+
+[Three complete southern axial tubes for the .920 positive-low ray](plurality-stability/THREE_CELL_D900_SOUTHERN_CAP_TUBE_0920.md)
+
+**Exact scope:** On the southern first rectangle [.208,.229] times [.106,.114] with the inherited positive-low geometry, every profile in one of the three stated transverse tubes over axial heights [.069,.103366] is strictly suboptimal throughout [.892,.920].
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Directed compatible-head ceiling, exact joint template Gram, the four first-box vertices, tube endpoint covectors and analytic interpolation verify the three gains and the same-profile chord. Two balanced width laws lie inside the added region, including one below the far cap and both observer gates.
+
+### PIS-THREE-CELL-D900-FAR-SOUTHERN-COMPLETE-CAP-23-25
+
+[Complete far southern cap of the .920 positive-low ray](plurality-stability/THREE_CELL_D900_FAR_SOUTHERN_CAP_0920.md)
+
+**Exact scope:** Across the full first rectangle [.208,.229] times [.106,.125] with the inherited positive-low geometry, every profile with the specified axial coordinate at least .096 is strictly suboptimal throughout [.892,.920]. No additional observer, transverse or residual restriction is needed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** One fitted rational balanced residual direction gives the initial full-width gain comparison. Two rounds of conditional continuum support retain its affine residual moment and the full head, with an exact diagonalization for the secants. The endpoint and same-profile chord replay with a strictly attained law below both prior observer gates.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

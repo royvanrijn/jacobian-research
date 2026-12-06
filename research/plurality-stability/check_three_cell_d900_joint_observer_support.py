@@ -11,6 +11,7 @@ from check_three_cell_radial_angular_price_cell import dyad
 from check_three_cell_radial_angular_price_secants import prepare, dot_upper
 from check_three_cell_radial_angular_prices import enclose
 from check_three_cell_radial_residual_price import laguerre_values
+from check_three_cell_signed_angular_gamma_split import amplitude
 from three_cell_radial_angular_rank_probe import make_rank_probe, verified_rank_entry
 
 DIAGONAL=186
@@ -84,11 +85,26 @@ def angular_coefficients(row,gm,fm,df,rm,rank,lam):
         rows.append(here)
     return tuple(rows),coeff
 
+def spectral_density(record,mode,factors,column_mass,gamma_orders):
+    """Coefficients of a centered finite gamma-row feature in the polar densities."""
+    assert Q(record["rate"])==R and record["order"]==DIAGONAL
+    m=record["harmonic"]
+    assert m in (1,2) and gamma_orders[0]==m
+    std=[x.sqrt() for x in amplitude(R,m,DIAGONAL)[0]]
+    vector=tuple(enclose(Q(a,record["direction_den"])) for a in record["direction"][mode])
+    assert len(vector)==len(std)
+    shift=sum(a*b for a,b in zip(vector,std,strict=True))/column_mass
+    result=[]
+    for j,(f,n) in enumerate(zip(factors,gamma_orders,strict=True)):
+        coef=f*(vector[j]/std[j]-shift) if n<=DIAGONAL else arb(0)
+        result.append(coef)
+    return tuple(result)
+
 
 class ObserverSupport:
     """Continuum support on the same balanced width profile for all features."""
 
-    def __init__(self,width_order,radial_order,polar,packets,price):
+    def __init__(self,width_order,radial_order,polar,packets,price,*,spectral=()):
         assert polar>=DIAGONAL
         self.pi=arb.pi()
         self.mesh=width_order
@@ -97,7 +113,7 @@ class ObserverSupport:
                               for j in range(width_order+1-i)]).T
         edges=tuple(sorted({Q(x) for p in packets for x in p["edges"]}|{Q(0),Q(1)},reverse=True))
         assert -enclose(edges[-2]).log()<enclose(END)
-        self.count=len(packets)
+        self.count=len(packets)+len(spectral)
         theta=tuple(tuple(map(Q,row)) for row in price["theta"])
         c,e=(Q(price[k]) for k in ("c","tail"))
         sharp=verified_radial_row(c,e,theta)
@@ -133,6 +149,12 @@ class ObserverSupport:
             l2=sum(Q(a,2**24)**2*R**(m+2*j)for j,a in enumerate(entry["direction"]))
             self.rank_norm.append((factor2*enclose(l2)).sqrt().upper())
             angular.append([angular_coefficients(u[m],gm,f,mf,mass,rank,LAM[m-1]) for u in rows])
+        features=[]
+        for record,mode,label in spectral:
+            assert mode in (0,1) and 0<=label<3
+            k=record["harmonic"]-1
+            coeff=spectral_density(record,mode,factors[k],self.angular_mass[k],self.gamma[k])
+            features.append((k,label,coeff))
         self.panel=[]
         for data in panels:
             ste,w0,w1,rw,_,_,_,_,p2,_,g2,_,F0,F1,g0,g1,_,_,ri,_,x0,x1=data
@@ -159,6 +181,10 @@ class ObserverSupport:
                             sum(row[i]*g[n] for n,row in zip(self.gamma[m],table[ste],strict=True))
                             +rankc[i]*X[m] for i in range(3)))
                     observers.append(tuple(responses))
+                for k,label,coef in features:
+                    a=sum(c*g[n] for c,n in zip(coef,self.gamma[k],strict=True))
+                    observers.append(tuple(tuple(a if (m==k+1 and i==label) else arb(0)
+                                                 for i in range(3)) for m in range(3)))
                 nodes.append((F[:2],X,M,tuple(observers)))
             observer_curvature=[]
             for j in range(len(rows)):
@@ -169,6 +195,9 @@ class ObserverSupport:
                                  for n,row in zip(self.gamma[m],table[ste],strict=True))
                     value+=2*rr2[m]*sum(b.abs_upper() for b in rankc)
                 observer_curvature.append(value)
+            for k,_,coef in features:
+                observer_curvature.append(2*sum(c.abs_upper()*g2[n].abs_upper()
+                                               for c,n in zip(coef,self.gamma[k],strict=True)))
             self.panel.append((w0,w1,rw,tuple(nodes),tuple(z.abs_upper()for z in p2[:2]),
                                mode2,rr2,tuple(observer_curvature)))
         self.observer_tail=[]
@@ -198,6 +227,11 @@ class ObserverSupport:
                 coefficient=enclose(2*(1+R)*R**(polar+1))/(m*self.pi)**2
                 err+=4*coefficient*enclose(sum(max(abs(col[i]) for col in u[m]) for i in range(3)))
             self.observer_tail.append(err.upper())
+        for k,_,coef in features:
+            size=[c.abs_upper()*quad[n-1][2] for c,n in zip(coef,self.gamma[k],strict=True)]
+            self.observer_sin_l1.extend(sum(size) if k==m else arb(0) for m in range(2))
+            self.observer_tail.append((2*sum(s*quad[n-1][1] for s,n in
+                                             zip(size,self.gamma[k],strict=True))).upper())
 
     @staticmethod
     def width_table(n):

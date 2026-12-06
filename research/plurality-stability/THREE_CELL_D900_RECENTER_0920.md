@@ -255,3 +255,25 @@ superlevels](THREE_CELL_D900_OBSERVER_GATE_INCLUSION_0920.md)
 are excluded by the head gate alone. Conditional support
 bounds imply entry into the price ellipsoid with the required
 residual reserve.
+
+The [second-observer superlevels](THREE_CELL_D900_SOUTHERN_OBSERVER_0920.md)
+add a complementary comparison in the region below the first observer
+gate. They use conditional affine support on the common width profile.
+The [joint spectral support](THREE_CELL_SIGNED_ANGULAR_JOINT_SUPPORT_0920.md)
+also carries the signed angular observations in the same profile.
+
+The [southern axial tube](THREE_CELL_D900_SOUTHERN_CAP_TUBE_0920.md)
+covers the supported axial span from .069 in the southern first
+rectangle at the stated transverse radii. The
+[far cap proof](THREE_CELL_D900_FAR_SOUTHERN_CAP_0920.md) removes the
+transverse radius condition from axial height .096 throughout the
+full first rectangle.
+
+The far-cap comparison uses the same directed quadrature in both
+rounds. The first affine upper is \(+.00381624\). Pricing that
+affine expression as a joint constraint leaves a second upper below
+\(-.00154512\). The first upper was slack in the priced comparison.
+The remaining low-positive region includes profiles below both
+observer gates and outside the transverse tubes with axial height
+below .096. The [.950 sampled prices](THREE_CELL_D900_BINARY_ANNULUS.md)
+remain positive upper estimates at the iteration limit. Positive actual aligned gain at .950 remains unverified.

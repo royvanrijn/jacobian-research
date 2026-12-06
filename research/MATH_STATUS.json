@@ -41996,6 +41996,123 @@
           "replay_commands": [
             "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_observer_gate_inclusion_0920.py --full-observer --full-price"
           ]
+        },
+        {
+          "id": "PIS-THREE-CELL-SIGNED-ANGULAR-JOINT-OBSERVATION-SUPPORT-0920",
+          "title": "Directed same-profile support for joint signed angular observations at .920",
+          "canonical_source": "plurality-stability/THREE_CELL_SIGNED_ANGULAR_JOINT_SUPPORT_0920.md",
+          "scope": "Each finite gamma-row observation in the signed split can be priced in the same balanced continuum width triangle as the original head and the shared residual probes. At .920 the stated affine functional of four same-label features is below .20422587, while a hybrid made of separately attained harmonic pairs exceeds .37913570.",
+          "verification_note": "Express the centered finite-row observation as a signed gamma-density combination and use the exact derivative, mesh and radial tail support bounds. Two rational step laws have exact ordinary balance and directed incomplete-Gamma observations.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_signed_angular_joint_support_0920.py",
+          "artifact_hash": "sha256:d9bc6bf574e9aee2d7e56ea70a35f00f1677a64f99829b823bd1ed8b7fdb396a",
+          "evidence": [
+            "plurality-stability/three_cell_signed_angular_joint_support_0920.json",
+            "plurality-stability/three_cell_signed_angular_gamma_split.json",
+            "plurality-stability/check_three_cell_d900_joint_observer_support.py",
+            "plurality-stability/three_cell_d900_positive_ray_high_0920.json.xz"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_signed_angular_joint_support_0920.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Same-profile upper for the four-feature price",
+              "sense": "upper",
+              "expression": "20422587/100000000",
+              "domain": "Balanced three-label width profiles at .920."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-POSITIVE-LOW-SECOND-OBSERVER-SUPERLEVELS-23-25",
+          "title": "Complete second-observer superlevels on the .920 positive-low ray",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_SOUTHERN_OBSERVER_0920.md",
+          "scope": "On the southern first rectangle the complete second-observer head gate .0085 is strictly suboptimal throughout [.892,.920]. On the full first rectangle the complete gate .009 is strictly suboptimal on that same interval. Both have the inherited positive-low geometry.",
+          "verification_note": "Replay the second-observer affine support and conditional coordinate bounds. Certify the full secant-affine price on the same conditional width body and subtract the retained observer charge. Verify the actual threshold-specific .920 endpoint reserves and the same-profile chord, together with a balanced law below the first-observer gate.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_southern_observer_0920.py",
+          "artifact_hash": "sha256:4333ec5bec86dff67b15f707ae56e0821e9cfb498bd3eb8df4fce0ea62772a39",
+          "evidence": [
+            "plurality-stability/three_cell_d900_southern_observer_0920.json",
+            "plurality-stability/check_three_cell_d900_joint_observer_support.py",
+            "plurality-stability/check_three_cell_d900_observer_gate_inclusion_0920.py",
+            "plurality-stability/three_cell_d900_shared_price_residual_inputs.json",
+            "plurality-stability/three_cell_d900_shared_price_residual_enclosures.json"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_southern_observer_0920.py --full-observer --full-price"
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-SOUTHERN-AXIAL-CAP-TUBE-23-25",
+          "title": "Three complete southern axial tubes for the .920 positive-low ray",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_SOUTHERN_CAP_TUBE_0920.md",
+          "scope": "On the southern first rectangle [.208,.229] times [.106,.114] with the inherited positive-low geometry, every profile in one of the three stated transverse tubes over axial heights [.069,.103366] is strictly suboptimal throughout [.892,.920].",
+          "verification_note": "Directed compatible-head ceiling, exact joint template Gram, the four first-box vertices, tube endpoint covectors and analytic interpolation verify the three gains and the same-profile chord. Two balanced width laws lie inside the added region, including one below the far cap and both observer gates.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_southern_cap_tube_0920.py",
+          "artifact_hash": "sha256:5a2fd3ad696d9433c84da6f599ead07736d893aac1e6c4a838c9e4af02b873ab",
+          "evidence": [
+            "plurality-stability/three_cell_d900_southern_cap_tube_0920.json.xz",
+            "plurality-stability/check_three_cell_d900_southern_directional_0920.py",
+            "plurality-stability/three_cell_d900_positive_upper_right_0920.json.xz",
+            "plurality-stability/three_cell_d900_southern_observer_0920.json"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_southern_cap_tube_0920.py --full-prices"
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-FAR-SOUTHERN-COMPLETE-CAP-23-25",
+          "title": "Complete far southern cap of the .920 positive-low ray",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_FAR_SOUTHERN_CAP_0920.md",
+          "scope": "Across the full first rectangle [.208,.229] times [.106,.125] with the inherited positive-low geometry, every profile with the specified axial coordinate at least .096 is strictly suboptimal throughout [.892,.920]. No additional observer, transverse or residual restriction is needed.",
+          "verification_note": "One fitted rational balanced residual direction gives the initial full-width gain comparison. Two rounds of conditional continuum support retain its affine residual moment and the full head, with an exact diagonalization for the secants. The endpoint and same-profile chord replay with a strictly attained law below both prior observer gates.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_far_southern_cap_0920.py",
+          "artifact_hash": "sha256:ce8d0062755e2fbc78f262f1172886ae3ab905af79f7dc8942e12bebefdfd75c",
+          "evidence": [
+            "plurality-stability/three_cell_d900_far_southern_cap_0920.json.xz",
+            "plurality-stability/check_three_cell_d900_joint_observer_support.py",
+            "plurality-stability/check_three_cell_d900_shared_price_residual.py",
+            "plurality-stability/three_cell_d900_southern_observer_0920.json"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_far_southern_cap_0920.py --full-price"
+          ],
+          "bounds": [
+            {
+              "quantity": "Gain upper on the full axial cap at .920",
+              "sense": "upper",
+              "expression": "-77/50000",
+              "domain": "Full first rectangle of the inherited positive-low ray and axial coordinate at least .096."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -605441,7 +605558,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "e71bd8daa4e83cf9dc83fb2d8e7f715938d7860c6faaba20f42ed8e93f757cee",
+          "sha256": "fac5675d16f9efb4da2fc5809d458adffa0fb5aa3bd48e0764a1e9813edcf390",
           "locator": "Continuous regional comparison and directed replay"
         }
       },
@@ -605823,7 +605940,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "e71bd8daa4e83cf9dc83fb2d8e7f715938d7860c6faaba20f42ed8e93f757cee",
+          "sha256": "fac5675d16f9efb4da2fc5809d458adffa0fb5aa3bd48e0764a1e9813edcf390",
           "locator": "Clipped left reserves for the full first rectangles"
         }
       },
@@ -606035,7 +606152,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "e71bd8daa4e83cf9dc83fb2d8e7f715938d7860c6faaba20f42ed8e93f757cee",
+          "sha256": "fac5675d16f9efb4da2fc5809d458adffa0fb5aa3bd48e0764a1e9813edcf390",
           "locator": "Clipped left reserves and the two subrectangle joins"
         }
       },
@@ -606098,7 +606215,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "e71bd8daa4e83cf9dc83fb2d8e7f715938d7860c6faaba20f42ed8e93f757cee",
+          "sha256": "fac5675d16f9efb4da2fc5809d458adffa0fb5aa3bd48e0764a1e9813edcf390",
           "locator": "A single .892 price strengthens the whole ray join"
         }
       },
@@ -606225,6 +606342,72 @@
           "path": "plurality-stability/THREE_CELL_D900_OBSERVER_GATE_INCLUSION_0920.md",
           "sha256": "df2744ae79ecda6943c85c6b56ccc052d4b5cceb47925c024f5d6dc230f67d53",
           "locator": "Conditional support and both whole observer superlevels"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-SIGNED-ANGULAR-JOINT-OBSERVATION-SUPPORT-0920",
+        "premises": [
+          "PIS-THREE-CELL-SIGNED-ANGULAR-GAMMA-SPLIT-0920-0950",
+          "PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25"
+        ],
+        "conclusion": "PIS-THREE-CELL-SIGNED-ANGULAR-JOINT-OBSERVATION-SUPPORT-0920",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SIGNED_ANGULAR_JOINT_SUPPORT_0920.md",
+          "sha256": "77ec9ff1521e8275ac68d2ddb42f9df94bc45c00192c099074dbb32648cc9b73",
+          "locator": "Finite-row weights and strict same-label hybrid exclusion"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-POSITIVE-LOW-SECOND-OBSERVER-SUPERLEVELS-23-25",
+        "premises": [
+          "PIS-THREE-CELL-D900-POSITIVE-LOW-COMPLETE-OBSERVER-SUPERLEVELS-23-25",
+          "PIS-THREE-CELL-D900-RAY-LOCAL-LEFT-CHORD-0892-0920",
+          "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920",
+          "PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-POSITIVE-LOW-SECOND-OBSERVER-SUPERLEVELS-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_SOUTHERN_OBSERVER_0920.md",
+          "sha256": "f570a76ce8f41d7a35fcbc1bc6c714bde87a4ae9827b50be44eb6053d39ef187",
+          "locator": "Conditional support and both second-observer head gates"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-SOUTHERN-AXIAL-CAP-TUBE-23-25",
+        "premises": [
+          "PIS-THREE-CELL-D900-SOUTHERN-DIRECTIONAL-CORRIDORS-23-25",
+          "PIS-THREE-CELL-D900-RAY-LOCAL-LEFT-CHORD-0892-0920",
+          "PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25",
+          "PIS-THREE-CELL-D900-POSITIVE-LOW-SECOND-OBSERVER-SUPERLEVELS-23-25"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-SOUTHERN-AXIAL-CAP-TUBE-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_SOUTHERN_CAP_TUBE_0920.md",
+          "sha256": "98038b55f0b738b01936722d54f2ecafcb59706730f073f836e7f65ca7594aa3",
+          "locator": "Directed axial ceiling, four-corner tube comparisons and same-profile join"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-FAR-SOUTHERN-COMPLETE-CAP-23-25",
+        "premises": [
+          "PIS-THREE-CELL-D900-POSITIVE-LOW-RETAINED-RESIDUAL-23-25",
+          "PIS-THREE-CELL-D900-HIGH-POSITIVE-RAY-COMPLETE-BAND-23-25",
+          "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920",
+          "PIS-THREE-CELL-D900-POSITIVE-LOW-SECOND-OBSERVER-SUPERLEVELS-23-25"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-FAR-SOUTHERN-COMPLETE-CAP-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_FAR_SOUTHERN_CAP_0920.md",
+          "sha256": "65c1478195c33c972a941c71346734003863ecec0025facb4c200bf94d774bb6",
+          "locator": "Endpoint comparison, adaptive shared support and fixed-profile chord"
         }
       }
     ],
@@ -977187,7 +977370,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "e71bd8daa4e83cf9dc83fb2d8e7f715938d7860c6faaba20f42ed8e93f757cee",
+          "sha256": "fac5675d16f9efb4da2fc5809d458adffa0fb5aa3bd48e0764a1e9813edcf390",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-D900-RECENTERED-RAY-BALANCED-BAND-23-25"
@@ -978810,7 +978993,7 @@
         },
         {
           "path": "plurality-stability/check_three_cell_d900_joint_observer_support.py",
-          "sha256": "733945fae77375acef4dfc52d506fae2b7a57a67c7a139b85793dc40d0386f3a",
+          "sha256": "6597bf12f3c548486a5c11754277f95701b11040c2e88201fdb2660540b9239c",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25"
@@ -979127,6 +979310,246 @@
           ],
           "statements": [],
           "explanation": "Finite polar Gram, signed split and coupled mean roof"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_D900_FAR_SOUTHERN_CAP_0920.md",
+          "sha256": "65c1478195c33c972a941c71346734003863ecec0025facb4c200bf94d774bb6",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-D900-FAR-SOUTHERN-COMPLETE-CAP-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-RETAINED-RESIDUAL-23-25",
+            "PIS-THREE-CELL-D900-HIGH-POSITIVE-RAY-COMPLETE-BAND-23-25",
+            "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920",
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-SECOND-OBSERVER-SUPERLEVELS-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Endpoint comparison, adaptive shared support and fixed-profile chord"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_D900_SOUTHERN_CAP_TUBE_0920.md",
+          "sha256": "98038b55f0b738b01936722d54f2ecafcb59706730f073f836e7f65ca7594aa3",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-D900-SOUTHERN-AXIAL-CAP-TUBE-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-SOUTHERN-DIRECTIONAL-CORRIDORS-23-25",
+            "PIS-THREE-CELL-D900-RAY-LOCAL-LEFT-CHORD-0892-0920",
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25",
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-SECOND-OBSERVER-SUPERLEVELS-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Directed axial ceiling, four-corner tube comparisons and same-profile join"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_D900_SOUTHERN_OBSERVER_0920.md",
+          "sha256": "f570a76ce8f41d7a35fcbc1bc6c714bde87a4ae9827b50be44eb6053d39ef187",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-SECOND-OBSERVER-SUPERLEVELS-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-COMPLETE-OBSERVER-SUPERLEVELS-23-25",
+            "PIS-THREE-CELL-D900-RAY-LOCAL-LEFT-CHORD-0892-0920",
+            "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920",
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Conditional support and both second-observer head gates"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_SIGNED_ANGULAR_JOINT_SUPPORT_0920.md",
+          "sha256": "77ec9ff1521e8275ac68d2ddb42f9df94bc45c00192c099074dbb32648cc9b73",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-ANGULAR-JOINT-OBSERVATION-SUPPORT-0920"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-ANGULAR-GAMMA-SPLIT-0920-0950",
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Finite-row weights and strict same-label hybrid exclusion"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_far_southern_cap_0920.py",
+          "sha256": "ce8d0062755e2fbc78f262f1172886ae3ab905af79f7dc8942e12bebefdfd75c",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-FAR-SOUTHERN-COMPLETE-CAP-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-RETAINED-RESIDUAL-23-25",
+            "PIS-THREE-CELL-D900-HIGH-POSITIVE-RAY-COMPLETE-BAND-23-25",
+            "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920",
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-SECOND-OBSERVER-SUPERLEVELS-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Endpoint comparison, adaptive shared support and fixed-profile chord"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_southern_cap_tube_0920.py",
+          "sha256": "5a2fd3ad696d9433c84da6f599ead07736d893aac1e6c4a838c9e4af02b873ab",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-SOUTHERN-AXIAL-CAP-TUBE-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-SOUTHERN-DIRECTIONAL-CORRIDORS-23-25",
+            "PIS-THREE-CELL-D900-RAY-LOCAL-LEFT-CHORD-0892-0920",
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25",
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-SECOND-OBSERVER-SUPERLEVELS-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Directed axial ceiling, four-corner tube comparisons and same-profile join"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_southern_observer_0920.py",
+          "sha256": "4333ec5bec86dff67b15f707ae56e0821e9cfb498bd3eb8df4fce0ea62772a39",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-SECOND-OBSERVER-SUPERLEVELS-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-COMPLETE-OBSERVER-SUPERLEVELS-23-25",
+            "PIS-THREE-CELL-D900-RAY-LOCAL-LEFT-CHORD-0892-0920",
+            "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920",
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Conditional support and both second-observer head gates"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_signed_angular_joint_support_0920.py",
+          "sha256": "d9bc6bf574e9aee2d7e56ea70a35f00f1677a64f99829b823bd1ed8b7fdb396a",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-ANGULAR-JOINT-OBSERVATION-SUPPORT-0920"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-ANGULAR-GAMMA-SPLIT-0920-0950",
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Finite-row weights and strict same-label hybrid exclusion"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_far_southern_cap_0920.json.xz",
+          "sha256": "c31192950457e8f314f1da54b9d0470bc1576eb22d3e13c9a86628d217fcad9e",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-FAR-SOUTHERN-COMPLETE-CAP-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-RETAINED-RESIDUAL-23-25",
+            "PIS-THREE-CELL-D900-HIGH-POSITIVE-RAY-COMPLETE-BAND-23-25",
+            "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920",
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-SECOND-OBSERVER-SUPERLEVELS-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Endpoint comparison, adaptive shared support and fixed-profile chord"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_southern_cap_tube_0920.json.xz",
+          "sha256": "990c7d3347ba254873108e82fadf92293f6598f050acffc25bb4dff4433b47ca",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-SOUTHERN-AXIAL-CAP-TUBE-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-SOUTHERN-DIRECTIONAL-CORRIDORS-23-25",
+            "PIS-THREE-CELL-D900-RAY-LOCAL-LEFT-CHORD-0892-0920",
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25",
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-SECOND-OBSERVER-SUPERLEVELS-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Directed axial ceiling, four-corner tube comparisons and same-profile join"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_southern_observer_0920.json",
+          "sha256": "eaaf43f5c796e1309268df79a85793d5902d5da80366bbfa824388f9db0890b5",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-SECOND-OBSERVER-SUPERLEVELS-23-25",
+            "PIS-THREE-CELL-D900-SOUTHERN-AXIAL-CAP-TUBE-23-25",
+            "PIS-THREE-CELL-D900-FAR-SOUTHERN-COMPLETE-CAP-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-COMPLETE-OBSERVER-SUPERLEVELS-23-25",
+            "PIS-THREE-CELL-D900-RAY-LOCAL-LEFT-CHORD-0892-0920",
+            "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920",
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25",
+            "PIS-THREE-CELL-D900-SOUTHERN-DIRECTIONAL-CORRIDORS-23-25",
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-SECOND-OBSERVER-SUPERLEVELS-23-25",
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-RETAINED-RESIDUAL-23-25",
+            "PIS-THREE-CELL-D900-HIGH-POSITIVE-RAY-COMPLETE-BAND-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Conditional support and both second-observer head gates"
+        },
+        {
+          "path": "plurality-stability/three_cell_signed_angular_joint_support_0920.json",
+          "sha256": "c105a0160486c9d8983a2ccda2f71649a84342a35887c568b8c61eac870a3c18",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-ANGULAR-JOINT-OBSERVATION-SUPPORT-0920"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-ANGULAR-GAMMA-SPLIT-0920-0950",
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Finite-row weights and strict same-label hybrid exclusion"
         }
       ]
     },

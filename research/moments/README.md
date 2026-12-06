@@ -1901,6 +1901,10 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Directed signed angular split and same-label mean roof at .920 and .950 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_ANGULAR_GAMMA_SPLIT.md) |
 | Complete southern directional .920 width regions and moving price corridors | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_SOUTHERN_DIRECTIONAL_0920.md) |
 | Two complete observer superlevel exclusions on the .920 low positive ray | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_OBSERVER_GATE_INCLUSION_0920.md) |
+| Directed same-profile support for joint signed angular observations at .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_ANGULAR_JOINT_SUPPORT_0920.md) |
+| Complete second-observer superlevels on the .920 positive-low ray | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_SOUTHERN_OBSERVER_0920.md) |
+| Three complete southern axial tubes for the .920 positive-low ray | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_SOUTHERN_CAP_TUBE_0920.md) |
+| Complete far southern cap of the .920 positive-low ray | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_FAR_SOUTHERN_CAP_0920.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 17563 claim/source nodes, 14266 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 750; proved: 16739.
+The graph contains 17567 claim/source nodes, 14270 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 750; proved: 16743.
 
 The complete endpoint inventory contains 752 records. Curated topic obligation lists omit 103 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -2275,6 +2275,10 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | [PIS-THREE-CELL-SIGNED-ANGULAR-GAMMA-SPLIT-0920-0950](plurality-stability/THREE_CELL_SIGNED_ANGULAR_GAMMA_SPLIT.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-D900-SOUTHERN-DIRECTIONAL-CORRIDORS-23-25](plurality-stability/THREE_CELL_D900_SOUTHERN_DIRECTIONAL_0920.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-D900-POSITIVE-LOW-COMPLETE-OBSERVER-SUPERLEVELS-23-25](plurality-stability/THREE_CELL_D900_OBSERVER_GATE_INCLUSION_0920.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-SIGNED-ANGULAR-JOINT-OBSERVATION-SUPPORT-0920](plurality-stability/THREE_CELL_SIGNED_ANGULAR_JOINT_SUPPORT_0920.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-D900-POSITIVE-LOW-SECOND-OBSERVER-SUPERLEVELS-23-25](plurality-stability/THREE_CELL_D900_SOUTHERN_OBSERVER_0920.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-D900-SOUTHERN-AXIAL-CAP-TUBE-23-25](plurality-stability/THREE_CELL_D900_SOUTHERN_CAP_TUBE_0920.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-D900-FAR-SOUTHERN-COMPLETE-CAP-23-25](plurality-stability/THREE_CELL_D900_FAR_SOUTHERN_CAP_0920.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -2814,7 +2818,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 83 routes (5074 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 83 routes (5078 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
