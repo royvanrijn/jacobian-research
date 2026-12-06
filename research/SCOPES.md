@@ -27284,6 +27284,76 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Check the shared phase inequality on the full radial product allocation for each rate-width cell, then bound width interpolation by the common angular Dirichlet form and signed width Hessian. Replay 775 positive polar heads on 60 cells and use the relative rate chord for the whole band.
 
+### PIS-THREE-CELL-UNEQUAL-WIDTH-ANGULAR-ANCHOR
+
+[Unequal growth angular anchor and joint prefix reserves](plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md)
+
+**Exact scope:** For every pair of ordinary three-label angular assignments with two growing widths, proportional unequal shifts give the exact signed self-defect anchor ST23. Distinct transport coefficients yield ST24; the ST25 debit also permits unequal and greater-than-half widths. A shared arbitrary-width Gram body and fixed matrix tangents give the linear allocation formulation with per-label pair budgets and signed prefixes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Average both shift signs, use disjointness and one common relative cross displacement, and retain the smaller weighted boundary coefficient. Polarize the centered-arc correction and use the exact circular first-moment Gram. The 11-annulus numerical allocation experiment is exploratory.
+
+### PIS-THREE-CELL-ASYMMETRIC-THREE-QUARTER-TAIL-995
+
+[Asymmetric spectator widths on three quarters of the radial mass near .995](plurality-stability/THREE_CELL_ASYMMETRIC_995_FAMILY.md)
+
+**Exact scope:** For the exact .995 fixture, preserve the leading width and vary the other two by +h and -h with zero ordinary radial integral. On the first 25 percent of radial mass h is zero and on the two outer intervals its magnitude can reach .212 and .278 respectively. All angular realizations are strictly suboptimal throughout [.994988,.9950016]. A separate result permits amplitude .275 on the last 13.728 percent throughout [.994988,.9950011].
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Replay the original equal-width proof on the first 105 annuli, using 630 radial panels. Sum the positive part of the exact paired spectator Hessian on five tilted Gaussian rectangles. Use full polar endpoint checks, angular-loss layer comparison on the left and a Jensen bound for its exponent on the right, with the exact simplex curvature chord.
+
+### PIS-THREE-CELL-ARBITRARY-FINE-PANEL-WIDTH-FAMILIES-995
+
+[Width averaging removes exact radial repetition and equal-colour symmetry](plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md)
+
+**Exact scope:** For the fixture at .995, the exact panel-width restriction can be replaced by the mean-discrepancy condition of ST28 on arbitrarily chosen radial panels of length at most 10^-8. All ordinary angular realizations are excluded for |rho-.995|<=3*10^-8. An explicit continuous within-panel law has atomless scalar widths, distinct labels almost everywhere, and integrated total variation in widths at least 1/20. A smaller subfamily still has positive independently aligned-arc gain. Combining the finer core condition with the tiered tail covers the full TA9 correlation band.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Average the whole angular assignment over each fixed-angle radial panel, repair the small discrepancy of mean widths fractionally, and purify at exact widths on all circles. Directed polar data provide the aligned baseline. Use the same assignment in the one-sided rates and pay the additional width energy by score derivatives.
+
+### PIS-THREE-CELL-NEAR-ONE-INVERSE-RADIUS-AFFINE-FIT
+
+[Inverse-radius affine fitting and paired forcing on an existing binary collar](plurality-stability/THREE_CELL_NEAR_ONE_AFFINE_TORQUE.md)
+
+**Exact scope:** For stationary binary graphs with Lipschitz bound at most .01, the nonlinear slope equation gives explicit inverse-radius interior affine fitting through a Gaussian potential and cut flux. Controlling the primitive of the forcing removes its radius factor. At R=e^-1 the stated Gaussian collar assumptions give O(e) central affine error and O(e^2) full-line force magnitude defect plus Gaussian tails. The existence of those collars for unrestricted maximizers is not asserted.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use the positive Neumann inverse of the Gaussian potential equation. Weighted oscillation chaining bounds the nonlinear loss and the cut flux by a multiple of the same unknown oscillation with contraction coefficient less than one. Insert the slope error in the exact straight-cut magnitude comparison.
+
+### PIS-THREE-CELL-D900-TRANSPORT-WINNER-TUBE-223-250-23-25
+
+[A uniform common Hermite-head tube excludes actual maximizers through .920](plurality-stability/THREE_CELL_D900_TRANSPORT_WINNER_TUBE_0920.md)
+
+**Exact scope:** For the exact attained low-positive D900 radial law and angular reference, no actual planar maximizer anywhere on [.892,.920] has its degree-128 joint Hermite head within 3/50 of the reference after a common rotation. All higher Hermite degrees are allowed. A second exact reference outside the audited low-ray exclusions gives radius 1/25 at larger stationarity margin. Its entire tube already has stability below .683. Two independent winner probes contradict prices at each exact reference, with fully retained score tails. In an orientation-free convex lift, Haar averaging removes the added spin-one and traceless spin-two constraints unless an oriented frame is retained.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Directed complex Hermite coefficients, rate-slab gradient estimates, and the MP2 cutoff give a common stationarity margin. Test the opposite prices using the same coefficients and the exact fourth probe moments. The first reference is inside a prior price corridor. The outside-atlas second tube is excluded already by ordinary energy. This verifies simultaneous stationarity and winner replay without closing a remaining energy-feasible head region.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

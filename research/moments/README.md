@@ -1949,6 +1949,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | An attained four-probe central width region throughout [.892,.950] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_FOUR_PROBE_CENTRAL_0950.md) |
 | First-harmonic interpolation with a radial Dirichlet debit | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md) |
 | All ordinary realizations of the three-profile width triangle near .98 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md) |
+| Unequal growth angular anchor and joint prefix reserves | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md) |
+| Asymmetric spectator widths on three quarters of the radial mass near .995 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ASYMMETRIC_995_FAMILY.md) |
+| Width averaging removes exact radial repetition and equal-colour symmetry | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md) |
+| Inverse-radius affine fitting and paired forcing on an existing binary collar | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_AFFINE_TORQUE.md) |
+| A uniform common Hermite-head tube excludes actual maximizers through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_TRANSPORT_WINNER_TUBE_0920.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

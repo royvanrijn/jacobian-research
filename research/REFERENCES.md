@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2110 cited resources; 627 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2111 cited resources; 627 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-253 scoped comparisons name 604 DAG nodes, including 187 of 6144 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+253 scoped comparisons name 604 DAG nodes, including 187 of 6149 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -1127,6 +1127,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Improved convergence theorems for bubble clusters. II. The three-dimensional case](https://arxiv.org/html/1505.06709#S2) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-PIS-TAYLOR-LEONARDI-MAGGI-LOCAL-THREE-DIMENSIONAL-CLUSTER, PIS-EUCLIDEAN-FOUR-CELL-PERIMETER-LIMIT-TETRAHEDRAL, PIS-EUCLIDEAN-GAUSSIAN-CUT-LOW-DIMENSION-PHASE-COUNT |
 | [Improved Error Estimates for the Davenport–Heilbronn Theorems](https://arxiv.org/html/2107.12819#S4.SS2) | paper | source_read | [arithmetic/sources/bhargava-taniguchi-thorne-2107.12819v2.pdf](arithmetic/sources/bhargava-taniguchi-thorne-2107.12819v2.pdf) :: Theorem 1.3, equations (3)–(7), Table 1, and Section 5.2 on the everywhere non-totally-ramified baseline | 4 uses; ARITH-ABC-DEGREE-36-AND-54-CUBIC-FIELD-COUNT-PRIME-PATH-BOUNDS, ARITH-ABC-FREY-TORIC-COEFFICIENT-THREE-EFFECTIVE, ARITH-ABC-PARTIAL-RAMIFICATION-ASYMMETRIC-PARITY-TRIANGLE-CLASS-MOMENT, ARITH-ABC-QUADRATIC-THIRD-TORSION-UNIFORM-DIVISOR-SECTION-COUNT, EXT-ABC-BTT-AVERAGED-PARTIAL-RAMIFICATION, EXT-ABC-BTT-FUNDAMENTAL-CUBIC-SPLITTING-COUNTS, EXT-ABC-DAVENPORT-HEILBRONN-POSITIVE-FUNDAMENTAL-CUBIC-FIELDS |
 | [Improved Hölder and reverse Hölder inequalities for Gaussian random vectors](https://arxiv.org/pdf/1306.2410v2) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; EXT-PIS-CHEN-DAFNIS-PAOURIS-REVERSE-HYPERCONTRACTIVITY, PIS-ALL-CELL-POSTERIOR-LIFT-DIMENSION-FREE-REGRET-CONTRACTION, PIS-FOUR-CELL-EXPLICIT-SPANNING-REFLECTION-TOLERANCE, PIS-MAXIMIZER-SPANNING-REFLECTION-ROBUSTNESS |
+| [Improvement of flatness in annuli](https://arxiv.org/abs/2605.11110) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; PIS-THREE-CELL-NEAR-ONE-INVERSE-RADIUS-AFFINE-FIT |
 | [Improvements on dimension growth results and effective Hilbert's irreducibility theorem](https://arxiv.org/pdf/2311.16871) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-BALANCED-CELL-ALGEBRAIC-ROOT-OR-PROBE-RELATIONS-HILBERT-EXCLUSION, EXT-ABC-EFFECTIVE-HILBERT-IRREDUCIBILITY-TWO-PARAMETERS |
 | [Impurity models and products of random matrices](https://arxiv.org/abs/1601.01822) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACT-MULTIVARIATE-PROJECTIVE-RICCATI-STRICT-DENSITY |
 | [Increasing the degree of a possible counterexample to the Jacobian Conjecture from 100 to 108](https://arxiv.org/abs/2204.14178) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; EXT-JC2-COUNTEREXAMPLE-DEGREE-PAIRS-BELOW-125, EXT-JC2-DEGREE-107, EXT-JC2-GGHV-PROP43-REDUCTION, EXT-JC2-RESIDUAL-LAURENT-EXCLUSION, HESS-HC4-COUNTEREXAMPLE-BASE-DEGREES-THROUGH-125, HESS-HC4-DEGREE-125, JAC-PLANE-EIGHT-TWENTY-EIGHT-LAURENT-BANDS-EXCLUDED, JAC-PLANE-EIGHT-TWENTY-EIGHT-LEADING-PASSPORTS, JC2-DEGREE-124 |

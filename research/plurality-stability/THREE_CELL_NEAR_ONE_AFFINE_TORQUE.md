@@ -759,3 +759,114 @@ error. The necessary collar geometry for arbitrary
 actual maximizers, and the uniform chart and
 confinement hypotheses beyond the annulus, are open.
 [Annular gluing and central pose comparison (AG3)–(AG7)](THREE_CELL_NEAR_ONE_ANNULAR_GLUING.md)
+
+## Inverse-radius fitting on a small-slope binary collar
+
+The nonlinear slope equation (AF1) has an inverse-radius interior estimate on the small-slope collars used in (BW1). The argument uses the one-dimensional Gaussian potential and the flux across a cut. It keeps both the forcing in the collar and the influence of the extension outside it.
+
+Suppose \(L\ge4\), \(0<\Lambda\le1/100\), \(f\) is globally \(\Lambda\)-Lipschitz and \(|F'|\le\epsilon_1\) almost everywhere on \((-L,L)\). Write \(\eta=\epsilon_1/\phi(0)\), \(d(s)=(L-|s|)_+\), and
+\[
+ b(s)=\frac{\Lambda}{1+d(s)}+\eta(1+L).
+\]
+Then the slope \(w=f'\) satisfies
+\[
+ \operatorname*{ess\,osc}_{[s-1,s+1]} w\le46 b(s)
+ \qquad(s\in\mathbb R).
+ \tag{AF17}
+\]
+If also \(|F-c|\le\epsilon_0\) on the collar for a constant \(c\), the same estimate holds with
+\[
+ b(s)=\frac{\Lambda}{1+d(s)}
+       +\frac{\min\{(1+L)\epsilon_1,\epsilon_1+2\epsilon_0\}}{\phi(0)}.
+ \tag{AF23}
+\]
+A Lipschitz extension of an observed binary collar is sufficient in these estimates. The forcing must be the one for that extension, as in (AF5). A constant \(f\) has zero fitting error.
+
+To prove (AF17), let \(P\) denote convolution with \(\phi\), let \(q=F'/\phi(0)\), and put
+\[
+ K(x,y)=\phi(y-x)\left(1-\exp\bigl(-(f(y)-f(x))^2/2\bigr)\right),
+ \qquad Ew(x)=\int_{\mathbb R}K(x,y)[w(x)-w(y)]\,dy .
+\]
+By (AF1), \((I-P)w=q+Ew\) on the whole line in the almost-everywhere sense, with \(|q|\le\eta\) in the collar. Set
+\[
+ C(s)=\int_{x<s<y}K(x,y)[w(y)-w(x)]\,dx\,dy.
+\]
+Differentiating the cut against a compactly supported test function gives \(C'=-Ew\) in distributions. The two boundary terms come from the right and left half-lines and have the same sign after swapping \(x,y\) in one of them. The integrals are absolutely convergent since \(K(x,y)\le(\Lambda^2/2)\phi(y-x)(y-x)^2\).
+
+The two integrable even kernels
+\[
+ H(t)=\phi(t)-|t|\overline\Phi(|t|),\qquad
+ G_0(t)=|t|\overline\Phi(|t|)
+\]
+are nonnegative and have mass \(1/2\) each. For \(t>0\), \(H'(t)=-\overline\Phi(t)\), and the jump of \(H'\) at zero is \(-1\). Thus \(-H''=\delta_0-\phi\) and \((I-\partial^2)H=\delta_0-G_0\). For \(z=H*w\), it follows that \(\|z\|_\infty\le\Lambda/2\), \(z''=-q+C'\), and
+\[
+ J:=(I-\partial^2)z=z+q+Ew=(\delta_0-G_0)*w .
+ \tag{AF18}
+\]
+The inverse measure \(S=\sum_{n\ge0}G_0^{*n}\), where the zeroth term is \(\delta_0\), is positive and satisfies \(w=S*J\). Iterating the last equality in (AF18) proves this directly, with remainder at step \(n\) bounded by \(2^{-n}\Lambda\). For a standard normal \(Z\), \(\int |t|G_0(t)\,dt=\mathbb E|Z|^3/3\), so
+\[
+ \int (1+|t|)\,dS(t)\le 2+\frac43\mathbb E|Z|^3<5.
+ \tag{AF19}
+\]
+
+Let \(V(s)=\operatorname*{ess\,osc}_{[s-1,s+1]}w\) and \(\mathcal M=\sup_s V(s)/b(s)<\infty\). The weight obeys \(b(s+u)\le(1+|u|)b(s)\). If \(x\le s\le y\), subdividing the segment from \(x\) to \(y\) into at most \(1+(y-x)/2\) subsegments of length strictly less than two gives
+\[
+ |w(x)-w(y)|\le \mathcal M b(s)(1+y-x)(1+(y-x)/2).
+\]
+This holds outside a single null set of endpoints. To see it, discard the exceptional sets for the essential extrema on the countably many intervals of radius one with rational centers. The intermediate subdivision points can be chosen in the remaining full-measure set. At each step choose rational centers approaching the midpoint and use continuity of \(b\). The same estimate applies when \(s\) is either endpoint. Consequently
+\[
+ \begin{split}
+ |Ew(s)| &\le 3\Lambda^2\mathcal M b(s),\\
+ |C(s)| &\le 3\Lambda^2\mathcal M b(s).
+ \end{split}
+ \tag{AF20}
+\]
+The constants are bounded respectively by \(\tfrac12\mathbb E[Z^2(1+|Z|)(1+|Z|/2)]<3\) and \(\tfrac14\mathbb E[|Z|^3(1+|Z|)(1+|Z|/2)]<3\). For the second, the set of left endpoints of a cut-crossing displacement of length \(h>0\) has length \(h\).
+
+For \(d=d(s)>2\), average \(z'\) on \([s-d/2,s+d/2]\), which lies inside the collar. Its mean has absolute value at most \(\Lambda/d\). The relation \(z''=-q+C'\) implies that \(z'-C\) has variation at most \(\eta\) times distance there. The mean distance from any point of \([s-1,s+1]\) to the averaging interval is at most \(1+d/4\). Alternatively, the primitive \(z'-C+F/\phi(0)\) is constant throughout the collar, so the variation of \(z'-C\) there is at most \(2\epsilon_0/\phi(0)\) if the additional hypothesis holds. The smaller of the two resulting bounds on the deviation from the mean is bounded by the forcing term of (AF23). On the averaging interval \(b\le2b(s)\). Thus on \([s-1,s+1]\) one has \(|z'|\le(5/2+12\Lambda^2\mathcal M)b(s)\), using \(\Lambda/d\le(3/2)b(s)\). Equation (AF18) bounds the essential oscillation of \(J\) there by \((7+36\Lambda^2\mathcal M)b(s)\). When \(d\le2\), the global bound \(\|J\|_\infty\le3\Lambda/2\) from (AF18) bounds that oscillation by \(9b(s)\). Apply the inverse measure \(S\) to these oscillation bounds and use (AF19) and \(b(s-t)\le(1+|t|)b(s)\). This yields \(\mathcal M\le45+180\Lambda^2\mathcal M\), hence \(\mathcal M<46\).
+
+### Force magnitude at the improved fitting rate
+
+Take \(L=2R\), \(R\ge32\), center the height at \(f(0)=0\), and set
+\[
+ A_R=\frac{\Lambda}{1+R}+\frac{\epsilon_1}{\phi(0)}(1+2R),
+ \qquad
+ a=\tfrac12\int_{-1}^{1}w(s)\,ds .
+\]
+When the additional hypothesis of (AF23) holds, use its forcing term in \(A_R\) in place of \((1+2R)\epsilon_1/\phi(0)\).
+For \(|s|\le R\), chaining (AF17) to \([-1,1]\) gives \(|w(s)-a|\le23A_R(|s|+3)\) almost everywhere, because \(b\le A_R\) throughout \([-R,R]\). Integration gives
+\[
+ |f(s)-a s|\le23A_R(s^2/2+3|s|),\qquad |s|\le R .
+ \tag{AF21}
+\]
+Use the rotated graph \(g(t)\) from (BW1). Its tangent coordinate derivative is at least \(999/1000\), and \(\operatorname{Lip}(g)\le3\Lambda\). For \(|t|\le R/4\), the inverse coordinate satisfies \(|s|\le(1000/999)|t|<R\). Inserting this in (AF21) and using \(2|t|\le1+t^2\) gives \(|g(t)|\le47A_R(1+t^2)\).
+
+Let \((A,B)\) be the full constant-weight force of this rotated graph as in (AF13). With \(r_0=R/4\), use \(94A_R(1+h^2)\) for the displacement bound on \(|h|\le r_0\) in the proof of (BW2), and \(3\Lambda |h|\) outside. For a standard normal \(Z\), \(\mathbb E[(3+Z^2)(1+Z^2)^2]=40\). Since \(\phi(0)<2/5\), the resulting bound is
+\[
+ \big|\,|(A,B)|-\sqrt{2/\pi}\,\big|
+ \le142000 A_R^2
+  +3\Lambda^2(r_0^3+6r_0+6/r_0)\exp(-r_0^2/2).
+ \tag{AF22}
+\]
+The straight-cut comparison uses (AF22) in place of (BW2), with the other three terms of (AF14) and the transfer (AF15) as before. In the annular estimate (AF16), the contribution of the full-line binary force magnitude to the outer-radius angle term is therefore of order \(R A_R^2\) when the other geometric data and weights are controlled. In the unforced case this is of order \(\Lambda^2/R\).
+
+For the example following (AF5), the same collar with \(R=10^8\) gives \(\epsilon_1<1.26\cdot10^{-24}\) and affine height error less than \(6.8\cdot10^{-12}\) on \([-5,5]\) by (AF21). This uses \(\phi(0)>39/100\) and \(21\exp(-200)<10^{-80}\).
+
+### The score tie bounds the forcing and its primitive
+
+For an actual Gaussian stationary collar take \(\epsilon_1\) from (AF5). Use \(d_{\mathrm{bin}}\) for its binary agreement radius. The half-score of the actual contrast, evaluated on the graph, is constant by the adjusted score-tie equation. Relative to the half-score of its Euclidean binary extension, the pointwise error is bounded on \([-2R,2R]\) by
+\[
+ \epsilon_0=\frac{e|x_0|}{4}
+        +e^2(R/2+H/4+1/2)+\exp(-d_{\rm bin}^2/2).
+ \tag{AF24}
+\]
+For the translation contribution compare means \(x\) and \(\rho x-e x_0/2\) at the same Gaussian standard deviation \(\sigma\ge9/10\). The derivative in a unit direction has \(L^1\) norm \(\sqrt{2/\pi}/\sigma<1\). With the half-score factor this costs at most \(e|x_0|/4+e^2(R/2+H/4)\). For the variance contribution, the derivative of the planar Gaussian density with respect to its standard deviation \(v\) has \(L^1\) norm \(\mathbb E||Z|^2-2|/v\le2/v\) for standard planar \(Z\), by the variance of \(|Z|^2\). Integration from \(\sigma\) to \(1\), the half-score factor and \(1-\sigma\le e^2/4\) give a cost below \(e^2/2\). The contrast functions differ by at most two and agree to depth \(d_{\rm bin}\). Replacing the contrast at the Euclidean mean and variance therefore costs at most the two-dimensional Gaussian tail in (AF24). This proves the primitive hypothesis of (AF23) with the actual constant half-score.
+
+With \(H\le2R\Lambda\), the two score bounds give a fitting error on fixed central windows of order
+\[
+ \frac{\Lambda}{R}+e|x_0|+e^2R+(d_{\rm bin}+1)\exp(-d_{\rm bin}^2/2).
+\]
+For example, assume \(e\le10^{-8}\), \(|x_0|\le1/4\), \(R=e^{-1}\) and \(d_{\rm bin}\ge\sqrt{8\log(1/e)}\), as well as (AF17)'s slope bound. The inequality \((d_{\rm bin}+1)\exp(-d_{\rm bin}^2/2)\le2e^2\) follows by maximizing \((d+1)\exp(-d^2/4)\) for \(d\ge0\). Equations (AF5) and (AF24) give \(\epsilon_1<1.136e\), \(\epsilon_0<.568e\) and \(A_R<6e\). Thus the height error on \([-5,5]\) is below \(3800e\), and the force magnitude bound (AF22) is at most \(5.2\cdot10^6 e^2\) plus the displayed Gaussian tail. For the finite weighted straight cut, multiply this full-line bound by \(W_i\) and keep the last three terms of (AF14). The contribution of the full-line bound to the annular angle term times radius is now of order \(e\) at this choice of \(R\).
+
+These conclusions need actual collars of the indicated lengths. The inputs for flux transport, common label order and uniform launch into the terminal chart are separate. The annular minimal-hypersurface theorem of Fernández-Real, Florit-Simon and Serra uses scale-by-scale connectedness, local curvature control and relative flatness in dimension at least three. Its inward and outward scale terms concern the local minimal graph equation. Here the cut flux and the Gaussian convolution give the two contributions directly.
+[Fernández-Real, Florit-Simon and Serra, Theorem 2.2](https://arxiv.org/html/2605.11110v1#S2)

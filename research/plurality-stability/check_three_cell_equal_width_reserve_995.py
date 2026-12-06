@@ -306,24 +306,28 @@ def pool_row(i):
 def run():
     cli=argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--angles",type=int,default=192)
+    cli.add_argument("--annuli",type=int,choices=(105,147),default=147,
+                     help="Retain pairs within the first 105 or 147 fixture annuli.")
     cli.add_argument("--rows",nargs="+",type=int,default=(-1,))
     cli.add_argument("--jobs",type=int,default=1)
     cli.add_argument("--outfile",type=Path)
     args=cli.parse_args()
     assert args.angles>0 and args.jobs>0
     ctx.prec=120
-    regions=panels(6)
+    full_regions=panels(6)
+    regions=full_regions[:6*args.annuli]
     grid=tuple(Q(j*j,2*args.angles**2) for j in range(args.angles+1))
     inputs=json.loads(PROPOSAL.read_text())
-    assert len(inputs["u"])==len(inputs["v"])==len(regions)==882
+    assert len(inputs["u"])==len(inputs["v"])==len(full_regions)==882
+    assert len(regions)==6*args.annuli
     params=tuple(map(Q,inputs["cuts"])),inputs["choice"],tuple(map(Q,inputs["factors"]))
     cuts, choices, factors=params
-    assert len(choices)==len(factors)==len(regions)
+    assert len(choices)==len(factors)==len(full_regions)
     assert cuts[0]==Q(11,500) and all(0<c<=cuts[0] for c in cuts)
     assert all(isinstance(j,int) and 0<=j<len(cuts) for j in choices)
     assert all(0<=f<=1 for f in factors)
     proposed=[(norm(Q(u)),norm(Q(v))) for u,v in zip(inputs["u"],inputs["v"],strict=True)]
-    assert all(v>0 and (u>0 or (u==0 and row.width==0)) for (u,v),row in zip(proposed,regions,strict=True))
+    assert all(v>0 and (u>0 or (u==0 and row.width==0)) for (u,v),row in zip(proposed,full_regions,strict=True))
     SETUP["evidence"]=(regions,grid,params,proposed)
     rows=range(len(regions)) if tuple(args.rows)==(-1,) else args.rows
     def report(results):

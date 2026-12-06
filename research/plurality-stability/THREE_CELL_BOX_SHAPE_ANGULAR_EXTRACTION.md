@@ -1380,3 +1380,388 @@ a uniform bound over all balanced width laws.
 .venv/bin/python -Bu research/plurality-stability/check_three_cell_ep2_dirichlet_curvature.py
 .venv/bin/python -Bu research/plurality-stability/check_three_cell_angular_profile_triangle.py --jobs 8
 ~~~
+
+
+## Unequal growing widths and joint angular reserves
+
+Let \(p,q\) be the width vectors of two ordinary circular assignments
+\(F,G\). Suppose \(q_2>p_2\) and \(q_3>p_3\) and put
+\[
+ \ell_j=(q_j-p_j)/2\quad(j=2,3),\qquad b=\ell_2+\ell_3,
+ \qquad h_i=\min(p_i,1-p_i).
+\]
+Choose the two shifts \(+\ell_2 u,-\ell_3 u\), with \(0\le u\le1\).
+The overlap of these translates of \(F_2,F_3\) is contained in the
+union of their misses against \(G_2,G_3\), because the latter are
+disjoint. Average with the reversed shifts. The overlap sum is
+\(N_2(bu)+N_3(bu)-N_1(bu)\), with \(N_i(v)=|F_i\setminus(F_i+v)|\).
+The two cross arc misses are zero up to their respective \(\ell_j\).
+Integration in \(u\) gives
+\[
+ \frac{G_{F_2,G_2}(\ell_2)}{\ell_2}
+ +\frac{G_{F_3,G_3}(\ell_3)}{\ell_3}
+ \ \ge A_{\rm bas}
+   +\frac{G_{F_2}(b)+G_{F_3}(b)-G_{F_1}(b)}{2b},
+ \qquad
+ A_{\rm bas}=\frac1{2b}\int_0^b
+       [\min(v,h_2)+\min(v,h_3)-\min(v,h_1)]\,dv .
+ \tag{ST23}
+\]
+Here \(b\le1/2\), and \(A_{\rm bas}\ge0\), since
+\(h_1\le h_2+h_3\). To see the latter, if every \(p_i\le1/2\),
+it is \(p_1\le1-p_1\). If one exceeds \(1/2\), its short width is the
+sum of the other two. If \(b\le\min_i h_i\), then \(A_{\rm bas}=b/4\).
+The other cases follow from \(\int_0^b\min(v,h)\,dv
+=b\min(b,h)-\min(b,h)^2/2\).
+When \(b\le\min_i h_i\), the scalar \(b/4\) is attained for consecutive
+arcs. Keep fixed the common boundary of the two spectators and
+expand each at its boundary with the shrinking label. For a shift
+of magnitude at most \(\ell_j\), only the shift towards the fixed
+boundary creates a cross miss, of length equal to the shift.
+Thus \(G_{F_j,G_j}(\ell_j)/\ell_j=\ell_j/4\) and the self terms are
+zero.
+
+Use (ST6) with the retained boundary term (ST9) on each growing label.
+For label \(j\) use the cap \(k_j=\min(p_j+q_j,2-p_j-q_j)/2\), a cutoff
+\(0<\eta_j<k_j-\ell_j\), and the corresponding \(W_j,A_j,C_j\) from
+(ST6) and (ST9). Choose fractions \(u_j\in[0,1]\) of the two label losses
+and a nonnegative coefficient \(\alpha\) satisfying
+\(\alpha\le2u_j\ell_j C_j\) for each \(j=2,3\). Then
+\[
+ \begin{split}
+ \sum_{j=2,3}u_j L_a(F_j,G_j)\ \ge{}&
+    \sum_{j=2,3}u_j W_j\Delta_1(F_j,G_j)+\alpha A_{\rm bas}\\
+   &+\frac{\alpha}{2b}\big(G_{F_2}(b)+G_{F_3}(b)-G_{F_1}(b)\big)\\
+   &-2\sum_{j=2,3}u_j\int_{\eta_j}^{k_j-\ell_j}
+                A_j(\ell_j+v)\,\frac{G_{F_j}(v)}{v^2}\,dv.
+ \end{split}
+ \tag{ST24}
+\]
+Indeed the boundary term for label \(j\) is \(2u_jC_jG_{F_j,G_j}(\ell_j)\).
+Use \(\alpha/\ell_j\) of its coefficient in (ST23) and discard the
+nonnegative balance. The largest common coefficient for these fixed
+fractions and cutoffs is \(\min_{j=2,3}2u_j\ell_j C_j\).
+With equal drifts, equal cutoffs and \(u_j=1\), this reduces to (ST10)
+in its stated short-width range. If a growth width is zero or an
+individual transport interval degenerates, the bound with \(\alpha=0\)
+runs only the nondegenerate individual comparisons. Constant cells
+have no self demand.
+In this same short-width range with both fractions one, the scalar
+anchor is \(b\min_j(\ell_j C_j)/2\). Restricting both shifts to the
+smaller drift \(\ell_{\min}\) gives the scalar
+\(\ell_{\min}^2\min_j C_j\). Hence unequal shifts improve the scalar
+by at least the factor \(b/(2\ell_{\min})\) when the smaller
+coefficient is positive. The self charges are evaluated at different
+scales in the two bounds and must be compared separately.
+
+### A shared assignment bound and an allocation program
+
+The nearly matched reserve (ST11) is available on each label separately.
+If \(p_i\le q_i\), write \(d_i=q_i-p_i\) and \(s_i=\min(p_i,1-q_i)\).
+The reserve debit obeys
+\[
+ \frac12\|1_{A_{p_i}}-1_{A_{q_i}}\|_{k_a}^2
+ \le \frac{d_i^2}{4}\big(e^a+e^{a\cos(2\pi s_i)}\big).
+ \tag{ST25}
+\]
+The two strips of the centered arc difference each have length \(d_i/2\)
+and their cross distance is at least \(s_i\). Indeed the sum of the
+unsigned positions in the two opposite strips is in \([p_i,q_i]\)
+and circular distance is the minimum of that sum and its complement.
+This gives (ST25) also when the larger width exceeds \(1/2\).
+
+Normalize a self row by \(Q_i(v)=G_{F_i}(v)/\min(v,h_i)^2\) as in
+(ST13). With the common radial pair weight omitted, (ST24) contributes
+to \(D_i\) the signed atom \(\pm\alpha\min(b,h_i)^2/(2b)\) at \(b\),
+positive for the shrinking label and negative for each growing label.
+For growing label \(j\) it also contributes the density
+\(2u_j A_j(\ell_j+v)\min(v,h_j)^2/v^2\) on the transport interval.
+A reserved fraction of (ST11) contributes half of each end's
+self loss to its respective \(R_i\) and pays its own fraction of
+(ST25). Both kinds of measures must use the same underlying
+assignment in every row. The prefix comparison (ST13) and its
+layer-cake proof apply without symmetry of the label widths.
+With the unscaled measures above, a residual prefix price
+\(\gamma_i H_i\) costs \(\gamma_i\Delta_1(F_i,F_i)/2\), since
+\(\Delta_1(F_i,F_i)=2\int Q_i\,dH_i\).
+
+The head can use the full
+[arbitrary-width moment body](THREE_CELL_SIMULTANEOUS_FIRST_MOMENT_ENVELOPE.md#feasible-moments-on-a-single-circle).
+Let \(b_i\) be the projection of label coordinate \(i\) in an
+orthonormal basis of the centered label plane. Put the angular moments
+in the columns of a \(2\times2\) angular-by-label matrix \(U_t\), so
+that the three moments are \(U_t b_i\), and write \(G_t=U_t^{\mathsf T}U_t\).
+The local Gram domain is exactly
+\[
+ G_t\succeq0,\qquad
+ b_i^{\mathsf T}G_t b_i\le \sin^2(\pi p_i(t))/\pi^2
+ \quad(i=1,2,3).
+ \tag{ST26}
+\]
+Necessity follows from the moment caps. Conversely take a square
+root of \(G_t\), which gives moments satisfying closure and the caps,
+and apply (SM1). For a pair of rows with nonnegative head coefficients
+\(W_i\), let \(D=\sum_i W_i b_i b_i^{\mathsf T}\). Any fixed positive
+definite \(Z\) gives
+\[
+ 2\operatorname{tr}(U_t D U_s^{\mathsf T})
+ \le \operatorname{tr}(G_t D Z^{-1}D)+\operatorname{tr}(G_s Z).
+ \tag{ST27}
+\]
+This is the squared Frobenius norm inequality for
+\(U_t D Z^{-1/2}\) and \(U_s Z^{1/2}\). In the equal-pair case
+diagonalize in the spectator exchange basis. For each of its eigenvalues
+\(D_m\), choose \(Z_m=D_m\sigma_t/\sigma_s\) to recover the
+corresponding fixed scalar tangent. A zero eigenvalue can be omitted
+in that basis.
+
+For a finite directed discretization, fix these tangents for each
+available pair comparison before allocating its weights. One can
+also fix a separate tangent for each single-label transport coefficient
+and scale the resulting affine estimate. Optimize the fractions,
+\(\alpha\), prefix prices \(\gamma_i\), and row support upper bounds
+together. The per-label sum of the reserved, transported and other
+extracted fractions on a pair is at most one. Signed prefix inequalities
+use the linear measures above, taking an upper bound for a positive
+demand and a lower bound for each reserve or favorable atom. For each
+row's head cost, use a fixed outer polytope of (ST26) and impose that
+the support upper bound dominates the affine cost at every vertex.
+For example, choose the label-plane vectors
+\[
+ b_1=(\sqrt{2/3},0),\qquad
+ b_2=(-1/\sqrt6,1/\sqrt2),\qquad
+ b_3=(-1/\sqrt6,-1/\sqrt2).
+\]
+Write \(G=\left(\begin{smallmatrix}g&c\\c&h\end{smallmatrix}\right)\), let
+\(a_i=\sin(\pi p_i)/\pi\), \(C=a_2^2+a_3^2\), \(D_*=a_3^2-a_2^2\), and
+\(H=C-g/3-h\). The three caps and nonnegative diagonals imply
+\[
+ 0\le g\le \min(3a_1^2/2,3C),\quad 0\le H\le C-g/3,\quad
+ |2c/\sqrt3-D_*|\le H.
+\]
+For a signed head matrix \(M\), maximize \(\operatorname{tr}(MG)\)
+over this outer polytope. Use the four \((g,H)\) vertices and the
+two choices \(2c/\sqrt3=D_*\pm H\) to obtain eight affine
+constraints for the support upper bound. When both spectator
+widths coincide and \(M\) is diagonal, the construction is exact:
+each displayed \((g,H)\) is realized with \(c=0\). One may tighten
+it with rational directional PSD tests. For a varying width box,
+upper-enclose the caps first and bound the aligned reference terms
+in the opposite direction.
+
+With these fixed inputs the objective is linear in all allocation
+variables. Applying (ST27) after blending the coefficients, with one
+unscaled \(Z\), would introduce quadratic dependence on the allocations.
+The strategy-specific tangents avoid it. The resulting program is a
+sufficient directed test when its prefix coefficients hold throughout
+each continuous source row. It does not by itself establish the sign
+of the comparison on any additional range of low-frequency profiles.
+
+
+### Sampled allocation on asymmetric rows
+
+Take the fixture's zero-based annuli
+\(69,72,75,76,77,78,79,80,82,84,86\) and change the two spectator
+widths by \(\pm .075(x-1/3)\). Applied to the full fixture this
+preserves ordinary balance, since the leading width integrates to
+\(1/3\). On the selected rows, use one point per radial panel,
+the signed angle prefixes on a grid, and the same Gram and tangent
+constraints for all allocation policies. Each pair and label has
+one loss budget. The floating-point LP gave the following objectives.
+
+| Allowed allocation | Sampled angular reserve |
+| --- | ---: |
+| Fixed strict transport threshold | \(-6.5601\cdot10^{-5}\) |
+| Fixed inclusive transport threshold | \(-1.1959\cdot10^{-4}\) |
+| Optimize near-match and first-mode fractions | \(3.7659\cdot10^{-6}\) |
+| Also optimize transport fractions on the inclusive subset | \(1.9575\cdot10^{-5}\) |
+| Joint optimization on all available pairs | \(2.0242\cdot10^{-5}\) |
+
+Free allocation makes a substantial difference against the fixed
+rules on this sample. Its extra gain beyond the best optimized
+restricted bank is about \(6.66\cdot10^{-7}\). These objectives
+use sampled radii and prefixes. A directed comparison for
+macroscopic asymmetric changes on the active core still requires
+bounds throughout every radial and angular panel.
+[Reproducible LP experiment](experiment_three_cell_joint_angular_allocations.py).
+
+## Transfer to width profiles with finely averaged balance
+
+The fixed-profile bound (ST15) also compares against width profiles with
+arbitrarily large variations inside thin radial panels. The widths must
+remain close to the fixture after averaging across those panels.
+
+Let \(r_0=199/200\), \(m_0=483/10^9\), and let \(p^0\) be the law in
+(ST15). Use physical radius \(R=|x|\) with probability measure
+\(d\omega(R)=R e^{-R^2/2}\,dR\). Subdivide its fixture annuli by any
+countable interval partition with lengths at most \(10^{-8}\) in
+\(R\). For any balanced width law \(p\), write \(\bar p\) for its
+conditional mean on these intervals and define
+\[
+ e_p=\frac12\int|\bar p-p^0|_1\,d\omega .
+\]
+Then every ordinary planar partition of widths \(p\) with
+\(e_p\le10^{-8}\) satisfies
+\[
+ S_\rho(T)-S_\rho(A)>82\cdot10^{-9}
+ \quad\text{for all }\ |\rho-199/200|\le3\cdot10^{-8}.
+ \tag{ST28}
+\]
+
+Here is the radius-averaging estimate. Let \(P\) average each label
+indicator \(f_i(R,\theta)\) in \(R\) on the radial intervals at fixed
+angle, using \(\omega\). Then \(Pf\) is simplex-valued and has width
+law \(\bar p\). For any scalar \(0\le a\le1\), in every unit direction
+\(v\),
+\[
+ |\partial_v T_r a(x)|
+ =\frac{r}{\sqrt{1-r^2}}\,
+     \left|\mathbb E[(v\cdot Z)a(rx+\sqrt{1-r^2}Z)]\right|
+ \le L_r=\frac{r}{\sqrt{2\pi(1-r^2)}}.
+\]
+At \(r_0\), \(L_{r_0}<4\). By self-adjointness,
+\(S_{r_0}(f)-S_{r_0}(Pf)=\langle f-Pf,T_{r_0}(f+Pf)\rangle\).
+At each angle, subtract the value of each score at the midpoint of
+its radial interval. The integral against \(f_i-Pf_i\) is unchanged.
+Both summands in each score have Lipschitz constant at most \(L_{r_0}\)
+and \(\sum_i|f_i-Pf_i|\le2\). Thus the stability increase is at most
+\(2L_{r_0}10^{-8}<8\cdot10^{-8}\). The same proof gives the weighted
+bound \(2L_{r_0}\sum_I\omega(I)|I|\) for varying panel lengths. It
+also permits leaving \(P\) equal to the identity off the union of
+the averaged intervals.
+
+Fractionally recolor \(Pf\) to a simplex-valued function \(g\) with
+width law \(p^0\). At each radius, remove the required fraction from
+each surplus label and allocate the removed field to the deficient
+labels in proportion to their deficits. This changes exactly
+\(2e_p\) in summed \(L^1\) norm. If two simplex-valued functions differ
+by \(d\), then \(\sum_i d_i=0\). Pairing \(d\) with any simplex-valued
+test costs at most \(\sum_i |d_i|/2\) in absolute value pointwise.
+Apply this to each of the two score terms in the stability difference.
+It follows that \(|S_{r_0}(Pf)-S_{r_0}(g)|\le2e_p\).
+
+The fixed-width certificate applies to \(g\). To see this, on each
+circle divide the angular variable into equal intervals shrinking
+to points. In each interval assign consecutive arcs with the
+integrals of the three components of \(g\) on that interval as their
+lengths. All resulting ordinary partitions are measurable and have
+exact width law \(p^0\). They converge weakly to \(g\) in Gaussian
+\(L^2\), since integrals against functions constant on these angular
+intervals agree and such tests approximate every \(L^2\) function.
+The OU operator is compact in planar \(L^2\), by its finite-dimensional
+Hermite eigenspaces and eigenvalues tending to zero. Stability
+therefore converges. This argument uses exact width preservation,
+including in the tail.
+
+For rate transport let \(X,Y\) be balanced triples of functions with
+unit total squared Gaussian \(L^2\) norm and let \(m>0\) be a lower bound for
+\(S_{r_0}(X)-S_{r_0}(Y)\), where \(1-S_{r_0}(X)<1/20\).
+Hermite positivity gives monotonicity and convexity for each
+stability function and both have value one at rate one.
+To the left of \(r_0\), the derivative of \(S_r(X)\) is bounded by
+\((1-S_{r_0}(X))/(1-r_0)<10\). To the right, the chord upper
+bounds \(S_r(Y)\), while \(S_r(X)\) is nondecreasing. Writing
+\(\lambda=(\rho-r_0)/(1-r_0)\) on the right, we get the two lower
+bounds
+\[
+ m-10(r_0-\rho)\quad(\rho\le r_0),\qquad
+ (1-\lambda)m-\lambda/20\quad(\rho\ge r_0).
+ \tag{ST29}
+\]
+The three rays of the simplex give
+\(1-S_{r_0}(T)\le3\arccos(r_0)/(2\pi)<1/20\).
+Indeed the segment between two differently labelled points crosses
+one of the rays. The Gaussian normal projections cross its supporting
+line with probability \(\arccos(r_0)/\pi\), split equally between the
+two rays by central reflection. The last inequality follows from
+\(\cos(\pi/30)<199/200\). Use (ST29) with \(X=T\) and \(m=383\cdot10^{-9}\) to prove
+(ST28). The loss at the right boundary is at most
+\((6\cdot10^{-6})(m+1/20)\), below \(301\cdot10^{-9}\).
+
+### Width variation and the independent-arc obstruction within the family
+
+The comparison permits much larger pointwise width changes than
+its panel-mean tolerance. For example, on each panel \(I\) let
+\(q_I=(1-10^{-8})p_I^0+10^{-8}(1/3,1/3,1/3)\) and put
+\[
+ s_I(R)=\frac{2\omega(I\cap(-\infty,R])}{\omega(I)}-1,\qquad
+ v_I=(c_I,1/10,-1/10-c_I),\qquad
+ c_I=\frac{\min_j q_{I,j}}{100}.
+\]
+The path \(p_\lambda(R)=q_I+\lambda s_I(R)v_I\), for \(0\le\lambda\le1\),
+is continuous in radial \(L^1\). Take \(p=p_{\lambda=1}\). The fixture has \(0\le p_1^0<.36\)
+and \(p_2^0=p_3^0>.32\), so these widths lie in the triangle.
+Each \(s_I\) is uniform on \([-1,1]\) under the panel probability
+measure. The profile is balanced, and \(e_p\le(2/3)10^{-8}\).
+All three widths are distinct almost everywhere and each scalar
+width law has no atoms. By symmetry of \(s_I\) and convexity of
+absolute value,
+\[
+ \frac12\int|p-p^0|_1\,d\omega\ge\frac1{20}.
+\]
+Every such width profile is realizable by taking consecutive arcs.
+Arbitrary measurable changes with the same panel means are also
+covered by (ST28), irrespective of their pointwise size.
+
+There is a smaller subfamily on which the independent aligned-arc
+objective still exceeds the simplex stability throughout the rate
+band. Keep \(e_p\le10^{-8}\) and require
+\(\max_i |p_i-p_i^0|\le3/2000\) almost everywhere. Write \(g^0\) for
+the three independent centered arcs at the fixture widths and \(g\)
+for those at \(p\). Positive semidefiniteness gives
+\[
+ S_{r_0}(g)-S_{r_0}(g^0)\ge 2\langle g-g^0,T_{r_0}g^0\rangle .
+\]
+At radius \(R\), the derivative of the integral of a label's score
+over its arc of width \(w\) is the mean of the two endpoint scores
+at angles \(\pm\pi w\). This derivative is Lipschitz in \(w\) with
+constant \(\pi R L_{r_0}\). With \(\delta_i=p_i-p_i^0\), twice the
+linearized integrated score difference thus has an error at most
+\(\pi L_{r_0}\int R\sum_i\delta_i^2\,d\omega\).
+The zero-sum condition gives \(\sum_i\delta_i^2\le2(3/2000)^2\).
+Since \(L_{r_0}<4\) and \(\int R\,d\omega=\sqrt{\pi/2}\), this expense
+is less than \(72\cdot10^{-6}\). In the linear term, replace each
+endpoint score by its value at the radial midpoint. This costs at
+most \(L_{r_0}10^{-8}\int\sum_i|\delta_i|\,d\omega
+\le 12\cdot10^{-11}\), using \(\sum_i|\delta_i|\le2(3/2000)\).
+The remaining panel-mean linear term costs at most \(2e_p\):
+each fixed score is in \([0,1]\), and the three width changes sum
+to zero.
+
+The positive polar head of the fixture gives aligned-arc excess
+greater than \(75.22\cdot10^{-6}\) at \(r_0\), by the
+[directed lower head](check_three_cell_signed_two_mode_no_go_995.py).
+The perturbed aligned assignment has unit total squared norm and
+its stability at \(r_0\) exceeds that of \(T\). Thus (ST29) applies
+with this assignment as \(X\) and with \(Y=T\).
+Its aligned excess exceeds \(2.89\cdot10^{-6}\) throughout the
+same rate band. One can take a sufficiently small positive
+multiple of the \(v_I\) above to realize a law in this subfamily with
+atomless widths and unequal labels almost everywhere. Thus there
+are entire families for which angular compatibility is needed.
+The fine panel-mean hypothesis is essential to this transfer
+argument and leaves macroscopic changes to the width law untreated.
+
+
+### Combining the core and tail perturbations
+
+Take any tail law \(p^h\) as in
+[TA9](THREE_CELL_ASYMMETRIC_995_FAMILY.md#asymmetry-on-three-quarters-of-the-radial-mass).
+On the core \(t<L_1\) use the panel hypothesis of (ST28), now
+with physical radial panel lengths at most \(10^{-9}\) and
+integrated mean discrepancy at most \(10^{-9}\). Require \(p=p^h\)
+on the tail and retain ordinary balance. Every ordinary realization
+of the resulting profile satisfies
+\[
+ S_\rho(T)-S_\rho(A)>20\cdot10^{-9}
+ \quad(\rho\in[.994988,.9950016]).
+ \tag{ST30}
+\]
+To see this take \(P\) to be the identity on the tail, correct
+the core widths to the fixture and purify against \(p^h\).
+The estimate \(L_\rho<4\) holds throughout the stated band.
+At each rate the two core expenses total at most \(10^{-8}\),
+subtracted from the uniform reserve of (TA9).
+This permits slowly varying asymmetric widths in the tail and
+large mean-matched, asymmetric variation inside the same
+partition's core.
