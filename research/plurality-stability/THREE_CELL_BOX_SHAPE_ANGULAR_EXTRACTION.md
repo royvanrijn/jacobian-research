@@ -2097,3 +2097,101 @@ tail family.
 
 [Polar expansion (JR8)](THREE_CELL_JOINT_RADIAL_DUAL.md#exact-finite-joint-feasibility)
 · [Directed shared-Gram and core-price replay](check_three_cell_shared_core_gram_995.py).
+
+
+### Independent means on the entire core
+
+Extend the unsigned family (ST34) to all 105 core annuli, whose
+combined radial mass is \(1/4\). Keep the original bounds on
+\(H_c\) on the eleven distinguished annuli \(I\). On the
+remaining 94 core annuli choose leading means independently with
+absolute bound \(.00002\) in the first box and \(.00006\) in
+the second. The only restrictions on these means are ordinary
+balance \(\int H_c\,d\nu=0\) and nonnegativity of the widths.
+In particular, the first width can increase from zero wherever
+the reference first width vanishes. There are 104 independent
+balanced mean parameters in the feasible family.
+
+The spectator perturbation \(g_c\) can be arbitrary measurable
+throughout the core, with the original absolute bounds \(.004\)
+and \(.01\), respectively. Retain the same tail laws and rate
+band as in (ST34). One may take \(H_c\) constant on each annulus,
+or split every annulus into panels of physical radial length at
+most \(10^{-5}\) and take any measurable \(H_c\) with the same
+bound and the chosen annular mean on each of its panels.
+For every ordinary angular realization the simplex deficit
+exceeds \(1.5\cdot10^{-7}\) in the first box and
+\(1.9\cdot10^{-7}\) in the second throughout
+\([.994988,.9950016]\).                                   \(\tag{ST35}\)
+
+The angular certificate needs no new kernel or dual directions.
+On a paired active rectangle (ST31) applies to the radial
+average of each cap and the same radial average of each true
+angular first moment. In detail the lower kernel weight from
+(ST33) holds for every pair of widths in the box. Its contribution
+to the lower bound is the weight times the product of the
+average caps minus the dot product of the average true moments.
+The average moments still close across labels, with their norms
+bounded by the average caps. The Taylor bound on these caps
+from (ST34) uses the linear perturbation at the average
+width and the same pointwise quadratic errors. This gives
+the unchanged affine lower bound using the means on \(I\).
+
+To pay for arbitrary spectator changes on the full core square,
+retain the negative cosine in the kernel of (TA2).
+Set \(a=.00425\) or \(.0105\) as in (ST33), and
+\(\lambda=-l\cos(\pi(2\cdot .335-2a))>0\). Throughout the
+width perturbation each spectator width is between
+\(.335-a\) and \(1/2+a\). The left endpoint of the width-sum
+interval therefore supplies an upper bound on its cosine.
+After multiplying by the ordinary radial densities, the
+positive core-core Taylor term is bounded by
+\[
+  \frac{2a^2d_l^2}{d_u}\int_0^\infty\!\int_0^\infty
+      e^{-x-y-2\lambda\sqrt{xy}}\,dx\,dy
+  =\frac{2a^2d_l^2}{d_u}\int_0^1
+         \frac{dz}{(1+2\lambda\sqrt{z(1-z)})^2}.
+\]
+This substitutes \(t=d_l x,s=d_l y\), then
+\(z=x/(x+y)\), and integrates \(x+y\). Symmetry and monotonic
+decrease on \([0,1/2]\) give the 512-panel upper Riemann sum
+used in the checker. The other five spectator rectangles retain
+their old width bounds and charges.
+
+The extra leading means pay the same reference price as (ST34).
+Compute its integrated value \(P_i\) for every core annulus,
+and subtract \(\xi\nu(I_i)\) with the *same* ordinary balance
+price \(\xi=.0038\) on both the angular active and added annuli.
+The added annulus \(i\) contributes at most its amplitude times
+\(|P_i-\xi\nu(I_i)|\) to the debit. At \(x_i=0\) use the positive
+part because the mean perturbation is nonnegative. For this
+larger radial support \(\sup I_i/d<29\). The 230-degree polar
+head uses the same derivative formula as (ST34). Its omitted
+degree majorant with \(29\) in place of \(9\) decreases by a
+factor at most \(1/4\) per step of two past 230. The replay
+again certifies an absolute tail below \(10^{-14}\) per price.
+The added rate drift is bounded by 340 times the rate
+displacement times the added radial \(L^1\) mass. The Taylor
+debit of the extra leading perturbations uses the same integrated
+row as (ST33) with \(t\le\log(4/3)\).
+
+For measurable variation within a radial panel, its difference
+from the chosen annular mean has zero panel average. The
+physical radial Lipschitz bound of the reference leading price
+is \(4u/\sqrt{2\pi d_u}<16\), since the width angle is fixed
+within each fixture annulus and each conditional score has that
+bound without the factor four. Subtract the price at the
+physical midpoint of each panel. If the bound on \(H_c\) there
+is \(a_i\), the mean absolute deviation of \(H_c\) from its
+panel average is at most \(a_i\), by the variance bound for a
+variable in \([-a_i,a_i]\). Thus the extra price debit is at
+most \(8\cdot10^{-5}\sum_i a_i\nu(I_i)\). The quadratic and
+rate-drift costs already use the full pointwise width bounds.
+The two directed deficit lower enclosures for this full family
+exceed \(1.5649\cdot10^{-7}\) and \(1.9797\cdot10^{-7}\).
+For targets constant on the transfer panels, the inherited
+finite-perimeter fine-panel transfer of (ST33) can also be
+applied. Its deficit bounds exceed \(4.2\cdot10^{-8}\) and
+\(8.2\cdot10^{-8}\).
+
+[Directed full-core replay](check_three_cell_shared_core_gram_995.py).

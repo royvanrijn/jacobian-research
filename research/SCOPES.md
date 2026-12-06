@@ -28026,6 +28026,62 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Use common angular rotation, independent endpoint jitter and joint transitivity. Discrete Fourier blocks are positive aliases of the true covariances, with exact zeroth block. Nonnegative Bernstein radial states give exact polynomial heads up to a finite Gaussian tail. Total variation bounds apply to overlapping states and a single pointwise Parseval identity controls the joint transfer error.
 
+### PIS-THREE-CELL-THIN-SCHUR-EXTERIOR-HEIGHT-ONLY
+
+[Slope-free exterior comparison from small signed normal masses on a bounded collar](plurality-stability/THREE_CELL_THIN_EXTERIOR_SCHUR.md)
+
+**Exact scope:** For e<=10^(-9), XS23–XS26 give the exterior comparison and optional compact-core composition for arbitrary measurable mass-matching profiles in the specified conical tubes, with balance and centroid gauge. The sorted threshold height is bounded only for a<=s<=2*10^6 and is unrestricted on the unbounded tail. No Lipschitz or actual graph assumption is required.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** At fixed mass the centered normal interval gives a global convex lower envelope of interval noise stability. Test small increments of a smoothed odd Ornstein–Uhlenbeck resolvent, keeping the signed column pairings and controlling the leading mode by the balance and gauge. The distant Gaussian drift absorbs all-height tails.
+
+### PIS-THREE-CELL-LOCAL-CURVATURE-FROM-STABILITY
+
+[Noise-scale curvature and local graphs of actual maximizing interfaces](plurality-stability/THREE_CELL_LOCAL_CURVATURE_FROM_STABILITY.md)
+
+**Exact scope:** For every positive correlation and sigma*|q|<=1/25, each interface tag of an actual planar balanced maximizer has total absolute curvature <pi in B_(sigma/10)(q) and <4 in B_(.3*sigma)(q). In the absence of a triple junction in the larger ball the continuation from a regular tie forces a quantitative gradient and an explicit local graph and occupancy bound.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The Gaussian Hessian bound converts the one-tag reciprocal-gradient second variation into curvature. Loop exclusion and analytic continuation give two outgoing branches. Integrating the reciprocal gradient along their first .3*sigma of arclength then forces a lower gradient amplitude.
+
+### PIS-THREE-CELL-SHARED-WHOLE-CORE-MEAN-ANGULAR-995
+
+[Independent width means throughout the complete .995 core](plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md)
+
+**Exact scope:** For every rho in [.994988,.9950016], ST35 enlarges the two unsigned width families to independent leading means subject to balance and nonnegativity on all 105 core annuli, with arbitrary bounded measurable spectator changes and panel-balanced measurable leading oscillations. The specified tail families and strict comparison hold for every ordinary angular realization.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Retain the shared first-mode Gram for the averaged eleven active caps, the signed balance price on every core annulus, and the negative cosine in the spectator core-core Taylor row. The 230-degree polar derivative and its analytic tail certify the additional price. Measurable panel oscillations pay an explicit reference price Lipschitz debit.
+
+### PIS-THREE-CELL-D900-TRIANGLE-RELAXATION-OBSTRUCTION-0920
+
+[A directed adverse finite triangle matrix on the .920 low-positive ray](plurality-stability/THREE_CELL_D900_TRIANGLE_OBSTRUCTION_0920.md)
+
+**Exact scope:** At .920 a dyadic grouped matrix with an exact Gaussian balance correction satisfies the complete finite triangle, range, diagonal and tested total-variation constraints, with projected two-probe Gram in the low-positive physical box. Its signed-head objective exceeds the simplex threshold by .18735. It fails a four-state three-label inequality and a frequency-three angular Gram guard.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Reconstruct all finite entries and triangles from the exact integer packet, bound Bernstein masses and total variations by Arb and evaluate the interpolated Hermite head with exact angular aliases. A two-dimensional label factorization places the projected Gram in the specified low ray. The quantified obstruction concerns only the represented finite relaxation.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

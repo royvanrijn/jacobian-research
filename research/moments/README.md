@@ -2002,6 +2002,10 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Exterior comparison from the slope of normal mass profiles | Internal result | proved | [Source](../plurality-stability/THREE_CELL_THIN_EXTERIOR_SCHUR.md) |
 | Exterior mass-profile coercivity on unbounded rays | Internal result | proved | [Source](../plurality-stability/THREE_CELL_THIN_EXTERIOR_SCHUR.md) |
 | Exact angular transfer for a finite joint signed-head triangle comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md) |
+| Slope-free exterior comparison from small signed normal masses on a bounded collar | Internal result | proved | [Source](../plurality-stability/THREE_CELL_THIN_EXTERIOR_SCHUR.md) |
+| Noise-scale curvature and local graphs of actual maximizing interfaces | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LOCAL_CURVATURE_FROM_STABILITY.md) |
+| Independent width means throughout the complete .995 core | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md) |
+| A directed adverse finite triangle matrix on the .920 low-positive ray | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_TRIANGLE_OBSTRUCTION_0920.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

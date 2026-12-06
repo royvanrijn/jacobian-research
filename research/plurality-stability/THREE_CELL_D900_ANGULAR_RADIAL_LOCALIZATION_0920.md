@@ -526,3 +526,10 @@ OPENBLAS_NUM_THREADS=1 .venv/bin/python -Bu research/plurality-stability/experim
 ~~~
 
 [Reproducible floating-point pilot](experiment_three_cell_d900_joint_triangle_0920.py).
+
+A grouped calculation subsequently gave an exact obstruction
+to this finite triangle and total-variation model. It satisfies
+all triangles after exact balance correction and exceeds the
+signed-head threshold by more than \(.18735\). It violates
+a four-state three-label inequality and the angular Gram guard.
+[Directed grouped obstruction](THREE_CELL_D900_TRIANGLE_OBSTRUCTION_0920.md).

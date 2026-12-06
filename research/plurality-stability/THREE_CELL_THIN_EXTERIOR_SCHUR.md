@@ -824,6 +824,233 @@ Thus the vector stability deficit obeys (XS18) since
 For a compact core, \(52d_0\eta^2/\sigma\le e^5m_R^2\)
 as in (XS16), which finishes the comparison.
 
+## Control by profile height without a slope condition
+
+Retain the conical tubes, the balance and centroid gauge of
+(XS9), and the optional separated core of (XS17). In place of
+its height and slope conditions, assume only
+\[
+  0<e\le10^{-9},\qquad
+  D=1+\sqrt{2\log(10^6/d_0)},\qquad
+  \max_j\|g_j\|_{L^\infty([a,\,2R_0])}\le\frac1{16D},\qquad
+  576e^{-a^2/(6e^2)}\le d_0/20 .                              \tag{XS23}
+\]
+Here \(R_0=10^6\) is a fixed physical tangent coordinate.
+The three mass-matching thresholds can be arbitrary measurable
+functions. Beyond \(2R_0\) they need no height bound.
+Put \(d_0=1-r\) and let \(\eta\) be the Gaussian core
+defect mass as above. Then
+\[
+       S_r(T)-S_r(U_{\rm out})\ \ge\
+           \frac{d_0}{3}L_{\rm out}
+                 -\frac{79d_0}{\sigma}\eta^2 .                \tag{XS24}
+\]
+With a compact core use (XS6) with \(\epsilon=d_0/3\).
+The area reserve of (WG5) absorbs the displayed core term,
+giving the full strict comparison (XS7). Thus the exterior
+entry requirement concerns the signed normal masses rather
+than their oscillations or the geometry of individual fibers.
+
+### A quadratic supporting inequality for the sorted energy
+
+On each ray use the exact binary sorting and decomposition
+from (XS16). The difference of two sorted normal fibers
+is a signed interval indicator of Gaussian mass
+\(|m(s)-m(t)|\). Among intervals of fixed Gaussian mass,
+the centered interval minimizes Gaussian noise stability.
+To prove this vary the upper endpoint \(b\) and move the
+lower endpoint \(a\) to keep the mass fixed. The stability
+derivative is
+\(2\phi(b)[T_r1_{[a,b]}(b)-T_r1_{[a,b]}(a)]\).
+Writing \(h=(a+b)/2\), the difference of the squared
+distances of the two conditional means to the midpoint is
+\((rb-h)^2-(ra-h)^2=2r(b-a)(r-1)h\).
+The conditional interval probability decreases with this
+distance. Hence the derivative has the sign of \(h\),
+and the midpoint increases with \(b\). Endpoint limits
+also allow half-lines.
+
+Let \(q_\sigma(u)\) be the centered-interval stability of
+Gaussian mass \(|u|\), so \(Q^\perp(f_s-f_t)\ge q_\sigma(m(s)-m(t))\).
+For a centered interval \([-h,h]\) of mass \(u>0\),
+\[
+ q_\sigma'(u)=
+       2[\Phi((1-r)h/\sigma)+\Phi((1+r)h/\sigma)-1].
+\]
+In particular \(q_\sigma\) is even and convex. For
+\(0\le u\le\sigma/10\), the Gaussian mass of \([-1/10,1/10]\)
+is greater than \(u\). Thus \(h\le u/(2\cdot19/50)\) by the
+density lower bound on that interval.
+Differentiating again, and using \(1+r\le2\), gives
+\[
+ q_\sigma''(u)\ \ge\ \frac{2}{\sigma}e^{-2h^2/\sigma^2}
+                 \ \ge\ \frac{2k}{\sigma},\qquad k=19/20 .
+\]
+Thus for \(|u|\le1\) and \(|b|\le\sigma/10\),
+\[
+                  q_\sigma(u)\ge
+                     \frac{k}{\sigma}(2bu-b^2).               \tag{XS25}
+\]
+On the small interval use \(q_\sigma(u)\ge ku^2/\sigma\).
+Beyond either endpoint the derivative bound and convexity
+extend the supporting inequality. This lower bound uses
+only small test increments \(b\); the actual profile
+increments may exceed the noise scale.
+
+There is also a global lower bound
+\(q_\sigma(u)\ge \Psi_\sigma(u)/10\), with no height guard.
+Indeed \(h\ge(5/4)u\) and \(r\ge9/10\) give
+\(q'_\sigma(u)\ge 2[\Phi(2u/\sigma)-1/2]
+                  \ge .48\min(2u/\sigma,1)\) for \(u\ge0\).
+Integrate up to \(\sigma/2\) and above it. This proves the
+bound for all masses, including intervals that reach a
+normal tail.
+
+### A Lipschitz test from the odd Ornstein--Uhlenbeck resolvent
+
+Use the cutoffs \(\chi,\psi\) of (XS20), with \(R_0=10^6\).
+Let \(u_j=\chi m_j\), \(M_2=\sum_j\|m_j\|_2^2\), and set
+\(V_\chi=\sum_j\|u_j\|_2^2\), \(V_\psi=M_2-V_\chi\).
+Norms here are on the tangent half-line with Gaussian measure.
+Write \(P\) for the odd Ornstein--Uhlenbeck operator on
+that half-line. Its Gaussian-relative kernel is
+\(M_r(s,t)-M_r(s,-t)\) for \(s,t>0\). Put
+\[
+                 \lambda=\frac85,\qquad
+                 v_j=\lambda d_0(I-P)^{-1}u_j .
+\]
+The convergent resolvent in \(L^2\) is the restriction of the
+full odd resolvent applied to the odd extension of \(u_j\).
+On the full line, subtracting its zeroth summand leaves a
+Lipschitz function. Indeed for any bounded odd \(u\) and
+integer \(n\ge1\),
+\[
+ |(T_{r^n}u)'|\le
+  \sqrt{2/\pi}\|u\|_\infty\frac{r^n}{\sqrt{1-r^{2n}}}.
+\]
+The sum of these bounds multiplied by \(d_0\) is at most
+\(\sqrt{\pi/2}\|u\|_\infty\). To see this compare the
+decreasing positive summand with the integral using step
+\(-\log r\); the integral of
+\(e^{-t}/\sqrt{1-e^{-2t}}\) on \((0,\infty)\) is \(\pi/2\),
+and \(d_0/(-\log r)\le1\).
+The smoothed odd summands vanish at zero, ensuring
+local uniform convergence of the smooth part. The zeroth
+summand has pointwise oscillation at most
+\(2\lambda d_0\|u_j\|_\infty\).
+By (XS23), \(\|u_j\|_\infty\le1/(40D)\). Thus
+\[
+          |v_j(s)-v_j(t)|\le \sigma/10
+              \quad\text{for } |s-t|\le D\sigma .
+\]
+For example, the bound is at most
+\(\lambda(2d_0+1.3D\sigma)/(40D)\), using
+\(d_0/\sigma\le10^{-9}\).
+
+Let \(\mathcal E(v,w)=\langle v,(I-P)w\rangle\) on the
+positive half-line. Its jump form uses the positive density
+\(\widetilde p(s,t)=p_r(s,t)-p_r(s,-t)\) with a factor \(1/2\)
+on the double integral. It also has a killing term
+\(\int k_0(s)v(s)w(s)\,d\gamma_1(s)\), with
+\(k_0(s)=2\Phi(-rs/\sigma)\).
+Let \(\mathcal E_D\) use just the jumps with
+\(|s-t|\le D\sigma\). Since \(u_j\) is supported on
+\([a,2R_0]\), the omitted killing term is bounded in
+absolute value by
+\(\lambda d_0\|u_j\|_2^2/11520\), by (XS23) and
+\(\|v_j\|_2\le\lambda\|u_j\|_2\).
+The omitted jump energy of \(u_j\) is at most
+\(d_0\|u_j\|_2^2/250000\). Indeed the absolute conditional
+drift is at most \(\sigma\) on \([a,2R_0]\), and the
+conditional probability of a jump longer than \(D\sigma\)
+is then at most \(2d_0/10^6\); use
+\((u(s)-u(t))^2\le2u(s)^2+2u(t)^2\).
+Cauchy--Schwarz and
+\(\mathcal E(v_j,v_j)\le\lambda^2 d_0\|u_j\|_2^2\)
+bound the omitted jump bilinear term. Therefore
+\[
+  \sum_j\mathcal E_D(u_j,v_j)\ge
+     \lambda d_0 (1-1/500-1/11520)V_\chi .
+\]
+For the dual square retain the sharper aggregate bound
+\[
+ \sum_j\mathcal E(v_j,v_j)
+ \le\lambda^2 d_0
+       \bigl(.61 V_\chi+22\eta^2+10^{-6}M_2\bigr).            \tag{XS26}
+\]
+Here the first odd eigenvalue is \(r\) and the others
+are at most \(r^3\). Bound the first-mode mass of the
+\(u_j\) by (XS22). If \(t_0=1/(1+r+r^2)\), the coefficient
+on \(V_\chi\) is \(t_0+(1-t_0)(2/5)\le.61\).
+No regularity of the signed profiles is used.
+
+### Absorb the cutoff and core terms
+
+In (XS25), test the original profile increment
+\(m_j(s)-m_j(t)\) with
+\(b=(\chi(s)+\chi(t))(v_j(s)-v_j(t))/2\) on the close jumps.
+The square term then costs at most
+\(\mathcal E(v_j,v_j)\) in the jump integral. For the linear
+term write
+\[
+ \frac{\chi(s)+\chi(t)}2(m_j(s)-m_j(t))
+  =u_j(s)-u_j(t)
+       -(\chi(s)-\chi(t))\frac{m_j(s)+m_j(t)}2 .
+\]
+By (XS20) and Cauchy--Schwarz, the sum of the absolute
+bilinear errors from the last term is at most
+\[
+ \left(\sum_j\mathcal E(v_j,v_j)
+              \sum_j C_\chi(m_j)\right)^{1/2}
+        \le \frac{3\sqrt2\,\lambda}{R_0}d_0 M_2 .
+\]
+For the last inequality use the bound without the gauge,
+\(\sum_j\mathcal E(v_j,v_j)\le\lambda^2 d_0 V_\chi\).
+All cutoff integrals can be enlarged to the full density
+\(p_r\) in this absolute bound.
+
+Use nine tenths of the kinetic energy for this test,
+and one tenth for \(\Psi_\sigma\) as in (XS19).
+The latter part provides \(25e V_\psi\) minus at most
+\(9e^2 M_2/(200\sigma R_0^2)\), by (XS20)–(XS21)
+and the exact distant drift bound. The close-pair test
+provides the \(V_\chi\) coefficient
+\[
+ \frac{9k}{10}
+       [\,2\lambda(1-1/500-1/11520)-.61\lambda^2\,]
+         >1.395
+\]
+in units \(d_0/\sigma\). The tail coefficient exceeds
+\(1.395\) in the same units. The cutoff and gauge errors,
+other than the core term, together cost less than
+\(10^{-4}d_0 M_2/\sigma\). The core cost is at most
+\(49d_0\eta^2/\sigma\).
+Thus the whole kinetic term is at least
+\(1.39d_0 V_\chi/\sigma+24eV_\psi-49d_0\eta^2/\sigma\).
+Split the diagonal into the same square cutoff weights.
+On the support of \(\chi\) use the diagonal cost
+\(1.02d_0/\sigma\) from (XS16). For the \(\psi\) part use
+the all-height bound \(4d_0/(\pi\sigma)\) of (XS14).
+Since \(24e>(4/\pi+.37)d_0/\sigma\), this leaves at least
+\(.37d_0 M_2/\sigma-49d_0\eta^2/\sigma\).
+Mix four fifths of this bound with one fifth of the
+unsigned tensor estimate after (XS14).
+The coefficient on \(M_2\) stays nonnegative since
+\((4/5)(.37)>(1/5)(4/3)\).
+This keeps \(d_0\sum_j L_{H,j}/5\) and costs at most
+\((4/5)49d_0\eta^2/\sigma\).
+
+The same spectator and different-ray comparisons as in
+(XS18) give (XS24), since
+\(2(1/5-1/11520)-1/20>1/3\) and
+\(2(4/5)49<79\).
+For a compact core, \(79d_0\eta^2/\sigma\le 2e^5m_R^2\),
+by \(\eta\le e^2 m_R/(2\pi)\).
+This fits into half of the area reserve in (WG5) because
+\(e^2R^3\le10^{-12}\), \(e\le10^{-9}\), and
+\(C_e=(2\pi r)^{-1}\). The mixed term is then absorbed
+by (XS6) as in (XS7).
+
 ## Dependencies
 
 [Gaussian global score row and compact comparison (WG2), (WG5)](THREE_CELL_WEIGHTED_AVERAGED_GLUING.md)
