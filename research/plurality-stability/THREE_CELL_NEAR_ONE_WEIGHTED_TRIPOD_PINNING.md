@@ -500,3 +500,7 @@ bumps this is \(O(\eta\mathcal R h^2)\), against kinetic scale
 not \(\eta\mathcal R^3\).
 A proof for unrestricted compact three-label cores must derive an
 appropriate exact cancellation before charging the weight error.
+
+For the centered Gaussian midpoint remainder, use reflection and the
+weighted tangential calibration in [EP1–EP3](THREE_CELL_NEAR_ONE_EXACT_GAUSSIAN_PINNING.md).
+This gives a relative pinning bound at larger launch scales.

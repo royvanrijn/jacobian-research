@@ -1164,10 +1164,23 @@ Also remove the three connected families of actual width laws and
 their neighborhoods in the [width hull comparison](THREE_CELL_D900_WIDTH_HULLS_0920.md).
 The [mixed marginal comparison](THREE_CELL_D900_LABELLED_MARGINALS_0920.md)
 gives an independent directed spectral exclusion on the fitted-law
-tube throughout \([.91999,.92001]\).
-A full continuation needs a cover of the ensuing complement and
-of the other feasible first heads, or a stronger reduction to
-covered geometry. The fixed anchor and its tube are now complete
-ordinary width comparisons. An adverse numerical relaxation elsewhere
-still requires either another necessary constraint tested on actual
-assignment data, or a realizability obstruction.
+tube throughout \([.91999,.92001]\). The
+[common width moment comparison](THREE_CELL_D900_PROFILE_MOMENT_FIBRE_0920.md)
+extends that labelled dual across \([.892,.92006]\) when its
+shared width score and measured state errors satisfy (AL27) or
+(AL28). These tests can hold far from the fitted law in width distance.
+The [tilted radial trace comparison](THREE_CELL_D900_TILTED_TRACE_0920.md)
+excludes all ordinary balanced partitions with \(G(p)\le0\)
+throughout \([.892,.920]\), with a uniform positive deficit on
+the ordered first physical rectangle. It also applies on the separate
+central branch wherever the same trace inequality holds.
+
+On the first rectangle a remaining candidate must therefore satisfy
+the displayed ray and anchor inequalities, lie outside the listed
+ordinary width hulls and their applicable tubes, have \(G(p)>0\),
+and fail both (AL27) and (AL28). It must also evade each applicable
+augmented-data restriction listed above. A full continuation still
+needs to cover that complement, the surviving central branch and the
+other feasible first heads, or prove that actual right contacts reduce
+to the covered geometry. The four physical head coordinates alone
+cannot identify the residual domain.

@@ -2026,6 +2026,9 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Directed signed-head certificate with mixed angular marginals | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_LABELLED_MARGINALS_0920.md) |
 | Three connected ordinary width hulls on the D900 low ray | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_WIDTH_HULLS_0920.md) |
 | Exactly balanced binary bumps realize the cubic layer-cake loss | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_WEIGHTED_TRIPOD_PINNING.md) |
+| Tilted radial trace excludes a full width region through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_TILTED_TRACE_0920.md) |
+| Shared labelled covariance gives a nonlocal width moment region | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_PROFILE_MOMENT_FIBRE_0920.md) |
+| Exact tripod calibration controls Gaussian midpoint curvature relatively | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_EXACT_GAUSSIAN_PINNING.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
