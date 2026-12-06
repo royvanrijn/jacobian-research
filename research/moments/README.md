@@ -1912,6 +1912,9 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Exact signed angular Gamma completion with the full negative complement | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_ANGULAR_GAMMA_SPLIT.md) |
 | Label-specific two-mode angular extraction on matched .920 annuli | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WEIGHTED_ANGULAR_EXTRACTION.md) |
 | Exact full angular optimum for nearby interior widths with quartic error | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_DIAGONAL_FULL_ANGULAR.md) |
+| Full signed angular comparison on the .920 middle cap | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_SIGNED_MIDDLE_0920.md) |
+| Two complete shared-price caps of the central .920 rectangle | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_CENTRAL_SHARED_CAPS_0920.md) |
+| Full angular rigidity with an explicit inverse-square-root width scale | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ANGULAR_BOX_CUT_RIGIDITY.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

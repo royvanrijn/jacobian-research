@@ -61,6 +61,8 @@ def verify(record):
           "positive coefficient interval", float(schur_lower.lower()),
           float(schur_upper.upper()), flush=True)
 
+    return sigma, (schur_upper/sq_lo).upper()
+
 
 def main():
     ctx.prec = 600

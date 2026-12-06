@@ -26766,6 +26766,48 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** The first-harmonic caps localize actual maximizers, the reference scores recover adjusted price contrasts and yield a single winner crossing at each boundary, and the even arc energy gives an exact fourth-order remainder. The rearrangement hypothesis is supplied by the circle specialization of Christ–Iliopoulou.
 
+### PIS-THREE-CELL-D900-FULL-SIGNED-MIDDLE-CAP-23-25
+
+[Full signed angular comparison on the .920 middle cap](plurality-stability/THREE_CELL_D900_SIGNED_MIDDLE_0920.md)
+
+**Exact scope:** Throughout [.892,.920], every balanced width profile in the inherited positive-low D900 ray with first head in [.208,.229] times [.114,.125] and axial height s>=.086 is strictly suboptimal. The new comparison covers .086<=s<=.096 and the independently certified far cap pays larger s.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Retain the complete angular complement in one common residual tangent. Recheck all 213 joint supports and all vertices of the three exact angular polytopes. Two successive necessary affine gain conditions narrow the radial intervals for the third directed comparison, and the same-profile chord pays the full correlation band.
+
+### PIS-THREE-CELL-D900-CENTRAL-SHARED-PRICE-CAPS-23-25
+
+[Two complete shared-price caps of the central .920 rectangle](plurality-stability/THREE_CELL_D900_CENTRAL_SHARED_CAPS_0920.md)
+
+**Exact scope:** Every balanced width profile in the first physical central rectangle [.172,.201] times [.166,.196] is strictly suboptimal throughout [.892,.920] in either second-head region x2>=0, y2<=.08, x2+.64y2<=.078 or x2>=0, .23<=y2<=.255, x2-1.2(y2-.23)<=.065. Every compatible angular head is included.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Extract the unconditional affine support planes from both earlier complete trees. Retain the shared residual Gram when blending prices, then replay all rational contractions, directed width supports and terminal leaves in both new trees. Two exact balanced laws attain the additional regions.
+
+### PIS-THREE-CELL-FULL-ANGULAR-PAIR-BOX-SCALE-RIGIDITY
+
+[Full angular rigidity with an explicit inverse-square-root width scale](plurality-stability/THREE_CELL_ANGULAR_BOX_CUT_RIGIDITY.md)
+
+**Exact scope:** For every positive width floor m, the BC1 tolerance forces all maximizing angular pairs to be ordinary same-order consecutive arcs. At fixed m the tolerance has the exact power a^(-1/2) for large angular concentration a. The full-pair quartic BC2 bound applies in that regime and to the restricted same-order optimum at all interior widths. A directed .995 example certifies applicability for balanced attained widths and positive angular loss.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Select two nearby box kernels by layer-cake averaging of the positive full kernel. A one-dimensional coarea argument gives a single interval per label and the cross cuts align the slices. The resulting winner argument fixes the intervals exactly. The checker verifies the exact balanced high-concentration example.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

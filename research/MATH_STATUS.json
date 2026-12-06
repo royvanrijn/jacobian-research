@@ -42229,7 +42229,7 @@
           "verification_note": "Use the scalar Schur projection of the directed Gamma Gram upper to enclose the complement. The positive coefficient uses the normalized finite column residual and the complementary resolvent. No negative directions are discarded.",
           "state": "proved",
           "checker": "plurality-stability/check_three_cell_exact_signed_angular_completion.py",
-          "artifact_hash": "sha256:7414b98be61d55e0ae392ec1a5e241f61740ac928c55bbbf7be13fddf28e7f28",
+          "artifact_hash": "sha256:4e8f2ff78f7490883dd5c4f9c3ce80157c9710726109adc4b17ed8730c6053d3",
           "evidence": [
             "plurality-stability/three_cell_signed_angular_gamma_split.json",
             "plurality-stability/check_three_cell_signed_angular_gamma_split.py"
@@ -42308,6 +42308,87 @@
           "external_review": false,
           "review_status": "internal_only",
           "replay_commands": []
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-FULL-SIGNED-MIDDLE-CAP-23-25",
+          "title": "Full signed angular comparison on the .920 middle cap",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_SIGNED_MIDDLE_0920.md",
+          "scope": "Throughout [.892,.920], every balanced width profile in the inherited positive-low D900 ray with first head in [.208,.229] times [.114,.125] and axial height s>=.086 is strictly suboptimal. The new comparison covers .086<=s<=.096 and the independently certified far cap pays larger s.",
+          "verification_note": "Retain the complete angular complement in one common residual tangent. Recheck all 213 joint supports and all vertices of the three exact angular polytopes. Two successive necessary affine gain conditions narrow the radial intervals for the third directed comparison, and the same-profile chord pays the full correlation band.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_signed_middle_0920.py",
+          "artifact_hash": "sha256:b9cb19dac5c8de12488e0ca76d82d6aed7fd446b184da17571e1b5a48fb05e8c",
+          "evidence": [
+            "plurality-stability/three_cell_d900_signed_middle_0920.json.xz",
+            "plurality-stability/three_cell_d900_middle_signed_roof_proposal_0920.json.xz",
+            "plurality-stability/three_cell_d900_far_southern_cap_0920.json.xz",
+            "plurality-stability/check_three_cell_exact_signed_angular_completion.py",
+            "plurality-stability/check_three_cell_d900_joint_observer_support.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_signed_middle_0920.py --full-price"
+          ],
+          "bounds": [
+            {
+              "quantity": "Gain upper at .920 on the new signed middle cap",
+              "sense": "upper",
+              "expression": "-59/100000",
+              "domain": "Positive-low first head in the stated middle rectangle, .086<=s<=.096."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-CENTRAL-SHARED-PRICE-CAPS-23-25",
+          "title": "Two complete shared-price caps of the central .920 rectangle",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_CENTRAL_SHARED_CAPS_0920.md",
+          "scope": "Every balanced width profile in the first physical central rectangle [.172,.201] times [.166,.196] is strictly suboptimal throughout [.892,.920] in either second-head region x2>=0, y2<=.08, x2+.64y2<=.078 or x2>=0, .23<=y2<=.255, x2-1.2(y2-.23)<=.065. Every compatible angular head is included.",
+          "verification_note": "Extract the unconditional affine support planes from both earlier complete trees. Retain the shared residual Gram when blending prices, then replay all rational contractions, directed width supports and terminal leaves in both new trees. Two exact balanced laws attain the additional regions.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_central_shared_caps_0920.py",
+          "artifact_hash": "sha256:a964a2925cf1c8077abde3fed12869e46a25142effe08a8ce9d69fe119a0e88b",
+          "evidence": [
+            "plurality-stability/three_cell_d900_central_shared_caps_0920.json.xz",
+            "plurality-stability/check_three_cell_d900_two_phase_west_head_0920.py",
+            "plurality-stability/THREE_CELL_D900_ANGULAR_VARIANCE_0920.md"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_central_shared_caps_0920.py --full-bank --full-gram"
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-FULL-ANGULAR-PAIR-BOX-SCALE-RIGIDITY",
+          "title": "Full angular rigidity with an explicit inverse-square-root width scale",
+          "canonical_source": "plurality-stability/THREE_CELL_ANGULAR_BOX_CUT_RIGIDITY.md",
+          "scope": "For every positive width floor m, the BC1 tolerance forces all maximizing angular pairs to be ordinary same-order consecutive arcs. At fixed m the tolerance has the exact power a^(-1/2) for large angular concentration a. The full-pair quartic BC2 bound applies in that regime and to the restricted same-order optimum at all interior widths. A directed .995 example certifies applicability for balanced attained widths and positive angular loss.",
+          "verification_note": "Select two nearby box kernels by layer-cake averaging of the positive full kernel. A one-dimensional coarea argument gives a single interval per label and the cross cuts align the slices. The resulting winner argument fixes the intervals exactly. The checker verifies the exact balanced high-concentration example.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_angular_box_cut_rigidity.py",
+          "artifact_hash": "sha256:1d2f33d1c830c015908303b108e476bbe70a3d876c23913b61415b2671e9a757",
+          "evidence": [
+            "plurality-stability/THREE_CELL_NEAR_DIAGONAL_FULL_ANGULAR.md",
+            "plurality-stability/THREE_CELL_FULL_ANGULAR_PAIR_LIMIT.md"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_angular_box_cut_rigidity.py"
+          ]
         }
       ],
       "open_questions": [
@@ -605753,7 +605834,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "19a4c05728105bbe86ff158a078b6a7a8cf517f3c3c3ca5b28fff886be5ac63e",
+          "sha256": "5fe42e339013019da0768f88f402acf8e822d84494b0ecd9a2595562ff688b57",
           "locator": "Continuous regional comparison and directed replay"
         }
       },
@@ -606135,7 +606216,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "19a4c05728105bbe86ff158a078b6a7a8cf517f3c3c3ca5b28fff886be5ac63e",
+          "sha256": "5fe42e339013019da0768f88f402acf8e822d84494b0ecd9a2595562ff688b57",
           "locator": "Clipped left reserves for the full first rectangles"
         }
       },
@@ -606347,7 +606428,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "19a4c05728105bbe86ff158a078b6a7a8cf517f3c3c3ca5b28fff886be5ac63e",
+          "sha256": "5fe42e339013019da0768f88f402acf8e822d84494b0ecd9a2595562ff688b57",
           "locator": "Clipped left reserves and the two subrectangle joins"
         }
       },
@@ -606410,7 +606491,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "19a4c05728105bbe86ff158a078b6a7a8cf517f3c3c3ca5b28fff886be5ac63e",
+          "sha256": "5fe42e339013019da0768f88f402acf8e822d84494b0ecd9a2595562ff688b57",
           "locator": "A single .892 price strengthens the whole ray join"
         }
       },
@@ -606713,6 +606794,57 @@
           "path": "plurality-stability/THREE_CELL_NEAR_DIAGONAL_FULL_ANGULAR.md",
           "sha256": "be3547ec3bb8d30f6375d5036a366abc299e47635efffd43dddc2f031b0c9474",
           "locator": "ND1–ND5, full-kernel maximizers and sharp quartic remainder"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-FULL-SIGNED-MIDDLE-CAP-23-25",
+        "premises": [
+          "PIS-THREE-CELL-SIGNED-ANGULAR-EXACT-SCHUR-COMPLETION-0920-0950",
+          "PIS-THREE-CELL-SIGNED-ANGULAR-JOINT-OBSERVATION-SUPPORT-0920",
+          "PIS-THREE-CELL-D900-POSITIVE-LOW-RETAINED-RESIDUAL-23-25",
+          "PIS-THREE-CELL-D900-FAR-SOUTHERN-COMPLETE-CAP-23-25",
+          "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-FULL-SIGNED-MIDDLE-CAP-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_SIGNED_MIDDLE_0920.md",
+          "sha256": "2c1d577dd26d2044775477f8f6ed213b86dae65718ac2cdfda45c684b50a37c0",
+          "locator": "Full residual tangent, exact angular roofs and three-pass terminal replay"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-CENTRAL-SHARED-PRICE-CAPS-23-25",
+        "premises": [
+          "PIS-THREE-CELL-D900-WEST-FULL-JOINT-REGION-BAND-23-25",
+          "PIS-THREE-CELL-D900-TOP-FULL-JOINT-REGION-BAND-23-25",
+          "PIS-THREE-CELL-D900-CENTRAL-TWO-HARMONIC-TRANSPORT-23-25",
+          "PIS-THREE-CELL-D900-CLIPPED-LEFT-RESERVES-0892",
+          "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-CENTRAL-SHARED-PRICE-CAPS-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_CENTRAL_SHARED_CAPS_0920.md",
+          "sha256": "0f0d48eefe1c0d0e3f7744adeefeb16dc20b1a1855b6f0f32988383a885b27ba",
+          "locator": "Two complete shared-price caps and attained width laws"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-FULL-ANGULAR-PAIR-BOX-SCALE-RIGIDITY",
+        "premises": [
+          "PIS-THREE-CELL-FULL-ANGULAR-PAIR-NEAR-DIAGONAL-ALL-INTERIOR",
+          "PIS-THREE-CELL-EXACT-FULL-ANGULAR-PAIR-LIMIT"
+        ],
+        "conclusion": "PIS-THREE-CELL-FULL-ANGULAR-PAIR-BOX-SCALE-RIGIDITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_ANGULAR_BOX_CUT_RIGIDITY.md",
+          "sha256": "e4e8ce1007c9339a2eabecc8342fd5cc46584c21f4aada314b67eb33b2a99a39",
+          "locator": "BC1–BC2, box-cut rigidity and the directed .995 example"
         }
       }
     ],
@@ -977675,7 +977807,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "19a4c05728105bbe86ff158a078b6a7a8cf517f3c3c3ca5b28fff886be5ac63e",
+          "sha256": "5fe42e339013019da0768f88f402acf8e822d84494b0ecd9a2595562ff688b57",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-D900-RECENTERED-RAY-BALANCED-BAND-23-25"
@@ -979944,7 +980076,7 @@
         },
         {
           "path": "plurality-stability/check_three_cell_exact_signed_angular_completion.py",
-          "sha256": "7414b98be61d55e0ae392ec1a5e241f61740ac928c55bbbf7be13fddf28e7f28",
+          "sha256": "4e8f2ff78f7490883dd5c4f9c3ce80157c9710726109adc4b17ed8730c6053d3",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-SIGNED-ANGULAR-EXACT-SCHUR-COMPLETION-0920-0950"
@@ -980014,6 +980146,168 @@
           ],
           "statements": [],
           "explanation": "Floating-point proposal for the unverified .920 middle-strip support and roof comparisons."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_ANGULAR_BOX_CUT_RIGIDITY.md",
+          "sha256": "e4e8ce1007c9339a2eabecc8342fd5cc46584c21f4aada314b67eb33b2a99a39",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-FULL-ANGULAR-PAIR-BOX-SCALE-RIGIDITY"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-FULL-ANGULAR-PAIR-NEAR-DIAGONAL-ALL-INTERIOR",
+            "PIS-THREE-CELL-EXACT-FULL-ANGULAR-PAIR-LIMIT"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "BC1–BC2, box-cut rigidity and the directed .995 example"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_D900_CENTRAL_SHARED_CAPS_0920.md",
+          "sha256": "0f0d48eefe1c0d0e3f7744adeefeb16dc20b1a1855b6f0f32988383a885b27ba",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-D900-CENTRAL-SHARED-PRICE-CAPS-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-WEST-FULL-JOINT-REGION-BAND-23-25",
+            "PIS-THREE-CELL-D900-TOP-FULL-JOINT-REGION-BAND-23-25",
+            "PIS-THREE-CELL-D900-CENTRAL-TWO-HARMONIC-TRANSPORT-23-25",
+            "PIS-THREE-CELL-D900-CLIPPED-LEFT-RESERVES-0892",
+            "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Two complete shared-price caps and attained width laws"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_D900_SIGNED_MIDDLE_0920.md",
+          "sha256": "2c1d577dd26d2044775477f8f6ed213b86dae65718ac2cdfda45c684b50a37c0",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-D900-FULL-SIGNED-MIDDLE-CAP-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-ANGULAR-EXACT-SCHUR-COMPLETION-0920-0950",
+            "PIS-THREE-CELL-SIGNED-ANGULAR-JOINT-OBSERVATION-SUPPORT-0920",
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-RETAINED-RESIDUAL-23-25",
+            "PIS-THREE-CELL-D900-FAR-SOUTHERN-COMPLETE-CAP-23-25",
+            "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Full residual tangent, exact angular roofs and three-pass terminal replay"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_angular_box_cut_rigidity.py",
+          "sha256": "1d2f33d1c830c015908303b108e476bbe70a3d876c23913b61415b2671e9a757",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-FULL-ANGULAR-PAIR-BOX-SCALE-RIGIDITY"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-FULL-ANGULAR-PAIR-NEAR-DIAGONAL-ALL-INTERIOR",
+            "PIS-THREE-CELL-EXACT-FULL-ANGULAR-PAIR-LIMIT"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "BC1–BC2, box-cut rigidity and the directed .995 example"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_central_shared_caps_0920.py",
+          "sha256": "a964a2925cf1c8077abde3fed12869e46a25142effe08a8ce9d69fe119a0e88b",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-CENTRAL-SHARED-PRICE-CAPS-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-WEST-FULL-JOINT-REGION-BAND-23-25",
+            "PIS-THREE-CELL-D900-TOP-FULL-JOINT-REGION-BAND-23-25",
+            "PIS-THREE-CELL-D900-CENTRAL-TWO-HARMONIC-TRANSPORT-23-25",
+            "PIS-THREE-CELL-D900-CLIPPED-LEFT-RESERVES-0892",
+            "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Two complete shared-price caps and attained width laws"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_signed_middle_0920.py",
+          "sha256": "b9cb19dac5c8de12488e0ca76d82d6aed7fd446b184da17571e1b5a48fb05e8c",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-FULL-SIGNED-MIDDLE-CAP-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-ANGULAR-EXACT-SCHUR-COMPLETION-0920-0950",
+            "PIS-THREE-CELL-SIGNED-ANGULAR-JOINT-OBSERVATION-SUPPORT-0920",
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-RETAINED-RESIDUAL-23-25",
+            "PIS-THREE-CELL-D900-FAR-SOUTHERN-COMPLETE-CAP-23-25",
+            "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Full residual tangent, exact angular roofs and three-pass terminal replay"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_central_shared_caps_0920.json.xz",
+          "sha256": "c433b7fa77f7e9cefbbbbc46de81ff976e15229cff036840f13880819a620ca4",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-CENTRAL-SHARED-PRICE-CAPS-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-WEST-FULL-JOINT-REGION-BAND-23-25",
+            "PIS-THREE-CELL-D900-TOP-FULL-JOINT-REGION-BAND-23-25",
+            "PIS-THREE-CELL-D900-CENTRAL-TWO-HARMONIC-TRANSPORT-23-25",
+            "PIS-THREE-CELL-D900-CLIPPED-LEFT-RESERVES-0892",
+            "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Two complete shared-price caps and attained width laws"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_signed_middle_0920.json.xz",
+          "sha256": "9624891230775ac9a6e07f53aa9e8295a4b84e97a248f5b94a4a557855bdf8f5",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-FULL-SIGNED-MIDDLE-CAP-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-ANGULAR-EXACT-SCHUR-COMPLETION-0920-0950",
+            "PIS-THREE-CELL-SIGNED-ANGULAR-JOINT-OBSERVATION-SUPPORT-0920",
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-RETAINED-RESIDUAL-23-25",
+            "PIS-THREE-CELL-D900-FAR-SOUTHERN-COMPLETE-CAP-23-25",
+            "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Full residual tangent, exact angular roofs and three-pass terminal replay"
         }
       ]
     },

@@ -283,3 +283,12 @@ The [transported central trees](THREE_CELL_D900_CENTRAL_TRANSPORT_0920.md)
 extend each of the two complete central regions by shifting a
 physical head constraint. The same proof gives a full affine
 annulus cap in the first physical head.
+
+
+The [two shared-price central caps](THREE_CELL_D900_CENTRAL_SHARED_CAPS_0920.md)
+contract the complete low cap and upper shoulder using support planes
+from the older complete trees. The
+[signed middle cap](THREE_CELL_D900_SIGNED_MIDDLE_0920.md) keeps the
+full negative angular term and extends the far cap to axial height
+.086 when the first physical head lies in the stated middle
+rectangle.
