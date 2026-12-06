@@ -48,9 +48,9 @@ complement.
 | All circular masses are \(1/3\) almost everywhere | **Proved.** Circular rearrangement and its strict equality case give the simplex. [Equal-width rigidity](THREE_CELL_D900_EXTERIOR_0892.md#unrestricted-optimality-through-892) |
 | \(y_1\ge.21035\), or the first pair lies in the exact far-corner triangle | **Proved**, for every second head and every angular arrangement. [Binary cap](THREE_CELL_D900_BINARY_CAP.md) · [Complete far corner](THREE_CELL_D900_CORNER_COMPLETE_0920.md) |
 | \(x_1\ge.138\) | **Proved**, every feasible \(y_1\), second head and ordinary angular arrangement. [Western wedge and joins](THREE_CELL_D900_FINAL_WESTERN_WEDGE_0920.md) |
-| \(y_1\ge.142\) | **Proved**, every feasible \(x_1\), second head and ordinary angular arrangement. [Complete far-west floor](THREE_CELL_D900_FAR_WEST_NEXT_0920.md) |
-| \(.124\le x_1<.138\) and \(y_1\ge.140\) | **Proved**, by the [far-west comparison](THREE_CELL_D900_FAR_WEST_0920.md). |
-| \(x_1\le10^{-99}\) | **Proved**, with arbitrary width excursions and a relative loss. The exterior frontier starts at \(x_1=10^{-100}\). [Relative inner comparison](THREE_CELL_FIXED_D900_WIDTH_BASIN.md#a-larger-relative-inner-comparison) |
+| \(y_1\ge.1355\) | **Proved**, every feasible first coordinate, second head and ordinary angular arrangement. [Far-west tip](THREE_CELL_D900_FAR_WEST_TIP_0920.md) · [Adjoining slices](THREE_CELL_D900_HIGH_X_ROOT_SLICES_0920.md) |
+| \(.124\le x_1<.138\) and \(y_1\ge4x_1/5\) | **Proved**, by closing the entire original root 250 and joining the upper strip. [Root floor](THREE_CELL_D900_RESIDUAL_ROOT250_FLOOR_0920.md) |
+| \(x_1\le4\cdot10^{-13}\) | **Proved**, with arbitrary width excursions and a relative loss. The exterior frontier starts at \(3\cdot10^{-13}\). [Compact-core comparison](THREE_CELL_D900_COMPACT_CORE_INNER_0920.md) |
 | Any first pair outside these cases | **Unresolved after applicable direct and maximizing tests.** Some such families are covered, including the guarded binary annulus and the signed width-floor family below. A complete cover of the rest, or a theorem reducing actual maximizers to the proved cases, is missing. [Guarded binary region](THREE_CELL_D900_BINARY_ANNULUS.md) |
 
 Outside the direct first-head covers, a candidate lies in the ordered
@@ -59,16 +59,14 @@ the remaining tests below to the same candidate in each window.
 
 | Remaining \(x_1\) range | Necessary \(y_1\) range |
 | --- | --- |
-| \(10^{-99}<x_1<.124\) | \(x_1/2\le y_1\le2x_1\) and \(y_1<.142\) |
-| \(.124\le x_1<.138\) | \(x_1/2\le y_1\le2x_1\) and \(y_1<.140\) |
+| \(4\cdot10^{-13}<x_1<.124\) | \(x_1/2\le y_1\le2x_1\) and \(y_1<.1355\) |
+| \(.124\le x_1<.138\) | \(x_1/2\le y_1<4x_1/5\) |
 
-The [exhaustive residual frontier](THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md)
-subdivides these two domains into exact four-dimensional roots
-and includes a three-root overlap with the certified inner region.
-At a nonnegative gain, the second head satisfies (RF1) relative
-to the first head. The existing conditional results can be applied
-on the same roots, including the AS9 tests where both tagged
-widths approach purity.
+The [exhaustive residual frontier](THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md#remaining-roots-after-the-compact-core-and-upper-strip-comparisons)
+has 34 active four-dimensional roots, retaining the relative
+second-head constraint (RF1). The exterior search includes the
+overlap with the compact-core inner region. Apply other tests on
+the same assignment within those roots.
 
 The [five western common moment ellipsoids](THREE_CELL_D900_WESTERN_MOMENT_BALL_0920.md)
 exclude all compatible profiles in their exact two-probe neighborhoods
@@ -102,7 +100,7 @@ cover their stated families throughout those intervals.
 | [TT1–TT2](THREE_CELL_D900_TILTED_TRACE_0920.md) | \([.892,.920]\) | \(G(p)\le0\) or distance at most .13 in ordinary width \(L^1\) from the exact high-trace law. |
 | [TE1](THREE_CELL_D900_TWO_END_TRACE_0920.md) | \([.892,.920]\) | At least one of the three exact prices satisfies \(G_j(p)-N_j(p)\le.0009\), with the radial covariance \(N_j\) on the same candidate widths. |
 | [CB5–CB6](THREE_CELL_D900_CYCLIC_WIDTH_BAND.md) and [MC1–MC5](THREE_CELL_D900_CYCLIC_MOMENT_FIBRE.md) | \([.892,.995]\) for the cyclic law, \([.892,.997]\) for the high-trace MC law | The stated width ball, the shared cyclic finite predicates, or the three bounded linear errors around one of the two exact MC references with the recorded degree schedule. |
-| [Fixed first probe and effective small-width basin](THREE_CELL_FIXED_D900_WIDTH_BASIN.md) | \([.892,.920]\) for the fixed D900 cone and absolute probe ball; \([.88,.95]\) for the weighted small-width basin and the varying-probe balls | Any balanced width law with \(|\beta|^2\le E_\ell/54\) or \(|\beta|\le10^{-98}\) for the fixed probe; FB3 with \(\|p-p_*\|_\omega^2\le10^{-715}\) or the stated slab probe radius for the wider band. |
+| [Fixed first probe and effective small-width basin](THREE_CELL_FIXED_D900_WIDTH_BASIN.md) | \([.892,.920]\) for the fixed D900 cone and absolute probe ball; \([.88,.95]\) for the weighted small-width basin and the varying-probe balls | Any balanced width law with \(|\beta|^2\le E_\ell/54\) or \(|\beta|\le10^{-12}\) by the [compact-core comparison](THREE_CELL_D900_COMPACT_CORE_INNER_0920.md); FB3 with \(\|p-p_*\|_\omega^2\le10^{-715}\) or the stated slab probe radius for the wider band. |
 | [Signed width floor with exceptions](THREE_CELL_SIGNED_WIDTH_FLOOR.md) | \([.892,.930]\) | Each width is at least .28 almost everywhere, or the two-end debit \({\cal C}_r(p)\) fits the stated slab reserve. The sharper midpoint (SF2) yields the full extension from .920 to .930. All physical heads and angular realizations are included. |
 | [Rotation-chain comparison near the half-binary palette](THREE_CELL_HALF_BINARY_ROTATION_CHAIN.md) | \([.892,1)\) | At each radius one width is at most \(\epsilon\), the other two are within \(\eta\) of \(1/2\), for the three stated pairs \((\eta,\epsilon)\). HR1 allows marginal error \(1/4000\) and covers a total variation neighborhood of radius \(\arccos(r)/2000\) for balanced laws. The small label can vary arbitrarily with radius. |
 | [Rotation-chain comparison for a dominant width](THREE_CELL_HALF_BINARY_ROTATION_CHAIN.md#narrow-bands-of-dominant-widths) | \([.892,1)\) | The largest width lies in one of the specified overlapping bands starting at .80. The largest label and both smaller widths may vary with radius. HR4 allows marginal error \(1/4000\) and includes zero smaller widths. |
@@ -124,6 +122,7 @@ cover their stated families throughout those intervals.
 | [Joint second Hermite weight](THREE_CELL_JOINT_SECOND_HERMITE.md) | Positive rates for the width cap, \([.892,.920]\) for the tangent join | The linked radial and angular moments give \(W_2<.259\) for any aligned widths. A finite spectral example explains the remaining limitation of the rate and perimeter anchors. |
 | [Binary product pinning](THREE_CELL_BINARY_PRODUCT_PINNING.md) | \(0<r<1\) subject to the stated geometric and scale guards | Ordinary binary transfers and separated ray-pair transfers admit a fixed-physical-radius comparison. The mixed-tag core is still open, and soft quadratic tapering fails even for binary transfers. |
 | [Mixed-tag product pinning](THREE_CELL_MIXED_TAG_PRODUCT_PINNING.md) | \([.892,1)\) with compact radius \(10^{-8}\), \([1/(1+10^{-9}),1)\) with radius \(1/40000\) | An actual maximizer with one exact simplex exterior is the simplex. At the higher rates, exact spectator-cell agreement plus one bounded binary end also suffices. No topological hypothesis is imposed. |
+| [Single-cell exterior](THREE_CELL_SINGLE_CELL_EXTERIOR.md) | \([.892,1)\) with spectator radius \(1/(2\cdot10^8)\), and \([1/(1+10^{-9}),1)\) with spectator radius \(1/80000\) | One actual maximizing cell agreeing with a centered obtuse wedge outside the disk determines the full simplex. Under tagged cone confinement, thinness of the two arms incident to one label suffices with the stated radius and noise bounds. |
 | [Acute interface corners](THREE_CELL_ACUTE_INTERFACE_CORNER.md) | \(0<r<1\) | Two incident, distinct-tag arcs in the specified physical disk violate stability if they have long fixed-tag collars and retain the acute secant comparison over the first four noise scales. |
 | [Finite local auxiliary swaps](THREE_CELL_LOCAL_AUXILIARY_SWAP.md) | \(0<r<1\) | XS1–XS3 give an affine score and occupancy inequality for actual maximizers. Directed replay of two specific ordinary reconstructions gives improving swaps throughout [.892,.920]. |
 | [Reciprocal angular impurity](THREE_CELL_RECIPROCAL_ANGULAR_IMPURITY.md) | \(0<r<1\); a directed physical annulus on \([.892,.920]\) | Actual maximizing widths and angular gaps satisfy the positive radial operator bound RIc. On \([.4,.5]\) physical radius it excludes \(.996\le p_i<1\) almost everywhere. In a certified binary disk, positive inner minority mass also forces mean minority width \(>.02038\) on the stated noise-scale annulus. |
@@ -170,8 +169,8 @@ The [uncovered roots](THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md) still require a
 ## Three missing implications
 
 1. **Cover the unclassified first heads at .920.** The direct comparisons
-   cover every feasible first head with \(x_1\ge.138\) or \(y_1\ge.142\).
-   The exhaustive residual frontier still requires a direct upper or a proof
+   cover every feasible first head with \(x_1\ge.138\) or \(y_1\ge.1355\).
+   The 34 remaining roots still require a direct upper or a proof
    that actual maximizers satisfy one of the existing exclusion tests. Such a proof
    would finish the .920 checkpoint.
 2. **Control angular compatibility beyond the aligned comparison.**
@@ -194,7 +193,8 @@ The [uncovered roots](THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md) still require a
    The relative slope current controls the high-profile rotation debit
    using three cyclic price differences. To extend this approach to
    larger noise lengths, the packing clock and binary collar estimates
-   would need to remain valid there.
+   would need to remain valid there. The single-cell comparison drops
+   the thinness requirement on one of the three arms.
    [Composed upper interval](THREE_CELL_NEAR_ONE_CLOCK_165.md)
    · [Relative slope current](THREE_CELL_NEAR_ONE_ROTATION_GAUGE.md)
 

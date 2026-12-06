@@ -2128,6 +2128,13 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Fixed-radius Gaussian pinning of separated mixed-tag junctions | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MIXED_TAG_PRODUCT_PINNING.md) |
 | Automatic mixed-tag compact exterior rigidity | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MIXED_TAG_PRODUCT_PINNING.md) |
 | Cross-regime angular comparison for two arbitrary separated interior widths | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LATENT_GROUP_IMPURITY.md) |
+| Complete far-west residual tip through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_FAR_WEST_TIP_0920.md) |
+| Three complete upper residual D900 slices through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_HIGH_X_ROOT_SLICES_0920.md) |
+| Complete lower slice of the last western D900 root | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_RESIDUAL_ROOT250_FLOOR_0920.md) |
+| Relative compact-core inner basin throughout the D900 band | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_COMPACT_CORE_INNER_0920.md) |
+| Exact 34-root active D900 frontier | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md) |
+| One obtuse spectator exterior forces the complete regular simplex exterior | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SINGLE_CELL_EXTERIOR.md) |
+| Two microscopic incident arms suffice under tagged cone confinement | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SINGLE_CELL_EXTERIOR.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

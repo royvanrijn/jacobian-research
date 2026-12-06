@@ -11,10 +11,10 @@ They also cover \(.124\le x_1\le.138,\ y_1\ge.140\).
 · [Far-west floor](THREE_CELL_D900_FAR_WEST_NEXT_0920.md)
 · [Intermediate \(y_1\) boundary](THREE_CELL_D900_FAR_WEST_0920.md).
 
-An actual partition competitive with the simplex can therefore
-be sought in the following closed first-head polytopes after
-the relative inner comparison. Shared boundaries may be sampled
-by both adjacent pieces.
+These comparisons define the original exact subdivision below.
+The [remaining roots](#remaining-roots-after-the-compact-core-and-upper-strip-comparisons)
+use the same numbering and impose the subsequent exclusions.
+Shared boundaries may be sampled by both adjacent pieces.
 
 | First coordinate | Upper bound on \(y_1\) |
 | --- | ---: |
@@ -111,6 +111,37 @@ uniform gain ceiling \(.077296\) from \(X_r\le2|\beta_1|^2\).
 A complete exterior comparison needs directed prices or
 maximizing tests on every surviving leaf.
 [Exact matched benchmark](THREE_CELL_D900_JOINT_POLYTOPE_BENCHMARK.md).
+
+## Remaining roots after the compact-core and upper-strip comparisons
+
+The far-west tip treats \(.06775\le x_1\le.106\) at
+\(.1355\le y_1\le.142\), and the adjoining two slices treat
+\(.106\le x_1\le.138\) up to the older upper comparisons.
+Since \(y_1\le2x_1\), no additional lower \(x_1\) values are
+possible when \(y_1\ge.1355\). Thus the full upper strip
+\(y_1\ge.1355\) is excluded throughout \([.892,.920]\).
+[Far-west tip](THREE_CELL_D900_FAR_WEST_TIP_0920.md)
+· [Adjoining slices](THREE_CELL_D900_HIGH_X_ROOT_SLICES_0920.md).
+
+The new lower and upper slices also cover all of original
+root 250, including its boundary. The compact-core
+comparison (CI1) now covers \(x_1\le4\cdot10^{-13}\).
+Keep the exterior overlap \([3\cdot10^{-13},4\cdot10^{-13}]\).
+Intersect the original roots with
+\[
+           x_1\ge3\cdot10^{-13},\qquad y_1\le.1355,
+\]
+and remove root 250. Exactly 34 nonempty roots remain, with
+original labels 216–249. These retain all sixteen RF1 rows
+and all exact boundary points of the residual domain.
+Any other previously proved conditional exclusion still applies
+to the same candidate inside these roots.
+[Root 250 floor](THREE_CELL_D900_RESIDUAL_ROOT250_FLOOR_0920.md)
+· [Relative comparison (CI1)](THREE_CELL_D900_COMPACT_CORE_INNER_0920.md).
+
+The checker emits the active four-dimensional H-representations with
+`--active-json`. The positive anchor ceiling and the need for a
+complete comparison on these roots remain.
 
 ## A uniform upper from the left anchor
 

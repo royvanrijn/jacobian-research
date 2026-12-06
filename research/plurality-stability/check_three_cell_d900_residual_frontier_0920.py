@@ -127,12 +127,34 @@ def roots():
             yield dict(first=first, rows=rows, inner=(high <= INNER))
 
 
+def active_roots():
+    """Retain the original root labels and the new inner overlap."""
+    floor, cap = Q("3e-13"), Q(".1355")
+    for index, root in enumerate(roots()):
+        if index == 250:
+            continue
+        first = clip(root["first"], (-Q(1), Q(0)), -floor)
+        if first:
+            first = clip(first, (Q(0), Q(1)), cap)
+        if first:
+            rows = root["rows"] + (
+                ((-Q(1), Q(0), Q(0), Q(0)), -floor),
+                ((Q(0), Q(1), Q(0), Q(0)), cap),
+            )
+            yield dict(index=index, first=first, rows=rows)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--json", action="store_true", help="emit the exact roots as JSON")
+    outputs = parser.add_mutually_exclusive_group()
+    outputs.add_argument("--json", action="store_true", help="emit the original exact roots as JSON")
+    outputs.add_argument("--active-json", action="store_true", help="emit the remaining exact roots as JSON")
     args = parser.parse_args()
     if args.json:
         print(json.dumps(list(roots()), default=str))
+        return
+    if args.active_json:
+        print(json.dumps(list(active_roots()), default=str))
         return
     verify_inner()
     verify_gram()
@@ -146,6 +168,9 @@ def main():
     print("first bands", len(tuple(first_bands())), "joint roots", len(boxes),
           "inner overlap roots", certified, "unresolved", len(boxes)-certified)
     print("FB1 uniform gain ceiling on these roots", upper, flush=True)
+    active = tuple(active_roots())
+    assert tuple(root["index"] for root in active) == tuple(range(216, 250))
+    print("remaining joint roots", len(active), "original labels 216 through 249", flush=True)
 
 
 if __name__ == "__main__":
