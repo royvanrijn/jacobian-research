@@ -1966,6 +1966,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Antipodal labels exclude an energy- and transport-feasible D900 moment tube | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ANTIPODAL_ENERGY_0920.md) |
 | A signed two-observation score difference enlarges the actual-maximizer basin | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TWO_OBSERVATION_WINNER_BASIN.md) |
 | A priced first-harmonic fit gives a larger chart-free dilation cap | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TWO_OBSERVATION_WINNER_BASIN.md) |
+| A larger scale-uniform cap tolerance retains the sharp angular loss | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SCALE_UNIFORM_CAP_COMPATIBILITY.md) |
+| A relative radial energy comparison enlarges the high-rate width basin | Internal result | proved | [Source](../plurality-stability/THREE_CELL_EXPLICIT_HIGH_WIDTH_NEIGHBORHOOD.md) |
+| Cyclic label lattices exclude width regions across .892–.995 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_CYCLIC_WIDTH_BAND.md) |
+| A signed dilation bound retains joint orbit-exchange gains at an upper anchor | Internal result | proved | [Source](../plurality-stability/THREE_CELL_JOINT_ORBIT_UPPER_ANCHOR.md) |
+| Weighted score regret controls averaged gluing with arbitrary exterior topology | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WEIGHTED_AVERAGED_GLUING.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

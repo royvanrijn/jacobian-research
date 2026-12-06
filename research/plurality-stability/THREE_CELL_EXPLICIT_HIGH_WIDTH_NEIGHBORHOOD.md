@@ -110,3 +110,130 @@ This choice also implies the stated uniform bound on \(|z(t)|\).
 The comparison recovers the leading positive angular
 exponential in the debit at every rate above \(.97\).
 Global entry into either width class remains open.
+
+
+## A larger weighted-width basin from relative radial energy
+
+For every \(19/20\le r<1\), the single condition
+\[
+  \operatorname*{ess\,sup}_{t\ge0}\sqrt{1+t}\,|z(t)|
+                      \le 2\cdot10^{-12}d^{3/2}                 \tag{HW4}
+\]
+gives
+\[
+                       S_r(T)-S_r(A)\ge \tfrac14\sqrt d\,J .    \tag{HW5}
+\]
+The width functions may be arbitrary measurable functions in
+this bound. There are no angular-shape or continuity conditions.
+Equality of the stabilities again requires a regular simplex.
+At \(r=.995\) the admissible weighted amplitude in (HW4) is
+over a thousand times the bound in (HW3).
+The improvement retains the radial difference energy while
+estimating the nonlinear loss, rather than bounding it by a
+multiple of the entire width norm.
+
+Write \(u=\sqrt d\), \(x=\sqrt{t/d}\), \(g_x=z(dx^2)\),
+\(F(x)=xg_x\), and \(w(x)=e^{-dx^2}\). Put
+\(D=|g_x-g_y|\), \(a=2rxy\) and
+\[
+ M_+=e^{-x^2-y^2+2rxy},\qquad
+ \mathcal D=\iint(2M_++e^{-x^2-y^2-rxy})|F(x)-F(y)|^2\,dx\,dy .
+\]
+The deficit formula and the weighted trace estimate
+[(AT5), (AT8)](THREE_CELL_ANGULAR_TRANSLATION_OBSTRUCTION.md#sharp-order-for-a-uniform-relative-shortfall)
+give
+\[
+ \frac{Q}{d}\le-\frac{\mathcal D}{5},\qquad
+ \int\frac{w(x)|F(x)|^2}{1+x^2}\,dx\le\frac{9\mathcal D}{u},
+ \qquad
+ \mathcal D\ge3d\sqrt\pi\int w|F|^2 .
+\]
+All integrals in \(x,y\) are on the positive half-line.
+Balance is precisely the vanishing \(w\)-mean of \(F\).
+The formulas act coordinatewise for the three labels.
+
+Put \(b=2\cdot10^{-12}d^{3/2}\), \(m=1/3-b\),
+\(\tau=u/12000\) and \(c_*=m-\tau>1/4\).
+Take \(\kappa=\tau^{3/2}/500\) from
+[(UC6)](THREE_CELL_SCALE_UNIFORM_CAP_COMPATIBILITY.md#a-cap-reaching-within-a-variable-distance-of-one-third).
+Use (UC5) with this \(\kappa\), and compare with \(Q\).
+In the width-sum Taylor factor the coefficient in the
+exponent increases over \(-1/2\) by at most \(2\pi b\).
+In the cap-endpoint term its increase is at most
+\(2\pi(b+\tau)\), by the Lipschitz bound on cosine.
+Both resulting upper coefficients are nonpositive.
+The two errors combined are at most
+\(16(b+\tau)J_{\rm loc}/u\), using
+\[
+    \int W a\,d\nu(s)=\frac{r\sqrt\pi}{u}
+             \sqrt t\,e^{-r^2t/d},\qquad
+    J_{\rm loc}=\int\sqrt t\,e^{-t/d}|z(t)|^2\,dt .
+\]
+Indeed the respective prefactors of the two squared
+width terms are \(2\pi b/4\) and \(2\pi(b+\tau)/12\),
+and the integral of each squared term times \(Wa\)
+is at most \(4r\sqrt\pi\,J_{\rm loc}/u\).
+Since \(J_{\rm loc}/u=2d\int e^{-x^2}|F(x)|^2dx\) and
+\(e^{-x^2}\le 2w(x)/(1+x^2)\) for \(d\le1/10\),
+the error divided by \(d\) is at most
+\(576(b+\tau)\mathcal D/u<.049\mathcal D\).
+
+The remaining error has prefactor at most \(2\kappa^{-2}\)
+times the quartic integral of \(Wa e^a D^4\).
+After division by \(d\), that integral is \(4\mathcal U\), where
+\[
+                  \mathcal U=\iint xy M_+\,a D^4\,dx\,dy .
+\]
+On comparable radii \(y\le x\le2y\), (HW4) gives
+\(aD^2\le12 b^2/d\) by
+\(xy/(1+dx^2)\le1/d\) and \(xy/(1+dy^2)\le2/d\).
+Use
+\[
+ xy D^2\le2|F(x)-F(y)|^2+2\frac{(x-y)^2}{xy}|F(y)|^2 .
+\]
+For \(0<y\le1\) the ratio in the second term is at most one
+on this set, and the one-sided \(x\)-row of \(M_+\) is
+at most \((\sqrt\pi/2)w(y)\).
+For \(y\ge1\), use \(1/(xy)\le2/(1+y^2)\) and the
+one-sided Gaussian quadratic moment \(\sqrt\pi/4\).
+The combined row for the second term's ratio is at most
+\(2w(y)/(1+y^2)\).
+Counting both orders, the comparable contribution to
+\(\mathcal U\) is at most
+\[
+   \frac{12b^2}{d}\left(\mathcal D+
+            8\int\frac{w|F|^2}{1+x^2}\right)
+   \le \frac{876 b^2}{d^{3/2}}\mathcal D .
+\]
+
+On separated radii \(x\ge2y\) use the quartic bound
+\[
+                 xy\,a D^4\le16b^2(x^2|F(y)|^2+y^2|F(x)|^2).
+\]
+Here the extra \(a\) prevents a singular factor at the origin.
+For the first term, \(x-ry\ge x/2\) and \(x-ry\ge y\),
+so
+\[
+ \int_{2y}^{\infty} x^2 M_+(x,y)dx
+                    \le 20e^{-y^2/2}w(y)
+                    \le40w(y)/(1+y^2).
+\]
+Use \((x-ry)^2\ge x^2/8+y^2/2\) for the first bound.
+For the second, \((rx-y)^2\ge x^2/10+y^2/4\) since
+\(r\ge .95,\ y\le x/2\).
+This gives
+\[
+ \int_0^{x/2} y^2 M_+(x,y)dy
+       \le 2\sqrt\pi\,e^{-x^2/10}w(x)\le 20 w(x)/(1+x^2).
+\]
+The separated contribution counting both orders is at most
+\(17280 b^2\mathcal D/u\).
+Since \(d\le1/10\), the two contributions together satisfy
+\(\mathcal U\le3000 b^2\mathcal D/d^{3/2}\).
+Thus the entire quartic error divided by \(d\) is at most
+\(24000(b/\kappa)^2\mathcal D/d^{3/2}=.041472\mathcal D\).
+Combining with the pressure error gives
+\(S_r(T)-S_r(A)\ge d\mathcal D/10\).
+Since \(J=2d^{3/2}\int w|F|^2\), the lower bound on
+\(\mathcal D\) gives (HW5). Constant widths have the common-pose
+equality condition already used in (HW2).

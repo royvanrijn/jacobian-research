@@ -440,10 +440,10 @@ A uniform relative error in the angular coefficient can be of order
 unnecessary for this part of the estimate. More precisely, for
 \(\rho\ge19/20\), write \(d=1-\rho^2\). If the coefficient retained
 at every concentration is at least \((1-\varepsilon)c_*\) with
-\(\varepsilon\le\sqrt d/10^4\), then the corrected Hessian is negative
+\(\varepsilon\le\sqrt d/330\), then the corrected Hessian is negative
 in every nonzero bounded balanced width direction. The comparison
 also allows discarding all coefficients at \(a>K\), provided
-\(K\ge64/(1-\rho)\) and \(\varepsilon\le\sqrt d/10^5\) for \(a\le K\).
+\(K\ge64/(1-\rho)\) and \(\varepsilon\le\sqrt d/3300\) for \(a\le K\).
 Conversely, using a constant fraction \(1-\varepsilon\) of the exact
 coefficient everywhere leaves a positive direction whenever
 \(1\ge\varepsilon\ge15\sqrt d\). All statements are about the
@@ -462,37 +462,50 @@ To estimate the missing compensation without paying a full
 unweighted norm, the following weighted estimate suffices:
 \[
   \int_0^\infty \frac{w(x)F(x)^2}{1+x^2}\,dx
-       \le\frac{250}{\sqrt d}\mathcal D .                         \tag{AT8}
+       \le\frac{9}{\sqrt d}\mathcal D .                         \tag{AT8}
 \]
-Partition \([0,L]\) into \(N=\lceil 2/\sqrt d\rceil\) intervals of
-length \(1/2\), so \(L=N/2\). Since \(\sqrt d<1/3\), we have
-\(L\ge1/\sqrt d\), \(N\le7/(3\sqrt d)\) and \(dL^2\le49/36\).
-Within one interval or between adjacent intervals,
+Use the reflected Ornstein--Uhlenbeck operator \(P\) at rate \(\rho\)
+under the half-line probability proportional to \(w(x)dx\).
+In the variable \(\xi=\sqrt{2d}\,x\) its basis consists of the
+normalized even Gaussian Hermites \(h_{2n}(\xi)\).
+The zeroth coefficient of \(F\) vanishes by balance. Write
+\(\mathcal D_P\) for the Dirichlet integral with the reflected
+kernel \(P_\rho\) of (AT5), and \(F_n\) for the orthonormal
+coefficients. The row \(r_\rho=\sqrt\pi w\) gives
 \[
- M_+^\rho(x,y)=\exp[-(x-y)^2-2(1-\rho)xy]
-   \ge\exp[-1-(40/39)(49/36)]>1/16 .
+  \sum_{n\ge1}(1-\rho^{2n})|F_n|^2
+       =\frac{\sqrt d}{\pi}\mathcal D_P
+       \le\frac{2\sqrt d}{3\pi}\mathcal D .
 \]
-Thus \(\mathcal K_\rho\ge1/8\) on these pairs. If \(b_j\)
-is the interval mean of \(F\), then the within-interval
-variance sum is at most \(8\mathcal D\). Jensen's inequality
-on neighboring pairs gives \(\sum_j|b_{j+1}-b_j|^2\le16\mathcal D\),
-counting each ordered pair of intervals in both orders in
-\(\mathcal D\). For the unweighted mean \(\bar b\) on \([0,L]\),
-the discrete chain yields
+This holds coordinatewise for vector-valued widths. Cauchy--Schwarz
+bounds \(|PF(x)|^2\) by this sum times
 \[
- |b_j-\bar b|^2\le 16N\mathcal D,\qquad
- |\bar b|^2\le L^{-1}\int_0^L F^2
-       \le 4\sqrt d\int wF^2 .
+ \sum_{n\ge1}\frac{\rho^{4n}h_{2n}(\xi)^2}{1-\rho^{2n}}
+ =\sum_{j\ge2}\sum_{n\ge1}\rho^{2nj}h_{2n}(\xi)^2 .
 \]
-For the latter bound \(e^{49/36}<4\). Using the gap and
-\(b_j^2\le2|\bar b|^2+2|b_j-\bar b|^2\) now gives
-\(b_j^2<77\mathcal D/\sqrt d\).
-On \([0,L]\), use \(F^2\le2(F-b_j)^2+2b_j^2\) and
-\(\int_0^\infty(1+x^2)^{-1}dx=\pi/2\).
-Beyond \(L\) the weight multiplier is at most \(d\).
-The resulting bound
-\((16+1/(3\sqrt\pi))\mathcal D+77\pi\mathcal D/\sqrt d\)
-implies (AT8).
+At \(s=\rho^j\), the inner sum is at most
+\(m_s(\xi,\xi)-1\), where the full normal Mehler diagonal is
+\(m_s(\xi,\xi)=(1-s^2)^{-1/2}\exp(s\xi^2/(1+s))\).
+For \(s\ge1/2\), use \(j(1-\rho)\le\log 2\) and
+\(1-s^2\ge j(1-\rho)/2\). Summing \(j^{-1/2}\) up to
+\(1/(1-\rho)\) bounds this part by
+\(2\sqrt2\,e^{\xi^2/2}/(1-\rho)\).
+For \(s\le1/2\),
+\[
+ m_s(\xi,\xi)-1\le 2s(1+\xi^2)e^{\xi^2/3}
+                \le 6s e^{\xi^2/2}.
+\]
+The first inequality uses \((1-s^2)^{-1/2}\le1+s^2\).
+The second follows by maximizing \((1+t)e^{-t/6}\) on \(t\ge0\).
+The tail sum is at most \(3e^{\xi^2/2}/(1-\rho)\).
+Thus \(|PF(x)|^2\le(8/\pi)e^{dx^2}\mathcal D/\sqrt d\),
+using \(1/(1-\rho)=(1+\rho)/d\). Also
+\(\|(I-P)F\|_{L^2(w)}^2\le\mathcal D/(3\sqrt\pi)\), by
+\((1-\rho^{2n})^2\le1-\rho^{2n}\) and the same normalization.
+Use \(|F|^2\le2|(I-P)F|^2+2|PF|^2\), multiply by
+\(w/(1+x^2)\), and integrate. The first term contributes at most
+\(2\mathcal D/(3\sqrt\pi)\) and the second at most
+\(8\mathcal D/\sqrt d\), proving (AT8).
 
 For \(x\ge y>0\), use the squared-difference estimate preceding
 (AT6) with \(\eta=1\). Also
@@ -502,7 +515,7 @@ The one-sided row estimate in that proof gives
 \[
  \frac Cd\le \frac{\mathcal D}3
        +2\sqrt\pi\int_0^\infty\frac{w(y)F(y)^2}{1+y^2}\,dy
-       \le\frac{1000}{\sqrt d}\mathcal D.                         \tag{AT9}
+       \le\frac{33}{\sqrt d}\mathcal D.                         \tag{AT9}
 \]
 Here \(C\) is the integrated exact angular compensation,
 with \(g_x=g(dx^2)\) as in (AT7). The homogeneous loss

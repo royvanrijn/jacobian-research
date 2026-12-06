@@ -27456,7 +27456,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 [The uniform relative angular coefficient tolerance has square-root order](plurality-stability/THREE_CELL_ANGULAR_TRANSLATION_OBSTRUCTION.md)
 
-**Exact scope:** For rho>=.95 the exact pairwise angular Hessian remains strictly negative in every nonzero bounded balanced width direction with a uniform relative shortfall at most sqrt(1-rho^2)/10000. It remains so with the stated simultaneous concentration cutoff. A constant relative shortfall at least 15*sqrt(1-rho^2) and at most one produces a positive direction. This is a quadratic comparison at equal widths.
+**Exact scope:** For rho>=.95 the exact pairwise angular Hessian remains strictly negative in every nonzero bounded balanced width direction with a uniform relative shortfall at most sqrt(1-rho^2)/330. It remains so with the stated simultaneous concentration cutoff. A constant relative shortfall at least 15*sqrt(1-rho^2) and at most one produces a positive direction. This is a quadratic comparison at equal widths.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -27464,7 +27464,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Use the reflected even OU gap and a neighboring-interval chain to bound the compensation's localized row integral by the Dirichlet energy divided by sqrt(1-rho^2). The truncated translation trial supplies the matching necessary order.
+**Verification limits:** Use the reflected even OU gap and a Mehler resolvent trace estimate to bound the compensation's localized row integral by the Dirichlet energy divided by sqrt(1-rho^2). The truncated translation trial supplies the matching necessary order.
 
 ### PIS-THREE-CELL-EUCLIDEAN-TRIPOD-RELATIVE-SCORE-COERCIVITY
 
@@ -27521,6 +27521,76 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Fit consecutive conical arcs at exactly the input quotas. Rotational stationarity gives consistent boundary prices. The first-harmonic score gap controls mismatch to that same cone, and the finite trace enters the signed two-observation basin. The upper-anchor estimate then gives a sufficient bound on the cyclic defect.
+
+### PIS-THREE-CELL-LARGER-SHARP-CAP-COMPATIBILITY
+
+[A larger scale-uniform cap tolerance retains the sharp angular loss](plurality-stability/THREE_CELL_SCALE_UNIFORM_CAP_COMPATIBILITY.md)
+
+**Exact scope:** Every pair of three-label circle partitions with all widths at least .30 has cap rearrangement loss at least |p-q|^2/12 for caps c<=.28 when each width changes by at most c/25000. If the width floor is m and c_* = m-tau with 0<tau<=1/24, the same result holds for c<=c_* and width changes at most c*tau^(3/2)/500.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use the signed sliding-score discrepancy to fit an interval with improved absolute error. The exact ramp margin and the constant two-endpoint blocks permit a larger width change while retaining the same angular compatibility loss.
+
+### PIS-THREE-CELL-RELATIVE-WEIGHTED-WIDTH-BASIN-95-ONE
+
+[A relative radial energy comparison enlarges the high-rate width basin](plurality-stability/THREE_CELL_EXPLICIT_HIGH_WIDTH_NEIGHBORHOOD.md)
+
+**Exact scope:** For every rho in [.95,1), every ordinary balanced planar partition with weighted width defect ess sup sqrt(1+t)|p(t)-1/3| at most 2*10^-12*(1-rho^2)^(3/2) has simplex deficit at least sqrt(1-rho^2) J/4, where J is the squared width defect integrated against sqrt(t) times the radial law. Equality of the stabilities forces a regular simplex. Arbitrary angular shapes and radial jumps are allowed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The Mehler resolvent bounds localized pressure by the even OU difference energy. Bound the exact angular quartic remainder by that same energy, using comparable radii and exponentially suppressed separated radii. Apply the sharper cap entrance.
+
+### PIS-THREE-CELL-D900-CYCLIC-WIDTH-BAND
+
+[Cyclic label lattices exclude width regions across .892–.995](plurality-stability/THREE_CELL_D900_CYCLIC_WIDTH_BAND.md)
+
+**Exact scope:** Every ordinary balanced planar partition in the stated radial L2 width ball of radius 49/2000 about the second MW1 reference has stability at least .00057 below the simplex throughout [.892,.995]. The same comparison excludes a second region given by finite radial heads, a lower radial norm, upper angular caps and five cyclic-distance floors. The head degrees 40, 96, 128 and 256 suffice on their respective rate slabs. Balanced profiles farther than .28 in width L2 attain the second region. The angular assignment is unrestricted.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** A cyclic average of ordinary labels takes lattice values. Charge its nonradial variance to the shared angular Parseval mass with joint divisor weights. Keep the two lowest angular Hermite caps and exact radial energy. Directed Laguerre projection, tail mass, and width-ball sensitivity certify all 1030 closed rate slabs. A one-sided tail estimate with finite radial head control certifies the second family.
+
+### PIS-THREE-CELL-JOINT-ORBIT-UPPER-ANCHOR-DILATION
+
+[A signed dilation bound retains joint orbit-exchange gains at an upper anchor](plurality-stability/THREE_CELL_JOINT_ORBIT_UPPER_ANCHOR.md)
+
+**Exact scope:** For an actual balanced planar maximizer on [.90,.91], assuming global simplex optimality at q=129r/125, OC4 bounds dilation energy using the signed mixed-orbit cross term and the gain of jointly feasible ordinary competitors. At a hypothetical rightmost contact this anchor is automatic. In particular beta plus mixed-orbit mass at most 1.39*10^-11 forces the simplex without a smallness requirement on pure cyclic orientations.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Average three ordinary chirality merges with the same coded residual family. Retain the best ordinary anchor competitor as a signed reserve in the averaged angular deficit measure. The scalar sufficient bound reuses the directed interval cap.
+
+### PIS-THREE-CELL-WEIGHTED-AVERAGED-CORE-GLUING
+
+[Weighted score regret controls averaged gluing with arbitrary exterior topology](plurality-stability/THREE_CELL_WEIGHTED_AVERAGED_GLUING.md)
+
+**Exact scope:** For an actual balanced planar maximizer, the weighted averaging inequality WG1 compares core score regret and area to annular score regret, distant interactions and one signed cutoff-weighted price projection. The scale, distance and repair hypotheses are stated in WG1. If all opposite cuts preserve balance, no repair or price condition is needed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Complete the square in the exact Gaussian score row to pay the tail interaction by weighted regret on both endpoints. Average radii and use compact relative and area coercivity. Exact quadratic repairs leave only the signed scalar projection of the volume prices.
 
 ### Supporting statements and targets
 

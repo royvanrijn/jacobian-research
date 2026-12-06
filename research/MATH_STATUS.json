@@ -43945,8 +43945,8 @@
           "id": "PIS-THREE-CELL-SHARP-RELATIVE-ANGULAR-SHORTFALL-ORDER",
           "title": "The uniform relative angular coefficient tolerance has square-root order",
           "canonical_source": "plurality-stability/THREE_CELL_ANGULAR_TRANSLATION_OBSTRUCTION.md",
-          "scope": "For rho>=.95 the exact pairwise angular Hessian remains strictly negative in every nonzero bounded balanced width direction with a uniform relative shortfall at most sqrt(1-rho^2)/10000. It remains so with the stated simultaneous concentration cutoff. A constant relative shortfall at least 15*sqrt(1-rho^2) and at most one produces a positive direction. This is a quadratic comparison at equal widths.",
-          "verification_note": "Use the reflected even OU gap and a neighboring-interval chain to bound the compensation's localized row integral by the Dirichlet energy divided by sqrt(1-rho^2). The truncated translation trial supplies the matching necessary order.",
+          "scope": "For rho>=.95 the exact pairwise angular Hessian remains strictly negative in every nonzero bounded balanced width direction with a uniform relative shortfall at most sqrt(1-rho^2)/330. It remains so with the stated simultaneous concentration cutoff. A constant relative shortfall at least 15*sqrt(1-rho^2) and at most one produces a positive direction. This is a quadratic comparison at equal widths.",
+          "verification_note": "Use the reflected even OU gap and a Mehler resolvent trace estimate to bound the compensation's localized row integral by the Dirichlet energy divided by sqrt(1-rho^2). The truncated translation trial supplies the matching necessary order.",
           "state": "proved",
           "checker": null,
           "artifact_hash": null,
@@ -43964,13 +43964,13 @@
             {
               "quantity": "Sufficient relative shortfall",
               "sense": "upper",
-              "expression": "sqrt(1-rho^2)/10000",
+              "expression": "sqrt(1-rho^2)/330",
               "domain": "rho>=.95 at all concentrations. Every nonzero bounded balanced width direction."
             },
             {
               "quantity": "Sufficient relative shortfall with cutoff",
               "sense": "upper",
-              "expression": "sqrt(1-rho^2)/100000",
+              "expression": "sqrt(1-rho^2)/3300",
               "domain": "rho>=.95 through a cutoff >=64/(1-rho). All higher concentrations may be discarded."
             },
             {
@@ -44108,6 +44108,156 @@
               "domain": "Actual balanced planar maximizers tying the simplex on [.90,.91] with the stated upper anchor."
             }
           ]
+        },
+        {
+          "id": "PIS-THREE-CELL-LARGER-SHARP-CAP-COMPATIBILITY",
+          "title": "A larger scale-uniform cap tolerance retains the sharp angular loss",
+          "canonical_source": "plurality-stability/THREE_CELL_SCALE_UNIFORM_CAP_COMPATIBILITY.md",
+          "scope": "Every pair of three-label circle partitions with all widths at least .30 has cap rearrangement loss at least |p-q|^2/12 for caps c<=.28 when each width changes by at most c/25000. If the width floor is m and c_* = m-tau with 0<tau<=1/24, the same result holds for c<=c_* and width changes at most c*tau^(3/2)/500.",
+          "verification_note": "Use the signed sliding-score discrepancy to fit an interval with improved absolute error. The exact ramp margin and the constant two-endpoint blocks permit a larger width change while retaining the same angular compatibility loss.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [],
+          "bounds": [
+            {
+              "quantity": "Sufficient width difference at cap radius c",
+              "sense": "upper",
+              "expression": "c/25000",
+              "domain": "All widths at least .30 and 0<c<=.28."
+            },
+            {
+              "quantity": "Sufficient width difference with variable upper cap",
+              "sense": "upper",
+              "expression": "c*tau^(3/2)/500",
+              "domain": "All widths at least m, 0<tau=m-c_*<=1/24, and 0<c<=c_*."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-RELATIVE-WEIGHTED-WIDTH-BASIN-95-ONE",
+          "title": "A relative radial energy comparison enlarges the high-rate width basin",
+          "canonical_source": "plurality-stability/THREE_CELL_EXPLICIT_HIGH_WIDTH_NEIGHBORHOOD.md",
+          "scope": "For every rho in [.95,1), every ordinary balanced planar partition with weighted width defect ess sup sqrt(1+t)|p(t)-1/3| at most 2*10^-12*(1-rho^2)^(3/2) has simplex deficit at least sqrt(1-rho^2) J/4, where J is the squared width defect integrated against sqrt(t) times the radial law. Equality of the stabilities forces a regular simplex. Arbitrary angular shapes and radial jumps are allowed.",
+          "verification_note": "The Mehler resolvent bounds localized pressure by the even OU difference energy. Bound the exact angular quartic remainder by that same energy, using comparable radii and exponentially suppressed separated radii. Apply the sharper cap entrance.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [],
+          "bounds": [
+            {
+              "quantity": "Sufficient weighted width defect",
+              "sense": "upper",
+              "expression": "2*10^-12*(1-rho^2)^(3/2)",
+              "domain": "Every rho in [.95,1)."
+            },
+            {
+              "quantity": "Relative simplex stability deficit",
+              "sense": "lower",
+              "expression": "sqrt(1-rho^2)*J/4",
+              "domain": "Every profile satisfying HW4."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-CYCLIC-WIDTH-BAND",
+          "title": "Cyclic label lattices exclude width regions across .892–.995",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_CYCLIC_WIDTH_BAND.md",
+          "scope": "Every ordinary balanced planar partition in the stated radial L2 width ball of radius 49/2000 about the second MW1 reference has stability at least .00057 below the simplex throughout [.892,.995]. The same comparison excludes a second region given by finite radial heads, a lower radial norm, upper angular caps and five cyclic-distance floors. The head degrees 40, 96, 128 and 256 suffice on their respective rate slabs. Balanced profiles farther than .28 in width L2 attain the second region. The angular assignment is unrestricted.",
+          "verification_note": "A cyclic average of ordinary labels takes lattice values. Charge its nonradial variance to the shared angular Parseval mass with joint divisor weights. Keep the two lowest angular Hermite caps and exact radial energy. Directed Laguerre projection, tail mass, and width-ball sensitivity certify all 1030 closed rate slabs. A one-sided tail estimate with finite radial head control certifies the second family.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_cyclic_width_band.py",
+          "artifact_hash": "sha256:5448c3c491c7c85f1badf63d04d24a81aaf157d3d3d622c03e505aa4c51f9479",
+          "evidence": [
+            "plurality-stability/three_cell_d900_transport_winner_tube_0920.json",
+            "plurality-stability/check_three_cell_d900_antipodal_energy_0920.py",
+            "plurality-stability/THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_cyclic_width_band.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Simplex stability deficit",
+              "sense": "lower",
+              "expression": "57/100000",
+              "domain": "All ordinary balanced partitions in the radial L2 width ball of radius 49/2000, every rate in [.892,.995]."
+            },
+            {
+              "quantity": "Simplex stability deficit under the finite predicates",
+              "sense": "lower",
+              "expression": "1/10000",
+              "domain": "All ordinary balanced partitions satisfying the stated finite conditions on the respective subbands of [.892,.995]."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-JOINT-ORBIT-UPPER-ANCHOR-DILATION",
+          "title": "A signed dilation bound retains joint orbit-exchange gains at an upper anchor",
+          "canonical_source": "plurality-stability/THREE_CELL_JOINT_ORBIT_UPPER_ANCHOR.md",
+          "scope": "For an actual balanced planar maximizer on [.90,.91], assuming global simplex optimality at q=129r/125, OC4 bounds dilation energy using the signed mixed-orbit cross term and the gain of jointly feasible ordinary competitors. At a hypothetical rightmost contact this anchor is automatic. In particular beta plus mixed-orbit mass at most 1.39*10^-11 forces the simplex without a smallness requirement on pure cyclic orientations.",
+          "verification_note": "Average three ordinary chirality merges with the same coded residual family. Retain the best ordinary anchor competitor as a signed reserve in the averaged angular deficit measure. The scalar sufficient bound reuses the directed interval cap.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_joint_orbit_upper_anchor.py",
+          "artifact_hash": "sha256:b7d9222687cd3d30f7e6ea8d6c013e9f65740e58ab39b7bd691dc7fb6bef2e77",
+          "evidence": [
+            "plurality-stability/check_three_cell_upper_anchor_dilation.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_joint_orbit_upper_anchor.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Sufficient invariant energy plus mixed mass",
+              "sense": "upper",
+              "expression": "139/10^13",
+              "domain": "Actual maximizers at r in [.90,.91] with the single upper anchor q=129r/125, including rightmost contacts."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-WEIGHTED-AVERAGED-CORE-GLUING",
+          "title": "Weighted score regret controls averaged gluing with arbitrary exterior topology",
+          "canonical_source": "plurality-stability/THREE_CELL_WEIGHTED_AVERAGED_GLUING.md",
+          "scope": "For an actual balanced planar maximizer, the weighted averaging inequality WG1 compares core score regret and area to annular score regret, distant interactions and one signed cutoff-weighted price projection. The scale, distance and repair hypotheses are stated in WG1. If all opposite cuts preserve balance, no repair or price condition is needed.",
+          "verification_note": "Complete the square in the exact Gaussian score row to pay the tail interaction by weighted regret on both endpoints. Average radii and use compact relative and area coercivity. Exact quadratic repairs leave only the signed scalar projection of the volume prices.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": []
         }
       ],
       "open_questions": [
@@ -363020,12 +363170,12 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SCALE_UNIFORM_CAP_COMPATIBILITY.md",
-            "sha256": "577298cd1ebc2f16e3f926e87ad07be566fb9377b4fae643a4e378c445799351",
+            "sha256": "a467f47548475fbf8829bb5998238b6e0acacf0dca8a269a4ab4a9c15a78fb03",
             "locator": "Scale-uniform angular inverse, exact cap loss and adaptive layer cake"
           },
           {
             "path": "plurality-stability/THREE_CELL_EXPLICIT_HIGH_WIDTH_NEIGHBORHOOD.md",
-            "sha256": "fd1f7c3b66ae288c63a904ab0c8031e77c132b6e4eca1d688ccdec55d4f5c13d",
+            "sha256": "d89968236403f0ff815f97197aa378df804b7a85952752b85411c6a176056473",
             "locator": "Compatible high-rate relative width comparison, with explicit width and increment tolerances"
           },
           {
@@ -366755,7 +366905,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_ANGULAR_TRANSLATION_OBSTRUCTION.md",
-            "sha256": "b3925a67e021f240275e7d423ca869d7d369add28cd272bada3c48a3ad4dd69c",
+            "sha256": "ec5ca96994b53e43edc3d8cbe1d1e5a4baa7be1b0e80aaac168a3e22d04b97b3",
             "locator": "The exact translation identity and cutoff and Taylor-order bounds, AT1–AT6"
           },
           {
@@ -368415,12 +368565,12 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SCALE_UNIFORM_CAP_COMPATIBILITY.md",
-            "sha256": "577298cd1ebc2f16e3f926e87ad07be566fb9377b4fae643a4e378c445799351",
+            "sha256": "a467f47548475fbf8829bb5998238b6e0acacf0dca8a269a4ab4a9c15a78fb03",
             "locator": "Scale-uniform angular inverse, exact cap loss and adaptive layer cake"
           },
           {
             "path": "plurality-stability/THREE_CELL_EXPLICIT_HIGH_WIDTH_NEIGHBORHOOD.md",
-            "sha256": "fd1f7c3b66ae288c63a904ab0c8031e77c132b6e4eca1d688ccdec55d4f5c13d",
+            "sha256": "d89968236403f0ff815f97197aa378df804b7a85952752b85411c6a176056473",
             "locator": "Compatible high-rate relative width comparison, with explicit width and increment tolerances"
           },
           {
@@ -599303,7 +599453,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_ANGULAR_TRANSLATION_OBSTRUCTION.md",
-          "sha256": "b3925a67e021f240275e7d423ca869d7d369add28cd272bada3c48a3ad4dd69c",
+          "sha256": "ec5ca96994b53e43edc3d8cbe1d1e5a4baa7be1b0e80aaac168a3e22d04b97b3",
           "locator": "The exact translation identity and cutoff and Taylor-order bounds, AT1–AT6"
         }
       },
@@ -604997,7 +605147,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SCALE_UNIFORM_CAP_COMPATIBILITY.md",
-          "sha256": "577298cd1ebc2f16e3f926e87ad07be566fb9377b4fae643a4e378c445799351",
+          "sha256": "a467f47548475fbf8829bb5998238b6e0acacf0dca8a269a4ab4a9c15a78fb03",
           "locator": "Scale-uniform angular inverse, exact cap loss and adaptive layer cake"
         }
       },
@@ -605013,7 +605163,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_EXPLICIT_HIGH_WIDTH_NEIGHBORHOOD.md",
-          "sha256": "fd1f7c3b66ae288c63a904ab0c8031e77c132b6e4eca1d688ccdec55d4f5c13d",
+          "sha256": "d89968236403f0ff815f97197aa378df804b7a85952752b85411c6a176056473",
           "locator": "Compatible high-rate relative width comparison, with explicit width and increment tolerances"
         }
       },
@@ -609284,7 +609434,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_ANGULAR_TRANSLATION_OBSTRUCTION.md",
-          "sha256": "b3925a67e021f240275e7d423ca869d7d369add28cd272bada3c48a3ad4dd69c",
+          "sha256": "ec5ca96994b53e43edc3d8cbe1d1e5a4baa7be1b0e80aaac168a3e22d04b97b3",
           "locator": "Explicit infinitesimal obstruction from .964 through one, AT7"
         }
       },
@@ -609299,7 +609449,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_ANGULAR_TRANSLATION_OBSTRUCTION.md",
-          "sha256": "b3925a67e021f240275e7d423ca869d7d369add28cd272bada3c48a3ad4dd69c",
+          "sha256": "ec5ca96994b53e43edc3d8cbe1d1e5a4baa7be1b0e80aaac168a3e22d04b97b3",
           "locator": "Sharp order for a uniform relative shortfall, AT8–AT9"
         }
       },
@@ -609363,6 +609513,88 @@
           "path": "plurality-stability/THREE_CELL_TWO_OBSERVATION_WINNER_BASIN.md",
           "sha256": "f8d343fbd8a32a28bde717eea646c424565f6bc6f5f185d1baef0896378fa596",
           "locator": "Charged cone fit and finite trace at the larger dilation cap, WB2"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-LARGER-SHARP-CAP-COMPATIBILITY",
+        "premises": [
+          "PIS-THREE-CELL-SCALE-UNIFORM-CAP-COMPATIBILITY"
+        ],
+        "conclusion": "PIS-THREE-CELL-LARGER-SHARP-CAP-COMPATIBILITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SCALE_UNIFORM_CAP_COMPATIBILITY.md",
+          "sha256": "a467f47548475fbf8829bb5998238b6e0acacf0dca8a269a4ab4a9c15a78fb03",
+          "locator": "Larger width increments with the same cap loss, and UC6"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-RELATIVE-WEIGHTED-WIDTH-BASIN-95-ONE",
+        "premises": [
+          "PIS-THREE-CELL-LARGER-SHARP-CAP-COMPATIBILITY",
+          "PIS-THREE-CELL-EXPLICIT-HIGH-WIDTH-NEIGHBORHOOD",
+          "PIS-THREE-CELL-SHARP-RELATIVE-ANGULAR-SHORTFALL-ORDER"
+        ],
+        "conclusion": "PIS-THREE-CELL-RELATIVE-WEIGHTED-WIDTH-BASIN-95-ONE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_EXPLICIT_HIGH_WIDTH_NEIGHBORHOOD.md",
+          "sha256": "d89968236403f0ff815f97197aa378df804b7a85952752b85411c6a176056473",
+          "locator": "A larger weighted-width basin from relative radial energy, HW4–HW5"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-CYCLIC-WIDTH-BAND",
+        "premises": [
+          "PIS-THREE-CELL-D900-TRANSPORT-WINNER-TUBE-223-250-23-25",
+          "PIS-THREE-CELL-D900-ANTIPODAL-ENERGY-0920",
+          "PIS-THREE-CELL-EXACT-FIRST-ANGULAR-MOMENT-ENVELOPE"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-CYCLIC-WIDTH-BAND",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_CYCLIC_WIDTH_BAND.md",
+          "sha256": "67baa31efc41608ab8274f7db0c8b80813d5efd9aaef1261137a8c977ec9b160",
+          "locator": "Angular mass required by cyclic averages, width-ball bound and finite radial predicates"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-JOINT-ORBIT-UPPER-ANCHOR-DILATION",
+        "premises": [
+          "PIS-THREE-CELL-PHYSICAL-ORBIT-ANGULAR-MIXING",
+          "PIS-THREE-CELL-BALANCED-ORBIT-ANCHOR",
+          "PIS-THREE-CELL-CYCLIC-DILATION-ENTRY",
+          "PIS-THREE-CELL-UPPER-ANCHOR-DILATION",
+          "PIS-THREE-CELL-TWO-OBSERVATION-DILATION-ENTRY-90-91"
+        ],
+        "conclusion": "PIS-THREE-CELL-JOINT-ORBIT-UPPER-ANCHOR-DILATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_JOINT_ORBIT_UPPER_ANCHOR.md",
+          "sha256": "ed0cd592ac1eb7b862c9a7a14e997662e68f2ea22a9066fffee424a24134f0e8",
+          "locator": "Signed dilation inequality and explicit mixed-mass corollary, OC1–OC5"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-WEIGHTED-AVERAGED-CORE-GLUING",
+        "premises": [
+          "PIS-EUCLIDEAN-SIMPLEX-JUNCTION-TRANSFER",
+          "PIS-THREE-CELL-EUCLIDEAN-TRIPOD-RELATIVE-SCORE-COERCIVITY",
+          "PIS-THREE-CELL-NEAR-ONE-AVERAGED-ANNULAR-GLUING",
+          "PIS-THREE-CELL-NEAR-ONE-PRICED-QUADRATIC-REPAIR",
+          "PIS-THREE-CELL-EXACT-PRICED-CORE-GLUING"
+        ],
+        "conclusion": "PIS-THREE-CELL-WEIGHTED-AVERAGED-CORE-GLUING",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_WEIGHTED_AVERAGED_GLUING.md",
+          "sha256": "5390e9cf3b42f4b5aa8d24e1988b6263f924bf51896928d61a726816b433c5cc",
+          "locator": "Gaussian score-regret control of averaged gluing, WG1–WG5"
         }
       }
     ],
@@ -959858,7 +960090,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_ANGULAR_TRANSLATION_OBSTRUCTION.md",
-          "sha256": "b3925a67e021f240275e7d423ca869d7d369add28cd272bada3c48a3ad4dd69c",
+          "sha256": "ec5ca96994b53e43edc3d8cbe1d1e5a4baa7be1b0e80aaac168a3e22d04b97b3",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-NEAR-ONE-ANGULAR-TRANSLATION-OBSTRUCTION"
@@ -974813,7 +975045,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_SCALE_UNIFORM_CAP_COMPATIBILITY.md",
-          "sha256": "577298cd1ebc2f16e3f926e87ad07be566fb9377b4fae643a4e378c445799351",
+          "sha256": "a467f47548475fbf8829bb5998238b6e0acacf0dca8a269a4ab4a9c15a78fb03",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-SCALE-UNIFORM-CAP-COMPATIBILITY"
@@ -974832,7 +975064,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_EXPLICIT_HIGH_WIDTH_NEIGHBORHOOD.md",
-          "sha256": "fd1f7c3b66ae288c63a904ab0c8031e77c132b6e4eca1d688ccdec55d4f5c13d",
+          "sha256": "d89968236403f0ff815f97197aa378df804b7a85952752b85411c6a176056473",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-EXPLICIT-HIGH-WIDTH-NEIGHBORHOOD"
@@ -984306,6 +984538,107 @@
           ],
           "statements": [],
           "explanation": "Directed antipodal palette test and formal completion, PE1–PE4"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_D900_CYCLIC_WIDTH_BAND.md",
+          "sha256": "67baa31efc41608ab8274f7db0c8b80813d5efd9aaef1261137a8c977ec9b160",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-D900-CYCLIC-WIDTH-BAND"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-TRANSPORT-WINNER-TUBE-223-250-23-25",
+            "PIS-THREE-CELL-D900-ANTIPODAL-ENERGY-0920",
+            "PIS-THREE-CELL-EXACT-FIRST-ANGULAR-MOMENT-ENVELOPE"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Angular mass required by cyclic averages, width-ball bound and finite radial predicates"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_JOINT_ORBIT_UPPER_ANCHOR.md",
+          "sha256": "ed0cd592ac1eb7b862c9a7a14e997662e68f2ea22a9066fffee424a24134f0e8",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-JOINT-ORBIT-UPPER-ANCHOR-DILATION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-PHYSICAL-ORBIT-ANGULAR-MIXING",
+            "PIS-THREE-CELL-BALANCED-ORBIT-ANCHOR",
+            "PIS-THREE-CELL-CYCLIC-DILATION-ENTRY",
+            "PIS-THREE-CELL-UPPER-ANCHOR-DILATION",
+            "PIS-THREE-CELL-TWO-OBSERVATION-DILATION-ENTRY-90-91"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Signed dilation inequality and explicit mixed-mass corollary, OC1–OC5"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_WEIGHTED_AVERAGED_GLUING.md",
+          "sha256": "5390e9cf3b42f4b5aa8d24e1988b6263f924bf51896928d61a726816b433c5cc",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-WEIGHTED-AVERAGED-CORE-GLUING"
+          ],
+          "dependencies": [
+            "PIS-EUCLIDEAN-SIMPLEX-JUNCTION-TRANSFER",
+            "PIS-THREE-CELL-EUCLIDEAN-TRIPOD-RELATIVE-SCORE-COERCIVITY",
+            "PIS-THREE-CELL-NEAR-ONE-AVERAGED-ANNULAR-GLUING",
+            "PIS-THREE-CELL-NEAR-ONE-PRICED-QUADRATIC-REPAIR",
+            "PIS-THREE-CELL-EXACT-PRICED-CORE-GLUING"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Gaussian score-regret control of averaged gluing, WG1–WG5"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_cyclic_width_band.py",
+          "sha256": "5448c3c491c7c85f1badf63d04d24a81aaf157d3d3d622c03e505aa4c51f9479",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-CYCLIC-WIDTH-BAND"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-TRANSPORT-WINNER-TUBE-223-250-23-25",
+            "PIS-THREE-CELL-D900-ANTIPODAL-ENERGY-0920",
+            "PIS-THREE-CELL-EXACT-FIRST-ANGULAR-MOMENT-ENVELOPE"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Angular mass required by cyclic averages, width-ball bound and finite radial predicates"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_joint_orbit_upper_anchor.py",
+          "sha256": "b7d9222687cd3d30f7e6ea8d6c013e9f65740e58ab39b7bd691dc7fb6bef2e77",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-JOINT-ORBIT-UPPER-ANCHOR-DILATION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-PHYSICAL-ORBIT-ANGULAR-MIXING",
+            "PIS-THREE-CELL-BALANCED-ORBIT-ANCHOR",
+            "PIS-THREE-CELL-CYCLIC-DILATION-ENTRY",
+            "PIS-THREE-CELL-UPPER-ANCHOR-DILATION",
+            "PIS-THREE-CELL-TWO-OBSERVATION-DILATION-ENTRY-90-91"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Signed dilation inequality and explicit mixed-mass corollary, OC1–OC5"
         }
       ]
     },

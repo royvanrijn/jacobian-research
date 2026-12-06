@@ -77,66 +77,61 @@ complementing the cap and the set \(Q\): the pairing equals
 and a half-turn of \(Q^c\). These new lengths sum to less
 than one.
 
-Write \(s=2\sqrt{MD_0/\gamma}\). We show that when
-\(s\le M/20\), there is a width-\(q\) arc \(Q_*\) such
-that
+Write \(s=2\sqrt{MD_0/\gamma}\). When \(s\le M/20\)
+there is a width-\(q\) arc \(Q_*\) with
 \[
-                    |Q\triangle Q_*|\le54s .            \tag{UC2}
+ |Q\triangle Q_*|\le
+  \begin{cases}
+  8s,& C\ge q,\\
+  17s,& C<q .
+  \end{cases}                                                     \tag{UC2}
 \]
-Assume first \(s>0\). By discarding the ranks where
-\(|w-w_*|>s\), of measure at most \(s\), an open score
-band \((a,b)\) with \([a-s,b+s]\subset(0,M)\) has
-measure at most \(2(b-a)+5s\). There are points with
-score at least \(M-3s\) and at most \(3s\). Otherwise
-the missing triangular portion of the ramp contributes
-at least \(9s^2\) to \(\|w-w_*\|_1\).
+To see this, each signed part of \(w-w_*\) integrates to at
+most \(s^2/2\). Discarding ranks with \(|w-w_*|>s/2\), of
+measure at most \(2s\), shows that a score band \((a,b)\)
+with \([a-s/2,b+s/2]\subset(0,M)\) has measure at most
+\(2(b-a)+4s\). The minimum score is at most \(s\) and the maximum is at
+least \(M-s\), since otherwise the missing triangular part of
+the ramp would contribute at least \(s^2\) to the relevant
+signed integral.
 
-If \(C\ge q\), choose an ascent from \(3s\) to \(M-3s\)
-which stays in the open band between its endpoints.
-A descent with these levels has disjoint interior and
-length at least \(M-6s\). By the band bound the ascent
-has length at most \(M-s<q\). The integral of \(g'\)
-along it is \(q-6s\), so its translate by \(C/2\)
-captures at least \(q-6s\) of \(Q\). Enlarge to width
-\(q\), giving error at most \(12s\).
+If \(C\ge q\), a contiguous ascent from \(s\) to \(M-s\)
+through this band has length at most \(M+2s\).
+Indeed a disjoint descent uses length at least \(M-2s\).
+The integral of \(g'\) over the ascent is \(q-2s\), so its
+translate by \(C/2\) captures at least that much of \(Q\).
+Trim or enlarge it to width \(q\), losing at most \(2s\).
 
-Now suppose \(C<q\). A cap window with score at least
-\(C-3s\) suffices if \(q-C<8s\): enlarge it to width
-\(q\), giving error at most \(22s\). Otherwise all points
-with \(g\ge C-3s\) lie in one component \(K\) of
-\(\{g>C-6s\}\). Two such components would give four
-traversals of \((C-6s,C-3s)\), of total length at least
-\(12s\), against the band bound \(11s\). The low score
-point makes \(K\) a proper interval of the circle.
-The high set has measure at least \(q-C-s/3\), since a
-missing portion of the plateau \(w_*=C\) costs at least
-\(3s\) per unit rank. The rank length of the larger set
-\(\{g>C-6s\}\) is at most \(q-C+14s\). Otherwise, between
-ranks \(q-C+12s\) and \(q-C+14s\), the triangular difference
-\(w-w_*\) already integrates to more than \(s^2\).
-Both ranks lie in the ramp, since \(20s\le C\). Over the
-plateau ranks the total charge for \(C-g\) is at most
-\(s^2\), and the rest of the larger set has rank length
-at most \(14s\) with \(C-g<6s\). Thus
-\(\int_K(C-g)\le85s^2\).
+If \(C<q\) and \(q-C\le s\), enlarge a cap window of score
+at least \(C-s\) to width \(q\). This misses at most \(2s\).
+Otherwise all points with \(g\ge C-s\) lie in one component
+\(K\) of \(\{g>C-13s/4\}\). Two such components would give
+four traversals between these levels, of combined length at
+least \(9s\), while the band bound is \(8.5s\).
+The low point makes \(K\) a proper interval. By the
+plateau mass and the signed bound the high set has measure
+at least \(q-C-s/2\). Also \(|K|\le q-C+8s\). Otherwise
+the ranks from \(q-C+6.5s\) to \(q-C+8s\) contribute at least
+\((9/16)s^2>s^2/2\) to the positive part of \(w-w_*\).
+Both ranks are in the ramp, since \(20s\le C\).
+Thus \(\int_K(C-g)\le (1/2+26)s^2\), using the signed
+integral over the plateau and \(C-g\le13s/4\) on at most
+\(8s\) remaining ranks.
 
-Take an interval \(I\) in \(K\) of length
-\(\min(q-C,|K|)\), using the component itself if needed.
-Its length is at least \(q-C-s/3>7s\). The arc
-\(J=I+[-C/2,C/2]\) has length between \(q-s/3\) and \(q\).
-Since \(C\ge20s\), each point in \(J\) at distance at least
-\(7s\) from both endpoints has covering multiplicity at
-least \(7s\) in the windows centered in \(I\).
-These lengths can be computed on a lift to the line
-because \(|I|+C\le q<1\). Fubini applied to
-\(\int_I(C-g)\) bounds the missing area in that eroded
-arc by \(85s/7\). The two end strips contribute at most
-\(14s\), and enlargement to width \(q\) contributes at
-most \(s/3\). The missing area in the enlarged interval
-is less than \(27s\), proving (UC2). If \(D_0=0\), the
-same proof applies to arbitrarily small positive \(s\)
-with \(\|w-w_*\|_1\le s^2\). Compactness of arc centers
-then gives (UC2) with zero error.
+Choose an interval \(I\) in the closure of \(K\) of length
+\(\min(q-C,|K|)\). The arc \(J=I+[-C/2,C/2]\) has length
+between \(q-s/2\) and \(q\). Each of the two cap windows
+centered at the endpoints of \(I\) misses at most \(13s/4\)
+of \(Q\). Every other point of \(J\) has coverage
+multiplicity \(C\) among the cap windows centered in \(I\).
+These lengths can be checked on the lift of \(J\), whose
+length is less than one. Fubini bounds the missing area on
+the remaining points by \(26.5s^2/C\). Enlarge \(J\) to
+width \(q\). The resulting missing area is at most
+\(6.5s+26.5s^2/C+s/2<8.5s\). Doubling gives the second
+case of (UC2). If \(D_0=0\), use the same proof with any
+sufficiently small \(s>0\), then take the limit of arc
+centers.
 
 Let \(P_*\) be the width-\(p\) arc centered with \(Q_*\).
 When \(e_Q=|Q\triangle Q_*|\le\gamma/8\) and
@@ -254,6 +249,32 @@ with no error, and their squared sum is \(|p-q|^2/12\).
 Each shift is within the linear score range and its
 cost is its square, proving sharpness.
 
+### Larger width increments with the same cap loss
+
+The threshold in (UC1) can be increased to \(c/25000\).
+Use the true ramp margin \(\gamma=\min(C+q-p,p-|C-q|)\)
+when applying (UC2)--(UC3). In the contradiction argument
+\(D_0<\eta^2/4\), where now \(\eta=c/25000\).
+For \(C<q\), \(M/\gamma\le 2c/(2c-\eta)<1.001\).
+For \(C\ge q\), the two terms in this ratio are bounded by
+\(q/(2q-2c-\eta)\) and \(q/(2c-\eta)\).
+In the first term use \(q\ge .30,\ c\le .28\). In the second
+use \(q\le C=2c\). Thus \(M/\gamma<7.51\).
+These bounds give \(s<M/20\) and, using (UC2) in the two
+cases, \(e_Q<23\eta\). The guards in (UC3) hold because
+\(\gamma\ge\min(2c-\eta,.60-2c)>c/7-\eta\).
+It follows that \(e_P<94\eta\), and both shifted errors
+are below \(188\eta\).
+
+Use \(\ell=c/32\) and \(\delta=\ell/4\) in the coupling proof.
+Then \(188\eta<\delta\), \(\gamma/2>2\ell\), and
+\(.30-2\ell>c\), so the constant kernel blocks remain valid.
+Also \(\ell-2\delta=\ell/2>\eta\), paying the same
+off-tube and mismatch charges. This proves the claimed
+larger threshold, with exactly the same coefficient
+\(1/12\). In the layer cake below this improvement allows
+\(25000\) in place of \(10^6\) for \(c_*=7/25\).
+
 ## Layer cake and a relative fourth-order budget
 
 For the kernel \(e^{a\cos(2\pi x)}\), let \(R_a^{\exp}\)
@@ -353,6 +374,33 @@ and at most \(2/5+2\ell<1/2\).
 The slope margin \(\gamma/2\) exceeds \(2\ell\).
 The cyclic span proof and the final absorption apply because
 \(\eta<\ell/2\). The layer-cake calculation is unchanged.
+
+When \(\tau\le1/24\), one may use the stronger
+\[
+                          \kappa=\frac{\tau^{3/2}}{500}.         \tag{UC6}
+\]
+In the contradiction argument take the true margin
+\(\gamma=\min(C+q-p,p-|C-q|)\), \(\eta=\kappa c\),
+\(\ell=\min(c/32,(m-c)/4)\), and \(\delta=\ell/4\).
+The ramp margins are positive and
+\(\gamma\ge\min(2c-\eta,2(m-c))\ge\min(c,2\tau)\).
+Thus \(M/\gamma\le 1/\tau\) and \(s<\eta/\sqrt\tau\).
+If \(C<q\), use \(M/\gamma\le 2c/(2c-\eta)<2\).
+In this case \(17\sqrt2\le 8/\sqrt\tau\). For \(C\ge q\)
+use the \(8s\) bound in (UC2) instead.
+Both cases give \(e_Q\le 8\eta/\sqrt\tau\).
+Here \(M\ge c\), \(s<M/20\), \(D_0<\gamma^2/4\), and
+\(e_Q<\gamma/8\), as follows from the displayed bounds.
+Thus \(e_P<34\eta/\sqrt\tau\) by (UC3),
+and the shifted errors are at most \(68\eta/\sqrt\tau\).
+Since \(c\le1/3\), \(\ell\ge 3c\tau/4\), and
+\(68\eta/\sqrt\tau<\delta\).
+The choice of \(\ell\) gives \(\gamma/2>2\ell\),
+\(\eta/2+2\ell<c\), and \(m-2\ell>c\).
+An opposite-side distance is at most \(2/5+2\ell<1/2\).
+These estimates verify the same block argument as in
+(UC1), with \(\ell-2\delta=\ell/2>\eta\).
+The two layer-cake bounds follow with this larger \(\kappa\).
 
 ## A limitation for large scaled width differences
 
