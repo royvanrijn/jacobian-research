@@ -2100,6 +2100,8 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Direct lower western shoulder through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_WEST_SHOULDER_BOTTOM_0920.md) |
 | Direct lower eastern join through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_EAST_UNDER_LINK_0920.md) |
 | Complete extended D900 first-moment column through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_EAST_UNDER_LINK_0920.md) |
+| Direct comparison on the remaining eastern D900 first heads through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_EAST_OUTER_0920.md) |
+| Every feasible D900 first head from .157 upward is excluded through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_EAST_OUTER_0920.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

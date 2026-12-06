@@ -47,7 +47,7 @@ complement.
 | --- | --- |
 | All circular masses are \(1/3\) almost everywhere | **Proved.** Circular rearrangement and its strict equality case give the simplex. [Equal-width rigidity](THREE_CELL_D900_EXTERIOR_0892.md#unrestricted-optimality-through-892) |
 | \(y_1\ge.21035\), or the first pair lies in the exact far-corner triangle | **Proved**, for every second head and every angular arrangement. [Binary cap](THREE_CELL_D900_BINARY_CAP.md) · [Complete far corner](THREE_CELL_D900_CORNER_COMPLETE_0920.md) |
-| \(x_1\in[.165,.208]\cup[.212,.229]\cup[.232,.260]\) | **Proved**, every feasible \(y_1\), second head and ordinary angular arrangement. The central seams and lateral joins give complete coverage for this range. [Connected column](THREE_CELL_D900_EAST_UNDER_LINK_0920.md#composition-with-the-other-columns) |
+| \(x_1\ge.157\) | **Proved**, every feasible \(y_1\), second head and ordinary angular arrangement. The connected column and eastern comparison exhaust the entire range. [All first heads from .157 upward](THREE_CELL_D900_EAST_OUTER_0920.md#the-whole-first-head-range-from-157-upward) |
 | First pair in \([.208,.230]\times[.140,.196]\) | **Proved**, every compatible second head and ordinary angular arrangement. Its lower edge joins the first-ray cover and gives the middle complete column. [Central–eastern comparison](THREE_CELL_D900_CENTRAL_EAST_FULL_0920.md) |
 | First pair in \([.124,.138]\times[.170,.196]\), or in \([.138,.157]\times[.145,.196]\) | **Proved**, every compatible second head and ordinary angular arrangement. [West-flank comparison](THREE_CELL_D900_WEST_FLANK_0920.md) |
 | First pair in \([.157,.172]\times[.093,.138]\) | **Proved**, every compatible second head and ordinary angular arrangement. [West-side comparison](THREE_CELL_D900_WEST_SIDE_0920.md) |
@@ -71,7 +71,6 @@ the remaining tests below to the same candidate in each window.
 | \(x_1<.124\) | \(y_1<.196\) |
 | \(.124\le x_1<.138\) | \(y_1<.170\) |
 | \(.138\le x_1<.157\) | \(y_1<.145\) |
-| \(.273<x_1\le.3076\) | \(y_1<.196\) |
 
 A candidate at or above the simplex value in those windows must have a
 width below \(1/4\) on a set of positive radial measure.
@@ -163,15 +162,11 @@ The unclassified first heads still require a complete upper comparison.
 
 ## Three missing implications
 
-1. **Cover the unclassified first heads at .920.** The first ray
-   rectangle and its bridge, the central, western and eastern rectangles, the
-   intermediate bridge, the lower and west-low joins and the full upper strip have complete direct comparisons.
-   In particular the column \(x_1\in[.165,.260]\)
-   has no remaining first-head cases. On the complement
-   in the original ordered support polygon, apply the other proved
-   tests with their actual hypotheses. A direct upper on the rest,
-   or a proof that actual maximizing partitions fall in the covered
-   cases, would finish this checkpoint.
+1. **Cover the unclassified first heads at .920.** The direct comparisons
+   cover every feasible first head with \(x_1\ge.157\). The three windows
+   with \(x_1<.157\) still require a direct upper or a proof that actual
+   maximizers satisfy one of the existing exclusion tests. Such a proof
+   would finish the .920 checkpoint.
 2. **Control angular compatibility beyond the aligned comparison.**
    The aligned-arc upper has a positive witness at .9613. The common
    polar body retains one ordinary partition across all probes.
