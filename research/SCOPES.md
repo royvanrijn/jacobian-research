@@ -26164,6 +26164,76 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Reprice on 53 actual projected-perimeter panels with the uniform Jensen ceiling. Directed radial secants, width interpolation, signed angular variance and exact outside vertices give .920 deficit above .00316. The same-profile chord pays the full band.
 
+### PIS-THREE-CELL-D900-NONUNIFORM-RADIAL-SCHEDULE-BAND-23-25
+
+[Unconditional width comparison from the nonuniform radial diagonal](plurality-stability/THREE_CELL_D900_PROJECTED_PERIMETER_PRICE_0920.md)
+
+**Exact scope:** Five enlarged product regions around the reference D900 width-law neighborhood have strictly negative independently aligned-arc gain for every balanced measurable width profile throughout [.892,.920]. Physical and sine stretch pairs are (143,143), (128,221), (96,378), (72,486), and (144,144).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The verified multiplication subtraction is an exact change of radial decomposition for deterministic widths. It removes the additive perimeter price. Directed support and the squared-rate chord verify the full product regions.
+
+### PIS-THREE-CELL-D900-NONUNIFORM-RADIAL-SCHEDULE-CENTRAL-BAND-23-25
+
+[The central physical rectangle with directed angular intervals](plurality-stability/THREE_CELL_D900_PROJECTED_PERIMETER_PRICE_0920.md)
+
+**Exact scope:** For arbitrary balanced measurable profiles in the stated first box and central second-head rectangle, the six stated four-sine-harmonic boxes give strict comparison across [.892,.920]. The largest listed phase radius at lower y2=.08 is .0102. Narrower sine boxes extend the lower physical limit down to y2=.062.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** A separately fitted price uses the same certified nonuniform radial row with zero additional constant. Directed continuum support combines the full radial rectangle and the associated phase boxes and joins the exact .920 bound from .892.
+
+### PIS-THREE-CELL-D900-ANGULAR-RANK-ONE-CENTRAL-BAND-23-25
+
+[Directed D900 comparison with two additional angular probes](plurality-stability/THREE_CELL_ANGULAR_RADIAL_RANK_ONE.md)
+
+**Exact scope:** For every balanced measurable width profile in the stated 16-dimensional joint product box the independently aligned-arc gain is strictly negative throughout [.892,.920]. The two leading harmonics keep their finite-row means and one extra radial sine moment each, with no restrictions on higher angular moments.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The difference between full-row and finite-row centering is bounded by the omitted row mass times weighted variance. Directed shifted-polynomial secants, exact price vertices and rank-probe tails verify the .920 reserve and the stated chord.
+
+### PIS-THREE-CELL-D900-ANGULAR-RANK-ONE-LOW-BAND-23-25
+
+[Low D900 physical region with retained first and second phase probes](plurality-stability/THREE_CELL_ANGULAR_RADIAL_RANK_ONE.md)
+
+**Exact scope:** In the full first rectangle and the attainable radial projection restricted by x2≥0,y2≤.08, the stated 12-dimensional standardized phase box gives strict comparison throughout [.892,.920] for balanced measurable widths.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Apply the common finite-centered rank-probe curvature with a separate low price. The old directed radial head polygon and the exact phase boxes give the full outside maximum. The right reserve pays the squared-rate chord.
+
+### PIS-THREE-CELL-RARE-RADIAL-FULL-KERNEL-SATURATION-OBSTRUCTION
+
+[Rare radial types defeat a uniform full-kernel saturated angular penalty](plurality-stability/THREE_CELL_RARE_RADIAL_SATURATION_OBSTRUCTION.md)
+
+**Exact scope:** There are ordinary balanced planar partitions with the same shared angular assignments whose true aligned-arc loss is O(w²d+w exp(-c/d)), while the saturated width-pair statistic with its √d factor is bounded below by a positive constant times w√d. Thus no universal linear lower penalty in that statistic holds on all balanced ordinary profiles. The rapidly oscillating radial construction has no uniform perimeter bound.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Trimmed angular sectors give exact local nesting between distinct types and a Gaussian exponential bound for equal types with unequal amplitudes. Repeating equimass survival periods controls the conditional distribution of the rare continuum of amplitudes; the bounds integrate the full Mehler kernel.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

@@ -31,7 +31,8 @@ def dot_upper(coefficients, responses):
 
 
 @cache
-def prepare(rate, upper, ref, directions, denominator, edges, schedule, N, polar, diag):
+def prepare(rate, upper, ref, directions, denominator, edges, schedule, N, polar, diag,
+            include_endpoints=False):
     rlo, rhi = map(enclose,(rate,upper))
     dlo, dhi = 1-rhi*rhi, 1-rlo*rlo
     kl, kh = rlo*rlo/dhi, rhi*rhi/dlo
@@ -141,6 +142,8 @@ def prepare(rate, upper, ref, directions, denominator, edges, schedule, N, polar
         data.append((idx,left,right,w*dlt*dlt/8,row0*rowbound,row1*rowbound,
                      row0*(1-rowbound),F,Fpp,dens,gpp,hpp,
                      F0,F1,G0,G1,H0,H1,rowidx,schidx))
+        if include_endpoints:
+            data[-1]+=(s0,s1)
         prv=nex
     return data,quad,tail_phi,factors,pi
 
@@ -177,12 +180,15 @@ def angular_row_mass(rate, diagonal_order, m):
 
 
 def certify_price(args, radial_residual=None, angular_gap=None,
-                  variance_weights=None, perimeter_cost=Q(0)):
+                  variance_weights=None, perimeter_cost=Q(0), angular_rank=None):
     """Bound a point price with optional retained weighted angular variances.
 
     angular_gap, when given, is (fraction, mean_prices). For its harmonics
     the caller adds the quadratic and linear prices of the normalized means
     against angular_row_mass, using the same diagonal order.
+
+    angular_rank, when given, prices the standardized finite-row mean
+    and additional Laguerre moment for each of the first two harmonics.
 
     variance_weights are nonnegative, piecewise constant radial debits.
     The supplied residual template includes the corresponding change in
@@ -191,6 +197,9 @@ def certify_price(args, radial_residual=None, angular_gap=None,
     rate, upper, edges, idx, price, schedule, row_scale, sharp, fine, probe, params = args
     ref, direction = probe
     assert perimeter_cost>=0
+    if angular_rank is not None:
+        assert angular_gap is None and rate==upper
+        assert -enclose(edges[-2]).log() < enclose(END)
     if variance_weights is None:
         assert perimeter_cost==0
     else:
@@ -237,7 +246,8 @@ def certify_price(args, radial_residual=None, angular_gap=None,
     eta = None if multiple else [arb(x)/SCALE for x in price["eta"]]
     xi = [arb(x)/SCALE for x in price["balance"]]
     psi = [[[arb(x)/SCALE for x in row] for row in table] for table in price["probes"]]
-    panels,quad,tail_phi,factors,pi=prepare(rate,upper,integration_probe_rate,directions,denominator,edges,schedule,N,polar,diag)
+    panels,quad,tail_phi,factors,pi=prepare(rate,upper,integration_probe_rate,directions,denominator,
+                                                edges,schedule,N,polar,diag,angular_rank is not None)
     radial_tail = sum(tail_phi) if multiple else tail_phi[0]*sum(abs(a) for a in eta)
     total=(radial_tail+(-enclose(END)).exp()*sum(map(abs,xi)))*arb(2)/3
     if variance_weights is not None:
@@ -255,24 +265,39 @@ def certify_price(args, radial_residual=None, angular_gap=None,
         factor=2*row*enclose(1-radial_residual.tail/schedule[ci][1])
         return [p+factor*g for p,g in zip(priced,template[ste],strict=True)]
 
-    if angular_gap is None:
-        alpha,phase_prices=arb(0),()
+    if angular_rank is not None:
+        from three_cell_radial_angular_rank_probe import make_rank_probe
+        phase_prices,rank_prices=angular_rank
+        assert len(phase_prices)==len(rank_prices)==2<=angle
+        assert all(len(row)==3 and all(type(v) is int for v in row)
+                   for row in (*phase_prices,*rank_prices))
+    elif angular_gap is None:
+        alpha_default,phase_prices=arb(0),()
     else:
         alpha_q,phase_prices=angular_gap
         assert rate==upper and 0<alpha_q<=1-rate*rate
         assert -enclose(edges[-2]).log() < enclose(END)
         assert all(len(row)==3 and all(type(v) is int for v in row) for row in phase_prices)
         assert 0<len(phase_prices)<=angle
-        alpha=enclose(alpha_q)
-    scale_mode=[1-alpha if m<len(phase_prices) else arb(1) for m in range(diag)]
+        alpha_default=enclose(alpha_q)
+    scale_mode=[arb(1) for _ in range(diag)]
     moments=[]
     phase_terms=[]
+    rank_probes=[]
     for m,table in enumerate(psi,1):
         terms=[]
         use_gap=m<=len(phase_prices)
         if use_gap:
             row_mass=angular_row_mass(rate,diag,m)
             assert row_mass>0
+            if angular_rank is None:
+                alpha=alpha_default
+                probe_m=None
+            else:
+                probe_m=make_rank_probe(rate,diag,m,row_mass,edges)
+                rank_probes.append(probe_m)
+                alpha=enclose(probe_m.alpha)
+            scale_mode[m-1]=1-alpha
             centers=[arb(0) for _ in range(3)]
             energy=arb(0)
             tail_row=arb(0)
@@ -292,6 +317,8 @@ def certify_price(args, radial_residual=None, angular_gap=None,
             # Subtract the weighted variance of the signed template.
             total-=alpha*(energy-sum(u*u for u in centers)/row_mass)
             slopes=[arb(p)/SCALE for p in phase_prices[m-1]]
+            if probe_m is not None:
+                slopes=[q/row_mass.sqrt() for q in slopes]
             shifts=[u/row_mass for u in centers]
             tail_slopes=[2*alpha*(u-v)-a for u,v,a in zip(table[-1],shifts,slopes,strict=True)]
             total+=2*tail_row*sum(abs(a) for a in tail_slopes)
@@ -301,30 +328,54 @@ def certify_price(args, radial_residual=None, angular_gap=None,
             mass_tail=enclose(2*(1+rate)*rate**(polar+1))/(m*pi)**2
             maxima=[max(abs(v).upper() for v in col) for col in zip(*table,strict=True)]
             total+=mass_tail*sum(u*u+4*u for u in maxima)
-            phase_terms.append((shifts,slopes))
+            rank_response=None
+            if probe_m is not None:
+                template_m=[
+                    sum(x*y for x,y in zip(probe_m.masses,col,strict=True))
+                    -probe_m.center_coefficient*center
+                    for col,center in zip(zip(*table,strict=True),centers,strict=True)
+                ]
+                total+=sum(a*a for a in template_m)
+                rank_response=[2*p+arb(q)/SCALE for p,q in
+                               zip(template_m,rank_prices[m-1],strict=True)]
+                total+=2*sum(map(abs,rank_response))*(
+                    probe_m.tail+abs(probe_m.center_coefficient)*tail_row)
+            phase_terms.append((alpha,shifts,slopes,probe_m,rank_response))
         moments.append(terms)
     memo=None
-    for ste,w0,w1,rw,c0,c1,guard,F,Fpp,g,gpp,hpp,F0,F1,g0,g1,h0,h1,ri,ci in panels:
+    for ste,w0,w1,rw,c0,c1,guard,F,Fpp,g,gpp,hpp,F0,F1,g0,g1,h0,h1,ri,ci,*coords in panels:
         if variance_weights is not None:
             debit=enclose(variance_weights[ste])
             c0=c0-debit
             c1=c1-debit
-        def ang(g, expand=False):
+        p0=p1=p_range=p_second=()
+        if rank_probes:
+            u0,u1=coords
+            u=u0.union(u1)
+            p0=tuple(probe.evaluate(u0) for probe in rank_probes)
+            p1=tuple(probe.evaluate(u1) for probe in rank_probes)
+            p_range=tuple(probe.evaluate(u) for probe in rank_probes)
+            p_second=tuple(probe.evaluate(u,second=True) for probe in rank_probes)
+
+        def ang(g, expand=False, probe_inputs=()):
             out=[]
             for m,terms in enumerate(moments):
                 row=[sum(f*(psi[m][ste][i]-u[i])*g[n] for n,u,f in terms)
                      for i in range(3)]
                 if m<len(phase_terms):
-                    shifts,slopes=phase_terms[m]
+                    alpha,shifts,slopes,probe_m,rank_response=phase_terms[m]
                     row_weight=sum(f*g[n] for n,f in zip(range(m+1,diag+1,2),factors[m]))
                     base=(arb(m+1)/3).sin_pi() if expand else arb(0)
                     row=[a+row_weight*(2*alpha*(u-v+base)-price)
                          for a,u,v,price in zip(row,psi[m][ste],shifts,slopes,strict=True)]
+                    if probe_m is not None:
+                        density=probe_inputs[m]-probe_m.center_coefficient*row_weight
+                        row=[x-density*y for x,y in zip(row,rank_response,strict=True)]
                 out.append(row)
             return out
         # Before expanding the square the extra diagonal debit is nonpositive.
         # The unexpanded linear coefficient therefore gives a valid width guard.
-        AA=ang(g)
+        AA=ang(g,probe_inputs=p_range)
         radius=width_radius(guard,radial_prices(F,c0.union(c1)),AA)
         U=enclose(min(3*radius,Q(4,3)) if radius else Q(4,3))
         V=enclose(min(radius,Q(2,3)) if radius else Q(2,3))
@@ -337,10 +388,10 @@ def certify_price(args, radial_residual=None, angular_gap=None,
         L+=sum(abs(h)*min(arb(3),(m*pi*U).upper())
                for m,h in enumerate(diagonal_curvature,1))
         L+=sum(sum(abs(x) for x in h)*min(arb(2),(m*pi*V).upper())
-               for m,h in enumerate(ang(gpp,expand=True),1))
+               for m,h in enumerate(ang(gpp,expand=True,probe_inputs=p_second),1))
         widths,grid,mesh=width_table(radius,width,diag,angle)
-        def support(C,D,F,G):
-            co=ang(G,expand=True)
+        def support(C,D,F,G,P):
+            co=ang(G,expand=True,probe_inputs=P)
             if phase_terms:
                 D=[v*mult for v,mult in zip(D,scale_mode,strict=True)]
             rr=[[-price,C,*D] for price in radial_prices(F,C)]
@@ -371,8 +422,8 @@ def certify_price(args, radial_residual=None, angular_gap=None,
         if memo is not None and memo[0]==key0:
             s0=memo[1]
         else:
-            s0=support(c0,h0,F0,g0)
-        s1=support(c1,h1,F1,g1)
+            s0=support(c0,h0,F0,g0,p0)
+        s1=support(c1,h1,F1,g1,p1)
         memo=(key1,s1)
         total+=(w0*s0+w1*s1+rw*L).upper()
     num,ex=total.upper().man_exp()

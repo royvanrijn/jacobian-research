@@ -82,3 +82,73 @@ only with its perimeter hypothesis.
 
 [Enlarged region checker](check_three_cell_d900_projected_perimeter_price_0920.py)
 · [Repriced data](three_cell_d900_projected_perimeter_price_0920.json)
+
+## Exact nonuniform schedule for all balanced widths
+
+For an ordinary measurable width profile with value \(z(t)\) at
+each \(t\), the stronger multiplication subtraction checked in
+(WP2) gives an exact radial decomposition:
+\[
+ c\int D_*|z|^2\,d\nu-\langle z,H z\rangle
+  =\int(cD_*-\lambda\rho)|z|^2\,d\nu
+       -\langle z,(H-\lambda M_\rho)z\rangle .
+                                                               \tag{WP3}
+\]
+The right side uses precisely the diagonal and template correction
+of the enlarged-region replay. The positive outside two-probe
+quadratic stays the same. In (WP3) the entire debit moves between
+two terms of the same expression. Thus the price built from that
+decomposition takes the additive constant zero and applies to
+every balanced measurable width profile. The variances of a
+local randomized width law do not cancel in this way.
+
+The directed replay with zero additive constant gives the following
+product regions, always centered at the previous width-law
+neighborhood. A physical stretch applies to both radial rectangles,
+and a sine stretch applies to all twelve interval coordinates.
+
+| Physical stretch | Sine stretch | Deficit reserve at .920 |
+| ---: | ---: | ---: |
+| 143 | 143 | .0022 |
+| 128 | 221 | .0022 |
+| 96 | 378 | .0022 |
+| 72 | 486 | .0022 |
+| 144 | 144 | .002132 |
+
+The left exterior bound is strict on all these boxes since
+their physical first moment norms exceed .0259. In the
+[squared-rate chord](THREE_CELL_SCALED_HERMITE_CHORD.md), curvature
+\(9/5\) requires a .920 reserve above .002131389324288 using
+only left strictness. All five boxes therefore give strict
+comparison throughout \([.892,.920]\) for all balanced
+measurable width profiles in their union.
+
+## Full central physical rectangle with specified angular means
+
+A separate price with the same certified radial schedule uses the
+entire first box \([.172,.201]\times[.166,.196]\), with
+\(0\le x_2\le.19559\) and \(y_2\le.255\).
+The columns below give the lower bound on \(y_2\) and the stretch
+of all twelve sine intervals about the recorded width-law centers.
+The physical bounds remain the same for every row except for the
+displayed lower bound.
+
+| Lower bound on \(y_2\) | Sine stretch | Deficit reserve at .920 |
+| ---: | ---: | ---: |
+| .08 | 96 | .0022 |
+| .08 | 102 | .002132 |
+| .075 | 72 | .0022 |
+| .071 | 48 | .0022 |
+| .066 | 24 | .0022 |
+| .062 | 1 | .0022 |
+
+The directed support maximizes over the whole rectangle and
+each corresponding sine box, then uses their exact convex
+outside prices. The .892 exterior bound and the same squared-rate
+curvature join every row continuously across \([.892,.920]\).
+These conclusions use (WP3) and apply to all balanced measurable
+widths in the stated regions.
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_projected_perimeter_price_0920.py --case central
+
+[Central physical-rectangle price](three_cell_d900_nonuniform_radial_schedule_central_0920.json)

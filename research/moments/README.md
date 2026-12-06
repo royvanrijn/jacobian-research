@@ -1869,6 +1869,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Uniform mixed-kernel angular penalty for two continuous width ranges | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONTINUOUS_WIDTH_GROUPED_ANGULAR_PENALTY.md) |
 | A directed projected-perimeter penalty for .920 width prices | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_PROJECTED_PERIMETER_PRICE_0920.md) |
 | Projected perimeter closes the enlarged central .920 product region | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_PROJECTED_PERIMETER_PRICE_0920.md) |
+| Unconditional width comparison from the nonuniform radial diagonal | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_PROJECTED_PERIMETER_PRICE_0920.md) |
+| The central physical rectangle with directed angular intervals | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_PROJECTED_PERIMETER_PRICE_0920.md) |
+| Directed D900 comparison with two additional angular probes | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ANGULAR_RADIAL_RANK_ONE.md) |
+| Low D900 physical region with retained first and second phase probes | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ANGULAR_RADIAL_RANK_ONE.md) |
+| Rare radial types defeat a uniform full-kernel saturated angular penalty | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RARE_RADIAL_SATURATION_OBSTRUCTION.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

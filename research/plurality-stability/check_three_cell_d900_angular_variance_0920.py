@@ -72,10 +72,10 @@ def replay_price(packet):
     return theta, phase_price
 
 
-def replay_top_projection(first, second):
+def verified_first_box():
     source = json.loads(OLD_HEAD.read_text())["head"]
-    to_xy = lambda u: (u[0], -u[2])
-    T = tuple(map(to_xy,first))
+    xa,xb,ya,yb = map(Q,(".172",".201",".166",".196"))
+    T = ((xa,ya),(xb,ya),(xb,yb),(xa,yb))
     assert T == vectors(source["first"])
     assert sum(a*a for a in directions()[1]) < 1
     W = tuple((Q(a), Q(b)) for a,b in ((-1,-1),(1,-1),(1,1),(-1,1)))
@@ -86,6 +86,13 @@ def replay_top_projection(first, second):
         assert upper < enclose(value)
         W = HEAD.clip(W,normal,value)
     assert W == vectors(source["second"])
+    return T,W
+
+
+def replay_top_projection(first, second):
+    T,W = verified_first_box()
+    to_xy = lambda u: (u[0], -u[2])
+    assert T == tuple(map(to_xy,first))
     W = HEAD.clip(W,(Q(0),Q(-1)),Q("-.255"))
     W = HEAD.clip(W,(Q(-1),Q(0)),Q(0))
     assert W == tuple(map(to_xy,second))
