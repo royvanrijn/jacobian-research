@@ -1934,6 +1934,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Joint angular shape payment and a directed aligned excess ceiling | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md) |
 | A joint AP7 spread comparison throughout [.892,.970] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_MINIMUM_PRESSURE.md) |
 | The northern D900 cap down to axial height .072 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_SIGNED_MIDDLE_0920.md) |
+| The northern D900 cap down to axial height .065 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_SIGNED_MIDDLE_0920.md) |
+| Two tilted AP7 halfspaces throughout [.892,.920] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_MINIMUM_PRESSURE.md) |
+| Common-residual bridges between D900 central price regions | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_CENTRAL_RECENTERED_PRICE_0920.md) |
+| Ordinary colorings of the .995 aligned-arc fixture are strictly suboptimal | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md) |
+| Radial concentration excludes nearly radial cells through .975 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_SPECTATOR_CONCENTRATION.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

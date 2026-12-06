@@ -1,4 +1,5 @@
-"""Directed common-width comparison on the northern axial .072–.082 strip."""
+"""Directed common-width comparison on the northern axial strips."""
+import argparse
 from fractions import Fraction as Q
 import json
 import lzma
@@ -20,7 +21,6 @@ from check_three_cell_d900_shared_price_residual import high_price_inputs,run
 from check_three_cell_radial_angular_prices import enclose
 
 
-LOW, HIGH = Q(".072"), Q(".082")
 PROBE_DEN = 2**42
 
 
@@ -35,6 +35,18 @@ def balanced_probe(edges, entries):
     return {"edges": list(map(str, edges)),
             "directions": [[list(map(str, row)) for row in block]
                            for block in (centered, *blocks[1:])]}
+
+
+def lift_higher_probe(source, target, blocks):
+    slots = []
+    j = 0
+    for a,b in zip(target[:-1], target[1:], strict=True):
+        while a <= source[j+1]:
+            j += 1
+        assert source[j] >= a > b >= source[j+1]
+        slots.append(j)
+    return tuple(tuple(mode[k] for k in slots) for mode in blocks)
+
 
 def roof_vertices(normals,caps):
     arr=np.asarray(normals,float)
@@ -104,9 +116,18 @@ def apply_support(case,direction,price,*,shape=Q(0),higher=Q(0),diagnostics=None
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--lower-strip", action="store_true")
+    args = parser.parse_args()
     ctx.prec=420
     clock=perf_counter()
-    with lzma.open(SOURCE/"three_cell_d900_direct_shape_north_0920.json.xz", "rt") as source:
+    if args.lower_strip:
+        low, high = Q(".065"), Q(".072")
+        name = "three_cell_d900_direct_shape_north_lower_0920.json.xz"
+    else:
+        low, high = Q(".072"), Q(".082")
+        name = "three_cell_d900_direct_shape_north_0920.json.xz"
+    with lzma.open(SOURCE/name, "rt") as source:
         data=json.load(source)
     assert len(data["stages"])==2
     with lzma.open(SOURCE/"three_cell_d900_middle_signed_roof_proposal_0920.json.xz","rt") as source:
@@ -117,12 +138,15 @@ def main():
     features=feature_queries(proposal)
     price=high_price_inputs()[0]
     edges=as_q(data["edges"])
-    probes=[balanced_probe(edges,z["probe"]) for z in data["stages"]]
+    initial_probe=balanced_probe(edges,data["stages"][0]["probe"])
+    second_probe=(initial_probe if args.lower_strip else
+                  balanced_probe(edges,data["stages"][1]["probe"]))
+    probes=(initial_probe, second_probe)
     high_probe=tuple(tuple(tuple(Q(v,PROBE_DEN) for v in row) for row in block)
                      for block in data["higher_probe"])
-    case={"geometry":base_geometry(LOW),"guard":None}
+    case={"geometry":base_geometry(low),"guard":None}
     vector,b=case["geometry"][36]
-    case["geometry"][36]=vector,b+HIGH-Q(".096")
+    case["geometry"][36]=vector,b+high-Q(".096")
     case["plain"]=ObserverSupport(128,160,198,(),price,spectral=features)
     initial=ObserverSupport(128,160,186,(),price,spectral=features)
     bank=angular_support_bank(original,initial)
@@ -167,10 +191,21 @@ def main():
             direct=ObserverSupport(180,192,198,probes,price,spectral=features,
                                    shape_harmonic=22,higher_probe=high_probe)
             case["direct"]=direct
-        residual=run(probes[stage],198,with_centers=False)
+        active_edges=edges
+        probe=probes[stage]
+        if stage==1 and args.lower_strip:
+            # The guard and its caps were verified on the original grid.
+            # Only the final shared tangent uses the refined probe grid.
+            active_edges=as_q(data["terminal_edges"])
+            probe=balanced_probe(active_edges,data["terminal_probe"])
+            lifted=lift_higher_probe(edges,active_edges,high_probe)
+            direct=ObserverSupport(228,208,198,(initial_probe,probe),price,
+                                   spectral=features,shape_harmonic=22,higher_probe=lifted)
+            case["direct"]=direct
+        residual=run(probe,198,with_centers=False)
         partial=[Q(0)]*23
-        constant=Q(residual["q_upper"])+infer_angular_constant(proposal,edges,
-                       [tuple(map(as_q,block)) for block in probes[stage]["directions"]],partial)
+        constant=Q(residual["q_upper"])+infer_angular_constant(proposal,active_edges,
+                       [tuple(map(as_q,block)) for block in probe["directions"]],partial)
         direction=[*partial[:16],Q(-2*(stage==0)),Q(-2*(stage==1)),*partial[17:]]
         for j,((lo,hi),axis,weight,sc) in enumerate(zip(intervals,axes,weights,scale,strict=True)):
             constant-=weight*lo*hi/(sc*sc)
@@ -182,20 +217,20 @@ def main():
                 direction[k]+=a*b
         beta=Q(record["higher_price"],PROBE_DEN)
         constant+=beta*beta*upper_q(direct.higher_norm,42)
-        high=-2*beta
+        higher_direction=-2*beta
         # The first upper supplies the shape guard whether or not its
         # directed supremum falls below the requested terminal threshold.
         if not stage:
-            case["guard"]=(constant,tuple(direction),high)
+            case["guard"]=(constant,tuple(direction),higher_direction)
             print("exact first shape guard",float(constant),perf_counter()-clock,flush=True)
             continue
         diagnostics={}
         terminal=constant+apply_support(case,direction,record["terminal_price"],
-                                        shape=Q(1),higher=high,diagnostics=diagnostics)
+                                        shape=Q(1),higher=higher_direction,diagnostics=diagnostics)
         assert terminal < -JOIN_RESERVE
         surplus=verify_d900_piecewise_chord(Q(".000607"),JOIN_RESERVE)
-        print("direct shape upper",float(terminal),"same-profile chord surplus",
-              float(surplus),"seconds",perf_counter()-clock,flush=True)
+        print("direct shape upper",float(terminal),"axial slab",(float(low),float(high)),
+              "same-profile chord surplus",float(surplus),"seconds",perf_counter()-clock,flush=True)
 
 
 if __name__=="__main__":

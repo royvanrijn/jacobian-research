@@ -509,3 +509,64 @@ comparisons. It satisfies \(\max_i\beta_i<.20\) and \(\min_i\beta_i>-.1195\).
 
 [Directed replay](check_three_cell_ap7_spread_pressure.py)
 · [Exact slab packet](three_cell_ap7_spread_pressure.json)
+
+
+## Two tilted AP7 halfspaces below .920
+
+Throughout \([.892,.920]\), every balanced width profile satisfying
+either
+\[
+  \beta_{\max}\ge.1865,\qquad
+  \tfrac12\beta_{\max}-\beta_{\min}\ge.211
+\]
+has aligned-arc deficit greater than \(.0003\). The same holds for
+partitions with those widths.
+
+For nonnegative \((A,B)\), replace the two phase prices in the
+joint spread comparison by
+\(R_a=A\varphi-\xi_a-b_a\) and \(R_b=-B\varphi-\xi_b-b_b\).
+They support the objective \(A\beta_{\max}-B\beta_{\min}\).
+The pointwise pressure retains the same expression
+\(\max(R_a,R_b,0)-(R_a+R_b)/3\), and both flow terms use the same
+shared cut budget. The radial interpolation uses
+\((A+B)|\varphi''|\) in the sum of the coefficient curvature bounds.
+The two fixed positive/negative flow matrices are evaluated at the
+right endpoint of each slab. Their scales and the two volume prices
+are the dyadic witnesses in the
+[tilted input](three_cell_ap7_tilted_pressure.json).
+
+| Rate slab | Directed upper for \(\beta_{\max}\) | Directed upper for \(\tfrac12\beta_{\max}-\beta_{\min}\) |
+| --- | ---: | ---: |
+| [.892,.900] | .185024189 | .210473361 |
+| [.900,.910] | .185505224 | .210759141 |
+| [.910,.920] | .185058215 | .210465567 |
+
+The bounds apply under the hypothetical deficit at most \(.0003\).
+They contradict the corresponding halfspace condition. The
+first column uses one active flow after fitting the two scales.
+
+Both halfspaces add attained heads. For the first take the disk
+spectator from the .20 comparison and mix its width profile nine
+parts to one with the constant balanced width. The resulting maximum
+AP7 coordinate is approximately \(.18798205\), the spread is less
+than \(.306\), and its D900 \(y\) lies in \((.13832,.13834)\).
+It is outside the .20 halfspace and the original D900 outer regions.
+
+The second witness is the exact balanced step profile on thirteen
+contiguous survival-coordinate intervals in the new input.
+Its AP7 head is approximately
+\((.18564539,-.12015344,-.06549195)\).
+The tilt exceeds \(.21297\), the maximum is below \(.1865\), and
+the spread is below \(.306\). The mixing is greater than \(.1277\),
+above the [near-pure caps](THREE_CELL_NEAR_PURE_RADIAL_BAND.md).
+Its D900 \(y<.21035\), and its maximal .970
+[wider-annulus price shift](THREE_CELL_D900_BINARY_ANNULUS.md)
+is below \(-.00354\), below the required \(-.0032\) gate. This last
+claim checks every label order. If \(\lambda,\xi\) are the recorded
+price coefficients, the shift has its largest value at the
+largest \(x\) and largest \(y\), since \(\lambda\ge\xi\ge0\).
+These maxima use distinct labels of the witness. The tilt therefore
+excludes profiles beyond the positive tier, spread and annular
+comparisons.
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_ap7_spread_pressure.py --tilted-lower-band

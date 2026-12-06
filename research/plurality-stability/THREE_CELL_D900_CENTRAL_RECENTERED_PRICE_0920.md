@@ -207,3 +207,125 @@ The [checker](check_three_cell_d900_central_middle_west_0920.py)
 replays the exact price, the ellipsoid bound, the correlation chord
 and both attained-head tests. The \(\texttt{--cached-price}\) option
 uses the stored intercept.
+
+
+## Combining central prices with their common residual
+
+Three additional complete ellipsoids in the same first rectangle
+have verified radii \(.099,.064,.062\) in the \(D\) metric of \(z=Th\).
+They apply throughout \([.892,.920]\) and leave all remaining degrees
+free. The rational input gives the center of each price after
+accounting for the four first-rectangle facets. The replay verifies the complete ellipsoids and their respective
+exactly balanced attained witnesses. The witnesses have physical
+heads within \(10^{-6}\) of
+\[
+ (.200972,.166000,.099568,.182663),\qquad
+ (.200972,.166000,.139925,.216874),\qquad
+ (.200972,.166000,.104677,.080147).
+\]
+Each lies outside both earlier fixed ellipsoids. The .920 gain upper is less than \(-.00023\) in each.
+
+### A continuum of blended ellipsoids
+
+Let \(F\) comprise the balanced radial displacement and the
+centered sine fields through harmonic 18. The signed decomposition
+used in each verified price has a common squared residual
+\(\|F\|_{\mathcal R}^2\). Its radial form is the checked finite
+Laguerre operator residual with diagonal
+\((c-\mathrm{tail})d_*\) and the two-probe correction. Its angular
+forms are the finite polar variances through order 198, with the
+weighted row variances through order 186 subtracted at the same
+coefficient for modes one and two. These forms are nonnegative on
+the respective fields. If \(G_i\) is the stored test for price \(i\),
+the completion and width pressure give
+\[
+       X_{.920}(p)+\|F-G_i\|_{\mathcal R}^2
+       \le P_i(z)=m_i+\|z-c_i\|_D^2 .
+\tag{CB1}
+\]
+Here \(P_i\) includes the nonnegative slack prices for the first
+rectangle. Retaining the residual in (CB1) follows from the same
+completion that gives the single-price estimates.
+
+For any \(s\in[0,1]\), multiply (CB1) by \(1-s,s\) for two prices
+\(i,j\) and expand the quadratic norm. Dropping the residual about
+\((1-s)G_i+sG_j\) gives
+\[
+ X_{.920}(p)\le
+ (1-s)P_i(z)+sP_j(z)-
+                 s(1-s)\|G_i-G_j\|_{\mathcal R}^2 .
+\tag{CB2}
+\]
+The subtraction uses the two templates on one width profile. It
+requires no repeat of the pointwise support fit for intermediate
+values of \(s\).
+
+With \(L_{ij}\) a directed lower bound for the squared template
+separation, (CB2) certifies the whole ellipsoid with center
+\(c_s=(1-s)c_i+s c_j\) and squared radius
+\[
+ - .00023 -(1-s)m_i-s m_j
+     -s(1-s)\bigl(\|c_i-c_j\|_D^2-L_{ij}\bigr)
+\]
+whenever this expression is positive. The first-rectangle
+conditions still apply. In particular these families are complete
+even where the two single-price ellipsoids leave a gap between
+their boundaries. The checker evaluates the radial part of
+\(L_{ij}\) through exact Laguerre primitives, and the angular part
+through the finite Gamma laws of the same polar comparison.
+
+For the first old price paired with the middle-west price or the
+new radius-\(.099\) price, respectively, use \(L_{ij}=.00259575\)
+or \(.00286809\). The radius at \(s=1/2\) is at least \(.077\)
+or \(.097\), respectively. Two balanced attained laws witness
+strict extensions beyond all five single-price regions. On these
+laws every individual price is positive, while (CB2) at \(s=1/2\)
+gives gain below \(-.00055\) and \(-.00058\), respectively.
+The .892 reserve \(.0006994055\) for the common first rectangle
+and the .920 reserve \(.00023\) give the same-profile chord for
+every new ellipsoid.
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_central_price_bridges_0920.py
+
+[Directed prices and blended regions](check_three_cell_d900_central_price_bridges_0920.py)
+· [Exact prices and attained width laws](three_cell_d900_central_price_bridges_0920.json.xz)
+
+### A remaining sampled phase face
+
+In a finite common-width-law test the new prices lower the worst
+observed positive upper on the middle-centre branch from about
+\(.00334\) to \(.00066\). At the latter sampled head the third
+label has width zero or one in all selected width atoms. This
+is a condition on the sampled price obstruction.
+
+For such a nearly pure spectator, a direct comparison is available
+if one can bound its scalar radial energy. If \(p_3\) is its width,
+the nonradial part of its aligned indicator has squared norm
+\(\int p_3(1-p_3)\,d\nu\). The largest nonconstant Hermite
+eigenvalue bounds the angular energy by \(r\) times this norm.
+Borell's inequality for the other two aligned indicators then gives
+\[
+ S_r^{\mathrm{arc}}(p)
+ \le 2 S_r(H)+S_r^{\mathrm{rad}}(p_3)
+                    +r\int p_3(1-p_3)\,d\nu .
+\]
+Here \(H\) is a Gaussian halfspace of mass \(1/3\).
+At .920 the target \(S_r(T)-2S_r(H)\) is about \(.26264\).
+A sampled degree-14 radial support search attained an upper-price
+expression near \(.25685\) using a spectral tail allowance. This
+did not bound the support over all directions. The subsequent
+[radial concentration comparison](THREE_CELL_RADIAL_SPECTATOR_CONCENTRATION.md)
+bounds every balanced radial spectator and excludes a whole
+small-impurity region, including the sampled pure-spectator face,
+through .975.
+
+Re-running the sampled width lattice with each spectator impurity
+at least \(.0035\) leaves positive price expressions in the
+middle-centre and middle-east boxes, about \(.000613\) and
+\(.000384\) respectively. Both samples attain the new constraint
+at equality. For the middle-centre sample, two orderings of the
+width atoms inside the same radial panels and the panel-averaged
+width law give aligned gains near \(-.29\) at .920 and \(-.28\)
+at .950. This numerical test identifies a large loss in the fitted
+price bound on those particular completions. It does not bound
+the supremum over the surviving moment fibers.

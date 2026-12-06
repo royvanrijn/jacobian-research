@@ -729,3 +729,209 @@ their radial variation, gives \(7.61069\cdot10^{-5}\) even
 before that extension. The measured remaining loss is in the
 signed first-moment row comparison. Neither calculation
 certifies the fixture.
+
+## Exact exclusion of the .995 equal-pair fixture
+
+Let \(A\) be any ordinary measurable three-cell planar Gaussian
+partition with circular widths given by the exact
+[158-annulus fixture](three_cell_signed_two_mode_no_go_995.json)
+in the listed label order. At \(\rho=199/200\),
+\[
+  S_\rho(T)-S_\rho(A)>\frac{483}{10^9}.
+\tag{ST15}
+\]
+The lower comparison below charges the complete angular loss of this
+profile down to a directed lower bound above \(76523/10^9\).
+The directed aligned-gain upper check gives
+\(S_\rho(\mathrm{aligned})-S_\rho(T)<7604/10^8\).
+These apply to the same complete radial law. The lower comparison
+discards nonnegative contributions from pairs of radii outside its
+finite computation. This theorem concerns the stated radial law at
+one correlation. The earlier sampled crossing supplies price proposals
+and the certificate recomputes all support and error estimates.
+
+The [directed checker](check_three_cell_equal_width_reserve_995.py)
+uses [exact tangents and fractions](three_cell_equal_width_reserve_995.json)
+and [angular primitives](three_cell_equal_width_reserve_primitives.py).
+The companion [aligned-gain checker](check_three_cell_aligned_gain_upper_995.py)
+bounds the excess of the independent aligned objective.
+
+~~~sh
+.venv/bin/python -Bu research/plurality-stability/check_three_cell_equal_width_reserve_995.py --angles 192 --jobs 10
+.venv/bin/python -Bu research/plurality-stability/check_three_cell_aligned_gain_upper_995.py
+~~~
+
+The complete 882-row directed sum has ideal contribution greater than
+\(8.09762287922924538\cdot10^{-5}\), tangent debit below
+\(4.19918021246407961\cdot10^{-6}\), and signed row debit below
+\(2.53816446524810940\cdot10^{-7}\). Its computed lower endpoint
+exceeds \(7.65232321333035632\cdot10^{-5}\).
+The radial integral uses ordered pairs. In a reserved symmetric pair,
+each self term receives half the cross contribution. In an anchored
+pair, its two ordered copies give a factor two on the scalar anchor
+and the same-slice demand at the single narrower-spectator row.
+Within that row, the first label has one shape debit and each of the
+two spectators has the same shape debit. These factors give the
+two coefficients in the common first-head cost below.
+
+### Angular domain
+
+Write \(e_a(z)=e^{a\cos(2\pi z)}\). For the quantities of ST6/ST10 let
+\(y=\ell+\eta\) and define
+\[
+B=\eta(1+\cos(2\pi y))+(h-y)
+       +(\sin(2\pi h)-\sin(2\pi y))/(2\pi).
+\]
+Integrating by parts shows
+\[
+W_\eta=\frac{\eta e_a(y)+\int_y^h e_a(s)\,ds -(h-\ell)e^{-a}}{B}.
+\]
+For \(q\ge\eta\) let \(z=\ell+\min(q,h-\ell)\) and
+\[
+P(a,q)=\int_\eta^{\min(q,h-\ell)} A(\ell+s)\,ds .
+\]
+Then
+\[
+P(a,q)= (z-y)\eta e_a(y)
+  +\int_y^z(z+\ell-2v)e_a(v)\,dv
+  -W_\eta\left[(z-y)\eta\cos(2\pi y)
+               +\int_y^z(z+\ell-2v)\cos(2\pi v)\,dv\right].
+\]
+The cosine integrals are elementary antiderivatives. The two remaining
+primitive integrals (plain and multiplied by \(v\)) are bounded by
+composite two-node Gauss quadrature. On \([m,m+\delta]\) its error is
+\(\delta^5\sup |f^{(4)}|/4320\). For shifted
+\(f(v)=e^{a(\cos(2\pi v)-\cos(2\pi y))}\),
+\[
+\sup |f^{(4)}|\le (2\pi)^4
+  (a+7a^2+6a^3+a^4)e^{a(\cos(2\pi m)-\cos(2\pi y))}
+\]
+since cosine decreases on the half-circle. Leibniz gives the
+corresponding bounds for \(vf(v)\), \(\cos(2\pi v)f(v)\), and
+\(v\cos(2\pi v)f(v)\). No floating-point angular fit is used in the replay.
+
+For the self reservoir use \(b_q=\min(z,q)\) and exact identity
+\[
+\int_0^z \min(v,q)^2 w_1(v)e_a(v)\,dv
+ = \frac{2\int_0^{b_q}v e_a(v)\,dv-b_q^2 e_a(z)}a .
+\]
+Its derivative in \(a\) is obtained from the two cosine-weighted
+primitives. The first-mode measure has elementary prefix
+\[
+H(z)= -b_q^2\cos(2\pi z)
+       +\frac{b_q\sin(2\pi b_q)}{\pi}
+       +\frac{\cos(2\pi b_q)-1}{2\pi^2}.
+\]
+The mesh \(z_j=j^2/(2\cdot192^2)\) is rational. On each cell charge the
+positive demands at its right endpoint, while crediting the reserve
+and the favorable spectator atom only at its left endpoint. Divide
+by \(H\) at the left endpoint. The actual demands vanish on the
+first cell from zero.
+
+### Common Gamma row and signed radial enclosure
+
+The radial weight is \(d\mu(t)=\sqrt t\,e^{-t/d}dt\) with
+\(d=1-\rho^2\). Split each original survival interval into six equal
+length intervals in survival coordinates. Truncate only the paired
+angular lower computation past the last interval wholly above survival
+\(17/125\), since each omitted pair loss is nonnegative. The aligned
+gain upper uses the complete original law. The active lower comparison
+has 882 subpanels. For each panel compute exactly the three integrals
+\(\int d\mu,\int\sqrt t\,d\mu,\int t\,d\mu\) by the incomplete-Gamma
+recurrence. Let \(r_I\) and \(v_I\) be the mean and variance of \(\sqrt
+t\) under this restricted measure.
+
+For any normalized angular exponential mixture
+\(\Psi(a)=\int e^{a\zeta}\,d\lambda(\zeta)\) with positive measure
+supported on \([-1,1]\), let \(a_0\) be the conditional mean of \(a\),
+\(V\) its conditional variance, and \(|a-a_0|\le e\). Jensen and
+Taylor give
+\[
+0\le\mathbb E\Psi(a)-\Psi(a_0)
+  \le \frac12 V e^e\,\Psi(a_0).
+\]
+For \(f(a)=a\Psi(a)\) instead, the two-sided relative bound is
+\(\frac12 V(2+a_{\max})e^e/a_0\), because the second derivative of
+\(a e^{a\zeta}\) is \((2\zeta+a\zeta^2)e^{a\zeta}\). This applies to
+\(C_\eta/a\), \(P(a,q)/a\) by ST14. For a fixed source radius \(r\),
+\(a_0=(2\rho/d)r r_J\) and \(V=(2\rho r/d)^2v_J\).
+For a full pair of panels, the conditional mean and variance of the
+product use independence under the product of \(\mu_I\) and \(\mu_J\).
+
+For each source row, condition the target first. The reserve integrand
+is convex in source \(\sqrt t\), so use its single tangent at \(r_I\).
+Bound the signed demand at both source endpoints with the target
+mean and variance. Count the favorable spectator atom with the
+opposite endpoint direction. An upper absolute curvature bound for
+the resulting signed demand gives the interval upper via chord plus
+\((\sqrt{T_{\max}}-\sqrt{T_{\min}})^2/8\) times curvature.
+The angular first-head comparison instead needs a row lower. Its
+directed chord lower only needs upper second derivatives of the
+signed sum. Thus each term whose first-head coefficient is negative
+and whose shared kernel is convex contributes zero to that curvature
+budget.
+
+The split certificate assigns equal widths entirely to the
+nonnegative self reserve. On unequal widths it uses ST10 with any
+chosen fraction in \([0,1]\) and pays the remaining fraction by the
+prior BS3 two-mode extraction. In the stored price proposal all base
+pairs satisfy \(\ell>11/500,a_{\max}<32\). Additional row-specific
+fractions are selected by fixed cutoffs and are read as exact rationals.
+
+### The exact affine cost in the common first head
+
+Let \(u(t),v(t)\) be the two symmetrized Gram variables in ST13;
+\(u_c=\sin^2(\pi x(t)/2)\), \(v_c=1-u_c\). Use fixed positive rational
+numbers \(\sigma_t,\tau_t\) to make tangents for the geometric means:
+\[
+\sqrt{u(t)u(s)}
+\le\frac12\left(\frac{\sigma_s}{\sigma_t}u(t)
+               +\frac{\sigma_t}{\sigma_s}u(s)\right)
+\]
+and similarly with \(\tau\) for \(v\). The leading zero-width variable
+is exactly zero and no reciprocal of its \(\sigma\) is used. Compute
+the nonnegative defect of each tangent at the common cap analytically,
+and integrate this defect upward using the preceding kernel bound.
+
+Let \(P,Q\) be the two nonnegative first-head coefficients for the
+leading label and a spectator, after removing reserved pairs and
+including the Gaussian radial factor. The coefficient matrices of
+the geometric means of \(u,v\) are
+\(2\beta_t\beta_s(2P+Q)\) and \(2\beta_t\beta_s Q\).
+After paying the exact shape charges \(\gamma_1,\gamma_2=\gamma_3\),
+the two needed signed row coefficients are \(B=d_v\) and
+\(D=d_u-d_v\). Their shape debits are \(2\beta_t^2\gamma_2\) and
+\(4\beta_t^2\gamma_1\) respectively. The signed first-head rows
+therefore keep the same reference for both labels. If \(B_-,D_-\)
+are directed lower bounds on those coefficients through the source
+panel, the maximum affine excess over the cap is bounded by
+\[
+\max\{0,-B_-(1-u_c), -D_-u_c, -B_--D_-u_c\}.
+\]
+This follows either by evaluating the four vertices or using
+\(u-u_c\le0\) and \(1-u-v\ge0\). Add the integrated ideal trial cap
+deficit and the positive scalar anchor. Subtract the tangent defect
+and the maximum affine excess. The resulting bound is valid for
+all measurable angular assignments having exactly this radial profile.
+Using a fixed positive set of rational tangents makes the calculation
+independent of how they were fitted.
+
+### Optional pre-cutoff term
+
+The discarded covariance layer \(s<y\) has weights
+\((\varphi_a(s)-W_\eta)w_1(s)\ge0\). For each \(s\le\ell\), (ST8)
+at \(s\) gives the same common spectator lower, namely
+\(s^2/2+(G_{F_2}(2s)+G_{F_3}(2s)-G_{F_1}(2s))/4\).
+Thus the anchored drive can also add
+\[
+E_{\rm pre}
+ = \int_0^\ell s^2 w_1(s)(\varphi_a(s)-W_\eta)\,ds ,
+\]
+accompanied by the signed row demand equal to the pushforward of
+\(s^2w_1(s)(\varphi_a(s)-W_\eta)1_{[0,\ell]}ds\) by \(s\mapsto2s\)
+for the core and its negative for each spectator. This uses a part
+of the angular layer that ST10 discarded. The ideal added pressure
+on the fixture is about \(2.67\cdot10^{-6}\) in floating-point
+quadrature. With the present reserve, bounding the additional
+simultaneous core debit spoils the tested margin. The directed
+replay omits this term completely.

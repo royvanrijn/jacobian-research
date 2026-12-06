@@ -322,6 +322,31 @@ chord surplus \(1.0777\cdot10^{-5}\) throughout \([.892,.920]\).
 
 [Exact input for the width-cost comparison](three_cell_d900_direct_shape_north_0920.json.xz)
 
+## Completing the lower axial strip \([.065,.072]\)
+
+The same comparison also covers the entire northern positive-low slab
+\(.065\le s\le.072\), with both angular halfspaces and all observer
+projections. Both passes of the shape guard and all of the projected
+moment bounds use the original radial step grid. The terminal negative
+form uses a new common trial direction on a refinement of that grid.
+The higher-harmonic trial field is lifted by copying its value into
+every subinterval of its original support. Its continuum linear
+functional and quadratic form are thereby preserved.
+
+The final support evaluates the full pointwise width cost and all
+linear observations on the same law. It uses width order 228 and radial
+order 208, with the same signed curvature estimates and positive polar
+tail control as the preceding slab. On the shared guard the directed
+gain upper is below \(-.000620\) at .920. Together with the first-pass
+comparison this gives a strict deficit of \(.000300\) for the full
+slab. The same-profile chord with the left reserve \(.000607\) gives
+strict comparison throughout \([.892,.920]\). Joining the two slabs
+extends the northern rectangle comparison to every \(s\ge.065\).
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_direct_shape_north_0920.py --lower-strip
+
+[Exact input for the lower axial strip](three_cell_d900_direct_shape_north_lower_0920.json.xz)
+
 ## Bounded check of the actual aligned objective at .950
 
 The [polar objective evaluator](scan_three_cell_aligned_arc_objective.py)

@@ -27074,6 +27074,76 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Retain the complete common width cost and one necessary shape-and-moment guard in every radial and angular support. Keep the higher-mode negative Dirichlet tangent on the same width law. Directed support and exact roof vertices give the terminal bound, and the .892 reserve and same-profile chord give the whole band.
 
+### PIS-THREE-CELL-D900-NORTHERN-DIRECT-SHAPE-CAP-065-23-25
+
+[The northern D900 cap down to axial height .065](plurality-stability/THREE_CELL_D900_SIGNED_MIDDLE_0920.md)
+
+**Exact scope:** In the northern positive-low first rectangle, the entire added axial strip .065<=s<=.072 is suboptimal throughout [.892,.920], including both angular halves and every observer projection. The preceding cap completes this northern region for all s>=.065.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Retain the common shape guard in every radial and angular support, with a sign-correct re-centering of the higher-mode remainder. The test only needs to exclude gains at least -3/10000. It joins the established .892 reserve to the new terminal rate with the fixed-profile chord.
+
+### PIS-THREE-CELL-AP7-TILTED-LOWER-BAND-223-250-23-25
+
+[Two tilted AP7 halfspaces throughout \[.892,.920\]](plurality-stability/THREE_CELL_RADIAL_MINIMUM_PRESSURE.md)
+
+**Exact scope:** Every balanced width profile with a fixed .950 AP7 maximum coordinate at least .1865 or half its maximum minus its minimum at least .211 has aligned-arc and actual deficit greater than 3/10000 throughout [.892,.920]. Exact balanced laws attain the new hypotheses outside preceding complementary scope tests.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Replay the directed simultaneous radial flow capacities with the corresponding two label prices. The exact negative-tilt scope witness satisfies the strict earlier positive, spread, purity and annular constraints; its AP7 tilt enters the new halfspace.
+
+### PIS-THREE-CELL-D900-CENTRAL-COMMON-RESIDUAL-BRIDGES-23-25
+
+[Common-residual bridges between D900 central price regions](plurality-stability/THREE_CELL_D900_CENTRAL_RECENTERED_PRICE_0920.md)
+
+**Exact scope:** On the common central first rectangle, every balanced width law in the three new fixed ellipsoids or in either of the two continuous families of blended ellipsoids is strictly suboptimal throughout [.892,.920]. Both bridges cover exact attained heads outside all five single-price regions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Combine the same positive radial and angular recentering residual across endpoint prices. Its variance identity subtracts the directed separation of the two templates for every convex parameter. Full directed endpoint price, separation, attained head and fixed-profile chord checks certify the exact region.
+
+### PIS-THREE-CELL-ANGULAR-EQUAL-WIDTH-RESERVOIR-FIXTURE-995
+
+[Ordinary colorings of the .995 aligned-arc fixture are strictly suboptimal](plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md)
+
+**Exact scope:** At rho=199/200, every ordinary measurable planar three-cell partition with the exact balanced 158-annulus equal-pair width law is strictly suboptimal by more than 483/10^9. The conclusion covers all angular assignments to the stated law.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Reserve equal-width radial pairs through positive angular polarization, charge the signed simultaneous shape demand with per-row prefix comparisons, and retain the common two-direction first-mode Gram constraint. A complete 882-row directed sum exceeds the interval upper certificate for aligned gain of the same law.
+
+### PIS-THREE-CELL-RADIAL-SPECTATOR-CONCENTRATION-THROUGH-39-40
+
+[Radial concentration excludes nearly radial cells through .975](plurality-stability/THREE_CELL_RADIAL_SPECTATOR_CONCENTRATION.md)
+
+**Exact scope:** Every balanced planar partition, and every independently aligned width profile, has simplex stability deficit greater than 1/2500 on [.892,.950] if some label satisfies integral p_i(1-p_i)<=7/2000. For impurity at most 1/500 the conclusion continues throughout [.950,.975]. This covers all partitions with a radial label throughout [.892,.975].
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Separate two sharp Gaussian halfspace bounds from one scalar radial score. The exact radial isoperimetric profile gives an integrated rearrangement inequality for every radial resolvent. Six directed spline supersolutions bound the scalar energy at nine endpoints. The fixed-profile convex comparison encloses every intermediate correlation.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

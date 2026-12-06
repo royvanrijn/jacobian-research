@@ -42971,7 +42971,7 @@
           "verification_note": "Use the positive and negative capacity flows simultaneously in a common width-triangle pressure. Both radial cut costs share the same Borell excess budget. The directed checker verifies the budget monotonicity and twenty-two adjacent rate slabs and evaluates the attained head.",
           "state": "proved",
           "checker": "plurality-stability/check_three_cell_ap7_spread_pressure.py",
-          "artifact_hash": "sha256:aa93bf57ff073b970b66cf8315d86acfa1d87d97c003a7b0600967925977ee08",
+          "artifact_hash": "sha256:db8cd6903b8f8baf97bb2f1eda7beaf3efdb4d8398d55dc5404de68f65701f51",
           "evidence": [
             "plurality-stability/three_cell_ap7_spread_pressure.json",
             "plurality-stability/three_cell_radial_minimum_pressure.json",
@@ -43003,7 +43003,7 @@
           "verification_note": "Retain the complete common width cost and one necessary shape-and-moment guard in every radial and angular support. Keep the higher-mode negative Dirichlet tangent on the same width law. Directed support and exact roof vertices give the terminal bound, and the .892 reserve and same-profile chord give the whole band.",
           "state": "proved",
           "checker": "plurality-stability/check_three_cell_d900_direct_shape_north_0920.py",
-          "artifact_hash": "sha256:5e7241d76fbf452dcb1262e1ee183d17805d04fb788770487b771b6fb8ea50fd",
+          "artifact_hash": "sha256:a5d30036215d0a55b79842089dc6e398e3a0c97d541a81f4e95610a25fbf5e11",
           "evidence": [
             "plurality-stability/three_cell_d900_direct_shape_north_0920.json.xz",
             "plurality-stability/check_three_cell_d900_joint_observer_support.py",
@@ -43025,6 +43025,173 @@
               "sense": "upper",
               "expression": "-3/10000",
               "domain": "Inherited northern positive-low first rectangle, .072<=s<=.082 and both angular halves."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-NORTHERN-DIRECT-SHAPE-CAP-065-23-25",
+          "title": "The northern D900 cap down to axial height .065",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_SIGNED_MIDDLE_0920.md",
+          "scope": "In the northern positive-low first rectangle, the entire added axial strip .065<=s<=.072 is suboptimal throughout [.892,.920], including both angular halves and every observer projection. The preceding cap completes this northern region for all s>=.065.",
+          "verification_note": "Retain the common shape guard in every radial and angular support, with a sign-correct re-centering of the higher-mode remainder. The test only needs to exclude gains at least -3/10000. It joins the established .892 reserve to the new terminal rate with the fixed-profile chord.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_direct_shape_north_0920.py",
+          "artifact_hash": "sha256:a5d30036215d0a55b79842089dc6e398e3a0c97d541a81f4e95610a25fbf5e11",
+          "evidence": [
+            "plurality-stability/three_cell_d900_direct_shape_north_lower_0920.json.xz",
+            "plurality-stability/three_cell_d900_direct_shape_north_0920.json.xz",
+            "plurality-stability/check_three_cell_d900_joint_observer_support.py",
+            "plurality-stability/three_cell_d900_middle_signed_roof_proposal_0920.json.xz",
+            "plurality-stability/check_three_cell_exact_signed_angular_completion.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_direct_shape_north_0920.py --lower-strip"
+          ],
+          "bounds": [
+            {
+              "quantity": "Aligned-arc gain upper at .920 on the complete added northern strip",
+              "sense": "upper",
+              "expression": "-3/10000",
+              "domain": "Northern positive-low first rectangle, .065<=s<=.072 and both angular halves."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-AP7-TILTED-LOWER-BAND-223-250-23-25",
+          "title": "Two tilted AP7 halfspaces throughout [.892,.920]",
+          "canonical_source": "plurality-stability/THREE_CELL_RADIAL_MINIMUM_PRESSURE.md",
+          "scope": "Every balanced width profile with a fixed .950 AP7 maximum coordinate at least .1865 or half its maximum minus its minimum at least .211 has aligned-arc and actual deficit greater than 3/10000 throughout [.892,.920]. Exact balanced laws attain the new hypotheses outside preceding complementary scope tests.",
+          "verification_note": "Replay the directed simultaneous radial flow capacities with the corresponding two label prices. The exact negative-tilt scope witness satisfies the strict earlier positive, spread, purity and annular constraints; its AP7 tilt enters the new halfspace.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_ap7_spread_pressure.py",
+          "artifact_hash": "sha256:db8cd6903b8f8baf97bb2f1eda7beaf3efdb4d8398d55dc5404de68f65701f51",
+          "evidence": [
+            "plurality-stability/three_cell_ap7_tilted_pressure.json",
+            "plurality-stability/three_cell_ap7_spread_pressure.json",
+            "plurality-stability/three_cell_radial_minimum_pressure.json",
+            "plurality-stability/check_three_cell_radial_minimum_pressure.py",
+            "plurality-stability/three_cell_d900_binary_annulus_wider_band.json.xz"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_ap7_spread_pressure.py --tilted-lower-band"
+          ],
+          "bounds": [
+            {
+              "quantity": "Uniform aligned-arc deficit in either new fixed AP7 halfspace",
+              "sense": "lower",
+              "expression": "3/10000",
+              "domain": "Every balanced width profile satisfying either stated tilted guard throughout [.892,.920]."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-CENTRAL-COMMON-RESIDUAL-BRIDGES-23-25",
+          "title": "Common-residual bridges between D900 central price regions",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_CENTRAL_RECENTERED_PRICE_0920.md",
+          "scope": "On the common central first rectangle, every balanced width law in the three new fixed ellipsoids or in either of the two continuous families of blended ellipsoids is strictly suboptimal throughout [.892,.920]. Both bridges cover exact attained heads outside all five single-price regions.",
+          "verification_note": "Combine the same positive radial and angular recentering residual across endpoint prices. Its variance identity subtracts the directed separation of the two templates for every convex parameter. Full directed endpoint price, separation, attained head and fixed-profile chord checks certify the exact region.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_central_price_bridges_0920.py",
+          "artifact_hash": "sha256:0358154355ca7c5561424d990fdc12d0e82d29482b7433c23fc7f2b876d9f2f3",
+          "evidence": [
+            "plurality-stability/three_cell_d900_central_price_bridges_0920.json.xz",
+            "plurality-stability/check_three_cell_d900_central_recentered_price_0920.py",
+            "plurality-stability/three_cell_d900_central_recentered_price_0920.json.xz",
+            "plurality-stability/three_cell_d900_central_middle_west_0920.json.xz"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_central_price_bridges_0920.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Aligned-arc deficit at .920 in the complete certified central price and bridge regions",
+              "sense": "lower",
+              "expression": "23/100000",
+              "domain": "Every balanced width profile in the stated central first rectangle and the three ellipsoids or two whole bridge families."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-ANGULAR-EQUAL-WIDTH-RESERVOIR-FIXTURE-995",
+          "title": "Ordinary colorings of the .995 aligned-arc fixture are strictly suboptimal",
+          "canonical_source": "plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md",
+          "scope": "At rho=199/200, every ordinary measurable planar three-cell partition with the exact balanced 158-annulus equal-pair width law is strictly suboptimal by more than 483/10^9. The conclusion covers all angular assignments to the stated law.",
+          "verification_note": "Reserve equal-width radial pairs through positive angular polarization, charge the signed simultaneous shape demand with per-row prefix comparisons, and retain the common two-direction first-mode Gram constraint. A complete 882-row directed sum exceeds the interval upper certificate for aligned gain of the same law.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_equal_width_reserve_995.py",
+          "artifact_hash": "sha256:8ceebd316607da7ba2d9ebc4dece4a4b61dcd719511fa85eaa94c7c22588d85b",
+          "evidence": [
+            "plurality-stability/three_cell_equal_width_reserve_995.json",
+            "plurality-stability/three_cell_equal_width_reserve_primitives.py",
+            "plurality-stability/three_cell_signed_two_mode_no_go_995.json",
+            "plurality-stability/check_three_cell_aligned_gain_upper_995.py",
+            "plurality-stability/check_three_cell_box_shape_transport_995.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_equal_width_reserve_995.py --angles 192 --jobs 10"
+          ],
+          "bounds": [
+            {
+              "quantity": "Gaussian stability deficit relative to simplex",
+              "sense": "lower",
+              "expression": "483/1000000000",
+              "domain": "All ordinary angular assignments of the exact 158-annulus balanced radial-width law, rho=199/200."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-RADIAL-SPECTATOR-CONCENTRATION-THROUGH-39-40",
+          "title": "Radial concentration excludes nearly radial cells through .975",
+          "canonical_source": "plurality-stability/THREE_CELL_RADIAL_SPECTATOR_CONCENTRATION.md",
+          "scope": "Every balanced planar partition, and every independently aligned width profile, has simplex stability deficit greater than 1/2500 on [.892,.950] if some label satisfies integral p_i(1-p_i)<=7/2000. For impurity at most 1/500 the conclusion continues throughout [.950,.975]. This covers all partitions with a radial label throughout [.892,.975].",
+          "verification_note": "Separate two sharp Gaussian halfspace bounds from one scalar radial score. The exact radial isoperimetric profile gives an integrated rearrangement inequality for every radial resolvent. Six directed spline supersolutions bound the scalar energy at nine endpoints. The fixed-profile convex comparison encloses every intermediate correlation.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_radial_spectator_concentration.py",
+          "artifact_hash": "sha256:9604b99128a0bca3870bf2922e2617b439a0a8dea2131dc6131c525ecd8b5de6",
+          "evidence": [
+            "plurality-stability/check_three_cell_d900_binary_cap.py",
+            "plurality-stability/check_three_cell_d900_binary_annulus_wider_band.py",
+            "plurality-stability/check_three_cell_radial_angular_prices.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_radial_spectator_concentration.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Simplex stability deficit with a nearly radial cell",
+              "sense": "lower",
+              "expression": "1/2500",
+              "domain": "[.892,.950] if M_i<=7/2000 for any label, and [.950,.975] if M_i<=1/500."
             }
           ]
         }
@@ -361859,7 +362026,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_RADIAL_MINIMUM_PRESSURE.md",
-            "sha256": "552230bc98d12d580a1927b2118d2dee7ef32cb3689a906129ffc1e4723517f1",
+            "sha256": "1fd8baf06ea55ab1e6c0a67067f0f4f627afd42f6c74833815173294e9679df4",
             "locator": "Radial cut budget, continuous flow witnesses and sharp pairwise concave envelope"
           },
           {
@@ -367254,7 +367421,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_RADIAL_MINIMUM_PRESSURE.md",
-            "sha256": "552230bc98d12d580a1927b2118d2dee7ef32cb3689a906129ffc1e4723517f1",
+            "sha256": "1fd8baf06ea55ab1e6c0a67067f0f4f627afd42f6c74833815173294e9679df4",
             "locator": "Radial cut budget, continuous flow witnesses and sharp pairwise concave envelope"
           },
           {
@@ -603672,7 +603839,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_RADIAL_MINIMUM_PRESSURE.md",
-          "sha256": "552230bc98d12d580a1927b2118d2dee7ef32cb3689a906129ffc1e4723517f1",
+          "sha256": "1fd8baf06ea55ab1e6c0a67067f0f4f627afd42f6c74833815173294e9679df4",
           "locator": "Radial cut budget, continuous flow witnesses and sharp pairwise concave envelope"
         }
       },
@@ -607448,7 +607615,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_SIGNED_MIDDLE_0920.md",
-          "sha256": "20956dd0c80d1065d5d03a490e4e308325e6c3b68e58191a4f0cb6d5f449e6f7",
+          "sha256": "7198019d27dd15bbccddf888b20399f99ce13534b0482a590a0f509fd3aefc9c",
           "locator": "Full residual tangent, exact angular roofs and three-pass terminal replay"
         }
       },
@@ -607498,7 +607665,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_SIGNED_MIDDLE_0920.md",
-          "sha256": "20956dd0c80d1065d5d03a490e4e308325e6c3b68e58191a4f0cb6d5f449e6f7",
+          "sha256": "7198019d27dd15bbccddf888b20399f99ce13534b0482a590a0f509fd3aefc9c",
           "locator": "Complete adjacent caps with conditioned angular roofs"
         }
       },
@@ -607563,7 +607730,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_CENTRAL_RECENTERED_PRICE_0920.md",
-          "sha256": "4f9a05fbe9afa6c983eb5bbca5cf90db70011f366946d8fd6b8b29fb4ace537a",
+          "sha256": "fa827a508427c4e7fae8215abf0e7d8c1ec1afc295585ff388613239ca18e51d",
           "locator": "Fresh pointwise price, full head ellipsoid and same-profile correlation join"
         }
       },
@@ -607580,7 +607747,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_CENTRAL_RECENTERED_PRICE_0920.md",
-          "sha256": "4f9a05fbe9afa6c983eb5bbca5cf90db70011f366946d8fd6b8b29fb4ace537a",
+          "sha256": "fa827a508427c4e7fae8215abf0e7d8c1ec1afc295585ff388613239ca18e51d",
           "locator": "Fresh pointwise price, complete shifted ellipsoid, and attained heads"
         }
       },
@@ -607597,7 +607764,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_SIGNED_MIDDLE_0920.md",
-          "sha256": "20956dd0c80d1065d5d03a490e4e308325e6c3b68e58191a4f0cb6d5f449e6f7",
+          "sha256": "7198019d27dd15bbccddf888b20399f99ce13534b0482a590a0f509fd3aefc9c",
           "locator": "Conditional angular supports at axial height .082"
         }
       },
@@ -607630,7 +607797,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md",
-          "sha256": "02f113dc65ca0614594cf4c89548a8b73b3233867e34bd43b4b513c667b28e76",
+          "sha256": "6dcf4452f207b57e838cd472500fce926c13cd26548278436031668f735a19bd",
           "locator": "BS1–BS3, directed .995 comparison and the enlarged signed extraction obstruction"
         }
       },
@@ -607677,7 +607844,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_CENTRAL_RECENTERED_PRICE_0920.md",
-          "sha256": "4f9a05fbe9afa6c983eb5bbca5cf90db70011f366946d8fd6b8b29fb4ace537a",
+          "sha256": "fa827a508427c4e7fae8215abf0e7d8c1ec1afc295585ff388613239ca18e51d",
           "locator": "A second complete ellipsoid with exact overlap and extension witnesses"
         }
       },
@@ -607692,7 +607859,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md",
-          "sha256": "02f113dc65ca0614594cf4c89548a8b73b3233867e34bd43b4b513c667b28e76",
+          "sha256": "6dcf4452f207b57e838cd472500fce926c13cd26548278436031668f735a19bd",
           "locator": "ST1–ST10, directed first-mode ceiling and exact joint early anchor"
         }
       },
@@ -607738,7 +607905,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_RADIAL_MINIMUM_PRESSURE.md",
-          "sha256": "552230bc98d12d580a1927b2118d2dee7ef32cb3689a906129ffc1e4723517f1",
+          "sha256": "1fd8baf06ea55ab1e6c0a67067f0f4f627afd42f6c74833815173294e9679df4",
           "locator": "A fixed positive AP7 halfspace through .970"
         }
       },
@@ -607753,7 +607920,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md",
-          "sha256": "02f113dc65ca0614594cf4c89548a8b73b3233867e34bd43b4b513c667b28e76",
+          "sha256": "6dcf4452f207b57e838cd472500fce926c13cd26548278436031668f735a19bd",
           "locator": "ST11–ST14 and the directed upper on the balanced .995 fixture"
         }
       },
@@ -607768,7 +607935,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_RADIAL_MINIMUM_PRESSURE.md",
-          "sha256": "552230bc98d12d580a1927b2118d2dee7ef32cb3689a906129ffc1e4723517f1",
+          "sha256": "1fd8baf06ea55ab1e6c0a67067f0f4f627afd42f6c74833815173294e9679df4",
           "locator": "A joint AP7 spread comparison"
         }
       },
@@ -607784,8 +607951,84 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_SIGNED_MIDDLE_0920.md",
-          "sha256": "20956dd0c80d1065d5d03a490e4e308325e6c3b68e58191a4f0cb6d5f449e6f7",
+          "sha256": "7198019d27dd15bbccddf888b20399f99ce13534b0482a590a0f509fd3aefc9c",
           "locator": "Retaining the joint width cost at axial height .072"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-NORTHERN-DIRECT-SHAPE-CAP-065-23-25",
+        "premises": [
+          "PIS-THREE-CELL-D900-NORTHERN-DIRECT-SHAPE-CAP-072-23-25",
+          "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-NORTHERN-DIRECT-SHAPE-CAP-065-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_SIGNED_MIDDLE_0920.md",
+          "sha256": "7198019d27dd15bbccddf888b20399f99ce13534b0482a590a0f509fd3aefc9c",
+          "locator": "Completing the lower axial strip .065 to .072"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-AP7-TILTED-LOWER-BAND-223-250-23-25",
+        "premises": [
+          "PIS-THREE-CELL-AP7-JOINT-SPREAD-BAND-223-250-97-100",
+          "PIS-THREE-CELL-AP7-POSITIVE-FIXED-HALFSPACE-THROUGH-97-100",
+          "PIS-THREE-CELL-D900-ANNULUS-WIDER-FIXED-HEAD-THROUGH-39-40"
+        ],
+        "conclusion": "PIS-THREE-CELL-AP7-TILTED-LOWER-BAND-223-250-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_RADIAL_MINIMUM_PRESSURE.md",
+          "sha256": "1fd8baf06ea55ab1e6c0a67067f0f4f627afd42f6c74833815173294e9679df4",
+          "locator": "Two tilted AP7 halfspaces below .920"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-CENTRAL-COMMON-RESIDUAL-BRIDGES-23-25",
+        "premises": [
+          "PIS-THREE-CELL-D900-CENTRAL-MIDDLE-WEST-ELLIPSOID-23-25",
+          "PIS-THREE-CELL-D900-CENTRAL-RECENTERED-SHIFTED-ELLIPSOID-23-25",
+          "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-CENTRAL-COMMON-RESIDUAL-BRIDGES-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_CENTRAL_RECENTERED_PRICE_0920.md",
+          "sha256": "fa827a508427c4e7fae8215abf0e7d8c1ec1afc295585ff388613239ca18e51d",
+          "locator": "Combining central prices with their common residual"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-ANGULAR-EQUAL-WIDTH-RESERVOIR-FIXTURE-995",
+        "premises": [
+          "PIS-THREE-CELL-ANGULAR-EQUAL-WIDTH-RESERVOIR-AND-ALIGNED-UPPER-995",
+          "PIS-THREE-CELL-BOX-SHAPE-SPECTATOR-TRANSPORT-995"
+        ],
+        "conclusion": "PIS-THREE-CELL-ANGULAR-EQUAL-WIDTH-RESERVOIR-FIXTURE-995",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md",
+          "sha256": "6dcf4452f207b57e838cd472500fce926c13cd26548278436031668f735a19bd",
+          "locator": "ST15 and its 882-row directed certificate"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-RADIAL-SPECTATOR-CONCENTRATION-THROUGH-39-40",
+        "premises": [
+          "PIS-THREE-CELL-D900-ANNULUS-WIDER-FIXED-HEAD-THROUGH-39-40"
+        ],
+        "conclusion": "PIS-THREE-CELL-RADIAL-SPECTATOR-CONCENTRATION-THROUGH-39-40",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_RADIAL_SPECTATOR_CONCENTRATION.md",
+          "sha256": "7c6c1a7f26900e9e10e9470aa0a96373ec7bcd7a9724b187b421ffb55b1e7ee2",
+          "locator": "SC1–SC6 and directed polynomial supersolutions"
         }
       }
     ],
@@ -698919,6 +699162,14 @@
                 "EXT-PIS-BORELL-TWO-SET-GAUSSIAN-COMPARISON",
                 "PIS-THREE-CELL-INTEGER-TRANSFER-ROTATION-RECURRENCE"
               ]
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_RADIAL_SPECTATOR_CONCENTRATION.md",
+              "locator": "SC2, separate comparison of two individual labels",
+              "role": "mathematical_input",
+              "nodes": [
+                "PIS-THREE-CELL-RADIAL-SPECTATOR-CONCENTRATION-THROUGH-39-40"
+              ]
             }
           ]
         },
@@ -701876,6 +702127,30 @@
               "locator": "Obstruction to independent auxiliary shifts",
               "role": "context",
               "application_locator": "Theorem 2.3 and Appendix"
+            }
+          ]
+        },
+        {
+          "id": "REF-PIS-ALVINO-TROMBETTI-LIONS-SCHWARZ-1990",
+          "title": "Comparison results for elliptic and parabolic equations via Schwarz symmetrization",
+          "citation": "A. Alvino, G. Trombetti and P.-L. Lions, Annales de l’Institut Henri Poincaré C 7 (1990), 37–65.",
+          "urls": [
+            "https://www.numdam.org/item/AIHPC_1990__7_2_37_0/"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "verification": "source_read",
+          "title_status": "source_title",
+          "verification_basis": "Read the statement of Theorem 1 and the level-set proof method in Section 3, including Remark 2 on integrated concentrations. Its Dirichlet theorem does not supply the radial Gaussian result. The note proves the needed comparison directly for the radial form with zero endpoint flux.",
+          "uses": [
+            {
+              "path": "plurality-stability/THREE_CELL_RADIAL_SPECTATOR_CONCENTRATION.md",
+              "locator": "SC5 and the level-set comparison",
+              "role": "context",
+              "nodes": [
+                "PIS-THREE-CELL-RADIAL-SPECTATOR-CONCENTRATION-THROUGH-39-40"
+              ]
             }
           ]
         }
@@ -972552,7 +972827,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_RADIAL_MINIMUM_PRESSURE.md",
-          "sha256": "552230bc98d12d580a1927b2118d2dee7ef32cb3689a906129ffc1e4723517f1",
+          "sha256": "1fd8baf06ea55ab1e6c0a67067f0f4f627afd42f6c74833815173294e9679df4",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-CONTINUUM-RADIAL-CUT-PRESSURE-095"
@@ -981155,7 +981430,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_D900_SIGNED_MIDDLE_0920.md",
-          "sha256": "20956dd0c80d1065d5d03a490e4e308325e6c3b68e58191a4f0cb6d5f449e6f7",
+          "sha256": "7198019d27dd15bbccddf888b20399f99ce13534b0482a590a0f509fd3aefc9c",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-D900-FULL-SIGNED-MIDDLE-CAP-23-25"
@@ -981370,7 +981645,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_D900_CENTRAL_RECENTERED_PRICE_0920.md",
-          "sha256": "4f9a05fbe9afa6c983eb5bbca5cf90db70011f366946d8fd6b8b29fb4ace537a",
+          "sha256": "fa827a508427c4e7fae8215abf0e7d8c1ec1afc295585ff388613239ca18e51d",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-D900-CENTRAL-RECENTERED-HEAD-ELLIPSOID-23-25"
@@ -981433,7 +981708,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md",
-          "sha256": "02f113dc65ca0614594cf4c89548a8b73b3233867e34bd43b4b513c667b28e76",
+          "sha256": "6dcf4452f207b57e838cd472500fce926c13cd26548278436031668f735a19bd",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-BOX-SHAPE-SIGNED-ANGULAR-EXTRACTION-995"
@@ -981727,7 +982002,7 @@
         },
         {
           "path": "plurality-stability/check_three_cell_ap7_spread_pressure.py",
-          "sha256": "aa93bf57ff073b970b66cf8315d86acfa1d87d97c003a7b0600967925977ee08",
+          "sha256": "db8cd6903b8f8baf97bb2f1eda7beaf3efdb4d8398d55dc5404de68f65701f51",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-AP7-JOINT-SPREAD-BAND-223-250-97-100"
@@ -981764,7 +982039,7 @@
         },
         {
           "path": "plurality-stability/check_three_cell_d900_direct_shape_north_0920.py",
-          "sha256": "5e7241d76fbf452dcb1262e1ee183d17805d04fb788770487b771b6fb8ea50fd",
+          "sha256": "a5d30036215d0a55b79842089dc6e398e3a0c97d541a81f4e95610a25fbf5e11",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-D900-NORTHERN-DIRECT-SHAPE-CAP-072-23-25"
@@ -981836,6 +982111,169 @@
           ],
           "statements": [],
           "explanation": "Retaining the joint width cost at axial height .072"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_RADIAL_SPECTATOR_CONCENTRATION.md",
+          "sha256": "7c6c1a7f26900e9e10e9470aa0a96373ec7bcd7a9724b187b421ffb55b1e7ee2",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-RADIAL-SPECTATOR-CONCENTRATION-THROUGH-39-40"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-ANNULUS-WIDER-FIXED-HEAD-THROUGH-39-40"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "SC1–SC6 and directed polynomial supersolutions"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_central_price_bridges_0920.py",
+          "sha256": "0358154355ca7c5561424d990fdc12d0e82d29482b7433c23fc7f2b876d9f2f3",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-CENTRAL-COMMON-RESIDUAL-BRIDGES-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-CENTRAL-MIDDLE-WEST-ELLIPSOID-23-25",
+            "PIS-THREE-CELL-D900-CENTRAL-RECENTERED-SHIFTED-ELLIPSOID-23-25",
+            "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Combining central prices with their common residual"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_equal_width_reserve_995.py",
+          "sha256": "8ceebd316607da7ba2d9ebc4dece4a4b61dcd719511fa85eaa94c7c22588d85b",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-ANGULAR-EQUAL-WIDTH-RESERVOIR-FIXTURE-995"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-ANGULAR-EQUAL-WIDTH-RESERVOIR-AND-ALIGNED-UPPER-995",
+            "PIS-THREE-CELL-BOX-SHAPE-SPECTATOR-TRANSPORT-995"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "ST15 and its 882-row directed certificate"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_radial_spectator_concentration.py",
+          "sha256": "9604b99128a0bca3870bf2922e2617b439a0a8dea2131dc6131c525ecd8b5de6",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-RADIAL-SPECTATOR-CONCENTRATION-THROUGH-39-40"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-ANNULUS-WIDER-FIXED-HEAD-THROUGH-39-40"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "SC1–SC6 and directed polynomial supersolutions"
+        },
+        {
+          "path": "plurality-stability/three_cell_ap7_tilted_pressure.json",
+          "sha256": "be425b2b44fb751c6c4ce31273322775b4611564ac267b9654803c80cb3f008b",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-AP7-TILTED-LOWER-BAND-223-250-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-AP7-JOINT-SPREAD-BAND-223-250-97-100",
+            "PIS-THREE-CELL-AP7-POSITIVE-FIXED-HALFSPACE-THROUGH-97-100",
+            "PIS-THREE-CELL-D900-ANNULUS-WIDER-FIXED-HEAD-THROUGH-39-40"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Two tilted AP7 halfspaces below .920"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_central_price_bridges_0920.json.xz",
+          "sha256": "949c1edf8be446da63b22153a8e19ac03fdf2cb0b7aff77d91c178639bf48a11",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-CENTRAL-COMMON-RESIDUAL-BRIDGES-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-CENTRAL-MIDDLE-WEST-ELLIPSOID-23-25",
+            "PIS-THREE-CELL-D900-CENTRAL-RECENTERED-SHIFTED-ELLIPSOID-23-25",
+            "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Combining central prices with their common residual"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_direct_shape_north_lower_0920.json.xz",
+          "sha256": "7807906b15e12968397ed8a73590810015ba7995268ad2ed153278091d635a8e",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-NORTHERN-DIRECT-SHAPE-CAP-065-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-NORTHERN-DIRECT-SHAPE-CAP-072-23-25",
+            "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Completing the lower axial strip .065 to .072"
+        },
+        {
+          "path": "plurality-stability/three_cell_equal_width_reserve_995.json",
+          "sha256": "e0132be48606478ef4d4abaa9eb9fcfeb883e43ed2efc0311f51827258fb8625",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-ANGULAR-EQUAL-WIDTH-RESERVOIR-FIXTURE-995"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-ANGULAR-EQUAL-WIDTH-RESERVOIR-AND-ALIGNED-UPPER-995",
+            "PIS-THREE-CELL-BOX-SHAPE-SPECTATOR-TRANSPORT-995"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "ST15 and its 882-row directed certificate"
+        },
+        {
+          "path": "plurality-stability/three_cell_equal_width_reserve_primitives.py",
+          "sha256": "541a1cadd759d553b45c36b281c63416f611715b6c8bf8b268855900be8419ce",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-ANGULAR-EQUAL-WIDTH-RESERVOIR-FIXTURE-995"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-ANGULAR-EQUAL-WIDTH-RESERVOIR-AND-ALIGNED-UPPER-995",
+            "PIS-THREE-CELL-BOX-SHAPE-SPECTATOR-TRANSPORT-995"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "ST15 and its 882-row directed certificate"
         }
       ]
     },
