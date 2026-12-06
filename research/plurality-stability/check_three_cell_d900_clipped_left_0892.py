@@ -60,6 +60,21 @@ def main():
         surplus=verify_d900_piecewise_chord(Q(minimum),Q(".000900"))
         assert surplus>Q(".00000924")
         print("join if .920 deficit is .000900, normalized surplus",float(surplus),flush=True)
+        subregions=(
+            ("lower y1",(((0,1),".114"),),".0010090",".000200"),
+            ("lower x1 and upper y1",(((1,0),".209"),((0,-1),"-.124")),".0003919",".000500"),
+        )
+        for name,cuts,left,right in subregions:
+            leaves=[]
+            for path,k,polygon in relevant:
+                for direction,c in cuts:
+                    polygon=clip(polygon,direction,Q(c)) if polygon else ()
+                if polygon:
+                    leaves.append(upper(k,polygon))
+            assert leaves and max(leaves)<-Q(left)
+            joined=verify_d900_piecewise_chord(Q(left),Q(right))
+            print(name,"left reserve",left,"right requirement",right,
+                  "normalized surplus",float(joined),flush=True)
 
 if __name__=="__main__":
     main()

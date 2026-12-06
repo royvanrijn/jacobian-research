@@ -183,3 +183,31 @@ endpoints must bound the same width profile.
 The [complete negative-ray comparison](THREE_CELL_D900_NEGATIVE_RAY_COMPLETE_0920.md)
 uses this join on the full physical half-space \(x_2\le0\) in
 the ray first rectangle.
+
+The same clipping calculation improves the join on two subregions
+of the ray first rectangle. These conditions concern the .920
+physical first head and are independent of every higher head coordinate.
+
+| First-head restriction | Verified left reserve at .892 | Sufficient right reserve at .920 |
+| --- | ---: | ---: |
+| \(y_1\le.114\) | .0010090 | .000200 |
+| \(x_1\le.209,\ y_1\ge.124\) | .0003919 | .000500 |
+
+For each row, maximize the original .892 prices over the additional
+clipped polygons and use the same verified piecewise curvature
+chord. The right reserve in the last column is an endpoint hypothesis.
+
+The [complete upper positive-ray comparison](THREE_CELL_D900_POSITIVE_RAY_HIGH_0920.md)
+uses the whole-ray left reserve on \(x_2\ge0,\ y_2\ge.14\).
+
+Within this ray first rectangle, the remaining physical condition is
+\[
+  x_2>0,\qquad y_2<.14,\qquad y_2-(5/9)x_2>-.230 .
+\]
+This follows by taking the union of the negative-ray and upper
+positive-ray comparisons with the first region of the recentered
+price table above.
+
+The [positive-ray corner comparison](THREE_CELL_D900_POSITIVE_CORNER_0920.md)
+closes two phase boxes and one phase ellipsoid in the low positive-ray slice,
+using the stronger clipped left reserve on the upper-left first-head corner.

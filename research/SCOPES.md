@@ -26430,6 +26430,62 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** The common fixed price and the inverse-Gram bound combine with a bank of unconditional Gaussian support planes. Exact rational conditional secant contractions cover 230 additional leaves and certified joint angular polygons cover the last three.
 
+### PIS-THREE-CELL-D900-RAY-LOCAL-LEFT-CHORD-0892-0920
+
+[Improved .892 left reserves and conditional joins on two D900 ray subrectangles](plurality-stability/THREE_CELL_D900_RECENTER_0920.md)
+
+**Exact scope:** Within the ray first physical rectangle, y1<=.114 gives a .892 deficit at least .0010090 and a sufficient .920 deficit .000200. The restrictions x1<=.209 and y1>=.124 give a .892 deficit at least .0003919 and a sufficient .920 deficit .000500.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Clip the established .892 atlas to each smaller polygon and replay its exact retained Gaussian price packets. The existing piecewise squared-rate curvature pays each stated conditional join.
+
+### PIS-THREE-CELL-D900-HIGH-POSITIVE-RAY-COMPLETE-BAND-23-25
+
+[Complete upper positive D900 ray comparison throughout \[.892,.920\]](plurality-stability/THREE_CELL_D900_POSITIVE_RAY_HIGH_0920.md)
+
+**Exact scope:** Every balanced measurable width profile with first head in [.208,.229] times [.106,.125], and signed second-head coordinates x2>=0 and y2>=.14 at .920, has strict aligned-arc deficit at every rate in [.892,.920]. All 451 final leaves of this physical head region are verified.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The common quadratic uses the improved angular rank bounds and six independent verified prices. Price blends and empty-leaf checks cover the first 63 leaves. A common bank of unconditional Gaussian supports and exact rational epigraph contractions cover 388 further leaves. Complete bisections and the same-profile chord check every endpoint and interval conclusion.
+
+### PIS-THREE-CELL-D900-POSITIVE-RAY-REPEATED-ANGULAR-PAIR-GUARDS
+
+[Repeated angular-pair constraints on two upper-positive-ray ancestors](plurality-stability/THREE_CELL_D900_POSITIVE_RAY_PAIR_CHAIN_0920.md)
+
+**Exact scope:** The closed positive-ray nodes 63 and 233, covering nine terminal boxes of the original tree, admit a strict .920 reserve .000900 and a same-profile join throughout [.892,.920].
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Reconstruct every preceding affine upper and retain the associated necessary halfspace of an adverse head. New pair projection polygons refine the bound on that set. Directed common Gaussian support and the piecewise chord complete the two ancestors.
+
+### PIS-THREE-CELL-D900-POSITIVE-LOW-RAY-CORNER-23-25
+
+[Low positive D900 ray, two phase boxes and an ellipsoid throughout \[.892,.920\]](plurality-stability/THREE_CELL_D900_POSITIVE_CORNER_0920.md)
+
+**Exact scope:** For every balanced measurable width profile with first head in [.208,.209] times [.124,.125], any of the two stated fourteen-dimensional boxes or the translated phase ellipsoid gives a strict aligned-arc deficit throughout [.892,.920].
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Directed Gaussian prices and inverse-Gram angular estimates bound the convex quadratic on both boxes. A Cauchy--Schwarz bound in the exact residual quadratic bounds the ellipsoid. Reuse the clipped .892 reserve and the same-profile squared-rate chord for the interval.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

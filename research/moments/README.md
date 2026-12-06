@@ -1888,6 +1888,10 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Joint angular projection envelopes certify eight negative-ray leaves | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_JOINT_ANGULAR_PAIR_ENVELOPES_0920.md) |
 | Grouped conditional supports and continuum price refits on the negative ray | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_RANK_RAY_LOCAL_0920.md) |
 | Complete negative D900 ray comparison throughout [.892,.920] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_NEGATIVE_RAY_COMPLETE_0920.md) |
+| Improved .892 left reserves and conditional joins on two D900 ray subrectangles | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_RECENTER_0920.md) |
+| Complete upper positive D900 ray comparison throughout [.892,.920] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_POSITIVE_RAY_HIGH_0920.md) |
+| Repeated angular-pair constraints on two upper-positive-ray ancestors | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_POSITIVE_RAY_PAIR_CHAIN_0920.md) |
+| Low positive D900 ray, two phase boxes and an ellipsoid throughout [.892,.920] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_POSITIVE_CORNER_0920.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

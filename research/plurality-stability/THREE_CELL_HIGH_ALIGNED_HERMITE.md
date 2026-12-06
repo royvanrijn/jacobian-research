@@ -611,6 +611,12 @@ direction is for the unmodified (AP4) upper quadratic. The sharper
 strict coercivity at D900 moment zero when that pressure vanishes.
 The exact aligned objective has separate positive witnesses at
 \(.9613\) and \(.963\) and requires angular compatibility in that range.
+Within the ray first rectangle \([.208,.229]\times[.106,.125]\),
+the full [negative second-head branch](THREE_CELL_D900_NEGATIVE_RAY_COMPLETE_0920.md)
+and [upper positive branch](THREE_CELL_D900_POSITIVE_RAY_HIGH_0920.md)
+now have same-profile comparison across \([.892,.920]\).
+Combined with the recentered oblique subset, the remaining ray
+conditions are \(x_2>0,\ y_2<.14,\ y_2-(5/9)x_2>-.230\).
 
 [Floating D900 transport](experiment_three_cell_d900_price_transport.py)
 · [Floating actual-objective search](experiment_three_cell_d900_actual_head.py)
