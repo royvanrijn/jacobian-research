@@ -456,3 +456,132 @@ For a common uniform box, \(\int P(V(w))=2L(4608/2527)/36\) on the
 guarded widths. This form is weaker than the continuous penalty
 there. It identifies an available inequality on the joint score
 moments without requiring reconstruction of a circular coloring.
+
+## A sharper opposite-transfer inequality with the exact overlap charge
+
+The opposite-transfer calculation has a scalar bound that can
+use the exact loss of nesting. Keep the notation \(a,b,u,v\)
+of (IP1), even when the widths of the two moving labels are
+too close for their reference scores to nest. Define
+\[
+ \Xi=\int [V_a(1-V_{Y_1})+V_b(1-V_{Y_2})],\qquad
+ C_0=C-\Xi .
+\]
+Then \(C_0\) is the sum of the two moving-label cross deficits,
+so \(C_0\ge0\). Also \(S=D_-+D_+\), \(W\) is the sum of the two
+spectator self deficits, and \(V+W=2A_3+V_0\) by polarization.
+
+For \(\tau>0\), put \(q_\tau(s)=s(1-(1+\tau)s)_+\) on \([0,1]\)
+and \(P_\tau=\int[q_\tau(V_u)+q_\tau(V_v)]\). The exact
+inequality is
+\[
+ K_0-2P_\tau-2\tau V_0-4\Xi
+    \ \le\ S+2W+4C_0+4\tau A_3 .                            \tag{IP11}
+\]
+To see this, subtract \(2C\) from \(au+bv\). The result is
+\(a(u-2v)+b(v-2u)-4ab\), with at most one positive linear term.
+If \(u\ge2v\) and \(u>0\), use \(u-2v\le(u-v)^2/u\) and
+\(a\le1-u\). Then
+\[
+ a(u-2v)-\tau(u-v)^2\le
+ \big((1-u)/u-\tau\big)_+(u-v)^2\le q_\tau(u).
+\]
+The case \(v\ge2u\) is obtained by exchange. When both forms
+are nonpositive the bound requires no correction. Integration
+therefore bounds \(\int(au+bv)\) by
+\(2C+\tau V+\int(q_\tau(u)+q_\tau(v))\).
+The function \(q_\tau(s)+(1+\tau)s^2=\max(s,(1+\tau)s^2)\)
+is convex, giving
+\(\int(q_\tau(u)+q_\tau(v))\le P_\tau+(1+\tau)W\).
+Finally \(S\ge K_0-2\int(au+bv)\) by the simplex identity in
+(IP2). Substitution gives (IP11). Consequently for unnormalized
+group masses \(m_-,m_+\), the angular loss on their union is
+at least
+\[
+ \min\!\left(\frac{m_-^2}{3},\frac{m_+^2}{3},
+             \frac{m_-m_+}{2\max(1,\tau)}\right)
+ [K_0-2P_\tau-2\tau V_0-4\Xi]_+ .                          \tag{IP12}
+\]
+One can keep the separate spectator budget in (IP11) when
+allocating multiple inequalities. Formula (IP12) uses the
+same pair budget as (IP2).
+
+For the two exact opposite-width types of (IP3) and its uniform
+box of length \(L\), take \(\tau=1\). Each reference has
+impurity \(L/3\), and \(\int q_1(V_u)=L/12\) because the
+two ramps have uniform score law of total density \(2L\).
+Thus the bracket equals \(L/3\). In the normalization of
+(IP3) the lower bound is \(mL/12\). This estimate does not
+require transporting or ordering the actual boundaries.
+
+### Two separated width neighborhoods with arbitrary color orders
+
+Let \(p,q\) be distinct interior widths, let \(d=\|p-q\|_\infty\)
+and let \(e\) be their smallest coordinate. Fix
+\(0<L\le\min(e,d)/16\). In the first and second receiving groups
+allow every width within coordinate distance \(L/4096\) of
+\(p\) and \(q\), respectively. If the common blur is an
+extracted mixture of normalized boxes of lengths between
+\(L_0\) and \(11L_0/10\), one of the two choices
+\(L_0=L,L/64\) gives a loss of at least
+\[
+                        \frac{L}{256}\min(m_-,m_+)^2 ,
+                                                               \tag{IP13}
+\]
+in units of the two extracted group masses. The ratio of the
+masses is arbitrary. No order of the actual angular labels
+is imposed.
+
+Choose the largest change as an increase by swapping the
+groups if necessary, and select the largest opposing decrease.
+The second magnitude is at least \(d/2\). If the remaining
+coordinate changes by at least \(L/16\), two coordinates change
+in the same direction by that much. Take \(L_0=L/64\) and
+orient them as increasing. The two increasing reference
+scores have exact containment against the smaller widths,
+since their differences exceed \(2(11L_0/10)\). Use the
+two-increasing-label inequality of (IP4). On the source group
+each single-width impurity is the common
+\(d_*=\mathbb E|\Theta-\Theta'|\ge L_0/3\).
+For a grouped reference its impurity differs from \(d_*\) by
+a variance at most \(2(L/4096)^2/L_0\), since a width change
+\(\Delta w\) changes the arc score by squared \(L^2\) norm at
+most \((\Delta w)^2/L_0\). Indeed the change has \(L^1\) norm
+at most \(|\Delta w|\) and supremum at most \(|\Delta w|/L_0\).
+The numerator \(K_H\) of (IP4) is therefore above \(L_0/4\).
+The corresponding weighted loss is at least
+\(\min(m_-,m_+)^2 L_0/4\).
+
+Otherwise take \(L_0=L\). The two large changes give exact
+containment for the moving labels, so \(\Xi=0\). Put
+\(\delta=L/4096\). The grouped reference impurity estimate
+gives \(K_0\ge2L/3-4\delta^2/L\). The spectator score
+difference has squared norm \(V_0\le(L/16+2\delta)^2/L\).
+Since \(q_1\) is 1-Lipschitz, each grouped reference integral
+of \(q_1\) is bounded by the value for its center width
+plus \(\delta\). For that width the density of either central
+ramp is constant and at most \(11L/10\) in score coordinates.
+Both lower wings have combined angular length at most \(L/10\)
+and scores at most \(1/20\). Hence each integral is at most
+\(11L/120+L/200+\delta\). The bracket in (IP12) at \(\tau=1\)
+is thus above \(L/4\). Its multiplier is at least
+\(\min(m_-,m_+)^2/3\), which is more than required in (IP13).
+
+For an exact Gaussian latent row whose concentrations on the
+two selected groups lie in \([a_-,a_+]\), \(a_->0\), such a
+common mixture can be extracted from the positive layer
+decomposition. The normalized kernel with concentration \(a\)
+has box-length density
+\(\pi a\ell\sin(\pi\ell)e^{a\cos(\pi\ell)}/I_0(a)\).
+On \([L_0,11L_0/10]\) it is at least
+\(2\pi a_-\ell^2e^{-7a_+L_0^2}\), using
+\(I_0(a)\le e^a\), \(\sin(\pi\ell)\ge2\ell\) and
+\(1-\cos(\pi\ell)\le\pi^2\ell^2/2\).
+The common extracted mass is thus at least
+\((\pi/5)a_-L_0^3e^{-7a_+L_0^2}\) in each receiving row.
+The remainder stays nonnegative decreasing because the extraction
+uses at most the available layer density. This pays (IP13) on
+the selected pair of neighborhoods. It deteriorates as one
+width approaches a pure endpoint, as the exact pure-endpoint
+calculation requires, and for neighboring widths its small
+\(L_0\) makes it too weak to absorb a general quadratic debit.

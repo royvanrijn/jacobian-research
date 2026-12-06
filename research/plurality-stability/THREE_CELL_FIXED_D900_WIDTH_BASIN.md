@@ -23,7 +23,7 @@ In particular every nonconstant profile with
 This gives a relative comparison allowing arbitrary pointwise
 widths, including an exact zero first head. The comparison also
 holds strictly for every nonconstant law with
-\(|\beta|\le10^{-360}\), with no lower bound on \(E_\ell\).
+\(|\beta|\le10^{-98}\), with no lower bound on \(E_\ell\). See the [one-sided Mehler comparison](#a-larger-relative-inner-comparison).
 Equal widths are handled by strict circular rearrangement.
 
 More generally, on the varying one-probe slabs of (AP7) throughout
@@ -196,14 +196,74 @@ least \(1/5000\). This proves (FB3).
 
 If \(X_r(p)\ge0\), (FB1) and (FB2) imply
 \(\|z\|_\omega^2\le 2|\beta|^2/(.039/50)\).
-This is within (FB3) at the stated fixed-probe radius.
+This is within (FB3) for \(|\beta|\le10^{-360}\).
 For the varying probes use the existing (AP7) cover, whose
 penalty is below two and whose gap is greater than \(1/20000\).
 This proves the second absolute radius by the same argument.
-The whole remainder at a nonnegative gain must now have
-both \(|\beta|>10^{-360}\) and
-\(|\beta|^2>E_\ell/54\) on the first checkpoint band.
+
 
 [Directed fixed-probe and scalar replay](check_three_cell_fixed_d900_width_basin.py)
 · [Signed pair operator (AP4) and its directed method](THREE_CELL_SHARP_ALIGNED_PAIR.md)
 · [Exact aligned gain and local comparison](THREE_CELL_EXACT_ALIGNED_HESSIAN.md).
+
+## A larger relative inner comparison
+
+Put \(\omega(t)=\min(1,\sqrt t)\), \(E=\|z\|_\omega^2\), and \(\delta=1/4000\). For \(B=\{t>T\}\cup\{|z(t)|_\infty>\delta\}\), let \(N_B\) denote the norm of the angular-maximum Mehler kernel with either input restricted to \(B\), in the \(\omega\)-weighted radial space.
+
+The squared conjugated kernel against \(dt\,ds\) is exactly
+\[
+  d^{-2}\frac{\exp[-a(t+s)+b\sqrt{ts}]}{\omega(t)\omega(s)},\quad
+  d=1-r^2,\quad a=(1+r^2)/d,\quad b=4r/d.
+\]
+Writing \(v=\sqrt s\), the exponent becomes
+\[
+ -a(v-\zeta\sqrt t)^2-t/a,\qquad \zeta=b/(2a)=2r/(1+r^2)<1.
+\]
+Since \(ds/\omega(s)=2\max(1,v)dv\), extend the Gaussian integrals to the whole line to bound the normal integral by
+\[
+ 2[(1+\sqrt t)\sqrt{\pi/a}+1/a]\le 1.7(1+\sqrt t).
+\]
+Here \(a>7\), \(\sqrt{\pi/7}<.7\), and \(1/7<.15\). As \(d^{-1}<11\) and \(a<20\) on \([.88,.95]\), the one-sided Hilbert–Schmidt estimate is
+\[
+ N_B^2\le210\int_B(1+\sqrt t)e^{-t/20}\frac{dt}{\omega(t)} .
+\]
+On \([.88,.920]\) use instead \(d^{-1}<7\) and \(a<13\), giving
+\[
+ N_B^2\le84\int_B(1+\sqrt t)e^{-t/13}\frac{dt}{\omega(t)} .
+\]
+
+Use \((C,L,T,E)=(210,20,650,10^{-292})\) on the first band and \((84,13,420,10^{-191})\) on the second, with \(E\) an upper bound. The part of the last integral below \(\alpha=10^{-30}\) is at most \(2\sqrt\alpha+\alpha<3\cdot10^{-15}\). On \([\alpha,1]\), compare its integrand to \(\omega(t)e^{-t}|z|^2\). The ratio on the bad set is at most \(6/(\alpha\delta^2)\). On \([1,T]\) the ratio is at most \((1+\sqrt T)\exp((1-1/L)T)/\delta^2\). For the first tuple \((1-1/L)T=617.5\) and the exponential is below \(10^{269}\). For the second it is \(5040/13<388\), yielding a bound \(10^{169}\). Use \(2.3<\log10<2.31\), which follow by elementary exponential series with geometric tails.
+
+For the remaining tail, concavity gives the bound
+\[
+  \left[L(1+\sqrt T)+\frac{L^2}{2\sqrt T}\right]e^{-T/L}.
+\]
+It is below \(548\cdot10^{-14}\) for the first tuple. It is below \(291\cdot2\cdot10^{-14}\) for the second because \(420/13>32.3>14(2.31)-1/2\) and \(e^{1/2}<2\). Adding the three interior parts and multiplying by \(C\) gives \(N_B<4\cdot10^{-5}\) in both cases.
+
+The balance repair uses the direct estimate
+\[
+ \left(\frac{|\int z1_Bd\nu|}{\|z1_B\|_\omega}\right)^2
+ \le \int_B \omega^{-1}e^{-t}dt
+ \le 2\cdot10^{-17}+\frac{E}{10^{-34}\delta^2}+e^{-T}<10^{-16}.
+\]
+The three pieces are \([0,10^{-34}]\), \([10^{-34},T]\) and its tail. Thus the repair \(\chi\int z1_Bd\nu\) used in FB3 has \(\omega\)-norm at most \(3\cdot10^{-8}\|z1_B\|_\omega\).
+
+Write \(G=\|z1_{B^c}\|_\omega\), \(B_0=\|z1_B\|_\omega\). Substituting these independent bounds into the last three displayed estimates in the FB3 proof, the total charge above the two negative terms \(0.0005G^2+0.0004B_0^2\) is bounded by
+\[
+ (8\cdot10^{-5}+922(3\cdot10^{-8}))GB_0
+ +[4\cdot10^{-5}+461.001(3\cdot10^{-8})^2]B_0^2.
+\]
+The positive gap is at least \(1/5000\) on each squared norm after \(2GB_0\le G^2+B_0^2\). The signed Hermite comparison remains applicable since the new \(T\) is smaller than the original 1500 and all its other guards are unchanged. This establishes effective FB3 with radius \(E\le10^{-292}\) on \([.88,.95]\), and \(E\le10^{-191}\) through .920. For the fixed D900 head, \(|\beta|\le10^{-98}\) yields
+\[
+                        X_r(p)\le -E/5000
+                    \qquad(.892\le r\le.920).
+\]
+For \(E\le10^{-191}\) use the improved relative comparison.
+Above that energy, (FB1)–(FB2) give
+\(X_r(p)\le 2\cdot10^{-196}-(.039/50)E\le-E/5000\).
+Thus the width-energy reserve holds on the entire head ball.
+
+
+FB1 alone contains no pointwise excursion estimate. Around any fixed \(t_0>0\), take two adjacent intervals with the same \(\nu\)-measure \(\epsilon\), and set \(z\) to \(h(1,-1,0)\), respectively \(-h(1,-1,0)\), for a fixed \(h\in(0,1/3)\), and zero elsewhere. These are balanced and realizable as actual widths by consecutive circular arcs. The height never shrinks, while \(E\) is of order \(\epsilon\) and the D900 head is \(O(\epsilon^2)\) by smoothness of that polynomial. A practical jump of the basin now needs either realizability and winner information giving spatial scale to an excursion, an angular estimate stronger than the peak-kernel bound on that set, or a method that retains the signed compensations in its pairing.
+
+[Exact one-sided constants and inner–exterior overlap](THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md).

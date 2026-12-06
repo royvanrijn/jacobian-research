@@ -2119,6 +2119,15 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Fixed-radius product pinning for ordinary binary and separated-ray defects | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BINARY_PRODUCT_PINNING.md) |
 | Soft squared amplitudes can reverse binary product pinning | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BINARY_PRODUCT_PINNING.md) |
 | Complete middle western D900 comparison through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_WEST_UNDER_1456_MIDLOW_0920.md) |
+| Complete ordered western wedge through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_FINAL_WESTERN_WEDGE_0920.md) |
+| Complete lower far-west tip through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_FAR_WEST_NEXT_0920.md) |
+| Exact four-dimensional D900 enclosure on the low-west comparison pilot | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_JOINT_POLYTOPE_BENCHMARK.md) |
+| Larger relative width comparison below the D900 head origin | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FIXED_D900_WIDTH_BASIN.md) |
+| Exhaustive residual D900 roots and the relative second-head constraint | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md) |
+| Alternating-shell lower bound obstruction on an exact residual width law | Internal result | proved | [Source](../plurality-stability/THREE_CELL_AS9_WESTERN_RESIDUAL_PROFILE_0920.md) |
+| Fixed-radius Gaussian pinning of separated mixed-tag junctions | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MIXED_TAG_PRODUCT_PINNING.md) |
+| Automatic mixed-tag compact exterior rigidity | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MIXED_TAG_PRODUCT_PINNING.md) |
+| Cross-regime angular comparison for two arbitrary separated interior widths | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LATENT_GROUP_IMPURITY.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
