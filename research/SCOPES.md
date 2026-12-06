@@ -27872,6 +27872,76 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Exact reference score lines force zero reverse first tilt. The actual reciprocal-gradient budget restricts where thin-strip phases can switch. Enclose the surviving directional tilt and the largest possible cancellation by arbitrary exterior labels.
 
+### PIS-THREE-CELL-NONLINEAR-EXTERIOR-WIDTH-VARIANCE
+
+[Uniform high-rate width variance from nonlinear exterior energy](plurality-stability/THREE_CELL_NONLINEAR_EXTERIOR_WIDTH_COMPARISON.md)
+
+**Exact scope:** For every ordinary-balanced measurable planar width law and d=1-rho^2<=.01, NW2 bounds its ordinary squared width deviation by 250 sqrt(d) E_out+27d, with stronger constants 200 and 2 at width floor 1/4. The NW3 pressure comparison permits any missing-label widths in the noise-scale core, or on a sparse set of tilted radial mass. In particular every ordinary realization with floor 1/4 and V>=1/1000 is strictly suboptimal for rho>=1-10^(-13).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Separate small and large width increments on radial cells. Use a weighted chain Hardy estimate for the small vector increments and a linear path length for large ones. The full negative Taylor term gives E_out, and positive pressure from missing labels uses two exceptional radii in the same pair.
+
+### PIS-THREE-CELL-D900-FULL-COVARIANCE-FORMAL-OBSTRUCTION-0920
+
+[A low-ray formal contact preserving the full conditional dipole covariance](plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md)
+
+**Exact scope:** At .920 an exact formal Hermite completion preserves the actual low angular blocks through degree three frequency one, the full labelled frequency Grams, the radial field and all earlier lower and conditional upper anchors, while matching value and satisfying the right slope inequality and the reference perimeter bounds. Its angular radial allocation violates the necessary localization of an ordinary partition.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The rational balanced reference is a genuine consecutive-width-and-twist partition. The formal completion factors every remaining angular Gram into allowed radial degrees. Directed compact slabs and exact endpoint tail estimates certify its value, slope and perimeter data.
+
+### PIS-THREE-CELL-D900-JOINT-CLIPPED-FREQUENCY-LOCALIZATION
+
+[Joint radial localization excludes enlarged low-ray observation region through .9202](plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md)
+
+**Exact scope:** For every rho in [.892,.9202], the six enlarged measured angular upper bounds and the stated signed radial lower observation rule out right contact. The shared localization constraints concern the same ordinary partition. The full physical D900 low-ray box remains outside this assertion.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Clip the lowest radial Hermite factors by the full circle amplitude cap. Charge a joint loss on the common tail from the ordinary circle Parseval budget. Substitute the resulting bound into the signed contact slope test and verify it on all 5640 slabs.
+
+### PIS-THREE-CELL-THIN-EXTERIOR-GUARDED-CLUSTER-GROWTH
+
+[An exact radius growth test excludes guarded defect clusters](plurality-stability/THREE_CELL_THIN_EXTERIOR_PROPAGATION.md)
+
+**Exact scope:** For actual balanced maximizers under the XT7 small-noise and mismatch bounds, each nonempty defect cluster in a contracted chain of balls satisfying the same-label annular guards forces the next essential cluster radius to grow by more than sigma^2/(80a). A sufficiently long bounded chain is impossible. The stated small-center one-ball condition is also excluded.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The stationary price bound is dominated by the strict deficit in the Gaussian tangent-parabola probability. At an extremal wrongly assigned point the contracted conditional center and pure guard reduce the event to the next cluster plus a tiny Gaussian tail.
+
+### PIS-THREE-CELL-FRAGMENTED-FIXED-WIDTH-MIDDLE-BAND
+
+[Fragmented slices beat every consecutive realization at balanced positive widths](plurality-stability/THREE_CELL_FRAGMENTED_WIDTH_OBSTRUCTION.md)
+
+**Exact scope:** For the exact positive-width center profile and every balanced width law within radial vector L1 distance 1/10000, a fragmented ordinary realization beats every consecutive-arc realization by more than 1/2500 throughout [.40,.995]. The center profile has a separate qualitative near-one regime from its Gaussian perimeter gap. This compares two classes of fixed-width realizations.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Equal-pair untwisting identifies the exact consecutive optimum at the center. A balanced logarithmic width ramp has explicit incomplete-gamma Hermite moments and a signed directed finite-band comparison. Endpoint transfer supports arbitrary asymmetric nearby widths. A polar path-versus-triangle perimeter calculation supplies the qualitative endpoint.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

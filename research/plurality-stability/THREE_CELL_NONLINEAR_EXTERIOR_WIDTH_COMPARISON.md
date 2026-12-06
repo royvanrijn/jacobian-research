@@ -148,3 +148,195 @@ then requires regular simplex sectors sharing a common pose.
 [Exact paired-arc width Taylor identity](THREE_CELL_EXACT_ALIGNED_HESSIAN.md)
 · [Neighboring-cell propagation for exterior poses](THREE_CELL_NEAR_ONE_COMMON_POLAR_HARDY.md)
 · [Failure of negative curvature frozen at a fixed width cap](THREE_CELL_FIXED_WIDTH_CURVATURE_NEAR_ONE_OBSTRUCTION.md)
+
+
+## From the exterior energy to ordinary width variance
+
+The same nonlinear exterior energy gives a quantitative
+width comparison near one even for profiles with missing labels
+in the noise-scale core. Put \(\sigma=\sqrt d\le1/10\) and use
+\(x=\sqrt{t/d}\) as above. Write
+\[
+ V=\int |z|^2\,d\nu,\qquad M=\operatorname*{ess\,sup}|z|.
+\]
+For every ordinary-balanced width law,
+\[
+                 V\le250\sigma E_{\rm out}+27d.                \tag{NW2}
+\]
+If all widths are at least \(1/4\), the stronger bound is
+\(V\le200\sigma E_{\rm out}+2d\).
+These estimates do not require a smooth width profile.
+
+In particular, suppose all widths are at least \(b>0\) on
+\(x\ge R\), with no floor inside \(x<R\). Set
+\(a_b=1-r^2\cos^2(\pi b)\). Every ordinary realization then satisfies
+\[
+ S_r(T)-S_r(A)
+ \ \ge\ \frac{\sqrt d}{17500}\,(V-27d)
+   - dM^2\left(\frac{1+\pi}{a_b^{3/2}}+2\sqrt\pi\,R^3\right).
+                                                                 \tag{NW3}
+\]
+This covers arbitrary angular fragmentation and arbitrary missing
+labels inside the noise-scale core. If \(S_r(A)\ge S_r(T)\),
+it gives uniform variance convergence whenever
+\(\sqrt d\,(b^{-3}+R^3)\to0\), using
+\(M^2\le2/3\) and \(a_b\ge4b^2\). For the simpler global floor
+\(1/4\), combine (NW1) and (NW2) to get \(V\le1320\sqrt d\)
+whenever \(S_r(A)\ge S_r(T)\). Thus every profile with that floor
+and \(V\ge1/1000\) is strictly suboptimal for
+\(r\ge1-10^{-13}\). The floor or the corresponding core hypothesis
+must still be obtained to deduce an entry result for arbitrary
+maximizers.
+
+### A weighted chain comparison
+
+The radial probability in \(x\) is \(2dx e^{-dx^2}\,dx\).
+Use the half-unit cells \(I_j\), anchor at \(K=\lceil2/\sigma\rceil\),
+and retain \(7\le j\le N=\lfloor1/d\rfloor\). Give cell \(j\) the
+upper weight
+\[
+ \mu_j=\frac d2(j+1)e^{-dj^2/4}.
+\]
+It dominates its radial probability density multiplied by
+the cell length. It is also at most twice its true radial mass:
+using the lower density \(dj e^{-d(j+1)^2/4}\) reduces the ratio
+to \((j+1)e^{d(2j+1)/4}/j\), which is at most
+\((8/7)e^{.5025}<2\).
+
+Sample independently and uniformly in each retained cell.
+For neighboring samples write \(D_j=|z_j-z_{j+1}|\), where \(z_j\)
+is the sampled width defect in \(I_j\), and
+\(\Psi_j=\min(j^2D_j^2,jD_j)\). Along a path from the anchor, let
+\(G\) be the vector sum of increments with \(jD_j\le1\) and \(B\)
+the sum of lengths of the other increments. The squared
+end-to-end defect is at most \(2|G|^2+4B\), since the width diameter
+is at most \(\sqrt2\). For \(B\le2\) use the ordinary squared
+triangle bound. For \(B>2\) use the diameter directly. Under the
+floor \(1/4\), the diameter is at most \(\sqrt2/4\), so use
+\(2|G|^2+B\) by the same reasoning with split at \(B=1/2\).
+
+For the small increments the conductances are
+\(w_j=\lambda_j j^2\). On a path starting at \(K\) and going
+outward, let
+\[
+ H=\max_\ell\left(\sum_{k=K}^{\ell}w_k^{-1}\right)
+                        \left(\sum_{j=\ell+1}^{N}\mu_j\right).
+\]
+The squared weighted path sum costs at most \(4H\) times
+its conductance energy. Here is a direct proof. Write
+\(Q_\ell=\sum_{k=K}^{\ell}w_k^{-1}\) and use weighted
+Cauchy–Schwarz on the vector increments \(g_k\), giving
+\[
+ \left|\sum_{k=K}^{j-1}g_k\right|^2
+   \le 2\sqrt{Q_{j-1}}
+                 \sum_{k=K}^{j-1} w_k\sqrt{Q_k}|g_k|^2 .
+\]
+This uses \(\sum_{k=K}^{j-1}(Q_k-Q_{k-1})/\sqrt{Q_k}
+\le2\sqrt{Q_{j-1}}\). Sum against \(\mu_j\) and interchange the
+sums. Summation by parts with
+\(\sum_{j>\ell}\mu_j\le H/Q_\ell\) gives
+\(\sum_{j>k}\mu_j\sqrt{Q_{j-1}}\le2H/\sqrt{Q_k}\):
+the first term is at most \(H/\sqrt{Q_k}\), and the rest is
+bounded by \(H\int_{\sqrt{Q_k}}^\infty u^{-2}\,du\).
+This gives the claimed factor \(4H\). Reverse the path for the
+inward version.
+
+For \(K\le\ell<N\),
+\[
+ \lambda_\ell^{-1}\sum_{j>\ell}\mu_j
+ \le 2\exp\!\left[\frac{1-r}{2}(\ell+2)^2
+                       -\frac d4(\ell+1)^2\right]<4 .
+\]
+Indeed the exponent equals
+\((1-r)(2\ell+3)/2+(1-r)^2(\ell+1)^2/4\), bounded by
+\((1+d/2)/(1+r)+1/(4(1+r)^2)<\log 2\).
+Consequently the outward \(H\) is at most
+\(4/(K-1)<3\sigma\). In the inward path use
+\(\lambda_{K-1}^{-1}<4\),
+\(\sum_{k\ge\ell} k^{-2}\le1/(\ell-1)\) and
+\(\sum_{j\le\ell}\mu_j\le d(\ell+1)^2/2\), with this sum restricted
+to retained cells. Its \(H\) is bounded by
+\(2d(K+3)<5\sigma\), since \((\ell+1)^2/(\ell-1)\le K+3\)
+for \(7\le\ell<K\). The bound on \(\lambda_{K-1}^{-1}\), and
+also \(\lambda_K^{-1}<4\), follow from
+\((1-r)(K+2)^2/2\le(2+3\sigma)^2/(2(1+r))<\log4\).
+
+For the large increments, \(|z_j-z_{j+1}|\le\Psi_j/j\)
+on the selected edges. Sum their path lengths using the
+appropriate one-sided masses. Their energy coefficients are at
+most \(4/K\le2\sigma\) on the outward side and
+\(2d(K+2)<5\sigma\) inward. Thus for the non-anchor cells the
+weighted squared defect is bounded by \(60\sigma\) times
+\(\sum_j\lambda_j\Psi_j\), or \(45\sigma\) under floor \(1/4\).
+The inward and outward edge sets are disjoint, so use the
+larger coefficient once. Taking expectation costs a factor
+four to convert each uniform pair to its unnormalized cell
+integral.
+
+For cell \(K\) itself use an independent uniform sample to
+measure against the anchor. Its expected squared difference is
+twice the uniform variance on \(I_K\), bounded by twice the
+neighboring-pair expected squared difference. Always
+\(D_K^2\le2\Psi_K/K\), and under floor \(1/4\) use
+\(D_K^2\le\Psi_K/K\). Multiplying by
+\(\mu_K\le d(K+1)/2\) and using \(\lambda_K^{-1}<4\)
+gives an additional coefficient at most \(4\sigma\), or
+\(2\sigma\) under floor \(1/4\).
+
+The discarded core has radial mass at most \(49d/4\).
+The discarded tail has radial mass at most \(e^{-1/(4d)}\le d\).
+By the diameter bound their combined contribution is at most
+\(27d\), or \(2d\) under floor \(1/4\).
+Finally, for every anchor value, ordinary balance gives
+\(\int |z-z_K|^2\,d\nu\ge V\). Average over the anchor and apply
+the weighted cell estimates. This proves (NW2).
+
+### Width floors outside the core
+
+In the width Taylor identity the positive exponent is bounded
+by \(\cos(\pi b)\) whenever at least one of the two radii is
+outside the core. Indeed any such width sum is in \([b,2-2b]\)
+and so is the reference width sum \(2/3\). On the core square
+use exponent coefficient one. After the factor \(1/4\) in the
+Taylor identity, the scaled radial density is
+\(dxy e^{-x^2-y^2}\). The positive width sums have squared norm
+at most \(4M^2\). For \(\beta=\cos(\pi b)\), completing the square
+in \(y\) on the first part gives the upper
+\[
+ \iint_{x,y>0}xy e^{-x^2-y^2+2r\beta xy}\,dx\,dy
+ \le \frac{1}{4a_b}+\frac{\pi}{4a_b^{3/2}} .
+\]
+In fact the integral of \(y e^{-(y-r\beta x)^2}\) on \(y>0\)
+is at most \(1/2+r\beta x\sqrt\pi\). On the core square the
+integral of \(xy e^{-(x-y)^2}\) is at most
+\(\sqrt\pi R^3/2\), by bounding \(y\le R\) and extending its
+Gaussian integral to the line. The unchanged negative
+curvature argument above gives a debit at least \(dE_{\rm out}/70\).
+That argument did not require a width floor. Substitute (NW2)
+and use \(a_b\le1\) to obtain (NW3).
+Under the global floor \(1/4\), \(M^2\le1/24\), so
+\(J_0\le1/48\), which verifies the stated special-case bound.
+
+
+### A sparse exceptional set of radii
+
+The floor in (NW3) can hold off an arbitrary measurable set \(B\)
+of \(t\)-radii. Put
+\[
+  \widetilde\nu(dt)=\frac{1}{1+r}e^{-t/(1+r)}\,dt,\qquad
+  m_B=\widetilde\nu(B).
+\]
+In (NW3) replace \(2\sqrt\pi R^3\) by \(m_B^2/(1-r)^2\).
+Indeed the exceptional contribution only uses pairs with both
+radii in \(B\). For them,
+\[
+ xy e^{-x^2-y^2+2rxy}
+   =xy e^{-r(x-y)^2-(1-r)(x^2+y^2)}.
+\]
+Dropping the nonpositive difference exponent bounds the
+exceptional integral by \((m_B/(2(1-r)))^2\). The positive width
+factor is bounded by \(4M^2\), giving the asserted price. Thus
+\(V\to0\) for any competitive sequence with \(b\gg d^{1/6}\) and
+\(m_B=o(d^{3/4})\), without an assumption about the number or the
+locations of the exceptional radial intervals. The actual
+positive pressure uses two exceptional radii in the same pair.

@@ -44798,6 +44798,146 @@
               "domain": "Outside radius 2.9 for rho in [.90,.96]."
             }
           ]
+        },
+        {
+          "id": "PIS-THREE-CELL-NONLINEAR-EXTERIOR-WIDTH-VARIANCE",
+          "title": "Uniform high-rate width variance from nonlinear exterior energy",
+          "canonical_source": "plurality-stability/THREE_CELL_NONLINEAR_EXTERIOR_WIDTH_COMPARISON.md",
+          "scope": "For every ordinary-balanced measurable planar width law and d=1-rho^2<=.01, NW2 bounds its ordinary squared width deviation by 250 sqrt(d) E_out+27d, with stronger constants 200 and 2 at width floor 1/4. The NW3 pressure comparison permits any missing-label widths in the noise-scale core, or on a sparse set of tilted radial mass. In particular every ordinary realization with floor 1/4 and V>=1/1000 is strictly suboptimal for rho>=1-10^(-13).",
+          "verification_note": "Separate small and large width increments on radial cells. Use a weighted chain Hardy estimate for the small vector increments and a linear path length for large ones. The full negative Taylor term gives E_out, and positive pressure from missing labels uses two exceptional radii in the same pair.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [],
+          "bounds": [
+            {
+              "quantity": "Competitive width variance at floor 1/4",
+              "sense": "upper",
+              "expression": "1320*sqrt(1-rho^2)",
+              "domain": "Balanced ordinary planar profiles competitive with the simplex, d<=.01."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-FULL-COVARIANCE-FORMAL-OBSTRUCTION-0920",
+          "title": "A low-ray formal contact preserving the full conditional dipole covariance",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md",
+          "scope": "At .920 an exact formal Hermite completion preserves the actual low angular blocks through degree three frequency one, the full labelled frequency Grams, the radial field and all earlier lower and conditional upper anchors, while matching value and satisfying the right slope inequality and the reference perimeter bounds. Its angular radial allocation violates the necessary localization of an ordinary partition.",
+          "verification_note": "The rational balanced reference is a genuine consecutive-width-and-twist partition. The formal completion factors every remaining angular Gram into allowed radial degrees. Directed compact slabs and exact endpoint tail estimates certify its value, slope and perimeter data.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_angular_radial_localization_0920.py",
+          "artifact_hash": "sha256:7b058995f3eefd16792116c7b367e95efc71fdf5bcbff1a8c4573606ac7adc71",
+          "evidence": [
+            "plurality-stability/three_cell_d900_angular_radial_localization_0920.json"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_angular_radial_localization_0920.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Scaled formal contact slope slack",
+              "sense": "lower",
+              "expression": ".0008",
+              "domain": "The specified formal completion at rho=.920."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-JOINT-CLIPPED-FREQUENCY-LOCALIZATION",
+          "title": "Joint radial localization excludes enlarged low-ray observation region through .9202",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md",
+          "scope": "For every rho in [.892,.9202], the six enlarged measured angular upper bounds and the stated signed radial lower observation rule out right contact. The shared localization constraints concern the same ordinary partition. The full physical D900 low-ray box remains outside this assertion.",
+          "verification_note": "Clip the lowest radial Hermite factors by the full circle amplitude cap. Charge a joint loss on the common tail from the ordinary circle Parseval budget. Substitute the resulting bound into the signed contact slope test and verify it on all 5640 slabs.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_angular_radial_localization_0920.py",
+          "artifact_hash": "sha256:7b058995f3eefd16792116c7b367e95efc71fdf5bcbff1a8c4573606ac7adc71",
+          "evidence": [
+            "plurality-stability/three_cell_d900_angular_radial_localization_0920.json"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_angular_radial_localization_0920.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Scaled contact slope excess",
+              "sense": "lower",
+              "expression": ".0009",
+              "domain": "Enlarged AL2 observation region, rho in [.892,.9202]."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-THIN-EXTERIOR-GUARDED-CLUSTER-GROWTH",
+          "title": "An exact radius growth test excludes guarded defect clusters",
+          "canonical_source": "plurality-stability/THREE_CELL_THIN_EXTERIOR_PROPAGATION.md",
+          "scope": "For actual balanced maximizers under the XT7 small-noise and mismatch bounds, each nonempty defect cluster in a contracted chain of balls satisfying the same-label annular guards forces the next essential cluster radius to grow by more than sigma^2/(80a). A sufficiently long bounded chain is impossible. The stated small-center one-ball condition is also excluded.",
+          "verification_note": "The stationary price bound is dominated by the strict deficit in the Gaussian tangent-parabola probability. At an extremal wrongly assigned point the contracted conditional center and pure guard reduce the event to the next cluster plus a tiny Gaussian tail.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [],
+          "bounds": [
+            {
+              "quantity": "Growth per contracted window",
+              "sense": "lower",
+              "expression": "sigma^2/(80*a)",
+              "domain": "The nonempty XT7 guarded-cluster chain."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-FRAGMENTED-FIXED-WIDTH-MIDDLE-BAND",
+          "title": "Fragmented slices beat every consecutive realization at balanced positive widths",
+          "canonical_source": "plurality-stability/THREE_CELL_FRAGMENTED_WIDTH_OBSTRUCTION.md",
+          "scope": "For the exact positive-width center profile and every balanced width law within radial vector L1 distance 1/10000, a fragmented ordinary realization beats every consecutive-arc realization by more than 1/2500 throughout [.40,.995]. The center profile has a separate qualitative near-one regime from its Gaussian perimeter gap. This compares two classes of fixed-width realizations.",
+          "verification_note": "Equal-pair untwisting identifies the exact consecutive optimum at the center. A balanced logarithmic width ramp has explicit incomplete-gamma Hermite moments and a signed directed finite-band comparison. Endpoint transfer supports arbitrary asymmetric nearby widths. A polar path-versus-triangle perimeter calculation supplies the qualitative endpoint.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_fragmented_width_obstruction.py",
+          "artifact_hash": "sha256:3ec69df8b7b78254ab9376283efebc32dc2281c609e3df5ecfa83e3ee6037180",
+          "evidence": [],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_fragmented_width_obstruction.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Advantage over every consecutive realization",
+              "sense": "lower",
+              "expression": "1/2500",
+              "domain": "Balanced width neighborhood and rho in [.40,.995]."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -363740,7 +363880,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_NONLINEAR_EXTERIOR_WIDTH_COMPARISON.md",
-            "sha256": "524a53ff903fec205e0910531817fa4096eb36a6276be56d1f013811cc9808c4",
+            "sha256": "8356e1bb3f5d1f3f7b3bd169eef21e7b4bf17d63ee7026a3d3934cfa1f2d29bc",
             "locator": "Exact increment saturation and local propagation of the reflected pressure"
           },
           {
@@ -369135,7 +369275,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_NONLINEAR_EXTERIOR_WIDTH_COMPARISON.md",
-            "sha256": "524a53ff903fec205e0910531817fa4096eb36a6276be56d1f013811cc9808c4",
+            "sha256": "8356e1bb3f5d1f3f7b3bd169eef21e7b4bf17d63ee7026a3d3934cfa1f2d29bc",
             "locator": "Exact increment saturation and local propagation of the reflected pressure"
           },
           {
@@ -605780,7 +605920,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_NONLINEAR_EXTERIOR_WIDTH_COMPARISON.md",
-          "sha256": "524a53ff903fec205e0910531817fa4096eb36a6276be56d1f013811cc9808c4",
+          "sha256": "8356e1bb3f5d1f3f7b3bd169eef21e7b4bf17d63ee7026a3d3934cfa1f2d29bc",
           "locator": "Exact increment saturation and local propagation of the reflected pressure"
         }
       },
@@ -610261,7 +610401,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_RIGHT_CONTINUATION.md",
-          "sha256": "382901617ac576b026b2f839d2d42a31b7869d70c87ddf224c9424dba2dc4fa6",
+          "sha256": "067055a4fdad2af5c9cb75979bed6ee079bf9be5040606b905f7dbe8b078866e",
           "locator": "Relative reserve, exact right endpoint and complete join, RC1–RC3"
         }
       },
@@ -610341,7 +610481,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_THIN_EXTERIOR_PROPAGATION.md",
-          "sha256": "5fd6649f31c75dc97b1bc6173ba1b77a3d7bf03a59da101127b720d23a37b5d8",
+          "sha256": "f4804c35f135146f6cde33ccc7b716dac69d7fd6c861bd4c7f47b0d28978e52f",
           "locator": "Binary end transversality, exact continuation and arbitrary-label corollary, XT1–XT2"
         }
       },
@@ -610420,7 +610560,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_THIN_EXTERIOR_PROPAGATION.md",
-          "sha256": "5fd6649f31c75dc97b1bc6173ba1b77a3d7bf03a59da101127b720d23a37b5d8",
+          "sha256": "f4804c35f135146f6cde33ccc7b716dac69d7fd6c861bd4c7f47b0d28978e52f",
           "locator": "Buffered entry, localized rogue area and signed Mehler force, XT3–XT5"
         }
       },
@@ -610434,7 +610574,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_THIN_EXTERIOR_PROPAGATION.md",
-          "sha256": "5fd6649f31c75dc97b1bc6173ba1b77a3d7bf03a59da101127b720d23a37b5d8",
+          "sha256": "f4804c35f135146f6cde33ccc7b716dac69d7fd6c861bd4c7f47b0d28978e52f",
           "locator": "Exact linearized obstruction with at most linear height, XT6"
         }
       },
@@ -610451,6 +610591,81 @@
           "path": "plurality-stability/THREE_CELL_REFLECTED_ORBIT_PHASES.md",
           "sha256": "04cbd47c7714740933afdedc10700bfd1117e2427e5501b5c299c63c76d5b81c",
           "locator": "Inner tilted phase balance and the connected-annulus exclusion, RO6–RO7"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-NONLINEAR-EXTERIOR-WIDTH-VARIANCE",
+        "premises": [
+          "PIS-THREE-CELL-NONLINEAR-EXTERIOR-WIDTH-COMPARISON"
+        ],
+        "conclusion": "PIS-THREE-CELL-NONLINEAR-EXTERIOR-WIDTH-VARIANCE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_NONLINEAR_EXTERIOR_WIDTH_COMPARISON.md",
+          "sha256": "8356e1bb3f5d1f3f7b3bd169eef21e7b4bf17d63ee7026a3d3934cfa1f2d29bc",
+          "locator": "Ordinary width variance, core pressure and sparse exceptional radii, NW2–NW3"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-FULL-COVARIANCE-FORMAL-OBSTRUCTION-0920",
+        "premises": [
+          "PIS-THREE-CELL-D900-CYCLIC-FREQUENCY-OBSTRUCTION-0920",
+          "PIS-THREE-CELL-D900-COHERENT-RADIAL-COVARIANCE-0918-0922"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-FULL-COVARIANCE-FORMAL-OBSTRUCTION-0920",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md",
+          "sha256": "c2313b621fe921d8313a8a6186fbaba2dde922a45e3dcbb8bc3cb635d4f5617b",
+          "locator": "Formal full-covariance completion and all rate anchors"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-JOINT-CLIPPED-FREQUENCY-LOCALIZATION",
+        "premises": [
+          "PIS-THREE-CELL-D900-FULL-COVARIANCE-FORMAL-OBSTRUCTION-0920",
+          "PIS-THREE-CELL-D900-COHERENT-RADIAL-COVARIANCE-0918-0922"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-JOINT-CLIPPED-FREQUENCY-LOCALIZATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md",
+          "sha256": "c2313b621fe921d8313a8a6186fbaba2dde922a45e3dcbb8bc3cb635d4f5617b",
+          "locator": "Radial localization and joint clipped-frequency bound, AL1–AL2"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-THIN-EXTERIOR-GUARDED-CLUSTER-GROWTH",
+        "premises": [
+          "PIS-THREE-CELL-THIN-EXTERIOR-BUFFERED-SIGNED-ENTRY",
+          "PIS-THREE-CELL-SHARED-TRANSLATION-PRESSURE"
+        ],
+        "conclusion": "PIS-THREE-CELL-THIN-EXTERIOR-GUARDED-CLUSTER-GROWTH",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_THIN_EXTERIOR_PROPAGATION.md",
+          "sha256": "f4804c35f135146f6cde33ccc7b716dac69d7fd6c861bd4c7f47b0d28978e52f",
+          "locator": "Guarded clusters and their radius growth, XT7"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-FRAGMENTED-FIXED-WIDTH-MIDDLE-BAND",
+        "premises": [
+          "PIS-THREE-CELL-EQUAL-PAIR-UNTWISTING-FRAGMENTATION",
+          "PIS-THREE-CELL-POLAR-PERIMETER-FLOW",
+          "PIS-FIXED-COMPETITOR-FINITELY-MANY-POSITIVE-CORRELATION-CONTACTS"
+        ],
+        "conclusion": "PIS-THREE-CELL-FRAGMENTED-FIXED-WIDTH-MIDDLE-BAND",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_FRAGMENTED_WIDTH_OBSTRUCTION.md",
+          "sha256": "1bae428e5c9b1da8c5bd6d015b7cea34b36b8598d6989ec9d734c7270aa504a3",
+          "locator": "Balanced finite band and positive width neighborhood, FP1–FP2"
         }
       }
     ],
@@ -976116,7 +976331,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_NONLINEAR_EXTERIOR_WIDTH_COMPARISON.md",
-          "sha256": "524a53ff903fec205e0910531817fa4096eb36a6276be56d1f013811cc9808c4",
+          "sha256": "8356e1bb3f5d1f3f7b3bd169eef21e7b4bf17d63ee7026a3d3934cfa1f2d29bc",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-NONLINEAR-EXTERIOR-WIDTH-COMPARISON"
@@ -985664,7 +985879,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_D900_RIGHT_CONTINUATION.md",
-          "sha256": "382901617ac576b026b2f839d2d42a31b7869d70c87ddf224c9424dba2dc4fa6",
+          "sha256": "067055a4fdad2af5c9cb75979bed6ee079bf9be5040606b905f7dbe8b078866e",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-44600001-50000000"
@@ -985702,7 +985917,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_THIN_EXTERIOR_PROPAGATION.md",
-          "sha256": "5fd6649f31c75dc97b1bc6173ba1b77a3d7bf03a59da101127b720d23a37b5d8",
+          "sha256": "f4804c35f135146f6cde33ccc7b716dac69d7fd6c861bd4c7f47b0d28978e52f",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-THIN-EXTERIOR-EXACT-PROPAGATION"
@@ -985880,6 +986095,104 @@
           ],
           "statements": [],
           "explanation": "Full active-core width boxes and the continuous rate join, ST32–ST33"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md",
+          "sha256": "c2313b621fe921d8313a8a6186fbaba2dde922a45e3dcbb8bc3cb635d4f5617b",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-D900-FULL-COVARIANCE-FORMAL-OBSTRUCTION-0920",
+            "PIS-THREE-CELL-D900-JOINT-CLIPPED-FREQUENCY-LOCALIZATION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-CYCLIC-FREQUENCY-OBSTRUCTION-0920",
+            "PIS-THREE-CELL-D900-COHERENT-RADIAL-COVARIANCE-0918-0922",
+            "PIS-THREE-CELL-D900-FULL-COVARIANCE-FORMAL-OBSTRUCTION-0920"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Formal full-covariance completion and all rate anchors"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_FRAGMENTED_WIDTH_OBSTRUCTION.md",
+          "sha256": "1bae428e5c9b1da8c5bd6d015b7cea34b36b8598d6989ec9d734c7270aa504a3",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-FRAGMENTED-FIXED-WIDTH-MIDDLE-BAND"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-EQUAL-PAIR-UNTWISTING-FRAGMENTATION",
+            "PIS-THREE-CELL-POLAR-PERIMETER-FLOW",
+            "PIS-FIXED-COMPETITOR-FINITELY-MANY-POSITIVE-CORRELATION-CONTACTS"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Balanced finite band and positive width neighborhood, FP1–FP2"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_angular_radial_localization_0920.py",
+          "sha256": "7b058995f3eefd16792116c7b367e95efc71fdf5bcbff1a8c4573606ac7adc71",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-FULL-COVARIANCE-FORMAL-OBSTRUCTION-0920",
+            "PIS-THREE-CELL-D900-JOINT-CLIPPED-FREQUENCY-LOCALIZATION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-CYCLIC-FREQUENCY-OBSTRUCTION-0920",
+            "PIS-THREE-CELL-D900-COHERENT-RADIAL-COVARIANCE-0918-0922",
+            "PIS-THREE-CELL-D900-FULL-COVARIANCE-FORMAL-OBSTRUCTION-0920"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Formal full-covariance completion and all rate anchors"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_fragmented_width_obstruction.py",
+          "sha256": "3ec69df8b7b78254ab9376283efebc32dc2281c609e3df5ecfa83e3ee6037180",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-FRAGMENTED-FIXED-WIDTH-MIDDLE-BAND"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-EQUAL-PAIR-UNTWISTING-FRAGMENTATION",
+            "PIS-THREE-CELL-POLAR-PERIMETER-FLOW",
+            "PIS-FIXED-COMPETITOR-FINITELY-MANY-POSITIVE-CORRELATION-CONTACTS"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Balanced finite band and positive width neighborhood, FP1–FP2"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_angular_radial_localization_0920.json",
+          "sha256": "210013359810aee0d18bfda89b8674de9c281781dd150e700417aa4044423515",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-FULL-COVARIANCE-FORMAL-OBSTRUCTION-0920",
+            "PIS-THREE-CELL-D900-JOINT-CLIPPED-FREQUENCY-LOCALIZATION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-CYCLIC-FREQUENCY-OBSTRUCTION-0920",
+            "PIS-THREE-CELL-D900-COHERENT-RADIAL-COVARIANCE-0918-0922",
+            "PIS-THREE-CELL-D900-FULL-COVARIANCE-FORMAL-OBSTRUCTION-0920"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Formal full-covariance completion and all rate anchors"
         }
       ]
     },

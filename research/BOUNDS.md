@@ -565,6 +565,11 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | PIS-THREE-CELL-THIN-EXTERIOR-BUFFERED-SIGNED-ENTRY | proved | Signed Mehler force | XT5 wrong-label observation and the small global mismatch guard. | lower: 1/6 |  |
 | PIS-THREE-CELL-REFLECTED-ORBIT-TILTED-PHASE-BALANCE | proved | Inner reverse tilt magnitude | RO7 thin annular mixed geometry, rho in [.90,.96]. | lower: 2.22e-9 |  |
 | PIS-THREE-CELL-REFLECTED-ORBIT-TILTED-PHASE-BALANCE | proved | Arbitrary exterior tilt magnitude | Outside radius 2.9 for rho in [.90,.96]. | upper: 7.26e-10 |  |
+| PIS-THREE-CELL-NONLINEAR-EXTERIOR-WIDTH-VARIANCE | proved | Competitive width variance at floor 1/4 | Balanced ordinary planar profiles competitive with the simplex, d<=.01. | upper: 1320*sqrt(1-rho^2) |  |
+| PIS-THREE-CELL-D900-FULL-COVARIANCE-FORMAL-OBSTRUCTION-0920 | proved | Scaled formal contact slope slack | The specified formal completion at rho=.920. | lower: .0008 |  |
+| PIS-THREE-CELL-D900-JOINT-CLIPPED-FREQUENCY-LOCALIZATION | proved | Scaled contact slope excess | Enlarged AL2 observation region, rho in [.892,.9202]. | lower: .0009 |  |
+| PIS-THREE-CELL-THIN-EXTERIOR-GUARDED-CLUSTER-GROWTH | proved | Growth per contracted window | The nonempty XT7 guarded-cluster chain. | lower: sigma^2/(80*a) |  |
+| PIS-THREE-CELL-FRAGMENTED-FIXED-WIDTH-MIDDLE-BAND | proved | Advantage over every consecutive realization | Balanced width neighborhood and rho in [.40,.995]. | lower: 1/2500 |  |
 | JAC-CUBIC-CUBE-ZERO-SHARP29 | proved | least witness dimension | Least dimension of a rational homogeneous cubic map H with exact Jacobian nilpotency index 3 such that I-H is a polynomial automorphism and its inverse has degree 29 | upper: 195 |  |
 | JAC-PLANE-SIX-SHEET-SMOOTH-EXCEPTIONAL-FOLD-DEGREE48 | proved | exceptional-polar-fold-transverse-polynomial-degree | actual complex six-sheet plane Keller pair with a sole transposition branch and an exceptional (2,1,5) fold in its original normalized (a,b) chart | lower: 48 |  |
 | JAC-PLANE-SIX-SHEET-IMMERSED-TRANSPOSITION-FOLD-DEGREE54 | proved | exceptional-polar-fold-transverse-polynomial-degree | actual complex six-sheet plane Keller pair with an immersed sole transposition branch and an exceptional (2,1,5) fold in its original normalized (a,b) chart | lower: 54 |  |

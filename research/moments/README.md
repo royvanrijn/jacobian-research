@@ -1991,6 +1991,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | A local signed winner obstruction to thin-exterior entry | Internal result | proved | [Source](../plurality-stability/THREE_CELL_THIN_EXTERIOR_PROPAGATION.md) |
 | The exact exterior linearized equation permits small-slope nonconvergent angles | Internal result | proved | [Source](../plurality-stability/THREE_CELL_THIN_EXTERIOR_PROPAGATION.md) |
 | A signed reverse tilt excludes an entire connected thin mixed annulus | Internal result | proved | [Source](../plurality-stability/THREE_CELL_REFLECTED_ORBIT_PHASES.md) |
+| Uniform high-rate width variance from nonlinear exterior energy | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NONLINEAR_EXTERIOR_WIDTH_COMPARISON.md) |
+| A low-ray formal contact preserving the full conditional dipole covariance | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md) |
+| Joint radial localization excludes enlarged low-ray observation region through .9202 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md) |
+| An exact radius growth test excludes guarded defect clusters | Internal result | proved | [Source](../plurality-stability/THREE_CELL_THIN_EXTERIOR_PROPAGATION.md) |
+| Fragmented slices beat every consecutive realization at balanced positive widths | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FRAGMENTED_WIDTH_OBSTRUCTION.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

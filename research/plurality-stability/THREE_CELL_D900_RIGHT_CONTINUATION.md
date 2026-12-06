@@ -117,8 +117,12 @@ an absolute reserve exceeding \(5\cdot10^{-7}\). Replay the
 right bank alone and evaluate it on each triangle's exterior
 vertices and exact edge-root boxes, just as in the original
 exterior proof. Use the fixed disk norm on root boxes. The
-positive quadratic coefficient makes the interior of a circular
-clipping arc bounded by its two endpoints for that row.
+quadratic price is convex. Through any point in the clipped
+triangle, take the line perpendicular to its moment vector.
+This line remains outside the open disk. Its segment in the
+triangle has endpoints on triangle edges, where convexity on
+the outside intervals reduces the maximum to vertices and
+circle intersections.
 Every triangle inside the disk belongs to the inner domain.
 The absolute derivative charge from (RC3) is at most \(4\cdot10^{-8}\)
 throughout (RC1). Thus all width laws are covered without

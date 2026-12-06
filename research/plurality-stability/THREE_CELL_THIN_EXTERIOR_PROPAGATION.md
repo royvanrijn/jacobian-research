@@ -339,6 +339,109 @@ This example tests inference from global estimates or approximate
 winner behavior at infinity. It does not satisfy the exact
 winner equations across the joining circle.
 
+## Finite forcing along a chain of isolated defects
+
+Let \(0<e\le10^{-9}\), suppose \(A\) is an actual balanced
+maximizer with \(\gamma_2(A\ne T)<.021\), and use the exact
+price bound \(\operatorname{osc}\boldsymbol\beta<12\sqrt e\)
+proved above from (TP1). Fix one label \(i\), a physical radius
+\(a\) and a guard parameter \(D\) with
+\[
+            \sigma\le a\le \sqrt e/4000,\qquad
+                   D=\sqrt{2\log(1000/e)} .
+\]
+Let \(p_{k+1}=r p_k\) for \(0\le k<N\). At each of
+\(p_0,\dots,p_N\) assume \(A_i\) fills the annulus between
+radii \(a\) and \(a+D\sigma\), up to null sets. Inside the
+ball of radius \(a\) the labels may have arbitrary shapes
+and all three labels may occur. Let \(b_k\) be the essential
+farthest radius of a non-\(i\) point inside this ball about
+\(p_k\), taking \(b_k=0\) if their measure is zero.
+
+If the initial ball has any non-\(i\) label on a set of
+positive measure, then every subsequent ball does, and
+\[
+              b_{k+1}>b_k+\frac{\sigma^2}{80a}
+                         \quad (0\le k<N).                   \tag{XT7}
+\]
+In particular a chain with \(N\ge80a^2/\sigma^2\) cannot
+start with a defect. The centers may be arbitrarily far in
+the Gaussian tail. There is also a one-ball version: when
+\(|p|\le e^{-1/2}\), purity of \(A_i\) on the annulus
+between \(a\) and \(a+(D+1)\sigma\) about \(p\) implies
+purity of the entire inner ball.
+
+For the proof put \(q=\sigma/(2a)\le1/2\).
+Observe a point \(x\) in the \(k\)-th non-\(i\) set
+arbitrarily close to its essential farthest radius at which
+the winner condition holds. The conditional mean \(rx\)
+has radius \(r|x-p_k|\) about \(p_{k+1}\).
+The source can have a non-\(i\) label only inside the
+\((k+1)\)-st ball of radius \(b_{k+1}\), or beyond its
+guard annulus. The latter event has probability at most
+\(\exp(-D^2/2)=e/1000\).
+If \(b_{k+1}=0\) this already contradicts the winner
+condition at \(x\), since a winning non-\(i\) label requires
+conditional non-\(i\) probability at least
+\((1-\operatorname{osc}\boldsymbol\beta)/2\).
+
+If \(b_{k+1}>0\), orient the first coordinate in the
+direction of the mean relative to \(p_{k+1}\).
+For the conditional source to lie in its ball one needs
+\[
+ Y_1\le \sqrt{b_{k+1}^2-\sigma^2 Z_2^2}
+                   \le b_{k+1}-\frac{\sigma^2 Z_2^2}{2a} .
+\]
+When the square root is unavailable the ball event is empty.
+It follows that the ball probability is at most
+\(\mathbb E\Phi(X-q Z_2^2)\), where
+\(X=(b_{k+1}-r|x-p_k|)/\sigma\).
+If the claimed growth fails, then at the essential farthest
+radius
+\[
+   \frac{b_{k+1}-rb_k}{\sigma}
+       \le \frac{\sigma}{80a}+\frac{(1-r)a}{\sigma}
+       < q/20.
+\]
+Use \(a^2<(1+r)/80\) for the strict inequality.
+We may therefore choose the actual winner point close
+enough to that radius that \(X\le q/20\).
+
+The elementary normal bound
+\[
+          \mathbb E\Phi(q/20-qZ_2^2)\le\tfrac12-.04 q
+\]
+follows by restricting the decrement from \(\Phi(q/20)\)
+to \(1\le |Z_2|\le2\). This event has probability greater
+than \(1/5\), and the decrement on it is at least
+\(q\phi(1/2)>.34q\). Meanwhile
+\(\Phi(q/20)\le 1/2+.02q\).
+Thus the total conditional non-\(i\) probability is at
+most \(1/2-.04q+e/1000\).
+Since \(q\ge1800\sqrt e\), this is strictly less than
+\((1-\operatorname{osc}\boldsymbol\beta)/2\), the required
+winner floor. This proves (XT7).
+
+For the one-ball version use its own center \(p\) as both
+the observation and source center. Their conditional radial
+means satisfy \(|rx-p|\ge r|x-p|-(1-r)|p|\).
+At the essential farthest radius \(b\le a\), the numerator
+in \(X\) is therefore at most \((1-r)(a+|p|)\).
+The given bounds imply \(a(a+|p|)/(1+r)<1/40\), so again
+\(X<q/20\) close enough to that radius. The conditional
+mean can move off the ball by at most \((1-r)|p|<\sigma\),
+which accounts for the one additional noise length in
+the annular guard. The same normal test excludes the defect.
+
+Connected-component topology does not provide these guard
+hypotheses. Disjoint components can be arbitrarily close,
+and contraction of the observation center can land near a
+different component or a principal interface. The argument
+applies to a whole cluster of arbitrary topology if its
+guard contains a single pure label. It leaves open clusters
+that are attached to a principal transition or lack the
+stated separation along the chain.
+
 ## A bounded-slope obstruction at the linearized level
 
 Fix \(9/10\le r<1\). There are solutions of the exterior
