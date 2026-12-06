@@ -25884,6 +25884,76 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** An ordinary reflection-even competitor keeps all widths by correcting each nested-arc overlap. A finite Gaussian affine comparison uses moment matching, exact quota repair and a directed gap to a one-dimensional projection. The rank argument uses cubic quota-repair cost versus quadratic stability gain.
 
+### PIS-THREE-CELL-D900-RECENTERED-RAY-BALANCED-BAND-23-25
+
+[Recentered width-price comparison on two moment regions through .920](plurality-stability/THREE_CELL_D900_RECENTER_0920.md)
+
+**Exact scope:** Strict aligned-arc comparison on [.892,.920] for balanced measurable widths in either joint region [.208,.229]×[.106,.125] with y2−(5/9)x2≤−.230 or [.172,.201]×[.166,.196] with x2−.65y2≥.196. The same label order is used for both physical probes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** A full continuum residual row, two directed conditional support polygons and all clipped vertices give .920 reserves exceeding .035 and .017. Strict .892 exterior comparison and a curvature debit of .00294 close both region-specific same-profile bands.
+
+### PIS-THREE-CELL-D900-SINGLE-FIXED-QUADRATIC-RAY-OBSTRUCTION-23-25
+
+[Exact Jensen obstruction to a single fixed-quadratic .920 price](plurality-stability/THREE_CELL_D900_SINGLE_PRICE_OBSTRUCTION_0920.md)
+
+**Exact scope:** In the stated ray complement at .920, every single upper price of the form affine plus the canonical c=.8 penalty Θ has worst upper value >.00163 on feasible heads. Three alternative continuum Gram penalties with larger radial diagonal allowances avoid that specific six-profile witness.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Five exactly balanced rational width profiles yield an exact convex combination matching the base profile head. Directed head variance and a positive polar head lower bound prove the obstruction; the alternative Gram pivots and positive polar tail verify the narrower obstruction scope.
+
+### PIS-THREE-CELL-D900-VERTEX-INTERPOLATED-WIDTH-PRICE
+
+[Exact interpolation guards for head-dependent signed width prices](plurality-stability/THREE_CELL_D900_SINGLE_PRICE_OBSTRUCTION_0920.md)
+
+**Exact scope:** For a common valid residual row and positive head quadratic, a finite family of signed tests at moment vertices gives the convex-combination bound IP1. The stated endpoint and pair guards imply strict width comparison throughout the complete moment polytope.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Expand the quadratic costs of the radial and angular tests, the head quadratic and the head-linear prices under the same barycentric weights. The exact pointwise support is convex in the averaged tests.
+
+### PIS-THREE-CELL-LATENT-SHORT-SCORE-MARGINAL-OBSTRUCTION
+
+[Exact saturation of a latent angular marginal-score relaxation](plurality-stability/THREE_CELL_LATENT_MARGINAL_MIXABILITY.md)
+
+**Exact scope:** For the stated interior opposite-transfer widths, the three independently aligned latent score laws have an exact simplex-valued coupling under AMX1. AMX2 covers common symmetric log-concave blur and the stated bounded family of Gaussian short clips. In the common-blur case the relaxation can also retain the sharp scalar first-derivative bound AMX3.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Construct an exact law on simplex edges with the prescribed transitions and vertex atoms. Concavity of density at quantiles and controlled density ratios compare the transition measures. Edge quantile paths give a continuous coupling with the scalar derivative bound.
+
+### PIS-THREE-CELL-ORIGIN-SCORE-PRESSURE-BAND-116-125
+
+[Unrestricted-width comparison from the center score through .928](plurality-stability/THREE_CELL_AP4_CENTER_PRESSURE.md)
+
+**Exact scope:** For every balanced nonconstant measurable width profile with nonnegative aligned gain at r∈[.892,.928], the scaled center score moment has norm larger than .043 times the square root of the directed AP4 row energy. Equal unadjusted scores at the origin force the balanced simplex among actual planar partitions with at least simplex stability.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Keep the balanced Gaussian origin probe and the negative even angular terms in the exact AP4 head Gram. Directed rank-one projection with a frozen midpoint and explicit tilted reciprocal-row drift verifies all nine slabs.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

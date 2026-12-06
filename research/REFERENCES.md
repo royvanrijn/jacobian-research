@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2105 cited resources; 627 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2107 cited resources; 627 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-253 scoped comparisons name 604 DAG nodes, including 187 of 6044 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+253 scoped comparisons name 604 DAG nodes, including 187 of 6049 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -1178,6 +1178,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [John-type theorems for generalized arithmetic progressions and iterated sumsets](https://arxiv.org/abs/math/0701005v2) | paper | source_read | [arithmetic/sources/tao-vu-discrete-john-0701005v2.pdf](arithmetic/sources/tao-vu-discrete-john-0701005v2.pdf) :: Theorem 1.6 | 3 uses; ARITH-ABC-SIGNED-VALUATION-GRID-STRIP-RANK-TWO-COMPRESSION, EXT-ABC-TAO-VU-DISCRETE-JOHN-LATTICE |
 | [Joint distribution of factorial units and valuations in translated intervals](https://hexagonmath.org/pdf/2611.00310v1) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; FACT-ERDOS404-DENSE-TRUNCATED-UNIT-OBSTRUCTION, GAP-FACT-ERDOS404-CONSTANT-DERIVATIVE-EXPONENTIAL-COLLISIONS, GAP-FACT-ERDOS404-PRIME41-UNBOUNDED-JUMPS |
 | [Joint equidistribution of CM points](https://annals.math.princeton.edu/wp-content/uploads/annals-v189-n1-p04-s.pdf) | paper | source_read | [arithmetic/sources/khayutin-joint-cm-2019.pdf](arithmetic/sources/khayutin-joint-cm-2019.pdf) :: Definition2.8p167;AppendixAPropositionA.1pp256-257;unusedA.6dyadiclinediscrepancyexcluded | 5 uses; ARITH-MS-FLAGSHIP-LEM-FORM-IDEAL-SHADOW, ARITH-MS-FLAGSHIP-LEM-NORM-GENUS, ARITH-PRIMITIVE-FORM-IDEAL-SHADOW, EXT-ORDER-PROPER-IDEALS-GENUS |
+| [Joint Mixability](https://doi.org/10.1287/moor.2015.0755) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [K-full integers between successive k-th powers](https://doi.org/10.1016/j.indag.2011.08.003) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; ARITH-ERDOS942-COPRIME-OCCUPANCY-DENSITY |
 | [K3 A New Problem List in Low Dimensional Topology](https://bpb-us-e2.wpmucdn.com/websites.umass.edu/dist/b/22144/files/2026/04/K3-problem-list-watermarked.pdf) | paper | application_pending | not retained; citation/application boundary recorded | 4 uses;  |
 | [Karpenko, Three theorems on common splitting fields of central simple algebras, formula in Lemma III.2](https://sites.ualberta.ca/~karpenko/publ/lnk.pdf) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
@@ -1442,6 +1443,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [On four-sheeted polynomial mappings of C2. II. The general case](https://doi.org/10.1070/IM2000v064n01ABEH000273) | paper | source_read | [jacobian/monodromy-theory/sources/domrina-four-sheeted-general-2000.pdf](jacobian/monodromy-theory/sources/domrina-four-sheeted-general-2000.pdf) :: Introduction unnumbered main theorem,p1; generic fibre degree definition; PartII allremainingcases; proof concludesp32 | 1 uses; EXT-DOMRINA-GENERAL-FOUR-SHEET |
 | [On Galois extensions of a maximal cyclotomic field](https://www.mathnet.ru/eng/im1682) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-ABC-BELYI-THREE-POINT-DESCENT |
 | [On Galois extensions with prescribed decomposition groups](https://arxiv.org/pdf/1911.08742v3) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-DICKSON-LOCALLY-CYCLIC-AFFINE-GALOIS-EXACT-COUNT, ARITH-DICKSON-PRESCRIBED-NONSPLIT-GLOBAL-EXACT-DISCRIMINANTS-COUNT, ARITH-DICKSON-TAME-DIHEDRAL-FIXED-BASE-AND-ROOT-DISCRIMINANT-LIMIT, GAP-ARITH-DICKSON-PRESCRIBED-NONSPLIT-LOCAL-GLOBAL-REALIZATION |
+| [On general minimax theorems](https://doi.org/10.2140/pjm.1958.8.171) | paper | source_read | not retained; citation/application boundary recorded | 1 uses;  |
 | [On germs of mappings C^2 → C^2](https://www.math.univ-toulouse.fr/~orevkov/k-en.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; DIX-SMOOTH-RAMIFICATION-MONOMIAL-BRANCH-DEGREE, DIX-SMOOTH-RAMIFICATION-MULTIPLICITY-TWO-NORMAL-FORM |
 | [On Goren–Oort stratification for quaternionic Shimura varieties](https://arxiv.org/html/1308.0790v2#S5.SS1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-RM-SPLIT-GOREN-OORT-DEGREE |
 | [On higher congruences between automorphic forms](https://arxiv.org/abs/1302.2381) | paper | source_read | [arithmetic/sources/berger-klosin-kramer-higher-congruences-2014.pdf](arithmetic/sources/berger-klosin-kramer-higher-congruences-2014.pdf) :: Proposition 4.3 and Example 5.3, comparison with the sum of pairwise depths | 1 uses; ARITH-ABC-FREY-SIGNED-CONGRUENCE-TANGENT-PARTITIONS |

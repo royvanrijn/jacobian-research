@@ -40495,6 +40495,123 @@
           "replay_commands": [
             "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_radial_cooccurrence.py"
           ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-RECENTERED-RAY-BALANCED-BAND-23-25",
+          "title": "Recentered width-price comparison on two moment regions through .920",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
+          "scope": "Strict aligned-arc comparison on [.892,.920] for balanced measurable widths in either joint region [.208,.229]×[.106,.125] with y2−(5/9)x2≤−.230 or [.172,.201]×[.166,.196] with x2−.65y2≥.196. The same label order is used for both physical probes.",
+          "verification_note": "A full continuum residual row, two directed conditional support polygons and all clipped vertices give .920 reserves exceeding .035 and .017. Strict .892 exterior comparison and a curvature debit of .00294 close both region-specific same-profile bands.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_recenter_0920.py",
+          "artifact_hash": "sha256:8e6aa60cd77589aff4b02373e41ad7dd9b05b959f9bd19e3bd6e5c167303a173",
+          "evidence": [
+            "plurality-stability/three_cell_d900_recenter_0920_balanced.json",
+            "plurality-stability/three_cell_d900_recenter_0920_ray.json"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_recenter_0920.py"
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-SINGLE-FIXED-QUADRATIC-RAY-OBSTRUCTION-23-25",
+          "title": "Exact Jensen obstruction to a single fixed-quadratic .920 price",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_SINGLE_PRICE_OBSTRUCTION_0920.md",
+          "scope": "In the stated ray complement at .920, every single upper price of the form affine plus the canonical c=.8 penalty Θ has worst upper value >.00163 on feasible heads. Three alternative continuum Gram penalties with larger radial diagonal allowances avoid that specific six-profile witness.",
+          "verification_note": "Five exactly balanced rational width profiles yield an exact convex combination matching the base profile head. Directed head variance and a positive polar head lower bound prove the obstruction; the alternative Gram pivots and positive polar tail verify the narrower obstruction scope.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_single_price_obstruction_0920.py",
+          "artifact_hash": "sha256:219651ba35e7a75160a2204aa34fa3b1be3b11a64119be6ac815326e8e754c06",
+          "evidence": [
+            "plurality-stability/three_cell_d900_single_price_obstruction_0920.json"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_single_price_obstruction_0920.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Worst upper value of a single affine-plus-canonical-quadratic width price on the ray complement",
+              "sense": "lower",
+              "expression": "163/100000",
+              "domain": "The stated two-probe ray complement at correlation .920 with the fixed canonical c=.8 penalty Θ."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-VERTEX-INTERPOLATED-WIDTH-PRICE",
+          "title": "Exact interpolation guards for head-dependent signed width prices",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_SINGLE_PRICE_OBSTRUCTION_0920.md",
+          "scope": "For a common valid residual row and positive head quadratic, a finite family of signed tests at moment vertices gives the convex-combination bound IP1. The stated endpoint and pair guards imply strict width comparison throughout the complete moment polytope.",
+          "verification_note": "Expand the quadratic costs of the radial and angular tests, the head quadratic and the head-linear prices under the same barycentric weights. The exact pointwise support is convex in the averaged tests.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": []
+        },
+        {
+          "id": "PIS-THREE-CELL-LATENT-SHORT-SCORE-MARGINAL-OBSTRUCTION",
+          "title": "Exact saturation of a latent angular marginal-score relaxation",
+          "canonical_source": "plurality-stability/THREE_CELL_LATENT_MARGINAL_MIXABILITY.md",
+          "scope": "For the stated interior opposite-transfer widths, the three independently aligned latent score laws have an exact simplex-valued coupling under AMX1. AMX2 covers common symmetric log-concave blur and the stated bounded family of Gaussian short clips. In the common-blur case the relaxation can also retain the sharp scalar first-derivative bound AMX3.",
+          "verification_note": "Construct an exact law on simplex edges with the prescribed transitions and vertex atoms. Concavity of density at quantiles and controlled density ratios compare the transition measures. Edge quantile paths give a continuous coupling with the scalar derivative bound.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": []
+        },
+        {
+          "id": "PIS-THREE-CELL-ORIGIN-SCORE-PRESSURE-BAND-116-125",
+          "title": "Unrestricted-width comparison from the center score through .928",
+          "canonical_source": "plurality-stability/THREE_CELL_AP4_CENTER_PRESSURE.md",
+          "scope": "For every balanced nonconstant measurable width profile with nonnegative aligned gain at r∈[.892,.928], the scaled center score moment has norm larger than .043 times the square root of the directed AP4 row energy. Equal unadjusted scores at the origin force the balanced simplex among actual planar partitions with at least simplex stability.",
+          "verification_note": "Keep the balanced Gaussian origin probe and the negative even angular terms in the exact AP4 head Gram. Directed rank-one projection with a frozen midpoint and explicit tilted reciprocal-row drift verifies all nine slabs.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_ap4_center_pressure.py",
+          "artifact_hash": "sha256:31448d6938bfa3dd37bba1634b06701929acc07f5ceddd922f49f3ded14e379e",
+          "evidence": [],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_ap4_center_pressure.py --workers 2"
+          ],
+          "bounds": [
+            {
+              "quantity": "Scaled origin score norm divided by square root of the AP4 row energy",
+              "sense": "lower",
+              "expression": "43/1000",
+              "domain": "Every balanced nonconstant profile with nonnegative aligned-arc gain at r∈[.892,.928]."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -603928,6 +604045,81 @@
           "sha256": "4cf9cd16d7cde918476726eeccb5dd4c6bb09d9cece6d3e0952aaa12cebfd52f",
           "locator": "CO1–CO5 and the finite affine argument"
         }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-RECENTERED-RAY-BALANCED-BAND-23-25",
+        "premises": [
+          "PIS-THREE-CELL-D900-CORNER-COMPLETE-BAND-23-25",
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-RECENTERED-RAY-BALANCED-BAND-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
+          "sha256": "00e51e77bf5bdfc293a10216a9de7c2c042e216febdf497b8408e955b2cf3a50",
+          "locator": "Continuous regional comparison and directed replay"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-SINGLE-FIXED-QUADRATIC-RAY-OBSTRUCTION-23-25",
+        "premises": [
+          "PIS-THREE-CELL-D900-RECENTERED-RAY-BALANCED-BAND-23-25",
+          "PIS-THREE-CELL-D900-CORNER-COMPLETE-BAND-23-25"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-SINGLE-FIXED-QUADRATIC-RAY-OBSTRUCTION-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_SINGLE_PRICE_OBSTRUCTION_0920.md",
+          "sha256": "f5eb1cf05ff4e806191ff3b7fc0ace9f5a840d7cb4091375f148658c8efd42d3",
+          "locator": "Jensen loss, directed witness and competing quadratic penalties"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-VERTEX-INTERPOLATED-WIDTH-PRICE",
+        "premises": [
+          "PIS-THREE-CELL-D900-CORNER-COMPLETE-BAND-23-25"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-VERTEX-INTERPOLATED-WIDTH-PRICE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_SINGLE_PRICE_OBSTRUCTION_0920.md",
+          "sha256": "f5eb1cf05ff4e806191ff3b7fc0ace9f5a840d7cb4091375f148658c8efd42d3",
+          "locator": "Interpolating a finite family of prices (IP1)"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-LATENT-SHORT-SCORE-MARGINAL-OBSTRUCTION",
+        "premises": [
+          "PIS-THREE-CELL-LATENT-TRIPLE-FULL-KERNEL-LOSS",
+          "PIS-THREE-CELL-OPPOSITE-TRANSFER-ANGULAR-LIMITS"
+        ],
+        "conclusion": "PIS-THREE-CELL-LATENT-SHORT-SCORE-MARGINAL-OBSTRUCTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_LATENT_MARGINAL_MIXABILITY.md",
+          "sha256": "d7f5f154650661076e410df45c70dc02e7f519d494a02cafc065d15638c56a26",
+          "locator": "AMX1–AMX3 and the simplex-edge construction"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-ORIGIN-SCORE-PRESSURE-BAND-116-125",
+        "premises": [
+          "PIS-THREE-CELL-ALIGNED-PAIR-ONE-PROBE-088-095",
+          "PIS-THREE-CELL-SHARP-ALIGNED-PAIR-DIFFERENCE",
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+        ],
+        "conclusion": "PIS-THREE-CELL-ORIGIN-SCORE-PRESSURE-BAND-116-125",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_AP4_CENTER_PRESSURE.md",
+          "sha256": "810acbd464e9c1bd6f0cfe817e57e0510744714263e9f95f24468ba1024a4e99",
+          "locator": "OP1–OP2, balanced signed Gram and the pressure-or-displacement bound"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -697898,6 +698090,53 @@
               "locator": "The Gaussian areas of smoothed graphs",
               "role": "application_unverified",
               "application_locator": "Equation (1.7)"
+            }
+          ]
+        },
+        {
+          "id": "REF-PIS-SION-MINIMAX",
+          "title": "On general minimax theorems",
+          "title_status": "source_title",
+          "citation": "Maurice Sion, Pacific Journal of Mathematics 8 (1958), 171–176.",
+          "urls": [
+            "https://doi.org/10.2140/pjm.1958.8.171",
+            "https://msp.org/pjm/1958/8-1/pjm-v8-n1-p14-p.pdf"
+          ],
+          "local_sources": [],
+          "identifiers": {
+            "doi": "10.2140/pjm.1958.8.171"
+          },
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "The corollary on p. 174 uses one compact convex space and upper/lower semicontinuity with quasi-concavity and quasi-convexity. The width laws form a compact convex product and the Lagrangian is continuous and affine/convex.",
+          "uses": [
+            {
+              "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
+              "locator": "What convexification could prevent",
+              "role": "mathematical_input",
+              "application_locator": "One-compact-space corollary, p. 174"
+            }
+          ]
+        },
+        {
+          "id": "REF-PIS-WANG-WANG-JOINT-MIXABILITY",
+          "title": "Joint Mixability",
+          "title_status": "source_title",
+          "citation": "Bin Wang and Ruodu Wang, Mathematics of Operations Research 41 (2016).",
+          "urls": [
+            "https://doi.org/10.1287/moor.2015.0755"
+          ],
+          "local_sources": [],
+          "identifiers": {
+            "doi": "10.1287/moor.2015.0755"
+          },
+          "resource_type": "paper",
+          "verification": "citation_only",
+          "uses": [
+            {
+              "path": "plurality-stability/THREE_CELL_LATENT_MARGINAL_MIXABILITY.md",
+              "locator": "The marginal relaxation",
+              "role": "context"
             }
           ]
         }
@@ -974774,6 +975013,189 @@
           ],
           "statements": [],
           "explanation": "Fitting retains the complete two leading sampled angular blocks. The directed proof evaluates joint continuum support with the exact balanced inverse-Gram residual, validates the conditional moment rectangle and checks all twelve product vertices. The exact .920 upper bound on the clipped product is below -.01825. The prior binary cap and .892 endpoint complete the triangle."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_AP4_CENTER_PRESSURE.md",
+          "sha256": "810acbd464e9c1bd6f0cfe817e57e0510744714263e9f95f24468ba1024a4e99",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-ORIGIN-SCORE-PRESSURE-BAND-116-125"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-ALIGNED-PAIR-ONE-PROBE-088-095",
+            "PIS-THREE-CELL-SHARP-ALIGNED-PAIR-DIFFERENCE",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "OP1–OP2, balanced signed Gram and the pressure-or-displacement bound"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
+          "sha256": "00e51e77bf5bdfc293a10216a9de7c2c042e216febdf497b8408e955b2cf3a50",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-D900-RECENTERED-RAY-BALANCED-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-CORNER-COMPLETE-BAND-23-25",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Continuous regional comparison and directed replay"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_D900_SINGLE_PRICE_OBSTRUCTION_0920.md",
+          "sha256": "f5eb1cf05ff4e806191ff3b7fc0ace9f5a840d7cb4091375f148658c8efd42d3",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-D900-SINGLE-FIXED-QUADRATIC-RAY-OBSTRUCTION-23-25",
+            "PIS-THREE-CELL-D900-VERTEX-INTERPOLATED-WIDTH-PRICE"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-RECENTERED-RAY-BALANCED-BAND-23-25",
+            "PIS-THREE-CELL-D900-CORNER-COMPLETE-BAND-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Jensen loss, directed witness and competing quadratic penalties"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_LATENT_MARGINAL_MIXABILITY.md",
+          "sha256": "d7f5f154650661076e410df45c70dc02e7f519d494a02cafc065d15638c56a26",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-LATENT-SHORT-SCORE-MARGINAL-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-LATENT-TRIPLE-FULL-KERNEL-LOSS",
+            "PIS-THREE-CELL-OPPOSITE-TRANSFER-ANGULAR-LIMITS"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "AMX1–AMX3 and the simplex-edge construction"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_ap4_center_pressure.py",
+          "sha256": "31448d6938bfa3dd37bba1634b06701929acc07f5ceddd922f49f3ded14e379e",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-ORIGIN-SCORE-PRESSURE-BAND-116-125"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-ALIGNED-PAIR-ONE-PROBE-088-095",
+            "PIS-THREE-CELL-SHARP-ALIGNED-PAIR-DIFFERENCE",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "OP1–OP2, balanced signed Gram and the pressure-or-displacement bound"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_recenter_0920.py",
+          "sha256": "8e6aa60cd77589aff4b02373e41ad7dd9b05b959f9bd19e3bd6e5c167303a173",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-RECENTERED-RAY-BALANCED-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-CORNER-COMPLETE-BAND-23-25",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Continuous regional comparison and directed replay"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_single_price_obstruction_0920.py",
+          "sha256": "219651ba35e7a75160a2204aa34fa3b1be3b11a64119be6ac815326e8e754c06",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-SINGLE-FIXED-QUADRATIC-RAY-OBSTRUCTION-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-RECENTERED-RAY-BALANCED-BAND-23-25",
+            "PIS-THREE-CELL-D900-CORNER-COMPLETE-BAND-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Jensen loss, directed witness and competing quadratic penalties"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_recenter_0920_balanced.json",
+          "sha256": "0efe2a066d925845d5efacd0ae503400e58f1811dd2fa6bf7b12d658a3f1ec1d",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-RECENTERED-RAY-BALANCED-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-CORNER-COMPLETE-BAND-23-25",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Continuous regional comparison and directed replay"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_recenter_0920_ray.json",
+          "sha256": "aea36eab1b36422885552c2f419645b04b0fffbbbf7049a3d46cecc95391349c",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-RECENTERED-RAY-BALANCED-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-CORNER-COMPLETE-BAND-23-25",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Continuous regional comparison and directed replay"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_single_price_obstruction_0920.json",
+          "sha256": "c137deb03e31f573703db1dd2ca0a35dbe88855394e73ef6ac138ae659f0ca00",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-SINGLE-FIXED-QUADRATIC-RAY-OBSTRUCTION-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-RECENTERED-RAY-BALANCED-BAND-23-25",
+            "PIS-THREE-CELL-D900-CORNER-COMPLETE-BAND-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Jensen loss, directed witness and competing quadratic penalties"
         }
       ]
     },

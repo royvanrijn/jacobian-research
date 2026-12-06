@@ -1849,6 +1849,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Joint signed residual certificate on the complete .920 corner triangle | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_CORNER_COMPLETE_0920.md) |
 | Exact angular losses for opposite radial transfers | Internal result | proved | [Source](../plurality-stability/THREE_CELL_OPPOSITE_TRANSFER_ANGULAR_LIMIT.md) |
 | Radial label co-occurrence and finite affine comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_COOCCURRENCE.md) |
+| Recentered width-price comparison on two moment regions through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_RECENTER_0920.md) |
+| Exact Jensen obstruction to a single fixed-quadratic .920 price | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_SINGLE_PRICE_OBSTRUCTION_0920.md) |
+| Exact interpolation guards for head-dependent signed width prices | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_SINGLE_PRICE_OBSTRUCTION_0920.md) |
+| Exact saturation of a latent angular marginal-score relaxation | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LATENT_MARGINAL_MIXABILITY.md) |
+| Unrestricted-width comparison from the center score through .928 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_AP4_CENTER_PRESSURE.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
