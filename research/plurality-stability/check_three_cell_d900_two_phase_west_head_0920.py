@@ -118,7 +118,14 @@ def verify_geometry(state):
         assert value<enclose(q)
         W=HEAD.clip(W,v,q)
     assert W==tuple(parse(u)for u in source["second"])
-    W=HEAD.clip(W,(Q(1),Q(0)),Q(0))
+    region=state["region"]
+    assert region in ("west","top","apex")
+    if region=="west":
+        W=HEAD.clip(W,(Q(1),Q(0)),Q(0))
+    else:
+        lower=Q(".255") if region=="top" else Q(".28")
+        W=HEAD.clip(W,(Q(-1),Q(0)),Q(0))
+        W=HEAD.clip(W,(Q(0),Q(-1)),-lower)
     assert W
     base=tuple((parse(u),Q(c))for u,c in state["base_queries"])
     for a,d in base:
@@ -192,7 +199,7 @@ def verify_cover(state,price):
     assert not nodes
     proved=Q(state["directed_outside_upper"])
     assert worst<enclose(proved)
-    print("West whole joint outside upper",float(worst),"leaves",len(state["frontier"]),
+    print(state["region"],"whole joint outside upper",float(worst),"leaves",len(state["frontier"]),
           "elapsed",perf_counter()-clock,flush=True)
     return proved
 
@@ -204,6 +211,7 @@ def main():
     args=parser.parse_args()
     state=json.loads(args.head.read_text())
     price=json.loads(args.price.read_text())
+    assert state["region"]=="west"
     upper=verify_cover(state,price)
     # This independent intercept upper is verified by the matching signed
     # radial and phase-price replay. This entry point checks the head cover.

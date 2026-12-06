@@ -26094,6 +26094,76 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** The retained two-harmonic radial variance and the balanced signed two-probe residual price are combined with a complete directed bisection cover of the joint ten-dimensional head. Exact secants and certified linear support cover every leaf. The .920 margin suffices for the squared-rate chord from the .892 theorem.
 
+### PIS-THREE-CELL-ANGULAR-RADIAL-RANK-ONE-VARIANCE
+
+[Angular weighted variance with one additional radial probe](plurality-stability/THREE_CELL_ANGULAR_RADIAL_RANK_ONE.md)
+
+**Exact scope:** At r=.920 and .950 in both leading angular harmonics, the full weighted angular Dirichlet form dominates the stated stronger variance after retaining one additional radial sine moment. The .920 coefficients are .29186 and .30387, and the .950 coefficients .18750 and .19451.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The Laguerre expansion and a reciprocal Bessel row bound control the full tail. Directed weighted Gram pivots bound the finite centered operator by a scalar plus a probe, and functional calculus converts this to an exact variance inequality.
+
+### PIS-THREE-CELL-D900-TOP-FULL-JOINT-REGION-BAND-23-25
+
+[Complete D900 top head region through .920](plurality-stability/THREE_CELL_D900_ANGULAR_VARIANCE_0920.md)
+
+**Exact scope:** Every measurable balanced circular width profile with first physical head in [.172,.201]×[.166,.196] and signed second-head coordinates x2≥0,y2≥.255 has strictly negative independently aligned-arc gain throughout [.892,.920]. The upper cap y2≥.28 has the stronger .920 reserve.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The 161-leaf finite joint head secants are verified with the balanced radial and two angular phase prices. Clipping the established .892 tree gives eleven intersecting leaves and a uniform left reserve, which together with the right reserve pays the squared-rate chord. The 61-leaf upper-cap comparison has a larger right endpoint reserve.
+
+### PIS-THREE-CELL-CONTINUOUS-WIDTH-GROUPED-ANGULAR-PENALTY
+
+[Uniform mixed-kernel angular penalty for two continuous width ranges](plurality-stability/THREE_CELL_CONTINUOUS_WIDTH_GROUPED_ANGULAR_PENALTY.md)
+
+**Exact scope:** For the stated two equally weighted width groups with a fixed spectator width, a common box mixture of relative bandwidth at most .01 and separated continuous width ranges give loss greater than 10^-5 L. The group means of all three labels are kept exactly. The inequality includes fragmented ordinary slices and applies to a positive-width Gaussian latent extraction.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Conserved separate means make the split error a scalar call gap. An occupation estimate forces four score traversals whose duration contradicts the marginal convex-order caps. This estimate has a fixed order-L coefficient as widths vary within the prescribed ranges. A scoped numerical diagnostic on the .97 and .98 step witnesses finds a tiny extracted contribution.
+
+### PIS-THREE-CELL-D900-PROJECTED-PERIMETER-PRICE-23-25
+
+[A directed projected-perimeter penalty for .920 width prices](plurality-stability/THREE_CELL_D900_PROJECTED_PERIMETER_PRICE_0920.md)
+
+**Exact scope:** Every actual balanced planar maximizer at 0<r≤.920 has Gaussian perimeter below 1.44 and obeys the corresponding exact projected variance budget. At .920 the stated two-probe radial curvature remains positive after the variance price .0015 over all ordinary-balanced measurable profiles.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use the simplex value, ordinary Parseval and concavity of minus x log x for a directed uniform derivative ceiling. The radial multiplication bound dominates the panel mean operator and is checked by inverse Gram with a geometric tail on the modified sharp row.
+
+### PIS-THREE-CELL-D900-PERIMETER-ENLARGED-JOINT-REGION-BAND-23-25
+
+[Projected perimeter closes the enlarged central .920 product region](plurality-stability/THREE_CELL_D900_PROJECTED_PERIMETER_PRICE_0920.md)
+
+**Exact scope:** For actual balanced planar maximizers at any r in [.892,.920], the stated two physical rectangles and twelve weighted sine intervals cannot all lie in the 96-fold enlargement of the reference width-law neighborhood.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Reprice on 53 actual projected-perimeter panels with the uniform Jensen ceiling. Directed radial secants, width interpolation, signed angular variance and exact outside vertices give .920 deficit above .00316. The same-profile chord pays the full band.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

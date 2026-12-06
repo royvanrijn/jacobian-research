@@ -40731,7 +40731,7 @@
           "verification_note": "The full-kernel spectral gap supports a tangent subtracting a finite weighted variance. Directed secants keep its negative angular curvature and the same weighted means jointly, verify the stated boxes, bound signed tails and join to the .892 endpoint.",
           "state": "proved",
           "checker": "plurality-stability/check_three_cell_d900_angular_variance_0920.py",
-          "artifact_hash": "sha256:9a5d162fef71c4cbf53e25d5ede86df65c57aaea439fef0292a672225b082887",
+          "artifact_hash": "sha256:45b7d700eb242049012bc12022261f5411c8439c87c2e5e6080bd5e08c181ffd",
           "evidence": [
             "plurality-stability/three_cell_d900_angular_variance_0920.json",
             "plurality-stability/check_three_cell_radial_angular_price_secants.py",
@@ -40862,7 +40862,7 @@
           "verification_note": "The retained two-harmonic radial variance and the balanced signed two-probe residual price are combined with a complete directed bisection cover of the joint ten-dimensional head. Exact secants and certified linear support cover every leaf. The .920 margin suffices for the squared-rate chord from the .892 theorem.",
           "state": "proved",
           "checker": "plurality-stability/check_three_cell_d900_angular_variance_0920.py",
-          "artifact_hash": "sha256:9a5d162fef71c4cbf53e25d5ede86df65c57aaea439fef0292a672225b082887",
+          "artifact_hash": "sha256:45b7d700eb242049012bc12022261f5411c8439c87c2e5e6080bd5e08c181ffd",
           "evidence": [
             "plurality-stability/three_cell_d900_two_phase_west_head_0920.json",
             "plurality-stability/three_cell_d900_two_phase_west_price_0920.json",
@@ -40884,6 +40884,201 @@
               "sense": "lower",
               "expression": "227/100000",
               "domain": "Entire west head region, including all feasible weighted sine means."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-ANGULAR-RADIAL-RANK-ONE-VARIANCE",
+          "title": "Angular weighted variance with one additional radial probe",
+          "canonical_source": "plurality-stability/THREE_CELL_ANGULAR_RADIAL_RANK_ONE.md",
+          "scope": "At r=.920 and .950 in both leading angular harmonics, the full weighted angular Dirichlet form dominates the stated stronger variance after retaining one additional radial sine moment. The .920 coefficients are .29186 and .30387, and the .950 coefficients .18750 and .19451.",
+          "verification_note": "The Laguerre expansion and a reciprocal Bessel row bound control the full tail. Directed weighted Gram pivots bound the finite centered operator by a scalar plus a probe, and functional calculus converts this to an exact variance inequality.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_angular_radial_rank_one.py",
+          "artifact_hash": "sha256:c2d430705a7e089a269a53dc7520438ba43813f8834885a9453f711b15cdeb07",
+          "evidence": [
+            "plurality-stability/three_cell_angular_radial_rank_one.json"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_angular_radial_rank_one.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Weighted angular variance coefficient with the specified extra probe",
+              "sense": "lower",
+              "expression": "14593/50000",
+              "domain": "r=23/25, harmonic m=1"
+            },
+            {
+              "quantity": "Weighted angular variance coefficient with the specified extra probe",
+              "sense": "lower",
+              "expression": "30387/100000",
+              "domain": "r=23/25, harmonic m=2"
+            },
+            {
+              "quantity": "Weighted angular variance coefficient with the specified extra probe",
+              "sense": "lower",
+              "expression": "3/16",
+              "domain": "r=19/20, harmonic m=1"
+            },
+            {
+              "quantity": "Weighted angular variance coefficient with the specified extra probe",
+              "sense": "lower",
+              "expression": "19451/100000",
+              "domain": "r=19/20, harmonic m=2"
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-TOP-FULL-JOINT-REGION-BAND-23-25",
+          "title": "Complete D900 top head region through .920",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_ANGULAR_VARIANCE_0920.md",
+          "scope": "Every measurable balanced circular width profile with first physical head in [.172,.201]×[.166,.196] and signed second-head coordinates x2≥0,y2≥.255 has strictly negative independently aligned-arc gain throughout [.892,.920]. The upper cap y2≥.28 has the stronger .920 reserve.",
+          "verification_note": "The 161-leaf finite joint head secants are verified with the balanced radial and two angular phase prices. Clipping the established .892 tree gives eleven intersecting leaves and a uniform left reserve, which together with the right reserve pays the squared-rate chord. The 61-leaf upper-cap comparison has a larger right endpoint reserve.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_angular_variance_0920.py",
+          "artifact_hash": "sha256:45b7d700eb242049012bc12022261f5411c8439c87c2e5e6080bd5e08c181ffd",
+          "evidence": [
+            "plurality-stability/three_cell_d900_two_phase_top_head_0920.json",
+            "plurality-stability/three_cell_d900_two_phase_top_price_0920.json",
+            "plurality-stability/three_cell_d900_two_phase_apex_head_0920.json",
+            "plurality-stability/three_cell_d900_two_phase_apex_price_0920.json",
+            "plurality-stability/three_cell_d900_exterior_0892.json.xz",
+            "plurality-stability/check_three_cell_d900_two_phase_west_head_0920.py",
+            "plurality-stability/check_three_cell_radial_angular_price_secants.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_angular_variance_0920.py --case top && OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_angular_variance_0920.py --case apex"
+          ],
+          "bounds": [
+            {
+              "quantity": "Simplex aligned-arc deficit at .892",
+              "sense": "lower",
+              "expression": "699/1000000",
+              "domain": "The full first box of the balanced .920 region."
+            },
+            {
+              "quantity": "Simplex aligned-arc deficit at .920",
+              "sense": "lower",
+              "expression": "269/500000",
+              "domain": "Entire top head region, including all feasible weighted sine means."
+            },
+            {
+              "quantity": "Simplex aligned-arc deficit at .920",
+              "sense": "lower",
+              "expression": "21/5000",
+              "domain": "The upper cap x2≥0,y2≥.28 in the same first box."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-CONTINUOUS-WIDTH-GROUPED-ANGULAR-PENALTY",
+          "title": "Uniform mixed-kernel angular penalty for two continuous width ranges",
+          "canonical_source": "plurality-stability/THREE_CELL_CONTINUOUS_WIDTH_GROUPED_ANGULAR_PENALTY.md",
+          "scope": "For the stated two equally weighted width groups with a fixed spectator width, a common box mixture of relative bandwidth at most .01 and separated continuous width ranges give loss greater than 10^-5 L. The group means of all three labels are kept exactly. The inequality includes fragmented ordinary slices and applies to a positive-width Gaussian latent extraction.",
+          "verification_note": "Conserved separate means make the split error a scalar call gap. An occupation estimate forces four score traversals whose duration contradicts the marginal convex-order caps. This estimate has a fixed order-L coefficient as widths vary within the prescribed ranges. A scoped numerical diagnostic on the .97 and .98 step witnesses finds a tiny extracted contribution.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "plurality-stability/experiment_three_cell_grouped_width_penalty.py",
+            "plurality-stability/three_cell_compatible_polar_inputs.json"
+          ],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [],
+          "bounds": [
+            {
+              "quantity": "Normalized angular loss on the matched two-group extraction",
+              "sense": "lower",
+              "expression": "L/100000",
+              "domain": "Continuous width ranges and common blur satisfying the stated bandwidth and separation hypotheses."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-PROJECTED-PERIMETER-PRICE-23-25",
+          "title": "A directed projected-perimeter penalty for .920 width prices",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_PROJECTED_PERIMETER_PRICE_0920.md",
+          "scope": "Every actual balanced planar maximizer at 0<r≤.920 has Gaussian perimeter below 1.44 and obeys the corresponding exact projected variance budget. At .920 the stated two-probe radial curvature remains positive after the variance price .0015 over all ordinary-balanced measurable profiles.",
+          "verification_note": "Use the simplex value, ordinary Parseval and concavity of minus x log x for a directed uniform derivative ceiling. The radial multiplication bound dominates the panel mean operator and is checked by inverse Gram with a geometric tail on the modified sharp row.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_width_variance_price_0920.py",
+          "artifact_hash": "sha256:e5406f8c476cf1133cdfc43c5a0a405d02d097985d49febaa9ecbfeee560c774",
+          "evidence": [
+            "plurality-stability/three_cell_d900_width_graph_obstruction_0920.json",
+            "plurality-stability/three_cell_d900_single_price_obstruction_0920.json"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_width_variance_price_0920.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Gaussian perimeter ceiling for actual balanced maximizers",
+              "sense": "upper",
+              "expression": "36/25",
+              "domain": "Every positive correlation at most 23/25."
+            },
+            {
+              "quantity": "Admissible projected perimeter price for the stated corrected radial curvature",
+              "sense": "lower",
+              "expression": "3/2000",
+              "domain": "The 53 selected panels, the stated two-probe quadratic and r=23/25."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-PERIMETER-ENLARGED-JOINT-REGION-BAND-23-25",
+          "title": "Projected perimeter closes the enlarged central .920 product region",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_PROJECTED_PERIMETER_PRICE_0920.md",
+          "scope": "For actual balanced planar maximizers at any r in [.892,.920], the stated two physical rectangles and twelve weighted sine intervals cannot all lie in the 96-fold enlargement of the reference width-law neighborhood.",
+          "verification_note": "Reprice on 53 actual projected-perimeter panels with the uniform Jensen ceiling. Directed radial secants, width interpolation, signed angular variance and exact outside vertices give .920 deficit above .00316. The same-profile chord pays the full band.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_projected_perimeter_price_0920.py",
+          "artifact_hash": "sha256:306c28c075ebdfcc229dd1e4101221c69b4bccf2bea652969256bb8ba112dff0",
+          "evidence": [
+            "plurality-stability/three_cell_d900_projected_perimeter_price_0920.json",
+            "plurality-stability/check_three_cell_d900_width_variance_price_0920.py",
+            "plurality-stability/check_three_cell_radial_angular_price_secants.py",
+            "plurality-stability/three_cell_d900_angular_variance_0920.json"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_projected_perimeter_price_0920.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Simplex aligned-arc deficit at rate .920 for profiles satisfying WP1",
+              "sense": "lower",
+              "expression": "79/25000",
+              "domain": "The stated 96-fold enlarged joint product region."
             }
           ]
         }
@@ -604484,7 +604679,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_ANGULAR_VARIANCE_0920.md",
-          "sha256": "46e730bfae5c27fc9bafd0a372f0b47c966456caece174a1c2daf58851e59839",
+          "sha256": "7e6c122490ed922e84b9c613ac348632da6b6e4f97212249b9176db0dcbf3013",
           "locator": "AV1, the signed finite-tail accounting and the two directed regional comparisons"
         }
       },
@@ -604547,8 +604742,83 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_ANGULAR_VARIANCE_0920.md",
-          "sha256": "46e730bfae5c27fc9bafd0a372f0b47c966456caece174a1c2daf58851e59839",
+          "sha256": "7e6c122490ed922e84b9c613ac348632da6b6e4f97212249b9176db0dcbf3013",
           "locator": "Complete west region and its squared-rate chord"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-ANGULAR-RADIAL-RANK-ONE-VARIANCE",
+        "premises": [
+          "PIS-THREE-CELL-ANGULAR-RADIAL-SPECTRAL-GAP"
+        ],
+        "conclusion": "PIS-THREE-CELL-ANGULAR-RADIAL-RANK-ONE-VARIANCE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_ANGULAR_RADIAL_RANK_ONE.md",
+          "sha256": "adb13ad80ebd904b819c8743a68da8bed965ba8a855b82d3b1dfc1bec7efd348",
+          "locator": "RP1–RP4, directed angular Gram and the appended single moment"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-TOP-FULL-JOINT-REGION-BAND-23-25",
+        "premises": [
+          "PIS-THREE-CELL-D900-WEST-FULL-JOINT-REGION-BAND-23-25",
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-TOP-FULL-JOINT-REGION-BAND-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_ANGULAR_VARIANCE_0920.md",
+          "sha256": "7e6c122490ed922e84b9c613ac348632da6b6e4f97212249b9176db0dcbf3013",
+          "locator": "Complete top region and the clipped .892 comparison"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-CONTINUOUS-WIDTH-GROUPED-ANGULAR-PENALTY",
+        "premises": [
+          "PIS-THREE-CELL-TWO-TYPE-GROUPED-ANGULAR-PENALTY",
+          "PIS-THREE-CELL-ANGULAR-AGGREGATE-TRANSLATION-OBSTRUCTION"
+        ],
+        "conclusion": "PIS-THREE-CELL-CONTINUOUS-WIDTH-GROUPED-ANGULAR-PENALTY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_CONTINUOUS_WIDTH_GROUPED_ANGULAR_PENALTY.md",
+          "sha256": "3f1232d8d97ca6d55ee50af3325381af667393b4810547c9ee93a1b0acafecbb",
+          "locator": "GWS1–GWS2, the occupation contradiction and the eligible mixed kernel"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-PROJECTED-PERIMETER-PRICE-23-25",
+        "premises": [
+          "PIS-THREE-CELL-WIDTH-LAW-PERIMETER-BUDGET",
+          "PIS-THREE-CELL-D900-WEIGHTED-ANGULAR-VARIANCE-REGIONS-23-25"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-PROJECTED-PERIMETER-PRICE-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_PROJECTED_PERIMETER_PRICE_0920.md",
+          "sha256": "40ba2f53b81ad09045de117e5c8fe61bdf99559d57d45b373f618512a7af0fcf",
+          "locator": "WP1–WP2, uniform value-conditioned perimeter ceiling and the directed corrected radial row"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-PERIMETER-ENLARGED-JOINT-REGION-BAND-23-25",
+        "premises": [
+          "PIS-THREE-CELL-D900-PROJECTED-PERIMETER-PRICE-23-25",
+          "PIS-THREE-CELL-D900-WEIGHTED-ANGULAR-VARIANCE-REGIONS-23-25",
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-PERIMETER-ENLARGED-JOINT-REGION-BAND-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_PROJECTED_PERIMETER_PRICE_0920.md",
+          "sha256": "40ba2f53b81ad09045de117e5c8fe61bdf99559d57d45b373f618512a7af0fcf",
+          "locator": "Enlarged central region for actual maximizer widths and its same-profile chord"
         }
       }
     ],
@@ -625142,6 +625412,7 @@
             "https://dlmf.nist.gov/5.2.E1",
             "https://dlmf.nist.gov/16.8.E3",
             "https://dlmf.nist.gov/18.18.E28",
+            "https://dlmf.nist.gov/18.18.E27",
             "https://dlmf.nist.gov/18.7.E11",
             "https://dlmf.nist.gov/18.9.T1",
             "https://dlmf.nist.gov/9.9.i",
@@ -625672,6 +625943,12 @@
               "locator": "The exact extraction problem for prescribed slices",
               "role": "context",
               "application_locator": "§3.5(v), Gauss quadrature"
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_ANGULAR_RADIAL_RANK_ONE.md",
+              "locator": "The full angular row and One probe from a weighted Gram matrix",
+              "role": "context",
+              "application_locator": "Equations 13.2.1 and 18.18.27"
             }
           ],
           "verification": "source_read",
@@ -966822,7 +967099,7 @@
         },
         {
           "path": "plurality-stability/check_three_cell_radial_angular_price_secants.py",
-          "sha256": "5dbcafce58202e41a1990c58a973c788b13cf36d083ef2346e2b89e2b75fdc4a",
+          "sha256": "5269c060fc74a1fe0fc949d2a16ede82264d43a91b619ae7a8523df185f081f3",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-D875-ANGULAR-CHORD-087",
@@ -975771,7 +976048,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_D900_ANGULAR_VARIANCE_0920.md",
-          "sha256": "46e730bfae5c27fc9bafd0a372f0b47c966456caece174a1c2daf58851e59839",
+          "sha256": "7e6c122490ed922e84b9c613ac348632da6b6e4f97212249b9176db0dcbf3013",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-D900-WEIGHTED-ANGULAR-VARIANCE-REGIONS-23-25",
@@ -975833,7 +976110,7 @@
         },
         {
           "path": "plurality-stability/check_three_cell_d900_angular_variance_0920.py",
-          "sha256": "9a5d162fef71c4cbf53e25d5ede86df65c57aaea439fef0292a672225b082887",
+          "sha256": "45b7d700eb242049012bc12022261f5411c8439c87c2e5e6080bd5e08c181ffd",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-D900-WEIGHTED-ANGULAR-VARIANCE-REGIONS-23-25",
@@ -975855,7 +976132,7 @@
         },
         {
           "path": "plurality-stability/check_three_cell_d900_two_phase_west_head_0920.py",
-          "sha256": "5a928f4bf6de25309dafc313e493d89913c37c3ec5e46e5400252556d83f4973",
+          "sha256": "a99ce17ef20badfcb806f530c3a0aaa0bbf68508d0a4d2ce95e252484e512013",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-D900-WEST-FULL-JOINT-REGION-BAND-23-25"
@@ -975946,6 +976223,245 @@
           ],
           "statements": [],
           "explanation": "Complete west region and its squared-rate chord"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_ANGULAR_RADIAL_RANK_ONE.md",
+          "sha256": "adb13ad80ebd904b819c8743a68da8bed965ba8a855b82d3b1dfc1bec7efd348",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-ANGULAR-RADIAL-RANK-ONE-VARIANCE"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-ANGULAR-RADIAL-SPECTRAL-GAP"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "RP1–RP4, directed angular Gram and the appended single moment"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_CONTINUOUS_WIDTH_GROUPED_ANGULAR_PENALTY.md",
+          "sha256": "3f1232d8d97ca6d55ee50af3325381af667393b4810547c9ee93a1b0acafecbb",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-CONTINUOUS-WIDTH-GROUPED-ANGULAR-PENALTY"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-TWO-TYPE-GROUPED-ANGULAR-PENALTY",
+            "PIS-THREE-CELL-ANGULAR-AGGREGATE-TRANSLATION-OBSTRUCTION"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "GWS1–GWS2, the occupation contradiction and the eligible mixed kernel"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_D900_PROJECTED_PERIMETER_PRICE_0920.md",
+          "sha256": "40ba2f53b81ad09045de117e5c8fe61bdf99559d57d45b373f618512a7af0fcf",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-D900-PROJECTED-PERIMETER-PRICE-23-25",
+            "PIS-THREE-CELL-D900-PERIMETER-ENLARGED-JOINT-REGION-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-WIDTH-LAW-PERIMETER-BUDGET",
+            "PIS-THREE-CELL-D900-WEIGHTED-ANGULAR-VARIANCE-REGIONS-23-25",
+            "PIS-THREE-CELL-D900-PROJECTED-PERIMETER-PRICE-23-25",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "WP1–WP2, uniform value-conditioned perimeter ceiling and the directed corrected radial row"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_angular_radial_rank_one.py",
+          "sha256": "c2d430705a7e089a269a53dc7520438ba43813f8834885a9453f711b15cdeb07",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-ANGULAR-RADIAL-RANK-ONE-VARIANCE"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-ANGULAR-RADIAL-SPECTRAL-GAP"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "RP1–RP4, directed angular Gram and the appended single moment"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_projected_perimeter_price_0920.py",
+          "sha256": "306c28c075ebdfcc229dd1e4101221c69b4bccf2bea652969256bb8ba112dff0",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-PERIMETER-ENLARGED-JOINT-REGION-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-PROJECTED-PERIMETER-PRICE-23-25",
+            "PIS-THREE-CELL-D900-WEIGHTED-ANGULAR-VARIANCE-REGIONS-23-25",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Enlarged central region for actual maximizer widths and its same-profile chord"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_width_variance_price_0920.py",
+          "sha256": "e5406f8c476cf1133cdfc43c5a0a405d02d097985d49febaa9ecbfeee560c774",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-PROJECTED-PERIMETER-PRICE-23-25",
+            "PIS-THREE-CELL-D900-PERIMETER-ENLARGED-JOINT-REGION-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-WIDTH-LAW-PERIMETER-BUDGET",
+            "PIS-THREE-CELL-D900-WEIGHTED-ANGULAR-VARIANCE-REGIONS-23-25",
+            "PIS-THREE-CELL-D900-PROJECTED-PERIMETER-PRICE-23-25",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "WP1–WP2, uniform value-conditioned perimeter ceiling and the directed corrected radial row"
+        },
+        {
+          "path": "plurality-stability/experiment_three_cell_grouped_width_penalty.py",
+          "sha256": "5ab1578772857592fdf728b43c5abfe7d3c83dcfe463a989970e1b8033d277ea",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-CONTINUOUS-WIDTH-GROUPED-ANGULAR-PENALTY"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-TWO-TYPE-GROUPED-ANGULAR-PENALTY",
+            "PIS-THREE-CELL-ANGULAR-AGGREGATE-TRANSLATION-OBSTRUCTION"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "GWS1–GWS2, the occupation contradiction and the eligible mixed kernel"
+        },
+        {
+          "path": "plurality-stability/three_cell_angular_radial_rank_one.json",
+          "sha256": "5123ed50b25bad98ec4cd44a2a0ff0e3024dfaa4b60dbfa9c8af8d0b126f3833",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-ANGULAR-RADIAL-RANK-ONE-VARIANCE"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-ANGULAR-RADIAL-SPECTRAL-GAP"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "RP1–RP4, directed angular Gram and the appended single moment"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_projected_perimeter_price_0920.json",
+          "sha256": "fed5aacc3a33c372a22ecac182d961f6f31643f850613a0bdcf6475229582c4d",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-PERIMETER-ENLARGED-JOINT-REGION-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-PROJECTED-PERIMETER-PRICE-23-25",
+            "PIS-THREE-CELL-D900-WEIGHTED-ANGULAR-VARIANCE-REGIONS-23-25",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Enlarged central region for actual maximizer widths and its same-profile chord"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_two_phase_apex_head_0920.json",
+          "sha256": "b160f9bdfc017284e4d632760e401d6bbd1d29d09dde6c139dd3b491045ee0fa",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-TOP-FULL-JOINT-REGION-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-WEST-FULL-JOINT-REGION-BAND-23-25",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Complete top region and the clipped .892 comparison"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_two_phase_apex_price_0920.json",
+          "sha256": "9fe139e50ca158041a38ed65e56fdb085e2764d7eba6d27b6a4e0b11f4ea6308",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-TOP-FULL-JOINT-REGION-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-WEST-FULL-JOINT-REGION-BAND-23-25",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Complete top region and the clipped .892 comparison"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_two_phase_top_head_0920.json",
+          "sha256": "4028c791449ecd0047ce29a748770584b0955375179ccbc3b4f9567b8141e83f",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-TOP-FULL-JOINT-REGION-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-WEST-FULL-JOINT-REGION-BAND-23-25",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Complete top region and the clipped .892 comparison"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_two_phase_top_price_0920.json",
+          "sha256": "a4103b1c710bf29c0ecbf8314f4c266e7429dd018ffd9d3295dde9a94a313af6",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-TOP-FULL-JOINT-REGION-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-WEST-FULL-JOINT-REGION-BAND-23-25",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Complete top region and the clipped .892 comparison"
         }
       ]
     },

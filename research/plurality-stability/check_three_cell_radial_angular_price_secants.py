@@ -176,15 +176,27 @@ def angular_row_mass(rate, diagonal_order, m):
                /(factorial(n)*(m*pi)**2) for n in range(m,diagonal_order+1,2))
 
 
-def certify_price(args, radial_residual=None, angular_gap=None):
+def certify_price(args, radial_residual=None, angular_gap=None,
+                  variance_weights=None, perimeter_cost=Q(0)):
     """Bound a point price with optional retained weighted angular variances.
 
     angular_gap, when given, is (fraction, mean_prices). For its harmonics
     the caller adds the quadratic and linear prices of the normalized means
     against angular_row_mass, using the same diagonal order.
+
+    variance_weights are nonnegative, piecewise constant radial debits.
+    The supplied residual template includes the corresponding change in
+    radial curvature and constant. The debit vanishes on the last panel.
     """
     rate, upper, edges, idx, price, schedule, row_scale, sharp, fine, probe, params = args
     ref, direction = probe
+    assert perimeter_cost>=0
+    if variance_weights is None:
+        assert perimeter_cost==0
+    else:
+        assert radial_residual is not None
+        assert len(variance_weights)==len(edges)-1 and variance_weights[-1]==0
+        assert all(w>=0 for w in variance_weights)
     assert 0 < rate <= upper < 1 and sharp and fine and row_scale == 1
     assert edges[0] == 1 and edges[-1] == 0
     assert all(a > b for a,b in zip(edges,edges[1:]))
@@ -228,6 +240,8 @@ def certify_price(args, radial_residual=None, angular_gap=None):
     panels,quad,tail_phi,factors,pi=prepare(rate,upper,integration_probe_rate,directions,denominator,edges,schedule,N,polar,diag)
     radial_tail = sum(tail_phi) if multiple else tail_phi[0]*sum(abs(a) for a in eta)
     total=(radial_tail+(-enclose(END)).exp()*sum(map(abs,xi)))*arb(2)/3
+    if variance_weights is not None:
+        total+=enclose(perimeter_cost)
 
     if radial_residual is not None:
         total+=radial_residual.fixed_cost+radial_residual.coefficient_error
@@ -291,6 +305,10 @@ def certify_price(args, radial_residual=None, angular_gap=None):
         moments.append(terms)
     memo=None
     for ste,w0,w1,rw,c0,c1,guard,F,Fpp,g,gpp,hpp,F0,F1,g0,g1,h0,h1,ri,ci in panels:
+        if variance_weights is not None:
+            debit=enclose(variance_weights[ste])
+            c0=c0-debit
+            c1=c1-debit
         def ang(g, expand=False):
             out=[]
             for m,terms in enumerate(moments):

@@ -139,11 +139,41 @@ contact slope assumption.
 · [Complete directed tree](three_cell_d900_two_phase_west_head_0920.json)
 · [West price](three_cell_d900_two_phase_west_price_0920.json)
 
+## Complete top region
+
+The same first box now also closes on the entire region
+\(x_2\ge0,\ y_2\ge.255\). The two-harmonic price and its directed
+161-leaf joint head tree give a \(.920\) deficit greater than
+\(.000538\) for all jointly feasible sine means. At \(.892\),
+intersect the established exterior tree with the first box.
+This gives 11 intersecting leaves and uses five raw prices.
+On each clipped polygon, the convex quadratic price attains
+its maximum at a vertex. The largest upper bound over the
+polygons is below \(-.000699\).
+
+In the squared-rate comparison the endpoint payments satisfy
+\[
+ \left(\sqrt{.000699/.892}+\sqrt{.000538/.920}\right)^2
+    > \frac{9/5}{2}(.920^2-.892^2)^2.
+\]
+Both endpoints therefore join across \([.892,.920]\) for
+every profile in the full top region. The same procedure on
+the smaller upper cap \(x_2\ge0,\ y_2\ge.28\) gives the
+stronger \(.920\) deficit \(.00420\) using 61 leaves. Either
+proof allows arbitrary measurable width profiles there.
+
+[Top head tree](three_cell_d900_two_phase_top_head_0920.json)
+· [Top price](three_cell_d900_two_phase_top_price_0920.json)
+· [Upper-cap head tree](three_cell_d900_two_phase_apex_head_0920.json)
+· [Upper-cap price](three_cell_d900_two_phase_apex_price_0920.json)
+· [.892 exterior certificate](THREE_CELL_D900_EXTERIOR_0892.md)
+
 The original fixed-head law makes the independent tangents positive.
 The improvement here is the retained negative angular variance and
-shared nonlinear moments. The upper and width-law regions condition on their
-sine means. The west region closes for all its jointly feasible means.
-The remaining joint moment regions are needed for unrestricted .920.
+shared nonlinear moments. The original upper slice and width-law neighborhood use specified
+sine means. The larger west and top regions cover all their jointly
+feasible means. The positive-\(x_2\) region below \(y_2=.255\) and
+other surviving first heads remain to be covered for unrestricted .920.
 
     OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_angular_variance_0920.py
 

@@ -1864,6 +1864,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Second-order error for averaging actual labels on radial panels | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WIDTH_LAW_PERIMETER_BUDGET.md) |
 | An angular compatibility penalty for two resolved radial width types | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TWO_TYPE_GROUPED_ANGULAR_PENALTY.md) |
 | Complete D900 west head region through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ANGULAR_VARIANCE_0920.md) |
+| Angular weighted variance with one additional radial probe | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ANGULAR_RADIAL_RANK_ONE.md) |
+| Complete D900 top head region through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ANGULAR_VARIANCE_0920.md) |
+| Uniform mixed-kernel angular penalty for two continuous width ranges | Internal result | proved | [Source](../plurality-stability/THREE_CELL_CONTINUOUS_WIDTH_GROUPED_ANGULAR_PENALTY.md) |
+| A directed projected-perimeter penalty for .920 width prices | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_PROJECTED_PERIMETER_PRICE_0920.md) |
+| Projected perimeter closes the enlarged central .920 product region | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_PROJECTED_PERIMETER_PRICE_0920.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
