@@ -114,30 +114,27 @@ maximizing tests on every surviving leaf.
 
 ## Remaining roots after the compact-core and upper-strip comparisons
 
-The far-west tip treats \(.06775\le x_1\le.106\) at
-\(.1355\le y_1\le.142\), and the adjoining two slices treat
-\(.106\le x_1\le.138\) up to the older upper comparisons.
-Since \(y_1\le2x_1\), no additional lower \(x_1\) values are
-possible when \(y_1\ge.1355\). Thus the full upper strip
-\(y_1\ge.1355\) is excluded throughout \([.892,.920]\).
-[Far-west tip](THREE_CELL_D900_FAR_WEST_TIP_0920.md)
-· [Adjoining slices](THREE_CELL_D900_HIGH_X_ROOT_SLICES_0920.md).
+The upper strips and western slices cover every ordered
+first head with \(y_1\ge.125\) throughout \([.892,.920]\).
+The lower and upper slices also cover all of original root 250,
+including its boundary. In original root 249 the upper comparison
+covers \(y_1\ge.0862\).
+[Complete \(.125\) strip](THREE_CELL_D900_FAR_WEST_125_0920.md)
+· [Root 250 floor](THREE_CELL_D900_RESIDUAL_ROOT250_FLOOR_0920.md)
+· [Upper part of root 249](THREE_CELL_D900_RESIDUAL_ROOT249_UPPER_0920.md).
 
-The new lower and upper slices also cover all of original
-root 250, including its boundary. The compact-core
-comparison (CI1) now covers \(x_1\le4\cdot10^{-13}\).
-Keep the exterior overlap \([3\cdot10^{-13},4\cdot10^{-13}]\).
-Intersect the original roots with
+The origin-centered relative comparison covers
+\(x_1\le4\cdot10^{-9}\). The exterior frontier starts at
+\(3\cdot10^{-9}\). Intersect the original roots with
 \[
-           x_1\ge3\cdot10^{-13},\qquad y_1\le.1355,
+           x_1\ge3\cdot10^{-9},\qquad y_1\le.125,
 \]
-and remove root 250. Exactly 34 nonempty roots remain, with
-original labels 216–249. These retain all sixteen RF1 rows
-and all exact boundary points of the residual domain.
-Any other previously proved conditional exclusion still applies
-to the same candidate inside these roots.
-[Root 250 floor](THREE_CELL_D900_RESIDUAL_ROOT250_FLOOR_0920.md)
-· [Relative comparison (CI1)](THREE_CELL_D900_COMPACT_CORE_INNER_0920.md).
+discard root 250 and impose \(y_1\le.0862\) in root 249.
+Exactly 22 nonempty roots remain, with original labels 228–249.
+These retain all sixteen RF1 rows and all boundary points of the
+residual domain. Any other previously proved conditional exclusion
+still applies to the same candidate inside these roots.
+[Origin-centered comparison (OC1)](THREE_CELL_D900_ORIGIN_CENTERED_INNER_0920.md).
 
 The checker emits the active four-dimensional H-representations with
 `--active-json`. The positive anchor ceiling and the need for a

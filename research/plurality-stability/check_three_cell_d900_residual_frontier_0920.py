@@ -129,18 +129,24 @@ def roots():
 
 def active_roots():
     """Retain the original root labels and the new inner overlap."""
-    floor, cap = Q("3e-13"), Q(".1355")
+    floor, cap = Q("3e-9"), Q(".125")
     for index, root in enumerate(roots()):
         if index == 250:
             continue
         first = clip(root["first"], (-Q(1), Q(0)), -floor)
         if first:
             first = clip(first, (Q(0), Q(1)), cap)
+        if not first:
+            continue
+        rows = root["rows"] + (
+            ((-Q(1), Q(0), Q(0), Q(0)), -floor),
+            ((Q(0), Q(1), Q(0), Q(0)), cap),
+        )
+        if index == 249:
+            y_limit = Q(".0862")
+            first = clip(first, (Q(0), Q(1)), y_limit)
+            rows += (((Q(0), Q(1), Q(0), Q(0)), y_limit),)
         if first:
-            rows = root["rows"] + (
-                ((-Q(1), Q(0), Q(0), Q(0)), -floor),
-                ((Q(0), Q(1), Q(0), Q(0)), cap),
-            )
             yield dict(index=index, first=first, rows=rows)
 
 
@@ -169,8 +175,8 @@ def main():
           "inner overlap roots", certified, "unresolved", len(boxes)-certified)
     print("FB1 uniform gain ceiling on these roots", upper, flush=True)
     active = tuple(active_roots())
-    assert tuple(root["index"] for root in active) == tuple(range(216, 250))
-    print("remaining joint roots", len(active), "original labels 216 through 249", flush=True)
+    assert tuple(root["index"] for root in active) == tuple(range(228, 250))
+    print("remaining joint roots", len(active), "original labels 228 through 249", flush=True)
 
 
 if __name__ == "__main__":
