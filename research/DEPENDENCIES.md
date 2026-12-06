@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 17622 claim/source nodes, 14325 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 750; proved: 16798.
+The graph contains 17628 claim/source nodes, 14331 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 750; proved: 16804.
 
 The complete endpoint inventory contains 752 records. Curated topic obligation lists omit 103 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -2334,6 +2334,12 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | [PIS-THREE-CELL-FINITE-ENERGY-TRANSPORT-0920](plurality-stability/THREE_CELL_D900_ENERGY_TRANSPORT_TEST.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-NEAR-ONE-BINARY-FORCE-TRANSPORT-SUPPORT](plurality-stability/THREE_CELL_NEAR_ONE_FORCE_TRANSPORT_171.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-342](plurality-stability/THREE_CELL_NEAR_ONE_FORCE_TRANSPORT_171.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-BOUNDED-ALIGNED-ARC-LOSS-MARGIN](plurality-stability/THREE_CELL_ANGULAR_TRANSLATION_OBSTRUCTION.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-SHARP-RELATIVE-ANGULAR-SHORTFALL-ORDER](plurality-stability/THREE_CELL_ANGULAR_TRANSLATION_OBSTRUCTION.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-EUCLIDEAN-TRIPOD-RELATIVE-SCORE-COERCIVITY](plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-D900-ANTIPODAL-ENERGY-0920](plurality-stability/THREE_CELL_D900_ANTIPODAL_ENERGY_0920.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-TWO-OBSERVATION-WINNER-BASIN-90-91](plurality-stability/THREE_CELL_TWO_OBSERVATION_WINNER_BASIN.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-TWO-OBSERVATION-DILATION-ENTRY-90-91](plurality-stability/THREE_CELL_TWO_OBSERVATION_WINNER_BASIN.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -2873,7 +2879,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 83 routes (5133 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 83 routes (5139 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

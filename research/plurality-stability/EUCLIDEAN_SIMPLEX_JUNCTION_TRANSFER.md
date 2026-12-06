@@ -174,6 +174,22 @@ so a uniform estimate (ET5) cannot have \(\alpha<1/2\).
 A separate localization or a sharper comparison sensitive to
 the geometry of the defects is needed at the larger radius.
 
+For three cells, (QJ17) proves (ET5) for every ordinary
+competitor, with \(c=1/(1.2\cdot10^7)\) and \(\alpha=2\).
+Indeed the Euclidean convolved contrast is at most the
+linear contrast at every transfer point, and the linear
+regret is controlled by (RC3). The absorption in (ET6) then
+holds for \(1\le R\le c_0e^{-2/3}\) with an absolute
+\(c_0>0\), since \(e^2(R+1)R^2\) can be made small on that
+range. Thus the comparison is strict for every nonzero
+ordinary defect supported in a centered physical ball of
+radius at most \(c_0 e^{1/3}\), with relative bound
+\(c'R^{-2}\) when the support radius is \(eR\).
+This statement uses the entire compact defect and no mass
+constraint. It does not improve the cutoff scale for actual
+maximizers cited above.
+[Relative Euclidean coercivity (QJ17)](THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md#relative-score-coercivity-for-arbitrary-compact-changes).
+
 Conversely, even nonnegative sign in the unrestricted Euclidean
 comparison is necessary for exact balanced Gaussian optimality
 along any sequence with \(e\downarrow0\). To see this, take a fixed

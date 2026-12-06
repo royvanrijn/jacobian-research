@@ -425,6 +425,48 @@ width proportional to \(t\) and length proportional to \(R\)
 there, so \(m\) is at least a constant times \(tR\).
 [Cutoff translation estimate (J4)](EUCLIDEAN_THREE_CELL_JUNCTION.md#a-fractional-obstruction-to-convex-total-variation-calibration)
 
+
+## Relative score coercivity for arbitrary compact changes
+
+For an ordinary Euclidean competitor \(B=Y\) off \(B_R\), \(R\ge1\),
+let \(L_1(B)\) be the Euclidean score regret in (ET1). Then
+\[
+              \mathcal J(B)\ge \frac{L_1(B)}{1.2\cdot10^7 R^2}.
+                                                               \tag{QJ17}
+\]
+No mass constraint or restriction on the transfer arrows is needed.
+
+Indeed (RC3) bounds the linear regret \(L_{\rm lin}\) by
+\(1.2\cdot10^7 R^2\mathcal J(B)\). In the reference simplex, the
+difference of its two linear score vectors has unit length and
+points normally into the first of the two cells. The linear
+regret on an \(i\)-to-\(j\) transfer is therefore the distance
+to their tie plane. The Euclidean convolved score contrast
+\(G*(1_{Y_i}-1_{Y_j})\) vanishes on that plane by reflection
+and has normal Lipschitz constant at most
+\(\mathbb E|Z|=\sqrt{2/\pi}<1\), for scalar standard normal
+\(Z\). The bound follows by differentiating the Gaussian
+density, since the indicator contrast has absolute value at
+most one. Integrating over the transfers gives
+\(L_1(B)\le L_{\rm lin}\), proving (QJ17). The cutoff translations
+in (J4) have regret of order \(R\) at fixed nonzero translation
+and relative cut of order at most \(R^{-1}\), so the power two
+in the relative comparison is sharp.
+
+Equations (ET1)–(ET6) now transfer (QJ17) to all Gaussian defects
+supported in a ball of physical radius at most \(c e^{1/3}\),
+for an absolute \(c>0\) and all sufficiently small
+\(e=\sqrt{2(1-\rho)}\). More precisely, for a centered physical
+ball of radius \(eR\) with \(1\le R\le c e^{-2/3}\), the deficit
+is at least \(c'R^{-2}\) times the exact Gaussian regret for an
+absolute \(c'>0\). This comparison allows unrestricted topology
+inside the ball. A localization or gluing argument is still
+needed to apply it to a whole arbitrary maximizer.
+
+[Quantitative linear-score comparison (RC3)](THREE_CELL_NEAR_ONE_RELATIVE_CURVATURE.md#squared-fiber-deviations-and-linear-score-regret)
+· [Gaussian change-of-kernel estimate (ET1)–(ET6)](EUCLIDEAN_SIMPLEX_JUNCTION_TRANSFER.md#comparing-a-weighted-gaussian-cut-to-ordinary-euclidean-cuts)
+· [Cutoff translations (J4)](EUCLIDEAN_THREE_CELL_JUNCTION.md#a-fractional-obstruction-to-convex-total-variation-calibration).
+
 ## Pinning a noise-scale model without enumeration
 
 Let \(u\) be an ordinary Euclidean unit-kernel profile

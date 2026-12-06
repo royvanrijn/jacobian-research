@@ -27438,6 +27438,90 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Quantify the shorter binary support by force transport, and compose with revised packing, far inversion, launch and good-shell geometry. The inherited stage checks with new directed bounds give positive final relative midpoint and exterior coefficients throughout the added decade.
 
+### PIS-THREE-CELL-BOUNDED-ALIGNED-ARC-LOSS-MARGIN
+
+[A bounded Hessian witness quantifies missing angular compensation](plurality-stability/THREE_CELL_ANGULAR_TRANSLATION_OBSTRUCTION.md)
+
+**Exact scope:** The stated bounded balanced exponential profile yields a positive independently aligned-arc Hessian throughout [.964,1). Even sixty percent of its exact pairwise compensation leaves a positive direction throughout [.995,1). The earlier rate .9622 for an aligned obstruction remains in force. The new directed lower bounds concern this one profile and the relaxed Hessian.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Integrate each Gaussian monomial explicitly. Subtract the ordinary mean before evaluating the positive part. Cancel it inside all differences before evaluation, so the normalized expression and its derivative extend to rho=1. Verify complete derivative covers for both expressions.
+
+### PIS-THREE-CELL-SHARP-RELATIVE-ANGULAR-SHORTFALL-ORDER
+
+[The uniform relative angular coefficient tolerance has square-root order](plurality-stability/THREE_CELL_ANGULAR_TRANSLATION_OBSTRUCTION.md)
+
+**Exact scope:** For rho>=.95 the exact pairwise angular Hessian remains strictly negative in every nonzero bounded balanced width direction with a uniform relative shortfall at most sqrt(1-rho^2)/10000. It remains so with the stated simultaneous concentration cutoff. A constant relative shortfall at least 15*sqrt(1-rho^2) and at most one produces a positive direction. This is a quadratic comparison at equal widths.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use the reflected even OU gap and a neighboring-interval chain to bound the compensation's localized row integral by the Dirichlet energy divided by sqrt(1-rho^2). The truncated translation trial supplies the matching necessary order.
+
+### PIS-THREE-CELL-EUCLIDEAN-TRIPOD-RELATIVE-SCORE-COERCIVITY
+
+[Relative Euclidean tripod coercivity for arbitrary compact changes](plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md)
+
+**Exact scope:** For every ordinary planar defect supported in a centered comparison ball B_R, R>=1 in noise coordinates, the Euclidean unit Gaussian-cut deficit is at least 1/(1.2*10^7 R^2) times the exact Euclidean score regret. There is no volume or topology hypothesis. The relative Gaussian transfer then applies on physical scales through c*e^(1/3) for an absolute c>0 and sufficiently small e=sqrt(2(1-rho)).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Pairwise scores vanish on the reference tie line by reflection and their normal Lipschitz bound is less than one. The existing linear score coercivity controls the exact regret. Apply the relative transfer with exponent two.
+
+### PIS-THREE-CELL-D900-ANTIPODAL-ENERGY-0920
+
+[Antipodal labels exclude an energy- and transport-feasible D900 moment tube](plurality-stability/THREE_CELL_D900_ANTIPODAL_ENERGY_0920.md)
+
+**Exact scope:** Every balanced ordinary planar partition in the stated degree-five head tube of radius .004 and radial degree 6–256 tube of radius .012 is strictly below the simplex throughout [.9199,.9201]. At the reference center and rho=.920, a formal spectral completion satisfies the simplex energy, the exact full radial profile, the labelled Parseval Gram and both MP1 equations.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** An actual label difference between antipodal points belongs to a seven-element palette. This lower bounds the mass of its omitted odd modes. The directed spectral energy cap and interval polar cubature give contradictory bounds on that same mass. A factorization in the even angular modes proves feasibility of the formal comparison.
+
+### PIS-THREE-CELL-TWO-OBSERVATION-WINNER-BASIN-90-91
+
+[A signed two-observation score difference enlarges the actual-maximizer basin](plurality-stability/THREE_CELL_TWO_OBSERVATION_WINNER_BASIN.md)
+
+**Exact scope:** Throughout [.90,.91], every balanced ordinary planar maximizer with label mismatch at most .0006 to a centered regular simplex is a simplex up to rotation, relabelling and null sets. The previous explicit distance bound was .0004.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use persistent winner anchors to cancel the price difference. The shared Mehler oscillation yields a shorter confinement strip. Replay the compact posterior, angular transition and exterior polarization estimates with the enlarged discrepancy cap.
+
+### PIS-THREE-CELL-TWO-OBSERVATION-DILATION-ENTRY-90-91
+
+[A priced first-harmonic fit gives a larger chart-free dilation cap](plurality-stability/THREE_CELL_TWO_OBSERVATION_WINNER_BASIN.md)
+
+**Exact scope:** For balanced actual maximizers throughout [.90,.91], dilation energy at most 1.5*10^-7 forces the simplex without topology or chart assumptions. With an exact simplex tie and upper anchor at q=129r/125, cyclic smoothed-score defect at most 5.37*10^-6 suffices.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Fit consecutive conical arcs at exactly the input quotas. Rotational stationarity gives consistent boundary prices. The first-harmonic score gap controls mismatch to that same cone, and the finite trace enters the signed two-observation basin. The upper-anchor estimate then gives a sufficient bound on the cyclic defect.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

@@ -1960,6 +1960,12 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Energy-feasible shared Hermite heads can fail the transport stationarity test | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ENERGY_TRANSPORT_TEST.md) |
 | Short-cut force transport gives a long binary collar with smaller support | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_FORCE_TRANSPORT_171.md) |
 | Unrestricted balanced three-cell near-one interval with width 10^(-342)/2 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_FORCE_TRANSPORT_171.md) |
+| A bounded Hessian witness quantifies missing angular compensation | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ANGULAR_TRANSLATION_OBSTRUCTION.md) |
+| The uniform relative angular coefficient tolerance has square-root order | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ANGULAR_TRANSLATION_OBSTRUCTION.md) |
+| Relative Euclidean tripod coercivity for arbitrary compact changes | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md) |
+| Antipodal labels exclude an energy- and transport-feasible D900 moment tube | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ANTIPODAL_ENERGY_0920.md) |
+| A signed two-observation score difference enlarges the actual-maximizer basin | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TWO_OBSERVATION_WINNER_BASIN.md) |
+| A priced first-harmonic fit gives a larger chart-free dilation cap | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TWO_OBSERVATION_WINNER_BASIN.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

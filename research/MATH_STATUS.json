@@ -43906,6 +43906,208 @@
               "domain": "Balanced three-cell partitions and uniqueness in every d>=2."
             }
           ]
+        },
+        {
+          "id": "PIS-THREE-CELL-BOUNDED-ALIGNED-ARC-LOSS-MARGIN",
+          "title": "A bounded Hessian witness quantifies missing angular compensation",
+          "canonical_source": "plurality-stability/THREE_CELL_ANGULAR_TRANSLATION_OBSTRUCTION.md",
+          "scope": "The stated bounded balanced exponential profile yields a positive independently aligned-arc Hessian throughout [.964,1). Even sixty percent of its exact pairwise compensation leaves a positive direction throughout [.995,1). The earlier rate .9622 for an aligned obstruction remains in force. The new directed lower bounds concern this one profile and the relaxed Hessian.",
+          "verification_note": "Integrate each Gaussian monomial explicitly. Subtract the ordinary mean before evaluating the positive part. Cancel it inside all differences before evaluation, so the normalized expression and its derivative extend to rho=1. Verify complete derivative covers for both expressions.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_arc_hessian_obstruction.py",
+          "artifact_hash": "sha256:3c761200a9242dc283cda0579265081d87139562a68d70430a8fa0f67c4840d2",
+          "evidence": [],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_arc_hessian_obstruction.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Normalized relaxed Hessian",
+              "sense": "lower",
+              "expression": "3.5*10^-7",
+              "domain": "AT7 for the fixed bounded balanced width shape on [.964,1)."
+            },
+            {
+              "quantity": "Normalized relaxed Hessian after 60 percent of exact angular correction",
+              "sense": "lower",
+              "expression": "2.4*10^-7",
+              "domain": "AT7 for the same width shape on [.995,1)."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-SHARP-RELATIVE-ANGULAR-SHORTFALL-ORDER",
+          "title": "The uniform relative angular coefficient tolerance has square-root order",
+          "canonical_source": "plurality-stability/THREE_CELL_ANGULAR_TRANSLATION_OBSTRUCTION.md",
+          "scope": "For rho>=.95 the exact pairwise angular Hessian remains strictly negative in every nonzero bounded balanced width direction with a uniform relative shortfall at most sqrt(1-rho^2)/10000. It remains so with the stated simultaneous concentration cutoff. A constant relative shortfall at least 15*sqrt(1-rho^2) and at most one produces a positive direction. This is a quadratic comparison at equal widths.",
+          "verification_note": "Use the reflected even OU gap and a neighboring-interval chain to bound the compensation's localized row integral by the Dirichlet energy divided by sqrt(1-rho^2). The truncated translation trial supplies the matching necessary order.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "plurality-stability/THREE_CELL_LOCAL_ALIGNED_OBSTRUCTION.md"
+          ],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [],
+          "bounds": [
+            {
+              "quantity": "Sufficient relative shortfall",
+              "sense": "upper",
+              "expression": "sqrt(1-rho^2)/10000",
+              "domain": "rho>=.95 at all concentrations. Every nonzero bounded balanced width direction."
+            },
+            {
+              "quantity": "Sufficient relative shortfall with cutoff",
+              "sense": "upper",
+              "expression": "sqrt(1-rho^2)/100000",
+              "domain": "rho>=.95 through a cutoff >=64/(1-rho). All higher concentrations may be discarded."
+            },
+            {
+              "quantity": "Obstructing constant relative shortfall",
+              "sense": "lower",
+              "expression": "15*sqrt(1-rho^2)",
+              "domain": "rho>=.95 when the constant shortfall lies between this value and one."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-EUCLIDEAN-TRIPOD-RELATIVE-SCORE-COERCIVITY",
+          "title": "Relative Euclidean tripod coercivity for arbitrary compact changes",
+          "canonical_source": "plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md",
+          "scope": "For every ordinary planar defect supported in a centered comparison ball B_R, R>=1 in noise coordinates, the Euclidean unit Gaussian-cut deficit is at least 1/(1.2*10^7 R^2) times the exact Euclidean score regret. There is no volume or topology hypothesis. The relative Gaussian transfer then applies on physical scales through c*e^(1/3) for an absolute c>0 and sufficiently small e=sqrt(2(1-rho)).",
+          "verification_note": "Pairwise scores vanish on the reference tie line by reflection and their normal Lipschitz bound is less than one. The existing linear score coercivity controls the exact regret. Apply the relative transfer with exponent two.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "plurality-stability/THREE_CELL_NEAR_ONE_RELATIVE_CURVATURE.md",
+            "plurality-stability/EUCLIDEAN_SIMPLEX_JUNCTION_TRANSFER.md"
+          ],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [],
+          "bounds": [
+            {
+              "quantity": "Euclidean deficit relative to exact score regret",
+              "sense": "lower",
+              "expression": "1/(1.2*10^7*R^2)",
+              "domain": "All ordinary compact defects supported in centered B_R with R>=1."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-ANTIPODAL-ENERGY-0920",
+          "title": "Antipodal labels exclude an energy- and transport-feasible D900 moment tube",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_ANTIPODAL_ENERGY_0920.md",
+          "scope": "Every balanced ordinary planar partition in the stated degree-five head tube of radius .004 and radial degree 6–256 tube of radius .012 is strictly below the simplex throughout [.9199,.9201]. At the reference center and rho=.920, a formal spectral completion satisfies the simplex energy, the exact full radial profile, the labelled Parseval Gram and both MP1 equations.",
+          "verification_note": "An actual label difference between antipodal points belongs to a seven-element palette. This lower bounds the mass of its omitted odd modes. The directed spectral energy cap and interval polar cubature give contradictory bounds on that same mass. A factorization in the even angular modes proves feasibility of the formal comparison.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_antipodal_energy_0920.py",
+          "artifact_hash": "sha256:3d17eabba819923f29f258c8a56420c742da777ab38fb9216689e5c49e2c2103",
+          "evidence": [
+            "plurality-stability/three_cell_d900_antipodal_energy_0920.json",
+            "plurality-stability/check_three_cell_d900_transport_winner_tube_0920.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_antipodal_energy_0920.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Contradiction margin in required omitted odd Hermite mass",
+              "sense": "lower",
+              "expression": ".006169",
+              "domain": "All ordinary balanced partitions in the joint moment tube throughout [.9199,.9201]."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-TWO-OBSERVATION-WINNER-BASIN-90-91",
+          "title": "A signed two-observation score difference enlarges the actual-maximizer basin",
+          "canonical_source": "plurality-stability/THREE_CELL_TWO_OBSERVATION_WINNER_BASIN.md",
+          "scope": "Throughout [.90,.91], every balanced ordinary planar maximizer with label mismatch at most .0006 to a centered regular simplex is a simplex up to rotation, relabelling and null sets. The previous explicit distance bound was .0004.",
+          "verification_note": "Use persistent winner anchors to cancel the price difference. The shared Mehler oscillation yields a shorter confinement strip. Replay the compact posterior, angular transition and exterior polarization estimates with the enlarged discrepancy cap.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_two_observation_winner_basin.py",
+          "artifact_hash": "sha256:7d89ceee532ab46153c7b4fdb0e2cf9b5934d2aedc0bae4f36f9918d06d0ef1d",
+          "evidence": [
+            "plurality-stability/THREE_CELL_LARGER_WINNER_BASIN.md",
+            "plurality-stability/THREE_CELL_NESTED_CONE_GEOMETRY.md"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_two_observation_winner_basin.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Sufficient aligned Gaussian label mismatch",
+              "sense": "upper",
+              "expression": "3/5000",
+              "domain": "[.90,.91] for balanced ordinary planar maximizers."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-TWO-OBSERVATION-DILATION-ENTRY-90-91",
+          "title": "A priced first-harmonic fit gives a larger chart-free dilation cap",
+          "canonical_source": "plurality-stability/THREE_CELL_TWO_OBSERVATION_WINNER_BASIN.md",
+          "scope": "For balanced actual maximizers throughout [.90,.91], dilation energy at most 1.5*10^-7 forces the simplex without topology or chart assumptions. With an exact simplex tie and upper anchor at q=129r/125, cyclic smoothed-score defect at most 5.37*10^-6 suffices.",
+          "verification_note": "Fit consecutive conical arcs at exactly the input quotas. Rotational stationarity gives consistent boundary prices. The first-harmonic score gap controls mismatch to that same cone, and the finite trace enters the signed two-observation basin. The upper-anchor estimate then gives a sufficient bound on the cyclic defect.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_two_observation_winner_basin.py",
+          "artifact_hash": "sha256:7d89ceee532ab46153c7b4fdb0e2cf9b5934d2aedc0bae4f36f9918d06d0ef1d",
+          "evidence": [
+            "plurality-stability/THREE_CELL_DILATION_CONICAL_ENTRY.md",
+            "plurality-stability/THREE_CELL_UPPER_ANCHOR_DILATION.md"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_two_observation_winner_basin.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Sufficient chart-free dilation energy",
+              "sense": "upper",
+              "expression": "3/20000000",
+              "domain": "Actual balanced planar maximizers on [.90,.91]."
+            },
+            {
+              "quantity": "Sufficient cyclic smoothed-score defect",
+              "sense": "upper",
+              "expression": "537/10^8",
+              "domain": "Actual balanced planar maximizers tying the simplex on [.90,.91] with the stated upper anchor."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -360131,7 +360333,7 @@
           },
           {
             "path": "plurality-stability/EUCLIDEAN_SIMPLEX_JUNCTION_TRANSFER.md",
-            "sha256": "f36c53761132287639b256e723606058765a499c95d940428ce09226129ce800",
+            "sha256": "ca65e7061f03fd48ab2ae581e549c72f62715f3aa4cc9ef244696b5946fd750f",
             "locator": "ET1–ET7 and physical-scale compatibility"
           },
           {
@@ -366553,7 +366755,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_ANGULAR_TRANSLATION_OBSTRUCTION.md",
-            "sha256": "882b6ad77cae5600765f2bcec89a4dcb566c7a6981f1370f226006a44042e4ac",
+            "sha256": "b3925a67e021f240275e7d423ca869d7d369add28cd272bada3c48a3ad4dd69c",
             "locator": "The exact translation identity and cutoff and Taylor-order bounds, AT1–AT6"
           },
           {
@@ -381337,12 +381539,12 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md",
-            "sha256": "b86d70e7e33051c6caa67b2feb69add8351f50c78def47f64cbc94962fdf8305",
+            "sha256": "f19c8b018f2e78ed31d2b96c9a721578ac246fd73283979b2279c66feab26eac",
             "locator": "A quantitative rank-two check for a fitted tripod; Explicit exterior coercivity"
           },
           {
             "path": "plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md",
-            "sha256": "b86d70e7e33051c6caa67b2feb69add8351f50c78def47f64cbc94962fdf8305",
+            "sha256": "f19c8b018f2e78ed31d2b96c9a721578ac246fd73283979b2279c66feab26eac",
             "locator": "Polynomial coercivity by neighboring fibers; Pinning a noise-scale model without enumeration"
           },
           {
@@ -381749,7 +381951,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md",
-            "sha256": "b86d70e7e33051c6caa67b2feb69add8351f50c78def47f64cbc94962fdf8305",
+            "sha256": "f19c8b018f2e78ed31d2b96c9a721578ac246fd73283979b2279c66feab26eac",
             "locator": "A rank-one triple tie passes the small-ball test; A genuine rank-one junction can minimize on a fixed local window"
           }
         ]
@@ -579601,7 +579803,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/EUCLIDEAN_SIMPLEX_JUNCTION_TRANSFER.md",
-          "sha256": "f36c53761132287639b256e723606058765a499c95d940428ce09226129ce800",
+          "sha256": "ca65e7061f03fd48ab2ae581e549c72f62715f3aa4cc9ef244696b5946fd750f",
           "locator": "ET1–ET6, radial thresholds and the reverse balanced mass repair"
         }
       },
@@ -579615,7 +579817,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/EUCLIDEAN_SIMPLEX_JUNCTION_TRANSFER.md",
-          "sha256": "f36c53761132287639b256e723606058765a499c95d940428ce09226129ce800",
+          "sha256": "ca65e7061f03fd48ab2ae581e549c72f62715f3aa4cc9ef244696b5946fd750f",
           "locator": "ET7, section estimate on a small ball"
         }
       },
@@ -594327,7 +594529,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md",
-          "sha256": "b86d70e7e33051c6caa67b2feb69add8351f50c78def47f64cbc94962fdf8305",
+          "sha256": "f19c8b018f2e78ed31d2b96c9a721578ac246fd73283979b2279c66feab26eac",
           "locator": "A rank-one triple tie passes the small-ball test; A genuine rank-one junction can minimize on a fixed local window"
         }
       },
@@ -594342,7 +594544,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md",
-          "sha256": "b86d70e7e33051c6caa67b2feb69add8351f50c78def47f64cbc94962fdf8305",
+          "sha256": "f19c8b018f2e78ed31d2b96c9a721578ac246fd73283979b2279c66feab26eac",
           "locator": "Explicit tripod coercivity with a fixed exterior; Pinning a noise-scale model without enumeration; An explicit Gaussian cutoff for bounded noise-scale defects"
         }
       },
@@ -594357,7 +594559,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md",
-          "sha256": "b86d70e7e33051c6caa67b2feb69add8351f50c78def47f64cbc94962fdf8305",
+          "sha256": "f19c8b018f2e78ed31d2b96c9a721578ac246fd73283979b2279c66feab26eac",
           "locator": "A quantitative rank-two check for a fitted tripod; Explicit radii from local transversality"
         }
       },
@@ -594372,7 +594574,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md",
-          "sha256": "b86d70e7e33051c6caa67b2feb69add8351f50c78def47f64cbc94962fdf8305",
+          "sha256": "f19c8b018f2e78ed31d2b96c9a721578ac246fd73283979b2279c66feab26eac",
           "locator": "Explicit core coercivity and the quadratic cutoff term; Explicit exterior coercivity"
         }
       },
@@ -594417,7 +594619,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md",
-          "sha256": "b86d70e7e33051c6caa67b2feb69add8351f50c78def47f64cbc94962fdf8305",
+          "sha256": "f19c8b018f2e78ed31d2b96c9a721578ac246fd73283979b2279c66feab26eac",
           "locator": "Polynomial coercivity by neighboring fibers, QJ6–QJ13"
         }
       },
@@ -594432,7 +594634,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md",
-          "sha256": "b86d70e7e33051c6caa67b2feb69add8351f50c78def47f64cbc94962fdf8305",
+          "sha256": "f19c8b018f2e78ed31d2b96c9a721578ac246fd73283979b2279c66feab26eac",
           "locator": "Pinning a noise-scale model without enumeration, QJ14–QJ16"
         }
       },
@@ -594447,7 +594649,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md",
-          "sha256": "b86d70e7e33051c6caa67b2feb69add8351f50c78def47f64cbc94962fdf8305",
+          "sha256": "f19c8b018f2e78ed31d2b96c9a721578ac246fd73283979b2279c66feab26eac",
           "locator": "Direct transversality at a fitted halfplane"
         }
       },
@@ -599101,7 +599303,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_ANGULAR_TRANSLATION_OBSTRUCTION.md",
-          "sha256": "882b6ad77cae5600765f2bcec89a4dcb566c7a6981f1370f226006a44042e4ac",
+          "sha256": "b3925a67e021f240275e7d423ca869d7d369add28cd272bada3c48a3ad4dd69c",
           "locator": "The exact translation identity and cutoff and Taylor-order bounds, AT1–AT6"
         }
       },
@@ -609069,6 +609271,98 @@
           "path": "plurality-stability/THREE_CELL_NEAR_ONE_FORCE_TRANSPORT_171.md",
           "sha256": "8126b4b6ecaae21985ac1a61e9f09cde3820f07d0e3e1dfb9a59f804ac827cd5",
           "locator": "Coarse bounds, revised far inversion, launch and relative comparison for e<=10^-171"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-BOUNDED-ALIGNED-ARC-LOSS-MARGIN",
+        "premises": [
+          "PIS-THREE-CELL-NEAR-ONE-ANGULAR-TRANSLATION-OBSTRUCTION",
+          "PIS-THREE-CELL-INFINITESIMAL-ALIGNED-ARC-OBSTRUCTION"
+        ],
+        "conclusion": "PIS-THREE-CELL-BOUNDED-ALIGNED-ARC-LOSS-MARGIN",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_ANGULAR_TRANSLATION_OBSTRUCTION.md",
+          "sha256": "b3925a67e021f240275e7d423ca869d7d369add28cd272bada3c48a3ad4dd69c",
+          "locator": "Explicit infinitesimal obstruction from .964 through one, AT7"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-SHARP-RELATIVE-ANGULAR-SHORTFALL-ORDER",
+        "premises": [
+          "PIS-THREE-CELL-NEAR-ONE-ANGULAR-TRANSLATION-OBSTRUCTION",
+          "PIS-THREE-CELL-INFINITESIMAL-ALIGNED-ARC-OBSTRUCTION"
+        ],
+        "conclusion": "PIS-THREE-CELL-SHARP-RELATIVE-ANGULAR-SHORTFALL-ORDER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_ANGULAR_TRANSLATION_OBSTRUCTION.md",
+          "sha256": "b3925a67e021f240275e7d423ca869d7d369add28cd272bada3c48a3ad4dd69c",
+          "locator": "Sharp order for a uniform relative shortfall, AT8–AT9"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-EUCLIDEAN-TRIPOD-RELATIVE-SCORE-COERCIVITY",
+        "premises": [
+          "PIS-THREE-CELL-RELATIVE-MIDPOINT-CURVATURE-ABSORPTION",
+          "PIS-EUCLIDEAN-SIMPLEX-JUNCTION-TRANSFER"
+        ],
+        "conclusion": "PIS-THREE-CELL-EUCLIDEAN-TRIPOD-RELATIVE-SCORE-COERCIVITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md",
+          "sha256": "f19c8b018f2e78ed31d2b96c9a721578ac246fd73283979b2279c66feab26eac",
+          "locator": "Relative score coercivity for arbitrary compact changes, QJ17"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-ANTIPODAL-ENERGY-0920",
+        "premises": [
+          "PIS-THREE-CELL-FINITE-ENERGY-TRANSPORT-0920",
+          "PIS-THREE-CELL-D900-TRANSPORT-WINNER-TUBE-223-250-23-25",
+          "PIS-GAUSSIAN-MAXIMIZER-STREAM-HERMITE-CONSTRAINTS"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-ANTIPODAL-ENERGY-0920",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_ANTIPODAL_ENERGY_0920.md",
+          "sha256": "a50e1dd56a5b78ee6a98a670c828a337a4b9739e72a20baa5f4b0ce6a6d8e1b7",
+          "locator": "Directed antipodal palette test and formal completion, PE1–PE4"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-TWO-OBSERVATION-WINNER-BASIN-90-91",
+        "premises": [
+          "PIS-THREE-CELL-LARGER-WINNER-BASIN-90-91",
+          "PIS-THREE-CELL-COMPOSED-WINNER-BASIN-90-95"
+        ],
+        "conclusion": "PIS-THREE-CELL-TWO-OBSERVATION-WINNER-BASIN-90-91",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_TWO_OBSERVATION_WINNER_BASIN.md",
+          "sha256": "f8d343fbd8a32a28bde717eea646c424565f6bc6f5f185d1baef0896378fa596",
+          "locator": "Global geometry of the enlarged distance basin, WB1"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-TWO-OBSERVATION-DILATION-ENTRY-90-91",
+        "premises": [
+          "PIS-THREE-CELL-TWO-OBSERVATION-WINNER-BASIN-90-91",
+          "PIS-THREE-CELL-DILATION-CONICAL-BASIN-ENTRY",
+          "PIS-THREE-CELL-UPPER-ANCHOR-DILATION"
+        ],
+        "conclusion": "PIS-THREE-CELL-TWO-OBSERVATION-DILATION-ENTRY-90-91",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_TWO_OBSERVATION_WINNER_BASIN.md",
+          "sha256": "f8d343fbd8a32a28bde717eea646c424565f6bc6f5f185d1baef0896378fa596",
+          "locator": "Charged cone fit and finite trace at the larger dilation cap, WB2"
         }
       }
     ],
@@ -936831,7 +937125,7 @@
         },
         {
           "path": "plurality-stability/EUCLIDEAN_SIMPLEX_JUNCTION_TRANSFER.md",
-          "sha256": "f36c53761132287639b256e723606058765a499c95d940428ce09226129ce800",
+          "sha256": "ca65e7061f03fd48ab2ae581e549c72f62715f3aa4cc9ef244696b5946fd750f",
           "role": "proof",
           "claims": [
             "PIS-EUCLIDEAN-SIMPLEX-JUNCTION-TRANSFER",
@@ -952410,7 +952704,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md",
-          "sha256": "b86d70e7e33051c6caa67b2feb69add8351f50c78def47f64cbc94962fdf8305",
+          "sha256": "f19c8b018f2e78ed31d2b96c9a721578ac246fd73283979b2279c66feab26eac",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-NEAR-ONE-LOCAL-RANK-ONE-OBSTRUCTION",
@@ -959564,7 +959858,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_ANGULAR_TRANSLATION_OBSTRUCTION.md",
-          "sha256": "882b6ad77cae5600765f2bcec89a4dcb566c7a6981f1370f226006a44042e4ac",
+          "sha256": "b3925a67e021f240275e7d423ca869d7d369add28cd272bada3c48a3ad4dd69c",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-NEAR-ONE-ANGULAR-TRANSLATION-OBSTRUCTION"
@@ -983893,6 +984187,125 @@
           ],
           "statements": [],
           "explanation": "ET1–ET4 and the directed margins"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_D900_ANTIPODAL_ENERGY_0920.md",
+          "sha256": "a50e1dd56a5b78ee6a98a670c828a337a4b9739e72a20baa5f4b0ce6a6d8e1b7",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-D900-ANTIPODAL-ENERGY-0920"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-FINITE-ENERGY-TRANSPORT-0920",
+            "PIS-THREE-CELL-D900-TRANSPORT-WINNER-TUBE-223-250-23-25",
+            "PIS-GAUSSIAN-MAXIMIZER-STREAM-HERMITE-CONSTRAINTS"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Directed antipodal palette test and formal completion, PE1–PE4"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_TWO_OBSERVATION_WINNER_BASIN.md",
+          "sha256": "f8d343fbd8a32a28bde717eea646c424565f6bc6f5f185d1baef0896378fa596",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-TWO-OBSERVATION-WINNER-BASIN-90-91",
+            "PIS-THREE-CELL-TWO-OBSERVATION-DILATION-ENTRY-90-91"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-LARGER-WINNER-BASIN-90-91",
+            "PIS-THREE-CELL-COMPOSED-WINNER-BASIN-90-95",
+            "PIS-THREE-CELL-TWO-OBSERVATION-WINNER-BASIN-90-91",
+            "PIS-THREE-CELL-DILATION-CONICAL-BASIN-ENTRY",
+            "PIS-THREE-CELL-UPPER-ANCHOR-DILATION"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Global geometry of the enlarged distance basin, WB1"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_arc_hessian_obstruction.py",
+          "sha256": "3c761200a9242dc283cda0579265081d87139562a68d70430a8fa0f67c4840d2",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-BOUNDED-ALIGNED-ARC-LOSS-MARGIN"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-NEAR-ONE-ANGULAR-TRANSLATION-OBSTRUCTION",
+            "PIS-THREE-CELL-INFINITESIMAL-ALIGNED-ARC-OBSTRUCTION"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Explicit infinitesimal obstruction from .964 through one, AT7"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_antipodal_energy_0920.py",
+          "sha256": "3d17eabba819923f29f258c8a56420c742da777ab38fb9216689e5c49e2c2103",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-ANTIPODAL-ENERGY-0920"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-FINITE-ENERGY-TRANSPORT-0920",
+            "PIS-THREE-CELL-D900-TRANSPORT-WINNER-TUBE-223-250-23-25",
+            "PIS-GAUSSIAN-MAXIMIZER-STREAM-HERMITE-CONSTRAINTS"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Directed antipodal palette test and formal completion, PE1–PE4"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_two_observation_winner_basin.py",
+          "sha256": "7d89ceee532ab46153c7b4fdb0e2cf9b5934d2aedc0bae4f36f9918d06d0ef1d",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-TWO-OBSERVATION-WINNER-BASIN-90-91",
+            "PIS-THREE-CELL-TWO-OBSERVATION-DILATION-ENTRY-90-91"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-LARGER-WINNER-BASIN-90-91",
+            "PIS-THREE-CELL-COMPOSED-WINNER-BASIN-90-95",
+            "PIS-THREE-CELL-TWO-OBSERVATION-WINNER-BASIN-90-91",
+            "PIS-THREE-CELL-DILATION-CONICAL-BASIN-ENTRY",
+            "PIS-THREE-CELL-UPPER-ANCHOR-DILATION"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Global geometry of the enlarged distance basin, WB1"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_antipodal_energy_0920.json",
+          "sha256": "ef726e538b06584c3bca770f491f4283318b8f31e864dd17cf518ccdb74981ad",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-ANTIPODAL-ENERGY-0920"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-FINITE-ENERGY-TRANSPORT-0920",
+            "PIS-THREE-CELL-D900-TRANSPORT-WINNER-TUBE-223-250-23-25",
+            "PIS-GAUSSIAN-MAXIMIZER-STREAM-HERMITE-CONSTRAINTS"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Directed antipodal palette test and formal completion, PE1–PE4"
         }
       ]
     },

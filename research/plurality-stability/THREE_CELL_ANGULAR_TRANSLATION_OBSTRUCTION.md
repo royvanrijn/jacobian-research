@@ -344,6 +344,197 @@ Combining this with (AT6) gives the inverse-gap order of growth
 for Taylor extraction at the level of the exact-arc Hessian,
 regardless of whether a separate concentration cutoff is used.
 
+
+## Explicit infinitesimal obstruction from .964 through one
+
+A single bounded radial shape gives a positive independently aligned-arc
+Hessian direction at every rate in \([241/250,1)\). The earlier
+[singular trial and its truncations](THREE_CELL_LOCAL_ALIGNED_OBSTRUCTION.md)
+reach down to .9622. Here the fixed bounded shape permits a directed
+comparison of the compensated margin across the full rate band. This result
+concerns the radial upper comparison. The displayed widths can be
+realized by ordinary partitions, whose independently aligned arcs
+need not form a partition.
+
+Take \(d=1-\rho^2\), \(x=\sqrt{t/d}\) and
+\[
+ f(x)=\sum_{j=1}^9 a_j e^{-\lambda_j x^2},\qquad
+ g_\rho(t)=f(x)-m_d,\qquad
+ m_d=\sum_{j=1}^9 a_j\frac d{d+\lambda_j},
+\]
+where the exponents and the numerators of \(10^5a_j\) are
+\[
+ \begin{split}
+ \lambda&=(1/30,1/3,1,3,12,40,160,640,3000),\\
+ 10^5a&=(279,501,373,1205,2096,3565,9521,10727,71733).
+ \end{split}
+\]
+The mean subtracted here is exact under ordinary Gaussian radial
+measure. For example, \(p_*+\varepsilon(1,-1,0)g_\rho/\sqrt2\)
+is an ordinary feasible width law for every sufficiently small
+\(|\varepsilon|\), with all widths uniformly close to \(1/3\).
+For \(g_x=f(x)-m_d\) define the full available pairwise compensation
+for this direction by
+\[
+ C=\frac d3\iint xy(M_+^\rho-M_-^\rho)(g_x-g_y)^2\,dx\,dy.
+\]
+It is positive since \(f\) is nonconstant and the kernel difference
+is positive for \(x,y>0\). Directed arithmetic gives
+\[
+ \begin{array}{ll}
+ Q_{\rm arc}^\rho(g_\rho)/d>3.5\cdot10^{-7},
+       &241/250\le\rho<1,\\
+ [Q_{\rm arc}^\rho(g_\rho)-(3/5)C]/d>2.4\cdot10^{-7},
+       &199/200\le\rho<1.
+ \end{array}
+ \tag{AT7}
+\]
+In particular, at every rate in the first interval the relaxed
+objective is larger than the simplex value for arbitrarily small
+nonzero balanced width perturbations. On the second interval a
+pointwise coefficient at most \((3/5)c_*(a)\) still leaves this
+positive direction. More generally the same obstruction holds
+whenever the retained compensation integrated against this
+direction is at most \((3/5)C\).
+
+For the verification,
+\[
+ \frac{Q_{\rm arc}^\rho(g_\rho)}d=
+ \iint xy\{M_-^\rho(g_x+g_y)^2-M_+^\rho(g_x-g_y)^2\}\,dx\,dy.
+\]
+The mean disappears from the differences before expanding. Every
+term reduces to the integral
+\[
+ \begin{split}
+ I(A,B;h)&=\iint_{(0,\infty)^2}xy e^{-Ax^2-By^2+hxy}\,dx\,dy\\
+ &=\frac1{4AB}\left(\frac1{1-u^2}
+       +\frac{u(\pi/2+\arcsin u)}{(1-u^2)^{3/2}}\right),
+ \qquad u=\frac{h}{2\sqrt{AB}} .
+ \end{split}
+\]
+The formula follows by differentiating
+\(\iint_{(0,\infty)^2}e^{-Ax^2-By^2+hxy}\,dx\,dy
+=(\pi/2+\arcsin u)/(2\sqrt{AB(1-u^2)})\) in \(h\).
+The latter integral follows by rescaling the two coordinates and
+integrating in polar coordinates. The positive-kernel differences
+use only strictly positive exponents, so the normalized formula
+extends smoothly to \(\rho=1\). The directed checker bounds the
+rate derivatives strictly from below on two complete dyadic covers.
+
+| Expression | Left endpoint | Lower bound there | Derivative lower bound | Leaves |
+| --- | ---: | ---: | ---: | ---: |
+| \(Q_{\rm arc}^\rho(g_\rho)/d\) | .964 | \(3.5\cdot10^{-7}\) | \(10^{-4}\) | 47 |
+| \([Q_{\rm arc}^\rho(g_\rho)-(3/5)C]/d\) | .995 | \(2.4\cdot10^{-7}\) | \(0\) | 8 |
+
+The covers end at one in the normalized formulas. The checker uses
+Arb at 100 bits and requires each interval derivative to exceed its
+stated lower bound. Replay from the topic directory with
+`python3 check_three_cell_arc_hessian_obstruction.py`.
+[Directed checker](check_three_cell_arc_hessian_obstruction.py).
+
+
+## Sharp order for a uniform relative shortfall
+
+A uniform relative error in the angular coefficient can be of order
+\(\sqrt{1-\rho^2}\). The smaller order \(1-\rho\) used in (AT6) is
+unnecessary for this part of the estimate. More precisely, for
+\(\rho\ge19/20\), write \(d=1-\rho^2\). If the coefficient retained
+at every concentration is at least \((1-\varepsilon)c_*\) with
+\(\varepsilon\le\sqrt d/10^4\), then the corrected Hessian is negative
+in every nonzero bounded balanced width direction. The comparison
+also allows discarding all coefficients at \(a>K\), provided
+\(K\ge64/(1-\rho)\) and \(\varepsilon\le\sqrt d/10^5\) for \(a\le K\).
+Conversely, using a constant fraction \(1-\varepsilon\) of the exact
+coefficient everywhere leaves a positive direction whenever
+\(1\ge\varepsilon\ge15\sqrt d\). All statements are about the
+Hessian at equal widths.
+
+Use the notation of (AT5), with \(w(x)=e^{-dx^2}\) and
+\(\mathcal D=\mathcal D_{\mathcal K_\rho}(F)\).
+That calculation gives
+\[
+ \mathcal D\ge3d\sqrt\pi\int wF^2,\qquad
+ \frac{Q_{c_*}^\rho(g)}d
+ \le-\left(\frac23-\frac{8}{9(1+\rho)}\right)\mathcal D
+ <-\frac{\mathcal D}{5}\qquad (g\ne0).
+\]
+To estimate the missing compensation without paying a full
+unweighted norm, the following weighted estimate suffices:
+\[
+  \int_0^\infty \frac{w(x)F(x)^2}{1+x^2}\,dx
+       \le\frac{250}{\sqrt d}\mathcal D .                         \tag{AT8}
+\]
+Partition \([0,L]\) into \(N=\lceil 2/\sqrt d\rceil\) intervals of
+length \(1/2\), so \(L=N/2\). Since \(\sqrt d<1/3\), we have
+\(L\ge1/\sqrt d\), \(N\le7/(3\sqrt d)\) and \(dL^2\le49/36\).
+Within one interval or between adjacent intervals,
+\[
+ M_+^\rho(x,y)=\exp[-(x-y)^2-2(1-\rho)xy]
+   \ge\exp[-1-(40/39)(49/36)]>1/16 .
+\]
+Thus \(\mathcal K_\rho\ge1/8\) on these pairs. If \(b_j\)
+is the interval mean of \(F\), then the within-interval
+variance sum is at most \(8\mathcal D\). Jensen's inequality
+on neighboring pairs gives \(\sum_j|b_{j+1}-b_j|^2\le16\mathcal D\),
+counting each ordered pair of intervals in both orders in
+\(\mathcal D\). For the unweighted mean \(\bar b\) on \([0,L]\),
+the discrete chain yields
+\[
+ |b_j-\bar b|^2\le 16N\mathcal D,\qquad
+ |\bar b|^2\le L^{-1}\int_0^L F^2
+       \le 4\sqrt d\int wF^2 .
+\]
+For the latter bound \(e^{49/36}<4\). Using the gap and
+\(b_j^2\le2|\bar b|^2+2|b_j-\bar b|^2\) now gives
+\(b_j^2<77\mathcal D/\sqrt d\).
+On \([0,L]\), use \(F^2\le2(F-b_j)^2+2b_j^2\) and
+\(\int_0^\infty(1+x^2)^{-1}dx=\pi/2\).
+Beyond \(L\) the weight multiplier is at most \(d\).
+The resulting bound
+\((16+1/(3\sqrt\pi))\mathcal D+77\pi\mathcal D/\sqrt d\)
+implies (AT8).
+
+For \(x\ge y>0\), use the squared-difference estimate preceding
+(AT6) with \(\eta=1\). Also
+\((M_+^\rho-M_-^\rho)/(xy)\le M_+^\rho\min(3,1/y^2)\),
+with \(\min(3,1/y^2)\le6/(1+y^2)\).
+The one-sided row estimate in that proof gives
+\[
+ \frac Cd\le \frac{\mathcal D}3
+       +2\sqrt\pi\int_0^\infty\frac{w(y)F(y)^2}{1+y^2}\,dy
+       \le\frac{1000}{\sqrt d}\mathcal D.                         \tag{AT9}
+\]
+Here \(C\) is the integrated exact angular compensation,
+with \(g_x=g(dx^2)\) as in (AT7). The homogeneous loss
+\(\varepsilon C\) is absorbed by the earlier exact gap into
+\(-d\mathcal D/10\). With the separate concentration cutoff,
+the additional loss divided by \(d\) is at most
+\([11/60+11/(9Kd)]\mathcal D\), by the estimate in the proof
+of (AT6) and \(\mathcal D\ge3d\int r_\rho F^2\).
+For \(K\ge64/(1-\rho)\) the two errors together leave
+\(Q_c^\rho\le-d\mathcal D/150\).
+
+For necessity use the bounded balanced truncations of
+\(h(t)=t^{-1/2}-\sqrt\pi\) from
+[LO1--LO4](THREE_CELL_LOCAL_ALIGNED_OBSTRUCTION.md).
+In the notation \(q=\rho\), \(p=-\rho/2\), \(u=\sqrt d\)
+of that calculation, the compensation at the singular trial is
+\(L_r(h)=(2/3)[(1-p)Z(p)-(1-q)Z(q)]>1/3\).
+Indeed \(Z(p)\ge Z(-1/2)=\pi/(3\sqrt3)\),
+\(1-p\ge59/40\), and
+\((1-q)Z(q)\le u\pi/(2(1+q))<\pi/(6(1+19/20))\).
+The exact compensated value from (LO2) is strictly greater
+than \(-5u\), since the only negative term of
+\([H_r(h)-L_r(h)]/u\) is \(-2\pi/(1-p)>-5\).
+Hence
+\[
+ H_r(h)-(1-\varepsilon)L_r(h)>-5u+\varepsilon/3\ge0
+      \qquad(\varepsilon\ge15u).
+\]
+The strictly positive sign survives the bounded balanced truncation.
+This proves the matching order for a constant relative shortfall,
+independently of the concentration cutoff requirement.
+
 ## Dependencies
 
 Equation (EA1) is in
