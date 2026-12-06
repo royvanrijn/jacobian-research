@@ -26024,6 +26024,76 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** The perturbative argument compares a Gaussian pair with the same covariance and uses positivity of the Hermite covariance loss. The exact finite comparison combines dimension reduction, uniqueness of the balancing translation, and absence of nonzero periods.
 
+### PIS-THREE-CELL-D900-WEIGHTED-ANGULAR-VARIANCE-REGIONS-23-25
+
+[D900 weighted angular variance prices on two joint regions](plurality-stability/THREE_CELL_D900_ANGULAR_VARIANCE_0920.md)
+
+**Exact scope:** For every fixed balanced measurable circular width profile in the specified upper moment region and sine box, or in the full joint probe and sine neighborhood of the earlier directed local width law, the independently aligned-arc gain is strictly negative throughout [.892,.920].
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The full-kernel spectral gap supports a tangent subtracting a finite weighted variance. Directed secants keep its negative angular curvature and the same weighted means jointly, verify the stated boxes, bound signed tails and join to the .892 endpoint.
+
+### PIS-THREE-CELL-WIDTH-LAW-PERIMETER-BUDGET
+
+[Joint radial variation and dilation budget for actual width laws](plurality-stability/THREE_CELL_WIDTH_LAW_PERIMETER_BUDGET.md)
+
+**Exact scope:** For actual balanced planar maximizing partitions, the conditional width variances over disjoint radial panels must satisfy the projected perimeter and weighted dilation constraints (WL1)–(WL8). The recorded rational .920 width law and the stated neighborhood violate the perimeter budget for all correlations up to .990. The same law independently violates the weighted-origin dilation constraint on [.892,.928].
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Project Gaussian interface normals onto the radial coordinate, retain the singular BV derivative and use the exact derivative-perimeter and inverse-score flux ceilings. Directed incomplete-Gaussian weights certify the comparison on the same recorded law.
+
+### PIS-THREE-CELL-LABEL-COMPATIBLE-RADIAL-AVERAGING-ERROR
+
+[Second-order error for averaging actual labels on radial panels](plurality-stability/THREE_CELL_WIDTH_LAW_PERIMETER_BUDGET.md)
+
+**Exact scope:** Select disjoint bounded annular panels and radially average the full three-label assignment on each angular ray, leaving everything else unchanged. The balanced fractional partition has the same ray-wise panel masses and the explicit second-order stability error (WL9), bounded by the radial projection of actual perimeter or weighted dilation. A balanced ordinary ring-constant partition preserves the panel quotas and any selected finite linear probes with no loss from fractional stability.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The Gini mean-difference inequality for each angular ray and polar coarea bound the within-panel L1 defect. Its conditional radial mean vanishes, so the exact Mehler score comparison pairs it with the score minus its radial midpoint value.
+
+### PIS-THREE-CELL-TWO-TYPE-GROUPED-ANGULAR-PENALTY
+
+[An angular compatibility penalty for two resolved radial width types](plurality-stability/THREE_CELL_TWO_TYPE_GROUPED_ANGULAR_PENALTY.md)
+
+**Exact scope:** For the two exact opposite-transfer width types with parameters L≤A≤1/3−L, retain the type means. This rules out equality in the grouped score relaxation and produces a positive explicit order-L loss for arbitrary ordinary angular sources, including fragmented slices. The estimate transports to the positive-width common latent Gaussian layercake extraction.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Conserved separate means force equality to have incompatible piecewise linear coordinate scores. The effective argument combines short-box self loss with the exact pairwise cost for consecutive arcs and transports through a positive convolution-square with an even decreasing residual comparison.
+
+### PIS-THREE-CELL-D900-WEST-FULL-JOINT-REGION-BAND-23-25
+
+[Complete D900 west head region through .920](plurality-stability/THREE_CELL_D900_ANGULAR_VARIANCE_0920.md)
+
+**Exact scope:** Every measurable balanced circular width profile with first physical head in [.172,.201]×[.166,.196] and signed second-head coordinate x2≤0 has strictly negative independently aligned-arc gain throughout [.892,.920], without a restriction on its weighted sine means.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The retained two-harmonic radial variance and the balanced signed two-probe residual price are combined with a complete directed bisection cover of the joint ten-dimensional head. Exact secants and certified linear support cover every leaf. The .920 margin suffices for the squared-rate chord from the .892 theorem.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

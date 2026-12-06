@@ -167,8 +167,22 @@ def width_curvatures(radius,count,diag,angle):
                 for m in range(1,angle+1))
     return np.array(data,dtype=np.int64).transpose(0,2,1)
 
-def certify_price(args, radial_residual=None):
-    """Match the rectangle checker's point-price calling convention."""
+def angular_row_mass(rate, diagonal_order, m):
+    """Integral of the positive polar head of the angular row, both signs."""
+    r=enclose(rate)
+    d=1-r*r
+    pi=arb.pi()
+    return sum(d*(2*r)**n*(1+arb(n)/2).gamma()**2*q(n,m)
+               /(factorial(n)*(m*pi)**2) for n in range(m,diagonal_order+1,2))
+
+
+def certify_price(args, radial_residual=None, angular_gap=None):
+    """Bound a point price with optional retained weighted angular variances.
+
+    angular_gap, when given, is (fraction, mean_prices). For its harmonics
+    the caller adds the quadratic and linear prices of the normalized means
+    against angular_row_mass, using the same diagonal order.
+    """
     rate, upper, edges, idx, price, schedule, row_scale, sharp, fine, probe, params = args
     ref, direction = probe
     assert 0 < rate <= upper < 1 and sharp and fine and row_scale == 1
@@ -227,9 +241,27 @@ def certify_price(args, radial_residual=None):
         factor=2*row*enclose(1-radial_residual.tail/schedule[ci][1])
         return [p+factor*g for p,g in zip(priced,template[ste],strict=True)]
 
+    if angular_gap is None:
+        alpha,phase_prices=arb(0),()
+    else:
+        alpha_q,phase_prices=angular_gap
+        assert rate==upper and 0<alpha_q<=1-rate*rate
+        assert -enclose(edges[-2]).log() < enclose(END)
+        assert all(len(row)==3 and all(type(v) is int for v in row) for row in phase_prices)
+        assert 0<len(phase_prices)<=angle
+        alpha=enclose(alpha_q)
+    scale_mode=[1-alpha if m<len(phase_prices) else arb(1) for m in range(diag)]
     moments=[]
+    phase_terms=[]
     for m,table in enumerate(psi,1):
         terms=[]
+        use_gap=m<=len(phase_prices)
+        if use_gap:
+            row_mass=angular_row_mass(rate,diag,m)
+            assert row_mass>0
+            centers=[arb(0) for _ in range(3)]
+            energy=arb(0)
+            tail_row=arb(0)
         for n,f in zip(range(m,polar+1,2),factors[m-1],strict=True):
             masses,tail,aa=quad[n-1]
             mean=[sum(a*b for a,b in zip(masses,column)) for column in zip(*table)]
@@ -237,15 +269,43 @@ def certify_price(args, radial_residual=None):
                     for column,mu in zip(zip(*table),mean))
             total+=aa*f*var+4*aa*tail*f*sum(abs(c-u) for c,u in zip(table[-1],mean))
             terms.append((n,mean,-2*f))
+            if use_gap and n<=diag:
+                centers=[v+aa*f*mu for v,mu in zip(centers,mean,strict=True)]
+                energy+=aa*f*sum(sum(a*b*b for a,b in zip(masses,column,strict=True))
+                                  for column in zip(*table,strict=True))
+                tail_row+=aa*f*tail
+        if use_gap:
+            # Subtract the weighted variance of the signed template.
+            total-=alpha*(energy-sum(u*u for u in centers)/row_mass)
+            slopes=[arb(p)/SCALE for p in phase_prices[m-1]]
+            shifts=[u/row_mass for u in centers]
+            tail_slopes=[2*alpha*(u-v)-a for u,v,a in zip(table[-1],shifts,slopes,strict=True)]
+            total+=2*tail_row*sum(abs(a) for a in tail_slopes)
+
+            # The full residual is PSD. Pay the dropped high polar degrees
+            # in its tangent using A_tail <= D_tail and |h_m| <= 2.
+            mass_tail=enclose(2*(1+rate)*rate**(polar+1))/(m*pi)**2
+            maxima=[max(abs(v).upper() for v in col) for col in zip(*table,strict=True)]
+            total+=mass_tail*sum(u*u+4*u for u in maxima)
+            phase_terms.append((shifts,slopes))
         moments.append(terms)
     memo=None
     for ste,w0,w1,rw,c0,c1,guard,F,Fpp,g,gpp,hpp,F0,F1,g0,g1,h0,h1,ri,ci in panels:
-        def ang(g):
+        def ang(g, expand=False):
             out=[]
             for m,terms in enumerate(moments):
-                out.append([sum(f*(psi[m][ste][i]-u[i])*g[n] for n,u,f in terms)
-                           for i in range(3)])
+                row=[sum(f*(psi[m][ste][i]-u[i])*g[n] for n,u,f in terms)
+                     for i in range(3)]
+                if m<len(phase_terms):
+                    shifts,slopes=phase_terms[m]
+                    row_weight=sum(f*g[n] for n,f in zip(range(m+1,diag+1,2),factors[m]))
+                    base=(arb(m+1)/3).sin_pi() if expand else arb(0)
+                    row=[a+row_weight*(2*alpha*(u-v+base)-price)
+                         for a,u,v,price in zip(row,psi[m][ste],shifts,slopes,strict=True)]
+                out.append(row)
             return out
+        # Before expanding the square the extra diagonal debit is nonpositive.
+        # The unexpanded linear coefficient therefore gives a valid width guard.
         AA=ang(g)
         radius=width_radius(guard,radial_prices(F,c0.union(c1)),AA)
         U=enclose(min(3*radius,Q(4,3)) if radius else Q(4,3))
@@ -253,13 +313,18 @@ def certify_price(args, radial_residual=None):
         # Fixed feasible width p on the panel: the row term is affine in sqrt(t).
         # Therefore L below bounds |d²F/du²|, using the same width radius.
         L=U*(max(abs(v).upper() for v in Fpp) if multiple else abs(Fpp[0])*max(abs(e).upper() for e in eta))
+        diagonal_curvature = (
+            [v*a for v,a in zip(hpp,scale_mode,strict=True)] if phase_terms else hpp
+        )
         L+=sum(abs(h)*min(arb(3),(m*pi*U).upper())
-               for m,h in enumerate(hpp,1))
+               for m,h in enumerate(diagonal_curvature,1))
         L+=sum(sum(abs(x) for x in h)*min(arb(2),(m*pi*V).upper())
-               for m,h in enumerate(ang(gpp),1))
+               for m,h in enumerate(ang(gpp,expand=True),1))
         widths,grid,mesh=width_table(radius,width,diag,angle)
         def support(C,D,F,G):
-            co=ang(G)
+            co=ang(G,expand=True)
+            if phase_terms:
+                D=[v*mult for v,mult in zip(D,scale_mode,strict=True)]
             rr=[[-price,C,*D] for price in radial_prices(F,C)]
             for m,L in enumerate(co,1):
                 for i,p in enumerate(L):

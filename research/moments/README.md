@@ -1859,6 +1859,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Aggregate angular convolution with exact marginals can miss the radial width constraint | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ANGULAR_TRANSLATION_AGGREGATE_OBSTRUCTION.md) |
 | Weighted origin flux and measurable dilation bounds | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WEIGHTED_ORIGIN_FLUX_AND_INDEPENDENT_SHIFTS.md) |
 | Independent noisy affine shifts of a maximizer lose stability | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WEIGHTED_ORIGIN_FLUX_AND_INDEPENDENT_SHIFTS.md) |
+| D900 weighted angular variance prices on two joint regions | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ANGULAR_VARIANCE_0920.md) |
+| Joint radial variation and dilation budget for actual width laws | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WIDTH_LAW_PERIMETER_BUDGET.md) |
+| Second-order error for averaging actual labels on radial panels | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WIDTH_LAW_PERIMETER_BUDGET.md) |
+| An angular compatibility penalty for two resolved radial width types | Internal result | proved | [Source](../plurality-stability/THREE_CELL_TWO_TYPE_GROUPED_ANGULAR_PENALTY.md) |
+| Complete D900 west head region through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ANGULAR_VARIANCE_0920.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
