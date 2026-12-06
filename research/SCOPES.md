@@ -27004,6 +27004,76 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Retain centered finite kernel residuals of the contrast and the two defects against an exact annular reference. The applied Laguerre coefficients are evaluated by directed incomplete Gamma primitives. Exact volume removes the radial constant from the linear price. Directed support over all widths on each radial panel proves the .970 endpoint and an explicit simplex-value chord joins it to .950.
 
+### PIS-THREE-CELL-D900-ANNULUS-WIDER-FIXED-HEAD-THROUGH-39-40
+
+[A larger fixed D900 moment region through .975](plurality-stability/THREE_CELL_D900_BINARY_ANNULUS.md)
+
+**Exact scope:** Every balanced width profile satisfying the three stated fixed linear first-moment guards is strictly suboptimal throughout [.892,.970]. The additional .975 guard extends the same conclusion for all profiles in the four-guard region through .975. Both enlargements are attained by exact balanced radial partitions with spectator moments below the old .205665625 threshold.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Refit the Laguerre diagonal weights against the signed residual of the same three binary functions. Replay the three relaxed endpoint prices and the fourth farther price, including independent finite Gram checks in the two debited modes beyond the angular tail threshold. The earlier global .892 aligned comparison and the exact fixed-profile chords join the same moment region without changing its probe.
+
+### PIS-THREE-CELL-AP7-POSITIVE-FIXED-HALFSPACE-THROUGH-97-100
+
+[A fixed positive AP7 halfspace throughout \[.892,.970\]](plurality-stability/THREE_CELL_RADIAL_MINIMUM_PRESSURE.md)
+
+**Exact scope:** Every balanced measurable width profile with some fixed .950 AP7 coordinate beta_i>=1/5 has aligned-arc and actual deficit greater than 3/10000 throughout [.892,.970]. An exact balanced disk-and-halfwidth width law satisfies the hypothesis and lies outside the old D900 far regions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** A positive radial divergence flow at .950 or the upper slab endpoint uses the same fixed AP7 probe. Layer-cake and a joint finite Laguerre bound transport the cut budget on the two lowest slabs. Directed halfspace values, flow supports and the fixed-profile example verify all seven adjacent slabs.
+
+### PIS-THREE-CELL-ANGULAR-EQUAL-WIDTH-RESERVOIR-AND-ALIGNED-UPPER-995
+
+[Joint angular shape payment and a directed aligned excess ceiling](plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md)
+
+**Exact scope:** A symmetric reservoir of equal-width radial pairs supplies actual same-slice angular losses by polarization. The stated signed prefix inequalities convert the common spectator shape demands into priced first moments on the same width law. For the exact .995 balance fixture the independently aligned excess is below 7.604e-5. Its proposed angular improvement crosses this number only in a numerical test.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Retain the negative spectator atoms and compare cumulative demands to the monotone self shape on the same radial row. The separate aligned-excess upper bound uses a directed positive polar sum plus degree and angular Parseval tails. The continuous directed reservoir and prefix estimates remain open on the fixture.
+
+### PIS-THREE-CELL-AP7-JOINT-SPREAD-BAND-223-250-97-100
+
+[A joint AP7 spread comparison throughout \[.892,.970\]](plurality-stability/THREE_CELL_RADIAL_MINIMUM_PRESSURE.md)
+
+**Exact scope:** Every balanced width profile with spread at least .306 between its largest and smallest fixed .950 AP7 moments has aligned-arc and actual deficit greater than 3/10000 throughout [.892,.970]. An exact balanced width law attains spread greater than .3080485 while satisfying the earlier individual AP7 constraints and lying outside the D900 far regions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use the positive and negative capacity flows simultaneously in a common width-triangle pressure. Both radial cut costs share the same Borell excess budget. The directed checker verifies the budget monotonicity and twenty-two adjacent rate slabs and evaluates the attained head.
+
+### PIS-THREE-CELL-D900-NORTHERN-DIRECT-SHAPE-CAP-072-23-25
+
+[The northern D900 cap down to axial height .072](plurality-stability/THREE_CELL_D900_SIGNED_MIDDLE_0920.md)
+
+**Exact scope:** In the inherited northern positive-low rectangle, every balanced width profile with axial height s>=.072 is strictly suboptimal throughout [.892,.920]. The new proof covers the entire added slab .072<=s<=.082, both angular halves, and every observer projection.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Retain the complete common width cost and one necessary shape-and-moment guard in every radial and angular support. Keep the higher-mode negative Dirichlet tangent on the same width law. Directed support and exact roof vertices give the terminal bound, and the .892 reserve and same-profile chord give the whole band.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

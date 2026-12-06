@@ -1929,6 +1929,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | A second complete central D900 ellipsoid | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_CENTRAL_RECENTERED_PRICE_0920.md) |
 | Directed-miss transport and a joint early spectator anchor | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md) |
 | The complete far D900 triangle through .970 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_BINARY_ANNULUS.md) |
+| A larger fixed D900 moment region through .975 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_BINARY_ANNULUS.md) |
+| A fixed positive AP7 halfspace throughout [.892,.970] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_MINIMUM_PRESSURE.md) |
+| Joint angular shape payment and a directed aligned excess ceiling | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md) |
+| A joint AP7 spread comparison throughout [.892,.970] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_MINIMUM_PRESSURE.md) |
+| The northern D900 cap down to axial height .072 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_SIGNED_MIDDLE_0920.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

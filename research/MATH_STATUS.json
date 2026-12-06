@@ -35849,7 +35849,7 @@
             }
           ],
           "state": "proved",
-          "artifact_hash": "sha256:220f0e55d8b5147150567708a1cd5ae31e39bcb97a0ee766ab2ccd2aabef7389",
+          "artifact_hash": "sha256:b40bb03cd3a3d8fc04c3272bea29bcb3794f923fbddb6fce6f4f53a6a0954b5e",
           "proof_type": "Analytic comparison and directed Arb replay",
           "dependency_coverage": "partial",
           "independent_replay": false,
@@ -42836,7 +42836,7 @@
           "verification_note": "Retain centered finite kernel residuals of the contrast and the two defects against an exact annular reference. The applied Laguerre coefficients are evaluated by directed incomplete Gamma primitives. Exact volume removes the radial constant from the linear price. Directed support over all widths on each radial panel proves the .970 endpoint and an explicit simplex-value chord joins it to .950.",
           "state": "proved",
           "checker": "plurality-stability/check_three_cell_d900_binary_annulus_0970.py",
-          "artifact_hash": "sha256:5c7dca7914b9ee3621783a1e992837874f60bde9e9bcb0f85e1b658d4316c8ed",
+          "artifact_hash": "sha256:47b934885e17273c16f2388fd01e8b5737eba2e923045710214136f49a1c4817",
           "evidence": [
             "plurality-stability/three_cell_d900_binary_annulus_0970.json.xz",
             "plurality-stability/three_cell_d900_binary_annulus_0950.json",
@@ -42858,6 +42858,173 @@
               "sense": "lower",
               "expression": "19/50000",
               "domain": "Every balanced measurable width profile with first D900 moment in the far triangle, [.892,.970]."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-ANNULUS-WIDER-FIXED-HEAD-THROUGH-39-40",
+          "title": "A larger fixed D900 moment region through .975",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_BINARY_ANNULUS.md",
+          "scope": "Every balanced width profile satisfying the three stated fixed linear first-moment guards is strictly suboptimal throughout [.892,.970]. The additional .975 guard extends the same conclusion for all profiles in the four-guard region through .975. Both enlargements are attained by exact balanced radial partitions with spectator moments below the old .205665625 threshold.",
+          "verification_note": "Refit the Laguerre diagonal weights against the signed residual of the same three binary functions. Replay the three relaxed endpoint prices and the fourth farther price, including independent finite Gram checks in the two debited modes beyond the angular tail threshold. The earlier global .892 aligned comparison and the exact fixed-profile chords join the same moment region without changing its probe.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_binary_annulus_wider_band.py",
+          "artifact_hash": "sha256:ae8132c2551e3df38ffe49641db8af93748d0e95a078304efaa0c34b04c7f64f",
+          "evidence": [
+            "plurality-stability/three_cell_d900_binary_annulus_wider_band.json.xz",
+            "plurality-stability/check_three_cell_d900_binary_annulus_0970.py",
+            "plurality-stability/check_three_cell_d900_binary_annulus_0950.py",
+            "plurality-stability/check_three_cell_d900_binary_annulus.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_binary_annulus_wider_band.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Uniform aligned-arc deficit in the three-guard D900 region",
+              "sense": "lower",
+              "expression": "1/2000",
+              "domain": "Every balanced width profile satisfying the three fixed D900 price guards, [.920,.970]."
+            },
+            {
+              "quantity": "Uniform aligned-arc deficit on the fourth D900 guard",
+              "sense": "lower",
+              "expression": "19/100000",
+              "domain": "Every balanced width profile satisfying the four fixed D900 price guards jointly, [.970,.975]."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-AP7-POSITIVE-FIXED-HALFSPACE-THROUGH-97-100",
+          "title": "A fixed positive AP7 halfspace throughout [.892,.970]",
+          "canonical_source": "plurality-stability/THREE_CELL_RADIAL_MINIMUM_PRESSURE.md",
+          "scope": "Every balanced measurable width profile with some fixed .950 AP7 coordinate beta_i>=1/5 has aligned-arc and actual deficit greater than 3/10000 throughout [.892,.970]. An exact balanced disk-and-halfwidth width law satisfies the hypothesis and lies outside the old D900 far regions.",
+          "verification_note": "A positive radial divergence flow at .950 or the upper slab endpoint uses the same fixed AP7 probe. Layer-cake and a joint finite Laguerre bound transport the cut budget on the two lowest slabs. Directed halfspace values, flow supports and the fixed-profile example verify all seven adjacent slabs.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_radial_minimum_pressure.py",
+          "artifact_hash": "sha256:b40bb03cd3a3d8fc04c3272bea29bcb3794f923fbddb6fce6f4f53a6a0954b5e",
+          "evidence": [
+            "plurality-stability/three_cell_radial_minimum_pressure.json",
+            "plurality-stability/check_three_cell_radial_minimum_pressure.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_radial_minimum_pressure.py --positive-high-band"
+          ],
+          "bounds": [
+            {
+              "quantity": "Uniform aligned-arc deficit in the positive AP7 halfspace",
+              "sense": "lower",
+              "expression": "3/10000",
+              "domain": "All balanced widths with some fixed .950 AP7 coordinate at least 1/5, [.892,.970]."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-ANGULAR-EQUAL-WIDTH-RESERVOIR-AND-ALIGNED-UPPER-995",
+          "title": "Joint angular shape payment and a directed aligned excess ceiling",
+          "canonical_source": "plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md",
+          "scope": "A symmetric reservoir of equal-width radial pairs supplies actual same-slice angular losses by polarization. The stated signed prefix inequalities convert the common spectator shape demands into priced first moments on the same width law. For the exact .995 balance fixture the independently aligned excess is below 7.604e-5. Its proposed angular improvement crosses this number only in a numerical test.",
+          "verification_note": "Retain the negative spectator atoms and compare cumulative demands to the monotone self shape on the same radial row. The separate aligned-excess upper bound uses a directed positive polar sum plus degree and angular Parseval tails. The continuous directed reservoir and prefix estimates remain open on the fixture.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_aligned_gain_upper_995.py",
+          "artifact_hash": "sha256:ca3ca402242bfdbd9bbd76fed91112a780cb9ed68469a0d6512be15022074c54",
+          "evidence": [
+            "plurality-stability/three_cell_signed_two_mode_no_go_995.json",
+            "plurality-stability/check_three_cell_box_shape_transport_995.py",
+            "plurality-stability/check_three_cell_signed_two_mode_no_go_995.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_aligned_gain_upper_995.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Independently aligned excess upper on the .995 fixture",
+              "sense": "upper",
+              "expression": "1901/25000000",
+              "domain": "Exact balanced 158-annulus equal-pair width fixture at .995."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-AP7-JOINT-SPREAD-BAND-223-250-97-100",
+          "title": "A joint AP7 spread comparison throughout [.892,.970]",
+          "canonical_source": "plurality-stability/THREE_CELL_RADIAL_MINIMUM_PRESSURE.md",
+          "scope": "Every balanced width profile with spread at least .306 between its largest and smallest fixed .950 AP7 moments has aligned-arc and actual deficit greater than 3/10000 throughout [.892,.970]. An exact balanced width law attains spread greater than .3080485 while satisfying the earlier individual AP7 constraints and lying outside the D900 far regions.",
+          "verification_note": "Use the positive and negative capacity flows simultaneously in a common width-triangle pressure. Both radial cut costs share the same Borell excess budget. The directed checker verifies the budget monotonicity and twenty-two adjacent rate slabs and evaluates the attained head.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_ap7_spread_pressure.py",
+          "artifact_hash": "sha256:aa93bf57ff073b970b66cf8315d86acfa1d87d97c003a7b0600967925977ee08",
+          "evidence": [
+            "plurality-stability/three_cell_ap7_spread_pressure.json",
+            "plurality-stability/three_cell_radial_minimum_pressure.json",
+            "plurality-stability/check_three_cell_radial_minimum_pressure.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_ap7_spread_pressure.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Uniform aligned-arc deficit when the fixed AP7 spread is at least .306",
+              "sense": "lower",
+              "expression": "3/10000",
+              "domain": "Every balanced width profile with fixed .950 AP7 spread at least .306, [.892,.970]."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-NORTHERN-DIRECT-SHAPE-CAP-072-23-25",
+          "title": "The northern D900 cap down to axial height .072",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_SIGNED_MIDDLE_0920.md",
+          "scope": "In the inherited northern positive-low rectangle, every balanced width profile with axial height s>=.072 is strictly suboptimal throughout [.892,.920]. The new proof covers the entire added slab .072<=s<=.082, both angular halves, and every observer projection.",
+          "verification_note": "Retain the complete common width cost and one necessary shape-and-moment guard in every radial and angular support. Keep the higher-mode negative Dirichlet tangent on the same width law. Directed support and exact roof vertices give the terminal bound, and the .892 reserve and same-profile chord give the whole band.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_direct_shape_north_0920.py",
+          "artifact_hash": "sha256:5e7241d76fbf452dcb1262e1ee183d17805d04fb788770487b771b6fb8ea50fd",
+          "evidence": [
+            "plurality-stability/three_cell_d900_direct_shape_north_0920.json.xz",
+            "plurality-stability/check_three_cell_d900_joint_observer_support.py",
+            "plurality-stability/three_cell_d900_middle_signed_roof_proposal_0920.json.xz",
+            "plurality-stability/check_three_cell_exact_signed_angular_completion.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_direct_shape_north_0920.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Aligned-arc gain upper at .920 on the complete added northern strip",
+              "sense": "upper",
+              "expression": "-3/10000",
+              "domain": "Inherited northern positive-low first rectangle, .072<=s<=.082 and both angular halves."
             }
           ]
         }
@@ -361692,7 +361859,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_RADIAL_MINIMUM_PRESSURE.md",
-            "sha256": "2cc64960b0197d9b591a85ddc0d4dfc2817eaa734aafa241ae4ca4df0b2ab796",
+            "sha256": "552230bc98d12d580a1927b2118d2dee7ef32cb3689a906129ffc1e4723517f1",
             "locator": "Radial cut budget, continuous flow witnesses and sharp pairwise concave envelope"
           },
           {
@@ -367087,7 +367254,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_RADIAL_MINIMUM_PRESSURE.md",
-            "sha256": "2cc64960b0197d9b591a85ddc0d4dfc2817eaa734aafa241ae4ca4df0b2ab796",
+            "sha256": "552230bc98d12d580a1927b2118d2dee7ef32cb3689a906129ffc1e4723517f1",
             "locator": "Radial cut budget, continuous flow witnesses and sharp pairwise concave envelope"
           },
           {
@@ -603505,7 +603672,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_RADIAL_MINIMUM_PRESSURE.md",
-          "sha256": "2cc64960b0197d9b591a85ddc0d4dfc2817eaa734aafa241ae4ca4df0b2ab796",
+          "sha256": "552230bc98d12d580a1927b2118d2dee7ef32cb3689a906129ffc1e4723517f1",
           "locator": "Radial cut budget, continuous flow witnesses and sharp pairwise concave envelope"
         }
       },
@@ -606245,7 +606412,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_BINARY_ANNULUS.md",
-          "sha256": "d9b3663d6b538679d2d471d3801bddbf1aec4817ba046447766cf7c80dc608c2",
+          "sha256": "1f31b24d9c28003142973b8d305ae462810eae4a31a0ef0a3dfb2b406e9a1070",
           "locator": "Exact binary first harmonic, directed support, interval join"
         }
       },
@@ -607281,7 +607448,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_SIGNED_MIDDLE_0920.md",
-          "sha256": "83a01d0e5c83ebda9f51f7ed3ccbcb5b7cb74d62e8f8b36fb831a9143dbc53aa",
+          "sha256": "20956dd0c80d1065d5d03a490e4e308325e6c3b68e58191a4f0cb6d5f449e6f7",
           "locator": "Full residual tangent, exact angular roofs and three-pass terminal replay"
         }
       },
@@ -607331,7 +607498,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_SIGNED_MIDDLE_0920.md",
-          "sha256": "83a01d0e5c83ebda9f51f7ed3ccbcb5b7cb74d62e8f8b36fb831a9143dbc53aa",
+          "sha256": "20956dd0c80d1065d5d03a490e4e308325e6c3b68e58191a4f0cb6d5f449e6f7",
           "locator": "Complete adjacent caps with conditioned angular roofs"
         }
       },
@@ -607430,7 +607597,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_SIGNED_MIDDLE_0920.md",
-          "sha256": "83a01d0e5c83ebda9f51f7ed3ccbcb5b7cb74d62e8f8b36fb831a9143dbc53aa",
+          "sha256": "20956dd0c80d1065d5d03a490e4e308325e6c3b68e58191a4f0cb6d5f449e6f7",
           "locator": "Conditional angular supports at axial height .082"
         }
       },
@@ -607463,7 +607630,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md",
-          "sha256": "96cbe602e75e3401bfd072c68237b3b098cb48c4f9569165c778c70b7ba24b2d",
+          "sha256": "02f113dc65ca0614594cf4c89548a8b73b3233867e34bd43b4b513c667b28e76",
           "locator": "BS1–BS3, directed .995 comparison and the enlarged signed extraction obstruction"
         }
       },
@@ -607494,7 +607661,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_BINARY_ANNULUS.md",
-          "sha256": "d9b3663d6b538679d2d471d3801bddbf1aec4817ba046447766cf7c80dc608c2",
+          "sha256": "1f31b24d9c28003142973b8d305ae462810eae4a31a0ef0a3dfb2b406e9a1070",
           "locator": "BA1–BA3, fragmented complement Fourier masses and the .892–.950 join"
         }
       },
@@ -607525,7 +607692,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md",
-          "sha256": "96cbe602e75e3401bfd072c68237b3b098cb48c4f9569165c778c70b7ba24b2d",
+          "sha256": "02f113dc65ca0614594cf4c89548a8b73b3233867e34bd43b4b513c667b28e76",
           "locator": "ST1–ST10, directed first-mode ceiling and exact joint early anchor"
         }
       },
@@ -607540,8 +607707,85 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_BINARY_ANNULUS.md",
-          "sha256": "d9b3663d6b538679d2d471d3801bddbf1aec4817ba046447766cf7c80dc608c2",
+          "sha256": "1f31b24d9c28003142973b8d305ae462810eae4a31a0ef0a3dfb2b406e9a1070",
           "locator": "BA4, simultaneous finite residuals for one width profile, and the .950–.970 solid interval join"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-ANNULUS-WIDER-FIXED-HEAD-THROUGH-39-40",
+        "premises": [
+          "PIS-THREE-CELL-D900-ANNULUS-SIGNED-KERNEL-RESIDUAL-BAND-97-100",
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250",
+          "PIS-THREE-CELL-D900-PARTIAL-INNER-0892"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-ANNULUS-WIDER-FIXED-HEAD-THROUGH-39-40",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_BINARY_ANNULUS.md",
+          "sha256": "1f31b24d9c28003142973b8d305ae462810eae4a31a0ef0a3dfb2b406e9a1070",
+          "locator": "A larger shared moment region through .970 and a fourth price through .975"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-AP7-POSITIVE-FIXED-HALFSPACE-THROUGH-97-100",
+        "premises": [
+          "PIS-THREE-CELL-CONTINUUM-RADIAL-CUT-PRESSURE-095",
+          "PIS-THREE-CELL-INDIVIDUAL-PHASE-PROJECTION-095"
+        ],
+        "conclusion": "PIS-THREE-CELL-AP7-POSITIVE-FIXED-HALFSPACE-THROUGH-97-100",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_RADIAL_MINIMUM_PRESSURE.md",
+          "sha256": "552230bc98d12d580a1927b2118d2dee7ef32cb3689a906129ffc1e4723517f1",
+          "locator": "A fixed positive AP7 halfspace through .970"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-ANGULAR-EQUAL-WIDTH-RESERVOIR-AND-ALIGNED-UPPER-995",
+        "premises": [
+          "PIS-THREE-CELL-BOX-SHAPE-SPECTATOR-TRANSPORT-995",
+          "PIS-THREE-CELL-BOX-SHAPE-SIGNED-ANGULAR-EXTRACTION-995"
+        ],
+        "conclusion": "PIS-THREE-CELL-ANGULAR-EQUAL-WIDTH-RESERVOIR-AND-ALIGNED-UPPER-995",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md",
+          "sha256": "02f113dc65ca0614594cf4c89548a8b73b3233867e34bd43b4b513c667b28e76",
+          "locator": "ST11–ST14 and the directed upper on the balanced .995 fixture"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-AP7-JOINT-SPREAD-BAND-223-250-97-100",
+        "premises": [
+          "PIS-THREE-CELL-AP7-POSITIVE-FIXED-HALFSPACE-THROUGH-97-100",
+          "PIS-THREE-CELL-CONTINUUM-RADIAL-CUT-PRESSURE-095"
+        ],
+        "conclusion": "PIS-THREE-CELL-AP7-JOINT-SPREAD-BAND-223-250-97-100",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_RADIAL_MINIMUM_PRESSURE.md",
+          "sha256": "552230bc98d12d580a1927b2118d2dee7ef32cb3689a906129ffc1e4723517f1",
+          "locator": "A joint AP7 spread comparison"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-NORTHERN-DIRECT-SHAPE-CAP-072-23-25",
+        "premises": [
+          "PIS-THREE-CELL-D900-CONDITIONAL-ANGULAR-NORTH-082-23-25",
+          "PIS-THREE-CELL-SIGNED-ANGULAR-GAMMA-SPLIT-0920-0950",
+          "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-NORTHERN-DIRECT-SHAPE-CAP-072-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_SIGNED_MIDDLE_0920.md",
+          "sha256": "20956dd0c80d1065d5d03a490e4e308325e6c3b68e58191a4f0cb6d5f449e6f7",
+          "locator": "Retaining the joint width cost at axial height .072"
         }
       }
     ],
@@ -972308,7 +972552,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_RADIAL_MINIMUM_PRESSURE.md",
-          "sha256": "2cc64960b0197d9b591a85ddc0d4dfc2817eaa734aafa241ae4ca4df0b2ab796",
+          "sha256": "552230bc98d12d580a1927b2118d2dee7ef32cb3689a906129ffc1e4723517f1",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-CONTINUUM-RADIAL-CUT-PRESSURE-095"
@@ -972326,7 +972570,7 @@
         },
         {
           "path": "plurality-stability/check_three_cell_radial_minimum_pressure.py",
-          "sha256": "220f0e55d8b5147150567708a1cd5ae31e39bcb97a0ee766ab2ccd2aabef7389",
+          "sha256": "b40bb03cd3a3d8fc04c3272bea29bcb3794f923fbddb6fce6f4f53a6a0954b5e",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-CONTINUUM-RADIAL-CUT-PRESSURE-095"
@@ -978331,7 +978575,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_D900_BINARY_ANNULUS.md",
-          "sha256": "d9b3663d6b538679d2d471d3801bddbf1aec4817ba046447766cf7c80dc608c2",
+          "sha256": "1f31b24d9c28003142973b8d305ae462810eae4a31a0ef0a3dfb2b406e9a1070",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-D900-ANNULUS-SIGNED-CONTRAST-BAND-23-25"
@@ -980153,7 +980397,7 @@
         },
         {
           "path": "plurality-stability/check_three_cell_d900_joint_observer_support.py",
-          "sha256": "6597bf12f3c548486a5c11754277f95701b11040c2e88201fdb2660540b9239c",
+          "sha256": "1e7dfd1af0926ec6fdccac051705d6aaec741445013e1e99ced24fee95ec1473",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25"
@@ -980911,7 +981155,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_D900_SIGNED_MIDDLE_0920.md",
-          "sha256": "83a01d0e5c83ebda9f51f7ed3ccbcb5b7cb74d62e8f8b36fb831a9143dbc53aa",
+          "sha256": "20956dd0c80d1065d5d03a490e4e308325e6c3b68e58191a4f0cb6d5f449e6f7",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-D900-FULL-SIGNED-MIDDLE-CAP-23-25"
@@ -981189,7 +981433,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md",
-          "sha256": "96cbe602e75e3401bfd072c68237b3b098cb48c4f9569165c778c70b7ba24b2d",
+          "sha256": "02f113dc65ca0614594cf4c89548a8b73b3233867e34bd43b4b513c667b28e76",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-BOX-SHAPE-SIGNED-ANGULAR-EXTRACTION-995"
@@ -981371,7 +981615,7 @@
         },
         {
           "path": "plurality-stability/check_three_cell_d900_binary_annulus_0970.py",
-          "sha256": "5c7dca7914b9ee3621783a1e992837874f60bde9e9bcb0f85e1b658d4316c8ed",
+          "sha256": "47b934885e17273c16f2388fd01e8b5737eba2e923045710214136f49a1c4817",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-D900-ANNULUS-SIGNED-KERNEL-RESIDUAL-BAND-97-100"
@@ -981462,6 +981706,136 @@
           ],
           "statements": [],
           "explanation": "A second complete ellipsoid with exact overlap and extension witnesses"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_aligned_gain_upper_995.py",
+          "sha256": "ca3ca402242bfdbd9bbd76fed91112a780cb9ed68469a0d6512be15022074c54",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-ANGULAR-EQUAL-WIDTH-RESERVOIR-AND-ALIGNED-UPPER-995"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-BOX-SHAPE-SPECTATOR-TRANSPORT-995",
+            "PIS-THREE-CELL-BOX-SHAPE-SIGNED-ANGULAR-EXTRACTION-995"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "ST11–ST14 and the directed upper on the balanced .995 fixture"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_ap7_spread_pressure.py",
+          "sha256": "aa93bf57ff073b970b66cf8315d86acfa1d87d97c003a7b0600967925977ee08",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-AP7-JOINT-SPREAD-BAND-223-250-97-100"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-AP7-POSITIVE-FIXED-HALFSPACE-THROUGH-97-100",
+            "PIS-THREE-CELL-CONTINUUM-RADIAL-CUT-PRESSURE-095"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "A joint AP7 spread comparison"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_binary_annulus_wider_band.py",
+          "sha256": "ae8132c2551e3df38ffe49641db8af93748d0e95a078304efaa0c34b04c7f64f",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-ANNULUS-WIDER-FIXED-HEAD-THROUGH-39-40"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-ANNULUS-SIGNED-KERNEL-RESIDUAL-BAND-97-100",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250",
+            "PIS-THREE-CELL-D900-PARTIAL-INNER-0892"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "A larger shared moment region through .970 and a fourth price through .975"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_direct_shape_north_0920.py",
+          "sha256": "5e7241d76fbf452dcb1262e1ee183d17805d04fb788770487b771b6fb8ea50fd",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-NORTHERN-DIRECT-SHAPE-CAP-072-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-CONDITIONAL-ANGULAR-NORTH-082-23-25",
+            "PIS-THREE-CELL-SIGNED-ANGULAR-GAMMA-SPLIT-0920-0950",
+            "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Retaining the joint width cost at axial height .072"
+        },
+        {
+          "path": "plurality-stability/three_cell_ap7_spread_pressure.json",
+          "sha256": "72c2c8251b71876bd8fcc97617245e9e17c6adecb7e53dde8a4c89beafad56c8",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-AP7-JOINT-SPREAD-BAND-223-250-97-100"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-AP7-POSITIVE-FIXED-HALFSPACE-THROUGH-97-100",
+            "PIS-THREE-CELL-CONTINUUM-RADIAL-CUT-PRESSURE-095"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "A joint AP7 spread comparison"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_binary_annulus_wider_band.json.xz",
+          "sha256": "199a76a6ce74681e58d2b4e66b988023b095c29f00bb958e35f5c0ee18561a55",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-ANNULUS-WIDER-FIXED-HEAD-THROUGH-39-40"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-ANNULUS-SIGNED-KERNEL-RESIDUAL-BAND-97-100",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250",
+            "PIS-THREE-CELL-D900-PARTIAL-INNER-0892"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "A larger shared moment region through .970 and a fourth price through .975"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_direct_shape_north_0920.json.xz",
+          "sha256": "f908e1552266a5c3bb547f7659e58732a71aec728b5ca68383ee05655a707ee1",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-NORTHERN-DIRECT-SHAPE-CAP-072-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-CONDITIONAL-ANGULAR-NORTH-082-23-25",
+            "PIS-THREE-CELL-SIGNED-ANGULAR-GAMMA-SPLIT-0920-0950",
+            "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Retaining the joint width cost at axial height .072"
         }
       ]
     },

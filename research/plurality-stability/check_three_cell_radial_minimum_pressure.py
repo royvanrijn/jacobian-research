@@ -1,6 +1,7 @@
 """Directed continuum AP7 caps from the radial minimum envelope."""
 
 import argparse
+from concurrent.futures import ProcessPoolExecutor
 from fractions import Fraction as Q
 import json
 from math import ceil, factorial
@@ -8,6 +9,7 @@ from pathlib import Path
 
 from flint import arb, arb_mat, arb_poly, ctx
 
+from check_three_cell_d900_binary_cap import probe_poly, simplex
 from check_three_cell_individual_phase_projection import probe_polynomial
 from check_three_cell_phase_price_obstruction import gamma_survival
 from check_three_cell_phase_rate_transport import slope
@@ -44,17 +46,17 @@ def load_price(record):
     return sign, arb(raw_cap)/scale,arb(price)/scale,arb_mat(matrix)*(arb(1)/scale),knots
 
 
-def radial_coefficients(rate,knots):
+def radial_coefficients(rate,knots,head=HEAD):
     d = 1-rate**2
     x = tuple(map(enclose,knots))
     survival=[]
     for y in x:
         t = y*y/d
-        g = gamma_survival(t,2*HEAD+1)
+        g = gamma_survival(t,2*head+1)
         survival.append(([(-t).exp(),*g[1::2]],g[::2]))
-    total = [[arb(0)]*(HEAD+1) for _ in x]
+    total = [[arb(0)]*(head+1) for _ in x]
     half = (d*arb.pi()).sqrt()/2
-    for n in range(HEAD+1):
+    for n in range(head+1):
         for j,(left,right) in enumerate(zip(x,x[1:])):
             mass = survival[j][0][n]-survival[j+1][0][n]
             xmass = half*(survival[j][1][n]-survival[j+1][1][n])
@@ -66,20 +68,20 @@ def radial_coefficients(rate,knots):
     return x,arb_mat(total)
 
 
-def certify(record,r,phi,norm,parts):
+def certify(record,r,phi,norm,parts,budget=None,head=HEAD):
     sign,cap,price,flow,knots = load_price(record)
     panels = len(knots)
-    ends,means = radial_coefficients(r,knots)
+    ends,means = radial_coefficients(r,knots,head)
     coefficients = flow*means
     k = r**2/(1-r**2)
     x_max = k*EXTENT**2
-    assert x_max < HEAD-1
+    assert x_max < head-1
     # Uniform tail bound for Poisson averages, including two differences.
-    tail = (-x_max).exp()*x_max**(HEAD-1)/factorial(HEAD-1)/(1-x_max/HEAD)
+    tail = (-x_max).exp()*x_max**(head-1)/factorial(head-1)/(1-x_max/head)
     dif = max((coefficients[a,n+1]-coefficients[a,n]).abs_upper()
-              for a in range(panels) for n in range(HEAD))
+              for a in range(panels) for n in range(head))
     dif2 = max((coefficients[a,n+2]-2*coefficients[a,n+1]+coefficients[a,n]).abs_upper()
-               for a in range(panels) for n in range(HEAD-1))
+               for a in range(panels) for n in range(head-1))
     phi2 = phi.derivative().derivative()
     polynomials = {}
 
@@ -87,7 +89,7 @@ def certify(record,r,phi,norm,parts):
         t = k*x*x
         g = (-t).exp()
         value = g*(row[0]*(1-alpha)+next_row[0]*alpha)
-        for n in range(1,HEAD+1):
+        for n in range(1,head+1):
             g *= t/n
             value += g*(row[n]*(1-alpha)+next_row[n]*alpha)
         r0 = sign*phi(x)-price-value
@@ -100,10 +102,10 @@ def certify(record,r,phi,norm,parts):
         if right is None or right >= EXTENT:
             right = arb(EXTENT)
         count = max(1,ceil(float((right-left).upper())*parts))
-        row = tuple(coefficients[a,n] for n in range(HEAD+1))
-        next_row = tuple(coefficients[a+1,n] for n in range(HEAD+1))
+        row = tuple(coefficients[a,n] for n in range(head+1))
+        next_row = tuple(coefficients[a+1,n] for n in range(head+1))
         cross = max((next_row[n+1]-next_row[n]-row[n+1]+row[n]).abs_upper()
-                    for n in range(HEAD))
+                    for n in range(head))
         h0 = residual(left,row,next_row,arb(0))
         for j in range(count):
             lo = left+(right-left)*j/count
@@ -125,12 +127,13 @@ def certify(record,r,phi,norm,parts):
             h0 = h1
     tail_mass = arb(-EXTENT*EXTENT).exp()
     total += arb(2)/3*(norm*tail_mass.sqrt()+(price.abs_upper()+cap)*tail_mass)
-    # The radial cut and label floor are moved to the anchor together.
-    r_upper = enclose(RATE+SLAB)
-    assert slope(r_upper) < 2
-    assert 1/(arb.pi()*(1-r_upper**2).sqrt()) < 2
-    transport = enclose(SLAB)*(2+arb(2)/9/(1-r_upper))
-    budget = arb(1)/3-arb(1)/9-enclose(Q(16563,100000))+transport
+    if budget is None:
+        # The radial cut and label floor are moved to the anchor together.
+        r_upper = enclose(RATE+SLAB)
+        assert slope(r_upper) < 2
+        assert 1/(arb.pi()*(1-r_upper**2).sqrt()) < 2
+        transport = enclose(SLAB)*(2+arb(2)/9/(1-r_upper))
+        budget = arb(1)/3-arb(1)/9-enclose(Q(16563,100000))+transport
     return total+cap*budget,total
 
 
@@ -181,11 +184,95 @@ def check_cyclic_trial():
           "pairwise loss <", float(pairwise_loss.upper()), flush=True)
 
 
+def halfspace_upper(rate,steps=4096):
+    """Right-sum upper for the mass-one-third halfspace stability."""
+    pi=arb.pi()
+    threshold=enclose(Q(".4307"))
+    assert (1-(threshold/arb(2).sqrt()).erf())/2 > arb(1)/3
+    angle=enclose(rate).asin()
+    terms=((-threshold**2/(1+(angle*j/steps).sin())).exp() for j in range(1,steps+1))
+    return arb(1)/9+angle*sum(terms)/(2*pi*steps)
+
+
+def phase_probe():
+    witness=next(d for d in json.loads(WITNESSES.read_text())["checks"]
+                 if Q(d["lower"])==RATE==Q(d["upper"]))
+    return probe_polynomial(witness)
+
+
+def spectral_cut_transfer(phi,rate,anchor,degree=40):
+    """Lower bound on the layer-cake cut decrease when beta is at least .20."""
+    gamma=[arb(1),arb.pi().sqrt()/2]
+    for j in range(2,2*max(phi.degree(),2*degree)+1):
+        gamma.append(arb(j)*gamma[-2]/2)
+
+    def integral(poly):
+        return sum(poly[j]*gamma[j] for j in range(poly.degree()+1))
+
+    t=arb_poly([arb(0),arb(0),arb(1)])
+    old,curr=arb_poly([arb(0)]),arb_poly([arb(1)])
+    coeff=[]
+    for n in range(degree+1):
+        coeff.append(integral(phi*curr))
+        old,curr=curr,((arb(2*n+1)-t)*curr-n*old)*(arb(1)/(n+1))
+    tail=integral(phi*phi)-sum(v*v for v in coeff)
+    tail_debit=(max(arb(0),tail.upper())*2/9).sqrt()
+    assert tail_debit<enclose(Q(".20"))
+    weight=sum(v*v/enclose(anchor**(2*n)-rate**(2*n))for n,v in enumerate(coeff[1:],1))
+    assert weight>0
+    return (enclose(Q(".20"))-tail_debit)**2/weight
+
+
+def verify_positive_slab(packet):
+    lo,hi,anchor,parts=packet
+    ctx.prec=640
+    price=next(r for r in json.loads(INPUT.read_text())if r["sign"]==1)
+    phi,norm=phase_probe()
+    floor=Q(".0003")
+    credit=spectral_cut_transfer(phi,hi,anchor) if hi<anchor else arb(0)
+    budget=arb(1)/3-simplex(lo)+2*halfspace_upper(lo)+enclose(floor)-credit
+    cap,remainder=certify(price,enclose(anchor),phi,norm,parts,budget,head=620)
+    assert cap<enclose(Q(".20"))
+    return (lo,hi,anchor,float(credit.lower()),float(budget.upper()),
+            float(remainder.upper()),float(cap.upper()))
+
+
+def verify_positive_disk_attainment():
+    from check_three_cell_moderate_radial_moment_tube import integrate_poly
+
+    ctx.prec=450
+    phi,_=phase_probe()
+    disk=enclose(Q(3,2)).log().sqrt()
+    beta=integrate_poly(phi,arb(0),disk,arb(1))-integrate_poly(phi,arb(0),None,arb(1))/3
+    d900=probe_poly()(arb_poly([arb(0),arb(0),arb(1)]))
+    x=integrate_poly(d900,arb(0),disk,arb(1))
+    assert beta>enclose(Q(".20886"))
+    assert enclose(Q(".15369"))<x/2<enclose(Q(".15370"))
+    print("Attained disk spectator AP7 lower",float(beta.lower()),
+          "D900 y",float((x/2).upper()),flush=True)
+
+
+def verify_positive_high_band(parts,workers):
+    verify_positive_disk_attainment()
+    rates=tuple(map(Q,(".892",".910",".929",".950",".955",".960",".965",".970")))
+    packets=[(a,b,max(RATE,b),parts)for a,b in zip(rates[:-1],rates[1:],strict=True)]
+    with ProcessPoolExecutor(max_workers=workers) as pool:
+        for lo,hi,anchor,credit,budget,remainder,cap in pool.map(verify_positive_slab,packets):
+            print("rate band",lo,hi,"anchor",anchor,"cut transfer lower",credit,
+                  "cut budget upper",budget,"flow remainder upper",remainder,
+                  "AP7 positive upper",cap,flush=True)
+
+
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("--parts",type=int,default=400)
+    cli.add_argument("--parts",type=int)
     cli.add_argument("--sign",type=int,choices=(1,-1))
+    cli.add_argument("--positive-high-band",action="store_true")
+    cli.add_argument("--workers",type=int,default=4)
     args = cli.parse_args()
+    if args.positive_high_band:
+        verify_positive_high_band(args.parts or 540,args.workers)
+        raise SystemExit
     ctx.prec = 600
     check_nested_trial()
     check_cyclic_trial()
@@ -199,7 +286,7 @@ if __name__ == "__main__":
     for row in records:
         if args.sign is not None and row["sign"]!=args.sign:
             continue
-        pressure,remainder = certify(row,r,phi,norm,args.parts)
+        pressure,remainder = certify(row,r,phi,norm,args.parts or 400)
         print("sign",row["sign"],"pressure upper",float(pressure.upper()),
               "integrated remainder",float(remainder.upper()),flush=True)
         assert pressure < enclose(Q(".172") if row["sign"]>0 else Q(".1195"))

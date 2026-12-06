@@ -273,3 +273,128 @@ computations do not address the other radial moment regions.
 
 [Directed signed comparison and all three joins](check_three_cell_d900_binary_annulus_0970.py)
 · [Exact .970 input](three_cell_d900_binary_annulus_0970.json.xz)
+
+
+## A larger shared moment region through .970
+
+Write \(L=.205665625\), \(V=.339946875\), and \(v=2x-y\) for
+the ordinary first D900 head. The price bound (BA3) and its signed
+version at rate \(q\) bound the aligned-arc gain for an arbitrary
+balanced width law by
+\[
+  -d_q-\lambda_q(y-L)-\xi_q(v-V),
+\]
+where \(d_q\) is the replayed reserve at the old thresholds. In
+particular, the two moment terms may offset each other. The new
+comparison retains all width laws satisfying the following three
+inequalities on one common \((y,v)\):
+\[
+        \lambda_q(y-L)+\xi_q(v-V)\ge-\delta_q,
+                 \qquad q\in\{.920,.950,.970\}.
+\]
+The replay uses the exact rational prices in the input. The table
+gives rounded prices and exact reserves.
+
+| \(q\) | \(\lambda_q\) | \(\xi_q\) | \(d_q\) | \(\delta_q\) |
+| --- | ---: | ---: | ---: | ---: |
+| .920 | 4.556112 | .336708 | .0225 | .017 |
+| .950 | 4.489939 | .302088 | .0194 | .0158 |
+| .970 | 3.505400 | .252719 | .0040 | .0032 |
+
+With the residual test \(\psi\) fixed, the row-dependent part
+of (BA4), apart from the tail, is
+\[
+  \langle V_m(f-\psi),f-\psi\rangle+
+                   2\langle K_m^{(N)}\psi,f\rangle
+                    -\langle K_m^{(N)}\psi,\psi\rangle .
+\]
+Thus the same width law can be used to refit the step rows against
+the signed residual. For fixed tests the price with pointwise
+width supports is convex in the row values and the ordinary
+moment multipliers. The exact feasibility condition on a row
+is affine in operator order. In the numerical fit, scaling each
+row by its largest reciprocal Gram eigenvalue proposes a feasible
+shape. The replay verifies the final rounded rows directly.
+
+The same formulation also has a jointly convex version with the
+linear correction as the variable. For \(C\succeq0\) and a fixed
+candidate linear correction \(s\), use the offset
+\[
+ \sup_z \{2\langle s,z\rangle-\langle z,Cz\rangle\}.
+\]
+This is jointly convex in \(s,C\), including where it is infinite.
+For \(s=C\psi\) it equals \(\langle\psi,C\psi\rangle\).
+The current certificates store \(\psi\) and use (BA4).
+
+For width interpolation, only a lower Hessian bound is needed.
+If \(A=a_1\pm a_2\), the two terms in \(D^2(A^2)\) give
+\(-4I\preceq D^2(A^2)\preceq8I\). The lower and upper scalar
+bounds for \(D^2(2a_3^2)\) are \(-4,4\). Apply the appropriate
+side to each signed difference in (BA2). Under dependent rounding
+with denominator \(J\), the three fractional parts of \(Jp_i\)
+sum to an integer \(k\in\{0,1,2\}\). Their variance sum is at most
+\(k-k^2/3\le2/3\), so the interpolation error uses the sharper
+factor \(1/(3J^2)\) times the lower-curvature allowance.
+
+The three endpoint deficits after the guard charges are .0055,
+.0036 and .0008. At .892, the unrestricted
+[inner](THREE_CELL_D900_PARTIAL_INNER_0892.md) and
+[exterior](THREE_CELL_D900_EXTERIOR_0892.md) comparisons supply
+a zero lower bound for the deficit over all widths. The first
+chord gives a deficit of at least
+\[
+ .0025\frac{r-.892}{.920-.892}
+\]
+on \([.892,.920]\) in the shared region. At the left endpoint
+the existing comparison is strict since constant widths fail the
+guards. The same-profile simplex-value chords on the next two
+intervals give deficits greater than .0005 throughout
+\([.920,.970]\). The second radial probe remains unrestricted.
+
+The extension is attained by an ordinary balanced radial
+partition. In the uniform survival coordinate \(u=e^{-t}\), use
+label 1 on \([2/3,1]\), label 3 on \([17/200,17/200+1/3]\), and
+label 2 elsewhere. The exact Laguerre integrals give
+\(x\in(.30739,.30740)\), \(y\in(.19964,.19965)\), and strict
+slack in all three price guards. Its \(y\) lies below the old
+threshold \(L\).
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_binary_annulus_wider_band.py
+
+[Directed endpoints and joins](check_three_cell_d900_binary_annulus_wider_band.py)
+· [Exact width-price inputs](three_cell_d900_binary_annulus_wider_band.json.xz)
+
+
+### A fourth price through .975
+
+Add the .975 inequality with \(\lambda_{.975}\approx3.303761\),
+\(\xi_{.975}\approx .225252\), and \(\delta_{.975}=.00010\).
+Refitting the step rows against the actual signed residual gives
+a gain upper below \(-.00031236\) at the unrelaxed
+moment thresholds. The replay verifies every finite Hermite
+Gram used in the debit, including modes nine and ten. These two
+modes use the same local weight as the tail group, but the
+directed Gram tests use their own finite operators. This permits
+the signed corrections without charging the spectral tail twice.
+
+The fourth guard leaves a reserve of .00020 at .975. Together
+with the .0008 reserve at .970 and the same-profile chord, it gives
+a deficit greater than .00019 throughout \([.970,.975]\) on the
+four-guard region. Joining the preceding three intervals covers
+the same profiles continuously from .892 through .975. The
+wider three-guard statement through .970 also holds on profiles
+outside the fourth guard.
+
+The exact balanced radial partition constructed above with
+\(2/25\) as the lower endpoint of the third interval has
+\(y\in(.20069,.20070)\) and satisfies all four guards strictly.
+The earlier .975 bound with the original rows stays positive
+at sampled widths. Refitting the rows and checking the tighter
+one-sided width interpolation gives the directed comparison here.
+
+A bounded .980 look-ahead transported the same annular reference,
+refitted the rows at Laguerre degree 175, and refitted the signed
+tests through harmonic ten. Its sampled upper remained positive
+at about \(+.00357\). That computation leaves the price search
+unresolved and supplies no positive trial for the actual aligned
+objective.

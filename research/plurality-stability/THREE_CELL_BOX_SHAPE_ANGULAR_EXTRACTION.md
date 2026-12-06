@@ -529,3 +529,203 @@ These are ideal sums that omit the new same-slice costs in (ST10).
 The numerical headroom identifies a concrete target for paying those
 costs. There is no certified gain comparison from (ST10) on the full
 fixture yet.
+
+### Pay the same-slice costs with equal-width radial pairs
+
+For an angular convolution kernel \(k\), let
+\(L_k(F,G)=\langle 1_{A_p},k*1_{A_q}\rangle-\langle 1_F,k*1_G\rangle\),
+with \(A_p,A_q\) centered arcs of the actual widths \(p,q\).
+If \(k=k_a\), its convolution is positive semidefinite by its positive
+Fourier coefficients. Polarizing the two pairings gives the exact
+identity
+\[
+L_{k_a}(F,G)
+=\tfrac12\bigl(L_{k_a}(F,F)+L_{k_a}(G,G)\bigr)
+ +\tfrac12\|1_F-1_G\|_{k_a}^2-\tfrac12\|1_{A_p}-1_{A_q}\|_{k_a}^2 .
+\tag{ST11}
+\]
+Here \(\|u\|_{k_a}^2=\langle u,k_a*u\rangle\).
+When the widths match the last term vanishes. One can then reserve
+the cross-radial pair's angular loss to pay two actual self costs,
+one in each radial row. The slices can have unrelated angular shapes.
+
+For \(p,q\le 1/2\), the width-debit term for unequal widths is bounded by
+\[
+\|1_{A_p}-1_{A_q}\|_{k_a}^2
+ \le \frac{|p-q|^2}{2}\bigl(e^a+e^{a\cos(2\pi\min(p,q))}\bigr).
+\]
+Indeed, the difference of the centered arcs consists of two strips of
+length \(|p-q|/2\). The minimum circular distance between opposite strips
+is \(\min(p,q)\). The calculation below uses only equal widths.
+
+Use the equal-pair radial profile \(p(t)=(x(t),(1-x(t))/2,(1-x(t))/2)\)
+with \(0\le x(t)\le 1/2\), and define the radial quantities
+\(a(t,s)=2\rho\sqrt{ts}/d\), \(K=2\rho/d^2\),
+\(d=1-\rho^2\) and \(d\mu(t)=\sqrt t\,e^{-t/d}\,dt\).
+The radial prefactor for the angular loss at concentration \(a\) is
+\(K\,d\mu(t)d\mu(s)/a\). Choose a symmetric measurable reserve set of
+radial pairs with \(x(t)=x(s)\). Choose a disjoint symmetric set of
+pairs for (ST10). In the formulas for demands, keep only the oriented
+copy \(\Gamma_t=\{s:x(t)>x(s),\ (t,s)\text{ uses (ST10)}\}\), counting
+it twice. It is also valid to allocate fractions of each pair's angular
+loss using coefficients in \([0,1]\).
+
+In each radial row, define
+\(h_i(t)=\min(p_i(t),1-p_i(t))\),
+\(Q_i(t;v)=G_{F_{t,i}}(v)/\min(v,h_i(t))^2\) when \(h_i(t)>0\).
+A constant cell has zero self loss and its demand can be discarded
+if zero. By (ST1), \(Q_i(t;\cdot)\) is nonnegative and nonincreasing.
+The symmetric reserve yields
+\[
+ dR_{t,i}(v)=K\,w_1(v)\min(v,h_i(t))^2
+      \left(\int_{\text{partners reserved for }t}
+          e^{a(t,s)\cos(2\pi v)}\,d\mu(s)\right)\,dv .
+\]
+This follows from (ST11). The two self terms each have weight \(1/2\)
+and their integrations agree by symmetry.
+For (ST10), write \(\widetilde C=C_\eta/a\), \(\widetilde A=A/a\).
+Its signed demand measures on the same row are
+\[
+\begin{aligned}
+D_{t,1}&=2K\int_{\Gamma_t}
+       \widetilde C\ell^2\delta_{2\ell}\,d\mu(s),\\
+D_{t,2}=D_{t,3}&=2K\int_{\Gamma_t}
+  \left[\widetilde A(\ell+v)1_{[\eta,h-\ell]}(v)\,dv
+              -\widetilde C\ell^2\delta_{2\ell}\right]d\mu(s).
+\end{aligned}
+\tag{ST12}
+\]
+Here \(\delta_z\) denotes unit point mass at angle \(z\).
+The negative atom is the positive same-slice spectator term from (ST10)
+and is retained. The overall same-slice contribution is
+\(2\sum_i\int\int Q_i(t;v)(dR_{t,i}-dD_{t,i})(v)\,d\mu(t)\).
+The separate positive anchor is \(2K\int\int_{\Gamma_t}
+\widetilde C\ell^2\,d\mu(s)d\mu(t)\).
+
+Let \(H_{t,i}(z)=\int_0^z w_1(v)\min(v,h_i(t))^2\,dv\).
+It suffices to find nonnegative measurable row coefficients \(\gamma_i\)
+satisfying the following prefix comparisons for all \(z\in[0,1/2]\):
+\[
+ (D_{t,i}-R_{t,i})([0,z])\le \gamma_i(t)H_{t,i}(z).
+\tag{ST13}
+\]
+The same-slice debit after the reserve is then at most
+\(\sum_i\int\gamma_i(t)\Delta_1(F_{t,i},F_{t,i})\,d\mu(t)\).
+To see this, integrate the signed measure
+\(\gamma_i\,dH_{t,i}+dR_{t,i}-dD_{t,i}\) against the nonnegative
+nonincreasing function \(Q_i\). Its integrals against prefix
+indicators are nonnegative by (ST13). Prefixes that exclude the
+upper endpoint follow by a left limit. Integrating a layer-cake
+representation proves the result for bounded \(Q_i\), then truncation
+and dominated convergence handle unbounded \(Q_i\) when the positive
+and negative parts have finite integrals. These integrals are finite
+for the bounded radial windows and positive angle cutoffs in the
+example below. Near zero \(G_F(v)=O(v)\), so in particular the self
+reservoir and first-mode measure are integrable against \(Q_i\).
+
+The remaining first-mode comparison keeps the two equal-pair Gram
+coordinates simultaneously. At each radius put
+\(\beta=\sin(\pi(1-x)/2)/\pi\). In the basis of the centered label
+plane that diagonalizes spectator exchange, the symmetrized Gram
+has entries \(6\beta^2 u,2\beta^2 v\), with
+\[
+    0\le u\le\sin^2(\pi x/2),\qquad 0\le v\le1-u.
+\]
+The leading-label squared first moment is \(4\beta^2u\), and the sum
+of spectator squared first moments is \(2\beta^2(u+v)\).
+Spectator exchange keeps the objective and the same-slice charge:
+\(\gamma_2=\gamma_3\) in (ST12). The
+[equal-pair cap comparison](THREE_CELL_EQUAL_PAIR_ANGULAR_MOMENTS.md)
+therefore applies with an additional affine term in \(u,v\) from
+(ST13). A tangent to each geometric mean
+\(\sqrt{u(t)u(s)}\) or \(\sqrt{v(t)v(s)}\) leaves an affine objective
+on the displayed polygon. This also applies before radial averaging.
+It consumes the same label widths, first moments, and actual self
+shape throughout.
+
+For a directed replay, it is useful that \(\widetilde W=W_\eta/a\)
+is an average of \(e^{a\zeta}\), \(\zeta\in[-1,1]\), under a fixed
+positive measure. Likewise \(A(a,z)/a^2\) is a positive exponential
+mixture. In fact (ST6) gives
+\[
+\frac{A(a,z)}{a}=\frac1M
+ \int_{u<z<v}
+    \bigl(e^{a\cos(2\pi u)}-e^{a\cos(2\pi v)}\bigr)\,d\mu_{\rm ang}(u)
+                                                   d\mu_{\rm ang}(v),
+\tag{ST14}
+\]
+where \(d\mu_{\rm ang}=b\,w_1\,ds\) on \([y,1/2]\) and
+\(M=\int d\mu_{\rm ang}\).
+Write this exponential difference as
+\(a(\zeta_1-\zeta_2)\int_0^1e^{a[(1-\theta)\zeta_2+\theta\zeta_1]}\,d\theta\).
+Then \(C_\eta/a^2\) and the integrated demand
+\(\int_\eta^{\min(z,h-\ell)}A(\ell+s)\,ds/a^2\) are also positive
+exponential mixtures. For any one of these normalized mixtures,
+changing the center concentration by at most \(\delta\) changes the
+function by multiplicative factors within \(e^{\pm\delta}\).
+The actual demand \(\widetilde A=A/a\) and anchor \(\widetilde C=C/a\)
+have the extra factor \(a\). Signed radial integration can use both
+positive and negative Taylor coefficients of these mixtures before
+taking the row maximum in (ST13).
+
+### Numerical threshold test for the equal-width reserve
+
+On the exact .995 fixture, a sampled calculation uses two radial
+quadrature nodes per annulus, reserves the pairs with exactly equal
+widths, and uses (ST10) on \(\ell>.022,\ a<32\), with
+\(\eta=.024(h-\ell)\). It compares positive shape demands at
+right angular cell endpoints with the previous reservoir and
+favorable-atom prefixes. At these quadrature nodes and with sampled
+angular integrals, the matched shared cap gives a loss of approximately
+\(7.77060\cdot10^{-5}\) before the adaptive extension. For each radial
+row, an additional subset of the smaller-drift pairs can enter (ST10)
+through convex interpolation with the weaker extraction. The sampled
+test accepts such an interpolation only if its scalar anchor exceeds
+the added worst-case first-moment charges and its first-mode extraction
+coefficient increases. This accepts 83 of 316 radial nodes and yields
+\(8.14430\cdot10^{-5}\), after approximately \(3.20530\cdot10^{-6}\)
+in the optimized tangent debit. The angle sample is
+\(v_j=(j/344)^{3/2}/2\) for \(0\le j\le344\).
+Neither calculation provides directed angular quadrature or a bound
+valid throughout the radial panels. The sampled gain crossing leaves
+a plausible but uncertified margin.
+
+An independent upper bound for the aligned excess on this same
+fixture is \(7.60323458\cdot10^{-5}\) with directed rounding.
+The [checker](check_three_cell_aligned_gain_upper_995.py) sums the positive
+polar head through degree 4100 and angular frequency 240. For each
+retained degree its first omitted coefficient bounds the omitted
+angular mass by Parseval and Jensen. This works for independently
+aligned indicators because their total squared norm on every circle is
+one. The remaining degree tail is bounded by \((1+\rho)\rho^{4101}\).
+The resulting total tail charge is below \(2.742\cdot10^{-9}\).
+
+
+An integrated radial comparison reduces the range loss in the
+shape budget. For \(f(a)=a\int e^{a\zeta}\,d\lambda(\zeta)\)
+with a positive measure on \([-1,1]\), use the conditional mean
+\(a_0>0\). On the support of \(a\),
+\[
+ \left|\mathbb E f(a)-f(a_0)\right|
+ \le \frac{\operatorname{Var}(a)}{2a_0}
+       (2+a_{\max})e^{\sup|a-a_0|}f(a_0).
+\]
+This follows from the second derivative and cancellation of the
+centered linear term. The reserve integrand is an exponential
+of a linear function of the target \(\sqrt s\), so Jensen gives
+a lower bound at its conditional mean. Its dependence on the
+source \(\sqrt t\) is convex as well and permits a lower tangent.
+The signed demand and the reserve can therefore be compared
+without paying independent second-derivative range errors on
+both sides.
+
+On six radial subpanels per annulus, a floating calculation
+using this variance expense and source chord comparison for
+the shape budget gave \(7.43797\cdot10^{-5}\) after the adaptive
+extension. The first-moment row coefficients in that calculation
+still use separate radial ranges. Replacing those coefficients
+by nominal values at the conditional means, with no bound for
+their radial variation, gives \(7.61069\cdot10^{-5}\) even
+before that extension. The measured remaining loss is in the
+signed first-moment row comparison. Neither calculation
+certifies the fixture.

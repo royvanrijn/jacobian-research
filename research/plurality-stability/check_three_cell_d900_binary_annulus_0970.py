@@ -33,7 +33,7 @@ def rounded(value):
 def function_specs(maximum,mode):
     result=[(0,0,Q(1,2)),(0,mode+1,Q(3,2))]
     for m in range(1,maximum+1):
-        result.extend(((m,m,Q(1)),(m,mode+1+m,Q(2)),(m,mode+1+m,Q(1))))
+        result.extend(((m,min(m,mode),Q(1)),(m,mode+1+min(m,mode),Q(2)),(m,mode+1+min(m,mode),Q(1))))
     return tuple(result)
 
 
@@ -41,7 +41,7 @@ def widths(mode, maximum, mesh, inside):
     """Return the common width-triangle cost data and bounded dyadic features."""
     sine = [None]+[
         tuple(enclose(Q(m*j,mesh)).sin_pi()/(m*arb.pi())
-              for j in range(mesh+1)) for m in range(1,mode)
+              for j in range(mesh+1)) for m in range(1,max(mode-1,maximum)+1)
     ]
     outputs,features = [],[]
     for j in range(mesh+1):
@@ -52,17 +52,30 @@ def widths(mode, maximum, mesh, inside):
             v = enclose(Q(k-l,mesh))
             h,g = [v*v/2],[3*e*e/2]
             cols = [v,enclose(Q(j,mesh)-inside)]
-            for m in range(1,mode):
+            for m in range(1,len(sine)):
                 a,b,c = sine[m][k],(-1)**m*sine[m][l],sine[m][j]
                 diff,total = a-b,a+b
-                h.append(diff*diff)
-                g.append(2*c*c+total*total)
+                if m<mode:
+                    h.append(diff*diff)
+                    g.append(2*c*c+total*total)
                 if m<=maximum:
                     cols.extend((diff,c,-total))
             outputs.append((0,0,w,e,tuple(h),tuple(g)))
             features.append(tuple(map(rounded,cols)))
     assert all(abs(v)<=FEATURE_SCALE for row in features for v in row)
     return tuple(outputs),np.asarray(features,dtype=np.int64)
+
+
+def width_curvature_error(h,g,mesh):
+    """Lower curvature suffices for upper dependent rounding."""
+    hdiff = tuple(w-h[-1] for w in h[:-1])
+    gdiff = tuple(w-g[-1] for w in g[:-1])
+    def pos(x):
+        return max(arb(0),x.upper())
+    bound = 2*pos(-hdiff[0])+3*pos(-gdiff[0])
+    for a,b in zip(hdiff[1:],gdiff[1:],strict=True):
+        bound += 4*pos(a)+8*pos(-a)+8*pos(b)+12*pos(-b)
+    return (bound/(3*mesh**2)).upper()
 
 
 def gamma_tail(t,shape,count):
@@ -131,7 +144,7 @@ def endpoint_values(specs,base,coef,local,basis,divisions):
     # A two-label angular feature has the same operator-norm bound, since
     # its two coordinates occur as separate summands.
     hessian = sum(abs(a)*m*arb.pi() for a,(m,_,_) in zip(co[2:],specs[2:],strict=True))
-    return ans+(3*hessian/(8*divisions**2)).upper()
+    return ans+(hessian/(3*divisions**2)).upper()
 
 
 def verify(record):
@@ -139,7 +152,7 @@ def verify(record):
     shell=Q(record["shell"])
     n,mode,maximum=record["degree"],record["mode"],record["maximum"]
     mesh=record["width_mesh"]
-    assert rate==Q(".970") and Q(0)<shell<Q(2,3) and 1<=maximum<mode and mesh>=80
+    assert Q(".892")<=rate<Q(1) and Q(0)<shell<Q(2,3) and 1<=maximum<=16 and 2<=mode<=16 and mesh>=80
     cap=36
     ctx.prec=max(1250,20*n)
     a,b=tuple(-enclose(x).log() for x in (Q(1,3)+shell,shell))
@@ -151,7 +164,10 @@ def verify(record):
     rows=tuple(tuple(enclose(Q(x))for x in row)for row in record["rows"])
     assert len(rows)==2*(mode+1) and all(len(row)==len(cuts)-1 for row in rows)
     assert all(x>0 for row in rows for x in row)
-    tail=check_rows(rate,n,list(cuts[:-1])+[None],rows,tuple((m,)for m in range(mode+1))*2)
+    # Every explicitly tested high harmonic uses the same row as the
+    # tail group, but needs its own finite Gram test for the signed debit.
+    modes=tuple((m,)for m in range(mode))+(tuple(range(mode,max(mode,maximum)+1)),)
+    tail=check_rows(rate,n,list(cuts[:-1])+[None],rows,modes*2)
     raw_keys=tuple(record["template_cuts"])
     raw_points=tuple(map(tpoint,raw_keys))
     assert raw_points[0].is_zero() and raw_points[-1]==cap
@@ -181,9 +197,10 @@ def verify(record):
     ref=arb(1)/9+sum(enclose(rate**(2*i))*m*m for i,m in enumerate(M,1))+enclose(Q(2,9)*rate**322)
     yref=sum(enclose(c)*m for c,m in zip(D900,M))
     budget=lam*(yref-enclose(Q(record["y_min"])))-xi*enclose(Q(record["v_min"]))
-    U=score_function(a,b,d,k,arb(0),degree=820)
-    U=score_function(a,b,d,k,U(a),degree=820)
-    second=score_curvature(a,b,d,k,degree=820)
+    poisson_degree=int(cap*rate**2/(1-rate**2))+220
+    U=score_function(a,b,d,k,arb(0),degree=poisson_degree)
+    U=score_function(a,b,d,k,U(a),degree=poisson_degree)
+    second=score_curvature(a,b,d,k,degree=poisson_degree)
     probe=laguerre_polynomial(D900)
     pp=arb_poly([arb(0),arb(0),arb(1)])
     polynomials_u=[probe(pp),*score]
@@ -218,7 +235,8 @@ def verify(record):
         if key not in seen:
             h,g=[row[idx]for row in rows[:mode+1]],[row[idx]for row in rows[mode+1:]]
             raw,feat=grids[inside]
-            rr,err=compiled_panel(raw,h,g,tail,mesh)
+            rr,_=compiled_panel(raw,h,g,tail,mesh)
+            err=width_curvature_error(h,g,mesh)
             costs=np.asarray([value*(FEATURE_SCALE**2//SCALE)for _,_,value in rr],dtype=np.int64)
             seen[key]=costs,feat,err
         costs,feat,cerr=seen[key]
@@ -252,7 +270,7 @@ def verify(record):
                     for (_,row,s),t,norm in zip(specs,tests,norms,strict=True))
     tail_bound+=small*sum(abs(x) for x in means)
     gain=(arb(1)/6+3*ref/2-simplex(rate)+budget+fixed+integral+tail_bound).upper()
-    print("Signed .970 price",gain.str(15),"integral",integral.upper().str(14),
+    print("Signed",str(rate),"price",gain.str(15),"integral",integral.upper().str(14),
           "tail",tail_bound.upper().str(6),"errors",[float(x.upper())for x in errors],flush=True)
     assert gain < -enclose(Q(record["margin"]))
     return gain
@@ -293,6 +311,7 @@ def main():
         prior_chord(prior,left_price)
         verify_left_price(left_price)
         left_endpoint(LOWER_PRICE,True)
+
 
 
 if __name__=="__main__":

@@ -247,6 +247,81 @@ the two terminal bounds. The .892 reserve .000607 and the common
 
     OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_signed_middle_0920.py --conditioned-north --full-price
 
+## Retaining the joint width cost at axial height .072
+
+The northern positive-low rectangle has strict comparison throughout
+\([.892,.920]\) for every \(s\ge .072\). The new comparison covers the
+entire slab \(.072\le s\le.082\), with both angular halfspaces and all
+observer projections. It uses the same width law for the local cost, the
+positive moment squares and the retained negative forms.
+
+Write \(z=p-(1/3,1/3,1/3)\) and
+\(a_m=\sin(m\pi p)-\sin(m\pi/3)\mathbf 1\). Retain the pointwise cost
+\[
+ C(t,p)=c\,d_*(t)|z|^2
+ +\sum_{m\ge1}D_m(t)
+       \left(\sum_i\sin^2(m\pi p_i)-3\sin^2(m\pi/3)\right)
+ -\sum_{m=1}^2\alpha_mD_{m,186}(t)|a_m|^2.
+\]
+Here \(d_*\) is the verified radial row from the
+[positive radial residual comparison](THREE_CELL_D900_POSITIVE_RADIAL_RESIDUAL_0920.md),
+and \(D_m\) is the full angular row. The radial compression charges
+\(c\,d_*|z|^2\) and supplies the same positive radial quadratic and
+negative \(R_0\) form. For each of the first two angular harmonics,
+\(N_m=A_m-\alpha_mD_{m,186}+\alpha_mZ_m^*Z_m+\kappa_mY_m^*Y_m\),
+where \(A_m=D_m-K_m\) in form notation. Expanding this identity leaves
+the displayed negative diagonal term and the positive squares
+\(\alpha_m|Z_m|^2+\kappa_m|Y_m|^2\). The centered simplex sine fields
+are zero. The remaining Dirichlet forms are positive.
+
+For harmonics \(3,\ldots,8\), let \(A_{m,198}\) be the finite positive
+Dirichlet form and \(\psi_m\) the rational probe in the input. For any
+\(\beta\), the joint higher-harmonic debit is at least
+\[
+ 2\beta\sum_{m=3}^8\langle \psi_m,A_{m,198}a_m\rangle
+ -\beta^2\sum_{m=3}^8\langle\psi_m,A_{m,198}\psi_m\rangle.
+\]
+This follows by expanding the nonnegative sum of the forms on
+\(a_m-\beta\psi_m\). The discarded polar terms are positive Dirichlet
+forms, so the finite linear debit needs no tail charge.
+
+The first pass bounds the positive squares with exact radial secants
+and angular roofs from the directed polytopes. The same negative-form
+tangent as above gives the upper \(C_0+\int C+\ell_0(F)\).
+A profile with gain at least \(-.000300\) satisfies the necessary
+condition
+\[
+ -\int C-\ell_0(F)\le C_0+.000300.
+\]
+The second pass prices this single condition inside each radial and
+angular support query. A nonnegative multiplier \(\mu\) adds
+\(\mu\int C+\mu\ell_0(F)\) to the same pointwise width search. The
+terminal query also retains the original local cost. It recomputes
+each roof intercept by an exact vertex walk on the directed caps.
+
+A common absolute curvature bound \(B\) for the local shape in each
+label width costs at most \(B/(3n^2)\) on the width mesh of order \(n\).
+The three vertices of a mesh triangle have squared mutual distance
+\(2/n^2\). Their barycentric coordinate variances sum to at most
+\(2/(3n^2)\), and Taylor's remainder contributes the factor \(1/2\).
+The unshifted sine square has second derivative at most
+\(2(m\pi)^2\) in absolute value. The centered square has bound
+\(4(m\pi)^2\) by expanding it as a sine square and a linear sine.
+The radial secants are in \(\sqrt t\), in which the piecewise
+radial row is affine. The verifier sums the angular second
+derivative bounds over the retained rows and charges the positive
+omitted angular diagonal and Gaussian exterior explicitly.
+
+The directed terminal upper at .920 on the shared condition is below
+\(-.00125\). Together with the first-pass comparison this gives a
+strict .920 deficit of \(.000300\) on the whole slab. The verified
+.892 reserve \(.000607\) and this right reserve give the same-profile
+chord surplus \(1.0777\cdot10^{-5}\) throughout \([.892,.920]\).
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_direct_shape_north_0920.py
+
+[Exact input for the width-cost comparison](three_cell_d900_direct_shape_north_0920.json.xz)
+
 ## Bounded check of the actual aligned objective at .950
 
 The [polar objective evaluator](scan_three_cell_aligned_arc_objective.py)

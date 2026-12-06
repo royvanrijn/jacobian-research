@@ -320,3 +320,192 @@ this diagonal comparison even if all its rings can share a
 categorical coupling at once. The Gaussian phase construction
 gives a way to impose actual common angular probes for nearby
 radii satisfying (RM3).
+
+
+## A fixed positive AP7 halfspace through .970
+
+Every balanced measurable width profile with some \(\beta_i\ge1/5\)
+has aligned-arc deficit greater than \(3/10000\) throughout
+\([.892,.970]\). The same bound holds for every partition with those
+widths. The AP7 probe stays fixed at .950. This comparison places
+no additional conditions on the other two labels.
+
+Set \(\epsilon=3/10000\). If the aligned gain is at least
+\(-\epsilon\), apply Borell's inequality to the other two aligned
+cell indicators and the minimum radial comparison to label \(i\).
+This gives
+\[
+  D_r(p_i)\le C_r+\epsilon,\qquad
+  C_r=1/3-S_r(T)+2S_r(H),
+\]
+where \(H\) is a Gaussian halfspace of mass \(1/3\).
+The simplex derivative is greater than \(1/(\pi\sqrt{1-r^2})\)
+on this band. Its first term is
+\(3\arccos(-r)/(2\pi^2\sqrt{1-r^2})\), and its second term is
+positive. The halfspace derivative \(2S_r'(H)\) is at most
+\(1/(\pi\sqrt{1-r^2})\) by the same Gaussian formula used above.
+Therefore \(C_r\) decreases.
+
+### Spectral transport of the radial cut
+
+Let \(q\ge r\) and let \(L_n\) be the ordinary Laguerre polynomials
+orthonormal in \(L^2(\nu)\). The level sets in the minimum-envelope
+identity have radial Hermite eigenvalues \(r^{2n}\), hence
+\[
+\begin{aligned}
+ D_r(p)-D_q(p)
+ &=\sum_{n\ge1}(q^{2n}-r^{2n})
+       \int_0^1\langle L_n,1_{\{p\ge v\}}\rangle_\nu^2\,dv\\
+ &\ge\sum_{n=1}^{N}(q^{2n}-r^{2n})
+                        |\langle L_n,p\rangle_\nu|^2 .
+\end{aligned}
+\]
+The second line is Jensen's inequality and the identity
+\(p=\int_0^1 1_{\{p\ge v\}}\,dv\). In particular \(D_q\le D_r\).
+
+For a rate slab \([l,u]\) with \(u<q\), set \(N=40\),
+\(\alpha_n=\langle\varphi,L_n\rangle_\nu\), and
+\[
+ e_N=\sqrt{2/9}\,
+    \left\|\varphi-\sum_{n=0}^{N}\alpha_n L_n\right\|_{L^2(\nu)}.
+\]
+Gaussian balance and \(0\le p\le1\) give
+\(\|p-1/3\|_2^2\le2/9\). The condition \(\beta_i\ge1/5\) then
+gives \(\sum_{n=1}^N\alpha_n\langle L_n,p_i\rangle_\nu\ge1/5-e_N\).
+The replay verifies \(e_N<1/5\). Weighted Cauchy–Schwarz gives
+\[
+ D_q(p_i)\le C_l+\epsilon-J_{u,q},\qquad
+ J_{u,q}=
+ \frac{(1/5-e_N)^2}
+      {\displaystyle\sum_{n=1}^N\alpha_n^2/(q^{2n}-u^{2n})}.
+\]
+For \(u=q\) take \(J_{u,q}=0\). The two lower slabs below use
+positive credit, so the flow can remain fixed at .950 while the
+budget is transported to substantially lower correlations. The finite
+coefficients and residual norm use exact Gaussian moments of
+polynomials in \(\sqrt t\).
+
+### The complete band
+
+Take the same stored positive-sign flow and volume price as in (RM2).
+Evaluate the divergence \(b_q\) using the radial kernel at \(q\).
+The capacity remains \(\lambda=2.6967\). The corresponding
+\(R_q=\varphi-\xi-b_q\) gives
+\[
+ \beta_i
+ \le \lambda(C_l+\epsilon-J_{u,q})+
+       \int\max(2R_q/3,-R_q/3)\,d\nu .
+\]
+The halfspace quantile satisfies \(|\Phi^{-1}(1/3)|>.4307\) by
+the directed Gaussian-tail comparison. Integrating the halfspace
+derivative in \(\theta=\arcsin r\) upper-bounds \(S_l(H)\) by
+\[
+ \tfrac19+\tfrac1{2\pi}\int_0^{\arcsin l}
+                 \exp[-.4307^2/(1+\sin\theta)]\,d\theta.
+\]
+A monotone right sum with 4096 intervals encloses this integral.
+The divergence replay uses the same Gamma hat integrals as above,
+620 Poisson terms and 540 radial subdivisions per unit. It retains
+the exact same ordinary profile and AP7 probe on every slab.
+
+| Rate slab | Flow anchor \(q\) | Directed lower bound for \(J_{u,q}\) | Directed upper bound for \(\beta_i\) |
+| --- | ---: | ---: | ---: |
+| [.892,.910] | .950 | .01564429 | .19693152 |
+| [.910,.929] | .950 | .00855510 | .19798070 |
+| [.929,.950] | .950 | 0 | .19965368 |
+| [.950,.955] | .955 | 0 | .18289735 |
+| [.955,.960] | .960 | 0 | .18783525 |
+| [.960,.965] | .965 | 0 | .19327112 |
+| [.965,.970] | .970 | 0 | .19935179 |
+
+Each row contradicts \(\beta_i\ge1/5\) under the hypothetical gain.
+The bounds prove the stated continuous deficit over the whole halfspace.
+
+The halfspace contains an ordinary balanced width profile outside the
+D900 far triangle and outer cap. Fill the disk \(t\le\log(3/2)\)
+with the third label and split the exterior into two halfwidth cells.
+The directed probe integrals give \(\beta_3>.20886\) and D900
+\(y\in(.15369,.15370)\). Thus the new condition adds width profiles
+beyond both regions.
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_radial_minimum_pressure.py --positive-high-band
+
+
+## A joint AP7 spread comparison
+
+Every balanced width profile with AP7 spread \(\beta_{\max}-\beta_{\min}\ge.306\)
+has aligned-arc deficit greater than \(.0003\) throughout \([.892,.970]\).
+The same deficit holds for actual partitions with those widths.
+
+Use the fixed .950 AP7 probe \(\varphi\). Write
+\(\beta_i=\int \varphi (p_i-1/3)\,d\nu\) and select \(a,b\) for the
+largest and smallest moments. Set \(\epsilon=.0003\). If the aligned
+gain is at least \(-\epsilon\), the individual minimum radial envelope
+and Borell comparison give the shared necessity
+\[
+ \sum_i\max(B_r,D_r(p_i))\le E_r,\qquad
+ B_r=1/3-S_r(H),\quad E_r=1-S_r(T)+\epsilon .
+\]
+Indeed each individual aligned stability is at most
+\(1/3-\max(B_r,D_r(p_i))\). In particular \(E_r-3B_r\ge0\).
+
+For an anchor \(q\ge r\), take the stored positive and negative AP7
+flows, with nonnegative scales \(\theta_a,\theta_b\). Denote their
+scaled divergences by \(b_a,b_b\), their scaled capacities by \(w_a,w_b\),
+and \(W=\max(w_a,w_b)\). With two real volume prices \(\xi_a,\xi_b\),
+write \(R_a=\varphi-\xi_a-b_a\), \(R_b=-\varphi-\xi_b-b_b\).
+The antisymmetric flow bound and pointwise simplex support give
+\[
+ \beta_a-\beta_b
+ \le (w_a+w_b)B_r+W(E_r-3B_r)
+    +\int \left[\max(R_a,R_b,0)-(R_a+R_b)/3\right]\,d\nu .
+\]
+For the cost bound use \(D_q(p_i)\le D_r(p_i)\) and
+\(D_r(p_i)\le B_r+u_i\), with \(u_i=\max(B_r,D_r(p_i))-B_r\)
+and \(\sum_i u_i\le E_r-3B_r\). The maximum uses the same width
+triangle for both labels.
+
+On \([.892,.970]\), both \(B_r\) and \(E_r-3B_r\) decrease.
+For the second assertion, apply the simplex and halfspace derivatives:
+\[
+ \pi \exp(-a^2/(1+r))
+  < \arccos(-r)
+   + \frac{\arccos(r/2)}{2}\sqrt{\frac{1-r^2}{1-r^2/4}},
+ \qquad a=|\Phi^{-1}(1/3)|.
+\]
+On each slab \([l,u]\), the replay bounds the left side at \(u\)
+using \(a>.4307\). For the right side it evaluates the first term
+at \(l\) and the remaining positive, decreasing term at \(u\).
+Thus the slab uses
+\(q=u\) for the divergence and \(l\) for both pieces of the budget.
+In the expanded budget \(WE_l-(3W-w_a-w_b) B_l\) an upper
+halfspace stability enclosure yields the required lower bound on
+\(B_l\).
+
+The pointwise pressure is convex in \((R_a,R_b)\), and its coordinate
+derivatives lie in \([-1/3,2/3]\). Therefore a radial secant balance with
+a separate error for each coefficient gives a pressure error bounded
+by two thirds of the sum of those errors. Use the existing Gamma hats
+and Poisson tail method for both divergences, in the same variable and
+on the same radial panels. The volume prices and flow scales enter the
+check as fixed rationals.
+
+The exact packet contains dyadic flow scales and volume prices for
+six slabs through .950 and sixteen equal slabs from .950 through .970.
+The same two flow matrices are evaluated at each slab's right endpoint.
+The directed spread upper is below .303738 on the six lower slabs
+and below .305588 on the whole band.
+
+An exact attained head with spread in \((.30804,.30806)\) has
+\(\beta=(.19581464,-.08358076,-.11223388)\) to the indicated
+precision. Its ordered D900 head has \(x\in(.28818,.28819)\),
+\(y\in(.19881,.19882)\), and \(2x-y\in(.37754,.37755)\). Use three consecutive radial
+intervals of equal Gaussian mass, and on each take width
+\((15/16)\mathbf e_i+(1/16)(1/3,1/3,1/3)\) with the appropriate
+label. It lies beyond the independent AP7 gates and D900 far
+comparisons. It satisfies \(\max_i\beta_i<.20\) and \(\min_i\beta_i>-.1195\).
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_ap7_spread_pressure.py
+
+[Directed replay](check_three_cell_ap7_spread_pressure.py)
+· [Exact slab packet](three_cell_ap7_spread_pressure.json)
