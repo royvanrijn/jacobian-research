@@ -935,3 +935,184 @@ on the fixture is about \(2.67\cdot10^{-6}\) in floating-point
 quadrature. With the present reserve, bounding the additional
 simultaneous core debit spoils the tested margin. The directed
 replay omits this term completely.
+
+## Width-direction chords and the full affine segment of two adverse profiles
+
+Let \(p^0,p^1\) be the two balanced equal-pair circular width laws stored
+with the \(0.9613\) and \(0.963\) finite-amplitude obstructions. For each
+\(0\le \lambda\le1\), use the same physical pair of radial laws and put
+\(p^\lambda=(1-\lambda)p^0+\lambda p^1\).
+The widths have the form \(p^\lambda=(x^\lambda,(1-x^\lambda)/2,
+(1-x^\lambda)/2)\) with one fixed distinguished label.
+For every \(\rho\in[.95,.98]\) and every ordinary planar realization
+\(A\) of any of these width laws, the checker proves
+\[
+  S_\rho(T)-S_\rho(A)>1.45\cdot10^{-7}.
+\]
+The two endpoint profiles have radial label \(L^1\) distance between
+\(0.00329\) and \(0.00330\). The theorem controls the entire affine
+segment, at every correlation in the band.
+
+### A width-direction interpolation bound
+
+With angles measured in turns, use the centered arc pairing
+\[
+ J_a(p,q)=\int_{-p/2}^{p/2}\!\!\int_{-q/2}^{q/2}
+                   k_a(\theta-\phi)\,d\phi\,d\theta,\qquad
+ k_a(s)=e^{a\cos(2\pi s)} .
+\]
+This pairing defines the independently aligned objective when integrated
+against the radial Mehler factor for each label. For affine changes
+in \(p,q\) with velocities \(h_p,h_q\), differentiating the endpoints
+gives
+\[
+ \frac{d^2}{d\lambda^2}J_a
+ =\tfrac12 k_a((p+q)/2)(h_p+h_q)^2
+     -\tfrac12 k_a((p-q)/2)(h_p-h_q)^2 .
+\tag{ST16}
+\]
+The formula extends by continuity to zero or full widths, with
+one-sided derivatives where appropriate. At a fixed correlation put
+\(a=2\rho\sqrt{ts}/d,\ d=1-\rho^2\), and set
+\[
+ E_\rho(h)=\frac1d\iint
+    e^{-(t+s)/d+a}|h(t)-h(s)|^2\,dt\,ds .
+\]
+Here \(h\) can be scalar or vector. In the equal-pair application the
+full width velocity is \((h,-h/2,-h/2)\), so (ST16) implies
+\[
+  \frac{d^2}{d\lambda^2}U_\rho(x_\lambda)
+       \ge-\tfrac34 E_\rho(h),\qquad h=\partial_\lambda x_\lambda ,
+\]
+where \(U_\rho\) is the aligned objective. The angular derivative
+is integrable because the bounding radial kernel has density
+\(d^{-1}e^{-(t+s)/(1+\rho)}
+e^{-\rho(\sqrt t-\sqrt s)^2/d}\), and the width velocities are bounded.
+Equivalently, \(U_\rho+(3/8)E_\rho\) is convex on these scalar width
+profiles. If \(x=\sum_a\omega_a x^a\) is an arbitrary finite convex
+combination of such profiles, convexity and the quadratic identity
+therefore give
+\[
+ U_\rho(x)\le \sum_a\omega_a U_\rho(x^a)
+             +\tfrac38\sum_a\omega_a E_\rho(x^a-x) .
+\tag{ST17}
+\]
+For general width vectors the same proof gives coefficient \(1/4\)
+in place of \(3/8\) with vector-valued \(E_\rho\). This estimate uses
+the radial oscillation of the perturbation, and has zero debit on
+constant changes in widths. In the present application it suffices to
+charge \(M(\Delta\lambda)^2/8\) when the lower bound on
+\(U_\rho''\) is \(-M\).
+
+For piecewise constant velocities \(h_i\) on radial cells \(I_i\), the
+following explicit bound is uniform on \(\rho\in[l,r]\):
+\[
+ E_\rho(h)\le \frac{1}{1-r^2}\sum_{i,j}
+   (h_i-h_j)^2 e^{-l\,\operatorname{dist}(\sqrt{I_i},\sqrt{I_j})^2/(1-l^2)}
+   \left(\int_{I_i}e^{-t/(1+r)}\,dt\right)
+   \left(\int_{I_j}e^{-s/(1+r)}\,ds\right) .
+\tag{ST18}
+\]
+The proof uses the displayed kernel density and bounds its three
+positive factors independently. The tail cells have explicit
+exponential integrals. In particular, (ST18) retains all interactions
+with the tail, including those with an unbounded interval.
+
+### A common measured angular reserve throughout each width segment
+
+Use the equal-pair first-mode comparison EP1–EP5 on a common separable
+portion of the pair kernel. For \(p_i(t)\le1/2\), GAC29 gives the
+uniform coefficient \(K_0=8/3\), and the rank-one Gaussian angular
+kernel on the right endpoint \(r\) has Gamma scale
+\(\sigma=(1-r^2)/(1+2r/3)\).
+For a width tile \([\lambda_0,\lambda_1]\), the endpoint minima on
+each annulus give lower bounds for
+\(\beta\sin\theta=\sin(\pi x)/(2\pi)\), and upper bounds for
+\(\beta\cos\theta=\cos^2(\pi x/2)/\pi\), where
+\(\beta=\cos(\pi x/2)/\pi\), \(\theta=\pi x/2\).
+Consequently the EP5 inequality for the common Gamma measure can be
+checked uniformly throughout the tile. The same shared angular
+penalty then equals the integral of
+\(4\beta_i\beta_j\sin^2(\pi(x_i-x_j)/4)\).
+For each paired annulus this function is bounded below using the
+maximal endpoint widths for the positive \(\beta_i,\beta_j\).
+When the two endpoint signed differences have the same strict sign,
+their smaller absolute value gives the common lower bound for
+\(|x_i-x_j|\). All other pairs can be dropped.
+
+On the rest of the kernel use EP2 with the sharper GAC29 coefficients
+for the interval of widths on each paired annulus. When arithmetic
+does not determine the branch of EP2, take the lower of the two loss
+formulas. Subtract the allocated common Gamma product from the lower
+pair coefficient before multiplying by this loss. The real residual
+is nonnegative because the common kernel is a pointwise lower kernel
+at every width pair. The floor uses zero whenever subtraction gives a
+negative lower enclosure. Both the allocated and residual pieces
+describe the same angular moments of ordinary realizations.
+
+Transport this complete angular floor from \(r\) to \([l,r]\) with
+the factor
+\[
+ (l/r)\left(\frac{1-r^2}{1-l^2}\right)^2 .
+\]
+With the interval width coefficients held fixed, the radial and
+angular exponential factors both decrease as correlation increases.
+The prefactor in the pair density is increasing. Hence the lower
+transport follows at once and uses no rate-specific refitting.
+
+### Complete verification
+
+The common radial refinement of the two exact laws has 140 annuli.
+The checker uses 585 directed polar heads and 40 angular floors. It
+covers eight width tiles and the rate bands with endpoints
+\(.95,.96,.97,.975,.9775,.98\). It evaluates the positive polar head
+and omitted-frequency bound at every width vertex and rate node.
+Each width chord on such a node pays the one-sided second derivative
+in (ST18). The rate interpolation uses the relative noise variable
+\(u=\sqrt{1-\rho^2}/\rho\) and the existing curvature estimate in
+[the fixed-width angular band proof](THREE_CELL_GLOBAL_ANGULAR_COMPATIBILITY.md#a-continuous-comparison-of-the-two-stored-adverse-width-profiles).
+The \(L^1,L^2\) terms in that estimate are convex in the width laws
+and their maxima are bounded at the two width endpoints. The
+positive spectral cutoff increases with the right endpoint of the
+rate tile. The code sets it above \(3r^2/(1-r^2)\), so every degree
+beyond it contributes a nonpositive curvature term.
+The certified angular lower contribution is constant on each
+rate-width tile. Multiplication by \(u\) makes that contribution
+linear in the rate chord variable, preserving the curvature bound.
+
+The resulting lower bound holds for every measurable ordinary
+realization of the specified profiles. At the top rate \(0.98\), the entire family has independently aligned
+excess above \(3.94\cdot10^{-6}\). The checker verifies this by the
+opposite one-sided chord from (ST16). It bounds the positive Hessian
+term with \((h_i+h_j)^2\) in (ST18), now also including the diagonal
+pairs, and uses the lower polar heads at all width vertices.
+The resulting lower endpoint is \(3.94362548957\cdot10^{-6}\).
+The weakest ordinary deficit bound is \(1.45289642651\cdot10^{-7}\)
+on the first width tile and the last rate band. It does not assert
+that all other profiles are suboptimal on that rate band.
+
+[Directed checker](check_three_cell_angular_profile_family.py)
+· [The two exact endpoint width laws](THREE_CELL_FINITE_AMPLITUDE_ALIGNED_OBSTRUCTION.md).
+
+~~~sh
+.venv/bin/python -Bu research/plurality-stability/check_three_cell_angular_profile_family.py --jobs 6
+~~~
+
+### Endpoint diagnosis at .9825
+
+The exact polar heads at 17 equally spaced width parameters have
+aligned excess upper endpoints ranging from \(5.03488\cdot10^{-6}\)
+to \(8.22704\cdot10^{-6}\) at \(.9825\). The coarser floor
+transported across \([.980,.9825]\) on eight width tiles yields
+a minimum tested endpoint reserve of about \(-8.9343\cdot10^{-7}\)
+after the width chord debit. On \([.98125,.9825]\), eight width tiles
+give about \(-1.8232\cdot10^{-7}\) and sixteen give a positive
+endpoint reserve above \(1.33\cdot10^{-7}\). At the single rate
+\(.9825\), sixteen width tiles and the untransported angular kernel
+give a directed uniform reserve above \(9.30\cdot10^{-7}\).
+These endpoint comparisons locate the losses from widening the rate
+and width tiles. The rate-chord check above stops at \(.980\).
+
+~~~sh
+.venv/bin/python -Bu research/plurality-stability/check_three_cell_angular_profile_family.py --edge-9825
+~~~

@@ -329,3 +329,26 @@ width law give aligned gains near \(-.29\) at .920 and \(-.28\)
 at .950. This numerical test identifies a large loss in the fitted
 price bound on those particular completions. It does not bound
 the supremum over the surviving moment fibers.
+
+The [signed phase comparison](THREE_CELL_D900_CENTRAL_PHASE_PRICE_0920.md)
+now excludes the complete part \(a_{1,3}\le-.53\) of both central
+and east physical boxes, with no ordinary impurity condition.
+This covers both samples. A numerical width-law search with
+\(a_{1,3}\ge-.55\) and all three impurities at least \(.0035\)
+found maximal sampled old-price expressions about \(-.000495\)
+and \(-.000603\) in these two boxes. These samples do not certify every head.
+A whole-region price using same-label two-mode roofs gave the
+positive sampled upper \(.002864\). One subdivided trial looked
+favorable on the fitting lattice, but its directed replay
+enclosed the upper at \(+.00022635\). This distinguishes a
+slack continuum enclosure from a positive aligned objective.
+
+In a separate numerical search of the actual aligned objective
+in the two physical boxes, 77 radial step panels were constrained
+by ordinary balance, the width triangle, and the same two radial
+probes. The best feasible gains found on the full boxes were
+approximately \(-.02450,-.01977,-.01554\) at \(.920,.950,.970\).
+The positive gamma kernel terms were integrated over the step
+panels. The solver reached its iteration limit on these trials,
+so the negative gains are values of feasible profiles and give
+no upper bound over the boxes.

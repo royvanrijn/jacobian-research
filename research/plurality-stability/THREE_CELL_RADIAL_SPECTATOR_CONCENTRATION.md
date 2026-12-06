@@ -182,3 +182,98 @@ The smallest resulting lower deficit among the eight slabs exceeds
 ~~~sh
 .venv/bin/python -Bu research/plurality-stability/check_three_cell_radial_spectator_concentration.py
 ~~~
+
+
+## A first-phase criterion through .975
+
+The same radial comparison excludes a second region using the
+normalized first sine mean already present in the central D900
+prices. Keep the angular row fixed at \(R=.920\), with polar
+order \(N=186\). If \(w^{\le N}_{1,R}\) denotes the unscaled
+first-mode row, define
+\[
+  \omega_i=\zeta_{1,i}+\frac{\sqrt3}{2}
+    =\frac{\displaystyle\int w^{\le N}_{1,R}(t)\sin(\pi p_i(t))\,d\nu(t)}
+            {\displaystyle\int w^{\le N}_{1,R}(t)\,d\nu(t)} .
+\]
+Thus \(\zeta_{1,i}\) is the
+[existing normalized sine mean](THREE_CELL_D900_ANGULAR_VARIANCE_0920.md).
+The following conditions on any one label imply a stability deficit
+greater than \(.0003\), for the aligned-arc comparison and for actual
+partitions with those widths.
+
+| Correlations | Required first sine mean \(\omega_i\) | Directed deficit lower bound |
+| --- | ---: | ---: |
+| [.892,.920] | \(\omega_i\le .020\) | .00035097 |
+| [.920,.950] | \(\omega_i\le .0105\) | .00046262 |
+| [.950,.975] | \(\omega_i\le .0043\) | .00031936 |
+
+There is no bound on ordinary impurity \(M_i\) in these conditions.
+
+### Angular energy on the same radial profile
+
+For a fixed label indicator let \(a_m(t)\) be its circular Fourier
+coefficients, and write \(f=p+f_\perp\). The unscaled radial Mehler
+kernel in angular mode \(m\) is \(K_{m,r}\), with first-mode row
+\(w_{1,r}(t)=\int K_{1,r}(t,s)\,d\nu(s)\).
+The modified Bessel kernels satisfy
+\(0\le K_{m,r}\le K_{1,r}\) for \(m\ge1\), as in the
+[binary angular comparison](THREE_CELL_D900_BINARY_CAP.md).
+Parseval on each circle gives \(\sum_{m\ne0}|a_m(t)|^2=p(t)(1-p(t))\).
+Taking absolute values in the harmonic pairings, then using
+\(2ab\le a^2+b^2\) and symmetry of \(K_{1,r}\), proves
+\[
+ \langle f_\perp,T_r f_\perp\rangle
+ \le \int w_{1,r}(t)\,p(t)(1-p(t))\,d\nu(t)
+ \le \frac1\pi\int w_{1,r}(t)\sin(\pi p(t))\,d\nu(t).
+ \tag{SC7}
+\]
+The scalar inequality \(\sin(\pi p)\ge\pi p(1-p)\) follows by
+symmetry from \(j(x)=\sin x-x(\pi-x)/\pi\) on \([0,\pi/2]\).
+Here \(j(0)=j'(0)=j'(\pi/2)=0\), and \(j''(x)=2/\pi-\sin x\)
+changes sign once from positive to negative.
+
+Write \(\kappa_r=r^2/(1-r^2)\).
+The [first-mode beta row](THREE_CELL_ANGULAR_RADIAL_RANK_ONE.md)
+is increasing as a function of \(\kappa_rt\), and its ratio to
+\(\sqrt{\kappa_rt}\) is decreasing. Consequently
+\[
+ w_{1,r}(t)\le k(r)w_{1,R}(t),\qquad
+ k(r)=\max\{1,\sqrt{\kappa_r/\kappa_R}\}.
+\]
+In the price normalization,
+\(M_{1,N}=(2/\pi^2)\int w^{\le N}_{1,R}\,d\nu\).
+The positive omitted polar terms have integrated unscaled row
+at most \((1+R)R^{N+1}\), since each integrated Bessel coefficient
+is bounded above by \((1-R^2)R^n\) by log-convexity of Gamma.
+Using \(\sin(\pi p)\le1\) bounds (SC7) by the explicit function
+\[
+ k(r)\left(\frac{\pi}{2}M_{1,N}\,\omega_i
+                   +\frac{(1+R)R^{N+1}}{\pi}\right).
+\]
+Insert this in (SC2) in place of \(rM_i\).
+The new angular upper is convex in \(r\) for each fixed profile,
+because \(k(r)\) is a maximum of a constant and a positive
+multiple of \(r/\sqrt{1-r^2}\).
+The radial term and halfspace term are also convex by their
+nonnegative Hermite series. The same endpoint comparison and
+directed simplex-value chord as in (SC6) give the table.
+
+### Attainment outside the ordinary impurity comparison
+
+Let \(p_3=1/2\) on the core \(0\le t\le-\log(.984)\), let
+\(p_3=1\) on the far tail of mass \(1/3-.008\), and set \(p_3=0\)
+elsewhere. Set \(p_1=p_2=(1-p_3)/2\).
+This width profile is exactly balanced. Its impurities are
+\(M_3=.004\) and \(M_1=M_2> .16\).
+Only the core contributes to the numerator for \(\omega_3\).
+The beta row gives \(w_{1,R}(t)\le\sqrt{\pi\kappa_Rt}/2\).
+Integrating that upper over the core gives
+\(\omega_3<.003348\) in the directed replay. The exact D900
+moment gives \(y\in(.19207,.19208)\) and the equal complementary
+widths give \(2x-y=0\). Ordinary sectors on each circle realize
+these widths.
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_radial_spectator_phase.py
+
+[Directed first-phase comparison](check_three_cell_radial_spectator_phase.py)

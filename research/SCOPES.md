@@ -27144,6 +27144,76 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Separate two sharp Gaussian halfspace bounds from one scalar radial score. The exact radial isoperimetric profile gives an integrated rearrangement inequality for every radial resolvent. Six directed spline supersolutions bound the scalar energy at nine endpoints. The fixed-profile convex comparison encloses every intermediate correlation.
 
+### PIS-THREE-CELL-LOW-FIRST-SINE-SPECTATOR-THROUGH-39-40
+
+[Low first-sine spectators throughout three connected bands through .975](plurality-stability/THREE_CELL_RADIAL_SPECTATOR_CONCENTRATION.md)
+
+**Exact scope:** For any balanced measurable width profile, one fixed .920 first-sine mean at most .020, .0105, or .0043 gives aligned-arc and actual deficit greater than .0003 on [.892,.920], [.920,.950], or [.950,.975], respectively. In all three rows the head uses the same degree-186 first angular row. An exact balanced width law outside the earlier impurity cut satisfies every row.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Bound the entire angular energy of the same low-sine label by its weighted first sine mean using Parseval, the positive first Bessel kernel, and the beta row comparison. Combine the exact radial-resolvent estimate with individual halfspace bounds and eight directed correlation chords.
+
+### PIS-THREE-CELL-D900-CENTRAL-LOW-THIRD-SINE-COMPLETE-FACE-23-25
+
+[The complete low-third-sine face of the central and east D900 boxes](plurality-stability/THREE_CELL_D900_CENTRAL_PHASE_PRICE_0920.md)
+
+**Exact scope:** In the first rectangle [.172,.201]×[.166,.196] and second rectangle [.105,.28]×[.08,.23], every balanced width profile with shifted normalized third-label first sine mean at most −.53 gives strict aligned-arc comparison throughout [.892,.920]. Stronger terminal reserves are verified at −.55 and −.72. No other phase or impurity restriction is imposed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use one common width-law pressure with the sharp radial residual and eighteen signed angular templates. Bound the exact positive quadratic by the directed four-coordinate radial roof and three coupled same-label two-mode roofs. Transport the outer supports to −.53 by their phase multipliers and use the exact same-profile chord.
+
+### PIS-THREE-CELL-ANGULAR-AFFINE-FAMILY-COMPATIBILITY-19-20-49-50
+
+[Ordinary colorings of the affine adverse-profile family through .980](plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md)
+
+**Exact scope:** For every affine width interpolation between the two exact retained .9613 and .963 obstruction profiles, every ordinary planar realization is strictly suboptimal at all correlations [.950,.980]. The whole width family has positive independently aligned excess at .980. All ordinary realizations are also excluded at the isolated rate .9825.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use the second directional derivative of the arc pair integral to bound the width chord error by a radial Dirichlet form of the exact profile difference. Directed harmonic loss, positive polar heads and two-parameter chord check cover the complete width and correlation rectangle, with separate endpoint replay at .9825.
+
+### PIS-THREE-CELL-D900-RETAINED-THREE-FOUR-RADIAL-HEADS-19-20
+
+[Both physical D900 heads retained through .950 with coefficients .868 and .768](plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md)
+
+**Exact scope:** For every balanced measurable width profile at any rho in [.892,.950], the scalar sharp-row radial compression has coefficient .868 with three and .768 with four fixed radial probes. In each system the first two probes are exactly the .920 physical D900 pair.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use a common degree-96 upper-rate positive radial head and the fine lower sharp row at .892. Check the directed signed inverse-Gram matrix for each full penalty, after subtracting one common valid positive tail cap. The exact added directions and penalty matrices are retained.
+
+### PIS-THREE-CELL-D900-FOURTH-HEAD-DIRECTIONAL-EXCLUSION-19-20
+
+[A four-probe directional exclusion through .950 at arbitrary amplitudes](plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md)
+
+**Exact scope:** Every balanced width profile satisfying |beta4|² >= 25 sum_{j=1}^3 |betaj|² has strict aligned-arc comparison throughout [.892,.950] unless its widths equal 1/3 almost everywhere. With beta4 nonzero the deficit is at least |beta4|²/100. The exact nonconstant 24-annulus witness reaches width displacement greater than .28 and has uniform deficit greater than .000036.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Retain the balanced reciprocal-row Gram of the four physical probes and use its inverse to charge the minimum diagonal norm for their actual shared label moments. A directed four-by-four order gives a signed comparison with diagonal (3,3,3,−.13). Exact Laguerre antiderivatives verify the attained witness.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

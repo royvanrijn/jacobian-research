@@ -1939,6 +1939,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Common-residual bridges between D900 central price regions | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_CENTRAL_RECENTERED_PRICE_0920.md) |
 | Ordinary colorings of the .995 aligned-arc fixture are strictly suboptimal | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md) |
 | Radial concentration excludes nearly radial cells through .975 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_SPECTATOR_CONCENTRATION.md) |
+| Low first-sine spectators throughout three connected bands through .975 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RADIAL_SPECTATOR_CONCENTRATION.md) |
+| The complete low-third-sine face of the central and east D900 boxes | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_CENTRAL_PHASE_PRICE_0920.md) |
+| Ordinary colorings of the affine adverse-profile family through .980 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md) |
+| Both physical D900 heads retained through .950 with coefficients .868 and .768 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md) |
+| A four-probe directional exclusion through .950 at arbitrary amplitudes | Internal result | proved | [Source](../plurality-stability/THREE_CELL_HIGH_ALIGNED_HERMITE.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

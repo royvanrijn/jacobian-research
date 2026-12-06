@@ -628,3 +628,94 @@ conditions are \(x_2>0,\ y_2<.14,\ y_2-(5/9)x_2>-.230\).
     OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/experiment_three_cell_d900_price_transport.py --degree 48 --retune
     OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/experiment_three_cell_d900_actual_head.py .920
     OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/experiment_three_cell_d900_actual_head.py .950
+
+
+## Retaining both .920 D900 probes throughout [.892,.950]
+
+Use the two [physical .920 D900 probes](THREE_CELL_D900_JOINT_MOMENT_0920.md)
+as the first two coordinates at every correlation in the band.
+For each of the two systems below the
+[exact packet](three_cell_d900_retained_radial_heads_0950.json) supplies
+additional probes
+\[
+ b_j(t)=2^{-24}\sum_{n=1}^{96}y_{jn}(.950)^nL_n(t)
+\]
+and one joint positive definite matrix \(\Theta\).
+Let \(\beta_j=\int b_j(t)(p(t)-p_*)\,d\nu(t)\), including the two
+physical probes in this notation. Use the same sharp lower row
+\(d_\ell(t)\) at \(\ell=.892\) throughout. The following comparison
+holds for all ordinary balanced width profiles and all
+\(r\in[.892,.950]\).
+\[
+ Q_r(p-p_*)\le
+ c\int d_\ell|p-p_*|^2\,d\nu
+       +\sum_{j,h}\Theta_{jh}\,\beta_j\cdot\beta_h .
+\tag{FH1}
+\]
+
+| Fixed scalar probes | Coefficient \(c\) | Directed Gram pivot lower bound |
+| --- | ---: | ---: |
+| Two D900 probes and one additional probe | .868 | .00402 |
+| Two D900 probes and two additional probes | .768 | .00170 |
+
+For the finite proof write \(G\) for the balanced reciprocal-row Gram
+of \(\mathcal L_n=(.950)^n L_n\), \(1\le n\le96\), and \(B\) for the
+matrix whose columns express the physical probes in that basis.
+The square norm of the finite moment vector in \(G^{-1}\) is at most
+the sharp-row energy. In the fixed basis the checker verifies
+\[
+ c_0G^{-1}-I+B\Theta B^{\mathsf T}\succ0,\qquad
+ c_0=c-.001353
+\tag{FH2}
+\]
+and encloses the radial remainder strictly below \(.001353\) times
+the same row energy. The positive radial expansion increases with
+the rate, so the upper-rate comparison and lower-rate row suffice
+throughout this band. The residual in (FH2) retains the full
+off-diagonal penalty. Both old physical probes can be used without
+transforming their head inequalities.
+
+### A directional exclusion with arbitrary width amplitudes
+
+In the four-probe system, every balanced width profile with
+\[
+ |\beta_4|^2\ge25\bigl(|\beta_1|^2+|\beta_2|^2+|\beta_3|^2\bigr)
+\tag{FH3}
+\]
+has strict aligned-arc comparison on the entire band whenever its
+widths are nonconstant. If \(\beta_4\ne0\), its stability deficit
+is at least \(|\beta_4|^2/100\).
+
+Indeed put \(C=B^{\mathsf T}GB\), the balanced reciprocal-row Gram of
+these four probes. Applying the moment Gram inequality to these
+probes directly gives
+\[
+ \int d_\ell |p-p_*|^2\,d\nu
+      \ge \sum_{j,h}(C^{-1})_{jh}\beta_j\cdot\beta_h .
+\]
+The sharp angular diagonal loss is at least the row energy on the
+left for \(r\ge\ell\). Discarding the other nonnegative angular
+losses and using (FH1) therefore bounds the gain above by the
+head quadratic with matrix \(\Theta-(1-c)C^{-1}\).
+The directed checker verifies that this matrix is bounded above
+in positive semidefinite order by
+\(\operatorname{diag}(3,3,3,-.13)\).
+Under (FH3) its quadratic form is at most \(-|\beta_4|^2/100\).
+If all four moments vanish and \(p-p_*\ne0\), (FH1) and the
+positive sharp row instead give strict gain at most
+\(-(1-c)\int d_\ell |p-p_*|^2\,d\nu\).
+The packet gives a balanced rational example with
+\(p=(1/3+z,1/3-z,1/3)\) on 24 equal-survival radial intervals.
+The dyadic values of \(z\) sum to zero and attain magnitude
+greater than \(.28\). The first three scalar moments
+\(\int b_jz\,d\nu\) have absolute values below \(10^{-6}\),
+and the fourth lies in \((.043,.044)\). Thus (FH3) holds
+with strict room and the stability deficit exceeds \(.000036\)
+on the entire band for these prescribed widths.
+
+[Directed radial and directional comparison](check_three_cell_d900_retained_radial_heads_0950.py)
+· [Exact added directions and penalty matrices](three_cell_d900_retained_radial_heads_0950.json).
+
+~~~sh
+.venv/bin/python -Bu research/plurality-stability/check_three_cell_d900_retained_radial_heads_0950.py
+~~~
