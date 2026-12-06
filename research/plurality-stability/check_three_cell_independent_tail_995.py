@@ -160,8 +160,11 @@ def main():
     left_loss = l/r0*(d/dl)**2*(-2*L*(1/(1+l)-1/(1+r0))).exp()*J
     exponent = 15+8*r0*L**3*arb(-15).exp()/(9*d*d*J)
     right_loss = (-exponent*d/r0*(u/du-r0/d)).exp()*J
-    actual_deficit = (min((left_loss-left_base).lower(),(right_loss-right_base).lower())
-                      +credit-A(Q("8.30e-8")))
+    fixed_core_reserve = (min((left_loss-left_base).lower(),(right_loss-right_base).lower())
+                          -A(Q("8.30e-8")))
+    assert fixed_core_reserve>A(Q("-4.24e-6")), fixed_core_reserve
+    print("Fixed core reserve before leading credit",fixed_core_reserve.lower(),flush=True)
+    actual_deficit = fixed_core_reserve+credit
     assert actual_deficit>A(Q("1.4e-6")), actual_deficit
     print("Independent tail uniform ordinary deficit",actual_deficit.lower(),flush=True)
 

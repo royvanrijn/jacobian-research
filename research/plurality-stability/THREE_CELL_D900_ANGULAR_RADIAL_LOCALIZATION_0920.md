@@ -834,3 +834,335 @@ upper \(\sqrt{s_{p_a}(X)s_{p_b}(X^{-1})}\), where the
 supports use the corresponding sine caps. Thus these
 rows can be checked with one fixed rational matrix on
 any specified width table.
+
+
+## A radial covariance budget shared by the labelled angular blocks
+
+Write \(v_a=w_a/\lambda_a\) for the radial state densities of (AL4).
+For each frequency retain the labelled vector
+\(z_m=(\int v_a(t)a_{i,m}(t)\,d\nu(t))_{a,i}\).
+Before tracing over labels, the jittered joint probability kernel
+has Fourier block
+\[
+  Y_\ell=\sum_{m\equiv\ell\ (J)}
+                  \operatorname{sinc}^2(\pi m/J) z_m z_m^* .
+\]
+Indeed each shifted circle-bin label probability vector is a linear
+average of the same assignment. The common rotation eliminates
+unequal frequencies. In particular every joint probability in
+physical angle bins is nonnegative, the two marginals are the
+conditional state masses, and \(Y_0=z_0z_0^{\mathsf T}\).
+The same-label kernel of (AL5) traces each state-by-state block
+over labels. A full labelled block before reflection averaging
+has one exterior product per true frequency, so the associated
+alias debit (AL11) uses spectral tails beyond rank \(k\) in place
+of those beyond rank \(2k\). After retaining just the real part
+each true frequency contributes rank at most two.
+
+Set \(\Gamma(p)=\operatorname{diag}(p)-pp^{\mathsf T}\) and put
+\[
+ {\cal K}=\sum_{\ell=1}^{\lfloor J/2\rfloor}
+         b_\ell\operatorname{Re}Y_\ell/\operatorname{sinc}^2(\pi\ell/J),
+ \qquad
+ b_\ell=\begin{cases}
+ 1,&2\ell=J,\\
+ 2,&2\ell<J .
+ \end{cases}
+\]
+For every nonnegative probability density \(g\) relative to \(\nu\),
+and every real test direction \(u=(u_{ai})\), define
+\(h_i(t)=\sum_a u_{ai}v_a(t)\).
+If \(h\) vanishes outside the support of \(g\), then
+\[
+        u^{\mathsf T}{\cal K}u
+          \le\int \frac{h(t)^{\mathsf T}\Gamma(p(t))h(t)}
+                            {g(t)}\,d\nu(t).                    \tag{AL15}
+\]
+The right side is interpreted as \(+\infty\) if the quotient is
+nonintegrable. For each nonzero residue the smallest absolute
+frequency has the largest sinc-square factor. The Nyquist class,
+when present, is counted once. Hence \({\cal K}\preceq
+\sum_{m\ne0}z_m z_m^*\) as real quadratic forms. Circular
+Parseval identifies the latter form with the squared angular
+\(L^2\) norm of
+\(\int h(t)\cdot(1_{A(t)}(\theta)-p(t))\,d\nu(t)\).
+Apply Cauchy--Schwarz in radius with the probability \(g\,d\nu\).
+At each \(t\), angular integration of the square is exactly
+\(h^{\mathsf T}\Gamma(p)h\) by disjointness and completeness of
+the labels. This proves (AL15).
+
+For a fixed density \(g\) and fixed widths, (AL15) supplies one matrix
+budget, shared over all the frequency blocks. It also supplies
+a matrix budget on every subspace of test directions vanishing
+off the support of \(g\). In particular for probes supported
+on a radial panel \(P\), choose \(g=1_P/\nu(P)\). For arbitrary
+profiles the bound \(\Gamma(p)\preceq I_3/2\) is universal, by
+the variance bound \(\operatorname{Var}_p h\le
+(\max_i h_i-\min_i h_i)^2/4\le |h|^2/2\).
+A profile-dependent affine upper can instead use
+\[
+ \Gamma(p)\preceq
+     \operatorname{diag}(p)-pq^{\mathsf T}-qp^{\mathsf T}+qq^{\mathsf T}
+\]
+for any fixed vector function \(q(t)\). This follows by the
+positive semidefiniteness of \((p-q)(p-q)^{\mathsf T}\).
+Its entries are controlled by joint linear moments of the
+same width function, with signed coefficients. Finally,
+minimizing over \(g\) for an individual test direction gives
+\[
+ u^{\mathsf T}{\cal K}u
+    \le \left(\int\sqrt{h^{\mathsf T}\Gamma(p)h}\,d\nu\right)^2 .
+\]
+Use \(g\) proportional to the displayed square root, or
+approximate this choice by positive densities if the square
+root vanishes on a set where \(h\ne0\).
+
+For the same-label trace, a real signed radial density
+\(h=\sum_a d_av_a\) supported on \(P\) gives the consequence
+\[
+ \sum_{\ell=1}^{\lfloor J/2\rfloor}
+       \frac{b_\ell\,d^{\mathsf T}\widehat F_\ell d}
+                         {\operatorname{sinc}^2(\pi\ell/J)}
+ \le \nu(P)\int_P h^2(1-|p|^2)\,d\nu
+ \le \tfrac23\nu(P)\int_P h^2\,d\nu.                           \tag{AL16}
+\]
+To see this sum (AL15) over the three individual label
+directions \(u=d\otimes\mathbf e_i\).
+The directed anchored-width replay obtains a left side
+greater than \(0.08306\) and a universal right side less
+than \(0.02632\). It uses the first-panel degree-four
+Legendre density in (AL13), now testing all residues together.
+This rejects the same adverse finite kernel for every proposed
+label lift, including lifts with arbitrary widths.
+
+In a floating-point pilot on the fixed 13-knot width function,
+a scan of the same-label triangles and four-state constraints
+together with the joint labelled block and local covariance
+budgets gave a grouped head of about \(2.77276\), before
+radial interpolation, versus \(2.77116\) required at .920.
+The largest residual found by the same-label separator was about
+\(1.2\cdot10^{-7}\), and the solve was entirely numerical.
+The \(14\)-state grouping changes the radial approximation.
+Numerical evaluation of (AL7) with the actual grouped head
+coefficients gives a square-root debit about \(0.01636\)
+and a corrected comparison about \(2.82750\). Applying the
+smaller \(21\)-state ungrouped debit to these coefficients is
+invalid. Thus neither the pilot nor the directed rejection of
+one finite kernel certifies the anchored width law, much less
+the whole low-ray region. Joint transfer of the exact radial
+probes in (AL15) would avoid this separate grouped-head debit.
+
+[Directed anchored-width replay](check_three_cell_d900_anchored_width_obstruction_0920.py)
+
+
+### Exact radial probes in the block comparison
+
+The covariance inequality also applies to signed or unbounded radial
+test functions with finite indicated squared integrals. One can
+append the exact \(u_{\ell,j}\) from (AL3) to the radial state
+functions, while imposing angle-bin probability constraints only on
+the nonnegative state subfamily. In the appended family let
+\(b_m=(\int v_a a_{i,m})_{a,i}\), with \(v_a\) now ranging over the
+state functions and all appended probes. Its extended blocks are
+the same alias sum \(b_mb_m^*\) with the same sinc factors.
+The original blocks are exact compressions. At \(m=0\) the
+extended block is the outer product of the measured radial
+coefficients. In a nonzero residue, the trace on the label entries
+of the appended \(u_{\ell,j}\) dominates the squared norm of its
+degree-\((\ell+2j,\ell)\) Fourier moment after dividing by the sinc
+square. Therefore the signed head in (AL3) is bounded by these exact
+linear trace rows. No separate grouped-state interpolation error
+appears. This uses the covariance of the extended probes, including
+their cross terms with the original states, and puts no
+nonnegativity constraint on bin entries for signed probes.
+
+### Real angular heads spend the same remaining covariance
+
+Let \(S\) be any fixed matrix upper in (AL15), so
+\(\sum_{m\ne0}\operatorname{Re}(z_mz_m^*)\preceq S\).
+For \(1\le\ell<J/2\) put \(B_\ell=\operatorname{Re}Y_\ell/
+\operatorname{sinc}^2(\pi\ell/J)\), and let \(U_\ell\) have columns
+\(\operatorname{Re}z_\ell,\operatorname{Im}z_\ell\).
+Use the same label frame and physical orientation for all of
+these columns. With
+\(E_\ell=B_\ell-U_\ell U_\ell^{\mathsf T}\) and
+\(\beta_\ell=(\ell/(J-\ell))^2\), the joint restriction is
+\[
+  E_\ell\succeq 0,\qquad
+  2\sum_{1\le\ell<J/2}(\beta_\ell^{-1}-1)E_\ell
+                    \preceq S-{\cal K}.                       \tag{AL18}
+\]
+In each residue, the normalized alias coefficient is
+\(c_m=\ell^2/m^2\le\beta_\ell\) off the main frequency.
+Subtracting the de-aliased observed coefficient from the full
+coefficient costs \(1-c_m\ge(\beta_\ell^{-1}-1)c_m\). The
+positive and negative residues are disjoint and give identical
+real forms. The Nyquist and unused residues contribute
+nonnegative terms after subtraction, which proves (AL18).
+
+In particular \(B_\ell-\frac{\beta_\ell}{2(1-\beta_\ell)}
+(S-{\cal K})\) has at most two positive eigenvalues. In an
+oriented numerical fit one may keep the actual linear observations
+of the columns of \(U_\ell\), including the centroid at \(\ell=1\),
+and use (AL18) on the same lifted head. Replacing the rank-two
+terms by unrelated positive matrices would lose the comparison.
+In the fixed-width pilot just above, the third largest eigenvalue
+of this matrix at \(\ell=3\) was about \(0.00183\) after scaling
+each state by \(\sqrt{\lambda_a}\). Thus the remaining numerical
+matrix violates a definite ordinary-partition condition even after
+the full radial covariance bound. This is a numerical diagnostic
+on that pilot matrix. The following complete width-region certificate
+uses a separate absolute comparison and does not rely on that matrix.
+
+## A complete radial moment neighborhood of the low-ray anchor
+
+Let \(q\) be the rational 13-knot width function recorded above,
+without prescribing its twist, and let \(p\) be the widths of
+any ordinary balanced planar partition \(A\). Use one common
+permutation of the labels in \(p\) and its measured probes.
+Put \(z=p-\mathbf1/3\), \(z_q=q-\mathbf1/3\), and define
+\[
+ R=\int |z|^2\,d\nu,\qquad
+ C=\int z\cdot z_q\,d\nu,\qquad
+ R_q=\int |z_q|^2\,d\nu
+     =\frac{97122420352086273349}{747093134985236840448}.
+\]
+The following is a directed whole-region comparison:
+\[
+  R-2C+R_q\le\frac1{40000}
+   \quad\Longrightarrow\quad
+  S_r(T)-S_r(A)>10^{-3}
+  \qquad(.892\le r\le .925).                                   \tag{AL17}
+\]
+The inputs are a radial trace and a mixed radial coefficient from
+the same ordinary assignment. In particular this covers the rectangle
+\(R\le R_q+1/120000,\ C\ge R_q-1/120000\).
+The mixed coefficient \(C\) is linear in the three-label moments
+against the thirteen piecewise-linear survival hat functions.
+The exact trapezoidal balance and the integral of a squared affine
+function on each survival panel give \(R_q\).
+The directed physical probe location of \(q\) is in the interior
+of the low-positive-ray box. Intersecting (AL17) with that box gives a
+nonempty continuous moment region containing the anchor.
+The result makes no assumptions on frequency allocation, angular
+arrangement, stationarity or the right-contact derivative.
+
+For the proof, write \(g_p\) for the three independently aligned arc
+indicators at widths \(p\), using a fixed center for each label on
+all radii. Write \(g_q\) similarly. Their total squared norms are
+one, and each component of each assignment has Gaussian mean \(1/3\).
+Circular rearrangement of the Mehler angular kernel gives
+\(S_r(A)\le \sum_i\langle g_{p,i},T_rg_{p,i}\rangle\).
+The signed difference of the two arc energies equals
+\[
+ \sum_i\langle g_{p,i}-g_{q,i},\,T_r(g_{p,i}+g_{q,i})-1\rangle .
+\]
+The constant is permissible by exact balance, and the second factor
+has absolute value at most one. Because the arcs of one label share
+their center, their symmetric difference at each radius has measure
+\(|p_i-q_i|\). Thus the absolute energy difference is at most
+\(\int\sum_i|p_i-q_i|\,d\nu\le \sqrt{3}/200\) under (AL17).
+
+For the fixed width law \(q\), apply the positive polar Mehler expansion.
+In degree \(n\), the radial probability is Gamma with shape \(1+n/2\)
+and scale \(1-r^2\). The signed coefficient in mode \(m>0\) is
+\(\sin(\pi m q_i)/(\pi m)\); the mode zero coefficient is \(q_i\).
+The complex conjugate modes give the factor two for \(m>0\).
+The normalized Bessel coefficient in the degree-\(n\) head is
+\[
+ b_{n,m}=\frac{\Gamma(1+n/2)^2}
+                  {((n-m)/2)!((n+m)/2)!},
+ \qquad m\equiv n\bmod 2 .
+\]
+This follows by expanding the angular exponential and the radial
+Gaussian density. By log-convexity of the gamma function
+\(b_{n,m}\le1\), and circular Parseval of the individual arcs
+gives total angular squared norm one at each radius. Jensen
+under the radial Gamma probability therefore bounds the entire
+positive head beyond degree \(N\) by \((1+r)r^{N+1}\).
+This use of Parseval permits arcs for different labels to overlap.
+
+The replay uses \(N=115\) and 64 subdivisions of each of the
+twelve equal survival panels. It encloses the labelled circle
+coefficients as signed intervals on those panels and multiplies
+by the directed Gamma probabilities before squaring the integrals.
+For each correlation slab it bounds the arc energy at the upper
+rate and the simplex energy at the lower rate. Both are monotone
+by the OU Hermite expansion. Including the width debit, the smallest
+margin of the six slabs is greater than \(0.00171\).
+There is no radial-state grouping or projected-head error in this
+comparison.
+
+[Directed width region replay](check_three_cell_d900_anchored_width_neighborhood_0920.py)
+· [Physical probe location](check_three_cell_d900_anchored_width_obstruction_0920.py).
+
+### Numerical test outside the certified neighborhood
+
+A bounded aligned-arc search used 107 survival panels, exact panel
+integrals of the two physical probes, and common ordinary balance.
+One feasible floating-point profile at \(.920\) had physical head
+approximately \((.21199,.10773;.10085,.05240)\), radial
+\(L^2(\nu)\) distance \(.03028\) from \(q\), and aligned-arc gain
+about \(-.01689\). This was a trial point, with no global optimization
+claim. It gives a control outside (AL17).
+
+Fix that profile for a matched angular relaxation test. Retain the
+label probabilities on all bin pairs, the local and full covariance
+matrices, the first-panel signed (AL13) rows, and the (AL14) pair
+caps. The 14-state model gave a grouped head about \(2.78463\).
+The full ungrouped interpolation debit does not apply to this head:
+the grouped square-root debit is about \(0.01636\), of which over
+\(0.0128\) comes from the merged panel \(2\le\sqrt t\le3.15\).
+The corrected comparison was about \(2.83949\).
+
+Appending the seven missing radial polynomial directions removed
+the grouped-head transfer. A covariance budget alone then gave
+about \(2.88607\) because angular energy in the appended signed
+directions was weakly constrained. Adding (AL13) and the shared
+absolute radial-norm cap to the exact-probe residual directions
+brought the numerical comparison to \(2.78810\), versus \(2.77116\)
+required at contact. Some four-state cuts were still outstanding.
+The earlier grouped incumbent also fails (AL18), with the third
+largest covariance-adjusted eigenvalue exceeding \(0.0016\) in
+mode three in the scaled state frame. These numerical tests fix
+one width law. They do not impose the full oriented centroid
+and phase constraints on the same latent angular columns or
+exclude an additional moment region.
+
+## Scope of the .920 continuation comparison
+
+The unconditional [right continuation](THREE_CELL_D900_RIGHT_CONTINUATION.md)
+ends at \(.89200002\). The .920 regional comparisons concern a common
+physical frame with the two
+[fixed labelled probes](THREE_CELL_D900_JOINT_MOMENT_0920.md).
+The [far corner](THREE_CELL_D900_CORNER_COMPLETE_0920.md) covers every
+second head over its listed first-head triangle. In the first rectangle
+\([.208,.229]\times[.106,.125]\), the
+[negative ray](THREE_CELL_D900_NEGATIVE_RAY_COMPLETE_0920.md)
+covers \(x_2\le0\), and the
+[upper positive ray](THREE_CELL_D900_POSITIVE_RAY_HIGH_0920.md)
+covers \(x_2\ge0,\ y_2\ge.14\). Thus the unsettled part of this
+rectangle within the inherited ray support lies in
+\[
+ x_2>0,\quad y_2<.14,\quad y_2-5x_2/9\ge-.230,\qquad
+ R-2C+R_q>1/40000.
+\]
+Within these inequalities, also remove the complete
+[positive price corridors](THREE_CELL_D900_POSITIVE_CORRIDOR_0920.md),
+[signed axial caps](THREE_CELL_D900_SIGNED_MIDDLE_0920.md),
+[observer gates](THREE_CELL_D900_OBSERVER_GATE_INCLUSION_0920.md),
+[southern directional regions](THREE_CELL_D900_SOUTHERN_DIRECTIONAL_0920.md),
+and the regions of the
+[oriented winner and shared Gram theorem](THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md)
+when their respective hypotheses hold. These are restrictions on
+augmented data of the same candidate, so taking the complement in the
+four-coordinate physical head alone would remove unproved cases.
+The separate first rectangle \([.172,.201]\times[.166,.196]\)
+has its own [central region comparison](THREE_CELL_D900_CENTRAL_SHARED_CAPS_0920.md)
+and [transport and annulus regions](THREE_CELL_D900_CENTRAL_TRANSPORT_0920.md).
+A full continuation needs a cover of the ensuing complement and
+of the other feasible first heads, or a stronger reduction to
+covered geometry. The fixed anchor and its tube are now complete
+ordinary width comparisons. An adverse numerical relaxation elsewhere
+still requires either another necessary constraint tested on actual
+assignment data, or a realizability obstruction.

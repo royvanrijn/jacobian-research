@@ -157,6 +157,24 @@ def replay(packet):
     overlap_bound=9*l1*l1/(4*arb.pi()**2)
     assert overlap_value>overlap_bound+arb(".00177")
 
+    # Localized shared covariance (AL16), tested in the same signed radial
+    # direction across all observed residues. Use 1-|p(t)|^2 <= 2/3.
+    shared_energy = sum(
+        weights[l] * sum(
+            (direction[a]*blocks[l][a][b]*direction[b]
+             for a, b in product(range(5), repeat=2)), arb(0))
+        for l in range(1, L)
+    )
+    polynomial_square = [sum(polynomial[i]*polynomial[j]
+                             for i, j in product(range(5), repeat=2) if i+j == k)
+                         for k in range(9)]
+    radial_mass = 1 - (-arb(1)).exp()
+    shared_upper = (2*radial_mass/3
+                    * dot(polynomial_square, base.gauss_powers(arb(0), arb(1), 8)))
+    print("shared radial-angular covariance", shared_energy.str(16),
+          "upper", shared_upper.str(16), "violation", (shared_energy-shared_upper).str(16))
+    assert shared_energy > shared_upper + arb(".05674")
+
     # AL14 on two rows of the first frequency, using a fixed AM1 dual matrix.
     x, y = -arb(683)/2000, -arb(1901)/5000
     determinant = 1-x*x-y*y

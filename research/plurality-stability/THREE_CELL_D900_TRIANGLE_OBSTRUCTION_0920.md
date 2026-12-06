@@ -447,6 +447,15 @@ value by splitting at its four roots. In angular sector three,
 the left side exceeds \(0.00860368\) and its upper bound is
 less than \(0.00682601\). The excess is greater than \(0.00177\).
 
+The shared radial covariance constraint (AL16) rejects the same
+packet without a label lift. With the direction used in (AL13),
+sum the de-aliased energies over all observed residues. Their total
+exceeds \(0.08306\), while the panel covariance budget
+\((2/3)\nu(P)\int_P h^2\,d\nu\) is below \(0.02632\).
+The directed gap exceeds \(0.05674\). The replay integrates the
+square of the same shifted Legendre polynomial on the first panel.
+[A shared budget for all labelled angular blocks (AL15)–(AL16)](THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md#a-radial-covariance-budget-shared-by-the-labelled-angular-blocks).
+
 The conditional labelled pairing test (AL14) independently rejects
 the matrix. At zero-based states \(a=2,b=5\) use the first frequency,
 so the alias factor is \(1/224\). Take

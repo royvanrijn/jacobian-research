@@ -2017,6 +2017,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Angular constraints from signed radial overlaps and the exact label closing envelope | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md) |
 | A directed adverse angular kernel with the exact ordinary radial table fixed | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_TRIANGLE_OBSTRUCTION_0920.md) |
 | Ordinary gluing through a thin binary shell with fragmented fibers | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GRAPH_FREE_BINARY_TAPER.md) |
+| A shared radial covariance budget for all labelled angular blocks | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md) |
+| A connected family of .995 width profiles with an explicit joint width budget | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WINNER_WIDTH_TRANSPORT.md) |
+| Common binary collars and thin-shell entry without an incoming chart | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_COMMON_BINARY_COLLARS.md) |
+| Signed quadratic flattening for the normal Gaussian taper | Internal result | proved | [Source](../plurality-stability/THREE_CELL_GRAPH_FREE_BINARY_TAPER.md) |
+| A complete ordinary width neighborhood of the low-positive D900 anchor | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

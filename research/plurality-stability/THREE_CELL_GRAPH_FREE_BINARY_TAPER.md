@@ -207,3 +207,79 @@ this estimate to arbitrary Gaussian maximizers one still needs
 quantitative entry into a common thin binary shell and absorption of
 the commutator, weighted flattening and quota errors in the subsequent
 core and exterior comparison.
+
+
+## Signed flattening of the normal Gaussian weight
+
+Keep the geometry and guards of (GT4), including \(B\le1/2\), and set
+\(A=|\nu|+2\eta(H+D)\). The normal weight error in (GT4) can be replaced
+by a smaller signed bound. In full,
+\[
+ J_W(U)\le G_W(u,V)+78H^2/L
+       +6H^2(17AH+2A^2+4\eta)(L+2D)
+       +4(m_U+m_V)e^{-D^2/8}.                                \tag{GT5}
+\]
+This retains the cancellation of the signed changes at normal
+position zero, including on fibers with several transitions.
+
+For retention of pairs use exactly the truncation in (GT4).
+Fix the two tangential positions and let \(J\) be the resulting
+symmetric normal displacement interval. As in (GT4), \(J\) contains
+\([-2H,2H]\) and lies in \([-D,D]\). Let \(w_n(q)=\exp(-\nu_n q-\eta q^2)\),
+with \(\nu_n\) the normal component of \(\nu\). The difference from the
+flat normal kernel is
+\[
+ K(u,v)=\phi(u-v)1_J(u-v)\big[w_n((u+v)/2)-1\big].
+\]
+Write \(d_s=A_s-H_0\), \(d_s^a(u)=d_s(u/a)\) for \(a>0\), and
+\(d_s^0=0\). In the relative cut with this difference kernel the cross
+term is \(-2\iint d_s^a(u)d_t^b(v)K(u,v)\,du\,dv\).
+The terms linear in each defect involve
+\(P(u)=\int K(u,v)\operatorname{sgn}(v)\,dv\), up to a sign.
+In the complementary difference, the linear term for \(s\) integrates
+\((d_s^a+d_s^{1-a}-d_s)P\). The integral of the parenthesis is zero.
+
+In the coordinate \(h=v-u\), differentiation gives, almost everywhere
+on \([-H,H]\),
+\[
+ P'(u)=2\phi(u)[w_n(u/2)-1]
+       +\int_J \phi(h)w_n'(u+h/2)\operatorname{sgn}(u+h)\,dh .
+\]
+This follows also by weak differentiation, using that \(-u\) is
+interior to \(J\). On the relevant normal midpoint interval,
+\(w_n\le2\), \(|w_n''|\le2(A^2+2\eta)\) and
+\(|w_n(q)-1|\le2(|\nu_n|+\eta|q|)|q|\).
+In the integral subtract \(w_n'(0)=-\nu_n\) and use
+\[
+ \left|\int_J\phi(h)\operatorname{sgn}(u+h)\,dh\right|
+       \le 2\phi(0)|u|,\qquad
+ \int_J\phi(h)|u+h/2|\,dh\le H+1/2 .
+\]
+With \(H\le1/10\) these inequalities give
+\(\|P'\|_\infty\le 4AH+2A^2+4\eta\).
+
+For each linear term change variables in the dilations.
+The integrand is now \(d_s(u)[a(P(au)-P(u))+
+(1-a)(P((1-a)u)-P(u))]\). Its integral has absolute value at
+most \(2a(1-a)\|P'\|_\infty\int |u||d_s(u)|\,du
+\le H^2\|P'\|_\infty/2\).
+The two linear terms therefore cost at most \(H^2\|P'\|_\infty\).
+On the product of the defect supports, \(|K|\le2\phi(0)AH\).
+Since each undilated absolute defect mass is at most \(2H\), the
+complementary cross difference costs at most
+\(32\phi(0)AH^3<13AH^3\). Here the three mass products sum to
+at most \(4H^2[ab+(1-a)(1-b)+1]\le8H^2\).
+The tangential weight is at most two and the contributing tangent
+interval has length at most \(L+2D\). Summing over the three
+rectangles proves (GT5). The flat term and the omitted pairs use
+the same bounds as in (GT4).
+
+The same linear cancellation applies to the combined volume of
+the two outputs. For any differentiable normal volume factor
+\(v_n\) on \([-H,H]\), the error on one fiber from summing its two
+dilated signed label transfers relative to the original transfer
+is bounded by \(H^2\|v_n'\|_\infty/2\). This estimate concerns
+their sum. Balance of the individual outputs still requires
+another argument.
+
+[Common fitted shell from right-contact geometry (CB4)](THREE_CELL_NEAR_ONE_COMMON_BINARY_COLLARS.md#a-common-tripod-on-a-thinner-shell)

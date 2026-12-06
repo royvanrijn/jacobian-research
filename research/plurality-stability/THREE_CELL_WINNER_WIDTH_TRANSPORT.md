@@ -164,3 +164,115 @@ simplex stability.
 [Independent tail comparison (TA15)](THREE_CELL_ASYMMETRIC_995_FAMILY.md#independent-mean-perturbations-on-the-entire-tail)
 · [Stationary winner prices](THREE_CELL_BALANCED_COMPRESSED_WINNERS.md)
 · [Directed constants](check_three_cell_winner_width_transport.py).
+
+
+## A connected tail family with a joint width budget
+
+Set \(I_{\rm wide}=[.99488,.995016]\) and
+\(I_{\rm inner}=[.994988,.9950016]\). Build a target law \(q\)
+with the original 105 core annuli. Its tail leading perturbation
+is any mixture
+\[
+ H=\alpha H_A+\beta H_B,\qquad
+ \alpha,\beta\ge0,\quad\alpha+\beta\le1,
+\]
+where \(H_A\) is any leading perturbation from (TA15) and
+\(H_B=-\sum_{j=1}^3\lambda_j h_j+h\) is any leading perturbation
+from (TA13). In particular \(\lambda_j\in[10.5,200]\) are
+independent and \(h\) can be any of the prescribed fine oscillations
+in annuli 105 through 146. The remaining weight \(1-\alpha-\beta\)
+represents the zero-leading tail of (TA9).
+Choose any balanced spectator perturbation subject to the same
+tail envelope \(|g|+|H|/2\le\eta\). The target widths are
+\((x+H,b-H/2+g,b-H/2-g)\).
+
+Define \(d_1=1.4998\cdot10^{-7}\),
+\(d_2=1.2883\cdot10^{-7}\), \(d_3=2.0112\cdot10^{-7}\) and
+\(\Lambda=\max_j\lambda_j\). Let
+\[
+ \begin{split}
+ \mathcal C={}&(5.6544\cdot10^{-6})\alpha
+       +\beta\left(\sum_j d_j\lambda_j-10^{-7}\right)\\
+       &-.000310\left(.0014\,\alpha+
+             (.000586\Lambda+.01)\beta\right)^2,\\
+ \Gamma_r={}&
+ \begin{cases}
+  3\cdot10^{-8},&r\in I_{\rm inner},\\
+  -4.24\cdot10^{-6},&r\in I_{\rm wide}\setminus I_{\rm inner}.
+ \end{cases}
+ \end{split}
+\]
+For a balanced planar self-score winner \(f\) with widths \(p\),
+assume the label-presence condition of (WT1) for the target \(q\).
+Then
+\[
+ S_r(T)-S_r(f)>
+   \Gamma_r+\mathcal C
+    -8\pi L_r\int_0^\infty\sqrt{2t}
+           \left(\frac12\sum_i|p_i(t)-q_i(t)|\right)^2d\nu(t).
+ \tag{WT3}
+\]
+The same squared-width budget includes core and tail differences.
+They may be on arbitrary measurable sets of radii. One can optimize
+the target parameters before applying the bound. Writing
+\(z_j=\beta\lambda_j\) gives the linear constraints
+\(10.5\beta\le z_j\le200\beta\); the only nonlinear coefficient
+charge is the square of a nonnegative affine function of
+\(\alpha,\beta,\max_j z_j\).
+
+The rate margins \(\Gamma_r\) use the aligned reference profile,
+the fixed-core angular reserve, and the same uniform spectator
+cost as (TA9) and (TA12). On the inner band the computation
+under (TA9) gives more than \(3\cdot10^{-8}\) before any
+leading-width credit. On the full wider band the separate
+reserve before leading credit from the directed (TA15) replay
+is greater than \(-4.24\cdot10^{-6}\).
+The first variation in \(g\) vanishes at the reference.
+The leading first variations are linear in the actual common
+tail profile. For \(H_A\), the directed (TA15) linear credit
+alone exceeds \(5.6544\cdot10^{-6}\). For \(H_B\), the three
+directed prices of (TA12) give the lower coefficient \(d_j\)
+for \(\lambda_j\), and (TA13) bounds the added fine-oscillation
+debit by \(10^{-7}\).
+
+Throughout the width segment, any positive Taylor term involving
+a perturbed leading endpoint has its width sum at least
+\(.330-(200\cdot.000586+.01)\) and at most
+\(2(.356+200\cdot.000586+.01)<1\). Its cosine is at most \(.805\).
+In the integrated Taylor row of (TA2), apply the exponential
+split with tilt \(.758\), using the endpoints of the wide band.
+The multiplier of \(\|H\|_\infty^2\) is less than \(.000310\).
+This gives the common squared amplitude charge in \(\mathcal C\).
+Spectator Taylor charges remain within their original envelope.
+Hence every ordinary realization of \(q\) has simplex deficit
+greater than \(\Gamma_r+\mathcal C\). Apply (WT1) to obtain (WT3).
+
+The following directed examples use arbitrary measurable
+width deviations, with exact balance and label presence.
+A perturbation of amplitude \(a\) means a leading change and
+a spectator change each bounded by \(a\), so its half-\(L^1\)
+width difference is at most \(3a/2\). The columns give simultaneous
+amplitudes of \(p-q\). The conditions in the first column specify
+the target family.
+
+| Target and rate | Core amplitude | Tail amplitude | Deficit exceeds |
+| --- | ---: | ---: | ---: |
+| \(\alpha=\beta=0\) on \(I_{\rm inner}\) | \(.00003\) | \(0\) | \(5\cdot10^{-9}\) |
+| \(\alpha=1\) on \(I_{\rm inner}\) | \(.00045\) | \(0\) | \(8.7\cdot10^{-8}\) |
+| \(\alpha+\beta=1\) on \(I_{\rm wide}\), all \(\lambda_j\in[10.5,200]\) | \(.00014\) | \(0\) | \(7.6\cdot10^{-8}\) |
+| \(\beta=1\) on \(I_{\rm wide}\), all \(\lambda_j\in[158,200]\) | \(.00135\) | \(.00025\) | \(1.95\cdot10^{-6}\) |
+| \(\beta=1\) on \(I_{\rm wide}\), all \(\lambda_j=200\) | \(.00175\) | \(0\) | \(1.99\cdot10^{-6}\) |
+
+Thus the whole convex mixture of the adverse independent tail family
+and the three-direction tail family has a common comparison on the
+wide band. The narrow band also admits the zero-leading endpoint and
+all convex dilutions toward it. The high-credit region covers joint
+independent changes on the core and tail without fixing the actual
+tail to a prescribed law. The entire (WT2) family is retained by taking \(\alpha=1\),
+including its positive-aligned-excess subfamily. The comparison
+requires at least one target law within its weighted width budget
+and retains the score-winner hypothesis.
+
+[Directed mixture and transport budgets](check_three_cell_mixed_width_transport.py)
+· [Directed wide core reserve](check_three_cell_independent_tail_995.py)
+· [Wide three-direction tail prices](THREE_CELL_ASYMMETRIC_995_FAMILY.md#a-wider-band-when-the-leading-coefficient-is-at-least-ten).
