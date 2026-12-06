@@ -243,3 +243,15 @@ common residual Gram of the two templates. The
 [directed observer support](THREE_CELL_D900_SHARED_PRICE_RESIDUAL.md)
 also enlarges the upper-right ellipsoid cuts on a half-space of the
 original head coordinates.
+
+The [southern directional comparisons](THREE_CELL_D900_SOUTHERN_DIRECTIONAL_0920.md)
+add two half-ellipsoids and two moving corridors from the low-\(y_1\) strip.
+The [signed finite-row angular split](THREE_CELL_SIGNED_ANGULAR_GAMMA_SPLIT.md)
+certifies the two positive angular directions and the negative complement
+at both .920 and .950.
+
+Within the remaining low positive ray, [two whole observer
+superlevels](THREE_CELL_D900_OBSERVER_GATE_INCLUSION_0920.md)
+are excluded by the head gate alone. Conditional support
+bounds imply entry into the price ellipsoid with the required
+residual reserve.

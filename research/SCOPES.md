@@ -26570,6 +26570,48 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Use two step observers common to ten prices and an exact upper Gram matrix. Price their radial and angular responses on the same continuum triangle. A directed affine support with a negative first-observer coefficient implies the stated positive observation threshold from the head alone. Retain its quadratic charge and apply the existing endpoint and chord checks.
 
+### PIS-THREE-CELL-SIGNED-ANGULAR-GAMMA-SPLIT-0920-0950
+
+[Directed signed angular split and same-label mean roof at .920 and .950](plurality-stability/THREE_CELL_SIGNED_ANGULAR_GAMMA_SPLIT.md)
+
+**Exact scope:** For polar order 186 at rates .920 and .950, both first two finite angular forms at their price thresholds have positive index exactly two. The directed split retains a negative second centered observation and a complement gap of at least .11514. A same-profile roof couples the two normalized angular means on the stated width range.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use the positive gamma-row polynomial to bracket its reciprocal and integrate the resulting Hankel Gram in directed arithmetic. A rank-two coefficient cap gives a signed projected remainder by Woodbury and a directed inverse-Gram bound. The two normalized row distances and concavity of the sine pairing supply the roof.
+
+### PIS-THREE-CELL-D900-SOUTHERN-DIRECTIONAL-CORRIDORS-23-25
+
+[Complete southern directional .920 width regions and moving price corridors](plurality-stability/THREE_CELL_D900_SOUTHERN_DIRECTIONAL_0920.md)
+
+**Exact scope:** The two specified low-y first-head half-ellipsoids and both guarded moving corridors are strictly suboptimal throughout [.892,.920]. A balanced width-law reference satisfies the moving conditions and lies outside the earlier complete ellipsoid, projected-residual, observer and corridor conditions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use a verified dual multiplier for the directional head bound. Interpolate the signed templates and multipliers with the common radial and angular Gram discount. Bound the exact quadratic in the interpolation parameter on each affine radius piece and apply the same-profile chord.
+
+### PIS-THREE-CELL-D900-POSITIVE-LOW-COMPLETE-OBSERVER-SUPERLEVELS-23-25
+
+[Two complete observer superlevel exclusions on the .920 low positive ray](plurality-stability/THREE_CELL_D900_OBSERVER_GATE_INCLUSION_0920.md)
+
+**Exact scope:** Within the low positive ray geometry, the complete affine head gate a=.0052 on the first rectangle and a=.0038 on its upper-right subrectangle give strict comparison throughout [.892,.920]. The replay verifies an attained balanced width-law reference below the previous .0124 gate.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Replay 28 conditional head-coordinate support witnesses. Transport their gate right-hand sides affinely to each lower threshold and bound the whole tail norm. The retained observer charge pays both endpoint comparisons, which join by the same-profile chord.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

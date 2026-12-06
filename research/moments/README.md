@@ -1898,6 +1898,9 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Larger .920 positive-low ellipsoids using retained radial and angular residuals | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_POSITIVE_RADIAL_RESIDUAL_0920.md) |
 | Two continuous .920 price corridors through the low positive ray | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_POSITIVE_CORRIDOR_0920.md) |
 | Head-only .920 residual gates from an augmented continuum support | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_SHARED_PRICE_RESIDUAL.md) |
+| Directed signed angular split and same-label mean roof at .920 and .950 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SIGNED_ANGULAR_GAMMA_SPLIT.md) |
+| Complete southern directional .920 width regions and moving price corridors | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_SOUTHERN_DIRECTIONAL_0920.md) |
+| Two complete observer superlevel exclusions on the .920 low positive ray | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_OBSERVER_GATE_INCLUSION_0920.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

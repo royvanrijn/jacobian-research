@@ -41912,6 +41912,90 @@
               "domain": "The upper-right rectangle and the stated affine head half-space."
             }
           ]
+        },
+        {
+          "id": "PIS-THREE-CELL-SIGNED-ANGULAR-GAMMA-SPLIT-0920-0950",
+          "title": "Directed signed angular split and same-label mean roof at .920 and .950",
+          "canonical_source": "plurality-stability/THREE_CELL_SIGNED_ANGULAR_GAMMA_SPLIT.md",
+          "scope": "For polar order 186 at rates .920 and .950, both first two finite angular forms at their price thresholds have positive index exactly two. The directed split retains a negative second centered observation and a complement gap of at least .11514. A same-profile roof couples the two normalized angular means on the stated width range.",
+          "verification_note": "Use the positive gamma-row polynomial to bracket its reciprocal and integrate the resulting Hankel Gram in directed arithmetic. A rank-two coefficient cap gives a signed projected remainder by Woodbury and a directed inverse-Gram bound. The two normalized row distances and concavity of the sine pairing supply the roof.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_signed_angular_gamma_split.py",
+          "artifact_hash": "sha256:54f005632b4002f86b8f50cd69c41379cd3a8cb2b1c4c15f2496648a04d87e05",
+          "evidence": [
+            "plurality-stability/three_cell_signed_angular_gamma_split.json",
+            "plurality-stability/three_cell_angular_radial_rank_one.json",
+            "plurality-stability/three_cell_radial_angular_rank_probe.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_signed_angular_gamma_split.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Negative gap on the centered unobserved angular complement",
+              "sense": "lower",
+              "expression": "5757/50000",
+              "domain": "Both harmonics at .920 and .950 with polar order 186."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-SOUTHERN-DIRECTIONAL-CORRIDORS-23-25",
+          "title": "Complete southern directional .920 width regions and moving price corridors",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_SOUTHERN_DIRECTIONAL_0920.md",
+          "scope": "The two specified low-y first-head half-ellipsoids and both guarded moving corridors are strictly suboptimal throughout [.892,.920]. A balanced width-law reference satisfies the moving conditions and lies outside the earlier complete ellipsoid, projected-residual, observer and corridor conditions.",
+          "verification_note": "Use a verified dual multiplier for the directional head bound. Interpolate the signed templates and multipliers with the common radial and angular Gram discount. Bound the exact quadratic in the interpolation parameter on each affine radius piece and apply the same-profile chord.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_southern_directional_0920.py",
+          "artifact_hash": "sha256:af5c59231ef68bfa0f133efe1fcbe9053a2b638aec6d6cb0eeeaa3e682f9eae3",
+          "evidence": [
+            "plurality-stability/three_cell_d900_southern_directional_0920.json",
+            "plurality-stability/three_cell_d900_positive_upper_right_0920.json.xz",
+            "plurality-stability/check_three_cell_d900_positive_corridor_0920.py",
+            "plurality-stability/check_three_cell_d900_observer_head_gate_0920.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_southern_directional_0920.py --full-prices"
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-POSITIVE-LOW-COMPLETE-OBSERVER-SUPERLEVELS-23-25",
+          "title": "Two complete observer superlevel exclusions on the .920 low positive ray",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_OBSERVER_GATE_INCLUSION_0920.md",
+          "scope": "Within the low positive ray geometry, the complete affine head gate a=.0052 on the first rectangle and a=.0038 on its upper-right subrectangle give strict comparison throughout [.892,.920]. The replay verifies an attained balanced width-law reference below the previous .0124 gate.",
+          "verification_note": "Replay 28 conditional head-coordinate support witnesses. Transport their gate right-hand sides affinely to each lower threshold and bound the whole tail norm. The retained observer charge pays both endpoint comparisons, which join by the same-profile chord.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_observer_gate_inclusion_0920.py",
+          "artifact_hash": "sha256:4c5b80d9456f745773de608cbf2c583813ddc29df96e7cef69ccc7c525987109",
+          "evidence": [
+            "plurality-stability/three_cell_d900_observer_gate_inclusion_0920.json",
+            "plurality-stability/three_cell_d900_observer_head_gate_0920.json",
+            "plurality-stability/three_cell_d900_shared_price_residual_enclosures.json",
+            "plurality-stability/check_three_cell_d900_observer_head_gate_0920.py",
+            "plurality-stability/three_cell_d900_positive_upper_right_0920.json.xz",
+            "plurality-stability/check_three_cell_d900_rank_low_classifier_0920.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_observer_gate_inclusion_0920.py --full-observer --full-price"
+          ]
         }
       ],
       "open_questions": [
@@ -605357,7 +605441,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "9d3073edc98915cf98010bd964f6f5c4a10ca68e8b6059a830bf2404496b0290",
+          "sha256": "e71bd8daa4e83cf9dc83fb2d8e7f715938d7860c6faaba20f42ed8e93f757cee",
           "locator": "Continuous regional comparison and directed replay"
         }
       },
@@ -605739,7 +605823,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "9d3073edc98915cf98010bd964f6f5c4a10ca68e8b6059a830bf2404496b0290",
+          "sha256": "e71bd8daa4e83cf9dc83fb2d8e7f715938d7860c6faaba20f42ed8e93f757cee",
           "locator": "Clipped left reserves for the full first rectangles"
         }
       },
@@ -605951,7 +606035,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "9d3073edc98915cf98010bd964f6f5c4a10ca68e8b6059a830bf2404496b0290",
+          "sha256": "e71bd8daa4e83cf9dc83fb2d8e7f715938d7860c6faaba20f42ed8e93f757cee",
           "locator": "Clipped left reserves and the two subrectangle joins"
         }
       },
@@ -606014,7 +606098,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "9d3073edc98915cf98010bd964f6f5c4a10ca68e8b6059a830bf2404496b0290",
+          "sha256": "e71bd8daa4e83cf9dc83fb2d8e7f715938d7860c6faaba20f42ed8e93f757cee",
           "locator": "A single .892 price strengthens the whole ray join"
         }
       },
@@ -606094,6 +606178,53 @@
           "path": "plurality-stability/THREE_CELL_D900_SHARED_PRICE_RESIDUAL.md",
           "sha256": "133e244c89017066a124264d5d505b8442304cbbf35a4f942902447647a3e81e",
           "locator": "Augmented width support and two head-only ellipsoid cuts"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-SIGNED-ANGULAR-GAMMA-SPLIT-0920-0950",
+        "premises": [
+          "PIS-THREE-CELL-ANGULAR-INVERSE-GRAM-RANK-CAP"
+        ],
+        "conclusion": "PIS-THREE-CELL-SIGNED-ANGULAR-GAMMA-SPLIT-0920-0950",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SIGNED_ANGULAR_GAMMA_SPLIT.md",
+          "sha256": "260a8c6889155c1a04429253e69652fac582a8fc2e19d22add6500a151ef4385",
+          "locator": "Finite polar Gram, signed split and coupled mean roof"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-SOUTHERN-DIRECTIONAL-CORRIDORS-23-25",
+        "premises": [
+          "PIS-THREE-CELL-D900-POSITIVE-LOW-INTERPOLATED-CORRIDORS-23-25",
+          "PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25",
+          "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920",
+          "PIS-THREE-CELL-D900-RAY-LOCAL-LEFT-CHORD-0892-0920"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-SOUTHERN-DIRECTIONAL-CORRIDORS-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_SOUTHERN_DIRECTIONAL_0920.md",
+          "sha256": "500063654749ae76419b0c79dd13121817df17f7040553f604e61ad19a28255e",
+          "locator": "Directional half-ellipsoids, moving corridors and attained scope"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-POSITIVE-LOW-COMPLETE-OBSERVER-SUPERLEVELS-23-25",
+        "premises": [
+          "PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25",
+          "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920",
+          "PIS-THREE-CELL-D900-HIGH-POSITIVE-RAY-COMPLETE-BAND-23-25"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-POSITIVE-LOW-COMPLETE-OBSERVER-SUPERLEVELS-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_OBSERVER_GATE_INCLUSION_0920.md",
+          "sha256": "df2744ae79ecda6943c85c6b56ccc052d4b5cceb47925c024f5d6dc230f67d53",
+          "locator": "Conditional support and both whole observer superlevels"
         }
       }
     ],
@@ -977056,7 +977187,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "9d3073edc98915cf98010bd964f6f5c4a10ca68e8b6059a830bf2404496b0290",
+          "sha256": "e71bd8daa4e83cf9dc83fb2d8e7f715938d7860c6faaba20f42ed8e93f757cee",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-D900-RECENTERED-RAY-BALANCED-BAND-23-25"
@@ -978828,6 +978959,174 @@
           ],
           "statements": [],
           "explanation": "Augmented width support and two head-only ellipsoid cuts"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_D900_OBSERVER_GATE_INCLUSION_0920.md",
+          "sha256": "df2744ae79ecda6943c85c6b56ccc052d4b5cceb47925c024f5d6dc230f67d53",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-COMPLETE-OBSERVER-SUPERLEVELS-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25",
+            "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920",
+            "PIS-THREE-CELL-D900-HIGH-POSITIVE-RAY-COMPLETE-BAND-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Conditional support and both whole observer superlevels"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_D900_SOUTHERN_DIRECTIONAL_0920.md",
+          "sha256": "500063654749ae76419b0c79dd13121817df17f7040553f604e61ad19a28255e",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-D900-SOUTHERN-DIRECTIONAL-CORRIDORS-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-INTERPOLATED-CORRIDORS-23-25",
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25",
+            "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920",
+            "PIS-THREE-CELL-D900-RAY-LOCAL-LEFT-CHORD-0892-0920"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Directional half-ellipsoids, moving corridors and attained scope"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_SIGNED_ANGULAR_GAMMA_SPLIT.md",
+          "sha256": "260a8c6889155c1a04429253e69652fac582a8fc2e19d22add6500a151ef4385",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-ANGULAR-GAMMA-SPLIT-0920-0950"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-ANGULAR-INVERSE-GRAM-RANK-CAP"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Finite polar Gram, signed split and coupled mean roof"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_observer_gate_inclusion_0920.py",
+          "sha256": "4c5b80d9456f745773de608cbf2c583813ddc29df96e7cef69ccc7c525987109",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-COMPLETE-OBSERVER-SUPERLEVELS-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25",
+            "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920",
+            "PIS-THREE-CELL-D900-HIGH-POSITIVE-RAY-COMPLETE-BAND-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Conditional support and both whole observer superlevels"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_southern_directional_0920.py",
+          "sha256": "af5c59231ef68bfa0f133efe1fcbe9053a2b638aec6d6cb0eeeaa3e682f9eae3",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-SOUTHERN-DIRECTIONAL-CORRIDORS-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-INTERPOLATED-CORRIDORS-23-25",
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25",
+            "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920",
+            "PIS-THREE-CELL-D900-RAY-LOCAL-LEFT-CHORD-0892-0920"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Directional half-ellipsoids, moving corridors and attained scope"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_signed_angular_gamma_split.py",
+          "sha256": "54f005632b4002f86b8f50cd69c41379cd3a8cb2b1c4c15f2496648a04d87e05",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-ANGULAR-GAMMA-SPLIT-0920-0950"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-ANGULAR-INVERSE-GRAM-RANK-CAP"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Finite polar Gram, signed split and coupled mean roof"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_observer_gate_inclusion_0920.json",
+          "sha256": "4b7dc666bc44d4969edfa3cf398d267c56d4b6c8d53694d2bb6c8f83caa4c700",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-COMPLETE-OBSERVER-SUPERLEVELS-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25",
+            "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920",
+            "PIS-THREE-CELL-D900-HIGH-POSITIVE-RAY-COMPLETE-BAND-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Conditional support and both whole observer superlevels"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_southern_directional_0920.json",
+          "sha256": "000b9501fbdb6b26a9913c5ffb7616b09cf443cbb100f06d1571fcec4870b060",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-SOUTHERN-DIRECTIONAL-CORRIDORS-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-INTERPOLATED-CORRIDORS-23-25",
+            "PIS-THREE-CELL-D900-POSITIVE-LOW-OBSERVER-HEAD-CUT-23-25",
+            "PIS-THREE-CELL-D900-SINGLE-LEFT-PRICE-CHORD-0892-0920",
+            "PIS-THREE-CELL-D900-RAY-LOCAL-LEFT-CHORD-0892-0920"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Directional half-ellipsoids, moving corridors and attained scope"
+        },
+        {
+          "path": "plurality-stability/three_cell_signed_angular_gamma_split.json",
+          "sha256": "be053227622d8f50048c046671191cb5a742f8f3811706e1f55332f3cd777e7f",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SIGNED-ANGULAR-GAMMA-SPLIT-0920-0950"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-ANGULAR-INVERSE-GRAM-RANK-CAP"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Finite polar Gram, signed split and coupled mean roof"
         }
       ]
     },
