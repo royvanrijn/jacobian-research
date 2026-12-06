@@ -369,6 +369,11 @@ The equal-adjusted-score equations evaluated at the fixed
 \(p\equiv w\), and balance then gives \(w=(1/3,1/3,1/3)\).
 
 
+[Uniform pure-support count](THREE_CELL_ALIGNED_PURE_SUPPORT_COUNT.md).
+The endpoint-score derivatives admit an explicit Jensen bound on
+the number of pure switch radii in any bounded interval. On
+\([.892,.920]\) there are at most 330 such radii up to radius 3.
+
 ## One locally certified finite response
 
 A bounded Krawczyk test uses the finite midpoint model with

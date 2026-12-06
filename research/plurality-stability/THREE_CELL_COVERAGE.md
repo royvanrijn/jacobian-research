@@ -49,6 +49,7 @@ complement.
 | \(y_1\ge.21035\), or the first pair lies in the exact far-corner triangle | **Proved**, for every second head and every angular arrangement. [Binary cap](THREE_CELL_D900_BINARY_CAP.md) · [Complete far corner](THREE_CELL_D900_CORNER_COMPLETE_0920.md) |
 | First pair in \([.208,.229]\times[.106,.140]\) | **Proved**, all second heads and angular arrangements. The lower rectangle uses the positive, negative and high rays. The upper rectangle uses the directed common-head cover and vertex-wise rate join. [Complete first ray](THREE_CELL_D900_ADAPTIVE_PRICE_COVER_0920.md) · [Complete first-ray bridge](THREE_CELL_D900_NORTH_POSITIVE_0920.md) |
 | First pair in \([.181,.208]\times[.080,.140]\) | **Proved**, with every second head and ordinary angular arrangement. Two new products of first-head and second-head regions join the intermediate bridge. Constituent continuum prices can use different label permutations on the same candidate. [Complete lower join](THREE_CELL_D900_LOWER_JOIN_0920.md) |
+| First pair in \([.172,.181]\times[.080,.138]\) | **Proved**, with every second head and ordinary angular arrangement. The ordered products connect the lower join to the western regions and pay the polar value error. [Complete west-low connector](THREE_CELL_D900_WEST_LOW_0920.md) |
 | First pair in \([.172,.185]\times[.138,.166]\), or in \([.157,.172]\times[.138,.196]\) | **Proved**, with every second head and ordinary angular arrangement. The common-price products connect the central rectangle, the intermediate bridge and the upper strip. [Complete western link](THREE_CELL_D900_WEST_LINK_0920.md) |
 | First pair in \([.185,.208]\times[.125,.169]\) | **Proved**, with every second head and ordinary angular arrangement. The directed overlap with the central and first-ray rectangles controls the full interval and pays the polar value error. [Complete intermediate bridge](THREE_CELL_D900_INTERMEDIATE_BRIDGE_0920.md) |
 | First pair in \([.230,.273]\times[.153,.196]\), or in \([.229,.260]\times[.116,.153]\) | **Proved**, for every second head and ordinary angular arrangement. The directed product covers use prices on the joint head and carry the polar value error at both endpoints. [Complete eastern link](THREE_CELL_D900_EAST_LINK_0920.md) |
@@ -133,7 +134,7 @@ tests and the original physical observations throughout the band.
 Its uniform errors are below \(10^{-6}\) in the deficit and each
 winner test and below \(10^{-4}\) in the slope comparison.
 The complete first ray, its upper bridge, the extended negative ray,
-the intermediate bridge, the lower join, the western and eastern rectangles and the full upper strip
+the intermediate bridge, the lower and west-low joins, the western and eastern rectangles and the full upper strip
 are strictly excluded on this body. The comparisons pay the \(10^{-6}\) value error on each
 exact realized moment vector.
 The finite angular
@@ -145,7 +146,7 @@ The unclassified first heads still require a complete upper comparison.
 
 1. **Cover the unclassified first heads at .920.** The first ray
    rectangle and its bridge, the central, western and eastern rectangles, the
-   intermediate bridge, the lower join and the full upper strip have complete direct comparisons. The
+   intermediate bridge, the lower and west-low joins and the full upper strip have complete direct comparisons. The
    larger intermediate rectangle is covered for the negative second ray. On the complement
    in the original ordered support polygon, apply the other proved
    tests with their actual hypotheses. A direct upper on the rest,

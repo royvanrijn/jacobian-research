@@ -69,15 +69,20 @@ def charged_vertices(vertices, bank, member):
 
 
 def refine_first(rectangles, split):
+    """Refine a listed first rectangle by a rational horizontal cut."""
+    cuts = {}
+    for item in split:
+        index, ratio = (item, Q(1,2)) if type(item) is int else (item[0], Q(item[1]))
+        assert 0<=index<len(rectangles) and 0<ratio<1 and index not in cuts
+        cuts[index]=ratio
     rows=[]
     for i,(x,y) in enumerate(rectangles):
-        if i not in split:
+        if i not in cuts:
             rows.append((x,y))
         else:
             c,d=y
-            mid=(c+d)/2
+            mid=c+cuts[i]*(d-c)
             rows.extend(((x,(c,mid)),(x,(mid,d))))
-    assert all(0<=i<len(rectangles) for i in split)
     return tuple(rows)
 
 
@@ -139,9 +144,9 @@ def cover(data, packet_basis, source, geometry_only, jobs, expected=EXPECTED):
         print(name, rect, "closed",n_closed,"worst charged",worst.str(14),flush=True)
 
 
-def main(expected=EXPECTED):
+def main(expected=EXPECTED, receipt=RECEIPT, extra_receipts=()):
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("receipt",type=Path,nargs="?",default=RECEIPT)
+    parser.add_argument("receipt",type=Path,nargs="?",default=receipt)
     parser.add_argument("--jobs",type=int,default=5)
     parser.add_argument("--full-prices",action="store_true")
     parser.add_argument("--geometry-only",action="store_true")
@@ -149,7 +154,7 @@ def main(expected=EXPECTED):
     data=read(args.receipt)
     source=read(SOURCE)
     previous=inherited_prices(tuple(BASE.with_name(f"three_cell_d900_{tag}_0920.json.xz")
-                                    for tag in ("east_link","intermediate_bridge")))
+                                    for tag in ("east_link","intermediate_bridge"))+tuple(extra_receipts))
     packets=[{**source,**(previous[item] if isinstance(item,str) else item)}
              for item in data["prices"]]
     if not args.geometry_only:
