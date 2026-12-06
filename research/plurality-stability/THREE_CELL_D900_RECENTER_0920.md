@@ -179,3 +179,7 @@ endpoints must bound the same width profile.
 
     .venv/bin/python -B research/plurality-stability/check_three_cell_d900_clipped_left_0892.py ray
     .venv/bin/python -B research/plurality-stability/check_three_cell_d900_clipped_left_0892.py low
+
+The [complete negative-ray comparison](THREE_CELL_D900_NEGATIVE_RAY_COMPLETE_0920.md)
+uses this join on the full physical half-space \(x_2\le0\) in
+the ray first rectangle.

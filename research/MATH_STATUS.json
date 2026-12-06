@@ -41427,6 +41427,173 @@
           "replay_commands": [
             "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_central_perimeter_compatibility_0920.py"
           ]
+        },
+        {
+          "id": "PIS-THREE-CELL-COMBINED-LINEAR-WIDTH-SATURATION-OBSTRUCTION",
+          "title": "Radial variance plus angular loss cannot pay linear saturated width variation",
+          "canonical_source": "plurality-stability/THREE_CELL_WIDTH_COLLISION_PENALTY.md",
+          "scope": "The stated saturated width statistic has order at least w(1-r^2) on balanced ordinary shrinking-annulus examples, while radial variance plus aligned angular loss is O((w+w^2)(1-r^2)^(7/6)). Perimeter converges and the difference from simplex stability is o(sqrt(1-r^2)).",
+          "verification_note": "Take the trim amplitude (1-r^2)^(1/3) in the exact equimass moving-annulus construction and bound radial variance by the squared radial width norm.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": []
+        },
+        {
+          "id": "PIS-THREE-CELL-WIDTH-COLLISION-PENALTY",
+          "title": "A full-kernel width collision penalty for actual angular assignments",
+          "canonical_source": "plurality-stability/THREE_CELL_WIDTH_COLLISION_PENALTY.md",
+          "scope": "On the stated radial blocks with widths at least 16 times the comparison length, the aligned angular deficit is bounded below by the WCP1 conditional collision penalty under the actual Gaussian radial pair law. Radial variance adds the separate quadratic separation contribution. The width-bin form supplies explicit bounds on the two collision quantities.",
+          "verification_note": "Extract a common full von Mises kernel. Control well-fitted separated pairs directly, transfer self loss for fragmented slices to near-width pairs by positive-kernel polarization, and apply weighted Cauchy–Schwarz.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": []
+        },
+        {
+          "id": "PIS-THREE-CELL-ANGULAR-INVERSE-GRAM-RANK-CAP",
+          "title": "Sharper fixed-normalization rank prices at .920 and .950",
+          "canonical_source": "plurality-stability/THREE_CELL_ANGULAR_RADIAL_RANK_CAP.md",
+          "scope": "The first and second normalized angular rank-square prices can be multiplied by .804 and .799 at .920, or .834 and .834 at .950, with the original finite angular variance coefficients. A second directed choice at both rates adds .003 to the variance coefficient with the stated rank factors.",
+          "verification_note": "Transfer the verified positive Gram majorant by its inverse. The altered tangent subtracts the squared difference of the rank responses of the profile and original template. The finite centering and Gaussian spectral tail remain valid.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_angular_radial_rank_cap.py",
+          "artifact_hash": "sha256:1b2b29a4b87cc059edce85b9682ee075d8aa3bc423cda8204664349130473005",
+          "evidence": [
+            "plurality-stability/three_cell_angular_radial_rank_one.json",
+            "plurality-stability/check_three_cell_angular_radial_rank_one.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_angular_radial_rank_cap.py"
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-NEGATIVE-RAY-SHARP-RANK-BAND-23-25",
+          "title": "Sharper common D900 price certifies 209 negative-ray leaves through .920",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_RANK_RAY_0920.md",
+          "scope": "For every balanced measurable width profile with .920 head in one of the specified 209 leaves of the complete negative-ray tree, the independently aligned-arc gain is strictly negative throughout [.892,.920].",
+          "verification_note": "Replay the head geometry, fixed price and support on each leaf with the reduced rank-square coefficients and the directed template correction. The same-profile chord pays the interval join.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_rank_ray_0920.py",
+          "artifact_hash": "sha256:3094aef7c3626e09a3ec6b8358f0711d438654f51261c92c0558b383868d01f8",
+          "evidence": [
+            "plurality-stability/three_cell_d900_rank_ray_head_0920.json.xz",
+            "plurality-stability/three_cell_d900_rank_ray_price_0920.json",
+            "plurality-stability/check_three_cell_d900_rank_low_classifier_0920.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_rank_ray_0920.py --full-price"
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-NEGATIVE-RAY-JOINT-PAIR-REGIONS-BAND-23-25",
+          "title": "Joint angular projection envelopes certify eight negative-ray leaves",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_JOINT_ANGULAR_PAIR_ENVELOPES_0920.md",
+          "scope": "For every balanced measurable width profile in the eight specified leaves of the negative-ray head tree, the .920 aligned-arc deficit exceeds .001000070515, which joins the full same-profile interval [.892,.920].",
+          "verification_note": "Bound projections of pairs of angular moments by rational polygons through common Gaussian support. Vertex checks yield affine quadratic majorants, which one joint support call combines. The additional secant-face restriction follows from assuming a violation.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_joint_pair_envelopes_0920.py",
+          "artifact_hash": "sha256:c6af840e63987bc470e975ac80875fad4d5e2ff81f8db34291e4bda9cac9dcb7",
+          "evidence": [
+            "plurality-stability/three_cell_d900_joint_pair_envelopes_0920.json.xz",
+            "plurality-stability/three_cell_d900_rank_ray_head_0920.json.xz",
+            "plurality-stability/three_cell_d900_rank_ray_price_0920.json",
+            "plurality-stability/check_three_cell_d900_rank_ray_0920.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_joint_pair_envelopes_0920.py --full"
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-NEGATIVE-RAY-LOCAL-CONTINUUM-REGIONS-BAND-23-25",
+          "title": "Grouped conditional supports and continuum price refits on the negative ray",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_RANK_RAY_LOCAL_0920.md",
+          "scope": "The stated local prices prove a strict comparison on 31 terminal leaves of the negative-ray tree throughout [.892,.920]. The largest complete grouped price covers 12 terminal boxes, and the inputs also retain individual prices.",
+          "verification_note": "Refit the pointwise price and the exterior affine support jointly. Verify the matched intercept on the entire width triangle and bound the angular and physical head features with directed conditional support on each node.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_rank_ray_local_0920.py",
+          "artifact_hash": "sha256:6af5022a05dd55ec03a0fcc711ec672e5772ac2ebee925c15d2f347f0e167b9c",
+          "evidence": [
+            "plurality-stability/three_cell_d900_rank_ray_head_0920.json.xz",
+            "plurality-stability/three_cell_d900_rank_ray_local_prices_0920.json.xz",
+            "plurality-stability/check_three_cell_d900_rank_ray_0920.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_rank_ray_local_0920.py --full-price"
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-NEGATIVE-RAY-COMPLETE-BAND-23-25",
+          "title": "Complete negative D900 ray comparison throughout [.892,.920]",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_NEGATIVE_RAY_COMPLETE_0920.md",
+          "scope": "Every balanced measurable width profile with first head in [.208,.229] times [.106,.125] and signed second-head coordinate x2<=0 has strict aligned-arc deficit for every rate in [.892,.920]. The full phase and radial geometry for this ray branch, including every one of its 442 leaves, is covered.",
+          "verification_note": "The common fixed price and the inverse-Gram bound combine with a bank of unconditional Gaussian support planes. Exact rational conditional secant contractions cover 230 additional leaves and certified joint angular polygons cover the last three.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_negative_ray_complete_0920.py",
+          "artifact_hash": "sha256:9771a541eea8532e33aea24b7ff70a3c53311f5629f99594c4ef564cee963fc7",
+          "evidence": [
+            "plurality-stability/three_cell_d900_negative_ray_cap_bank_0920.json.xz",
+            "plurality-stability/three_cell_d900_rank_ray_head_0920.json.xz",
+            "plurality-stability/three_cell_d900_rank_ray_price_0920.json",
+            "plurality-stability/three_cell_d900_joint_pair_envelopes_0920.json.xz",
+            "plurality-stability/check_three_cell_d900_rank_ray_0920.py",
+            "plurality-stability/check_three_cell_d900_joint_pair_envelopes_0920.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_negative_ray_complete_0920.py --full-price"
+          ],
+          "bounds": [
+            {
+              "quantity": "Simplex aligned-arc deficit at rate .920",
+              "sense": "lower",
+              "expression": "9/10000",
+              "domain": "The complete negative D900 ray physical region."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -604872,7 +605039,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "be4d0039b530f08938823e52c0d40a7df18e7e9e4a1e2bf1022de1ac559ed5a3",
+          "sha256": "77a17e4ce1481ebfe147d79a2954cbd647967962e58fda3cf0b3392405f8fb64",
           "locator": "Continuous regional comparison and directed replay"
         }
       },
@@ -605102,7 +605269,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_ANGULAR_RADIAL_RANK_ONE.md",
-          "sha256": "7a2426801d8e434a02fff4502bfc7df1c4fde23f1cc7c295ee3bc7a87ad93bf8",
+          "sha256": "5256a078ea0b2856c5bb603138cf8c5e06d72be3dde003efe38ab37d1b1ff998",
           "locator": "RP1–RP4, directed angular Gram and the appended single moment"
         }
       },
@@ -605209,7 +605376,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_ANGULAR_RADIAL_RANK_ONE.md",
-          "sha256": "7a2426801d8e434a02fff4502bfc7df1c4fde23f1cc7c295ee3bc7a87ad93bf8",
+          "sha256": "5256a078ea0b2856c5bb603138cf8c5e06d72be3dde003efe38ab37d1b1ff998",
           "locator": "Finite centering and the 16-dimensional central comparison"
         }
       },
@@ -605225,7 +605392,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_ANGULAR_RADIAL_RANK_ONE.md",
-          "sha256": "7a2426801d8e434a02fff4502bfc7df1c4fde23f1cc7c295ee3bc7a87ad93bf8",
+          "sha256": "5256a078ea0b2856c5bb603138cf8c5e06d72be3dde003efe38ab37d1b1ff998",
           "locator": "Low physical rectangle with retained phase intervals"
         }
       },
@@ -605254,7 +605421,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "be4d0039b530f08938823e52c0d40a7df18e7e9e4a1e2bf1022de1ac559ed5a3",
+          "sha256": "77a17e4ce1481ebfe147d79a2954cbd647967962e58fda3cf0b3392405f8fb64",
           "locator": "Clipped left reserves for the full first rectangles"
         }
       },
@@ -605314,7 +605481,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_MOVING_ANNULUS_ANGULAR_OBSTRUCTION.md",
-          "sha256": "478c63e47a537595cee57be5eacb9fd0c1fecc413d6e9fd4e7d5ca68826a5f7d",
+          "sha256": "1b05fff8ede727e82f1025200557431c9c5336674db290fb7f9cbd49f2a9ec04",
           "locator": "MAR1–MAR4 and the perimeter and noise-disagreement checks"
         }
       },
@@ -605328,7 +605495,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_MOVING_ANNULUS_ANGULAR_OBSTRUCTION.md",
-          "sha256": "478c63e47a537595cee57be5eacb9fd0c1fecc413d6e9fd4e7d5ca68826a5f7d",
+          "sha256": "1b05fff8ede727e82f1025200557431c9c5336674db290fb7f9cbd49f2a9ec04",
           "locator": "MAR5 and the two support tests from the radial row"
         }
       },
@@ -605346,6 +605513,113 @@
           "path": "plurality-stability/THREE_CELL_D900_CENTRAL_PERIMETER_COMPATIBILITY_0920.md",
           "sha256": "9be1241b63a73691969e54fcc6a1eeb0a82ad914146328cda31ecb648df38bc1",
           "locator": "Exact balanced partition and phase diagnostic"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-COMBINED-LINEAR-WIDTH-SATURATION-OBSTRUCTION",
+        "premises": [
+          "PIS-THREE-CELL-MOVING-ANNULUS-FULL-KERNEL-SATURATION-OBSTRUCTION",
+          "PIS-THREE-CELL-EXACT-DIAGONAL-VARIANCE"
+        ],
+        "conclusion": "PIS-THREE-CELL-COMBINED-LINEAR-WIDTH-SATURATION-OBSTRUCTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_WIDTH_COLLISION_PENALTY.md",
+          "sha256": "9b0b81d6e1248818d960c707385e04d2fd3eef6b575771ccf69d4682341b47d1",
+          "locator": "The linear saturated statistic also fails after adding radial variance"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-WIDTH-COLLISION-PENALTY",
+        "premises": [
+          "PIS-THREE-CELL-FRAGMENTED-ANGULAR-NOISE-SCALE-LOSS",
+          "PIS-THREE-CELL-EXACT-DIAGONAL-VARIANCE",
+          "PIS-THREE-CELL-MOVING-ANNULUS-FULL-KERNEL-SATURATION-OBSTRUCTION"
+        ],
+        "conclusion": "PIS-THREE-CELL-WIDTH-COLLISION-PENALTY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_WIDTH_COLLISION_PENALTY.md",
+          "sha256": "9b0b81d6e1248818d960c707385e04d2fd3eef6b575771ccf69d4682341b47d1",
+          "locator": "WCP1, scaling, and bounds from radial and width bins"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-ANGULAR-INVERSE-GRAM-RANK-CAP",
+        "premises": [
+          "PIS-THREE-CELL-ANGULAR-RADIAL-RANK-ONE-VARIANCE"
+        ],
+        "conclusion": "PIS-THREE-CELL-ANGULAR-INVERSE-GRAM-RANK-CAP",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_ANGULAR_RADIAL_RANK_CAP.md",
+          "sha256": "f7fe9c21adb191e9a50a7cdeade627a69ec8312f132cb6f5735dc62daa564994",
+          "locator": "RC1–RC2, directed coefficients and use with existing price witnesses"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-NEGATIVE-RAY-SHARP-RANK-BAND-23-25",
+        "premises": [
+          "PIS-THREE-CELL-ANGULAR-INVERSE-GRAM-RANK-CAP",
+          "PIS-THREE-CELL-D900-CLIPPED-LEFT-RESERVES-0892",
+          "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-NEGATIVE-RAY-SHARP-RANK-BAND-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_RANK_RAY_0920.md",
+          "sha256": "61f6b2ae4deb1db3d2c1741f6082c07b62a5ea4c55eed2ed8ea21bea757414a4",
+          "locator": "Transfer of a fixed price and directed tree and interval join"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-NEGATIVE-RAY-JOINT-PAIR-REGIONS-BAND-23-25",
+        "premises": [
+          "PIS-THREE-CELL-D900-NEGATIVE-RAY-SHARP-RANK-BAND-23-25",
+          "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-NEGATIVE-RAY-JOINT-PAIR-REGIONS-BAND-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_JOINT_ANGULAR_PAIR_ENVELOPES_0920.md",
+          "sha256": "d839bf2452fa41163d6159164d9039e7e7fab7d57d7143cadbb4f1b124335373",
+          "locator": "Joint affine majorants, conditioning and directed replay"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-NEGATIVE-RAY-LOCAL-CONTINUUM-REGIONS-BAND-23-25",
+        "premises": [
+          "PIS-THREE-CELL-D900-NEGATIVE-RAY-SHARP-RANK-BAND-23-25",
+          "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-NEGATIVE-RAY-LOCAL-CONTINUUM-REGIONS-BAND-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_RANK_RAY_LOCAL_0920.md",
+          "sha256": "4d39f7d7fe0c7aa2bf895f767aaac06ab687cc6be029e5bd9f762e09a8ae5d20",
+          "locator": "Comparison and replay"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-NEGATIVE-RAY-COMPLETE-BAND-23-25",
+        "premises": [
+          "PIS-THREE-CELL-D900-NEGATIVE-RAY-SHARP-RANK-BAND-23-25",
+          "PIS-THREE-CELL-D900-NEGATIVE-RAY-JOINT-PAIR-REGIONS-BAND-23-25",
+          "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-NEGATIVE-RAY-COMPLETE-BAND-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_NEGATIVE_RAY_COMPLETE_0920.md",
+          "sha256": "5fc201b2718cff82d0044e14df04b4267136bd6162a5fc124f18e5250cb290c3",
+          "locator": "NB1, conditional head contraction and complete region and interval join"
         }
       }
     ],
@@ -976299,7 +976573,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "be4d0039b530f08938823e52c0d40a7df18e7e9e4a1e2bf1022de1ac559ed5a3",
+          "sha256": "77a17e4ce1481ebfe147d79a2954cbd647967962e58fda3cf0b3392405f8fb64",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-D900-RECENTERED-RAY-BALANCED-BAND-23-25"
@@ -976753,7 +977027,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_ANGULAR_RADIAL_RANK_ONE.md",
-          "sha256": "7a2426801d8e434a02fff4502bfc7df1c4fde23f1cc7c295ee3bc7a87ad93bf8",
+          "sha256": "5256a078ea0b2856c5bb603138cf8c5e06d72be3dde003efe38ab37d1b1ff998",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-ANGULAR-RADIAL-RANK-ONE-VARIANCE"
@@ -977167,7 +977441,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_MOVING_ANNULUS_ANGULAR_OBSTRUCTION.md",
-          "sha256": "478c63e47a537595cee57be5eacb9fd0c1fecc413d6e9fd4e7d5ca68826a5f7d",
+          "sha256": "1b05fff8ede727e82f1025200557431c9c5336674db290fb7f9cbd49f2a9ec04",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-MOVING-ANNULUS-FULL-KERNEL-SATURATION-OBSTRUCTION",
@@ -977295,6 +977569,319 @@
           ],
           "statements": [],
           "explanation": "The displaced phase box"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_ANGULAR_RADIAL_RANK_CAP.md",
+          "sha256": "f7fe9c21adb191e9a50a7cdeade627a69ec8312f132cb6f5735dc62daa564994",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-ANGULAR-INVERSE-GRAM-RANK-CAP"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-ANGULAR-RADIAL-RANK-ONE-VARIANCE"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "RC1–RC2, directed coefficients and use with existing price witnesses"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_D900_JOINT_ANGULAR_PAIR_ENVELOPES_0920.md",
+          "sha256": "d839bf2452fa41163d6159164d9039e7e7fab7d57d7143cadbb4f1b124335373",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-JOINT-PAIR-REGIONS-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-SHARP-RANK-BAND-23-25",
+            "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Joint affine majorants, conditioning and directed replay"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_D900_NEGATIVE_RAY_COMPLETE_0920.md",
+          "sha256": "5fc201b2718cff82d0044e14df04b4267136bd6162a5fc124f18e5250cb290c3",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-COMPLETE-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-SHARP-RANK-BAND-23-25",
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-JOINT-PAIR-REGIONS-BAND-23-25",
+            "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "NB1, conditional head contraction and complete region and interval join"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_D900_RANK_RAY_0920.md",
+          "sha256": "61f6b2ae4deb1db3d2c1741f6082c07b62a5ea4c55eed2ed8ea21bea757414a4",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-SHARP-RANK-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-ANGULAR-INVERSE-GRAM-RANK-CAP",
+            "PIS-THREE-CELL-D900-CLIPPED-LEFT-RESERVES-0892",
+            "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Transfer of a fixed price and directed tree and interval join"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_D900_RANK_RAY_LOCAL_0920.md",
+          "sha256": "4d39f7d7fe0c7aa2bf895f767aaac06ab687cc6be029e5bd9f762e09a8ae5d20",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-LOCAL-CONTINUUM-REGIONS-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-SHARP-RANK-BAND-23-25",
+            "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Comparison and replay"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_WIDTH_COLLISION_PENALTY.md",
+          "sha256": "9b0b81d6e1248818d960c707385e04d2fd3eef6b575771ccf69d4682341b47d1",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-COMBINED-LINEAR-WIDTH-SATURATION-OBSTRUCTION",
+            "PIS-THREE-CELL-WIDTH-COLLISION-PENALTY"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-MOVING-ANNULUS-FULL-KERNEL-SATURATION-OBSTRUCTION",
+            "PIS-THREE-CELL-EXACT-DIAGONAL-VARIANCE",
+            "PIS-THREE-CELL-FRAGMENTED-ANGULAR-NOISE-SCALE-LOSS"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "The linear saturated statistic also fails after adding radial variance"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_angular_radial_rank_cap.py",
+          "sha256": "1b2b29a4b87cc059edce85b9682ee075d8aa3bc423cda8204664349130473005",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-ANGULAR-INVERSE-GRAM-RANK-CAP"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-ANGULAR-RADIAL-RANK-ONE-VARIANCE"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "RC1–RC2, directed coefficients and use with existing price witnesses"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_joint_pair_envelopes_0920.py",
+          "sha256": "c6af840e63987bc470e975ac80875fad4d5e2ff81f8db34291e4bda9cac9dcb7",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-JOINT-PAIR-REGIONS-BAND-23-25",
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-COMPLETE-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-SHARP-RANK-BAND-23-25",
+            "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25",
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-JOINT-PAIR-REGIONS-BAND-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Joint affine majorants, conditioning and directed replay"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_negative_ray_complete_0920.py",
+          "sha256": "9771a541eea8532e33aea24b7ff70a3c53311f5629f99594c4ef564cee963fc7",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-COMPLETE-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-SHARP-RANK-BAND-23-25",
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-JOINT-PAIR-REGIONS-BAND-23-25",
+            "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "NB1, conditional head contraction and complete region and interval join"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_rank_ray_0920.py",
+          "sha256": "3094aef7c3626e09a3ec6b8358f0711d438654f51261c92c0558b383868d01f8",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-SHARP-RANK-BAND-23-25",
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-JOINT-PAIR-REGIONS-BAND-23-25",
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-LOCAL-CONTINUUM-REGIONS-BAND-23-25",
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-COMPLETE-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-ANGULAR-INVERSE-GRAM-RANK-CAP",
+            "PIS-THREE-CELL-D900-CLIPPED-LEFT-RESERVES-0892",
+            "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25",
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-SHARP-RANK-BAND-23-25",
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-JOINT-PAIR-REGIONS-BAND-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Transfer of a fixed price and directed tree and interval join"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_rank_ray_local_0920.py",
+          "sha256": "6af5022a05dd55ec03a0fcc711ec672e5772ac2ebee925c15d2f347f0e167b9c",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-LOCAL-CONTINUUM-REGIONS-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-SHARP-RANK-BAND-23-25",
+            "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Comparison and replay"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_joint_pair_envelopes_0920.json.xz",
+          "sha256": "1c67812f898a9fa959e21cb87a3581a2f9ff9b5cdaffb10d0529fcef6868c7d8",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-JOINT-PAIR-REGIONS-BAND-23-25",
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-COMPLETE-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-SHARP-RANK-BAND-23-25",
+            "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25",
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-JOINT-PAIR-REGIONS-BAND-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Joint affine majorants, conditioning and directed replay"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_negative_ray_cap_bank_0920.json.xz",
+          "sha256": "e4417b315c8f8b4c3634a3b83479f63ce663fea9c13aa7ead6635acdd9b87556",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-COMPLETE-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-SHARP-RANK-BAND-23-25",
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-JOINT-PAIR-REGIONS-BAND-23-25",
+            "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "NB1, conditional head contraction and complete region and interval join"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_rank_ray_head_0920.json.xz",
+          "sha256": "1865d2ba6b46d42bf5ac7dfefd6966f27896a76b1a66c8e96b604eaf01e6f906",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-SHARP-RANK-BAND-23-25",
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-JOINT-PAIR-REGIONS-BAND-23-25",
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-LOCAL-CONTINUUM-REGIONS-BAND-23-25",
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-COMPLETE-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-ANGULAR-INVERSE-GRAM-RANK-CAP",
+            "PIS-THREE-CELL-D900-CLIPPED-LEFT-RESERVES-0892",
+            "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25",
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-SHARP-RANK-BAND-23-25",
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-JOINT-PAIR-REGIONS-BAND-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Transfer of a fixed price and directed tree and interval join"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_rank_ray_local_prices_0920.json.xz",
+          "sha256": "3da985519809b3543fff6cddb51d9e3a81e51bb92bdbacd165b265c5d3beea6f",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-LOCAL-CONTINUUM-REGIONS-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-SHARP-RANK-BAND-23-25",
+            "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Comparison and replay"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_rank_ray_price_0920.json",
+          "sha256": "71a58ed67f0f07b482d83e5b111123bc55f92d2b9616dc6c91003a0ef8bf9623",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-SHARP-RANK-BAND-23-25",
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-JOINT-PAIR-REGIONS-BAND-23-25",
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-COMPLETE-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-ANGULAR-INVERSE-GRAM-RANK-CAP",
+            "PIS-THREE-CELL-D900-CLIPPED-LEFT-RESERVES-0892",
+            "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25",
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-SHARP-RANK-BAND-23-25",
+            "PIS-THREE-CELL-D900-NEGATIVE-RAY-JOINT-PAIR-REGIONS-BAND-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Transfer of a fixed price and directed tree and interval join"
         }
       ]
     },

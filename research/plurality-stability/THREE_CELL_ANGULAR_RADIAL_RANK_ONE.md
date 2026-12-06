@@ -252,3 +252,7 @@ phase intervals still needs coverage.
 The [affine-price comparison](THREE_CELL_D900_RANK_LOW_CLASSIFIER_0920.md)
 removes the phase-box hypothesis on a specified half-space of the
 same Low region throughout the band.
+
+[Inverse-Gram transfer](THREE_CELL_ANGULAR_RADIAL_RANK_CAP.md)
+reduces the squared rank prices with the same normalized
+probe coordinates and retains the finite-row variance gains.

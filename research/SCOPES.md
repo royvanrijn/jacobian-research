@@ -26332,6 +26332,104 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Exact rational widths and consecutively ordered ordinary arcs give balance and shared orientation. Directed incomplete-Gamma integrals, secants and an explicit polar tail certify the perimeter and moment inequalities. Stationarity, contact value and competitive stability are untested by this example.
 
+### PIS-THREE-CELL-COMBINED-LINEAR-WIDTH-SATURATION-OBSTRUCTION
+
+[Radial variance plus angular loss cannot pay linear saturated width variation](plurality-stability/THREE_CELL_WIDTH_COLLISION_PENALTY.md)
+
+**Exact scope:** The stated saturated width statistic has order at least w(1-r^2) on balanced ordinary shrinking-annulus examples, while radial variance plus aligned angular loss is O((w+w^2)(1-r^2)^(7/6)). Perimeter converges and the difference from simplex stability is o(sqrt(1-r^2)).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Take the trim amplitude (1-r^2)^(1/3) in the exact equimass moving-annulus construction and bound radial variance by the squared radial width norm.
+
+### PIS-THREE-CELL-WIDTH-COLLISION-PENALTY
+
+[A full-kernel width collision penalty for actual angular assignments](plurality-stability/THREE_CELL_WIDTH_COLLISION_PENALTY.md)
+
+**Exact scope:** On the stated radial blocks with widths at least 16 times the comparison length, the aligned angular deficit is bounded below by the WCP1 conditional collision penalty under the actual Gaussian radial pair law. Radial variance adds the separate quadratic separation contribution. The width-bin form supplies explicit bounds on the two collision quantities.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Extract a common full von Mises kernel. Control well-fitted separated pairs directly, transfer self loss for fragmented slices to near-width pairs by positive-kernel polarization, and apply weighted Cauchy–Schwarz.
+
+### PIS-THREE-CELL-ANGULAR-INVERSE-GRAM-RANK-CAP
+
+[Sharper fixed-normalization rank prices at .920 and .950](plurality-stability/THREE_CELL_ANGULAR_RADIAL_RANK_CAP.md)
+
+**Exact scope:** The first and second normalized angular rank-square prices can be multiplied by .804 and .799 at .920, or .834 and .834 at .950, with the original finite angular variance coefficients. A second directed choice at both rates adds .003 to the variance coefficient with the stated rank factors.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Transfer the verified positive Gram majorant by its inverse. The altered tangent subtracts the squared difference of the rank responses of the profile and original template. The finite centering and Gaussian spectral tail remain valid.
+
+### PIS-THREE-CELL-D900-NEGATIVE-RAY-SHARP-RANK-BAND-23-25
+
+[Sharper common D900 price certifies 209 negative-ray leaves through .920](plurality-stability/THREE_CELL_D900_RANK_RAY_0920.md)
+
+**Exact scope:** For every balanced measurable width profile with .920 head in one of the specified 209 leaves of the complete negative-ray tree, the independently aligned-arc gain is strictly negative throughout [.892,.920].
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Replay the head geometry, fixed price and support on each leaf with the reduced rank-square coefficients and the directed template correction. The same-profile chord pays the interval join.
+
+### PIS-THREE-CELL-D900-NEGATIVE-RAY-JOINT-PAIR-REGIONS-BAND-23-25
+
+[Joint angular projection envelopes certify eight negative-ray leaves](plurality-stability/THREE_CELL_D900_JOINT_ANGULAR_PAIR_ENVELOPES_0920.md)
+
+**Exact scope:** For every balanced measurable width profile in the eight specified leaves of the negative-ray head tree, the .920 aligned-arc deficit exceeds .001000070515, which joins the full same-profile interval [.892,.920].
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Bound projections of pairs of angular moments by rational polygons through common Gaussian support. Vertex checks yield affine quadratic majorants, which one joint support call combines. The additional secant-face restriction follows from assuming a violation.
+
+### PIS-THREE-CELL-D900-NEGATIVE-RAY-LOCAL-CONTINUUM-REGIONS-BAND-23-25
+
+[Grouped conditional supports and continuum price refits on the negative ray](plurality-stability/THREE_CELL_D900_RANK_RAY_LOCAL_0920.md)
+
+**Exact scope:** The stated local prices prove a strict comparison on 31 terminal leaves of the negative-ray tree throughout [.892,.920]. The largest complete grouped price covers 12 terminal boxes, and the inputs also retain individual prices.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Refit the pointwise price and the exterior affine support jointly. Verify the matched intercept on the entire width triangle and bound the angular and physical head features with directed conditional support on each node.
+
+### PIS-THREE-CELL-D900-NEGATIVE-RAY-COMPLETE-BAND-23-25
+
+[Complete negative D900 ray comparison throughout \[.892,.920\]](plurality-stability/THREE_CELL_D900_NEGATIVE_RAY_COMPLETE_0920.md)
+
+**Exact scope:** Every balanced measurable width profile with first head in [.208,.229] times [.106,.125] and signed second-head coordinate x2<=0 has strict aligned-arc deficit for every rate in [.892,.920]. The full phase and radial geometry for this ray branch, including every one of its 442 leaves, is covered.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The common fixed price and the inverse-Gram bound combine with a bank of unconditional Gaussian support planes. Exact rational conditional secant contractions cover 230 additional leaves and certified joint angular polygons cover the last three.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

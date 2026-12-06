@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 17543 claim/source nodes, 14246 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 750; proved: 16719.
+The graph contains 17550 claim/source nodes, 14253 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 750; proved: 16726.
 
 The complete endpoint inventory contains 752 records. Curated topic obligation lists omit 103 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -2255,6 +2255,13 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | [PIS-THREE-CELL-MOVING-ANNULUS-FULL-KERNEL-SATURATION-OBSTRUCTION](plurality-stability/THREE_CELL_MOVING_ANNULUS_ANGULAR_OBSTRUCTION.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-MOVING-ANNULUS-RADIAL-ESCAPE-COMPARISON](plurality-stability/THREE_CELL_MOVING_ANNULUS_ANGULAR_OBSTRUCTION.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-D900-CENTRAL-PERIMETER-COMPATIBILITY-0920](plurality-stability/THREE_CELL_D900_CENTRAL_PERIMETER_COMPATIBILITY_0920.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-COMBINED-LINEAR-WIDTH-SATURATION-OBSTRUCTION](plurality-stability/THREE_CELL_WIDTH_COLLISION_PENALTY.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-WIDTH-COLLISION-PENALTY](plurality-stability/THREE_CELL_WIDTH_COLLISION_PENALTY.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-ANGULAR-INVERSE-GRAM-RANK-CAP](plurality-stability/THREE_CELL_ANGULAR_RADIAL_RANK_CAP.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-D900-NEGATIVE-RAY-SHARP-RANK-BAND-23-25](plurality-stability/THREE_CELL_D900_RANK_RAY_0920.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-D900-NEGATIVE-RAY-JOINT-PAIR-REGIONS-BAND-23-25](plurality-stability/THREE_CELL_D900_JOINT_ANGULAR_PAIR_ENVELOPES_0920.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-D900-NEGATIVE-RAY-LOCAL-CONTINUUM-REGIONS-BAND-23-25](plurality-stability/THREE_CELL_D900_RANK_RAY_LOCAL_0920.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-D900-NEGATIVE-RAY-COMPLETE-BAND-23-25](plurality-stability/THREE_CELL_D900_NEGATIVE_RAY_COMPLETE_0920.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -2794,7 +2801,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 83 routes (5054 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 83 routes (5061 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

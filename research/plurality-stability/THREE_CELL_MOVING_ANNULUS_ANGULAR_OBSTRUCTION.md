@@ -311,3 +311,8 @@ inside this radius and at most \(-d/2\) outside it.
 This condition localizes some width variation to the
 small-radius region without requiring either an angular
 consistency estimate or a perimeter estimate.
+
+The [width-collision comparison](THREE_CELL_WIDTH_COLLISION_PENALTY.md)
+gives an integrated penalty with the same rare-width scaling
+and shows that adding radial variance still cannot pay the
+original saturated statistic.

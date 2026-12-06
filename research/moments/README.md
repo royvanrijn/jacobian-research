@@ -1881,6 +1881,13 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Full angular saturation fails even with Gaussian perimeter convergence | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MOVING_ANNULUS_ANGULAR_OBSTRUCTION.md) |
 | Radial variance excludes noise-scale annular width defects | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MOVING_ANNULUS_ANGULAR_OBSTRUCTION.md) |
 | An ordinary profile survives the .920 central head and perimeter tests | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_CENTRAL_PERIMETER_COMPATIBILITY_0920.md) |
+| Radial variance plus angular loss cannot pay linear saturated width variation | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WIDTH_COLLISION_PENALTY.md) |
+| A full-kernel width collision penalty for actual angular assignments | Internal result | proved | [Source](../plurality-stability/THREE_CELL_WIDTH_COLLISION_PENALTY.md) |
+| Sharper fixed-normalization rank prices at .920 and .950 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ANGULAR_RADIAL_RANK_CAP.md) |
+| Sharper common D900 price certifies 209 negative-ray leaves through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_RANK_RAY_0920.md) |
+| Joint angular projection envelopes certify eight negative-ray leaves | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_JOINT_ANGULAR_PAIR_ENVELOPES_0920.md) |
+| Grouped conditional supports and continuum price refits on the negative ray | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_RANK_RAY_LOCAL_0920.md) |
+| Complete negative D900 ray comparison throughout [.892,.920] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_NEGATIVE_RAY_COMPLETE_0920.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 
