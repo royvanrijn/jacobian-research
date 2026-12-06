@@ -210,7 +210,7 @@ def angular_support_bank(proposal, check):
     return bank
 
 
-def angular_polytopes(bank, geometry, declarations, clip=None):
+def angular_polytopes(bank, geometry, declarations, clip=None, extra_caps=None):
     original = base_geometry(Q(".086"))
     assert all(geometry[i][0] == normal for i,(normal,_) in original.items())
     bodies = []
@@ -225,6 +225,10 @@ def angular_polytopes(bank, geometry, declarations, clip=None):
             row = tuple(Q(sign*int(j == coordinate)) for j in range(4))
             normals = (*normals, row)
             caps.append((ceiling-sign*center[coordinate])/scale[coordinate])
+        if extra_caps is not None:
+            for row, bound in extra_caps[label]:
+                normals = (*normals, row)
+                caps.append(bound)
         axes = tuple(tuple(map(as_flint, row)) for row in normals)
         vertices = exact_vertex_walk(axes, tuple(map(as_flint, caps)), data["seed"])
         assert len(vertices) == data["vertices"]
@@ -237,6 +241,26 @@ def angular_polytopes(bank, geometry, declarations, clip=None):
         print("verified angular polytope", label, len(vertices), "vertices", flush=True)
         bodies.append((center, scale, roof_vertices))
     return bodies
+
+
+def conditional_angular_caps(bank, check, geometry, proposals):
+    caps = []
+    for label, ((center, scale, _, _), faces) in enumerate(zip(bank, proposals, strict=True)):
+        indices = (4+label, 17+label, 7+label, 20+label)
+        center_scaled = tuple(c/s for c,s in zip(center, scale, strict=True))
+        label_caps = []
+        for face in faces:
+            normal = as_q(face["normal"])
+            direction = [Q(0)]*23
+            for index, coefficient, normalization, side in zip(
+                    indices, normal, SCALE_SINE, scale, strict=True):
+                direction[index] = coefficient*normalization/side
+            support = directed_support(check, geometry, direction, face["price"])
+            # Retain a small rational outward slack in the vertex chart.
+            cap = support-dot(normal, center_scaled)+Q("1e-10")
+            label_caps.append((normal, cap))
+        caps.append(label_caps)
+    return caps
 
 
 def roof_defect(vertices, slope):
@@ -273,7 +297,7 @@ def recover_step(price, probe):
 
 def verify_terminal(proposal, data, price, roofs, features, *,
                     geometry=None, bodies=None, left_reserve=Q(".000607"),
-                    join_reserve=JOIN_RESERVE):
+                    join_reserve=JOIN_RESERVE, angular_bank=None, clip=None):
     axes, radial_weights, ell, constant = identify_radial_axes(price)
     probe = data["probe"]
     edges, step = recover_step(price, probe)
@@ -297,6 +321,11 @@ def verify_terminal(proposal, data, price, roofs, features, *,
     first_guard = max(38, max(geometry)+1)
     guard_reserve = join_reserve
     refinement = data.get("refinement")
+    angular_refinement = data.get("angular_refinement")
+    if angular_refinement is not None:
+        assert angular_bank is not None and 0 < angular_refinement["after"] < len(data["passes"])
+    roof_denominator = data.get("roof_denominator", 2**42)
+    assert roof_denominator in (10**10, 2**42)
     if refinement is not None:
         guard_reserve = Q(refinement["initial_reserve"])
         assert 0 < refinement["after"] < len(data["passes"])
@@ -310,6 +339,15 @@ def verify_terminal(proposal, data, price, roofs, features, *,
             guard_reserve = join_reserve
             del check
             check = ObserverSupport(*refinement["orders"],198,(probe,),price,spectral=features)
+        if angular_refinement is not None and stage_index == angular_refinement["after"]:
+            top = Q(angular_refinement["upper_height"])
+            assert height <= top <= Q(".086")
+            axis, bound = base_geometry(height)[36]
+            geometry[36] = axis, bound+top-Q(".096")
+            extra = conditional_angular_caps(angular_bank, check, geometry,
+                                             angular_refinement["faces"])
+            bodies = angular_polytopes(angular_bank, geometry, angular_refinement["roofs"],
+                                       clip, extra)
         radial_prices = stage["radial"]
         assert len(radial_prices)==8
         current = list(linear)
@@ -321,7 +359,7 @@ def verify_terminal(proposal, data, price, roofs, features, *,
             for (center,scale,vertices), values in zip(bodies, stage["slopes"], strict=True):
                 slope = as_q(values)
                 defect = roof_defect(vertices, slope)
-                upper = Q(int((defect*2**42).ceil())+1, 2**42)
+                upper = Q(int((defect*roof_denominator).ceil())+1, roof_denominator)
                 current_roofs.append((center, scale, slope, upper))
         for j,(center,scale,slope,upper) in enumerate(current_roofs):
             indices = (4+j,17+j,7+j,20+j)
@@ -336,6 +374,9 @@ def verify_terminal(proposal, data, price, roofs, features, *,
             for i,a in enumerate(axis):
                 current[i]+=q*(lower+upper)*a
             offset-=q*lower*upper
+        if "expected_guard" in stage:
+            guard = stage["expected_guard"]
+            assert tuple(current) == as_q(guard["direction"]) and offset == Q(guard["constant"])
         terminal=directed_support(check,geometry,current,stage["terminal"])+offset
         print("Middle region directed upper",float(terminal),"axial height",height,"pass",stage_index+1,flush=True)
         if terminal < Q(data["comparison_upper"]):
@@ -419,10 +460,33 @@ def verify_extensions(proposal, price, features):
                         bodies=bodies, left_reserve=left, join_reserve=reserve)
 
 
+def verify_conditioned_north(proposal, price, features):
+    with lzma.open(SOURCE/"three_cell_d900_conditioned_north_0920.json.xz", "rt") as source:
+        extensions = json.load(source)
+    assert set(extensions) == {"north-left", "north-right"}
+    assert all(Q(data["height"]) == Q(".082") for data in extensions.values())
+    assert "angular_refinement" not in extensions["north-left"]
+    refinement = extensions["north-right"]["angular_refinement"]
+    assert refinement["after"] == 3 and Q(refinement["upper_height"]) == Q(".083")
+    assert len(refinement["faces"]) == 3 and all(len(faces) == 12 for faces in refinement["faces"])
+    check = ObserverSupport(128, 160, 186, (), price, spectral=features)
+    bank = angular_support_bank(proposal, check)
+    del check
+    for name, data in extensions.items():
+        geometry, clip, left_reserve, reserve = extension_geometry(name, Q(data["height"]))
+        print("Conditioned northern extension", name, flush=True)
+        bodies = angular_polytopes(bank, geometry, data["roofs"], clip)
+        verify_terminal(proposal, data, price, (), features, geometry=geometry,
+                        bodies=bodies, left_reserve=left_reserve, join_reserve=reserve,
+                        angular_bank=bank, clip=clip)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--full-price", action="store_true")
-    parser.add_argument("--extensions", action="store_true")
+    regions = parser.add_mutually_exclusive_group()
+    regions.add_argument("--extensions", action="store_true")
+    regions.add_argument("--conditioned-north", action="store_true")
     args = parser.parse_args()
     start = perf_counter()
     ctx.prec = 500
@@ -436,6 +500,10 @@ def main():
     ctx.prec=500
     verify_angular_coefficients(proposal)
     features=feature_queries(proposal)
+    if args.conditioned_north:
+        verify_conditioned_north(proposal, price, features)
+        print("Verified conditioned northern extensions, seconds", perf_counter()-start, flush=True)
+        return
     if args.extensions:
         verify_extensions(proposal, price, features)
         print("Verified signed extensions, seconds", perf_counter()-start, flush=True)

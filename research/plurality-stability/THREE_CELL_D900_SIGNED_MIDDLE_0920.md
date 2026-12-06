@@ -120,9 +120,9 @@ survival coordinates gives ordinary widths with exact balance
 and arbitrarily close moments, as in the
 [attained corridor proof](THREE_CELL_D900_POSITIVE_CORRIDOR_0920.md#a-balanced-reference-in-the-added-region).
 
-The trial extension to axial height .083 remains numerical.
-Transporting all 213 supports to that height and refitting
-the three separate label roofs gave a positive terminal bound.
+In the initial numerical test at axial height .083, transporting
+all 213 supports and refitting separate label roofs gave a
+positive terminal bound.
 For the coarse matched-width test, the exact finite-kernel
 pressure at the relaxation optimizer was approximately
 \(-.004848\). The three angular roofs added about \(.003838\),
@@ -152,9 +152,10 @@ preceding comparison and the far cap.
 
 Here \(Z_{2,2}\) is the existing normalized second-harmonic mean
 of the second label, the ninth head coordinate in the checker.
-The two closed halfspaces cover the whole northern slab. The resulting
-coverage has \(s\ge.083\) in the northern rectangle and \(s\ge.087\)
-in the southern rectangle, with no bound on a transverse head coordinate.
+The two closed halfspaces cover the whole northern slab. These caps
+give coverage for \(s\ge.083\) in the northern rectangle and
+\(s\ge.087\) in the southern rectangle, with every transverse head
+coordinate included.
 
 Each new polytope uses the same directed Gaussian support bank. If a
 price uses multiplier \(\mu_j\ge0\) on a head cap \(u_j\), changing only
@@ -202,6 +203,49 @@ loss and enabled the composed replay.
     OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_signed_middle_0920.py --extensions --full-price
 
 [Exact input for the adjacent caps](three_cell_d900_signed_middle_extensions_0920.json.xz)
+
+## Conditional angular supports at axial height .082
+
+The northern positive-low rectangle now has strict comparison
+throughout \([.892,.920]\) for every \(s\ge .082\). The added slab
+\([.082,.083]\) uses the same split at \(Z_{2,2}=-.09\). For the
+lower halfspace, the original angular support bank and a refit on the
+directed affine bounds give a .920 gain upper below \(-.0003449\).
+For the upper halfspace, conditional angular supports give a gain
+upper below \(-.0003528\).
+
+On the upper halfspace, first compute three affine upper bounds
+\(c_j+\ell_j(F)\) using the existing angular polytopes. A profile
+whose gain could exceed \(-.000300\) satisfies
+\[
+  -\ell_j(F)\le c_j+.000300
+\]
+for each of these bounds, in the order they are verified. Preserve
+these three inequalities and restrict the axial upper bound from
+.086 to .083. Use this same set of conditions in every new angular
+support query and in the terminal comparison.
+
+For each of the three label polytopes, add twelve directed support
+planes. Their normals were chosen from the gradients of the
+quadratic minus the previous affine upper near its adverse vertices.
+A query subtracts nonnegative multiples of the shared geometry and
+the three affine conditions from the angular functional. It then
+bounds the remainder over the same balanced, pointwise width
+triangle. Thus conditioning constrains the actual joint profile
+before each angular support is evaluated. The vertex replay uses
+the resulting caps simultaneously and recomputes all three affine
+intercepts. The final radial secants, angular roofs and negative
+tangent use these same conditions.
+
+The [conditioned input](three_cell_d900_conditioned_north_0920.json.xz)
+includes both sides of the split and their exact guard rows.
+The directed replay recomputes the original angular support bank,
+the prefix guards, the 36 additional supports, the vertices and
+the two terminal bounds. The .892 reserve .000607 and the common
+.920 reserve .000300 give the same interpolation surplus
+\(1.0777\cdot 10^{-5}\) as the preceding northern caps.
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_signed_middle_0920.py --conditioned-north --full-price
 
 ## Bounded check of the actual aligned objective at .950
 

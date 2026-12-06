@@ -180,7 +180,8 @@ def angular_row_mass(rate, diagonal_order, m):
 
 
 def certify_price(args, radial_residual=None, angular_gap=None,
-                  variance_weights=None, perimeter_cost=Q(0), angular_rank=None):
+                  variance_weights=None, perimeter_cost=Q(0), angular_rank=None,
+                  angular_panel_shift=None):
     """Bound a point price with optional retained weighted angular variances.
 
     angular_gap, when given, is (fraction, mean_prices). For its harmonics
@@ -193,6 +194,10 @@ def certify_price(args, radial_residual=None, angular_gap=None,
     variance_weights are nonnegative, piecewise constant radial debits.
     The supplied residual template includes the corresponding change in
     radial curvature and constant. The debit vanishes on the last panel.
+    angular_panel_shift is an optional first-harmonic linear coefficient
+    on each radial step, multiplied by its finite angular row. Its fixed
+    offset and the validity of the extra affine pressure are supplied by
+    the caller. It vanishes on the final radial step.
     """
     rate, upper, edges, idx, price, schedule, row_scale, sharp, fine, probe, params = args
     ref, direction = probe
@@ -252,6 +257,14 @@ def certify_price(args, radial_residual=None, angular_gap=None,
     total=(radial_tail+(-enclose(END)).exp()*sum(map(abs,xi)))*arb(2)/3
     if variance_weights is not None:
         total+=enclose(perimeter_cost)
+    if angular_panel_shift is not None:
+        panel_shifts, fixed_shift = angular_panel_shift
+        assert rate==upper and len(panel_shifts)==len(edges)-1
+        assert all(len(vector)==3 for vector in panel_shifts)
+        assert all(x==0 for x in panel_shifts[-1])
+        assert all(all(x==0 for x in row) or -enclose(edges[k+1]).log() < enclose(END)
+                   for k,row in enumerate(panel_shifts))
+        total+=fixed_shift
 
     if radial_residual is not None:
         total+=radial_residual.fixed_cost+radial_residual.coefficient_error
@@ -371,6 +384,9 @@ def certify_price(args, radial_residual=None, angular_gap=None,
                     if probe_m is not None:
                         density=probe_inputs[m]-probe_m.center_coefficient*row_weight
                         row=[x-density*y for x,y in zip(row,rank_response,strict=True)]
+                if angular_panel_shift is not None and m==0:
+                    bin_density=sum(f*g[n] for n,f in zip(range(1,diag+1,2),factors[0]))
+                    row=[a+bin_density*shift for a,shift in zip(row,panel_shifts[ste],strict=True)]
                 out.append(row)
             return out
         # Before expanding the square the extra diagonal debit is nonpositive.

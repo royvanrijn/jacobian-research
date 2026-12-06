@@ -26878,6 +26878,76 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Recenter the radial and 18 angular tests and reprice the common pointwise width-triangle intercept with directed arithmetic. The first-rectangle y1 lower bound sharpens the gradient dual norm. A rational ellipsoid enclosure and the same-profile chord pay the entire correlation band.
 
+### PIS-THREE-CELL-D900-CENTRAL-RECENTERED-SHIFTED-ELLIPSOID-23-25
+
+[A shifted central D900 ellipsoid of radius .1409](plurality-stability/THREE_CELL_D900_CENTRAL_RECENTERED_PRICE_0920.md)
+
+**Exact scope:** Every balanced width profile in the first physical rectangle [.172,.201] times [.166,.196] whose ten-coordinate physical and sine head lies in the stated shifted Q-metric ball of radius .1409 is strictly suboptimal throughout [.892,.920]. This region contains the original-center .058 ball, which in turn contains the .0108 ball. All higher angular and radial degrees are unrestricted.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Fit a joint pointwise price on refined radial support. Enclose its intercept, complete the square after the first-rectangle y1 guard, and replay the same-profile chord. A rational balanced width law lies inside the shifted ball and outside the .058 ball and the existing lower cap, upper shoulder, and vertical strip.
+
+### PIS-THREE-CELL-D900-CONDITIONAL-ANGULAR-NORTH-082-23-25
+
+[Complete northern D900 cap down to axial height .082](plurality-stability/THREE_CELL_D900_SIGNED_MIDDLE_0920.md)
+
+**Exact scope:** In the inherited positive-low D900 ray, strict suboptimality holds throughout [.892,.920] for every head in [.208,.229] times [.114,.125] with s>=.082. The new comparison closes the full [.082,.083] slab. The higher axial ranges use the previously verified conditional and far caps.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use the inherited exact signed Gamma residuals and both angular halfspaces. Price 36 new angular faces under the same directed affine gain guards and the same three-width law, then verify the exact vertices and terminal price. The other halfspace closes under the same-profile correlation chord.
+
+### PIS-THREE-CELL-LOCALIZED-FINITE-ANGULAR-VARIANCE-0920-0950-0970
+
+[Simultaneous global and within-panel angular variance](plurality-stability/THREE_CELL_LOCAL_ANGULAR_VARIANCE.md)
+
+**Exact scope:** For the finite polar row through order 186 and the 46 stated radial panels, angular variance controls the full global weighted variance with coefficient 1-r^2 and the supported within-panel variance with coefficients .824 and .828 for harmonics 1 and 2 at .920, .862 for harmonic 1 at .950, and .895 for harmonic 1 at .970. The estimate applies to arbitrary functions of the radius in the weighted space.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** An exact compressed resolvent reduces simultaneous variance extraction to a pencil in finite Gamma columns. Directed local Gram enclosures subtract the exact rank-one means of the chosen panels and verify strict pivots. A step template constant on those panels keeps its previous tangent and can retain the additional width-profile variance or its fine-panel affine price.
+
+### PIS-THREE-CELL-BOX-SHAPE-SIGNED-ANGULAR-EXTRACTION-995
+
+[Box-deficit tail shape improves individual angular extraction and preserves the signed quadratic obstruction](plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md)
+
+**Exact scope:** The angular cumulative box deficit is monotone on its saturation intervals. The signed extraction criterion BS2 retains that information, gives the explicit first and first-two harmonic coefficients, and certifies angular loss greater than 2.70408e-5 on every ordinary realization of the stored balanced .995 width law. The same .995 signed quadratic obstruction persists after imposing BS2, even allowing different signed coefficients for each label and radial pair.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use the exact minimum and maximum overlap on the two saturation plateaus and optimize the resulting exponential tail secants. The directed shared weighted cap tangent gives the loss lower bound. On the consecutive-arc trial proving the quadratic obstruction, the optimal supporting point lies in the unsaturated middle interval, where derivative control remains necessary.
+
+### PIS-THREE-CELL-D900-CENTRAL-LOCAL-VARIANCE-PRICE-23-25
+
+[A localized angular-variance repair of a frozen D900 price](plurality-stability/THREE_CELL_LOCAL_ANGULAR_VARIANCE.md)
+
+**Exact scope:** Within the central first rectangle, the repaired original price proves strict suboptimality of the entire stated ten-coordinate head ball of radius .031 throughout [.892,.920]. Its pointwise intercept is at most .093227746. This pilot lies inside the independently certified recentered central cover.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Keep the original radial and angular templates and all head prices. Retain the localized first-mode variance on the 46 original radial panels and price its affine tangent on a four-way subdivision. The replay verifies the projected-resolvent inequality, the common width-triangle support, the ellipsoid inclusion, and the same-profile chord.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

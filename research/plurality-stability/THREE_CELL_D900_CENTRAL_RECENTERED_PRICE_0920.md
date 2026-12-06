@@ -17,11 +17,19 @@ Every balanced width profile satisfying
 \[
   (x_1,y_1)\in[.172,.201]\times[.166,.196],
   \qquad
-  \sum_{i=1}^{10}d_i\big((T(h-h_0))_i\big)^2 \le (.0108)^2
+  \sum_{i=1}^{10}d_i\big((T(h-h_0))_i\big)^2 \le (.058)^2
 \]
 is strictly suboptimal for the aligned-arc comparison throughout
 \([.892,.920]\). The condition uses only the ten head coordinates.
-All remaining angular and radial degrees are allowed.
+All remaining angular and radial degrees are allowed. The same
+conclusion holds throughout the larger ellipsoid
+\[
+  (x_1,y_1)\in[.172,.201]\times[.166,.196],
+  \qquad
+  \sum_{i=1}^{10}d_i\big((Th)_i-(z_\star)_i\big)^2\le(.1409)^2
+\]
+with the center \(z_\star\) defined below. This ellipsoid contains
+the entire radius \(.058\) ellipsoid.
 
 ## A fresh exact pointwise price
 
@@ -36,22 +44,44 @@ The score and tail enclosures are those of the existing signed
 two-harmonic comparison. They do not use the reported optimum of
 the finite fitting problem.
 
-The new intercept is at most \(.107268490165\).
-At the rational center the complete price is below \(-.00568924\).
-Write this upper price in diagonal coordinates as
+For the refined price, the intercept is at most \(.058722714134\)
+and the complete price at \(h_0\) is below \(-.01327325\).
+Write the upper price in diagonal coordinates as
 \(C+\ell\cdot z+\sum_i d_i z_i^2\), using the certified upper
 coefficients of the angular squares. A displacement \(w=z-Th_0\)
-in the claimed ellipsoid pays a quadratic increment at most \((.0108)^2\).
+in the claimed ellipsoid pays a quadratic increment at most \((.058)^2\).
 The first rectangle supplies the linear inequality
 \[
  - (T^{-1}w)_2 \le (h_0)_2-.166 .
 \]
 Subtract its normal from the price gradient with the
 nonnegative rational multiplier in the input. This reduces the
-gradient's dual \(d\)-norm below \(.491993\).
-A directed Cauchy–Schwarz bound on the residual gradient gives
-a gain upper below \(-.000259\) on the entire intersection of the
-ellipsoid and the first rectangle.
+gradient's dual \(d\)-norm below \(.165652\).
+The directed Cauchy–Schwarz bound on the residual gradient gives
+gain upper below \(-.00030\) on the entire intersection of the
+ellipsoid and the first rectangle. The input also retains the original
+price and its independent radius \(.0108\) proof with the same exact
+center, diagonalizing map and quadratic weights.
+
+## The complete shifted ellipsoid
+
+Write \(D=\operatorname{diag}(d_i)\), \(c=Th_0\),
+\(V=C+\ell\cdot c+c^{\mathsf T}Dc\), and \(n=(T^{-1})_{2,:}\).
+The nonnegative multiplier \(\lambda\) used above gives a price upper
+of \(V+\lambda((h_0)_2-.166)+g\cdot w+w^{\mathsf T}Dw\) with
+\(g=\ell+2Dc+\lambda n^{\mathsf T}\). Complete the square at
+\[
+ z_\star=c-\tfrac12D^{-1}g,\qquad
+ V_\star=V+\lambda((h_0)_2-.166)-\tfrac14g^{\mathsf T}D^{-1}g.
+\]
+The bound at any head in the first rectangle is
+\(V_\star+(Th-z_\star)^{\mathsf T}D(Th-z_\star)\).
+The physical part of \(T^{-1}z_\star\) is approximately
+\((.14386999,.16595047,.17936348,.07160375)\).
+The directed upper for \(V_\star+(.1409)^2\) is below \(-.00028\).
+The distance from \(c\) to \(z_\star\) is below \(.082826\) in
+the \(D\)-norm, and the sum of this bound and .058 is below .1409.
+The triangle inequality gives the claimed containment.
 
 The [clipped .892 comparison](THREE_CELL_D900_RECENTER_0920.md#clipped-left-reserves-for-the-full-first-rectangles)
 has deficit \(.0006994055\) throughout the first rectangle.
@@ -60,7 +90,7 @@ The \(.920\) deficit \(.00023\) gives the strict
 surplus greater than \(4.84\cdot10^{-7}\). The head and the price
 always refer to the same width profile.
 
-## An attained head in the new ellipsoid
+## Attained heads
 
 The second finite width law in the
 [central price-hull record](THREE_CELL_D900_CENTRAL_SHARED_CAPS_0920.md#panel-averaged-residuals-and-the-interlacing-variance)
@@ -68,12 +98,32 @@ has squared distance from \(h_0\) below \(1.29\cdot10^{-8}\) in
 the verified head quadratic. Its physical coordinates are
 approximately \((.17869601,.16600013,.14814087,.12183282)\).
 It lies inside the first rectangle and outside the previous
-lower cap, upper shoulder, and vertical strip. Only its head
-moments enter this membership check. Ordinary interlacing
-preserves the balance and approximates those moments, so
-sufficiently fine ordinary profiles enter the same strict
-neighborhood. The multiplication-row variance in the
-price-hull diagnostic does not enter the new comparison.
+lower cap, upper shoulder, and vertical strip.
+
+The equal mixture of that law and the
+[upper-shoulder law](THREE_CELL_D900_CENTRAL_SHARED_CAPS_0920.md#attained-new-regions)
+has physical head approximately
+\((.17535301,.16606591,.10560488,.17642141)\).
+Its distance from \(h_0\) is strictly between \(.0567\) and \(.0569\)
+for the same quadratic norm. This mixture lies inside the larger
+ellipsoid, outside the original radius \(.0108\), and outside the
+same three physical branches. Both laws satisfy exact ordinary
+balance. On a common radial refinement, mix their width atoms with
+equal weights at each radius. The head is linear in this width law,
+including the sine means evaluated on its separate atoms. Ordinary
+interlacing in survival coordinates preserves balance exactly and
+approximates those ten moments. All the membership inequalities remain
+strict for sufficiently fine ordinary profiles.
+
+Assigning three quarters of the weight to the upper-shoulder law
+gives physical head approximately
+\((.17368150,.16609880,.08433689,.20371570)\).
+Its distance from \(h_0\) is greater than \(.085\), and its
+distance from \(T^{-1}z_\star\) is less than \(.1368\).
+The head lies in the shifted ellipsoid, inside the first rectangle
+and outside the radius \(.058\) ellipsoid and the three physical
+branches. Interlacing realizes this strict enlargement with
+ordinary balanced profiles as above.
 
     OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_central_recentered_price_0920.py
 
@@ -82,18 +132,25 @@ replays the pointwise intercept, ellipsoid and membership checks.
 The optional \(\texttt{--cached-price}\) uses the already enclosed
 intercept and replays the remaining checks.
 
-## Radius test with a jointly fitted whole-ball price
+## Radial refinement during price fitting
 
-A whole-ball minimax fit proposed an excess upper of approximately
-\(-.00150224\) at radius .035. The directed replay of that trial
-instead bounds the excess by \(.00156239\), and the same replayed
-price gives \(.00073589\) at radius .025. When holding the rounded
-price fixed, refining the width mesh from 10 to 40 on the 77 radial
-panels increases the sampled pointwise intercept by about .000715.
-Splitting each radial panel into four at the finer width mesh
-increases it by a further .002233. The remaining distance to the
-directed intercept is .000103, and coefficient rounding and the
-ellipsoid enclosure together account for about \(10^{-8}\) in the
-whole-ball upper. This trial identifies radial resolution of the
-pointwise support during fitting as the largest loss. It leaves the
-larger ellipsoids open.
+A first whole-ball fit at radius .035 gave a sampled upper of
+\(-.00150224\) and directed upper of \(.00156239\). With its rounded
+price fixed, refining the width mesh from 10 to 40 on the original
+77 radial panels increased the sampled intercept by .000715.
+Subdividing each radial panel into four at the finer width mesh
+increased it by .002233. The remaining distance to the directed
+intercept was .000103. Coefficient rounding and the directed ellipsoid
+calculation together contributed about \(10^{-8}\).
+
+The refined fit uses four equal-survival subpanels per original panel
+from the start and width mesh 20. It jointly fits the radial
+displacement, the eighteen angular templates, and the balance and
+head prices. The displacement and templates remain constant on the
+original panels. The fit minimizes a smoothed pointwise maximum
+plus the quadratic template cost and the ellipsoid support term.
+The unsmoothed finite upper for this trial at radius .035 is
+\(-.00658674\). The directed intercept exceeds the sampled intercept
+by less than .000337, and the same exact price gives the radius
+\(.058\) comparison above. The proof uses the complete directed
+pointwise envelope on the width triangle.

@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 17582 claim/source nodes, 14285 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 750; proved: 16758.
+The graph contains 17587 claim/source nodes, 14290 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 750; proved: 16763.
 
 The complete endpoint inventory contains 752 records. Curated topic obligation lists omit 103 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -2294,6 +2294,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | [PIS-THREE-CELL-D900-CENTRAL-FROZEN-TEMPLATE-HULL-OBSTRUCTION-0920](plurality-stability/THREE_CELL_D900_CENTRAL_SHARED_CAPS_0920.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-PAIR-KERNEL-ONE-HOT-OBSTRUCTION-995](plurality-stability/THREE_CELL_PAIR_KERNEL_ONE_HOT_OBSTRUCTION.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-D900-CENTRAL-RECENTERED-HEAD-ELLIPSOID-23-25](plurality-stability/THREE_CELL_D900_CENTRAL_RECENTERED_PRICE_0920.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-D900-CENTRAL-RECENTERED-SHIFTED-ELLIPSOID-23-25](plurality-stability/THREE_CELL_D900_CENTRAL_RECENTERED_PRICE_0920.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-D900-CONDITIONAL-ANGULAR-NORTH-082-23-25](plurality-stability/THREE_CELL_D900_SIGNED_MIDDLE_0920.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-LOCALIZED-FINITE-ANGULAR-VARIANCE-0920-0950-0970](plurality-stability/THREE_CELL_LOCAL_ANGULAR_VARIANCE.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-BOX-SHAPE-SIGNED-ANGULAR-EXTRACTION-995](plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-D900-CENTRAL-LOCAL-VARIANCE-PRICE-23-25](plurality-stability/THREE_CELL_LOCAL_ANGULAR_VARIANCE.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -2833,7 +2838,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 83 routes (5093 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 83 routes (5098 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
