@@ -47,9 +47,13 @@ differences in midpoint coordinates. It integrates the winning
 polynomial by its exponential primitive whenever dominance is
 verified. It splits the other intervals and uses a pointwise
 interval upper bound at the limiting depth. On \([40,\infty)\)
-the bound \(|L_j(t)|\le e^{t/2}\) gives a directed tail once the
-constant balance price is added. No step-width restriction enters
-this verification.
+Cauchy–Schwarz bounds the integral of each absolute polynomial
+price by \(e^{-20}\) times its Laguerre coefficient norm. The sum
+of the coefficient \(\ell^1\) norms bounds the sum of those norms.
+The constant balance contribution is at most
+\(e^{-40}\max_i|\xi_i|\). Thus the bound allows the winning label
+to change anywhere on the tail. The same calculation applies to
+arbitrary measurable widths.
 
 In particular, on all of \(T_0\) the checked bounds imply
 \[

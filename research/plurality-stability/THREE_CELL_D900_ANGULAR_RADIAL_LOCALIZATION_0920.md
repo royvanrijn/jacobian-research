@@ -1151,6 +1151,17 @@ throughout \([.892,.920]\). The signed caps, angular probes and score
 constraints above remain applicable with their own stated hypotheses
 and rates, including where they give larger upper endpoints.
 
+The [first-ray bridge](THREE_CELL_D900_NORTH_POSITIVE_0920.md)
+continues the same direct result to the complete rectangle
+\([.208,.229]\times[.125,.140]\). The
+[eastern link](THREE_CELL_D900_EAST_LINK_0920.md) covers the two
+first-head rectangles \([.230,.273]\times[.153,.196]\) and
+\([.229,.260]\times[.116,.153]\) with every second head and angular
+arrangement on the same correlation band.
+The [intermediate bridge](THREE_CELL_D900_INTERMEDIATE_BRIDGE_0920.md)
+provides the same comparison throughout
+\([.185,.208]\times[.125,.169]\).
+
 The separate first rectangle \([.172,.201]\times[.166,.196]\)
 is [completely covered](THREE_CELL_D900_CENTRAL_PHASE_PRICE_0920.md)
 for every second head and angular realization throughout the band.
@@ -1209,19 +1220,9 @@ give additional direct comparisons through the endpoint for
 the indicated families. Continuous priced width responses
 provide a reduction of the aligned-arc maximization.
 
-On the first rectangle a remaining candidate must satisfy the
-displayed ray and anchor inequalities and evade the listed
-augmented-data restrictions. In particular it lies outside the
-width hulls and their applicable tubes, outside (TT2), and
-outside both (AL27) and (AL28). It has \(G(p)>0\) in (TT1),
-\(G_j(p)-N_j(p)>.0009\) for every two-end trace test (TE1),
-and fails at least one applicable linear moment bound (MC1)
-for each cyclic reference. At rates in the annular winner band
-it must also fail the new oriented score-price test and obey its
-shared first-residue bound (AW2) whenever the radial predicates hold.
-It must satisfy the radial disjunction (AW4), or its consequence (AW5)
-where applicable, throughout the wider annular mean winner band.
-A full continuation still needs to cover this low-ray complement
-and the unclassified feasible first heads, or prove that actual
-right contacts reduce to the covered geometry. The four
-physical head coordinates alone cannot identify the residual domain.
+For unclassified first heads, the [coverage ledger](THREE_CELL_COVERAGE.md)
+gives the applicable direct and maximizing tests with their guards
+and correlation scopes. Completing the direct comparison over this
+complement, or showing actual maximizers fall into the covered
+cases, remains a proof obligation. The regional exclusions in this
+note that use the right-contact slope retain that hypothesis.

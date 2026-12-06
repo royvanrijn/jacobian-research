@@ -55,17 +55,24 @@ def tvalue(q):
     return polynomial(coeff),sum(map(abs,coeff))
 
 
+def label_support_tail(norms, prices):
+    # The label achieving the pointwise maximum may vary over the tail.
+    polynomial = enclose(sum(norms)) * arb(-20).exp()
+    balance = enclose(max(map(abs, prices))) * arb(-40).exp()
+    return (polynomial + balance).upper()
+
+
 def price_poly(v,eta,xi):
     cols=[(-eta[0],v[0]),(Q(0),Q(0)),(eta[1],-v[1])]
     polys=[]
-    bound=arb(0)
+    norms=[]
     for (a,b),c in zip(cols,xi,strict=True):
         values,nm=tvalue((a,b))
         P=list(values)
         P[0]-=c
         polys.append(P)
-        bound=max(bound,(2*enclose(nm)*(-arb(20)).exp()+abs(enclose(c))*(-arb(40)).exp()).upper())
-    return polys,bound
+        norms.append(nm)
+    return polys,label_support_tail(norms,xi)
 
 
 def integral_upper(P):

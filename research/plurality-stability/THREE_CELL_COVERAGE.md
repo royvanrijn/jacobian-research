@@ -48,6 +48,8 @@ complement.
 | All circular masses are \(1/3\) almost everywhere | **Proved.** Circular rearrangement and its strict equality case give the simplex. [Equal-width rigidity](THREE_CELL_D900_EXTERIOR_0892.md#unrestricted-optimality-through-892) |
 | \(y_1\ge.21035\), or the first pair lies in the exact far-corner triangle | **Proved**, for every second head and every angular arrangement. [Binary cap](THREE_CELL_D900_BINARY_CAP.md) · [Complete far corner](THREE_CELL_D900_CORNER_COMPLETE_0920.md) |
 | First pair in \([.208,.229]\times[.106,.140]\) | **Proved**, all second heads and angular arrangements. The lower rectangle uses the positive, negative and high rays. The upper rectangle uses the directed common-head cover and vertex-wise rate join. [Complete first ray](THREE_CELL_D900_ADAPTIVE_PRICE_COVER_0920.md) · [Complete first-ray bridge](THREE_CELL_D900_NORTH_POSITIVE_0920.md) |
+| First pair in \([.185,.208]\times[.125,.169]\) | **Proved**, with every second head and ordinary angular arrangement. The directed overlap with the central and first-ray rectangles controls the full interval and pays the polar value error. [Complete intermediate bridge](THREE_CELL_D900_INTERMEDIATE_BRIDGE_0920.md) |
+| First pair in \([.230,.273]\times[.153,.196]\), or in \([.229,.260]\times[.116,.153]\) | **Proved**, for every second head and ordinary angular arrangement. The directed product covers use prices on the joint head and carry the polar value error at both endpoints. [Complete eastern link](THREE_CELL_D900_EAST_LINK_0920.md) |
 | First pair in \([.201,.233]\times[.125,.166]\) and \(x_2\le0\) | **Proved**, all compatible \(y_2\) and angular arrangements. The positive second ray outside the preceding rectangle still needs a complete direct test. [Extended negative ray](THREE_CELL_D900_NORTH_NEGATIVE_0920.md) |
 | First pair in \([.172,.201]\times[.166,.196]\) | **Proved**, for every second head and every angular arrangement. The vertical, wedge, top and low-sine comparisons and six directed trees exhaust this rectangle. [Complete central first rectangle](THREE_CELL_D900_CENTRAL_PHASE_PRICE_0920.md) |
 | \(y_1\in[.196,.21035]\) | **Proved**, the entire ordered strip with every second head and angular arrangement. Three directed first rectangles cover the feasible range \(y_1/2\le x_1\le.3076\). [Complete upper strip](THREE_CELL_D900_NORTH_ATLAS_0920.md#the-full-upper-strip) |
@@ -96,6 +98,9 @@ cover their stated families throughout those intervals.
 | [Width-aware annular winner](THREE_CELL_D900_TWO_ANNULUS_SWITCH_0920.md#count-the-angular-derivative-on-the-same-widths) | \([.892,.922]\) | WA2 couples the annular occupancies and mean score secant with a derivative budget computed from the actual source widths. All angular realizations of the .79 fixture and its \(10^{-6}\) width neighborhood fail the gate. The sharper universal bound also excludes all angular realizations of the earlier .84 fixture. |
 | [Four-fifths linked collar](THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md#circular-occupancy-with-variable-companions) | \([.892,.922]\) | The centered mixed radii in \((0,.04)\) whose doubled-radius occupancy of the same label is at least .8 cannot have linked logarithmic measure above \(4.77\) in a global maximizer. |
 | [Shared spectral and moment exclusions](THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md) · [AL27–AL28](THREE_CELL_D900_PROFILE_MOMENT_FIBRE_0920.md) | AL27–AL28 on \([.892,.92006]\), other regional intervals in the sources | A right-contact spectrum, with its one-sided derivative condition, in the stated measured joint angular-radial region. |
+| [Finite balanced radial relabeling](THREE_CELL_PURE_RADIAL_RELABELING.md) | \([.892,.944]\) for the explicit two-ring neighborhood | All angular arrangements of balanced width laws at summed radial \(L^1\) distance at most \(10^{-5}\) from the stated family with \(\lambda\in[.04,.08]\). An ordinary balanced competitor improves stability by more than \(5\cdot10^{-5}\). The paired averaged first-order test on those two slices still passes. |
+| [Common-sector replacement of a pure shell](THREE_CELL_PURE_SHELL_SECTOR_REPLACEMENT.md) | \([.892,.944]\) | On any radial set \(H\subset[.5,.7]\) that is pure with equal masses of two labels, the oscillation of the exterior radial score contrast at most \(\nu(H)/4\) suffices to exclude maximality. The result includes every pure tag order and every compatible exterior angle assignment, with a robust summed width \(L^1\) neighborhood of radius \(\nu(H)^2/20\). |
+| [Projected interface multiplicity](THREE_CELL_PROJECTED_INTERFACE_MULTIPLICITY.md) | \(r\ge.90\) with the stated collar guards | FM1–FM7 exclude sufficiently extended thin multiple crossings, including a persistent spectator with changing adjoining labels, for actual planar maximizers. Short or thick lenses and automatic entry into the collar remain open. |
 | [Dilation entry DC5](THREE_CELL_DILATION_CONICAL_ENTRY.md) | \([.90,.91]\) | An actual maximizer with \({\cal A}_b\le2.3\cdot10^{-9}\). No topology assumption. |
 
 Positive upper bounds for relaxed objectives and formal spectra are
@@ -123,8 +128,9 @@ uses one ordinary assignment for energy, slope, integrated winner
 tests and the original physical observations throughout the band.
 Its uniform errors are below \(10^{-6}\) in the deficit and each
 winner test and below \(10^{-4}\) in the slope comparison.
-The complete first ray, its upper bridge, the extended negative ray and the
-full upper strip are strictly excluded on this body. The comparisons pay the \(10^{-6}\) value error on each
+The complete first ray, its upper bridge, the extended negative ray,
+the intermediate bridge, the two eastern rectangles and the full upper strip
+are strictly excluded on this body. The comparisons pay the \(10^{-6}\) value error on each
 exact realized moment vector.
 The finite angular
 sampling comparison (JP6) gives an alternative upper based on
@@ -134,8 +140,8 @@ The unclassified first heads still require a complete upper comparison.
 ## Three missing implications
 
 1. **Cover the unclassified first heads at .920.** The first ray
-   rectangle and its bridge, the central rectangle and the full upper
-   strip have complete direct comparisons. The
+   rectangle and its bridge, the central and eastern rectangles, the
+   intermediate bridge and the full upper strip have complete direct comparisons. The
    larger intermediate rectangle is covered for the negative second ray. On the complement
    in the original ordered support polygon, apply the other proved
    tests with their actual hypotheses. A direct upper on the rest,

@@ -2074,6 +2074,11 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Automatic linear-regret clock through noise length 10^-165 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_CLOCK_165.md) |
 | Unrestricted simplex optimality and uniqueness from 1-10^-330/2 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_CLOCK_165.md) |
 | Shared angular impurity across the quarter-width exception regimes | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LATENT_GROUP_IMPURITY.md) |
+| Direct D900 eastern comparisons through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_EAST_LINK_0920.md) |
+| Direct D900 intermediate bridge through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_INTERMEDIATE_BRIDGE_0920.md) |
+| Projected interface multiplicity of maximizing partitions | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PROJECTED_INTERFACE_MULTIPLICITY.md) |
+| Finite balanced relabeling on nearly pure radial sets | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PURE_RADIAL_RELABELING.md) |
+| Common-rotation sector replacement on a pure radial shell | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PURE_SHELL_SECTOR_REPLACEMENT.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

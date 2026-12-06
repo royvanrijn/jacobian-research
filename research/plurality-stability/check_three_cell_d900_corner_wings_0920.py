@@ -4,7 +4,7 @@ from itertools import product
 from fractions import Fraction as Q
 from pathlib import Path
 
-from flint import arb,ctx
+from flint import ctx
 from check_three_cell_d900_joint_moment_0920 import affine,DATA,complete,directions
 from check_three_cell_radial_angular_price_band import SCALE
 from check_three_cell_radial_angular_price_secants import certify_price
@@ -49,13 +49,14 @@ def support(ell,eta,xi,T,W):
     diff=tuple(x-y for x,y in zip(ell,eta,strict=True))
     row=[(diff[0],diff[2]),(Q(0),Q(0)),(-diff[1],-diff[3])]
     polys=[]
-    tail=arb(0)
+    norms=[]
     for (a,b),c in zip(row,xi,strict=True):
         pp,nm=HEAD.tvalue((a,b))
         poly=list(pp)
         poly[0]-=c
         polys.append(poly)
-        tail=max(tail,(2*enclose(nm)*(-arb(20)).exp()+abs(enclose(c))*(-arb(40)).exp()).upper())
+        norms.append(nm)
+    tail=HEAD.label_support_tail(norms,xi)
     S,near=HEAD.integral_upper(polys)
     constant=max(dot(eta[:2],v)for v in T)+max(dot(eta[2:],v)for v in W)+sum(xi)/3
     return (enclose(constant)+S+tail).upper(),near
