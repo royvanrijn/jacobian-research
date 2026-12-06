@@ -26234,6 +26234,104 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Trimmed angular sectors give exact local nesting between distinct types and a Gaussian exponential bound for equal types with unequal amplitudes. Repeating equimass survival periods controls the conditional distribution of the rare continuum of amplitudes; the bounds integrate the full Mehler kernel.
 
+### PIS-THREE-CELL-D900-CLIPPED-LEFT-RESERVES-0892
+
+[Uniform .892 deficits on the complete central and ray first rectangles](plurality-stability/THREE_CELL_D900_RECENTER_0920.md)
+
+**Exact scope:** The independently aligned-arc deficit at .892 is at least .000126126 on the full stated ray first rectangle and .0006994055 on the central first rectangle for every balanced width profile.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Clip the established .892 atlas to each first rectangle. Replay the five respective recipes from exact raw packets, then maximize each convex price over the clipped vertices.
+
+### PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25
+
+[Sharper fixed-profile join to .920 from piecewise curvature](plurality-stability/THREE_CELL_SCALED_HERMITE_CHORD.md)
+
+**Exact scope:** For any fixed profile covered by the squared-rate comparison over [.892,.920], endpoint deficits at least .000126126 and .000900 imply a normalized deficit greater than 9.24e-6 at every point. The left requirement holds on the full ray first rectangle by directed clipping.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Eight directed slab curvature bounds yield an explicit piecewise quadratic lower bound. Its minimum is verified by exact rational arithmetic. The .920 deficit is a separate hypothesis.
+
+### PIS-THREE-CELL-D900-LOW-AFFINE-PRICE-BRANCH-BAND-23-25
+
+[Low D900 affine-price branch through .920](plurality-stability/THREE_CELL_D900_RANK_LOW_CLASSIFIER_0920.md)
+
+**Exact scope:** Every balanced measurable width profile in the stated Low first and second physical region satisfying the one rational affine classifier has strictly negative aligned-arc gain throughout [.892,.920]. No phase-box restriction is imposed within that half-space.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The 101-leaf exact split cover bounds the complete attainable head support with ordinary balance, both phase means and both centered rank probes. The full intercept and directed squared-rate join replay separately.
+
+### PIS-THREE-CELL-D900-LOW-DISPLACED-PHASE-BOX-BAND-23-25
+
+[Low D900 comparison on a displaced phase box through .920](plurality-stability/THREE_CELL_D900_RANK_LOW_CLASSIFIER_0920.md)
+
+**Exact scope:** Every balanced measurable width profile in the stated Low radial region with its 12 phase coordinates within .055 of the stored displaced center has strictly negative aligned-arc gain throughout [.892,.920]. The affine classifier is unnecessary on this box.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The sharp continuum radial row and centered rank probes determine the directed intercept. Exact outside maximization pays the same-profile chord with a strict right reserve .0036.
+
+### PIS-THREE-CELL-MOVING-ANNULUS-FULL-KERNEL-SATURATION-OBSTRUCTION
+
+[Full angular saturation fails even with Gaussian perimeter convergence](plurality-stability/THREE_CELL_MOVING_ANNULUS_ANGULAR_OBSTRUCTION.md)
+
+**Exact scope:** An explicit family of ordinary balanced planar partitions has Gaussian perimeter tending to the simplex perimeter and stability difference o(sqrt(1-r^2)). No universal positive constant in the stated full-kernel saturated angular lower bound holds on this class.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Five equimass periods on a shrinking annulus control the conditional rare-amplitude density. Exact balance, full von Mises kernels and uniform interface variation estimates give the angular and perimeter conclusions. These are geometric constructions, with no stationarity or tie assumption.
+
+### PIS-THREE-CELL-MOVING-ANNULUS-RADIAL-ESCAPE-COMPARISON
+
+[Radial variance excludes noise-scale annular width defects](plurality-stability/THREE_CELL_MOVING_ANNULUS_ANGULAR_OBSTRUCTION.md)
+
+**Exact scope:** The full independently aligned-arc objective is strictly below the simplex for any nonconstant balanced width profile supported on the physical annulus [1,1+sqrt(1-r^2)] with widths at least 1/4 at r>=.95, or with arbitrary widths at r>=.9999. The small-radius width-energy condition applies to all profiles with widths at least 1/4.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Row escape gives a directed scalar bound on all radial variance on the annulus. The exact angular diagonal is below this bound, using a separate arbitrary-width estimate for the higher-rate claim.
+
+### PIS-THREE-CELL-D900-CENTRAL-PERIMETER-COMPATIBILITY-0920
+
+[An ordinary profile survives the .920 central head and perimeter tests](plurality-stability/THREE_CELL_D900_CENTRAL_PERIMETER_COMPATIBILITY_0920.md)
+
+**Exact scope:** There is a balanced ordinary planar partition in the stated .920 central physical rectangle with Gaussian perimeter below .998441 and first finite-polar sine coordinate above -.318. This excludes a reduction of the entire rectangle by the existing perimeter ceiling and the physical probes alone.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Exact rational widths and consecutively ordered ordinary arcs give balance and shared orientation. Directed incomplete-Gamma integrals, secants and an explicit polar tail certify the perimeter and moment inequalities. Stationarity, contact value and competitive stability are untested by this example.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

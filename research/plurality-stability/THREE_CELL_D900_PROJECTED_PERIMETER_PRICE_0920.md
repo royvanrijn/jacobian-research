@@ -152,3 +152,8 @@ widths in the stated regions.
     OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_projected_perimeter_price_0920.py --case central
 
 [Central physical-rectangle price](three_cell_d900_nonuniform_radial_schedule_central_0920.json)
+
+A [joint feasibility example](THREE_CELL_D900_CENTRAL_PERIMETER_COMPATIBILITY_0920.md)
+places an ordinary partition inside the central physical rectangle and
+below the right-contact perimeter ceiling, with a first sine coordinate
+outside the cited nominal-center angular boxes.

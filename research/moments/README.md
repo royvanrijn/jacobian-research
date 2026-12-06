@@ -1874,6 +1874,13 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Directed D900 comparison with two additional angular probes | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ANGULAR_RADIAL_RANK_ONE.md) |
 | Low D900 physical region with retained first and second phase probes | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ANGULAR_RADIAL_RANK_ONE.md) |
 | Rare radial types defeat a uniform full-kernel saturated angular penalty | Internal result | proved | [Source](../plurality-stability/THREE_CELL_RARE_RADIAL_SATURATION_OBSTRUCTION.md) |
+| Uniform .892 deficits on the complete central and ray first rectangles | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_RECENTER_0920.md) |
+| Sharper fixed-profile join to .920 from piecewise curvature | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SCALED_HERMITE_CHORD.md) |
+| Low D900 affine-price branch through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_RANK_LOW_CLASSIFIER_0920.md) |
+| Low D900 comparison on a displaced phase box through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_RANK_LOW_CLASSIFIER_0920.md) |
+| Full angular saturation fails even with Gaussian perimeter convergence | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MOVING_ANNULUS_ANGULAR_OBSTRUCTION.md) |
+| Radial variance excludes noise-scale annular width defects | Internal result | proved | [Source](../plurality-stability/THREE_CELL_MOVING_ANNULUS_ANGULAR_OBSTRUCTION.md) |
+| An ordinary profile survives the .920 central head and perimeter tests | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_CENTRAL_PERIMETER_COMPATIBILITY_0920.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

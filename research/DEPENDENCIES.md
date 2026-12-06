@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 17536 claim/source nodes, 14239 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 750; proved: 16712.
+The graph contains 17543 claim/source nodes, 14246 implication rules and 138 documented equivalence components. conditional: 33; falsified: 41; open: 750; proved: 16719.
 
 The complete endpoint inventory contains 752 records. Curated topic obligation lists omit 103 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -2248,6 +2248,13 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | [PIS-THREE-CELL-D900-ANGULAR-RANK-ONE-CENTRAL-BAND-23-25](plurality-stability/THREE_CELL_ANGULAR_RADIAL_RANK_ONE.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-D900-ANGULAR-RANK-ONE-LOW-BAND-23-25](plurality-stability/THREE_CELL_ANGULAR_RADIAL_RANK_ONE.md) | proved | partial | none in declared routes |
 | [PIS-THREE-CELL-RARE-RADIAL-FULL-KERNEL-SATURATION-OBSTRUCTION](plurality-stability/THREE_CELL_RARE_RADIAL_SATURATION_OBSTRUCTION.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-D900-CLIPPED-LEFT-RESERVES-0892](plurality-stability/THREE_CELL_D900_RECENTER_0920.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25](plurality-stability/THREE_CELL_SCALED_HERMITE_CHORD.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-D900-LOW-AFFINE-PRICE-BRANCH-BAND-23-25](plurality-stability/THREE_CELL_D900_RANK_LOW_CLASSIFIER_0920.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-D900-LOW-DISPLACED-PHASE-BOX-BAND-23-25](plurality-stability/THREE_CELL_D900_RANK_LOW_CLASSIFIER_0920.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-MOVING-ANNULUS-FULL-KERNEL-SATURATION-OBSTRUCTION](plurality-stability/THREE_CELL_MOVING_ANNULUS_ANGULAR_OBSTRUCTION.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-MOVING-ANNULUS-RADIAL-ESCAPE-COMPARISON](plurality-stability/THREE_CELL_MOVING_ANNULUS_ANGULAR_OBSTRUCTION.md) | proved | partial | none in declared routes |
+| [PIS-THREE-CELL-D900-CENTRAL-PERIMETER-COMPATIBILITY-0920](plurality-stability/THREE_CELL_D900_CENTRAL_PERIMETER_COMPATIBILITY_0920.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -2787,7 +2794,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 83 routes (5047 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 83 routes (5054 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

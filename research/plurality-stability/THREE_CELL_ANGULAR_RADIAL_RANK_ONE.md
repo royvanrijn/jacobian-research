@@ -248,3 +248,7 @@ left strictness. The positive-\(x_2\) low branch outside these
 phase intervals still needs coverage.
 
     OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_angular_rank_one_0920.py --case low
+
+The [affine-price comparison](THREE_CELL_D900_RANK_LOW_CLASSIFIER_0920.md)
+removes the phase-box hypothesis on a specified half-space of the
+same Low region throughout the band.

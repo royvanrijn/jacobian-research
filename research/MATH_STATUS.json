@@ -38428,7 +38428,7 @@
           "scope": "For every balanced planar circular width profile, the second Hermite weight of its centered arc indicators is below 137/500. Subtraction of the capped degree and division by r give a convex aligned-arc centered stability function of r^2. The simplex curvature is below 1009/1000 for the same scaling on [.88,.881], giving sufficient two-endpoint deficit margins on any included slab.",
           "verification_note": "Uses the exact shared radial moment cap and the three-label angular sine-square bound. Directed curvature panels and sufficient chord margins are replayed.",
           "state": "proved",
-          "artifact_hash": "sha256:949905f3fd41a4991c0d0b86074570d01968cf988ce27e19e1a149b7d9bd2127",
+          "artifact_hash": "sha256:1374778243b128bc505a39a5c03d9dd5f2d8d157ab95c467572fe29263dbcd8d",
           "proof_type": "Analytic comparison and directed Arb replay",
           "dependency_coverage": "partial",
           "independent_replay": false,
@@ -41242,6 +41242,191 @@
           "external_review": false,
           "review_status": "internal_only",
           "replay_commands": []
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-CLIPPED-LEFT-RESERVES-0892",
+          "title": "Uniform .892 deficits on the complete central and ray first rectangles",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
+          "scope": "The independently aligned-arc deficit at .892 is at least .000126126 on the full stated ray first rectangle and .0006994055 on the central first rectangle for every balanced width profile.",
+          "verification_note": "Clip the established .892 atlas to each first rectangle. Replay the five respective recipes from exact raw packets, then maximize each convex price over the clipped vertices.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_clipped_left_0892.py",
+          "artifact_hash": "sha256:55cbc5610ad310c596763b8dc0ac5a89781ff0a4b862bb3c666f21bc4d1367d6",
+          "evidence": [
+            "plurality-stability/three_cell_d900_exterior_0892.json.xz",
+            "plurality-stability/check_three_cell_d900_exterior_0892.py",
+            "plurality-stability/check_three_cell_d900_exterior_0890.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_clipped_left_0892.py ray",
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_clipped_left_0892.py low"
+          ],
+          "bounds": [
+            {
+              "quantity": "Simplex aligned-arc deficit at rate .892",
+              "sense": "lower",
+              "expression": "63063/500000000",
+              "domain": "The complete ray first rectangle."
+            },
+            {
+              "quantity": "Simplex aligned-arc deficit at rate .892",
+              "sense": "lower",
+              "expression": "1398811/2000000000",
+              "domain": "The complete central first rectangle."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25",
+          "title": "Sharper fixed-profile join to .920 from piecewise curvature",
+          "canonical_source": "plurality-stability/THREE_CELL_SCALED_HERMITE_CHORD.md",
+          "scope": "For any fixed profile covered by the squared-rate comparison over [.892,.920], endpoint deficits at least .000126126 and .000900 imply a normalized deficit greater than 9.24e-6 at every point. The left requirement holds on the full ray first rectangle by directed clipping.",
+          "verification_note": "Eight directed slab curvature bounds yield an explicit piecewise quadratic lower bound. Its minimum is verified by exact rational arithmetic. The .920 deficit is a separate hypothesis.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_scaled_hermite_chord.py",
+          "artifact_hash": "sha256:1374778243b128bc505a39a5c03d9dd5f2d8d157ab95c467572fe29263dbcd8d",
+          "evidence": [],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_scaled_hermite_chord.py"
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-LOW-AFFINE-PRICE-BRANCH-BAND-23-25",
+          "title": "Low D900 affine-price branch through .920",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_RANK_LOW_CLASSIFIER_0920.md",
+          "scope": "Every balanced measurable width profile in the stated Low first and second physical region satisfying the one rational affine classifier has strictly negative aligned-arc gain throughout [.892,.920]. No phase-box restriction is imposed within that half-space.",
+          "verification_note": "The 101-leaf exact split cover bounds the complete attainable head support with ordinary balance, both phase means and both centered rank probes. The full intercept and directed squared-rate join replay separately.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_rank_low_classifier_0920.py",
+          "artifact_hash": "sha256:a6b8cd7cf4d3f287ef001ba90233130724b5b87056d10a8e8b8e2ad98a2b8d91",
+          "evidence": [
+            "plurality-stability/three_cell_d900_rank_low_classifier_head_0920.json",
+            "plurality-stability/three_cell_d900_rank_low_box_0920.json",
+            "plurality-stability/check_three_cell_d900_angular_rank_one_0920.py",
+            "plurality-stability/check_three_cell_scaled_hermite_chord.py",
+            "plurality-stability/check_three_cell_d900_angular_variance_0920.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_rank_low_classifier_0920.py --full-price"
+          ],
+          "bounds": [
+            {
+              "quantity": "Simplex aligned-arc deficit at rate .920",
+              "sense": "lower",
+              "expression": "71/156250",
+              "domain": "The stated Low radial region on the affine classifier branch."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-LOW-DISPLACED-PHASE-BOX-BAND-23-25",
+          "title": "Low D900 comparison on a displaced phase box through .920",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_RANK_LOW_CLASSIFIER_0920.md",
+          "scope": "Every balanced measurable width profile in the stated Low radial region with its 12 phase coordinates within .055 of the stored displaced center has strictly negative aligned-arc gain throughout [.892,.920]. The affine classifier is unnecessary on this box.",
+          "verification_note": "The sharp continuum radial row and centered rank probes determine the directed intercept. Exact outside maximization pays the same-profile chord with a strict right reserve .0036.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_rank_low_classifier_0920.py",
+          "artifact_hash": "sha256:a6b8cd7cf4d3f287ef001ba90233130724b5b87056d10a8e8b8e2ad98a2b8d91",
+          "evidence": [
+            "plurality-stability/three_cell_d900_rank_low_displaced_box_0920.json",
+            "plurality-stability/check_three_cell_d900_angular_rank_one_0920.py",
+            "plurality-stability/check_three_cell_d900_joint_moment_band.py",
+            "plurality-stability/check_three_cell_d900_angular_variance_0920.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_rank_low_classifier_0920.py --displaced-box --full-price"
+          ],
+          "bounds": [
+            {
+              "quantity": "Simplex aligned-arc deficit at rate .920",
+              "sense": "lower",
+              "expression": "9/2500",
+              "domain": "The stated Low radial region with the displaced 12-dimensional phase box."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-MOVING-ANNULUS-FULL-KERNEL-SATURATION-OBSTRUCTION",
+          "title": "Full angular saturation fails even with Gaussian perimeter convergence",
+          "canonical_source": "plurality-stability/THREE_CELL_MOVING_ANNULUS_ANGULAR_OBSTRUCTION.md",
+          "scope": "An explicit family of ordinary balanced planar partitions has Gaussian perimeter tending to the simplex perimeter and stability difference o(sqrt(1-r^2)). No universal positive constant in the stated full-kernel saturated angular lower bound holds on this class.",
+          "verification_note": "Five equimass periods on a shrinking annulus control the conditional rare-amplitude density. Exact balance, full von Mises kernels and uniform interface variation estimates give the angular and perimeter conclusions. These are geometric constructions, with no stationarity or tie assumption.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": []
+        },
+        {
+          "id": "PIS-THREE-CELL-MOVING-ANNULUS-RADIAL-ESCAPE-COMPARISON",
+          "title": "Radial variance excludes noise-scale annular width defects",
+          "canonical_source": "plurality-stability/THREE_CELL_MOVING_ANNULUS_ANGULAR_OBSTRUCTION.md",
+          "scope": "The full independently aligned-arc objective is strictly below the simplex for any nonconstant balanced width profile supported on the physical annulus [1,1+sqrt(1-r^2)] with widths at least 1/4 at r>=.95, or with arbitrary widths at r>=.9999. The small-radius width-energy condition applies to all profiles with widths at least 1/4.",
+          "verification_note": "Row escape gives a directed scalar bound on all radial variance on the annulus. The exact angular diagonal is below this bound, using a separate arbitrary-width estimate for the higher-rate claim.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": []
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-CENTRAL-PERIMETER-COMPATIBILITY-0920",
+          "title": "An ordinary profile survives the .920 central head and perimeter tests",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_CENTRAL_PERIMETER_COMPATIBILITY_0920.md",
+          "scope": "There is a balanced ordinary planar partition in the stated .920 central physical rectangle with Gaussian perimeter below .998441 and first finite-polar sine coordinate above -.318. This excludes a reduction of the entire rectangle by the existing perimeter ceiling and the physical probes alone.",
+          "verification_note": "Exact rational widths and consecutively ordered ordinary arcs give balance and shared orientation. Directed incomplete-Gamma integrals, secants and an explicit polar tail certify the perimeter and moment inequalities. Stationarity, contact value and competitive stability are untested by this example.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_central_perimeter_compatibility_0920.py",
+          "artifact_hash": "sha256:07be9ed9c533a55bbb8bff7d336b963a71be45c0484c1bb8fc9a59e4c4317573",
+          "evidence": [
+            "plurality-stability/three_cell_d900_central_perimeter_compatibility_profile_0920.json",
+            "plurality-stability/check_three_cell_d900_joint_moment_0920.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_central_perimeter_compatibility_0920.py"
+          ]
         }
       ],
       "open_questions": [
@@ -360594,7 +360779,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SCALED_HERMITE_CHORD.md",
-            "sha256": "7113ca15462c8edf80489549e02046ff4a85283714bf5c75cab1a63c267f37b0",
+            "sha256": "243a982f0342828425e83bdd0620b024eff03dc0aaf39bf7f4aa20d3e0c4d3bd",
             "locator": "Second-degree cap and directed squared-rate chord"
           },
           {
@@ -365989,7 +366174,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SCALED_HERMITE_CHORD.md",
-            "sha256": "7113ca15462c8edf80489549e02046ff4a85283714bf5c75cab1a63c267f37b0",
+            "sha256": "243a982f0342828425e83bdd0620b024eff03dc0aaf39bf7f4aa20d3e0c4d3bd",
             "locator": "Second-degree cap and directed squared-rate chord"
           },
           {
@@ -603499,7 +603684,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SCALED_HERMITE_CHORD.md",
-          "sha256": "7113ca15462c8edf80489549e02046ff4a85283714bf5c75cab1a63c267f37b0",
+          "sha256": "243a982f0342828425e83bdd0620b024eff03dc0aaf39bf7f4aa20d3e0c4d3bd",
           "locator": "Second-degree cap and directed squared-rate chord"
         }
       },
@@ -604687,7 +604872,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "00e51e77bf5bdfc293a10216a9de7c2c042e216febdf497b8408e955b2cf3a50",
+          "sha256": "be4d0039b530f08938823e52c0d40a7df18e7e9e4a1e2bf1022de1ac559ed5a3",
           "locator": "Continuous regional comparison and directed replay"
         }
       },
@@ -604917,7 +605102,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_ANGULAR_RADIAL_RANK_ONE.md",
-          "sha256": "26f08d5cb728aa56f583c8bd8422e5704a952c0fdb2851a73a9a4737e4608290",
+          "sha256": "7a2426801d8e434a02fff4502bfc7df1c4fde23f1cc7c295ee3bc7a87ad93bf8",
           "locator": "RP1–RP4, directed angular Gram and the appended single moment"
         }
       },
@@ -604962,7 +605147,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_PROJECTED_PERIMETER_PRICE_0920.md",
-          "sha256": "cbf217b74ac2fe92e815362ad29ec4c88f26e4da575339b8c22b0bb866764da1",
+          "sha256": "2c660fd244790dd6a0d439973497b4d6e8025a342cd79eb4160a2ad3626ffd15",
           "locator": "WP1–WP2, uniform value-conditioned perimeter ceiling and the directed corrected radial row"
         }
       },
@@ -604978,7 +605163,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_PROJECTED_PERIMETER_PRICE_0920.md",
-          "sha256": "cbf217b74ac2fe92e815362ad29ec4c88f26e4da575339b8c22b0bb866764da1",
+          "sha256": "2c660fd244790dd6a0d439973497b4d6e8025a342cd79eb4160a2ad3626ffd15",
           "locator": "Enlarged central region for actual maximizer widths and its same-profile chord"
         }
       },
@@ -604993,7 +605178,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_PROJECTED_PERIMETER_PRICE_0920.md",
-          "sha256": "cbf217b74ac2fe92e815362ad29ec4c88f26e4da575339b8c22b0bb866764da1",
+          "sha256": "2c660fd244790dd6a0d439973497b4d6e8025a342cd79eb4160a2ad3626ffd15",
           "locator": "WP3 and the five enlarged product regions"
         }
       },
@@ -605008,7 +605193,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_PROJECTED_PERIMETER_PRICE_0920.md",
-          "sha256": "cbf217b74ac2fe92e815362ad29ec4c88f26e4da575339b8c22b0bb866764da1",
+          "sha256": "2c660fd244790dd6a0d439973497b4d6e8025a342cd79eb4160a2ad3626ffd15",
           "locator": "Full central physical rectangle with specified angular means"
         }
       },
@@ -605024,7 +605209,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_ANGULAR_RADIAL_RANK_ONE.md",
-          "sha256": "26f08d5cb728aa56f583c8bd8422e5704a952c0fdb2851a73a9a4737e4608290",
+          "sha256": "7a2426801d8e434a02fff4502bfc7df1c4fde23f1cc7c295ee3bc7a87ad93bf8",
           "locator": "Finite centering and the 16-dimensional central comparison"
         }
       },
@@ -605040,7 +605225,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_ANGULAR_RADIAL_RANK_ONE.md",
-          "sha256": "26f08d5cb728aa56f583c8bd8422e5704a952c0fdb2851a73a9a4737e4608290",
+          "sha256": "7a2426801d8e434a02fff4502bfc7df1c4fde23f1cc7c295ee3bc7a87ad93bf8",
           "locator": "Low physical rectangle with retained phase intervals"
         }
       },
@@ -605055,8 +605240,112 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_RARE_RADIAL_SATURATION_OBSTRUCTION.md",
-          "sha256": "3f509d3bb03d91caec3afab5f3738698ab7094b1ee416c886ec2e6876a5f717c",
+          "sha256": "0648e19fa5b67bbf37e4093f9e34538ab3067e1c99c8aa9f0b7451f5c2099b9e",
           "locator": "RAT1–RAT5, nested actual slices, exact radial averaging and full Gaussian tail"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-CLIPPED-LEFT-RESERVES-0892",
+        "premises": [
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-CLIPPED-LEFT-RESERVES-0892",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
+          "sha256": "be4d0039b530f08938823e52c0d40a7df18e7e9e4a1e2bf1022de1ac559ed5a3",
+          "locator": "Clipped left reserves for the full first rectangles"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25",
+        "premises": [
+          "PIS-THREE-CELL-SQUARED-RATE-HERMITE-CHORD",
+          "PIS-THREE-CELL-D900-CLIPPED-LEFT-RESERVES-0892"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SCALED_HERMITE_CHORD.md",
+          "sha256": "243a982f0342828425e83bdd0620b024eff03dc0aaf39bf7f4aa20d3e0c4d3bd",
+          "locator": "Piecewise curvature on [.892,.920]"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-LOW-AFFINE-PRICE-BRANCH-BAND-23-25",
+        "premises": [
+          "PIS-THREE-CELL-D900-ANGULAR-RANK-ONE-LOW-BAND-23-25",
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250",
+          "PIS-THREE-CELL-SQUARED-RATE-HERMITE-CHORD"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-LOW-AFFINE-PRICE-BRANCH-BAND-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_RANK_LOW_CLASSIFIER_0920.md",
+          "sha256": "3b523f4356a3c2f4227d9f1ebd15ee3d28626be3e7bc4572cb109897c7f90c73",
+          "locator": "Affine branch and directed comparison"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-LOW-DISPLACED-PHASE-BOX-BAND-23-25",
+        "premises": [
+          "PIS-THREE-CELL-D900-ANGULAR-RANK-ONE-LOW-BAND-23-25",
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-LOW-DISPLACED-PHASE-BOX-BAND-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_RANK_LOW_CLASSIFIER_0920.md",
+          "sha256": "3b523f4356a3c2f4227d9f1ebd15ee3d28626be3e7bc4572cb109897c7f90c73",
+          "locator": "The displaced phase box"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-MOVING-ANNULUS-FULL-KERNEL-SATURATION-OBSTRUCTION",
+        "premises": [
+          "PIS-THREE-CELL-RARE-RADIAL-FULL-KERNEL-SATURATION-OBSTRUCTION"
+        ],
+        "conclusion": "PIS-THREE-CELL-MOVING-ANNULUS-FULL-KERNEL-SATURATION-OBSTRUCTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_MOVING_ANNULUS_ANGULAR_OBSTRUCTION.md",
+          "sha256": "478c63e47a537595cee57be5eacb9fd0c1fecc413d6e9fd4e7d5ca68826a5f7d",
+          "locator": "MAR1–MAR4 and the perimeter and noise-disagreement checks"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-MOVING-ANNULUS-RADIAL-ESCAPE-COMPARISON",
+        "premises": [
+          "PIS-THREE-CELL-EXACT-DIAGONAL-VARIANCE"
+        ],
+        "conclusion": "PIS-THREE-CELL-MOVING-ANNULUS-RADIAL-ESCAPE-COMPARISON",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_MOVING_ANNULUS_ANGULAR_OBSTRUCTION.md",
+          "sha256": "478c63e47a537595cee57be5eacb9fd0c1fecc413d6e9fd4e7d5ca68826a5f7d",
+          "locator": "MAR5 and the two support tests from the radial row"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-CENTRAL-PERIMETER-COMPATIBILITY-0920",
+        "premises": [
+          "PIS-THREE-CELL-GLOBAL-FLUX-MATRIX",
+          "PIS-THREE-CELL-ANGULAR-RADIAL-RANK-ONE-VARIANCE",
+          "PIS-THREE-CELL-D900-PERIMETER-ENLARGED-JOINT-REGION-BAND-23-25"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-CENTRAL-PERIMETER-COMPATIBILITY-0920",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_CENTRAL_PERIMETER_COMPATIBILITY_0920.md",
+          "sha256": "9be1241b63a73691969e54fcc6a1eeb0a82ad914146328cda31ecb648df38bc1",
+          "locator": "Exact balanced partition and phase diagnostic"
         }
       }
     ],
@@ -972857,7 +973146,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_SCALED_HERMITE_CHORD.md",
-          "sha256": "7113ca15462c8edf80489549e02046ff4a85283714bf5c75cab1a63c267f37b0",
+          "sha256": "243a982f0342828425e83bdd0620b024eff03dc0aaf39bf7f4aa20d3e0c4d3bd",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-SQUARED-RATE-HERMITE-CHORD"
@@ -972875,7 +973164,7 @@
         },
         {
           "path": "plurality-stability/check_three_cell_scaled_hermite_chord.py",
-          "sha256": "949905f3fd41a4991c0d0b86074570d01968cf988ce27e19e1a149b7d9bd2127",
+          "sha256": "1374778243b128bc505a39a5c03d9dd5f2d8d157ab95c467572fe29263dbcd8d",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-SQUARED-RATE-HERMITE-CHORD"
@@ -976010,7 +976299,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_D900_RECENTER_0920.md",
-          "sha256": "00e51e77bf5bdfc293a10216a9de7c2c042e216febdf497b8408e955b2cf3a50",
+          "sha256": "be4d0039b530f08938823e52c0d40a7df18e7e9e4a1e2bf1022de1ac559ed5a3",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-D900-RECENTERED-RAY-BALANCED-BAND-23-25"
@@ -976464,7 +976753,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_ANGULAR_RADIAL_RANK_ONE.md",
-          "sha256": "26f08d5cb728aa56f583c8bd8422e5704a952c0fdb2851a73a9a4737e4608290",
+          "sha256": "7a2426801d8e434a02fff4502bfc7df1c4fde23f1cc7c295ee3bc7a87ad93bf8",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-ANGULAR-RADIAL-RANK-ONE-VARIANCE"
@@ -976499,7 +976788,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_D900_PROJECTED_PERIMETER_PRICE_0920.md",
-          "sha256": "cbf217b74ac2fe92e815362ad29ec4c88f26e4da575339b8c22b0bb866764da1",
+          "sha256": "2c660fd244790dd6a0d439973497b4d6e8025a342cd79eb4160a2ad3626ffd15",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-D900-PROJECTED-PERIMETER-PRICE-23-25",
@@ -976703,7 +976992,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_RARE_RADIAL_SATURATION_OBSTRUCTION.md",
-          "sha256": "3f509d3bb03d91caec3afab5f3738698ab7094b1ee416c886ec2e6876a5f717c",
+          "sha256": "0648e19fa5b67bbf37e4093f9e34538ab3067e1c99c8aa9f0b7451f5c2099b9e",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-RARE-RADIAL-FULL-KERNEL-SATURATION-OBSTRUCTION"
@@ -976836,6 +977125,176 @@
           ],
           "statements": [],
           "explanation": "Finite centering and the 16-dimensional central comparison"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_D900_CENTRAL_PERIMETER_COMPATIBILITY_0920.md",
+          "sha256": "9be1241b63a73691969e54fcc6a1eeb0a82ad914146328cda31ecb648df38bc1",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-D900-CENTRAL-PERIMETER-COMPATIBILITY-0920"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-GLOBAL-FLUX-MATRIX",
+            "PIS-THREE-CELL-ANGULAR-RADIAL-RANK-ONE-VARIANCE",
+            "PIS-THREE-CELL-D900-PERIMETER-ENLARGED-JOINT-REGION-BAND-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Exact balanced partition and phase diagnostic"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_D900_RANK_LOW_CLASSIFIER_0920.md",
+          "sha256": "3b523f4356a3c2f4227d9f1ebd15ee3d28626be3e7bc4572cb109897c7f90c73",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-D900-LOW-AFFINE-PRICE-BRANCH-BAND-23-25",
+            "PIS-THREE-CELL-D900-LOW-DISPLACED-PHASE-BOX-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-ANGULAR-RANK-ONE-LOW-BAND-23-25",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250",
+            "PIS-THREE-CELL-SQUARED-RATE-HERMITE-CHORD"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Affine branch and directed comparison"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_MOVING_ANNULUS_ANGULAR_OBSTRUCTION.md",
+          "sha256": "478c63e47a537595cee57be5eacb9fd0c1fecc413d6e9fd4e7d5ca68826a5f7d",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-MOVING-ANNULUS-FULL-KERNEL-SATURATION-OBSTRUCTION",
+            "PIS-THREE-CELL-MOVING-ANNULUS-RADIAL-ESCAPE-COMPARISON"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-RARE-RADIAL-FULL-KERNEL-SATURATION-OBSTRUCTION",
+            "PIS-THREE-CELL-EXACT-DIAGONAL-VARIANCE"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "MAR1–MAR4 and the perimeter and noise-disagreement checks"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_central_perimeter_compatibility_0920.py",
+          "sha256": "07be9ed9c533a55bbb8bff7d336b963a71be45c0484c1bb8fc9a59e4c4317573",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-CENTRAL-PERIMETER-COMPATIBILITY-0920"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-GLOBAL-FLUX-MATRIX",
+            "PIS-THREE-CELL-ANGULAR-RADIAL-RANK-ONE-VARIANCE",
+            "PIS-THREE-CELL-D900-PERIMETER-ENLARGED-JOINT-REGION-BAND-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Exact balanced partition and phase diagnostic"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_clipped_left_0892.py",
+          "sha256": "55cbc5610ad310c596763b8dc0ac5a89781ff0a4b862bb3c666f21bc4d1367d6",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-CLIPPED-LEFT-RESERVES-0892"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Clipped left reserves for the full first rectangles"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_rank_low_classifier_0920.py",
+          "sha256": "a6b8cd7cf4d3f287ef001ba90233130724b5b87056d10a8e8b8e2ad98a2b8d91",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-LOW-AFFINE-PRICE-BRANCH-BAND-23-25",
+            "PIS-THREE-CELL-D900-LOW-DISPLACED-PHASE-BOX-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-ANGULAR-RANK-ONE-LOW-BAND-23-25",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250",
+            "PIS-THREE-CELL-SQUARED-RATE-HERMITE-CHORD"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Affine branch and directed comparison"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_central_perimeter_compatibility_profile_0920.json",
+          "sha256": "9503bfe53f91dccefc5a18ccd5b031ddac24754e33308906dec7db88561f77d6",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-CENTRAL-PERIMETER-COMPATIBILITY-0920"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-GLOBAL-FLUX-MATRIX",
+            "PIS-THREE-CELL-ANGULAR-RADIAL-RANK-ONE-VARIANCE",
+            "PIS-THREE-CELL-D900-PERIMETER-ENLARGED-JOINT-REGION-BAND-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Exact balanced partition and phase diagnostic"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_rank_low_classifier_head_0920.json",
+          "sha256": "15d9ae85865671ff385a32cf4e6be7fd6b028b3fdae58833b7b8c32b532861c3",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-LOW-AFFINE-PRICE-BRANCH-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-ANGULAR-RANK-ONE-LOW-BAND-23-25",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250",
+            "PIS-THREE-CELL-SQUARED-RATE-HERMITE-CHORD"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Affine branch and directed comparison"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_rank_low_displaced_box_0920.json",
+          "sha256": "60ebac28b0867e21125b8d1c8c8d6ca99f11254171cfe73b116a875791a79d3c",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-LOW-DISPLACED-PHASE-BOX-BAND-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-ANGULAR-RANK-ONE-LOW-BAND-23-25",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-223-250"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "The displaced phase box"
         }
       ]
     },

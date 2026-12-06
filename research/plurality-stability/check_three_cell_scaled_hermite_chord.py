@@ -62,6 +62,41 @@ def verify_scaled_chord(left, right, left_margin, right_margin, cap=CURVATURE):
     return (paid - charge).lower()
 
 
+def verify_piecewise_scaled_chord(rates, caps, left_margin, right_margin, panels=512):
+    """Integrate the verified curvature majorant in the r-squared coordinate."""
+    assert len(rates)==len(caps)+1 and all(cap>0 for cap in caps)
+    assert 0<rates[0]<rates[-1]<1 and left_margin>=0 and right_margin>=0
+    left,right=rates[0],rates[-1]
+    knots=tuple(r*r-left*left for r in rates)
+    end=knots[-1]
+    integrated=Fraction(0)
+    for x,y,r,s,cap in zip(knots[:-1],knots[1:],rates[:-1],rates[1:],caps,strict=True):
+        assert x<y
+        verify_curvature(r,s,cap,panels)
+        integrated+=cap*((end-x)**2-(end-y)**2)/2
+
+    value=left_margin/left
+    target=right_margin/right
+    slope=(target-value-integrated)/end
+    lower=value
+    for x,y,cap in zip(knots[:-1],knots[1:],caps,strict=True):
+        width=y-x
+        minimizer=min(width,max(Fraction(0),-slope/cap))
+        lower=min(lower,value+slope*minimizer+cap*minimizer**2/2)
+        value+=slope*width+cap*width**2/2
+        slope+=cap*width
+    assert value==target
+    assert lower>0,lower
+    return lower
+
+
+def verify_d900_piecewise_chord(left_margin,right_margin):
+    rates=tuple(Fraction(".892")+i*Fraction(".0035") for i in range(9))
+    caps=tuple(map(Fraction,("1.209","1.269","1.334","1.406","1.485","1.572","1.669","1.777")))
+    verify_quadratic_cap()
+    return verify_piecewise_scaled_chord(rates,caps,left_margin,right_margin)
+
+
 def main():
     ctx.prec = 100
     print("Uniform second-degree cap:", verify_quadratic_cap())
@@ -76,6 +111,10 @@ def main():
     ):
         surplus = verify_scaled_chord(left, Fraction(end), left_margin, Fraction(right_margin))
         print("Conditional join at", end, "requires margin", right_margin, "and pays surplus", surplus)
+
+    surplus=verify_d900_piecewise_chord(Fraction(".000126126"),Fraction(".000900"))
+    assert surplus>Fraction(".00000924")
+    print("D900 piecewise chord minimum",float(surplus),flush=True)
 
 
 if __name__ == "__main__":

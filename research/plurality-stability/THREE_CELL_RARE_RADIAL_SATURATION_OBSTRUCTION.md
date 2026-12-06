@@ -212,3 +212,7 @@ which are unlike the high-rate rare rapid alternations above.
     OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/experiment_three_cell_trimmed_width_source.py
 
 [Floating-point replay](experiment_three_cell_trimmed_width_source.py)
+
+[A shrinking annulus with five periods](THREE_CELL_MOVING_ANNULUS_ANGULAR_OBSTRUCTION.md)
+extends the obstruction to ordinary partitions with perimeter convergence
+and simultaneously quantifies the radial variance that excludes this branch.

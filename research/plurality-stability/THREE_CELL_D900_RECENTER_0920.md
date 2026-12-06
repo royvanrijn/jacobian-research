@@ -157,3 +157,25 @@ From the canonical WSL checkout, with both BLAS thread counts set to one:
 The checker reads the two adjacent rational price and support inputs.
 The finite pressure experiments describe how the multipliers were chosen.
 Their optimization and sampled integrals play no role in the directed result.
+
+## Clipped left reserves for the full first rectangles
+
+Intersect the complete ordered .892 exterior triangles with
+each of the two first rectangles. Neither rectangle intersects
+any .892 inner leaf. The ray rectangle meets 23 exterior leaves
+and the central rectangle meets 11. Recompute just the raw price
+packets needed by those leaves and apply the original directed
+mixture formulas. The resulting price for each clipped polygon
+is convex. Its maximum is consequently bounded by evaluating
+the vertices of that polygon. The strict lower reserves at .892
+are respectively \(.000126126\) and \(.0006994055\), with no
+further condition on the higher moments.
+
+The [piecewise squared-rate chord](THREE_CELL_SCALED_HERMITE_CHORD.md#piecewise-curvature-on-892920)
+then needs only a right deficit of \(.000900\) for the ray
+rectangle. With that deficit, the normalized deficit would stay
+above \(9.24\cdot10^{-6}\) throughout the band. The two
+endpoints must bound the same width profile.
+
+    .venv/bin/python -B research/plurality-stability/check_three_cell_d900_clipped_left_0892.py ray
+    .venv/bin/python -B research/plurality-stability/check_three_cell_d900_clipped_left_0892.py low

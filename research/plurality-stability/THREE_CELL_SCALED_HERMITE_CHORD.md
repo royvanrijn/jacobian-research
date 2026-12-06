@@ -92,3 +92,41 @@ comparison. The fixed moment inner comparison through
 · [Directed chord and reserve checks](check_three_cell_scaled_hermite_chord.py)
 
     .venv/bin/python -B research/plurality-stability/check_three_cell_scaled_hermite_chord.py
+
+## Piecewise curvature on [.892,.920]
+
+The squared-rate chord can use an increasing piecewise curvature
+majorant instead of its maximum. Keep \(F(s)=D_{\sqrt{s}}/\sqrt{s}\)
+and write \(x=s-\ell^2\), \(L=u^2-\ell^2\).
+If \(F''(\ell^2+x)\le K(x)\), let
+\[
+ q(x)=\int_0^x(x-y)K(y)\,dy .
+\]
+Then \(F-q\) is concave, so endpoint deficits \(A\) and \(B\)
+imply
+\[
+ F(\ell^2+x)\ge
+ \frac A\ell+\frac{x}{L}
+       \left(\frac Bu-\frac A\ell-q(L)\right)+q(x).
+\]
+For a constant \(K\) on each slab the lower bound is quadratic
+on each squared-rate slab. Its minimum occurs at an endpoint
+or the root of its affine derivative. The checker verifies each
+curvature upper by Arb interval arithmetic and takes this
+minimum in exact rational arithmetic.
+
+For the eight consecutive rate slabs of width \(.0035\) starting
+at \(.892\), the verified curvature uppers are
+\[
+ 1.209,\quad1.269,\quad1.334,\quad1.406,\quad
+ 1.485,\quad1.572,\quad1.669,\quad1.777.
+\]
+A profile with endpoint deficits at least \(.000126126\) at
+\(.892\) and \(.000900\) at \(.920\) therefore has normalized
+deficit greater than \(9.24\cdot10^{-6}\) on the whole band.
+With the uniform upper \(9/5\) and the same left deficit, the
+standard chord would require a right deficit greater than
+\(.0012083\). Both calculations use the same second-degree
+bound and hold for fixed profiles with nonnegative Hermite
+coefficients as above. The right deficit still requires a
+separate endpoint certificate.
