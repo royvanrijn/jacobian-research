@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2108 cited resources; 627 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2109 cited resources; 627 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-253 scoped comparisons name 604 DAG nodes, including 187 of 6110 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+253 scoped comparisons name 604 DAG nodes, including 187 of 6114 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -937,6 +937,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [External reference: https://www.sciencedirect.com/science/article/pii/S0021869317300649](https://www.sciencedirect.com/science/article/pii/S0021869317300649) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Extremal problems in discrete geometry](https://trotter.math.gatech.edu/papers/38.pdf) | paper | source_read | [arithmetic/sources/szemeredi-trotter-extremal-problems-1983.pdf](arithmetic/sources/szemeredi-trotter-extremal-problems-1983.pdf) :: Theorem 1 | 3 uses; ARITH-ABC-BALANCED-ALL-PROFILE-PRIMITIVE-AFFINE-SECANT-PAIR-INEQUALITY, ARITH-ABC-BOUNDED-DEGREE-MIXED-FACTORS-FRESH-RADICAL-COST, ARITH-ABC-PACKET-CELL-PRIMITIVE-SECANT-RADICAL-FLOOR, EXT-ABC-SZEMEREDI-TROTTER-POINT-LINE-INCIDENCE |
 | [Extremizers of the Expected Missing Mass under an Entropy Constraint](https://github.com/long-mathematics/entropy-constrained-missing-mass/tree/cfc6f0e70596b36c2309cccbb931a1c84f63ad7f) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; GAP-ARITH-RANDOM-PRIME-CRITICAL-EMPIRICAL-INTENSITY, GAP-ARITH-RANDOM-PRIME-CRITICAL-SUPPORT-OVERLAP |
+| [Facets of the k-partition polytope](https://doi.org/10.1016/0166-218X(93)E0175-X) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; PIS-THREE-CELL-PAIR-KERNEL-ONE-HOT-OBSTRUCTION-995 |
 | [Factorial Moments in Two Variables: Exact Leaf Transport and Trace Orthogonality](https://hexagonmath.org/2611.00813v1) | paper | source_read | [factorial/image-rigidity/sources/long-fc2-hexagon-v1.tex](factorial/image-rigidity/sources/long-fc2-hexagon-v1.tex) :: Exact deposited TeX; Theorem 1.1, Corollaries 1.3–1.4 and Section 6; [factorial/image-rigidity/sources/long-fc2-readme.md](factorial/image-rigidity/sources/long-fc2-readme.md) :: Retained primary source; exact use and review scope in source_ledger.json; [factorial/image-rigidity/sources/long-fc2.tex](factorial/image-rigidity/sources/long-fc2.tex) :: Retained primary source; exact use and review scope in source_ledger.json | 7 uses; FACTORIAL-BINARY-PRIME-POWER-AXIS-ACTUAL-SUPPORT-WINDOWS, FACTORIAL-FC2, FACTORIAL-FC2-EVENTUAL-RADICAL, FACTORIAL-FC2-FLAT, FACTORIAL-FC2-FLAT-AFFINE, FACTORIAL-FC2-NONFLAT, FACTORIAL-FC2-PRODUCT-EXPONENTIAL-INTEGRAL, FACTORIAL-MULTIVARIATE-INHOMOGENEOUS-UNIFORM-ZERO-WINDOW-PROPAGATION, FACTORIAL-MULTIVARIATE-UNIQUE-TOP-MONOMIAL-TAIL |
 | [Factoring into coprimes in essentially linear time](https://doi.org/10.1016/j.jalgor.2004.04.009) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-GCD-FREE-NEWTON-RESIDUAL-SIEVE |
 | Faisceaux pervers | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |

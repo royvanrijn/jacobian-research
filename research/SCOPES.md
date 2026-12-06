@@ -26808,6 +26808,62 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Select two nearby box kernels by layer-cake averaging of the positive full kernel. A one-dimensional coarea argument gives a single interval per label and the cross cuts align the slices. The resulting winner argument fixes the intervals exactly. The checker verifies the exact balanced high-concentration example.
 
+### PIS-THREE-CELL-D900-CONDITIONED-SIGNED-ADJACENT-CAPS-23-25
+
+[Complete adjacent signed D900 caps through .920](plurality-stability/THREE_CELL_D900_SIGNED_MIDDLE_0920.md)
+
+**Exact scope:** In the inherited positive-low D900 ray, strict suboptimality holds on [.892,.920] for every head in [.208,.229] times [.114,.125] with s>=.083, and every head in [.208,.229] times [.106,.114] with s>=.087. The new proof covers .083<=s<=.086 in the north and .087<=s<=.096 in the south. The inherited angular cap and far cap supply the larger axial ranges.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use the same 213 directed support planes and transport their nonnegative dual prices to the amended physical caps. Cover the northern slab by two exact angular halfspaces. In the south fit the three affine bounds in the common support optimization and reconstruct their intercepts using rational vertex walks. Directed gains and same-profile chords are checked on all three pieces.
+
+### PIS-THREE-CELL-D900-CENTRAL-COMPLETE-VERTICAL-STRIP-23-25
+
+[Complete vertical strip in the central D900 rectangle](plurality-stability/THREE_CELL_D900_CENTRAL_SHARED_CAPS_0920.md)
+
+**Exact scope:** Throughout [.892,.920], every balanced width profile with first head in [.172,.201] times [.166,.196] and 0<=x2<=.019, y2<=.255 for its second head is strictly suboptimal, with all angular heads included. The existing west and top comparisons join the strip to cover all feasible y2 at x2<=.019.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The common residual Gram and shared continuum support close all 165 proof nodes. A strictly attained balanced width law lies inside the added region and outside the previous lower and upper caps.
+
+### PIS-THREE-CELL-D900-CENTRAL-FROZEN-TEMPLATE-HULL-OBSTRUCTION-0920
+
+[Attained obstruction to the full oriented central price hull](plurality-stability/THREE_CELL_D900_CENTRAL_SHARED_CAPS_0920.md)
+
+**Exact scope:** At .920 there is an exactly balanced law in the central middle rectangle for which every convex blend of all 18 oriented west, top and upper-cap prices exceeds .01938, including the complete common-residual Gram discount. The aligned excess of the ordinary interlacing limit is below -.07. A second balanced finite law has all restored prices above .00884 for panel-averaged fields. Its ordinary interlacing has additional radial and angular multiplication-row debits of approximately .09190 and .08274, respectively.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** A rational simplex tangent gives the uniform price lower bound at an attained head. Directed finite polar sums enclose the aligned gain with an explicit positive tail, and the same law has radial residual exceeding .0214 relative to each active template. For the second law the oriented prices with residuals on panel averages obey the blend cancellation identity. Direct row integrals quantify the missing variances under ordinary interlacing.
+
+### PIS-THREE-CELL-PAIR-KERNEL-ONE-HOT-OBSTRUCTION-995
+
+[Five-point consistency separates a balanced metric and Gram relaxation](plurality-stability/THREE_CELL_PAIR_KERNEL_ONE_HOT_OBSTRUCTION.md)
+
+**Exact scope:** At .995 the 158-annulus aligned arc profile yields a rotationally averaged kernel with Gaussian agreement exceeding the simplex by 7.52277205616e-5 while satisfying balance, PSD, all finite cut-cone inequalities, and all three-label clique and two-subset partition inequalities. A valid five-point shared-coloring inequality is violated with margin 1/8. The integrated inequality gives angular loss greater than 4.6e-15 for every ordinary realization of that profile.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The rotation average of three Bernoulli Gram kernels produces a fractional cut-cone metric and obeys the integer clique counts. A pointwise at-most-three-label argument proves the five-point constraint. Positive angular box deficits and exact radial pool quadrature yield the directed integrated debit.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

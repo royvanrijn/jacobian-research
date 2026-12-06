@@ -42317,7 +42317,7 @@
           "verification_note": "Retain the complete angular complement in one common residual tangent. Recheck all 213 joint supports and all vertices of the three exact angular polytopes. Two successive necessary affine gain conditions narrow the radial intervals for the third directed comparison, and the same-profile chord pays the full correlation band.",
           "state": "proved",
           "checker": "plurality-stability/check_three_cell_d900_signed_middle_0920.py",
-          "artifact_hash": "sha256:b9cb19dac5c8de12488e0ca76d82d6aed7fd446b184da17571e1b5a48fb05e8c",
+          "artifact_hash": "sha256:b7a7073b6472fee5a134959292367aba88b3d42c6b4a9c1601225967102a508e",
           "evidence": [
             "plurality-stability/three_cell_d900_signed_middle_0920.json.xz",
             "plurality-stability/three_cell_d900_middle_signed_roof_proposal_0920.json.xz",
@@ -42351,7 +42351,7 @@
           "verification_note": "Extract the unconditional affine support planes from both earlier complete trees. Retain the shared residual Gram when blending prices, then replay all rational contractions, directed width supports and terminal leaves in both new trees. Two exact balanced laws attain the additional regions.",
           "state": "proved",
           "checker": "plurality-stability/check_three_cell_d900_central_shared_caps_0920.py",
-          "artifact_hash": "sha256:a964a2925cf1c8077abde3fed12869e46a25142effe08a8ce9d69fe119a0e88b",
+          "artifact_hash": "sha256:e9c5520606c8e0cd144b0796834e4115d2a5772d93257db11d00102d40335316",
           "evidence": [
             "plurality-stability/three_cell_d900_central_shared_caps_0920.json.xz",
             "plurality-stability/check_three_cell_d900_two_phase_west_head_0920.py",
@@ -42388,6 +42388,133 @@
           "review_status": "internal_only",
           "replay_commands": [
             "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_angular_box_cut_rigidity.py"
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-CONDITIONED-SIGNED-ADJACENT-CAPS-23-25",
+          "title": "Complete adjacent signed D900 caps through .920",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_SIGNED_MIDDLE_0920.md",
+          "scope": "In the inherited positive-low D900 ray, strict suboptimality holds on [.892,.920] for every head in [.208,.229] times [.114,.125] with s>=.083, and every head in [.208,.229] times [.106,.114] with s>=.087. The new proof covers .083<=s<=.086 in the north and .087<=s<=.096 in the south. The inherited angular cap and far cap supply the larger axial ranges.",
+          "verification_note": "Use the same 213 directed support planes and transport their nonnegative dual prices to the amended physical caps. Cover the northern slab by two exact angular halfspaces. In the south fit the three affine bounds in the common support optimization and reconstruct their intercepts using rational vertex walks. Directed gains and same-profile chords are checked on all three pieces.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_signed_middle_0920.py",
+          "artifact_hash": "sha256:b7a7073b6472fee5a134959292367aba88b3d42c6b4a9c1601225967102a508e",
+          "evidence": [
+            "plurality-stability/three_cell_d900_signed_middle_extensions_0920.json.xz",
+            "plurality-stability/three_cell_d900_signed_middle_0920.json.xz",
+            "plurality-stability/three_cell_d900_middle_signed_roof_proposal_0920.json.xz",
+            "plurality-stability/three_cell_d900_far_southern_cap_0920.json.xz",
+            "plurality-stability/check_three_cell_d900_joint_observer_support.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_signed_middle_0920.py --extensions --full-price"
+          ],
+          "bounds": [
+            {
+              "quantity": "Gain upper at .920 on the extended north axial slab",
+              "sense": "upper",
+              "expression": "-52/125000",
+              "domain": "Inherited positive-low D900 ray, [.208,.229] times [.114,.125], .083<=s<=.086."
+            },
+            {
+              "quantity": "Gain upper at .920 on the new south axial slab",
+              "sense": "upper",
+              "expression": "-71/500000",
+              "domain": "Inherited positive-low D900 ray, [.208,.229] times [.106,.114], .087<=s<=.096."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-CENTRAL-COMPLETE-VERTICAL-STRIP-23-25",
+          "title": "Complete vertical strip in the central D900 rectangle",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_CENTRAL_SHARED_CAPS_0920.md",
+          "scope": "Throughout [.892,.920], every balanced width profile with first head in [.172,.201] times [.166,.196] and 0<=x2<=.019, y2<=.255 for its second head is strictly suboptimal, with all angular heads included. The existing west and top comparisons join the strip to cover all feasible y2 at x2<=.019.",
+          "verification_note": "The common residual Gram and shared continuum support close all 165 proof nodes. A strictly attained balanced width law lies inside the added region and outside the previous lower and upper caps.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_central_shared_caps_0920.py",
+          "artifact_hash": "sha256:e9c5520606c8e0cd144b0796834e4115d2a5772d93257db11d00102d40335316",
+          "evidence": [
+            "plurality-stability/three_cell_d900_central_shared_caps_0920.json.xz",
+            "plurality-stability/check_three_cell_d900_two_phase_west_head_0920.py"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_central_shared_caps_0920.py --full-bank --full-gram"
+          ],
+          "bounds": [
+            {
+              "quantity": "Gain upper at .920 in the central vertical strip",
+              "sense": "upper",
+              "expression": "-23/100000",
+              "domain": "First physical rectangle [.172,.201] times [.166,.196], 0<=x2<=.019 and y2<=.255."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-CENTRAL-FROZEN-TEMPLATE-HULL-OBSTRUCTION-0920",
+          "title": "Attained obstruction to the full oriented central price hull",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_CENTRAL_SHARED_CAPS_0920.md",
+          "scope": "At .920 there is an exactly balanced law in the central middle rectangle for which every convex blend of all 18 oriented west, top and upper-cap prices exceeds .01938, including the complete common-residual Gram discount. The aligned excess of the ordinary interlacing limit is below -.07. A second balanced finite law has all restored prices above .00884 for panel-averaged fields. Its ordinary interlacing has additional radial and angular multiplication-row debits of approximately .09190 and .08274, respectively.",
+          "verification_note": "A rational simplex tangent gives the uniform price lower bound at an attained head. Directed finite polar sums enclose the aligned gain with an explicit positive tail, and the same law has radial residual exceeding .0214 relative to each active template. For the second law the oriented prices with residuals on panel averages obey the blend cancellation identity. Direct row integrals quantify the missing variances under ordinary interlacing.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_d900_central_template_hull_0920.py",
+          "artifact_hash": "sha256:42ef34ab1a6d8099551837367506bf4f3e62ae6cd2a4a5428e235cc1a7b97ae4",
+          "evidence": [
+            "plurality-stability/three_cell_d900_central_template_hull_0920.json",
+            "plurality-stability/three_cell_d900_two_phase_west_price_0920.json",
+            "plurality-stability/three_cell_d900_two_phase_top_price_0920.json",
+            "plurality-stability/three_cell_d900_two_phase_apex_price_0920.json"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_central_template_hull_0920.py"
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-PAIR-KERNEL-ONE-HOT-OBSTRUCTION-995",
+          "title": "Five-point consistency separates a balanced metric and Gram relaxation",
+          "canonical_source": "plurality-stability/THREE_CELL_PAIR_KERNEL_ONE_HOT_OBSTRUCTION.md",
+          "scope": "At .995 the 158-annulus aligned arc profile yields a rotationally averaged kernel with Gaussian agreement exceeding the simplex by 7.52277205616e-5 while satisfying balance, PSD, all finite cut-cone inequalities, and all three-label clique and two-subset partition inequalities. A valid five-point shared-coloring inequality is violated with margin 1/8. The integrated inequality gives angular loss greater than 4.6e-15 for every ordinary realization of that profile.",
+          "verification_note": "The rotation average of three Bernoulli Gram kernels produces a fractional cut-cone metric and obeys the integer clique counts. A pointwise at-most-three-label argument proves the five-point constraint. Positive angular box deficits and exact radial pool quadrature yield the directed integrated debit.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_one_hot_box_penalty_995.py",
+          "artifact_hash": "sha256:86657fde9480ce572dd6f7471778866ba60ec5201411d6d9a6cdd63823ef4be3",
+          "evidence": [
+            "plurality-stability/check_three_cell_signed_two_mode_no_go_995.py",
+            "plurality-stability/three_cell_signed_two_mode_no_go_995.json"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_one_hot_box_penalty_995.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "Angular loss on the .995 one-hot width fixture",
+              "sense": "lower",
+              "expression": "23/5000000000000000",
+              "domain": "Every ordinary three-cell realization of the retained 158-annulus profile at rho=.995."
+            }
           ]
         }
       ],
@@ -606810,7 +606937,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_SIGNED_MIDDLE_0920.md",
-          "sha256": "2c1d577dd26d2044775477f8f6ed213b86dae65718ac2cdfda45c684b50a37c0",
+          "sha256": "13f1d3f6a9bae88a3da36450668abcca438b964917c47da765658e8b71590d79",
           "locator": "Full residual tangent, exact angular roofs and three-pass terminal replay"
         }
       },
@@ -606828,7 +606955,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_CENTRAL_SHARED_CAPS_0920.md",
-          "sha256": "0f0d48eefe1c0d0e3f7744adeefeb16dc20b1a1855b6f0f32988383a885b27ba",
+          "sha256": "1a5515b538c131a8d750111046ed3fc5c0c65e0d08d07c1faafc6bd333918759",
           "locator": "Two complete shared-price caps and attained width laws"
         }
       },
@@ -606845,6 +606972,70 @@
           "path": "plurality-stability/THREE_CELL_ANGULAR_BOX_CUT_RIGIDITY.md",
           "sha256": "e4e8ce1007c9339a2eabecc8342fd5cc46584c21f4aada314b67eb33b2a99a39",
           "locator": "BC1–BC2, box-cut rigidity and the directed .995 example"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-CONDITIONED-SIGNED-ADJACENT-CAPS-23-25",
+        "premises": [
+          "PIS-THREE-CELL-D900-FULL-SIGNED-MIDDLE-CAP-23-25",
+          "PIS-THREE-CELL-D900-FAR-SOUTHERN-COMPLETE-CAP-23-25",
+          "PIS-THREE-CELL-D900-CLIPPED-LEFT-RESERVES-0892",
+          "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-CONDITIONED-SIGNED-ADJACENT-CAPS-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_SIGNED_MIDDLE_0920.md",
+          "sha256": "13f1d3f6a9bae88a3da36450668abcca438b964917c47da765658e8b71590d79",
+          "locator": "Complete adjacent caps with conditioned angular roofs"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-CENTRAL-COMPLETE-VERTICAL-STRIP-23-25",
+        "premises": [
+          "PIS-THREE-CELL-D900-CENTRAL-SHARED-PRICE-CAPS-23-25",
+          "PIS-THREE-CELL-D900-WEST-FULL-JOINT-REGION-BAND-23-25",
+          "PIS-THREE-CELL-D900-TOP-FULL-JOINT-REGION-BAND-23-25",
+          "PIS-THREE-CELL-D900-CLIPPED-LEFT-RESERVES-0892"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-CENTRAL-COMPLETE-VERTICAL-STRIP-23-25",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_CENTRAL_SHARED_CAPS_0920.md",
+          "sha256": "1a5515b538c131a8d750111046ed3fc5c0c65e0d08d07c1faafc6bd333918759",
+          "locator": "Vertical strip, common support and attained new regions"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-CENTRAL-FROZEN-TEMPLATE-HULL-OBSTRUCTION-0920",
+        "premises": [
+          "PIS-THREE-CELL-D900-CENTRAL-SHARED-PRICE-CAPS-23-25",
+          "PIS-THREE-CELL-EXACT-POLAR-MOMENT-HIERARCHY"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-CENTRAL-FROZEN-TEMPLATE-HULL-OBSTRUCTION-0920",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_CENTRAL_SHARED_CAPS_0920.md",
+          "sha256": "1a5515b538c131a8d750111046ed3fc5c0c65e0d08d07c1faafc6bd333918759",
+          "locator": "Attained limitation of the oriented template hull and panel-averaged residuals"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-PAIR-KERNEL-ONE-HOT-OBSTRUCTION-995",
+        "premises": [
+          "PIS-THREE-CELL-SIGNED-TWO-MODE-OBSTRUCTION-995",
+          "PIS-THREE-CELL-EXACT-FULL-ANGULAR-PAIR-LIMIT"
+        ],
+        "conclusion": "PIS-THREE-CELL-PAIR-KERNEL-ONE-HOT-OBSTRUCTION-995",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_PAIR_KERNEL_ONE_HOT_OBSTRUCTION.md",
+          "sha256": "347e4a0c2b6beca68eaae102b231bdc098b4c468818722bb990c77624f794e0a",
+          "locator": "OH1–OH8, finite obstruction and integrated angular box penalty"
         }
       }
     ],
@@ -616225,6 +616416,32 @@
     "external_references": {
       "schema_version": 1,
       "papers": [
+        {
+          "id": "EXT-CHOPRA-RAO-K-PARTITION-POLYTOPE",
+          "title": "Facets of the k-partition polytope",
+          "citation": "Sunil Chopra and M. R. Rao, Discrete Applied Mathematics 61 (1995), 27–48.",
+          "identifiers": {
+            "doi": "10.1016/0166-218X(93)E0175-X"
+          },
+          "urls": [
+            "https://doi.org/10.1016/0166-218X(93)E0175-X"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "plurality-stability/THREE_CELL_PAIR_KERNEL_ONE_HOT_OBSTRUCTION.md",
+              "locator": "Finite three-label agreement polytope preceding OH4",
+              "role": "context",
+              "nodes": [
+                "PIS-THREE-CELL-PAIR-KERNEL-ONE-HOT-OBSTRUCTION-995"
+              ]
+            }
+          ],
+          "verification": "citation_only",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "The publisher abstract identifies the finite k-partition polytope. The five-point constraint is proved directly in the research note."
+        },
         {
           "id": "EXT-ERDOS-PROBLEM-404-STATEMENT",
           "title": "Erdős Problem 404",
@@ -980167,7 +980384,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_D900_CENTRAL_SHARED_CAPS_0920.md",
-          "sha256": "0f0d48eefe1c0d0e3f7744adeefeb16dc20b1a1855b6f0f32988383a885b27ba",
+          "sha256": "1a5515b538c131a8d750111046ed3fc5c0c65e0d08d07c1faafc6bd333918759",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-D900-CENTRAL-SHARED-PRICE-CAPS-23-25"
@@ -980188,7 +980405,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_D900_SIGNED_MIDDLE_0920.md",
-          "sha256": "2c1d577dd26d2044775477f8f6ed213b86dae65718ac2cdfda45c684b50a37c0",
+          "sha256": "13f1d3f6a9bae88a3da36450668abcca438b964917c47da765658e8b71590d79",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-D900-FULL-SIGNED-MIDDLE-CAP-23-25"
@@ -980227,7 +980444,7 @@
         },
         {
           "path": "plurality-stability/check_three_cell_d900_central_shared_caps_0920.py",
-          "sha256": "a964a2925cf1c8077abde3fed12869e46a25142effe08a8ce9d69fe119a0e88b",
+          "sha256": "e9c5520606c8e0cd144b0796834e4115d2a5772d93257db11d00102d40335316",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-D900-CENTRAL-SHARED-PRICE-CAPS-23-25"
@@ -980248,7 +980465,7 @@
         },
         {
           "path": "plurality-stability/check_three_cell_d900_signed_middle_0920.py",
-          "sha256": "b9cb19dac5c8de12488e0ca76d82d6aed7fd446b184da17571e1b5a48fb05e8c",
+          "sha256": "b7a7073b6472fee5a134959292367aba88b3d42c6b4a9c1601225967102a508e",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-D900-FULL-SIGNED-MIDDLE-CAP-23-25"
@@ -980269,7 +980486,7 @@
         },
         {
           "path": "plurality-stability/three_cell_d900_central_shared_caps_0920.json.xz",
-          "sha256": "c433b7fa77f7e9cefbbbbc46de81ff976e15229cff036840f13880819a620ca4",
+          "sha256": "8960ff5aaf41677593422a6aa4a79dd23a6fbe1a968860f742a5531cd710e0d8",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-D900-CENTRAL-SHARED-PRICE-CAPS-23-25"
@@ -980308,6 +980525,98 @@
           ],
           "statements": [],
           "explanation": "Full residual tangent, exact angular roofs and three-pass terminal replay"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_PAIR_KERNEL_ONE_HOT_OBSTRUCTION.md",
+          "sha256": "347e4a0c2b6beca68eaae102b231bdc098b4c468818722bb990c77624f794e0a",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-PAIR-KERNEL-ONE-HOT-OBSTRUCTION-995"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-TWO-MODE-OBSTRUCTION-995",
+            "PIS-THREE-CELL-EXACT-FULL-ANGULAR-PAIR-LIMIT"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "OH1–OH8, finite obstruction and integrated angular box penalty"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_d900_central_template_hull_0920.py",
+          "sha256": "42ef34ab1a6d8099551837367506bf4f3e62ae6cd2a4a5428e235cc1a7b97ae4",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-CENTRAL-FROZEN-TEMPLATE-HULL-OBSTRUCTION-0920"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-CENTRAL-SHARED-PRICE-CAPS-23-25",
+            "PIS-THREE-CELL-EXACT-POLAR-MOMENT-HIERARCHY"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Attained limitation of the oriented template hull and panel-averaged residuals"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_one_hot_box_penalty_995.py",
+          "sha256": "86657fde9480ce572dd6f7471778866ba60ec5201411d6d9a6cdd63823ef4be3",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-PAIR-KERNEL-ONE-HOT-OBSTRUCTION-995"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SIGNED-TWO-MODE-OBSTRUCTION-995",
+            "PIS-THREE-CELL-EXACT-FULL-ANGULAR-PAIR-LIMIT"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "OH1–OH8, finite obstruction and integrated angular box penalty"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_central_template_hull_0920.json",
+          "sha256": "270912b752e09daff51f866997d1486c677e6adf5bbe97aa6a5899d60db5da0d",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-CENTRAL-FROZEN-TEMPLATE-HULL-OBSTRUCTION-0920"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-CENTRAL-SHARED-PRICE-CAPS-23-25",
+            "PIS-THREE-CELL-EXACT-POLAR-MOMENT-HIERARCHY"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Attained limitation of the oriented template hull and panel-averaged residuals"
+        },
+        {
+          "path": "plurality-stability/three_cell_d900_signed_middle_extensions_0920.json.xz",
+          "sha256": "2eb76a8aa8f027c7d399c5222c9ea0da8a159b18884c415348e6f6435ec8857d",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-CONDITIONED-SIGNED-ADJACENT-CAPS-23-25"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-FULL-SIGNED-MIDDLE-CAP-23-25",
+            "PIS-THREE-CELL-D900-FAR-SOUTHERN-COMPLETE-CAP-23-25",
+            "PIS-THREE-CELL-D900-CLIPPED-LEFT-RESERVES-0892",
+            "PIS-THREE-CELL-D900-PIECEWISE-SQUARED-RATE-CHORD-23-25"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Complete adjacent caps with conditioned angular roofs"
         }
       ]
     },

@@ -1915,6 +1915,10 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Full signed angular comparison on the .920 middle cap | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_SIGNED_MIDDLE_0920.md) |
 | Two complete shared-price caps of the central .920 rectangle | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_CENTRAL_SHARED_CAPS_0920.md) |
 | Full angular rigidity with an explicit inverse-square-root width scale | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ANGULAR_BOX_CUT_RIGIDITY.md) |
+| Complete adjacent signed D900 caps through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_SIGNED_MIDDLE_0920.md) |
+| Complete vertical strip in the central D900 rectangle | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_CENTRAL_SHARED_CAPS_0920.md) |
+| Attained obstruction to the full oriented central price hull | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_CENTRAL_SHARED_CAPS_0920.md) |
+| Five-point consistency separates a balanced metric and Gram relaxation | Internal result | proved | [Source](../plurality-stability/THREE_CELL_PAIR_KERNEL_ONE_HOT_OBSTRUCTION.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

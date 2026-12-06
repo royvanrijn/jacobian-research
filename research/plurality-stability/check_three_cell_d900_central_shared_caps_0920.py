@@ -50,6 +50,8 @@ def scope(name):
         return tuple(s*a for a in E[j]),Q(k)
     common=(row(0,1,".201"),row(0,-1,"-.172"),row(1,1,".196"),row(1,-1,"-.166"),
             row(2,-1,"0"),row(3,1,".255"))
+    if name=="west.019":
+        return common+(row(2,1,".019"),)
     if name=="low.078":
         direction=add(E[2],tuple(Q(".64")*b for b in E[3]))
         return common+(row(3,1,".080"),(direction,Q(".078")))
@@ -309,11 +311,12 @@ def verify(case,payload,old_support,gram):
     print(case,"complete directed comparison",len(used),"tree nodes",recorded,
           "extra joint Gaussian supports","chord surplus",float(margin),"time",perf_counter()-clock,flush=True)
 
-def verify_attainment(low,high):
+def verify_attainment(low,high,west):
     ctx.prec=350
     a=law_head(low)
     b=law_head(high)
-    for h in (a,b):
+    c=law_head(west)
+    for h in (a,b,c):
         assert enclose(Q(".172"))<h[0]<enclose(Q(".201"))
         assert enclose(Q(".166"))<h[1]<enclose(Q(".196"))
         assert h[2]>enclose(Q(".0075")) and h[3]<enclose(Q(".254"))
@@ -328,10 +331,12 @@ def verify_attainment(low,high):
                for x,y in zip(a[4:],parse(other["phase_center"]),strict=True))
     assert enclose(Q(".23"))<b[3]<enclose(Q(".255"))
     assert b[2]-enclose(Q("1.2"))*(b[3]-enclose(Q(".23")))<enclose(Q(".065"))
+    assert enclose(Q(".012"))<c[2]<enclose(Q(".019"))
+    assert enclose(Q(".115"))<c[3]<enclose(Q(".23"))
     old=next(x for x in qread(F/"three_cell_d900_angular_variance_0920.json")
              if x["name"]=="width-law-neighborhood")
     l,u=map(Q,old["phase_bounds"][0])
-    for h in (a,b):
+    for h in (a,b,c):
         phase=h[4]/angular_row_mass(Q(".92"),186,1).sqrt()
         assert abs(phase-enclose((l+u)/2))>enclose(102*(u-l)/2)
         print("strict attained cap",*[float(x.mid()) for x in h[:4]],
@@ -355,7 +360,7 @@ def main():
             x,y=[qread(F/f"three_cell_d900_two_phase_{p}_price_0920.json")for p in (i,j)]
             assert gram_lower(x,y)>=Q(b)
     cases=packet["cases"]
-    assert set(cases)=={"low.078","high.065"}
+    assert set(cases)=={"low.078","high.065","west.019"}
     for case,data in cases.items():
         verify(case,data,phi,gram)
     verify_attainment(*packet["laws"])

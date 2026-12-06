@@ -137,3 +137,92 @@ aligned-arc gain at .920 remains unverified.
 [Checker](check_three_cell_d900_signed_middle_0920.py)
 · [Rational replay input](three_cell_d900_signed_middle_0920.json.xz)
 · [Initial angular support proposals](three_cell_d900_middle_signed_roof_proposal_0920.json.xz)
+
+## Complete adjacent caps with conditioned angular roofs
+
+The inherited positive-low ray is also strictly suboptimal throughout
+\([.892,.920]\) in both regions below. The upper axial portions use the
+preceding comparison and the far cap.
+
+| First physical rectangle | New axial slab | Condition on the angular coordinates | Directed gain upper at .920 |
+| --- | --- | --- | --- |
+| \([.208,.229]\times[.114,.125]\) | \([.083,.086]\) | \(Z_{2,2}\le-.09\) | \(-.001339\) |
+| \([.208,.229]\times[.114,.125]\) | \([.083,.086]\) | \(Z_{2,2}\ge-.09\) | \(-.000416\) |
+| \([.208,.229]\times[.106,.114]\) | \([.087,.096]\) | Every sine and Gamma coordinate | \(-.000142\) |
+
+Here \(Z_{2,2}\) is the existing normalized second-harmonic mean
+of the second label, the ninth head coordinate in the checker.
+The two closed halfspaces cover the whole northern slab. The resulting
+coverage has \(s\ge.083\) in the northern rectangle and \(s\ge.087\)
+in the southern rectangle, with no bound on a transverse head coordinate.
+
+Each new polytope uses the same directed Gaussian support bank. If a
+price uses multiplier \(\mu_j\ge0\) on a head cap \(u_j\), changing only
+that cap to \(u_j'\) changes the upper bound by
+\(\mu_j(u_j'-u_j)\). The rules follow by evaluating the unchanged
+residual linear functional over the balanced width triangle. In the
+northern split, impose the additional angular plane on the exact
+four-dimensional polytope of label two and on the same head in the
+terminal support. This reduces the use of vertices with widely
+separated second-harmonic means in that label's affine bound.
+
+The southern comparison refits the three affine bounds together.
+Constrain each proposed affine bound to dominate its quadratic at every
+vertex of its projected polytope. Optimize their slopes alongside
+the common support price of the full negative tangent and the radial
+secants. The numerical fit proposes slopes only. The replay computes
+each intercept by exact rational maximization of the quadratic minus
+its linear part over all vertices and rounds upward. It then verifies
+the terminal support with directed Gaussian arithmetic and uses its
+affine gain bound to derive the next necessary constraint. The northern
+children finish in two and three passes. In the south, the first three
+passes compute affine gain bounds using the original enclosure. The
+subsequent prices are fitted to those directed bounds. The southern
+left reserve needs a right reserve of only .000103. Replace the first
+three guard offsets by their affine-bound constants plus .000103.
+Every profile with gain at least \(-.000103\) satisfies the earlier
+conditions and hence these tighter guards. With the width and radial enclosure orders raised to 192, the
+fifth pass finishes the proof.
+The same-profile chord surplus exceeds \(1.0777\cdot10^{-5}\) in
+the north and \(2.9734\cdot10^{-7}\) in the south, using the
+respective left reserves \(.000607\) and \(.0010090\).
+
+The exact input includes two balanced finite laws with first physical
+heads \((.209,.115)\) and \((.209,.108)\) to the precision displayed.
+Their axial coordinates are approximately .085344 and .091836. The
+checker verifies that both lie strictly inside the added regions and
+below both previous observer gates. Subdivision in survival coordinates
+preserves the exact quotas and approximates the reported heads by
+ordinary profiles. The initial .087 southern fit used nearly
+infeasible sampled guards. A single terminal multiplier of magnitude
+100 amplified a discrepancy of order .001 between the sampled and
+directed guards. Refitting on the exact affine guards removed that
+loss and enabled the composed replay.
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_signed_middle_0920.py --extensions --full-price
+
+[Exact input for the adjacent caps](three_cell_d900_signed_middle_extensions_0920.json.xz)
+
+## Bounded check of the actual aligned objective at .950
+
+The [polar objective evaluator](scan_three_cell_aligned_arc_objective.py)
+was run at .950 on 319 annuli formed by joining forty equal-mass panels
+with the two survival-coordinate grids of the directed .9613 and .995
+obstructions. The five starts were those two profiles, the two label
+directions of the leading radial Hessian mode, and a seeded random
+width law. Each optimization was limited to 120 iterations. The
+analytic omitted-tail bound was below \(2.9\cdot10^{-12}\); the
+width optimization and the retained expansion were evaluated in
+floating point.
+
+Reevaluating the two known obstruction profiles at .950 gave gains
+approximately \(-1.91\cdot10^{-6}\) and \(-5.68\cdot10^{-5}\).
+Both improved under optimization while staying below zero in the
+retained sum. The two eigenmode starts were already within the tail
+bound of zero, and the random start finished below \(-4.4\cdot10^{-8}\).
+The largest feasible value tested was the simplex value. The search
+leaves .950 unverified and supplies no positive trial for the
+aligned relaxation at that correlation.
+
+[Refined .9613 profile](three_cell_equal_pair_aligned_refined_inputs.json)
+· [Directed .995 profile](three_cell_signed_two_mode_no_go_995.json)

@@ -188,41 +188,72 @@ def verify_angular_coefficients(proposal):
         assert COEFF[m-1] == ROOF_SQUARES[label_index+1]*SCALE_SINE[label_index+1]**2
 
 
-def verify_roofs(proposal, roofdeclarations, check, roof_height):
+def angular_support_bank(proposal, check):
     original = base_geometry(Q(".086"))
-    tightened = base_geometry(roof_height)
-    assert Q(".086") <= roof_height <= Q(".096")
-    verified = []
-    for label, (old, data) in enumerate(zip(proposal["roofs"], roofdeclarations, strict=True)):
-        normal_rows = tuple(map(as_q, old["normals"]))
-        assert len(normal_rows) == 71
-        center, scale = map(as_q, (old["center"], old["scale"]))
+    bank = []
+    for label, roof in enumerate(proposal["roofs"]):
+        normals = tuple(map(as_q, roof["normals"]))
+        center, scale = map(as_q, (roof["center"], roof["scale"]))
+        assert len(normals) == 71
         assert len(center) == len(scale) == 4 and min(scale) > 0
-        normalized_center = tuple(c/s for c,s in zip(center,scale,strict=True))
-        caps = []
-        for j, normal in enumerate(normal_rows):
+        center_scaled = tuple(c/s for c,s in zip(center, scale, strict=True))
+        bounds = []
+        for j, normal in enumerate(normals):
             direction = [Q(0)]*22
             indices = (4+label, 16+label, 7+label, 19+label)
             for k, n, s, w in zip(indices, normal, scale, SCALE_SINE, strict=True):
                 direction[k] = n*w/s
-            record = exact_query(proposal["support_queries"][65+71*label+j])
-            bound = directed_support(check, original, direction, record)
-            # Reuse the same affine response at the shifted axial halfspace.
-            shift = sum(Q(lam, D)*(tightened[i][1]-original[i][1])
-                        for i,lam in record["inequality"])
-            caps.append(bound+shift-dot(normal, normalized_center))
-        axes = tuple(tuple(map(as_flint, row)) for row in normal_rows)
+            price = exact_query(proposal["support_queries"][65+71*label+j])
+            bound = directed_support(check, original, direction, price)
+            bounds.append((bound-dot(normal, center_scaled), price["inequality"]))
+        bank.append((center, scale, normals, tuple(bounds)))
+    return bank
+
+
+def angular_polytopes(bank, geometry, declarations, clip=None):
+    original = base_geometry(Q(".086"))
+    assert all(geometry[i][0] == normal for i,(normal,_) in original.items())
+    bodies = []
+    for label, ((center, scale, normals, bounds), data) in enumerate(
+            zip(bank, declarations, strict=True)):
+        caps = [
+            bound + sum(Q(lam, D)*(geometry[i][1]-original[i][1]) for i,lam in price)
+            for bound,price in bounds
+        ]
+        if clip is not None and label == clip[0]:
+            _, coordinate, sign, ceiling = clip
+            row = tuple(Q(sign*int(j == coordinate)) for j in range(4))
+            normals = (*normals, row)
+            caps.append((ceiling-sign*center[coordinate])/scale[coordinate])
+        axes = tuple(tuple(map(as_flint, row)) for row in normals)
         vertices = exact_vertex_walk(axes, tuple(map(as_flint, caps)), data["seed"])
         assert len(vertices) == data["vertices"]
+        C, S, H = (tuple(map(as_flint, x)) for x in (center, scale, ROOF_SQUARES))
+        roof_vertices = []
+        for node in vertices.values():
+            y = tuple(c+s*x for c,s,x in zip(C,S,node,strict=True))
+            quadratic = rational_dot((w*x for w,x in zip(H,y,strict=True)), y)
+            roof_vertices.append((node, quadratic))
+        print("verified angular polytope", label, len(vertices), "vertices", flush=True)
+        bodies.append((center, scale, roof_vertices))
+    return bodies
+
+
+def roof_defect(vertices, slope):
+    exact_slope = tuple(map(as_flint, slope))
+    return max(q-rational_dot(exact_slope, vertex) for vertex,q in vertices)
+
+
+def verify_roofs(proposal, declarations, check, roof_height):
+    assert Q(".086") <= roof_height <= Q(".096")
+    bank = angular_support_bank(proposal, check)
+    bodies = angular_polytopes(bank, base_geometry(roof_height), declarations)
+    verified = []
+    for (center,scale,vertices), data in zip(bodies, declarations, strict=True):
         slope = as_q(data["slope"])
         roof_constant = Q(data["constant"])
-        C, S, H, K = (tuple(map(as_flint, x)) for x in (center, scale, ROOF_SQUARES, slope))
-        def defect(node):
-            y = tuple(c+s*x for c,s,x in zip(C,S,node,strict=True))
-            return rational_dot((w*x for w,x in zip(H,y,strict=True)),y)-rational_dot(K,node)
-        assert max(map(defect, vertices.values())) < as_flint(roof_constant)
-        print("verified angular roof",label,len(vertices),"vertices, constant",roof_constant,flush=True)
-        verified.append((center,scale,slope,roof_constant))
+        assert roof_defect(vertices, slope) < as_flint(roof_constant)
+        verified.append((center, scale, slope, roof_constant))
     return verified
 
 
@@ -240,7 +271,9 @@ def recover_step(price, probe):
                        for tb,pr in zip(g,probe["directions"],strict=True))
 
 
-def verify_terminal(proposal, data, price, roofs, features):
+def verify_terminal(proposal, data, price, roofs, features, *,
+                    geometry=None, bodies=None, left_reserve=Q(".000607"),
+                    join_reserve=JOIN_RESERVE):
     axes, radial_weights, ell, constant = identify_radial_axes(price)
     probe = data["probe"]
     edges, step = recover_step(price, probe)
@@ -254,23 +287,47 @@ def verify_terminal(proposal, data, price, roofs, features):
     constant += Q(data_residual["q_upper"])-2*Q(data_residual["centers"][0][0])
     linear = [*ell,Q(2),*[Q(0)]*6]
     constant += infer_angular_constant(proposal,edges,step,linear)
-    for j,(center,scale,slope,upper) in enumerate(roofs):
-        indices = (4+j,17+j,7+j,20+j)
-        for i,a,s,w in zip(indices,slope,scale,SCALE_SINE,strict=True):
-            linear[i] += a*w/s
-        constant += upper-dot(slope,tuple(c/s for c,s in zip(center,scale,strict=True)))
-
     height = Q(data["height"])
-    assert Q(".086") <= height <= Q(".096")
     scales = as_q(data["radial_positive_scale"])
     assert len(scales)==4 and min(scales)>0
-    geometry = base_geometry(height)
-    assert len(data["passes"]) == 3
+    if geometry is None:
+        assert Q(".086") <= height <= Q(".096")
+        geometry = base_geometry(height)
+    assert data["passes"]
+    first_guard = max(38, max(geometry)+1)
+    guard_reserve = join_reserve
+    refinement = data.get("refinement")
+    if refinement is not None:
+        guard_reserve = Q(refinement["initial_reserve"])
+        assert 0 < refinement["after"] < len(data["passes"])
+        assert guard_reserve >= join_reserve
     for stage_index, stage in enumerate(data["passes"]):
+        if refinement is not None and stage_index == refinement["after"]:
+            # The stronger target still satisfies every earlier affine upper.
+            for index in range(first_guard, first_guard+stage_index):
+                normal, bound = geometry[index]
+                geometry[index] = normal, bound-guard_reserve+join_reserve
+            guard_reserve = join_reserve
+            del check
+            check = ObserverSupport(*refinement["orders"],198,(probe,),price,spectral=features)
         radial_prices = stage["radial"]
         assert len(radial_prices)==8
         current = list(linear)
         offset = constant
+        if bodies is None:
+            current_roofs = roofs
+        else:
+            current_roofs = []
+            for (center,scale,vertices), values in zip(bodies, stage["slopes"], strict=True):
+                slope = as_q(values)
+                defect = roof_defect(vertices, slope)
+                upper = Q(int((defect*2**42).ceil())+1, 2**42)
+                current_roofs.append((center, scale, slope, upper))
+        for j,(center,scale,slope,upper) in enumerate(current_roofs):
+            indices = (4+j,17+j,7+j,20+j)
+            for i,a,s,w in zip(indices,slope,scale,SCALE_SINE,strict=True):
+                current[i] += a*w/s
+            offset += upper-dot(slope,tuple(c/s for c,s in zip(center,scale,strict=True)))
         for j,(axis,q,scaling) in enumerate(zip(axes,radial_weights,scales,strict=True)):
             projected = tuple(scaling*a for a in axis)+(Q(0),)*7
             lower = -directed_support(check,geometry,tuple(-a for a in projected),radial_prices[2*j])/scaling
@@ -285,16 +342,13 @@ def verify_terminal(proposal, data, price, roofs, features):
             break
         # A profile with gain at least -JOIN_RESERVE must also satisfy
         # this halfspace, since current·head + offset bounds its gain.
-        geometry[38+stage_index]=tuple(-x for x in current),offset+JOIN_RESERVE
-    assert terminal<Q(data["comparison_upper"])<-JOIN_RESERVE
+        geometry[first_guard+stage_index]=tuple(-x for x in current),offset+guard_reserve
+    assert terminal<Q(data["comparison_upper"])<-join_reserve
     print("same-profile chord surplus",
-          float(verify_d900_piecewise_chord(Q(".000607"),JOIN_RESERVE)),flush=True)
+          float(verify_d900_piecewise_chord(left_reserve,join_reserve)),flush=True)
 
 
-def verify_attainment(law, target_height):
-    head = law_head(law)
-    for normal, ceiling in base_geometry(target_height).values():
-        assert sum(enclose(a)*b for a,b in zip(normal,head,strict=True)) < enclose(ceiling)
+def verify_below_observers(head):
     assert head[3]-enclose(Q(5,9))*head[2] > enclose(Q("-.230"))
     raw = json.loads((SOURCE/"three_cell_d900_observer_head_gate_0920.json").read_text())
     first = [Q(0)]*16
@@ -306,6 +360,13 @@ def verify_attainment(law, target_height):
     second = json.loads((SOURCE/"three_cell_d900_southern_observer_0920.json").read_text())["plane"]
     value = sum(enclose(a)*b for a,b in zip(as_q(second["head_normal"]),head,strict=True))
     assert value < enclose(Q(second["constant"]))
+
+
+def verify_attainment(law, target_height):
+    head = law_head(law)
+    for normal, ceiling in base_geometry(target_height).values():
+        assert sum(enclose(a)*b for a,b in zip(normal,head,strict=True)) < enclose(ceiling)
+    verify_below_observers(head)
     cap = load_xz("three_cell_d900_far_southern_cap_0920.json.xz")
     normal, center = map(as_q,(cap["normal"],cap["center"]))
     height = sum(enclose(a)*(h-enclose(c)) for a,h,c in zip(normal,head,center,strict=True))
@@ -314,9 +375,54 @@ def verify_attainment(law, target_height):
           float(height),flush=True)
 
 
+def extension_geometry(name, height):
+    geometry = base_geometry(height)
+    clip = None
+    if name.startswith("north-"):
+        assert name in ("north-left", "north-right")
+        assert Q(".080") <= height < Q(".086")
+        n, b = geometry[36]
+        geometry[36] = n, b-Q(".010")
+        sign = 1 if name == "north-left" else -1
+        ceiling = sign*Q("-.09")
+        geometry[38] = tuple(Q(sign*(i == 8)) for i in range(16)), ceiling
+        clip = 1, 2, sign, ceiling*SCALE_SINE[2]
+        return geometry, clip, Q(".000607"), Q(".000300")
+    assert name == "south"
+    assert Q(".083") <= height <= Q(".096")
+    for key, bound in ((2, Q(".114")), (32, Q("-.106"))):
+        geometry[key] = geometry[key][0], bound
+    return geometry, clip, Q(".0010090"), Q(".000103")
+
+
+def verify_extensions(proposal, price, features):
+    with lzma.open(SOURCE/"three_cell_d900_signed_middle_extensions_0920.json.xz", "rt") as source:
+        extensions = json.load(source)
+    assert set(extensions) == {"north-left", "north-right", "south"}
+    assert Q(extensions["north-left"]["height"]) == Q(extensions["north-right"]["height"])
+    check = ObserverSupport(128, 160, 186, (), price, spectral=features)
+    bank = angular_support_bank(proposal, check)
+    del check
+    for name, data in extensions.items():
+        height = Q(data["height"])
+        geometry, clip, left, reserve = extension_geometry(name, height)
+        print("Signed extension", name, "axial height", height, flush=True)
+        bodies = angular_polytopes(bank, geometry, data["roofs"], clip)
+        if "attained_law" in data:
+            head = law_head(data["attained_law"])
+            for index, (normal, ceiling) in geometry.items():
+                if index != 38:
+                    assert sum(enclose(a)*b for a,b in zip(normal,head,strict=True)) < enclose(ceiling)
+            verify_below_observers(head)
+            print("attained width law below both observer gates", *(float(x) for x in head[:4]), flush=True)
+        verify_terminal(proposal, data, price, (), features, geometry=geometry,
+                        bodies=bodies, left_reserve=left, join_reserve=reserve)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--full-price", action="store_true")
+    parser.add_argument("--extensions", action="store_true")
     args = parser.parse_args()
     start = perf_counter()
     ctx.prec = 500
@@ -330,6 +436,10 @@ def main():
     ctx.prec=500
     verify_angular_coefficients(proposal)
     features=feature_queries(proposal)
+    if args.extensions:
+        verify_extensions(proposal, price, features)
+        print("Verified signed extensions, seconds", perf_counter()-start, flush=True)
+        return
     roof_support=ObserverSupport(128,160,186,(),price,spectral=features)
     roofs=verify_roofs(proposal,data["roofs"],roof_support,Q(data["height"]))
     del roof_support
