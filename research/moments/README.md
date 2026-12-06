@@ -2062,6 +2062,18 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Signed width-exception block test with near-pure and near-binary rows | Internal result | proved | [Source](../plurality-stability/THREE_CELL_QUARTER_WIDTH_SWITCHES.md) |
 | Complete direct comparison of the full D900 ray rectangle through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ADAPTIVE_PRICE_COVER_0920.md) |
 | Relative seam absorption and low-profile rigidity on the linear-regret clock | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_RELATIVE_SEAM.md) |
+| Pointwise-left exact tangent chord to .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SCALED_HERMITE_CHORD.md) |
+| Complete direct comparison on the north first-head rectangle through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_NORTH_ATLAS_0920.md) |
+| Joint allocation and explicit angular reserves for coexisting width types | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LATENT_TRIPLE_ANGULAR.md) |
+| Complete negative second ray of the intermediate D900 rectangle | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_NORTH_NEGATIVE_0920.md) |
+| Complete direct comparison on the D900 first-head bridge through .920 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_NORTH_POSITIVE_0920.md) |
+| Complete direct comparison on the adjoining northeast first-head rectangle | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_NORTH_ATLAS_0920.md) |
+| Complete direct comparison on the remaining northwest first-head rectangle | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_NORTH_ATLAS_0920.md) |
+| Affine support coupling the two labelled D900 width coefficients | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_NORTH_ATLAS_0920.md) |
+| Relative slope current closes the fitted rotation debit | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_ROTATION_GAUGE.md) |
+| Automatic linear-regret clock through noise length 10^-165 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_CLOCK_165.md) |
+| Unrestricted simplex optimality and uniqueness from 1-10^-330/2 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_NEAR_ONE_CLOCK_165.md) |
+| Shared angular impurity across the quarter-width exception regimes | Internal result | proved | [Source](../plurality-stability/THREE_CELL_LATENT_GROUP_IMPURITY.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

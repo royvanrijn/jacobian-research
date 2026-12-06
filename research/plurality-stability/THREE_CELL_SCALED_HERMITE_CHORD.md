@@ -130,3 +130,29 @@ standard chord would require a right deficit greater than
 bound and hold for fixed profiles with nonnegative Hermite
 coefficients as above. The right deficit still requires a
 separate endpoint certificate.
+
+
+## Exact simplex tangent when only left strictness is available
+
+Let \(q(s)=(T(\sqrt s)-1/3)/\sqrt s-C_2\sqrt s\).
+The same degree-two argument makes \(q\) convex, since the simplex
+also has the stated cap. Fix \(0<a<b<1\). Suppose a profile has
+strict loss at \(a\), and deficit at least \(B\) at \(b\).
+For \(s=a^2+\vartheta(b^2-a^2)\), convexity bounds its transformed
+value by
+\[
+  (1-\vartheta)q(a^2)+\vartheta q(b^2)-\vartheta B/b,
+\]
+with a strict bound at \(\vartheta=0\) from the left comparison.
+The tangent inequality
+\(q(s)\ge q(a^2)+\vartheta(b^2-a^2)q'(a^2)\)
+therefore gives strict loss throughout \([a,b]\) if
+\[
+  B>b\bigl[q(b^2)-q(a^2)-(b^2-a^2)q'(a^2)\bigr].
+  \tag{SHC}
+\]
+Every coefficient refers to the same fixed profile at the two rates.
+For \(a=.892\) and \(b=.920\), the bracket multiplied by \(b\) is
+strictly below \(.001568\) by the directed checker. In particular
+this right reserve suffices on any region with pointwise strict
+left loss, regardless of the available uniform left margin.

@@ -660,6 +660,18 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | PIS-THREE-CELL-D900-COMMON-ADAPTIVE-PRICE-COVER-0920 | proved | Aligned simplex deficit | The full first ray rectangle for every second head at .920. | lower: .00047782 |  |
 | PIS-THREE-CELL-D900-COMMON-ADAPTIVE-PRICE-COVER-0920 | proved | Joint polar compressed deficit | The full first ray rectangle at .920 after the uniform interpolation error. | lower: .00047682 |  |
 | PIS-THREE-CELL-D900-COMMON-ADAPTIVE-PRICE-COVER-0920 | proved | Aligned simplex deficit | First ray rectangle and second head in [0,.184] × [−.160,−.036] at .920. | lower: .0014999 |  |
+| PIS-THREE-CELL-SQUARED-RATE-EXACT-SIMPLEX-TANGENT-23-25 | proved | Sufficient right endpoint deficit | Every fixed profile with strict deficit at .892 for the join to .920. | lower: .001568 |  |
+| PIS-THREE-CELL-D900-NORTH-FIRST-RECTANGLE-0920 | proved | Aligned simplex deficit | Full north rectangle and every compatible second head at .920. | lower: .00491962 |  |
+| PIS-THREE-CELL-D900-NORTH-FIRST-RECTANGLE-0920 | proved | Joint polar compressed deficit | Full north rectangle at .920 after the uniform interpolation error. | lower: .00491862 |  |
+| PIS-THREE-CELL-LATENT-GROUP-ANGULAR-ALLOCATION | proved | Regular and distinct near-binary triangle surplus | The short width groups and angular displacement bounds in LTC. | lower: .06 |  |
+| PIS-THREE-CELL-LATENT-GROUP-ANGULAR-ALLOCATION | proved | Distinct three near-binary triangle surplus | Three distinct missing labels under the same short clipping. | lower: .29 |  |
+| PIS-THREE-CELL-D900-NORTH-NEGATIVE-0920 | proved | Aligned simplex deficit | The entire negative ray over the intermediate first-head rectangle at .920. | lower: .0071297 |  |
+| PIS-THREE-CELL-D900-NORTH-COMPLETE-BRIDGE-0920 | proved | Certificate surplus after the vertex-wise chord debit | Every compatible head with x_2>=0 over the bridge at .920. | lower: .00030649 |  |
+| PIS-THREE-CELL-D900-NORTHEAST-FIRST-RECTANGLE-0920 | proved | Aligned simplex deficit | Every compatible head over the northeast rectangle at .920. | lower: .00195409 |  |
+| PIS-THREE-CELL-D900-NORTHWEST-FIRST-RECTANGLE-0920 | proved | Aligned simplex deficit | Every compatible head over the northwest rectangle at .920. | lower: .00167090 |  |
+| PIS-THREE-CELL-D900-JOINT-Y-SUPPORT-0920 | proved | Shared affine y_2 floor | Every balanced measurable width law in the common labelled frame. | lower: .01443 + (232543865/50331648)(y_1-.18525) |  |
+| PIS-THREE-CELL-NEAR-ONE-LINEAR-REGRET-CLOCK-165 | proved | Linear regret | Actual balanced planar maximizers on the stated noise band. | upper: 10^52 e |  |
+| PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-330 | proved | Near-one noise-length endpoint | e=sqrt(2(1-r)), unrestricted optimality and uniqueness for 0<e<=10^-165. | upper: 10^-165 |  |
 | JAC-CUBIC-CUBE-ZERO-SHARP29 | proved | least witness dimension | Least dimension of a rational homogeneous cubic map H with exact Jacobian nilpotency index 3 such that I-H is a polynomial automorphism and its inverse has degree 29 | upper: 195 |  |
 | JAC-PLANE-SIX-SHEET-SMOOTH-EXCEPTIONAL-FOLD-DEGREE48 | proved | exceptional-polar-fold-transverse-polynomial-degree | actual complex six-sheet plane Keller pair with a sole transposition branch and an exceptional (2,1,5) fold in its original normalized (a,b) chart | lower: 48 |  |
 | JAC-PLANE-SIX-SHEET-IMMERSED-TRANSPOSITION-FOLD-DEGREE54 | proved | exceptional-polar-fold-transverse-polynomial-degree | actual complex six-sheet plane Keller pair with an immersed sole transposition branch and an exceptional (2,1,5) fold in its original normalized (a,b) chart | lower: 54 |  |

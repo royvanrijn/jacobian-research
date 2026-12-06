@@ -383,3 +383,12 @@ as ordered rows with \(A=K\) in (QX6), assigning the guaranteed
 loss to an endpoint by a known upper bound on its squared width
 deviation. They do not prove global absorption of the exception
 set.
+
+
+[The latent impurity comparison](THREE_CELL_LATENT_GROUP_IMPURITY.md#application-to-the-signed-quarter-width-estimate)
+adds an actual-angular reserve to this signed block estimate. In (IP9)
+charge any regular-pair loss already spent on \(D\), while (IP10)
+covers broad varying dominant-to-regular and dominant-to-binary
+widths with no within-group oscillation constraint on either
+spectator. The deficit still depends on coexistence of the relevant
+width groups under the same Gaussian radial law.

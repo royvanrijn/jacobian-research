@@ -11,10 +11,10 @@ followed by the balanced low-influence voting consequence.
 | Correlations | Scope | Proof |
 | --- | --- | --- |
 | \(0<r\le44600001/50000000=.89200002\) | Every admissible dimension and partition. Equality is the simplex orbit up to null sets. The corresponding discrete transfer holds at each fixed rate. | [Lower interval and endpoint comparison](THREE_CELL_D900_RIGHT_CONTINUATION.md) |
-| \(1-\tfrac12\,10^{-342}\le r<1\) | Same unrestricted scope and equality statement. | [Near-one composition](THREE_CELL_NEAR_ONE_FORCE_TRANSPORT_171.md) |
+| \(1-\tfrac12\,10^{-330}\le r<1\) | Same unrestricted scope and equality statement. | [Near-one composition](THREE_CELL_NEAR_ONE_CLOCK_165.md) |
 
 The open unrestricted interval is
-\((.89200002,1-\tfrac12\,10^{-342})\).
+\((.89200002,1-\tfrac12\,10^{-330})\).
 The first checkpoint is unrestricted coverage through **.920**.
 A direct comparison over this first band, including equality, closes
 the checkpoint. Alternatively, prove uniqueness independently at
@@ -47,13 +47,17 @@ complement.
 | --- | --- |
 | All circular masses are \(1/3\) almost everywhere | **Proved.** Circular rearrangement and its strict equality case give the simplex. [Equal-width rigidity](THREE_CELL_D900_EXTERIOR_0892.md#unrestricted-optimality-through-892) |
 | \(y_1\ge.21035\), or the first pair lies in the exact far-corner triangle | **Proved**, for every second head and every angular arrangement. [Binary cap](THREE_CELL_D900_BINARY_CAP.md) · [Complete far corner](THREE_CELL_D900_CORNER_COMPLETE_0920.md) |
-| First pair in \([.208,.229]\times[.106,.125]\) | **Proved**, all second heads and angular arrangements. The directed adaptive prices cover \([0,.184]\times[-.160,.140]\) in the second head. The exact support bounds \(x_2<.18334957,\ y_2>-.159914654\), the negative ray and the previous high ray exhaust its complement. [Complete first ray](THREE_CELL_D900_ADAPTIVE_PRICE_COVER_0920.md) |
+| First pair in \([.208,.229]\times[.106,.140]\) | **Proved**, all second heads and angular arrangements. The lower rectangle uses the positive, negative and high rays. The upper rectangle uses the directed common-head cover and vertex-wise rate join. [Complete first ray](THREE_CELL_D900_ADAPTIVE_PRICE_COVER_0920.md) · [Complete first-ray bridge](THREE_CELL_D900_NORTH_POSITIVE_0920.md) |
+| First pair in \([.201,.233]\times[.125,.166]\) and \(x_2\le0\) | **Proved**, all compatible \(y_2\) and angular arrangements. The positive second ray outside the preceding rectangle still needs a complete direct test. [Extended negative ray](THREE_CELL_D900_NORTH_NEGATIVE_0920.md) |
 | First pair in \([.172,.201]\times[.166,.196]\) | **Proved**, for every second head and every angular arrangement. The vertical, wedge, top and low-sine comparisons and six directed trees exhaust this rectangle. [Complete central first rectangle](THREE_CELL_D900_CENTRAL_PHASE_PRICE_0920.md) |
+| \(y_1\in[.196,.21035]\) | **Proved**, the entire ordered strip with every second head and angular arrangement. Three directed first rectangles cover the feasible range \(y_1/2\le x_1\le.3076\). [Complete upper strip](THREE_CELL_D900_NORTH_ATLAS_0920.md#the-full-upper-strip) |
 | Any first pair outside these cases | **Unresolved after applicable direct and maximizing tests.** Some such families are covered, including the guarded binary annulus and the signed width-floor family below. A complete cover of the rest, or a theorem reducing actual maximizers to the proved cases, is missing. [Guarded binary region](THREE_CELL_D900_BINARY_ANNULUS.md) |
 
-In the unresolved first-head complement, a candidate at or above the simplex value
+In the unresolved first-head complement, \(y_1<.196\). A candidate at or above the simplex value
 must have a width below \(1/4\) on a set of positive radial measure.
-Its quarter-width exception debit must reach the right side of (QF4).
+The [joint affine support](THREE_CELL_D900_NORTH_ATLAS_0920.md#one-affine-support-through-the-unclassified-range)
+also constrains its second head. Its quarter-width exception debit must
+reach the right side of (QF4).
 It must also evade the two-end .28 debit comparison and the direct
 mixed palette comparisons below. These restrictions apply to the
 same width law before imposing stationary winner or slope conditions.
@@ -71,6 +75,8 @@ cover their stated families throughout those intervals.
 | --- | --- | --- |
 | [Adaptive pilot price (PA1–PA7)](THREE_CELL_D900_ADAPTIVE_PILOT_PRICE_0920.md) | \([.892,.920]\) on the first rectangle, \(.920\) for the stated quadratic sublevels without the rectangle | Complete pilot fibre and boxes, negative sublevels, and sharp-matrix transport on two full-first-rectangle products. |
 | [Common radial and angular price cover](THREE_CELL_D900_ADAPTIVE_PRICE_COVER_0920.md) | \([.892,.920]\) | The entire first-head ray rectangle, for every second head. Includes arbitrary balanced widths and all ordinary angular arrangements. The endpoint comparison applies to the complete corresponding part of the exact polar moment body with its \(10^{-6}\) value error. |
+| [First-ray bridge](THREE_CELL_D900_NORTH_POSITIVE_0920.md) and [extended negative ray](THREE_CELL_D900_NORTH_NEGATIVE_0920.md) | \([.892,.920]\) | Every compatible second head over \([.208,.229]\times[.125,.140]\), and every compatible \(x_2\le0\) head over the larger \([.201,.233]\times[.125,.166]\). |
+| [North first-head atlas](THREE_CELL_D900_NORTH_ATLAS_0920.md) | \([.892,.920]\) | Every ordered first head with \(y_1\ge.196\) up to the binary cap and every compatible second head. At .920 the exact polar value error is included in the certified upper. |
 | [Width hulls](THREE_CELL_D900_WIDTH_HULLS_0920.md) and [anchor AL17](THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md#a-complete-radial-moment-neighborhood-of-the-low-ray-anchor) | \([.892,.925]\) | Membership in a rational hull, applicable width neighborhood, or the AL17 trace and anchor test. The additional weighted winner tubes have the separate stated hypotheses. |
 | [TT1–TT2](THREE_CELL_D900_TILTED_TRACE_0920.md) | \([.892,.920]\) | \(G(p)\le0\) or distance at most .13 in ordinary width \(L^1\) from the exact high-trace law. |
 | [TE1](THREE_CELL_D900_TWO_END_TRACE_0920.md) | \([.892,.920]\) | At least one of the three exact prices satisfies \(G_j(p)-N_j(p)\le.0009\), with the radial covariance \(N_j\) on the same candidate widths. |
@@ -117,9 +123,9 @@ uses one ordinary assignment for energy, slope, integrated winner
 tests and the original physical observations throughout the band.
 Its uniform errors are below \(10^{-6}\) in the deficit and each
 winner test and below \(10^{-4}\) in the slope comparison.
-The entire pilot fibre and the entire first ray are strictly
-excluded on this body by (PA1) and (APC1). Both comparisons pay the
-\(10^{-6}\) value error on each exact realized moment vector.
+The complete first ray, its upper bridge, the extended negative ray and the
+full upper strip are strictly excluded on this body. The comparisons pay the \(10^{-6}\) value error on each
+exact realized moment vector.
 The finite angular
 sampling comparison (JP6) gives an alternative upper based on
 shared label agreements and no additive angular truncation.
@@ -128,8 +134,9 @@ The unclassified first heads still require a complete upper comparison.
 ## Three missing implications
 
 1. **Cover the unclassified first heads at .920.** The first ray
-   rectangle, the central rectangle, the far-corner comparison and
-   the binary cap have complete direct comparisons. On the complement
+   rectangle and its bridge, the central rectangle and the full upper
+   strip have complete direct comparisons. The
+   larger intermediate rectangle is covered for the negative second ray. On the complement
    in the original ordered support polygon, apply the other proved
    tests with their actual hypotheses. A direct upper on the rest,
    or a proof that actual maximizing partitions fall in the covered
@@ -139,20 +146,24 @@ The unclassified first heads still require a complete upper comparison.
    polar body retains one ordinary partition across all probes.
    The signed width-row tests QX6–QX8 retain the ordinary balance
    terms and the width-dependent reserves for nearly pure and
-   nearly binary interactions. The global block sign and its link to
-   the exact polar body are open. A priced extremizer route needs
+   nearly binary interactions. The common-latent allocation gives an
+   additional actual-angular reserve when such radial groups coexist.
+   The required global sign after both corrections remains open. A priced extremizer route needs
    a continuum response enclosure and complete active-set coverage.
-3. **Complete the near-one entry and gluing.** The linear-regret
-   comparison derives global binary cone confinement and the fitted
-   height guard through physical tangent 20 for actual right contacts
-   under its stated clock. The shortened binary comparison retains a
-   positive exterior reserve under a relative rotation-gauge bound.
-   The long-collar relative slope comparison absorbs the seam on this
-   clock and excludes the low-profile right-contact branch. The
-   high-profile branch still needs the fitted rotation gauge. The
-   linear-regret clock on the intended larger interval is also open.
-   [Linear-regret exterior entry](THREE_CELL_NEAR_ONE_LINEAR_REGRET_EXTERIOR.md)
-   · [Relative seam absorption](THREE_CELL_NEAR_ONE_RELATIVE_SEAM.md)
+   The shared impurity estimate covers cross-regime interactions with
+   varying widths. A uniform estimate paying the residual debit when
+   the groups do not coexist, or approach pure endpoints, is missing.
+   [Width-dependent impurity reserve](THREE_CELL_LATENT_GROUP_IMPURITY.md)
+   [Latent angular reserve](THREE_CELL_LATENT_TRIPLE_ANGULAR.md#explicit-radial-scale-for-distinct-group-triangles)
+3. **Extend automatic near-one entry.** The composed linear-regret clock,
+   relative seam and fitted rotation comparison give unrestricted
+   optimality and uniqueness for noise length at most \(10^{-165}\).
+   The relative slope current controls the high-profile rotation debit
+   using three cyclic price differences. To extend this approach to
+   larger noise lengths, the packing clock and binary collar estimates
+   would need to remain valid there.
+   [Composed upper interval](THREE_CELL_NEAR_ONE_CLOCK_165.md)
+   · [Relative slope current](THREE_CELL_NEAR_ONE_ROTATION_GAUGE.md)
 
 No conditional interval in this ledger fills the unrestricted gap
 without its missing implication. Once the first band closes, the

@@ -1154,6 +1154,9 @@ and rates, including where they give larger upper endpoints.
 The separate first rectangle \([.172,.201]\times[.166,.196]\)
 is [completely covered](THREE_CELL_D900_CENTRAL_PHASE_PRICE_0920.md)
 for every second head and angular realization throughout the band.
+The [full upper first-head strip](THREE_CELL_D900_NORTH_ATLAS_0920.md#the-full-upper-strip)
+\(y_1\ge.196\) is likewise covered on
+\([.892,.920]\) for every second head and angular realization.
 Also remove the three connected families of actual width laws and
 their neighborhoods in the [width hull comparison](THREE_CELL_D900_WIDTH_HULLS_0920.md).
 The [mixed marginal comparison](THREE_CELL_D900_LABELLED_MARGINALS_0920.md)

@@ -97,8 +97,25 @@ def verify_d900_piecewise_chord(left_margin,right_margin):
     return verify_piecewise_scaled_chord(rates,caps,left_margin,right_margin)
 
 
+def verify_no_left_uniform_margin(left, right, right_margin):
+    """Use the transformed simplex tangent with only pointwise strict left loss."""
+    assert 0 < left < right < 1 and right_margin > 0
+    verify_quadratic_cap()
+    a, b = map(enclose, (left, right))
+    cap = enclose(QUADRATIC_CAP)
+    va, first, _ = simplex_terms(a)
+    vb, _, _ = simplex_terms(b)
+    fa, fb = va/a-cap*a, vb/b-cap*b
+    slope = (a*first-va-cap*a*a)/(2*a**3)
+    debit = b*(fb-fa-(b*b-a*a)*slope)
+    assert debit < enclose(right_margin)
+    return debit.upper()
+
+
 def main():
     ctx.prec = 100
+    debit=verify_no_left_uniform_margin(Fraction(".892"),Fraction(".920"),Fraction(".001568"))
+    print("Pointwise-left .892–.920 tangent debit:",debit.str(14),flush=True)
     print("Uniform second-degree cap:", verify_quadratic_cap())
     left, right = Fraction(".880"), Fraction(".881")
     print("Curvature in the squared-rate coordinate:", verify_curvature(left, right))

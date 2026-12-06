@@ -269,3 +269,202 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B \
 ```
 
 [Stored floating-point estimates](three_cell_latent_triple_angular_check.json)
+
+## Allocation on the same latent law
+
+For each receiving radius decompose \(k_R\) into any finite sum of
+nonnegative, symmetric decreasing kernels. For example, with
+\(0=h_0<\cdots<h_N=1/2\) take the differences
+\[
+  \min(k_R,k_R(h_{j-1}))-\min(k_R,k_R(h_j))
+\]
+and the constant \(k_R(1/2)\). Each difference has support
+\([-h_j,h_j]\) and is decreasing in circular distance. Another choice
+is the short part \((k_R-k_R(h))_+\) and its remainder. Partition
+the space of receiving radii and kernel indices into disjoint
+measurable groups. Group \(j\) has mass \(m_j\) under the exact
+receiving law, including its nonnegative kernel mass. In each
+nonzero group normalize the resulting joint law of \(R,\theta\).
+Let \(A_{jk}\) denote the aligned-minus-ordinary pair agreement
+averaged over one independent draw from each of groups \(j,k\)
+at one common latent angle. In particular two draws from one group
+are independent conditional on that angle.
+
+Convolution of two symmetric decreasing circular kernels is
+symmetric decreasing, by layer cake and the overlap of centered
+arcs. Thus every \(A_{jk}\ge0\) by circular rearrangement, and
+the sum of \(m_j^2 A_{jj}\) and \(2m_jm_k A_{jk}\) for \(j<k\)
+is exactly the conditional deficit. One may discard omitted groups.
+For a triangle \(j,k,l\), allowing repetitions, draw all three
+receiving observations independently given the common latent angle.
+Write \(M_{jk}\) and \(M_{jkl}\) for ideal centered-arc two- and
+three-fold agreements for those same draws. The exact test is
+\[
+ A_{jk}+A_{kl}+A_{lj}
+ \ \ge\ [M_{jk}+M_{kl}+M_{lj}-1-2M_{jkl}]_+ .              \tag{LTA}
+\]
+Indeed each actual scalar blurred field is weakly majorized by its
+centered-arc field. Test each radius's convolution against a set of
+fixed angular measure using circular Riesz rearrangement and average
+the resulting inequality over the group. By layer cake, the three
+blurred fields have product integral at most the product integral
+of their symmetrically decreasing rearrangements. Replace them
+successively by their majorants, since the nonnegative product of
+the other two rearranged factors is decreasing in circular distance.
+The categorical identity that the three pairwise agreement
+indicators sum to \(1+2\,1_{\rm all~equal}-1_{\rm all~distinct}\)
+now proves (LTA). The circle rearrangement used here is Theorem 1.1
+of [Christ–Iliopoulou](https://arxiv.org/abs/1808.08368), with
+positive layer cake.
+
+Give each verified triangle lower bound \(b_{jkl}\) a nonnegative
+multiplier \(\lambda_{jkl}\). If the sum of its multipliers over
+every pair is at most that pair's mass \(m_j^2\) or \(2m_jm_k\),
+counting repeated pair occurrences with multiplicity, then
+the angular discrepancy is at least
+\[
+  B_r(p)-S_r(A)
+  \ \ge\ \int_0^\infty \sum_{j\le k\le l}
+                 \lambda_{jkl}(s) b_{jkl}(s)\,s e^{-s^2/2}\,ds .
+                                                                    \tag{LTB}
+\]
+This is a finite linear allocation at each latent radius.
+A given Gaussian radial pair contributes only its own kernel factors,
+even when several widths and clipping layers are used together.
+For one triangle with distinct groups \(j,k,l\), the admissible
+multiplier is \(2\min(m_jm_k,m_km_l,m_lm_j)\). If only distinct
+triangles are used simultaneously and \(M=\sum_j m_j>0\), the
+explicit choice \(2 m_j m_k m_l/M\) satisfies every pair constraint.
+For a triangle \(j,j,k\), the admissible multiplier is
+\(m_j\min(m_j,m_k)\).
+The proof uses the same ordinary labeling for every draw.
+These penalties may be charged alongside an estimate on the
+aligned objective, such as (QX8). Additional estimates of the
+actual-angular discrepancy require a separate allocation.
+
+## Positive tests on regular and nearly binary groups
+
+Choose a common symmetric short support \([-h,h]\),
+\(0<h\le1/40\). A regular group has each width in \([.30,.37]\).
+A nearly binary group of type \(i\) has width at most \(.04\)
+for label \(i\) and both other widths at least \(.48\).
+There is no restriction on the radial shape of a group or the
+fragmentation of its angular assignments.
+
+For one regular slice of widths \(p\) and two nearly binary slices
+\(q,q'\) of distinct missing labels \(i,j\), respectively, let \(k\)
+be the other label. At any three allowed shifts all three arcs in
+label \(i\) are nested, since \(q_i\le p_i-4h\) and
+\(p_i\le q'_i-4h\). The symmetric nesting holds for label \(j\).
+In label \(k\), the regular arc is contained in both near-binary
+arcs. Each nesting persists at relative shifts of at most \(2h\).
+For a nested triple, the label contribution to the sum of pair
+overlaps minus twice the triple overlap is the median width.
+In the last label it is the overlap of the two larger arcs.
+Translating one arc by \(d\) can remove at most \(|d|\) from an
+overlap. The raw triangle surplus is therefore at least
+\[
+   \min(q_k,q'_k)-p_k-2h\ \ge\ .06 .                       \tag{LTC}
+\]
+For three near-binary slices of pairwise distinct missing labels,
+the short arc in each label is contained in both larger arcs.
+Their two overlaps with the short arc cancel twice the triple
+overlap. The common larger overlap is at least \(.48-2h\).
+Summing over the three labels and subtracting one proves the
+raw triangle surplus lower bound \(.29\). Both bounds survive
+averaging arbitrary angular shifts and widths on the stated groups.
+
+A triangle with two regular slices \(p,p'\) and one near-binary
+slice of missing label \(i\) also has a useful exact raw surplus.
+Write \(j,k\) for its two other labels, \(T\) for the absolute
+relative shift of the regular slices, and
+\(a_l=|p_l-p'_l|/2\). The near-binary arc is contained in both
+regular arcs of label \(i\), and contains both regular arcs in
+each other label. Hence the sum of pair overlaps minus twice
+the triple overlap is the intersection length of the regular
+arcs of label \(i\) and the two union lengths of those of
+labels \(j,k\). All regular pairs intersect and have a common
+real-line lift because their widths are at least \(.30\) and
+all shifts are at most \(h\). The intersection length in any
+label \(l\) is \((p_l+p'_l)/2-\max(T,a_l)\). The surplus is
+exactly
+\[
+    \max(T,a_j)+\max(T,a_k)-\max(T,a_i) .                    \tag{LTD}
+\]
+It is nonnegative, since \(a_i\le a_j+a_k\). It equals \(T\)
+if \(T\ge\max_l a_l\). This extends the two-equal-width
+calculation (LT4) to both independent spectator directions.
+For a regular group \(H\) of width oscillation at most \(h\)
+in every label, \(T\ge h/2\) suffices. Under independent draws
+from the short kernel in \(H\) put \(P_H=\Pr(\theta\in[h/4,h/2])\).
+By symmetry, the two opposite placements in
+\([h/4,h/2]\) and \([-h/2,-h/4]\) contribute at least
+\(h P_H^2\) to its averaged triangle bound.
+For wider regular groups the exact expectation of (LTD)
+can be used directly, with no width oscillation assumption.
+
+## Explicit radial scale for distinct-group triangles
+
+Take \(s\in[1,2]\) and restrict the receiving radii to
+\[
+       I_s=[\sqrt r\,s-\sigma,\sqrt r\,s+\sigma] .
+\]
+The following choices give a lower \(m_J\ge c_r|J|/\sigma\)
+for the short mass of any measurable \(J\subseteq I_s\).
+Absolute bars on \(J\) here denote physical Lebesgue measure.
+\[
+\begin{array}{c|c|c}
+\text{rate range}&h&c_r\\hline
+[.98,1)&\sigma/(2\pi s)&1/48\
+[.995,1)&\sigma/(\pi s)&1/10
+\end{array}
+\]
+Indeed the short joint density, relative to \(dR\,d\theta\), is
+\[
+ \frac R{\sigma^2}e^{-(R-\sqrt r s)^2/(2\sigma^2)}
+ \left[e^{-\kappa(1-\cos(2\pi\theta))}
+                    -e^{-\kappa(1-\cos(2\pi h))}\right]_+ .
+\]
+For the first row \(R\ge .847s\),
+\(.83\le\kappa\sigma^2/s^2\le1.142\), and the cutoff
+exponent exceeds \(.414\), using the fourth-order lower
+Taylor bound on \(1-\cos\). At \(\theta/h=1/4,1/2,3/4\)
+the bracket respectively exceeds \(.30,.20,.06\),
+using the upper quadratic cosine bound at the three points.
+These are lower bounds on the preceding three intervals
+of length \(h/4\). By reflection they yield
+\[
+ m_J \ge \frac{|J|}{\sigma}\,
+          \frac{.847 e^{-1/2}}{4\pi}(.30+.20+.06)
+       >\frac{|J|}{48\sigma}.
+\]
+For the second row use \(R\ge .924s\),
+\(.91\le\kappa\sigma^2/s^2\le1.08\), cutoff exponent above
+\(1.81\), and \(.70,.41,.13\) on the three subintervals.
+The coefficient is now
+\(.924 e^{-1/2}(.70+.41+.13)/(2\pi)>1/10\).
+Both choices have \(h<1/40\).
+
+For example let \(L_j(s)\) be the length of the respective width
+group intersected with \(I_s\). In the second rate range one
+regular and two different near-binary groups give the explicit
+reserve
+\[
+ \frac{.0012}{\sigma^2}
+       \int_1^2\min(L_0L_i,L_0L_j,L_iL_j)\, s e^{-s^2/2}\,ds .
+                                                                    \tag{LTE}
+\]
+With all three near-binary types the coefficient is \(.0058\)
+and the three products are \(L_1L_2,L_1L_3,L_2L_3\).
+These two reserves use common pairs and can be jointly charged
+using (LTB).
+
+The correction is positive for any family with positive local
+coexistence of the indicated width groups, independently of
+orientation, angular fragmentation and ordinary balance. It
+provides a concrete sufficient exclusion when a bound on the
+aligned excess is smaller than the retained reserve. Profiles
+without coexistence or with only one small-label type need
+other terms, including (LTD) where its nesting hypotheses hold.
+
+[Directed short-mass constants](check_three_cell_latent_triangle_reserve.py).
