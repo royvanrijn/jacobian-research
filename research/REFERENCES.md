@@ -10,7 +10,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 
 ## Classical background and novelty limits
 
-253 scoped comparisons name 604 DAG nodes, including 187 of 6234 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+253 scoped comparisons name 604 DAG nodes, including 187 of 6239 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -455,7 +455,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Alternating groups and moduli space lifting invariants](https://arxiv.org/abs/math/0611591v4) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; ARITH-DT-CANONICAL-COMPONENT-TWO-LEAF-CLOSURE, ARITH-TWO-LEAF-DT-ABSORPTION-DEGREE7-BOUNDARY, GAP-ARITH-HURWITZ-UNIFORM-WREATH-REPRESENTATIVE |
 | [Alternating groups and moduli space lifting invariants](https://arxiv.org/html/math/0611591v4) | paper | source_read | [arithmetic/sources/fried-lifting-invariants-math-0611591v4.pdf](arithmetic/sources/fried-lifting-invariants-math-0611591v4.pdf) :: Invariance Corollary2.3 and proof, printed pp9–10 | 2 uses; ARITH-INDEX-TWO-MONODROMY-AND-LIFTING, ARITH-POLYNOMIAL-ODD-ORDER-GENUS-ZERO-SPIN-RIGIDITY, EXT-FRIED-GENUS-ZERO-ODD-ORDER-SPIN |
 | [Alternating groups as monodromy groups in positive characteristic](https://msp.org/pjm/2005/222-1/pjm-v222-n1-p07-p.pdf) | paper | source_read | [arithmetic/sources/wewers-bouw-alternating-2005.pdf](arithmetic/sources/wewers-bouw-alternating-2005.pdf) :: Proposition7,pp193-194; Theorem10,p197; introductionpp185-187 | 2 uses;  |
-| [Amos-type bounds for modified Bessel function ratios](https://doi.org/10.1016/j.jmaa.2013.05.070) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
+| [Amos-type bounds for modified Bessel function ratios](https://doi.org/10.1016/j.jmaa.2013.05.070) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; PIS-THREE-CELL-HALF-BINARY-ROTATION-CHAIN-ALL-HIGH-RATES |
 | [Amplification arguments for large sieve inequalities](https://arxiv.org/html/0911.2020v2#S1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-FBS-SMALL-WINDOW-DENSITY-UPPER, EXT-FBS-KOWALSKI-ARITHMETIC-LARGE-SIEVE |
 | [An algorithm for de Rham cohomology groups of the complement of an affine variety via D-module computation](https://arxiv.org/abs/math/9801114) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; QCD-ALL-MULTIPLIER-DECISION |
 | [An algorithmic approach to the Polydegree Conjecture for plane polynomial automorphisms](https://arxiv.org/abs/1809.09681) | paper | citation_only | not retained; citation/application boundary recorded | 2 uses;  |

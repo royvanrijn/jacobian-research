@@ -2,7 +2,7 @@
 import argparse
 from concurrent.futures import ProcessPoolExecutor
 from fractions import Fraction as Q
-from functools import cache
+from functools import cache, partial
 from math import comb, factorial
 from flint import arb, arb_mat, ctx
 from check_three_cell_sharp_angular_diagonal import FINE_CUTS,row_endpoint
@@ -21,13 +21,38 @@ from check_three_cell_d900_two_end_trace_0920 import (
     weights_from_ref,
 )
 
-M0=Q(4,25)
-C0=Q(-9,50)
+M0 = Q(4, 25)
+FLOOR = Q(7, 25)
+ORIGINAL_ATOMS = ((Q(7, 9), Q(-1, 2)), (Q(2, 9), Q(-9, 50)))
+
+
+def sharp_midpoint_atoms():
+    """Upper rational cosine atoms for the sharp diagonal in (SF2)."""
+    atoms = []
+    steps = 12
+    decrement = Q(1, 3) - FLOOR
+    for slope, weight, shift in ((-decrement, Q(2, 3), 0),
+                                 (decrement / 2, Q(1, 3), 1)):
+        for j in range(1, steps + 1):
+            t = Q(j - shift, steps)
+            radius = Q(1, 3) + slope * t
+            if radius == Q(1, 3):
+                upper = -Q(1, 2)
+            else:
+                value = (2 * arb.pi() * enclose(radius)).cos()
+                ceiling = (value * 10**6).upper().ceil().unique_fmpz()
+                upper = Q(int(ceiling), 10**6)
+                assert value < enclose(upper)
+            assert upper <= 0
+            mass = weight * (Q(steps - j + 1, steps)**2 - Q(steps - j, steps)**2)
+            atoms.append((mass, upper))
+    assert sum(mass for mass, _ in atoms) == 1
+    return tuple(atoms)
 
 @cache
-def coefficients(degree):
+def coefficients(degree, atoms):
     pi=arb.pi()
-    local=[(7*enclose(Q(-1,2))**n+2*enclose(C0)**n)/9 for n in range(1,degree+1)]
+    local = [sum(enclose(w) * enclose(c)**n for w, c in atoms) for n in range(1, degree + 1)]
     cmean=[arb(1)/2]+[(1-(pi*enclose(M0*m)).cos())/(enclose(M0)*pi*m)**2 for m in range(1,degree+1)]
     out=[]
     for n in range(1,degree+1):
@@ -36,9 +61,9 @@ def coefficients(degree):
         out.append(an*pi*pi)
     return tuple(out)
 
-def lower_rows(rate, refinement, alpha=Q(0)):
+def lower_rows(rate, refinement, alpha=Q(0), *, atoms=ORIGINAL_ATOMS):
     scale=rate*rate/(1-rate*rate)
-    values=coefficients(270)
+    values = coefficients(270, atoms)
     origin=values[0]/arb.pi()**(arb(3)/2)*(-enclose(FINE_CUTS[0])).exp()
     assert origin>0
     yield Q(0),FINE_CUTS[0]/scale,origin.lower()*enclose(scale).sqrt(),True
@@ -49,14 +74,14 @@ def lower_rows(rate, refinement, alpha=Q(0)):
         assert bound>0
         yield left/scale,None if right is None else right/scale,bound,False
 
-def energy(lo, hi, N):
+def energy(lo, hi, N, atoms):
     r=enclose(hi)
     ratio=enclose(lo/hi)
     pp=arb.pi()
     terms={0:{-1:[],1:[]},1:{-1:[],1:[]}}
     for m in range(1,2*N+1):
         odd=m%2
-        cc=(7*(2*pp*m/3).cos()+2*(enclose(C0).acos()*m).cos())/9
+        cc = sum(enclose(w) * (enclose(c).acos() * m).cos() for w, c in atoms)
         cc+=2*(1-(pp*m*enclose(M0)).cos())/(pp*m*enclose(M0))**2
         if cc<0:
             sign=-1
@@ -95,10 +120,10 @@ def tail(rate, N, cap):
     return cap*(r**(2*N+2)+r**(2*N+1)*(2*N+2/(3*enclose(M0)**2))+r**(2*N+1)/(1-r)*(1+4/(arb.pi()*enclose(M0)*(2*N+1))**2))
 
 def verify(args):
-    a, b, n, ref, finite, reserve = args
+    a, b, n, ref, finite, reserve, atoms = args
     ctx.prec=2500
-    G,cap=gram(a,b,n,ref,'reciprocal',row_builder=lower_rows)
-    H=energy(a,b,n)
+    G, cap = gram(a, b, n, ref, 'reciprocal', row_builder=partial(lower_rows, atoms=atoms))
+    H = energy(a, b, n, atoms)
     tail_ub=tail(b,n,cap)
     print(f'{a} {b} N={n} fin={finite} tail={float(tail_ub.upper()):.10g}',flush=True)
     assert enclose(finite + reserve) + tail_ub < 1
@@ -138,12 +163,21 @@ def main():
     parser.add_argument("--workers", type=int, default=1)
     args = parser.parse_args()
     verify_example()
-    assert (2 * arb.pi() * enclose(Q(7, 25))).cos() < enclose(C0)
+    assert (2 * arb.pi() * enclose(FLOOR)).cos() < enclose(ORIGINAL_ATOMS[-1][1])
 
     cuts = tuple(Q(i, 1000) for i in range(892, 920, 3))
-    jobs = [(lo, hi, 78, 4, Q(".996"), Q(".003"))
+    jobs = [(lo, hi, 78, 4, Q(".996"), Q(".003"), ORIGINAL_ATOMS)
             for lo, hi in zip(cuts[:-1], cuts[1:], strict=True)]
-    jobs.append((cuts[-1], Q(".920"), 76, 4, Q(".99"), Q(".0087")))
+    jobs.append((cuts[-1], Q(".920"), 76, 4, Q(".99"), Q(".0087"), ORIGINAL_ATOMS))
+
+    atoms = sharp_midpoint_atoms()
+    edges = tuple(map(Q, (".920", ".922", ".924", ".926", ".928", ".929", ".930")))
+    for lo, hi in zip(edges[:-1], edges[1:], strict=True):
+        if hi <= Q(".925"):
+            degree, cap, reserve = 88, Q(".9994"), Q(".00017")
+        else:
+            degree, cap, reserve = 100, Q(".9997"), Q(".00004")
+        jobs.append((lo, hi, degree, 8, cap, reserve, atoms))
     if args.workers == 1:
         for job in jobs:
             verify(job)

@@ -480,3 +480,443 @@ compared with \(|p|^2\), the nonzero shifted means are small relative
 to the signed profile norm. The centered spectral method (XS24)
 suggests a way to use this fact, while (MR2) by itself does not
 give the needed high-profile estimate.
+
+## Shift a binary ray without a normal height bound
+
+Retain \(d_0=1-r\), \(e=\sqrt{2d_0}\), \(\sigma=\sqrt{1-r^2}\),
+and \(k=d_0/\sigma\). Use physical tangent and normal coordinates
+\(s,u\) based at the Gaussian origin. Let \(9/10\le r<1\), let
+\(k\le10^{-4}\), take \(|a|\le1/100\), and let \(h(s)=0\) for \(s<b\),
+where \(b>0\). The profile \(h\) can be measurable and take values in
+the extended real line. Compare \(f_a(s,u)=1_{\{u>a+h(s)\}}\)
+with \(H_a=1_{\{u>a\}}\) using the exact halfspace price in (MR1).
+Define
+\[
+ m_a(s)=-\int_0^{h(s)}\phi(a+x)\,dx,\qquad
+ m_0(s)=-\int_0^{h(s)}\phi(x)\,dx,\qquad M=\|m_0\|_2^2 .
+\]
+Let \(L\ge2\), \(\tau_L=2\Phi(-L)\),
+\(\zeta=\exp[-(1+r)^2 b^2/(2\sigma^2)]\), and
+\(\theta=\exp[-(2|a|L+a^2)/(1+r)]\). Then
+\[
+ \begin{split}
+ e^{-2|a|}|m_0|&\le |m_a|\le e^{2|a|}|m_0|,\\
+ D_0(m_0)&\ge-\zeta M/\sigma,\\
+ D_a(m_a)&\ge\theta D_0(m_0)
+       -\big[k|a|(6+2L)+10\tau_L\big]M .                     \tag{MR3}
+ \end{split}
+\]
+The bound also applies to an ordinary binary ray with the same
+fiber masses, upon forming \(h\) by upper-halfline sorting. This
+uses ordinary one-dimensional two-set Borell on each pair of
+normal fibers. These replacements keep the price term and the
+reference fixed and can only increase the candidate stability.
+
+For the first line differentiate the anchored integral in \(a\).
+If \(|h|\le1\), the logarithmic derivative has magnitude at most
+\(1.01\). Otherwise the derivative numerator is bounded by
+\(\int_{-.01}^\infty |t|\phi(t)\,dt<.4\) after reflection if
+needed, while the denominator is at least \(\phi(1.01)>.23\).
+The resulting logarithmic derivative bound of two is uniform
+in \(h\), including the infinite endpoints.
+
+For the second line, extend the centered binary graph as in
+(MR1) by \(f_0(-s,-u)=1-f_0(s,u)\) for \(s>0\). Ordinary
+balanced Borell gives \(D_0\) at least the interaction of its
+two opposite tangent halves, where the normal transfer on the
+other half is \(-d_t(-u)\) for \(d_t(u)=f_0(t,u)-1_{\{u>0\}}\).
+This interaction has a negative contribution only when the two
+signed masses have the same sign. The normal intervals in that
+contribution lie on opposite sides of zero. On their product
+the Gaussian-relative normal Mehler kernel is at most \(1/\sigma\),
+since its exponent has the sign of
+\(2r u v-r^2(u^2+v^2)\le0\). The other contribution is
+nonnegative. The reflected tangent kernel on \(s,t\ge b\) has
+Schur norm at most \(\zeta\), by the conditional Gaussian tail
+at \(-b\). This proves the claimed all-height centered comparison.
+
+To transfer the kinetic term, write \(K_a(h)\) for its expression
+\[
+ K_a(h)=\frac12\iint p_r(s,t)
+       \Pr(X,Y\in a+I(s,t))\,ds\,dt ,
+\]
+where \(I(s,t)\) is the interval between \(h(s)\) and \(h(t)\),
+and \((X,Y)\) are scalar standard Gaussians of correlation \(r\).
+This formula follows from the same-fiber decomposition in (MR1).
+On the square \([-L,L]^2\) the translated joint density relative to
+the centered joint density is
+\(\exp[-(a(x+y)+a^2)/(1+r)]\ge\theta\).
+Replacing \(I\) by \(I\cap[-L,L]\) in the centered integral costs
+at most \(2\tau_L\) per affected pair. Such pairs have at least
+one endpoint with \(|h|>L\), where \(|m_0|\ge\Phi(L)-1/2>.47\).
+Both tangent marginals are standard Gaussian. Including the
+factor \(1/2\) in \(K_a\), the total loss before multiplication by
+\(\theta\) is at most \(2\tau_L M/.47^2<10\tau_L M\).
+
+The negative diagonal term of the sorted deficit is
+\[
+ A_a(h)=2\int_0^h\phi(a+x)
+                 [\Phi(-ka)-\Phi(-k(a+x))]\,dx .
+\]
+For \(H=|h|\), differentiating in \(a\) at fixed \(h\) costs at
+most
+\[
+ 2k\phi(0)\int_0^H x|a\pm x|\phi(a\pm x)\,dx
+   +2k^2\phi(1)\int_0^H x\phi(a\pm x)\,dx .
+\]
+For \(H\le1\), use \(|a\pm x|\le1.01\), \(\phi\le.4\),
+and \(|m_0|\ge\phi(1)H>.24H\). For \(H\ge1\), the respective
+integrals are at most \(.52\) and \(.42\), by integrating
+\((|t|+.01)|t|\phi(t)\) and \((|t|+.01)\phi(t)\) on
+\([-.01,\infty)\) after reflection if needed. Here
+\(|m_0|\ge\Phi(1)-1/2>.33\). Both bounds give
+\(|A_a(h)-A_0(h)|\le6k|a|m_0^2\).
+The centered all-height diagonal bound (XS14) gives
+\(A_0(h)\le (4/\pi)k m_0^2\). Since
+\(1-\theta\le (2|a|L+a^2)/(1+r)\le1.06|a|L\), the loss in
+splitting off \(\theta A_0\) is at most \(2k|a|L m_0^2\).
+These estimates prove (MR3). One may replace \(\theta\) by a
+common lower bound for several shifts by applying the kinetic
+estimate first, and repeating the bound for \(1-\theta\) with the
+largest shift.
+
+## An overlapping comparison for three binary self terms
+
+Let \(0<e\le10^{-45}\), \(|p|\le e^{1/3}\), and take three binary
+rays with the same cyclic directions as \(T+p\). In the above
+physical coordinates their normal offsets \(a_j\) satisfy
+\(|a_j|\le |p|\). Suppose the exterior transfers are supported
+in \(s\ge b\) on their respective rays, with
+\(3\sigma\le b\le1\), and exactly the two incident labels in
+each ray. Assume the three transfer domains are disjoint.
+Put \(M_\circ=\sum_j\|m_{0,j}\|_2^2\), with \(h_j\) defined by
+normal sorting and translation as above. Write
+\[
+ L_a(B)=-\langle 1_B-1_{H_a},
+                   2T_r1_{H_a}-2\Phi(-ka)\rangle .
+\]
+The inner product here can mean a fiber or the full binary ray.
+In both cases the factors on changing points have opposite signs,
+so \(L_a\ge0\). Let \(L_{a,\mathrm{out}}=\sum_jL_{a_j}(B_j)\)
+for the three original, possibly unsorted, binary rays.
+Assume the scalar separation guards
+\[
+ 576e^{-b^2/(6e^2)}\le d_0/20,\qquad
+ \zeta\le10^{-11}e\sigma .
+\]
+For each ray denote by \({\cal D}^{\beta}_j\) its two-label
+deficit with the tripod prices in (MP1), with binary reference
+\(H_{a_j}\). The following two branches concern their **self terms**.
+Neither includes interactions of distinct rays, the true tripod
+spectator difference, or interactions with the compact core.
+
+If \(M_\circ\le12000|p|^2\), there is no amplitude, slope or
+finite-normal-height requirement. The sum of the three priced
+binary deficits satisfies
+\[
+       \sum_j{\cal D}^\beta_j\ge
+             2\cdot10^{-11}d_0 L_{a,\mathrm{out}}-10^{-6}e|p|^2 .
+                                                                  \tag{MR4}
+\]
+Take \(L=\sqrt{2\log(10^{12}/e)}\). Then
+\(\tau_L\le10^{-12}e\), \(k\le e\), and
+\(|p|(6+2L)<4\cdot10^{-14}\). For the last bound, writing
+\(t=\log(1/e)\), the function
+\(e^{-t/3}(6+2\sqrt{2(12\log 10+t)})\) decreases on the
+given range, so evaluate it at \(45\log 10\).
+By (MR3), the coefficient lost on each scalar ray is at most
+\(2.01\cdot10^{-11}e\). Mix a fraction \(10^{-11}\) of the
+tangent Schur bound
+\(\sum_jD_{a_j}\ge d_0 L_{a,\mathrm{out}}-1.3kM_\circ\),
+proved in the high-branch argument below. This keeps a positive
+regret reserve while losing at most \(3.31\cdot10^{-11}e\) per unit
+\(M_\circ\). Passing to binary deficits doubles this loss. The
+price difference formula of (MR2) adds at most
+\(\tfrac23\phi(0)k^3|p|^3 e^{2|p|}\sqrt{3M_\circ}\)
+in total, so the two losses together are below the stated
+allowance. This costs at most one tenth of the translation
+reserve (MP1).
+
+For the high branch, assume that the full partition is Gaussian
+balanced and centered in the centroid rotation gauge about
+\(T\), and differs from \(T+p\) only in these rays and a core
+supported in \(|x|\le1\). Let \(\eta\) be the Gaussian measure
+of the core defect. Assume the finite-tangent height guard
+\[
+ D=1+\sqrt{2\log(10^6/d_0)},\qquad R_0=10^6,\qquad
+     |h_j(s)|\le 1/(16D)\quad (b\le s\le 2R_0).
+\]
+There is no normal bound for \(s>2R_0\). If \(M_\circ\ge10000|p|^2\),
+then
+\[
+ \sum_j{\cal D}^\beta_j\ge
+          \frac{2d_0}{5}L_{a,\mathrm{out}}
+          +\frac{k}{100}M_\circ-300k\eta^2 .                 \tag{MR5}
+\]
+In particular the two scalar regimes overlap.
+
+Here are the changes in the proof of (XS24) needed for (MR5).
+Let \(P_j^a=\int m_{a,j}\,d\gamma_1\) and
+\(P_j^0=\int m_{0,j}\,d\gamma_1\), and let \(B=|p|^2+\eta^2\).
+By (MR3),
+\(\sum_j\|m_{a,j}-m_{0,j}\|_2^2\le9|p|^2M_\circ\).
+The shifted label marginals satisfy
+\(|\mu(T+p)-\mu(T)|\le |p|\). Indeed their derivative in a unit
+direction is the label vector with entries
+\(-\int (v\cdot x)1_{(T+p)_i}\,d\gamma_2(x)\), whose norm is
+at most one by Cauchy--Schwarz on the three disjoint sets.
+Balance and the three-cycle incidence matrix therefore give
+\[
+ \sum_j(P_j^a-\overline P^a)^2\le
+                          (|p|+\sqrt2\eta)^2/3.
+\]
+Also \(|\sum_j\langle s,m_{a,j}\rangle|\le\eta+1.4|p|\)
+by the rotation gauge. The core integrand is bounded by one,
+since \(|x|\le1\) and \(|c_i-c_j|=1\). The translation error
+comes from the derivative of
+\(\sum_i\int Jc_i\cdot x\,1_{(T+p)_i}(x)\,d\gamma_2(x)\)
+in a unit direction. After changing variables it is bounded
+by \((1+\sqrt2)/\sqrt3<1.4\). Using the profile difference bound
+and \(\int_0^\infty s^2d\gamma_1=1/2\), these show that
+\[
+ \begin{split}
+ \sum_j(P_j^0-\overline P^0)^2
+    &\le \tfrac43|p|^2+\tfrac83\eta^2+9|p|^2M_\circ,\\
+ \big|\sum_j\langle s,m_{0,j}\rangle\big|^2
+    &\le 6|p|^2+3\eta^2+41|p|^2M_\circ.
+ \end{split}
+\]
+The first Cauchy--Schwarz line of (XS9), which holds with the
+displayed actual squared moments before applying balance, now gives
+\[
+     2\sum_j|\langle s,m_{0,j}\rangle|^2
+                                    \le .4M_\circ+42 B .
+\]
+Here the extra \(155|p|^2M_\circ\) is covered by the gap between
+\(.4\) and \((11/10)(1-2/\pi)\).
+After the (XS20) cutoff, (XS22) therefore holds with \(84B\)
+in place of \(22\eta^2\). The same bounded-height condition
+on the centered profiles \(h_j\) gives the resolvent increment
+guard in (XS25). The other estimates in (XS20)–(XS26) are
+unchanged, with no bound on \(h_j\) for \(s>2R_0\).
+The increase in the scalar core allowance is exactly the
+replacement of the coefficient of \(\eta^2\) in the dual square.
+The new allowance is bounded by
+\((9/10)(19/20)(8/5)^2\cdot84\, k B<185 k B\).
+Consequently the pre-mixing scalar estimate in the proof of
+(XS24) is
+\(\sum_jD_0(m_{0,j})\ge .37kM_\circ-185kB\).
+
+Apply (MR3) with the common value
+\(\theta=\exp[-(2|p|L+|p|^2)/(1+r)]\) and the above \(L\).
+The resulting scalar shifted bound is at least
+\(.36kM_\circ-185kB\). The independent tangent Schur test
+(XS2), with norm at most \(r\), gives
+\(\sum_jD_{a_j}\ge d_0 L_{a,\mathrm{out}}-1.3kM_\circ\).
+For this, the normal bound for arbitrary fibers follows by
+one-dimensional Borell at fixed mass, and
+\(A_{a_j}\le(4/\pi+6|p|)k m_{0,j}^2\).
+Use four fifths of the shifted bound and one fifth of the Schur
+bound. This gives
+\(d_0 L_{a,\mathrm{out}}/5+.025kM_\circ-150kB\).
+Absorb \(150k|p|^2\) using \(M_\circ\ge10000|p|^2\),
+then double the scalar estimate. The difference between the
+halfspace prices and the tripod prices is again bounded by
+\(\tfrac23\phi(0)k^3 |p|^3 e^{2|p|}\sqrt{3M_\circ}\).
+Since \(\sqrt{M_\circ}\ge100|p|\), it costs less than
+\(.01kM_\circ\), including the case \(p=0\). This proves (MR5).
+
+If the core fits in the compact comparison (MP3), then
+\(\eta\le e^2 m/(2\pi)\), where \(m\) is its noise-coordinate
+defect area. Its (MR5) debit is bounded by \(O(e^5 Q^3 J)\)
+using the Euclidean coercivity of (QJ6), hence is relatively
+small at \(Q=O(e^{-2/3})\). The limiting issues are the
+finite-tangent height entry for actual maximizers, and the
+relative spectator and seam estimates needed to use these binary
+self terms in the actual tripod deficit.
+
+## Assemble a shifted core and three separated rays
+
+Retain \(d_0=1-r\), \(e=\sqrt{2d_0}\) and the prices of (MP1). Use
+\(0<e\le10^{-60}\), a fitted apex \(|p|\le e^{1/3}\), and a
+core radius \(Q\in[1,e^{-2/3}]\) in noise coordinates about \(p\).
+Write \(b_{\rm out}=4e^{1/3}\). Suppose an ordinary Gaussian-balanced
+partition \(A\) differs from \(T+p\) only in \(B_{eQ}(p)\) and the
+three cones
+\[
+  x=p+s\tau_j+u n_j,\qquad s\ge b_{\rm out},\quad |u|\le s/8,
+\]
+with only the two incident labels allowed to transfer in each cone.
+For each ray its actual signed normal mass is computed in the
+Gaussian coordinates based at the origin. Let \(M_\circ\) be as in
+(MR4), using the mass-matching sorted thresholds at the translated
+halfplanes. Suppose either \(M_\circ\le12000|p|^2\), or
+\(M_\circ\ge10000|p|^2\) and the finite-tangent threshold and
+centroid rotation hypotheses of (MR5) hold.
+
+Define \(J_{\rm in}\) as the Euclidean cut deficit of the pinned
+core in coordinates \(z=(x-p)/e\), where the candidate is restored
+to the reference outside the core. Put
+\(J_{\rm ph}=e^2\phi_{a_0}^{(2)}(p)J_{\rm in}\) and
+\(L_{\rm out}=L_{a,\mathrm{out}}\) with the exact halfspace prices
+used in (MR4). Then
+\[
+ S_r(T)-S_r(A)
+ \ \ge\ 8\cdot10^{-6}e|p|^2+\tfrac25 J_{\rm ph}
+                          +10^{-11}d_0 L_{\rm out}.            \tag{MG1}
+\]
+The right side vanishes only for the centered simplex almost
+everywhere. The thresholds after sorting have no height
+restriction in the low-profile case or beyond the finite tangent
+window in the high-profile case. The separated supports and the
+incident labels are hypotheses.
+
+### The compact and binary margins
+
+For any candidate \(V\) define the deficit from \(T+p\) with the
+prices \(\beta^p\) by
+\[
+ {\cal D}^\beta(V)=S_r(T+p)-S_r(V)
+        +2\beta^p\cdot(\mu(V)-\mu(T+p)).
+\]
+For \(A\) the price term combines exactly with (MP1) since
+\(\mu(A)=\mu(T)\).
+
+For the core use (MP3) with \(T_0=4\sqrt{\log(1/e)}\).
+Then \(L\le2e^{-2/3}\), \(A_0+B_0\le8e^{2/3}\), and the
+coefficient on \(J_{\rm in}\) in (MP3) exceeds \(3/4-1/100\).
+For instance the quartic and tail terms there are at most
+\(4.16\cdot10^{12}e^{4/3}\) and \(4\cdot10^8 e^{8/3}\),
+respectively. The two linear terms together cost at most
+\(3\cdot10^6 e^{7/12}|p|\sqrt{J_{\rm in}}\). Indeed
+\(|\nu|\le2e|p|\), \(1+\log_2(2Q)\le e^{-1/12}\), the
+coefficient in square brackets multiplying \(|\nu|m\) is at
+most \(400e^{2/3}\), and \(m\le3000e^{-1}\sqrt{J_{\rm in}}\)
+by (QJ6). Young's inequality costs \(J_{\rm in}/8\) and
+\(1.8\cdot10^{13}e^{7/6}|p|^2\) in the normalized units.
+Since \(e^2\phi_{a_0}^{(2)}(p)\le e^2\), this proves
+\[
+ {\cal D}^\beta(A_{\rm in})\ge\tfrac12J_{\rm ph}-10^{-7}e|p|^2 .
+\]
+The absolute physical tangents in the exterior are at least
+\(b=b_{\rm out}-|p|\ge3e^{1/3}\), giving both separation
+guards of (MR4)–(MR5) and \(3\sigma\le b\le1\). These
+inequalities concern the lower start of the tangent supports.
+Those bounds give, with \(\mu=10^{-11}\) and \(\eta_{\rm in}\)
+the Gaussian core defect mass,
+\[
+ \sum_j{\cal D}_j^\beta\ge 2\mu d_0L_{\rm out}
+                             -10^{-6}e|p|^2-300k\eta_{\rm in}^2 .
+\]
+The last debit is at most \(7\cdot10^7 e J_{\rm ph}\).
+Indeed \(\eta_{\rm in}\le e^2m/(2\pi)\), \(k\le e\),
+\(m\le3000Q^{3/2}\sqrt{J_{\rm in}}\), and
+\(\phi_{a_0}^{(2)}(p)>1/10\). This debit costs at most
+\(J_{\rm ph}/100\).
+
+### Spectator error in the original assignment
+
+In ray coordinates relative to \(p\), let
+\(a_j=n_j\cdot p\) be the absolute threshold of its halfplane.
+The tripod contrast versus the binary contrast differs by
+\(D(A_0',N)\) from (MP2), with
+\[
+ A_0'=(rs-(1-r)\tau_j\cdot p)/\sigma,\qquad
+ N=ru/\sigma-k a_j .
+\]
+Here \(A_0'\ge b_{\rm out}/(2e)\). Differentiating the formula
+for \(D\) in \(N\) and using oddness at \(N=0\) gives
+\[
+ |D(A_0',N)|\le \overline\Phi(A_0')\min(1,|N|)
+       \le \delta_b[\,2\min(1,|u|/e)+e|p|\,],
+       \qquad \delta_b=\exp[-b_{\rm out}^2/(8e^2)] .
+\]
+The absolute binary score after its exact halfspace price is
+\(2|\Phi(ru/\sigma-ka_j)-\Phi(-ka_j)|\), at least
+\(\min(1,|u|/e)/3\). Integrate its derivative up to
+\(\min(1,|u|/e)\) in units of \(e\), using
+\(re/\sigma\ge.9\) and the Gaussian density on that interval.
+Also the Gaussian measure of \(|u|\le e\delta\) is at most
+\(\delta\) for \(0\le\delta\le1\), since the normal density
+is bounded by \(\phi(0)\). Consequently, if \(D_j\) is the
+actual transfer set on ray \(j\), then
+\(\gamma_2(D_j)^2\le6L_{a_j}(B_j)\), by integrating the layer
+bound for \(\min(1,|u|/e)\). The full deficit carries twice
+the contrast error, so the spectator cost is at most
+\[
+ 12\delta_b L_{\rm out}+9\delta_b e|p|\sqrt{L_{\rm out}}
+       \le \tfrac12\mu d_0 L_{\rm out}+10^{-7}e|p|^2.
+\]
+Use \(12\delta_b\le\mu d_0/4\) and Young's inequality on the
+second term, for which the price loss is at most
+\(162\delta_b^2|p|^2/\mu\). This comparison already keeps
+the same tripod price in both deficits.
+
+### Relative cross terms in the fitted pose
+
+In \(z=(x-p)/e\) coordinates the joint density of the two
+observations, in agreement integrals, is
+\[
+ e^2 C_e\,w_p(z)w_p(y)\phi_{b_0}^{(2)}(z-y),\qquad
+ C_e=(2\pi r)^{-1},\quad b_0=a_0/\sqrt r,\quad
+ w_p(z)=\exp[-|p+ez|^2/(4a_0^2)] .
+\]
+This follows by completing the square exactly as in (WG2).
+For any subset \(D\) of the transfer set in these coordinates,
+put \(\mathscr R_D=\int_D w_p^2\min(1,v)\), where \(v\) is the
+absolute normal depth to the reference line of the label pair
+being transferred. The scalar Gaussian energy of \(w_p1_D\)
+at scale \(\sqrt2 b_0\) is at most \(12\mathscr R_D\).
+To see this split the six ordered transfers into depths \(v\le1\)
+and \(v>1\). The thick terms follow by the convolution norm one.
+For a thin fiber the ratio of \(w_p\) to its value on the
+reference line lies between \(\exp(-.01)\) and \(\exp(.01)\)
+independently of the tangent coordinate. The square of its
+weighted fiber mass is at most \(3\int v w_p^2 1_D\) on the
+fiber, using \((\int 1_F)^2\le2\int_F v\). Bound the normal
+density by \(1/3\), then use the tangent convolution norm one.
+Cauchy--Schwarz in the positive scalar convolution form
+combines at most twelve terms. On pairs separated by physical
+distance \(d\), comparison of the two Gaussian densities
+and a second application of Cauchy--Schwarz give
+\[
+ |\langle d_D,T_rd_E\rangle|
+ \le 48\exp[-d^2/(6e^2)]\sqrt{(e^2C_e\mathscr R_D)
+                                      (e^2C_e\mathscr R_E)}.
+\]
+The factor four before the scalar energy is from the two
+label changes and the comparison of the Gaussian densities.
+
+For exterior \(D_j\), \(e^2C_e\mathscr R_{D_j}\le4L_{a_j}(B_j)\)
+by \(w_p^2\le\exp(-|p+ez|^2/2)\) and the binary score lower
+bound. For the core, (RC3) gives
+\(e^2C_e\mathscr R_{\rm in}\le 2.4\cdot10^7 Q^2 J_{\rm ph}\).
+Indeed \(\mathscr R_{\rm in}\le L_{\rm lin}\) and
+\(C_e/\phi_{a_0}^{(2)}(p)<2\).
+Every pair of distinct exterior tubes is separated by at least
+\(b_{\rm out}\), since
+\(|s_i\tau_i-s_j\tau_j|\ge\sqrt3(s_i+s_j)/2\).
+The core and exterior are separated by at least
+\(b_{\rm out}-eQ\ge3e^{1/3}\).
+All the corresponding exponential factors are at most \(e^{10}\).
+For example \(\exp(-x)\le 12!/x^{12}\) applies at
+\(x\ge(3/2)e^{-4/3}\), and gives this bound for \(e\le10^{-60}\).
+The same bound for \(\delta_b\) proves the preceding
+spectator inequalities. The cross terms in the exact expansion
+now cost at most \(384e^{10}L_{\rm out}\) among the rays and
+\(4\cdot10^6 e^{10} Q\sqrt{J_{\rm ph}L_{\rm out}}\) between
+the core and the rays. The former is at most
+\(\mu d_0L_{\rm out}/4\); the latter fits in
+\(J_{\rm ph}/20+\mu d_0L_{\rm out}/4\), since \(Q\le e^{-2/3}\).
+
+Adding all estimates and the translation reserve (MP1) proves
+(MG1). If \(p=0\) and the right side is zero, (QJ6) and
+the positive binary score at all nonzero depths imply there
+are no transfers of positive measure. The comparison thus
+pays for the shift and for the unbounded normal tails under
+the stated geometry. A relative argument across a seam with
+nonzero transfers, and quantitative entry into appropriate
+ray domains for arbitrary actual maximizers, remain open.
+
+[Centered relative cross comparison](THREE_CELL_WEIGHTED_AVERAGED_GLUING.md)
+· [Centered scalar and tensor estimates](THREE_CELL_THIN_EXTERIOR_SCHUR.md).

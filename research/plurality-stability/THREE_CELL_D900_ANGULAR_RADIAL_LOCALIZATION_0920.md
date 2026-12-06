@@ -1196,6 +1196,14 @@ The [fixed-probe basin](THREE_CELL_FIXED_D900_WIDTH_BASIN.md) covers
 arbitrary widths when the squared first-probe magnitude is at most
 \(E_\ell/54\), or its magnitude is at most \(10^{-360}\).
 
+The [same-angle annular switch](THREE_CELL_D900_TWO_ANNULUS_SWITCH_0920.md)
+uses the two widths and a signed mean score derivative on the
+same partition. When the .84 occupancy and score gates hold,
+it adds a lower bound on four odd residue diagonals to the
+joint AL15–AL18 covariance model. Its .90 gate excludes every
+angular realization of the measured widths. These gates also
+apply to the pure-core branch.
+
 On the first rectangle a remaining candidate must satisfy the
 displayed ray and anchor inequalities and evade the listed
 augmented-data restrictions. In particular it lies outside the

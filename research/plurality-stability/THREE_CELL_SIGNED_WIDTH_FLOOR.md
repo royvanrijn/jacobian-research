@@ -184,3 +184,88 @@ comparison.
 ~~~sh
 .venv/bin/python -B research/plurality-stability/check_three_cell_signed_width_floor.py
 ~~~
+
+## The sharp floor-restricted midpoint
+
+For \(1/4\le l<1/3\), write \(d=1/3-l\). The exact largest
+coefficient of \(|s-b|^2\) in the midpoint diagonal on
+\(\{s\in\Delta_3:\min_i s_i\ge l\}\) is
+\[
+ d^\sharp_l(a)=\frac{1}{I_0(a)}\int_0^1 2(1-v)
+ \left[
+   \frac23 e^{a\cos(2\pi(1/3-dv))}
+       +\frac13 e^{a\cos(2\pi(1/3+dv/2))}
+ \right]dv .                                                 \tag{SF2}
+\]
+It is attained at \(s=(l,(1-l)/2,(1-l)/2)\). It can replace
+\(d_l(a)\) both in the signed operator and in the two-end debit,
+with the debit recomputed using the same midpoint bound.
+
+To prove this, use the scalar function \(f(x)=F_a(2x)/2\) and
+subtract its tangent at \(b_i=1/3\). On the permitted width
+interval \([l,1-2l]\subset[1/4,1/2]\), \(f''\) is nonincreasing
+and convex, since \(f''(x)=2\exp(a\cos(2\pi x))/I_0(a)\).
+Write \(A_\pm(x)\) for the corresponding scalar Taylor
+remainder at \(b_i\pm x\), divided by \(x^2\).
+Set \(A_0=f''(1/3)/2\) and \(R(x)=(2A_-(x)+A_+(x/2))/3\)
+for \(0\le x\le d\), with continuous values at zero.
+By convexity and monotonicity of \(f''\), the integrand of
+\(R(x)\) is nondecreasing in \(x\), and \(R(x)\ge A_0\).
+
+For a vector with one negative deviation of magnitude \(x\) and
+two nonnegative deviations \(v,w\), the latter sum to \(x\).
+On the positive side the remainder has second derivative
+at most \(2A_0\). Thus the sum of the latter two remainders
+is at most \(2(x/2)^2A_+(x/2)+A_0(v^2+w^2-x^2/2)\).
+Use \(A_0\le R(x)\) to divide the total by \(x^2+v^2+w^2\)
+and bound it by \(R(x)\le R(d)\). For two negative
+deviations the negative squared fraction is at most \(1/2\),
+and \(A_-(x)\le A_-(d)\). The ratio is at most
+\((A_-(d)+A_0)/2\). Convexity of \(f''\) gives
+\(A_-(d)-A_0\ge2(A_0-A_+(d/2))\), by comparing the
+secants at distances \(dv\) and \(dv/2\) on opposite sides
+of \(1/3\). Hence \((A_-(d)+A_0)/2\le R(d)=d^\sharp_l(a)\).
+
+For directed computation, each cosine curve in (SF2) can be
+bounded above by its maximum on a rational integration step,
+with step mass given by integrating \(2(1-v)\) exactly.
+All these cosine bounds are nonpositive. Their analogues of
+the positive row coefficients remain nonnegative in every
+degree because
+\[
+ \cos(\pi u)\ge\cos(\pi(1-3l))\ge \cos(\pi l)
+       \ge |c|\qquad(0\le u\le1-3l)
+\]
+for each cosine atom \(c\) of the upper quadrature. The exact
+full row is again increasing by the same two monotonicity
+arguments as before. Thus the original reciprocal-row Gram
+and signed tail method applies to (SF2).
+
+## The continuous extension to .930
+
+For \(l=.28\), use twelve steps for each of the two curves in
+(SF2), rounding the maximal cosine on each step upward to a
+multiple of \(10^{-6}\). The resulting sharper instance of
+(SF1) covers \([.920,.930]\), using the lower row from that
+quadrature and including all physical heads. The two-end
+exception debit uses the same upper quadrature coefficient
+\(d_l(a)\) in place of its original two-atom estimate.
+
+The directed slabs have endpoints
+\[
+ .920,\ .922,\ .924,\ .926,\ .928,\ .929,\ .930 .
+\]
+The first two use Laguerre degree \(88\) and positive cap
+\(.9994\); the remaining four use degree \(100\) and
+cap \(.9997\). All six refine the lower row by a factor
+eight. The directed tails are less than \(.00043\) and
+\(.00026\) for the respective groups. Thus the loss bound
+on \([.920,.930]\) is strict whenever
+\[
+ {\cal C}_r(p)<.00004\int W_{\rm lo}|z|^2\,d\nu
+        \quad\text{and}\quad \int W_{\rm lo}|z|^2\,d\nu>0 .
+                                                               \tag{SF3}
+\]
+In particular, together with (SF1), every width law with
+all widths at least \(.28\) is covered across \([.892,.930]\).
+The same checker runs both collections of slabs.
