@@ -561,7 +561,7 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | PIS-THREE-CELL-QUADRATIC-RADIAL-AVERAGING-RIGHT-CONTACT | proved | Permitted core panel length | FW4 right contacts under the stated mean and tail bounds. | upper: 1e-5 |  |
 | PIS-THREE-CELL-REFLECTED-ORBIT-PHASE-EXCHANGE | proved | Scalar mixed phase exchange reserve | RO4 two-band support and equal mixed mass m, rho in [.90,.94]. | lower: 11*m^2/(25*(1-rho^2)) |  |
 | PIS-THREE-CELL-SHARED-CORE-MEAN-ANGULAR-995 | proved | Simplex deficit | The larger ST33 active-core width box throughout [.994988,.9950016]. | lower: 5.1e-7 |  |
-| PIS-THREE-CELL-D900-COHERENT-RADIAL-COVARIANCE-0918-0922 | proved | Necessary excess contact slope scaled by rho | OG2–OG3 at any exact value contact in [.918,.922]. | lower: .0029 |  |
+| PIS-THREE-CELL-D900-COHERENT-RADIAL-COVARIANCE-0918-0922 | proved | Necessary excess contact slope scaled by rho | OG2–OG3 at any exact value contact in [.892,.922]. | lower: .0029 |  |
 | PIS-THREE-CELL-THIN-EXTERIOR-BUFFERED-SIGNED-ENTRY | proved | Signed Mehler force | XT5 wrong-label observation and the small global mismatch guard. | lower: 1/6 |  |
 | PIS-THREE-CELL-REFLECTED-ORBIT-TILTED-PHASE-BALANCE | proved | Inner reverse tilt magnitude | RO7 thin annular mixed geometry, rho in [.90,.96]. | lower: 2.22e-9 |  |
 | PIS-THREE-CELL-REFLECTED-ORBIT-TILTED-PHASE-BALANCE | proved | Arbitrary exterior tilt magnitude | Outside radius 2.9 for rho in [.90,.96]. | upper: 7.26e-10 |  |

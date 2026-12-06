@@ -27820,7 +27820,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 [A whole low-ray covariance region excludes every coherent right-contact completion](plurality-stability/THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md)
 
-**Exact scope:** At every rho in [.918,.922] the OG2–OG3 observations and the shared labelled frequency Gram and conditional dipole covariance prohibit right contact. The observations include the ordinary reference and the stated perturbed low-ray realization outside the earlier width neighborhoods.
+**Exact scope:** At every rho in [.892,.922] the OG2–OG3 observations and the shared labelled frequency Gram and conditional dipole covariance prohibit right contact. The observations include the ordinary reference and the stated perturbed low-ray realization outside the earlier width neighborhoods.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -27828,7 +27828,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Use closure to retain the same label-one conditional radius covariance and residual contrast Gram in the degree-three cap. The exact signed Hermite multiplier m-5 eliminates adverse tail terms. Check the slope lower on all 80 rate slabs.
+**Verification limits:** Use closure to retain the same label-one conditional radius covariance and residual contrast Gram in the degree-three cap. The exact signed Hermite multiplier m-5 eliminates adverse tail terms. Check the signed derivative lower on all 600 rate slabs. A right endpoint simplex bound in the same moment region transports strictly to the left.
 
 ### PIS-THREE-CELL-THIN-EXTERIOR-BUFFERED-SIGNED-ENTRY
 

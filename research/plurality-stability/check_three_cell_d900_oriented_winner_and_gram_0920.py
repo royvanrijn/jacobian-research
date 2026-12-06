@@ -93,8 +93,8 @@ def gram_slope(parts, knots, H, U, C):
 
     lower=real(Q("-.158"))
     out=[]
-    for j in range(80):
-        a,b=[Q(".918")+Q(k,20000)for k in (j,j+1)]
+    for j in range(600):
+        a,b=[Q(".892")+Q(k,20000)for k in (j,j+1)]
         r=real(a).union(real(b))
         sound=radial_head(r)
         assert sound>lower,(a,b,sound)
@@ -106,7 +106,7 @@ def gram_slope(parts, knots, H, U, C):
     exact=contact_lower(point,radial_head(point),actual)
     assert exact>real(Q(".024")),exact
     print("joint angular observations",*[float(x.mid())for x in actual],flush=True)
-    print("strict signed slope contradiction on every slab",min(out),"reference at .920",float(exact.lower()),flush=True)
+    print("strict signed derivative lower on [.892,.922]",min(out),"reference at .920",float(exact.lower()),flush=True)
 
 
 def modified_reference(knots, widths, parts):

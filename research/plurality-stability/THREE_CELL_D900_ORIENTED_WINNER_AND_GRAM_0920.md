@@ -1,10 +1,9 @@
 # Oriented winner and joint Gram exclusions on the .920 low ray
 
-Throughout \([.918,.922]\), two finite sets of observations exclude
-contact with the simplex. The first excludes score winners using
-one oriented centroid, one linear radial probe and four local mass
-observations. The second excludes any formal right-contact spectrum
-satisfying the stated shared angular Gram and conditional covariance
+Throughout \([.918,.922]\), one oriented centroid, one linear radial
+probe and four local mass observations exclude score winners. A second
+test excludes any formal right-contact spectrum throughout \([.892,.922]\)
+under the stated shared angular Gram and conditional covariance
 constraints. The exact ordinary low-positive-ray width fixture
 satisfies both sets of observations with strict margins.
 [Reference and earlier frequency obstruction](THREE_CELL_D900_CYCLIC_FREQUENCY_OBSTRUCTION_0920.md).
@@ -172,7 +171,7 @@ This follows because frequency two has remaining
 mass \(U_2-W_{2,2}\) available at degree four, and
 all modes beyond degree four have nonnegative coefficient.
 The reported observations give (OG4) greater than \(.0029\)
-on every one of the 80 directed slabs in \([.918,.922]\).
+on every one of the 600 directed slabs in \([.892,.922]\).
 Using the exact reference observations at .920 yields a
 lower greater than \(.024\). Both contradict the right-contact
 slope inequality. The proof covers every formal completion
@@ -224,6 +223,25 @@ threshold .008. Both observed-moment regions therefore
 cover actual data outside the previous width and
 panel-mean neighborhoods.
 [Earlier width and panel-mean bounds](THREE_CELL_D900_CYCLIC_FIXTURE_WIDTH_FAMILY.md).
+
+### Transport of a right endpoint reserve
+
+For a fixed competitor write \(D(s)=S_s(A)-S_s(T)\).
+Before assuming equality at a rate, the signed Hermite identity yields
+\[
+ sD'(s)-5D(s)>.0029
+\]
+whenever the same observations and (OG3) hold there. This is the
+quantity bounded from below by (OG4). If (OG3) holds on \([a,b]\)
+inside \([.892,.922]\), multiply by \(s^{-6}\) and integrate to get
+\[
+ D(a)<(a/b)^5 D(b)-\frac{.0029}{5}\bigl(1-(a/b)^5\bigr)
+ \qquad(a<b).
+\]
+Thus any right endpoint simplex upper on the same region gives
+a strict comparison throughout the preceding interval. The
+right-contact exclusion itself uses the observations at just one
+rate and needs no endpoint upper.
 
 ## Relation to the transport equations
 

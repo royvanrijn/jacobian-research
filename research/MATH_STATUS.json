@@ -44677,7 +44677,7 @@
           "verification_note": "Use the oriented centroid and one width tangent to bound the actual smoothed dipole at the origin. Three positive local masses bind the stationary prices. A directed derivative and Hessian estimate yields angular width strictly less than .9 on the measured annulus.",
           "state": "proved",
           "checker": "plurality-stability/check_three_cell_d900_oriented_winner_and_gram_0920.py",
-          "artifact_hash": "sha256:f4dfabc91a59ba8dd54f37acd64902f463569a6fcf7819e219531acd841fc4bd",
+          "artifact_hash": "sha256:5411246150181c257324c64cbd0489a038bc585521dcb75bbf661354a50248e5",
           "evidence": [
             "plurality-stability/three_cell_d900_cyclic_frequency_obstruction_0920.json"
           ],
@@ -44695,11 +44695,11 @@
           "id": "PIS-THREE-CELL-D900-COHERENT-RADIAL-COVARIANCE-0918-0922",
           "title": "A whole low-ray covariance region excludes every coherent right-contact completion",
           "canonical_source": "plurality-stability/THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md",
-          "scope": "At every rho in [.918,.922] the OG2–OG3 observations and the shared labelled frequency Gram and conditional dipole covariance prohibit right contact. The observations include the ordinary reference and the stated perturbed low-ray realization outside the earlier width neighborhoods.",
-          "verification_note": "Use closure to retain the same label-one conditional radius covariance and residual contrast Gram in the degree-three cap. The exact signed Hermite multiplier m-5 eliminates adverse tail terms. Check the slope lower on all 80 rate slabs.",
+          "scope": "At every rho in [.892,.922] the OG2–OG3 observations and the shared labelled frequency Gram and conditional dipole covariance prohibit right contact. The observations include the ordinary reference and the stated perturbed low-ray realization outside the earlier width neighborhoods.",
+          "verification_note": "Use closure to retain the same label-one conditional radius covariance and residual contrast Gram in the degree-three cap. The exact signed Hermite multiplier m-5 eliminates adverse tail terms. Check the signed derivative lower on all 600 rate slabs. A right endpoint simplex bound in the same moment region transports strictly to the left.",
           "state": "proved",
           "checker": "plurality-stability/check_three_cell_d900_oriented_winner_and_gram_0920.py",
-          "artifact_hash": "sha256:f4dfabc91a59ba8dd54f37acd64902f463569a6fcf7819e219531acd841fc4bd",
+          "artifact_hash": "sha256:5411246150181c257324c64cbd0489a038bc585521dcb75bbf661354a50248e5",
           "evidence": [
             "plurality-stability/three_cell_d900_cyclic_frequency_obstruction_0920.json"
           ],
@@ -44717,7 +44717,7 @@
               "quantity": "Necessary excess contact slope scaled by rho",
               "sense": "lower",
               "expression": ".0029",
-              "domain": "OG2–OG3 at any exact value contact in [.918,.922]."
+              "domain": "OG2–OG3 at any exact value contact in [.892,.922]."
             }
           ]
         },
@@ -610390,7 +610390,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md",
-          "sha256": "5c77f5f3b8c2fa6a656748517385ed9f854f4bdd1190c94f05f4035fd044ceff",
+          "sha256": "b79adec655d249d49ea505c0dcd3db290af780d6cfc1b2c4d65a1e0feeab53e9",
           "locator": "Same-assignment centroid and local score observations, OG1"
         }
       },
@@ -610405,7 +610405,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md",
-          "sha256": "5c77f5f3b8c2fa6a656748517385ed9f854f4bdd1190c94f05f4035fd044ceff",
+          "sha256": "b79adec655d249d49ea505c0dcd3db290af780d6cfc1b2c4d65a1e0feeab53e9",
           "locator": "Coupled radial coefficient covariance and signed slope, OG2–OG4"
         }
       },
@@ -985801,7 +985801,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md",
-          "sha256": "5c77f5f3b8c2fa6a656748517385ed9f854f4bdd1190c94f05f4035fd044ceff",
+          "sha256": "b79adec655d249d49ea505c0dcd3db290af780d6cfc1b2c4d65a1e0feeab53e9",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-D900-ORIENTED-WINNER-LOW-RAY-0918-0922",
@@ -985822,7 +985822,7 @@
         },
         {
           "path": "plurality-stability/check_three_cell_d900_oriented_winner_and_gram_0920.py",
-          "sha256": "f4dfabc91a59ba8dd54f37acd64902f463569a6fcf7819e219531acd841fc4bd",
+          "sha256": "5411246150181c257324c64cbd0489a038bc585521dcb75bbf661354a50248e5",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-D900-ORIENTED-WINNER-LOW-RAY-0918-0922",
