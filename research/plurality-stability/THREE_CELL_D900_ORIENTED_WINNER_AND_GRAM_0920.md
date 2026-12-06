@@ -272,3 +272,192 @@ to pass the joint Gram test.
 
 [Directed replay](check_three_cell_d900_oriented_winner_and_gram_0920.py) ·
 [Exact ordinary reference](three_cell_d900_cyclic_frequency_obstruction_0920.json).
+
+## A circular occupancy test without angular moments
+
+Take a balanced planar maximizer at correlation \(r\). For any
+center \(q\), let \(p_i(q,t)\) be the circular fraction of label \(i\)
+at radius \(t\). Define the set of linked radii
+\[
+  \mathcal E_i(q,R)=
+  \{\,0<t<R:\ 0<p_i(q,t)<1,\quad p_i(q,4t/3)\ge9/10\,\}.
+\]
+Write \(\phi\) and \(\phi_2\) for the standard normal densities,
+\(d=1-r^2\), and \(M_r\) for the Mehler density relative to the product
+Gaussian measure. Set
+\[
+ \underline\phi=\min_{B_R(q)}\phi_2,\qquad
+ \underline M=\min_{B_R(q)\times B_R(q)}M_r.
+\]
+Then every maximizer satisfies
+\[
+   \int_{\mathcal E_i(q,R)}\frac{dt}{t}
+       \ \le\ \frac{2r\phi(1)}{d\,\underline\phi\,\underline M}.
+                                                               \tag{OG5}
+\]
+This test uses one label's circular fractions, with no restriction
+on the arrangement or the widths of its two spectators. It applies
+to a global maximizer without a value contact or slope hypothesis.
+
+In particular, at every \(r\in[.892,.922]\), **every ordinary
+realization** of any balanced radial law with
+\[
+ p_i(0,t)\ge9/10\text{ for almost every }t\in[1/300,8/75],
+ \qquad
+ p_i(0,t)<1\text{ for almost every }t\in[1/300,2/25]
+                                                               \tag{OG6}
+\]
+is excluded as a maximizer. The low-ray width packet of
+[the radial localization test](THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md)
+satisfies these conditions. The widths in (OG6) can vary arbitrarily
+within the stated bounds, and the exterior law is arbitrary. No
+lower bound on the positive spectator mass is required.
+
+For a second application, put \(R=\sqrt d/4\). If
+\(\sqrt d\,(1+|q|)\le1/50\), the left side of (OG5) is less than
+\(7/2\). Thus a nearly pure label cannot have a mixed circular
+slice at almost every radius \(R/34<t<R\) while retaining the
+nine-tenths majority at the companion radii. This applies in
+noise-scale windows away from the origin as well.
+
+There is also a local density consequence. Under the same
+noise-scale hypotheses, suppose a connected active arc of
+label \(i\) traverses the annulus from radius \(R/64\) to \(R\).
+Almost every intermediate circle then has strictly mixed
+width: on the traversing arc its intersection is transverse
+outside a null set. The set of companion radii \(u=4t/3\)
+with \(p_i(q,u)<9/10\) has logarithmic measure at least
+\(\log64-7/2\), and each \(u\) is at least \(R/48\).
+The Euclidean area of the other labels in \(B_{4R/3}(q)\)
+is therefore greater than
+\[
+  \frac{\pi}{5}(R/48)^2(\log64-7/2) > R^2/6000 .
+\]
+This conclusion is independent of the slope and topology of
+the traversing wall. It gives a finite lower bound on
+mismatched area in a near-pure exterior window when the
+wall persists across that annulus. It does not supply
+uniform occupancy on every exterior window.
+
+### A linear inequality for an almost pure core
+
+Let \(I\subset(0,R)\) be a compact annulus interval and assume
+\(p_i(q,t)\ge1-\eta_0\) on \(I\) for a fixed \(0<\eta_0<1\).
+Then (OG5) also bounds the linear probe
+\[
+  \int_I\left[
+     \frac{1-p_i(q,t)}{\eta_0}
+       -10\bigl(1-p_i(q,4t/3)\bigr)
+     \right]\frac{dt}{t}.                                    \tag{OG7}
+\]
+Indeed on \(I\), \(\mathbf 1_{\{0<p_i(q,t)<1\}}\) is at least
+\((1-p_i(q,t))/\eta_0\). The indicator of failure of the
+companion majority bound is at most \(10(1-p_i(q,4t/3))\).
+Subtract and integrate. Thus (OG7) needs neither a lower
+spectator bound at any individual radius nor a pointwise
+dominance bound on the companion annulus.
+
+At \(q=0\) this is an affine Gaussian radial probe. The measure
+\(dt/t\) is \(dx/(2x)\) for \(x=t^2/2\), and the companion
+uses \(16x/9\); on a compact annulus both weights relative to
+\(e^{-x}dx\) are explicitly bounded. For the reference low-ray
+widths, use \(\eta_0=1/1250000\), \(R=2/25\) and \(I=[R/64,R]\).
+Its probe exceeds \(34/10\), whereas the uniform upper on
+\([.892,.922]\) is \(31/10\). This gives a second region
+excluding maximizers, with a linear observable and a fixed
+core floor, allowing pure radii and an arbitrary outer law.
+It can use the exact same radial assignment as the other
+priced comparisons.
+
+### Normal derivative on each majority wall
+
+Let \(x\) be a regular wall point between labels \(i,j\), set
+\(t=|x-q|>0\), and write \(g\) for the adjusted score of \(i\)
+minus that of \(j\). It vanishes at \(x\). Write \(a=|\nabla
+g(x)|\) and \(n=\nabla g(x)/a\). Differentiating the Gaussian
+conditional density in any unit direction twice gives
+\[
+ \|D^2g\|_{\mathrm{op}}\le H=\frac{4r^2\phi(1)}d .
+\]
+Indeed the label contrast takes values in \([-1,1]\), and the
+expectation of \(|Z^2-1|\) for a standard normal \(Z\) is
+\(4\phi(1)\). Prices are constant and have zero Hessian.
+
+At \(y=q+Lt\theta\), \(L=4/3\), use Taylor's bound at \(x\).
+Put \(K=a/(Ht)\), \(z=(x-q)/t\), and \(c=-n\cdot\theta\).
+Keep the linear term and the displacement in the quadratic
+remainder together:
+\[
+ \begin{aligned}
+ \frac{g(y)}{Ht^2}
+ &\le -K Lc+\frac{L^2+1}{2}-(Kn+L\theta)\cdot z\\
+ &\le -K Lc+\frac{L^2+1}{2}+|Kn+L\theta|.
+ \end{aligned}
+\]
+For \(c\ge19/20\) and \(K\ge3/2\), the last expression is
+negative. For fixed \(K\) it decreases in \(c\). At \(c=19/20\)
+it decreases in \(K\), since the norm has Lipschitz constant one
+in \(K\) and \(Lc>1\). Its value at \(K=3/2\) is
+\(-23/45+\sqrt{41/180}<0\).
+The angular fraction with \(c\ge19/20\) exceeds \(1/10\),
+since \(\cos(\pi/10)>19/20\).
+The winner rule forbids label \(i\) at all these angles. Hence
+a wall point at a radius with \(p_i(q,4t/3)\ge9/10\) must
+satisfy \(a\le3Ht/2\).
+
+### Sum the two interfaces before applying the reciprocal bound
+
+Orient both walls incident to \(i\) outward from \(i\). For each
+let \(w_e=\int_{\Sigma_e\cap B_R(q)}a_e^{-1}\,d\nu_e\) and
+let \(w\) be their sum. The two label vectors have squared
+norm two and mutual inner product one. Applying the
+[extra-coordinate stability inequality (G1)](THREE_CELL_GLOBAL_OBSTRUCTIONS.md)
+to the reciprocal gradients on **both** walls gives
+\[
+    w\ \ge\ r\,\underline M\bigl(w^2+w_{ij}^2+w_{ik}^2\bigr)
+          \ \ge\ \tfrac32 r\,\underline M\,w^2 .
+\]
+For rigor use nonnegative smooth approximations to the bounded
+truncations of \(a_e^{-1}\) on compact regular interior portions.
+The pointwise inequality \(a_e g_e^2\le g_e\) applies before
+smoothing. Pass to the limits by (G20) and monotone convergence.
+This gives \(w\le2/(3r\underline M)\).
+
+For almost every \(t\in\mathcal E_i(q,R)\), a circle intersects
+the regular boundary of label \(i\) at least twice. This follows
+from the locally finite analytic wall description in
+[G20](THREE_CELL_GLOBAL_OBSTRUCTIONS.md#regular-interface-arcs-and-isolated-triple-junctions)
+and one-dimensional coarea. Junction radii, tangencies and
+exceptional slices can be discarded. On every counted
+intersection \(a_e\le3Ht/2\). The radial distance is
+\(1\)-Lipschitz along an arc. Consequently coarea gives
+\[
+ w\ \ge\ \frac{4\underline\phi}{3H}
+         \int_{\mathcal E_i(q,R)}\frac{dt}{t}.
+\]
+Combining the two bounds proves (OG5).
+
+For explicit constants, the Mehler formula gives
+\[
+ \underline M\ge d^{-1}
+   \exp\left[
+     \frac{r|q|^2}{1+r}-\frac{2r|q|R}{1+r}
+                       -\frac{rR^2}{1-r}
+       \right],\qquad
+ \underline\phi\ge \frac{e^{-(|q|+R)^2/2}}{2\pi}.
+\]
+The right side of (OG5) is thus at most \(4\pi r\phi(1)e^A\),
+where
+\[
+ A=\frac{1-r}{2(1+r)}|q|^2+
+      \left(1+\frac{2r}{1+r}\right)|q|R+
+      \left(\frac12+\frac{r}{1-r}\right)R^2.
+\]
+At \(q=0,\ R=2/25,\ r\le461/500\) this upper bound is less than
+\(31/10\). Conditions (OG6) instead require the left side to be
+at least \(\log24>31/10\). The rational low-ray packet has constant
+first width \(6442446649/6442450944\) on
+\(e^{-t^2/2}\in[11/12,1]\), which contains all the radii in
+(OG6). For \(R=\sqrt d/4\) with the stated restriction on \(q\),
+the three terms of \(A\) are bounded by \(1/5000,1/100,1/8\).
+This gives the bound \(7/2\), strictly below \(\log34\).

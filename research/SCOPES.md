@@ -27942,6 +27942,90 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Equal-pair untwisting identifies the exact consecutive optimum at the center. A balanced logarithmic width ramp has explicit incomplete-gamma Hermite moments and a signed directed finite-band comparison. Endpoint transfer supports arbitrary asymmetric nearby widths. A polar path-versus-triangle perimeter calculation supplies the qualitative endpoint.
 
+### PIS-THREE-CELL-D900-CIRCULAR-OCCUPANCY-0920
+
+[A logarithmic occupancy bound on the two walls incident to a common label](plurality-stability/THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md)
+
+**Exact scope:** Every balanced planar maximizer satisfies OG5 for all centers and radii at every positive correlation. In [.892,.922], it excludes every ordinary angular realization of the radius-dominant profile class OG6, including the low-positive-ray width packet, without measured Hermite moments or a contact hypothesis. In the stated high-rate noise windows it gives a positive density bound for defects traversing the annulus.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** At a majority wall the normal score derivative is at most 3Ht/2 by keeping the score gradient and Taylor displacement together. Coarea charges each mixed circle twice. The simultaneous extra-coordinate test on the two incident walls keeps their positive label interaction.
+
+### PIS-THREE-CELL-SHARED-UNSIGNED-CORE-MEAN-ANGULAR-995
+
+[The full two .995 core-mean boxes without a leading reference sign](plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md)
+
+**Exact scope:** At every rho in [.994988,.9950016] the balanced leading width coordinates and all spectator mean coordinates can independently vary across the full ST33 boxes subject to the inherited balance and tail envelopes, with ST32 removed. Strict deficits persist after the existing fine-panel transfer.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The same core perturbation is priced in the affine transported angular reserve and the exact aligned derivative. A balanced joint price charges their difference. The lower Gram reserve and reference derivative are replayed in directed Arb arithmetic with the explicit positive polar tail.
+
+### PIS-THREE-CELL-THIN-SCHUR-EXTERIOR-SIGNED-COLUMNS
+
+[Exterior comparison for arbitrary binary fiber depths with small signed columns](plurality-stability/THREE_CELL_THIN_EXTERIOR_SCHUR.md)
+
+**Exact scope:** At rho>=.9, arbitrary ordinary binary transfers in the stated three separated conical exterior tubes satisfy the strict comparison under the signed-column energy test XS12. Zero signed normal columns need no total volume or rotation gauge hypothesis. A compact core composes with the stated guard.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The exact binary regret cancels the linear noise-stability contribution before normal rearrangement. The diagonal gain is controlled by the signed mass squared; the tangential Schur test keeps that quantity without charging the unsigned transferred mass or requiring a graph.
+
+### PIS-THREE-CELL-THIN-SCHUR-EXTERIOR-SORTED-SLOPES
+
+[Exterior comparison from the slope of normal mass profiles](plurality-stability/THREE_CELL_THIN_EXTERIOR_SCHUR.md)
+
+**Exact scope:** At rho>=.9, under XS15 the exterior comparison holds for arbitrary ordinary binary transfers within the conical tubes, controlled through the height and slope of the mass-matching thresholds. The balanced centroid-gauged comparison includes the explicit compact-core error. A slope bound on the actual interfaces is unnecessary.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Keep the signed column when sorting the exact binary deficit by two-set Borell. The sorted normal interval supplies a tangent Dirichlet debit. The odd tangential spectral split and XS9 absorb the threshold gain and retain explicit relative coercivity.
+
+### PIS-THREE-CELL-THIN-SCHUR-EXTERIOR-UNBOUNDED-TANGENT
+
+[Exterior mass-profile coercivity on unbounded rays](plurality-stability/THREE_CELL_THIN_EXTERIOR_SCHUR.md)
+
+**Exact scope:** For e<=10^(-9), XS17–XS22 remove the finite tangent cutoff from the signed slope comparison. The exterior comparison with an optional compact core holds throughout the stated conical geometry, balance and alignment assumptions and bounded Lipschitz mass-matching thresholds. Actual normal fibers can be fragmented.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Split the signed column profile with square-summing cutoffs. The inner profile uses the odd Hermite spectral reserve. Exact conditional Gaussian drift pays the far tangent mass through the truncated quadratic interval cost. The cutoff and gauge errors are explicit.
+
+### PIS-THREE-CELL-D900-POSITIVE-STATES-TRIANGLE-TRANSFER
+
+[Exact angular transfer for a finite joint signed-head triangle comparison](plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md)
+
+**Exact scope:** For every positive correlation, AL3–AL7 bound the finite adverse part of a right-contact slope test through a common balanced same-label kernel on weighted radial states and angular bins. Exact angular alias domination, the analytic shared radial error, and overlapping-state guards apply to every balanced ordinary planar partition. The theorem supplies a finite criterion, with no assertion of a successful full-low-ray certificate.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use common angular rotation, independent endpoint jitter and joint transitivity. Discrete Fourier blocks are positive aliases of the true covariances, with exact zeroth block. Nonnegative Bernstein radial states give exact polynomial heads up to a finite Gaussian tail. Total variation bounds apply to overlapping states and a single pointwise Parseval identity controls the joint transfer error.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

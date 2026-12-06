@@ -5,12 +5,12 @@ from fractions import Fraction as Q
 import json
 from pathlib import Path
 
-from flint import arb, ctx
+from flint import arb, arb_mat, ctx
 
 from check_three_cell_box_shape_two_mode_995 import minimum, maximum
 from check_three_cell_radial_angular_prices import enclose as A
 from check_three_cell_scaled_hermite_chord import simplex_terms
-from check_three_cell_signed_two_mode_no_go_995 import INPUT as FIXTURE
+from check_three_cell_signed_two_mode_no_go_995 import INPUT as FIXTURE, gamma_half_tail
 
 INPUT = Path(__file__).with_name("three_cell_shared_core_gram_995.json")
 ANNULI = (69, 72, 75, 76, 77, 78, 79, 80, 82, 84, 86)
@@ -132,10 +132,109 @@ def verify_dual(rows, W, dual, params):
     reserve = (centre-linear-A(quadratic))/SCALE
     assert reserve>A(params.angular_reserve)
     print("Shared 22-by-22 Gram and full active-core angular reserve",reserve.lower())
-    return params.angular_reserve
+    return params.angular_reserve, S
 
 
-def verify_join(widths, survival, rows, reserve, params):
+def reference_core_prices(widths, survival, rows):
+    """Enclose the integrated first variation for the 11 leading core means."""
+    order = 100
+    r = A(CENTRE)
+    d = 1-r*r
+    pi = arb.pi()
+    ends = [-A(s).log()/d for s in survival[1:-1]]
+    exponential = [(-x).exp() for x in ends]
+    tails = [exponential.copy(), [gamma_half_tail(x) for x in ends]]
+    step = [
+        [x*v for x,v in zip(ends,exponential,strict=True)],
+        [4*x*x.sqrt()*v/(3*pi.sqrt()) for x,v in zip(ends,exponential,strict=True)],
+    ]
+    table = arb_mat([
+        [f for m in range(order+1) for f in (
+            (x,(1-x)/2) if m==0 else
+            ((m*x).sin_pi()/(m*pi),(m*(1-x)/2).sin_pi()/(m*pi))
+        )]
+        for x in map(A,widths)
+    ])
+    rate = d
+    parity = [arb(1),pi/4]
+    price = [arb(0) for _ in rows]
+    cosines = [
+        [((m*A(p[0])).cos_pi(), (m*A(p[1])).cos_pi()) for m in range(order+1)]
+        for _,_,_,p,_ in rows
+    ]
+    for n in range(order+1):
+        seed = n%2
+        tail = [arb(1),*tails[seed],arb(0)]
+        shell = [a-b for a,b in zip(tail[:-1],tail[1:],strict=True)]
+        moment = arb_mat(1,len(shell),shell)*table
+        coefficient = parity[seed]
+        for m in range(seed,n+1,2):
+            weight = 2*rate*coefficient*(1 if m==0 else 2)
+            for i,j in enumerate(ANNULI):
+                cx,cb = cosines[i][m]
+                price[i] += weight*shell[j]*(cx*moment[0,2*m]-cb*moment[0,2*m+1])
+            coefficient *= arb(n-m)/(n+m+2)
+        if seed:
+            parity[1] *= arb((n+2)**2)/((n+1)*(n+3))
+        rate *= r
+        tails[seed] = [old+add for old,add in zip(tails[seed],step[seed],strict=True)]
+        scale = 2/arb(n+4)
+        step[seed] = [value*x*scale for x,value in zip(ends,step[seed],strict=True)]
+
+    cutoff = arb(9)
+    assert rows[-1][2]/d < cutoff
+    n0 = order+1
+    assert r*r*(n0+3)/(n0+1)*cutoff/(2+arb(n0)/2) < A(Q(1,5))
+    tail_price = arb(0)
+    for n in (n0,n0+1):
+        a = 1+arb(n)/2
+        tail_price += (n+1)*r**n*cutoff**a/(a+1).gamma()
+    # Both single-label prices may have either sign in the difference.
+    error = 4*d*tail_price/A(Q(4,5))
+    assert error < A(Q("1e-14"))
+    return [v+arb(0,error.upper()) for v in price]
+
+
+def joint_core_reserve(rows, S, params, prices, left_factor, right_factor, rate_debit):
+    """Transport the affine angular lower bound and price the same widths."""
+    caps = [tuple(A(z).sin_pi()/arb.pi() for z in p) for _,_,_,p,_ in rows]
+    gradient = [
+        [sum(A(S[i][j][k])*caps[j][k] for j in range(len(rows))) for k in range(3)]
+        for i in range(len(rows))
+    ]
+    centre, curvature, quadratic = arb(0), arb(0), arb(0)
+    angular_h, angular_g = [], []
+    displacement = []
+    for i,(_,_,_,p,_) in enumerate(rows):
+        slopes = [2*v*A(w).cos_pi() for v,w in zip(gradient[i],p,strict=True)]
+        angular_h.append((slopes[0]-(slopes[1]+slopes[2])/2)/SCALE)
+        angular_g.append((slopes[1]-slopes[2])/SCALE)
+        displacement.append([
+            A(b)*A(w-b).cos_pi() for w,b in zip(p,params.width_radii,strict=True)
+        ])
+        for k,radius in enumerate(params.width_radii):
+            centre += caps[i][k]*gradient[i][k]
+            curvature += arb.pi()*abs(gradient[i][k])*A(p[k]+radius).sin_pi()*A(radius**2)
+    for i in range(len(rows)):
+        for j in range(len(rows)):
+            for k in range(3):
+                quadratic += A(abs(S[i][j][k]))*displacement[i][k]*displacement[j][k]
+    baseline = (centre-curvature-quadratic)/SCALE
+    angular_spectator = A(params.spectator)*sum(map(abs,angular_g))
+
+    # Any common price is valid because the independent core leading means balance.
+    balance_price = A(Q(".0038"))
+    results = []
+    for factor, debit in ((left_factor,arb(0)), (right_factor,rate_debit)):
+        leading_debit = A(params.leading)*sum(
+            abs(ref-factor*ang-balance_price*A(row[0]))
+            for ref,ang,row in zip(prices,angular_h,rows,strict=True)
+        )
+        results.append(factor*(baseline-angular_spectator)-leading_debit-debit)
+    return min(result.lower() for result in results)
+
+
+def verify_join(widths, survival, rows, reserve, params, S, prices):
     r0 = A(CENTRE)
     l,u = map(A, (LEFT, RIGHT))
     d,dl,du = 1-r0*r0,1-l*l,1-u*u
@@ -191,6 +290,20 @@ def verify_join(widths, survival, rows, reserve, params):
     transfer_debit = 4*4*perimeter*Q("5e-5")**2+2*Q("1e-8")
     assert difference-A(transfer_debit)>A(Q("2.5e-7"))
 
+    left_factor = l/r0*(d/dl)**2*(-2*last*(1/(1+l)-1/(1+r0))).exp()
+    q = d/r0*(u/du-r0/d)
+    right_factor = (-16*q).exp()
+    rate_debit = right_factor*q*C*arb(-16).exp()
+    assert q > 0
+    joint = joint_core_reserve(rows,S,params,prices,left_factor,right_factor,rate_debit)
+    unsigned_difference = joint-gain
+    cutoff = Q("2.1e-7") if params.leading == Q(".0005") else Q("3.4e-7")
+    transferred = Q("1e-7") if params.leading == Q(".0005") else Q("2.3e-7")
+    assert unsigned_difference > A(cutoff)
+    assert unsigned_difference-A(transfer_debit) > A(transferred)
+    print("Unsigned core joined deficit lower",unsigned_difference.lower(),
+          "after transfer",(unsigned_difference-A(transfer_debit)).lower())
+
 
 def main():
     ctx.prec = 130
@@ -202,12 +315,13 @@ def main():
     assert all(a>b for a,b in zip(survival,survival[1:]))
     data=json.loads(INPUT.read_text())
     assert tuple(data["annuli"])==ANNULI
+    prices=reference_core_prices(widths,survival,setup(widths,survival,CASES[0]))
     for params, record in zip(CASES,data["cases"],strict=True):
         print("Core amplitudes",params.leading,params.spectator)
         rows=setup(widths,survival,params)
         W=verify_kernel(rows,record["kernel"])
-        reserve=verify_dual(rows,W,record["dual"],params)
-        verify_join(widths,survival,rows,reserve,params)
+        reserve,S=verify_dual(rows,W,record["dual"],params)
+        verify_join(widths,survival,rows,reserve,params,S,prices)
 
 
 if __name__=="__main__":

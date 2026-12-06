@@ -294,3 +294,235 @@ moment region over a larger rate interval.
 
 [Directed replay](check_three_cell_d900_angular_radial_localization_0920.py) ·
 [Exact rational width and twist packet](three_cell_d900_angular_radial_localization_0920.json).
+
+## A finite triangle comparison with exact angular discretization
+
+The following upper comparison couples the retained angular
+blocks and all radial probes through one same-label kernel.
+It applies to any balanced ordinary planar partition. To use it
+on a right contact at rate \(r\), choose an integer \(K\ge2\) and
+write
+\[
+  \mathcal C_K(r)=K(S_r(T)-1/3)-r S'_r(T).
+\]
+Value contact and the slope inequality require
+\[
+   \mathcal C_K(r)
+       \le \sum_{m=1}^{K-1}(K-m)r^m W_m(A).                     \tag{AL3}
+\]
+Indeed the full signed energy also has the terms with \(m\ge K\),
+all of which are nonpositive. This is the same signed slope
+test as above, but any useful finite cutoff may be used.
+
+### Independent jitter and common angular rotation
+
+Choose nonnegative measurable radial weights \(w_a(t)\) with
+\(\sum_a w_a=1\), and set
+\(\lambda_a=\int w_a\,d\nu>0\). A radial state \(a\) has law
+\(w_a\,d\nu/\lambda_a\). Take an angular grid of size \(J>2(K-1)\).
+A point in angular state \(k\) has angle
+\(\Theta+2\pi k/J+\xi\), where \(\Theta\) is a uniform common
+rotation and \(\xi\) is uniform on \([-\pi/J,\pi/J]\).
+Draw the radial variables and the jitters independently for
+each endpoint conditional on the common rotation, including
+when their state indices agree. Let \(F_{ab,k}\) be the
+expected same-label indicator for states \((a,0),(b,k)\).
+Then
+\[
+ \begin{split}
+ &0\le F_{ab,k}\le1,\qquad
+    F_{ab,k}=F_{ba,-k},\qquad F_{aa,0}\ge1/3,\\
+ &F_{ab,k}+F_{bc,\ell-k}-F_{ac,\ell}\le1,\qquad
+ \sum_b\frac{\lambda_b}{J}\sum_k F_{ab,k}=1/3 .                  \tag{AL4}
+ \end{split}
+\]
+The lower on \(F_{aa,0}\) follows from the sum of three
+squared conditional probabilities. Each triangle follows by
+drawing three points with the stated joint law and applying
+transitivity before taking expectation. The balance row
+averages the second endpoint over all radial and angular states,
+so this endpoint is Gaussian even conditional on \(\Theta\).
+
+For every true angular frequency \(m\), let \(Z_m\) have rows
+\[
+  (Z_m)_{ai}=\frac1{\lambda_a}\int w_a(t)a_{i,m}(t)\,d\nu(t).
+\]
+Put \(\widehat F_\ell=J^{-1}\sum_k e^{2\pi\mathrm i\ell k/J}F_{\cdot\cdot,k}\).
+With the convention \(a_{i,m}(t)=\int e^{-\mathrm im\theta}
+1_{A_i(t)}(\theta)\,d\sigma(\theta)\), common rotation gives
+\[
+       \widehat F_\ell
+           = \sum_{m\equiv\ell\ (J)}
+                \operatorname{sinc}^2(\pi m/J)\, Z_m Z_m^* ,
+          \qquad \operatorname{sinc}(x)=\sin(x)/x .             \tag{AL5}
+\]
+The sum converges absolutely entrywise by Cauchy--Schwarz
+and angular Parseval. The two jitters give the two sinc factors.
+Every alias in a nonzero frequency is positive semidefinite,
+whereas all the nonzero aliases of frequency zero vanish:
+\(\widehat F_0=Z_0 Z_0^*\). In particular all radial Gram
+constraints built using the same weights \(w_a\) can be imposed
+exactly at frequency zero. Upper comparison of a retained
+nonzero block uses the reciprocal sinc-square factor, without
+an additive angular projection error.
+
+### Consistency of overlapping radial states
+
+The Bernstein states need not have disjoint support. They
+are sampled from the same labelled plane, so their overlaps
+supply additional affine inequalities. For real vectors
+\(g,h\) of sum zero, put
+\[
+ V(g)=\tfrac12\int\left|\sum_a
+                     g_a w_a(t)/\lambda_a\right|\,d\nu(t).
+\]
+Writing \(F_k=F_{\cdot\cdot,k}\) gives
+\[
+       |g^{\mathsf T}F_k e_b|\le V(g),\qquad
+       |g^{\mathsf T}F_k h|\le2V(g)V(h).                        \tag{AL6}
+\]
+To see this condition first on the common angular rotation.
+A signed radial mixture with coefficients \(g\) and its
+bin jitter produces a label vector in \(V(g)(\Delta_3-\Delta_3)\),
+by the positive and negative parts of the signed density.
+A single state produces a vector in \(\Delta_3\). The first
+dot product is bounded in absolute value by \(V(g)\);
+two signed label vectors have norms at most \(\sqrt2 V(g)\)
+and \(\sqrt2 V(h)\). Averaging preserves both inequalities.
+In particular, neighboring states can use \(g=e_a-e_{a'}\).
+Any such fixed vectors give affine LP guards, with right
+sides computed from the state densities. For piecewise
+Bernstein densities, a directed partition at the roots of
+the corresponding polynomials gives their exact weighted
+total variations, with interval root enclosures if needed.
+
+### Radial transfer and a finite signed linear program
+
+For total Hermite degree \(m=\ell+2j\) use the normalized
+radial function
+\[
+ u_{\ell,j}(t)=
+    \sqrt{j!/(\ell+j)!}\,t^{\ell/2} L_j^{(\ell)}(t).
+\]
+If \(\widetilde u=\sum_a c_a w_a\) approximates this function
+with ordinary radial \(L^2\) error at most \(\varepsilon\), put
+\(v_a=\lambda_a c_a\). For \(\ell>0\) the computed positive
+linear row
+\[
+       \frac{2v^{\mathsf T}\operatorname{Re}\widehat F_\ell v}
+            {\operatorname{sinc}^2(\pi\ell/J)}
+\]
+majorizes the degree-\((m,\ell)\) energy computed with
+\(\widetilde u\). Indeed the latter energy is
+\(2\|v^{\mathsf T}Z_\ell\|^2\), and (AL5) supplies the matrix
+inequality for every real \(v\). At frequency zero use
+\(v^{\mathsf T}(\widehat F_0-\mathbf1\mathbf1^{\mathsf T}/3)v\).
+This is the exact radial squared norm for \(\widetilde u\)
+on the centered label profile, without assuming that
+\(\widetilde u\) has zero radial mean.
+
+The original degree-\((m,\ell)\) energy is bounded above by
+the corresponding row plus \((2/3)(2+\varepsilon)\varepsilon\).
+For this, the error in the label moment vector is bounded
+by \(\sqrt{2/3}\,\varepsilon\), counting the factor \(\sqrt2\)
+for nonzero angular frequency. Cauchy--Schwarz gives this
+from the ordinary radial norm of the centered width vector
+or \(\int2\sum_i|a_{i,\ell}|^2\,d\nu\), both at most \(2/3\)
+by balance and Parseval. The exact moment vector has norm at
+most \(\sqrt{2/3}\), since \(u_{\ell,j}\) has unit radial norm.
+The same reasoning permits imposing intervals on radial
+probe Gram entries. In particular if a diagonal \(G\) for
+an exact radial probe is in \([l,u]\), and its radial
+approximation has error at most \(\varepsilon\), its
+computed diagonal is in
+\[
+ [\,(\sqrt l-\sqrt{2/3}\varepsilon)_+^2,\,
+                 (\sqrt u+\sqrt{2/3}\varepsilon)^2\,].
+\]
+Off-diagonal entries follow by polarization, using the same
+weights for the two probes.
+
+There is also a shared error for the whole signed head.
+Write \(b_{\ell j}=(K-\ell-2j)r^{\ell+2j}\) for its
+positive weights, and \(e_{\ell j}=u_{\ell,j}-\widetilde u_{\ell,j}\).
+Then one may charge a single error in the square-root energy:
+\[
+ \left(\sum_{1\le m<K}(K-m)r^m W_m(A)\right)^{1/2}
+ \ \le\
+     \sqrt{\widetilde Q_{\mathrm{LP}}}
+    +\sqrt{2/3}\int
+          \max_\ell\left(\sum_j b_{\ell j}|e_{\ell j}(t)|^2
+                  \right)^{1/2}d\nu(t).                       \tag{AL7}
+\]
+Here the head excludes the constant degree and
+\(\widetilde Q_{\mathrm{LP}}\) is its sum of finite linear
+upper rows. For the shared error use the label
+vectors \(a_0(t)-\mathbf1/3\) and \(\sqrt2\,a_\ell(t)\) for
+\(\ell>0\). Their **combined** pointwise squared norm is
+\[
+  \sum_i (p_i(t)-1/3)^2+
+         \sum_{\ell>0}2\sum_i |a_{i,\ell}(t)|^2=\tfrac23.
+\]
+Therefore the displayed \(\sqrt{2/3}\) already applies to the
+entire head, including frequency zero with the prescribed
+centering. Apply the integral triangle inequality in the
+finite Hilbert space of Hermite moment blocks. The relaxed
+linear rows majorize the computed squares simultaneously.
+
+A choice of states requiring no step-function projection of
+the radial head is available. Cut at finite \(t=T\), put
+\(x=\sqrt t\), and use nonnegative Bernstein polynomial
+weights on subintervals of \([0,\sqrt T]\), with an extra
+tail state. Their sum is one and their span contains every
+polynomial of degree at most the Bernstein order on each
+subinterval. All \(u_{\ell,j}\) in (AL3) are polynomials in
+\(x\), of degree at most \(K-1\). Their coefficients can
+therefore be matched exactly below \(T\). The radial
+error then comes only from the omitted head moments on
+\(t>T\), bounded by Gaussian tail integrals of polynomial
+squares. The same construction represents finite Laguerre
+probes with sufficiently high order, or one can pay a
+directed \(L^2\) error in their approximation. The tail
+state preserves the balance identity in either case.
+
+Thus (AL4), any directed radial Gram intervals, and the
+linear upper on (AL3) give a checkable finite criterion for
+an entire region of radial moments. One may use a subset
+of triangles proposed by an LP solver, provided the final
+upper is certified with all error debits. This derivation
+does not show that the resulting upper is below
+\(\mathcal C_K(r)\) on the full low ray. In particular,
+a positive margin on a raster with projected head
+coefficients cannot be used without the transfer above.
+
+### Transfer-aware numerical test at .920
+
+The finite comparison has a numerical implementation at
+\(r=.920,\ K=8\), on 16 angular bins and 21 positive radial
+states. The states use degree-four Bernstein weights on
+the square-root radial intervals with endpoints
+\(0,1,2,3.15,4.9\), plus the tail state. The first-probe
+physical rectangle is enclosed by a larger set specified
+by its squared radial Gram diagonal and a loose
+cross-probe guard. The interpolated states give a
+square-root head transfer cost about \(.0027088\) in
+floating point, using a conservative constant one in
+the residual integral of (AL7).
+
+With total variation guards and triangle separation,
+five LP solves gave a transferred upper about \(3.06136\)
+against \(\mathcal C_8(.920)\doteq2.77116\).
+Some unadded triangles remain violated. This pilot
+establishes neither a right-contact exclusion nor an adverse
+feasible kernel for the complete relaxation.
+Its radial interpolation error was about \(.00947\)
+at the upper in squared energy, so shrinking that error
+alone would not close the displayed numerical bound.
+The optional Gram run adds directional positive-semidefinite
+and shared covariance guards on the same variables.
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 .venv/bin/python -Bu research/plurality-stability/experiment_three_cell_d900_joint_triangle_0920.py
+~~~
+
+[Reproducible floating-point pilot](experiment_three_cell_d900_joint_triangle_0920.py).

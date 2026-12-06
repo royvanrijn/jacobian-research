@@ -44646,7 +44646,7 @@
           "verification_note": "Bound continuous Mehler pair weights and BS3 coefficients below, then check all pivots of two rational 22-by-22 Gram duals. Enclose the signed cap quadratics over the boxes. Jointly pay the aligned Taylor costs, reference score derivative and angular rate transfer.",
           "state": "proved",
           "checker": "plurality-stability/check_three_cell_shared_core_gram_995.py",
-          "artifact_hash": "sha256:922705d1c6b2b614f6404f5c6b9fdc7f4ef09ef42ae6b4564a82d67763949678",
+          "artifact_hash": "sha256:bddd7d4be10502d3c4f88ba366dd1ff97acc33b1be6b501f899142cf2d697b8e",
           "evidence": [
             "plurality-stability/three_cell_shared_core_gram_995.json",
             "plurality-stability/three_cell_signed_two_mode_no_go_995.json"
@@ -44938,6 +44938,175 @@
               "domain": "Balanced width neighborhood and rho in [.40,.995]."
             }
           ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-CIRCULAR-OCCUPANCY-0920",
+          "title": "A logarithmic occupancy bound on the two walls incident to a common label",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md",
+          "scope": "Every balanced planar maximizer satisfies OG5 for all centers and radii at every positive correlation. In [.892,.922], it excludes every ordinary angular realization of the radius-dominant profile class OG6, including the low-positive-ray width packet, without measured Hermite moments or a contact hypothesis. In the stated high-rate noise windows it gives a positive density bound for defects traversing the annulus.",
+          "verification_note": "At a majority wall the normal score derivative is at most 3Ht/2 by keeping the score gradient and Taylor displacement together. Coarea charges each mixed circle twice. The simultaneous extra-coordinate test on the two incident walls keeps their positive label interaction.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "plurality-stability/three_cell_d900_angular_radial_localization_0920.json"
+          ],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [],
+          "bounds": [
+            {
+              "quantity": "Logarithmic linked occupancy",
+              "sense": "upper",
+              "expression": "31/10",
+              "domain": "Centered radius 2/25 at rho in [.892,.922]."
+            },
+            {
+              "quantity": "Outer-label area in a noise window",
+              "sense": "lower",
+              "expression": "R^2/6000",
+              "domain": "Traversing active wall in the annulus from R/64 to R under the stated local noise-window hypotheses."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-SHARED-UNSIGNED-CORE-MEAN-ANGULAR-995",
+          "title": "The full two .995 core-mean boxes without a leading reference sign",
+          "canonical_source": "plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md",
+          "scope": "At every rho in [.994988,.9950016] the balanced leading width coordinates and all spectator mean coordinates can independently vary across the full ST33 boxes subject to the inherited balance and tail envelopes, with ST32 removed. Strict deficits persist after the existing fine-panel transfer.",
+          "verification_note": "The same core perturbation is priced in the affine transported angular reserve and the exact aligned derivative. A balanced joint price charges their difference. The lower Gram reserve and reference derivative are replayed in directed Arb arithmetic with the explicit positive polar tail.",
+          "state": "proved",
+          "checker": "plurality-stability/check_three_cell_shared_core_gram_995.py",
+          "artifact_hash": "sha256:bddd7d4be10502d3c4f88ba366dd1ff97acc33b1be6b501f899142cf2d697b8e",
+          "evidence": [
+            "plurality-stability/three_cell_shared_core_gram_995.json",
+            "plurality-stability/three_cell_signed_two_mode_no_go_995.json"
+          ],
+          "proof_type": "Analytic comparison and directed replay",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [
+            "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_shared_core_gram_995.py"
+          ],
+          "bounds": [
+            {
+              "quantity": "First unsigned box stability deficit",
+              "sense": "lower",
+              "expression": "2.1e-7",
+              "domain": "All ordinary realizations of the first unsigned core and tail family, rho in [.994988,.9950016]."
+            },
+            {
+              "quantity": "Second unsigned box stability deficit",
+              "sense": "lower",
+              "expression": "3.4e-7",
+              "domain": "All ordinary realizations of the second unsigned core and tail family, rho in [.994988,.9950016]."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-THIN-SCHUR-EXTERIOR-SIGNED-COLUMNS",
+          "title": "Exterior comparison for arbitrary binary fiber depths with small signed columns",
+          "canonical_source": "plurality-stability/THREE_CELL_THIN_EXTERIOR_SCHUR.md",
+          "scope": "At rho>=.9, arbitrary ordinary binary transfers in the stated three separated conical exterior tubes satisfy the strict comparison under the signed-column energy test XS12. Zero signed normal columns need no total volume or rotation gauge hypothesis. A compact core composes with the stated guard.",
+          "verification_note": "The exact binary regret cancels the linear noise-stability contribution before normal rearrangement. The diagonal gain is controlled by the signed mass squared; the tangential Schur test keeps that quantity without charging the unsigned transferred mass or requiring a graph.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [],
+          "bounds": [
+            {
+              "quantity": "Exterior deficit reserve",
+              "sense": "lower",
+              "expression": "(1-rho)*L_out",
+              "domain": "Signed-column condition and separation guards in XS12."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-THIN-SCHUR-EXTERIOR-SORTED-SLOPES",
+          "title": "Exterior comparison from the slope of normal mass profiles",
+          "canonical_source": "plurality-stability/THREE_CELL_THIN_EXTERIOR_SCHUR.md",
+          "scope": "At rho>=.9, under XS15 the exterior comparison holds for arbitrary ordinary binary transfers within the conical tubes, controlled through the height and slope of the mass-matching thresholds. The balanced centroid-gauged comparison includes the explicit compact-core error. A slope bound on the actual interfaces is unnecessary.",
+          "verification_note": "Keep the signed column when sorting the exact binary deficit by two-set Borell. The sorted normal interval supplies a tangent Dirichlet debit. The odd tangential spectral split and XS9 absorb the threshold gain and retain explicit relative coercivity.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [],
+          "bounds": [
+            {
+              "quantity": "Exterior deficit with a compact core",
+              "sense": "lower",
+              "expression": "(1-rho)*L_out/3-33*(1-rho)*eta^2/sigma",
+              "domain": "XS15 with the stated exterior support, core mass eta, mass-matching slope and balance/centroid gauge."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-THIN-SCHUR-EXTERIOR-UNBOUNDED-TANGENT",
+          "title": "Exterior mass-profile coercivity on unbounded rays",
+          "canonical_source": "plurality-stability/THREE_CELL_THIN_EXTERIOR_SCHUR.md",
+          "scope": "For e<=10^(-9), XS17–XS22 remove the finite tangent cutoff from the signed slope comparison. The exterior comparison with an optional compact core holds throughout the stated conical geometry, balance and alignment assumptions and bounded Lipschitz mass-matching thresholds. Actual normal fibers can be fragmented.",
+          "verification_note": "Split the signed column profile with square-summing cutoffs. The inner profile uses the odd Hermite spectral reserve. Exact conditional Gaussian drift pays the far tangent mass through the truncated quadratic interval cost. The cutoff and gauge errors are explicit.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": [],
+          "bounds": [
+            {
+              "quantity": "Unbounded-ray exterior reserve",
+              "sense": "lower",
+              "expression": "(1-rho)*L_out/3-52*(1-rho)*eta^2/sigma",
+              "domain": "XS17 with the stated conical support, balanced centroid gauge, core mass eta and mass-matching slope."
+            }
+          ]
+        },
+        {
+          "id": "PIS-THREE-CELL-D900-POSITIVE-STATES-TRIANGLE-TRANSFER",
+          "title": "Exact angular transfer for a finite joint signed-head triangle comparison",
+          "canonical_source": "plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md",
+          "scope": "For every positive correlation, AL3–AL7 bound the finite adverse part of a right-contact slope test through a common balanced same-label kernel on weighted radial states and angular bins. Exact angular alias domination, the analytic shared radial error, and overlapping-state guards apply to every balanced ordinary planar partition. The theorem supplies a finite criterion, with no assertion of a successful full-low-ray certificate.",
+          "verification_note": "Use common angular rotation, independent endpoint jitter and joint transitivity. Discrete Fourier blocks are positive aliases of the true covariances, with exact zeroth block. Nonnegative Bernstein radial states give exact polynomial heads up to a finite Gaussian tail. Total variation bounds apply to overlapping states and a single pointwise Parseval identity controls the joint transfer error.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "plurality-stability/experiment_three_cell_d900_joint_triangle_0920.py"
+          ],
+          "proof_type": "Analytic",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "replay_commands": []
         }
       ],
       "open_questions": [
@@ -609541,7 +609710,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md",
-          "sha256": "ba2021bd22cec4f43cd721291ab0e746ef2eff20b8edd0d29ecd3840abceeb50",
+          "sha256": "74cd56df02d11ed0aa7260663d72d4eb90c9a37aaf7d54f6f6e5e1f20e0a11e5",
           "locator": "BS1–BS3, directed .995 comparison and the enlarged signed extraction obstruction"
         }
       },
@@ -609603,7 +609772,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md",
-          "sha256": "ba2021bd22cec4f43cd721291ab0e746ef2eff20b8edd0d29ecd3840abceeb50",
+          "sha256": "74cd56df02d11ed0aa7260663d72d4eb90c9a37aaf7d54f6f6e5e1f20e0a11e5",
           "locator": "ST1–ST10, directed first-mode ceiling and exact joint early anchor"
         }
       },
@@ -609664,7 +609833,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md",
-          "sha256": "ba2021bd22cec4f43cd721291ab0e746ef2eff20b8edd0d29ecd3840abceeb50",
+          "sha256": "74cd56df02d11ed0aa7260663d72d4eb90c9a37aaf7d54f6f6e5e1f20e0a11e5",
           "locator": "ST11–ST14 and the directed upper on the balanced .995 fixture"
         }
       },
@@ -609757,7 +609926,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md",
-          "sha256": "ba2021bd22cec4f43cd721291ab0e746ef2eff20b8edd0d29ecd3840abceeb50",
+          "sha256": "74cd56df02d11ed0aa7260663d72d4eb90c9a37aaf7d54f6f6e5e1f20e0a11e5",
           "locator": "ST15 and its 882-row directed certificate"
         }
       },
@@ -609816,7 +609985,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md",
-          "sha256": "ba2021bd22cec4f43cd721291ab0e746ef2eff20b8edd0d29ecd3840abceeb50",
+          "sha256": "74cd56df02d11ed0aa7260663d72d4eb90c9a37aaf7d54f6f6e5e1f20e0a11e5",
           "locator": "Width-direction chords and the full affine segment, ST16–ST18"
         }
       },
@@ -609913,7 +610082,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md",
-          "sha256": "ba2021bd22cec4f43cd721291ab0e746ef2eff20b8edd0d29ecd3840abceeb50",
+          "sha256": "74cd56df02d11ed0aa7260663d72d4eb90c9a37aaf7d54f6f6e5e1f20e0a11e5",
           "locator": "First-harmonic interpolation and a two-dimensional width family, ST19–ST21"
         }
       },
@@ -609929,7 +610098,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md",
-          "sha256": "ba2021bd22cec4f43cd721291ab0e746ef2eff20b8edd0d29ecd3840abceeb50",
+          "sha256": "74cd56df02d11ed0aa7260663d72d4eb90c9a37aaf7d54f6f6e5e1f20e0a11e5",
           "locator": "Exclusion of the full triangle of three explicit radial laws, ST22"
         }
       },
@@ -609945,7 +610114,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md",
-          "sha256": "ba2021bd22cec4f43cd721291ab0e746ef2eff20b8edd0d29ecd3840abceeb50",
+          "sha256": "74cd56df02d11ed0aa7260663d72d4eb90c9a37aaf7d54f6f6e5e1f20e0a11e5",
           "locator": "Unequal growing widths and joint angular reserves, ST23–ST27"
         }
       },
@@ -609975,7 +610144,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md",
-          "sha256": "ba2021bd22cec4f43cd721291ab0e746ef2eff20b8edd0d29ecd3840abceeb50",
+          "sha256": "74cd56df02d11ed0aa7260663d72d4eb90c9a37aaf7d54f6f6e5e1f20e0a11e5",
           "locator": "Transfer to width profiles with finely averaged balance, ST28–ST30"
         }
       },
@@ -610385,7 +610554,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_THIN_EXTERIOR_SCHUR.md",
-          "sha256": "7e0935447644dc987ca882ece77dcdd4f7b2a35b19256a43c76e4f80837c7b77",
+          "sha256": "6b543fc992e2588aba1859e3cdbf92f2f5c204bcad025101d755566d35ce0be7",
           "locator": "Binary exterior, compact overlap, and centroid-gauged wider comparison, XS1–XS11"
         }
       },
@@ -610432,7 +610601,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md",
-          "sha256": "ba2021bd22cec4f43cd721291ab0e746ef2eff20b8edd0d29ecd3840abceeb50",
+          "sha256": "74cd56df02d11ed0aa7260663d72d4eb90c9a37aaf7d54f6f6e5e1f20e0a11e5",
           "locator": "Shared first-moment Gram across allocated pairs, ST31"
         }
       },
@@ -610514,7 +610683,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md",
-          "sha256": "ba2021bd22cec4f43cd721291ab0e746ef2eff20b8edd0d29ecd3840abceeb50",
+          "sha256": "74cd56df02d11ed0aa7260663d72d4eb90c9a37aaf7d54f6f6e5e1f20e0a11e5",
           "locator": "Full active-core width boxes and the continuous rate join, ST32–ST33"
         }
       },
@@ -610530,7 +610699,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md",
-          "sha256": "b79adec655d249d49ea505c0dcd3db290af780d6cfc1b2c4d65a1e0feeab53e9",
+          "sha256": "9e49817479f99b809333a4ba9c5ddcd969cede7de85f1a6d475a74d65d8d1ad8",
           "locator": "Same-assignment centroid and local score observations, OG1"
         }
       },
@@ -610545,7 +610714,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md",
-          "sha256": "b79adec655d249d49ea505c0dcd3db290af780d6cfc1b2c4d65a1e0feeab53e9",
+          "sha256": "9e49817479f99b809333a4ba9c5ddcd969cede7de85f1a6d475a74d65d8d1ad8",
           "locator": "Coupled radial coefficient covariance and signed slope, OG2–OG4"
         }
       },
@@ -610618,7 +610787,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md",
-          "sha256": "c2313b621fe921d8313a8a6186fbaba2dde922a45e3dcbb8bc3cb635d4f5617b",
+          "sha256": "f012d42762c37e9e9a3d250604ced8839285d03094c2251cbe0439553bab9407",
           "locator": "Formal full-covariance completion and all rate anchors"
         }
       },
@@ -610633,7 +610802,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md",
-          "sha256": "c2313b621fe921d8313a8a6186fbaba2dde922a45e3dcbb8bc3cb635d4f5617b",
+          "sha256": "f012d42762c37e9e9a3d250604ced8839285d03094c2251cbe0439553bab9407",
           "locator": "Radial localization and joint clipped-frequency bound, AL1–AL2"
         }
       },
@@ -610666,6 +610835,94 @@
           "path": "plurality-stability/THREE_CELL_FRAGMENTED_WIDTH_OBSTRUCTION.md",
           "sha256": "1bae428e5c9b1da8c5bd6d015b7cea34b36b8598d6989ec9d734c7270aa504a3",
           "locator": "Balanced finite band and positive width neighborhood, FP1–FP2"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-CIRCULAR-OCCUPANCY-0920",
+        "premises": [
+          "PIS-THREE-CELL-MAXIMIZER-REGULAR-TRIPLE-STRUCTURE",
+          "PIS-THREE-CELL-MAXIMIZER-TRANSLATION-CUTS",
+          "PIS-THREE-CELL-D900-FULL-COVARIANCE-FORMAL-OBSTRUCTION-0920"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-CIRCULAR-OCCUPANCY-0920",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md",
+          "sha256": "9e49817479f99b809333a4ba9c5ddcd969cede7de85f1a6d475a74d65d8d1ad8",
+          "locator": "Circular occupancy without angular moments and a linear core probe, OG5–OG7"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-SHARED-UNSIGNED-CORE-MEAN-ANGULAR-995",
+        "premises": [
+          "PIS-THREE-CELL-SHARED-CORE-MEAN-ANGULAR-995",
+          "PIS-THREE-CELL-SHARED-HEAD-ANGULAR-ALLOCATION"
+        ],
+        "conclusion": "PIS-THREE-CELL-SHARED-UNSIGNED-CORE-MEAN-ANGULAR-995",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md",
+          "sha256": "74cd56df02d11ed0aa7260663d72d4eb90c9a37aaf7d54f6f6e5e1f20e0a11e5",
+          "locator": "Independent core mean directions without a sign condition, ST34"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-THIN-SCHUR-EXTERIOR-SIGNED-COLUMNS",
+        "premises": [
+          "PIS-THREE-CELL-THIN-SCHUR-EXTERIOR-COMPARISON"
+        ],
+        "conclusion": "PIS-THREE-CELL-THIN-SCHUR-EXTERIOR-SIGNED-COLUMNS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_THIN_EXTERIOR_SCHUR.md",
+          "sha256": "6b543fc992e2588aba1859e3cdbf92f2f5c204bcad025101d755566d35ce0be7",
+          "locator": "Arbitrary transfer depth and small signed normal margins, XS12–XS14"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-THIN-SCHUR-EXTERIOR-SORTED-SLOPES",
+        "premises": [
+          "PIS-THREE-CELL-THIN-SCHUR-EXTERIOR-COMPARISON",
+          "PIS-THREE-CELL-THIN-SCHUR-EXTERIOR-SIGNED-COLUMNS"
+        ],
+        "conclusion": "PIS-THREE-CELL-THIN-SCHUR-EXTERIOR-SORTED-SLOPES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_THIN_EXTERIOR_SCHUR.md",
+          "sha256": "6b543fc992e2588aba1859e3cdbf92f2f5c204bcad025101d755566d35ce0be7",
+          "locator": "Slope of the mass-matching thresholds and compact-core loss, XS15–XS16"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-THIN-SCHUR-EXTERIOR-UNBOUNDED-TANGENT",
+        "premises": [
+          "PIS-THREE-CELL-THIN-SCHUR-EXTERIOR-SORTED-SLOPES"
+        ],
+        "conclusion": "PIS-THREE-CELL-THIN-SCHUR-EXTERIOR-UNBOUNDED-TANGENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_THIN_EXTERIOR_SCHUR.md",
+          "sha256": "6b543fc992e2588aba1859e3cdbf92f2f5c204bcad025101d755566d35ce0be7",
+          "locator": "Unbounded tangential support and the drift reserve, XS17–XS22"
+        }
+      },
+      {
+        "id": "PROOF-PIS-THREE-CELL-D900-POSITIVE-STATES-TRIANGLE-TRANSFER",
+        "premises": [
+          "PIS-THREE-CELL-D900-JOINT-CLIPPED-FREQUENCY-LOCALIZATION"
+        ],
+        "conclusion": "PIS-THREE-CELL-D900-POSITIVE-STATES-TRIANGLE-TRANSFER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md",
+          "sha256": "f012d42762c37e9e9a3d250604ced8839285d03094c2251cbe0439553bab9407",
+          "locator": "Finite triangle comparison with exact angular discretization, AL3–AL7"
         }
       }
     ],
@@ -972684,11 +972941,14 @@
           "sha256": "5ebc0799cae804069afd35ef905181089c0d8234f241b4fd3acba62cd3480823",
           "role": "evidence",
           "claims": [
-            "PIS-THREE-CELL-SIGNED-TWO-MODE-OBSTRUCTION-995"
+            "PIS-THREE-CELL-SIGNED-TWO-MODE-OBSTRUCTION-995",
+            "PIS-THREE-CELL-SHARED-UNSIGNED-CORE-MEAN-ANGULAR-995"
           ],
           "dependencies": [
             "PIS-THREE-CELL-EXACT-DIAGONAL-VARIANCE",
-            "PIS-THREE-CELL-HIGH-RATE-ANGULAR-MODE-OBSTRUCTION"
+            "PIS-THREE-CELL-HIGH-RATE-ANGULAR-MODE-OBSTRUCTION",
+            "PIS-THREE-CELL-SHARED-CORE-MEAN-ANGULAR-995",
+            "PIS-THREE-CELL-SHARED-HEAD-ANGULAR-ALLOCATION"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -984380,16 +984640,19 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md",
-          "sha256": "ba2021bd22cec4f43cd721291ab0e746ef2eff20b8edd0d29ecd3840abceeb50",
+          "sha256": "74cd56df02d11ed0aa7260663d72d4eb90c9a37aaf7d54f6f6e5e1f20e0a11e5",
           "role": "proof",
           "claims": [
-            "PIS-THREE-CELL-BOX-SHAPE-SIGNED-ANGULAR-EXTRACTION-995"
+            "PIS-THREE-CELL-BOX-SHAPE-SIGNED-ANGULAR-EXTRACTION-995",
+            "PIS-THREE-CELL-SHARED-UNSIGNED-CORE-MEAN-ANGULAR-995"
           ],
           "dependencies": [
             "PIS-THREE-CELL-PAIR-KERNEL-ONE-HOT-OBSTRUCTION-995",
             "PIS-THREE-CELL-EXACT-WEIGHTED-FIRST-ANGULAR-MOMENT-ENVELOPE",
             "PIS-THREE-CELL-EXACT-SHARED-FIRST-MOMENT-WITH-TWO-EQUAL-CIRCULAR-MASSES",
-            "PIS-THREE-CELL-SIGNED-TWO-MODE-OBSTRUCTION-995"
+            "PIS-THREE-CELL-SIGNED-TWO-MODE-OBSTRUCTION-995",
+            "PIS-THREE-CELL-SHARED-CORE-MEAN-ANGULAR-995",
+            "PIS-THREE-CELL-SHARED-HEAD-ANGULAR-ALLOCATION"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -985760,15 +986023,21 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_THIN_EXTERIOR_SCHUR.md",
-          "sha256": "7e0935447644dc987ca882ece77dcdd4f7b2a35b19256a43c76e4f80837c7b77",
+          "sha256": "6b543fc992e2588aba1859e3cdbf92f2f5c204bcad025101d755566d35ce0be7",
           "role": "proof",
           "claims": [
-            "PIS-THREE-CELL-THIN-SCHUR-EXTERIOR-COMPARISON"
+            "PIS-THREE-CELL-THIN-SCHUR-EXTERIOR-COMPARISON",
+            "PIS-THREE-CELL-THIN-SCHUR-EXTERIOR-SIGNED-COLUMNS",
+            "PIS-THREE-CELL-THIN-SCHUR-EXTERIOR-SORTED-SLOPES",
+            "PIS-THREE-CELL-THIN-SCHUR-EXTERIOR-UNBOUNDED-TANGENT"
           ],
           "dependencies": [
             "PIS-THREE-CELL-WEIGHTED-AVERAGED-CORE-GLUING",
             "PIS-THREE-CELL-NEAR-ONE-OPEN-RAY-GRAPH-COMPARISON",
-            "PIS-THREE-CELL-NEAR-ONE-CONICAL-TUBE-EXTERIOR-COMPARISON"
+            "PIS-THREE-CELL-NEAR-ONE-CONICAL-TUBE-EXTERIOR-COMPARISON",
+            "PIS-THREE-CELL-THIN-SCHUR-EXTERIOR-COMPARISON",
+            "PIS-THREE-CELL-THIN-SCHUR-EXTERIOR-SIGNED-COLUMNS",
+            "PIS-THREE-CELL-THIN-SCHUR-EXTERIOR-SORTED-SLOPES"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -986016,17 +986285,20 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md",
-          "sha256": "b79adec655d249d49ea505c0dcd3db290af780d6cfc1b2c4d65a1e0feeab53e9",
+          "sha256": "9e49817479f99b809333a4ba9c5ddcd969cede7de85f1a6d475a74d65d8d1ad8",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-D900-ORIENTED-WINNER-LOW-RAY-0918-0922",
-            "PIS-THREE-CELL-D900-COHERENT-RADIAL-COVARIANCE-0918-0922"
+            "PIS-THREE-CELL-D900-COHERENT-RADIAL-COVARIANCE-0918-0922",
+            "PIS-THREE-CELL-D900-CIRCULAR-OCCUPANCY-0920"
           ],
           "dependencies": [
             "PIS-THREE-CELL-D900-CYCLIC-FREQUENCY-OBSTRUCTION-0920",
             "PIS-THREE-CELL-MAXIMIZER-REGULAR-TRIPLE-STRUCTURE",
             "PIS-THREE-CELL-EXACT-SIMULTANEOUS-FIRST-MOMENT-BODY",
-            "PIS-THREE-CELL-D900-CYCLIC-FIXTURE-WIDTH-FAMILY-892-950"
+            "PIS-THREE-CELL-D900-CYCLIC-FIXTURE-WIDTH-FAMILY-892-950",
+            "PIS-THREE-CELL-MAXIMIZER-TRANSLATION-CUTS",
+            "PIS-THREE-CELL-D900-FULL-COVARIANCE-FORMAL-OBSTRUCTION-0920"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -986058,16 +986330,18 @@
         },
         {
           "path": "plurality-stability/check_three_cell_shared_core_gram_995.py",
-          "sha256": "922705d1c6b2b614f6404f5c6b9fdc7f4ef09ef42ae6b4564a82d67763949678",
+          "sha256": "bddd7d4be10502d3c4f88ba366dd1ff97acc33b1be6b501f899142cf2d697b8e",
           "role": "evidence",
           "claims": [
-            "PIS-THREE-CELL-SHARED-CORE-MEAN-ANGULAR-995"
+            "PIS-THREE-CELL-SHARED-CORE-MEAN-ANGULAR-995",
+            "PIS-THREE-CELL-SHARED-UNSIGNED-CORE-MEAN-ANGULAR-995"
           ],
           "dependencies": [
             "PIS-THREE-CELL-SHARED-HEAD-ANGULAR-ALLOCATION",
             "PIS-THREE-CELL-BOX-SHAPE-SPECTATOR-TRANSPORT-995",
             "PIS-THREE-CELL-ASYMMETRIC-LEADING-TAIL-DIRECTIONS-995",
-            "PIS-THREE-CELL-QUADRATIC-RADIAL-AVERAGING-RIGHT-CONTACT"
+            "PIS-THREE-CELL-QUADRATIC-RADIAL-AVERAGING-RIGHT-CONTACT",
+            "PIS-THREE-CELL-SHARED-CORE-MEAN-ANGULAR-995"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -986081,13 +986355,15 @@
           "sha256": "ecf8f336744b5bb471f7408c4b9c0230e863a4a3d74d85a0d287336596681df5",
           "role": "evidence",
           "claims": [
-            "PIS-THREE-CELL-SHARED-CORE-MEAN-ANGULAR-995"
+            "PIS-THREE-CELL-SHARED-CORE-MEAN-ANGULAR-995",
+            "PIS-THREE-CELL-SHARED-UNSIGNED-CORE-MEAN-ANGULAR-995"
           ],
           "dependencies": [
             "PIS-THREE-CELL-SHARED-HEAD-ANGULAR-ALLOCATION",
             "PIS-THREE-CELL-BOX-SHAPE-SPECTATOR-TRANSPORT-995",
             "PIS-THREE-CELL-ASYMMETRIC-LEADING-TAIL-DIRECTIONS-995",
-            "PIS-THREE-CELL-QUADRATIC-RADIAL-AVERAGING-RIGHT-CONTACT"
+            "PIS-THREE-CELL-QUADRATIC-RADIAL-AVERAGING-RIGHT-CONTACT",
+            "PIS-THREE-CELL-SHARED-CORE-MEAN-ANGULAR-995"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -986098,16 +986374,18 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md",
-          "sha256": "c2313b621fe921d8313a8a6186fbaba2dde922a45e3dcbb8bc3cb635d4f5617b",
+          "sha256": "f012d42762c37e9e9a3d250604ced8839285d03094c2251cbe0439553bab9407",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-D900-FULL-COVARIANCE-FORMAL-OBSTRUCTION-0920",
-            "PIS-THREE-CELL-D900-JOINT-CLIPPED-FREQUENCY-LOCALIZATION"
+            "PIS-THREE-CELL-D900-JOINT-CLIPPED-FREQUENCY-LOCALIZATION",
+            "PIS-THREE-CELL-D900-POSITIVE-STATES-TRIANGLE-TRANSFER"
           ],
           "dependencies": [
             "PIS-THREE-CELL-D900-CYCLIC-FREQUENCY-OBSTRUCTION-0920",
             "PIS-THREE-CELL-D900-COHERENT-RADIAL-COVARIANCE-0918-0922",
-            "PIS-THREE-CELL-D900-FULL-COVARIANCE-FORMAL-OBSTRUCTION-0920"
+            "PIS-THREE-CELL-D900-FULL-COVARIANCE-FORMAL-OBSTRUCTION-0920",
+            "PIS-THREE-CELL-D900-JOINT-CLIPPED-FREQUENCY-LOCALIZATION"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -986180,12 +986458,15 @@
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-D900-FULL-COVARIANCE-FORMAL-OBSTRUCTION-0920",
-            "PIS-THREE-CELL-D900-JOINT-CLIPPED-FREQUENCY-LOCALIZATION"
+            "PIS-THREE-CELL-D900-JOINT-CLIPPED-FREQUENCY-LOCALIZATION",
+            "PIS-THREE-CELL-D900-CIRCULAR-OCCUPANCY-0920"
           ],
           "dependencies": [
             "PIS-THREE-CELL-D900-CYCLIC-FREQUENCY-OBSTRUCTION-0920",
             "PIS-THREE-CELL-D900-COHERENT-RADIAL-COVARIANCE-0918-0922",
-            "PIS-THREE-CELL-D900-FULL-COVARIANCE-FORMAL-OBSTRUCTION-0920"
+            "PIS-THREE-CELL-D900-FULL-COVARIANCE-FORMAL-OBSTRUCTION-0920",
+            "PIS-THREE-CELL-MAXIMIZER-REGULAR-TRIPLE-STRUCTURE",
+            "PIS-THREE-CELL-MAXIMIZER-TRANSLATION-CUTS"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -986193,6 +986474,23 @@
           ],
           "statements": [],
           "explanation": "Formal full-covariance completion and all rate anchors"
+        },
+        {
+          "path": "plurality-stability/experiment_three_cell_d900_joint_triangle_0920.py",
+          "sha256": "26fd20499a5ecfed7e4472006c23fb20515328993bccb68c2f6646f8e0a60be3",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-D900-POSITIVE-STATES-TRIANGLE-TRANSFER"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-JOINT-CLIPPED-FREQUENCY-LOCALIZATION"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Finite triangle comparison with exact angular discretization, AL3–AL7"
         }
       ]
     },

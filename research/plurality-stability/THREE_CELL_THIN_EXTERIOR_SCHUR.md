@@ -372,6 +372,458 @@ since \(\epsilon\le(1-r)/8<\epsilon_w\).
 This wider comparison does not imply arbitrary-winner entry
 into the strips or control of the separating annulus.
 
+## Arbitrary transfer depth with small signed normal margins
+
+A separate cancellation permits arbitrary normal depth inside
+a conical strip. Retain \(9/10\le r<1\), \(3\sigma\le a\le1\),
+and choose \(0<\alpha\le1/8\). Suppose that the only transfers
+use the two incident labels in the three ray tubes
+\(\{s\ge a,\ |t|\le\alpha s\}\). For each ray use the scalar
+binary transfer \(d_j(s,t)\), with \(1_{\{t>0\}}+d_j(s,t)\)
+its modified upper fiber, and define
+\[
+ m_j(s)=\int d_j(s,t)\,d\gamma_1(t),\qquad
+ L_{H,j}=-\int d_j(s,t)\,[2\Phi(rt/\sigma)-1]\,
+                              d\gamma_1(s)d\gamma_1(t).
+\]
+Assume the signed column bound and exterior separation guard
+\[
+          \sum_j\|m_j\|_2^2\le\frac{\sigma}{4}\sum_j L_{H,j},
+      \qquad 576\exp[-a^2/(6e^2)]\le(1-r)/4 .              \tag{XS12}
+\]
+Then the actual simplex score regret \(L_{\rm out}\) satisfies
+\[
+               S_r(T)-S_r(U)\ge (1-r)L_{\rm out}.           \tag{XS13}
+\]
+The bound needs no balance, interface regularity or restriction
+to graphs. In particular it applies when the signed Gaussian
+mass vanishes on each normal fiber, even if the positive and
+negative transfers in that fiber have large depth.
+
+On one normal fiber use \(Q(B),L(B)\) as in (XS1), and put
+\(m=\gamma_1(B)-1/2\). The identity
+\[
+                        Q(B)-L(B)
+       =\langle1_B,T_r1_B\rangle-\langle1_{H_1},T_r1_{H_1}\rangle-m
+\]
+cancels the score pairing with \(H_1\). Borell's inequality
+bounds the right side above by its value on the upper half-line
+of mass \(1/2+m\), independently of the shape or depth of \(B\).
+Its threshold \(g\), reflected if necessary, therefore gives
+\[
+ Q(B)-L(B)\le
+  2\int_0^{|g|}\phi(t)[\Phi((1-r)t/\sigma)-1/2]\,dt
+ \le \frac{2(1-r)\phi(0)}{\sigma}\,
+                              [\phi(0)-\phi(|g|)].
+\]
+The scalar inequality
+\[
+                 \phi(0)-\phi(z)
+                    \le4\phi(0)[\Phi(z)-1/2]^2,\qquad z\ge0
+\]
+follows by differentiating the right side minus the left.
+Its derivative divided by \(\phi(z)\) is
+\(8\phi(0)[\Phi(z)-1/2]-z\). This expression starts at zero
+with positive derivative, is strictly concave on the positive
+half-line, and tends to minus infinity. The original difference
+vanishes both at zero and in the limit at infinity. Thus it is
+nonnegative, which proves
+\[
+                        Q(B)\le L(B)+
+                                  \frac{4(1-r)}{\pi\sigma}\,m^2 .
+                                                               \tag{XS14}
+\]
+All these bounds include the infinite thresholds by continuity.
+
+Tensor (XS2), with \(\kappa\le r\), with the positive normal
+OU operator and use (XS14). The sum of the three scalar
+self energies is at most
+\[
+       r\sum_j L_{H,j}+\frac{4r(1-r)}{\pi\sigma}\sum_j\|m_j\|_2^2
+       \le [1-2(1-r)/3]\sum_j L_{H,j}.
+\]
+The reflection comparison in (XS4) holds at every depth in
+these tubes, with \(L_j\ge(1-\delta_*)L_{H,j}\) and
+\(\delta_*=\exp[-r^2a^2/(2\sigma^2)]\). The ray tubes are
+separated by distance at least \(a\): for tangential
+coordinates \(s,v\ge a\), the separation of the two ray
+points is at least \(\sqrt3(s+v)/2\), and the normal offsets
+cost at most \(\alpha(s+v)\).
+Thus (XS5) and (XS12) charge the cross terms at most
+\((1-r)L_{\rm out}/4\). Also
+\(\delta_*\le (1-r)/2304\).
+The factor two on a vectorial binary self energy then gives
+\[
+ S_r(T)-S_r(U)
+   \ge\left[2\,\frac{2(1-r)/3-\delta_*}{1-\delta_*}
+                               -\frac{1-r}{4}\right]L_{\rm out}
+   \ge(1-r)L_{\rm out}.
+\]
+This proves (XS13). An arbitrary compact core in \(B_\ell\)
+can be joined under (XS6) with \(\epsilon=1-r\), using (WG5)
+as before. That separated comparison still has no balance
+condition.
+
+### Balance and centroid alignment do not supply (XS12)
+
+For a fixed \(r\), take two nonnegative smooth bumps
+\(\psi_1,\psi_2\) with disjoint compact tangent supports in
+\((a,\infty)\). Choose \(c>0\) so that
+\(\int s(\psi_1-c\psi_2)d\gamma_1=0\).
+On all three rays use the same increasing binary graph with
+signed column mass
+\(m(s)=\varepsilon(\psi_1(s)-c\psi_2(s))\), or equivalently
+threshold \(g(s)=\Phi^{-1}(1/2-m(s))\).
+For small \(\varepsilon>0\) these changes are in the three
+conical tubes and are ordinary. Cyclic equivariance makes
+the entire partition exactly balanced, also at every radius.
+The common centroid rotation derivative vanishes because
+\(\sum_j\langle s,m_j\rangle=0\). Since the reference
+centroid overlap remains positive for small \(\varepsilon\),
+this is its maximizing rotational alignment.
+
+Nevertheless for each ray
+\[
+                 \frac{\|m\|_2^2}{\sigma L_H}\longrightarrow\frac1r
+                      \qquad(\varepsilon\downarrow0).
+\]
+Indeed \(m^2=\phi(0)^2g^2+o(g^2)\) and the score regret on
+each fiber is \(r\phi(0)^2g^2/\sigma+o(g^2)\), uniformly
+on the bounded support at the fixed correlation.
+The partitions can also have arbitrarily small smooth slopes.
+This family shows that the small signed-column hypothesis
+needs information beyond exact global balance and the common
+rotation gauge. It does not assert stationarity of these
+graph deformations. Controlling the normal transport mode
+for arbitrary maximizing collars still requires an additional
+argument.
+
+## Control by the slope of the mass-matching thresholds
+
+The signed amplitude condition in (XS12) can be replaced by
+a slope condition on the three mass-matching thresholds.
+Use the same conical tubes, with \(3\sigma\le a\le1\) and
+\(\alpha\le1/8\). The actual normal fibers need not be graphs,
+and their transfers need no noise-scale depth bound.
+Require exact balance and the common centroid rotation gauge
+of (XS9) in the same frame as the support assumptions.
+An arbitrary compact core in \(B_\ell\) is allowed, as in
+(XS7). Write \(\eta\) for the Gaussian mass of its defect.
+
+For some \(M>0\), suppose the signed column masses \(m_j\)
+vanish for \(s>M/e\). Let \(g_j=\Phi^{-1}(1/2-m_j)\) be the
+corresponding thresholds, extended by zero off their tangent
+supports. Put \(d_0=1-r\), and assume
+\[
+  \max_j\|g_j\|_\infty\le1/10,\qquad
+  \max_j\operatorname{Lip}(g_j)\,D\le1/2,\qquad
+  D=M+\sqrt{2\log(1000/d_0)},\qquad
+  576\exp[-a^2/(6e^2)]\le d_0/8 .
+                                                               \tag{XS15}
+\]
+For the exterior part \(U_{\rm out}\), with the core restored
+to \(T\), one then has
+\[
+      S_r(T)-S_r(U_{\rm out})\ge
+             \frac{d_0}{3}L_{\rm out}-\frac{33d_0}{\sigma}\eta^2 .
+                                                               \tag{XS16}
+\]
+With an arbitrary core, (XS6) with \(\epsilon=d_0/3\) and
+the usual compact-core radius guard give the conclusion
+(XS7). The core error in (XS16) fits inside half of the area
+reserve in (WG5).
+
+### Sorting and the threshold kinetic term
+
+On one ray write \(Q_r(d_j)\) for the scalar self energy in
+two dimensions, and \(L_{H,j}\) for its halfplane regret.
+Their difference is the difference of the single-label
+stabilities minus the change of mass, by the same algebra
+as (XS14). The mass on each tangential fiber is fixed.
+Applying the one-dimensional two-set Borell inequality
+to every pair of normal fibers shows that \(Q_r(d_j)-L_{H,j}\)
+can only increase when all these fibers are replaced by the
+upper half-lines with thresholds \(g_j\).
+This preserves all \(m_j(s)\). Only a self comparison on
+each ray is used. Interactions between distinct rays will
+be bounded for the original assignment.
+
+Let \(f_s(u)=1_{\{u>g_j(s)\}}-1_{\{u>0\}}\) be the sorted
+normal transfer and write \(Q^\perp(v)=\langle v,T_rv\rangle\)
+in the normal coordinate. For the sorted graph the scalar
+deficit equals
+\[
+ L_{H,j}^{\rm sort}-Q_r(f)
+   = \int [L(f_s)-Q^\perp(f_s)]d\gamma_1(s)
+     +\tfrac12\iint p_r(s,t)Q^\perp(f_s-f_t)\,ds\,dt ,
+\]
+where \(L(f_s)=-\langle f_s,2T_r1_{\{t>0\}}-1\rangle\)
+and \(p_r\) is the joint tangent Gaussian density.
+The threshold derivative from (XS1) gives the diagonal bound
+\[
+    Q^\perp(f_s)-L(f_s)
+     \le\frac{d_0}{\sigma}\phi(0)^2g_j(s)^2
+     \le \frac{51d_0}{50\sigma} m_j(s)^2 .
+\]
+For the last inequality use
+\(|m_j(s)|\ge\phi(0)|g_j(s)|\exp(-g_j(s)^2/2)\).
+
+The difference \(f_s-f_t\) is a signed indicator of the
+interval between the two thresholds, so its normal quadratic
+energy satisfies
+\[
+ Q^\perp(f_s-f_t)\ge
+ \sigma^{-1}\exp\!\left(-\frac{r|g_j(s)-g_j(t)|^2}{2\sigma^2}\right)
+                 |m_j(s)-m_j(t)|^2 .
+\]
+Here the normal Mehler kernel has the displayed difference
+exponent and a further nonnegative exponent in the two
+absolute normal coordinates. On \(|s-t|\le D\sigma\)
+the displayed multiplier excluding \(1/\sigma\) is at
+least \(\exp(-1/8)>7/8\).
+
+### Tangential spectral reserve and the core correction
+
+Write \(M_2=\sum_j\|m_j\|_2^2\).
+The same odd-OU decomposition as in (XS10), now acting on
+the scalar profiles \(m_j\), gives
+\[
+ \sum_j\langle m_j,(I-T_r)m_j\rangle
+ \ge (1-r^3-\zeta)M_2
+          -(r-r^3)\,2\sum_j|\langle s,m_j\rangle|^2
+ \ge (2d_0-\zeta)M_2-22d_0\eta^2 .
+\]
+The last step uses (XS9) and
+\(1+\tfrac35(r+r^2)>2\). The reflected term
+\(\zeta\le\exp[-(1+r)^2a^2/(2\sigma^2)]\le d_0/4608\)
+is paid by (XS15).
+
+If \(m_j(s)\ne0\), the conditional tangent mean \(rs\)
+differs from \(s\) by at most \(M\sigma\). Thus the outer
+tail \(|s-t|>D\sigma\) in the tangent Dirichlet form costs
+at most \(d_0M_2/250\):
+use \((m_j(s)-m_j(t))^2\le2(m_j(s)^2+m_j(t)^2)\)
+and the conditional tail probability
+\(2\exp[-(D-M)^2/2]=d_0/500\).
+The sorted kinetic debit is therefore at least
+\[
+       \frac7{8\sigma}
+         \big[(2d_0-\zeta-d_0/250)M_2-22d_0\eta^2\big].
+\]
+The sorting comparison and the diagonal bound imply
+\[
+ \sum_j[L_{H,j}-Q_r(d_j)]
+            \ge \frac{7d_0}{10\sigma}M_2
+                                      -\frac{22d_0}{\sigma}\eta^2 .
+\]
+The separate tensor bound (XS14) gives a lower bound
+\(d_0\sum_j L_{H,j}-(4d_0/(3\sigma))M_2\) for the same
+scalar deficit. Use three quarters of the kinetic estimate
+and one quarter of the latter estimate to retain
+\(d_0\sum_j L_{H,j}/4-33d_0\eta^2/(2\sigma)\).
+
+For the original three-ray assignment the reference spectator
+changes each \(L_{H,j}\) by at most the factor loss
+\(\delta_*\le d_0/4608\), and the cross term is at most
+\(d_0L_{\rm out}/8\) by (XS5) and (XS15). Doubling the
+scalar self deficit gives (XS16), since
+\(2(1/4-1/4608)-1/8>1/3\).
+In the compact-core case
+\(\eta\le e^2m_R/(2\pi)\), so \(33d_0\eta^2/\sigma\le e^5m_R^2\),
+absorbed as after (XS11).
+This controls the signed normal mass mode by tangent motion.
+It leaves the slope condition on the mass-matching profiles,
+their finite outer tangent cutoff, and the geometric tube
+entry to be shown for arbitrary actual maximizers.
+
+## Control by profile slope without an outer cutoff
+
+The finite tangent-support assumption in (XS15) can be removed.
+Retain its balance and centroid gauge, the conical tubes, the
+optional compact core, and \(\max_j\|g_j\|_\infty\le1/10\).
+Instead assume
+\[
+  0<e\le10^{-9},\qquad
+  \max_j\operatorname{Lip}(g_j)\,D\le1/2,\qquad
+  D=1+\sqrt{2\log(1000/d_0)},\qquad
+  576\exp[-a^2/(6e^2)]\le d_0/20 ,                         \tag{XS17}
+\]
+where \(d_0=1-r\). The signed column profiles and their
+mass-matching thresholds can have unbounded tangent support.
+The exterior part then satisfies
+\[
+     S_r(T)-S_r(U_{\rm out})\ge
+             \frac{d_0}{3}L_{\rm out}-\frac{52d_0}{\sigma}\eta^2 .
+                                                               \tag{XS18}
+\]
+As before, the compact-core area reserve and (XS6) with
+\(\epsilon=d_0/3\) give the full strict comparison for a
+separated core. The theorem still assumes tube geometry
+and a slope bound for the mass-matching thresholds.
+
+### Retain two parts of the sorted kinetic energy
+
+Use the sorting comparison and exact sorted kinetic energy
+from (XS16), and write \(\mathcal K\) for the sum over rays of
+the positive tangent-pair term
+\(\tfrac12\iint p_r(s,t)Q^\perp(f_s-f_t)\,ds\,dt\).
+In addition to its close-pair squared-difference bound,
+\[
+                 Q^\perp(f_s-f_t)\ge
+                     \tfrac1{10}\Psi_\sigma(m_j(s)-m_j(t)),
+    \qquad    \Psi_\sigma(v)=\min(v^2/\sigma,|v|).
+\]
+Indeed \(f_s-f_t\) is the signed indicator of an interval
+\(I\subset[-1/10,1/10]\).
+If its length is at most \(\sigma\), the normal Gaussian-relative
+kernel on \(I^2\) is at least \(\exp(-1/2)/\sigma>.6/\sigma\).
+For a longer interval subdivide it into equal lengths between
+\(\sigma/2\) and \(\sigma\). Each subinterval has Gaussian
+mass at least \(.19\sigma\), because the density on this
+normal region exceeds \(.38\). Applying the same kernel
+lower bound on each diagonal subinterval gives at least
+\(.114\) times the total Gaussian mass of \(I\).
+
+For a scalar profile \(v\) define
+\[
+ E_D(v)=\tfrac12\iint_{\{|s-t|\le D\sigma\}}
+                       p_r(s,t)(v(s)-v(t))^2\,ds\,dt,\qquad
+ B(v)=\iint p_r(s,t)\Psi_\sigma(v(s)-v(t))\,ds\,dt .
+\]
+The two kinetic lower bounds, at respective weights \(9/10\)
+and \(1/10\), therefore give
+\[
+           \mathcal K\ge
+        \frac{9}{10}\frac7{8\sigma}\sum_j E_D(m_j)
+                                  +\frac1{200}\sum_j B(m_j).
+                                                               \tag{XS19}
+\]
+
+### Cutoffs and the distant drift
+
+Take the fixed physical \(R_0=10^6\).
+Let \(\chi=1,\ \psi=0\) for \(s\le R_0\),
+\(\chi=0,\ \psi=1\) for \(s\ge2R_0\), and use
+\(\chi=\cos(\pi(s-R_0)/(2R_0))\),
+\(\psi=\sin(\pi(s-R_0)/(2R_0))\) in between.
+Their Lipschitz constants are below \(2/R_0\).
+For \(\omega=\chi,\psi\) let
+\[
+ C_\omega(v)=\iint p_r(s,t)(\omega(s)-\omega(t))^2v(t)^2\,ds\,dt .
+\]
+For profiles supported on \(t\ge a\), one has
+\[
+                    C_\omega(v)\le
+                      \frac{9e^2}{R_0^2}\|v\|_2^2.         \tag{XS20}
+\]
+When \(t\le4R_0\), the conditional second moment of
+\(s-t\) is \(\sigma^2+d_0^2t^2\le2e^2\), since
+\(eR_0\le10^{-3}\). Apply the Lipschitz bound.
+For \(t>4R_0\), the conditional observation must fall below
+\(2R_0\) for the cutoff difference to be nonzero.
+Its probability is at most \(\exp(-R_0^2/e^2)\le e^2/R_0^2\).
+These two estimates give (XS20).
+
+The algebraic cutoff inequalities are
+\[
+ E_D(m)\ge \tfrac{10}{11}E_D(\chi m)-5C_\chi(m),\qquad
+ B(m)\ge \tfrac12 B(\psi m)-C_\psi(m)/\sigma .              \tag{XS21}
+\]
+For the first write \(\chi(s)m(s)-\chi(t)m(t)\) as the sum
+of \(\chi(s)(m(s)-m(t))\) and
+\((\chi(s)-\chi(t))m(t)\), and use
+\((u+v)^2\le(11/10)u^2+11v^2\). For the second use the same
+decomposition with \(\psi\), and
+\(\Psi_\sigma(u+v)\le 2\Psi_\sigma(u)+2v^2/\sigma\).
+This follows from monotonicity in absolute value and
+\(\Psi_\sigma(a+b)\le2[\Psi_\sigma(a)+\Psi_\sigma(b)]\)
+for \(a,b\ge0\), splitting at \(\max(a,b)=\sigma\).
+
+To quantify the tail drift let \(v=\psi m_j\) and \(V=\|v\|_2^2\).
+It is supported in \(s\ge R_0\) and \(|v|\le1\).
+The conditional sign mean is
+\[
+ \mathbb E[\operatorname{sgn}(S-T)\mid S=s]
+        =2\Phi(d_0s/\sigma)-1\ge eR_0/5 \quad(s\ge R_0).
+\]
+Use monotonicity and the normal density on \([0,1]\) at
+\(d_0 R_0/\sigma\le1\).
+Exchange the two observations, then split at
+\(|v(S)-v(T)|=\sigma\). Cauchy--Schwarz on the smaller
+differences and the boundedness of \(v\) on the larger ones give
+\[
+ \frac{eR_0}{5}V
+ \le \frac12\mathbb E[\operatorname{sgn}(S-T)(v(S)^2-v(T)^2)]
+ \le \sqrt{\sigma B(v)V}+B(v).
+\]
+It follows that \(B(\psi m_j)\ge eR_0\|\psi m_j\|_2^2/100\):
+inserting a smaller bound on the right would give at most
+\(eV[\sqrt{R_0/100}+R_0/100]\), less than \(eR_0V/5\)
+for \(V>0\).
+
+### Inner spectral reserve and the final budget
+
+Put \(M_2=\sum_j\|m_j\|_2^2\),
+\(V_\chi=\sum_j\|\chi m_j\|_2^2\), and
+\(V_\psi=\sum_j\|\psi m_j\|_2^2\), so
+\(M_2=V_\chi+V_\psi\).
+The leading mode estimate (XS9) for the three inner profiles
+becomes
+\[
+    2\sum_j |\langle s,\chi m_j\rangle|^2
+              \le \tfrac25 V_\chi+22\eta^2+10^{-6}M_2 .
+                                                               \tag{XS22}
+\]
+Indeed let \(G_0=\gamma_1([R_0,\infty))\) and
+\(G_2=\int_{R_0}^\infty s^2\,d\gamma_1(s)\).
+The centered squared means after the cutoff are at most
+\(2|m_{\rm in}|^2/3+2G_0M_2\).
+The squared sum of the first tangent moments is at most
+\(2|M_{\rm in}|^2+6G_2M_2\).
+These follow by Cauchy--Schwarz on the removed tails.
+Insert them into the first bound of (XS9).
+The tail error is at most \((30G_0+4G_2)M_2\).
+Since \(G_0\le1/(2R_0^2)\) and \(G_2\le3/(2R_0^2)\),
+it is covered by the displayed allowance. The same compact
+core bounds as in (XS9) give the \(22\eta^2\) term.
+
+The odd plus reflected tangent decomposition now yields
+\[
+ \sum_j\langle \chi m_j,(I-T_r)\chi m_j\rangle
+     \ge (2d_0-\zeta)V_\chi-44d_0\eta^2-2\cdot10^{-6}d_0M_2.
+\]
+The inner profiles vanish for \(s>2R_0\), so the lost
+\(|s-t|>D\sigma\) part has magnitude at most \(d_0 V_\chi/250\)
+by the argument from (XS16), with the conditional drift now
+below \(\sigma\).
+The guard in (XS17) gives \(\zeta\le d_0/11520\).
+
+Insert these bounds into (XS19)–(XS21). The inner coefficient
+on \(d_0V_\chi/\sigma\) is at least
+\(\tfrac{63}{88}(2-\tfrac1{11520}-\tfrac1{250})>1.42\).
+The tail coefficient is at least \(e R_0 V_\psi/40000
+=25 e V_\psi\), which is at least \(1.42d_0V_\psi/\sigma\).
+The combined cutoff error is at most
+\(36 e^2 M_2/(\sigma R_0^2)\).
+The additional exponentially distant gauge error is at most
+\(2\cdot10^{-6}d_0M_2/\sigma\).
+After subtracting the threshold diagonal cost
+\((51/50)d_0M_2/\sigma\) from (XS16), these margins give
+\[
+ \sum_j[L_{H,j}-Q_r(d_j)]
+       \ge .35\,d_0 M_2/\sigma-32d_0\eta^2/\sigma.
+\]
+Mix four fifths of this bound with one fifth of the
+unsigned tangent tensor estimate following (XS14).
+This keeps \(d_0\sum_j L_{H,j}/5\), and the combined
+coefficient on \(M_2\) is nonnegative.
+The spectator loss is at most \(\delta_*\le d_0/11520\)
+and the distinct-ray cross loss at most \(d_0L_{\rm out}/20\).
+Thus the vector stability deficit obeys (XS18) since
+\(2(1/5-1/11520)-1/20>1/3\).
+For a compact core, \(52d_0\eta^2/\sigma\le e^5m_R^2\)
+as in (XS16), which finishes the comparison.
+
 ## Dependencies
 
 [Gaussian global score row and compact comparison (WG2), (WG5)](THREE_CELL_WEIGHTED_AVERAGED_GLUING.md)

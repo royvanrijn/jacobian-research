@@ -1996,6 +1996,12 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Joint radial localization excludes enlarged low-ray observation region through .9202 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md) |
 | An exact radius growth test excludes guarded defect clusters | Internal result | proved | [Source](../plurality-stability/THREE_CELL_THIN_EXTERIOR_PROPAGATION.md) |
 | Fragmented slices beat every consecutive realization at balanced positive widths | Internal result | proved | [Source](../plurality-stability/THREE_CELL_FRAGMENTED_WIDTH_OBSTRUCTION.md) |
+| A logarithmic occupancy bound on the two walls incident to a common label | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ORIENTED_WINNER_AND_GRAM_0920.md) |
+| The full two .995 core-mean boxes without a leading reference sign | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md) |
+| Exterior comparison for arbitrary binary fiber depths with small signed columns | Internal result | proved | [Source](../plurality-stability/THREE_CELL_THIN_EXTERIOR_SCHUR.md) |
+| Exterior comparison from the slope of normal mass profiles | Internal result | proved | [Source](../plurality-stability/THREE_CELL_THIN_EXTERIOR_SCHUR.md) |
+| Exterior mass-profile coercivity on unbounded rays | Internal result | proved | [Source](../plurality-stability/THREE_CELL_THIN_EXTERIOR_SCHUR.md) |
+| Exact angular transfer for a finite joint signed-head triangle comparison | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md) |
 
 **Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
 

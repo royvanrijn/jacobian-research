@@ -1996,3 +1996,104 @@ holds for an actual right contact in the band.
 
 [Exact shared-Gram input](three_cell_shared_core_gram_995.json)
 · [Directed checker](check_three_cell_shared_core_gram_995.py).
+
+
+### Independent core mean directions without a sign condition
+
+Drop (ST32) from the two families in (ST33), keeping their full
+amplitude boxes, exact balance, tail envelopes and coefficient
+intervals. Every ordinary angular realization then has
+\(S_\rho(T)-S_\rho(A)>2.1\cdot10^{-7}\) in the first box and
+\(>3.4\cdot10^{-7}\) in the second, for every
+\(\rho\in[.994988,.9950016]\).                              \(\tag{ST34}\)
+
+Thus all ten independent balanced leading directions are present
+in both signs. The eleven spectator means remain independently
+selectable, with their common mean repaired in the tail. The
+fine-panel transfer described above holds for these unsigned
+targets as well. After its \(1.08\cdot10^{-7}\) debit the respective
+strict bounds are \(10^{-7}\) and \(2.3\cdot10^{-7}\).
+
+Let \(h_i,g_i\) be the constant perturbations on \(I_i\) and
+\(\delta_i=(h_i,-h_i/2+g_i,-h_i/2-g_i)\). At the reference
+\(p_{ik}^0\) put \(a^0_{ik}=\sin(\pi p^0_{ik})/\pi\).
+Use the same matrices \(M_k\) and constraints (ST31). For
+\(v_{ik}=|\delta_{ik}|_{\max}\) and \(G_{ik}=(M_ka_k^0)_i\),
+\[
+ \left|a_{ik}-a^0_{ik}\right|
+       \le v_{ik}\cos(\pi(p_{ik}^0-v_{ik})),\qquad
+ \left|a_{ik}-a^0_{ik}-\delta_{ik}\cos(\pi p_{ik}^0)\right|
+       \le \frac{\pi v_{ik}^2}{2}\sin(\pi(p_{ik}^0+v_{ik})).
+\]
+The width box lies in \((0,1/2)\), so the cosine derivative bound
+uses its left endpoint and the sine curvature bound its right
+endpoint. Expanding \(\sum_k a_k^{\mathsf T}M_ka_k\) and
+subtracting the absolute quadratic and sine curvature errors
+leaves an affine angular reserve
+\[
+ J_0+\sum_i \bigl(\omega_i h_i+\chi_i g_i\bigr)
+\]
+at \(r_0=.995\). The coefficients are those of
+\(2\sum_{ik}G_{ik}\cos(\pi p_{ik}^0)\delta_{ik}\).
+
+In (TA6) call the left factor \(\eta_l\). Define
+\[
+ q=\frac{d_{r_0}}{r_0}
+          \left(\frac{u}{d_u}-\frac{r_0}{d_{r_0}}\right),\qquad
+ \eta_u=e^{-16q},\qquad
+ \varepsilon_u=\eta_u q C e^{-16}.
+\]
+For \(J>0\), (TA7) at cutoff 16 bounds the right-hand transported
+loss below by \(\eta_u J-\varepsilon_u\), using
+\(e^{-v}\ge1-v\) with \(v=qCe^{-16}/J\).
+Thus the affine reserve applies on both rate slabs, multiplied
+by \(\eta_l,\eta_u\) and with the debit \(\varepsilon_u\) on the
+right. The same \(h_i,g_i\) are used in the angular and aligned
+terms throughout.
+
+For the exact reference charge \(P_i h_i\), differentiate the
+polar expansion of the aligned stability (JR8) at \(p^0\).
+With \(d=d_{r_0}\), let \(u_{ni}=\mu_n(I_i)\) for
+\(\mu_n=\operatorname{Gamma}(1+n/2,d)\), and let
+\(b_{nm}=\Gamma(1+n/2)^2/(((n-m)/2)!((n+m)/2)!)\). The summation
+uses signed \(m\) with \(|m|\le n\) and \(m\equiv n\bmod 2\).
+Put \(c_m(w)=\sin(\pi mw)/(\pi m)\) for \(m\ne0\) and \(c_0(w)=w\).
+Writing \(I_j\) here for all fixture annuli, the integrated
+price is
+\[
+ P_i=2d\sum_{n\ge0} r_0^n u_{ni}
+       \sum_m b_{nm}\left[
+        \cos(\pi m x_i)\sum_j u_{nj}c_m(x_j)
+       -\cos(\pi m b_i)\sum_j u_{nj}c_m(b_j)\right].
+\]
+The spectator difference vanishes at the reference. The
+bound \(b_{nm}\le1\), \(|c_m|\le1\) and the \(n+1\) signed
+frequencies give absolute uniform convergence of the derivative
+series. For the omitted degrees above 100, every active ring
+satisfies \(\sup I_i/d<9\) and
+\(u_{ni}\le9^{1+n/2}/\Gamma(2+n/2)\). The resulting majorant
+\(4d(n+1)r_0^n9^{1+n/2}/\Gamma(2+n/2)\) decreases by a factor
+at most \(1/5\) per step of two past 100. Its sum bounds the
+absolute tail of each \(P_i\) by \(10^{-14}\). The finite
+coefficients are enclosed by incomplete Gamma recurrences.
+
+For either rate factor \(\eta\), joint balance gives
+\[
+ \sum_i (P_i-\eta\omega_i)h_i
+ \le h_{\max}\sum_i
+      \left|P_i-\eta\omega_i-\xi\nu(I_i)\right|,
+ \qquad \xi=.0038.
+\]
+Indeed the common price multiplies \(\sum_i\nu(I_i)h_i=0\).
+The remaining linear spectator cost is at most
+\(\eta g_{\max}\sum_i|\chi_i|\). The old rate-drift and Taylor
+remainders hold with either sign of \(h_i\). All previous aligned
+costs other than the now retained center price therefore enter
+unchanged. The full Arb replay encloses the two unsigned
+deficits above \(2.1508\cdot10^{-7}\) and
+\(3.4928\cdot10^{-7}\), respectively. This covers the complete
+two balanced core boxes over the stated band for their specified
+tail family.
+
+[Polar expansion (JR8)](THREE_CELL_JOINT_RADIAL_DUAL.md#exact-finite-joint-feasibility)
+· [Directed shared-Gram and core-price replay](check_three_cell_shared_core_gram_995.py).
