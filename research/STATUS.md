@@ -16,7 +16,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 
 [Topic guide](moments/README.md)
 
-**Computed obligations:** 53 unresolved; 32 resolved within their exact scope.
+**Computed obligations:** 53 unresolved; 33 resolved within their exact scope.
 
 **Assessment update needed:** GAP-PIS-FULL-RANK-STATIONARY-STABILITY now has a resolved graph state. Read the computed states below when the authored assessment still uses open-problem wording.
 

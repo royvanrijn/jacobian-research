@@ -167,6 +167,31 @@ sampling comparison (JP6) gives an alternative upper based on
 shared label agreements and no additive angular truncation.
 The [uncovered roots](THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md) still require a complete upper comparison.
 
+## Routes tested against the whole remaining interval
+
+- **Coefficientwise certificates for all correlations fail.** No fixed
+  power series \(g\ne0\) with nonnegative coefficients makes every
+  coefficient of \(g(\rho)(S_\rho(T)-S_\rho(A))\) nonnegative for all
+  balanced \(A\). This includes every level of the \((1-\rho)^J\)
+  hierarchy. A rotated far-wedge swap already breaks the \(\rho^2\)
+  coefficient after normalization. The same failure occurs for two cells,
+  where Borell's theorem holds. Any certificate for all correlations must
+  therefore depend on \(\rho\) or exclude neighbourhoods of \(T\). The same
+  swaps also rule out planar relative control of \(W_2\) by the
+  first-moment deficit.
+  [Coefficientwise certificate obstruction](GAUSSIAN_COEFFICIENTWISE_CERTIFICATE_OBSTRUCTION.md)
+- **Numerical landscape at high correlation (exploratory, not a proof).**
+  Smoothed volume-preserving threshold dynamics was run from 2940 planar
+  starts at \(\rho=.90,.95,.98,.99,.995\). No start ended more than
+  \(4.7\cdot10^{-5}\) above the simplex, which is the grid resolution.
+  The only other critical partitions found are the lens, a two-junction
+  partition and parallel strips. They lie about
+  \(.12\)–\(.15\sqrt{1-\rho}\) below the simplex, and each moved to the
+  simplex under perturbation. The strips become nearly neutral as
+  \(\rho\to1\). The search samples only planar partitions on a truncated
+  grid, so it gives no bound.
+  [Threshold-dynamics map](THREE_CELL_THRESHOLD_DYNAMICS_MAP.md)
+
 ## Three missing implications
 
 1. **Cover the unclassified first heads at .920.** The direct comparisons

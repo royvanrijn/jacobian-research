@@ -49045,7 +49045,8 @@
         "GAP-PIS-THREE-CELL-JOINT-BORELL-INTEGRATED-COMPARISON",
         "GAP-PIS-THREE-CELL-SHARP-LABEL-PLANE-SURFACE-STRESS",
         "GAP-GAUSSIAN-NONISOLATED-ZERO-LEVEL-LAPLACE",
-        "GAP-GAUSSIAN-ESCAPING-ZERO-ACTION-ISOTROPIC"
+        "GAP-GAUSSIAN-ESCAPING-ZERO-ACTION-ISOTROPIC",
+        "GAP-PIS-UNIFORM-COEFFICIENTWISE-CORRELATION-CERTIFICATE"
       ],
       "scope_note": " Any specified compact semisimple G/Q and positive-dimensional Qtorus S; full H normalizingS. Marker t^dimS is least unsafe, not all larger markers classified. Native all-char0 pair versus formally-real individual factors; no arbitrary old-phase descent or worldwide-priority assertion. Actual compactQ G/H with positive-dimensionalh and xQ in hperp Lie-free. One-point zero-submersion versus globalregularzero distinct; no generalleast=e, allH classification or complex-priority claim. NativeQ/allchar0 pair and formallyreal factors separately scoped. Actual E=Qsqrt(-d),positive rationalq and chosenrationalP; no allAIform classification. Purea>=3 families have leastunsafe2 and exacteveryorder ranges. Nativeallchar0 versusformalreal factors; complexunit/geometricstrength already has known-pair antecedents.Principal-face route has no CDKW or normal-delta premise. Exact input existence iff nonideal is distinct from product-failure classification. Only stated actual rational models and their scalar extensions are covered.Exact ALG cell/action input and native moment access are assumptions for finite reconstruction; additional positive-strata hypotheses gate finite amplification. No automatic computation or nonsymmetric-measure coefficient claim. UnsafeIFFell>=2;EVERYorderseedIFF2..a,modifiedIFF2..a+1 for a>=D,notasharpgeneralDpuritycutoff. Nativeallchar0pair versusformallyrealindividualMathieufactors; honestnonsphericitybounds. ScalarcoefficientsinKonly,notO(X). EventualsafetyIFFsupport<=1;initialcancellationspreventaneveryordernonmonomialclassification. Existingall-nconstructionandsourcepinsunchanged.Promises and finite Hopf/matrix input format are explicit. Raw original PS remains guarded source/resource evidence outside document-inventory suffixes, with no coverage entry. No first-DH-algorithm or converse classification is claimed. Specificone-variableGaussian+CTansatzwithrealamplifier; noarbitrarycomplexf, fullGaussianMathieuclassificationorJacobianresolution. DLMFcontextonly,allneededidentitieslocallyderived.The sharp boundary requires at least one Laurent variable. Formal-real positivity concerns the separate Gaussian factor only. Structured Gaussian classification keeps fixed degree in EACH constrained circular pair and the full rotational weights; no arbitrary ternary/higher or r=0 arbitrary-field classification.Affine criterion allows Laurent rank zero and variance cancellation. The degree boundary requires positive Laurent rank; degree-bounded phase classes are not algebras, and no rank-zero all-field arbitrary-degree boundary or minimal ordinary total degree is asserted. DG8 gives the optimal first-moment norm-and-closure coefficient near balanced circular profiles and repairs one explicit profile at3/5, but certifies failure of its separated upper-bound criterion at7/10. The all-positive-correlation target remains open; DG10 now gives the direct lower interval through11/25. DG9 retains the exact arc interaction with a globally valid mass-dependent secant penalty. It proves the explicit restricted profile comparison at9/10, but its sufficient all-profile criterion fails at99/100 for the different bounded six-exponential profile. The all-positive-correlation target remains open. DG10 proves every balanced competitor for0<rho<=11/25 by a complete directed isolated-eigenvalue certificate; the intermediate gap before the separate qualitative near-one interval remains unresolved. The adopted ST1-ST6 proof gives a qualitatively longer direct interval strictly beyond the first scalar obstruction rho_s in(11/25,1/2); no new numerical cutoff or all-rho closure is asserted. FA1-FA7 and DG17 now give the explicit all-partition direct cutoff221/500=.442 by finite-amplitude radial/angular domination. This is global in partition distance and uses no continuation. The all-positive-correlation target remains open. GAC7 now improves the all-amplitude angular bound by preserving common moments across radii; its sharp three-type boundary loss is invisible to pairwise optimization. GAC13 gives a global finite-angular-order error uniform over all profiles on compact correlation ranges, but the coupled radial sign remains open. TME1-TME11 sharpen the first/second-harmonic tradeoff to its optimal constant, add a global shared second-mode loss, and certify the explicit radial family at3/5 for all centered unit label directions and|epsilon|<=1/40. TME6 excludes exact shared first moments as a repair for the DG39 witness. These statements do not close all positive correlations. DG20 now adopts the stronger current unrestricted all-mass scalar interval through53/100 from GH1-GH10. Earlier221/500 and finite-amplitude endpoints retain their original scopes; no all-rho closure is inferred."
     },
@@ -368357,7 +368358,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "99da0f42346a22384efc76c3257573e1f38ecfe4ec4c22ecb94ed74b18e75ce1",
+            "sha256": "212dc36c54707539c054dbcdd4ca1f679a3761bae67127889e82c3d1d321cb35",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -374372,7 +374373,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "99da0f42346a22384efc76c3257573e1f38ecfe4ec4c22ecb94ed74b18e75ce1",
+            "sha256": "212dc36c54707539c054dbcdd4ca1f679a3761bae67127889e82c3d1d321cb35",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -391057,6 +391058,106 @@
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
         "assessment": "Explicit open obligation; the hard case left by LS1-LS3."
+      },
+      {
+        "id": "SRC-PIS-COEFFICIENTWISE-CERTIFICATE-OBSTRUCTION",
+        "kind": "source",
+        "title": "Written proof: GAUSSIAN_COEFFICIENTWISE_CERTIFICATE_OBSTRUCTION",
+        "scope": "Written derivations in plurality-stability/GAUSSIAN_COEFFICIENTWISE_CERTIFICATE_OBSTRUCTION.md with an exact closed-form replay; source support is not independent mathematical review.",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "plurality-stability/GAUSSIAN_COEFFICIENTWISE_CERTIFICATE_OBSTRUCTION.md",
+            "sha256": "667ee9d68869ba27bca0078d46f763a92649c705896cf2cd5be8f6c6a42bfcde",
+            "locator": "Complete retained internal proof; exact statement locators on outgoing implications"
+          },
+          {
+            "path": "plurality-stability/check_gaussian_coefficientwise_certificate_obstruction.py",
+            "sha256": "e582f0ae2ef239d7adee2a8f030b9fb4f40c57ef794c7654361bd61c6bc9a4e0",
+            "locator": "Closed-form evaluation of the two- and three-cell witnesses for J=1..6"
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Retained internal statements inventoried. The replay evaluates elementary closed forms in mpmath; it is a control, not part of the proof. No independent replay, formal verification or external review."
+      },
+      {
+        "id": "PIS-COEFFICIENTWISE-CORRELATION-CERTIFICATE-OBSTRUCTION",
+        "kind": "claim",
+        "title": "Coefficientwise correlation certificates fail for balanced two- and three-cell partitions",
+        "scope": "Let g(rho)=sum g_j rho^j be a nonzero power series with nonnegative coefficients and s its least index with g_s>0. For complementary Gaussian half-spaces T (any dimension) there is a balanced partition B with negative rho^(s+3) coefficient of g(rho)(S_rho(T)-S_rho(B)); for the three planar 2pi/3 sectors (or their products with unused coordinates) there is a balanced B with negative rho^(s+2) coefficient. B differs from T only beyond an explicit radius (sqrt(6 g_(s+2)/g_s+3) for two cells; 4 sqrt(2 pi) g_(s+1)/g_s for three cells with wedge width pi/12) and can be taken arbitrarily close to T in measure and in finitely many moments. In particular every level J of the (1-rho)^J hierarchy fails, at m=3 for two cells and m=2 for three cells. No sign of S_rho(T)-S_rho(B) is asserted for the three-cell swaps.",
+        "status": "open",
+        "sources": [
+          {
+            "path": "plurality-stability/GAUSSIAN_COEFFICIENTWISE_CERTIFICATE_OBSTRUCTION.md",
+            "sha256": "667ee9d68869ba27bca0078d46f763a92649c705896cf2cd5be8f6c6a42bfcde",
+            "locator": "Theorem (CC1); Reduction to a single quadratic form (1)-(2); Two cells (3); Three cells (4)"
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Internal written proof by explicit far-field swaps and the convexity lower bound of a positive semidefinite form. Borell's theorem is cited only as context for the two-cell case."
+      },
+      {
+        "id": "PIS-THREE-CELL-PLANAR-RELATIVE-HERMITE-OBSTRUCTION",
+        "kind": "claim",
+        "title": "Planar three-cell relative Hermite control by the first-moment deficit fails",
+        "scope": "For balanced planar three-cell Gaussian partitions there is no finite C>=0 with W_2(B)-W_2(T)<=C(W_1(T)-W_1(B)) for all B; the rotated far-wedge swap of CC1 with g=1+C rho violates it. Planar three-cell analogue of the four-cell reflected-box obstruction.",
+        "status": "open",
+        "sources": [
+          {
+            "path": "plurality-stability/GAUSSIAN_COEFFICIENTWISE_CERTIFICATE_OBSTRUCTION.md",
+            "sha256": "667ee9d68869ba27bca0078d46f763a92649c705896cf2cd5be8f6c6a42bfcde",
+            "locator": "Corollary (CC2) and Proof of CC2"
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Internal written corollary of CC1."
+      },
+      {
+        "id": "GAP-PIS-UNIFORM-COEFFICIENTWISE-CORRELATION-CERTIFICATE",
+        "kind": "gap",
+        "title": "One nonnegative-coefficient certificate for all correlations",
+        "scope": "There is a fixed nonzero power series g with nonnegative coefficients (for example (1-rho)^(-J) for some finite J) such that g(rho)(S_rho(T)-S_rho(A)) has nonnegative coefficients for every balanced three-cell Gaussian partition A, or for every A in a class containing T together with its far-field swaps. FALSIFIED by CC1 for every such g, already for two cells where Borell's theorem holds. Classes bounded away from T are not covered by the obstruction.",
+        "status": "falsified",
+        "topic": "moments",
+        "origin": "internal",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/GAUSSIAN_COEFFICIENTWISE_CERTIFICATE_OBSTRUCTION.md",
+            "sha256": "667ee9d68869ba27bca0078d46f763a92649c705896cf2cd5be8f6c6a42bfcde",
+            "locator": "Consequences for certificates"
+          }
+        ]
+      },
+      {
+        "id": "SRC-PIS-THREE-CELL-THRESHOLD-DYNAMICS-EXPLORATORY-MAP",
+        "kind": "source",
+        "topic": "moments",
+        "origin": "internal",
+        "status": "partial",
+        "title": "Exploratory three-cell threshold-dynamics landscape map",
+        "scope": "Smoothed volume-preserving threshold dynamics (entropic mirror ascent with Anderson acceleration, then hard Esedoglu-Otto polish) for balanced planar three-cell Gaussian partitions on the grid box [-5,5]^2 at rho=0.90,0.95,0.98,0.99,0.995: 2940 generic starts, 240 starts in the class invariant under x->-x with labels 1<->2, 45 disk-perturbation tests and 12 strip-tilt tests. No endpoint exceeded the closed simplex value by more than 4.7e-5; the other critical partitions found (lens, two-junction, strips) lie about 0.12-0.15 sqrt(1-rho) below it and each moved to the simplex under perturbation. Planar partitions and a truncated grid only; no directed error enclosure and no bound.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/explore_three_cell_threshold_dynamics.py",
+            "sha256": "82760dfdafefa1d611f801c462416beae57ba1dffc14f670e910ff1b594cf663",
+            "locator": "Exploratory smoothed threshold-dynamics search"
+          },
+          {
+            "path": "plurality-stability/three_cell_threshold_dynamics_map.json",
+            "sha256": "f15763cb63c4fbff006ebd12cabf1cbdbcbc91e0b7f9e8d3278924d370d203cd",
+            "locator": "Retained per-rho classes, tests, commands and package versions"
+          }
+        ]
       }
     ],
     "implications": [
@@ -618197,6 +618298,35 @@
           "path": "moments/vanishing/GAUSSIAN_LOCAL_LAPLACE_POSITIVE_SEED.md",
           "sha256": "51a214caff1ce05e5062d3c83227dcba2ca59d5796f6f89ac89883f3fa25b510",
           "locator": "Proof of LS3"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-COEFFICIENTWISE-CORRELATION-CERTIFICATE-OBSTRUCTION",
+        "premises": [
+          "SRC-PIS-COEFFICIENTWISE-CERTIFICATE-OBSTRUCTION"
+        ],
+        "conclusion": "PIS-COEFFICIENTWISE-CORRELATION-CERTIFICATE-OBSTRUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/GAUSSIAN_COEFFICIENTWISE_CERTIFICATE_OBSTRUCTION.md",
+          "sha256": "667ee9d68869ba27bca0078d46f763a92649c705896cf2cd5be8f6c6a42bfcde",
+          "locator": "Reduction to a single quadratic form (1)-(2), Two cells (3), Three cells (4)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-PLANAR-RELATIVE-HERMITE-OBSTRUCTION",
+        "premises": [
+          "SRC-PIS-COEFFICIENTWISE-CERTIFICATE-OBSTRUCTION",
+          "PIS-COEFFICIENTWISE-CORRELATION-CERTIFICATE-OBSTRUCTION"
+        ],
+        "conclusion": "PIS-THREE-CELL-PLANAR-RELATIVE-HERMITE-OBSTRUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/GAUSSIAN_COEFFICIENTWISE_CERTIFICATE_OBSTRUCTION.md",
+          "sha256": "667ee9d68869ba27bca0078d46f763a92649c705896cf2cd5be8f6c6a42bfcde",
+          "locator": "Proof of CC2"
         },
         "dependency_coverage": "partial"
       }
@@ -994787,7 +994917,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "99da0f42346a22384efc76c3257573e1f38ecfe4ec4c22ecb94ed74b18e75ce1",
+          "sha256": "212dc36c54707539c054dbcdd4ca1f679a3761bae67127889e82c3d1d321cb35",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -998860,6 +998990,89 @@
           "role": "proof",
           "explanation": "Current mathematical source mapped to explicit scoped statements, proof components and known gaps. Imported proof dependencies retain their separate status.",
           "sha256": "51a214caff1ce05e5062d3c83227dcba2ca59d5796f6f89ac89883f3fa25b510"
+        },
+        {
+          "path": "plurality-stability/GAUSSIAN_COEFFICIENTWISE_CERTIFICATE_OBSTRUCTION.md",
+          "claims": [
+            "PIS-COEFFICIENTWISE-CORRELATION-CERTIFICATE-OBSTRUCTION",
+            "PIS-THREE-CELL-PLANAR-RELATIVE-HERMITE-OBSTRUCTION",
+            "GAP-PIS-UNIFORM-COEFFICIENTWISE-CORRELATION-CERTIFICATE"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-PIS-UNIFORM-COEFFICIENTWISE-CORRELATION-CERTIFICATE"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem (CC1).** Let \\(g=\\sum_j g_j\\rho^j\\ne0\\) have nonnegative",
+              "nodes": [
+                "PIS-COEFFICIENTWISE-CORRELATION-CERTIFICATE-OBSTRUCTION"
+              ]
+            },
+            {
+              "locator": "Corollary (CC2).** For balanced planar three-cell partitions there is",
+              "nodes": [
+                "PIS-THREE-CELL-PLANAR-RELATIVE-HERMITE-OBSTRUCTION"
+              ]
+            }
+          ],
+          "role": "proof",
+          "explanation": "Explicit far-field swaps show that no fixed nonnegative multiplier gives coefficientwise nonnegativity of the stability deficit, for two and three cells; planar three-cell relative Hermite obstruction.",
+          "sha256": "667ee9d68869ba27bca0078d46f763a92649c705896cf2cd5be8f6c6a42bfcde"
+        },
+        {
+          "path": "plurality-stability/check_gaussian_coefficientwise_certificate_obstruction.py",
+          "sha256": "e582f0ae2ef239d7adee2a8f030b9fb4f40c57ef794c7654361bd61c6bc9a4e0",
+          "role": "evidence",
+          "explanation": "Closed-form mpmath evaluation of the witnesses for J=1..6 and the simplex Hermite weights; control only.",
+          "claims": [
+            "PIS-COEFFICIENTWISE-CORRELATION-CERTIFICATE-OBSTRUCTION"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": []
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_THRESHOLD_DYNAMICS_MAP.md",
+          "sha256": "dd4e272c3169e752d9b40803d18c50765fe301359005bc14b80c86b39e303574",
+          "role": "evidence",
+          "claims": [
+            "SRC-PIS-THREE-CELL-THRESHOLD-DYNAMICS-EXPLORATORY-MAP"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [],
+          "explanation": "Exploratory planar threshold-dynamics landscape at high correlation. No directed error enclosure and no bound."
+        },
+        {
+          "path": "plurality-stability/explore_three_cell_threshold_dynamics.py",
+          "sha256": "82760dfdafefa1d611f801c462416beae57ba1dffc14f670e910ff1b594cf663",
+          "role": "evidence",
+          "claims": [
+            "SRC-PIS-THREE-CELL-THRESHOLD-DYNAMICS-EXPLORATORY-MAP"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [],
+          "explanation": "Exploratory planar threshold-dynamics landscape at high correlation. No directed error enclosure and no bound."
+        },
+        {
+          "path": "plurality-stability/three_cell_threshold_dynamics_map.json",
+          "sha256": "f15763cb63c4fbff006ebd12cabf1cbdbcbc91e0b7f9e8d3278924d370d203cd",
+          "role": "evidence",
+          "claims": [
+            "SRC-PIS-THREE-CELL-THRESHOLD-DYNAMICS-EXPLORATORY-MAP"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [],
+          "explanation": "Exploratory planar threshold-dynamics landscape at high correlation. No directed error enclosure and no bound."
         }
       ]
     },
