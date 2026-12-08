@@ -49043,7 +49043,9 @@
         "GAP-PIS-THREE-CELL-EXACT-ALIGNED-COVER-THROUGH-17-20",
         "GAP-PIS-THREE-CELL-COMPACT-SELECTIVE-RESAMPLING-RIGIDITY",
         "GAP-PIS-THREE-CELL-JOINT-BORELL-INTEGRATED-COMPARISON",
-        "GAP-PIS-THREE-CELL-SHARP-LABEL-PLANE-SURFACE-STRESS"
+        "GAP-PIS-THREE-CELL-SHARP-LABEL-PLANE-SURFACE-STRESS",
+        "GAP-GAUSSIAN-NONISOLATED-ZERO-LEVEL-LAPLACE",
+        "GAP-GAUSSIAN-ESCAPING-ZERO-ACTION-ISOTROPIC"
       ],
       "scope_note": " Any specified compact semisimple G/Q and positive-dimensional Qtorus S; full H normalizingS. Marker t^dimS is least unsafe, not all larger markers classified. Native all-char0 pair versus formally-real individual factors; no arbitrary old-phase descent or worldwide-priority assertion. Actual compactQ G/H with positive-dimensionalh and xQ in hperp Lie-free. One-point zero-submersion versus globalregularzero distinct; no generalleast=e, allH classification or complex-priority claim. NativeQ/allchar0 pair and formallyreal factors separately scoped. Actual E=Qsqrt(-d),positive rationalq and chosenrationalP; no allAIform classification. Purea>=3 families have leastunsafe2 and exacteveryorder ranges. Nativeallchar0 versusformalreal factors; complexunit/geometricstrength already has known-pair antecedents.Principal-face route has no CDKW or normal-delta premise. Exact input existence iff nonideal is distinct from product-failure classification. Only stated actual rational models and their scalar extensions are covered.Exact ALG cell/action input and native moment access are assumptions for finite reconstruction; additional positive-strata hypotheses gate finite amplification. No automatic computation or nonsymmetric-measure coefficient claim. UnsafeIFFell>=2;EVERYorderseedIFF2..a,modifiedIFF2..a+1 for a>=D,notasharpgeneralDpuritycutoff. Nativeallchar0pair versusformallyrealindividualMathieufactors; honestnonsphericitybounds. ScalarcoefficientsinKonly,notO(X). EventualsafetyIFFsupport<=1;initialcancellationspreventaneveryordernonmonomialclassification. Existingall-nconstructionandsourcepinsunchanged.Promises and finite Hopf/matrix input format are explicit. Raw original PS remains guarded source/resource evidence outside document-inventory suffixes, with no coverage entry. No first-DH-algorithm or converse classification is claimed. Specificone-variableGaussian+CTansatzwithrealamplifier; noarbitrarycomplexf, fullGaussianMathieuclassificationorJacobianresolution. DLMFcontextonly,allneededidentitieslocallyderived.The sharp boundary requires at least one Laurent variable. Formal-real positivity concerns the separate Gaussian factor only. Structured Gaussian classification keeps fixed degree in EACH constrained circular pair and the full rotational weights; no arbitrary ternary/higher or r=0 arbitrary-field classification.Affine criterion allows Laurent rank zero and variance cancellation. The degree boundary requires positive Laurent rank; degree-bounded phase classes are not algebras, and no rank-zero all-field arbitrary-degree boundary or minimal ordinary total degree is asserted. DG8 gives the optimal first-moment norm-and-closure coefficient near balanced circular profiles and repairs one explicit profile at3/5, but certifies failure of its separated upper-bound criterion at7/10. The all-positive-correlation target remains open; DG10 now gives the direct lower interval through11/25. DG9 retains the exact arc interaction with a globally valid mass-dependent secant penalty. It proves the explicit restricted profile comparison at9/10, but its sufficient all-profile criterion fails at99/100 for the different bounded six-exponential profile. The all-positive-correlation target remains open. DG10 proves every balanced competitor for0<rho<=11/25 by a complete directed isolated-eigenvalue certificate; the intermediate gap before the separate qualitative near-one interval remains unresolved. The adopted ST1-ST6 proof gives a qualitatively longer direct interval strictly beyond the first scalar obstruction rho_s in(11/25,1/2); no new numerical cutoff or all-rho closure is asserted. FA1-FA7 and DG17 now give the explicit all-partition direct cutoff221/500=.442 by finite-amplitude radial/angular domination. This is global in partition distance and uses no continuation. The all-positive-correlation target remains open. GAC7 now improves the all-amplitude angular bound by preserving common moments across radii; its sharp three-type boundary loss is invisible to pairwise optimization. GAC13 gives a global finite-angular-order error uniform over all profiles on compact correlation ranges, but the coupled radial sign remains open. TME1-TME11 sharpen the first/second-harmonic tradeoff to its optimal constant, add a global shared second-mode loss, and certify the explicit radial family at3/5 for all centered unit label directions and|epsilon|<=1/40. TME6 excludes exact shared first moments as a repair for the DG39 witness. These statements do not close all positive correlations. DG20 now adopts the stronger current unrestricted all-mass scalar interval through53/100 from GH1-GH10. Earlier221/500 and finite-amplitude endpoints retain their original scopes; no all-rho closure is inferred."
     },
@@ -390923,6 +390925,138 @@
             "locator": "Application of Theorem 1.1 to Gaussian weighting in JH4"
           }
         ]
+      },
+      {
+        "id": "SRC-GAUSSIAN-LOCAL-LAPLACE-POSITIVE-SEED",
+        "kind": "source",
+        "title": "Written proof: GAUSSIAN_LOCAL_LAPLACE_POSITIVE_SEED",
+        "scope": "Written derivations in moments/vanishing/GAUSSIAN_LOCAL_LAPLACE_POSITIVE_SEED.md; source support is not independent mathematical review.",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_LOCAL_LAPLACE_POSITIVE_SEED.md",
+            "sha256": "51a214caff1ce05e5062d3c83227dcba2ca59d5796f6f89ac89883f3fa25b510",
+            "locator": "Complete retained internal proof; exact statement locators on outgoing implications"
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Retained internal statements inventoried. No fresh formal build, independent replay, external review or priority claim."
+      },
+      {
+        "id": "EXT-MALGRANGE-ISOLATED-COMPLEX-LAPLACE-EXPONENTS",
+        "kind": "claim",
+        "title": "Malgrange: complex Laplace expansions at an isolated singularity",
+        "scope": "For a holomorphic germ phi with phi(0)=0 and an isolated singularity at 0 in C^n, n>1, a Milnor representative X, Gamma in H_n(X,X^-) with X^-={Re phi<0}, and a holomorphic n-form psi on X: int_Gamma e^{tau phi} psi ~ sum d'_{alpha,q} tau^{-alpha-1}(log tau)^q as tau->+infinity, where d_{alpha,q}!=0 implies alpha>-1, exp(2 pi i alpha) is a monodromy eigenvalue (a root of unity) and 0<=q<=n-1; the expansion depends only on the class of Gamma, is m-adically continuous in psi, and determines the convergent fibre expansion int_{gamma(t)} psi/dphi; the cohomology bundle has rank equal to the Milnor number and is spanned by the forms psi/dphi.",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_LOCAL_LAPLACE_POSITIVE_SEED.md",
+            "sha256": "51a214caff1ce05e5062d3c83227dcba2ca59d5796f6f89ac89883f3fa25b510",
+            "locator": "Imported input section: Malgrange 1974 (4.7.1)-(4.7.4) p415, Section 6 (6.1)-(6.5) pp419-421, Theoreme 3.1 p409, Theoreme 3.7 p411"
+          }
+        ],
+        "topic": "moments",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "assessment": "Printed pages 405-424 of the Numdam scan were read for the cited statements, hypotheses (isolated singularity, n>1) and the alpha>-1 conclusion. Proofs were not re-audited. The Section 6 converse (d' determine d) is stated there with details left to the reader; the note supplies the triangular Gamma-function argument.",
+        "citation": "B. Malgrange, Integrales asymptotiques et monodromie, Ann. Sci. Ecole Norm. Sup. (4) 7 (1974), 405-430, DOI 10.24033/asens.1274.",
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "GAUSSIAN-LOCAL-LAPLACE-REGULAR-FRAME",
+        "kind": "claim",
+        "title": "Local Laplace periods give a full positive regular frame",
+        "scope": "For P in C[x_1..x_n], n>=2, deg P>=2, Gaussian quadratic q, and the exponential de Rham module M of tP-q over C(t), assume (H1) the phase S=tP-q has a locally uniform complex linear gradient lower bound outside a compact set for small nonzero 1/t; (H2) q_2(w)!=0 at every projective singular direction of the leading form F_D; (H3) every critical point of P at critical value 0 is isolated. Then after a finite cover rho=t^(-1/N) the zero-exponential summand M_0 has a full horizontal dual frame over C((rho))(log rho) given by asymptotic expansions of local Laplace periods at the finitely many zero-level critical points, and every member takes every polynomial marker, including the seed [1], to a polynomial in log rho of degree <=n-1 with coefficients in rho C[[rho]].",
+        "status": "open",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_LOCAL_LAPLACE_POSITIVE_SEED.md",
+            "sha256": "51a214caff1ce05e5062d3c83227dcba2ca59d5796f6f89ac89883f3fa25b510",
+            "locator": "Statement LS1 and Proof of LS1, steps 1-8"
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Internal written proof combining Malgrange's isolated-singularity expansion, the released regular-rank proposition and a flatness multiplicity count. No independent review."
+      },
+      {
+        "id": "GAUSSIAN-ISOLATED-TAME-NONISOTROPIC-NOT-PURE",
+        "kind": "claim",
+        "title": "Isolated tame nonisotropic phases are not pure",
+        "scope": "Under the setting of GAUSSIAN-LOCAL-LAPLACE-REGULAR-FRAME, assume (H1) the phase S=tP-q has a locally uniform complex linear gradient lower bound outside a compact set for small nonzero 1/t; (H2) q_2(w)!=0 at every projective singular direction of the leading form F_D; (H3) every critical point of P at critical value 0 is isolated. Then E[e^(tP)]!=1, i.e. P is not pure. Every pure P of degree >=2 in n>=2 variables violates (H1), (H2) or (H3).",
+        "status": "open",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_LOCAL_LAPLACE_POSITIVE_SEED.md",
+            "sha256": "51a214caff1ce05e5062d3c83227dcba2ca59d5796f6f89ac89883f3fa25b510",
+            "locator": "Corollary LS2 and its proof"
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Internal written corollary. Not applied to any case of the released paper; that paper is unchanged."
+      },
+      {
+        "id": "GAUSSIAN-ISOLATED-TAME-NONISOTROPIC-NOT-SAFE",
+        "kind": "claim",
+        "title": "Isolated tame nonisotropic phases are not safe",
+        "scope": "Under the setting of GAUSSIAN-LOCAL-LAPLACE-REGULAR-FRAME, assume (H1) the phase S=tP-q has a locally uniform complex linear gradient lower bound outside a compact set for small nonzero 1/t; (H2) q_2(w)!=0 at every projective singular direction of the leading form F_D; (H3) every critical point of P at critical value 0 is isolated. Then Phi_1(t)=E[e^(tP)] is not a polynomial, so P is not safe. Safety-to-purity holds vacuously on this class; every safe phase of degree >=2 in n>=2 variables violates (H1), (H2) or (H3).",
+        "status": "open",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_LOCAL_LAPLACE_POSITIVE_SEED.md",
+            "sha256": "51a214caff1ce05e5062d3c83227dcba2ca59d5796f6f89ac89883f3fa25b510",
+            "locator": "Corollary LS3 and its proof"
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Internal written corollary. It restricts where a counterexample to safety-to-purity can occur; it does not settle MOMENTS-SAFETY-PURITY."
+      },
+      {
+        "id": "GAP-GAUSSIAN-NONISOLATED-ZERO-LEVEL-LAPLACE",
+        "kind": "gap",
+        "title": "Positive regular frame at non-isolated zero-level critical points",
+        "scope": "Remove (H3) from GAUSSIAN-LOCAL-LAPLACE-REGULAR-FRAME: prove that local complex Laplace periods of e^(tP) at a non-isolated zero-level critical set have expansions of strictly positive rho-order, and that they give a full frame of M_0 with the correct rank count. Kashiwara's negative rational b-function roots and EXT-V-POSITIVE-HOLOMORPHIC-SEED are candidate inputs; their transfer to complex Laplace exponents over relative rapid-decay cycles is not verified.",
+        "status": "open",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_LOCAL_LAPLACE_POSITIVE_SEED.md",
+            "sha256": "51a214caff1ce05e5062d3c83227dcba2ca59d5796f6f89ac89883f3fa25b510",
+            "locator": "Scope and remaining obligations: non-isolated zero-level critical points"
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "assessment": "Explicit open obligation; no proof supplied."
+      },
+      {
+        "id": "GAP-GAUSSIAN-ESCAPING-ZERO-ACTION-ISOTROPIC",
+        "kind": "gap",
+        "title": "Escaping zero-action branches along isotropic singular directions",
+        "scope": "When q_2 vanishes at a singular direction of the leading form F_D, determine the contribution of escaping critical branches of tP-q with zero action to the zero-exponential summand M_0 and the seed value. By GAUSSIAN-ISOLATED-TAME-NONISOTROPIC-NOT-SAFE, every safe or pure phase with tame gradient and isolated zero-level critical points lies in this case. Resurgent descriptions (Stokes constants as thimble intersection numbers) are an unexplored route.",
+        "status": "open",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_LOCAL_LAPLACE_POSITIVE_SEED.md",
+            "sha256": "51a214caff1ce05e5062d3c83227dcba2ca59d5796f6f89ac89883f3fa25b510",
+            "locator": "Scope and remaining obligations: escaping branches and resurgence"
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "assessment": "Explicit open obligation; the hard case left by LS1-LS3."
       }
     ],
     "implications": [
@@ -618015,6 +618149,56 @@
           "sha256": "4e1d20587cafc1c483ce998d15063a90be7b1a3807c3e7ca18c5acb0a1894d76",
           "locator": "The six joint endpoint price bounds at .892 and the corresponding band joining debits"
         }
+      },
+      {
+        "id": "DERIVE-GAUSSIAN-LOCAL-LAPLACE-REGULAR-FRAME",
+        "premises": [
+          "SRC-GAUSSIAN-LOCAL-LAPLACE-POSITIVE-SEED",
+          "EXT-MALGRANGE-ISOLATED-COMPLEX-LAPLACE-EXPONENTS",
+          "MOM-BOUNDED-REGULAR-REDUCTION-PROP-BOUNDEDREGULARRANK",
+          "SRC-BOUNDED-REGULAR-REDUCTION"
+        ],
+        "conclusion": "GAUSSIAN-LOCAL-LAPLACE-REGULAR-FRAME",
+        "status": "proved",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_LOCAL_LAPLACE_POSITIVE_SEED.md",
+          "sha256": "51a214caff1ce05e5062d3c83227dcba2ca59d5796f6f89ac89883f3fa25b510",
+          "locator": "Proof of LS1, steps 1-8 (steps 4 and 8 use facts from the proof of lem:regularpositiveseed)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-GAUSSIAN-ISOLATED-TAME-NONISOTROPIC-NOT-PURE",
+        "premises": [
+          "SRC-GAUSSIAN-LOCAL-LAPLACE-POSITIVE-SEED",
+          "GAUSSIAN-LOCAL-LAPLACE-REGULAR-FRAME",
+          "MOM-BOUNDED-REGULAR-REDUCTION-LEM-REGULARPOSITIVESEED",
+          "MOM-SEED-PERIOD-COMPARISON-LEM-SEEDFUNCTIONAL"
+        ],
+        "conclusion": "GAUSSIAN-ISOLATED-TAME-NONISOTROPIC-NOT-PURE",
+        "status": "proved",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_LOCAL_LAPLACE_POSITIVE_SEED.md",
+          "sha256": "51a214caff1ce05e5062d3c83227dcba2ca59d5796f6f89ac89883f3fa25b510",
+          "locator": "Proof of LS2"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-GAUSSIAN-ISOLATED-TAME-NONISOTROPIC-NOT-SAFE",
+        "premises": [
+          "SRC-GAUSSIAN-LOCAL-LAPLACE-POSITIVE-SEED",
+          "GAUSSIAN-LOCAL-LAPLACE-REGULAR-FRAME",
+          "SRC-BOUNDED-REGULAR-REDUCTION"
+        ],
+        "conclusion": "GAUSSIAN-ISOLATED-TAME-NONISOTROPIC-NOT-SAFE",
+        "status": "proved",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_LOCAL_LAPLACE_POSITIVE_SEED.md",
+          "sha256": "51a214caff1ce05e5062d3c83227dcba2ca59d5796f6f89ac89883f3fa25b510",
+          "locator": "Proof of LS3"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -641235,6 +641419,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-V-POSITIVE-HOLOMORPHIC-SEED"
+              ]
+            },
+            {
+              "path": "moments/vanishing/GAUSSIAN_LOCAL_LAPLACE_POSITIVE_SEED.md",
+              "locator": "Scope and remaining obligations: non-isolated zero-level critical points; Section 1(b), printed p34",
+              "role": "context",
+              "nodes": [
+                "GAP-GAUSSIAN-NONISOLATED-ZERO-LEVEL-LAPLACE"
               ]
             }
           ],
@@ -712273,6 +712465,33 @@
           "verification_basis": "Inspected the two official DLMF equations and the domain Re nu>-1/2 of the real integral.",
           "resource_type": "reference_work",
           "title_status": "source_title"
+        },
+        {
+          "id": "EXT-PAPER-MALGRANGE-1974-INTEGRALES-ASYMPTOTIQUES",
+          "title": "Intégrales asymptotiques et monodromie",
+          "citation": "B. Malgrange, Intégrales asymptotiques et monodromie, Ann. Sci. École Norm. Sup. (4) 7 (1974), 405–430.",
+          "identifiers": {
+            "doi": "10.24033/asens.1274"
+          },
+          "urls": [
+            "https://doi.org/10.24033/asens.1274"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "moments/vanishing/GAUSSIAN_LOCAL_LAPLACE_POSITIVE_SEED.md",
+              "locator": "Imported input: (4.7.1)–(4.7.4) p415, Section 6 (6.1)–(6.5) pp419–421, Théorème 3.1 p409, Théorème 3.7 p411",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-MALGRANGE-ISOLATED-COMPLEX-LAPLACE-EXPONENTS",
+                "GAUSSIAN-LOCAL-LAPLACE-REGULAR-FRAME"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Printed pages 405–424 of the Numdam scan read for the exact statements, the isolated-singularity and n>1 hypotheses and the alpha>-1 exponent bound. Proofs not re-audited."
         }
       ],
       "internal_citations": [
@@ -998596,6 +998815,51 @@
           ],
           "statements": [],
           "explanation": "The 14,489 directed products covering the exact upper part of original root 249"
+        },
+        {
+          "path": "moments/vanishing/GAUSSIAN_LOCAL_LAPLACE_POSITIVE_SEED.md",
+          "claims": [
+            "GAUSSIAN-LOCAL-LAPLACE-REGULAR-FRAME",
+            "GAUSSIAN-ISOLATED-TAME-NONISOTROPIC-NOT-PURE",
+            "GAUSSIAN-ISOLATED-TAME-NONISOTROPIC-NOT-SAFE",
+            "EXT-MALGRANGE-ISOLATED-COMPLEX-LAPLACE-EXPONENTS",
+            "GAP-GAUSSIAN-NONISOLATED-ZERO-LEVEL-LAPLACE",
+            "GAP-GAUSSIAN-ESCAPING-ZERO-ACTION-ISOTROPIC"
+          ],
+          "dependencies": [
+            "EXT-MALGRANGE-ISOLATED-COMPLEX-LAPLACE-EXPONENTS",
+            "MOM-BOUNDED-REGULAR-REDUCTION-PROP-BOUNDEDREGULARRANK",
+            "MOM-BOUNDED-REGULAR-REDUCTION-LEM-REGULARPOSITIVESEED",
+            "MOM-SEED-PERIOD-COMPARISON-LEM-SEEDFUNCTIONAL",
+            "GAUSSIAN-LOCAL-LAPLACE-REGULAR-FRAME"
+          ],
+          "gaps": [
+            "GAP-GAUSSIAN-NONISOLATED-ZERO-LEVEL-LAPLACE",
+            "GAP-GAUSSIAN-ESCAPING-ZERO-ACTION-ISOTROPIC"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem (LS1).** Assume (H1)–(H3). Then \\(M_0\\) has a full horizontal",
+              "nodes": [
+                "GAUSSIAN-LOCAL-LAPLACE-REGULAR-FRAME"
+              ]
+            },
+            {
+              "locator": "Corollary (LS2).** Under (H1)–(H3), \\(P\\) is not pure.",
+              "nodes": [
+                "GAUSSIAN-ISOLATED-TAME-NONISOTROPIC-NOT-PURE"
+              ]
+            },
+            {
+              "locator": "Corollary (LS3).** Under (H1)–(H3), \\(P\\) is not safe. Indeed",
+              "nodes": [
+                "GAUSSIAN-ISOLATED-TAME-NONISOTROPIC-NOT-SAFE"
+              ]
+            }
+          ],
+          "role": "proof",
+          "explanation": "Current mathematical source mapped to explicit scoped statements, proof components and known gaps. Imported proof dependencies retain their separate status.",
+          "sha256": "51a214caff1ce05e5062d3c83227dcba2ca59d5796f6f89ac89883f3fa25b510"
         }
       ]
     },

@@ -2143,7 +2143,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Fixed common-price obstruction on the .120–.125 western scout | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_FAR_WEST_120_JOINT_BENCHMARK_0920.md) |
 | Joint .892 endpoint prices in residual root 249 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_RESIDUAL_ROOT249_JOINT_LEFT_0892.md) |
 
-**Computed obligations:** 51 unresolved; 32 resolved within their exact scope.
+**Computed obligations:** 53 unresolved; 32 resolved within their exact scope.
 
 **Assessment update needed:** GAP-PIS-FULL-RANK-STATIONARY-STABILITY now has a resolved graph state. Read the computed states below when the authored assessment still uses open-problem wording.
 
