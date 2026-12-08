@@ -10,11 +10,14 @@ followed by the balanced low-influence voting consequence.
 
 | Correlations | Scope | Proof |
 | --- | --- | --- |
-| \(0<r\le44600001/50000000=.89200002\) | Every admissible dimension and partition. Equality is the simplex orbit up to null sets. The corresponding discrete transfer holds at each fixed rate. | [Lower interval and endpoint comparison](THREE_CELL_D900_RIGHT_CONTINUATION.md) |
+| \(0<r\le1791/2000=.8955\) | Every admissible dimension and partition. Equality is the simplex orbit up to null sets. The corresponding discrete transfer holds at each fixed rate. | [Lower interval through .89200002](THREE_CELL_D900_RIGHT_CONTINUATION.md) · [Complete band \([.892,.8955]\)](THREE_CELL_D900_BAND_08955.md) |
 | \(1-\tfrac12\,10^{-330}\le r<1\) | Same unrestricted scope and equality statement. | [Near-one composition](THREE_CELL_NEAR_ONE_CLOCK_165.md) |
 
 The open unrestricted interval is
-\((.89200002,1-\tfrac12\,10^{-330})\).
+\((.8955,1-\tfrac12\,10^{-330})\).
+The first slab \([.892,.8955]\) of the two-probe chord is closed by
+retuned endpoint prices at .8955 and the single-probe budget TP4.
+The remaining seven slabs need direct reserves at their right rates.
 The first checkpoint is unrestricted coverage through **.920**.
 A direct comparison over this first band, including equality, closes
 the checkpoint. Alternatively, prove uniqueness independently at
