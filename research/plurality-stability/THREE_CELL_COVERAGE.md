@@ -205,7 +205,8 @@ The [uncovered roots](THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md) still require a
    Near the simplex the fitted uppers shrink with the squared moments,
    so absolute band joins fail there. The two-probe relative chord
    replaces them by nine fixed-rate reserves proportional to
-   \(b_1^2\) and \(b_2^2\).
+   \(b_1^2\) and \(b_2^2\). On the four lower slabs a single-probe budget
+   needs only \(b_1^2\), and every adverse law there has \(b_2<3.62\,b_1\).
    [Two-probe relative chord](THREE_CELL_D900_TWO_PROBE_RELATIVE_CHORD_0920.md)
 2. **Control angular compatibility beyond the aligned comparison.**
    The aligned-arc upper has a positive witness at .9613. The common

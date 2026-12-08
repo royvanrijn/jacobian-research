@@ -48748,8 +48748,8 @@
           "id": "PIS-THREE-CELL-D900-TWO-PROBE-RELATIVE-CHORD-0920",
           "title": "Two-probe relative noise chords throughout [.892,.920]",
           "canonical_source": "plurality-stability/THREE_CELL_D900_TWO_PROBE_RELATIVE_CHORD_0920.md",
-          "scope": "For every nonconstant ordinary balanced width law, both physical D900 moments b_1, b_2 and each of the eight slabs [.892+.0035k,.8955+.0035k]: an adverse law satisfies int D_k|z|^2 <= (tau_1 b_1^2+tau_2 b_2^2)/(1-c_k) with c_k in [.710,.799], and two endpoint deficits M_-,M_+ with (sqrt(u_- M_-)+sqrt(u_+ M_+))^2 above kappa_k times that budget give strict comparison on the open slab. In particular a deficit of at least 7/1000 b_1^2+7/2000 b_2^2 at the nine rates .892+.0035k gives strict comparison throughout [.892,.920]. The fixed-rate reserves themselves are not supplied.",
-          "verification_note": "Directed rank-two radial Gram pivots at degree 64, per-frequency Laguerre eigenvalue caps for Hermite degrees up to 18, the UC1 spectator grid with analytic tail, and directed reserve inequalities; a smaller radial coefficient is rejected as a control.",
+          "scope": "For every nonconstant ordinary balanced width law, both physical D900 moments b_1, b_2 and each of the eight slabs [.892+.0035k,.8955+.0035k]: an adverse law satisfies int D_k|z|^2 <= (tau_1 b_1^2+tau_2 b_2^2)/(1-c_k) with c_k in [.710,.799], and two endpoint deficits M_-,M_+ with (sqrt(u_- M_-)+sqrt(u_+ M_+))^2 above kappa_k times that budget give strict comparison on the open slab. In particular a deficit of at least 7/1000 b_1^2+7/2000 b_2^2 at the nine rates .892+.0035k gives strict comparison throughout [.892,.920]. On the four lower slabs a single-probe budget int D_k|z|^2 <= tau b_1^2/(1-c'_k), (tau,c'_k)=(.7,.906),(.7,.913),(.8,.922),(.9,.932), gives chord debits at most .0104255, .0120690, .0165128, .0228971 times b_1^2 (TP4), and the reciprocal slab Gram gives b_2 < rho_k b_1 for every adverse law with rho_k = 2.72, 2.821, 3.184, 3.612 (TP5). The fixed-rate reserves themselves are not supplied.",
+          "verification_note": "Directed rank-two radial Gram pivots at degree 64, per-frequency Laguerre eigenvalue caps for Hermite degrees up to 18, the UC1 spectator grid with analytic tail, and directed reserve inequalities; the single-probe rank-one pivots and the reciprocal two-by-two Gram completion are directed too. A smaller radial coefficient, and the single-probe coefficient .9 on the first slab, are rejected as controls.",
           "bounds": [
             {
               "quantity": "Uniform equal-endpoint relative reserve, coefficient of b_1^2",
@@ -48766,7 +48766,7 @@
           ],
           "state": "proved",
           "checker": "plurality-stability/check_three_cell_d900_two_probe_relative_chord_0920.py",
-          "artifact_hash": "sha256:14f101eeb0d09cbdc60f1898112c9a1711728de3e9f1e78ead2fdccdb79b8cce",
+          "artifact_hash": "sha256:55e3b292470abfffb99be1a781cbfca80de647c5107bb69ea893f4dbfec1410b",
           "evidence": [],
           "proof_type": "Analytic comparison and directed Arb replay",
           "dependency_coverage": "partial",
@@ -368392,7 +368392,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "6a11667eedf063ec00e946f8c7e225d648d869976ec73ae8616c5709a36e7ab0",
+            "sha256": "ef1242e9d3f9c5f643ddc890ae383ce6937e799342f772f4871d3e9e192e32d7",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -374407,7 +374407,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "6a11667eedf063ec00e946f8c7e225d648d869976ec73ae8616c5709a36e7ab0",
+            "sha256": "ef1242e9d3f9c5f643ddc890ae383ce6937e799342f772f4871d3e9e192e32d7",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -618296,8 +618296,8 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_D900_TWO_PROBE_RELATIVE_CHORD_0920.md",
-          "sha256": "dad4ff60591bacad4866a2f25c404cdcea20b0802de5d7b3a31f64048285a907",
-          "locator": "Two-probe adverse budgets on eight slabs, slabwise relative noise chords with per-degree Laguerre caps, and the uniform nine-rate reserve"
+          "sha256": "b3be66fb5bf2ac9cd4ff16a30b0fbd2d4534eb31b960eefe6c19ec615d78dc90",
+          "locator": "Two-probe adverse budgets on eight slabs, slabwise relative noise chords with per-degree Laguerre caps, the uniform nine-rate reserve, and single-probe budgets with reciprocal Gram head ratios on the lower slabs"
         }
       },
       {
@@ -994966,7 +994966,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "6a11667eedf063ec00e946f8c7e225d648d869976ec73ae8616c5709a36e7ab0",
+          "sha256": "ef1242e9d3f9c5f643ddc890ae383ce6937e799342f772f4871d3e9e192e32d7",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -998890,7 +998890,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_D900_TWO_PROBE_RELATIVE_CHORD_0920.md",
-          "sha256": "dad4ff60591bacad4866a2f25c404cdcea20b0802de5d7b3a31f64048285a907",
+          "sha256": "b3be66fb5bf2ac9cd4ff16a30b0fbd2d4534eb31b960eefe6c19ec615d78dc90",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-D900-TWO-PROBE-RELATIVE-CHORD-0920"
@@ -998904,11 +998904,11 @@
             "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
           ],
           "statements": [],
-          "explanation": "Two-probe adverse budgets on eight slabs, slabwise relative noise chords with per-degree Laguerre caps, and the uniform nine-rate reserve"
+          "explanation": "Two-probe adverse budgets on eight slabs, slabwise relative noise chords with per-degree Laguerre caps, the uniform nine-rate reserve, and single-probe budgets with reciprocal Gram head ratios on the lower slabs"
         },
         {
           "path": "plurality-stability/check_three_cell_d900_two_probe_relative_chord_0920.py",
-          "sha256": "14f101eeb0d09cbdc60f1898112c9a1711728de3e9f1e78ead2fdccdb79b8cce",
+          "sha256": "55e3b292470abfffb99be1a781cbfca80de647c5107bb69ea893f4dbfec1410b",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-D900-TWO-PROBE-RELATIVE-CHORD-0920"
@@ -998922,7 +998922,7 @@
             "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
           ],
           "statements": [],
-          "explanation": "Two-probe adverse budgets on eight slabs, slabwise relative noise chords with per-degree Laguerre caps, and the uniform nine-rate reserve"
+          "explanation": "Two-probe adverse budgets on eight slabs, slabwise relative noise chords with per-degree Laguerre caps, the uniform nine-rate reserve, and single-probe budgets with reciprocal Gram head ratios on the lower slabs"
         },
         {
           "path": "plurality-stability/check_three_cell_d900_residual_root249_upper_0920.py",

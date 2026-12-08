@@ -148,6 +148,65 @@ and the corresponding strict inequality for \(\tfrac{7}{2000}\) and
 The last slab nearly saturates both coefficients. The required
 equal-end reserve on \([.892,.8955]\) is about four times smaller.
 
+## Single-probe budgets on the lower slabs
+
+On the first four slabs the first probe alone already gives a strict
+radial budget. The resulting chord needs no reserve in \(b_2\).
+
+**TP4.** For \(k=0,1,2,3\) the radial energy satisfies
+\(Q_r(z)\le c_k'J_k+\tau_k'b_1^2\) on \(I_k\), with the witnesses
+below. If \(M_\mp\ge0\) are endpoint reserves as in TP2 and
+\[
+  \Big(\sqrt{u(r_k)M_-}+\sqrt{u(r_{k+1})M_+}\Big)^2
+     >\kappa_k\frac{\tau_k'}{1-c_k'}\,b_1^2,                    \tag{TP4}
+\]
+then \(X_r(p)<0\) on the open slab, and at each endpoint with a
+positive reserve.
+
+| Slab | \(\tau_k'\) | \(c_k'\) | Budget for \(J_k\) | Chord debit |
+| --- | --- | --- | --- | --- |
+| \([.892,.8955]\) | .7 | .906 | \(7.4468\,b_1^2\) | \(.0104255\,b_1^2\) |
+| \([.8955,.899]\) | .7 | .913 | \(8.0460\,b_1^2\) | \(.0120690\,b_1^2\) |
+| \([.899,.9025]\) | .8 | .922 | \(10.2564\,b_1^2\) | \(.0165128\,b_1^2\) |
+| \([.9025,.906]\) | .9 | .932 | \(13.2353\,b_1^2\) | \(.0228971\,b_1^2\) |
+
+*Proof.* Repeat the proof of TP1 with \(\tau_{k2}=0\). The directed
+pivots of \(W=I-\tau_k'y_1y_1^{\mathsf T}\) and
+\((c_k'-\epsilon)W^{-1}-A\) are positive. The curvature charges of
+TP2 do not depend on the budget. Replace the budget in the proof of
+TP2 by \(\tau_k'b_1^2/(1-c_k')\). \(\square\)
+
+A control in the checker rejects \(c=.9\) with \(\tau=.7\) on the
+first slab. For equal endpoint reserves on the four slabs, the
+required coefficients of \(b_1^2\) are about
+\(.0052,.0061,.0086\) and \(.0121\).
+
+**TP5.** Let \(p\) be a nonconstant ordinary balanced width law with
+\(X_r(p)\ge0\) for some \(r\in I_k\), \(k\le3\). Then
+\(b_2<\rho_kb_1\), with \(\rho_k=2.72,\ 2.821,\ 3.184,\ 3.612\).
+
+*Proof.* Let \(U\) be the Gram matrix of the two physical probe
+functions in \(L^2(D_k^{-1}d\nu)\). In the degree-64 basis of TP1 it
+is \(U=P^{\mathsf T}AP\), where the columns of \(P\) are the two
+probes. For each label \(i\) and each \(c\in\mathbb R^2\),
+\[
+  \int D_k|z_i|^2\,d\nu\ \ge\ 2c^{\mathsf T}(\beta_{1i},\beta_{2i})
+     -c^{\mathsf T}Uc ,
+\]
+by completing the square with \(c_1\varphi_1+c_2\varphi_2\).
+Maximize over \(c\) and sum over the labels. With
+\(\mu=U_{12}/U_{11}\) and \(\lambda=U_{22}-U_{12}^2/U_{11}\), this gives
+\(b_1^2/U_{11}+|\beta_2-\mu\beta_1|^2/\lambda\le J_k\). TP4 bounds
+\(J_k\) by \(\tau_k'b_1^2/(1-c_k')\). The checker encloses \(U\) and
+verifies
+\(|\mu|+\sqrt{\lambda(\tau_k'/(1-c_k')-1/U_{11})}<\rho_k\).
+\(\square\)
+
+This is the analogue of (RF1) with the TP4 budget in place of the
+competitive energy bound. It shrinks the admissible second head by
+a factor of about 2.5. The two-probe budget (TP1) gives no such cap,
+since its coefficient of \(b_2^2\) exceeds \(1/\lambda\).
+
 ## Use in the residual roots
 
 A fixed-price certificate on a moment cell has the form

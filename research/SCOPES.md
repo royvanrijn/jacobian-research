@@ -29990,7 +29990,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 [Two-probe relative noise chords throughout \[.892,.920\]](plurality-stability/THREE_CELL_D900_TWO_PROBE_RELATIVE_CHORD_0920.md)
 
-**Exact scope:** For every nonconstant ordinary balanced width law, both physical D900 moments b_1, b_2 and each of the eight slabs [.892+.0035k,.8955+.0035k]: an adverse law satisfies int D_k|z|^2 <= (tau_1 b_1^2+tau_2 b_2^2)/(1-c_k) with c_k in [.710,.799], and two endpoint deficits M_-,M_+ with (sqrt(u_- M_-)+sqrt(u_+ M_+))^2 above kappa_k times that budget give strict comparison on the open slab. In particular a deficit of at least 7/1000 b_1^2+7/2000 b_2^2 at the nine rates .892+.0035k gives strict comparison throughout [.892,.920]. The fixed-rate reserves themselves are not supplied.
+**Exact scope:** For every nonconstant ordinary balanced width law, both physical D900 moments b_1, b_2 and each of the eight slabs [.892+.0035k,.8955+.0035k]: an adverse law satisfies int D_k|z|^2 <= (tau_1 b_1^2+tau_2 b_2^2)/(1-c_k) with c_k in [.710,.799], and two endpoint deficits M_-,M_+ with (sqrt(u_- M_-)+sqrt(u_+ M_+))^2 above kappa_k times that budget give strict comparison on the open slab. In particular a deficit of at least 7/1000 b_1^2+7/2000 b_2^2 at the nine rates .892+.0035k gives strict comparison throughout [.892,.920]. On the four lower slabs a single-probe budget int D_k|z|^2 <= tau b_1^2/(1-c'_k), (tau,c'_k)=(.7,.906),(.7,.913),(.8,.922),(.9,.932), gives chord debits at most .0104255, .0120690, .0165128, .0228971 times b_1^2 (TP4), and the reciprocal slab Gram gives b_2 < rho_k b_1 for every adverse law with rho_k = 2.72, 2.821, 3.184, 3.612 (TP5). The fixed-rate reserves themselves are not supplied.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -29998,7 +29998,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Directed rank-two radial Gram pivots at degree 64, per-frequency Laguerre eigenvalue caps for Hermite degrees up to 18, the UC1 spectator grid with analytic tail, and directed reserve inequalities; a smaller radial coefficient is rejected as a control.
+**Verification limits:** Directed rank-two radial Gram pivots at degree 64, per-frequency Laguerre eigenvalue caps for Hermite degrees up to 18, the UC1 spectator grid with analytic tail, and directed reserve inequalities; the single-probe rank-one pivots and the reciprocal two-by-two Gram completion are directed too. A smaller radial coefficient, and the single-probe coefficient .9 on the first slab, are rejected as controls.
 
 ### Supporting statements and targets
 

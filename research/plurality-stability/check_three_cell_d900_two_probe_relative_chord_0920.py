@@ -1,4 +1,5 @@
-"""Directed two-probe adverse budgets and relative noise chords on [.892,.920]."""
+"""Directed two-probe adverse budgets, single-probe budgets on the lower slabs, and relative
+noise chords on [.892,.920]."""
 import argparse
 from concurrent.futures import ProcessPoolExecutor
 from fractions import Fraction as Q
@@ -24,6 +25,14 @@ WITNESSES = tuple(tuple(map(Q, row)) for row in (
     (".8", ".5", ".791", ".00203"),
     (".9", ".5", ".785", ".00222"),
     ("1", ".5", ".799", ".00242"),
+))
+# Single-probe budgets (tau_1, c) on the first four slabs; tau_2 = 0 (TP4), and the
+# resulting caps on b_2/b_1 for single-probe adverse laws (TP5).
+SINGLE = tuple(tuple(map(Q, row)) for row in (
+    (".7", ".906", "2.72"),
+    (".7", ".913", "2.821"),
+    (".8", ".922", "3.184"),
+    (".9", ".932", "3.612"),
 ))
 # Directed caps on the largest eigenvalue of each angular frequency block, m=1..N.
 SPECTRAL_CAPS = tuple(tuple(map(Q, row.split())) for row in (
@@ -132,18 +141,34 @@ def verify_slab(k):
     spread = (UC.lo.sqrt() + UC.hi.sqrt())**2
     for e, b in zip(RESERVE, (b1, b2), strict=True):
         assert enclose(e) * spread > enclose(kappa * b), (k, e, b)
+    single = None
+    if k < len(SINGLE):
+        tau, cs, ratio = SINGLE[k]
+        single_pivot = two_probe_cap(left, right, tau, Q(0), cs)
+        # TP5: reciprocal-row Gram of both probes for the same row, U = P^T A P.
+        A, _ = sharp_gram(sharp_rows(left, True), right, DEGREE)
+        p1, p2 = probes(right)
+        u11 = (p1.transpose() * A * p1)[0, 0]
+        u12 = (p1.transpose() * A * p2)[0, 0]
+        u22 = (p2.transpose() * A * p2)[0, 0]
+        assert u11 > 0 and u11 * u22 > u12**2
+        excess = (u22 - u12**2 / u11) * (enclose(tau / (1 - cs)) - 1 / u11)
+        assert excess > 0
+        assert abs(u12 / u11) + excess.sqrt() < enclose(ratio), (k, ratio)
+        single = (float(single_pivot), tau, cs, kappa * tau / (1 - cs), ratio)
     return (k, float(pivot), N, float(radial), float(spectral), float(spectator), float(total),
-            float(coefficient), b1, b2, kappa * b1, kappa * b2)
+            float(coefficient), b1, b2, kappa * b1, kappa * b2, single)
 
 
 def control():
     """The cap must reject a radial coefficient below the certified one."""
     tau1, tau2, _, _ = WITNESSES[1]
-    try:
-        two_probe_cap(EDGES[1], EDGES[2], tau1, tau2, Q(".72"))
-    except AssertionError:
-        return
-    raise AssertionError("control radial cap accepted")
+    for tau_a, tau_b, cap in ((tau1, tau2, Q(".72")), (SINGLE[0][0], Q(0), Q(".9"))):
+        try:
+            two_probe_cap(EDGES[1] if tau_b else EDGES[0], EDGES[2] if tau_b else EDGES[1], tau_a, tau_b, cap)
+        except AssertionError:
+            continue
+        raise AssertionError("control radial cap accepted")
 
 
 def main():
@@ -157,12 +182,17 @@ def main():
     control()
     with ProcessPoolExecutor(args.workers) as pool:
         for row in pool.map(verify_slab, slabs):
-            k, pivot, N, radial, spectral, spectator, total, coefficient, b1, b2, d1, d2 = row
+            k, pivot, N, radial, spectral, spectator, total, coefficient, b1, b2, d1, d2, single = row
             print(f"[{EDGES[k]},{EDGES[k+1]}] TP1 least pivot {pivot:.3e}  "
                   f"J <= {float(b1):.4f} b1^2 + {float(b2):.4f} b2^2  "
                   f"TP2 N={N} radial {radial:.3f} spectral {spectral:.3f} spectator {spectator:.3f} "
                   f"sum {total:.3f} chord {coefficient:.6f} < {float(WITNESSES[k][3])}  "
                   f"debit <= {float(d1):.6f} b1^2 + {float(d2):.6f} b2^2", flush=True)
+            if single is not None:
+                spivot, tau, cs, debit, ratio = single
+                print(f"[{EDGES[k]},{EDGES[k+1]}] TP4 single probe tau {tau} c {cs} least pivot {spivot:.3e}  "
+                      f"J <= {float(tau / (1 - cs)):.4f} b1^2  debit <= {float(debit):.7f} b1^2  "
+                      f"TP5 b2 < {float(ratio)} b1", flush=True)
     print("two-probe adverse budgets and relative noise chords verified on", len(list(slabs)), "slabs;",
           "uniform endpoint reserve", *map(str, RESERVE), flush=True)
 
