@@ -2142,6 +2142,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Noise-scale slope propagation under one exact reflection | Internal result | proved | [Source](../plurality-stability/THREE_CELL_REFLECTED_SLOPE_PROPAGATION.md) |
 | Fixed common-price obstruction on the .120–.125 western scout | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_FAR_WEST_120_JOINT_BENCHMARK_0920.md) |
 | Joint .892 endpoint prices in residual root 249 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_RESIDUAL_ROOT249_JOINT_LEFT_0892.md) |
+| Two-probe relative noise chords throughout [.892,.920] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_TWO_PROBE_RELATIVE_CHORD_0920.md) |
 
 **Computed obligations:** 53 unresolved; 33 resolved within their exact scope.
 

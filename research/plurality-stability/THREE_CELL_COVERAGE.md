@@ -99,6 +99,7 @@ cover their stated families throughout those intervals.
 | [Width hulls](THREE_CELL_D900_WIDTH_HULLS_0920.md) and [anchor AL17](THREE_CELL_D900_ANGULAR_RADIAL_LOCALIZATION_0920.md#a-complete-radial-moment-neighborhood-of-the-low-ray-anchor) | \([.892,.925]\) | Membership in a rational hull, applicable width neighborhood, or the AL17 trace and anchor test. The additional weighted winner tubes have the separate stated hypotheses. |
 | [TT1–TT2](THREE_CELL_D900_TILTED_TRACE_0920.md) | \([.892,.920]\) | \(G(p)\le0\) or distance at most .13 in ordinary width \(L^1\) from the exact high-trace law. |
 | [TE1](THREE_CELL_D900_TWO_END_TRACE_0920.md) | \([.892,.920]\) | At least one of the three exact prices satisfies \(G_j(p)-N_j(p)\le.0009\), with the radial covariance \(N_j\) on the same candidate widths. |
+| [Two-probe relative chord (TP1–TP3)](THREE_CELL_D900_TWO_PROBE_RELATIVE_CHORD_0920.md) | \([.892,.920]\) | \(X_{r_k}(p)\le-(\tfrac{7}{1000}b_1^2+\tfrac{7}{2000}b_2^2)\) at the nine rates \(r_k=.892+.0035k\), for the same balanced width law. The join needs no absolute chord allowance. |
 | [CB5–CB6](THREE_CELL_D900_CYCLIC_WIDTH_BAND.md) and [MC1–MC5](THREE_CELL_D900_CYCLIC_MOMENT_FIBRE.md) | \([.892,.995]\) for the cyclic law, \([.892,.997]\) for the high-trace MC law | The stated width ball, the shared cyclic finite predicates, or the three bounded linear errors around one of the two exact MC references with the recorded degree schedule. |
 | [Fixed first probe and effective small-width basin](THREE_CELL_FIXED_D900_WIDTH_BASIN.md) | \([.892,.920]\) for the fixed D900 cone and absolute probe ball; \([.88,.95]\) for the weighted small-width basin and the varying-probe balls | Any balanced width law with \(|\beta|^2\le E_\ell/54\) or \(|\beta|\le10^{-12}\) by the [compact-core comparison](THREE_CELL_D900_COMPACT_CORE_INNER_0920.md); FB3 with \(\|p-p_*\|_\omega^2\le10^{-715}\) or the stated slab probe radius for the wider band. |
 | [Signed width floor with exceptions](THREE_CELL_SIGNED_WIDTH_FLOOR.md) | \([.892,.930]\) | Each width is at least .28 almost everywhere, or the two-end debit \({\cal C}_r(p)\) fits the stated slab reserve. The sharper midpoint (SF2) yields the full extension from .920 to .930. All physical heads and angular realizations are included. |
@@ -201,6 +202,11 @@ The [uncovered roots](THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md) still require a
    would finish the .920 checkpoint. A matched joint-head benchmark
    below \(y_1=.125\) shows where the frozen prices need refitting.
    [The worst tested western product](THREE_CELL_D900_FAR_WEST_120_JOINT_BENCHMARK_0920.md)
+   Near the simplex the fitted uppers shrink with the squared moments,
+   so absolute band joins fail there. The two-probe relative chord
+   replaces them by nine fixed-rate reserves proportional to
+   \(b_1^2\) and \(b_2^2\).
+   [Two-probe relative chord](THREE_CELL_D900_TWO_PROBE_RELATIVE_CHORD_0920.md)
 2. **Control angular compatibility beyond the aligned comparison.**
    The aligned-arc upper has a positive witness at .9613. The common
    polar body retains one ordinary partition across all probes.

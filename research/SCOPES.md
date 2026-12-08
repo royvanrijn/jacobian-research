@@ -29986,6 +29986,20 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Directed radial residual, signed angular price secants and exact product geometry with the polar value allowance.
 
+### PIS-THREE-CELL-D900-TWO-PROBE-RELATIVE-CHORD-0920
+
+[Two-probe relative noise chords throughout \[.892,.920\]](plurality-stability/THREE_CELL_D900_TWO_PROBE_RELATIVE_CHORD_0920.md)
+
+**Exact scope:** For every nonconstant ordinary balanced width law, both physical D900 moments b_1, b_2 and each of the eight slabs [.892+.0035k,.8955+.0035k]: an adverse law satisfies int D_k|z|^2 <= (tau_1 b_1^2+tau_2 b_2^2)/(1-c_k) with c_k in [.710,.799], and two endpoint deficits M_-,M_+ with (sqrt(u_- M_-)+sqrt(u_+ M_+))^2 above kappa_k times that budget give strict comparison on the open slab. In particular a deficit of at least 7/1000 b_1^2+7/2000 b_2^2 at the nine rates .892+.0035k gives strict comparison throughout [.892,.920]. The fixed-rate reserves themselves are not supplied.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Directed rank-two radial Gram pivots at degree 64, per-frequency Laguerre eigenvalue caps for Hermite degrees up to 18, the UC1 spectator grid with analytic tail, and directed reserve inequalities; a smaller radial coefficient is rejected as a control.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
