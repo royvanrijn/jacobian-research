@@ -128,7 +128,13 @@ class RetainedDependencyTests(unittest.TestCase):
         without_controls = self.graph.evaluate({controls: "stale", plateau: "proved"})
         for lemma in lemmas:
             self.assertEqual(without_controls[lemma]["state"], "proved")
-        self.assertEqual(without_controls[extraction]["state"], "conditional")
+        # The terminal-mass route itself still waits only for the plateau escape.
+        terminal = next(r for r in without_controls[extraction]["routes"]
+                        if r["id"] == "HURWITZ-TERMINAL-PLATEAU-ESCAPE-TO-EXTRACTION")
+        self.assertEqual(terminal["state"], "conditional")
+        self.assertEqual(terminal["assumptions"], [plateau])
+        # Independent written routes now prove the extraction without these controls.
+        self.assertEqual(without_controls[extraction]["state"], "proved")
         self.assertEqual(without_controls[
             "ARITH-HURWITZ-A15-CHANGING-CANDIDATE-CAPTURE"]["state"], "stale")
         without_proof = self.graph.evaluate({written: "stale", plateau: "proved"})
@@ -183,13 +189,19 @@ class RetainedDependencyTests(unittest.TestCase):
         self.assertEqual(actual[family]["state"], "proved")
         self.assertEqual(actual[structure]["state"], "proved")
         self.assertEqual(actual[prime_values]["state"], "open")
-        self.assertEqual(actual[goal]["state"], "conditional")
-        self.assertEqual(actual[goal]["assumptions"], [converse])
+        # The accepted external converse resolves the former hypothesis; the
+        # goal is closed by the corank-one route, not by the point controls.
+        self.assertEqual(actual[converse]["state"], "proved")
+        self.assertEqual(actual[goal]["state"], "proved")
+        self.assertEqual(actual[goal]["assumptions"], [])
         without_points = self.graph.evaluate({controls: "stale"})
         self.assertEqual(without_points[family]["state"], "stale")
         self.assertEqual(without_points[structure]["state"], "proved")
-        self.assertEqual(without_points[goal]["state"], "conditional")
-        self.assertEqual(without_points[goal]["assumptions"], [converse])
+        self.assertEqual(without_points[goal]["state"], "proved")
+        without_converse = self.graph.evaluate({converse: "stale"})
+        self.assertEqual(without_converse[goal]["state"], "conditional")
+        self.assertEqual(without_converse[goal]["assumptions"],
+                         ["HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD"])
         prime_hypothesis = self.graph.evaluate({controls: "stale", prime_values: "proved"})
         point_route = next(r for r in prime_hypothesis[goal]["routes"]
                            if r["id"] == "MORDELL-QUADRATIC-PRIME-FROBENIUS-GATE-TO-INFINITE-EXACT-RANK-ONE")
