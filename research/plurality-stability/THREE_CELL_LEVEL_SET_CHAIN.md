@@ -17,6 +17,16 @@ simplex, so smooth interfaces cost nothing there (TR2). Both forms
 provably lose order \(\theta\) at a junction (TR4). The remaining content
 of the obligation is therefore a bound on the number of noise-scale
 junctions of a maximizer.
+An exact identity (EC1) writes the noise sensitivity as
+\(\theta\sqrt{2/\pi}\) times the perimeter minus an expected number of
+excess crossings along a Gaussian rotation arc. It gives a form of the
+comparison with the simplex that loses nothing at the junction (EC2), and
+it reduces the entrance to an \(O(\theta^2)\) bound on the excess
+crossings of a maximizer. That bound fails for general partitions (EC3).
+Flat interfaces contribute only at third order (EC4), so it is again a
+junction count. Separately, angle subadditivity transfers the proved
+range: at every \(\rho\in(.8955,1)\), every balanced partition has noise
+sensitivity at least \(.9395\) times that of the simplex (EC6).
 
 ## Setting
 
@@ -422,6 +432,353 @@ enclosure.
   and the lattice cannot represent this. The junction cost of edge-exact
   designs has therefore not been measured.
 
+## An exact crossing identity
+
+LS3 and TR1 are inequalities, and both lose order \(\theta\) at a
+junction (TR4). The identity below loses nothing. It holds for every
+partition of finite perimeter. It writes the second-order part of
+\(N(A)\) as an expected number of excess crossings along a Gaussian
+rotation arc.
+
+Let \(X,V\) be independent standard Gaussian vectors in \(\mathbb R^n\)
+and \(X_t=X\cos t+V\sin t\). For each \(t\), the pair
+\((X_t,\dot X_t)\) is a rotation of \((X,V)\). It is therefore again a
+pair of independent standard Gaussian vectors, and \(t\mapsto X_t\) is
+stationary. The pair \((X_0,X_\theta)\) has correlation \(\rho\), so
+\(N(A)=\mathbb P(\ell(X_0)\ne\ell(X_\theta))\).
+
+Suppose that every cell has finite Gaussian perimeter. Let
+\(\Gamma=\bigcup_i\partial^*A_i\) be the union of the reduced boundaries,
+with measure-theoretic normal \(\nu\), and put
+
+\[
+ \mathcal P_\gamma(A)=\mathcal H^{n-1}_\gamma(\Gamma),\qquad
+ J_\theta=\#\{t\in(0,\theta):X_t\in\Gamma\}.
+\]
+
+By Federer's theorem (Ambrosio, Fusco and Pallara, Theorem 3.61),
+\(\mathcal H^{n-1}\)-almost every point of
+\(\partial^*A_i\) has density \(\frac12\) in \(A_i\) and density \(0\),
+\(\frac12\) or \(1\) in each other cell. So it lies in exactly one other
+reduced boundary. Hence
+\(\mathcal P_\gamma(A)=\frac12\sum_i\mathcal P_\gamma(A_i)\) is the
+interface perimeter used above, with \(\mathcal P_\gamma(T)=3/(2\sqrt{2\pi})\).
+
+**Proposition (EC1).** Let the cells of \(A\) have finite Gaussian
+perimeter, and let \(0<\theta<\pi\).
+
+1. \(\mathbb EJ_\theta=\theta\sqrt{2/\pi}\,\mathcal P_\gamma(A)\).
+2. Almost surely, \(\ell(X_0)\ne\ell(X_\theta)\) implies \(J_\theta\ge1\).
+3. Consequently
+
+\[
+ N(A)=\theta\sqrt{2/\pi}\,\mathcal P_\gamma(A)-\operatorname{Exc}_A(\theta),
+ \tag{EC}
+\]
+
+where
+
+\[
+ \operatorname{Exc}_A(\theta)=\mathbb E\big[J_\theta-1\{\ell(X_0)\ne\ell(X_\theta)\}\big]
+ =\mathbb E(J_\theta-1)_++\mathbb P\big(J_\theta\ge1,\ \ell(X_0)=\ell(X_\theta)\big)\ge0 .
+\]
+
+*Proof.* 1. Put
+\(G(y,w,s)=(y\cos s-w\sin s,\ y\sin s+w\cos s)\). Then
+\(G(y,w,s)=(X,V)\) exactly when \(X_s=y\) and \(\dot X_s=w\). So
+\(J_\theta(X,V)\) is the number of preimages of \((X,V)\) under \(G\) on
+the set \(M=\Gamma\times\mathbb R^n\times(0,\theta)\). By De Giorgi's
+structure theorem \(\Gamma\) is countably \((n-1)\)-rectifiable, so \(M\)
+is countably \(2n\)-rectifiable. The differential of \(G\) on
+\(T_y\Gamma\times\mathbb R^n\times\mathbb R\) is the rotation
+\(G(\cdot,\cdot,s)\) composed with
+\((\tau,\omega,a)\mapsto(\tau-aw,\ \omega+ay)\). Its Jacobian is the
+length of the component of \((-w,y)\) orthogonal to
+\(T_y\Gamma\times\mathbb R^n\), namely \(|\langle w,\nu(y)\rangle|\).
+The Gaussian density is invariant under the rotation. The area formula
+on rectifiable sets therefore gives
+
+\[
+ \mathbb EJ_\theta=\int_0^\theta\!\!\int_\Gamma\int_{\mathbb R^n}
+   |\langle w,\nu(y)\rangle|\,d\gamma(w)\,d\mathcal H^{n-1}_\gamma(y)\,ds
+ =\theta\sqrt{2/\pi}\,\mathcal P_\gamma(A).
+\]
+
+2. The function \(u_i(X,V,t)=1_{A_i}(X_t)\) is the composition of
+\(1_{A_i\times\mathbb R^n\times\mathbb R}\) with the diffeomorphism
+\((X,V,t)\mapsto(X_t,\dot X_t,t)\) of \(\mathbb R^{2n+1}\). It is
+therefore locally of bounded variation, and its jump set is the preimage
+of \(\partial^*A_i\times\mathbb R^n\times\mathbb R\) up to an
+\(\mathcal H^{2n}\)-null set. Slice along the lines \(t\mapsto(X,V,t)\)
+([Ambrosio, Fusco and Pallara, Theorems 3.107–3.108](https://djvu.online/file/YKj4359XUuIAE)).
+For almost every \((X,V)\), each slice is locally of bounded variation
+and jumps exactly at the \(t\) with \(X_t\in\partial^*A_i\). So there are
+finitely many hit times in \([0,3\pi]\), and \(\ell(X_t)\) is almost
+everywhere constant between consecutive hit times.
+
+For \(s\in(0,2\pi)\), let \(E_s\) be the event that
+\(\ell(X_s)\ne\ell(X_{s+\theta})\) and that no hit time lies in
+\((s,s+\theta)\). For almost every \((X,V)\), \(E_s\) holds only on a
+Lebesgue-null set of \(s\). Indeed, outside the finite set of \(s\) for
+which \(s\) or \(s+\theta\) is a hit time, \(s\) and \(s+\theta\) lie in
+one gap between hit times. The label is then the same at both, unless
+\(s\) or \(s+\theta\) lies in the null set where the label differs from
+its constant value on that gap. By stationarity \(\mathbb P(E_s)\) does not depend on
+\(s\). By Fubini, \(2\pi\,\mathbb P(E_0)=\mathbb E\,|\{s\in(0,2\pi):E_s\}|=0\).
+
+3. By part 2, \(1\{\ell(X_0)\ne\ell(X_\theta)\}\le1\{J_\theta\ge1\}\)
+almost surely. Also \(J_\theta-1\{J_\theta\ge1\}=(J_\theta-1)_+\).
+Part 1 gives (EC). \(\square\)
+
+The inequality \(\operatorname{Exc}_A\ge0\) is the first-order upper
+bound of the introduction. The identity shows exactly what that bound
+discards: arcs that cross the interfaces more than once, or cross and
+return, within one noise step. Counting crossings in this way is the
+Crofton and Rice method. We make no novelty claim for the identity.
+
+**Proposition (EC2).** Let \(0<\theta<\pi/2\), \(n\ge2\), and let \(T\) be
+the simplex partition, times \(\mathbb R^{n-2}\).
+
+1. \(\displaystyle\operatorname{Exc}_T(\theta)=\frac{3\theta}{2\pi}-N(T)
+   =\frac{3\theta}{2\pi}-\frac23+\frac3{4\pi^2}\Big[(\pi-\theta)^2
+   -\arccos\big(\tfrac12\cos\theta\big)^2\Big]=\beta_3\theta^2+O(\theta^4).\)
+2. A balanced partition \(A\) whose cells have finite Gaussian perimeter
+   satisfies \(N(A)\ge N(T)\) if and only if
+
+   \[
+    \operatorname{Exc}_A(\theta)-\operatorname{Exc}_T(\theta)\le
+    \sqrt{2/\pi}\,\theta\big(\mathcal P_\gamma(A)-\mathcal P_\gamma(T)\big).
+   \]
+3. If \(N(A)\le N(T)\), for example for a balanced maximizer whose cells
+   have finite perimeter, then
+
+   \[
+    0\le\sqrt{2/\pi}\,\theta\big(\mathcal P_\gamma(A)-\mathcal P_\gamma(T)\big)
+    \le\operatorname{Exc}_A(\theta)-\operatorname{Exc}_T(\theta).
+   \]
+4. If in addition
+   \(\operatorname{Exc}_A(\theta)\le\lambda\sqrt{2/\pi}\,\theta
+   (\mathcal P_\gamma(A)-\mathcal P_\gamma(T))+K\theta^2\) with
+   \(\lambda<1\), then
+
+   \[
+    \mathcal P_\gamma(A)-\mathcal P_\gamma(T)\le
+    \frac{K\theta^2-\operatorname{Exc}_T(\theta)}{(1-\lambda)\sqrt{2/\pi}\,\theta}
+    \le\frac{K\theta}{(1-\lambda)\sqrt{2/\pi}} .
+   \]
+
+*Proof.* By EC1(1), \(\theta\sqrt{2/\pi}\,\mathcal P_\gamma(T)=3\theta/(2\pi)\).
+Item 1 then follows from (D0) and (D4) of the
+[simplex expansion](THREE_CELL_DEFICIT_AND_PERIMETER.md#exact-correlation-derivative-for-the-three-cell-simplex),
+since \(\arccos(-\rho)=\pi-\theta\). Items 2–4 rearrange (EC) for \(A\) and
+\(T\), using \(\operatorname{Exc}_T>0\) in item 4. The lower bound \(0\) in
+item 3 is the Gaussian double-bubble theorem of Milman and Neeman, cited
+at TR4, for balanced partitions. \(\square\)
+
+Item 2 is an equivalence, so nothing is lost at the simplex, unlike LS5.
+Plurality is stablest at \(\theta\) exactly when item 2 holds for every
+balanced partition of finite perimeter. The same algebra with two cells
+shows that Borell's theorem at measure \(\frac12\) is equivalent to
+\(\operatorname{Exc}_A(\theta)\le\sqrt{2/\pi}\,\theta
+(\mathcal P_\gamma(A)-\phi(0))\), since the centred half-space has no
+excess crossings (EC4). Item 4 is the linear entrance bound. It needs no
+design, no closeness and no balancing repair.
+
+**Proposition (EC3).** For every \(\theta\in(0,\pi/2)\), \(\lambda<1\) and
+\(K\), some balanced planar partition with cells of finite perimeter
+violates
+
+\[
+ \operatorname{Exc}_A(\theta)\le\lambda\sqrt{2/\pi}\,\theta
+   \big(\mathcal P_\gamma(A)-\mathcal P_\gamma(T)\big)+K\theta^2 .
+\]
+
+So a proof of the hypothesis of EC2(4) must use maximality, or an
+equation that maximizers satisfy.
+
+*Proof.* On one arm of \(T\), inside the annulus \(1<|x|<2\), replace
+the arm by a sawtooth with \(k\) teeth of width \(1/k\) and height
+\(k^{-1/2}\). This adds Gaussian length at least \(ck^{1/2}\) for a
+constant \(c>0\), and changes the cells on a set of measure
+\(O(k^{-1/2})\). Rotating a ray from the origin by an angle \(\alpha\)
+moves mass \(\alpha/(2\pi)\) between its two neighbouring cells and
+leaves the perimeter unchanged. Rotating the other two arms by angles
+\(O(k^{-1/2})\) therefore restores all three masses. Call the result
+\(A^k\). Then \(\sum_i\gamma(A^k_i\triangle T_i)\to0\) and
+\(\mathcal P_\gamma(A^k)\to\infty\).
+
+Since \(T_\rho\) is a self-adjoint contraction of \(L^\infty\),
+\(|N(A)-N(B)|\le2\sum_i\gamma(A_i\triangle B_i)\). Hence
+\(N(A^k)\to N(T)\). By (EC), the inequality for \(A^k\) reads
+\((1-\lambda)\theta\sqrt{2/\pi}\,\mathcal P_\gamma(A^k)\le N(A^k)+K\theta^2
+-\lambda\theta\sqrt{2/\pi}\,\mathcal P_\gamma(T)\). The right side is
+bounded in \(k\) and the left side is not. \(\square\)
+
+**Proposition (EC4).** For the two-cell partition \(\{x_1>c\}\),
+\(\{x_1<c\}\) and \(0<\theta<\pi\),
+
+\[
+ \operatorname{Exc}(\theta)=\frac1\pi\int_0^\theta
+   \Big(e^{-c^2/2}-e^{-c^2/(1+\cos s)}\Big)\,ds
+ =\frac{c^2e^{-c^2/2}}{24\pi}\,\theta^3+O(\theta^5).
+\]
+
+A centred half-space has no excess crossings, and a flat interface at
+distance \(c\) contributes only at third order.
+
+*Proof.* By
+[Plackett's identity](https://doi.org/10.1093/biomet/41.3-4.351), the
+derivative in the correlation \(r\) of \(\mathbb P(X_1>c,\,Y_1>c)\) is
+\(e^{-c^2/(1+r)}/(2\pi\sqrt{1-r^2})\). At \(r=1\) the probability is
+\(\bar\Phi(c)\). Hence
+\(N=2\mathbb P(X_1>c>Y_1)=2\int_\rho^1e^{-c^2/(1+r)}\,dr/(2\pi\sqrt{1-r^2})\).
+Substitute \(r=\cos s\). By EC1(1),
+\(\mathbb EJ_\theta=\theta\sqrt{2/\pi}\,\phi(c)=\theta e^{-c^2/2}/\pi\).
+The expansion uses \(1/(1+\cos s)=\frac12+s^2/8+O(s^4)\). \(\square\)
+
+By EC2(1), the simplex has excess of order \(\theta^2\), and all of it
+comes from its junction. By EC4, a flat interface has excess of order
+\(\theta^3\).
+
+**Remark (EC5, heuristic).** The following is a formal expansion, not a
+proof. Along a \(C^2\) interface, let \(h\) be the signed distance of
+\(X_t\) from the interface. Then
+\(h(t)\approx h_0+h_1t+\frac12kt^2\), where \(h_1=\langle\dot X,\nu\rangle\)
+is standard normal and \(k=\mathrm{II}(w,w)-\langle x,\nu\rangle\). Here
+\(w\) is the tangential velocity and the second fundamental form has
+the sign for which a tangent line leaves the interface on the side of \(\nu\).
+Two crossings within time \(\theta\) need \(|h_1|<|k|\theta\), and then
+the window of starting distances has length of order \(|k|\theta^2\).
+Integrating gives the excess density
+
+\[
+ \frac{\theta^3}{12\sqrt{2\pi}}\,\mathbb E_w\big[k^2\big]
+ \quad\text{per unit of }\mathcal H^{n-1}_\gamma .
+\]
+
+This reproduces EC4 at leading order. For the centred unit circle in the plane,
+\(k=w^2-1\) and the prediction is \(.04033\,\theta^3\). Quadrature of
+the exact \(N\) gives \(\operatorname{Exc}/\theta^3=.04382\), \(.04112\) and \(.04052\) at
+\(\theta=.4\), \(.2\) and \(.1\).
+
+For a planar priced winner interface, the formal fixed-point equation
+\(\kappa=\langle x,\nu\rangle+\lambda_{ab}+O(\theta)\) with bounded
+rescaled prices \(\lambda_{ab}\) gives \(k=\langle x,\nu\rangle(w^2-1)+\lambda_{ab}w^2+O(\theta)\).
+The smooth parts would then contribute \(O(\theta^3)\). Junctions
+contribute of order \(\theta^2\) each. The fixed-point property alone
+does not exclude junctions. The two-label partition \(\{x_1x_2>0\}\) has
+\(f_1-f_2=(2\Phi(\rho x_1/\sigma)-1)(2\Phi(\rho x_2/\sigma)-1)\). So it is
+a winner fixed point at every \(\rho\), with a four-arm junction at the
+origin. Each coordinate sign flips independently with probability
+\(\theta/\pi\), and each line is crossed at most once. Hence
+\(N=2(\theta/\pi)(1-\theta/\pi)\), which exceeds the half-space value
+\(\theta/\pi\), and \(\operatorname{Exc}=2\theta^2/\pi^2\) comes entirely
+from the junction. Stability, not only the fixed-point property, has to
+enter.
+
+**Proposition (EC6).** Let \(\Theta_0=\arccos(1791/2000)=.46124\), let
+\(n\ge2\), and let \(A\) be a balanced partition of \(\mathbb R^n\). Write
+\(N_A(\theta)\) and \(N_T(\theta)\) for the noise sensitivities at
+\(\rho=\cos\theta\). For \(0<\theta<\Theta_0\) and every integer \(m\) with
+\(\Theta_0\le m\theta<\pi/2\),
+
+\[
+ N_A(\theta)\ge\frac{N_T(m\theta)}m .
+\]
+
+With \(m=\lceil\Theta_0/\theta\rceil\) this gives
+\(N_A(\theta)\ge.4486\,\theta\ge.9395\,N_T(\theta)\) and
+\(N_A(\theta)\ge N_T(\theta)-.0289\,\theta\). As \(\theta\to0\), the ratio
+bound tends to \((2\pi/3)N_T(\Theta_0)/\Theta_0=.9707\).
+
+*Proof.* Along the arc,
+\(1\{\ell(X_0)\ne\ell(X_{m\theta})\}\le\sum_{k<m}1\{\ell(X_{k\theta})\ne\ell(X_{(k+1)\theta})\}\).
+Take expectations and use stationarity: \(N_A(m\theta)\le mN_A(\theta)\).
+Since \(0<\cos(m\theta)\le1791/2000\), the
+[unrestricted theorem through .8955](THREE_CELL_D900_BAND_08955.md) gives
+\(N_A(m\theta)\ge N_T(m\theta)\).
+
+For the constants, \(m\theta\in[\Theta_0,2\Theta_0)\). By (D3) of the
+[simplex expansion](THREE_CELL_DEFICIT_AND_PERIMETER.md#exact-correlation-derivative-for-the-three-cell-simplex),
+\(N_T\) is increasing on \((0,\pi/2)\). Indeed, the first line of (D3) is
+\((3/(2\pi))(1-\theta/\pi)>0\), and the bracket is positive because
+\(\arcsin(\frac12\cos\theta)\le\pi/6\). Hence
+\(N_T(\Theta)/\Theta\ge N_T(a)/b\) for \(\Theta\in[a,b]\). Split
+\([\Theta_0,2\Theta_0]\) into \(4000\) equal pieces and evaluate (D0) at 40
+digits. This gives \(N_T(\Theta)/\Theta\ge.44860\) on the whole interval.
+Finally \(N_T(\theta)\le3\theta/(2\pi)\) by EC2(1). The constants follow
+from \((2\pi/3)\cdot.44860>.9395\) and \(3/(2\pi)-.44860<.0289\). \(\square\)
+
+Borell's theorem applied to each cell separately gives only the ratio
+\(e^{-\Phi^{-1}(2/3)^2/2}=.9114\) as \(\theta\to0\). So EC6 is a genuine
+improvement, but it is not optimality. In the form of EC2(2), it says
+that every balanced \(A\) of finite perimeter satisfies
+\(\operatorname{Exc}_A(\theta)-\operatorname{Exc}_T(\theta)\le\sqrt{2/\pi}\,\theta
+(\mathcal P_\gamma(A)-\mathcal P_\gamma(T))+.0289\,\theta\). This is the
+form with \(\lambda=1\) and an additive error of order \(\theta\). It bounds
+no perimeter and gives no entrance. For a maximizer \(A\) at \(\theta\),
+subadditivity and \(N_A(\theta)\le N_T(\theta)\) give
+\(N_A(m\theta)-N_T(m\theta)\le mN_T(\theta)-N_T(m\theta)
+=\operatorname{Exc}_T(m\theta)-m\operatorname{Exc}_T(\theta)\). That is a
+deficit of order \(\Theta_0^2\) at an angle in the proved range. Turning
+it into closeness to \(T\) would need a quantitative form of the
+uniqueness there.
+
+### A flat noise-scale model (exploratory)
+
+Rescale a neighbourhood of a point \(p\) by \(\theta\). The Gaussian
+density becomes the constant \(\phi_2(p)\), the arc becomes the segment
+\([y,y+V]\) with \(V\) standard normal in the plane, and the noise of
+the scores becomes a standard normal displacement. Let
+\(\operatorname{Exc}_F=\int\mathbb E[K-1\{\text{labels of }y,\,y+V\text{ differ}\}]\,dy\),
+where \(K\) counts the crossings of the segment. A local feature changes
+the length by \(\Delta P_F\) and this flat excess by
+\(\Delta\operatorname{Exc}_F\). Heuristically, by (EC), it changes \(N\) by
+\(\theta^2\phi_2(p)\sqrt{2/\pi}\,\Delta P_F(1-\lambda_F)\), where
+
+\[
+ \lambda_F=\frac{\Delta\operatorname{Exc}_F}{\sqrt{2/\pi}\,\Delta P_F}.
+\]
+
+A feature with \(\lambda_F\) near \(1\) is almost free. The hypothesis
+of EC2(4) asks, roughly, that the features of a maximizer have
+\(\lambda_F\le\lambda<1\).
+
+- **Strip (exact in the flat model).** A strip of a third label of width
+  \(w\) inserted along a straight interface has
+  \(\Delta\operatorname{Exc}_F=\mathbb E(|Z|-w)_+=2\psi(w)\) per unit
+  length, with \(\psi(a)=\phi(a)-a\bar\Phi(a)\). So
+  \(\lambda_F=\sqrt{2\pi}\,\psi(w)\), which decreases from \(1\) at
+  \(w=0\). The middle label wins on the midline only if
+  \(w\ge2\Phi^{-1}(2/3)=.8615\). There \(\lambda_F=.2700\).
+- **Tripod.** The scaling of EC2(1) predicts the flat excess
+  \(2\pi\beta_3=.1888\) for the tripod. Monte Carlo gives \(.1874\pm.0011\).
+- **Island.** A disk of a third label of radius \(r\), centred on a
+  straight interface, has \(\Delta P_F=(2\pi-2)r\) and \(\lambda_F=.543\), \(.300\), \(.152\),
+  \(.082\) and \(.049\) at \(r=.5\), \(.9\), \(1.5\), \(2.5\) and \(4\), with
+  standard errors at most \(.0016\).
+- **Centre disk.** Replace the tripod junction by a disk of radius
+  \(r\) of one of its labels. Then \(\Delta P_F=(4\pi/3-3)r\). Relative to
+  \(2\pi\beta_3\), \(\lambda_F=.99\pm.02\), \(.923\pm.008\), \(.749\pm.005\),
+  \(.562\pm.003\) and \(.328\pm.002\) at \(r=.1\), \(.3\), \(.6\), \(1\) and \(2\).
+
+These values come from `explore_three_cell_excess_crossings.py` (modes
+`strip`, `tripod 0`, `island 0`, `center 0`, `margin 5` and `disk`). The
+Monte Carlo values use \(4\cdot10^7\) segments each and carry standard
+errors only.
+
+Shrinking features become almost free, but they also lose their own
+score. None of the disks above is a winner configuration. The least
+winner margin of the disk label on its boundary is \(-.056\), \(-.136\),
+\(-.197\), \(-.218\) and \(-.184\) for the centre disks, and \(-.419\),
+\(-.274\) and \(-.162\) for the islands with \(r=.9\), \(1.5\) and
+\(2.5\). The data suggest a local form of the missing input: every
+noise-scale feature that a winner partition can contain has
+\(\lambda_F\) bounded away from \(1\). For the centre disk both
+\(1-\lambda_F\) and the winner violation tend to \(0\) as \(r\to0\),
+since a triple point is a tie. So such an argument has to use the winner
+equation quantitatively, not only its sign.
+
 ## What remains for a near-one entrance
 
 LS5 bounds the level-set quantity \(\widehat P_\rho(A)\), not the
@@ -496,6 +853,29 @@ by mesoscopic packing, with very large constants. For example the
 [unpriced entrance](THREE_CELL_NEAR_ONE_UNPRICED_ENTRANCE.md#first-packing-and-ordinary-balanced-rounding)
 gives mass at most \(8\cdot10^{341}e^2\).
 
+**Route through EC1–EC2.** By EC2(4), the conclusion of the gap follows
+from the excess-crossing bound
+
+\[
+ \operatorname{Exc}_A(\theta)\le\lambda\sqrt{2/\pi}\,\theta
+  \big(\mathcal P_\gamma(A)-\mathcal P_\gamma(T)\big)+K\theta^2,
+ \qquad\lambda<1,
+\]
+
+for balanced planar maximizers, with explicit \(\lambda\), \(K\) and
+\(\theta_0\). This route needs no rounding, design, closeness or
+balancing repair. It also loses nothing at the simplex junction, since
+EC2(2) is an equivalence. By EC3 the bound is false for general balanced
+partitions, so its proof must use maximality or the winner equation. By
+EC4 and the heuristic EC5, interfaces of bounded curvature contribute
+\(O(\theta^3)\), and each junction contributes order \(\theta^2\). The
+open content is therefore the same as on the other routes, in a sharper
+form. It is a noise-scale regularity theorem for maximizers, with
+curvature bounded away from the junctions up to a set of perimeter
+\(O(\theta)\), together with an explicit bound on the weighted number of
+junctions. The flat model suggests a local form: noise-scale features of
+winner partitions have \(\lambda_F\) bounded away from \(1\).
+
 ## Checks
 
 `check_three_cell_level_set_chain.py` evaluates the closed forms of LS4 in
@@ -514,6 +894,31 @@ For TR it checks the following:
 
 It rejects a design density without the factor \(1/I\), the area
 factor \(1\), and a reversed first-order sign.
-It is a control for the analytic proofs, not part of them. The grid
-experiments are exploratory and are not replayed by the checker. No
+For EC it checks the following:
+
+- the closed form of \(\operatorname{Exc}_T\) from (D0) against an
+  independent quadrature over the angle difference of a planar
+  correlated pair, its positivity, and \(\operatorname{Exc}_T/\theta^2\to\beta_3\);
+- EC1(1) for hyperplanes, through the Rayleigh form of the arc, and for
+  centred circles, through the eigenvalues of a \(2\times2\) Wishart
+  matrix;
+- the identity (EC) for three parallel strips at three parameter sets,
+  with \(N\) by bivariate quadrature and the excess counted directly from
+  the arc geometry, to \(10^{-12}\);
+- Plackett's form in EC4 against direct quadrature, and its third-order
+  coefficient;
+- the flat strip excess \(2\psi(w)\), the winner width and
+  \(\lambda_F=.2700\);
+- for EC6, that (D3) is the derivative of (D0) and positive at sample
+  points, the bracket \(.44860\) on \(4000\) pieces, the constants
+  \(.9395\), \(.0289\) and \(.9707\), and the cellwise Borell ratio
+  \(.9114\).
+
+It rejects the crossing constant \(\sqrt{1/\pi}\), counting each
+crossing arc once, a second-order coefficient for a flat interface, a
+reversed sign of \(\operatorname{Exc}_T\), and a uniform EC6 ratio
+\(.97\).
+It is a control for the analytic proofs, not part of them. The grid and
+Monte Carlo experiments, including the flat-model values and the circle
+values in EC5, are exploratory and are not replayed by the checker. No
 independent replay, formal verification or external review exists.

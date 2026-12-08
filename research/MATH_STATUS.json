@@ -391231,18 +391231,18 @@
         "id": "SRC-PIS-THREE-CELL-LEVEL-SET-CHAIN",
         "kind": "source",
         "title": "Written proof: THREE_CELL_LEVEL_SET_CHAIN",
-        "scope": "Written derivations in plurality-stability/THREE_CELL_LEVEL_SET_CHAIN.md (LS1-LS6, TR1-TR4) with a closed-form mpmath control; source support is not independent mathematical review.",
+        "scope": "Written derivations in plurality-stability/THREE_CELL_LEVEL_SET_CHAIN.md (LS1-LS6, TR1-TR4, EC1-EC6) with a closed-form mpmath control; source support is not independent mathematical review.",
         "status": "proved",
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_LEVEL_SET_CHAIN.md",
-            "sha256": "d768b9ccff310819b61fbd1fd4b64bdbf3de25aae5b85d6a231191d5e31a1e29",
-            "locator": "Complete retained internal proof of LS1-LS6 and TR1-TR3, with the sketched remark TR4; exact statement locators on outgoing implications"
+            "sha256": "b5f2c15de40ff2138b1dd876b0cb7e82f734762e473466df22fbb0d2b293e6b8",
+            "locator": "Complete retained internal proof of LS1-LS6, TR1-TR3, EC1-EC4 and EC6, with the sketched remark TR4 and the heuristic remark EC5; exact statement locators on outgoing implications"
           },
           {
             "path": "plurality-stability/check_three_cell_level_set_chain.py",
-            "sha256": "742b7b54663621633d721053f8b2ab40f76bb4dc76ecd22a9173418af4c1d995",
-            "locator": "Closed-form evaluation of LS4, the LS2 monotonicity, the TR2 normalization and edge identity, the TR1 area factor and the TR3 first-order coefficient, with rejected controls"
+            "sha256": "e482819a72aaed2a507da6beca34d553d3e7aaa36a2253574225d6a13c0c66cc",
+            "locator": "Closed-form evaluation of LS4, the LS2 monotonicity, the TR2 normalization and edge identity, the TR1 area factor, the TR3 first-order coefficient, the simplex excess of EC2(1) against an independent angle quadrature, EC1(1) on hyperplanes and centred circles, the identity EC on three parallel strips, the Plackett form and third-order coefficient of EC4 the flat strip ratio, and the EC6 bracket and constants, with rejected controls"
           }
         ],
         "topic": "moments",
@@ -391259,7 +391259,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_LEVEL_SET_CHAIN.md",
-            "sha256": "d768b9ccff310819b61fbd1fd4b64bdbf3de25aae5b85d6a231191d5e31a1e29",
+            "sha256": "b5f2c15de40ff2138b1dd876b0cb7e82f734762e473466df22fbb0d2b293e6b8",
             "locator": "LS1-LS6 and their proofs"
           }
         ],
@@ -391275,7 +391275,7 @@
         "origin": "internal",
         "status": "partial",
         "title": "Exploratory grid test of the three-cell level-set bound",
-        "scope": "Grid quadrature on the planar explorer's truncated box (16 points per noise length, spacing at most .02) of both sides of LS3 and of its pairwise-weighted form for the simplex and the balanced strips at rho=.90,.95,.98,.99,.995, and for the simplex with a Plateau lens of length lambda*sigma (lambda=.25..4) at rho=.99. The simplex loss 1-S minus the LS3 right side is .042 theta^2 (.036 theta^2 weighted), E f_rem is about .167 theta^2, and the normalized level-set quantity of the simplex lies about .11 theta below its perimeter at .995. The strips exceed the LS5 bound at every listed rho; lenses with lambda<=1 are not excluded by LS3 alone. No error enclosure and no bound. Separately, explore_three_cell_tripod_rounding.py checks the coarea normalization of TR1 on the simplex (.59911 at rho=.995 and .59783 at .98 against P_gamma(T)=.59841 for the uniform design), finds no symmetric resolution-16 lattice design with Psi<=lambda sqrt(pi/2)(1-max p) for lambda<1.305, and finds edge-exact resolution-40 designs of mass .95 but not .98, reflecting the vertex singularity of exact w-marginals. The junction cost of edge-exact designs is not measured.",
+        "scope": "Grid quadrature on the planar explorer's truncated box (16 points per noise length, spacing at most .02) of both sides of LS3 and of its pairwise-weighted form for the simplex and the balanced strips at rho=.90,.95,.98,.99,.995, and for the simplex with a Plateau lens of length lambda*sigma (lambda=.25..4) at rho=.99. The simplex loss 1-S minus the LS3 right side is .042 theta^2 (.036 theta^2 weighted), E f_rem is about .167 theta^2, and the normalized level-set quantity of the simplex lies about .11 theta below its perimeter at .995. The strips exceed the LS5 bound at every listed rho; lenses with lambda<=1 are not excluded by LS3 alone. No error enclosure and no bound. Separately, explore_three_cell_tripod_rounding.py checks the coarea normalization of TR1 on the simplex (.59911 at rho=.995 and .59783 at .98 against P_gamma(T)=.59841 for the uniform design), finds no symmetric resolution-16 lattice design with Psi<=lambda sqrt(pi/2)(1-max p) for lambda<1.305, and finds edge-exact resolution-40 designs of mass .95 but not .98, reflecting the vertex singularity of exact w-marginals. The junction cost of edge-exact designs is not measured. Separately, explore_three_cell_excess_crossings.py evaluates the flat noise-scale model of the excess-crossing identity by Monte Carlo (4e7 segments per value, standard errors only): flat tripod excess .1874+-.0011 against 2 pi beta_3=.1888; lambda_F=dExc_F/(sqrt(2/pi) dP_F)=.543,.300,.152,.082,.049 for third-label islands of radius .5,.9,1.5,2.5,4 on a straight interface, and .99+-.02,.923,.749,.562,.328 for a disk replacing the tripod junction at r=.1,.3,.6,1,2; all these disks have negative least winner margins on their boundary. The exact strip value sqrt(2 pi) psi(w) is .2700 at the winner width 2 Phi^{-1}(2/3). Quadrature for the centred unit circle gives Exc/theta^3=.04382,.04112,.04052 at theta=.4,.2,.1 against the formal EC5 coefficient .04033. No bound.",
         "dependency_coverage": "partial",
         "sources": [
           {
@@ -391285,13 +391285,18 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_LEVEL_SET_CHAIN.md",
-            "sha256": "d768b9ccff310819b61fbd1fd4b64bdbf3de25aae5b85d6a231191d5e31a1e29",
+            "sha256": "b5f2c15de40ff2138b1dd876b0cb7e82f734762e473466df22fbb0d2b293e6b8",
             "locator": "Numerical behaviour (exploratory)"
           },
           {
             "path": "plurality-stability/explore_three_cell_tripod_rounding.py",
             "sha256": "11e9c078dc2ecdebc1285221e4a7a19f20163023d99e79576760a06d388fb98d",
             "locator": "Exploratory tripod designs (norm, uniform and junction modes)"
+          },
+          {
+            "path": "plurality-stability/explore_three_cell_excess_crossings.py",
+            "sha256": "a02bf44c248addf37b2053822f33fbd5b970e0b71ceb9ec94a4f1a29e80ceb0f",
+            "locator": "Exploratory flat-model values for EC1-EC5 (strip, tripod, island, center, margin and disk modes)"
           }
         ]
       },
@@ -391299,7 +391304,7 @@
         "id": "GAP-PIS-THREE-CELL-NOISE-SCALE-JUNCTION-ROUNDING",
         "kind": "gap",
         "title": "Noise-scale junction rounding for balanced planar maximizers near one",
-        "scope": "There are explicit K and theta_0>0 such that for 0<theta<=theta_0 every balanced planar Gaussian noise-stability maximizer A at rho=cos theta has P_gamma(A)<=hatP_rho(A)+K theta, with hatP_rho the normalized level-set quantity of LS5. With LS5 this gives P_gamma(A)-P_gamma(T)<=K theta, a linear replacement for the coarse unpriced entrance bound 1.17e144 e+108 sqrt(e) of the 10^-165 clock; the later clock stages are unchanged. The grid value for the simplex alone requires K>=.111 at rho=.995; the missing inputs are an explicit extra-perimeter cost per additional triple point (LS6 gives the noise-scale density there) and an O(theta) error for smooth interfaces. Alternative route for the entrance: by TR1-TR2 a design of mass 1-O(theta) whose excess D_psi is nonpositive near the boundary of the score simplex removes the smooth-interface input; it still needs such a design, the junction-mass bound (rho/sigma) int (D_psi)_+ dmu_A <= K theta (an O(sigma^2) bound on the Gaussian mass where all three scores exceed a fixed epsilon_0), closeness of the threshold partition to A, and balancing. By TR4 every such route loses at least sqrt(pi/2) beta_3 theta, about .0377 theta, at the simplex junction, so a bound on the weighted number of noise-scale junctions is the essential open content.",
+        "scope": "There are explicit K and theta_0>0 such that for 0<theta<=theta_0 every balanced planar Gaussian noise-stability maximizer A at rho=cos theta has P_gamma(A)<=hatP_rho(A)+K theta, with hatP_rho the normalized level-set quantity of LS5. With LS5 this gives P_gamma(A)-P_gamma(T)<=K theta, a linear replacement for the coarse unpriced entrance bound 1.17e144 e+108 sqrt(e) of the 10^-165 clock; the later clock stages are unchanged. The grid value for the simplex alone requires K>=.111 at rho=.995; the missing inputs are an explicit extra-perimeter cost per additional triple point (LS6 gives the noise-scale density there) and an O(theta) error for smooth interfaces. Alternative route for the entrance: by TR1-TR2 a design of mass 1-O(theta) whose excess D_psi is nonpositive near the boundary of the score simplex removes the smooth-interface input; it still needs such a design, the junction-mass bound (rho/sigma) int (D_psi)_+ dmu_A <= K theta (an O(sigma^2) bound on the Gaussian mass where all three scores exceed a fixed epsilon_0), closeness of the threshold partition to A, and balancing. By TR4 every such route loses at least sqrt(pi/2) beta_3 theta, about .0377 theta, at the simplex junction, so a bound on the weighted number of noise-scale junctions is the essential open content. Route through the exact excess-crossing identity: by EC2(4) the linear bound P_gamma(A)-P_gamma(T)<=K theta/((1-lambda) sqrt(2/pi)) also follows from Exc_A(theta)<=lambda sqrt(2/pi) theta (P_gamma(A)-P_gamma(T))+K theta^2 with lambda<1 for balanced planar maximizers; this needs no rounding, design, closeness or balancing and loses nothing at the simplex junction. By EC3 such a bound is false for general balanced partitions, so it must use maximality or the winner equation. Flat interfaces have excess O(theta^3) (EC4) and junctions order theta^2, so the open content is a noise-scale regularity theorem for maximizers (curvature bounded away from the junctions up to perimeter O(theta)) with an explicit weighted junction count.",
         "status": "open",
         "topic": "moments",
         "origin": "internal",
@@ -391311,7 +391316,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_LEVEL_SET_CHAIN.md",
-            "sha256": "d768b9ccff310819b61fbd1fd4b64bdbf3de25aae5b85d6a231191d5e31a1e29",
+            "sha256": "b5f2c15de40ff2138b1dd876b0cb7e82f734762e473466df22fbb0d2b293e6b8",
             "locator": "What remains for a near-one entrance"
           }
         ]
@@ -391325,7 +391330,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_LEVEL_SET_CHAIN.md",
-            "sha256": "d768b9ccff310819b61fbd1fd4b64bdbf3de25aae5b85d6a231191d5e31a1e29",
+            "sha256": "b5f2c15de40ff2138b1dd876b0cb7e82f734762e473466df22fbb0d2b293e6b8",
             "locator": "A rounding form with exact edges: TR1-TR3 and the level-set part of TR4"
           }
         ],
@@ -391333,6 +391338,42 @@
         "origin": "internal",
         "dependency_coverage": "partial",
         "assessment": "Internal written proof by the coarea formula for the score differences, Tonelli, the inequality P(E)<=H^{n-1}(boundary of E) and LS2. The single-set analogue is Neeman (STOC 2014, arXiv:1309.1387, Thm 2.1). Closed forms have an mpmath control. No independent replay, formal verification or external review."
+      },
+      {
+        "id": "PIS-THREE-CELL-EXCESS-CROSSING-IDENTITY",
+        "kind": "claim",
+        "title": "Exact excess-crossing identity for Gaussian noise sensitivity of partitions",
+        "scope": "Let X,V be independent standard Gaussian vectors in R^n, X_t=X cos t+V sin t, and let A be a partition of R^n into cells of finite Gaussian perimeter, Gamma the union of the reduced boundaries, P_gamma(A)=H^{n-1}_gamma(Gamma)=(1/2) sum_i P_gamma(A_i), and J_theta the number of t in (0,theta) with X_t in Gamma. For 0<theta<pi: E J_theta=theta sqrt(2/pi) P_gamma(A); almost surely disagreement of the labels of X_0 and X_theta implies J_theta>=1; hence N(A)=1-S_{cos theta}(A)=theta sqrt(2/pi) P_gamma(A)-Exc_A(theta) with Exc_A=E[J_theta-1{labels differ}]=E(J_theta-1)_++P(J_theta>=1, labels agree)>=0 (EC1). For the planar simplex T (times R^{n-2}, n>=2) and 0<theta<pi/2: Exc_T(theta)=3theta/(2pi)-N(T)=3theta/(2pi)-2/3+3/(4pi^2)[(pi-theta)^2-acos(cos(theta)/2)^2]=beta_3 theta^2+O(theta^4); a balanced A of finite perimeter has N(A)>=N(T) iff Exc_A-Exc_T<=sqrt(2/pi) theta (P_gamma(A)-P_gamma(T)); if N(A)<=N(T) then 0<=sqrt(2/pi) theta (P_gamma(A)-P_gamma(T))<=Exc_A-Exc_T (Milman-Neeman for the lower bound); and if moreover Exc_A<=lambda sqrt(2/pi) theta (P_gamma(A)-P_gamma(T))+K theta^2 with lambda<1 then P_gamma(A)-P_gamma(T)<=K theta/((1-lambda) sqrt(2/pi)) (EC2). For every theta in (0,pi/2), lambda<1 and K some balanced planar partition of finite perimeter violates that excess bound (EC3). For the half-space {x_1>c}, Exc(theta)=(1/pi) int_0^theta (e^{-c^2/2}-e^{-c^2/(1+cos s)}) ds=c^2 e^{-c^2/2} theta^3/(24 pi)+O(theta^5) (EC4). The local expansion EC5 and the flat noise-scale model are heuristic and not asserted. No excess bound for maximizers, no perimeter bound and no near-one entrance is asserted.",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_LEVEL_SET_CHAIN.md",
+            "sha256": "b5f2c15de40ff2138b1dd876b0cb7e82f734762e473466df22fbb0d2b293e6b8",
+            "locator": "An exact crossing identity: EC1-EC4"
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Internal written proof by the area formula on the rectifiable interface times velocity space, slicing of BV functions along rotation arcs with a stationarity average for the endpoints, the exact simplex value (D0), the Milman-Neeman multi-bubble theorem for the sign in EC2(3), the L^1-Lipschitz bound for N in EC3 and Plackett's identity in EC4. Closed forms and the identity on hyperplanes, centred circles and three parallel strips have an mpmath control. No novelty claim, independent replay, formal verification or external review."
+      },
+      {
+        "id": "PIS-THREE-CELL-NEAR-ONE-ANGLE-SUBADDITIVE-TRANSFER",
+        "kind": "claim",
+        "title": "Uniform near-optimality of the simplex beyond .8955 by angle subadditivity",
+        "scope": "Let Theta_0=arccos(1791/2000)=.46124, n>=2, A a balanced measurable three-cell partition of R^n, and N_A(theta)=1-S_{cos theta}(A). For 0<theta<Theta_0 and every integer m with Theta_0<=m theta<pi/2: N_A(theta)>=N_T(m theta)/m. With m=ceil(Theta_0/theta): N_A(theta)>=.4486 theta>=.9395 N_T(theta) and N_A(theta)>=N_T(theta)-.0289 theta, and the ratio bound tends to (2pi/3)N_T(Theta_0)/Theta_0=.9707 as theta->0 (EC6). Equivalently Exc_A-Exc_T<=sqrt(2/pi) theta (P_gamma(A)-P_gamma(T))+.0289 theta for finite perimeter. Cellwise Borell gives only the small-angle ratio .9114. No simplex optimality, perimeter bound or near-one entrance beyond .8955 is asserted.",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_LEVEL_SET_CHAIN.md",
+            "sha256": "b5f2c15de40ff2138b1dd876b0cb7e82f734762e473466df22fbb0d2b293e6b8",
+            "locator": "Proposition (EC6) and its proof"
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Internal written proof: the triangle inequality for labels along the stationary rotation arc, the unrestricted theorem through 1791/2000, monotonicity of N_T from (D3), and a monotone bracket of N_T(Theta)/Theta from (D0) on 4000 pieces evaluated at 40 digits by the checker (floating-point mpmath, not interval arithmetic). No independent replay, formal verification or external review."
       }
     ],
     "implications": [
@@ -618551,7 +618592,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_LEVEL_SET_CHAIN.md",
-          "sha256": "d768b9ccff310819b61fbd1fd4b64bdbf3de25aae5b85d6a231191d5e31a1e29",
+          "sha256": "b5f2c15de40ff2138b1dd876b0cb7e82f734762e473466df22fbb0d2b293e6b8",
           "locator": "Proofs of LS1, LS2, LS3, LS4 and LS5"
         },
         "dependency_coverage": "partial"
@@ -618566,8 +618607,41 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_LEVEL_SET_CHAIN.md",
-          "sha256": "d768b9ccff310819b61fbd1fd4b64bdbf3de25aae5b85d6a231191d5e31a1e29",
+          "sha256": "b5f2c15de40ff2138b1dd876b0cb7e82f734762e473466df22fbb0d2b293e6b8",
           "locator": "Proofs of TR1 and TR2 and the derivation in Remark TR3, using LS2"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-EXCESS-CROSSING-IDENTITY",
+        "premises": [
+          "SRC-PIS-THREE-CELL-LEVEL-SET-CHAIN",
+          "PIS-HEILMAN-THREE-CELL-EXACT-NOISE-VALUE",
+          "EXT-PIS-MILMAN-NEEMAN-GAUSSIAN-MULTIBUBBLE"
+        ],
+        "conclusion": "PIS-THREE-CELL-EXCESS-CROSSING-IDENTITY",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_LEVEL_SET_CHAIN.md",
+          "sha256": "b5f2c15de40ff2138b1dd876b0cb7e82f734762e473466df22fbb0d2b293e6b8",
+          "locator": "Proofs of EC1, EC2, EC3 and EC4, using (D0) and the Milman-Neeman multi-bubble theorem"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-NEAR-ONE-ANGLE-SUBADDITIVE-TRANSFER",
+        "premises": [
+          "SRC-PIS-THREE-CELL-LEVEL-SET-CHAIN",
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1791-2000",
+          "PIS-HEILMAN-THREE-CELL-EXACT-NOISE-VALUE",
+          "PIS-THREE-CELL-EXCESS-CROSSING-IDENTITY"
+        ],
+        "conclusion": "PIS-THREE-CELL-NEAR-ONE-ANGLE-SUBADDITIVE-TRANSFER",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_LEVEL_SET_CHAIN.md",
+          "sha256": "b5f2c15de40ff2138b1dd876b0cb7e82f734762e473466df22fbb0d2b293e6b8",
+          "locator": "Proof of EC6, using the theorem through 1791/2000, (D0), (D3) and EC2(1)"
         },
         "dependency_coverage": "partial"
       }
@@ -999458,7 +999532,9 @@
           "claims": [
             "PIS-THREE-CELL-LEVEL-SET-CHAIN",
             "GAP-PIS-THREE-CELL-NOISE-SCALE-JUNCTION-ROUNDING",
-            "PIS-THREE-CELL-TRIPOD-ROUNDING"
+            "PIS-THREE-CELL-TRIPOD-ROUNDING",
+            "PIS-THREE-CELL-EXCESS-CROSSING-IDENTITY",
+            "PIS-THREE-CELL-NEAR-ONE-ANGLE-SUBADDITIVE-TRANSFER"
           ],
           "dependencies": [],
           "gaps": [
@@ -999512,20 +999588,52 @@
               "nodes": [
                 "PIS-THREE-CELL-TRIPOD-ROUNDING"
               ]
+            },
+            {
+              "locator": "Proposition (EC1).** Let the cells of \\(A\\) have finite Gaussian",
+              "nodes": [
+                "PIS-THREE-CELL-EXCESS-CROSSING-IDENTITY"
+              ]
+            },
+            {
+              "locator": "Proposition (EC2).** Let \\(0<\\theta<\\pi/2\\), \\(n\\ge2\\), and let \\(T\\) be",
+              "nodes": [
+                "PIS-THREE-CELL-EXCESS-CROSSING-IDENTITY"
+              ]
+            },
+            {
+              "locator": "Proposition (EC3).** For every \\(\\theta\\in(0,\\pi/2)\\), \\(\\lambda<1\\) and",
+              "nodes": [
+                "PIS-THREE-CELL-EXCESS-CROSSING-IDENTITY"
+              ]
+            },
+            {
+              "locator": "Proposition (EC4).** For the two-cell partition \\(\\{x_1>c\\}\\),",
+              "nodes": [
+                "PIS-THREE-CELL-EXCESS-CROSSING-IDENTITY"
+              ]
+            },
+            {
+              "locator": "Proposition (EC6).** Let \\(\\Theta_0=\\arccos(1791/2000)=.46124\\), let",
+              "nodes": [
+                "PIS-THREE-CELL-NEAR-ONE-ANGLE-SUBADDITIVE-TRANSFER"
+              ]
             }
           ],
           "role": "proof",
-          "explanation": "First-order sharp lower bound on three-cell noise sensitivity by level-set perimeters of the noisy score gap, its maximizer consequence, and the open noise-scale junction rounding. A random tripod rounding with exact edges and the junction obstruction.",
-          "sha256": "d768b9ccff310819b61fbd1fd4b64bdbf3de25aae5b85d6a231191d5e31a1e29"
+          "explanation": "First-order sharp lower bound on three-cell noise sensitivity by level-set perimeters of the noisy score gap, its maximizer consequence, and the open noise-scale junction rounding. A random tripod rounding with exact edges and the junction obstruction. An exact excess-crossing identity for noise sensitivity, its equivalent form of the simplex comparison, the obstruction for general partitions and the half-space excess. A uniform near-optimality transfer beyond .8955 by angle subadditivity.",
+          "sha256": "b5f2c15de40ff2138b1dd876b0cb7e82f734762e473466df22fbb0d2b293e6b8"
         },
         {
           "path": "plurality-stability/check_three_cell_level_set_chain.py",
-          "sha256": "742b7b54663621633d721053f8b2ab40f76bb4dc76ecd22a9173418af4c1d995",
+          "sha256": "e482819a72aaed2a507da6beca34d553d3e7aaa36a2253574225d6a13c0c66cc",
           "role": "evidence",
-          "explanation": "Closed-form mpmath evaluation of LS4, sampled LS2 monotonicity, the TR2 normalization and edge identity, the TR1 area factor and the TR3 first-order coefficient, with rejected controls; control only.",
+          "explanation": "Closed-form mpmath evaluation of LS4, sampled LS2 monotonicity, the TR2 normalization and edge identity, the TR1 area factor, the TR3 first-order coefficient, and the EC1-EC4 closed forms and identity checks on hyperplanes, centred circles and three strips, the EC6 bracket and constants, with rejected controls; control only.",
           "claims": [
             "PIS-THREE-CELL-LEVEL-SET-CHAIN",
-            "PIS-THREE-CELL-TRIPOD-ROUNDING"
+            "PIS-THREE-CELL-TRIPOD-ROUNDING",
+            "PIS-THREE-CELL-EXCESS-CROSSING-IDENTITY",
+            "PIS-THREE-CELL-NEAR-ONE-ANGLE-SUBADDITIVE-TRANSFER"
           ],
           "dependencies": [],
           "gaps": [],
@@ -999558,6 +999666,20 @@
           ],
           "statements": [],
           "explanation": "Exploratory tripod-rounding designs on the planar grid and the score simplex. No error enclosure and no bound."
+        },
+        {
+          "path": "plurality-stability/explore_three_cell_excess_crossings.py",
+          "sha256": "a02bf44c248addf37b2053822f33fbd5b970e0b71ceb9ec94a4f1a29e80ceb0f",
+          "role": "evidence",
+          "claims": [
+            "SRC-PIS-THREE-CELL-LEVEL-SET-CHAIN-EXPLORATORY"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-NOISE-SCALE-JUNCTION-ROUNDING"
+          ],
+          "statements": [],
+          "explanation": "Exploratory Monte Carlo and quadrature values for the flat noise-scale model of the excess-crossing identity. Standard errors only; no bound."
         }
       ]
     },
