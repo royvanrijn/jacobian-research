@@ -391198,18 +391198,18 @@
         "id": "SRC-PIS-THREE-CELL-LEVEL-SET-CHAIN",
         "kind": "source",
         "title": "Written proof: THREE_CELL_LEVEL_SET_CHAIN",
-        "scope": "Written derivations in plurality-stability/THREE_CELL_LEVEL_SET_CHAIN.md with a closed-form mpmath control; source support is not independent mathematical review.",
+        "scope": "Written derivations in plurality-stability/THREE_CELL_LEVEL_SET_CHAIN.md (LS1-LS6, TR1-TR4) with a closed-form mpmath control; source support is not independent mathematical review.",
         "status": "proved",
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_LEVEL_SET_CHAIN.md",
-            "sha256": "df2f41798c15cc29668ab9fe8823d86769ed8b8fa9d23d5fe73257c434395c9e",
-            "locator": "Complete retained internal proof of LS1-LS6; exact statement locators on outgoing implications"
+            "sha256": "d768b9ccff310819b61fbd1fd4b64bdbf3de25aae5b85d6a231191d5e31a1e29",
+            "locator": "Complete retained internal proof of LS1-LS6 and TR1-TR3, with the sketched remark TR4; exact statement locators on outgoing implications"
           },
           {
             "path": "plurality-stability/check_three_cell_level_set_chain.py",
-            "sha256": "189aa77de3be9f8795a060448abd63c07fe22bd7ed84cb6ad36286ecce241b4e",
-            "locator": "Closed-form evaluation of LS4 and the LS2 monotonicity, with three rejected controls"
+            "sha256": "742b7b54663621633d721053f8b2ab40f76bb4dc76ecd22a9173418af4c1d995",
+            "locator": "Closed-form evaluation of LS4, the LS2 monotonicity, the TR2 normalization and edge identity, the TR1 area factor and the TR3 first-order coefficient, with rejected controls"
           }
         ],
         "topic": "moments",
@@ -391226,7 +391226,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_LEVEL_SET_CHAIN.md",
-            "sha256": "df2f41798c15cc29668ab9fe8823d86769ed8b8fa9d23d5fe73257c434395c9e",
+            "sha256": "d768b9ccff310819b61fbd1fd4b64bdbf3de25aae5b85d6a231191d5e31a1e29",
             "locator": "LS1-LS6 and their proofs"
           }
         ],
@@ -391242,7 +391242,7 @@
         "origin": "internal",
         "status": "partial",
         "title": "Exploratory grid test of the three-cell level-set bound",
-        "scope": "Grid quadrature on the planar explorer's truncated box (16 points per noise length, spacing at most .02) of both sides of LS3 and of its pairwise-weighted form for the simplex and the balanced strips at rho=.90,.95,.98,.99,.995, and for the simplex with a Plateau lens of length lambda*sigma (lambda=.25..4) at rho=.99. The simplex loss 1-S minus the LS3 right side is .042 theta^2 (.036 theta^2 weighted), E f_rem is about .167 theta^2, and the normalized level-set quantity of the simplex lies about .11 theta below its perimeter at .995. The strips exceed the LS5 bound at every listed rho; lenses with lambda<=1 are not excluded by LS3 alone. No error enclosure and no bound.",
+        "scope": "Grid quadrature on the planar explorer's truncated box (16 points per noise length, spacing at most .02) of both sides of LS3 and of its pairwise-weighted form for the simplex and the balanced strips at rho=.90,.95,.98,.99,.995, and for the simplex with a Plateau lens of length lambda*sigma (lambda=.25..4) at rho=.99. The simplex loss 1-S minus the LS3 right side is .042 theta^2 (.036 theta^2 weighted), E f_rem is about .167 theta^2, and the normalized level-set quantity of the simplex lies about .11 theta below its perimeter at .995. The strips exceed the LS5 bound at every listed rho; lenses with lambda<=1 are not excluded by LS3 alone. No error enclosure and no bound. Separately, explore_three_cell_tripod_rounding.py checks the coarea normalization of TR1 on the simplex (.59911 at rho=.995 and .59783 at .98 against P_gamma(T)=.59841 for the uniform design), finds no symmetric resolution-16 lattice design with Psi<=lambda sqrt(pi/2)(1-max p) for lambda<1.305, and finds edge-exact resolution-40 designs of mass .95 but not .98, reflecting the vertex singularity of exact w-marginals. The junction cost of edge-exact designs is not measured.",
         "dependency_coverage": "partial",
         "sources": [
           {
@@ -391252,8 +391252,13 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_LEVEL_SET_CHAIN.md",
-            "sha256": "df2f41798c15cc29668ab9fe8823d86769ed8b8fa9d23d5fe73257c434395c9e",
+            "sha256": "d768b9ccff310819b61fbd1fd4b64bdbf3de25aae5b85d6a231191d5e31a1e29",
             "locator": "Numerical behaviour (exploratory)"
+          },
+          {
+            "path": "plurality-stability/explore_three_cell_tripod_rounding.py",
+            "sha256": "11e9c078dc2ecdebc1285221e4a7a19f20163023d99e79576760a06d388fb98d",
+            "locator": "Exploratory tripod designs (norm, uniform and junction modes)"
           }
         ]
       },
@@ -391261,7 +391266,7 @@
         "id": "GAP-PIS-THREE-CELL-NOISE-SCALE-JUNCTION-ROUNDING",
         "kind": "gap",
         "title": "Noise-scale junction rounding for balanced planar maximizers near one",
-        "scope": "There are explicit K and theta_0>0 such that for 0<theta<=theta_0 every balanced planar Gaussian noise-stability maximizer A at rho=cos theta has P_gamma(A)<=hatP_rho(A)+K theta, with hatP_rho the normalized level-set quantity of LS5. With LS5 this gives P_gamma(A)-P_gamma(T)<=K theta, a linear replacement for the coarse unpriced entrance bound 1.17e144 e+108 sqrt(e) of the 10^-165 clock; the later clock stages are unchanged. The grid value for the simplex alone requires K>=.111 at rho=.995; the missing inputs are an explicit extra-perimeter cost per additional triple point (LS6 gives the noise-scale density there) and an O(theta) error for smooth interfaces.",
+        "scope": "There are explicit K and theta_0>0 such that for 0<theta<=theta_0 every balanced planar Gaussian noise-stability maximizer A at rho=cos theta has P_gamma(A)<=hatP_rho(A)+K theta, with hatP_rho the normalized level-set quantity of LS5. With LS5 this gives P_gamma(A)-P_gamma(T)<=K theta, a linear replacement for the coarse unpriced entrance bound 1.17e144 e+108 sqrt(e) of the 10^-165 clock; the later clock stages are unchanged. The grid value for the simplex alone requires K>=.111 at rho=.995; the missing inputs are an explicit extra-perimeter cost per additional triple point (LS6 gives the noise-scale density there) and an O(theta) error for smooth interfaces. Alternative route for the entrance: by TR1-TR2 a design of mass 1-O(theta) whose excess D_psi is nonpositive near the boundary of the score simplex removes the smooth-interface input; it still needs such a design, the junction-mass bound (rho/sigma) int (D_psi)_+ dmu_A <= K theta (an O(sigma^2) bound on the Gaussian mass where all three scores exceed a fixed epsilon_0), closeness of the threshold partition to A, and balancing. By TR4 every such route loses at least sqrt(pi/2) beta_3 theta, about .0377 theta, at the simplex junction, so a bound on the weighted number of noise-scale junctions is the essential open content.",
         "status": "open",
         "topic": "moments",
         "origin": "internal",
@@ -391273,10 +391278,28 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_LEVEL_SET_CHAIN.md",
-            "sha256": "df2f41798c15cc29668ab9fe8823d86769ed8b8fa9d23d5fe73257c434395c9e",
+            "sha256": "d768b9ccff310819b61fbd1fd4b64bdbf3de25aae5b85d6a231191d5e31a1e29",
             "locator": "What remains for a near-one entrance"
           }
         ]
+      },
+      {
+        "id": "PIS-THREE-CELL-TRIPOD-ROUNDING",
+        "kind": "claim",
+        "title": "Random tripod rounding with exact edges for three-cell noise sensitivity",
+        "scope": "For every rho in (0,1), every measurable three-cell partition A of R^n with scores F=(f_1,f_2,f_3), f_i=T_rho 1_{A_i}, and every nonnegative design psi in L^1 of the score simplex Delta of tripod centres q: int P_gamma(A^q) psi(q) dq <= sum_{a<b} int |grad(f_a-f_b)| psit_ab(F) dgamma <= (1-S_rho(A))/(tan(theta) sqrt(2/pi)) + (rho/sigma) int D_psi(F) dgamma, where A^q labels x by the least maximizer of f_i(x)-q_i, psit_ab(p) is half the integral of psi over the part of the line q_a-q_b=p_a-p_b with q_k>=p_k, and D_psi(p)=sum_{a<b}(I(p_a)+I(p_b)) psit_ab(p)-sqrt(pi/2)(1-max p) (TR1). With w(v)=sqrt(pi/2)(1-|v|)/(4 I((1+|v|)/2)), int w=1; if every pairwise density of psi is at most w then psi has mass at most one and D_psi<=0 almost everywhere on the boundary of Delta, with equality when the densities equal w (TR2). For a design continuous at an edge point with pairwise density w, D_psi has the first-order expansion eps[I((1+|v|)/2) psi(e_v)-sqrt(pi/2)/2]+o(eps) off the edge (TR3). The level-set quantity satisfies hatP_rho(T)<=P_gamma(T)-sqrt(pi/2) beta_3 theta+O(theta^2) by LS3 and (D4). The corresponding TR1 junction lower bound for the simplex (TR4) is only sketched and is not asserted. No perimeter bound for maximizers, no existence of an edge-exact probability design and no near-one entrance is asserted.",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_LEVEL_SET_CHAIN.md",
+            "sha256": "d768b9ccff310819b61fbd1fd4b64bdbf3de25aae5b85d6a231191d5e31a1e29",
+            "locator": "A rounding form with exact edges: TR1-TR3 and the level-set part of TR4"
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Internal written proof by the coarea formula for the score differences, Tonelli, the inequality P(E)<=H^{n-1}(boundary of E) and LS2. The single-set analogue is Neeman (STOC 2014, arXiv:1309.1387, Thm 2.1). Closed forms have an mpmath control. No independent replay, formal verification or external review."
       }
     ],
     "implications": [
@@ -618473,8 +618496,23 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_LEVEL_SET_CHAIN.md",
-          "sha256": "df2f41798c15cc29668ab9fe8823d86769ed8b8fa9d23d5fe73257c434395c9e",
+          "sha256": "d768b9ccff310819b61fbd1fd4b64bdbf3de25aae5b85d6a231191d5e31a1e29",
           "locator": "Proofs of LS1, LS2, LS3, LS4 and LS5"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-TRIPOD-ROUNDING",
+        "premises": [
+          "SRC-PIS-THREE-CELL-LEVEL-SET-CHAIN",
+          "PIS-THREE-CELL-LEVEL-SET-CHAIN"
+        ],
+        "conclusion": "PIS-THREE-CELL-TRIPOD-ROUNDING",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_LEVEL_SET_CHAIN.md",
+          "sha256": "d768b9ccff310819b61fbd1fd4b64bdbf3de25aae5b85d6a231191d5e31a1e29",
+          "locator": "Proofs of TR1 and TR2 and the derivation in Remark TR3, using LS2"
         },
         "dependency_coverage": "partial"
       }
@@ -999263,7 +999301,8 @@
           "path": "plurality-stability/THREE_CELL_LEVEL_SET_CHAIN.md",
           "claims": [
             "PIS-THREE-CELL-LEVEL-SET-CHAIN",
-            "GAP-PIS-THREE-CELL-NOISE-SCALE-JUNCTION-ROUNDING"
+            "GAP-PIS-THREE-CELL-NOISE-SCALE-JUNCTION-ROUNDING",
+            "PIS-THREE-CELL-TRIPOD-ROUNDING"
           ],
           "dependencies": [],
           "gaps": [
@@ -999305,19 +999344,32 @@
               "nodes": [
                 "GAP-PIS-THREE-CELL-NOISE-SCALE-JUNCTION-ROUNDING"
               ]
+            },
+            {
+              "locator": "Theorem (TR1).** For every measurable three-cell partition \\(A\\) of",
+              "nodes": [
+                "PIS-THREE-CELL-TRIPOD-ROUNDING"
+              ]
+            },
+            {
+              "locator": "Proposition (TR2).** Let",
+              "nodes": [
+                "PIS-THREE-CELL-TRIPOD-ROUNDING"
+              ]
             }
           ],
           "role": "proof",
-          "explanation": "First-order sharp lower bound on three-cell noise sensitivity by level-set perimeters of the noisy score gap, its maximizer consequence, and the open noise-scale junction rounding.",
-          "sha256": "df2f41798c15cc29668ab9fe8823d86769ed8b8fa9d23d5fe73257c434395c9e"
+          "explanation": "First-order sharp lower bound on three-cell noise sensitivity by level-set perimeters of the noisy score gap, its maximizer consequence, and the open noise-scale junction rounding. A random tripod rounding with exact edges and the junction obstruction.",
+          "sha256": "d768b9ccff310819b61fbd1fd4b64bdbf3de25aae5b85d6a231191d5e31a1e29"
         },
         {
           "path": "plurality-stability/check_three_cell_level_set_chain.py",
-          "sha256": "189aa77de3be9f8795a060448abd63c07fe22bd7ed84cb6ad36286ecce241b4e",
+          "sha256": "742b7b54663621633d721053f8b2ab40f76bb4dc76ecd22a9173418af4c1d995",
           "role": "evidence",
-          "explanation": "Closed-form mpmath evaluation of LS4 and sampled LS2 monotonicity with rejected controls; control only.",
+          "explanation": "Closed-form mpmath evaluation of LS4, sampled LS2 monotonicity, the TR2 normalization and edge identity, the TR1 area factor and the TR3 first-order coefficient, with rejected controls; control only.",
           "claims": [
-            "PIS-THREE-CELL-LEVEL-SET-CHAIN"
+            "PIS-THREE-CELL-LEVEL-SET-CHAIN",
+            "PIS-THREE-CELL-TRIPOD-ROUNDING"
           ],
           "dependencies": [],
           "gaps": [],
@@ -999336,6 +999388,20 @@
           ],
           "statements": [],
           "explanation": "Exploratory planar grid evaluation of the level-set bound. No error enclosure and no bound."
+        },
+        {
+          "path": "plurality-stability/explore_three_cell_tripod_rounding.py",
+          "sha256": "11e9c078dc2ecdebc1285221e4a7a19f20163023d99e79576760a06d388fb98d",
+          "role": "evidence",
+          "claims": [
+            "SRC-PIS-THREE-CELL-LEVEL-SET-CHAIN-EXPLORATORY"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-NOISE-SCALE-JUNCTION-ROUNDING"
+          ],
+          "statements": [],
+          "explanation": "Exploratory tripod-rounding designs on the planar grid and the score simplex. No error enclosure and no bound."
         }
       ]
     },

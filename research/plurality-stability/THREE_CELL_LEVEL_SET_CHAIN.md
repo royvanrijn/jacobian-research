@@ -11,6 +11,12 @@ For a balanced maximizer it gives an explicit necessary condition (LS5).
 The bound does not yet give a near-one entrance. The missing step is a
 rounding inequality at noise scale, stated at the end as an open
 obligation together with the numerical size of its junction term.
+A companion bound (TR1) controls the average perimeter of random priced
+threshold partitions of the scores. It is exact on the edges of the score
+simplex, so smooth interfaces cost nothing there (TR2). Both forms
+provably lose order \(\theta\) at a junction (TR4). The remaining content
+of the obligation is therefore a bound on the number of noise-scale
+junctions of a maximizer.
 
 ## Setting
 
@@ -256,6 +262,166 @@ Shorter lenses differ from \(T\) on a set of mass
 second-order loss of (LS3). By LS6 they are not priced fixed points with
 small price spread.
 
+## A rounding form with exact edges
+
+LS5 bounds level-set perimeters, not the perimeter of a partition. The
+next bound averages the perimeters of genuine partitions: the priced
+threshold partitions of the score vector. For one set this is Neeman's
+random-level rounding, with the same weight and the same constant
+(Neeman, *Testing surface area with arbitrary accuracy*, STOC 2014,
+arXiv:1309.1387, Theorem 2.1). De, Mossel and Neeman threshold
+\(k\) scores with random offsets, with nonsharp constants
+(arXiv:1701.01483, proof of Lemma 10). We did not find the sharp
+three-cell form below in the literature.
+
+Let \(\Delta=\{p\in[0,1]^3:p_1+p_2+p_3=1\}\) and \(F=(f_1,f_2,f_3)\). For a
+*tripod centre* \(q\in\Delta\), let \(A^q\) assign to \(x\) the least
+label \(i\) that maximizes \(f_i(x)-q_i\). A *design* is a nonnegative
+\(\psi\in L^1(\Delta,dq_1\,dq_2)\). For a pair \(a<b\) with third label
+\(k\), use the coordinates \(v=q_a-q_b\) and \(s=q_k\) on \(\Delta\). Then
+\(q_a=(1-s+v)/2\), \(q_b=(1-s-v)/2\), \(0\le s\le1-|v|\) and
+\(dq_1\,dq_2=\frac12\,dv\,ds\). Put
+
+\[
+ \tilde\psi_{ab}(p)=\frac12\int_{p_k}^{1-|v|}\psi(q(v,s))\,ds,\qquad
+ v=p_a-p_b,
+\]
+
+and let \(g_{ab}(v)=\frac12\int_0^{1-|v|}\psi(q(v,s))\,ds\) be the
+density of \(q_a-q_b\) under \(\psi\). Define
+
+\[
+ \Psi_\psi(p)=\sum_{a<b}\big(I(p_a)+I(p_b)\big)\tilde\psi_{ab}(p),\qquad
+ D_\psi(p)=\Psi_\psi(p)-\sqrt{\pi/2}\,\big(1-\max_ip_i\big).
+\]
+
+**Theorem (TR1).** For every measurable three-cell partition \(A\) of
+\(\mathbb R^n\) and every design \(\psi\),
+
+\[
+ \int_\Delta\mathcal P_\gamma(A^q)\,\psi(q)\,dq
+ \le\sum_{a<b}\int|\nabla(f_a-f_b)|\,\tilde\psi_{ab}(F)\,d\gamma
+ \le\frac{1-S_\rho(A)}{\tan\theta\sqrt{2/\pi}}
+   +\frac\rho\sigma\int D_\psi(F)\,d\gamma .
+\]
+
+*Proof.* If some \(f_a-f_b\) is constant, that constant is attained by
+\(q_a-q_b\) only on a null set of \(q\). Otherwise every level set of
+\(f_a-f_b\) is Lebesgue-null, by real-analyticity. So for almost every
+\(q\) the ties in the maximum are null. At such \(q\) the map
+\(q'\mapsto1_{A^{q'}}\) is \(L^1\)-continuous. Perimeter is lower
+semicontinuous, so \(q\mapsto\mathcal P_\gamma(A^q)\) is measurable.
+
+By continuity of \(F\), at a boundary point of \(A^q_i\) label \(i\) ties
+with some \(j\ne i\) for the maximum of \(f-q\). Hence
+\(\partial A^q_i\subset\bigcup_{j\ne i}Z_{ij}(q)\), where
+\(Z_{ab}(q)=\{f_a-f_b=q_a-q_b,\ f_k-q_k\le f_a-q_a\}\). Since
+\(\mathcal P_\gamma(E)\le\mathcal H^{n-1}_\gamma(\partial E)\) for every set \(E\),
+
+\[
+ \mathcal P_\gamma(A^q)=\tfrac12\sum_i\mathcal P_\gamma(A^q_i)
+ \le\sum_{a<b}\mathcal H^{n-1}_\gamma(Z_{ab}(q)).
+\]
+
+On \(\{f_a-f_b=v\}\) we have \(f_a-q_a=(f_a+f_b+s-1)/2=(s-f_k)/2\). So the
+condition \(f_k-q_k\le f_a-q_a\) is equivalent to \(f_k\le s\).
+Tonelli's theorem with \(dq_1\,dq_2=\frac12dv\,ds\) gives
+\(\int\psi\,\mathcal H^{n-1}_\gamma(Z_{ab}(q))\,dq
+=\int dv\int_{\{f_a-f_b=v\}}\tilde\psi_{ab}(F)\,d\mathcal H^{n-1}_\gamma\).
+The coarea formula for \(f_a-f_b\), which is Lipschitz by LS2, turns this
+into the middle term. LS2 bounds the middle term by
+\((\rho/\sigma)\int\Psi_\psi(F)\,d\gamma\). Finally
+\(1-\max_if_i\le1-f_\ell\) gives
+\(\int\sqrt{\pi/2}(1-\max_if_i)\,d\gamma\le\sqrt{\pi/2}\,(1-S_\rho(A))\), and
+\((\rho/\sigma)\sqrt{\pi/2}=1/(\tan\theta\sqrt{2/\pi})\). \(\square\)
+
+**Proposition (TR2).** Let
+\(w(v)=\sqrt{\pi/2}\,(1-|v|)/\big(4I((1+|v|)/2)\big)\) on \((-1,1)\).
+Then \(\int_{-1}^1w=1\). Suppose \(g_{ab}\le w\) almost everywhere for all three
+pairs. Then \(\int_\Delta\psi\le1\), and \(D_\psi\le0\) at almost every point
+of \(\partial\Delta\). If \(g_{ab}=w\) for all pairs, then
+\(D_\psi=0\) there.
+
+*Proof.* The substitution \(v=2\Phi(t)-1\) gives
+\(w(v)\,dv=\sqrt{\pi/2}\,\bar\Phi(|t|)\,dt\), whose integral is
+\(\sqrt{\pi/2}\cdot2/\sqrt{2\pi}=1\). Also \(\int_\Delta\psi=\int g_{ab}\le1\).
+On the edge \(p_k=0\), put \(v=p_a-p_b\). For the pair \((a,k)\) the range
+of \(s=q_b\) runs from \(p_b\) to \(1-|p_a-p_k|=p_b\), so
+\(\tilde\psi_{ak}(p)=0\), and likewise \(\tilde\psi_{bk}(p)=0\). The pair
+\((a,b)\) gives \(\tilde\psi_{ab}(p)=g_{ab}(v)\). Since \(p_b=1-p_a\) and
+\(I(p)=I(1-p)\),
+
+\[
+ \Psi_\psi(p)=2I\Big(\frac{1+|v|}2\Big)g_{ab}(v)\le
+ \frac{\sqrt{\pi/2}}2(1-|v|)=\sqrt{\pi/2}\,\big(1-\max(p_a,p_b)\big).
+\]
+
+At the vertices both sides vanish. \(\square\)
+
+So with an edge-exact design the right side of TR1 charges nothing to
+points whose third score vanishes. Smooth interfaces cost nothing to
+first order, as the next remark shows.
+
+**Remark (TR3).** Let \(g_{12}=w\) and let \(\psi\) be continuous at the
+edge point \(e_v=((1+v)/2,(1-v)/2,0)\). For
+\(p=((1-\varepsilon+v)/2,(1-\varepsilon-v)/2,\varepsilon)\),
+
+\[
+ D_\psi(p)=\varepsilon\Big[I\Big(\frac{1+|v|}2\Big)\psi(e_v)
+   -\frac12\sqrt{\pi/2}\Big]+o(\varepsilon).
+\]
+
+Indeed \(\tilde\psi_{12}\) loses \(\frac12\varepsilon\psi(e_v)+o(\varepsilon)\).
+The segments for the pairs \((1,3)\) and \((2,3)\) through \(p\) have
+\(s\)-length \(2\varepsilon\), and each contributes
+\(\varepsilon\psi(e_v)+o(\varepsilon)\). The sum \(I(p_1)+I(p_2)\) is
+stationary in \(\varepsilon\), because
+\(\Phi^{-1}(p_1)+\Phi^{-1}(p_2)=0\) at \(\varepsilon=0\). Finally
+\(\varepsilon I(\varepsilon)=o(\varepsilon)\). Thus \(D_\psi<0\) near the edge
+wherever \(\psi(e_v)\) is below its mean
+\(\sqrt{\pi/2}/(2I((1+|v|)/2))\) along the line \(q_1-q_2=v\). If
+\(g_{12}\le w\), the extra term \(2I((1+|v|)/2)(g_{12}-w)\le0\) is added.
+
+**Remark (TR4).** Every rounding of this kind, and the level-set form,
+loses order \(\theta\) at the simplex junction. For the level-set form
+this is rigorous: LS3 at \(A=T\) and (D4) give
+\(\widehat P_\rho(T)\le\mathcal P_\gamma(T)-\sqrt{\pi/2}\,\beta_3\theta+O(\theta^2)\),
+and \(\sqrt{\pi/2}\,\beta_3=.0377\).
+
+For TR1 with an edge-exact probability design we only sketch the
+argument. By the Gaussian double-bubble theorem of Milman and Neeman
+(Ann. of Math. 195 (2022), arXiv:1805.10961), \(\mathcal P_\gamma(T^q)\)
+is at least the three-cluster profile at the masses of \(T^q\). That
+profile is smooth near equal masses, by their Hessian formula. Its
+tangential gradient vanishes there by symmetry. The cells of \(T^q\) differ from
+those of \(T\) only within distance \(O(\sigma(1+t(q)))\) of the arms,
+where \(t(q)=\max_{a<b}\Phi^{-1}((1+|q_a-q_b|)/2)\). Under \(\psi\) each
+such \(t\) has density \(\sqrt{\pi/2}\,\bar\Phi(|t|)\). Hence the left side of TR1 is
+\(\mathcal P_\gamma(T)-O(\theta^2)\). By (D4) its first right-hand term is
+\(\mathcal P_\gamma(T)-.0377\,\theta+O(\theta^2)\). Therefore
+\((\rho/\sigma)\int D_\psi\,d\mu_T\ge.0377\,\theta-O(\theta^2)\), where
+\(\mu_T=F_\#\gamma\) for the simplex. So no design makes \(D_\psi\le0\)
+everywhere: the excess sits where all three scores are bounded away from
+zero, and it has to be paid for by counting such points.
+
+The following values are exploratory and come from
+`explore_three_cell_tripod_rounding.py`. They use grid quadrature, piecewise-linear designs on a
+triangular lattice of \(\Delta\), and HiGHS linear programs. They have no error
+enclosure.
+
+- **Normalization.** The uniform design \(\psi=2\) is not edge-exact:
+  its pairwise densities are \(1-|v|\). For the simplex, the middle term of TR1 is \(.59911\) at
+  \(\rho=.995\) and \(.59783\) at \(.98\). The exact value is
+  \(\mathcal P_\gamma(T)=.59841\).
+- **No pointwise bound.** No symmetric lattice design of resolution 16 achieves
+  \(\Psi_\psi\le\lambda\sqrt{\pi/2}\,(1-\max_ip_i)\) at all sample
+  points with \(\lambda<1.305\).
+- **Vertex singularity.** Edge-exact designs at resolution 40 exist with
+  total mass \(.95\), but not with mass \(.98\). Exact \(w\)-marginals force \(\psi\)
+  to grow like \(1/(r\sqrt{\log(1/r)})\) at distance \(r\) from a vertex,
+  and the lattice cannot represent this. The junction cost of edge-exact
+  designs has therefore not been measured.
+
 ## What remains for a near-one entrance
 
 LS5 bounds the level-set quantity \(\widehat P_\rho(A)\), not the
@@ -297,6 +463,39 @@ error term for the smooth parts of the interfaces. That error should be
 \(O(\theta)\), because the two sides of a band have cancelling
 first-order curvature terms.
 
+**Route through TR1.** The entrance only needs some balanced partition
+close to \(A\) with perimeter excess \(O(\theta)\), not a bound on
+\(\mathcal P_\gamma(A)\) itself. If a design \(\psi\) has mass
+\(1-\eta\), TR1 gives a threshold partition \(A^q\) with
+
+\[
+ \mathcal P_\gamma(A^q)\le\frac1{1-\eta}\Big[
+   \frac{1-S_\rho(A)}{\tan\theta\sqrt{2/\pi}}
+   +\frac\rho\sigma\int(D_\psi)_+\,d\mu_A\Big],\qquad \mu_A=F_\#\gamma .
+\]
+
+For a balanced maximizer the first term in the brackets is at most
+\(\mathcal P_\gamma(T)-.0377\,\theta+O(\theta^2)\). By TR2 the smooth
+interfaces need no estimate on this route. It still needs three
+inputs:
+
+1. A design with \(\eta=O(\theta)\) and \(D_\psi\le0\) on
+   \(\{\min_ip_i\le\varepsilon_0\}\).
+2. The junction-mass bound \((\rho/\sigma)\int(D_\psi)_+\,d\mu_A\le K\theta\)
+   for balanced planar maximizers. This amounts to an \(O(\sigma^2)\) bound
+   on the Gaussian mass of the points where all three scores are at least
+   \(\varepsilon_0\).
+3. Closeness of \(A^q\) to \(A\), and a balancing repair.
+
+By TR4, item 2 cannot be avoided: both routes lose at least
+\(.0377\,\theta\) at the simplex junction. On either route the essential
+open content is therefore an explicit bound on the weighted number of
+noise-scale junctions of a maximizer.
+The coarse entrances of the clock bound an analogous triple-score region
+by mesoscopic packing, with very large constants. For example the
+[unpriced entrance](THREE_CELL_NEAR_ONE_UNPRICED_ENTRANCE.md#first-packing-and-ordinary-balanced-rounding)
+gives mass at most \(8\cdot10^{341}e^2\).
+
 ## Checks
 
 `check_three_cell_level_set_chain.py` evaluates the closed forms of LS4 in
@@ -304,6 +503,17 @@ mpmath at 40 digits. It covers the integral in part 1 and the half-space
 equality, in both its substituted and level-set forms, at five angles. It
 also samples the monotonicity used in LS2. It rejects a wrong profile
 argument, a dropped factor \(\frac12\), and monotonicity beyond \(s=1\).
+For TR it checks the following:
+
+- the normalization \(\int w=1\), directly and in probit form;
+- the edge identity \(2I((1+|v|)/2)\,w(v)=\sqrt{\pi/2}\,(1-|v|)/2\);
+- the area factor \(dq_1\,dq_2=\frac12dv\,ds\);
+- the first-order coefficient of TR3, for an explicit polynomial design, by
+  direct line integration;
+- the constant \(\sqrt{\pi/2}\,\beta_3\).
+
+It rejects a design density without the factor \(1/I\), the area
+factor \(1\), and a reversed first-order sign.
 It is a control for the analytic proofs, not part of them. The grid
-experiment is exploratory and is not replayed by the checker. No
+experiments are exploratory and are not replayed by the checker. No
 independent replay, formal verification or external review exists.
