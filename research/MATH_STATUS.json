@@ -49080,7 +49080,8 @@
         "GAP-PIS-THREE-CELL-SHARP-LABEL-PLANE-SURFACE-STRESS",
         "GAP-GAUSSIAN-NONISOLATED-ZERO-LEVEL-LAPLACE",
         "GAP-GAUSSIAN-ESCAPING-ZERO-ACTION-ISOTROPIC",
-        "GAP-PIS-UNIFORM-COEFFICIENTWISE-CORRELATION-CERTIFICATE"
+        "GAP-PIS-UNIFORM-COEFFICIENTWISE-CORRELATION-CERTIFICATE",
+        "GAP-PIS-THREE-CELL-NOISE-SCALE-JUNCTION-ROUNDING"
       ],
       "scope_note": " Any specified compact semisimple G/Q and positive-dimensional Qtorus S; full H normalizingS. Marker t^dimS is least unsafe, not all larger markers classified. Native all-char0 pair versus formally-real individual factors; no arbitrary old-phase descent or worldwide-priority assertion. Actual compactQ G/H with positive-dimensionalh and xQ in hperp Lie-free. One-point zero-submersion versus globalregularzero distinct; no generalleast=e, allH classification or complex-priority claim. NativeQ/allchar0 pair and formallyreal factors separately scoped. Actual E=Qsqrt(-d),positive rationalq and chosenrationalP; no allAIform classification. Purea>=3 families have leastunsafe2 and exacteveryorder ranges. Nativeallchar0 versusformalreal factors; complexunit/geometricstrength already has known-pair antecedents.Principal-face route has no CDKW or normal-delta premise. Exact input existence iff nonideal is distinct from product-failure classification. Only stated actual rational models and their scalar extensions are covered.Exact ALG cell/action input and native moment access are assumptions for finite reconstruction; additional positive-strata hypotheses gate finite amplification. No automatic computation or nonsymmetric-measure coefficient claim. UnsafeIFFell>=2;EVERYorderseedIFF2..a,modifiedIFF2..a+1 for a>=D,notasharpgeneralDpuritycutoff. Nativeallchar0pair versusformallyrealindividualMathieufactors; honestnonsphericitybounds. ScalarcoefficientsinKonly,notO(X). EventualsafetyIFFsupport<=1;initialcancellationspreventaneveryordernonmonomialclassification. Existingall-nconstructionandsourcepinsunchanged.Promises and finite Hopf/matrix input format are explicit. Raw original PS remains guarded source/resource evidence outside document-inventory suffixes, with no coverage entry. No first-DH-algorithm or converse classification is claimed. Specificone-variableGaussian+CTansatzwithrealamplifier; noarbitrarycomplexf, fullGaussianMathieuclassificationorJacobianresolution. DLMFcontextonly,allneededidentitieslocallyderived.The sharp boundary requires at least one Laurent variable. Formal-real positivity concerns the separate Gaussian factor only. Structured Gaussian classification keeps fixed degree in EACH constrained circular pair and the full rotational weights; no arbitrary ternary/higher or r=0 arbitrary-field classification.Affine criterion allows Laurent rank zero and variance cancellation. The degree boundary requires positive Laurent rank; degree-bounded phase classes are not algebras, and no rank-zero all-field arbitrary-degree boundary or minimal ordinary total degree is asserted. DG8 gives the optimal first-moment norm-and-closure coefficient near balanced circular profiles and repairs one explicit profile at3/5, but certifies failure of its separated upper-bound criterion at7/10. The all-positive-correlation target remains open; DG10 now gives the direct lower interval through11/25. DG9 retains the exact arc interaction with a globally valid mass-dependent secant penalty. It proves the explicit restricted profile comparison at9/10, but its sufficient all-profile criterion fails at99/100 for the different bounded six-exponential profile. The all-positive-correlation target remains open. DG10 proves every balanced competitor for0<rho<=11/25 by a complete directed isolated-eigenvalue certificate; the intermediate gap before the separate qualitative near-one interval remains unresolved. The adopted ST1-ST6 proof gives a qualitatively longer direct interval strictly beyond the first scalar obstruction rho_s in(11/25,1/2); no new numerical cutoff or all-rho closure is asserted. FA1-FA7 and DG17 now give the explicit all-partition direct cutoff221/500=.442 by finite-amplitude radial/angular domination. This is global in partition distance and uses no continuation. The all-positive-correlation target remains open. GAC7 now improves the all-amplitude angular bound by preserving common moments across radii; its sharp three-type boundary loss is invisible to pairwise optimization. GAC13 gives a global finite-angular-order error uniform over all profiles on compact correlation ranges, but the coupled radial sign remains open. TME1-TME11 sharpen the first/second-harmonic tradeoff to its optimal constant, add a global shared second-mode loss, and certify the explicit radial family at3/5 for all centered unit label directions and|epsilon|<=1/40. TME6 excludes exact shared first moments as a repair for the DG39 witness. These statements do not close all positive correlations. DG20 now adopts the stronger current unrestricted all-mass scalar interval through53/100 from GH1-GH10. Earlier221/500 and finite-amplitude endpoints retain their original scopes; no all-rho closure is inferred."
     },
@@ -391192,6 +391193,90 @@
             "locator": "Retained per-rho classes, tests, commands and package versions"
           }
         ]
+      },
+      {
+        "id": "SRC-PIS-THREE-CELL-LEVEL-SET-CHAIN",
+        "kind": "source",
+        "title": "Written proof: THREE_CELL_LEVEL_SET_CHAIN",
+        "scope": "Written derivations in plurality-stability/THREE_CELL_LEVEL_SET_CHAIN.md with a closed-form mpmath control; source support is not independent mathematical review.",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_LEVEL_SET_CHAIN.md",
+            "sha256": "df2f41798c15cc29668ab9fe8823d86769ed8b8fa9d23d5fe73257c434395c9e",
+            "locator": "Complete retained internal proof of LS1-LS6; exact statement locators on outgoing implications"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_level_set_chain.py",
+            "sha256": "189aa77de3be9f8795a060448abd63c07fe22bd7ed84cb6ad36286ecce241b4e",
+            "locator": "Closed-form evaluation of LS4 and the LS2 monotonicity, with three rejected controls"
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Retained internal statements inventoried. The replay evaluates elementary closed forms in mpmath; it is a control, not part of the proof. No independent replay, formal verification or external review."
+      },
+      {
+        "id": "PIS-THREE-CELL-LEVEL-SET-CHAIN",
+        "kind": "claim",
+        "title": "Level-set lower bound for three-cell noise sensitivity",
+        "scope": "For every rho in (0,1), sigma=sqrt(1-rho^2), theta=arccos rho, and every measurable three-cell partition A of R^n with scores f_i=T_rho 1_{A_i}: 1-S_rho(A) >= (1/2)E f_rem + (sigma/(4 rho)) int_0^1 (1-u) P_A(u)/I((1+u)/2) du, where G is the gap between the two largest scores, P_A(u) the Gaussian perimeter of {G>u}, f_rem the score of the label that is neither the own nor the best other label, and I=phi(Phi^{-1}) (LS3). Ingredients: the exact identity 1-S=(1/2)E[1-D]+(1/2)E f_rem with D<=G (LS1) and |grad(f_i-f_j)|<=(rho/sigma)(I(f_i)+I(f_j))<=(2rho/sigma)I((1+|f_i-f_j|)/2) (LS2). int_0^1(1-u)/I((1+u)/2)du=4/sqrt(2pi), and both sides equal theta/pi for complementary half-spaces through the origin (LS4). Hence every balanced A with S_rho(A)>=S_rho(T) satisfies the normalized bound hatP_rho(A)<=(1-S_rho(T))/(tan(theta) sqrt(2/pi)) (LS5). At a triple point of a priced fixed point with price spread Delta every score is at least 1/3-2Delta/3 (LS6). No perimeter bound for maximizers and no near-one entrance is asserted.",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_LEVEL_SET_CHAIN.md",
+            "sha256": "df2f41798c15cc29668ab9fe8823d86769ed8b8fa9d23d5fe73257c434395c9e",
+            "locator": "LS1-LS6 and their proofs"
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Internal written proof by Gaussian integration by parts, the bathtub principle, the coarea formula for the Lipschitz score gap and a closed-form substitution. Closed forms of LS4 have an mpmath control."
+      },
+      {
+        "id": "SRC-PIS-THREE-CELL-LEVEL-SET-CHAIN-EXPLORATORY",
+        "kind": "source",
+        "topic": "moments",
+        "origin": "internal",
+        "status": "partial",
+        "title": "Exploratory grid test of the three-cell level-set bound",
+        "scope": "Grid quadrature on the planar explorer's truncated box (16 points per noise length, spacing at most .02) of both sides of LS3 and of its pairwise-weighted form for the simplex and the balanced strips at rho=.90,.95,.98,.99,.995, and for the simplex with a Plateau lens of length lambda*sigma (lambda=.25..4) at rho=.99. The simplex loss 1-S minus the LS3 right side is .042 theta^2 (.036 theta^2 weighted), E f_rem is about .167 theta^2, and the normalized level-set quantity of the simplex lies about .11 theta below its perimeter at .995. The strips exceed the LS5 bound at every listed rho; lenses with lambda<=1 are not excluded by LS3 alone. No error enclosure and no bound.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/explore_three_cell_level_set_chain.py",
+            "sha256": "19ee99444ef8675c17e37e476bb85ab316fb6d5544f9678b103d06e6a8b71b74",
+            "locator": "Exploratory grid evaluation of LS3 (table and lens modes)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_LEVEL_SET_CHAIN.md",
+            "sha256": "df2f41798c15cc29668ab9fe8823d86769ed8b8fa9d23d5fe73257c434395c9e",
+            "locator": "Numerical behaviour (exploratory)"
+          }
+        ]
+      },
+      {
+        "id": "GAP-PIS-THREE-CELL-NOISE-SCALE-JUNCTION-ROUNDING",
+        "kind": "gap",
+        "title": "Noise-scale junction rounding for balanced planar maximizers near one",
+        "scope": "There are explicit K and theta_0>0 such that for 0<theta<=theta_0 every balanced planar Gaussian noise-stability maximizer A at rho=cos theta has P_gamma(A)<=hatP_rho(A)+K theta, with hatP_rho the normalized level-set quantity of LS5. With LS5 this gives P_gamma(A)-P_gamma(T)<=K theta, a linear replacement for the coarse unpriced entrance bound 1.17e144 e+108 sqrt(e) of the 10^-165 clock; the later clock stages are unchanged. The grid value for the simplex alone requires K>=.111 at rho=.995; the missing inputs are an explicit extra-perimeter cost per additional triple point (LS6 gives the noise-scale density there) and an O(theta) error for smooth interfaces.",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "assessment": "Explicit open obligation; LS5 bounds a level-set quantity, not the perimeter.",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_LEVEL_SET_CHAIN.md",
+            "sha256": "df2f41798c15cc29668ab9fe8823d86769ed8b8fa9d23d5fe73257c434395c9e",
+            "locator": "What remains for a near-one entrance"
+          }
+        ]
       }
     ],
     "implications": [
@@ -618376,6 +618461,20 @@
           "path": "plurality-stability/GAUSSIAN_COEFFICIENTWISE_CERTIFICATE_OBSTRUCTION.md",
           "sha256": "667ee9d68869ba27bca0078d46f763a92649c705896cf2cd5be8f6c6a42bfcde",
           "locator": "Proof of CC2"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-LEVEL-SET-CHAIN",
+        "premises": [
+          "SRC-PIS-THREE-CELL-LEVEL-SET-CHAIN"
+        ],
+        "conclusion": "PIS-THREE-CELL-LEVEL-SET-CHAIN",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_LEVEL_SET_CHAIN.md",
+          "sha256": "df2f41798c15cc29668ab9fe8823d86769ed8b8fa9d23d5fe73257c434395c9e",
+          "locator": "Proofs of LS1, LS2, LS3, LS4 and LS5"
         },
         "dependency_coverage": "partial"
       }
@@ -999159,6 +999258,84 @@
           ],
           "statements": [],
           "explanation": "Exploratory planar threshold-dynamics landscape at high correlation. No directed error enclosure and no bound."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_LEVEL_SET_CHAIN.md",
+          "claims": [
+            "PIS-THREE-CELL-LEVEL-SET-CHAIN",
+            "GAP-PIS-THREE-CELL-NOISE-SCALE-JUNCTION-ROUNDING"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-NOISE-SCALE-JUNCTION-ROUNDING"
+          ],
+          "statements": [
+            {
+              "locator": "Lemma (LS1).** For every partition,",
+              "nodes": [
+                "PIS-THREE-CELL-LEVEL-SET-CHAIN"
+              ]
+            },
+            {
+              "locator": "Lemma (LS2).** For \\(i\\ne j\\) and every \\(x\\),",
+              "nodes": [
+                "PIS-THREE-CELL-LEVEL-SET-CHAIN"
+              ]
+            },
+            {
+              "locator": "Theorem (LS3).** For every measurable three-cell partition \\(A\\) of",
+              "nodes": [
+                "PIS-THREE-CELL-LEVEL-SET-CHAIN"
+              ]
+            },
+            {
+              "locator": "Proposition (LS4).",
+              "nodes": [
+                "PIS-THREE-CELL-LEVEL-SET-CHAIN"
+              ]
+            },
+            {
+              "locator": "Corollary (LS5).** Let \\(T\\) be the regular simplex partition, with",
+              "nodes": [
+                "PIS-THREE-CELL-LEVEL-SET-CHAIN"
+              ]
+            },
+            {
+              "locator": "Gap (noise-scale junction rounding).** There are explicit",
+              "nodes": [
+                "GAP-PIS-THREE-CELL-NOISE-SCALE-JUNCTION-ROUNDING"
+              ]
+            }
+          ],
+          "role": "proof",
+          "explanation": "First-order sharp lower bound on three-cell noise sensitivity by level-set perimeters of the noisy score gap, its maximizer consequence, and the open noise-scale junction rounding.",
+          "sha256": "df2f41798c15cc29668ab9fe8823d86769ed8b8fa9d23d5fe73257c434395c9e"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_level_set_chain.py",
+          "sha256": "189aa77de3be9f8795a060448abd63c07fe22bd7ed84cb6ad36286ecce241b4e",
+          "role": "evidence",
+          "explanation": "Closed-form mpmath evaluation of LS4 and sampled LS2 monotonicity with rejected controls; control only.",
+          "claims": [
+            "PIS-THREE-CELL-LEVEL-SET-CHAIN"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": []
+        },
+        {
+          "path": "plurality-stability/explore_three_cell_level_set_chain.py",
+          "sha256": "19ee99444ef8675c17e37e476bb85ab316fb6d5544f9678b103d06e6a8b71b74",
+          "role": "evidence",
+          "claims": [
+            "SRC-PIS-THREE-CELL-LEVEL-SET-CHAIN-EXPLORATORY"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-NOISE-SCALE-JUNCTION-ROUNDING"
+          ],
+          "statements": [],
+          "explanation": "Exploratory planar grid evaluation of the level-set bound. No error enclosure and no bound."
         }
       ]
     },

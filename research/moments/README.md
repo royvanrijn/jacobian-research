@@ -2144,7 +2144,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Joint .892 endpoint prices in residual root 249 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_RESIDUAL_ROOT249_JOINT_LEFT_0892.md) |
 | Two-probe relative noise chords throughout [.892,.920] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_TWO_PROBE_RELATIVE_CHORD_0920.md) |
 
-**Computed obligations:** 53 unresolved; 33 resolved within their exact scope.
+**Computed obligations:** 54 unresolved; 33 resolved within their exact scope.
 
 **Assessment update needed:** GAP-PIS-FULL-RANK-STATIONARY-STABILITY now has a resolved graph state. Read the computed states below when the authored assessment still uses open-problem wording.
 
