@@ -391477,6 +391477,90 @@
         "origin": "internal",
         "dependency_coverage": "partial",
         "assessment": "Internal written proof: the triangle inequality for labels along the stationary rotation arc, the unrestricted theorem through 1791/2000, monotonicity of N_T from (D3), and a monotone bracket of N_T(Theta)/Theta from (D0) on 4000 pieces evaluated at 40 digits by the checker (floating-point mpmath, not interval arithmetic). No independent replay, formal verification or external review."
+      },
+      {
+        "id": "SRC-PIS-THREE-CELL-WINNER-BARRIER",
+        "kind": "source",
+        "title": "Written proof: THREE_CELL_WINNER_BARRIER",
+        "scope": "Written reduction in plurality-stability/THREE_CELL_WINNER_BARRIER.md (Theorem WB, WB1-WB2) with a directed Arb check of the WB2 depth conversion; the barrier inequality (WB) itself is not checked. Source support is not independent mathematical review.",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_WINNER_BARRIER.md",
+            "sha256": "086900f5521adb2ad34b10a88129fcdf803d1817a4799d078c0f61cab9fa6c97",
+            "locator": "Complete internal proof of the reduction WB1-WB2; the inequality (WB) is an explicit open obligation"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_winner_barrier.py",
+            "sha256": "19ff7f1d16fa927a7fa2ff107cccd14592c511b7409d4da367b8c25a332a3be1",
+            "locator": "Directed Arb check of the WB2 depth floors, barrier normalization and inner bound, with rejected controls"
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Retained internal reduction. The replay checks only the scalar inequalities of WB2. No independent replay, formal verification or external review."
+      },
+      {
+        "id": "PIS-THREE-CELL-WINNER-BARRIER-BASIN",
+        "kind": "claim",
+        "title": "A sliding radial barrier would widen the local basin for balanced score winners",
+        "scope": "If the barrier inequality (WB): for x in T_a with 0<=arg x<=60 degrees, r_B<=|x|<=R', target b' in {b,c} and U_ab'(x)>=Lambda(|x|), with mu=U_ab'(x)/Lambda(|x|), U_ab'(x)-P D_0-E w(rx+sigma Z)>0, where w=2*1{T_a, U_ab'<=lambda}+1{T_a, U_ac'<=lambda<U_ab'}+1{T_c', U_c'b'<=lambda}, lambda=G_0(|y|)=D_0[P+exp(|y|^2/2)/(1-r^2)] inside r_B, mu*Lambda(|y|) on [r_B,R'] and +infinity beyond R' holds at every correlation of the band on [.90,.91] with D_0=8e-7, P=16, Lambda(s)=c(s-2), r_B=3, R_c=19, R'=25, h=1/200; on [.90,.95] with D_0=3e-8, P=26, Lambda(s)=c(s-2)(1+s/6), r_B=3, R_c=31, R'=40, h=21/10000; c fixed by Lambda(R_c)=(1-1e-4)(2 Phi(.9h/sqrt(.19))-1), then every ordinary balanced planar adjusted-score winner A different from the centroid-aligned simplex with D=gamma_2(A!=T)<=D_0 has S_r(A)<S_r(T). Proved part (Theorem WB): (WB) implies, by a maximum principle for the essential supremum of U_ij/Lambda over transfers in the annulus (BW1-BW2 for the window weights and the inner bound, continuity of Gaussian translation and compactness), that every transfer there has U_ij<=Lambda(|x|); the score floors of (BW) then give depth below h on B_{R_c} minus B_2, (BW) gives depth below 128D in B_2, and the shallow comparison (STP1) concludes. The conclusion is open until (WB) is certified; it would improve the directed winner basin 1e-42 on [.90,.91] and 1e-98 on [.91,.95] and the measurable basin DT3, but not reach the thick-transfer branch D<=1.5e-5.",
+        "status": "open",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_WINNER_BARRIER.md",
+            "sha256": "086900f5521adb2ad34b10a88129fcdf803d1817a4799d078c0f61cab9fa6c97",
+            "locator": "Theorem WB, WB1 and WB2"
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Conditional on the open gap GAP-PIS-THREE-CELL-WINNER-BARRIER-INEQUALITY. The reduction is an internal written proof with a directed scalar check of WB2 only. No independent replay, formal verification or external review."
+      },
+      {
+        "id": "GAP-PIS-THREE-CELL-WINNER-BARRIER-INEQUALITY",
+        "kind": "gap",
+        "title": "Certify the winner barrier inequality (WB) on the two intermediate bands",
+        "scope": "Prove (WB): for x in T_a with 0<=arg x<=60 degrees, r_B<=|x|<=R', target b' in {b,c} and U_ab'(x)>=Lambda(|x|), with mu=U_ab'(x)/Lambda(|x|), U_ab'(x)-P D_0-E w(rx+sigma Z)>0, where w=2*1{T_a, U_ab'<=lambda}+1{T_a, U_ac'<=lambda<U_ab'}+1{T_c', U_c'b'<=lambda}, lambda=G_0(|y|)=D_0[P+exp(|y|^2/2)/(1-r^2)] inside r_B, mu*Lambda(|y|) on [r_B,R'] and +infinity beyond R', for every correlation of the band, on [.90,.91] with D_0=8e-7, P=16, Lambda(s)=c(s-2), r_B=3, R_c=19, R'=25, h=1/200; on [.90,.95] with D_0=3e-8, P=26, Lambda(s)=c(s-2)(1+s/6), r_B=3, R_c=31, R'=40, h=21/10000; c fixed by Lambda(R_c)=(1-1e-4)(2 Phi(.9h/sqrt(.19))-1). Floating-point sampling with exact Owen-T simplex scores (40 radii, depths from the barrier level to |x| sin 60 degrees, both targets, three correlations per band) finds least margins 9.5e-5, 8.9e-5, 8.3e-5 at .90, .905, .91 and 9.1e-6, 6.2e-6, 3.4e-6 at .90, .925, .95, attained at mu=1 next to a ray; this is not an enclosure. Rejected variants: the linear barrier on the second band fails at |x|=40 for a deep a->c transfer with mu about 180 (sampled margins -0.019 and -0.055 at .925 and .95), the linear barrier without offset (z_1=0) fails near |x|=4.6 (-9.1e-3 at .90), and the steeper barrier k=2 with D_0=1e-7 fails at the inner radius where G_0 exceeds Lambda (-2.7e-5 at .95). Proposed route: bound the same-pair allowed set by the (BW) depth floor and the reflection bound U_ab<=2 Phi(rt/sigma)-1, reducing the main term to one tangential Gaussian integral of normal-CDF differences, with the other rays, the junction ball and the exterior of B_R' as Gaussian tails, and directed cells in radius, depth ratio and correlation.",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "assessment": "Explicit open obligation; the current evidence is sampled floating point only.",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_WINNER_BARRIER.md",
+            "sha256": "086900f5521adb2ad34b10a88129fcdf803d1817a4799d078c0f61cab9fa6c97",
+            "locator": "The barrier inequality; Numerical behaviour (exploratory); What remains"
+          }
+        ]
+      },
+      {
+        "id": "SRC-PIS-THREE-CELL-WINNER-BARRIER-EXPLORATORY",
+        "kind": "source",
+        "topic": "moments",
+        "origin": "internal",
+        "status": "partial",
+        "title": "Exploratory floating-point scan of the winner barrier inequality",
+        "scope": "SciPy floating-point evaluation of (WB) with exact simplex scores from Owen's T at sampled points: 40 geometric radii in [r_B,R'], depths from the barrier level to |x| sin 60 degrees, targets b and c, three correlations per band. The window integral uses 101 tangential Gaussian cells and bisection of every weight change in the normal direction, charging the larger weight to the bracket. No error enclosure and no bound.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/explore_three_cell_winner_barrier.py",
+            "sha256": "c70ba25e4b9e4aa5353f4f0ee4d857ff98c15f80b70477788d16cff2951ad107",
+            "locator": "Exploratory scan (band1, band2, linear-band2 and flat presets)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_WINNER_BARRIER.md",
+            "sha256": "086900f5521adb2ad34b10a88129fcdf803d1817a4799d078c0f61cab9fa6c97",
+            "locator": "Numerical behaviour (exploratory)"
+          }
+        ]
       }
     ],
     "implications": [
@@ -618809,6 +618893,23 @@
           "path": "plurality-stability/THREE_CELL_LEVEL_SET_CHAIN.md",
           "sha256": "b5f2c15de40ff2138b1dd876b0cb7e82f734762e473466df22fbb0d2b293e6b8",
           "locator": "Proof of EC6, using the theorem through 1791/2000, (D0), (D3) and EC2(1)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-WINNER-BARRIER-BASIN",
+        "premises": [
+          "SRC-PIS-THREE-CELL-WINNER-BARRIER",
+          "GAP-PIS-THREE-CELL-WINNER-BARRIER-INEQUALITY",
+          "PIS-THREE-CELL-SHALLOW-TRANSFER-COMPARISON-WITH-THICK-REGRET",
+          "PIS-THREE-CELL-BALANCED-WINNER-DEPTH-AND-FAR-CONTRACTION"
+        ],
+        "conclusion": "PIS-THREE-CELL-WINNER-BARRIER-BASIN",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_WINNER_BARRIER.md",
+          "sha256": "086900f5521adb2ad34b10a88129fcdf803d1817a4799d078c0f61cab9fa6c97",
+          "locator": "Proofs of WB1 and WB2, using (BW1), (BW2), the (BW) score floors and (STP1)"
         },
         "dependency_coverage": "partial"
       }
@@ -1000170,6 +1000271,59 @@
           ],
           "statements": [],
           "explanation": "Exploratory Monte Carlo and quadrature values for the flat noise-scale model of the excess-crossing identity. Standard errors only; no bound."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_WINNER_BARRIER.md",
+          "sha256": "086900f5521adb2ad34b10a88129fcdf803d1817a4799d078c0f61cab9fa6c97",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-WINNER-BARRIER-BASIN",
+            "SRC-PIS-THREE-CELL-WINNER-BARRIER"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-SHALLOW-TRANSFER-COMPARISON-WITH-THICK-REGRET",
+            "PIS-THREE-CELL-BALANCED-WINNER-DEPTH-AND-FAR-CONTRACTION"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-WINNER-BARRIER-INEQUALITY"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem WB.** Suppose (WB) below holds for every correlation in",
+              "nodes": [
+                "PIS-THREE-CELL-WINNER-BARRIER-BASIN"
+              ]
+            }
+          ],
+          "explanation": "Maximum-principle reduction of the near-simplex branch of balanced score winners to one explicit barrier inequality for the exact simplex scores; the inequality is open."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_winner_barrier.py",
+          "sha256": "19ff7f1d16fa927a7fa2ff107cccd14592c511b7409d4da367b8c25a332a3be1",
+          "role": "evidence",
+          "claims": [
+            "SRC-PIS-THREE-CELL-WINNER-BARRIER"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-BALANCED-WINNER-DEPTH-AND-FAR-CONTRACTION"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Directed Arb check of the WB2 depth conversion constants only; it does not check (WB)."
+        },
+        {
+          "path": "plurality-stability/explore_three_cell_winner_barrier.py",
+          "sha256": "c70ba25e4b9e4aa5353f4f0ee4d857ff98c15f80b70477788d16cff2951ad107",
+          "role": "evidence",
+          "claims": [
+            "SRC-PIS-THREE-CELL-WINNER-BARRIER-EXPLORATORY"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-WINNER-BARRIER-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "Exploratory floating-point samples of (WB) and of two rejected barriers. No error enclosure and no bound."
         }
       ]
     },
