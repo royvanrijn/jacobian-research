@@ -1980,6 +1980,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | A finite-amplitude thin exterior comparison starts near the junction | Internal result | proved | [Source](../plurality-stability/THREE_CELL_THIN_EXTERIOR_SCHUR.md) |
 | Unrestricted balanced three-cell stability and uniqueness through .89200002 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_RIGHT_CONTINUATION.md) |
 | Unrestricted balanced three-cell stability and uniqueness through .8955 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_BAND_08955.md) |
+| Unrestricted balanced three-cell stability and uniqueness through .8965 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_BAND_08965.md) |
 | Independent fine leading widths and spectator asymmetry around .995 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_ASYMMETRIC_995_FAMILY.md) |
 | A shared positive Gram dual for arbitrary-width angular allocations | Internal result | proved | [Source](../plurality-stability/THREE_CELL_BOX_SHAPE_ANGULAR_EXTRACTION.md) |
 | A full angular exclusion for a cyclic width neighbourhood through .950 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_CYCLIC_FIXTURE_WIDTH_FAMILY.md) |
