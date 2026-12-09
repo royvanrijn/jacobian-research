@@ -10,20 +10,21 @@ followed by the balanced low-influence voting consequence.
 
 | Correlations | Scope | Proof |
 | --- | --- | --- |
-| \(0<r\le449/500=.898\) | Every admissible dimension and partition. Equality is the simplex orbit up to null sets. The corresponding discrete transfer holds at each fixed rate. | [Lower interval through .89200002](THREE_CELL_D900_RIGHT_CONTINUATION.md) · [Complete band \([.892,.8955]\)](THREE_CELL_D900_BAND_08955.md) · [Complete band \([.8955,.8965]\)](THREE_CELL_D900_BAND_08965.md) · [Complete band \([.8965,.898]\)](THREE_CELL_D900_BAND_08980.md) |
+| \(0<r\le899/1000=.899\) | Every admissible dimension and partition. Equality is the simplex orbit up to null sets. The corresponding discrete transfer holds at each fixed rate. | [Lower interval through .89200002](THREE_CELL_D900_RIGHT_CONTINUATION.md) · [Complete band \([.892,.8955]\)](THREE_CELL_D900_BAND_08955.md) · [Complete band \([.8955,.8965]\)](THREE_CELL_D900_BAND_08965.md) · [Complete band \([.8965,.898]\)](THREE_CELL_D900_BAND_08980.md) · [Complete band \([.898,.899]\)](THREE_CELL_D900_BAND_08990.md) |
 | \(1-\tfrac12\,10^{-330}\le r<1\) | Same unrestricted scope and equality statement. | [Near-one composition](THREE_CELL_NEAR_ONE_CLOCK_165.md) |
 
 The open unrestricted interval is
-\((.898,1-\tfrac12\,10^{-330})\).
-The first slab \([.892,.8955]\) of the two-probe chord is closed by
-retuned endpoint prices at .8955 and the single-probe budget TP4.
-Its subinterval form SB1 closes \([.8955,.8965]\) in the second slab
-in the same way. On \([.8965,.898]\) the one-probe exterior prices
-saturate in a cluster of the residual root 249. There, and on three
-smaller first-head boxes, two-probe prices over a directed quadtree
-of the conditional second head supply the right reserves. The rest
-of the second slab and the six later slabs need direct reserves at
-their right rates.
+\((.899,1-\tfrac12\,10^{-330})\).
+The first two slabs \([.892,.8955]\) and \([.8955,.899]\) of the
+two-probe chord are closed. The first uses retuned endpoint prices at
+.8955 and the single-probe budget TP4. The second is split into four
+bands by the subinterval form SB1 of TP4. From .898 on, the one-probe
+exterior prices saturate on a growing set of first heads. There,
+two-probe prices over a directed quadtree of the conditional second
+head supply the right reserves: four boxes at .898 and six at .899.
+The six later slabs need direct reserves at their right rates. In
+the third slab the inner annular cells and the scalar ball also need
+retuning.
 The first checkpoint is unrestricted coverage through **.920**.
 A direct comparison over this first band, including equality, closes
 the checkpoint. Alternatively, prove uniqueness independently at

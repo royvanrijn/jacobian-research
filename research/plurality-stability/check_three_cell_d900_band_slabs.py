@@ -82,17 +82,19 @@ def inner_value(record, rate):
     inner.configure_width_grid(record["width"], Q(7, 200), diagonal_degrees=56)
     tau = Q(witness["tau"])
     tail = Q(record["tail"])
-    if lower == 0:
+    if lower == 0 and "schedule" not in witness:
         floor = Q(record["row_rate"])
         row = verify_scalar(direction, floor, rate, Q(witness["c"]), tau, tail)
         cap = None
     else:
+        # A radial schedule. Without a lower norm cap (a ball) the comparison has no upper bound on the ratio
+        # of radial and moment scales, and run_test then requires a positive curvature on every panel.
         floor = rate
         row = sharp_rows(floor, fine=True)
         schedule = [(Q(u, 100)**2, Q(c)) for u, c in witness["schedule"]]
         verify_annular_gram(rate, len(direction), probe_vector(direction, len(direction), rate, PROBE),
                             tau, schedule, tail, True)
-        cap = enclose(lower)
+        cap = enclose(lower) if lower > 0 else None
     inner.load_case(floor, rate, witness, probe=(direction, PROBE), radial_row=row, signed_remainder=True)
     if "radial_steps_numerator" in witness:
         assert lower > 0
