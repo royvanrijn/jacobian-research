@@ -558,6 +558,7 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-44600001-50000000 | proved | Unrestricted three-cell balanced simplex optimality endpoint | Every d>=2, including uniqueness up to the simplex orbit. | lower: 44600001/50000000 |  |
 | PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1791-2000 | proved | Unrestricted three-cell balanced simplex optimality endpoint | Every d>=2, including uniqueness up to the simplex orbit. | lower: 1791/2000 |  |
 | PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1793-2000 | proved | Unrestricted three-cell balanced simplex optimality endpoint | Every d>=2, including uniqueness up to the simplex orbit. | lower: 1793/2000 |  |
+| PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-449-500 | proved | Unrestricted three-cell balanced simplex optimality endpoint | Every d>=2, including uniqueness up to the simplex orbit. | lower: 449/500 |  |
 | PIS-THREE-CELL-ASYMMETRIC-FINE-LEADING-FAMILY-995 | proved | Simplex deficit | The full TA13 width family and correlation band. | lower: 5e-7 |  |
 | PIS-THREE-CELL-D900-CYCLIC-FIXTURE-WIDTH-FAMILY-892-950 | proved | Simplex deficit | The balanced FW1 and FW2 classes throughout [.892,.950]. | lower: .001 |  |
 | PIS-THREE-CELL-QUADRATIC-RADIAL-AVERAGING-RIGHT-CONTACT | proved | Permitted core panel length | FW4 right contacts under the stated mean and tail bounds. | upper: 1e-5 |  |
