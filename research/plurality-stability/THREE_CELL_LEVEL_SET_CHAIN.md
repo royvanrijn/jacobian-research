@@ -432,6 +432,9 @@ enclosure.
   and the lattice cannot represent this. The junction cost of edge-exact
   designs has therefore not been measured.
 
+The [two exact designs](THREE_CELL_EDGE_EXACT_ROUNDING.md) construct
+integrable densities of mass one, bypassing this lattice limitation.
+
 ## An exact crossing identity
 
 LS3 and TR1 are inequalities, and both lose order \(\theta\) at a
@@ -833,25 +836,20 @@ close to \(A\) with perimeter excess \(O(\theta)\), not a bound on
 
 For a balanced maximizer the first term in the brackets is at most
 \(\mathcal P_\gamma(T)-.0377\,\theta+O(\theta^2)\). By TR2 the smooth
-interfaces need no estimate on this route. It still needs three
-inputs:
-
-1. A design with \(\eta=O(\theta)\) and \(D_\psi\le0\) on
-   \(\{\min_ip_i\le\varepsilon_0\}\).
-2. The junction-mass bound \((\rho/\sigma)\int(D_\psi)_+\,d\mu_A\le K\theta\)
-   for balanced planar maximizers. This amounts to an \(O(\sigma^2)\) bound
-   on the Gaussian mass of the points where all three scores are at least
-   \(\varepsilon_0\).
-3. Closeness of \(A^q\) to \(A\), and a balancing repair.
-
-By TR4, item 2 cannot be avoided: both routes lose at least
-\(.0377\,\theta\) at the simplex junction. On either route the essential
-open content is therefore an explicit bound on the weighted number of
-noise-scale junctions of a maximizer.
-The coarse entrances of the clock bound an analogous triple-score region
-by mesoscopic packing, with very large constants. For example the
-[unpriced entrance](THREE_CELL_NEAR_ONE_UNPRICED_ENTRANCE.md#first-packing-and-ordinary-balanced-rounding)
-gives mass at most \(8\cdot10^{341}e^2\).
+interfaces need no estimate on this route. The [explicit probability designs and balance repair](THREE_CELL_EDGE_EXACT_ROUNDING.md)
+realize all three exact marginals and give an \(O(\theta)\) average
+relabelling bound. If \(L=(\rho/\sigma)\int(D_\psi)_+\,d\mu_A=O(\theta)\),
+one rounding has both distance and perimeter excess \(O(\theta)\).
+A compact repair preserves those bounds and makes its masses exact
+when the maximizer already has coarse simplex proximity. The
+remaining quantitative input is the integrated bound on \(L\).
+The inward design has nonpositive correction where the second-largest
+score is at least \(1/3\) plus the smallest score, and the correction can
+be positive at a score vector with a majority of exactly \(1/2\).
+Thus the measure of the strict nonmajority region alone does not
+immediately bound this correction. The coarse entrance of the
+[unpriced clock](THREE_CELL_NEAR_ONE_UNPRICED_ENTRANCE.md#first-packing-and-ordinary-balanced-rounding)
+controls an analogous triple-score region with large constants.
 
 **Route through EC1–EC2.** By EC2(4), the conclusion of the gap follows
 from the excess-crossing bound

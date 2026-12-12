@@ -30,6 +30,10 @@ HERE = Path(__file__).parent
 RADIUS = Q(".0259")
 PROBE = Q(".9")
 WEST, NORTH = Q(".138"), Q(".125")
+# Root 249 upper, root 250 floor and the high-x root slices: every first head with .124<=x_1<=.138 and
+# .0862<=y_1<=.140 is strictly suboptimal on [.892,.920]; with the cited regions above this covers x_1>=.124,
+# y_1>=.0862. Receipts that declare this strip cite it.
+STRIP = (Q(".124"), Q(".0862"))
 
 
 def files(rate):
@@ -187,7 +191,16 @@ def verify_exterior(left_rate, rate, debit, old, data, workers):
     assert (Q(old["rate"]), Q(data["left"]), Q(data["rate"])) == (left_rate, left_rate, rate)
     assert Q(data["inner_radius"]) == RADIUS == Q(tree["inner_radius"])
     assert (Q(data["west"]), Q(data["north"])) == (WEST, NORTH)
-    jobs = [(left_rate, r) for r in old["records"]] + [(rate, r) for r in data["records"]]
+    strip = "strip" in data
+    if strip:
+        assert tuple(map(Q, data["strip"])) == STRIP
+        assert Q(".892") <= left_rate < rate <= Q(".920")
+
+    def cited(T):
+        return (all(w[0] >= WEST for w in T) or all(w[1] >= NORTH for w in T)
+                or (strip and all(w[0] >= STRIP[0] and w[1] >= STRIP[1] for w in T)))
+
+    jobs =[(left_rate, r) for r in old["records"]] + [(rate, r) for r in data["records"]]
     with ProcessPoolExecutor(workers) as pool:
         values = list(pool.map(cost, jobs))
     n = len(old["records"])
@@ -246,7 +259,7 @@ def verify_exterior(left_rate, rate, debit, old, data, workers):
             seen.add(path)
             piece(path, T)
             return
-        if all(w[0] >= WEST for w in T) or all(w[1] >= NORTH for w in T):
+        if cited(T):
             # A piece of a split leaf inside a cited region needs no price either.
             counts["cited pieces"] = counts.get("cited pieces", 0) + 1
             return
@@ -264,8 +277,9 @@ def verify_exterior(left_rate, rate, debit, old, data, workers):
             assert max(map(energy, T)) <= RADIUS**2
             counts["inner"] += 1
             return
-        if all(w[0] >= WEST for w in T) or all(w[1] >= NORTH for w in T):
-            # Every first head with x_1 >= .138 or y_1 >= .125 is strictly suboptimal on [.892,.920].
+        if cited(T):
+            # Every first head with x_1 >= .138 or y_1 >= .125 (or in the declared strip) is strictly suboptimal
+            # on [.892,.920].
             counts["cited"] += 1
             return
         split(path, T)

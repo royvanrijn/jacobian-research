@@ -22,9 +22,10 @@ bands by the subinterval form SB1 of TP4. From .898 on, the one-probe
 exterior prices saturate on a growing set of first heads. There,
 two-probe prices over a directed quadtree of the conditional second
 head supply the right reserves: four boxes at .898 and six at .899.
-The six later slabs need direct reserves at their right rates. In
-the third slab the inner annular cells and the scalar ball also need
-retuning.
+The six later slabs need direct reserves at their right rates.
+The [new inner comparison](THREE_CELL_D900_BAND_09005.md) covers
+the full probe ball through .9005. The corresponding exterior
+tree and its conditional two-probe reserves remain open.
 The first checkpoint is unrestricted coverage through **.920**.
 A direct comparison over this first band, including equality, closes
 the checkpoint. Alternatively, prove uniqueness independently at
@@ -202,6 +203,12 @@ The [uncovered roots](THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md) still require a
   \(\rho\to1\). The search samples only planar partitions on a truncated
   grid, so it gives no bound.
   [Threshold-dynamics map](THREE_CELL_THRESHOLD_DYNAMICS_MAP.md)
+
+The [exact score-rounding laws](THREE_CELL_EDGE_EXACT_ROUNDING.md)
+give the three binary-edge marginals and a balanced compact repair.
+Coarse simplex proximity and an \(O(\theta)\) integrated correction
+would then give a balanced perimeter entrance for the rounded
+partition. The integrated correction remains open.
 
 ## Three missing implications
 

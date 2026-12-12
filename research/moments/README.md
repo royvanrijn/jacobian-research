@@ -2147,6 +2147,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Fixed common-price obstruction on the .120–.125 western scout | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_FAR_WEST_120_JOINT_BENCHMARK_0920.md) |
 | Joint .892 endpoint prices in residual root 249 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_RESIDUAL_ROOT249_JOINT_LEFT_0892.md) |
 | Two-probe relative noise chords throughout [.892,.920] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_TWO_PROBE_RELATIVE_CHORD_0920.md) |
+| Inner D900 comparison over [.899,.9005] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_BAND_09005.md) |
 
 **Computed obligations:** 54 unresolved; 33 resolved within their exact scope.
 
