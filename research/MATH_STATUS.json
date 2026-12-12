@@ -368796,7 +368796,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "ef48029887f0a3a3228e5b1edfb3d91578917d5282deb868df59e803f3a8e7e4",
+            "sha256": "71488c76c7775ddd9116712ef5ae76812529b03f5f23a21e27d2a49b48f89292",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -369473,11 +369473,21 @@
             "path": "plurality-stability/THREE_CELL_SINGLE_CIRCLE_LIMIT.md",
             "sha256": "4f199b7c62650c3d77a45312f8c1291d1a9bfa63e55c61f160e62aefb521ba6e",
             "locator": "Perturbation of three random arcs and Hermite weights"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CROSS_ROTATION.md",
+            "sha256": "b817954aca869baedabe6d05e36f4dcd8adf2425c89c1875d102a97eda3eb028",
+            "locator": "CR1–CR7"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CROSS_ROTATION_LIMIT.md",
+            "sha256": "6c74dc8c6bbc84776c1c079b2858a677bb23afda1b969477ba893d8e4579dbd8",
+            "locator": "Rank obstruction (2)–(4)"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "A weak comparison at .9001 would give uniqueness for all smaller positive rates by RS2. Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.9001). Use SW1 to move the reference with the junction and SW10 to control the exterior. Bound the signed remainder SW9 for core and off-cone changes in at least one swept-mass frame. For |p|<=.1, SW14 reduces the problem to the inner integral and interactions with the exceptional set after paying for all three spectator sets. Use ILC1–ILC8 on these same changes. Connectivity after enlargement still permits components separated by small gaps. Use UC1 and UC4 to control central multiplicity. Establish entry of an actual junction into this region or exclude the branch with no such junction. Use SX13–SX14 on actual walls and SX9–SX12 on finite ordinary scalar words with all switches in (-5,5). SX7–SX9 supply degree entry for 0<sqrt(1-r^2)<=1/2500. Control additional interfaces outside the UC1 disk. Apply JA1 to short connections farther out. The BR5 doubled-angle comparison is an alternative."
+        "next_action": "A weak comparison at .9001 would give uniqueness for all smaller positive rates by RS2. Test CR4 at .9001 with p1<=9/(8 pi)-.000113, retaining a common distribution on all directions. CR6 gives completeness with that cutoff but no rank bound. Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.9001). Use SW1 to move the reference with the junction and SW10 to control the exterior. Bound the signed remainder SW9 for core and off-cone changes in at least one swept-mass frame. For |p|<=.1, SW14 reduces the problem to the inner integral and interactions with the exceptional set after paying for all three spectator sets. Use ILC1–ILC8 on these same changes. Connectivity after enlargement still permits components separated by small gaps. Use UC1 and UC4 to control central multiplicity. Establish entry of an actual junction into this region or exclude the branch with no such junction. Use SX13–SX14 on actual walls and SX9–SX12 on finite ordinary scalar words with all switches in (-5,5). SX7–SX9 supply degree entry for 0<sqrt(1-r^2)<=1/2500. Control additional interfaces outside the UC1 disk. Apply JA1 to short connections farther out. The BR5 doubled-angle comparison is an alternative."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -374926,7 +374936,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "ef48029887f0a3a3228e5b1edfb3d91578917d5282deb868df59e803f3a8e7e4",
+            "sha256": "71488c76c7775ddd9116712ef5ae76812529b03f5f23a21e27d2a49b48f89292",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -375598,9 +375608,19 @@
             "path": "plurality-stability/THREE_CELL_ROTATION_SLOPE.md",
             "sha256": "370f8d8eec5bb132341549c64e0d494e34cb7e856b9af8c9cebbb25c1a6aeb68",
             "locator": "RS1–RS3"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CROSS_ROTATION.md",
+            "sha256": "b817954aca869baedabe6d05e36f4dcd8adf2425c89c1875d102a97eda3eb028",
+            "locator": "CR1–CR7"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CROSS_ROTATION_LIMIT.md",
+            "sha256": "6c74dc8c6bbc84776c1c079b2858a677bb23afda1b969477ba893d8e4579dbd8",
+            "locator": "Rank obstruction (2)–(4)"
           }
         ],
-        "next_action": "A weak comparison at .9001 would give uniqueness for all smaller positive rates by RS2. Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.9001). Use SW1 to move the reference with the junction and SW10 to control the exterior. Bound the signed remainder SW9 for core and off-cone changes in at least one swept-mass frame. For |p|<=.1, SW14 reduces the problem to the inner integral and interactions with the exceptional set after paying for all three spectator sets. Use ILC1–ILC8 on these same changes. Connectivity after enlargement still permits components separated by small gaps. Use UC1 and UC4 to control central multiplicity. Establish entry of an actual junction into this region or exclude the branch with no such junction. Use SX13–SX14 on actual walls and SX9–SX12 on finite ordinary scalar words with all switches in (-5,5). SX7–SX9 supply degree entry for 0<sqrt(1-r^2)<=1/2500. Control additional interfaces outside the UC1 disk. Apply JA1 to short connections farther out. The BR5 doubled-angle comparison is an alternative."
+        "next_action": "A weak comparison at .9001 would give uniqueness for all smaller positive rates by RS2. Test CR4 at .9001 with p1<=9/(8 pi)-.000113, retaining a common distribution on all directions. CR6 gives completeness with that cutoff but no rank bound. Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.9001). Use SW1 to move the reference with the junction and SW10 to control the exterior. Bound the signed remainder SW9 for core and off-cone changes in at least one swept-mass frame. For |p|<=.1, SW14 reduces the problem to the inner integral and interactions with the exceptional set after paying for all three spectator sets. Use ILC1–ILC8 on these same changes. Connectivity after enlargement still permits components separated by small gaps. Use UC1 and UC4 to control central multiplicity. Establish entry of an actual junction into this region or exclude the branch with no such junction. Use SX13–SX14 on actual walls and SX9–SX12 on finite ordinary scalar words with all switches in (-5,5). SX7–SX9 supply degree entry for 0<sqrt(1-r^2)<=1/2500. Control additional interfaces outside the UC1 disk. Apply JA1 to short connections farther out. The BR5 doubled-angle comparison is an alternative."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -395179,6 +395199,106 @@
             "path": "plurality-stability/THREE_CELL_SINGLE_CIRCLE_LIMIT.md",
             "sha256": "4f199b7c62650c3d77a45312f8c1291d1a9bfa63e55c61f160e62aefb521ba6e",
             "locator": "Perturbation of three random arcs and Hermite weights"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-CROSS-ROTATION-FIRST-WEIGHT",
+        "title": "D900 moment separation in the first Hermite weight",
+        "kind": "claim",
+        "scope": "For balanced planar triples F-W1 is at least 3|beta|^2/(2 pi^2 v) for any radial test of positive finite Gamma(1/2,1) variance v. For nontripods matching or beating the tripod the deficit exceeds .000113 on [.899,.9005] and 1.68e-17 on [.892,.920].",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_CROSS_ROTATION.md",
+            "sha256": "b817954aca869baedabe6d05e36f4dcd8adf2425c89c1875d102a97eda3eb028",
+            "locator": "CR1–CR3"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_cross_rotation.py",
+            "sha256": "6c53e04aea61268c3f4f5249e2e4b90fe44f16063dee686e0e139e2578e403b1",
+            "locator": "Gamma moments, centered variance, Machin upper and cutoffs"
+          },
+          {
+            "path": "plurality-stability/three_cell_cross_rotation_checks.txt",
+            "sha256": "e89e8d7fa7f9d1adb012a07bd344c4d1836519b3d730bebe5e45308ff18da499",
+            "locator": "Internal exact arithmetic output"
+          },
+          {
+            "path": "plurality-stability/three_cell_sharp_angular_diagonal.json",
+            "sha256": "1b3370132331ce0f74377cdf79f1956de399fd41ae15c259faf7fa93fcaac913",
+            "locator": "point_rank_one at .9, physical direction"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-CROSS-ROTATION-NET",
+        "title": "Finite direction programs converge to the balanced Gaussian value",
+        "kind": "claim",
+        "scope": "One common label distribution on a net of directions and a shared Hermite prefix give finite linear upper bounds with explicit O(m^(-1/2)) error on compact positive bands, with m the rank, not the net size.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_CROSS_ROTATION.md",
+            "sha256": "b817954aca869baedabe6d05e36f4dcd8adf2425c89c1875d102a97eda3eb028",
+            "locator": "CR4–CR5"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-CROSS-ROTATION-FINITE-CRITERION",
+        "title": "A finite exclusion criterion for uniqueness with separated first weight",
+        "kind": "claim",
+        "scope": "On a compact interior band with a valid positive cutoff on the first-weight loss of competitive planar nontripods, uniqueness is equivalent to a strict upper below the tripod at some finite net level after imposing the cutoff. At .9001 one can use .000113. No successful level at that endpoint is asserted.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_CROSS_ROTATION.md",
+            "sha256": "b817954aca869baedabe6d05e36f4dcd8adf2425c89c1875d102a97eda3eb028",
+            "locator": "CR6–CR7"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-CROSS-ROTATION-PERIMETER",
+        "title": "A rank-dependent constraint excludes the one-circle perturbation",
+        "kind": "claim",
+        "scope": "For a continuous agreement curve with nonnegative Hermite weights, constant 1/3 and limiting disagreement ratio lambda at one, consistency on all finite collections in rank m>=2 implies F-p1<=600 P_*(lambda-1)+1203(6/m)^(1/4)+2/(m+2). The original circle construction for sufficiently small perturbations fails this test at high finite rank.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_CROSS_ROTATION_LIMIT.md",
+            "sha256": "6c74dc8c6bbc84776c1c079b2858a677bb23afda1b969477ba893d8e4579dbd8",
+            "locator": "From directions to partitions and (1)–(2)"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-CROSS-ROTATION-BOUNDED-RANK-LIMIT",
+        "title": "Every prescribed finite rank allows a false gain in an arbitrary open band",
+        "kind": "claim",
+        "scope": "For each fixed rank m and 0<l<r0<h<1, an isotropic random spherical three-coloring gives a curve with positive Hermite weights above constant 1/3, a larger limiting disagreement ratio at one, strict loss on (0,l] and [h,1), and strict gain at r0. A higher rank excludes this curve. The construction depends on m and does not give a Gaussian partition.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_CROSS_ROTATION_LIMIT.md",
+            "sha256": "6c74dc8c6bbc84776c1c079b2858a677bb23afda1b969477ba893d8e4579dbd8",
+            "locator": "Projection formula (3) and perturbation (4)"
           }
         ]
       }
@@ -624455,6 +624575,84 @@
           "locator": "Perturbation of three random arcs and Hermite weights"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-CROSS-ROTATION-FIRST-WEIGHT",
+        "premises": [
+          "PIS-THREE-CELL-D900-INNER-THROUGH-1801-2000",
+          "PIS-THREE-CELL-D900-ORIGIN-CENTERED-INNER-0920"
+        ],
+        "conclusion": "PIS-THREE-CELL-CROSS-ROTATION-FIRST-WEIGHT",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_CROSS_ROTATION.md",
+          "sha256": "b817954aca869baedabe6d05e36f4dcd8adf2425c89c1875d102a97eda3eb028",
+          "locator": "CR1–CR3"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-CROSS-ROTATION-NET",
+        "premises": [
+          "PIS-THREE-CELL-FINITE-LABEL-CONSISTENCY-HIERARCHY"
+        ],
+        "conclusion": "PIS-THREE-CELL-CROSS-ROTATION-NET",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_CROSS_ROTATION.md",
+          "sha256": "b817954aca869baedabe6d05e36f4dcd8adf2425c89c1875d102a97eda3eb028",
+          "locator": "CR4–CR5"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-CROSS-ROTATION-FINITE-CRITERION",
+        "premises": [
+          "PIS-REAL-POWER-TRIPOD-LOCAL",
+          "PIS-THREE-CELL-CROSS-ROTATION-FIRST-WEIGHT",
+          "PIS-THREE-CELL-CROSS-ROTATION-NET",
+          "PIS-THREE-CELL-DIMENSION-FREE-GAP-WHEN-SIMPLEX-UNIQUE",
+          "PIS-THREE-CELL-ROTATION-SLOPE-9001"
+        ],
+        "conclusion": "PIS-THREE-CELL-CROSS-ROTATION-FINITE-CRITERION",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_CROSS_ROTATION.md",
+          "sha256": "b817954aca869baedabe6d05e36f4dcd8adf2425c89c1875d102a97eda3eb028",
+          "locator": "CR6–CR7"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-CROSS-ROTATION-PERIMETER",
+        "premises": [
+          "EXT-PIS-HEILMAN-BALANCED-PERIMETER-DEFICIT",
+          "PIS-THREE-CELL-RANK-ROUNDING",
+          "PIS-THREE-CELL-SINGLE-CIRCLE-LIMIT"
+        ],
+        "conclusion": "PIS-THREE-CELL-CROSS-ROTATION-PERIMETER",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_CROSS_ROTATION_LIMIT.md",
+          "sha256": "6c74dc8c6bbc84776c1c079b2858a677bb23afda1b969477ba893d8e4579dbd8",
+          "locator": "From directions to partitions and (1)–(2)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-CROSS-ROTATION-BOUNDED-RANK-LIMIT",
+        "premises": [
+          "PIS-THREE-CELL-CROSS-ROTATION-PERIMETER",
+          "PIS-THREE-CELL-SINGLE-CIRCLE-LIMIT"
+        ],
+        "conclusion": "PIS-THREE-CELL-CROSS-ROTATION-BOUNDED-RANK-LIMIT",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_CROSS_ROTATION_LIMIT.md",
+          "sha256": "6c74dc8c6bbc84776c1c079b2858a677bb23afda1b969477ba893d8e4579dbd8",
+          "locator": "Projection formula (3) and perturbation (4)"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -709460,6 +709658,14 @@
               "nodes": [
                 "PIS-THREE-CELL-RANK-ROUNDING"
               ]
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_CROSS_ROTATION_LIMIT.md",
+              "locator": "Inequality (2), Problem 1.4 and Theorem 1.5 with three equal masses",
+              "role": "mathematical_input",
+              "nodes": [
+                "PIS-THREE-CELL-CROSS-ROTATION-PERIMETER"
+              ]
             }
           ]
         },
@@ -719933,6 +720139,32 @@
           ],
           "verification": "source_read",
           "verification_basis": "The cited statement and its proof strategy were inspected for comparison. No theorem is imported."
+        },
+        {
+          "id": "REF-PIS-BRIET-OLIVEIRA-VALLENTIN-RANK",
+          "title": "Grothendieck Inequalities for Semidefinite Programs with Rank Constraint",
+          "citation": "Jop Briët, Fernando Mário de Oliveira Filho and Frank Vallentin, Theory of Computing 10 (2014), 77–105.",
+          "identifiers": {
+            "doi": "10.4086/toc.2014.v010a004"
+          },
+          "urls": [
+            "https://theoryofcomputing.org/articles/v010a004/v010a004.pdf"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "title_status": "source_title",
+          "verification_basis": "Lemma 2.1 and its Gaussian radial integral for the normalized dot product. The polynomial inverse for a uniform plane is derived in the note.",
+          "uses": [
+            {
+              "path": "plurality-stability/THREE_CELL_CROSS_ROTATION_LIMIT.md",
+              "locator": "Transporting an angular perturbation through projection, Lemma 2.1",
+              "role": "context",
+              "nodes": [
+                "PIS-THREE-CELL-CROSS-ROTATION-BOUNDED-RANK-LIMIT"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1002790,7 +1003022,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "ef48029887f0a3a3228e5b1edfb3d91578917d5282deb868df59e803f3a8e7e4",
+          "sha256": "71488c76c7775ddd9116712ef5ae76812529b03f5f23a21e27d2a49b48f89292",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1009129,6 +1009361,80 @@
           ],
           "statements": [],
           "explanation": "Signed density perturbation of a tripod on a Gaussian circle. Consistency at all angles on a single circle and Hermite positivity are insufficient for PIS."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_CROSS_ROTATION.md",
+          "sha256": "b817954aca869baedabe6d05e36f4dcd8adf2425c89c1875d102a97eda3eb028",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-CROSS-ROTATION-FIRST-WEIGHT",
+            "PIS-THREE-CELL-CROSS-ROTATION-NET",
+            "PIS-THREE-CELL-CROSS-ROTATION-FINITE-CRITERION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-INNER-THROUGH-1801-2000",
+            "PIS-THREE-CELL-D900-ORIGIN-CENTERED-INNER-0920",
+            "PIS-THREE-CELL-FINITE-LABEL-CONSISTENCY-HIERARCHY",
+            "PIS-THREE-CELL-DIMENSION-FREE-GAP-WHEN-SIMPLEX-UNIQUE",
+            "PIS-REAL-POWER-TRIPOD-LOCAL",
+            "PIS-THREE-CELL-ROTATION-SLOPE-9001"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "A first-weight cutoff, value approximation, and finite detection of uniqueness on compact bands with separation."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_CROSS_ROTATION_LIMIT.md",
+          "sha256": "6c74dc8c6bbc84776c1c079b2858a677bb23afda1b969477ba893d8e4579dbd8",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-CROSS-ROTATION-PERIMETER",
+            "PIS-THREE-CELL-CROSS-ROTATION-BOUNDED-RANK-LIMIT"
+          ],
+          "dependencies": [
+            "EXT-PIS-HEILMAN-BALANCED-PERIMETER-DEFICIT",
+            "PIS-THREE-CELL-RANK-ROUNDING",
+            "PIS-THREE-CELL-SINGLE-CIRCLE-LIMIT"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY"
+          ],
+          "statements": [],
+          "explanation": "High-rank exclusion by balanced perimeter and a polynomial projection formula giving a different obstruction at each bounded rank."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_cross_rotation.py",
+          "sha256": "6c53e04aea61268c3f4f5249e2e4b90fe44f16063dee686e0e139e2578e403b1",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-CROSS-ROTATION-FIRST-WEIGHT"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-INNER-THROUGH-1801-2000",
+            "PIS-THREE-CELL-D900-ORIGIN-CENTERED-INNER-0920"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact Gamma variance of the physical D900 probe and both first-weight cutoffs."
+        },
+        {
+          "path": "plurality-stability/three_cell_cross_rotation_checks.txt",
+          "sha256": "e89e8d7fa7f9d1adb012a07bd344c4d1836519b3d730bebe5e45308ff18da499",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-CROSS-ROTATION-FIRST-WEIGHT"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-D900-INNER-THROUGH-1801-2000",
+            "PIS-THREE-CELL-D900-ORIGIN-CENTERED-INNER-0920"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Internal replay of the arithmetic in CR3."
         }
       ]
     },

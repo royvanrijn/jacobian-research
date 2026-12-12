@@ -1,0 +1,3 @@
+head norm > .0259 implies first-weight deficit > .000113
+head norm > 1e-8 implies first-weight deficit > 1.68e-17
+Gamma(1/2,1) probe variance in (.901453,.901454), coefficient > .16859

@@ -27,6 +27,15 @@ and positive Hermite weights alone still allow a spurious gain in
 any untested open interval. The exterior comparison uses extra
 information about the partition at the left endpoint.
 
+The [cross-rotation tests](THREE_CELL_CROSS_ROTATION.md) impose
+one common law of the labels on a net of directions. At .9001 it
+suffices to test candidates whose first Hermite weight is below
+\(9/(8\pi)-.000113\). With this cutoff, exclusion at some finite
+level is equivalent to uniqueness. No level has yet certified it.
+The [rank obstruction](THREE_CELL_CROSS_ROTATION_LIMIT.md) excludes
+the original circle example at high rank and constructs different
+false gains at every prescribed finite rank without the cutoff.
+
 The first two slabs \([.892,.8955]\) and \([.8955,.899]\) of the
 two-probe chord are closed. The first uses retuned endpoint prices at
 .8955 and the single-probe budget TP4. The second is split into four
