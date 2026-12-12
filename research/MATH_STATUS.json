@@ -394190,7 +394190,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
+            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
             "locator": "Theorem: Algebraic independence over the boundary field"
           },
           {
@@ -394212,7 +394212,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
+            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
             "locator": "Theorem: Polynomial normal form at one scale"
           },
           {
@@ -394234,7 +394234,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
+            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
             "locator": "Theorem: Joint comparison at several scales"
           }
         ]
@@ -394410,7 +394410,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
+            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
             "locator": "Theorem: Joint comparison at several scales"
           }
         ],
@@ -394537,7 +394537,7 @@
           },
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
+            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
             "locator": "Higher even transverse powers"
           },
           {
@@ -394598,7 +394598,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
+            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
             "locator": "Further scope"
           }
         ],
@@ -394716,7 +394716,7 @@
           },
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
+            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
             "locator": "Separation by the sloping edges"
           },
           {
@@ -394855,7 +394855,7 @@
           },
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
+            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
             "locator": "Unbounded degree at a dyadic place"
           }
         ]
@@ -394877,7 +394877,7 @@
           },
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
+            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
             "locator": "Unbounded degree at a dyadic place"
           }
         ]
@@ -394899,7 +394899,7 @@
           },
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
+            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
             "locator": "Product phases on cubes"
           }
         ]
@@ -394916,7 +394916,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
+            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
             "locator": "Product phases on cubes, residual four-number test"
           }
         ],
@@ -394937,7 +394937,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
+            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
             "locator": "Monodromy of the square and rapid-decay tail"
           }
         ]
@@ -394954,7 +394954,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
+            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
             "locator": "Obstruction from the finite-field Frobenius fibers"
           }
         ]
@@ -394971,8 +394971,76 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
+            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
             "locator": "Tame inertia in the moving-scale tail"
+          }
+        ]
+      },
+      {
+        "id": "FACT-EIT-EULER-RANK-THREE-SCALE-INERTIA",
+        "title": "The rank-three Artin–Schreier scale family has two independent geometric translations",
+        "kind": "claim",
+        "scope": "For distinct primes p and ell, take relative degree-two Artin–Schreier cohomology for phase zxy on the plane with the four square boundary lines, over the scale line G_m in characteristic p, with a nontrivial additive character psi and coefficients L=Q_ell(mu_p). On t^p-t=z, tame inertia at t=a has translation vector (1,psi(a)) up to sign and inverse-character convention in the oriented boundary-path basis. The t=0 branch fixes the square boundary difference. The exact geometric image on the cover is Z_ell direct sum Z_ell[mu_p], in the displayed translation coordinates, and the connected geometric closure over G_m is G_a squared.",
+        "topic": "factorial",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
+            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
+            "locator": "Geometric monodromy of the rank-three scale family"
+          }
+        ]
+      },
+      {
+        "id": "FACT-EIT-EULER-PHASE-ZERO-REDUCTION-AMBIGUITY",
+        "title": "The phase-zero reductions recover the Kummer scale and lose the constant term",
+        "kind": "claim",
+        "scope": "The phase-zero quotient of the rank-three Artin–Schreier scale family over F_p is the rational ell-adic Kummer extension of z on G_m, up to a common sign of the graded basis, and splits at z=1. For a fixed rational prime q different from ell, ordinary characteristic-zero Kummer extensions of z and qz have isomorphic rational ell-adic scale reductions at every p different from q and ell and identical geometric logarithmic monodromy. At 1 their arithmetic extension classes differ and their marked logarithmic periods are 0 and log q. This shows an ambiguity for the phase-zero reduction data.",
+        "topic": "factorial",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
+            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
+            "locator": "The phase-zero quotient and the constant lost under reduction"
+          }
+        ]
+      },
+      {
+        "id": "FACT-EIT-EULER-INTEGRAL-PHASE-ZERO-DESCENT",
+        "title": "The integral phase-zero quotient has an explicit coefficient Frobenius obstruction",
+        "kind": "claim",
+        "scope": "For every pair of distinct primes p and ell, the normalized phase-zero extension over F_p has integral class kappa(z)+c_psi with c_psi=kappa(-1)+sum_{a in F_p^×} psi(-a)kappa(a) in H^1(F_p,Z_ell[mu_p](1)). Arithmetic coefficient Frobenius sigma satisfies sigma(c_psi)-c_psi=kappa(ell mod p). The marked extension descends to Z_ell exactly when this class vanishes. For ell=2 and p congruent to 3 or 5 mod 8 the constant is already outside F_2 modulo 2. Summing all nontrivial characters gives the descended Kummer class of (-1)^(p-2) z^(p-1), with geometric coefficient p-1.",
+        "topic": "factorial",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
+            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
+            "locator": "Coefficient Frobenius on the integral phase-zero quotient"
+          }
+        ]
+      },
+      {
+        "id": "FACT-EIT-EULER-UNBOUNDED-LATTICE-DESCENT-DEFECT",
+        "title": "The least symmetric lattice change for phase-zero descent is unbounded across reduction primes",
+        "kind": "claim",
+        "scope": "Fix an ell and let N be the normalized phase-zero lattice for the rank-three scale Artin–Schreier family at p different from ell. A stable N' between ell^C N and ell^(-C) N whose extension descends in the scaled graded bases exists exactly when ell^(2C) kills the Kummer class of ell mod p. For every r>=3 infinitely many p congruent to 1 mod ell^r give that class order ell^r modulo ell^r for odd ell and 2^(r-1) for ell=2. Thus no uniform C works over the reduction primes in this marking.",
+        "topic": "factorial",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
+            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
+            "locator": "Unbounded order of the integral descent obstruction"
           }
         ]
       },
@@ -394988,14 +395056,14 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
+            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
             "locator": "Monodromy of the square and rapid-decay tail"
           }
         ],
         "endpoint_role": "alternative_method",
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
-        "next_action": "Compare geometric scale inertia with the fixed-fiber numerical relation ideal. The rank-two Artin–Schreier tail has nontrivial geometric inertia at zero. Individual Frobenius conjugacy classes have no extension data. A separate four-function mixed Gevrey test only needs linear lifting at 1 for individual transcendence."
+        "next_action": "Find a comparison at scale one that detects the constant of the rapid-decay normalization. The rank-three geometric image contains both translations. Rational phase-zero reduction loses the constant, and descent of the integral marking requires unbounded lattice changes across reduction primes. The four-function mixed Gevrey test only requires linear lifting at 1 for individual transcendence."
       },
       {
         "id": "FACT-EIT-NONCOMPACT-EXPONENTIAL-TAIL-DIFFERENCES",
@@ -395014,7 +395082,7 @@
           },
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
+            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
             "locator": "Mixed differences of noncompact integrals"
           }
         ]
@@ -624829,7 +624897,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-          "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
+          "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
           "locator": "Theorem: Joint comparison at several scales"
         },
         "dependency_coverage": "partial"
@@ -624924,7 +624992,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-          "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
+          "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
           "locator": "Theorem: Joint comparison at several scales"
         },
         "dependency_coverage": "partial"
@@ -651901,14 +651969,23 @@
               "locator": "bibitem MilneEtale (line 3170)",
               "role": "context",
               "nodes": []
+            },
+            {
+              "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
+              "locator": "Geometric monodromy of the rank-three scale family",
+              "role": "mathematical_input",
+              "nodes": [
+                "FACT-EIT-EULER-RANK-THREE-SCALE-INERTIA"
+              ],
+              "application_locator": "Theorem 16.1 and Corollary 16.2, the disjoint smooth divisor pair on xv=s^p-s, with coefficients prime to p"
             }
           ],
-          "verification": "citation_only",
+          "verification": "source_read",
           "resource_type": "paper",
           "citation_aliases": [
             "MilneEtale"
           ],
-          "verification_basis": "Bibliographic context inventoried from pinned primary draft; this imported citation has not acquired source-proof verification."
+          "verification_basis": "The older draft citation is bibliographic context. Theorem 16.1 and Corollary 16.2 were inspected for the rank-three scale calculation. The surface and the disjoint divisors are smooth, the codimension is one, and the coefficient order is invertible. No source-proof verification is asserted."
         },
         {
           "id": "EXT-EIT-KZ-BIB-MOSTAED-965F57B5",
@@ -722010,10 +722087,46 @@
                 "FACT-EIT-EULER-TAIL-TAME-INERTIA"
               ],
               "application_locator": "Kummer exact sequence for invertible ell-power orders, applied to the punctured affine line and the two marked sections"
+            },
+            {
+              "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
+              "locator": "Geometric monodromy of the rank-three scale family and its phase-zero quotients",
+              "role": "mathematical_input",
+              "nodes": [
+                "FACT-EIT-EULER-RANK-THREE-SCALE-INERTIA",
+                "FACT-EIT-EULER-PHASE-ZERO-REDUCTION-AMBIGUITY",
+                "FACT-EIT-EULER-INTEGRAL-PHASE-ZERO-DESCENT"
+              ],
+              "application_locator": "Kummer sequence and Lemma 59.28.5, line bundle roots for the relative lifts and Kummer unit classes on the scale line"
             }
           ],
           "verification": "source_read",
-          "verification_basis": "The Kummer exact sequence applies because ell differs from the base characteristic p. The punctured line has trivial Picard group."
+          "verification_basis": "The Kummer exact sequence and Lemma 59.28.5 apply because the coefficient order is invertible. The rank-three application computes the relative cone and its nodal gluing scalars in the note."
+        },
+        {
+          "id": "REF-EIT-MIT-18785-CHEBOTAREV",
+          "title": "Global class field theory, the Chebotarev density theorem",
+          "title_status": "source_title",
+          "citation": "MIT 18.785 Number Theory I, Fall 2021, Lecture 28, Theorem 28.9.",
+          "urls": [
+            "https://math.mit.edu/classes/18.785/2021fa/LectureNotes28.pdf"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "reference",
+          "uses": [
+            {
+              "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
+              "locator": "Unbounded order of the integral descent obstruction",
+              "role": "mathematical_input",
+              "nodes": [
+                "FACT-EIT-EULER-UNBOUNDED-LATTICE-DESCENT-DEFECT"
+              ],
+              "application_locator": "Theorem 28.9 applied to the conjugacy class of a generator of the Kummer subgroup in the finite Galois splitting field of X^(ell^r)-ell over Q"
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected the finite Galois and conjugacy-stability hypotheses and the Dirichlet-density conclusion. The application uses positive density to supply infinitely many unramified primes."
         },
         {
           "id": "REF-EIT-YU-DYADIC-LOG-MOMENTS",
@@ -1011150,12 +1011263,16 @@
         },
         {
           "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-          "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
+          "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
           "role": "proof",
           "claims": [
             "FACT-EIT-EULER-SCALE-MONODROMY",
             "FACT-EIT-EULER-FROBENIUS-ORBIT-OBSTRUCTION",
             "FACT-EIT-EULER-TAIL-TAME-INERTIA",
+            "FACT-EIT-EULER-RANK-THREE-SCALE-INERTIA",
+            "FACT-EIT-EULER-PHASE-ZERO-REDUCTION-AMBIGUITY",
+            "FACT-EIT-EULER-INTEGRAL-PHASE-ZERO-DESCENT",
+            "FACT-EIT-EULER-UNBOUNDED-LATTICE-DESCENT-DEFECT",
             "FACT-EIT-ELLIPTIC-INTERIOR-BOUNDARY-FIELD-INDEPENDENCE",
             "FACT-EIT-ELLIPTIC-POLYNOMIAL-PERIOD-NORMAL-FORM",
             "FACT-EIT-ELLIPTIC-JOINT-POLYNOMIAL-PERIOD-NORMAL-FORM",
@@ -1011217,9 +1011334,33 @@
               "nodes": [
                 "FACT-EIT-EULER-TAIL-TAME-INERTIA"
               ]
+            },
+            {
+              "locator": "Geometric monodromy of the rank-three scale family",
+              "nodes": [
+                "FACT-EIT-EULER-RANK-THREE-SCALE-INERTIA"
+              ]
+            },
+            {
+              "locator": "The phase-zero quotient and the constant lost under reduction",
+              "nodes": [
+                "FACT-EIT-EULER-PHASE-ZERO-REDUCTION-AMBIGUITY"
+              ]
+            },
+            {
+              "locator": "Coefficient Frobenius on the integral phase-zero quotient",
+              "nodes": [
+                "FACT-EIT-EULER-INTEGRAL-PHASE-ZERO-DESCENT"
+              ]
+            },
+            {
+              "locator": "Unbounded order of the integral descent obstruction",
+              "nodes": [
+                "FACT-EIT-EULER-UNBOUNDED-LATTICE-DESCENT-DEFECT"
+              ]
             }
           ],
-          "explanation": "Consequences of joint independence over the compact polynomial line field, including the row-rank test and marked values at distinct scales. The product-phase sections also prove the analytic scale monodromy, the obstruction from fixed-scale Frobenius spectra and the moving-scale geometric inertia calculation for the tail. The numerical shear transfer remains open."
+          "explanation": "Consequences of joint independence over the compact polynomial line field, including the row-rank test and marked values at distinct scales. The product-phase sections prove analytic scale monodromy, rank-two and rank-three Artin–Schreier scale inertia, the fixed-scale Frobenius obstruction, and rational constant ambiguity and the unbounded integral descent obstruction for the phase-zero quotient. The numerical shear transfer remains open."
         },
         {
           "path": "plurality-stability/THREE_CELL_PRICED_JUNCTION_RANK.md",
