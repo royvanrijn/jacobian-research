@@ -4168,7 +4168,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 243 unresolved; 42 resolved within their exact scope.
+**Computed obligations:** 248 unresolved; 42 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -5965,7 +5965,16 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Effective abc cutoff for widths at most the fourth root of the start in Erdős #137](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md) | partial | open | Assuming the explicit abc input, every powerful product n+1 through n+k with 3<=k<=n^(1/4) has n<=max(2^350,floor(sqrt(B_33))), where B_33=tow_6(33*10^15). |
 | [Localization of the minimum up to the square of the width](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md) | proved | proved | For log k>=10000 and M=n+k<=k^2, S_k(n)=D(M) for 0<=n<=k/2 and S_k(n)>D(k) for n>k/2, where D(x)=pi(x)-pi(x/2). For x>=3k/2 one has D(x)>D(k), and .49x/log x<D(x)<.51x/log x for x>=k. |
 | [Local sparsity of exceptional cubic images gives the Ramanujan minimum](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md) | proved | proved | If log K>=10000, K^2>=2^1000000 and for each k>=K, M=n+k>=k^2 at most k/1000 disjoint five-entry centers have exceptional cubic images, then for every k>=K the minimum over n>=0 of S_k(n) equals pi_R(k). |
-| [Eventual exact minimum of exponent-one primes in Erdős #137](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md) | partial | open | For all sufficiently large k the minimum over n>=0 of the number of primes occurring exactly once in the product of n+1 through n+k equals the number of Ramanujan primes <=k. Eventual separation for the specified 400 shifts suffices. |
+| [Simple primes at polynomial and larger heights in Erdős #137](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) | proved | proved | For some c>0 and all large k, k^2<=M=n+k<=exp(c(log k)^(3/2)/sqrt(log log k)) implies S_k(n)>>k(log k/log M)^2. This is the unconditional estimate in Venkat’s proof. |
+| [Long runs of exceptional cubic images in a deficient block](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) | proved | proved | Along any sequence with k tending to infinity, M>=k^2 and S_k(n)=o(k), for each fixed r and eta>0 all but o(k) aligned r-windows have product of entrywise simple primes below m^eta. In particular there are arbitrarily long runs of exceptional centers spaced by five. |
+| [One subpower growth estimate implies the Ramanujan minimum](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) | proved | proved | If (5) holds at any one fixed width r>=3 then min_{n>=0} S_k(n)=pi_R(k) for all large k, attained at n<=k/2. |
+| [Linear abundance of simple primes in distant blocks](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) | partial | open | There is c>0 such that S_k(n)>=ck for every sufficiently large k and M>=k^2. |
+| [Finiteness of consecutive powerful triples in Erdős #364](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) | partial | open | Only finitely many m>=1 have m, m+1 and m+2 all powerful. |
+| [Total length of distant blocks with few simple primes](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) | proved | proved | Sum k over 0<=n<=X, k>=3, M=n+k>=k^2 where either S_k(n)<=h(k) or W_k(n+1)<=M^(k rho(M)), for any nonnegative h(k)=o(k) capped by floor(k/3)/2 and rho(M) tending to zero. For every epsilon>0 this is O_{epsilon,h,rho}(X^(2/5+epsilon)). |
+| [Sharper total length from the uniform triple count](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) | partial | open | Sum k over 0<=n<=X, k>=3, M=n+k>=k^2 where either S_k(n)<=h(k) or W_k(n+1)<=M^(k rho(M)), for any nonnegative h(k)=o(k) capped by floor(k/3)/2 and rho(M) tending to zero. For every epsilon>0 this is O_{epsilon,h,rho}(X^(6/25-10^-7+epsilon)). |
+| [Large powerful parts in Erdős #935](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) | proved | proved | For fixed r>=2 and epsilon>0, the number of X<=m<=2X with Q_2(P_r(m))>=m^2 is O_{r,epsilon}(X^(3/5+epsilon)). |
+| [A positive powerful fraction in Erdős #935](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) | proved | proved | For fixed r>=3 and lambda,epsilon>0, the number of X<=m<=2X with Q_2(P_r(m))>=lambda m^r is O_{r,lambda,epsilon}(X^(29/100+epsilon)). |
+| [Eventual exact minimum of exponent-one primes in Erdős #137](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md) | partial | open | For all sufficiently large k the minimum over n>=0 of the number of primes occurring exactly once in the product of n+1 through n+k equals the number of Ramanujan primes <=k. A single spacing of five or the growth condition (5) at one width suffices. |
 | [Explicit cutoff for every width in Erdős #137](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md) | partial | open | Every powerful block n+1 through M=n+k with n>=0 and k>=3 satisfies M<=2T, T=floor(sqrt(B_25)), B_25=tow_6(25*10^15). Uses the announced abc maximum bound only on 1+(u^2-1)=u^2 at delta=1/24. |
 | [Explicit onset of the Ramanujan minimum in Erdős #137](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md) | partial | open | For every k>=floor(sqrt(2T))+1 with T=floor(sqrt(B_25)), min over n>=0 of S_k(n) equals pi_R(k). Uses the announced abc maximum bound on the same square-target family. |
 | [Finiteness of powerful consecutive products across all widths in Erdős #137](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md) | partial | open | Only finitely many integer pairs n>=0, k>=3 give a powerful product n+1 through n+k. Sufficient inputs include the eventual square-target radical bound and Dusart, or effective abc and Tao's width lemma. |
@@ -6566,6 +6575,11 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Does any width k>=3 give a powerful consecutive product? Under the announced effective abc bound it suffices to decide the explicit finite range M=n+k<=2 floor(sqrt(B_25)).](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md) — GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE
 - **mathematical / open:** [Prove rad((u-1)u(u+1))>=u^(48/25) for all sufficiently large integers u.](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md) — GAP-ARITH-ERDOS137-SQUARE-TARGET-RADICAL
 - **mathematical / open:** [For each j=1,...,400 exclude all sufficiently large integers t for which both u(t) and u(t+5j), u(x)=(x^3-3x)/2, satisfy (4) in the five-entry test.](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md) — GAP-ARITH-ERDOS137-CUBIC-EXCEPTION-SEPARATION
+- **mathematical / open:** [Exclude all sufficiently large t with both t and t+5 exceptional, meaning rad((u-1)u(u+1))<u^(48/25) at both cubic images u(x)=(x^3-3x)/2.](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) — GAP-ARITH-ERDOS137-ONE-CUBIC-SPACING
+- **mathematical / open:** [Prove W_r(m)>=m^eta eventually for some fixed r>=3 and eta>0.](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) — GAP-ARITH-ERDOS935-ONE-WIDTH-POWER-SAVING
+- **mathematical / open:** [For some fixed r>=3 prove log W_r(m) / ((log m)^(2/3)(log log m)^(1/3)) tends to infinity.](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) — GAP-ARITH-ERDOS935-ONE-WIDTH-GROWTH
+- **mathematical / open:** [Prove Q_2(P_r(m))<m^(2+delta) eventually for each fixed r>=2 and delta>0.](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) — GAP-ARITH-ERDOS935-POWERFUL-PART-EXPONENT
+- **mathematical / open:** [For every fixed r>=3 prove Q_2(P_r(m))/m^r tends to zero as m tends to infinity.](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) — GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT
 
 ## Formal verification
 

@@ -60788,7 +60788,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the stronger carrier support-capacity estimate remains open. On the original marked-octic parameter line, MO2a gives ≫ X^(1/4)/(log X)^2 imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 243 open; 42 proved / discharged.
+**Computed obligation progress:** 248 open; 42 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -61145,6 +61145,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** OpenAI's announced maximum-form integer abc inequality has an explicit source audit and separate routes to strict-radical finiteness, uniform primitive full-triple bounds and Erdős #137, #364, #365 and #939. The existence questions and the polylogarithmic pair count retain their open endpoints.
 
 **Authored scope assessment:** In Erdős #137 the five-entry argument forces many small radicals at cubic arguments in distant blocks with few primes of exponent one. The conditional all-width cutoff and Ramanujan minimum use one square-target specialization of effective abc. Existence stays open.
+
+**Authored scope assessment:** For Erdős #137 one spacing of five suffices via the polynomial-height estimate. Distant blocks with sublinearly many simple primes, subject to the small-width cap in (7), have total length O_epsilon,h(X^(2/5+epsilon)) over starts through X. For #935 the two fixed-width exceptional sets have exponents 3/5 and 29/100 up to epsilon. The pointwise questions remain open.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -86242,11 +86244,53 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written argument using the cited prime-count bounds.
 
-### ARITH-ERDOS137-EVENTUAL-RAMANUJAN-MINIMUM
+### ARITH-ERDOS137-DISTANT-HEIGHT
 
-[Eventual exact minimum of exponent-one primes in Erdős #137](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md)
+[Simple primes at polynomial and larger heights in Erdős #137](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
 
-**Exact scope:** For all sufficiently large k the minimum over n>=0 of the number of primes occurring exactly once in the product of n+1 through n+k equals the number of Ramanujan primes <=k. Eventual separation for the specified 400 shifts suffices.
+**Exact scope:** For some c>0 and all large k, k^2<=M=n+k<=exp(c(log k)^(3/2)/sqrt(log log k)) implies S_k(n)>>k(log k/log M)^2. This is the unconditional estimate in Venkat’s proof.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Imported estimates are used with the hypotheses stated in the proof.
+
+### ARITH-ERDOS137-EXCEPTIONAL-RUNS
+
+[Long runs of exceptional cubic images in a deficient block](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
+
+**Exact scope:** Along any sequence with k tending to infinity, M>=k^2 and S_k(n)=o(k), for each fixed r and eta>0 all but o(k) aligned r-windows have product of entrywise simple primes below m^eta. In particular there are arbitrarily long runs of exceptional centers spaced by five.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Imported estimates are used with the hypotheses stated in the proof.
+
+### ARITH-ERDOS137-ONE-WIDTH-TRANSFER
+
+[One subpower growth estimate implies the Ramanujan minimum](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
+
+**Exact scope:** If (5) holds at any one fixed width r>=3 then min_{n>=0} S_k(n)=pi_R(k) for all large k, attained at n<=k/2.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Imported estimates are used with the hypotheses stated in the proof.
+
+### ARITH-ERDOS137-LINEAR-DISTANT-PRIMES
+
+[Linear abundance of simple primes in distant blocks](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
+
+**Exact scope:** There is c>0 such that S_k(n)>=ck for every sufficiently large k and M>=k^2.
 
 **Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
 
@@ -86254,7 +86298,91 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND (open); ABC-TWO-SQUARES-SMALL-KERNEL-FINITENESS-EQUIVALENCE (open); GAP-ARITH-ABC-FREY-DUAL-ADJOINT-SUBFIELD-CHARACTER-BOUND (open); GAP-ARITH-ABC-FREY-ORDINARY-CARTAN-KUMMER-BOUND (open).
 
-**Verification limits:** Written implication. The radical input remains an explicit open premise.
+**Verification limits:** The one-width power saving is open.
+
+### ARITH-ERDOS364-CONSECUTIVE-POWERFUL-FINITENESS
+
+[Finiteness of consecutive powerful triples in Erdős #364](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
+
+**Exact scope:** Only finitely many m>=1 have m, m+1 and m+2 all powerful.
+
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND (open); ABC-TWO-SQUARES-SMALL-KERNEL-FINITENESS-EQUIVALENCE (open); GAP-ARITH-ABC-FREY-DUAL-ADJOINT-SUBFIELD-CHARACTER-BOUND (open); GAP-ARITH-ABC-FREY-ORDINARY-CARTAN-KUMMER-BOUND (open).
+
+**Verification limits:** The powerful-part limit remains open. Finiteness would not settle existence.
+
+### ARITH-ERDOS137-DISTANT-TOTAL-LENGTH
+
+[Total length of distant blocks with few simple primes](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
+
+**Exact scope:** Sum k over 0<=n<=X, k>=3, M=n+k>=k^2 where either S_k(n)<=h(k) or W_k(n+1)<=M^(k rho(M)), for any nonnegative h(k)=o(k) capped by floor(k/3)/2 and rho(M) tending to zero. For every epsilon>0 this is O_{epsilon,h,rho}(X^(2/5+epsilon)).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Imported estimates are used with the hypotheses stated in the proof.
+
+### ARITH-ERDOS137-DISTANT-TOTAL-LENGTH-RETUNED
+
+[Sharper total length from the uniform triple count](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
+
+**Exact scope:** Sum k over 0<=n<=X, k>=3, M=n+k>=k^2 where either S_k(n)<=h(k) or W_k(n+1)<=M^(k rho(M)), for any nonnegative h(k)=o(k) capped by floor(k/3)/2 and rho(M) tending to zero. For every epsilon>0 this is O_{epsilon,h,rho}(X^(6/25-10^-7+epsilon)).
+
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** EXT-ERDOS-137-PLYMESSER-PRIMITIVE-SMALL-SHIFT (open).
+
+**Verification limits:** The required growing-shift input to the uniform triple estimate is open.
+
+### ARITH-ERDOS935-LARGE-POWERFUL-PART
+
+[Large powerful parts in Erdős #935](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
+
+**Exact scope:** For fixed r>=2 and epsilon>0, the number of X<=m<=2X with Q_2(P_r(m))>=m^2 is O_{r,epsilon}(X^(3/5+epsilon)).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Imported estimates are used with the hypotheses stated in the proof.
+
+### ARITH-ERDOS935-POSITIVE-FRACTION
+
+[A positive powerful fraction in Erdős #935](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
+
+**Exact scope:** For fixed r>=3 and lambda,epsilon>0, the number of X<=m<=2X with Q_2(P_r(m))>=lambda m^r is O_{r,lambda,epsilon}(X^(29/100+epsilon)).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Imported estimates are used with the hypotheses stated in the proof.
+
+### ARITH-ERDOS137-EVENTUAL-RAMANUJAN-MINIMUM
+
+[Eventual exact minimum of exponent-one primes in Erdős #137](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md)
+
+**Exact scope:** For all sufficiently large k the minimum over n>=0 of the number of primes occurring exactly once in the product of n+1 through n+k equals the number of Ramanujan primes <=k. A single spacing of five or the growth condition (5) at one width suffices.
+
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND (open); ABC-TWO-SQUARES-SMALL-KERNEL-FINITENESS-EQUIVALENCE (open); GAP-ARITH-ABC-FREY-DUAL-ADJOINT-SUBFIELD-CHARACTER-BOUND (open); GAP-ARITH-ABC-FREY-ORDINARY-CARTAN-KUMMER-BOUND (open).
+
+**Verification limits:** The sufficient conditions remain open. The older 400-spacing criterion also has a route without the prime distribution lemma.
 
 ### ARITH-ERDOS137-EXPLICIT-ALL-WIDTH-CUTOFF
 
@@ -92372,6 +92500,8 @@ Tracked obligations from the catalogue:
 | ARITH-EISENSTEIN-TRANSLATED-ANGULAR-BUMP | claim | proved / partial | For the smooth compactly supported moving test W(t) = phi((((1+t)/2) - x/n) / (H/n)), put h = H/n and b = min(x,n-x)/n, with 0 < h <= b <= 1/2. Its constant Legendre coefficient is I_phi h. The absolute sum of its nonconstant Legendre coefficients is O_phi(sqrt(b/h)), uniformly through the stated moving-endpoint range. The self-contained proof includes the uniform bound \|P_k(t)\| << k^(-1/2) (1-t^2)^(-1/4) and repeated integration by parts with the Legendre operator. | [arithmetic/EISENSTEIN_MOVING_WINDOWS.md](arithmetic/EISENSTEIN_MOVING_WINDOWS.md): Uniform angular estimate, equations4-5; translated bump lemma; [../results/eisenstein-pointwise-counts/angular.tex](../results/eisenstein-pointwise-counts/angular.tex): lem:bump |
 | ARITH-EISENSTEIN-TRIANGLE-LEGENDRE | claim | proved / partial | For 0<h<=1/2, b_h(t)=max(1-abs(t)/h,0) has mean h/2, vanishing odd Legendre coefficients, and abs(c_d)<=min(3h sqrt(d),8/(h d^(3/2))). Consequently sum_(d>=1)abs(c_d)<=32h^(-1/2), and its Legendre series converges absolutely uniformly on[-1,1]. The Laplace integral and distributional Legendre equation are proved and used explicitly; this permits summing the degree-uniform Hecke estimates without a growing-weight implied constant. | [arithmetic/EISENSTEIN_POWER_SHRINKING_WINDOWS.md](arithmetic/EISENSTEIN_POWER_SHRINKING_WINDOWS.md): Lemma EisTriangle; equations9-10; Laplace identity and signed-measure integration by parts |
 | ARITH-ERDOS137-FIVE-ENTRY-EXCEPTION-TEST | claim | proved / complete | Let M=n+k>=2^1000000, n>=0, 10000<=k<=sqrt(M). If S_k(n)<k/2000 primes occur exactly once, then more than k/1000 of the disjoint five-entry centers t from the left have u=(t^3-3t)/2 with rad((u-1)u(u+1))<u^(48/25). Two such centers differ by 5j for 1<=j<=400. | [arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md): Five entries and one square target |
+| ARITH-ERDOS137-REPAIRED-PAIR-SPACING | claim | proved / complete | For all positive f,g and Y>=1, at most O(Y^(2/5) log(2Y)) positive m<=Y satisfy m/f and (m+1)/g powerful, with an absolute constant. | [arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md): An elementary count for two repaired entries |
+| ARITH-ERDOS137-WINDOW-PRODUCT | claim | proved / complete | For 1<=r<=k and q=floor(k/r)>S_k(n), some aligned r-window starting at m has W_r(m)<=prod w(m+i)<=(256k)^(k/(q-S)). For every window prod w(m+i)<=C_r W_r(m), with C_r=prod_{p<r}p^r. | [arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md): Short windows inside a long block |
 | ARITH-ERDOS675-CONSTRUCTIVE-CONTROLS | claim | proved / partial | The executable checker verifies two polynomial identities, all60 monic degree-one/two divisor tests for the two quartics over F5, and24 finite square-repair invariants. The exhaustive polynomial certificate supports the written function-field obstruction. Its bounded experiments do not prove arbitrary-N recurrence or its impossibility; optimized Python is rejected. | [arithmetic/verify_erdos675_constructive_controls.py](arithmetic/verify_erdos675_constructive_controls.py): Exact identities, exhaustive F5 quartic certificate and bounded repair controls |
 | ARITH-ERDOS675-FINITE-CHECKS | claim | proved / partial | The companion checker independently enumerates represented integers through4096; checks locked inert valuations, negative witnesses, dyadic states, affine coefficients and small-prime unit conditions for1<=N<=100; encloses selected local densities with rational arithmetic; verifies explicit Pell families and rejects optimized Python. It does not prove arbitrary-N recurrence or the infinite prime-partition construction. | [arithmetic/verify_erdos675_reduction.py](arithmetic/verify_erdos675_reduction.py): Executable exact-domain checks and explicit all_N_recurrence_tested:false output |
 | ARITH-ERDOS675-GRAPH-CONTROLS | claim | proved / partial | The executable checker verifies3 prime controls, the explicit raw-permutation average0 versus marked average1/2,4 sparse marginals,6 sparse pairs,2 positive-Schur controls and96 prime-square root counts. These facts only audit the stated encodings and bounded atoms. They do not prove a general graph-method obstruction or arbitrary-N existence; optimized Python is rejected. | [arithmetic/verify_erdos675_graph_controls.py](arithmetic/verify_erdos675_graph_controls.py): Finite projection, sparse, Schur and square-atom controls |
@@ -95002,6 +95132,11 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE** (mathematical; open): Do there exist integers n>=0 and k>=3 such that the product of n+1 through n+k is powerful? A witness for #364 is a width-three witness. The conditional all-width finiteness route still leaves the finite exclusion or a witness.
 - **GAP-ARITH-ERDOS137-SQUARE-TARGET-RADICAL** (mathematical; open): Prove rad((u-1)u(u+1))>=u^(48/25) for all sufficiently large integers u.
 - **GAP-ARITH-ERDOS137-CUBIC-EXCEPTION-SEPARATION** (mathematical; open): For each j=1,...,400 exclude all sufficiently large integers t for which both u(t) and u(t+5j), u(x)=(x^3-3x)/2, satisfy (4) in the five-entry test.
+- **GAP-ARITH-ERDOS137-ONE-CUBIC-SPACING** (mathematical; open): Exclude all sufficiently large t with both t and t+5 exceptional, meaning rad((u-1)u(u+1))<u^(48/25) at both cubic images u(x)=(x^3-3x)/2.
+- **GAP-ARITH-ERDOS935-ONE-WIDTH-POWER-SAVING** (mathematical; open): Prove W_r(m)>=m^eta eventually for some fixed r>=3 and eta>0.
+- **GAP-ARITH-ERDOS935-ONE-WIDTH-GROWTH** (mathematical; open): For some fixed r>=3 prove log W_r(m) / ((log m)^(2/3)(log log m)^(1/3)) tends to infinity.
+- **GAP-ARITH-ERDOS935-POWERFUL-PART-EXPONENT** (mathematical; open): Prove Q_2(P_r(m))<m^(2+delta) eventually for each fixed r>=2 and delta>0.
+- **GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT** (mathematical; open): For every fixed r>=3 prove Q_2(P_r(m))/m^r tends to zero as m tends to infinity.
 
 Tracked obligations from the catalogue:
 
@@ -95176,6 +95311,11 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE — mathematical; open.** [Does any width k>=3 give a powerful consecutive product? Under the announced effective abc bound it suffices to decide the explicit finite range M=n+k<=2 floor(sqrt(B_25)).](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md)
 - **GAP-ARITH-ERDOS137-SQUARE-TARGET-RADICAL — mathematical; open.** [Prove rad((u-1)u(u+1))>=u^(48/25) for all sufficiently large integers u.](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md)
 - **GAP-ARITH-ERDOS137-CUBIC-EXCEPTION-SEPARATION — mathematical; open.** [For each j=1,...,400 exclude all sufficiently large integers t for which both u(t) and u(t+5j), u(x)=(x^3-3x)/2, satisfy (4) in the five-entry test.](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md)
+- **GAP-ARITH-ERDOS137-ONE-CUBIC-SPACING — mathematical; open.** [Exclude all sufficiently large t with both t and t+5 exceptional, meaning rad((u-1)u(u+1))<u^(48/25) at both cubic images u(x)=(x^3-3x)/2.](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
+- **GAP-ARITH-ERDOS935-ONE-WIDTH-POWER-SAVING — mathematical; open.** [Prove W_r(m)>=m^eta eventually for some fixed r>=3 and eta>0.](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
+- **GAP-ARITH-ERDOS935-ONE-WIDTH-GROWTH — mathematical; open.** [For some fixed r>=3 prove log W_r(m) / ((log m)^(2/3)(log log m)^(1/3)) tends to infinity.](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
+- **GAP-ARITH-ERDOS935-POWERFUL-PART-EXPONENT — mathematical; open.** [Prove Q_2(P_r(m))<m^(2+delta) eventually for each fixed r>=2 and delta>0.](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
+- **GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT — mathematical; open.** [For every fixed r>=3 prove Q_2(P_r(m))/m^r tends to zero as m tends to infinity.](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
 
 ## Formal verification
 

@@ -120137,10 +120137,163 @@
           "dependency_coverage": "partial"
         },
         {
+          "id": "ARITH-ERDOS137-DISTANT-HEIGHT",
+          "title": "Simple primes at polynomial and larger heights in Erdős #137",
+          "state": "proved",
+          "scope": "For some c>0 and all large k, k^2<=M=n+k<=exp(c(log k)^(3/2)/sqrt(log log k)) implies S_k(n)>>k(log k/log M)^2. This is the unconditional estimate in Venkat’s proof.",
+          "canonical_source": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. Imported estimates are used with the hypotheses stated in the proof.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS137-EXCEPTIONAL-RUNS",
+          "title": "Long runs of exceptional cubic images in a deficient block",
+          "state": "proved",
+          "scope": "Along any sequence with k tending to infinity, M>=k^2 and S_k(n)=o(k), for each fixed r and eta>0 all but o(k) aligned r-windows have product of entrywise simple primes below m^eta. In particular there are arbitrarily long runs of exceptional centers spaced by five.",
+          "canonical_source": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. Imported estimates are used with the hypotheses stated in the proof.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS137-ONE-WIDTH-TRANSFER",
+          "title": "One subpower growth estimate implies the Ramanujan minimum",
+          "state": "proved",
+          "scope": "If (5) holds at any one fixed width r>=3 then min_{n>=0} S_k(n)=pi_R(k) for all large k, attained at n<=k/2.",
+          "canonical_source": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. Imported estimates are used with the hypotheses stated in the proof.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS137-LINEAR-DISTANT-PRIMES",
+          "title": "Linear abundance of simple primes in distant blocks",
+          "state": "partial",
+          "scope": "There is c>0 such that S_k(n)>=ck for every sufficiently large k and M>=k^2.",
+          "canonical_source": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The one-width power saving is open.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS364-CONSECUTIVE-POWERFUL-FINITENESS",
+          "title": "Finiteness of consecutive powerful triples in Erdős #364",
+          "state": "partial",
+          "scope": "Only finitely many m>=1 have m, m+1 and m+2 all powerful.",
+          "canonical_source": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The powerful-part limit remains open. Finiteness would not settle existence.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS137-DISTANT-TOTAL-LENGTH",
+          "title": "Total length of distant blocks with few simple primes",
+          "state": "proved",
+          "scope": "Sum k over 0<=n<=X, k>=3, M=n+k>=k^2 where either S_k(n)<=h(k) or W_k(n+1)<=M^(k rho(M)), for any nonnegative h(k)=o(k) capped by floor(k/3)/2 and rho(M) tending to zero. For every epsilon>0 this is O_{epsilon,h,rho}(X^(2/5+epsilon)).",
+          "canonical_source": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. Imported estimates are used with the hypotheses stated in the proof.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS137-DISTANT-TOTAL-LENGTH-RETUNED",
+          "title": "Sharper total length from the uniform triple count",
+          "state": "partial",
+          "scope": "Sum k over 0<=n<=X, k>=3, M=n+k>=k^2 where either S_k(n)<=h(k) or W_k(n+1)<=M^(k rho(M)), for any nonnegative h(k)=o(k) capped by floor(k/3)/2 and rho(M) tending to zero. For every epsilon>0 this is O_{epsilon,h,rho}(X^(6/25-10^-7+epsilon)).",
+          "canonical_source": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The required growing-shift input to the uniform triple estimate is open.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS935-LARGE-POWERFUL-PART",
+          "title": "Large powerful parts in Erdős #935",
+          "state": "proved",
+          "scope": "For fixed r>=2 and epsilon>0, the number of X<=m<=2X with Q_2(P_r(m))>=m^2 is O_{r,epsilon}(X^(3/5+epsilon)).",
+          "canonical_source": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. Imported estimates are used with the hypotheses stated in the proof.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS935-POSITIVE-FRACTION",
+          "title": "A positive powerful fraction in Erdős #935",
+          "state": "proved",
+          "scope": "For fixed r>=3 and lambda,epsilon>0, the number of X<=m<=2X with Q_2(P_r(m))>=lambda m^r is O_{r,lambda,epsilon}(X^(29/100+epsilon)).",
+          "canonical_source": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. Imported estimates are used with the hypotheses stated in the proof.",
+          "dependency_coverage": "partial"
+        },
+        {
           "id": "ARITH-ERDOS137-EVENTUAL-RAMANUJAN-MINIMUM",
           "title": "Eventual exact minimum of exponent-one primes in Erdős #137",
           "state": "partial",
-          "scope": "For all sufficiently large k the minimum over n>=0 of the number of primes occurring exactly once in the product of n+1 through n+k equals the number of Ramanujan primes <=k. Eventual separation for the specified 400 shifts suffices.",
+          "scope": "For all sufficiently large k the minimum over n>=0 of the number of primes occurring exactly once in the product of n+1 through n+k equals the number of Ramanujan primes <=k. A single spacing of five or the growth condition (5) at one width suffices.",
           "canonical_source": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
           "checker": null,
           "artifact_hash": null,
@@ -120150,7 +120303,7 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Written implication. The radical input remains an explicit open premise.",
+          "verification_note": "The sufficient conditions remain open. The older 400-spacing criterion also has a route without the prime distribution lemma.",
           "dependency_coverage": "partial"
         },
         {
@@ -130276,6 +130429,36 @@
           "kind": "mathematical",
           "question": "For each j=1,...,400 exclude all sufficiently large integers t for which both u(t) and u(t+5j), u(x)=(x^3-3x)/2, satisfy (4) in the five-entry test.",
           "source": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md"
+        },
+        {
+          "node": "GAP-ARITH-ERDOS137-ONE-CUBIC-SPACING",
+          "kind": "mathematical",
+          "question": "Exclude all sufficiently large t with both t and t+5 exceptional, meaning rad((u-1)u(u+1))<u^(48/25) at both cubic images u(x)=(x^3-3x)/2.",
+          "source": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md"
+        },
+        {
+          "node": "GAP-ARITH-ERDOS935-ONE-WIDTH-POWER-SAVING",
+          "kind": "mathematical",
+          "question": "Prove W_r(m)>=m^eta eventually for some fixed r>=3 and eta>0.",
+          "source": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md"
+        },
+        {
+          "node": "GAP-ARITH-ERDOS935-ONE-WIDTH-GROWTH",
+          "kind": "mathematical",
+          "question": "For some fixed r>=3 prove log W_r(m) / ((log m)^(2/3)(log log m)^(1/3)) tends to infinity.",
+          "source": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md"
+        },
+        {
+          "node": "GAP-ARITH-ERDOS935-POWERFUL-PART-EXPONENT",
+          "kind": "mathematical",
+          "question": "Prove Q_2(P_r(m))<m^(2+delta) eventually for each fixed r>=2 and delta>0.",
+          "source": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md"
+        },
+        {
+          "node": "GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT",
+          "kind": "mathematical",
+          "question": "For every fixed r>=3 prove Q_2(P_r(m))/m^r tends to zero as m tends to infinity.",
+          "source": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md"
         }
       ],
       "scope_notes": [
@@ -130456,7 +130639,8 @@
         "Z1–Z5 of POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md classify every positive first deficit withk2, all cycle counts, under full and fixed-order pure braids. Hubs and outside buffers reduce the heavy forest to three edges; leaf transfers select the canonical path; a pure component-rotation loop corrects the refinement ambiguity of labeled one-heavy cabling. Allp>=5 have oneS_N component. The only extra component is Y'sp4 repeated-pair quadratic lift. Groups, blocks, decks and separate exact sizes are explicit. First-deficit k>=3, deeper and zero-simple cases remain open outside resolved families.",
         "Varying the multiquadratic quotient gives an extra (log X)^2 in the lower bounds for degrees 36, 27 and 108. The upper bounds still lose X^epsilon. The lower construction applies to all odd abelian kernels with elementary abelian two-group complement.",
         "OpenAI's announced maximum-form integer abc inequality has an explicit source audit and separate routes to strict-radical finiteness, uniform primitive full-triple bounds and Erdős #137, #364, #365 and #939. The existence questions and the polylogarithmic pair count retain their open endpoints.",
-        "In Erdős #137 the five-entry argument forces many small radicals at cubic arguments in distant blocks with few primes of exponent one. The conditional all-width cutoff and Ramanujan minimum use one square-target specialization of effective abc. Existence stays open."
+        "In Erdős #137 the five-entry argument forces many small radicals at cubic arguments in distant blocks with few primes of exponent one. The conditional all-width cutoff and Ramanujan minimum use one square-target specialization of effective abc. Existence stays open.",
+        "For Erdős #137 one spacing of five suffices via the polynomial-height estimate. Distant blocks with sublinearly many simple primes, subject to the small-width cap in (7), have total length O_epsilon,h(X^(2/5+epsilon)) over starts through X. For #935 the two fixed-width exceptional sets have exponents 3/5 and 29/100 up to epsilon. The pointwise questions remain open."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -130743,7 +130927,12 @@
         "EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND",
         "GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE",
         "GAP-ARITH-ERDOS137-SQUARE-TARGET-RADICAL",
-        "GAP-ARITH-ERDOS137-CUBIC-EXCEPTION-SEPARATION"
+        "GAP-ARITH-ERDOS137-CUBIC-EXCEPTION-SEPARATION",
+        "GAP-ARITH-ERDOS137-ONE-CUBIC-SPACING",
+        "GAP-ARITH-ERDOS935-ONE-WIDTH-POWER-SAVING",
+        "GAP-ARITH-ERDOS935-ONE-WIDTH-GROWTH",
+        "GAP-ARITH-ERDOS935-POWERFUL-PART-EXPONENT",
+        "GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -395981,6 +396170,207 @@
             "locator": "Sections 2, 4 and 5"
           }
         ]
+      },
+      {
+        "id": "EXT-ARITH-GRANVILLE-SANDER-PRIME-RESIDUES",
+        "title": "Sander prime distribution in one and two coordinates",
+        "kind": "source",
+        "topic": "arithmetic",
+        "status": "proved",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "scope": "For J=1,2 and y<=M^(1/J), count primes p<=y with {M/p^i}<sigma_i for i<=J by pi(y) times the product of the sigma_i, with the two error terms stated before (1) in the proof of the distant height estimate.",
+        "citation": "Granville (1999), Lemma 2, at epsilon=1/10.",
+        "sources": [
+          {
+            "path": "arithmetic/sources/granville-powerful-binomial-coefficients-1999.pdf",
+            "sha256": "dee383f14db083bd18a79f5efe9c62a3d49d67c0f38fcbf61a0da84c6e20da81",
+            "locator": "Lemma 2, p. 5, J=1,2 with epsilon=1/10"
+          }
+        ],
+        "audit_boundary": "Imported in the form stated by Granville. The application and uniform parameters in Venkat §3 were inspected. No independent proof of Sander’s theorem."
+      },
+      {
+        "id": "EXT-ARITH-REUSS-FIXED-SQUARE-AND-CUBE-WINDOWS",
+        "title": "Reuss windows at fixed nonzero shift",
+        "kind": "source",
+        "topic": "arithmetic",
+        "status": "proved",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "scope": "Theorem 1 at (k,l)=(2,1) and (3,2) for fixed nonzero integer h, strict windows with D,E,x>1, log(DE) and log(UV) comparable to log x, and DE>>sqrt(x) at (2,1). The bound is (9) in the fixed-width estimates.",
+        "citation": "Reuss, arXiv:1212.3150v2, Theorem 1.",
+        "sources": [
+          {
+            "path": "arithmetic/sources/reuss-consecutive-1212.3150v2.pdf",
+            "sha256": "4b6e84930fd5105c0815b4d507910931d6f3aca97552c323c370c83c2d9aba38",
+            "locator": "Theorem 1, p. 2, and applications in §§3–5"
+          }
+        ],
+        "audit_boundary": "Theorem imported for fixed h. The coefficient scaling, strict window containment and exponent optimization are checked in the local proof."
+      },
+      {
+        "id": "EXT-ARITH-GRANVILLE-ABC-SIMPLE-BINOMIAL",
+        "title": "Granville simple prime product conditional on abc",
+        "kind": "source",
+        "topic": "arithmetic",
+        "status": "proved",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "scope": "If ordinary abc holds, then for every epsilon>0 and 3<=r<=N/2 the product of primes exactly dividing binom(N,r) is >>_epsilon binom(N,r)^(1-2/r-epsilon).",
+        "citation": "Granville (1999), Theorem 1′.",
+        "sources": [
+          {
+            "path": "arithmetic/sources/granville-powerful-binomial-coefficients-1999.pdf",
+            "sha256": "dee383f14db083bd18a79f5efe9c62a3d49d67c0f38fcbf61a0da84c6e20da81",
+            "locator": "Theorem 1′ and deduction from Proposition 1, p. 3"
+          }
+        ],
+        "audit_boundary": "Only the implication is imported. Its abc premise is required separately."
+      },
+      {
+        "id": "ARITH-ERDOS137-WINDOW-PRODUCT",
+        "title": "A short window with small product of simple primes",
+        "scope": "For 1<=r<=k and q=floor(k/r)>S_k(n), some aligned r-window starting at m has W_r(m)<=prod w(m+i)<=(256k)^(k/(q-S)). For every window prod w(m+i)<=C_r W_r(m), with C_r=prod_{p<r}p^r.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+            "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+            "locator": "Short windows inside a long block"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-ERDOS137-REPAIRED-PAIR-SPACING",
+        "title": "Uniform elementary count for two repaired entries",
+        "scope": "For all positive f,g and Y>=1, at most O(Y^(2/5) log(2Y)) positive m<=Y satisfy m/f and (m+1)/g powerful, with an absolute constant.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+            "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+            "locator": "An elementary count for two repaired entries"
+          }
+        ]
+      },
+      {
+        "id": "GAP-ARITH-ERDOS137-ONE-CUBIC-SPACING",
+        "title": "Separation at spacing five alone",
+        "scope": "Exclude all sufficiently large t with both t and t+5 exceptional, meaning rad((u-1)u(u+1))<u^(48/25) at both cubic images u(x)=(x^3-3x)/2.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+            "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+            "locator": "One spacing suffices"
+          }
+        ],
+        "next_action": "It suffices to exclude this single family. For the weaker growth route, bound W_r at any one fixed width."
+      },
+      {
+        "id": "GAP-ARITH-ERDOS935-ONE-WIDTH-POWER-SAVING",
+        "title": "A power saving on the powerful part at one width",
+        "scope": "Prove W_r(m)>=m^eta eventually for some fixed r>=3 and eta>0.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+            "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+            "locator": "One spacing suffices"
+          }
+        ],
+        "next_action": "Any fixed positive exponent at any one width implies linear simple-prime abundance at distant offsets."
+      },
+      {
+        "id": "GAP-ARITH-ERDOS935-ONE-WIDTH-GROWTH",
+        "title": "Growth of the simple-prime product at one width",
+        "scope": "For some fixed r>=3 prove log W_r(m) / ((log m)^(2/3)(log log m)^(1/3)) tends to infinity.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+            "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+            "locator": "A subpower condition from Erdős 935"
+          }
+        ],
+        "next_action": "Seek a uniform lower bound beyond the height scale in (5). Density estimates alone leave possible exceptional starts."
+      },
+      {
+        "id": "GAP-ARITH-ERDOS935-POWERFUL-PART-EXPONENT",
+        "title": "Powerful-part upper bound in Erdős #935",
+        "scope": "Prove Q_2(P_r(m))<m^(2+delta) eventually for each fixed r>=2 and delta>0.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+            "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+            "locator": "Fixed widths and finiteness"
+          }
+        ],
+        "next_action": "The first estimate in (8) bounds the exceptional set. Pointwise exclusion still requires more than this count."
+      },
+      {
+        "id": "GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT",
+        "title": "Powerful-part limit in Erdős #935",
+        "scope": "For every fixed r>=3 prove Q_2(P_r(m))/m^r tends to zero as m tends to infinity.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+            "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+            "locator": "Fixed widths and finiteness"
+          }
+        ],
+        "next_action": "It suffices to prove W_3(m) tends to infinity. This excludes every bounded triple of simple-prime coefficients eventually."
       }
     ],
     "implications": [
@@ -625745,6 +626135,322 @@
           "locator": "GP5 real powers"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS137-DISTANT-HEIGHT",
+        "premises": [
+          "EXT-ARITH-DUSART-PRIME-COUNT-LARGE",
+          "EXT-ARITH-GRANVILLE-SANDER-PRIME-RESIDUES"
+        ],
+        "conclusion": "ARITH-ERDOS137-DISTANT-HEIGHT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+          "locator": "The height of a distant block"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS137-EXCEPTIONAL-RUNS",
+        "premises": [
+          "ARITH-ERDOS137-DISTANT-HEIGHT",
+          "ARITH-ERDOS137-WINDOW-PRODUCT",
+          "ARITH-ERDOS137-FIVE-ENTRY-EXCEPTION-TEST"
+        ],
+        "conclusion": "ARITH-ERDOS137-EXCEPTIONAL-RUNS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+          "locator": "One spacing suffices"
+        }
+      },
+      {
+        "id": "DERIVE-GAP-ARITH-ERDOS137-ONE-CUBIC-SPACING",
+        "premises": [
+          "GAP-ARITH-ERDOS137-CUBIC-EXCEPTION-SEPARATION"
+        ],
+        "conclusion": "GAP-ARITH-ERDOS137-ONE-CUBIC-SPACING",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+          "locator": "One spacing suffices"
+        }
+      },
+      {
+        "id": "DERIVE-GAP-ARITH-ERDOS935-ONE-WIDTH-POWER-SAVING",
+        "premises": [
+          "GAP-ARITH-ERDOS137-ONE-CUBIC-SPACING",
+          "ARITH-ERDOS137-WINDOW-PRODUCT",
+          "ARITH-ERDOS137-FIVE-ENTRY-EXCEPTION-TEST"
+        ],
+        "conclusion": "GAP-ARITH-ERDOS935-ONE-WIDTH-POWER-SAVING",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+          "locator": "One spacing suffices"
+        }
+      },
+      {
+        "id": "DERIVE-GAP-ARITH-ERDOS935-ONE-WIDTH-POWER-SAVING-FROM-935",
+        "premises": [
+          "GAP-ARITH-ERDOS935-POWERFUL-PART-EXPONENT"
+        ],
+        "conclusion": "GAP-ARITH-ERDOS935-ONE-WIDTH-POWER-SAVING",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+          "locator": "One spacing suffices"
+        }
+      },
+      {
+        "id": "DERIVE-GAP-ARITH-ERDOS935-ONE-WIDTH-POWER-SAVING-FROM-SQUARES",
+        "premises": [
+          "GAP-ARITH-ERDOS137-SQUARE-TARGET-RADICAL"
+        ],
+        "conclusion": "GAP-ARITH-ERDOS935-ONE-WIDTH-POWER-SAVING",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+          "locator": "Fixed widths and finiteness"
+        }
+      },
+      {
+        "id": "DERIVE-GAP-ARITH-ERDOS935-ONE-WIDTH-GROWTH",
+        "premises": [
+          "GAP-ARITH-ERDOS935-ONE-WIDTH-POWER-SAVING"
+        ],
+        "conclusion": "GAP-ARITH-ERDOS935-ONE-WIDTH-GROWTH",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+          "locator": "A subpower condition from Erdős 935"
+        }
+      },
+      {
+        "id": "DERIVE-GAP-ARITH-ERDOS935-POWERFUL-PART-EXPONENT",
+        "premises": [
+          "EXT-ARITH-GRANVILLE-ABC-SIMPLE-BINOMIAL",
+          "GAP-ARITH-ABC-CONJECTURE"
+        ],
+        "conclusion": "GAP-ARITH-ERDOS935-POWERFUL-PART-EXPONENT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+          "locator": "Fixed widths and finiteness"
+        }
+      },
+      {
+        "id": "DERIVE-GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT",
+        "premises": [
+          "GAP-ARITH-ERDOS935-POWERFUL-PART-EXPONENT"
+        ],
+        "conclusion": "GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+          "locator": "Fixed widths and finiteness"
+        }
+      },
+      {
+        "id": "DERIVE-GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT-FROM-SQUARES",
+        "premises": [
+          "GAP-ARITH-ERDOS137-SQUARE-TARGET-RADICAL",
+          "ARITH-ERDOS137-WINDOW-PRODUCT"
+        ],
+        "conclusion": "GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+          "locator": "Fixed widths and finiteness"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS137-ONE-WIDTH-TRANSFER",
+        "premises": [
+          "ARITH-ERDOS137-DISTANT-HEIGHT",
+          "ARITH-ERDOS137-WINDOW-PRODUCT",
+          "ARITH-ERDOS137-COMPLEMENTARY-WIDTH-LOCALIZATION"
+        ],
+        "conclusion": "ARITH-ERDOS137-ONE-WIDTH-TRANSFER",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+          "locator": "A subpower condition from Erdős 935"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS137-EVENTUAL-RAMANUJAN-MINIMUM-FROM-ONE-WIDTH",
+        "premises": [
+          "ARITH-ERDOS137-ONE-WIDTH-TRANSFER",
+          "GAP-ARITH-ERDOS935-ONE-WIDTH-GROWTH"
+        ],
+        "conclusion": "ARITH-ERDOS137-EVENTUAL-RAMANUJAN-MINIMUM",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+          "locator": "A subpower condition from Erdős 935"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS137-LINEAR-DISTANT-PRIMES",
+        "premises": [
+          "ARITH-ERDOS137-DISTANT-HEIGHT",
+          "ARITH-ERDOS137-WINDOW-PRODUCT",
+          "GAP-ARITH-ERDOS935-ONE-WIDTH-POWER-SAVING"
+        ],
+        "conclusion": "ARITH-ERDOS137-LINEAR-DISTANT-PRIMES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+          "locator": "One spacing suffices"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS137-EVENTUAL-RAMANUJAN-MINIMUM-FROM-LINEAR",
+        "premises": [
+          "ARITH-ERDOS137-LINEAR-DISTANT-PRIMES",
+          "ARITH-ERDOS137-COMPLEMENTARY-WIDTH-LOCALIZATION"
+        ],
+        "conclusion": "ARITH-ERDOS137-EVENTUAL-RAMANUJAN-MINIMUM",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+          "locator": "A subpower condition from Erdős 935"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS-FROM-935-LIMIT",
+        "premises": [
+          "ARITH-ERDOS137-EVENTUAL-RAMANUJAN-MINIMUM",
+          "GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT",
+          "ARITH-ERDOS137-COMPLEMENTARY-WIDTH-LOCALIZATION"
+        ],
+        "conclusion": "ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+          "locator": "Fixed widths and finiteness"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS364-CONSECUTIVE-POWERFUL-FINITENESS",
+        "premises": [
+          "GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT"
+        ],
+        "conclusion": "ARITH-ERDOS364-CONSECUTIVE-POWERFUL-FINITENESS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+          "locator": "Fixed widths and finiteness"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS137-DISTANT-TOTAL-LENGTH",
+        "premises": [
+          "ARITH-ERDOS137-DISTANT-HEIGHT",
+          "ARITH-ERDOS137-WINDOW-PRODUCT",
+          "ARITH-ERDOS137-REPAIRED-PAIR-SPACING"
+        ],
+        "conclusion": "ARITH-ERDOS137-DISTANT-TOTAL-LENGTH",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+          "locator": "Total length of exceptional blocks"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS137-DISTANT-TOTAL-LENGTH-RETUNED",
+        "premises": [
+          "ARITH-ERDOS137-DISTANT-HEIGHT",
+          "ARITH-ERDOS137-WINDOW-PRODUCT",
+          "ERDOS-137-SMALL-COEFFICIENT-TRIPLES"
+        ],
+        "conclusion": "ARITH-ERDOS137-DISTANT-TOTAL-LENGTH-RETUNED",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+          "locator": "Total length of exceptional blocks"
+        }
+      },
+      {
+        "id": "DERIVE-ERDOS-137-ALL-WIDTH-POWERFUL-PRODUCT-STARTS-FROM-TOTAL-LENGTH",
+        "premises": [
+          "ARITH-ERDOS137-DISTANT-TOTAL-LENGTH-RETUNED",
+          "ARITH-ERDOS137-COMPLEMENTARY-WIDTH-LOCALIZATION"
+        ],
+        "conclusion": "ERDOS-137-ALL-WIDTH-POWERFUL-PRODUCT-STARTS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+          "locator": "Fixed widths and finiteness"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS935-LARGE-POWERFUL-PART",
+        "premises": [
+          "ARITH-ERDOS137-WINDOW-PRODUCT",
+          "EXT-ARITH-REUSS-FIXED-SQUARE-AND-CUBE-WINDOWS"
+        ],
+        "conclusion": "ARITH-ERDOS935-LARGE-POWERFUL-PART",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+          "locator": "Two fixed-width estimates for Erdős 935"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS935-POSITIVE-FRACTION",
+        "premises": [
+          "ARITH-ERDOS137-WINDOW-PRODUCT",
+          "EXT-ARITH-REUSS-FIXED-SQUARE-AND-CUBE-WINDOWS"
+        ],
+        "conclusion": "ARITH-ERDOS935-POSITIVE-FRACTION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+          "locator": "Two fixed-width estimates for Erdős 935"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -636430,6 +637136,15 @@
               "nodes": [
                 "EXT-ARITH-DUSART-PRIME-COUNT-LARGE",
                 "ARITH-ERDOS137-COMPLEMENTARY-WIDTH-LOCALIZATION"
+              ]
+            },
+            {
+              "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+              "locator": "The height of a distant block",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-DUSART-PRIME-COUNT-LARGE",
+                "ARITH-ERDOS137-DISTANT-HEIGHT"
               ]
             }
           ],
@@ -674060,6 +674775,11 @@
               "path": "arithmetic/sources/reuss-consecutive-1212.3150v2.pdf",
               "sha256": "4b6e84930fd5105c0815b4d507910931d6f3aca97552c323c370c83c2d9aba38",
               "locator": "Theorem 4 and its complete Section 5 application"
+            },
+            {
+              "path": "arithmetic/sources/reuss-consecutive-1212.3150v2.pdf",
+              "sha256": "4b6e84930fd5105c0815b4d507910931d6f3aca97552c323c370c83c2d9aba38",
+              "locator": "Theorem 1, p. 2, and applications in §§3–5"
             }
           ],
           "uses": [
@@ -674104,6 +674824,16 @@
               "nodes": [
                 "SRC-ERDOS365-FIXED-SQUARE-FACTOR-DETERMINANT",
                 "ARITH-ERDOS365-FIXED-SQUARE-FACTOR-WEIGHTED-BOUND"
+              ]
+            },
+            {
+              "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+              "locator": "Two fixed-width estimates for Erdős 935",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-REUSS-FIXED-SQUARE-AND-CUBE-WINDOWS",
+                "ARITH-ERDOS935-LARGE-POWERFUL-PART",
+                "ARITH-ERDOS935-POSITIVE-FRACTION"
               ]
             }
           ],
@@ -721476,6 +722206,16 @@
               "path": "arithmetic/sources/granville-powerful-binomial-coefficients-1999.pdf",
               "sha256": "dee383f14db083bd18a79f5efe9c62a3d49d67c0f38fcbf61a0da84c6e20da81",
               "locator": "Theorem 1, Corollary 4(ii) and §3, Proposition 3 and (3)"
+            },
+            {
+              "path": "arithmetic/sources/granville-powerful-binomial-coefficients-1999.pdf",
+              "sha256": "dee383f14db083bd18a79f5efe9c62a3d49d67c0f38fcbf61a0da84c6e20da81",
+              "locator": "Lemma 2, p. 5, J=1,2 with epsilon=1/10"
+            },
+            {
+              "path": "arithmetic/sources/granville-powerful-binomial-coefficients-1999.pdf",
+              "sha256": "dee383f14db083bd18a79f5efe9c62a3d49d67c0f38fcbf61a0da84c6e20da81",
+              "locator": "Theorem 1′ and deduction from Proposition 1, p. 3"
             }
           ],
           "uses": [
@@ -721487,10 +722227,28 @@
                 "ARITH-ERDOS137-ABC-SMALL-WIDTH-HEIGHT",
                 "ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS"
               ]
+            },
+            {
+              "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+              "locator": "The height of a distant block",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-GRANVILLE-SANDER-PRIME-RESIDUES",
+                "ARITH-ERDOS137-DISTANT-HEIGHT"
+              ]
+            },
+            {
+              "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+              "locator": "Fixed widths and finiteness",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-GRANVILLE-ABC-SIMPLE-BINOMIAL",
+                "GAP-ARITH-ERDOS935-POWERFUL-PART-EXPONENT"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Inspected the exact binomial coefficient statements and §3 proof. The unnormalized product route quantifies the elementary estimate directly and uses Tao for the other widths."
+          "verification_basis": "Inspected the exact binomial coefficient statements and §3 proof. The unnormalized product route quantifies the elementary estimate directly and uses Tao for the other widths. Also inspected Lemma 2 at J=1,2 and Theorem 1′ with its deduction from Proposition 1."
         },
         {
           "id": "REF-ARITH-VENKAT-RAMANUJAN-PRIMES-2611.00598V1",
@@ -721509,6 +722267,11 @@
               "path": "arithmetic/sources/venkat-ramanujan-primes-2611.00598v1.pdf",
               "sha256": "342ea354e6df5e4ac30caf9e4581daf4ed7f4955fb9f123bd2db963dba38e459",
               "locator": "Theorem 1.1, §2, Lemmas 2.1–2.2 and Remark 2.3"
+            },
+            {
+              "path": "arithmetic/sources/venkat-ramanujan-primes-2611.00598v1.pdf",
+              "sha256": "342ea354e6df5e4ac30caf9e4581daf4ed7f4955fb9f123bd2db963dba38e459",
+              "locator": "Theorem 3.1, pp. 3–4, including the final lower bound in its proof"
             }
           ],
           "uses": [
@@ -721521,10 +722284,70 @@
                 "ARITH-ERDOS137-EVENTUAL-RAMANUJAN-MINIMUM",
                 "ARITH-ERDOS137-EXPLICIT-RAMANUJAN-MINIMUM"
               ]
+            },
+            {
+              "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+              "locator": "The height of a distant block",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-ERDOS137-DISTANT-HEIGHT"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Theorem 1.1 and §2 proof inspected. Localization is reproduced with explicit estimates and a different sufficient input for distant blocks."
+          "verification_basis": "Theorem 1.1 and §2 proof inspected. Localization is reproduced with explicit estimates and a different sufficient input for distant blocks. Theorem 3.1 and the uniform lower bound in its proof were checked against Granville Lemma 2."
+        },
+        {
+          "id": "REF-ARITH-FENG-ERDOS-935",
+          "title": "Semi-Autonomous Mathematics Discovery with Gemini: A Case Study on the Erdős Problems",
+          "citation": "Tony Feng et al., arXiv:2601.22401v3, §4.2.",
+          "resource_type": "preprint",
+          "title_status": "source_title",
+          "identifiers": {
+            "arxiv": "2601.22401v3"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2601.22401v3#page=21"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+              "locator": "Simple primes in long blocks and the powerful part of short blocks",
+              "role": "context",
+              "nodes": [
+                "GAP-ARITH-ERDOS935-POWERFUL-PART-EXPONENT",
+                "GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "The three question statements in §4.2 were inspected. No solution is imported."
+        },
+        {
+          "id": "REF-ARITH-ERDOS935-WORKING-REPORT",
+          "title": "Erdős Problem #935: Powerful part of consecutive product — working report",
+          "citation": "Erdős Problem a Day, #935 working report, §3 (3.4)–(3.5).",
+          "resource_type": "webpage",
+          "title_status": "source_title",
+          "identifiers": {},
+          "urls": [
+            "https://www.erdosproblemaday.com/report/935"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+              "locator": "Two fixed-width estimates for Erdős 935",
+              "role": "context",
+              "nodes": [
+                "ARITH-ERDOS935-LARGE-POWERFUL-PART",
+                "ARITH-ERDOS935-POSITIVE-FRACTION"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected the elementary union bound in §3 and both density estimates for comparison. No numerical claim or proof input imported."
         }
       ],
       "internal_citations": [
@@ -730383,6 +731206,72 @@
               "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
               "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
               "locator": "Explicit consequences for all widths"
+            }
+          ]
+        },
+        {
+          "id": "ANTECEDENT-ARITH-ERDOS137-935-WINDOWS",
+          "title": "Simple primes at finite height and exceptional sets for the powerful part",
+          "relation": "classical_method",
+          "nodes": [
+            "ARITH-ERDOS137-DISTANT-HEIGHT",
+            "ARITH-ERDOS137-EXCEPTIONAL-RUNS",
+            "ARITH-ERDOS137-ONE-WIDTH-TRANSFER",
+            "ARITH-ERDOS137-DISTANT-TOTAL-LENGTH",
+            "ARITH-ERDOS935-LARGE-POWERFUL-PART",
+            "ARITH-ERDOS935-POSITIVE-FRACTION"
+          ],
+          "application": "Apply Venkat’s height estimate before extracting fixed windows. Apply Reuss directly at fixed shift to square divisors or to two scaled powerful terms.",
+          "novelty_limit": "The height estimate is Venkat’s. The two fixed-width counts use the established Reuss method and no priority is claimed.",
+          "remaining_obligation": "The weighted count permits sparse exceptions. Neither the spacing-five obstruction nor the pointwise statements in #935 are proved.",
+          "inspection_scope": "Venkat §3 with Granville Lemma 2, Reuss Theorem 1 and its square and cube applications.",
+          "references": [
+            {
+              "paper_id": "REF-ARITH-VENKAT-RAMANUJAN-PRIMES-2611.00598V1",
+              "locator": "Theorem 3.1 and proof",
+              "statement": "The proof gives a lower bound of order k/A^2 in the height range (1)."
+            },
+            {
+              "paper_id": "EXT-REUSS-CONSECUTIVE-SQUAREFULL-1212-3150V2",
+              "locator": "Theorem 1",
+              "statement": "Two alternative fixed-shift window bounds, subject to the size hypotheses in (9)."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/sources/venkat-ramanujan-primes-2611.00598v1.pdf",
+              "sha256": "342ea354e6df5e4ac30caf9e4581daf4ed7f4955fb9f123bd2db963dba38e459",
+              "locator": "Theorem 3.1, pp. 3–4, including the final lower bound in its proof"
+            },
+            {
+              "path": "arithmetic/sources/granville-powerful-binomial-coefficients-1999.pdf",
+              "sha256": "dee383f14db083bd18a79f5efe9c62a3d49d67c0f38fcbf61a0da84c6e20da81",
+              "locator": "Lemma 2, p. 5, J=1,2 with epsilon=1/10"
+            },
+            {
+              "path": "arithmetic/sources/reuss-consecutive-1212.3150v2.pdf",
+              "sha256": "4b6e84930fd5105c0815b4d507910931d6f3aca97552c323c370c83c2d9aba38",
+              "locator": "Theorem 1, p. 2, and applications in §§3–5"
+            },
+            {
+              "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+              "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+              "locator": "The height of a distant block"
+            },
+            {
+              "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+              "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+              "locator": "One spacing suffices"
+            },
+            {
+              "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+              "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+              "locator": "Total length of exceptional blocks"
+            },
+            {
+              "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+              "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+              "locator": "Two fixed-width estimates for Erdős 935"
             }
           ]
         }
@@ -773251,7 +774140,9 @@
         {
           "path": "arithmetic/sources/reuss-consecutive-1212.3150v2.pdf",
           "sha256": "4b6e84930fd5105c0815b4d507910931d6f3aca97552c323c370c83c2d9aba38",
-          "claims": [],
+          "claims": [
+            "EXT-ARITH-REUSS-FIXED-SQUARE-AND-CUBE-WINDOWS"
+          ],
           "dependencies": [],
           "gaps": [],
           "role": "reference",
@@ -1011048,7 +1011939,9 @@
           "explanation": "Author's copy of the antecedent on powerful binomial coefficients and the short-block radical argument.",
           "claims": [
             "ARITH-ERDOS137-ABC-SMALL-WIDTH-HEIGHT",
-            "ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS"
+            "ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS",
+            "EXT-ARITH-GRANVILLE-SANDER-PRIME-RESIDUES",
+            "EXT-ARITH-GRANVILLE-ABC-SIMPLE-BINOMIAL"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1011072,7 +1011965,8 @@
           "claims": [
             "ARITH-ERDOS137-RAMANUJAN-MINIMUM-TRANSFER",
             "ARITH-ERDOS137-EVENTUAL-RAMANUJAN-MINIMUM",
-            "ARITH-ERDOS137-EXPLICIT-RAMANUJAN-MINIMUM"
+            "ARITH-ERDOS137-EXPLICIT-RAMANUJAN-MINIMUM",
+            "ARITH-ERDOS137-DISTANT-HEIGHT"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1011182,6 +1012076,109 @@
           "gaps": [],
           "statements": [],
           "explanation": "Continuation of the .006 ball, rational tails and directed slope tests."
+        },
+        {
+          "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "sha256": "c3c2843ecce69f1948b983091094d83c37318a8c37b3bdb3ba03ecdd7c9a2578",
+          "role": "proof",
+          "explanation": "Short windows relate Erdős #137 and #935. Fixed shifts suffice for both density estimates in (8).",
+          "claims": [
+            "ARITH-ERDOS137-DISTANT-HEIGHT",
+            "ARITH-ERDOS137-WINDOW-PRODUCT",
+            "ARITH-ERDOS137-EXCEPTIONAL-RUNS",
+            "ARITH-ERDOS137-ONE-WIDTH-TRANSFER",
+            "ARITH-ERDOS137-LINEAR-DISTANT-PRIMES",
+            "ARITH-ERDOS364-CONSECUTIVE-POWERFUL-FINITENESS",
+            "ARITH-ERDOS137-REPAIRED-PAIR-SPACING",
+            "ARITH-ERDOS137-DISTANT-TOTAL-LENGTH",
+            "ARITH-ERDOS137-DISTANT-TOTAL-LENGTH-RETUNED",
+            "ARITH-ERDOS935-LARGE-POWERFUL-PART",
+            "ARITH-ERDOS935-POSITIVE-FRACTION",
+            "ARITH-ERDOS137-EVENTUAL-RAMANUJAN-MINIMUM",
+            "ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS"
+          ],
+          "dependencies": [
+            "EXT-ARITH-DUSART-PRIME-COUNT-LARGE",
+            "EXT-ARITH-GRANVILLE-SANDER-PRIME-RESIDUES",
+            "EXT-ARITH-REUSS-FIXED-SQUARE-AND-CUBE-WINDOWS",
+            "EXT-ARITH-GRANVILLE-ABC-SIMPLE-BINOMIAL",
+            "ARITH-ERDOS137-FIVE-ENTRY-EXCEPTION-TEST",
+            "ARITH-ERDOS137-COMPLEMENTARY-WIDTH-LOCALIZATION",
+            "GAP-ARITH-ABC-CONJECTURE",
+            "GAP-ARITH-ERDOS137-CUBIC-EXCEPTION-SEPARATION",
+            "GAP-ARITH-ERDOS137-SQUARE-TARGET-RADICAL",
+            "ERDOS-137-SMALL-COEFFICIENT-TRIPLES"
+          ],
+          "gaps": [
+            "GAP-ARITH-ERDOS137-ONE-CUBIC-SPACING",
+            "GAP-ARITH-ERDOS935-ONE-WIDTH-POWER-SAVING",
+            "GAP-ARITH-ERDOS935-ONE-WIDTH-GROWTH",
+            "GAP-ARITH-ERDOS935-POWERFUL-PART-EXPONENT",
+            "GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT"
+          ],
+          "statements": [
+            {
+              "locator": "The height of a distant block",
+              "nodes": [
+                "ARITH-ERDOS137-DISTANT-HEIGHT",
+                "EXT-ARITH-GRANVILLE-SANDER-PRIME-RESIDUES"
+              ]
+            },
+            {
+              "locator": "Short windows inside a long block",
+              "nodes": [
+                "ARITH-ERDOS137-WINDOW-PRODUCT"
+              ]
+            },
+            {
+              "locator": "One spacing suffices",
+              "nodes": [
+                "ARITH-ERDOS137-EXCEPTIONAL-RUNS",
+                "GAP-ARITH-ERDOS137-ONE-CUBIC-SPACING",
+                "GAP-ARITH-ERDOS935-ONE-WIDTH-POWER-SAVING",
+                "ARITH-ERDOS137-LINEAR-DISTANT-PRIMES"
+              ]
+            },
+            {
+              "locator": "A subpower condition from Erdős 935",
+              "nodes": [
+                "ARITH-ERDOS137-ONE-WIDTH-TRANSFER",
+                "GAP-ARITH-ERDOS935-ONE-WIDTH-GROWTH",
+                "ARITH-ERDOS137-EVENTUAL-RAMANUJAN-MINIMUM"
+              ]
+            },
+            {
+              "locator": "An elementary count for two repaired entries",
+              "nodes": [
+                "ARITH-ERDOS137-REPAIRED-PAIR-SPACING"
+              ]
+            },
+            {
+              "locator": "Total length of exceptional blocks",
+              "nodes": [
+                "ARITH-ERDOS137-DISTANT-TOTAL-LENGTH",
+                "ARITH-ERDOS137-DISTANT-TOTAL-LENGTH-RETUNED"
+              ]
+            },
+            {
+              "locator": "Two fixed-width estimates for Erdős 935",
+              "nodes": [
+                "ARITH-ERDOS935-LARGE-POWERFUL-PART",
+                "ARITH-ERDOS935-POSITIVE-FRACTION",
+                "EXT-ARITH-REUSS-FIXED-SQUARE-AND-CUBE-WINDOWS"
+              ]
+            },
+            {
+              "locator": "Fixed widths and finiteness",
+              "nodes": [
+                "EXT-ARITH-GRANVILLE-ABC-SIMPLE-BINOMIAL",
+                "GAP-ARITH-ERDOS935-POWERFUL-PART-EXPONENT",
+                "GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT",
+                "ARITH-ERDOS364-CONSECUTIVE-POWERFUL-FINITENESS",
+                "ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS"
+              ]
+            }
+          ]
         }
       ]
     },

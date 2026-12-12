@@ -1801,6 +1801,15 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Effective abc cutoff for widths at most the fourth root of the start in Erdős #137 | Partial result | open | [Source](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) |
 | Localization of the minimum up to the square of the width | Internal result | proved | [Source](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) |
 | Local sparsity of exceptional cubic images gives the Ramanujan minimum | Internal result | proved | [Source](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) |
+| Simple primes at polynomial and larger heights in Erdős #137 | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
+| Long runs of exceptional cubic images in a deficient block | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
+| One subpower growth estimate implies the Ramanujan minimum | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
+| Linear abundance of simple primes in distant blocks | Partial result | open | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
+| Finiteness of consecutive powerful triples in Erdős #364 | Partial result | open | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
+| Total length of distant blocks with few simple primes | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
+| Sharper total length from the uniform triple count | Partial result | open | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
+| Large powerful parts in Erdős #935 | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
+| A positive powerful fraction in Erdős #935 | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
 | Eventual exact minimum of exponent-one primes in Erdős #137 | Partial result | open | [Source](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) |
 | Explicit cutoff for every width in Erdős #137 | Partial result | open | [Source](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) |
 | Explicit onset of the Ramanujan minimum in Erdős #137 | Partial result | open | [Source](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) |
@@ -2229,7 +2238,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A first moment for biquadratic class-group 3-torsion | Internal result | proved | [Source](QUADRATIC_TORSION_FIELD_COUNTS.md) |
 | The degree-54 exponent with a fixed quadratic subfield | Internal result | proved | [Source](QUADRATIC_TORSION_FIELD_COUNTS.md) |
 
-**Computed obligations:** 243 unresolved; 42 resolved within their exact scope.
+**Computed obligations:** 248 unresolved; 42 resolved within their exact scope.
 
 
 Scope limits:
@@ -2412,6 +2421,7 @@ Scope limits:
 - Varying the multiquadratic quotient gives an extra (log X)^2 in the lower bounds for degrees 36, 27 and 108. The upper bounds still lose X^epsilon. The lower construction applies to all odd abelian kernels with elementary abelian two-group complement.
 - OpenAI's announced maximum-form integer abc inequality has an explicit source audit and separate routes to strict-radical finiteness, uniform primitive full-triple bounds and Erdős #137, #364, #365 and #939. The existence questions and the polylogarithmic pair count retain their open endpoints.
 - In Erdős #137 the five-entry argument forces many small radicals at cubic arguments in distant blocks with few primes of exponent one. The conditional all-width cutoff and Ramanujan minimum use one square-target specialization of effective abc. Existence stays open.
+- For Erdős #137 one spacing of five suffices via the polynomial-height estimate. Distant blocks with sublinearly many simple primes, subject to the small-width cap in (7), have total length O_epsilon,h(X^(2/5+epsilon)) over starts through X. For #935 the two fixed-width exceptional sets have exponents 3/5 and 29/100 up to epsilon. The pointwise questions remain open.
 
 Tracked obligations (computed states):
 
@@ -2586,5 +2596,10 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Does any width k>=3 give a powerful consecutive product? Under the announced effective abc bound it suffices to decide the explicit finite range M=n+k<=2 floor(sqrt(B_25)).](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) — GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE
 - **mathematical / open:** [Prove rad((u-1)u(u+1))>=u^(48/25) for all sufficiently large integers u.](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) — GAP-ARITH-ERDOS137-SQUARE-TARGET-RADICAL
 - **mathematical / open:** [For each j=1,...,400 exclude all sufficiently large integers t for which both u(t) and u(t+5j), u(x)=(x^3-3x)/2, satisfy (4) in the five-entry test.](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) — GAP-ARITH-ERDOS137-CUBIC-EXCEPTION-SEPARATION
+- **mathematical / open:** [Exclude all sufficiently large t with both t and t+5 exceptional, meaning rad((u-1)u(u+1))<u^(48/25) at both cubic images u(x)=(x^3-3x)/2.](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) — GAP-ARITH-ERDOS137-ONE-CUBIC-SPACING
+- **mathematical / open:** [Prove W_r(m)>=m^eta eventually for some fixed r>=3 and eta>0.](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) — GAP-ARITH-ERDOS935-ONE-WIDTH-POWER-SAVING
+- **mathematical / open:** [For some fixed r>=3 prove log W_r(m) / ((log m)^(2/3)(log log m)^(1/3)) tends to infinity.](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) — GAP-ARITH-ERDOS935-ONE-WIDTH-GROWTH
+- **mathematical / open:** [Prove Q_2(P_r(m))<m^(2+delta) eventually for each fixed r>=2 and delta>0.](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) — GAP-ARITH-ERDOS935-POWERFUL-PART-EXPONENT
+- **mathematical / open:** [For every fixed r>=3 prove Q_2(P_r(m))/m^r tends to zero as m tends to infinity.](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) — GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
