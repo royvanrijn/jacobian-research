@@ -16,13 +16,11 @@ values and the vertex exponentials.
 The two values \(M_0,M_1\) are algebraically independent over
 \(K_\partial\) for every nonzero algebraic \(\xi\).
 The [manuscript](../../../unpublished/elliptic-factorial-moments/main.tex)
-proves this in the theorem with label triangle-independence. The
-nonresonant proof uses the face adjoint test and direct vertical-edge
-detection. At \(A=3\) the two homogeneous adjoints are isomorphic.
-The paper proves nonsplitting of both adjacent extensions and uses
-their commutator to translate the actual interior column while
-fixing the boundary field. This covers positive real algebraic
-\(A,c\) with \(c>1/4\) without valuation conditions on either parameter.
+proves this in the theorem with label triangle-independence. In fact it proves independence over the field of **all**
+compact polynomial exponential periods on the affine line. This stronger
+coefficient field includes the actual boundary values. The proof uses
+two successive vertical extensions and applies without a valuation
+condition, including at the resonant shape \(A=3\).
 
 ## Theorem: Polynomial normal form at one scale
 
@@ -92,173 +90,48 @@ value, with its expression given by the same twisted Stokes identity.
 
 ## Theorem: Joint comparison at several scales
 
-For finitely many triples \((A_i,c_i,\xi_i)\) in the ranges above, let
+Let \(R_{\rm line}\) denote the numerical algebra of Paper III,
+including all polynomial phases and marks on the affine line with
+algebraic endpoint cycles, and all algebraic-argument exponentials.
+For any finite list of pairwise distinct \((A_i,c_i,\xi_i)\) in the
+ranges above, the numerical algebra over \(R_{\rm line}\) generated
+by all polynomially marked triangles is
 \[
-  \delta_i=4\xi_i c_i^{3/2},\qquad
-  \epsilon_i=4\xi_i(c_i-A_i/3+A_i^2/9)^{3/2},\qquad
-  \nu_i=\xi_i(1/8-3c_i/2),\qquad p_i=\nu_i+\xi_i A_i.
+ R_{\rm line}[M_{0,i},M_{1,i}:1\le i\le r],
 \]
-Group indices with the same \(\delta_i\) up to sign. Suppose that
+a polynomial ring in \(2r\) variables. Identical triples give the
+same symbols. In particular there are no mixed collision exclusions
+and the original phase permits all nonzero algebraic scales.
 
-- \(\delta_i\ne\pm\epsilon_j\) for all \(i,j\).
-- For each \(i\) in a group with more than one index, its vertical pair
-  \((\nu_i,p_i)\) differs from \((\nu_j,p_j)\) for all \(j\ne i\).
+The proof is in [Section 6 of the manuscript](../../../unpublished/elliptic-factorial-moments/main.tex).
+The two projections through the vertical edge distinguish the triple
+together. The first determines \(\xi(1/8-3c/2)\) and
+\(\pm2\xi c^{3/2}\), the second determines \(\xi A\).
+Their commutator fixes every additional compact line system by the
+semisimplicity and single layer of endpoint forcing in
+[Paper III, Theorem 2.4](https://hexagonmath.org/pdf/2611.00738v1).
+The slope contribution at \(A=3\) has trace zero, excluding the only
+possible interfering character. Ordinary-point specialization preserves
+the resulting relative transcendence degree.
 
-Then the two interior values from each triple are jointly algebraically
-independent over the field of all their marked edge values and vertex
-exponentials. The polynomial presentation above holds for their union,
-with two interior variables per triple and the common formal boundary
-ring. In particular this covers the original \(A=c=1\) at any finite
-set of distinct nonzero **rational** scales, including opposite pairs.
-There \(\epsilon_i/\delta_i=7\sqrt 7/27\) is irrational and the vertical
-rates are distinct. It also permits different nonresonant values of
-\(A\) at the same \(c,\xi\) whenever the slope gap condition holds.
+For example, set \(r_0=7\sqrt7/27\). The triples
+\((1,1,1),(1,1,r_0),(3,1,1)\) give six independent values over
+\(\operatorname{Frac} R_{\rm line}\). The slope gap of the first
+equals the interior gap of the second, and the first and third
+have the same interior system and vertical rate. Another collision
+occurs for \((3,13/12,1)\), where the two vertex exponentials agree.
+The vertical equation still has a nonzero endpoint coefficient.
 
-Use a common deformation variable \(z\), with phase \(\xi_i q_i\) for
-index \(i\), and specialize at \(z=1\). Fix one group of indices and
-let \(H\) be its common homogeneous system after constant changes of
-basis. Indeed, divide the \(X\)-moment by \(\sqrt{c_i}\) and negate
-that coordinate if needed to align the sign of the interior gap.
-Then the off-diagonal entries are both the chosen representative
-\(\delta/2\), and the residue is in all cases
-\(\operatorname{diag}(-5/6,-7/6)\). Let \(N\) be the
-\(\mathbb C(z)\)-span of all boundary functions and all interior
-columns outside this group. Let \(K=\mathbb C(z)(N)\).
-
-The adjoint of \(H\) is excluded from the tensor category of the
-auxiliary system generating \(N\). To see this, its Galois group
-contains \(\mathrm{SL}_2\) and its adjoint has formal exponential
-parts with coefficients \(0,\pm\delta\). The auxiliary system is
-block triangular, with diagonal modules of rank at most two.
-The proof of [Paper V, Proposition 9.4](sources/long-le-blanc-2612.00057v1.pdf)
-applies as follows. If the adjoint belonged to the auxiliary category,
-the auxiliary Galois group would surject onto its projective group
-\(\mathrm{PGL}_2\). The unipotent radical acts trivially on this
-quotient. The reductive group of the joint semisimplification has a
-faithful representation in the product of general linear groups on
-the simple constituents of the diagonal modules. In its Lie algebra
-the quotient onto \(\mathfrak{sl}_2\) comes from one simple ideal. This
-ideal is invariant under the full group, since it is the unique
-simple ideal mapping nontrivially to the quotient. Project it to the
-endomorphisms of a constituent on which it acts nontrivially.
-Faithfulness ensures one exists, and it has rank two because a
-rank-one factor cannot detect a simple ideal. Equivariance identifies
-this ideal with the trace-free endomorphisms of that constituent.
-The latter must be an entire rank-two diagonal block. Corollary 9.3
-of Paper V would thus put \(\pm\delta\) among its leading differences.
-The possible differences are those of a sloping block or of an
-interior block outside the group. Both have been excluded by
-hypothesis or by the definition of the group.
-
-As in the proof of Paper V, Theorem 4.3, the homogeneous group over
-\(K\) consequently still contains \(\mathrm{SL}_2\). Indeed, over
-a Picard--Vessiot field of the auxiliary system the homogeneous
-group is normal in the original group. If it failed to contain
-\(\mathrm{SL}_2\), its projective image would be trivial and the
-adjoint would be trivialized by that field. Also, for any forced column
-with the homogeneous matrix \(H\), a nonzero image modulo \(N\)
-implies the column is outside \(K^2\). The image realizes the
-irreducible rank-two module in the quotient by \(N\). If its entries
-belonged to \(K\), Paper V, Lemma 4.1, would put this module and its
-adjoint in the auxiliary tensor category.
-
-If the group is a singleton, its actual column is nonzero modulo
-its own boundary span by the vertical-edge proof in the paper. If
-that column belonged to \(N^2\), the rank-two quotient over its own
-boundary span would already occur in the auxiliary category,
-contradicting adjoint exclusion. Theorem 4.3 thus applies to a
-singleton. For a group with several indices we prove the stronger
-column detection needed in Paper V v3, Lemma 13.2.
-
-Write \(F_i\) for the actual scaled vertical period of index \(i\)
-in the group. Let \(N_i^0\subseteq N\) be the differential span of
-the same generators, with \(F_i\) omitted. This span is differential
-because the other interior columns use only their own faces.
-Let \(B_i^0\) be its boundary subspace and \(E\) the span of all the
-distinct vertex exponentials and \(1\). Modulo \(E\), the slope
-and vertical blocks are homogeneous. The slope blocks are
-irreducible of rank two: centering gives the interior homogeneous
-matrix with \(c\) replaced by \(\widetilde c>0\) and a scalar
-rank-one twist, so Paper V, Proposition 7.2 applies.
-The vertical blocks are lines with coefficients
-\(\nu_j-1/(2z)\). Two such lines are isomorphic exactly when their
-\(\nu_j\) agree, since a rational logarithmic derivative tends to
-zero at infinity.
-
-We claim \(F_i\notin B_i^0\). If it were present, its class modulo \(E\)
-would be in the isotypic component contributed by the \(F_j\) with
-\(\nu_j=\nu_i\), since the class satisfies that homogeneous line
-equation and \(B_i^0/E\) is a quotient of a direct sum of simple
-modules. Choosing independent classes among those \(F_j\), their
-coefficients in the class of \(F_i\) must be constant by
-differentiation. Thus \(F_i-\sum_j \lambda_jF_j\in E\), with the
-sum taken over \(j\ne i\) of rate \(\nu_i\).
-The vertical endpoint equation is
-\[
- F_j'=(\nu_j-1/(2z))F_j+e^{p_jz}/z .
-\]
-Distinct exponentials are linearly independent over \(\mathbb C(z)\).
-Since \((\nu_i,p_i)\) differs from all other vertical pairs, the
-coefficient \(r\) of \(e^{p_i z}\) in that expression in \(E\) would
-satisfy \(r'=(\nu_i-p_i-1/(2z))r+1/z\). A pole at zero would require
-an integer equal to \(-1/2\), and poles at other finite points are
-excluded by order comparison. Since \(\nu_i-p_i=-\xi_i A_i\ne0\),
-comparing highest degree excludes every nonzero polynomial \(r\).
-The zero function also fails the equation. This proves the claim.
-
-Finally \(N_i^0/B_i^0\) has only rank-two simple factors, those of
-the other actual interior columns. If \(F_i\) belonged to \(N_i^0\)
-it would give a nonzero line in that quotient by its vertical
-endpoint equation. Hence \(F_i\notin N_i^0\).
-
-Consider any nonzero constant combination \(V\) of the aligned
-columns in the group. Choose \(i\) whose coefficient is nonzero.
-Modulo \(N_i^0\) its inhomogeneous term has the form \(d_iF_i/z\)
-with \(d_i\ne0\), from the vertical forcing in the interior system
-of the paper. If \(V\in N^2\), write \(V\equiv v F_i\) there with
-\(v\in\mathbb C(z)^2\). Its equation would give
-\[
- v'=(H-\nu_i I+I/(2z))v+d_i/z .
-\]
-This is impossible by the pole and degree comparison used for the
-single triangle. The residue eigenvalues \(-1/3,-2/3\) exclude a
-pole at zero, and order comparison excludes all other finite poles.
-The constant eigenvalues \(\pm\delta/2-\nu_i\) are nonzero since
-\(-2c_i^{3/2}<1/8-3c_i/2<0\). Comparing highest degree excludes
-every nonzero polynomial \(v\), and the zero column fails because
-\(d_i\ne0\). Thus every nonzero combination is outside \(N^2\),
-and by adjoint exclusion it is outside \(K^2\).
-
-The homogeneous residue \(\operatorname{diag}(-5/6,-7/6)\) also
-excludes any nonzero meromorphic homogeneous solution at zero, by
-comparing the lowest Laurent power with the residue. The actual
-columns are entire and the elements of \(K\) are meromorphic at
-zero. These are precisely the other hypotheses of
-[Paper V v3, Lemma 13.2](https://hexagonmath.org/pdf/2612.00057v3).
-That lemma gives independence of all entries of the group of
-columns over \(K\). Applying this for each group gives joint
-independence over the boundary field: a nonzero relation would
-have one using a minimal nonempty subset of groups, whose
-coefficients viewed as polynomials in one group could not all
-vanish on the others by minimality.
-
-The auxiliary vectors and the combined vector are again E-function
-vectors with their only possible finite system pole at zero.
-At \(z=1\) the Siegel--Shidlovskii theorem transfers the difference
-of the combined and boundary transcendence degrees, twice the
-number of triples. Each edge belongs to Paper III's same ambient
-formal algebra after absorbing its scale into its phase. Applying
-the Stokes substitution to the whole family then proves the stated
-joint presentation.
+For one arbitrary nonzero algebraic scale of the original triangle,
+the all-index resultant gives a nonzero interior row for every \(J_k\).
+Each \(J_k\) is therefore transcendental even over
+\(\operatorname{Frac} R_{\rm line}\). More generally choose one
+\(J_{k_i}\) at each of finitely many distinct nonzero algebraic scales.
+These values are jointly algebraically independent over the same field,
+since their nonzero rows occupy disjoint pairs of variables. Within a
+single triple the row-rank test above still applies.
 
 ## Further scope
-
-The joint theorem still excludes collisions between interior and
-slope gaps across the packet. Its proof resolves repeated interior
-systems when the vertical exponential rates and endpoints detect the columns.
-For a single triangle the constituent resonance at \(A=3\) is
-covered in the manuscript. A mixed packet containing this
-resonance requires a joint analysis of the corresponding extensions.
 
 The higher transverse powers proposed in “Scan Research Gaps” are a
 separate test of the method. For the unperturbed phase

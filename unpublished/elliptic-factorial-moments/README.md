@@ -12,9 +12,11 @@ complex scales in the ordinary elliptic family with any fixed monomial
 multiplier, its stated Gamma version,
 and independent elliptic phases on the prescribed block-radial families.
 The widened dyadic condition on the cubic shape parameter can be dropped
-at even transverse marker degree. The triangle and its boundary also have
-a complete polynomial period presentation at each nonzero algebraic
-scale, including the resonant shape \(A=3\).
+at even transverse marker degree. For real algebraic \(A>0,\ c>1/4\) and
+nonzero algebraic \(\xi\), the marked triangles jointly generate a polynomial
+ring over all compact polynomial affine-line periods. The two interior
+generators for each distinct triple are independent even at mixed
+critical-value collisions. This assertion has no dyadic hypothesis.
 
 Build the PDF from this directory with TeX Live 2023/Debian and latexmk 4.83.
 
