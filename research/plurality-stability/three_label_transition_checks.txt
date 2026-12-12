@@ -1,0 +1,8 @@
+angular accepted strips by reciprocal width {100: 136, 200: 84, 400: 82, 800: 12}
+symmetric accepted strips by reciprocal width {100: 205, 200: 35, 400: 269, 800: 80, 1600: 4}
+37.73158994 < central stability limit < 37.73158995
+28.43812570 < minimum stationary c < 28.43812575
+1.0747633649 < transition radius < 1.0747633650
+29.660739599 < transition c < 29.660739600
+305.1838 < window correction < 305.1841
+All directed comparisons passed.

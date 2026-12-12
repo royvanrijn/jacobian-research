@@ -92,7 +92,7 @@ $$
 $$
 This follows by factoring a difference of powers and using Taylor's formula for $e^u$. Cauchy–Schwarz bounds the expected error by $O(m\rho)e^{O(c)}$. Use $|e^u-e^v|\le |u-v|(e^u+e^v)$ and the same estimate to replace $mu$ by $mu_1$. The Gaussian moment generating function gives $\mathbb E e^{mu_1}=e^{c\|b_A\|^2}$.
 
-**There is a single transition.** Put $h=\Phi^{-1}(2/3)$, $H=\varphi(h)^2$ and $u_*=3/(8\pi)$. There exists $c_*\in[5/2,32)$ such that for $0<c<c_*$ the regular tripod uniquely maximizes $\mathcal F_c$ up to orthogonal transformations, extra coordinates, null sets and label permutations. It still maximizes at $c_*$ and strictly loses for every $c>c_*$. This does not identify the optimizer above the transition.
+**There is a single transition.** Put $h=\Phi^{-1}(2/3)$, $H=\varphi(h)^2$ and $u_*=3/(8\pi)$. There exists $c_*\in[5/2,32)$ such that for $0<c<c_*$ the regular tripod uniquely maximizes $\mathcal F_c$ up to orthogonal transformations, extra coordinates, null sets and label permutations. It still maximizes at $c_*$ and strictly loses for every $c>c_*$. The argument here bounds the transition. The [classification](THREE_LABEL_GAUSSIAN_PHASE_TRANSITION.md) identifies every optimizer.
 
 Here is a self-contained quantitative version of the three-vector width argument. The broader [propeller result](https://arxiv.org/abs/2610.32158) is relevant context. A halfspace maximizes any directional barycenter by thresholding, so $t_i\le H$. Let $S=\sum t_i$, $S_0=3u_*$. The vectors sum to zero. Write $l_i=\|b_j-b_k\|$ for the opposite side lengths. Then $l_i^2=2S-3t_i$ and
 $$
@@ -147,6 +147,6 @@ Conversely choose two halfspaces of mass $p$ in the plane with normal inner prod
 
 ## Scope and reproducibility
 
-The sharp fixed-$\rho$ second term, the exact finite-$m$ optimizer, the numerical value of $c_*$ and the post-transition shape remain open in this analysis. The weak-correlation limit and the fixed-$\rho$ statement have different normalizations. No claim about the full two-observation simplex conjecture follows.
+The [three-label classification](THREE_LABEL_GAUSSIAN_PHASE_TRANSITION.md) locates $c_*$ between $29.660739599$ and $29.660739600$, identifies the displaced fan and gives the first correction in the transition window. The sharp fixed-$\rho$ second term and the exact finite-$m$ optimizer remain open. The weak-correlation limit and the fixed-$\rho$ statement have different normalizations. No claim about the full two-observation simplex conjecture follows.
 
 The [numerical checks](check_gaussian_window.py) use CPython 3.12.3, SciPy 1.14.1 and NumPy 1.26.4 with assertions enabled. Run `python3 check_gaussian_window.py` here to reproduce the [diagnostics](gaussian_window_checks.txt). These test the crossing of two candidate scores, the rotation coefficient by quadrature and a two-sample Hermite expansion, and examples of the even-label replacement. The proofs use no floating-point comparisons.
