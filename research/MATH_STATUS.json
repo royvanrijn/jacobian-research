@@ -120017,6 +120017,125 @@
           ]
         },
         {
+          "id": "ARITH-POWERFUL-PRIMITIVE-UNIFORM-ABC-HEIGHT",
+          "title": "Uniform effective abc cutoff for primitive full triples",
+          "state": "partial",
+          "scope": "Assuming the OpenAI maximum-form effective abc bound, c<=B_42=tow_6(42*10^15) uniformly for positive primitive (p,q,r)-full sums a+b=c with integers p,q,r>=2 and 1/p+1/q+1/r<1.",
+          "canonical_source": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deduction with the announced maximum-form abc bound explicit as an open source audit.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS939-ABC-HEIGHT",
+          "title": "Effective abc cutoff for primitive 4-full triples in Erdős #939",
+          "state": "partial",
+          "scope": "Assuming the same explicit abc input, every primitive 4-full solution a+b=c has c<=B_4=tow_6(4*10^15). The known bounded exclusion at max(a,b)<=10^22 leaves the residual existence question.",
+          "canonical_source": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deduction with the announced maximum-form abc bound explicit as an open source audit.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS364-ABC-CENTER-HEIGHT",
+          "title": "Effective abc center cutoff for Erdős #364",
+          "state": "partial",
+          "scope": "Assuming the explicit abc input, an integer center t>=2 with t-1,t,t+1 powerful satisfies t^2<=B_4=tow_6(4*10^15).",
+          "canonical_source": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deduction with the announced maximum-form abc bound explicit as an open source audit.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS137-ABC-WIDTH-THREE-HEIGHT",
+          "title": "Effective abc cutoff for width three in Erdős #137",
+          "state": "partial",
+          "scope": "Assuming the explicit abc input, every width-three powerful product with center t>=2 has t^2<=B_4. Even centers give individual powerfulness. At odd centers the odd term and the neighbor of valuation at least two are powerful, and halving the other neighbor makes it powerful.",
+          "canonical_source": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deduction with the announced maximum-form abc bound explicit as an open source audit.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS137-ABC-SMALL-WIDTH-HEIGHT",
+          "title": "Effective abc cutoff for widths at most the fourth root of the start in Erdős #137",
+          "state": "partial",
+          "scope": "Assuming the explicit abc input, every powerful product n+1 through n+k with 3<=k<=n^(1/4) has n<=max(2^350,floor(sqrt(B_33))), where B_33=tow_6(33*10^15).",
+          "canonical_source": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deduction with the announced maximum-form abc bound explicit as an open source audit.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS",
+          "title": "All-width finiteness in Erdős #137 from effective abc and Tao's width bound",
+          "state": "partial",
+          "scope": "With the explicit abc input and Tao Lemma 3.1, there are only finitely many pairs (n,k), n>=0 and k>=3, giving a powerful product n+1 through n+k. The start bound is max(N_0,2^350,floor(sqrt(B_33))) where N_0 is a threshold for k<=n^(1/4). A numerical N_0 and an exhaustive certificate remain to be supplied.",
+          "canonical_source": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deduction with the announced maximum-form abc bound explicit as an open source audit.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS365-ABC-PELL-KERNEL-BOUND",
+          "title": "Effective abc restriction on Pell kernels in Erdős #365",
+          "state": "partial",
+          "scope": "With the explicit abc input, for each fixed delta>0 a consecutive powerful pair above n+1>B_(1+ceil(1/delta)) has squarefree product kernel D<(n+1)^(2*delta/(1+delta)). Summing the exact Pell-period count gives N(X)<=B_(1+ceil(1/delta))+O((X+1)^(2*delta/(1+delta))*log(X+2)), hence subpower growth. Polynomial growth of the period count remains open.",
+          "canonical_source": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deduction with the announced maximum-form abc bound explicit as an open source audit.",
+          "dependency_coverage": "partial"
+        },
+        {
           "id": "ERDOS-364-NONFUNDAMENTAL-THETA-OVER-THREE",
           "title": "Pell repair remainder at one-third the retuned exponent",
           "state": "partial",
@@ -130047,6 +130166,18 @@
           "kind": "verification",
           "source": "arithmetic/POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md",
           "question": "Independently audit/replay the all-k2 positive first-deficit classification."
+        },
+        {
+          "node": "EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND",
+          "kind": "verification",
+          "question": "Audit the announced maximum-form abc bound through the printed Appendix A proof and its imports.",
+          "source": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md"
+        },
+        {
+          "node": "GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE",
+          "kind": "mathematical",
+          "question": "Does any width k>=3 give a powerful consecutive product? The conditional all-width finiteness argument still needs a numerical large-width threshold and a complete finite exclusion or a witness.",
+          "source": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md"
         }
       ],
       "scope_notes": [
@@ -130225,7 +130356,8 @@
         "X1–X4 of POLYNOMIAL_DUPLICATED_CYCLE_PATH_NORMALIZATION.md classify all duplicated-cycle passports(a^2 1^(2b-2)),(b^2 1^(2a-2)),T for alla,b>=2. Exactly four complementary core shapes reduce to one primitive path orbit by opposite-color captures and independent cyclic-distance moves; the aligned matching gives the sole quadratic imprimitive orbit. Actual groups, every block/deck and exact separate sizes are determined. No auxiliary residue-curve irreducibility is required. Other first-deficit, deeper and zero-simple profiles remain open outside resolved families.",
         "Y1–Y5 of POLYNOMIAL_TWO_CYCLE_PAIR_COMPONENTS.md close every admissible k2,s1,p4 first deficit under full and fixed-order pure braids. Arbitrary two-cycle pairs normalize by three support-mismatch escapes and star reattachments exchanging internal/leaf roles; exactly one primitiveS_N component occurs, plus one quadratic component only when both pairs repeat. The3+1 split follows from the even-tail component criterion. All groups/blocks/decks and separate exact counts are explicit. Z1-Z5 now close all k2 first deficits; k>=3, deeper and zero-simple cases remain in the goal.",
         "Z1–Z5 of POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md classify every positive first deficit withk2, all cycle counts, under full and fixed-order pure braids. Hubs and outside buffers reduce the heavy forest to three edges; leaf transfers select the canonical path; a pure component-rotation loop corrects the refinement ambiguity of labeled one-heavy cabling. Allp>=5 have oneS_N component. The only extra component is Y'sp4 repeated-pair quadratic lift. Groups, blocks, decks and separate exact sizes are explicit. First-deficit k>=3, deeper and zero-simple cases remain open outside resolved families.",
-        "Varying the multiquadratic quotient gives an extra (log X)^2 in the lower bounds for degrees 36, 27 and 108. The upper bounds still lose X^epsilon. The lower construction applies to all odd abelian kernels with elementary abelian two-group complement."
+        "Varying the multiquadratic quotient gives an extra (log X)^2 in the lower bounds for degrees 36, 27 and 108. The upper bounds still lose X^epsilon. The lower construction applies to all odd abelian kernels with elementary abelian two-group complement.",
+        "OpenAI's announced maximum-form integer abc inequality has an explicit source audit and separate routes to strict-radical finiteness, uniform primitive full-triple bounds and Erdős #137, #364, #365 and #939. The existence questions and the polylogarithmic pair count retain their open endpoints."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -130508,7 +130640,9 @@
         "GAP-ARITH-GENUS-THREE-HG21-MARKED-LOCAL-SOLVABILITY",
         "VERIFY-ARITH-GENUS-THREE-HG21-LOCAL-MARKED-CERTIFICATES",
         "VERIFY-ARITH-GENUS-THREE-HG23-GLOBAL-OBSTRUCTIONS",
-        "GAP-ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-RATIONAL-POINT"
+        "GAP-ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-RATIONAL-POINT",
+        "EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND",
+        "GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -256399,8 +256533,14 @@
             "path": "arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md",
             "sha256": "2349c391e2b7eb29f00018a95032c45e5c0040fb1d162cfc9d8d5a2f66a224a9",
             "locator": "Opening problem statement and finite search domains"
+          },
+          {
+            "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+            "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+            "locator": "A uniform cutoff for primitive full triples"
           }
-        ]
+        ],
+        "next_action": "Audit the effective abc input for the cap c<=B_4. A negative answer via this route needs to exclude max(a,b)>10^22 up to the cap."
       },
       {
         "id": "GAP-ARITH-ERDOS940-FIXED-CUBIC-POSITIVE-DENSITY",
@@ -276841,9 +276981,14 @@
             "path": "arithmetic/ABC_CUBIC_ADJOINT_SHIMURA_PROJECTORS.md",
             "sha256": "93fb4ad7aeaf70ecae4d5c58957c40db4af587f60967bbd263ca96d81939b555",
             "locator": "A small-level projector target"
+          },
+          {
+            "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+            "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+            "locator": "Imported height bound"
           }
         ],
-        "next_action": "Pursue a sharp integral denominator bound for the individual Frey Shimura projector at the prescribed level, or the fixed cubic corrected-norm bound. Their exact algebraic comparison accounts for the Tate valuation factors, leaving a global congruence or Selmer size estimate."
+        "next_action": "Audit the announced maximum-form integer abc bound for a direct route. Independent internal routes include the fixed-level Shimura projector and the fixed cubic corrected-norm bounds."
       },
       {
         "id": "GAP-ARITH-ABC-GRAPH-GLOBAL-EXPONENT",
@@ -328498,10 +328643,16 @@
             "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
             "sha256": "55521a29fb4b3ad0e744ee24db7dd5d290269c419bc7ca6c08b3242ed371e2c0",
             "locator": "Opening problem and final paragraphs of Power-of-two centers and forced non-Wieferich primes"
+          },
+          {
+            "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+            "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+            "locator": "Erdős #364 and width three in #137"
           }
         ],
         "gap_kind": "mathematical",
-        "assessment": "An exact prime-order criterion reduces each eligible Pell field to stability of its forced-prime sweep. Three checked fields have large necessary prime sets, including 498 required exponent primes in Reinhart's prime-radicand field. No stable field or proof of non-stabilization for all fields is known here."
+        "assessment": "An exact prime-order criterion reduces each eligible Pell field to stability of its forced-prime sweep. Three checked fields have large necessary prime sets, including 498 required exponent primes in Reinhart's prime-radicand field. No stable field or proof of non-stabilization for all fields is known here.",
+        "next_action": "Audit the effective abc input for the center cap t^2<=B_4. A negative answer via this route needs an exclusion covering the full remaining range."
       },
       {
         "id": "GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER",
@@ -330816,7 +330967,8 @@
         ],
         "gap_kind": "verification",
         "citation": "Terence Tao, Products of consecutive integers with unusual anatomy, arXiv:2603.27990v3, Lemma 3.1. See also Plymesser, Theorem 3.6.",
-        "audit_boundary": "The primary statement and the extraction of the width cutoff checked. The imported theorem remains explicit."
+        "audit_boundary": "The primary statement and the extraction of the width cutoff checked. The imported theorem remains explicit.",
+        "next_action": "Extract a numerical start threshold N_0 for k<=n^(1/4) from Lemma 3.1 and its analytic inputs, or supply an explicit exclusion of the complementary widths."
       },
       {
         "id": "EXT-POWERFUL-QUADRATICS-PLYMESSER-FIXED-CHARTS",
@@ -332868,9 +333020,14 @@
             "path": "arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md",
             "sha256": "5c35b324d1167571893d1750820badc697c6d328a917845746efbaebe4e223d0",
             "locator": "Logarithmic limit and the remaining count"
+          },
+          {
+            "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+            "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+            "locator": "Erdős #365 and the Pell periods"
           }
         ],
-        "next_action": "Use the equivalent polynomial count of squarefree kernels with small Pell period. The rate convergence route would prove a logarithmic bound. The subquarter power bound leaves the full question open."
+        "next_action": "Use the equivalent polynomial count of squarefree kernels with small Pell period. The effective abc route gives subpower pair growth and leaves the polynomial period count and rate convergence open."
       },
       {
         "id": "GAP-ARITH-ERDOS365-PLYMESSER-K2-SOURCE-AUDIT",
@@ -395301,6 +395458,57 @@
             "locator": "Projection formula (3) and perturbation (4)"
           }
         ]
+      },
+      {
+        "id": "EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND",
+        "title": "OpenAI effective integer abc maximum bound, source audit",
+        "kind": "gap",
+        "status": "open",
+        "gap_kind": "verification",
+        "topic": "arithmetic",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "scope": "For every real delta>0 and coprime positive a+b=c, c<=max(B_(1+ceil(1/delta)),rad(abc)^(1+delta)), with B_j=tow_6(10^15*j) and tow_(i+1)(u)=2^tow_i(u), tow_0(u)=u.",
+        "sources": [
+          {
+            "path": "arithmetic/sources/openai-abc-2026-12-11.pdf",
+            "sha256": "6397398788d164cf8f11348445afe31452e764741f75aa04069867f339f36dbf",
+            "locator": "Theorem A, (1.1) and §13.2, proof of Theorem A"
+          },
+          {
+            "path": "arithmetic/sources/openai-vojta-2026-12-11.pdf",
+            "sha256": "b99aba8023154463ba36b3dbecee71ec1e15b29153bfe9ed57015be5e3622e7a",
+            "locator": "Appendix A, Theorem A.1"
+          }
+        ],
+        "audit_boundary": "The release-pinned statements, rational specialization and Lean entry point were inspected. The explicit Appendix A proof and its inputs remain unaudited. No Lean build or transitive axiom report.",
+        "next_action": "Audit Vojta Appendix A Theorem A.1 and its imported nonvanishing estimates against the maximum threshold. For formal assurance, separately replay the pinned solution and inspect transitive axioms and the numerical threshold bridge."
+      },
+      {
+        "id": "GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE",
+        "title": "Existence of a powerful consecutive product of width at least three",
+        "kind": "gap",
+        "status": "open",
+        "gap_kind": "mathematical",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "evidence_type": "mathematical_obligation",
+        "dependency_coverage": "partial",
+        "scope": "Do there exist integers n>=0 and k>=3 such that the product of n+1 through n+k is powerful? A witness for #364 is a width-three witness. The conditional all-width finiteness route still leaves the finite exclusion or a witness.",
+        "sources": [
+          {
+            "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+            "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+            "locator": "Erdős #364 and width three in #137"
+          },
+          {
+            "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+            "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+            "locator": "Erdős #137 with growing width"
+          }
+        ],
+        "next_action": "For width three use the even-center and odd-center conditions and the conditional center cap. To certify an all-width exclusion by this route, quantify the complementary-width threshold and cover every remaining pair."
       }
     ],
     "implications": [
@@ -624653,6 +624861,135 @@
           "locator": "Projection formula (3) and perturbation (4)"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "RULE-ARITH-POWERFUL-PRIMITIVE-UNIFORM-ABC-HEIGHT",
+        "premises": [
+          "EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND",
+          "ARITH-ABC-POWERFUL-TRIPLE-INCLUSION"
+        ],
+        "conclusion": "ARITH-POWERFUL-PRIMITIVE-UNIFORM-ABC-HEIGHT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+          "locator": "A uniform cutoff for primitive full triples"
+        }
+      },
+      {
+        "id": "RULE-ARITH-ERDOS939-ABC-HEIGHT",
+        "premises": [
+          "EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND"
+        ],
+        "conclusion": "ARITH-ERDOS939-ABC-HEIGHT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+          "locator": "A uniform cutoff for primitive full triples"
+        }
+      },
+      {
+        "id": "RULE-ARITH-ERDOS364-ABC-CENTER-HEIGHT",
+        "premises": [
+          "EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND"
+        ],
+        "conclusion": "ARITH-ERDOS364-ABC-CENTER-HEIGHT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+          "locator": "Erdős #364 and width three in #137"
+        }
+      },
+      {
+        "id": "RULE-ARITH-ERDOS137-ABC-WIDTH-THREE-HEIGHT",
+        "premises": [
+          "EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND"
+        ],
+        "conclusion": "ARITH-ERDOS137-ABC-WIDTH-THREE-HEIGHT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+          "locator": "Erdős #364 and width three in #137"
+        }
+      },
+      {
+        "id": "RULE-ARITH-ERDOS137-ABC-SMALL-WIDTH-HEIGHT",
+        "premises": [
+          "EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND"
+        ],
+        "conclusion": "ARITH-ERDOS137-ABC-SMALL-WIDTH-HEIGHT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+          "locator": "Erdős #137 with growing width"
+        }
+      },
+      {
+        "id": "RULE-ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS",
+        "premises": [
+          "ARITH-ERDOS137-ABC-SMALL-WIDTH-HEIGHT",
+          "EXT-ERDOS-137-TAO-SUBPOWER-WIDTH"
+        ],
+        "conclusion": "ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+          "locator": "Erdős #137 with growing width"
+        }
+      },
+      {
+        "id": "RULE-ARITH-ERDOS365-ABC-PELL-KERNEL-BOUND",
+        "premises": [
+          "EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND",
+          "ARITH-ERDOS365-EXACT-PELL-PERIOD-COUNT"
+        ],
+        "conclusion": "ARITH-ERDOS365-ABC-PELL-KERNEL-BOUND",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+          "locator": "Erdős #365 and the Pell periods"
+        }
+      },
+      {
+        "id": "RULE-OPENAI-EFFECTIVE-ABC-TO-STRICT-RADICAL-FINITENESS",
+        "premises": [
+          "EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND"
+        ],
+        "conclusion": "GAP-ARITH-ABC-CONJECTURE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+          "locator": "Imported height bound"
+        }
+      },
+      {
+        "id": "RULE-ERDOS364-WITNESS-TO-ERDOS137-WIDTH-THREE",
+        "premises": [
+          "GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE"
+        ],
+        "conclusion": "GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+          "locator": "Erdős #364 and width three in #137"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -676678,7 +677015,8 @@
             "arxiv": "2603.27990v3"
           },
           "urls": [
-            "https://arxiv.org/html/2603.27990v3#S3"
+            "https://arxiv.org/html/2603.27990v3#S3",
+            "https://arxiv.org/html/2603.27990v3#S1.SS2"
           ],
           "local_sources": [],
           "uses": [
@@ -676697,6 +677035,23 @@
               "nodes": [
                 "EXT-ERDOS-137-TAO-SUBPOWER-WIDTH",
                 "ERDOS-137-ALL-WIDTH-POWERFUL-PRODUCT-STARTS"
+              ]
+            },
+            {
+              "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+              "locator": "Lemma 3.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ERDOS-137-TAO-SUBPOWER-WIDTH",
+                "ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS"
+              ]
+            },
+            {
+              "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+              "locator": "Discussion after (1.16)",
+              "role": "context",
+              "nodes": [
+                "ARITH-ERDOS365-ABC-PELL-KERNEL-BOUND"
               ]
             }
           ],
@@ -712338,7 +712693,8 @@
           "citation": "Andrew Granville, International Mathematics Research Notices 1998, no. 19, 991–1009, Theorem 1.",
           "urls": [
             "https://dms.umontreal.ca/~andrew/PDF/polysq3.pdf",
-            "https://doi.org/10.1155/S1073792898000592"
+            "https://doi.org/10.1155/S1073792898000592",
+            "https://dms.umontreal.ca/~andrew/PDF/polysq3.pdf#page=6"
           ],
           "identifiers": {
             "doi": "10.1155/S1073792898000592"
@@ -712361,6 +712717,14 @@
               "nodes": [
                 "EXT-ARITH-GRANVILLE-ABC-SQUAREFREE-POLYNOMIAL-VALUES",
                 "ARITH-QUARTIC-PELL-OCTIC-EXACT-GALOIS-AND-SQUAREFREE-SIEVE"
+              ]
+            },
+            {
+              "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+              "locator": "p. 996, consecutive powerful triples",
+              "role": "context",
+              "nodes": [
+                "ARITH-ERDOS364-ABC-CENTER-HEIGHT"
               ]
             }
           ]
@@ -720165,6 +720529,110 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-ARITH-OPENAI-ABC-2026-12-11",
+          "title": "The abc conjecture",
+          "citation": "OpenAI, The abc conjecture, 11 December 2026, Theorem A (1.1) and §13.2.",
+          "resource_type": "preprint",
+          "title_status": "source_title",
+          "identifiers": {},
+          "urls": [
+            "https://github.com/openai/math/blob/2c4c41bc28c6b9ea621a8ca587988cfff55c269c/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+            "https://github.com/openai/math/blob/2c4c41bc28c6b9ea621a8ca587988cfff55c269c/lean/OAI/NumberTheory/ABC/Effective/Main.lean",
+            "https://github.com/openai/math/commit/2c4c41bc28c6b9ea621a8ca587988cfff55c269c"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/openai-abc-2026-12-11.pdf",
+              "sha256": "6397398788d164cf8f11348445afe31452e764741f75aa04069867f339f36dbf",
+              "locator": "Theorem A, (1.1) and §13.2, proof of Theorem A"
+            }
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+              "locator": "Imported height bound",
+              "role": "application_unverified",
+              "nodes": [
+                "EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND",
+                "GAP-ARITH-ABC-CONJECTURE",
+                "ARITH-POWERFUL-PRIMITIVE-UNIFORM-ABC-HEIGHT",
+                "ARITH-ERDOS939-ABC-HEIGHT",
+                "ARITH-ERDOS364-ABC-CENTER-HEIGHT",
+                "ARITH-ERDOS137-ABC-WIDTH-THREE-HEIGHT",
+                "ARITH-ERDOS137-ABC-SMALL-WIDTH-HEIGHT",
+                "ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS",
+                "ARITH-ERDOS365-ABC-PELL-KERNEL-BOUND"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected the written statement and the marked-line specialization. The solution entry point was read in the pinned release. No build, transitive axiom check or full proof audit."
+        },
+        {
+          "id": "REF-ARITH-OPENAI-VOJTA-2026-12-11",
+          "title": "Vojta’s conjecture and strong Bombieri–Lang",
+          "citation": "OpenAI, Vojta’s conjecture and strong Bombieri–Lang, 11 December 2026, Appendix A, Theorem A.1.",
+          "resource_type": "preprint",
+          "title_status": "source_title",
+          "identifiers": {},
+          "urls": [
+            "https://github.com/openai/math/blob/2c4c41bc28c6b9ea621a8ca587988cfff55c269c/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/openai-vojta-2026-12-11.pdf",
+              "sha256": "b99aba8023154463ba36b3dbecee71ec1e15b29153bfe9ed57015be5e3622e7a",
+              "locator": "Appendix A, Theorem A.1"
+            }
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+              "locator": "Imported height bound",
+              "role": "application_unverified",
+              "nodes": [
+                "EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected the precise Appendix A.1 statement and opening scale choices. The proof and its imports remain open for audit."
+        },
+        {
+          "id": "REF-ARITH-GRANVILLE-POWERFUL-BINOMIAL-1999",
+          "title": "On the scarcity of powerful binomial coefficients",
+          "citation": "Andrew Granville, Mathematika 46 (1999), 397–410, Theorem 1, Corollary 4(ii) and §3, Proposition 3.",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "identifiers": {
+            "doi": "10.1112/S0025579300007853"
+          },
+          "urls": [
+            "https://dms.umontreal.ca/~andrew/PDF/powerful.pdf",
+            "https://doi.org/10.1112/S0025579300007853"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/granville-powerful-binomial-coefficients-1999.pdf",
+              "sha256": "dee383f14db083bd18a79f5efe9c62a3d49d67c0f38fcbf61a0da84c6e20da81",
+              "locator": "Theorem 1, Corollary 4(ii) and §3, Proposition 3 and (3)"
+            }
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+              "locator": "Erdős #137 with growing width",
+              "role": "context",
+              "nodes": [
+                "ARITH-ERDOS137-ABC-SMALL-WIDTH-HEIGHT",
+                "ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected the exact binomial coefficient statements and §3 proof. The unnormalized product route quantifies the elementary estimate directly and uses Tao for the other widths."
         }
       ],
       "internal_citations": [
@@ -728934,6 +729402,50 @@
               "path": "plurality-stability/THREE_CELL_SIGNED_COMPATIBLE_ELLIPSOID.md",
               "sha256": "7101bec4e053f6ce5ab08f4c2766105b7ab4be33c920e380e1ab54d70999ea8e",
               "locator": "Why the constrained cover applies and SE1–SE9"
+            }
+          ]
+        },
+        {
+          "id": "ANTECEDENT-ARITH-GRANVILLE-ABC-POWERFUL-BLOCKS",
+          "title": "Granville's abc reduction for consecutive triples and small widths",
+          "relation": "classical_method",
+          "nodes": [
+            "ARITH-ERDOS364-ABC-CENTER-HEIGHT",
+            "ARITH-ERDOS137-ABC-WIDTH-THREE-HEIGHT",
+            "ARITH-ERDOS137-ABC-SMALL-WIDTH-HEIGHT",
+            "ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS"
+          ],
+          "application": "Use the primitive sum 1+(t-1)(t+1)=t^2. For a growing-width block, average the prime factors of valuation one to extract three consecutive entries with small defect product.",
+          "novelty_limit": "The radical obstruction and small-width mechanism are Granville's. The explicit bounded-width cutoff here instantiates the announced maximum-form constant and proves an elementary defect estimate for the unnormalized product.",
+          "remaining_obligation": "Audit the announced abc bound, quantify the large-width threshold for the chosen all-width route, and certify any claimed residual exclusion.",
+          "inspection_scope": "Granville 1998 p. 996 and 1999 Theorem 1, Corollary 4(ii) and Section 3, Proposition 3 and (3) inspected.",
+          "references": [
+            {
+              "paper_id": "EXT-ARITH-GRANVILLE-ABC-SQUAREFREE-POLYNOMIAL-VALUES",
+              "locator": "p. 996",
+              "statement": "Ordinary abc implies finiteness of consecutive powerful triples via the square of the center."
+            },
+            {
+              "paper_id": "REF-ARITH-GRANVILLE-POWERFUL-BINOMIAL-1999",
+              "locator": "Proposition 3 and (3), Corollary 4(ii)",
+              "statement": "The small-width proof controls valuation-one factors in a binomial numerator. The product of simple primes at least the width has exponential growth for large width under abc."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+              "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+              "locator": "Erdős #364 and width three in #137"
+            },
+            {
+              "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+              "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+              "locator": "Erdős #137 with growing width"
+            },
+            {
+              "path": "arithmetic/sources/granville-powerful-binomial-coefficients-1999.pdf",
+              "sha256": "dee383f14db083bd18a79f5efe9c62a3d49d67c0f38fcbf61a0da84c6e20da81",
+              "locator": "Theorem 1, Corollary 4(ii) and §3, Proposition 3 and (3)"
             }
           ]
         }
@@ -1009435,6 +1009947,112 @@
           "gaps": [],
           "statements": [],
           "explanation": "Internal replay of the arithmetic in CR3."
+        },
+        {
+          "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+          "role": "proof",
+          "explanation": "Derives scoped consequences of the announced maximum-form abc threshold and distinguishes the finite residual decisions from finiteness.",
+          "claims": [
+            "ARITH-POWERFUL-PRIMITIVE-UNIFORM-ABC-HEIGHT",
+            "ARITH-ERDOS939-ABC-HEIGHT",
+            "ARITH-ERDOS364-ABC-CENTER-HEIGHT",
+            "ARITH-ERDOS137-ABC-WIDTH-THREE-HEIGHT",
+            "ARITH-ERDOS137-ABC-SMALL-WIDTH-HEIGHT",
+            "ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS",
+            "ARITH-ERDOS365-ABC-PELL-KERNEL-BOUND"
+          ],
+          "dependencies": [
+            "EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND",
+            "ARITH-ABC-POWERFUL-TRIPLE-INCLUSION",
+            "EXT-ERDOS-137-TAO-SUBPOWER-WIDTH",
+            "ARITH-ERDOS365-EXACT-PELL-PERIOD-COUNT"
+          ],
+          "gaps": [
+            "GAP-ARITH-ABC-CONJECTURE",
+            "GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE",
+            "GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE",
+            "GAP-ARITH-ERDOS939-PRIMITIVE-FOUR-FULL-EXISTENCE",
+            "GAP-ARITH-ERDOS365-POLYLOGARITHMIC-COUNT"
+          ],
+          "statements": [
+            {
+              "locator": "Imported height bound",
+              "nodes": [
+                "EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND",
+                "GAP-ARITH-ABC-CONJECTURE"
+              ]
+            },
+            {
+              "locator": "A uniform cutoff for primitive full triples",
+              "nodes": [
+                "ARITH-POWERFUL-PRIMITIVE-UNIFORM-ABC-HEIGHT",
+                "ARITH-ERDOS939-ABC-HEIGHT",
+                "GAP-ARITH-ERDOS939-PRIMITIVE-FOUR-FULL-EXISTENCE"
+              ]
+            },
+            {
+              "locator": "Erdős #364 and width three in #137",
+              "nodes": [
+                "ARITH-ERDOS364-ABC-CENTER-HEIGHT",
+                "ARITH-ERDOS137-ABC-WIDTH-THREE-HEIGHT",
+                "GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE",
+                "GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE"
+              ]
+            },
+            {
+              "locator": "Erdős #137 with growing width",
+              "nodes": [
+                "ARITH-ERDOS137-ABC-SMALL-WIDTH-HEIGHT",
+                "ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS",
+                "GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE"
+              ]
+            },
+            {
+              "locator": "Erdős #365 and the Pell periods",
+              "nodes": [
+                "ARITH-ERDOS365-ABC-PELL-KERNEL-BOUND",
+                "GAP-ARITH-ERDOS365-POLYLOGARITHMIC-COUNT"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/sources/openai-abc-2026-12-11.pdf",
+          "sha256": "6397398788d164cf8f11348445afe31452e764741f75aa04069867f339f36dbf",
+          "role": "imported-source",
+          "explanation": "Exact release PDF for the integer maximum-form abc claim.",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND"
+          ],
+          "statements": []
+        },
+        {
+          "path": "arithmetic/sources/openai-vojta-2026-12-11.pdf",
+          "sha256": "b99aba8023154463ba36b3dbecee71ec1e15b29153bfe9ed57015be5e3622e7a",
+          "role": "imported-source",
+          "explanation": "Exact release PDF for the numerical Appendix A input.",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND"
+          ],
+          "statements": []
+        },
+        {
+          "path": "arithmetic/sources/granville-powerful-binomial-coefficients-1999.pdf",
+          "sha256": "dee383f14db083bd18a79f5efe9c62a3d49d67c0f38fcbf61a0da84c6e20da81",
+          "role": "imported-source",
+          "explanation": "Author's copy of the antecedent on powerful binomial coefficients and the short-block radical argument.",
+          "claims": [
+            "ARITH-ERDOS137-ABC-SMALL-WIDTH-HEIGHT",
+            "ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": []
         }
       ]
     },

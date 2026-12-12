@@ -1794,6 +1794,13 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Exact index lower bounds for three Pell fields in Erdős #364 | Internal result | proved | [Source](ERDOS_364_PELL_AND_JOINT_DETERMINANT.md) |
 | Uniform count for three repaired consecutive terms | Partial result | open | [Source](ERDOS_137_UNIFORM_SMALL_COEFFICIENT_COUNTS.md) |
 | All-width count of powerful-product starts for Erdős #137 | Partial result | open | [Source](ERDOS_137_UNIFORM_SMALL_COEFFICIENT_COUNTS.md) |
+| Uniform effective abc cutoff for primitive full triples | Partial result | open | [Source](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) |
+| Effective abc cutoff for primitive 4-full triples in Erdős #939 | Partial result | open | [Source](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) |
+| Effective abc center cutoff for Erdős #364 | Partial result | open | [Source](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) |
+| Effective abc cutoff for width three in Erdős #137 | Partial result | open | [Source](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) |
+| Effective abc cutoff for widths at most the fourth root of the start in Erdős #137 | Partial result | open | [Source](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) |
+| All-width finiteness in Erdős #137 from effective abc and Tao's width bound | Partial result | open | [Source](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) |
+| Effective abc restriction on Pell kernels in Erdős #365 | Partial result | open | [Source](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) |
 | Pell repair remainder at one-third the retuned exponent | Partial result | open | [Source](ERDOS_137_UNIFORM_SMALL_COEFFICIENT_COUNTS.md) |
 | Retuned count for powerful values of a fixed quadratic | Partial result | open | [Source](POWERFUL_QUADRATICS_AVERAGED_COMPONENT_COUNT.md) |
 | Absolute residue prices are quantitative at finite radical-scale depths | Internal result | proved | [Source](ABC_RADICAL_SCALE_RESIDUE_PRICING.md) |
@@ -2217,7 +2224,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A first moment for biquadratic class-group 3-torsion | Internal result | proved | [Source](QUADRATIC_TORSION_FIELD_COUNTS.md) |
 | The degree-54 exponent with a fixed quadratic subfield | Internal result | proved | [Source](QUADRATIC_TORSION_FIELD_COUNTS.md) |
 
-**Computed obligations:** 239 unresolved; 42 resolved within their exact scope.
+**Computed obligations:** 241 unresolved; 42 resolved within their exact scope.
 
 
 Scope limits:
@@ -2398,6 +2405,7 @@ Scope limits:
 - Y1–Y5 of POLYNOMIAL_TWO_CYCLE_PAIR_COMPONENTS.md close every admissible k2,s1,p4 first deficit under full and fixed-order pure braids. Arbitrary two-cycle pairs normalize by three support-mismatch escapes and star reattachments exchanging internal/leaf roles; exactly one primitiveS_N component occurs, plus one quadratic component only when both pairs repeat. The3+1 split follows from the even-tail component criterion. All groups/blocks/decks and separate exact counts are explicit. Z1-Z5 now close all k2 first deficits; k>=3, deeper and zero-simple cases remain in the goal.
 - Z1–Z5 of POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md classify every positive first deficit withk2, all cycle counts, under full and fixed-order pure braids. Hubs and outside buffers reduce the heavy forest to three edges; leaf transfers select the canonical path; a pure component-rotation loop corrects the refinement ambiguity of labeled one-heavy cabling. Allp>=5 have oneS_N component. The only extra component is Y'sp4 repeated-pair quadratic lift. Groups, blocks, decks and separate exact sizes are explicit. First-deficit k>=3, deeper and zero-simple cases remain open outside resolved families.
 - Varying the multiquadratic quotient gives an extra (log X)^2 in the lower bounds for degrees 36, 27 and 108. The upper bounds still lose X^epsilon. The lower construction applies to all odd abelian kernels with elementary abelian two-group complement.
+- OpenAI's announced maximum-form integer abc inequality has an explicit source audit and separate routes to strict-radical finiteness, uniform primitive full-triple bounds and Erdős #137, #364, #365 and #939. The existence questions and the polylogarithmic pair count retain their open endpoints.
 
 Tracked obligations (computed states):
 
@@ -2568,5 +2576,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit and replay X1-X4's complete duplicated-cycle classification.](POLYNOMIAL_DUPLICATED_CYCLE_PATH_NORMALIZATION.md) — VERIFY-ARITH-POLYNOMIAL-DUPLICATED-CYCLE-PATH-NORMALIZATION
 - **verification / open:** [Independently audit/replay the arbitrary two-cycle-pair and k2,s1 pure/full classification.](POLYNOMIAL_TWO_CYCLE_PAIR_COMPONENTS.md) — VERIFY-ARITH-POLYNOMIAL-TWO-CYCLE-PAIR-PURE-NORMALIZATION
 - **verification / open:** [Independently audit/replay the all-k2 positive first-deficit classification.](POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md) — VERIFY-ARITH-POLYNOMIAL-TWO-HEAVY-FIRST-DEFICIT
+- **verification / open:** [Audit the announced maximum-form abc bound through the printed Appendix A proof and its imports.](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) — EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND
+- **mathematical / open:** [Does any width k>=3 give a powerful consecutive product? The conditional all-width finiteness argument still needs a numerical large-width threshold and a complete finite exclusion or a witness.](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) — GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

@@ -60777,7 +60777,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the stronger carrier support-capacity estimate remains open. On the original marked-octic parameter line, MO2a gives ≫ X^(1/4)/(log X)^2 imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 239 open; 42 proved / discharged.
+**Computed obligation progress:** 241 open; 42 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -61130,6 +61130,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** Z1–Z5 of POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md classify every positive first deficit withk2, all cycle counts, under full and fixed-order pure braids. Hubs and outside buffers reduce the heavy forest to three edges; leaf transfers select the canonical path; a pure component-rotation loop corrects the refinement ambiguity of labeled one-heavy cabling. Allp>=5 have oneS_N component. The only extra component is Y'sp4 repeated-pair quadratic lift. Groups, blocks, decks and separate exact sizes are explicit. First-deficit k>=3, deeper and zero-simple cases remain open outside resolved families.
 
 **Authored scope assessment:** Varying the multiquadratic quotient gives an extra (log X)^2 in the lower bounds for degrees 36, 27 and 108. The upper bounds still lose X^epsilon. The lower construction applies to all odd abelian kernels with elementary abelian two-group complement.
+
+**Authored scope assessment:** OpenAI's announced maximum-form integer abc inequality has an explicit source audit and separate routes to strict-radical finiteness, uniform primitive full-triple bounds and Erdős #137, #364, #365 and #939. The existence questions and the polylogarithmic pair count retain their open endpoints.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -86129,6 +86131,104 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written proof and internal checks of transfer hypotheses. The specified preprint inputs remain explicit. No independent replay or formal build is asserted.
 
+### ARITH-POWERFUL-PRIMITIVE-UNIFORM-ABC-HEIGHT
+
+[Uniform effective abc cutoff for primitive full triples](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md)
+
+**Exact scope:** Assuming the OpenAI maximum-form effective abc bound, c<=B_42=tow_6(42*10^15) uniformly for positive primitive (p,q,r)-full sums a+b=c with integers p,q,r>=2 and 1/p+1/q+1/r<1.
+
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND (open).
+
+**Verification limits:** Written deduction with the announced maximum-form abc bound explicit as an open source audit.
+
+### ARITH-ERDOS939-ABC-HEIGHT
+
+[Effective abc cutoff for primitive 4-full triples in Erdős #939](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md)
+
+**Exact scope:** Assuming the same explicit abc input, every primitive 4-full solution a+b=c has c<=B_4=tow_6(4*10^15). The known bounded exclusion at max(a,b)<=10^22 leaves the residual existence question.
+
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND (open).
+
+**Verification limits:** Written deduction with the announced maximum-form abc bound explicit as an open source audit.
+
+### ARITH-ERDOS364-ABC-CENTER-HEIGHT
+
+[Effective abc center cutoff for Erdős #364](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md)
+
+**Exact scope:** Assuming the explicit abc input, an integer center t>=2 with t-1,t,t+1 powerful satisfies t^2<=B_4=tow_6(4*10^15).
+
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND (open).
+
+**Verification limits:** Written deduction with the announced maximum-form abc bound explicit as an open source audit.
+
+### ARITH-ERDOS137-ABC-WIDTH-THREE-HEIGHT
+
+[Effective abc cutoff for width three in Erdős #137](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md)
+
+**Exact scope:** Assuming the explicit abc input, every width-three powerful product with center t>=2 has t^2<=B_4. Even centers give individual powerfulness. At odd centers the odd term and the neighbor of valuation at least two are powerful, and halving the other neighbor makes it powerful.
+
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND (open).
+
+**Verification limits:** Written deduction with the announced maximum-form abc bound explicit as an open source audit.
+
+### ARITH-ERDOS137-ABC-SMALL-WIDTH-HEIGHT
+
+[Effective abc cutoff for widths at most the fourth root of the start in Erdős #137](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md)
+
+**Exact scope:** Assuming the explicit abc input, every powerful product n+1 through n+k with 3<=k<=n^(1/4) has n<=max(2^350,floor(sqrt(B_33))), where B_33=tow_6(33*10^15).
+
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND (open).
+
+**Verification limits:** Written deduction with the announced maximum-form abc bound explicit as an open source audit.
+
+### ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS
+
+[All-width finiteness in Erdős #137 from effective abc and Tao's width bound](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md)
+
+**Exact scope:** With the explicit abc input and Tao Lemma 3.1, there are only finitely many pairs (n,k), n>=0 and k>=3, giving a powerful product n+1 through n+k. The start bound is max(N_0,2^350,floor(sqrt(B_33))) where N_0 is a threshold for k<=n^(1/4). A numerical N_0 and an exhaustive certificate remain to be supplied.
+
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND (open); EXT-ERDOS-137-TAO-SUBPOWER-WIDTH (open).
+
+**Verification limits:** Written deduction with the announced maximum-form abc bound explicit as an open source audit.
+
+### ARITH-ERDOS365-ABC-PELL-KERNEL-BOUND
+
+[Effective abc restriction on Pell kernels in Erdős #365](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md)
+
+**Exact scope:** With the explicit abc input, for each fixed delta>0 a consecutive powerful pair above n+1>B_(1+ceil(1/delta)) has squarefree product kernel D<(n+1)^(2*delta/(1+delta)). Summing the exact Pell-period count gives N(X)<=B_(1+ceil(1/delta))+O((X+1)^(2*delta/(1+delta))*log(X+2)), hence subpower growth. Polynomial growth of the period count remains open.
+
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND (open).
+
+**Verification limits:** Written deduction with the announced maximum-form abc bound explicit as an open source audit.
+
 ### ERDOS-364-NONFUNDAMENTAL-THETA-OVER-THREE
 
 [Pell repair remainder at one-third the retuned exponent](arithmetic/ERDOS_137_UNIFORM_SMALL_COEFFICIENT_COUNTS.md)
@@ -94813,6 +94913,8 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-GENUS-THREE-HG21-LOCAL-MARKED-CERTIFICATES** (verification; open): Audit HG22 quantitative nonunit Hensel lemma, exact integer centers and residual preconditioning, uniform5^46 perturbation, principal-divisor graph independence, Gauss square-root error bounds, finite-field divisor transport, Weil pairing sign and actual HG18/HG21 chart recovery. Internal exact checks pass; global marked existence is not asserted.
 - **VERIFY-ARITH-GENUS-THREE-HG23-GLOBAL-OBSTRUCTIONS** (verification; open): Externally audit the Cardano divisor and all full torsion descents overQ,K, positive-rank inference, direct disjoint-divisor Weil evaluations, two-step Galois filtration and all quadratic characters, all Qbar tangent directions and conic parametrization, the good-curve-reduction-at2 proof including specialization in characteristic2, and the exact four-equation chart equivalence. Internal exact checks pass; no global maximal-rank rational curve is constructed.
 - **GAP-ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-RATIONAL-POINT** (mathematical; open): Find a rational solution of HG23e equations9, on v!=+/-1,w!=0, giving a smooth genus-three curve, three independent marked order3classes, geometric simplicity and exact full torsion C3^3. Duplicate rows, sign variants and dependent third norms do not suffice. The residual locus has no established dimension, genus or rational nonemptiness. This optional route is separate from the HG21 coefficient congruences.
+- **EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND** (verification; open): For every real delta>0 and coprime positive a+b=c, c<=max(B_(1+ceil(1/delta)),rad(abc)^(1+delta)), with B_j=tow_6(10^15*j) and tow_(i+1)(u)=2^tow_i(u), tow_0(u)=u.
+- **GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE** (mathematical; open): Do there exist integers n>=0 and k>=3 such that the product of n+1 through n+k is powerful? A witness for #364 is a width-three witness. The conditional all-width finiteness route still leaves the finite exclusion or a witness.
 
 Tracked obligations from the catalogue:
 
@@ -94983,6 +95085,8 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-POLYNOMIAL-DUPLICATED-CYCLE-PATH-NORMALIZATION — verification; open.** [Independently audit and replay X1-X4's complete duplicated-cycle classification.](arithmetic/POLYNOMIAL_DUPLICATED_CYCLE_PATH_NORMALIZATION.md)
 - **VERIFY-ARITH-POLYNOMIAL-TWO-CYCLE-PAIR-PURE-NORMALIZATION — verification; open.** [Independently audit/replay the arbitrary two-cycle-pair and k2,s1 pure/full classification.](arithmetic/POLYNOMIAL_TWO_CYCLE_PAIR_COMPONENTS.md)
 - **VERIFY-ARITH-POLYNOMIAL-TWO-HEAVY-FIRST-DEFICIT — verification; open.** [Independently audit/replay the all-k2 positive first-deficit classification.](arithmetic/POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md)
+- **EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND — verification; open.** [Audit the announced maximum-form abc bound through the printed Appendix A proof and its imports.](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md)
+- **GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE — mathematical; open.** [Does any width k>=3 give a powerful consecutive product? The conditional all-width finiteness argument still needs a numerical large-width threshold and a complete finite exclusion or a witness.](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md)
 
 ## Formal verification
 

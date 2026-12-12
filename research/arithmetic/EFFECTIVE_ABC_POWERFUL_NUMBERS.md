@@ -1,0 +1,71 @@
+# What effective \(abc\) would give for powerful numbers
+
+Let \(\operatorname{rad}(m)\) denote the product of the distinct prime divisors of \(m\). A positive integer is \(s\)-full when every positive prime valuation is at least \(s\), with \(1\) included. Powerful means \(2\)-full.
+
+## Imported height bound
+
+Write \(T_0(u)=u\), \(T_{i+1}(u)=2^{T_i(u)}\), and \(B_j=T_6(10^{15}j)\). The external input in this note is the following assertion for every real \(\delta>0\) and every positive coprime sum \(a+b=c\):
+\[
+ c\ \le\ \max\{B_{1+\lceil1/\delta\rceil},\ \operatorname{rad}(abc)^{1+\delta}\}.       \tag{1}
+\]
+This is the maximum form of [OpenAI, *The abc conjecture*, Theorem A, (1.1) and §13.2](sources/openai-abc-2026-12-11.pdf), at release commit [2c4c41bc](https://github.com/openai/math/commit/2c4c41bc28c6b9ea621a8ca587988cfff55c269c). Section 13.2 specializes the height and contact count on \((\mathbb P^1,\{0,1,\infty\})\) and invokes [*Vojta’s conjecture and strong Bombieri–Lang*, Appendix A, Theorem A.1](sources/openai-vojta-2026-12-11.pdf) for the numerical threshold. The maximum in (1) is stronger than the multiplier form obtained by replacing it with a product. In the formal release, [the solution module](https://github.com/openai/math/blob/2c4c41bc28c6b9ea621a8ca587988cfff55c269c/lean/OAI/NumberTheory/ABC/Effective/Main.lean) derives `log_radical_bound` from `Rational.log_radical_bound_of_nonvanishing Line.nonvanishing one_target`. Its `explicit_abc_bound` declaration states the multiplier form. The maximum threshold used here comes from the two manuscripts. The statements and the written specialization were inspected. The Appendix A argument and its imports still require a full audit. No Lean build or transitive axiom check was performed.
+
+For every fixed \(0<\lambda<1\), apply (1) with \(\delta=1/\lambda-1\). If \(\operatorname{rad}(abc)<c^\lambda\), then \(c\le B_{1+\lceil1/\delta\rceil}\). This implication applies to the DAG’s existing strict-radical finiteness goal.
+
+## A uniform cutoff for primitive full triples
+
+Suppose \(a+b=c\) is a positive primitive \((p,q,r)\)-full triple with integers \(p,q,r\ge2\) and \(1/p+1/q+1/r<1\). The greatest reciprocal sum strictly below one is \(41/42\). To see this, sort the orders as \(u\le v\le w\). For \(u\ge4\) the sum is at most \(3/4\). For \(u=3\), the choice \(v=3\) requires \(w\ge4\), and \(v\ge4\) gives at most \(1/3+2/4\). For \(u=2\), the choice \(v=2\) is impossible. The choices \(v=3,4,\ge5\) give upper bounds \(1/2+1/3+1/7\), \(1/2+1/4+1/5\), and \(1/2+2/5\), respectively. The first is attained at \((2,3,7)\).
+
+The [radical inclusion](ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md#radical-and-powerfulness-scopes) gives \(R=\operatorname{rad}(abc)<c^{41/42}\), since \(a,b<c\) and \(\operatorname{rad}(m)\le m^{1/s}\) for \(s\)-full \(m\). At \(\delta=1/41\), \(R^{1+\delta}<c\), so (1) gives **\(c\le B_{42}\)** uniformly in the orders. In particular the count is bounded as \(X\) grows throughout the range of the [high-powerful primitive counting result](POWERFUL_TRIPLES_ABC_ENDPOINT_TRANSFER.md) with reciprocal sum below one, if (1) is accepted. A fixed-target count without a full target, or a count with common factors, needs its own reduction. For example, scaling an admissible triple by powers of a new prime can preserve fullness and produces unbounded height.
+
+For [Erdős #939](ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md), \(R^4\le abc\le c^3/4\). Use \(\delta=1/3\) in (1) to obtain the sharper **\(c\le B_4\)** for any primitive 4-full solution. The retained bounded search rules out \(\max(a,b)\le 10^{22}\). An unrestricted negative answer still requires excluding the residual range if (1) is accepted.
+
+## Erdős #364 and width three in #137
+
+For an integer \(t\ge2\),
+\[
+ 1+(t-1)(t+1)=t^2,\qquad
+ R=\operatorname{rad}((t-1)t(t+1)).
+ \tag{2}
+\]
+This is already a positive primitive sum. If \(t-1,t,t+1\) are powerful, \(R\le((t-1)t(t+1))^{1/2}<t^{3/2}\). Thus (1) at \(\delta=1/3\) gives **\(t^2\le B_4\)**. This is the effective version of [Granville’s reduction on p. 996](https://dms.umontreal.ca/~andrew/PDF/polysq3.pdf#page=6). It makes the [existence question](ERDOS_364_PELL_AND_JOINT_DETERMINANT.md) a finite test with an astronomical upper limit. Equation (2) uses spacing one.
+
+For width three in [Erdős #137](ERDOS_137_UNIFORM_SMALL_COEFFICIENT_COUNTS.md), the hypothesis is that the product in (2) is powerful. Any odd prime divides at most one term. When \(t\) is even the terms are pairwise coprime, so all three are powerful. When \(t\) is odd, one even neighbor has 2-adic valuation one and the other has valuation at least two. The middle term and the other even neighbor are powerful, and dividing the valuation-one neighbor by two makes it powerful. These conditions also suffice for the product to be powerful. In both parity cases the product itself gives \(R<t^{3/2}\), so **\(t^2\le B_4\)** here as well. A witness for #364 is a width-three witness for #137 with start \(n=t-2\). The converse for width three requires the odd-center alternative to be excluded, or the particular witness to satisfy individual powerfulness.
+
+## Erdős #137 with growing width
+
+The closest precedent is [Granville, *On the scarcity of powerful binomial coefficients*](sources/granville-powerful-binomial-coefficients-1999.pdf), §3, Proposition 3 and (3), which extracts a three-term window and applies (2). Theorem 1 treats the binomial coefficient with \(3\le k\le M/2\), where \(M\) is the last entry. To transfer a simple prime from \(\binom{M}{k}\) directly to the unnormalized product it must exceed \(k\). Corollary 4(ii) supplies such a prime for all sufficiently large widths, since the product of the simple primes at least \(k\) grows exponentially with \(k\). The argument below quantifies the small-width part for the unnormalized product itself and uses Tao’s width bound for the other part.
+
+Write the block as \(n+1,\dots,n+k\), \(n\ge0\), \(k\ge3\), and assume its product is powerful. For each member \(m=f_m q_m\), let \(f_m\) be the product of the primes with valuation exactly one in \(m\). Then \(q_m\) is powerful and \(f_m\) has support on \(p<k\), since a prime \(p\ge k\) can occur in at most one member. The product over the block satisfies
+\[
+ \log\prod_m f_m
+ \le \sum_{p\le k}(k/p+1)\log p
+ \le k\log k+2\vartheta(k)
+ \le k\log k+8k\log 2 ,
+\]
+where \(\vartheta(k)=\sum_{p\le k}\log p\). For the second inequality use \(\log(k!)\ge\sum_{p\le k}\lfloor k/p\rfloor\log p\). For the last, sum \(\vartheta(2m)-\vartheta(m)\le\log\binom{2m}{m}\le2m\log2\) over dyadic \(m\) up through the least power of two covering \(k\).
+
+Divide the block into \(j=\lfloor k/3\rfloor\) disjoint consecutive triples, discarding at most two final members. Some triple centered at \(t\) has \(f_{t-1}f_tf_{t+1}\le(2^8k)^{k/j}\le 2^{45}k^3\). The last inequality uses \(k/j\le3+2/j\le5\) and \(k\le3j+2\le5^j\), so \(k^{2/j}\le25<2^5\). Since \(\operatorname{rad}(m)\le\sqrt{mf_m}\), (2) gives
+\[
+ R<2^{45/2} k^{3/2} t^{3/2}.
+\]
+If \(k\le n^{1/4}\), use \(k\le t^{1/4}\) and \(\delta=1/32\) in (1). When \(t^2>B_{33}\), the inequality forces \(t^{17/256}<2^{1485/64}\), hence \(t<2^{350}\). In this width range every powerful block therefore satisfies
+\[
+ n\le \max\{2^{350},\lfloor\sqrt{B_{33}}\rfloor\}.                         \tag{3}
+\]
+
+[Tao, arXiv:2603.27990v3, Lemma 3.1](https://arxiv.org/html/2603.27990v3#S3) states \(k<n\) for any powerful block and \(k\le \exp((\log n)^{2/3+o(1)})\) as \(n\to\infty\). Thus there is \(N_0\) such that every candidate with \(n>N_0\) is covered by (3). Assuming (1) and this width input, there are only finitely many pairs \((n,k)\). An explicit all-width search requires a numerical \(N_0\), or a numerical exclusion for the complementary widths from another source, followed by a certificate covering the remaining pairs. The small-width threshold (3) uses only (1) and the displayed elementary estimates.
+
+## Erdős #365 and the Pell periods
+
+For any positive consecutive powerful pair \(n,n+1\), write \(n(n+1)=D v^2\) with \(D\) squarefree. Powerfulness and coprimality imply \(D\mid v\) and \(\operatorname{rad}(n(n+1))\mid v\). Use (1) on \(1+n=n+1\). For \(n+1>B_{1+\lceil1/\delta\rceil}\), it gives
+\[
+ (n+1)^{1/(1+\delta)}\le \operatorname{rad}(n(n+1))
+ \le \sqrt{\frac{n(n+1)}{D}}<\frac{n+1}{\sqrt D}.
+\]
+In particular \(D<(n+1)^{2\delta/(1+\delta)}\). The [exact Pell-period formula](ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md#exact-count-by-pell-periods) counts at most \(O(\log(X+2))\) pairs per kernel for \(n\le X\), since every fundamental positive norm-one unit has \(T\ge2\) when written as \(T+U\sqrt D\). Hence for every fixed \(\delta>0\) the pair count is
+\[
+  N(X)\le B_{1+\lceil1/\delta\rceil}
+          + O\!\left((X+1)^{2\delta/(1+\delta)}\log(X+2)\right).
+\]
+This gives the known \(abc\)-conditional \(X^{o(1)}\) growth (see [Tao, discussion after (1.16)](https://arxiv.org/html/2603.27990v3#S1.SS2)) and makes the restriction on the Pell kernels explicit. The cutoff depends on \(\delta\). This yields an exponential bound with arbitrarily small fixed exponent for the period counting function \(A(Y)\). The polynomial bound for \(A(Y)\) required for the polylogarithmic count and the convergence question for the Pell rates both remain open.
