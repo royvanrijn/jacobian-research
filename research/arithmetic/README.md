@@ -2211,6 +2211,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | No lines or conics through the original fixed-mark Hermite seed | Internal result | proved | [Source](GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md) |
 | Maximal rational three-rank forces bad curve reduction at two | Internal result | proved | [Source](GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md) |
 | A third cubic norm reduces to four explicit rational equations | Internal result | proved | [Source](GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md) |
+| The weak Malle exponents in degrees 9, 18, 36, 27 and 108 from quadratic 3-torsion | Internal result | proved | [Source](QUADRATIC_TORSION_FIELD_COUNTS.md) |
+| Explicit discriminant asymptotics for the cyclotomic resolvent of scalar-inversion bicubic fields | Internal result | proved | [Source](QUADRATIC_TORSION_FIELD_COUNTS.md) |
 
 **Computed obligations:** 239 unresolved; 42 resolved within their exact scope.
 

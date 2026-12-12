@@ -91792,6 +91792,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** SageMath10.9 canonical-checkout internal exact replay passed, together with the refactored HG21 checker and unchanged HG22 checker. The checker derives the Cardano identity, exact K-divisor spans and conjugation, number-field reduction bounds, direct Weil evaluations, complete tangent-direction minor obstruction and coefficient reduction. HG23b's filtration argument and HG23d's general finite-field/good-reduction theorem are written proofs; their computational ingredients and genus-one control are checked. No independent external replay, external review, formal verification, historical priority or global simple exactC3^3 existence is claimed.
 
+### ARITH-UNRESTRICTED-MALLE-QUADRATIC-THREE-TORSION-COUNTS
+
+[The weak Malle exponents in degrees 9, 18, 36, 27 and 108 from quadratic 3-torsion](arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md)
+
+**Exact scope:** Over Q with unrestricted local types, count by absolute discriminant X in the specified actions. Scalar-inversion C3^2 by C2 has N_9(X) asymp X^(1/4) in the affine action and N_18(X) asymp X^(1/9) in the regular action. Regular S3^2 has exponent 1/18, and coordinatewise even-sign C3^3 by C2^2 has exponent 1/12 in its affine action and 1/54 in its regular action, with lower bounds c X^a and upper bounds O_epsilon(X^(a+epsilon)). The upper bounds use Pagano's signed second moment. The lower bounds use fixed-prime ray class quotients. The degree-54 MP7 bound is a separate permutation action and family.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written derivation of the field-count transfers and lower bounds with the scope of Pagano Theorem 1.1 and Corollary 1.2 checked against the pinned source. The upstream proof is imported; no local Lean build or external review of these transfers.
+
+### ARITH-CYCLOTOMIC-RESOLVENT-BICUBIC-DISCRIMINANT-ASYMPTOTICS
+
+[Explicit discriminant asymptotics for the cyclotomic resolvent of scalar-inversion bicubic fields](arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md)
+
+**Exact scope:** For scalar-inversion C3^2 by C2 with quadratic resolvent Q(zeta_3), the degree-nine affine and degree-18 regular counts satisfy N_j(X) ~ C_j X^(1/k_j)(log X)^7 with k_9=6, k_18=12. The Euler products and all local weights at 3 are explicit. The HG19 Jacobian gives the plane spanned by [2],[5], of discriminants 3^10 10^6 and 3^21 10^12 in the two actions. The family is defined arithmetically by the resolvent and permutation group.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Kummer and elementary divisor-sum proofs with exact wild discriminant exponents. PARI/GP verifies the discriminants in both degrees for one Kummer plane in each of the four local cases at 3, including the Jacobian example. Alberts–O’Dorney already supply the existence and order of the asymptotics; the written argument evaluates the constants directly.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
