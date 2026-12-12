@@ -48,8 +48,9 @@ For \(\theta=\arccos r\le .001\), that budget pays for a balanced
 rounding at distance at most \(36\theta\) with perimeter excess at
 most \(50\theta\). The original maximizer has linear regret at most
 \(421000\theta\). For \(\theta\le10^{-48}\) the existing common
-cuts therefore lie on a single component. Cycles, the exterior
-geometry and the sharp junction comparison remain unresolved.
+cuts therefore lie on a single component. The arguments below eliminate
+the cycles there and control the exterior and junction at
+\(\theta\le10^{-90}\).
 These are restrictions on a worst violation, with no change to the
 unrestricted intervals.
 [RR1–RR7](THREE_CELL_RANK_ROUNDING.md) · [Common cuts](THREE_CELL_REGRET_PHASE_CLEARING_AND_CUTS.md)
@@ -117,6 +118,18 @@ turning relative to the reference directions on the first
 half-unit of each arm. It allows backtracking on short pieces,
 an off-center junction and an unpaid tail in FA6. This is
 conditional on the minimum-ratio witness throughout.
+
+The [small-angle ratio exclusion WR1–WR10](THREE_CELL_WORST_RATIO_EXCLUSION.md)
+continues the arms to infinity and absorbs the common shift,
+including unbounded extra interfaces. If there is a failure of
+either value or uniqueness, a nonsimplex minimum of the ratio
+must occur in \(10^{-90}<\theta<\arccos(.899)\). For
+\(0<t\le10^{-90}\), a failure anywhere at angles \(0<u\le t\)
+would force a **strict** value failure at some \(t<u\le2t\).
+Thus a value comparison on that one angular band would suffice
+for unrestricted uniqueness at angles up to \(t\). No such
+comparison at \(t=10^{-90}\) is assumed. The unconditional
+endpoints are unchanged.
 
 ## The .920 checkpoint
 

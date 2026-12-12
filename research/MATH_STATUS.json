@@ -368754,7 +368754,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "147e6403b2ce740918d01c357732c92ec0c21ca232f194a6bae5f4222f40297f",
+            "sha256": "f80eda29c493d561e6299316552f6be99e9bec2a04c967e5feeb272dff35fb9f",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -369371,11 +369371,16 @@
             "path": "plurality-stability/THREE_CELL_WORST_RATIO_ARMS.md",
             "sha256": "88190be4d9b46dd405766a7c43288bbec994b18ce868e682b0b79351446a5f8e",
             "locator": "FA3–FA7 and the exclusion of extra interfaces on the inner half of the growing disk"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_WORST_RATIO_EXCLUSION.md",
+            "sha256": "2a464a556a43eb49a6e605fc0e9a67df4e638ef2e26b153e5e14b4d859fd784e",
+            "locator": "WR1–WR10, continuation to infinity, signed arm balance and propagation to the next angular band"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "At a worst ratio use the automatic arms to absorb the shift and tail in FA6 relative to their actual deformation. Mean-square control in FA7 still permits short turns. At larger angles prove entry to the boundary and degree test or exclude the candidate without a degree count."
+        "next_action": "Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.899). Seek automatic entry to the posterior degree test and control of the signed arm remainder at these angles. A value comparison on (t,2t] for t=10^-90 would also suffice for the upper end by WR10."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -374824,7 +374829,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "147e6403b2ce740918d01c357732c92ec0c21ca232f194a6bae5f4222f40297f",
+            "sha256": "f80eda29c493d561e6299316552f6be99e9bec2a04c967e5feeb272dff35fb9f",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -375441,9 +375446,14 @@
             "path": "plurality-stability/THREE_CELL_WORST_RATIO_ARMS.md",
             "sha256": "88190be4d9b46dd405766a7c43288bbec994b18ce868e682b0b79351446a5f8e",
             "locator": "FA3–FA7 and the exclusion of extra interfaces on the inner half of the growing disk"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_WORST_RATIO_EXCLUSION.md",
+            "sha256": "2a464a556a43eb49a6e605fc0e9a67df4e638ef2e26b153e5e14b4d859fd784e",
+            "locator": "WR1–WR10, continuation to infinity, signed arm balance and propagation to the next angular band"
           }
         ],
-        "next_action": "At a worst ratio use the automatic arms to absorb the shift and tail in FA6 relative to their actual deformation. Mean-square control in FA7 still permits short turns. At larger angles prove entry to the boundary and degree test or exclude the candidate without a degree count."
+        "next_action": "Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.899). Seek automatic entry to the posterior degree test and control of the signed arm remainder at these angles. A value comparison on (t,2t] for t=10^-90 would also suffice for the upper end by WR10."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -392769,6 +392779,29 @@
         "origin": "internal",
         "dependency_coverage": "partial",
         "assessment": "Internal analytic derivation and Arb checks of scalar margins. Run .venv/bin/python -B research/plurality-stability/check_three_cell_worst_ratio_arms.py. The posterior rank input has a separate directed replay. No independent review or formal verification."
+      },
+      {
+        "id": "PIS-THREE-CELL-WORST-RATIO-EXCLUSION",
+        "kind": "claim",
+        "title": "Exclusion of a minimum disagreement ratio at small angles and propagation of strict failures",
+        "scope": "If balanced three-cell PIS or uniqueness fails, a nonsimplex minimum of the disagreement ratio must occur at an angle strictly between 10^-90 and acos(.899). For t<=10^-90, any failure at a positive angle <=t implies strict value failure somewhere in (t,2t]. At a nonsimplex maximizer with S'_r(A)<=S'_r(T) and angle theta<=10^-90, the same partition's advantage more than doubles at twice the angle. No new unconditional interval follows without another comparison.",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_WORST_RATIO_EXCLUSION.md",
+            "sha256": "2a464a556a43eb49a6e605fc0e9a67df4e638ef2e26b153e5e14b4d859fd784e",
+            "locator": "WR1–WR10, continuation to infinity, signed arm balance and propagation to the next angular band"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_worst_ratio_exclusion.py",
+            "sha256": "298d778f13a1fabf955125606b889978b8bc4c3e2dbf3adf00ccf44bd66cda14",
+            "locator": "Internal analytic derivation with scalar margins checked by .venv/bin/python -B research/plurality-stability/check_three_cell_worst_ratio_exclusion.py. Reuses the estimates in the exterior proofs with new guards. Separate directed posterior rank and finite-arm inputs. No formal verification or independent review."
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Internal analytic derivation with scalar margins checked by .venv/bin/python -B research/plurality-stability/check_three_cell_worst_ratio_exclusion.py. Reuses the estimates in the exterior proofs with new guards. Separate directed posterior rank and finite-arm inputs. No formal verification or independent review."
       },
       {
         "id": "PIS-MANY-SAMPLE-FIXED-PARTITION-EROSION-LIMIT",
@@ -620705,6 +620738,28 @@
           "path": "plurality-stability/THREE_CELL_WORST_RATIO_ARMS.md",
           "sha256": "88190be4d9b46dd405766a7c43288bbec994b18ce868e682b0b79351446a5f8e",
           "locator": "FA3–FA7 and the exclusion of extra interfaces on the inner half of the growing disk"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-WORST-RATIO-EXCLUSION",
+        "premises": [
+          "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO",
+          "PIS-THREE-CELL-POSTERIOR-RANK",
+          "PIS-THREE-CELL-WORST-RATIO-ARMS",
+          "PIS-THREE-CELL-NEAR-ONE-EXPLICIT-EXTERIOR-FROM-COARSE-DISTANCE",
+          "PIS-THREE-CELL-EXTERIOR-BINARY-GRAPH-PROPAGATION",
+          "PIS-THREE-CELL-SIGNED-APEX-RIGIDITY",
+          "PIS-THREE-CELL-COMPACT-EXTRAS-APEX",
+          "PIS-THREE-CELL-UNIFORM-ARCLENGTH-STRESS-BALANCE",
+          "PIS-THREE-CELL-COMMON-JUNCTION-QUADRATIC-ARM-COMPARISON"
+        ],
+        "conclusion": "PIS-THREE-CELL-WORST-RATIO-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_WORST_RATIO_EXCLUSION.md",
+          "sha256": "2a464a556a43eb49a6e605fc0e9a67df4e638ef2e26b153e5e14b4d859fd784e",
+          "locator": "WR1–WR10, continuation to infinity, signed arm balance and propagation to the next angular band"
         },
         "dependency_coverage": "partial"
       },
@@ -998573,7 +998628,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "147e6403b2ce740918d01c357732c92ec0c21ca232f194a6bae5f4222f40297f",
+          "sha256": "f80eda29c493d561e6299316552f6be99e9bec2a04c967e5feeb272dff35fb9f",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -998680,7 +998735,8 @@
             "PIS-THREE-CELL-PREDICTOR-MASSES",
             "PIS-THREE-CELL-POSTERIOR-RANK",
             "PIS-THREE-CELL-RELATIVE-MASS-REPAIR",
-            "PIS-THREE-CELL-WORST-RATIO-ARMS"
+            "PIS-THREE-CELL-WORST-RATIO-ARMS",
+            "PIS-THREE-CELL-WORST-RATIO-EXCLUSION"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1003612,6 +1003668,42 @@
           "gaps": [],
           "statements": [],
           "explanation": "Internal analytic derivation and Arb checks of scalar margins. Run .venv/bin/python -B research/plurality-stability/check_three_cell_worst_ratio_arms.py. The posterior rank input has a separate directed replay. No independent review or formal verification."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_WORST_RATIO_EXCLUSION.md",
+          "sha256": "2a464a556a43eb49a6e605fc0e9a67df4e638ef2e26b153e5e14b4d859fd784e",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-WORST-RATIO-EXCLUSION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO",
+            "PIS-THREE-CELL-POSTERIOR-RANK",
+            "PIS-THREE-CELL-WORST-RATIO-ARMS",
+            "PIS-THREE-CELL-NEAR-ONE-EXPLICIT-EXTERIOR-FROM-COARSE-DISTANCE",
+            "PIS-THREE-CELL-EXTERIOR-BINARY-GRAPH-PROPAGATION",
+            "PIS-THREE-CELL-SIGNED-APEX-RIGIDITY",
+            "PIS-THREE-CELL-COMPACT-EXTRAS-APEX",
+            "PIS-THREE-CELL-UNIFORM-ARCLENGTH-STRESS-BALANCE",
+            "PIS-THREE-CELL-COMMON-JUNCTION-QUADRATIC-ARM-COMPARISON"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [],
+          "explanation": "WR1–WR10, continuation to infinity, signed arm balance and propagation to the next angular band"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_worst_ratio_exclusion.py",
+          "sha256": "298d778f13a1fabf955125606b889978b8bc4c3e2dbf3adf00ccf44bd66cda14",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-WORST-RATIO-EXCLUSION"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Internal analytic derivation with scalar margins checked by .venv/bin/python -B research/plurality-stability/check_three_cell_worst_ratio_exclusion.py. Reuses the estimates in the exterior proofs with new guards. Separate directed posterior rank and finite-arm inputs. No formal verification or independent review."
         },
         {
           "path": "plurality-stability/MANY_SAMPLE_GAUSSIAN_EROSION.md",
