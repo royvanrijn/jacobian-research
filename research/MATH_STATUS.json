@@ -49170,7 +49170,8 @@
         "Positive global maximality gives a uniform Gaussian perimeter and an O(N^-1/2) Hermite tail for actual maximizers on compact bands. In four and five cells this yields the finite reflection certificate FR4, whose global comparison is open. Transverse second variation excludes bipartite interface adjacency.",
         "The original four-cell FR4 test passes analytically on [2^-8771,2^-8770]. A degree-one moment comparison with the explicit local radius proves 0<rho<=2^-1655 for four cells. A conical witness defeats the padded degree-one through degree-three test on [1/2,1); an unresolved-band strict comparison remains open.",
         "The balanced three-candidate result reaches the optimum of the folded MAX-2-LIN(3) verifier, giving an approximation hardness factor about 0.79642 with the imported Unique Games theorem.",
-        "For the exact independently aligned-arc objective, local mass-distance and explicit pointwise comparisons hold uniformly on [69/100,17/20], along with two explicit purity cuts on successive bands. The remaining finite-amplitude radial profiles require a separate cover."
+        "For the exact independently aligned-arc objective, local mass-distance and explicit pointwise comparisons hold uniformly on [69/100,17/20], along with two explicit purity cuts on successive bands. The remaining finite-amplitude radial profiles require a separate cover.",
+        "In the fixed-dimension joint limit (1-rho) log m -> r^2/2>0, many-sample Gaussian agreement has the attained optimum of the radius-r erosion problem. The simplex is strictly suboptimal at every r>0, while near-optimal partitions approach its orbit as r decreases to zero. At large r the two extreme Gaussian halfspaces give the leading value uniformly in dimension. The exact positive-radius optimizer remains open."
       ],
       "gap_ids": [
         "MOMENTS-SAFETY-PURITY",
@@ -49265,7 +49266,8 @@
         "GAP-PIS-MANY-SAMPLE-SHARP-PERTURBATION",
         "GAP-PIS-MANY-SAMPLE-PERTURBATION-LIMITS",
         "GAP-PIS-MANY-SAMPLE-CONVEX-CONDITIONING",
-        "GAP-PIS-MANY-SAMPLE-EVEN-SLAB-IMPROVEMENT"
+        "GAP-PIS-MANY-SAMPLE-EVEN-SLAB-IMPROVEMENT",
+        "GAP-PIS-MANY-SAMPLE-POSITIVE-RADIUS-EROSION-OPTIMIZER"
       ],
       "scope_note": " Any specified compact semisimple G/Q and positive-dimensional Qtorus S; full H normalizingS. Marker t^dimS is least unsafe, not all larger markers classified. Native all-char0 pair versus formally-real individual factors; no arbitrary old-phase descent or worldwide-priority assertion. Actual compactQ G/H with positive-dimensionalh and xQ in hperp Lie-free. One-point zero-submersion versus globalregularzero distinct; no generalleast=e, allH classification or complex-priority claim. NativeQ/allchar0 pair and formallyreal factors separately scoped. Actual E=Qsqrt(-d),positive rationalq and chosenrationalP; no allAIform classification. Purea>=3 families have leastunsafe2 and exacteveryorder ranges. Nativeallchar0 versusformalreal factors; complexunit/geometricstrength already has known-pair antecedents.Principal-face route has no CDKW or normal-delta premise. Exact input existence iff nonideal is distinct from product-failure classification. Only stated actual rational models and their scalar extensions are covered.Exact ALG cell/action input and native moment access are assumptions for finite reconstruction; additional positive-strata hypotheses gate finite amplification. No automatic computation or nonsymmetric-measure coefficient claim. UnsafeIFFell>=2;EVERYorderseedIFF2..a,modifiedIFF2..a+1 for a>=D,notasharpgeneralDpuritycutoff. Nativeallchar0pair versusformallyrealindividualMathieufactors; honestnonsphericitybounds. ScalarcoefficientsinKonly,notO(X). EventualsafetyIFFsupport<=1;initialcancellationspreventaneveryordernonmonomialclassification. Existingall-nconstructionandsourcepinsunchanged.Promises and finite Hopf/matrix input format are explicit. Raw original PS remains guarded source/resource evidence outside document-inventory suffixes, with no coverage entry. No first-DH-algorithm or converse classification is claimed. Specificone-variableGaussian+CTansatzwithrealamplifier; noarbitrarycomplexf, fullGaussianMathieuclassificationorJacobianresolution. DLMFcontextonly,allneededidentitieslocallyderived.The sharp boundary requires at least one Laurent variable. Formal-real positivity concerns the separate Gaussian factor only. Structured Gaussian classification keeps fixed degree in EACH constrained circular pair and the full rotational weights; no arbitrary ternary/higher or r=0 arbitrary-field classification.Affine criterion allows Laurent rank zero and variance cancellation. The degree boundary requires positive Laurent rank; degree-bounded phase classes are not algebras, and no rank-zero all-field arbitrary-degree boundary or minimal ordinary total degree is asserted. DG8 gives the optimal first-moment norm-and-closure coefficient near balanced circular profiles and repairs one explicit profile at3/5, but certifies failure of its separated upper-bound criterion at7/10. The all-positive-correlation target remains open; DG10 now gives the direct lower interval through11/25. DG9 retains the exact arc interaction with a globally valid mass-dependent secant penalty. It proves the explicit restricted profile comparison at9/10, but its sufficient all-profile criterion fails at99/100 for the different bounded six-exponential profile. The all-positive-correlation target remains open. DG10 proves every balanced competitor for0<rho<=11/25 by a complete directed isolated-eigenvalue certificate; the intermediate gap before the separate qualitative near-one interval remains unresolved. The adopted ST1-ST6 proof gives a qualitatively longer direct interval strictly beyond the first scalar obstruction rho_s in(11/25,1/2); no new numerical cutoff or all-rho closure is asserted. FA1-FA7 and DG17 now give the explicit all-partition direct cutoff221/500=.442 by finite-amplitude radial/angular domination. This is global in partition distance and uses no continuation. The all-positive-correlation target remains open. GAC7 now improves the all-amplitude angular bound by preserving common moments across radii; its sharp three-type boundary loss is invisible to pairwise optimization. GAC13 gives a global finite-angular-order error uniform over all profiles on compact correlation ranges, but the coupled radial sign remains open. TME1-TME11 sharpen the first/second-harmonic tradeoff to its optimal constant, add a global shared second-mode loss, and certify the explicit radial family at3/5 for all centered unit label directions and|epsilon|<=1/40. TME6 excludes exact shared first moments as a repair for the DG39 witness. These statements do not close all positive correlations. DG20 now adopts the stronger current unrestricted all-mass scalar interval through53/100 from GH1-GH10. Earlier221/500 and finite-amplitude endpoints retain their original scopes; no all-rho closure is inferred."
     },
@@ -392767,6 +392769,118 @@
         "origin": "internal",
         "dependency_coverage": "partial",
         "assessment": "Internal analytic derivation and Arb checks of scalar margins. Run .venv/bin/python -B research/plurality-stability/check_three_cell_worst_ratio_arms.py. The posterior rank input has a separate directed replay. No independent review or formal verification."
+      },
+      {
+        "id": "PIS-MANY-SAMPLE-FIXED-PARTITION-EROSION-LIMIT",
+        "kind": "claim",
+        "title": "Many Gaussian observations at small noise select eroded cell interiors",
+        "scope": "For fixed finite d, a fixed finite measurable Gaussian partition with all cell masses in (0,1), and m_n tending to infinity with (1-rho_n) log(m_n) tending to r^2/2>0, the Gaussian m_n-copy agreement probability at correlation rho_n tends to the sum of the Gaussian masses of the essential radius-r interiors. The limit holds separately for each cell.",
+        "topic": "moments",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/MANY_SAMPLE_GAUSSIAN_EROSION.md",
+            "sha256": "f994d944e9e08593846514247a756ae75b28e79c72966599921c2f32b0f41cb7",
+            "locator": "A1, Gaussian displacement estimate (1) and null positive distance levels"
+          }
+        ]
+      },
+      {
+        "id": "PIS-MANY-SAMPLE-OPTIMAL-EROSION-LIMIT",
+        "kind": "claim",
+        "title": "The optimal joint-limit agreement is an attained erosion maximum",
+        "scope": "For positive prescribed masses summing to one in any fixed finite dimension and any sequence as in A1, the supremum of Gaussian m_n-copy agreement converges to the attained maximum eroded mass V_d(r). Equivalently maximize the sum of masses of closed cores at pairwise distance at least 2r and with open radius-r neighbourhood masses bounded by the prescribed cell masses. The ambient dimension is fixed, including for moving competitors.",
+        "topic": "moments",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "PIS-MANY-SAMPLE-POSITIVE-RADIUS-SIMPLEX-OBSTRUCTION",
+        "kind": "claim",
+        "title": "Common translation of simplex cores strictly improves every positive erosion radius",
+        "scope": "For any k>=3, fixed d>=k-1, and r>0, some balanced measurable Gaussian partition has strictly greater eroded mass than the centered regular-simplex partition. The construction translates the closed cores together in the active space and completes their disjoint open r-neighbourhoods to equal masses.",
+        "topic": "moments",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/MANY_SAMPLE_GAUSSIAN_EROSION.md",
+            "sha256": "f994d944e9e08593846514247a756ae75b28e79c72966599921c2f32b0f41cb7",
+            "locator": "A3, slack in the rounded neighbourhoods and positive Hessian trace"
+          }
+        ]
+      },
+      {
+        "id": "PIS-MANY-SAMPLE-JOINT-LIMIT-SIMPLEX-OBSTRUCTION",
+        "kind": "claim",
+        "title": "The simplex loses many-sample agreement at every positive joint small-noise scale",
+        "scope": "For fixed k>=3, d>=k-1 and r>0, there is a fixed balanced partition that beats the regular simplex for all sufficiently late terms of every sequence m_n tending to infinity with (1-rho_n) log(m_n) tending to r^2/2. The competitor can depend on r, k and d.",
+        "topic": "moments",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "EXT-PIS-MILMAN-NEEMAN-PERIMETER-MINIMUM-AND-UNIQUENESS",
+        "kind": "source",
+        "title": "Gaussian perimeter minimum and uniqueness in the simplex range",
+        "scope": "Milman–Neeman, Theorems 1.1 and 1.2: for every 2<=k<=d+1 and positive prescribed masses in finite standard Gaussian dimension d, a simplicial cluster minimizes ordinary Gaussian cluster perimeter, and every minimizer is simplicial modulo null sets. In the application balanced masses force the centered active simplex, as checked in A4.",
+        "topic": "moments",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "plurality-stability/MANY_SAMPLE_GAUSSIAN_EROSION.md",
+            "sha256": "f994d944e9e08593846514247a756ae75b28e79c72966599921c2f32b0f41cb7",
+            "locator": "A4, Theorems 1.1 and 1.2 and verification of the prescribed-mass application"
+          }
+        ]
+      },
+      {
+        "id": "PIS-MANY-SAMPLE-SMALL-EROSION-PERIMETER-LOCALIZATION",
+        "kind": "claim",
+        "title": "Small-radius agreement erosion localizes to the Gaussian perimeter simplex",
+        "scope": "For fixed k>=3 and d>=k-1, let V_d(r) be the maximal total Gaussian mass of the radius-r essential interiors among balanced partitions. As r decreases to zero, (1-V_d(r))/(2r) tends to the Gaussian cluster perimeter of the regular simplex, defined by the half-sum of cell perimeters. Any moving partitions within o(r) of optimal eroded mass converge in Gaussian-measure distance to the simplex orbit.",
+        "topic": "moments",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "PIS-MANY-SAMPLE-LARGE-EROSION-TWO-HALFSPACE-BOUND",
+        "kind": "claim",
+        "title": "Large-radius agreement erosion has the sharp two-halfspace leading term",
+        "scope": "For fixed k>=3, every d>=1 and r>0, 2 barPhi(h+r) <= V_d(r) <= 2 barPhi(h+r)+(k-2)exp(-2r^2/3), with h=Phi^{-1}(1-1/k) and V_d(r) the maximal balanced eroded mass. In particular V_d(r)/(2 barPhi(h+r)) tends to one as r tends to infinity uniformly in d.",
+        "topic": "moments",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "GAP-PIS-MANY-SAMPLE-POSITIVE-RADIUS-EROSION-OPTIMIZER",
+        "kind": "gap",
+        "title": "Identify the three-cell Gaussian erosion optimizer at positive radius",
+        "scope": "For balanced three-cell measurable Gaussian partitions in the plane, determine V_2(r) and the maximizing partitions at each fixed r>0. The regular simplex is strictly suboptimal at every positive radius, and the small- and large-radius leading values are known.",
+        "topic": "moments",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "sources": [
+          {
+            "path": "plurality-stability/MANY_SAMPLE_GAUSSIAN_EROSION.md",
+            "sha256": "f994d944e9e08593846514247a756ae75b28e79c72966599921c2f32b0f41cb7",
+            "locator": "A2, separated-core optimization, and A3–A5, exact obstruction and endpoint laws"
+          }
+        ],
+        "next_action": "Characterize the maximizing 2r-separated planar cores under the three Gaussian neighbourhood quotas. Determine whether the two quantile-slab tails attain the exact maximum at any finite radius."
       }
     ],
     "implications": [
@@ -620593,6 +620707,67 @@
           "locator": "FA3–FA7 and the exclusion of extra interfaces on the inner half of the growing disk"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-MANY-SAMPLE-OPTIMAL-EROSION-LIMIT",
+        "premises": [
+          "PIS-MANY-SAMPLE-FIXED-PARTITION-EROSION-LIMIT"
+        ],
+        "conclusion": "PIS-MANY-SAMPLE-OPTIMAL-EROSION-LIMIT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/MANY_SAMPLE_GAUSSIAN_EROSION.md",
+          "sha256": "f994d944e9e08593846514247a756ae75b28e79c72966599921c2f32b0f41cb7",
+          "locator": "A2, weak-* support extraction, disjoint ball neighbourhoods and balanced completion"
+        }
+      },
+      {
+        "id": "DERIVE-PIS-MANY-SAMPLE-JOINT-LIMIT-SIMPLEX-OBSTRUCTION",
+        "premises": [
+          "PIS-MANY-SAMPLE-FIXED-PARTITION-EROSION-LIMIT",
+          "PIS-MANY-SAMPLE-POSITIVE-RADIUS-SIMPLEX-OBSTRUCTION"
+        ],
+        "conclusion": "PIS-MANY-SAMPLE-JOINT-LIMIT-SIMPLEX-OBSTRUCTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/MANY_SAMPLE_GAUSSIAN_EROSION.md",
+          "sha256": "f994d944e9e08593846514247a756ae75b28e79c72966599921c2f32b0f41cb7",
+          "locator": "A3, final paragraph, strict margin and fixed-partition limits"
+        }
+      },
+      {
+        "id": "DERIVE-PIS-MANY-SAMPLE-SMALL-EROSION-PERIMETER-LOCALIZATION",
+        "premises": [
+          "PIS-MANY-SAMPLE-OPTIMAL-EROSION-LIMIT",
+          "EXT-PIS-MILMAN-NEEMAN-PERIMETER-MINIMUM-AND-UNIQUENESS"
+        ],
+        "conclusion": "PIS-MANY-SAMPLE-SMALL-EROSION-PERIMETER-LOCALIZATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/MANY_SAMPLE_GAUSSIAN_EROSION.md",
+          "sha256": "f994d944e9e08593846514247a756ae75b28e79c72966599921c2f32b0f41cb7",
+          "locator": "A4, truncated-distance BV bound, simplex recovery and equal-volume rigidity"
+        }
+      },
+      {
+        "id": "DERIVE-PIS-MANY-SAMPLE-LARGE-EROSION-TWO-HALFSPACE-BOUND",
+        "premises": [
+          "PIS-MANY-SAMPLE-OPTIMAL-EROSION-LIMIT",
+          "PIS-MANY-SAMPLE-FIXED-PARTITION-EROSION-LIMIT",
+          "EXT-PIS-ISAKSSON-MOSSEL-EXCHANGEABLE-GAUSSIANS",
+          "EXT-PIS-PREKOPA-THREE-FUNCTION-INEQUALITY"
+        ],
+        "conclusion": "PIS-MANY-SAMPLE-LARGE-EROSION-TWO-HALFSPACE-BOUND",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/MANY_SAMPLE_GAUSSIAN_EROSION.md",
+          "sha256": "f994d944e9e08593846514247a756ae75b28e79c72966599921c2f32b0f41cb7",
+          "locator": "A5, halfspace cell bound, three separated cores and quantile slab lower bound"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -684491,6 +684666,15 @@
               "locator": "Gaussian and voting consequences",
               "role": "application_unverified",
               "application_locator": "Theorem 1.10"
+            },
+            {
+              "path": "plurality-stability/MANY_SAMPLE_GAUSSIAN_EROSION.md",
+              "locator": "A5, Theorem 1.2 with m equicorrelated observations tested in the same mass-1/k cell",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-ISAKSSON-MOSSEL-EXCHANGEABLE-GAUSSIANS",
+                "PIS-MANY-SAMPLE-LARGE-EROSION-TWO-HALFSPACE-BOUND"
+              ]
             }
           ],
           "verification": "source_read",
@@ -706838,6 +707022,15 @@
               "locator": "Conditional perimeter and an actual-maximizer constraint",
               "role": "context",
               "application_locator": "Gaussian multi-bubble theorem"
+            },
+            {
+              "path": "plurality-stability/MANY_SAMPLE_GAUSSIAN_EROSION.md",
+              "locator": "A4, Theorems 1.1 and 1.2 applied to the balanced finite-perimeter limit",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-MILMAN-NEEMAN-PERIMETER-MINIMUM-AND-UNIQUENESS",
+                "PIS-MANY-SAMPLE-SMALL-EROSION-PERIMETER-LOCALIZATION"
+              ]
             }
           ]
         },
@@ -711617,6 +711810,15 @@
                 "PIS-PAPER-MANY-SAMPLE-SEPARATION"
               ],
               "application_locator": "Theorem 3 applied with equal weights to the three restricted Gaussian densities."
+            },
+            {
+              "path": "plurality-stability/MANY_SAMPLE_GAUSSIAN_EROSION.md",
+              "locator": "A5, Theorem 3 and formula (MS7) for three pairwise separated eroded cells",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-PREKOPA-THREE-FUNCTION-INEQUALITY",
+                "PIS-MANY-SAMPLE-LARGE-EROSION-TWO-HALFSPACE-BOUND"
+              ]
             }
           ]
         },
@@ -1003410,6 +1003612,61 @@
           "gaps": [],
           "statements": [],
           "explanation": "Internal analytic derivation and Arb checks of scalar margins. Run .venv/bin/python -B research/plurality-stability/check_three_cell_worst_ratio_arms.py. The posterior rank input has a separate directed replay. No independent review or formal verification."
+        },
+        {
+          "path": "plurality-stability/MANY_SAMPLE_GAUSSIAN_EROSION.md",
+          "sha256": "f994d944e9e08593846514247a756ae75b28e79c72966599921c2f32b0f41cb7",
+          "role": "proof",
+          "claims": [
+            "PIS-MANY-SAMPLE-FIXED-PARTITION-EROSION-LIMIT",
+            "PIS-MANY-SAMPLE-OPTIMAL-EROSION-LIMIT",
+            "PIS-MANY-SAMPLE-POSITIVE-RADIUS-SIMPLEX-OBSTRUCTION",
+            "PIS-MANY-SAMPLE-JOINT-LIMIT-SIMPLEX-OBSTRUCTION",
+            "PIS-MANY-SAMPLE-SMALL-EROSION-PERIMETER-LOCALIZATION",
+            "PIS-MANY-SAMPLE-LARGE-EROSION-TWO-HALFSPACE-BOUND"
+          ],
+          "dependencies": [
+            "EXT-PIS-MILMAN-NEEMAN-PERIMETER-MINIMUM-AND-UNIQUENESS",
+            "EXT-PIS-ISAKSSON-MOSSEL-EXCHANGEABLE-GAUSSIANS",
+            "EXT-PIS-PREKOPA-THREE-FUNCTION-INEQUALITY"
+          ],
+          "gaps": [
+            "GAP-PIS-MANY-SAMPLE-POSITIVE-RADIUS-EROSION-OPTIMIZER"
+          ],
+          "statements": [
+            {
+              "locator": "A1, essential erosion limit",
+              "nodes": [
+                "PIS-MANY-SAMPLE-FIXED-PARTITION-EROSION-LIMIT"
+              ]
+            },
+            {
+              "locator": "A2, moving partitions and attainment",
+              "nodes": [
+                "PIS-MANY-SAMPLE-OPTIMAL-EROSION-LIMIT"
+              ]
+            },
+            {
+              "locator": "A3, translated simplex cores",
+              "nodes": [
+                "PIS-MANY-SAMPLE-POSITIVE-RADIUS-SIMPLEX-OBSTRUCTION",
+                "PIS-MANY-SAMPLE-JOINT-LIMIT-SIMPLEX-OBSTRUCTION"
+              ]
+            },
+            {
+              "locator": "A4, small erosion and perimeter localization",
+              "nodes": [
+                "PIS-MANY-SAMPLE-SMALL-EROSION-PERIMETER-LOCALIZATION"
+              ]
+            },
+            {
+              "locator": "A5, two-halfspace bound",
+              "nodes": [
+                "PIS-MANY-SAMPLE-LARGE-EROSION-TWO-HALFSPACE-BOUND"
+              ]
+            }
+          ],
+          "explanation": "Joint small-noise and growing-sample agreement limit, balance repair for separated cores and the analytic small- and large-radius comparisons."
         }
       ]
     },
