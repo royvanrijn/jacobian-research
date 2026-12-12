@@ -106,6 +106,18 @@ excludes all other components in each triangle. Arm geometry,
 exterior continuation and entry to the degree test at the
 other rates require further estimates.
 
+The [relative mass repair and finite-arm comparison FA1–FA7](THREE_CELL_WORST_RATIO_ARMS.md)
+give a second boundary proof. At a worst witness with
+\(\theta\le10^{-24}\), the unique regular junction lies within
+\(8000\theta^{1/3}\) of zero and the three fixed tags reach
+radius \(M=\sqrt{2\log(10^{-22}/\theta)}\). For
+\(\theta\le10^{-30}\), no extra interface meets \(B_{M/2}\)
+outside the selected arms. The bound controls mean-square
+turning relative to the reference directions on the first
+half-unit of each arm. It allows backtracking on short pieces,
+an off-center junction and an unpaid tail in FA6. This is
+conditional on the minimum-ratio witness throughout.
+
 ## The .920 checkpoint
 
 Dimension reduction applies to the actual maximizers. Use the same

@@ -368737,7 +368737,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "8439883a89edee36ef07ac23ee4565efab8b3721dc9e3883e3de1956cb939ce6",
+            "sha256": "147e6403b2ce740918d01c357732c92ec0c21ca232f194a6bae5f4222f40297f",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -369349,11 +369349,16 @@
             "path": "plurality-stability/THREE_CELL_PREDICTOR_MASSES.md",
             "sha256": "f9fa861b2a7464951ec99ba2ca867681f997b506c7e58df43b6443816d54d12f",
             "locator": "PM8–PM12 and the single-junction corollary, including all smoothing widths and three tagged arms inside the two LR2 triangles"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_WORST_RATIO_ARMS.md",
+            "sha256": "88190be4d9b46dd405766a7c43288bbec994b18ce868e682b0b79351446a5f8e",
+            "locator": "FA3–FA7 and the exclusion of extra interfaces on the inner half of the growing disk"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Use the unique junction and finite fixed-tag arcs at theta<=10^-48 to bound the offsets, slopes and exterior deviations of a worst-ratio candidate. For the other angles derive boundary avoidance and winding for the actual adjusted scores or exclude the candidate without a degree count."
+        "next_action": "At a worst ratio use the automatic arms to absorb the shift and tail in FA6 relative to their actual deformation. Mean-square control in FA7 still permits short turns. At larger angles prove entry to the boundary and degree test or exclude the candidate without a degree count."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -374802,7 +374807,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "8439883a89edee36ef07ac23ee4565efab8b3721dc9e3883e3de1956cb939ce6",
+            "sha256": "147e6403b2ce740918d01c357732c92ec0c21ca232f194a6bae5f4222f40297f",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -375414,9 +375419,14 @@
             "path": "plurality-stability/THREE_CELL_PREDICTOR_MASSES.md",
             "sha256": "f9fa861b2a7464951ec99ba2ca867681f997b506c7e58df43b6443816d54d12f",
             "locator": "PM8–PM12 and the single-junction corollary, including all smoothing widths and three tagged arms inside the two LR2 triangles"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_WORST_RATIO_ARMS.md",
+            "sha256": "88190be4d9b46dd405766a7c43288bbec994b18ce868e682b0b79351446a5f8e",
+            "locator": "FA3–FA7 and the exclusion of extra interfaces on the inner half of the growing disk"
           }
         ],
-        "next_action": "Use the unique junction and finite fixed-tag arcs at theta<=10^-48 to bound the offsets, slopes and exterior deviations of a worst-ratio candidate. For the other angles derive boundary avoidance and winding for the actual adjusted scores or exclude the candidate without a degree count."
+        "next_action": "At a worst ratio use the automatic arms to absorb the shift and tail in FA6 relative to their actual deformation. Mean-square control in FA7 still permits short turns. At larger angles prove entry to the boundary and degree test or exclude the candidate without a degree count."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -392260,6 +392270,52 @@
         "origin": "internal",
         "dependency_coverage": "partial",
         "assessment": "Internal directed verification with python-flint. Replay check_three_cell_posterior_rank.py with the supplied integer prices, trees and dyadic rays. All 121 PM7 and 243 PM12 leaves passed. No independent review or formal verification."
+      },
+      {
+        "id": "PIS-THREE-CELL-RELATIVE-MASS-REPAIR",
+        "kind": "claim",
+        "title": "Relative noise repair depends on quota errors alone",
+        "scope": "At angle theta<=.001, a balanced planar maximizer and any ordinary three-partition with quota vector at total variation D<=.003 from balance satisfy N_A<=exp(200D)N_B. No initial proximity of the assignments is required. Under (R) the physical density bound FA2 holds at every winner with e(1+|x|)<=10^-6, through radius 10^-4/(1+|x|).",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_WORST_RATIO_ARMS.md",
+            "sha256": "88190be4d9b46dd405766a7c43288bbec994b18ce868e682b0b79351446a5f8e",
+            "locator": "FA1–FA2, density repair of the noise cut and a local volume lower bound"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_worst_ratio_arms.py",
+            "sha256": "f132f776b3a49df77ea7244539f5e998ef568d5e17e41b43260ac6c294ff4457",
+            "locator": "Internal analytic derivation and Arb checks of scalar margins. Run .venv/bin/python -B research/plurality-stability/check_three_cell_worst_ratio_arms.py. The posterior rank input has a separate directed replay. No independent review or formal verification."
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Internal analytic derivation and Arb checks of scalar margins. Run .venv/bin/python -B research/plurality-stability/check_three_cell_worst_ratio_arms.py. The posterior rank input has a separate directed replay. No independent review or formal verification."
+      },
+      {
+        "id": "PIS-THREE-CELL-WORST-RATIO-ARMS",
+        "kind": "claim",
+        "title": "Automatic finite tagged arms and a joint surface bound at a worst disagreement ratio",
+        "scope": "At the single RR8 witness, if theta<=10^-24 then B_M with M=sqrt(2 log(10^-22/theta)) contains a unique regular adjusted triple within 8000 theta^(1/3) of zero. Three fixed-tag arms reach the circle. FA5 bounds the shortfall of the ratio, arclength excess and remaining interactions jointly. If theta<=10^-30 the selected three pieces exhaust the essential interface in the open disk B_(M/2). This allows off-center geometry, folds and exterior deviations. The conclusion is conditional on RR8, with no extension of unrestricted optimality.",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_WORST_RATIO_ARMS.md",
+            "sha256": "88190be4d9b46dd405766a7c43288bbec994b18ce868e682b0b79351446a5f8e",
+            "locator": "FA3–FA7 and the exclusion of extra interfaces on the inner half of the growing disk"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_worst_ratio_arms.py",
+            "sha256": "f132f776b3a49df77ea7244539f5e998ef568d5e17e41b43260ac6c294ff4457",
+            "locator": "Internal analytic derivation and Arb checks of scalar margins. Run .venv/bin/python -B research/plurality-stability/check_three_cell_worst_ratio_arms.py. The posterior rank input has a separate directed replay. No independent review or formal verification."
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Internal analytic derivation and Arb checks of scalar margins. Run .venv/bin/python -B research/plurality-stability/check_three_cell_worst_ratio_arms.py. The posterior rank input has a separate directed replay. No independent review or formal verification."
       }
     ],
     "implications": [
@@ -619945,6 +620001,44 @@
           "path": "plurality-stability/THREE_CELL_PREDICTOR_MASSES.md",
           "sha256": "f9fa861b2a7464951ec99ba2ca867681f997b506c7e58df43b6443816d54d12f",
           "locator": "PM8–PM12 and the single-junction corollary, including all smoothing widths and three tagged arms inside the two LR2 triangles"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-RELATIVE-MASS-REPAIR",
+        "premises": [
+          "PIS-THREE-CELL-RANK-ROUNDING",
+          "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO",
+          "PIS-THREE-CELL-NEAR-ONE-DISK-DENSITY-AND-PACKING",
+          "PIS-THREE-CELL-NEAR-ONE-LARGE-WINDOW-PHASE-DENSITY"
+        ],
+        "conclusion": "PIS-THREE-CELL-RELATIVE-MASS-REPAIR",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_WORST_RATIO_ARMS.md",
+          "sha256": "88190be4d9b46dd405766a7c43288bbec994b18ce868e682b0b79351446a5f8e",
+          "locator": "FA1–FA2, density repair of the noise cut and a local volume lower bound"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-WORST-RATIO-ARMS",
+        "premises": [
+          "PIS-THREE-CELL-RELATIVE-MASS-REPAIR",
+          "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO",
+          "PIS-THREE-CELL-POSTERIOR-RANK",
+          "PIS-THREE-CELL-CURVATURE-BINARY-LOOP-EXCLUSION",
+          "PIS-THREE-CELL-FINITE-TAGGED-ARM-SCORE-ENTRY",
+          "PIS-THREE-CELL-ORIGIN-ARM-DERIVATIVE-LOWER-BOUND",
+          "PIS-THREE-CELL-COMMON-JUNCTION-QUADRATIC-ARM-COMPARISON",
+          "PIS-THREE-CELL-OFF-CENTER-ARM-MOMENT-RIGHT-TIE-EXCLUSION"
+        ],
+        "conclusion": "PIS-THREE-CELL-WORST-RATIO-ARMS",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_WORST_RATIO_ARMS.md",
+          "sha256": "88190be4d9b46dd405766a7c43288bbec994b18ce868e682b0b79351446a5f8e",
+          "locator": "FA3–FA7 and the exclusion of extra interfaces on the inner half of the growing disk"
         },
         "dependency_coverage": "partial"
       }
@@ -997593,7 +997687,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "8439883a89edee36ef07ac23ee4565efab8b3721dc9e3883e3de1956cb939ce6",
+          "sha256": "147e6403b2ce740918d01c357732c92ec0c21ca232f194a6bae5f4222f40297f",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -997698,7 +997792,9 @@
             "PIS-THREE-CELL-SHARP-ROUNDING-OBSTRUCTION",
             "PIS-THREE-CELL-BALANCED-CENTERS",
             "PIS-THREE-CELL-PREDICTOR-MASSES",
-            "PIS-THREE-CELL-POSTERIOR-RANK"
+            "PIS-THREE-CELL-POSTERIOR-RANK",
+            "PIS-THREE-CELL-RELATIVE-MASS-REPAIR",
+            "PIS-THREE-CELL-WORST-RATIO-ARMS"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1002456,6 +1002552,45 @@
           "gaps": [],
           "statements": [],
           "explanation": "Integer support prices, both closed binary subdivisions and all leaf multipliers"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_WORST_RATIO_ARMS.md",
+          "sha256": "88190be4d9b46dd405766a7c43288bbec994b18ce868e682b0b79351446a5f8e",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-RELATIVE-MASS-REPAIR",
+            "PIS-THREE-CELL-WORST-RATIO-ARMS"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-RANK-ROUNDING",
+            "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO",
+            "PIS-THREE-CELL-NEAR-ONE-DISK-DENSITY-AND-PACKING",
+            "PIS-THREE-CELL-NEAR-ONE-LARGE-WINDOW-PHASE-DENSITY",
+            "PIS-THREE-CELL-POSTERIOR-RANK",
+            "PIS-THREE-CELL-CURVATURE-BINARY-LOOP-EXCLUSION",
+            "PIS-THREE-CELL-FINITE-TAGGED-ARM-SCORE-ENTRY",
+            "PIS-THREE-CELL-ORIGIN-ARM-DERIVATIVE-LOWER-BOUND",
+            "PIS-THREE-CELL-COMMON-JUNCTION-QUADRATIC-ARM-COMPARISON",
+            "PIS-THREE-CELL-OFF-CENTER-ARM-MOMENT-RIGHT-TIE-EXCLUSION"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [],
+          "explanation": "FA1–FA2, density repair of the noise cut and a local volume lower bound. FA3–FA7 and the exclusion of extra interfaces on the inner half of the growing disk"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_worst_ratio_arms.py",
+          "sha256": "f132f776b3a49df77ea7244539f5e998ef568d5e17e41b43260ac6c294ff4457",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-RELATIVE-MASS-REPAIR",
+            "PIS-THREE-CELL-WORST-RATIO-ARMS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Internal analytic derivation and Arb checks of scalar margins. Run .venv/bin/python -B research/plurality-stability/check_three_cell_worst_ratio_arms.py. The posterior rank input has a separate directed replay. No independent review or formal verification."
         }
       ]
     },
