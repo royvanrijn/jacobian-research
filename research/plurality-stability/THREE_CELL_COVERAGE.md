@@ -163,7 +163,7 @@ A shifted junction precludes reserving a fixed positive fraction
 of the binary deficits uniformly as the correlation tends to one
 for arbitrary partitions in these frames.
 
-The [moving binary comparison SW1–SW10](THREE_CELL_MOVING_BINARY_COMPARISON.md)
+The [moving binary comparison SW1–SW15](THREE_CELL_MOVING_BINARY_COMPARISON.md)
 pays for translating the common reference by matching swept masses
 in one rotation. On \([.899,1)\) it absorbs all interactions
 internal to the outgoing cones \(s\ge15h,\ |u|\le s/2\),
@@ -172,9 +172,27 @@ The transfers there may be fragmented. Under (SW1) and
 \(|p|\le1/2\), the stated inner weighted area condition with
 confinement gives strict comparison, including the moving
 junction example of (BR6) at sufficiently small noise.
+For \(|p|\le.1\), (SW11)–(SW15) permit all three labels
+in those exterior cones, by coherently recoloring each spectator
+set and paying for the three resulting binary mass changes.
+On \(8h\le s<15h\), incident changes still enter the inner
+integral but spectator changes already provide a reserve.
 Without confinement, (SW9) retains every term involving
 the remaining changes. Automatic control of this signed
 remainder for arbitrary worst witnesses is open.
+
+The [internal cut inequality ILC1–ILC8](THREE_CELL_INTERNAL_CUT.md)
+applies to actual balanced maximizers for **all** \(0<r<1\).
+Every subset occupying at most half a cell sends more than
+\(1/54\) of its escaping probability to the same cell, for
+positive subset mass. In the active plane each label support
+is connected after enlargement by radii \(5h/2+h^2|x|\).
+On \([.899,1)\) the spectator material in (SW11) must send
+more than \(1/400\) of its escape probability to exceptions
+of its own label, if it has positive mass. These conclusions
+still permit closely spaced components. (ILC8) bounds the
+relative disagreement cost of arbitrary mass changes by
+a sharp multiple of total variation from balance.
 
 ## The .920 checkpoint
 

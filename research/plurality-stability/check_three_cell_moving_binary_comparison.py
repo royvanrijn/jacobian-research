@@ -1,4 +1,4 @@
-"""Directed scalar checks for SW2, SW4 and SW6--SW10. Optional numerical SW3 test."""
+"""Directed scalar checks for SW2, SW4 and SW6--SW15. Optional numerical SW3 test."""
 
 import argparse
 
@@ -58,7 +58,34 @@ def verify():
     assert tail < a("1e-11")
     assert 3*a(3)*a(3).sqrt()*pi.sqrt()/(4*60**2) < one/500
     assert a(".027")-a(".012")-a(6)/500 > 0
-    print("SW2, SW4, SW6--SW10 scalar checks passed")
+    # Recoloring and pricing in one frame.
+    assert h*a(".1")/(1+r) < a(".025")
+    assert 8*r-a(".025") > a("7.16")
+    assert (6*(a("7.16")-1)-18).exp() > 10**8
+    half = (one/2).atan()/(2*pi)
+    for mass, cap in ((half, ".101"), (2*half, ".184")):
+        assert mass+(mass*(1-mass)*(a(".01").exp()-1)).sqrt() < a(cap)
+
+    def cdf(t):
+        return (one+(a(t)/a(2).sqrt()).erf())/2
+
+    assert cdf(".1") < a(".54")
+    assert 4*phi0*a(".054")/(1+r) < a(".046")
+    assert cdf("-.054")-a(".202") > cdf("-.60")
+    assert 4*(a(".60")**2/2).exp()/(1+r) < a("2.54")
+    assert a("1.5")*(a(".046")+a("1.27")*a(".202")) < a(".454")
+    assert cdf("-1") < a(".184")
+    assert (-one/(1+r)).exp()/(2*pi*a(".184")) > a(".51")
+    assert a("1.25").sqrt()*h < a(".49")
+    assert 1+a(".49")**2 > 2*one/3
+    for t in (a(8), a(15)):
+        expnt = -t*t/3+((a(".49")*t+a(".1"))**2+(t-8+a(".525"))**2)/2
+        assert 180*pi*(2*pi).sqrt()*expnt.exp() < a(".003")
+    reserve = one-a("1e-6")-a(".003")-a(".454")/a(".51")
+    assert reserve > a(".10")
+    assert a(".014") > a(6)/500
+    print("SW2, SW4, SW6--SW15 scalar checks passed")
+    print("Recoloring reserve coefficient at least", reserve.lower())
     print("Mixed product coefficient at most", prod.upper())
     print("Exterior charge coefficient at most", tail.upper())
 

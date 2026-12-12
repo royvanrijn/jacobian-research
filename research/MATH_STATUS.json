@@ -368784,7 +368784,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "1175ae014e5c0f70d802f3bb69e34cc4cd7441307fc88a61f3ce864fa958a115",
+            "sha256": "c091ea4437542d82faa32616be8d2eeb003480b7d276b147a99b4e51d44ebc83",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -369424,13 +369424,18 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_MOVING_BINARY_COMPARISON.md",
-            "sha256": "9ccfba85819b7c4ff90da66171fc11009b9cac7b117bcbe86201acd9fc59c8ce",
-            "locator": "SW1–SW3, matching the signed masses swept by translating the three rays. SW4–SW10, opposite-sector centroid estimate, exterior absorption and the BR6 application"
+            "sha256": "85b9420080623ab102a2fc9d93ecb65215c6bdc3ed3e7d9f23bfdc72ad7b20a3",
+            "locator": "SW1–SW3, matching the signed masses swept by translating the three rays. SW4–SW10, opposite-sector centroid estimate, exterior absorption and the BR6 application. SW11–SW15, coherent recoloring, the Gaussian shift and the losses at all three unbalanced thresholds"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_INTERNAL_CUT.md",
+            "sha256": "6b19e26d80123ad03cb54213d6f6d0479d6444373db93fd330af2fb2cb12beab",
+            "locator": "ILC1–ILC3 and ILC8, common cut, two finite recolorings, corrected mass chords and uniform scalar comparison. ILC4–ILC7, planar paths through the enlarged label, projection gaps and the role of spectator material"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.899). Use SW1 to move the reference with the junction and SW10 to control the exterior. Bound the signed remainder SW9 for core and off-cone changes in at least one swept-mass frame. The BR5 doubled-angle comparison is an alternative."
+        "next_action": "Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.899). Use SW1 to move the reference with the junction and SW10 to control the exterior. Bound the signed remainder SW9 for core and off-cone changes in at least one swept-mass frame. For |p|<=.1, SW14 reduces the problem to the inner integral and interactions with the exceptional set after paying for all three spectator sets. Use ILC1–ILC8 on these same changes. Connectivity after enlargement still permits components separated by small gaps. The BR5 doubled-angle comparison is an alternative."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -374879,7 +374884,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "1175ae014e5c0f70d802f3bb69e34cc4cd7441307fc88a61f3ce864fa958a115",
+            "sha256": "c091ea4437542d82faa32616be8d2eeb003480b7d276b147a99b4e51d44ebc83",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -375519,11 +375524,16 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_MOVING_BINARY_COMPARISON.md",
-            "sha256": "9ccfba85819b7c4ff90da66171fc11009b9cac7b117bcbe86201acd9fc59c8ce",
-            "locator": "SW1–SW3, matching the signed masses swept by translating the three rays. SW4–SW10, opposite-sector centroid estimate, exterior absorption and the BR6 application"
+            "sha256": "85b9420080623ab102a2fc9d93ecb65215c6bdc3ed3e7d9f23bfdc72ad7b20a3",
+            "locator": "SW1–SW3, matching the signed masses swept by translating the three rays. SW4–SW10, opposite-sector centroid estimate, exterior absorption and the BR6 application. SW11–SW15, coherent recoloring, the Gaussian shift and the losses at all three unbalanced thresholds"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_INTERNAL_CUT.md",
+            "sha256": "6b19e26d80123ad03cb54213d6f6d0479d6444373db93fd330af2fb2cb12beab",
+            "locator": "ILC1–ILC3 and ILC8, common cut, two finite recolorings, corrected mass chords and uniform scalar comparison. ILC4–ILC7, planar paths through the enlarged label, projection gaps and the role of spectator material"
           }
         ],
-        "next_action": "Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.899). Use SW1 to move the reference with the junction and SW10 to control the exterior. Bound the signed remainder SW9 for core and off-cone changes in at least one swept-mass frame. The BR5 doubled-angle comparison is an alternative."
+        "next_action": "Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.899). Use SW1 to move the reference with the junction and SW10 to control the exterior. Bound the signed remainder SW9 for core and off-cone changes in at least one swept-mass frame. For |p|<=.1, SW14 reduces the problem to the inner integral and interactions with the exceptional set after paying for all three spectator sets. Use ILC1–ILC8 on these same changes. Connectivity after enlargement still permits components separated by small gaps. The BR5 doubled-angle comparison is an alternative."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -393414,12 +393424,12 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_MOVING_BINARY_COMPARISON.md",
-            "sha256": "9ccfba85819b7c4ff90da66171fc11009b9cac7b117bcbe86201acd9fc59c8ce",
+            "sha256": "85b9420080623ab102a2fc9d93ecb65215c6bdc3ed3e7d9f23bfdc72ad7b20a3",
             "locator": "SW1–SW3, matching the signed masses swept by translating the three rays"
           },
           {
             "path": "plurality-stability/check_three_cell_moving_binary_comparison.py",
-            "sha256": "bd33fd6ee64afd8597abba89d6979cdd6cb287a357519001dbe0f0e162a1b5b0",
+            "sha256": "00f9a8781f4c37cc35f3ade55c4154aa4516b0ad8b025a7c04bed5b70e8b0e4d",
             "locator": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_moving_binary_comparison.py for directed scalar checks. Optional --pilot is a numerical identity check only."
           }
         ],
@@ -393437,12 +393447,12 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_MOVING_BINARY_COMPARISON.md",
-            "sha256": "9ccfba85819b7c4ff90da66171fc11009b9cac7b117bcbe86201acd9fc59c8ce",
+            "sha256": "85b9420080623ab102a2fc9d93ecb65215c6bdc3ed3e7d9f23bfdc72ad7b20a3",
             "locator": "SW4–SW10, opposite-sector centroid estimate, exterior absorption and the BR6 application"
           },
           {
             "path": "plurality-stability/check_three_cell_moving_binary_comparison.py",
-            "sha256": "bd33fd6ee64afd8597abba89d6979cdd6cb287a357519001dbe0f0e162a1b5b0",
+            "sha256": "00f9a8781f4c37cc35f3ade55c4154aa4516b0ad8b025a7c04bed5b70e8b0e4d",
             "locator": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_moving_binary_comparison.py for directed scalar checks. Optional --pilot is a numerical identity check only."
           }
         ],
@@ -393450,6 +393460,75 @@
         "origin": "internal",
         "dependency_coverage": "partial",
         "assessment": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_moving_binary_comparison.py for directed scalar checks. Optional --pilot is a numerical identity check only."
+      },
+      {
+        "id": "PIS-THREE-CELL-SPECTATOR-RECOLORING",
+        "kind": "claim",
+        "title": "Paying for arbitrary spectator material in all three exterior cones",
+        "scope": "For .899<=r<1, h=sqrt(1-r^2) and |p|<=.1 in an SW1 frame, SW14 holds for every balanced ordinary planar partition. The SW15 test gives strict comparison except for the centered simplex. It allows arbitrary labels at s>=15h, |u|<=s/2, subject to balance and the common frame. Spectators back to 8h also yield a positive reserve. Inner incident changes and exceptions outside the allowed regions are still charged. No automatic entry is claimed.",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_MOVING_BINARY_COMPARISON.md",
+            "sha256": "85b9420080623ab102a2fc9d93ecb65215c6bdc3ed3e7d9f23bfdc72ad7b20a3",
+            "locator": "SW11–SW15, coherent recoloring, the Gaussian shift and the losses at all three unbalanced thresholds"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_moving_binary_comparison.py",
+            "sha256": "00f9a8781f4c37cc35f3ade55c4154aa4516b0ad8b025a7c04bed5b70e8b0e4d",
+            "locator": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_moving_binary_comparison.py for directed scalar checks. Optional --pilot is a numerical identity check only."
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_moving_binary_comparison.py for directed scalar checks. Optional --pilot is a numerical identity check only."
+      },
+      {
+        "id": "PIS-THREE-CELL-INTERNAL-CUT",
+        "kind": "claim",
+        "title": "Every positive piece of at most half a maximizing cell must send an escape fraction back to the cell",
+        "scope": "For every 0<r<1 in every finite dimension d>=2, any balanced three-cell maximizer and any subset S of one cell with 0<gamma(S)<=1/6 satisfy ILC1. The probability of moving from S to the rest of that cell exceeds 1/54 of the full probability of exiting S plus one third of the absolute difference of the two exit flows to the rivals. ILC2 retains the actual value at balance. ILC8 bounds the disagreement of any assignment below by 1 minus 3/2 times its mass distance in total variation from balance, multiplied by the balanced minimum disagreement. The coefficient is sharp.",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_INTERNAL_CUT.md",
+            "sha256": "6b19e26d80123ad03cb54213d6f6d0479d6444373db93fd330af2fb2cb12beab",
+            "locator": "ILC1–ILC3 and ILC8, common cut, two finite recolorings, corrected mass chords and uniform scalar comparison"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_internal_cut.py",
+            "sha256": "01fb0d355b40379acd1038a44000c597f017fe9d328414cae2576712f138ce19",
+            "locator": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_internal_cut.py for the directed scalar checks. No independent review."
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_internal_cut.py for the directed scalar checks. No independent review."
+      },
+      {
+        "id": "PIS-THREE-CELL-CONNECTED-ENLARGEMENT",
+        "kind": "claim",
+        "title": "Connectivity at the noise scale and forced interaction of spectator material",
+        "scope": "At every positive correlation below one the support of each maximizing label in the active plane is connected after enlargement by balls of radii 5h/2+h^2|x| with h=sqrt(1-r^2). ILC6 controls empty projected gaps. On [.899,1) and |p|<=.1, ILC7 requires each positive spectator set of SW11 to send more than 1/400 of its escaping probability to exceptions of its own label. This still permits closely spaced components.",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_INTERNAL_CUT.md",
+            "sha256": "6b19e26d80123ad03cb54213d6f6d0479d6444373db93fd330af2fb2cb12beab",
+            "locator": "ILC4–ILC7, planar paths through the enlarged label, projection gaps and the role of spectator material"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_internal_cut.py",
+            "sha256": "01fb0d355b40379acd1038a44000c597f017fe9d328414cae2576712f138ce19",
+            "locator": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_internal_cut.py for the directed scalar checks. No independent review."
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_internal_cut.py for the directed scalar checks. No independent review."
       }
     ],
     "implications": [
@@ -621741,7 +621820,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_MOVING_BINARY_COMPARISON.md",
-          "sha256": "9ccfba85819b7c4ff90da66171fc11009b9cac7b117bcbe86201acd9fc59c8ce",
+          "sha256": "85b9420080623ab102a2fc9d93ecb65215c6bdc3ed3e7d9f23bfdc72ad7b20a3",
           "locator": "SW1–SW3, matching the signed masses swept by translating the three rays"
         },
         "dependency_coverage": "partial"
@@ -621758,8 +621837,54 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_MOVING_BINARY_COMPARISON.md",
-          "sha256": "9ccfba85819b7c4ff90da66171fc11009b9cac7b117bcbe86201acd9fc59c8ce",
+          "sha256": "85b9420080623ab102a2fc9d93ecb65215c6bdc3ed3e7d9f23bfdc72ad7b20a3",
           "locator": "SW4–SW10, opposite-sector centroid estimate, exterior absorption and the BR6 application"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-SPECTATOR-RECOLORING",
+        "premises": [
+          "PIS-THREE-CELL-MOVING-BINARY-EXTERIOR",
+          "EXT-PIS-BORELL-TWO-SET-GAUSSIAN-COMPARISON"
+        ],
+        "conclusion": "PIS-THREE-CELL-SPECTATOR-RECOLORING",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_MOVING_BINARY_COMPARISON.md",
+          "sha256": "85b9420080623ab102a2fc9d93ecb65215c6bdc3ed3e7d9f23bfdc72ad7b20a3",
+          "locator": "SW11–SW15, coherent recoloring, the Gaussian shift and the losses at all three unbalanced thresholds"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-INTERNAL-CUT",
+        "premises": [
+          "EXT-PIS-BORELL-TWO-SET-GAUSSIAN-COMPARISON",
+          "PIS-THREE-CELL-VOLUME-VALUE-STRONG-CONVEXITY"
+        ],
+        "conclusion": "PIS-THREE-CELL-INTERNAL-CUT",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_INTERNAL_CUT.md",
+          "sha256": "6b19e26d80123ad03cb54213d6f6d0479d6444373db93fd330af2fb2cb12beab",
+          "locator": "ILC1–ILC3 and ILC8, common cut, two finite recolorings, corrected mass chords and uniform scalar comparison"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-CONNECTED-ENLARGEMENT",
+        "premises": [
+          "PIS-THREE-CELL-INTERNAL-CUT",
+          "EXT-PIS-HEILMAN-TARTER-MAXIMIZER-DIMENSION-REDUCTION",
+          "PIS-THREE-CELL-SPECTATOR-RECOLORING"
+        ],
+        "conclusion": "PIS-THREE-CELL-CONNECTED-ENLARGEMENT",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_INTERNAL_CUT.md",
+          "sha256": "6b19e26d80123ad03cb54213d6f6d0479d6444373db93fd330af2fb2cb12beab",
+          "locator": "ILC4–ILC7, planar paths through the enlarged label, projection gaps and the role of spectator material"
         },
         "dependency_coverage": "partial"
       }
@@ -999698,7 +999823,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "1175ae014e5c0f70d802f3bb69e34cc4cd7441307fc88a61f3ce864fa958a115",
+          "sha256": "c091ea4437542d82faa32616be8d2eeb003480b7d276b147a99b4e51d44ebc83",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -999813,7 +999938,10 @@
             "PIS-THREE-CELL-BINARY-RETURN-CAP-OBSTRUCTION",
             "PIS-THREE-CELL-BINARY-RETURN-SPLIT",
             "PIS-THREE-CELL-SWEPT-MASS-COMPARISON",
-            "PIS-THREE-CELL-MOVING-BINARY-EXTERIOR"
+            "PIS-THREE-CELL-MOVING-BINARY-EXTERIOR",
+            "PIS-THREE-CELL-SPECTATOR-RECOLORING",
+            "PIS-THREE-CELL-INTERNAL-CUT",
+            "PIS-THREE-CELL-CONNECTED-ENLARGEMENT"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1005192,11 +1005320,12 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_MOVING_BINARY_COMPARISON.md",
-          "sha256": "9ccfba85819b7c4ff90da66171fc11009b9cac7b117bcbe86201acd9fc59c8ce",
+          "sha256": "85b9420080623ab102a2fc9d93ecb65215c6bdc3ed3e7d9f23bfdc72ad7b20a3",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-SWEPT-MASS-COMPARISON",
-            "PIS-THREE-CELL-MOVING-BINARY-EXTERIOR"
+            "PIS-THREE-CELL-MOVING-BINARY-EXTERIOR",
+            "PIS-THREE-CELL-SPECTATOR-RECOLORING"
           ],
           "dependencies": [
             "EXT-PIS-BORELL-TWO-SET-GAUSSIAN-COMPARISON",
@@ -1005208,20 +1005337,54 @@
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
           ],
           "statements": [],
-          "explanation": "SW1–SW3, matching the signed masses swept by translating the three rays. SW4–SW10, opposite-sector centroid estimate, exterior absorption and the BR6 application"
+          "explanation": "SW1–SW3, matching the signed masses swept by translating the three rays. SW4–SW10, opposite-sector centroid estimate, exterior absorption and the BR6 application. SW11–SW15, coherent recoloring, the Gaussian shift and the losses at all three unbalanced thresholds"
         },
         {
           "path": "plurality-stability/check_three_cell_moving_binary_comparison.py",
-          "sha256": "bd33fd6ee64afd8597abba89d6979cdd6cb287a357519001dbe0f0e162a1b5b0",
+          "sha256": "00f9a8781f4c37cc35f3ade55c4154aa4516b0ad8b025a7c04bed5b70e8b0e4d",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-SWEPT-MASS-COMPARISON",
-            "PIS-THREE-CELL-MOVING-BINARY-EXTERIOR"
+            "PIS-THREE-CELL-MOVING-BINARY-EXTERIOR",
+            "PIS-THREE-CELL-SPECTATOR-RECOLORING"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
           "explanation": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_moving_binary_comparison.py for directed scalar checks. Optional --pilot is a numerical identity check only."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_INTERNAL_CUT.md",
+          "sha256": "6b19e26d80123ad03cb54213d6f6d0479d6444373db93fd330af2fb2cb12beab",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-INTERNAL-CUT",
+            "PIS-THREE-CELL-CONNECTED-ENLARGEMENT"
+          ],
+          "dependencies": [
+            "EXT-PIS-BORELL-TWO-SET-GAUSSIAN-COMPARISON",
+            "PIS-THREE-CELL-VOLUME-VALUE-STRONG-CONVEXITY",
+            "EXT-PIS-HEILMAN-TARTER-MAXIMIZER-DIMENSION-REDUCTION",
+            "PIS-THREE-CELL-SPECTATOR-RECOLORING"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [],
+          "explanation": "ILC1–ILC3 and ILC8, common cut, two finite recolorings, corrected mass chords and uniform scalar comparison. ILC4–ILC7, planar paths through the enlarged label, projection gaps and the role of spectator material"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_internal_cut.py",
+          "sha256": "01fb0d355b40379acd1038a44000c597f017fe9d328414cae2576712f138ce19",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-INTERNAL-CUT",
+            "PIS-THREE-CELL-CONNECTED-ENLARGEMENT"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_internal_cut.py for the directed scalar checks. No independent review."
         }
       ]
     },

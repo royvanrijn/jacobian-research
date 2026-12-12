@@ -33,6 +33,12 @@ cones it suffices to have \(|u|\le |p|s/(60\sqrt h)\) up to
 \(s=15h\). Beyond that length the full cones are available.
 There is no bound on the number, lengths or slopes of interfaces.
 
+For \(|p|\le.1\), (SW11)–(SW15) remove the restriction on the
+two labels from \(s=15h\) onwards in each of the three cones.
+All spectator changes there are allowed and the comparison keeps
+a positive fraction of their own binary disagreement. It also
+allows spectator changes back to \(8h\) as specified in (SW15).
+
 The more general (SW10) keeps arbitrary changes **everywhere**.
 It leaves just a signed interaction involving a change in the core
 or outside the allowed outgoing cones. No contact slope or
@@ -361,6 +367,191 @@ small and \(h\le(120C)^{-2}\). In this frame the full comparison
 can retain half of **each** binary deficit on the very family
 that invalidates a fixed positive fraction in the original frame.
 
+## Recoloring a whole spectator set at once
+
+Here is a version allowing **all three labels** in each of the
+three outer cones. Keep \(.899\le r<1\), now with \(|p|\le.1\),
+and use (SW1) for the original partition. Write \(s_i,u_i\)
+for the coordinates of a point in frame \(i\). Define the disjoint sets
+\[
+ K_i=\{s_i\ge8h,\ |u_i|\le s_i/2\},\qquad
+ C_i=K_i\cap A_{c_i},\qquad m_i=\gamma_2(C_i),\quad m=\sum_i m_i .
+\]
+On \(C_i\) the reference label is always incident to the ray.
+Flip one fair coin for the **whole** of \(C_i\) to choose one of
+\(i,i+1\), independently for the three rays. This defines eight
+ordinary assignments \(\widehat A\). Keep \(A\) unchanged elsewhere.
+Expectations with hats below average over these choices. We do
+not impose balance on any of them.
+
+Outside \(\bigcup_i C_i\) let \(f\) consist of all changes in
+the disk or in their incident cones as in (SW7). Let \(E\)
+be the support of the other changes outside \(\bigcup_i C_i\).
+In particular \(E\cap\bigcup_i K_i=\varnothing\).
+Let \(\widehat b\) be the transfers for \(\widehat A\), and
+\(\widehat f\) consist of \(f\) plus the transfers of \(\widehat A\)
+on \(\bigcup_i C_i\). Then \(\widehat b-\widehat f=b1_E\).
+For a standard Gaussian pair \(X,Y\) with correlation \(r\) put
+\[
+ P_i=\Pr(X\in C_i,Y\notin C_i)=N(C_i)/2,\qquad
+ Z_i=\Pr(X\in C_i,Y\in E\cap A_{c_i}).
+\]
+
+### Agreement gain and the distant interaction
+
+We first show
+\[
+ N(A)-\mathbb E N(\widehat A)
+       \ge (1-10^{-6})\sum_i P_i-3\sum_i Z_i .                 \tag{SW11}
+\]
+Two points in the same \(C_i\) stay together. Points in
+different \(C_i\)'s used to disagree. Against a point outside
+all three sets the expected agreement gain for \(X\in C_i\)
+is \(1/2\) unless the other label is \(c_i\), in which case
+it is \(-1\). Counting both orders gives the baseline
+\(\sum_i P_i\) minus the ordered cross terms between distinct
+sets and three times the outgoing probabilities to unchanged
+spectators.
+
+If \(Y\) is in another \(C_j\), then \(s_i(Y)\le0\), since
+\(-1/2+\sqrt3/4<0\). An unchanged spectator outside \(E\)
+also satisfies \(s_i(Y)\le h\). Indeed it is in the reference
+spectator sector, the disk, or another forward cone. For fixed
+\(x\in C_i\), the conditional mean of \(s_i(Y)/h\) is
+\[
+             r s_i(x)/h-k a_i\ \ge\ 8(.899)-.025>7.16.
+\]
+Translate all \(y\) with \(s_i(y)\le h\) by \(6h\tau_i\).
+Their images still lie outside \(C_i\). The conditional Gaussian
+density increases by a factor at least
+\(\exp(6(7.16-1)-18)>10^8\). Thus the entire probability
+of \(X\in C_i,\ s_i(Y)\le h\) is at most \(10^{-8}P_i\).
+This gives (SW11) even if the spectator material has arbitrarily
+many components. An absolute Gaussian tail times \(m_i\)
+would lose uniformity as \(h\) tends to zero.
+
+### Paying for the unbalanced binary masses
+
+Use hats for \(B_i,d_i,J_i,Q,W\) formed with \(\widehat b\)
+at the **original** \(T^p\). Define
+\(\Delta_i=\int(\widehat b_i-b_i)\,d\gamma_2\). We claim
+\[
+ \mathbb E\widehat Q\ge Q-.454h m,\qquad
+                     \sum_i P_i\ge .51h m.                      \tag{SW12}
+\]
+The translated mass of any sector of centered mass \(a\)
+is at most \(a+\sqrt{a(1-a)(e^{|p|^2}-1)}\), by applying
+Cauchy–Schwarz to the centered indicator and density ratio.
+Hence each half of a forward cone has mass at most .101 and
+each whole cone at most .184. Use \(a=\arctan(1/2)/(2\pi)\)
+and twice that value.
+
+For a fixed tag, a positive change of its signed integral can
+come only from adding a positive transfer on one half of its
+own cone, or removing a negative transfer on one half of one
+other cone. Indeed the removed negative transfer has source
+\(i+1\) and target \(i\), fixing the spectator and hence the
+cone. The negative changes obey the reverse bound. Therefore
+\[
+       |\Delta_i|\le.202,\qquad
+       \mathbb E\sum_i|\Delta_i|\le 3m/2.
+\]
+For the latter, each point removes one transfer and introduces
+a new one with probability \(1/2\).
+
+Let \(F(z)=C(\Phi^{-1}(z))\), the binary halfspace disagreement
+as a function of its mass. With \(d=\Phi^{-1}(1-z)\),
+\[
+ F'(z)=2g(d),\qquad F''(z)=-4k\phi(kd)/\phi(d).
+\]
+In (SW1) the unswept fraction of the interval from 0 to
+\(|\lambda_i|\) in Gaussian mass is at most \(\Phi(.1)\).
+Since \(\phi\) is decreasing there,
+\(|d_i|\le\Phi(.1)|\lambda_i|\le.054\).
+Thus \(|F'(\gamma_2 B_i)|\le .046h\).
+Up to displacement .202 from that mass, \(|d|\le.60\) and
+\(|F''|\le2.54h\). Taylor's inequality gives total expected
+loss at most \((.046+1.27\cdot.202)(3/2)hm<.454hm\) for \(m>0\).
+
+Finally \(2P_i\ge F(m_i)\) by the same binary inequality
+as in (SW3). Concavity and \(F(0)=0\) reduce the second part of
+(SW12) to \(m_i=.184\). For \(q=\Phi^{-1}(1-.184)<1\),
+\[
+ F(.184)=\frac{1}{\pi}\int_0^{\arccos r}
+             e^{-q^2/(1+\cos t)}\,dt
+       \ge \frac{h}{\pi} e^{-1/1.899}.
+\]
+The identity follows by differentiating the bivariate Gaussian
+probability in the correlation. The density derivative is its
+mixed spatial derivative, so the two integrations leave the
+density at \((q,q)\). At correlation one the disagreement is zero.
+This proves (SW12).
+
+### Shortening the collar and keeping arbitrary exceptions
+
+Changes introduced on \(C_i\) also satisfy
+\[
+          6[V_<(\widehat f)-V_<(f)]/h\le .003\sum_i P_i .         \tag{SW13}
+\]
+For \(x\in C_i\) and \(8\le t=s_i(x)/h<15\) the left integrand
+with respect to area is at most \(3t e^{-t^2/3}\). The density
+of \(X\) is at least \(\exp(-(.49t+.1)^2/2)/(2\pi)\), since
+\(\sqrt{5/4}\,h<.49\). The conditional probability of
+\(s_i(Y)<8h\) is at least \(\Phi(8-t-.025)\), hence at least
+\(\phi(t-8+.525)/2\) by integrating over half a unit.
+The ratio of the two area integrands is bounded by
+\[
+  180\pi\sqrt{2\pi}\exp\left(
+       -t^2/3+(.49t+.1)^2/2+(t-8+.525)^2/2\right)<.003 .
+\]
+The exponent is convex, so checking 8 and 15 suffices.
+
+Define \(\widehat{\mathcal L}\) by (SW9) using
+\(\widehat b,\widehat f\). The algebra of (SW3) applies to
+each recoloring with its **own** threshold costs. The centroid
+bound and (SW7)–(SW9) also apply without balance. Use these
+bounds before replacing \(\mathbb E\widehat Q\) by the lower
+bound in (SW12). Equations (SW2) and (SW11)–(SW13) give
+\[
+ \begin{split}
+ D\ \ge\ &.015h |p|^2
+  +\mathbb E\left[\tfrac12\sum_i\widehat J_i
+                +10^{-11}\widehat W/h\right]
+  +.10\sum_i P_i -6 V_<(f)/h\\
+ &+\mathbb E\widehat{\mathcal L}-3\sum_i Z_i .                  \tag{SW14}
+ \end{split}
+\]
+Indeed \(1-10^{-6}-.003-.454/.51>.10\).
+The signed term on the last line is an integral against
+\(b1_E\). Each \(Z_i\) also requires an endpoint in \(E\).
+Consequently that line is bounded below by
+\(-7\gamma_2(E)\), since the score in (SW9) has absolute
+value at most four and the \(C_i\) are disjoint.
+
+Thus there is no restriction on the choice of labels or
+locations of changes in the three cones from \(15h\) onwards,
+apart from global balance and the common frame (SW1). The
+following test suffices for strict comparison unless
+\(A=T\) almost everywhere:
+\[
+      7\gamma_2(E)+6V_<(f)/h
+             \ \le\ .014h|p|^2+.05\sum_i P_i .                 \tag{SW15}
+\]
+For if \(D\le0\), then \(p=0\) and all \(P_i=0\), so there
+is no spectator material by (SW12). Now \(\widehat W=0\)
+gives \(A=T\). In (SW15) the quantity \(V_<(f)\) still
+counts the **original incident** changes at \(8h\le s_i<15h\).
+It makes no charge for spectators there. For instance, if all
+changes are in the three cones from \(15h\) onwards then
+\(E=\varnothing\) and \(V_<(f)=0\), regardless of label.
+The same conclusion of strict comparison holds if additional
+incident changes and disk changes satisfy the original inner
+bound \(V_<(f)\le h^2|p|^2/500\) and \(E=\varnothing\).
+In contrast with the [exterior tube comparison](THREE_CELL_EXTERIOR_TUBES.md),
+the starting distance here scales with the noise length and
+the opening is explicit. Balance and the choice of frame matter
+for this version.
+
 ## The outstanding interaction
 
 In particular take \(f_i=b_i1_{\{s\ge15h,\ |u|\le s/2\}}\).
@@ -376,7 +567,11 @@ still depend on the entire assignment. Showing that this negative
 interaction cannot occur in every such frame at an actual worst
 witness would settle the remaining problem. No automatic
 confinement or core estimate of that strength is assumed here.
-The result gives no new unrestricted correlation interval.
+For \(|p|\le.1\) one can instead use (SW14) to keep all
+spectators in the outer cones at positive net cost. It remains
+to control the inner integral and the last line of (SW14) in
+the same frame. The result gives no new unrestricted correlation
+interval.
 
 The [scalar checker](check_three_cell_moving_binary_comparison.py)
 uses Arb for the constants. Its optional integration test compares
