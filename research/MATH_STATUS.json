@@ -368784,7 +368784,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "623087b8a82081c76b6148caad5f9fb92b4827c43804fdb4f52cfdd7815d150d",
+            "sha256": "764fca840e662fc143df038fc1877ca73433a7cbd9442f8e2af98594fb032b07",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -369411,11 +369411,16 @@
             "path": "plurality-stability/THREE_CELL_CYCLIC_TWO_STEP.md",
             "sha256": "dcfa119d8c2c4c7b3f14e7b52f2b6862339226baa894fda629f31aa7f6c314dc",
             "locator": "CY1–CY9, cyclic comparison, failure of orientation per ellipse, displacement sorting and the rectangle formula"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RETURN_COMPARISON.md",
+            "sha256": "c9a4010735c1aa705e84907d42ba8670c66a9fb12322a1c82525cb0bb0917ebf",
+            "locator": "RC1–RC14, recovery on single changes, overlap costs, the reflected two-rate form and measurable transfer"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.899). Seek automatic entry to the posterior degree test and control of the signed arm remainder at these angles. A value comparison on (t,2t] for t=10^-90 would also suffice for the upper end by WR10."
+        "next_action": "Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.899). The pure displacement comparison fails on RC6. Control the overlaps and interaction in RC7 on distant maximizers or derive automatic geometric entry to the posterior and signed arm tests."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -374864,7 +374869,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "623087b8a82081c76b6148caad5f9fb92b4827c43804fdb4f52cfdd7815d150d",
+            "sha256": "764fca840e662fc143df038fc1877ca73433a7cbd9442f8e2af98594fb032b07",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -375491,9 +375496,14 @@
             "path": "plurality-stability/THREE_CELL_CYCLIC_TWO_STEP.md",
             "sha256": "dcfa119d8c2c4c7b3f14e7b52f2b6862339226baa894fda629f31aa7f6c314dc",
             "locator": "CY1–CY9, cyclic comparison, failure of orientation per ellipse, displacement sorting and the rectangle formula"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RETURN_COMPARISON.md",
+            "sha256": "c9a4010735c1aa705e84907d42ba8670c66a9fb12322a1c82525cb0bb0917ebf",
+            "locator": "RC1–RC14, recovery on single changes, overlap costs, the reflected two-rate form and measurable transfer"
           }
         ],
-        "next_action": "Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.899). Seek automatic entry to the posterior degree test and control of the signed arm remainder at these angles. A value comparison on (t,2t] for t=10^-90 would also suffice for the upper end by WR10."
+        "next_action": "Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.899). The pure displacement comparison fails on RC6. Control the overlaps and interaction in RC7 on distant maximizers or derive automatic geometric entry to the posterior and signed arm tests."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -393282,6 +393292,52 @@
             "locator": "Internal mathematical audit, exact replay and pending review scope"
           }
         ]
+      },
+      {
+        "id": "PIS-THREE-CELL-DISPLACEMENT-SIGN-OBSTRUCTION",
+        "kind": "claim",
+        "title": "A balanced obstruction even to the optimized displacement sign",
+        "scope": "At every fixed .899<=r<1 there are balanced equal-circular-width partitions arbitrarily close to the simplex with positive stability deficit but N_A(2t)+integral |b_A| strictly below 2N_T(t). This rules out the unrestricted displacement sign test alone, without a claim about maximizing partitions.",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_RETURN_COMPARISON.md",
+            "sha256": "c9a4010735c1aa705e84907d42ba8670c66a9fb12322a1c82525cb0bb0917ebf",
+            "locator": "RC2–RC6, balanced sector switches and the optimized sign obstruction"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_return_comparison.py",
+            "sha256": "8adb576c2d6ec65467a2bdb8acb3d5ccdf8b632901e918c4b78aba1609838f6d",
+            "locator": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_return_comparison.py for exact finite cases and directed scalar margins. The program does not check the analytic arguments."
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_return_comparison.py for exact finite cases and directed scalar margins. The program does not check the analytic arguments."
+      },
+      {
+        "id": "PIS-THREE-CELL-RETURN-COMPARISON",
+        "kind": "claim",
+        "title": "A two-rate comparison that pays for every return near a three-cell simplex",
+        "scope": "For every .899<=r_*<1, on [.899,r_*] and for balanced measurable planar partitions sufficiently close to the simplex orbit, the stability deficit dominates the whole two-step return probability plus (1-r_*^2)/1000 times aligned simplex score regret. RC7 is a global lower bound on deficit less returns using the same assigned pairs. Its nonnegativity at positive distance remains open. RC9 gives an explicit two-rate interface margin on the zero-mean gauge. The local radius is not quantified.",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_RETURN_COMPARISON.md",
+            "sha256": "c9a4010735c1aa705e84907d42ba8670c66a9fb12322a1c82525cb0bb0917ebf",
+            "locator": "RC1–RC14, recovery on single changes, overlap costs, the reflected two-rate form and measurable transfer"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_return_comparison.py",
+            "sha256": "8adb576c2d6ec65467a2bdb8acb3d5ccdf8b632901e918c4b78aba1609838f6d",
+            "locator": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_return_comparison.py for exact finite cases and directed scalar margins. The program does not check the analytic arguments."
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_return_comparison.py for exact finite cases and directed scalar margins. The program does not check the analytic arguments."
       }
     ],
     "implications": [
@@ -621497,6 +621553,39 @@
           "path": "../unpublished/elliptic-factorial-moments/main.tex",
           "sha256": "38a3992bf16ed80d047f8b591f65fbc76948298aca800c814dd6f66ad8e1302d",
           "locator": "th:main, the nearby-prime criterion's conclusion follows unconditionally"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-DISPLACEMENT-SIGN-OBSTRUCTION",
+        "premises": [
+          "PIS-THREE-CELL-CYCLIC-TWO-STEP",
+          "PIS-THREE-CELL-REFLECTED-OU-SECTOR-BOUNDS"
+        ],
+        "conclusion": "PIS-THREE-CELL-DISPLACEMENT-SIGN-OBSTRUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_RETURN_COMPARISON.md",
+          "sha256": "c9a4010735c1aa705e84907d42ba8670c66a9fb12322a1c82525cb0bb0917ebf",
+          "locator": "RC2–RC6, balanced sector switches and the optimized sign obstruction"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-RETURN-COMPARISON",
+        "premises": [
+          "PIS-THREE-CELL-CYCLIC-TWO-STEP",
+          "PIS-THREE-CELL-ANCHORED-ROTATION-TRIPLE-RADIAL-CUT",
+          "PIS-THREE-CELL-REFLECTED-OU-SECTOR-BOUNDS",
+          "PIS-THREE-CELL-DIMENSION-FREE-MEASURABLE-LOCAL-GROWTH",
+          "PIS-THREE-CELL-WORST-RATIO-EXCLUSION"
+        ],
+        "conclusion": "PIS-THREE-CELL-RETURN-COMPARISON",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_RETURN_COMPARISON.md",
+          "sha256": "c9a4010735c1aa705e84907d42ba8670c66a9fb12322a1c82525cb0bb0917ebf",
+          "locator": "RC1–RC14, recovery on single changes, overlap costs, the reflected two-rate form and measurable transfer"
         },
         "dependency_coverage": "partial"
       }
@@ -999435,7 +999524,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "623087b8a82081c76b6148caad5f9fb92b4827c43804fdb4f52cfdd7815d150d",
+          "sha256": "764fca840e662fc143df038fc1877ca73433a7cbd9442f8e2af98594fb032b07",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -999544,7 +999633,9 @@
             "PIS-THREE-CELL-RELATIVE-MASS-REPAIR",
             "PIS-THREE-CELL-WORST-RATIO-ARMS",
             "PIS-THREE-CELL-WORST-RATIO-EXCLUSION",
-            "PIS-THREE-CELL-CYCLIC-TWO-STEP"
+            "PIS-THREE-CELL-CYCLIC-TWO-STEP",
+            "PIS-THREE-CELL-DISPLACEMENT-SIGN-OBSTRUCTION",
+            "PIS-THREE-CELL-RETURN-COMPARISON"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1004853,6 +1004944,40 @@
           ],
           "explanation": "Exact finite controls for Stokes division, Taylor integration and the exceptional algebraic shape.",
           "statements": []
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_RETURN_COMPARISON.md",
+          "sha256": "c9a4010735c1aa705e84907d42ba8670c66a9fb12322a1c82525cb0bb0917ebf",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-DISPLACEMENT-SIGN-OBSTRUCTION",
+            "PIS-THREE-CELL-RETURN-COMPARISON"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-CYCLIC-TWO-STEP",
+            "PIS-THREE-CELL-ANCHORED-ROTATION-TRIPLE-RADIAL-CUT",
+            "PIS-THREE-CELL-REFLECTED-OU-SECTOR-BOUNDS",
+            "PIS-THREE-CELL-DIMENSION-FREE-MEASURABLE-LOCAL-GROWTH",
+            "PIS-THREE-CELL-WORST-RATIO-EXCLUSION"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [],
+          "explanation": "RC1–RC14, recovery on single changes, overlap costs, the reflected two-rate form and measurable transfer"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_return_comparison.py",
+          "sha256": "8adb576c2d6ec65467a2bdb8acb3d5ccdf8b632901e918c4b78aba1609838f6d",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-DISPLACEMENT-SIGN-OBSTRUCTION",
+            "PIS-THREE-CELL-RETURN-COMPARISON"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_return_comparison.py for exact finite cases and directed scalar margins. The program does not check the analytic arguments."
         }
       ]
     },

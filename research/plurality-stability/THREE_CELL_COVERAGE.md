@@ -142,6 +142,17 @@ worst nonsimplex witness would have to satisfy the strict CY8
 bound for all balanced competitors at twice the angle. Ruling
 out that simultaneous shortfall remains open.
 
+The [return comparison RC1–RC14](THREE_CELL_RETURN_COMPARISON.md)
+shows why optimizing every displacement sign alone fails on
+ordinary competitors arbitrarily close to the simplex. The
+correction RC7 pays for changes one observation at a time,
+charging their overlaps on the same pair laws. On every compact
+band in \([.899,1)\), the deficit locally dominates the entire
+return probability plus a positive multiple of score regret,
+for balanced measurable planar assignments. The local radius
+is unquantified. The sign of RC7 on the distant worst witnesses
+remains open.
+
 ## The .920 checkpoint
 
 Dimension reduction applies to the actual maximizers. Use the same
