@@ -114,6 +114,17 @@ to hide a pair in those disks. Proving that an arbitrary worst
 witness must have a junction there and controlling the network
 farther out remain open.
 
+The [scalar exterior comparison SX1–SX8](THREE_CELL_SCALAR_EXTERIOR_GAP.md)
+concerns the **existence** side of the degree argument. Throughout
+\([.899,1)\) the full-label scalar alternative to degree entry must
+be ordinary, with all three adjusted score contrasts exceeding
+.01 in absolute value somewhere in \([-4,4]\) for each pair.
+There is an explicit switch count on bounded intervals. The
+cancellation of interactions at merging switches rules out the
+entire scalar alternative sufficiently close to one, with no
+numerical threshold. The resulting degree-one exhaustion does
+not locate its preimage inside the UC1 disk.
+
 The [relative mass repair and finite-arm comparison FA1–FA7](THREE_CELL_WORST_RATIO_ARMS.md)
 give a second boundary proof. At a worst witness with
 \(\theta\le10^{-24}\), the unique regular junction lies within
