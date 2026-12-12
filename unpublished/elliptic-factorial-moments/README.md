@@ -8,7 +8,8 @@ The paper computes the exact dyadic valuation of the padded resultant of
 the original elliptic recurrence at every index. Retaining the vertical
 edge gives a direct proof of transcendence of the triangle periods at
 nonzero algebraic scales. The resulting eventual nonvanishing covers all
-complex scales in the ordinary elliptic family, its stated Gamma version,
+complex scales in the ordinary elliptic family with any fixed monomial
+multiplier, its stated Gamma version,
 and independent elliptic phases on the prescribed block-radial families.
 The unrestricted Factorial Conjecture is a separate problem.
 

@@ -4,11 +4,11 @@
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "summary": "Computes the exact dyadic resultant valuation at every index and proves all-algebraic-scale transcendence and all-complex-scale eventual nonvanishing for the stated elliptic families.",
+  "summary": "Computes the exact dyadic resultant valuation at every index and proves all-algebraic-scale transcendence and all-complex-scale eventual nonvanishing for the stated elliptic families. The moment theorem also allows every fixed monomial multiplier.",
   "status": "draft",
   "published": false,
   "catalogued_on": "2026-12-12",
-  "abstract": "We compute the exact dyadic valuation of the padded resultant of the two polynomial coordinates in the elliptic factorial recurrence of Long and Le Blanc. In particular the coordinates are coprime at every index. Separately, a Stokes reduction that retains the vertical edge proves transcendence at every nonzero algebraic scale for a family of elliptic triangle periods. These results remove the scale exceptions from eventual nonvanishing of the associated factorial moments in every dimension and degree of the family. We also obtain all-scale results for an integral-total-shape family of Gamma moments and for independent scales on several blocks.",
+  "abstract": "We compute the exact dyadic valuation of the padded resultant of the two polynomial coordinates in the elliptic factorial recurrence of Long and Le Blanc. In particular the coordinates are coprime at every index. Separately, a Stokes reduction that retains the vertical edge proves transcendence at every nonzero algebraic scale for a family of elliptic triangle periods. These results remove the scale exceptions from eventual nonvanishing of the associated factorial moments in every dimension and degree of the family. We also obtain all-scale results for fixed monomial multiples in the ordinary family, for a family of Gamma moments, and for independent scales on several blocks.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "source": "main.tex",

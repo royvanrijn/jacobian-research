@@ -22,7 +22,7 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-We compute the exact dyadic valuation of the padded resultant of the two polynomial coordinates in the elliptic factorial recurrence of Long and Le Blanc. In particular the coordinates are coprime at every index. Separately, a Stokes reduction that retains the vertical edge proves transcendence at every nonzero algebraic scale for a family of elliptic triangle periods. These results remove the scale exceptions from eventual nonvanishing of the associated factorial moments in every dimension and degree of the family. We also obtain all-scale results for an integral-total-shape family of Gamma moments and for independent scales on several blocks.
+We compute the exact dyadic valuation of the padded resultant of the two polynomial coordinates in the elliptic factorial recurrence of Long and Le Blanc. In particular the coordinates are coprime at every index. Separately, a Stokes reduction that retains the vertical edge proves transcendence at every nonzero algebraic scale for a family of elliptic triangle periods. These results remove the scale exceptions from eventual nonvanishing of the associated factorial moments in every dimension and degree of the family. We also obtain all-scale results for fixed monomial multiples in the ordinary family, for a family of Gamma moments, and for independent scales on several blocks.
 \end{abstract}
 
 \section{Introduction}
@@ -445,6 +445,85 @@ For complex parameters, suppose one tuple \((\xi,R_0)\) made infinitely many mom
 \end{proof}
 
 For \(A=c=1\), a second proof uses Theorem~\ref{th:main} and \cite[Theorem~9.2]{LL}. At \(A=c=1\) the coefficients \(a_k,b_k\) of the unscaled marker in \eqref{eq:division} are \(A_k(h/3),B_k(h/3)\) by the two twisted reductions in Proposition~7.1. The exceptional set \(E_k\) there is therefore empty for every \(k\).
+
+\subsection{Fixed monomial multipliers}
+
+\begin{corollary}\label{cor:monomial}
+Under the hypotheses of Theorem~\ref{thm:FC}, for every fixed
+\(\mu\in\mathbb Z_{\ge0}^n\) we have
+\(\Lcal_n(x^\mu f^m)\ne0\) for all sufficiently large \(m\). The Gamma
+version of Theorem~\ref{thm:FC} also allows arbitrary positive integers
+\(\alpha_1,\alpha_2\) and a positive integer sum of the remaining shapes.
+\end{corollary}
+
+\begin{proof}
+We first prove transcendence at every nonzero algebraic scale for the
+triangle marker \(t_1^a t_2^j\ell^k\), for all nonnegative integers
+\(a,j,k\). Here \(t_1=(2-s)/2\) and \(t_2=(s+2Y)/4\).
+The \(Y\)-reduction used in \eqref{eq:Q} gives the remainder of the
+unscaled marker as \((2-s)^a Q_{j,k}(s)\), with \(N=j+k\) and
+\[
+  Q_{j,k}(s)=\sum_{l=0}^{\lfloor N/2\rfloor}
+     d_{2l}(2l-1)!!\,(-u)^l s^{N-2l},
+  \qquad
+  d_i=[x^i](1+x)^j(1-x)^k .
+\]
+This is monic of degree \(N\) in \(s\). The coefficient
+\(d_{2\lfloor N/2\rfloor}\) is odd, since modulo two it is
+\(\binom{N}{2\lfloor N/2\rfloor}\).
+The \(Y\)-primitive still gives only sloping-edge terms.
+Use \(L\) from \eqref{eq:division} on this new remainder.
+As in \eqref{eq:master}, the two interior coefficients and the vertical
+coefficient are all zero only if \((2-s)^a Q_{j,k}=LP\) with \(P(2)=0\).
+
+Set \(\vartheta=4Au/3\), which is nonzero at the given scale. If \(P\) has
+a zero of order \(r\ge1\) at \(s=2\), the derivative term in \(LP\) has
+order \(r-1\), whereas its other term has order at least \(r\).
+Since \(LP\) vanishes to order at least \(a\), write
+\(P=(-1)^a(s-2)^{a+1}U\). Dividing by \((2-s)^a\) gives
+\begin{equation}\label{eq:monomial-operator}
+ Q_{j,k}=
+ \bigl((s-2)(s^2-2s+1-4c)+(a+1)\vartheta\bigr)U
+       +\vartheta(s-2)U'.
+\end{equation}
+This operator raises degree by three with leading coefficient one.
+Thus \(N\ge3\) and \(\deg U=N-3\) in any putative solution.
+Use the same extension of \(v\) as in Lemma~\ref{lem:local}.
+
+If \(v(u)>0\), the operator has integral coefficients, so \(U\) is
+integral by descending elimination. Modulo the maximal ideal,
+\eqref{eq:monomial-operator} gives \(s^N=s(s^2+1)\bar U\).
+Evaluation at \(s=1\) is impossible.
+
+If \(v(u)<0\), let \(d^2=u\), substitute \(s=dx\) and put
+\(U(dx)=d^{N-3}V(x)\). Divide by \(d^N\).
+The cubic coefficient becomes
+\((x-2/d)(x^2-2x/d+(1-4c)/d^2)\).
+The remaining coefficients are \((a+1)4A/(3d)\) on \(V\) and
+\(4A(x-2/d)/(3d)\) on \(V'\), and reduce to zero.
+Again monic elimination makes \(V\) integral. Reduction makes the
+right side a multiple of \(x^3\). On the left the lowest-degree
+coefficient, of degree zero or one, is a unit by the parity of
+\(d_{2\lfloor N/2\rfloor}\).
+
+Finally, if \(v(u)=0\), monic elimination again makes \(U\) integral.
+In \(Q_{j,k}(2)\) the last summand uniquely minimizes the valuation,
+giving zero for even \(N\) and one for odd \(N\).
+But the right side at \(s=2\) has valuation at least
+\(2+v(A)>1\). This finishes the three cases.
+Lemma~\ref{lem:ind} and the same Beukers specialization proof now give
+transcendence for the marked period. At scale zero the period is
+strictly positive by its integral on the interior.
+
+For Gamma shapes with the stated integrality, the angular integral in
+the proof of Theorem~\ref{thm:FC} has marker
+\(t_1^{\alpha_1-1}t_2^{\alpha_2-1}\ell^{\tau-1}\), up to a nonzero
+normalizing constant. The same radial limit and algebraic
+specialization work. Finally
+\(\Lcal_n(x^\mu f^m)=\bigl(\prod_i\mu_i!\bigr)\Lcal_{1+\mu}(f^m)\)
+by the monomial factorial formula. These shifted shapes satisfy the
+required hypotheses.
+\end{proof}
 
 \begin{corollary}\label{cor:block}
 Partition the variables into blocks of sizes \(n_j\ge3\), with sums \(S_j\). Fix integers \(d_j\ge1\) with \(D=\sum_j d_j\ge4\), let \(C_d=\prod_j d_j^{d_j}\), and choose a permitted elliptic cubic \(H^{(j)}\) in each block. Let \(G\) be homogeneous of degree \(D-1\) with

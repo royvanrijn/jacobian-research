@@ -3,7 +3,8 @@
   "analytic_review": [
     "Reconstructed the exponential-generating equation, the formal translation of the cubic and the low rows of the Hermite expansion. Checked the parity recurrence for the Airy valuations and the determinant through the binary reversal, pair change and scalar normalizations.",
     "Reconstructed Stokes signs, the two inhomogeneous equations for the interior periods, the rational coefficient pole constraints and the Riccati residues. Checked exponential type, conjugate bounds and common Taylor denominators for the eight E-functions.",
-    "Checked the degree accounting in radial integration, ordinary and Gamma normalizations, independent block scales and the algebraic parameter specialization."
+    "Checked the degree accounting in radial integration, ordinary and Gamma normalizations, independent block scales and the algebraic parameter specialization.",
+    "For the monomial extension, checked the exact multiplicity of the primitive at the vertical edge, the cubic division operator, the three residual valuation cases, and the shifted Gamma normalization."
   ],
   "finite_replay": {
     "environment": "CPython 3.13.5, SymPy 1.14.0, mpmath 1.3.0, Ubuntu 24.04 WSL",
@@ -19,7 +20,7 @@
   "pdf": {
     "command": "SOURCE_DATE_EPOCH=1797033600 FORCE_SOURCE_DATE=1 latexmk -pdf -interaction=nonstopmode -halt-on-error -jobname=elliptic-factorial-moments main.tex",
     "engine": "TeX Live 2023/Debian, pdfTeX 1.40.25, latexmk 4.83, Ubuntu 24.04 WSL",
-    "review": "Inspected all rendered pages for equation, table, typography and page-break issues.",
+    "review": "The original draft was visually inspected. The monomial revision was rebuilt and the added proof and pagination were checked.",
     "blind_reader": "unperformed"
   },
   "external_review": false,
