@@ -23,6 +23,7 @@
 \maketitle
 \begin{abstract}
 We compute the exact dyadic valuation of the padded resultant of the two polynomial coordinates in the elliptic factorial recurrence of Long and Le Blanc. In particular the coordinates are coprime at every index. Separately, a Stokes reduction that retains the vertical edge proves transcendence at every nonzero algebraic scale for a family of elliptic triangle periods. Scaling the residue polynomial enlarges the dyadic range and removes the restriction on the cubic shape parameter at even transverse marker degree. These results remove the scale exceptions from eventual nonvanishing of the associated factorial moments in every dimension and degree of the family. We also obtain all-scale results for fixed monomial multiples in the ordinary family, for a family of Gamma moments, and for independent scales on several blocks. For the triangle family \(AY^2-X^3+3cX\) with real algebraic \(A>0\), \(c>1/4\) and nonzero algebraic scale, the marked periods jointly generate a polynomial ring in two variables per distinct triple over the algebra of compact polynomial exponential periods on the affine line.
+We also prove polynomial comparison and eventual nonvanishing for higher powers \(X-X^d/d+2Y^r\) with \(d\ge3\) and even \(2\le r\le d\).
 \end{abstract}
 
 \section{Introduction}
@@ -34,6 +35,8 @@ The arithmetic argument reverses the polynomials and uses a divided Hermite basi
 A separate proof works directly on the triangle and covers shapes for which the two-coordinate test can fail. The vertical edge supplies a third coefficient in addition to the two interior remainders. Dyadic reduction shows that the three coefficients cannot vanish together. A differential system distinguishes the vertical period and the two interior periods from the sloping-edge periods. Beukers' linear lifting theorem then detects the resulting nonzero coefficient at each nonzero algebraic scale. The moment conclusions follow by radial integration and algebraic specialization.
 
 The vertical edge also distinguishes the triangle from every compact polynomial exponential integral on the affine line. For \(q=AY^2-X^3+3cX\) with real algebraic \(A>0\) and \(c>1/4\), the two triangle integrals with marks \(1,X\) are jointly algebraically independent over the field of all such line values, simultaneously for distinct triples of shape parameters and nonzero algebraic scale. The commutator of two successive extensions translates the interior periods while fixing every line system. Together with the line theorem of Long and Le Blanc \cite{LLIII}, this gives all polynomial relations in the enlarged algebra.
+
+The same argument extends to \(X-X^d/d+AY^r\) with \(d\ge3\), even \(2\le r\le d\) and real algebraic \(A>1\). Splitting the even transverse marks into separate columns gives \((d-1)r/2\) independent periods per phase and scale. For example, \(d=5,r=4\) gives eight, despite the degenerate transverse critical point. A dyadic condition satisfied by \(A=2\) yields eventual nonvanishing of every fixed monomial multiple in the associated factorial families.
 
 \section{The elliptic recurrence and its dyadic resultant}
 
@@ -540,7 +543,7 @@ The conclusions of Theorem~\ref{thm:FC} also hold when \(A,c\) are complex and a
 If a complex tuple made infinitely many moments zero, the equations would define a finite-type algebraic zero locus over \(\K\) after finite generation of their ideal. Its projection to the two shape parameters is constructible by Chevalley's theorem. Containing an algebraically independent complex point forces it to contain a nonempty Zariski-open set over \(\K\). The grid of positive odd integer pairs is Zariski dense and satisfies the shape hypotheses. A tuple over such a pair would contradict Theorem~\ref{thm:FC}.
 \end{proof}
 
-The moment theorem gives a threshold for each fixed polynomial. The specialization argument permits a vanishing radial limit at a transcendental scale. The moment statements are restricted to the displayed elliptic families.
+The moment theorem gives a threshold for each fixed polynomial. The specialization argument permits a vanishing radial limit at a transcendental scale. The same radial argument will apply to the higher powers in the last section.
 
 \section{Joint polynomial relations over the compact line periods}
 
@@ -760,7 +763,306 @@ each is therefore zero in that formal algebra.
 This comparison is confined to the stated compact polynomial families.
 General algebraic integrands and noncompact chains lie outside its scope.
 
-\enlargethispage{\baselineskip}
+\section{Higher even transverse powers}
+
+The same vertical construction works when the transverse critical
+point is degenerate. Let \(d\ge3\), let \(2\le r\le d\) be even,
+and take a real algebraic \(A>1\). On the same triangle put
+\[
+ p(X)=X-X^d/d,\qquad q_{d,r,A}=p(X)+AY^r,\qquad
+ g(X)=p(X)+A(X-1/2)^r .
+\]
+When \(r>2\) the Hessian is singular at every critical point of the
+two-variable phase. We retain separate columns for the even powers
+of \(Y\). Each has the same irreducible one-variable system up to a
+scalar twist, and its own vertical exponent.
+
+\begin{theorem}\label{thm:power-lines}
+For each tuple \((d,r,A,\xi)\) as above with \(\xi\in\K^\times\),
+the \((d-1)r/2\) values
+\[
+ \int_T X^jY^b e^{\xi q_{d,r,A}}\dd X\dd Y,\qquad
+ 0\le j\le d-2,\quad b=0,2,\ldots,r-2
+\]
+are algebraically independent over \(K_{\rm line}\).
+This holds jointly for finitely many distinct tuples provided that
+whenever \(d,A,\xi\) agree, the different \(r\)'s have distinct
+\(2\)-adic valuations. In particular any one \(d,r,A\) allows
+arbitrary distinct nonzero algebraic scales. All polynomial
+relations for polynomial marks and the line algebra follow from
+reflection in \(Y\), twisted Stokes, linearity, multiplication and
+the compact line rules.
+\end{theorem}
+
+\begin{proof}
+\emph{The one-variable systems.}
+For a phase \(l\) of degree \(d\), denote its homogeneous line
+matrix by \(B_l=C_l+D_l/z\). In row \(j\), divide
+\(X^jl=h_j l'+R_j\), with \(\deg R_j\le d-2\). The rows of
+\(C_l,D_l\) represent \(R_j,-h_j'\), respectively. We use
+\cite[Theorems~2.4 and~3.2]{LLIII}. These systems are semisimple,
+and any rational horizontal map between two of them is constant
+by taking the trivial exponential group for their direct sum over
+\(\C(z)\). Adding a constant to \(l\) adds the same scalar to
+\(B_l\).
+
+For \(l=\xi p\) one has
+\[
+ D_l=-\operatorname{diag}(1,\ldots,d-1)/d,\qquad
+ C_l=\xi (d-1)J/d ,
+\]
+where the rows of \(J\) send \(X^j\) to \(X^{j+1}\) modulo
+\(X^{d-1}-1\). Indeed \(h_j=X^{j+1}/d\) except for an extra
+constant in the last row. An endomorphism commutes with the
+simple diagonal and the cyclic shift, hence is scalar. Semisimplicity
+therefore gives irreducibility.
+
+\emph{Two exclusions for the slope.}
+First \(B_{\xi g}\) cannot be isomorphic to \(B_{\xi p}\) up to
+a constant scalar shift. A constant intertwiner from the slope to
+the interior line system has first two rows of degrees zero and
+one as polynomials in the slope basis. In fact they are left
+eigenvectors of \(D_{\xi g}\) for \(-1/d,-2/d\), and row \(j\)
+of that matrix has degree \(j\) with leading coefficient
+\(-(j+1)/d\). The first row of \(C_{\xi p}\) now forces the
+remainder of \(g\) modulo \(g'\) to have degree at most one.
+
+For \(d\ge4\) this is impossible. In coordinates centered to kill
+degree \(d-1\), any highest lower term of degree \(m\ge2\)
+survives in the remainder with its coefficient multiplied by
+\(1-m/d\). Such a term exists. For \(r\le d-2\) take \(m=r\).
+For \(r=d-1\) substitute \(X=w+A\), giving coefficient
+\((d-1)A(A-1)/2\) in degree \(d-2\). For \(r=d\) the center
+is \(h_*=dA/(2(dA-1))\), and the coefficient of degree \(d-2\)
+is
+\[
+ \binom d2\bigl(A(h_*-1/2)^2-h_*^2/d\bigr)\ne0.
+\]
+For \(d=3\) the centered slope is a constant plus
+\((1+A(A-1))w-w^3/3\), so its two critical values have a larger
+gap than those of \(p\). These are the eigenvalues of multiplication
+by the phase modulo its derivative, hence a scalar shift still
+cannot identify the systems.
+
+Second, for \(0<s<1\) of even reduced denominator and \(\lambda\in\K\), no character
+with equation \(y'=(\lambda-s/z)y\) occurs in \(B_{\xi g}\).
+Indeed this character is a summand of the line system of
+\(X^n+\lambda\) for the denominator \(n\). By semisimplicity and
+constant horizontality, an occurrence gives a nonzero constant
+row represented by a polynomial \(R\) with
+\[
+  R(\xi g-\lambda)=H(\xi g)',\qquad H'=sR ,
+\]
+where primes here denote \(X\)-derivatives and \(H\) is the
+division quotient. Thus \(H'/H=s(\xi g)'/(\xi g-\lambda)\).
+Each root multiplicity of \(\xi g-\lambda\) is divisible by \(n\),
+so a constant translate of \(g\) must be a square up to a scalar.
+
+Odd degree already excludes this. For \(d=2m\ge6\), normalize
+a putative translate to be monic. If \(r<d\), set \(x=-X\).
+The result is
+\[
+ x^{2m}-Ad(x+1/2)^r+dx+\text{constant}.
+\]
+In its monic formal square root at infinity, the linear and
+constant terms of the input first affect powers \(x^{1-m}\)
+and lower. All nonconstant terms of the expansion of
+\((1-u)^{1/2}\) in \(u\) have negative coefficients. With
+\(u=Ad(x+1/2)^r/x^{2m}\) the first correction to \(x^m\) thus
+gives a strictly negative coefficient in degree \(-1\) if
+\(r\ge m-1\), and in degree \(r-m\) otherwise. Both degrees
+exceed \(1-m\), and later corrections cannot cancel it.
+For \(r=d\) use \(x=X-1/2\). After normalization the polynomial
+is \(x^{2m}-((x+1/2)^{2m}-x^{2m})/(dA-1)\) plus a linear
+polynomial. The same argument gives a negative coefficient in
+degree \(-1\). Finally a centered quartic square has no linear
+term. For \(r=2,d=4\) this coefficient is \(1-A\), and for
+\(r=d=4\) it is \(g'(h_*)>0\) since \(1/2<h_*<1\).
+This proves the second exclusion.
+
+\emph{Successive vertical extensions.}
+Use the same common variable \(z\), with phase \(z\xi q_{d,r,A}\).
+For each even \(b\le r-2\) put \(s=(b+1)/r\),
+\(\nu=\xi p(-1/2)\), \(\rho=\xi A\).
+Let \(M_s\) be the displayed column of integrals, \(F_s\) the
+vertical integral with mark \(Y^b\), and \(G\) the reduced slope
+moments with phase \(\xi g\). Write \(E_a=e^{(\nu+\rho)z}\) and
+let \(E\) list the distinct vertex exponentials. Integration by
+parts gives
+\[
+ \begin{split}
+ F_s'&=(\nu-s/z)F_s+2E_a/(rz),\\
+ M_s'&=(B_{\xi p}-sI/z)M_s+eF_s/z+\text{terms in } G,E,
+ \qquad e_j=-h_j(-1/2).
+ \end{split}
+\]
+Indeed the \(Y\)-primitive is \(Y^{b+1}/r\) times the \(X\)-mark,
+and the \(X\)-primitive is \(h_jY^b\) for \(l=\xi p\).
+In particular \(e_0=1/(2d)\). Slope reduction uses only powers
+of \(1/z\).
+
+In the notation of the proof of Theorem~\ref{thm:triangle-independence},
+take the three levels \(((M_s)_s,((F_s)_s,G),E)\) for each tuple.
+Choose zero entries in unforced adjacent blocks. Both vertical
+extensions are nonsplit. For \(M_sF_s\) a splitting would solve
+\[
+ v'=(B_{\xi p}-\nu I)v+e/z .
+\]
+The residues lie in \((-1,0)\), and \(C_{\xi p}-\nu I\) is
+invertible since \(|p(-1/2)|<(d-1)/d\). For \(F_sE_a\) the
+corresponding scalar equation has residue \(-s\), constant term
+\(-\rho\) and forcing \(2/(rz)\). Pole and degree comparison
+exclude rational solutions in both cases. The projections of
+\(W\) are therefore onto the irreducible representations with
+matrices
+\[
+ P=B_{\xi p}-\nu I,\qquad Q_s=-\rho-s/z.
+\]
+The dimension and constant trace \(-(d-1)\nu\) of \(P\) determine \(d,\xi\),
+and \(Q_s\) determines \(\rho,s\) by rational logarithmic
+differentiation. Thus the pair determines \(A\). Since \(b+1\) is odd, the
+reduced denominator of \(s\) has the same \(2\)-adic valuation as
+\(r\), which determines \(r\) in the list and hence \(b\).
+
+For any chosen \(Q_s\) its isotypic component has zero projection
+to all \(GE\) by the second slope exclusion. It also has zero
+projection to every \(M_{s'}G\). Otherwise, for that target tuple
+of degree \(d'\), there would be a nonzero map from the slope
+twisted by \(Q_s\) to the homogeneous interior block. Irreducibility
+of the target and equal ranks force an isomorphism. The order at
+zero of the determinant of its rational gauge gives
+\((d'-1)(s-s')\in\mathbb Z\), since the two untwisted line residues
+have the same trace. Comparing the lowest Laurent coefficient of
+the gauge itself gives \(d'(s-s')\in\mathbb Z\), since differences
+of the untwisted residue eigenvalues are multiples of \(1/d'\).
+Thus \(s=s'\). Cancelling the common residue twist leaves the
+constant shift ruled out by the first slope exclusion.
+
+The commutator of lifts from the \(P\)- and \(Q_s\)-isotypic parts
+now has only the chosen \(M_sE_a\) entry, which can be prescribed
+arbitrarily. As before, this translates the actual column in all
+directions while fixing the line data and every other column.
+The square parametrization and denominator estimate used above
+apply to all fixed polynomial marks and phases. Specializing the
+combined and line systems at \(z=1\) by Siegel--Shidlovskii gives
+the asserted independence. Reflection kills odd marks in \(Y\).
+Twisted reduction in \(Y\) lowers each exponent at least \(r-1\)
+to zero or by \(r\), up to faces. Reduction in \(X\) then leaves
+the displayed basis. The coefficient argument of
+Corollary~\ref{cor:triangle-polynomial} proves the presentation.
+\end{proof}
+
+\subsection{Monomial markers for the higher powers}
+
+The vertical periods themselves detect the cases where all interior
+remainders vanish. Write \(t_1=X+1/2,\ t_2=(1-2X+2Y)/4\) and
+\(\ell=1-t_1-t_2\) as before.
+
+\begin{theorem}\label{thm:power-marks}
+Assume the shape hypotheses of Theorem~\ref{thm:power-lines} and
+suppose at some place over two, normalized by \(v(2)=1\), that
+\[
+ d-r+v(rA)>1 .
+\]
+This holds for \(A=2\) for every allowed \(d,r\). For all nonnegative
+integers \(a,j,k\) and every nonzero algebraic \(\xi\),
+\[
+ \int_T t_1^a t_2^j\ell^k e^{\xi q_{d,r,A}}\dd X\dd Y
+\]
+is transcendental over the field generated over \(\K\) by the
+marked sloping edges and vertex exponentials of this triangle.
+\end{theorem}
+
+\begin{proof}
+For one tuple, the \(F_s\) are jointly algebraically independent
+over the slope and vertex field. Indeed lifts from the \(Q_s\)
+components in the preceding proof translate the corresponding
+\(F_s\) freely and fix the other vertical periods, slopes and
+vertices. Apply the same transcendence degree specialization to
+the edge systems with and without the vertical periods. Together
+with Theorem~\ref{thm:power-lines}, this reduces the assertion to
+survival of one interior or vertical coefficient.
+
+Put \(x=1-2X\), \(N=j+k\), \(h=1/\xi\), \(u=2^rh/(rA)\) and
+\(d_i=[w^i](1+w)^j(1-w)^k\). After removing an overall nonzero
+constant the marker is \((2-x)^a(x+2Y)^j(x-2Y)^k\). The coefficient
+of \((2Y)^b\) after transverse reduction for even \(0\le b\le r-2\)
+is \((2-x)^a Q_b(x)\), where
+\[
+ Q_b(x)=\sum_{b+rl\le N}d_{b+rl}
+    \prod_{i=0}^{l-1}(b+1+ri)\,(-u)^l x^{N-b-rl}.
+\]
+Indeed each reduction of \((2Y)^{b+r(l+1)}\) contributes
+\(-(b+1+rl)u\). Its boundary terms are on the slopes alone.
+
+Suppose all interior and vertical coefficients vanish. For every
+nonzero \(Q_b\), reduction in \(X\) then gives
+\[
+ (2-x)^a Q_b=\big((1-x)^{d-1}-2^{d-1}\big)P+\theta P',
+ \qquad P(2)=0,\qquad \theta=2^dh .
+\]
+The operator is \(-2^{d-1}(h\partial_X+p')\) in the \(x\)-coordinate.
+The derivative forces \(P\) to be divisible by \((x-2)^{a+1}\).
+Writing \(P=(-1)^a(x-2)^{a+1}U\) gives
+\[
+ Q_b=\big[(x-2)((1-x)^{d-1}-2^{d-1})+(a+1)\theta\big]U
+           +\theta(x-2)U'.
+\]
+This operator raises degree by \(d\) with leading coefficient a unit.
+
+If \(v(u)>0\), use \(b=0\). Then \(v(\theta)>0\), and descending
+division gives integral \(U\). Reduction modulo the maximal ideal
+would make \(x^N\) divisible by \(1-x\), a contradiction.
+
+If \(v(u)\le0\), choose \(b\) congruent modulo \(r\) to
+\(2\lfloor N/2\rfloor\). The last summand has degree
+\(\epsilon=N\bmod 2\) and odd integer coefficient before the
+power of \(-u\), since the generating polynomial reduces to
+\((1+w)^N\) and every factor in the product is odd.
+Choose \(\delta^r=u\), put \(x=\delta y\), \(y_0=2/\delta\),
+and divide the identity by \(\delta^{N-b}\). With
+\(V(y)=\delta^{d-N+b}U(\delta y)\), the right side is
+\[
+ \big[(y-y_0)((1/\delta-y)^{d-1}-y_0^{d-1})+(a+1)R\big]V
+       + R(y-y_0)V',\qquad R=\theta/\delta^d .
+\]
+Now \(v(R)=d-r+v(rA)+(r-d)v(\delta)>1\), and the left side has
+integral coefficients with a unit in degree \(\epsilon\). Again
+\(V\) is integral by descending division. If \(v(\delta)<0\) the
+right side reduces to a multiple of \(y^d\), impossible. Otherwise
+\(v(y_0)=1\), so the left side at \(y_0\) has valuation
+\(\epsilon\) by its unique lowest term, whereas the right side
+has valuation greater than one. This proves the theorem.
+\end{proof}
+
+\begin{corollary}\label{cor:power-factorial}
+Keep \(d,r,A\) as in Theorem~\ref{thm:power-marks}. Let \(n\ge3\),
+\(D\ge d+1\), \(S=\sum x_i\) and put
+\[
+ f=S^D+D\xi S^{D-1}
+ q_{d,r,A}\bigl(x_1/S-1/2,(x_1+2x_2)/S-1\bigr)+R_0,
+ \qquad \deg R_0\le D-2.
+\]
+For arbitrary complex \(\xi,R_0\) and every fixed monomial \(x^\mu\),
+\(\Lcal_n(x^\mu f^m)\ne0\) for all sufficiently large \(m\).
+The conclusion holds also for positive algebraic Gamma shapes with
+\(\alpha_1,\alpha_2,\sum_{i\ge3}\alpha_i\) integers.
+\end{corollary}
+
+\begin{proof}
+The displayed expression is polynomial by the degree bound. Absorb
+the monomial into the Gamma shapes using
+\(\Lcal_\alpha(x^\mu f^m)=\prod_i(\alpha_i)_{\mu_i}
+\Lcal_{\alpha+\mu}(f^m)\). The radial limit in the proof of
+Theorem~\ref{thm:FC} has marker exponents given by the three grouped
+shifted shapes minus one. Its nonzero normalization multiplies the
+integral of Theorem~\ref{thm:power-marks} for nonzero algebraic
+\(\xi\), and the integral is positive at zero. The same simultaneous
+algebraic specialization of infinitely many zero moments proves
+the assertion for complex parameters.
+\end{proof}
+
+
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
 exposition, proof review and verification code.

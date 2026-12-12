@@ -78207,7 +78207,8 @@
         "Paper VI v2 gives eventual nonvanishing for coupled cube and single-simplex monomial phases, and extends two retained Gamma families to eventual nonvanishing at complex parameters.",
         "The exact dyadic resultant closes all-index coprimality for the original elliptic recurrence. The separate vertical-edge argument gives all-algebraic-scale transcendence, and radial limits and specialization give eventual nonvanishing at every complex scale for the stated ordinary, Gamma and block-radial elliptic families.",
         "The elliptic moment theorem now permits any fixed monomial multiplier.",
-        "The elliptic moment proof widens the dyadic range and removes the condition on c at even transverse marker degree. The marked elliptic triangles jointly generate a polynomial ring over all compact polynomial affine-line periods, with two variables per distinct real algebraic shape A>0,c>1/4 and nonzero algebraic scale. This covers all mixed critical-value collisions."
+        "The elliptic moment proof widens the dyadic range and removes the condition on c at even transverse marker degree. The marked elliptic triangles jointly generate a polynomial ring over all compact polynomial affine-line periods, with two variables per distinct real algebraic shape A>0,c>1/4 and nonzero algebraic scale. This covers all mixed critical-value collisions.",
+        "For X-X^d/d+AY^r with d>=3, even 2<=r<=d and real algebraic A>1, each nonzero algebraic scale gives (d-1)r/2 independent triangle periods over all compact polynomial line periods. Joint comparison uses distinct v2(r) for common d,A,xi. Marked factorial and Gamma results at all complex scales require d-r+v(rA)>1, always satisfied for A=2."
       ],
       "gap_ids": [
         "FACTORIAL-GENERAL-FC",
@@ -78344,7 +78345,8 @@
         "GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIME-PRIME-PLUS-TEN",
         "VERIFY-EIT-VI-ELLIPTIC-ALL-SCALE-PROOFS",
         "GAP-EIT-ELLIPTIC-RESONANT-POLYNOMIAL-PERIOD-COMPARISON",
-        "GAP-EIT-ELLIPTIC-MIXED-SLOPE-COLLISION-COMPARISON"
+        "GAP-EIT-ELLIPTIC-MIXED-SLOPE-COLLISION-COMPARISON",
+        "GAP-EIT-POWER-TRIANGLE-SHARED-VERTICAL-EXPONENTS"
       ],
       "scope_note": " The dense univariate quadratic sharp-window problem is proved by the complete divided-power argument. Its earlier partial resonance frontier and exact equivalence also yield all remaining rational pair coprimality; full binary quadratic SFC and SFC(2) remain open. The new no-carry ordinary Newton-polygon/factor-degree proof removes the height guard and strengthens a necessary dense resonance criterion. Hurwitz integrality is not asserted, and the no-height packet alone supplies no universal Dense seed. Quadraticmomentnativepolygons now transfer atalloddprimeunitconstants, withfull equalityforpdividingmomentindex and a precise genericinitialblock. Bounded degree capacities give additional necessary resonance constraints; that native-polygon packet alone supplies no full quadratic Strong Factorial seed. The existing dense quadratic/residual-coprimality equivalence extends to restricted four-term binary and five-term ternary classes by a reversible linear-adjunction proof. All four restricted members are now proved via the complete Dense theorem; full binary/SFC2/SFC3 goals are not equivalent. The dense univariate quadratic support-three Strong Factorial window is proved by an independent divided-power Hensel factorization and different argument. Existing written equivalences propagate exactly the restricted assertions; full inhomogeneous binary quadratic, SFC(2) and SFC(3) goals remain open. Every nonzero one-variable polynomial of degree at most2 satisfies the actual-support Strong Factorial window. Independently proved sparse strata extend the existing Dense equivalence to this all-support assertion. Full binary quadratic SFC, SFC2 and SFC3 are not concluded. Additional exact binary quadratic sectors: even four-term phases on b=2a,b=2c,a=c; and every nonzero g(x+y) with deg g<=2, with actual support windows. These do not prove the full binary quadratic or SFC2/SFC3 goals. Symmetric bilinear four-support and full symmetric six-support binary quadratics have all-field Strong Factorial windows, with exact four-window transport to the five-term affine-face sector. General binary quadratic SFC/SFC2/SFC3 remain OPEN; no-cross symmetric five-support is a separate OPEN target. Local quadratic face-forcing branches v2z=-1 and>=1 are excluded. Exact exceptional quadratic-family pair-coprimeness is equivalent to the still-OPEN universalT3 gate; it conditionally suffices for the existing symmetric b0 five-window. Necessary prefix starts below46 are excluded without claiming universal closure. Full binary/SFC2/SFC3 remain OPEN. Exact q1/q2 exceptional pairs are coprime; actual symmetric five-moment prefix extends through2641. The remaining q>=5 pair criterion is a new OPEN member equivalent to oldR using proved finite context, retaining oldR/U and b0 only as conditional targets. No infinite/fullbinary/SFC2/SFC3 assertion is proved."
     },
@@ -324969,7 +324971,7 @@
           },
           {
             "path": "../unpublished/elliptic-factorial-moments/main.tex",
-            "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+            "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
             "locator": "thm:period and lem:local, direct proof with the vertical edge"
           }
         ]
@@ -325004,7 +325006,7 @@
           },
           {
             "path": "../unpublished/elliptic-factorial-moments/main.tex",
-            "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+            "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
             "locator": "th:main, the all-index proof"
           }
         ]
@@ -393130,12 +393132,12 @@
         "sources": [
           {
             "path": "../unpublished/elliptic-factorial-moments/main.tex",
-            "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+            "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
             "locator": "lem:airy, the two Airy series, valuation recursions and translation by a dyadically integral rational c"
           },
           {
             "path": "../unpublished/elliptic-factorial-moments/main.tex",
-            "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+            "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
             "locator": "lem:airy"
           }
         ]
@@ -393152,7 +393154,7 @@
         "sources": [
           {
             "path": "../unpublished/elliptic-factorial-moments/main.tex",
-            "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+            "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
             "locator": "lem:factor"
           }
         ]
@@ -393169,7 +393171,7 @@
         "sources": [
           {
             "path": "../unpublished/elliptic-factorial-moments/main.tex",
-            "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+            "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
             "locator": "th:main"
           }
         ]
@@ -393186,7 +393188,7 @@
         "sources": [
           {
             "path": "../unpublished/elliptic-factorial-moments/main.tex",
-            "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+            "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
             "locator": "cor:deform"
           }
         ]
@@ -393203,12 +393205,12 @@
         "sources": [
           {
             "path": "../unpublished/elliptic-factorial-moments/main.tex",
-            "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+            "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
             "locator": "lem:local and the exact exceptional shape immediately following its proof"
           },
           {
             "path": "../unpublished/elliptic-factorial-moments/main.tex",
-            "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+            "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
             "locator": "Specialization of the scaled three-coefficient lemma to the original dyadic range"
           }
         ]
@@ -393225,12 +393227,12 @@
         "sources": [
           {
             "path": "../unpublished/elliptic-factorial-moments/main.tex",
-            "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+            "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
             "locator": "lem:ind and the eight-component system and E-function verification in the proof of thm:period"
           },
           {
             "path": "../unpublished/elliptic-factorial-moments/main.tex",
-            "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+            "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
             "locator": "lem:ind"
           }
         ]
@@ -393247,7 +393249,7 @@
         "sources": [
           {
             "path": "../unpublished/elliptic-factorial-moments/main.tex",
-            "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+            "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
             "locator": "thm:period"
           }
         ]
@@ -393264,7 +393266,7 @@
         "sources": [
           {
             "path": "../unpublished/elliptic-factorial-moments/main.tex",
-            "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+            "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
             "locator": "thm:FC"
           }
         ]
@@ -393292,7 +393294,7 @@
         "sources": [
           {
             "path": "../unpublished/elliptic-factorial-moments/main.tex",
-            "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+            "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
             "locator": "Corollary cor:block, imported Theorem 8.1 at exactly the block-radial top layer"
           },
           {
@@ -393314,7 +393316,7 @@
         "sources": [
           {
             "path": "../unpublished/elliptic-factorial-moments/main.tex",
-            "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+            "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
             "locator": "cor:block"
           }
         ]
@@ -393331,7 +393333,7 @@
         "sources": [
           {
             "path": "../unpublished/elliptic-factorial-moments/main.tex",
-            "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+            "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
             "locator": "cor:generic"
           }
         ]
@@ -393340,7 +393342,7 @@
         "id": "VERIFY-EIT-VI-ELLIPTIC-ALL-SCALE-PROOFS",
         "title": "Independent review of the elliptic resultant and all-scale period proofs",
         "kind": "gap",
-        "scope": "Review the translated Airy coefficient estimate, the cyclic lattice and padded determinant, and independently audit vertical Stokes signs, the rational coefficient and Riccati obstructions, Beukers lifting at nonzero scales and the ordinary, Gamma and block transfers. Review the scaled dyadic enlargement and the rational nonsplitting and adjacent-block commutator constructions at A=3. Audit vertical isotypic separation for mixed packets and the extension to the entire compact affine-line algebra.",
+        "scope": "Review the translated Airy coefficient estimate, the cyclic lattice and padded determinant, and independently audit vertical Stokes signs, the rational coefficient and Riccati obstructions, Beukers lifting at nonzero scales and the ordinary, Gamma and block transfers. Review the scaled dyadic enlargement and the rational nonsplitting and adjacent-block commutator constructions at A=3. Audit vertical isotypic separation for mixed packets and the extension to the entire compact affine-line algebra. Independently check the higher-power slope exclusions, vertical residue separation, scaled monomial reduction and Gamma transfer.",
         "topic": "factorial",
         "status": "open",
         "origin": "internal",
@@ -393352,7 +393354,7 @@
         "sources": [
           {
             "path": "../unpublished/elliptic-factorial-moments/verification.json",
-            "sha256": "3a0268ca863855df80e6915593e64498633f252617947c7247a59984744f69cb",
+            "sha256": "a80ca771504faf2b0b0cde00ef24c5bb165a7812c4998e8fa855e46c67bd6c0c",
             "locator": "Internal mathematical audit, exact replay and pending review scope"
           }
         ]
@@ -393622,7 +393624,7 @@
         "sources": [
           {
             "path": "../unpublished/elliptic-factorial-moments/main.tex",
-            "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+            "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
             "locator": "cor:monomial"
           }
         ]
@@ -393675,12 +393677,12 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "98f686604c4d5899db6f32796824ad6c0ba62fc5642b9a231b4520d51a26f284",
+            "sha256": "fb5d8417eff5d2337fd530198c66a258cf4bc307c51cb675f3c03a4dfaf3e061",
             "locator": "Theorem: Algebraic independence over the boundary field"
           },
           {
             "path": "../unpublished/elliptic-factorial-moments/main.tex",
-            "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+            "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
             "locator": "thm:triangle-independence"
           }
         ]
@@ -393697,12 +393699,12 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "98f686604c4d5899db6f32796824ad6c0ba62fc5642b9a231b4520d51a26f284",
+            "sha256": "fb5d8417eff5d2337fd530198c66a258cf4bc307c51cb675f3c03a4dfaf3e061",
             "locator": "Theorem: Polynomial normal form at one scale"
           },
           {
             "path": "../unpublished/elliptic-factorial-moments/main.tex",
-            "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+            "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
             "locator": "cor:triangle-polynomial"
           }
         ]
@@ -393719,7 +393721,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "98f686604c4d5899db6f32796824ad6c0ba62fc5642b9a231b4520d51a26f284",
+            "sha256": "fb5d8417eff5d2337fd530198c66a258cf4bc307c51cb675f3c03a4dfaf3e061",
             "locator": "Theorem: Joint comparison at several scales"
           }
         ]
@@ -393736,7 +393738,7 @@
         "sources": [
           {
             "path": "../unpublished/elliptic-factorial-moments/main.tex",
-            "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+            "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
             "locator": "thm:triangle-independence and cor:triangle-polynomial"
           }
         ],
@@ -393799,12 +393801,12 @@
         "sources": [
           {
             "path": "../unpublished/elliptic-factorial-moments/main.tex",
-            "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+            "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
             "locator": "lem:local"
           },
           {
             "path": "../unpublished/elliptic-factorial-moments/check_vertical_edge.py",
-            "sha256": "cc6834b569be701c4f7050430ff7a372ef1ac9d5cdf118ef5ade6fc67310df91",
+            "sha256": "c0ca52756d8363a798caa70d1879fc27391627b22103fc9b74a872ed9312edd5",
             "locator": "Finite marked coefficient gcd checks in the widened valuation range"
           }
         ]
@@ -393821,7 +393823,7 @@
         "sources": [
           {
             "path": "../unpublished/elliptic-factorial-moments/main.tex",
-            "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+            "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
             "locator": "thm:period and cor:monomial, three coefficients and regular-point lifting"
           }
         ]
@@ -393838,7 +393840,7 @@
         "sources": [
           {
             "path": "../unpublished/elliptic-factorial-moments/main.tex",
-            "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+            "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
             "locator": "thm:FC and cor:monomial, widened shape and parity conditions"
           }
         ]
@@ -393855,12 +393857,12 @@
         "sources": [
           {
             "path": "../unpublished/elliptic-factorial-moments/main.tex",
-            "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+            "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
             "locator": "thm:triangle-independence, trace-free slope and vertical commutator at A=3"
           },
           {
             "path": "../unpublished/elliptic-factorial-moments/check_vertical_edge.py",
-            "sha256": "cc6834b569be701c4f7050430ff7a372ef1ac9d5cdf118ef5ade6fc67310df91",
+            "sha256": "c0ca52756d8363a798caa70d1879fc27391627b22103fc9b74a872ed9312edd5",
             "locator": "Exact resonant twist, slopes and endpoint forcing"
           }
         ]
@@ -393895,7 +393897,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "98f686604c4d5899db6f32796824ad6c0ba62fc5642b9a231b4520d51a26f284",
+            "sha256": "fb5d8417eff5d2337fd530198c66a258cf4bc307c51cb675f3c03a4dfaf3e061",
             "locator": "Theorem: Joint comparison at several scales"
           }
         ],
@@ -393986,6 +393988,111 @@
         "origin": "internal",
         "dependency_coverage": "partial",
         "assessment": "Internal directed arithmetic with Arb. Replay OPENBLAS_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_junction_transport.py. Numerical solvers only propose the stored certificates."
+      },
+      {
+        "id": "EXT-EIT-III-CONSTANT-RATIONAL-HORIZONTAL-MAPS",
+        "title": "Rational horizontal maps of polynomial line systems are constant",
+        "kind": "source",
+        "scope": "Paper III Theorem 3.2 for the trivial exponential group. For a finite direct sum of reduced polynomial line systems C+D/z every rational horizontal endomorphism is constant and commutes with C,D. A rational horizontal map of two blocks occurs in that direct sum.",
+        "topic": "factorial",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/sources/long-eit-iii-92db79e.tex",
+            "sha256": "4f1cb54e3b6aab6af1add1da97635b165fe1df9f91e86a79078e588717caaa76",
+            "locator": "thm:endomorphism-normal-form"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "FACT-EIT-POWER-TRIANGLE-POLYNOMIAL-PERIODS",
+        "title": "Polynomial comparison for higher even transverse powers",
+        "kind": "claim",
+        "scope": "For q=X-X^d/d+AY^r on T with d>=3, even 2<=r<=d, real algebraic A>1 and nonzero algebraic scale xi, the (d-1)r/2 interior marks X^j Y^b with 0<=j<=d-2 and even 0<=b<=r-2 are independent over the field of all compact polynomial line periods. Jointly for finite lists of distinct tuples require different v2(r) when d,A,xi agree. Reflection, twisted Stokes, linearity, multiplication and the line rules give the complete polynomial presentation, including degenerate critical points.",
+        "topic": "factorial",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "../unpublished/elliptic-factorial-moments/main.tex",
+            "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
+            "locator": "thm:power-lines"
+          },
+          {
+            "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
+            "sha256": "fb5d8417eff5d2337fd530198c66a258cf4bc307c51cb675f3c03a4dfaf3e061",
+            "locator": "Higher even transverse powers"
+          },
+          {
+            "path": "../unpublished/elliptic-factorial-moments/check_vertical_edge.py",
+            "sha256": "c0ca52756d8363a798caa70d1879fc27391627b22103fc9b74a872ed9312edd5",
+            "locator": "Finite slope and cyclic matrix controls in test_power_triangles"
+          }
+        ]
+      },
+      {
+        "id": "FACT-EIT-POWER-TRIANGLE-MONOMIAL-TRANSCENDENCE",
+        "title": "Higher-power barycentric monomials at every algebraic scale",
+        "kind": "claim",
+        "scope": "For one higher-power triangle as in the polynomial comparison, suppose d-r+v(rA)>1 for a normalized place over two. At every nonzero algebraic scale, every barycentric monomial period is transcendental over the field generated by the marked sloping edges and vertices. Includes A=2 for every d>=3 and even 2<=r<=d.",
+        "topic": "factorial",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "../unpublished/elliptic-factorial-moments/main.tex",
+            "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
+            "locator": "thm:power-marks"
+          },
+          {
+            "path": "../unpublished/elliptic-factorial-moments/check_vertical_edge.py",
+            "sha256": "c0ca52756d8363a798caa70d1879fc27391627b22103fc9b74a872ed9312edd5",
+            "locator": "Finite exact marked reduction and gcd controls in test_power_triangles"
+          }
+        ]
+      },
+      {
+        "id": "FACT-EIT-POWER-TRIANGLE-ALL-SCALE-MOMENTS",
+        "title": "Higher-power factorial and Gamma moments at every complex scale",
+        "kind": "claim",
+        "scope": "For n>=3, D>=d+1, the leading term S^D with S=sum x_i, next layer D xi S^(D-1) q(x1/S-1/2,(x1+2x2)/S-1), q=X-X^d/d+AY^r, and arbitrary lower terms of degree <=D-2, every fixed monomial multiplier has eventually nonzero factorial moments for every complex xi. Assume d>=3, even 2<=r<=d, A>1 real algebraic, d-r+v(rA)>1 at a normalized place over two. Includes A=2. Also valid for positive algebraic Gamma shapes with integral first and second shapes and integral remaining sum.",
+        "topic": "factorial",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "../unpublished/elliptic-factorial-moments/main.tex",
+            "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
+            "locator": "cor:power-factorial"
+          }
+        ]
+      },
+      {
+        "id": "GAP-EIT-POWER-TRIANGLE-SHARED-VERTICAL-EXPONENTS",
+        "title": "Joint higher-power triangles with coincident vertical exponents",
+        "kind": "gap",
+        "scope": "Determine the joint polynomial relations over the full compact polynomial line algebra when tuples with common d,A,xi and distinct even r have equal v2(r), starting with d>=6 and r=2,6. The individual tuple presentations are known.",
+        "topic": "factorial",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
+            "sha256": "fb5d8417eff5d2337fd530198c66a258cf4bc307c51cb675f3c03a4dfaf3e061",
+            "locator": "Further scope"
+          }
+        ],
+        "endpoint_role": "stronger_theorem",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "next_action": "Analyze the two different slopes when the vertical commutator translates only a common column, beginning at exponent 1/2 for transverse powers two and six."
       }
     ],
     "implications": [
@@ -621969,7 +622076,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+          "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
           "locator": "lem:factor, generating function (6) and the multiplication recurrence"
         },
         "dependency_coverage": "partial"
@@ -621983,7 +622090,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+          "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
           "locator": "th:main, cyclic vector and determinant in the monomial basis"
         },
         "dependency_coverage": "partial"
@@ -621998,7 +622105,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+          "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
           "locator": "cor:deform, the translated Airy system and odd Hermite parameter"
         },
         "dependency_coverage": "partial"
@@ -622012,7 +622119,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+          "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
           "locator": "th:main, padded resultant and the two initial pairs"
         },
         "dependency_coverage": "partial"
@@ -622029,7 +622136,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+          "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
           "locator": "thm:period, Stokes expansion and ordinary-point linear lifting"
         },
         "dependency_coverage": "partial"
@@ -622043,7 +622150,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+          "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
           "locator": "thm:period at A=c=1"
         },
         "dependency_coverage": "partial"
@@ -622058,7 +622165,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+          "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
           "locator": "thm:FC, radial coefficient limit, grouped Dirichlet law and weak Nullstellensatz"
         },
         "dependency_coverage": "partial"
@@ -622072,7 +622179,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+          "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
           "locator": "thm:FC at A=c=1"
         },
         "dependency_coverage": "partial"
@@ -622088,7 +622195,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+          "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
           "locator": "cor:block, factorization and specialization"
         },
         "dependency_coverage": "partial"
@@ -622102,7 +622209,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+          "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
           "locator": "cor:generic, constructible projection and the dense grid of odd integer shapes"
         },
         "dependency_coverage": "partial"
@@ -622116,7 +622223,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+          "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
           "locator": "th:main, restrict the indices to 0 through 198"
         },
         "dependency_coverage": "partial"
@@ -622130,7 +622237,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+          "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
           "locator": "th:main, restrict the indices to 0 through 1000000"
         },
         "dependency_coverage": "partial"
@@ -622144,7 +622251,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+          "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
           "locator": "th:main, restrict to indices p+j with p prime and j between 0 and 10"
         },
         "dependency_coverage": "partial"
@@ -622158,7 +622265,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+          "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
           "locator": "th:main and thm:FC, nonzero algebraic scales on the stated subclass"
         },
         "dependency_coverage": "partial"
@@ -622172,7 +622279,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+          "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
           "locator": "th:main, the empty exceptional-index list works for every fixed support"
         },
         "dependency_coverage": "partial"
@@ -622186,7 +622293,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+          "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
           "locator": "th:main, every assertion conditional on an exceptional scale follows by exclusion"
         },
         "dependency_coverage": "partial"
@@ -622200,7 +622307,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+          "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
           "locator": "th:main, the nearby-prime criterion's conclusion follows unconditionally"
         },
         "dependency_coverage": "partial"
@@ -622395,7 +622502,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+          "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
           "locator": "cor:monomial, edge multiplicity, monic cubic division and fixed shape shifts"
         },
         "dependency_coverage": "partial"
@@ -622413,7 +622520,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+          "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
           "locator": "thm:triangle-independence"
         },
         "dependency_coverage": "partial"
@@ -622428,7 +622535,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+          "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
           "locator": "cor:triangle-polynomial"
         },
         "dependency_coverage": "partial"
@@ -622443,7 +622550,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-          "sha256": "98f686604c4d5899db6f32796824ad6c0ba62fc5642b9a231b4520d51a26f284",
+          "sha256": "fb5d8417eff5d2337fd530198c66a258cf4bc307c51cb675f3c03a4dfaf3e061",
           "locator": "Theorem: Joint comparison at several scales"
         },
         "dependency_coverage": "partial"
@@ -622479,7 +622586,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+          "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
           "locator": "thm:period and cor:monomial, linear specialization of the surviving coefficients"
         },
         "dependency_coverage": "partial"
@@ -622495,7 +622602,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+          "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
           "locator": "thm:FC and cor:monomial, radial moments and shifted Gamma normalization"
         },
         "dependency_coverage": "partial"
@@ -622509,7 +622616,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+          "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
           "locator": "thm:triangle-independence at A=3, preventing a scalar contribution from the slope"
         },
         "dependency_coverage": "partial"
@@ -622524,7 +622631,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+          "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
           "locator": "cor:triangle-polynomial at A=3"
         },
         "dependency_coverage": "partial"
@@ -622538,7 +622645,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-          "sha256": "98f686604c4d5899db6f32796824ad6c0ba62fc5642b9a231b4520d51a26f284",
+          "sha256": "fb5d8417eff5d2337fd530198c66a258cf4bc307c51cb675f3c03a4dfaf3e061",
           "locator": "Theorem: Joint comparison at several scales"
         },
         "dependency_coverage": "partial"
@@ -622576,6 +622683,57 @@
           "path": "plurality-stability/THREE_CELL_UNIQUE_CENTRAL_PREIMAGE.md",
           "sha256": "11e2b8351254deb785fde93cab0597fdfb6ccd42253332ef5a126c85770c6161",
           "locator": "UC1 and UC5–UC8, short pair and transport of fast and slow receivers"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACT-EIT-POWER-TRIANGLE-POLYNOMIAL-PERIODS",
+        "premises": [
+          "EXT-BEUKERS-ORDINARY-POINT-TRANSCENDENCE-DEGREE",
+          "EXT-EIT-III-CONSTANT-RATIONAL-HORIZONTAL-MAPS",
+          "EXT-EIT-III-POLYNOMIAL-KZ",
+          "EXT-EIT-PV-CORRESPONDENCE-REDUCTIVITY",
+          "FACT-EIT-ELLIPTIC-INTERIOR-BOUNDARY-FIELD-INDEPENDENCE",
+          "FACT-EIT-ELLIPTIC-POLYNOMIAL-PERIOD-NORMAL-FORM",
+          "FACT-EIT-I-POLYNOMIAL-MOMENT-PACKAGE"
+        ],
+        "conclusion": "FACT-EIT-POWER-TRIANGLE-POLYNOMIAL-PERIODS",
+        "status": "proved",
+        "proof": {
+          "path": "../unpublished/elliptic-factorial-moments/main.tex",
+          "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
+          "locator": "thm:power-lines"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACT-EIT-POWER-TRIANGLE-MONOMIAL-TRANSCENDENCE",
+        "premises": [
+          "EXT-BEUKERS-ORDINARY-POINT-TRANSCENDENCE-DEGREE",
+          "FACT-EIT-POWER-TRIANGLE-POLYNOMIAL-PERIODS"
+        ],
+        "conclusion": "FACT-EIT-POWER-TRIANGLE-MONOMIAL-TRANSCENDENCE",
+        "status": "proved",
+        "proof": {
+          "path": "../unpublished/elliptic-factorial-moments/main.tex",
+          "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
+          "locator": "thm:power-marks"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACT-EIT-POWER-TRIANGLE-ALL-SCALE-MOMENTS",
+        "premises": [
+          "EXT-EIT-VI-EVENTUAL-SPECIALIZATION",
+          "FACT-EIT-POWER-TRIANGLE-MONOMIAL-TRANSCENDENCE",
+          "FACT-EIT-VI-ELLIPTIC-ADMISSIBLE-SHAPE-ALL-SCALE-MOMENTS"
+        ],
+        "conclusion": "FACT-EIT-POWER-TRIANGLE-ALL-SCALE-MOMENTS",
+        "status": "proved",
+        "proof": {
+          "path": "../unpublished/elliptic-factorial-moments/main.tex",
+          "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
+          "locator": "cor:power-factorial"
         },
         "dependency_coverage": "partial"
       }
@@ -640761,7 +640919,9 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-BEUKERS-ORDINARY-POINT-TRANSCENDENCE-DEGREE",
-                "FACT-EIT-ELLIPTIC-INTERIOR-BOUNDARY-FIELD-INDEPENDENCE"
+                "FACT-EIT-ELLIPTIC-INTERIOR-BOUNDARY-FIELD-INDEPENDENCE",
+                "FACT-EIT-POWER-TRIANGLE-POLYNOMIAL-PERIODS",
+                "FACT-EIT-POWER-TRIANGLE-MONOMIAL-TRANSCENDENCE"
               ],
               "application_locator": "Theorem 1.1 on the line and joint systems at z=1"
             }
@@ -646886,13 +647046,15 @@
             },
             {
               "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-              "locator": "Definition 1.1 and Theorems 1.2 and 2.4 on the full line algebra and homogeneous line modules",
+              "locator": "Definition 1.1 and Theorems 1.2 and 2.4 on the full line algebra and homogeneous line modules Theorem 3.2 for the slope exclusions.",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-EIT-III-POLYNOMIAL-KZ",
                 "FACT-EIT-I-POLYNOMIAL-MOMENT-PACKAGE",
                 "FACT-EIT-ELLIPTIC-POLYNOMIAL-PERIOD-NORMAL-FORM",
-                "FACT-EIT-ELLIPTIC-JOINT-POLYNOMIAL-PERIOD-NORMAL-FORM"
+                "FACT-EIT-ELLIPTIC-JOINT-POLYNOMIAL-PERIOD-NORMAL-FORM",
+                "FACT-EIT-POWER-TRIANGLE-POLYNOMIAL-PERIODS",
+                "EXT-EIT-III-CONSTANT-RATIONAL-HORIZONTAL-MAPS"
               ]
             },
             {
@@ -646903,9 +647065,12 @@
                 "EXT-EIT-III-POLYNOMIAL-KZ",
                 "FACT-EIT-I-POLYNOMIAL-MOMENT-PACKAGE",
                 "FACT-EIT-ELLIPTIC-POLYNOMIAL-PERIOD-NORMAL-FORM",
-                "FACT-EIT-ELLIPTIC-INTERIOR-BOUNDARY-FIELD-INDEPENDENCE"
+                "FACT-EIT-ELLIPTIC-INTERIOR-BOUNDARY-FIELD-INDEPENDENCE",
+                "FACT-EIT-POWER-TRIANGLE-POLYNOMIAL-PERIODS",
+                "FACT-EIT-POWER-TRIANGLE-MONOMIAL-TRANSCENDENCE",
+                "EXT-EIT-III-CONSTANT-RATIONAL-HORIZONTAL-MAPS"
               ],
-              "application_locator": "Definition 1.1 and Theorems 1.2 and 2.4, line algebra evaluation and semisimple line systems"
+              "application_locator": "Definition 1.1 and Theorems 1.2 and 2.4, line algebra evaluation and semisimple line systems Theorem 3.2 for rational maps of the higher-power line systems."
             }
           ],
           "verification": "source_read",
@@ -648489,7 +648654,9 @@
               "nodes": [
                 "EXT-EIT-PV-CORRESPONDENCE-REDUCTIVITY",
                 "FACT-EIT-ELLIPTIC-INTERIOR-BOUNDARY-FIELD-INDEPENDENCE",
-                "FACT-EIT-ELLIPTIC-RESONANT-INTERIOR-TRANSLATIONS"
+                "FACT-EIT-ELLIPTIC-RESONANT-INTERIOR-TRANSLATIONS",
+                "FACT-EIT-POWER-TRIANGLE-POLYNOMIAL-PERIODS",
+                "FACT-EIT-POWER-TRIANGLE-MONOMIAL-TRANSCENDENCE"
               ],
               "application_locator": "Theorems 1.3.9 and 1.5.2 on the joint Picard–Vessiot group and its representations"
             }
@@ -816698,7 +816865,8 @@
           "sha256": "4f1cb54e3b6aab6af1add1da97635b165fe1df9f91e86a79078e588717caaa76",
           "role": "imported-source",
           "claims": [
-            "EXT-EIT-III-POLYNOMIAL-KZ"
+            "EXT-EIT-III-POLYNOMIAL-KZ",
+            "EXT-EIT-III-CONSTANT-RATIONAL-HORIZONTAL-MAPS"
           ],
           "dependencies": [],
           "gaps": [],
@@ -816760,9 +816928,9 @@
               "line": 418,
               "title": "Horizontal endomorphisms after exponential base change",
               "nodes": [
-                "EXT-EIT-III-POLYNOMIAL-KZ"
+                "EXT-EIT-III-CONSTANT-RATIONAL-HORIZONTAL-MAPS"
               ],
-              "mapping_kind": "reference-context"
+              "mapping_kind": "exact-statement"
             },
             {
               "locator": "lem:spectral-gauge",
@@ -1005797,7 +1005965,7 @@
         },
         {
           "path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "sha256": "50ae3b414fc2139bff3a20ceb30f1f77b33fb1809f99f928fb0151e6b891d229",
+          "sha256": "a5be9444e5862db6879b4d27c5e65aa3c242d84c6f1b61143a5786cda18f11cd",
           "role": "manuscript",
           "claims": [
             "FACT-EIT-VI-ELLIPTIC-EXACT-DYADIC-RESULTANT",
@@ -1005820,7 +1005988,10 @@
             "FACT-EIT-ELLIPTIC-RESONANT-INTERIOR-TRANSLATIONS",
             "FACT-EIT-ELLIPTIC-INTERIOR-BOUNDARY-FIELD-INDEPENDENCE",
             "FACT-EIT-ELLIPTIC-POLYNOMIAL-PERIOD-NORMAL-FORM",
-            "GAP-EIT-ELLIPTIC-RESONANT-POLYNOMIAL-PERIOD-COMPARISON"
+            "GAP-EIT-ELLIPTIC-RESONANT-POLYNOMIAL-PERIOD-COMPARISON",
+            "FACT-EIT-POWER-TRIANGLE-POLYNOMIAL-PERIODS",
+            "FACT-EIT-POWER-TRIANGLE-MONOMIAL-TRANSCENDENCE",
+            "FACT-EIT-POWER-TRIANGLE-ALL-SCALE-MOMENTS"
           ],
           "dependencies": [
             "EXT-EIT-BEUKERS-POLYNOMIAL-LIFTING",
@@ -1005832,12 +1006003,13 @@
             "EXT-EIT-PV-CORRESPONDENCE-REDUCTIVITY",
             "EXT-EIT-III-POLYNOMIAL-KZ",
             "EXT-EIT-V-ELLIPTIC-HOMOGENEOUS-GROUP",
-            "FACT-EIT-I-POLYNOMIAL-MOMENT-PACKAGE"
+            "FACT-EIT-I-POLYNOMIAL-MOMENT-PACKAGE",
+            "EXT-EIT-III-CONSTANT-RATIONAL-HORIZONTAL-MAPS"
           ],
           "gaps": [
             "VERIFY-EIT-VI-ELLIPTIC-ALL-SCALE-PROOFS"
           ],
-          "explanation": "Canonical proofs of the dyadic resultant, triangle and factorial moment theorems, joint vertical commutator and complete polynomial comparison over the compact polynomial affine-line algebra.",
+          "explanation": "Canonical proofs of the dyadic resultant, triangle and factorial moment theorems, joint vertical commutator and complete polynomial comparison over the compact polynomial affine-line algebra. Higher even powers use the constant rational horizontal maps of line systems and the separate vertical residues.",
           "statements": [
             {
               "locator": "th:main",
@@ -1005926,12 +1006098,30 @@
                 "FACT-EIT-ELLIPTIC-POLYNOMIAL-PERIOD-NORMAL-FORM",
                 "GAP-EIT-ELLIPTIC-RESONANT-POLYNOMIAL-PERIOD-COMPARISON"
               ]
+            },
+            {
+              "locator": "thm:power-lines",
+              "nodes": [
+                "FACT-EIT-POWER-TRIANGLE-POLYNOMIAL-PERIODS"
+              ]
+            },
+            {
+              "locator": "thm:power-marks",
+              "nodes": [
+                "FACT-EIT-POWER-TRIANGLE-MONOMIAL-TRANSCENDENCE"
+              ]
+            },
+            {
+              "locator": "cor:power-factorial",
+              "nodes": [
+                "FACT-EIT-POWER-TRIANGLE-ALL-SCALE-MOMENTS"
+              ]
             }
           ]
         },
         {
           "path": "../unpublished/elliptic-factorial-moments/README.md",
-          "sha256": "826364ffb4e9ee835dd6264c95e5b19cf0dad83c7b5b2dcfbb2dca47130e8f63",
+          "sha256": "dd9be3d3da3362118d1f168b38d274a61e121c742b07a98d8d88d83e038cb2ba",
           "role": "documentation",
           "claims": [
             "FACT-EIT-VI-ELLIPTIC-EXACT-DYADIC-RESULTANT",
@@ -1005942,7 +1006132,10 @@
             "FACT-EIT-VI-ELLIPTIC-SCALED-DYADIC-MOMENTS",
             "FACT-EIT-ELLIPTIC-RESONANT-INTERIOR-TRANSLATIONS",
             "FACT-EIT-ELLIPTIC-POLYNOMIAL-PERIOD-NORMAL-FORM",
-            "FACT-EIT-ELLIPTIC-INTERIOR-BOUNDARY-FIELD-INDEPENDENCE"
+            "FACT-EIT-ELLIPTIC-INTERIOR-BOUNDARY-FIELD-INDEPENDENCE",
+            "FACT-EIT-POWER-TRIANGLE-POLYNOMIAL-PERIODS",
+            "FACT-EIT-POWER-TRIANGLE-MONOMIAL-TRANSCENDENCE",
+            "FACT-EIT-POWER-TRIANGLE-ALL-SCALE-MOMENTS"
           ],
           "dependencies": [],
           "gaps": [
@@ -1005953,7 +1006146,7 @@
         },
         {
           "path": "../unpublished/elliptic-factorial-moments/metadata.json",
-          "sha256": "d620211cf9fb435410112f43b4990b65ddeae5775dbe456cc752b50858343d6a",
+          "sha256": "2c1abfd00f8ba56791a1d7890be5a25927c176b3b18328c0e4c1277d9b3c2f99",
           "role": "documentation",
           "claims": [
             "FACT-EIT-VI-ELLIPTIC-EXACT-DYADIC-RESULTANT",
@@ -1005964,7 +1006157,10 @@
             "FACT-EIT-VI-ELLIPTIC-SCALED-DYADIC-MOMENTS",
             "FACT-EIT-ELLIPTIC-RESONANT-INTERIOR-TRANSLATIONS",
             "FACT-EIT-ELLIPTIC-POLYNOMIAL-PERIOD-NORMAL-FORM",
-            "FACT-EIT-ELLIPTIC-INTERIOR-BOUNDARY-FIELD-INDEPENDENCE"
+            "FACT-EIT-ELLIPTIC-INTERIOR-BOUNDARY-FIELD-INDEPENDENCE",
+            "FACT-EIT-POWER-TRIANGLE-POLYNOMIAL-PERIODS",
+            "FACT-EIT-POWER-TRIANGLE-MONOMIAL-TRANSCENDENCE",
+            "FACT-EIT-POWER-TRIANGLE-ALL-SCALE-MOMENTS"
           ],
           "dependencies": [],
           "gaps": [
@@ -1005975,7 +1006171,7 @@
         },
         {
           "path": "../unpublished/elliptic-factorial-moments/elliptic-factorial-moments.pdf",
-          "sha256": "8886c901239ab5e9b4eb673e6678ad26682ddcd0cae5ca32bbae7327784cc770",
+          "sha256": "b1028414f9bb76f0264dd34aeb9f184bca69cc67ee86f68818e6d3867ae47ad6",
           "role": "documentation",
           "claims": [
             "FACT-EIT-VI-ELLIPTIC-EXACT-DYADIC-RESULTANT",
@@ -1005986,7 +1006182,10 @@
             "FACT-EIT-VI-ELLIPTIC-SCALED-DYADIC-MOMENTS",
             "FACT-EIT-ELLIPTIC-RESONANT-INTERIOR-TRANSLATIONS",
             "FACT-EIT-ELLIPTIC-POLYNOMIAL-PERIOD-NORMAL-FORM",
-            "FACT-EIT-ELLIPTIC-INTERIOR-BOUNDARY-FIELD-INDEPENDENCE"
+            "FACT-EIT-ELLIPTIC-INTERIOR-BOUNDARY-FIELD-INDEPENDENCE",
+            "FACT-EIT-POWER-TRIANGLE-POLYNOMIAL-PERIODS",
+            "FACT-EIT-POWER-TRIANGLE-MONOMIAL-TRANSCENDENCE",
+            "FACT-EIT-POWER-TRIANGLE-ALL-SCALE-MOMENTS"
           ],
           "dependencies": [],
           "gaps": [
@@ -1005997,7 +1006196,7 @@
         },
         {
           "path": "../unpublished/elliptic-factorial-moments/SHA256SUMS.txt",
-          "sha256": "374bf2f93d77e987ad5ee637db53ee4b27ed4a375bcd6dd2cf20b2797fea49c7",
+          "sha256": "6e7cb9eed68bc34033f04688f0206134aaeefe87ff75628353860e6cd706bcaa",
           "role": "documentation",
           "claims": [
             "FACT-EIT-VI-ELLIPTIC-EXACT-DYADIC-RESULTANT",
@@ -1006008,7 +1006207,10 @@
             "FACT-EIT-VI-ELLIPTIC-SCALED-DYADIC-MOMENTS",
             "FACT-EIT-ELLIPTIC-RESONANT-INTERIOR-TRANSLATIONS",
             "FACT-EIT-ELLIPTIC-POLYNOMIAL-PERIOD-NORMAL-FORM",
-            "FACT-EIT-ELLIPTIC-INTERIOR-BOUNDARY-FIELD-INDEPENDENCE"
+            "FACT-EIT-ELLIPTIC-INTERIOR-BOUNDARY-FIELD-INDEPENDENCE",
+            "FACT-EIT-POWER-TRIANGLE-POLYNOMIAL-PERIODS",
+            "FACT-EIT-POWER-TRIANGLE-MONOMIAL-TRANSCENDENCE",
+            "FACT-EIT-POWER-TRIANGLE-ALL-SCALE-MOMENTS"
           ],
           "dependencies": [],
           "gaps": [
@@ -1006019,7 +1006221,7 @@
         },
         {
           "path": "../unpublished/elliptic-factorial-moments/verification.json",
-          "sha256": "3a0268ca863855df80e6915593e64498633f252617947c7247a59984744f69cb",
+          "sha256": "a80ca771504faf2b0b0cde00ef24c5bb165a7812c4998e8fa855e46c67bd6c0c",
           "role": "evidence",
           "claims": [
             "FACT-EIT-VI-ELLIPTIC-EXACT-DYADIC-RESULTANT",
@@ -1006029,7 +1006231,10 @@
             "FACT-EIT-VI-ELLIPTIC-SCALED-DYADIC-MOMENTS",
             "FACT-EIT-ELLIPTIC-RESONANT-INTERIOR-TRANSLATIONS",
             "FACT-EIT-ELLIPTIC-POLYNOMIAL-PERIOD-NORMAL-FORM",
-            "FACT-EIT-ELLIPTIC-INTERIOR-BOUNDARY-FIELD-INDEPENDENCE"
+            "FACT-EIT-ELLIPTIC-INTERIOR-BOUNDARY-FIELD-INDEPENDENCE",
+            "FACT-EIT-POWER-TRIANGLE-POLYNOMIAL-PERIODS",
+            "FACT-EIT-POWER-TRIANGLE-MONOMIAL-TRANSCENDENCE",
+            "FACT-EIT-POWER-TRIANGLE-ALL-SCALE-MOMENTS"
           ],
           "dependencies": [],
           "gaps": [
@@ -1006074,36 +1006279,40 @@
         },
         {
           "path": "../unpublished/elliptic-factorial-moments/check_vertical_edge.py",
-          "sha256": "cc6834b569be701c4f7050430ff7a372ef1ac9d5cdf118ef5ade6fc67310df91",
+          "sha256": "c0ca52756d8363a798caa70d1879fc27391627b22103fc9b74a872ed9312edd5",
           "role": "evidence",
           "claims": [
             "FACT-EIT-VI-ELLIPTIC-VERTICAL-EDGE-THREE-COEFFICIENTS",
             "FACT-EIT-VI-ELLIPTIC-VERTICAL-EDGE-PERIOD-INDEPENDENCE",
             "FACT-EIT-VI-ELLIPTIC-SCALED-DYADIC-COEFFICIENTS",
-            "FACT-EIT-ELLIPTIC-RESONANT-INTERIOR-TRANSLATIONS"
+            "FACT-EIT-ELLIPTIC-RESONANT-INTERIOR-TRANSLATIONS",
+            "FACT-EIT-POWER-TRIANGLE-POLYNOMIAL-PERIODS",
+            "FACT-EIT-POWER-TRIANGLE-MONOMIAL-TRANSCENDENCE"
           ],
           "dependencies": [],
           "gaps": [
             "VERIFY-EIT-VI-ELLIPTIC-ALL-SCALE-PROOFS"
           ],
-          "explanation": "Exact finite controls for Stokes division, Taylor integration and the exceptional algebraic shape.",
+          "explanation": "Exact finite controls for Stokes division, Taylor integration and the exceptional algebraic shape. Includes finite cyclic matrix, slope and marked reduction controls for higher powers.",
           "statements": []
         },
         {
           "path": "../unpublished/elliptic-factorial-moments/vertical-edge-checks.txt",
-          "sha256": "23cba4e860bab5e7bb623241d90caf06b49d053b90be2e115ec2d4cf11727c35",
+          "sha256": "05ce556140eb350ed7c8583a0da376a9e23fda6077f1ab70c2365a25ae6b8ff5",
           "role": "evidence",
           "claims": [
             "FACT-EIT-VI-ELLIPTIC-VERTICAL-EDGE-THREE-COEFFICIENTS",
             "FACT-EIT-VI-ELLIPTIC-VERTICAL-EDGE-PERIOD-INDEPENDENCE",
             "FACT-EIT-VI-ELLIPTIC-SCALED-DYADIC-COEFFICIENTS",
-            "FACT-EIT-ELLIPTIC-RESONANT-INTERIOR-TRANSLATIONS"
+            "FACT-EIT-ELLIPTIC-RESONANT-INTERIOR-TRANSLATIONS",
+            "FACT-EIT-POWER-TRIANGLE-POLYNOMIAL-PERIODS",
+            "FACT-EIT-POWER-TRIANGLE-MONOMIAL-TRANSCENDENCE"
           ],
           "dependencies": [],
           "gaps": [
             "VERIFY-EIT-VI-ELLIPTIC-ALL-SCALE-PROOFS"
           ],
-          "explanation": "Exact finite controls for Stokes division, Taylor integration and the exceptional algebraic shape.",
+          "explanation": "Exact finite controls for Stokes division, Taylor integration and the exceptional algebraic shape. Includes finite cyclic matrix, slope and marked reduction controls for higher powers.",
           "statements": []
         },
         {
@@ -1006278,21 +1006487,26 @@
         },
         {
           "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-          "sha256": "98f686604c4d5899db6f32796824ad6c0ba62fc5642b9a231b4520d51a26f284",
+          "sha256": "fb5d8417eff5d2337fd530198c66a258cf4bc307c51cb675f3c03a4dfaf3e061",
           "role": "proof",
           "claims": [
             "FACT-EIT-ELLIPTIC-INTERIOR-BOUNDARY-FIELD-INDEPENDENCE",
             "FACT-EIT-ELLIPTIC-POLYNOMIAL-PERIOD-NORMAL-FORM",
-            "FACT-EIT-ELLIPTIC-JOINT-POLYNOMIAL-PERIOD-NORMAL-FORM"
+            "FACT-EIT-ELLIPTIC-JOINT-POLYNOMIAL-PERIOD-NORMAL-FORM",
+            "FACT-EIT-POWER-TRIANGLE-POLYNOMIAL-PERIODS",
+            "FACT-EIT-POWER-TRIANGLE-MONOMIAL-TRANSCENDENCE",
+            "FACT-EIT-POWER-TRIANGLE-ALL-SCALE-MOMENTS"
           ],
           "dependencies": [
             "FACT-EIT-VI-ELLIPTIC-EXACT-DYADIC-RESULTANT",
             "EXT-EIT-III-POLYNOMIAL-KZ",
-            "FACT-EIT-I-POLYNOMIAL-MOMENT-PACKAGE"
+            "FACT-EIT-I-POLYNOMIAL-MOMENT-PACKAGE",
+            "EXT-EIT-III-CONSTANT-RATIONAL-HORIZONTAL-MAPS"
           ],
           "gaps": [
             "GAP-EIT-ELLIPTIC-RESONANT-POLYNOMIAL-PERIOD-COMPARISON",
-            "GAP-EIT-ELLIPTIC-MIXED-SLOPE-COLLISION-COMPARISON"
+            "GAP-EIT-ELLIPTIC-MIXED-SLOPE-COLLISION-COMPARISON",
+            "GAP-EIT-POWER-TRIANGLE-SHARED-VERTICAL-EXPONENTS"
           ],
           "statements": [
             {
@@ -1017865,13 +1018079,13 @@
         {
           "entrypoint": "../unpublished/elliptic-factorial-moments/main.tex",
           "source_path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "locator": "proof of cor:triangle-polynomial; reference thm:triangle-independence at line 755",
+          "locator": "proof of cor:triangle-polynomial; reference thm:triangle-independence at line 758",
           "conclusion": "FACT-EIT-ELLIPTIC-POLYNOMIAL-PERIOD-NORMAL-FORM",
           "conclusion_path": "../unpublished/elliptic-factorial-moments/main.tex",
           "dependency": "FACT-EIT-ELLIPTIC-INTERIOR-BOUNDARY-FIELD-INDEPENDENCE",
           "dependency_path": "../unpublished/elliptic-factorial-moments/main.tex",
           "reference": "thm:triangle-independence",
-          "proof_locator": "proof of cor:triangle-polynomial beginning at ../unpublished/elliptic-factorial-moments/main.tex:750",
+          "proof_locator": "proof of cor:triangle-polynomial beginning at ../unpublished/elliptic-factorial-moments/main.tex:753",
           "routes": [
             "DERIVE-FACT-EIT-ELLIPTIC-POLYNOMIAL-PERIOD-NORMAL-FORM"
           ]
@@ -1017879,13 +1018093,83 @@
         {
           "entrypoint": "../unpublished/elliptic-factorial-moments/main.tex",
           "source_path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "locator": "proof of thm:FC; reference thm:period at line 483",
+          "locator": "proof of cor:power-factorial; reference thm:power-marks at line 1059",
+          "conclusion": "FACT-EIT-POWER-TRIANGLE-ALL-SCALE-MOMENTS",
+          "conclusion_path": "../unpublished/elliptic-factorial-moments/main.tex",
+          "dependency": "FACT-EIT-POWER-TRIANGLE-MONOMIAL-TRANSCENDENCE",
+          "dependency_path": "../unpublished/elliptic-factorial-moments/main.tex",
+          "reference": "thm:power-marks",
+          "proof_locator": "proof of cor:power-factorial beginning at ../unpublished/elliptic-factorial-moments/main.tex:1052",
+          "routes": [
+            "DERIVE-FACT-EIT-POWER-TRIANGLE-ALL-SCALE-MOMENTS"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/elliptic-factorial-moments/main.tex",
+          "source_path": "../unpublished/elliptic-factorial-moments/main.tex",
+          "locator": "proof of cor:power-factorial; reference thm:FC at line 1057",
+          "conclusion": "FACT-EIT-POWER-TRIANGLE-ALL-SCALE-MOMENTS",
+          "conclusion_path": "../unpublished/elliptic-factorial-moments/main.tex",
+          "dependency": "FACT-EIT-VI-ELLIPTIC-ADMISSIBLE-SHAPE-ALL-SCALE-MOMENTS",
+          "dependency_path": "../unpublished/elliptic-factorial-moments/main.tex",
+          "reference": "thm:FC",
+          "proof_locator": "proof of cor:power-factorial beginning at ../unpublished/elliptic-factorial-moments/main.tex:1052",
+          "routes": [
+            "DERIVE-FACT-EIT-POWER-TRIANGLE-ALL-SCALE-MOMENTS"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/elliptic-factorial-moments/main.tex",
+          "source_path": "../unpublished/elliptic-factorial-moments/main.tex",
+          "locator": "proof of thm:power-marks; reference thm:power-lines at line 983",
+          "conclusion": "FACT-EIT-POWER-TRIANGLE-MONOMIAL-TRANSCENDENCE",
+          "conclusion_path": "../unpublished/elliptic-factorial-moments/main.tex",
+          "dependency": "FACT-EIT-POWER-TRIANGLE-POLYNOMIAL-PERIODS",
+          "dependency_path": "../unpublished/elliptic-factorial-moments/main.tex",
+          "reference": "thm:power-lines",
+          "proof_locator": "proof of thm:power-marks beginning at ../unpublished/elliptic-factorial-moments/main.tex:976",
+          "routes": [
+            "DERIVE-FACT-EIT-POWER-TRIANGLE-MONOMIAL-TRANSCENDENCE"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/elliptic-factorial-moments/main.tex",
+          "source_path": "../unpublished/elliptic-factorial-moments/main.tex",
+          "locator": "proof of thm:power-lines; reference thm:triangle-independence at line 904",
+          "conclusion": "FACT-EIT-POWER-TRIANGLE-POLYNOMIAL-PERIODS",
+          "conclusion_path": "../unpublished/elliptic-factorial-moments/main.tex",
+          "dependency": "FACT-EIT-ELLIPTIC-INTERIOR-BOUNDARY-FIELD-INDEPENDENCE",
+          "dependency_path": "../unpublished/elliptic-factorial-moments/main.tex",
+          "reference": "thm:triangle-independence",
+          "proof_locator": "proof of thm:power-lines beginning at ../unpublished/elliptic-factorial-moments/main.tex:797",
+          "routes": [
+            "DERIVE-FACT-EIT-POWER-TRIANGLE-POLYNOMIAL-PERIODS"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/elliptic-factorial-moments/main.tex",
+          "source_path": "../unpublished/elliptic-factorial-moments/main.tex",
+          "locator": "proof of thm:power-lines; reference cor:triangle-polynomial at line 952",
+          "conclusion": "FACT-EIT-POWER-TRIANGLE-POLYNOMIAL-PERIODS",
+          "conclusion_path": "../unpublished/elliptic-factorial-moments/main.tex",
+          "dependency": "FACT-EIT-ELLIPTIC-POLYNOMIAL-PERIOD-NORMAL-FORM",
+          "dependency_path": "../unpublished/elliptic-factorial-moments/main.tex",
+          "reference": "cor:triangle-polynomial",
+          "proof_locator": "proof of thm:power-lines beginning at ../unpublished/elliptic-factorial-moments/main.tex:797",
+          "routes": [
+            "DERIVE-FACT-EIT-POWER-TRIANGLE-POLYNOMIAL-PERIODS"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/elliptic-factorial-moments/main.tex",
+          "source_path": "../unpublished/elliptic-factorial-moments/main.tex",
+          "locator": "proof of thm:FC; reference thm:period at line 486",
           "conclusion": "FACT-EIT-VI-ELLIPTIC-ADMISSIBLE-SHAPE-ALL-SCALE-MOMENTS",
           "conclusion_path": "../unpublished/elliptic-factorial-moments/main.tex",
           "dependency": "FACT-EIT-VI-ELLIPTIC-ADMISSIBLE-SHAPE-PERIOD-TRANSCENDENCE",
           "dependency_path": "../unpublished/elliptic-factorial-moments/main.tex",
           "reference": "thm:period",
-          "proof_locator": "proof of thm:FC beginning at ../unpublished/elliptic-factorial-moments/main.tex:466",
+          "proof_locator": "proof of thm:FC beginning at ../unpublished/elliptic-factorial-moments/main.tex:469",
           "routes": [
             "DERIVE-EIT-VI-ELLIPTIC-PERIOD-TO-ALL-SCALE-MOMENTS"
           ]
@@ -1017893,13 +1018177,13 @@
         {
           "entrypoint": "../unpublished/elliptic-factorial-moments/main.tex",
           "source_path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "locator": "proof of thm:period; reference lem:local at line 441",
+          "locator": "proof of thm:period; reference lem:local at line 444",
           "conclusion": "FACT-EIT-VI-ELLIPTIC-ADMISSIBLE-SHAPE-PERIOD-TRANSCENDENCE",
           "conclusion_path": "../unpublished/elliptic-factorial-moments/main.tex",
           "dependency": "FACT-EIT-VI-ELLIPTIC-SCALED-DYADIC-COEFFICIENTS",
           "dependency_path": "../unpublished/elliptic-factorial-moments/main.tex",
           "reference": "lem:local",
-          "proof_locator": "proof of thm:period beginning at ../unpublished/elliptic-factorial-moments/main.tex:436",
+          "proof_locator": "proof of thm:period beginning at ../unpublished/elliptic-factorial-moments/main.tex:439",
           "routes": [
             "DERIVE-EIT-VI-ELLIPTIC-VERTICAL-EDGE-TO-TRANSCENDENCE"
           ]
@@ -1017907,13 +1018191,13 @@
         {
           "entrypoint": "../unpublished/elliptic-factorial-moments/main.tex",
           "source_path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "locator": "proof of thm:period; reference lem:ind at line 441",
+          "locator": "proof of thm:period; reference lem:ind at line 444",
           "conclusion": "FACT-EIT-VI-ELLIPTIC-ADMISSIBLE-SHAPE-PERIOD-TRANSCENDENCE",
           "conclusion_path": "../unpublished/elliptic-factorial-moments/main.tex",
           "dependency": "FACT-EIT-VI-ELLIPTIC-VERTICAL-EDGE-PERIOD-INDEPENDENCE",
           "dependency_path": "../unpublished/elliptic-factorial-moments/main.tex",
           "reference": "lem:ind",
-          "proof_locator": "proof of thm:period beginning at ../unpublished/elliptic-factorial-moments/main.tex:436",
+          "proof_locator": "proof of thm:period beginning at ../unpublished/elliptic-factorial-moments/main.tex:439",
           "routes": [
             "DERIVE-EIT-VI-ELLIPTIC-VERTICAL-EDGE-TO-TRANSCENDENCE"
           ]
@@ -1017921,13 +1018205,13 @@
         {
           "entrypoint": "../unpublished/elliptic-factorial-moments/main.tex",
           "source_path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "locator": "proof of lem:factor; reference lem:airy at line 184",
+          "locator": "proof of lem:factor; reference lem:airy at line 187",
           "conclusion": "FACT-EIT-VI-ELLIPTIC-DIVIDED-HERMITE-INTEGRALITY",
           "conclusion_path": "../unpublished/elliptic-factorial-moments/main.tex",
           "dependency": "FACT-EIT-VI-ELLIPTIC-DYADIC-AIRY-INTEGRALITY",
           "dependency_path": "../unpublished/elliptic-factorial-moments/main.tex",
           "reference": "lem:airy",
-          "proof_locator": "proof of lem:factor beginning at ../unpublished/elliptic-factorial-moments/main.tex:179",
+          "proof_locator": "proof of lem:factor beginning at ../unpublished/elliptic-factorial-moments/main.tex:182",
           "routes": [
             "DERIVE-EIT-VI-ELLIPTIC-AIRY-TO-DIVIDED-HERMITE"
           ]
@@ -1017935,13 +1018219,13 @@
         {
           "entrypoint": "../unpublished/elliptic-factorial-moments/main.tex",
           "source_path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "locator": "proof of th:main; reference lem:factor at line 204",
+          "locator": "proof of th:main; reference lem:factor at line 207",
           "conclusion": "FACT-EIT-VI-ELLIPTIC-EXACT-DYADIC-RESULTANT",
           "conclusion_path": "../unpublished/elliptic-factorial-moments/main.tex",
           "dependency": "FACT-EIT-VI-ELLIPTIC-DIVIDED-HERMITE-INTEGRALITY",
           "dependency_path": "../unpublished/elliptic-factorial-moments/main.tex",
           "reference": "lem:factor",
-          "proof_locator": "proof of th:main beginning at ../unpublished/elliptic-factorial-moments/main.tex:203",
+          "proof_locator": "proof of th:main beginning at ../unpublished/elliptic-factorial-moments/main.tex:206",
           "routes": [
             "DERIVE-EIT-VI-ELLIPTIC-HERMITE-TO-RESULTANT"
           ]
@@ -1017949,13 +1018233,13 @@
         {
           "entrypoint": "../unpublished/elliptic-factorial-moments/main.tex",
           "source_path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "locator": "proof of cor:monomial; reference thm:FC at line 508",
+          "locator": "proof of cor:monomial; reference thm:FC at line 511",
           "conclusion": "FACT-EIT-VI-ELLIPTIC-FIXED-MONOMIAL-MULTIPLIERS",
           "conclusion_path": "../unpublished/elliptic-factorial-moments/main.tex",
           "dependency": "FACT-EIT-VI-ELLIPTIC-ADMISSIBLE-SHAPE-ALL-SCALE-MOMENTS",
           "dependency_path": "../unpublished/elliptic-factorial-moments/main.tex",
           "reference": "thm:FC",
-          "proof_locator": "proof of cor:monomial beginning at ../unpublished/elliptic-factorial-moments/main.tex:503",
+          "proof_locator": "proof of cor:monomial beginning at ../unpublished/elliptic-factorial-moments/main.tex:506",
           "routes": [
             "DERIVE-FACT-EIT-VI-ELLIPTIC-FIXED-MONOMIAL-MULTIPLIERS"
           ]
@@ -1017963,13 +1018247,13 @@
         {
           "entrypoint": "../unpublished/elliptic-factorial-moments/main.tex",
           "source_path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "locator": "proof of cor:monomial; reference thm:period at line 505",
+          "locator": "proof of cor:monomial; reference thm:period at line 508",
           "conclusion": "FACT-EIT-VI-ELLIPTIC-FIXED-MONOMIAL-MULTIPLIERS",
           "conclusion_path": "../unpublished/elliptic-factorial-moments/main.tex",
           "dependency": "FACT-EIT-VI-ELLIPTIC-ADMISSIBLE-SHAPE-PERIOD-TRANSCENDENCE",
           "dependency_path": "../unpublished/elliptic-factorial-moments/main.tex",
           "reference": "thm:period",
-          "proof_locator": "proof of cor:monomial beginning at ../unpublished/elliptic-factorial-moments/main.tex:503",
+          "proof_locator": "proof of cor:monomial beginning at ../unpublished/elliptic-factorial-moments/main.tex:506",
           "routes": [
             "DERIVE-FACT-EIT-VI-ELLIPTIC-FIXED-MONOMIAL-MULTIPLIERS"
           ]
@@ -1017977,13 +1018261,13 @@
         {
           "entrypoint": "../unpublished/elliptic-factorial-moments/main.tex",
           "source_path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "locator": "proof of cor:monomial; reference lem:local at line 504",
+          "locator": "proof of cor:monomial; reference lem:local at line 507",
           "conclusion": "FACT-EIT-VI-ELLIPTIC-FIXED-MONOMIAL-MULTIPLIERS",
           "conclusion_path": "../unpublished/elliptic-factorial-moments/main.tex",
           "dependency": "FACT-EIT-VI-ELLIPTIC-SCALED-DYADIC-COEFFICIENTS",
           "dependency_path": "../unpublished/elliptic-factorial-moments/main.tex",
           "reference": "lem:local",
-          "proof_locator": "proof of cor:monomial beginning at ../unpublished/elliptic-factorial-moments/main.tex:503",
+          "proof_locator": "proof of cor:monomial beginning at ../unpublished/elliptic-factorial-moments/main.tex:506",
           "routes": [
             "DERIVE-FACT-EIT-VI-ELLIPTIC-FIXED-MONOMIAL-MULTIPLIERS"
           ]
@@ -1017991,13 +1018275,13 @@
         {
           "entrypoint": "../unpublished/elliptic-factorial-moments/main.tex",
           "source_path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "locator": "proof of cor:monomial; reference lem:ind at line 504",
+          "locator": "proof of cor:monomial; reference lem:ind at line 507",
           "conclusion": "FACT-EIT-VI-ELLIPTIC-FIXED-MONOMIAL-MULTIPLIERS",
           "conclusion_path": "../unpublished/elliptic-factorial-moments/main.tex",
           "dependency": "FACT-EIT-VI-ELLIPTIC-VERTICAL-EDGE-PERIOD-INDEPENDENCE",
           "dependency_path": "../unpublished/elliptic-factorial-moments/main.tex",
           "reference": "lem:ind",
-          "proof_locator": "proof of cor:monomial beginning at ../unpublished/elliptic-factorial-moments/main.tex:503",
+          "proof_locator": "proof of cor:monomial beginning at ../unpublished/elliptic-factorial-moments/main.tex:506",
           "routes": [
             "DERIVE-FACT-EIT-VI-ELLIPTIC-FIXED-MONOMIAL-MULTIPLIERS"
           ]
@@ -1018005,13 +1018289,13 @@
         {
           "entrypoint": "../unpublished/elliptic-factorial-moments/main.tex",
           "source_path": "../unpublished/elliptic-factorial-moments/main.tex",
-          "locator": "proof of cor:generic; reference thm:FC at line 540",
+          "locator": "proof of cor:generic; reference thm:FC at line 543",
           "conclusion": "FACT-EIT-VI-ELLIPTIC-GENERIC-COMPLEX-SHAPE-MOMENTS",
           "conclusion_path": "../unpublished/elliptic-factorial-moments/main.tex",
           "dependency": "FACT-EIT-VI-ELLIPTIC-ADMISSIBLE-SHAPE-ALL-SCALE-MOMENTS",
           "dependency_path": "../unpublished/elliptic-factorial-moments/main.tex",
           "reference": "thm:FC",
-          "proof_locator": "proof of cor:generic beginning at ../unpublished/elliptic-factorial-moments/main.tex:539",
+          "proof_locator": "proof of cor:generic beginning at ../unpublished/elliptic-factorial-moments/main.tex:542",
           "routes": [
             "DERIVE-EIT-VI-ELLIPTIC-GENERIC-COMPLEX-SHAPES"
           ]

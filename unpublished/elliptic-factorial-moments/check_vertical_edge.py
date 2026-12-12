@@ -190,10 +190,82 @@ def test_widened_valuation_range():
             count += 1
     print(f"{count} exact marked coefficient gcd checks in the widened valuation range passed.")
 
+def test_power_triangles():
+    """Work directly in X,Y, with H the reciprocal scale."""
+    from math import prod
+    w = sp.Symbol("w")
+    shapes = markers = 0
+    for d in range(3, 13):
+        p = X-X**d/d
+        for i in range(d-1):
+            quotient, rest = sp.div(p*X**i, p.diff(X), X)
+            assert rest == R(d-1,d)*X**((i+1)%(d-1))
+            assert quotient.diff(X) == R(i+1,d)*X**i
+            if i == 0:
+                assert -quotient.subs(X,-half) == R(1,2*d)
+        for r in range(2,d+1,2):
+            for A in [sp.Integer(2), R(3,2)]:
+                g = (p+A*(X-half)**r).expand()
+                if d == 3:
+                    assert g.diff(X).subs(X,A).expand() == 1+A*(A-1)
+                else:
+                    assert sp.degree(sp.rem(g,g.diff(X),X),X) >= 2
+                if d%2 == 0:
+                    # Match the leading half of a candidate polynomial square.
+                    m = d//2
+                    normalized = g/g.coeff(X,d)
+                    root = X**m
+                    for i in range(m-1,-1,-1):
+                        root += (normalized-root**2).expand().coeff(X,m+i)*X**i/2
+                    assert sp.degree((normalized-root**2).expand(),X) > 0
+                shapes += 1
+
+    # Compare transverse projection with literal elimination of monomials,
+    # then take the gcd of every surviving X coordinate and vertical primitive.
+    for d,r,A in [(3,2,2),(4,2,2),(4,4,2),(5,4,2),(6,6,2),(7,6,2),
+                  (8,4,3),(8,8,2),(9,6,2)]:
+        for a,j,k in [(0,0,0),(1,1,1),(2,3,4),(1,4,4),(2,r,2*r+1),
+                      (0,0,2*d),(2,0,2*d+1),(1,r+1,r+1)]:
+            N = j+k
+            marker = sp.Poly((1+2*X)**a*(1-2*X+2*Y)**j*(1-2*X-2*Y)**k,Y)
+            direct = [sp.S.Zero for _ in range(r)]
+            for (degree,), coefficient in marker.terms():
+                if degree%2:
+                    continue
+                while degree >= r:
+                    degree -= r
+                    coefficient *= -H*(degree+1)/(r*A)
+                direct[degree] += coefficient
+            c = sp.Poly((1+w)**j*(1-w)**k,w)
+            last = 2*(N//2)
+            assert c.nth(last)%2 == 1
+            coords = []
+            for b in range(0,r,2):
+                predicted = sum(c.nth(i)*prod(range(b+1,i+1,r))*
+                                (-2**r*H/(r*A))**((i-b)//r)*(1-2*X)**(N-i)
+                                for i in range(b,N+1,r))
+                assert (direct[b]-2**b*(1+2*X)**a*predicted).expand() == 0
+                # X^(d-1+t) = X^t + H*t*X^(t-1) - D_X(X^t).
+                coeff = sp.Poly(direct[b],X,domain=sp.QQ[H]).as_dict()
+                terms = [coeff.get((i,),sp.S.Zero) for i in range(a+N+d)]
+                edge = sp.S.Zero
+                for i in range(len(terms)-1,d-2,-1):
+                    t = i-d+1
+                    edge += terms[i]*(-half)**t
+                    terms[t] += terms[i]
+                    if t:
+                        terms[t-1] += H*t*terms[i]
+                coords.extend(terms[:d-1]+[edge])
+            assert sp.gcd_list(coords,H,polys=True).degree() == 0
+            markers += 1
+    print(f"Higher powers: {shapes} slope and {markers} marked reduction/gcd cases passed.")
+
+
 if __name__=="__main__":
     for A,c in [(sp.S.One,sp.S.One),(sp.Integer(3),R(1,2)),(R(2,3),R(5,3))]:
         test_shapes(A,c)
     test_exception()
     test_resonant_system()
     test_widened_valuation_range()
+    test_power_triangles()
     print("All checks passed.")

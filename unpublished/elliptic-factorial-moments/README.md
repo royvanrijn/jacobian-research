@@ -18,6 +18,14 @@ ring over all compact polynomial affine-line periods. The two interior
 generators for each distinct triple are independent even at mixed
 critical-value collisions. This assertion has no dyadic hypothesis.
 
+Section 7 treats \(X-X^d/d+AY^r\) for \(d\ge3\), even \(2\le r\le d\),
+and real algebraic \(A>1\). There are \((d-1)r/2\) independent interior
+values per tuple over the compact polynomial line field. When \(d,A,\xi\)
+are fixed, simultaneous tuples require distinct \(2\)-adic valuations
+of \(r\). The marked nonvanishing and factorial results require
+\(d-r+v(rA)>1\) at some normalized place over two, always true for
+\(A=2\). The extension includes degenerate transverse critical points.
+
 Build the PDF from this directory with TeX Live 2023/Debian and latexmk 4.83.
 
 ~~~sh

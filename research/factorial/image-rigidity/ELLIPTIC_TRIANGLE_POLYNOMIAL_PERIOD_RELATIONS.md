@@ -131,15 +131,44 @@ These values are jointly algebraically independent over the same field,
 since their nonzero rows occupy disjoint pairs of variables. Within a
 single triple the row-rank test above still applies.
 
+## Higher even transverse powers
+
+[Section 7 of the manuscript](../../../unpublished/elliptic-factorial-moments/main.tex)
+proves a second polynomial presentation. For \(p=X-X^d/d\) and
+\(q=p+AY^r\), take \(d\ge3\), even \(2\le r\le d\), real algebraic
+\(A>1\) and nonzero algebraic scale \(\xi\). The interior generators
+are the \((d-1)r/2\) marks \(X^jY^b\) for \(0\le j\le d-2\) and
+even \(0\le b\le r-2\). Over the entire compact polynomial line
+algebra these generate a polynomial ring. Joint comparison allows
+any finite list of distinct tuples provided the \(r\)'s for a
+common \(d,A,\xi\) have distinct 2-adic valuations.
+
+The Hessian at the interior critical points is singular for \(r>2\).
+Instead of perturbing the phase, the proof uses the separate residue
+\(-(b+1)/r\) of each vertical period. The homogeneous \(X\)-system is
+irreducible by the cyclic shift and distinct diagonal residues, using
+[Paper III, Theorems 2.4 and 3.2](https://hexagonmath.org/pdf/2611.00738v1).
+A slope character with even reduced denominator would require a
+constant translate of the slope polynomial to be a square, which
+the proof excludes.
+
+The stronger assertion for every barycentric monomial uses
+\(d-r+v(rA)>1\) at one normalized place above two. It gives
+transcendence over the sloping-edge and vertex field, and eventual
+nonvanishing for the associated factorial and integral grouped Gamma
+weights with arbitrary complex scales and fixed monomial multipliers.
+This includes \(A=2\) for all these \(d,r\). The complete moment
+family is specified in the corollary labelled power-factorial.
+
 ## Further scope
 
-The higher transverse powers proposed in “Scan Research Gaps” are a
-separate test of the method. For the unperturbed phase
-\(X-X^d/d+2Y^r\) with even \(r>2\), the interior critical points
-have \(Y=0\) and a zero \(YY\) Hessian entry. The Morse input of Paper V
-therefore fails. A perturbation that splits the critical points would
-need a new comparison and a proof that it survives the degenerate
-specialization. The original [Kontsevich–Zagier conjecture and its
+With \(d,A,\xi\) fixed, \(r=2\) and \(r=6\) share the vertical
+exponent \(1/2\) for \(b=0\) and \(b=2\), respectively. The two
+vertical projections alone then do not separate the corresponding
+interior columns. Whether the slope extensions suffice is open here.
+This does not affect either single-tuple theorem.
+
+The original [Kontsevich–Zagier conjecture and its
 exponential extension](https://www.ihes.fr/~maxim/TEXTS/Periods.pdf)
 also include ordinary periods at zero phase and noncompact exponential
 periods. Numerical comparison for those broader settings needs

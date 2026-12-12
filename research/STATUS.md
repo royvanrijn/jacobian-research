@@ -2672,7 +2672,7 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 
 [Topic guide](factorial/README.md)
 
-**Computed obligations:** 86 unresolved; 49 resolved within their exact scope.
+**Computed obligations:** 87 unresolved; 49 resolved within their exact scope.
 
 **Assessment update needed:** GAP-FACTORIAL-EIT-V-STRICT-EXTREMUM-COMPARISON, GAP-FACTORIAL-EIT-V-ELLIPTIC-CONTINUED-DENSITY-COMPARISON, GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIMALITY, GAP-FACTORIAL-EIT-VI-ELLIPTIC-ALL-SCALE-PERIOD now has a resolved graph state. Read the computed states below when the authored assessment still uses open-problem wording.
 
