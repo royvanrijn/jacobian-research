@@ -369337,13 +369337,18 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_PREDICTOR_MASSES.md",
-            "sha256": "5ee0a7b4a136321e82f791d92c0c051ed81e184afc4e32fd6d220238caac9ee0",
+            "sha256": "cda610d8c4ecb2278efb02d280a47ef13e6b01a8460b4a6591062300e3817576",
             "locator": "PM1–PM3, simultaneous comparison of predictor and endpoint masses with actual receiver scores"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_PREDICTOR_MASSES.md",
+            "sha256": "cda610d8c4ecb2278efb02d280a47ef13e6b01a8460b4a6591062300e3817576",
+            "locator": "PM4–PM7, the tilted circular support, variance transfer and sufficient test for central rank"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Use PM3 to price a common vanishing directional moment at an intermediate scale. Exclude folds between variances 8(1-r^2)/5 and 1-r^2. The unique central inverse at degree one in BC1 counts the wider windows only. Control actual interfaces and the exterior as well."
+        "next_action": "Certify a lower bound .0627 for PM7 with one common missing direction and shared width functions, or produce a surviving relaxed profile. This would transfer the BC1 count to actual central ties under the degree hypothesis. The arm and exterior restrictions and the rest of the open interval also need proof."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -375392,11 +375397,16 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_PREDICTOR_MASSES.md",
-            "sha256": "5ee0a7b4a136321e82f791d92c0c051ed81e184afc4e32fd6d220238caac9ee0",
+            "sha256": "cda610d8c4ecb2278efb02d280a47ef13e6b01a8460b4a6591062300e3817576",
             "locator": "PM1–PM3, simultaneous comparison of predictor and endpoint masses with actual receiver scores"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_PREDICTOR_MASSES.md",
+            "sha256": "cda610d8c4ecb2278efb02d280a47ef13e6b01a8460b4a6591062300e3817576",
+            "locator": "PM4–PM7, the tilted circular support, variance transfer and sufficient test for central rank"
           }
         ],
-        "next_action": "Use PM3 to price a common vanishing directional moment at an intermediate scale. Exclude folds between variances 8(1-r^2)/5 and 1-r^2. The unique central inverse at degree one in BC1 counts the wider windows only. Control actual interfaces and the exterior as well."
+        "next_action": "Certify a lower bound .0627 for PM7 with one common missing direction and shared width functions, or produce a surviving relaxed profile. This would transfer the BC1 count to actual central ties under the degree hypothesis. The arm and exterior restrictions and the rest of the open interval also need proof."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -392161,7 +392171,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_PREDICTOR_MASSES.md",
-            "sha256": "5ee0a7b4a136321e82f791d92c0c051ed81e184afc4e32fd6d220238caac9ee0",
+            "sha256": "cda610d8c4ecb2278efb02d280a47ef13e6b01a8460b4a6591062300e3817576",
             "locator": "PM1–PM3, simultaneous comparison of predictor and endpoint masses with actual receiver scores"
           },
           {
@@ -392179,6 +392189,29 @@
         "origin": "internal",
         "dependency_coverage": "partial",
         "assessment": "Written proof and internal directed check. Arb enclosures and rationalized support prices, no external review or formal verification."
+      },
+      {
+        "id": "PIS-THREE-CELL-COMMON-MISSING-DIRECTION",
+        "kind": "claim",
+        "title": "A singular posterior enforces simultaneous angular bounds in the same direction",
+        "scope": "If the posterior at one suspect width s0 loses rank, each reference centroid at variance 1.5(1-r^2) must satisfy the simultaneous priced angular caps PM5 with the same missing axis and width functions. PM6 gives the explicit quadratic loss. A uniform lower bound .0627 in PM7 would rule out such near-balanced rank loss at a worst ratio for all s0 between the conditional noise width and sqrt(8/5) times that width in the central disk. This lower bound is open.",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_PREDICTOR_MASSES.md",
+            "sha256": "cda610d8c4ecb2278efb02d280a47ef13e6b01a8460b4a6591062300e3817576",
+            "locator": "PM4–PM7, the tilted circular support, variance transfer and sufficient test for central rank"
+          },
+          {
+            "path": "plurality-stability/explore_three_cell_missing_direction.py",
+            "sha256": "975a6f5412dc87aa7f7f6b14293295dc2a1c96145b938d8c8310ed25539a9a17",
+            "locator": "Written implications only. The numerical minimization in the pilot is exploratory. No lower bound on PM7 or unconditional nondegeneracy."
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Written implications only. The numerical minimization in the pilot is exploratory. No lower bound on PM7 or unconditional nondegeneracy."
       }
     ],
     "implications": [
@@ -619825,8 +619858,24 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_PREDICTOR_MASSES.md",
-          "sha256": "5ee0a7b4a136321e82f791d92c0c051ed81e184afc4e32fd6d220238caac9ee0",
+          "sha256": "cda610d8c4ecb2278efb02d280a47ef13e6b01a8460b4a6591062300e3817576",
           "locator": "PM1–PM3, simultaneous comparison of predictor and endpoint masses with actual receiver scores"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-COMMON-MISSING-DIRECTION",
+        "premises": [
+          "PIS-THREE-CELL-PREDICTOR-MASSES",
+          "PIS-THREE-CELL-BALANCED-CENTERS",
+          "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO"
+        ],
+        "conclusion": "PIS-THREE-CELL-COMMON-MISSING-DIRECTION",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_PREDICTOR_MASSES.md",
+          "sha256": "cda610d8c4ecb2278efb02d280a47ef13e6b01a8460b4a6591062300e3817576",
+          "locator": "PM4–PM7, the tilted circular support, variance transfer and sufficient test for central rank"
         },
         "dependency_coverage": "partial"
       }
@@ -1002246,10 +1002295,11 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_PREDICTOR_MASSES.md",
-          "sha256": "5ee0a7b4a136321e82f791d92c0c051ed81e184afc4e32fd6d220238caac9ee0",
+          "sha256": "cda610d8c4ecb2278efb02d280a47ef13e6b01a8460b4a6591062300e3817576",
           "role": "proof",
           "claims": [
-            "PIS-THREE-CELL-PREDICTOR-MASSES"
+            "PIS-THREE-CELL-PREDICTOR-MASSES",
+            "PIS-THREE-CELL-COMMON-MISSING-DIRECTION"
           ],
           "dependencies": [
             "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO",
@@ -1002260,7 +1002310,7 @@
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
           ],
           "statements": [],
-          "explanation": "PM1–PM3, simultaneous comparison of predictor and endpoint masses with actual receiver scores"
+          "explanation": "PM1–PM3, simultaneous comparison of predictor and endpoint masses with actual receiver scores. PM4–PM7, the tilted circular support, variance transfer and sufficient test for central rank"
         },
         {
           "path": "plurality-stability/check_three_cell_predictor_masses.py",
@@ -1002275,6 +1002325,22 @@
           "gaps": [],
           "statements": [],
           "explanation": "Written proof and internal directed check. Arb enclosures and rationalized support prices, no external review or formal verification."
+        },
+        {
+          "path": "plurality-stability/explore_three_cell_missing_direction.py",
+          "sha256": "975a6f5412dc87aa7f7f6b14293295dc2a1c96145b938d8c8310ed25539a9a17",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-COMMON-MISSING-DIRECTION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-PREDICTOR-MASSES",
+            "PIS-THREE-CELL-BALANCED-CENTERS",
+            "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Written implications only. The numerical minimization in the pilot is exploratory. No lower bound on PM7 or unconditional nondegeneracy."
         }
       ]
     },

@@ -199,6 +199,123 @@ The smallest recorded lower bound exceeded \(.06372\) on
 
 The remaining geometric obstruction is a possible near-balanced
 critical point whose nearby centroids all clear the lower bound.
-A test of one projection of the narrower first moments could price
-the missing rank condition in (PM3). This step and exclusion of
-folds throughout the intervening scales remain open.
+
+## A common missing direction through the change of scale
+
+Here is a sufficient test for the transfer left open by BC1.
+It allows unequal masses and a moving center. The directional
+inequality is proved. The numerical minimization below does not
+verify the sufficient test.
+
+Keep the reference width \(s=\sqrt{3/2}\sigma\) of (PM1). Let
+\(s_0\) range from \(\sigma\) to \(\sqrt{8/5}\sigma\), and set
+\(\nu=s^2/s_0^2\in[15/16,3/2]\), \(L_\nu(T)=\nu e^{-(\nu-1)T}\).
+Suppose the posterior with center \(rx\) and width \(s_0\) has
+rank less than two as a function of \(x\). In an orthonormal
+frame \((X,Y)\) with first axis in its kernel,
+\[
+   \mathbb E X L_\nu(T) f_i(X,Y)=0\quad(1\le i\le3).                \tag{PM4}
+\]
+Indeed differentiation under the density gives the left side
+times \(rs/s_0^2\). This assumption replaces the near-balance
+condition at width \(\sigma\) for the calculation below.
+
+Write \(w_i(T)\) for the circular fractions of the same \(f_i\),
+\(m_i=(X_i,Y_i)\), and let \(d\mu=e^{-T}dT\). Simultaneously
+for all real \(a,b,\eta\) and all three labels,
+\[
+ aX_i+bY_i\le\int_0^\infty \frac{\sqrt{2T}}{\pi}
+  \sqrt{b^2+a^2(1-\eta L_\nu(T))^2}\,\sin(\pi w_i(T))\,d\mu .       \tag{PM5}
+\]
+Subtract \(a\eta\) times (PM4) and optimize the resulting linear
+form on each circle. The highest values occupy an arc of the given
+fraction. This relaxation retains \(\sum m_i=0,\ \sum w_i(T)=1\)
+and a **single** width vector for all estimates and masses. The
+direction in (PM4) is the same for all labels. A change of sign
+in \(1-\eta L_\nu\) is permitted.
+
+For example, set \(A_i=\int\sqrt{2T}\sin(\pi w_i(T))\,d\mu/\pi\).
+With \(\eta_*=(2\nu-1)^{3/2}/\nu^{5/2}\), (PM5) gives
+\[
+ X_i^2\le
+ \sqrt{2/\pi}\left(1-\frac{(2\nu-1)^{3/2}}{\nu^3}\right)
+                  (A_i-|Y_i|).                                \tag{PM6}
+\]
+Use \(b=\pm1\), \(\sqrt{1+z^2}\le1+z^2/2\), and bound the sine
+by one in the quadratic remainder only. Under the probability
+law proportional to \(\sqrt{T}\,d\mu\) the first two moments
+of \(L_\nu\) are \(\nu^{-1/2}\) and
+\(\nu^2/(2\nu-1)^{3/2}\). Least squares gives \(\eta_*\), then
+optimize in \(a\). At \(\nu=1\) (PM4) directly gives \(X_i=0\).
+
+### The remaining uniform test
+
+For measurable \(w(T)\in\Delta_3\) and centered moment rows subject
+to (PM5), define
+\[
+ p_i=\int w_i\,d\mu,\qquad
+ \bar u_i=\int P_J w_i\,d\mu,\qquad
+ p_i^0=\int L_\nu w_i\,d\mu .
+\]
+Require \(\max_i|p_i^0-1/3|\le10^{-4}\). Minimize
+\[
+ \mathcal Q=\tfrac12\left(1-\sum_i\min_{t,l}
+  \{2l\bar u_i+F_{t,l}(p_i)+B_{t,l}|m_i|^2\}\right)               \tag{PM7}
+\]
+over these profiles, moments, \(\nu\) and \(J\in[2.42,3]\).
+The individual price minima may use any fixed finite list with
+\(.25\le l\le .581\) and \(0\le t<1/3\). Use the formula in
+(PM2), which holds even for these other widths. Indeed the parity
+estimate uses \(p_i\le1/2\), automatic here. The extreme upper
+mass is at most \((1/3+.0001)^{1/\nu}<.482\) for \(\nu\ge1\)
+by radial sorting. For \(\nu\le1\) it is at most
+\(1-(2/3-.0001)^{1/\nu}<.36\). For all allowed \(t\), higher even
+coefficients are bounded by \(D\) since
+\(C_{j+2}\le t^2 C_j\) for even \(j\ge2\).
+
+A certified lower bound \(\mathcal Q\ge.0627\) would exclude
+every such rank loss in \(B_{.05}\) at a worst ratio. In fact
+\(Q_x\ge\mathcal Q-.0066(.581-.25)>.0605\) by total variation
+of the predictor law. The local upper bound follows from (BC7)
+independently of the target. For \(\theta\le10^{-48}\) the
+boundary argument of RR17 works at radius \(.05\) for every
+width in this homotopy. The adjusted target lies in the BC1
+neighborhood and the degree there is one. At the wide end BC1
+therefore gives exactly one preimage in \(B_{.05}\) by the same
+two-preimage count. If the test holds, compactness and local
+inversion along the width interval would keep the count one
+all the way to the actual winner. This concerns central ties.
+It would still leave the arms, exterior and the other rates to
+control.
+
+### Numerical discrimination only
+
+Run the [floating pilot](explore_three_cell_missing_direction.py)
+from the root.
+
+```sh
+OPENBLAS_NUM_THREADS=1 .venv/bin/python -Bu research/plurality-stability/explore_three_cell_missing_direction.py
+```
+At \(\nu=1.5\), use \(r=.899,.95,1\) in \(J=3r^2\), with 1
+only the limiting coefficient. The following are the smallest
+returned objectives among solver-reported successes, with two
+starts per setting. The quadrature is Gauss–Legendre in
+\(e^{-T}\). Each label has its own cost variable bounded by all
+price lines in the script. Reflecting the vertical direction and
+permuting labels permits \(Y_1\ge0\ge Y_3\ge Y_2\).
+
+| Multipliers in (PM5) | 16 radial nodes | 32 radial nodes |
+| --- | ---: | ---: |
+| \(\eta=0\) only | .019151 | .019092 |
+| \(\eta_*\) only | .065911 | .065861 |
+| Six values from .78 to 1.4 | .065911 | .065875 |
+
+At 32 nodes the one-multiplier test also sampled
+\(\nu=15/16,1,1.125,1.25,1.375\) with one start for each \(r\).
+The smallest successful return was .066344. Three of the 51 runs
+hit the 180-iteration cap, two at \((r,\nu)=(.899,1.5)\) and one
+at \((.95,1.375)\). All remain inconclusive. The finite directions,
+quadrature and local search give **no global lower bound**.
+The control also does not produce an actual partition.
+These tests favor using just the least-squares multiplier first
+in a directed comparison over the joint body.
