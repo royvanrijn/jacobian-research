@@ -107,6 +107,18 @@ excludes all other components in each triangle. Arm geometry,
 exterior continuation and entry to the degree test at the
 other rates require further estimates.
 
+The [priced junction test PRJ1–PRJ7](THREE_CELL_PRICED_JUNCTION_RANK.md)
+covers the actual posterior **without a near-balance or arm-length
+hypothesis** for the worst witness throughout the gap. In the
+closed disk of radius \(.05\) all adjusted triple ties have rank
+two, are separated by more than \(.08\sqrt{1-r^2}/r\), and number
+at most 383. This also holds for each fixed target between balance
+and the actual price target. Boundary avoidance on that segment
+and on the balanced width homotopy, with degree one at the enlarged
+width, would force a single junction there. Automatic entry to
+these conditions throughout the gap and control of the rest of
+the network remain open.
+
 The [relative mass repair and finite-arm comparison FA1–FA7](THREE_CELL_WORST_RATIO_ARMS.md)
 give a second boundary proof. At a worst witness with
 \(\theta\le10^{-24}\), the unique regular junction lies within

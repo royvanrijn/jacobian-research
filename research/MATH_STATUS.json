@@ -368786,7 +368786,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "e27a48f1f8f5c146e8cecc184bb67ae308bed71566c477f8ae6a95fe9513d820",
+            "sha256": "8c2ad9c732e88c9ae9375572aeb52183c90c4929b5e56f4acfc2a907e8ea59f0",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -369438,11 +369438,16 @@
             "path": "plurality-stability/THREE_CELL_JUNCTION_ARCLENGTH.md",
             "sha256": "fc6cbb8820e2de9c7b23f4eba1b893d7c9b5b24b3869a1881d79ec9620e8bce7",
             "locator": "JA2–JA8, derivative recovery, paired arms and the folded arclength comparison for returning edges. JA1 and JA9–JA10, outgoing incidences, compact component exclusion and the rank estimate"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_PRICED_JUNCTION_RANK.md",
+            "sha256": "019dd2b1aa93b0814b8eafce4818da904550bd6b3bcc3a8d3f005f6647bbf192",
+            "locator": "PRJ1–PRJ7, price segment, rank and separation, finite count and conditional continuation through the balanced center"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.899). Use SW1 to move the reference with the junction and SW10 to control the exterior. Bound the signed remainder SW9 for core and off-cone changes in at least one swept-mass frame. For |p|<=.1, SW14 reduces the problem to the inner integral and interactions with the exceptional set after paying for all three spectator sets. Use ILC1–ILC8 on these same changes. Connectivity after enlargement still permits components separated by small gaps. Use JA1 on the central junctions and bound short connections which leave the cluster. The BR5 doubled-angle comparison is an alternative."
+        "next_action": "Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.899). Use SW1 to move the reference with the junction and SW10 to control the exterior. Bound the signed remainder SW9 for core and off-cone changes in at least one swept-mass frame. For |p|<=.1, SW14 reduces the problem to the inner integral and interactions with the exceptional set after paying for all three spectator sets. Use ILC1–ILC8 on these same changes. Connectivity after enlargement still permits components separated by small gaps. PRJ1 separates every pair of adjusted triple ties in the central disk of radius .05. Prove boundary avoidance along the price segment and balanced width path with degree one, or exclude separated regular configurations directly. Apply JA1 to short connections farther out. The BR5 doubled-angle comparison is an alternative."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -374891,7 +374896,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "e27a48f1f8f5c146e8cecc184bb67ae308bed71566c477f8ae6a95fe9513d820",
+            "sha256": "8c2ad9c732e88c9ae9375572aeb52183c90c4929b5e56f4acfc2a907e8ea59f0",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -375543,9 +375548,14 @@
             "path": "plurality-stability/THREE_CELL_JUNCTION_ARCLENGTH.md",
             "sha256": "fc6cbb8820e2de9c7b23f4eba1b893d7c9b5b24b3869a1881d79ec9620e8bce7",
             "locator": "JA2–JA8, derivative recovery, paired arms and the folded arclength comparison for returning edges. JA1 and JA9–JA10, outgoing incidences, compact component exclusion and the rank estimate"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_PRICED_JUNCTION_RANK.md",
+            "sha256": "019dd2b1aa93b0814b8eafce4818da904550bd6b3bcc3a8d3f005f6647bbf192",
+            "locator": "PRJ1–PRJ7, price segment, rank and separation, finite count and conditional continuation through the balanced center"
           }
         ],
-        "next_action": "Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.899). Use SW1 to move the reference with the junction and SW10 to control the exterior. Bound the signed remainder SW9 for core and off-cone changes in at least one swept-mass frame. For |p|<=.1, SW14 reduces the problem to the inner integral and interactions with the exceptional set after paying for all three spectator sets. Use ILC1–ILC8 on these same changes. Connectivity after enlargement still permits components separated by small gaps. Use JA1 on the central junctions and bound short connections which leave the cluster. The BR5 doubled-angle comparison is an alternative."
+        "next_action": "Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.899). Use SW1 to move the reference with the junction and SW10 to control the exterior. Bound the signed remainder SW9 for core and off-cone changes in at least one swept-mass frame. For |p|<=.1, SW14 reduces the problem to the inner integral and interactions with the exceptional set after paying for all three spectator sets. Use ILC1–ILC8 on these same changes. Connectivity after enlargement still permits components separated by small gaps. PRJ1 separates every pair of adjusted triple ties in the central disk of radius .05. Prove boundary avoidance along the price segment and balanced width path with degree one, or exclude separated regular configurations directly. Apply JA1 to short connections farther out. The BR5 doubled-angle comparison is an alternative."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -393712,6 +393722,49 @@
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
         "next_action": "Determine the actual affine differential Galois group when the interior and sloping-edge projective spectra coincide."
+      },
+      {
+        "id": "PIS-THREE-CELL-PRICED-JUNCTION-RANK",
+        "kind": "claim",
+        "title": "Actual adjusted triple ties at a worst ratio are uniformly regular and separated in the central disk",
+        "scope": "For every balanced planar maximizer on [.899,1) with two-step slack W_A<=W_T, in the closed disk of radius .05 the scaled score map has minimum directional infinity norm above 1/3000 within 1/2500 in sup norm of the segment from balance to the actual triple target. Each target on the segment has at most 383 preimages there, separated by more than .08 sqrt(1-r^2)/r. Boundary avoidance and degree one at the enlarged width give conditional uniqueness. These entrance conditions remain open throughout the gap.",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_PRICED_JUNCTION_RANK.md",
+            "sha256": "019dd2b1aa93b0814b8eafce4818da904550bd6b3bcc3a8d3f005f6647bbf192",
+            "locator": "PRJ1–PRJ7, price segment, rank and separation, finite count and conditional continuation through the balanced center"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_priced_junction_rank.py",
+            "sha256": "189997d8cd6ccf6a99f36959b704f50ed0f54458ca61fb7d3cdd17fef87e1b6f",
+            "locator": "Internal directed arithmetic with Arb. Replay OPENBLAS_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_priced_junction_rank.py. Numerical solvers only propose the stored certificates. No external review."
+          },
+          {
+            "path": "plurality-stability/three_cell_priced_junction_rank.json",
+            "sha256": "2b03d2dcc5fd233d190c47827b013a91e6b1e7bd4d8722fea57f4a5eac5ae435",
+            "locator": "Seventeen rate intervals with rational individual mass prices and 4390 terminal linear contradictions"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_posterior_rank.py",
+            "sha256": "a162261416cd942e6638decda192fa0742a22db20b2448da2e779ac2af7919fb",
+            "locator": "Common rows, probe bank, price coefficients, jets and directed ray check"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_predictor_masses.py",
+            "sha256": "4a22e99acec858d128abc9719faa0d51eec2d1a13ee45d5d43d08e7103c41b89",
+            "locator": "Angular positive part helper"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_balanced_centers.py",
+            "sha256": "6e09d91b20e604915ec21401cb739b33f53e902226d3eb26365b8d2af7ada612",
+            "locator": "Gaussian constants, CDF and inverse CDF helpers"
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Internal directed arithmetic with Arb. Replay OPENBLAS_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_priced_junction_rank.py. Numerical solvers only propose the stored certificates. No external review."
       }
     ],
     "implications": [
@@ -622169,6 +622222,26 @@
           "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
           "sha256": "e2b893812c666dc85902fd5c547acd204955ac3bc3019b2f207de5a453e20bb7",
           "locator": "Theorem: Joint comparison at several scales"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-PRICED-JUNCTION-RANK",
+        "premises": [
+          "PIS-THREE-CELL-VOLUME-VALUE-STRONG-CONVEXITY",
+          "PIS-THREE-CELL-INTERNAL-CUT",
+          "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO",
+          "PIS-THREE-CELL-SCORE-MULTIPLICITY-BUDGET",
+          "PIS-THREE-CELL-POSTERIOR-RANK",
+          "PIS-THREE-CELL-BALANCED-CENTERS",
+          "PIS-THREE-CELL-PREDICTOR-MASSES"
+        ],
+        "conclusion": "PIS-THREE-CELL-PRICED-JUNCTION-RANK",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_PRICED_JUNCTION_RANK.md",
+          "sha256": "019dd2b1aa93b0814b8eafce4818da904550bd6b3bcc3a8d3f005f6647bbf192",
+          "locator": "PRJ1–PRJ7, price segment, rank and separation, finite count and conditional continuation through the balanced center"
         },
         "dependency_coverage": "partial"
       }
@@ -1000172,7 +1000245,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "e27a48f1f8f5c146e8cecc184bb67ae308bed71566c477f8ae6a95fe9513d820",
+          "sha256": "8c2ad9c732e88c9ae9375572aeb52183c90c4929b5e56f4acfc2a907e8ea59f0",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1000292,7 +1000365,8 @@
             "PIS-THREE-CELL-INTERNAL-CUT",
             "PIS-THREE-CELL-CONNECTED-ENLARGEMENT",
             "PIS-THREE-CELL-JUNCTION-ARM-STABILITY",
-            "PIS-THREE-CELL-JUNCTION-CLUSTER-ALTERNATIVE"
+            "PIS-THREE-CELL-JUNCTION-CLUSTER-ALTERNATIVE",
+            "PIS-THREE-CELL-PRICED-JUNCTION-RANK"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1005825,6 +1005899,68 @@
             }
           ],
           "explanation": "Actual vertical-edge detection, adjoint gap exclusion, regular E-function specialization, and polynomial Stokes presentation for fixed boundary symbols."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_PRICED_JUNCTION_RANK.md",
+          "sha256": "019dd2b1aa93b0814b8eafce4818da904550bd6b3bcc3a8d3f005f6647bbf192",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-PRICED-JUNCTION-RANK"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-VOLUME-VALUE-STRONG-CONVEXITY",
+            "PIS-THREE-CELL-INTERNAL-CUT",
+            "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO",
+            "PIS-THREE-CELL-SCORE-MULTIPLICITY-BUDGET",
+            "PIS-THREE-CELL-POSTERIOR-RANK",
+            "PIS-THREE-CELL-BALANCED-CENTERS",
+            "PIS-THREE-CELL-PREDICTOR-MASSES"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [],
+          "explanation": "PRJ1–PRJ7, price segment, rank and separation, finite count and conditional continuation through the balanced center"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_priced_junction_rank.py",
+          "sha256": "189997d8cd6ccf6a99f36959b704f50ed0f54458ca61fb7d3cdd17fef87e1b6f",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-PRICED-JUNCTION-RANK"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-VOLUME-VALUE-STRONG-CONVEXITY",
+            "PIS-THREE-CELL-INTERNAL-CUT",
+            "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO",
+            "PIS-THREE-CELL-SCORE-MULTIPLICITY-BUDGET",
+            "PIS-THREE-CELL-POSTERIOR-RANK",
+            "PIS-THREE-CELL-BALANCED-CENTERS",
+            "PIS-THREE-CELL-PREDICTOR-MASSES"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Internal directed arithmetic with Arb. Replay OPENBLAS_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_priced_junction_rank.py. Numerical solvers only propose the stored certificates. No external review."
+        },
+        {
+          "path": "plurality-stability/three_cell_priced_junction_rank.json",
+          "sha256": "2b03d2dcc5fd233d190c47827b013a91e6b1e7bd4d8722fea57f4a5eac5ae435",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-PRICED-JUNCTION-RANK"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-VOLUME-VALUE-STRONG-CONVEXITY",
+            "PIS-THREE-CELL-INTERNAL-CUT",
+            "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO",
+            "PIS-THREE-CELL-SCORE-MULTIPLICITY-BUDGET",
+            "PIS-THREE-CELL-POSTERIOR-RANK",
+            "PIS-THREE-CELL-BALANCED-CENTERS",
+            "PIS-THREE-CELL-PREDICTOR-MASSES"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Seventeen rate intervals with rational individual mass prices and 4390 terminal linear contradictions"
         }
       ]
     },
