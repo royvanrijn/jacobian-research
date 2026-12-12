@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 18001 claim/source nodes, 14656 implication rules and 138 documented equivalence components. conditional: 33; falsified: 42; open: 770; proved: 17156.
+The graph contains 18005 claim/source nodes, 14656 implication rules and 138 documented equivalence components. conditional: 33; falsified: 42; open: 771; proved: 17159.
 
-The complete endpoint inventory contains 784 records. Curated topic obligation lists omit 102 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 785 records. Curated topic obligation lists omit 102 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -4810,7 +4810,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Factorial moment functionals, composition rigidity and Strong Factorial families. Coefficient-uniform windows are proved for all quadratic phases in every dimension. Ordinary two-monomial coprimality in arbitrary dimension first remains at terminal fifteen. The initial homogeneous bivariate trinomial window has a finite global degree reduction and is the immediate completion priority. The arbitrary-dimensional two-monomial residual still contains infinitely many exponent profiles.
 
-**Computed obligation progress:** 2 falsified; 88 open; 47 proved / discharged.
+**Computed obligation progress:** 2 falsified; 89 open; 47 proved / discharged.
 
 **Authored scope assessment:** The initial homogeneous bivariate trinomial window at orders 1, 2, 3 has a proved finite global reduction: every possible failure has degree below a computable absolute bound. The bound has not been numerically evaluated and the complete residual has not been checked. Prioritize finishing this theorem by exact residual exclusion or a uniform resultant/remainder inequality; practical cost is unknown. This does not settle arbitrary starting windows.
 
@@ -6211,6 +6211,7 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | GAP-BPT-BAD-PRIME-LIFT-NONLIFTING | mathematical | open | partial | For every m>=1 and odd prime p>m with p dividing R_m, exclude or realize an actual degree2p Hensel factor C_eta=Q^2 in F_(mp-1)(u,A), D_(mp)(u)=0!=D_m(u), over the tame coefficient field K=L(D_m(u)) after an unramified extension containing all residual labels. The square-cluster reduction proves that these perfect squares, with Q irreducible degreep, are exactly the remaining repeated-root obstruction. Integral repeats and simple residual clusters are already excluded. Residual repetition and primitive discriminant order alone do not decide it. | GAP-BPT-BAD-PRIME-LIFT-NONLIFTING (open) |
 | GAP-CUBIC-UNIT-WEIGHTED-SQUAREFREENESS | mathematical | open | partial | Construct a local weighted-coordinate invariant for the exact cubic unit deformation as an alternative proof mechanism. The squarefreeness conclusion at every nonnegative integer offset, indeed every positive rational3-integral shape, is already proved by the prime-gap cyclic/Fitting theorem; no missing integer-offset squarefreeness theorem is claimed here. The explicit operator and offset-precision identities remain valid, while their direct local-invariant proof remains optional and open. | GAP-CUBIC-UNIT-WEIGHTED-SQUAREFREENESS (open) |
 | GAP-EIT-EULER-EXPONENTIAL-INTEGRAL-TEST | mathematical | open | partial | Prove joint algebraic independence of Euler's constant and pi over Qbar(e,B_2(-1)), where the unit-square product integral B_2(-1)=gamma+E1(1). Since the base has transcendence degree two, this is equivalent to the four-number prediction in Fresan–Jossen Corollary 12.8.9, a necessary test for the exponential period conjecture. | GAP-EIT-EULER-EXPONENTIAL-INTEGRAL-TEST (open) |
+| GAP-EIT-EULER-FIXED-FIBER-SHEAR-TRANSFER | mathematical | open | partial | In the displayed rank-three period matrix, every polynomial over Qbar vanishing at P(1) must also vanish at S P(1), with S the counterclockwise scale shear. This is equivalent to transcendence of gamma over Qbar(e, Ein(1), 2 pi i) and would prove individual transcendence of both gamma and E1(1). The four-number test additionally requires Tate-period transcendence over Qbar(e, Ein(1)). | GAP-EIT-EULER-FIXED-FIBER-SHEAR-TRANSFER (open) |
 | GAP-EIT-IV-APPLICATION-NUMERICAL-SPECIALIZATION | mathematical | open | partial | For a specified FC/SFC packet, coefficient field, algebraic fiber and formal presentation, establish an applicable arithmetic lifting/comparison theorem with all regularity and nonsingularity hypotheses. Generic functional comparison over actual constants supplies no such theorem by itself. No universal specialization claim is presumed. | GAP-EIT-IV-APPLICATION-NUMERICAL-SPECIALIZATION (open) |
 | GAP-EIT-IV-ELEMENTARY-PRESENTATION-COMPARISON | mathematical | open | partial | For a proposed application of IV using only linearity, elementary algebraic changes of variables, Fubini and twisted Stokes, identify its elementary formal algebra and prove the necessary comparison with the categorical motivic tensor-relation algebra. IV's categorical completeness is not itself this presentation theorem. This is an application/verification obligation, not an assertion that no such theorem exists elsewhere. | GAP-EIT-IV-ELEMENTARY-PRESENTATION-COMPARISON (open) |
 | GAP-EIT-POWER-TRIANGLE-SHARED-VERTICAL-EXPONENTS | mathematical | open | partial | Determine the joint polynomial relations over the line algebra at the remaining possible exceptional coefficients for one d>=10, real algebraic A>1 and nonzero algebraic xi outside the dyadic criteria. A=2 is covered in all degrees. For distinct same-degree triples the joint theorem leaves possible interference at matching endpoint rates. | GAP-EIT-POWER-TRIANGLE-SHARED-VERTICAL-EXPONENTS (open) |
@@ -6822,7 +6823,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 85 routes (3755 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 85 routes (3759 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

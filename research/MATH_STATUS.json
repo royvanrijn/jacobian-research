@@ -78351,7 +78351,8 @@
         "GAP-EIT-ELLIPTIC-RESONANT-POLYNOMIAL-PERIOD-COMPARISON",
         "GAP-EIT-ELLIPTIC-MIXED-SLOPE-COLLISION-COMPARISON",
         "GAP-EIT-POWER-TRIANGLE-SHARED-VERTICAL-EXPONENTS",
-        "GAP-EIT-EULER-EXPONENTIAL-INTEGRAL-TEST"
+        "GAP-EIT-EULER-EXPONENTIAL-INTEGRAL-TEST",
+        "GAP-EIT-EULER-FIXED-FIBER-SHEAR-TRANSFER"
       ],
       "scope_note": " The dense univariate quadratic sharp-window problem is proved by the complete divided-power argument. Its earlier partial resonance frontier and exact equivalence also yield all remaining rational pair coprimality; full binary quadratic SFC and SFC(2) remain open. The new no-carry ordinary Newton-polygon/factor-degree proof removes the height guard and strengthens a necessary dense resonance criterion. Hurwitz integrality is not asserted, and the no-height packet alone supplies no universal Dense seed. Quadraticmomentnativepolygons now transfer atalloddprimeunitconstants, withfull equalityforpdividingmomentindex and a precise genericinitialblock. Bounded degree capacities give additional necessary resonance constraints; that native-polygon packet alone supplies no full quadratic Strong Factorial seed. The existing dense quadratic/residual-coprimality equivalence extends to restricted four-term binary and five-term ternary classes by a reversible linear-adjunction proof. All four restricted members are now proved via the complete Dense theorem; full binary/SFC2/SFC3 goals are not equivalent. The dense univariate quadratic support-three Strong Factorial window is proved by an independent divided-power Hensel factorization and different argument. Existing written equivalences propagate exactly the restricted assertions; full inhomogeneous binary quadratic, SFC(2) and SFC(3) goals remain open. Every nonzero one-variable polynomial of degree at most2 satisfies the actual-support Strong Factorial window. Independently proved sparse strata extend the existing Dense equivalence to this all-support assertion. Full binary quadratic SFC, SFC2 and SFC3 are not concluded. Additional exact binary quadratic sectors: even four-term phases on b=2a,b=2c,a=c; and every nonzero g(x+y) with deg g<=2, with actual support windows. These do not prove the full binary quadratic or SFC2/SFC3 goals. Symmetric bilinear four-support and full symmetric six-support binary quadratics have all-field Strong Factorial windows, with exact four-window transport to the five-term affine-face sector. General binary quadratic SFC/SFC2/SFC3 remain OPEN; no-cross symmetric five-support is a separate OPEN target. Local quadratic face-forcing branches v2z=-1 and>=1 are excluded. Exact exceptional quadratic-family pair-coprimeness is equivalent to the still-OPEN universalT3 gate; it conditionally suffices for the existing symmetric b0 five-window. Necessary prefix starts below46 are excluded without claiming universal closure. Full binary/SFC2/SFC3 remain OPEN. Exact q1/q2 exceptional pairs are coprime; actual symmetric five-moment prefix extends through2641. The remaining q>=5 pair criterion is a new OPEN member equivalent to oldR using proved finite context, retaining oldR/U and b0 only as conditional targets. No infinite/fullbinary/SFC2/SFC3 assertion is proved."
     },
@@ -393890,7 +393891,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "d2e6a8c7fc6870694e8a646ca8ce51de75d4d23a43956ec45ab09460a43d25ed",
+            "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
             "locator": "Theorem: Algebraic independence over the boundary field"
           },
           {
@@ -393912,7 +393913,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "d2e6a8c7fc6870694e8a646ca8ce51de75d4d23a43956ec45ab09460a43d25ed",
+            "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
             "locator": "Theorem: Polynomial normal form at one scale"
           },
           {
@@ -393934,7 +393935,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "d2e6a8c7fc6870694e8a646ca8ce51de75d4d23a43956ec45ab09460a43d25ed",
+            "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
             "locator": "Theorem: Joint comparison at several scales"
           }
         ]
@@ -394110,7 +394111,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "d2e6a8c7fc6870694e8a646ca8ce51de75d4d23a43956ec45ab09460a43d25ed",
+            "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
             "locator": "Theorem: Joint comparison at several scales"
           }
         ],
@@ -394237,7 +394238,7 @@
           },
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "d2e6a8c7fc6870694e8a646ca8ce51de75d4d23a43956ec45ab09460a43d25ed",
+            "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
             "locator": "Higher even transverse powers"
           },
           {
@@ -394298,7 +394299,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "d2e6a8c7fc6870694e8a646ca8ce51de75d4d23a43956ec45ab09460a43d25ed",
+            "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
             "locator": "Further scope"
           }
         ],
@@ -394416,7 +394417,7 @@
           },
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "d2e6a8c7fc6870694e8a646ca8ce51de75d4d23a43956ec45ab09460a43d25ed",
+            "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
             "locator": "Separation by the sloping edges"
           },
           {
@@ -394555,7 +394556,7 @@
           },
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "d2e6a8c7fc6870694e8a646ca8ce51de75d4d23a43956ec45ab09460a43d25ed",
+            "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
             "locator": "Unbounded degree at a dyadic place"
           }
         ]
@@ -394577,7 +394578,7 @@
           },
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "d2e6a8c7fc6870694e8a646ca8ce51de75d4d23a43956ec45ab09460a43d25ed",
+            "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
             "locator": "Unbounded degree at a dyadic place"
           }
         ]
@@ -394599,7 +394600,7 @@
           },
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "d2e6a8c7fc6870694e8a646ca8ce51de75d4d23a43956ec45ab09460a43d25ed",
+            "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
             "locator": "Product phases on cubes"
           }
         ]
@@ -394616,14 +394617,86 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "d2e6a8c7fc6870694e8a646ca8ce51de75d4d23a43956ec45ab09460a43d25ed",
+            "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
             "locator": "Product phases on cubes, residual four-number test"
           }
         ],
         "endpoint_role": "stronger_theorem",
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
-        "next_action": "Find arithmetic control of the rapid-decay tail and the Tate period at a fixed numerical fiber. The compact E-function argument only specializes the sum."
+        "next_action": "Prove the fixed-fiber shear transfer for Euler's constant and establish Tate-period transcendence over Qbar(e, B_2(-1)). The finite-field Frobenius fibers do not provide the required common arithmetic action."
+      },
+      {
+        "id": "FACT-EIT-EULER-SCALE-MONODROMY",
+        "title": "The scale loop translates the Euler and exponential-integral entries in opposite directions",
+        "kind": "claim",
+        "scope": "For the phase zxy on the Fresan–Jossen square and rapid-decay quadrant, the rank-three period matrix P(z) in the displayed marking is carried to S P(z) by a positive loop around z=0. The shear S adds 2 pi i to gamma+log z and subtracts it from E1(z), fixing exp(-z), the Tate entry and the sum Ein(z).",
+        "topic": "factorial",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
+            "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
+            "locator": "Monodromy of the square and rapid-decay tail"
+          }
+        ]
+      },
+      {
+        "id": "FACT-EIT-EULER-FROBENIUS-ORBIT-OBSTRUCTION",
+        "title": "Artin–Schreier Frobenius fibers cannot supply a common arithmetic orbit for the Euler test",
+        "kind": "claim",
+        "scope": "For the rank-three Fresan–Jossen exponential motive at each good rational prime p different from ell, the Artin–Schreier Frobenius has eigenvalues 1, p and a primitive p-th root of unity, using geometric Frobenius. The connected closure of its powers is one-dimensional. There is no continuous finite-dimensional ell-adic representation of the rational absolute Galois group matching these Frobenius spectra on any infinite set of such primes, even over Qellbar. The phase-one line alone has this obstruction for every infinite set of primes p different from ell.",
+        "topic": "factorial",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
+            "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
+            "locator": "Obstruction from the finite-field Frobenius fibers"
+          }
+        ]
+      },
+      {
+        "id": "FACT-EIT-EULER-TAIL-TAME-INERTIA",
+        "title": "Moving-scale Artin–Schreier cohomology detects the tail translation",
+        "kind": "claim",
+        "scope": "Over the algebraic closure of F_p with coefficients in Qellbar for ell different from p, take the moving relative Artin–Schreier cohomology H^1(G_m,{1}; L_psi(zx)) for a nontrivial additive character psi. At z=0 its connected geometric tame inertia closure is G_a. On the cover s^p-s=zx the residue-to-boundary Kummer matrix is the identity modulo constant boundary coordinates, and is nonzero on the psi character. This is a geometric statement for the rank-two tail piece.",
+        "topic": "factorial",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
+            "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
+            "locator": "Tame inertia in the moving-scale tail"
+          }
+        ]
+      },
+      {
+        "id": "GAP-EIT-EULER-FIXED-FIBER-SHEAR-TRANSFER",
+        "title": "Transfer the Euler scale shear to numerical relations at scale one",
+        "kind": "gap",
+        "scope": "In the displayed rank-three period matrix, every polynomial over Qbar vanishing at P(1) must also vanish at S P(1), with S the counterclockwise scale shear. This is equivalent to transcendence of gamma over Qbar(e, Ein(1), 2 pi i) and would prove individual transcendence of both gamma and E1(1). The four-number test additionally requires Tate-period transcendence over Qbar(e, Ein(1)).",
+        "topic": "factorial",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
+            "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
+            "locator": "Monodromy of the square and rapid-decay tail"
+          }
+        ],
+        "endpoint_role": "alternative_method",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "next_action": "Compare geometric scale inertia with the fixed-fiber numerical relation ideal. The rank-two Artin–Schreier tail has nontrivial geometric inertia at zero. Individual Frobenius conjugacy classes have no extension data. A separate four-function mixed Gevrey test only needs linear lifting at 1 for individual transcendence."
       },
       {
         "id": "FACT-EIT-NONCOMPACT-EXPONENTIAL-TAIL-DIFFERENCES",
@@ -394642,7 +394715,7 @@
           },
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "d2e6a8c7fc6870694e8a646ca8ce51de75d4d23a43956ec45ab09460a43d25ed",
+            "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
             "locator": "Mixed differences of noncompact integrals"
           }
         ]
@@ -623967,7 +624040,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-          "sha256": "d2e6a8c7fc6870694e8a646ca8ce51de75d4d23a43956ec45ab09460a43d25ed",
+          "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
           "locator": "Theorem: Joint comparison at several scales"
         },
         "dependency_coverage": "partial"
@@ -624062,7 +624135,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-          "sha256": "d2e6a8c7fc6870694e8a646ca8ce51de75d4d23a43956ec45ab09460a43d25ed",
+          "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
           "locator": "Theorem: Joint comparison at several scales"
         },
         "dependency_coverage": "partial"
@@ -644302,11 +644375,15 @@
             },
             {
               "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-              "locator": "Product phases on cubes, Section 12.6 and Corollary 12.8.9",
+              "locator": "Product phases on cubes and its subsections, §§10.2, 12.6 and 12.8",
               "role": "context",
               "nodes": [
                 "FACT-EIT-PRODUCT-PHASE-CUBE-PERIODS",
-                "GAP-EIT-EULER-EXPONENTIAL-INTEGRAL-TEST"
+                "GAP-EIT-EULER-EXPONENTIAL-INTEGRAL-TEST",
+                "FACT-EIT-EULER-SCALE-MONODROMY",
+                "FACT-EIT-EULER-FROBENIUS-ORBIT-OBSTRUCTION",
+                "FACT-EIT-EULER-TAIL-TAME-INERTIA",
+                "GAP-EIT-EULER-FIXED-FIBER-SHEAR-TRANSFER"
               ]
             }
           ],
@@ -644317,7 +644394,7 @@
           ],
           "id": "EXT-PAPER-EXPONENTIAL-MOTIVES",
           "title_status": "source_title",
-          "verification_basis": "Citation metadata/application record; no source-proof verification asserted For the cube comparison only, inspected Section 12.6 and Corollary 12.8.9 on p. 284. No conjectural input is used."
+          "verification_basis": "Inspected the Artin–Schreier fiber functors in §10.2, the E-function in §12.6 and the Euler motive, period matrix and graded lines in §12.8. The four-number prediction in Corollary 12.8.9 is conditional on the exponential period conjecture. This citation record does not verify the source proofs."
         },
         {
           "title": "Exponential Periods and Factorial Moments",
@@ -720435,6 +720512,81 @@
           ],
           "verification": "source_read",
           "verification_basis": "The identities for Ein and E1 on the positive real axis at one."
+        },
+        {
+          "id": "REF-EIT-OPENAI-PERIOD-ORBITS-2026",
+          "title": "Monodromy and algebraic relations among periods",
+          "title_status": "source_title",
+          "citation": "OpenAI, December 2026 preprint, PDF at Git revision 0a7d702ba75db81ba09de7600adeefcd637588c1.",
+          "urls": [
+            "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/paper.pdf"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
+              "locator": "Monodromy of the square and rapid-decay tail",
+              "role": "context",
+              "nodes": [
+                "GAP-EIT-EULER-FIXED-FIBER-SHEAR-TRANSFER"
+              ],
+              "application_locator": "Section 5.3 and Theorem 7.3, the compatible presentation and fixed-fiber dyadic orbit hypotheses"
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected the hypotheses and asserted orbit conclusion in the version with PDF SHA-256 8c873b401b704751da9df4a5edc7367231c7da4816bf3593f349388534adb1e2. The theorem is cited as comparison and supplies no proof input here."
+        },
+        {
+          "id": "REF-EIT-FISCHLER-RIVOAL-MIXED-GEVREY",
+          "title": "Relations between values of arithmetic Gevrey series, and applications to values of the Gamma function",
+          "title_status": "source_title",
+          "citation": "Stéphane Fischler and Tanguy Rivoal, arXiv:2301.13518v1, 2023.",
+          "urls": [
+            "https://arxiv.org/abs/2301.13518v1"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
+              "locator": "A mixed Gevrey specialization test",
+              "role": "context",
+              "nodes": [
+                "GAP-EIT-EULER-FIXED-FIBER-SHEAR-TRANSFER"
+              ],
+              "application_locator": "Conjecture 3 and Theorem 4, conditional linear specialization for mixed functions"
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected the mixed-function definition, the conjectural hypothesis and the precise linear lifting conclusion. The condition remains open in the four-component system."
+        },
+        {
+          "id": "REF-EIT-STACKS-KUMMER-THEORY",
+          "title": "Kummer theory",
+          "title_status": "source_title",
+          "citation": "The Stacks Project, Étale Cohomology, Section 59.28, tag 03PK.",
+          "urls": [
+            "https://stacks.math.columbia.edu/tag/03PK"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "reference",
+          "uses": [
+            {
+              "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
+              "locator": "Tame inertia in the moving-scale tail",
+              "role": "mathematical_input",
+              "nodes": [
+                "FACT-EIT-EULER-TAIL-TAME-INERTIA"
+              ],
+              "application_locator": "Kummer exact sequence for invertible ell-power orders, applied to the punctured affine line and the two marked sections"
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "The Kummer exact sequence applies because ell differs from the base characteristic p. The punctured line has trivial Picard group."
         },
         {
           "id": "REF-EIT-YU-DYADIC-LOG-MOMENTS",
@@ -1009317,9 +1009469,12 @@
         },
         {
           "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-          "sha256": "d2e6a8c7fc6870694e8a646ca8ce51de75d4d23a43956ec45ab09460a43d25ed",
+          "sha256": "c2d38da66abe0283160434a2a1940ed8f841856ec39219c031c98974adaad72e",
           "role": "proof",
           "claims": [
+            "FACT-EIT-EULER-SCALE-MONODROMY",
+            "FACT-EIT-EULER-FROBENIUS-ORBIT-OBSTRUCTION",
+            "FACT-EIT-EULER-TAIL-TAME-INERTIA",
             "FACT-EIT-ELLIPTIC-INTERIOR-BOUNDARY-FIELD-INDEPENDENCE",
             "FACT-EIT-ELLIPTIC-POLYNOMIAL-PERIOD-NORMAL-FORM",
             "FACT-EIT-ELLIPTIC-JOINT-POLYNOMIAL-PERIOD-NORMAL-FORM",
@@ -1009342,7 +1009497,8 @@
             "GAP-EIT-ELLIPTIC-RESONANT-POLYNOMIAL-PERIOD-COMPARISON",
             "GAP-EIT-ELLIPTIC-MIXED-SLOPE-COLLISION-COMPARISON",
             "GAP-EIT-POWER-TRIANGLE-SHARED-VERTICAL-EXPONENTS",
-            "GAP-EIT-EULER-EXPONENTIAL-INTEGRAL-TEST"
+            "GAP-EIT-EULER-EXPONENTIAL-INTEGRAL-TEST",
+            "GAP-EIT-EULER-FIXED-FIBER-SHEAR-TRANSFER"
           ],
           "statements": [
             {
@@ -1009362,9 +1009518,27 @@
               "nodes": [
                 "FACT-EIT-ELLIPTIC-JOINT-POLYNOMIAL-PERIOD-NORMAL-FORM"
               ]
+            },
+            {
+              "locator": "Monodromy of the square and rapid-decay tail",
+              "nodes": [
+                "FACT-EIT-EULER-SCALE-MONODROMY"
+              ]
+            },
+            {
+              "locator": "Obstruction from the finite-field Frobenius fibers",
+              "nodes": [
+                "FACT-EIT-EULER-FROBENIUS-ORBIT-OBSTRUCTION"
+              ]
+            },
+            {
+              "locator": "Tame inertia in the moving-scale tail",
+              "nodes": [
+                "FACT-EIT-EULER-TAIL-TAME-INERTIA"
+              ]
             }
           ],
-          "explanation": "Consequences of the joint independence theorem over the full compact polynomial line field, including the row-rank test and independent marked values at distinct algebraic scales."
+          "explanation": "Consequences of joint independence over the compact polynomial line field, including the row-rank test and marked values at distinct scales. The product-phase sections also prove the analytic scale monodromy, the obstruction from fixed-scale Frobenius spectra and the moving-scale geometric inertia calculation for the tail. The numerical shear transfer remains open."
         },
         {
           "path": "plurality-stability/THREE_CELL_PRICED_JUNCTION_RANK.md",

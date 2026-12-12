@@ -212,7 +212,7 @@ At \(\lambda=-1\) the square gives \(\gamma+E_1(1)\) by
 even over the line and triangle field. Separating its two terms would
 require additional information. For comparison, [Fresán–Jossen,
 Chapter 12](https://javier.fresan.perso.math.cnrs.fr/expmot.pdf)
-discuss the square in Section 12.6 and derive joint independence of
+compute the square period in §12.8.5 and derive joint independence of
 \(e^{-1},E_1(1),\gamma,2\pi i\) from the exponential period conjecture
 in Corollary 12.8.9 on p. 284. Since \(e\) is transcendental
 and the square is transcendental over the line field, this four-number
@@ -220,6 +220,193 @@ test now reduces exactly to algebraic independence of \(\gamma,\pi\)
 over \(\overline{\mathbb Q}(e,B_2(-1))\). Indeed one recovers
 \(E_1(1)=B_2(-1)-\gamma\), and the base has transcendence degree two.
 The remaining independence does not follow from the cube calculation.
+
+### Monodromy of the square and rapid-decay tail
+
+Write \(H(z)=\operatorname{Ein}(z)\) and \(\tau=2\pi i\).
+[Fresán–Jossen, §§12.8.1–12.8.5 and Corollary 12.8.9](https://javier.fresan.perso.math.cnrs.fr/expmot.pdf)
+give the exponential motive of \(X=\mathbb A^2\),
+\(Y=\{xy(x-1)(y-1)=0\}\), with phase \(xy\). Scale the phase to
+\(zxy\) and the last de Rham form to \(z\,dx\,dy\). For \(\Re z>0\)
+the same square, quadrant and loop cycles give the matrix
+\[
+ P(z)=\begin{pmatrix}
+ 1&0&H(z)-E_1(z)\\
+ 0&e^{-z}&E_1(z)\\
+ 0&0&\tau
+ \end{pmatrix}.
+\]
+Indeed \(zB_2(-z)=H(z)\) by integrating one square coordinate, and
+integrating one quadrant coordinate gives
+\(z\int_{[1,\infty)^2}e^{-zxy}\,dx\,dy=\int_1^\infty e^{-zx}\,dx/x\).
+The loop period with cutoff \(r\) is \(\tau(1-e^{-zr})\).
+The first row uses the square minus the quadrant, and the corner
+periods are \(1\) and \(e^{-z}\).
+
+The identity \(H(z)-E_1(z)=\gamma+\log z\) on this half-plane gives the
+counterclockwise continuation around zero
+\[
+ P\longmapsto SP,\qquad
+ S=\begin{pmatrix}1&0&1\\0&1&-1\\0&0&1\end{pmatrix}.
+\]
+This changes the two upper entries in the last column by opposite
+amounts and fixes their sum. The following **fixed-fiber assertion is
+open**. Every polynomial over \(k\) vanishing on \(P(1)\) also vanishes
+on \(SP(1)\). It is equivalent to transcendence of \(\gamma\) over
+\(k(e,H(1),\tau)\). To see the forward implication, apply the assertion to
+each polynomial obtained by substituting the matrix \(S^j P\) for \(P\).
+After clearing denominators, a relation over this field would give a
+nonzero polynomial vanishing at every \(\gamma+j\tau\), \(j\ge0\),
+since the coefficient values stay fixed. For the converse, specialize
+all fixed entries in a proposed relation and replace the two varying
+entries by \(U,H(1)-U\). Transcendence forces the resulting polynomial
+over \(k(e,H(1),\tau)\) to vanish identically. The assertion would also
+give transcendence of \(E_1(1)\) over that field. The full four-number
+test would still require transcendence of \(\tau\) over \(k(e,H(1))\).
+
+[OpenAI, *Monodromy and algebraic relations among periods*, §5.3 and
+Theorem 7.3](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/paper.pdf)
+asserts fixed-fiber invariance under a connected **arithmetic** dyadic
+group. Its compatible presentation uses ordinary algebraic cohomology,
+smooth divisor pairs, and Tate lines with comparison in all three
+realizations. The analytic continuation of \(P(z)\) acts along a loop
+in the scale variable. Applying Theorem 7.3 would require a compatible
+arithmetic action at the fixed point and the corresponding comparison
+for the exponential system. The function \(\log z\) gives a basic test
+for this distinction. Its value at \(1\) on the real branch is zero,
+and the loop takes that value to \(\tau\).
+
+### Obstruction from the finite-field Frobenius fibers
+
+The Artin–Schreier construction of [Fresán–Jossen, §10.2, especially
+Theorem 10.2.9](https://javier.fresan.perso.math.cnrs.fr/expmot.pdf)
+gives a separate fiber functor at each good prime \(p\ne\ell\) and each
+nontrivial additive character \(\psi:\mathbb F_p\to\overline{\mathbb Q}_\ell^\times\).
+The three graded lines of the motive above are the unit, the phase-one
+point, and \(\mathbb Q(-1)\), as in §§12.8.6–12.8.9. For the phase-one
+line the perverse sheaf is the extension by zero of the constant
+sheaf off \(1\), shifted by one. The restriction triangle and the
+acyclicity of the nontrivial Artin–Schreier sheaf on \(\mathbb A^1\)
+identify the Fourier fiber with its stalk at \(1\). Acyclicity follows
+by taking the nontrivial character summand of the cohomology of the
+Artin–Schreier covering affine line. The stalk Frobenius eigenvalue is
+\(\psi(1)\), up to inversion by convention, of exact order \(p\).
+The unit and Tate line have geometric Frobenius eigenvalues \(1\) and
+\(p\). Hence on the rank-three fiber the three eigenvalues are distinct
+and Frobenius is diagonalizable. The connected Zariski closure of the
+group generated by this one Frobenius is a one-dimensional torus. In an
+eigenbasis its \(p\)-th power has diagonal entries \(1,1,p^p\), and the
+powers of \(p^p\) are Zariski dense in \(\mathbb G_m\). In particular
+this orbit supplies neither of the unipotent directions in Corollary
+12.8.9.
+
+There is no continuous finite-dimensional \(\ell\)-adic representation
+of \(G_{\mathbb Q}\) matching these Frobenius spectra on any infinite
+set of good primes. For \(p\ne\ell\), the eigenvalues on the
+phase-one line are prime-to-\(\ell\) roots of pairwise distinct orders.
+Reduction is injective on these roots of unity, so their residues are
+distinct. The characteristic polynomials of the proposed Frobenius
+matrices have integral coefficients, and these polynomials have compact
+closure by continuity of the representation and compactness of
+\(G_{\mathbb Q}\). Coefficient reduction is continuous into the discrete
+residue field and gives only finitely many polynomials. Their roots
+would have to include all the distinct phase-one residues, a
+contradiction. This argument also allows continuous representations
+over \(\overline{\mathbb Q}_\ell\), and already applies to the phase-one
+line by itself, which has this stalk for all \(p\ne\ell\). A comparison
+on the moving-scale system or an arithmetic realization using different
+local data remains open. On Fresán–Jossen's rank-two quotient carrying \(\gamma\), the
+phase-one line is absent. Its local Frobenius conjugacy class has
+eigenvalues \(1,p\) and is the same for every extension of those two
+lines at that prime. Recovering a unipotent action on the quotient
+would require extension data beyond these local conjugacy classes.
+
+### Tame inertia in the moving-scale tail
+
+There is a nontrivial geometric inertia action over the **scale line**
+even though the Frobenius at one fixed scale has no unipotent part.
+Fix distinct primes \(p,\ell\), work over \(\overline{\mathbb F}_p\), and
+choose a nontrivial additive character \(\psi\) with values in
+\(\overline{\mathbb Q}_\ell\). For the rank-two tail motive of
+Fresán–Jossen §12.6.3, the moving-scale Artin–Schreier cohomology is
+\(H^1(\mathbb G_m,\{1\};\mathcal L_\psi(zx))\). The change \(u=zx\)
+makes it the relative cohomology of \(\mathbb G_m\) with coefficients
+\(\mathcal L_\psi(u)\) and moving mark \(u=z\). Its connected tame
+inertia closure at \(z=0\) is \(\mathbb G_a\).
+
+Use the cover \(s^p-s=u\). The cohomology in question is the character
+summand of the ordinary relative cohomology of
+\(C=\mathbb A^1_s\setminus\mathbb F_p\) with the \(p\) marked points
+\(s=t+c\), \(c\in\mathbb F_p\), where \(t^p-t=z\).
+The solution with \(t=0\) over \(z=0\) is a uniformizer on the strict
+henselian trait, since the derivative of \(t^p-t\) is \(-1\).
+For this relative cohomology the subspace is the space of functions
+on the marks modulo constants and the quotient is \(H^1(C)\). The
+latter has one residue coordinate at each deleted point \(b\) by
+[the Kummer sequence](https://stacks.math.columbia.edu/tag/03PK), since
+the units of \(\overline{\mathbb F}_p[s,(s^p-s)^{-1}]\) modulo constants
+are freely generated by the \(s-b\), and this ring has trivial Picard
+group. Both graded spaces have trivial geometric inertia.
+
+To compute the extension, first add a constant mark
+\(s_0\notin\mathbb F_p\) and use it to identify boundary coordinates with
+values relative to \(s_0\). For each residue coordinate \(b\), the map
+\((s-b)/(s_0-b)\) takes the two marks \(s_0,t+c\) to \(1\) and
+\(q_{bc}=(t+c-b)/(s_0-b)\) in \(\mathbb G_m\). Its pullback sends the
+degree-one Kummer class to that of \(s-b\), and forgetting the other
+marks extracts coordinate \(c\) in the extension. The relative Kummer
+torsor at level \(\ell^n\) compares choices of lifts of the two marks
+through the power map, so its inertia cocycle is the Kummer cocycle of
+\(q_{bc}\), up to a common sign from the cohomology convention. Units on
+the strict henselian trait have \(\ell^n\)-th roots there. Consequently
+the tame cocycle coefficient is \(v_t(q_{bc})=\mathbf1_{b=c}\), with
+the same sign for all \(b,c\). Forgetting \(s_0\) takes the resulting
+identity matrix to the projection modulo the constant boundary vector.
+Deck translation permutes \(b,c\) simultaneously. On every nontrivial
+character this projection gives an isomorphism between the two
+one-dimensional coordinate spaces, so inertia gives a nonzero translation
+with Zariski closure \(\mathbb G_a\). This computes the geometric
+inertia of the tail piece at zero. A comparison transporting that
+action to numerical relations at scale one remains open.
+
+### A mixed Gevrey specialization test
+
+There is a separate linear target for the two transcendence questions.
+Put \(F(z)=ze^zE_1(z)\), and consider the column
+\[
+ (1,e^z,e^z H(z),F(z))^{\mathsf T}.
+\]
+The first three components are E-functions. For \(H\) this follows from
+its coefficients \((-1)^{n-1}/n\) in the basis \(z^n/n!\) and
+\(zH'=1-e^{-z}\), as in Fresán–Jossen Lemma 12.6.6. The last component
+is the positive-direction sum of the arithmetic Gevrey series
+\(\sum_{n\ge0}(-1)^n n!z^{-n}\). Its Borel transform is \(1/(1+t)\)
+and the Laplace integral is \(z\int_0^\infty e^{-zt}\,dt/(1+t)=F(z)\).
+The system has only the finite pole at zero, since
+\[
+ (e^zH)'=e^zH+(e^z-1)/z,\qquad F'=(1+1/z)F-1.
+\]
+The four analytic functions are linearly independent over \(\mathbb C(z)\).
+Continuation around zero changes only \(F\), by \(-\tau z e^z\), so its
+coefficient in a rational relation is zero. Divide the remaining relation
+by \(e^z\). A nonzero coefficient of \(H\) would express \(H\) as a
+rational function plus a rational multiple of \(e^{-z}\), impossible
+from \(H(z)=\log z+\gamma+O(e^{-z}/z)\) on the positive ray. The
+remaining two functions \(1,e^{-z}\) are linearly independent over
+\(\mathbb C(z)\) by their different growth at infinity.
+
+[Fischler–Rivoal, arXiv:2301.13518v1, Conjecture 3 and Theorem 4](https://arxiv.org/abs/2301.13518v1)
+give a conditional linear specialization theorem for precisely this
+mixture of E-functions and summed arithmetic Gevrey series. Here \(1\) is
+an ordinary point and direction zero is nonsingular for the Borel
+transform. Their lifting, even restricted to this one system at \(1\),
+would make \(1,e,e H(1),eE_1(1)\) linearly independent over \(k\).
+Divide by \(e\) and subtract \(E_1(1)\) from \(H(1)\) to get linear
+independence of \(e^{-1},1,\gamma,E_1(1)\). This would prove both
+individual transcendence statements. Their Proposition 1 already gives
+\(\gamma\notin\mathbf E\) under Conjectures 1 and 2, and their discussion
+after Theorem 4 explains the lack of closure under products in the mixed
+class. The four-component test uses only linear lifting at one point.
 
 ## Mixed differences of noncompact integrals
 
