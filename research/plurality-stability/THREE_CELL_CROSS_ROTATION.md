@@ -14,9 +14,9 @@ any planar nontripod matching or beating the tripod satisfies
 This gives a strict separation to use in finite linear programs on
 overlapping rotations. We prove that **some finite level excludes
 all such candidates if and only if the tripod is uniquely optimal
-at .9001**. This is a completeness theorem, not a successful exclusion
-at a specified level. The same criterion covers compact bands with
-an appropriate first-weight cutoff.
+at .9001**. The [global price proof](THREE_CELL_D900_GLOBAL_PRICES.md)
+establishes uniqueness there, so such a level exists. Its size remains
+undetermined. GP5 applies the criterion at .9016 with cutoff .00000606.
 
 ## A radial bound for the first weight
 
@@ -171,10 +171,9 @@ where \(u,v\) denote the two rounded directions. Indeed subtract
 \(\mathbb Et^4=3/(m(m+2))\) by spherical symmetry and
 \((\mathbb E|X|)^2/m\to1\). This contradicts the cutoff.
 
-In particular, at .9001 a strict upper below \(T(.9001)\) with
-the .000113 cutoff would close that endpoint and, by the
-[rotation slope](THREE_CELL_ROTATION_SLOPE.md), all smaller
-positive rates. We have not obtained that upper. Without a fixed
+At .9016 a strict bound below the tripod with the GP5 cutoff
+would settle that endpoint and all smaller positive rates.
+Without a fixed
 separation, [bounded rank alone](THREE_CELL_CROSS_ROTATION_LIMIT.md)
 can admit arbitrarily small false gains.
 

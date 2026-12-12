@@ -3,10 +3,9 @@
 Every nonconstant balanced width law with first physical D900 head
 norm at most \(259/10000\) has strictly negative aligned-arc gain
 throughout \([.899,.9005]\). This covers all ordered moment angles and
-all compatible second heads. The [rotation slope bounds](THREE_CELL_ROTATION_SLOPE.md)
-give unrestricted coverage through \(.899025\) and exclude right
-contacts through \(.9001\). The rest of the interval still needs
-a comparison outside this head ball.
+all compatible second heads. The [global price comparison](THREE_CELL_D900_GLOBAL_PRICES.md)
+covers the exterior, proves unrestricted uniqueness through .900525
+and extends the ball of radius .006 through .9016.
 [Complete band through .899](THREE_CELL_D900_BAND_08990.md).
 
 Let \(\beta=(x,y-x,-y)\) be the centered label moment of the
@@ -51,16 +50,15 @@ For \(b=0\) the TP4 adverse energy budget forces the width
 displacement to vanish, so the strict comparison also covers
 nonconstant widths with zero probe.
 
-## Remaining exterior comparison
+## Exterior comparison
 
 The [upper part of residual root 249](THREE_CELL_D900_RESIDUAL_ROOT249_UPPER_0920.md),
 the [lower part of root 250](THREE_CELL_D900_RESIDUAL_ROOT250_FLOOR_0920.md)
 and the [high-x slices](THREE_CELL_D900_HIGH_X_ROOT_SLICES_0920.md)
 cover the first-head strip \(x\ge.124,\ y\ge.0862\) on this band
 when combined with the standing regions \(x\ge.138\) or
-\(y\ge.125\). The band checker can cite these strip pieces when
-declared in a future exterior receipt. The exterior prices and
-conditional two-probe boxes for .9005 are still required.
+\(y\ge.125\). The [global cover](THREE_CELL_D900_GLOBAL_PRICES.md)
+uses this strip and checks all remaining moment pairs at .9005.
 
 ~~~sh
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -B research/plurality-stability/check_three_cell_d900_band_slabs.py .899 .9005 --skip-exterior --workers 8

@@ -1,5 +1,9 @@
 # Rotation bounds at a possible change of winner
 
+The [global price comparison GP1–GP5](THREE_CELL_D900_GLOBAL_PRICES.md)
+uses the .899 reserve proved here. It settles the value at .9001
+and applies the two slope tests again with later endpoints.
+
 Write \(S_r(A)\) for Gaussian noise stability at correlation \(r\),
 \(T\) for the regular tripod and \(G_A(r)=S_r(A)-S_r(T)\).
 All partitions are measurable with three cells of Gaussian mass \(1/3\).
