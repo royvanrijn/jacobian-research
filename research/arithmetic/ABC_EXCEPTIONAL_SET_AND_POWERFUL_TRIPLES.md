@@ -11644,15 +11644,15 @@ records on enough rows.
 [Shared-kernel cubic second moment](ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md#an-averaged-saving-from-short-cubic-certificates)
 · [Parity transfer (MP12)](ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md#mp12-a-price-free-two-edge-moment-for-all-parity-kernel-sizes)
 
-The linked-prime count improves the signed marginal class
-moments at \(k=2,4\) to \(17/14,23/14\). It gives the full balanced
-minimum-moment bound \(N^{3+(5/11)(k-2)+\varepsilon}\) for
-\(2\le k\le3\), with price-free \(k=3\) on the large-torsion
-sector specified in MP13. The lower-torsion joint range and
-the extraction of sufficiently cheap parity records remain
-open.
-[Prime-path class moment](ABC_QUADRATIC_THREE_TORSION_FERMAT_TAIL.md)
-
+[Pagano's linear second moment and the Frobenius triangle bound](ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md#a-marginal-second-moment-also-bounds-the-degree-54-fields)
+give the full \(k\le3\) minimum moment at \((ABC)^{1+\varepsilon}\)
+in every dyadic shape, including the lower-torsion range.
+[MP13](ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md#mp13-larger-class-exponents-after-the-prime-path-bound)
+now allows separation \(1/27\) in a single orientation and
+\(1/81\) in all three cyclic orientations at the stated
+conditional record costs. The exact valuation profiles and
+all retention and chart costs still have to be controlled on
+enough original primitive rows.
 
 ## Complementary words and reduced least-repaired target ratios
 

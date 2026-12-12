@@ -183,15 +183,15 @@ The signed class moments now give the exponent
  \frac13\sum_T q_T+
  \frac12\sum_{(S,T,F)}(\sigma_S+\sigma_F)f(2k_T/3).
 \]
-In particular, if all three cyclic orientations have separation at
-least \(3^{-5/2}\), the first moment suffices. For cyclic roles
+The first moment suffices if all three cyclic orientations have
+separation at least \(3^{-5/2}\). The second moment extends this to
+separation \(1/81\) in [MP13](#mp13-larger-class-exponents-after-the-prime-path-bound). For cyclic roles
 the exponent simplifies to
 \[
              \sum_J\sigma_J+\frac23\sum_J\tau_J
                                 +\frac13\sum_T b_T .
 \]
-A single orientation needs \(1/9\) separation to remove the class
-moment cost in this manner. Averaging separate complete joint
+With the first moment a single orientation uses separation \(1/9\). Averaging separate complete joint
 records before summing the kernels gives the lower threshold.
 
 For unequal prices, let \(n^{a_i}\) and \(n^{a_{ij}}\) cap the
@@ -439,22 +439,12 @@ therefore gives the minimum moment in every dyadic shape.
 Degenerate cases with a trivial edge weight have already been
 removed.
 
-The full prime-level
-[AFM5 route](ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md#the-degree-nine-affine-route-back-to-the-abc-moments)
-provides a sufficient alternative counting target: the specified
-degree-nine scalar fields at exponent \(1/4+\varepsilon\),
-equivalently pairs of distinct cubic fields with one common
-fundamental discriminant at exponent \(1+\varepsilon\).
-The latter retain relative splitting above three over their
-quadratic mirror; the original quadratic field has no splitting
-restriction at two or three. Such a bound would give the full
-quadratic second moment, the unrestricted degree-36 count above,
-both signed and all-negative degree-54 counts, and the minimum
-moments through \(k=3\) in every dyadic shape. Thus it would
-supply the class-moment input for separation \(1/81\), with the
-same conditional record costs. This target is open. The exact
-valuation, retention and chart-cost extraction required for abc
-is still separate, even under this counting hypothesis.
+The [linear quadratic second moment and Frobenius triangle estimate](ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md#a-marginal-second-moment-also-bounds-the-degree-54-fields)
+give the degree-36 and degree-54 field bounds and the full minimum
+moment through \(k=3\) in every dyadic shape. In particular, the
+three orientations admit separation \(1/81\) at the conditional
+record costs. The exact valuation, retention and chart-cost
+extraction for abc remains open.
 
 Current results for a symmetric group times an abelian group,
 or for the product-action wreath families, have different
@@ -788,8 +778,27 @@ kernel catalogue therefore admits separation \(1/81\) in all
 three orientations at the maximum conditional price. For
 balanced kernels and the full range \(2\le k\le3\), the
 minimum moment is at most \(N^{3+(5/11)(k-2)+\varepsilon}\).
-At \(k=3\) the unrestricted joint moment still needs a bound
-for lower torsion thresholds.
+The [linear quadratic second moment](ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md#reflection-and-the-unrestricted-degree-36-count)
+now gives the stronger exponent
+\[
+ f(k)=1+\frac{1597}{5000}\max(k-2,0),\qquad k\ge0.
+\]
+For \(k\le2\) use \(h_3^k\le h_3^2\). For \(k>2\) use
+\(h_3^k\le h_3^2 \max_{|d|\le X} h_3(d)^{k-2}\) and the same
+Chan–Koymans pointwise bound. In MP1 this gives a single
+orientation at separation \(1/27\) with exponent \(\rho+b\).
+In the tall-square chart of MP3 the lock then costs at most
+\(2/81+o(1)\), by taking \(t_k=1/27\), \(e_S=2\) and
+\(h_S=1-o(1)\) in the fractional purchase bound. The strict
+saving applies for mixed defect price below \(25/81\) by a
+fixed margin, with the same shell and maximum prime-price
+hypotheses. In cyclic MP4 all three \(k_T\le3\) give
+\(f(2k_T/3)=1\), so separation \(1/81\) in every orientation
+gives the exponent \(\sum_J\sigma_J+(2/3)\sum_J\tau_J+
+(1/3)\sum_T b_T\) on the full kernel catalogue. The full
+cubic minimum moment likewise follows in every dyadic shape
+from the Frobenius estimate, with the same bound on the
+lower-threshold subfamily.
 [Prime paths and the class-group tail](ABC_QUADRATIC_THREE_TORSION_FERMAT_TAIL.md)
 
 ## Remaining valuation extraction

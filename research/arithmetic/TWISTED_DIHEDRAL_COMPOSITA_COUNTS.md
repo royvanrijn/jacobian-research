@@ -126,11 +126,12 @@ the two bounds with all the allowed relative conductors.
 
 **Corollary TD2.** For every fixed squarefree \(t>1\), the
 restricted families in TD1 at \(\ell=3,5\) have the following
-upper exponents, each up to \(\epsilon\), for either sign.
+upper exponents for either sign. At \(\ell=3\) these hold without
+an \(\epsilon\) loss. At \(\ell=5\) use the exponents with \(+\epsilon\).
 
 | \(\ell\) | Degree \(\ell^2\) | Regular degree \(4\ell^2\) |
 | --- | --- | --- |
-| 3 | \(17/56\) | \(17/252\) |
+| 3 | \(1/4\) | \(1/18\) |
 | 5 | \(1/8\) | \(3/100\) |
 
 On the imaginary side the corresponding lower exponents,
@@ -141,9 +142,14 @@ For the upper bounds, Cauchy–Schwarz and the involution
 \(d\mapsto\operatorname{sf}(td)\) reduce (1) to the
 quadratic second moments at \(\ell=3,5\). The involution
 changes the size window by at most the fixed factor \(t\).
-The [signed quadratic \(3\)-torsion moments](ABC_QUADRATIC_THREE_TORSION_FERMAT_TAIL.md)
-and the [higher odd prime-path moments](ABC_COHERENT_PRIME_PATH_HIGHER_ODD_TORSION.md)
-give \(\Theta=17/14\) and \(\Theta=3/2\), respectively.
+[Pagano's signed quadratic second moment](ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md#reflection-and-the-unrestricted-degree-36-count)
+gives (1) with \(\Theta=1\) and no epsilon loss when \(\ell=3\).
+At that exponent the two \(b\)-sums have summands
+\(3^{4\omega(b)}b^{-3/2}\) and \(3^{4\omega(b)}b^{-4/3}\),
+respectively. Both converge, so the field bounds keep the exact
+powers in the table. The
+[higher odd prime-path moments](ABC_COHERENT_PRIME_PATH_HIGHER_ODD_TORSION.md)
+give \(\Theta=3/2\) up to epsilon when \(\ell=5\).
 
 For the lower bounds use the
 [simultaneous small-norm class construction](QUADRATIC_TWIST_SHARED_SMALL_TORSION_NORMS.md).

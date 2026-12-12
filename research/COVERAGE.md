@@ -6,7 +6,7 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 9238/9238 documents; 9006 explicit source declarations indexed. Current mappings pass.
+**Inventory:** 9239/9239 documents; 9006 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
 
@@ -1908,6 +1908,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [arithmetic/sources/openai-goldfeld-two-converse-2026-10-07.pdf](arithmetic/sources/openai-goldfeld-two-converse-2026-10-07.pdf) | imported-source | 0 | HYP-ARITH-MORDELL-RAMIFIED-CM-THREE-CONVERSE, VERIFY-ARITH-MORDELL-ALL-PRIME-CONVERSE-PROOF-CHAIN | Exact pinned companion PDF needed for the analytic density input in the selected odd-prime proof. Only its irreducible E[2] branch is needed for these Mordell curves and their quadratic twists. Targeted reading is recorded; full acceptance remains open in OA4. |
 | [arithmetic/sources/openai-polynomial-powerfree-values-2026-excerpt.pdf](arithmetic/sources/openai-polynomial-powerfree-values-2026-excerpt.pdf) | imported-source | 0 | EXT-ARITH-OPENAI-POLYNOMIAL-LARGE-PRIME-POWER-FREE-2026 | Preprint excerpt containing the fixed-polynomial large-prime power tail statement and the proof assembly. |
 | [arithmetic/sources/openai-selmer-converse-every-prime-2026-10-07.pdf](arithmetic/sources/openai-selmer-converse-every-prime-2026-10-07.pdf) | imported-source | 0 | EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE, HYP-ARITH-MORDELL-RAMIFIED-CM-THREE-CONVERSE, VERIFY-ARITH-MORDELL-ALL-PRIME-CONVERSE-PROOF-CHAIN | Exact pinned all-prime converse, now accepted as an external mathematical input by explicit user direction. The full-Selmer application at p=3 is checked. OA1--OA4 remain retrospective proof-review tasks and do not block the accepted-converse route; no assurance flags are upgraded. |
+| [arithmetic/sources/pagano-quadratic-3-torsion-second-moment-2026-12-03.pdf](arithmetic/sources/pagano-quadratic-3-torsion-second-moment-2026-12-03.pdf) | imported-source | 0 | EXT-PAGANO-QUADRATIC-THREE-TORSION-LINEAR-SECOND-MOMENT | None |
 | [arithmetic/sources/pakovich-hurwitz-laurent-2009.pdf](arithmetic/sources/pakovich-hurwitz-laurent-2009.pdf) | imported-source | 0 | EXT-EKS-LAURENT-PASSPORT-REALIZABILITY | Current scoped proof or exact evidence for the rational alternating/Hurwitz/Keller continuation; imported sources and context retain the pinned reading boundary. |
 | [arithmetic/sources/pall-representation-1949.pdf](arithmetic/sources/pall-representation-1949.pdf) | reference | 0 |  | Actual definitions and relevant theorem statements inspected; no claim that every intermediate result was excluded. Unread related1946/1949 papers remain identified leads. |
 | [arithmetic/sources/pari-ellrank-rank-bounds.html](arithmetic/sources/pari-ellrank-rank-bounds.html) | imported-source | 0 | EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS | Official description of the exact rank interval and its unconditional upper bound. |

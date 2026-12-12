@@ -6,53 +6,43 @@ Write \(E(q)\) for the number of \(\mathbb Q\)-isogeny classes of elliptic curve
 
 Theorem 1.12 requires a bound \(\ll_{k,\varepsilon} X^{\Theta_k+\varepsilon}\) for the \(k\)-th moment of quadratic class-group \(3\)-torsion ordered by absolute **field discriminant**, for a fixed real \(k\ge 1/\gamma\) and \(\Theta_k\ge1\). It gives the same exponent in \(Q\) for \(\sum_{q\le Q}E(q)^{\gamma k}\). Its proof in §6.3 actually bounds the larger number of isomorphism classes using the same exponent.
 
-Every quadratic field has a unique signed squarefree radicand \(d\ne1\). Its fundamental discriminant \(D\) is \(d\) for \(d\equiv1\bmod4\), and \(4d\) otherwise. Thus \(|D|\le X\) gives \(|d|\le X\). Positivity lets us apply the [signed radicand moment bound](ABC_QUADRATIC_THREE_TORSION_FERMAT_TAIL.md#moment-consequences-and-remaining-terms) without a lower cutoff or congruence restriction. The finitely small \(X\) are absorbed in the constant. In particular \(k=2,4\) are both admissible. The resulting bounds, for \(Q\ge2\) and every \(\varepsilon>0\), are
+Apply [Pagano's Theorem 1.1 and Corollary 1.2](sources/pagano-quadratic-3-torsion-second-moment-2026-12-03.pdf)
+directly to the field-discriminant family at \(k=2\). The two
+signs together give \(\Theta_2=1\). For \(k\ge2\),
+[Chan–Koymans, Theorem 1.1](https://arxiv.org/pdf/2505.00611)
+gives the pointwise bound \(h_3(K)\ll|\operatorname{disc}K|^\kappa\)
+where \(\kappa=1597/5000\). Thus
+\(\sum h_3(K)^k\le(\max h_3(K))^{k-2}\sum h_3(K)^2\)
+on the same family. This gives \(\Theta_k=1+\kappa(k-2)\).
+For \(1/\gamma\le k\le2\), \(h_3(K)\ge1\) gives \(\Theta_k=1\).
+In particular, for \(Q\ge2\),
 \[
- \sum_{q\le Q}E(q)^{2\gamma}\ll_\varepsilon Q^{17/14+\varepsilon},
+ \sum_{q\le Q}E(q)^{2\gamma}\ll_{\varepsilon} Q^{1+\varepsilon},
  \qquad
- \sum_{q\le Q}E(q)^{4\gamma}\ll_\varepsilon Q^{23/14+\varepsilon}.
+ \sum_{q\le Q}E(q)^{4\gamma}\ll_{\varepsilon} Q^{4097/2500+\varepsilon}.
 \]
-More generally, for each fixed \(k\ge1\), the exponent supplied by the same argument is \(\max(1+3(k-1)/14,\,1+(1597/5000)(k-2))\). These are proof consequences of the retained prime-path argument. The source review and publication status of that argument are inherited only as dependencies. In particular, fixed moments supply bounds on the number of unusually large conductors by Markov's inequality. The Brumer–Silverman pointwise conjecture \(E(q)\ll_\varepsilon q^\varepsilon\) remains open.
+The same transfer applied to the
+[prime-path radicand moments](ABC_QUADRATIC_THREE_TORSION_FERMAT_TAIL.md#moment-consequences-and-remaining-terms)
+gives exponents \(17/14\) and \(23/14\), respectively.
+For that route use \(|d|\le|\operatorname{disc}K|\) for the
+unique squarefree radicand \(d\). Corollary 1.13 of the transfer
+paper gives \(23/18\) and \(11/6\) using Heath-Brown–Pierce.
 
 ## AFM5 and the linear conductor moment target
 
-Suppose, for a fixed \(1/4\le\beta\le17/56\), that the
-specified degree-nine fields of
-[AFM5](TWO_PRIME_MIRROR_INTERMEDIATE_FIELDS.md#the-full-prime-level-second-moment)
-satisfy \(N_3(Y)\ll_\varepsilon Y^{\beta+\varepsilon}\)
-for every \(\varepsilon>0\), on either original quadratic sign.
-The [affine counting transfer](ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md#the-degree-nine-affine-route-back-to-the-abc-moments)
-gives the quadratic second moment with exponent \(4\beta\).
-Scholz reflection gives both signs, and the discriminant
-conversion above gives the full field-discriminant moment.
-Apply the same Pierce–Turnage-Butterbaugh–Wood Theorem 1.12 with
-\(k=2\) and \(\Theta_2=4\beta\ge1\). It yields
-\[
-       \sum_{q\le Q} E(q)^{2\gamma}
-                    \ll_\varepsilon Q^{4\beta+\varepsilon}.
-\]
-The proof also covers the larger number of isomorphism classes,
-as above. At the retained exponent \(\beta=17/56\) this
-recovers \(17/14\); at the open sharp target \(\beta=1/4\)
-it would give the linear bound \(Q^{1+\varepsilon}\).
-This is a one-way consequence: no converse from conductor
-moments to AFM5 is asserted. Markov's inequality also gives
+An [AFM5](TWO_PRIME_MIRROR_INTERMEDIATE_FIELDS.md#the-full-prime-level-second-moment)
+upper exponent \(\beta\ge1/4\) on either original sign gives
+the radicand second moment at \(4\beta+\varepsilon\). Scholz
+reflection gives both signs. Theorem 1.12 with \(k=2\) and
+\(\Theta_2=4\beta\) yields \(\sum_{q\le Q}E(q)^{2\gamma}
+\ll_\varepsilon Q^{4\beta+\varepsilon}\). Pagano's bound
+supplies \(\beta=1/4\). Markov's inequality yields
 \[
  \#\{q\le Q:E(q)\ge T\}
-       \ll_\varepsilon Q^{4\beta+\varepsilon}T^{-2\gamma}
-       \qquad(Q\ge2,\ T\ge1).
+       \ll_\varepsilon Q^{1+\varepsilon}T^{-2\gamma}
+       \qquad (Q\ge2,\ T\ge1).
 \]
-The sharp counting hypothesis remains open; it does not make
-the pointwise Brumer–Silverman conjecture a proved consequence.
-The fourth quadratic moment, and hence the \(4\gamma\)-th
-conductor moment, is a different input from this second-moment
-transfer.
-
-## Comparison at the same moments
-
-Corollary 1.13 of the transfer paper gives \(23/18\) at \(2\gamma\) and \(11/6\) at \(4\gamma\), using [Heath-Brown–Pierce, Corollary 1.4](https://arxiv.org/pdf/1409.3177v2). The decreases from those two exponents are \(4/63\) and \(4/21\), respectively.
-
-Theorem 1.1 of [Koymans–Thorner](https://arxiv.org/pdf/2309.07204) specializes to exponents \(3/2\) and \(2\) at quadratic \(3\)-torsion orders \(2\) and \(4\), respectively, using the quadratic-field count \(O(X)\). The improved pointwise bound \(\kappa=1597/5000\) of [Chan–Koymans, Theorem 1.1](https://arxiv.org/pdf/2505.00611) can be interpolated with the first moment and with Heath-Brown–Pierce. For example, interpolation from the second quadratic moment would bound the fourth moment with exponent \(23/18+2\kappa\), above both the old \(11/6\) and the new \(23/14\). Chan–Koymans's real-field average in Theorem 1.2 concerns primes \(\ell\ge5\). [Shankar–Shankar–Wang, Theorem 1.1](https://www.math.uwaterloo.ca/~x46wang/Papers/Conductor.pdf) counts restricted families by bounded conductor, so its exponents cannot be compared as upper bounds for these unrestricted conductor moments. The comparison here establishes the improvement over the cited corollary. Historical priority beyond the inspected statements remains to be checked.
+The pointwise Brumer–Silverman conjecture remains open.
 
 ## Internal checks on the prime-path input
 

@@ -556,15 +556,11 @@ equivalent to
                       (Y^{2/(\ell^2-1)+\epsilon})
 \]
 for every \(\epsilon>0\).
-For \(\ell=3\), this gives the
-degree-nine upper count at exponent
-\(1/4+\epsilon\) as an equivalent
-form of the full second moment.
-The retained
-[prime-path second moment](ABC_QUADRATIC_THREE_TORSION_FERMAT_TAIL.md)
-gives \(N_3(Y)\ll_\epsilon
-Y^{17/56+\epsilon}\) from this
-equivalence.
+For \(\ell=3\), [Pagano's linear second moment](ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md#reflection-and-the-unrestricted-degree-36-count)
+gives \(N_3(Y)\ll Y^{1/4}\) for either sign. Indeed \(q_E\le h_3(E)\),
+and \(|\operatorname{Disc}L|=|\operatorname{disc}E|^4\) in this
+specialization, so the fixed-mirror subgroup count is bounded by
+the second moment with cutoff \(Y^{1/4}\).
 
 At prime level the Kummer descent
 of AFM3 has prime-to-\(\ell\)

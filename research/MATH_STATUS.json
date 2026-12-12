@@ -104733,7 +104733,7 @@
           "id": "ARITH-TWISTED-DIHEDRAL-COMPOSITA-THREE-FIVE-COUNTS",
           "title": "Cubic and quintic dihedral composita with twisted quadratic resolvents have two-sided counts",
           "state": "proved",
-          "scope": "For ell=3,5 and fixed positive squarefree t>1, the signed upper exponents in degree ell^2 and regular degree 4ell^2 are respectively (17/56,17/252) and (1/8,3/100), up to epsilon. The imaginary lower exponents are (1/12,1/54) and (1/60,1/250), respectively, without epsilon loss. In the fifth twist the construction also gives Omega(Y^(1/10)) unramified-over-resolvent quintic pairs with discriminant ratio 25 and first discriminant at most Y.",
+          "scope": "For fixed positive squarefree t>1 and either sign, the degree ell^2 and regular degree 4ell^2 upper bounds have exponents (1/4,1/18) at ell=3 with no epsilon loss and (1/8,3/100) at ell=5 up to epsilon. The imaginary lower exponents are (1/12,1/54) and (1/60,1/250), respectively, without epsilon loss. In the fifth twist the construction also gives Omega(Y^(1/10)) unramified-over-resolvent quintic pairs with discriminant ratio 25 and first discriminant at most Y.",
           "canonical_source": "arithmetic/TWISTED_DIHEDRAL_COMPOSITA_COUNTS.md",
           "checker": null,
           "artifact_hash": null,
@@ -104745,7 +104745,7 @@
           "review_status": "internal_only",
           "verification_note": "Written applications of signed moments and simultaneous class construction. PARI/GP recomputed the cubic compositum discriminant in an internal arithmetic check.",
           "dependency_coverage": "partial",
-          "graph_scope_note": "For ell=3,5 and fixed positive squarefree t>1, the signed upper exponents in degree ell^2 and regular degree 4ell^2 are respectively (17/56,17/252) and (1/8,3/100), up to epsilon. The imaginary lower exponents are (1/12,1/54) and (1/60,1/250), respectively, without epsilon loss. In the fifth twist the construction also gives Omega(Y^(1/10)) unramified-over-resolvent quintic pairs with discriminant ratio 25 and first discriminant at most Y."
+          "graph_scope_note": "For fixed positive squarefree t>1 and either sign, the degree ell^2 and regular degree 4ell^2 upper bounds have exponents (1/4,1/18) at ell=3 with no epsilon loss and (1/8,3/100) at ell=5 up to epsilon. The imaginary lower exponents are (1/12,1/54) and (1/60,1/250), respectively, without epsilon loss. In the fifth twist the construction also gives Omega(Y^(1/10)) unramified-over-resolvent quintic pairs with discriminant ratio 25 and first discriminant at most Y."
         },
         {
           "id": "ARITH-D5-FOURIER-NORM-RATIONAL-RECONSTRUCTION",
@@ -118861,7 +118861,7 @@
           "id": "ARITH-ABC-THREE-EDGE-CLASS-MINIMUM-HIGH-CUBIC-AND-BALANCED-INTERPOLATION",
           "title": "The class minimum moment has a price-free high cubic sector and a smaller balanced loss",
           "state": "proved",
-          "scope": "On pairwise coprime squarefree vertex kernels of lengths A,B,C, the signed high minimum cubic moment at H>=max(AB,AC,BC)^(5/18) costs only (ABC)^(1+epsilon). At equal scales N the full minimum moment for 2<=k<=3 is at most N^(3+(5/11)(k−2)+epsilon). Lower joint thresholds remain open above k=2.",
+          "scope": "On pairwise coprime squarefree vertex kernels of lengths A,B,C, the signed high minimum cubic moment at H>=max(AB,AC,BC)^(5/18) costs only (ABC)^(1+epsilon). At equal scales N the full minimum moment for 2<=k<=3 is at most N^(3+(5/11)(k−2)+epsilon). These bounds use the prime-path tail; the Pagano route supplies the full cubic moment.",
           "canonical_source": "arithmetic/ABC_QUADRATIC_THREE_TORSION_FERMAT_TAIL.md",
           "checker": null,
           "artifact_hash": null,
@@ -118873,13 +118873,13 @@
           "review_status": "internal_only",
           "verification_note": "Written argument with scoped theorem inputs.",
           "dependency_coverage": "partial",
-          "graph_scope_note": "On pairwise coprime squarefree vertex kernels of lengths A,B,C, the signed high minimum cubic moment at H>=max(AB,AC,BC)^(5/18) costs only (ABC)^(1+epsilon). At equal scales N the full minimum moment for 2<=k<=3 is at most N^(3+(5/11)(k−2)+epsilon). Lower joint thresholds remain open above k=2."
+          "graph_scope_note": "On pairwise coprime squarefree vertex kernels of lengths A,B,C, the signed high minimum cubic moment at H>=max(AB,AC,BC)^(5/18) costs only (ABC)^(1+epsilon). At equal scales N the full minimum moment for 2<=k<=3 is at most N^(3+(5/11)(k−2)+epsilon). These bounds use the prime-path tail; the Pagano route supplies the full cubic moment."
         },
         {
           "id": "ARITH-ABC-PRIME-PATH-CLASS-MOMENTS-TRANSFER-TO-MIXED-EUCLIDEAN-PACKING",
-          "title": "Prime paths lower the signed class weights in mixed Euclidean packing",
+          "title": "Linear quadratic moments improve mixed Euclidean packing",
           "state": "proved",
-          "scope": "MP13. Use the sharper signed marginal moment in MP1 and in the separate moments of MP4. The high three-edge sector has price-free minimum moment at k=3, yielding local separation 1/81 in each packing orientation at the maximum conditional record price. All exact valuation and divisor hypotheses persist.",
+          "scope": "MP13 uses the signed moment exponent 1+(1597/5000)max(k−2,0) in MP1 and MP4. At separation 1/27 the single-orientation exponent is rho+b, and the tall-square MP3 chart admits mixed defect price below 25/81 by a fixed margin. Three cyclic orientations at separation 1/81 have exponent sum(sigma_J)+(2/3)sum(tau_J)+(1/3)sum(b_T). The exact valuation and record-cost hypotheses apply.",
           "canonical_source": "arithmetic/ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md",
           "checker": null,
           "artifact_hash": null,
@@ -118891,7 +118891,7 @@
           "review_status": "internal_only",
           "verification_note": "Written argument with scoped theorem inputs.",
           "dependency_coverage": "partial",
-          "graph_scope_note": "MP13. Use the sharper signed marginal moment in MP1 and in the separate moments of MP4. The high three-edge sector has price-free minimum moment at k=3, yielding local separation 1/81 in each packing orientation at the maximum conditional record price. All exact valuation and divisor hypotheses persist."
+          "graph_scope_note": "MP13 uses the signed moment exponent 1+(1597/5000)max(k−2,0) in MP1 and MP4. At separation 1/27 the single-orientation exponent is rho+b, and the tall-square MP3 chart admits mixed defect price below 25/81 by a fixed margin. Three cyclic orientations at separation 1/81 have exponent sum(sigma_J)+(2/3)sum(tau_J)+(1/3)sum(b_T). The exact valuation and record-cost hypotheses apply."
         },
         {
           "id": "ARITH-ABC-FULL-REGISTER-CELL-SUBPOWER-COUNT-AT-BOUNDED-NORMALIZED-DEPTH",
@@ -120232,7 +120232,7 @@
           "id": "ARITH-ABC-DEGREE-36-AND-54-CUBIC-FIELD-COUNT-PRIME-PATH-BOUNDS",
           "title": "Restricted degree-36 and degree-54 cubic-field discriminant bounds",
           "state": "proved",
-          "scope": "Uniform counts O_epsilon(Y^(17/252+epsilon)) and O_epsilon(Y^(17/336+epsilon)) for the MP7 degree-36 and degree-54 families, with no balance assumption. More generally a signed quadratic second moment at exponent 1+theta gives (1+theta)/18 and (1+theta)/24. The unrestricted degree-36 exponent (1+theta)/18 also implies that marginal moment. The degree-36 subfamily with neighboring kernels 1 and 3 has lower bound >> Y^(1/18). Via AFM5, any upper exponent beta in [1/4,17/56] for the specified degree-nine fields gives exponents 2beta/9 and beta/6 for these two families, and 4beta for the three-edge product and cubic minimum moment in P=ABC. At beta=1/4 the sharp targets follow conditionally; no such improvement is proved here.",
+          "scope": "Across all dyadic kernel shapes the MP7 degree-36 and degree-54 counts are O_epsilon(Y^(1/18+epsilon)) and O_epsilon(Y^(1/24+epsilon)). The fixed-neighbor degree-36 subfamily has lower bound >>Y^(1/18). More generally a marginal second moment with exponent 1+theta gives (1+theta)/18 and (1+theta)/24; the unrestricted degree-36 count implies that marginal moment. The AFM5 upper exponent beta gives 2beta/9, beta/6 and the exponent 4beta in the cubic minimum moment.",
           "canonical_source": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
           "checker": null,
           "artifact_hash": null,
@@ -120244,7 +120244,7 @@
           "review_status": "internal_only",
           "verification_note": "Written proof with scoped theorem inputs.",
           "dependency_coverage": "partial",
-          "graph_scope_note": "Uniform counts O_epsilon(Y^(17/252+epsilon)) and O_epsilon(Y^(17/336+epsilon)) for the MP7 degree-36 and degree-54 families, with no balance assumption. More generally a signed quadratic second moment at exponent 1+theta gives (1+theta)/18 and (1+theta)/24. The unrestricted degree-36 exponent (1+theta)/18 also implies that marginal moment. The degree-36 subfamily with neighboring kernels 1 and 3 has lower bound >> Y^(1/18). Via AFM5, any upper exponent beta in [1/4,17/56] for the specified degree-nine fields gives exponents 2beta/9 and beta/6 for these two families, and 4beta for the three-edge product and cubic minimum moment in P=ABC. At beta=1/4 the sharp targets follow conditionally; no such improvement is proved here.",
+          "graph_scope_note": "Across all dyadic kernel shapes the MP7 degree-36 and degree-54 counts are O_epsilon(Y^(1/18+epsilon)) and O_epsilon(Y^(1/24+epsilon)). The fixed-neighbor degree-36 subfamily has lower bound >>Y^(1/18). More generally a marginal second moment with exponent 1+theta gives (1+theta)/18 and (1+theta)/24; the unrestricted degree-36 count implies that marginal moment. The AFM5 upper exponent beta gives 2beta/9, beta/6 and the exponent 4beta in the cubic minimum moment.",
           "bounds": [
             {
               "quantity": "Power of Y in the MP7 degree-36 field-count upper bound",
@@ -120280,7 +120280,7 @@
           "id": "ARITH-ELLIPTIC-CONDUCTOR-2GAMMA-MOMENT",
           "title": "The 2gamma-th elliptic-curve conductor moment",
           "state": "proved",
-          "scope": "For E(q) the number of Q-isogeny classes of elliptic curves of conductor q, Q>=2 and epsilon>0, sum_(q<=Q) E(q)^(2gamma) <<_epsilon Q^(17/14+epsilon). Gamma is the constant of Pierce–Turnage-Butterbaugh–Wood. This consequence depends on the signed quadratic prime-path bound. More generally, an AFM5 degree-nine exponent beta in [1/4,17/56] gives conductor exponent 4beta. The open beta=1/4 target would yield a linear moment; no converse is asserted.",
+          "scope": "For E(q) the number of Q-isogeny classes of elliptic curves of conductor q, Q>=2 and every epsilon>0, the sum of E(q)^(2gamma) for q<=Q is O_epsilon(Q^(1+epsilon)), with gamma as in Pierce–Turnage-Butterbaugh–Wood Theorem 1.12. The same bound holds for Q-isomorphism classes.",
           "canonical_source": "arithmetic/ELLIPTIC_CONDUCTOR_MOMENTS_FROM_QUADRATIC_TORSION.md",
           "checker": null,
           "artifact_hash": null,
@@ -120290,13 +120290,13 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Checked theorem transfer and radicand-to-discriminant comparison. Underlying arithmetic proof remains internally reviewed.",
+          "verification_note": "Checked the primary theorem statements and transfer hypotheses. Mathematical and formal assurance of the imported results is recorded at their sources.",
           "dependency_coverage": "partial",
-          "graph_scope_note": "For E(q) the number of Q-isogeny classes of elliptic curves of conductor q, Q>=2 and epsilon>0, sum_(q<=Q) E(q)^(2gamma) <<_epsilon Q^(17/14+epsilon). Gamma is the constant of Pierce–Turnage-Butterbaugh–Wood. This consequence depends on the signed quadratic prime-path bound. More generally, an AFM5 degree-nine exponent beta in [1/4,17/56] gives conductor exponent 4beta. The open beta=1/4 target would yield a linear moment; no converse is asserted.",
+          "graph_scope_note": "For E(q) the number of Q-isogeny classes of elliptic curves of conductor q, Q>=2 and every epsilon>0, the sum of E(q)^(2gamma) for q<=Q is O_epsilon(Q^(1+epsilon)), with gamma as in Pierce–Turnage-Butterbaugh–Wood Theorem 1.12. The same bound holds for Q-isomorphism classes.",
           "sources": [
             {
               "path": "arithmetic/ELLIPTIC_CONDUCTOR_MOMENTS_FROM_QUADRATIC_TORSION.md",
-              "sha256": "b05661dbb354ef1b5537aaa5766eade7dbe4ea2c9956c5c442e2487e1f07de09",
+              "sha256": "89d5b2b49ce1f2f9d9ead6d29514c67c27a1e4628add4b966458df65e4b73a78",
               "locator": "Discriminant conversion and the transferred moments"
             }
           ],
@@ -120309,7 +120309,7 @@
                 "classes": "Q-isogeny"
               },
               "sense": "upper",
-              "expression": "17/14+epsilon for every epsilon>0"
+              "expression": "1+epsilon for every epsilon>0"
             },
             {
               "quantity": "Power of Q in the elliptic-conductor moment upper bound",
@@ -120328,7 +120328,7 @@
           "id": "ARITH-ELLIPTIC-CONDUCTOR-4GAMMA-MOMENT",
           "title": "The 4gamma-th elliptic-curve conductor moment",
           "state": "proved",
-          "scope": "For E(q) the number of Q-isogeny classes of elliptic curves of conductor q, Q>=2 and epsilon>0, sum_(q<=Q) E(q)^(4gamma) <<_epsilon Q^(23/14+epsilon). Gamma is the constant of Pierce–Turnage-Butterbaugh–Wood. This consequence depends on the signed quadratic prime-path bound.",
+          "scope": "For Q>=2 and every epsilon>0, the sum of E(q)^(4gamma) for q<=Q is O_epsilon(Q^(4097/2500+epsilon)), with gamma as in Pierce–Turnage-Butterbaugh–Wood. The exponent is 1+2(1597/5000) by the linear second moment and the Chan–Koymans pointwise bound. The same bound holds for Q-isomorphism classes.",
           "canonical_source": "arithmetic/ELLIPTIC_CONDUCTOR_MOMENTS_FROM_QUADRATIC_TORSION.md",
           "checker": null,
           "artifact_hash": null,
@@ -120338,13 +120338,13 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Checked theorem transfer and radicand-to-discriminant comparison. Underlying arithmetic proof remains internally reviewed.",
+          "verification_note": "Checked the primary theorem statements and transfer hypotheses. Mathematical and formal assurance of the imported results is recorded at their sources.",
           "dependency_coverage": "partial",
-          "graph_scope_note": "For E(q) the number of Q-isogeny classes of elliptic curves of conductor q, Q>=2 and epsilon>0, sum_(q<=Q) E(q)^(4gamma) <<_epsilon Q^(23/14+epsilon). Gamma is the constant of Pierce–Turnage-Butterbaugh–Wood. This consequence depends on the signed quadratic prime-path bound.",
+          "graph_scope_note": "For Q>=2 and every epsilon>0, the sum of E(q)^(4gamma) for q<=Q is O_epsilon(Q^(4097/2500+epsilon)), with gamma as in Pierce–Turnage-Butterbaugh–Wood. The exponent is 1+2(1597/5000) by the linear second moment and the Chan–Koymans pointwise bound. The same bound holds for Q-isomorphism classes.",
           "sources": [
             {
               "path": "arithmetic/ELLIPTIC_CONDUCTOR_MOMENTS_FROM_QUADRATIC_TORSION.md",
-              "sha256": "b05661dbb354ef1b5537aaa5766eade7dbe4ea2c9956c5c442e2487e1f07de09",
+              "sha256": "89d5b2b49ce1f2f9d9ead6d29514c67c27a1e4628add4b966458df65e4b73a78",
               "locator": "Discriminant conversion and the transferred moments"
             }
           ],
@@ -120357,7 +120357,7 @@
                 "classes": "Q-isogeny"
               },
               "sense": "upper",
-              "expression": "23/14+epsilon for every epsilon>0"
+              "expression": "4097/2500+epsilon for every epsilon>0"
             }
           ]
         },
@@ -129635,18 +129635,6 @@
           "source": "arithmetic/LEVIN_YAN_WILJANEN_DEGREE_TEN_MIRROR_SLICE.md"
         },
         {
-          "node": "GAP-ARITH-COMMON-FUNDAMENTAL-DISCRIMINANT-CUBIC-PAIR-COUNT",
-          "kind": "mathematical",
-          "question": "For either original quadratic sign sigma, let P_sigma(X) count unordered pairs of distinct cubic fields with the same fundamental discriminant Delta, |Delta|<=X, mirror sign -sigma, and normal closures split above three over that quadratic mirror. Omit the mirror Q(sqrt(-3)), which would correspond to the trivial original field. Prove P_sigma(X)<<_epsilon X^(1+epsilon) for every epsilon>0. Exactly P_sigma(X)=6 N_(3,sigma)(X^4), so this is equivalent to the full quadratic second moment and AFM5 sharp degree-nine endpoint.",
-          "source": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md"
-        },
-        {
-          "node": "GAP-ARITH-ELLIPTIC-CONDUCTOR-2GAMMA-LINEAR-MOMENT",
-          "kind": "mathematical",
-          "question": "For E(q) the number of Q-isogeny classes of elliptic curves of conductor q, prove sum_(q<=Q) E(q)^(2gamma)<<_epsilon Q^(1+epsilon) for Q>=2 and every epsilon>0, with gamma as in PTBW Theorem 1.12. This is implied by the sharp full quadratic 3-torsion second moment, hence by the AFM5 sharp degree-nine count or equivalent cubic-pair bound. No converse is asserted.",
-          "source": "arithmetic/ELLIPTIC_CONDUCTOR_MOMENTS_FROM_QUADRATIC_TORSION.md"
-        },
-        {
           "node": "VERIFY-ARITH-HURWITZ-FIXED-PROJECTION-EXTRACTION",
           "kind": "verification",
           "question": "Independently review Lemma 19, Theorem 20 and the base/absorption/marking dependency chain.",
@@ -129965,7 +129953,7 @@
         "LY8 proves the LYW infinity difference nontorsion using good reductions59,71 and a finite polynomial-CF obstruction through degree2187. Thus the original curve, LY4 and all squarefree polynomial substitutions have no polynomial Pell unit; individual-field units remain possible. LY9 builds integral noncube norm-minus-one units on P^2+1 when P(n)=3 or6 mod9. Five simultaneous independent virtual locally cubic classes remain a separate open construction problem. Degree7 avoids the infinity three-torsion unit direction, but P=t^7+3 has no rational three-torsion and is rejected. These are internal results; real rank-five infinitude is not established.",
         "HG6 determines all eight rational points and the full finite group [3,6,12] of order 216, with conductor 243000. HG7 gives a smooth five-dimensional marked-norm coefficient scheme with directions breaking the known involutions. Rational geometrically simple examples, rational infinite families, simultaneous virtual directions with a rational Weierstrass point and rank control in the large-Sha family remain open.",
         "HG8 supplies an explicit genus-three hyperelliptic family with rational Weierstrass points and unbounded elementary three-primary Sha by a degree-eight isogeny to E_R times a genus-two Jacobian and MCT16. Only the elliptic rank is controlled; bounding the genus-two companion rank remains open. This classical two-quotient construction does not require the MCT20 external converse.",
-        "AFM5 supplies an exact four-way sharp-count equivalence: the full quadratic 3-torsion second moment, the unrestricted degree-36 count, the degree-nine scalar mirror count and common-fundamental-discriminant cubic pairs. A degree-nine exponent beta transfers to 2beta/9 in degree36, beta/6 in degree54, 4beta in the cubic minimum moment and 4beta in the 2gamma-th elliptic-conductor moment. The beta=1/4 endpoint remains open; it would supply the full k<=3 moment and separation1/81 at existing conditional record cost, while genuine abc valuation/retention/chart extraction and pointwise elliptic counts remain separate.",
+        "Pagano’s linear quadratic 3-torsion second moment closes the degree-nine scalar mirror and common-fundamental-discriminant cubic-pair endpoints and gives the MP7 degree-36 and degree-54 exponents 1/18 and 1/24, up to epsilon. The full cubic minimum moment admits separation 1/81 in the cyclic packing at the conditional record costs. Exact valuation, retention and chart extraction on enough genuine abc rows remains open. The 2gamma-th conductor moment is O_epsilon(Q^(1+epsilon)); the pointwise elliptic count remains open.",
         "The fixed-projection argument establishes pure-DT extraction for every odd N>=15, and the retained degree-thirteen base and two-leaf absorption establish residual pure-DT connectivity. The one-T theorem and arbitrary-mixture collective isolation now give all minimal index-two mixture connectivity, with the pure-DT degree-seven exceptions retained. Independent mathematical review is pending.",
         "SP1 reduces septic Pell rows to degree profiles (2,3) and (5,4), with individual nonzero torsion but no automatic independence. SP2 exhausts all15625 normalized F5 polynomials and bounds every smooth septic square-plus-one Jacobian three-rank by four. A degree-preserving integral rank-five candidate must therefore be bad at five. The explicit bad-at-five S7 control meets the unit/local-cube congruences for one section and has exactly one rational direction. The five-class endpoint stays open.",
         "Theorem M7 of the mixed isolation note establishes one literal unmarked and exactly marked mixed full-cycle orbit for every odd N>=3, T isolation for N>=7 with the genuine N=5 boundary, removable-DT extraction and arbitrary fresh-leaf restoration. Its complete mixed-nine base bridges all four pure-seven cores. Pure and mixed connectivity now complete the original even full-alternating passport criterion for every even n>=8. Independent mathematical review and arithmetic realization questions remain separate.",
@@ -276462,7 +276450,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Radical and powerfulness scopes"
           }
         ]
@@ -276480,7 +276468,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "The limit of the six-index projection"
           }
         ]
@@ -276498,7 +276486,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Exact optimization and fixed offsets"
           }
         ]
@@ -276553,7 +276541,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Opening and Radical and powerfulness scopes"
           },
           {
@@ -276637,7 +276625,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Exceptional-set estimates and dyadic coordinates"
           },
           {
@@ -276661,7 +276649,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Exceptional-set estimates and dyadic coordinates"
           }
         ]
@@ -276679,7 +276667,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Replay of the 19 November modulus-locking certificate"
           }
         ]
@@ -277022,7 +277010,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Exceptional-set estimates and dyadic coordinates, Carella v3"
           }
         ]
@@ -278736,7 +278724,7 @@
           },
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Exceptional-set improvement from grouped roots"
           },
           {
@@ -278782,7 +278770,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Using all higher coordinates of the largest letter"
           }
         ]
@@ -278800,7 +278788,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Using all higher coordinates of the largest letter"
           }
         ]
@@ -279830,7 +279818,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "A matching order for the Fourier and two-group estimates"
           }
         ]
@@ -285521,7 +285509,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "One possible high-degree coordinate per letter"
           }
         ]
@@ -285539,7 +285527,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Two-tall strip bound"
           }
         ]
@@ -285557,7 +285545,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "The leading coefficient for whole-coordinate bounds"
           }
         ]
@@ -286795,7 +286783,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "A strict small-budget saving for two tall powers and a short letter"
           }
         ]
@@ -286813,12 +286801,12 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "A strict small-budget saving for a common high degree"
           },
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Refining the common-degree exponent to \\(4/9\\)"
           }
         ]
@@ -286836,7 +286824,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "A \\(3/7\\) small-budget bound with a short letter"
           }
         ]
@@ -287197,7 +287185,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "An exact curve with many points in one class"
           }
         ]
@@ -287910,7 +287898,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Height concentration and prime roots near the half bound"
           }
         ]
@@ -287928,7 +287916,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "A partial-power modulus for clustered high degrees"
           }
         ]
@@ -287946,7 +287934,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "An affine surface after fixing a complete letter"
           }
         ]
@@ -287964,7 +287952,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Releasing four roots on three letters"
           }
         ]
@@ -287982,7 +287970,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Radical shares in near-half boxes"
           }
         ]
@@ -288000,7 +287988,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "A uniform small-budget exponent below one half"
           }
         ]
@@ -288018,7 +288006,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Releasing a bounded number of high-degree coordinates"
           }
         ]
@@ -288072,7 +288060,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "A three-point cover with a p-group, Belyi §4 and its forward direction"
           }
         ]
@@ -288090,7 +288078,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Rank over bounded-degree Galois \\(p\\)-extensions"
           }
         ]
@@ -288108,7 +288096,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "A uniform count of fields and points"
           }
         ]
@@ -288126,7 +288114,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "A three-point cover with a p-group"
           }
         ]
@@ -288144,7 +288132,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "For the finite projected program"
           }
         ]
@@ -289110,7 +289098,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Maps to elliptic curves"
           }
         ]
@@ -289128,7 +289116,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Uniform rank and point bounds for the two twist families"
           }
         ]
@@ -289146,7 +289134,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Summation over residual radicals"
           }
         ]
@@ -289218,7 +289206,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "A fixed-target surface with a cubic factor and a quartic power"
           }
         ]
@@ -289236,7 +289224,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "A small-budget coefficient of \\(3/7\\)"
           }
         ]
@@ -289291,7 +289279,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "A diagonal surface with a cubic power and two quartic powers"
           }
         ]
@@ -289628,7 +289616,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Using the short cofactor to count in a lattice"
           }
         ]
@@ -289779,7 +289767,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "A uniform fixed-coefficient estimate"
           }
         ]
@@ -289797,7 +289785,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Summing the fixed-coefficient estimate"
           }
         ]
@@ -289815,7 +289803,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Square and odd prime powers"
           }
         ]
@@ -289833,7 +289821,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "A uniform fixed-coefficient estimate"
           }
         ]
@@ -289851,7 +289839,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Summing the fixed-coefficient estimate"
           }
         ]
@@ -289869,7 +289857,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Summing the fixed-coefficient estimate"
           }
         ]
@@ -289887,7 +289875,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Square and odd prime powers"
           }
         ]
@@ -289905,7 +289893,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Square and odd prime powers"
           }
         ]
@@ -289923,7 +289911,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Small-coefficient determinant-one families"
           }
         ]
@@ -289941,7 +289929,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "A support correction in a consecutive pair"
           }
         ]
@@ -290052,7 +290040,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "A graph count with two or three prime roots"
           }
         ]
@@ -290070,7 +290058,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Numerical height zero on the short letter"
           }
         ]
@@ -291195,7 +291183,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Averaging and the finite affine form"
           }
         ]
@@ -291213,7 +291201,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Averaging and the finite affine form"
           }
         ]
@@ -291231,7 +291219,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Averaged full \\((2,3,6)\\) count with a Mordell height lower bound"
           }
         ]
@@ -291249,7 +291237,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "A one-class-group bound from the rational three-isogeny"
           }
         ]
@@ -291267,7 +291255,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "The determinant at high precision"
           }
         ]
@@ -291285,7 +291273,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "A real short-strip estimate with a free low cofactor"
           }
         ]
@@ -291303,7 +291291,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "The short-height-zero bound \\(d\\le11/27\\)"
           }
         ]
@@ -291339,7 +291327,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "A modulus of half the available mass"
           }
         ]
@@ -291915,7 +291903,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Making the low coefficient short in anatomic boxes"
           }
         ]
@@ -300690,7 +300678,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "A radical-count contradiction to the claimed smooth-number lower bound"
           }
         ]
@@ -305160,7 +305148,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Scope of the few-prime sum-product approach"
           }
         ]
@@ -305365,7 +305353,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "Residual obstruction"
           }
         ]
@@ -315460,7 +315448,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
             "locator": "The unrestricted small-budget obligation"
           },
           {
@@ -327137,11 +327125,11 @@
         "sources": [
           {
             "path": "arithmetic/ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md",
-            "sha256": "af908a5900c3f542784be7084035b5b08a08f5984eac3fe5bcf13764e6d6b268",
+            "sha256": "3aa21de8413d3fda986d3876a0f6c9d8e73dba1ecc44724dffa2dc4ceea29217",
             "locator": "Remaining valuation extraction"
           }
         ],
-        "next_action": "Retain actual valuations, all three radical caps, least-repaired labels, retention losses and every chart cost. Even if AFM5 supplies the sharp cubic minimum moment and separation 1/81, a strict net-saving extraction on genuine rows must be proved separately."
+        "next_action": "Retain actual valuations, all three radical caps, least-repaired labels, retention losses and every chart cost. With the cubic minimum moment and separation 1/81 available, a strict net-saving extraction on genuine rows must be proved separately."
       },
       {
         "id": "SRC-FACTORIAL-MULTIVARIATE-INCREASING-FACTORIAL-MONIC-REMAINDER",
@@ -327381,7 +327369,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md",
-            "sha256": "af908a5900c3f542784be7084035b5b08a08f5984eac3fe5bcf13764e6d6b268",
+            "sha256": "3aa21de8413d3fda986d3876a0f6c9d8e73dba1ecc44724dffa2dc4ceea29217",
             "locator": "MP6. A ramification estimate for asymmetric parity kernels"
           }
         ]
@@ -327389,7 +327377,7 @@
       {
         "id": "GAP-ARITH-ABC-DEGREE-36-SIGNED-PAIR-CUBIC-DISCRIMINANT-COUNT",
         "title": "Restricted degree-36 cubic pairs with a larger common kernel",
-        "scope": "Seek O_epsilon(Y^(1/18+epsilon)) for the regular S3 x S3 family of MP7 when the common kernel exceeds a neighbor, with the two edge signs from a negative-product sign pattern. CM2 proves the complementary smallest-common-kernel case. The mixed-sign Scholz pairs with neighboring kernels 1 and 3 make the remaining bound equivalent to the marginal quadratic 3-torsion second moment.",
+        "scope": "The MP7 regular S3 x S3 field count is O_epsilon(Y^(1/18+epsilon)) when the common vertex kernel exceeds a neighbor, with the two edge signs from a negative-product sign pattern. CM2 also handles the complementary smallest-common-kernel case.",
         "kind": "gap",
         "status": "open",
         "gap_kind": "mathematical",
@@ -327400,27 +327388,26 @@
         "sources": [
           {
             "path": "arithmetic/ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md",
-            "sha256": "af908a5900c3f542784be7084035b5b08a08f5984eac3fe5bcf13764e6d6b268",
+            "sha256": "3aa21de8413d3fda986d3876a0f6c9d8e73dba1ecc44724dffa2dc4ceea29217",
             "locator": "MP7. A discriminant formulation of the balanced moment"
           },
           {
             "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-            "sha256": "aef15b9a1c20416a599b901b2ccf82650f2f1c53897d67b4e4705bf700636e8d",
+            "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
             "locator": "Reflection and the unrestricted degree-36 count"
           },
           {
             "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-            "sha256": "aef15b9a1c20416a599b901b2ccf82650f2f1c53897d67b4e4705bf700636e8d",
+            "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
             "locator": "The degree-nine affine route back to the abc moments; exponent table and sharp consequences"
           }
         ],
-        "endpoint_role": "stronger_theorem",
-        "next_action": "The AFM5 degree-nine sharp count and the common-fundamental-discriminant cubic-pair bound are equivalent alternative targets. Use the full quadratic second moment to obtain the degree-36 exponent 1/18; more generally a degree-nine exponent beta gives 2beta/9. The sharp endpoint remains open."
+        "endpoint_role": "stronger_theorem"
       },
       {
         "id": "GAP-ARITH-ABC-DEGREE-54-SIGNED-TRIANGLE-CUBIC-DISCRIMINANT-COUNT",
         "title": "Weak discriminant count for the degree-54 signed triangle family",
-        "scope": "Seek O_epsilon(Y^(1/24+epsilon)) for the degree-54 S3^3 coset fields from pairwise coprime vertex kernels, fundamental cubic discriminants, negative sign product and double-flip odd inertia. It suffices to treat the three imaginary quadratic resolvents. The marginal quadratic second moment would imply the bound in every dyadic shape. Exact abc valuation extraction remains separate.",
+        "scope": "The MP7 degree-54 S3^3 coset field count is O_epsilon(Y^(1/24+epsilon)) for pairwise coprime squarefree vertex kernels, fundamental cubic discriminants, negative sign product and double-flip odd inertia, across every dyadic shape.",
         "kind": "gap",
         "status": "open",
         "gap_kind": "mathematical",
@@ -327431,26 +327418,25 @@
         "sources": [
           {
             "path": "arithmetic/ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md",
-            "sha256": "af908a5900c3f542784be7084035b5b08a08f5984eac3fe5bcf13764e6d6b268",
+            "sha256": "3aa21de8413d3fda986d3876a0f6c9d8e73dba1ecc44724dffa2dc4ceea29217",
             "locator": "MP7. A discriminant formulation of the balanced moment"
           },
           {
             "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-            "sha256": "aef15b9a1c20416a599b901b2ccf82650f2f1c53897d67b4e4705bf700636e8d",
+            "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
             "locator": "A marginal second moment also bounds the degree-54 fields"
           },
           {
             "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-            "sha256": "aef15b9a1c20416a599b901b2ccf82650f2f1c53897d67b4e4705bf700636e8d",
+            "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
             "locator": "Reducing the signed triangle to imaginary quadratic fields"
           },
           {
             "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-            "sha256": "aef15b9a1c20416a599b901b2ccf82650f2f1c53897d67b4e4705bf700636e8d",
+            "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
             "locator": "The degree-nine affine route back to the abc moments; exponent table and sharp consequences"
           }
-        ],
-        "next_action": "The AFM5 sharp degree-nine count or its equivalent cubic-pair bound suffices via the full quadratic second moment and the triangle inequality. A degree-nine exponent beta gives beta/6 here. The all-negative count is an equivalent sufficient target, while abc valuation extraction is separate."
+        ]
       },
       {
         "id": "GAP-ARITH-ABC-BALANCED-JOINT-PARITY-KERNEL-MOMENT-K2",
@@ -327466,7 +327452,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md",
-            "sha256": "af908a5900c3f542784be7084035b5b08a08f5984eac3fe5bcf13764e6d6b268",
+            "sha256": "3aa21de8413d3fda986d3876a0f6c9d8e73dba1ecc44724dffa2dc4ceea29217",
             "locator": "MP12. A price-free two-edge moment for all parity kernel sizes"
           }
         ]
@@ -327474,7 +327460,7 @@
       {
         "id": "GAP-ARITH-ABC-BALANCED-JOINT-PARITY-KERNEL-MOMENT-K3",
         "title": "Balanced joint quadratic class moment through k=3",
-        "scope": "Uniform minimum of the three signed quadratic 3-torsion sizes, to power k=3, summed over pairwise coprime squarefree vertex kernels in dyadic boxes A,B,C, at most (ABC)^(1+epsilon). Use the signs and actual parity condition from MP7. The minimum moment is now price-free through k=2 in all kernel shapes. The three-edge joint bound past k=2 still needs new information. The high joint sector H>max(AB,AC,BC)^(5/18) now has the price-free cubic minimum moment. At balanced scale N the full intermediate powers 2<=k<=3 have exponent 3+(5/11)(k−2); the unrestricted k>2 gap remains in the lower joint thresholds.",
+        "scope": "For the signed quadratic twists and actual parity conditions of MP7 in any dyadic boxes A,B,C of pairwise coprime squarefree vertex kernels, the cubic moment of the minimum of the three torsion sizes is O_epsilon((ABC)^(1+epsilon)). The same bound holds at every fixed order 0<=k<=3.",
         "kind": "gap",
         "status": "open",
         "gap_kind": "mathematical",
@@ -327485,21 +327471,20 @@
         "sources": [
           {
             "path": "arithmetic/ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md",
-            "sha256": "af908a5900c3f542784be7084035b5b08a08f5984eac3fe5bcf13764e6d6b268",
+            "sha256": "3aa21de8413d3fda986d3876a0f6c9d8e73dba1ecc44724dffa2dc4ceea29217",
             "locator": "MP7. A discriminant formulation of the balanced moment"
           },
           {
             "path": "arithmetic/ABC_QUADRATIC_THREE_TORSION_FERMAT_TAIL.md",
-            "sha256": "94b8c067a8db292df8f30886e2b1b53bce8f85402b4f5ae303c59b2500686822",
+            "sha256": "2b860f9b1fe9d7d13b55931649f8d393a29e7890f3a048d27212cb28dc4bdd3e",
             "locator": "Moment consequences and remaining terms"
           },
           {
             "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-            "sha256": "aef15b9a1c20416a599b901b2ccf82650f2f1c53897d67b4e4705bf700636e8d",
+            "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
             "locator": "The degree-nine affine route back to the abc moments; exponent table and sharp consequences"
           }
-        ],
-        "next_action": "The AFM5 sharp degree-nine count, equivalently the sharp common-discriminant cubic-pair bound, would give the full cubic minimum moment in every dyadic shape through the marginal second moment. It would supply separation 1/81 at the existing conditional record costs. The current high-sector and balanced interpolation estimates remain the proved unconditional scope."
+        ]
       },
       {
         "id": "CM-SPHERE-ODD-RADIAL-TWO-MOMENT-IDENTITY",
@@ -328829,7 +328814,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_QUADRATIC_THREE_TORSION_FERMAT_TAIL.md",
-            "sha256": "94b8c067a8db292df8f30886e2b1b53bce8f85402b4f5ae303c59b2500686822",
+            "sha256": "2b860f9b1fe9d7d13b55931649f8d393a29e7890f3a048d27212cb28dc4bdd3e",
             "locator": "Witness selection"
           }
         ]
@@ -328919,7 +328904,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_QUADRATIC_THREE_TORSION_FERMAT_TAIL.md",
-            "sha256": "94b8c067a8db292df8f30886e2b1b53bce8f85402b4f5ae303c59b2500686822",
+            "sha256": "2b860f9b1fe9d7d13b55931649f8d393a29e7890f3a048d27212cb28dc4bdd3e",
             "locator": "Witness selection"
           }
         ]
@@ -331284,7 +331269,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md",
-            "sha256": "af908a5900c3f542784be7084035b5b08a08f5984eac3fe5bcf13764e6d6b268",
+            "sha256": "3aa21de8413d3fda986d3876a0f6c9d8e73dba1ecc44724dffa2dc4ceea29217",
             "locator": "MP12, example with normalized exponent 13/40"
           }
         ]
@@ -331590,16 +331575,15 @@
         "sources": [
           {
             "path": "arithmetic/ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md",
-            "sha256": "af908a5900c3f542784be7084035b5b08a08f5984eac3fe5bcf13764e6d6b268",
+            "sha256": "3aa21de8413d3fda986d3876a0f6c9d8e73dba1ecc44724dffa2dc4ceea29217",
             "locator": "MP12 through MP13, the strict high joint sector and its lower-threshold complement"
           },
           {
             "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-            "sha256": "aef15b9a1c20416a599b901b2ccf82650f2f1c53897d67b4e4705bf700636e8d",
+            "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
             "locator": "The degree-nine affine route back to the abc moments; exponent table and sharp consequences"
           }
-        ],
-        "next_action": "An AFM5 sharp degree-nine count or equivalent cubic-pair bound would settle this restricted sum by positivity of the full product-moment estimate. Alternatively bound the lower-threshold joint sum directly. The existing marginal exponent 17/14 does not settle this target."
+        ]
       },
       {
         "id": "GAP-CM-SCHUR-INDEX-TWO-ORIGINAL-FIELD-MU-ORDINARY-TRANSFER",
@@ -333590,7 +333574,7 @@
       {
         "id": "GAP-ARITH-ABC-QUADRATIC-THREE-TORSION-SECOND-MOMENT",
         "title": "Quadratic 3-torsion second moment at exponent one",
-        "scope": "For every epsilon>0 and both signs, prove sum_{0<±d≤Z, d squarefree} |Cl(Q(sqrt(d)))[3]|^2 <<_epsilon Z^(1+epsilon). Either sign suffices by Scholz reflection. The retained prime-path bound is O_epsilon(Z^(17/14+epsilon)). The common-fundamental-discriminant cubic-pair count P_sigma(X)<<X^(1+epsilon) is a fourth equivalent endpoint; the exact identity is P_sigma(X)=6 N_(3,sigma)(X^4).",
+        "scope": "For each sign and every epsilon>0, the sum of |Cl(Q(sqrt(d)))[3]|^2 over signed squarefree radicands 0<±d≤Z is O_epsilon(Z^(1+epsilon)), taking weight one at d=1. The imported field-discriminant estimate transfers to O(Z).",
         "kind": "gap",
         "status": "open",
         "gap_kind": "mathematical",
@@ -333601,21 +333585,20 @@
         "sources": [
           {
             "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-            "sha256": "aef15b9a1c20416a599b901b2ccf82650f2f1c53897d67b4e4705bf700636e8d",
+            "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
             "locator": "Reflection and the unrestricted degree-36 count"
           },
           {
             "path": "arithmetic/TWO_PRIME_MIRROR_INTERMEDIATE_FIELDS.md",
-            "sha256": "f47fe0989589413d3f5a3c9660025fef1d443cec673816fbe1625ad0f4875ae0",
+            "sha256": "89785e672df7ac0cd590421315ea03c17c1d5243a0000e8bef0041070111918f",
             "locator": "AFM5, exact equivalent prime-level scalar affine count"
           }
-        ],
-        "next_action": "Use the AFM5 degree-nine route and its counting-method comparison in ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md. The exact fixed-mirror mass is (q_E-1)(q_E-3)/48. Seek a simultaneous count of distinct cubic orbits with the same fundamental discriminant, keeping relative splitting above three; local ramification data alone do not bound this multiplicity. The sharp bound would also imply both degree-54 counts, the full cubic minimum moment and the linear 2gamma-th conductor moment; all of those sharp conclusions remain conditional."
+        ]
       },
       {
         "id": "GAP-ARITH-ABC-DEGREE-54-IMAGINARY-TRIANGLE-CUBIC-DISCRIMINANT-COUNT",
         "title": "Weak discriminant count for the all-negative degree-54 triangle family",
-        "scope": "Prove O_epsilon(Y^(1/24+epsilon)) for the MP7 degree-54 coset fields when all three quadratic resolvent radicands are negative. Kernels are positive pairwise coprime squarefree integers and cubic discriminants are fundamental.",
+        "scope": "The MP7 degree-54 coset field count is O_epsilon(Y^(1/24+epsilon)) when all three quadratic resolvent radicands are negative. Kernels are positive pairwise coprime squarefree integers and the cubic discriminants are fundamental.",
         "kind": "gap",
         "status": "open",
         "gap_kind": "mathematical",
@@ -333626,16 +333609,15 @@
         "sources": [
           {
             "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-            "sha256": "aef15b9a1c20416a599b901b2ccf82650f2f1c53897d67b4e4705bf700636e8d",
+            "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
             "locator": "Reducing the signed triangle to imaginary quadratic fields"
           },
           {
             "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-            "sha256": "aef15b9a1c20416a599b901b2ccf82650f2f1c53897d67b4e4705bf700636e8d",
+            "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
             "locator": "The degree-nine affine route back to the abc moments; exponent table and sharp consequences"
           }
-        ],
-        "next_action": "The AFM5 or common-discriminant cubic-pair sharp endpoint suffices through the full quadratic second moment. Alternatively prove this all-negative count directly and use the retained reflection route for the mixed signs."
+        ]
       },
       {
         "id": "EXT-ABC-SCHOLZ-QUADRATIC-THREE-TORSION-REFLECTION",
@@ -333650,7 +333632,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-            "sha256": "aef15b9a1c20416a599b901b2ccf82650f2f1c53897d67b4e4705bf700636e8d",
+            "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
             "locator": "Reflection and the unrestricted degree-36 count"
           }
         ]
@@ -334034,7 +334016,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-            "sha256": "aef15b9a1c20416a599b901b2ccf82650f2f1c53897d67b4e4705bf700636e8d",
+            "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
             "locator": "Reflection and the unrestricted degree-36 count"
           }
         ]
@@ -335539,7 +335521,7 @@
         "id": "VERIFY-ARITH-QUADRATIC-THREE-TORSION-PRIME-PATHS",
         "kind": "gap",
         "title": "Independent review of the quadratic 3-torsion moment proof",
-        "scope": "Independently review the coherent split-prime path count and full-modulus lattice proof behind the signed second and fourth quadratic 3-torsion moments and the conductor consequences.",
+        "scope": "Independently review the coherent split-prime path count and full-modulus lattice proof behind the signed prime-path quadratic 3-torsion moment bounds.",
         "status": "open",
         "topic": "arithmetic",
         "origin": "internal",
@@ -335547,12 +335529,12 @@
         "sources": [
           {
             "path": "arithmetic/ELLIPTIC_CONDUCTOR_MOMENTS_FROM_QUADRATIC_TORSION.md",
-            "sha256": "b05661dbb354ef1b5537aaa5766eade7dbe4ea2c9956c5c442e2487e1f07de09",
+            "sha256": "89d5b2b49ce1f2f9d9ead6d29514c67c27a1e4628add4b966458df65e4b73a78",
             "locator": "Internal checks on the prime-path input"
           },
           {
             "path": "arithmetic/ABC_QUADRATIC_THREE_TORSION_FERMAT_TAIL.md",
-            "sha256": "94b8c067a8db292df8f30886e2b1b53bce8f85402b4f5ae303c59b2500686822",
+            "sha256": "2b860f9b1fe9d7d13b55931649f8d393a29e7890f3a048d27212cb28dc4bdd3e",
             "locator": "Witness selection, Full moduli, Rank two, and Moment consequences"
           }
         ],
@@ -359695,7 +359677,7 @@
       {
         "id": "GAP-ARITH-DEGREE-NINE-SCALAR-MIRROR-FIELD-COUNT",
         "title": "Degree-nine scalar mirror field count at exponent one fourth",
-        "scope": "For either quadratic sign, prove O_epsilon(Y^(1/4+epsilon)) for the degree-nine scalar mirror fields of AFM5, from unramified C_3² quotients split above three, including all quadratic dyadic and three-adic types. The retained upper exponent is 17/56. This is equivalent to the full signed quadratic 3-torsion second moment. The common-fundamental-discriminant cubic-pair count P_sigma(X)<<X^(1+epsilon) is a fourth equivalent endpoint; the exact identity is P_sigma(X)=6 N_(3,sigma)(X^4).",
+        "scope": "On either original quadratic sign, the AFM5 degree-nine scalar mirror field count for unramified C_3² quotients split above three is O_epsilon(Y^(1/4+epsilon)), including all dyadic and three-adic types. The direct bound from Pagano is O(Y^(1/4)).",
         "kind": "gap",
         "status": "open",
         "gap_kind": "mathematical",
@@ -359703,16 +359685,15 @@
         "origin": "internal",
         "dependency_coverage": "partial",
         "evidence_type": "mathematical_obligation",
-        "next_action": "Bound pairs of distinct cubic fields with the same fundamental discriminant |Delta|<=X and normal closures split above three over the quadratic mirror by O_epsilon(X^(1+epsilon)). Each degree-nine field receives exactly six unordered pairs. The inspected Alberts Theorem 2.6 and Alberts-Lemke Oliver-Wang-Wood Theorem 1.11 retain class-group or unramified-cohomology multiplicities; no improved exponent is obtained. The sharp bound would also imply both degree-54 counts, the full cubic minimum moment and the linear 2gamma-th conductor moment; all of those sharp conclusions remain conditional.",
         "sources": [
           {
             "path": "arithmetic/TWO_PRIME_MIRROR_INTERMEDIATE_FIELDS.md",
-            "sha256": "f47fe0989589413d3f5a3c9660025fef1d443cec673816fbe1625ad0f4875ae0",
+            "sha256": "89785e672df7ac0cd590421315ea03c17c1d5243a0000e8bef0041070111918f",
             "locator": "AFM5, unbounded degree-nine upper-count problem"
           },
           {
             "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-            "sha256": "aef15b9a1c20416a599b901b2ccf82650f2f1c53897d67b4e4705bf700636e8d",
+            "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
             "locator": "The degree-nine affine route back to the abc moments; Comparison with inductive field-counting theorems"
           }
         ]
@@ -359903,7 +359884,7 @@
       {
         "id": "GAP-ARITH-COMMON-FUNDAMENTAL-DISCRIMINANT-CUBIC-PAIR-COUNT",
         "title": "Cubic-field pairs with a common fundamental discriminant at exponent one",
-        "scope": "For either original quadratic sign sigma, let P_sigma(X) count unordered pairs of distinct cubic fields with the same fundamental discriminant Delta, |Delta|<=X, mirror sign -sigma, and normal closures split above three over that quadratic mirror. Omit the mirror Q(sqrt(-3)), which would correspond to the trivial original field. Prove P_sigma(X)<<_epsilon X^(1+epsilon) for every epsilon>0. Exactly P_sigma(X)=6 N_(3,sigma)(X^4), so this is equivalent to the full quadratic second moment and AFM5 sharp degree-nine endpoint.",
+        "scope": "For either original quadratic sign sigma, P_sigma(X) counts unordered pairs of distinct cubic fields with common fundamental discriminant Delta, |Delta|<=X, mirror sign -sigma, and normal closures split above three over that quadratic mirror. With Q(sqrt(-3)) omitted, P_sigma(X)=6 N_(3,sigma)(X^4)=O_epsilon(X^(1+epsilon)). The direct bound from Pagano is O(X).",
         "kind": "gap",
         "status": "open",
         "gap_kind": "mathematical",
@@ -359915,16 +359896,15 @@
         "sources": [
           {
             "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-            "sha256": "aef15b9a1c20416a599b901b2ccf82650f2f1c53897d67b4e4705bf700636e8d",
+            "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
             "locator": "The degree-nine affine route back to the abc moments"
           }
-        ],
-        "next_action": "Count simultaneous binary-cubic orbits with common fundamental discriminant and the retained relative local condition; each degree-nine field receives six unordered pairs. Individual cubic counts and the inspected inductive counting theorems leave this multiplicity unbounded."
+        ]
       },
       {
         "id": "GAP-ARITH-ELLIPTIC-CONDUCTOR-2GAMMA-LINEAR-MOMENT",
         "title": "A linear 2gamma-th elliptic-conductor moment",
-        "scope": "For E(q) the number of Q-isogeny classes of elliptic curves of conductor q, prove sum_(q<=Q) E(q)^(2gamma)<<_epsilon Q^(1+epsilon) for Q>=2 and every epsilon>0, with gamma as in PTBW Theorem 1.12. This is implied by the sharp full quadratic 3-torsion second moment, hence by the AFM5 sharp degree-nine count or equivalent cubic-pair bound. No converse is asserted.",
+        "scope": "For E(q) the number of Q-isogeny classes of elliptic curves of conductor q, Q>=2 and every epsilon>0, the sum of E(q)^(2gamma) for q<=Q is O_epsilon(Q^(1+epsilon)), with gamma as in Pierce–Turnage-Butterbaugh–Wood Theorem 1.12.",
         "kind": "gap",
         "status": "open",
         "gap_kind": "mathematical",
@@ -359936,11 +359916,10 @@
         "sources": [
           {
             "path": "arithmetic/ELLIPTIC_CONDUCTOR_MOMENTS_FROM_QUADRATIC_TORSION.md",
-            "sha256": "b05661dbb354ef1b5537aaa5766eade7dbe4ea2c9956c5c442e2487e1f07de09",
+            "sha256": "89d5b2b49ce1f2f9d9ead6d29514c67c27a1e4628add4b966458df65e4b73a78",
             "locator": "AFM5 and the linear conductor moment target"
           }
-        ],
-        "next_action": "An independent proof of the AFM5 or common-discriminant cubic-pair endpoint would supply this bound through the full quadratic second moment and PTBW Theorem 1.12 at k=2. The current proved exponent remains 17/14."
+        ]
       },
       {
         "id": "DIX-WEYL-WEIGHTED-RATIONAL-HAMILTONIAN-SLICE",
@@ -391810,6 +391789,32 @@
         "origin": "internal",
         "dependency_coverage": "partial",
         "assessment": "Written analytic proof. No numerical checker needed. No independent review or formal verification."
+      },
+      {
+        "id": "EXT-PAGANO-QUADRATIC-THREE-TORSION-LINEAR-SECOND-MOMENT",
+        "kind": "claim",
+        "title": "Pagano’s linear quadratic 3-torsion second moment",
+        "scope": "For X>=1 and for each sign, the sum of |Cl(K)[3]|^2 over quadratic fields K of that sign with absolute field discriminant at most X is O(X), with an absolute constant. Theorem 1.1 treats imaginary fields and Corollary 1.2 treats real fields using Scholz reflection.",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/sources/pagano-quadratic-3-torsion-second-moment-2026-12-03.pdf",
+            "sha256": "00d9bf0014513479d8c938495f937d2e114adffd74a9cc6f0fc4cb847b8c642c",
+            "locator": "Theorem 1.1 and Corollary 1.2 (pp. 2–3), with proofs in §7.2 (pp. 67–68)"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Power of X in the quadratic 3-torsion second moment",
+            "domain": "Each quadratic signature, absolute field discriminant at most X for X>=1",
+            "sense": "upper",
+            "value": 1
+          }
+        ]
       }
     ],
     "implications": [
@@ -482854,7 +482859,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Fourier counting in a box and Exact optimization and fixed offsets"
         },
         "dependency_coverage": "partial"
@@ -482868,7 +482873,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Exact optimization and fixed offsets"
         },
         "dependency_coverage": "partial"
@@ -482883,7 +482888,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Stronger saving from the grouped moments"
         },
         "dependency_coverage": "partial"
@@ -483207,7 +483212,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "From the exact FullOC optimum to the exceptional-set count"
         },
         "dependency_coverage": "partial"
@@ -484262,7 +484267,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Exceptional-set improvement from grouped roots"
         },
         "dependency_coverage": "partial"
@@ -484276,7 +484281,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Exceptional-set improvement from grouped roots"
         },
         "dependency_coverage": "partial"
@@ -484307,7 +484312,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Using all higher coordinates of the largest letter"
         },
         "dependency_coverage": "partial"
@@ -484322,7 +484327,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Using all higher coordinates of the largest letter"
         },
         "dependency_coverage": "partial"
@@ -485164,7 +485169,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Selecting the released coordinates"
         },
         "dependency_coverage": "partial"
@@ -485181,7 +485186,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Leading constant for the small-budget saving"
         },
         "dependency_coverage": "partial"
@@ -485274,7 +485279,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "A matching order for the Fourier and two-group estimates"
         },
         "dependency_coverage": "partial"
@@ -485342,7 +485347,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Exceptional-set bounds from the two tall terms"
         },
         "dependency_coverage": "partial"
@@ -485374,7 +485379,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Exceptional-set bounds from the two tall terms"
         },
         "dependency_coverage": "partial"
@@ -486997,7 +487002,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "A proportional saving from powerful-modulus compression and bound (16)"
         },
         "dependency_coverage": "partial"
@@ -487074,7 +487079,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "One possible high-degree coordinate per letter"
         },
         "dependency_coverage": "partial"
@@ -487092,7 +487097,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "A small-budget bound from higher moments and two tall terms"
         },
         "dependency_coverage": "partial"
@@ -487112,7 +487117,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "The leading coefficient for whole-coordinate bounds"
         },
         "dependency_coverage": "partial"
@@ -487945,7 +487950,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Residue counts at shrinking residual heights"
         },
         "dependency_coverage": "partial"
@@ -487959,7 +487964,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Residue counts at shrinking residual heights and (17)"
         },
         "dependency_coverage": "partial"
@@ -487975,7 +487980,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "The stability supplied by the half-bound proof"
         },
         "dependency_coverage": "partial"
@@ -487991,7 +487996,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Separated degrees and a limit of single-base compression"
         },
         "dependency_coverage": "partial"
@@ -488367,7 +488372,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "A strict small-budget saving for two tall powers and a short letter"
         },
         "dependency_coverage": "partial"
@@ -488388,7 +488393,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "A strict small-budget saving for a common high degree"
         },
         "dependency_coverage": "partial"
@@ -488407,7 +488412,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "A \\(3/7\\) small-budget bound with a short letter"
         },
         "dependency_coverage": "partial"
@@ -488714,7 +488719,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Residue counts at shrinking residual heights, independent-power extension"
         },
         "dependency_coverage": "partial"
@@ -488730,7 +488735,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Recovering a primitive ratio from a dominant divisor and (18)"
         },
         "dependency_coverage": "partial"
@@ -488744,7 +488749,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Auxiliary surfaces and a transverse curve reduction"
         },
         "dependency_coverage": "partial"
@@ -488758,7 +488763,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "An exact curve with many points in one class"
         },
         "dependency_coverage": "partial"
@@ -489084,7 +489089,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Auxiliary curves in every residue class"
         },
         "dependency_coverage": "partial"
@@ -489099,7 +489104,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Counting the coprime roots without good reduction"
         },
         "dependency_coverage": "partial"
@@ -489115,7 +489120,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Transfer to boxes with two heavy roots on each letter"
         },
         "dependency_coverage": "partial"
@@ -489252,7 +489257,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "A fixed-proportion saving below the half-budget exponent"
         },
         "dependency_coverage": "partial"
@@ -489269,7 +489274,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Height concentration and prime roots near the half bound"
         },
         "dependency_coverage": "partial"
@@ -489285,7 +489290,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "A partial-power modulus for clustered high degrees"
         },
         "dependency_coverage": "partial"
@@ -489300,7 +489305,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "An affine surface after fixing a complete letter"
         },
         "dependency_coverage": "partial"
@@ -489315,7 +489320,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Releasing four roots on three letters"
         },
         "dependency_coverage": "partial"
@@ -489333,7 +489338,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Radical shares in near-half boxes"
         },
         "dependency_coverage": "partial"
@@ -489353,7 +489358,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "A uniform small-budget exponent below one half"
         },
         "dependency_coverage": "partial"
@@ -489369,7 +489374,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Releasing a bounded number of high-degree coordinates"
         },
         "dependency_coverage": "partial"
@@ -489389,7 +489394,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "The small-budget coefficient \\(6/13\\)"
         },
         "dependency_coverage": "partial"
@@ -489436,7 +489441,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "A three-point cover with a p-group"
         },
         "dependency_coverage": "partial"
@@ -489454,7 +489459,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Residual radical bounds for hyperbolic prime-power signatures"
         },
         "dependency_coverage": "partial"
@@ -489469,7 +489474,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "For the finite projected program"
         },
         "dependency_coverage": "partial"
@@ -489490,7 +489495,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "An explicit coefficient below (5/11), equation (32)"
         },
         "dependency_coverage": "partial"
@@ -489505,7 +489510,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Rational compression with controlled exact fibers, equations (R1) and (R2)"
         },
         "dependency_coverage": "partial"
@@ -490254,7 +490259,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Uniform rank and point bounds for the two twist families"
         },
         "dependency_coverage": "partial"
@@ -490269,7 +490274,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Residual radical bounds for two Euclidean signatures"
         },
         "dependency_coverage": "partial"
@@ -490284,7 +490289,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Summation over residual radicals"
         },
         "dependency_coverage": "partial"
@@ -490329,7 +490334,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "A fixed-target surface with a cubic factor and a quartic power"
         },
         "dependency_coverage": "partial"
@@ -490348,7 +490353,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "A small-budget coefficient of \\(3/7\\)"
         },
         "dependency_coverage": "partial"
@@ -490372,7 +490377,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Improving the gap to \\(10^{-3}\\)"
         },
         "dependency_coverage": "partial"
@@ -490417,7 +490422,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "A diagonal surface with a cubic power and two quartic powers"
         },
         "dependency_coverage": "partial"
@@ -490705,7 +490710,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Using the short cofactor to count in a lattice"
         },
         "dependency_coverage": "partial"
@@ -490821,7 +490826,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "A uniform fixed-coefficient estimate"
         },
         "dependency_coverage": "partial"
@@ -490836,7 +490841,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Summing the fixed-coefficient estimate"
         },
         "dependency_coverage": "partial"
@@ -490851,7 +490856,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Summing the fixed-coefficient estimate"
         },
         "dependency_coverage": "partial"
@@ -490866,7 +490871,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Summing the fixed-coefficient estimate"
         },
         "dependency_coverage": "partial"
@@ -490881,7 +490886,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Square and odd prime powers"
         },
         "dependency_coverage": "partial"
@@ -490896,7 +490901,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Square and odd prime powers"
         },
         "dependency_coverage": "partial"
@@ -490911,7 +490916,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Small-coefficient determinant-one families"
         },
         "dependency_coverage": "partial"
@@ -491007,7 +491012,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "A graph count with two or three prime roots"
         },
         "dependency_coverage": "partial"
@@ -491021,7 +491026,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Numerical height zero on the short letter"
         },
         "dependency_coverage": "partial"
@@ -492051,7 +492056,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Averaged full \\((2,3,6)\\) count with a Mordell height lower bound"
         },
         "dependency_coverage": "partial"
@@ -492065,7 +492070,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "A one-class-group bound from the rational three-isogeny"
         },
         "dependency_coverage": "partial"
@@ -492079,7 +492084,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "A real short-strip estimate with a free low cofactor"
         },
         "dependency_coverage": "partial"
@@ -492098,7 +492103,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "The short-height-zero bound \\(d\\le11/27\\)"
         },
         "dependency_coverage": "partial"
@@ -492118,7 +492123,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "The full small-budget coefficient \\(8/19\\)"
         },
         "dependency_coverage": "partial"
@@ -492148,7 +492153,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "A modulus of half the available mass"
         },
         "dependency_coverage": "partial"
@@ -492168,7 +492173,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "An explicit small-budget coefficient \\(13/31\\)"
         },
         "dependency_coverage": "partial"
@@ -492187,7 +492192,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "A limiting small-budget coefficient of \\(5/12\\)"
         },
         "dependency_coverage": "partial"
@@ -492700,7 +492705,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Making the low coefficient short in anatomic boxes"
         },
         "dependency_coverage": "partial"
@@ -500627,7 +500632,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "A radical-count contradiction to the claimed smooth-number lower bound"
         },
         "dependency_coverage": "partial"
@@ -507601,7 +507606,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Scope of the few-prime sum-product approach"
         },
         "dependency_coverage": "partial"
@@ -508021,7 +508026,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "locator": "Residual obstruction"
         },
         "dependency_coverage": "partial"
@@ -548932,7 +548937,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md",
-          "sha256": "af908a5900c3f542784be7084035b5b08a08f5984eac3fe5bcf13764e6d6b268",
+          "sha256": "3aa21de8413d3fda986d3876a0f6c9d8e73dba1ecc44724dffa2dc4ceea29217",
           "locator": "MP1. Packing with additional full divisors"
         },
         "dependency_coverage": "partial"
@@ -548946,7 +548951,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md",
-          "sha256": "af908a5900c3f542784be7084035b5b08a08f5984eac3fe5bcf13764e6d6b268",
+          "sha256": "3aa21de8413d3fda986d3876a0f6c9d8e73dba1ecc44724dffa2dc4ceea29217",
           "locator": "MP2. All subcritical mixed defects on a broad high-degree band"
         },
         "dependency_coverage": "partial"
@@ -548960,7 +548965,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md",
-          "sha256": "af908a5900c3f542784be7084035b5b08a08f5984eac3fe5bcf13764e6d6b268",
+          "sha256": "3aa21de8413d3fda986d3876a0f6c9d8e73dba1ecc44724dffa2dc4ceea29217",
           "locator": "MP3. Selection by exact degree without a band hypothesis"
         },
         "dependency_coverage": "partial"
@@ -548977,7 +548982,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md",
-          "sha256": "af908a5900c3f542784be7084035b5b08a08f5984eac3fe5bcf13764e6d6b268",
+          "sha256": "3aa21de8413d3fda986d3876a0f6c9d8e73dba1ecc44724dffa2dc4ceea29217",
           "locator": "MP4. Joint parity moments over the three CM orientations"
         },
         "dependency_coverage": "partial"
@@ -548991,7 +548996,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md",
-          "sha256": "af908a5900c3f542784be7084035b5b08a08f5984eac3fe5bcf13764e6d6b268",
+          "sha256": "3aa21de8413d3fda986d3876a0f6c9d8e73dba1ecc44724dffa2dc4ceea29217",
           "locator": "MP5. The limit of marginal class moments"
         },
         "dependency_coverage": "partial"
@@ -549055,7 +549060,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md",
-          "sha256": "af908a5900c3f542784be7084035b5b08a08f5984eac3fe5bcf13764e6d6b268",
+          "sha256": "3aa21de8413d3fda986d3876a0f6c9d8e73dba1ecc44724dffa2dc4ceea29217",
           "locator": "Remaining valuation extraction"
         },
         "dependency_coverage": "partial"
@@ -549467,7 +549472,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md",
-          "sha256": "af908a5900c3f542784be7084035b5b08a08f5984eac3fe5bcf13764e6d6b268",
+          "sha256": "3aa21de8413d3fda986d3876a0f6c9d8e73dba1ecc44724dffa2dc4ceea29217",
           "locator": "MP6. A ramification estimate for asymmetric parity kernels"
         },
         "dependency_coverage": "partial"
@@ -549482,7 +549487,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md",
-          "sha256": "af908a5900c3f542784be7084035b5b08a08f5984eac3fe5bcf13764e6d6b268",
+          "sha256": "3aa21de8413d3fda986d3876a0f6c9d8e73dba1ecc44724dffa2dc4ceea29217",
           "locator": "MP7. A discriminant formulation of the balanced moment"
         },
         "dependency_coverage": "partial"
@@ -549497,7 +549502,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md",
-          "sha256": "af908a5900c3f542784be7084035b5b08a08f5984eac3fe5bcf13764e6d6b268",
+          "sha256": "3aa21de8413d3fda986d3876a0f6c9d8e73dba1ecc44724dffa2dc4ceea29217",
           "locator": "MP7. A discriminant formulation of the balanced moment"
         },
         "dependency_coverage": "partial"
@@ -549512,7 +549517,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md",
-          "sha256": "af908a5900c3f542784be7084035b5b08a08f5984eac3fe5bcf13764e6d6b268",
+          "sha256": "3aa21de8413d3fda986d3876a0f6c9d8e73dba1ecc44724dffa2dc4ceea29217",
           "locator": "MP7. A discriminant formulation of the balanced moment"
         },
         "dependency_coverage": "partial"
@@ -549527,7 +549532,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md",
-          "sha256": "af908a5900c3f542784be7084035b5b08a08f5984eac3fe5bcf13764e6d6b268",
+          "sha256": "3aa21de8413d3fda986d3876a0f6c9d8e73dba1ecc44724dffa2dc4ceea29217",
           "locator": "MP7. A discriminant formulation of the balanced moment"
         },
         "dependency_coverage": "partial"
@@ -549842,7 +549847,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md",
-          "sha256": "af908a5900c3f542784be7084035b5b08a08f5984eac3fe5bcf13764e6d6b268",
+          "sha256": "3aa21de8413d3fda986d3876a0f6c9d8e73dba1ecc44724dffa2dc4ceea29217",
           "locator": "MP8. A balanced sector counted by short ideal representatives"
         },
         "dependency_coverage": "partial"
@@ -549856,7 +549861,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md",
-          "sha256": "af908a5900c3f542784be7084035b5b08a08f5984eac3fe5bcf13764e6d6b268",
+          "sha256": "3aa21de8413d3fda986d3876a0f6c9d8e73dba1ecc44724dffa2dc4ceea29217",
           "locator": "MP9. A degree-six relative discriminant for the two-edge family"
         },
         "dependency_coverage": "partial"
@@ -550296,7 +550301,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md",
-          "sha256": "af908a5900c3f542784be7084035b5b08a08f5984eac3fe5bcf13764e6d6b268",
+          "sha256": "3aa21de8413d3fda986d3876a0f6c9d8e73dba1ecc44724dffa2dc4ceea29217",
           "locator": "MP10. Transverse norm catalogues at Minkowski height"
         },
         "dependency_coverage": "partial"
@@ -550310,7 +550315,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-          "sha256": "aef15b9a1c20416a599b901b2ccf82650f2f1c53897d67b4e4705bf700636e8d",
+          "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
           "locator": "Integral representatives and a lattice count"
         },
         "dependency_coverage": "partial"
@@ -550327,7 +550332,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-          "sha256": "aef15b9a1c20416a599b901b2ccf82650f2f1c53897d67b4e4705bf700636e8d",
+          "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
           "locator": "Consequences and limits"
         },
         "dependency_coverage": "partial"
@@ -550583,7 +550588,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-          "sha256": "aef15b9a1c20416a599b901b2ccf82650f2f1c53897d67b4e4705bf700636e8d",
+          "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
           "locator": "An averaged saving from short cubic certificates"
         },
         "dependency_coverage": "partial"
@@ -550597,7 +550602,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-          "sha256": "aef15b9a1c20416a599b901b2ccf82650f2f1c53897d67b4e4705bf700636e8d",
+          "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
           "locator": "An averaged saving from short cubic certificates"
         },
         "dependency_coverage": "partial"
@@ -551410,7 +551415,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-          "sha256": "aef15b9a1c20416a599b901b2ccf82650f2f1c53897d67b4e4705bf700636e8d",
+          "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
           "locator": "An averaged saving from short cubic certificates"
         },
         "dependency_coverage": "partial"
@@ -551425,7 +551430,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-          "sha256": "aef15b9a1c20416a599b901b2ccf82650f2f1c53897d67b4e4705bf700636e8d",
+          "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
           "locator": "Class-group and field-count consequences"
         },
         "dependency_coverage": "partial"
@@ -551441,7 +551446,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md",
-          "sha256": "af908a5900c3f542784be7084035b5b08a08f5984eac3fe5bcf13764e6d6b268",
+          "sha256": "3aa21de8413d3fda986d3876a0f6c9d8e73dba1ecc44724dffa2dc4ceea29217",
           "locator": "MP12. A price-free two-edge moment for all parity kernel sizes"
         },
         "dependency_coverage": "partial"
@@ -551540,7 +551545,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md",
-          "sha256": "af908a5900c3f542784be7084035b5b08a08f5984eac3fe5bcf13764e6d6b268",
+          "sha256": "3aa21de8413d3fda986d3876a0f6c9d8e73dba1ecc44724dffa2dc4ceea29217",
           "locator": "MP12. A price-free two-edge moment for all parity kernel sizes"
         },
         "dependency_coverage": "partial"
@@ -551876,7 +551881,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_QUADRATIC_THREE_TORSION_FERMAT_TAIL.md",
-          "sha256": "94b8c067a8db292df8f30886e2b1b53bce8f85402b4f5ae303c59b2500686822",
+          "sha256": "2b860f9b1fe9d7d13b55931649f8d393a29e7890f3a048d27212cb28dc4bdd3e",
           "locator": "Witness selection"
         },
         "dependency_coverage": "partial"
@@ -551891,7 +551896,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_QUADRATIC_THREE_TORSION_FERMAT_TAIL.md",
-          "sha256": "94b8c067a8db292df8f30886e2b1b53bce8f85402b4f5ae303c59b2500686822",
+          "sha256": "2b860f9b1fe9d7d13b55931649f8d393a29e7890f3a048d27212cb28dc4bdd3e",
           "locator": "The common prime cube and the three small congruence parameters"
         },
         "dependency_coverage": "partial"
@@ -551905,7 +551910,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_QUADRATIC_THREE_TORSION_FERMAT_TAIL.md",
-          "sha256": "94b8c067a8db292df8f30886e2b1b53bce8f85402b4f5ae303c59b2500686822",
+          "sha256": "2b860f9b1fe9d7d13b55931649f8d393a29e7890f3a048d27212cb28dc4bdd3e",
           "locator": "Rank two and the primitive coefficient plane"
         },
         "dependency_coverage": "partial"
@@ -551949,7 +551954,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_QUADRATIC_THREE_TORSION_FERMAT_TAIL.md",
-          "sha256": "94b8c067a8db292df8f30886e2b1b53bce8f85402b4f5ae303c59b2500686822",
+          "sha256": "2b860f9b1fe9d7d13b55931649f8d393a29e7890f3a048d27212cb28dc4bdd3e",
           "locator": "Moment consequences and remaining terms"
         },
         "dependency_coverage": "partial"
@@ -551964,7 +551969,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_QUADRATIC_THREE_TORSION_FERMAT_TAIL.md",
-          "sha256": "94b8c067a8db292df8f30886e2b1b53bce8f85402b4f5ae303c59b2500686822",
+          "sha256": "2b860f9b1fe9d7d13b55931649f8d393a29e7890f3a048d27212cb28dc4bdd3e",
           "locator": "Moment consequences and remaining terms"
         },
         "dependency_coverage": "partial"
@@ -551972,15 +551977,15 @@
       {
         "id": "DERIVE-ARITH-ABC-PRIME-PATH-CLASS-MOMENTS-TRANSFER-TO-MIXED-EUCLIDEAN-PACKING",
         "premises": [
-          "ARITH-ABC-THREE-EDGE-CLASS-MINIMUM-HIGH-CUBIC-AND-BALANCED-INTERPOLATION",
-          "ARITH-ABC-SIGNED-QUADRATIC-THREE-TORSION-SECOND-FOURTH-MOMENTS-PRIME-PATHS",
+          "EXT-PAGANO-QUADRATIC-THREE-TORSION-LINEAR-SECOND-MOMENT",
+          "EXT-ABC-CHAN-KOYMANS-SIGNED-POINTWISE-THREE-TORSION-CAP",
           "ARITH-ABC-THREE-ORIENTATION-MORDELL-PACKING-PARITY-TRIANGLE-MOMENT"
         ],
         "conclusion": "ARITH-ABC-PRIME-PATH-CLASS-MOMENTS-TRANSFER-TO-MIXED-EUCLIDEAN-PACKING",
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md",
-          "sha256": "af908a5900c3f542784be7084035b5b08a08f5984eac3fe5bcf13764e6d6b268",
+          "sha256": "3aa21de8413d3fda986d3876a0f6c9d8e73dba1ecc44724dffa2dc4ceea29217",
           "locator": "MP13. Larger class exponents after the prime-path bound"
         },
         "dependency_coverage": "partial"
@@ -555883,7 +555888,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md",
-          "sha256": "af908a5900c3f542784be7084035b5b08a08f5984eac3fe5bcf13764e6d6b268",
+          "sha256": "3aa21de8413d3fda986d3876a0f6c9d8e73dba1ecc44724dffa2dc4ceea29217",
           "locator": "MP12, example with normalized exponent 13/40"
         },
         "dependency_coverage": "partial"
@@ -556045,14 +556050,14 @@
         "id": "MP13-HIGH-AND-LOW-THRESHOLDS-TO-UNIFORM-K3",
         "premises": [
           "GAP-ARITH-ABC-LOWER-THRESHOLD-JOINT-CUBIC-MOMENT",
-          "ARITH-ABC-PRIME-PATH-CLASS-MOMENTS-TRANSFER-TO-MIXED-EUCLIDEAN-PACKING"
+          "ARITH-ABC-THREE-EDGE-CLASS-MINIMUM-HIGH-CUBIC-AND-BALANCED-INTERPOLATION"
         ],
         "conclusion": "GAP-ARITH-ABC-BALANCED-JOINT-PARITY-KERNEL-MOMENT-K3",
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md",
-          "sha256": "af908a5900c3f542784be7084035b5b08a08f5984eac3fe5bcf13764e6d6b268",
+          "sha256": "3aa21de8413d3fda986d3876a0f6c9d8e73dba1ecc44724dffa2dc4ceea29217",
           "locator": "MP13. Sum the strict high sector and its complementary lower-threshold sector."
         }
       },
@@ -556898,7 +556903,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-          "sha256": "aef15b9a1c20416a599b901b2ccf82650f2f1c53897d67b4e4705bf700636e8d",
+          "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
           "locator": "Reducing the signed triangle to imaginary quadratic fields"
         },
         "dependency_coverage": "partial"
@@ -556914,17 +556919,17 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-          "sha256": "aef15b9a1c20416a599b901b2ccf82650f2f1c53897d67b4e4705bf700636e8d",
+          "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
           "locator": "A marginal second moment also bounds the degree-54 fields"
         },
         "dependency_coverage": "partial"
       },
       {
-        "id": "DERIVE-ABC-PRIME-PATH-SECOND-MOMENT-TO-RESTRICTED-CUBIC-FIELD-BOUNDS",
+        "id": "DERIVE-ABC-SHARP-MOMENT-TO-RESTRICTED-CUBIC-FIELD-BOUNDS",
         "premises": [
-          "ARITH-ABC-SIGNED-QUADRATIC-THREE-TORSION-SECOND-FOURTH-MOMENTS-PRIME-PATHS",
+          "GAP-ARITH-ABC-QUADRATIC-THREE-TORSION-SECOND-MOMENT",
+          "GAP-ARITH-ABC-DEGREE-54-SIGNED-TRIANGLE-CUBIC-DISCRIMINANT-COUNT",
           "ARITH-ABC-BALANCED-JOINT-CLASS-MOMENTS-REDUCE-TO-DEGREE-36-AND-54-MALLE-COUNTS",
-          "ARITH-ABC-THREE-ORIENTATION-MORDELL-PACKING-PARITY-TRIANGLE-MOMENT",
           "EXT-ABC-SCHOLZ-QUADRATIC-THREE-TORSION-REFLECTION",
           "EXT-ABC-DAVENPORT-HEILBRONN-POSITIVE-FUNDAMENTAL-CUBIC-FIELDS",
           "ARITH-FULL-QUADRATIC-PRIME-TORSION-SECOND-MOMENT-AFFINE-EQUIVALENCE"
@@ -556933,7 +556938,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-          "sha256": "aef15b9a1c20416a599b901b2ccf82650f2f1c53897d67b4e4705bf700636e8d",
+          "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
           "locator": "Reflection and the unrestricted degree-36 count and A marginal second moment also bounds the degree-54 fields; The degree-nine affine route back to the abc moments (general beta transfer)"
         },
         "dependency_coverage": "partial"
@@ -557819,32 +557824,31 @@
       {
         "id": "DERIVE-ARITH-ELLIPTIC-CONDUCTOR-2GAMMA-MOMENT",
         "premises": [
-          "ARITH-ABC-SIGNED-QUADRATIC-THREE-TORSION-SECOND-FOURTH-MOMENTS-PRIME-PATHS",
-          "EXT-PTBW-QUADRATIC-TORSION-TO-ELLIPTIC-CONDUCTOR-MOMENTS",
-          "ARITH-FULL-QUADRATIC-PRIME-TORSION-SECOND-MOMENT-AFFINE-EQUIVALENCE",
-          "EXT-ABC-SCHOLZ-QUADRATIC-THREE-TORSION-REFLECTION"
+          "EXT-PAGANO-QUADRATIC-THREE-TORSION-LINEAR-SECOND-MOMENT",
+          "EXT-PTBW-QUADRATIC-TORSION-TO-ELLIPTIC-CONDUCTOR-MOMENTS"
         ],
         "conclusion": "ARITH-ELLIPTIC-CONDUCTOR-2GAMMA-MOMENT",
         "status": "proved",
         "proof": {
           "path": "arithmetic/ELLIPTIC_CONDUCTOR_MOMENTS_FROM_QUADRATIC_TORSION.md",
-          "sha256": "b05661dbb354ef1b5537aaa5766eade7dbe4ea2c9956c5c442e2487e1f07de09",
-          "locator": "Discriminant conversion and the transferred moments; AFM5 and the linear conductor moment target"
+          "sha256": "89d5b2b49ce1f2f9d9ead6d29514c67c27a1e4628add4b966458df65e4b73a78",
+          "locator": "Discriminant conversion and the transferred moments; k=2, Theta_2=1"
         },
         "dependency_coverage": "partial"
       },
       {
         "id": "DERIVE-ARITH-ELLIPTIC-CONDUCTOR-4GAMMA-MOMENT",
         "premises": [
-          "ARITH-ABC-SIGNED-QUADRATIC-THREE-TORSION-SECOND-FOURTH-MOMENTS-PRIME-PATHS",
+          "EXT-PAGANO-QUADRATIC-THREE-TORSION-LINEAR-SECOND-MOMENT",
+          "EXT-ABC-CHAN-KOYMANS-SIGNED-POINTWISE-THREE-TORSION-CAP",
           "EXT-PTBW-QUADRATIC-TORSION-TO-ELLIPTIC-CONDUCTOR-MOMENTS"
         ],
         "conclusion": "ARITH-ELLIPTIC-CONDUCTOR-4GAMMA-MOMENT",
         "status": "proved",
         "proof": {
           "path": "arithmetic/ELLIPTIC_CONDUCTOR_MOMENTS_FROM_QUADRATIC_TORSION.md",
-          "sha256": "b05661dbb354ef1b5537aaa5766eade7dbe4ea2c9956c5c442e2487e1f07de09",
-          "locator": "Discriminant conversion and the transferred moments"
+          "sha256": "89d5b2b49ce1f2f9d9ead6d29514c67c27a1e4628add4b966458df65e4b73a78",
+          "locator": "Discriminant conversion and the transferred moments; k=4 by pointwise interpolation"
         },
         "dependency_coverage": "partial"
       },
@@ -562469,7 +562473,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/TWISTED_DIHEDRAL_COMPOSITA_COUNTS.md",
-          "sha256": "4b58749b2ae19a5a9ba593bb577ae9a10dc48bff85b4efd698e3a1caaab4038d",
+          "sha256": "8afdad00855f3a6acf96bb7c87128910f1063655646e4d8faf1dffaf82681077",
           "locator": "Theorem TD1, equations (1)–(3), uniform conductor summation"
         },
         "dependency_coverage": "partial"
@@ -562477,8 +562481,8 @@
       {
         "id": "SIGNED-QUADRATIC-MOMENTS-AND-TWISTED-CLASS-LOWER-TO-DIHEDRAL-COMPOSITA",
         "premises": [
+          "EXT-PAGANO-QUADRATIC-THREE-TORSION-LINEAR-SECOND-MOMENT",
           "ARITH-TWISTED-DIHEDRAL-COMPOSITA-MOMENT-TRANSFER",
-          "ARITH-ABC-SIGNED-QUADRATIC-THREE-TORSION-SECOND-FOURTH-MOMENTS-PRIME-PATHS",
           "ARITH-ABC-HIGHER-ODD-PRIME-PATH-SIGNED-TORSION-MOMENTS",
           "ARITH-QUADRATIC-TWIST-SIMULTANEOUS-SMALL-TORSION-NORMS",
           "ARITH-ABC-FIFTH-COEFFICIENT-ONE-SHARED-NORM-RIGIDITY"
@@ -562487,7 +562491,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/TWISTED_DIHEDRAL_COMPOSITA_COUNTS.md",
-          "sha256": "4b58749b2ae19a5a9ba593bb577ae9a10dc48bff85b4efd698e3a1caaab4038d",
+          "sha256": "8afdad00855f3a6acf96bb7c87128910f1063655646e4d8faf1dffaf82681077",
           "locator": "Upper and lower counts, Corollary TD2"
         },
         "dependency_coverage": "partial"
@@ -576921,7 +576925,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/TWO_PRIME_MIRROR_INTERMEDIATE_FIELDS.md",
-          "sha256": "f47fe0989589413d3f5a3c9660025fef1d443cec673816fbe1625ad0f4875ae0",
+          "sha256": "89785e672df7ac0cd590421315ea03c17c1d5243a0000e8bef0041070111918f",
           "locator": "Theorem AFM1"
         }
       },
@@ -576936,7 +576940,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/TWO_PRIME_MIRROR_INTERMEDIATE_FIELDS.md",
-          "sha256": "f47fe0989589413d3f5a3c9660025fef1d443cec673816fbe1625ad0f4875ae0",
+          "sha256": "89785e672df7ac0cd590421315ea03c17c1d5243a0000e8bef0041070111918f",
           "locator": "Theorem AFM2"
         }
       },
@@ -576952,7 +576956,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/TWO_PRIME_MIRROR_INTERMEDIATE_FIELDS.md",
-          "sha256": "f47fe0989589413d3f5a3c9660025fef1d443cec673816fbe1625ad0f4875ae0",
+          "sha256": "89785e672df7ac0cd590421315ea03c17c1d5243a0000e8bef0041070111918f",
           "locator": "Theorem AFM3"
         }
       },
@@ -576966,7 +576970,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/TWO_PRIME_MIRROR_INTERMEDIATE_FIELDS.md",
-          "sha256": "f47fe0989589413d3f5a3c9660025fef1d443cec673816fbe1625ad0f4875ae0",
+          "sha256": "89785e672df7ac0cd590421315ea03c17c1d5243a0000e8bef0041070111918f",
           "locator": "Theorem AFM4"
         }
       },
@@ -576983,7 +576987,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/TWO_PRIME_MIRROR_INTERMEDIATE_FIELDS.md",
-          "sha256": "f47fe0989589413d3f5a3c9660025fef1d443cec673816fbe1625ad0f4875ae0",
+          "sha256": "89785e672df7ac0cd590421315ea03c17c1d5243a0000e8bef0041070111918f",
           "locator": "Theorem AFM5"
         }
       },
@@ -577391,8 +577395,8 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ELLIPTIC_CONDUCTOR_MOMENTS_FROM_QUADRATIC_TORSION.md",
-          "sha256": "b05661dbb354ef1b5537aaa5766eade7dbe4ea2c9956c5c442e2487e1f07de09",
-          "locator": "AFM5 and the linear conductor moment target; k=2 and Theta_2=1"
+          "sha256": "89d5b2b49ce1f2f9d9ead6d29514c67c27a1e4628add4b966458df65e4b73a78",
+          "locator": "Discriminant conversion and the transferred moments; AFM5 and the linear conductor moment target"
         }
       },
       {
@@ -577406,7 +577410,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-          "sha256": "aef15b9a1c20416a599b901b2ccf82650f2f1c53897d67b4e4705bf700636e8d",
+          "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
           "locator": "The degree-nine affine route back to the abc moments; positivity restriction of the full three-edge product bound"
         }
       },
@@ -619298,6 +619302,35 @@
           "locator": "RR18–RR20, positive orientation loss, rigidity of a sharp fixed score rule and the curl obstruction"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "PAGANO-FIELD-DISCRIMINANT-TO-SIGNED-RADICAND-SECOND-MOMENT",
+        "premises": [
+          "EXT-PAGANO-QUADRATIC-THREE-TORSION-LINEAR-SECOND-MOMENT"
+        ],
+        "conclusion": "GAP-ARITH-ABC-QUADRATIC-THREE-TORSION-SECOND-MOMENT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
+          "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
+          "locator": "Reflection and the unrestricted degree-36 count; the discriminant of a signed squarefree radicand divides 4d"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "QUADRATIC-SECOND-MOMENT-TO-FULL-CUBIC-MINIMUM",
+        "premises": [
+          "GAP-ARITH-ABC-QUADRATIC-THREE-TORSION-SECOND-MOMENT",
+          "ARITH-ABC-THREE-ORIENTATION-MORDELL-PACKING-PARITY-TRIANGLE-MOMENT"
+        ],
+        "conclusion": "GAP-ARITH-ABC-BALANCED-JOINT-PARITY-KERNEL-MOMENT-K3",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
+          "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
+          "locator": "A marginal second moment also bounds the degree-54 fields; Frobenius and minimum bounded by the product"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -627385,7 +627418,7 @@
             "status": "proved",
             "proof": {
               "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-              "sha256": "aef15b9a1c20416a599b901b2ccf82650f2f1c53897d67b4e4705bf700636e8d",
+              "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
               "locator": "Reflection and the unrestricted degree-36 count"
             },
             "dependency_coverage": "partial"
@@ -627401,7 +627434,7 @@
             "status": "proved",
             "proof": {
               "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-              "sha256": "aef15b9a1c20416a599b901b2ccf82650f2f1c53897d67b4e4705bf700636e8d",
+              "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
               "locator": "Reflection and the unrestricted degree-36 count"
             },
             "dependency_coverage": "partial"
@@ -627417,7 +627450,7 @@
             "dependency_coverage": "partial",
             "proof": {
               "path": "arithmetic/TWO_PRIME_MIRROR_INTERMEDIATE_FIELDS.md",
-              "sha256": "f47fe0989589413d3f5a3c9660025fef1d443cec673816fbe1625ad0f4875ae0",
+              "sha256": "89785e672df7ac0cd590421315ea03c17c1d5243a0000e8bef0041070111918f",
               "locator": "AFM5, full second moment gives the affine count"
             }
           },
@@ -627432,7 +627465,7 @@
             "dependency_coverage": "partial",
             "proof": {
               "path": "arithmetic/TWO_PRIME_MIRROR_INTERMEDIATE_FIELDS.md",
-              "sha256": "f47fe0989589413d3f5a3c9660025fef1d443cec673816fbe1625ad0f4875ae0",
+              "sha256": "89785e672df7ac0cd590421315ea03c17c1d5243a0000e8bef0041070111918f",
               "locator": "AFM5, subgroup mass and bounded local loss give the reverse"
             }
           },
@@ -627448,7 +627481,7 @@
             "dependency_coverage": "partial",
             "proof": {
               "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-              "sha256": "aef15b9a1c20416a599b901b2ccf82650f2f1c53897d67b4e4705bf700636e8d",
+              "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
               "locator": "The degree-nine affine route back to the abc moments; P_sigma(X)=6 N_(3,sigma)(X^4)"
             }
           },
@@ -627464,7 +627497,7 @@
             "dependency_coverage": "partial",
             "proof": {
               "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-              "sha256": "aef15b9a1c20416a599b901b2ccf82650f2f1c53897d67b4e4705bf700636e8d",
+              "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
               "locator": "The degree-nine affine route back to the abc moments; reverse cutoff substitution in the exact pair identity"
             }
           }
@@ -627488,7 +627521,7 @@
             "status": "proved",
             "proof": {
               "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-              "sha256": "aef15b9a1c20416a599b901b2ccf82650f2f1c53897d67b4e4705bf700636e8d",
+              "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
               "locator": "Reducing the signed triangle to imaginary quadratic fields"
             },
             "dependency_coverage": "partial"
@@ -627502,7 +627535,7 @@
             "status": "proved",
             "proof": {
               "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-              "sha256": "aef15b9a1c20416a599b901b2ccf82650f2f1c53897d67b4e4705bf700636e8d",
+              "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
               "locator": "Reducing the signed triangle to imaginary quadratic fields"
             },
             "dependency_coverage": "partial"
@@ -713779,6 +713812,48 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-ARITH-PAGANO-QUADRATIC-3-TORSION-2026-12-03",
+          "title": "The second moment of the 3-torsion in class groups of quadratic fields is bounded",
+          "citation": "Carlo Pagano, preprint dated December 3, 2026, Google DeepMind superhuman commit cec5818b73529a492d37c2cdc09e45d21dd368a0.",
+          "urls": [
+            "https://github.com/google-deepmind/superhuman/blob/cec5818b73529a492d37c2cdc09e45d21dd368a0/cohen_lenstra/second_moment_3_torsion.pdf",
+            "https://github.com/google-deepmind/superhuman/blob/cec5818b73529a492d37c2cdc09e45d21dd368a0/cohen_lenstra/README.md"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/pagano-quadratic-3-torsion-second-moment-2026-12-03.pdf",
+              "sha256": "00d9bf0014513479d8c938495f937d2e114adffd74a9cc6f0fc4cb847b8c642c",
+              "locator": "Theorem 1.1 and Corollary 1.2 (pp. 2–3), with proofs in §7.2 (pp. 67–68)"
+            }
+          ],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
+              "locator": "Reflection and the unrestricted degree-36 count",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PAGANO-QUADRATIC-THREE-TORSION-LINEAR-SECOND-MOMENT",
+                "GAP-ARITH-ABC-QUADRATIC-THREE-TORSION-SECOND-MOMENT"
+              ]
+            },
+            {
+              "path": "arithmetic/ELLIPTIC_CONDUCTOR_MOMENTS_FROM_QUADRATIC_TORSION.md",
+              "locator": "Discriminant conversion and the transferred moments",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PAGANO-QUADRATIC-THREE-TORSION-LINEAR-SECOND-MOMENT",
+                "ARITH-ELLIPTIC-CONDUCTOR-2GAMMA-MOMENT",
+                "ARITH-ELLIPTIC-CONDUCTOR-4GAMMA-MOMENT"
+              ]
+            }
+          ],
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Inspected the statements, the rank-two subgroup reduction, the dyadic assembly in §7.2 and the Scholz reflection application. The release reports Lean 4 verification and lists source publication as pending. The imported evidence is the written preprint."
         }
       ],
       "internal_citations": [
@@ -721228,7 +721303,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/ELLIPTIC_CONDUCTOR_MOMENTS_FROM_QUADRATIC_TORSION.md",
-              "sha256": "b05661dbb354ef1b5537aaa5766eade7dbe4ea2c9956c5c442e2487e1f07de09",
+              "sha256": "89d5b2b49ce1f2f9d9ead6d29514c67c27a1e4628add4b966458df65e4b73a78",
               "locator": "Discriminant conversion and Comparison at the same moments"
             }
           ],
@@ -722159,7 +722234,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-              "sha256": "aef15b9a1c20416a599b901b2ccf82650f2f1c53897d67b4e4705bf700636e8d",
+              "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
               "locator": "The degree-nine affine route back to the abc moments; Comparison with inductive field-counting theorems"
             }
           ],
@@ -734072,7 +734147,7 @@
         },
         {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "ef50198a0f4d7f31416e695649f4265b1aca90d97a22ea05a1eed4e8838d4403",
+          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
           "claims": [
             "ARITH-ABC-CARELLA-V3-EULER-FACTOR-ERROR",
             "ARITH-ABC-POWERFUL-TRIPLE-INCLUSION",
@@ -735664,7 +735739,7 @@
         },
         {
           "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-          "sha256": "aef15b9a1c20416a599b901b2ccf82650f2f1c53897d67b4e4705bf700636e8d",
+          "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
           "claims": [
             "ARITH-ABC-FIXED-SQUAREFREE-DIVISOR-CUBIC-RINGS-SUCCESSIVE-MINIMA-COUNT",
             "ARITH-ABC-UNIFORM-BALANCED-THREE-TORSION-ROW-AND-TWO-EDGE-MOMENT",
@@ -736849,7 +736924,7 @@
         },
         {
           "path": "arithmetic/ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md",
-          "sha256": "af908a5900c3f542784be7084035b5b08a08f5984eac3fe5bcf13764e6d6b268",
+          "sha256": "3aa21de8413d3fda986d3876a0f6c9d8e73dba1ecc44724dffa2dc4ceea29217",
           "claims": [
             "ARITH-ABC-MIXED-EUCLIDEAN-PACKING-WITH-PRICED-ACTUAL-FULL-DIVISORS",
             "ARITH-ABC-SUBCRITICAL-MIXED-EUCLIDEAN-DEFECT-STRICT-HIGH-BAND-COUNT",
@@ -738700,7 +738775,7 @@
         },
         {
           "path": "arithmetic/ABC_QUADRATIC_THREE_TORSION_FERMAT_TAIL.md",
-          "sha256": "94b8c067a8db292df8f30886e2b1b53bce8f85402b4f5ae303c59b2500686822",
+          "sha256": "2b860f9b1fe9d7d13b55931649f8d393a29e7890f3a048d27212cb28dc4bdd3e",
           "claims": [
             "EXT-ABC-FERMAT-EXPONENT-THREE",
             "ARITH-ABC-COHERENT-LINKED-SPLIT-PRIME-WITNESSES-VIA-FERMAT-CUBES",
@@ -917632,7 +917707,7 @@
         },
         {
           "path": "arithmetic/ELLIPTIC_CONDUCTOR_MOMENTS_FROM_QUADRATIC_TORSION.md",
-          "sha256": "b05661dbb354ef1b5537aaa5766eade7dbe4ea2c9956c5c442e2487e1f07de09",
+          "sha256": "89d5b2b49ce1f2f9d9ead6d29514c67c27a1e4628add4b966458df65e4b73a78",
           "role": "proof",
           "claims": [
             "ARITH-ELLIPTIC-CONDUCTOR-2GAMMA-MOMENT",
@@ -922032,7 +922107,7 @@
         },
         {
           "path": "arithmetic/TWISTED_DIHEDRAL_COMPOSITA_COUNTS.md",
-          "sha256": "4b58749b2ae19a5a9ba593bb577ae9a10dc48bff85b4efd698e3a1caaab4038d",
+          "sha256": "8afdad00855f3a6acf96bb7c87128910f1063655646e4d8faf1dffaf82681077",
           "role": "proof",
           "claims": [
             "ARITH-TWISTED-DIHEDRAL-COMPOSITA-MOMENT-TRANSFER",
@@ -938519,7 +938594,7 @@
         },
         {
           "path": "arithmetic/TWO_PRIME_MIRROR_INTERMEDIATE_FIELDS.md",
-          "sha256": "f47fe0989589413d3f5a3c9660025fef1d443cec673816fbe1625ad0f4875ae0",
+          "sha256": "89785e672df7ac0cd590421315ea03c17c1d5243a0000e8bef0041070111918f",
           "role": "proof",
           "claims": [
             "ARITH-TWO-PRIME-MIRROR-INTERMEDIATE-FIELD-CLASSIFICATION-DISCRIMINANTS",
@@ -1001149,6 +1001224,18 @@
           "gaps": [],
           "statements": [],
           "explanation": "Internal proof with directed scalar verification of RR3–RR4. Run .venv/bin/python research/plurality-stability/check_three_cell_rank_rounding.py with python-flint 0.9.0. All 6905 panels passed. No independent replay or external review. Written proof and directed verification of the constants in RR12, RR15 and RR16 with .venv/bin/python research/plurality-stability/check_three_cell_rank_rounding.py. No independent review or formal verification."
+        },
+        {
+          "path": "arithmetic/sources/pagano-quadratic-3-torsion-second-moment-2026-12-03.pdf",
+          "sha256": "00d9bf0014513479d8c938495f937d2e114adffd74a9cc6f0fc4cb847b8c642c",
+          "claims": [
+            "EXT-PAGANO-QUADRATIC-THREE-TORSION-LINEAR-SECOND-MOMENT"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "imported-source",
+          "explanation": null
         }
       ]
     },

@@ -250,13 +250,25 @@ Taking \(A=B=C=N\) in this argument also gives the earlier
 ## Reflection and the unrestricted degree-36 count
 
 Write \(h(d)=|\operatorname{Cl}(\mathbb Q(\sqrt d))[3]|\) for a
-signed squarefree \(d\), and put \(h(1)=1\). For \(\theta\ge0\)
-consider the signed second-moment estimate
+signed squarefree \(d\), and put \(h(1)=1\). For \(\theta\ge0\), write the signed second-moment estimate as
 \[
  \sum_{\substack{d\ {\rm squarefree}\\0<\pm d\le Z}}
        h(d)^2\ll_\varepsilon Z^{1+\theta+\varepsilon}.
  \tag{CM3}
 \]
+[Pagano, Theorem 1.1 and Corollary 1.2](sources/pagano-quadratic-3-torsion-second-moment-2026-12-03.pdf)
+give the second moment over imaginary and real quadratic fields,
+respectively, with an absolute constant and no epsilon loss. The real
+case uses Scholz reflection. A squarefree radicand \(d\ne 1\) has
+fundamental discriminant \(d\) for \(d\equiv1\bmod4\) and \(4d\)
+otherwise. Thus \(0<|d|\le Z\) implies \(|\operatorname{disc}K|\le4Z\),
+and the field-discriminant estimate gives the signed radicand sum
+\(\ll Z\), including the unit term at \(d=1\). This establishes (CM3)
+at \(\theta=0\). The source is the December 3, 2026 preprint.
+[DeepMind's release](https://github.com/google-deepmind/superhuman/blob/cec5818b73529a492d37c2cdc09e45d21dd368a0/cohen_lenstra/README.md)
+reports a Lean 4 proof and lists release of its source as pending.
+The imported input here is the written theorem.
+
 The unrestricted degree-36 field count of MP7, with either
 edge sign allowed and neighboring kernels allowed to be smaller
 than the common kernel, has bound \(O_\varepsilon
@@ -337,7 +349,7 @@ cubic field, and apply the same bounded multiplicity and
 discriminant bound. Davenport–Heilbronn gives \(\gg Z\) real
 cubic fields of positive fundamental discriminant at most
 \(Z\). Take \(Z\) a small constant times \(Y^{1/18}\).
-Thus the proposed exponent \(1/18\) cannot be lowered even
+Thus the power \(1/18\) is optimal even
 in the fixed-neighbor imbalance.
 [Bhargava–Taniguchi–Thorne, Theorem 1.2 and equation (3)](https://arxiv.org/pdf/2107.12819v2).
 
@@ -406,10 +418,11 @@ Distinct such fields have distinct cyclic cubic closures over \(E\);
 any pair generates a \(C_3^2\)-extension. Each such extension has
 four cubic subfields up to \(\mathbb Q\)-isomorphism, so its six
 unordered pairs all give the same degree-nine field. The contribution
-is therefore \(\binom{c_E}{2}/6\). Counting individual cubic fields
-controls \(\sum c_E\); the desired bound requires control of
-\(\sum\binom{c_E}{2}\) with the common fundamental discriminant
-and the relative local condition retained.
+is therefore \(\binom{c_E}{2}/6\). Pagano's bound gives
+\(\sum_{|\Delta|\le X}\binom{c_E}{2}\ll X\) since
+\(c_E\le h_3(E)/2\). The same upper bound holds for pairs with
+a common fundamental discriminant even if the relative splitting
+condition is dropped, using the full count \((h_3(E)-1)/2\).
 
 More precisely, for an original quadratic sign \(\sigma\), let
 \(P_\sigma(X)\) count these unordered pairs with
@@ -457,79 +470,72 @@ concentrated in an abelian subgroup does not directly give this
 case. This diagnoses the inspected methods; it does not exclude
 other methods or an adaptation exploiting additional structure.
 
-For the abc branch, any bound \(N_3(Y)\ll_\varepsilon
-Y^{\beta+\varepsilon}\), with \(1/4\le\beta\le17/56\), gives
-(CM3) with \(1+\theta=4\beta\), by AFM5 and the finitely many
-local cutoff factors. Hence it gives the unrestricted MP7
-degree-36 count with exponent \(2\beta/9\), and the degree-54
-count below with exponent \(\beta/6\). The target \(\beta=1/4\)
-would give \(1/18\) and \(1/24\), respectively; the retained
-\(\beta=17/56\) recovers \(17/252\) and \(17/336\).
-These implications do not extract the valuation data needed to
-prove abc.
+For the abc branch, an upper bound \(N_3(Y)\ll_\varepsilon
+Y^{\beta+\varepsilon}\) with \(\beta\ge1/4\) gives (CM3) with
+\(1+\theta=4\beta\) by AFM5. This gives the degree-36 exponent
+\(2\beta/9\), the degree-54 exponent \(\beta/6\) and the cubic
+minimum-moment exponent \(4\beta\) on \(ABC\). The retained
+prime-path moment gives \(\beta=17/56\) by this route.
+Pagano supplies the upper bounds in the table.
 
-The same hypothesis bounds the full three-edge product sum, and
-hence its cubic minimum moment, by
-\((ABC)^{4\beta+\varepsilon}\): substitute
-\(1+\theta=4\beta\) in the triangle inequality below and use
-\(\min(h_{12},h_{13},h_{23})^3\le h_{12}h_{13}h_{23}\).
-This includes the all-negative and mixed-sign cases and every
-dyadic shape. The exponent transfers are:
+| Quantity | Upper bound |
+|---|---|
+| Full quadratic second moment at cutoff \(X\) | \(X\) |
+| Common-fundamental-discriminant cubic pairs at cutoff \(X\) | \(X\) |
+| AFM5 degree-nine scalar mirror fields at cutoff \(Y\) | \(Y^{1/4}\) |
+| MP7 degree-36 count at cutoff \(Y\) | \(Y^{1/18+\varepsilon}\) |
+| MP7 degree-54 count at cutoff \(Y\) | \(Y^{1/24+\varepsilon}\) |
+| Cubic minimum moment over kernel boxes | \((ABC)^{1+\varepsilon}\) |
 
-| Quantity | From a degree-nine upper exponent \(\beta\) | At the sharp target \(\beta=1/4\) |
-|---|---|---|
-| Full quadratic second moment at cutoff \(X\) | \(X^{4\beta+\varepsilon}\) | \(X^{1+\varepsilon}\) |
-| MP7 degree-36 count at cutoff \(Y\) | \(Y^{2\beta/9+\varepsilon}\) | \(Y^{1/18+\varepsilon}\) |
-| MP7 degree-54 count at cutoff \(Y\) | \(Y^{\beta/6+\varepsilon}\) | \(Y^{1/24+\varepsilon}\) |
-| Cubic minimum moment over kernel boxes | \((ABC)^{4\beta+\varepsilon}\) | \((ABC)^{1+\varepsilon}\) |
-
-At the sharp target the last row supplies MP7's minimum moments
-for every fixed \(0\le k\le3\), since every \(h_{ij}\ge1\).
-It therefore supplies the class-moment input for separation
-\(1/81\) in all three orientations at the existing conditional
-record cost. Positivity also bounds the sum restricted to
-\(\min h_{ij}\le\max(AB,AC,BC)^{5/18}\); the lower-threshold
-joint cubic-moment obligation would then be discharged.
-Extraction of genuine primitive rows with the
-required exact valuations and affordable charts remains a
-separate obligation. The current sector and interpolation bounds
-remain available whenever they are stronger than the general
-\(\beta\)-transfer. The
+The cubic bound supplies MP7's minimum moments for all fixed
+\(0\le k\le3\), since \(h_{ij}\ge1\). Positivity gives the same
+bound restricted to \(\min h_{ij}\le\max(AB,AC,BC)^{5/18}\).
+These estimates supply the class-moment input for separation
+\(1/81\) in all three orientations at the conditional record costs
+of MP7. Extracting enough genuine primitive rows with the required
+exact valuations and affordable charts remains open. The
 [elliptic-conductor transfer](ELLIPTIC_CONDUCTOR_MOMENTS_FROM_QUADRATIC_TORSION.md#afm5-and-the-linear-conductor-moment-target)
-also gives \(\sum_{q\le Q}E(q)^{2\gamma}
-\ll_\varepsilon Q^{4\beta+\varepsilon}\).
-
-The next counting task is to bound pairs of distinct cubic-field
-orbits with the same fundamental discriminant \(|\Delta|\le X\),
-retaining the relative splitting above three, by
-\(O_\varepsilon(X^{1+\varepsilon})\). A simultaneous binary-cubic
-orbit count or a new average bound on the unramified lifting
-multiplicity would address this task. A count of possible
-discriminants or a product of local densities alone does not.
-The odd-prime-power Jacobian and isogeny results in
-[OPR1–OPR6](ODD_PRIME_POWER_RECIPROCAL_NORM_CURVES.md) remain
-separate geometric inputs; they do not supply this upper bound.
+also gives \(\sum_{q\le Q}E(q)^{2\gamma}\ll_\varepsilon Q^{1+\varepsilon}\).
 
 ## A marginal second moment also bounds the degree-54 fields
 
-Use the same kernel boxes, now on all three edges with the
-prescribed signs. The triangle Cauchy–Schwarz inequality of
-MP4 bounds the three-edge product sum by
+Let \(x,y,z\) range over positive squarefree kernels in dyadic
+boxes of sizes \(A,B,C\). For each pair, set its matrix entry to
+the signed torsion size on coprime pairs and to zero otherwise.
+Write \(U_{xy},V_{xz},W_{yz}\) for the three resulting matrices.
+The pairwise coprimality condition is exactly enforced by their
+product. Frobenius Cauchy–Schwarz gives
 \[
- \sum_{x,y,z}^{*}h(\epsilon_{12}xy)h(\epsilon_{13}xz)h(\epsilon_{23}yz)
- \ll_\varepsilon \bigl((AB)(AC)(BC)\bigr)^{(1+\theta+\varepsilon)/2}
- =P^{1+\theta+\varepsilon},
+ \sum_{x,y,z}U_{xy}V_{xz}W_{yz}
+   =\langle V,UW\rangle_F
+   \le \|V\|_F\|UW\|_F
+   \le \|V\|_F\|U\|_F\|W\|_F .
 \]
-assuming (CM3). By MP7 the resulting degree-54 fields have
-\(|\operatorname{Disc}|\asymp(xyz)^{24}\). Thus their count
-is \(O_\varepsilon(Y^{(1+\theta)/24+\varepsilon})\).
-At \(\theta=0\) this gives the cubic minimum moment in all
-shapes, including the lower torsion thresholds. The same
-bound for that moment follows directly from the displayed
-product estimate. The unconditional [prime-path second
-moment](ABC_QUADRATIC_THREE_TORSION_FERMAT_TAIL.md#moment-consequences-and-remaining-terms)
-allows \(\theta=3/14\), giving the field upper exponents
-\(17/252\) in degree \(36\) and \(17/336\) in degree \(54\).
+The last inequality follows by Cauchy–Schwarz on the inner index
+in each entry of \(UW\), followed by summation over \(x,z\).
+Each product \(xy\) occurs at most \(\tau(xy)\) times. By (CM3)
+the three squared norms are bounded by \((AB)^{1+\theta+\varepsilon}\),
+\((AC)^{1+\theta+\varepsilon}\), \((BC)^{1+\theta+\varepsilon}\),
+respectively, times constants. Hence the product sum is
+\(O_\varepsilon((ABC)^{1+\theta+\varepsilon})\).
+Since \(\min(h_{12},h_{13},h_{23})^3\le h_{12}h_{13}h_{23}\),
+this also bounds the cubic minimum moment, even when a weight is
+one. The bounds apply to every dyadic shape and each fixed choice
+of signs.
+
+The fundamental-discriminant cubic-field correspondence gives
+\((h_{ij}-1)/2\) choices on a nontrivial edge, and no choices on a
+trivial edge. MP7 associates the triples that contribute to the
+family with degree-54 fields of discriminant
+\(\asymp(xyz)^{24}\), including the bounded contribution at 2.
+Their number is bounded by the number of ordered cubic triples,
+up to the fixed number of coset choices per triple. Summing the
+box bound over \(ABC\ll Y^{1/24}\) costs at most a power of
+\(\log(2Y)\), absorbed in \(\varepsilon\), and gives
+\(O_\varepsilon(Y^{(1+\theta)/24+\varepsilon})\).
+Taking \(\theta=0\) gives the signed and all-negative bounds.
+The prime-path estimate alone allows \(\theta=3/14\), giving
+upper exponents \(17/252\) in degree 36 and \(17/336\) in degree 54.
 
 The reflected pair that forces the reverse implication in
 degree 36 has \(h(3)=1\) on the third edge. It therefore

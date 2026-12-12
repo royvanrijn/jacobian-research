@@ -134,6 +134,11 @@ Therefore the number of selected prime paths is \(O_\varepsilon(X^\varepsilon(Z^
 
 ## Moment consequences and remaining terms
 
+The estimates in this section use the prime-path argument. For the
+current bounds from the linear second moment, see the
+[quadratic moment and field-count transfers](ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md#reflection-and-the-unrestricted-degree-36-count)
+and the [packing consequences](ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md#mp13-larger-class-exponents-after-the-prime-path-bound).
+
 For \(k\ge1\), the tail (1), with the sum as its decaying bound, the ordinary first moment, and the pointwise cap \(h_3(d)\ll |d|^\kappa\), \(\kappa=1597/5000\), give
 \[
  \sum_{0<|d|\le X}^{*} h_3(d)^k
@@ -144,7 +149,7 @@ The rank-one arm \(X^{5/2}/H^8\) crosses the ordinary first moment at \(H=X^{3/1
 
 For balanced kernels at scale \(N\), the three marginal tails have the forms \(N^2/H^2+N^{11/3}/H^5+N^5/H^8\), with subpower losses. For \(H\ge N^{5/11}\), the last term is dominated by the middle one, since they cross at \(H=N^{4/9}\). The Frobenius triangle bound then gives \(O_\varepsilon(N^\varepsilon(N^3/H^3+N^{11/2}/H^{15/2}))\). The decaying term crosses the CM2 \(N^3/H^2\) bound at \(H=N^{5/11}\). Thus the balanced \(2\le k\le3\) minimum moment is \(O_{k,\varepsilon}(N^{3+(5/11)(k-2)+\varepsilon})\), and the high sector \(H\ge N^{5/9}\) admits \(k=3\) at no price. In arbitrary dyadic shapes the same price-free cubic sector holds for the common threshold \(H\ge\max(AB,AC,BC)^{5/18}\).
 
-A direct improvement of the rank-one count \(V^3\), or a separate bound on which congruence lattices support an actual prime direction, would further improve the marginal moments. The intermediate and low polynomial torsion ranges remain open for a price-free \(k>2\) moment.
+A direct improvement of the rank-one count \(V^3\), or a separate bound on which congruence lattices support an actual prime direction, would further improve the marginal moments. These tail estimates give the price-free cubic moment only above the stated threshold.
 
 ### A limitation of bounds using only rows and edge tails
 
