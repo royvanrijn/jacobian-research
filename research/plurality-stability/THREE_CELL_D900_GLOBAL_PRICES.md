@@ -9,6 +9,8 @@ A bound optimized near one pair of moments can exclude profiles in
 many different regions. The order of the operations matters. We
 choose the bound **after** subdividing both moments. No conditional
 support estimate for the second moment is needed.
+[CT1–CT2](THREE_CELL_D900_CONTACT_9025.md) reuse these prices to
+extend uniqueness through .900625 and test contacts through .9025.
 
 ## A uniform reserve at .9005
 

@@ -10,28 +10,29 @@ followed by the balanced low-influence voting consequence.
 
 | Correlations | Scope | Proof |
 | --- | --- | --- |
-| \(0<r\le36021/40000=.900525\) | Every admissible dimension and partition. Equality is the simplex orbit up to null sets. The corresponding discrete transfer holds at each fixed rate. | [Lower interval through .89200002](THREE_CELL_D900_RIGHT_CONTINUATION.md) · [Complete band \([.892,.8955]\)](THREE_CELL_D900_BAND_08955.md) · [Complete band \([.8955,.8965]\)](THREE_CELL_D900_BAND_08965.md) · [Complete band \([.8965,.898]\)](THREE_CELL_D900_BAND_08980.md) · [Complete band \([.898,.899]\)](THREE_CELL_D900_BAND_08990.md) · [Global prices and rotation GP1–GP4](THREE_CELL_D900_GLOBAL_PRICES.md) |
+| \(0<r\le1441/1600=.900625\) | Every admissible dimension and partition. Equality is the simplex orbit up to null sets. The corresponding discrete transfer holds at each fixed rate. | [Lower interval through .89200002](THREE_CELL_D900_RIGHT_CONTINUATION.md) · [Complete band \([.892,.8955]\)](THREE_CELL_D900_BAND_08955.md) · [Complete band \([.8955,.8965]\)](THREE_CELL_D900_BAND_08965.md) · [Complete band \([.8965,.898]\)](THREE_CELL_D900_BAND_08980.md) · [Complete band \([.898,.899]\)](THREE_CELL_D900_BAND_08990.md) · [Global prices and rotation GP1–GP4](THREE_CELL_D900_GLOBAL_PRICES.md) · [Interpolation and rotation CT1](THREE_CELL_D900_CONTACT_9025.md) |
 | \(1-\tfrac12\,10^{-330}\le r<1\) | Same unrestricted scope and equality statement. | [Near-one composition](THREE_CELL_NEAR_ONE_CLOCK_165.md) |
 
 The open unrestricted interval is
-\((.900525,1-\tfrac12\,10^{-330})\).
+\((.900625,1-\tfrac12\,10^{-330})\).
 The [global two-probe bounds](THREE_CELL_D900_GLOBAL_PRICES.md)
-cross .9 using a chord from .899 to .9005. The rotation argument
-then gives unrestricted uniqueness through .900525. Any planar
-nontripod matching or beating the tripod before .9016 must
-strictly beat it at .9016. A weak comparison at that single
-rate would therefore give unrestricted uniqueness for \(0<r<.9016\).
-The transition is also transverse for exponents sufficiently
-close to two on \([.900525,.9016]\), if it occurs.
+cross .9 using a chord from .899 to .9005. [CT1–CT2](THREE_CELL_D900_CONTACT_9025.md)
+combine a second chord with rotation inequalities. At .9025 only
+planar competitors with D900 first moment norm in
+\((.01675,.039)\cup(.044,.097)\) remain. An upper gain bound of .00000234 there
+would give uniqueness through .9016 inclusive. A nonpositive
+bound would give uniqueness for all \(0<r<.9025\).
+For real powers sufficiently close to two, at most one coexistence
+correlation is possible on \([.900625,.9025]\).
 [Consistency on a single circle](THREE_CELL_SINGLE_CIRCLE_LIMIT.md)
 and positive Hermite weights alone still allow a spurious gain in
 any untested open interval. The exterior comparison uses extra
 information about the partition at the left endpoint.
 
 The [cross-rotation tests](THREE_CELL_CROSS_ROTATION.md) impose
-one common law of the labels on a net of directions. At .9016 it
+one common law of the labels on a net of directions. At .9025 it
 suffices to test candidates whose first Hermite weight is below
-\(9/(8\pi)-.00000606\). With this cutoff, exclusion at some finite
+\(9/(8\pi)-.0000473\). With this cutoff, exclusion at some finite
 level is equivalent to uniqueness. No level has yet certified it.
 The [rank obstruction](THREE_CELL_CROSS_ROTATION_LIMIT.md) excludes
 the original circle example at high rank and constructs different
@@ -168,7 +169,7 @@ The [small-angle ratio exclusion WR1–WR10](THREE_CELL_WORST_RATIO_EXCLUSION.md
 continues the arms to infinity and absorbs the common shift,
 including unbounded extra interfaces. If there is a failure of
 either value or uniqueness, a nonsimplex minimum of the ratio
-must, by [GP5](THREE_CELL_D900_GLOBAL_PRICES.md), occur in \(10^{-90}<\theta<\arccos(.9016)\). For
+must, by [CT1](THREE_CELL_D900_CONTACT_9025.md), occur in \(10^{-90}<\theta<\arccos(.9025)\). For
 \(0<t\le10^{-90}\), a failure anywhere at angles \(0<u\le t\)
 would force a **strict** value failure at some \(t<u\le2t\).
 Thus a value comparison on that one angular band would suffice

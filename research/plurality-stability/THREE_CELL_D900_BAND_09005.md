@@ -4,8 +4,9 @@ Every nonconstant balanced width law with first physical D900 head
 norm at most \(259/10000\) has strictly negative aligned-arc gain
 throughout \([.899,.9005]\). This covers all ordered moment angles and
 all compatible second heads. The [global price comparison](THREE_CELL_D900_GLOBAL_PRICES.md)
-covers the exterior, proves unrestricted uniqueness through .900525
-and extends the ball of radius .006 through .9016.
+covers the exterior. [CT1](THREE_CELL_D900_CONTACT_9025.md) extends
+unrestricted uniqueness through .900625 and the ball of radius
+.01675 through .9025.
 [Complete band through .899](THREE_CELL_D900_BAND_08990.md).
 
 Let \(\beta=(x,y-x,-y)\) be the centered label moment of the

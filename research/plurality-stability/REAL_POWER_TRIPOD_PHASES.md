@@ -17,7 +17,7 @@ $$
                         1.9998\le q\le 2.07                         \tag{1}
 $$
 and every $0<\rho<1$, the balanced second variation at the tripod has a strict gap modulo rotations, independent of dimension at fixed parameters. In the plane the tripod is a strict local maximum even among measurable competitors. The neighborhood is uniform on compact positive correlation bands below one. Thus on such bands a competing global winner in (1) must stay a positive distance away after reducing to the plane.
-* **A global result near two.** There exist $\delta,\epsilon>0$ such that the tripod is the unique maximizer for $|q-2|<\delta$ and $0<\rho\le0.900525+\epsilon$. The width in this assertion is existential. More generally, compact correlation sets in $(0,1)$ with unique global tripod optimality at two have open neighborhoods of the same optimality in both parameters.
+* **A global result near two.** There exist $\delta,\epsilon>0$ such that the tripod is the unique maximizer for $|q-2|<\delta$ and $0<\rho\le0.900625+\epsilon$. The width in this assertion is existential. More generally, compact correlation sets in $(0,1)$ with unique global tripod optimality at two have open neighborhoods of the same optimality in both parameters.
 * **A single crossing in the exponent at small correlation.** For every sufficiently small $\rho>0$ there is exactly one boundary $q_c(\rho)$ of tripod optimality on the entire half-line $1<q<\infty$. Below it the tripod wins uniquely, at it the tripod and the curved branch coexist, and above it the tripod loses strictly. With $x=\sqrt{2c_*/(9\rho)}$,
 $$
  q_c(\rho)=x+\frac{\lambda_*}{2c_*}
@@ -27,7 +27,7 @@ $$
 Here $c_*,\lambda_*,\mu_*$ are the [finite-sample switch coefficients](FINITE_THREE_LABEL_GAUSSIAN_TRANSITION.md). The curved winner is unique just above the crossing. The result excludes a return of the tripod at arbitrarily large exponents without classifying every later winner.
 * **Loss of local stability near perfect correlation.** For each $\epsilon>0$ and all $\rho$ sufficiently close to one, the tripod fails even to be locally maximal whenever $q\ge(1-\rho)^{-9/2-\epsilon}$. This is a sufficient condition for instability, with no assertion of a sharp exponent.
 
-These are internal proofs. The global range through $.900525$ and the switch coefficients use earlier computer-assisted results. None of the assertions excludes a distant competitor at $q=2$ throughout the remaining global PIS interval.
+These are internal proofs. The global range through $.900625$ and the switch coefficients use earlier computer-assisted results. None of the assertions excludes a distant competitor at $q=2$ throughout the remaining global PIS interval.
 
 ### Comparisons and inputs
 
@@ -191,7 +191,7 @@ The tripod is an adjusted winner by reflection. Its normalized pair margins on t
 
 Compare any approaching maximizer to this exact reference as in Sections 4–5 of the finite switch proof. Specifically take the weighted label distance plus normalized price difference as scale, aligning the first moment difference of labels one and two. The reference prices are zero and the other normalized prices converge to zero by compact score convergence and balance. At a changed point the reference margin is at most a constant times the scale times $w$. Slicing the preceding normal bound on unit squares gives the weighted tail estimate (3) of that proof. The compact graph argument there reduces any nonzero normalized difference to equation (7) there at $c_0=0$. Only rotations solve that system and the gauge removes them, a contradiction. This proves the bounded-power claim.
 
-Combining this result with Section 4 on a compact band ending at $.900525$, and the [global quadratic interval](THREE_CELL_D900_GLOBAL_PRICES.md), gives the two-parameter global neighborhood in Section 1. In particular the extension beyond $.900525$ is qualitative.
+Combining this result with Section 4 on a compact band ending at $.900625$, and the [global quadratic interval](THREE_CELL_D900_CONTACT_9025.md), gives the two-parameter global neighborhood in Section 1. In particular the extension beyond $.900625$ is qualitative.
 
 ## 6. A single exponent crossing at small correlation
 
@@ -279,4 +279,4 @@ Compare (13) and (15). Given $\epsilon>0$, choose $\eta>0$ with $(9+2\epsilon)(1
 
 ## Scope and evidence
 
-The real exponent arguments are analytic. For the constants in Section 3 one may use $\sqrt3<1.74$, $\sqrt{2\pi}<2.51$ and the rational bounds on $\pi$ there. The smaller of the two lower bounds for the bracket at $\rho=1/2$ in the large-correlation comparison is $1.5\cdot0.89\cdot1.5-2=0.0025$. The input global quadratic comparison through $.900525$, the near-one comparison and the [first switch](FINITE_THREE_LABEL_GAUSSIAN_TRANSITION.md) retain their own proof dependencies and review limits. The interval (1) controls local stability only. On the remaining classical PIS band a first global contact with a distant tripod competitor still needs to be excluded or exhibited. Neither an effective global exponent width about two nor monotonicity of the winner in the exponent at all correlations is established.
+The real exponent arguments are analytic. For the constants in Section 3 one may use $\sqrt3<1.74$, $\sqrt{2\pi}<2.51$ and the rational bounds on $\pi$ there. The smaller of the two lower bounds for the bracket at $\rho=1/2$ in the large-correlation comparison is $1.5\cdot0.89\cdot1.5-2=0.0025$. The input global quadratic comparison through $.900625$, the near-one comparison and the [first switch](FINITE_THREE_LABEL_GAUSSIAN_TRANSITION.md) retain their own proof dependencies and review limits. The interval (1) controls local stability only. On the remaining classical PIS band a first global contact with a distant tripod competitor still needs to be excluded or exhibited. Neither an effective global exponent width about two nor monotonicity of the winner in the exponent at all correlations is established.

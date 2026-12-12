@@ -16,7 +16,7 @@ overlapping rotations. We prove that **some finite level excludes
 all such candidates if and only if the tripod is uniquely optimal
 at .9001**. The [global price proof](THREE_CELL_D900_GLOBAL_PRICES.md)
 establishes uniqueness there, so such a level exists. Its size remains
-undetermined. GP5 applies the criterion at .9016 with cutoff .00000606.
+undetermined. [CT2](THREE_CELL_D900_CONTACT_9025.md) applies the criterion at .9025 with cutoff .0000473.
 
 ## A radial bound for the first weight
 
@@ -171,7 +171,7 @@ where \(u,v\) denote the two rounded directions. Indeed subtract
 \(\mathbb Et^4=3/(m(m+2))\) by spherical symmetry and
 \((\mathbb E|X|)^2/m\to1\). This contradicts the cutoff.
 
-At .9016 a strict bound below the tripod with the GP5 cutoff
+At .9025 a strict bound below the tripod with the CT2 cutoff
 would settle that endpoint and all smaller positive rates.
 Without a fixed
 separation, [bounded rank alone](THREE_CELL_CROSS_ROTATION_LIMIT.md)

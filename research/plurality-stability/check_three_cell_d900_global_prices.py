@@ -22,9 +22,9 @@ RATE = Q(1801, 2000)
 MARGIN = Q("0.00000155")
 
 
-def joint_cost(packet):
+def joint_cost(packet, rate=RATE):
     """Same continuum test as band_joint.replay, before choosing a region."""
-    assert Q(packet["rate"]) == RATE and Q(packet["c"]) == Q(4, 5)
+    assert Q(packet["rate"]) == rate and Q(packet["c"]) == Q(4, 5)
     edges = tuple(map(Q, packet["edges"]))
     assert edges[0] == 1 and edges[-1] == 0
     masses = tuple(a - b for a, b in zip(edges, edges[1:]))
@@ -38,9 +38,9 @@ def joint_cost(packet):
     assert len(price["eta"]) == 2 and all(len(row) == 3 for row in price["eta"])
     schedule = ((Q(0), Q(4, 5)),)
     coeff = joint.directions()
-    residual = joint.complete(RATE, coeff, joint.sharp_rows(RATE, True), price, theta,
+    residual = joint.complete(rate, coeff, joint.sharp_rows(rate, True), price, theta,
                               schedule, edges, g, Q(packet["tail"]))
-    _, cost = joint.certify_price((RATE, RATE, edges, 0, price, schedule, Q(1), True, True,
+    _, cost = joint.certify_price((rate, rate, edges, 0, price, schedule, Q(1), True, True,
                                    (Q(1), coeff), tuple(packet["resolution"])), radial_residual=residual)
     return cost + joint.VALUE_ERROR
 
@@ -69,12 +69,17 @@ def price_rows(data):
     raw = full.make_price_bank(RATE, records, list(map(Q, caps)), data["recipes"])
     single = [(c, i-j, j-k, tau) for c, tau, (i, j, k) in raw]
     assert all(tau > 0 for *_, tau in single)
-    theta = data["joint"][0][0]["theta"]
-    assert all(packet["theta"] == theta for packet, _ in data["joint"])
+    both, theta = joint_rows(data["joint"])
+    return single, both, theta
+
+
+def joint_rows(packets):
+    theta = packets[0][0]["theta"]
+    assert all(packet["theta"] == theta for packet, _ in packets)
     (a, b), (d, c) = (tuple(map(Q, row)) for row in theta)
     assert a > 0 and b == d and a*c > b*b
     both = []
-    for packet, cap in data["joint"]:
+    for packet, cap in packets:
         for perm in permutations(range(3)):
             # One simultaneous relabeling, even when the first head has ties.
             row = [Q(cap)]
@@ -82,10 +87,10 @@ def price_rows(data):
                 i, j, k = (Q(eta[h], SCALE) for h in perm)
                 row.extend([i-j, j-k])
             both.append(tuple(row))
-    return single, both, (a, b, c)
+    return both, (a, b, c)
 
 
-def cover(single, both, theta):
+def cover(single, both, theta, *, margin=MARGIN, inner=None):
     """Dyadic square pairs. Use floating point only to pick a price to try."""
     from math import lcm
     size = 2**25
@@ -98,7 +103,7 @@ def cover(single, both, theta):
     # Use a common multiplier including the quadratic coefficients.
     def scaled(row, quad):
         k, *linear = row
-        values = [(k + MARGIN)*size**2] + [v*size for v in linear] + list(quad)
+        values = [(k + margin)*size**2] + [v*size for v in linear] + list(quad)
         den = lcm(*(v.denominator for v in values))
         return tuple(int(den*v) for v in values)
 
@@ -115,22 +120,24 @@ def cover(single, both, theta):
             return
         e = 2*(x*x+y*y-x*y)
         h, k = 4*x-2*y, 4*y-2*x
-        if 10000**2*(e+s*(abs(h)+abs(k)+6*s)) <= (259*size)**2:
+        upper = e+s*(abs(h)+abs(k)+6*s)
+        if (inner(x, y, s, upper, size) if inner else 10000**2*upper <= (259*size)**2):
             counts["inner"] += 1
             return
 
-        score = one @ [1, x/size, y/size, e/size**2] + (s/size)*(
-            abs(one[:, 1]+(h/size)*one[:, 3]) + abs(one[:, 2]+(k/size)*one[:, 3])
-            + (6*s/size)*one[:, 3])
-        w, i, j, tau = first[score.argmin()]
-        if w+i*x+j*y+tau*e + s*(abs(i+tau*h)+abs(j+tau*k)+6*tau*s) <= 0:
-            counts["single"] += 1
-            return
+        if first:
+            score = one @ [1, x/size, y/size, e/size**2] + (s/size)*(
+                abs(one[:, 1]+(h/size)*one[:, 3]) + abs(one[:, 2]+(k/size)*one[:, 3])
+                + (6*s/size)*one[:, 3])
+            w, i, j, tau = first[score.argmin()]
+            if w+i*x+j*y+tau*e + s*(abs(i+tau*h)+abs(j+tau*k)+6*tau*s) <= 0:
+                counts["single"] += 1
+                return
 
         # Delay the second factor while a split of the first is cheaper.
         attempt = (1000*s <= 3*size and
                    (1000**2*e >= (80*size)**2 or
-                    (4000*s <= size and 1000*x < 19*size and 1000*y > 23*size)))
+                    (4000*s <= size and 1000*x < 19*size and 1000*y > (16 if inner else 23)*size)))
         if attempt:
             z = np.array([x, y, u, v])/size
             r = matrix @ z
@@ -154,7 +161,7 @@ def cover(single, both, theta):
             visit(x+dx, y+dy, s//2, u, v, t)
 
     visit(size//8, size//8, size//8, 0, 0, size//2)
-    print("leaves", dict(counts), "total", sum(counts.values()), "right reserve", MARGIN)
+    print("leaves", dict(counts), "total", sum(counts.values()), "reserve", margin)
 
 
 def chord():
