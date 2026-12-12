@@ -176,12 +176,77 @@ independent over the line field for \(3\le d\le9\), including all 30
 generators for \(d=6\). In higher degrees one can isolate every slope
 with \(r<d\) outside a finite algebraic set of \(A\) depending only on \(d\).
 
+## Unbounded degree at a dyadic place
+
+[Section 9](../../../unpublished/elliptic-factorial-moments/main.tex)
+proves simultaneous polynomial comparison for every degree when
+\(-1<v(A)\le1\) at some place with \(v(2)=1\). Retain the simple
+summand of the slope containing the constant mark. Its highest residue
+index in row zero distinguishes the power. The left endpoint dominates
+all critical values at this place. A separate degree argument rules out
+a rational splitting for small powers even with common critical values.
+
+More generally, for \(v(A)>-1\) the proof works when every even power
+except the largest of each 2-adic valuation satisfies
+\(v(rA)<r-1\) or \(d\ge r(r+2)\). This holds eventually for each
+fixed such coefficient. Different degrees separate by the dimensions
+of the endpoint-to-interior representations. Among different triples
+of equal degree require each left endpoint rate to differ from both
+rates of the other. This includes **all degrees and even powers together**
+for \(A=2\) at one nonzero algebraic scale. The moment theorem retains
+its separate hypotheses.
+
+## Product phases on cubes
+
+[Section 10](../../../unpublished/elliptic-factorial-moments/main.tex)
+adjoins one independent generator per \(n\ge2,\ \lambda\in\overline{\mathbb Q}^\times\),
+the integral of \(\exp(\lambda\prod x_i)\) over the unit \(n\)-cube.
+It works over the field of all line and triangle values above even
+when relations within that field are unknown. Integration by parts
+reduces polynomial marks. The proof uses the logarithm as an auxiliary
+function to translate successive primitives, then removes it before
+arithmetic specialization.
+
+At \(\lambda=-1\) the square gives \(\gamma+E_1(1)\) by
+[DLMF 6.2.3–4](https://dlmf.nist.gov/6.2). This sum is transcendental
+even over the line and triangle field. Separating its two terms would
+require additional information. For comparison, [Fresán–Jossen,
+Chapter 12](https://javier.fresan.perso.math.cnrs.fr/expmot.pdf)
+discuss the square in Section 12.6 and derive joint independence of
+\(e^{-1},E_1(1),\gamma,2\pi i\) from the exponential period conjecture
+in Corollary 12.8.9 on p. 284. Since \(e\) is transcendental
+and the square is transcendental over the line field, this four-number
+test now reduces exactly to algebraic independence of \(\gamma,\pi\)
+over \(\overline{\mathbb Q}(e,B_2(-1))\). Indeed one recovers
+\(E_1(1)=B_2(-1)-\gamma\), and the base has transcendence degree two.
+The remaining independence does not follow from the cube calculation.
+
+## Mixed differences of noncompact integrals
+
+Let \(T_k(x)\) integrate \(e^{-x\prod t_i}\prod dt_i/t_i\) over
+\([1,\infty)^k\) and write \(D_a f(x)=f(ax)-f(x)\). For fixed real
+algebraic \(a>1\), the values \(D_a^{k+1}T_k(x)\) for all \(k\ge1\)
+and positive algebraic \(x\) are jointly independent over the line
+and triangle field. In [Section 10.1](../../../unpublished/elliptic-factorial-moments/main.tex)
+each difference cuts off one integration variable and the last
+cancels the denominators. With arbitrary ratios greater than one,
+linear relations between the expanded coefficient vectors generate
+the whole kernel over that field.
+
+For unmodified values at depths through \(N\) on a positive algebraic
+multiplicative group of rank \(\rho\), at most \(N+\rho\) deletions
+suffice for independence even after adjoining all deeper compact
+generators. The argument adapts [Yu, Sections 3–4](https://doi.org/10.5281/zenodo.24801598)
+from dyadic arguments and the algebraic exponential base. See also
+[Krisman, Proposition 6.1 and Theorem 6.2](https://hexagonmath.org/pdf/2612.00579v1)
+for the first level. This count cannot specify which values to delete.
+
 ## Further scope
 
-For \(d\ge10\) the exceptional coefficients remain to be tested.
-A zero of a necessary spectral resultant alone gives no relation.
-Combining several such groups at different parameter triples also
-requires further separation beyond the finite-list theorem.
+For \(d\ge10\) the possible exceptional coefficients outside these
+criteria remain to be tested. A zero of a necessary spectral resultant
+alone gives no relation. The joint theorem also leaves possible
+interference between same-degree triples with matching endpoint rates.
 
 The original [Kontsevich–Zagier conjecture and its
 exponential extension](https://www.ihes.fr/~maxim/TEXTS/Periods.pdf)

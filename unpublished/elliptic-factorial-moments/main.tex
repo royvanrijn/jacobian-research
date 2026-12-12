@@ -25,6 +25,9 @@
 We compute the exact dyadic valuation of the padded resultant of the two polynomial coordinates in the elliptic factorial recurrence of Long and Le Blanc. In particular the coordinates are coprime at every index. Separately, a Stokes reduction that retains the vertical edge proves transcendence at every nonzero algebraic scale for a family of elliptic triangle periods. Scaling the residue polynomial enlarges the dyadic range and removes the restriction on the cubic shape parameter at even transverse marker degree. These results remove the scale exceptions from eventual nonvanishing of the associated factorial moments in every dimension and degree of the family. We also obtain all-scale results for fixed monomial multiples in the ordinary family, for a family of Gamma moments, and for independent scales on several blocks. For the triangle family \(AY^2-X^3+3cX\) with real algebraic \(A>0\), \(c>1/4\) and nonzero algebraic scale, the marked periods jointly generate a polynomial ring in two variables per distinct triple over the algebra of compact polynomial exponential periods on the affine line.
 We also prove polynomial comparison and eventual nonvanishing for higher powers \(X-X^d/d+2Y^r\) with \(d\ge3\) and even \(2\le r\le d\).
 For one fixed degree, algebraic scale and real algebraic coefficient \(A>1\) of \(Y^r\), comparison holds simultaneously for all these powers through degree nine and outside a finite set of coefficients in each higher degree.
+At coefficient two and one fixed nonzero algebraic scale, this polynomial presentation holds jointly for all degrees and all admissible even powers.
+Product phases on unit cubes of dimension at least two give further independent generators over the line and triangle values.
+Finite differences of noncompact exponential integrals reduce to compact boxes and give explicit independent families.
 \end{abstract}
 
 \section{Introduction}
@@ -38,6 +41,10 @@ A separate proof works directly on the triangle and covers shapes for which the 
 The vertical edge also distinguishes the triangle from every compact polynomial exponential integral on the affine line. For \(q=AY^2-X^3+3cX\) with real algebraic \(A>0\) and \(c>1/4\), the two triangle integrals with marks \(1,X\) are jointly algebraically independent over the field of all such line values, simultaneously for distinct triples of shape parameters and nonzero algebraic scale. The commutator of two successive extensions translates the interior periods while fixing every line system. Together with the line theorem of Long and Le Blanc \cite{LLIII}, this gives all polynomial relations in the enlarged algebra.
 
 The same argument extends to \(X-X^d/d+AY^r\) with \(d\ge3\), even \(2\le r\le d\) and real algebraic \(A>1\). Splitting the even transverse marks into separate columns gives \((d-1)r/2\) independent periods per phase and scale. For example, \(d=5,r=4\) gives eight, despite the degenerate transverse critical point. A dyadic condition satisfied by \(A=2\) yields eventual nonvanishing of every fixed monomial multiple in the associated factorial families.
+
+To compare powers with the same vertical exponent, we use the simple summand of the slope detected by the constant mark. Its residue indices identify the power, and a valuation at two separates the endpoint from all slope critical values. A degree argument treats small powers even when the critical spectra meet. For \(A=2\) this gives a single polynomial presentation across all degrees at any fixed nonzero algebraic scale.
+
+Finally, product phases on cubes lead to a tower of successive primitives. A logarithmic translation acts on the tower by finite differences and separates each dimension while fixing the line and triangle systems.
 
 \section{The elliptic recurrence and its dyadic resultant}
 
@@ -1272,6 +1279,437 @@ would annihilate every coefficient, impossible for \(A>1\).
 This completes the criterion for \(r=2\).
 \end{proof}
 
+\section{Simultaneous comparison in unbounded degree}
+
+The exceptional set in Theorem~\ref{thm:slope-separation} can be
+avoided in every degree at \(A=2\). Two observations are useful.
+Only one simple summand of each selected slope is needed. Also,
+commutators for different degrees can be separated \emph{after}
+forming them, even if the adjacent extensions interfere.
+
+\begin{theorem}\label{thm:dyadic-slope}
+Fix \(d,A,\xi\) as in Theorem~\ref{thm:power-lines}. Suppose there
+is a place above two, normalized by \(v(2)=1\), with
+\[
+                       -1<v(A)\le1 .
+\]
+Then the full list of even powers in Theorem~\ref{thm:slope-separation}
+has the asserted polynomial presentation in every degree. More
+generally, suppose \(v(A)>-1\). It suffices that for every even
+\(r\le d\) which is not the largest power of its \(2\)-adic
+valuation in the list, at least one of
+\[
+                v(rA)<r-1,\qquad d\ge r(r+2)
+\]
+holds. In particular any fixed such \(A\) works in all sufficiently
+large degrees.
+\end{theorem}
+
+\begin{proof}
+Use the notation of Theorem~\ref{thm:slope-separation}. We may
+assume \(d\ge10\). Select every \(r\) except the largest for each
+valuation. Thus \(r\le d-4\), since two distinct even integers of
+equal valuation differ by at least four. The unselected list
+satisfies Theorem~\ref{thm:power-lines}.
+
+\emph{The summand seen by the constant mark.}
+By \cite[Theorems~2.4 and~3.2]{LLIII}, projections onto simple
+summands of \(G_r\) are constant and commute with both matrices.
+The triangular residue has simple spectrum. In a row eigenbasis
+ordered by polynomial degrees \(0,\ldots,d-2\), the projections
+are therefore diagonal with entries zero or one. Denote by \(J_r\)
+the projection retaining the first row and by \(H_r\) its simple
+summand. In this basis row zero of \(C_{g_r}\) has highest index
+\(r\), because the remainder of \(g_r\) modulo \(g_r'\) is
+\(g_r-Xg_r'/d\). Commutation forces \(J_r\) to retain that index
+as well. In particular \(\dim H_r\ge2\).
+
+We isolate \(\operatorname{Hom}(E_a,H_r)\) in place of
+\(\operatorname{Hom}(E_a,G_r)\). An isomorphism to a constituent
+of another shifted line block is constant, by including the
+shifts in the phases and extending by zero on complements.
+It must match the same residue indices, including index zero.
+The highest index in row zero of the constant matrix must agree,
+since the projection retaining zero retains every index occurring
+in that row. For \(g_i\) this highest index is \(i\) if
+\(i\le d-2\), and \(d-2\) otherwise by the centering computation
+in Theorem~\ref{thm:power-lines}. For \(p\) it is one.
+Thus only \(i=r\) is possible. Its other summands omit index zero,
+and at the other endpoint the trace on \(H_r\) changes since
+\(e_a\ne e_b\). The vertical endpoint spaces have rank one.
+
+Write \(|x|=2^{-v(x)}\) in the following valuation arguments.
+Every critical point \(x\) of any \(g_i\) satisfies \(|x|<2\).
+Indeed if \(|x|\ge2\), then
+\[
+ |x|^{d-1}=|iA|\,|x-1/2|^{i-1}<|x|^{d-1}
+\]
+since \(i\) is even. Hence every slope critical value has norm
+strictly below \(2^d/|d|=|e_a|\). For the transverse term this
+uses \(i\le d-1\) and \(|A|<2\), or \(i=d\) and \(|dA|<1\).
+The same strict bound holds for the critical values of \(p\).
+Consequently the spectral inclusion \eqref{eq:slope-spectrum}
+is impossible, even with the whole \(G_r\) in place of \(H_r\).
+This excludes every interior-from-slope block.
+
+The extension from \(E_a\) to \(H_r\) is nonsplit. The forcing
+retains coefficient \(1/(2d)\) in row zero, the residues exclude
+finite poles, and the spectral bound makes the shifted constant
+matrix invertible. This leaves the extension from \(H_r\) to
+each \(M_{r,s}\).
+
+\emph{Projection of the forcing.}
+Let \(f=-dg_r\), monic, and for a polynomial row \(R\) put
+\[
+ \lambda(R)=[X^{-1}]R f^{-1/d},
+ \qquad f^{-1/d}=X^{-1}(1+O(X^{-1})).
+\]
+If \(Rf=h f'+R_0\) with \(\deg R_0\le d-2\), formal integration
+by parts gives
+\[
+ \lambda(-h')=-\tfrac1d[X^{-1}]h(f'/f)f^{-1/d}
+              =-\lambda(R)/d.
+\]
+Thus \(\lambda\) reads the degree-zero coordinate in the residue
+eigenbasis normalized to start with \(1\). In particular
+\(\lambda(RJ_r)=\lambda(R)\).
+
+For \(R=2(1/2-X)^b(X/d+(1/2-X)/r)\), row zero of \(C_1\),
+this coordinate is nonzero. For even \(d\), use \(x=-X\).
+The coefficients of \(R(-x)\) are nonnegative with positive
+constant term. In
+\[
+ f(-x)^{-1/d}=\pm x^{-1}
+ (1-dA(x+1/2)^r/x^d+dx^{1-d})^{-1/d}
+\]
+the last term inside the parentheses cannot contribute, since
+\(\deg R=b+1\le r-1<d-1\). All contributing terms have one sign.
+For odd \(d\), put \(u=2X\). Up to a nonzero constant \(R\)
+becomes \((1-u)^b(1-(1-r/d)u)\), integral at the chosen place
+with constant term one. The monic polynomial
+\[
+ 2^d f(u/2)=u^d-d2^{d-1}u-dA2^{d-r}(u-1)^r
+\]
+reduces to \(u^d\). Its inverse \(d\)-th root reduces to
+\(u^{-1}\), by recursive extraction with \(d\) a unit.
+The required coefficient after normalization is therefore a unit.
+
+\emph{Disjoint critical values.}
+When \(v(rA)<r-1\), a critical point of \(g_r\) has
+\(1<|x|<2\) since \(|x^{d-1}-1|=|rA|2^{r-1}>1\).
+The norms of \(-x^d/d\) and \(A(x-1/2)^r\) have ratio
+\[
+                       |x|\,|r|/(2|d|).
+\]
+It cannot be one since \(|r|/|d|\) is an integral power of two.
+The first norm already exceeds both \(|x|\) and \(|\alpha|\).
+Thus \(C_{g_r},C_p\) have disjoint spectra. The first two row
+argument of Theorem~\ref{thm:slope-separation} applies with
+\(C_j J_r\) in place of \(C_j\), since the projected first forcing
+row is nonzero.
+
+\emph{Small powers without spectral separation.}
+Suppose \(d\ge r(r+2)\). A splitting on \(H_r\), extended by
+zero, satisfies the same equation with projected forcing.
+A positive polynomial degree \(m\) would intertwine the constant
+matrices at leading order. On any nonzero matching eigenblock,
+projection of the next equation would make \(m\) a difference of
+compressed residue eigenvalues minus \(s\). Both compressed spectra
+lie in \((-1,0)\) by \cite[Theorem~2.4]{LLIII}, so this is impossible.
+Hence the splitting has form \(T+K/z\), with \(C_pT=TC_{g_r}\).
+Rows \(0,1,2\) of \(C_2\) vanish by the degree bound \(j+b+1\).
+The same rows of \(K\) vanish by \(1-s\ge1/r>2/d\).
+Writing \(T_j\) for the polynomial in row \(j\), comparison at
+\(z^{-1}\) gives
+\[
+ T_j\big(D_{g_r}+(s+(j+1)/d)I\big)=(C_1 J_r)_j,
+                         \qquad j=0,1 .
+\]
+The right side has degree at most \(b+1+j\) since the projection
+preserves the degree filtration. Thus \(T_0\ne0\), and its degree
+\(h\) is at most \(b+1\) or equals \(ds\). Similarly \(T_1\)
+has degree at most \(b+2\) or exactly \(ds+1\).
+
+In fact \(h+r>b+2\). This is immediate unless \(b=r-2\).
+In that case \(J_r\) retains index \(r-1\) since row zero of
+\(C_{g_r}\) has nonzero coefficient there. Indeed the residue is
+diagonal through degree \(r\) by division, and the coefficient
+in \(g_r-Xg_r'/d\) is \(-Ar(1-(r-1)/d)/2\) for \(r>2\)
+and \((1-A)(1-1/d)\) for \(r=2\). The forcing thus retains
+its leading term of degree \(r-1\), giving \(h\ge r-1\).
+Now \(h+r\le ds+r\le d-2\). The constant equation says
+\(\alpha T_1=T_0(g_r-Xg_r'/d)\) without further reduction.
+So \(h+r=ds+1\), impossible if \(h=ds\), and also if
+\(h\le b+1\) since \(ds\ge(r+2)(b+1)>b+r\).
+
+\emph{The stated interval.}
+If \(v(A)\le1\), every even \(r\ge6\) satisfies \(v(rA)<r-1\),
+and \(r=2\) satisfies the small-power bound. The only case left
+is \(r=4,\ v(A)=1,\ 12\le d<24\), since selection requires
+another power of valuation two. Here critical points have
+\(|x|\le1\), and \(|A(x-1/2)^4|=8\). For \(v(d)\le2\)
+this exceeds \(|p(x)|,|\alpha|\). Otherwise \(d=16\).
+If \(g_4(x)=\alpha\zeta\) with \(\zeta^{15}=1\), multiplication
+by 16 and reduction gives \(x^{16}\equiv\zeta^{16}\) in the
+residue field. Thus \(x\equiv\zeta\), contradicting
+\(|x^{15}-1|=8|4A|=1\). Disjointness again suffices.
+
+The commutator argument of Theorem~\ref{thm:slope-separation}
+now applies to \(H_r\), since all complementary slope entries
+of the chosen isotypic component vanish. Finally, for fixed \(A\)
+only finitely many \(r\) can violate \(v(rA)<r-1\), and each
+eventually satisfies \(d\ge r(r+2)\).
+\end{proof}
+
+\begin{corollary}\label{cor:joint-degree-slope}
+Take finitely many distinct triples \((d,A,\xi)\) covered by
+Theorem~\ref{thm:slope-separation} or Theorem~\ref{thm:dyadic-slope},
+with all their even powers. For distinct triples of the same degree
+require the rate \(\xi e_a\) of each to differ from both endpoint
+rates of the other. Then the polynomial presentation holds jointly.
+In particular at \(A=2\) and a fixed nonzero algebraic scale one
+can take all degrees simultaneously.
+\end{corollary}
+
+\begin{proof}
+Work in the combined system. In any one triple the projections of
+\(W\) used in its slope proof still have the required nonvanishing:
+a zero projection would split the same two-level system over
+\(\C(z)\). The isotypic exclusions within that triple are unchanged,
+since rational intertwiners are tested over the same base. Thus for
+each selected power the commutators constructed there project onto
+all its \(M_{r,s}E_a\) entries while vanishing elsewhere in that
+triple. They may also act in other triples.
+
+The span of commutators is an invariant subspace of the direct
+sum of the endpoint-to-interior spaces, since conjugation factors
+through the diagonal group on this last superdiagonal. Its elements
+are realized by products of commutators and scaling one argument
+in \(W\). Each ambient summand is simple. Its dimension determines
+\(d\), and its constant trace divided by \(1-d\) gives the endpoint
+rate because \(C_p\) has trace zero. Therefore none of the desired
+types occurs in any other triple. Projecting the commutators to
+these isotypic components removes every other triple and preserves
+the desired entries. This translates all selected columns separately.
+The remaining powers in each triple have distinct \(2\)-adic
+valuations, so Theorem~\ref{thm:power-lines} handles them jointly.
+The functional independence, specialization and presentation then
+follow as before. Any relation in the infinite list uses a finite
+sublist.
+\end{proof}
+
+\section{Product phases on cubes}
+
+A different extension gives compact exponential periods in every
+dimension. For \(\lambda\in\K^\times\) put
+\[
+ B_n(\lambda)=\int_{[0,1]^n} e^{\lambda x_1\cdots x_n}
+                   \dd x_1\cdots\dd x_n .
+\]
+The square with \(\lambda=-1\) is the exponential-integral
+example of Fres\'an and Jossen \cite[Section~12.6]{FJ}. In fact
+\[
+ B_2(-1)=\int_0^1\frac{1-e^{-x}}x\dd x
+        =\gamma+E_1(1),\qquad E_1(1)=\int_1^\infty e^{-t}\frac{\dd t}t
+\]
+by \cite[6.2.1, 6.2.3--4]{DLMF}. The result concerns this sum.
+It does not separate Euler's constant from the improper integral.
+
+Yu \cite[Section~3]{Yu} states independence of the corresponding
+series values over the field of algebraic exponentials, and a
+deletion bound for dyadic logarithmic moments. See also Krisman
+\cite[Proposition~6.1 and Theorem~6.2]{Krisman} for the first level.
+Here we include the compact line and triangle periods in the base
+field and give a direct proof. We then pass to explicit differences
+of noncompact integrals.
+
+\begin{theorem}\label{thm:cube-periods}
+All \(B_n(\lambda)\), indexed by distinct pairs
+\(n\ge2,\ \lambda\in\K^\times\), are jointly algebraically
+independent over the field generated by \(K_{\rm line}\) and
+all triangle values of Theorems~\ref{thm:triangle-independence}
+and~\ref{thm:power-lines}. This base field requires no separation
+conditions between triangles. For polynomial marks on these cubes,
+linearity and integration by parts reduce every polynomial relation
+to relations in the base algebra.
+\end{theorem}
+
+\begin{proof}
+For a finite set of parameters take all levels through some \(k=N\)
+of the functions
+\[
+ F_{\lambda,k}(z)=\sum_{m\ge1}\frac{(\lambda z)^m}{m!\,m^k},
+ \quad k\ge1,\qquad F_{\lambda,0}=e^{\lambda z}-1 .
+\]
+They satisfy \(z F_{\lambda,k}'=F_{\lambda,k-1}\), and termwise
+integration gives \(F_{\lambda,k}(1)=\lambda B_{k+1}(\lambda)\).
+They are E-functions by the exponential bound on
+\(\operatorname{lcm}(1,\ldots,m)^N\) and the displayed system.
+
+\emph{The first primitives.}
+Take any finite line and triangle data as in the theorem.
+Adjoin the levels above, the exponentials \(e^{\lambda z}\), and
+the constant \(1\) to their systems. In a combined Picard--Vessiot
+field also include \(L=\log z\) on a local branch and
+\(I_\lambda=F_{\lambda,1}+L\). Thus
+\(I_\lambda'=e^{\lambda z}/z\), and we put \(I_0=L\).
+Use the two-level systems for these primitives, with first diagonal
+entry \(1\) and second entry \(e^{\lambda z}\), including
+\(\lambda=0\). As before the diagonal group is reductive, and
+its kernel \(U\) in the full group is unipotent. For \(g\in U\)
+write \(c_\lambda(g)=gI_\lambda-I_\lambda\in\C\).
+
+Each \(c_\lambda\) is nonzero. Otherwise the two-level system
+would factor through the reductive group and split, giving a
+rational solution of \(v'+\lambda v=1/z\), impossible by pole
+order at zero. Under conjugation the coordinates \(c_\lambda\)
+transform by the pairwise distinct characters of the equations
+\(y'=-\lambda y\), since a rational logarithmic derivative cannot
+be a nonzero constant.
+
+\emph{Keeping the base fixed.}
+None of these characters, even the trivial one, occurs in the
+adjacent Hom spaces of the line and triangle systems. For a line
+block forced by an endpoint the residue eigenvalues are strictly
+between \(-1\) and zero, so the lowest term of a rational
+intertwiner cannot have integral order. The same applies to the
+vertical edge forced by an endpoint. The vertical-to-interior
+spaces are simple of dimension at least two. Finally, occurrence
+in a slope-to-interior space would identify the slope, up to a
+constant exponential twist, with the simple interior of the same
+rank. The determinant and lowest Laurent coefficient tests in
+Theorem~\ref{thm:power-lines} would give both \((d-1)s\) and
+\(ds\) integral, impossible. For the cubic triangles of
+Theorem~\ref{thm:triangle-independence} use \(d=3,s=1/2\):
+the slope residues are \(-1/3,-2/3\) and the interior residues
+are these shifted by \(-1/2\).
+
+Project \(U\) simultaneously to the adjacent entries of the base
+systems and the \(c_\lambda\). This image is a vector subspace
+stable under the diagonal group. Complete reducibility and the
+exclusions just proved let us prescribe all \(c_\lambda\) with
+zero adjacent base entries. On the subgroup with these adjacent
+entries zero, project once more, now to the remaining
+endpoint-to-interior entries and the \(c_\lambda\). This is again
+an additive image with conjugation through the diagonal group,
+since the last superdiagonal commutes with the base unipotent
+matrices. The new base entries lie in simple representations of
+dimension at least two. Thus the same prescription is possible
+while fixing the entire base systems.
+
+\emph{Higher primitives.}
+Choose such an element \(h\) shifting \(L\) by one. For each
+nonzero parameter \(\lambda\) choose such a \(g\) fixing \(L\)
+with \(c_\lambda(g)=1\) and all other coordinates zero.
+For every parameter \(\mu\), differentiation gives
+\[
+ gF_{\mu,k}-F_{\mu,k}
+   =\sum_{j=1}^k a_{\mu,j}\frac{L^{k-j}}{(k-j)!},
+ \qquad a_{\mu,1}=\mathbf1_{\mu=\lambda}.
+\]
+The differences for \(h\) also are polynomials in \(L\), by the
+same induction. Replacing \(g\) by \(hgh^{-1}g^{-1}\) takes
+the forward difference of each displayed polynomial, since \(g\)
+fixes \(L\). After \(j-1\) such steps all levels below \(j\)
+are fixed and level \(j\) translates by the \(\lambda\)-th unit
+vector. Higher levels may change. These actions give algebraic
+independence over the base functions and \(L\): induct on the
+level, using arbitrary integer translations in each coordinate
+of the highest level of a putative relation. A polynomial
+vanishing on this entire translated integer lattice is zero.
+
+Discard the auxiliary \(L,I_\lambda\) before specialization.
+The base E-functions, including the chosen exponentials, and
+their enlargement by the \(F_{\lambda,k}\) have systems regular
+at \(1\). Applying \cite[Theorem~1.1]{B} to both preserves the
+difference of transcendence degrees. This proves the assertion
+over every finite base list and hence over the stated field.
+
+\emph{Marks.}
+Write \(P=\prod_i x_i\) and let \(J(a)\) have mark \(x^a\).
+Integrating the difference of the \(i,j\) divergences with
+components \(x_i x^a e^{\lambda P},x_j x^a e^{\lambda P}\)
+expresses \((a_i-a_j)J(a)\) as the difference of the two upper
+face integrals. For equal exponents \(m>0\), integrating
+\(\partial_{x_1}(x_1 P^{m-1}e^{\lambda P})\) gives
+\(mJ((m-1)\mathbf1)+\lambda J(m\mathbf1)\) on the left and
+one upper face on the right. The lower faces vanish. Induction
+on dimension and then on \(m\) reduces to the stated generators
+and line values. Algebraic independence forces each coefficient
+of a reduced relation to vanish in the base algebra.
+\end{proof}
+
+\subsection{Differences of noncompact periods}
+
+For \(x>0\) put \(T_0(x)=e^{-x}\) and for \(k\ge1\) set
+\[
+ T_k(x)=\int_{[1,\infty)^k}e^{-x\prod t_i}\prod_i\frac{\dd t_i}{t_i}
+       =\frac1{(k-1)!}\int_x^\infty e^{-u}
+               \big(\log(u/x)\big)^{k-1}\frac{\dd u}{u}.
+\]
+The second expression follows by summing the coordinates \(\log t_i\)
+and proves absolute convergence. In particular \(T_1=E_1\).
+Write \(D_a f(x)=f(ax)-f(x)\) and denote the base field of
+Theorem~\ref{thm:cube-periods} by \(K\).
+
+\begin{corollary}\label{cor:tail-differences}
+Fix a real algebraic \(a>1\). The numbers
+\[
+                D_a^{k+1}T_k(x)
+           \qquad(k\ge1,\ x>0\text{ algebraic})
+\]
+are jointly algebraically independent over \(K\).
+Allowing real algebraic ratios greater than one to vary between differences,
+all polynomial relations over \(K\) among such differences are
+generated by linear relations found by expanding the difference
+operators at each depth and collecting equal arguments.
+\end{corollary}
+
+\begin{proof}
+For algebraic \(a_1,\ldots,a_{k+1}>1\), absorb each of the first
+\(k\) dilations into a separate integration coordinate.
+Subtracting the original domain leaves a minus sign and the interval
+\([1,a_i]\). For the last difference integrate the derivative of
+the exponential in the scaling parameter. This cancels the denominators and gives
+\[
+ D_{a_1}\cdots D_{a_{k+1}}T_k(x)
+  =(-1)^{k+1}x
+       \int_{\prod_{i=1}^{k+1}[1,a_i]}e^{-x\prod t_i}\prod_i\dd t_i .
+\]
+Expand this box into boxes based at zero and scale to unit cubes.
+Since \(F_{-y,k}(1)=-yB_{k+1}(-y)\), the result is
+\((-1)^k D_{a_1}\cdots D_{a_{k+1}}[y\mapsto F_{-y,k}(1)](x)\).
+These are linear forms in independent generators by
+Theorem~\ref{thm:cube-periods}. Row reduction on each finite list
+proves the presentation. With one fixed ratio, a nonzero finite
+linear combination at depth \(k\) has a largest contributing
+argument \(x\). The term at \(a^{k+1}x\) cannot cancel. Distinct
+depths use disjoint generators.
+\end{proof}
+
+For instance \(E_1(4x)-2E_1(2x)+E_1(x)\) gives an explicit
+independent family. This conclusion about differences does not
+identify any individual \(T_k(x)\) as transcendental.
+
+There is also a bound for unmodified values. Take positive algebraic
+arguments in a group of multiplicative rank \(\rho\), at levels
+\(1\le k\le N\), and enlarge \(K\) by all \(F_{\lambda,j}(1)\)
+with \(j>N\). Over this enlarged field any finite list of \(m\)
+distinct pairs gives transcendence degree at least \(m-N-\rho\).
+Indeed \(C_0=1\) and \(C_k(x)=T_k(x)-(-1)^k F_{-x,k}(1)\)
+satisfy \(xC_k'=-C_{k-1}\), by the integral and series. Hence
+\[
+ C_k(x)=\sum_{j=0}^k C_{k-j}(1)\frac{(-\log x)^j}{j!}.
+\]
+Adjoining \(N\) constants and at most \(\rho\) independent
+logarithms therefore recovers the \(m\) independent compact values
+from the tails. A maximal algebraically independent subfamily
+omits at most \(N+\rho\) entries, even for an infinite list:
+any larger finite set of omissions would already be algebraic
+over a finite part of the subfamily and contradict the bound.
+This adapts the constant count of \cite[Sections~3--4]{Yu}.
+The differences above require no choice of omitted entries.
+
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
 exposition, proof review and verification code.
@@ -1281,6 +1719,13 @@ exposition, proof review and verification code.
 \bibitem[B]{B} F. Beukers, \emph{A refined version of the Siegel--Shidlovskii theorem},
 Annals of Mathematics \textbf{163} (2006), 369--379.
 \href{https://doi.org/10.4007/annals.2006.163.369}{doi:10.4007/annals.2006.163.369}.
+\bibitem[DLMF]{DLMF} NIST, \emph{Digital Library of Mathematical Functions},
+\href{https://dlmf.nist.gov/6.2}{Section~6.2}.
+\bibitem[FJ]{FJ} J. Fres\'an and P. Jossen,
+\href{https://javier.fresan.perso.math.cnrs.fr/expmot.pdf}{\emph{Exponential motives}},
+preliminary manuscript, Chapter~12.
+\bibitem[K]{Krisman} S. Krisman, \emph{Constant elimination and the transcendence of spectra},
+\href{https://hexagonmath.org/pdf/2612.00579v1}{Hexagon 2612.00579v1} (2026).
 \bibitem[LL]{LL} C. D. Long and A.-A. Le Blanc,
 \emph{Exponential Periods and Factorial Moments}, December 2026,
 \href{https://hexagonmath.org/pdf/2612.00058v3}{Hexagon 2612.00058v3}.
@@ -1295,5 +1740,8 @@ Annals of Mathematics \textbf{163} (2006), 369--379.
 \bibitem[S]{Singer} M. F. Singer, \emph{Introduction to the Galois Theory of Linear Differential Equations},
 \href{https://singer.math.ncsu.edu/papers/LMSlectures.pdf}{London Mathematical Society lecture notes}.
 
+\bibitem[Y]{Yu} Y. Yu, \emph{The Euler--Gompertz transcendence problem (OEIS A073003):
+algebraic independence of dyadic shifts and logarithmic moments},
+\href{https://doi.org/10.5281/zenodo.24801598}{Zenodo 24801598} (2026).
 \end{thebibliography}
 \end{document}

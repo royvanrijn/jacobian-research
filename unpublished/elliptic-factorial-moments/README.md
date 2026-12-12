@@ -27,6 +27,28 @@ and outside a finite set of \(A\) in each higher degree. The marked nonvanishing
 \(d-r+v(rA)>1\) at some normalized place over two, always true for
 \(A=2\). The extension includes degenerate transverse critical points.
 
+Section 9 removes the coefficient exceptions for \(-1<v(A)\le1\)
+at a normalized place over two. If \(v(A)>-1\), it also gives a
+sufficient degree bound for each fixed coefficient. Different degrees
+can be combined freely within the theorems. For distinct triples
+of equal degree the left endpoint rate of each must differ from
+both endpoint rates of the others. In particular at \(A=2\) and
+one nonzero algebraic scale the presentation covers all degrees
+and powers jointly. This concerns compact triangles and line periods.
+
+Section 10 adjoins the unit-cube integrals with phase
+\(\lambda x_1\cdots x_n\) for every \(n\ge2\) and nonzero algebraic
+\(\lambda\). They are jointly independent over the field of all the
+line and triangle values in the paper. Polynomial marks reduce to these
+generators and faces. The square at \(-1\) gives the sum of Euler's
+constant and the exponential integral at one.
+
+Section 10.1 reduces mixed multiplicative differences of noncompact
+integrals to compact boxes. For example, the values
+\(E_1(4x)-2E_1(2x)+E_1(x)\) at distinct positive algebraic \(x\)
+are independent over the same base. The bound for unmodified values
+allows exceptions.
+
 Build the PDF from this directory with TeX Live 2023/Debian and latexmk 4.83.
 
 ~~~sh
