@@ -368784,7 +368784,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "961d0e6a9582be5a0555bbad179785462e9884002d3ef9b4c063b71796c467a2",
+            "sha256": "1175ae014e5c0f70d802f3bb69e34cc4cd7441307fc88a61f3ce864fa958a115",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -369421,11 +369421,16 @@
             "path": "plurality-stability/THREE_CELL_BINARY_RETURN_SPLIT.md",
             "sha256": "addecaf08aaf011ea3b3b7fcec67e5860bbb6881ada0984bfc17c195a6e9f964",
             "locator": "BR1–BR5, the two strips, the conditional overlap charge and the three balanced binary comparisons"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_MOVING_BINARY_COMPARISON.md",
+            "sha256": "9ccfba85819b7c4ff90da66171fc11009b9cac7b117bcbe86201acd9fc59c8ce",
+            "locator": "SW1–SW3, matching the signed masses swept by translating the three rays. SW4–SW10, opposite-sector centroid estimate, exterior absorption and the BR6 application"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.899). Use BR5 to pay the conditional overlap charge and mixed interaction together from the binary deficits and two strips in one frame. BR6 rules out holding back a uniform fraction of the binary deficits for arbitrary assignments up to one. Automatic geometric entry is another sufficient route."
+        "next_action": "Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.899). Use SW1 to move the reference with the junction and SW10 to control the exterior. Bound the signed remainder SW9 for core and off-cone changes in at least one swept-mass frame. The BR5 doubled-angle comparison is an alternative."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -374874,7 +374879,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "961d0e6a9582be5a0555bbad179785462e9884002d3ef9b4c063b71796c467a2",
+            "sha256": "1175ae014e5c0f70d802f3bb69e34cc4cd7441307fc88a61f3ce864fa958a115",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -375511,9 +375516,14 @@
             "path": "plurality-stability/THREE_CELL_BINARY_RETURN_SPLIT.md",
             "sha256": "addecaf08aaf011ea3b3b7fcec67e5860bbb6881ada0984bfc17c195a6e9f964",
             "locator": "BR1–BR5, the two strips, the conditional overlap charge and the three balanced binary comparisons"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_MOVING_BINARY_COMPARISON.md",
+            "sha256": "9ccfba85819b7c4ff90da66171fc11009b9cac7b117bcbe86201acd9fc59c8ce",
+            "locator": "SW1–SW3, matching the signed masses swept by translating the three rays. SW4–SW10, opposite-sector centroid estimate, exterior absorption and the BR6 application"
           }
         ],
-        "next_action": "Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.899). Use BR5 to pay the conditional overlap charge and mixed interaction together from the binary deficits and two strips in one frame. BR6 rules out holding back a uniform fraction of the binary deficits for arbitrary assignments up to one. Automatic geometric entry is another sufficient route."
+        "next_action": "Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.899). Use SW1 to move the reference with the junction and SW10 to control the exterior. Bound the signed remainder SW9 for core and off-cone changes in at least one swept-mass frame. The BR5 doubled-angle comparison is an alternative."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -393394,6 +393404,52 @@
         "origin": "internal",
         "dependency_coverage": "partial",
         "assessment": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_binary_return_split.py for BR2 or add --pilot for numerical illustrations. The exact enumeration only checks the overlap rule."
+      },
+      {
+        "id": "PIS-THREE-CELL-SWEPT-MASS-COMPARISON",
+        "kind": "claim",
+        "title": "Moving the three binary comparisons by matching swept masses",
+        "scope": "At every positive correlation below one, every apex admits a rotation matching the three signed transfer masses to the masses swept by translating the rays. The binary threshold gains pay the loss in translating the regular reference partition. In SW3 the reserve Q is strictly positive at a nonzero apex, with Q>=.027 sqrt(1-r^2)|p|^2 for |p|<=1/2. The signed interaction still has to be controlled.",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_MOVING_BINARY_COMPARISON.md",
+            "sha256": "9ccfba85819b7c4ff90da66171fc11009b9cac7b117bcbe86201acd9fc59c8ce",
+            "locator": "SW1–SW3, matching the signed masses swept by translating the three rays"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_moving_binary_comparison.py",
+            "sha256": "bd33fd6ee64afd8597abba89d6979cdd6cb287a357519001dbe0f0e162a1b5b0",
+            "locator": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_moving_binary_comparison.py for directed scalar checks. Optional --pilot is a numerical identity check only."
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_moving_binary_comparison.py for directed scalar checks. Optional --pilot is a numerical identity check only."
+      },
+      {
+        "id": "PIS-THREE-CELL-MOVING-BINARY-EXTERIOR",
+        "kind": "claim",
+        "title": "Absorbing unrestricted incident-label changes in the three outgoing cones",
+        "scope": "For .899<=r<1, h=sqrt(1-r^2), every balanced planar assignment in an SW1 frame with |p|<=1/2 satisfies SW10. The outgoing parts s>=15h, |u|<=s/2 can be absorbed without a graph assumption. For changes confined to the h disk or the respective forward cones, inner weighted area at most h^2|p|^2/500 gives strict comparison unless A=T. This accommodates the BR6 displacement for sufficiently small displacement and noise. The residual SW9 for arbitrary maximizers is open.",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_MOVING_BINARY_COMPARISON.md",
+            "sha256": "9ccfba85819b7c4ff90da66171fc11009b9cac7b117bcbe86201acd9fc59c8ce",
+            "locator": "SW4–SW10, opposite-sector centroid estimate, exterior absorption and the BR6 application"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_moving_binary_comparison.py",
+            "sha256": "bd33fd6ee64afd8597abba89d6979cdd6cb287a357519001dbe0f0e162a1b5b0",
+            "locator": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_moving_binary_comparison.py for directed scalar checks. Optional --pilot is a numerical identity check only."
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_moving_binary_comparison.py for directed scalar checks. Optional --pilot is a numerical identity check only."
       }
     ],
     "implications": [
@@ -621673,6 +621729,37 @@
           "path": "plurality-stability/THREE_CELL_BINARY_RETURN_SPLIT.md",
           "sha256": "addecaf08aaf011ea3b3b7fcec67e5860bbb6881ada0984bfc17c195a6e9f964",
           "locator": "BR6, a moving apex with a first-order cost for the separate binary descriptions"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-SWEPT-MASS-COMPARISON",
+        "premises": [
+          "EXT-PIS-BORELL-TWO-SET-GAUSSIAN-COMPARISON"
+        ],
+        "conclusion": "PIS-THREE-CELL-SWEPT-MASS-COMPARISON",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_MOVING_BINARY_COMPARISON.md",
+          "sha256": "9ccfba85819b7c4ff90da66171fc11009b9cac7b117bcbe86201acd9fc59c8ce",
+          "locator": "SW1–SW3, matching the signed masses swept by translating the three rays"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-MOVING-BINARY-EXTERIOR",
+        "premises": [
+          "PIS-THREE-CELL-SWEPT-MASS-COMPARISON",
+          "PIS-THREE-CELL-TWO-CORRELATION-BORELL-REVEAL",
+          "PIS-THREE-CELL-BINARY-RETURN-CAP-OBSTRUCTION",
+          "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO"
+        ],
+        "conclusion": "PIS-THREE-CELL-MOVING-BINARY-EXTERIOR",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_MOVING_BINARY_COMPARISON.md",
+          "sha256": "9ccfba85819b7c4ff90da66171fc11009b9cac7b117bcbe86201acd9fc59c8ce",
+          "locator": "SW4–SW10, opposite-sector centroid estimate, exterior absorption and the BR6 application"
         },
         "dependency_coverage": "partial"
       }
@@ -999611,7 +999698,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "961d0e6a9582be5a0555bbad179785462e9884002d3ef9b4c063b71796c467a2",
+          "sha256": "1175ae014e5c0f70d802f3bb69e34cc4cd7441307fc88a61f3ce864fa958a115",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -999724,7 +999811,9 @@
             "PIS-THREE-CELL-DISPLACEMENT-SIGN-OBSTRUCTION",
             "PIS-THREE-CELL-RETURN-COMPARISON",
             "PIS-THREE-CELL-BINARY-RETURN-CAP-OBSTRUCTION",
-            "PIS-THREE-CELL-BINARY-RETURN-SPLIT"
+            "PIS-THREE-CELL-BINARY-RETURN-SPLIT",
+            "PIS-THREE-CELL-SWEPT-MASS-COMPARISON",
+            "PIS-THREE-CELL-MOVING-BINARY-EXTERIOR"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1005100,6 +1005189,39 @@
           "gaps": [],
           "statements": [],
           "explanation": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_binary_return_split.py for BR2 or add --pilot for numerical illustrations. The exact enumeration only checks the overlap rule."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_MOVING_BINARY_COMPARISON.md",
+          "sha256": "9ccfba85819b7c4ff90da66171fc11009b9cac7b117bcbe86201acd9fc59c8ce",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-SWEPT-MASS-COMPARISON",
+            "PIS-THREE-CELL-MOVING-BINARY-EXTERIOR"
+          ],
+          "dependencies": [
+            "EXT-PIS-BORELL-TWO-SET-GAUSSIAN-COMPARISON",
+            "PIS-THREE-CELL-TWO-CORRELATION-BORELL-REVEAL",
+            "PIS-THREE-CELL-BINARY-RETURN-CAP-OBSTRUCTION",
+            "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [],
+          "explanation": "SW1–SW3, matching the signed masses swept by translating the three rays. SW4–SW10, opposite-sector centroid estimate, exterior absorption and the BR6 application"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_moving_binary_comparison.py",
+          "sha256": "bd33fd6ee64afd8597abba89d6979cdd6cb287a357519001dbe0f0e162a1b5b0",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SWEPT-MASS-COMPARISON",
+            "PIS-THREE-CELL-MOVING-BINARY-EXTERIOR"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_moving_binary_comparison.py for directed scalar checks. Optional --pilot is a numerical identity check only."
         }
       ]
     },

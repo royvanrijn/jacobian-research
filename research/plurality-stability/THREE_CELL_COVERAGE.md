@@ -163,6 +163,19 @@ A shifted junction precludes reserving a fixed positive fraction
 of the binary deficits uniformly as the correlation tends to one
 for arbitrary partitions in these frames.
 
+The [moving binary comparison SW1–SW10](THREE_CELL_MOVING_BINARY_COMPARISON.md)
+pays for translating the common reference by matching swept masses
+in one rotation. On \([.899,1)\) it absorbs all interactions
+internal to the outgoing cones \(s\ge15h,\ |u|\le s/2\),
+\(h=\sqrt{1-r^2}\), on the respective incident label pairs.
+The transfers there may be fragmented. Under (SW1) and
+\(|p|\le1/2\), the stated inner weighted area condition with
+confinement gives strict comparison, including the moving
+junction example of (BR6) at sufficiently small noise.
+Without confinement, (SW9) retains every term involving
+the remaining changes. Automatic control of this signed
+remainder for arbitrary worst witnesses is open.
+
 ## The .920 checkpoint
 
 Dimension reduction applies to the actual maximizers. Use the same
