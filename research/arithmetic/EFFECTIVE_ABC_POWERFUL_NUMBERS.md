@@ -34,7 +34,7 @@ For width three in [Erdős #137](ERDOS_137_UNIFORM_SMALL_COEFFICIENT_COUNTS.md),
 
 ## Erdős #137 with growing width
 
-The closest precedent is [Granville, *On the scarcity of powerful binomial coefficients*](sources/granville-powerful-binomial-coefficients-1999.pdf), §3, Proposition 3 and (3), which extracts a three-term window and applies (2). Theorem 1 treats the binomial coefficient with \(3\le k\le M/2\), where \(M\) is the last entry. To transfer a simple prime from \(\binom{M}{k}\) directly to the unnormalized product it must exceed \(k\). Corollary 4(ii) supplies such a prime for all sufficiently large widths, since the product of the simple primes at least \(k\) grows exponentially with \(k\). The argument below quantifies the small-width part for the unnormalized product itself and uses Tao’s width bound for the other part.
+The closest precedent is [Granville, *On the scarcity of powerful binomial coefficients*](sources/granville-powerful-binomial-coefficients-1999.pdf), §3, Proposition 3 and (3), which extracts a three-term window and applies (2). Theorem 1 treats the binomial coefficient with \(3\le k\le M/2\), where \(M\) is the last entry. To transfer a simple prime from \(\binom{M}{k}\) directly to the unnormalized product it must exceed \(k\). Corollary 4(ii) supplies such a prime for all sufficiently large widths, since the product of the simple primes at least \(k\) grows exponentially with \(k\). The argument below quantifies the small-width part for the unnormalized product itself and gives two ways to cover the other widths.
 
 Write the block as \(n+1,\dots,n+k\), \(n\ge0\), \(k\ge3\), and assume its product is powerful. For each member \(m=f_m q_m\), let \(f_m\) be the product of the primes with valuation exactly one in \(m\). Then \(q_m\) is powerful and \(f_m\) has support on \(p<k\), since a prime \(p\ge k\) can occur in at most one member. The product over the block satisfies
 \[
@@ -54,7 +54,99 @@ If \(k\le n^{1/4}\), use \(k\le t^{1/4}\) and \(\delta=1/32\) in (1). When \(t^2
  n\le \max\{2^{350},\lfloor\sqrt{B_{33}}\rfloor\}.                         \tag{3}
 \]
 
-[Tao, arXiv:2603.27990v3, Lemma 3.1](https://arxiv.org/html/2603.27990v3#S3) states \(k<n\) for any powerful block and \(k\le \exp((\log n)^{2/3+o(1)})\) as \(n\to\infty\). Thus there is \(N_0\) such that every candidate with \(n>N_0\) is covered by (3). Assuming (1) and this width input, there are only finitely many pairs \((n,k)\). An explicit all-width search requires a numerical \(N_0\), or a numerical exclusion for the complementary widths from another source, followed by a certificate covering the remaining pairs. The small-width threshold (3) uses only (1) and the displayed elementary estimates.
+[Tao, arXiv:2603.27990v3, Lemma 3.1](https://arxiv.org/html/2603.27990v3#S3) states \(k<n\) for any powerful block and \(k\le \exp((\log n)^{2/3+o(1)})\) as \(n\to\infty\). Thus there is \(N_0\) such that every candidate with \(n>N_0\) is covered by (3). Assuming (1) and this width input, there are only finitely many pairs \((n,k)\). That route to an explicit all-width search requires a numerical \(N_0\), or a numerical exclusion for the complementary widths from another source, followed by a certificate covering the remaining pairs. The small-width threshold (3) uses only (1) and the displayed elementary estimates.
+
+## Five entries and one square target
+
+For \(M=n+k\), let \(S_k(n)\) count the primes occurring exactly once in the product of \(n+1,\ldots,M\). Call an integer \(u\ge2\) exceptional if
+\[
+  \operatorname{rad}((u-1)u(u+1))<u^{48/25}.                       \tag{4}
+\]
+The following implication is elementary and uses no \(abc\) hypothesis.
+
+**Five-entry test.** Suppose \(M\ge 2^{10^6}\) and \(10^4\le k\le\sqrt M\). Split the block from the left into \(\lfloor k/5\rfloor\) disjoint groups of five, ignoring the final remainder. Then
+\[
+ S_k(n)<k/2000\quad\Longrightarrow\quad
+ \#\{t\text{ a group center}:u(t)=(t^3-3t)/2\text{ is exceptional}\}>k/1000 .
+ \tag{5}
+\]
+Thus a sparse supply of simple primes forces many violations of one radical estimate at cubic arguments. The map \(u(t)\) is strictly increasing here. It is integral by parity, and
+\[
+ 2(u-1)=(t+1)^2(t-2),\qquad 2(u+1)=(t-1)^2(t+2).
+\]
+In particular the radical in (4) divides the product of \(t^2-3\) and the five entries, since every prime in \(u(u^2-1)\) occurs in \(8u(u^2-1)\). This cubic substitution is the third Chebyshev polynomial evaluated at \(t/2\).
+
+Let \(f_m\) again be the product of primes of valuation one in \(m\), now without assuming the whole block powerful. Put \(F_t=\prod_{i=-2}^2 f_{t+i}\). The radical in (4) is at most
+\[
+ (t^2-3)\left(F_t\,t(t^2-1)(t^2-4)\right)^{1/2}<t^{9/2}\sqrt{F_t}.
+\]
+For a nonexceptional image, \(u\ge t^3/4\) gives
+\[
+ F_t>2^{-8}t^{63/25}
+      >2^{-11} M^{63/25},                                      \tag{6}
+\]
+using \(t>M/2\). The upper bound on the product of the \(f_m\) from the three-entry argument applies to the primes \(\le k\) in any block. Each prime \(>k\) contributing to an \(f_m\) occurs just once in the entire block. Hence
+\[
+ \prod_m f_m\le(2^8 k)^k M^{S_k(n)} .
+\]
+If at most \(k/1000\) centers have exceptional images, at least \(0.1989k\) centers satisfy (6), because \(\lfloor k/5\rfloor\ge k/5-1\). Comparing the two products and taking logarithms to base \(M\) yields
+\[
+ \frac{S_k(n)}k
+ \ge 0.1989\cdot\frac{63}{25}-\frac12-\frac{11/5+8}{10^6}
+ >\frac1{2000}.
+\]
+This proves (5). In particular, if its conclusion holds, two such centers differ by \(5j\) for some \(1\le j\le 400\). Otherwise more than \(k/1000\) centers with successive distances above \(2000\) would span more than \(k\) positions. Eventual separation for these finitely many shifts would suffice in this range even if infinitely many individual exceptional images survived.
+
+## The complementary range and the exact minimum
+
+Write \(D(x)=\pi(x)-\pi(x/2)\). The following explicit comparison uses [Dusart, Theorem 6.9, (6.5)](sources/dusart-primes-1002.0442v1.pdf), which gives
+\[
+ x/\log x\le\pi(x)\le(1+1.2762/\log x)x/\log x\qquad(x\ge599).
+\]
+All logarithms in this comparison are natural. Suppose \(\log k\ge10^4\). For \(x\ge k\) this gives
+\[
+ .49x/\log x<D(x)<.51x/\log x.                                 \tag{7}
+\]
+Indeed \(1+1.2762/\log(x/2)<1.001\) and \(\log x/\log(x/2)<1.001\). For \(x\ge3k/2\), monotonicity of \(x/\log x\) now gives \(D(x)>D(k)\).
+
+For \(M\le k^2\) the following cases cover every offset.
+
+* If \(0\le n\le k/2\), primes \(\le k/2\) occur at least twice and primes \(>k/2\) have the same valuations as in \(M!\). Hence \(S_k(n)=D(M)\).
+* If \(k/2<n\le k\), each prime in \((M/2,M]\) occurs once, so \(S_k(n)\ge D(M)>D(k)\).
+* If \(2k<M\le64k\), every prime in \((n,M]\) occurs once. With \(L=\log k\), the displayed bounds for \(\pi\) give
+  \[
+  \pi(M)-\pi(n)\ge \frac M{L+5}-(1+2/L)\frac{M-k}{L}
+  \ge (1-448/L)\frac{k}{L}>D(k).
+  \]
+* If \(64k<M\le k^2\), then \(\binom Mk\ge(M/k)^k\ge64^k\). For each prime \(p\) its valuation in the binomial coefficient is a sum of floor differences, each zero or one, over \(p^j\le M\). Its entire prime power is thus at most \(M\). Primes \(p\le k\) contribute at most \(M^{\pi(k)}\). Each remaining prime exceeds \(\sqrt M\), occurs once and survives multiplication by \(k!\). Consequently
+  \[
+  S_k(n)\ge k\log(64)/\log M-\pi(k)>.9k/L>D(k).
+  \]
+
+In particular every block with \(M\ge2^{10^6}\) and \(M\le k^2\) has a simple prime, since then \(\log k\ge10^4\).
+
+For any integer \(K\) with \(\log K\ge10^4\), suppose (5) has at most \(k/1000\) exceptional images whenever \(k\ge K\) and \(M\ge k^2\), with \(K^2\ge 2^{10^6}\). Then \(S_k(n)\ge k/2000>D(k)\) in this last range. With the complementary comparison this proves, for every \(k\ge K\),
+\[
+ \min_{n\ge0} S_k(n)=\min_{k\le x\le3k/2}D(x)=\min_{x\ge k} D(x)=\pi_R(k).
+ \tag{8}
+\]
+Here \(\pi_R(k)\) counts the indices \(i\ge1\) whose Ramanujan prime, the least positive integer \(r\) with \(D(x)\ge i\) for all real \(x\ge r\), is at most \(k\). The function \(D\) is constant between successive integers including the left endpoint. This proves both the attainment via \(n\le k/2\) and the last equality. The comparison and (5) also prove (8) under eventual separation of the exceptional images for the 400 shifts above, for all sufficiently large \(k\).
+
+[Venkat, Theorem 1.1 and §2](sources/venkat-ramanujan-primes-2611.00598v1.pdf) gives the eventual identity under ordinary \(abc\), using Granville’s uniform binomial bound in Lemma 2.2. The localization of the minimum here follows that argument. The five-entry test replaces the large-offset input with a local sparsity condition on a single cubic sequence and permits a numerical onset from a single exponent in (1).
+
+## Explicit consequences for all widths
+
+Let \(T\ge 2^{10^6}\) be an integer such that (4) fails for every \(u>T\). Then
+\[
+ \boxed{\quad S_k(n)=0,\ k\ge3\quad\Longrightarrow\quad M=n+k\le 2T.\quad} \tag{9}
+\]
+Indeed if \(M>2T\), the complementary comparison handles \(M\le k^2\). For \(M>k^2\) and \(k\ge10^4\), every group center \(t>M/2>T\) has \(u(t)>T\), contradicting (5). For \(3\le k<10^4\), suppose the block is powerful and take the last three entries with center \(v=M-1\). Each \(f_m\) divides \(k!\) and is less than \(2^{140000}\), since \(k<2^{14}\). Thus
+\[
+ \operatorname{rad}((v-1)v(v+1))<2^{210000}v^{3/2}<v^{48/25},
+\]
+contradicting \(v>T\). Also (8) holds for every \(k\ge\lfloor\sqrt{2T}\rfloor+1\).
+
+The qualitative strict-radical finiteness goal at \(\lambda=24/25\) alone implies the existence of such a \(T\), by (2). For an explicit value, (1) at \(\delta=1/24\) suffices on sums \(1+(u^2-1)=u^2\) alone. Any exceptional \(u\) has \(u^2\le B_{25}\), so take \(T=\lfloor\sqrt{B_{25}}\rfloor\). This removes the need to quantify Tao’s asymptotic width bound in the all-width decision. A negative answer to #137 would still need to exclude every surviving pair with \(3\le k\le M\le 2T\) or use another argument. The tower in (1) puts a direct exhaustive computation far beyond reach.
 
 ## Erdős #365 and the Pell periods
 

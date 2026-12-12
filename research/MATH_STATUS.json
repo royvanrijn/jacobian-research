@@ -120103,10 +120103,10 @@
           "dependency_coverage": "partial"
         },
         {
-          "id": "ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS",
-          "title": "All-width finiteness in Erdős #137 from effective abc and Tao's width bound",
-          "state": "partial",
-          "scope": "With the explicit abc input and Tao Lemma 3.1, there are only finitely many pairs (n,k), n>=0 and k>=3, giving a powerful product n+1 through n+k. The start bound is max(N_0,2^350,floor(sqrt(B_33))) where N_0 is a threshold for k<=n^(1/4). A numerical N_0 and an exhaustive certificate remain to be supplied.",
+          "id": "ARITH-ERDOS137-COMPLEMENTARY-WIDTH-LOCALIZATION",
+          "title": "Localization of the minimum up to the square of the width",
+          "state": "proved",
+          "scope": "For log k>=10000 and M=n+k<=k^2, S_k(n)=D(M) for 0<=n<=k/2 and S_k(n)>D(k) for n>k/2, where D(x)=pi(x)-pi(x/2). For x>=3k/2 one has D(x)>D(k), and .49x/log x<D(x)<.51x/log x for x>=k.",
           "canonical_source": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
           "checker": null,
           "artifact_hash": null,
@@ -120116,7 +120116,92 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Written deduction with the announced maximum-form abc bound explicit as an open source audit.",
+          "verification_note": "Internal written argument using the cited prime-count bounds.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS137-RAMANUJAN-MINIMUM-TRANSFER",
+          "title": "Local sparsity of exceptional cubic images gives the Ramanujan minimum",
+          "state": "proved",
+          "scope": "If log K>=10000, K^2>=2^1000000 and for each k>=K, M=n+k>=k^2 at most k/1000 disjoint five-entry centers have exceptional cubic images, then for every k>=K the minimum over n>=0 of S_k(n) equals pi_R(k).",
+          "canonical_source": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument using the cited prime-count bounds.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS137-EVENTUAL-RAMANUJAN-MINIMUM",
+          "title": "Eventual exact minimum of exponent-one primes in Erdős #137",
+          "state": "partial",
+          "scope": "For all sufficiently large k the minimum over n>=0 of the number of primes occurring exactly once in the product of n+1 through n+k equals the number of Ramanujan primes <=k. Eventual separation for the specified 400 shifts suffices.",
+          "canonical_source": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written implication. The radical input remains an explicit open premise.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS137-EXPLICIT-ALL-WIDTH-CUTOFF",
+          "title": "Explicit cutoff for every width in Erdős #137",
+          "state": "partial",
+          "scope": "Every powerful block n+1 through M=n+k with n>=0 and k>=3 satisfies M<=2T, T=floor(sqrt(B_25)), B_25=tow_6(25*10^15). Uses the announced abc maximum bound only on 1+(u^2-1)=u^2 at delta=1/24.",
+          "canonical_source": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written implication. The radical input remains an explicit open premise.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS137-EXPLICIT-RAMANUJAN-MINIMUM",
+          "title": "Explicit onset of the Ramanujan minimum in Erdős #137",
+          "state": "partial",
+          "scope": "For every k>=floor(sqrt(2T))+1 with T=floor(sqrt(B_25)), min over n>=0 of S_k(n) equals pi_R(k). Uses the announced abc maximum bound on the same square-target family.",
+          "canonical_source": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written implication. The radical input remains an explicit open premise.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS",
+          "title": "Finiteness of powerful consecutive products across all widths in Erdős #137",
+          "state": "partial",
+          "scope": "Only finitely many integer pairs n>=0, k>=3 give a powerful product n+1 through n+k. Sufficient inputs include the eventual square-target radical bound and Dusart, or effective abc and Tao's width lemma.",
+          "canonical_source": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Alternative written reductions. The explicit all-width cutoff uses a single specialization of the announced abc bound.",
           "dependency_coverage": "partial"
         },
         {
@@ -130177,7 +130262,19 @@
         {
           "node": "GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE",
           "kind": "mathematical",
-          "question": "Does any width k>=3 give a powerful consecutive product? The conditional all-width finiteness argument still needs a numerical large-width threshold and a complete finite exclusion or a witness.",
+          "question": "Does any width k>=3 give a powerful consecutive product? Under the announced effective abc bound it suffices to decide the explicit finite range M=n+k<=2 floor(sqrt(B_25)).",
+          "source": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md"
+        },
+        {
+          "node": "GAP-ARITH-ERDOS137-SQUARE-TARGET-RADICAL",
+          "kind": "mathematical",
+          "question": "Prove rad((u-1)u(u+1))>=u^(48/25) for all sufficiently large integers u.",
+          "source": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md"
+        },
+        {
+          "node": "GAP-ARITH-ERDOS137-CUBIC-EXCEPTION-SEPARATION",
+          "kind": "mathematical",
+          "question": "For each j=1,...,400 exclude all sufficiently large integers t for which both u(t) and u(t+5j), u(x)=(x^3-3x)/2, satisfy (4) in the five-entry test.",
           "source": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md"
         }
       ],
@@ -130358,7 +130455,8 @@
         "Y1–Y5 of POLYNOMIAL_TWO_CYCLE_PAIR_COMPONENTS.md close every admissible k2,s1,p4 first deficit under full and fixed-order pure braids. Arbitrary two-cycle pairs normalize by three support-mismatch escapes and star reattachments exchanging internal/leaf roles; exactly one primitiveS_N component occurs, plus one quadratic component only when both pairs repeat. The3+1 split follows from the even-tail component criterion. All groups/blocks/decks and separate exact counts are explicit. Z1-Z5 now close all k2 first deficits; k>=3, deeper and zero-simple cases remain in the goal.",
         "Z1–Z5 of POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md classify every positive first deficit withk2, all cycle counts, under full and fixed-order pure braids. Hubs and outside buffers reduce the heavy forest to three edges; leaf transfers select the canonical path; a pure component-rotation loop corrects the refinement ambiguity of labeled one-heavy cabling. Allp>=5 have oneS_N component. The only extra component is Y'sp4 repeated-pair quadratic lift. Groups, blocks, decks and separate exact sizes are explicit. First-deficit k>=3, deeper and zero-simple cases remain open outside resolved families.",
         "Varying the multiquadratic quotient gives an extra (log X)^2 in the lower bounds for degrees 36, 27 and 108. The upper bounds still lose X^epsilon. The lower construction applies to all odd abelian kernels with elementary abelian two-group complement.",
-        "OpenAI's announced maximum-form integer abc inequality has an explicit source audit and separate routes to strict-radical finiteness, uniform primitive full-triple bounds and Erdős #137, #364, #365 and #939. The existence questions and the polylogarithmic pair count retain their open endpoints."
+        "OpenAI's announced maximum-form integer abc inequality has an explicit source audit and separate routes to strict-radical finiteness, uniform primitive full-triple bounds and Erdős #137, #364, #365 and #939. The existence questions and the polylogarithmic pair count retain their open endpoints.",
+        "In Erdős #137 the five-entry argument forces many small radicals at cubic arguments in distant blocks with few primes of exponent one. The conditional all-width cutoff and Ramanujan minimum use one square-target specialization of effective abc. Existence stays open."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -130643,7 +130741,9 @@
         "VERIFY-ARITH-GENUS-THREE-HG23-GLOBAL-OBSTRUCTIONS",
         "GAP-ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-RATIONAL-POINT",
         "EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND",
-        "GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE"
+        "GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE",
+        "GAP-ARITH-ERDOS137-SQUARE-TARGET-RADICAL",
+        "GAP-ARITH-ERDOS137-CUBIC-EXCEPTION-SEPARATION"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -256537,7 +256637,7 @@
           },
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+            "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
             "locator": "A uniform cutoff for primitive full triples"
           }
         ],
@@ -276985,7 +277085,7 @@
           },
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+            "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
             "locator": "Imported height bound"
           }
         ],
@@ -328647,7 +328747,7 @@
           },
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+            "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
             "locator": "Erdős #364 and width three in #137"
           }
         ],
@@ -330969,7 +331069,7 @@
         "gap_kind": "verification",
         "citation": "Terence Tao, Products of consecutive integers with unusual anatomy, arXiv:2603.27990v3, Lemma 3.1. See also Plymesser, Theorem 3.6.",
         "audit_boundary": "The primary statement and the extraction of the width cutoff checked. The imported theorem remains explicit.",
-        "next_action": "Extract a numerical start threshold N_0 for k<=n^(1/4) from Lemma 3.1 and its analytic inputs, or supply an explicit exclusion of the complementary widths."
+        "next_action": "Audit the analytic width input for the original counting route. The five-entry radical route to finiteness is independent of this estimate."
       },
       {
         "id": "EXT-POWERFUL-QUADRATICS-PLYMESSER-FIXED-CHARTS",
@@ -333024,7 +333124,7 @@
           },
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+            "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
             "locator": "Erdős #365 and the Pell periods"
           }
         ],
@@ -395572,16 +395672,101 @@
         "sources": [
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+            "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
             "locator": "Erdős #364 and width three in #137"
           },
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+            "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
             "locator": "Erdős #137 with growing width"
+          },
+          {
+            "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+            "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
+            "locator": "Explicit consequences for all widths"
           }
         ],
-        "next_action": "For width three use the even-center and odd-center conditions and the conditional center cap. To certify an all-width exclusion by this route, quantify the complementary-width threshold and cover every remaining pair."
+        "next_action": "The explicit abc route reduces the negative answer to excluding 3<=k<=M<=2 floor(sqrt(B_25)). Seek a much smaller bound or a structural exclusion. A single genuine witness settles existence."
+      },
+      {
+        "id": "EXT-ARITH-DUSART-PRIME-COUNT-LARGE",
+        "title": "Dusart prime-count estimates above 599",
+        "kind": "claim",
+        "topic": "arithmetic",
+        "status": "proved",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "scope": "For real x>=599, x/log x<=pi(x)<=(1+1.2762/log x)x/log x.",
+        "citation": "Pierre Dusart, arXiv:1002.0442v1, Theorem 6.9 (6.5).",
+        "sources": [
+          {
+            "path": "arithmetic/sources/dusart-primes-1002.0442v1.pdf",
+            "sha256": "3f11eca84613ad00e6a447f99b318d5c3d76e360283efcc6d3eebdda25ff3923",
+            "locator": "Theorem 6.9, (6.5), pp. 9–10"
+          }
+        ],
+        "audit_boundary": "Statement, hypotheses and comparison with (6.7) inspected. The underlying analytic estimates and finite calculations are imported."
+      },
+      {
+        "id": "ARITH-ERDOS137-FIVE-ENTRY-EXCEPTION-TEST",
+        "title": "A five-entry test for primes of exponent one in Erdős #137",
+        "scope": "Let M=n+k>=2^1000000, n>=0, 10000<=k<=sqrt(M). If S_k(n)<k/2000 primes occur exactly once, then more than k/1000 of the disjoint five-entry centers t from the left have u=(t^3-3t)/2 with rad((u-1)u(u+1))<u^(48/25). Two such centers differ by 5j for 1<=j<=400.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+            "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
+            "locator": "Five entries and one square target"
+          }
+        ]
+      },
+      {
+        "id": "GAP-ARITH-ERDOS137-SQUARE-TARGET-RADICAL",
+        "title": "Eventual radical bound for one square-target family",
+        "scope": "Prove rad((u-1)u(u+1))>=u^(48/25) for all sufficiently large integers u.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "sources": [
+          {
+            "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+            "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
+            "locator": "Explicit consequences for all widths"
+          }
+        ],
+        "next_action": "It suffices to treat the primitive sums 1+(u^2-1)=u^2 at the single radical threshold 24/25. A numerical onset directly bounds all widths."
+      },
+      {
+        "id": "GAP-ARITH-ERDOS137-CUBIC-EXCEPTION-SEPARATION",
+        "title": "Eventual separation of exceptional cubic images",
+        "scope": "For each j=1,...,400 exclude all sufficiently large integers t for which both u(t) and u(t+5j), u(x)=(x^3-3x)/2, satisfy (4) in the five-entry test.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "sources": [
+          {
+            "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+            "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
+            "locator": "Five entries and one square target"
+          }
+        ],
+        "next_action": "Compare the two shifted factorizations of 2(u±1) and the quadratic factors x^2-3. This route needs only separation for these fixed shifts."
       }
     ],
     "implications": [
@@ -624946,7 +625131,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+          "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
           "locator": "A uniform cutoff for primitive full triples"
         }
       },
@@ -624960,7 +625145,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+          "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
           "locator": "A uniform cutoff for primitive full triples"
         }
       },
@@ -624974,7 +625159,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+          "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
           "locator": "Erdős #364 and width three in #137"
         }
       },
@@ -624988,7 +625173,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+          "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
           "locator": "Erdős #364 and width three in #137"
         }
       },
@@ -625002,7 +625187,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+          "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
           "locator": "Erdős #137 with growing width"
         }
       },
@@ -625017,7 +625202,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+          "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
           "locator": "Erdős #137 with growing width"
         }
       },
@@ -625032,7 +625217,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+          "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
           "locator": "Erdős #365 and the Pell periods"
         }
       },
@@ -625046,7 +625231,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+          "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
           "locator": "Imported height bound"
         }
       },
@@ -625060,8 +625245,155 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+          "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
           "locator": "Erdős #364 and width three in #137"
+        }
+      },
+      {
+        "id": "DERIVE-GAP-ARITH-ERDOS137-SQUARE-TARGET-RADICAL",
+        "premises": [
+          "GAP-ARITH-ABC-CONJECTURE"
+        ],
+        "conclusion": "GAP-ARITH-ERDOS137-SQUARE-TARGET-RADICAL",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
+          "locator": "Explicit consequences for all widths"
+        }
+      },
+      {
+        "id": "DERIVE-GAP-ARITH-ERDOS137-CUBIC-EXCEPTION-SEPARATION",
+        "premises": [
+          "GAP-ARITH-ERDOS137-SQUARE-TARGET-RADICAL"
+        ],
+        "conclusion": "GAP-ARITH-ERDOS137-CUBIC-EXCEPTION-SEPARATION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
+          "locator": "Five entries and one square target"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS137-COMPLEMENTARY-WIDTH-LOCALIZATION",
+        "premises": [
+          "EXT-ARITH-DUSART-PRIME-COUNT-LARGE"
+        ],
+        "conclusion": "ARITH-ERDOS137-COMPLEMENTARY-WIDTH-LOCALIZATION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
+          "locator": "The complementary range and the exact minimum"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS137-RAMANUJAN-MINIMUM-TRANSFER",
+        "premises": [
+          "ARITH-ERDOS137-FIVE-ENTRY-EXCEPTION-TEST",
+          "ARITH-ERDOS137-COMPLEMENTARY-WIDTH-LOCALIZATION"
+        ],
+        "conclusion": "ARITH-ERDOS137-RAMANUJAN-MINIMUM-TRANSFER",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
+          "locator": "The complementary range and the exact minimum"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS137-EVENTUAL-RAMANUJAN-MINIMUM",
+        "premises": [
+          "GAP-ARITH-ERDOS137-CUBIC-EXCEPTION-SEPARATION",
+          "ARITH-ERDOS137-RAMANUJAN-MINIMUM-TRANSFER"
+        ],
+        "conclusion": "ARITH-ERDOS137-EVENTUAL-RAMANUJAN-MINIMUM",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
+          "locator": "The complementary range and the exact minimum"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS137-EXPLICIT-ALL-WIDTH-CUTOFF",
+        "premises": [
+          "EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND",
+          "ARITH-ERDOS137-FIVE-ENTRY-EXCEPTION-TEST",
+          "ARITH-ERDOS137-COMPLEMENTARY-WIDTH-LOCALIZATION"
+        ],
+        "conclusion": "ARITH-ERDOS137-EXPLICIT-ALL-WIDTH-CUTOFF",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
+          "locator": "Explicit consequences for all widths"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS137-EXPLICIT-RAMANUJAN-MINIMUM",
+        "premises": [
+          "EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND",
+          "ARITH-ERDOS137-RAMANUJAN-MINIMUM-TRANSFER"
+        ],
+        "conclusion": "ARITH-ERDOS137-EXPLICIT-RAMANUJAN-MINIMUM",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
+          "locator": "Explicit consequences for all widths"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS-FROM-CUTOFF",
+        "premises": [
+          "ARITH-ERDOS137-EXPLICIT-ALL-WIDTH-CUTOFF"
+        ],
+        "conclusion": "ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
+          "locator": "Explicit consequences for all widths"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS-FROM-SQUARE-TARGETS",
+        "premises": [
+          "GAP-ARITH-ERDOS137-SQUARE-TARGET-RADICAL",
+          "ARITH-ERDOS137-FIVE-ENTRY-EXCEPTION-TEST",
+          "ARITH-ERDOS137-COMPLEMENTARY-WIDTH-LOCALIZATION"
+        ],
+        "conclusion": "ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
+          "locator": "Explicit consequences for all widths"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS137-EVENTUAL-RAMANUJAN-MINIMUM-FROM-CUTOFF",
+        "premises": [
+          "ARITH-ERDOS137-EXPLICIT-RAMANUJAN-MINIMUM"
+        ],
+        "conclusion": "ARITH-ERDOS137-EVENTUAL-RAMANUJAN-MINIMUM",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
+          "locator": "Explicit consequences for all widths"
         }
       }
     ],
@@ -635702,7 +636034,13 @@
             "https://arxiv.org/pdf/1002.0442",
             "https://arxiv.org/abs/1002.0442v1"
           ],
-          "local_sources": [],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/dusart-primes-1002.0442v1.pdf",
+              "sha256": "3f11eca84613ad00e6a447f99b318d5c3d76e360283efcc6d3eebdda25ff3923",
+              "locator": "Theorem 6.9, (6.5), pp. 9–10"
+            }
+          ],
           "uses": [
             {
               "path": "factorial/image-rigidity/source_ledger.json",
@@ -635733,6 +636071,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "FACT-SFC-BINOMIAL-PAPER-PRIME-ESTIMATES"
+              ]
+            },
+            {
+              "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+              "locator": "The complementary range and the exact minimum",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-DUSART-PRIME-COUNT-LARGE",
+                "ARITH-ERDOS137-COMPLEMENTARY-WIDTH-LOCALIZATION"
               ]
             }
           ],
@@ -720717,6 +721064,15 @@
                 "ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS",
                 "ARITH-ERDOS365-ABC-PELL-KERNEL-BOUND"
               ]
+            },
+            {
+              "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+              "locator": "Explicit consequences for all widths",
+              "role": "application_unverified",
+              "nodes": [
+                "ARITH-ERDOS137-EXPLICIT-ALL-WIDTH-CUTOFF",
+                "ARITH-ERDOS137-EXPLICIT-RAMANUJAN-MINIMUM"
+              ]
             }
           ],
           "verification": "source_read",
@@ -720785,6 +721141,40 @@
           ],
           "verification": "source_read",
           "verification_basis": "Inspected the exact binomial coefficient statements and §3 proof. The unnormalized product route quantifies the elementary estimate directly and uses Tao for the other widths."
+        },
+        {
+          "id": "REF-ARITH-VENKAT-RAMANUJAN-PRIMES-2611.00598V1",
+          "title": "Ramanujan primes and primes of exponent one in products of consecutive integers",
+          "citation": "Sunay Venkat, Hexagon 2611.00598v1, 18 November 2026.",
+          "resource_type": "preprint",
+          "title_status": "source_title",
+          "identifiers": {
+            "hexagon": "2611.00598v1"
+          },
+          "urls": [
+            "https://hexagonmath.org/pdf/2611.00598v1"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/venkat-ramanujan-primes-2611.00598v1.pdf",
+              "sha256": "342ea354e6df5e4ac30caf9e4581daf4ed7f4955fb9f123bd2db963dba38e459",
+              "locator": "Theorem 1.1, §2, Lemmas 2.1–2.2 and Remark 2.3"
+            }
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+              "locator": "The complementary range and the exact minimum",
+              "role": "context",
+              "nodes": [
+                "ARITH-ERDOS137-RAMANUJAN-MINIMUM-TRANSFER",
+                "ARITH-ERDOS137-EVENTUAL-RAMANUJAN-MINIMUM",
+                "ARITH-ERDOS137-EXPLICIT-RAMANUJAN-MINIMUM"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Theorem 1.1 and §2 proof inspected. Localization is reproduced with explicit estimates and a different sufficient input for distant blocks."
         }
       ],
       "internal_citations": [
@@ -729569,7 +729959,7 @@
           ],
           "application": "Use the primitive sum 1+(t-1)(t+1)=t^2. For a growing-width block, average the prime factors of valuation one to extract three consecutive entries with small defect product.",
           "novelty_limit": "The radical obstruction and small-width mechanism are Granville's. The explicit bounded-width cutoff here instantiates the announced maximum-form constant and proves an elementary defect estimate for the unnormalized product.",
-          "remaining_obligation": "Audit the announced abc bound, quantify the large-width threshold for the chosen all-width route, and certify any claimed residual exclusion.",
+          "remaining_obligation": "Audit the announced abc bound and decide the finite residual. The five-entry route avoids the numerical large-width threshold needed by the three-entry route.",
           "inspection_scope": "Granville 1998 p. 996 and 1999 Theorem 1, Corollary 4(ii) and Section 3, Proposition 3 and (3) inspected.",
           "references": [
             {
@@ -729586,18 +729976,63 @@
           "proof_sources": [
             {
               "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-              "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+              "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
               "locator": "Erdős #364 and width three in #137"
             },
             {
               "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-              "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+              "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
               "locator": "Erdős #137 with growing width"
             },
             {
               "path": "arithmetic/sources/granville-powerful-binomial-coefficients-1999.pdf",
               "sha256": "dee383f14db083bd18a79f5efe9c62a3d49d67c0f38fcbf61a0da84c6e20da81",
               "locator": "Theorem 1, Corollary 4(ii) and §3, Proposition 3 and (3)"
+            }
+          ]
+        },
+        {
+          "id": "ANTECEDENT-ARITH-ERDOS137-RAMANUJAN-LOCALIZATION",
+          "title": "Ramanujan-prime localization and the five-entry criterion",
+          "relation": "classical_method",
+          "nodes": [
+            "ARITH-ERDOS137-FIVE-ENTRY-EXCEPTION-TEST",
+            "ARITH-ERDOS137-RAMANUJAN-MINIMUM-TRANSFER",
+            "ARITH-ERDOS137-EVENTUAL-RAMANUJAN-MINIMUM",
+            "ARITH-ERDOS137-EXPLICIT-ALL-WIDTH-CUTOFF",
+            "ARITH-ERDOS137-EXPLICIT-RAMANUJAN-MINIMUM"
+          ],
+          "application": "Use the factorial identity at small offsets. Explicit prime and binomial estimates localize the minimum through M=k^2. The remaining range uses cubic images of disjoint five-entry centers.",
+          "novelty_limit": "Venkat already gives the eventual exact minimum under abc. The local exception criterion and the explicit onset are deductions here, without a priority claim.",
+          "remaining_obligation": "Prove the separation criterion independently or audit the announced effective abc input. The original existence problem needs additional work.",
+          "inspection_scope": "Theorem 1.1 and §2 including the uniform use of Granville Theorem 1′ and the argument with suffix minima.",
+          "references": [
+            {
+              "paper_id": "REF-ARITH-VENKAT-RAMANUJAN-PRIMES-2611.00598V1",
+              "locator": "Theorem 1.1 and §2",
+              "statement": "Under ordinary abc, the eventual minimum of the simple-prime count equals the number of Ramanujan primes up to the width."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/sources/venkat-ramanujan-primes-2611.00598v1.pdf",
+              "sha256": "342ea354e6df5e4ac30caf9e4581daf4ed7f4955fb9f123bd2db963dba38e459",
+              "locator": "Theorem 1.1, §2, Lemmas 2.1–2.2 and Remark 2.3"
+            },
+            {
+              "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+              "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
+              "locator": "Five entries and one square target"
+            },
+            {
+              "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+              "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
+              "locator": "The complementary range and the exact minimum"
+            },
+            {
+              "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+              "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
+              "locator": "Explicit consequences for all widths"
             }
           ]
         }
@@ -1010124,7 +1010559,7 @@
         },
         {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "4012dc6d2672af4bddcc429c48b2949053a78dc42fb4379ca84065604aa55a9a",
+          "sha256": "b95d747f877e07f9574b6a00806a324136b237cd9697aed9719107fee550acf9",
           "role": "proof",
           "explanation": "Derives scoped consequences of the announced maximum-form abc threshold and distinguishes the finite residual decisions from finiteness.",
           "claims": [
@@ -1010134,20 +1010569,30 @@
             "ARITH-ERDOS137-ABC-WIDTH-THREE-HEIGHT",
             "ARITH-ERDOS137-ABC-SMALL-WIDTH-HEIGHT",
             "ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS",
-            "ARITH-ERDOS365-ABC-PELL-KERNEL-BOUND"
+            "ARITH-ERDOS365-ABC-PELL-KERNEL-BOUND",
+            "ARITH-ERDOS137-FIVE-ENTRY-EXCEPTION-TEST",
+            "ARITH-ERDOS137-COMPLEMENTARY-WIDTH-LOCALIZATION",
+            "ARITH-ERDOS137-RAMANUJAN-MINIMUM-TRANSFER",
+            "ARITH-ERDOS137-EVENTUAL-RAMANUJAN-MINIMUM",
+            "ARITH-ERDOS137-EXPLICIT-ALL-WIDTH-CUTOFF",
+            "ARITH-ERDOS137-EXPLICIT-RAMANUJAN-MINIMUM"
           ],
           "dependencies": [
             "EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND",
             "ARITH-ABC-POWERFUL-TRIPLE-INCLUSION",
             "EXT-ERDOS-137-TAO-SUBPOWER-WIDTH",
-            "ARITH-ERDOS365-EXACT-PELL-PERIOD-COUNT"
+            "ARITH-ERDOS365-EXACT-PELL-PERIOD-COUNT",
+            "EXT-ARITH-DUSART-PRIME-COUNT-LARGE",
+            "GAP-ARITH-ABC-CONJECTURE"
           ],
           "gaps": [
             "GAP-ARITH-ABC-CONJECTURE",
             "GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE",
             "GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE",
             "GAP-ARITH-ERDOS939-PRIMITIVE-FOUR-FULL-EXISTENCE",
-            "GAP-ARITH-ERDOS365-POLYLOGARITHMIC-COUNT"
+            "GAP-ARITH-ERDOS365-POLYLOGARITHMIC-COUNT",
+            "GAP-ARITH-ERDOS137-CUBIC-EXCEPTION-SEPARATION",
+            "GAP-ARITH-ERDOS137-SQUARE-TARGET-RADICAL"
           ],
           "statements": [
             {
@@ -1010188,6 +1010633,31 @@
                 "ARITH-ERDOS365-ABC-PELL-KERNEL-BOUND",
                 "GAP-ARITH-ERDOS365-POLYLOGARITHMIC-COUNT"
               ]
+            },
+            {
+              "locator": "Five entries and one square target",
+              "nodes": [
+                "ARITH-ERDOS137-FIVE-ENTRY-EXCEPTION-TEST",
+                "GAP-ARITH-ERDOS137-CUBIC-EXCEPTION-SEPARATION"
+              ]
+            },
+            {
+              "locator": "The complementary range and the exact minimum",
+              "nodes": [
+                "ARITH-ERDOS137-COMPLEMENTARY-WIDTH-LOCALIZATION",
+                "ARITH-ERDOS137-RAMANUJAN-MINIMUM-TRANSFER",
+                "ARITH-ERDOS137-EVENTUAL-RAMANUJAN-MINIMUM"
+              ]
+            },
+            {
+              "locator": "Explicit consequences for all widths",
+              "nodes": [
+                "ARITH-ERDOS137-EXPLICIT-ALL-WIDTH-CUTOFF",
+                "ARITH-ERDOS137-EXPLICIT-RAMANUJAN-MINIMUM",
+                "GAP-ARITH-ERDOS137-SQUARE-TARGET-RADICAL",
+                "ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS",
+                "GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE"
+              ]
             }
           ]
         },
@@ -1010227,6 +1010697,32 @@
           "dependencies": [],
           "gaps": [],
           "statements": []
+        },
+        {
+          "path": "arithmetic/sources/dusart-primes-1002.0442v1.pdf",
+          "sha256": "3f11eca84613ad00e6a447f99b318d5c3d76e360283efcc6d3eebdda25ff3923",
+          "claims": [
+            "EXT-ARITH-DUSART-PRIME-COUNT-LARGE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "imported-source",
+          "explanation": "Prime counting estimates used for the complementary width range."
+        },
+        {
+          "path": "arithmetic/sources/venkat-ramanujan-primes-2611.00598v1.pdf",
+          "sha256": "342ea354e6df5e4ac30caf9e4581daf4ed7f4955fb9f123bd2db963dba38e459",
+          "claims": [
+            "ARITH-ERDOS137-RAMANUJAN-MINIMUM-TRANSFER",
+            "ARITH-ERDOS137-EVENTUAL-RAMANUJAN-MINIMUM",
+            "ARITH-ERDOS137-EXPLICIT-RAMANUJAN-MINIMUM"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "imported-source",
+          "explanation": "Antecedent for the eventual minimum and its localization argument."
         }
       ]
     },
