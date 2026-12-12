@@ -1,0 +1,501 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[margin=1in]{geometry}
+\usepackage{microtype}
+\usepackage{amssymb,mathtools}
+\usepackage{booktabs,tikz}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\one}{\mathbf 1}
+\DeclareMathOperator{\sgn}{sgn}
+\DeclareMathOperator{\pv}{p.v.}
+
+\title[Planar fractional perimeter cones]{Classification of planar fractional perimeter cones}
+\author{Roy van Rijn}
+\subjclass[2020]{49Q20, 35R11}
+\keywords{fractional perimeter, minimal partitions, planar cones, triple junctions}
+\date{}
+\hypersetup{
+  pdftitle={Classification of planar fractional perimeter cones},
+  pdfauthor={Roy van Rijn}
+}
+
+\pdftrailerid{}
+
+\begin{document}
+\begin{abstract}
+For every $0<s<1$, the nonconstant locally minimizing cones for the
+equal-weight fractional perimeter in the plane are two complementary
+half-planes and the $120^\circ$ triple junction. This answers a conjecture
+of Cesaroni and Novaga. The main step excludes cones with several sectors
+carrying the same phase. We retreat a narrowest sector and use convexity
+of the angular interaction kernel to control the sum of the variations
+on its two faces. A taper turns the strict gain into a bounded competitor.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+
+How many phases can meet at the vertex of a minimizing planar
+fractional perimeter cone, and at which angles? Cesaroni and Novaga
+proved that for orders sufficiently close to one the only nonconstant
+minimizing cones are the half-plane partition and the $120^\circ$
+triple junction \cite[Theorem~3.4]{CN}. They conjectured the same
+classification for every order $s\in(0,1)$ \cite[Remark~3.5]{CN}. We
+prove this classification for the entire range.
+
+Write $U$ for a measurable labelling of $\R^2$ by a finite set and
+$E_i=\{U=i\}$ for its phases. We identify labellings up to null sets
+and allow empty phases. For a ball $B$, the equal-weight fractional
+perimeter is the ordered cut
+\begin{equation}\label{eq:cut}
+ P_s(U;B)=
+ \iint_{(p,q)\notin B^c\times B^c}
+ K_s(p-q)\one_{\{U(p)\ne U(q)\}}\,dp\,dq,\qquad
+ K_s(z)=|z|^{-2-s}.
+\end{equation}
+This is the sum of the phase perimeters in \cite[(1)--(2)]{CN}.
+Local minimality means minimality of \eqref{eq:cut} in every ball
+among labellings agreeing with $U$ outside it, with no volume
+constraints. A cone is a labelling invariant under dilations about
+a vertex, which we take to be the origin.
+
+\begin{theorem}\label{thm:classification}
+For each $0<s<1$, a nonconstant planar cone with finitely many labels
+locally minimizes the equal-weight fractional perimeter if and only if,
+up to rigid motion and relabelling, its nonempty phases are two
+complementary half-planes or three sectors of opening $120^\circ$.
+\end{theorem}
+
+A phase can occupy several sectors in the definition of a cone. The
+pattern $A,B,A,C$ illustrates why this matters. If we retreat one
+$A$ sector and transfer the exposed region to its neighbours, the
+other $A$ sector still attracts the retreating phase. An estimate on
+one moving face alone must account for this interaction. We compare
+both faces with those of a reference partition in which only the two
+neighbouring labels fill the exterior. In the example, the other
+$A$ sector contributes twice to the discrepancy seen from the nearer
+face and once from the farther face on each side of the bisector.
+Adding the two face variations produces a combination of angular
+kernel values that is largest at the original faces. Stationarity
+fixes its value there. The retreat increases the distance from the
+old vertex, so homogeneity then gives a strict gain. This comparison
+uses only the label at each exterior direction and applies to any
+number of repeated sectors.
+
+The regularity theorem of Gabard and Millot gives the finite-sector
+reduction for arbitrary measurable minimizing cones with at least
+three phases \cite[Theorem~1.4]{GM}. The two-phase classification is
+due to Savin and Valdinoci \cite[Theorem~1]{SV}. We first prove
+necessity. For completeness, we give a proof of tripod minimality
+by fiber rearrangement and reflection.
+
+\section{Sector reduction and stationarity}
+
+A minimizing labelling has finite perimeter in every ball. Indeed,
+a comparison that fills the ball with one label has cut at most twice
+the fractional perimeter of that ball. For two nonempty phases
+\eqref{eq:cut} is twice the set perimeter, with the same competitors
+as in \cite[(1)]{SV}. Theorem~1 of \cite{SV} gives a half-plane.
+
+For $m\ge3$ nonempty phases we use \cite[Theorem~1.4 and
+Corollary~5.6]{GM} in the ball $B_2$ about the origin. Their order
+is $s/2$, and the coefficients $\sigma_{ij}=1$ for $i\ne j$ and
+$\sigma_{ii}=0$ are the squared distances between vertices of a
+regular simplex. Thus $\sigma\in\mathcal S_m^2$ and the tension
+ratio is $1<(m-1)/(m-2)$. The three integrals in their definition
+\cite[(1.19)--(1.20)]{GM} give half of \eqref{eq:cut}, by splitting
+the ordered pairs according to which points are in the ball and
+including their overall factor $1/2$. Our finite-cut labelling is
+therefore in their class $\mathcal A_m(B_2)$ and satisfies their
+minimality condition (1.26).
+
+Their theorem gives a smooth interface off a locally finite set.
+Take the open representatives, consisting of points with a
+neighbourhood on which the phase is full almost everywhere. These
+agree locally with the phases up to null sets. Their boundaries and
+the property of being smooth near an interface point are invariant
+under dilations. Any nonsmooth point on the unit circle would
+generate a segment of nonsmooth points within $B_2$, a contradiction.
+The smooth interface is transverse to the unit circle because its
+tangent direction is radial. Thus the closed intersection with the
+circle is discrete and finite. Each sector between successive
+interface rays has constant label, with different labels across
+each ray.
+
+At any point $p$ on an interface ray other than the vertex, with
+labels $i,j$ on its two sides, minimality implies
+\begin{equation}\label{eq:stationarity}
+ \pv\int_{\R^2} K_s(p-q)(\one_{E_j}(q)-\one_{E_i}(q))\,dq=0.
+\end{equation}
+To see this, choose a disk around $p$ meeting only that ray and use
+flows with compact support in a smaller disk. For the smooth kernel
+$(|z|^2+\varepsilon^2)^{-1-s/2}$ the first variation is twice the
+integral of the potential in \eqref{eq:stationarity} against the outward
+normal velocity of $E_i$. This follows by the divergence theorem in
+the two moving variables. In the pulled-back cut the derivative is
+dominated by a constant times the original cut integrand on pairs
+touching the disk. In fact the velocity difference is bounded by a
+constant times the separation, the flow is uniformly bi-Lipschitz
+for small times, and the smoothed kernel satisfies
+$|z||\nabla K_\varepsilon(z)|\le (2+s)K_s(z)$. This justifies
+differentiation and passage to the singular kernel. On the ray the
+local half-disks cancel for every radial truncation. The remaining
+integrals converge locally uniformly on the region of variation.
+Arbitrary normal velocities of either sign give
+\eqref{eq:stationarity}.
+
+\section{The gain on the two moving faces}
+
+Suppose there are at least four sectors, or three sectors of unequal
+angles. A narrowest sector $S$ then has opening $2a<2\pi/3$. Rotate
+it to
+\[
+ S=\{g>0\},\qquad g(x,y)=x-|y|\cot a.
+\]
+Let $A$ be its label and $B_+,B_-$ the labels of its upper and lower
+neighbours. Both differ from $A$ and may coincide with each other.
+Set $e_1=(1,0)$ and $v_\pm=(\cos a,\pm\sin a)$. For $t\ge0$ put
+$S_t=S+te_1$. Define $U_t$ by leaving $U$ unchanged outside $S$,
+keeping $A$ on $S_t$, and giving $S\setminus S_t$ the label $B_+$ for
+$y>0$ and $B_-$ for $y<0$. These labellings provide potentials on the
+two moving faces. The bounded competitor will be defined in
+Section~\ref{sec:taper}.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1.1cm,y=1.1cm, every node/.style={font=\small}]
+  \coordinate (O) at (0,0);
+  \coordinate (T) at (1.25,0);
+  \coordinate (P) at (3.15,0.95);
+  \coordinate (Q) at (3.15,-0.95);
+  \draw[densely dashed,gray] (O)--(4.05,2.025) (O)--(4.05,-2.025);
+  \draw[thick] (4.05,1.4)--(T)--(4.05,-1.4);
+  \draw[gray] (-0.12,0)--(2.6,0);
+  \draw[gray,thin] (O)--(P) (O)--(Q);
+  \fill (O) circle (1.35pt) node[below left] {$0$};
+  \fill (T) circle (1.35pt) node[below] {$te_1$};
+  \fill (P) circle (1.35pt) node[above right] {$p_+$};
+  \fill (Q) circle (1.35pt) node[below right] {$p_-$};
+  \node[anchor=west] at (3.55,0) {$S_t$};
+\end{tikzpicture}
+\caption{The original faces of $S$ are dashed. The retreat moves the
+vertex to $te_1$ and the two evaluation points lie at the same
+distance from that vertex.}
+\label{fig:retreat}
+\end{figure}
+
+For $r>0$ let $p_\pm=te_1+r v_\pm$ as in
+Figure~\ref{fig:retreat}, and define
+\[
+ d_\pm(t,r)=\pv\int_{\R^2} K_s(p_\pm-q)
+   \big(\one_{\{U_t(q)=B_\pm\}}-\one_{\{U_t(q)=A\}}\big)\,dq .
+\]
+By \eqref{eq:stationarity}, $d_\pm(0,r)=0$.
+
+\begin{samepage}
+Use as a reference $V_t$ the labelling that has $A$ on $S_t$ and
+$B_\pm$ everywhere else according to the sign of $y$. This is a
+translate of $V_0$. Its potential at either face is $H r^{-s}$
+for some $H>0$. Reflection in the upper face through $p_+$ maps
+$S_t$ to the sector of angles $(a,3a)$ about $te_1$. Since
+$3a<\pi$, this sector lies strictly inside the region with label
+$B_+$, including when both neighbours have that label. After
+reflection cancels the two sector integrals, the residual region
+stays away from $p_+$. Its potential is finite and positive, and
+homogeneity gives the factor $r^{-s}$.
+
+\end{samepage}
+
+The labellings $U_t$ and $V_t$ agree in the old sector and their
+difference in $S^c$ depends only on direction about the origin.
+Write $p_\pm=R(\cos\theta,\pm\sin\theta)$, so that
+\[
+ R=(r^2+t^2+2rt\cos a)^{1/2},\qquad 0\le\theta\le a.
+\]
+Let $D(\theta)$ be the sum of the two discrepancies, reference
+potential minus actual potential, evaluated at the two unit vectors
+of arguments $\pm\theta$. Homogeneity and stationarity at $t=0$ give
+\begin{equation}\label{eq:discrepancy}
+ d_+(t,r)+d_-(t,r)=2H r^{-s}-R^{-s}D(\theta),
+ \qquad D(a)=2H .
+\end{equation}
+
+\begin{lemma}\label{lem:convex}
+The angular kernel
+\[
+ k(u)=\int_0^\infty
+       \frac{\rho\,d\rho}{(1+\rho^2-2\rho\cos u)^{1+s/2}},
+ \qquad 0<u<2\pi,
+\]
+is symmetric about $\pi$, strictly decreasing on $(0,\pi)$, and
+strictly convex on $(0,2\pi)$.
+\end{lemma}
+
+\begin{proof}
+Symmetry and monotonicity follow from the integrand. On
+$[\pi/2,\pi]$ its second derivative is the sum of nonnegative terms
+proportional to $-\cos u$ and $\sin^2u$, with positive sum. For
+$0<u<\pi/2$ substitute $\rho-\cos u=\sin u\cot v$. This yields
+\[
+ k(u)=\frac{1}{s}+f(u)I(u),\qquad
+ f(u)=\cos u\,\sin^{-1-s}u,\qquad
+ I(u)=\int_u^\pi\sin^s v\,dv .
+\]
+Here $f''>0$, from differentiating
+$f'=-\sin^{-s}u-(1+s)\cos^2u\,\sin^{-2-s}u$, and
+$2f'I'+fI''=2+(2+s)\cot^2 u>0$. Thus $k''=f''I+2f'I'+fI''>0$.
+Differentiation under the radial integral is justified locally
+away from $0,2\pi$, where the denominators are bounded away from
+zero for bounded $\rho$ and the differentiated tails are integrable.
+Symmetry completes the proof.
+\end{proof}
+
+Consider an exterior direction of angle $\phi\in(a,\pi)$.
+The kernel values at the upper and lower evaluation points are
+$N=k(\phi-\theta)$ and $F=k(\phi+\theta)$. The contribution to
+$D(\theta)$ per unit angle is given in Table~\ref{tab:discrepancy}.
+For example, with distinct neighbours and actual label $A$, the
+upper indicator difference changes from $1$ in the reference to
+$-1$ in the actual labelling. The lower difference changes from
+$0$ to $-1$. This gives $2N+F$. The table for the lower exterior
+is obtained by interchanging the signs and taking $\phi$ to be
+the absolute angle. The discrepancy vanishes on the neighbouring
+arcs next to both original faces, so its support stays at positive
+angular distance from the evaluation directions.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{@{}lcc@{}}
+ \toprule
+ Actual label on the upper exterior & Distinct neighbours & Coincident neighbours \\
+ \midrule
+ $B_+$ & $0$ & $0$ \\
+ $B_-$ with $B_-\ne B_+$ & $N-F$ & \textemdash \\
+ $A$ & $2N+F$ & $2(N+F)$ \\
+ Another label & $N$ & $N+F$ \\
+ \bottomrule
+\end{tabular}
+\caption{Contributions to the sum of the two exterior discrepancies.
+The near and far angular interactions are $N$ and $F$, respectively.}
+\label{tab:discrepancy}
+\end{table}
+
+Every entry is nondecreasing as $\theta$ increases from $0$ to $a$.
+For $N$ this is monotonicity of $k$ on $(0,\pi)$. For $N+F$ it
+follows from $k'(\phi+\theta)-k'(\phi-\theta)\ge0$. For $N-F$,
+the derivative is
+\[
+ -k'(\phi-\theta)-k'(\phi+\theta)
+ = k'(2\pi-\phi-\theta)-k'(\phi-\theta)\ge0,
+\]
+using symmetry, convexity, and $\phi\le\pi$. The term $2N+F$
+is the sum of $N$ and $N+F$. Integrating gives $D(\theta)\le D(a)$.
+Since $R>r$ for $t>0$, \eqref{eq:discrepancy} yields
+\begin{equation}\label{eq:gain}
+ d_+(t,r)+d_-(t,r)\ge 2H(r^{-s}-R^{-s})>0
+ \qquad(t,r>0).
+\end{equation}
+
+\section{A bounded competitor}\label{sec:taper}
+
+For a bounded measurable set $L\subset S$, relabel just $L$ by
+$b(p)=B_{\sgn y_p}$. Denote the result by $U^L$ and put
+$\chi(p,q)=\one_{\{b(p)\ne b(q)\}}$ inside $S$. For $p\in S$
+off the axis put $t=g(p)$, $r=|y_p|/\sin a$, and write
+$d(p)=d_\pm(t,r)$ according to the sign of $y_p$. Let
+\[
+ I_L=\{(p,q)\in(S\setminus L)\times L:g(p)<g(q)\}.
+\]
+In a ball containing $L$, the exact cut difference is
+\begin{equation}\label{eq:energy}
+ P_s(U^L;B)-P_s(U;B)
+ =-2\int_L d(p)\,dp+
+   4\iint_{I_L} K_s(p-q)(1-\chi(p,q)/2)\,dp\,dq.
+\end{equation}
+
+First impose the truncation $|p-q|>\varepsilon$ in every integral.
+For $p\in L$, pairs with a single changed point contribute twice
+the kernel interaction of $p$ with
+$\one_{S\setminus L}+\one_{E_A\setminus S}-\one_{E_{b(p)}}$.
+The potential $d(p)$ has positive set $E_{b(p)}$ together with the
+lower levels of $S$ with replacement label $b(p)$. Its negative set
+is $E_A\setminus S$ together with the higher levels of $S$. Adding
+$2\int_Ld$ cancels both exterior terms, including every other
+sector labelled $A$. For a pair of points in $S$ at different levels, only membership
+in $L$ matters. If only the higher point changes, the coefficient
+is $2$ from the cut and $2(1-\chi)$ from the potential. If only
+the lower point changes, the terms are $2$ and $-2$. If both change,
+the terms are $2\chi$ and $2(1-\chi)-2$. If neither changes,
+there is no contribution. Only the first case survives, giving
+the term over $I_L$. Equal levels form a product-null set, which
+proves the truncated identity.
+
+Reflection bounds the truncated reference potential by $Hr^{-s}$.
+The exterior discrepancy on each face is bounded in absolute value
+by $C R^{-s}$ uniformly in the truncation. This uses the positive
+angular separation of its support from the two evaluation
+directions. The coordinates $t,r$ have Jacobian $\sin a$ on
+each side of the axis. Since $R\ge r$, a constant times $r^{-s}$
+dominates the truncated potentials and is integrable on each bounded
+$L$ for $s<1$. Dominated convergence for the
+potential and monotone convergence for the two cuts and the
+nonnegative remainder give \eqref{eq:energy}, allowing an
+infinite competitor cut if the remainder is infinite.
+
+For $\ell\ge2$ set $\eta(u)=\max\{0,\min\{1,2-u\}\}$ and take
+\[
+ L_\ell=\{p\in S:g(p)<\eta(|p|/\ell)\}\subset B_{2\ell}.
+\]
+The set is symmetric in $y$ and contains on each side the patch
+$1/4<t,r<1/2$. By \eqref{eq:gain} and the common Jacobian,
+$\int_{L_\ell}d\ge c(a,s)>0$ with a lower bound independent
+of $\ell$.
+
+It remains to bound the nonnegative remainder in \eqref{eq:energy}.
+On $I_{L_\ell}$ we have $|p|>\ell$, $|q|<2\ell$ and
+\begin{equation}\label{eq:taper}
+ 0<g(q)-g(p)\le |p-q|/\ell,\qquad
+ 0\le g(p)-\eta(|p|/\ell)\le |p-q|/\ell.
+\end{equation}
+Both points are in strips of bounded width because $0<g<1$.
+For points on opposite sides of the axis,
+$|p-q|\ge |y_p|=r_p\sin a$ with $r_p>\ell-1$.
+The available $q$ have area $O(\ell)$, so integration in $t_p,r_p$
+gives a bound $O_{a,s}\bigl(\ell\int_{\ell-1}^\infty
+r_p^{-2-s}\,dr_p\bigr)=O_{a,s}(\ell^{-s})$.
+
+On the same side, use orthonormal coordinates $(u,n)$ along and
+normal to the ray, with $n=g\sin a$. Let
+$\delta=|u_p-u_q|$. The first inequality of \eqref{eq:taper}
+gives $\delta\le |p-q|\le2\delta$. At fixed $u_p$, the function
+$g(p)-\eta(|p|/\ell)$ increases in $n_p$ at rate at least
+$(\sin a)^{-1}-\ell^{-1}$. The second inequality bounds the
+allowed length of $n_p$ by $C\min(1,\delta/\ell)$. For fixed
+$p,u_q$ the first inequality bounds the allowed length of $n_q$
+by the same quantity. The $u_q$ interval has length $O(\ell)$.
+Thus the same-side contribution is bounded by
+\[
+ C\ell\int_0^\infty \delta^{-2-s}\min(1,\delta/\ell)^2\,d\delta
+   =O_{a,s}(\ell^{-s}).
+\]
+Since $s>0$, the remainder tends to zero as $\ell$ increases.
+Equation~\eqref{eq:energy} now gives a strict improvement for
+a bounded competitor, contradicting minimality. With the
+two-phase theorem this leaves only the listed cones.
+
+\section{Minimality of the half-plane and the tripod}
+
+It suffices first to work with ball indicator kernels and integrate
+the resulting comparisons using the layer-cake representation of
+$K_s$. For an integrable ball indicator kernel $K$, if two labellings
+agree off a bounded set, the relative difference of their cuts
+over all ordered pairs is absolutely convergent and equals the
+difference in any ball containing the changes. Extra labels can
+be merged into one of the reference labels, which decreases the
+cut. For the half-plane, the signed difference with sign given by
+the order of the normal coordinates bounds the absolute difference
+of the two binary indicators from below. It agrees with the cut
+for the reference half-plane. After subtracting the reference the
+integrated linear term vanishes by radial symmetry, as in the
+scalar calibration of \cite{Pag}.
+
+For a tripod $Y$ take its middle phase $M=\{g_*>0\}$, where
+$g_*(x,y)=x-|y|/\sqrt3$. The other two phases occupy the remaining
+parts of the upper and lower half-planes. On every vertical line,
+replace the $M$ set of the competitor by a centered interval of
+the same length, and place the other phases on the remaining
+lower and upper half-lines. This preserves agreement off some
+bounded set. Indeed the vertical lines that can change range over
+a bounded horizontal interval, on which the original tripod
+interval lengths and the lengths of the modifications are bounded.
+
+To compare cuts between two lines, let $k_0(y-y')$ be the section
+of the ball kernel. It is even and nonincreasing in $|y-y'|$.
+The cut is half the sum of the integrals of the absolute differences
+of the three label indicators. For the middle label, the two masses
+are unchanged and the overlap term increases by the one-dimensional
+Riesz rearrangement inequality \cite[(1.2)]{BH}. For the outer labels
+write $a,b$ for their signed thresholds on the first line,
+\[
+ a=\int_{\R}(\one_{\{U=B_-\}}-\one_{\{y<0\}})\,dy,\qquad
+ b=\int_{\R}(\one_{\{y>0\}}-\one_{\{U=B_+\}})\,dy .
+\]
+Then $m=b-a$ is the middle length. Use primes for the second
+line. At offset $h=y-y'$ the integrals of the two absolute
+differences are at least $|a-a'-h|$ and $|b-b'-h|$, by the
+absolute values of their signed integrals. For
+$G(c)=\int k_0(h)|c-h|\,dh$ the sum of these lower bounds is
+\[
+ G(a-a')+G(b-b')\ \ge\ 2G((m-m')/2)
+\]
+by evenness and convexity. The rearranged outer half-lines
+attain the last expression. Thus the fiber-pair cut is
+nonincreasing. Subtract the corresponding cut of $Y$ and
+integrate over the line pairs, using absolute convergence of
+the relative differences.
+
+For the rearranged labelling let $u$ indicate the middle phase
+and let $\chi$ indicate opposite signs of the two vertical
+coordinates. The cut indicator is
+\[
+ (1-\chi/2)|u(p)-u(q)|+\chi\bigl(1-(u(p)+u(q))/2\bigr).
+\]
+Bound the absolute difference from below by
+$\sgn(g_*(p)-g_*(q))(u(p)-u(q))$. This is exact for $Y$.
+After subtracting $Y$ and symmetrizing, the coefficient of the
+indicator change at $p$ is the kernel integral of
+\[
+ (2-\chi)\sgn(g_*(p)-g_*(q))-\chi.
+\]
+The expression equals $-2$ inside the translated middle sector
+$\{g_*(q)>g_*(p)\}$, $+2$ on the exterior neighbour on the same
+side of the axis as $p$, and zero on the other neighbour.
+The first two regions are reflections across the face containing
+$p$ because the sectors of this translated tripod all have
+opening $120^\circ$. Their kernel integrals are equal.
+This proves the comparison for each ball kernel. In a common
+ball containing the changes, apply Tonelli to each nonnegative
+localized cut in the layer-cake representation of $K_s$. Integrating
+the ball-kernel inequalities gives the fractional comparison and
+completes the proof of Theorem~\ref{thm:classification}.
+
+\paragraph{AI assistance and review.}
+ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
+exposition, proof review and verification code.
+
+\begin{thebibliography}{9}
+
+\bibitem{BH}
+A.~Burchard and H.~Hajaiej,
+\emph{Rearrangement inequalities for functionals with monotone integrands},
+J. Funct. Anal. \textbf{233} (2006), 561--582.
+\href{https://arxiv.org/abs/math/0506336}{arXiv:math/0506336}.
+
+\bibitem{CN}
+A.~Cesaroni and M.~Novaga,
+\emph{Nonlocal minimal clusters in the plane},
+Nonlinear Anal. \textbf{199} (2020), 111945.
+\href{https://arxiv.org/abs/1910.03429}{arXiv:1910.03429}.
+
+\bibitem{GM}
+T.~Gabard and V.~Millot,
+\emph{Fractional multi-phase transitions and nonlocal minimal partitions},
+\href{https://arxiv.org/abs/2506.20226}{arXiv:2506.20226v1} (2025).
+
+\bibitem{Pag}
+V.~Pagliari,
+\emph{Halfspaces minimise nonlocal perimeter: a proof via calibrations},
+Ann. Mat. Pura Appl. \textbf{199} (2020), 1685--1696.
+\href{https://arxiv.org/abs/1905.00623}{arXiv:1905.00623}.
+
+\bibitem{SV}
+O.~Savin and E.~Valdinoci,
+\emph{Regularity of nonlocal minimal cones in dimension 2},
+Calc. Var. Partial Differential Equations \textbf{48} (2013), 33--39.
+\href{https://arxiv.org/abs/1202.0973}{arXiv:1202.0973}.
+
+\end{thebibliography}
+\end{document}

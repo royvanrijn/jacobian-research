@@ -1,0 +1,47 @@
+{
+  "title": "Classification of planar fractional perimeter cones",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645",
+    "affiliation": "Independent researcher"
+  },
+  "summary": "Classifies nonconstant planar cones locally minimizing the equal-weight fractional perimeter for every 0<s<1. The proof includes a two-face variation for repeated phases and a fiber rearrangement proof of tripod minimality.",
+  "status": "ready-for-review",
+  "published": false,
+  "catalogued_on": "2026-12-12",
+  "abstract": "For every $0<s<1$, the nonconstant locally minimizing cones for the equal-weight fractional perimeter in the plane are two complementary half-planes and the $120^\\circ$ triple junction. This answers a conjecture of Cesaroni and Novaga. The main step excludes cones with several sectors carrying the same phase. We retreat a narrowest sector and use convexity of the angular interaction kernel to control the sum of the variations on its two faces. A taper turns the strict gain into a bounded competitor.",
+  "abstract_format": "latex",
+  "abstract_source": "main.tex",
+  "source": "main.tex",
+  "pdf": "planar-fractional-perimeter-cones.pdf",
+  "build": "SOURCE_DATE_EPOCH=1797033600 FORCE_SOURCE_DATE=1 latexmk -pdf -interaction=nonstopmode -halt-on-error -jobname=planar-fractional-perimeter-cones main.tex",
+  "source_bundle": "planar-fractional-perimeter-cones-hexagon-source.zip",
+  "source_bundle_members": {
+    "main.tex": "main.tex"
+  },
+  "verification_record": "verification.json",
+  "checksums": "SHA256SUMS.txt",
+  "msc_codes": [
+    "49Q20",
+    "35R11"
+  ],
+  "keywords": [
+    "fractional perimeter",
+    "minimal partitions",
+    "planar cones",
+    "triple junctions"
+  ],
+  "submission_metadata": "hexagon-metadata.json",
+  "verification": {
+    "scope": "Analytic proof audited against the primary references and read by an isolated internal PDF-only reviewer. The standardized source archive reproduced the review PDF byte for byte.",
+    "limits": "Independent specialist review and formal verification remain pending. No computation is a proof input.",
+    "blind_reader": "completed-internal",
+    "external_review": false,
+    "formal_verification": false
+  },
+  "next_steps": [
+    "Author checks the final PDF and confirms contributor, human-understanding, licensing and deposit declarations.",
+    "Independent specialist review of the finite-sector reduction, the angular discrepancy table and the bounded comparison.",
+    "If submitting, check the Hexagon preview and retain the publication identifier and exact downloaded files."
+  ]
+}

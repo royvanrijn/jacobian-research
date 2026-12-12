@@ -1,0 +1,67 @@
+{
+  "venue": "Hexagon",
+  "submissionUrl": "https://hexagonmath.org/submit",
+  "requirementsUrl": "https://hexagonmath.org/about",
+  "status": "prepared-locally",
+  "fields": {
+    "title": "Classification of planar fractional perimeter cones",
+    "abstract": "For every $0<s<1$, the nonconstant locally minimizing cones for the equal-weight fractional perimeter in the plane are two complementary half-planes and the $120^\\circ$ triple junction. This answers a conjecture of Cesaroni and Novaga. The main step excludes cones with several sectors carrying the same phase. We retreat a narrowest sector and use convexity of the angular interaction kernel to control the sum of the variations on its two faces. A taper turns the strict gain into a bounded competitor.",
+    "authors": [
+      {
+        "name": "Roy van Rijn",
+        "orcid": "0009-0000-2808-0645",
+        "affiliation": "Independent researcher"
+      }
+    ],
+    "subject": "math.AP",
+    "crossListSubjects": [
+      "math.OC"
+    ],
+    "mscCodes": [
+      "49Q20",
+      "35R11"
+    ],
+    "tags": [
+      "fractional perimeter",
+      "minimal partitions",
+      "planar cones",
+      "triple junctions"
+    ],
+    "aiSystems": [
+      {
+        "provider": "OpenAI",
+        "name": "ChatGPT"
+      },
+      {
+        "provider": "OpenAI",
+        "name": "Codex"
+      }
+    ],
+    "provenance": "OpenAI ChatGPT developed the paired sector variation and accompanying numerical diagnostics. OpenAI Codex audited the proof and its sources, drafted and edited the manuscript, and performed an isolated PDF-only reading.",
+    "comments": "6 pages, 1 figure.",
+    "changeNote": "Initial deposit",
+    "textOrigin": "Primarily AI-generated",
+    "authorshipMode": null,
+    "humanUnderstanding": null,
+    "license": null
+  },
+  "contributorToConfirm": [
+    "Confirm sole contributor credit, deposit authority, and the applicable authorship mode.",
+    "Confirm text origin and report the extent of actual human checking and understanding for this edition.",
+    "Select the license. CC BY 4.0 is the precedent from earlier deposits.",
+    "Confirm correctness, community interest, citation accuracy, distribution rights, and the official deposit terms."
+  ],
+  "archive": {
+    "file": "planar-fractional-perimeter-cones-hexagon-source.zip",
+    "entryPoint": "main.tex",
+    "sha256": "0f32dc0b2935d66da09a2ced14eff0e438250c748d0cdedd748e3ad642ea0392",
+    "texFileCount": 1,
+    "buildCommand": "SOURCE_DATE_EPOCH=1797033600 FORCE_SOURCE_DATE=1 latexmk -pdf -interaction=nonstopmode -halt-on-error -jobname=planar-fractional-perimeter-cones main.tex",
+    "localBuild": "A clean extraction and the retained source produced identical six-page PDFs with no LaTeX warnings."
+  },
+  "reviewPdf": {
+    "file": "planar-fractional-perimeter-cones.pdf",
+    "sha256": "fcf45fa82394309792011ea72a2ca8816c581a656f98bf17aef29d76c9ec4533"
+  },
+  "reviewRecord": "verification.json"
+}
