@@ -84,7 +84,7 @@ the checked .899 tail.
 | \([.0140,.0200]\times[.0197,.0258]\) | 56 | 11 | .0000167 |
 | \([.0697,.0825]\times[.0771,.0894]\) | 38 | 11 | .000109 |
 | \([.0833,.0914]\times[.0948,.1022]\) | 32 | 10 | .000933 |
-| \([.1336,.1388]\times[.1192,.1255]\) | 30 | 6 | .00127 |
+| \([.1336,.1388]\times[.1192,.1255]\) | 30 | 6 | .00126 |
 
 The first box contains the cluster of the residual root 249. It is
 larger than the .898 box, since the one-probe failures at .899

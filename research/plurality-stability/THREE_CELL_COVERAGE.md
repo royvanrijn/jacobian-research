@@ -10,11 +10,23 @@ followed by the balanced low-influence voting consequence.
 
 | Correlations | Scope | Proof |
 | --- | --- | --- |
-| \(0<r\le899/1000=.899\) | Every admissible dimension and partition. Equality is the simplex orbit up to null sets. The corresponding discrete transfer holds at each fixed rate. | [Lower interval through .89200002](THREE_CELL_D900_RIGHT_CONTINUATION.md) · [Complete band \([.892,.8955]\)](THREE_CELL_D900_BAND_08955.md) · [Complete band \([.8955,.8965]\)](THREE_CELL_D900_BAND_08965.md) · [Complete band \([.8965,.898]\)](THREE_CELL_D900_BAND_08980.md) · [Complete band \([.898,.899]\)](THREE_CELL_D900_BAND_08990.md) |
+| \(0<r\le35961/40000=.899025\) | Every admissible dimension and partition. Equality is the simplex orbit up to null sets. The corresponding discrete transfer holds at each fixed rate. | [Lower interval through .89200002](THREE_CELL_D900_RIGHT_CONTINUATION.md) · [Complete band \([.892,.8955]\)](THREE_CELL_D900_BAND_08955.md) · [Complete band \([.8955,.8965]\)](THREE_CELL_D900_BAND_08965.md) · [Complete band \([.8965,.898]\)](THREE_CELL_D900_BAND_08980.md) · [Complete band \([.898,.899]\)](THREE_CELL_D900_BAND_08990.md) · [Rotation slope RS1](THREE_CELL_ROTATION_SLOPE.md) |
 | \(1-\tfrac12\,10^{-330}\le r<1\) | Same unrestricted scope and equality statement. | [Near-one composition](THREE_CELL_NEAR_ONE_CLOCK_165.md) |
 
 The open unrestricted interval is
-\((.899,1-\tfrac12\,10^{-330})\).
+\((.899025,1-\tfrac12\,10^{-330})\).
+The [rotation bounds RS1–RS4](THREE_CELL_ROTATION_SLOPE.md)
+use the .899 exterior reserves and two auxiliary Gaussian rotations.
+Any planar nontripod matching or beating the tripod before .9001
+must strictly beat it at .9001. A weak comparison at that single
+rate would therefore give unrestricted uniqueness for \(0<r<.9001\).
+The transition is also transverse for exponents sufficiently
+close to two on \([.899025,.9001]\), if it occurs.
+[Consistency on a single circle](THREE_CELL_SINGLE_CIRCLE_LIMIT.md)
+and positive Hermite weights alone still allow a spurious gain in
+any untested open interval. The exterior comparison uses extra
+information about the partition at the left endpoint.
+
 The first two slabs \([.892,.8955]\) and \([.8955,.899]\) of the
 two-probe chord are closed. The first uses retuned endpoint prices at
 .8955 and the single-probe budget TP4. The second is split into four
@@ -147,7 +159,7 @@ The [small-angle ratio exclusion WR1–WR10](THREE_CELL_WORST_RATIO_EXCLUSION.md
 continues the arms to infinity and absorbs the common shift,
 including unbounded extra interfaces. If there is a failure of
 either value or uniqueness, a nonsimplex minimum of the ratio
-must occur in \(10^{-90}<\theta<\arccos(.899)\). For
+must, by [RS3](THREE_CELL_ROTATION_SLOPE.md), occur in \(10^{-90}<\theta<\arccos(.9001)\). For
 \(0<t\le10^{-90}\), a failure anywhere at angles \(0<u\le t\)
 would force a **strict** value failure at some \(t<u\le2t\).
 Thus a value comparison on that one angular band would suffice

@@ -3,9 +3,10 @@
 Every nonconstant balanced width law with first physical D900 head
 norm at most \(259/10000\) has strictly negative aligned-arc gain
 throughout \([.899,.9005]\). This covers all ordered moment angles and
-all compatible second heads. The unrestricted theorem still reaches
-\(.899\), since the new interval needs a comparison outside this
-head ball.
+all compatible second heads. The [rotation slope bounds](THREE_CELL_ROTATION_SLOPE.md)
+give unrestricted coverage through \(.899025\) and exclude right
+contacts through \(.9001\). The rest of the interval still needs
+a comparison outside this head ball.
 [Complete band through .899](THREE_CELL_D900_BAND_08990.md).
 
 Let \(\beta=(x,y-x,-y)\) be the centered label moment of the
