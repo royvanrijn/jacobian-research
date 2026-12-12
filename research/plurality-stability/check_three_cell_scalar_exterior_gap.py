@@ -21,6 +21,9 @@ def constants():
     r = arb(899)/1000
     k = arb(231)/1000
     h = arb(44)/100
+    c = arb(".763")
+    assert cdf(c-one/2)+cdf(c+one/2) > 3*one/2
+    assert 2*cdf(-c) > arb(".445")
     assert r.acos()/(2*pi) < one/12
     assert (1-r)/(1+r) < k**2 and 1-r**2 < h**2
     assert 3*(3*one/2 - (-arb(".431")**2/(1+r)).exp())/(2*pi)*(1+r)/r < arb(".62")
@@ -88,7 +91,7 @@ def translated_walls():
     # Rational subdivision, including both endpoints of each slab.
     j = 20
     while j < 23100:
-        n = min(23100, j + max(1, j//50))
+        n = min(23100, j + max(1, j//100))
         lo, hi = arb(j)/100000, arb(n)/100000
         r, upper = rate(hi), rate(lo)
         h = 2*hi/(1+hi*hi)
@@ -99,19 +102,26 @@ def translated_walls():
             p = 3*one/2 + span/2 - cdf(x)
             assert one/2 < p < 1
             return x+quantile(p)
-        d = length(3*lo/2).max(length(6*hi))
+        d = length(3*lo/2).max(length(5*hi))
         width = width.max(h*d)
         assert h*d < 1
         u = upper*d
-        g = cdf(-u/2)+2*(phi(arb(0))-phi(u/2))/u
-        assert 0 < g < one/2
-        paid = g*(2*cdf((9*one/2-h*d)/2)-1)
-        paid -= (one/2-g)*(h*d)**2*phi(arb(1))/4
+        # A symmetric interval of half-width c has mass 1/2 at ±u/2.
+        a, c = arb(0), arb(6)
+        for _ in range(24):
+            mid = (a+c)/2
+            val = cdf(mid-u/2)+cdf(mid+u/2)
+            if val > 3*one/2:
+                c = mid
+            else:
+                a = mid
+        assert cdf(c-u/2)+cdf(c+u/2) > 3*one/2
+        paid = 2*cdf(-c)*(2*cdf((7*one/2-h*d)/2)-1)
         margin = margin.min(paid-cap)
         count += 1
         j = n
     print("translated slabs", count, "max spacing bound", width, "min margin", margin)
-    assert count == 368 and width < arb('.751') and margin > arb('.0118')
+    assert count == 684 and width < arb('.737') and margin > arb('.0027')
 
 
 def verify():
@@ -121,6 +131,9 @@ def verify():
         r, upper = arb(j)/1000, arb(min(1000,j+2))/1000
         k = ((1-r)/(1+r)).sqrt()
         noise = 2*one/3-3*((-r).acos()**2-(r/2).acos()**2)/(4*pi*pi)
+        cap = 3*noise-2*upper.acos()/pi-(1-upper)/3
+        assert cap < arb(".314")
+        assert 2*noise-upper.acos()/pi-(1-upper)/6 < arb(".266")
         floor = 2*one/3-noise/2+(1-upper)/3
         assert floor > arb(".59")
         for i in range(590,750,2):

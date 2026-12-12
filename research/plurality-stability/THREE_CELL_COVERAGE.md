@@ -114,14 +114,17 @@ to hide a pair in those disks. Proving that an arbitrary worst
 witness must have a junction there and controlling the network
 farther out remain open.
 
-The [scalar exterior comparison SX1–SX13](THREE_CELL_SCALAR_EXTERIOR_GAP.md)
+The [scalar exterior comparison SX1–SX14](THREE_CELL_SCALAR_EXTERIOR_GAP.md)
 concerns the **existence** side of the degree argument. Throughout
 \([.899,1)\) the full-label scalar alternative to degree entry must
 be ordinary. Each adjusted contrast exceeds .01 in absolute value
-somewhere in \([-4,4]\). All switches lie in \((-6,6)\), with
+somewhere in \([-4,4]\). All switches lie in \((-5,5)\), with
 an explicit total count bound. This removes even sparse infinite
 orders. The confinement proof uses a translated distance estimate
-that also holds on the actual planar interface. For
+and sharp interpolation between two ties. In the actual plane
+the union of all segments of length at most \(\sqrt{1-r^2}/r\)
+joining top ties has Gaussian mass below .60 and below .71 in
+every translate. For
 \(0<\sqrt{1-r^2}\le1/2500\) the signed position identity and
 short crossings exclude the entire scalar alternative. Every
 maximizer then has an adjusted triple tie by degree. Locating

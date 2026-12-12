@@ -368790,7 +368790,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "63c38c7ab3c174522d4d3b498eedc4849f37ba62ee2ffc806e5f91cb3a582c9e",
+            "sha256": "183f05007ddc34710e27a1c138f3bade9e94f0c4c3120a4c9566568e3f1d8801",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -369455,13 +369455,13 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SCALAR_EXTERIOR_GAP.md",
-            "sha256": "f6afd2be5d610f643ac71392e0248b4679b72e4b35022ab24f1f723dbcc3c846",
-            "locator": "SX1–SX6, grouped support gap, quantitative separation of all score pairs and explicit local count. SX7–SX9, confinement and spacing of switches, disjoint crossings and signed position identity. SX10–SX12, wall chains, Gaussian pricing and the compact remainder. SX13, translated interface distance, prices and the common mass increments"
+            "sha256": "b79a0a91f166beb34c243ce77f469ab52d03e33cb256a4c5061dc7efff2988f5",
+            "locator": "SX1–SX6, grouped support gap, quantitative separation of all score pairs and explicit local count. SX7–SX9, confinement and spacing of switches, disjoint crossings and signed position identity. SX10–SX12, sharp segment interpolation, wall chains and the compact remainder. SX13–SX14, translated interface distance, unions of short segments and common mass increments"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.899). Use SW1 to move the reference with the junction and SW10 to control the exterior. Bound the signed remainder SW9 for core and off-cone changes in at least one swept-mass frame. For |p|<=.1, SW14 reduces the problem to the inner integral and interactions with the exceptional set after paying for all three spectator sets. Use ILC1–ILC8 on these same changes. Connectivity after enlargement still permits components separated by small gaps. Use UC1 and UC4 to control central multiplicity. Establish entry of an actual junction into this region or exclude the branch with no such junction. Use SX13 on actual walls and SX9–SX12 on finite ordinary scalar words with all switches in (-6,6). SX7–SX9 supply degree entry for 0<sqrt(1-r^2)<=1/2500. Control additional interfaces outside the UC1 disk. Apply JA1 to short connections farther out. The BR5 doubled-angle comparison is an alternative."
+        "next_action": "Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.899). Use SW1 to move the reference with the junction and SW10 to control the exterior. Bound the signed remainder SW9 for core and off-cone changes in at least one swept-mass frame. For |p|<=.1, SW14 reduces the problem to the inner integral and interactions with the exceptional set after paying for all three spectator sets. Use ILC1–ILC8 on these same changes. Connectivity after enlargement still permits components separated by small gaps. Use UC1 and UC4 to control central multiplicity. Establish entry of an actual junction into this region or exclude the branch with no such junction. Use SX13–SX14 on actual walls and SX9–SX12 on finite ordinary scalar words with all switches in (-5,5). SX7–SX9 supply degree entry for 0<sqrt(1-r^2)<=1/2500. Control additional interfaces outside the UC1 disk. Apply JA1 to short connections farther out. The BR5 doubled-angle comparison is an alternative."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -374910,7 +374910,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "63c38c7ab3c174522d4d3b498eedc4849f37ba62ee2ffc806e5f91cb3a582c9e",
+            "sha256": "183f05007ddc34710e27a1c138f3bade9e94f0c4c3120a4c9566568e3f1d8801",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -375575,11 +375575,11 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SCALAR_EXTERIOR_GAP.md",
-            "sha256": "f6afd2be5d610f643ac71392e0248b4679b72e4b35022ab24f1f723dbcc3c846",
-            "locator": "SX1–SX6, grouped support gap, quantitative separation of all score pairs and explicit local count. SX7–SX9, confinement and spacing of switches, disjoint crossings and signed position identity. SX10–SX12, wall chains, Gaussian pricing and the compact remainder. SX13, translated interface distance, prices and the common mass increments"
+            "sha256": "b79a0a91f166beb34c243ce77f469ab52d03e33cb256a4c5061dc7efff2988f5",
+            "locator": "SX1–SX6, grouped support gap, quantitative separation of all score pairs and explicit local count. SX7–SX9, confinement and spacing of switches, disjoint crossings and signed position identity. SX10–SX12, sharp segment interpolation, wall chains and the compact remainder. SX13–SX14, translated interface distance, unions of short segments and common mass increments"
           }
         ],
-        "next_action": "Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.899). Use SW1 to move the reference with the junction and SW10 to control the exterior. Bound the signed remainder SW9 for core and off-cone changes in at least one swept-mass frame. For |p|<=.1, SW14 reduces the problem to the inner integral and interactions with the exceptional set after paying for all three spectator sets. Use ILC1–ILC8 on these same changes. Connectivity after enlargement still permits components separated by small gaps. Use UC1 and UC4 to control central multiplicity. Establish entry of an actual junction into this region or exclude the branch with no such junction. Use SX13 on actual walls and SX9–SX12 on finite ordinary scalar words with all switches in (-6,6). SX7–SX9 supply degree entry for 0<sqrt(1-r^2)<=1/2500. Control additional interfaces outside the UC1 disk. Apply JA1 to short connections farther out. The BR5 doubled-angle comparison is an alternative."
+        "next_action": "Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.899). Use SW1 to move the reference with the junction and SW10 to control the exterior. Bound the signed remainder SW9 for core and off-cone changes in at least one swept-mass frame. For |p|<=.1, SW14 reduces the problem to the inner integral and interactions with the exceptional set after paying for all three spectator sets. Use ILC1–ILC8 on these same changes. Connectivity after enlargement still permits components separated by small gaps. Use UC1 and UC4 to control central multiplicity. Establish entry of an actual junction into this region or exclude the branch with no such junction. Use SX13–SX14 on actual walls and SX9–SX12 on finite ordinary scalar words with all switches in (-5,5). SX7–SX9 supply degree entry for 0<sqrt(1-r^2)<=1/2500. Control additional interfaces outside the UC1 disk. Apply JA1 to short connections farther out. The BR5 doubled-angle comparison is an alternative."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -387878,7 +387878,7 @@
         "id": "GAP-PIS-THREE-CELL-SCORE-DEGREE-AND-JUNCTION-ORIENTATION",
         "kind": "gap",
         "title": "Prove a global signed score degree and exclude negative Gaussian junction indices",
-        "scope": "For actual balanced planar three-cell maximizers, prove the adjusted-score degree-one exhaustion without a spectator-omission hypothesis, and exclude negative transverse junctions and negative odd cusps. A common-support continuum forces a one-dimensional stationary exterior chart satisfying a strict translated energy floor. Shrinking junction perturbations strictly lose priced energy for either orientation. Even uniqueness of a positive junction leaves possible additional binary walls and control of the junction position. CT1–CT11 give exact circle obstructions for finite templates, fast conical tails, affine ends and fixed-sign angular modes. The conditions needed for arbitrary stationary interfaces remain open. On [3/4,1), OS4–OS7 and SX1–SX6 exclude all grouped alternatives. For r>=.899 SX10–SX12 confine every scalar switch to (-6,6), excluding all infinite orders and giving a compact finite-dimensional remainder by SX6. SX7–SX9 exclude every full-label scalar order for 0<sqrt(1-r^2)<=1/2500, giving a degree-one exhaustion without a location bound. Logarithmic mixing dissipation gives summable fixed-width interface tubes and a uniform local scalar wall count on compact subintervals of the grouped-exclusion band. Directed priced comparisons now rule out three-label ordinary scalar charts with at most one disconnected label on [39/50,9/10] and symmetric minority islands through 19/20. The folded comparison also excludes reflection-even scalar three-layer charts through sqrt(15)/4. Other repeated ordinary profiles and sparse exterior structures remain open. The joint scalar reveal comparison excludes every translated exterior window whose three quotas meet the recorded near-equal thresholds on [3/4,947/1000]. On [3/4,1) a two-wall binary chart must omit a strictly positive-price label. Reflection-odd three-wall binary charts are excluded on [39/50,1) for every inherited price.",
+        "scope": "For actual balanced planar three-cell maximizers, prove the adjusted-score degree-one exhaustion without a spectator-omission hypothesis, and exclude negative transverse junctions and negative odd cusps. A common-support continuum forces a one-dimensional stationary exterior chart satisfying a strict translated energy floor. Shrinking junction perturbations strictly lose priced energy for either orientation. Even uniqueness of a positive junction leaves possible additional binary walls and control of the junction position. CT1–CT11 give exact circle obstructions for finite templates, fast conical tails, affine ends and fixed-sign angular modes. The conditions needed for arbitrary stationary interfaces remain open. On [3/4,1), OS4–OS7 and SX1–SX6 exclude all grouped alternatives. For r>=.899 SX10–SX12 confine every scalar switch to (-5,5), excluding all infinite orders and giving a compact finite-dimensional remainder by SX6. SX7–SX9 exclude every full-label scalar order for 0<sqrt(1-r^2)<=1/2500, giving a degree-one exhaustion without a location bound. Logarithmic mixing dissipation gives summable fixed-width interface tubes and a uniform local scalar wall count on compact subintervals of the grouped-exclusion band. Directed priced comparisons now rule out three-label ordinary scalar charts with at most one disconnected label on [39/50,9/10] and symmetric minority islands through 19/20. The folded comparison also excludes reflection-even scalar three-layer charts through sqrt(15)/4. Other repeated ordinary profiles and sparse exterior structures remain open. The joint scalar reveal comparison excludes every translated exterior window whose three quotas meet the recorded near-equal thresholds on [3/4,947/1000]. On [3/4,1) a two-wall binary chart must omit a strictly positive-price label. Reflection-odd three-wall binary charts are excluded on [39/50,1) for every inherited price.",
         "status": "open",
         "topic": "moments",
         "origin": "internal",
@@ -387963,11 +387963,11 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_SCALAR_EXTERIOR_GAP.md",
-            "sha256": "f6afd2be5d610f643ac71392e0248b4679b72e4b35022ab24f1f723dbcc3c846",
-            "locator": "SX1–SX6, grouped support gap, quantitative separation of all score pairs and explicit local count. SX7–SX9, confinement and spacing of switches, disjoint crossings and signed position identity. SX10–SX12, wall chains, Gaussian pricing and the compact remainder. SX13, translated interface distance, prices and the common mass increments"
+            "sha256": "b79a0a91f166beb34c243ce77f469ab52d03e33cb256a4c5061dc7efff2988f5",
+            "locator": "SX1–SX6, grouped support gap, quantitative separation of all score pairs and explicit local count. SX7–SX9, confinement and spacing of switches, disjoint crossings and signed position identity. SX10–SX12, sharp segment interpolation, wall chains and the compact remainder. SX13–SX14, translated interface distance, unions of short segments and common mass increments"
           }
         ],
-        "next_action": "Exclude finite ordinary repeated orders in the remaining gap using SX9–SX12 on [-6,6]. Localize the preimage forced by degree in the region of UC1. For the sign, use the actual geometry and nonlocal interactions along extended interfaces to constrain reversals of the tilted centroid triangle. Then exclude extra binary walls and locate the surviving junction."
+        "next_action": "Exclude finite ordinary repeated orders in the remaining gap using SX9–SX12 on [-5,5]. Localize the preimage forced by degree in the region of UC1. For the sign, use the actual geometry and nonlocal interactions along extended interfaces to constrain reversals of the tilted centroid triangle. Then exclude extra binary walls and locate the surviving junction."
       },
       {
         "id": "GAP-FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-PHYSICAL-CONTACT",
@@ -394118,19 +394118,19 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_SCALAR_EXTERIOR_GAP.md",
-            "sha256": "f6afd2be5d610f643ac71392e0248b4679b72e4b35022ab24f1f723dbcc3c846",
+            "sha256": "b79a0a91f166beb34c243ce77f469ab52d03e33cb256a4c5061dc7efff2988f5",
             "locator": "SX1–SX6, grouped support gap, quantitative separation of all score pairs and explicit local count"
           },
           {
             "path": "plurality-stability/check_three_cell_scalar_exterior_gap.py",
-            "sha256": "e619123ed704212b9372f6f976332bb81fbc9baff7f6870be665f1bc4db6bdcc",
-            "locator": "Internal directed arithmetic with Arb. Replay .venv/bin/python -B research/plurality-stability/check_three_cell_scalar_exterior_gap.py. The check covers 3535 rectangles, the finite switch constants and 368 slabs for the translated test."
+            "sha256": "37061dce7786c8c194e5ff200e908835b28eca866683fb6e16e720047e034529",
+            "locator": "Internal directed arithmetic with Arb. Replay .venv/bin/python -B research/plurality-stability/check_three_cell_scalar_exterior_gap.py. The check covers 3535 rectangles, the finite switch constants and 684 slabs for the translated test."
           }
         ],
         "topic": "moments",
         "origin": "internal",
         "dependency_coverage": "partial",
-        "assessment": "Internal directed arithmetic with Arb. Replay .venv/bin/python -B research/plurality-stability/check_three_cell_scalar_exterior_gap.py. The check covers 3535 rectangles, the finite switch constants and 368 slabs for the translated test."
+        "assessment": "Internal directed arithmetic with Arb. Replay .venv/bin/python -B research/plurality-stability/check_three_cell_scalar_exterior_gap.py. The check covers 3535 rectangles, the finite switch constants and 684 slabs for the translated test."
       },
       {
         "id": "PIS-THREE-CELL-SCALAR-EXTERIOR-SWITCH-CANCELLATION",
@@ -394141,12 +394141,12 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_SCALAR_EXTERIOR_GAP.md",
-            "sha256": "f6afd2be5d610f643ac71392e0248b4679b72e4b35022ab24f1f723dbcc3c846",
+            "sha256": "b79a0a91f166beb34c243ce77f469ab52d03e33cb256a4c5061dc7efff2988f5",
             "locator": "SX7–SX9, confinement and spacing of switches, disjoint crossings and signed position identity"
           },
           {
             "path": "plurality-stability/check_three_cell_scalar_exterior_gap.py",
-            "sha256": "e619123ed704212b9372f6f976332bb81fbc9baff7f6870be665f1bc4db6bdcc",
+            "sha256": "37061dce7786c8c194e5ff200e908835b28eca866683fb6e16e720047e034529",
             "locator": "Internal finite argument. Replay .venv/bin/python -B research/plurality-stability/check_three_cell_scalar_exterior_gap.py for the Arb checks on prices, spacing and the two, three and four crossing bounds. No independent review."
           }
         ],
@@ -394159,42 +394159,47 @@
         "id": "PIS-THREE-CELL-SCALAR-EXTERIOR-CONFINEMENT",
         "kind": "claim",
         "title": "Every stationary scalar alternative has only finitely many switches in a fixed interval",
-        "scope": "Under SX1 and SX2 for .899<=r<1 every switch lies in (-6,6). The remaining alternatives have a compact finite-dimensional parameterization, allowing coincident positions. This excludes every infinite word including sparse orders on the tails. It does not exclude every finite repeated word.",
+        "scope": "Under SX1 and SX2 for .899<=r<1 every switch lies in (-5,5). The remaining alternatives have a compact finite-dimensional parameterization, allowing coincident positions. This excludes every infinite word including sparse orders on the tails. It does not exclude every finite repeated word.",
         "status": "proved",
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_SCALAR_EXTERIOR_GAP.md",
-            "sha256": "f6afd2be5d610f643ac71392e0248b4679b72e4b35022ab24f1f723dbcc3c846",
-            "locator": "SX10–SX12, wall chains, Gaussian pricing and the compact remainder"
+            "sha256": "b79a0a91f166beb34c243ce77f469ab52d03e33cb256a4c5061dc7efff2988f5",
+            "locator": "SX10–SX12, sharp segment interpolation, wall chains and the compact remainder"
           },
           {
             "path": "plurality-stability/check_three_cell_scalar_exterior_gap.py",
-            "sha256": "e619123ed704212b9372f6f976332bb81fbc9baff7f6870be665f1bc4db6bdcc",
-            "locator": "Internal proof with directed constants. Replay .venv/bin/python -B research/plurality-stability/check_three_cell_scalar_exterior_gap.py. All 368 slabs pass. The compact remainder is open."
+            "sha256": "37061dce7786c8c194e5ff200e908835b28eca866683fb6e16e720047e034529",
+            "locator": "Internal proof with directed constants. Replay .venv/bin/python -B research/plurality-stability/check_three_cell_scalar_exterior_gap.py. All 684 slabs pass. The compact remainder is open."
           }
         ],
         "topic": "moments",
         "origin": "internal",
         "dependency_coverage": "partial",
-        "assessment": "Internal proof with directed constants. Replay .venv/bin/python -B research/plurality-stability/check_three_cell_scalar_exterior_gap.py. All 368 slabs pass. The compact remainder is open."
+        "assessment": "Internal proof with directed constants. Replay .venv/bin/python -B research/plurality-stability/check_three_cell_scalar_exterior_gap.py. All 684 slabs pass. The compact remainder is open."
       },
       {
         "id": "PIS-THREE-CELL-TRANSLATED-INTERFACE-DISTANCE",
         "kind": "claim",
         "title": "Translated Gaussian neighborhoods of the actual score ties have a common energy bound",
-        "scope": "For every actual balanced planar maximizer at 0<r<1, SX13 bounds the integrated Gaussian tail of distance to the adjusted top ties, jointly with the translated label prices and all inward mass increments. No assumption on interface topology or regularity.",
+        "scope": "For every actual balanced planar maximizer at 0<r<1, SX13 bounds the integrated Gaussian tail of distance to the adjusted top ties, jointly with the translated label prices and all inward mass increments. No assumption on interface topology or regularity. SX14 controls all segments of length at most sqrt(1-r^2)/r joining top ties. On [.899,1) their union has Gaussian measure below .60 at the origin and below .71 in every translate.",
         "status": "proved",
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_SCALAR_EXTERIOR_GAP.md",
-            "sha256": "f6afd2be5d610f643ac71392e0248b4679b72e4b35022ab24f1f723dbcc3c846",
-            "locator": "SX13, translated interface distance, prices and the common mass increments"
+            "sha256": "b79a0a91f166beb34c243ce77f469ab52d03e33cb256a4c5061dc7efff2988f5",
+            "locator": "SX13–SX14, translated interface distance, unions of short segments and common mass increments"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_scalar_exterior_gap.py",
+            "sha256": "37061dce7786c8c194e5ff200e908835b28eca866683fb6e16e720047e034529",
+            "locator": "SX14 bounds from the symmetric slab and the rate intervals of SX5. Run .venv/bin/python -B research/plurality-stability/check_three_cell_scalar_exterior_gap.py."
           }
         ],
         "topic": "moments",
         "origin": "internal",
         "dependency_coverage": "partial",
-        "assessment": "Analytic derivation from Gaussian likelihood ratios and TD1. No sharp lower bound for the distance term is asserted."
+        "assessment": "Analytic derivation from Gaussian likelihood ratios and TD1, with Arb checks for the short-segment bounds. No sharp lower bound for the distance term is asserted."
       }
     ],
     "implications": [
@@ -622853,7 +622858,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SCALAR_EXTERIOR_GAP.md",
-          "sha256": "f6afd2be5d610f643ac71392e0248b4679b72e4b35022ab24f1f723dbcc3c846",
+          "sha256": "b79a0a91f166beb34c243ce77f469ab52d03e33cb256a4c5061dc7efff2988f5",
           "locator": "SX1–SX6, grouped support gap, quantitative separation of all score pairs and explicit local count"
         },
         "dependency_coverage": "partial"
@@ -622870,7 +622875,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SCALAR_EXTERIOR_GAP.md",
-          "sha256": "f6afd2be5d610f643ac71392e0248b4679b72e4b35022ab24f1f723dbcc3c846",
+          "sha256": "b79a0a91f166beb34c243ce77f469ab52d03e33cb256a4c5061dc7efff2988f5",
           "locator": "SX7–SX9, confinement and spacing of switches, disjoint crossings and signed position identity"
         },
         "dependency_coverage": "partial"
@@ -622886,22 +622891,23 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SCALAR_EXTERIOR_GAP.md",
-          "sha256": "f6afd2be5d610f643ac71392e0248b4679b72e4b35022ab24f1f723dbcc3c846",
-          "locator": "SX10–SX12, wall chains, Gaussian pricing and the compact remainder"
+          "sha256": "b79a0a91f166beb34c243ce77f469ab52d03e33cb256a4c5061dc7efff2988f5",
+          "locator": "SX10–SX12, sharp segment interpolation, wall chains and the compact remainder"
         },
         "dependency_coverage": "partial"
       },
       {
         "id": "DERIVE-PIS-THREE-CELL-TRANSLATED-INTERFACE-DISTANCE",
         "premises": [
-          "PIS-THREE-CELL-UNIQUE-BALANCING-TRANSLATION"
+          "PIS-THREE-CELL-UNIQUE-BALANCING-TRANSLATION",
+          "PIS-THREE-CELL-PRICED-JUNCTION-RANK"
         ],
         "conclusion": "PIS-THREE-CELL-TRANSLATED-INTERFACE-DISTANCE",
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_SCALAR_EXTERIOR_GAP.md",
-          "sha256": "f6afd2be5d610f643ac71392e0248b4679b72e4b35022ab24f1f723dbcc3c846",
-          "locator": "SX13, translated interface distance, prices and the common mass increments"
+          "sha256": "b79a0a91f166beb34c243ce77f469ab52d03e33cb256a4c5061dc7efff2988f5",
+          "locator": "SX13–SX14, translated interface distance, unions of short segments and common mass increments"
         },
         "dependency_coverage": "partial"
       }
@@ -1000940,7 +1000946,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "63c38c7ab3c174522d4d3b498eedc4849f37ba62ee2ffc806e5f91cb3a582c9e",
+          "sha256": "183f05007ddc34710e27a1c138f3bade9e94f0c4c3120a4c9566568e3f1d8801",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1006857,7 +1006863,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_SCALAR_EXTERIOR_GAP.md",
-          "sha256": "f6afd2be5d610f643ac71392e0248b4679b72e4b35022ab24f1f723dbcc3c846",
+          "sha256": "b79a0a91f166beb34c243ce77f469ab52d03e33cb256a4c5061dc7efff2988f5",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-SCALAR-EXTERIOR-CONTAST-GAP",
@@ -1006880,16 +1006886,17 @@
             "GAP-PIS-THREE-CELL-SCORE-DEGREE-AND-JUNCTION-ORIENTATION"
           ],
           "statements": [],
-          "explanation": "SX1–SX6, grouped support gap, quantitative separation of all score pairs and explicit local count. SX7–SX9, confinement and spacing of switches, disjoint crossings and signed position identity. SX10–SX12, wall chains, Gaussian pricing and the compact remainder. SX13, translated interface distance, prices and the common mass increments"
+          "explanation": "SX1–SX6, grouped support gap, quantitative separation of all score pairs and explicit local count. SX7–SX9, confinement and spacing of switches, disjoint crossings and signed position identity. SX10–SX12, sharp segment interpolation, wall chains and the compact remainder. SX13–SX14, translated interface distance, unions of short segments and common mass increments"
         },
         {
           "path": "plurality-stability/check_three_cell_scalar_exterior_gap.py",
-          "sha256": "e619123ed704212b9372f6f976332bb81fbc9baff7f6870be665f1bc4db6bdcc",
+          "sha256": "37061dce7786c8c194e5ff200e908835b28eca866683fb6e16e720047e034529",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-SCALAR-EXTERIOR-CONTAST-GAP",
             "PIS-THREE-CELL-SCALAR-EXTERIOR-SWITCH-CANCELLATION",
-            "PIS-THREE-CELL-SCALAR-EXTERIOR-CONFINEMENT"
+            "PIS-THREE-CELL-SCALAR-EXTERIOR-CONFINEMENT",
+            "PIS-THREE-CELL-TRANSLATED-INTERFACE-DISTANCE"
           ],
           "dependencies": [
             "PIS-THREE-CELL-PRICED-JUNCTION-RANK",
@@ -1006901,7 +1006908,7 @@
           ],
           "gaps": [],
           "statements": [],
-          "explanation": "Internal directed arithmetic with Arb. Replay .venv/bin/python -B research/plurality-stability/check_three_cell_scalar_exterior_gap.py. The check covers 3535 rectangles, the finite switch constants and 368 slabs for the translated test."
+          "explanation": "Internal directed arithmetic with Arb. Replay .venv/bin/python -B research/plurality-stability/check_three_cell_scalar_exterior_gap.py. The check covers 3535 rectangles, the finite switch constants and 684 slabs for the translated test."
         }
       ]
     },

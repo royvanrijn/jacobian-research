@@ -8,7 +8,7 @@ in **every** translate. We prove two restrictions.
    by more than .01 somewhere on \([-4,4]\). This excludes the
    entire fractional alternative, including a shared pair repeated
    on arbitrarily many intervals. All switches of any remaining
-   profile must lie in \((-6,6)\). There is a uniform finite
+   profile must lie in \((-5,5)\). There is a uniform finite
    bound on their total number in the remaining band.
 2. For \(0<\sqrt{1-r^2}\le1/2500\) **no** full-label
    one-dimensional profile of this kind exists. This includes
@@ -368,10 +368,10 @@ repeated labels.
 ## Confinement for the whole gap
 
 Return to arbitrary \(.899\le r<1\). Under (SX1)–(SX2) every
-switch lies in \((-6,6)\). In particular **no infinite word**,
+switch lies in \((-5,5)\). In particular **no infinite word**,
 even with increasingly sparse switches on both tails, can
 occur in this scalar reduction. By (SX6) the total number is
-less than \(3[100\mathrm e/\lambda^2+2\log 100]\). For the
+less than \(3[81\mathrm e/\lambda^2+2\log 100]\). For the
 remaining finite words we can restrict to \(h>1/2500\) by
 (SX7)–(SX9).
 
@@ -402,9 +402,67 @@ Equivalently one can work with the set \(rE\) in source
 coordinates, noise width \(h\) and integration density of
 standard deviation \(r\).
 
+### Sharp interpolation on a segment between ties
+
+There is a stronger test when the point lies **between**
+two top ties. It works in any dimension. Let the endpoints
+be at distance \(2a\lambda\) apart, \(a>0\), and parameterize
+the segment in units of \(\lambda\) by \(-a\le u\le a\)
+about the midpoint. For \(p\in[1/2,1)\) define \(c=c(a,p)\)
+by
+\[
+        L_a(c)=p,\qquad L_u(c)=\Phi(c+u)+\Phi(c-u)-1 .
+\]
+If a label has raw probability at most \(p\) at both ends,
+its probability at parameter \(u\) is at most \(L_u(c)\).
+A centered slab of half-width \(c\) in source noise units
+attains all these bounds simultaneously.
+
+Indeed, in the source coordinate along the line, centered at
+the source midpoint and scaled by \(h\), the three densities
+are \(f_v(z)=\phi(z-v)\) for \(v=-a,u,a\). Other coordinates
+have a common independent law. For \(|u|<a\) choose positive
+\(b_-,b_+\) so that
+\[
+              b_-f_{-a}(z)+b_+f_a(z)=f_u(z)
+                  \quad\text{at }z=\pm c .
+\]
+After division by \(f_u\) the coefficients of the two
+exponentials are positive since their exponents have opposite
+signs. Explicitly the ratio is
+\[
+ \frac{\sinh((a-u)c)e^{-(a+u)z}
+          +\sinh((a+u)c)e^{(a-u)z}}{\sinh(2ac)} .
+\]
+It is strictly convex, below 1 between the two roots and
+above 1 outside. Integrate the difference of the label and
+the slab against \(f_u-b_-f_{-a}-b_+f_a\) to prove the claim.
+The endpoints themselves need no interpolation.
+
+Here \(c\ge a\), since \(L_a(a)<1/2\). Differentiating gives
+\[
+ \frac{dL_u(c(a,p))}{dp}
+   =e^{(a^2-u^2)/2}\frac{\cosh(cu)}{\cosh(ca)}
+   \le 2e^{(a-|u|)((a+|u|)/2-c)}\le2 .
+\]
+Use \(p=(1+\beta_i-\beta_*)/2\) as in (SX10). The span
+is below 1 for the prices considered here. For any point
+\(t\) of the segment,
+\[
+ 1-P_i(rt)+2\beta_i
+ \ge 1-L_u(c(a,1/2))+2\beta_*+(\beta_i-\beta_*)
+ \ge 2\bar\Phi(c(a,1/2))+2\beta_*+(\beta_i-\beta_*) .
+\]
+The bound at the midpoint applies throughout the segment
+because \(L_u\) is largest at \(u=0\). Since \(L_a(c)\)
+decreases with \(a\), the cost \(2\bar\Phi(c(a,1/2))\)
+decreases with the length. One can use the best available
+pointwise bound. The charges from different segments cannot
+be added on their overlap.
+
 ### The chain forced by one distant switch
 
-Suppose there is a switch at or beyond 6. Write \(s\) for the
+Suppose there is a switch at or beyond 5. Write \(s\) for the
 right side of the span inequality in (SX1).
 For a switch \(y\) with previous switch \(x\) (possibly
 \(-\infty\)), the label on \((x,y)\) contributes at least
@@ -412,66 +470,54 @@ For a switch \(y\) with previous switch \(x\) (possibly
 \[
              \Phi(ky)+\Phi((ry-x)/h)\le 3/2+s/2 .
 \]
-For the first switch at or beyond 6 the same inequality holds
-with \(y\) decreased to 6, since both terms increase. For
-\(3/2\le y\le6\), this implies
+For the first switch at or beyond 5 the same inequality holds
+with \(y\) decreased to 5, since both terms increase. For
+\(3/2\le y\le5\), this implies
 \[
  (y-x)/h\le D,\qquad
- D=\max_{v\in\{3k/2,6k\}}
+ D=\max_{v\in\{3k/2,5k\}}
                 [v+\Phi^{-1}(3/2+s/2-\Phi(v))].                 \tag{SX11}
 \]
 Indeed \(\Phi(v)+\Phi(D-v)\) is smallest at an endpoint
 on this segment, by its derivative. Both quantile arguments
 are in \((1/2,1)\) on the slabs below. In particular a
 previous switch exists. Starting with the last switch below
-6, which is at least \(6-hD\), follow the successive switches
+5, which is at least \(5-hD\), follow the successive switches
 backward to the first at or below \(3/2\). This takes finitely
 many steps by local finiteness. We obtain a chain of full gaps
-of length at most \(hD\), spanning at least \(4.5-hD\).
+of length at most \(hD\), spanning at least \(3.5-hD\).
 
 ### The Gaussian cost of a chain
 
-On each gap of length \(l\) the function
-\(w(t)=\bar\Phi(\operatorname{dist}(t,E)/\lambda)\) has
-ordinary mean \(g(l/\lambda)\), where
+Apply the segment test on each of the full gaps, ignoring
+the nonnegative price surplus. Their lengths in units of
+\(\lambda\) are at most \(rD\). Center the translated
+standard Gaussian at the midpoint of the entire chain. As
+in (SX10), the following cost cannot exceed \(N_T-2\beta_*\):
 \[
- g(u)=\bar\Phi(u/2)+2[\phi(0)-\phi(u/2)]/u
+        2\bar\Phi(c(rD/2,1/2))\,
+           [2\Phi((3.5-hD)/2)-1] .                            \tag{SX12}
 \]
-is decreasing. To integrate against the Gaussian density
-\(p\) centered at the midpoint of the entire chain, on each
-gap take the second primitive \(H\) of \(w-g(l/\lambda)\)
-starting with zero value and derivative at its left end.
-Both terminal data vanish by symmetry and zero mean.
-The first primitive is nonnegative on the left half since
-\(w\) decreases there to the midpoint and has the same
-average on either half. By symmetry of \(H\) this gives
-\[
- 0\le H\le [1/2-g(l/\lambda)]l^2/8 .
-\]
-Two integrations by parts charge a total error bounded by
-the common upper bound on \(H\) times
-\(\int(p'')_-=2\phi(1)\). Using \(l/\lambda\le rD\), the
-left side of (SX10) for this choice of center is at least
-\[
-  g(rD)[2\Phi((4.5-hD)/2)-1]
-        -(1/2-g(rD))(hD)^2\phi(1)/4 .                           \tag{SX12}
-\]
+Indeed the chain has at least the displayed Gaussian mass.
+Off the chain the cost above \(2\beta_*\) is nonnegative.
 
 It remains to check that (SX12) exceeds the cap in (SX10).
 If \(h\le 1/2500\) the earlier exclusion already applies.
-Otherwise \(1/5000<k<.231\). The directed checker uses 368
+Otherwise \(1/5000<k<.231\). The directed checker uses 684
 consecutive intervals \([l,u]\) in \(k\). Compute
 \(r_-=(1-u^2)/(1+u^2)\), \(r_+=(1-l^2)/(1+l^2)\),
 \(h_+=2u/(1+u^2)\). For both \(s\) and the cap use upper
 bounds with \(N_T\) evaluated at \(r_-\), the subtracted
 angle and \(1-r\) evaluated at \(r_+\), and the exponential
 evaluated at \(r_-\). In (SX11) enlarge the segment to
-\([3l/2,6u]\) with this same upper span, obtaining \(D_+\).
+\([3l/2,5u]\) with this same upper span, obtaining \(D_+\).
 The inequality at both endpoints suffices throughout, since
 \(\Phi(v)+\Phi(D_+-v)\) is unimodal. In (SX12) use \(h_+ D_+\)
-for the maximum physical gap and \(g(r_+D_+)\) for the lower
-mean. The verified gap length bound is below .751 and the
-minimum excess over (SX10) is above .0118. This contradiction
+for the maximum physical gap and \(r_+D_+/2\) for the upper
+half-length in noise units. Bisection proposes an upper bound
+on \(c\), verified by substitution into \(L_a\).
+The gap length bound is below .737 and the minimum excess
+of (SX12) over the cap in (SX10) is above .0027. This contradiction
 and reflection prove confinement.
 
 ### A closed finite-dimensional obstruction
@@ -484,11 +530,11 @@ one can parameterize them by a finite union of compact sets
 of ordered wall positions, prices and rates. To include
 limits allow coincident positions, with zero length intervals
 ignored. For the switch count use the uniform integer ceiling
-of (SX6) with \(L=6,\ \lambda=1/2500\). There is no need to
+of (SX6) with \(L=5,\ \lambda=1/2500\). There is no need to
 impose strict mass inequalities in this compact reduction.
-Each label has an incident switch \(a\in[-6,6]\), hence
+Each label has an incident switch \(a\in[-5,5]\), hence
 \[
-        \max_{|t|\le6} P_i(t)\ge 1/3+\beta_i>1/4 .
+        \max_{|t|\le5} P_i(t)\ge 1/3+\beta_i>1/4 .
 \]
 The last comparison follows from (SX1) and
 \(\alpha/(2\pi)<1/12\) on this band. Retain the closed
@@ -507,7 +553,7 @@ are bounded and closed. This proves compactness.
 This reduction alone does not exclude a finite repeated
 word. The count from interpolation is large. An actual search
 can cut a proposed chain at **any** place using (SX10) and
-the full mean on each gap before branching on further labels.
+the segment test on each gap before branching on further labels.
 
 ## A test on the actual planar interface
 
@@ -535,12 +581,15 @@ at width \(h\) centered at \(rt\). Integrate at \(t=b+X\)
 with label \(A(rb+X)\). On adding twice the price the
 surviving price term is \(2\beta_*+3(\beta_i-\beta_*)/2\).
 Use [TD1](THREE_CELL_TRANSLATION_DEGREE_AND_UNBOUNDEDNESS.md#the-unique-balancing-translation)
-from \(rb\) inward and telescope to zero. For a scalar profile satisfying (SX2) the same
-proof gives (SX13) with its own masses and energy on taking
-\(E_A\) to be its switches and \(X\) scalar. The telescope
-uses the stationary winner inequality alone.
+from \(rb\) inward and telescope to zero. For a scalar
+profile satisfying (SX2) take its own mass map, its switches
+and scalar \(X\). The right side then becomes
+\(1-\mathscr F(B)-2\beta_*\), since its unshifted masses
+need not be balanced. The telescope uses the stationary
+winner inequality alone.
 
-For \(b=0\) the upper bound on the distance term alone is
+For a balanced planar maximizer at \(b=0\) the upper bound
+on the distance term alone is
 \(1-S_r(A)-\beta_*/2\). At every center the term is
 \(\int_0^\infty\phi(u)\Pr(\operatorname{dist}(b+X,E_A)
 \le\lambda u)\,du\) by Fubini, so the estimate constrains
@@ -550,6 +599,31 @@ attained by the simplex at even one positive radius would
 conflict with the
 [translated core examples A3](MANY_SAMPLE_GAUSSIAN_EROSION.md#a3-a-balanced-competitor-improves-the-simplex-at-every-positive-radius).
 No such bound enters the comparison.
+
+For \(L>0\) let \(H_L\) be the union of **all** closed
+segments of length at most \(L\lambda\) between two points
+of \(E_A\), including those of length zero. This set is
+closed by compactness of the possible endpoints over a
+bounded set. The same proof with the segment test gives
+\[
+ 2\bar\Phi(c(L/2,1/2))\,\gamma_2(H_L-b)
+ +\sum_i(\beta_i-\beta_*)M_i(rb)
+ +\sum_{n\ge1}|M(r^n b)-M(r^{n+1}b)|^2
+ \le 1-S_r(A)-2\beta_* .                                      \tag{SX14}
+\]
+A segment of zero length uses the tie bound directly.
+Off the union, \(1-P_i(rt)+2\beta_i\ge 2\beta_*+(\beta_i-\beta_*)\).
+For \(L=1\), \(c(1/2,1/2)<.763\) gives a coefficient above
+.445. On \([.899,1)\), (SX1) gives \(N_T-2\beta_*<.314\)
+and \(N_T-\beta_*<.266\), verified on the same rate slabs
+as (SX5). At \(b=0\) the price sum in (SX14) is
+\(-\beta_*\) by balance. Thus **every** maximizer in this
+range satisfies
+\[
+      \sup_b\gamma_2(H_1-b)<.71,\qquad \gamma_2(H_1)<.60 .
+\]
+These tests need neither the worst-ratio assumption nor a
+bound on the number, tags or orientation of the segments.
 
 ## Consequences for actual maximizers
 
@@ -576,7 +650,8 @@ Run the scalar check from the repository root.
 ~~~
 
 The check covers the rectangles of (SX3)–(SX5), the
-finite switch constants and the slabs of (SX10)–(SX12).
+finite switch constants, the slabs of (SX10)–(SX12) and
+the chord constants in (SX14).
 The explicit range above is for degree entry. The
 unrestricted simplex interval is recorded separately in
 the [coverage ledger](THREE_CELL_COVERAGE.md).
