@@ -74,6 +74,17 @@ divergence test RR20 fails even with exact two-step slack and
 balanced variations. A comparison coupling different receivers
 of the same maximizer remains possible.
 
+A [two-center comparison, BC1–BC7](THREE_CELL_BALANCED_CENTERS.md)
+counts preimages of **one target** at the enlarged conditional
+standard deviation \(\sqrt{8/5}\sqrt{1-r^2}\). At a worst witness
+throughout the gap, the disk \(B_{.1}\) contains at most two
+balanced centers. They are regular and separated by more than
+\(1.55\sqrt{8/5}\sqrt{1-r^2}/r\). At \(\theta\le10^{-48}\)
+there is exactly one preimage there of every target within
+\(1/40000\) of balance in total variation, including the priced
+target. The actual winner uses standard deviation \(\sqrt{1-r^2}\).
+Preventing a fold between these scales remains open.
+
 ## The .920 checkpoint
 
 Dimension reduction applies to the actual maximizers. Use the same

@@ -368659,7 +368659,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "b5eb83e5b70abe693919a2b9cd7e54a090ea96e8ab3cf1f5dd7b4d646ee695a6",
+            "sha256": "31392c1bf44790dfe10e0afc4007ff1f9e2b8c9feed61845612b9f09f2b52fed",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -369251,11 +369251,16 @@
             "path": "plurality-stability/THREE_CELL_RANK_ROUNDING.md",
             "sha256": "88d8f66515745691d9de2aad7c6133ecfcf9e797c336c8d99a91f25fa60d9f76",
             "locator": "RR18–RR20, positive orientation loss, rigidity of a sharp fixed score rule and the curl obstruction"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_BALANCED_CENTERS.md",
+            "sha256": "4d5575c06b6f6840e41f7906c20408d79d89e16a0510fe015a770cd923ef993a",
+            "locator": "BC1–BC7, the single-target count, conditional prediction, shared mass support and packing"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Use different receivers of the same maximizing partition jointly in RR9. The pointwise determinant and divergence test in RR20 fails even with ordinary balance. Control opposite signs in the same score component and the geometry of the common exceptional set."
+        "next_action": "Use the common two-step slack and shared mass support to prevent folds between variances 8(1-r^2)/5 and 1-r^2. The unique central inverse at degree one in BC1 counts the wider windows only. Control actual interfaces and the exterior as well."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -374704,7 +374709,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "b5eb83e5b70abe693919a2b9cd7e54a090ea96e8ab3cf1f5dd7b4d646ee695a6",
+            "sha256": "31392c1bf44790dfe10e0afc4007ff1f9e2b8c9feed61845612b9f09f2b52fed",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -375296,9 +375301,14 @@
             "path": "plurality-stability/THREE_CELL_RANK_ROUNDING.md",
             "sha256": "88d8f66515745691d9de2aad7c6133ecfcf9e797c336c8d99a91f25fa60d9f76",
             "locator": "RR18–RR20, positive orientation loss, rigidity of a sharp fixed score rule and the curl obstruction"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_BALANCED_CENTERS.md",
+            "sha256": "4d5575c06b6f6840e41f7906c20408d79d89e16a0510fe015a770cd923ef993a",
+            "locator": "BC1–BC7, the single-target count, conditional prediction, shared mass support and packing"
           }
         ],
-        "next_action": "Use different receivers of the same maximizing partition jointly in RR9. The pointwise determinant and divergence test in RR20 fails even with ordinary balance. Control opposite signs in the same score component and the geometry of the common exceptional set."
+        "next_action": "Use the common two-step slack and shared mass support to prevent folds between variances 8(1-r^2)/5 and 1-r^2. The unique central inverse at degree one in BC1 counts the wider windows only. Control actual interfaces and the exterior as well."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -391995,6 +392005,29 @@
             "value": 1
           }
         ]
+      },
+      {
+        "id": "PIS-THREE-CELL-BALANCED-CENTERS",
+        "kind": "claim",
+        "title": "At most two central balanced windows and a unique one under degree one",
+        "scope": "For .899<=r<1 and two-step slack at most .0601(1-r^2)/r^2, the planar window with mean rx and variance 8(1-r^2)/5 has at most two balanced centers on the closed receiver disk of radius .1. They are separated and BC1 controls near-balanced derivatives. A degree-one boundary test gives unique inversion on a total variation neighborhood of radius 1/40000, automatic at a worst ratio for theta<=10^-48. No count at the narrower winner variance is inferred.",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_BALANCED_CENTERS.md",
+            "sha256": "4d5575c06b6f6840e41f7906c20408d79d89e16a0510fe015a770cd923ef993a",
+            "locator": "BC1–BC7, the single-target count, conditional prediction, shared mass support and packing"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_balanced_centers.py",
+            "sha256": "6e09d91b20e604915ec21401cb739b33f53e902226d3eb26365b8d2af7ada612",
+            "locator": "Written proof with a directed Arb and integer check. The support price proposals have no proof role. No independent review or formal verification."
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Written proof with a directed Arb and integer check. The support price proposals have no proof role. No independent review or formal verification."
       }
     ],
     "implications": [
@@ -619561,6 +619594,23 @@
           "sha256": "64477799b891b9ef0f12427c08d7d53a2f7cfeb3e06566203fc9cbd1caa833c3",
           "locator": "The cyclotomic resolvent and the Jacobian example, equations (2)–(3)"
         }
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-BALANCED-CENTERS",
+        "premises": [
+          "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO",
+          "PIS-THREE-CELL-RANK-ROUNDING",
+          "EXT-PIS-BORELL-TWO-SET-GAUSSIAN-COMPARISON",
+          "PIS-THREE-CELL-REGRET-PHASE-CLEARING-AND-CUTS"
+        ],
+        "conclusion": "PIS-THREE-CELL-BALANCED-CENTERS",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_BALANCED_CENTERS.md",
+          "sha256": "4d5575c06b6f6840e41f7906c20408d79d89e16a0510fe015a770cd923ef993a",
+          "locator": "BC1–BC7, the single-target count, conditional prediction, shared mass support and packing"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -996998,7 +997048,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "b5eb83e5b70abe693919a2b9cd7e54a090ea96e8ab3cf1f5dd7b4d646ee695a6",
+          "sha256": "31392c1bf44790dfe10e0afc4007ff1f9e2b8c9feed61845612b9f09f2b52fed",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -997100,7 +997150,8 @@
             "PIS-THREE-CELL-RANK-ROUNDING",
             "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO",
             "PIS-THREE-CELL-SCORE-MULTIPLICITY-BUDGET",
-            "PIS-THREE-CELL-SHARP-ROUNDING-OBSTRUCTION"
+            "PIS-THREE-CELL-SHARP-ROUNDING-OBSTRUCTION",
+            "PIS-THREE-CELL-BALANCED-CENTERS"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1001714,6 +1001765,37 @@
           "gaps": [],
           "statements": [],
           "explanation": "Unrestricted ray-class and discriminant transfer, matching lower exponents, and explicit Kummer asymptotics for the fixed cyclotomic resolvent."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_BALANCED_CENTERS.md",
+          "sha256": "4d5575c06b6f6840e41f7906c20408d79d89e16a0510fe015a770cd923ef993a",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-BALANCED-CENTERS"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO",
+            "PIS-THREE-CELL-RANK-ROUNDING",
+            "EXT-PIS-BORELL-TWO-SET-GAUSSIAN-COMPARISON",
+            "PIS-THREE-CELL-REGRET-PHASE-CLEARING-AND-CUTS"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [],
+          "explanation": "BC1–BC7, the single-target count, conditional prediction, shared mass support and packing"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_balanced_centers.py",
+          "sha256": "6e09d91b20e604915ec21401cb739b33f53e902226d3eb26365b8d2af7ada612",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-BALANCED-CENTERS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Written proof with a directed Arb and integer check. The support price proposals have no proof role. No independent review or formal verification."
         }
       ]
     },
