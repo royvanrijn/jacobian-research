@@ -1112,7 +1112,7 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | Explicit interior cutoff for the initial homogeneous bivariate trinomial window | Internal result | proved | [Source](image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_EXPLICIT_INTERIOR.md) |
 | Executable finite residual for the initial homogeneous bivariate trinomial theorem | Internal result | proved | [Source](image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_FINITE_CERTIFICATE.md) |
 
-**Computed obligations:** 87 unresolved; 41 resolved within their exact scope.
+**Computed obligations:** 91 unresolved; 41 resolved within their exact scope.
 
 **Assessment update needed:** GAP-FACTORIAL-EIT-V-STRICT-EXTREMUM-COMPARISON, GAP-FACTORIAL-EIT-V-ELLIPTIC-CONTINUED-DENSITY-COMPARISON now has a resolved graph state. Read the computed states below when the authored assessment still uses open-problem wording.
 

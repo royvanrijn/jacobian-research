@@ -49259,7 +49259,13 @@
         "GAP-GAUSSIAN-NONISOLATED-ZERO-LEVEL-LAPLACE",
         "GAP-GAUSSIAN-ESCAPING-ZERO-ACTION-ISOTROPIC",
         "GAP-PIS-UNIFORM-COEFFICIENTWISE-CORRELATION-CERTIFICATE",
-        "GAP-PIS-THREE-CELL-NOISE-SCALE-JUNCTION-ROUNDING"
+        "GAP-PIS-THREE-CELL-NOISE-SCALE-JUNCTION-ROUNDING",
+        "GAP-PIS-MANY-SAMPLE-FIXED-RIGIDITY",
+        "GAP-PIS-MANY-SAMPLE-MOVING-QUANTILES",
+        "GAP-PIS-MANY-SAMPLE-SHARP-PERTURBATION",
+        "GAP-PIS-MANY-SAMPLE-PERTURBATION-LIMITS",
+        "GAP-PIS-MANY-SAMPLE-CONVEX-CONDITIONING",
+        "GAP-PIS-MANY-SAMPLE-EVEN-SLAB-IMPROVEMENT"
       ],
       "scope_note": " Any specified compact semisimple G/Q and positive-dimensional Qtorus S; full H normalizingS. Marker t^dimS is least unsafe, not all larger markers classified. Native all-char0 pair versus formally-real individual factors; no arbitrary old-phase descent or worldwide-priority assertion. Actual compactQ G/H with positive-dimensionalh and xQ in hperp Lie-free. One-point zero-submersion versus globalregularzero distinct; no generalleast=e, allH classification or complex-priority claim. NativeQ/allchar0 pair and formallyreal factors separately scoped. Actual E=Qsqrt(-d),positive rationalq and chosenrationalP; no allAIform classification. Purea>=3 families have leastunsafe2 and exacteveryorder ranges. Nativeallchar0 versusformalreal factors; complexunit/geometricstrength already has known-pair antecedents.Principal-face route has no CDKW or normal-delta premise. Exact input existence iff nonideal is distinct from product-failure classification. Only stated actual rational models and their scalar extensions are covered.Exact ALG cell/action input and native moment access are assumptions for finite reconstruction; additional positive-strata hypotheses gate finite amplification. No automatic computation or nonsymmetric-measure coefficient claim. UnsafeIFFell>=2;EVERYorderseedIFF2..a,modifiedIFF2..a+1 for a>=D,notasharpgeneralDpuritycutoff. Nativeallchar0pair versusformallyrealindividualMathieufactors; honestnonsphericitybounds. ScalarcoefficientsinKonly,notO(X). EventualsafetyIFFsupport<=1;initialcancellationspreventaneveryordernonmonomialclassification. Existingall-nconstructionandsourcepinsunchanged.Promises and finite Hopf/matrix input format are explicit. Raw original PS remains guarded source/resource evidence outside document-inventory suffixes, with no coverage entry. No first-DH-algorithm or converse classification is claimed. Specificone-variableGaussian+CTansatzwithrealamplifier; noarbitrarycomplexf, fullGaussianMathieuclassificationorJacobianresolution. DLMFcontextonly,allneededidentitieslocallyderived.The sharp boundary requires at least one Laurent variable. Formal-real positivity concerns the separate Gaussian factor only. Structured Gaussian classification keeps fixed degree in EACH constrained circular pair and the full rotational weights; no arbitrary ternary/higher or r=0 arbitrary-field classification.Affine criterion allows Laurent rank zero and variance cancellation. The degree boundary requires positive Laurent rank; degree-bounded phase classes are not algebras, and no rank-zero all-field arbitrary-degree boundary or minimal ordinary total degree is asserted. DG8 gives the optimal first-moment norm-and-closure coefficient near balanced circular profiles and repairs one explicit profile at3/5, but certifies failure of its separated upper-bound criterion at7/10. The all-positive-correlation target remains open; DG10 now gives the direct lower interval through11/25. DG9 retains the exact arc interaction with a globally valid mass-dependent secant penalty. It proves the explicit restricted profile comparison at9/10, but its sufficient all-profile criterion fails at99/100 for the different bounded six-exponential profile. The all-positive-correlation target remains open. DG10 proves every balanced competitor for0<rho<=11/25 by a complete directed isolated-eigenvalue certificate; the intermediate gap before the separate qualitative near-one interval remains unresolved. The adopted ST1-ST6 proof gives a qualitatively longer direct interval strictly beyond the first scalar obstruction rho_s in(11/25,1/2); no new numerical cutoff or all-rho closure is asserted. FA1-FA7 and DG17 now give the explicit all-partition direct cutoff221/500=.442 by finite-amplitude radial/angular domination. This is global in partition distance and uses no continuation. The all-positive-correlation target remains open. GAC7 now improves the all-amplitude angular bound by preserving common moments across radii; its sharp three-type boundary loss is invisible to pairwise optimization. GAC13 gives a global finite-angular-order error uniform over all profiles on compact correlation ranges, but the coupled radial sign remains open. TME1-TME11 sharpen the first/second-harmonic tradeoff to its optimal constant, add a global shared second-mode loss, and certify the explicit radial family at3/5 for all centered unit label directions and|epsilon|<=1/40. TME6 excludes exact shared first moments as a repair for the DG39 witness. These statements do not close all positive correlations. DG20 now adopts the stronger current unrestricted all-mass scalar interval through53/100 from GH1-GH10. Earlier221/500 and finite-amplitude endpoints retain their original scopes; no all-rho closure is inferred."
     },
@@ -78306,7 +78312,11 @@
         "GAP-FACT-ERDOS404-UNIFORM-DENSE-FIBRES",
         "GAP-FACT-ERDOS404-UNIFORM-DEPTH-TWELVE-PERMANENT",
         "GAP-FACT-ERDOS404-RESTRICTED-COARSE-HIGH-COMPLETION",
-        "GAP-FACT-ERDOS404-LARGER-PRIME-MANY-RESERVOIRS"
+        "GAP-FACT-ERDOS404-LARGER-PRIME-MANY-RESERVOIRS",
+        "GAP-FACTORIAL-EIT-VI-ELLIPTIC-DYADIC-OBSTRUCTION",
+        "GAP-FACTORIAL-EIT-VI-ELLIPTIC-NEARBY-PRIME-CRITERION",
+        "GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIME-THROUGH-MILLION",
+        "GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIME-PRIME-PLUS-TEN"
       ],
       "scope_note": " The dense univariate quadratic sharp-window problem is proved by the complete divided-power argument. Its earlier partial resonance frontier and exact equivalence also yield all remaining rational pair coprimality; full binary quadratic SFC and SFC(2) remain open. The new no-carry ordinary Newton-polygon/factor-degree proof removes the height guard and strengthens a necessary dense resonance criterion. Hurwitz integrality is not asserted, and the no-height packet alone supplies no universal Dense seed. Quadraticmomentnativepolygons now transfer atalloddprimeunitconstants, withfull equalityforpdividingmomentindex and a precise genericinitialblock. Bounded degree capacities give additional necessary resonance constraints; that native-polygon packet alone supplies no full quadratic Strong Factorial seed. The existing dense quadratic/residual-coprimality equivalence extends to restricted four-term binary and five-term ternary classes by a reversible linear-adjunction proof. All four restricted members are now proved via the complete Dense theorem; full binary/SFC2/SFC3 goals are not equivalent. The dense univariate quadratic support-three Strong Factorial window is proved by an independent divided-power Hensel factorization and different argument. Existing written equivalences propagate exactly the restricted assertions; full inhomogeneous binary quadratic, SFC(2) and SFC(3) goals remain open. Every nonzero one-variable polynomial of degree at most2 satisfies the actual-support Strong Factorial window. Independently proved sparse strata extend the existing Dense equivalence to this all-support assertion. Full binary quadratic SFC, SFC2 and SFC3 are not concluded. Additional exact binary quadratic sectors: even four-term phases on b=2a,b=2c,a=c; and every nonzero g(x+y) with deg g<=2, with actual support windows. These do not prove the full binary quadratic or SFC2/SFC3 goals. Symmetric bilinear four-support and full symmetric six-support binary quadratics have all-field Strong Factorial windows, with exact four-window transport to the five-term affine-face sector. General binary quadratic SFC/SFC2/SFC3 remain OPEN; no-cross symmetric five-support is a separate OPEN target. Local quadratic face-forcing branches v2z=-1 and>=1 are excluded. Exact exceptional quadratic-family pair-coprimeness is equivalent to the still-OPEN universalT3 gate; it conditionally suffices for the existing symmetric b0 five-window. Necessary prefix starts below46 are excluded without claiming universal closure. Full binary/SFC2/SFC3 remain OPEN. Exact q1/q2 exceptional pairs are coprime; actual symmetric five-moment prefix extends through2641. The remaining q>=5 pair criterion is a new OPEN member equivalent to oldR using proved finite context, retaining oldR/U and b0 only as conditional targets. No infinite/fullbinary/SFC2/SFC3 assertion is proved."
     },
@@ -324954,9 +324964,14 @@
             "path": "factorial/image-rigidity/sources/long-eit-vi-current.tex",
             "sha256": "d038dc4dcb464c18a8df93457b862b6edbeb0583445cde0d2473ff51179bc87b",
             "locator": "Propositions prop:recurrence and prop:finite; Theorem thm:modfive"
+          },
+          {
+            "path": "factorial/image-rigidity/EIT_VI_ELLIPTIC_PRIME_NEIGHBOURS.md",
+            "sha256": "8f1bfc71ce048287463ce0d4966b4372c694c94d69e4aea9e3221e233c455334",
+            "locator": "Section 6, remaining all-index target after the nearby-prime reduction"
           }
         ],
-        "next_action": "Extend the characteristic-five matrix analysis to the remaining valuation regime or derive a recurrence resultant invariant; prove every index or identify a concrete counterexample."
+        "next_action": "Audit the proposed nearby-prime criterion. For arbitrary k, find a prime k/2<p<=k with admissible residue factor and coprime shorter row at j=k-p, or obtain a different all-index argument or an explicit common root. The reported million-index check is bounded."
       },
       {
         "id": "EXT-JC2-SANTIBANEZ-72-108-CERTIFICATES",
@@ -392270,6 +392285,442 @@
         "origin": "internal",
         "dependency_coverage": "partial",
         "assessment": "Internal directed verification with python-flint. Replay check_three_cell_posterior_rank.py with the supplied integer prices, trees and dyadic rays. All 121 PM7 and 243 PM12 leaves passed. No independent review or formal verification."
+      },
+      {
+        "id": "GAP-PIS-MANY-SAMPLE-FIXED-RIGIDITY",
+        "title": "Halfspace classification for fixed many-sample partitions",
+        "kind": "gap",
+        "status": "unverified",
+        "gap_kind": "mathematical",
+        "endpoint_role": "stronger_theorem",
+        "evidence_type": "mathematical_obligation",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "scope": "For fixed k>=3, 0<rho<1, d>=1 and any fixed balanced measurable partition of standard Gaussian space in dimension d, M_m/H_m converges to the number of its halfspace cells modulo null sets. Here M_m is the probability of unanimous agreement of m equicorrelated observations and H_m is the one-cell benchmark at mass 1/k. The leading optimum 2 is attained exactly when two cells are opposite halfspaces of mass 1/k, with arbitrary balanced subdivision of the complementary strip.",
+        "sources": [
+          {
+            "path": "plurality-stability/MANY_SAMPLE_AGREEMENT_RIGIDITY.md",
+            "sha256": "d98ef1dc8ae04e8368d66ae6a9b6890234731e10a4494b1df48d812fa5f44ef9",
+            "locator": "Sections 1–4, especially (3) and (4)"
+          }
+        ],
+        "next_action": "Audit the dimension-independent high-moment to two-copy deficit bound and its application of Gaussian noise-stability rigidity."
+      },
+      {
+        "id": "GAP-PIS-MANY-SAMPLE-MOVING-QUANTILES",
+        "title": "Moving extreme-quantile criterion for Gaussian agreement",
+        "kind": "gap",
+        "status": "unverified",
+        "gap_kind": "mathematical",
+        "endpoint_role": "stronger_theorem",
+        "evidence_type": "mathematical_obligation",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "scope": "For fixed k>=3 and 0<rho<1, with dimensions allowed to vary, a sequence of balanced k-cell partitions attains M_m/H_m -> 2 exactly when both leading cells satisfy u d_A(b+t/b) -> 0 for each fixed real t, with u, b and probit quantile deficit d_A defined in the note. The two leading cells then approach a common opposing pair of halfspaces in Gaussian measure.",
+        "sources": [
+          {
+            "path": "plurality-stability/MANY_SAMPLE_AGREEMENT_RIGIDITY.md",
+            "sha256": "d98ef1dc8ae04e8368d66ae6a9b6890234731e10a4494b1df48d812fa5f44ef9",
+            "locator": "Sections 2–4, formulas (1)–(3) and the moving-partition criterion"
+          }
+        ],
+        "next_action": "Check uniform tail tightness, generalized Gaussian quantile rearrangement, and how the two-copy deficit controls the approximating halfspaces in varying dimensions."
+      },
+      {
+        "id": "GAP-PIS-MANY-SAMPLE-SHARP-PERTURBATION",
+        "title": "Sharp worst-case Gaussian halfspace perturbation scale",
+        "kind": "gap",
+        "status": "unverified",
+        "gap_kind": "mathematical",
+        "endpoint_role": "stronger_theorem",
+        "evidence_type": "mathematical_obligation",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "scope": "Fix p=1/k with k>=3 and 0<rho<1. Over mass-p cells with one-sided deletion at most C D_m from a halfspace, the infimum of J_m(A)/H_m tends to F_rho(C) of Section 5 for each C>=0, uniformly over finite dimensions d>=1. In the notation there D_m=barPhi(h+2 sigma u) for rho<=1/2 and D_m=sigma exp(-b^2/2)/m for rho>1/2. Their powers of m are -4(1-rho) and -1/rho respectively.",
+        "sources": [
+          {
+            "path": "plurality-stability/MANY_SAMPLE_AGREEMENT_RIGIDITY.md",
+            "sha256": "d98ef1dc8ae04e8368d66ae6a9b6890234731e10a4494b1df48d812fa5f44ef9",
+            "locator": "Section 5, sharp formula, likelihood bound and construction"
+          },
+          {
+            "path": "plurality-stability/check_many_sample.py",
+            "sha256": "670c35b9cce2815c4999d6b01b3673402cd56a3e7e5df6227c5a985750cb91d8",
+            "locator": "case and main block, floating-point quadrature and central-strip samples"
+          },
+          {
+            "path": "plurality-stability/many_sample_agreement_diagnostics.txt",
+            "sha256": "1d2781ba3a3254bb683e288fc9e485b5a231e3ce5ec2847374a0286852635947",
+            "locator": "Original numerical diagnostic output at five correlations and the k=4 middle pair"
+          }
+        ],
+        "next_action": "Check the likelihood cutoff at rho=1/2, attainment by interval deletion, and the normal-tail domination in the rescaled integral."
+      },
+      {
+        "id": "GAP-PIS-MANY-SAMPLE-PERTURBATION-LIMITS",
+        "title": "Every normalized agreement limit near the same quantile slabs",
+        "kind": "gap",
+        "status": "unverified",
+        "gap_kind": "mathematical",
+        "endpoint_role": "stronger_theorem",
+        "evidence_type": "mathematical_obligation",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "scope": "For fixed k>=3, 0<rho<1 and any fixed finite d>=1, each c in [0,2] is a limit of M_m/H_m along balanced partitions converging in Gaussian measure to the same k-cell quantile slab partition.",
+        "sources": [
+          {
+            "path": "plurality-stability/MANY_SAMPLE_AGREEMENT_RIGIDITY.md",
+            "sha256": "d98ef1dc8ae04e8368d66ae6a9b6890234731e10a4494b1df48d812fa5f44ef9",
+            "locator": "Section 5, attaining 2F_rho(C) and the diagonal limit"
+          }
+        ],
+        "next_action": "Check simultaneous balance repair of both tails, suppression of the middle cells and the diagonal construction for zero."
+      },
+      {
+        "id": "GAP-PIS-MANY-SAMPLE-CONVEX-CONDITIONING",
+        "title": "Gaussian agreement comparison under convex conditioning",
+        "kind": "gap",
+        "status": "unverified",
+        "gap_kind": "mathematical",
+        "endpoint_role": "stronger_theorem",
+        "evidence_type": "mathematical_obligation",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "scope": "For m>=2 standard Gaussian observations with cross covariance rho I, 0<rho<1, condition on every observation lying in the same positive-Gaussian-mass convex set K. For measurable A contained in K, the conditional latent posterior of A is dominated in convex order by the unconditioned halfspace posterior at correlation rho and at mass equal to the conditional single-observation marginal of A. In particular its mth moment bounds conditional unanimous membership in A.",
+        "sources": [
+          {
+            "path": "plurality-stability/MANY_SAMPLE_AGREEMENT_RIGIDITY.md",
+            "sha256": "d98ef1dc8ae04e8368d66ae6a9b6890234731e10a4494b1df48d812fa5f44ef9",
+            "locator": "Section 6, conditional posterior and Caffarelli contraction"
+          }
+        ],
+        "next_action": "Check log-concavity of both tilted distributions, the contraction and probit Lipschitz bounds, and the use of the conditional marginal in the convex-order comparison."
+      },
+      {
+        "id": "GAP-PIS-MANY-SAMPLE-EVEN-SLAB-IMPROVEMENT",
+        "title": "A transverse central split improves even quantile slabs",
+        "kind": "gap",
+        "status": "unverified",
+        "gap_kind": "mathematical",
+        "endpoint_role": "stronger_theorem",
+        "evidence_type": "mathematical_obligation",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "scope": "For every even k>=4, m>=2, d>=2 and 0<rho<1, replacing the central pair of balanced quantile slabs by the split of their union at the sign of a perpendicular coordinate strictly increases unanimous agreement. The two outer halfspaces and all other labels are retained.",
+        "sources": [
+          {
+            "path": "plurality-stability/MANY_SAMPLE_AGREEMENT_RIGIDITY.md",
+            "sha256": "d98ef1dc8ae04e8368d66ae6a9b6890234731e10a4494b1df48d812fa5f44ef9",
+            "locator": "Section 7, even k and all m, including strictness of the old split"
+          },
+          {
+            "path": "plurality-stability/check_many_sample.py",
+            "sha256": "670c35b9cce2815c4999d6b01b3673402cd56a3e7e5df6227c5a985750cb91d8",
+            "locator": "case and main block, floating-point quadrature and central-strip samples"
+          },
+          {
+            "path": "plurality-stability/many_sample_agreement_diagnostics.txt",
+            "sha256": "1d2781ba3a3254bb683e288fc9e485b5a231e3ce5ec2847374a0286852635947",
+            "locator": "Original numerical diagnostic output at five correlations and the k=4 middle pair"
+          }
+        ],
+        "next_action": "Check conditional balance of both splits and strictness of the one-crossing comparison for the original central cells."
+      },
+      {
+        "id": "GAP-PIS-MANY-SAMPLE-LARGE-M-SLAB-IMPROVEMENT",
+        "title": "Transverse subdivision improves quantile slabs for large sample counts",
+        "kind": "gap",
+        "status": "unverified",
+        "gap_kind": "mathematical",
+        "endpoint_role": "stronger_theorem",
+        "evidence_type": "mathematical_obligation",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "scope": "For fixed k>=4, 0<rho<1 and d>=2 the balanced partition obtained by subdividing the central strip in a perpendicular coordinate beats the ordinary quantile slabs for all sufficiently large finite m.",
+        "sources": [
+          {
+            "path": "plurality-stability/MANY_SAMPLE_AGREEMENT_RIGIDITY.md",
+            "sha256": "d98ef1dc8ae04e8368d66ae6a9b6890234731e10a4494b1df48d812fa5f44ef9",
+            "locator": "Section 7, all k for large m"
+          }
+        ],
+        "next_action": "Check the strict gap between the maximal old interior posterior and the limiting best transverse posterior."
+      },
+      {
+        "id": "GAP-PIS-MANY-SAMPLE-TRANSVERSE-NONOPTIMAL",
+        "title": "The full transverse subdivision admits a finite-sample improvement",
+        "kind": "gap",
+        "status": "unverified",
+        "gap_kind": "mathematical",
+        "endpoint_role": "stronger_theorem",
+        "evidence_type": "mathematical_obligation",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "scope": "For k>=4, 0<rho<1, d>=2 and each finite m>=2, a balanced two-patch exchange strictly improves agreement for the partition with opposing end halfspaces and the entire middle strip subdivided in a perpendicular coordinate.",
+        "sources": [
+          {
+            "path": "plurality-stability/MANY_SAMPLE_AGREEMENT_RIGIDITY.md",
+            "sha256": "d98ef1dc8ae04e8368d66ae6a9b6890234731e10a4494b1df48d812fa5f44ef9",
+            "locator": "Section 7, further strict improvement by swapping two patches"
+          }
+        ],
+        "next_action": "Check the first variation for both labels, the strict increase along the chosen interface and feasibility of the equal-mass patch exchange."
+      },
+      {
+        "id": "GAP-FACTORIAL-EIT-VI-ELLIPTIC-DYADIC-OBSTRUCTION",
+        "title": "Dyadic exclusion of EIT VI exceptional scales",
+        "kind": "gap",
+        "status": "unverified",
+        "gap_kind": "mathematical",
+        "endpoint_role": "stronger_theorem",
+        "evidence_type": "mathematical_obligation",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "scope": "If a nonzero algebraic scale xi has vanishing remainder at some k, each dyadic place normalized by v(2)=1 satisfies v(w)=1/2 and w^2/2 reduces to 1, for w=2/(3xi)-1. In particular v(xi)=1 and every dyadic ramification index in Q(xi) is even. A single odd dyadic ramification index, and hence odd algebraic degree, excludes all indices.",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/EIT_VI_ELLIPTIC_PRIME_NEIGHBOURS.md",
+            "sha256": "8f1bfc71ce048287463ce0d4966b4372c694c94d69e4aea9e3221e233c455334",
+            "locator": "Sections 1–2, weighted dyadic paths and the critical-weight residue"
+          },
+          {
+            "path": "factorial/image-rigidity/check_elliptic_recurrence.py",
+            "sha256": "e3ded7249f2266c482c52298141367af3b90984ea4d421b9cff32525c862c759",
+            "locator": "dyadic_check through index 68"
+          },
+          {
+            "path": "factorial/image-rigidity/eit_vi_elliptic_local_checks.txt",
+            "sha256": "666d407404bf05a1398bfc3c0a31bca5e6704c83b6cbb4912a5b9569ed0d792d",
+            "locator": "Original dyadic coefficient diagnostics through index 68"
+          }
+        ],
+        "next_action": "Verify uniqueness of the valuation-minimizing paths in all residue classes and the recurrence for the critical-weight residues."
+      },
+      {
+        "id": "GAP-FACTORIAL-EIT-VI-ELLIPTIC-PRIME-POWER-ACTION",
+        "title": "Invertible prime-power action in the EIT VI twisted quotient",
+        "kind": "gap",
+        "status": "unverified",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "evidence_type": "mathematical_obligation",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "scope": "For every rational prime p>=5 and every residue-field specialization with integral t=1/(3xi), multiplication by ell^p is an invertible linear operation on the two-dimensional elliptic twisted quotient in characteristic p. Consequently reduction of the remainder at k=ap+j vanishes exactly when reduction at j does, for 0<=j<p.",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/EIT_VI_ELLIPTIC_PRIME_NEIGHBOURS.md",
+            "sha256": "8f1bfc71ce048287463ce0d4966b4372c694c94d69e4aea9e3221e233c455334",
+            "locator": "Section 3, the characteristic-p twisted derivative and multiplication by ell^p"
+          }
+        ],
+        "next_action": "Check the operator pth-power identity, freeness of the additive quotient over the parameter ring and invertibility at integral specializations."
+      },
+      {
+        "id": "GAP-FACTORIAL-EIT-VI-ELLIPTIC-FIXED-BAD-PRIME-SUPPORT",
+        "title": "Effective finite exceptional-index list for prescribed bad prime support",
+        "kind": "gap",
+        "status": "unverified",
+        "gap_kind": "mathematical",
+        "endpoint_role": "stronger_theorem",
+        "evidence_type": "mathematical_obligation",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "scope": "Let B(xi) consist of rational primes p>=5 such that v(xi)>0 at every place over p. For each fixed finite set S of rational primes, one can compute a finite superset of indices k where an EIT VI remainder vanishes for some nonzero algebraic xi with B(xi) contained in S, uniformly in the degree and height of xi.",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/EIT_VI_ELLIPTIC_PRIME_NEIGHBOURS.md",
+            "sha256": "8f1bfc71ce048287463ce0d4966b4372c694c94d69e4aea9e3221e233c455334",
+            "locator": "Sections 3–4, equation (3) and the smooth-neighbour Pell cutoff"
+          }
+        ],
+        "next_action": "Check the reduction to smooth pairs and the valuation bound ensuring the Pell enumeration terminates with complete coverage."
+      },
+      {
+        "id": "GAP-FACTORIAL-EIT-VI-ELLIPTIC-THREE-LARGE-BAD-PRIMES",
+        "title": "EIT VI coprimality for scales with at most three bad primes above 29",
+        "kind": "gap",
+        "status": "unverified",
+        "gap_kind": "mathematical",
+        "endpoint_role": "stronger_theorem",
+        "evidence_type": "mathematical_obligation",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "scope": "Every EIT VI remainder at nonzero algebraic xi is nonzero if at most three rational primes p>29 have v(xi)>0 at all places over p. Prime exponents, degree and height of xi are unrestricted. The proposed all-index proof screens smooth pairs and then uses a finite gcd calculation.",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/EIT_VI_ELLIPTIC_PRIME_NEIGHBOURS.md",
+            "sha256": "8f1bfc71ce048287463ce0d4966b4372c694c94d69e4aea9e3221e233c455334",
+            "locator": "Sections 3–5, offset screening and the through-198 certificate"
+          },
+          {
+            "path": "factorial/image-rigidity/check_elliptic_recurrence.py",
+            "sha256": "e3ded7249f2266c482c52298141367af3b90984ea4d421b9cff32525c862c759",
+            "locator": "modcheck and main block, full-degree modular gcd through 198"
+          },
+          {
+            "path": "factorial/image-rigidity/eit_vi_elliptic_local_checks.txt",
+            "sha256": "666d407404bf05a1398bfc3c0a31bca5e6704c83b6cbb4912a5b9569ed0d792d",
+            "locator": "Original exact run, full-degree modular gcd through 198 modulo 1000003"
+          }
+        ],
+        "next_action": "Audit the necessary resultant divisibilities, completeness of the smooth-pair sieve and initial interval certificate."
+      },
+      {
+        "id": "GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIME-THROUGH-198",
+        "title": "Exact initial coprimality check through EIT VI index 198",
+        "kind": "gap",
+        "status": "unverified",
+        "gap_kind": "mathematical",
+        "endpoint_role": "stronger_theorem",
+        "evidence_type": "mathematical_obligation",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "scope": "The EIT VI recurrence coordinates over Q[t] are coprime at every 0<=k<=198, by full-degree reduction modulo 1000003 in the basis used in the note. This is the initial interval for the reported nearby-prime computation.",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/EIT_VI_ELLIPTIC_PRIME_NEIGHBOURS.md",
+            "sha256": "8f1bfc71ce048287463ce0d4966b4372c694c94d69e4aea9e3221e233c455334",
+            "locator": "Sections 1 and 5, full-degree modular reduction"
+          },
+          {
+            "path": "factorial/image-rigidity/check_elliptic_recurrence.py",
+            "sha256": "e3ded7249f2266c482c52298141367af3b90984ea4d421b9cff32525c862c759",
+            "locator": "modcheck and main block, full-degree modular gcd through 198"
+          },
+          {
+            "path": "factorial/image-rigidity/eit_vi_elliptic_local_checks.txt",
+            "sha256": "666d407404bf05a1398bfc3c0a31bca5e6704c83b6cbb4912a5b9569ed0d792d",
+            "locator": "Original exact run, full-degree modular gcd through 198 modulo 1000003"
+          }
+        ],
+        "next_action": "Reconcile the checker recurrence and chosen full-degree coordinate with Proposition 7.1 and replay the retained exact check."
+      },
+      {
+        "id": "GAP-FACTORIAL-EIT-VI-ELLIPTIC-NEARBY-PRIME-CRITERION",
+        "title": "Nearby-prime criterion for EIT VI recurrence coprimality",
+        "kind": "gap",
+        "status": "unverified",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "evidence_type": "mathematical_obligation",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "scope": "Let p>=5 be prime and k=p+j with 0<=j<p. If the two coordinates at j are coprime over F_p[t], and 2j+7 is nonzero modulo p for p=1 mod 3 or j(j+7)+27 is nonzero modulo p for p=2 mod 3, then the rational recurrence coordinates at k have no common complex root.",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/EIT_VI_ELLIPTIC_PRIME_NEIGHBOURS.md",
+            "sha256": "8f1bfc71ce048287463ce0d4966b4372c694c94d69e4aea9e3221e233c455334",
+            "locator": "Sections 3 and 6, criterion (4) and all four leading-vector cases"
+          },
+          {
+            "path": "factorial/image-rigidity/check_prime_neighbours.py",
+            "sha256": "792c21ed3ed0b23e51cc9fb8ad0ea490b4a3c023c826d0e44c1d9db815c24873",
+            "locator": "check_tops, fixed_offsets and interval, exact modular certificate"
+          },
+          {
+            "path": "factorial/image-rigidity/eit_vi_elliptic_prime_neighbour_checks.txt",
+            "sha256": "267793bc6554f000aab6143834ba01f20eec3db6502243ed621a1eec480ab33f",
+            "locator": "Original exact run, leading-vector controls, replacement primes and coverage through 1000000"
+          }
+        ],
+        "next_action": "Verify the leading vectors over the integers and the residue field in both parities, including the use of (A_k,tB_k) and exclusion of roots with negative valuation."
+      },
+      {
+        "id": "GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIME-THROUGH-MILLION",
+        "title": "EIT VI recurrence coprimality through index 1,000,000",
+        "kind": "gap",
+        "status": "unverified",
+        "gap_kind": "mathematical",
+        "endpoint_role": "stronger_theorem",
+        "evidence_type": "mathematical_obligation",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "scope": "The EIT VI recurrence coordinates over Q[t] are coprime at each 0<=k<=1000000. The reported exact check uses full-degree modular reduction through 198, then a certified-prime search for p with k/2<p<=k and admissible offset j=k-p. Its largest used offset is 113. This is an algebraic remainder claim on a bounded index range.",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/EIT_VI_ELLIPTIC_PRIME_NEIGHBOURS.md",
+            "sha256": "8f1bfc71ce048287463ce0d4966b4372c694c94d69e4aea9e3221e233c455334",
+            "locator": "Section 6, exact consequences and the million-index certificate"
+          },
+          {
+            "path": "factorial/image-rigidity/check_elliptic_recurrence.py",
+            "sha256": "e3ded7249f2266c482c52298141367af3b90984ea4d421b9cff32525c862c759",
+            "locator": "modcheck and main block, full-degree modular gcd through 198"
+          },
+          {
+            "path": "factorial/image-rigidity/eit_vi_elliptic_local_checks.txt",
+            "sha256": "666d407404bf05a1398bfc3c0a31bca5e6704c83b6cbb4912a5b9569ed0d792d",
+            "locator": "Original exact run, full-degree modular gcd through 198 modulo 1000003"
+          },
+          {
+            "path": "factorial/image-rigidity/check_prime_neighbours.py",
+            "sha256": "792c21ed3ed0b23e51cc9fb8ad0ea490b4a3c023c826d0e44c1d9db815c24873",
+            "locator": "check_tops, fixed_offsets and interval, exact modular certificate"
+          },
+          {
+            "path": "factorial/image-rigidity/eit_vi_elliptic_prime_neighbour_checks.txt",
+            "sha256": "267793bc6554f000aab6143834ba01f20eec3db6502243ed621a1eec480ab33f",
+            "locator": "Original exact run, leading-vector controls, replacement primes and coverage through 1000000"
+          }
+        ],
+        "next_action": "Audit the nearby-prime theorem and replay both supplied exact scripts with assertions enabled."
+      },
+      {
+        "id": "GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIME-PRIME-PLUS-TEN",
+        "title": "EIT VI recurrence coprimality at a prime and its next ten indices",
+        "kind": "gap",
+        "status": "unverified",
+        "gap_kind": "mathematical",
+        "endpoint_role": "stronger_theorem",
+        "evidence_type": "mathematical_obligation",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "scope": "For every rational prime p and each integer 0<=j<=10, the EIT VI recurrence coordinates over Q[t] are coprime at k=p+j. The reported route combines a resultant factorization for the eleven offsets, exact replacement-prime checks and the base interval through 198.",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/EIT_VI_ELLIPTIC_PRIME_NEIGHBOURS.md",
+            "sha256": "8f1bfc71ce048287463ce0d4966b4372c694c94d69e4aea9e3221e233c455334",
+            "locator": "Section 6, exact consequences, finite exceptions and replacement primes"
+          },
+          {
+            "path": "factorial/image-rigidity/check_elliptic_recurrence.py",
+            "sha256": "e3ded7249f2266c482c52298141367af3b90984ea4d421b9cff32525c862c759",
+            "locator": "modcheck and main block, full-degree modular gcd through 198"
+          },
+          {
+            "path": "factorial/image-rigidity/eit_vi_elliptic_local_checks.txt",
+            "sha256": "666d407404bf05a1398bfc3c0a31bca5e6704c83b6cbb4912a5b9569ed0d792d",
+            "locator": "Original exact run, full-degree modular gcd through 198 modulo 1000003"
+          },
+          {
+            "path": "factorial/image-rigidity/check_prime_neighbours.py",
+            "sha256": "792c21ed3ed0b23e51cc9fb8ad0ea490b4a3c023c826d0e44c1d9db815c24873",
+            "locator": "check_tops, fixed_offsets and interval, exact modular certificate"
+          },
+          {
+            "path": "factorial/image-rigidity/eit_vi_elliptic_prime_neighbour_checks.txt",
+            "sha256": "267793bc6554f000aab6143834ba01f20eec3db6502243ed621a1eec480ab33f",
+            "locator": "Original exact run, leading-vector controls, replacement primes and coverage through 1000000"
+          }
+        ],
+        "next_action": "Audit completeness of the exceptional-prime factorization and check replacements, small primes and leading-vector hypotheses."
       },
       {
         "id": "PIS-THREE-CELL-RELATIVE-MASS-REPAIR",
@@ -620005,6 +620456,107 @@
         "dependency_coverage": "partial"
       },
       {
+        "id": "PIS-MANY-SAMPLE-PERTURBATION-TO-LIMITS",
+        "premises": [
+          "GAP-PIS-MANY-SAMPLE-SHARP-PERTURBATION"
+        ],
+        "conclusion": "GAP-PIS-MANY-SAMPLE-PERTURBATION-LIMITS",
+        "status": "unverified",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/MANY_SAMPLE_AGREEMENT_RIGIDITY.md",
+          "sha256": "d98ef1dc8ae04e8368d66ae6a9b6890234731e10a4494b1df48d812fa5f44ef9",
+          "locator": "Section 5, the two-tail construction and the middle-cell high-moment bound from Section 3"
+        }
+      },
+      {
+        "id": "PIS-MANY-SAMPLE-CONDITIONING-TO-EVEN-SLAB-IMPROVEMENT",
+        "premises": [
+          "GAP-PIS-MANY-SAMPLE-CONVEX-CONDITIONING"
+        ],
+        "conclusion": "GAP-PIS-MANY-SAMPLE-EVEN-SLAB-IMPROVEMENT",
+        "status": "unverified",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "plurality-stability/MANY_SAMPLE_AGREEMENT_RIGIDITY.md",
+          "sha256": "d98ef1dc8ae04e8368d66ae6a9b6890234731e10a4494b1df48d812fa5f44ef9",
+          "locator": "Sections 6–7, symmetry, independence and strict convex-order comparison"
+        }
+      },
+      {
+        "id": "EIT-VI-ELLIPTIC-PRIME-ACTION-TO-FIXED-SUPPORT",
+        "premises": [
+          "GAP-FACTORIAL-EIT-VI-ELLIPTIC-PRIME-POWER-ACTION"
+        ],
+        "conclusion": "GAP-FACTORIAL-EIT-VI-ELLIPTIC-FIXED-BAD-PRIME-SUPPORT",
+        "status": "unverified",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "factorial/image-rigidity/EIT_VI_ELLIPTIC_PRIME_NEIGHBOURS.md",
+          "sha256": "8f1bfc71ce048287463ce0d4966b4372c694c94d69e4aea9e3221e233c455334",
+          "locator": "Sections 3–4, the restriction on k(k-1)(k-2) and the finite smooth list"
+        }
+      },
+      {
+        "id": "EIT-VI-ELLIPTIC-PRIME-ACTION-TO-NEARBY-PRIME",
+        "premises": [
+          "GAP-FACTORIAL-EIT-VI-ELLIPTIC-PRIME-POWER-ACTION"
+        ],
+        "conclusion": "GAP-FACTORIAL-EIT-VI-ELLIPTIC-NEARBY-PRIME-CRITERION",
+        "status": "unverified",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "factorial/image-rigidity/EIT_VI_ELLIPTIC_PRIME_NEIGHBOURS.md",
+          "sha256": "8f1bfc71ce048287463ce0d4966b4372c694c94d69e4aea9e3221e233c455334",
+          "locator": "Section 6, nonnegative valuation case and the independent leading vectors"
+        }
+      },
+      {
+        "id": "EIT-VI-ELLIPTIC-PRIME-ACTION-AND-FINITE-CHECK-TO-THREE-LARGE-PRIMES",
+        "premises": [
+          "GAP-FACTORIAL-EIT-VI-ELLIPTIC-PRIME-POWER-ACTION",
+          "GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIME-THROUGH-198"
+        ],
+        "conclusion": "GAP-FACTORIAL-EIT-VI-ELLIPTIC-THREE-LARGE-BAD-PRIMES",
+        "status": "unverified",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "factorial/image-rigidity/EIT_VI_ELLIPTIC_PRIME_NEIGHBOURS.md",
+          "sha256": "8f1bfc71ce048287463ce0d4966b4372c694c94d69e4aea9e3221e233c455334",
+          "locator": "Sections 4–5, exhaustive Pell enumeration and offset screening"
+        }
+      },
+      {
+        "id": "EIT-VI-ELLIPTIC-NEARBY-PRIME-TO-MILLION",
+        "premises": [
+          "GAP-FACTORIAL-EIT-VI-ELLIPTIC-NEARBY-PRIME-CRITERION",
+          "GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIME-THROUGH-198"
+        ],
+        "conclusion": "GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIME-THROUGH-MILLION",
+        "status": "unverified",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "factorial/image-rigidity/EIT_VI_ELLIPTIC_PRIME_NEIGHBOURS.md",
+          "sha256": "8f1bfc71ce048287463ce0d4966b4372c694c94d69e4aea9e3221e233c455334",
+          "locator": "Section 6, exact consequences and companion checker interval"
+        }
+      },
+      {
+        "id": "EIT-VI-ELLIPTIC-NEARBY-PRIME-TO-PRIME-PLUS-TEN",
+        "premises": [
+          "GAP-FACTORIAL-EIT-VI-ELLIPTIC-NEARBY-PRIME-CRITERION",
+          "GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIME-THROUGH-198"
+        ],
+        "conclusion": "GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIME-PRIME-PLUS-TEN",
+        "status": "unverified",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "factorial/image-rigidity/EIT_VI_ELLIPTIC_PRIME_NEIGHBOURS.md",
+          "sha256": "8f1bfc71ce048287463ce0d4966b4372c694c94d69e4aea9e3221e233c455334",
+          "locator": "Section 6, exact consequences and companion checker fixed_offsets"
+        }
+      },
+      {
         "id": "DERIVE-PIS-THREE-CELL-RELATIVE-MASS-REPAIR",
         "premises": [
           "PIS-THREE-CELL-RANK-ROUNDING",
@@ -691853,7 +692405,8 @@
             "doi": "10.1215/ijm/1256067456"
           },
           "urls": [
-            "https://doi.org/10.1215/ijm/1256067456"
+            "https://doi.org/10.1215/ijm/1256067456",
+            "https://projecteuclid.org/journals/illinois-journal-of-mathematics/volume-8/issue-1/On-a-problem-of-St%C3%B8rmer/10.1215/ijm/1256067456.pdf"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -691868,6 +692421,14 @@
               ],
               "role": "mathematical_input",
               "locator": "Theorem 1, the effective finite procedure for adjacent smooth integers"
+            },
+            {
+              "path": "factorial/image-rigidity/EIT_VI_ELLIPTIC_PRIME_NEIGHBOURS.md",
+              "locator": "Section 4, effective finite lists of consecutive smooth numbers",
+              "role": "context",
+              "nodes": [
+                "GAP-FACTORIAL-EIT-VI-ELLIPTIC-FIXED-BAD-PRIME-SUPPORT"
+              ]
             }
           ]
         },
@@ -708375,7 +708936,8 @@
             "https://arxiv.org/abs/1210.4126",
             "https://arxiv.org/html/1210.4126",
             "https://ems.press/content/serial-article-files/32017#page=3",
-            "https://ems.press/journals/jems/articles/11976"
+            "https://ems.press/journals/jems/articles/11976",
+            "https://arxiv.org/pdf/1210.4126#page=4"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -708498,6 +709060,15 @@
               "locator": "Polar second-order coefficients",
               "role": "context",
               "application_locator": "Robust optimality theorem"
+            },
+            {
+              "path": "plurality-stability/MANY_SAMPLE_AGREEMENT_RIGIDITY.md",
+              "locator": "Section 3, Theorem 1.4 and conversion to halfspaces",
+              "role": "application_unverified",
+              "nodes": [
+                "GAP-PIS-MANY-SAMPLE-FIXED-RIGIDITY",
+                "GAP-PIS-MANY-SAMPLE-MOVING-QUANTILES"
+              ]
             }
           ],
           "verification": "source_read",
@@ -710232,7 +710803,8 @@
           "title_status": "source_title",
           "citation": "Ronen Eldan, arXiv:1307.2781v3, Section 2.2.",
           "urls": [
-            "https://arxiv.org/abs/1307.2781"
+            "https://arxiv.org/abs/1307.2781",
+            "https://arxiv.org/pdf/1307.2781#page=5"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -710244,6 +710816,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "PIS-POSTERIOR-CENTROID-AND-COMPATIBILITY-BOUNDS"
+              ]
+            },
+            {
+              "path": "plurality-stability/MANY_SAMPLE_AGREEMENT_RIGIDITY.md",
+              "locator": "Section 3, Corollary 4 with q=2 for the optional rate",
+              "role": "application_unverified",
+              "nodes": [
+                "GAP-PIS-MANY-SAMPLE-MOVING-QUANTILES"
               ]
             }
           ],
@@ -714851,6 +715431,110 @@
           "title_status": "source_title",
           "verification": "source_read",
           "verification_basis": "Inspected the indexed version of the order-counting lemma, including reducible cubic étale algebras, and the transposition hypothesis of Theorem 1.1. The published PDF identifies the local count as Datskovsky–Wright Theorem 6.1."
+        },
+        {
+          "id": "REF-PIS-LEDOUX-GAUSSIAN-ISOPERIMETRY",
+          "title": "Proofs of the Gaussian isoperimetric inequality",
+          "title_status": "source_title",
+          "citation": "Michel Ledoux, expository note, as of 2017.",
+          "identifiers": {},
+          "urls": [
+            "https://perso.math.univ-toulouse.fr/ledoux/files/2024/01/Gaussian-isoperimetry.pdf"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "plurality-stability/MANY_SAMPLE_AGREEMENT_RIGIDITY.md",
+              "locator": "Sections 2 and 6, Lipschitz bound for normal quantiles",
+              "role": "application_unverified",
+              "nodes": [
+                "GAP-PIS-MANY-SAMPLE-FIXED-RIGIDITY",
+                "GAP-PIS-MANY-SAMPLE-MOVING-QUANTILES",
+                "GAP-PIS-MANY-SAMPLE-CONVEX-CONDITIONING"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected the Gaussian neighbourhood formulation, formulas (4) and (5)."
+        },
+        {
+          "id": "REF-PIS-SAUMARD-WELLNER-LOG-CONCAVITY",
+          "title": "Log-Concavity and Strong Log-Concavity: a review",
+          "title_status": "source_title",
+          "citation": "Adrien Saumard and Jon A. Wellner, arXiv:1404.5886v1, 2014.",
+          "identifiers": {
+            "arxiv": "1404.5886v1"
+          },
+          "urls": [
+            "https://arxiv.org/abs/1404.5886"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "plurality-stability/MANY_SAMPLE_AGREEMENT_RIGIDITY.md",
+              "locator": "Section 6, log-concavity of the Gaussian membership probability of a convex set",
+              "role": "application_unverified",
+              "nodes": [
+                "GAP-PIS-MANY-SAMPLE-CONVEX-CONDITIONING"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected the statement of Theorem 3.3, which gives Prékopa's marginal theorem."
+        },
+        {
+          "id": "REF-PIS-FATHI-GOZLAN-PRODHOMME-CAFFARELLI-CONTRACTION",
+          "title": "A proof of the Caffarelli contraction theorem via entropic regularization",
+          "title_status": "source_title",
+          "citation": "Max Fathi, Nathael Gozlan and Maxime Prod'homme, arXiv:1904.06053v1, 2019.",
+          "identifiers": {
+            "arxiv": "1904.06053v1"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1904.06053#page=1"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "plurality-stability/MANY_SAMPLE_AGREEMENT_RIGIDITY.md",
+              "locator": "Section 6, contraction for the tilted latent and conditional noise distributions",
+              "role": "application_unverified",
+              "nodes": [
+                "GAP-PIS-MANY-SAMPLE-CONVEX-CONDITIONING"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected Theorem 1, including its compact-support hypothesis and the approximation remark."
+        },
+        {
+          "id": "EXT-PAPER-LONG-EIT-VI-2612.00058V3",
+          "title": "Exponential Periods and Factorial Moments",
+          "title_status": "source_title",
+          "citation": "Christopher D. Long and Antoine-Auguste Le Blanc, Hexagon 2612.00058v3, December 2026.",
+          "identifiers": {
+            "hexagon": "2612.00058v3"
+          },
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.00058v3#page=8"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "factorial/image-rigidity/EIT_VI_ELLIPTIC_PRIME_NEIGHBOURS.md",
+              "locator": "Sections 1 and 7, Proposition 7.1 supplies the recurrence and Proposition 7.2 the baseline through index 100",
+              "role": "application_unverified",
+              "nodes": [
+                "GAP-FACTORIAL-EIT-VI-ELLIPTIC-NEARBY-PRIME-CRITERION"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected the integer recurrence and the exact range in Propositions 7.1 and 7.2."
         }
       ],
       "internal_citations": [
@@ -1002552,6 +1003236,141 @@
           "gaps": [],
           "statements": [],
           "explanation": "Integer support prices, both closed binary subdivisions and all leaf multipliers"
+        },
+        {
+          "path": "plurality-stability/MANY_SAMPLE_AGREEMENT_RIGIDITY.md",
+          "sha256": "d98ef1dc8ae04e8368d66ae6a9b6890234731e10a4494b1df48d812fa5f44ef9",
+          "role": "proof",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-PIS-MANY-SAMPLE-FIXED-RIGIDITY",
+            "GAP-PIS-MANY-SAMPLE-MOVING-QUANTILES",
+            "GAP-PIS-MANY-SAMPLE-SHARP-PERTURBATION",
+            "GAP-PIS-MANY-SAMPLE-PERTURBATION-LIMITS",
+            "GAP-PIS-MANY-SAMPLE-CONVEX-CONDITIONING",
+            "GAP-PIS-MANY-SAMPLE-EVEN-SLAB-IMPROVEMENT",
+            "GAP-PIS-MANY-SAMPLE-LARGE-M-SLAB-IMPROVEMENT",
+            "GAP-PIS-MANY-SAMPLE-TRANSVERSE-NONOPTIMAL"
+          ],
+          "statements": [
+            {
+              "locator": "Lemma.** $Q_A$ is nondecreasing and $L$-Lipschitz. Consequently",
+              "nodes": [
+                "GAP-PIS-MANY-SAMPLE-FIXED-RIGIDITY",
+                "GAP-PIS-MANY-SAMPLE-MOVING-QUANTILES"
+              ]
+            },
+            {
+              "locator": "Claim.** Let $K$ be a convex set of positive Gaussian probability and condition on $Y_j\\in K$ for every $j$. For any measurable $A\\subseteq K$ put",
+              "nodes": [
+                "GAP-PIS-MANY-SAMPLE-CONVEX-CONDITIONING"
+              ]
+            }
+          ],
+          "explanation": "Proposed rigidity, perturbation and finite-agreement arguments. The accompanying floating-point quadrature supplies diagnostics."
+        },
+        {
+          "path": "factorial/image-rigidity/EIT_VI_ELLIPTIC_PRIME_NEIGHBOURS.md",
+          "sha256": "8f1bfc71ce048287463ce0d4966b4372c694c94d69e4aea9e3221e233c455334",
+          "role": "proof",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-FACTORIAL-EIT-VI-ELLIPTIC-DYADIC-OBSTRUCTION",
+            "GAP-FACTORIAL-EIT-VI-ELLIPTIC-PRIME-POWER-ACTION",
+            "GAP-FACTORIAL-EIT-VI-ELLIPTIC-FIXED-BAD-PRIME-SUPPORT",
+            "GAP-FACTORIAL-EIT-VI-ELLIPTIC-THREE-LARGE-BAD-PRIMES",
+            "GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIME-THROUGH-198",
+            "GAP-FACTORIAL-EIT-VI-ELLIPTIC-NEARBY-PRIME-CRITERION",
+            "GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIME-THROUGH-MILLION",
+            "GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIME-PRIME-PLUS-TEN",
+            "GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIMALITY"
+          ],
+          "statements": [],
+          "explanation": "Proposed dyadic and nearby-prime arguments and exact bounded certificates from the Scan Research Gaps follow-up. Unrestricted coprimality stays open."
+        },
+        {
+          "path": "plurality-stability/check_many_sample.py",
+          "sha256": "670c35b9cce2815c4999d6b01b3673402cd56a3e7e5df6227c5a985750cb91d8",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-PIS-MANY-SAMPLE-SHARP-PERTURBATION",
+            "GAP-PIS-MANY-SAMPLE-EVEN-SLAB-IMPROVEMENT"
+          ],
+          "statements": [],
+          "explanation": "Floating-point quadrature for sample parameters, with local-density approximations in thin intervals."
+        },
+        {
+          "path": "plurality-stability/many_sample_agreement_diagnostics.txt",
+          "sha256": "1d2781ba3a3254bb683e288fc9e485b5a231e3ce5ec2847374a0286852635947",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-PIS-MANY-SAMPLE-SHARP-PERTURBATION",
+            "GAP-PIS-MANY-SAMPLE-EVEN-SLAB-IMPROVEMENT"
+          ],
+          "statements": [],
+          "explanation": "Original chat-run numerical diagnostic output."
+        },
+        {
+          "path": "factorial/image-rigidity/check_elliptic_recurrence.py",
+          "sha256": "e3ded7249f2266c482c52298141367af3b90984ea4d421b9cff32525c862c759",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-FACTORIAL-EIT-VI-ELLIPTIC-DYADIC-OBSTRUCTION",
+            "GAP-FACTORIAL-EIT-VI-ELLIPTIC-THREE-LARGE-BAD-PRIMES",
+            "GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIME-THROUGH-198"
+          ],
+          "statements": [],
+          "explanation": "Exact SymPy recurrence, smooth-pair sieve and full-degree modular gcd through index 198."
+        },
+        {
+          "path": "factorial/image-rigidity/eit_vi_elliptic_local_checks.txt",
+          "sha256": "666d407404bf05a1398bfc3c0a31bca5e6704c83b6cbb4912a5b9569ed0d792d",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-FACTORIAL-EIT-VI-ELLIPTIC-DYADIC-OBSTRUCTION",
+            "GAP-FACTORIAL-EIT-VI-ELLIPTIC-THREE-LARGE-BAD-PRIMES",
+            "GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIME-THROUGH-198"
+          ],
+          "statements": [],
+          "explanation": "Original chat-run counts and finite exact gcd and coefficient checks."
+        },
+        {
+          "path": "factorial/image-rigidity/check_prime_neighbours.py",
+          "sha256": "792c21ed3ed0b23e51cc9fb8ad0ea490b4a3c023c826d0e44c1d9db815c24873",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-FACTORIAL-EIT-VI-ELLIPTIC-NEARBY-PRIME-CRITERION",
+            "GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIME-THROUGH-MILLION",
+            "GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIME-PRIME-PLUS-TEN"
+          ],
+          "statements": [],
+          "explanation": "Exact short modular gcd tests, determinant controls, and prime coverage, using the recurrence from check_elliptic_recurrence.py."
+        },
+        {
+          "path": "factorial/image-rigidity/eit_vi_elliptic_prime_neighbour_checks.txt",
+          "sha256": "267793bc6554f000aab6143834ba01f20eec3db6502243ed621a1eec480ab33f",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-FACTORIAL-EIT-VI-ELLIPTIC-NEARBY-PRIME-CRITERION",
+            "GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIME-THROUGH-MILLION",
+            "GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIME-PRIME-PLUS-TEN"
+          ],
+          "statements": [],
+          "explanation": "Original chat-run deterministic check output. Its all-scale consequences rely on the proposed nearby-prime criterion."
         },
         {
           "path": "plurality-stability/THREE_CELL_WORST_RATIO_ARMS.md",

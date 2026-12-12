@@ -1,0 +1,10 @@
+Integer resultants, with 1 at the two basis rows [1, 1, 2, 52, 12416, 4277760, 6286849228800, 3340675296490291200, 623824040249280681234923520, 20768139351403350683003884174049280]
+Difference 1 and 2, counts and maxima 436 177182721 533 354365442
+Candidate superset size before screening 3652
+After offsets 0 through 5 remaining 582 maximum 50692
+After offsets 0 through 6 remaining 276 maximum 2436
+After offsets 0 through 7 remaining 169 maximum 2030
+After offsets 0 through 8 remaining 120 maximum 580
+After offsets 0 through 9 remaining 92 maximum 198
+Coprime by full-degree reduction through 198 modulo 1000003
+Dyadic lower bounds checked through 68

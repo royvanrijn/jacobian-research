@@ -2150,7 +2150,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Two-probe relative noise chords throughout [.892,.920] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_TWO_PROBE_RELATIVE_CHORD_0920.md) |
 | Inner D900 comparison over [.899,.9005] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_BAND_09005.md) |
 
-**Computed obligations:** 54 unresolved; 33 resolved within their exact scope.
+**Computed obligations:** 60 unresolved; 33 resolved within their exact scope.
 
 **Assessment update needed:** GAP-PIS-FULL-RANK-STATIONARY-STABILITY now has a resolved graph state. Read the computed states below when the authored assessment still uses open-problem wording.
 

@@ -16,7 +16,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 
 [Topic guide](moments/README.md)
 
-**Computed obligations:** 54 unresolved; 33 resolved within their exact scope.
+**Computed obligations:** 60 unresolved; 33 resolved within their exact scope.
 
 **Assessment update needed:** GAP-PIS-FULL-RANK-STATIONARY-STABILITY now has a resolved graph state. Read the computed states below when the authored assessment still uses open-problem wording.
 
@@ -2671,7 +2671,7 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 
 [Topic guide](factorial/README.md)
 
-**Computed obligations:** 87 unresolved; 41 resolved within their exact scope.
+**Computed obligations:** 91 unresolved; 41 resolved within their exact scope.
 
 **Assessment update needed:** GAP-FACTORIAL-EIT-V-STRICT-EXTREMUM-COMPARISON, GAP-FACTORIAL-EIT-V-ELLIPTIC-CONTINUED-DENSITY-COMPARISON now has a resolved graph state. Read the computed states below when the authored assessment still uses open-problem wording.
 

@@ -1,0 +1,15 @@
+Leading directions checked for primes through 53 and all offsets below the prime
+Exceptions above 198 to the first prime test and replacement (p,j)
+207 199 8
+243 241 2
+562 547 15
+608 607 1
+16010 16007 3
+18869 18869 0
+94570 94559 11
+243637 243623 14
+2021789 2021783 6
+2609406488 2609406487 1
+1168046524191 1168046524147 44
+51232928683605 51232928683579 26
+Every k from 199 through 1000000 passes. Maximum offset 113 direct short modular tests 16438
