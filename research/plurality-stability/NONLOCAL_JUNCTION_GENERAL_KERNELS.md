@@ -34,8 +34,9 @@ perimeters of clusters.
   competitor, in which the narrowest sector retreats along its bisector.
   Among the cones whose phases are single sectors, the local minimizers
   are therefore exactly the half-planes and the $120^\circ$ cones
-  (Theorem 5 and Corollary 6). Cones with a phase made of several sectors
-  are covered only in part.
+  (Theorem 5 and Corollary 6). For the fractional kernel the
+  [paired retreat argument](PLANAR_FRACTIONAL_CONES.md) extends the
+  classification to all planar cones, including phases with several sectors.
 - The comparison for the tetrahedral cone with one separated pair of cells
   extends to every radial nonincreasing kernel. Its unrestricted minimality
   stays open.
@@ -156,9 +157,9 @@ Theorem 3.4 there states that for $s>s_0$ the locally minimizing cones are
 exactly the half-planes and the $120^\circ$ cones. Remark 3.5 leaves open
 whether this holds for all $s$ and conjectures that it does. Corollary 3
 and [Corollary 6](#cones-with-four-or-more-sectors) prove it for every $s$
-among the cones whose phases are single sectors. Definition 2.4 there lets
-a phase of a cone consist of several sectors, and such cones with at least
-three phases are excluded here only in part.
+among the cones whose phases are single sectors. The
+[full classification](PLANAR_FRACTIONAL_CONES.md) covers the multiple-sector
+phases allowed by their Definition 2.4.
 
 Proposition 3.3 there shows, for $s>s_0$, that the Dirichlet minimizer
 with tripod datum has a singular point, and Remark 3.6 notes that several
@@ -569,12 +570,10 @@ sectors with an unrepeated label is no wider than its two neighbours and
 narrower than $2\pi/3$. If the label $a$ of $S_1$ is carried by other
 sectors, (GK13)–(GK15) below hold with $e(p)$ replaced by
 $e(p)-2\,\mathfrak m_p(E_a\setminus S_1)$, where $E_a$ is the phase of $a$,
-and Step B no longer decides the sign. The cones with at least three
-phases to which Theorem 5 does not apply are not treated here. The first
-such pattern has four sectors labelled $a,b,a,c$ in which neither the
-$b$-sector nor the $c$-sector satisfies the hypotheses. Remark 3.5 of
-Cesaroni–Novaga is thus settled for cones with connected phases and stays
-open for the others.
+and Step B no longer decides the sign. For the fractional kernel, the
+[paired retreat argument](PLANAR_FRACTIONAL_CONES.md#3-the-angular-inequality)
+uses this corrected variation on both faces together and covers repeated
+labels such as $a,b,a,c$.
 
 *Proof of Theorem 5.* Write $\alpha=\alpha_1$ and choose coordinates with
 $S_1=\{(x,y):|y|<x\tan(\alpha/2)\}$, so that $S_2$ is adjacent to $S_1$ along
@@ -1026,12 +1025,7 @@ Propositions 7 and 8.
 
 ## Open questions
 
-1. Decide, for every $s\in(0,1)$, whether a planar cone with at least three
-   phases, one of which consists of several sectors, can be a local
-   minimizer. Theorem 5 excludes some of these cones. The first pattern it
-   leaves is four sectors labelled $a,b,a,c$. With Corollaries 3 and 6 a
-   negative answer would give Theorem 3.4 of Cesaroni–Novaga for all $s$.
-2. Prove Theorem 4 for three different weights.
-3. Prove the tetrahedral comparison without the separation hypothesis.
-4. The three-cell Gaussian problem on the open range of correlations is
+1. Prove Theorem 4 for three different weights.
+2. Prove the tetrahedral comparison without the separation hypothesis.
+3. The three-cell Gaussian problem on the open range of correlations is
    unchanged by this note.

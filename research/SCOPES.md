@@ -7234,6 +7234,20 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Written proof, internally audited. Independent mathematical review remains pending.
 
+### PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION
+
+[Classification of locally minimizing planar fractional cones](plurality-stability/PLANAR_FRACTIONAL_CONES.md)
+
+**Exact scope:** For every 0<s<1, the nonconstant dilation-invariant finite-label measurable partitions of the plane that locally minimize the equal-weight cut with kernel |z|^(-2-s) under bounded changes are exactly the two complementary half-planes and the 120-degree tripod, up to null sets, rigid motion and relabelling. The proof allows disconnected phases and imposes no volume constraints.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Analytic proof internally audited. Numerical diagnostics reproduced locally, including 98,784 angular table comparisons. Independent mathematical review is pending.
+
 ### PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-29-50
 
 [Unrestricted three-cell Gaussian simplex inequality through correlation 29/50](plurality-stability/THREE_CELL_SHARP_POSITIVE_ARC_ENVELOPE.md)
@@ -30162,6 +30176,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 | PIS-BALANCED-AFFINE-SECOND-VARIATION | claim | proved / partial | At a rank-three balanced affine tuple in Gaussian dimension three, D2J[V,V]=2(Q(V)-r^T L^+r-\|\|V\|\|_F^2), with Q and r the stated interface second and first moments. At a centroidal stationary tuple L=P, so the balancing correction is \|\|r\|\|^2. This is a local stability test, not a classification of stationary tuples. | [plurality-stability/BALANCED_AFFINE_CENTROID_OPTIMIZATION.md](plurality-stability/BALANCED_AFFINE_CENTROID_OPTIMIZATION.md): Balanced second variation |
 | PIS-BALANCED-QUANTIZER-DISTORTION-IDENTITY | claim | proved / partial | For four Gaussian cells of mass 1/4, the unique optimal reconstruction tuple is r_i=4*m_i and the resulting distortion is n-4*W_1(A). | [plurality-stability/BALANCED_GAUSSIAN_QUANTIZATION.md](plurality-stability/BALANCED_GAUSSIAN_QUANTIZATION.md): Exact equivalence with the first Hermite objective |
 | PIS-COLLINEAR-CENTROID-BOUND | claim | proved / partial | For any balanced four-cell standard Gaussian partition with collinear first moments, W_1<=2(phi(q)^2+(phi(0)-phi(q))^2)<1/pi, q=Phi^{-1}(3/4). The quartile interval partition attains the first bound. Zero first moments are included. | [plurality-stability/BALANCED_AFFINE_CENTROID_OPTIMIZATION.md](plurality-stability/BALANCED_AFFINE_CENTROID_OPTIMIZATION.md): Boundary exclusion and the remaining global obligation, equation (R1) |
+| PIS-FRACTIONAL-FINITE-SECTOR-EXCLUSION | claim | proved / complete | Fix 0<s<1 and a finite planar conical sector labelling with different labels on consecutive sectors. If it has at least four sectors, three with unequal angles, or two with unequal angles, it fails local equal-weight fractional perimeter minimality. The competitor changes only a bounded region and permits the retreating label to recur. | [plurality-stability/PLANAR_FRACTIONAL_CONES.md](plurality-stability/PLANAR_FRACTIONAL_CONES.md): Sections 1–4, stationarity, paired angular inequality and bounded competitor |
 | PIS-GAUSSIAN-WEIGHTED-NORMAL-TRANSFER-TAIL | claim | proved / partial | In R^3 let w(x)=(1+\|x\|^2)exp(\|x\|^2/16). For any unit n and measurable 0<=h<=1 supported in t=n dot x>=0, (integral_{\|x\|>R} w h dgamma)^2<=beta(R) integral min(t,1)h dgamma for R>=2, with beta(R)<=C(1+R^6)exp(-3(R^2-1)/8)->0 uniformly in n,h. A finite constant supplies the version without tail restriction. | [plurality-stability/SMALL_POSITIVE_CORRELATION_INTERVAL.md](plurality-stability/SMALL_POSITIVE_CORRELATION_INTERVAL.md): Weighted transfer control, C3 and its three-dimensional radial tail bound |
 | PIS-HIGH-VALUE-CENTROID-HULL-MARGIN | claim | proved / partial | For any standard Gaussian dimension and measurable four-cell partition of masses1/4, if W_1>=7/20 then every first moment has distance>1/25 from the convex hull of the other three. Also W_1<1296/3125<1/2. No affinity or stationarity is required. Uses the directly derived three-score maximum identity and quarter-mass moment bound. | [plurality-stability/BALANCED_AFFINE_CENTROID_OPTIMIZATION.md](plurality-stability/BALANCED_AFFINE_CENTROID_OPTIMIZATION.md): A first moment inside the triangle of the other three, cell moment and three-score estimates (NE1), (3G); An explicit stationary exclusion near the rank-deficient boundary, part1 and equation (RE); [plurality-stability/check_stationary_boundary_margin.py](plurality-stability/check_stationary_boundary_margin.py): Exact rational audit of all boundary constants; three invalid-constant controls; does not verify the geometric argument |
 | PIS-NEGATIVE-SIMPLEX-WEIGHTED-INTERFACE | claim | proved / partial | For every k>=3 and 0<s<1/2 the fan pair (T,T) at correlation -s with only matched masses has the exact paired Hessian D_s+K_s on symmetric speeds and D_s-K_s on antisymmetric speeds in ker C. Each interaction block is Hilbert–Schmidt after the local derivative weight normalization. This gives compactness for the active simplex and identifies the translation and rotation eigenfields. | [plurality-stability/NEGATIVE_SIMPLEX_INTERFACE_LIFT.md](plurality-stability/NEGATIVE_SIMPLEX_INTERFACE_LIFT.md): NL1–NL6: exact variation, derivative lower bound, weighted Hilbert–Schmidt bound, and rigid motions |
@@ -90157,7 +90172,7 @@ Tracked obligations from the catalogue:
 
 [The full quadratic second moment is equivalent to the prime-level degree-ell-squared affine count](arithmetic/TWO_PRIME_MIRROR_INTERMEDIATE_FIELDS.md)
 
-**Exact scope:** For fixed odd ell and either sign there is an exact discriminant formula (5) covering ramification at two and at ell. The scalar affine degree-ell² count with unramified relative extension split above ell is at exponent 2/(ell²−1) if and only if the full signed quadratic ell-torsion second moment has exponent one. For ell=3 the retained moment gives exponent 17/56 and the equivalent target is 1/4.
+**Exact scope:** For fixed odd ell and either sign there is an exact discriminant formula (5) covering ramification at two and at ell. The scalar affine degree-ell² count with unramified relative extension split above ell is at exponent 2/(ell²−1) if and only if the full signed quadratic ell-torsion second moment has exponent one. At ell=3 Pagano yields the upper bound O(Y^(1/4)) by the fixed-mirror subgroup count.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 

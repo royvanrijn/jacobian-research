@@ -11595,6 +11595,23 @@
           "verification_note": "Written proof, internally audited. Independent mathematical review remains pending."
         },
         {
+          "id": "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION",
+          "title": "Classification of locally minimizing planar fractional cones",
+          "state": "proved",
+          "scope": "For every 0<s<1, the nonconstant dilation-invariant finite-label measurable partitions of the plane that locally minimize the equal-weight cut with kernel |z|^(-2-s) under bounded changes are exactly the two complementary half-planes and the 120-degree tripod, up to null sets, rigid motion and relabelling. The proof allows disconnected phases and imposes no volume constraints.",
+          "canonical_source": "plurality-stability/PLANAR_FRACTIONAL_CONES.md",
+          "checker": "plurality-stability/check_planar_fractional_cones.py",
+          "artifact_hash": "sha256:e70ea556327428d84b809eee84a222dd3f5c4803683fc97b52483371bd684971",
+          "evidence": [],
+          "proof_type": "written analytic proof",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Analytic proof internally audited. Numerical diagnostics reproduced locally, including 98,784 angular table comparisons. Independent mathematical review is pending."
+        },
+        {
           "id": "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-29-50",
           "title": "Unrestricted three-cell Gaussian simplex inequality through correlation 29/50",
           "scope": "For every d>=2 the simplex is globally optimal among ordinary balanced measurable three-cell Gaussian partitions for 0<rho<=29/50. On [11/20,29/50] equality determines the simplex. A verified weighted row-sum bound for the centered Gram block, with directed linear interpolation of radial moments and analytic tails, treats all feasible mass profiles. The remaining all-positive-correlation target is open.",
@@ -126278,7 +126295,7 @@
           "id": "ARITH-FULL-QUADRATIC-PRIME-TORSION-SECOND-MOMENT-AFFINE-EQUIVALENCE",
           "title": "The full quadratic second moment is equivalent to the prime-level degree-ell-squared affine count",
           "state": "proved",
-          "scope": "For fixed odd ell and either sign there is an exact discriminant formula (5) covering ramification at two and at ell. The scalar affine degree-ell² count with unramified relative extension split above ell is at exponent 2/(ell²−1) if and only if the full signed quadratic ell-torsion second moment has exponent one. For ell=3 the retained moment gives exponent 17/56 and the equivalent target is 1/4.",
+          "scope": "For fixed odd ell and either sign there is an exact discriminant formula (5) covering ramification at two and at ell. The scalar affine degree-ell² count with unramified relative extension split above ell is at exponent 2/(ell²−1) if and only if the full signed quadratic ell-torsion second moment has exponent one. At ell=3 Pagano yields the upper bound O(Y^(1/4)) by the fixed-mirror subgroup count.",
           "canonical_source": "arithmetic/TWO_PRIME_MIRROR_INTERMEDIATE_FIELDS.md",
           "evidence": [],
           "checker": "arithmetic/verify_two_prime_mirror_intermediate_fields.py",
@@ -126289,7 +126306,7 @@
           "external_review": false,
           "review_status": "internal_only",
           "dependency_coverage": "partial",
-          "graph_scope_note": "For fixed odd ell and either sign there is an exact discriminant formula (5) covering ramification at two and at ell. The scalar affine degree-ell² count with unramified relative extension split above ell is at exponent 2/(ell²−1) if and only if the full signed quadratic ell-torsion second moment has exponent one. For ell=3 the retained moment gives exponent 17/56 and the equivalent target is 1/4.",
+          "graph_scope_note": "For fixed odd ell and either sign there is an exact discriminant formula (5) covering ramification at two and at ell. The scalar affine degree-ell² count with unramified relative extension split above ell is at exponent 2/(ell²−1) if and only if the full signed quadratic ell-torsion second moment has exponent one. At ell=3 Pagano yields the upper bound O(Y^(1/4)) by the fixed-mirror subgroup count.",
           "verification_note": "Written full local tame scalar and wild quadratic conductor calculation and uniqueness of the resolvent from the scalar action. The local projection and exponent formulas replayed. The sharp count is open."
         },
         {
@@ -128791,6 +128808,118 @@
             }
           ],
           "verification_note": "SageMath10.9 canonical-checkout internal exact replay passed, together with the refactored HG21 checker and unchanged HG22 checker. The checker derives the Cardano identity, exact K-divisor spans and conjugation, number-field reduction bounds, direct Weil evaluations, complete tangent-direction minor obstruction and coefficient reduction. HG23b's filtration argument and HG23d's general finite-field/good-reduction theorem are written proofs; their computational ingredients and genus-one control are checked. No independent external replay, external review, formal verification, historical priority or global simple exactC3^3 existence is claimed."
+        },
+        {
+          "id": "ARITH-UNRESTRICTED-MALLE-QUADRATIC-THREE-TORSION-COUNTS",
+          "title": "The weak Malle exponents in degrees 9, 18, 36, 27 and 108 from quadratic 3-torsion",
+          "state": "proved",
+          "scope": "Over Q with unrestricted local types, count by absolute discriminant X in the specified actions. Scalar-inversion C3^2 by C2 has N_9(X) asymp X^(1/4) in the affine action and N_18(X) asymp X^(1/9) in the regular action. Regular S3^2 has exponent 1/18, and coordinatewise even-sign C3^3 by C2^2 has exponent 1/12 in its affine action and 1/54 in its regular action, with lower bounds c X^a and upper bounds O_epsilon(X^(a+epsilon)). The upper bounds use Pagano's signed second moment. The lower bounds use fixed-prime ray class quotients. The degree-54 MP7 bound is a separate permutation action and family.",
+          "canonical_source": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "sources": [
+            {
+              "path": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
+              "sha256": "64477799b891b9ef0f12427c08d7d53a2f7cfeb3e06566203fc9cbd1caa833c3",
+              "locator": "Unrestricted counts, equations (1) and the upper and lower bounds"
+            }
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written derivation of the field-count transfers and lower bounds with the scope of Pagano Theorem 1.1 and Corollary 1.2 checked against the pinned source. The upstream proof is imported; no local Lean build or external review of these transfers.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "Over Q with unrestricted local types, count by absolute discriminant X in the specified actions. Scalar-inversion C3^2 by C2 has N_9(X) asymp X^(1/4) in the affine action and N_18(X) asymp X^(1/9) in the regular action. Regular S3^2 has exponent 1/18, and coordinatewise even-sign C3^3 by C2^2 has exponent 1/12 in its affine action and 1/54 in its regular action, with lower bounds c X^a and upper bounds O_epsilon(X^(a+epsilon)). The upper bounds use Pagano's signed second moment. The lower bounds use fixed-prime ray class quotients. The degree-54 MP7 bound is a separate permutation action and family.",
+          "bounds": [
+            {
+              "quantity": "Power of X in the degree-9 field count",
+              "domain": "All fields over Q with group/action scalar-inversion C3^2 by C2 affine, by absolute field discriminant",
+              "sense": "upper",
+              "expression": "1/4"
+            },
+            {
+              "quantity": "Power of X in the degree-9 field count",
+              "domain": "All fields over Q with group/action scalar-inversion C3^2 by C2 affine, by absolute field discriminant",
+              "sense": "lower",
+              "expression": "1/4"
+            },
+            {
+              "quantity": "Power of X in the degree-18 field count",
+              "domain": "All fields over Q with group/action scalar-inversion C3^2 by C2 regular, by absolute field discriminant",
+              "sense": "upper",
+              "expression": "1/9"
+            },
+            {
+              "quantity": "Power of X in the degree-18 field count",
+              "domain": "All fields over Q with group/action scalar-inversion C3^2 by C2 regular, by absolute field discriminant",
+              "sense": "lower",
+              "expression": "1/9"
+            },
+            {
+              "quantity": "Power of X in the degree-36 field count",
+              "domain": "All fields over Q with group/action S3 x S3 regular, by absolute field discriminant",
+              "sense": "upper",
+              "expression": "1/18+epsilon for every epsilon>0"
+            },
+            {
+              "quantity": "Power of X in the degree-36 field count",
+              "domain": "All fields over Q with group/action S3 x S3 regular, by absolute field discriminant",
+              "sense": "lower",
+              "expression": "1/18"
+            },
+            {
+              "quantity": "Power of X in the degree-27 field count",
+              "domain": "All fields over Q with group/action coordinatewise even-sign C3^3 by C2^2 affine, by absolute field discriminant",
+              "sense": "upper",
+              "expression": "1/12+epsilon for every epsilon>0"
+            },
+            {
+              "quantity": "Power of X in the degree-27 field count",
+              "domain": "All fields over Q with group/action coordinatewise even-sign C3^3 by C2^2 affine, by absolute field discriminant",
+              "sense": "lower",
+              "expression": "1/12"
+            },
+            {
+              "quantity": "Power of X in the degree-108 field count",
+              "domain": "All fields over Q with group/action coordinatewise even-sign C3^3 by C2^2 regular, by absolute field discriminant",
+              "sense": "upper",
+              "expression": "1/54+epsilon for every epsilon>0"
+            },
+            {
+              "quantity": "Power of X in the degree-108 field count",
+              "domain": "All fields over Q with group/action coordinatewise even-sign C3^3 by C2^2 regular, by absolute field discriminant",
+              "sense": "lower",
+              "expression": "1/54"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-CYCLOTOMIC-RESOLVENT-BICUBIC-DISCRIMINANT-ASYMPTOTICS",
+          "title": "Explicit discriminant asymptotics for the cyclotomic resolvent of scalar-inversion bicubic fields",
+          "state": "proved",
+          "scope": "For scalar-inversion C3^2 by C2 with quadratic resolvent Q(zeta_3), the degree-nine affine and degree-18 regular counts satisfy N_j(X) ~ C_j X^(1/k_j)(log X)^7 with k_9=6, k_18=12. The Euler products and all local weights at 3 are explicit. The HG19 Jacobian gives the plane spanned by [2],[5], of discriminants 3^10 10^6 and 3^21 10^12 in the two actions. The family is defined arithmetically by the resolvent and permutation group.",
+          "canonical_source": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "sources": [
+            {
+              "path": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
+              "sha256": "64477799b891b9ef0f12427c08d7d53a2f7cfeb3e06566203fc9cbd1caa833c3",
+              "locator": "The cyclotomic resolvent and the Jacobian example, equations (2)–(3)"
+            }
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal Kummer and elementary divisor-sum proofs with exact wild discriminant exponents. PARI/GP verifies the discriminants in both degrees for one Kummer plane in each of the four local cases at 3, including the Jacobian example. Alberts–O’Dorney already supply the existence and order of the asymptotics; the written argument evaluates the constants directly.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For scalar-inversion C3^2 by C2 with quadratic resolvent Q(zeta_3), the degree-nine affine and degree-18 regular counts satisfy N_j(X) ~ C_j X^(1/k_j)(log X)^7 with k_9=6, k_18=12. The Euler products and all local weights at 3 are explicit. The HG19 Jacobian gives the plane spanned by [2],[5], of discriminants 3^10 10^6 and 3^21 10^12 in the two actions. The family is defined arithmetically by the resolvent and permutation group."
         }
       ],
       "open_questions": [
@@ -391666,7 +391795,7 @@
         "sources": [
           {
             "path": "plurality-stability/NONLOCAL_JUNCTION_GENERAL_KERNELS.md",
-            "sha256": "ac1dd17e2e17682070c8fd733e73ccf4df69ef3972941266ccf3a95f2f60da8d",
+            "sha256": "fe51f1c57594d5ceb42ce80e5a5fcae5449ced58426be7ca82f386930cd2417f",
             "locator": "Theorems 1–2 on bounded changes and finite-area changes, special fractional cases and Propositions 7–8 on the Gaussian obstructions"
           },
           {
@@ -391789,6 +391918,57 @@
         "origin": "internal",
         "dependency_coverage": "partial",
         "assessment": "Written analytic proof. No numerical checker needed. No independent review or formal verification."
+      },
+      {
+        "id": "PIS-FRACTIONAL-FINITE-SECTOR-EXCLUSION",
+        "kind": "claim",
+        "title": "Paired retreat excludes nonminimal planar fractional fans with repeated labels",
+        "scope": "Fix 0<s<1 and a finite planar conical sector labelling with different labels on consecutive sectors. If it has at least four sectors, three with unequal angles, or two with unequal angles, it fails local equal-weight fractional perimeter minimality. The competitor changes only a bounded region and permits the retreating label to recur.",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "plurality-stability/PLANAR_FRACTIONAL_CONES.md",
+            "sha256": "8514f86a972b894f726c86e095affb2d5b2c01f382090d219d63dec5e7dc6013",
+            "locator": "Sections 1–4, stationarity, paired angular inequality and bounded competitor"
+          }
+        ]
+      },
+      {
+        "id": "EXT-PIS-GABARD-MILLOT-PLANAR-PARTITION-REGULARITY",
+        "kind": "source",
+        "title": "Gabard–Millot regularity for equal-tension planar fractional minimizers",
+        "scope": "In a smooth bounded planar domain, a finite-energy partition minimizing the equal-tension kernel |z|^(-2-s) against changes inside the domain has open phase representatives and a smooth interface off a locally finite set for 0<s<1 and at least three active labels. Apply Theorem 1.4 and Corollary 5.6 of arXiv:2506.20226v1 at order s/2 with simplex tensions.",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/PLANAR_FRACTIONAL_CONES.md",
+            "sha256": "8514f86a972b894f726c86e095affb2d5b2c01f382090d219d63dec5e7dc6013",
+            "locator": "Section 1, reduction to finitely many sectors and stationarity"
+          }
+        ]
+      },
+      {
+        "id": "EXT-PIS-SAVIN-VALDINOCI-PLANAR-BINARY-CONES",
+        "kind": "source",
+        "title": "Savin–Valdinoci classification of two-phase planar fractional cones",
+        "scope": "Theorem 1 of arXiv:1202.0973v1 states that a nontrivial s-minimal set cone in the plane for 0<s<1 is a half-plane. The binary ordered cut is twice the set perimeter, with the same bounded-change competitors.",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/PLANAR_FRACTIONAL_CONES.md",
+            "sha256": "8514f86a972b894f726c86e095affb2d5b2c01f382090d219d63dec5e7dc6013",
+            "locator": "Section 1, reduction to finitely many sectors and stationarity"
+          }
+        ]
       },
       {
         "id": "EXT-PAGANO-QUADRATIC-THREE-TORSION-LINEAR-SECOND-MOMENT",
@@ -556925,25 +557105,6 @@
         "dependency_coverage": "partial"
       },
       {
-        "id": "DERIVE-ABC-SHARP-MOMENT-TO-RESTRICTED-CUBIC-FIELD-BOUNDS",
-        "premises": [
-          "GAP-ARITH-ABC-QUADRATIC-THREE-TORSION-SECOND-MOMENT",
-          "GAP-ARITH-ABC-DEGREE-54-SIGNED-TRIANGLE-CUBIC-DISCRIMINANT-COUNT",
-          "ARITH-ABC-BALANCED-JOINT-CLASS-MOMENTS-REDUCE-TO-DEGREE-36-AND-54-MALLE-COUNTS",
-          "EXT-ABC-SCHOLZ-QUADRATIC-THREE-TORSION-REFLECTION",
-          "EXT-ABC-DAVENPORT-HEILBRONN-POSITIVE-FUNDAMENTAL-CUBIC-FIELDS",
-          "ARITH-FULL-QUADRATIC-PRIME-TORSION-SECOND-MOMENT-AFFINE-EQUIVALENCE"
-        ],
-        "conclusion": "ARITH-ABC-DEGREE-36-AND-54-CUBIC-FIELD-COUNT-PRIME-PATH-BOUNDS",
-        "status": "proved",
-        "proof": {
-          "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
-          "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
-          "locator": "Reflection and the unrestricted degree-36 count and A marginal second moment also bounds the degree-54 fields; The degree-nine affine route back to the abc moments (general beta transfer)"
-        },
-        "dependency_coverage": "partial"
-      },
-      {
         "id": "DERIVE-HESSIAN-GLOBAL-OCTIC-CONDUCTOR-EXCLUSION",
         "conclusion": "HESSIAN-GLOBAL-OCTIC-CONDUCTOR-EXCLUSION",
         "premises": [
@@ -619208,7 +619369,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/NONLOCAL_JUNCTION_GENERAL_KERNELS.md",
-          "sha256": "ac1dd17e2e17682070c8fd733e73ccf4df69ef3972941266ccf3a95f2f60da8d",
+          "sha256": "fe51f1c57594d5ceb42ce80e5a5fcae5449ced58426be7ca82f386930cd2417f",
           "locator": "Theorems 1–2 on bounded changes and finite-area changes, special fractional cases and Propositions 7–8 on the Gaussian obstructions"
         },
         "dependency_coverage": "partial"
@@ -619304,6 +619465,42 @@
         "dependency_coverage": "partial"
       },
       {
+        "id": "DERIVE-ABC-SHARP-MOMENT-TO-RESTRICTED-CUBIC-FIELD-BOUNDS",
+        "premises": [
+          "GAP-ARITH-ABC-QUADRATIC-THREE-TORSION-SECOND-MOMENT",
+          "GAP-ARITH-ABC-DEGREE-54-SIGNED-TRIANGLE-CUBIC-DISCRIMINANT-COUNT",
+          "ARITH-ABC-BALANCED-JOINT-CLASS-MOMENTS-REDUCE-TO-DEGREE-36-AND-54-MALLE-COUNTS",
+          "EXT-ABC-SCHOLZ-QUADRATIC-THREE-TORSION-REFLECTION",
+          "EXT-ABC-DAVENPORT-HEILBRONN-POSITIVE-FUNDAMENTAL-CUBIC-FIELDS",
+          "ARITH-FULL-QUADRATIC-PRIME-TORSION-SECOND-MOMENT-AFFINE-EQUIVALENCE"
+        ],
+        "conclusion": "ARITH-ABC-DEGREE-36-AND-54-CUBIC-FIELD-COUNT-PRIME-PATH-BOUNDS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md",
+          "sha256": "0abebbb354fcda61d5d35d77101c6f2ba497bf8d36cc08092d117b0fc8992ef5",
+          "locator": "Reflection and the unrestricted degree-36 count and A marginal second moment also bounds the degree-54 fields; The degree-nine affine route back to the abc moments (general beta transfer)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION",
+        "premises": [
+          "PIS-FRACTIONAL-FINITE-SECTOR-EXCLUSION",
+          "EXT-PIS-GABARD-MILLOT-PLANAR-PARTITION-REGULARITY",
+          "EXT-PIS-SAVIN-VALDINOCI-PLANAR-BINARY-CONES",
+          "PIS-NONLOCAL-JUNCTION-RADIAL-KERNELS"
+        ],
+        "conclusion": "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/PLANAR_FRACTIONAL_CONES.md",
+          "sha256": "8514f86a972b894f726c86e095affb2d5b2c01f382090d219d63dec5e7dc6013",
+          "locator": "Theorem and Sections 1–5, from measurable conical partitions to the full classification"
+        },
+        "dependency_coverage": "complete"
+      },
+      {
         "id": "PAGANO-FIELD-DISCRIMINANT-TO-SIGNED-RADICAND-SECOND-MOMENT",
         "premises": [
           "EXT-PAGANO-QUADRATIC-THREE-TORSION-LINEAR-SECOND-MOMENT"
@@ -619331,6 +619528,39 @@
           "locator": "A marginal second moment also bounds the degree-54 fields; Frobenius and minimum bounded by the product"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-UNRESTRICTED-MALLE-QUADRATIC-THREE-TORSION-COUNTS",
+        "premises": [
+          "EXT-PAGANO-QUADRATIC-THREE-TORSION-LINEAR-SECOND-MOMENT",
+          "ARITH-GENERALIZED-DIHEDRAL-QUADRATIC-MOMENT-TRANSFER",
+          "EXT-ARITH-PERMUTATION-ARTIN-DISCRIMINANT-RELATION",
+          "EXT-ARITH-RAY-CLASS-ARTIN-AND-CONDUCTOR-KERNEL"
+        ],
+        "conclusion": "ARITH-UNRESTRICTED-MALLE-QUADRATIC-THREE-TORSION-COUNTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
+          "sha256": "64477799b891b9ef0f12427c08d7d53a2f7cfeb3e06566203fc9cbd1caa833c3",
+          "locator": "Unrestricted counts, equations (1) and the upper and lower bounds"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-CYCLOTOMIC-RESOLVENT-BICUBIC-DISCRIMINANT-ASYMPTOTICS",
+        "premises": [
+          "ARITH-GENERALIZED-DIHEDRAL-QUADRATIC-MOMENT-TRANSFER",
+          "EXT-ARITH-PERMUTATION-ARTIN-DISCRIMINANT-RELATION",
+          "ARITH-GENUS-THREE-COMPLETE-THREE-TORSION-FIELD"
+        ],
+        "conclusion": "ARITH-CYCLOTOMIC-RESOLVENT-BICUBIC-DISCRIMINANT-ASYMPTOTICS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
+          "sha256": "64477799b891b9ef0f12427c08d7d53a2f7cfeb3e06566203fc9cbd1caa833c3",
+          "locator": "The cyclotomic resolvent and the Jacobian example, equations (2)–(3)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -690270,6 +690500,14 @@
                 "GAP-ARITH-ABC-QUADRATIC-THREE-TORSION-SECOND-MOMENT",
                 "GAP-ARITH-DEGREE-NINE-SCALAR-MIRROR-FIELD-COUNT"
               ]
+            },
+            {
+              "path": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
+              "locator": "Primary sources and scope of the comparison",
+              "role": "context",
+              "nodes": [
+                "ARITH-UNRESTRICTED-MALLE-QUADRATIC-THREE-TORSION-COUNTS"
+              ]
             }
           ],
           "title_status": "source_title",
@@ -690329,6 +690567,14 @@
               "nodes": [
                 "GAP-ARITH-ABC-QUADRATIC-THREE-TORSION-SECOND-MOMENT",
                 "GAP-ARITH-DEGREE-NINE-SCALAR-MIRROR-FIELD-COUNT"
+              ]
+            },
+            {
+              "path": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
+              "locator": "Primary sources and scope of the comparison",
+              "role": "context",
+              "nodes": [
+                "ARITH-UNRESTRICTED-MALLE-QUADRATIC-THREE-TORSION-COUNTS"
               ]
             }
           ],
@@ -706019,6 +706265,14 @@
               "nodes": [
                 "ARITH-DICKSON-PRESCRIBED-NONSPLIT-GLOBAL-EXACT-DISCRIMINANTS-COUNT"
               ]
+            },
+            {
+              "path": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
+              "locator": "Primary sources and scope of the comparison",
+              "role": "context",
+              "nodes": [
+                "ARITH-CYCLOTOMIC-RESOLVENT-BICUBIC-DISCRIMINANT-ASYMPTOTICS"
+              ]
             }
           ]
         },
@@ -713643,13 +713897,23 @@
           },
           "urls": [
             "https://arxiv.org/abs/1202.0973",
-            "https://arxiv.org/pdf/1202.0973"
+            "https://arxiv.org/pdf/1202.0973",
+            "https://arxiv.org/pdf/1202.0973v1"
           ],
           "local_sources": [],
           "resource_type": "paper",
           "title_status": "source_title",
           "verification": "citation_only",
           "uses": [
+            {
+              "path": "plurality-stability/PLANAR_FRACTIONAL_CONES.md",
+              "locator": "Theorem 1 and (1) in arXiv:1202.0973v1, two-phase planar classification",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-SAVIN-VALDINOCI-PLANAR-BINARY-CONES",
+                "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION"
+              ]
+            },
             {
               "path": "plurality-stability/NONLOCAL_JUNCTION_GENERAL_KERNELS.md",
               "locator": "After Corollary 6, two-phase planar cone classification, Theorem 1",
@@ -713695,13 +713959,22 @@
           },
           "urls": [
             "https://arxiv.org/abs/1910.03429",
-            "https://arxiv.org/pdf/1910.03429"
+            "https://arxiv.org/pdf/1910.03429",
+            "https://arxiv.org/pdf/1910.03429v3#page=9"
           ],
           "local_sources": [],
           "resource_type": "paper",
           "title_status": "source_title",
           "verification": "citation_only",
           "uses": [
+            {
+              "path": "plurality-stability/PLANAR_FRACTIONAL_CONES.md",
+              "locator": "Theorem 3.4 and Remark 3.5, equal-weight near-one classification and the all-order conjecture",
+              "role": "context",
+              "nodes": [
+                "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION"
+              ]
+            },
             {
               "path": "plurality-stability/NONLOCAL_JUNCTION_GENERAL_KERNELS.md",
               "locator": "Definitions of fractional perimeter and conical clusters, comparison with planar results",
@@ -713721,13 +713994,23 @@
           },
           "urls": [
             "https://arxiv.org/abs/2506.20226",
-            "https://arxiv.org/pdf/2506.20226"
+            "https://arxiv.org/pdf/2506.20226",
+            "https://arxiv.org/pdf/2506.20226v1"
           ],
           "local_sources": [],
           "resource_type": "paper",
           "title_status": "source_title",
           "verification": "citation_only",
           "uses": [
+            {
+              "path": "plurality-stability/PLANAR_FRACTIONAL_CONES.md",
+              "locator": "(1.19)–(1.21), (1.26), Theorem 1.4 and Corollary 5.6 in arXiv:2506.20226v1, equal tensions and planar sector reduction",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-GABARD-MILLOT-PLANAR-PARTITION-REGULARITY",
+                "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION"
+              ]
+            },
             {
               "path": "plurality-stability/NONLOCAL_JUNCTION_GENERAL_KERNELS.md",
               "locator": "Comparison with Theorem 1.4",
@@ -713819,7 +714102,9 @@
           "citation": "Carlo Pagano, preprint dated December 3, 2026, Google DeepMind superhuman commit cec5818b73529a492d37c2cdc09e45d21dd368a0.",
           "urls": [
             "https://github.com/google-deepmind/superhuman/blob/cec5818b73529a492d37c2cdc09e45d21dd368a0/cohen_lenstra/second_moment_3_torsion.pdf",
-            "https://github.com/google-deepmind/superhuman/blob/cec5818b73529a492d37c2cdc09e45d21dd368a0/cohen_lenstra/README.md"
+            "https://github.com/google-deepmind/superhuman/blob/cec5818b73529a492d37c2cdc09e45d21dd368a0/cohen_lenstra/README.md",
+            "https://github.com/google-deepmind/superhuman/tree/40c1a885f5c9a8fee7fd857fce1d661ceb8210d9/cohen_lenstra",
+            "https://github.com/google-deepmind/superhuman/blob/40c1a885f5c9a8fee7fd857fce1d661ceb8210d9/cohen_lenstra/second_moment_3_torsion.pdf"
           ],
           "local_sources": [
             {
@@ -713849,11 +714134,149 @@
                 "ARITH-ELLIPTIC-CONDUCTOR-2GAMMA-MOMENT",
                 "ARITH-ELLIPTIC-CONDUCTOR-4GAMMA-MOMENT"
               ]
+            },
+            {
+              "path": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
+              "locator": "Unrestricted counts, equations (1) and the upper and lower bounds",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PAGANO-QUADRATIC-THREE-TORSION-LINEAR-SECOND-MOMENT",
+                "ARITH-UNRESTRICTED-MALLE-QUADRATIC-THREE-TORSION-COUNTS"
+              ]
             }
           ],
           "title_status": "source_title",
           "verification": "source_read",
-          "verification_basis": "Inspected the statements, the rank-two subgroup reduction, the dyadic assembly in §7.2 and the Scholz reflection application. The release reports Lean 4 verification and lists source publication as pending. The imported evidence is the written preprint."
+          "verification_basis": "Inspected the statements, rank-two subgroup reduction, dyadic assembly in §7.2, and Scholz reflection application. Inspected the later published Lean package's imaginary-quadratic statement, four definitions at the trust boundary, solution entry point and final theorem. Upstream reports a comparator pass. No local formal replay. The real case uses the written reflection argument."
+        },
+        {
+          "id": "REF-ARITH-ALBERTS-ODORNEY-TWISTED-COUNTS-2102.11223",
+          "title": "Harmonic Analysis and Statistics of the First Galois Cohomology Group",
+          "citation": "B. Alberts and E. O’Dorney, Res. Math. Sci. 8 (2021), 50, with the 2023 corrigendum; arXiv:2102.11223v2, Theorem 1.1 and Corollary 1.2.",
+          "urls": [
+            "https://arxiv.org/pdf/2102.11223v2"
+          ],
+          "local_sources": [],
+          "identifiers": {
+            "arxiv": "2102.11223v2"
+          },
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
+              "locator": "Primary sources and scope of the comparison",
+              "role": "context",
+              "nodes": [
+                "ARITH-CYCLOTOMIC-RESOLVENT-BICUBIC-DISCRIMINANT-ASYMPTOTICS"
+              ]
+            }
+          ],
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Inspected the corrected theorem and viability hypothesis. The fixed resolvent is realized, local conditions are unrestricted, and the affine and regular permutation discriminants fall under Corollary 1.2."
+        },
+        {
+          "id": "REF-ARITH-ALBERTS-TWISTED-POWER-SAVINGS-2402.03475",
+          "title": "Power Savings for Counting (Twisted) Abelian Extensions of Number Fields",
+          "citation": "B. Alberts, arXiv:2402.03475, Theorem 1.15 and Corollary 1.17.",
+          "urls": [
+            "https://arxiv.org/html/2402.03475"
+          ],
+          "local_sources": [],
+          "identifiers": {
+            "arxiv": "2402.03475"
+          },
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
+              "locator": "Primary sources and scope of the comparison",
+              "role": "context",
+              "nodes": [
+                "ARITH-CYCLOTOMIC-RESOLVENT-BICUBIC-DISCRIMINANT-ASYMPTOTICS"
+              ]
+            }
+          ],
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Inspected the twisted abelian-kernel discriminant theorem and power-saving bound. Both fixed-resolvent actions are within its hypotheses."
+        },
+        {
+          "id": "REF-ARITH-MEHTA-FROBENIUS-GROUP-COUNTS-1911.00121",
+          "title": "Counting extensions of number fields with Frobenius Galois group",
+          "citation": "H. Mehta, arXiv:1911.00121, Theorem 1.7.",
+          "urls": [
+            "https://arxiv.org/pdf/1911.00121"
+          ],
+          "local_sources": [],
+          "identifiers": {
+            "arxiv": "1911.00121"
+          },
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
+              "locator": "Primary sources and scope of the comparison",
+              "role": "context",
+              "nodes": [
+                "ARITH-UNRESTRICTED-MALLE-QUADRATIC-THREE-TORSION-COUNTS"
+              ]
+            }
+          ],
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Read the Frobenius-kernel and regular counting statements and their class-group input. The scalar inversion group is Frobenius and its target powers here follow by a signed average instead of the pointwise route."
+        },
+        {
+          "id": "REF-ARITH-WANG-SN-TIMES-ABELIAN-MALLE-1705.00044",
+          "title": "Malle’s conjecture for S_n × A for n = 3, 4, 5",
+          "citation": "J. Wang, Compos. Math. 157 (2021), Corollary 1.2.",
+          "urls": [
+            "https://wangjiuya.github.io/research/malle.pdf"
+          ],
+          "local_sources": [],
+          "identifiers": {
+            "arxiv": "1705.00044"
+          },
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
+              "locator": "Primary sources and scope of the comparison",
+              "role": "context",
+              "nodes": [
+                "ARITH-UNRESTRICTED-MALLE-QUADRATIC-THREE-TORSION-COUNTS"
+              ]
+            }
+          ],
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Read Corollary 1.2 and its product action. The order-18 wreath group is S3 x C3, with a nontrivial invariant line under the involution."
+        },
+        {
+          "id": "REF-ARITH-ALPOGE-CLASSGROUPS-AND-FIELDS-STATEMENTS-2026-12-07",
+          "title": "ClassGroupsAndFields.lean",
+          "citation": "L. Alpöge, statements-only archive, December 7, 2026.",
+          "urls": [
+            "https://alpo.ge/statements_only.tar.gz",
+            "https://www.math.uwaterloo.ca/~mrubinst/alpoge_41_statements"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "archive",
+          "uses": [
+            {
+              "path": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
+              "locator": "Primary sources and scope of the comparison",
+              "role": "context",
+              "nodes": [
+                "ARITH-UNRESTRICTED-MALLE-QUADRATIC-THREE-TORSION-COUNTS"
+              ]
+            }
+          ],
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Inspected the primary archive's general weak-Malle upper-bound statement and its proof placeholder. Used for comparison of announced scope only."
         }
       ],
       "internal_citations": [
@@ -1001049,7 +1001472,7 @@
         },
         {
           "path": "plurality-stability/NONLOCAL_JUNCTION_GENERAL_KERNELS.md",
-          "sha256": "ac1dd17e2e17682070c8fd733e73ccf4df69ef3972941266ccf3a95f2f60da8d",
+          "sha256": "fe51f1c57594d5ceb42ce80e5a5fcae5449ced58426be7ca82f386930cd2417f",
           "role": "proof",
           "claims": [
             "PIS-NONLOCAL-JUNCTION-RADIAL-KERNELS"
@@ -1001236,6 +1001659,61 @@
           "statements": [],
           "role": "imported-source",
           "explanation": null
+        },
+        {
+          "path": "plurality-stability/PLANAR_FRACTIONAL_CONES.md",
+          "sha256": "8514f86a972b894f726c86e095affb2d5b2c01f382090d219d63dec5e7dc6013",
+          "role": "proof",
+          "claims": [
+            "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION",
+            "PIS-FRACTIONAL-FINITE-SECTOR-EXCLUSION"
+          ],
+          "dependencies": [
+            "EXT-PIS-GABARD-MILLOT-PLANAR-PARTITION-REGULARITY",
+            "EXT-PIS-SAVIN-VALDINOCI-PLANAR-BINARY-CONES",
+            "PIS-NONLOCAL-JUNCTION-RADIAL-KERNELS"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem.** Fix $0<s<1$ and a finite label set. Among nonconstant",
+              "nodes": [
+                "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION"
+              ]
+            }
+          ],
+          "explanation": "Equal-weight classification via the paired angular gain and tapered competitor"
+        },
+        {
+          "path": "plurality-stability/check_planar_fractional_cones.py",
+          "sha256": "e70ea556327428d84b809eee84a222dd3f5c4803683fc97b52483371bd684971",
+          "role": "evidence",
+          "claims": [
+            "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Numerical angular kernel and stationary cone examples with deterministic input grids"
+        },
+        {
+          "path": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
+          "sha256": "64477799b891b9ef0f12427c08d7d53a2f7cfeb3e06566203fc9cbd1caa833c3",
+          "role": "proof",
+          "claims": [
+            "ARITH-UNRESTRICTED-MALLE-QUADRATIC-THREE-TORSION-COUNTS",
+            "ARITH-CYCLOTOMIC-RESOLVENT-BICUBIC-DISCRIMINANT-ASYMPTOTICS"
+          ],
+          "dependencies": [
+            "EXT-PAGANO-QUADRATIC-THREE-TORSION-LINEAR-SECOND-MOMENT",
+            "ARITH-GENERALIZED-DIHEDRAL-QUADRATIC-MOMENT-TRANSFER",
+            "EXT-ARITH-PERMUTATION-ARTIN-DISCRIMINANT-RELATION",
+            "EXT-ARITH-RAY-CLASS-ARTIN-AND-CONDUCTOR-KERNEL",
+            "ARITH-GENUS-THREE-COMPLETE-THREE-TORSION-FIELD"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Unrestricted ray-class and discriminant transfer, matching lower exponents, and explicit Kummer asymptotics for the fixed cyclotomic resolvent."
         }
       ]
     },
