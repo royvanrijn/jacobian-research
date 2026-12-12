@@ -1,4 +1,4 @@
-"""Independent finite checks for elliptic_vertical_edge.tex. Python 3 and SymPy.
+"""Exact finite checks for the elliptic triangle formulas. Python 3 and SymPy.
 Exact arithmetic only. Run with assertions enabled.
 The argument for all k is in the paper. These tests are regression checks.
 """
@@ -127,8 +127,73 @@ def test_exception():
     print("A genuine double zero at k=4 for c=1, A =",sp.simplify(A),
           "and h =",sp.simplify(h),".  P(2) =",sp.simplify(P.subs(S,2)))
 
+
+def test_resonant_system():
+    c, w = sp.symbols("c w")
+    d = 3*c-R(1,4)
+    phase = d-w**3+3*c*w
+    slope_prim = (w/3, (w**2-2*c)/3)
+    homogeneous = sp.zeros(2, 2)
+    for i, primitive in enumerate(slope_prim):
+        remainder = (w**i*(phase-d)-H*sp.diff(primitive,w)
+                     -sp.diff(phase,w)*primitive).expand()
+        assert sp.Poly(remainder,w).degree() <= 1
+        for j in range(2):
+            homogeneous[i,j] = remainder.coeff(w,j)
+    interior = sp.Matrix([[-5*H/6,2*c],[2*c**2,-7*H/6]])
+    assert homogeneous - interior == H*sp.eye(2)/2
+
+    interior_prim = (X/3, (X**2-2*c)/3)
+    flux = [sp.expand(2*primitive + X**i*top).subs(X,w+1).expand()
+            for i,primitive in enumerate(interior_prim)]
+    flux = [sp.rem(poly,w**2-c,w) for poly in flux]
+    trace_free = sp.Matrix([[poly.coeff(w,j) for j in range(2)] for poly in flux])
+    assert trace_free == sp.Matrix([[R(1,6),-R(1,3)],[R(1,6)-5*c/3,-R(1,6)]])
+    assert sp.trace(trace_free) == 0
+    assert phase.subs(w,-half) == -(R(1,8)-3*c/2)
+    endpoint = sp.Matrix(slope_prim)
+    assert endpoint.subs(w,-half) == sp.Matrix([-R(1,6),(R(1,4)-2*c)/3])
+    assert endpoint.subs(w,-half)-endpoint.subs(w,-3*half) == sp.Matrix([R(1,3),-R(2,3)])
+    residue = [-R(5,6),-R(7,6)]
+    slope_residue = [-R(1,3),-R(2,3)]
+    assert [a-b for a in residue for b in slope_residue] == [
+        -R(1,2),-R(1,6),-R(5,6),-R(1,2)]
+    print("A=3: exact slope twist, trace-free interior forcing and endpoint forcing verified.")
+
+def test_widened_valuation_range():
+    from itertools import product
+
+    u, r = sp.symbols("u r")
+    count = 0
+    examples = [(1,R(3,8),False), (3,R(3,4),False), (1,R(5,4),False),
+                (3,R(9,4),True), (R(5,3),R(17,4),True)]
+    for A,c,even_only in examples:
+        eta = 1-4*c
+        theta = 4*A*u/3
+        for a,j,k in product(range(4), repeat=3):
+            degree = j+k
+            if even_only and degree%2:
+                continue
+            coeff = sp.Poly((1+r)**j*(1-r)**k,r)
+            assert coeff.nth(2*(degree//2))%2 == 1
+            q = sum(coeff.nth(2*l)*sp.factorial2(2*l-1)*(-u)**l*S**(degree-2*l)
+                    for l in range(degree//2+1))
+            remainder = sp.Poly((2-S)**a*q,S,domain=sp.QQ[u])
+            primitive = sp.S.Zero
+            while remainder.degree() >= 2:
+                term = remainder.LC()*S**(remainder.degree()-2)
+                primitive += term
+                remainder -= sp.Poly((S**2-2*S+eta)*term+theta*sp.diff(term,S),
+                                     S,domain=sp.QQ[u])
+            coordinates = [remainder.nth(0),remainder.nth(1),primitive.subs(S,2)]
+            assert sp.gcd_list(coordinates,u,polys=True).degree() == 0
+            count += 1
+    print(f"{count} exact marked coefficient gcd checks in the widened valuation range passed.")
+
 if __name__=="__main__":
     for A,c in [(sp.S.One,sp.S.One),(sp.Integer(3),R(1,2)),(R(2,3),R(5,3))]:
         test_shapes(A,c)
     test_exception()
+    test_resonant_system()
+    test_widened_valuation_range()
     print("All checks passed.")

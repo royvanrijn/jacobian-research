@@ -2,4 +2,6 @@ A=1, c=1: exact Stokes, direct Laurent coefficients through z^4, zero-scale inte
 A=3, c=1/2: exact Stokes, direct Laurent coefficients through z^4, zero-scale integral, 3-coordinate gcd and system verified for k=0..10
 A=2/3, c=5/3: exact Stokes, direct Laurent coefficients through z^4, zero-scale integral, 3-coordinate gcd and system verified for k=0..10
 A genuine double zero at k=4 for c=1, A = 18 + 15*sqrt(6)/2 and h = 3/2 + 3*sqrt(6)/4 .  P(2) = 2*sqrt(6) + 9
+A=3: exact slope twist, trace-free interior forcing and endpoint forcing verified.
+256 exact marked coefficient gcd checks in the widened valuation range passed.
 All checks passed.

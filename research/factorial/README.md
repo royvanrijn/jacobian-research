@@ -1112,7 +1112,7 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | Explicit interior cutoff for the initial homogeneous bivariate trinomial window | Internal result | proved | [Source](image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_EXPLICIT_INTERIOR.md) |
 | Executable finite residual for the initial homogeneous bivariate trinomial theorem | Internal result | proved | [Source](image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_FINITE_CERTIFICATE.md) |
 
-**Computed obligations:** 87 unresolved; 47 resolved within their exact scope.
+**Computed obligations:** 87 unresolved; 48 resolved within their exact scope.
 
 **Assessment update needed:** GAP-FACTORIAL-EIT-V-STRICT-EXTREMUM-COMPARISON, GAP-FACTORIAL-EIT-V-ELLIPTIC-CONTINUED-DENSITY-COMPARISON, GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIMALITY, GAP-FACTORIAL-EIT-VI-ELLIPTIC-ALL-SCALE-PERIOD now has a resolved graph state. Read the computed states below when the authored assessment still uses open-problem wording.
 
@@ -1253,6 +1253,7 @@ Scope limits:
 - Paper VI v2 gives eventual nonvanishing for coupled cube and single-simplex monomial phases, and extends two retained Gamma families to eventual nonvanishing at complex parameters.
 - The exact dyadic resultant closes all-index coprimality for the original elliptic recurrence. The separate vertical-edge argument gives all-algebraic-scale transcendence, and radial limits and specialization give eventual nonvanishing at every complex scale for the stated ordinary, Gamma and block-radial elliptic families.
 - The elliptic moment theorem now permits any fixed monomial multiplier. A joint polynomial period presentation holds for the elliptic triangle and its edges at finitely many spectrally separated shape and scale choices, including distinct positive rational scales of the original triangle.
+- The elliptic moment proof widens the dyadic range and removes the condition on c at even transverse marker degree. The single-triangle polynomial comparison includes A=3, and the original triangle has joint comparison at all distinct nonzero rational scales, including opposite pairs.
 
 Tracked obligations (computed states):
 

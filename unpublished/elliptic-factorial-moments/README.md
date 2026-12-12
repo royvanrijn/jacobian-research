@@ -11,7 +11,10 @@ nonzero algebraic scales. The resulting eventual nonvanishing covers all
 complex scales in the ordinary elliptic family with any fixed monomial
 multiplier, its stated Gamma version,
 and independent elliptic phases on the prescribed block-radial families.
-The unrestricted Factorial Conjecture is a separate problem.
+The widened dyadic condition on the cubic shape parameter can be dropped
+at even transverse marker degree. The triangle and its boundary also have
+a complete polynomial period presentation at each nonzero algebraic
+scale, including the resonant shape \(A=3\).
 
 Build the PDF from this directory with TeX Live 2023/Debian and latexmk 4.83.
 

@@ -13,57 +13,16 @@ values and the vertex exponentials.
 
 ## Theorem: Algebraic independence over the boundary field
 
-If \(A\ne3\), then \(M_0,M_1\) are algebraically independent over
-\(K_\partial\) for every nonzero algebraic \(\xi\). The shape parameters
-\(A,c\) have no dyadic restrictions in this statement.
-
-Use the actual-column criterion from [Paper V, Theorem 4.3](sources/long-le-blanc-2612.00057v1.pdf), followed by the regular-point specialization in its Section 12.
-The triangle has the polynomial square parametrization
-\(X=t-1/2,\ Y=(1-t)(2w-1)\) with positive Jacobian \(2(1-t)\) in its interior.
-The collapsed square face contributes zero as a one-chain and has only the
-apex as its image. The class (W) has weights \(2,3\) and rank two.
-The critical points \((\pm\sqrt c,0)\) are Morse with values
-\(\pm2c^{3/2}\). These give the two distinct ordered differences
-\(\pm4c^{3/2}\), so Proposition 7.2 supplies the homogeneous
-\(\mathrm{SL}_2\) subgroup.
-
-The sloping edges have the same phase
-\[
- g(X)=-X^3+AX^2+(3c-A)X+A/4 .
-\]
-Writing \(X=u+A/3\) gives \(g(X)=-u^3+3\widetilde c u+\text{constant}\),
-where
-\[
- \widetilde c=c-A/3+A^2/9
-             =c-1/4+(A-3/2)^2/9>0 .
-\]
-Its nonzero critical-value differences are \(\pm4\widetilde c^{3/2}\).
-They agree with the interior differences exactly when \(A=3\) in the stated
-range. The vertical edge is quadratic and has just one critical value.
-Thus for \(A\ne3\) the face test in Proposition 9.4 and Corollary 9.5
-excludes the interior adjoint module from the tensor category of the
-boundary system.
-
-For actual detection, let \(z\) be the deformation parameter and use the
-[direct vertical-edge argument](../../../unpublished/elliptic-factorial-moments/main.tex)
-in Lemma 7 (`lem:ind` in the LaTeX source). In its notation the full boundary span is
-\(\mathcal D=\mathcal B+k(z)F\), where \(F\) is the vertical Gaussian period.
-The proof that the actual interior column is nonzero modulo this span
-works over \(\mathbb C(z)\). The growth argument for \(F\notin\mathcal B\)
-uses only real positivity of \(A\) and \(c>1/4\), and the rational
-coefficient pole argument for \(M_0(z)\notin\mathcal D\) uses only
-\(-2c^{3/2}<1/8-3c/2<0\). They use no valuation hypothesis. Thus this
-direct proof supplies condition 3 of Theorem 4.3 for the deformed phases.
-For \(A=c=1\), Paper V already proves the relative claim in Corollary 14.3.
-
-The eight-component system and its E-function estimates in the same
-source give a system with its only possible finite pole at zero.
-Specialized edge reduction involves only powers of \(1/z\), so the
-boundary vector generates the full face field at each \(\xi\ne0\).
-Apply the Siegel–Shidlovskii theorem as stated in
-[Beukers, Theorem 1.1](https://arxiv.org/html/math/0405549v1) to the boundary vector and to the combined vector. Paper V's argument in
-Section 12 shows that the difference of the numerical transcendence
-degrees is two, which is exactly the claimed relative independence.
+The two values \(M_0,M_1\) are algebraically independent over
+\(K_\partial\) for every nonzero algebraic \(\xi\).
+The [manuscript](../../../unpublished/elliptic-factorial-moments/main.tex)
+proves this in the theorem with label triangle-independence. The
+nonresonant proof uses the face adjoint test and direct vertical-edge
+detection. At \(A=3\) the two homogeneous adjoints are isomorphic.
+The paper proves nonsplitting of both adjacent extensions and uses
+their commutator to translate the actual interior column while
+fixing the boundary field. This covers positive real algebraic
+\(A,c\) with \(c>1/4\) without valuation conditions on either parameter.
 
 ## Theorem: Polynomial normal form at one scale
 
@@ -136,95 +95,170 @@ value, with its expression given by the same twisted Stokes identity.
 For finitely many triples \((A_i,c_i,\xi_i)\) in the ranges above, let
 \[
   \delta_i=4\xi_i c_i^{3/2},\qquad
-  \epsilon_i=4\xi_i(c_i-A_i/3+A_i^2/9)^{3/2}.
+  \epsilon_i=4\xi_i(c_i-A_i/3+A_i^2/9)^{3/2},\qquad
+  \nu_i=\xi_i(1/8-3c_i/2),\qquad p_i=\nu_i+\xi_i A_i.
 \]
-Suppose \(\delta_i\ne\pm\delta_j\) for \(i\ne j\) and
-\(\delta_i\ne\pm\epsilon_j\) for all \(i,j\).
+Group indices with the same \(\delta_i\) up to sign. Suppose that
+
+- \(\delta_i\ne\pm\epsilon_j\) for all \(i,j\).
+- For each \(i\) in a group with more than one index, its vertical pair
+  \((\nu_i,p_i)\) differs from \((\nu_j,p_j)\) for all \(j\ne i\).
+
 Then the two interior values from each triple are jointly algebraically
 independent over the field of all their marked edge values and vertex
 exponentials. The polynomial presentation above holds for their union,
 with two interior variables per triple and the common formal boundary
 ring. In particular this covers the original \(A=c=1\) at any finite
-set of distinct positive rational scales. There
-\(\epsilon_j/\delta_j=7\sqrt 7/27\) is irrational.
+set of distinct nonzero **rational** scales, including opposite pairs.
+There \(\epsilon_i/\delta_i=7\sqrt 7/27\) is irrational and the vertical
+rates are distinct. It also permits different nonresonant values of
+\(A\) at the same \(c,\xi\) whenever the slope gap condition holds.
 
-For the proof use a common deformation variable \(z\), with phase
-\(\xi_i q_i\) for the \(i\)-th system, and specialize at \(z=1\).
-Let \(H_i\) be its rank-two homogeneous interior module. Its adjoint
-has exponential parts with coefficients \(0,\pm\delta_i\) at infinity.
-Fix \(i\), and use a joint auxiliary system formed from the closed
-boundary systems of all triples and the actual interior columns of
-all triples other than \(i\) with their forcing. Let \(N^{(i)}\) be the
-\(\mathbb C(z)\)-span of its actual functions. Its differential module
-before taking actual solutions is block triangular. Its diagonal
-modules are endpoint exponentials and the constant, the rank-one
-vertical blocks, the rank-two sloping blocks, and the rank-two
-\(H_j\) for \(j\ne i\).
+Use a common deformation variable \(z\), with phase \(\xi_i q_i\) for
+index \(i\), and specialize at \(z=1\). Fix one group of indices and
+let \(H\) be its common homogeneous system after constant changes of
+basis. Indeed, divide the \(X\)-moment by \(\sqrt{c_i}\) and negate
+that coordinate if needed to align the sign of the interior gap.
+Then the off-diagonal entries are both the chosen representative
+\(\delta/2\), and the residue is in all cases
+\(\operatorname{diag}(-5/6,-7/6)\). Let \(N\) be the
+\(\mathbb C(z)\)-span of all boundary functions and all interior
+columns outside this group. Let \(K=\mathbb C(z)(N)\).
 
-Here the argument of [Paper V, Proposition 9.4](sources/long-le-blanc-2612.00057v1.pdf)
-applies to the enlarged auxiliary category as follows. If
-\(\operatorname{End}_0(H_i)\) were in that category, the auxiliary
-Galois group would surject onto its projective group \(\mathrm{PGL}_2\).
-The unipotent radical acts trivially on this quotient. The joint
-semisimplification has a faithful representation in the product of the
-general linear groups on the simple constituents of the diagonal
-modules. In its reductive Lie algebra, the quotient onto
-\(\mathfrak{sl}_2\) comes from one simple ideal. This ideal is invariant
-under the full group, since it is the unique simple ideal mapping
-nontrivially to the quotient. Project it to the endomorphisms of a
-simple constituent on which it acts nontrivially. Such a constituent
-exists by faithfulness, and it has rank two because a rank-one factor
-cannot detect a simple ideal. The projection is equivariant for the
-full group and identifies the three-dimensional ideal with the
-trace-free endomorphisms of that constituent. Thus the interior
-adjoint and that constituent's adjoint would be isomorphic as
-differential modules.
+The adjoint of \(H\) is excluded from the tensor category of the
+auxiliary system generating \(N\). To see this, its Galois group
+contains \(\mathrm{SL}_2\) and its adjoint has formal exponential
+parts with coefficients \(0,\pm\delta\). The auxiliary system is
+block triangular, with diagonal modules of rank at most two.
+The proof of [Paper V, Proposition 9.4](sources/long-le-blanc-2612.00057v1.pdf)
+applies as follows. If the adjoint belonged to the auxiliary category,
+the auxiliary Galois group would surject onto its projective group
+\(\mathrm{PGL}_2\). The unipotent radical acts trivially on this
+quotient. The reductive group of the joint semisimplification has a
+faithful representation in the product of general linear groups on
+the simple constituents of the diagonal modules. In its Lie algebra
+the quotient onto \(\mathfrak{sl}_2\) comes from one simple ideal. This
+ideal is invariant under the full group, since it is the unique
+simple ideal mapping nontrivially to the quotient. Project it to the
+endomorphisms of a constituent on which it acts nontrivially.
+Faithfulness ensures one exists, and it has rank two because a
+rank-one factor cannot detect a simple ideal. Equivariance identifies
+this ideal with the trace-free endomorphisms of that constituent.
+The latter must be an entire rank-two diagonal block. Corollary 9.3
+of Paper V would thus put \(\pm\delta\) among its leading differences.
+The possible differences are those of a sloping block or of an
+interior block outside the group. Both have been excluded by
+hypothesis or by the definition of the group.
 
-A rank-two constituent must be an entire rank-two diagonal block.
-For a sloping block its exponential parts are the critical values of
-the scaled cubic by the one-variable face calculation of Paper V,
-Section 9. For \(H_j\) they are the critical values of the scaled
-interior phase. The respective adjoint differences are therefore
-\(\pm\epsilon_j\) or \(\pm\delta_j\). Formal exponential parts are
-invariant under isomorphism by Paper V, Corollary 9.3. The two
-noncollision conditions exclude both possibilities.
+As in the proof of Paper V, Theorem 4.3, the homogeneous group over
+\(K\) consequently still contains \(\mathrm{SL}_2\). Indeed, over
+a Picard--Vessiot field of the auxiliary system the homogeneous
+group is normal in the original group. If it failed to contain
+\(\mathrm{SL}_2\), its projective image would be trivial and the
+adjoint would be trivialized by that field. Also, for any forced column
+with the homogeneous matrix \(H\), a nonzero image modulo \(N\)
+implies the column is outside \(K^2\). The image realizes the
+irreducible rank-two module in the quotient by \(N\). If its entries
+belonged to \(K\), Paper V, Lemma 4.1, would put this module and its
+adjoint in the auxiliary tensor category.
 
-The \(i\)-th actual interior column is nonzero modulo its own boundary
-span by the vertical-edge proof above, so that its span together with
-its own boundary, modulo that boundary, is the irreducible module
-\(H_i\). If its entries were all in \(N^{(i)}\), that quotient and hence
-its adjoint would be in the auxiliary tensor category. This contradicts
-the exclusion just proved. Theorem 4.3 now gives algebraic independence
-of the \(i\)-th pair over the field generated by all the boundary
-functions and all the other interior columns. Applying this for each
-\(i\) gives joint independence over the boundary field. To see the
-last implication, any nonzero relation would have one using a
-minimal nonempty subset of columns. Its coefficients as a polynomial
-in one such column cannot all vanish on the other columns by minimality.
+If the group is a singleton, its actual column is nonzero modulo
+its own boundary span by the vertical-edge proof in the paper. If
+that column belonged to \(N^2\), the rank-two quotient over its own
+boundary span would already occur in the auxiliary category,
+contradicting adjoint exclusion. Theorem 4.3 thus applies to a
+singleton. For a group with several indices we prove the stronger
+column detection needed in Paper V v3, Lemma 13.2.
+
+Write \(F_i\) for the actual scaled vertical period of index \(i\)
+in the group. Let \(N_i^0\subseteq N\) be the differential span of
+the same generators, with \(F_i\) omitted. This span is differential
+because the other interior columns use only their own faces.
+Let \(B_i^0\) be its boundary subspace and \(E\) the span of all the
+distinct vertex exponentials and \(1\). Modulo \(E\), the slope
+and vertical blocks are homogeneous. The slope blocks are
+irreducible of rank two: centering gives the interior homogeneous
+matrix with \(c\) replaced by \(\widetilde c>0\) and a scalar
+rank-one twist, so Paper V, Proposition 7.2 applies.
+The vertical blocks are lines with coefficients
+\(\nu_j-1/(2z)\). Two such lines are isomorphic exactly when their
+\(\nu_j\) agree, since a rational logarithmic derivative tends to
+zero at infinity.
+
+We claim \(F_i\notin B_i^0\). If it were present, its class modulo \(E\)
+would be in the isotypic component contributed by the \(F_j\) with
+\(\nu_j=\nu_i\), since the class satisfies that homogeneous line
+equation and \(B_i^0/E\) is a quotient of a direct sum of simple
+modules. Choosing independent classes among those \(F_j\), their
+coefficients in the class of \(F_i\) must be constant by
+differentiation. Thus \(F_i-\sum_j \lambda_jF_j\in E\), with the
+sum taken over \(j\ne i\) of rate \(\nu_i\).
+The vertical endpoint equation is
+\[
+ F_j'=(\nu_j-1/(2z))F_j+e^{p_jz}/z .
+\]
+Distinct exponentials are linearly independent over \(\mathbb C(z)\).
+Since \((\nu_i,p_i)\) differs from all other vertical pairs, the
+coefficient \(r\) of \(e^{p_i z}\) in that expression in \(E\) would
+satisfy \(r'=(\nu_i-p_i-1/(2z))r+1/z\). A pole at zero would require
+an integer equal to \(-1/2\), and poles at other finite points are
+excluded by order comparison. Since \(\nu_i-p_i=-\xi_i A_i\ne0\),
+comparing highest degree excludes every nonzero polynomial \(r\).
+The zero function also fails the equation. This proves the claim.
+
+Finally \(N_i^0/B_i^0\) has only rank-two simple factors, those of
+the other actual interior columns. If \(F_i\) belonged to \(N_i^0\)
+it would give a nonzero line in that quotient by its vertical
+endpoint equation. Hence \(F_i\notin N_i^0\).
+
+Consider any nonzero constant combination \(V\) of the aligned
+columns in the group. Choose \(i\) whose coefficient is nonzero.
+Modulo \(N_i^0\) its inhomogeneous term has the form \(d_iF_i/z\)
+with \(d_i\ne0\), from the vertical forcing in the interior system
+of the paper. If \(V\in N^2\), write \(V\equiv v F_i\) there with
+\(v\in\mathbb C(z)^2\). Its equation would give
+\[
+ v'=(H-\nu_i I+I/(2z))v+d_i/z .
+\]
+This is impossible by the pole and degree comparison used for the
+single triangle. The residue eigenvalues \(-1/3,-2/3\) exclude a
+pole at zero, and order comparison excludes all other finite poles.
+The constant eigenvalues \(\pm\delta/2-\nu_i\) are nonzero since
+\(-2c_i^{3/2}<1/8-3c_i/2<0\). Comparing highest degree excludes
+every nonzero polynomial \(v\), and the zero column fails because
+\(d_i\ne0\). Thus every nonzero combination is outside \(N^2\),
+and by adjoint exclusion it is outside \(K^2\).
+
+The homogeneous residue \(\operatorname{diag}(-5/6,-7/6)\) also
+excludes any nonzero meromorphic homogeneous solution at zero, by
+comparing the lowest Laurent power with the residue. The actual
+columns are entire and the elements of \(K\) are meromorphic at
+zero. These are precisely the other hypotheses of
+[Paper V v3, Lemma 13.2](https://hexagonmath.org/pdf/2612.00057v3).
+That lemma gives independence of all entries of the group of
+columns over \(K\). Applying this for each group gives joint
+independence over the boundary field: a nonzero relation would
+have one using a minimal nonempty subset of groups, whose
+coefficients viewed as polynomials in one group could not all
+vanish on the others by minimality.
 
 The auxiliary vectors and the combined vector are again E-function
-vectors, with their only possible finite system pole at zero. At
-\(z=1\) the Siegel–Shidlovskii theorem transfers the difference of the combined and
-boundary transcendence degrees, now twice the number of triples.
-Each edge belongs to Paper III's same ambient formal algebra after
-absorbing its scale into its phase. Applying the Stokes substitution
-to the whole family then proves the stated joint presentation.
+vectors with their only possible finite system pole at zero.
+At \(z=1\) the Siegel--Shidlovskii theorem transfers the difference
+of the combined and boundary transcendence degrees, twice the
+number of triples. Each edge belongs to Paper III's same ambient
+formal algebra after absorbing its scale into its phase. Applying
+the Stokes substitution to the whole family then proves the stated
+joint presentation.
 
 ## Further scope
 
-Paper III is an elementary polynomial presentation theorem for its compact
-affine-line algebra. The proof here extends that presentation to the
-specified two-dimensional packet and to unions satisfying explicit noncollision
-conditions. Paper V v3 uses a different joint-column argument in
-[Theorem 13.1](https://hexagonmath.org/pdf/2612.00057v3) for two chains
-with the same phase. At the resonant shape \(A=3\), the slope phase in
-\(u=X-1\) is \(-u^3+3cu+3c-1/4\). For the slope marks \(1,u\) the
-homogeneous matrix has the same off-diagonal entries as the interior
-matrix. Its two diagonal entries exceed the interior ones by
-\(3c-1/4+1/(2z)\), from the one-variable Stokes reduction. The two
-homogeneous systems therefore differ by a rank-one twist and have
-isomorphic adjoints. To determine relations there one must use the
-actual forcing, which includes the vertical Gaussian period.
+The joint theorem still excludes collisions between interior and
+slope gaps across the packet. Its proof resolves repeated interior
+systems when the vertical exponential rates and endpoints detect the columns.
+For a single triangle the constituent resonance at \(A=3\) is
+covered in the manuscript. A mixed packet containing this
+resonance requires a joint analysis of the corresponding extensions.
 
 The higher transverse powers proposed in “Scan Research Gaps” are a
 separate test of the method. For the unperturbed phase
