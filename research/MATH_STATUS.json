@@ -49193,7 +49193,8 @@
         "For the exact independently aligned-arc objective, local mass-distance and explicit pointwise comparisons hold uniformly on [69/100,17/20], along with two explicit purity cuts on successive bands. The remaining finite-amplitude radial profiles require a separate cover.",
         "In the fixed-dimension joint limit (1-rho) log m -> r^2/2>0, many-sample Gaussian agreement has the attained optimum of the radius-r erosion problem. The simplex is strictly suboptimal at every r>0, while near-optimal partitions approach its orbit as r decreases to zero. At large r the two extreme Gaussian halfspaces give the leading value uniformly in dimension. The exact positive-radius optimizer remains open.",
         "For finite m>=2 and 0<rho<1, balanced parallel quantile slabs with k>=3 in dimension at least two are locally improvable. The exact even-label central split follows by truncation. For three labels the limiting problem at c=9m^2 rho/2 has a tripod transition before the slab crossing, and the normalized optimum has an additive second term as c grows with c=o(log m).",
-        "In the balanced three-label Gaussian limit the optimizer jumps from the tripod to a reflection-symmetric displaced fan at 29.660739599<c_*<29.660739600. Both maximize at equality. For c=c_*+lambda/m+o(1/m) the first correction selects the tripod below lambda_* and the displaced fan above it, with 305.1838<lambda_*<305.1841. For every fixed C>c_* and all sufficiently large m, exactly one switch occurs on 0<c<=C. The exact tripod and a unique curved branch coexist at c_m=c_*+lambda_*/m+mu_*/m^2+o(m^-2), with 3232.67<mu_*<3232.71. For every finite m>=2 at positive equicorrelation below one, every exact k-label maximizer lives in the first-moment span. On the displaced side, large finite three-label maximizers must have a nonconvex cell despite their convex limit."
+        "In the balanced three-label Gaussian limit the optimizer jumps from the tripod to a reflection-symmetric displaced fan at 29.660739599<c_*<29.660739600. Both maximize at equality. For c=c_*+lambda/m+o(1/m) the first correction selects the tripod below lambda_* and the displaced fan above it, with 305.1838<lambda_*<305.1841. For every fixed C>c_* and all sufficiently large m, exactly one switch occurs on 0<c<=C. The exact tripod and a unique curved branch coexist at c_m=c_*+lambda_*/m+mu_*/m^2+o(m^-2), with 3232.67<mu_*<3232.71. For every finite m>=2 at positive equicorrelation below one, every exact k-label maximizer lives in the first-moment span. On the displaced side, large finite three-label maximizers must have a nonconvex cell despite their convex limit.",
+        "For real powers 1.9998<=q<=2.07 the tripod is a strict local maximum in the plane at each 0<rho<1. The global neighborhood about q=2 through .899 and a little beyond is qualitative. At sufficiently small fixed rho the tripod loses exactly once on the entire q>1 axis. Near one, q>=(1-rho)^(-9/2-epsilon) suffices even for local instability, for each fixed epsilon>0. The remaining global quadratic PIS band still needs a distant-contact argument."
       ],
       "gap_ids": [
         "MOMENTS-SAFETY-PURITY",
@@ -394854,6 +394855,197 @@
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
         "next_action": "Quantify the uniform margin estimate and the inverse of the moment and price system, then localize all near-winners using explicit deficits outside the two neighborhoods."
+      },
+      {
+        "id": "PIS-REAL-POWER-DIMENSION",
+        "title": "First-moment dimension reduction for real powers",
+        "kind": "claim",
+        "scope": "For every real q>1, 0<rho<1 and positive prescribed masses in finite Gaussian dimension, maximizers of the sum of q-th powers of conditional cell probabilities exist and use only the span of their cell first moments.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
+            "sha256": "98fb4a52ba9febda7da016172b11cc5fc1851ffdeb547093215050c368f4a0b9",
+            "locator": "Section 2, singular weights and regularization of the bulk pairing"
+          }
+        ]
+      },
+      {
+        "id": "PIS-REAL-POWER-TRIPOD-INTERFACE-GAP",
+        "title": "An explicit interval of real exponents with a tripod interface gap at every correlation",
+        "kind": "claim",
+        "scope": "For 1.9998<=q<=2.07 and each 0<rho<1, the negative second variation of the balanced Gaussian three-cell real-power objective at the tripod has a strict gap on the complement of rotations, independent of dimension at fixed parameters.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
+            "sha256": "98fb4a52ba9febda7da016172b11cc5fc1851ffdeb547093215050c368f4a0b9",
+            "locator": "Section 3, weighted reflected kernels and the two balanced sectors"
+          }
+        ]
+      },
+      {
+        "id": "PIS-REAL-POWER-TRIPOD-LOCAL",
+        "title": "A measurable barrier to continuous symmetry breaking near the quadratic exponent",
+        "kind": "claim",
+        "scope": "For balanced planar triples and 1.9998<=q<=2.07, throughout each compact correlation band in (0,1), the tripod has a uniform local quadratic deficit bound in label distance. Other global maximizers must stay a positive distance away after reducing to the plane.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
+            "sha256": "98fb4a52ba9febda7da016172b11cc5fc1851ffdeb547093215050c368f4a0b9",
+            "locator": "Section 4, measurable comparison and weighted incoming tail split"
+          }
+        ]
+      },
+      {
+        "id": "PIS-REAL-POWER-BOUNDED-EXPONENTS",
+        "title": "The tripod wins uniformly for all bounded real powers near zero correlation",
+        "kind": "claim",
+        "scope": "For every fixed Q>1, all sufficiently small rho>0 and every real 1<q<=Q the regular tripod uniquely maximizes the balanced Gaussian three-cell objective up to symmetries in every d>=2.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
+            "sha256": "98fb4a52ba9febda7da016172b11cc5fc1851ffdeb547093215050c368f4a0b9",
+            "locator": "Section 5, divided powers and comparison with the exact reference"
+          }
+        ]
+      },
+      {
+        "id": "PIS-REAL-POWER-TRIPOD-GLOBAL-NEAR-TWO",
+        "title": "A global neighborhood of the classical three-label optimality interval in two parameters",
+        "kind": "claim",
+        "scope": "For some delta,epsilon>0, the tripod uniquely maximizes the balanced Gaussian real-power triple objective for |q-2|<delta and 0<rho<=.899+epsilon in all d>=2. Also each compact subset of the quadratic near-one optimality interval below one admits an open neighborhood of unique tripod optimality. No explicit global exponent width.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
+            "sha256": "98fb4a52ba9febda7da016172b11cc5fc1851ffdeb547093215050c368f4a0b9",
+            "locator": "Sections 4 and 5, persistence by compactness, small-correlation end and quadratic inputs"
+          }
+        ]
+      },
+      {
+        "id": "PIS-REAL-POWER-SLAB-EXCLUSION-OF-TRIPOD",
+        "title": "Large powers prevent a return of the tripod at bounded correlation",
+        "kind": "claim",
+        "scope": "For each b<1 there is K_b such that the parallel balanced thirds beat the tripod whenever 0<rho<=b and q sqrt(rho)>K_b. The proof compares the translated sector probit with a common slope strictly below one.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
+            "sha256": "98fb4a52ba9febda7da016172b11cc5fc1851ffdeb547093215050c368f4a0b9",
+            "locator": "Section 6, no return at very large powers"
+          }
+        ]
+      },
+      {
+        "id": "PIS-REAL-POWER-FIRST-CONTACT",
+        "title": "A first loss near two requires a separated tie",
+        "kind": "claim",
+        "scope": "At each fixed 0<rho<1 with unique tripod optimality at two, the infimum of exponents above two with strict loss lies in (2,infinity). If at most 2.07 it is a coexistence point with a second planar maximizer at positive orbit distance.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
+            "sha256": "98fb4a52ba9febda7da016172b11cc5fc1851ffdeb547093215050c368f4a0b9",
+            "locator": "Section 4, consequences at a global contact and Section 6, slab comparison"
+          }
+        ]
+      },
+      {
+        "id": "PIS-REAL-POWER-BOUNDED-SCALING-SWITCH",
+        "title": "The finite switch theorem extends to all large real exponents",
+        "kind": "claim",
+        "scope": "With q large real, on each fixed interval 0<c=9q^2 rho/2<=C with C>c_*, exactly one transition occurs at c(q)=c_*+lambda_*/q+mu_*/q^2+o(q^-2) between the tripod and the unique displaced curved winner modulo symmetries.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
+            "sha256": "98fb4a52ba9febda7da016172b11cc5fc1851ffdeb547093215050c368f4a0b9",
+            "locator": "Section 6, real branch through coexistence"
+          }
+        ]
+      },
+      {
+        "id": "PIS-REAL-POWER-SINGLE-EXPONENT-CROSSING",
+        "title": "One boundary of tripod optimality on the full real exponent axis at small correlation",
+        "kind": "claim",
+        "scope": "For all sufficiently small fixed rho>0 the Gaussian tripod wins uniquely for 1<q<q_c(rho), coexists with one curved orbit at equality and loses for every larger q. Equation (2) gives the boundary through order sqrt(rho). No classification of every later winner is needed.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
+            "sha256": "98fb4a52ba9febda7da016172b11cc5fc1851ffdeb547093215050c368f4a0b9",
+            "locator": "Sections 1 and 6, equations (2) and (11), crossing in the exponent and global exclusion"
+          }
+        ]
+      },
+      {
+        "id": "PIS-REAL-POWER-NEAR-ONE-INSTABILITY",
+        "title": "A polynomial sufficient exponent for loss of local optimality near correlation one",
+        "kind": "claim",
+        "scope": "For every epsilon>0 and all rho sufficiently close to one, whenever q>=(1-rho)^(-9/2-epsilon), the balanced tripod fails even to maximize locally in label distance for the real power objective in every d>=2. This gives an upper bound only.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
+            "sha256": "98fb4a52ba9febda7da016172b11cc5fc1851ffdeb547093215050c368f4a0b9",
+            "locator": "Section 7, radial translation gain and repair near the vertex"
+          }
+        ]
+      },
+      {
+        "id": "GAP-PIS-REAL-POWER-DISTANT-CONTACT",
+        "title": "Exclude or construct a distant global tie in the real-power continuation",
+        "kind": "gap",
+        "scope": "For the remaining three-label positive-correlation PIS band, determine whether a global symmetry-breaking boundary can meet q=2 through a second planar maximizer. The local interval in q excludes continuous approach on compact interior bands but leaves separated ties possible.",
+        "topic": "moments",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
+            "sha256": "98fb4a52ba9febda7da016172b11cc5fc1851ffdeb547093215050c368f4a0b9",
+            "locator": "Section 4, consequences at a global contact and scope"
+          }
+        ],
+        "endpoint_role": "stronger_theorem",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "next_action": "At a putative separated quadratic tie, compare the entropy-weighted second moments giving the exponent derivatives of the competing branches, together with the existing correlation contact conditions."
       }
     ],
     "implications": [
@@ -623918,6 +624110,135 @@
           "locator": "Sections 5 to 9, first switch, uniqueness, displacement and next-scale comparison"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-REAL-POWER-DIMENSION",
+        "premises": [
+          "PIS-MANY-SAMPLE-EXACT-DIMENSION"
+        ],
+        "conclusion": "PIS-REAL-POWER-DIMENSION",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
+          "sha256": "98fb4a52ba9febda7da016172b11cc5fc1851ffdeb547093215050c368f4a0b9",
+          "locator": "Section 2, singular weights and regularization of the bulk pairing"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-REAL-POWER-TRIPOD-INTERFACE-GAP",
+        "premises": [
+          "PIS-THREE-CELL-ALL-CORRELATION-INTERFACE-GAP"
+        ],
+        "conclusion": "PIS-REAL-POWER-TRIPOD-INTERFACE-GAP",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
+          "sha256": "98fb4a52ba9febda7da016172b11cc5fc1851ffdeb547093215050c368f4a0b9",
+          "locator": "Section 3, weighted reflected kernels and the two balanced sectors"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-REAL-POWER-TRIPOD-LOCAL",
+        "premises": [
+          "PIS-ALL-CELL-GAUSSIAN-REGRET-EXTERIOR-CONTROL",
+          "PIS-ALL-CORRELATION-REGRET-EXTERIOR-CONTROL",
+          "PIS-INTERFACE-KERNEL-IMPLIES-MEASURABLE-LOCAL-GROWTH",
+          "PIS-REAL-POWER-DIMENSION",
+          "PIS-REAL-POWER-TRIPOD-INTERFACE-GAP"
+        ],
+        "conclusion": "PIS-REAL-POWER-TRIPOD-LOCAL",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
+          "sha256": "98fb4a52ba9febda7da016172b11cc5fc1851ffdeb547093215050c368f4a0b9",
+          "locator": "Section 4, measurable comparison and weighted incoming tail split"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-REAL-POWER-BOUNDED-EXPONENTS",
+        "premises": [
+          "PIS-ALL-CELL-GAUSSIAN-REGRET-EXTERIOR-CONTROL",
+          "PIS-MANY-SAMPLE-FAN-INFINITESIMAL-RIGIDITY",
+          "PIS-MANY-SAMPLE-TRIPOD-JUMP",
+          "PIS-REAL-POWER-DIMENSION"
+        ],
+        "conclusion": "PIS-REAL-POWER-BOUNDED-EXPONENTS",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
+          "sha256": "98fb4a52ba9febda7da016172b11cc5fc1851ffdeb547093215050c368f4a0b9",
+          "locator": "Section 5, divided powers and comparison with the exact reference"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-REAL-POWER-TRIPOD-GLOBAL-NEAR-TWO",
+        "premises": [
+          "PIS-REAL-POWER-BOUNDED-EXPONENTS",
+          "PIS-REAL-POWER-DIMENSION",
+          "PIS-REAL-POWER-TRIPOD-LOCAL",
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-899-1000",
+          "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-330"
+        ],
+        "conclusion": "PIS-REAL-POWER-TRIPOD-GLOBAL-NEAR-TWO",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
+          "sha256": "98fb4a52ba9febda7da016172b11cc5fc1851ffdeb547093215050c368f4a0b9",
+          "locator": "Sections 4 and 5, persistence by compactness, small-correlation end and quadratic inputs"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-REAL-POWER-FIRST-CONTACT",
+        "premises": [
+          "PIS-REAL-POWER-DIMENSION",
+          "PIS-REAL-POWER-SLAB-EXCLUSION-OF-TRIPOD",
+          "PIS-REAL-POWER-TRIPOD-LOCAL"
+        ],
+        "conclusion": "PIS-REAL-POWER-FIRST-CONTACT",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
+          "sha256": "98fb4a52ba9febda7da016172b11cc5fc1851ffdeb547093215050c368f4a0b9",
+          "locator": "Section 4, consequences at a global contact and Section 6, slab comparison"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-REAL-POWER-BOUNDED-SCALING-SWITCH",
+        "premises": [
+          "PIS-MANY-SAMPLE-FINITE-TRIPOD-SECOND-CORRECTION",
+          "PIS-MANY-SAMPLE-FINITE-TRIPOD-SWITCH",
+          "PIS-REAL-POWER-DIMENSION"
+        ],
+        "conclusion": "PIS-REAL-POWER-BOUNDED-SCALING-SWITCH",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
+          "sha256": "98fb4a52ba9febda7da016172b11cc5fc1851ffdeb547093215050c368f4a0b9",
+          "locator": "Section 6, real branch through coexistence"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-REAL-POWER-SINGLE-EXPONENT-CROSSING",
+        "premises": [
+          "PIS-REAL-POWER-BOUNDED-EXPONENTS",
+          "PIS-REAL-POWER-BOUNDED-SCALING-SWITCH",
+          "PIS-REAL-POWER-SLAB-EXCLUSION-OF-TRIPOD"
+        ],
+        "conclusion": "PIS-REAL-POWER-SINGLE-EXPONENT-CROSSING",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
+          "sha256": "98fb4a52ba9febda7da016172b11cc5fc1851ffdeb547093215050c368f4a0b9",
+          "locator": "Sections 1 and 6, equations (2) and (11), crossing in the exponent and global exclusion"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -710612,6 +710933,15 @@
               "nodes": [
                 "PIS-MANY-SAMPLE-FINITE-TRIPOD-SWITCH"
               ]
+            },
+            {
+              "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
+              "locator": "Section 1, two-observation comparison with Theorems 1.9 and 1.10",
+              "role": "context",
+              "nodes": [
+                "PIS-REAL-POWER-DIMENSION",
+                "PIS-REAL-POWER-BOUNDED-EXPONENTS"
+              ]
             }
           ]
         },
@@ -714331,6 +714661,15 @@
               "role": "application_unverified",
               "nodes": [
                 "GAP-PIS-MANY-SAMPLE-MOVING-QUANTILES"
+              ]
+            },
+            {
+              "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
+              "locator": "Section 1, Theorem 1 for the one-set real-power comparison",
+              "role": "context",
+              "nodes": [
+                "PIS-REAL-POWER-DIMENSION",
+                "PIS-REAL-POWER-SLAB-EXCLUSION-OF-TRIPOD"
               ]
             }
           ],
@@ -1008461,6 +1008800,41 @@
           "gaps": [],
           "statements": [],
           "explanation": "Directed enclosures for the finite-sample switch coefficient and contribution of moving the displaced fan. Uses the limiting root bracket and ray integrals."
+        },
+        {
+          "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
+          "sha256": "98fb4a52ba9febda7da016172b11cc5fc1851ffdeb547093215050c368f4a0b9",
+          "role": "proof",
+          "claims": [
+            "PIS-REAL-POWER-DIMENSION",
+            "PIS-REAL-POWER-TRIPOD-INTERFACE-GAP",
+            "PIS-REAL-POWER-TRIPOD-LOCAL",
+            "PIS-REAL-POWER-BOUNDED-EXPONENTS",
+            "PIS-REAL-POWER-TRIPOD-GLOBAL-NEAR-TWO",
+            "PIS-REAL-POWER-SLAB-EXCLUSION-OF-TRIPOD",
+            "PIS-REAL-POWER-FIRST-CONTACT",
+            "PIS-REAL-POWER-BOUNDED-SCALING-SWITCH",
+            "PIS-REAL-POWER-SINGLE-EXPONENT-CROSSING",
+            "PIS-REAL-POWER-NEAR-ONE-INSTABILITY"
+          ],
+          "dependencies": [
+            "PIS-MANY-SAMPLE-EXACT-DIMENSION",
+            "PIS-MANY-SAMPLE-TRIPOD-JUMP",
+            "PIS-MANY-SAMPLE-FINITE-TRIPOD-SWITCH",
+            "PIS-MANY-SAMPLE-FINITE-TRIPOD-SECOND-CORRECTION",
+            "PIS-ALL-CELL-GAUSSIAN-REGRET-EXTERIOR-CONTROL",
+            "PIS-ALL-CORRELATION-REGRET-EXTERIOR-CONTROL",
+            "PIS-THREE-CELL-ALL-CORRELATION-INTERFACE-GAP",
+            "PIS-INTERFACE-KERNEL-IMPLIES-MEASURABLE-LOCAL-GROWTH",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-899-1000",
+            "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-330",
+            "PIS-MANY-SAMPLE-FAN-INFINITESIMAL-RIGIDITY"
+          ],
+          "gaps": [
+            "GAP-PIS-REAL-POWER-DISTANT-CONTACT"
+          ],
+          "statements": [],
+          "explanation": "Dimension reduction for real powers, weighted interface comparison around two, global persistence, one exponent boundary for small correlations and polynomial local instability near one. Uses earlier interval evidence only through the cited inputs."
         }
       ]
     },
